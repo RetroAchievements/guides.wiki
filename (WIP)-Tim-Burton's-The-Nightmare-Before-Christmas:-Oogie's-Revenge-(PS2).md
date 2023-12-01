@@ -17,13 +17,13 @@ The defunct site Pumpkin Patch, containing many informations about this game and
 
 Welcome to the RA guide for **Tim Burton's The Nightmare Before Christmas: Oogie's Revenge** for the PS2!
 
-The game released in 2005 for PS2 and XBOX, developed by CAPCOM, and it proposes itself as a sequel to the 1993 movie **Tim Burton's The Nightmare Before Christmas**. The game strikes some similiarity to **Devil May Cry**, like the combat, the exploration and the rankings, all the while it keeps true to the artistic style of the film. It also features re-arranged music from the film, the is used either in the levels and combat, or during Dance Mode against the bosses to make them feel like duets. The game was also released alongside another game, developed by Tose, that features a story that takes place before the events of the film, **Tim Burton's The Nightmare Before Christmas: The Pumpkin King**.
+The game released in 2005 for PS2 and XBOX, developed by **CAPCOM**, and it proposes itself as a sequel to the 1993 movie **Tim Burton's The Nightmare Before Christmas**. The game strikes some similiarity to **Devil May Cry**, like the combat and its combo counter, the exploration with its secret areas that contain upgrades or collectibles, and the ranking system based on performance. All the while it keeps true to the artistic style of the film. It also features re-arranged music from the film that gets used especially during boss fights, transforming them more into a duet. The game was also released alongside another game, developed by **Tose**, that features a story taking place before the events of the film, sort of an origin story, called **Tim Burton's The Nightmare Before Christmas: The Pumpkin King**.
 
-The game takes place some time after the events of the film. Jack, yet again, gets bored of Halloween and wants something new, something scarier for the next one. He goes to Doctor Finkelstein for advice in how to improve Halloween. The Doctor gives him his newest creation: SOUL ROBBER! A green slime that acts like a whip, even capable of grabbing stuff with ease. Jack decides to leave Halloween Town with the Doctor's gift in search for new ideas, and leaves the Doctor in charge of the town. But Lock, Shock, and Barrel took this opportunity to revive Oogie Boogie, which then began his plot to take revenge. Taking over not only Halloween Town, but all the other holidays too, to become the "Seven Holidays King". When Jack comes back to his city, he notices that something was off in his town, and that the new inhabitants are not exactly friendly towards him.
+The game takes place some time after the events of the film. **Jack Skellington**, yet again, found the latest Halloween celebration boring. Seeking for ideas, he goes to **Doctor Finkelstein** for advice in how to make Halloween more scary and. The Doctor gives him his newest creation: **SOUL ROBBER!** A green slime that acts like a whip, even capable of grabbing stuff with ease. Jack decides to leave Halloween Town with the Doctor's gift in search for new ideas, and leaves the Doctor in charge of the town. But **Lock**, **Shock**, and **Barrel** took this opportunity to stitch back together **Oogie Boogie**. He then began to plot his revenge against Halloween Town, but not only that - he also plans to take over all the other holidays, to become the "**Seven Holidays King**". When Jack comes back to his Town, he notices that something was off in his town, and that the new inhabitants are not exactly friendly towards him.
 
-⚠️BEFORE STARTING⚠️\
-The only supported version of the game is the European version.\
-When playing this version, the game will ask you at what refresh rate, or video mode, to play the game. Only the 60hz option is supported by this achievement set.\
+⚠️**BEFORE STARTING**⚠️
+The only supported version of the game is the **European version**.
+When playing this version, the game will ask you at what refresh rate, or video mode, to play the game. Only the **60hz** option is supported by this achievement set.
 Make sure to select this option to make all achievements possible to unlock.
 
 # General Information
@@ -67,9 +67,7 @@ Make sure to select this option to make all achievements possible to unlock.
 
 ## Dance Mode
 
-Music is, of course, an important part of the game. It's mostly prominent during the boss fights, with the bosses even singing the song. It also a game mechanic that plays a part during boss fights that transform them into a duet between Jack and the bosses.
-
-While fighting the bosses, notes can be dropped by hitting the bosses themselves or by other enemies or destructible hazards. These notes can be collected to fill up a meter. Completely filling up this meter will commence Dance Mode. Like a rhythm game, you have to press the buttons that'll appear while they are in between the two markers in the bottom part of the screen. Completing the Dance Mode in its entirety will dish out a big amount of damage to the boss. Missing a certain amount of notes will end the dance earlier and lower the damage dealt to the boss.
+While fighting the bosses, **notes** can be dropped by hitting the bosses themselves or by other enemies or destructible hazards. These notes can be collected to fill up a meter. Completely filling up this meter will commence **Dance Mode**. Like a rhythm game, you have to press the buttons that'll appear while they are in between the two markers in the bottom part of the screen. Completing the Dance Mode in its entirety will dish out a big amount of damage to the boss. Missing a certain amount of notes will end the dance earlier and lower the damage dealt to the boss.
 
 Each difficulty will change the position of the markers. Higher difficulty level will make the markers move more closer to each other, requiring in turn more precision with the button presses.
 
@@ -79,7 +77,7 @@ Each difficulty will change the position of the markers. Higher difficulty level
 
 ## Nightmare Rank
 
-This game features a ranking system. This system assings you ranks based on your performance in a chapter, leading to also an overall rank based on what you got. The game ranks you based on 4 factors:
+This game features a **ranking system**. This system assings you ranks based on your performance in a chapter, leading to also an overall rank based on what you got. The game ranks you based on 4 factors:
 
 **Time**\
 This is how much time you've spent to beat the chapter. This time ticks not only while you're playing, but also during cutscenes and while going through any menus too. 
@@ -87,17 +85,13 @@ This is how much time you've spent to beat the chapter. This time ticks not only
 **Combo**\
 This is highest amount of hits you dish out to the enemies. The combo counter is not broken by getting hit, but it can expire if not hits are dealt for some time.
 
-The game does also give a rank to your combo during gameplay, based on how high your combo is. The higher that rank is, the higher the amount of Souls you'll earn when you defeat the enemies.
-
 **Damage**\
-This is the amount of hits taken, may it be from either enemies, traps or enviromental hazards. The lower this amount, the better ranking you'll get.
-
-The game assigns you 1 point each time you get hit from anything. In Nightmare Mode, you'll get instead 2 points per each hit you take to make it less forgiving.
+This is the amount of hits taken, may it be from either enemies, traps or enviromental hazards. The lower this amount, the better ranking you'll get. The game assigns you 1 point each time you got hit from anything, while in Nightmare Mode you get 2 points.
 
 **!-Count**\
 This is the amount of !-points you earned. These points can be mainly be gotten by taunting enemies or startling them with presents. They can also be earned with Soul Cycle or with Dance Mode, by hitting the inputs right in the middle of the two markers.
 
-After beating a chapter, you'll earn a rank based on which requirement has been reached: D, C, B, A, S. D being the lowest rank, S the highest, and most difficult to reach rank. The requirements change based on what difficulty has been selected, Nightmare Mode having naturally the hardest requirements to get a rank S.
+After beating a chapter, you'll earn a rank based on which requirement has been reached: **D**, **C**, **B**, **A**, **S**. D being the lowest rank, S the highest, and most difficult to reach rank. The requirements change based on what difficulty has been selected, **Nightmare Mode** having naturally the hardest records to reach for the highest rank.
 
 The highest score achieved will be saved by the game and rewritten if a better score has been reached. The game uses these recorded records to assign the overall ranking to a chapter, without caring about what overall ranking has been earned at the end of the chapter. That doesn't mean that one has no value, as based on the highest overall rank reached at the end of the chapter will award you Souls, up to 1.000 Souls.
 
@@ -107,33 +101,31 @@ The highest score achieved will be saved by the game and rewritten if a better s
 
 ## Tips
 
-* A successful **Taunt** empowers your next **Soul Robber** attack. This will let you either make a stronger normal combo, a stronger **Soul Spin** or start **Soul Cycle**.
+* A successful **Taunt** empowers your next Soul Robber attack. This will let you either make a stronger normal combo, a stronger Soul Spin or start Soul Cycle.
 * You can use **Taunt** to replenish the enemies' health and also make them more durable to make more combos out of them.
 * Not only is **Soul Spin** your best tool for making combos, but when empowered, or when a **Blue Soul** is used, it'll deal very high damage if all hits connect. It is less ideal against lesser enemies since they'll instead get pushed away.
 * **Soul Cycle** is very good in certain rooms in the game where there's an horde of enemies that you need to defeat fast.
-* **Soul Slam** and **Soul Cycle** have a duration for how long you can keep using them. If you use **Blue Souls** before the **Soul Robber** starts to become red, you'll replenish its durability, extending the duration of the move.
-* **Pumpkin King** has highly damaging attacks. Especially **Fire Bomb** can take out **King Skeletons** in a few hits. However the costume is needed in different points in certain chapters, like lighting up stuff or destroying wooden planks, in order to progress. It is suggested to not use too many **Red Souls**, save at least a few a them just in case.
+* **Soul Slam** and **Soul Cycle** have a duration for how long you can keep using them. If you use **Blue Souls** before the Soul Robber starts to become **red**, you'll replenish its durability, extending the duration of the move.
+* **Pumpkin King** has highly damaging attacks. Especially Fire Bomb can take out King Skeletons in a few hits. However the costume is needed in different points in certain chapters, like lighting up stuff or destroying wooden planks, in order to progress. It is suggested to not use too many Red Souls, save at least a few a them just in case.
 * **Santa Jack**'s presents have different utilities:
   * **Re-possession** is used to collect !-points and to turn enemies to normal.
   * **Scared Stiff** is really good against hidden ghosts or to crowd control many enemies.
   * **Cold Front** can block a problematic enemy if needed, and it's the only present that deals damage.
 * Enemies in **Oogie Mode** get increased health, faster attacks, and also get new attacks. You'd need to turn them back to normal with the **Re-possession** presents, or just be constantly dodging with them. Defeating these variants do lead to more Souls.
-* Hidden enemies, on top of always being in **Oogie Mode**, will most likely hit you if you get near them. **Re-possession** presents will take them out from their hiding spot and also turns them back to normal.
+* Hidden enemies, on top of always being in **Oogie Mode**, will most likely hit you if you get near them. Re-possession presents will take them out from their hiding spot and also turns them back to normal.
 * Usually in chapters that have boss fights you can do both combo and !-count requirement by doing a perfect **Dance Mode**. Pressing the inputs right in the middle between the two markers increases combo count by 1 and also increase the !-count by 1.
-* You can extend the invicibility in your **Dodge** by immediately changing to one of your costumes right after executing a dodge. This is because the costume change animation has invincibility, and dodging cancels that animation but not the invincibility from it.
-* Getting all the **Figurines** in the game will reward you with **Infinite Red Souls**. Not only this makes some parts in the game much easier to go through, but this powerup won't lock you out of any achievements. You can choose to wait until getting this power-up to make things easy, but you can also do OK without it.
+* You can extend the invicibility in your **dodge** by immediately changing to one of your costumes right after executing a dodge. This is because the costume change animation has invincibility, and dodging cancels that animation but not the invincibility from it.
+* Getting all the **figurines** in the game will reward you with **Infinite Red Souls**. Not only this makes some parts in the game much easier to go through, but this powerup won't lock you out of any achievements. You can choose to wait until getting this power-up to make things easy, but you can also do OK without it.
 
 # Overview
 
 ## Progression
 
-Story related achievements that will be earned just by playing the game naturally.
-
-Since most of the challenge achievements require Nightmare mode to be selected, it is suggested to start the game with this difficulty. 
+Story related achievements that will be earned just by playing the game naturally. 
 
 ## Rank S
 
-This part will be dedicated to everything about getting rank S in all the chapters. This is to earn the achievement <code>The Seven Holidays King</code>, and it also requires to be playing on Nightmare Mode, making the score that is needed to reach much more difficult.
+This part will be dedicated to everything about getting **rank S** in all the chapters. This is to earn the achievement <code>The Seven Holidays King</code>, and it also requires us to be on **Nightmare Mode**, making the score that is needed to reach much more difficult.
 
 Despite the achievements requiring A rank and no difficulty requirement to unlock, all the tips and requirements will be written in the A rank achievements. Reason is also because i couldn't find the requirements for A rank. But knowing what is required for S rank should inderectly tell you what is required for A rank anyway.
 
@@ -141,24 +133,20 @@ Despite the achievements requiring A rank and no difficulty requirement to unloc
 
 Everything regarding defeating bosses without taking any damage or making full combos during Dance Mode.
 
-While they are already talked about how to defeat them in the Progression achievements, in here it'll be mainly about how to avoid their attacks and whatever tips to help you through these challenges. Nightmare mode will not change their behaviour as you would think, but it will increse their health to a substantial amount that it requires preparation.
-
-Dance Mode does get a relevant change because of Nightmare Mode: the indicators at the bottom of the screen will become closer to each other, requiring you to be more precise with your inputs if you want to do full combos. The songs themselves don't get any other change outside of this.
+All of these achievements require **Nightmare Mode** selected. The difficulty doesn't change many things but it does still make these harder: Enemies and Bosses get increased health by a substantial amount. Dance Mode's markers get closers to each other, in turn requiring more precision with your inputs. Doesn't sound much, but it does make things harder to accomplish.
 
 ## Miscellaneous
 
-Everything else like Items, Collectibles, Upgrades and Hidden Places, or anything that does not belong anywhere else, will be here.
+Everything else like **Items**, **Collectibles**, **Upgrades** and **Hidden Places**, or anything that does not belong anywhere else, will be here.
 
-Some of these items will require you to get them from the Witches' Shop, mainly the upgrades for Soul Robber, Pumpkin King and Santa Jack, and some Golden Pumpkins. Others you'll need to find them in certain areas in the game or in Hidden Places, mostly being Figurines, Golden Pumpkins, and Crystal Skulls, which you deliver 4 of them to the Witches' Shop to make a Crystal Bottle.
+Some of these items will require you to get them from the **Witches' Shop**, while others you'll need to find them in certain areas in the game or in secret areas named **Hidden Places**.
 
-One thing of note is the Pumpkin Shield. This item does not count towards <code>Sandy Claws</code>, but i'll still write about its prices in the Witches Shop anyway. Also, the prices of each item in the shop actually gets reduced in Easy Mode. The listed prices for the upgrades and items will be the prices found in Normal Mode and Nightmare Mode for consistency.
+One thing of note is the **Pumpkin Shield**. This item does not count towards <code>Sandy Claws</code>, but i'll still write about its prices in the Witches Shop anyway. Also, the prices of each item in the shop actually gets reduced in Easy Mode. The listed prices for the upgrades and items will be the prices found in Normal Mode and Nightmare Mode for consistency.
 
 ## The Speedrun Before Christmas
 
 This final part will be entirely dedicated to the speedrun achievement, <code>The Speedrun Before Christmas</code>.\
-It may sound rather daunting, just like any other speedrun, but the time required is actually forgiving enough. Not many strats are needed to be used to reach the target time, nor any speedrun black magic is required to do so. The least tha is required is to at least beat the game once to know how to exactly what is needed to finish each chapter.
-
-You may however want to at least read the tips for this achievement. They are rather important, and will help you greatly in earning this achievemnt.
+It may sound rather daunting but the time required is actually forgiving enough, of course as long as you've beaten the game and know what to do. Nothing like speedrunning black magic is required to reach the target time here. You may however want to at least read the tips for this achievement. They are rather important, and will help you greatly with this achievement.
 
 # Achievements
 
@@ -172,11 +160,11 @@ Defeat Oogie Boogie's Shadow and recover the Halloween Door
 ```
 `PROGRESSION`
 
-He always moves to the right, then to the left, no matter in what side of the arena he's on. You can position yourself either in his path or a bit away from him to ensure you'll constantly hit him.
+He always moves to the right, then to the left, no matter in what side of the arena he's on. You can position yourself in his path to make the most damage.
 
-His dice throw attack is tied to the music. It is possible to know exactly when he'll attack to let you land more hits. Though when he does this attack, he'll also does a pirouette that can actually damage you, so you have to not be too close to him or dodge in time.
+His dice throw attack is tied to the **music**. It is possible to know exactly when he'll attack to let you land more hits. Though when he does this attack, he'll also does a pirouette that can actually damage you, so you have to not be too close to him or dodge in time.
 
-After he has thrown 3 dices, the fight will be in the "WOW" part of the song, which is when Shadow Oogie will attack with the big dices. Even here this attack is tied to the music: when he sings the third "WOW", the dices will start to fall on you. You can dodge them or just simply continue to walk to avoid them.
+After he has thrown 3 dices, the fight will be in the "WOW" part of the song, which is when he'll attack with the big dices. Even here this attack is tied to the music: when he sings the third "WOW", the dices will start to fall on you. You can dodge them or just simply continue to walk to avoid them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248514.png">
 
@@ -186,11 +174,11 @@ Defeat the Mega Spider and recover the Valentine's Day Door
 ```
 `PROGRESSION`
 
-The fight will be mainly about hitting the weakspot on its back. If you hit its weakspot, or also finishing the Dance Mode successfully, the spiders disappears to make tiny spiders appear. Best way to deal with them is by doing a charged up normal Soul Robber combo followed immediately by a Soul Spin. This will hit the majority of the spiders while also bringing them more towards you. This is also especially powerfull with a Soul Robber Lvl 2.
+The fight will be mainly about hitting the **weakspot** on its back. If you hit its weakspot, or also finishing the Dance Mode successfully, it'll disappear to make tiny spiders appear. Best way to deal with them is by doing a charged up normal Soul Robber combo followed immediately by a Soul Spin. This will hit the majority of the spiders while also bringing them more towards you. This is also especially powerful with a **Soul Robber Lvl 2**.
 
-The spiderwebs won't deal damage, but will bind you to leave you open for any of its other attacks. You can baits these attacks by standing on each of its sides and dodging at the right time. It will also make its weakspot exposed to an attack, if you're fast enough to reach it. This attack changes when the Mega Spider reaches half health by shooting 3 spiderwebs instead of 1. You have to either wait for an opportunity at a distance or trying to dodge each of the spiderwebs.
+The **spiderwebs** won't deal damage, but will bind you to leave you open for any of its other attacks. You can bait these attacks by standing on each of its sides and dodging at the right time. It will also make its weakspot exposed to an attack, if you're fast enough to reach it. This attack changes when the at half health by shooting 3 spiderwebs instead of 1. You have to either wait for an opportunity at a distance or trying to dodge each of the spiderwebs.
 
-The charge and jump attack can take you off-guard if you're positioned too close to the spider, especially becoming faster as his health drops. Standing on its sides should give you at least some time to reach due to the spider needing to turn itself towards you to attack. These attacks do make his weakspot easier to hit.
+The **charge** and **jump** attack can take you off-guard if you're positioned too close to the spider, especially becoming faster as his health drops. Standing on its sides should give you at least some time to reach due to the spider needing to turn itself towards you to attack. These attacks do make his weakspot easier to hit.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248515.png">
 
@@ -200,11 +188,11 @@ Defeat Dr. Finkelstein and recover the St Patrick's Day Door
 ```
 `PROGRESSION`
 
-The only way to damage him is to throw the pieces of brain at him while his head is open. One way to open his head is to grab him from behind repeatedly until its head opens. Best moment to do this is right when the turrets retreat. Then throw the pieces of brain right in front of him to damage him. If you're not confident with this, then collect the notes by destroying its inventions and perform a dance successfully to open his head. Trying to open his head does also give a bit of notes too.
+The only way to damage him is to throw the **pieces of brain** at him while his head is open. One way to open his head is to grab him from behind repeatedly until its head opens. Best moment to do this is right when his inventions stop moving. Throw the pieces of brain right in front of him to damage him. If you're not confident with this, then collect the notes by destroying its inventions and perform a dance successfully to open his head. Trying to open his head does also give a bit of notes too.
 
-He attacks in order, starting with the turrets. The turrets can be avoided by standing a bit further away from them, enough distance so you'll hit them with Soul Robber. After the turrets, the blades will appear. They require some time to get ready giving you time to destroy at least one of them. When active, keep your distance or dodge them as you destroy them. After the blades the turrets will appear again. At this point, if you destroyed his inventions you should have enough notes to enter Dance Mode. If not, he'll do one last attack with the electric pillar that shoots lightning that follows you around. Move around and don't stop. After this he repeats the whole sequence.
+He attacks in order, starting with the **turrets**. The turrets can be avoided by standing a bit further away from them, enough distance so you'll hit them with Soul Robber. After the turrets, the **blades** will appear. They require some time to get ready giving you time to destroy at least one of them. When active, keep your distance or dodge them as you destroy them. After the blades the **turrets** will appear again. At this point, if you destroyed his inventions you should have enough notes to enter Dance Mode. If not, he'll do one last attack with the **electric pillar** that shoots lightning that follows you around. Move around and don't stop. After this attack he repeats the whole sequence.
 
-If you've done the Secret Chapter of Chapter 7, you should have the Sleeping Soup on your inventory. If you start the boss fight with this item in your inventory, the doctor will be asleep, letting you open its head for one free hit. This won't work on Nightmare Mode however.
+If you start the boss fight with the **Sleeping Soup** in your inventory, gotten from the secret chapter in chapter 7, the doctor will be asleep, open for one free hit. This doesn't work on **Nightmare Mode** however.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248516.png">
 
@@ -214,7 +202,7 @@ Defeat Barrel and his Army of Skeletons and recover the Thanksgiving Door
 ```
 `PROGRESSION`
 
-Barrel will always run away from you while sending Skeletons in your way. He also does attack by shooting you if far enough from you.
+**Barrel** will always run away from you while sending Skeletons in your way. He also does attack by shooting you if far enough from you.
 
 You can easily defeat him with a few Soul Spins powered up with Blue Souls, but you do need him to stand still. You can stunlock him by taunting, then immediately follow it up with Soul Spin and repeat. Or hit him while he jumps to make him fall and open for a hit.
 
@@ -226,9 +214,10 @@ Defeat Lock, Shock and Barrel and recover the Independence Day Door
 ```
 `PROGRESSION`
 
-Throw the bear traps and exploding pumpkins at them for some damage. Bear traps will also bindthem in place, but they'll still be able to attack you. When the bathtub is destroyed, all three will get off to attack you. Of the 3, Shock is the most dangerous, as she can summon statues that will circle around you blocking your movement an leaving you open for attacks from the other 2. Lock and Barrel fight the same as like their other fights. Lock will try to plunge onto you from high above with a shadow that will tell you when to dodge his attack. Barrel will shoot at you from afar. If you don't have a view of them, they always shout their attack when they're ready.
+Throw the **bear traps** and **exploding pumpkins** back at them. **Bear traps** will also bind them in place for easier hits, but they'll still be able to attack you.\
+When the bathtub is destroyed, all three will get off to attack you. Of the three, **Shock** is the most dangerous, as she can summon statues that will circle around you blocking your movement an leaving you open for attacks from the other two. **Lock** and **Barrel** fight the same as like their other fights. **Lock** will try to plunge onto you from high above with a shadow that will tell you when to dodge his attack. **Barrel** will shoot at you from afar. If you don't have a view of them, they always shout their attack when they're ready.
 
-One very effective way to defeat them is to first destroy their bathtub right at the edge of the arena so the three of them won't get off far away from each other. Immediately when they get off use Fire Bomb to blast all three of them at once up high in the air. When they fall down, wait for them to try to get up before using Fire Bomb again to hit them. You can do this for as many Red Souls as you can, but remember to collect the notes to finish them off faster. If it fails, try to at least keep Shock occupied while keeping a look for the other two's whereabouts and use Fire Bombs when you're sure to hit more than 1 of them.
+One very effective way to defeat them is to first destroy their bathtub right at the edge of the arena so the three of them won't get off far away from each other. Immediately when they get off use Fire Bomb to blast all three of them at once up high in the air. When they fall down, wait for them to try to get up before using Fire Bomb again to hit them. You can do this for as many Red Souls as you can, but remember to collect the **notes** to finish them off faster. If it fails, try to at least keep **Shock** occupied while keeping a look for the other two's whereabouts and use Fire Bombs when you're sure to hit more than 1 of them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248518.png">
 
@@ -238,11 +227,11 @@ Defeat Oogie Boogie and recover the Easter Door
 ```
 `PROGRESSION`
 
-Stay close to the central platform and destroy the cards immediately as they appear. Get away from the platform a bit after destroying one of them or you'll get hit by the blades of the central platform.
+Stay close to the **central platform** and destroy the **cards** immediately as they appear. Get away from the platform after destroying one of them or you'll get hit by the blades of the central platform.
 
-The gunners can be destroyed and if done so will damage Oogie Boogie for a bit of damage. You can either go for them, or just go to the opposite side of the arena to not get hit.
+The **gunners** can be destroyed and if done so will damage Oogie Boogie for a bit of damage. You can either go for them, or just go to the opposite side of the arena to not get hit.
 
-After the gunners, the cards will appear again, minus the one you've destroyed earlier. After these, exploding dices will appear that need to be thrown away immediately or they'll explode in your face.
+After the gunners, the cards will appear again, minus the one you've destroyed earlier. After these, **exploding dices** will appear that need to be thrown away immediately or they'll explode in your face.
 
 The exploding dices will appear again, except they won't explode immediately. At this moment Oogie will sing the "WOW" part of the song, and he'll have his mouth wide open whenever he sings "WOW". Throw the dices at him when his mouth is open and stay right on the empty spot where the dice was to avoid the explosions. After the third WOW, Oogie will explode and it'll be possible to damage him with Soul Robber.
 
@@ -340,8 +329,7 @@ You're likely to earn this, along with the other ones, if you didn't complete th
 
 ```
 The Seven Holidays King [50]
-Beat the game with an overall "S" ranking on all levels and successfully complete
-both secret chapters on Nightmare Mode
+Beat the game with an overall "S" ranking on all levels and successfully complete both secret chapters on Nightmare Mode
 ```
 `COMPLETION`
 
@@ -349,7 +337,7 @@ To reach an overall S rank, you need to earn all S ranks in each chapter. Not on
 
 You can make this easier to yourself this way: the game keeps track of the highest recorded ranks, and will automatically assign you an overall rank of the chapter based on these recorded ranks, independently by what overall rank you got at chapter completion. This means that you can enter into a chapter and earn just one S rank, then earn the remaining S ranks at your pace, and when you got all the S ranks in said chapter the game will assign you an S rank for that chapter. It is possible to get all the S ranks in one go if you wish, but if some of them result too difficult, i suggest to do them one at a time.
 
-You're also needed to complete both secret chapters in the game to be eligible for S rank. These chapters can only be done in specific chapters and do not have any ranking requirements to them. However any hits or time wasted in these chapters will still be tracked for the ranking of the normal chapter, as you're technically still in that chapter. Because of this, you can't feasibly go for these secret chapters and S ranks at the same time. You can still do these chapters at any time, even after beating the game, so you may as well old off to them until you're done with the chapter itself.
+You're also needed to complete both secret chapters in the game to be eligible for S rank. These chapters can only be done in specific chapters and do not have any ranking requirements to them. However any hits or time wasted in these will still be tracked for the ranking of the normal chapter, as you're technically still in that chapter. Because of this, you can't feasibly go for these secret chapters and S ranks at the same time. You can still do these chapters at any time, so you may as well hold off to them until you're done with the chapter itself.
 
 When everything is done, all you have to do is either go through the credits at the end of the game, or check the journal in Jack's house, to check the game stats and the rankings in the game, earning you this achievement and any other ranking achievement.
 
@@ -532,19 +520,17 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 24 | 30 | 30
 
 **Time**\
-The Trick and Tricks can make you waste some time with their traps. You can defuse them by hitting them far enough to reach them with Soul Robber. Don't even try to dodge them.
+The **Trick and Tricks** can make you waste some time with their traps. You can defuse them by hitting them from far enough to reach with Soul Robber. Don't even try to dodge them.
 
-Shock's fight can be done quickly with a Soul Cycle. If you don't have Blue Souls, make sure to have them before this.
+**Shock**'s fight can be done quickly with **Soul Cycle**. If you don't have **Blue Souls**, make sure to have them before this.
 
-Make sure to have 1000 Souls for the Biscuits also. You can get some souls by going to the left of the lever that deactives the electric gate in the Doctor's Lab, and going over the pipe all the way to the end. This is also a quicker way to get to the bridge.
+Make sure to have 1000 Souls for the **Bone Biscuits** also. You can get some souls by going to the left of the lever that deactives the electric gate in the **Acid Works**. This is also a quicker way to get back to the entrance.
 
 **Combo**\
-Soul Cycle during the Shock's fight will bring you to this amount easily.
+**Soul Cycle** during the **Shock**'s fight will bring you to this amount easily. If for some reason you couldn't do it, the Trick and Treats in the **Acid Works** are also an option, as long as you deal with the **gargoyle** and the **traps**.
 
 **!-Count**\
-Trick and Treats are easy to lock with Taunts, just like with the Skeletons. Just repeatedly mash Taunts until done against them.
-
-Ghosts are sort of difficult to Taunt due to them constantly moving away from you so don't even bother with them.
+Use the **Trick and Treats** in **Acid Works**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248682.png">
 
@@ -562,22 +548,21 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 8 | 10 | 10
 
 **Time**\
-Do not go for the secret chapter, or else it'll be impossible to get an S rank in time.\
-The Sleeping Soup won't give a noticeable time save against the Doctor eitherway.
+Do not go for the secret chapter. It'll make it impossible to reach the time required.
 
-When going to the Lab with a time limit, the stairs will be crowded with Trick and Treats, mechanical teeths and a Guillotine on top of the stairs. Keep your distances from the mechanical teeths and destroy them to not risk it. Guillotine's heads can be deflected with a Soul Spin. Getting hit by the heads can knock you down and waste some time.
+When going for the Lab after destroying the generator, Keep your distances from the **mechanical Teeths** and destroy them. The **guillotine**'s heads can be deflected easily with a Soul Spin.
 
-When reaching the ramp, you can dodge the boulders with a well-timed dodge extended with a change of costume right after, but it still requires tight timing to do so. You should rather just hide from the boulders then trying that.\
+The **boulders** in the ramp can be dodged if you extend it with a costume change, but it would require really close timing to do it right. You're better off hiding from them.
 
 **Combo**\
 You won't have enough time to do combos while going for the door after deactivating the generator.
 
-There's a much better place to do this without any hurry: after the boulders, go to the left and jump onto the spiral you'll find there. Enter the door to get to Igor's Room. In here you'll find Trick and Treats that you can use to do combos.
+You have to use **Igor's Room**, located after the ramp, to the left by jumping to a spiral. There are **Trick and Treats** here that you can use to make combos and !-points.
 
 **Damage**\
-Same thing with time applies here: watchout for the Guillotines, the mechanical teeths and the Trick and Treats.
+Same thing with **time** applies here: watchout for the guillotines, the **mechanical teeths** and the **Trick and Treats**.
 
-Wait out for the boulders in the ramp before moving to be safe.
+Wait out for the **boulders** in the ramp before moving to be safe.
 
 **!-Count**\
 You can't taunt the statues or the guillotines, nor you would have time to do these with the timer while going for the stairs. Your best, maybe only place, is in **Igor's Room** at the end of the ramp.
@@ -766,18 +751,18 @@ There are enemies all around the Residential Area, but consider using the Hidden
 **Damage**\
 There are different parts in this whole area to be careful for.
 
-King Skeletons will be introduced in this Chapter, and they're very annoying to deal with. They can only be hit from behind, and their attacks are rather hard to avoid because of how wide they are. There's only a couple you're obbligated to fight to proceed to the Hidden Place to one of the Vampire Brothers, but at least you'll fight one at a time. 
+King Skeletons will be introduced in this Chapter, and they're very annoying to deal with. They can only be hit from behind, and their attacks are rather hard to avoid because of how wide they are. You're needed to fight a couple of them to proceed to the Vampire Bat in the Hidden Place.
 
-The Scythes at the entrance of Towers of Torment can be dodged, but you need to time it right.
+The Scythes at the entrance of **Towers of Torment** can be dodged, but you need to time it right.
 
-In the Towers of Torment, up where you should find the second Vampire Brother, a fishbone will appear sometimes and it can caught you off guard if not careful.
+In the Towers of Torment, up where you should find the second Vampire Brother, a fishbone will appear sometimes. Wait for it to appear before moving.
 
-When you get out the Hidden Place with a Vampire Brother inside, you'll then need to drop down from the platform to go back to the main area of the Sewage Slums. Down there are a bunch of hidden enemies and a gargoyle that are actually very dangerous to deal with. Drop a Re-possession present and take care of them from a safe distance.
+When you get out the Hidden Place with the Vampire Bat inside, you'll need to drop down from the platform to go back to the main area of the **Sewage Slums**. Down there are a bunch of hidden enemies and a gargoyle you need to watchout for.
 
 **!-Count**\
-Use the Orc Skeletons in Hidden Place 10, or just about any enemy that'll appear in the Sewage Slums.
+Either the enemies that can appear in the Hidden Place with the Vampire Bat, or the hidden place outside are a good choice.
 
-Do note that you actually lose !-points in this chapter if you scare away the Vampire Brothers by running at them. Actually, they can also be scared if you are near, not really consistent from what i can tell. I highly suggest to go for the !-Count last to not waste time because of them.
+Do note that you actually lose !-points in this chapter if you scare away the Vampire Brothers by running at them. Actually, they can also be scared if you are near. Not really consistent from what i can tell. I highly suggest to go for the !-Count last to not waste time because of them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248689.png">
 
@@ -795,9 +780,9 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 8 | 10 | 10
 
 **Time**\
-You can put the Mayor's Keys in their corresponding placement even if enemies are around.
+You can put the **Mayor's House Keys Pieces** in their corresponding slots even if enemies are around.
 
-All of the enemies can be skipped, except for one that is in a big platform with some Skeletons and Heat Skeletons blocking you from using a spiral. You need to defeat them to proceed, but by that point you'll be near the end of the chapter.
+All of the enemies can be skipped, except in one area that is in a big platform with some Skeletons and Heat Skeletons blocking you from using a spiral. You need to defeat them to proceed, but by that point you'll be near the end of the chapter.
 
 You most likely won't have enough time to go for the Golden Pumpkin Here because of how long it may take to get to it.
 
@@ -807,10 +792,10 @@ You can use about any enemy you'll find in this chapter. Even the hidden enemies
 **Damage**\
 Do mind the hidden enemies found at the entrance. They are all placed in such a tiny area that makes it difficult to go through without getting hit. Reveal with Re-possession presents from a far and patiently take care of them.
 
-The rest of the enemies in the Mayour's House can be avoided (except for the obbligatory one), but can tend to land a hit if you don't pay attention to them.
+The rest of the enemies in the Mayor's House can be avoided (except for the obbligatory one), but can tend to land a hit if you don't pay attention to them.
 
 **!-Count**\
-You'll get these with the hidden enemies. Throw the Re-possession presents far enough until you get enough points.
+You can get these with the hidden enemies. Preferably with the Re-possession presents.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248690.png">
 
@@ -828,21 +813,19 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 52 | 65 | 65
 
 **Time**\
-You do not want to be hit either by the kids or by their traps to make it in time.
+You should go for the faster method against them. Destroy the bathtub at the endge of the arena, use the **beartraps** to help you lock it in place for a bit. When all 3 of them get off the tub after getting destroyed, use Fire Bombs to take away a good chunk of their health. Wait for them to star getting up before using another Fire Bomb.
 
-Destroy the bathtub at the endge of the arena, use the beartraps to help you lock it in place for a bit. When all 3 of them get off the tub after getting destroyed, use Fire Bombs to take away a good chunk of their health. Wait for them to star getting up before using another Fire Bomb.
+If that doesn't work, try to group 2 of them together and blast them with Fire Bombs.
 
-Make sure to collect notes to finish them off with quickly.
+Make sure to also collect notes to finish them off quickly.
 
 **Combo**\
 You'll reach this amount with Dance Mode.
 
 **Damage**\
-This boss fight is very troublesome to do without getting hit.
+Wait out for them throwing their traps. They can even throw two in succession if they can.
 
-First phase has these traps that they can even throw 2 as the same time that requires being careful.
-
-For the second phase, either go for the strategy written in the time part, or at least make sure to keep Shock occupied. Fire Bomb does make them fly up in the air, so do opt to use it if you can hit at least 2 of them.
+For the second phase, the strategy written in the time part makes sure that they won't be able to attack you. If not, make sure to at least keep Shock occupied. The other two are at least more bearable to deal with theri attacks.
 
 **!-Count**\
 You'll also reach this amount with Dance Mode.
@@ -1394,7 +1377,7 @@ Get a Full Combo in the dance against Mega Oogie on Nightmare Mode
 ```
 `COMPLETION` `CHALLENGE`
 
-This dance also has that same sequence as the earlier Oogie Boogie boss fight, but in here it is way harder than that. More specifically, the last 2 parts of the dance can caught you off guard if you're not ready.
+This dance also has that same sequence as the earlier Oogie Boogie boss fight, but in here it is way harder than that. More specifically, the last 2 parts of the dance can take you off guard if you're not ready.
 
 ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56) ![DOWN](https://github.com/RetroAchievements/guides/assets/133049176/3b01f54c-4876-42d5-9306-036e8c4c9086) ![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/ceb4bcd7-1029-4118-a74e-5f2f5989d65b)\
 ![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/ceb4bcd7-1029-4118-a74e-5f2f5989d65b) ![UP](https://github.com/RetroAchievements/guides/assets/133049176/a2c8f9e9-af0d-4d2f-8b9a-395c9a5bdd2d) ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56)\
@@ -1453,7 +1436,7 @@ Defeat Mega Oogie 1st Phase without using the Pumpkin King Costume
 ```
 `CHALLENGE`
 
-You'll have to rely entirely on Soul Robber and your ability to survive against all of his attacks. Remember the tips presented in **You're King Of Nothing!**, and to use your Crystal Bottles if needed.
+You'll have to rely entirely on Soul Robber and to consistently survive against all of his attacks. You can also use your Crystal Bottles to replenish any health lost when needed.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248720.png">
 
@@ -1464,7 +1447,7 @@ Defeat all monsters in Hidden Place 1 in Chapter 12
 
 This figurine can only be found from Chapter 12 and later. Reaching this place earlier than that will just award you Souls.
 
-To get to **Hidden Place 1**, you have to enter into the manhole found close to the fountain in the **Fountain Area**.
+To get to **Hidden Place 1**, you have to enter into the manhole found close to the fountain in the **Fountain Area**, the same one you entered in Chapter 2.
 
 Defeating all the enemies will earn you a **Heat Skeleton figurine**.
 
@@ -1486,7 +1469,7 @@ Trololololol [5]
 Defeat all monsters in Hidden Place 5
 ```
 
-Follow the path behind the tree in the **Tomb of Tears**. Get past the statues by destroying them with the pumpkins. Follow the path and when you reach an open area, go inside an open tomb you should find to the right full of vines.
+Follow the path behind the tree in the **Tomb of Tears**. Get past the statues by destroying them with the pumpkins. Follow the path and when you reach an open area, go inside the open tomb you should find to the right full of vines.
 
 The first time you defeat all the enemies you'll be rewarded with a **Crystal Skull**. Defeating them again for the second time will reward you with a **Troll Skeleton Figurine**.
 
@@ -1497,7 +1480,7 @@ Spooky Azure Skeletons [5]
 Defeat all monsters in Hidden Place 6
 ```
 
-Get to the **Old Graveyard**. Proceed until you pass through the statues that spit fire. Latch on a spiral to the north you should find there. Ignite the spider web in front of the entrance of the tomb with your Pumpkin King Costume and enter the **Hidden Place 6**.
+Get to the **Old Graveyard**. After passing the statues that spit fire, latch on the spiral to the north you should find there. Ignite the spider web in front of the entrance of the tomb with your Pumpkin King Costume and enter the **Hidden Place 6**.
 
 Defeating all the enemies will earn you a **Blue Skeleton figurine**.
 
@@ -1508,7 +1491,7 @@ Spooktacular Phantom [5]
 Defeat all monsters in Hidden Place 8
 ```
 
-Right when you enter Barrel's Maze in the Pumpkin Patch, follow the right side of the area until you find a rock that can be broken. The entrance to Hidden Place 8 is behind this rock.
+Right when you enter **Barrel's Maze**, go forward until you find a rock that can be broken to the right. The entrance to **Hidden Place 8** is behind this rock.
 
 Defeating all the enemies will earn you a **Halloween Ghost figurine**.
 
@@ -1519,9 +1502,9 @@ Tyrant Frame [5]
 Defeat all monsters in Hidden Place 10
 ```
 
-The figurine in here can only be earned from **Chapter 14** and later.
+The figurine in here can only be earned from Chapter 14 and later.
 
-At the entrance of the **Towers of Torment**, follow the path and when it diverges go straight, then go down the pit to the **Sewer Slums**. Go south, destroy the wooden planks and go up the stairs. Jump to the spiral nearby and then jump to the spiral to the north (take care of the enemies if they appear). Then just get into the entrance in front to get to **Hidden Place 10**.
+At the **Sewer Slums**, go south where the wooden planks are, destroy them and go up the stairs. Jump to the spiral nearby and then jump to the spiral to the north (take care of the enemies if they appear). Then just get into the entrance in front to get to **Hidden Place 10**.
 
 Defeating all the enemies will earn you a **Orc Skeleton figurine**.
 
@@ -1532,7 +1515,7 @@ Dazzling Arthropod [5]
 Defeat all monsters in Hidden Place 16
 ```
 
-Go to **Horror Hill**. Proceed through the path to the left until you find a well and interact with it. Destroy all the statues by throwing the ghosts at them. Destroying all the statues will reveal an entrance to the right that takes you to **Hidden Place 16**.
+Go to **Horror Hill**. Proceed through the road ahead until you find a well you can interact with. Reaching the bottom, you'll find some statues that you'll need to destroy by throwing the ghosts at them. Destroying all of them will reveal the entrance to **Hidden Place 16** to the right.
 
 Defeat all the enemies will earn you the **King Skeleton figurine**.
 
@@ -1543,9 +1526,9 @@ Ghostrick Or Treat [5]
 Defeat all monsters in Hidden Place 17
 ```
 
-In **Xmas Tree Plaza**, **Hidden Place 17** is in the Green Elf House, the same one you're needed to enter in Chapter 22 to get one of the decorations. Light up the lamps in front of the house at the same time with Fire Bomb to gain access.
+In **Xmas Tree Plaza**, reach the **Green Elf House**, the one near the carousel, the same one you're needed to enter in Chapter 22 to get the **Blue Ornament**. Light up the lamps in front of the house at the same time with Fire Bomb to gain access.
 
-Defeating the enemies again after getting the **Green Ornament** will earn you the **Trick and Treat** figurine.
+Defeating the enemies again after getting the **Blue Ornament** will earn you the **Trick and Treat** figurine.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248746.png">
 
@@ -1627,13 +1610,13 @@ Get all the Golden Pumpkins
 There are 10 Golden Pumpkins throughout the game.
 
 1. In front of the **Town Hall**, latch on the spiral above the door and enter the hole you'll find on top to get to **Hidden Place 2**. Defeat all the enemies the first Golden Pumpkin.
-2. Get a perfect score in the **Corpse Kid Quiz**. Be warned: do not get the perfect score the first time you take the quiz in **Chapter 6**, or you'll be locked out of the Golden Pumpkin.
+2. Get a perfect score in the **Corpse Kid Quiz**. Be warned: do not get the perfect score the first time you take the quiz in Chapter 6, or you'll be locked out of the Golden Pumpkin.
 3. In one of the branches of the big tree in the **Tomb of Tears**. To the right of the tree, use the spiral further back, then jump across the other spirals to reach it.
-4. In the bottom floor of the **Big Pumpkin Head**, in which you start at **Chapter 12**. perform a triple jump to get to the Golden Pumpkin.
+4. In the bottom floor of the **Big Pumpkin Head**, in which you start at Chapter 12. perform a triple jump to get to the Golden Pumpkin.
 5. At the **Mayor's House**, right where the Golden Pumpkin is visible, go through the door and continue forward until you get outside. Go south instead and continue through this path. Jump onto the spiral at the end to get to the Golden Pumpkin.
-6. In the **Magma Maze**, at the start of **Chapter 16**, progress through the level until you see a big skull with a spiral on its nose you can latch into. You'll enter **Hidden Place 12**, where you can find a Golden Pumpkin after defeating all the enemies.
+6. At the start of the **Magma Maze**, progress through the level until you see a **big skull** with a spiral on its nose you can latch into. You'll enter **Hidden Place 12**, where you can find a Golden Pumpkin after defeating all the enemies.
 7. In **Spiral Hill**, at the entrance go to the left to find a gate with an handle. Crank the handle until it's open to get in **Hidden Place 14**. Defeat all the enemies and you'll earn a Golden Pumpkin.
-8. This one is in the **Hinterlands**, so pay attention to where to go: at the entrance of this area, go north, then north-east of Mr. Hyde. You should see an entrance in front of you. Go in front of it, then go all the way right into a tiny path. Destroy all the traps in this area to get the Golden Pumpkin.
+8. This one is in the **Hinterlands**, so pay attention to where to go: at the entrance of this area, go north, then north-east of Mr. Hyde. You should see an entrance in front of you. Go in front of it, then go all the way right to a tiny path. You'll reach an area full of guillotines and gargoyles. Destroy all of them or earn the Golden Pumpkin.
 9. Can be bought from the **Witches' Shop** for 7.500 Souls.
 10. After buying the first Golden Pumpkin in the **Witches' Shop**, another one will be available to be bought for 15.000 Souls.
 
@@ -1663,7 +1646,7 @@ For the other 2 Crystal Bottles, you need to exchange all 8 Crystal Skulls you c
 5. In the **Runaway Ramp**, from Chapter 8 onwards. Go through the door that you should find in the ramp a bit before the elevator to the **Nightmare Lab**, that that was barred at first. You'll be in **Sally's Room**, and just like with **Igor's Room**, you'll find the Crystal Skull right here.
 6. In the **Sewer Slums**, where the wooden planks are located, look for a breakable wall to the left. Break the wall and go through the entrance to get to **Hidden Place 11**, where you'll find a **Crystal Skull**.
 7. In the **Magma Maze**, progressing through the area you should see the **Crystal Skull** in an unreachable area. Go back to the red moving platform and when possible move to the other platform that is held by a skeleton. Latch on the spiral on top to get to the **Crystal Skull**.
-8. In **Xmas Tree Plaza**, it's located in the **Hidden Place 18**, where you have to get the **Candles** for **Chapter 22**. At the entrance of this area, go behind the building to the left and latch on the spiral to get on top of the building. Drop on top of the big present behind the train and wait until you see a spiral. Latch on this spiral to get to the **Hidden Place 18**. If you're in **Chapter 22**, you'll need to re-enter it after getting the **Candles** to get the **Crystal Skull**.
+8. In **Xmas Tree Plaza**, it's located in the **Hidden Place 18**, where you have to get the **Candles** for Chapter 22. At the entrance of this area, go behind the building to the left and latch on the spiral to get on top of the building. Drop on top of the big present behind the train and wait until you see a spiral. Latch on this spiral to get to the **Hidden Place 18**. If you're in Chapter 22, you'll need to re-enter it after getting the **Candles** to get the **Crystal Skull**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248752.png">
 
