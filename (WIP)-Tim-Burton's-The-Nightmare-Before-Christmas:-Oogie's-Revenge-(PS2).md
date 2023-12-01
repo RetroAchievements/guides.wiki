@@ -21,9 +21,9 @@ The game released in 2005 for PS2 and XBOX, developed by **CAPCOM**, and it prop
 
 The game takes place some time after the events of the film. **Jack Skellington**, yet again, found the latest Halloween celebration boring. Seeking for ideas, he goes to **Doctor Finkelstein** for advice in how to make Halloween more scary and. The Doctor gives him his newest creation: **SOUL ROBBER!** A green slime that acts like a whip, even capable of grabbing stuff with ease. Jack decides to leave Halloween Town with the Doctor's gift in search for new ideas, and leaves the Doctor in charge of the town. But **Lock**, **Shock**, and **Barrel** took this opportunity to stitch back together **Oogie Boogie**. He then began to plot his revenge against Halloween Town, but not only that - he also plans to take over all the other holidays, to become the "**Seven Holidays King**". When Jack comes back to his Town, he notices that something was off in his town, and that the new inhabitants are not exactly friendly towards him.
 
-⚠️**BEFORE STARTING**⚠️
-The only supported version of the game is the **European version**.
-When playing this version, the game will ask you at what refresh rate, or video mode, to play the game. Only the **60hz** option is supported by this achievement set.
+⚠️**BEFORE STARTING**⚠️\
+The only supported version of the game is the **European version**.\
+When playing this version, the game will ask you at what refresh rate, or video mode, to play the game. Only the **60hz** option is supported by this achievement set.\
 Make sure to select this option to make all achievements possible to unlock.
 
 # General Information
