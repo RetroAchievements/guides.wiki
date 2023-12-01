@@ -162,7 +162,7 @@ Defeat Oogie Boogie's Shadow and recover the Halloween Door
 
 He always moves to the right, then to the left, no matter in what side of the arena he's on. You can position yourself in his path to make the most damage.
 
-His dice throw attack is tied to the **music**. It is possible to know exactly when he'll attack to let you land more hits. Though when he does this attack, he'll also does a pirouette that can actually damage you, so you have to not be too close to him or dodge in time.
+His dice throw attack is tied to the **music**. It is possible to know exactly when he'll attack to let you land more hits. Though when he does this attack, he also does a pirouette that can actually damage you, so you have to not be too close to him or dodge in time.
 
 After he has thrown 3 dices, the fight will be in the "WOW" part of the song, which is when he'll attack with the big dices. Even here this attack is tied to the music: when he sings the third "WOW", the dices will start to fall on you. You can dodge them or just simply continue to walk to avoid them.
 
@@ -174,11 +174,13 @@ Defeat the Mega Spider and recover the Valentine's Day Door
 ```
 `PROGRESSION`
 
-The fight will be mainly about hitting the **weakspot** on its back. If you hit its weakspot, or also finishing the Dance Mode successfully, it'll disappear to make tiny spiders appear. Best way to deal with them is by doing a charged up normal Soul Robber combo followed immediately by a Soul Spin. This will hit the majority of the spiders while also bringing them more towards you. This is also especially powerful with a **Soul Robber Lvl 2**.
+The fight will be mainly about hitting the **weakspot** on its back. If you hit its weakspot, or also finishing the Dance Mode successfully, it'll disappear to make tiny spiders appear. Best way to deal with them is by doing a charged up normal Soul Robber combo followed immediately by a Soul Spin. This will hit the majority of the spiders while also bringing them more towards you.
 
-The **spiderwebs** won't deal damage, but will bind you to leave you open for any of its other attacks. You can bait these attacks by standing on each of its sides and dodging at the right time. It will also make its weakspot exposed to an attack, if you're fast enough to reach it. This attack changes when the at half health by shooting 3 spiderwebs instead of 1. You have to either wait for an opportunity at a distance or trying to dodge each of the spiderwebs.
+Its cobwebs are the most likely attack it'll do when you're close to it. If these attacks miss, they'll hit the ground and make it sticky. Moving into the webs on the ground won't damage you, but will block you there open for an attack. When at half health, it'll start to shoot three spiderwebs instead. 
 
-The **charge** and **jump** attack can take you off-guard if you're positioned too close to the spider, especially becoming faster as his health drops. Standing on its sides should give you at least some time to reach due to the spider needing to turn itself towards you to attack. These attacks do make his weakspot easier to hit.
+He can occasionaly perform a **charge** or a **jump** attack, more likely if you're far away from it. These attacks can give you a good opportunity to hit its weakspot. 
+
+You can react to its attacks more easily by standing on either the left or right side. It'll always have to turn itself in your direction in order to attack you and that will give you enough time to see when to dodge its attacks.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248515.png">
 
@@ -188,9 +190,9 @@ Defeat Dr. Finkelstein and recover the St Patrick's Day Door
 ```
 `PROGRESSION`
 
-The only way to damage him is to throw the **pieces of brain** at him while his head is open. One way to open his head is to grab him from behind repeatedly until its head opens. Best moment to do this is right when his inventions stop moving. Throw the pieces of brain right in front of him to damage him. If you're not confident with this, then collect the notes by destroying its inventions and perform a dance successfully to open his head. Trying to open his head does also give a bit of notes too.
+The only way to damage him is to throw the **pieces of brain** right in front of him while his head is open. One way to open his head is to grab him from behind repeatedly until its head opens. Best moment to do this is right when his inventions stop moving. Another way is to collect the notes by destroying its inventions, than perform a successful Dance Mode to make his head open. Trying to open his head does also give some notes too.
 
-He attacks in order, starting with the **turrets**. The turrets can be avoided by standing a bit further away from them, enough distance so you'll hit them with Soul Robber. After the turrets, the **blades** will appear. They require some time to get ready giving you time to destroy at least one of them. When active, keep your distance or dodge them as you destroy them. After the blades the **turrets** will appear again. At this point, if you destroyed his inventions you should have enough notes to enter Dance Mode. If not, he'll do one last attack with the **electric pillar** that shoots lightning that follows you around. Move around and don't stop. After this attack he repeats the whole sequence.
+He attacks in order, starting with the **turrets**. The turrets can be avoided by standing a bit further away from them, enough distance so you'll hit them with Soul Robber. After the turrets, the **blades** will appear. They require some time to get ready giving you time to destroy at least one of them. When active, keep your distance or dodge them as you destroy them. After the blades the **turrets** will appear again. At this point, if you destroyed his inventions you should have enough notes to enter Dance Mode. If not, he'll do one last attack with the **electric pillar** that shoots lightning when charged. When you see a red spark, dodge the attack. After this attack he repeats the whole sequence.
 
 If you start the boss fight with the **Sleeping Soup** in your inventory, gotten from the secret chapter in chapter 7, the doctor will be asleep, open for one free hit. This doesn't work on **Nightmare Mode** however.
 
@@ -204,7 +206,9 @@ Defeat Barrel and his Army of Skeletons and recover the Thanksgiving Door
 
 **Barrel** will always run away from you while sending Skeletons in your way. He also does attack by shooting you if far enough from you.
 
-You can easily defeat him with a few Soul Spins powered up with Blue Souls, but you do need him to stand still. You can stunlock him by taunting, then immediately follow it up with Soul Spin and repeat. Or hit him while he jumps to make him fall and open for a hit.
+A good opportunity to hit him is when he jumps. If hitten while in the air he'll fall, and that will give you an opportunity to damage him.
+
+You can also stun lock him by taunting him. After a taunt, perform a Soul Spin to deal damage, then a taunt right to keep him in place. Repeat this until he's defeated.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248517.png">
 
@@ -214,10 +218,13 @@ Defeat Lock, Shock and Barrel and recover the Independence Day Door
 ```
 `PROGRESSION`
 
-Throw the **bear traps** and **exploding pumpkins** back at them. **Bear traps** will also bind them in place for easier hits, but they'll still be able to attack you.\
-When the bathtub is destroyed, all three will get off to attack you. Of the three, **Shock** is the most dangerous, as she can summon statues that will circle around you blocking your movement an leaving you open for attacks from the other two. **Lock** and **Barrel** fight the same as like their other fights. **Lock** will try to plunge onto you from high above with a shadow that will tell you when to dodge his attack. **Barrel** will shoot at you from afar. If you don't have a view of them, they always shout their attack when they're ready.
+Throw the **bear traps** and **exploding pumpkins** back at them. **Bear traps** will also bind them in place for easier hits, but they'll still be able to attack you.
 
-One very effective way to defeat them is to first destroy their bathtub right at the edge of the arena so the three of them won't get off far away from each other. Immediately when they get off use Fire Bomb to blast all three of them at once up high in the air. When they fall down, wait for them to try to get up before using Fire Bomb again to hit them. You can do this for as many Red Souls as you can, but remember to collect the **notes** to finish them off faster. If it fails, try to at least keep **Shock** occupied while keeping a look for the other two's whereabouts and use Fire Bombs when you're sure to hit more than 1 of them.
+When the bathtub is destroyed, all three will get off to attack you. Of the three, **Shock** is the most dangerous, as she can summon statues that will circle around you blocking your movement an leaving you open for attacks from the other two. **Lock** and **Barrel** fight the same as like their other fights. **Lock** will try to plunge onto you from high above with a shadow that will tell you when to dodge his attack. **Barrel** will shoot at you from afar.
+
+One very effective way to defeat them is to first destroy their bathtub right at the edge of the arena so the three of them won't get off far away from each other. Immediately when they get off use Fire Bomb to blast all three of them at once up high in the air. When they fall down, wait for them to try to get up before using Fire Bomb again to hit them. You can do this for as many Red Souls as you can, but remember to collect the **notes** to finish them off faster.
+
+A more normal way is to try to go after **Shock**, while dodging the other two's attacks. If at least two end up grouped up together, use your Fire Bomb to hit them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248518.png">
 
@@ -227,13 +234,15 @@ Defeat Oogie Boogie and recover the Easter Door
 ```
 `PROGRESSION`
 
-Stay close to the **central platform** and destroy the **cards** immediately as they appear. Get away from the platform after destroying one of them or you'll get hit by the blades of the central platform.
+Stay close to the **central platform** and destroy the **cards** immediately as they appear. If you destroyed one, move towards the empty space to avoid the blades that'll soon come out from the central platform.
 
 The **gunners** can be destroyed and if done so will damage Oogie Boogie for a bit of damage. You can either go for them, or just go to the opposite side of the arena to not get hit.
 
-After the gunners, the cards will appear again, minus the one you've destroyed earlier. After these, **exploding dices** will appear that need to be thrown away immediately or they'll explode in your face.
+After the gunners, the cards will appear again, minus the one you've destroyed earlier. Then the **exploding dices** will appear that need to be thrown away immediately or they'll explode in your face.
 
 The exploding dices will appear again, except they won't explode immediately. At this moment Oogie will sing the "WOW" part of the song, and he'll have his mouth wide open whenever he sings "WOW". Throw the dices at him when his mouth is open and stay right on the empty spot where the dice was to avoid the explosions. After the third WOW, Oogie will explode and it'll be possible to damage him with Soul Robber.
+
+After this part, the gunners and the exploding dices will appear again. Then the whole sequence repeats from the start.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248519.png">
 
@@ -245,7 +254,7 @@ Defeat the Fire King and Ice King Skeletons and recover the Christmas Door
 
 Both the Fire King Skeleton and the Ice King Skeleton are basically bigger King Skeletons, so just like them the best way to defeat them is to attack them from behind.
 
-Ice King Skeleton will go down very easily via Fire Bombs. Don't use them against the Fire King Skeleton or it'll heal from them.
+Ice King Skeleton can go down very easily via Fire Bombs. Don't use them against the Fire King Skeleton or it'll heal from them.
 
 When either of them turns dark, use Santa Jack's Re-Possession present to turn them back to normal.
 
@@ -275,7 +284,7 @@ You can hit his feet to make him fall (get away from where he falls!). This make
 
 You can also get on the upper part of the arena and make him come closer to the gas leaks. When close, light them up with any attack from the Pumpkin King Costume for a good amount of damage. The gas leaks will reappear after a while.
 
-He always makes a sound when ready to attack. If he's close, he'll try to smack you. It requires a precise dodge timing to dodge it, but you can also try to walk away from him if he tries. Another attack is him throwing up objects at you. It's sort of difficult to dodge this one because of how fast they'll fly at you. You'll have more possibility to dodge its attack the further away you're from him. You can also drop down the arena or get in the upper floor to make him stop the attack while he's executing it.
+He always growls when ready to attack. If he's close, he'll try to smack you. It requires a precise dodge timing to dodge it, but you can also try to walk away from him if he tries. Another attack is him throwing up objects at you. It's sort of difficult to dodge this one because of how fast they'll fly at you. You'll have more possibility to dodge its attack the further away you're from him. You can also drop down the arena or get in the upper floor to make him stop the attack while he's executing it.
 
 After the fight, you'll transition into Dance Mode. This one is the hardest in the game, and anytime you miss a button you'll lose health. The last parts of the song are hard to do correctly, so they'll most likely cost you some health. As long as you have enough health to go through this, you'll be fine.
 
@@ -1160,9 +1169,11 @@ Defeat Oogie's Boogie's Shadow without taking damage on Nightmare Mode
 ```
 `CHALLENGE`
 
-Remember that the twirl he does when he throw the dices also damages you, so don't stay too close to him. His big dices are not a problem if you just run in one direction to avoid them.
+He will throw his dices always in rhythm with the music. The first time is after he says "Pumpkin King", the second is a bit after Jack says "Just who do you think you are?", and the third time is after Jack says "I'm fixing everything". You can also dodge these dices by just moving out of the way. Do not stand too close to him whenever he throws his dices or he'll hit you with his twirl.
 
-If the Halloween Ghosts get to close to you, prioritize defeating them first.
+His big dices are not a problem if you just continue to run in one direction to avoid them.
+
+If the Halloween Ghosts get to close to you, you can Soul Spin to take care of them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248730.png">
 
@@ -1196,9 +1207,9 @@ Defeat the Mega Spider without taking damage on Nightmare Mode
 ```
 `CHALLENGE`
 
-You can't really speed-up this fight that much so be patient on this one.
+Stay at any side to bait its attacks. Dodge the cobwebs as soon as he's about to shoot them and go for the weakspot. If it'll shoot three, he'll shoot two in quick succession, then a bit of a pause before shooting the third one. The third one should give a possibility to make it position in a way to expose its weakspot.
 
-Remember to keep a safe distance to give you enough distance to see what attack it'll do, and to stay on any of its sides to bait its spiderweb and get to its weakspot. When it'll start to shoot 3 spiderwebs, dodge the first 2, then put yourself in any of its side to do the strategy again.
+Another way to deal with this fight is to stand far away from it and wait for it to do either the charge or the jump attack. Then dodge them and quickly hit its weakspot.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248715.png">
 
@@ -1231,9 +1242,13 @@ Defeat Dr. Finkelstein without taking damage on Nightmare Mode
 ```
 `CHALLENGE`
 
-Don't even think about doing this the quick way. If you don't know what you're doing, you're likely to be shot by the turrets or be hit by the blades.
+Don't even think about doing this the "quick way" if you don't know what you're doing. You're likely to be shot by the turrets or be hit by the blades. You are much safer to just collect notes and rely on Dance Mode to have his head open. Do try to open his head to get some notes from it.
 
-To be as safe as possible, just build up the notes meter and rely on Dance Mode to have his head open. You of course need to gather as many notes as possible, so don't forget to try to open his head for some notes.
+Turrets can be safely destroyed by standing far away from them right in front. Their shots won't reach you immediately right away. If you go to another turret right after however, you'll be blasted immediately. If this happens, move to the edge of the arena and dodge their shots.
+
+When the blades appear, you can hit them as soon as they appear. When they start to move, stay on the empty spaces between them. WHen they stop, immediately stand on a corner for the turrets.
+
+If the electric pillar appears, when it starts to emit a red spark, get ready to dodge the electricity in time.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248714.png">
 
@@ -1268,9 +1283,9 @@ Defeat Lock, Shock and Barrel without taking damage on Nightmare Mode
 ```
 `CHALLENGE`
 
-Watchout for the exploding pumpkins and hit their bathtub as hard as you can, while making sure you do so right at the edge of the arena so that they'll be close to each other when they get off to be hit easily by a Fire Bomb.
+Dodge or Soul Spin the pumpkins to evade or redirect them. Use Blue Soul to make this phase shorter.
 
-You need to lock them down with Fire Bombs to not have any issues in the second phase. It is much better if you have your Pumpkin King costume to level 3 so you have more Red Souls to use on them. Use Fire Bomb, wait for them to fall on the ground, then wait for them to get up and use Fire Bomb, then repeat. Try to also collect the notes that they'll drop to finish them off quicker. You should need to drop them to 1/3 to finish them with a Dance Mode.
+For the second phase, try to go for the method to locking them all down in a corner with Fire Bombs. This way they won't be able to to anything, and you can get notes to finish them off with Dance Mode (you need to drop them to at least 1/3 of their health to finish them). If you are unable to do so, your best bet is still to go after Shock and dodging Lock and Barrel's attacks as best as you can while hitting her. Do go for a Fire Bomb if two of them are near eachoter.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248716.png">
 
@@ -1315,11 +1330,11 @@ Defeat Oogie Boogie without taking damage on Nightmare Mode
 ```
 `CHALLENGE`
 
-Be quick when destroying the cards. Level 3 Soul Robber full combo is enough to destroy them quickly. It will also move you forward a bit, so keep this in mind when moving away from the central platform.
+Be quick with the cards, and remember to position yourself correctly. If you have Soul Robber Lvl 3, be close to the central platform, then when you destroy one of the cards move slightly towards the empty space, enough to avoid the blades from the central platform. Ironically, the third and fourth hit of Soul Robber will move you forward slightly, so keep that in mind.
 
-Avoid the gunners. They're not worth it for how little they contribute and how risky they are.
+Seriously, avoid the gunners. They're not worth your time and energy.
 
-For the exploding dices, you should throw 2 of them at Oogie Boogie to give yourself much more safe space from the explosions. They won't deal extra damage to him, but better safe than sorry.
+For the exploding dices, you should throw two of them at Oogie Boogie to give yourself much more safe space from the explosions. They won't deal extra damage to him, but better safe than sorry.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248713.png">
 
@@ -1426,7 +1441,7 @@ Get a Pumpkin King Combo Rank for the first time [Dances don't count]
 
 Perform a total combo of 150 without breaking it to reach **Pumpkin King** combo rank.
 
-You'll have many opportunities to do this, but the easiest to do this is in Chapter 3. Continue until you're trapped in an arena fight with Shock. Perform Soul Cycle, and keep it going using Blue Souls before the Soul Robber becomes red (sometimes the enemies drop a Blue Soul too). When you run out of Blue Souls, keep the combo going by either hitting the enemies with a normal attack or with Soul Spin.
+You'll have many opportunities to do this, but the easiest to do this is in Chapter 3. During the Lock's Fight, perform Soul Cycle, and keep it going using Blue Souls before the Soul Robber becomes red (sometimes the enemies drop a Blue Soul too). This will guarantee you to reach the Pumpkin King combo rank.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248719.png">
 
@@ -1436,7 +1451,7 @@ Defeat Mega Oogie 1st Phase without using the Pumpkin King Costume
 ```
 `CHALLENGE`
 
-You'll have to rely entirely on Soul Robber and to consistently survive against all of his attacks. You can also use your Crystal Bottles to replenish any health lost when needed.
+Without the Pumpkin King power, this fight will require quite the patience. You'll have to rely entirely on Soul Robber and to consistently survive against all of his attacks. You can also use your Crystal Bottles to replenish any health lost when needed.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248720.png">
 
