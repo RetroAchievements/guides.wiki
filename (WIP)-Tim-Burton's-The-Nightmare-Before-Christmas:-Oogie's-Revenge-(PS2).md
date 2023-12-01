@@ -950,18 +950,18 @@ Use the map and memorize what path to take.
 
 The fastest path is the following: Halloween Door > Independence Day Door > St. Patrick's Day Door > Valentine Door > Easter Door & Thanksgiving Door.
 
-As for the trials:\
-Halloween Door: Use Scared Stiff to the hidden enemies to the right to block the King Ghosts and defeat them easily.\
-Thanksgiving Door: Use Soul Cycle to defeat all the enemies as fast as possible.\
-Valentine Door & Easter Door: Use Fire Bombs to take out the King Skeletons faster.
+As for the Oogie Door's trials:\
+**Halloween Door**: Use Scared Stiff to the hidden enemies to the right to block the King Ghosts and defeat them easily.\
+**Thanksgiving Door**: Use Soul Cycle to defeat all the enemies as fast as possible.\
+**Valentine Door** & **Easter Door**: Use Fire Bombs to take out the King Skeletons faster.
 
 When done, return to Spiral Hill to substitute the doors.
 
 **Combo**\
-You'll have enough enemies during the Thanksgiving Oogie Door trial to get to this number. You won't be able to reach this number before going through all your Blue Souls with Soul Cycle, so you may need to get combos via normal combos or Soul Spins.
+You'll have enough enemies during the Thanksgiving Oogie Door trial to get to this number. You won't be able to reach this number before going through all your Blue Souls with Soul Cycle, so you may need to get combos the normal way.
 
 **Damage**\
-Any of the trials are risky enough to get hit, even more against the King Skeletons. If you follow what is written in the Time part, it should be less likely to be damaged.
+Any of the trials are risky enough to get hit, even more against the King Skeletons. If you follow what is written in the Time part, it should make it likely to be damaged.
 
 **!-Count**\
 The three skeletons outside of the Valentine's Door area are a good choice to get !-points. You won't be able to get this during the trials due to the risk of failing them.
@@ -992,7 +992,7 @@ It's much better to try this when one of them is defeated (most likely Ice King 
 Try to hit them from behind with normal combos. Keep a bit of distance and always stay behind them. You can also hit them when they growl, but that also means that they're about to attack.
 
 **Damage**\
-Hitting both of them with Fire Bomb will make it safe to take down Ice King Skeleton, sinc FIre King Skeleton will be unable to act. Unfortunately you'll have to defeat Fire King Skeleton by hitting its back. Be careful when it growls and keep a bit of distance while attacking.
+Hitting both of them with Fire Bomb will make it safe to take down Ice King Skeleton, since Fire King Skeleton will be unable to act. Unfortunately you'll have to defeat Fire King Skeleton by hitting its back. Be careful when it growls and keep a bit of distance while attacking.
 
 **!-Count**\
 They can be taunted, but it's too dangerous against them. Use your presents instead to be more safe. You'll need to use them anyway if they turn dark, you you won't be able to damage them.
@@ -1013,7 +1013,7 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 5 | 5 | 5
 
 **Time**\
-All you have to do is go back to Hinterlands and put back the Halloween Door, the Valentine Door, the Thanksgiving Door, and the Easter Door to the area where they belong. Then go to the now accessible Seven Holidays area to return the Christmas Door to its place.
+All you have to do is go back to Hinterlands and put back the **Halloween Door**, the **Valentine Door**, the **Thanksgiving Door**, and the **Easter Door** to the area where they belong. Then go to the now accessible **Seven Holidays** area to return the **Christmas Door** to its place.
 
 <p align="center">
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/f38ef862-0f56-463e-b3c3-d2c9a623c9fe"/>
@@ -1050,9 +1050,9 @@ You first need to speak with the elf to start the scavenging hunt.
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/0d9e93b2-cb2e-448b-94a6-6f21991c743f"/>
 </p>
 
-The Red Ornament is sadly a random factor here. As you are going for the other decorations, hit some trees on your way to find it.
+The Red Ornament is sadly found at random in any tree in the area. As you are going for the other decorations, hit some trees on your way to find it.
 
-For the carousel, stand a bit ahead of the cats and penguins so that Soul Spin can reliably send back the exploding pumpkins.
+For the carousel, move a bit ahead of the cats and penguins so that Soul Spin can reliably send back the exploding pumpkins.
 
 **Combo**\
 Use the Red Elf House, Hidden Place 18. You can also use the Green Elf House, though there are hidden enemies there.
@@ -1297,7 +1297,6 @@ Get a Full Combo in the dance against Lock, Shock and Barrel on Nightmare Mode
 
 This dance will pick up pace halfway through. Be ready for that.
 
-
 ![RIGHT](https://github.com/RetroAchievements/guides/assets/133049176/3d20c819-4059-4501-8787-91658590f761) ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56) ![LEFT](https://github.com/RetroAchievements/guides/assets/133049176/4942e0a0-f5c7-4395-8da1-8433bdae2891)\
 ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6) ![DOWN](https://github.com/RetroAchievements/guides/assets/133049176/3b01f54c-4876-42d5-9306-036e8c4c9086) ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/bb52bf73-d8aa-4870-a213-69a9e2ed5356)\
 ![DOWN](https://github.com/RetroAchievements/guides/assets/133049176/3b01f54c-4876-42d5-9306-036e8c4c9086) ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/bb52bf73-d8aa-4870-a213-69a9e2ed5356) ![UP](https://github.com/RetroAchievements/guides/assets/133049176/a2c8f9e9-af0d-4d2f-8b9a-395c9a5bdd2d)\
@@ -1330,7 +1329,7 @@ Defeat Oogie Boogie without taking damage on Nightmare Mode
 ```
 `CHALLENGE`
 
-Be quick with the cards, and remember to position yourself correctly. If you have Soul Robber Lvl 3, be close to the central platform, then when you destroy one of the cards move slightly towards the empty space, enough to avoid the blades from the central platform. Ironically, the third and fourth hit of Soul Robber will move you forward slightly, so keep that in mind.
+Be quick with the cards, and remember to position yourself correctly. Be close to the central platform, then when you destroy one of the cards move slightly towards the empty space, enough to avoid the blades from the central platform. If you have Soul Robber Lvl 3 you'll destroy one in one combo. Ironically, the third and fourth hit will move you forward slightly, so keep that in mind.
 
 Seriously, avoid the gunners. They're not worth your time and energy.
 
@@ -1368,9 +1367,9 @@ Defeat the Fire King and Ice King without taking damage on Nightmare Mode
 ```
 `CHALLENGE`
 
-Fire Bomb will stop the Fire King Skeleton from doing anything while the Ice King Skeleton gets destroyed making getting rid of it very safe.
+Fire Bomb will stop the Fire King Skeleton from doing anything while the Ice King Skeleton gets destroyed, making getting rid of this one very safe.
 
-Move behind the Fire King Skeleton when it is safe to do so and hit him with Soul Robber. Could Front MAY be used to let you get behind it, but you may as well pop a Blue Soul to finish it quickly.
+As for the Fire King Skeleton, you have to move behind it to hit it. Watchout when it growls and attack its behind when possible.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248718.png">
 
@@ -1382,7 +1381,7 @@ Defeat Mega Oogie 1st Phase without taking damage on Nightmare Mode
 
 Don't go for his feet. It makes you an easy target for his attacks. Especially the throw up attack will be harder to dodge. You'd also not be able to use the gas leaks to speed up the fight.
 
-The fight is mostly the same. Just play it safely and make use of the invincibility extension to dodge more safely his throw up attack. If you feel like you can't dodge an attack due to being in disadvantageous placement, you can fall down or get in the upper part based on where you are to make his attacks stop while he's executing them.
+Make use of the invincibility extension to dodge his attacks. If you feel like you can't dodge an attack, you can fall down or get in the upper part based on where you are to make his attacks stop while he's executing them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248717.png">
 
