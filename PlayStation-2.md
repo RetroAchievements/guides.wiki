@@ -4,3 +4,4 @@ List of Guides (Alphabetical)
 |:--|:--:|:--:|
 |Ed, Edd, 'n Eddy: The Mis-Edventures | [Full](https://github.com/RetroAchievements/guides/wiki/Ed,-Edd,-'n-Eddy:-The-Mis-Edventures-(PlayStation-2))| [19195](https://retroachievements.org/game/19195)|
 |Shadow Hearts| [[m]](https://github.com/RetroAchievements/guides/wiki/Shadow-Hearts)| [2989](https://retroachievements.org/game/2989)|
+|Tim Burton's The Nightmare Before Christmas: Oogie's Revenge| [Full](https://github.com/RetroAchievements/guides/wiki/Tim-Burton's-The-Nightmare-Before-Christmas:-Oogie's-Revenge-(PS2))| [19840](https://retroachievements.org/game/19840)
