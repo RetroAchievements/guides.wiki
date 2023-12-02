@@ -36,8 +36,8 @@ The only supported version of the game currently is the **European version**. Wh
 ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/98f8ef87-9020-4138-af08-532a1461c244) ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/98f8ef87-9020-4138-af08-532a1461c244) ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/98f8ef87-9020-4138-af08-532a1461c244): Jump\
 ![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/446552a0-77b6-4568-8abe-b8f34be63605): Interact / Confirm\
 ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56): Cancel\
-![L1](https://github.com/RetroAchievements/guides/assets/133049176/1a49e409-5d18-42d8-ad96-de75ffa7fa26): Change into the Pumpkin King Costume or revert back to Jack\
-![R1](https://github.com/RetroAchievements/guides/assets/133049176/79ec18d4-154e-47d8-b6a0-1f944cd27943): Change into the Santa Jack Costume or revert back to Jack\
+![L1](https://github.com/RetroAchievements/guides/assets/133049176/1a49e409-5d18-42d8-ad96-de75ffa7fa26): Change into the Pumpkin King or revert back to Jack\
+![R1](https://github.com/RetroAchievements/guides/assets/133049176/79ec18d4-154e-47d8-b6a0-1f944cd27943): Change into the Santa Jack or revert back to Jack\
 ![SELECT](https://github.com/RetroAchievements/guides/assets/133049176/7076afcd-fd90-4938-8681-f026637e6185): Open map of the current area\
 ![START](https://github.com/RetroAchievements/guides/assets/133049176/54e3b0c9-94f3-49dc-9ec6-246c3e4f1ab6): Open pause menu
 
@@ -144,7 +144,9 @@ One thing of note is the **Pumpkin Shield**. This item does not count towards <c
 ## The Speedrun Before Christmas
 
 This final part will be entirely dedicated to the speedrun achievement, <code>The Speedrun Before Christmas</code>.\
-It may sound rather daunting but the time required is actually forgiving enough, of course as long as you've beaten the game and know what to do. Nothing like speedrunning black magic is required to reach the target time here. You may however want to at least read the tips for this achievement. They are rather important, and will help you greatly with this achievement.
+It may sound rather daunting but the time required is actually forgiving enough. Of course as long as you've beaten the game and know what to do. Either way a walktrough will be provided in case there is a need for it.
+
+Nothing like speedrunning black magic is required to reach the target time here. You may however want to at least read the tips for this achievement. They are rather important and will this achievement more smoothly to earn.
 
 # Achievements
 
@@ -192,7 +194,7 @@ To defeat him you have to throw the two **pieces of brain** on the tray right in
 
 He attacks in order, starting with the **turrets**. The turrets can be avoided by standing a bit further away from them, enough distance so you'll hit them with Soul Robber. After the turrets, the **blades** will appear. They require some time to get ready giving you time to destroy at least one of them. When active, keep your distance or dodge them as you destroy them. After the blades the **turrets** will appear again. At this point, if you destroyed his inventions you should have enough notes to enter Dance Mode. If not, he'll do one last attack with the **electric pillar** that shoots lightning when charged. When you see a red spark, dodge the attack. After this attack he repeats the whole sequence.
 
-If you start the boss fight with the **Sleeping Soup** in your inventory, gotten from the secret chapter in chapter 7, the doctor will be asleep, open for one free hit. This doesn't work on **Nightmare Mode** however.
+If you start the boss fight with the **Sleeping Soup** in your inventory, gotten from the Secret Chapter in chapter 7, the doctor will be asleep, open for one free hit. This doesn't work on **Nightmare Mode** however.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248516.png">
 
@@ -278,13 +280,13 @@ Defeat Mega Oogie and save all of the Holidays!
 ```
 `COMPLETION`
 
-You can hit his feet to make him fall (get away from where he falls!). This makes his head reachable with your attacks but be aware that staying on the ground makes it easy to be targeted by his attacks.
+You can hit his **feet** to make him fall (get away from where he **falls**!). This makes his **head** reachable with your attacks. Be aware that staying on the ground makes it easy to be targeted by his attacks.
 
-You can also get on the upper part of the arena where you can use the gas leaks. When he comes close to one, light them up with any attacks from the Pumpkin King Costume for a good amount of damage. The gas leaks will reappear after a while.
+You can also get on the upper part of the arena where you can use the **gas leaks**. When he comes close to one, light them up with any attacks of the Pumpkin King for a good amount of damage. The gas leaks will reappear after a while.
 
 He always growls when ready to attack. If he's close, he'll try to smack you. Another attack that he can do anywhere is him throwing up objects at you. It's sort of difficult to dodge this one because of how fast they'll fly at you. It's easier to dodge it the further away you're from him. You can also drop down the arena or get in the upper floor to make him stop the attack while he's executing it.
 
-After the fight, you'll transition into Dance Mode. This one is the hardest in the game, and anytime you miss a button you'll lose health. The last parts of the song are hard and may take away some health from you. As long as you have enough health to go through this, you don't have much to worry about.
+After the fight, you'll transition into **Dance Mode**. This one is the hardest in the game, and anytime you miss a button you'll lose health. The last parts of the song are hard and may take away some health from you. As long as you have enough health to go through this, you don't have much to worry about.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248701.png">
 
@@ -330,13 +332,13 @@ Beat the game with an overall ranking of "A" or higher on Nightmare Mode
 
 Refer to <code>The Seven Holidays King</code>.
 
-You're likely to earn this, along with the other ones, if you didn't complete the secret chapters when beating the game. You can always do them at your leisure, even after beating the game.
+You're likely to earn this, along with the other ones, if you didn't complete the Secret Chapters when beating the game. You can always do them at your leisure, even after beating the game.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248703.png">
 
 ```
 The Seven Holidays King [50]
-Beat the game with an overall "S" ranking on all levels and successfully complete both secret chapters on Nightmare Mode
+Beat the game with an overall "S" ranking on all levels and successfully complete both Secret Chapters on Nightmare Mode
 ```
 `COMPLETION`
 
@@ -344,7 +346,7 @@ To reach an overall S rank, you need to earn all S ranks in each chapter. Not on
 
 You can make this easier to yourself this way: the game keeps track of the highest recorded ranks, and will automatically assign you an overall rank of the chapter based on these recorded ranks, independently by what overall rank you got at chapter completion. This means that you can enter into a chapter and earn just one S rank, then earn the remaining S ranks at your pace, and when you got all the S ranks in said chapter the game will assign you an S rank for that chapter. It is possible to get all the S ranks in one go if you wish, but if some of them result too difficult, i suggest to do them one at a time.
 
-You're also needed to complete both secret chapters in the game to be eligible for S rank. These chapters can only be done in specific chapters and do not have any ranking requirements to them. However any hits or time wasted in these will still be tracked for the ranking of the normal chapter, as you're technically still in that chapter. Because of this, you can't feasibly go for these secret chapters and S ranks at the same time. You can still do these chapters at any time, so you may as well hold off to them until you're done with the chapter itself.
+You're also needed to complete both Secret Chapters in the game to be eligible for S rank. These chapters can only be done in specific chapters and do not have any ranking requirements to them. However any hits or time wasted in these will still be tracked for the ranking of the normal chapter, as you're technically still in that chapter. Because of this, you can't feasibly go for these Secret Chapters and S ranks at the same time. You can still do these chapters at any time, so you may as well hold off to them until you're done with the chapter itself.
 
 When everything is done, all you have to do is either go through the credits at the end of the game, or check the journal in Jack's house, to check the game stats and the rankings in the game, earning you this achievement and any other ranking achievement.
 
@@ -555,7 +557,7 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 8 | 10 | 10
 
 **Time**\
-Do not go for the secret chapter. It'll make it impossible to reach the time required.
+Do not go for the Secret Chapter. It'll make it impossible to reach the time required.
 
 When going for the Lab after destroying the generator, Keep your distances from the **mechanical Teeths** and destroy them. The **guillotine**'s heads can be deflected easily with a Soul Spin.
 
@@ -592,14 +594,19 @@ S Rank | Easy | Normal  | Nightmare
 **Time**\
 Fun fact: this is very hard to do if you are trying to go for an overral S rank in one go.
 
-Fastest method is to just open his head yourself and throw the pieces of brain at him. If that is not an option, you should be close enough with time by just doing dances. You'd need to collect notes real fast.\
-You can collect even more notes during the blades part by standing in front of the blade behind the Doctor, then attacking the blade in front of him instead. Soul Robber will also hit the blade behind hit while hitting the blade in front. This method works best with Soul Robber Lvl 2, because of the third attack being fast. Lvl 3 may not work that well.
+Fastest method is to just open his head yourself and throw the pieces of brain at him. You can also throw the pieces of brain at him at the start so that they drop on the ground right in front of him to make it faster to grab them when you open its head.
+
+If that is not an option, you should be close enough with time by just doing dances. As long as you collect the notes real fast.\
+You can collect even more notes during the blades part by standing in front of the blade behind the Doctor, then attacking the blade in front of him instead. Soul Robber will also hit the blade behind hit while hitting the blade in front. This works better with Lvl 2 because of how fast the 3rd attack is. Not so much with Lvl 3.\
+Also trying to open its head will give you some notes. Do this when you're sure to not be hit by its machinery.
 
 **Combo**\
 This can only be done while performing a Dance Mode with perfect combo.
 
 **Damage**\
-Stand far enough from the machine guns to hit them while not being hit.
+Stand far enough from the machine guns so hit them safely before they reach you.
+
+If you want to open its head and throw the pieces of brain after, it is better to do this when its machinery stop moving.
 
 **!-Count**\
 Will be done by doing a perfect Dance Mode.
@@ -652,15 +659,13 @@ S Rank | Easy | Normal  | Nightmare
 For being a maze, this chapter is very straightforward. Just hit the switches and proceed. One switch will require you to jump on a spiral to get through. After hitting that switch, jump onto the spiral to get back where you were and run all the way east until you get past a bridge to finish the chapter.
 
 **Combo**\
-I'm afraid you either have to use the Hidden Place 9, behind the waterfall (it has ghosts, so it might be a bit annoying), or the Trolls that appear right in front of the bridge that ends the chapter. All else fails, you can just go back to Halloween Town and get to Hidden Place 2 to get the neede combos.
+I'm afraid you either have to use the **Hidden Place 9**, behind the waterfall (it has ghosts, so it might be a bit annoying), or the Trolls that appear right in front of the bridge that ends the chapter. All else fails, you can go back to Halloween Town and get to **Hidden Place 2** to get the neede combos.
 
 **Damage**\
-Mind the guillotine on top of the hill after the second switch. Soul Spin if a head is close to you to redirect it to the guillotine.
+Avoid the Trolls and mind the guillotine on top of the hill after the second switch. Soul Spin if a head is close to you to redirect it to the guillotine. 
 
 **!-Count**\
-Use the three Trolls that spawn in front of the bridge at the end of this area. Lump them together and then Taunt them. Wait for them to roar before taunting them again or they won't get startled.
-
-Either that or just throw Re-possession presents at them to scare them safely and get !-points out of them.
+Use the three Trolls that spawn in front of the bridge at the end of this area. Lump them together then either taunt them or throw Re-possession presents at them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248686.png">
 
@@ -680,18 +685,18 @@ S Rank | Easy | Normal  | Nightmare
 **Time**\
 Soul Cycle in the room with the ghosts will take care of them fast enough.
 
-In the third room with the hidden enemies, use the Re-possession presents to make easier to defeat.
+In the third room with the hidden enemies, use the Re-possession presents to make them easier to defeat.
 
 Against Barrel, use the same method as with Lock. Taunt him, Soul Spin, then taunt again immediately and repeat until defeated.
 
 **Combo**\
-The first room with the skeletons is good enough to get the combo requirement. Third room is also an option.
+The first room with the Skeletons is good enough to get the combo requirement. Third room can also be an option.
 
 **Damage**\
 Really the only room to mind is the third one with the hidden enemies. Expose them with the Re-possession presents and safely take care of them.
 
 **!-Count**\
-Use the skeletons in the first room to get to the required !-points. You do get some of these points with the Re-possession presents
+Use the Skeletons in the first room. It should be faster here than in other rooms.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248687.png">
 
@@ -709,22 +714,20 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 40 | 50 | 50
 
 **Time**\
-You can be finished with this chapter really fast if you just do what is needed to complete the chapter.
+Do exactly what is needed to finish quickly. Don't go for the Secret Chapter also.
 
-Exit the Pumpkin Patch area, go to the Residential Area with the key, scare Clow with a Re-possession present and talk to the Witch. Go to the Nightmare Lab in the Doctor's Lab, talk to him and then go to the left and iteract with a toolbox to get a tool. Then go back to Clown, scare him again and use the tool on him.
-
-That is, as long as you don't go for the secret chapter. Otherwise it would be impossible. You do have some time for some shopping.
+Exit the Pumpkin Patch area, go to the Residential Area with the key, scare **Clown** with a Re-possession present, then talk to the **Witch**. Go to the **Nightmare Lab**, talk to the **Doctor** and then go to the left and iteract with a **toolbox** to get the **Bone Driver**. Then go back to **Clown**, scare him again and use the **tool** on him.
 
 **Combo**\
-No, it's not an error.
+No, i made no mistake with the number.
 
-A new area opens up in the Doctor's Lab by this point in the game: Sally's Room. It's located near the end of the ramp in Runaway Ramp. This room has MANY skeletons appearing here that make this amount of combos possible. It looks rather daunting, but it's doable. If you mess up, you can always exit the room and re-enter to make them re-spawn.
+A new area opens up in the Doctor's Lab by this point in the game: **Sally's Room**. It's located near the end of the ramp in Runaway Ramp. This room has MANY skeletons appearing here that make this amount of combos possible. It looks rather daunting, but it's doable. If you mess up, you can always exit the room and re-enter to make them re-spawn.
 
 **Damage**\
-You can complete this chapter without getting into any fights really. If you're going for damage, then watchout for skeletons in Oogie Mode with their extra range of attack.
+You can complete this chapter without getting into any fights really. Noy many enemies will appear actually if you just go for what is necessary to end the Chapter.
 
 **!-Count**\
-Use Sally's Room for this. Throw Re-possession presents at the skeletons until you're done. I wouldn't try to taunt here, since there are so many of them that makes it rather risky.
+Use **Sally's Room** for this. Throw Re-possession presents at the skeletons until you're done. I wouldn't try to taunt here, since there are so many of them that makes it rather risky.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248688.png">
 
@@ -742,34 +745,36 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 11 | 14 | 14
 
 **Time**\
-You first need to enter their house and read the letter to start looking for them.
+You first need to enter the **Vampire Castle** and read the **message** left behind to make the **Vampire Bats** appear.
 
-One is right in front of their house. Two are close-by in the Towers of Torment. One is in an Hidden Place, reachable through the Sewage Slums, going past the wooden planks in the southern area. You can reach the Sewage Slums by going either in the entrancer under the stairs that would take you to the two bats, or going back to the corridor with the moving scythes and proceeding to the right.
+Use the map for an idea of where they are located.
 
 <p align="center">
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/48ce8a99-aaad-43d7-a37c-a7351202d3fc"/>
 </p>
 
-You can lure them with presents to make it less of a headache. Try to not scare them by running at them, unless you're sure to grab them.
+The **first** one is right in front of their house. The **second** and **third** ones are close-by in the **Towers of Torment**. The **fourth** one is in an **Hidden Place**, reachable through the **Sewage Slums**, going past the wooden planks in the southern area. You can reach the **Sewage Slums** by going through the corridor with the scythes at the start of the **Towers of Torment** and then dropping down from the pit at the end there. After getting past the wooden planks, go up the stairs and jump onto the spiral. Defeat the enemies here and then use the spiral to the north to be transported right in front of the entrance to the **Hidden Place** that has the **Vampire Bat**.
+
+You can make it easier to catch them by luring them with you presents.
 
 **Combo**\
-There are enemies all around the Residential Area, but consider using the Hidden Place where you find one of the Vampire Brothers. Stepping into the center of the area will make Orc Skeletons appear ready to get combos going.
+Consider using the **Hidden Place** where you find one of the **Vampire Bats**. Stepping into the center of this area will make Orc Skeletons appear ready to get combos going.
 
 **Damage**\
 There are different parts in this whole area to be careful for.
 
 King Skeletons will be introduced in this Chapter, and they're very annoying to deal with. They can only be hit from behind, and their attacks are rather hard to avoid because of how wide they are. You're needed to fight a couple of them to proceed to the Vampire Bat in the Hidden Place.
 
-The Scythes at the entrance of **Towers of Torment** can be dodged, but you need to time it right.
+The **scythes** at the entrance of **Towers of Torment** can be dodged with the right timing or just walking through them at the right time.
 
-In the Towers of Torment, up where you should find the second Vampire Brother, a fishbone will appear sometimes. Wait for it to appear before moving.
+In the **Towers of Torment**, up where you should find the second Vampire Brother, a **fishbone** will appear sometimes. Wait for it to appear before moving.
 
-When you get out the Hidden Place with the Vampire Bat inside, you'll need to drop down from the platform to go back to the main area of the **Sewage Slums**. Down there are a bunch of hidden enemies and a gargoyle you need to watchout for.
+When you get out the **Hidden Place** with the Vampire Bat inside, you'll need to drop down from the platform to go back to the main area of the **Sewage Slums**. Down there are a bunch of **hidden enemies** and a **gargoyle** you need to watchout for.
 
 **!-Count**\
-Either the enemies that can appear in the Hidden Place with the Vampire Bat, or the hidden place outside are a good choice.
+Either the enemies that can appear in the Hidden Place with the Vampire Bat, or outside with the hidden enemies.
 
-Do note that you actually lose !-points in this chapter if you scare away the Vampire Brothers by running at them. Actually, they can also be scared if you are near. Not really consistent from what i can tell. I highly suggest to go for the !-Count last to not waste time because of them.
+Do note that you actually lose !-points if you scare away the **Vampire Bats**. You'd need to walk slowly when they're near, but sometimes they get scared anyway. Not really consistent from what i can tell. I highly suggest to go for the !-Count when you're done with the **Vampire Bats**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248689.png">
 
@@ -789,7 +794,7 @@ S Rank | Easy | Normal  | Nightmare
 **Time**\
 You can put the **Mayor's House Keys Pieces** in their corresponding slots even if enemies are around.
 
-All of the enemies can be skipped, except in one area that is in a big platform with some Skeletons and Heat Skeletons blocking you from using a spiral. You need to defeat them to proceed, but by that point you'll be near the end of the chapter.
+All of the enemies can be skipped, except in one area that is in a **big platform** with some Skeletons and Heat Skeletons blocking you from using a spiral. You need to defeat them to proceed, but by that point you'll be near the end of the chapter.
 
 You most likely won't have enough time to go for the Golden Pumpkin Here because of how long it may take to get to it.
 
@@ -1138,7 +1143,7 @@ The **Worm's Wart** can be bought by the **Witches' Shop**. Speak to the Witch t
 
 The **Frog's Breath** is found in the **Doctor's Junk Yard** In the **Doctor's Lab**. Right before the stairs that'll take you to the **Runaway Ramp**, destroy the wooden planks to the left with the Pumpkin King Costume to enter the **Doctor's Junk Yard**. Get to the **elevator** that you should find on the left side of the area and go up. Bring the **lantern** to the left closer to the other two, then use a Fire Bomb to light all three at the same time to disable the gate. You should see many frogs at the other side of the gate, but you're only interested in the one that emits a green breath. Find one of these frogs, then move slowly to them and try to grab them. Don't run at them or you'll scare them. If they do so, go back to the gate, wait for them to reappear and try again. It may take some luck to capture one.
 
-When you get all 3 ingredients, go back to **Sally** and give her the ingredients to finish the Secret Chapter and get the **Sleeping Soup**.
+When you get all three ingredients, go back to **Sally** to finish the Secret Chapter and get the **Sleeping Soup**.
 
 The **Sleeping Soup** has actual usage during the Dr. Finklestein boss fight. If it is in your inventory, at the start of the fight he'll be put to sleep, letting you open his head and throw a brain piece at him. This will not work in **Nightmare Mode** sadly.
 
@@ -1155,7 +1160,7 @@ Igor will tell you that his **Bone Biscuits** disappeared while he was eating th
 
 This Mega Spider is identical to the Mega Spider you've fought in chapter 5 so anything for boss applies to this one as well.
 
-After defeating it, you'll get the **Bone Biscuits**. Go back to **Igor** and give them back to him to finish this secret chapter.
+After defeating it, you'll get the **Bone Biscuits**. Go back to **Igor** and give them back to him to finish this Secret Chapter.
 
 ## Damageless, Full Combo
 
@@ -1281,9 +1286,11 @@ Defeat Lock, Shock and Barrel without taking damage on Nightmare Mode
 ```
 `CHALLENGE`
 
-Dodge or Soul Spin the pumpkins to evade or redirect them. Use Blue Soul to make this phase shorter.
+Use **Blue Soul** against the **bathtub** to make the first phase shorter. A better time to use it is after you hit it with a **beartrap** to block its movement. Either Soul Spin the thrown pumpkins or throw them back at them if they land on the ground.
 
-For the second phase, try to go for the method to locking them all down in a corner with Fire Bombs. This way they won't be able to to anything, and you can get notes to finish them off with Dance Mode (you need to drop them to at least 1/3 of their health to finish them). If you are unable to do so, your best bet is still to go after Shock and dodging Lock and Barrel's attacks as best as you can while hitting her. Do go for a Fire Bomb if two of them are near eachoter.
+For the second phase, try to go for the method of locking them all down in a corner with Fire Bombs. Destroy their bathtub at the **edge** of the arena so that they get off together, and use Fire Bombs immediately when they get off and whenever they try to get up.  This way they won't be able to to anything, and you can get notes to finish them off with Dance Mode (you need to drop them to at least 1/3 of their health to finish them).
+
+I suggest going for this to make it easier. If you couldn't pull it off, make sure to attack **Shock** and evade the other two as best as possible. Do use a Fire Bomb if you can hit both Shock and at least one other kid.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248716.png">
 
@@ -1346,7 +1353,7 @@ This dance will have a sequence that repeats two buttons in different order. Try
 ![UP](https://github.com/RetroAchievements/guides/assets/133049176/a2c8f9e9-af0d-4d2f-8b9a-395c9a5bdd2d) ![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/ceb4bcd7-1029-4118-a74e-5f2f5989d65b) ![DOWN](https://github.com/RetroAchievements/guides/assets/133049176/3b01f54c-4876-42d5-9306-036e8c4c9086) ![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/ceb4bcd7-1029-4118-a74e-5f2f5989d65b)\
 ![RIGHT](https://github.com/RetroAchievements/guides/assets/133049176/3d20c819-4059-4501-8787-91658590f761) ![LEFT](https://github.com/RetroAchievements/guides/assets/133049176/4942e0a0-f5c7-4395-8da1-8433bdae2891) ![DOWN](https://github.com/RetroAchievements/guides/assets/133049176/3b01f54c-4876-42d5-9306-036e8c4c9086)\
 ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/bb52bf73-d8aa-4870-a213-69a9e2ed5356) ![UP](https://github.com/RetroAchievements/guides/assets/133049176/a2c8f9e9-af0d-4d2f-8b9a-395c9a5bdd2d) ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6) ![DOWN](https://github.com/RetroAchievements/guides/assets/133049176/3b01f54c-4876-42d5-9306-036e8c4c9086)\
-![UP](https://github.com/RetroAchievements/guides/assets/133049176/a2c8f9e9-af0d-4d2f-8b9a-395c9a5bdd2d) ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56) ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6) ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56) ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6)\
+![UP](https://github.com/RetroAchievements/guides/assets/133049176/a2c8f9e9-af0d-4d2f-8b9a-395c9a5bdd2d) ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56) ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6) ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56) ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6)
 
 ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/bb52bf73-d8aa-4870-a213-69a9e2ed5356) ![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/ceb4bcd7-1029-4118-a74e-5f2f5989d65b) ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56) ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6) ![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/ceb4bcd7-1029-4118-a74e-5f2f5989d65b) ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/bb52bf73-d8aa-4870-a213-69a9e2ed5356) ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6) ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56)\
 ![RIGHT](https://github.com/RetroAchievements/guides/assets/133049176/3d20c819-4059-4501-8787-91658590f761) ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56) ![UP](https://github.com/RetroAchievements/guides/assets/133049176/a2c8f9e9-af0d-4d2f-8b9a-395c9a5bdd2d)\
@@ -1673,7 +1680,7 @@ Outside of the two costumes that you can get by playing the through the game, yo
 **Pajama Jack**: Beat the Game with overall C ranking in all chapters.\
 **Dancing Jack**: Beat the Game with overall B ranking in all chapters.\
 **Thespian Jack**: Beat the Game with overall A ranking in all chapters.\
-**Phantom Jack**\: Beat the Game with overall S ranking in all chapters and both secret chapters beaten.
+**Phantom Jack**\: Beat the Game with overall S ranking in all chapters and both Secret Chapters beaten.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248754.png">
 
@@ -1753,7 +1760,7 @@ Some tips that i suggest you to follow:
 * Some fights are obbligatory to progress, either because the way will be blocked or because you'll be unable to use the spirals if enemies are nearby. It'll be noted if a fight is obbligatory.
 * The only upgrades that you'll ever need are the Soul Robber's and the Pumpkin King Costume. You can consider the Re-possession present upgrades if you feel the need for them.
 * It's not necessary to go after the Crystal Skulls, but you may go after some fast and easy to get Golden Pumpkins to extend your life bar.
-* Consider getting some S ranks in each chapter. They'll reward you 1000 Souls which does make getting upgrades quicker and eliminates the need to go out of your way looking for Souls. Playing in Easy Mode decreases the prices for all the items in the Witches' Shop so you won't even need that many Souls.
+* Consider getting some S ranks in each chapter. They reward you 1000 Souls which does make getting upgrades quicker and eliminates the need to go out of your way looking for Souls. Easy Mode also reduces the prices of the items at the Witchew' Shop so you won't even need that many Souls in total.
 
 ***
 
