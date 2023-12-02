@@ -22,9 +22,7 @@ The game released in 2005 for PS2 and XBOX, developed by **CAPCOM**, and it prop
 The game takes place some time after the events of the film. **Jack Skellington**, yet again, found the latest Halloween celebration boring. Seeking for ideas, he goes to **Doctor Finkelstein** for advice in how to make Halloween more scary and. The Doctor gives him his newest creation: **SOUL ROBBER!** A green slime that acts like a whip, even capable of grabbing stuff with ease. Jack decides to leave Halloween Town with the Doctor's gift in search for new ideas, and leaves the Doctor in charge of the town. But **Lock**, **Shock**, and **Barrel** took this opportunity to stitch back together **Oogie Boogie**. He then began to plot his revenge against Halloween Town, but not only that - he also plans to take over all the other holidays, to become the "**Seven Holidays King**". When Jack comes back to his Town, he notices that something was off in his town, and that the new inhabitants are not exactly friendly towards him.
 
 ⚠️**BEFORE STARTING**⚠️\
-The only supported version of the game is the **European version**.\
-When playing this version, the game will ask you at what refresh rate, or video mode, to play the game. Only the **60hz** option is supported by this achievement set.\
-Make sure to select this option to make all achievements possible to unlock.
+The only supported version of the game currently is the **European version**. When playing this version, the game will ask you at what refresh rate, or video mode, to play the game. Only the **60hz** option is supported by this achievement set. Make sure to select this option to be able to earn achievements.
 
 # General Information
 
@@ -190,7 +188,7 @@ Defeat Dr. Finkelstein and recover the St Patrick's Day Door
 ```
 `PROGRESSION`
 
-The only way to damage him is to throw the **pieces of brain** right in front of him while his head is open. One way to open his head is to grab him from behind repeatedly until its head opens. Best moment to do this is right when his inventions stop moving. Another way is to collect the notes by destroying its inventions, than perform a successful Dance Mode to make his head open. Trying to open his head does also give some notes too.
+To defeat him you have to throw the two **pieces of brain** on the tray right in front of him while his head is open. One way to open his head is to grab him from behind repeatedly until it opens. Best moment to do this is right when his inventions stop moving. Another way is to collect the notes by destroying its inventions, than perform a successful Dance Mode to make his head open (it will also teleport you right in front of you). Trying to open his head does also give some notes too.
 
 He attacks in order, starting with the **turrets**. The turrets can be avoided by standing a bit further away from them, enough distance so you'll hit them with Soul Robber. After the turrets, the **blades** will appear. They require some time to get ready giving you time to destroy at least one of them. When active, keep your distance or dodge them as you destroy them. After the blades the **turrets** will appear again. At this point, if you destroyed his inventions you should have enough notes to enter Dance Mode. If not, he'll do one last attack with the **electric pillar** that shoots lightning when charged. When you see a red spark, dodge the attack. After this attack he repeats the whole sequence.
 
@@ -206,7 +204,7 @@ Defeat Barrel and his Army of Skeletons and recover the Thanksgiving Door
 
 **Barrel** will always run away from you while sending Skeletons in your way. He also does attack by shooting you if far enough from you.
 
-A good opportunity to hit him is when he jumps. If hitten while in the air he'll fall, and that will give you an opportunity to damage him.
+A good opportunity to hit him is when he jumps. If you hit him while in the air he'll fall, giving you an opportunity to damage him.
 
 You can also stun lock him by taunting him. After a taunt, perform a Soul Spin to deal damage, then a taunt right to keep him in place. Repeat this until he's defeated.
 
@@ -218,13 +216,13 @@ Defeat Lock, Shock and Barrel and recover the Independence Day Door
 ```
 `PROGRESSION`
 
-Throw the **bear traps** and **exploding pumpkins** back at them. **Bear traps** will also bind them in place for easier hits, but they'll still be able to attack you.
+Throw the **bear traps** and **exploding pumpkins** back at them. **Bear traps** will also bind them in place for easier hits. They'll  still be able to attack you however.
 
-When the bathtub is destroyed, all three will get off to attack you. Of the three, **Shock** is the most dangerous, as she can summon statues that will circle around you blocking your movement an leaving you open for attacks from the other two. **Lock** and **Barrel** fight the same as like their other fights. **Lock** will try to plunge onto you from high above with a shadow that will tell you when to dodge his attack. **Barrel** will shoot at you from afar.
+When the **bathtub** is destroyed, all three will get out to attack you. Of the three, **Shock** is the most dangerous, as she can summon statues that will circle around you blocking your movement an leaving you open for attacks from the other two. **Lock** and **Barrel** fight the same as like their other fights. **Lock** will try to plunge onto you from high above with a shadow that will tell you when to dodge his attack. **Barrel** will shoot you with his machine gun from afar.
 
-One very effective way to defeat them is to first destroy their bathtub right at the edge of the arena so the three of them won't get off far away from each other. Immediately when they get off use Fire Bomb to blast all three of them at once up high in the air. When they fall down, wait for them to try to get up before using Fire Bomb again to hit them. You can do this for as many Red Souls as you can, but remember to collect the **notes** to finish them off faster.
+You have to follow and attack **Shock** to not let her attack. You can do fine dodging the other two kid's attacks. If it happens that her and another one are close, you can hit them both with a Fire Bomb. It'll make them fly high in the air while also taking high damage. If they try to get up, that's when you can use another Fire Bomb. Of course, be aware of what the other kid is doing while going for it.
 
-A more normal way is to try to go after **Shock**, while dodging the other two's attacks. If at least two end up grouped up together, use your Fire Bomb to hit them.
+One very effective way to defeat them is to first destroy their bathtub right at the edge of the arena so the three of them won't get off far away from each other. You can make this easier with the beartraps. Immediately when they get out of the bathtub use Fire Bomb to blast all three of them at once up high in the air. When they fall down, wait for them to try to get up before using Fire Bomb again to hit them. You can do this for as many Red Souls as you got and it'll make this fight easier. You still should try to collect the **notes** so that you can finish them off quickly before running out of Red Souls.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248518.png">
 
@@ -234,15 +232,15 @@ Defeat Oogie Boogie and recover the Easter Door
 ```
 `PROGRESSION`
 
-Stay close to the **central platform** and destroy the **cards** immediately as they appear. If you destroyed one, move towards the empty space to avoid the blades that'll soon come out from the central platform.
+Stay close to the **central platform** and destroy the **cards** immediately one at a time. If you destroyed one, move towards the empty space to avoid the **blades** that'll soon come out from the central platform.
 
 The **gunners** can be destroyed and if done so will damage Oogie Boogie for a bit of damage. You can either go for them, or just go to the opposite side of the arena to not get hit.
 
-After the gunners, the cards will appear again, minus the one you've destroyed earlier. Then the **exploding dices** will appear that need to be thrown away immediately or they'll explode in your face.
+After the gunners, the cards will appear again, minus the one you've destroyed earlier. Then the **exploding dices** appear that you have to hit or throw away so that they won't explode in your face.
 
-The exploding dices will appear again, except they won't explode immediately. At this moment Oogie will sing the "WOW" part of the song, and he'll have his mouth wide open whenever he sings "WOW". Throw the dices at him when his mouth is open and stay right on the empty spot where the dice was to avoid the explosions. After the third WOW, Oogie will explode and it'll be possible to damage him with Soul Robber.
+The exploding dices will appear again, except this time they won't explode immediately. At this moment Oogie will sing the "WOW" part of the song, and he'll have his mouth wide open. Throw the exploding dices in his mouth and stay right on the empty spot where the dice was to avoid the explosions. If you did it, Oogie will explode and it'll be possible to damage him with Soul Robber. If not, he'll jump away.
 
-After this part, the gunners and the exploding dices will appear again. Then the whole sequence repeats from the start.
+Oogie will then make the gunners and the exploding dices appear again that you have to throw at him. After this, everything will start over again.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248519.png">
 
@@ -256,7 +254,7 @@ Both the Fire King Skeleton and the Ice King Skeleton are basically bigger King 
 
 Ice King Skeleton can go down very easily via Fire Bombs. Don't use them against the Fire King Skeleton or it'll heal from them.
 
-When either of them turns dark, use Santa Jack's Re-Possession present to turn them back to normal.
+When either of them turns **dark**, use a Re-Possession present to turn them back to normal.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248520.png">
 
@@ -266,9 +264,9 @@ Defeat the Oogie Train to save Sandy
 ```
 `PROGRESSION`
 
-Make it a priority to hit the lever closest to where the train is coming from to not get it to Santa Claus. A red light will signal you which one it is that you need to hit.
+Make it a priority to hit the lever closest to where the train is coming to derail it. A red light will signal in what direction its coming from.
 
-The area is full of hidden enemies that make traversing anywhere a challenge. Either attack them at a safe distance or use a Re-Possession present on them.
+The area is full of hidden enemies that make traversing anywhere a challenge. Take your time to throw presents at them to save you some frustration.
 
 While thashing the Oogie Train, remember to not stand in front of it or you'll take damage and be knocked down.
 
@@ -282,11 +280,11 @@ Defeat Mega Oogie and save all of the Holidays!
 
 You can hit his feet to make him fall (get away from where he falls!). This makes his head reachable with your attacks but be aware that staying on the ground makes it easy to be targeted by his attacks.
 
-You can also get on the upper part of the arena and make him come closer to the gas leaks. When close, light them up with any attack from the Pumpkin King Costume for a good amount of damage. The gas leaks will reappear after a while.
+You can also get on the upper part of the arena where you can use the gas leaks. When he comes close to one, light them up with any attacks from the Pumpkin King Costume for a good amount of damage. The gas leaks will reappear after a while.
 
-He always growls when ready to attack. If he's close, he'll try to smack you. It requires a precise dodge timing to dodge it, but you can also try to walk away from him if he tries. Another attack is him throwing up objects at you. It's sort of difficult to dodge this one because of how fast they'll fly at you. You'll have more possibility to dodge its attack the further away you're from him. You can also drop down the arena or get in the upper floor to make him stop the attack while he's executing it.
+He always growls when ready to attack. If he's close, he'll try to smack you. Another attack that he can do anywhere is him throwing up objects at you. It's sort of difficult to dodge this one because of how fast they'll fly at you. It's easier to dodge it the further away you're from him. You can also drop down the arena or get in the upper floor to make him stop the attack while he's executing it.
 
-After the fight, you'll transition into Dance Mode. This one is the hardest in the game, and anytime you miss a button you'll lose health. The last parts of the song are hard to do correctly, so they'll most likely cost you some health. As long as you have enough health to go through this, you'll be fine.
+After the fight, you'll transition into Dance Mode. This one is the hardest in the game, and anytime you miss a button you'll lose health. The last parts of the song are hard and may take away some health from you. As long as you have enough health to go through this, you don't have much to worry about.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248701.png">
 
@@ -884,17 +882,17 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 32 | 41 | 41
 
 **Time**\
-Don't forget to throw the exploding dice in his mouth when possible. You'll waste an enormous amount of time if you don't. Also use Blue Soul when he's stunned for more damage.
+Don't forget to throw the **exploding dices** in his mouth when possible. You'll waste an enormous amount of time if you don't. Also use Blue Soul when he's stunned for more damage.
 
-The gunners don't add that much damage to make them important to destroy. If you can, do so. If you can't, don't worry about it.
+The **gunners** don't add that much damage to make them important to destroy. You can make do without them.
 
 **Combo**\
-It's done with a perfect Dance Mode.
+It's done with a perfect **Dance Mode**.
 
 **Damage**\
-You need to keep your distance from the cards while destroying them. If you don't you won't have a safe space to be for the spikes coming out of the central platform. Soul Robber Lvl 3 will help you in destroying them fast enough.
+Keep your distance from the cards and get closers to the empty space to evade the blades at the centra platform. This is mostly the one to be worried about.
 
-If you REALLY can't destroy the gunners, please don't bother and just move to the other side of the arena!
+Ignore the **gunners** and just stay away from them.
 
 **!-Count**\
 Also done with Dance Mode.
@@ -915,16 +913,16 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 24 | 30 | 30
 
 **Time**\
-Remember that you need to interact with the Mayor, the Hanging Tree and Zero's Dog House to start looking for the Spiral Hill Key.
+Remember that you need to interact with the **Mayor**, the **Hanging Tree** and **Zero's Dog House** to start looking for the Spiral Hill Key.
 
 **Combo**\
-You can just use the Hidden Place on top of the Town Hall. It's quite literally on top of you where you're starting.
+You can just use the **Hidden Place** on top of the Town Hall. It's quite literally on top of you where you're starting.
 
 **Damage**\
-Avoid taking damage from the statues.
+Avoid taking damage from the statues, both in **Tomb of Tears** and in the **Old Graveyard**.
 
 **!-Count**\
-The Hidden Place on top of the Town Hall is a fine choice.
+The **Hidden Place** on top of the Town Hall is a fine choice.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248693.png">
 
@@ -942,18 +940,18 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 40 | 50 | 50
 
 **Time**\
-Use the map and memorize what path to take.
+The map will help you understand which path takes where.
 
 <p align="center">
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/f38ef862-0f56-463e-b3c3-d2c9a623c9fe"/>
 </p>
 
-The fastest path is the following: Halloween Door > Independence Day Door > St. Patrick's Day Door > Valentine Door > Easter Door & Thanksgiving Door.
+The fastest path to take to do everything is the following: Halloween Door > Independence Day Door > St. Patrick's Day Door > Valentine Door > Easter Door & Thanksgiving Door.
 
-As for the Oogie Door's trials:\
-**Halloween Door**: Use Scared Stiff to the hidden enemies to the right to block the King Ghosts and defeat them easily.\
-**Thanksgiving Door**: Use Soul Cycle to defeat all the enemies as fast as possible.\
-**Valentine Door** & **Easter Door**: Use Fire Bombs to take out the King Skeletons faster.
+As for the **Oogie Door's trials**:\
+**Halloween Oogie Door**: Use Scared Stiff to the hidden enemies to the right to block the King Ghosts and defeat them easily.\
+**Thanksgiving Oogie Door**: Use Soul Cycle to defeat all the enemies as fast as possible.\
+**Valentine Oogie Door** & **Easter Door**: Use Fire Bombs to take out the King Skeletons faster.
 
 When done, return to Spiral Hill to substitute the doors.
 
@@ -982,7 +980,7 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 5 | 5 | 5
 
 **Time**\
-Ice King Skeleton can go down easily with a few Fire Bombs, while Fire King you'll have to hit it in the back with Soul Robber.
+Ice King Skeleton can go down easily with a few Fire Bombs, while Fire King you'll have to hit it in the back with Soul Robber. Help yourself with a Blue Soul when a good opportunity to hit its back presents itself.
 
 If they become dark, you won't be able to damage them. You have to immediately turn them back to normal with a Re-possession present to be able to attack them again.
 
@@ -992,10 +990,10 @@ It's much better to try this when one of them is defeated (most likely Ice King 
 Try to hit them from behind with normal combos. Keep a bit of distance and always stay behind them. You can also hit them when they growl, but that also means that they're about to attack.
 
 **Damage**\
-Hitting both of them with Fire Bomb will make it safe to take down Ice King Skeleton, since Fire King Skeleton will be unable to act. Unfortunately you'll have to defeat Fire King Skeleton by hitting its back. Be careful when it growls and keep a bit of distance while attacking.
+Hitting both of them with Fire Bomb will make it safe to take down Ice King Skeleton, since Fire King Skeleton will be unable to act. Unfortunately you'll have to defeat Fire King Skeleton by hitting its back. Be careful when it growls and keep your distance.
 
 **!-Count**\
-They can be taunted, but it's too dangerous against them. Use your presents instead to be more safe. You'll need to use them anyway if they turn dark, you you won't be able to damage them.
+Use your presents instead of taunting to be more safe. You'll need to use them anyway if they turn dark to make them normal.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248695.png">
 
@@ -1013,7 +1011,7 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 5 | 5 | 5
 
 **Time**\
-All you have to do is go back to Hinterlands and put back the **Halloween Door**, the **Valentine Door**, the **Thanksgiving Door**, and the **Easter Door** to the area where they belong. Then go to the now accessible **Seven Holidays** area to return the **Christmas Door** to its place.
+All you have to do is go back to Hinterlands and put back the **Halloween Door**, the **Valentine Door**, the **Thanksgiving Door**, and the **Easter Door** to the area where they belong. Then go to the path that opens up in the area where you can go to the Thanksgiving Door and the Easter Door to get to the **Seven Holidays** area, which is where you return the **Christmas Door** to its place.
 
 <p align="center">
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/f38ef862-0f56-463e-b3c3-d2c9a623c9fe"/>
@@ -1023,10 +1021,10 @@ All you have to do is go back to Hinterlands and put back the **Halloween Door**
 Pretty much any enemy in the Hinterlands. Some good targets are the ones outside of the Valentine's Door area.
 
 **Damage**\
-No trials will be here. You shouldn't have any problems with this.
+No trials will be here this time. You shouldn't have any problems with this.
 
 **!-Count**\
-Use the skeletons outside the Valentine's Door area, or just about anyone. Even the spiders outside the Independence Day Door's area.
+Use the skeletons outside the Valentine's Door area, or just about anyone.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248696.png">
 
@@ -1044,7 +1042,7 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 5 | 5 | 5
 
 **Time**\
-You first need to speak with the elf to start the scavenging hunt.
+You first need to speak with the elf besides the big christams tree to be able to find the decorations.
 
 <p align="center">
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/0d9e93b2-cb2e-448b-94a6-6f21991c743f"/>
@@ -1055,13 +1053,13 @@ The Red Ornament is sadly found at random in any tree in the area. As you are go
 For the carousel, move a bit ahead of the cats and penguins so that Soul Spin can reliably send back the exploding pumpkins.
 
 **Combo**\
-Use the Red Elf House, Hidden Place 18. You can also use the Green Elf House, though there are hidden enemies there.
+Use the Green Elf House, Hidden Place 17. You can also use the Red Elf House, though there are hidden enemies there.
 
 **Damage**\
 Outside of the Hidden Places, the Carousel is the only troubling thing here. Just make sure to Soul Spin anything it throws at you.
 
 **!-Count**\
-You might end up doing these at the Green Elf House. Throw presents and you'll take care of this right away.
+You might end up doing these at the Red Elf House. Throw presents and you'll take care of this right away.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248697.png">
 
@@ -1081,13 +1079,13 @@ S Rank | Easy | Normal  | Nightmare
 **Time**\
 The hidden enemies here WILL make you waste precious time. Avoid them or throw a present at them to turn them to normal.
 
-When attacking the train, either use Blue Souls or normal attack with the Pumpkin King Costume. Keep a bit of distance from the train or you'll be hit by it.
+When attacking the train, either use Blue Souls or normal attack with the Pumpkin King Costume to deal more damage.
 
 **Combo**\
-Not that difficult to reach while hitting the train.
+Not that difficult to reach while hitting the train. As long as you took care of the hidden enemies, obviously.
 
 **Damage**\
-Use the Re-possession presents to reveal the hidden enemies and turn them to normal, to lower the risk of being hit. Remember to not get too close to the train when trashing it.
+Use the Re-possession presents to the hidden enemies before going for the train, so that they won't bother you much. Remember to also not get too close to the train to not take damage.
 
 **!-Count**\
 Throw presents at the hidden enemies. You most likely will need to do this anyway.
@@ -1108,10 +1106,10 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 64 | 80 | 80
 
 **Time**\
-Use the gas leaks whenever possible. In between getting to the gas leaks, or when they arent' available, you should also try to hit Mega Oogie with the Soul Robber powered with Blue Souls.
+Use the gas leaks whenever possible. When none of the are available, try to hit Mega Oogie with the Soul Robber powered with Blue Souls to keep up the damage.
 
 **Combo**\
-Only way to reach this is to do a full combo of Dance Mode. And the song itself is the most difficult in the game, nevermind the fact that you'll need to repeat the first phase should you fail.
+Only way to reach this is to do a full combo of Dance Mode in the second phase. Sadly, if you fail, you'll have to restart the whole fight again.
 
 **Damage**\
 Make use of the dodge extension to reliably dodge all of his attacks.
@@ -1121,7 +1119,7 @@ His throw up will still be a problem. When he's about to do this attack, either 
 **!-Count**\
 These can only be gotten by doing Dance Mode in the second phase of the fight.
 
-Contrary to the other fights, not all of them are required by this rank.
+Contrary to the other fights, you're not really required to get all the !-points you can get from this Dance Mode.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248728.png">
 
@@ -1130,19 +1128,19 @@ Nightshade Froggy Worm [10]
 Obtain the Sleeping Soup [Ch. 7 - Secret Chapter]
 ```
 
-This Secret Chapter can be started by speaking to Sally at the Tomb of Tears near the big tree in Chapter 7.
+This Secret Chapter can be started by speaking to **Sally** at the **Tomb of Tears** near the big tree in ** Chapter 7**.
 
-She'll ask you to find 3 ingredients to make the Sleeping Soup: Deadly Nightshade, Worm's Wart and Frog's Breath.
+She'll ask you to find **three ingredients** to make the Sleeping Soup: **Deadly Nightshade**, **Worm's Wart** and **Frog's Breath**.
 
-The Deadly Nightshade is found in Hidden Place 5, in the Tomb of Tears. It's located down the path behind the big tree in the Old Graveyard. Go past the statues by destroying them with the exploding pumpkins, then enter the open grave you should see to the right of this open area. Defeat the enemies inside to get the Deadly Nightshade.
+The **Deadly Nightshade** is found in **Hidden Place 5**, in the **Tomb of Tears**. It's located down the path behind the big tree. Go past the statues by destroying them with the exploding pumpkins, then enter the open grave covered in vines you should see to the right of this open area. Defeat the enemies inside to get the **Deadly Nightshade**.
 
-The Worm's Wart can be bought by the Witches' Shop. Speak to the Witch to the right to buy one. You need 1000 Souls to buy it. If you don't have them, you could get to any Hidden Place close by to earn some, or defeat the hidden enemies at the entrance of the Pumpkin Patch.
+The **Worm's Wart** can be bought by the **Witches' Shop**. Speak to the Witch to the right to buy one. You need **1000 Souls** to buy it. If you don't have them, you could get to any **Hidden Places** close by to earn some, or defeat the hidden enemies at the entrance of the **Pumpkin Patch**.
 
-In the Doctor's Lab, right before the stairs that'll take you to the Runaway Ramp, destroy the blocked entrance to the left with the Pumpkin King Costume to enter the Doctor's Junk Yard. Get to the elevetor that you should find on the left side of the area and go up. Bring the lantern to the left closer to the other two, then use a Fire Bomb to light all three at the same time to disable the gate. You should see many frogs at the other side of the gate, but you're only interested in the one that emits a green breath. Find one of these frogs and wait for them to be closer. Move slowly to them and grab them. If they run away, back off and wait for them to move closer to you. It may take some time to get one.
+The **Frog's Breath** is found in the **Doctor's Junk Yard** In the **Doctor's Lab**. Right before the stairs that'll take you to the **Runaway Ramp**, destroy the wooden planks to the left with the Pumpkin King Costume to enter the **Doctor's Junk Yard**. Get to the **elevator** that you should find on the left side of the area and go up. Bring the **lantern** to the left closer to the other two, then use a Fire Bomb to light all three at the same time to disable the gate. You should see many frogs at the other side of the gate, but you're only interested in the one that emits a green breath. Find one of these frogs, then move slowly to them and try to grab them. Don't run at them or you'll scare them. If they do so, go back to the gate, wait for them to reappear and try again. It may take some luck to capture one.
 
-When you get all 3 ingredients, go back to Sally in the graveyard to finish the Secret Chapter and get the Sleeping Soup.
+When you get all 3 ingredients, go back to **Sally** and give her the ingredients to finish the Secret Chapter and get the **Sleeping Soup**.
 
-The Sleeping Soup has actual usage during the Dr. Finklestein boss fight. At the start of the fight he'll be put to sleep, letting you open his head and throw a brain piece at him for a free hit. This doesn't work on Nightmare Mode sadly.
+The **Sleeping Soup** has actual usage during the Dr. Finklestein boss fight. If it is in your inventory, at the start of the fight he'll be put to sleep, letting you open his head and throw a brain piece at him. This will not work in **Nightmare Mode** sadly.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248729.png">
 
@@ -1151,13 +1149,13 @@ Bony Cookie [10]
 Help Igor get his Bone Biscuit back [Ch. 12 - Secret Chapter]
 ```
 
-This Secret Chapter can be accessed by first speaking with Dr. Finklestein, then to Igor, both at the Nightmare Lab in Chapter 12.
+This Secret Chapter can be accessed by first speaking with **Dr. Finklestein**, then to **Igor**, both at the **Nightmare Lab** in Chapter 12.
 
-Igor will tell you that his Bone Biscuits disappeared while he was eating them close to a manhole. The manhole in question can be found to the left of the entrance to the lab. You should notice a manhole rattling going this way. Interact with it and you'll get to a Hidden Place with a Mega Spider inside.
+Igor will tell you that his **Bone Biscuits** disappeared while he was eating them close to a **manhole**. The manhole in question can be found to the left of the entrance to the lab. You should notice a manhole rattling going this way. Interact with it and you'll get to a **Hidden Place 7** with a Mega Spider inside.
 
-This Mega Spider is identical to the Mega Spider you've fought in chapter 5 so anything from that boss applies to this one as well.
+This Mega Spider is identical to the Mega Spider you've fought in chapter 5 so anything for boss applies to this one as well.
 
-After defeating it, you'll get the Bone Biscuits. Go back to Igor and give them back to him to finish this secret chapter.
+After defeating it, you'll get the **Bone Biscuits**. Go back to **Igor** and give them back to him to finish this secret chapter.
 
 ## Damageless, Full Combo
 
@@ -1169,11 +1167,11 @@ Defeat Oogie's Boogie's Shadow without taking damage on Nightmare Mode
 ```
 `CHALLENGE`
 
-He will throw his dices always in rhythm with the music. The first time is after he says "Pumpkin King", the second is a bit after Jack says "Just who do you think you are?", and the third time is after Jack says "I'm fixing everything". You can also dodge these dices by just moving out of the way. Do not stand too close to him whenever he throws his dices or he'll hit you with his twirl.
+He will throw his **dices** always in rhythm with the music. The first time is after he says "Pumpkin King", the second is a bit after Jack says "Just who do you think you are?", and the third time is after Jack says "I'm fixing everything". You can also dodge these dices by just moving out of the way. Do not stand too close to him whenever he throws his dices or he'll hit you with his twirl.
 
-His big dices are not a problem if you just continue to run in one direction to avoid them.
+His **big dices** are not a problem to evade if you just continue to run in one direction.
 
-If the Halloween Ghosts get to close to you, you can Soul Spin to take care of them.
+If the **Halloween Ghosts** get too close to you, defeat them by Soul Spinning them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248730.png">
 
@@ -1207,7 +1205,7 @@ Defeat the Mega Spider without taking damage on Nightmare Mode
 ```
 `CHALLENGE`
 
-Stay at any side to bait its attacks. Dodge the cobwebs as soon as he's about to shoot them and go for the weakspot. If it'll shoot three, he'll shoot two in quick succession, then a bit of a pause before shooting the third one. The third one should give a possibility to make it position in a way to expose its weakspot.
+Stay at any of its sides to bait its attacks. Dodge the cobwebs as soon as he's about to shoot them and take that opportunity to go for the weakspot. When enraged, he'll shoot two in quick succession, then does a bit of a pause before shooting the third one. It is possible to dodge these attacks, even using the third shot to make it position itself in a way to expose the weakspot. You can also wait it out outside of its range for an opportunity.
 
 Another way to deal with this fight is to stand far away from it and wait for it to do either the charge or the jump attack. Then dodge them and quickly hit its weakspot.
 
@@ -1244,11 +1242,11 @@ Defeat Dr. Finkelstein without taking damage on Nightmare Mode
 
 Don't even think about doing this the "quick way" if you don't know what you're doing. You're likely to be shot by the turrets or be hit by the blades. You are much safer to just collect notes and rely on Dance Mode to have his head open. Do try to open his head to get some notes from it.
 
-Turrets can be safely destroyed by standing far away from them right in front. Their shots won't reach you immediately right away. If you go to another turret right after however, you'll be blasted immediately. If this happens, move to the edge of the arena and dodge their shots.
+**Turrets** can be safely destroyed by standing far enough from them. Their shots won't reach you immediately when they start shooting. If you go to another turret right after destroying one however, you may be blasted immediately. If it happens that you need to move past a turret to reposition yourself, move to the edge of the arena and dodge their shots.
 
-When the blades appear, you can hit them as soon as they appear. When they start to move, stay on the empty spaces between them. WHen they stop, immediately stand on a corner for the turrets.
+When the **blades** appear, you can hit them as soon as they appear. You can even destroy them easily with a Fire Bomb, even better if it hits two of them. When they start to move, stay on the empty spaces between them. When they stop, immediately take position for the turrets.
 
-If the electric pillar appears, when it starts to emit a red spark, get ready to dodge the electricity in time.
+For the **electric pillar**, wait for it to emit a red spark before dodging. Though It won't shoot lighting immediately when it does this.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248714.png">
 
@@ -1329,11 +1327,11 @@ Defeat Oogie Boogie without taking damage on Nightmare Mode
 ```
 `CHALLENGE`
 
-Be quick with the cards, and remember to position yourself correctly. Be close to the central platform, then when you destroy one of the cards move slightly towards the empty space, enough to avoid the blades from the central platform. If you have Soul Robber Lvl 3 you'll destroy one in one combo. Ironically, the third and fourth hit will move you forward slightly, so keep that in mind.
+Be quick with the cards, and remember to position yourself correctly. Be close to the central platform, then when you destroy one of the cards move slightly towards the empty space, enough to avoid the blades from the central platform. If you have **Soul Robber Lvl 3** you'll destroy one in one combo. Ironically, the third and fourth hit will **move** you forward slightly, so keep that in mind.
 
-Seriously, avoid the gunners. They're not worth your time and energy.
+Seriously, avoid the **gunners**. They're not worth your time and energy.
 
-For the exploding dices, you should throw two of them at Oogie Boogie to give yourself much more safe space from the explosions. They won't deal extra damage to him, but better safe than sorry.
+For the **exploding dices**, you should throw two of them at Oogie Boogie to give yourself much more safe space from the explosions. They won't deal extra damage to him, but better safe than sorry.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248713.png">
 
@@ -1367,9 +1365,9 @@ Defeat the Fire King and Ice King without taking damage on Nightmare Mode
 ```
 `CHALLENGE`
 
-Fire Bomb will stop the Fire King Skeleton from doing anything while the Ice King Skeleton gets destroyed, making getting rid of this one very safe.
+Fire Bomb will stop the Fire King Skeleton from doing anything letting you destroy Ice King Skeleton safely.
 
-As for the Fire King Skeleton, you have to move behind it to hit it. Watchout when it growls and attack its behind when possible.
+As for the Fire King Skeleton, you have to move behind it to hit it. Watchout for its attacks then take the opportunity to attack it from behind when possible. Consider using a Blue Soul even to finish him fast.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248718.png">
 
@@ -1379,7 +1377,7 @@ Defeat Mega Oogie 1st Phase without taking damage on Nightmare Mode
 ```
 `CHALLENGE`
 
-Don't go for his feet. It makes you an easy target for his attacks. Especially the throw up attack will be harder to dodge. You'd also not be able to use the gas leaks to speed up the fight.
+Don't go for his feet. It makes you an easy target for his attacks. Especially the throw up attack will be harder to dodge from down there. You'd also not be able to use the gas leaks to speed up the fight.
 
 Make use of the invincibility extension to dodge his attacks. If you feel like you can't dodge an attack, you can fall down or get in the upper part based on where you are to make his attacks stop while he's executing them.
 
@@ -2350,9 +2348,9 @@ There are 5 decorations that you'll need to find here.
 </p>
 
 The **Red Ornament** can be found by hitting any of the trees you'll find around the town. Some are booby-trapped, but you need to search all of them to find this decoration.\
-The **Blue Ornament** is in **Hidden Place 17, Green Elf House**, to the north of town. You need to light up the 3 lanters right in front of the house at the same time with a Fire Bomb to gain access. Defeating all enemies there will earn you this decoration.\
+The **Blue Ornament** is in **Hidden Place 17**, the **Green Elf House**, to the north of town. You need to light up the 3 lanters right in front of the house at the same time with a Fire Bomb to gain access. Defeating all enemies there will earn you this decoration.\
 The **Christmas Stocking** is found by destroying the carousel to the north. You need to deflect the projectiles coming from the cats and penguins to destroy them. Stand in front of them when they're ready to shoot, and Soul Spin their projectile to make sure to hit them. Destroying all of them will also destroy the carousel and make the decoration appear.\
-The **Candle** is in **Hidden Place 18, Red Elf House**. To get here, you need to get on top of the house near the southern train tunnel, reachable with a spiral behind the house. Wait for the train to arrive, then jump on the present that is at the back. Wait for a bit until you see a spiral. Jump onto the spiral to enter the Hidden Place. Defeat all enemies here and you'll find the decoration.
+The **Candle** is in **Hidden Place 18**, the **Red Elf House**. To get here, you need to get on top of the house near the southern train tunnel, reachable with a spiral behind the house. Wait for the train to arrive, then jump on the present that is at the back. Wait for a bit until you see a spiral. Jump onto the spiral to enter the Hidden Place. Defeat all enemies here and you'll find the decoration.
 The last one, the **Star**, is found on top of an house, to the right of the Christmas Tree. You need to get on top of the train that appears to the northern train tunnel to reach it, but this one won't go near the star until you hit the switch near the tunnel to change its direction. Get in front of the switch, and when you see the train in the background, grab the switch and run on top of the tunnel. Drop on top of the present in the back of the train and wait. Jump immediately into the spiral that you should see after a while, and it'll take you to the decoration.
 
 After getting all of them, go back to the elf and just talk to him.
