@@ -378,7 +378,7 @@ Don't use the first Skeletons that'll appear. Wait for the Skeletons that appear
 **Damage**\
 Shadow Oogie can actually hit you with his pirouette when he throws the dices. Make sure to keep your distance from him.
 
-The ghosts during the boss fight will actually come after you. If they are near you, take care of them.
+The ghosts during the boss fight will actually come after you. If they are near you, Soul Spin will take care of them.
 
 **!-Count**\
 You can get these by perfecting the Dance Mode against Shadow Oogie.
@@ -399,18 +399,16 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 5 | 5 | 5
 
 **Time**\
-This chapter has only 2 obbligatory fights that you have to do to progress: inside the manhole (Hidden Place 1), and in front of the main gate. Everything else can be skipped for a faster time. 
+This chapter has only 2 obbligatory fights that you have to do to progress: inside the **manhole**, and in front of the **main gate**. Everything else can be skipped. 
 
 **Combo**\
 The enemies in **Hidden Place 1** may prove difficult because of the Heat Skeletons. You can use the ones in front of the gate after meeting with Clown or even use **Hidden Place 2** on top of the Town Hall.
 
 **Damage**\
-Be careful about the **Heat Skeletons**. They can throw their bones even off-screen, and the ones in Oogie Mode throws them much faster. Soul Spin can redirect their attack if you hit it in time.
-
-You can also grab the skeletons and throw them at each other to control them better.
+The **Heat Skeletons** can throw their bones even off-screen, and in Oogie Mode they throw them much faster. Soul Spin the bones to send them back to them and deal damage.
 
 **!-Count**\
-You can get these in the sewer if you can deal with the Heat Skeletons. Otherwise do these in front of the gate after finding Clown.
+You can get these in the **sewer** if you can deal with the Heat Skeletons. Otherwise, do these in front of the gate after finding **Clown**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248564.png">
 
@@ -428,16 +426,16 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 24 | 30 | 30
 
 **Time**\
-Soul Cycle the Lock's fight to finish it faster. Remember to replenish its duration with Blue Souls before it becomes red.
+Use **Soul Cycle** during the Lock's fight to finish it faster. Remember to replenish its duration with **Blue Souls** before it becomes red.
 
-Follow Zero to which Hangmen he has located. The map will give you an idea of their location.
+Follow **Zero** to which Hangmen he has located. The map will give you an idea of their location.
 
 <p align="center">
 <img src="https://github.com/RetroAchievements/guides/assets/133049176/244bdbcf-bc54-4d6c-8366-5995b5a6adcc" width="600" height="450">
 <p/>
 
 **Combo**\
-Only place where you can do this seems to be during the Lock fight. Soul Cycle the enemies, and replenish its duration with Blue Souls, until the yellow skeletons appear. Interrupt Soul Cycle or let it finish and proceed to the usual method to get combos.
+You can get some of the combos during the Lock's fight with Soul Cycle. If the Orc Skeletons appear, it is better to let Soul Cycle end and get combos the normal way to not risk defeating the remaining Skeletons.
 
 **!-Count**\
 Right at the start of the Lock fight you'll be right in front of three Skeletons in range for your taunt. You can spam Taunt constantly against them until you've reached the needed amount.
@@ -458,21 +456,20 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 20 | 25 | 25
 
 **Time**\
-The tombstones can be lifted up quickly with **Soul Robber Lvl 2**. You may have enough time to go to the **Witches' Shop** to buy it, assuming you have enough Souls. Otherwise, make do without it or think about it later.
+The **tombstones** can be lifted up more easily with a **Soul Robber Lvl 2**. Though if you still need to buy it, going to the Witches Shop attempting to make it in time for the rank will cut it too close, so much you'd need to be fast. You can just simply come back to this chapter after you bought the upgrade to not deal with this headache.
 
-Here's another map of their location.
+Here's another map for the tombstones.
 
 <p align="center">
 <img src="https://github.com/RetroAchievements/guides/assets/133049176/7dfaa7f8-4c38-4143-8a4b-c1785d2bc9d5" width="600" height="450">
 <p/>
 
-One thing to keep in mind for a better time: when you reach the other part of the graveyard, don't go near the tomb on top of the hill, the one right beside the spiral. Go instead for the one near the building full of spiderwebs and close it. Then go back to the one on top of the hill, defeat the enemies there and close that one. That'll make the enemies that were supposed to be there not appear, and you'll be free to use the spiral near there to get to the other tombstone.
+One thing to keep in mind for a better time: when you reach the **Old Graveyard**, don't go near the tomb on top of the hill, the one after the statues that spit fire. Go instead for the one near the building full of spiderwebs and close it. Then go back to the one on top of the hill and close it. That'll make the enemies that were supposed to be here not appear, and you'll be free to use the spiral near there to get to the other tombstone.
 
 **Combo**\
-You'll encounter Skeleton Trolls in this chapter. These can be difficult to make combos out if you don't know how.\
-They always roar before taking action, or right after getting taunted. You can stun lock them with taunts right when they finish to roar to make them unable to attack you. After a taunt, follow it up with about 2 hits (that are also powered up due to a successfull taunt), and when its about to finish roaring hit the taunt.
+The Skeleton Trolls can be used, but are sort of difficult to deal with. If you taunt them, they always right after roar and immediately attack. You can take advantage of this by taunting, make 2 attacks, and when they start to roar taunt again to effectively get them stuck.
 
-If you can't deal with the troll, there are also Skeletons that'll appear in the tombstone to the right of where you start the chapter in to get combos. 
+If you can't deal with the troll, there are also Skeletons that'll appear near the tombstone to the right of where you start the chapter in to get combos. Much easier to deal with and six can appear.
 
 **Damage**\
 You are vulnerable when trying to close the tombstones, so be quick in closing them or wait for the enemies to not be around you.
@@ -500,9 +497,11 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 47 | 59 | 59
 
 **Time**\
-Lock can be defeated easily with powered up Soul Spins. Lock him down with Taunts, then do a Soul Spin, and repeat until defeated.
+**Lock** can potentially waste some time here. Blue Soul and Soul Spin will deal massive amount of damage against him, but you need to hit him, of course. Either hit him when he's in the air or try to stun lock him with taunts.
 
-For the Mega Spider, i'm afraid you have to take any chances you can take to hit its weakspot. Though try to power up your normal combo and follow it up immediately with a Soul Spin to deal the most damage to the spiders.
+For the **Mega Spider**, take any opportunity you can to hit its weakspot. It is faster to force it to reveal its weakspot by moving on a side, wait for it to attack, then dodge its attack and move quickly to the weakspot.
+
+For the **tiny spiders**, the most damage you can do against them is a charged up normal combo followed up immediately by a Soul Spin. This will hit most of the spiders and attract some of them near you.
 
 **Combo**\
 The combo can be done through Dance Mode against the Mega Spider. The same applies with !-Count.
@@ -529,17 +528,17 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 24 | 30 | 30
 
 **Time**\
-The **Trick and Tricks** can make you waste some time with their traps. You can defuse them by hitting them from far enough to reach with Soul Robber. Don't even try to dodge them.
+The Trick and Tricks can make you waste some time with their traps. You can defuse them by hitting them from far enough to reach with Soul Robber. Don't even try to dodge them.
 
-**Shock**'s fight can be done quickly with **Soul Cycle**. If you don't have **Blue Souls**, make sure to have them before this.
+**Shock**'s fight can be done quickly with Soul Cycle. If you don't have Blue Souls, make sure to have them before this.
 
 Make sure to have 1000 Souls for the **Bone Biscuits** also. You can get some souls by going to the left of the lever that deactives the electric gate in the **Acid Works**. This is also a quicker way to get back to the entrance.
 
 **Combo**\
-**Soul Cycle** during the **Shock**'s fight will bring you to this amount easily. If for some reason you couldn't do it, the Trick and Treats in the **Acid Works** are also an option, as long as you deal with the **gargoyle** and the **traps**.
+Soul Cycle during the **Shock**'s fight will bring you to this amount easily. If for some reason you couldn't do it, the Trick and Treats in the **Acid Works** are also an option, as long as you deal with the **gargoyle** and the **traps**.
 
 **!-Count**\
-Use the **Trick and Treats** in **Acid Works**.
+Use the Trick and Treats in **Acid Works**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248682.png">
 
@@ -604,7 +603,7 @@ Also trying to open its head will give you some notes. Do this when you're sure 
 This can only be done while performing a Dance Mode with perfect combo.
 
 **Damage**\
-Stand far enough from the machine guns so hit them safely before they reach you.
+Stand far enough from the machine guns to hit them safely before they reach you. Remember that they'll appear again after the blades. Position yourself immediately far from where they'll appear when the blades are gone.
 
 If you want to open its head and throw the pieces of brain after, it is better to do this when its machinery stop moving.
 
@@ -629,16 +628,16 @@ S Rank | Easy | Normal  | Nightmare
 **Time**\
 You have to go from the **Nightmare Lab** to the **Pumpkin Patch**, right at the left of the main gate of Halloween Town. Though you may have some time to go to the Witches' Shop to get some upgrades here.
 
-When you progress through the Pumpkin Patch, an announcement from Oogie shoul start. Normally continuing through this area where the announcement starts will make enemies appear, which includes Ogres and Phantoms. You can simply stand still and let the announcement finish to make no enemies or only some enemies appear to save some time.
+When you progress through the **Pumpkin Patch**, Oogie Boogie will start to speak. Normally continuing through this area where the announcement starts will make enemies appear, which includes Trolls and Ghosts. You can simply stand still and let the announcement finish to make just a few enemies appear in this area. 
 
 **Combo**\
-You can either use **Igor's Room**, right to the left of the Nightmare Lab, or use Hidden Place 2, on top of the Town Hall reachable using a spiral, to get to the needed amount of combos. Though you may as well use igor's Room since you start right in the Nightmare Lab in this chapter.
+Use Igor's Room, right to the left after you exit the **Nightmare Lab**. The **Hidden Place 2** on top of the **Town Hall** is also another option.
 
 **Damage**\
-This chapter will introduce the hidden enemies, right at the entrance of the Pumpkin Patch. It safest to just throw a Re-possession present at them to reveal them and turn them to normal. Or if you're confident enough, go past them and dodge in time when they try to hit you.
+This chapter will introduce the **hidden enemies**, right at the entrance of the **Pumpkin Patch**. Trying to run and dodge past them is very risky. It safer to throw the Re-Possession presents at them to reveal them and make them less dangerous. 
 
 **!-Count**\
-**Igor's Room** is a good option, as is the entrance of the Pumpkin Patch by throwing Re-possession presents at the hidden enemies, since you get !-points with them.
+**Igor's Room** is a good option to get some easy !-points.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248685.png">
 
@@ -656,7 +655,7 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 24 | 30 | 30
 
 **Time**\
-For being a maze, this chapter is very straightforward. Just hit the switches and proceed. One switch will require you to jump on a spiral to get through. After hitting that switch, jump onto the spiral to get back where you were and run all the way east until you get past a bridge to finish the chapter.
+For being a maze, this chapter is very straightforward. Just hit the switches and proceed. One switch will require you to jump on a spiral to reach it. After hitting that switch, jump onto the spiral to get back where you were and run all the way east until you get past a bridge to finish the chapter.
 
 **Combo**\
 I'm afraid you either have to use the **Hidden Place 9**, behind the waterfall (it has ghosts, so it might be a bit annoying), or the Trolls that appear right in front of the bridge that ends the chapter. All else fails, you can go back to Halloween Town and get to **Hidden Place 2** to get the neede combos.
@@ -958,16 +957,16 @@ As for the **Oogie Door's trials**:\
 **Thanksgiving Oogie Door**: Use Soul Cycle to defeat all the enemies as fast as possible.\
 **Valentine Oogie Door** & **Easter Door**: Use Fire Bombs to take out the King Skeletons faster.
 
-When done, return to Spiral Hill to substitute the doors.
+When done, return to **Spiral Hill** to substitute the doors.
 
 **Combo**\
 You'll have enough enemies during the Thanksgiving Oogie Door trial to get to this number. You won't be able to reach this number before going through all your Blue Souls with Soul Cycle, so you may need to get combos the normal way.
 
 **Damage**\
-Any of the trials are risky enough to get hit, even more against the King Skeletons. If you follow what is written in the Time part, it should make it likely to be damaged.
+Any of the trials are risky enough to get hit, even more against the King Skeletons. If you follow what is written in the time part, it should make it less likely to be damaged.
 
 **!-Count**\
-The three skeletons outside of the Valentine's Door area are a good choice to get !-points. You won't be able to get this during the trials due to the risk of failing them.
+The three skeletons outside of the Valentine's Door area are a good choice to get !-points. Don't go for them during the trials, or else you may fail them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248694.png">
 
