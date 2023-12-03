@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/RetroAchievements/guides/assets/133049176/8c66ecb5-f982-421d-9d1d-6f560f2775df"/>
+  <img src="https://github.com/RetroAchievements/guides/assets/133049176/60544d91-2eb4-4d7e-8d03-bb5bed8edf2a"/>
 </p>
 
 <p align="center">
