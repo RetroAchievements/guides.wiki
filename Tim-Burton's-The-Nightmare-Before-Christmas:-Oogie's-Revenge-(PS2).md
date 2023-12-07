@@ -77,21 +77,14 @@ Each difficulty will change the position of the markers. Higher difficulty level
 
 This game features a **ranking system**. This system assings you ranks based on your performance in a chapter, leading to also an overall rank based on what you got. The game ranks you based on 4 factors:
 
-**Time**\
-This is how much time you've spent to beat the chapter. This time ticks not only while you're playing, but also during cutscenes and while going through any menus too. 
+* **Time** - This is how much time you've spent to beat the chapter. This time ticks not only while you're playing, but also during cutscenes and while going through any menus too. 
+* **Combo** - This is highest amount of hits you dish out to the enemies. The combo counter is not broken by getting hit, but it can expire if not hits are dealt for some time.
+* **Damage** - This is the amount of hits taken, may it be from either enemies, traps or enviromental hazards. The lower this amount, the better ranking you'll get. The game assigns you 1 point each time you got hit from anything, while in Nightmare Mode you get 2 points.
+* **!-Count** - This is the amount of !-points you earned. These points can be mainly be gotten by taunting enemies or startling them with presents. They can also be earned with Soul Cycle or with Dance Mode, by hitting the inputs right in the middle of the two markers.
 
-**Combo**\
-This is highest amount of hits you dish out to the enemies. The combo counter is not broken by getting hit, but it can expire if not hits are dealt for some time.
+After beating a chapter, you'll earn a rank based on which requirement has been reached: **D**, **C**, **B**, **A**, **S**. **D** being the lowest rank, **S** the highest, and most difficult to reach rank. The requirements change based on what difficulty has been selected, **Nightmare Mode** having naturally the hardest records to reach for the highest rank.
 
-**Damage**\
-This is the amount of hits taken, may it be from either enemies, traps or enviromental hazards. The lower this amount, the better ranking you'll get. The game assigns you 1 point each time you got hit from anything, while in Nightmare Mode you get 2 points.
-
-**!-Count**\
-This is the amount of !-points you earned. These points can be mainly be gotten by taunting enemies or startling them with presents. They can also be earned with Soul Cycle or with Dance Mode, by hitting the inputs right in the middle of the two markers.
-
-After beating a chapter, you'll earn a rank based on which requirement has been reached: **D**, **C**, **B**, **A**, **S**. D being the lowest rank, S the highest, and most difficult to reach rank. The requirements change based on what difficulty has been selected, **Nightmare Mode** having naturally the hardest records to reach for the highest rank.
-
-The highest score achieved will be saved by the game and rewritten if a better score has been reached. The game uses these recorded records to assign the overall ranking to a chapter, without caring about what overall ranking has been earned at the end of the chapter. That doesn't mean that one has no value, as based on the highest overall rank reached at the end of the chapter will award you Souls, up to 1.000 Souls.
+The highest score achieved will be **saved** by the game and rewritten if a better score has been reached. The game uses these recorded records to assign the overall ranking to a chapter, without caring about what overall ranking has been earned at the end of the chapter. That doesn't mean that one has no value, as based on the highest overall rank reached at the end of the chapter will award you Souls, up to 1.000 Souls.
 
 <p align="center">
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/e84d483c-807d-4201-853c-579d5febabde"/>
@@ -104,14 +97,14 @@ The highest score achieved will be saved by the game and rewritten if a better s
 * Not only is **Soul Spin** your best tool for making combos, but when empowered, or when a **Blue Soul** is used, it'll deal very high damage if all hits connect. It is less ideal against lesser enemies since they'll instead get pushed away.
 * **Soul Cycle** is very good in certain rooms in the game where there's an horde of enemies that you need to defeat fast.
 * **Soul Slam** and **Soul Cycle** have a duration for how long you can keep using them. If you use **Blue Souls** before the Soul Robber starts to become **red**, you'll replenish its durability, extending the duration of the move.
-* **Pumpkin King** has highly damaging attacks. Especially Fire Bomb can take out King Skeletons in a few hits. However the costume is needed in different points in certain chapters, like lighting up stuff or destroying wooden planks, in order to progress. It is suggested to not use too many Red Souls, save at least a few a them just in case.
+* **Pumpkin King** has highly damaging attacks. Especially Fire Bomb can take out King Skeletons in a few hits. However the costume is needed in different points in certain chapters, like lighting up stuff or destroying wooden planks, in order to progress. It is suggested to save at least a few a them just in case.
 * **Santa Jack**'s presents have different utilities:
   * **Re-possession** is used to collect !-points and to turn enemies to normal.
   * **Scared Stiff** is really good against hidden ghosts or to crowd control many enemies.
   * **Cold Front** can block a problematic enemy if needed, and it's the only present that deals damage.
 * Enemies in **Oogie Mode** get increased health, faster attacks, and also get new attacks. You'd need to turn them back to normal with the **Re-possession** presents, or just be constantly dodging with them. Defeating these variants do lead to more Souls.
-* Hidden enemies, on top of always being in **Oogie Mode**, will most likely hit you if you get near them. Re-possession presents will take them out from their hiding spot and also turns them back to normal.
-* Usually in chapters that have boss fights you can do both combo and !-count requirement by doing a perfect **Dance Mode**. Pressing the inputs right in the middle between the two markers increases combo count by 1 and also increase the !-count by 1.
+* **Hidden enemies** will make a hard to dodge attack when near them. Re-possession presents will take them out from their hiding spot, as well as turning them to normal.
+* Usually in chapters that have boss fights you can do both combo and !-count requirement by doing a perfect **Dance Mode**. Pressing the inputs right in the middle between the two markers increases **combo** count by 1 and also increase the **!-count** by 1.
 * You can extend the invicibility in your **dodge** by immediately changing to one of your costumes right after executing a dodge. This is because the costume change animation has invincibility, and dodging cancels that animation but not the invincibility from it.
 * Getting all the **figurines** in the game will reward you with **Infinite Red Souls**. Not only this makes some parts in the game much easier to go through, but this powerup won't lock you out of any achievements. You can choose to wait until getting this power-up to make things easy, but you can also do OK without it.
 
@@ -119,17 +112,17 @@ The highest score achieved will be saved by the game and rewritten if a better s
 
 ## Progression
 
-Story related achievements that will be earned just by playing the game naturally. 
+Story related achievements. These are guaranteed to be earned while playing through the game.
 
 ## Rank S
 
-This part will be dedicated to everything about getting **rank S** in all the chapters. This is to earn the achievement <code>The Seven Holidays King</code>, and it also requires us to be on **Nightmare Mode**, making the score that is needed to reach much more difficult.
+Dedicated to everything about getting **rank S** in all the chapters. This is to earn the achievement <code>The Seven Holidays King</code>, and it also requires us to be on **Nightmare Mode**, making the score that is needed to reach much more difficult.
 
 Despite the achievements requiring A rank and no difficulty requirement to unlock, all the tips and requirements will be written in the A rank achievements. Reason is also because i couldn't find the requirements for A rank. But knowing what is required for S rank should inderectly tell you what is required for A rank anyway.
 
 ## Damageless, Full Combo 
 
-Everything regarding defeating bosses without taking any damage or making full combos during Dance Mode.
+Achievements regarding defeating bosses without taking any damage or making full combos during Dance Mode.
 
 All of these achievements require **Nightmare Mode** selected. The difficulty doesn't change many things but it does still make these harder: Enemies and Bosses get increased health by a substantial amount. Dance Mode's markers get closers to each other, in turn requiring more precision with your inputs. Doesn't sound much, but it does make things harder to accomplish.
 
@@ -1760,6 +1753,8 @@ Some tips that i suggest you to follow:
 * The only upgrades that you'll ever need are the Soul Robber's and the Pumpkin King Costume. You can consider the Re-possession present upgrades if you feel the need for them.
 * It's not necessary to go after the Crystal Skulls, but you may go after some fast and easy to get Golden Pumpkins to extend your life bar.
 * Consider getting some S ranks in each chapter. They reward you 1000 Souls which does make getting upgrades quicker and eliminates the need to go out of your way looking for Souls. Easy Mode also reduces the prices of the items at the Witchew' Shop so you won't even need that many Souls in total.
+
+Below I'll provide a walkthrough of the game. It can be used in case you need to remember how to beat a chapter in particular, or to know how to beat it more quickly.
 
 ***
 
