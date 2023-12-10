@@ -850,18 +850,35 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 24 | 30 | 30
 
 **Time**\
-It is sort of complicated to know at first in which platform to move and what else. Make sure to know beforehand what is the pathing that will take you to the end of Oogie's Corridor.
+You'd need to learn the pathing through the maze at first. Providing a map won't be that useful, so i'll try my best to give the direction to take to go through the chapter.
 
-The Mega Spider here is the same as the one in Chapter 5. Anything said there will also apply here as well.
+<details><summary>Pathing</summary>
+
+**Magma Maze**\
+Jump onto the spiral next to you. Then jump onto the next one continuing to the right.\
+Jump the northern spiral. Wait for the platform to arrive and then walk on it.\
+After arriving at its destination, walk to the right. Wait for the platform ahead to stop under the skeleton then latch on the spiral to drop onto the platform.\
+Walk south to a set of spiral you have to jump to. Walk past the first see-saw than jump onto the spiral. Wait for the moving platform to arrive then walk onto it. There will be turrets that'll shoot skulls at you. Wait for it to shoot, then move.\
+Wait for the spinning blades to stop then jump onto the spirals. When you've reached the other side, avoid the flaming statues and proceed to through the door.
+
+**Passage of Pain**\
+Get onto the first platform and the next. Get on top of the third one and light up the candle with the Pumpkin King Costume to make it move again.\
+Jump onto the spiral and move to the south where you should see a platform coming up. When you get onto this platform, you can also drop from it moving to the right to end up on the platform below. Go north and get onto the purple platform. Then jump onto the spiral at the end of its path.\
+Go through the see-saws, jump onto the spirals, then wait for the spinning blades before jumping onto the spirals. For the last spiral, wait for the platform to stop closers to the skeleton before jumping.\
+Move south where you'll find another platform that goes up and down. Wait to move all the way down the jump onto the last spiral. Finally move north through the passage.
+
+</details>
+
+The Mega Spider here is the same as the one in Chapter 5. Any strategies for that will also work for this one.
 
 **Combo**\
-While going through the Magma Maze, you should pass through a big skull you can go into through a spiral. There's a Hidden Place there that has Skeletons you can use for some combos.
+While going through the **Magma Maze**, you should pass through a **big skull** you can go into with a spiral. There's a **Hidden Place** there that has Orc Skeletons you can use for some combos.
 
 **Damage**\
-Avoid the traps, naturally. But watchout for the one that shoots skulls in the Magma Maze. Wait for it to shoot, Soul Spin the skulls if needed, and then move through the maze carefully.
+Avoid the traps, naturally. But watchout for the one that shoots skulls in the **Magma Maze**. Wait for it to shoot before moving. You can use Soul Spin to redirect the skulls but you won't be able to destroy it.
 
 **!-Count**\
-Use the Hidden Place mentioned in the Combo part. You may want to use presents here because of the number of skeletons.
+Use the **Hidden Place** mentioned in the Combo part. You may want to use presents here because of the number of skeletons.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248691.png">
 
@@ -879,7 +896,7 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 32 | 41 | 41
 
 **Time**\
-Don't forget to throw the **exploding dices** in his mouth when possible. You'll waste an enormous amount of time if you don't. Also use Blue Soul when he's stunned for more damage.
+Don't forget to throw the **exploding dices** in his mouth when possible. You'll waste an enormous amount of time if you don't.
 
 The **gunners** don't add that much damage to make them important to destroy. You can make do without them.
 
@@ -887,12 +904,11 @@ The **gunners** don't add that much damage to make them important to destroy. Yo
 It's done with a perfect **Dance Mode**.
 
 **Damage**\
-Keep your distance from the cards and get closers to the empty space to evade the blades at the centra platform. This is mostly the one to be worried about.
+The part to be more worried about would be the part with the cards. Destroy one fast and get a bit closer to its place to avoid the blades at the center. 
 
-Ignore the **gunners** and just stay away from them.
 
 **!-Count**\
-Also done with Dance Mode.
+Also done with **Dance Mode**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248692.png">
 
@@ -910,16 +926,16 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 24 | 30 | 30
 
 **Time**\
-Remember that you need to interact with the **Mayor**, the **Hanging Tree** and **Zero's Dog House** to start looking for the Spiral Hill Key.
+Remember that you need to interact with the **Mayor**, then the **Hanging Tree**, then the **Zero's Dog House** in the **Tomb of Tears** to be able to find the **Spiral Hill Key**.
 
 **Combo**\
-You can just use the **Hidden Place** on top of the Town Hall. It's quite literally on top of you where you're starting.
+You can just use the **Hidden Place** on top of the Town Hall. It's literally on top of you where you're starting this chapter.
 
 **Damage**\
-Avoid taking damage from the statues, both in **Tomb of Tears** and in the **Old Graveyard**.
+Not much going on here. But be aware of the **statues** that you'll have to pass by, both the purple mist ones and the flamethrower ones.
 
 **!-Count**\
-The **Hidden Place** on top of the Town Hall is a fine choice.
+Might as well use the **Hidden Place** on top of the Town Hall.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248693.png">
 
@@ -943,12 +959,12 @@ The map will help you understand which path takes where.
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/f38ef862-0f56-463e-b3c3-d2c9a623c9fe"/>
 </p>
 
-The fastest path to take to do everything is the following: Halloween Door > Independence Day Door > St. Patrick's Day Door > Valentine Door > Easter Door & Thanksgiving Door.
+The fastest path to take to do everything is the following: Halloween Door > Independence Day Door > St. Patrick's Day Door > Valentine Door > Thanksgiving Door > Easter Door.
 
-As for the **Oogie Door's trials**:\
-**Halloween Oogie Door**: Use Scared Stiff to the hidden enemies to the right to block the King Ghosts and defeat them easily.\
-**Thanksgiving Oogie Door**: Use Soul Cycle to defeat all the enemies as fast as possible.\
-**Valentine Oogie Door** & **Easter Door**: Use Fire Bombs to take out the King Skeletons faster.
+As for the **Oogie Door's trials**, some suggestions to make them easier:\
+**Halloween Oogie Door** - Use **Scared Stiff** to the hidden enemies to the right to block the King Ghosts and defeat them easily.\
+**Thanksgiving Oogie Door** - Use **Soul Cycle** to defeat all the enemies as fast as possible.\
+**Valentine Oogie Door** & **Easter Door** - Use **Fire Bombs** to take out the King Skeletons faster.
 
 When done, return to **Spiral Hill** to substitute the doors.
 
@@ -956,10 +972,12 @@ When done, return to **Spiral Hill** to substitute the doors.
 You'll have enough enemies during the Thanksgiving Oogie Door trial to get to this number. You won't be able to reach this number before going through all your Blue Souls with Soul Cycle, so you may need to get combos the normal way.
 
 **Damage**\
-Any of the trials are risky enough to get hit, even more against the King Skeletons. If you follow what is written in the time part, it should make it less likely to be damaged.
+It can be really easy to take some hits during any of the trials here. You can make it less risky by following the suggestions in the time part. And of course, always be dodging!
 
 **!-Count**\
-The three skeletons outside of the Valentine's Door area are a good choice to get !-points. Don't go for them during the trials, or else you may fail them.
+This would be difficult to do during the **Oogie Door's trials** because of how hard these trials can be. I would avoid trying to get them in the trials.
+
+The three skeletons outside of the **Valentine's Door** area are a good choice instead to get the !-points.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248694.png">
 
