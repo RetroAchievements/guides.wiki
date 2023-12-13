@@ -114,21 +114,23 @@ The highest score achieved will be **saved** by the game and rewritten if a bett
 
 Story related achievements. These are guaranteed to be earned while playing through the game.
 
+Most of these achievements are about **boss fights** on certain chapters and retrieving a **Holiday Door** after defeating said bosses. These will have a guide on how to defeat them and anything else to be aware of when against them.
+
 ## Rank S
 
-Dedicated to everything about getting **rank S** in all the chapters. This is to earn the achievement <code>The Seven Holidays King</code>, and it also requires us to be on **Nightmare Mode**, making the score that is needed to reach much more difficult.
+Dedicated to getting **rank S** in all the chapters, to ultimately earn the achievement <code>The Seven Holidays King</code>. This also require to play the game on **Nightmare Difficulty**, which changes the requirements to reach the highest rank to be more difficult.
 
-Despite the achievements requiring A rank and no difficulty requirement to unlock, all the tips and requirements will be written in the A rank achievements. Reason is also because i couldn't find the requirements for A rank. But knowing what is required for S rank should inderectly tell you what is required for A rank anyway.
+All the information on how to reach this ranking will be written in each of the **rank A** achievements, so to also, at the same time, cover these achievements too, since it'll basically the same ordeal.
 
 ## Damageless, Full Combo 
 
 Achievements regarding defeating bosses without taking any damage or making full combos during Dance Mode.
 
-All of these achievements require **Nightmare Mode** selected. The difficulty doesn't change many things but it does still make these harder: Enemies and Bosses get increased health by a substantial amount. Dance Mode's markers get closers to each other, in turn requiring more precision with your inputs. Doesn't sound much, but it does make things harder to accomplish.
+All of these achievements also require **Nightmare Mode** selected. The difficulty doesn't make very significant changes, but it does still make these harder: The bosses, but enemies in general, get **increased health** by a substantial amount. Dance Mode's markers get **closer to each other**, in turn requiring more precision with your inputs. It may not sound much, but these do make the achievements harder with these simple changes.
 
 ## Miscellaneous
 
-Everything else like **Items**, **Collectibles**, **Upgrades** and **Hidden Places**, or anything that does not belong anywhere else, will be here.
+Everything else like **Items**, **Collectibles**, **Upgrades** and **Hidden Places**, or anything that does not belong anywhere else.
 
 Some of these items will require you to get them from the **Witches' Shop**, while others you'll need to find them in certain areas in the game or in secret areas named **Hidden Places**.
 
@@ -137,9 +139,7 @@ One thing of note is the **Pumpkin Shield**. This item does not count towards <c
 ## The Speedrun Before Christmas
 
 This final part will be entirely dedicated to the speedrun achievement, <code>The Speedrun Before Christmas</code>.\
-It may sound rather daunting but the time required is actually forgiving enough. Of course as long as you've beaten the game and know what to do. Either way a walktrough will be provided in case there is a need for it.
-
-Nothing like speedrunning black magic is required to reach the target time here. You may however want to at least read the tips for this achievement. They are rather important and will this achievement more smoothly to earn.
+It may sound rather daunting but the time required is actually forgiving enough. No things like speedrun black magic is necessary, or ever needed, to reach this time. It is still best to wait until you've at least beat the game once to be ready for this of course.
 
 # Achievements
 
@@ -959,12 +959,13 @@ The map will help you understand which path takes where.
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/f38ef862-0f56-463e-b3c3-d2c9a623c9fe"/>
 </p>
 
-The fastest path to take to do everything is the following: Halloween Door > Independence Day Door > St. Patrick's Day Door > Valentine Door > Thanksgiving Door > Easter Door.
+You have to first return the doors you have to have access to the areas that have ther Oogie's Doors. With this in mind, an effective path is the following:\
+Independence Day Door > St. Patrick's Day Door > Halloween Oogie Door > Valentine's Day Oogie Door > Thanksgiving Oogie Door > Easter Door
 
-As for the **Oogie Door's trials**, some suggestions to make them easier:\
+As for the **Oogie Door's trials**:\
 **Halloween Oogie Door** - Use **Scared Stiff** to the hidden enemies to the right to block the King Ghosts and defeat them easily.\
 **Thanksgiving Oogie Door** - Use **Soul Cycle** to defeat all the enemies as fast as possible.\
-**Valentine Oogie Door** & **Easter Door** - Use **Fire Bombs** to take out the King Skeletons faster.
+**Valentine's Day Oogie Door** & **Easter Door** - Use **Fire Bombs** to take out the King Skeletons faster.
 
 When done, return to **Spiral Hill** to substitute the doors.
 
@@ -1026,20 +1027,25 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 5 | 5 | 5
 
 **Time**\
-All you have to do is go back to Hinterlands and put back the **Halloween Door**, the **Valentine Door**, the **Thanksgiving Door**, and the **Easter Door** to the area where they belong. Then go to the path that opens up in the area where you can go to the Thanksgiving Door and the Easter Door to get to the **Seven Holidays** area, which is where you return the **Christmas Door** to its place.
+All you have to do is just put back the remaining Holiday Doors to their place.
 
 <p align="center">
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/f38ef862-0f56-463e-b3c3-d2c9a623c9fe"/>
 </p>
 
+Follow this pathing:\
+**Halloween Oogie Door** > **Valentine's Day Oogie Door** > **Thanksgiving Oogie Door** > **Easter Door**.
+
+Then go to the path that opens up in the area where you can go to the **Thanksgiving Door** and the **Easter Door** to get to the **Seven Holidays** area, which is where you can return the **Christmas Door** to its place.
+
 **Combo**\
-Pretty much any enemy in the Hinterlands. Some good targets are the ones outside of the Valentine's Door area.
+There are some Skeletons outside of the **Valentine's Day Door** area that you can use.
 
 **Damage**\
-No trials will be here this time. You shouldn't have any problems with this.
+No trials will be here this time. You shouldn't have nothing to worry about this time around.
 
 **!-Count**\
-Use the skeletons outside the Valentine's Door area, or just about anyone.
+Use the skeletons outside the **Valentine's Day Door** area, or just about anyone.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248696.png">
 
@@ -1780,19 +1786,17 @@ Below I'll provide a walkthrough of the game. It can be used in case you need to
 
 **[Town Square - Fountain Area]**
 
-Fight the 3 skeletons, and the next 3 skeletons that appear right after.
+Fight the three skeletons, and the next three skeletons that appear right after.
 
-When Oogie Boogie begins his announcement, the skeletons will continue to spawn endlessly until he starts laughing. When he laughs, immediately defeat the skeletons.
+When Oogie Boogie begins his announcement, the skeletons will continue to spawn endlessly until he stops talking. When he starts to laugh, the skeletons will stop spawning. Defeat them right when he starts laughing.
 
-After the cutscene, move immediately in the Town Hall to start the boss fight.
+After the cutscene, move immediately in the **Town Hall** to start the boss fight.
 
 **[Town Square - Town Hall]**
 
 **[Boss Fight - Shadow Oogie]**
 
-Refer to <code>This is Oogie-Town</code>
-
-Use your Blue Souls and hit him constantly with your Soul Robber. You should then be able to finish him off with a Dance Mode.
+Use your Blue Souls and hit him constantly with your Soul Robber. Collect the notes to defeat him faster with **Dance Mode**. Nothing much to say here.
 
 After the fight, you'll get the **Halloween Door**.
 
@@ -1804,25 +1808,27 @@ After the fight, you'll get the **Halloween Door**.
 
 **[Town Square - Town Hall]**
 
-Talk to Corpse Kid. Then move to the Witches' Shop north from where you are. Enter the door to the shop ignoring the enemies.
+Talk to **Corpse Kid**. Then move to the **Witches' Shop** north from where you are. Enter the door to the shop, ignoring the enemies.
 
 **[Town Square - Witches' Shop]**
 
-It's unlikely that you'll have anything to buy so after the cutscene immediately exit.
+If needed, stock up on Blue Souls. Most likely you won't have anything else that you can buy.
+
+After the cutscene, exit immediately.
 
 **[Town Square - Town Hall]**
 
-Run back to the fountain and talk to Corpse Kid again. Then interact with the manhole, entering Hidden Place 1.
+Run back to the fountain and talk to **Corpse Kid** again. Then interact with the rattling manhole to enter **Hidden Place 1**.
 
 **[Town Square - Hidden Place 1]**
 
-Defeat all the enemies in here. Talk Clown, then exit the area by jumping to the spiral.
+Defeat all the enemies in here. Talk **Clown**, then exit the area by jumping to the spiral.
 
 **[Town Square - Town Hall]**
 
-Go to the gate and defeat all the enemies that should appear. Their numbers are actually random here, but it's not actually relevant.
+Go to the gate and defeat all the enemies that should appear. Their numbers here are actually randomized, but it's not that relevant.
 
-After defeating all the enemies, talk with Clown.
+After defeating all the enemies, talk with **Clown**.
 
 </details>
 
@@ -1832,13 +1838,13 @@ After defeating all the enemies, talk with Clown.
 
 **[Graveyard - Tomb of Tears]**
 
-Go past all the enemies and reach the big tree by following the path. Talk to the Hanging Tree, then go back to the graveyard entrance.
+Go past all the enemies and reach the big tree by following the path. Talk to the **Hanging Tree**, then go back to the graveyard entrance.
 
-While getting here you'll start a fight with Lock's Skeletons. A goof way to dispatch them is with a Soul Cycle, replenishing it when needed with Blue Souls. You can also defeat them with a normal combo, as in easy mode they won't be that tanky.
+While getting there you'll start a fight with **Lock**'s Skeletons. A good way to dispatch them is with a Soul Cycle, replenishing it when almost red with Blue Souls.
 
-After defeating them, interact with Zero's Dog house you should see near the graveyard entrance.
+After defeating them, interact with **Zero's Dog house** you should see near the graveyard entrance.
 
-Now you need to find all 5 Hangmen scattered around the graveyard. You can use the following map to see where they're located. Though you still need to get to wherever Zero will indicate you to.
+Now you need to find all five **Hangmen** scattered around the graveyard. You can use the following map to see where they're located. Though you need to follow where Zero goes to get to the other ones.
 
 <p align="center">
 <img src="https://github.com/RetroAchievements/guides/assets/133049176/244bdbcf-bc54-4d6c-8366-5995b5a6adcc" width="600" height="450">
@@ -1852,11 +1858,11 @@ Here you'll find three of them. After getting to the last one, go back to **Tomb
 
 **[Graveyard - Tomb of Tears]**
 
-The last one is on top of the tree. When you are in front of the tree, go to the right to find a spiral. Jumping between the spirals, you should get to a branch where there are two spirals to jump to. The left one takes you to some souls, while the right one will take you to the Hand Man on top.
+The last one is on top of the **tree**. When you are in front of the tree, go to the right to find a spiral. Jumping between the spirals, you should get to a branch where there are two spirals to jump to. The left one takes you to some souls, the right one will take you to the Hangman on top.
 
-After getting to the last Hang Men on top of the big tree, get down from the tree and talk to the Hanging Tree.
+After saving the last one, get down from the tree and talk to the **Hanging Tree**.
 
-A little funny thing to try: when you're at the top of tree to save the last Hangman, instead of dropping to the left, try dropping diagonally, down-left, in the direction away from the spiral. Dropping in this direction should make you fall into the Golden Pumpkin that's down there.
+A little funny thing to try: when you're at the top of tree to save the last Hangman, instead of dropping to the left, try dropping diagonally, down-left, in the direction away from the spiral. Dropping in this direction should make you fall into the **Golden Pumpkin** that's down there.
 
 </details>
 
@@ -1872,19 +1878,19 @@ Here's another map to give an idea of where they are.
 <img src="https://github.com/RetroAchievements/guides/assets/133049176/7dfaa7f8-4c38-4143-8a4b-c1785d2bc9d5" width="600" height="450">
 <p/>
 
-You can close all the tombs found in the Tomb of Tears, and then make a quick stop to the **Witches' Shop** to get the Soul Robber upgrade. You can make it through this chapter and the next without the Lvl 2 Soul Robber, but it does make it easier in this chapter to lift up the tombs and the extra attack for the combo is a very nice addition.
+You can close all the tombs found in the Tomb of Tears, and then make a quick stop to the **Witches' Shop** to get the **Soul Robber upgrade**. You can make it through this chapter and the next without the Lvl 2 Soul Robber, but it does make it easier to lift up the tombs and the extra attack for the combo is a very nice addition for the next boss.
 
 After closing all the tombs here, move to the **Old Graveyard**.
 
 **[Graveyard - Old Graveyard]**
 
-When you reach this area, after closing the first tombstone, skip the next one and instead close first the tombstone next to the building full of spiderweb. Then go back and close the tombstone on the hill. This makes enemies not spawn saving some time.
+When you reach this area, after closing the first tombstone after the bridge, skip the next one and instead close first the tombstone next to the building full of spiderwebs. Then go back and close the tombstone on the hill. This makes enemies not spawn, saving some time.
 
 After closing all the tombs here, get back to the **Tomb of Tears**.
 
 **[Graveyard - Tomb of Tears]**
 
-Go to the Hanging Tree and talk to him.
+Go to the **Hanging Tree** and talk to him.
 
 </details>
 
@@ -1894,31 +1900,31 @@ Go to the Hanging Tree and talk to him.
 
 **[Graveyard - Tomb of Tears]**
 
-We need to go to the Old Graveyard into the building full of spiderwebs.
+We need to go into the building full of spiderwebs in the **Old Graveyard**. So let's move there.
 
 **[Graveyard - Old Graveyard]**
 
-While going there, you'll be stopped by Lock and his skeletons.\
+While going there, you'll be stopped by **Lock** and his skeletons.
 
 **[Boss Fight - Lock]**
 
-Faster way to deal with him is to Taunt him immediately and Soul Spin in his face on repeat. If it fails, catch him while he's jumping to make him fall and open for some attacks.
+Faster way to deal with him is to repeatedly Taunt him and Soul Spin in his face for heavy damage while he's stuck. If it fails, catch him while he's jumping to make him fall and open for some attacks.
 
-After defeating him, get inside the building
+After defeating him, get inside the building.
 
 **[Graveyard - Corridor of Coffins]**
 
-Progress through this area and enter the Burial Chamber.
+Progress through this area and enter the **Burial Chamber**.
 
 **[Graveyard - Burial Chamber]**
 
 **[Boss Fight - Mega Spider]**
 
-Refer to <code>Damcel in Distress</code>
+Dodge its attacks and hit its weakspot. It's easier by standing on its sides to bait its attacks. You can also wait it out to do either its jump attack or charge attack. These
 
-Dodge its attacks and hit its weakspot. Charge your combo, and when the spiderlings appear, make a powered up combo and immediately follow it up with a Soul Spin to deal the most damage. Blue Souls can also be used but are not ideal.
+Charge your combo, and when the spiderlings appear, make a powered up combo and immediately follow it up with a Soul Spin to deal the most damage. Blue Souls can also be used but are not ideal.
 
-After the fight you'll get the **Valentine's Day Door** and the **Laboratory Key** from Sally.
+After the fight you'll get the **Valentine's Day Door** and the **Laboratory Key** from **Sally**, granting you access to the **Doctor's Lab**.
 
 You'll also get the **Pumpkin King Costume**!
 
@@ -1930,7 +1936,7 @@ You'll also get the **Pumpkin King Costume**!
 
 **[Graveyard - Tomb of Tears]**
 
-Go straight to Town Square.
+Go straight to **Town Square**.
 
 **[Town Square - Fountain Area]**
 
@@ -1940,29 +1946,65 @@ Go to the left to get to the gate to the Laboratory. Use the **Laboratory Key** 
 
 Go sout, then east. Defeat all the enemies and than jump onto a spiral you should see on top of the tube. Break the wooden planks with the Pumpkin King Costume and activate the switch behind it. Follow the tube to the left to get back to where you started. You'll also find some Souls on the way.
 
-Go past the gate and talk to Igor. Exit the area to get to the Witches' Shop.
+Go past the gate and talk to **Igor**. Exit the area to get to the Witches' Shop.
 
 **[Town Square - Fountain Area]**
 
-Right outside of the shop you'll start a fight against Shock's ghosts. You can get rid of them faster with a Soul Cycle. You can replenish Blue Souls to the shop anyway.
+Right outside of the shop you'll start a fight against **Shock**'s ghosts. You can get rid of them faster with a Soul Cycle. You can replenish Blue Souls to the shop anyway.
 
-After the fight, enter the Witches' Shop.
+After the fight, enter the **Witches' Shop**.
 
 **[Town Square - Witches' Shop]**
 
-Talk to the Witch to the right. Then get out of the shop.
+Talk to the **Witch** to the right. Then get out of the shop.
 
 Needless to say to buy anything you need while you're here.
 
 **[Town Square - Fountain Area]**
 
-Go near the fountain and talk to Corpse Kid. He'll give you the Bone Biscuits if you answer at least 7 out of 10 questions correctly. Don't answer to all of them correctly or you won't be able to get a Golden Pumpkin, if you're interested in that. Also the first time toy take on the quiz for the Bone Biscuits the questions are always the same.
+Go near the fountain and talk to **Corpse Kid**. He'll give you the **Bone Biscuits** if you answer at least 7 out of 10 questions correctly. The questions for the **Bone Biscuits** will always be the same. Refer to these answers for the questions.
 
-Once you get the Bone Biscuits, go back to the Doctor's Lab.
+<details><summary>ANSWERS</summary>
+
+Q. What is the most basic element of Halloween?\
+A. Thrills and Chills
+
+Q. What colours is Sally's Hair?\
+A. Red
+
+Q. What is the name of the town in which Jack lives in?\
+A. Halloween Town
+
+Q. How Many Hanging Men are on the Hanging Tree?\
+A. Five
+
+Q. The water in the Halloween Town Fountain is what colour?\
+A. Green
+
+Q. How many fingers does Jack have on one hand?\
+A. Four
+
+Q. What day is Halloween?\
+A. October 31st
+
+Q. What is Jack's last name?\
+A. Skellington
+
+Q. What shape is Jack's doorbell?\
+A. A spider
+
+Q. How many bolts does Dr. Finklestein have on his head?\
+A. Eight
+
+</details>
+
+Do note: getting perfect score will lock you out of the **Golden Pumpkin** from him. Although i don't suggest going for it, because the questions for the **Golden Pumpkin** are harder.
+
+Once you get the **Bone Biscuits**, go back to the **Doctor's Lab**.
 
 **[Doctor's Lab - The Acid Works]**
 
-Just speak with Igor to give him the Bone Biscuits.
+Just speak with **Igor** to give him the **Bone Biscuits**.
 
 </details>
 
@@ -1972,24 +2014,25 @@ Just speak with Igor to give him the Bone Biscuits.
 
 **[Doctor's Lab - The Acid Works]**
 
-Right at the start, go forward a bit and destroy the wooden planks to your right with the Pumpkin King Costume and enter.
+Right at the start, go forward a bit and destroy the **wooden planks** to your right with the Pumpkin King Costume and enter.
 
 **[Doctor's Lab - Power Plant]**
 
-Destroy the trap for later. Then go through the electric gates and destroy the debris to make way to the generator.
+Destroy the traps for later. Then go through the electric gates and destroy the **debris** to make way to the **generator**.
 
-Immediately after you destroy the generator, go south-west to exit the area. Go south, then west and take the elevator that takes you back to the entrance of the area.
+Immediately after you destroy the **generator**, go south-west to exit the area. Go south, then west and take the elevator that takes you back to the entrance of the area.
 
 **[Doctor's Lab - The Acid Works]**
 
-Now the area will be crawling with Trick and Treats and traps. Get to the lab by going north and avoid all the traps and enemies in the area. Soul Spin the heads that come out of the Guillotine on top of the stairs to send them back at them rather than just attacking it. Stay a bit far from theMechanical Teets and hit them to disable them. 
+Now the area will be crawling with Trick and Treats and traps. Get to the lab by going north and avoid all the traps and enemies in the area. Soul Spin the heads that come out of the Guillotine on top of the stairs to send them back at them rather than just attacking it. Stay a bit far from the Mechanical Teets and hit them to disable them.
+
+When you've reached the door, enter it quickly.
 
 **[Doctor's Lab - Runaway Ramp]**
 
-You can dodge the boulders with the dodge trick but it requires some timing.\
-Go through the ramp and hide from then boulders as you go.
+Go through the ramp and hide from then boulders as you go. It is possible to dodge the boulders with the dodge extension trick, but it requires a close timing to get it right, and i don't suggest doing it.
 
-After reaching Lock on top of the ramp, get into the elevator.
+After reaching Lock on top of the ramp, get into the elevator to get to the **Nightmare Lab**.
 
 </details>
 
@@ -2000,8 +2043,6 @@ After reaching Lock on top of the ramp, get into the elevator.
 **[Doctor's Lab - Nightmare Lab]**
 
 **[Boss Fight - Dr. Finklestein]**
-
-Refer to <code>Cerebrum Cleansed</code>.
 
 Of course, we want to be fast here. At the start, throw the pieces of brain in front of him so that they drop on the ground right in front or near him. Get behind him, destroy the turret to the left, and open his head. Then go immediately for the brain piece and throw it at him in front.
 
@@ -2079,9 +2120,7 @@ On the Third floor, there'll be enemies hidden. To the right there are skeletons
 
 **[Boss Fight - Barrel]**
 
-Refer to <code>Thanks for Giving the Door</code>
-
-Against **Barrel**, it's the same tactic as with Lock. Catch him in the air to damage him more or stunlock him with Taunts and Soul Spins.
+Against **Barrel**, it's the same tactic as with **Lock**. Catch him in the air to damage him more or stunlock him with Taunts and Soul Spins.
 
 After the fight you'll earn the **Thanksgiving Door** and the **Residential Area Key**.
 
@@ -2187,13 +2226,11 @@ The Golden Pumpkin may be a waste of time to go for so don't bother.
 
 **[Residential Area - Mayor's Roof]**
 
-Refer to <code>Trick or Treat!</code>.
+Throw the pumpkins and the bear traps at the bathtub to destroy it and forcing them out of it.
 
-Throw the pumpkins and the bear traps at the bathtub.
+Shock is the worst of the three and can make you waste some time, so always be attacking her while dodging the attacks of the other two. Go for a Fire Bomb if you see at least two of them bundling together for more damage.
 
-To defeat them faster, you have to destroy their bathtub right at the edge of the arena to force them to come out more bundled up together. Whjen they're off, constantly hit them with Fire Bombs. Wait for them to try to get up before another Fire Bomb. If you do it like this, you won't even need to dance.
-
-If it fails, try to at least hit two of them with Fire Bombs and to go after Shock mostly.
+To defeat them faster, you have to destroy their bathtub right at the edge of the arena to force them to come out more bundled up together. When they're off, constantly hit them with Fire Bombs. Wait for them to try to get up before another Fire Bomb. If you do it like this, you won't even need to dance.
 
 </details>
 
@@ -2238,9 +2275,15 @@ Move south where you'll find another platform that goes up and down. Wait to mov
 
 **[Boss Fight - Oogie Boogie]**
 
-Refer to <code>Boogeyman's Wager</code>
+There's nothing much to do to speed this fight up.
 
-There's nothing much to do to speed this fight up. Maybe detroying the gunners so they shoot Oogie and to use Blue Souls when it is possible to hit him after stunning him with the exploding dices. The fight will go just as normal.
+Avoid the **blades** at the center by destroying the **cards** to create a safe space.
+
+If you want to, you can go for the **gunners** here for a bit of damage. Time a Fire Bomb after he sings _"You're joking"_ the third time to destroy them right at the moment when they become active. Though you can also just ignore them and move away from them.
+
+When the **exploding dices** appear, always make sure to throw them in his mouth and then follow it up with Soul Robber combos powered up with Blue Souls. If you don't stun him, you'll waste a big amount of time.
+
+Also, make sure to collect notes for more damage with **Dance Mode**.
 
 After the fight you'll get the **Easter Door**.
 
@@ -2252,31 +2295,31 @@ After the fight you'll get the **Easter Door**.
 
 **[Town Square - Fountain Area]**
 
-This is a good opportunity to check the Witches Shop' for upgrades and stocking up on Blue Souls and Red Souls.
+This is a good opportunity to check the **Witches Shop'** for upgrades and stocking up on Blue Souls and Red Souls.
 
 Go inside the Town Hall and talk to the Mayor
 
 **[Town Square - Town Hall]**
 
-After talking with the Mayor, go outside.
+After talking with the **Mayor**, go outside.
 
 **[Town Square - Fountain Area]**
 
-Speak with the Hanging Tree. Now we need to move to the Graveyard.
+Speak with the **Hanging Tree**. Now move to the **Graveyard**.
 
 **[Graveyard - Tomb of Tears]**
 
 Interact with **Zero's Dog House** to wake him up. He'll take you to a path behind the big tree. Going through this path, interact with a gravestone with **Hen Bane** engraved on it to find the **Spiral Hill Key**.
 
-Next up, we go to the Old Graveyard.
+Next up, we go to the **Old Graveyard**.
 
 **[Graveyard - Old Graveyard]**
 
-After passing through the statues that spit fire, go to the left and open the door with the **Spiral Hill Key**.
+After passing through the statues that spit fire, go to the path to the right and open the door with the **Spiral Hill Key**.
 
 **[Spiral Hill - Horror Hill]**
 
-Go through the path right ahead. Continue until you find the statues with slots shaped like the festive doors. Insert the correct door to their corresponding slot.
+Go through the path right ahead. Continue until you find the statues with slots shaped like the holidays doors. Insert the correct door to their corresponding slot.
 
 </details>
 
@@ -2292,11 +2335,11 @@ Check the map below to understand what path to take to whichever destination.
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/f38ef862-0f56-463e-b3c3-d2c9a623c9fe"/>
 </p>
 
+Best pathing to take is the following: **Independence Day Door** > **St. Patrick's Day Door** > **Halloween Oogie Door** > **Valentine's Day Oogie Door** > **Thanksgiving Oogie Door** > **Easter Door**.
+
 We first need to return the **St. Patrick's Day Door** and the **Independence Day Door** back to their places.
 
-This will make it possible to reach the places where the Halloween Door, Valentine's Door, Thanksgiving Door, and the Easter Door should be.
-
-In their place there will be **Oogie Doors** in their places. Interact with these doors to start a trial. Completing it will les ut take the **Oogie Door**.
+Doing this will open up the places where the other Oogie Doors are. Interact with these doors to start a trial. Completing it will les ut take the **Oogie Door**.
 
 **Easter Oogie Door**: you can take out the Ogres and the King Skeletons easily with Fire Bombs.\
 **Thanksgiving Oogie Door**: initiate a Soul Cycle and keep it until all your Blue Souls are used up. Defeat any remaining enemies there.
@@ -2307,7 +2350,7 @@ When you've got all of the doors, go back to Spiral Hill.
 
 **[Spiral Hill - Horror Hill]**
 
-Go to the statue and substitute the actual doors with the **Oogie Doors**.
+Go to the statue and substitute the actual **Holidays Doors** with the **Oogie Doors**.
 
 </details>
 
@@ -2319,11 +2362,9 @@ Go to the statue and substitute the actual doors with the **Oogie Doors**.
 
 **[Boss Fight - Fire King Skeleton and Ice King Skeletons]**
 
-Refer to <code>A Dance of Fire and Ice</code>
-
 Fire Bomb the Ice King Skeleton to take it out quickly.
 
-Get behind the Fire King Skeleton, use a Blue Soul and hit it from behind.
+Hit the Fire King Skeleton from behind with the Soul Robber powered up with Blue Souls.
 
 </details>
 
@@ -2341,9 +2382,9 @@ Go back to the **Hinterlands**.
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/f38ef862-0f56-463e-b3c3-d2c9a623c9fe"/>
 </p>
 
-Follow the map again and put the doors back to their places.
+Follow the map again and put the doors back to their places. Best pathing to take this time is: **Halloween Oogie Door** > **Valentine's Day Oogie Door** > **Thanksgiving Oogie Door** > **Easter Door**.
 
-When all of the doors have been put back to their places, a path in the area where you can get to the **Easter Door** and the **Thanksgiving Door** will open. Go through this path, then move through the path further down to enter a new area.
+When all of the doors have been put back to their places, a path in the area where you can get to the **Easter Door** and the **Thanksgiving Door** will open up. Go through this path, then take the path further south to enter a new area.
 
 **[Hinterlands - Seven Holidays]**
 
