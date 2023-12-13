@@ -4,17 +4,17 @@
 
 # Summary
 **Difficulty**: 6/10\
-**Time for Beating the game**: 6h+\
-**Time for Mastering the game**: 20h+\
-**Minimum Playthroughs**: 2\
-**Number of Missable Achievements**: N/A\
+**Beat Time**: 2h+\
+**Mastery Time**: 20h+\
+**Playthroughs**: 2\
+**Missables**: N/A
 
+# Credits
 Achievement Set Author: [Bryan1150](https://retroachievements.org/user/Bryan1150)\
 RAGuide Author: [PenguGG](https://retroachievements.org/user/PenguGG)
 
-Credits:\
-The defunct site Pumpkin Patch, containing many informations about this game and more.\
-[bullseye strider](https://www.youtube.com/@hiryualastor), for its walktrough, showcasing some useful strategies and tricks.
+The defunct site Pumpkin Patch, that contained many tips and informations about the game and more.\
+[bullseye strider](https://www.youtube.com/@hiryualastor), for its video walktrough, showcasing some useful strategies and tricks.
 
 # Introduction
 
@@ -290,11 +290,16 @@ After the fight, you'll transition into **Dance Mode**. This one is the hardest 
 Jack Must Die! [25]
 Beat the game on Nightmare Mode
 ```
-`COMPLETION`
 
 You'll earn this after beating chapter 24 on Nightmare Mode.
 
-That wasn't so bad... right?
+The game has three difficulties available right at the start: Easy Mode, Normal Mode, and Nightmare Mode. What specifically changes between difficulties is as follows:
+* The enemies' and bosses' amount of health. Their behaviour remains unchanged.
+* How close the indicators are to each other during Dance Mode.
+* The requirements for each Rank.
+Easy Mode has two elements that are exclusive to this mode: the items at the Witches' Shop get their prices halved; and the Pumpkin Shield will be available to be purchased at the shop. This present for the Santa Jack Costume renders Jack immune to damage for a short period.
+
+Nightmare Mode puts the ranking requirements much higher compared to Normal Mode. The indicators during Dance Mode are the closest to each other, requiring better timing with your button presses to get good inputs. Enemies and Bosses will have their health increased much higher to tank even more hits, but their behaviour remains the same.
 
 ## Rank S
 
@@ -304,7 +309,6 @@ That wasn't so bad... right?
 Bone Chilling [5]
 Beat the game with an overall ranking of "C" or higher
 ```
-`COMPLETION`
 
 Refer to <code>The Seven Holidays King</code>.
 
@@ -314,7 +318,6 @@ Refer to <code>The Seven Holidays King</code>.
 Horror Show [10]
 Beat the game with an overall ranking of "B" or higher
 ```
-`COMPLETION`
 
 Refer to <code>The Seven Holidays King</code>.
 
@@ -324,7 +327,6 @@ Refer to <code>The Seven Holidays King</code>.
 The Pumpkin King [25]
 Beat the game with an overall ranking of "A" or higher on Nightmare Mode
 ```
-`COMPLETION`
 
 Refer to <code>The Seven Holidays King</code>.
 
@@ -336,7 +338,6 @@ You're likely to earn this, along with the other ones, if you didn't complete th
 The Seven Holidays King [50]
 Beat the game with an overall "S" ranking on all levels and successfully complete both Secret Chapters on Nightmare Mode
 ```
-`COMPLETION`
 
 To reach an overall S rank, you need to earn all S ranks in each chapter. Not only that, but you also have to do this on Nightmare Mode.
 
@@ -356,7 +357,6 @@ When everything is done, all you have to do is either go through the credits at 
 Jack's Return [5]
 Get an "A" or higher in all Ranks in Chapter 1
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -385,7 +385,6 @@ You can get these by perfecting the Dance Mode against Shadow Oogie.
 The Witching Hour [5]
 Get an "A" or higher in all Ranks in Chapter 2
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -412,7 +411,6 @@ You can get these in the **sewer** if you can deal with the Heat Skeletons. Othe
 The Hanging Tree [5]
 Get an "A" or higher in all Ranks in Chapter 3
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -442,7 +440,6 @@ Right at the start of the Lock fight you'll be right in front of three Skeletons
 Grave Danger [5]
 Get an "A" or higher in all Ranks in Chapter 4
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -483,7 +480,6 @@ Anywhere can work, really.
 The Crypt Creeper [5]
 Get an "A" or higher in all Ranks in Chapter 5
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -514,7 +510,6 @@ Same as Combo. Complete the Dance Mode perfectly to earn the amount required.
 The Doctor's Hunch [5]
 Get an "A" or higher in all Ranks in Chapter 6
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -542,7 +537,6 @@ Use the Trick and Treats in **Acid Works**.
 The Lightning Round [5]
 Get an "A" or higher in all Ranks in Chapter 7
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -577,7 +571,6 @@ You can't taunt the statues or the guillotines, nor you would have time to do th
 Changing Brains [5]
 Get an "A" or higher in all Ranks in Chapter 8
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -612,7 +605,6 @@ Will be done by doing a perfect Dance Mode.
 Pumpkin Patch Possesion [5]
 Get an "A" or higher in all Ranks in Chapter 9
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -641,7 +633,6 @@ This chapter will introduce the **hidden enemies**, right at the entrance of the
 Barrel's Maze [5]
 Get an "A" or higher in all Ranks in Chapter 10
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -668,7 +659,6 @@ Use the three Trolls that spawn in front of the bridge at the end of this area. 
 Peril in the Pumpkin Head [5]
 Get an "A" or higher in all Ranks in Chapter 11
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -699,7 +689,6 @@ Use the Skeletons in the first room. It should be faster here than in other room
 Runaway Clown [5]
 Get an "A" or higher in all Ranks in Chapter 12
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -733,7 +722,6 @@ You can finish this chapter without ever getting into any fight. All the places 
 The Vampire Brothers [5]
 Get an "A" or higher in all Ranks in Chapter 13
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -780,7 +768,6 @@ Do note that you actually lose !-points if you scare away the **Vampire Bats**. 
 The Mayor's Madhouse [5]
 Get an "A" or higher in all Ranks in Chapter 14
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -813,7 +800,6 @@ You can get these with the hidden enemies. Preferably with the Re-possession pre
 Rooftop Rumble [5]
 Get an "A" or higher in all Ranks in Chapter 15
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -846,7 +832,6 @@ You'll also reach this amount with Dance Mode.
 The Grisly Gauntlet [5]
 Get an "A" or higher in all Ranks in Chapter 16
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -889,7 +874,6 @@ Use the **Hidden Place** mentioned in the Combo part. You may want to use presen
 Casino Clash [5]
 Get an "A" or higher in all Ranks in Chapter 17
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -919,7 +903,6 @@ Also done with **Dance Mode**.
 Spiral Hill [5]
 Get an "A" or higher in all Ranks in Chapter 18
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -946,7 +929,6 @@ Might as well use the **Hidden Place** on top of the Town Hall.
 The Hinterlands - Part 1 [5]
 Get an "A" or higher in all Ranks in Chapter 19
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -987,7 +969,6 @@ This would be difficult to do during the **Oogie Door's trials** because of how 
 Fire and Ice Frenzy [5]
 Get an "A" or higher in all Ranks in Chapter 20
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -1018,7 +999,6 @@ Use your presents instead of taunting to be more safe. You'll need to use them a
 The Hinterlands - Part 2 [5]
 Get an "A" or higher in all Ranks in Chapter 21
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -1054,7 +1034,6 @@ Use the skeletons outside the **Valentine's Day Door** area, or just about anyon
 Christmas Town [5]
 Get an "A" or higher in all Ranks in Chapter 22
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -1089,7 +1068,6 @@ You might end up doing these at the Red Elf House. Throw presents and you'll tak
 Saving Sandy [5]
 Get an "A" or higher in all Ranks in Chapter 23
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -1118,7 +1096,6 @@ Throw presents at the hidden enemies. You most likely will need to do this anywa
 Taking Out the Trash [5]
 Get an "A" or higher in all Ranks in Chapter 24
 ```
-`PROGRESSION`
 
 S Rank | Easy | Normal  | Nightmare
 --- | --- | --- | ---
@@ -1572,6 +1549,7 @@ Defeating the enemies again after getting the **Blue Ornament** will earn you th
 Soul Robber! [10]
 Fully upgrade the Soul Robber
 ```
+`COLLECTABLE`
 
 Buy all the Soul Robber upgrades from the Witches Shop.
 
@@ -1587,6 +1565,7 @@ Buy all the Soul Robber upgrades from the Witches Shop.
 Pumpkin Blaze [10]
 Fully upgrade the Pumpkin King Costume
 ```
+`COLLECTABLE`
 
 Buy all the Pumpkin King upgrades from the Witches Shop
 
@@ -1602,6 +1581,7 @@ Buy all the Pumpkin King upgrades from the Witches Shop
 Sandy Claws [10]
 Fully upgrade the Santa Jack Costume
 ```
+`COLLECTABLE`
 
 Buy all the Santa Jack upgrades from the Witches Shop
 
@@ -1633,6 +1613,7 @@ Buy all the Santa Jack upgrades from the Witches Shop
 Jack-O'-Lantern [3]
 Get your first Golden Pumpkin
 ```
+`COLLECTABLE`
 
 Refer to <code>Auriferous Cucurbita</code>.
 
@@ -1642,6 +1623,7 @@ Refer to <code>Auriferous Cucurbita</code>.
 Auriferous Cucurbita [10]
 Get all the Golden Pumpkins
 ```
+`COLLECTABLE`
 
 There are 10 Golden Pumpkins throughout the game.
 
@@ -1662,6 +1644,7 @@ There are 10 Golden Pumpkins throughout the game.
 Crystalline Container [3]
 Get your second Crystal Bottle
 ```
+`COLLECTABLE`
 
 Refer to <code>Estus Flasks</code>.
 
@@ -1671,6 +1654,7 @@ Refer to <code>Estus Flasks</code>.
 Estus Flasks [10]
 Get all the Crystal Bottles
 ```
+`COLLECTABLE`
 
 You can only get one Crystal Bottle through the Witches' Shop for 5.000 Souls.\
 For the other 2 Crystal Bottles, you need to exchange all 8 Crystal Skulls you can find throughout the game to the Witch to the left at the Shop to get them.
@@ -1690,7 +1674,7 @@ For the other 2 Crystal Bottles, you need to exchange all 8 Crystal Skulls you c
 Phantom Outfits [10]
 Collect all the Costumes
 ```
-`COMPLETION`
+`COLLECTABLE`
 
 Outside of the two costumes that you can get by playing the through the game, you can earn other costumes by finishing the game with a certain overall rank. These don't have extra powers, and are just costumes that changes the normal appearance of Jack.
 
@@ -1705,7 +1689,7 @@ Outside of the two costumes that you can get by playing the through the game, yo
 Spooky Collector [10]
 Collect all the Figurines
 ```
-`COMPLETION`
+`COLLECTABLE`
 
 The figurines can be earned by finishing a chapter with at least all A ranks or by finding them in certain Hidden Places.
 
@@ -1766,12 +1750,12 @@ Getting all the figurines will earn you Infininite Red Souls!
 The Speedrun Before Christmas [50]
 Beat the game in 3 hours or less [New File, Save File Timer, Any Difficulty]
 ```
-`COMPLETION` `CHALLENGE`
+`COMPLETION` `CHALLENGE` `TIME LIMIT`
 
+This speedrun is not that scary at all. The time required is very generous if you know your way through the game, and no such things like usual speedrun black magics are ever involved to make it to that time.
 
-
-:
-* It is suggested to play in Easy Mode to make the enemies less tanky to save time.
+Still, there are different suggestions to be made that can help you greatly with this achievement:
+* It is suggested to play on **Easy Mode** to make the enemies less tanky to save time.
 * The timer moves through cutscenes and pause menu, but also during the the ranking screen and the save game screen. Skip through every cutscene, and make sure to not spend too much time on any screen.
 * Do consider saving after finishing a chapter. Not only to save the progress made, to also in case you need a re-do with certain chapters for a better time.
 * Some fights are obbligatory to progress, either because the way will be blocked or because you'll be unable to use the spirals if enemies are nearby. It'll be noted if a fight is obbligatory.
@@ -1779,7 +1763,7 @@ Beat the game in 3 hours or less [New File, Save File Timer, Any Difficulty]
 * It's not necessary to go after the Crystal Skulls, but you may go after some fast and easy to get Golden Pumpkins to extend your life bar.
 * Consider getting some S ranks in each chapter. They reward you 1000 Souls which does make getting upgrades quicker and eliminates the need to go out of your way looking for Souls. Easy Mode also reduces the prices of the items at the Witchew' Shop so you won't even need that many Souls in total.
 
-Below I'll provide a walkthrough of the game. It can be used in case you need to remember how to beat a chapter in particular, or to know how to beat it more quickly.
+Below is a walktrough that can be used if needed. Not only it is written what is needed to beat each chapter, but different suggestions will be made in specific points that can help in the long run.
 
 ***
 
