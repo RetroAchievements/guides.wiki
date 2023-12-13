@@ -3,11 +3,16 @@
 </p>
 
 # Summary
-**Difficulty**: 6/10\
-**Beat Time**: 2h+\
-**Mastery Time**: 20h+\
-**Playthroughs**: 2\
-**Missables**: N/A
+* **Estimated Difficulty**: 6/10
+* **Approximate Beat Time**: 5h+
+* **Approximate Mastery Time**: 20h+
+* **Minimum Playthroughs**: 2 (1 on Nightmare Mode to do everything, 1 for speedrun)
+* **Missable Achievements**: 0
+* **Difficulty Dependant Achievements**: 16 (Nightmare Mode)
+* **Most Difficult Achievements**: [A Filthy Finale](https://retroachievements.org/achievement/224851), [You Faced My Rage](https://retroachievements.org/achievement/224635)
+* **Free-roam/Level Select after beating the game?**: Yes
+* **Post Game Content?**: No
+* **Save System?**: Yes, 5 save slots available (you have to speak with Mr. Hyde to save during a chapter)
 
 # Credits
 Achievement Set Author: [Bryan1150](https://retroachievements.org/user/Bryan1150)\
