@@ -2,9 +2,12 @@
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/60544d91-2eb4-4d7e-8d03-bb5bed8edf2a"/>
 </p>
 
-<p align="center">
-[Difficulty: 6] [Time: 25h+] [Playthroughs: 2] [Missables: N/A]
-</p>
+# Summary
+**Difficulty**: 6/10\
+**Time for Beating the game**: 6h+\
+**Time for Mastering the game**: 20h+\
+**Minimum Playthroughs**: 2\
+**Number of Missable Achievements**: N/A\
 
 Achievement Set Author: [Bryan1150](https://retroachievements.org/user/Bryan1150)\
 RAGuide Author: [PenguGG](https://retroachievements.org/user/PenguGG)
@@ -337,7 +340,7 @@ Beat the game with an overall "S" ranking on all levels and successfully complet
 
 To reach an overall S rank, you need to earn all S ranks in each chapter. Not only that, but you also have to do this on Nightmare Mode.
 
-You can make this easier to yourself this way: the game keeps track of the highest recorded ranks, and will automatically assign you an overall rank of the chapter based on these recorded ranks, independently by what overall rank you got at chapter completion. This means that you can enter into a chapter and earn just one S rank, then earn the remaining S ranks at your pace, and when you got all the S ranks in said chapter the game will assign you an S rank for that chapter. It is possible to get all the S ranks in one go if you wish, but if some of them result too difficult, i suggest to do them one at a time.
+You can make this easier to yourself this way: the game keeps track of the highest recorded ranks, and will automatically assign you an overall rank of the chapter based on these recorded ranks, independently by what overall rank you got at chapter completion. This means that you can enter into a chapter and earn just one S rank, then earn the remaining S ranks at your pace, and when you got all the S ranks in said chapter the game will assign you an S rank for that chapter. It is possible to get all the S ranks in one go if you wish, but if some of them result too difficult, it is suggested to do one at a time.
 
 You're also needed to complete both Secret Chapters in the game to be eligible for S rank. These chapters can only be done in specific chapters and do not have any ranking requirements to them. However any hits or time wasted in these will still be tracked for the ranking of the normal chapter, as you're technically still in that chapter. Because of this, you can't feasibly go for these Secret Chapters and S ranks at the same time. You can still do these chapters at any time, so you may as well hold off to them until you're done with the chapter itself.
 
@@ -711,15 +714,18 @@ Do exactly what is needed to finish quickly. Don't go for the Secret Chapter als
 Exit the Pumpkin Patch area, go to the Residential Area with the key, scare **Clown** with a Re-possession present, then talk to the **Witch**. Go to the **Nightmare Lab**, talk to the **Doctor** and then go to the left and iteract with a **toolbox** to get the **Bone Driver**. Then go back to **Clown**, scare him again and use the **tool** on him.
 
 **Combo**\
-No, i made no mistake with the number.
+A new area opens up in the **Doctor's Lab** by this point in the game: **Sally's Room**. It's located near the end of the ramp in **Runaway Ramp**. This room has many skeletons appearing here that will make it possible to reach this number of combos.
 
-A new area opens up in the Doctor's Lab by this point in the game: **Sally's Room**. It's located near the end of the ramp in Runaway Ramp. This room has MANY skeletons appearing here that make this amount of combos possible. It looks rather daunting, but it's doable. If you mess up, you can always exit the room and re-enter to make them re-spawn.
+Not all of the skeletons are in Oogie Mode, but the ones that are can potentially break your combo. Always make sure to be constantly dodging, while also hitting the skeletons to keep the combo up.\
+When you find a good opportunity to get close to the skeletons to make a Soul Spin, make sure that it also hits the skeletons in Oogie Mode to damage them and not make them attack. If it is dangerous to approach, you can try to hit them to give yourself an opportunity to use Soul Spin on them.
+
+If you mess up, you can always exit the room and re-enter to retry.
 
 **Damage**\
-You can complete this chapter without getting into any fights really. Noy many enemies will appear actually if you just go for what is necessary to end the Chapter.
+You can finish this chapter without ever getting into any fight. All the places where you need to go have no enemies that can appear, which makes this very easy to do.
 
 **!-Count**\
-Use **Sally's Room** for this. Throw Re-possession presents at the skeletons until you're done. I wouldn't try to taunt here, since there are so many of them that makes it rather risky.
+**Sally's Room** has many enemies that you can use for !-points. It is dangerous to get close to them and use taunt so use your **Re-possession** presents instead. Make sure that they're all bundled together so that you can startle all of them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248688.png">
 
@@ -764,9 +770,9 @@ In the **Towers of Torment**, up where you should find the second Vampire Brothe
 When you get out the **Hidden Place** with the Vampire Bat inside, you'll need to drop down from the platform to go back to the main area of the **Sewage Slums**. Down there are a bunch of **hidden enemies** and a **gargoyle** you need to watchout for.
 
 **!-Count**\
-Either the enemies that can appear in the Hidden Place with the Vampire Bat, or outside with the hidden enemies.
+Either the enemies that can appear in the **Hidden Place** with the **Vampire Bat**, or outside with the hidden enemies.
 
-Do note that you actually lose !-points if you scare away the **Vampire Bats**. You'd need to walk slowly when they're near, but sometimes they get scared anyway. Not really consistent from what i can tell. I highly suggest to go for the !-Count when you're done with the **Vampire Bats**.
+Do note that you actually lose !-points if you scare away the **Vampire Bats**. You'd need to walk slowly when they're near, but sometimes they get scared anyway. It's not really consistent this behaviour. It is better to go for the !-points when you've captured all the **Vampire Bats**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248689.png">
 
@@ -850,26 +856,23 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 24 | 30 | 30
 
 **Time**\
-You'd need to learn the pathing through the maze at first. Providing a map won't be that useful, so i'll try my best to give the direction to take to go through the chapter.
-
-<details><summary>Pathing</summary>
+As it can be confusing to remember the pathing to take through this chapter, below it's written the exact pathing to take.
 
 **Magma Maze**\
 Jump onto the spiral next to you. Then jump onto the next one continuing to the right.\
 Jump the northern spiral. Wait for the platform to arrive and then walk on it.\
 After arriving at its destination, walk to the right. Wait for the platform ahead to stop under the skeleton then latch on the spiral to drop onto the platform.\
-Walk south to a set of spiral you have to jump to. Walk past the first see-saw than jump onto the spiral. Wait for the moving platform to arrive then walk onto it. There will be turrets that'll shoot skulls at you. Wait for it to shoot, then move.\
-Wait for the spinning blades to stop then jump onto the spirals. When you've reached the other side, avoid the flaming statues and proceed to through the door.
+Walk south to a set of spiral you have to jump to. Walk past the first see-saw than jump onto the spiral. Wait for the moving platform to arrive then walk onto it. There will be turrets that'll shoot skulls at you. Wait for it to shoot or deflect them with Soul Spin, then move.\
+Wait for the spinning blades to stop, then jump onto the spirals. When you've reached the other side, avoid the flaming statues and proceed to through the door.
+
+**Caged Kings**
+Interact with the cage shaped like a Christmas Tree. Finish the fight with the Mega Spider and interact with that cage again.
 
 **Passage of Pain**\
 Get onto the first platform and the next. Get on top of the third one and light up the candle with the Pumpkin King Costume to make it move again.\
 Jump onto the spiral and move to the south where you should see a platform coming up. When you get onto this platform, you can also drop from it moving to the right to end up on the platform below. Go north and get onto the purple platform. Then jump onto the spiral at the end of its path.\
 Go through the see-saws, jump onto the spirals, then wait for the spinning blades before jumping onto the spirals. For the last spiral, wait for the platform to stop closers to the skeleton before jumping.\
 Move south where you'll find another platform that goes up and down. Wait to move all the way down the jump onto the last spiral. Finally move north through the passage.
-
-</details>
-
-The Mega Spider here is the same as the one in Chapter 5. Any strategies for that will also work for this one.
 
 **Combo**\
 While going through the **Magma Maze**, you should pass through a **big skull** you can go into with a spiral. There's a **Hidden Place** there that has Orc Skeletons you can use for some combos.
@@ -976,9 +979,7 @@ You'll have enough enemies during the Thanksgiving Oogie Door trial to get to th
 It can be really easy to take some hits during any of the trials here. You can make it less risky by following the suggestions in the time part. And of course, always be dodging!
 
 **!-Count**\
-This would be difficult to do during the **Oogie Door's trials** because of how hard these trials can be. I would avoid trying to get them in the trials.
-
-The three skeletons outside of the **Valentine's Door** area are a good choice instead to get the !-points.
+This would be difficult to do during the **Oogie Door's trials** because of how hard these trials can be. Use instead the three Skeletons outside of the **Valentine's Day Door**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248694.png">
 
@@ -1767,9 +1768,9 @@ Beat the game in 3 hours or less [New File, Save File Timer, Any Difficulty]
 ```
 `COMPLETION` `CHALLENGE`
 
-It is suggested to first be done with everything else, or at least beat the game once. That way we'll get some familiarity with the game and get an idea on how to progress.
 
-Some tips that i suggest you to follow:
+
+:
 * It is suggested to play in Easy Mode to make the enemies less tanky to save time.
 * The timer moves through cutscenes and pause menu, but also during the the ranking screen and the save game screen. Skip through every cutscene, and make sure to not spend too much time on any screen.
 * Do consider saving after finishing a chapter. Not only to save the progress made, to also in case you need a re-do with certain chapters for a better time.
@@ -1998,7 +1999,7 @@ A. Eight
 
 </details>
 
-Do note: getting perfect score will lock you out of the **Golden Pumpkin** from him. Although i don't suggest going for it, because the questions for the **Golden Pumpkin** are harder.
+Do note: getting perfect score will lock you out of the **Golden Pumpkin** from him. Although it is not suggest going for it, because the questions for the **Golden Pumpkin** are harder.
 
 Once you get the **Bone Biscuits**, go back to the **Doctor's Lab**.
 
@@ -2030,7 +2031,7 @@ When you've reached the door, enter it quickly.
 
 **[Doctor's Lab - Runaway Ramp]**
 
-Go through the ramp and hide from then boulders as you go. It is possible to dodge the boulders with the dodge extension trick, but it requires a close timing to get it right, and i don't suggest doing it.
+Go through the ramp and hide from then boulders as you go. It is possible to dodge the boulders with the dodge extension trick, but it requires a close timing to get it right, so not really suggested.
 
 After reaching Lock on top of the ramp, get into the elevator to get to the **Nightmare Lab**.
 
@@ -2429,9 +2430,9 @@ Move to the gate that has opened to the northern part of the area, near the caro
 
 **[Boss Fight - Train]**
 
-Conserve Blue Souls here for Mega Oogie. Instead use your Red Souls to destroy the train quickly. Better to use the normal attack with square to do more constant damage to it.
+Use your Red Souls to destroy the train quickly. It is better to constantly damage it with the normal breath attack than with Fire Bomb. Though you may use it if the train is weak enough to be destroyed by it.
 
-Throw presents at the hidden enemies to turn them normal and make them less scary to be around.
+Throw presents at the hidden enemies to turn them normal and make it less scary to move around the area.
 
 </details>
 
@@ -2441,7 +2442,7 @@ Throw presents at the hidden enemies to turn them normal and make them less scar
 
 **[A Filthy Finale - Holiday Trash Hill]**
 
-If you need to, you can just go through the entrance to the north to get to [Town Square - Town Hall]. From there you can just get to the exit south to get to Witches' Shop. If you have Blue Souls you should be fine for the boss fight.
+If you need to, you can just go through the entrance to the north to get to the **Town Hall**. From there you can just get to the exit south so that you can get to the **Witches' Shop** to restock on Souls.
 
 When you're ready, move to the hill to the left to start the boss fight against Mega Oogie.
 
