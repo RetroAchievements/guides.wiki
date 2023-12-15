@@ -8,7 +8,7 @@
 * **Approximate Mastery Time**: 20h+
 * **Minimum Playthroughs**: 2 (1 on Nightmare Mode to do everything, 1 for speedrun)
 * **Missable Achievements**: 0
-* **Difficulty Dependant Achievements**: 16 (Nightmare Mode)
+* **Difficulty Dependant Achievements**: 16 (on Nightmare Mode)
 * **Most Difficult Achievements**: [A Filthy Finale](https://retroachievements.org/achievement/224851), [You Faced My Rage](https://retroachievements.org/achievement/224635)
 * **Free-roam/Level Select after beating the game?**: Yes
 * **Post Game Content?**: No
@@ -25,9 +25,9 @@ The defunct site Pumpkin Patch, that contained many tips and informations about 
 
 Welcome to the RA guide for **Tim Burton's The Nightmare Before Christmas: Oogie's Revenge** for the PS2!
 
-The game released in 2005 for PS2 and XBOX, developed by **CAPCOM**, and it proposes itself as a sequel to the 1993 movie **Tim Burton's The Nightmare Before Christmas**. The game strikes some similiarity to **Devil May Cry**, like the combat and its combo counter, the exploration with its secret areas that contain upgrades or collectibles, and the ranking system based on performance. All the while it keeps true to the artistic style of the film. It also features re-arranged music from the film that gets used especially during boss fights, transforming them more into a duet. The game was also released alongside another game, developed by **Tose**, that features a story taking place before the events of the film, sort of an origin story, called **Tim Burton's The Nightmare Before Christmas: The Pumpkin King**.
+The game released in 2005 for PS2 and XBOX, developed by **CAPCOM**, and it proposes itself as a sequel to the 1993 movie **Tim Burton's The Nightmare Before Christmas**. The game strikes some similiarity to Devil May Cry, like the combat and its combo counter, the exploration with its secret areas that contain upgrades or collectibles, and the ranking system based on performance. All the while it keeps true to the artistic style of the film. It also features re-arranged music from the film that gets used especially during boss fights, transforming them more into a duet. The game was also released alongside another game, developed by **Tose**, that features a story taking place before the events of the film, sort of an origin story, called **Tim Burton's The Nightmare Before Christmas: The Pumpkin King**.
 
-The game takes place some time after the events of the film. **Jack Skellington**, yet again, found the latest Halloween celebration boring. Seeking for ideas, he goes to **Doctor Finkelstein** for advice in how to make Halloween more scary and. The Doctor gives him his newest creation: **SOUL ROBBER!** A green slime that acts like a whip, even capable of grabbing stuff with ease. Jack decides to leave Halloween Town with the Doctor's gift in search for new ideas, and leaves the Doctor in charge of the town. But **Lock**, **Shock**, and **Barrel** took this opportunity to stitch back together **Oogie Boogie**. He then began to plot his revenge against Halloween Town, but not only that - he also plans to take over all the other holidays, to become the "**Seven Holidays King**". When Jack comes back to his Town, he notices that something was off in his town, and that the new inhabitants are not exactly friendly towards him.
+The game takes place some time after the events of the film. Jack Skellington, yet again, found the latest Halloween celebration boring. Seeking for ideas, he goes to Doctor Finkelstein for advice in how to make Halloween more scary and. The Doctor gives him his newest creation: SOUL ROBBER! A green slime that acts like a whip, even capable of grabbing stuff with ease. Jack decides to leave Halloween Town with the Doctor's gift in search for new ideas, and leaves the Doctor in charge of the town. But Lock, Shock, and Barrel took this opportunity to stitch back together Oogie Boogie. He then began to plot his revenge against Halloween Town, but not only that - he also plans to take over all the other holidays, to become the **Seven Holidays King**. When Jack comes back to his Town, he notices that something was off in his town, and that the new inhabitants are not exactly friendly towards him.
 
 ⚠️**BEFORE STARTING**⚠️\
 The only supported version of the game currently is the **European version**. When playing this version, the game will ask you at what refresh rate, or video mode, to play the game. Only the **60hz** option is supported by this achievement set. Make sure to select this option to be able to earn achievements.
@@ -90,7 +90,7 @@ This game features a **ranking system**. This system assings you ranks based on 
 * **Damage** - This is the amount of hits taken, may it be from either enemies, traps or enviromental hazards. The lower this amount, the better ranking you'll get. The game assigns you 1 point each time you got hit from anything, while in Nightmare Mode you get 2 points.
 * **!-Count** - This is the amount of !-points you earned. These points can be mainly be gotten by taunting enemies or startling them with presents. They can also be earned with Soul Cycle or with Dance Mode, by hitting the inputs right in the middle of the two markers.
 
-After beating a chapter, you'll earn a rank based on which requirement has been reached: **D**, **C**, **B**, **A**, **S**. **D** being the lowest rank, **S** the highest, and most difficult to reach rank. The requirements change based on what difficulty has been selected, **Nightmare Mode** having naturally the hardest records to reach for the highest rank.
+After beating a chapter, you'll earn a rank based on which requirement has been reached: **D**, **C**, **B**, **A**, **S**. **D** being the lowest rank, **S** the highest, and most difficult to reach rank. The requirements change based on what difficulty has been selected, Nightmare Mode having naturally the hardest records to reach for the highest rank.
 
 The highest score achieved will be **saved** by the game and rewritten if a better score has been reached. The game uses these recorded records to assign the overall ranking to a chapter, without caring about what overall ranking has been earned at the end of the chapter. That doesn't mean that one has no value, as based on the highest overall rank reached at the end of the chapter will award you Souls, up to 1.000 Souls.
 
@@ -100,21 +100,16 @@ The highest score achieved will be **saved** by the game and rewritten if a bett
 
 ## Tips
 
-* A successful **Taunt** empowers your next Soul Robber attack. This will let you either make a stronger normal combo, a stronger Soul Spin or start Soul Cycle.
-* You can use **Taunt** to replenish the enemies' health and also make them more durable to make more combos out of them.
-* Not only is **Soul Spin** your best tool for making combos, but when empowered, or when a **Blue Soul** is used, it'll deal very high damage if all hits connect. It is less ideal against lesser enemies since they'll instead get pushed away.
-* **Soul Cycle** is very good in certain rooms in the game where there's an horde of enemies that you need to defeat fast.
-* **Soul Slam** and **Soul Cycle** have a duration for how long you can keep using them. If you use **Blue Souls** before the Soul Robber starts to become **red**, you'll replenish its durability, extending the duration of the move.
-* **Pumpkin King** has highly damaging attacks. Especially Fire Bomb can take out King Skeletons in a few hits. However the costume is needed in different points in certain chapters, like lighting up stuff or destroying wooden planks, in order to progress. It is suggested to save at least a few a them just in case.
-* **Santa Jack**'s presents have different utilities:
-  * **Re-possession** is used to collect !-points and to turn enemies to normal.
-  * **Scared Stiff** is really good against hidden ghosts or to crowd control many enemies.
-  * **Cold Front** can block a problematic enemy if needed, and it's the only present that deals damage.
-* Enemies in **Oogie Mode** get increased health, faster attacks, and also get new attacks. You'd need to turn them back to normal with the **Re-possession** presents, or just be constantly dodging with them. Defeating these variants do lead to more Souls.
-* **Hidden enemies** will make a hard to dodge attack when near them. Re-possession presents will take them out from their hiding spot, as well as turning them to normal.
-* Usually in chapters that have boss fights you can do both combo and !-count requirement by doing a perfect **Dance Mode**. Pressing the inputs right in the middle between the two markers increases **combo** count by 1 and also increase the **!-count** by 1.
-* You can extend the invicibility in your **dodge** by immediately changing to one of your costumes right after executing a dodge. This is because the costume change animation has invincibility, and dodging cancels that animation but not the invincibility from it.
-* Getting all the **figurines** in the game will reward you with **Infinite Red Souls**. Not only this makes some parts in the game much easier to go through, but this powerup won't lock you out of any achievements. You can choose to wait until getting this power-up to make things easy, but you can also do OK without it.
+* A successful Taunt empowers your next Soul Robber attack. This will let you either make a stronger normal combo, a stronger Soul Spin or start Soul Cycle.
+* You can use Taunt to replenish the enemies' health and also make them more durable to make more combos out of them.
+* Soul Slam and Soul Cycle have a duration for how long you can keep using them. If you use Blue Souls before the Soul Robber starts to become red, you'll replenish its durability, extending the duration of the move.
+* Pumpkin King has highly damaging attacks. Especially Fire Bomb can take out King Skeletons in a few hits. However the costume is needed in different points in certain chapters, like lighting up stuff or destroying wooden planks, in order to progress. It is suggested to save at least a few a them just in case.
+* Santa Jack's presents have different utilities, other than getting !-points: Re-possession to turn enemies in Oogie Mode back to normal and make fights more manageable; Scared Stiff is really good against hidden ghosts or to crowd control many enemies; Cold Front can block a problematic enemy if needed, and it's the only present that deals damage.
+* Enemies in Oogie Mode are more dangerous than the normal enemies. Make it a priority to defeat them or to turn them to normal with a Re-possession present. Defeated these enemies does award you with more Souls.
+* Hidden enemies will rapidly hit you and know you down when near them. Trying to hit them while hidden will just make them carry out their attack anyway. Worst of all, they are usually in Oogie Mode when hidden. Keep your distance from them, and use the presents to reveal them and defeat them.
+* Usually in chapters that have boss fights you can do both combo and !-count requirement by doing a perfect Dance Mode. Pressing the inputs right in the middle between the two markers increases combo count by 1 and also increase the !-count by 1.
+* You can extend the invicibility in your dodge by immediately changing to one of your costumes right after executing a dodge. This is because the costume change animation has invincibility, and dodging cancels that animation but not the invincibility from it.
+* Getting all the figurines in the game will reward you with Infinite Red Souls. Not only this makes some parts in the game much easier to go through, but this powerup won't lock you out of any achievements. You can choose to wait until getting this power-up to make things easy, but you can also do OK without it.
 
 # Overview
 
@@ -122,27 +117,27 @@ The highest score achieved will be **saved** by the game and rewritten if a bett
 
 Story related achievements. These are guaranteed to be earned while playing through the game.
 
-Most of these achievements are about **boss fights** on certain chapters and retrieving a **Holiday Door** after defeating said bosses. These will have a guide on how to defeat them and anything else to be aware of when against them.
-
-## Rank S
-
-Dedicated to getting **rank S** in all the chapters, to ultimately earn the achievement <code>The Seven Holidays King</code>. This also require to play the game on **Nightmare Difficulty**, which changes the requirements to reach the highest rank to be more difficult.
-
-All the information on how to reach this ranking will be written in each of the **rank A** achievements, so to also, at the same time, cover these achievements too, since it'll basically the same ordeal.
-
-## Damageless, Full Combo 
-
-Achievements regarding defeating bosses without taking any damage or making full combos during Dance Mode.
-
-All of these achievements also require **Nightmare Mode** selected. The difficulty doesn't make very significant changes, but it does still make these harder: The bosses, but enemies in general, get **increased health** by a substantial amount. Dance Mode's markers get **closer to each other**, in turn requiring more precision with your inputs. It may not sound much, but these do make the achievements harder with these simple changes.
+Most of these achievements are about boss fights on certain chapters and retrieving a Holiday Door after defeating said bosses. These will have a guide on how to defeat them and anything else to be aware of when against them.
 
 ## Miscellaneous
 
-Everything else like **Items**, **Collectibles**, **Upgrades** and **Hidden Places**, or anything that does not belong anywhere else.
+Everything else like Items, Collectibles, Upgrade* and Hidden Places, or anything that does not belong anywhere else.
 
-Some of these items will require you to get them from the **Witches' Shop**, while others you'll need to find them in certain areas in the game or in secret areas named **Hidden Places**.
+Some of these items will require you to get them from the Witches' Shop, while others you'll need to find them in certain areas in the game or in secret areas named Hidden Places.
 
 One thing of note is the **Pumpkin Shield**. This item does not count towards <code>Sandy Claws</code>, but i'll still write about its prices in the Witches Shop anyway. Also, the prices of each item in the shop actually gets reduced in Easy Mode. The listed prices for the upgrades and items will be the prices found in Normal Mode and Nightmare Mode for consistency.
+
+## Rank S
+
+Dedicated to getting rank S in all the chapters, to ultimately earn the achievement <code>The Seven Holidays King</code>. This also require to play the game on Nightmare Difficulty, which changes the requirements to reach the highest rank to be more difficult.
+
+All the information on how to reach this ranking will be written in each of the rank A achievements to also, at the same time, cover these achievements too, since it'll be basically the same ordeal.
+
+## Damageless + Full Combo 
+
+Achievements regarding defeating bosses without taking any damage or making full combos during Dance Mode.
+
+All of these achievements also require Nightmare Mode selected. The difficulty doesn't make very significant changes, but it does still make these harder: The bosses, but enemies in general, get increased health by a substantial amount. Dance Mode's markers get closer to each other, in turn requiring more precision with your inputs. It may not sound much, but these do make the achievements harder with these simple changes.
 
 ## The Speedrun Before Christmas
 
@@ -151,7 +146,7 @@ It may sound rather daunting but the time required is actually forgiving enough.
 
 # Achievements
 
-## Progression
+## Story
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248483.png">
 
@@ -163,7 +158,7 @@ Defeat Oogie Boogie's Shadow and recover the Halloween Door
 
 He always moves to the right, then to the left, no matter in what side of the arena he's on. You can position yourself in his path to make the most damage.
 
-His dice throw attack is tied to the **music**. It is possible to know exactly when he'll attack to let you land more hits. Though when he does this attack, he also does a pirouette that can actually damage you, so you have to not be too close to him or dodge in time.
+His dice throw attack is tied to the music. It is possible to know exactly when he'll attack to let you land more hits. Though when he does this attack, he also does a pirouette that can actually damage you, so you have to not be too close to him or dodge in time.
 
 After he has thrown 3 dices, the fight will be in the "WOW" part of the song, which is when he'll attack with the big dices. Even here this attack is tied to the music: when he sings the third "WOW", the dices will start to fall on you. You can dodge them or just simply continue to walk to avoid them.
 
@@ -305,6 +300,328 @@ The game has three difficulties available right at the start: Easy Mode, Normal 
 Easy Mode has two elements that are exclusive to this mode: the items at the Witches' Shop get their prices halved; and the Pumpkin Shield will be available to be purchased at the shop. This present for the Santa Jack Costume renders Jack immune to damage for a short period.
 
 Nightmare Mode puts the ranking requirements much higher compared to Normal Mode. The indicators during Dance Mode are the closest to each other, requiring better timing with your button presses to get good inputs. Enemies and Bosses will have their health increased much higher to tank even more hits, but their behaviour remains the same.
+
+## Miscellaneous
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248719.png">
+
+```
+Fire Hazard [10]
+Defeat Mega Oogie 1st Phase without using the Pumpkin King Costume
+```
+`CHALLENGE`
+
+Without the Pumpkin King power, this fight will require quite the patience. You'll have to rely entirely on Soul Robber and to consistently survive against all of his attacks. You can also use your Crystal Bottles to replenish any health lost when needed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248745.png">
+
+```
+Smokin' Sexy Style!! [5]
+Get a Pumpkin King Combo Rank for the first time [Dances don't count]
+```
+
+Perform a total combo of 150 without breaking it to reach **Pumpkin King** combo rank.
+
+You'll have many opportunities to do this, but the easiest to do this is in Chapter 3. During the Lock's Fight, perform Soul Cycle, and keep it going using Blue Souls before the Soul Robber becomes red (sometimes the enemies drop a Blue Soul too). This will guarantee you to reach the Pumpkin King combo rank.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248720.png">
+
+```
+Turn On The Heat [5]
+Defeat all monsters in Hidden Place 1 in Chapter 12
+```
+`COLLECTABLE`
+
+This figurine can only be found from Chapter 12 and later. Reaching this place earlier than that will just award you Souls.
+
+To get to **Hidden Place 1**, you have to enter into the manhole found close to the fountain in the **Fountain Area**, the same one you entered in Chapter 2.
+
+Defeating all the enemies will earn you a **Heat Skeleton figurine**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248721.png">
+
+```
+Royal Wraith [5]
+Defeat all monsters in Hidden Place 3
+```
+`COLLECTABLE`
+
+Outside of the **Withes Shop**, to the right you'll find a sign with a fish on it. Hit it and it'll make a spiral appear to latch on. Jump between the spirals and when you've reached the roof of the tall building move north to enter **Hidden Place 3**.
+
+Defeating all the enemies will earn you a **King Ghost figurine**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248723.png">
+
+```
+Trololololol [5]
+Defeat all monsters in Hidden Place 5
+```
+`COLLECTABLE`
+
+Follow the path behind the tree in the **Tomb of Tears**. Get past the statues by destroying them with the pumpkins. Follow the path and when you reach an open area, go inside the open tomb you should find to the right full of vines.
+
+The first time you defeat all the enemies you'll be rewarded with a **Crystal Skull**. Defeating them again for the second time will reward you with a **Troll Skeleton Figurine**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248722.png">
+
+```
+Spooky Azure Skeletons [5]
+Defeat all monsters in Hidden Place 6
+```
+`COLLECTABLE`
+
+Get to the **Old Graveyard**. After passing the statues that spit fire, latch on the spiral to the north you should find there. Ignite the spider web in front of the entrance of the tomb with your Pumpkin King Costume and enter the **Hidden Place 6**.
+
+Defeating all the enemies will earn you a **Blue Skeleton figurine**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248724.png">
+
+```
+Spooktacular Phantom [5]
+Defeat all monsters in Hidden Place 8
+```
+`COLLECTABLE`
+
+Right when you enter **Barrel's Maze**, go forward until you find a rock that can be broken to the right. The entrance to **Hidden Place 8** is behind this rock.
+
+Defeating all the enemies will earn you a **Halloween Ghost figurine**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248725.png">
+
+```
+Tyrant Frame [5]
+Defeat all monsters in Hidden Place 10
+```
+`COLLECTABLE`
+
+The figurine in here can only be earned from Chapter 14 and later.
+
+At the **Sewer Slums**, go south where the wooden planks are, destroy them and go up the stairs. Jump to the spiral nearby and then jump to the spiral to the north (take care of the enemies if they appear). Then just get into the entrance in front to get to **Hidden Place 10**.
+
+Defeating all the enemies will earn you a **Orc Skeleton figurine**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248726.png">
+
+```
+Dazzling Arthropod [5]
+Defeat all monsters in Hidden Place 16
+```
+`COLLECTABLE`
+
+Go to **Horror Hill**. Proceed through the road ahead until you find a well you can interact with. Reaching the bottom, you'll find some statues that you'll need to destroy by throwing the ghosts at them. Destroying all of them will reveal the entrance to **Hidden Place 16** to the right.
+
+Defeat all the enemies will earn you the **King Skeleton figurine**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248727.png">
+
+```
+Ghostrick Or Treat [5]
+Defeat all monsters in Hidden Place 17
+```
+`COLLECTABLE`
+
+In **Xmas Tree Plaza**, reach the **Green Elf House**, the one near the carousel, the same one you're needed to enter in Chapter 22 to get the **Blue Ornament**. Light up the lamps in front of the house at the same time with Fire Bomb to gain access.
+
+Defeating the enemies again after getting the **Blue Ornament** will earn you the **Trick and Treat** figurine.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248746.png">
+
+```
+Soul Robber! [10]
+Fully upgrade the Soul Robber
+```
+`COLLECTABLE`
+
+Buy all the Soul Robber upgrades from the Witches Shop.
+
+**Lvl 1**: N/A\
+**Lvl 2**: 3.000 Souls\
+**Lvl 3**: 7.000 Souls
+
+**Total**: 10.000 Souls
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248747.png">
+
+```
+Pumpkin Blaze [10]
+Fully upgrade the Pumpkin King Costume
+```
+`COLLECTABLE`
+
+Buy all the Pumpkin King upgrades from the Witches Shop
+
+**Lvl 1**: N/A\
+**Lvl 2**: 2.000 Souls\
+**Lvl 3**: 4.500 Souls
+
+**Total**: 6.500 Souls 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248748.png">
+
+```
+Sandy Claws [10]
+Fully upgrade the Santa Jack Costume
+```
+`COLLECTABLE`
+
+Buy all the Santa Jack upgrades from the Witches Shop
+
+**Re-possession**\
+**Lvl 1**: N/A\
+**Lvl 2**: 500 Souls\
+**Lvl 3**: 1.000 Souls
+
+**Scared Stiff**\
+**Lvl 1**: 500 Souls\
+**Lvl 2**: 1.200 Souls\
+**Lvl 3**: 2.500 Souls
+
+**Cold Front**\
+**Lvl 1**: 1.000 Souls\
+**Lvl 2**: 5.000 Souls\
+**Lvl 3**: 10.000 Souls
+
+**Pumpkin Shield** (Only available on Easy Mode)\
+**Lvl 1**: 450 Souls\
+**Lvl 2**: 900 Souls\
+**Lvl 3**: 4.500 Souls
+
+**Total**: 20.700 Souls (Pumpkin Shield not included)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248749.png">
+
+```
+Jack-O'-Lantern [3]
+Get your first Golden Pumpkin
+```
+`COLLECTABLE`
+
+Refer to <code>Auriferous Cucurbita</code>.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248750.png">
+
+```
+Auriferous Cucurbita [10]
+Get all the Golden Pumpkins
+```
+`COLLECTABLE`
+
+There are 10 Golden Pumpkins throughout the game.
+
+1. In front of the **Town Hall**, latch on the spiral above the door and enter the hole you'll find on top to get to **Hidden Place 2**. Defeat all the enemies the first Golden Pumpkin.
+2. Get a perfect score in the **Corpse Kid Quiz**. Be warned: do not get the perfect score the first time you take the quiz in Chapter 6, or you'll be locked out of the Golden Pumpkin.
+3. In one of the branches of the big tree in the **Tomb of Tears**. To the right of the tree, use the spiral further back, then jump across the other spirals to reach it.
+4. In the bottom floor of the **Big Pumpkin Head**, in which you start at Chapter 12. perform a triple jump to get to the Golden Pumpkin.
+5. At the **Mayor's House**, right where the Golden Pumpkin is visible, go through the door and continue forward until you get outside. Go south instead and continue through this path. Jump onto the spiral at the end to get to the Golden Pumpkin.
+6. At the start of the **Magma Maze**, progress through the level until you see a **big skull** with a spiral on its nose you can latch into. You'll enter **Hidden Place 12**, where you can find a Golden Pumpkin after defeating all the enemies.
+7. In **Spiral Hill**, at the entrance go to the left to find a gate with an handle. Crank the handle until it's open to get in **Hidden Place 14**. Defeat all the enemies and you'll earn a Golden Pumpkin.
+8. This one is in the **Hinterlands**, so pay attention to where to go: at the entrance of this area, go north, then north-east of Mr. Hyde. You should see an entrance in front of you. Go in front of it, then go all the way right to a tiny path. You'll reach an area full of guillotines and gargoyles. Destroy all of them or earn the Golden Pumpkin.
+9. Can be bought from the **Witches' Shop** for 7.500 Souls.
+10. After buying the first Golden Pumpkin in the **Witches' Shop**, another one will be available to be bought for 15.000 Souls.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248751.png">
+
+```
+Crystalline Container [3]
+Get your second Crystal Bottle
+```
+`COLLECTABLE`
+
+Refer to <code>Estus Flasks</code>.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248753.png">
+
+```
+Estus Flasks [10]
+Get all the Crystal Bottles
+```
+`COLLECTABLE`
+
+You can only get one Crystal Bottle through the Witches' Shop for 5.000 Souls.\
+For the other 2 Crystal Bottles, you need to exchange all 8 Crystal Skulls you can find throughout the game to the Witch to the left at the Shop to get them.
+
+1. In **Fountain Area**. To the right of the gate, latch on the spiral to get to Hidden Place 4. Defeat all the enemies to get a Crystal Skull.
+2. In the **Old Graveyard**. Jump onto the spiral to the north and use the Pumpkin King costume to get rid of the spider web blocking the entrance to the building there. Get inside to enter Hidden Place 6 where you can find the Crystal Skull.
+3. In **Tomb of Tears**, from chapter 18 onwards. Get on top of the tree where you found the last Hangman to find the Crystal Skull.
+4. In **Runaway Ramp**. Right in front of the elevator that takes you to **Nightmare Lab**, go to the left and jump onto the spiral. Enter the door here to get to **Igor's Room**, where you'll find the Crystal Skull.
+5. In the **Runaway Ramp**, from Chapter 8 onwards. Go through the door that you should find in the ramp a bit before the elevator to the **Nightmare Lab**, that that was barred at first. You'll be in **Sally's Room**, and just like with **Igor's Room**, you'll find the Crystal Skull right here.
+6. In the **Sewer Slums**, where the wooden planks are located, look for a breakable wall to the left. Break the wall and go through the entrance to get to **Hidden Place 11**, where you'll find a **Crystal Skull**.
+7. In the **Magma Maze**, progressing through the area you should see the **Crystal Skull** in an unreachable area. Go back to the red moving platform and when possible move to the other platform that is held by a skeleton. Latch on the spiral on top to get to the **Crystal Skull**.
+8. In **Xmas Tree Plaza**, it's located in the **Hidden Place 18**, where you have to get the **Candles** for Chapter 22. At the entrance of this area, go behind the building to the left and latch on the spiral to get on top of the building. Drop on top of the big present behind the train and wait until you see a spiral. Latch on this spiral to get to the **Hidden Place 18**. If you're in Chapter 22, you'll need to re-enter it after getting the **Candles** to get the **Crystal Skull**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248752.png">
+
+```
+Phantom Outfits [10]
+Collect all the Costumes
+```
+`COLLECTABLE`
+
+Outside of the two costumes that you can get by playing the through the game, you can earn other costumes by finishing the game with a certain overall rank. These don't have extra powers, and are just costumes that changes the normal appearance of Jack.
+
+**Pajama Jack**: Beat the Game with overall C ranking in all chapters.\
+**Dancing Jack**: Beat the Game with overall B ranking in all chapters.\
+**Thespian Jack**: Beat the Game with overall A ranking in all chapters.\
+**Phantom Jack**\: Beat the Game with overall S ranking in all chapters and both Secret Chapters beaten.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248754.png">
+
+```
+Spooky Collector [10]
+Collect all the Figurines
+```
+`COLLECTABLE`
+
+The figurines can be earned by finishing a chapter with at least all A ranks or by finding them in certain Hidden Places.
+
+**Jack Skellington**: Earned from the beginning.\
+**Shadow Oogie**: Get an overall A rank or better in Chapter 1.\
+**Tall Witch**: Get an overall A rank or better in Chapter 2.\
+**Short Witch**: Get an overall A rank or better in Chapter 2.\
+**Zero**: Get an overall A rank or better in Chapter 3.\
+**Hanging Tree**: Get an overall A rank or better in Chapter 4.\
+**Pumpkin King**: Get an overall A rank or better in Chapter 5.\
+**Lock**: Get an overall A rank or better in Chapter 5.\
+**Igor**: Get an overall A rank or better in Chapter 6.\
+**Shock**: Get an overall A rank or better in Chapter 7.\
+**Santa Jack**: Get an overall A rank or better in Chapter 8.\
+**Doctor Finklestein**: Get an overall A rank or better in Chapter 8.\
+**Behemoth**: Get an overall A rank or better in Chapter 9.\
+**Oogie Boogie**: Get an overall A rank or better in Chapter 10.\
+**Barrel**: Get an overall A rank or better in Chapter 11.\
+**Clown**: Get an overall A rank or better in Chapter 12.\
+**Vampire #1**: Get an overall A rank or better in Chapter 13.\
+**Vampire #2**: Get an overall A rank or better in Chapter 13.\
+**Vampire #3**: Get an overall A rank or better in Chapter 13.\
+**Vampire #4**: Get an overall A rank or better in Chapter 13.\
+**Mayor**: Get an overall A rank or better in Chapter 14.\
+**The 3 Brats in a Tub**: Get an overall A rank or better in Chapter 15.\
+**Baby Spiders**: Get an overall A rank or better in Chapter 16.\
+**Super Spider**: Get an overall A rank or better in Chapter 16.\
+**Roulette Oogie**: Get an overall A rank or better in Chapter 17.\
+**Sally**: Get an overall A rank or better in Chapter 18.\
+**Mr. Hyde**: Get an overall A rank or better in Chapter 19.\
+**Fire and Ice Kings**: Get an overall A rank or better in Chapter 20.\
+**Corpse Kid**: Get an overall A rank or better in Chapter 21.\
+**Green Elf**: Get an overall A rank or better in Chapter 22.\
+**Red Elf**:  Get an overall A rank or better in Chapter 22.\
+**Sandy Claws**:  Get an overall A rank or better in Chapter 23.\
+**Mega Oogie**: Get an overall A rank or better in Chapter 24.
+
+**Heat Skeliton**: Found in Hidden Place 1, from chapter 12 and later. Refer to <code>Turn On The Heat</code>.\
+**King Ghost**: Found in Hidden Place 3. Refer to <code>Royal Wraith</code>.\
+**Troll Skeleton**: Found in Hidden Place 5. Refer to <code>Trololololol</code>.\
+**Blue Skeleton**: Found in Hidden Place 6. Refer to <code>Spooky Azure Skeletons</code>.\
+**Halloween Ghost**: Found in Hidden Place 8. Refer to <code>Spooktacular Phantom</code>.\
+**Orc Skeleton**: Found in Hidden Place 10, from chapter 14 and later. Refer to <code>Tyrant Frame</code>.\
+**King Skeleton**: Found in Hidden Place 16. Refer to <code>Dazzling Arthropod</code>.\
+**Trick and Treat**: Found in Hidden Place 17. Refer to <code>Ghostrick Or Treat</code>.
+
+Getting all the figurines will earn you Infininite Red Souls!
+
+<p align="center">
+<img src="https://github.com/RetroAchievements/guides/assets/133049176/794fcd12-a690-494d-9c1b-040253562186" width="600" height="450">
+<p/>
 
 ## Rank S
 
@@ -1161,7 +1478,7 @@ This Mega Spider is identical to the Mega Spider you've fought in chapter 5 so a
 
 After defeating it, you'll get the **Bone Biscuits**. Go back to **Igor** and give them back to him to finish this Secret Chapter.
 
-## Damageless, Full Combo
+## Damageless + Full Combo
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248704.png">
 
@@ -1433,320 +1750,6 @@ This dance also has that same sequence as the earlier Oogie Boogie boss fight, b
 ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56) ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6) ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/bb52bf73-d8aa-4870-a213-69a9e2ed5356) ![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/ceb4bcd7-1029-4118-a74e-5f2f5989d65b) ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6) ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56) ![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/ceb4bcd7-1029-4118-a74e-5f2f5989d65b) ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/bb52bf73-d8aa-4870-a213-69a9e2ed5356)\
 ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6) ![LEFT](https://github.com/RetroAchievements/guides/assets/133049176/4942e0a0-f5c7-4395-8da1-8433bdae2891) ![RIGHT](https://github.com/RetroAchievements/guides/assets/133049176/3d20c819-4059-4501-8787-91658590f761)
 
-## Miscellaneous
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248745.png">
-
-```
-Smokin' Sexy Style!! [5]
-Get a Pumpkin King Combo Rank for the first time [Dances don't count]
-```
-
-Perform a total combo of 150 without breaking it to reach **Pumpkin King** combo rank.
-
-You'll have many opportunities to do this, but the easiest to do this is in Chapter 3. During the Lock's Fight, perform Soul Cycle, and keep it going using Blue Souls before the Soul Robber becomes red (sometimes the enemies drop a Blue Soul too). This will guarantee you to reach the Pumpkin King combo rank.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248719.png">
-
-```
-Fire Hazard [10]
-Defeat Mega Oogie 1st Phase without using the Pumpkin King Costume
-```
-`CHALLENGE`
-
-Without the Pumpkin King power, this fight will require quite the patience. You'll have to rely entirely on Soul Robber and to consistently survive against all of his attacks. You can also use your Crystal Bottles to replenish any health lost when needed.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248720.png">
-
-```
-Turn On The Heat [5]
-Defeat all monsters in Hidden Place 1 in Chapter 12
-```
-
-This figurine can only be found from Chapter 12 and later. Reaching this place earlier than that will just award you Souls.
-
-To get to **Hidden Place 1**, you have to enter into the manhole found close to the fountain in the **Fountain Area**, the same one you entered in Chapter 2.
-
-Defeating all the enemies will earn you a **Heat Skeleton figurine**.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248721.png">
-
-```
-Royal Wraith [5]
-Defeat all monsters in Hidden Place 3
-```
-
-Outside of the **Withes Shop**, to the right you'll find a sign with a fish on it. Hit it and it'll make a spiral appear to latch on. Jump between the spirals and when you've reached the roof of the tall building move north to enter **Hidden Place 3**.
-
-Defeating all the enemies will earn you a **King Ghost figurine**.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248723.png">
-
-```
-Trololololol [5]
-Defeat all monsters in Hidden Place 5
-```
-
-Follow the path behind the tree in the **Tomb of Tears**. Get past the statues by destroying them with the pumpkins. Follow the path and when you reach an open area, go inside the open tomb you should find to the right full of vines.
-
-The first time you defeat all the enemies you'll be rewarded with a **Crystal Skull**. Defeating them again for the second time will reward you with a **Troll Skeleton Figurine**.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248722.png">
-
-```
-Spooky Azure Skeletons [5]
-Defeat all monsters in Hidden Place 6
-```
-
-Get to the **Old Graveyard**. After passing the statues that spit fire, latch on the spiral to the north you should find there. Ignite the spider web in front of the entrance of the tomb with your Pumpkin King Costume and enter the **Hidden Place 6**.
-
-Defeating all the enemies will earn you a **Blue Skeleton figurine**.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248724.png">
-
-```
-Spooktacular Phantom [5]
-Defeat all monsters in Hidden Place 8
-```
-
-Right when you enter **Barrel's Maze**, go forward until you find a rock that can be broken to the right. The entrance to **Hidden Place 8** is behind this rock.
-
-Defeating all the enemies will earn you a **Halloween Ghost figurine**.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248725.png">
-
-```
-Tyrant Frame [5]
-Defeat all monsters in Hidden Place 10
-```
-
-The figurine in here can only be earned from Chapter 14 and later.
-
-At the **Sewer Slums**, go south where the wooden planks are, destroy them and go up the stairs. Jump to the spiral nearby and then jump to the spiral to the north (take care of the enemies if they appear). Then just get into the entrance in front to get to **Hidden Place 10**.
-
-Defeating all the enemies will earn you a **Orc Skeleton figurine**.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248726.png">
-
-```
-Dazzling Arthropod [5]
-Defeat all monsters in Hidden Place 16
-```
-
-Go to **Horror Hill**. Proceed through the road ahead until you find a well you can interact with. Reaching the bottom, you'll find some statues that you'll need to destroy by throwing the ghosts at them. Destroying all of them will reveal the entrance to **Hidden Place 16** to the right.
-
-Defeat all the enemies will earn you the **King Skeleton figurine**.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248727.png">
-
-```
-Ghostrick Or Treat [5]
-Defeat all monsters in Hidden Place 17
-```
-
-In **Xmas Tree Plaza**, reach the **Green Elf House**, the one near the carousel, the same one you're needed to enter in Chapter 22 to get the **Blue Ornament**. Light up the lamps in front of the house at the same time with Fire Bomb to gain access.
-
-Defeating the enemies again after getting the **Blue Ornament** will earn you the **Trick and Treat** figurine.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248746.png">
-
-```
-Soul Robber! [10]
-Fully upgrade the Soul Robber
-```
-`COLLECTABLE`
-
-Buy all the Soul Robber upgrades from the Witches Shop.
-
-**Lvl 1**: N/A\
-**Lvl 2**: 3.000 Souls\
-**Lvl 3**: 7.000 Souls
-
-**Total**: 10.000 Souls
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248747.png">
-
-```
-Pumpkin Blaze [10]
-Fully upgrade the Pumpkin King Costume
-```
-`COLLECTABLE`
-
-Buy all the Pumpkin King upgrades from the Witches Shop
-
-**Lvl 1**: N/A\
-**Lvl 2**: 2.000 Souls\
-**Lvl 3**: 4.500 Souls
-
-**Total**: 6.500 Souls 
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248748.png">
-
-```
-Sandy Claws [10]
-Fully upgrade the Santa Jack Costume
-```
-`COLLECTABLE`
-
-Buy all the Santa Jack upgrades from the Witches Shop
-
-**Re-possession**\
-**Lvl 1**: N/A\
-**Lvl 2**: 500 Souls\
-**Lvl 3**: 1.000 Souls
-
-**Scared Stiff**\
-**Lvl 1**: 500 Souls\
-**Lvl 2**: 1.200 Souls\
-**Lvl 3**: 2.500 Souls
-
-**Cold Front**\
-**Lvl 1**: 1.000 Souls\
-**Lvl 2**: 5.000 Souls\
-**Lvl 3**: 10.000 Souls
-
-**Pumpkin Shield** (Only available on Easy Mode)\
-**Lvl 1**: 450 Souls\
-**Lvl 2**: 900 Souls\
-**Lvl 3**: 4.500 Souls
-
-**Total**: 20.700 Souls (Pumpkin Shield not included)
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248749.png">
-
-```
-Jack-O'-Lantern [3]
-Get your first Golden Pumpkin
-```
-`COLLECTABLE`
-
-Refer to <code>Auriferous Cucurbita</code>.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248750.png">
-
-```
-Auriferous Cucurbita [10]
-Get all the Golden Pumpkins
-```
-`COLLECTABLE`
-
-There are 10 Golden Pumpkins throughout the game.
-
-1. In front of the **Town Hall**, latch on the spiral above the door and enter the hole you'll find on top to get to **Hidden Place 2**. Defeat all the enemies the first Golden Pumpkin.
-2. Get a perfect score in the **Corpse Kid Quiz**. Be warned: do not get the perfect score the first time you take the quiz in Chapter 6, or you'll be locked out of the Golden Pumpkin.
-3. In one of the branches of the big tree in the **Tomb of Tears**. To the right of the tree, use the spiral further back, then jump across the other spirals to reach it.
-4. In the bottom floor of the **Big Pumpkin Head**, in which you start at Chapter 12. perform a triple jump to get to the Golden Pumpkin.
-5. At the **Mayor's House**, right where the Golden Pumpkin is visible, go through the door and continue forward until you get outside. Go south instead and continue through this path. Jump onto the spiral at the end to get to the Golden Pumpkin.
-6. At the start of the **Magma Maze**, progress through the level until you see a **big skull** with a spiral on its nose you can latch into. You'll enter **Hidden Place 12**, where you can find a Golden Pumpkin after defeating all the enemies.
-7. In **Spiral Hill**, at the entrance go to the left to find a gate with an handle. Crank the handle until it's open to get in **Hidden Place 14**. Defeat all the enemies and you'll earn a Golden Pumpkin.
-8. This one is in the **Hinterlands**, so pay attention to where to go: at the entrance of this area, go north, then north-east of Mr. Hyde. You should see an entrance in front of you. Go in front of it, then go all the way right to a tiny path. You'll reach an area full of guillotines and gargoyles. Destroy all of them or earn the Golden Pumpkin.
-9. Can be bought from the **Witches' Shop** for 7.500 Souls.
-10. After buying the first Golden Pumpkin in the **Witches' Shop**, another one will be available to be bought for 15.000 Souls.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248751.png">
-
-```
-Crystalline Container [3]
-Get your second Crystal Bottle
-```
-`COLLECTABLE`
-
-Refer to <code>Estus Flasks</code>.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248753.png">
-
-```
-Estus Flasks [10]
-Get all the Crystal Bottles
-```
-`COLLECTABLE`
-
-You can only get one Crystal Bottle through the Witches' Shop for 5.000 Souls.\
-For the other 2 Crystal Bottles, you need to exchange all 8 Crystal Skulls you can find throughout the game to the Witch to the left at the Shop to get them.
-
-1. In **Fountain Area**. To the right of the gate, latch on the spiral to get to Hidden Place 4. Defeat all the enemies to get a Crystal Skull.
-2. In the **Old Graveyard**. Jump onto the spiral to the north and use the Pumpkin King costume to get rid of the spider web blocking the entrance to the building there. Get inside to enter Hidden Place 6 where you can find the Crystal Skull.
-3. In **Tomb of Tears**, from chapter 18 onwards. Get on top of the tree where you found the last Hangman to find the Crystal Skull.
-4. In **Runaway Ramp**. Right in front of the elevator that takes you to **Nightmare Lab**, go to the left and jump onto the spiral. Enter the door here to get to **Igor's Room**, where you'll find the Crystal Skull.
-5. In the **Runaway Ramp**, from Chapter 8 onwards. Go through the door that you should find in the ramp a bit before the elevator to the **Nightmare Lab**, that that was barred at first. You'll be in **Sally's Room**, and just like with **Igor's Room**, you'll find the Crystal Skull right here.
-6. In the **Sewer Slums**, where the wooden planks are located, look for a breakable wall to the left. Break the wall and go through the entrance to get to **Hidden Place 11**, where you'll find a **Crystal Skull**.
-7. In the **Magma Maze**, progressing through the area you should see the **Crystal Skull** in an unreachable area. Go back to the red moving platform and when possible move to the other platform that is held by a skeleton. Latch on the spiral on top to get to the **Crystal Skull**.
-8. In **Xmas Tree Plaza**, it's located in the **Hidden Place 18**, where you have to get the **Candles** for Chapter 22. At the entrance of this area, go behind the building to the left and latch on the spiral to get on top of the building. Drop on top of the big present behind the train and wait until you see a spiral. Latch on this spiral to get to the **Hidden Place 18**. If you're in Chapter 22, you'll need to re-enter it after getting the **Candles** to get the **Crystal Skull**.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248752.png">
-
-```
-Phantom Outfits [10]
-Collect all the Costumes
-```
-`COLLECTABLE`
-
-Outside of the two costumes that you can get by playing the through the game, you can earn other costumes by finishing the game with a certain overall rank. These don't have extra powers, and are just costumes that changes the normal appearance of Jack.
-
-**Pajama Jack**: Beat the Game with overall C ranking in all chapters.\
-**Dancing Jack**: Beat the Game with overall B ranking in all chapters.\
-**Thespian Jack**: Beat the Game with overall A ranking in all chapters.\
-**Phantom Jack**\: Beat the Game with overall S ranking in all chapters and both Secret Chapters beaten.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248754.png">
-
-```
-Spooky Collector [10]
-Collect all the Figurines
-```
-`COLLECTABLE`
-
-The figurines can be earned by finishing a chapter with at least all A ranks or by finding them in certain Hidden Places.
-
-**Jack Skellington**: Earned from the beginning.\
-**Shadow Oogie**: Get an overall A rank or better in Chapter 1.\
-**Tall Witch**: Get an overall A rank or better in Chapter 2.\
-**Short Witch**: Get an overall A rank or better in Chapter 2.\
-**Zero**: Get an overall A rank or better in Chapter 3.\
-**Hanging Tree**: Get an overall A rank or better in Chapter 4.\
-**Pumpkin King**: Get an overall A rank or better in Chapter 5.\
-**Lock**: Get an overall A rank or better in Chapter 5.\
-**Igor**: Get an overall A rank or better in Chapter 6.\
-**Shock**: Get an overall A rank or better in Chapter 7.\
-**Santa Jack**: Get an overall A rank or better in Chapter 8.\
-**Doctor Finklestein**: Get an overall A rank or better in Chapter 8.\
-**Behemoth**: Get an overall A rank or better in Chapter 9.\
-**Oogie Boogie**: Get an overall A rank or better in Chapter 10.\
-**Barrel**: Get an overall A rank or better in Chapter 11.\
-**Clown**: Get an overall A rank or better in Chapter 12.\
-**Vampire #1**: Get an overall A rank or better in Chapter 13.\
-**Vampire #2**: Get an overall A rank or better in Chapter 13.\
-**Vampire #3**: Get an overall A rank or better in Chapter 13.\
-**Vampire #4**: Get an overall A rank or better in Chapter 13.\
-**Mayor**: Get an overall A rank or better in Chapter 14.\
-**The 3 Brats in a Tub**: Get an overall A rank or better in Chapter 15.\
-**Baby Spiders**: Get an overall A rank or better in Chapter 16.\
-**Super Spider**: Get an overall A rank or better in Chapter 16.\
-**Roulette Oogie**: Get an overall A rank or better in Chapter 17.\
-**Sally**: Get an overall A rank or better in Chapter 18.\
-**Mr. Hyde**: Get an overall A rank or better in Chapter 19.\
-**Fire and Ice Kings**: Get an overall A rank or better in Chapter 20.\
-**Corpse Kid**: Get an overall A rank or better in Chapter 21.\
-**Green Elf**: Get an overall A rank or better in Chapter 22.\
-**Red Elf**:  Get an overall A rank or better in Chapter 22.\
-**Sandy Claws**:  Get an overall A rank or better in Chapter 23.\
-**Mega Oogie**: Get an overall A rank or better in Chapter 24.
-
-**Heat Skeliton**: Found in Hidden Place 1, from chapter 12 and later. Refer to <code>Turn On The Heat</code>.\
-**King Ghost**: Found in Hidden Place 3. Refer to <code>Royal Wraith</code>.\
-**Troll Skeleton**: Found in Hidden Place 5. Refer to <code>Trololololol</code>.\
-**Blue Skeleton**: Found in Hidden Place 6. Refer to <code>Spooky Azure Skeletons</code>.\
-**Halloween Ghost**: Found in Hidden Place 8. Refer to <code>Spooktacular Phantom</code>.\
-**Orc Skeleton**: Found in Hidden Place 10, from chapter 14 and later. Refer to <code>Tyrant Frame</code>.\
-**King Skeleton**: Found in Hidden Place 16. Refer to <code>Dazzling Arthropod</code>.\
-**Trick and Treat**: Found in Hidden Place 17. Refer to <code>Ghostrick Or Treat</code>.
-
-Getting all the figurines will earn you Infininite Red Souls!
-
-<p align="center">
-<img src="https://github.com/RetroAchievements/guides/assets/133049176/794fcd12-a690-494d-9c1b-040253562186" width="600" height="450">
-<p/>
-
 ## The Speedrun Before Christmas
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248755.png">
@@ -1786,7 +1789,7 @@ After the cutscene, move immediately in the **Town Hall** to start the boss figh
 
 **[Boss Fight - Shadow Oogie]**
 
-Use your Blue Souls and hit him constantly with your Soul Robber. Collect the notes to defeat him faster with **Dance Mode**. Nothing much to say here.
+Use your Blue Souls and hit him constantly with your Soul Robber. Collect the notes to defeat him faster with **Dance Mode**.
 
 After the fight, you'll get the **Halloween Door**.
 
