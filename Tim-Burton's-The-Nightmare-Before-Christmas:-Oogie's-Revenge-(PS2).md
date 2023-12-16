@@ -106,43 +106,39 @@ The highest score achieved will be **saved** by the game and rewritten if a bett
 * Pumpkin King has highly damaging attacks. Especially Fire Bomb can take out King Skeletons in a few hits. However the costume is needed in different points in certain chapters, like lighting up stuff or destroying wooden planks, in order to progress. It is suggested to save at least a few a them just in case.
 * Santa Jack's presents have different utilities, other than getting !-points: Re-possession to turn enemies in Oogie Mode back to normal and make fights more manageable; Scared Stiff is really good against hidden ghosts or to crowd control many enemies; Cold Front can block a problematic enemy if needed, and it's the only present that deals damage.
 * Enemies in Oogie Mode are more dangerous than the normal enemies. Make it a priority to defeat them or to turn them to normal with a Re-possession present. Defeated these enemies does award you with more Souls.
-* Hidden enemies will rapidly hit you and know you down when near them. Trying to hit them while hidden will just make them carry out their attack anyway. Worst of all, they are usually in Oogie Mode when hidden. Keep your distance from them, and use the presents to reveal them and defeat them.
+* Hidden enemies will rapidly hit you and knock you down when you get near them. Trying to hit them while hidden will just make them attack anyway. Worst of all, they are always in Oogie Mode. Keep your distance from them, and use the presents to reveal them and defeat them.
 * Usually in chapters that have boss fights you can do both combo and !-count requirement by doing a perfect Dance Mode. Pressing the inputs right in the middle between the two markers increases combo count by 1 and also increase the !-count by 1.
 * You can extend the invicibility in your dodge by immediately changing to one of your costumes right after executing a dodge. This is because the costume change animation has invincibility, and dodging cancels that animation but not the invincibility from it.
 * Getting all the figurines in the game will reward you with Infinite Red Souls. Not only this makes some parts in the game much easier to go through, but this powerup won't lock you out of any achievements. You can choose to wait until getting this power-up to make things easy, but you can also do OK without it.
 
 # Overview
 
-## Progression
+## Story
 
-Story related achievements. These are guaranteed to be earned while playing through the game.
+These will be mostly about defeating a boss and retrieving the Holiday Doors. All of these will be naturally earned as you progress through the game.
 
-Most of these achievements are about boss fights on certain chapters and retrieving a Holiday Door after defeating said bosses. These will have a guide on how to defeat them and anything else to be aware of when against them.
+Because the rest of the set requires it, you have to start on Nightmare Mode. You can still familiarize yourself with the game even at this difficulty, as the enemies in the game just get increased health. Their behaviour doesn't change at all between difficulties.
 
 ## Miscellaneous
 
-Everything else like Items, Collectibles, Upgrade* and Hidden Places, or anything that does not belong anywhere else.
+Can be done while going through the Story. Some of these can be bought from the shop of the game, the Witches' Shop. While others have to be found in the many area in the game that become accessible the further you progress. Some will also be hidden in secret areas named Hidden Places, requiring some exploration to find the entrances to these areas. The game will make you enter in one of these area right at the beginning of the game too.
 
-Some of these items will require you to get them from the Witches' Shop, while others you'll need to find them in certain areas in the game or in secret areas named Hidden Places.
+One thing of note is the **Pumpkin Shield**. This present for Santa Jack is only available on Easy Mode. It won't be required for the achievement <code>Sandy Claws</code>. Also, Easy Mode halves the prices of the items at the Witches' Shop. For consistency, the prices from Normal Mode and Nightmare Mode for anything bought at the shop will be used.
 
-One thing of note is the **Pumpkin Shield**. This item does not count towards <code>Sandy Claws</code>, but i'll still write about its prices in the Witches Shop anyway. Also, the prices of each item in the shop actually gets reduced in Easy Mode. The listed prices for the upgrades and items will be the prices found in Normal Mode and Nightmare Mode for consistency.
+## S Rank
 
-## Rank S
+This part is to get an overall S Rank on all the stages to ultimately obtain the achievement <code>The Seven Holidays King</code> (while also earning the corelated achievements). Not only we need to get S rank and complete both secret chapters, we also need to do everything on Nightmare Mode. The difficulty ups the required score to reach this rank higher than Normal Mode, and in some chapters this can get even more difficult. Thankfully, the game tracks the recorded highest rank of a chapter when assigning the overall rank, so we can even do one at a time with no need to do everything at once.\
+The A Rank achievements will be used to list everything there is to know about S Ranking a chapter. This way both these achievements and the achievement for S ranking everything will be covered together.
 
-Dedicated to getting rank S in all the chapters, to ultimately earn the achievement <code>The Seven Holidays King</code>. This also require to play the game on Nightmare Difficulty, which changes the requirements to reach the highest rank to be more difficult.
+## Damageless + Full Combo
 
-All the information on how to reach this ranking will be written in each of the rank A achievements to also, at the same time, cover these achievements too, since it'll be basically the same ordeal.
-
-## Damageless + Full Combo 
-
-Achievements regarding defeating bosses without taking any damage or making full combos during Dance Mode.
-
-All of these achievements also require Nightmare Mode selected. The difficulty doesn't make very significant changes, but it does still make these harder: The bosses, but enemies in general, get increased health by a substantial amount. Dance Mode's markers get closer to each other, in turn requiring more precision with your inputs. It may not sound much, but these do make the achievements harder with these simple changes.
+Any achievement regarding defeating the bosses without taking damage, and perfoming all Dance Modes in the game without missing an input, while playing on Nightmare Mode.\
+Bosses, or enemies in general, have their health increased by quite a margine. It becomes more important to keep dodging and to know how to deal with them. Of all the bosses, the most toublesome that may take many tries are for the achievements <code>A Filthy Finale</code> and <code>You Faced My Rage</code>.\
+Dance Mode has instead both its markers at the bottom moved to be more closers to each other. This makes more precision with your inputs required to make it through the songs perfectly. 
 
 ## The Speedrun Before Christmas
 
-This final part will be entirely dedicated to the speedrun achievement, <code>The Speedrun Before Christmas</code>.\
-It may sound rather daunting but the time required is actually forgiving enough. No things like speedrun black magic is necessary, or ever needed, to reach this time. It is still best to wait until you've at least beat the game once to be ready for this of course.
+A section entirely dedicated to the speedrun achievement, <code>The Speedrun Before Christmas</code>. It may sound rather daunting but the time required is actually forgiving enough. No things like speedrun black magic is necessary, or ever needed, to reach this time. It is still best to having beaten the game once to be more capable to do this one.
 
 # Achievements
 
@@ -623,7 +619,7 @@ Getting all the figurines will earn you Infininite Red Souls!
 <img src="https://github.com/RetroAchievements/guides/assets/133049176/794fcd12-a690-494d-9c1b-040253562186" width="600" height="450">
 <p/>
 
-## Rank S
+## S Rank
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248699.png">
 
@@ -2391,7 +2387,7 @@ Replace the final door, the **Christmas Door**.
 
 **[Christmas Town - Xmas Tree Plaza]**
 
-You do have some time to go to the Witches' Shop if you wish. To the right you should see a Snow Man portal that'll take you to the Town Hall.
+First of all, to the right you should see a **Snow Man portal** that'll take you back to the **Town Hall**. Use this opportunity to get to the Witches' Shop and restock or buy upgrades if needed.
 
 Go to the christmas tree and talk to the elf to the right. You have to talk to him to start the search for the decorations.\]
 There are 5 decorations that you'll need to find here.
@@ -2400,9 +2396,9 @@ There are 5 decorations that you'll need to find here.
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/0d9e93b2-cb2e-448b-94a6-6f21991c743f"/>
 </p>
 
-The **Red Ornament** can be found by hitting any of the trees you'll find around the town. Some are booby-trapped, but you need to search all of them to find this decoration.\
+The **Red Ornament** can be found in any tree of the area. Hit them and you either find the decoration or a bomb that damages you. Because it is found at random, you do much better occasionally hitting the tree while going for the other decorations for a better use of your time.\
 The **Blue Ornament** is in **Hidden Place 17**, the **Green Elf House**, to the north of town. You need to light up the 3 lanters right in front of the house at the same time with a Fire Bomb to gain access. Defeating all enemies there will earn you this decoration.\
-The **Christmas Stocking** is found by destroying the carousel to the north. You need to deflect the projectiles coming from the cats and penguins to destroy them. Stand in front of them when they're ready to shoot, and Soul Spin their projectile to make sure to hit them. Destroying all of them will also destroy the carousel and make the decoration appear.\
+The **Christmas Stocking** is found by destroying the carousel to the north. Normally, you'd need to deflect the projectiles back to the cats and penguins in the carousel to destroy them. On Easy Mode, you can just use Fire Breath to destroy them faster and without complication. After destroying the carousel, you'll find the decoration.
 The **Candle** is in **Hidden Place 18**, the **Red Elf House**. To get here, you need to get on top of the house near the southern train tunnel, reachable with a spiral behind the house. Wait for the train to arrive, then jump on the present that is at the back. Wait for a bit until you see a spiral. Jump onto the spiral to enter the Hidden Place. Defeat all enemies here and you'll find the decoration.
 The last one, the **Star**, is found on top of an house, to the right of the Christmas Tree. You need to get on top of the train that appears to the northern train tunnel to reach it, but this one won't go near the star until you hit the switch near the tunnel to change its direction. Get in front of the switch, and when you see the train in the background, grab the switch and run on top of the tunnel. Drop on top of the present in the back of the train and wait. Jump immediately into the spiral that you should see after a while, and it'll take you to the decoration.
 
@@ -2422,9 +2418,7 @@ Move to the gate that has opened to the northern part of the area, near the caro
 
 **[Boss Fight - Train]**
 
-Use your Red Souls to destroy the train quickly. It is better to constantly damage it with the normal breath attack than with Fire Bomb. Though you may use it if the train is weak enough to be destroyed by it.
-
-Throw presents at the hidden enemies to turn them normal and make it less scary to move around the area.
+Throw Re-possession presents at the hidden enemies to give you some space for the train. Since we're on Easy Mode, you can take it down faster with Fire Breath, rather than using Soul Robber. Remember to stay a bit further away from it to not get hit and to hit the right lever to derail it.
 
 </details>
 
@@ -2434,16 +2428,16 @@ Throw presents at the hidden enemies to turn them normal and make it less scary 
 
 **[A Filthy Finale - Holiday Trash Hill]**
 
-If you need to, you can just go through the entrance to the north to get to the **Town Hall**. From there you can just get to the exit south so that you can get to the **Witches' Shop** to restock on Souls.
+If you need to, you can just go through the **entrance to the north** to get to the **Town Hall**. From there you can just get to the exit south so that you can get to the **Witches' Shop** to restock or buy upgrades.
 
 When you're ready, move to the hill to the left to start the boss fight against Mega Oogie.
 
 **[Boss Fight - Mega Oogie, part 1]**
 
-It's faster to make him fall by hitting his feet and wack his head in Easy Mode. Use a Blue Soul and hit his head with Soul Spins for massive damage. Repeat this until defeated.
+It's faster to make him fall by hitting his feet and wack his head, on Easy Mode. Use a Blue Soul and hit his head with Soul Spins for massive damage until he's defeated. Don't worry about your health for the next phase; it's going to be fully replenished.
 
 **[Boss Fight - Mega Oogie, part 2]**
 
-This Dance Mode will actually damage you if you miss notes so be aware of that if you have a low amount of maximum health. This is also the hardest dance in the game, so be careful not to miss too many inputs.
+This Dance Mode will take health away from you if you miss inputs. Be aware of that if you have low amount of health. As long as you go without missing until the last part of the song, you should be fine.
 
 </details>
