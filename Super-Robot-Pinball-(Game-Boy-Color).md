@@ -1,3 +1,5 @@
+### THIS IS A ROUGH DRAFT - WILL FINISH SOON:tm:
+
 ![Game Badge](https://media.retroachievements.org/Images/065603.png)
 
 [Super Robot Pinball](https://retroachievements.org/game/15635) (スーパーロボットピンボール *Sūpā Robotto Pinbōru*) is a spin-off title of the Super Robot Wars series, released by Banpresto and Media Factory in 2001 for Game Boy Color. The game was developed by Jupiter, the same team behind Pokémon Pinball. The games are somewhat similar since they share the same engine, but Super Robot Pinball is way more badass. Instead of catching silly monsters, you fight robots from the Super Robot Wars series, which includes Gundam, Evangelion, Mazinger Z, and many more! There are nearly sixty regular enemies and three bosses. You can use around forty different mechs to wage pinball war on various robots across two pinball tables. Both tables have their own unique enemy pools and after defeating five of them, you get a shot at battling the big table bosses.
