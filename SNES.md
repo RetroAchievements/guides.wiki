@@ -14,4 +14,4 @@ List of Guides (Alphabetical)
 |Tokimeki Memorial: Densetsu no Ki no Shita de|[Full](https://github.com/RetroAchievements/guides/wiki/Tokimeki-Memorial:-Densetsu-no-Ki-no-Shita-de-(SNES))|[3913](https://retroachievements.org/game/3913)|
 |Treasure Conflix|[Full](https://github.com/RetroAchievements/guides/wiki/Treasure-Conflix)|[22135](https://retroachievements.org/game/22135)|
 |Treasure Hunter G|[Full](Treasure-Hunter-G-(SNES))|[1415](https://retroachievements.org/game/1415)|
-|~Hack~ Final Fantasy VI: Brave New World|[Full](https://github.com/RetroAchievements/guides/wiki/~Hack~-Final-Fantasy-VI:-Brave-New-World-(SNES))|[1247](https://retroachievements.org/game/1247)|
+|\~Hack\~ Final Fantasy VI: Brave New World|[Full](https://github.com/RetroAchievements/guides/wiki/~Hack~-Final-Fantasy-VI:-Brave-New-World-(SNES))|[1247](https://retroachievements.org/game/1247)|
