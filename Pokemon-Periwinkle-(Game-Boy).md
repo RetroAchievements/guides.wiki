@@ -1,5 +1,7 @@
 This is a guide focused in the Pokedex, in case of any error or extra information I missed, please send me a DM on Retroachievements: [My RA account](https://retroachievements.org/user/Maximdraco)
 
+Some useful information about this game, the Battle Tent is in Celadon City, and the Trade Stone can be found in the ground, but I don't remember where, please let me know where you can find it and if any of this info is wrong.
+
 Different pokemons share the same location as in Pokemon Yellow.
 
 | N° | Pokemon | Location |
