@@ -335,6 +335,9 @@ _Recruit all characters in the World of Ruin._
 </pre></big>
 
 
+This is only missable if you fail to wait for Shadow at the end of the World of Balance on the Floating Continent.
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/154131.png">
 
 <big><pre>
@@ -352,6 +355,9 @@ This is done via the Memento Ring, which Relm has equipped by default.  You cann
 [We Trust Ramuh's Judgment (25)](https://retroachievements.org/achievement/137253)
 _Collect All Magicite_
 </pre></big>
+
+
+This is actually missable.  There is nothing stopping you from ignoring Ifrit's magicite after you fight him and Shiva in the Magitek Research Facility.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/152339.png">
@@ -704,7 +710,7 @@ Once Sabin has learned all Blitzes, take him and a party to keep him alive to th
 
 [Top](#top)
 ### <a name="bosses"></a>Bosses
-No strategies here, only the list in order (mostly) with level restrictions where applicable. Strategies are the next section! All unlock upon death of the final enemy/boss in the battle. With the exception of the final battle with Kefka and the Lethe River battle against Ultros, the ONLY level checks are those in the active party. Lethe River ignores Banon because Banon joins at the average +2. Kefka's battle checks all 14 playable characters, including those left on the airship.
+No strategies here, only the list in order (mostly) with level restrictions where applicable. Strategies are the next section! All unlock upon death of the final enemy/boss in the battle. With the exception of the Lethe River battle against Ultros, the ONLY level checks are those in the active party. Lethe River ignores Banon because Banon joins at the average +2.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/147510.png">
@@ -2988,12 +2994,14 @@ Push on, and grab all the remaining treasures if you missed any.  Go and fight [
 
 Make no mistake, these are some of the toughest battles to do with no Esper Levels while being not a big deal with Esper Level points.  They are battles of attrition, where you need Items/MP to make any headway.  With no Esper Levels, you may reset a few times, and you must play very, very defensively to get through them.  Good luck!
 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/152356.png">
 
 <big><pre>
 [Myria (10)](https://retroachievements.org/achievement/137296)
 _Defeat Myria of the Warring Triad. (Max level 33.)_
 </pre></big>
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/152358.png">
 
@@ -3001,6 +3009,7 @@ _Defeat Myria of the Warring Triad. (Max level 33.)_
 [Asura (10)](https://retroachievements.org/achievement/137297)
 _Defeat Asura of the Warring Triad. (Max level 33.)_
 </pre></big>
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/152360.png">
 
@@ -3008,6 +3017,7 @@ _Defeat Asura of the Warring Triad. (Max level 33.)_
 [Isis (10)](https://retroachievements.org/achievement/137298)
 _Defeat Isis of the Warring Triad. (Max level 33.)_
 </pre></big>
+
 
 Leave, restock, and you are now free to grind up everyone's character levels as high as possible.  The max level is 50, and while it helps, it's not necessary.  The original restriction was for character level 33, which you're at.
 
@@ -3027,6 +3037,7 @@ Gogo needs Magic, Rage, and Items.
 
 [Go and defeat Kefka and bring an end to his madness!](#kefka)
 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/152289.png">
 
 <big><pre>
@@ -3034,7 +3045,9 @@ Gogo needs Magic, Rage, and Items.
 _Defeat Kefka to bring an end to his madness._
 </pre></big>
 
+
 If you had no Espers equipped during the final battle AND nobody gained a single Esper Level, congratulations, you got the hardest achievement!
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/152339.png">
 
@@ -3042,5 +3055,6 @@ If you had no Espers equipped during the final battle AND nobody gained a single
 [A Brave New World (50)](https://retroachievements.org/achievement/137282)
 _Beat the game having earned no esper points and having no espers equipped in the final battle._
 </pre></big>
+
 
 You've now mastered the game!  CONGRATULATIONS!
