@@ -1,4 +1,6 @@
-### THIS IS A ROUGH DRAFT - WILL FINISH SOON:tm:
+### THIS IS A ROUGH DRAFT - WILL FINISH SOON
+
+To Do: Character/mech pool, list cheevos for collectibles, reword some stuff
 
 ![Game Badge](https://media.retroachievements.org/Images/065603.png)
 
