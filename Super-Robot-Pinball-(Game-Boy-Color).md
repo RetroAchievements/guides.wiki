@@ -94,7 +94,7 @@ If you know how to play pinball, then you already know roughly half of what you 
 Now is the fun part: Unlocking the library entries for every player mech, enemy, and boss. In order to unlock the entries for player mechs, you just need to select that mech. To unlock the entries for enemies and bosses, you need to defeat them. There is a bit of RNG involved, but this guide breaks down how it actually works.
 
 #### So How Does It Work?
-- There are ten enemy pools. Each pool has six enemies. The pool being used is determined by how many enemies you have defeated (not the shoot down number), the enemy you will fight is randomly selected within that pool. The chart below shows which enemies are in each pool. 
+- There are ten enemy pools. Each pool has five-six enemies. The pool being used is determined by how many enemies you have defeated (not the shoot down number), the enemy you will fight is randomly selected within that pool. The chart below shows which enemies are in each pool. 
 - You can unlock most of these by just playing the game for a while. Eventually, you will get to a point where you'll need to defeat the stragglers. 
 - If the selected enemy shares a pool with an enemy you're trying to fight, you can reset the pick by letting the battle timer run out and activating the selection process again.
 - Character/mech pools work a similar way, but since you can select which one you want, it's much easier to do these.
