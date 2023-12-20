@@ -1,6 +1,13 @@
-WIP
+![Game Badge](https://media.retroachievements.org/Images/065603.png)
 
-# 1) Synopsis
+[Super Robot Pinball](https://retroachievements.org/game/15635) (スーパーロボットピンボール *Sūpā Robotto Pinbōru*) is a spin-off title of the Super Robot Wars series, released by Banpresto and Media Factory in 2001 for Game Boy Color. The game was developed by Jupiter, the same team behind Pokémon Pinball. The games are somewhat similar since they share the same engine, but Super Robot Pinball is way more badass. Instead of catching silly monsters, you fight robots from the Super Robot Wars series, which includes Gundam, Evangelion, Mazinger Z, and many more! There are nearly sixty regular enemies and three bosses. You can use around forty different mechs to wage pinball war on various robots across two pinball tables. Both tables have their own unique enemy pools and after defeating five of them, you get a shot at battling the big table bosses.
+
+- [Synopsis](#synopsis)
+- [Gameplay](#gameplay)
+- [Achievements](#achievements)
+- [Enemy Chart](#enemy-chart)
+
+# Synopsis
 
 ### Achievement Info
 - **Total Achievements:** 44
@@ -18,13 +25,7 @@ WIP
 - `6c7dc7ce74088a9e42a6fb8d98a67714` - `Super Robot Pinball (Japan).gbc`
 - `ebfe169aa00c10e50529c6a4b41e61ed` - `Super Robot Pinball (Japan) (En) (v1.0) (marc_max).gbc` (Japanese No Intro ROM + [English Patch](https://www.romhacking.net/translations/6402/))
 
-# 2) Introduction
-
-![Game Badge](https://media.retroachievements.org/Images/065603.png)
-
-[Super Robot Pinball](https://retroachievements.org/game/15635) (スーパーロボットピンボール *Sūpā Robotto Pinbōru*) is a spin-off title of the Super Robot Wars series, released by Banpresto and Media Factory in 2001 for Game Boy Color. The game was developed by Jupiter, the same team behind Pokémon Pinball. The games are somewhat similar since they share the same engine, but Super Robot Pinball is way more badass. Instead of catching silly monsters, you fight robots from the Super Robot Wars series, which includes Gundam, Evangelion, Mazinger Z, and many more! There are nearly sixty regular enemies and three bosses. You can use around forty different mechs to wage pinball war on various robots across two pinball tables. Both tables have their own unique enemy pools and after defeating five of them, you get a shot at battling the big table bosses.
-
-# 3) Gameplay
+# Gameplay
 
 If you know how to play pinball, then you already know roughly half of what you need to know. However, there are some game mechanics that you will want to learn about to make the ride a bit smoother:
 
@@ -42,7 +43,7 @@ If you know how to play pinball, then you already know roughly half of what you 
 - Bosses have significantly more health than the others. They also move around on the screen and can temporarily disable one of your flippers.
 - There is one boss for Table 1 and two bosses for Table 2.
 
-# 4) Achievements
+# Achievements
 ### Standard Progression
 #### ![Badge](https://media.retroachievements.org/Badge/360633.png) [New Face](https://retroachievements.org/achievement/323100)
 *Defeat the Table 1 Boss, Desta*
@@ -93,3 +94,12 @@ Now is the fun part: Unlocking the library entries for every player mech, enemy,
 - You can unlock most of these by just playing the game for a while. Eventually, you will get to a point where you'll need to defeat the stragglers. 
 - If the selected enemy shares a pool with an enemy you're trying to fight, you can reset the pick by letting the battle timer run out and activating the selection process again.
 - Character/mech pools work a similar way, but since you can select which one you want, it's much easier to do these.
+
+## Enemy Chart
+| Pool Number | Table 1 Enemies | Table 2 Enemies | Points |
+|:---:|:---:|:---:|:---:|
+|1|•Big Sirius<br>•Fake Dancouga<br>•GntSharkin<br>•Jenola M9<br>•Sachiel<br>•Zeong|•Big Garuda<br>•Gante<br>•Government<br>•Rhine X1<br>•Sigu<br>•Zan-Gaioh|1,000,000|
+|2|•AshuraTemp<br>•Doran<br>•Gusios Beta III<br>•MagmaDemon<br>•PsychoGndm<br>•Tekkouki|•Brockary<br>•Desire<br>•Gingin<br>•HammaHamma<br>•Skullrook<br>•Zeruel|3,000,000|
+|3|•A-Taul V<br>•Gallaba<br>•Kochouki<br>•Leprechaun<br>•Pikadron<br>•The-0|•Godor<br>•Gyukenki<br>•Jagd Doga<br>•King Gori<br>•Zaku III<br>•Zwarth|6,000,000|
+|4|•Barao<br>•Battleship Dai<br>•Benmel<br>•Marquis Jan<br>•Mileena<br>•Orleana|•Alpha Azieru<br>•Deathcain<br>•Drgnsaurus<br>•Geymalk<br>•Heldyne<br>•Namazungo|9,000,000|
+|5|•Dark General<br>•Don Zauser<br>•Epyon<br>•Qubeley<br>•Zorbados|•Auge<br>•Bandok<br>•Gilgilgan<br>•QueenMansa<br>•Sazabi|15,000,000|
