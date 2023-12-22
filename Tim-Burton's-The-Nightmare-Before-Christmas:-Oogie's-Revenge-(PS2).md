@@ -4,15 +4,15 @@
 
 # Summary
 * **Estimated Difficulty**: 6/10
-* **Approximate Beat Time**: 5h+
-* **Approximate Mastery Time**: 20h+
-* **Minimum Playthroughs**: 2 (1 on Nightmare Mode to do everything, 1 for speedrun)
+* **Approximate Time to Beat the Game**: 5h+
+* **Approximate Time to Master the Game**: 20h+
+* **Minimum Playthroughs for Mastery**: 2 (1 on Nightmare Mode to do everything, 1 for speedrun)
 * **Missable Achievements**: 0
-* **Difficulty Dependant Achievements**: 16 (on Nightmare Mode)
+* **Difficulty Specific Achievements**: 16 (on Nightmare Mode)
 * **Most Difficult Achievements**: [A Filthy Finale](https://retroachievements.org/achievement/224851), [You Faced My Rage](https://retroachievements.org/achievement/224635)
-* **Free-roam/Level Select after beating the game?**: Yes
-* **Post Game Content?**: No
-* **Save System?**: Yes, 5 save slots available (you have to speak with Mr. Hyde to save during a chapter)
+* **Free-roam/Level Select After Beating the Game?**: Yes, chapters can be selected at anytime
+* **Save System?**: Manual Save, with 5 save slots available (can only save after finishing a chapter, or by speaking with Mr. Hyde to save while in a chapter)
+* **Stackable Achievements?**: Yes, getting the S Rank achievement will also earn you the lower ranks achievements
 
 # Credits
 Achievement Set Author: [Bryan1150](https://retroachievements.org/user/Bryan1150)\
@@ -286,6 +286,7 @@ After the fight, you'll transition into **Dance Mode**. This one is the hardest 
 Jack Must Die! [25]
 Beat the game on Nightmare Mode
 ```
+`DIFFICULTY SPECIFIC`
 
 You'll earn this after beating chapter 24 on Nightmare Mode.
 
@@ -305,7 +306,6 @@ Nightmare Mode puts the ranking requirements much higher compared to Normal Mode
 Fire Hazard [10]
 Defeat Mega Oogie 1st Phase without using the Pumpkin King Costume
 ```
-`CHALLENGE`
 
 Without the Pumpkin King power, this fight will require quite the patience. You'll have to rely entirely on Soul Robber and to consistently survive against all of his attacks. You can also use your Crystal Bottles to replenish any health lost when needed.
 
@@ -645,6 +645,7 @@ Refer to <code>The Seven Holidays King</code>.
 The Pumpkin King [25]
 Beat the game with an overall ranking of "A" or higher on Nightmare Mode
 ```
+`DIFFICULTY SPECIFIC`
 
 Refer to <code>The Seven Holidays King</code>.
 
@@ -656,6 +657,7 @@ You're likely to earn this, along with the other ones, if you didn't complete th
 The Seven Holidays King [50]
 Beat the game with an overall "S" ranking on all levels and successfully complete both Secret Chapters on Nightmare Mode
 ```
+`DIFFICULTY SPECIFIC`
 
 To reach an overall S rank, you need to earn all S ranks in each chapter. Not only that, but you also have to do this on Nightmare Mode.
 
@@ -1482,7 +1484,7 @@ After defeating it, you'll get the **Bone Biscuits**. Go back to **Igor** and gi
 Skellinton's Revenge [10]
 Defeat Oogie's Boogie's Shadow without taking damage on Nightmare Mode
 ```
-`CHALLENGE`
+`DIFFICULTY SPECIFIC`
 
 He will throw his **dices** always in rhythm with the music. The first time is after he says "Pumpkin King", the second is a bit after Jack says "Just who do you think you are?", and the third time is after Jack says "I'm fixing everything". You can also dodge these dices by just moving out of the way. Do not stand too close to him whenever he throws his dices or he'll hit you with his twirl.
 
@@ -1496,7 +1498,7 @@ If the **Halloween Ghosts** get too close to you, defeat them by Soul Spinning t
 I'm the Oogie Boogie Man! [5]
 Get a Full Combo in the dance against Shadow Oogie on Nightmare Mode
 ```
-`CHALLENGE`
+`DIFFICULTY SPECIFIC`
 
 Even on Nightmare Mode, this is a very easy to do a full combo.
 
@@ -1520,7 +1522,7 @@ Even on Nightmare Mode, this is a very easy to do a full combo.
 Arachnophobia [10]
 Defeat the Mega Spider without taking damage on Nightmare Mode
 ```
-`CHALLENGE`
+`DIFFICULTY SPECIFIC`
 
 Stay at any of its sides to bait its attacks. Dodge the cobwebs as soon as he's about to shoot them and take that opportunity to go for the weakspot. When enraged, he'll shoot two in quick succession, then does a bit of a pause before shooting the third one. It is possible to dodge these attacks, even using the third shot to make it position itself in a way to expose the weakspot. You can also wait it out outside of its range for an opportunity.
 
@@ -1532,7 +1534,7 @@ Another way to deal with this fight is to stand far away from it and wait for it
 We Can Take This Town Back, Me and You [5]
 Get a Full Combo in the dance against the Super Spider on Nightmare Mode
 ```
-`CHALLENGE`
+`DIFFICULTY SPECIFIC`
 
 This dance will introduce directional buttons and longer sequences. Despite being harder than the first one, it's still easy to do.
 
@@ -1555,7 +1557,7 @@ This dance will introduce directional buttons and longer sequences. Despite bein
 My Whip Will Slice You! [10]
 Defeat Dr. Finkelstein without taking damage on Nightmare Mode
 ```
-`CHALLENGE`
+`DIFFICULTY SPECIFIC`
 
 Don't even think about doing this the "quick way" if you don't know what you're doing. You're likely to be shot by the turrets or be hit by the blades. You are much safer to just collect notes and rely on Dance Mode to have his head open. Do try to open his head to get some notes from it.
 
@@ -1571,7 +1573,7 @@ For the **electric pillar**, wait for it to emit a red spark before dodging. Tho
 You’ll Praise Oogie No More! [5]
 Get a Full Combo in the dance against Dr. Finkelstein on Nightmare Mode
 ```
-`CHALLENGE`
+`DIFFICULTY SPECIFIC`
 
 This dance will introduce repeating notes, and it'll also be faster than the last one. Because of the notes repeating... it makes this one also easy to pass.
 
@@ -1596,7 +1598,7 @@ This dance will introduce repeating notes, and it'll also be faster than the las
 You Faced My Rage [25]
 Defeat Lock, Shock and Barrel without taking damage on Nightmare Mode
 ```
-`CHALLENGE`
+`DIFFICULTY SPECIFIC`
 
 Use **Blue Soul** against the **bathtub** to make the first phase shorter. A better time to use it is after you hit it with a **beartrap** to block its movement. Either Soul Spin the thrown pumpkins or throw them back at them if they land on the ground.
 
@@ -1610,7 +1612,7 @@ I suggest going for this to make it easier. If you couldn't pull it off, make su
 Hail to Mister Oogie! [5]
 Get a Full Combo in the dance against Lock, Shock and Barrel on Nightmare Mode
 ```
-`CHALLENGE`
+`DIFFICULTY SPECIFIC`
 
 This dance will pick up pace halfway through. Be ready for that.
 
@@ -1644,7 +1646,7 @@ This dance will pick up pace halfway through. Be ready for that.
 I'm the Only Pumpkin King! [25]
 Defeat Oogie Boogie without taking damage on Nightmare Mode
 ```
-`CHALLENGE`
+`DIFFICULTY SPECIFIC`
 
 Be quick with the cards, and remember to position yourself correctly. Be close to the central platform, then when you destroy one of the cards move slightly towards the empty space, enough to avoid the blades from the central platform. If you have **Soul Robber Lvl 3** you'll destroy one in one combo. Ironically, the third and fourth hit will **move** you forward slightly, so keep that in mind.
 
@@ -1658,7 +1660,7 @@ For the **exploding dices**, you should throw two of them at Oogie Boogie to giv
 Whoa oh! Whoa oh! [5]
 Get a Full Combo in the dance against Oogie on Nightmare Mode
 ```
-`CHALLENGE`
+`DIFFICULTY SPECIFIC`
 
 This dance will have a sequence that repeats two buttons in different order. Try to memorize this part well.
 
@@ -1682,7 +1684,7 @@ This dance will have a sequence that repeats two buttons in different order. Try
 Half-Cold Half-Hot [10]
 Defeat the Fire King and Ice King without taking damage on Nightmare Mode
 ```
-`CHALLENGE`
+`DIFFICULTY SPECIFIC`
 
 Fire Bomb will stop the Fire King Skeleton from doing anything letting you destroy Ice King Skeleton safely.
 
@@ -1694,7 +1696,7 @@ As for the Fire King Skeleton, you have to move behind it to hit it. Watchout fo
 A Filthy Finale [25]
 Defeat Mega Oogie 1st Phase without taking damage on Nightmare Mode
 ```
-`CHALLENGE`
+`DIFFICULTY SPECIFIC`
 
 Don't go for his feet. It makes you an easy target for his attacks. Especially the throw up attack will be harder to dodge from down there. You'd also not be able to use the gas leaks to speed up the fight.
 
@@ -1706,7 +1708,7 @@ Make use of the invincibility extension to dodge his attacks. If you feel like y
 It's Payback Time! [10]
 Get a Full Combo in the dance against Mega Oogie on Nightmare Mode
 ```
-`COMPLETION` `CHALLENGE`
+`DIFFICULTY SPECIFIC`
 
 This dance also has that same sequence as the earlier Oogie Boogie boss fight, but in here it is way harder than that. More specifically, the last 2 parts of the dance can take you off guard if you're not ready.
 
@@ -1754,7 +1756,7 @@ This dance also has that same sequence as the earlier Oogie Boogie boss fight, b
 The Speedrun Before Christmas [50]
 Beat the game in 3 hours or less [New File, Save File Timer, Any Difficulty]
 ```
-`COMPLETION` `CHALLENGE` `TIME LIMIT`
+`TIME LIMIT`
 
 This speedrun is not that scary at all. The time required is very generous if you know your way through the game, and no such things like usual speedrun black magics are ever involved to make it to that time.
 
