@@ -4,15 +4,15 @@
 
 # Summary
 * **Estimated Difficulty**: 6/10
-* **Approximate Time to Beat the Game**: 5h+
-* **Approximate Time to Master the Game**: 20h+
+* **Approximate Time for Mastery**: 20h+
 * **Minimum Playthroughs for Mastery**: 2 (1 on Nightmare Mode to do everything, 1 for speedrun)
 * **Missable Achievements**: 0
 * **Difficulty Specific Achievements**: 16 (on Nightmare Mode)
-* **Most Difficult Achievements**: [A Filthy Finale](https://retroachievements.org/achievement/224851), [You Faced My Rage](https://retroachievements.org/achievement/224635)
+* **Most Difficult Achievements**: [You Faced My Rage](https://retroachievements.org/achievement/224635), [A Filthy Finale](https://retroachievements.org/achievement/224851), [The Seven Holidays King](https://retroachievements.org/achievement/224865), [The Speedrun Before Christmas](https://retroachievements.org/achievement/224866)
 * **Free-roam/Level Select After Beating the Game?**: Yes, chapters can be selected at anytime
 * **Save System?**: Manual Save, with 5 save slots available (can only save after finishing a chapter, or by speaking with Mr. Hyde to save while in a chapter)
 * **Stackable Achievements?**: Yes, getting the S Rank achievement will also earn you the lower ranks achievements
+* **Do Cheats Disable Achievements?**: Yes
 
 # Credits
 Achievement Set Author: [Bryan1150](https://retroachievements.org/user/Bryan1150)\
