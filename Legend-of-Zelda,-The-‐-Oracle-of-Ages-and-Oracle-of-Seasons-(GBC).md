@@ -757,4 +757,4 @@ Of course, you aren't done with Vasu's yet. Immediately after getting Platnium R
 
 ![](https://media.retroachievements.org/Badge/94294.png) [Raison d'Etre (25)](https://retroachievements.org/achievement/70598) _Beat the newly revived Ganon and escape with Zelda._ (Story, Linked Only)
 
-The four above cheevos act the same as Seasons, with only minor equipment changes on your end. You will have the Seed Shooter instead of the Slingshot for Twinrova, and only the Roc's Feather instead of the Roc's Cape. To make up for this, you now have every ring available to you. Go with what you feel is right, and take the right to the Gerudo.
+The four above cheevos act the same as Seasons, with only minor equipment changes on your end. You will have the Seed Shooter instead of the Slingshot for Twinrova, and only the Roc's Feather instead of the Roc's Cape. To make up for this, you now have every ring available to you. Go with what you feel is right, and take the fight to the Gerudo.
