@@ -8,11 +8,11 @@
 * **Minimum Playthroughs for Mastery**: 2 (1 on Nightmare Mode to do everything, 1 for speedrun)
 * **Missable Achievements**: 0
 * **Difficulty Specific Achievements**: 16 (on Nightmare Mode)
-* **Most Difficult Achievements**: [You Faced My Rage](https://retroachievements.org/achievement/224635), [A Filthy Finale](https://retroachievements.org/achievement/224851), [The Seven Holidays King](https://retroachievements.org/achievement/224865), [The Speedrun Before Christmas](https://retroachievements.org/achievement/224866)
-* **Free-roam/Level Select After Beating the Game?**: Yes, chapters can be selected at anytime
-* **Save System?**: Manual Save, with 5 save slots available (can only save after finishing a chapter, or by speaking with Mr. Hyde to save while in a chapter)
-* **Stackable Achievements?**: Yes, getting the S Rank achievement will also earn you the lower ranks achievements
-* **Do Cheats Disable Achievements?**: Yes
+* **Most Difficult Achievements**: [You Faced My Rage](https://retroachievements.org/achievement/224635), [A Filthy Finale](https://retroachievements.org/achievement/224851), [The Seven Holidays King](https://retroachievements.org/achievement/224865)
+* **Free-roam/Level Select After Beating the Game?**: Yes, chapters can be selected at anytime.
+* **Save System?**: Manual Save, with 5 save slots available (can only save after finishing a chapter, or by speaking to Mr. Hyde to save while in a chapter).
+* **Stackable Achievements?**: Yes, getting the S Rank achievement will also earn you the lower ranks achievements.
+* **Anything that Disables Achievements?**: Yes. Because the linked game is european, you're required to select **60hz** Video Mode to be able to earn achievements. Using cheats will also get them disabled.
 
 # Credits
 Achievement Set Author: [Bryan1150](https://retroachievements.org/user/Bryan1150)\
@@ -28,9 +28,6 @@ Welcome to the RA guide for **Tim Burton's The Nightmare Before Christmas: Oogie
 The game released in 2005 for PS2 and XBOX, developed by **CAPCOM**, and it proposes itself as a sequel to the 1993 movie **Tim Burton's The Nightmare Before Christmas**. The game strikes some similiarity to Devil May Cry, like the combat and its combo counter, the exploration with its secret areas that contain upgrades or collectibles, and the ranking system based on performance. All the while it keeps true to the artistic style of the film. It also features re-arranged music from the film that gets used especially during boss fights, transforming them more into a duet. The game was also released alongside another game, developed by **Tose**, that features a story taking place before the events of the film, sort of an origin story, called **Tim Burton's The Nightmare Before Christmas: The Pumpkin King**.
 
 The game takes place some time after the events of the film. Jack Skellington, yet again, found the latest Halloween celebration boring. Seeking for ideas, he goes to Doctor Finkelstein for advice in how to make Halloween more scary and. The Doctor gives him his newest creation: SOUL ROBBER! A green slime that acts like a whip, even capable of grabbing stuff with ease. Jack decides to leave Halloween Town with the Doctor's gift in search for new ideas, and leaves the Doctor in charge of the town. But Lock, Shock, and Barrel took this opportunity to stitch back together Oogie Boogie. He then began to plot his revenge against Halloween Town, but not only that - he also plans to take over all the other holidays, to become the **Seven Holidays King**. When Jack comes back to his Town, he notices that something was off in his town, and that the new inhabitants are not exactly friendly towards him.
-
-⚠️**BEFORE STARTING**⚠️\
-The only supported version of the game currently is the **European version**. When playing this version, the game will ask you at what refresh rate, or video mode, to play the game. Only the **60hz** option is supported by this achievement set. Make sure to select this option to be able to earn achievements.
 
 # General Information
 
