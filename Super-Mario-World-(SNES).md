@@ -1,7 +1,6 @@
 Guide written by [SporyTike](https://retroachievements.org/User/SporyTike) for [Super Mario World (SNES)](https://retroachievements.org/game/228).
 
 # Version History
-* v1.0.1 - Fixing badge size of achievements with long descriptions.
 * v1.0.0 - Release Version, containing only missable achievements.
 
 # Achievement Guide
@@ -38,7 +37,7 @@ This achievement is _**Missable**_. It becomes unavailable after activating the 
 To get the achievement, you simply need to activate the Blue Switch Palace while riding a blue Yoshi. A blue Baby Yoshi can be found at the start of 'Star World 2' where it will grow to an adult Yoshi after eating 5 objects.
 
 ## Mini-Mario vs the World I
-| ![](https://media.retroachievements.org/Badge/46755.png) | From Yoshi's Island 2 reach and beat #3 Lemmy's Castle in one Session without using Power-Ups, without using Yoshi and<br>without active Switch Palace Blocks. |
+| ![](https://media.retroachievements.org/Badge/46755.png) | From Yoshi's Island 2 reach and beat #3 Lemmy's Castle in one Session without using Power-Ups, without using Yoshi and without active Switch Palace Blocks. |
 | --- | :-- |
 
 This achievement is _**Missable**_. It becomes unavailable after activating any Switch Palace.
@@ -65,7 +64,7 @@ To get the achievement, you need to beat the following 16 levels in order in one
 Important Note: You can replay any Castle levels by standing on the level and then pressing L + R.
 
 ## Mini-Mario vs the World II
-| ![](https://media.retroachievements.org/Badge/46756.png) | From Cheese Bridge Area reach and beat #5 Roy's Castle and Forest Fortress in one Session without using Power-Ups except<br>the P-Balloon and in Forest of Illusion 3, without using Yoshi and without active Switch Palace Blocks. |
+| ![](https://media.retroachievements.org/Badge/46756.png) | From Cheese Bridge Area reach and beat #5 Roy's Castle and Forest Fortress in one Session without using Power-Ups except the P-Balloon and in Forest of Illusion 3, without using Yoshi and without active Switch Palace Blocks. |
 | --- | :-- |
 
 This achievement is _**Missable**_. It becomes unavailable after activating any Switch Palace.
@@ -90,7 +89,7 @@ Since the Secret Exit of Forest of Illusion 3 requires a Power-Up and it's only 
 Important Note: You can replay any Castle levels by standing on the level and then pressing L + R.
 
 ## Mini-Mario vs the World III
-| ![](https://media.retroachievements.org/Badge/46757.png) | From Chocolate Island 1, unlock all Level Entrances in Valley of Bowser and beat the Front Door in one Session without<br>using Power-Ups except Sunken Ghost Ships' Super Star, without using Yoshi and without active Switch Palace Blocks. |
+| ![](https://media.retroachievements.org/Badge/46757.png) | From Chocolate Island 1, unlock all Level Entrances in Valley of Bowser and beat the Front Door in one Session without using Power-Ups except Sunken Ghost Ships' Super Star, without using Yoshi and without active Switch Palace Blocks. |
 | --- | :-- |
 
 This achievement is _**Missable**_. It becomes unavailable after activating any Switch Palace.
@@ -118,7 +117,7 @@ When attempting this achievement, make sure to do 'Front Door' last, since it's 
 Important Note: You can replay any Castle levels by standing on the level and then pressing L + R.
 
 ## Mini-Mario vs the World SPECIAL
-| ![](https://media.retroachievements.org/Badge/46758.png) | From Gnarly reach and beat Funky in one Session without using Power-Ups except the P-Balloon, without using Yoshi<br>and without active Switch Palace Blocks. |
+| ![](https://media.retroachievements.org/Badge/46758.png) | From Gnarly reach and beat Funky in one Session without using Power-Ups except the P-Balloon, without using Yoshi and without active Switch Palace Blocks. |
 | --- | :-- |
 
 This achievement is _**Missable**_. It becomes unavailable after activating any Switch Palace.
