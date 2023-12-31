@@ -11,6 +11,7 @@ List of Guides (Alphabetical)
 |Shadowrun|[Full](Shadowrun-(SNES))|[566](https://retroachievements.org/game/566)|
 |Soul Blazer|[Full](Soul-Blazer-(SNES))|[1168](https://retroachievements.org/game/1168)|
 |Super Mario RPG: Legend of the Seven Stars|[[m]](Super-Mario-RPG-Legend-of-the-Seven-Stars-(SNES))|[471](https://retroachievements.org/game/471)|
+|Super Mario World|[[m]](Super-Mario-World-(SNES))|[228](https://retroachievements.org/game/228)|
 |Tokimeki Memorial: Densetsu no Ki no Shita de|[Full](https://github.com/RetroAchievements/guides/wiki/Tokimeki-Memorial:-Densetsu-no-Ki-no-Shita-de-(SNES))|[3913](https://retroachievements.org/game/3913)|
 |Treasure Conflix|[Full](https://github.com/RetroAchievements/guides/wiki/Treasure-Conflix)|[22135](https://retroachievements.org/game/22135)|
 |Treasure Hunter G|[Full](Treasure-Hunter-G-(SNES))|[1415](https://retroachievements.org/game/1415)|
