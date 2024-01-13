@@ -683,15 +683,13 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 24 | 30 | 30
 
 **Time**\
-If you don't waste any time going anywhere else besides the Town Hall after the initial fight and use some Blue Souls against Shadow Oogie you'll make it in time for sure.
+After the initial fight with the skeletons, go straight to the Town Hall and ignore everything else. Use all of your Blue Souls when hitting Shadow Oogie for more damage.
 
 **Combo**\
-Don't use the first Skeletons that'll appear. Wait for the Skeletons that appear during Oogie Boogie's announcement. These ones will spawn quickly and indefinitely until Oogie starts laughing. Then combo them with Soul Spin, taunt them when low on health and repeat.
+Don't use the first Skeletons that'll appear. Wait for the Skeletons that appear during Oogie Boogie's announcement. These ones will spawn quickly and infinitely until Oogie starts laughing. Use Soul Spin and taunt them when low on health to replenish their health.
 
 **Damage**\
-Shadow Oogie can actually hit you with his pirouette when he throws the dices. Make sure to keep your distance from him.
-
-The ghosts during the boss fight will actually come after you. If they are near you, Soul Spin will take care of them.
+Shadow Oogie can actually hit you with his pirouette when he throws the dices. Make sure to keep your distance from him. The ghosts he calls will actually come after you. If they are near you, Soul Spin can take care of them.
 
 **!-Count**\
 You can get these by perfecting the Dance Mode against Shadow Oogie.
@@ -711,13 +709,13 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 5 | 5 | 5
 
 **Time**\
-This chapter has only 2 obbligatory fights that you have to do to progress: inside the **manhole**, and in front of the **main gate**. Everything else can be skipped. 
+This chapter has only 2 obbligatory fights that you have to do to progress: inside the **manhole**, and in front of the **main gate**. You can skip everything else.
 
 **Combo**\
-The enemies in **Hidden Place 1** may prove difficult because of the Heat Skeletons. You can use the ones in front of the gate after meeting with Clown or even use **Hidden Place 2** on top of the Town Hall.
+The enemies in **Hidden Place 1** may prove difficult because of the Heat Skeletons and their boomerang attacks. You can instead use the ones in front of the gate after meeting with Clown.
 
 **Damage**\
-The **Heat Skeletons** can throw their bones even off-screen, and in Oogie Mode they throw them much faster. Soul Spin the bones to send them back to them and deal damage.
+The manhole can be sort of a dangerous place due to the Heat Skeletons. They can throw their bones even off-screen, and in Oogie Mode they throw them much faster. You can Soul Spin these attacks to send them back to them, but be extra careful when too many are around.
 
 **!-Count**\
 You can get these in the **sewer** if you can deal with the Heat Skeletons. Otherwise, do these in front of the gate after finding **Clown**.
@@ -737,16 +735,15 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 24 | 30 | 30
 
 **Time**\
-Use **Soul Cycle** during the Lock's fight to finish it faster. Remember to replenish its duration with **Blue Souls** before it becomes red.
-
-Follow **Zero** to which Hangmen he has located. The map will give you an idea of their location.
+Use **Soul Cycle** during the Lock's fight to finish it faster. Remember to replenish its duration with **Blue Souls** before it becomes red.\
+Follow **Zero** to which Hangmen he has located. The map can give you an idea of their location.
 
 <p align="center">
 <img src="https://github.com/RetroAchievements/guides/assets/133049176/244bdbcf-bc54-4d6c-8366-5995b5a6adcc" width="600" height="450">
 <p/>
 
 **Combo**\
-You can get some of the combos during the Lock's fight with Soul Cycle. If the Orc Skeletons appear, it is better to let Soul Cycle end and get combos the normal way to not risk defeating the remaining Skeletons.
+You can get some of the combos during the Lock's fight with Soul Cycle. When the Orc Skeletons appear (the yellow ones), it is better to let Soul Cycle end and get combos with Soul Spin to not risk defeating the remaining Skeletons.
 
 **!-Count**\
 Right at the start of the Lock fight you'll be right in front of three Skeletons in range for your taunt. You can spam Taunt constantly against them until you've reached the needed amount.
@@ -766,7 +763,7 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 20 | 25 | 25
 
 **Time**\
-The **tombstones** can be lifted up more easily with a **Soul Robber Lvl 2**. Though if you still need to buy it, going to the Witches Shop attempting to make it in time for the rank will cut it too close, so much you'd need to be fast. You can just simply come back to this chapter after you bought the upgrade to not deal with this headache.
+The **tombstones** can be lifted up more easily with a **Soul Robber Lvl 2**. Though if you still need to buy it, going to the Witches Shop attempting to make it in time for the rank will cut it too close. You can just simply come back to this chapter after you bought the upgrade later to not overcomplicate things.
 
 Here's another map for the tombstones.
 
@@ -777,19 +774,15 @@ Here's another map for the tombstones.
 One thing to keep in mind for a better time: when you reach the **Old Graveyard**, don't go near the tomb on top of the hill, the one after the statues that spit fire. Go instead for the one near the building full of spiderwebs and close it. Then go back to the one on top of the hill and close it. That'll make the enemies that were supposed to be here not appear, and you'll be free to use the spiral near there to get to the other tombstone.
 
 **Combo**\
-The Skeleton Trolls can be used, but are sort of difficult to deal with. If you taunt them, they always right after roar and immediately attack. You can take advantage of this by taunting, make 2 attacks, and when they start to roar taunt again to effectively get them stuck.
-
+The Skeleton Trolls can be used, but are sort of difficult to deal with. If you taunt them, they always right after roar and immediately attack. You can take advantage of this by taunting, make 2 attacks, and when they start to roar taunt again to effectively get them stuck.\
 If you can't deal with the troll, there are also Skeletons that'll appear near the tombstone to the right of where you start the chapter in to get combos. Much easier to deal with and six can appear.
 
 **Damage**\
-You are vulnerable when trying to close the tombstones, so be quick in closing them or wait for the enemies to not be around you.
-
-In the **Old Graveyard** there are statues that spit fire. Wait for them to throw fire and move on.
-
-The suggestion made in for the time rank can also be applied here to not deal with Trolls and Heat Skeletons.
+You are vulnerable when trying to close the tombstones. Be quick in closing them or wait for the enemies to not be around you. In the **Old Graveyard** there are statues that spit fire. Wait for them to throw fire and move on.\
+Use the suggestion made in the Time part for the Old Graveyard to make this part easier.
 
 **!-Count**\
-Anywhere can work, really. 
+Anywhere can work, really. But if you have difficulties with the Trolls, use the Blue Skeletons that should appear on the tombstones near the dead tree for some easier targets.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248680.png">
 
@@ -806,20 +799,17 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 47 | 59 | 59
 
 **Time**\
-**Lock** can potentially waste some time here. Blue Soul and Soul Spin will deal massive amount of damage against him, but you need to hit him, of course. Either hit him when he's in the air or try to stun lock him with taunts.
-
-For the **Mega Spider**, take any opportunity you can to hit its weakspot. It is faster to force it to reveal its weakspot by moving on a side, wait for it to attack, then dodge its attack and move quickly to the weakspot.
-
-For the **tiny spiders**, the most damage you can do against them is a charged up normal combo followed up immediately by a Soul Spin. This will hit most of the spiders and attract some of them near you.
+**Lock** can potentially waste some time here. Blue Soul and Soul Spin will deal massive amount of damage against him, but you need to hit him, of course. Either hit him when he's in the air or try to stun lock him with taunts.\
+For the **Mega Spider**, take any opportunity you can to hit its weakspot, as well as keeping an eye out for its attacks. It is faster to force it to reveal its weakspot by moving on a side, wait for it to attack, then dodge its attack and move quickly to the weakspot. The most damage you can do against the tiny spiders is a charged up normal combo followed up immediately by a Soul Spin. This will hit most of the spiders and attract some of them near you.
 
 **Combo**\
-The combo can be done through Dance Mode against the Mega Spider. The same applies with !-Count.
+This can be done through Dance Mode. You can also do it while outside or against Lock, but it's much easier with Dance Mode.
 
 **Damage**\
-Try to play it safe against the boss while going for the weakspot. 
+Awaiting for it to attack while standing on any of its sides will give you some time to react better. It is also possible to stand a bit further to it, then waiting for it to either do its jump attack or charge attack. This way it's easier to dodge, but this tactic may waste you some time.
 
-**!-Count**
-Same as Combo. Complete the Dance Mode perfectly to earn the amount required.
+**!-Count**\
+Same as Combo. Can be done outside the boss fight, but it is better to do a perfect combo in Dance Mode.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248681.png">
 
@@ -1180,7 +1170,8 @@ Move south where you'll find another platform that goes up and down. Wait to mov
 While going through the **Magma Maze**, you should pass through a **big skull** you can go into with a spiral. There's a **Hidden Place** there that has Orc Skeletons you can use for some combos.
 
 **Damage**\
-Avoid the traps, naturally. But watchout for the one that shoots skulls in the **Magma Maze**. Wait for it to shoot before moving. You can use Soul Spin to redirect the skulls but you won't be able to destroy it.
+Avoid the traps, naturally. But watchout for the one that shoots skulls in the **Magma Maze**. Wait for it to shoot before moving. You can use Soul Spin to redirect the skulls but you won't be able to destroy it.\
+For the Mega Spider, it's the same strategy as its boss fight in chapter 5. Play it safe, and wait for the right opportunity to hit its weakspot.
 
 **!-Count**\
 Use the **Hidden Place** mentioned in the Combo part. You may want to use presents here because of the number of skeletons.
@@ -1200,19 +1191,17 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 32 | 41 | 41
 
 **Time**\
-Don't forget to throw the **exploding dices** in his mouth when possible. You'll waste an enormous amount of time if you don't.
-
-The **gunners** don't add that much damage to make them important to destroy. You can make do without them.
+Make sure to throw the **exploding dices** in his mouth when possible. It is your only way to damage him, and if you miss it you'd need to wait for the next possibility and wasting too much time.\
+The **gunners** don't add that much damage to make them important to destroy. You can just ignore them.
 
 **Combo**\
-It's done with a perfect **Dance Mode**.
+This can only be done with a perfect combo through Dance Mode.
 
 **Damage**\
-The part to be more worried about would be the part with the cards. Destroy one fast and get a bit closer to its place to avoid the blades at the center. 
-
+The trap to be more worried about would be the cards. Destroy one fast and get a bit closer to its place to avoid the blades that'll appear at the center. The Gunners can be avoided by just walking to the other side of the arena, or at least far away from their range of attack. The exploding dices have to be ridden off by throwing them away or at Oogie Boogie while his mouth is open to make a safe space to stand in from the explosions. 
 
 **!-Count**\
-Also done with **Dance Mode**.
+This one also can only be done through Dance Mode.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248692.png">
 
@@ -1229,16 +1218,17 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 24 | 30 | 30
 
 **Time**\
-Remember that you need to interact with the **Mayor**, then the **Hanging Tree**, then the **Zero's Dog House** in the **Tomb of Tears** to be able to find the **Spiral Hill Key**.
+Remember that you need to interact with the **Mayor**, then the **Hanging Tree**, and then the **Zero's Dog House** in the **Tomb of Tears** to be able to find the **Spiral Hill Key**.\
+As you basically just need to interact with people and things to get going here, best suggestions is to watchout for the statues and to dodge any attacks coming your way.
 
 **Combo**\
-You can just use the **Hidden Place** on top of the Town Hall. It's literally on top of you where you're starting this chapter.
+Just use the **Hidden Place** on top of the Town Hall. It's literally on top of you where you're starting this chapter.
 
 **Damage**\
-Not much going on here. But be aware of the **statues** that you'll have to pass by, both the purple mist ones and the flamethrower ones.
+Not much going on here. But be aware of the **statues** that you'll have to pass by, both the purple mist ones and the flamethrower ones. They can easily hit you if you don't mind them.
 
 **!-Count**\
-Might as well use the **Hidden Place** on top of the Town Hall.
+Use the same **Hidden Place** mentions in the Combo section.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248693.png">
 
@@ -1255,30 +1245,30 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 40 | 50 | 50
 
 **Time**\
-The map will help you understand which path takes where.
+The map will help you understand where the paths can take you:
 
 <p align="center">
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/f38ef862-0f56-463e-b3c3-d2c9a623c9fe"/>
 </p>
 
-You have to first return the doors you have to have access to the areas that have ther Oogie's Doors. With this in mind, an effective path is the following:\
+You need to first return the doors you have to have access to the areas of the Oogie's Doors. A suggested pathing would be:\
 Independence Day Door > St. Patrick's Day Door > Halloween Oogie Door > Valentine's Day Oogie Door > Thanksgiving Oogie Door > Easter Door
 
-As for the **Oogie Door's trials**:\
+Here are some suggestions to complete the **Oogie Door's trials** more effeciently:\
 **Halloween Oogie Door** - Use **Scared Stiff** to the hidden enemies to the right to block the King Ghosts and defeat them easily.\
 **Thanksgiving Oogie Door** - Use **Soul Cycle** to defeat all the enemies as fast as possible.\
 **Valentine's Day Oogie Door** & **Easter Door** - Use **Fire Bombs** to take out the King Skeletons faster.
 
-When done, return to **Spiral Hill** to substitute the doors.
+When done, return to **Spiral Hill** to change the doors.
 
 **Combo**\
-You'll have enough enemies during the Thanksgiving Oogie Door trial to get to this number. You won't be able to reach this number before going through all your Blue Souls with Soul Cycle, so you may need to get combos the normal way.
+You'll have enough enemies during the Thanksgiving Oogie Door trial to get to this number. Use Soul Cycle and replenish its duration with Blue Souls. Even if you use all your Blue Souls, you may not reach the required combo. If this happens, drop Soul Cycle and hit the enemies with normal combos.
 
 **Damage**\
-It can be really easy to take some hits during any of the trials here. You can make it less risky by following the suggestions in the time part. And of course, always be dodging!
+It can be very easy to take some hits during any of the trials. Followthe suggestions in the Time portion can mitigate the risk, as well as always keep dodging!
 
 **!-Count**\
-This would be difficult to do during the **Oogie Door's trials** because of how hard these trials can be. Use instead the three Skeletons outside of the **Valentine's Day Door**.
+You may get some of these if you do what is suggested for the Thanksgiving Oogie Door trial. You can also use the skeletons located outside the Valentine's Door area.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248694.png">
 
@@ -1295,20 +1285,19 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 5 | 5 | 5
 
 **Time**\
-Ice King Skeleton can go down easily with a few Fire Bombs, while Fire King you'll have to hit it in the back with Soul Robber. Help yourself with a Blue Soul when a good opportunity to hit its back presents itself.
-
+Ice King Skeleton can go down easily with a few Fire Bombs, while Fire King you'll have to hit it in the back with Soul Robber. Help yourself with a Blue Soul when a good opportunity to hit its back presents itself.\
 If they become dark, you won't be able to damage them. You have to immediately turn them back to normal with a Re-possession present to be able to attack them again.
 
 **Combo**\
-It's much better to try this when one of them is defeated (most likely Ice King Skeleton due to how easy it goes down with Fire Bombs).
-
-Try to hit them from behind with normal combos. Keep a bit of distance and always stay behind them. You can also hit them when they growl, but that also means that they're about to attack.
+Make sure to defeat at least one of them (likely the Ice King Skeleton) to do this.\
+Hitting them in front will make them block your attack, so limit yourself to just use normal combos on their backs. It is also necessary because of how wide their attacks are, easily interrupting your combo.
 
 **Damage**\
-Hitting both of them with Fire Bomb will make it safe to take down Ice King Skeleton, since Fire King Skeleton will be unable to act. Unfortunately you'll have to defeat Fire King Skeleton by hitting its back. Be careful when it growls and keep your distance.
+Hitting both of them with Fire Bomb will make it safe to take down Ice King Skeleton, since Fire King Skeleton will be unable to act because it's absorbing the damage.\
+Unfortunately you'll have to defeat Fire King Skeleton by hitting its back. They can easily damage you with their attacks if you stand too close to them. Make sure to keep your distance while trying to hit them from behind.
 
 **!-Count**\
-Use your presents instead of taunting to be more safe. You'll need to use them anyway if they turn dark to make them normal.
+Use the Re-possession present from a far for safety. Do not taunt them or they'll become dark and invincible.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248695.png">
 
@@ -1325,25 +1314,25 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 5 | 5 | 5
 
 **Time**\
-All you have to do is just put back the remaining Holiday Doors to their place.
+All you have to do is just put back the remaining Holiday Doors to their place. Use the map again to know their locations:
 
 <p align="center">
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/f38ef862-0f56-463e-b3c3-d2c9a623c9fe"/>
 </p>
 
-Follow this pathing:\
+Best pathing would be:
 **Halloween Oogie Door** > **Valentine's Day Oogie Door** > **Thanksgiving Oogie Door** > **Easter Door**.
 
 Then go to the path that opens up in the area where you can go to the **Thanksgiving Door** and the **Easter Door** to get to the **Seven Holidays** area, which is where you can return the **Christmas Door** to its place.
 
 **Combo**\
-There are some Skeletons outside of the **Valentine's Day Door** area that you can use.
+There are some Skeletons outside of the **Valentine's Day Door** area that you can combo with.
 
 **Damage**\
-No trials will be here this time. You shouldn't have nothing to worry about this time around.
+No trials will be here this time. You shouldn't much to worry about this time around.
 
 **!-Count**\
-Use the skeletons outside the **Valentine's Day Door** area, or just about anyone.
+Use the skeletons outside the **Valentine's Day Door** area. Use taunt to get to the amount faster.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248696.png">
 
@@ -1360,24 +1349,28 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 5 | 5 | 5
 
 **Time**\
-You first need to speak with the elf besides the big christams tree to be able to find the decorations.
+Remember, you need to speak with the Elf near the christmas tree to be able to find the decorations.\
+Below is the map of the area with the locations of the decorations.
 
 <p align="center">
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/0d9e93b2-cb2e-448b-94a6-6f21991c743f"/>
 </p>
 
-The Red Ornament is sadly found at random in any tree in the area. As you are going for the other decorations, hit some trees on your way to find it.
+You shouldn't have any problems getting to the **Green Ornament**. You just need to open the house of the Green Elf by using Fire Bomb to light up the three lantens in front of the house, then defeat the enemies inside the house.\
+The **Red Ornament** is sadly found at random in any tree in the area. While going for the other decorations, make sure to hit the trees in your path to find it more effeciently.\
+The **Candle** and the **Star** can waste you precious time if you miss the train. For the **Star**, Remember that the train can be seen in the background. When it's nearing the tunnel in the background, press the switch and wait for it on top of the tunnal where it should appear, near the Green Elf House.
+For the **Christmas Stocking**, position yourself closer to the penguins and cats in the carousel to more reliably send back the pumpkins with Soul Spin.
 
-For the carousel, move a bit ahead of the cats and penguins so that Soul Spin can reliably send back the exploding pumpkins.
+Once you got all of them, talk to the Elf again.
 
 **Combo**\
-Use the Green Elf House, Hidden Place 17. You can also use the Red Elf House, though there are hidden enemies there.
+Outside is unlikely to find enemies to make combos with. Use one of the houses to find enemies. It's better the Green Elf house, as the Red Elf house has the annoying hidden enemies.
 
 **Damage**\
-Outside of the Hidden Places, the Carousel is the only troubling thing here. Just make sure to Soul Spin anything it throws at you.
+Red Elf house can be risky if you don't pay attention. The carousel can also be risky if you mess up Soul Spin or get too close to be hit by the pumpkin's explosion.
 
 **!-Count**\
-You might end up doing these at the Red Elf House. Throw presents and you'll take care of this right away.
+You might as well do this while at the Red Elf house. Throw presents at the hidden enemies while keeping your distance from them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248697.png">
 
@@ -1394,18 +1387,17 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 5 | 5 | 5
 
 **Time**\
-The hidden enemies here WILL make you waste precious time. Avoid them or throw a present at them to turn them to normal.
-
-When attacking the train, either use Blue Souls or normal attack with the Pumpkin King Costume to deal more damage.
+It's difficult to avoid the hidden enemies here. You're better off throwing a Re-possession present at them with Santa Jack to dispatch them before taking on the train.\
+When attacking the train, use Blue Souls to deal more damage to it and don't be right in front of it to not be hit by the train.
 
 **Combo**\
-Not that difficult to reach while hitting the train. As long as you took care of the hidden enemies, obviously.
+You can just use the train to get to this amount. If you get close, you'll get hit, so don't use Soul Spin and just use normal combos.
 
 **Damage**\
-Use the Re-possession presents to the hidden enemies before going for the train, so that they won't bother you much. Remember to also not get too close to the train to not take damage.
+Make sure to always throw Re-possession presents at the hidden enemies, as they can really easily hit you if you're near them.\
 
 **!-Count**\
-Throw presents at the hidden enemies. You most likely will need to do this anyway.
+You most likely will need to do this anyway, but throw the Re-possession presents at the hidden enemies. There are many in the area that you can use.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248698.png">
 
@@ -1422,20 +1414,19 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 64 | 80 | 80
 
 **Time**\
-Use the gas leaks whenever possible. When none of the are available, try to hit Mega Oogie with the Soul Robber powered with Blue Souls to keep up the damage.
+Stay on the upper part of the arena and use the gas leaks as soon as they are available. When you've used them up, run away from Mega Oogie and force him to jump near you. When he lands, use a Blue Soul and hit him.\
+Needless to say to not get hit as much as possible to not waste time in this phase.
 
 **Combo**\
-Only way to reach this is to do a full combo of Dance Mode in the second phase. Sadly, if you fail, you'll have to restart the whole fight again.
+Only way to reach this is to do a full combo of Dance Mode in the second phase. It's the hardest in the game and
 
 **Damage**\
-Make use of the dodge extension to reliably dodge all of his attacks.
-
-His throw up will still be a problem. When he's about to do this attack, either drop down or get up the platforms or get away from him to give yourself more space to dodge the attack.
+Use the dodge trick to reliably dodge his slap attack. If he does his throw up attack, while it is true that taking damage will make him end his attack earlier, you can also just drop down the arena to make him end his attack.\
+Missing notes during the second phase does count as taking damage. Make sure to prepare yourself for the Dance Mode.
 
 **!-Count**\
-These can only be gotten by doing Dance Mode in the second phase of the fight.
-
-Contrary to the other fights, you're not really required to get all the !-points you can get from this Dance Mode.
+These can only be gotten by doing Dance Mode in the second phase of the fight.\
+Mostly, the part of the Dance Mode to be aware about is the last part. It'll throw you sequences that are complicated that require to be learn to go through without missing.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248728.png">
 
@@ -2397,8 +2388,8 @@ There are 5 decorations that you'll need to find here.
 
 The **Red Ornament** can be found in any tree of the area. Hit them and you either find the decoration or a bomb that damages you. Because it is found at random, you do much better occasionally hitting the tree while going for the other decorations for a better use of your time.\
 The **Blue Ornament** is in **Hidden Place 17**, the **Green Elf House**, to the north of town. You need to light up the 3 lanters right in front of the house at the same time with a Fire Bomb to gain access. Defeating all enemies there will earn you this decoration.\
-The **Christmas Stocking** is found by destroying the carousel to the north. Normally, you'd need to deflect the projectiles back to the cats and penguins in the carousel to destroy them. On Easy Mode, you can just use Fire Breath to destroy them faster and without complication. After destroying the carousel, you'll find the decoration.
-The **Candle** is in **Hidden Place 18**, the **Red Elf House**. To get here, you need to get on top of the house near the southern train tunnel, reachable with a spiral behind the house. Wait for the train to arrive, then jump on the present that is at the back. Wait for a bit until you see a spiral. Jump onto the spiral to enter the Hidden Place. Defeat all enemies here and you'll find the decoration.
+The **Christmas Stocking** is found by destroying the carousel to the north. Normally, you'd need to deflect the projectiles back to the cats and penguins in the carousel to destroy them. On Easy Mode, you can just use Fire Breath to destroy them faster and without complication. After destroying the carousel, you'll find the decoration.\
+The **Candle** is in **Hidden Place 18**, the **Red Elf House**. To get here, you need to get on top of the house near the southern train tunnel, reachable with a spiral behind the house. Wait for the train to arrive, then jump on the present that is at the back. Wait for a bit until you see a spiral. Jump onto the spiral to enter the Hidden Place. Defeat all enemies here and you'll find the decoration.\
 The last one, the **Star**, is found on top of an house, to the right of the Christmas Tree. You need to get on top of the train that appears to the northern train tunnel to reach it, but this one won't go near the star until you hit the switch near the tunnel to change its direction. Get in front of the switch, and when you see the train in the background, grab the switch and run on top of the tunnel. Drop on top of the present in the back of the train and wait. Jump immediately into the spiral that you should see after a while, and it'll take you to the decoration.
 
 After getting all of them, go back to the elf and just talk to him.
