@@ -763,15 +763,14 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 20 | 25 | 25
 
 **Time**\
-The **tombstones** can be lifted up more easily with a **Soul Robber Lvl 2**. Though if you still need to buy it, going to the Witches Shop attempting to make it in time for the rank will cut it too close. You can just simply come back to this chapter after you bought the upgrade later to not overcomplicate things.
-
-Here's another map for the tombstones.
+The **tombstones** can be lifted up more easily with a **Soul Robber Lvl 2**. Though if you still need to buy it, going to the Witches Shop while attempting to make it in time for the rank will cut it too close to the required time. Because of this, you can wait and buy it later on, than come back and try this chapter again.
+Below is a map with the location of the tombstones.
 
 <p align="center">
 <img src="https://github.com/RetroAchievements/guides/assets/133049176/7dfaa7f8-4c38-4143-8a4b-c1785d2bc9d5" width="600" height="450">
 <p/>
 
-One thing to keep in mind for a better time: when you reach the **Old Graveyard**, don't go near the tomb on top of the hill, the one after the statues that spit fire. Go instead for the one near the building full of spiderwebs and close it. Then go back to the one on top of the hill and close it. That'll make the enemies that were supposed to be here not appear, and you'll be free to use the spiral near there to get to the other tombstone.
+A tip to save time: when you reach the **Old Graveyard**, don't go near the tomb on top of the hill, the one after the statues that spit fire. Go instead for the one near the building full of spiderwebs and close it. Then go back to the one on top of the hill and close it. That'll make the enemies that were supposed to be here not appear, and you'll be free to use the spiral near there to get to the other tombstone.
 
 **Combo**\
 The Skeleton Trolls can be used, but are sort of difficult to deal with. If you taunt them, they always right after roar and immediately attack. You can take advantage of this by taunting, make 2 attacks, and when they start to roar taunt again to effectively get them stuck.\
@@ -826,17 +825,15 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 24 | 30 | 30
 
 **Time**\
-The Trick and Tricks can make you waste some time with their traps. You can defuse them by hitting them from far enough to reach with Soul Robber. Don't even try to dodge them.
-
-**Shock**'s fight can be done quickly with Soul Cycle. If you don't have Blue Souls, make sure to have them before this.
-
-Make sure to have 1000 Souls for the **Bone Biscuits** also. You can get some souls by going to the left of the lever that deactives the electric gate in the **Acid Works**. This is also a quicker way to get back to the entrance.
+The Trick and Tricks can make you waste some time with their traps. You can defuse them by hitting them from far enough to reach with Soul Robber. Don't even try to dodge the traps.
+When deactivating the electric field on the bridge, remember to follow the tube to the left for a quick way back at the entrance and for some Souls. You'll be needing them to buy the Bone Biscuits to Igor to proceed. If you still don't have enough, use the Hidden Place on top of the Town Hall to get some of them.
+**Shock**'s fight can be done quickly by using Soul Cycle. Make to have some Blue Souls before talking with Igor the first time.
 
 **Combo**\
-Soul Cycle during the **Shock**'s fight will bring you to this amount easily. If for some reason you couldn't do it, the Trick and Treats in the **Acid Works** are also an option, as long as you deal with the **gargoyle** and the **traps**.
+Soul Cycle during the **Shock**'s fight will bring you to this amount easily. If for some reason it didn't work, you can use the Hidden Place on top of the Town Hall as a back up plan.
 
 **!-Count**\
-Use the Trick and Treats in **Acid Works**.
+Use the Trick and Treats in **Acid Works**. Theoretically speaking, you should get some points with Soul Cycle during the Shock's fight, somewhere like 20 or so. You still need to get some of them from the Trick and Treats to reach the right amount.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248682.png">
 
@@ -853,21 +850,17 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 8 | 10 | 10
 
 **Time**\
-Do not go for the Secret Chapter. It'll make it impossible to reach the time required.
-
-When going for the Lab after destroying the generator, Keep your distances from the **mechanical Teeths** and destroy them. The **guillotine**'s heads can be deflected easily with a Soul Spin.
-
-The **boulders** in the ramp can be dodged if you extend it with a costume change, but it would require really close timing to do it right. You're better off hiding from them.
+Do not go for the Secret Chapter. It'll make it impossible to reach the time required.\
+Take your time in the area with the generator. Getting hit will cause the object you're carrying to drop and break. Wait for the electric gates to go off, then make way to the generator breaking the garbage and making new objects to use.
+After destroying the generator, many traps will appear on the way to the lab. Don't get too close to the **mechanical teeths** and destroy them safely from afar with Soul Robber. The **guillotine**'s heads can be deflected easily with a Soul Spin.\
+Inside the lab, hide from the boulders and move quickly to the top.
 
 **Combo**\
-You won't have enough time to do combos while going for the door after deactivating the generator.
-
-You have to use **Igor's Room**, located after the ramp, to the left by jumping to a spiral. There are **Trick and Treats** here that you can use to make combos and !-points.
+Best time to do this is when you get to the top near the elevator. When you're in front of the elevator that takes you to the Nightmare Lab, go to the left and Soul Jump into the spiral to reach the door to Igor's Room. The room has Trick and Treats you can use for combos.
 
 **Damage**\
-Same thing with **time** applies here: watchout for the guillotines, the **mechanical teeths** and the **Trick and Treats**.
-
-Wait out for the **boulders** in the ramp before moving to be safe.
+Many points made in the **Time** part also applies here. More important to note are the mechanical teeths and the guillotine. They can easily damage you if you don't watchout for them.\
+For the boulders, it is possible to dodge them by using the dodge extended trick. But it requires very precise timing to get it right. Just hide from the boulders to be more safe.
 
 **!-Count**\
 You can't taunt the statues or the guillotines, nor you would have time to do these with the timer while going for the stairs. Your best, maybe only place, is in **Igor's Room** at the end of the ramp.
@@ -887,24 +880,21 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 43 | 54 | 54
 
 **Time**\
-Fun fact: this is very hard to do if you are trying to go for an overral S rank in one go.
-
-Fastest method is to just open his head yourself and throw the pieces of brain at him. You can also throw the pieces of brain at him at the start so that they drop on the ground right in front of him to make it faster to grab them when you open its head.
-
-If that is not an option, you should be close enough with time by just doing dances. As long as you collect the notes real fast.\
-You can collect even more notes during the blades part by standing in front of the blade behind the Doctor, then attacking the blade in front of him instead. Soul Robber will also hit the blade behind hit while hitting the blade in front. This works better with Lvl 2 because of how fast the 3rd attack is. Not so much with Lvl 3.\
-Also trying to open its head will give you some notes. Do this when you're sure to not be hit by its machinery.
+Fun fact: this is the hardest level to get S ranks in one go.\
+Fastest method is to just open his head yourself and throw the pieces of brain at him. The best moment to try this is when the the turrets are getting retracted. You'll have enough time to open his head and throw a piece of brain at him.\
+You can also make it in time with just doing Dance Mode, As long as we collect the notes fast enough. You can collect even more notes during the blades part by standing in front of the blade behind the Doctor, then attacking the blade in front of him instead. Soul Robber will also hit the blade behind hit while hitting the blade in front. This works better with Lvl 2 because of how fast the 3rd attack is. Not so much with Lvl 3.\
+Opening his head does give out notes, even if a tiny amount. If you're not going for the throws, at least open his head while he's done attacking.
 
 **Combo**\
 This can only be done while performing a Dance Mode with perfect combo.
 
 **Damage**\
-Stand far enough from the machine guns to hit them safely before they reach you. Remember that they'll appear again after the blades. Position yourself immediately far from where they'll appear when the blades are gone.
-
-If you want to open its head and throw the pieces of brain after, it is better to do this when its machinery stop moving.
+Stand far enough from the machine guns to hit them safely before they reach you. They'll also appear immediately after the blades. Be mindful of that, and position yourself immediately when the blades are getting retracted.
+The blades can be destroyed quickly with Fire Bombs, though that also means you won't get many notes by doing so.
+If he uses his lightning pillar, dodge after the lightning becomes red.
 
 **!-Count**\
-Will be done by doing a perfect Dance Mode.
+Can only be done by doing a perfect Dance Mode.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248684.png">
 
@@ -921,12 +911,11 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 12 | 15 | 15
 
 **Time**\
-You have to go from the **Nightmare Lab** to the **Pumpkin Patch**, right at the left of the main gate of Halloween Town. Though you may have some time to go to the Witches' Shop to get some upgrades here.
-
-When you progress through the **Pumpkin Patch**, Oogie Boogie will start to speak. Normally continuing through this area where the announcement starts will make enemies appear, which includes Trolls and Ghosts. You can simply stand still and let the announcement finish to make just a few enemies appear in this area. 
+You have to go from the **Nightmare Lab** to the **Pumpkin Patch**, right at the left of the main gate of Halloween Town.\
+When you progress through the **Pumpkin Patch**, Oogie Boogie will start to speak. Normally continuing through this area where the announcement starts will make enemies appear, which includes Trolls and Ghosts. You can simply stand still and let the announcement finish to make just a few enemies appear in this area. Though you will need to take care of them anyway, or you won't be able to jump into the spirals.
 
 **Combo**\
-Use Igor's Room, right to the left after you exit the **Nightmare Lab**. The **Hidden Place 2** on top of the **Town Hall** is also another option.
+Use **Igor's Room**, right to the left after you exit the **Nightmare Lab**. The **Hidden Place 2** on top of the **Town Hall** is also another option.
 
 **Damage**\
 This chapter will introduce the **hidden enemies**, right at the entrance of the **Pumpkin Patch**. Trying to run and dodge past them is very risky. It safer to throw the Re-Possession presents at them to reveal them and make them less dangerous. 
@@ -952,7 +941,7 @@ S Rank | Easy | Normal  | Nightmare
 For being a maze, this chapter is very straightforward. Just hit the switches and proceed. One switch will require you to jump on a spiral to reach it. After hitting that switch, jump onto the spiral to get back where you were and run all the way east until you get past a bridge to finish the chapter.
 
 **Combo**\
-I'm afraid you either have to use the **Hidden Place 9**, behind the waterfall (it has ghosts, so it might be a bit annoying), or the Trolls that appear right in front of the bridge that ends the chapter. All else fails, you can go back to Halloween Town and get to **Hidden Place 2** to get the neede combos.
+I'm afraid you either have to use the **Hidden Place 9**, behind the waterfall (it has ghosts, so it might be a bit annoying), or the Trolls that appear right in front of the bridge that ends the chapter. Otherwise, you can go back to Halloween Town and get to **Hidden Place 2**, on top of the Town Hall, to get the needed combos.
 
 **Damage**\
 Avoid the Trolls and mind the guillotine on top of the hill after the second switch. Soul Spin if a head is close to you to redirect it to the guillotine. 
@@ -975,20 +964,20 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 24 | 30 | 30
 
 **Time**\
-Soul Cycle in the room with the ghosts will take care of them fast enough.
-
-In the third room with the hidden enemies, use the Re-possession presents to make them easier to defeat.
-
-Against Barrel, use the same method as with Lock. Taunt him, Soul Spin, then taunt again immediately and repeat until defeated.
+Each room in the Pumpkin Head requires all enemies to be defeated to proceed.
+The first room even with normal combos can be taken care of.
+The room with the ghosts it is more effective to use Soul Cycle to make it easier.
+In the third room with the hidden enemies, use the Re-possession presents to make them easier to defeat. The three hidden enemies to the right side are Orc Skeletons. The three to the left side are King Ghosts. For the ones to the left, throw a Re-possession present to one of them, then when the ghosts is out defeat it with a Soul Slam. Do this to each of them, one at a time.\
+In the final room with Barrel, use the same method as with Lock. Taunt him, Soul Spin, then taunt again immediately and repeat until defeated. If it doesn't work, follow him and catch him while in the air.
 
 **Combo**\
-The first room with the Skeletons is good enough to get the combo requirement. Third room can also be an option.
+The first room with the Skeletons is a good place. Third room, with the skeletons hidden on the right side, is also an option.
 
 **Damage**\
-Really the only room to mind is the third one with the hidden enemies. Expose them with the Re-possession presents and safely take care of them.
+Really the only room to mind is the third one with the hidden enemies. Expose them first, then take care of them.
 
 **!-Count**\
-Use the Skeletons in the first room. It should be faster here than in other rooms.
+You can just use the first room for this. It would be faster here, with the number of skeletons you can taunt at once, than with any room.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248687.png">
 
@@ -1005,16 +994,13 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 40 | 50 | 50
 
 **Time**\
-Do exactly what is needed to finish quickly. Don't go for the Secret Chapter also.
-
-Exit the Pumpkin Patch area, go to the Residential Area with the key, scare **Clown** with a Re-possession present, then talk to the **Witch**. Go to the **Nightmare Lab**, talk to the **Doctor** and then go to the left and iteract with a **toolbox** to get the **Bone Driver**. Then go back to **Clown**, scare him again and use the **tool** on him.
+Do not attempt the Secret Chapter, or you won't make it in time.\
+This chapter is very easy and can be done with an even less time than what is required. All you need to do is just what is required to end the chapter.\
+Exit the Pumpkin Patch area, go to the Residential Area with the key, scare **Clown** with a Re-possession present, then talk to the **Witch**. Go to the **Nightmare Lab**, talk to the **Doctor** and then go to the left and iteract with a **toolbox** to get the **Bone Driver**. Then go back to **Clown**, scare him again with a present and use the **tool** on him.
 
 **Combo**\
-A new area opens up in the **Doctor's Lab** by this point in the game: **Sally's Room**. It's located near the end of the ramp in **Runaway Ramp**. This room has many skeletons appearing here that will make it possible to reach this number of combos.
-
-Not all of the skeletons are in Oogie Mode, but the ones that are can potentially break your combo. Always make sure to be constantly dodging, while also hitting the skeletons to keep the combo up.\
-When you find a good opportunity to get close to the skeletons to make a Soul Spin, make sure that it also hits the skeletons in Oogie Mode to damage them and not make them attack. If it is dangerous to approach, you can try to hit them to give yourself an opportunity to use Soul Spin on them.
-
+A new area opens up in the **Doctor's Lab** by this point in the game: **Sally's Room**. It's located near the end of the ramp in **Runaway Ramp**. This room has tons of skeletons appearing here, and the only are where it is possible to reach this amount of combo.\
+Not all of the skeletons are in Oogie Mode, but the ones that are can potentially break your combo. Always make sure to be constantly dodging, while also hitting the skeletons to keep the combo up. When you find a good opportunity to get close to the skeletons to make a Soul Spin, do so while making sure to also hit the ones in Oogie Mode. If it is dangerous to approach, you can try to hit them to give yourself an opportunity to use Soul Spin on them.\
 If you mess up, you can always exit the room and re-enter to retry.
 
 **Damage**\
@@ -1038,35 +1024,28 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 11 | 14 | 14
 
 **Time**\
-You first need to enter the **Vampire Castle** and read the **message** left behind to make the **Vampire Bats** appear.
-
+You first need to enter the **Vampire Castle** and read the **message** left behind to make the **Vampire Bats** appear.\
 Use the map for an idea of where they are located.
 
 <p align="center">
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/48ce8a99-aaad-43d7-a37c-a7351202d3fc"/>
 </p>
 
-The **first** one is right in front of their house. The **second** and **third** ones are close-by in the **Towers of Torment**. The **fourth** one is in an **Hidden Place**, reachable through the **Sewage Slums**, going past the wooden planks in the southern area. You can reach the **Sewage Slums** by going through the corridor with the scythes at the start of the **Towers of Torment** and then dropping down from the pit at the end there. After getting past the wooden planks, go up the stairs and jump onto the spiral. Defeat the enemies here and then use the spiral to the north to be transported right in front of the entrance to the **Hidden Place** that has the **Vampire Bat**.
-
-You can make it easier to catch them by luring them with you presents.
+The **first** one is right in front of their house. The **second** and **third** ones are close-by in the **Towers of Torment**. The **fourth** one is in an **Hidden Place**, reachable through the **Sewage Slums**, going past the wooden planks in the southern area. You can reach the **Sewage Slums** by going through the corridor with the scythes at the start of the **Towers of Torment** and then dropping down from the pit at the end there. After getting past the wooden planks, go up the stairs and jump onto the spiral. Defeat the enemies here and then use the spiral to the north to be transported right in front of the entrance to the **Hidden Place** that has the **Vampire Bat**.\
+You can make it easier to catch them by luring them to your direction with any present. Of course, they can get scared if you suddenly run at them, so either close the gap with a dodge or wait for the right moment when you're positive you can grab them.
 
 **Combo**\
-Consider using the **Hidden Place** where you find one of the **Vampire Bats**. Stepping into the center of this area will make Orc Skeletons appear ready to get combos going.
+Consider using the **Hidden Place** where you find one of the **Vampire Bats**. Stepping into the center of this area will make Orc Skeletons you can use for some combos.
 
 **Damage**\
-There are different parts in this whole area to be careful for.
-
-King Skeletons will be introduced in this Chapter, and they're very annoying to deal with. They can only be hit from behind, and their attacks are rather hard to avoid because of how wide they are. You're needed to fight a couple of them to proceed to the Vampire Bat in the Hidden Place.
-
-The **scythes** at the entrance of **Towers of Torment** can be dodged with the right timing or just walking through them at the right time.
-
-In the **Towers of Torment**, up where you should find the second Vampire Brother, a **fishbone** will appear sometimes. Wait for it to appear before moving.
-
+There are different parts in this whole area to be careful for.\
+King Skeletons will be introduced in this Chapter, and they're very annoying to deal with. They can only be hit from behind, and their attacks are rather hard to avoid because of how wide they are. You need to fight a couple of them to proceed to the Vampire Bat in the Hidden Place. Either be careful while hitting them from behind or Fire Bomb for some high damage (though you need some Red Souls to get to the Hidden Place in the first place, be mindful of that).\
+The **scythes** at the entrance of **Towers of Torment** can be dodged with the right timing or just walking through them at the right time.\
+In the **Towers of Torment**, up where you should find the second Vampire Brother, a **fishbone** can sometimes appear at the center. Wait for it to appear before moving. Use the presents to attract the bat to your direction, rather than risking it by moving around too much.\
 When you get out the **Hidden Place** with the Vampire Bat inside, you'll need to drop down from the platform to go back to the main area of the **Sewage Slums**. Down there are a bunch of **hidden enemies** and a **gargoyle** you need to watchout for.
 
 **!-Count**\
-Either the enemies that can appear in the **Hidden Place** with the **Vampire Bat**, or outside with the hidden enemies.
-
+Either the enemies that can appear in the **Hidden Place** with the **Vampire Bat**, or outside with the hidden enemies.\
 Do note that you actually lose !-points if you scare away the **Vampire Bats**. You'd need to walk slowly when they're near, but sometimes they get scared anyway. It's not really consistent this behaviour. It is better to go for the !-points when you've captured all the **Vampire Bats**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248689.png">
@@ -1086,16 +1065,14 @@ S Rank | Easy | Normal  | Nightmare
 **Time**\
 You can put the **Mayor's House Keys Pieces** in their corresponding slots even if enemies are around.
 
-All of the enemies can be skipped, except in one area that is in a **big platform** with some Skeletons and Heat Skeletons blocking you from using a spiral. You need to defeat them to proceed, but by that point you'll be near the end of the chapter.
-
+All of the enemies can be skipped, except in one area that is in a **big platform** with some Skeletons and Heat Skeletons blocking you from using a spiral. You need to defeat them to proceed, but by that point you'll be near the end of the chapter.\
 You most likely won't have enough time to go for the Golden Pumpkin Here because of how long it may take to get to it.
 
 **Combo**\
 You can use about any enemy you'll find in this chapter. Even the hidden enemies that you'll find at the entrance of Mayor's Yard can be used, alongside getting some !-points.
 
 **Damage**\
-Do mind the hidden enemies found at the entrance. They are all placed in such a tiny area that makes it difficult to go through without getting hit. Reveal with Re-possession presents from a far and patiently take care of them.
-
+Do mind the hidden enemies found at the entrance. They are all placed in such a tiny area that makes it difficult to go through without getting hit. Reveal with Re-possession presents from a far and patiently take care of them.\
 The rest of the enemies in the Mayor's House can be avoided (except for the obbligatory one), but can tend to land a hit if you don't pay attention to them.
 
 **!-Count**\
@@ -1116,18 +1093,15 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 52 | 65 | 65
 
 **Time**\
-You should go for the faster method against them. Destroy the bathtub at the endge of the arena, use the **beartraps** to help you lock it in place for a bit. When all 3 of them get off the tub after getting destroyed, use Fire Bombs to take away a good chunk of their health. Wait for them to star getting up before using another Fire Bomb.
-
-If that doesn't work, try to group 2 of them together and blast them with Fire Bombs.
-
+You should go for the faster method against them. Destroy the bathtub at the endge of the arena, use the **beartraps** to help you lock it in place for a bit. When all 3 of them get off the tub after getting destroyed, use Fire Bombs to take away a good chunk of their health. Wait for them to star getting up before using another Fire Bomb.\
+If that doesn't work, try to group 2 of them together and blast them with Fire Bombs.\
 Make sure to also collect notes to finish them off quickly.
 
 **Combo**\
 You'll reach this amount with Dance Mode.
 
 **Damage**\
-Wait out for them throwing their traps. They can even throw two in succession if they can.
-
+Wait out for them throwing their traps. They can even throw two in succession if they can.\
 For the second phase, the strategy written in the time part makes sure that they won't be able to attack you. If not, make sure to at least keep Shock occupied. The other two are at least more bearable to deal with theri attacks.
 
 **!-Count**\
@@ -1191,8 +1165,9 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 32 | 41 | 41
 
 **Time**\
-Make sure to throw the **exploding dices** in his mouth when possible. It is your only way to damage him, and if you miss it you'd need to wait for the next possibility and wasting too much time.\
-The **gunners** don't add that much damage to make them important to destroy. You can just ignore them.
+Make sure to throw the **exploding dices** in his mouth when possible. It is your only way to damage him, and if you miss it, you'd need to wait for the next possibility and wasting too much time.
+
+The gunners don't contribute much to the fight, and can be ignored.
 
 **Combo**\
 This can only be done with a perfect combo through Dance Mode.
@@ -1218,14 +1193,15 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 24 | 30 | 30
 
 **Time**\
-Remember that you need to interact with the **Mayor**, then the **Hanging Tree**, and then the **Zero's Dog House** in the **Tomb of Tears** to be able to find the **Spiral Hill Key**.\
-As you basically just need to interact with people and things to get going here, best suggestions is to watchout for the statues and to dodge any attacks coming your way.
+Remember that you need to interact with the **Mayor**, then the **Hanging Tree**, and then the **Zero's Dog House** in the **Tomb of Tears** to be able to find the **Spiral Hill Key**.
+
+As you basically just need to interact with people and things to get going here, the best and only suggestion here is to watchout for the statues and dodge the attacks.
 
 **Combo**\
 Just use the **Hidden Place** on top of the Town Hall. It's literally on top of you where you're starting this chapter.
 
 **Damage**\
-Not much going on here. But be aware of the **statues** that you'll have to pass by, both the purple mist ones and the flamethrower ones. They can easily hit you if you don't mind them.
+Nothing much is going on here to be especially aware off, besides the statues that can land a hit if you don't watchout for them.
 
 **!-Count**\
 Use the same **Hidden Place** mentions in the Combo section.
@@ -1285,15 +1261,18 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 5 | 5 | 5
 
 **Time**\
-Ice King Skeleton can go down easily with a few Fire Bombs, while Fire King you'll have to hit it in the back with Soul Robber. Help yourself with a Blue Soul when a good opportunity to hit its back presents itself.\
+Ice King Skeleton can go down easily with a few Fire Bombs, while Fire King you'll have to hit it in the back with Soul Robber. Help yourself with a Blue Soul when a good opportunity to hit its back presents itself.
+
 If they become dark, you won't be able to damage them. You have to immediately turn them back to normal with a Re-possession present to be able to attack them again.
 
 **Combo**\
-Make sure to defeat at least one of them (likely the Ice King Skeleton) to do this.\
+Make sure to defeat at least one of them (likely the Ice King Skeleton) to do this.
+
 Hitting them in front will make them block your attack, so limit yourself to just use normal combos on their backs. It is also necessary because of how wide their attacks are, easily interrupting your combo.
 
 **Damage**\
-Hitting both of them with Fire Bomb will make it safe to take down Ice King Skeleton, since Fire King Skeleton will be unable to act because it's absorbing the damage.\
+Hitting both of them with Fire Bomb will make it safe to take down Ice King Skeleton, since Fire King Skeleton will be unable to act because it's absorbing the damage.
+
 Unfortunately you'll have to defeat Fire King Skeleton by hitting its back. They can easily damage you with their attacks if you stand too close to them. Make sure to keep your distance while trying to hit them from behind.
 
 **!-Count**\
@@ -1356,9 +1335,12 @@ Below is the map of the area with the locations of the decorations.
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/0d9e93b2-cb2e-448b-94a6-6f21991c743f"/>
 </p>
 
-You shouldn't have any problems getting to the **Green Ornament**. You just need to open the house of the Green Elf by using Fire Bomb to light up the three lantens in front of the house, then defeat the enemies inside the house.\
-The **Red Ornament** is sadly found at random in any tree in the area. While going for the other decorations, make sure to hit the trees in your path to find it more effeciently.\
+You shouldn't have any problems getting to the **Green Ornament**. You just need to open the house of the Green Elf by using Fire Bomb to light up the three lantens in front of the house, then defeat the enemies inside the house.
+
+The **Red Ornament** is sadly found at random in any tree in the area. While going for the other decorations, make sure to hit the trees in your path to find it more effeciently.
+
 The **Candle** and the **Star** can waste you precious time if you miss the train. For the **Star**, Remember that the train can be seen in the background. When it's nearing the tunnel in the background, press the switch and wait for it on top of the tunnal where it should appear, near the Green Elf House.
+
 For the **Christmas Stocking**, position yourself closer to the penguins and cats in the carousel to more reliably send back the pumpkins with Soul Spin.
 
 Once you got all of them, talk to the Elf again.
@@ -1387,7 +1369,8 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 5 | 5 | 5
 
 **Time**\
-It's difficult to avoid the hidden enemies here. You're better off throwing a Re-possession present at them with Santa Jack to dispatch them before taking on the train.\
+It's difficult to avoid the hidden enemies here. You're better off throwing a Re-possession present at them with Santa Jack to dispatch them before taking on the train.
+
 When attacking the train, use Blue Souls to deal more damage to it and don't be right in front of it to not be hit by the train.
 
 **Combo**\
@@ -1414,18 +1397,21 @@ S Rank | Easy | Normal  | Nightmare
 **!-Count** | 64 | 80 | 80
 
 **Time**\
-Stay on the upper part of the arena and use the gas leaks as soon as they are available. When you've used them up, run away from Mega Oogie and force him to jump near you. When he lands, use a Blue Soul and hit him.\
+Stay on the upper part of the arena and use the gas leaks as soon as they are available. When you've used them up, run away from Mega Oogie and force him to jump near you. When he lands, use a Blue Soul and hit him.
+
 Needless to say to not get hit as much as possible to not waste time in this phase.
 
 **Combo**\
 Only way to reach this is to do a full combo of Dance Mode in the second phase. It's the hardest in the game and
 
 **Damage**\
-Use the dodge trick to reliably dodge his slap attack. If he does his throw up attack, while it is true that taking damage will make him end his attack earlier, you can also just drop down the arena to make him end his attack.\
+Use the dodge trick to reliably dodge his slap attack. If he does his throw up attack, while it is true that taking damage will make him end his attack earlier, you can also just drop down the arena to make him end his attack.
+
 Missing notes during the second phase does count as taking damage. Make sure to prepare yourself for the Dance Mode.
 
 **!-Count**\
-These can only be gotten by doing Dance Mode in the second phase of the fight.\
+These can only be gotten by doing Dance Mode in the second phase of the fight.
+
 Mostly, the part of the Dance Mode to be aware about is the last part. It'll throw you sequences that are complicated that require to be learn to go through without missing.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248728.png">
