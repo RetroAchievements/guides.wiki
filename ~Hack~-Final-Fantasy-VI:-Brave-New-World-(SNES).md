@@ -136,7 +136,7 @@ Also, money should NEVER be an issue in this game. You can at any point turn off
 
 [Top](#top)
 ### <a name="guidelines"></a>General Guidelines for this Guide
-Most of you are here for dealing with bosses. I do, however, assume you build your characters the way I do, and I provide two tables showing endgame stats for World of Balance and World of Ruin based on how I divided points. You can at any point go spend an egregious amount of money to change your stats in the World of Ruin once you get the airship.
+Most of you are here for dealing with bosses. However, there is a certain achievement tied to beating the game without using Esper Levels. So I have written this guide with that in mind; there is no "build" to be used. That said, you may consider doing two runs: one in which you attain every achievement except the No Esper Levels, and then one run focusing entirely on that. My strategies work for both, and I provide two tables showing endgame stats for World of Balance and World of Ruin based on how I divided points which gave me a very easy time. You, however, do not have to do things my way; you can at any point go spend an egregious amount of money to change your stats in the World of Ruin once you get the airship.
 
 Because of the boss issue, there is a separate section detailing all of them, and I will not list them in the walkthrough, which I am putting at the very end with mostly bullet points, important tidbits, and sanity checks, as most of the game outside the bosses hasn't changed much. At the end of EVERY boss, I provide a link to take you to the top of this guide so you can quickly get back to some other part of the guide. In the walkthrough, I provide links to the relevant boss section so you can snap there quickly.
 
@@ -1007,10 +1007,9 @@ For every fight, I will first provide a "loadout" that looks like this:
 | Name | Right Hand | Left Hand | Head | Body | Relic | Relic | Esper |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
-Then I will provide detailed strategies.  For this section, I am NOT providing stats as those are found in the walkthrough.
+Then I will provide detailed strategies.
 
-I will also be dividing each boss (starting with Ultros (Opera) because there are no Espers prior to him) into two sections, one for the Esper-level run and one for the non-Esper-level run, including two loadouts because strategies change when we can't exploit Espers.
-
+If you are going for No Esper Levels, bear in mind that five bosses will give you some real trouble since you are technically ignoring one of the core assets of this game. Those bosses are Dullahan, Ultima Weapon, and the three Warring Triad bosses near the end of the game. Kefka, surprisingly, is not too bad. All of these bosses are in the World of Ruin, with Dullahan being near the beginning. Nevertheless, these should work for you, and with Dullahan you at least get the opportunity to level up and gain more HP/MP since the character level restrictions have been raised in the World of Ruin. The other four, however, I assume you reach said character levels; you will need the extra HP/MP.
 [Top](#top)
 ### <a name="whelk"></a>Whelk
 | Name | Right Hand | Left Hand | Head | Body | Relic | Relic | Esper |
