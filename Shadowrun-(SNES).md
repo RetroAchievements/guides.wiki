@@ -146,4 +146,4 @@ Image | Descriptions  | Remarks
 
 ---
 ### Credits
-Achievement Guide by shauntmw
+Achievement Guide by ~Zero (shauntmw)
