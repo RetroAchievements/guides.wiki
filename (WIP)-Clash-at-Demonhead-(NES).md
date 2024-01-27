@@ -220,12 +220,18 @@ Although it may be very tempting to stay away as far as you can from the Demon e
 _Thank Bopper for the clue by wrecking his ride_
 </pre></big>
 
+Story related, can not be missed. Bopper is found on Route 21. There is no boss challenge for this encounter.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/129187.png">
 
 <big><pre>
 [Blitz Beat Bop (10)](https://retroachievements.org/achievement/117961)
 _Win the second fight with Bopper in under 30 seconds, hitting only with Thundershot_
 </pre></big>
+
+-=MISSABLE=-
+
+The most safe approach to this boss battle is to equip yourself with the Super Suit and just tank his hits while firing the Thundershot standing in front of him. When at full health, he will not be able to kill you, so just keep firing away. Alternatively you can also use the Jet Suit to hover near his face (the weak point) and then fire, but the former method should work just fine.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128795.png">
 
@@ -234,12 +240,16 @@ _Win the second fight with Bopper in under 30 seconds, hitting only with Thunder
 _Do what he says before he goes_
 </pre></big>
 
+Story related, can not be missed. Once you find Professor Plum at the top of the mountain and he asks you for the medallions, just approach him and the achievement will pop.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128818.png">
 
 <big><pre>
 [No Time For Boss Exposition (5)](https://retroachievements.org/achievement/117963)
 _Since both of you are in a hurry, go ahead and end his scheme_
 </pre></big>
+
+Story related, can not be missed. Triggers after the final battle with Boss. See achievement below for the boss challenge.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128798.png">
 
@@ -248,12 +258,18 @@ _Since both of you are in a hurry, go ahead and end his scheme_
 _Put your faith in only your trusty zapper and the Force_
 </pre></big>
 
+-=MISSABLE=-
+
+As the description says, you can only use your zapper and the Force. No weapons or suits are allowed for this boss battle. You need to have unlocked the levitation hermit magic at the very least to take on this challenge, which requires getting 300 Force at once. If you want to make this battle especially easy though, grind to 400/500 for the healing/invincibility spells, engage the battle with a lot of Force saved up, and this will be a cake walk. He doesn't do a lot of damage, so just use levitate on both sides of the purple balls and mash the attack button, then do so for the signaler underneath the robot. Of course, do be wary that one hit removes your levitation so if you are low on force, you can also consider taking out the left purple ball by climbing the wall and shooting from there repeatedly.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128808.png">
 
 <big><pre>
 [vs. The World (5)](https://retroachievements.org/achievement/117965)
 _Find out who is really behind it all, and why they wanted Professor Plum_
 </pre></big>
+
+Story related, can not be missed. Triggers shortly after the final battle with Boss. See achievement below for the boss challenge.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/132032.png">
 
@@ -262,6 +278,8 @@ _Find out who is really behind it all, and why they wanted Professor Plum_
 _The world-ending bomb was no match for Bang's manic medallion mashing!_
 </pre></big>
 
+I'm assuming you can fail this achievement by failing the medallion segment so it's technically missable, but just take it slow and you should be a-okay. You need to fit each medallion into the spot they belong in, which is exactly like playing Mastermind. If a medallion fits, it will remain there while the invalid choices will be returned to you. Everyone has their own strategy for this, but I just throw in the medallions in the order you see them, then move all of them a spot to the right after every failed attempt until I've figured it out. You only have about 5 chances, but that should be enough.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128752.png">
 
 <big><pre>
@@ -269,12 +287,20 @@ _The world-ending bomb was no match for Bang's manic medallion mashing!_
 _Find Joe, learn his scouting intel, and save the world- don't talk him to death_
 </pre></big>
 
+-=MISSABLE=-
+
+The reason why you need at the very least two playthroughs. If you are not doing a no-shop run, do NOT talk Joe to death. Talk to him once, leave, and never return. He'll be fine, don't worry. Once you beat the game, the achievement will pop.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128812.png">
 
 <big><pre>
 [Hollywood Ending (50)](https://retroachievements.org/achievement/117968)
 _Save the world with less than 2 seconds to spare!_
 </pre></big>
+
+-=MISSABLE=-
+
+Same as _Doomsday Doomed_, just wait with actually solving the puzzle until the timer hits 200 or below.
 
 ## Step 2: Dummy Step 2 | **Total points: 999**
 
@@ -285,12 +311,20 @@ _Save the world with less than 2 seconds to spare!_
 _Get to the Desert Fortress before Tom Guycot is ready_
 </pre></big>
 
+-=MISSABLE=-
+
+You can also do this on your first playthrough, but since under normal circumstances you probably won't know about the well in Route 15 leading to the desert, it's best saved for the second playthrough. In whichever playthrough you decide to do it, go down the well and enter the Desert Fortress before having released the Demon and having defeated all other bosses. Once you're in, walk up to the floating guy and the achievement will pop.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128999.png">
 
 <big><pre>
 [Bang and Michael's Excellent Clash (25)](https://retroachievements.org/achievement/117944)
 _Find Michael and follow his adventure for treasure to it's very end, while keeping Bang's Power from ever being critically low_
 </pre></big>
+
+-=MISSABLE=-
+
+Also technically doable on your first playthrough, but better to be saved for a second when you are familiar with the routes, enemies, and health management. Remember, you need the Super Suit to reach the treasure, which you can only get during a no-shop run by talking Joe to death. Since Michael is on all avoidable routes (3, 15, 27), you can decide to keep this until after you have gained the suit and have increased your power/unlocked hermit spells with enough Force gained, since you are not allowed to have 0 Health or a death during this achievement. Once you feel ready, head to the first before-mentioned route and follow it in sequential order, healing whenever your HP becomes low. The quickest path to take is only 7 routes, so be careful and you should be fine with emergency heals available. Of course, you can also farm some enemies in a good spot if you feel your Health gets too low.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128677.png">
 
@@ -299,12 +333,20 @@ _Find Michael and follow his adventure for treasure to it's very end, while keep
 _Fight Bopper a second time before you have the other five Medallions_
 </pre></big>
 
+-=MISSABLE=-
+
+Again, technically doable during your first playthrough, but you probably wouldn't know about it unless you've actively looked it up. Head to the top of the mountain and fight Bopper there without having received all five medallions beforehand. Once you beat the boss he'll just not let you pass, so you can return at any time.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128809.png">
 
 <big><pre>
 [199X: Towards The Future (25)](https://retroachievements.org/achievement/117967)
 _Reunite with Mary and Commander at the end as a true Action Hero does - no passwords used!_
 </pre></big>
+
+-=MISSABLE=-
+
+As the description implies, you need to beat the game without having used passwords. Since the goal of the second playthrough is to beat it without using shops- and passwords anyway, this should be a free unlock.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128756.png">
 
@@ -312,6 +354,17 @@ _Reunite with Mary and Commander at the end as a true Action Hero does - no pass
 [Bang and Joe's Bogus Clash (50)](https://retroachievements.org/achievement/117945)
 _Rely on Joe's power and fight twice as hard to save the world start to finish- no shop visits, no password_
 </pre></big>
+
+-=MISSABLE=-
+
+This is a fairly challenging run to do, so make sure you are prepared. You are not allowed to visit a shop, and the resources you have are therefore also limited. Before you start this run, **make absolutely sure you keep the Super Suit obtained from talking Joe to death for collecting the Magic Stone.** If you don't, you cannot finish this run.
+
+1. Play the game as normal, kill the first few bosses and obtain the ability to use Hermit magic. At this point, you can decide to grind Force for a while to obtain all spells, or keep going for a while. Having access to spells is not necessary, but it can be beneficial as a source of healing, teleportation, and levitation. The former is especially useful for underwater segments without the Aqua Lung.
+2. Once you have rescued the hermit, continue onwards to Joe on Route 32 while potentially doing some achievements along the way. Recommended is to keep the Shark boss until after you have rescued Joe and have done the Demon-related part of the story, since you only have one Aqua Lung to use during your playthrough and you may or may not want to choose it somewhere else. I personally used it at the Shark boss and just went through every other water section with full health while using Force to heal myself if necessary.
+3. Talk Joe to death. You do this by talking to him, leaving and re-entering the screen, talking to him again, and repeating this until he is just a pile of bones. He will give you one of each suit. Remember, absolutely make sure not to use the Super Suit anywhere else other than for the Magic Stone.
+4. Start the Magic Stone sidequest. I discovered this the hard way, but the Magic Stone will NOT appear under the lava if you have not followed Michael on all three routes beforehand, so make sure you do this.
+
+From here on out, the playthrough is pretty straightforward. You do not need to kill Pandar this playthrough, so just skip him. With access to levitation you technically won't ever need the Jet Suit, but it's always handy to keep it until you actually need it, like getting to the top of the mountain. As mentioned, the Aqua Lung is also technically never required, but it will save you a lot of trouble during either the Shark boss battle, or some longer underwater sections.
 
 ## Step 3: Dummy Step 3 | **Total points: 999**
 
