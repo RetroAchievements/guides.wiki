@@ -1,55 +1,61 @@
-Replace this sentence by inserting a picture/banner of the game here for visual flair if you want to.
+![ClashAtDemonhead](https://github.com/RetroAchievements/guides/assets/76693803/bb94abba-5384-4beb-9263-3d410d206316)
 
 # 1) Synopsis
 
 |   |   |
 |:--|:--|
-|Set Difficulty|Number between 1 to 10|
-|Approximate time to master|Time needed in hours)|
-|Minimum numbers of playthroughs needed|If more than one, specify the reason (like difficulty)|
-|Number of missable achievements|If the number is <5, specify what achievements|
-|Does difficulty affect achievements?|Yes/No/Not applicable|
-|Hardest achievement of the set|Achievement name here|
+|Set Difficulty|5/10|
+|Approximate time to master|Around 8 hours|
+|Minimum numbers of playthroughs needed|2 (one where Joe is not talked to death, one where he is which is also a password-less/no-shop run)|
+|Number of missable achievements|16*|
+|Does difficulty affect achievements?|No|
+|Hardest achievement of the set|Bang and Joe's Bogus Clash|
+
+\* Most are pretty straightforward and this guide assumes you do them on your first playthrough, if not then on your second
 
 # 2) Introduction
 
-In this section, you can give a short synopsis about the game, your feelings about the set, as well as placing credits to the achievement set makers if you so desire.
+_Clash at Demonhead_ is an open-ended platformer. The player takes control of Billy "Big Bang" Blitz, who is capable of running, jumping, and shooting. He is initially armed with a handgun, though various upgrades can be purchased from a shop, such as the boomerang gun. He later gains the ability to perform various powers by collecting Force, including shrinking, teleportation to previously-visited areas, flight, healing, and invincibility. The game is divided into a number of smaller stages, each representing a point on the over-world map. There are over 40 routes the player can take in the game, and the player must explore the world to progress. The game is non-linear in that the player can choose which direction they go, being allowed to backtrack and visit different stages.
+
+_Clash at Demonhead_ comes with a total of 42 achievements, developed by [psyduck](https://retroachievements.org/user/psyduck). A really fun set that encourages multiple playthroughs, and I have made this guide to give you a roadmap of how to best approach these playthroughs to optimize your time spent. The difficulty is very fair, and the achievements all have some interesting challenges to them, such as a different one for each boss, out-of-order achievements, and some unique challenges related to the routes. A set I can highly recommend to everyone!
 
 # 3) Walkthrough
 
-[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 1: First Playthrough (11 missable)**](#step-1-first-playthrough--total-points-250)
 
-Here you can give a detailed explanation about every step, such as what the achievements are about, if there are any missables in this step, general tips to make sure every achievement is gotten in one run etc.
+The first playthrough is intended to just have fun and get a good feeling of the game. Passwords can be created- and used at any time you please, as none of these achievements need to be done without passwords. The most important aspect of this playthrough is to **not talk Joe to death**. Joe is the reason you will need at minimum two playthroughs, and preventing it here means you can do it in the second playthrough where it is required.
 
-To make this header link to the section with these achievements, go to where the step is and hover over the header. A link icon should be visible on the left of the header, which you can right-click + copy and then paste where #step-1-dummy-step--total-points-999 currently is. Remove everything of the link before "step".
+Although this first playthrough technically has 11 missable achievements, most of these can be done on any of the two playthroughs. It's just more convenient on the first since you are allowed to make passwords everywhere. Most of these are for boss challenges, so you know when to make a password if necessary. You can die as often as you want too, so feel free to die at these bosses to reset the challenge. Just have fun during this playthrough and check afterwards to see if you've missed some, which you can then eventually decide to do on your second playthrough.
 
-You can create as many steps as you desire. Recommended is to have one step dedicated to unmissable story achievements, while the others cover game-specific steps (like no-damage bosses, item collection etc.)
+As mentioned, this is the only achievement you must strive to get on your first playthrough:
 
-If the step has missables, be sure to make a bulletpoint list like below to inform the reader right away.
-
-* [Missable achievement 1](Link to achievement)
-* [Missable achievement 2](Link to achievement)
-* [Missable achievement 3](Link to achievement)
+* [Everybody Lives (25)](https://retroachievements.org/achievement/117966) - Don't let Joe die.
 
 ***
 
-[**Step 2: Dummy Step 2**](#step-2-dummy-step-2--total-points-999)
+[**Step 2: Second Playthrough (5 missable)**](#step-2-second-playthrough--total-points-110)
 
-Dummy step. Remove if unnecessary.
+The second playthrough is the challenge playthrough, where you absolutely must avoid using passwords and also avoid using shops. The missable achievements in this playthrough can also be done on your first, but given that you have more knowledge of this game, they will be easier to do during the challenge run. Feel free to also do some missable achievements you missed during your first playthrough on this one if you didn't make passwords for them.
 
-***
+The general structure of this playthrough is as follows:
 
-[**Step 3: Dummy Step 3**](#step-3-dummy-step-3--total-points-999)
+* [More Like Tom Latecot (5)](https://retroachievements.org/achievement/117938) - Visit Tom in his desert fortress without having released the demon.
+* [Bang and Michael's Excellent Clash (25)](https://retroachievements.org/achievement/117944) - Visit Michael at all locations, find the treasure, and revive the demon all without letting your Health/Power meter go to 0.
+* [Thanks For Reminding Me! (5)](https://retroachievements.org/achievement/117939) - Defeat Bopper during his second encounter without having 5 medallions yet.
 
-Dummy step. Remove if unnecessary.
-
-# 4) Dummy Section (conclusion/tips and tricks)
-
-Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
+The other two achievements are for doing a no-password run, and a no-shop/no-password run where you talk Joe to death.
 
 ***
 
-## Step 1: Dummy Step | **Total points: 999**
+[**Step 3: Clean-up**](#step-3-clean-up--total-points-90)
+
+These achievements can be done during any playthrough, several of which you will most likely get automatically by just playing the game. If not, just load any of your passwords or quickly start a new playthrough as they are done fairly quickly. There are no spoilers in them, so check them out before playing so you are aware of them.
+
+P.S.A. that both [Demonhead II: The Search For More Money (10)](https://retroachievements.org/achievement/117942) and [Hokuto Apples Have No Equals (10)](https://retroachievements.org/achievement/117943) are password blocked, so they must be done during either of your playthroughs.
+
+***
+
+## Step 1: First Playthrough | **Total points: 250**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128687.png">
 
@@ -302,7 +308,7 @@ _Save the world with less than 2 seconds to spare!_
 
 Same as _Doomsday Doomed_, just wait with actually solving the puzzle until the timer hits 200 or below.
 
-## Step 2: Dummy Step 2 | **Total points: 999**
+## Step 2: Second Playthrough | **Total points: 110**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128672.png">
 
@@ -366,7 +372,7 @@ This is a fairly challenging run to do, so make sure you are prepared. You are n
 
 From here on out, the playthrough is pretty straightforward. You do not need to kill Pandar this playthrough, so just skip him. With access to levitation you technically won't ever need the Jet Suit, but it's always handy to keep it until you actually need it, like getting to the top of the mountain. As mentioned, the Aqua Lung is also technically never required, but it will save you a lot of trouble during either the Shark boss battle, or some longer underwater sections.
 
-## Step 3: Dummy Step 3 | **Total points: 999**
+## Step 3: Clean-up | **Total points: 90**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128421.png">
 
@@ -375,12 +381,16 @@ From here on out, the playthrough is pretty straightforward. You do not need to 
 _Chat with Tom Guycot before you ever fire a shot or take damage_
 </pre></big>
 
+In the very first stage, you need to chat with Tom Guycot (the skeleton) without firing a single shot or taking damage. For the first part, trick the first missile into going upwards by jumping high a few times, then you can go under them as well as the jumper closely after. For the encounter, stay away as far as possible from Tom and jump when he get to you. Do this two times and the achievement is yours.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/132035.png">
 
 <big><pre>
 [Lead Into Gold (5)](https://retroachievements.org/achievement/120874)
 _Because he led you to the gold, you see..._
 </pre></big>
+
+On route 15, you'll meet a guy telling you that there's a mine in which you'll find gold that can be exchanged elsewhere. Buy the Aqua Lung from the shop here (stand on the edge of the "Welcome" sign), then dive in the water and make your way to the end. You'll eventually go down a cave, with the final screen triggering this achievement. This is also where you want to farm the 99 gold for another achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128772.png">
 
@@ -389,12 +399,16 @@ _Because he led you to the gold, you see..._
 _Put the words in your head from the letters of Jake, Pandar, and Commander_
 </pre></big>
 
+There are a total of three letters to be found. Jake's letter is on Route 6 near the end, Pandar's letter is mandatory and can be found on Route 18, with the final letter from the Commander being outside the gold exchange shop on Route 22.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128461.png">
 
 <big><pre>
 [Shonen Jumper (10)](https://retroachievements.org/achievement/117930)
 _Traverse Route 12 and 17 staying out of pits and water, while not using suits, boots, or Force_
 </pre></big>
+
+Start from the left side of Route 12 and make your way to the right. This level generally should not give you any trouble, as the platforms above water are fairly generous with the jumps. Route 17 is a bit more annoying however, as you need to be on the very edge of the platforms for some jumps, while also not being too close to the top of the screen since that will kill your momentum. Generally for the latter Route the moving platforms align in such a way that you will always be able to make the jump the first time you get on it, so take that to your advantage as when you do not jump, you might have to wait a bit for the platform to align better for the jump. The final three-four platforms are notorious for this.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128680.png">
 
@@ -403,12 +417,20 @@ _Traverse Route 12 and 17 staying out of pits and water, while not using suits, 
 _Skip across the water on Route 28 without falling in from the left entrance to the Fin Statue- and not using suits, boots, or Force_
 </pre></big>
 
+This is a tricky achievement. First of all, get a sense of the rhythm at which you need to jump. When your body almost touches the water, press the jump button to do a skip. The timing will be consistent for every jump, so keep pressing the button at the same interval to make it across. A very important tip for this achievement is to use the Guard Crystal weapon, a barrier that protects you from the enemies floating above the water. Unless you change your keybinds, shooting while keeping the jump rhythm going is very tough so the barrier will make it easier. From the very left of the screen, jump on the water and keep this going for around ~20 to 30 jumps. Land on the big fun in the middle, and the achievement is yours.
+
+(The barrier lasts longer than showcased below, it was just a lucky attempt)
+
+[![Video guide](https://img.youtube.com/vi/aXoMyWdrH5o/0.jpg)](https://www.youtube.com/watch?v=aXoMyWdrH5o)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128682.png">
 
 <big><pre>
 [Fighting Robots, Mega Bang! (10)](https://retroachievements.org/achievement/117932)
 _Wear one Supersuit from one end of Route 29 to the other_
 </pre></big>
+
+Start from one end of Route 29 and go to the other wearing the Super Suit. It doesn't really matter from where you start, though I'd say the left side is slightly easier. The Super Suit can take a select amount of hits before it is destroyed, so be wary of the missiles coming out of the launch pads. Generally aside from those missiles, this achievement shouldn't be too troublesome.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128676.png">
 
@@ -416,6 +438,8 @@ _Wear one Supersuit from one end of Route 29 to the other_
 [Abridged Mountain King (5)](https://retroachievements.org/achievement/117933)
 _Let the troll of Demonhead Mountain fall and take his place_
 </pre></big>
+
+The troll can be found on the left side of Route 42, going up the mountain. Make sure you have enough health, then scale the mountain until you reach his place, shoot at him a few times and let him stomp you down. Repeat this for a few cycles, after which he fill fall down himself. Then stand on the plateau the troll was standing on to earn the achievement.
   
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128665.png">
 
@@ -424,6 +448,8 @@ _Let the troll of Demonhead Mountain fall and take his place_
 _Find and destroy the invisible monster in the pink pit of darkness_
 </pre></big>
 
+The invisible monster is on Route 6, below where you find Jake's letter. Go down here and shoot where the projectiles are coming from to defeat the invisible enemy.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128744.png">
 
 <big><pre>
@@ -431,12 +457,16 @@ _Find and destroy the invisible monster in the pink pit of darkness_
 _Find the clue about Route 13 (that your map already tells you)_
 </pre></big>
 
+Near the end of Route 10 is where you can go up a screen to find a house where monsters have broken in. Defeat these monsters, talk to the man inside, then leave and re-enter. On second conversation, he will give you the clue.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128690.png">
 
 <big><pre>
 [Come Again! (10)](https://retroachievements.org/achievement/117941)
 _Visit the shop 30 times for a 50% discount_
 </pre></big>
+
+You can visit the shop on Route 15 by standing on the "Welcome" sign at the edge, or by using the tickets you can buy from the shop. You may get this over time, but if not, just keep re-entering the Route 15 screen, enter and leave the shop, and it will pop on the 30th time with special dialogue indicating you that you did.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/129427.png">
 
@@ -444,6 +474,8 @@ _Visit the shop 30 times for a 50% discount_
 [Demonhead II: The Search For More Money (10)](https://retroachievements.org/achievement/117942)
 _Gather 99 gold and unload it at Susie's Exchange all at once_
 </pre></big>
+
+Remember the gold mine from _Lead into Gold_? Farm 99 gold here (you can check your inventory menu to see how many you have), then head to Route 22. Enter the house and pick any of the two options to dump all your gold.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/128745.png">
 
@@ -451,3 +483,5 @@ _Gather 99 gold and unload it at Susie's Exchange all at once_
 [Hokuto Apples Have No Equal (10)](https://retroachievements.org/achievement/117943)
 _Gather Force to unlock the five Hermit's abilities_
 </pre></big>
+
+Force is dropped by enemies as apples for 10 at a time. It's a long grind and you also lose some upon death, so you might opt to instead buy the Dyna Punches from the shop which give 15 Force each. You need a total of 500 Force at once to unlock all five of the Hermit's abilities.
