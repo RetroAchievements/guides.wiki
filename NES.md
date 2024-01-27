@@ -4,6 +4,7 @@ List of Guides (Alphabetical)
 |:--|:--:|:--:|
 |Adventures of Dino Riki, The|[Full](Adventures-of-Dino-Riki,-The-(NES))|[1529](https://retroachievements.org/game/1529) |
 |Blaster Master|[Full](Blaster-Master-(NES))|[1459](https://retroachievements.org/game/1459)|
+|Clash at Demonhead|[Full](Clash-at-Demonhead-(NES))|[1620](https://retroachievements.org/game/1620)|
 |Final Fantasy III (J)|[Full](Final-Fantasy-III-(J)-(NES))|[5553](https://retroachievements.org/game/5553)|
 |Ghoul School|[Full](Ghoul-School-(NES))|[1711](https://retroachievements.org/game/1711)|
 |Kid Icarus|[Full](Kid-Icarus-(NES))|[1478](https://retroachievements.org/game/1478)|
