@@ -46,8 +46,6 @@ _Defeat Ronald after having defeated 2 GR members!_
 
 * This happens after collecting two pieces of the GR Coin. Ronald will stop you in the entrance room of whatever Club you're in as you try to leave. You only get one chance at the duel, and you must win, so save directly after obtaining the second coin piece. His deck is Water/Fighting.
 
-[Ronald's Deck](https://github.com/Cykette/PokemonGB2/wiki/Pok%C3%A9mon-TCG2:-Ronald's-Decks#-ronald-i)
-
 ***
 
 ![217206](https://github.com/RetroAchievements/guides/assets/97459553/c83a45d2-0b91-418a-bd73-d9f1cda219cb) Bills, Bills, Bills (m)
@@ -63,8 +61,6 @@ _Receive a Bill's Computer from Ronald at the Game Center!_
 _Defeat Ronald in the GR Grass Fortress!_
 
 * Ronald will stop you in the entrance room, after you've collected the GR Grass Coin, as you try to leave. You only get one chance, and you must win, so save directly after obtaining the coin. His deck is Grass/Colorless.
-
-[Ronald's Deck](https://github.com/Cykette/PokemonGB2/wiki/Pok%C3%A9mon-TCG2:-Ronald's-Decks#-ronald-ii)
 
 ***
 
@@ -90,8 +86,6 @@ _Defeat Ronald in either the GR Fire Fortress or GR Water Fortress!_
 
 * The forts can be done in either order. Ronald will stop you in the entrance room after you've collected both coins. You only get one chance, and you must win, so save directly after obtaining both coins. His deck is mostly Colorless with a few Fighting and all three Eeveelutions.
 
-[Ronald's Deck](https://github.com/Cykette/PokemonGB2/wiki/Pok%C3%A9mon-TCG2:-Ronald's-Decks#-ronald-iii)
-
 ***
 
 ![217209](https://github.com/RetroAchievements/guides/assets/97459553/a7c6b19a-c928-4226-af38-873f68337248) Challenge Hall II (m)
@@ -115,8 +109,6 @@ _Claim Bill's Computer from the second GR Challenge Hall event!_
 _Defeat Ronald in the GR Castle!_
 
 * Ronald will stop you directly after you've opened the door using the GR Psychic and GR Colorless coins. You only get one chance, and you must win, so save before opening the door. His deck is Psychic/Colorless.
-
-[Ronald's Deck](https://github.com/Cykette/PokemonGB2/wiki/Pok%C3%A9mon-TCG2:-Ronald's-Decks#-ronald-iv)
 
 ***
 
@@ -142,8 +134,6 @@ _Receive the Charmander Coin from Ken!_
 
 * After defeating GR #3 in the Fire Club, he'll release the club members and Ken will give you the coin.
 
-[GR#3's Deck](https://github.com/Cykette/PokemonGB2/wiki/Pok%C3%A9mon-TCG2:-GR-Decks-(TCG-Island)#gr3)
-
 *** 
 
 ![217188](https://github.com/RetroAchievements/guides/assets/97459553/ad72bc79-a053-407a-af92-b4be4674a0ae) Starmie Coin
@@ -151,8 +141,6 @@ _Receive the Charmander Coin from Ken!_
 _Receive the Starmie Coin from Amy!_
 
 * After defeating GR #3 in the Water Club, he'll release the members and Amy will give you the coin.
-
-[GR#3's Deck](https://github.com/Cykette/PokemonGB2/wiki/Pok%C3%A9mon-TCG2:-GR-Decks-(TCG-Island)#gr3)
 
 ***
 
@@ -162,8 +150,6 @@ _Receive the Pikachu Coin from Isaac!_
 
 * After defeating Issac in the Electric Club, and GR #4 flees, he'll give you the coin.
 
-[Isaac's Deck (ver .1)](https://github.com/Cykette/PokemonGB2/wiki/Pokemon-TCG2:-Club-Leader-Decks#-isaac-lightning-club)
-
 ***
 
 ![217190](https://github.com/RetroAchievements/guides/assets/97459553/648c1ec7-2923-43a6-9eda-8788e44d457c) Alakazam Coin
@@ -171,8 +157,6 @@ _Receive the Pikachu Coin from Isaac!_
 _Receive the Alakazam Coin from Murray!_
 
 * After defeating Murray in the Psychic Club, before dueling GR #4, he'll give you the coin.
-
-[Murray's Deck (ver. 1)](https://github.com/Cykette/PokemonGB2/wiki/Pokemon-TCG2:-Club-Leader-Decks#-murry-psychic-club)
 
 ***
 
@@ -182,8 +166,6 @@ _Receive the Kabuto Coin from Gene!_
 
 * After defeating Gene in the Rock Club, he'll give you the coin.
 
-[Gene's Deck](https://github.com/Cykette/PokemonGB2/wiki/Pokemon-TCG2:-Club-Leader-Decks#-gene-rock-club)
-
 ***
 
 ![217192](https://github.com/RetroAchievements/guides/assets/97459553/f4f9ee39-e9b3-44de-b9df-93fecea57e8f) Golbat Coin
@@ -191,8 +173,6 @@ _Receive the Kabuto Coin from Gene!_
 _Receive the Golbat Coin from Parker!_
 
 * After defeating Parker in the GR Grass Fortress, he'll give you the coin.
-
-[Parker's Deck](https://github.com/Cykette/PokemonGB2/wiki/Pok%C3%A9mon-TCG-2:-GR-Fort.-Leader-Decks#parker-gr-grass-fort)
 
 ***
 
@@ -588,9 +568,9 @@ May as well be done before leaving Mason's Lab. You have to use the decks that h
 
 _At the Game Center, defeat Pawn, Knight, Bishop, Rook, and Queen consecutively without losing or loading a save!_
 
-Recommended Build: Legendary Zapdos Deck
+Recommended Build: Legendary Zapdos Deck (deck list at bottom of guide)
 
-* If you prefer to use your own builds:
+* The Legendary Zapdos Deck should burn through every one of them with minimal effort.
 
 ***
 
@@ -598,9 +578,9 @@ Recommended Build: Legendary Zapdos Deck
 
 _Defeat Axel by obtaining all prizes without ever KO-ing his active Pokémon! [No In-Battle Save]_
 
-Recommended Build: Stretch Kick Deck
-
 Strategy Tips:
+
+* Build a deck with a few Hitmonlee that have Stretch Kick, so you can attack his bench directly.
 
 * It's common for Axel to open up with Scyther. He'll attach single energy, Swords Dance each turn, and then prioritize his bench. Scyther resists Fighting so he thinks it's the best option to stall with until then. The AI isn't checking to see if your Pokémon can attack the bench directly. This gives you time to set up and do some damage.
 
@@ -610,9 +590,9 @@ Strategy Tips:
 
 * Use Stretch Kick, attack his bench, and focus on knocking out Jiggly/Wiggly first. Go for whatever you want afterwards until you win.
 
-* Computer Search and Itemfinder can be used to find energy removal cards, or return them to your hand, to keep him from setting up. There's plenty of fodder cards in the deck to fuel them.
+* Computer Search and Itemfinder can be used to find energy removal cards, or return them to your hand, to keep him from setting up.
 
-* Recycle Energy is for feeding Super Energy Removal, and Super Potions, since it comes right back to your hand. It doesn't return to you if you discard it to use Computer Search or Itemfinder.
+* Recycle Energy is great for feeding Super Energy Removal, and Super Potions, since it comes right back to your hand if you need them.
 
 > **Note: If anyone has a more efficient deck build, let me know, and I'll update the guide.**
 
@@ -622,19 +602,17 @@ Strategy Tips:
 
 _Defeat Magician by obtaining all prizes without ever dealing more than 20 damage in a single attack to a Pokémon! [No In-Battle Save]_
 
-Recommended Build: Toxic Persian Deck
-
 Strategy Tips:
 
 * He'll try to get Alakazam and Tentacool onto the bench as quickly as possible. Alakazam has "Damage Swap" to move damage around and Tentacool has "Cowardice" to return it to his hand. This lets him move damage to Tentacool, return it, play it, and repeat this until all damage has been removed from all of his Pokémon.
 
 * He uses Mr. Mime's "Neutral Damage" to remove weakness/resistance as well. This lets him damage Colorless Pokémon and keep Psychic from doing more damage than he can remove.
 
-* Try to get Muk onto your bench ASAP and keep it there. It's only there for the Pokémon Power, "Toxic Gas", which blocks all other Pokémon Powers. The 20 damage per turn cap would make it very difficult to K.O. anything but, as long as "Toxic Gas" is in effect, he can't move damage around, return Tentacool, or remove your resistance to Psychic. It renders his strategy completely useless.
+* Having a Muk your bench is great. It's only there for the Pokémon Power, "Toxic Gas", which blocks all other Pokémon Powers. The 20 damage per turn cap would make it very difficult to K.O. anything but, as long as "Toxic Gas" is in effect, he can't move damage around, return Tentacool, or remove your resistance to Psychic. It renders his strategy completely useless.
 
 * Poison damage is done in between turns, and doesn't count towards the 20 damage cap, making Dark Persian's "Poison Claws" perfect for the job.
 
-* Gambler's are used to shuffle your hand back into your deck, not draw cards. It's a battle of attrition and his primary goal isn't to knock out your team; it's to out last you. When your hand gets to 20+, use Gambler to shuffle it back in so you don't overdraw. He uses 4 Nightly Garbage Run's to keep from overdrawing before you.
+* Gambler's can be used to shuffle your hand back into your deck. It's a battle of attrition and his primary goal isn't to knock out your team; it's to out last you. When your hand gets to 20+, use Gambler to shuffle it back in so you don't overdraw. He uses 4 Nightly Garbage Run's to keep from overdrawing before you.
 
 > **Note: If anyone has a more efficient deck build, let me know, and I'll update this information.**
 
@@ -644,7 +622,7 @@ Strategy Tips:
 
 _Defeat Warren by obtaining all prizes after playing at least 15 Trainer cards! [No In-Battle Save]_
 
-Recommended Build: Legendary Zapdos Deck
+Recommended Build: Legendary Zapdos Deck (deck list at bottom of guide)
 
 Strategy Tips:
 
@@ -660,19 +638,17 @@ Strategy Tips:
 
 _Defeat Pierrot using Moltres' Wildfire to reduce his deck down to 0 cards! [No In-Battle Save]_
 
-Recommended Deck Build: Wildfire Deck
-
 Strategy Tips:
 
 * Legendary Moltress is good for drawing extra fire energy quickly. You can fight the Grand Masters to get multiple copies or use the Black Box to make your own.
 
-* Computer Error's are great in the early game. He'll usually choose to draw 5 cards and whittle his deck down quicker.
+* Computer Error's can be great in the early game. He'll usually choose to draw 5 cards and whittle his deck down quicker.
 
 * You don't have to burn a lot of his deck down to win. You just need to make sure you use Wild Fire to remove the last card before he draws it.
 
 * He has some draw items, like Bill and Computer Search, which should make the match move quickly. Keep his bench as empty as you can, heal as necessary, and wait him out. When the opportunity presents itself, use Wildfire, and call it a day.
 
-**Note: If anyone has a more efficient deck build, let me know, and I'll update this information.**
+**Note: If anyone has a more efficient strategy, let me know, and I'll update this information.**
 
 ***
 
@@ -680,7 +656,7 @@ Strategy Tips:
 
 _Defeat Toby by obtaining all prizes without your active Pokémon ever becoming poisoned! [No In-Battle Save]_
 
-Recommended Deck Build: Legendary Zapdos Deck
+Recommended Deck Build: Legendary Zapdos Deck (deck list at bottom of guide)
 
 Strategy Tips:
 
@@ -700,9 +676,7 @@ _Defeat Frank using Pidgeot's Hurricane while he has no benched Pokemon! [No In-
 
 Recommended Deck Build
 
-Strategy Tips: Hurricane Deck
-
-* Use searching items, such as Computer Search and Pokeball, to find your evolution cards quickly. If you already have them, Double Colorless Energy or Gust of Wind are solid choices.
+* Use searching items, such as Computer Search and Pokeball, can help to find your evolution cards quickly. If you already have them, Double Colorless Energy or Gust of Wind are solid choices.
 
 * He has four Chansey and he'll prioritize them, if he can. He'll attach enough energy to Chansey and use Scrunch to stall while he powers up Zapdos on the bench. He can use Scoop Up to get Chansey off the field, if retreating isn't an option, so don't wait until the last moment to start removing energy from Zapdos.
 
@@ -716,15 +690,11 @@ Strategy Tips: Hurricane Deck
 
 _Defeat Masquerade by deck out without ever picking up a prize card! [No In-Battle Save]_
 
-Recommended Build: Stall for Time Deck
-
-Strategy Tips:
-
 * Since the goal isn't to attack, Chansey makes for a great stall. 120HP and Scrunch make it very hard to kill. His deck is mostly Colorless with a few water and two Mewtwo mixed in.
 
 * Opening with a Kangaskhan isn't uncommon in order to use Fetch and build his bench. He usually won't bother attacking with it, like most trainers, until he has all that he needs to begin his onslaught. It's meant to be a Fetch tank so he can draw what he needs quicker.
 
-* Computer Error is great in the early game, as he'll choose to draw five each time, if his deck is still mostly full. That'll easily put you 20 cards ahead of the curve. Use your Computer Error's and Bill's to draw everything you need to stay alive, such as healing items and energy removal, and use Gambler once your hand gets too large so you don't overdraw before he does.
+* Computer Error is great in the early game, as he'll choose to draw five each time, if his deck is still mostly full. That'll easily put you 20 cards ahead of the curve. You can use Computer Error's and Bill's to draw everything you need to stay alive, such as healing items and energy removal, and use Gambler once your hand gets too large so you don't overdraw before he does.
 
 * Pokecenter is good for removing all damage from Chansey at once. If you have Recycle Energy attached, they'll come right back to your hand, and you can easily keep stalling with Scrunch.
 
@@ -736,15 +706,11 @@ Strategy Tips:
 
 _Defeat Anna after dealing at least 300 damage at once using Exeggutor's Big Eggsplosion! [No In-Battle Save]_
 
-Recommended Build: Overkill Eggsplosion Deck
-
-Strategy Tips:
-
 * Her deck is mostly Psychic and it's another battle of attrition.
 
 * Big Eggsplosion takes, at minimum, 15 energy cards to do the job. Since it's virtually impossible to get 15 heads in a row, you'll want to put as much onto Exeggutor as you can. I recommend 25+ for plenty of padding to account for bad flips. She doesn't use any energy removal so no worries there.
 
-* Chansey can soak damage until you're ready but don't use it to knock out any of her Pokemon. You only get six chances, if her bench is full, before you win from drawing all your prizes.
+* You can use a Chansey to soak damage until you're ready but don't use it to knock out any of her Pokemon. You only get six chances, if her bench is full, before you win from drawing all your prizes.
 
 * Since Chansey resists Psychic, healing items aren't really a priority. At most, she can only do 10 damage to it per turn if she has a Psychic on the field. Use Gust of Wind to drag one into the open, if she puts out Clefairy/Celfable, and Scrunch for a little extra protection.
 
@@ -756,7 +722,7 @@ Strategy Tips:
 
 _Defeat Mary after not playing any cards (except during setup) until your fifth turn! [No In-Battle Save]_
 
-Recommended Build: Legendary Zapdos Deck (add Chansey)
+Recommended Build: Legendary Zapdos Deck + 1-2 Chansey (deck list at bottom of guide)
 
 Strategy Tips:
 
