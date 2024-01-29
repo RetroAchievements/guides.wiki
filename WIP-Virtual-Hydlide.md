@@ -248,7 +248,7 @@ _Defeat Varalys without taking damage on Hard difficulty or higher_
 
 * Valarys has a few different attacks that he will do. There's no pattern to which one he'll do every time he moves. The best option is to stay as far away as you can from him, shoot with the Sword of Light, and strafe to dodge his shots. His attacks are:
 
-    * Rapid Shot: He'll usually use this if he lands close to you. You'll see both of his hands glow red before he shoots. Strafe right away to dodge them. If you try to get in an attack before he shoots, you'll definitely get hit. Play it save and strafe!
+    * Rapid Shot: He'll usually use this if he lands close to you. You'll see both of his hands glow red before he shoots. Strafe right away to dodge them. If you try to get in an attack before he shoots, you'll definitely get hit. Play it safe and strafe!
 
     * Black Energy Ball: Another attack he does when close. He'll hold his hand over his head and charge it up. It has a very poor range and is very slow to charge. Back away and fire a few shots before he moves again.
 
