@@ -393,6 +393,16 @@ _In one session, start a game with the set seed RETROACHEV on any difficulty and
 
 * Below are maps of each area for the seed and their item locations are marked. It's up to you to decide what you think is important to grab for your adventure!
 
+**Note: The maps were made for the Easy difficulty. They may not be accurate on Normal or Hard! If a section of map is not included, it's because there were no items in that section!**
+
+### [Graveyard (quest #1)](https://imgur.com/a/GcEY6fp)<br>
+### [Vampire's Mansion (quest #2)](https://imgur.com/a/3Mb5DbG)<br>
+### [Trial Dungeon (quest #3)](https://imgur.com/a/T2M08Lq)<br>
+### [Ruins (quest #4)](https://imgur.com/a/0GLL7wv)<br>
+### [Volcano (quest #5)](https://imgur.com/a/qyxFcbX)<br>
+### [Sealed Ruins (quest #6)](https://imgur.com/a/CJI9oFJ)<br>
+### [Lost Castle (quest #7)](https://imgur.com/a/ePmCzU5)<br>
+
 ***
 
 # That's it! You made it! Jim has saved Fairy Land and rescued Princess Whatsherface!
