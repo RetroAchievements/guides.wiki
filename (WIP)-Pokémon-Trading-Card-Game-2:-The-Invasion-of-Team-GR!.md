@@ -740,11 +740,9 @@ _Record all 443 cards into the album!_
 
 * The Legendary Zapdos deck is one of the quickest to farm with since Zapdos' attack is easy to set up, deals a lot of damage, and ignores resistance. This makes it extremely versatile in practically all situations.
 
-* I've composed a list of all the trainers, where they're located, what packs they give, and how many.
+* Each each pack/card is organized the same way as the Card Album. You can Ctrl+F to quickly search for anything you need by album number. This way, you know specifically what you're looking for in each one. It also has every Promo and where/how to obtain them.
 
-* Each each card is organized the same way as the Card Album. You can Ctrl+F to quickly search for anything you need by album number. This way, you know specifically what you're looking for in each one. It also has every Promo and where/how to obtain them.
-
-* Lastly, it has my recommendations for which trainers are the most efficient to farm for packs, based on what they give, how quickly/easily they are to beat, and why I recommend them. They're based on using the Legendary Zapdos Deck and you can begin farming every pack card as soon as you can access the Black Box. Read the "Legendary Zapdos Deck" section at the bottom of the guide to learn how to build the deck early.
+* I've also given my recommendations on which trainers to battle, based on what they give and how quickly/easily they are to beat. I used the Legendary Zapdos Deck and you can begin farming every pack/card as soon as you can access the Black Box. Read the "Legendary Zapdos Deck" section at the bottom of the guide to learn how to build the deck early.
 
 * If you end up with a ton of chips, while grinding for "The Elusive Mew", purchase Present packs. They contain every card that's obtainable from all seven packs. It's a great way to get an early head start on fleshing out your collection, but has diminishing returns, making it less efficient over time. Spend extra chips on packs but don't bother farming more past that.
 
