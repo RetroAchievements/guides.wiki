@@ -738,17 +738,127 @@ Strategy Tips:
 
 _Record all 443 cards into the album!_
 
+* Below is a list of each each pack/card in the game. It's organized the same way as the Card Album and you can Ctrl+F to quickly search for anything you need by album number. This way, you can find specifically what you're looking for in each one. It also has every Promo and where/how to obtain them.
+
 * The Legendary Zapdos deck is one of the quickest to farm with since Zapdos' attack is easy to set up, deals a lot of damage, and ignores resistance. This makes it extremely versatile in practically all situations.
-
-* Each each pack/card is organized the same way as the Card Album. You can Ctrl+F to quickly search for anything you need by album number. This way, you know specifically what you're looking for in each one. It also has every Promo and where/how to obtain them.
-
-* I've also given my recommendations on which trainers to battle, based on what they give and how quickly/easily they are to beat. I used the Legendary Zapdos Deck and you can begin farming every pack/card as soon as you can access the Black Box. Read the "Legendary Zapdos Deck" section at the bottom of the guide to learn how to build the deck early.
 
 * If you end up with a ton of chips, while grinding for "The Elusive Mew", purchase Present packs. They contain every card that's obtainable from all seven packs. It's a great way to get an early head start on fleshing out your collection, but has diminishing returns, making it less efficient over time. Spend extra chips on packs but don't bother farming more past that.
 
-* The Black Box isn't really all that useful in the long run. It has few recipes to generate specific cards but it's not worth it otherwise. The list has all currently known recipes that I could find. If anyone knows any that aren't listed, let me know and I'll add them.
-
 * If you did all the trading achievements, you'll have enough Bill's Computer's to get all five promo's without needing to purchase extras. It doesn't matter which card you feed it since each one will yield the same thing. Ex: if you have three different Machoke's, it doesn't matter which one you put in. You'll always get the same Machamp back.
+
+***
+
+![25](https://github.com/Cykette/PokemonGB2/assets/97459553/8d933508-9367-40e2-a700-c371697a1c96)
+![Rocket25](https://github.com/Cykette/PokemonGB2/assets/97459553/9abc7a1c-d88a-4b77-8461-49a497774768)
+
+* Trainer: Murray
+* Location: Psychic Club
+* Packs: 1 of each
+* Note: He's the only non-GR trainer that gives both packs.
+
+***
+
+![Premier25](https://github.com/Cykette/PokemonGB2/assets/97459553/774f581d-c979-496a-9ee4-14053c540fa9)
+
+* Trainer: David
+* Location: Science Club
+* Packs: 2
+* Note: Only trainer that gives two packs.
+
+|Number|Pokemon||Number|Pokemon||Number|Pokemon||Number|Pokemon
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|A01| Bulbasaur Lv12||A18| Ponyta Lv10||A35|Machoke Lv40||A52|Energy Retrieval
+|A02|Ivysaur Lv26||A19|Rapidash Lv33||A36|Machamp Lv67||A53|Energy Search
+|A03|Weedle Lv12||A20|Seel Lv12||A37|Onix Lv12||A54|Professor Oak
+|A04|Kakuna Lv23||A21|Dewgong Lv42||A38|Hitmonchan Lv33||A55|Potion
+|A05|Beedrill Lv32||A22|Krabby Lv20||A39|Gastly Lv8||A56|Full Heal
+|A06|Nidoran ♂ Lv20||A23|Kingler Lv27||A40|Haunter||A57|Switch
+|A07|Nidorino Lv25||A24|Staryu Lv15||A41|Drowzee Lv12||A58|Scoop Up
+|A08|Venonat Lv15||A25|Starmie Lv28||A42|Hypno Lv36||A59|Pokedex
+|A09|Venomoth Lv28||A26|Magikarp Lv8||A43|Jynx Lv27||A60|Bill
+|A10|Tangela Lv8||A27|Gyarados Lv41||A44|Rattata Lv9||E01|Grass Energy
+|A11|Charmander Lv10||A28|Pikachu Lv12||A45|Raticate Lv41||E02| Fire Energy
+|A12|Charmeleon Lv32||A29|Raichu Lv33||A46|Meowth Lv17||E03|Water Energy
+|A13|Charizard Lv76||A30|Electabuzz Lv30||A47|Chansey Lv55||E04|Electric Energy
+|A14|Vulpix Lv11||A31|Zapdos Lv64||A48|Eevee Lv12||E05|Fighting Energy
+|A15|Ninetails Lv32||A32| Diglett Lv8||A49|Porygon Lv12||E06|Psychic Energy
+|A16| Growlithe Lv12||A33|Dugtrio Lv36||A50|Snorlax Lv20|
+|A17|Arcanine Lv35||A34| Machop Lv20||A51|Super Potion||
+
+***
+
+![Legends25](https://github.com/Cykette/PokemonGB2/assets/97459553/98d521f9-8c9a-4507-8b4e-ddc38fe1289e)
+
+* Trainer: Sara, Joseph
+* Location: Water Club, Science Club
+* Packs: 2
+
+|Number|Pokemon||Number|Pokemon||Number|Pokemon||Number|Pokemon
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|B01|Venusaur Lv67||B18|Wartortile Lv24||B35|Graveler Lv29||B52|Dragonite Lv45
+|B02|Caterpie Lv13||B19|Blastoise Lv52||B36|Cubone Lv14||B53|Energy Removal
+|B03|Metapod Lv21||B20|Tentacool Lv10||B37|Marowak Lv32||B54|Revive
+|B04|Butterfree Lv28||B21|Tentacruel Lv21||B38|Hitmonlee Lv23||B55|Defender
+|B05|Nidoran♀ Lv13||B22|Shellder Lv8||B39|Rhyhorn Lv18||B56|Gust of Wind
+|B06|Nidorina Lv24||B23|Cloyster Lv25||B40|Rhydon Lv48||B57|Plus Power
+|B07|Nidoking Lv48||B24|Goldeen Lv12||B41|Abra Lv10||B58|Pokemon Trader
+|B08|Paras Lv12||B25|Seaking Lv28||B42|Kadabra Lv38||B59|Pokemon Center
+|B09|Parasect Lv29||B26|Lapras Lv24||B43|Mewtwo Lv54||B60|Pokemon Breeder
+|B10|Exeggcute Lv14||B27|Vaporeon Lv42||B44|Spearow Lv9||E07|Double Colorless Energy
+|B11|Exeggutor Lv35||B28|Magnemite Lv14||B45|Clefairy Lv15||
+|B12|Scyther Lv23||B29|Magneton Lv30||B46|Jigglypuff Lv14|
+|B13|Arcanine Lv45||B30|Electabuzz Lv35||B47|Wigglytuff Lv36|
+|B14|Magmar Lv18||B31|Jolteon Lv29||B48|Farfetch'd Lv20|
+|B15|Flareon Lv28||B32|Sandshrew Lv12||B49|Kangaskhan Lv40|
+|B16|Moltres Lv35||B33|Sandslash Lv33||B50|Dratini Lv10|
+|B17|Squirtle Lv14||B34|Geodude Lv15||B51|Dragonair Lv33|
+
+***
+
+![Lost Isle25](https://github.com/Cykette/PokemonGB2/assets/97459553/15aa6534-58fa-4ba9-88df-ffd189ac7f25)
+
+* Trainer: Michael
+* Location: Fighting Club
+* Packs: 2
+* Note: Only trainer that isn't a Club Leader and gives two packs.
+
+|Number|Pokemon||Number|Pokemon||Number|Pokemon||Number|Pokemon
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|C01|Ekans Lv10||C18|Squirtle Lv8||C35|Primeape Lv35||C52|Tauros Lv35
+|C02|Arbok Lv30||C19|Wartortle Lv22||C36|Machoke Lv24||C53|Porygon Lv18
+|C03|Nidoqueen Lv43||C20|Psyduck Lv15||C37|Golem Lv36||C54|Itemfinder
+|C04|Zubat Lv10||C21|Golduck Lv28||C38|Kabuto Lv9||C55|Super Energy Removal
+|C05|Golbat Lv25||C22|Poliwag Lv13||C39|Aerodactyl Lv30||C56|Mysterious Fossil
+|C06|Oddish Lv8||C23|Poliwhirl Lv30||C40|Alakazam Lv42||C57|Computer Search
+|C07|Gloom Lv22||C24|Poliwrath Lv40||C41|Slowpoke Lv18||C58|Clefairy Doll
+|C08|Vileploom Lv35||C25|Horsea Lv19||C42|Slowbro Lv26||C59|Pokeball
+|C09|Bellsprout Lv11||C26|Seadra Lv23||C43|Gastly Lv13|
+|C10|Weepinbell Lv28||C27|Omanyte Lv19||C44|Haunter Lv26|
+|C11|Victreebel Lv42||C28|Omastar Lv32||C45|Gengar Lv38|
+|C12|Grimer Lv17||C29|Articuno Lv35||C46|Hypno Lv30|
+|C13|Muk Lv34||C30|Pikachu Lv14||C47|Jynx Lv23|
+|C14|Koffing Lv14||C31|Raichu Lv45||C48|Clefable Lv34|
+|C15|Weezing Lv27||C32|Voltorb Lv10||C49|Meowth Lv15|
+|C16|Pinser Lv24||C33|Electrode Lv35||C50|Persian Lv25|
+|C17|Magmar Lv24||C34|Mankey Lv7||C51|Lickitung Lv20|
+
+***
+
+![Assault25](https://github.com/Cykette/PokemonGB2/assets/97459553/34ee37c1-aa4e-4bf0-bc9f-c197ed3601d3)
+
+* Trainer: John
+* Location: Fire Club
+* Packs: 2
+* Note: Only trainer that isn't a Club Leader and gives two packs.
+
+***
+
+![Flight25](https://github.com/Cykette/PokemonGB2/assets/97459553/c1a9b18d-1aae-4ca9-a2a2-7e7e33ebed99)
+
+* Trainer: Joshua, Nicholas
+* Location: Water Club, Lightning Club
+* Packs: 2
+
 
 ***
 
@@ -768,24 +878,17 @@ This will result in a Zapdos Lv68 every time. Ambition packs, for the Dark Raich
 
 Listed below is the build I used. I found it to be very consistent against almost every opponent. If anyone has improvements to the deck that they'd like to share, let me know.
 
-Pokemon:
-* Zapdos Lv68
-
-Trainers:
-* Super Potion x4
-* Energy Removal x4
-* Potion x4
-* Gambler x2
-* Super Energy Removal x4
-* Gust of Wind x4
-* Full Heal x4
-* Computer Search x3
-* Bill x4
-
-Energy:
-* Electric Energy x18
-* Full Heal Energy x4
-* Recycle Energy x4
+|Pokemon||Trainer||Energy||
+| :---: | :---: | :---: | :---: | :---: | :---: |
+|Zapdos Lv68|x1|Super Potion|x4|Electric|x18|
+|||Energy Removal|x4|Full Heal|x4|
+|||Potion|x4|Recycling|x4
+|||Gambler|x2
+|||Super Energy Removal|x4|
+|||Gust of Wind|x4|
+|||Full Heal|x4|
+|||Computer Search|x3|
+|||Bill|x4|
 
 Strategy Tips:
 
