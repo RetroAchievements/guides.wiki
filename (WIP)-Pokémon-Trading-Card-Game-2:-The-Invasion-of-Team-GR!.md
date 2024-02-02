@@ -851,25 +851,25 @@ _Record all 443 cards into the album!_
 * Packs: 2
 * Note: Only trainer that isn't a Club Leader and gives two packs.
 
-|Number|Pokemon||Number|Pokemon||Number|Pokemon||Number|Pokemon
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|D01|Ivysaur Lv20||D18|Ninetails Lv35||D35|Mr. Mime Lv28||D52|
-|D02|Metapod Lv20||D19|Growlithe Lv18||D36|Mewtwo Lv67||D53|
-|D03|Weedle Lv15||D20|Flareon Lv22||D37|Mew Lv23||D54|
-|D04|Kakuna Lv20||D21|Shellder Lv16||D38|Pidgey Lv8||D55|
-|D05|Arbok Lv27||D22|Krabby Lv17||D39|Pidgeotto Lv38||D56|
-|D06|Nidoran♀ Lv12||D23|Kingler Lv33||D40|Pidgeot Lv38||D57|
-|D07|Nidorina Lv22||D24|Staryu Lv17||D41|Spearow Lv12||D58|
-|D08|Nidoran♂ Lv22||D25|Vaporeon Lv29||D42|Fearow Lv27||D59|
-|D09|Nidorino Lv23||D26|Raichu Lv40||D43|||D60|
-|D10|Paras Lv8||D27|Magnemite Lv13||D44|||E01|
-|D11|Parasect Lv28||D28|Magneton Lv28||D45|||E02|
-|D12|Venonat Lv12||D29|Jolteon Lv24||D46|||E03|
-|D13|Venomoth Lv22||D30|Graveler Lv27||D47|||E04|
-|D14|Koffing Lv13||D31|Rhydon Lv37||D48|||E05|
-|D15|Tangela Lv12||D32|Kabutops Lv30||D49|||E06|
-|D16|Charmander Lv12||D33|Gastly Lv17||D50||
-|D17|Vulpix Lv13||D34|Haunter Lv17||D51||
+|#|Card|Rarity||#|Card|Rarity||#|Card|Rarity||#|Card|Rarity
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|D01|Ivysaur Lv20|U||D18|Ninetails Lv35|R||D35|Mr. Mime Lv28|R||D52|Imposter Prof. Oak|R
+|D02|Metapod Lv20|U||D19|Growlithe Lv18|U||D36|Mewtwo Lv67|R||D53|Lass|R
+|D03|Weedle Lv15|C||D20|Flareon Lv22|U||D37|Mew Lv23|R||D54|Recycle|C
+|D04|Kakuna Lv20|U||D21|Shellder Lv16|C||D38|Pidgey Lv8|C
+|D05|Arbok Lv27|U||D22|Krabby Lv17|C||D39|Pidgeotto Lv38|U
+|D06|Nidoran♀ Lv12|C||D23|Kingler Lv33|R||D40|Pidgeot Lv38|R
+|D07|Nidorina Lv22|U||D24|Staryu Lv17|C||D41|Spearow Lv12|C
+|D08|Nidoran♂ Lv22|C||D25|Vaporeon Lv29|U||D42|Fearow Lv27|U
+|D09|Nidorino Lv23|U||D26|Raichu Lv40|R||D43|Clefairy Lv14|R
+|D10|Paras Lv8|C||D27|Magnemite Lv13|C||D44|Jigglypuff Lv13|C
+|D11|Parasect Lv28|U||D28|Magneton Lv28|R||D45|Doduo Lv10|C
+|D12|Venonat Lv12|C||D29|Jolteon Lv24|U||D46|Dodrio Lv28|U
+|D13|Venomoth Lv22|C||D30|Graveler Lv27|U||D47|Ditto Lv19|R
+|D14|Koffing Lv13|C||D31|Rhydon Lv37|R||D48|Eevee Lv5|U
+|D15|Tangela Lv12|U||D32|Kabutops Lv30|R||D49|Fossil Excavation|U
+|D16|Charmander Lv12|U||D33|Gastly Lv17|U||D50|Gambler|C
+|D17|Vulpix Lv13|C||D34|Haunter Lv17|R||D51|Moon Stone|R
 
 ***
 
