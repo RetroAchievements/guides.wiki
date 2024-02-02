@@ -793,7 +793,7 @@ _Record all 443 cards into the album!_
 * Location: Water Club, Science Club
 * Packs: 2
 
-|Number|Pokemon||Number|Pokemon||Number|Pokemon||Number|Pokemon
+|Number|Pokemon|Rarity|Number|Pokemon|Rarity|Number|Pokemon|Rarity|Number|Pokemon
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |B01|Venusaur Lv67||B18|Wartortile Lv24||B35|Graveler Lv29||B52|Dragonite Lv45
 |B02|Caterpie Lv13||B19|Blastoise Lv52||B36|Cubone Lv14||B53|Energy Removal
@@ -850,6 +850,26 @@ _Record all 443 cards into the album!_
 * Location: Fire Club
 * Packs: 2
 * Note: Only trainer that isn't a Club Leader and gives two packs.
+
+|Number|Pokemon||Number|Pokemon||Number|Pokemon||Number|Pokemon
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|D01|Ivysaur Lv20||D18|Ninetails Lv35||D35|Mr. Mime Lv28||D52|
+|D02|Metapod Lv20||D19|Growlithe Lv18||D36|Mewtwo Lv67||D53|
+|D03|Weedle Lv15||D20|Flareon Lv22||D37|Mew Lv23||D54|
+|D04|Kakuna Lv20||D21|Shellder Lv16||D38|Pidgey Lv8||D55|
+|D05|Arbok Lv27||D22|Krabby Lv17||D39|Pidgeotto Lv38||D56|
+|D06|Nidoran♀ Lv12||D23|Kingler Lv33||D40|Pidgeot Lv38||D57|
+|D07|Nidorina Lv22||D24|Staryu Lv17||D41|Spearow Lv12||D58|
+|D08|Nidoran♂ Lv22||D25|Vaporeon Lv29||D42|Fearow Lv27||D59|
+|D09|Nidorino Lv23||D26|Raichu Lv40||D43|||D60|
+|D10|Paras Lv8||D27|Magnemite Lv13||D44|||E01|
+|D11|Parasect Lv28||D28|Magneton Lv28||D45|||E02|
+|D12|Venonat Lv12||D29|Jolteon Lv24||D46|||E03|
+|D13|Venomoth Lv22||D30|Graveler Lv27||D47|||E04|
+|D14|Koffing Lv13||D31|Rhydon Lv37||D48|||E05|
+|D15|Tangela Lv12||D32|Kabutops Lv30||D49|||E06|
+|D16|Charmander Lv12||D33|Gastly Lv17||D50||
+|D17|Vulpix Lv13||D34|Haunter Lv17||D51||
 
 ***
 
