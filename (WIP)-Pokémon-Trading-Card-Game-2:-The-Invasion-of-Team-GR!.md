@@ -765,25 +765,30 @@ _Record all 443 cards into the album!_
 * Packs: 2
 * Note: Only trainer that gives two packs.
 
-|Number|Pokemon||Number|Pokemon||Number|Pokemon||Number|Pokemon
+|#|Card|Rarity||#|Card|Rarity||#|Card|Rarity|
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|A01| Bulbasaur Lv12||A18| Ponyta Lv10||A35|Machoke Lv40||A52|Energy Retrieval
-|A02|Ivysaur Lv26||A19|Rapidash Lv33||A36|Machamp Lv67||A53|Energy Search
-|A03|Weedle Lv12||A20|Seel Lv12||A37|Onix Lv12||A54|Professor Oak
-|A04|Kakuna Lv23||A21|Dewgong Lv42||A38|Hitmonchan Lv33||A55|Potion
-|A05|Beedrill Lv32||A22|Krabby Lv20||A39|Gastly Lv8||A56|Full Heal
-|A06|Nidoran ♂ Lv20||A23|Kingler Lv27||A40|Haunter||A57|Switch
-|A07|Nidorino Lv25||A24|Staryu Lv15||A41|Drowzee Lv12||A58|Scoop Up
-|A08|Venonat Lv15||A25|Starmie Lv28||A42|Hypno Lv36||A59|Pokedex
-|A09|Venomoth Lv28||A26|Magikarp Lv8||A43|Jynx Lv27||A60|Bill
-|A10|Tangela Lv8||A27|Gyarados Lv41||A44|Rattata Lv9||E01|Grass Energy
-|A11|Charmander Lv10||A28|Pikachu Lv12||A45|Raticate Lv41||E02| Fire Energy
-|A12|Charmeleon Lv32||A29|Raichu Lv33||A46|Meowth Lv17||E03|Water Energy
-|A13|Charizard Lv76||A30|Electabuzz Lv30||A47|Chansey Lv55||E04|Electric Energy
-|A14|Vulpix Lv11||A31|Zapdos Lv64||A48|Eevee Lv12||E05|Fighting Energy
-|A15|Ninetails Lv32||A32| Diglett Lv8||A49|Porygon Lv12||E06|Psychic Energy
-|A16| Growlithe Lv12||A33|Dugtrio Lv36||A50|Snorlax Lv20|
-|A17|Arcanine Lv35||A34| Machop Lv20||A51|Super Potion||
+|A01|Bulbasaur Lv12|C||A23|Kingler Lv27|U||A45|Raticate Lv41|U|
+|A02|Ivysaur Lv26|U||A24|Staryu Lv15|C||A46|Meowth Lv17|C|
+|A03|Weedle Lv12|C||A25|Starmie Lv28|U||A47|Chansey Lv55|R|
+|A04|Kakuna Lv23|U||A26|Magikarp Lv8|U||A48|Eevee Lv12|C|
+|A05|Beedrill Lv32|R||A27|Gyarados Lv41|R||A49|Porygon Lv12|U|
+|A06|Nidoran♂ Lv20|C||A28|Pikachu Lv12|C||A50|Snorlax Lv20|R|
+|A07|Nidorino Lv25|U||A29|Raichu Lv33|R||A51|Super Potion|U|
+|A08|Venonat Lv15|C||A30|Electabuzz Lv30|R||A52|Energy Retrieval|U|
+|A09|Venomoth Lv28|R||A31|Zapdos Lv64|R||A53|Energy Search|C|
+|A10|Tangela Lv8|U||A32| Diglett Lv8|C||A54|Professor Oak|U|
+|A11|Charmander Lv10|C||A33|Dugtrio Lv36|R||A55|Potion|C|
+|A12|Charmeleon Lv32|U||A34| Machop Lv20|C||A56|Full Heal|U|
+|A13|Charizard Lv76|R||A35|Machoke Lv40|U||A57|Switch|C|
+|A14|Vulpix Lv11|C||A36|Machamp Lv67|R||A58|Scoop Up|R|
+|A15|Ninetails Lv32|R||A37|Onix Lv12|C||A59|Pokedex|U|
+|A16|Growlithe Lv12|U||A38|Hitmonchan Lv33|R||A60|Bill|C|
+|A17|Arcanine Lv35|R||A39|Gastly Lv8|C||E01|Grass Energy|C|
+|A18|Ponyta Lv10|C||A40|Haunter Lv22|U||E02| Fire Energy|C|
+|A19|Rapidash Lv33|U||A41|Drowzee Lv12|C||E03|Water Energy|C|
+|A20|Seel Lv12|C||A42|Hypno Lv36|R||E04|Electric Energy|C|
+|A21|Dewgong Lv42|R||A43|Jynx Lv27|U||E05|Fighting Energy|C|
+|A22|Krabby Lv20|C||A44|Rattata Lv9|C||E06|Psychic Energy|C|
 
 ***
 
@@ -793,25 +798,30 @@ _Record all 443 cards into the album!_
 * Location: Water Club, Science Club
 * Packs: 2
 
-|Number|Pokemon|Rarity|Number|Pokemon|Rarity|Number|Pokemon|Rarity|Number|Pokemon
+|#|Card|Rarity||#|Card|Rarity||#|Card|Rarity|
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|B01|Venusaur Lv67||B18|Wartortile Lv24||B35|Graveler Lv29||B52|Dragonite Lv45
-|B02|Caterpie Lv13||B19|Blastoise Lv52||B36|Cubone Lv14||B53|Energy Removal
-|B03|Metapod Lv21||B20|Tentacool Lv10||B37|Marowak Lv32||B54|Revive
-|B04|Butterfree Lv28||B21|Tentacruel Lv21||B38|Hitmonlee Lv23||B55|Defender
-|B05|Nidoran♀ Lv13||B22|Shellder Lv8||B39|Rhyhorn Lv18||B56|Gust of Wind
-|B06|Nidorina Lv24||B23|Cloyster Lv25||B40|Rhydon Lv48||B57|Plus Power
-|B07|Nidoking Lv48||B24|Goldeen Lv12||B41|Abra Lv10||B58|Pokemon Trader
-|B08|Paras Lv12||B25|Seaking Lv28||B42|Kadabra Lv38||B59|Pokemon Center
-|B09|Parasect Lv29||B26|Lapras Lv24||B43|Mewtwo Lv54||B60|Pokemon Breeder
-|B10|Exeggcute Lv14||B27|Vaporeon Lv42||B44|Spearow Lv9||E07|Double Colorless Energy
-|B11|Exeggutor Lv35||B28|Magnemite Lv14||B45|Clefairy Lv15||
-|B12|Scyther Lv23||B29|Magneton Lv30||B46|Jigglypuff Lv14|
-|B13|Arcanine Lv45||B30|Electabuzz Lv35||B47|Wigglytuff Lv36|
-|B14|Magmar Lv18||B31|Jolteon Lv29||B48|Farfetch'd Lv20|
-|B15|Flareon Lv28||B32|Sandshrew Lv12||B49|Kangaskhan Lv40|
-|B16|Moltres Lv35||B33|Sandslash Lv33||B50|Dratini Lv10|
-|B17|Squirtle Lv14||B34|Geodude Lv15||B51|Dragonair Lv33|
+|B01|Venusaur Lv67|R||B22|Shellder Lv8|C||B43|Mewtwo Lv54|R|
+|B02|Caterpie Lv13|C||B23|Cloyster Lv25|U||B44|Spearow Lv9|C|
+|B03|Metapod Lv21|U||B24|Goldeen Lv12|C||B45|Clefairy Lv15|U|
+|B04|Butterfree Lv28|U||B25|Seaking Lv28|U||B46|Jigglypuff Lv14|C|
+|B05|Nidoran♀ Lv13|C||B26|Lapras Lv24|R||B47|Wigglytuff Lv36|R|
+|B06|Nidorina Lv24|U||B27|Vaporeon Lv42|R||B48|Farfetch'd Lv20|U|
+|B07|Nidoking Lv48|R||B28|Magnemite Lv14|C||B49|Kangaskhan Lv40|R|
+|B08|Paras Lv12|C||B29|Magneton Lv30|R||B50|Dratini Lv10|C|
+|B09|Parasect Lv29|U||B30|Electabuzz Lv35|R||B51|Dragonair Lv33|R|
+|B10|Exeggcute Lv14|C||B31|Jolteon Lv29|R||B52|Dragonite Lv45|R|
+|B11|Exeggutor Lv35|U||B32|Sandshrew Lv12|C||B53|Energy Removal|C|
+|B12|Scyther Lv23|R||B33|Sandslash Lv33|U||B54|Revive|U|
+|B13|Arcanine Lv45|R||B34|Geodude Lv15|C||B55|Defender|U|
+|B14|Magmar Lv18|U||B35|Graveler Lv29|U||B56|Gust of Wind|C|
+|B15|Flareon Lv28|R||B36|Cubone Lv14|C||B57|Plus Power|U|
+|B16|Moltres Lv35|R||B37|Marowak Lv32|U||B58|Pokemon Trader|C|
+|B17|Squirtle Lv14|C||B38|Hitmonlee Lv23|R||B59|Pokemon Center|U|
+|B18|Wartortile Lv24|U||B39|Rhyhorn Lv18|C||B60|Pokemon Breeder|R|
+|B19|Blastoise Lv52|R||B40|Rhydon Lv48|U||E07|Double Colorless Energy|U|
+|B20|Tentacool Lv10|C||B41|Abra Lv10|C|
+|B21|Tentacruel Lv21|U||B42|Kadabra Lv38|U|
+
 
 ***
 
@@ -822,25 +832,28 @@ _Record all 443 cards into the album!_
 * Packs: 2
 * Note: Only trainer that isn't a Club Leader and gives two packs.
 
-|Number|Pokemon||Number|Pokemon||Number|Pokemon||Number|Pokemon
+|#|Card|Rarity||#|Card|Rarity||#|Card|Rarity|
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|C01|Ekans Lv10||C18|Squirtle Lv8||C35|Primeape Lv35||C52|Tauros Lv35
-|C02|Arbok Lv30||C19|Wartortle Lv22||C36|Machoke Lv24||C53|Porygon Lv18
-|C03|Nidoqueen Lv43||C20|Psyduck Lv15||C37|Golem Lv36||C54|Itemfinder
-|C04|Zubat Lv10||C21|Golduck Lv28||C38|Kabuto Lv9||C55|Super Energy Removal
-|C05|Golbat Lv25||C22|Poliwag Lv13||C39|Aerodactyl Lv30||C56|Mysterious Fossil
-|C06|Oddish Lv8||C23|Poliwhirl Lv30||C40|Alakazam Lv42||C57|Computer Search
-|C07|Gloom Lv22||C24|Poliwrath Lv40||C41|Slowpoke Lv18||C58|Clefairy Doll
-|C08|Vileploom Lv35||C25|Horsea Lv19||C42|Slowbro Lv26||C59|Pokeball
-|C09|Bellsprout Lv11||C26|Seadra Lv23||C43|Gastly Lv13|
-|C10|Weepinbell Lv28||C27|Omanyte Lv19||C44|Haunter Lv26|
-|C11|Victreebel Lv42||C28|Omastar Lv32||C45|Gengar Lv38|
-|C12|Grimer Lv17||C29|Articuno Lv35||C46|Hypno Lv30|
-|C13|Muk Lv34||C30|Pikachu Lv14||C47|Jynx Lv23|
-|C14|Koffing Lv14||C31|Raichu Lv45||C48|Clefable Lv34|
-|C15|Weezing Lv27||C32|Voltorb Lv10||C49|Meowth Lv15|
-|C16|Pinser Lv24||C33|Electrode Lv35||C50|Persian Lv25|
-|C17|Magmar Lv24||C34|Mankey Lv7||C51|Lickitung Lv20|
+|C01|Ekans Lv10|C||C21|Golduck Lv28|R||C41|Slowpoke Lv18|C|
+|C02|Arbok Lv30|R||C22|Poliwag Lv13|C||C42|Slowbro Lv26|U|
+|C03|Nidoqueen Lv43|R||C23|Poliwhirl Lv30|U||C43|Gastly Lv13|C|
+|C04|Zubat Lv10|C||C24|Poliwrath Lv40|R||C44|Haunter Lv26|U|
+|C05|Golbat Lv25|U||C25|Horsea Lv19|C||C45|Gengar Lv38|R|
+|C06|Oddish Lv8|C||C26|Seadra Lv23|U||C46|Hypno Lv30|U|
+|C07|Gloom Lv22|U||C27|Omanyte Lv19|C||C47|Jynx Lv23|U|
+|C08|Vileploom Lv35|R||C28|Omastar Lv32|U||C48|Clefable Lv34|R|
+|C09|Bellsprout Lv11|C||C29|Articuno Lv35|R||C49|Meowth Lv15|C|
+|C10|Weepinbell Lv28|U||C30|Pikachu Lv14|C||C50|Persian Lv25|U|
+|C11|Victreebel Lv42|R||C31|Raichu Lv45|R||C51|Lickitung Lv20|U|
+|C12|Grimer Lv17|C||C32|Voltorb Lv10|C||C52|Tauros Lv35|C|
+|C13|Muk Lv34|R||C33|Electrode Lv35|R||C53|Porygon Lv18|U|
+|C14|Koffing Lv14|C||C34|Mankey Lv7|C||C54|Itemfinder|R|
+|C15|Weezing Lv27|U||C35|Primeape Lv35|U||C55|Super Energy Removal|R|
+|C16|Pinsir Lv24|R||C36|Machoke Lv24|U||C56|Mysterious Fossil|C|
+|C17|Magmar Lv24|U||C37|Golem Lv36|U||C57|Computer Search|R|
+|C18|Squirtle Lv8|C||C38|Kabuto Lv9|C||C58|Clefairy Doll|R|
+|C19|Wartortle Lv22|U||C39|Aerodactyl Lv30|U||C59|Pokeball|C|
+|C20|Psyduck Lv15|C||C40|Alakazam Lv42|R|
 
 ***
 
@@ -851,25 +864,26 @@ _Record all 443 cards into the album!_
 * Packs: 2
 * Note: Only trainer that isn't a Club Leader and gives two packs.
 
-|#|Card|Rarity||#|Card|Rarity||#|Card|Rarity||#|Card|Rarity
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|D01|Ivysaur Lv20|U||D18|Ninetails Lv35|R||D35|Mr. Mime Lv28|R||D52|Imposter Prof. Oak|R
-|D02|Metapod Lv20|U||D19|Growlithe Lv18|U||D36|Mewtwo Lv67|R||D53|Lass|R
-|D03|Weedle Lv15|C||D20|Flareon Lv22|U||D37|Mew Lv23|R||D54|Recycle|C
-|D04|Kakuna Lv20|U||D21|Shellder Lv16|C||D38|Pidgey Lv8|C
-|D05|Arbok Lv27|U||D22|Krabby Lv17|C||D39|Pidgeotto Lv38|U
-|D06|Nidoran♀ Lv12|C||D23|Kingler Lv33|R||D40|Pidgeot Lv38|R
-|D07|Nidorina Lv22|U||D24|Staryu Lv17|C||D41|Spearow Lv12|C
-|D08|Nidoran♂ Lv22|C||D25|Vaporeon Lv29|U||D42|Fearow Lv27|U
-|D09|Nidorino Lv23|U||D26|Raichu Lv40|R||D43|Clefairy Lv14|R
-|D10|Paras Lv8|C||D27|Magnemite Lv13|C||D44|Jigglypuff Lv13|C
-|D11|Parasect Lv28|U||D28|Magneton Lv28|R||D45|Doduo Lv10|C
-|D12|Venonat Lv12|C||D29|Jolteon Lv24|U||D46|Dodrio Lv28|U
-|D13|Venomoth Lv22|C||D30|Graveler Lv27|U||D47|Ditto Lv19|R
-|D14|Koffing Lv13|C||D31|Rhydon Lv37|R||D48|Eevee Lv5|U
-|D15|Tangela Lv12|U||D32|Kabutops Lv30|R||D49|Fossil Excavation|U
-|D16|Charmander Lv12|U||D33|Gastly Lv17|U||D50|Gambler|C
-|D17|Vulpix Lv13|C||D34|Haunter Lv17|R||D51|Moon Stone|R
+|#|Card|Rarity||#|Card|Rarity||#|Card|Rarity|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|D01|Ivysaur Lv20|U||D19|Growlithe Lv18|U||D37|Mew Lv23|R|
+|D02|Metapod Lv20|U||D20|Flareon Lv22|U||D38|Pidgey Lv8|C
+|D03|Weedle Lv15|C||D21|Shellder Lv16|C||D39|Pidgeotto Lv38|U
+|D04|Kakuna Lv20|U||D22|Krabby Lv17|C||D40|Pidgeot Lv38|R
+|D05|Arbok Lv27|U||D23|Kingler Lv33|R||D41|Spearow Lv12|C
+|D06|Nidoran♀ Lv12|C||D24|Staryu Lv17|C||D42|Fearow Lv27|U
+|D07|Nidorina Lv22|U||D25|Vaporeon Lv29|U||D43|Clefairy Lv14|R
+|D08|Nidoran♂ Lv22|C||D26|Raichu Lv40|R||D44|Jigglypuff Lv13|C
+|D09|Nidorino Lv23|U||D27|Magnemite Lv13|C||D45|Doduo Lv10|C
+|D10|Paras Lv8|C||D28|Magneton Lv28|R||D46|Dodrio Lv28|U
+|D11|Parasect Lv28|U||D29|Jolteon Lv24|U||D47|Ditto Lv19|R
+|D12|Venonat Lv12|C||D30|Graveler Lv27|U||D48|Eevee Lv5|U
+|D13|Venomoth Lv22|C||D31|Rhydon Lv37|R||D49|Fossil Excavation|U
+|D14|Koffing Lv13|C||D32|Kabutops Lv30|R||D50|Gambler|C
+|D15|Tangela Lv12|U||D33|Gastly Lv17|U||D51|Moon Stone|R
+|D16|Charmander Lv12|U||D34|Haunter Lv17|R||D52|Imposter Prof. Oak|R
+|D17|Vulpix Lv13|C||D35|Mr. Mime Lv28|R||D53|Lass|R
+|D18|Ninetails Lv35|R||D36|Mewtwo Lv67|R||D54|Recycle|C
 
 ***
 
