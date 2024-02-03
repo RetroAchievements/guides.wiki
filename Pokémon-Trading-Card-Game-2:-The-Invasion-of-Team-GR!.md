@@ -330,8 +330,7 @@ _Receive the Gengar Coin for winning 50 consecutive matches on the GR Challenge 
 
 * The opponents are chosen at random. You'll fight three club trainers, a club/fort leader, and a "main boss". Main bosses are: Ronald, Villicilli, Aaron (Mason's Lab tutorial trainer), and both of Villicilli's executives.
 
-* The easiest way to defeat each set is to build a Legendary Zapdos Deck. Read the "Legendary Zapdos Deck" section at the bottom of the guide for details.
-
+* The easiest way to defeat each set is with the [Legendary Zapdos Deck](https://github.com/RetroAchievements/guides/wiki/Pok%C3%A9mon-Trading-Card-Game-2:-The-Invasion-of-Team-GR!#legendary-zapdos-deck).
 ***
 
 ![217210](https://github.com/RetroAchievements/guides/assets/97459553/e9821fad-5241-4142-85cb-a1e15f779931)<br>
@@ -364,7 +363,7 @@ _Defeat the Grand Masters and claim the legendary Pokémon cards!_
 
 * After defeating Clair, and "rescuing" Rod, go back to the TCG Island Pokémon Dome and fight the Grand Masters. Defeat them all and you'll be granted the cards.
 
-* If you're having trouble, you can use the Legendary Zapdos Deck. (build is at bottom of guide)
+* If you're having trouble, you can use the [Legendary Zapdos Deck](https://github.com/RetroAchievements/guides/wiki/Pok%C3%A9mon-Trading-Card-Game-2:-The-Invasion-of-Team-GR!#legendary-zapdos-deck)
 
 ***
 
@@ -700,9 +699,7 @@ May as well be done before leaving Mason's Lab. You have to use the decks that h
 
 _At the Game Center, defeat Pawn, Knight, Bishop, Rook, and Queen consecutively without losing or loading a save!_
 
-Recommended Build: Legendary Zapdos Deck (build is at bottom of guide)
-
-* The Legendary Zapdos Deck should burn through every one of them with minimal effort.
+* The [Legendary Zapdos Deck](https://github.com/RetroAchievements/guides/wiki/Pok%C3%A9mon-Trading-Card-Game-2:-The-Invasion-of-Team-GR!#legendary-zapdos-deck) should burn through every one of them with minimal effort.
 
 ***
 
@@ -764,7 +761,7 @@ Strategy Tips:
 
 * You can start defeating his Pokémon and collecting your prizes right away. As long as you play 15 trainers before drawing the final prize, you're good.
 
-* I would recommend the Legendary Zapdos Deck because it utilizes so many trainer cards. It's easy to burn through 15 quickly.
+* I would recommend the [Legendary Zapdos Deck](https://github.com/RetroAchievements/guides/wiki/Pok%C3%A9mon-Trading-Card-Game-2:-The-Invasion-of-Team-GR!#legendary-zapdos-deck) because it utilizes so many trainer cards. It's easy to burn through 15 quickly.
 
 > **Note: If anyone has a more efficient strategy, let me know, and I'll update this information.**
 
@@ -877,7 +874,7 @@ _Defeat Mary after not playing any cards (except during setup) until your fifth 
 
 Strategy Tips:
 
-* The Legendary Zapdos deck is good for this fight if you add a Chansey or two.
+* The [Legendary Zapdos Deck](https://github.com/RetroAchievements/guides/wiki/Pok%C3%A9mon-Trading-Card-Game-2:-The-Invasion-of-Team-GR!#legendary-zapdos-deck) is good for this fight if you add a Chansey or two.
 
 * Her deck only has Water Pokemon in it. She'll prioritize getting Blastoise onto the field to Raindance as quickly as possible. She has a lot of item drawing/searching cards to speed up the process and draw a lot of energy in preparation for it.
 
@@ -895,7 +892,7 @@ _Record all 443 cards into the album!_
 
 * Below is a list of each each pack/card in the game. It's organized the same way as the Card Album and you can Ctrl+F to quickly search for anything you need by album number. This way, you can easily find what you're looking for in each one. I've also linked a guide on where/how to obtain all promo cards.
 
-* The Legendary Zapdos deck is one of the quickest to farm with since Zapdos' attack is easy to set up, deals a lot of damage, and ignores resistance. This makes it extremely versatile in practically all situations.
+* The [Legendary Zapdos Deck](https://github.com/RetroAchievements/guides/wiki/Pok%C3%A9mon-Trading-Card-Game-2:-The-Invasion-of-Team-GR!#legendary-zapdos-deck) is one of the quickest to farm with since Zapdos' attack is easy to set up, deals a lot of damage, and ignores resistance. This makes it extremely versatile in practically all situations.
 
 * If you end up with a ton of chips, while grinding for "The Elusive Mew", purchase Present packs. They contain every card that's obtainable from all seven packs. It's a great way to get an early head start on fleshing out your collection, but has diminishing returns, making it less efficient over time. Spend extra chips on packs but don't bother farming more past that.
 
