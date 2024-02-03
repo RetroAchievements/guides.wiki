@@ -86,7 +86,8 @@ _Defeat the Vampire in the Mansion without taking damage on Hard difficulty or h
 
 ***
 
-### ![vampire-shocked](https://github.com/RetroAchievements/guides/assets/97459553/3a701d15-0d99-4b16-a693-b8f73349dfd7)<br> Say Your Prayers
+### 
+![vampire-penta](https://github.com/RetroAchievements/guides/assets/97459553/dab603ba-f683-4713-a235-0d860b4f4247)<br> Say Your Prayers
 
 _Defeat the Vampire in the Mansion without the Crucifix equipped_
 
