@@ -28,7 +28,7 @@ Some of the achievements are progression based and can't be missed, or done out 
 
 This guide will have the missable achievements listed first, in the order they appear in the game, for convenience. This will put the missable achievements out of order from the achievement list on RA. The rest will be in the RA order otherwise.
 
-I refer to the Legendary Zapdos Deck multiple times throughout the guide. The deck build and how to use it are written at the bottom. It's based on my own design preference but is easily adjusted to suit anyone's preferred play style.
+I refer to the [Legendary Zapdos Deck](https://github.com/RetroAchievements/guides/wiki/Pok%C3%A9mon-Trading-Card-Game-2:-The-Invasion-of-Team-GR!#legendary-zapdos-deck) multiple times throughout the guide. The deck build and how to use it are written at the bottom. It's based on my own design preference but is easily adjusted to suit anyone's preferred play style.
 
 ***
 
