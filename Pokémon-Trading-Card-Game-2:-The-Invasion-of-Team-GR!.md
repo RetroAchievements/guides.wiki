@@ -28,11 +28,15 @@ Some of the achievements are progression based and can't be missed, or done out 
 
 This guide will have the missable achievements listed first, in the order they appear in the game, for convenience. This will put the missable achievements out of order from the achievement list on RA. The rest will be in the RA order otherwise.
 
+I refer to the Legendary Zapdos Deck multiple times throughout the guide. The deck build and how to use it are written at the bottom. It's based on my own design preference but is easily adjusted to suit anyone's preferred play style.
+
 ***
 
 # Achievements
 
-![217205](https://github.com/RetroAchievements/guides/assets/97459553/e7871c1d-8d9c-442f-8b17-73ab391ce69a) Card Pop! with Imakuni? (m)
+![217205](https://github.com/RetroAchievements/guides/assets/97459553/e7871c1d-8d9c-442f-8b17-73ab391ce69a)<br>
+
+### Card Pop! with Imakuni? (m)
 
 _Card Pop! with Imakuni?_
 
@@ -40,7 +44,9 @@ _Card Pop! with Imakuni?_
 
 ***
 
-![217239](https://github.com/RetroAchievements/guides/assets/97459553/077ff72f-0751-470d-8232-00294eea868f) Ronald Defeated I (m)
+![217239](https://github.com/RetroAchievements/guides/assets/97459553/077ff72f-0751-470d-8232-00294eea868f)<br>
+
+### Ronald Defeated I (m)
 
 _Defeat Ronald after having defeated 2 GR members!_
 
@@ -48,7 +54,9 @@ _Defeat Ronald after having defeated 2 GR members!_
 
 ***
 
-![217206](https://github.com/RetroAchievements/guides/assets/97459553/c83a45d2-0b91-418a-bd73-d9f1cda219cb) Bills, Bills, Bills (m)
+![217206](https://github.com/RetroAchievements/guides/assets/97459553/c83a45d2-0b91-418a-bd73-d9f1cda219cb)<br>
+
+### Bills, Bills, Bills (m)
 
 _Receive a Bill's Computer from Ronald at the Game Center!_
 
@@ -56,7 +64,9 @@ _Receive a Bill's Computer from Ronald at the Game Center!_
 
 ***
 
-![217240](https://github.com/RetroAchievements/guides/assets/97459553/9cca388f-d0ba-4283-81a6-3cdd5c79108e) Ronald Defeated II (m)
+![217240](https://github.com/RetroAchievements/guides/assets/97459553/9cca388f-d0ba-4283-81a6-3cdd5c79108e)<br>
+
+### Ronald Defeated II (m)
 
 _Defeat Ronald in the GR Grass Fortress!_
 
@@ -64,7 +74,9 @@ _Defeat Ronald in the GR Grass Fortress!_
 
 ***
 
-![217207](https://github.com/RetroAchievements/guides/assets/97459553/2df71f2a-a55a-4dfd-9a95-fcb958e14b74) Challenge Hall I (m)
+![217207](https://github.com/RetroAchievements/guides/assets/97459553/2df71f2a-a55a-4dfd-9a95-fcb958e14b74)<br>
+
+### Challenge Hall I (m)
 
 _Claim Mewtwo Lv30 from the first Challenge Hall Event!_
 
@@ -72,7 +84,9 @@ _Claim Mewtwo Lv30 from the first Challenge Hall Event!_
 
 ***
 
-![217208](https://github.com/RetroAchievements/guides/assets/97459553/0f3c7fbd-293a-4941-a057-9c602d4c1611) GR Challenge Hall I (m)
+![217208](https://github.com/RetroAchievements/guides/assets/97459553/0f3c7fbd-293a-4941-a057-9c602d4c1611)<br>
+
+### GR Challenge Hall I (m)
 
 _Claim Dark Persian Lv28 from the first GR Challenge Hall event!_
 
@@ -80,7 +94,9 @@ _Claim Dark Persian Lv28 from the first GR Challenge Hall event!_
 
 ***
 
-![217241](https://github.com/RetroAchievements/guides/assets/97459553/7e37e663-bec5-4a96-8e38-5354290bdf08) Ronald Defeated III (m)
+![217241](https://github.com/RetroAchievements/guides/assets/97459553/7e37e663-bec5-4a96-8e38-5354290bdf08)<br>
+
+### Ronald Defeated III (m)
 
 _Defeat Ronald in either the GR Fire Fortress or GR Water Fortress!_
 
@@ -88,7 +104,9 @@ _Defeat Ronald in either the GR Fire Fortress or GR Water Fortress!_
 
 ***
 
-![217209](https://github.com/RetroAchievements/guides/assets/97459553/a7c6b19a-c928-4226-af38-873f68337248) Challenge Hall II (m)
+![217209](https://github.com/RetroAchievements/guides/assets/97459553/a7c6b19a-c928-4226-af38-873f68337248)<br>
+
+### Challenge Hall II (m)
 
 _Claim Pikachu Lv13 from the second Challenge Hall event!_
 
@@ -96,7 +114,9 @@ _Claim Pikachu Lv13 from the second Challenge Hall event!_
 
 ***
 
-![217206](https://github.com/RetroAchievements/guides/assets/97459553/88b8c834-d236-4454-b9b6-65ef0023c8d6) GR Challenge Hall II (m)
+![217206](https://github.com/RetroAchievements/guides/assets/97459553/88b8c834-d236-4454-b9b6-65ef0023c8d6)<br>
+
+### GR Challenge Hall II (m)
 
 _Claim Bill's Computer from the second GR Challenge Hall event!_
 
@@ -104,7 +124,9 @@ _Claim Bill's Computer from the second GR Challenge Hall event!_
 
 ***
 
-![217242](https://github.com/RetroAchievements/guides/assets/97459553/d5dec559-bd65-4d8f-ae44-786c5f30fdcd) Defeat Ronald IV (m)
+![217242](https://github.com/RetroAchievements/guides/assets/97459553/d5dec559-bd65-4d8f-ae44-786c5f30fdcd)<br>
+
+### Defeat Ronald IV (m)
 
 _Defeat Ronald in the GR Castle!_
 
@@ -112,7 +134,9 @@ _Defeat Ronald in the GR Castle!_
 
 ***
 
-![217185](https://github.com/RetroAchievements/guides/assets/97459553/f08b461a-7b83-428f-b4b6-3cf2fa3db8ce) GR Coin
+![217185](https://github.com/RetroAchievements/guides/assets/97459553/f08b461a-7b83-428f-b4b6-3cf2fa3db8ce)<br>
+
+### GR Coin
 
 _Assemble the complete GR Coin!_
 
@@ -120,7 +144,9 @@ _Assemble the complete GR Coin!_
 
 ***
 
-![217186](https://github.com/RetroAchievements/guides/assets/97459553/4793fe82-32b5-437e-a66c-7796fccbdb0a) Oddish Coin
+![217186](https://github.com/RetroAchievements/guides/assets/97459553/4793fe82-32b5-437e-a66c-7796fccbdb0a)<br>
+
+### Oddish Coin
 
 _Receive the Oddish Coin from Nikki!_
 
@@ -128,7 +154,9 @@ _Receive the Oddish Coin from Nikki!_
 
 ***
 
-![217187](https://github.com/RetroAchievements/guides/assets/97459553/51eb9b11-aa69-43ee-86d8-046ac64a2abf) Charmander Coin
+![217187](https://github.com/RetroAchievements/guides/assets/97459553/51eb9b11-aa69-43ee-86d8-046ac64a2abf)<br>
+
+### Charmander Coin
 
 _Receive the Charmander Coin from Ken!_
 
@@ -136,7 +164,9 @@ _Receive the Charmander Coin from Ken!_
 
 *** 
 
-![217188](https://github.com/RetroAchievements/guides/assets/97459553/ad72bc79-a053-407a-af92-b4be4674a0ae) Starmie Coin
+![217188](https://github.com/RetroAchievements/guides/assets/97459553/ad72bc79-a053-407a-af92-b4be4674a0ae)<br>
+
+### Starmie Coin
 
 _Receive the Starmie Coin from Amy!_
 
@@ -144,7 +174,9 @@ _Receive the Starmie Coin from Amy!_
 
 ***
 
-![217189](https://github.com/RetroAchievements/guides/assets/97459553/be4dde73-c5ed-4143-9f8d-3f27e18adccd) Pikachu Coin
+![217189](https://github.com/RetroAchievements/guides/assets/97459553/be4dde73-c5ed-4143-9f8d-3f27e18adccd)<br>
+
+### Pikachu Coin
 
 _Receive the Pikachu Coin from Isaac!_
 
@@ -152,7 +184,9 @@ _Receive the Pikachu Coin from Isaac!_
 
 ***
 
-![217190](https://github.com/RetroAchievements/guides/assets/97459553/648c1ec7-2923-43a6-9eda-8788e44d457c) Alakazam Coin
+![217190](https://github.com/RetroAchievements/guides/assets/97459553/648c1ec7-2923-43a6-9eda-8788e44d457c)<br>
+
+### Alakazam Coin
 
 _Receive the Alakazam Coin from Murray!_
 
@@ -160,7 +194,9 @@ _Receive the Alakazam Coin from Murray!_
 
 ***
 
-![217191](https://github.com/RetroAchievements/guides/assets/97459553/76a6155c-9b4c-486a-9dc7-4616ca2a3f83) Kabuto Coin
+![217191](https://github.com/RetroAchievements/guides/assets/97459553/76a6155c-9b4c-486a-9dc7-4616ca2a3f83)<br>
+
+### Kabuto Coin
 
 _Receive the Kabuto Coin from Gene!_
 
@@ -168,7 +204,9 @@ _Receive the Kabuto Coin from Gene!_
 
 ***
 
-![217192](https://github.com/RetroAchievements/guides/assets/97459553/f4f9ee39-e9b3-44de-b9df-93fecea57e8f) Golbat Coin
+![217192](https://github.com/RetroAchievements/guides/assets/97459553/f4f9ee39-e9b3-44de-b9df-93fecea57e8f)<br>
+
+### Golbat Coin
 
 _Receive the Golbat Coin from Parker!_
 
@@ -176,7 +214,9 @@ _Receive the Golbat Coin from Parker!_
 
 ***
 
-![217193](https://github.com/RetroAchievements/guides/assets/97459553/b150a726-44cf-4dc4-8d5f-bf50afaf8c60) Magnemite Coin
+![217193](https://github.com/RetroAchievements/guides/assets/97459553/b150a726-44cf-4dc4-8d5f-bf50afaf8c60)<br>
+
+### Magnemite Coin
 
 _Receive the Magnemite Coin from Catherine!_
 
@@ -184,7 +224,9 @@ _Receive the Magnemite Coin from Catherine!_
 
 ***
 
-![217194](https://github.com/RetroAchievements/guides/assets/97459553/8b0bdfb8-e1d4-48da-9c6c-557d8e890136) Magmar Coin
+![217194](https://github.com/RetroAchievements/guides/assets/97459553/8b0bdfb8-e1d4-48da-9c6c-557d8e890136)<br>
+
+### Magmar Coin
 
 _Receive the Magmar Coin from Bernard!_
 
@@ -192,7 +234,9 @@ _Receive the Magmar Coin from Bernard!_
 
 ***
 
-![217195](https://github.com/RetroAchievements/guides/assets/97459553/c42601db-0d07-4b0f-8669-85bcafa5b961) Psyduck Coin
+![217195](https://github.com/RetroAchievements/guides/assets/97459553/c42601db-0d07-4b0f-8669-85bcafa5b961)<br>
+
+### Psyduck Coin
 
 _Receive the Psyduck Coin from Brooke!_
 
@@ -200,7 +244,9 @@ _Receive the Psyduck Coin from Brooke!_
 
 ***
 
-![217196](https://github.com/RetroAchievements/guides/assets/97459553/29e70179-ec97-4bec-9717-ff5b8fe78b77) Machamp Coin
+![217196](https://github.com/RetroAchievements/guides/assets/97459553/29e70179-ec97-4bec-9717-ff5b8fe78b77)<br>
+
+### Machamp Coin
 
 _Receive the Machamp Coin from Brutus!_
 
@@ -208,7 +254,9 @@ _Receive the Machamp Coin from Brutus!_
 
 ***
 
-![217197](https://github.com/RetroAchievements/guides/assets/97459553/1a126f32-b752-4be6-bf9a-e3c93c3a5243) Mew Coin
+![217197](https://github.com/RetroAchievements/guides/assets/97459553/1a126f32-b752-4be6-bf9a-e3c93c3a5243)<br>
+
+### Mew Coin
 
 _Receive the Mew Coin from Claire!_
 
@@ -216,7 +264,9 @@ _Receive the Mew Coin from Claire!_
 
 ***
 
-![217198](https://github.com/RetroAchievements/guides/assets/97459553/9c002027-c676-4258-91a6-05f331d674ae) Snorlax Coin
+![217198](https://github.com/RetroAchievements/guides/assets/97459553/9c002027-c676-4258-91a6-05f331d674ae)<br>
+
+### Snorlax Coin
 
 _Receive the Snorlax Coin from Avery!_
 
@@ -224,7 +274,9 @@ _Receive the Snorlax Coin from Avery!_
 
 ***
 
-![217199](https://github.com/RetroAchievements/guides/assets/97459553/36b996cb-2a63-4735-9b1d-11568b1b8bf8) Togepi Coin
+![217199](https://github.com/RetroAchievements/guides/assets/97459553/36b996cb-2a63-4735-9b1d-11568b1b8bf8)<br>
+
+### Togepi Coin
 
 _Receive the Togepi Coin from Villicilli!_
 
@@ -232,11 +284,15 @@ _Receive the Togepi Coin from Villicilli!_
 
 ***
 
-![217200](https://github.com/RetroAchievements/guides/assets/97459553/a840b1c6-627c-437d-9c90-c8089077ca6e) Ponyta Coin
+![217200](https://github.com/RetroAchievements/guides/assets/97459553/a840b1c6-627c-437d-9c90-c8089077ca6e)<br>
+
+### Ponyta Coin
 
 _Receive the Ponyta Coin for winning the TCG Island Challenge Cup 10 times!_
 
-![217201](https://github.com/RetroAchievements/guides/assets/97459553/2386180f-0f84-496f-88c6-56ebf3d60e4c) Horsea Coin
+![217201](https://github.com/RetroAchievements/guides/assets/97459553/2386180f-0f84-496f-88c6-56ebf3d60e4c)<br>
+
+### Horsea Coin
 
 _Receive the Horsea Coin for winning the GR Island Challenge Cup 10 times!_
 
@@ -246,7 +302,9 @@ _Receive the Horsea Coin for winning the GR Island Challenge Cup 10 times!_
 
 ***
 
-![217202](https://github.com/RetroAchievements/guides/assets/97459553/6bc1c252-d02e-41f1-a436-9a4f6cf01f9e) Jigglypuff Coin
+![217202](https://github.com/RetroAchievements/guides/assets/97459553/6bc1c252-d02e-41f1-a436-9a4f6cf01f9e)<br>
+
+### Jigglypuff Coin
 
 _Buy the Jigglypuff coin from the Game Center!_
 
@@ -254,11 +312,15 @@ _Buy the Jigglypuff coin from the Game Center!_
 
 ***
 
-![217203](https://github.com/RetroAchievements/guides/assets/97459553/cde3d85f-b4b5-498d-b3ba-5902e84c6552) Dugtrio Coin
+![217203](https://github.com/RetroAchievements/guides/assets/97459553/cde3d85f-b4b5-498d-b3ba-5902e84c6552)<br>
+
+### Dugtrio Coin
 
 _Receive the Dugtrio Coin for winning 50 consecutive matches on Dr. Mason's Challenge Machine!_
 
-![217204](https://github.com/RetroAchievements/guides/assets/97459553/271c85aa-ab7d-44df-ab58-59e7fff10ce7) Gengar Coin
+![217204](https://github.com/RetroAchievements/guides/assets/97459553/271c85aa-ab7d-44df-ab58-59e7fff10ce7)<br>
+
+### Gengar Coin
 
 _Receive the Gengar Coin for winning 50 consecutive matches on the GR Challenge Machine!_
 
@@ -272,7 +334,9 @@ _Receive the Gengar Coin for winning 50 consecutive matches on the GR Challenge 
 
 ***
 
-![217210](https://github.com/RetroAchievements/guides/assets/97459553/e9821fad-5241-4142-85cb-a1e15f779931) Dungeon Explorer
+![217210](https://github.com/RetroAchievements/guides/assets/97459553/e9821fad-5241-4142-85cb-a1e15f779931)<br>
+
+### Dungeon Explorer
 
 _Open all chests in the GR Fighting Fortress!_
 
@@ -282,7 +346,9 @@ _Open all chests in the GR Fighting Fortress!_
 
 ***
 
-![217211](https://github.com/RetroAchievements/guides/assets/97459553/5bcd585e-c6d4-4fef-8bfb-d623e0a43917)
+![217211](https://github.com/RetroAchievements/guides/assets/97459553/5bcd585e-c6d4-4fef-8bfb-d623e0a43917)<br>
+
+### No GR Member Goes Unpunished
 
 _Defeat all 4 trainers in the GR Psychic Stronghold!_
 
@@ -290,17 +356,21 @@ _Defeat all 4 trainers in the GR Psychic Stronghold!_
 
 ***
 
-![217212](https://github.com/RetroAchievements/guides/assets/97459553/9208c662-fae9-4595-828f-6bc8fe495c2b) Reinherit the Legend
+![217212](https://github.com/RetroAchievements/guides/assets/97459553/9208c662-fae9-4595-828f-6bc8fe495c2b)<br>
+
+### Reinherit the Legend
 
 _Defeat the Grand Masters and claim the legendary Pokémon cards!_
 
 * After defeating Clair, and "rescuing" Rod, go back to the TCG Island Pokémon Dome and fight the Grand Masters. Defeat them all and you'll be granted the cards.
 
-* If you're having trouble, you can use the Legendary Zapdos Deck. Read the "Legendary Zapdos Deck" section at the bottom of the guide for details on how to build it early.
+* If you're having trouble, you can use the Legendary Zapdos Deck. (build is at bottom of guide)
 
 ***
 
-![217213](https://github.com/RetroAchievements/guides/assets/97459553/374ff168-3320-4a65-a139-338753162df8) Villicilli
+![217213](https://github.com/RetroAchievements/guides/assets/97459553/374ff168-3320-4a65-a139-338753162df8)<br>
+
+### Villicilli
 
 _Defeat Villicilli a second time and receive another GR's Mewtwo Lv35!_
 
@@ -308,7 +378,9 @@ _Defeat Villicilli a second time and receive another GR's Mewtwo Lv35!_
 
 ***
 
-![217214](https://github.com/RetroAchievements/guides/assets/97459553/7fb51136-7026-4f03-9e65-5b9548dac40d) Trading Cards: Jigglypuff
+![217214](https://github.com/RetroAchievements/guides/assets/97459553/7fb51136-7026-4f03-9e65-5b9548dac40d)<br>
+
+### Trading Cards: Jigglypuff
 
 _Trade with Girl at Rock Club to get a Jigglypuff Lv12!_
 
@@ -317,7 +389,9 @@ Snorlax Lv20
 
 ***
 
-![217215](https://github.com/RetroAchievements/guides/assets/97459553/8732ab4c-e089-47d7-a71b-e600e3ad7b62) Trading Cards: Mewtwo
+![217215](https://github.com/RetroAchievements/guides/assets/97459553/8732ab4c-e089-47d7-a71b-e600e3ad7b62)<br>
+
+### Trading Cards: Mewtwo
 
 _Trade with Senior at Fighting Club to get a Mewtwo Lv60!_
 
@@ -326,7 +400,9 @@ Hitmonlee Lv23
 
 ***
 
-![217216](https://github.com/RetroAchievements/guides/assets/97459553/ebaebcb2-5343-412e-ae69-e21eacd4071c) Trading Cards: Meowth
+![217216](https://github.com/RetroAchievements/guides/assets/97459553/ebaebcb2-5343-412e-ae69-e21eacd4071c)<br>
+
+### Trading Cards: Meowth
 
 _Trade with Punk at Fire Club to get a Meowth Lv14!_
 
@@ -335,7 +411,9 @@ Flareon Lv28
 
 ***
 
-![217217](https://github.com/RetroAchievements/guides/assets/97459553/38ee4d5f-50e9-4795-9dde-3a6436650df5) Trading Cards: Pikachu
+![217217](https://github.com/RetroAchievements/guides/assets/97459553/38ee4d5f-50e9-4795-9dde-3a6436650df5)<br>
+
+### Trading Cards: Pikachu
 
 _Trade with Girl at Lightning Club to get a Pikachu Lv16!_
 
@@ -344,7 +422,9 @@ Voltorb Lv10 (x4)
 
 ***
 
-![217218](https://github.com/RetroAchievements/guides/assets/97459553/501ec157-2a73-4db4-b9b1-fbaac86b321c) Trading Cards: Kangaskhan
+![217218](https://github.com/RetroAchievements/guides/assets/97459553/501ec157-2a73-4db4-b9b1-fbaac86b321c)<br>
+
+### Trading Cards: Kangaskhan
 
 _Trade with Student at Psychic Club to get a Kangaskhan Lv38!_
 
@@ -353,7 +433,9 @@ Alakazam Lv42
 
 ***
 
-![217219](https://github.com/RetroAchievements/guides/assets/97459553/90ad8ccc-324d-454b-bd17-4b09eb93ba14) Trading Cards: Wigglytuff
+![217219](https://github.com/RetroAchievements/guides/assets/97459553/90ad8ccc-324d-454b-bd17-4b09eb93ba14)<br>
+
+### Trading Cards: Wigglytuff
 
 _Trade with Boy at Challenge Hall for the first time to get a Wigglytuff Lv36!_
 
@@ -362,7 +444,9 @@ Graveler Lv29
 
 ***
 
-![217220](https://github.com/RetroAchievements/guides/assets/97459553/5179c750-7801-4e1e-b138-e646acbd82d1) Trading Cards: Lapras
+![217220](https://github.com/RetroAchievements/guides/assets/97459553/5179c750-7801-4e1e-b138-e646acbd82d1)<br>
+
+### Trading Cards: Lapras
 
 _Trade with Boy at Challenge Hall for a second time to get a Lapras Lv31!_
 
@@ -371,7 +455,9 @@ Omanyte Lv19
 
 ***
 
-![217206](https://github.com/RetroAchievements/guides/assets/97459553/fdec51b1-be56-4a2a-895d-732887efbf9a) Trading Cards: Bill's Computer I
+![217206](https://github.com/RetroAchievements/guides/assets/97459553/fdec51b1-be56-4a2a-895d-732887efbf9a)<br>
+
+### Trading Cards: Bill's Computer I
 
 _Trade with Boy at Challenge Hall for a third time to get a Bill's Computer!_
 
@@ -380,7 +466,9 @@ Haunter Lv17
 
 ***
 
-![217221](https://github.com/RetroAchievements/guides/assets/97459553/101e02c1-2ef3-4c8f-bf01-2a8d446a487d) Trading Cards: Venusaur
+![217221](https://github.com/RetroAchievements/guides/assets/97459553/101e02c1-2ef3-4c8f-bf01-2a8d446a487d)<br>
+
+### Trading Cards: Venusaur
 
 _Trade with GR Member at GR Grass Fortress to get a Venusaur Lv67!_
 
@@ -389,7 +477,9 @@ Dark Venusaur Lv37
 
 ***
 
-![217222](https://github.com/RetroAchievements/guides/assets/97459553/d8f49f1f-fadf-4847-85db-b960b4e7e00c) Trading Cards: Pikachu Redux
+![217222](https://github.com/RetroAchievements/guides/assets/97459553/d8f49f1f-fadf-4847-85db-b960b4e7e00c)<br>
+
+### Trading Cards: Pikachu Redux
 
 _Trade with GR Girl at GR Electric Fortress to get a Pikachu Lv16!_
 
@@ -398,7 +488,9 @@ Dark Raichu Lv31
 
 ***
 
-![217206](https://github.com/RetroAchievements/guides/assets/97459553/0a2d7d8d-a589-4aaa-8e9f-b498de5bbea6) Trading Cards: Charizard
+![217206](https://github.com/RetroAchievements/guides/assets/97459553/0a2d7d8d-a589-4aaa-8e9f-b498de5bbea6)<br>
+
+### Trading Cards: Charizard
 
 _Trade with Mr. G at GR Fire Fortress to get a Charizard Lv76!_
 
@@ -407,7 +499,9 @@ Dark Charizard Lv38
 
 ***
 
-![217224](https://github.com/RetroAchievements/guides/assets/97459553/eb3913e7-47ea-4d2d-a581-a09842975ccf) Trading Cards: Blastoise
+![217224](https://github.com/RetroAchievements/guides/assets/97459553/eb3913e7-47ea-4d2d-a581-a09842975ccf)<br>
+
+### Trading Cards: Blastoise
 
 _Trade with Young Student at GR Water Fortress to get a Blastoise Lv52!_
 
@@ -416,7 +510,9 @@ Dark Blastoise Lv28
 
 ***
 
-![217225](https://github.com/RetroAchievements/guides/assets/97459553/4b83be4e-84d2-40c7-b84a-2a755c415471) Trading Cards: Mewtwo Redux
+![217225](https://github.com/RetroAchievements/guides/assets/97459553/4b83be4e-84d2-40c7-b84a-2a755c415471)<br>
+
+### Trading Cards: Mewtwo Redux
 
 _Trade with Lady at GR Psychic Stronghold to get a Mewtwo Lv60!_
 
@@ -425,7 +521,9 @@ Dark Hypno Lv26
 
 ***
 
-![217226](https://github.com/RetroAchievements/guides/assets/97459553/4b524826-be18-4e50-9eab-b1134232a227) Ishihara I: Flying Pikachu
+![217226](https://github.com/RetroAchievements/guides/assets/97459553/4b524826-be18-4e50-9eab-b1134232a227)<br>
+
+### Ishihara I: Flying Pikachu
 
 _Trade with Ishihara for the first time to get a Flying Pikachu Lv12!_
 
@@ -434,7 +532,9 @@ Clefairy Lv15
 
 ***
 
-![217227](https://github.com/RetroAchievements/guides/assets/97459553/7cd39bec-accd-45f5-a1fc-3da8fe350780) Ishihara II: Togepi
+![217227](https://github.com/RetroAchievements/guides/assets/97459553/7cd39bec-accd-45f5-a1fc-3da8fe350780)<br>
+
+### Ishihara II: Togepi
 
 _Trade with Ishihara for a second time to get a Togepi Lv8!_
 
@@ -443,7 +543,9 @@ Clefable Lv34
 
 ***
 
-![217228](https://github.com/RetroAchievements/guides/assets/97459553/165306ae-3417-4cd4-b576-1b8f69a8eb0a) Ishihara III: Marill
+![217228](https://github.com/RetroAchievements/guides/assets/97459553/165306ae-3417-4cd4-b576-1b8f69a8eb0a)<br>
+
+### Ishihara III: Marill
 
 _Trade with Ishihara for a third time to get a Marill Lv17!_
 
@@ -452,7 +554,9 @@ Dragonite Lv45
 
 ***
 
-![217229](https://github.com/RetroAchievements/guides/assets/97459553/0c1975c9-ec70-4697-9c51-194881eeda0a) Ishihara IV: Surfing Pikachu
+![217229](https://github.com/RetroAchievements/guides/assets/97459553/0c1975c9-ec70-4697-9c51-194881eeda0a)<br>
+
+### Ishihara IV: Surfing Pikachu
 
 _Trade with Ishihara for a fourth time to get a Surfing Pikachu Lv13!_
 
@@ -461,7 +565,9 @@ Moltres Lv37
 
 ***
 
-![217230](https://github.com/RetroAchievements/guides/assets/97459553/a3b06b69-9cf9-4657-b805-ef29d6e5cdb9) Ishihara V: Surfing Pikachu Redux
+![217230](https://github.com/RetroAchievements/guides/assets/97459553/a3b06b69-9cf9-4657-b805-ef29d6e5cdb9)<br>
+
+### Ishihara V: Surfing Pikachu Redux
 
 _Trade with Ishihara for a fifth time to get an alternate Surfing Pikachu Lv13!_
 
@@ -470,7 +576,9 @@ Articuno Lv34
 
 ***
 
-![217231](https://github.com/RetroAchievements/guides/assets/97459553/28f2e649-e876-4a53-9baa-5e87c5cc2df6) Ishihara VI: Flying Pikachu Redux
+![217231](https://github.com/RetroAchievements/guides/assets/97459553/28f2e649-e876-4a53-9baa-5e87c5cc2df6)<br>
+
+### Ishihara VI: Flying Pikachu Redux
 
 _Trade with Ishihara for a sixth time to get an alternate Flying Pikachu Lv12!_
 
@@ -479,7 +587,9 @@ Zapdos Lv40
 
 ***
 
-![217206](https://github.com/RetroAchievements/guides/assets/97459553/024a7309-d0c5-4713-a8e1-1445e90066b6) Ishihara VII: Bill's Computer
+![217206](https://github.com/RetroAchievements/guides/assets/97459553/024a7309-d0c5-4713-a8e1-1445e90066b6)<br>
+
+### Ishihara VII: Bill's Computer
 
 _Trade with Ishihara for a seventh time to get a Bill's Computer!_
 
@@ -488,7 +598,9 @@ Dark Dragonite Lv33
 
 ***
 
-![217232](https://github.com/RetroAchievements/guides/assets/97459553/e66d62af-98a4-4c60-9bf8-304b0d687855) Ishihara VIII: Pokémon CEO
+![217232](https://github.com/RetroAchievements/guides/assets/97459553/e66d62af-98a4-4c60-9bf8-304b0d687855)<br>
+
+### Ishihara VIII: Pokémon CEO
 
 _Defeat Ishihara in a match at his villa!_
 
@@ -496,11 +608,15 @@ _Defeat Ishihara in a match at his villa!_
 
 ***
 
-![217233](https://github.com/RetroAchievements/guides/assets/97459553/fed1e6b2-d19b-48a6-a490-be0e770544e0) Imakuni? Black
+![217233](https://github.com/RetroAchievements/guides/assets/97459553/fed1e6b2-d19b-48a6-a490-be0e770544e0)<br>
+
+### Imakuni? Black
 
 _Receive a Farfetch'd Lv20 from the TGC Island (Black) Imakuni? after defeating him 3 times!_
 
-![217234](https://github.com/RetroAchievements/guides/assets/97459553/9276c9f1-df2a-4b49-b05a-906929f5242a) Imakuni? Red
+![217234](https://github.com/RetroAchievements/guides/assets/97459553/9276c9f1-df2a-4b49-b05a-906929f5242a)<br>
+
+### Imakuni? Red
 
 _Receive a Slowpoke Lv9 from the GR Island (Red) Imakuni? after defeating him 3 times!_
 
@@ -508,7 +624,9 @@ _Receive a Slowpoke Lv9 from the GR Island (Red) Imakuni? after defeating him 3 
 
 ***
 
-![217235](https://github.com/RetroAchievements/guides/assets/97459553/b49420f4-3e9f-4e90-8bf7-6729c66fe866) The Elusive Mew
+![217235](https://github.com/RetroAchievements/guides/assets/97459553/b49420f4-3e9f-4e90-8bf7-6729c66fe866)<br>
+
+### The Elusive Mew
 
 _Get 10 Heads in the Coin Flip Combo Game, and claim Mew Lv8!_
 
@@ -518,11 +636,15 @@ _Get 10 Heads in the Coin Flip Combo Game, and claim Mew Lv8!_
 
 ***
 
-![217236](https://github.com/RetroAchievements/guides/assets/97459553/061d1310-4d69-4ef1-8949-b5a2d54b91b2) Phantom Card I
+![217236](https://github.com/RetroAchievements/guides/assets/97459553/061d1310-4d69-4ef1-8949-b5a2d54b91b2)<br>
+
+### Phantom Card I
 
 _Purchase a Venusaur Lv64 from the Game Center!_
 
-![217237](https://github.com/RetroAchievements/guides/assets/97459553/6620186a-d4ea-4b23-b647-456918bda9bf) Phantom Card II
+![217237](https://github.com/RetroAchievements/guides/assets/97459553/6620186a-d4ea-4b23-b647-456918bda9bf)<br>
+
+### Phantom Card II
 
 _Purchase a Mew Lv15 from the Game Center!_
 
@@ -530,7 +652,9 @@ _Purchase a Mew Lv15 from the Game Center!_
 
 ***
 
-![217238](https://github.com/RetroAchievements/guides/assets/97459553/8eba04cf-1477-4447-9de8-d0c11b22f1ef) Draw Game
+![217238](https://github.com/RetroAchievements/guides/assets/97459553/8eba04cf-1477-4447-9de8-d0c11b22f1ef)<br>
+
+### Draw Game
 
 _End any match in a draw!_
 
@@ -548,15 +672,21 @@ Strategy Tips:
 
 ***
 
-![217243](https://github.com/RetroAchievements/guides/assets/97459553/a1c6355f-deb9-42d5-9242-6f0714df8002) Aaron I: Evolution Mastery
+![217243](https://github.com/RetroAchievements/guides/assets/97459553/a1c6355f-deb9-42d5-9242-6f0714df8002)<br>
+
+### Aaron I: Evolution Mastery
 
 _Complete Step 1 of Aaron's training regimen!_
 
-![217244](https://github.com/RetroAchievements/guides/assets/97459553/ab803cb9-1a86-4574-8598-759cf98154a6) Aaron II: Status Mastery
+![217244](https://github.com/RetroAchievements/guides/assets/97459553/ab803cb9-1a86-4574-8598-759cf98154a6)<br>
+
+### Aaron II: Status Mastery
 
 _Complete Step 2 of Aaron's training regimen!_
 
-![217245](https://github.com/RetroAchievements/guides/assets/97459553/f007284e-00b6-4e37-9a6d-3ddde5ca9d75) Aaron III: Pokémon Powers Mastery
+![217245](https://github.com/RetroAchievements/guides/assets/97459553/f007284e-00b6-4e37-9a6d-3ddde5ca9d75)<br>
+
+### Aaron III: Pokémon Powers Mastery
 
 _Complete Step 3 of Aaron's training regimen!_
 
@@ -564,25 +694,29 @@ May as well be done before leaving Mason's Lab. You have to use the decks that h
 
 ***
 
-![217246](https://github.com/RetroAchievements/guides/assets/97459553/68563a57-1704-416e-9f4e-9e36748b6fbc) Card Dungeon Clear!
+![217246](https://github.com/RetroAchievements/guides/assets/97459553/68563a57-1704-416e-9f4e-9e36748b6fbc)<br>
+
+### Card Dungeon Clear!
 
 _At the Game Center, defeat Pawn, Knight, Bishop, Rook, and Queen consecutively without losing or loading a save!_
 
-Recommended Build: Legendary Zapdos Deck (deck list at bottom of guide)
+Recommended Build: Legendary Zapdos Deck (build is at bottom of guide)
 
 * The Legendary Zapdos Deck should burn through every one of them with minimal effort.
 
 ***
 
-![217247](https://github.com/RetroAchievements/guides/assets/97459553/58e86043-3472-4c63-a76e-07aa290198e4) Leave Axel Friendless
+![217247](https://github.com/RetroAchievements/guides/assets/97459553/58e86043-3472-4c63-a76e-07aa290198e4)<br>
+
+### Leave Axel Friendless
 
 _Defeat Axel by obtaining all prizes without ever KO-ing his active Pokémon! [No In-Battle Save]_
 
 Strategy Tips:
 
-* Build a deck with a few Hitmonlee that have Stretch Kick, so you can attack his bench directly.
+* Use a deck with only a couple of Hitmonlee Lv30 (Flight), so you can attack his bench directly. Stretch Kick costs 2 energy, deals 20 damage to a benched Pokemon of your choice, and ignores resistance.
 
-* It's common for Axel to open up with Scyther. He'll attach single energy, Swords Dance each turn, and then prioritize his bench. Scyther resists Fighting so he thinks it's the best option to stall with until then. The AI isn't checking to see if your Pokémon can attack the bench directly. This gives you time to set up and do some damage.
+* It's common for Axel to open up with Scyther. He'll attach a single energy, Swords Dance each turn, and then prioritize his bench. Scyther resists Fighting, so he thinks it's the best option to stall with until then. The AI isn't checking to see if your Pokémon can attack the bench directly. This gives you time to set up and do some damage.
 
 * He'll try to fill his bench and set up Wigglytuff as soon as possible. With a full bench, he can 1-hit K.O Hitmonlee using "Do the Wave".
 
@@ -598,7 +732,9 @@ Strategy Tips:
 
 ***
 
-![217248](https://github.com/RetroAchievements/guides/assets/97459553/a269551c-c4aa-4603-8460-cb8588a9b87b) Chip Away at Magician
+![217248](https://github.com/RetroAchievements/guides/assets/97459553/a269551c-c4aa-4603-8460-cb8588a9b87b)<br>
+
+### Chip Away at Magician
 
 _Defeat Magician by obtaining all prizes without ever dealing more than 20 damage in a single attack to a Pokémon! [No In-Battle Save]_
 
@@ -608,59 +744,68 @@ Strategy Tips:
 
 * He uses Mr. Mime's "Neutral Damage" to remove weakness/resistance as well. This lets him damage Colorless Pokémon and keep Psychic from doing more damage than he can remove.
 
-* Having a Muk your bench is great. It's only there for the Pokémon Power, "Toxic Gas", which blocks all other Pokémon Powers. The 20 damage per turn cap would make it very difficult to K.O. anything but, as long as "Toxic Gas" is in effect, he can't move damage around, return Tentacool, or remove your resistance to Psychic. It renders his strategy completely useless.
+* Having a Muk Lv34 (Lost Isle) your bench is great. It's only there for the Pokémon Power, "Toxic Gas", which blocks all other Pokémon Powers. The 20 damage per turn cap would make it very difficult to K.O. anything but, as long as "Toxic Gas" is in effect, he can't move damage around, return Tentacool, or remove your resistance to Psychic. It renders his strategy completely useless.
 
 * Poison damage is done in between turns, and doesn't count towards the 20 damage cap, making Dark Persian's "Poison Claws" perfect for the job.
 
 * Gambler's can be used to shuffle your hand back into your deck. It's a battle of attrition and his primary goal isn't to knock out your team; it's to out last you. When your hand gets to 20+, use Gambler to shuffle it back in so you don't overdraw. He uses 4 Nightly Garbage Run's to keep from overdrawing before you.
 
-> **Note: If anyone has a more efficient deck build, let me know, and I'll update this information.**
+> **Note: If anyone has a more efficient strategy, let me know, and I'll update this information.**
 
 ***
 
-![217249](https://github.com/RetroAchievements/guides/assets/97459553/fe73c9db-9969-4bb2-be41-e8c2239001e7) Show Warren You Ain't 'Fraid
+![217249](https://github.com/RetroAchievements/guides/assets/97459553/fe73c9db-9969-4bb2-be41-e8c2239001e7)<br>
+
+### Show Warren You Ain't 'Fraid
 
 _Defeat Warren by obtaining all prizes after playing at least 15 Trainer cards! [No In-Battle Save]_
-
-Recommended Build: Legendary Zapdos Deck (deck list at bottom of guide)
 
 Strategy Tips:
 
 * You can start defeating his Pokémon and collecting your prizes right away. As long as you play 15 trainers before drawing the final prize, you're good.
 
-* The Legendary Zapdos Deck utilizes so many trainer cards so it's easy to burn through 15 quickly.
+* I would recommend the Legendary Zapdos Deck because it utilizes so many trainer cards. It's easy to burn through 15 quickly.
 
-> **Note: If anyone has a more efficient build, let me know, and I'll update this information.**
+> **Note: If anyone has a more efficient strategy, let me know, and I'll update this information.**
 
 ***
 
-![217250](https://github.com/RetroAchievements/guides/assets/97459553/e118ff54-b446-4726-8f32-c1b72c3701d2) Reduce Pierrot's Deck to Ashes
+![217250](https://github.com/RetroAchievements/guides/assets/97459553/e118ff54-b446-4726-8f32-c1b72c3701d2)<br>
+
+### Reduce Pierrot's Deck to Ashes
 
 _Defeat Pierrot using Moltres' Wildfire to reduce his deck down to 0 cards! [No In-Battle Save]_
 
 Strategy Tips:
 
-* Legendary Moltress is good for drawing extra fire energy quickly. You can fight the Grand Masters to get multiple copies or use the Black Box to make your own.
+* Legendary Moltres Lv40 is good for drawing extra fire energy quickly. It's Pokemon Power: Firegiver will give you 1-4 energy when played from your hand. You can fight the Grand Masters to get multiple copies or use the Black Box to make your own. Using Scoop Up to return it to your hand to play again is also a solid plan.
 
-* Computer Error's can be great in the early game. He'll usually choose to draw 5 cards and whittle his deck down quicker.
+* Computer Error can be great in the early game, as well. He'll usually choose to draw 5 cards and whittle his deck down quicker.
 
 * You don't have to burn a lot of his deck down to win. You just need to make sure you use Wild Fire to remove the last card before he draws it.
 
 * He has some draw items, like Bill and Computer Search, which should make the match move quickly. Keep his bench as empty as you can, heal as necessary, and wait him out. When the opportunity presents itself, use Wildfire, and call it a day.
 
+> Moltres Lv40 Black Box recipe:
+> * Ninetales Lv32(Premier)<br>
+> * Dark Ninetales Lv28 (Ambition)<br>
+> * Moltres Lv35(Legends)<br>
+> * Empty<br>
+> * Empty<br>
+
 **Note: If anyone has a more efficient strategy, let me know, and I'll update this information.**
 
 ***
 
-![217251](https://github.com/RetroAchievements/guides/assets/97459553/fc9f2a3f-2aa2-4d93-b807-1f7bcce02c91) Defeat Toby with Poison Immunity
+![217251](https://github.com/RetroAchievements/guides/assets/97459553/fc9f2a3f-2aa2-4d93-b807-1f7bcce02c91)<br>
+
+### Defeat Toby with Poison Immunity
 
 _Defeat Toby by obtaining all prizes without your active Pokémon ever becoming poisoned! [No In-Battle Save]_
 
-Recommended Deck Build: Legendary Zapdos Deck (deck list at bottom of guide)
-
 Strategy Tips:
 
-* Taking him out as quick as possible before he can get his Magmar or Weedle out is the goal.
+* Taking him out as quick as possible before he can get his Magmar or Weedle out is the goal. The Legendary Zapdos is good for this fight since it can get rolling pretty quickly.
 
 * It's common for him to open up with Kangaskhan, like many other trainers, in order to use Fetch and set up his bench quickly. Kangaskhan can't poison so it's great if it's his active Pokemon. Keeping energy off of Kangaskhan so it can't retreat is a solid plan.
 
@@ -670,31 +815,35 @@ Strategy Tips:
 
 ***
 
-![217252](https://github.com/RetroAchievements/guides/assets/97459553/1f28d2c1-4432-46fa-b4e5-39227f0d6484) Show Frank the Bird
+![217252](https://github.com/RetroAchievements/guides/assets/97459553/1f28d2c1-4432-46fa-b4e5-39227f0d6484)<br>
+
+### Show Frank the Bird
 
 _Defeat Frank using Pidgeot's Hurricane while he has no benched Pokemon! [No In-Battle Save]_
 
-Recommended Deck Build
+Strategy Tips:
 
-* Use searching items, such as Computer Search and Pokeball, can help to find your evolution cards quickly. If you already have them, Double Colorless Energy or Gust of Wind are solid choices.
+* Use searching items, such as Computer Search and Pokeball, can help to find your evolution cards quickly. If you already have them in hand, Double Colorless Energy or Gust of Wind are solid choices.
 
 * He has four Chansey and he'll prioritize them, if he can. He'll attach enough energy to Chansey and use Scrunch to stall while he powers up Zapdos on the bench. He can use Scoop Up to get Chansey off the field, if retreating isn't an option, so don't wait until the last moment to start removing energy from Zapdos.
 
-* Gust of Wind is useful in order to drag Zapdos onto the field, and Hurricane it back to his hand, if you don't have any energy removal cards available to you at the time.
+* Gust of Wind is useful in order to drag Zapdos onto the field, and Hurricane izt back to his hand, if you don't have any energy removal cards available to you at the time.
 
 * He uses energy removal cards but you should end up with plenty energy to keep Pidgeot at full power. Wing Attack his Pokémon until you can Hurricane for the win. With good RNG, you can get Pidgeot onto the field, and be ready to Hurricane, before he can start filling his bench.
 
 ***
 
-![217253](https://github.com/RetroAchievements/guides/assets/97459553/7bfd86b9-1214-4813-9ce0-6715b86966e8) Stall Out Masquerade
+![217253](https://github.com/RetroAchievements/guides/assets/97459553/7bfd86b9-1214-4813-9ce0-6715b86966e8)<br>
+
+### Stall Out Masquerade
 
 _Defeat Masquerade by deck out without ever picking up a prize card! [No In-Battle Save]_
 
-* Since the goal isn't to attack, Chansey makes for a great stall. 120HP and Scrunch make it very hard to kill. His deck is mostly Colorless with a few water and two Mewtwo mixed in.
+* Since the goal isn't to attack, Chansey makes for a great stall. 120HP and Scrunch makes it very hard to kill. His deck is mostly Colorless with a few water and two Mewtwo mixed in.
 
 * Opening with a Kangaskhan isn't uncommon in order to use Fetch and build his bench. He usually won't bother attacking with it, like most trainers, until he has all that he needs to begin his onslaught. It's meant to be a Fetch tank so he can draw what he needs quicker.
 
-* Computer Error is great in the early game, as he'll choose to draw five each time, if his deck is still mostly full. That'll easily put you 20 cards ahead of the curve. You can use Computer Error's and Bill's to draw everything you need to stay alive, such as healing items and energy removal, and use Gambler once your hand gets too large so you don't overdraw before he does.
+* Computer Error is great in the early game, as he'll choose to draw five each time, if his deck is still mostly full. Four in your deck will easily put you 20 cards ahead of the curve. You can use Computer Error and Bill to draw everything you need to stay alive, such as healing items and energy removal, and use Gambler once your hand gets too large so you don't overdraw before he does.
 
 * Pokecenter is good for removing all damage from Chansey at once. If you have Recycle Energy attached, they'll come right back to your hand, and you can easily keep stalling with Scrunch.
 
@@ -702,7 +851,9 @@ _Defeat Masquerade by deck out without ever picking up a prize card! [No In-Batt
 
 ***
 
-![217254](https://github.com/RetroAchievements/guides/assets/97459553/b1d36849-cf7e-4d37-8487-f6ea98d87814) Blow Away Anna with a Bigger Eggsplosion
+![217254](https://github.com/RetroAchievements/guides/assets/97459553/b1d36849-cf7e-4d37-8487-f6ea98d87814)<br>
+
+### Blow Away Anna with a Bigger Eggsplosion
 
 _Defeat Anna after dealing at least 300 damage at once using Exeggutor's Big Eggsplosion! [No In-Battle Save]_
 
@@ -718,43 +869,37 @@ _Defeat Anna after dealing at least 300 damage at once using Exeggutor's Big Egg
 
 ***
 
-![217255](https://github.com/RetroAchievements/guides/assets/97459553/9ed15a19-3a55-421f-9100-685d1f0e50c6) Give Mary's Raindance a Chance
+![217255](https://github.com/RetroAchievements/guides/assets/97459553/9ed15a19-3a55-421f-9100-685d1f0e50c6)<br>
+
+### Give Mary's Raindance a Chance
 
 _Defeat Mary after not playing any cards (except during setup) until your fifth turn! [No In-Battle Save]_
 
-Recommended Build: Legendary Zapdos Deck + 1-2 Chansey (deck list at bottom of guide)
-
 Strategy Tips:
+
+* The Legendary Zapdos deck is good for this fight if you add a Chansey or two.
 
 * Her deck only has Water Pokemon in it. She'll prioritize getting Blastoise onto the field to Raindance as quickly as possible. She has a lot of item drawing/searching cards to speed up the process and draw a lot of energy in preparation for it.
 
-* Opening with Chansey will help to soak damage until enough turns have passed. Chances are good that she'll have Blastoise on the bench and her Pokémon will be powered up by then.
+* Opening with a Chansey will help to soak damage until enough turns have passed. Chances are good that she'll have Blastoise on the bench and her Pokémon will be powered up by then.
 
 * Use Chansey to soak damage, get Zapdos ready as soon as you're able, and blast away.
 
 ***
 
-![217256](https://github.com/RetroAchievements/guides/assets/97459553/e611db11-c99a-4823-915a-61ea06c0da8e) Caught 'Em All!
+![217256](https://github.com/RetroAchievements/guides/assets/97459553/e611db11-c99a-4823-915a-61ea06c0da8e)<br>
+
+### Caught 'Em All!
 
 _Record all 443 cards into the album!_
 
-* Below is a list of each each pack/card in the game. It's organized the same way as the Card Album and you can Ctrl+F to quickly search for anything you need by album number. This way, you can find specifically what you're looking for in each one. It also has every Promo and where/how to obtain them.
+* Below is a list of each each pack/card in the game. It's organized the same way as the Card Album and you can Ctrl+F to quickly search for anything you need by album number. This way, you can easily find what you're looking for in each one. I've also linked a guide on where/how to obtain all promo cards.
 
 * The Legendary Zapdos deck is one of the quickest to farm with since Zapdos' attack is easy to set up, deals a lot of damage, and ignores resistance. This makes it extremely versatile in practically all situations.
 
 * If you end up with a ton of chips, while grinding for "The Elusive Mew", purchase Present packs. They contain every card that's obtainable from all seven packs. It's a great way to get an early head start on fleshing out your collection, but has diminishing returns, making it less efficient over time. Spend extra chips on packs but don't bother farming more past that.
 
 * If you did all the trading achievements, you'll have enough Bill's Computer's to get all five promo's without needing to purchase extras. It doesn't matter which card you feed it since each one will yield the same thing. Ex: if you have three different Machoke's, it doesn't matter which one you put in. You'll always get the same Machamp back.
-
-***
-
-![25](https://github.com/Cykette/PokemonGB2/assets/97459553/8d933508-9367-40e2-a700-c371697a1c96)
-![Rocket25](https://github.com/Cykette/PokemonGB2/assets/97459553/9abc7a1c-d88a-4b77-8461-49a497774768)
-
-* Trainer: Murray
-* Location: Psychic Club
-* Packs: 1 of each
-* Note: He's the only non-GR trainer that gives both packs.
 
 ***
 
@@ -781,7 +926,7 @@ _Record all 443 cards into the album!_
 |A12|Charmeleon Lv32|U||A34| Machop Lv20|C||A56|Full Heal|U|
 |A13|Charizard Lv76|R||A35|Machoke Lv40|U||A57|Switch|C|
 |A14|Vulpix Lv11|C||A36|Machamp Lv67|R||A58|Scoop Up|R|
-|A15|Ninetails Lv32|R||A37|Onix Lv12|C||A59|Pokedex|U|
+|A15|Ninetales Lv32|R||A37|Onix Lv12|C||A59|Pokedex|U|
 |A16|Growlithe Lv12|U||A38|Hitmonchan Lv33|R||A60|Bill|C|
 |A17|Arcanine Lv35|R||A39|Gastly Lv8|C||E01|Grass Energy|C|
 |A18|Ponyta Lv10|C||A40|Haunter Lv22|U||E02| Fire Energy|C|
@@ -893,8 +1038,111 @@ _Record all 443 cards into the album!_
 * Location: Water Club, Lightning Club
 * Packs: 2
 
+|#|Card|Rarity||#|Card|Rarity||#|Card|Rarity|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|F01|Bulbasaur Lv15|U||F20|Omanyte Lv22|U||F39|Kadabra Lv39|R
+|F02|Zubat Lv12|C||F21|Pikachu Lv5|U||F40|Slowbro Lv35|C
+|F03|Golbat Lv29|U||F22|Raichu Lv32|R||F41|Haunter Lv25|R
+|F04|Bellsprout Lv10|C||F23|Magnemite Lv15|C||F42|Pidgey Lv10|C
+|F05|Weepinbell Lv23|U||F24|Magneton Lv35|R||F43|Pidgeotto Lv36|U
+|F06|Weezing Lv26|R||F25|Voltorb Lv8|C||F44|Pidgeot Lv40|R
+|F07|Ponyta Lv8|C||F26|Electrode Lv42|R||F45|Rattata Lv15|C
+|F08|Rapidash Lv30|U||F27|Zapdos Lv40|R||F46|Spearow Lv13|C
+|F09|Magmar Lv27|C||F28|Sandshrew Lv15|C||F47|Fearow Lv24|U
+|F10|Squirtle Lv15|U||F29|Sandslash Lv35|U||F48|Wigglytuff Lv40|R
+|F11|Golduck Lv27|U||F30|Machop Lv18|C||F49|Doduo Lv8|C
+|F12|Poliwag Lv15|C||F31|Machoke Lv28|U||F50|Dodrio Lv25|U
+|F13|Poliwhirl Lv28|U||F32|Geodude Lv16|C||F51|Snorlax Lv35|R
+|F14|Poliwrath Lv48|R||F33|Graveler Lv28|U||F52|Mr. Fuji|U
+|F15|Seel Lv10|C||F34|Cubone Lv13|C||F53|Pokemon Recall|R
+|F16|Dewgong Lv24|U||F35|Marowak Lv26|U||F54|Poke Flute|U
+|F17|Horsea Lv20|C||F36|Hitmonlee Lv30|R||F55|Master Ball|R
+|F18|Seadra Lv26|R||F37|Hitmonchan Lv23|R||F56|Maintenance|U
+|F19|Lapras Lv31|R||F38|Abra Lv8|C|
 
 ***
+
+![Rocket25](https://github.com/Cykette/PokemonGB2/assets/97459553/9abc7a1c-d88a-4b77-8461-49a497774768)
+
+* Trainer: Murray
+* Location: Psychic Club
+* Packs: 1
+* Note: He's the only non-GR trainer that gives both Rocket and Ambition packs.
+
+|#|Card|Rarity||#|Card|Rarity||#|Card|Rarity|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|G01|Ekans Lv15|C||G18|Dark Vaporeon Lv28|U||G35|Dark Kadabra Lv24|U
+|G02|Dark Arbok Lv25|R||G19|Omanyte Lv20|U||G36|Dark Alakazam Lv30|R
+|G03|Grimer Lv10|C||G20|Magnemite Lv12|C||G37|Mr. Mime Lv20|R
+|G04|Dark Muk Lv25|U||G21|Dark Magneton Lv26|R||G38|Jynx Lv18|R
+|G05|Scyther Lv25|R||G22|Voltorb Lv13|C||G39|Mewtwo Lv53|R
+|G06|Charmander Lv9|C||G23|Dark Electrode Lv24|U||G40|Rattata Lv12|C
+|G07|Dark Charmeleon Lv23|U||G24|Dark Jolteon Lv23|U||G41|Dark Raticate Lv25|C
+|G08|Dark Charizard Lv38|R||G25|Diglett Lv15|C||G42|Meowth Lv13|U
+|G09|Ponyta Lv15|C||G26|Dark Dugtrio Lv18|R||G43|Tauros Lv32|U
+|G10|Dark Rapidash Lv24|C||G27|Mankey Lv14|C||G44|Eevee Lv9|C
+|G11|Magmar Lv31|U||G28|Dark Primeape Lv23|U||G45|Max Revive|U
+|G12|Dark Flareon Lv23|U||G29|Machop Lv24|C||G46|Devolution Spray|R
+|G13|Squirtle Lv16|C||G30|Dark Machoke Lv28|U||G47|The Boss's Way|U
+|G14|Dark Wartortle Lv21|U||G31|Dark Machamp Lv30|R||E08|Potion Energy|C
+|G15|Dark Blastoise Lv28|R||G32|Kabuto Lv22|U||E09|Full Heal Energy|C
+|G16|Magikarp Lv6|C||G33|Aerodactyl Lv28|R||E10|Rainbow Energy|R
+|G17|Dark Gyarados Lv31|R||G34|Abra Lv14|C|
+
+***
+
+![25](https://github.com/Cykette/PokemonGB2/assets/97459553/8d933508-9367-40e2-a700-c371697a1c96)
+
+* Trainer: Murray
+* Location: Psychic Club
+* Packs: 1
+* Note: He's the only non-GR trainer that gives both Rocket and Ambition packs.
+
+|#|Card|Rarity||#|Card|Rarity||#|Card|Rarity|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|H01|Bulbasaur Lv13|C||H18|Articuno Lv34|R||H35|Kangaskhan Lv36|U
+|H02|Dark Ivysaur Lv16|U||H19|Dark Raichu Lv31|R||H36|Porygon Lv20|C
+|H03|Dark Venusaur Lv37|R||H20|Zapdos Lv28|R||H37|Dratini Lv12|C
+|H04|Zubat Lv9|C||H21|Onix Lv25|U||H38|Dark Dragonair Lv28|U
+|H05|Dark Golbat Lv25|R||H22|Dark Marowak Lv27|U||H39|Dark Dragonite lV33|R
+|H06|Oddish Lv21|C||H23|Slowpoke Lv16|C||H40|Super Scoop Up|C
+|H07|Dark Gloom Lv21|U||H24|Dark Slowbro Lv27|R||H41|Challenge!|U
+|H08|Dark Vileploom Lv29|R||H25|Dark Haunter Lv23|U||H42|Imposter Oak's Revenge|U
+|H09|Koffing Lv12|C||H26|Dark Gengar Lv33|R||H43|Sleep!|C
+|H10|Dark Weezing Lv24|R||H27|Drowzee Lv10|C||H44|Digger|C
+|H11|Pinsir Lv15|U||H28|Dark Hypno Lv26|R||H45|Goop Gas Attack|C
+|H12|Dark Ninetales Lv28|R||H29|Dark Fearow Lv25|U||H46|Bill's Teleporter|C
+|H13|Growlithe Lv16|C||H30|Dark Clefable Lv33|R||H47|Nightly Garbage Run|C
+|H14|Moltres Lv37|R||H31|Meowth Lv10|C||H48|Rocket's Sneak Attack|R
+|H15|Psyduck Lv16|C||H32|Dark Persian Lv28|C||H49|The Rocket's Trap|R
+|H16|Dark Golduck Lv23|U||H33|Lickitung Lv26|U||E11|Recycle Energy|U
+|H17|Dark Starmie Lv27|U||H34|Chansey Lv40|U|
+
+***
+
+![Promo25](https://github.com/RetroAchievements/guides/assets/97459553/a6975a2a-8e1f-4895-8a67-5129121b0632)
+
+* [How to obtain each promo card](https://bulbapedia.bulbagarden.net/wiki/Promotion_Card_(TCG_GB2))
+
+|#|Card|Rarity||#|Card|Rarity||#|Card|Rarity|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|P01|Venusaur Lv67|R||P18|Zapdos Lv68|R||P35|Farfetch'd Lv20|n/a
+|P02|Charizard Lv76|R||P19|Diglett Lv16|n/a||P36|Kangaskhan Lv38|n/a
+|P03|Arcanine Lv34|n/a||P20|Dugtrio Lv40|n/a||P37|Cool Porygon Lv15|n/a
+|P04|Moltres Lv40|R||P21|Mankey Lv7|n/a||P38|Hungry Snorlax Lv50|n/a
+|P05|Blastoise Lv52|R||P22|Machamp Lv54|R||P39|Dragonite Lv41|R
+|P06|Magikarp Lv10|n/a||P23|Golem Lv37|R||P40|Dragonite Lv43|n/a
+|P07|Omastar Lv36|R||P24|Alakazam Lv45|R||P41|Togepi Lv8|n/a
+|P08|Articuno Lv37|R||P25|Slowpoke Lv9|n/a||P42|Imakuni?|n/a
+|P09|Marill Lv17|n/a||P26|Gengar Lv40|R||P43|Super Energy Retrieval|n/a
+|P10|Pikachu Lv13|R||P27|Mewtwo Lv30|R||P44|Computer Error!|n/a
+|P11|Pikachu Lv16|n/a||P28|Mewtwo Lv60|n/a||P45|Bill's Computer|C
+|P12|Pikachu Lv16|n/a||P29|Mewtwo Lv60|n/a||PXX|Venusaur Lv64|R
+|P13|Flying Pikachu Lv12|n/a||P30|GR's Mewtwo Lv35|R||PXX|Mew Lv15|R
+|P14|Flying Pikachu Lv12|n/a||P31|Mew Lv8|n/a
+|P15|Surfing Pikachu Lv13|n/a||P32|Jigglypuff Lv12|n/a
+|P16|Surfing Pikachu Lv13|n/a||P33|Meowth Lv14|n/a
+|P17|Electabuzz Lv20|n/a||P34|Dark Persian Lv28|C
 
 # Legendary Zapdos Deck
 
