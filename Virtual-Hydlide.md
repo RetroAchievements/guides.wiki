@@ -396,6 +396,7 @@ _In one session, start a game with the set seed RETROACHEV on any difficulty and
 
 **Note: The maps were made for the Easy difficulty. They may not be accurate on Normal or Hard! If a section of map is not included, it's because there were no items in that section!**
 
+### [Overworld Map](https://imgur.com/a/M2bkKbi)<br>
 ### [Graveyard (quest #1)](https://imgur.com/a/GcEY6fp)<br>
 ### [Vampire's Mansion (quest #2)](https://imgur.com/a/3Mb5DbG)<br>
 ### [Trial Dungeon (quest #3)](https://imgur.com/a/T2M08Lq)<br>
