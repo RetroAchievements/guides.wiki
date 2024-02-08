@@ -3,6 +3,7 @@ List of Guides (Alphabetical)
 |Game|Guide|RA Page|
 |:--|:--:|:--:|
 |Adventures of Dino Riki, The|[Full](Adventures-of-Dino-Riki,-The-(NES))|[1529](https://retroachievements.org/game/1529) |
+|Beetlejuice|[Full](Beetlejuice-(NES))|[1575](https://retroachievements.org/game/1575)|
 |Blaster Master|[Full](Blaster-Master-(NES))|[1459](https://retroachievements.org/game/1459)|
 |Clash at Demonhead|[Full](Clash-at-Demonhead-(NES))|[1620](https://retroachievements.org/game/1620)|
 |Final Fantasy III (J)|[Full](Final-Fantasy-III-(J)-(NES))|[5553](https://retroachievements.org/game/5553)|
