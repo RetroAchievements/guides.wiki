@@ -14,5 +14,5 @@ List of Guides (Alphabetical)
 |\~Hack\~ Legend of Zelda: Shadow of Night|[Full](https://github.com/RetroAchievements/guides/wiki/~Hack~-The-Legend-of-Zelda:-Shadow-of-Night-(NES))|[19538](https://retroachievements.org/game/19538)|
 |\~Hack\~ Super Mario Bros. 3: A New Journey|[[m]](https://github.com/RetroAchievements/guides/wiki/Super-Mario-Bros.-3:-A-New-Journey-(Hack)-(NES))|[13345](https://retroachievements.org/game/13345)|
 |\~Hack\~ Toadette's Christmas Adventure|[Full](Toadettes-Christmas-Adventure-(Hack)-(NES))|[9112](https://retroachievements.org/game/9112)|
-|\~Subset\~ Zelda II: The Adventure of Link - Level 1 Runs|[Routing](https://github.com/RetroAchievements/guides/wiki/~Subset~-Zelda-II:-The-Adventure-of-Link---Level-1-Runs-(NES))|[10311](https://retroachievements.org/game/10311)|
 |\~Subset\~ Wizardry: Proving Grounds of the Mad Overlord - Item Drops|[Drop rates](https://github.com/RetroAchievements/guides/wiki/~Subset~-Wizardry:-Proving-Grounds-of-the-Mad-Overlord-%E2%80%90-Item-Drops)|[28375](https://retroachievements.org/game/28375)|
+|\~Subset\~ Zelda II: The Adventure of Link - Level 1 Runs|[Routing](https://github.com/RetroAchievements/guides/wiki/~Subset~-Zelda-II:-The-Adventure-of-Link---Level-1-Runs-(NES))|[10311](https://retroachievements.org/game/10311)|
