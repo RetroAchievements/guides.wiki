@@ -183,7 +183,7 @@ _Defeat the Evil Mage in the Sealed Dungeon while poisoned the entire time (must
 
 * As the description says, you must enter the room poisoned. If you heal your poison at any time during the fight, the achievement will unprime. You may need a healing item, to keep you alive, if you get poor RNG luck and the Evil Mage floats around a lot. This can be done on Easy. You can poison yourself in a few different ways:
 
-    * Find a poison barrier in the dungeon and run through it (does not spawn often on Easy)<br>
+    * Find a poison barrier in the dungeon and run through it. They don't spawn often on Easy, so I wouldn't rely on them.<br>
     * Use a Poison Herb<br>
     * Use a Poison Potion
 
