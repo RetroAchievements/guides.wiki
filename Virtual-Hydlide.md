@@ -390,11 +390,13 @@ _In one session, start a game with the set seed RETROACHEV on any difficulty and
 
 * All eight quests can be done before the time limit runs out if you move quickly and don't go wandering for unnecessary items in the dungeons.
 
-* Since it's a set seed, maps will always look the same and everything will always spawn in the same locations. Items, dungeons, etc.
+* Since it's a set seed, maps will always look the same.
+
+* Due to how the game generates items, the items in each spot can change slightly, depending on what you do and don't pick up along the way.
 
 * Below are maps of each area for the seed and their item locations are marked. It's up to you to decide what you think is important to grab for your adventure!
 
-**Note: The maps were made for the Easy difficulty. They may not be accurate on Normal or Hard! If a section of map is not included, it's because there were no items in that section!**
+**Note: The maps were made for the Easy difficulty. They may not be accurate on Normal or Hard! If a section of map is not included, it's because there were no items in that section! The maps were made with the expectation of playing the game in the intended order!**
 
 ### [Overworld Map](https://imgur.com/a/M2bkKbi)<br>
 ### [Graveyard (quest #1)](https://imgur.com/a/GcEY6fp)<br>
