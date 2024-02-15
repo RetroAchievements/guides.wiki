@@ -2,6 +2,8 @@ This is a guide focused in the Pokedex, in case of any error or extra informatio
 
 Some useful information about this game, the Battle Tent is in Celadon City, and the Trade Stone can be found in the ground, but I don't remember where, please let me know where you can find it and if any of this info is wrong.
 
+Aparently the trade evolution pokemons can evolve by level up, I don't know the exact levels for them, I would have to play the game again to know them, and see where the trade stones could be, because I'm very sure I found at least 1 in my playtrough.
+
 Different pokemons share the same location as in Pokemon Yellow.
 
 | N° | Pokemon | Location |
@@ -27,7 +29,7 @@ Different pokemons share the same location as in Pokemon Yellow.
 | 19 | Rattata | Routes 1, 2, 3, 4, 5, 6, 11, 16, 18, 21, 22 |
 | 20 | Raticate | Routes 9, 11, 16, 18, 21; Rock Tunnel / Evolves from Rattata (Lv 20) |
 | 21 | Spearow | Routes 3, 4, 16, 18, 22 |
-| 22 | Fearow | Routes 9, 16, 18, 23; Cycling Road / Evolves from Spearow (Lv 20) |
+| 22 | Fearow | Routes 9, 16, 18, 23; Cycling Road / Evolves from Spearow (Lv 25) |
 | 23 | Ekans | Routes 4, 7, 9, 11, 23 | 
 | 24 | Arbok | Route 23; Victory Road / Evolves from Ekans (Lv 22) |
 | 25 | Pikachu | Viridian Forest; Power Plant |
