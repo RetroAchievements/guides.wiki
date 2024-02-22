@@ -116,3 +116,11 @@ This is the first achievement you can obtain, just wait for the Mario bros jingl
  
 Unmissable story achievement, rewarded just right after you get the hammer.
 
+***
+![](https://media.retroachievements.org/Badge/86103.png) **[First Time Strike](https://retroachievements.org/achievement/49546)** (1)
+
+*Get a first strike*
+
+Just jump on an enemy after defeating Jr. Troopa and you will earn this.
+
+
