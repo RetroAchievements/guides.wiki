@@ -89,7 +89,7 @@ This one isn't too bad, most power up spots can be found easily and if you need 
 
 This isn't too hard but could take a while; best way to do this is to sell Volt Shrooms you cooked from Tayce T. or try your luck in Jump/smash attack.
 ***
-![](https://media.retroachievements.org/Badge/86095.png)   **Max Power!** (25), ![](https://media.retroachievements.org/Badge/86092.png) **All Beefed Up** (25), ![](https://media.retroachievements.org/Badge/86094.png) **Flower Power!** (10) and 
+![](https://media.retroachievements.org/Badge/86095.png)   **Max Power!** (25), ![](https://media.retroachievements.org/Badge/86092.png) **All Beefed Up** (10), ![](https://media.retroachievements.org/Badge/86094.png) **Flower Power!** (10) and 
 ![](https://media.retroachievements.org/Badge/86093.png) **Badge Points** (10)
 
 *Max out your HP, FP, BP and Level*
@@ -103,7 +103,7 @@ Shouldn't take too much time and you are probably going to max the stats by the 
 
 *Read all Partners letters*
 
-Not grindy, but wanted to include it because technically missable. If you hit whacka too many times (see [You're A Monster](https://retroachievements.org/achievement/321732)) without having talked to him with Parakarry, you will miss his letter, hence locking you out from obtaining all of them.
+Easy achievement, but if you hit Whacka too many times (see [You're A Monster](https://retroachievements.org/achievement/321732)) without having talked to him with Parakarry, you will miss his letter, hence locking you out from obtaining all of them.
 ***
 
 ## Prologue
