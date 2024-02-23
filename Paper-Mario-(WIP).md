@@ -97,11 +97,27 @@ This isn't too hard but could take a while; best way to do this is to sell Volt 
 *Max out your HP, FP, BP and Level*
 
 Shouldn't take too much time and you are probably going to max the stats by the end of the game, but the best way to level up is through defeating the **Amazy Dayzees** in Chapter 6 and through the Bullet Bills in Chapter 8.
-
-
-## Prologue
+***
 
 > **MISSABLE!**
+
+![](https://media.retroachievements.org/Badge/85933.png) **[Santa Claus doesn't want any more letters](https://retroachievements.org/achievement/79597)** (5)
+
+*Read all Partners letters*
+
+Not grindy, but wanted to include it because technically missable. If you hit whacka too many times (see [You're A Monster](https://retroachievements.org/achievement/321732)) without having talked to him with Parakarry, you will miss his letter, hence locking you out from obtaining all of them.
+***
+
+## Prologue
+**ENEMIES TO TATTLE: 6**
+
+**ACHIEVEMENTS OBTAINABLE: 6** 
+
+***
+
+
+As soon as Bowser defeats you and you fall off the castle, you can earn your first achievement:
+
 
 ![](https://media.retroachievements.org/Badge/359768.png)  **[Loading Screen Aficionado](https://retroachievements.org/achievement/321734)** (1)
 
@@ -111,16 +127,45 @@ Shouldn't take too much time and you are probably going to max the stats by the 
 This is the first achievement you can obtain, just wait for the Mario bros jingle right when you get the "**PROLOGUE"** screen. If you somehow manage to miss this, just wait until the next chapter.
 ***
 
-![](https://media.retroachievements.org/Badge/86105.png) **[Hammer bro](https://retroachievements.org/achievement/49548)**
- *Get the Hammer*
+> **STORY**
+
+![](https://media.retroachievements.org/Badge/86105.png) **Hammer bro (5)**
+
+*Get the Hammer*
  
 Unmissable story achievement, rewarded just right after you get the hammer.
-
 ***
+
 ![](https://media.retroachievements.org/Badge/86103.png) **[First Time Strike](https://retroachievements.org/achievement/49546)** (1)
 
 *Get a first strike*
 
 Just jump on an enemy after defeating Jr. Troopa and you will earn this.
+***
 
+> **STORY**
+
+![](https://media.retroachievements.org/Badge/86120.png) **Boy Scout** (1) and ![](https://media.retroachievements.org/Badge/86074.png) **First Friend** (5)
+
+*Get your first badge/Have Goombario join your party*
+
+Both unmissable that you will obtain when you get to Goomba village after defeating Jr. Troopa.
+
+Now that you have Goombario, remember to tattle the missable enemies from now on for the **Encyclopedia** achievement.
+
+***
+After defeating the Red and Blue Goombas in Goomba Road, we have our first missable boss achievement of the game:
+
+> **MISSABLE!**
+
+![](https://media.retroachievements.org/Badge/86128.png) **Goomnutless** (10)
+
+*Defeat the Goomba King without the use of the Goomnut*
+
+The easiest boss cheevo, just don't hit the Goomnut and make sure to tattle the Goomba Bros if you didn't before. 
+
+There's really nothing else you can do at Toad Town at this point, so this marks the end of the Prologue. Begin Chapter 1 by entering Pleasant Path.
+***
+
+## Chapter 1
 
