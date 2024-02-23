@@ -68,7 +68,7 @@ As the description says, **you need to pick up the item** in order to trigger th
 
 *Obtain 20, 40, 60 and all of the 80 Badges*
 
-This will take a lot of time and you will get them all going on in the story. Contrary to popular belief, Eagle Scout is not missable, because you can obtain the badges Peach has missed during the interludes with Mario during Chapter 8. List of all the badges: https://www.mariowiki.com/List_of_Badges_in_Paper_Mario
+This will take a lot of time and you will get them all going on in the story. Contrary to popular belief, Eagle Scout is not missable, because you can obtain the badges Peach has missed during the interludes with Mario during Chapter 8. List of all the badges: https://mariopartylegacy.com/guides/paper-mario-64/badge-list-and-locations/
 ***
 ![](https://media.retroachievements.org/Badge/85929.png) **Kitchen Nightmare** (50)
 
