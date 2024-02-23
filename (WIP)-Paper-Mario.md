@@ -212,6 +212,106 @@ Shoutout to [CassetteCobra](https://retroachievements.org/user/CassetteCobra) fo
 
 First Star Spirit. Refresh is pretty decent early game restoring 5 HP and FP for 1 energy bar.
 
-That's it for Chapter 1. Chapter 2 already gives us a bit more freedom on Toad Town already so we can unlock a bit of extra cheevos now.
+That's it for Chapter 1. There's a couple of extra achievements you can obtain in Toad Town before going into Chapter 2:
 ***
+
+
+![](https://media.retroachievements.org/Badge/85934.png) **Oink! (5)**
+
+*Win an Item from an Lil Oink*
+
+Make sure you do not have a full inventory or this won't pop. Just buy a Lil Oink and have it drop any item. Lil Oinks can be useful later in the game to farm more rare items. Here's a drop list:
+
+![](https://cdn.discordapp.com/attachments/1170467659964493894/1210664601470107678/image.png?ex=65eb6246&is=65d8ed46&hm=464a1119ebda57cc9ddeff5ca17218dd9efc301d9e1c8288002d256e823034b0&)
+
+***
+![](https://media.retroachievements.org/Badge/86111.png) **Power Bouncer** (25) 
+
+*Bounce 25 times consecutively*
+
+This can technically be done as soon as you get the badge, but i reccomend getting the Dodge Master badge first to make the whole process easier. Practice, and you will get this one eventually.
+
+***
+![](https://media.retroachievements.org/Badge/359763.png) **I Feel Like I've Been Scammed** (3) 
+
+*Get an 'Upgrade' from Chet Rippo in Toad Town*
+
+Save before doing this one. Lots of players don't even know the existence of this guy, as he doesn't really do anything too beneficial. 
+
+![Chet Rippo on X: "@Lawakuwuoffici1 https://t.co/4Scp5Yi9ig" / X](https://pbs.twimg.com/media/FDc-Q60WEAQPj4W.png)
+
+You can find him on the left on the south part of the town that was blocked before.
+Just select one  of the option between HP FP or BP, and it will pop. Reload the save afterwards.
+
+When you're ready, blow up the rock at the station with Bombette to start Chapter 2.
+
+***
+## **Chapter 2**
+
+> **STORY**
+
+![](https://media.retroachievements.org/Badge/86077.png) **Turtle Mail** (5)
+
+*Have Parakarry join the party*
+
+***
+Now that you have Parakarry, you can get Whacka's letter, the only missable one.
+Hit Whacka a few times then interact with him when you have Parakarry as your partner to get the letter.
+Go back to Toad Town to make sure you got it, then you can start doing this achievement.
+
+![](https://media.retroachievements.org/Badge/359766.png)  **You're A Monster**
+
+*Deal enough damage to Whacka and cause him to disappear*
+
+Make a save just in case you mess up and you don't get the letter, or simply reload after you get the achievement. Whacka's Bumps are excellent healing items, so stack up on them.
+
+***
+
+> **MISSABLE!**
+
+![](https://media.retroachievements.org/Badge/86126.png) **Buzz off!** (10)
+
+*Defeat Buzzar*
+
+This is missable if you choose any other option than "Mario" when you talk to Buzzar. Fight isn't too hard but he has some annoying attacks.
+***
+
+By this point of the game you probably should have the [First Class Scout](https://retroachievements.org/achievement/49610) achievement.
+
+
+![](https://media.retroachievements.org/Badge/359764.png) **She Does Spells, but Not for Free** (3)
+
+*Purchase a 'Special Course' Spell from Merlee in Dry Dry Outpost*
+
+As soon as you get to Dry Dry Outpost go to Merlee and do this.
+
+Before entering the Ruins, stock up on 6 Thunder Bolts in the Outpost shop for the next boss battle.
+***
+
+> **STORY**
+
+![](https://media.retroachievements.org/Badge/86106.png) **Super Hammer Bro** 
+
+*Get the Super Hammer*
+
+***
+
+> **MISSABLE!**
+
+![](https://media.retroachievements.org/Badge/359770.png) **Bury The Dead** (5) 
+
+*Defeat Tutankoopa by harming him only with items (Tattle is ok to use)*
+
+One of the easier boss achievements. Use all the Thunder Bolts on Tutankoopa, while you tattle and attack the Chomp with Goombario. It is said that Tutankoopa damaging himself has caused trouble to players, locking them out of the achievement; retry the fight if it didn't pop  up, that's my suggestion.
+
+***
+
+> **STORY**
+
+![](https://media.retroachievements.org/Badge/86097.png) **Motherly Instinct** (5)
+
+*Free Mamar from the captivity of Tutankoopa and gain her power*
+
+Mamar's ability is one of the worst of the bunch, but it could still be useful in some situations.
+
 
