@@ -8,7 +8,7 @@ I hope this guide will help you master this game.
 
 **Minimum numbers of playthroughs needed: 1**
 
-**Number of missable achievements: 18
+**Number of missable achievements: 17
 
 **Does difficulty affect achievements: No difficulty**
 
