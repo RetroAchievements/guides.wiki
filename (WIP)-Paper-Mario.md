@@ -8,7 +8,7 @@ I hope this guide will help you master this game.
 
 **Minimum numbers of playthroughs needed: 1**
 
-**Number of missable achievements: 17/Technically 18 (Will explain later)**
+**Number of missable achievements: 18
 
 **Does difficulty affect achievements: No difficulty**
 
@@ -99,7 +99,7 @@ Shouldn't take too much time and you are probably going to max the stats by the 
 
 > **MISSABLE!**
 
-![](https://media.retroachievements.org/Badge/85933.png) **[Santa Claus doesn't want any more letters](https://retroachievements.org/achievement/79597)** (5)
+![](https://media.retroachievements.org/Badge/85933.png) **[Here's the Mail that Never Fails](https://retroachievements.org/achievement/79597)** (5)
 
 *Read all Partners letters*
 
