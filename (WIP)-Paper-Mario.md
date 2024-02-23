@@ -64,13 +64,11 @@ This one isn't too bad as you also get some good items and badges from some of t
 As the description says, **you need to pick up the item** in order to trigger the counter.
 ***
 
-> **MISSABLE!**
-
 ![](https://media.retroachievements.org/Badge/86121.png) **First Class Scout** (5),![](https://media.retroachievements.org/Badge/86122.png) **Star Scout** (10) ,![](https://media.retroachievements.org/Badge/86123.png) **Life Scout** (10) and ![](https://media.retroachievements.org/Badge/86124.png) **Eagle Scout** (25)
 
 *Obtain 20, 40, 60 and all of the 80 Badges*
 
-This will take a lot of time and you will get them all going on in the story. **Eagle Scout** is technically one of the missable achievements I mentioned earlier since you could miss **Last Stand** badge with Peach, if you do not put in in the chest before Chapter 6. List of all the badges: https://www.mariowiki.com/List_of_Badges_in_Paper_Mario
+This will take a lot of time and you will get them all going on in the story. Contrary to popular belief, Eagle Scout is not missable, because you can obtain the badges Peach has missed during the interludes with Mario during Chapter 8. List of all the badges: https://www.mariowiki.com/List_of_Badges_in_Paper_Mario
 ***
 ![](https://media.retroachievements.org/Badge/85929.png) **Kitchen Nightmare** (50)
 
