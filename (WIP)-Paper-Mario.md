@@ -167,3 +167,50 @@ There's really nothing else you can do at Toad Town at this point, so this marks
 
 ## Chapter 1
 
+**ENEMIES TO TATTLE: 12
+ACHIEVEMENTS OBTAINABLE: 5**
+
+
+![](https://media.retroachievements.org/Badge/86129.png) **Ring Around the Rosie** (2)
+
+*Play Ring Around the Rosie with a Candycane to get some life*
+
+On your way to Koopa Village, you will find this place:![](https://cdn.discordapp.com/attachments/1170467659964493894/1210635770776264854/image.png?ex=65eb476c&is=65d8d26c&hm=c7d745e56c9ba055fac5ec2339718114b20c003b20282b48cdde2b8fe37a5fd4&)
+
+The first candycane follows where you go, and as soon as you spin around it, you will get the achievement along with some hearts to recover health.
+***
+
+> **STORY**
+
+![](https://media.retroachievements.org/Badge/86075.png) **Never Koop a Kooper** (5) and ![](https://media.retroachievements.org/Badge/86076.png) **A Blast With My Gal** (5)
+
+Both partner achievements unlocked in Chapter 1. 
+***
+
+During the fortress, I would reccomend levelling up a bit for the upcoming fight, so that you're around 15 HP and FP. Use the Bullet Bills just before the Koopa Bros. fight to get an easy level. Equip the Power Bounce badge, set Bombette as your partner and begin the fight.
+***
+
+> **MISSABLE!**
+
+![](https://media.retroachievements.org/Badge/359769.png) **P.O.W.-erless** (10)
+
+*Defeat the Koopa Bros. without using any items*
+
+Tip: If you struggle with doing both Encyclopedia and this achievement, save before the fight, unlock this achievement first without tattling, reload and beat the fight however you want with also tattling every enemy.
+
+For the first fake bowser phase, just attack it normally, save FP, and block its attack. Finish the phase with Mario so Bombette can attack with Bomb and knock the Koopa Bros on the ground. Once they're on the ground you can attack them with Power Bounce or Bomb. Note that you cannot use **any item whatsoever**, not even for healing, so play this one smartly.
+
+Shoutout to [CassetteCobra](https://retroachievements.org/user/CassetteCobra) for this strategy!
+***
+
+> **STORY**
+
+![](https://media.retroachievements.org/Badge/86096.png) Old Age Wisdom (5)
+
+*Free Eldstar from the captivity of the Koopa Bros. and gain his power*
+
+First Star Spirit. Refresh is pretty decent early game restoring 5 HP and FP for 1 energy bar.
+
+That's it for Chapter 1. Chapter 2 already gives us a bit more freedom on Toad Town already so we can unlock a bit of extra cheevos now.
+***
+
