@@ -18,7 +18,7 @@ I hope this guide will help you master this game.
 Most of the missable achievements are about defeating chapter bosses in some unique way, collectables or specific story events such as the "[**Why Spike?**](https://retroachievements.org/achievement/79707)"
 
 # 2) Walkthrough
-## Collectable achievements
+## Collectable/Grind achievements
 
    
 
