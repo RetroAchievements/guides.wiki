@@ -168,6 +168,7 @@ There's really nothing else you can do at Toad Town at this point, so this marks
 ## Chapter 1
 
 **ENEMIES TO TATTLE: 12
+
 ACHIEVEMENTS OBTAINABLE: 5**
 
 
