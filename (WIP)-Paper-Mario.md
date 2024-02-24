@@ -38,6 +38,8 @@ You can copy this list on a .txt file and mark every enemy you tattled so far so
 *Collect 80 star pieces/Collect all 160 Star Pieces*
 
 Another annoying collectable, but at least this time there's nothing missable. This guide is very organized and also in chapter order: www.mariowiki.com/List_of_Star_Pieces_in_Paper_Mario
+
+If you don't know which star piece you're missing, go to Merluvlee and try asking her.
 ***
 ![](https://media.retroachievements.org/Badge/86112.png) **Pop Quiz** (1) and ![](https://media.retroachievements.org/Badge/86114.png) **Quiz Master** (25)
 
@@ -418,5 +420,10 @@ If you've been keeping up with the Koopa Koot favors, after Chapter 3, you can g
 *Won a total of 250 coins or more in the Smash Attack Minigame*
 
 RNG, but not that bad. Fortunately you don't have to earn 250 coins in one go, but in total, so you should be able to get this with some patience.
+
+
+Moving on!
+***
+
 
 
