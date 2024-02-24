@@ -425,11 +425,6 @@ RNG, but not that bad. Fortunately you don't have to earn 250 coins in one go, b
 
 Moving on the next Chapter!
 ***
+## Chapter 4
 
 
-
-**Set difficulty: 7/10**, a lot of collectibles and some missables
-**Minimum numbers of playthroughs needed: 1**
-**Number of missable achievements: 17/Technically 19 (Will explain later)**
-**Does difficulty affect achievements: No difficulty**
-**Hardest achievement of the set: [Encyclopedia](https://retroachievements.org/achievement/79592)** (50)
