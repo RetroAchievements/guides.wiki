@@ -19,7 +19,7 @@ I hope this guide will help you master this game.
 Most of the missable achievements are about defeating chapter bosses in some unique way, collectables or specific story events such as the "[**Why Spike?**](https://retroachievements.org/achievement/79707)"
 
 # 2) Walkthrough
-## Collectable/Grind achievements
+## Grind/Miscellaneous achievements
 
    
 
@@ -170,10 +170,10 @@ There's really nothing else you can do at Toad Town at this point, so this marks
 
 ## Chapter 1
 
-**ENEMIES TO TATTLE: 12
+**ENEMIES TO TATTLE: 12**
 
-ACHIEVEMENTS OBTAINABLE: 5**
-
+**ACHIEVEMENTS OBTAINABLE: 5**
+***
 
 ![](https://media.retroachievements.org/Badge/86129.png) **Ring Around the Rosie** (2)
 
@@ -255,6 +255,7 @@ When you're ready, blow up the rock at the station with Bombette to start Chapte
 
 **ACHIEVEMENTS OBTAINABLE: 7**
 ***
+
 > **STORY**
 
 ![](https://media.retroachievements.org/Badge/86077.png) **Turtle Mail** (5)
@@ -425,6 +426,86 @@ RNG, but not that bad. Fortunately you don't have to earn 250 coins in one go, b
 
 Moving on the next Chapter!
 ***
-## Chapter 4
+## **Chapter 4**
+
+**ENEMIES TO TATTLE: 12**
+
+**ACHIEVEMENTS OBTAINABLE: 9**
+***
+
+Around this point of the game you will probably earn:
+
+![](https://media.retroachievements.org/Badge/86110.png) **Battle Hardened** (25)
+
+*Fight your way through 250 battles throughout your adventure*
+
+![](https://media.retroachievements.org/Badge/86122.png) **Star Scout** (10)
+
+*Obtain 40 badges*
+
+***
+Inside of the Toy Box:
+
+![](https://media.retroachievements.org/Badge/359998.png) **Mighty Morphin' Shy Guys** (5)
+
+*Defeat the groups of two Red, Pink, Yellow, Green, and Blue Shy Guys IN ORDER in the Blue Zone of Shy Guys Toybox*
+
+The order on where they are is a little confusing, so here's a map made by [Bushando64](https://retroachievements.org/user/Bushando64):
+
+![](https://i.imgur.com/rRcWZDU.png)
+
+***
+
+> **STORY**
+
+![](https://media.retroachievements.org/Badge/86079.png) **My Little Sweet Night Light** (5)
+
+*Have Watt join the party*
+
+***
+Now that you got Watt, you can try defeating Anti Guy:
+
+![](https://media.retroachievements.org/Badge/86127.png) **Anti-Antiguy** (25)
+
+*Defeat Anti Guy*
+
+There are two main strategies to beat him:
+
+1. Use Sleep Stomp/Watt's Power Shock to stop him for a few turns, Shrink Stomp to reduce damage and play it safe by using Power Bounces.
+
+
+2. [Stryder7x's strategy](https://youtu.be/7GhOJkQEtjw?t=701) requires you to be in Peril with Mega Rush and use Watt's Power Shock. Bring Quick Change for both strategies to switch from Goombario to Watt.
+
+***
+![](https://media.retroachievements.org/Badge/360326.png) **Shroomy Slots** (10)
+
+*Earn a Mushroom from the Slot Machine in Shy Guy's Toybox*
+
+This one took a bit for me, luck wasn't on my side. You need either two or three stars for this, and you must pick up the mushroom in order for the achievement to unlock. If you're getting a lot of Shy Guys, it's a good time to farm for:
+
+ ![](https://media.retroachievements.org/Badge/86104.png) **Preemptive Striker** (10) 
+ 
+ *Get a total of 100 first strikes in a game*
+
+***
+
+> **MISSABLE!**
+
+![](https://media.retroachievements.org/Badge/359774.png) **General Guy's Bright Idea** (10)
+
+*Defeat General Guy without damaging his Light Bulb*
+
+This one is not hard at all as some people did this achievement without knowing about the Light Bulb. Proceed as normal through the boss fight, switching between Goombario and Watt, and when you get to General Guy use D-Down moves, hammer, or Watt's attack.
+
+***
+
+> **STORY**
+
+![](https://media.retroachievements.org/Badge/86099.png)  **Time to Chill** (10)
+
+*Free Muskular from the captivity of General Guy and gain his power*
+
+Chill Out is particularly useful, as it decreases the enemy's attack power. Good against bosses like Kent C. Koopa, Lava Piranha, and Crystal King. 
+
 
 
