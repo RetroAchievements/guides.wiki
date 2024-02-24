@@ -8,7 +8,7 @@ I hope this guide will help you master this game.
 
 **Minimum numbers of playthroughs needed: 1**
 
-**Number of missable achievements: 18
+**Number of missable achievements: 18**
 
 **Does difficulty affect achievements: No difficulty**
 
@@ -248,6 +248,10 @@ When you're ready, blow up the rock at the station with Bombette to start Chapte
 ***
 ## **Chapter 2**
 
+**ENEMIES TO TATTLE: 11**
+
+**ACHIEVEMENTS OBTAINABLE: 7**
+***
 > **STORY**
 
 ![](https://media.retroachievements.org/Badge/86077.png) **Turtle Mail** (5)
@@ -302,7 +306,7 @@ Before entering the Ruins, stock up on 6 Thunder Bolts in the Outpost shop for t
 
 *Defeat Tutankoopa by harming him only with items (Tattle is ok to use)*
 
-One of the easier boss achievements. Use all the Thunder Bolts on Tutankoopa, while you tattle and attack the Chomp with Goombario. It is said that Tutankoopa damaging himself has caused trouble to players, locking them out of the achievement; retry the fight if it didn't pop  up, that's my suggestion.
+One of the easier boss achievements. Use all the Thunder Bolts on Tutankoopa, while you tattle and attack the Chomp with Goombario. It is said that Tutankoopa damaging himself has caused trouble to players, locking them out of the achievement; retry the fight if it didn't pop up, that's my suggestion.
 
 ***
 
@@ -313,5 +317,106 @@ One of the easier boss achievements. Use all the Thunder Bolts on Tutankoopa, wh
 *Free Mamar from the captivity of Tutankoopa and gain her power*
 
 Mamar's ability is one of the worst of the bunch, but it could still be useful in some situations.
+Not much to do in this post chapter, so let's get to Chapter 3!
+***
+## Chapter 3
+
+**ENEMIES TO TATTLE: 10**
+
+**ACHIEVEMENTS OBTAINABLE: 9**
+***
+
+> **STORY**
+
+![](https://media.retroachievements.org/Badge/86108.png)  **Super Jumpman Mario!** (5)
+
+*Get the Super Boots*
+
+AS SOON as you get the Super Boots, come back to Toad Town for a missable achievement:
+***
+
+> **MISSABLE**!
+
+![](https://media.retroachievements.org/Badge/359771.png) **Sorry, Bro!** (5)
+
+*After getting the Super Boots, go and find Luigi's secret diary BEFORE meeting Lady Bow*
+
+Before meeting Bow, get to Mario's house and you will see a panel in the room on the left:
+
+![enter image description here](https://64.media.tumblr.com/a88356bb1015ef8b47135e4ff9512784/d23283d34b43d685-80/s400x600/f236fa04631f4d786031ae4196ac9fa725d14918.gifv)
+
+Double jump on the panel to trigger the achievement.
+
+Since we're still in Toad Town, buy Speedy Spin badge and get the Quick Change from Merlon if you didn't already for a later achievement.
+***
+Return back to Boo's mansion:
+
+> **STORY**
+
+![](https://media.retroachievements.org/Badge/86078.png) **Frightful Woman** (5)
+
+*Have Bow join your party*
+ 
+***
+ ![](https://media.retroachievements.org/Badge/359765.png)  **Old School House Party** (1)
+ 
+*Become 8-Bit Mario in Boo's Mansion*
+
+In the right room on the first floor, you will find a vase. Enter in it and you will turn 8-Bit.
+
+![Secrets and Unlockables - Paper Mario 64 Walkthrough](https://mariopartylegacy.com/wp-content/uploads/2022/01/paper-mario-64-guide-walkthrough-539.jpg)
+
+***
+ ![](https://media.retroachievements.org/Badge/359779.png) **Mild Shock** (5)
+
+*Use a Thunder Rage from a 'Mystery?' item (Cannot use Double or Triple dip)*
+
+After you get Bow buy some Mysteries from the boo shop and save your game. Reload and repeat on a random Forest enemy until you get it.
+
+Onto Blubba's castle.
+
+***
+![](https://media.retroachievements.org/Badge/91675.png) **Afraid of Ghosts** (4)
+
+*Get to the chest without using Bow or Lakilester at Tubba Blubba's Castle spikes room*
+
+Impossible to do without Speedy Spin badge. This is tricky, but with some practice you're gonna get it. Video for reference: https://www.youtube.com/watch?v=ifPlp4Y74K4
+
+For the upcoming boss fight, equip Mega Rush, Quick Change, set Goombario as your partner and get to Peril in the cave before Tubba's Heart.
+***
+
+> **MISSABLE!**
+> 
+![](https://media.retroachievements.org/Badge/359775.png ) **Sheer Heart Attack** (10)
+
+*Defeat Tubba Blubba's Heart in 4 turns or less*
+
+Unlike before, it's easier to do both the tattle and the strategy for the boss in one go.
+Here's the plan for each of the 3 turns:
+
+1. While in peril, tattle Tubba's Heart with Goombario. With Mario switch the partner to Bow and attack with Power Bounce. Get 6 bounces (6+5+4+3+2+1 =21 damage).
+2. Do a jump attack with Mario for 12 damage while Tubba's Heart is charging for the next attack. Use Outta Sight with Bow.
+3. After the Heart's attack, do another jump for 12 damage, and the fight will end. The boss has 50 HP but after dealing 45 damage the fight will end either way.
+
+***
+
+> **STORY**
+
+![](https://media.retroachievements.org/Badge/86098.png) **The Life of a Scholar** (5)
+
+*Free Skolar from the captivity of Tubba Blubba and his Boos and gain his power*
+
+Star Storm is actually pretty decent. For 2 SP it does 7 damage to every enemy. Useful in some boss fights and situations where you're out of FP.
+
+Let's get back to Toad Town.
+
+***
+If you've been keeping up with the Koopa Koot favors, after Chapter 3, you can get the Gold Credit, which means you can now do this achievement:
+
+![](https://media.retroachievements.org/Badge/85936.png) **Jackpot** (10) 
+
+*Won a total of 250 coins or more in the Smash Attack Minigame*
+
+RNG, but not that bad. Fortunately you don't have to earn 250 coins in one go, but in total, so you should be able to get this with some patience.
 
 
