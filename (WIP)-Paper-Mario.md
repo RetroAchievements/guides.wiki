@@ -4,15 +4,16 @@
 Welcome to the achievement guide for Paper Mario! This is a really lenghty but fun set and 
 I hope this guide will help you master this game.
 # 1) Overview
-**Set difficulty: 7/10** a lot of collectables and some missables
 
-**Minimum numbers of playthroughs needed: 1**
+**Set difficulty** | **7/10: lots of collectables and some missables**
 
-**Number of missable achievements: 18**
+**Minimum numbers of playthroughs needed:**         |  **1**    
 
-**Does difficulty affect achievements: No difficulty**
+**Number of missable achievements**:| **18**
 
-**Hardest achievement of the set: [Encyclopedia](https://retroachievements.org/achievement/79592)** (50)
+**Does difficulty affect achievements:** | **No difficulty**
+
+**Hardest achievement of the set:** | **[Encyclopedia](https://retroachievements.org/achievement/79592)** (50)
 
 
 Most of the missable achievements are about defeating chapter bosses in some unique way, collectables or specific story events such as the "[**Why Spike?**](https://retroachievements.org/achievement/79707)"
@@ -422,8 +423,13 @@ If you've been keeping up with the Koopa Koot favors, after Chapter 3, you can g
 RNG, but not that bad. Fortunately you don't have to earn 250 coins in one go, but in total, so you should be able to get this with some patience.
 
 
-Moving on!
+Moving on the next Chapter!
 ***
 
 
 
+**Set difficulty: 7/10**, a lot of collectibles and some missables
+**Minimum numbers of playthroughs needed: 1**
+**Number of missable achievements: 17/Technically 19 (Will explain later)**
+**Does difficulty affect achievements: No difficulty**
+**Hardest achievement of the set: [Encyclopedia](https://retroachievements.org/achievement/79592)** (50)
