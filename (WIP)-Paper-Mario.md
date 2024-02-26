@@ -9,7 +9,7 @@ I hope this guide will help you master this game.
 
 **Minimum numbers of playthroughs needed:**         |  **1**    
 
-**Number of missable achievements**:| **18**
+**Number of missable achievements**:| **19**
 
 **Does difficulty affect achievements:** | **No difficulty**
 
@@ -66,12 +66,15 @@ This one isn't too bad as you also get some good items and badges from some of t
 
 As the description says, **you need to pick up the item** in order to trigger the counter.
 ***
+>**MISSABLE!**
 
 ![](https://media.retroachievements.org/Badge/86121.png) **First Class Scout** (5),![](https://media.retroachievements.org/Badge/86122.png) **Star Scout** (10) ,![](https://media.retroachievements.org/Badge/86123.png) **Life Scout** (10) and ![](https://media.retroachievements.org/Badge/86124.png) **Eagle Scout** (25)
 
 *Obtain 20, 40, 60 and all of the 80 Badges*
 
-This will take a lot of time and you will get them all going on in the story. Contrary to popular belief, Eagle Scout is not missable, because you can obtain the badges Peach has missed during the interludes with Mario during Chapter 8. List of all the badges: https://mariopartylegacy.com/guides/paper-mario-64/badge-list-and-locations/
+This will take a lot of time and you will get them all going on in the story. Like others have said, if you pick up any of the Peach badges and don't put them in the chest after the Chapter 6 intermission, you will miss out on them. Either put them in the chest or don't pick them up and wait for Chapter 8. 
+
+List of all the badges: https://mariopartylegacy.com/guides/paper-mario-64/badge-list-and-locations/
 ***
 ![](https://media.retroachievements.org/Badge/85929.png) **Kitchen Nightmare** (50)
 
@@ -507,5 +510,128 @@ This one is not hard at all as some people did this achievement without knowing 
 
 Chill Out is particularly useful, as it decreases the enemy's attack power. Good against bosses like Kent C. Koopa, Lava Piranha, and Crystal King. 
 
+Buckle up for Chapter 5!
+***
+**ACHIEVEMENTS OBTAINABLE: 11**
+
+**ENEMIES TO TATTLE: 13**
+
+## Chapter 5
+
+The first achievements you can obtain at this point are when you are about to enter Mt. Lavalava. With the **Ultra Stone** Raphael gave you, you can obtain any of the following achievements:
+
+![](https://cdn.discordapp.com/attachments/1170467659964493894/1211323455069356033/image.png?ex=65edc7e0&is=65db52e0&hm=11e46b253e2a01c6aa853f653d098dfd69cfec59aa01f6ecaa7292a75c916453&)
+(Watt is not listed among these for some reason but it's part of the list)
+
+In this chapter you can power up to Ultra rank around 2 partners (5 if you to backtrack after defeating Lava Piranha).
+
+This is a list to keep track of all the Super Blocks: https://mariopartylegacy.com/guides/paper-mario-64/super-block-locations/
+***
+After speaking with Raphael, head to Mt. Lavalava.
+
+> **STORY**
+
+![](https://media.retroachievements.org/Badge/86107.png) **Ultra Hammer Bro** (5)
+
+*Get the Ultra Hammer*
+
+You find this on the room to the left all the way down.
+
+![](https://mariopartylegacy.com/wp-content/uploads/2021/12/paper-mario-64-guide-walkthrough-243-275x190.jpg)
+***
+
+![](https://media.retroachievements.org/Badge/85930.png) **Rolling in the Deep** (3)
+
+*Destroy all spinning flames at Mt. Lavalava*
+
+This is a fun one. You need to jump  over the fire bars until they are gone, kind of like in a game of jump the rope. As you jump more and more their speed will increase making it harder to time. Destroy all 5 of them and you will get the achievement. 
+
+For this boss achievement, be sure to stack up on at least 2 Whacka's Bumps, equip Ice Power, Double Dip and Quick Change. Set Goombario as your partner and get 2 Thunder Rages (15 coins at the Yoshi shop).
+***
+> **MISSABLE!**
+
+![](https://media.retroachievements.org/Badge/359776.png) **Hot Footed Hero** (10)
+
+*Defeat Lava Piranha without using Sushie, the Snowman Doll, or the Fire Shield Badge*
+
+As you may have noticed from the description, Ice Power is NOT banned. It is extremely useful for the 2nd phase of the boss fight when they all become on fire. With a good strategy this is manageable. 
+
+Start the fight by tattling one of the Lava Buds with Goombario then do a Thunder Rage double dip with Mario to defeat both.
+
+Next turn tattle Lava Piranha, and with Mario damage him by doing Power Bounces.
+Heal with a Whacka's Bump if needed before the next phase, and charge Goombario a couple times.
+
+In phase 2, use a jump combo Ice Power on Lava Piranha to remove the fire, and do charged headbonk/multibonk with Goombario on it. Your main priority with Mario is doing jump combos/Power Bounces on Lava Piranha to stun him so he can't attack.
+Lava Buds are going to shoot little red things called Petit Piranhas, TATTLE THEM. After that you can switch out Goombario for Bow/Watt.
+A jump ice power combo on either Lava Buds is going to defeat them, but they will recover soon after. Use Chill Out or equip Damage Dodge before the fight if you're having trouble with them dealing too much damage. Use Whacka's Bump when necessary. Good Luck!
+
+***
+In the Peach intermission:
+
+Make sure you deposit the badges you picked up either now or in the next intermission, otherwise you won't be able to get the Eagle Scout achievement.
+
+![64th Trivia Quiz-Off - Super Mario Wiki, the Mario encyclopedia](https://mario.wiki.gallery/images/b/bf/PM_64th_Trivia_Quiz-Off.png)
+
+> **MISSABLE!**
+
+![](https://media.retroachievements.org/Badge/359772.png) **Survery Says...!** (3)
+
+*Answer all of the questions correctly in the 64th Trivia Quiz-Off*
+
+For this one mash a before the question to make sure someone doesn't respond before you. I've written all the answers in A B or C:
+
+1. B
+2. A
+3. C
+4. A
+5. C
+6. A
+7. B
+8. B
+9. A
+10. A 
+
+Responding correctly to everything will grant you a Jammin' Jelly and the achievement.
+***
+When you're back to control Mario, make sure you got 8 spaces left for coconuts, 7 for Jr. Troopa and 1 for the side quest. Get a coconut by smashing any tree.
+
+***
+Back in Toad Town:
+
+> **MISSABLE!**
+
+![](https://media.retroachievements.org/Badge/359773.png) **That Guy Got Hit in the Head With a Coconut!** (10)
+
+*Defeat Jr. Troopa (chapter 5) after returning to Toad Town from Yoshi's Village with only coconuts*
+
+Very funny cheevo, enter the fight with Goombario to tattle and just spam coconuts.
+***
+![](https://media.retroachievements.org/Badge/85935.png) **99.7 FM** (5)
+
+*Get the last reward from the Trading Event Toad*
+
+This is a side quest you can do. The last reward can be obtained in Chapter 5.
+To trigger this, go in Koopa Village and enter the house of the Koopa with the radio. Interact with it 3 times to trigger the Information Station. This will mention various reward for anyone who brings said items to this pink Toad.
+
+1. Bring a Koopa Leaf (from the Koopa Village bush) in the Toad Town main gate.
+2. Bring a Nutty Cake (cook a Goomnut) to the Dry Dry Ruins entrance. If you have trouble finding it here's a map: (D7 is the Outpost start and A3 is the ruins)
+
+
+![Dry Dry Desert Map from Kellye_Marie - hosted by Neoseeker](https://cdn.staticneo.com/mg/2020/07/paper_mario_64_dry_dry_desert_mapMdvEq_display.png)
+
+3. Bring the extra coconut from the Island to Club 64. 
+
+
+In case you missed a Magical Seed for Chapter 6:
+
+Toad Town - 1 screen south of the flower garden 
+
+Mt. Rugged - 1 screen west of Buzzar. Before the hill that leads to the top area, head right and use Parakarry to get to another area where the Bub-ulb is.  
+
+Forever Forest - ![](https://shrines.rpgclassics.com/n64/papermario/images/maps/foreverforest.gif)  
+
+Lavalava Island - After you beat the volcano, the chest for the treasure of the volcano, the Volcano Vase, appears where you found Sushi. Give Kolorado the Volcano Vase for a seed.
+
+Onto Chapter 6!
 
 
