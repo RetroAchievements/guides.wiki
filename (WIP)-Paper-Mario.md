@@ -521,8 +521,8 @@ Buckle up for Chapter 5!
 
 The first achievements you can obtain at this point are when you are about to enter Mt. Lavalava. With the **Ultra Stone** Raphael gave you, you can obtain any of the following achievements:
 
-![](https://cdn.discordapp.com/attachments/1170467659964493894/1211323455069356033/image.png?ex=65edc7e0&is=65db52e0&hm=11e46b253e2a01c6aa853f653d098dfd69cfec59aa01f6ecaa7292a75c916453&)
-(Watt is not listed among these for some reason but it's part of the list)
+![](https://cdn.discordapp.com/attachments/1170467659964493894/1211735490345042041/image.png?ex=65ef479d&is=65dcd29d&hm=354d6c530ec9e46623dec1db16d27c8245a41210949f5c96c5ef64fe55fc85b8&)
+
 
 In this chapter you can power up to Ultra rank around 2 partners (5 if you to backtrack after defeating Lava Piranha).
 
