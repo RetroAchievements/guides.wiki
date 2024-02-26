@@ -512,11 +512,12 @@ Chill Out is particularly useful, as it decreases the enemy's attack power. Good
 
 Buckle up for Chapter 5!
 ***
+
+## Chapter 5
+
 **ACHIEVEMENTS OBTAINABLE: 11**
 
 **ENEMIES TO TATTLE: 13**
-
-## Chapter 5
 
 The first achievements you can obtain at this point are when you are about to enter Mt. Lavalava. With the **Ultra Stone** Raphael gave you, you can obtain any of the following achievements:
 
