@@ -396,7 +396,7 @@ _Earn more than 874,300 points legitimately before the end of the game_
 
 * The achievement is in reference to the definitely legitimate Donkey Kong world record, set by Billy Mitchell, Video Game Player of the Century, and possibly the best gamer in existence forever.
 
-**Edit: I inaccurately wrote that the boss refights were worth zero points. Thanks to [Outridecrisis](https://retroachievements.org/user/outridecrisis) for messaging me with the correct values.**
+> **Edit: I inaccurately wrote that the boss refights were worth zero points. Thanks to [Outridecrisis](https://retroachievements.org/user/outridecrisis) for messaging me with the correct values.**
 
 ***
 
