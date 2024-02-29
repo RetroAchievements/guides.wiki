@@ -382,9 +382,21 @@ _Earn the top spot on the hi-score table by earning more than 100,000 points bef
 
 _Earn more than 874,300 points legitimately before the end of the game_
 
-* Your in-game score must exceed 874,300 no later than when defeating Valarys. Your end game score tally does not count. If you spend any points in the shop before then, those spent points won't count towards the achievement. Valarys is worth 200k, so your score needs to be at least 674,301 before going to Valarys' Fortress. The Vampire and Mage refights don't give any points.
+* Your in-game score must exceed 874,300 no later than when defeating Valarys. Your end game score tally does not count. If you spend any points in the shop before then, those spent points won't count towards the achievement.
+
+* If you finish all quests, you'll need to farm 24,301 before going to Valarys' Fortress. Once in the fortress, you cannot leave. Any extra points that you may need should be farmed in the Power Core. Skeletons give 250 and Mimics give 1,000.
+
+* Boss/quest reward values:
+
+||||| 
+| :---: | :---: | :---: | :---: |
+|**Graveyard - 50k**|**Vampire - 50k**|**Trial Dungeon - 50k**|**Ruins - 50k**|
+|**Volcano - 100k**|**Sealed Dungeon - 50k**|**Lost Castle - 150k**|**Fairy Grove - 50k**|
+|**Vampire 2 - 50k**|**Evil Mage 2 - 50k**|**Valarys - 200k**| **Total - 850k**|
 
 * The achievement is in reference to the definitely legitimate Donkey Kong world record, set by Billy Mitchell, Video Game Player of the Century, and possibly the best gamer in existence forever.
+
+**Edit: I inaccurately wrote that the boss refights were worth zero points. Thanks to [Outridecrisis](https://retroachievements.org/user/outridecrisis) for messaging me with the correct values.**
 
 ***
 
