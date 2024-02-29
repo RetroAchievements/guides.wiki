@@ -224,7 +224,7 @@ _Defeat the Eel boss and obtain the Fairy in the Lost Castle_
 
 _Defeat the Eel boss without taking damage on Hard difficulty or higher_
 
-* The Sword of Light is best for this since it can shoot quickly. Your shields can't prevent damage like the Dragon Shield does on the Dragon and Mage. You'll want to back away from the water, shoot a couple times when it comes up, and strafe to avoid the electricity it shoots. It will shoot twice each time, unless you hit it while it's shooting. If so, it will shoot another two.
+* The Sword of Light is best for this since it can shoot quickly. Your shields can't prevent damage like the Dragon Shield does on the Mad Dragon and Mage. You'll want to back away from the water, shoot a couple times when it comes up, and strafe to avoid the electricity it shoots. It will shoot twice each time, unless you hit it while it's shooting. If so, it will shoot another two.
 
 * As with the other damageless fights, you must enter the room in order for the achievement to prime, and it will unprime if you load a save file, so save **before** entering the boss room and not during the fight.
 
@@ -243,7 +243,7 @@ _Obtain the Fairy from the Fairy Grove_
 
 _"Hey, that's not yours! Leave that stuff alone!" - Varalys, probably_
 
-* After you defeat the Vampire, equip the Spectacles in the next hallway. It will cause two doorways to open up with chests inside. Unlike with the Ruins, these hallways can't be accessed without wearing the Spectacles.
+* After you defeat the Vampire refight, equip the Spectacles in the next hallway. It will cause two doorways to open up with chests inside. Unlike with the Ruins, these hallways can't be accessed without wearing the Spectacles.
 
 ***
 
@@ -271,6 +271,8 @@ _Defeat Varalys without taking damage on Hard difficulty or higher_
     * Laughing: Not an attack, just some arrogance. It's good for getting in a few free hits before he moves again.
 
 * If you have all three gemstones, you'll be able to see him moving around the room. If not, he'll teleport each time he moves, similar to the Vampire. He's a huge pain to track when you can't see him, so save yourself the headache and collect the three stones.
+
+* If you're wearing a Stone of Fighter, the Sword of Light will shoot three projectiles instead of one, making the fight much shorter.
 
 * As with the other damageless fights, you must enter the room in order for the achievement to prime, and it will unprime if you load a save file, so save **before** entering the boss room and not during the fight.
 
