@@ -25,7 +25,7 @@ guide.
 
 ### [Virtual Hydlide Information Guide](https://docs.google.com/document/d/1oGy78nvTUnASmYIBs0UDbFk8AOQW6YOnm12f0UBxeGQ/edit)
 
-**Note: I don't maintain the general information guide nor have any claim to it. If you have any questions regarding any of the information within, please direct them towards the guide's creator. He can be reached via the [RA website](https://retroachievements.org/user/mechalink).**
+> **Note: I don't maintain the general information guide nor have any claim to it. If you have any questions regarding any of the information within, please direct them towards the guide's creator. He can be reached via the [RA website](https://retroachievements.org/user/mechalink).**
 
 ***
 
@@ -198,7 +198,7 @@ _Defeat the Evil Mage in the Sealed Dungeon while poisoned the entire time (must
     * Use a Poison Herb<br>
     * Use a Poison Potion
 
-**Thank you to Mechalink for noticing the incorrect information about the poison barrier spawns on Easy.**
+> **Edit: Thank you to Mechalink for noticing the incorrect information about the poison barrier spawns on Easy.**
 
 ***
 
@@ -421,7 +421,7 @@ _In one session, start a game with the set seed RETROACHEV on any difficulty and
 
 * Below are maps of each area for the seed and their item locations are marked. It's up to you to decide what you think is important to grab for your adventure!
 
-**Note: The maps were made for the Easy difficulty. They may not be accurate on Normal or Hard! If a section of map is not included, it's because there were no items in that section! The maps were made with the expectation of playing the game in the intended order!**
+> **Note: The maps were made for the Easy difficulty. They may not be accurate on Normal or Hard! If a section of map is not included, it's because there were no items in that section! The maps were made with the expectation of playing the game in the intended order!**
 
 ### [Overworld Map](https://imgur.com/a/M2bkKbi)<br>
 ### [Graveyard (quest #1)](https://imgur.com/a/GcEY6fp)<br>
