@@ -18,6 +18,29 @@ Your goal is to clear the stage by defetaing your enemies by touching them when 
 You can stun the enemy by punching them or by throwing a Zook at them. When you touch stunned enemy, they will vanish – and when zooks were stunning them, will leave an expanding circle of stars, which touching enemies will do the same to them. The more Zooks will be stunning the same enemy, the bigger radius that circle will have, which rise chances to make a solid combo.
 To have a Zook with you, you need just to touch one and then it will start following you, until you throw them.
 
+### Items
+
+| Icon | Value |
+| --- | --- |
+| ![image](https://github.com/RetroAchievements/guides/assets/26091129/4a282fa0-5131-4947-86dd-54a7b730afd6) | 2000 points |
+| ![image](https://github.com/RetroAchievements/guides/assets/26091129/ca2f9e76-1a37-46a8-944e-ad08f23437a8) | 3000 points |
+| ![image](https://github.com/RetroAchievements/guides/assets/26091129/a0756d7b-cc8c-4052-8f35-2f5d3ca272ff) | 4000 points |
+| ![image](https://github.com/RetroAchievements/guides/assets/26091129/a88556ef-3f14-4658-b9b4-414d9c238cc2) | 5000 points |
+| ![image](https://github.com/RetroAchievements/guides/assets/26091129/1108f0e9-4ea1-4bf7-a9ef-1a7c613ff3c1) | 6000 points |
+| ![image](https://github.com/RetroAchievements/guides/assets/26091129/180d1f28-b2dc-4697-9334-2768eb00ee12) | 7000 points |
+| ![image](https://github.com/RetroAchievements/guides/assets/26091129/236f323b-d659-4841-85d0-f89d43db59db) | 8000 points |
+| ![image](https://github.com/RetroAchievements/guides/assets/26091129/93d6ef19-2c4d-4dd4-abf8-4eb260730c33) | 9000 points |
+
+### Power Ups
+
+| Icon | Description |
+| --- | --- |
+| ![image](https://github.com/RetroAchievements/guides/assets/26091129/da7e16ee-ae1a-49ce-ad1b-771390a50054) | Increases the speed of Zupapa. Gives 2000 points when collected. |
+| ![image](https://github.com/RetroAchievements/guides/assets/26091129/6b5b951f-f255-4f63-acaf-78b2382a16f8) | Available to toss bunches of Zooks at a time. Gives 2000 points when collected. |
+| ![image](https://github.com/RetroAchievements/guides/assets/26091129/2368f6a0-6acd-4afd-b170-301894623804) | Adds points to your score whenever Zupapa jumps. Gives 2000 points when collected. |
+| ![image](https://github.com/RetroAchievements/guides/assets/26091129/84b549eb-16a8-49ce-9d0b-d11c26d169e6) | Add points to your score whenever Zupapa attacks. Gives 2000 points when collected. |
+| ![image](https://github.com/RetroAchievements/guides/assets/26091129/75e684db-c20e-40ab-b2eb-6d28e64e820e) | Doubles the score of all Score Items. Gives 2000 points when collected. |
+
 ### Additional Lives
 * After perfect bonus stage
 * After 1 million points
