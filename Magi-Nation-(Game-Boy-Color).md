@@ -1,4 +1,4 @@
-# Magi-Nation Achievement Guide
+![Magi-Nation Achievement Guide](https://github.com/GauChoob/magination-rascript/blob/main/guide/Banner.png?raw=true)
 
 # 1) Synopsis
 
