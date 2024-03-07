@@ -39,7 +39,7 @@ Here are the steps you must take to complete the Ormagon Quest:
 1. Head back to the Underneath Caverns to the wall of fungus. Use Fungicide to destroy the wall and enter the secret room.
 1. Use the Hollow Stool in the middle of the room to encounter Ormagon. Quest complete!
 
-# 4) Achievement Guide
+# 5) Achievement Guide
 
 ![](https://media.retroachievements.org/Badge/459087.png) [Great Furok [m] (5)]()   
 _Obtain a Great Furok by almost escaping the Tavel Gorge caves._
