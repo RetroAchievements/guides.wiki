@@ -21,7 +21,7 @@ This guide goes through all the achievements that are not automatically unlocked
 * There are two different endings based on whether Orwin was cured. You can wait to cure Orwin until the end of the game, allowing you to quickly unlock both endings without having to restart the entire game.
 
 # 4) Ormagon Quest
-The Ormagon Quest was a secret quest that was supposed to only be revealed in the sequel of the game, Keeper's Quest. However, the sequel was never officially released! The steps to encounter Ormagon were discovered by users in 2001. At this point in time, it is not clear how exactly this happened, but we suspect that the developers had a role in leaking some key details to help the fanbase.
+Ormagon is the strongest dream creature in the game. The Ormagon Quest was a secret quest to obtain Ormagon that was supposed to only be revealed in the sequel of the game, Keeper's Quest. However, the sequel was never officially released! The steps to encounter Ormagon were discovered by users in 2001. At this point in time, it is not clear how exactly this happened, but we suspect that the developers had a role in leaking some key details to help the fanbase.
 
 Here are the steps you must take to complete the Ormagon Quest:
 1. Shortly after completing the second Shadow Geyser, you will end up waking up in Wence's house. Before going to talk to Gia, you must go to the town in the Underneath and talk to the hunter to learn about Ormagon.
@@ -29,6 +29,7 @@ Here are the steps you must take to complete the Ormagon Quest:
 1. In the Orothe Tunnels, you must find some Algae and leave the tunnels WITHOUT getting Agadon's Boots.
 1. Take the ferry back and give the Algae to the hunter who is now located in the Abandoned Tower in the Underneath.
 1. After getting Agadon's Boots, before completing the third Shadow Geyser, you must head to the Underneath and go to the Training Grounds. Yaki will be gone to the Cald, and so you will be able to enter the training equipment door and get some Fungicide. To open this door, you must run counter-clockwise around the statue exactly 5 times and then interact with the empty eye. Note that at this point you can unlock one achievement by closing the door (Gentleman Thief).
+![Training Grounds](https://github.com/GauChoob/magination-rascript/blob/main/guide/Vash%20cropped.png?raw=true)
 1. Do NOT cure Orwin until the end of the guide, as Orwin will prevent you from completing the quest.
 1. When you get to Oscent Mar, before exploring the Underwater Ruins, buy a Specimen Jar and bring it to the Underneath.
 1. In the Underneath Caverns outside of Gruk's Mushroom Farm, you will find a trail of fungus leading to a wall. Interact with the wall to put some fungus into the Specimen Jar.
