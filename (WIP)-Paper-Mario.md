@@ -635,4 +635,107 @@ Lavalava Island - After you beat the volcano, the chest for the treasure of the 
 
 Onto Chapter 6!
 
+***
+## Chapter 6
 
+There's three Super Blocks in this chapter so you can get another 3 of the power up achievements.
+***
+> **MISSABLE!**
+
+![](https://media.retroachievements.org/Badge/86072.png) **Why Spike?** (1)
+
+*Don't forgive Lakilester*
+
+After defeating Lakilester, simply choose Don't Forgive after the fight.
+
+>**STORY**
+
+![](https://media.retroachievements.org/Badge/86081.png) **Riding the Cool Breeze** (5) 
+
+*Have Lakilester join your party*
+***
+Now that you got Lakilester, it's time to backtrack to Toad Town Sewers to get the Ultra Boots.
+
+![](https://media.retroachievements.org/Badge/86109.png) **Ultra Jumpman Mario!** (5)
+
+*Get the Ultra Boots*
+
+![Paper Mario Clip: The Ultra Boots! - YouTube](https://i.ytimg.com/vi/EzKinvRmO80/hqdefault.jpg)
+
+Go back to Flower Fields after getting the Super Block.
+***
+![](https://media.retroachievements.org/Badge/359767.png) **Dayzee'd and Confused** (5)
+
+*Defeat an Amazy Dayzee*
+
+Now is a good time to talk about Amazy Dayzees: they're the best SP farm of the game, as you can get to max level in around a hour.
+
+You can find them in the south-east area of the Flower Fields, here:
+
+![](https://cdn.discordapp.com/attachments/1170467659964493894/1214981320984236102/image.png?ex=65fb1688&is=65e8a188&hm=e35a50672e3979dfcbe465ad7dd953c7495b3fca65f2930fe798024e2514e29d&)
+
+They are quite easy to defeat:
+
+First equip Mega Rush and Power Plus, then lower your hp to 1 with the vines on the left. Once done do a first strike to it, a Mega Rush boosted jump combo will do just enough damage to defeat the Amazy Dayzee. If you don't do enough damage with a jump combo or didn't do the first strike, do a Power Bounce.
+
+This is a really effective way to level up and eventually, if you want, get the four level related achievements.
+
+![](https://media.retroachievements.org/Badge/86095.png)  **Max Power!** (25), ![](https://media.retroachievements.org/Badge/86092.png) **All Beefed Up** (10), ![](https://media.retroachievements.org/Badge/86094.png) **Flower Power!** (10) and 
+![](https://media.retroachievements.org/Badge/86093.png) **Badge Points** (10)
+
+*Max out your HP, FP, BP and Level*
+***
+With your level at max and with the Ultra Boots, you can try tackling two bosses, considered to be some of the toughest of the game.
+
+> **MISSABLE!**
+
+![](https://media.retroachievements.org/Badge/86125.png) **Hard Shelled Bully** (10) and ![](https://media.retroachievements.org/Badge/359778.png) **No Sleep for Ol' Four Eyes** (10)
+
+*Defeat Kent C. Koopa/Defeat Kent C. Koopa without using any status effect*
+
+A good strategy for defeating Kent C. without putting him to sleep, his by doing as much damage as possible with D-Down Jump (powered by **Power Plus and All or Nothing**), then attack its tail with Parakarry's Shell Shot or Bombette's Bomb. Repeat for some turns and make sure to heal if health is low, although if you maxed your HP and equipped some defense badges you should be good.
+***
+Back on Flower Fields, grab the S. Jump Charge on the sky once you're done with the backtracking of the flowers storyline. 
+
+![Badge List and Locations - Paper Mario 64 Walkthrough](https://mariopartylegacy.com/wp-content/uploads/2021/12/paper-mario-64-guide-walkthrough-316.jpg)
+
+Return to Toad Town:
+
+![](https://media.retroachievements.org/Badge/86117.png) **Graduate** (25)
+
+*Prove yourself worthy to have your Diploma*
+
+In other words beat the final form of the master. Now that you have got tons of HP and FP, the Ultra Boots and S. Jump Charge, this fight becomes a piece of cake. I reccomend starting with Goombario then switch to Watt, to charge Mario or attack for 5 damage.
+With Mario simply charge yourself a lot, debuff the Master's damage if you need and Power Bounce him to hell. This strategy works for each of his phases.
+***
+>**MISSABLE!**
+
+![](https://media.retroachievements.org/Badge/359777.png) **Off Cloud Nine** (10)
+
+*Defeat Huff N. Puff without the use of Bow or Lakilester*
+
+The same strategy you used for the Master can be used for Huff N Puff. Simply tattle with Goombario without switching to either Bow or Lakilester, meanwhile super charge and Power Bounce with Mario.
+
+***
+As Peach, there's the last achievement with her:
+
+> **MISSABLE**!
+
+![](https://media.retroachievements.org/Badge/359781.png) **Quite the New Look** (1)
+
+*As Peach, disguise yourself as an enemy and look at the mirror in her room*
+
+Very straightforward. With the parasol you got from the Trivia Quiz-off, disguise as a Koopatrol and go back to your room. Interact with the mirror to trigger the achievement.
+
+Don't forget to also put the badges in the chest if you have picked them up, this is your last chance.
+***
+>**STORY**
+
+![](https://media.retroachievements.org/Badge/86101.png) **The Book Worm** (5)
+
+*Free Klevar from the captivity of Huff N. Puff and gain his power*
+***
+Not a lot to do left here so go talk to Merlon and then follow the Ninji to the pipe leading to Shiver City to begin Chapter 7.
+
+***
+## Chapter 7
