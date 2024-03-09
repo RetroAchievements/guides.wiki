@@ -18,6 +18,7 @@ This guide goes through all the achievements that are not automatically unlocked
 # 3) Warnings
 * If you would like to encounter Ormagon, follow an Ormagon guide from early on. Remember not to cure Orwin until after reaching the end of the quest.
 * If you do not return Ashgar's key before defeating the Cald Shadow Geyser, you will no longer be able to forge Cald dream creatures and nobody in the Cald will want to talk to you.
+* You will be forced to leave the Shadowhold when you look down the pier, so avoid doing so until you have finished exploring.
 * There are two different endings based on whether Orwin was cured. You can wait to cure Orwin until the end of the game, allowing you to quickly unlock both endings without having to restart the entire game.
 
 # 4) Ormagon Quest
@@ -59,14 +60,14 @@ After visiting the Seer, go back to his house a second time and open the chest.
 ![](https://media.retroachievements.org/Badge/459094.png) [Flash Tony (25)](https://retroachievements.org/achievement/)   
 _Beat Avoid the Agovos in under 7.4 seconds._
 
-The minigame unlocks in Vash Naroom after beating the first Shadow Geyser. Taking the left path is faster than the right as the distance is shorter.
+The minigame unlocks in Vash Naroom after beating the first Shadow Geyser.
 
 ***
 
 ![](https://media.retroachievements.org/Badge/459097.png) [Brub Elite (25)](https://retroachievements.org/achievement/)   
 _Score at least 60 points in Scrub the Brub._
 
-The brubs spawn from left to right, each column having a 50% chance of spawning a brub. When any brub is squished, the spawner immediately restarts from the left side, potentially skipping the middle or right column. Therefore, the best strategy is to stand in the middle and focus on the left and middle column.
+This game can be played in the Underneath or in the Cald. The brubs spawn from left to right, each column having a 50% chance of spawning a brub, of which 75% will be blue and 25% red. When any brub is squished, the spawner immediately restarts from the left side, potentially skipping the middle or right column.
 
 ***
 
@@ -94,7 +95,7 @@ You must obtain Wence's arrow from the Underneath to be able to play this miniga
 ![](https://media.retroachievements.org/Badge/459104.png) [Have Some Flame (5)](https://retroachievements.org/achievement/)   
 _Obtain Fireball in the Cald._
 
-A secret passage exists on the pathway to the Ferry in the Cald. By running around in front of one of the paintings on the wall, the painting will swallow you and bring you into the secret passage. You must then find a hidden switch to open a door in the secret passage.
+A secret passage exists on the pathway to the Ferry in the Cald. By running around in front of a specific one of the paintings on the wall, the painting will swallow you and bring you into the secret passage. You must then find a hidden switch to open a door in the secret passage.
 
 ***
 
@@ -108,7 +109,7 @@ Refuse to pay the Ferryman after going to Orothe. On your way back from Orothe, 
 ![](https://media.retroachievements.org/Badge/459107.png) [Skeleton Key [m] (5)](https://retroachievements.org/achievement/)   
 _Find the Channeled Gem using Ashgar's Key._
 
-The locked door is located in the river valley on the way to the Weave.
+The locked door is located in the Weave river valley.
 
 ***
 
@@ -143,7 +144,7 @@ Get the Cloud Frond from the Shadowhold and bring it to the Seer. Note that heal
 ![](https://media.retroachievements.org/Badge/459114.png) [Now THAT is a BIG Mushroom [m] (100)](https://retroachievements.org/achievement/)   
 _Encounter Ormagon._
 
-Follow the Ormagon quest.
+Complete the Ormagon Quest.
 
 ***
 
@@ -164,7 +165,7 @@ Instead of going back home after defeating Agram, try to head back 3 times. This
 ![](https://media.retroachievements.org/Badge/459128.png) [Simpsons Homage [m] (10)](https://retroachievements.org/achievement/)   
 _Do everything at the Naroom party before leaving._
 
-At the party, talk to Blu, Gruk, Ulk, Gogor, Pruitt, Salafy, Yaki, Eidon and Valkan. Help Evu via Poad, help Logan, and complete Orlon's and the Seer's challenges.
+At the party, talk to Blu, Pruitt, Salafy, Yaki, Eidon and Valkan. Help Evu via Poad, reunite Gruk, Ulk and Gogor, help Logan, and complete Orlon's and the Seer's challenges.
 
 ***
 
