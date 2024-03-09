@@ -13,7 +13,7 @@
 # 2) Introduction
 Magi-Nation is a well-received Game Boy Color game that had the flaw of being released late in the console's life cycle and so was not as well known as other big titles. It was developed in Seattle by a small team of developers that had many sleepless nights to meet deadlines to release the game on time. The current achievement set includes almost all of the hidden content in the game, including some secrets discovered as late as 2024!
 
-This guide goes through all the achievements that are not automatically unlocked in a normal playthrough, or that are not obvious from the achievement description. Generally, the achievements are in chronological order, and so if you try and obtain the achievements when they are next on the list, you should not miss them. Do not read the next two sections if you want to avoid spoilers!
+This guide goes through all the achievements that are not automatically unlocked in a normal playthrough, or that are not obvious from the achievement description. Generally, the achievements are in chronological order, and so if you try and obtain the achievements when they are next on the list, you should not miss them.
 
 # 3) Warnings
 * If you would like to encounter Ormagon, follow an Ormagon guide from early on. Remember not to cure Orwin until after reaching the end of the quest.
