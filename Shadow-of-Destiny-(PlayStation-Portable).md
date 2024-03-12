@@ -35,8 +35,6 @@ If the explanation here doesn't suffice feel free to search up some guides, here
 | :trophy: <b>Director's Cut: Trip for Two</b><br><i>a_Chapter6CompleteLove</i> | Any walkthrough/gameplay guide | Don't skip the cutscenes when choosing what movie you'll make with Oleg |
 | :trophy: <b>A Friend's Repentance</b><br><i>a_Chapter7Complete</i> | Any walkthrough/gameplay guide |
 | :trophy: <b>The whole picture... Or is it?</b><br><i>a_Chapter8Complete</i> | Any walkthrough/gameplay guide |
-| :trophy: <b>A Complimentary Dinner</b><br><i>a_FreeMeal</i> | 1. In chapter 1, save the bar from fire, by warning the barman in the past. Not by extinguishing the flames yourself. <br> 2. In chapter 5, head to the bar. The barman will remember you and gift you a free meal |
-| :trophy: <b>_title_</b><br><i>_a_templateID_</i> | _explanation_ |
 
 ### :gem: Branching paths
 | Title + ID (dev info) | Explanation & tips |
@@ -117,7 +115,7 @@ If the explanation here doesn't suffice feel free to search up some guides, here
 | :trophy: <b>Running Beyond the 90's... and 80's</b><br><i>a_RunningAcrossThe90s</i> | - From chapter 3 onward, you can encounter a jogging man running around the outskirts/the wall of Lebensbaum. Talk to him in the present as well as in the late 70's. <br> - This achievement must be unlocked before chapter 6, as in this chapter the younger version of the old man doesn't spawn anymore. <br> *- Measured achievement<sup>1</sup>* | |
 | :trophy: <b>a_GetExChapterOrnamentalEgg</b><br><i>The Philosopher's Wisdom</i> | - In the EX chapter, acquire the ornamental egg <br> 1. At start of chapter, head to the fortune teller <br> 2. head to Hugo outside burning bar once and pick to not help <br> 3. Go back to the performer to receive one last message |
 | :trophy: <b>Horologic Heritage</b><br><i>a_ShowPocketWatchToPhotographer</i> | - Show off your egg-shaped pocket watch to Oleg Franssens ancestor in 1902 <br> 1. In chapter 6, acquire the pocket watch, by co-directing a succesful movie <br> 2. Once you have the watch, head to 1902 <br> 3. Take the picture with the white dress at the Brum Estate <br> 4. Head back outside and use the pocket watch next to Oleg Franssen's ancestor <br> Steps 2-4 can also be completed in chapters 7 and 8 |
-| :trophy: <b>_title_</b><br><i>_a_templateID_</i> | _explanation_ | _unlockCriteria_ |
+| :trophy: <b>A Complimentary Dinner</b><br><i>a_FreeMeal</i> | 1. In chapter 1, save the bar from fire, by warning the barman in the past. Not by extinguishing the flames yourself. <br> 2. In chapter 5, head to the bar. The barman will remember you and gift you a free meal |
 
 ### :gem: Hidden cutscenes that lead to death
 | Title + ID (dev info) | Explanation & tips | 
@@ -128,7 +126,6 @@ If the explanation here doesn't suffice feel free to search up some guides, here
 | :trophy: <b>Fated to Plunge</b><br><i>a_RottenRope</i> | In chapter 7, try to save yourself with an old rope. It can be found in the tower. <br> You have to attach the rope the night before and then interact with it in the present. |
 | :trophy: <b>My my, so eager to die.</b><br><i>a_ExcuseMeMyMy</i> | In chapter 3, when meeting Homonculus for the first time at the Brum Musuem, chose to excuse yourself |
 | :trophy: <b>Time Ego Flop</b><br><i>a_TimeEgoFlop</i> | - In chapter 6, talk to Oleg in 1980 <br> 1. Pick time travel <br> 2. Pick world conquest <br> 3. Return to present |
-| :trophy: <b>_title_</b><br><i>_a_templateID_</i> | _explanation_ | _unlockCriteria_ |
 
 ## Footnotes
 #### *Measured achievement<sup>1</sup>*
