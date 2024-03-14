@@ -63,7 +63,7 @@ _Obtain the Amethyst from the Graveyard_
 
 _Obtain the Red Diamond from the Volcanic Caves_
 
-### ![gem-emerald](https://github.com/RetroAchievements/guides/assets/97459553/97317af9-5780-4b16-93bf-96fbc608028c) The Righteous Jimstones - Emerald
+### ![gem-emerald](https://github.com/RetroAchievements/guides/assets/97459553/97317af9-5780-4b16-93bf-96fbc608028c)<br> The Righteous Jimstones - Emerald
 
 _Obtain the Emerald from the Lost Castle_
 
@@ -97,8 +97,7 @@ _Defeat the Vampire in the Mansion without taking damage on Hard difficulty or h
 
 ***
 
-### 
-![vampire-penta](https://github.com/RetroAchievements/guides/assets/97459553/dab603ba-f683-4713-a235-0d860b4f4247)<br> Say Your Prayers
+### ![vampire-penta](https://github.com/RetroAchievements/guides/assets/97459553/dab603ba-f683-4713-a235-0d860b4f4247)<br> Say Your Prayers
 
 _Defeat the Vampire in the Mansion without the Crucifix equipped_
 
