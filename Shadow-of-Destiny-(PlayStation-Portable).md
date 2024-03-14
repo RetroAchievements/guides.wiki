@@ -174,7 +174,8 @@ If the explanation here doesn't suffice feel free to search up some guides, here
 | **Time Ego Flop**<br><sub><i>a_TimeEgoFlop</i></sub><br> <br>![Mastery badge icon](https://i.retroachievements.org/Badge/461703.png "Achievement badge icon") | - In chapter 6, talk to Oleg in 1980 <br><br> 1. Pick time travel <br> 2. Pick world conquest <br> 3. Return to present |
 
 
+#### Footnotes
 
-[^measured]: **Measured achievement**: This achievement has a measured flag. It will show the measurement popup on screen (e.g. 7/12). It will unlock the achievement once the measurement is maxed (e.g. 12/12). {#footnotes}
+[^measured]: **Measured achievement**: This achievement has a measured flag. It will show the measurement popup on screen (e.g. 7/12). It will unlock the achievement once the measurement is maxed (e.g. 12/12). 
 
 [^triggered]: **Triggered achievement**: This achievement has a triggered flag. It will show the triggered popup on screen, when all logic/comparisons are met. It will unlock the achievement once the criteria are met for the trigger.
