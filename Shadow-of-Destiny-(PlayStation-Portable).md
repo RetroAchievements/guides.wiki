@@ -4,6 +4,8 @@
 
 This guide explains how to unlock each achievement in the core set of the PSP version of Shadow of Destiny.
 
+This guide is a copy of the guide found on the achievement set developer's [github](https://github.com/QuentinBultinck/RetroAchievements/tree/main/RAscripts/PSP/ShadowOfDestiny "Shadow of Destiny (PSP) - Achievement Guide")
+
 #### Walkthroughs & Resources
 If the explanation here doesn't suffice feel free to search up some guides, here are a few helpful resources:
 
