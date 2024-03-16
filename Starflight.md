@@ -29,7 +29,7 @@ _Befriend an Elowan group._
 
 * When hailing, use a friendly posture. If they ask "have you eaten headfruit?", reply no.
 * If you have a Thrynn on your crew, have traded with the Thrynn recently, or have been friendly with the Thrynn recently, they will not be friendly towards you.
-> **Important:** If you destroy their home planet Elan for the achievement [The Nuclear Option](https://github.com/Cykette/starflight/wiki/Starflight-Guide#-the-nuclear-option), they will always be hostile towards you, so make sure you do this achievement beforehand.
+> **Important:** If you destroy their home planet Elan for the achievement [The Nuclear Option](https://github.com/RetroAchievements/guides/wiki/Starflight#-the-nuclear-option), they will always be hostile towards you, so make sure you do this achievement beforehand.
 
 ***
 
@@ -41,7 +41,7 @@ _Befriend a Thrynn fleet._
 * You can buy the Black Box from them if you have 30 Endurium+ to spare.
 * If you have an Elowan on your crew, or have been friendly with the Elowan recently, they will not be friendly towards you.
 
-> **Important:** If you destroy their home planet Thoss for the achievement [The Nuclear Option](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-nuclear-option), they will always be hostile towards you, so make sure you do this achievement beforehand.
+> **Important:** If you destroy their home planet Thoss for the achievement [The Nuclear Option](https://github.com/RetroAchievements/guides/wiki/Starflight#-the-nuclear-option), they will always be hostile towards you, so make sure you do this achievement beforehand.
 
 ***
 
@@ -62,7 +62,7 @@ _Destroy an 8 ship Uhlek battlegroup without enabling your shields._
 * You can shoot three bombs at a time and they will trail behind you. As long as you fly in a straight line, their shots will usually miss you by a good bit.
 * Once you're just out of reach of their projectiles, stop holding accelerate. Tap accelerate a couple of times, wait, tap, wait, etc. If you get too far away from the battlegroup, the encounter will end before you're able to destroy all 8. It's a battle of attrition, which is why you need a lot of Endurium+. Endurium+ is used as ammunition, as well as fuel, and if you run out, you're dead.
 * You can scavenge the enemy ships by flying over their wreckage during the fight, which gives a good bit of titanium and a lot of Endurium+. The battlefield is infinite and loops around.
-> **Important:** If you do the achievement [Bugging the Hive Mind](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-bugging-the-hive-mind), the Uhlek will no longer appear in the game, so make sure you do this achievement beforehand.
+> **Important:** If you do the achievement [Bugging the Hive Mind](https://github.com/RetroAchievements/guides/wiki/Starflight#-bugging-the-hive-mind), the Uhlek will no longer appear in the game, so make sure you do this achievement beforehand.
 
 ***
 
@@ -81,7 +81,7 @@ _Encounter all alien civilizations in one session._
      * Velox
      * Gazurtoid
 
-> **Important:** If you do the achievement [Bugging the Hive Mind](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-bugging-the-hive-mind), the Uhlek will no longer appear in the game, so make sure you encounter them at least once beforehand.
+> **Important:** If you do the achievement [Bugging the Hive Mind](https://github.com/RetroAchievements/guides/wiki/Starflight#-bugging-the-hive-mind), the Uhlek will no longer appear in the game, so make sure you encounter them at least once beforehand.
 
 ***
 
@@ -90,9 +90,9 @@ _Encounter all alien civilizations in one session._
 _Purchase the Black Box from the Thrynn._
 
 * If you are friendly with the Thrynn, they will sell you the Black Box in exchange for 30 Endurium+.
-* The Black Box does nothing but is necessary for the achievement [Heir to The Institute](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-heir-to-the-institute).
+* The Black Box does nothing but is necessary for the achievement [Heir to The Institute](https://github.com/RetroAchievements/guides/wiki/Starflight#-heir-to-the-institute).
 * If you have an Elowan on your crew, or have been friendly with the Elowan recently, they will not be friendly towards you.
-> **Important:** If you destroy their home planet Thoss for the achievement [The Nuclear Option](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-nuclear-option), they will always be hostile towards you, so make sure you do this achievement beforehand.
+> **Important:** If you destroy their home planet Thoss for the achievement [The Nuclear Option](https://github.com/RetroAchievements/guides/wiki/Starflight#-the-nuclear-option), they will always be hostile towards you, so make sure you do this achievement beforehand.
 
 ***
 ### ![Starflight_Inst](https://github.com/Cykette/starflight/assets/97459553/828cf1a1-bbd9-4cab-81c5-7bfaa0c7a2c6)<br> What Needs to be Done
@@ -109,8 +109,8 @@ _Find the remains of the Institute and learn how to save the galaxy._
 
 _Reach Heaven and log it's location for a new colony._
 
-* Logging the planet also counts towards [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor).
-* Creatures can be found on the planet for [Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo)
+* Logging the planet also counts towards [Dedicated Surveyor](https://github.com/RetroAchievements/guides/wiki/Starflight#-dedicated-surveyor).
+* Creatures can be found on the planet for [Traveling Xeno-Zoo](https://github.com/RetroAchievements/guides/wiki/Starflight#-traveling-xeno-zoo)
 
 |||
 | :---: | :---: |
@@ -128,7 +128,7 @@ _Collect all three black eggs, they don't need to be in your cargo hold at the s
 
 * Even if you use the egg, it still counts towards the achievement.
 * It's one of two necessary items to finish the game.
-* Creatures can be found on the first planet for [Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo).
+* Creatures can be found on the first planet for [Traveling Xeno-Zoo](https://github.com/RetroAchievements/guides/wiki/Starflight#-traveling-xeno-zoo).
 
 ||||
 | :---: | :---: | :---: |
@@ -156,7 +156,7 @@ _Steal the Crystal Orb from the Veloxi._
 _Find the Dodecahedron and recover the Shimmering Ball from the Gartuzoids._
 
 * The artifacts can be collected in either order.
-* The planet where the Dodecahedron is located can be logged for [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor).
+* The planet where the Dodecahedron is located can be logged for [Dedicated Surveyor](https://github.com/RetroAchievements/guides/wiki/Starflight#-dedicated-surveyor)
 
 |||||
 | :---: | :---: | :---: | :---: |
@@ -164,7 +164,7 @@ _Find the Dodecahedron and recover the Shimmering Ball from the Gartuzoids._
 |Dodecahedron|118, 146|4th|16S x 20W|
 |Shimmering Orb|68, 66|1st|12N x 32E|
 
-> **Important**: Do not save after getting the Dodecahedron if you have not done [Daring Pacifist](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-daring-pacifist) yet.
+> **Important**: Do not save after getting the Dodecahedron if you have not done [Daring Pacifist](https://github.com/RetroAchievements/guides/wiki/Starflight#-daring-pacifist) yet.
 
 ***
 
@@ -173,8 +173,8 @@ _Find the Dodecahedron and recover the Shimmering Ball from the Gartuzoids._
 _Find the Ring Device and Hypercube artifacts._
 
 * The artifacts can be collected in either order.
-* The 2nd and 3rd planets can be logged for [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor)
-* The 3rd planet can be blown up after being logged for [Oh, The Humanity](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-oh-the-humanity)
+* The 2nd and 3rd planets can be logged for [Dedicated Surveyor](https://github.com/RetroAchievements/guides/wiki/Starflight#-dedicated-surveyor).
+* The 3rd planet can be blown up after being logged for [Oh, The Humanity](https://github.com/RetroAchievements/guides/wiki/Starflight#-oh-the-humanity)
 
 |||||
 | :---: | :---: | :---: | :---: |
@@ -192,8 +192,8 @@ _Follow the trail of Harrison to get the Rod Device and Ellipsoid artifacts._
 
 * The artifacts can be collected in either order
 * Following the clues isn't necessary in order to collect them
-* Creatures can be found on both planets for [Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo).
-* The planet where the Ellipsoid is located can be logged for [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor).
+* Creatures can be found on both planets for [Traveling Xeno-Zoo](https://github.com/RetroAchievements/guides/wiki/Starflight#-traveling-xeno-zoo).
+* The planet where the Ellipsoid is located can be logged for [Dedicated Surveyor](https://github.com/RetroAchievements/guides/wiki/Starflight#-dedicated-surveyor).
 
 |||||
 | :---: | :---: | :---: | :---: |
@@ -208,7 +208,7 @@ _Follow the trail of Harrison to get the Rod Device and Ellipsoid artifacts._
 _Fly into Uhlek Space and recover the stolen Red Cylinder and Tesseract artifacts._
 
 * The artifacts can be collected in either order
-* Creatures can be found on both planets for [Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo).
+* Creatures can be found on both planets for [Traveling Xeno-Zoo](https://github.com/RetroAchievements/guides/wiki/Starflight#-traveling-xeno-zoo).
 
 |||||
 | :---: | :---: | :---: | :---: |
@@ -238,7 +238,7 @@ _Steal the Crystal Cone from the Uhlek._
 |**Artifact**|**Starmap**|**Planet**|**Planet Map**
 |Crystal Cone|20, 198|1st|29S x 55W|
 
-> **Important**: Do not save after getting the Crystal Cone if you have not done [Daring Pacifist](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-daring-pacifist) yet.
+> **Important**: Do not save after getting the Crystal Cone if you have not done [Daring Pacifist](https://github.com/RetroAchievements/guides/wiki/Starflight#-daring-pacifist) yet.
 
 ***
 
@@ -384,14 +384,14 @@ _Log at least 12 viable planets for colonization._
 ||||
 | :---: | :---: | :---: |
 |**Coordinates**|**Planet**|**Achievement**|
-|145, 107|4th|[Successor to Noah](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-successor-to-noah)|
-|215, 86|3rd|[Cradle of Humanity](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-cradle-of-humanity)|
-|215, 86|2nd|[Cradle of Humanity](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-cradle-of-humanity)|
-|55, 32|2nd|[Bugging the Hive Mind](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-bugging-the-hive-mind)|
-|165,84|6th|[What Needs to be Done](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-what-needs-to-be-done)|
-|81, 98|1st|[Chasing Ghosts](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-chasing-ghosts)|
-|129, 33|2nd|[The Nuclear Option (Thoss)](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-nuclear-option)|
-|118, 146|4th|[The Scanning Device](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-scanning-device)|
+|145, 107|4th|[Successor to Noah](https://github.com/RetroAchievements/guides/wiki/Starflight#-successor-to-noah)|
+|215, 86|3rd|[Cradle of Humanity](https://github.com/RetroAchievements/guides/wiki/Starflight#-cradle-of-humanity)|
+|215, 86|2nd|[Cradle of Humanity](https://github.com/RetroAchievements/guides/wiki/Starflight#-cradle-of-humanity)|
+|55, 32|2nd|[Bugging the Hive Mind](https://github.com/RetroAchievements/guides/wiki/Starflight#-bugging-the-hive-mind)|
+|165,84|6th|[What Needs to be Done](https://github.com/RetroAchievements/guides/wiki/Starflight#-what-needs-to-be-done)|
+|81, 98|1st|[Chasing Ghosts](https://github.com/RetroAchievements/guides/wiki/Starflight#-chasing-ghosts)|
+|129, 33|2nd|[The Nuclear Option (Thoss)](https://github.com/RetroAchievements/guides/wiki/Starflight#-the-nuclear-option)|
+|118, 146|4th|[The Scanning Device](https://github.com/RetroAchievements/guides/wiki/Starflight#-the-scanning-device)|
 |149, 133|4th|N/A|
 |175, 94|1st|N/A|
 |163, 119|3rd|N/A|
@@ -424,13 +424,13 @@ _Have at least 14 different alien species in your cargo hold at once._
 |||||
 | :---: | :---: | :---: | :---: |
 |**Creature**|**Coordinates**|**Planet**|**Achievement**|
-|Orbula<br>Draggin|143, 115|1st|[Herald of Destruction](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-herald-of-destruction)|
-|Spinster<br>Termode|165, 84|6th|[What Needs to be Done](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-what-needs-to-be-done)|
-|Aerodactyle<br>Biwing<br>Gigantick|18, 50<br>|5th|[Galactic Explorer's Essentials](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-galactic-explorers-essentials)|
-|Crawleye|112, 200|3rd|[Galactic Explorer's Essentials](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-galactic-explorers-essentials)|
-|Amorphlux<br>Wingwraith|180, 124<br>81, 98|2nd<br>1st|[Chasing Ghosts](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-chasing-ghosts)|
-|Octapede|55, 32|2nd|[Bugging the Hive Mind](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-bugging-the-hive-mind)|
-|Aspect|129, 33|2nd|[The Nuclear Option (Thoss)](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-the-nuclear-option)
+|Orbula<br>Draggin|143, 115|1st|[Herald of Destruction](https://github.com/RetroAchievements/guides/wiki/Starflight#-herald-of-destruction)|
+|Spinster<br>Termode|165, 84|6th|[What Needs to be Done](https://github.com/RetroAchievements/guides/wiki/Starflight#-what-needs-to-be-done)|
+|Aerodactyle<br>Biwing<br>Gigantick|18, 50<br>|5th|[Galactic Explorer's Essentials](https://github.com/RetroAchievements/guides/wiki/Starflight#-galactic-explorers-essentials)|
+|Crawleye|112, 200|3rd|[Galactic Explorer's Essentials](https://github.com/RetroAchievements/guides/wiki/Starflight#-galactic-explorers-essentials)|
+|Amorphlux<br>Wingwraith|180, 124<br>81, 98|2nd<br>1st|[Chasing Ghosts](https://github.com/RetroAchievements/guides/wiki/Starflight#-chasing-ghosts)|
+|Octapede|55, 32|2nd|[Bugging the Hive Mind](https://github.com/RetroAchievements/guides/wiki/Starflight#-bugging-the-hive-mind)|
+|Aspect|129, 33|2nd|[The Nuclear Option](https://github.com/RetroAchievements/guides/wiki/Starflight#-the-nuclear-option)|
 |Slugyte<br>Zeeb|125, 100|3rd|Next to Starport|
 
 ***
@@ -532,13 +532,13 @@ _Destroy Earth._
 _'Settle' the conflict between the Elowan and the Thrynn by destroying either Elan or Thoss._
 
 * You don't have to talk to either race, only blow up their home world. Show up, drop a Black Egg, and fly away.
-* Thoss is recommended, since it can be logged for [Dedicated Surveyor](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-dedicated-surveyor) and has a creature for [Traveling Xeno-Zoo](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-traveling-xeno-zoo).
+* Thoss is recommended, since it can be logged for [Dedicated Surveyor](https://github.com/RetroAchievements/guides/wiki/Starflight#-dedicated-surveyor) and has a creature for [Traveling Xeno-Zoo](https://github.com/RetroAchievements/guides/wiki/Starflight#-traveling-xeno-zoo).
 
 |||||
 | :---: | :---: | :---: | :---: |
 |**Race**|**Coordinates**|**Planet**|**Achievement**|
-|Thrynn (Thoss)|129, 33|2nd|[Rebuilding the Old Empire](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-rebuilding-the-old-empire-m)<br>[Those Bastards Lied to Me](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-those-bastards-lied-to-me-m)
-|Elowan (Elan)|148, 63|2nd|[Seekers of Knowledge](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-seekers-of-knowledge-m)
+|Thrynn (Thoss)|129, 33|2nd|[Rebuilding the Old Empire](https://github.com/RetroAchievements/guides/wiki/Starflight#-rebuilding-the-old-empire-m)<br>[Those Bastards Lied to Me](https://github.com/RetroAchievements/guides/wiki/Starflight#-those-bastards-lied-to-me-m)
+|Elowan (Elan)|148, 63|2nd|[Seekers of Knowledge](https://github.com/RetroAchievements/guides/wiki/Starflight#-seekers-of-knowledge-m)
 
 > **Important**: Regardless of which you choose, make sure you any other achievements regarding their race first. After you blow up the planet, they will always be hostile towards you.
 
@@ -553,7 +553,7 @@ _Destroy Spewia, the Spemin homeworld._
 |||
 | :---: | :---: |
 |**Coordinates**|**Planet**|**Achievement**|
-|82, 148|1st| [Aggressive Negotiations](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-aggressive-negotiations)
+|82, 148|1st| [Aggressive Negotiations](https://github.com/RetroAchievements/guides/wiki/Starflight#-aggressive-negotiations)
 
 ***
 
@@ -567,7 +567,7 @@ _'Destroy' the Uhlek Brain World by logging it for colonization after analyzing 
 ||||
 | :---: | :---: | :---: |
 |**Coordinates**|**Planet**|**Achievement**|
-|55, 32|2nd|[Float Like a Butterfly, Sting Like a Bee](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-float-like-a-butterfly-sting-like-a-bee-m)<br>[Envoy of Arth](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-envoy-of-arth-m)<br>
+|55, 32|2nd|[Float Like a Butterfly, Sting Like a Bee](https://github.com/RetroAchievements/guides/wiki/Starflight#-float-like-a-butterfly-sting-like-a-bee-m)<br>[Envoy of Arth](https://github.com/RetroAchievements/guides/wiki/Starflight#-envoy-of-arth-m)<br>
 
 > **Important**: Make sure you do the related achievements first. Unlike with other races, 'destroying' their planet causes them to stop appearing in the game entirely.
 
@@ -577,7 +577,7 @@ _'Destroy' the Uhlek Brain World by logging it for colonization after analyzing 
 
 _Destroy an Uhlek or Gartuzoid Battlegroup of at least 3 ships._
 
-* This can be done at the same time as [Float Like a Butterfly, Sting Like a Bee](https://github.com/Cykette/starflight/wiki/Starflight-Guide/_edit#-float-like-a-butterfly-sting-like-a-bee-m)
+* This can be done at the same time as [Float Like a Butterfly, Sting Like a Bee](https://github.com/RetroAchievements/guides/wiki/Starflight#-float-like-a-butterfly-sting-like-a-bee-m)
 
 ***
 
