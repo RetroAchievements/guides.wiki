@@ -40,7 +40,7 @@ _Befriend a Thrynn fleet._
 * When hailing, use a friendly posture. If you have an artifact on you, they will want to buy it. This will trigger the achievement and selling isn't necessary.
 * You can buy the Black Box from them if you have 30 Endurium+ to spare.
 * If you have an Elowan on your crew, or have been friendly with the Elowan recently, they will not be friendly towards you.
-* Destroying Thoss for [The Nuclear Option](https://github.com/RetroAchievements/guides/wiki/Starflight#-the-nuclear-option) doesn't impact if they like you or not.
+* Destroying Thoss for [The Nuclear Option](https://github.com/RetroAchievements/guides/wiki/Starflight#-the-nuclear-option) doesn't impact their behavior towards you.
 
 ***
 
