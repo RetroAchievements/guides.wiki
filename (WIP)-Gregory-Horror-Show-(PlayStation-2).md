@@ -27,7 +27,7 @@ Set developer
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/UserPic/AiriAzalea.png">
 
 <big><pre>
-[Layton](https://retroachievements.org/user/AiriAzalea)
+[AiriAzalea](https://retroachievements.org/user/AiriAzalea)
 Wiki Contributor
 </pre></big>
 
