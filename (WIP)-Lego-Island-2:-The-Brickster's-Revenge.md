@@ -60,7 +60,7 @@ For the most part, you shouldn't have too much trouble getting the required scor
 
 These are the rest of the achievements and are completely optional tasks on the main island (Changing the flowers, getting the fish, the brickster bots, and the cards). These can only really be done once you can explore all three parts of the island, but can be done at basically any point after you do. 
 
-### Step 1: Progression | **Total points: 72**
+## Step 1: Progression | **Total points: 72**
 ![160059](https://github.com/RetroAchievements/guides/assets/66927548/73d0c318-6022-44f9-82e9-921716894077)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/160059.png">
