@@ -3,7 +3,6 @@
 # 1) Synopsis
 
 |   |   |
-|:--|:--|
 |Set Difficulty|5/10|
 |Approximate time to master|8 hours|
 |Minimum numbers of playthroughs needed|1|
