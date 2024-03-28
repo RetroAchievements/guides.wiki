@@ -1,11 +1,9 @@
-Replace this sentence by inserting a picture/banner of the game here for visual flair if you want to.
-
 # 1) Synopsis
 
 |   |   |
 |:--|:--|
-|Set Difficulty|Number between 1 to 10|
-|Approximate time to master|Time needed in hours)|
+|Set Difficulty|4 - a bit of a grind, but you can always savescum to keep your monsters alive in between battles|
+|Approximate time to master|12-16 hours|
 |Minimum numbers of playthroughs needed|1|
 |Number of missable achievements|23|
 |Does difficulty affect achievements?|Not applicable|
@@ -93,84 +91,84 @@ Each Dark Master room is where the game becomes a mini-RPG session. You're given
 
 # 3) Walkthrough
 
-[**Basic early game achievements**](#basic-early-game-achievements)
+[**Basic early game achievements**](#basic-early-game-achievements--total-points-10)
 
 This section covers achievements that aren't limited to any specific floor of the game, and which you're likely to get early on.
 
-[**Floor 1 achievements**](#floor-1-achievements)
+[**Floor 1 achievements**](#floor-1-achievements--total-points-47)
 
 This section covers achievements earned on the first floor of Duel Tower. This includes the duels before the first Dark Master room, as well as Mokuba's RPG session.
 
 Missable achievements on floor 1:
 
-* [A Reckless Guy](Link to achievement)
-* [Master the Darkness](Link to achievement)
-* [Joey Saved](Link to achievement)
+* [A Reckless Guy](https://retroachievements.org/achievement/362267)
+* [Master the Darkness](https://retroachievements.org/achievement/362268)
+* [Joey Saved](https://retroachievements.org/achievement/362270)
 
 ***
 
-[**Floor 2 achievements**](#floor-2-achievements)
+[**Floor 2 achievements**](#floor-2-achievements--total-points-47)
 
 This section covers achievements earned on the second floor of Duel Tower. This includes the duels before the second Dark Master room, as well as Weevil's RPG session.
 
 Missable achievements on floor 2:
 
-* [The Legendary Fisherman](Link to achievement)
-* [Log Horizon](Link to achievement)
-* [Perfectly Ultimate](Link to achievement)
-* [Bakura Saved](Link to achievement)
+* [The Legendary Fisherman](https://retroachievements.org/achievement/362273)
+* [Log Horizon](https://retroachievements.org/achievement/362275)
+* [Perfectly Ultimate](https://retroachievements.org/achievement/362276)
+* [Bakura Saved](https://retroachievements.org/achievement/362278)
 
 ***
 
-[**Floor 3 achievements**](#floor-3-achievements)
+[**Floor 3 achievements**](#floor-3-achievements--total-points-49)
 
 This section covers achievements earned on the third floor of Duel Tower. This includes the duels before the third Dark Master room, as well as Rex's RPG session.
 
 Missable achievements on floor 3:
 
-* [The King of Ghosts](Link to achievement)
-* [Anything for Rare Monsters!](Link to achievement)
-* [There's no Water Here!](Link to achievement)
-* [Extinction](Link to achievement)
+* [The King of Ghosts](https://retroachievements.org/achievement/362280)
+* [Anything for Rare Monsters!](https://retroachievements.org/achievement/362283)
+* [There's no Water Here!](https://retroachievements.org/achievement/362285)
+* [Extinction](https://retroachievements.org/achievement/362287)
 * [Tristan Saved](Link to achievement)
 
 ***
 
-[**Floor 4 achievements**](#floor-4-achievements)
+[**Floor 4 achievements**](#floor-4-achievements--total-points-62)
 
 This section covers achievements earned on the fourth floor of Duel Tower. This includes the duels before the fourth Dark Master room, as well as Mai's RPG session.
 
 Missable achievements on floor 4:
 
-* [Gang Leader](Link to achievement)
-* [Rex's Revenge](Link to achievement)
-* [Cause and Effect](Link to achievement)
-* [Téa Saved](Link to achievement)
+* [Gang Leader](https://retroachievements.org/achievement/362290)
+* [Rex's Revenge](https://retroachievements.org/achievement/362291)
+* [Cause and Effect](https://retroachievements.org/achievement/362296)
+* [Téa Saved](https://retroachievements.org/achievement/362298)
 
 ***
 
-[**Floor 5 achievements**](#floor-5-achievements)
+[**Floor 5 achievements**](#floor-5-achievements--total-points-133)
 
 This section covers achievements earned on the final floor of Duel Tower. This includes the duels before the last Dark Master room, as well as Kaiba's RPG session.
 
 Missable achievements on floor 5:
 
-* [Grandpa's Gift](Link to achievement)
-* [The Fierce Knight's Bounty](Link to achievement)
-* [Pot the Trick](Link to achievement)
-* [Explore the Uncharted Island](Link to achievement)
-* [Obliterate](Link to achievement)
-* [Grandpa Saved](Link to achievement)
+* [Grandpa's Gift](https://retroachievements.org/achievement/362301)
+* [The Fierce Knight's Bounty](https://retroachievements.org/achievement/362303)
+* [Pot the Trick](https://retroachievements.org/achievement/362306)
+* [Explore the Uncharted Island](https://retroachievements.org/achievement/362305)
+* [Obliterate](https://retroachievements.org/achievement/362310)
+* [Grandpa Saved](https://retroachievements.org/achievement/362312)
 
 ***
 
-[**Endgame achievements**](#endgame-achievements)
+[**Endgame achievements**](#endgame-achievements--total-points-182)
 
 This section covers achievements that aren't limited to any specific floor of the game, but which you're likely to get very late in the game. It also covers content only available after beating the game.
 
 Missable achievements in the endgame:
 
-* [King of Games](Link to achievement)
+* [King of Games](https://retroachievements.org/achievement/362331)
 
 ***
 
@@ -556,7 +554,7 @@ Even if it dies in battle, it won't disappear - it stays in your collection fore
 
 ***
 
-## Floor 5 achievements | **Total points: 131**
+## Floor 5 achievements | **Total points: 133**
 
 ![](https://media.retroachievements.org/Badge/407914.png) [Kaiba's Dark Killer (10)](https://retroachievements.org/achievement/362299)
 _Defeat Panik in battle_
@@ -687,7 +685,7 @@ If you complete Kaiba's RPG session without any game overs though, you will get 
 
 ***
 
-## Endgame achievements | **Total points: 10**
+## Endgame achievements | **Total points: 182**
 
 ![](https://media.retroachievements.org/Badge/407930.png) [True Duelist (5)](https://retroachievements.org/achievement/362313)
 _Defeat Joey in battle in the postgame_
@@ -759,7 +757,7 @@ After beating the game, Pegasus appears in the top-left corner of the fifth floo
 
 ***
 
-![](https://media.retroachievements.org/Badge/407940.png) [Millennium Grudge (10)](https://retroachievements.org/achievement/362323)
+![](https://media.retroachievements.org/Badge/407940.png) [Millennium Grudge (25)](https://retroachievements.org/achievement/362323)
 _Defeat Yami Bakura in battle in the postgame_
 
 After beating the game, Yami Bakura appears in the Dark Master's room on the fifth floor. Every time you enter this room, there is an equal chance of finding Kaiba or Yami Bakura here to battle.
@@ -768,7 +766,7 @@ His team has four very high level dark monsters.
 
 ***
 
-![](https://media.retroachievements.org/Badge/407941.png) [Eternal Rivals (10)](https://retroachievements.org/achievement/362324)
+![](https://media.retroachievements.org/Badge/407941.png) [Eternal Rivals (25)](https://retroachievements.org/achievement/362324)
 _Defeat Kaiba in battle in the postgame_
 
 After beating the game, Kaiba appears in the Dark Master's room on the fifth floor. Every time you enter this room, there is an equal chance of finding Kaiba or Yami Bakura here to battle.
@@ -777,9 +775,136 @@ His team has four monsters that are nearly max level: Three are level 44 and one
 
 ***
 
-![](https://media.retroachievements.org/Badge/407877.png) [The Power of Evolution (5)](https://retroachievements.org/achievement/362261)
-_Use an Evolution Capsule to evolve one of your monsters_
+![](https://media.retroachievements.org/Badge/407942.png) [White Mage (3)](https://retroachievements.org/achievement/362325)
+_Cast Heal on an ally_
 
-You gain an Evolution Capsule when you complete the first floor RPG session, but it might take a bit longer until you can use it. Only 21 different monsters can evolve, and there is a minimum level before they can evolve. Evolving increases the base stats of your monster, but reduces their level to 1.
+Certain monsters cast support spells instead of attacking. The Heal spell heals all adjacent monsters based on how low your dice roll is.
 
-See the [evolution list at imasaragame.com](https://www.imasaragame.com/yugiohmcgb/wscapsule.html) to see what monsters can evolve, and what the minimum level requirement for each evolution is.
+To earn this achievement, you must simply use the Heal attack while adjacent to another one of your monsters.
+
+The following monsters can cast Heal:
+
+* With no Skill Capsules:
+    * Larvae Moth
+* If you use one Skill Capsule to change the monster's attack:
+    * Mogley
+    * Beeton
+    * Toppo
+    * Téa
+    * Left Arm of the Forbidden One
+    * Right Arm of the Forbidden One
+* If you use two Skill Capsules to change the monster's attack:
+    * Hyper Beeton
+    * Baby Dragon
+    * Thousand Dragon
+
+Ideally, you'll want to use a weaker monster like Larvae Moth, Mogley, Beeton, or Toppo to earn this achievement. It's not worth spending two Skill Capsules to replace the attack of a powerful monster with a weak healing spell.
+
+***
+
+![](https://media.retroachievements.org/Badge/407943.png) [Spellbound (3)](https://retroachievements.org/achievement/362326)
+_Successfully cast Spellbinding Circle_
+
+Certain monsters cast support spells instead of attacking. All three offensive support spells miss if you roll 70-99, and hit if you roll 0-69. Spellbinding Circle reduces the opponent's stats for the rest of battle, with lower rolls reducing the stats more.
+
+To earn this achievement, you must simply hit with the Spellbinding Circle attack.
+
+The following monsters can cast Spellbinding Circle:
+
+* If you use one Skill Capsule to change the monster's attack:
+    * Larvae Moth
+    * Bakura
+    * Rogue Doll
+    * Mystic Horseman
+    * Saggi the Dark Clown
+    * Dragon Capture Jar
+    * Dark Magician
+    * Legs of the Forbidden One
+* If you use two Skill Capsules to change the monster's attack:
+    * Torigun
+    * Cobrada
+    * Blackland Fire Dragon
+    * Koumori Dragon
+    * La Jinn
+    * Dark Chimera
+
+Ideally, you'll want to use a weaker monster like Larvae Moth or Bakura to earn this achievement. You likely won't want a member of your A-Team using this spell instead of attacking.
+
+***
+
+![](https://media.retroachievements.org/Badge/407944.png) [Dazed and Confused (3)](https://retroachievements.org/achievement/362327)
+_Successfully cast Eye of Illusion_
+
+Certain monsters cast support spells instead of attacking. All three offensive support spells miss if you roll 70-99, and hit if you roll 0-69. Eye of Illusion damages the opponent based on their attack stat instead of yours, with lower rolls increasing the damage dealt.
+
+To earn this achievement, you must simply hit with the Eye of Illusion attack.
+
+The following monsters can cast Eye of Illusion:
+
+* If you use one Skill Capsule to change the monster's attack:
+    * The Snake Hair
+    * Grappler
+    * Dragon Piper
+    * Illusionist Faceless Mage
+    * Exodia the Forbidden One
+* If you use two Skill Capsules to change the monster's attack:
+    * Eye Mouth
+    * Worm Beast
+    * Saggi the Dark Clown
+
+You may want to spend two Skill Capsules on an Eye Mouth to get this achievement, since you likely won't want to put this worthless spell on a rare or strong monster.
+
+***
+
+![](https://media.retroachievements.org/Badge/407945.png) [Sealed by the Light (3)](https://retroachievements.org/achievement/362328)
+_Successfully cast Swords of Revealing Light_
+
+Certain monsters cast support spells instead of attacking. All three offensive support spells miss if you roll 70-99, and hit if you roll 0-69. Swords of Revealing Light prevents the opponent from moving or attacking with the affected monster for two turns.
+
+To earn this achievement, you must simply hit with the Swords of Revealing Light attack.
+
+The following monsters can cast Swords of Revealing Light:
+
+* If you use one Skill Capsule to change the monster's attack:
+    * Mystical Elf
+* If you use two Skill Capsules to change the monster's attack:
+    * Toppo
+    * Bakura
+    * Rock Ogre Grotto
+    * Rogue Doll
+    * Winged Dragon, Guardian of the Fortress
+    * Mystic Horseman
+    * Rabid Horseman
+    * Gaia the Dragon Champion
+
+The best way to get this achievement is either spend a Skill Capsule on Mystical Elf, or else spend two Skill Capsules on either Toppo or Bakura.
+
+***
+
+![](https://media.retroachievements.org/Badge/407946.png) [Master of Magic (5)](https://retroachievements.org/achievement/362329)
+_Successfully cast an S-level magic attack (Spellbinding Circle S with Dark Magician, Eye of Illusion S with Illusionist Faceless Mage, or Swords of Revealing Light S with Mystical Elf or Bakura)_
+
+Certain monsters cast support spells instead of attacking. Four monsters have more powerful versions of these spells. In the original Japanese version, these more powerful spells are labelled "{Spell} S". In the Bownly translation, they are not given a special name.
+
+To earn this achievement, you must simply hit with any one of the following attacks:
+
+* Spellbinding Circle S, unlocking by using two Skill Capsules on a Dark Magician
+* Eye of Illusion S, unlocking by using two Skill Capsules on an Illusionist Faceless Mage
+* Swords of Revealing Light S, unlocking by using two Skill Capsules on a Mystical Elf
+* Swords of Revealing Light S, unlocking by using two Skill Capsules on the Bakura monster
+
+***
+
+![](https://media.retroachievements.org/Badge/407948.png) [King of Games (50)](https://retroachievements.org/achievement/362331)
+_Earn Yugi's MC by spending 98 Star Chips in the B1 Capsule Machines without leaving the floor, with all five friend MCs in your capsule list_
+
+As the description states, this grand prize is the big reward of Yu-Gi-Oh! Monster Capsule GB! You must do all the following to earn it:
+
+1. Beat the game to unlock the basement floor with its rare capsule machine.
+2. Clear all five RPG sessions without getting a game over in any of them, to earn Yugi's five friends as monsters (Joey, Bakura, Tristan, Téa, Grandpa). **_If you get a game over during any of these five RPG sessions and save/continue, you cannot earn this achievement without restarting the entire game._**
+3. Win enough battles until you have 99 star chips.
+4. Go to the B1 capsule machine and spend 98 of your 99 star chips without leaving the floor or saving and quitting the game.
+
+If you spend 98 star chips in a row like this on the basement capsule machine, and you have all five of Yugi's friends as monsters in your collection, the 98th star chip you use will give you the Yugi monster!
+
+It's weak to start, but if you raise it up to level 50, you can evolve it into Yami Yugi with an Evolution Capsule, earning the strongest monster in the game. Of course, that is too much of a grind, even for this achievement set, so you don't have to do that for any achievements!
