@@ -281,7 +281,7 @@ _Earn Joey's MC by clearing the first Monster World adventure without any game o
 
 If you get a game over at any point during Mokuba's RPG session, this achievement is lost forever. You're allowed to save during the session and reload as much as you want, as long as you don't get a game over and save/continue.
 
-Once you beat Feral Imp and see the end of the first RPG session, Joey will agree to support you and you will get the Joey monster for your collection. This capsule needs some training and improved attack range, but can be a very useful monster in the endgame. And even if it dies, it won't disappear - it stays in your collection forever.
+If you complete Mokuba's RPG session without any game overs though, you will get the Joey monster for your collection. This capsule needs some training and a couple of Skill Capsules to improve its attack range, but can be a very useful monster in the endgame. And even if it dies, it won't disappear - it stays in your collection forever.
 
 ***
 
@@ -370,11 +370,11 @@ _Earn Bakura's MC by clearing the second Monster World adventure without any gam
 
 If you get a game over at any point during Weevil's RPG session, this achievement is lost forever. You're allowed to save during the session and reload as much as you want, as long as you don't get a game over and save/continue.
 
-Once you beat Great Moth and see the end of the second RPG session, Bakura will agree to support you and you will get the Bakura monster for your collection. It has good speed, but using a Skill Capsule on it will replace its attack with support magic, so think carefully about whether you want to use it and what role it should fill on your team. Even if it dies in battle, it won't disappear - it stays in your collection forever once you earn it.
+If you complete Weevil's RPG session without any game overs though, you will get the Bakura monster for your collection. It has good speed, but using a Skill Capsule on it will replace its attack with support magic, so think carefully about whether you want to use it and what role it should fill on your team. Even if it dies in battle, it won't disappear - it stays in your collection forever once you earn it.
 
 ***
 
-## Floor 3 achievements | **Total points: 47**
+## Floor 3 achievements | **Total points: 49**
 
 ![](https://media.retroachievements.org/Badge/407894.png) [Exodia Showcase (3)](https://retroachievements.org/achievement/362279)
 _Defeat Kujirada in battle_
@@ -455,21 +455,331 @@ After escaping Rex Ruins, there is a small cutscene and one final battle with a 
 ***
 
 ![](https://media.retroachievements.org/Badge/407902.png) [Tristan Saved (10)](https://retroachievements.org/achievement/362286)
-_Earn Tristan's MC by clearing the second Monster World adventure without any game overs_
+_Earn Tristan's MC by clearing the third Monster World adventure without any game overs_
 
-If you get a game over at any point during Tristan's RPG session, this achievement is lost forever. You're allowed to save during the session and reload as much as you want, as long as you don't get a game over and save/continue.
+If you get a game over at any point during Rex's RPG session, this achievement is lost forever. You're allowed to save during the session and reload as much as you want, as long as you don't get a game over and save/continue.
 
-Once you beat Great Moth and see the end of the second RPG session, Bakura will agree to support you and you will get the Bakura monster for your collection. It has good speed, but using a Skill Capsule on it will replace its attack with support magic, so think carefully about whether you want to use it and what role it should fill on your team. Even if it dies in battle, it won't disappear - it stays in your collection forever once you earn it.
+If you complete Rex's RPG session without any game overs though, you will get the Tristan monster for your collection. It has good HP and a lot of vertical range in its attack, but since it's only a level 1 monster initially, it may not be worth investing the time and resources into improving. Even if it dies in battle, it won't disappear - it stays in your collection forever once you earn it.
 
+***
 
-* Nagumo: 5 BL
-* Kujirada: 4 by elevator
-* Joey: 1 elevator
-* Bakura: 2 south
-* Tristan: 3 capsule machines
-* Shadi: 3 Dark Gate
-* Tea: 4 TL
-* Keith: 4 Dark Gate
-* Pegasus: 5 TL
+## Floor 4 achievements | **Total points: 62**
 
-[WIP]
+![](https://media.retroachievements.org/Badge/407903.png) [Kaiba's Silent Mimic (10)](https://retroachievements.org/achievement/362288)
+_Defeat the Ventriloquist of the Dead in battle_
+
+When you first enter the fourth floor, you'll be pulled into a mandatory battle with the Ventriloquist of the Dead. He has a powerful Blue-Eyes White Dragon monster that may defeat one or two of your monsters before you take it down, if you haven't leveled enough.
+
+***
+
+![](https://media.retroachievements.org/Badge/407904.png) [Gambling Spider (3)](https://retroachievements.org/achievement/362289)
+_Defeat Nagumo in battle_
+
+Nagumo is on the bottom-right corner of floor 4. His monsters are a bit stronger than what you're used to from the previous floors.
+
+If you want to wait until later to earn this achievement, Nagumo can also be found on near the bottom-left of floor 5. After beating the game, he can only be found by the bottom-left of floor 5, and not on floor 4 anymore.
+
+***
+
+![](https://media.retroachievements.org/Badge/407905.png) [Gambling Spider (3)](https://retroachievements.org/achievement/362290)
+_Defeat Hirutani in battle_
+
+Hirutani is on the top-left corner of floor 4. He has three powerful monsters, so you will want to be at least level 11 or 12 before challenging him.
+
+If you want to wait until later to earn this achievement, Hirutani can also be found on near the bottom-right of floor 5. Once you beat the game, he disappears from the map and this achievement can no longer be earned.
+
+***
+
+![](https://media.retroachievements.org/Badge/407906.png) [Rex's Revenge (5)](https://retroachievements.org/achievement/362291)
+_Defeat Rex in battle before the 4F boss_
+
+When you first approach the door to the fourth floor Dark Master's room, Rex will appear and challenge you to an unavoidable battle. The battle is the same as the final boss battle of his RPG session, so you should be more than powerful enough to defeat him. But you only get one chance at it, so you might want to save before approaching that door.
+
+***
+
+![](https://media.retroachievements.org/Badge/407907.png) [The Prophecy, Fulfilled (3)](https://retroachievements.org/achievement/362292)
+_Rescue Baby Dragon from the egg it was sealed in for 1000 years_
+
+Early on in the fourth RPG session, you will have to bring the egg to a rock on Sunrise Cliff. Once you interact with the rock there (and defeat some Harpie Ladies in battle), the egg will hatch and you'll earn this achievement.
+
+***
+
+![](https://media.retroachievements.org/Badge/407908.png) [A Friend in Need (3)](https://retroachievements.org/achievement/362293)
+_Get the Evolution Capsule from Téa on the Steep Step_
+
+Shortly after hatching Baby Dragon from the egg, you'll have to cross a mountain range called the Steep Step. A few screens into the Steep Step is an unavoidable encounter with Téa, as she struggles to keep from falling off a cliff. Your character automatically saves her, and you're given an Evolution Capsule in thanks.
+
+***
+
+![](https://media.retroachievements.org/Badge/407909.png) [Change Fate (5)](https://retroachievements.org/achievement/362294)
+_Travel 1000 years back in time_
+
+Later on in the RPG session, you will speak with the Time Wizard beyond the Western Mountain Range. After hearing his story and going north to rescue his apprentice Dent, he will agree to help you travel 1000 years back in time.
+
+***
+
+![](https://media.retroachievements.org/Badge/407910.png) [History Repeats (5)](https://retroachievements.org/achievement/362295)
+_Return to the present after defeating Curse of Dragon in the past_
+
+When you travel back in time, your only goal is to reach the top of Curse Mountain and defeat Curse of Dragon. It's not too challenging of a battle: He's somewhat high level, but he's alone, so you should be able to manage. After defeating him, you can leave Curse Mountain to return to the present time period.
+
+***
+
+![](https://media.retroachievements.org/Badge/407911.png) [Cause and Effect (5)](https://retroachievements.org/achievement/362296)
+_Get the Evolution Capsule in the Western Mountain Range by using the boulders in the past and present_
+
+There are two boulders in the Western Mountain Range (Western Mountains in the Bownly translation). One only appears in the past, and one only appears in the present. Depending on which direction you push the boulders, you will get access to different items.
+
+In order to earn this achievement, you must push the boulder in the present _to the right_ and you must push the boulder in the past _straight down_: This will create a path leading to two Skill Capsules and an Evolution Capsule.
+
+Remember that you can't revisit the past after defeating Curse of Dragon! If you push either boulder in the wrong direction, or you don't push the boulder while you're in the past, this achievement becomes impossible to earn.
+
+***
+
+![](https://media.retroachievements.org/Badge/407912.png) [Mai Cleared (10)](https://retroachievements.org/achievement/362297)
+_Clear Mai's Monster World adventure_
+
+After returning to the present, you must fight a final battle with a more powerful version of Curse of Dragon. This one is level 17, and has two level 18 allies with him, so it will be a tough battle to clear.
+
+Once you win this final battle and watch the ending cutscene for that RPG session, you earn this achievement.
+
+***
+
+![](https://media.retroachievements.org/Badge/407913.png) [Téa Saved (10)](https://retroachievements.org/achievement/362298)
+_Earn Téa's MC by clearing the fourth Monster World adventure without any game overs_
+
+If you get a game over at any point during Mai's RPG session, this achievement is lost forever. You're allowed to save during the session and reload as much as you want, as long as you don't get a game over and save/continue.
+
+If you complete Mai's RPG session without any game overs though, you will get the Téa monster for your collection. It has very good speed and fairly good attack range. Note that if you use one Skill Capsule on it, you replace its attack with a weak healing spell, but if you use a second Skill Capsule on it you allow it to attack in a large cross pattern. This late in the game though, it's likely not worth spending the time to grind it up from level 1 to a comparable level as your existing monsters.
+
+Even if it dies in battle, it won't disappear - it stays in your collection forever once you earn it.
+
+***
+
+## Floor 5 achievements | **Total points: 131**
+
+![](https://media.retroachievements.org/Badge/407914.png) [Kaiba's Dark Killer (10)](https://retroachievements.org/achievement/362299)
+_Defeat Panik in battle_
+
+As you approach the Dark Master's door on the fifth floor, you'll be pulled into a mandatory battle with Panik. He has three powerful monsters that are all level 20-21, so make sure you're ready for this fight before going towards that area of the fifth floor.
+
+***
+
+![](https://media.retroachievements.org/Badge/407915.png) [Mokuba's Mourning (3)](https://retroachievements.org/achievement/362300)
+_Defeat Mokuba in battle before the 5F boss_
+
+Once you've spent enough star chips to unlock the door to the fifth floor Dark Master's room, Mokuba appears and challenges you to a mandatory battle. It's an immediate game over if you lose, but his monsters are very low level for this late in the game, so it's almost impossible to lose unless you're trying to.
+
+***
+
+![](https://media.retroachievements.org/Badge/407916.png) [Grandpa's Gift (3)](https://retroachievements.org/achievement/362301)
+_Get the Skill Capsule from Grandpa in Hell's Prison_
+
+Near the start of the fifth RPG session, you'll end up in a prison. Grandpa's cell is on the north side of the map, and you can talk to him through the cell bars. If you talk to him, he'll give you a Skill Capsule.
+
+If you leave the prison without talking to him, this achievement is lost forever.
+
+***
+
+![](https://media.retroachievements.org/Badge/407917.png) [Jailbreak (5)](https://retroachievements.org/achievement/362302)
+_Defeat Rou and Goku at Hell's Prison_
+
+To escape the prison, you must break a weak wall in the northeastern cell. Once you do, you'll be pulled into a battle with two level 28 Horn Imps, Rou and Goku (Prih and Zon in the Bownly translation).
+
+Be sure you're able to take on this battle before starting Kaiba's RPG session! There is no opportunity to gain experience after starting the session until you beat these two monsters.
+
+***
+
+![](https://media.retroachievements.org/Badge/408491.png) [The Fierce Knight's Bounty (5)](https://retroachievements.org/achievement/362303)
+_Collect all four Capsules in Hell's Grasslands_
+
+After escaping from the prison, you arrive at Hell's Grasslands (Infernal Plains in the Bownly translation). This area has a lot of maze-like twisty passages, so I recommend [using a map to track down the four capsules in this area](https://www.imasaragame.com/yugiohmcgb/d5a/3.html). Once you've collected all of them, you get this achievement.
+
+***
+
+![](https://media.retroachievements.org/Badge/407921.png) [Through the Fire and the Flames (10)](https://retroachievements.org/achievement/362304)
+_Defeat Red-Eyes Black Dragon guarding the exit from Flame Hell_
+
+The first part of Kaiba's RPG session ends when you reach the top of a tall tower at the end of Flame Hell. It's a bit of a maze, but not too difficult to reach the end of.
+
+The challenge is the battle with Red-Eyes Black Dragon, guarding the top floor of the tower. He's level 24 and flanked by two level 25 monsters. Make sure your team is ready for the challenge, and save before facing him.
+
+***
+
+![](https://media.retroachievements.org/Badge/407923.png) [Pot the Trick (5)](https://retroachievements.org/achievement/362306)
+_Defeat the hidden monster in Goropika_
+
+You'll reach the town of Goropika in the second part of Kaiba's RPG session. There is a conspicuous jar in a building on the bottom-right corner of town. Inspecting it will put you in battle with a single level 27 Feral Imp.
+
+If you defeat the Feral Imp, you earn this achievement. If you leave Thunder Hell without defeating this Feral Imp, you cannot go back, and cannot earn this achievement any longer.
+
+***
+
+![](https://media.retroachievements.org/Badge/407922.png) [Explore the Uncharted Island (10)](https://retroachievements.org/achievement/362305)
+_Get washed away to the isolated island in Corpse Forest by approaching Kairyu-Shin without the Demon World Amulet (Abyss Charm)_
+
+**At the very start of Kaiba's RPG session**, you're asked if you want to buy a special charm from the shopkeeper there. If you accept it, you're able to collect some capsules by the volcano in Flame Hell, and you're able to get an extra Dark Magician monster capsule for your collection when you beat the game.
+
+However, to earn this achievement, you must *refuse* to buy the special charm. When you approach Kairyu-Shin (Leviathan in the Bownly translation), it will summon a tidal wave to wash you away. If you have the amulet, the tidal wave will do nothing. Without the amulet, the tidal wave will wash you away to an otherwise-inaccessible island with three Skill Capsules on it.
+
+**_Make sure you do not accept the amulet at the start of Kaiba's RPG session, or this achievement is impossible to earn in that playthrough._**
+
+***
+
+![](https://media.retroachievements.org/Badge/407924.png) [Magical Lightning Rod (5)](https://retroachievements.org/achievement/362307)
+_Get Dark Magician's staff in Thunder Graveyard_
+
+After defeating Kairyu-Shin, you can reach the building with the iron rod in it. Bring the iron rod to the isolated boulder in the Thunder Graveyard, and it will act as a lighting rod. Then you can safely get Dark Magician's staff from the tombstone nearby.
+
+***
+
+![](https://media.retroachievements.org/Badge/407925.png) [Thunderstruck (10)](https://retroachievements.org/achievement/362308)
+_Defeat Summoned Skull guarding the exit from Thunder Hell_
+
+The second part of Kaiba's RPG session ends when you reach the top of another tall tower at the end of Thunder Hell. It's an even bigger maze than the previous one, but still not too difficult.
+
+To clear this area, you must defeat Summoned Skull on the top floor of the tower. He's level 26 and flanked by two level 27 monsters, and has a wide attack range. You might lose a monster or two in this battle if you're not prepared.
+
+***
+
+![](https://media.retroachievements.org/Badge/407926.png) [Sun, Moon, Star (5)](https://retroachievements.org/achievement/362309)
+_Collect the three Swords of Revealing Light in the Sage's Cave_
+
+The third part of Kaiba's RPG session starts with the town of Kuda, with the entrance to the Sage's Cave behind it. The Sage's Cave is a big area with lots of tunnels, so [you should reference a map to find the Swords of Revealing Light](https://www.imasaragame.com/yugiohmcgb/d5c/2.html) along its north, west, and east sides.
+
+***
+
+![](https://media.retroachievements.org/Badge/407927.png) [Obliterate! (10)](https://retroachievements.org/achievement/362310)
+_Get the hidden Exodia capsule in the Castle of Dark Illusions_
+
+After using the Swords of Revealing Light correctly, you can enter the final dungeon of the game: The Castle of Dark Illusions. From the main staircase, you can reach a room on the second floor with stairs in all four corners. The top-left, top-right, and bottom-right staircases lead to switches you need to open to progress.
+
+To earn this achievement, you must first ensure that the correct switches open (since it's random which switch opens, you should save before pressing each switch).
+
+1. Up the top-right stairs, a switch will open either door A or B. You need it to open door A.
+2. Up the bottom-right stairs, a switch will open either door C or D. You need it to open door D.
+3. Up the top-left stairs, a switch will open either door E or F. You need it to open door E.
+
+Then if you travel up the bottom-left stairs, you can progress to the fourth floor of this dungeon. In the top-right corner of this room is a passage that is only accessible if doors A, D, and E are all open. This passage leads you to a monster capsule for Exodia, the Forbidden One.
+
+***
+
+![](https://media.retroachievements.org/Badge/407928.png) [Monster World Tournament Cleared (25)](https://retroachievements.org/achievement/362311)
+_Clear Mai's Monster World adventure_
+
+After opening the way to the top floor of the castle, you must battle a gauntlet of four bosses in a row:
+
+1. A level 30 Illusionist Faceless Mage with a level 32 Dark Magician.
+2. A level 30 King of Yamimakai with two level 31 Metal Guardians.
+3. Three level 32 Blue-Eyes White Dragons.
+4. A level 35 Blue-Eyes Ultimate Dragon.
+
+These battles will be very hard if you're not a very high level. If you defeat them all though, you have beaten Yu-Gi-Oh! Monster Capsule GB! Congratulations!
+
+***
+
+![](https://media.retroachievements.org/Badge/407929.png) [Grandpa Saved (25)](https://retroachievements.org/achievement/362312)
+_Earn Grandpa's MC by clearing the fifth Monster World adventure without any game overs_
+
+If you get a game over at any point during any of Kaiba's RPG sessions, this achievement is lost forever. You're allowed to save during the sessions and reload as much as you want, as long as you don't get a game over and save/continue.
+
+If you complete Kaiba's RPG session without any game overs though, you will get the Grandpa monster for your collection. It has high defense, but pretty bad range, and isn't really worth using this late into the game. Even if it dies in battle, it won't disappear - it stays in your collection forever once you earn it.
+
+***
+
+## Endgame achievements | **Total points: 10**
+
+![](https://media.retroachievements.org/Badge/407930.png) [True Duelist (5)](https://retroachievements.org/achievement/362313)
+_Defeat Joey in battle in the postgame_
+
+After beating the game, Joey appears on the first floor near the elevator. His team is very low level, so you should have no problem beating him.
+
+***
+
+![](https://media.retroachievements.org/Badge/407931.png) [Pint-Sized Powerhouse (5)](https://retroachievements.org/achievement/362314)
+_Defeat Mokuba in battle in the postgame_
+
+After beating the game, Mokuba appears in the Dark Master's room on the first floor. His team is still low level, so you should have no problem beating him.
+
+***
+
+![](https://media.retroachievements.org/Badge/407932.png) [Ring Bearer (5)](https://retroachievements.org/achievement/362315)
+_Defeat Bakura in battle in the postgame_
+
+After beating the game, Bakura appears on the south edge of the second floor. His team is low level, but has a Dragon Capture Jar that will instantly defeat your dragon monsters. Make sure not to use dragons against him, and it will be easy.
+
+***
+
+![](https://media.retroachievements.org/Badge/407933.png) [Sharpshooter Sidekick (5)](https://retroachievements.org/achievement/362316)
+_Defeat Tristan in battle in the postgame_
+
+After beating the game, Tristan appears by the capsule machines on the third floor. His team is at a comparable level to the early bosses at the start of Kaiba's RPG session, so hopefully you won't struggle with him.
+
+***
+
+![](https://media.retroachievements.org/Badge/407934.png) [Tomb Keeper (5)](https://retroachievements.org/achievement/362317)
+_Defeat Shadi in battle in the postgame_
+
+After beating the game, Shadi appears by the Dark Master's room on the third floor. His team is made up of the monsters you earn for completing the RPG sessions without game overs: Joey, Bakura, Tristan and Téa. They're moderately-high leveled, but they're not too powerful so long as you aren't using dark-type monsters against them (and his Bakura monster can only cast support magic, but not attack). This is a good battle to grind for late-game experience points!
+
+***
+
+![](https://media.retroachievements.org/Badge/407935.png) [Triassic Torment (5)](https://retroachievements.org/achievement/362318)
+_Defeat Rex in battle in the postgame_
+
+After beating the game, Rex appears in the Dark Master's room on the third floor. His team is of similar level to the bosses near the end of Kaiba's RPG scenario, so it may take a bit of effort or grinding to beat him easily.
+
+***
+
+![](https://media.retroachievements.org/Badge/407936.png) [Childhood Friend (5)](https://retroachievements.org/achievement/362319)
+_Defeat Téa in battle in the postgame_
+
+After beating the game, Téa appears in the top-left corner of the fourth floor. Her team is made up of four light monsters, at comparable levels to the final bosses of Kaiba's RPG scenario, but her Mystical Elf and Rogue Doll can only cast support magic.
+
+***
+
+![](https://media.retroachievements.org/Badge/407937.png) [Card Professor (10)](https://retroachievements.org/achievement/362320)
+_Defeat Bandit Keith in battle in the postgame_
+
+After beating the game, Bandit Keith appears in front of the Dark Master's room on the fourth floor. His team has high level monsters, comparable to the final bosses of the main game. You may need to grind a bit to beat him.
+
+***
+
+![](https://media.retroachievements.org/Badge/407938.png) [Aroma Tactics (10)](https://retroachievements.org/achievement/362321)
+_Defeat Mai in battle in the postgame_
+
+After beating the game, Mai appears in the Dark Master's room on the fourth floor. Her team is made up of three Harpie Ladies that are even higher level than the final boss of the main game.
+
+***
+
+![](https://media.retroachievements.org/Badge/407939.png) [Toon World Terror (10)](https://retroachievements.org/achievement/362322)
+_Defeat Pegasus in battle in the postgame_
+
+After beating the game, Pegasus appears in the top-left corner of the fifth floor. His team has four monster with very high levels. You will likely need to grind before facing him.
+
+***
+
+![](https://media.retroachievements.org/Badge/407940.png) [Millennium Grudge (10)](https://retroachievements.org/achievement/362323)
+_Defeat Yami Bakura in battle in the postgame_
+
+After beating the game, Yami Bakura appears in the Dark Master's room on the fifth floor. Every time you enter this room, there is an equal chance of finding Kaiba or Yami Bakura here to battle.
+
+His team has four very high level dark monsters.
+
+***
+
+![](https://media.retroachievements.org/Badge/407941.png) [Eternal Rivals (10)](https://retroachievements.org/achievement/362324)
+_Defeat Kaiba in battle in the postgame_
+
+After beating the game, Kaiba appears in the Dark Master's room on the fifth floor. Every time you enter this room, there is an equal chance of finding Kaiba or Yami Bakura here to battle.
+
+His team has four monsters that are nearly max level: Three are level 44 and one is level 48. This is the hardest battle in the game, so good luck!
+
+***
+
+![](https://media.retroachievements.org/Badge/407877.png) [The Power of Evolution (5)](https://retroachievements.org/achievement/362261)
+_Use an Evolution Capsule to evolve one of your monsters_
+
+You gain an Evolution Capsule when you complete the first floor RPG session, but it might take a bit longer until you can use it. Only 21 different monsters can evolve, and there is a minimum level before they can evolve. Evolving increases the base stats of your monster, but reduces their level to 1.
+
+See the [evolution list at imasaragame.com](https://www.imasaragame.com/yugiohmcgb/wscapsule.html) to see what monsters can evolve, and what the minimum level requirement for each evolution is.
