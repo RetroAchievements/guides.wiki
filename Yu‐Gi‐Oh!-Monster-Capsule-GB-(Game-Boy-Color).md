@@ -36,7 +36,7 @@ In this guide and in the achievement set, characters/locations/items/etc. are na
 
 Yu-Gi-Oh! Monster Capsule GB is a simple RPG game, and is one of the few Yu-Gi-Oh! games that is _not_ based on the card game.
 
-The Death-T arc of the manga ends with Yami Yugi mind crushing Seto Kaiba, putting him into a coma. In this game, Seto Kaiba has been possessed by the spirit of the Millennium Ring. Awoken from the coma, he invites Yugi and his friends to his amusement park as a sign of good faith. But it's a trap! As soon as they arrive, Kaiba uses the power of the Millennium Ring to trap the souls of Yugi's friends (Joey, Tristan, Téa, Bakura, and Yugi's grandpa) into five lead TTRPG figurines.
+The Death-T arc of the manga ends with Yami Yugi mind crushing Seto Kaiba, putting him into a coma. In this game, Seto Kaiba has been possessed by the spirit of the Millennium Ring. Awoken from the coma, he invites Yugi and his friends to his amusement park as a sign of good faith. But it's a trap! As soon as they arrive, Kaiba uses the power of the Millennium Ring to trap the souls of Yugi's friends (Joey, Tristan, Téa, Bakura, and Yugi's grandpa Solomon) into five lead TTRPG figurines.
 
 If Yugi wants to rescue them all, he must clear the five floors of Kaiba's Monster World tournament. And if he loses the tournament, Kaiba gets his Millennium Puzzle!
 
@@ -573,7 +573,7 @@ Once you've spent enough star chips to unlock the door to the fifth floor Dark M
 ![](https://media.retroachievements.org/Badge/407916.png) [Grandpa's Gift (3)](https://retroachievements.org/achievement/362301)
 _Get the Skill Capsule from Grandpa in Hell's Prison_
 
-Near the start of the fifth RPG session, you'll end up in a prison. Grandpa's cell is on the north side of the map, and you can talk to him through the cell bars. If you talk to him, he'll give you a Skill Capsule.
+Near the start of the fifth RPG session, you'll end up in a prison. Yugi's Grandpa's cell is on the north side of the map, and you can talk to him through the cell bars. If you talk to him, he'll give you a Skill Capsule.
 
 If you leave the prison without talking to him, this achievement is lost forever.
 
@@ -681,7 +681,7 @@ _Earn Grandpa's MC by clearing the fifth Monster World adventure without any gam
 
 If you get a game over at any point during any of Kaiba's RPG sessions, this achievement is lost forever. You're allowed to save during the sessions and reload as much as you want, as long as you don't get a game over and save/continue.
 
-If you complete Kaiba's RPG session without any game overs though, you will get the Grandpa monster for your collection. It has high defense, but pretty bad range, and isn't really worth using this late into the game. Even if it dies in battle, it won't disappear - it stays in your collection forever once you earn it.
+If you complete Kaiba's RPG session without any game overs though, you will get the Solomon monster for your collection. It has high defense, but pretty bad range, and isn't really worth using this late into the game. Even if it dies in battle, it won't disappear - it stays in your collection forever once you earn it.
 
 ***
 
@@ -888,10 +888,10 @@ Certain monsters cast support spells instead of attacking. Four monsters have mo
 
 To earn this achievement, you must simply hit with any one of the following attacks:
 
-* Spellbinding Circle S, unlocking by using two Skill Capsules on a Dark Magician
-* Eye of Illusion S, unlocking by using two Skill Capsules on an Illusionist Faceless Mage
-* Swords of Revealing Light S, unlocking by using two Skill Capsules on a Mystical Elf
-* Swords of Revealing Light S, unlocking by using two Skill Capsules on the Bakura monster
+* Spellbinding Circle S, unlocked by using two Skill Capsules on a Dark Magician
+* Eye of Illusion S, unlocked by using two Skill Capsules on an Illusionist Faceless Mage
+* Swords of Revealing Light S, unlocked by using two Skill Capsules on a Mystical Elf
+* Swords of Revealing Light S, unlocked by using two Skill Capsules on the Bakura monster
 
 ***
 
@@ -901,7 +901,7 @@ _Earn Yugi's MC by spending 98 Star Chips in the B1 Capsule Machines without lea
 As the description states, this grand prize is the big reward of Yu-Gi-Oh! Monster Capsule GB! You must do all the following to earn it:
 
 1. Beat the game to unlock the basement floor with its rare capsule machine.
-2. Clear all five RPG sessions without getting a game over in any of them, to earn Yugi's five friends as monsters (Joey, Bakura, Tristan, Téa, Grandpa). **_If you get a game over during any of these five RPG sessions and save/continue, you cannot earn this achievement without restarting the entire game._**
+2. Clear all five RPG sessions without getting a game over in any of them, earning you Yugi's five friends as monsters (Joey, Bakura, Tristan, Téa, and Yugi's grandpa Solomon). **_If you get a game over during any of these five RPG sessions and save/continue, you cannot earn this achievement without restarting the entire game._**
 3. Win enough battles until you have 99 star chips.
 4. Go to the B1 capsule machine and spend 98 of your 99 star chips without leaving the floor or saving and quitting the game.
 
