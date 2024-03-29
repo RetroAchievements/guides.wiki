@@ -13,4 +13,5 @@ List of Guides (Alphabetical)
 | Super Robot Pinball                                        |           [Full](Super-Robot-Pinball-(Game-Boy-Color))                  | [15635](https://retroachievements.org/game/15635) |
 | Wario Land II                                              |              [Full](Wario-Land-II-(Game-Boy-Color))                     | [14221](https://retroachievements.org/game/14221) |
 | Wendy: Every Witch Way                                     |          [Full](Wendy-Every-Witch-Way-(Game-Boy-Color))                 |  [9725](https://retroachievements.org/game/9725)  |
+| Yu-Gi-Oh! Monster Capsule GB                               |       [Full](Yu%E2%80%90Gi%E2%80%90Oh!-Monster-Capsule-GB-(Game-Boy-Color))             | [597](https://retroachievements.org/game/597)   |
 | \~Homebrew\~ Repugnant Bounty                              |       [Full](~Homebrew~-Repugnant-Bounty-(Game-Boy-Color))              | [22650](https://retroachievements.org/game/22650) |
