@@ -15,11 +15,11 @@
 
 Harvest Moon DS Cute is the "For Girls" version of Harvest Moon DS - a sort of Pokemon Platinum-esque release that adds new content while fixing some of the most notorious bugs of the old version. And you can play as a girl! You can only marry men, though, because even the (airquotes) "best friends" system was famously patched out due to homophobic censorship. Ah, 2008. You Stardew Valley kids have it easy.
 
-The base conceit is that you are a farmgirl in Forget-Me-Not Valley. If you ever played A Wonderful Life, yes, it's the same place and the same characters. The Harvest Goddess got sealed away along with her 101 Harvest Sprites and you need to free 60 of them in order to free her by doing a bunch of random tasks.
+The base conceit is that you are a farmgirl in Forget-Me-Not Valley. If you ever played A Wonderful Life, yes, it's the same place and the same characters. The Harvest Goddess got sealed away along with her 101 Harvest Sprites and you need to free at least 60 of them via doing a bunch of random tasks like "ship a pineapple" or "brush your animals 500 times" in order to release her.
 
 As a longtime Harvest Moon fan, I find it to be one of the better titles of the series. I think it's good both as a nostalgia revisit and for any hardcore farmhead who is curious about Stardew Valley's forefathers, as this was in ConcernedApe (Stardew dev)'s top 3 favorite Harvest Moons and the inspiration is obvious.
 
-That said, it is full of tedium and questionable game design decisions and so are its achievements. I do not blame the RA dev for this - they did a great job. It is purely the game itself having a bunch of bizarre, RNG-based activities and other horrible ideas (such as giving the Harvest Goddess 500 gifts, one per day, when each ingame year is roughly 120 days, as a prerequisite for a _single event_).
+That said, it is full of tedium and questionable game design decisions - and thus so are its achievements. I do not blame the RA dev for this. It is purely the game itself having a bunch of bizarre, RNG-based activities and other horrible ideas (such as giving the Harvest Goddess 500 gifts, one per day, when each ingame year is roughly 120 days, as a prerequisite for a _single event_).
 
 _**100%ing it is a foolhardy decision and not to be undertaken lightly.**_ That's not like a "haha this game is too strong for you traveler" it's "you can spend 40 minutes resetting for a single item UNSUCCESSFULLY and there are ten of them and that's not even the worst this game has to offer". It's not hardcore gamer cred. It's not even like, endurance gamer cred. It's "thou art foolish" anti-gamer cred, for clowns. I am writing this guide as I attempt to 100% it, both in order to keep my own sanity and serve as a warning for those who may walk in my footsteps.
 
@@ -28,7 +28,7 @@ _**100%ing it is a foolhardy decision and not to be undertaken lightly.**_ That'
 Thank you first and foremost to [Bryan1150](https://retroachievements.org/user/Bryan1150) for making the set and [Ushi no Tane](https://fogu.com/hm6), a fansite whose value CANNOT be understated and you should always have open when you're playing this game.
 
 # 3) GBA connection info
-Both this game and its predecessor, Harvest Moon DS, have optional connection with the Gameboy Advance cartridges for Harvest Moon Friends Of Mineral Town/More Friends Of Mineral Town. Unfortunately, Retroarch and Bizhawk do not currently support this, at least not that I could get working. What I ended up having to do is, in short, load the game in DesMuMe STANDALONE, load the GBA cartridge into the second slot, start the game up, save my game after going through the intro, then load the save into Retroarch with the DesMuMe core. If you like to play on Bizhawk, I'm sorry.
+Both this game and its predecessor, Harvest Moon DS, have optional connection with the Gameboy Advance cartridges for Harvest Moon: Friends Of Mineral Town/More Friends Of Mineral Town. Unfortunately, Retroarch and Bizhawk do not currently support this, at least not that I could get working. What I ended up having to do is, in short, load the game in DesMuMe STANDALONE, load the GBA cartridge into the second slot, start the game up, save my game after going through the intro, then load that save into Retroarch with the DesMuMe core. If you like to play on Bizhawk, I'm sorry.
 
 This is required for several of the achievements and unlocks a whole host of characters and is thus advisable to do. [Info + how to test it.](https://retroachievements.org/viewtopic.php?t=15068&c=208979#208979)
 
