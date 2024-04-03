@@ -54,7 +54,7 @@ This is required for several of the achievements and unlocks a whole host of cha
 * **The Mines are a great place to make money.** But by that, I mean the surface level Mine, where Flora and Carter are walking around. Dig around in the dirt until you find accessories, which can sell for 2000g each. Very important early on.
 * **You can buy energy restoratives from Van, who comes into town every 3rd and 8th day, and sell items to him.** (13th, 18th, 23rd, etc..) Since this game doesn't have any means to increase your max stamina, having a stack of Bodigizer XLs in your inventory is extremely helpful - they restore 100 stamina each. And since he can buy items straight from you, sometimes for more than they ship for, you can sell him accessories, teleport to the mine, use Bodigizers, mine more accessories, teleport to him, sell... et cetera. A good way to brute force money early on.
 
-# 4) Missables
+# 6) Missables
 **Not all of the game's missables are marked as such.**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335094.png">
@@ -80,6 +80,8 @@ _Get your first Gold tool_
 
 You can upgrade a tool using any metal. It goes Copper->Silver->Gold->Mystrile before getting into the more intense mine stuff. If you were to upgrade your tools straight from default to Mystrile, you would not unlock the prerequisites. So make sure you upgrade at least one tool one-at-a-time. May I suggest the Watering Can? Water in the morning, upgrade by one level, and it should be ready the next morning to do more watering.
 
+
+
 # 5) Category 1: Tools and Mining
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335090.png">
@@ -91,3 +93,8 @@ _Get the fishing rod_
 
 
 # 6) Important information for 100%ing the game
+
+* **Unlock the Goddess as soon as you can and start giving gifts to her.** It doesn't matter if the gifts suck. She has an event that requires 500 gifts given, so get cracking.
+* **Once you get the Fridge, store 10-20 of every item/crop.** This will make cooking less tedious. You'll need more milk than anything, for various Butter recipes. Make sure to save a few Magic Red Flowers too.
+* **A Maker shed is a worthy investment and will help you break the game's money system.** There is no better way to make money than to level up crops by planting multiple crops on a single tile then harvesting the leveled-up produce, putting it into the seed maker, planting again, etc.
+* **Start giving gifts to the Mineral Town boys as soon as possible.** You NEED to do this if you want to get their heart events because even at year 3 giving an optimal gift at every opportunity you can still be at Green Heart. A huge pain.
