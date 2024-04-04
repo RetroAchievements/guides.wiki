@@ -120,6 +120,7 @@ The Rucksack upgrades are very simple. Buy them from the Supermarket. The Large 
 [Don't Peek (5)](https://retroachievements.org/achievement/303737)
 _Build a bath room in your house_
 </pre></big>
+
 You have to upgrade your house to the 2nd level before you can get this. The Bath Room reduces a little bit of fatigue and stamina and passes a bit of time, that's it. It's like an indoor hot spring.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337428.png">
@@ -167,8 +168,78 @@ _Buy all the outfits [Except Bamboo forest]_
 
 TODO
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337436.png">
 
+<big><pre>
+[Flying Space (5)](https://retroachievements.org/achievement/303753)
+_Build a bird shed_
+</pre></big>
 
+TODO
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337437.png">
+
+<big><pre>
+[Cow Shelter (5)](https://retroachievements.org/achievement/303754)
+_Build an animal shed_
+</pre></big>
+
+TODO
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337438.png">
+
+<big><pre>
+[Food for my Friends (3)](https://retroachievements.org/achievement/303755)
+_Build a fodder silo_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337439.png">
+
+<big><pre>
+[Mmm... Shrooms (5)](https://retroachievements.org/achievement/303756)
+_Build a mushroom shed_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337440.png">
+
+<big><pre>
+[Lumber, Stone and Gold (5)](https://retroachievements.org/achievement/303757)
+_Build all 3 storage sheds_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337441.png">
+
+<big><pre>
+[Ducky Home (5)](https://retroachievements.org/achievement/303758)
+_Build a duck pond_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337442.png">
+
+<big><pre>
+[Making Space (5)](https://retroachievements.org/achievement/303759)
+_Build a maker shed_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337443.png">
+
+<big><pre>
+[Crafting Machines (10)](https://retroachievements.org/achievement/303760)
+_Get all the makers_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337444.png">
+
+<big><pre>
+[Island of Sunshine (50)](https://retroachievements.org/achievement/303761)
+_Build the cottage on the desert island_
+</pre></big>
 
 # 8) Category 2: Tools and Mining
 
@@ -294,7 +365,172 @@ _Upgrade your watering can to the Mythic tier_
 
 The Mythic tier is the next (and last) tier after Blessed. Mythic Stone will appear in the mine **only after all of your tools are blessed.** I highly recommend prioritizing the Watering Can. For information on the floors the Mythic Stone appears on, [see here](https://fogu.com/hm6/chan2/alltools.php).
 
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337450.png">
+
+<big><pre>
+[Cursed Jewelry (10)](https://retroachievements.org/achievement/303769)
+_Dig all the cursed accessories_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337451.png">
+
+<big><pre>
+[Cute Adornments: Old Testament (10)](https://retroachievements.org/achievement/303770)
+_Bless all the pendant and earrings cursed accessories_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337452.png">
+
+<big><pre>
+[Cute Adornments: New Testament (10)](https://retroachievements.org/achievement/303771)
+_Bless all the ring, shoe and hats cursed accessories_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337449.png">
+
+<big><pre>
+[Creatures of the Underground (10)](https://retroachievements.org/achievement/303768)
+_Kill all the mine creatures_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337455.png">
+
+<big><pre>
+[Deep Mining (10)](https://retroachievements.org/achievement/303763)
+_Find all the mine items_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337448.png">
+
+<big><pre>
+[Infinity Stones (10)](https://retroachievements.org/achievement/303767)
+_Find all the wonderful stones in the 4th mine and ask for the Goddess Gift_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337445.png">
+
+<big><pre>
+[10 Cute Floors of Mystery (5)](https://retroachievements.org/achievement/303764)
+_Unlock the 2nd mine_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337446.png">
+
+<big><pre>
+[255 Cute Floors of Grief (10)](https://retroachievements.org/achievement/303765)
+_Unlock the 3rd mine_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337453.png">
+
+<big><pre>
+[999 Cute Floors of Death (25)](https://retroachievements.org/achievement/303766)
+_Unlock the 4th mine_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337454.png">
+
+<big><pre>
+[65535 Cute Floors of Despair (50)](https://retroachievements.org/achievement/303762)
+_Reach the bottom of the 4th mine_
+</pre></big>
+
+
 # 9) Category 3: Sprites
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337465.png">
+
+<big><pre>
+[Scarlet Group (10)](https://retroachievements.org/achievement/303782)
+_Rescue all the Red Team sprites_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337466.png">
+
+<big><pre>
+[Tangerine Squad (10)](https://retroachievements.org/achievement/303783)
+_Rescue all the Orange Team sprites_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337467.png">
+
+<big><pre>
+[Gold Gang (10)](https://retroachievements.org/achievement/303784)
+_Rescue all the Yellow Team sprites_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337468.png">
+
+<big><pre>
+[Lime Crew (10)](https://retroachievements.org/achievement/303785)
+_Rescue all the Green Team sprites_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337469.png">
+
+<big><pre>
+[Cobalt Troup (10)](https://retroachievements.org/achievement/303786)
+_Rescue all the Blue Team sprites_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337470.png">
+
+<big><pre>
+[Azure Lineup (10)](https://retroachievements.org/achievement/303787)
+_Rescue all the Indigo Team sprites_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337471.png">
+
+<big><pre>
+[Lavender Party (10)](https://retroachievements.org/achievement/303788)
+_Rescue all the Purple Team sprites_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337472.png">
+
+<big><pre>
+[Walnut Forces (10)](https://retroachievements.org/achievement/303789)
+_Rescue all the Brown Team sprites_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337473.png">
+
+<big><pre>
+[Obsidian Team (10)](https://retroachievements.org/achievement/303790)
+_Rescue all the Black Team sprites_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337474.png">
+
+<big><pre>
+[Harvest Goddess Saved (10)](https://retroachievements.org/achievement/303791)
+_Rescue 60 sprites_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337475.png">
+
+<big><pre>
+[Free Spirits (25)](https://retroachievements.org/achievement/303792)
+_Rescue all 101 sprites_
+</pre></big>
 
 # 10) Category 4: Festivals
 
@@ -306,6 +542,87 @@ The Mythic tier is the next (and last) tier after Blessed. Mythic Stone will app
 
 # 14) Category 8: Random Events (Non-Missable)
 
+# 15) Category 9: Completionism
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337464.png">
+
+<big><pre>
+[Shipping Collection (25)](https://retroachievements.org/achievement/303772)
+_Ship every shippable item_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337456.png">
+
+<big><pre>
+[Animal Goods (10)](https://retroachievements.org/achievement/303773)
+_Ship every animal product_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337457.png">
+
+<big><pre>
+[Cook Connoisseur (25)](https://retroachievements.org/achievement/303774)
+_Cook and ship all successful and failed dishes_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337458.png">
+
+<big><pre>
+[Edible Comestibles (10)](https://retroachievements.org/achievement/303775)
+_Ship every wild or purchasable edible item_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337459.png">
+
+<big><pre>
+[Excavation Transport (10)](https://retroachievements.org/achievement/303776)
+_Ship every mine item_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337460.png">
+
+<big><pre>
+[Marine Exhibition (25)](https://retroachievements.org/achievement/303777)
+_Catch all 52 fish and items_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337460.png">
+
+<big><pre>
+[Rod Variation (10)](https://retroachievements.org/achievement/303778)
+_Ship every fish item_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337461.png">
+
+<big><pre>
+[Misc Elements (10)](https://retroachievements.org/achievement/303779)
+_Ship every miscellaneous item_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337462.png">
+
+<big><pre>
+[Vegetables Harvest (10)](https://retroachievements.org/achievement/303780)
+_Ship every crop, flower, mushroom and tree fruit_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337463.png">
+
+<big><pre>
+[Legend of Forget-Me-Not Valley Queens (25)](https://retroachievements.org/achievement/303781)
+_Catch the 6 fish kings_
+</pre></big>
+
 
 # x) Important information for 100%ing the game
 
@@ -314,3 +631,4 @@ The Mythic tier is the next (and last) tier after Blessed. Mythic Stone will app
 * **A Maker shed is a worthy investment and will help you break the game's money system.** There is no better way to make money than to level up crops by planting multiple crops on a single tile then harvesting the leveled-up produce, putting it into the seed maker, planting again, etc.
 * **Start giving gifts to the Mineral Town boys as soon as possible.** You NEED to do this if you want to get their heart events because even at year 3 giving an optimal gift at every opportunity you can still be at Green Heart. A huge pain.
 * **Use the affection exploit to max out Flora's affection and unlock the Hot Spring ASAP.** It's very useful to exploit Fatigue in this way and you can get multiple sprites from this. Make sure you're in for at least an hour at a time every time you use it because the "Use the Hot Spring 100 times" et al require you to be in for at least an hour at a whack.
+* **Get the barns built and adopt one of each animal immediately so you can start raising their affection for the festivals.** That means Cow, Duck, Chicken and Sheep. Baby animals start with a higher affection level so consider hatching a baby duck and chicken because it's trivial, you just throw an egg in the incubator.
