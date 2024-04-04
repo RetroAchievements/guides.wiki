@@ -15,6 +15,8 @@
 
 Harvest Moon DS Cute is the "For Girls" version of Harvest Moon DS - a sort of Pokemon Platinum-esque release that adds new content while fixing some of the most notorious bugs of the old version. And you can play as a girl! You can only marry men, though, because even the (airquotes) "best friends" system was famously patched out due to homophobic censorship. Ah, 2008. You Stardew Valley kids have it easy.
 
+That said, there is [a patch to replace your sprite with the male player](https://www.romhacking.net/hacks/3781/) that has been added to RA patches. I haven't tested it but if you'd prefer to woo boys as a boy, try it out! Thanks to dev **kiwipatches** for checking the memory values.
+
 The base conceit is that you are a farmgirl in Forget-Me-Not Valley. If you ever played A Wonderful Life, yes, it's the same place and the same characters. The Harvest Goddess got sealed away along with her 101 Harvest Sprites and you need to free at least 60 of them via doing a bunch of random tasks like "ship a pineapple" or "brush your animals 500 times" in order to release her.
 
 As a longtime Harvest Moon fan, I find it to be one of the better titles of the series. I think it's good both as a nostalgia revisit and for any hardcore farmhead who is curious about Stardew Valley's forefathers, as this was in ConcernedApe (Stardew dev)'s top 3 favorite Harvest Moons and the inspiration is obvious.
@@ -25,7 +27,7 @@ _**100%ing it is a foolhardy decision and not to be undertaken lightly.**_ That'
 
 ***
 
-Thank you first and foremost to [Bryan1150](https://retroachievements.org/user/Bryan1150) for making the set and [Ushi no Tane](https://fogu.com/hm6), a fansite whose value CANNOT be understated and you should always have open when you're playing this game.
+Thank you first and foremost to [Bryan1150](https://retroachievements.org/user/Bryan1150) for making the set and [Ushi no Tane](https://fogu.com/hm6), a fansite whose value CANNOT be understated and you should always have open when you're playing this game. Most of the information here is from UnT.
 
 # 3) GBA connection info
 Both this game and its predecessor, Harvest Moon DS, have optional connection with the Gameboy Advance cartridges for Harvest Moon: Friends Of Mineral Town/More Friends Of Mineral Town. Unfortunately, Retroarch and Bizhawk do not currently support this, at least not that I could get working. What I ended up having to do is, in short, load the game in DesMuMe STANDALONE, load the GBA cartridge into the second slot, start the game up, save my game after going through the intro, then load that save into Retroarch with the DesMuMe core. If you like to play on Bizhawk, I'm sorry.
@@ -43,6 +45,7 @@ This is required for several of the achievements and unlocks a whole host of cha
 * **Splitting stacks is a pain.** You have to "tap lightly" with your stylus (yes, the inventory management is entirely touch-based, no, there's no way around this) which means tapping it for a fraction of a second... which is much easier to do on real hardware. The only solution I figured out was to tap rapidly with two fingers sideways on my left click button until I finally got a brief enough click. Once you have a cabinet or refrigerator from upgrading your house and using TV Shopping, splitting stacks becomes much easier.
 * **Abuse the Casino's unlocks ASAP.** It will be unlocked automatically after about a week ingame. [Go here](https://fogu.com/hm6/chan3/sprites/index.php) and look under "Brown shop and Casino" to find the casino sprites by examining various parts of the map. Once you've filled them out, buy some medals, play whichever of the games you prefer (Poker is fastest), then abuse the High/Low game to get high amounts of medals. Do this until you can buy the Love Bangle, Truth Bangle and Teleport Stone, which will respectively let you view love points, view your stamina/fatigue, and _**LET YOU TELEPORT ANYWHERE ON THE MAP INSTANTLY**_. These are all intensely useful, but that last one is your best friend.
 * **Buildings can collapse and are more likely to do so depending on their material.** Animals in a collapsed building WILL die. That Fodder shed may be very inexpensive, but I wouldn't recommend it. Lumber is a bit better. Material Stone is a solid choice but still has a slim chance to break, and Golden Lumber is too prohibitively expensive. It is advised to save the day before a typhoon/snowstorm for this reason.
+* **This game is unstable if ran for too long, especially in the casino.** Though not as buggy as its predecessor, RA user **Orph** noted that leaving the game running too long while using turbo can cause it to crash. I don't know entirely how long that entails but you probably want to do card buying sprees and gambling in spurts instead of all at once as a result, and saving frequently. I've seen advice not to save your game in the casino as well. Try saving just outside periodically instead.
 
 # 5) Less important but still good to know info
 * **Buy the rucksack upgrades as soon as you can.**
@@ -80,9 +83,94 @@ _Get your first Gold tool_
 
 You can upgrade a tool using any metal. It goes Copper->Silver->Gold->Mystrile before getting into the more intense mine stuff. If you were to upgrade your tools straight from default to Mystrile, you would not unlock the prerequisites. So make sure you upgrade at least one tool one-at-a-time. May I suggest the Watering Can? Water in the morning, upgrade by one level, and it should be ready the next morning to do more watering.
 
+How do you upgrade your tools in the first place? You'll need to reach that level by using your tools enough (check your progress by tapping your farmer's head on your farm status page) and get an appropriate metal.
+
+You can get metals by unlocking the first mine (go into the mine when no one is there, use the Teleport Stone to go there first thing in the morning or wait until after 9 PM) and digging around. [More information including mining inventories here,](https://fogu.com/hm6/chan5/mining.php) but in short, dig with your hoe until you find stairs, then once you're at a level you're satisfied with, break rocks with your hammer. At floor 6 you should have all the metals available in the rocks. Consider getting, in addition to at least one Copper, Silver and Gold, six Mystrile - one for each of your tools.
+
+# 7) Category 1: Buying and Buildings
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335091.png">
+
+<big><pre>
+[Portable Shipping (1)](https://retroachievements.org/achievement/299882)
+_Buy the basket_
+</pre></big>
+
+The basket costs 5000g at the Supermarket (use the phone in your house). You can throw items into it and then dump it into the shipping bin, but since items stack and there's shipping bins throughout your farm, you're probably never going to use it much. That said, it's the only way to ship cooked items to fill out your shipping list (you have to throw them into the basket and then empty the basket into the bin). You can also unlock a sprite by tossing an item in.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335092.png">
+
+<big><pre>
+[Medium Order (2)](https://retroachievements.org/achievement/299883)
+_Buy the Medium Rucksack_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335093.png">
+
+<big><pre>
+[Deep Inventory (3)](https://retroachievements.org/achievement/299884)
+_Buy the Large Rucksack_
+</pre></big>
+
+The Rucksack upgrades are very simple. Buy them from the Supermarket. The Large rucksack upgrades after you buy the Medium rucksack. Buy them ASAP as more inventory space is always welcome.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337427.png">
+
+<big><pre>
+[Don't Peek (5)](https://retroachievements.org/achievement/303737)
+_Build a bath room in your house_
+</pre></big>
+You have to upgrade your house to the 2nd level before you can get this. The Bath Room reduces a little bit of fatigue and stamina and passes a bit of time, that's it. It's like an indoor hot spring.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337428.png">
+
+<big><pre>
+[Deposit Time (5)](https://retroachievements.org/achievement/303741)
+_Build a toilet room in your house_
+</pre></big>
+
+The Toilet Room is just like the bath room but takes less time and restores less, and also raises the question of where your farmer was using the bathroom before this. If you're wondering why they're separate, it's way more common to take baths as a leisure thing in Japanese culture, so I guess a room for baths separate from your toilet isn't that weird.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337424.png">
+
+<big><pre>
+[Mansion Luxury (10)](https://retroachievements.org/achievement/303738)
+_Fully expand your house_
+</pre></big>
+
+You don't have to buy the Bath Room and Toilet Room for this, just get both of the House Upgrades. They'll cost a lot of money unless you get the Stone yourself. Consider mining as much stone as you can then buying the remainder if you're having trouble making the difference.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337435.png">
+
+<big><pre>
+[Underground Farm (10)](https://retroachievements.org/achievement/303752)
+_Build all three levels of the basement_
+</pre></big>
+
+The Basements are extremely expensive but very worth it. Using **Suns** from the 3rd Mine (Gotz gives you one for free when each basement is built, too), you can control the climate and plant crops of a certain season there no matter what season it is outside. Underground Greenhouse, basically. While it's tempting to build these out of Lumber, if one Basement collapses then all the Basements below it will collapse, so you should probably use Material Stone. Combined with the Maker Machine, this is a good way to level up crops and break the money system.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337425.png">
+
+<big><pre>
+[Embellishing the Interior (10)](https://retroachievements.org/achievement/303739)
+_Buy all the furniture_
+</pre></big>
+
+In order to do this, you'll have to buy everything from the TV Shopping Catalogue (sprite channel 2, unlocked by buying items from the Supermarket for at least 10 separate days, doesn't have to be consecutive) once your house has both upgrades. You will also need to buy the TV and DVD Player from Van.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337426.png">
+
+<big><pre>
+[Do I Look DS Cute? (10)](https://retroachievements.org/achievement/303740)
+_Buy all the outfits [Except Bamboo forest]_
+</pre></big>
+
+TODO
 
 
-# 5) Category 1: Tools and Mining
+
+
+# 8) Category 2: Tools and Mining
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335090.png">
 
@@ -91,10 +179,138 @@ You can upgrade a tool using any metal. It goes Copper->Silver->Gold->Mystrile b
 _Get the fishing rod_
 </pre></big>
 
+Visit Galen's home between 12 and 2 PM on a Saturday to receive this event. Make sure ALL of your rucksack spaces are empty. Even the Accessory slot. He's the house in the bottom right corner of the map in the middle of the spiral.
 
-# 6) Important information for 100%ing the game
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335097.png">
+
+<big><pre>
+[Mystical Ore (10)](https://retroachievements.org/achievement/301395)
+_Get your first Mystrile tool_
+</pre></big>
+
+Using the information outlined in the Missables section, upgrade a single tool to Mystrile.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335731.png">
+
+<big><pre>
+[Mystical Tools (25)](https://retroachievements.org/achievement/301947)
+_Upgrade all your tools to the Mystrile tier_
+</pre></big>
+
+Upgrade all your tools. If you're having trouble getting certain tools high enough (like the Sickle or Fishing Rod), you can go inside and stare at a wall and use the tool over and over, then drink a Bodigizer XL (if you have enough money) and do it again. Leveling your Hoe, Hammer and Watering Can should be trivial through regular play.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337423.png">
+
+<big><pre>
+[The Blade of Evil's Bane (5)](https://retroachievements.org/achievement/303274)
+_Get the legendary sword from the second mine_
+</pre></big>
+
+For info on descending the mines, [see this guide by UnT.](https://fogu.com/hm6/chan5/mine_descent.php) TLDR: bring Bodigizer XLs (bought from Van on the 3rd and 8th) and be prepared to savescum.
+
+Once your tools are **all fully upgraded to Mystrile including the Fishing Rod**, you can set about getting to the bottom of the Second Mine. That mine is unlocked after you reach the bottom of the First Mine and, again, go into the Mine Entrance while Carter and Flora aren't there (so very early in the morning or very late at night). You can unlock the Second Mine before fully upgrading your tools but you won't get the sword at the bottom without them.
+
+At the very bottom of the second mine (floor 255), clear all of the enemies, and then the rock blocking the exit should disappear. You can now get the Sword. It takes a lot of stamina but oh my god, it's a sword! It'll do a lot of damage to enemies and it can be used to destroy the big rocks surrounding the cave behind the waterfall to the left of Carter's tent, which hides a secret field that makes crops grow super fast. **You have to press the A button next to these rocks with the sword equipped, just swinging it like a tool will not work.**
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337255.png">
+
+<big><pre>
+[Don't Let it Fall! (5)](https://retroachievements.org/achievement/301946)
+_Find one cursed tool_
+</pre></big>
+
+Read [this guide on cursed tool locations](https://fogu.com/hm6/chan2/alltools.php) and also [this guide on savescumming the mines](https://fogu.com/hm6/chan2/cursedtrick.php). They're in the 3rd mine. See above about needing to finish upgrading your tools before you even start on this mine.
+
+**DO NOT EQUIP CURSED TOOLS** or you will be unable to equip them. They cost a ton of stamina to use and it's not worth it.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335732.png">
+
+<big><pre>
+[Curse of the Rancher (10)](https://retroachievements.org/achievement/301948)
+_Find all the cursed tools in the 3rd Mine_
+</pre></big>
+
+Pretty simple... on paper. In practice, you can spend 20+ minutes savescumming for a single tool even when they're supposed to be on that floor. I spread it out by only getting one or two tools a day.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337256.png">
+
+<big><pre>
+[Holy Tool (10)](https://retroachievements.org/achievement/303266)
+_Bless your first cursed tool_
+</pre></big>
+
+You will need 100,000g to bless a cursed tool - equip it and call the Church on your phone (make sure he's open first before you equip it lol). Consider putting this off until you're making money more reliably. I would definitely also prioritize blessing the Watering Can and the Hammer. The Hammer, once blessed, can break all of the big rocks by Carter's minesite and the first Hot Spring, which gives a lot of Material Stone.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337257.png">
+
+<big><pre>
+[Praying Worked (25)](https://retroachievements.org/achievement/303267)
+_Bless all your cursed tools_
+</pre></big>
+
+Simple. Once you've found all the cursed tools, bless them.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337258.png">
+
+<big><pre>
+[Lady of Lumber (10)](https://retroachievements.org/achievement/303268)
+_Upgrade your axe to the Mythic tier_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337259.png">
+
+<big><pre>
+[Fishing Simulator (10)](https://retroachievements.org/achievement/303269)
+_Upgrade your fishing rod to the Mythic tier_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337260.png">
+
+<big><pre>
+[Megaton Hammer (10)](https://retroachievements.org/achievement/303270)
+_Upgrade your hammer to the Mythic tier_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337261.png">
+
+<big><pre>
+[Digging Drill (10)](https://retroachievements.org/achievement/303271)
+_Upgrade your hoe to the Mythic tier_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337262.png">
+
+<big><pre>
+[Farm Reaper (10)](https://retroachievements.org/achievement/303272)
+_Upgrade your sickle to the Mythic tier_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337263.png">
+
+<big><pre>
+[I Can Water (10)](https://retroachievements.org/achievement/303273)
+_Upgrade your watering can to the Mythic tier_
+</pre></big>
+
+The Mythic tier is the next (and last) tier after Blessed. Mythic Stone will appear in the mine **only after all of your tools are blessed.** I highly recommend prioritizing the Watering Can. For information on the floors the Mythic Stone appears on, [see here](https://fogu.com/hm6/chan2/alltools.php).
+
+# 9) Category 3: Sprites
+
+# 10) Category 4: Festivals
+
+# 11) Category 5: Animals
+
+# 12) Category 6: Casino and Games
+
+# 13) Category 7: Affection-based
+
+# 14) Category 8: Random Events (Non-Missable)
+
+
+# x) Important information for 100%ing the game
 
 * **Unlock the Goddess as soon as you can and start giving gifts to her.** It doesn't matter if the gifts suck. She has an event that requires 500 gifts given, so get cracking.
 * **Once you get the Fridge, store 10-20 of every item/crop.** This will make cooking less tedious. You'll need more milk than anything, for various Butter recipes. Make sure to save a few Magic Red Flowers too.
 * **A Maker shed is a worthy investment and will help you break the game's money system.** There is no better way to make money than to level up crops by planting multiple crops on a single tile then harvesting the leveled-up produce, putting it into the seed maker, planting again, etc.
 * **Start giving gifts to the Mineral Town boys as soon as possible.** You NEED to do this if you want to get their heart events because even at year 3 giving an optimal gift at every opportunity you can still be at Green Heart. A huge pain.
+* **Use the affection exploit to max out Flora's affection and unlock the Hot Spring ASAP.** It's very useful to exploit Fatigue in this way and you can get multiple sprites from this. Make sure you're in for at least an hour at a time every time you use it because the "Use the Hot Spring 100 times" et al require you to be in for at least an hour at a whack.
