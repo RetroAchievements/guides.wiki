@@ -174,8 +174,6 @@ TODO
 [Flying Space (5)](https://retroachievements.org/achievement/303753)
 _Build a bird shed_
 </pre></big>
-
-TODO
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337437.png">
 
@@ -184,7 +182,16 @@ TODO
 _Build an animal shed_
 </pre></big>
 
-TODO
+Both of these are what they say on the tin. Even though animal goods are relatively pointless as far as getting you money in the long run, it's good to get them built early so you can start raising animal affection. Ideally, build them out of Material Stone even though it's expensive, because if the buildings collapse in bad weather, the animals inside _will_ die.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337441.png">
+
+<big><pre>
+[Ducky Home (5)](https://retroachievements.org/achievement/303758)
+_Build a duck pond_
+</pre></big>
+
+The Duck Pond is a prerequisite for owning Ducks. Consider building it in front of your chicken coop so that when you take your ducks outside, they can bathe in it. I don't actually know if that raises their affection or anything but it looks cute :)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337438.png">
 
@@ -193,14 +200,7 @@ TODO
 _Build a fodder silo_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337439.png">
-
-<big><pre>
-[Mmm... Shrooms (5)](https://retroachievements.org/achievement/303756)
-_Build a mushroom shed_
-</pre></big>
-
+Building a Fodder silo means that, at least until you reach 999 Fodder, any Grass you cut on your farm will go into that fodder silo rather than your inventory. This means you can pull it out of the fodder storage in the barn, as well. Saves you a few inventory slots.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337440.png">
 
@@ -209,15 +209,8 @@ _Build a mushroom shed_
 _Build all 3 storage sheds_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337441.png">
-
-<big><pre>
-[Ducky Home (5)](https://retroachievements.org/achievement/303758)
-_Build a duck pond_
-</pre></big>
-
-    
+The storage sheds for Lumber, Stone and Gold Lumber are the same as the fodder silo in that once you build them, any time you smash a rock or chop a twig, the material from that will be instantly teleported to the shed instead of popping into your hands. Makes getting material much less time consuming and frees up inventory slots. Since Gold Lumber costs so much and you rarely ever get any of it, you can prioritize that one for last.
+ 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337442.png">
 
 <big><pre>
@@ -225,6 +218,7 @@ _Build a duck pond_
 _Build a maker shed_
 </pre></big>
 
+The Maker Shed is only available after you upgrade your house at least once and own at least 1 poultry barn and 1 livestock barn. Though expensive, it's a great investment, largely because of the Seed Maker that allows you to level up your crops. You will have to get the Makers made by the Blacksmith, though.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337443.png">
 
@@ -233,13 +227,25 @@ _Build a maker shed_
 _Get all the makers_
 </pre></big>
 
-    
+The Makers are built by the Blacksmith for 20,000g each and a piece of Adamantite, available from the 3rd Mine. In order, I would recommend the Seed Maker first, then the Cannery Maker (makes your crops sell for more), then whatever else.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337439.png">
+
+<big><pre>
+[Mmm... Shrooms (5)](https://retroachievements.org/achievement/303756)
+_Build a mushroom shed_
+</pre></big>
+
+The Mushroom Shed is required if you're going to 100% the game, but it's not very good for money. You can use the Seed Maker to turn mushrooms into spores (you can also buy Shiitake spores from Vesta after you build the shed) and grow mushrooms on pieces of lumber, but there's only 6 slots. They need to be watered daily and can grow to S, M and L, all of which are required for filling out your shipping list. Definitely something to leave for when you have spare money.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337444.png">
 
 <big><pre>
 [Island of Sunshine (50)](https://retroachievements.org/achievement/303761)
 _Build the cottage on the desert island_
 </pre></big>
+
+TODO
 
 # 8) Category 2: Tools and Mining
 
@@ -364,7 +370,6 @@ _Upgrade your watering can to the Mythic tier_
 </pre></big>
 
 The Mythic tier is the next (and last) tier after Blessed. Mythic Stone will appear in the mine **only after all of your tools are blessed.** I highly recommend prioritizing the Watering Can. For information on the floors the Mythic Stone appears on, [see here](https://fogu.com/hm6/chan2/alltools.php).
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337450.png">
 
@@ -389,12 +394,16 @@ _Bless all the pendant and earrings cursed accessories_
 _Bless all the ring, shoe and hats cursed accessories_
 </pre></big>
 
+This is not dissimilar to the cursed tools in the mine. You'll have to find the accessories through savescumming to reach certain floors (and they're not a guaranteed spawn - so you can save on the floor right before, go down, reload if it doesn't spawn, go down again, etc). More info on the floors [here](https://fogu.com/hm6/chan2/curseditems.php). Blessing each accessory will once again cost 100,000g.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337449.png">
 
 <big><pre>
 [Creatures of the Underground (10)](https://retroachievements.org/achievement/303768)
 _Kill all the mine creatures_
 </pre></big>
+
+TODO
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337455.png">
 
@@ -403,6 +412,7 @@ _Kill all the mine creatures_
 _Find all the mine items_
 </pre></big>
 
+TODO
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337448.png">
 
@@ -411,6 +421,7 @@ _Find all the mine items_
 _Find all the wonderful stones in the 4th mine and ask for the Goddess Gift_
 </pre></big>
 
+TODO
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337445.png">
 
@@ -419,7 +430,6 @@ _Find all the wonderful stones in the 4th mine and ask for the Goddess Gift_
 _Unlock the 2nd mine_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337446.png">
 
 <big><pre>
@@ -427,13 +437,14 @@ _Unlock the 2nd mine_
 _Unlock the 3rd mine_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337453.png">
 
 <big><pre>
 [999 Cute Floors of Death (25)](https://retroachievements.org/achievement/303766)
 _Unlock the 4th mine_
 </pre></big>
+
+Each of these is quite simple. You have to enter the mine entrance once you've reached the bottom of the prior mine - floors 10, 255, 999 respectively. You will get a notification from Guts/The Goddess once you reach the bottom.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337454.png">
 
@@ -442,6 +453,7 @@ _Unlock the 4th mine_
 _Reach the bottom of the 4th mine_
 </pre></big>
 
+TODO
 
 # 9) Category 3: Sprites
 
@@ -451,6 +463,7 @@ _Reach the bottom of the 4th mine_
 [Scarlet Group (10)](https://retroachievements.org/achievement/303782)
 _Rescue all the Red Team sprites_
 </pre></big>
+
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337466.png">
