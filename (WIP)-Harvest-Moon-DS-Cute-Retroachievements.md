@@ -32,7 +32,7 @@ This guide was authored by [prettypinkpansy](https://retroachievements.org/user/
 # 3) GBA connection info
 Both this game and its predecessor, Harvest Moon DS, have optional connection with the Gameboy Advance cartridges for Harvest Moon: Friends Of Mineral Town/More Friends Of Mineral Town. Unfortunately, Retroarch and Bizhawk do not currently support this, at least not that I could get working. What I ended up having to do is, in short, load the game in DesMuMe STANDALONE, load the GBA cartridge into the second slot, start the game up, save my game after going through the intro, then load that save into Retroarch with the DesMuMe core. If you like to play on Bizhawk, I'm sorry.
 
-This is required for several of the achievements and unlocks a whole host of characters and is thus advisable to do. [Info + how to test it.](https://retroachievements.org/viewtopic.php?t=15068&c=208979#208979)
+**This is required for over 30 achievements** and unlocks a whole host of characters and is thus advisable to do. [Info + how to test it.](https://retroachievements.org/viewtopic.php?t=15068&c=208979#208979)
 
 # 4) Important starting info
 * **Pressing F11** will hide your mouse cursor and lock it to the DS screen. Useful if you're having trouble with your mouse cursor being offset from your touch cursor.
