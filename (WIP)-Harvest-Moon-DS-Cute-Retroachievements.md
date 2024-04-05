@@ -27,7 +27,7 @@ _**100%ing it is a foolhardy decision and not to be undertaken lightly.**_ That'
 
 ***
 
-Thank you first and foremost to [Bryan1150](https://retroachievements.org/user/Bryan1150) for making the set and [Ushi no Tane](https://fogu.com/hm6), a fansite whose value CANNOT be understated and you should always have open when you're playing this game. Most of the information here is from UnT.
+This guide was authored by [prettypinkpansy](https://retroachievements.org/user/prettypinkpansy). Thank you first and foremost to [Bryan1150](https://retroachievements.org/user/Bryan1150) for making the set and [Ushi no Tane](https://fogu.com/hm6), a fansite whose value CANNOT be understated and you should always have open when you're playing this game. Most of the information here is from UnT.
 
 # 3) GBA connection info
 Both this game and its predecessor, Harvest Moon DS, have optional connection with the Gameboy Advance cartridges for Harvest Moon: Friends Of Mineral Town/More Friends Of Mineral Town. Unfortunately, Retroarch and Bizhawk do not currently support this, at least not that I could get working. What I ended up having to do is, in short, load the game in DesMuMe STANDALONE, load the GBA cartridge into the second slot, start the game up, save my game after going through the intro, then load that save into Retroarch with the DesMuMe core. If you like to play on Bizhawk, I'm sorry.
@@ -457,6 +457,16 @@ TODO
 
 # 9) Category 3: Sprites
 
+I will be marking the sprites based on difficulty.
+
+* **Trivial**: Something you can do with relative ease.
+* **Easy**: Something that may take slight effort, but still a simple ask.
+* **Medium**: Something that may take moderate time/effort or require money to brute force.
+* **Hard**: Something that may take more sustained time, effort, planning and/or tedium. Most "hard" ratings are just tedious as hell.
+* **Unreasonable**: Something best left for last.
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337465.png">
 
 <big><pre>
@@ -464,8 +474,31 @@ TODO
 _Rescue all the Red Team sprites_
 </pre></big>
 
+Unlocking the Red Team (which handles feeding your animals and shipping their produce) is a mixed bag mostly involving using the onscreen Touch Glove minigames, which can become very tedious.
 
-    
+|   |   |   |
+|:--|:--|:--|
+|**Medium**|Red Ribbon (Leader)|Have some combination of 10 Cows or Sheep (3 cows and 7 sheep, or 10 cows, etc). This requires 3 barns to be constructed and conflicts with Woohoo's requirements - see below.|
+|**Medium**|Wooly|Ship any combination of at least 300 milk/eggs/wool, e.g. 150 milk/150 eggs, or 300 eggs, etc. Processed items (like cheese) don't count.|
+|**Medium**|Laine|Ship any combination of at least 500 milk/eggs/wool.|
+|**Hard**|Essa|Ship any combination of at least 1000 milk/eggs/wool.|
+|**Medium**|Betty|Use the Touch Glove to cut wool 100 times. See below for wool strategies.|
+|**Hard**|Chamy|Use the Touch Glove to cut wool 300 times.|
+|**Hard**|Ole|Use the Touch Glove to cut wool 700 times.|
+|**Easy**|Sue|Use the Touch Glove to collect Milk 100 times.|
+|**Medium**|Magic|Use the Touch Glove to collect Milk 300 times.|
+|**Hard**|Bali|Use the Touch Glove to collect Milk 700 times. If you've built the barns for Red Ribbon, I suggest getting 10 cows for this reason - you should have this over with in 70 days.|
+|**Medium**|Mick|Have some combination of 10 Chickens or Ducks, e.g. 3 chickens and 7 ducks, 10 chickens, etc. You will require 3 Bird Coops.|
+|**Hard**|Woohoo|Have some combination of 20 Chickens or Ducks. You will require 5 Bird Coops which conflicts with Red Ribbon. See below.|
+
+### Red Ribbon and Woohoo
+You can only have a total of 7 barns and/or coops combined, meaning that having 5 coops for Woohoo and 3 barns for Red Ribbon cannot happen at the same time. But Gotz can demolish buildings for you, so consider which animals you'd like to have ahead of time. If you don't want that many animals in general, you can build cheap Wood buildings, buy the animals, sell them once you have the sprite, then have Gotz demolish them. **There is a sprite for 15 baby animal births on your farm** (see Yellow Team) and having a bunch of chicken coops built is a great opportunity to get this done fast, so consider doing that while trying to get Woohoo.
+
+### Wool strategies
+Sheep wool is tedious and annoying because you can only shear every once in a while instead of every day. However, you can shear small parts of the sheep until you get a S wool, then back out, then shear another part, then back out, et cetera in order to get a maximum of 6 shears per sheep. Supposedly, you can also let the timer run out without shearing and it will still count as a shear, but I haven't confirmed this.
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337466.png">
 
 <big><pre>
@@ -473,6 +506,24 @@ _Rescue all the Red Team sprites_
 _Rescue all the Orange Team sprites_
 </pre></big>
 
+The Orange Team are some of the easiest sprites in the game to unlock, requiring you to harvest Lumber and Stone, which is also what they do if you hire them.
+
+|   |   |   |
+|:--|:--|:--|
+|**Medium**|Oran (Leader)|Successfully complete the [Thomas' Winter Request](https://fogu.com/hm6/chan6/events/thomas_request.php) event on Winter 2.|
+|**Trivial**|Bran|Chop 100 small sticks with your Axe.|
+|**Easy**|Decoy|Chop 250 small sticks with your Axe.|
+|**Easy**|Woody|Chop 500 small sticks with your Axe.|
+|**Easy**|Pierre|Chop up 15 big tree stumps with your Axe. You'll need a Copper or higher axe for this.|
+|**Trivial**|Tilus|Destroy 100 small stones with your Hammer.|
+|**Easy**|Stony|Destroy 250 small stones with your Hammer.|
+|**Easy**|Rosh|Destroy 500 small stones with your Hammer.|
+|**Easy**|Alpen|Destroy 5 large round rocks with your Hammer. You'll need a Copper or higher hammer for this.|
+|**Easy**|Rocky|Destroy 15 large round rocks with your Hammer. You'll need a Copper or higher hammer for this.|
+|**Easy**|Valie|Upgrade your axe to Mythril (level 5) then use it.|
+|**Hard**|Fen|Find the Cursed Hammer in the 3rd mine then have it blessed by the Church.|
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337467.png">
 
@@ -481,7 +532,25 @@ _Rescue all the Orange Team sprites_
 _Rescue all the Yellow Team sprites_
 </pre></big>
 
-    
+The Yellow Team governs Brushing & Petting your animals, and most tasks require you to do this, with and without the Touch Glove.
+
+|   |   |   |
+|:--|:--|:--|
+|**Hard**|Canary (Leader)||
+|**Trivial**|Kali||
+|**Easy**|Johnny||
+|**Medium**|Brushy||
+|**Medium**|Mouton||
+|**Medium**|Boohoo||
+|**Hard**|Canal||
+|**Hard**|Meow||
+|**Easy**|Beta||
+|**Medium**|Aiylee||
+|**Hard**|Pompom||
+|**Hard**|Zoo||
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337468.png">
 
 <big><pre>
@@ -489,6 +558,20 @@ _Rescue all the Yellow Team sprites_
 _Rescue all the Green Team sprites_
 </pre></big>
 
+|   |   |   |
+|:--|:--|:--|
+|**Easy**|Forest (Leader)||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337469.png">
 
@@ -497,6 +580,7 @@ _Rescue all the Green Team sprites_
 _Rescue all the Blue Team sprites_
 </pre></big>
 
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337470.png">
 
@@ -505,6 +589,7 @@ _Rescue all the Blue Team sprites_
 _Rescue all the Indigo Team sprites_
 </pre></big>
 
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337471.png">
 
@@ -513,6 +598,7 @@ _Rescue all the Indigo Team sprites_
 _Rescue all the Purple Team sprites_
 </pre></big>
 
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337472.png">
 
@@ -521,6 +607,7 @@ _Rescue all the Purple Team sprites_
 _Rescue all the Brown Team sprites_
 </pre></big>
 
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337473.png">
 
@@ -529,6 +616,7 @@ _Rescue all the Brown Team sprites_
 _Rescue all the Black Team sprites_
 </pre></big>
 
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337474.png">
 
