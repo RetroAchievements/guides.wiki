@@ -482,7 +482,7 @@ _Rescue all the Red Team sprites_
 
 Unlocking the Red Team (which handles feeding your animals and shipping their produce) is a mixed bag mostly involving using the onscreen Touch Glove minigames, which can become very tedious.
 
-|   |   |   |
+|Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
 |**Medium**|Red Ribbon (Leader)|Have some combination of 10 Cows or Sheep (3 cows and 7 sheep, or 10 cows, etc). This requires 3 barns to be constructed and conflicts with Woohoo's requirements - see below.|
 |**Medium**|Wooly|Ship any combination of at least 300 milk/eggs/wool, e.g. 150 milk/150 eggs, or 300 eggs, etc. Processed items (like cheese) don't count.|
@@ -514,7 +514,7 @@ _Rescue all the Orange Team sprites_
 
 The Orange Team are some of the easiest sprites in the game to unlock, requiring you to harvest Lumber and Stone, which is also what they do if you hire them.
 
-|   |   |   |
+|Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
 |**Medium**|Oran (Leader)|Successfully complete the [Thomas' Winter Request](https://fogu.com/hm6/chan6/events/thomas_request.php) event on Winter 2.|
 |**Trivial**|Bran|Chop 100 small sticks with your Axe.|
@@ -540,7 +540,7 @@ _Rescue all the Yellow Team sprites_
 
 The Yellow Team governs Brushing & Petting your animals, and most tasks require you to do this, with and without the Touch Glove.
 
-|   |   |   |
+|Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
 |**Hard**|Canary (Leader)|Have 15 total baby animal births on your farm. The quickest way to do this is to hatch baby chickens or ducks. The problem, of course, is that you can only incubate one egg at a time, you can't hold more than 4 birds per coop, and birds must be adults to sell them to Popuri. Consider combining this with Woohoo (Red Team)'s requirements - you'll need a bunch of bird coops built anyway so you can incubate a bunch of chickens at once.|
 |**Trivial**|Kali|Brush, talk to, or pick up animals at least 50 times WITHOUT the touch glove. As far as I'm aware you cannot accelerate this by talking to the same animal 50 times a day.|
@@ -566,7 +566,7 @@ _Rescue all the Green Team sprites_
 
 The Green Team manages harvesting your crops. Most of their sprites are extremely simple to unlock, meaning they're great to prioritize if you're trying to get the Harvest Goddess unlocked.
 
-|   |   |   |
+|Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
 |**Easy**|Forest (Leader)|Upgrade your Sickle to Mythril and use the tool.|
 |**Trivial**|Fraw|Ship 1000 items using the Shipping Bin. This is simple once you realize you can ship ANYTHING, including weeds. Spend a few days picking all the weeds everywhere in the Valley and you'll have it.|
@@ -592,7 +592,7 @@ _Rescue all the Blue Team sprites_
 
 The Watering Team waters your crops, and I wish I could say they were less of a pain than they are. Several of these are "water a secret square". What does that mean? Somewhere in the valley on the various plots of farmland are randomly generated secret squares. You have to till the square then water it to unlock these sprites. These spots are decided when you start a new game, so... I can't tell you where they are! Good luck! They can **not** be on your farmland, they're somewhere in the Valley. I recommend waiting until your tools are upgraded more highly and you have some stamina restoratives to make the work less tedious, then mark off the areas one by one until you've found all three.
 
-|   |   |   |
+|Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
 |**Hard**|Ceruleano (Leader)|Water a secret square somewhere in the Valley.|
 |**Easy**|Chorori|Water a total 1000 squares of crop land. Squares watered by the Watering Team do count towards this goal, but you'll have to water at least one square to unlock the sprite yourself.|
@@ -622,7 +622,7 @@ I recommend having them fish in a few different areas per season to fill out you
 
 A reminder you can unlock the fishing rod by visiting Galen, living in the house on the twisty hill in the bottom right of the map, during the rare times he's in his house - a Saturday between 12 pm and 2 pm.
 
-|   |   |   |
+|Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
 |**Medium**|Blue (Leader)|Use your fishing rod on the Hot Spring in the bottom right of the map, which is unlocked by being max affection with Flora and triggering an event. [See here for details.](https://fogu.com/hm6/chan6/events/forgirl_a4_hotspring.php) You can use an exploit to raise Flora's affection quickly - bring your cat to her and show her the cat over and over. Once the Hot Spring is unlocked, go around on the right to reach the top of it and cast your line into the water.|
 |**Trivial**|Paige|Catch a total of 50 fish. As mentioned, fish caught by the Indigo Team go towards this total. You can look at your shipped item list to view how many fish they've caught and shipped. Fish of any size contribute towards this goal.|
@@ -648,7 +648,7 @@ _Rescue all the Purple Team sprites_
 
 The Stamina Recovery Team will recover your stamina every 30 minutes, but they're a bit of an odd group to unlock, ranging from slightly to extremely tedious. You can have them heal you once every ingame half-hour. If you're hiring them just to unlock their sprites, I recommend hiring them for a day at a time because it WILL get tedious hitting the "yes, keep working tomorrow" dialogue every time and if you only hire them for a day, you can skip it. In general, these are some of the more tedious sprites to get since you basically just have to hang around talking to them every 30 minutes until it unlocks.
 
-|   |   |   |
+|Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
 |**Hard**|Violetto (Leader)|Use the Hot Spring in the bottom right of the map (unlocked by befriending Flora as outlined in the Indigo Team section above) at least 200 times for at least 1 ingame hour at a time. If you have some spare time at the end of a day you can just hop in, wait an hour, then hop back out. I like to wait 10 extra minutes to make sure it counted a whole hour - get in at 5 PM, leave at 6:10 PM, get in at 6:10 PM, leave at 7:20 PM, et cetera.|
 |**Medium**|Nette|Hire the Healing Team and have them restore your Stamina 100 times.|
@@ -674,7 +674,7 @@ _Rescue all the Brown Team sprites_
 
 The members of the Casino Team work to staff the Sprite Tree and the casino inside of it and are, fortunately, all extremely simple to unlock.
 
-|   |   |   |
+|Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
 |**Trivial**|Guts|This sprite is unlocked from the start of the game. He's who you talk to in the Sprite Tree to hire Sprites.|
 |**Trivial**|Jackie|Try to leave Forget-Me-Not Valley by following the path east of Vesta's farm. Once unlocked, Jackie... continues to prevent you from leaving the valley. Wow, thanks!|
@@ -695,7 +695,7 @@ _Rescue all the Black Team sprites_
 
 The Sprite Station sprites manage the various TV stations you can watch using your touch screen. They range from "interesting novelty" to "extremely useful" and are largely _fairly_ simple to unlock... except for Pluto, arguably the worst sprite in the game.
 
-|   |   |   |
+|Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
 |**Trivial**|Mercury|Mercury is unlocked from the start of the game. Once rescued Mercury tells you the weather forecast for tomorrow. Weather forecasts are only decided one day in advance, so if you'd like to game the weather for the 14th, you'd save the night of the 12th, then reload if you wake up on the 13th and find it's not what you want.|
 |**Trivial**|Venus|Purchase an item from the Supermarket for at least 10 days. You can just buy like, a riceball or something. It doesn't have to be consecutive. This unlocks TV Shopping, which will mostly sell gag products, but occasionally sell something useful, like furniture. Check this every day and buy all the items available, as even when they look worthless like the table, they'll unlock other things (and go towards your "have all the furniture" achievement).|
@@ -1273,7 +1273,7 @@ It's worth noting this does not work for raising Love Points, but Love Points do
 
 The villagers you CANNOT do this with, and the alternative strategies for them, are as follows:
 
-|   |   |
+|Name|Requirement|
 |:--|:--|
 |Patrick|He's the one wearing green, don't get him twisted with his brother Kassey who wears blue. Show him your dog instead.|
 |Popuri|Popuri hates dogs and cats because she lives on a farm with birds. Give her gifts instead. She likes Chocolate, which you can buy from the supermarket, so just get a bunch of those. Her birthday is Summer 03 if you want to optimize.|
