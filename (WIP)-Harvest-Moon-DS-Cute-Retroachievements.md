@@ -34,7 +34,14 @@ Both this game and its predecessor, Harvest Moon DS, have optional connection wi
 
 **This is required for over 30 achievements** and unlocks a whole host of characters and is thus advisable to do. [Info + how to test it.](https://retroachievements.org/viewtopic.php?t=15068&c=208979#208979)
 
-# 4) Important starting info
+# 4) THIS GAME IS UNSTABLE IF RAN FOR TOO LONG
+Though not as buggy as its predecessor Harvest Moon DS, Harvest Moon DS Cute is not the paragon of stability. RA user **Orph** noted that leaving the game running too long while using fast forward to buy cards can cause it to crash. I've also heard advice that the game is particularly unstable inside the Harvest Sprite tree and its casino back room.
+
+Both of these anecdotes track with my experience. It seems like even 20-30 realtime minutes of fast forwarding to buy card packs in the sprite tree can cause this, so you probably want to do card buying sprees or gambling in spurts instead of all at once just to be safe. Stop every 5-10 minutes to go and save. I've seen advice not to save your game in the sprite tree as well, so try saving just outside periodically instead. It seems connected specifically to the sprite tree - I've been able to spend hours in other areas, including the mines, without issue.
+
+That said, even when you think you're safe from crashes, I've had it crash the next ingame morning after doing a bunch of turbo card buying the day before - crashes can happen on a delay, it seems. So if you want to be totally safe, reload the ROM into Retroarch after you're finished in the sprite tree and saved your game. Why does this happen? Why does it seem centered around the Sprite Tree? No idea, could be a memory leak. As long as you get in the habit of saving frequently during long fast-forward sessions, you should be fine. I recommend saving fairly frequently outside of that just because this is a game that rewards being able to easily hop back a day in your progress.
+
+# 5) Important starting info
 * **Pressing F11** will hide your mouse cursor and lock it to the DS screen. Useful if you're having trouble with your mouse cursor being offset from your touch cursor.
 * **Time does not pass indoors.** Use this for menu and inventory management.
 * **You can tap various icons on your farm info page** including your head, your animals, your shipped items, etc to view detailed breakdowns.
@@ -45,19 +52,18 @@ Both this game and its predecessor, Harvest Moon DS, have optional connection wi
 * **Splitting stacks is a pain.** You have to "tap lightly" with your stylus (yes, the inventory management is entirely touch-based, no, there's no way around this) which means tapping it for a fraction of a second... which is much easier to do on real hardware. The only solution I figured out was to tap rapidly with two fingers sideways on my left click button until I finally got a brief enough click. Once you have a cabinet or refrigerator from upgrading your house and using TV Shopping, splitting stacks becomes much easier.
 * **Abuse the Casino's unlocks ASAP.** It will be unlocked automatically after about a week ingame. [Go here](https://fogu.com/hm6/chan3/sprites/index.php) and look under "Brown shop and Casino" to find the casino sprites by examining various parts of the map. Once you've filled them out, buy some medals, play whichever of the games you prefer (Poker is fastest), then abuse the High/Low game to get high amounts of medals. Do this until you can buy the Love Bangle, Truth Bangle and Teleport Stone, which will respectively let you view love points, view your stamina/fatigue, and _**LET YOU TELEPORT ANYWHERE ON THE MAP INSTANTLY**_. These are all intensely useful, but that last one is your best friend.
 * **Buildings can collapse and are more likely to do so depending on their material.** Animals in a collapsed building WILL die. That Fodder shed may be very inexpensive, but I wouldn't recommend it. Lumber is a bit better. Material Stone is a solid choice - though it still has a slim chance to break, Golden Lumber is too prohibitively expensive. It is advised to save the day before a typhoon/snowstorm in case something collapses.
-* **This game is unstable if ran for too long, especially in the casino.** Though not as buggy as its predecessor, RA user **Orph** noted that leaving the game running too long while using fast forward can cause it to crash. I don't know entirely how long that entails - probably some hours - but you probably want to do card buying sprees and gambling in spurts instead of all at once just to be safe, and save frequently. I've seen advice not to save your game in the casino as well. Try saving just outside periodically instead.
 
-# 5) Less important but still good to know info
+# 6) Less important but still good to know info
 * **Buy the rucksack upgrades as soon as you can.** More inventory space is always good.
 * **Start breaking rocks when you see them.** Larger rocks require an upgraded hammer - you can charge your tools up to use them at higher levels. Rocks will give you material stone, which you can use to make buildings and upgrades.
 * **Those sticks you find on your farm can be used as a makeshift fence** to pen in your animals. You can also use material stone/wood stumps for this but they degrade over time. Sticks do not. (Rocks can be used for the same purpose but Material Stone is more valuable for buildings.)
 * **Animals do not like being out in bad weather.** This includes your pets. Also, wild dogs come out at night and can harass your animals, so you can either pen them in or take them inside before 8 PM. I like to pen them in because I'm lazy, and I keep my dog separate from the rest of my animals because the dog can alarm them by barking at the wild dogs. I use a fence that is two sticks wide on almost all sides to make all of this less likely to happen, but sometimes your animals will just be unhappy the next morning anyway. You can largely ignore this unless they get sick, in which case they will require medicine.
 * **The touch glove is tedious but it is the best way to raise affection.** Raising affection with animals takes an absurdly long time in this game unless you use the Touch Glove and it is required to unlock a bunch of the sprites, so get accustomed to it. Swipe your "stylus" quickly and vigorously. The highest increase is red heart for petting and at least 7000 LP in the washing minigame, but it's not great for your wrist to go for these consistently, so I simply go for Green in petting and 3000+ points in washing.
-* **You may want to start hiring the Fishing Team right away.** You can only hire one Harvest Sprite team at a time which makes their utility a bit limited - you can have them water or harvest crops, but not both. Pet or feed your animals, but not both. The Fishing Team, on the other hand, gives you a constant low-income stream that is very useful early on, and most of the Fishing Sprites are unlocked from pretty absurd amounts of fishing that are improbable to do on your own. So by having them fish, they'll help unlock their comrades.
+* **You may want to start hiring the Fishing Team right away.** You can only hire one Harvest Sprite team at a time which makes their utility a bit limited - you can have them water or harvest crops, but not both. Pet or feed your animals, but not both. The Fishing Team, on the other hand, gives you a constant low-income stream that is very useful early on, and most of the Fishing Sprites are unlocked from pretty absurd amounts of fishing that are improbable to do on your own. So by having them fish, they'll help unlock their comrades. Also, the final sprite is 50,000 fish, which takes about 3 years of hiring them to accomplish.
 * **The Mines are a great place to make money.** By that I mean the surface level Mine, where Flora and Carter are walking around. Dig around in the dirt until you find accessories, which can sell for 2000g each. Very important early on.
 * **You can buy energy restoratives from Van, who comes into town every 3rd and 8th day, and sell items to him.** (13th, 18th, 23rd, etc..) Since this game doesn't have any means to increase your max stamina, having a stack of Bodigizer XLs in your inventory is extremely helpful - they restore 100 stamina each. And since he can buy items straight from you, sometimes for more than they ship for, you can sell him accessories, teleport to the mine, use Bodigizers, mine more accessories, teleport to him, sell... et cetera. A good way to brute force money early on.
 
-# 6) Missables
+# 7) Missables
 **Not all of the game's missables are marked as such.**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335094.png">
@@ -87,7 +93,7 @@ How do you upgrade your tools in the first place? You'll need to reach that leve
 
 You can get metals by unlocking the first mine (go into the mine when no one is there, use the Teleport Stone to go there first thing in the morning or wait until after 9 PM) and digging around. [More information including mining inventories here,](https://fogu.com/hm6/chan5/mining.php) but in short, dig with your hoe until you find stairs, then once you're at a level you're satisfied with, break rocks with your hammer. At floor 6 you should have all the metals available in the rocks. Consider getting, in addition to at least one Copper, Silver and Gold, six Mystrile - one for each of your tools.
 
-# 7) Category 1: Buying and Buildings
+# 8) Buying and Buildings-Related Achievements
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335091.png">
 
@@ -247,7 +253,7 @@ _Build the cottage on the desert island_
 
 TODO
 
-# 8) Category 2: Tools and Mining
+# 9) Tools and Mining-Related Achievements
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335090.png">
 
@@ -455,9 +461,9 @@ _Reach the bottom of the 4th mine_
 
 TODO
 
-# 9) Category 3: Sprites
+# 10) Sprite-Related Achievements
 
-I will be marking the sprites based on difficulty.
+The Harvest Sprites are divided into 10 teams. Many of their unlock conditions are things like "ship 1000 items". If you, say, had another sprite that was "ship 5000 items", don't worry - you would not need to ship another whole 5000 items after unlocking the 1000 items sprite, only 4000 more. I will be marking the sprites based on difficulty.
 
 * **Trivial**: Something you can do with relative ease.
 * **Easy**: Something that may take slight effort, but still a simple ask.
@@ -481,7 +487,7 @@ Unlocking the Red Team (which handles feeding your animals and shipping their pr
 |**Medium**|Red Ribbon (Leader)|Have some combination of 10 Cows or Sheep (3 cows and 7 sheep, or 10 cows, etc). This requires 3 barns to be constructed and conflicts with Woohoo's requirements - see below.|
 |**Medium**|Wooly|Ship any combination of at least 300 milk/eggs/wool, e.g. 150 milk/150 eggs, or 300 eggs, etc. Processed items (like cheese) don't count.|
 |**Medium**|Laine|Ship any combination of at least 500 milk/eggs/wool.|
-|**Hard**|Essa|Ship any combination of at least 1000 milk/eggs/wool.|
+|**Hard**|Essa|Ship any combination of at least 1000 milk/eggs/wool. If you're 100%ing the game, don't really go out of your way to get this, since you'll inevitably get it from the sprites below that require you to get a certain amount of produce from the touch glove, as long as you ship the resulting produce.|
 |**Medium**|Betty|Use the Touch Glove to cut wool 100 times. See below for wool strategies.|
 |**Hard**|Chamy|Use the Touch Glove to cut wool 300 times.|
 |**Hard**|Ole|Use the Touch Glove to cut wool 700 times.|
@@ -536,18 +542,18 @@ The Yellow Team governs Brushing & Petting your animals, and most tasks require 
 
 |   |   |   |
 |:--|:--|:--|
-|**Hard**|Canary (Leader)||
-|**Trivial**|Kali||
-|**Easy**|Johnny||
-|**Medium**|Brushy||
-|**Medium**|Mouton||
-|**Medium**|Boohoo||
-|**Hard**|Canal||
-|**Hard**|Meow||
-|**Easy**|Beta||
-|**Medium**|Aiylee||
-|**Hard**|Pompom||
-|**Hard**|Zoo||
+|**Hard**|Canary (Leader)|Have 15 total baby animal births on your farm. The quickest way to do this is to hatch baby chickens or ducks. The problem, of course, is that you can only incubate one egg at a time, you can't hold more than 4 birds per coop, and birds must be adults to sell them to Popuri. Consider combining this with Woohoo (Red Team)'s requirements - you'll need a bunch of bird coops built anyway so you can incubate a bunch of chickens at once.|
+|**Trivial**|Kali|Brush, talk to, or pick up animals at least 50 times WITHOUT the touch glove. As far as I'm aware you cannot accelerate this by talking to the same animal 50 times a day.|
+|**Easy**|Johnny|Brush, talk to, or pick up animals at least 350 times WITHOUT the touch glove.|
+|**Medium**|Brushy|Brush, talk to, or pick up animals at least 900 times WITHOUT the touch glove. If you want to rush this sprite, having 20 birds on your farm with Woohoo's requirement is a good way to do it. (Did I mention birds don't need to be fed if you keep them outside on sunny days?) That said, if you want to save effort, you're going to need to talk to your animals A LOT before you get the "max affection" achievements for the horse/cat/dog.|
+|**Easy**|Mouton|Rub your animals using the Touch Glove 50 times. This is annoying, but again, you can get it pretty easily with Woohoo's requirement. If you're in no rush, again, you'll probably eventually get this just from trying to raise the affection of your horse/cat/dog.|
+|**Medium**|Boohoo|Rub your animals using the Touch Glove 100 times.|
+|**Hard**|Canal|Rub your animals using the Touch Glove 300 times.|
+|**Hard**|Meow|Rub your animals using the Touch Glove 500 times.|
+|**Easy**|Beta|Wash your animals 50 times using the Brush and Touch Glove.|
+|**Medium**|Aiylee|Wash your animals 100 times using the Brush and Touch Glove.|
+|**Hard**|Pompom|Wash your animals 300 times using the Brush and Touch Glove.|
+|**Hard**|Zoo|Wash your animals 500 times using the Brush and Touch Glove. If you want to rush this, having 10 cows/sheep for Red Ribbon is a good time to do it. You cannot wash your dog, cat, or birds.|
 
 ***
 
@@ -558,20 +564,22 @@ The Yellow Team governs Brushing & Petting your animals, and most tasks require 
 _Rescue all the Green Team sprites_
 </pre></big>
 
-The Green Team manages harvesting your crops. Most of their sprites are extremely easy to unlock.
+The Green Team manages harvesting your crops. Most of their sprites are extremely easy to unlock, meaning they're great to prioritize if you're trying to get the Harvest Goddess unlocked.
 
 |   |   |   |
 |:--|:--|:--|
-|**Easy**|Forest (Leader)||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
+|**Easy**|Forest (Leader)|Upgrade your Sickle to Mythril and use the tool.|
+|**Trivial**|Fraw|Ship 1000 items using the Shipping Bin. This is trivial once you realize you can ship ANYTHING, including weeds. Spend a few days picking all the weeds everywhere in the Valley and you'll have it.|
+|**Easy**|Ridge|Ship 5000 items using the Shipping Bin.|
+|**Medium**|Ali|Ship 10,000 items using the Shipping Bin.|
+|**Hard**|Cady|Ship 30,000 items using the Shipping Bin.|
+|**Hard**|Paddy|Ship 50,000 items using the Shipping Bin. If you plan to 100% I wouldn't rush this, since one of the Black Sprites requires you to ship 100,000 of a single item.|
+|**Trivial**|Veggie|Buy the Basket from the Supermarket (using the phone in your home) for 5000g. Once the basket is delivered, throw an item into the basket to unlock this sprite.|
+|**Trivial**|Kevin|Once you get the horse from Takakura (you'll get this after shipping 1000 items, so once Fraw is unlocked), throw an item at the horse. It has saddlebags that count as a portable shipping bin, and shipping one item via the saddlebags will unlock this sprite.|
+|**Trivial**|Kamar|Ship a Cabbage. You can get Cabbage Seeds from the Sprite Casino's backroom shop and grow Cabbages during Spring. It takes 15 days for Cabbages to grow.|
+|**Trivial**|Moor|Ship a Pineapple. You can get Pineapple Seeds from the Sprite Casino's backroom shop and grow Pineapples during Summer. It takes 21 days for Pineapples to grow.|
+|**Trivial**|Vail|Ship a Green Pepper. You can get Green Pepper Seeds from the Sprite Casino's backroom shop and grow Green Peppers during Fall. It takes 8 days for Green Peppers to grow.|
+|**Hard**|Matthew|Find the Cursed Sickle in the 3rd Mine then have it blessed by the church.|
 
 ***
     
@@ -582,7 +590,22 @@ The Green Team manages harvesting your crops. Most of their sprites are extremel
 _Rescue all the Blue Team sprites_
 </pre></big>
 
-The Watering Team waters your crops, and I wish I could say they were less of a pain than they are.
+The Watering Team waters your crops, and I wish I could say they were less of a pain than they are. Several of these are "water a secret square". What does that mean? Somewhere in the valley on the various plots of farmland are randomly generated secret squares. You have to till the square then water it to unlock these sprites. These spots are decided when you start a new game, so... I can't tell you where they are! Good luck! They can **not** be on your farmland, they're somewhere in the Valley. I recommend waiting until your tools are upgraded more highly and you have some stamina restoratives to make the work less tedious, then mark off the areas one by one until you've found all three.
+
+|   |   |   |
+|:--|:--|:--|
+|**Hard**|Ceruleano (Leader)|Water a secret square somewhere in the Valley.|
+|**Easy**|Chorori|Water a total 1000 squares of crop land. Squares watered by the Watering Team do count towards this goal, but you'll have to water at least one square to unlock the sprite yourself.|
+|**Medium**|Walter|Water a total 5000 squares of crop land.|
+|**Hard**|Rainy|Water a total 10,000 squares of crop land.|
+|**Unreasonable**|Joro|Water a total 30,000 squares of crop land. You'll get this while working on the Black Sprite that requires you to ship 100,000 of a single item, probably.|
+|**Unreasonable**|Patty|Water a total 50,000 squares of crop land.|
+|**Trivial**|Misty|Fill your Watering Can 10 times. You've start with a little pond on your farm and can fill it there.|
+|**Easy**|Roli|Upgrade your watering can to Mythril and then use it.|
+|**Hard**|Maddie|Find the Cursed Watering Can in the 3rd mine then have it blessed by the church.|
+|**Trivial**|Karaf|Press the A Button while next to the pond on your farm, next to the horse stable.|
+|**Hard**|Eviran|Water a secret square somewhere in the Valley.|
+|**Hard**|Owen|Water a secret square somewhere in the Valley.|
 
 ***
     
@@ -593,7 +616,26 @@ The Watering Team waters your crops, and I wish I could say they were less of a 
 _Rescue all the Indigo Team sprites_
 </pre></big>
 
-The Indigo Team will fish for you. Some of them are fairly annoying, but most of them can be unlocked passively by hiring the Team over and over to do the work for you.
+The Indigo Team will fish for you and instantly deposit the fish in the shipping bin. Some of them are a little annoying, but most of them can be unlocked passively by hiring the Team over and over to do the work for you, so they're very handy. In my experience it takes roughly 3 years and some change to catch the 50,000 fish required for Tricky by repeatedly hiring the Sprites.
+
+I recommend having them fish in a few different areas per season to fill out your list of acquired fish, as that goes towards a different achievement.
+
+A reminder you can unlock the fishing rod by visiting Galen, living in the house on the twisty hill in the bottom right of the map, during the rare times he's in his house - a Saturday between 12 pm and 2 pm.
+
+|   |   |   |
+|:--|:--|:--|
+|**Medium**|Blue (Leader)|Use your fishing rod on the Hot Spring in the bottom right of the map, which is unlocked by being max affection with Flora and triggering an event. [See here for details.](https://fogu.com/hm6/chan6/events/forgirl_a4_hotspring.php) You can use an exploit to raise Flora's affection quickly - bring your cat to her and show her the cat over and over. Once the Hot Spring is unlocked, go around on the right to reach the top of it and cast your line into the water.|
+|**Trivial**|Paige|Catch a total of 50 fish. As mentioned, fish caught by the Indigo Team go towards this total. You can look at your shipped item list to view how many fish they've caught and shipped. Fish of any size contribute towards this goal.|
+|**Easy**|Fry|Catch a total of 500 fish.|
+|**Easy**|Rod|Catch a total of 1000 fish.|
+|**Medium**|Gigi|Catch a total of 5000 fish.|
+|**Hard**|Pedro|Catch a total of 10,000 fish.|
+|**Unreasonable**|Tricky|Catch a total of 50,000 fish. You'll definitely need the help of Sprites for this one. Again, it took about 3 years of hiring them constantly to unlock this, which is why I recommend hiring them early and often.|
+|**Hard**|Sammy|Find the Cursed Fishing Rod in the 3rd Mine and then have it blessed by the church.|
+|**Easy**|Fisher|Upgrade your Fishing Rod to Mythril then use it.|
+|**Medium**|Yacht|Build the Duck Pond then cast your rod into it. I rate this Medium because the Duck Pond is just a little expensive.|
+|**Trivial**|Riviera|Cast your fishing line into the small pond where you fill your Watering Can next to the Horse Stable.|
+|**Hard**|Reese|Cast your fishing line into the second Hot Spring next to the Goddess Pond. This Spring unlocks after you use the first Spring at least 100 times for at least 1 ingame hour at a time.|
 
 ***
     
@@ -604,7 +646,22 @@ The Indigo Team will fish for you. Some of them are fairly annoying, but most of
 _Rescue all the Purple Team sprites_
 </pre></big>
 
-The Stamina Recovery Team will recover your stamina every 30 minutes, but they're a bit of an odd group to unlock, ranging from slightly to extremely tedious.
+The Stamina Recovery Team will recover your stamina every 30 minutes, but they're a bit of an odd group to unlock, ranging from slightly to extremely tedious. You can have them heal you once every ingame half-hour. If you're hiring them just to unlock their sprites, I recommend hiring them for a day at a time because it WILL get tedious hitting the "yes, keep working tomorrow" dialogue every time and if you only hire them for a day, you can skip it. In general, these are some of the more tedious sprites to get since you basically just have to hang around talking to them every 30 minutes until it unlocks.
+
+|   |   |   |
+|:--|:--|:--|
+|**Hard**|Violetto (Leader)|Use the Hot Spring in the bottom right of the map (unlocked by befriending Flora as outlined in the Indigo Team section above) at least 200 times for at least 1 ingame hour at a time. If you have some spare time at the end of a day you can just hop in, wait an hour, then hop back out. I like to wait 10 extra minutes to make sure it counted a whole hour - get in at 5 PM, leave at 6:10 PM, get in at 6:10 PM, leave at 7:20 PM, et cetera.|
+|**Medium**|Nette|Hire the Healing Team and have them restore your Stamina 100 times.|
+|**Hard**|Whitney|Hire the Healing Team and have them restore your Stamina 500 times.|
+|**Hard**|Juna|Hire the Healing Team and have them restore your Stamina 750 times.|
+|**Hard**|Sante|Hire the Healing Team and have them restore your Stamina 1000 times.|
+|**Trivial**|Anime|Eat 30 pieces of wild grass. This one's pretty simple - any of the rainbow colored Grasses around the valley will do, whether they restore your stamina or not. I don't know if Black Grass counts or not.|
+|**Easy**|Powery|Eat 80 pieces of wild grass.|
+|**Easy**|Koto|Eat 150 pieces of wild grass.|
+|**Trivial**|Spirity|Purchase 1 drink from the Blue Bar, open in the Evenings. Water doesn't count.|
+|**Easy**|Souly|Purchase 50 drinks from the Blue Bar.|
+|**Hard**|Carey|Use the second Hot Spring (by the Goddess Pond, unlocked by using the first Hot Spring 100 times) 200 times, for at least 1 hour at a time.|
+|**Unreasonable**|Sacci|Use the second Hot Spring 500 times, for at least 1 hour at a time.|
 
 ***
     
@@ -615,7 +672,17 @@ The Stamina Recovery Team will recover your stamina every 30 minutes, but they'r
 _Rescue all the Brown Team sprites_
 </pre></big>
 
-The members of the Casino Team are, fortunately, all extremely trivial to unlock. They live inside of the Sprite Tree and serve various purposes.
+The members of the Casino Team work to staff the Sprite Tree and the casino inside of it and are, fortunately, all extremely trivial to unlock.
+
+|   |   |   |
+|:--|:--|:--|
+|**Trivial**|Guts|This sprite is unlocked from the start of the game. He's who you talk to in the Sprite Tree to hire Sprites.|
+|**Trivial**|Jackie|Try to leave Forget-Me-Not Valley by following the path east of Vesta's farm. Once unlocked, Jackie... continues to prevent you from leaving the valley. Wow, thanks!|
+|**Trivial**|Jet|If you go upstairs in the Inn you'll find the crate of oranges that Van uses to sell his wares on every 3rd and 8th day. Hit the A button on the top of the crate. Jet will sell you stuff for gold (!) and not medals and works at the front of the Sprite Tree.|
+|**Trivial**|Roller|This sprite takes a week to unlock. On the 8th of Spring if you walk across the bridge to Vesta's farm, Roller should appear. He runs the Casino in the back of the Sprite Tree.|
+|**Trivial**|Jum|Press the A button at the Fountain below Romana's Mansion. Jum works the Memory table at the Casino.|
+|**Trivial**|Tep|If you go to the left of the Inn, there's a stove surrounded by a fence. Hop the fence then inspect the stove. Tep works the Blackjack table at the Casino.|
+|**Trivial**|Hops|Examine the water well next to the Blue Bar to unlock Hops, who works the Poker table at the Casino.|
 
 ***
     
@@ -626,7 +693,45 @@ The members of the Casino Team are, fortunately, all extremely trivial to unlock
 _Rescue all the Black Team sprites_
 </pre></big>
 
-The Sprite Station sprites range from "interesting novelty" to "extremely useful" and are largely _fairly_ simple to unlock... except for Pluto, arguably the worst sprite in the game.
+The Sprite Station sprites manage the various TV stations you can watch using your touch screen. They range from "interesting novelty" to "extremely useful" and are largely _fairly_ simple to unlock... except for Pluto, arguably the worst sprite in the game.
+
+|   |   |   |
+|:--|:--|:--|
+|**Trivial**|Mercury|Mercury is unlocked from the start of the game. Once rescued Mercury tells you the weather forecast for tomorrow. Weather forecasts are only decided one day in advance, so if you'd like to game the weather for the 14th, you'd save the night of the 12th, then reload if you wake up on the 13th and find it's not what you want.|
+|**Trivial**|Venus|Purchase an item from the Supermarket for at least 10 days. You can just buy like, a riceball or something. It doesn't have to be consecutive. This unlocks TV Shopping, which will mostly sell gag products, but occasionally sell something useful, like furniture. Check this every day and buy all the items available, as even when they look worthless like the table, they'll unlock other things (and go towards your "have all the furniture" achievement).|
+|**Easy**|Earth|Rescue 20 lost Harvest Sprites. Once unlocked Earth will tell you information on the Sprites, like their likes, dislikes, and birthdays, which is definitely information you will remember and not immediately forget. You can also get hints on how to unlock sprites.|
+|**Medium**|Mars|Ship at least 300 of a single item that you have produced on your farm, meaning crops, flowers, tree fruit, milk, eggs, or wool. For example, 300 turnips. You might find this slightly difficult early on. One of the easiest ways to get this is by having some chickens or a crop that regrows quickly, like Strawberries or Yams. After being unlocked, Mars gives you tips on running your farm.|
+|**Trivial**|Jupiter|Purchase 5 records from Jet at the Sprite Tree. This is very easy because a bunch of them are on sale from the start of the game and most are super cheap. Once unlocked, Jupiter can change your background music.|
+|**Easy**|Saturn|Participate in 3 seasonal festivals. If you want to speed things up, you can enter the Cooking Festival by buying Grape Juice from the Supermarket. Once unlocked, Saturn will tell you when a Festival is being held that day, as well as talk about the festivals upcoming if you check his channel.|
+|**Trivial**|Uranus|Raise at least one villager's friendship to 100. You can show your cat to most of the villagers in the game over and over to raise their affection to max in a single day, rendering this pretty easy to get. Once unlocked, Uranus plays some little TV shows, most of which are little variety shows but I think one of them is about fishing and one is about cooking? Warning that the screen flashes while the show is playing for... some reason, I guess to imitate an old film reel, but it's pretty **photosensitivity-unfriendly** on an emulator.|
+|**Trivial**|Neptune|Neptune is available from the beginning of the game and has some little tutorials you can go through if you need help with the basic mechanics.|
+|_**Unreasonable**_|Pluto|Much like the dwarf planet he is based on, Pluto should have been excluded from this group. But instead, the developers decided to hate us very much. Pluto is the worst sprite to unlock in the game, as he requires you to ship 100,000 of a single item **that you have produced on your farm**, meaning crops, flowers, tree fruit, milk, eggs, or wool. In fact, Pluto deserves his own section.|
+
+## Pluto Strategies
+
+Yams. Lots and lots of Yams.
+
+![A pixel art yam.](https://i.imgur.com/7KezbYI.png)
+
+You may grow them during the Fall, and grow them in your basement(s) in other seasons. Really, you could do this with any crop that regrows in 2 days, but Yams are the most optimal because of one reason: the secret fast-growing field behind the Waterfall that you unlock with the sword from the bottom of the 2nd Mine speeds up grow time for crops. Doesn't speed up regrow time, though - pineapples might grow in a fraction of the time but still take 5 days to regrow regardless... Except for Yams! For some reason they only take 1 day to regrow on the secret field, meaning that they can be harvested every single day of Fall once they're fully grown.
+
+I recommend leveling up Yams as well using the waterfall field's fast growth and the Maker Machines. Once you have them to a level you're satisfied with (you can calculate crop prices based on levels using [this calculator](https://fogu.com/hm6/chan8/croplevels.php), at least level 10 or 11 is good to start making some broken money) you can start making BIG money and it's a good investment of your time considering you need 900 million gold for a particular unlockable. You don't have to replant the entire field when you level up your crops, just keep rotating sections of it.
+
+(How do you level up crops? Plant multiple of the same level of seed on top of each other. For example, sprinkling 2 bags of Level 2 seeds might create some Level 3 crops. Then you put the Level 3 crops in the seed maker, and... et cetera.)
+
+I wish I could say there was an easier strategy than this, but no. It's really just "imagine a yam growing, forever."
+
+Here are my crop layouts that I've used, though I'm sure you can think of some more optimal ones. I just wanted to make something that wouldn't take too much time to navigate.
+
+![A screenshot of Harvest Moon DS Cute, showing an array of crops.](https://i.imgur.com/HJ2pua3.png)
+
+This allows for 53 yams per harvest. With 3 basements this is 159 per 2 days or 9540 per year, _**requiring over 10 years of harvests**_ if you relied on these basements alone.
+
+![A screenshot of Harvest Moon DS Cute, showing a tilled farmland in a pattern.](https://i.imgur.com/RCDjGAb.png)
+
+This is 78 yams per harvest. Assuming an optimal daily harvest this is roughly 2000 yams every year, which helps shave off some of the aforementioned time.
+
+You can also grow yams outdoors in the Fall with or without the assistance of Harvest Sprites, though they can either water or harvest, not both. Basements and the waterfall field benefit from being able to harvest indoors. Because watering can be expedited with a higher level watering can, you'll probably want to have your sprites work on harvesting if you go this route.
 
 ***
     
@@ -637,6 +742,9 @@ The Sprite Station sprites range from "interesting novelty" to "extremely useful
 _Rescue 60 sprites_
 </pre></big>
 
+This is the game's "win condition". If you want advice on what sprites to prioritize, search the above section with "Trivial" or "Easy". If you want to isolate the sections where I use those words to refer to Sprites, search for |Trivial| or |Easy|.
+
+If you desire to 100% these achievements, try to unlock her as soon as possible so you can start giving her gifts. She needs 500 gifts for a certain event to occur.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337475.png">
 
@@ -645,7 +753,9 @@ _Rescue 60 sprites_
 _Rescue all 101 sprites_
 </pre></big>
 
-# 10) Category 4: Festivals
+You did it. But what did it cost? What did you gain?
+
+# 11) Festival-Related Achievements
 
 Most of these are "gimmes", requiring you to simply show up and participate, but a few require you to actually win competitions or jump through hoops.
 
@@ -805,52 +915,7 @@ _Enjoy some festive Buckwheat Noodles on New Years Eve_
 
 Visit the beach at night to eat some noodles.
 
-# 11) Category 5: Animals
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337535.png">
-
-<big><pre>
-[Poultry Diversity (5)](https://retroachievements.org/achievement/303794)
-_Have a chicken, a duck, a cow and a sheep_
-</pre></big>
-
-This achievement is relatively trivial. You need to build at least one coop and one barn, and a Duck Pond.
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337536.png">
-
-<big><pre>
-[Stallion Gift (3)](https://retroachievements.org/achievement/303795)
-_Obtain your horse_
-</pre></big>
-
-Obtaining a horse requires you to simply ship 1000 items of ANY KIND, including weeds.
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337537.png">
-
-<big><pre>
-[Feline Love (10)](https://retroachievements.org/achievement/303796)
-_Get your Cat to 10 hearts_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337544.png">
-
-<big><pre>
-[What’s Up Doggie (10)](https://retroachievements.org/achievement/303793)
-_Get your Dog to 10 hearts_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337538.png">
-
-<big><pre>
-[My Little Pony (10)](https://retroachievements.org/achievement/303797)
-_Get your Horse to 10 hearts_
-</pre></big>
-
-Raising your affection for animals is a painfully slow process because for some reason each heart is 100 LP and talking to them only gives 1 LP. At a rate of 120 days per year... you do the math. Fortunately you can slightly accelerate this by using your Touch Glove. A blue heart is 1 LP, a green heart is 2 LP, and a red heart is 3 LP. I recommend sticking to Green Heart for your wrist's sake. Also, the horse can be rode and brushed for additional affection. A score of 3000+ in the brushing game is 2 LP and a score of 7000+ is 3.
-
-I believe leaving them outside (in the sun, not bad weather) also raises affection, but I'm not 100% sure about that.
-
-# 12) Category 6: Casino and Games
+# 12) Casino and Minigame-Related Achievements
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337990.png">
 
@@ -2045,7 +2110,6 @@ _Catch the 6 fish kings_
 [Nostalgic Songs (10)](https://retroachievements.org/achievement/305273)
 _Have all song records *Must marry a Forget-Me-Not Valley boy [GBA]_
 </pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338011.png">
 
@@ -2053,6 +2117,49 @@ _Have all song records *Must marry a Forget-Me-Not Valley boy [GBA]_
 [Quality Reassurance (10)](https://retroachievements.org/achievement/305274)
 _Ship a level 10 crop_
 </pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337535.png">
+
+<big><pre>
+[Poultry Diversity (5)](https://retroachievements.org/achievement/303794)
+_Have a chicken, a duck, a cow and a sheep_
+</pre></big>
+
+This achievement is relatively trivial. You need to build at least one coop and one barn, and a Duck Pond.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337536.png">
+
+<big><pre>
+[Stallion Gift (3)](https://retroachievements.org/achievement/303795)
+_Obtain your horse_
+</pre></big>
+
+Obtaining a horse requires you to simply ship 1000 items of ANY KIND, including weeds.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337537.png">
+
+<big><pre>
+[Feline Love (10)](https://retroachievements.org/achievement/303796)
+_Get your Cat to 10 hearts_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337544.png">
+
+<big><pre>
+[What’s Up Doggie (10)](https://retroachievements.org/achievement/303793)
+_Get your Dog to 10 hearts_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337538.png">
+
+<big><pre>
+[My Little Pony (10)](https://retroachievements.org/achievement/303797)
+_Get your Horse to 10 hearts_
+</pre></big>
+
+Raising your affection for animals is a painfully slow process because for some reason each heart is 100 LP and talking to them only gives 1 LP. At a rate of 120 days per year... you do the math. Fortunately you can slightly accelerate this by using your Touch Glove. A blue heart is 1 LP, a green heart is 2 LP, and a red heart is 3 LP. I recommend sticking to Green Heart for your wrist's sake. Also, the horse can be rode and brushed for additional affection. A score of 3000+ in the brushing game is 2 LP and a score of 7000+ is 3.
+
+I believe leaving them outside (in the sun, not bad weather) also raises affection, but I'm not 100% sure about that.
 
 
 # x) Important information for 100%ing the game
