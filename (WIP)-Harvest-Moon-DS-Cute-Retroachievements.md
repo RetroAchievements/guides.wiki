@@ -11,6 +11,9 @@
 |Does difficulty affect achievements?|No difficulty settings|
 |Hardest achievement of the set|Filled Album, or perhaps Free Spirits|
 
+![The back of the box art for Harvest Moon DS Cute with the text replaced with the text of the famous "This place is not a place of honor, no highly esteemed deed is commemorated here" radioactivity warning.](https://i.imgur.com/6rEZafZ.png)
+(Thank you very much Dudude Dude from the authorblues community discord for this image.)
+
 # 2) Introduction
 
 Harvest Moon DS Cute is the "For Girls" version of Harvest Moon DS - a sort of Pokemon Platinum-esque release that adds new content while fixing some of the most notorious bugs of the old version. And you can play as a girl! You can only marry men, though, because even the (airquotes) "best friends" system was famously patched out due to homophobic censorship. Ah, 2008. You Stardew Valley kids have it good.
