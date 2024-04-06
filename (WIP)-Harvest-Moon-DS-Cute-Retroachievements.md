@@ -12,6 +12,7 @@
 |Hardest achievement of the set|Filled Album, or perhaps Free Spirits|
 
 ![The back of the box art for Harvest Moon DS Cute with the text replaced with the text of the famous "This place is not a place of honor, no highly esteemed deed is commemorated here" radioactivity warning.](https://i.imgur.com/6rEZafZ.png)
+
 (Thank you very much Dudude Dude from the authorblues community discord for this image.)
 
 # 2) Introduction
