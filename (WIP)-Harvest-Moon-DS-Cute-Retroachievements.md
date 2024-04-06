@@ -13,7 +13,7 @@
 
 # 2) Introduction
 
-Harvest Moon DS Cute is the "For Girls" version of Harvest Moon DS - a sort of Pokemon Platinum-esque release that adds new content while fixing some of the most notorious bugs of the old version. And you can play as a girl! You can only marry men, though, because even the (airquotes) "best friends" system was famously patched out due to homophobic censorship. Ah, 2008. You Stardew Valley kids have it easy.
+Harvest Moon DS Cute is the "For Girls" version of Harvest Moon DS - a sort of Pokemon Platinum-esque release that adds new content while fixing some of the most notorious bugs of the old version. And you can play as a girl! You can only marry men, though, because even the (airquotes) "best friends" system was famously patched out due to homophobic censorship. Ah, 2008. You Stardew Valley kids have it good.
 
 That said, there is [a patch to replace your sprite with the male player](https://www.romhacking.net/hacks/3781/) that has been added to RA patches. I haven't tested it but if you'd prefer to woo boys as a boy, try it out! Thanks to dev **kiwipatches** for checking the memory values.
 
@@ -280,7 +280,7 @@ Using the information outlined in the Missables section, upgrade a single tool t
 _Upgrade all your tools to the Mystrile tier_
 </pre></big>
 
-Upgrade all your tools. If you're having trouble getting certain tools high enough (like the Sickle or Fishing Rod), you can go inside and stare at a wall and use the tool over and over, then drink a Bodigizer XL (if you have enough money) and do it again. Leveling your Hoe, Hammer and Watering Can should be trivial through regular play.
+Upgrade all your tools. If you're having trouble getting certain tools high enough (like the Sickle or Fishing Rod), you can go inside and stare at a wall and use the tool over and over, then drink a Bodigizer XL (if you have enough money) and do it again. Leveling your Hoe, Hammer and Watering Can should be simple through regular play.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337423.png">
 
@@ -564,12 +564,12 @@ The Yellow Team governs Brushing & Petting your animals, and most tasks require 
 _Rescue all the Green Team sprites_
 </pre></big>
 
-The Green Team manages harvesting your crops. Most of their sprites are extremely easy to unlock, meaning they're great to prioritize if you're trying to get the Harvest Goddess unlocked.
+The Green Team manages harvesting your crops. Most of their sprites are extremely simple to unlock, meaning they're great to prioritize if you're trying to get the Harvest Goddess unlocked.
 
 |   |   |   |
 |:--|:--|:--|
 |**Easy**|Forest (Leader)|Upgrade your Sickle to Mythril and use the tool.|
-|**Trivial**|Fraw|Ship 1000 items using the Shipping Bin. This is trivial once you realize you can ship ANYTHING, including weeds. Spend a few days picking all the weeds everywhere in the Valley and you'll have it.|
+|**Trivial**|Fraw|Ship 1000 items using the Shipping Bin. This is simple once you realize you can ship ANYTHING, including weeds. Spend a few days picking all the weeds everywhere in the Valley and you'll have it.|
 |**Easy**|Ridge|Ship 5000 items using the Shipping Bin.|
 |**Medium**|Ali|Ship 10,000 items using the Shipping Bin.|
 |**Hard**|Cady|Ship 30,000 items using the Shipping Bin.|
@@ -672,7 +672,7 @@ The Stamina Recovery Team will recover your stamina every 30 minutes, but they'r
 _Rescue all the Brown Team sprites_
 </pre></big>
 
-The members of the Casino Team work to staff the Sprite Tree and the casino inside of it and are, fortunately, all extremely trivial to unlock.
+The members of the Casino Team work to staff the Sprite Tree and the casino inside of it and are, fortunately, all extremely simple to unlock.
 
 |   |   |   |
 |:--|:--|:--|
@@ -701,9 +701,9 @@ The Sprite Station sprites manage the various TV stations you can watch using yo
 |**Trivial**|Venus|Purchase an item from the Supermarket for at least 10 days. You can just buy like, a riceball or something. It doesn't have to be consecutive. This unlocks TV Shopping, which will mostly sell gag products, but occasionally sell something useful, like furniture. Check this every day and buy all the items available, as even when they look worthless like the table, they'll unlock other things (and go towards your "have all the furniture" achievement).|
 |**Easy**|Earth|Rescue 20 lost Harvest Sprites. Once unlocked Earth will tell you information on the Sprites, like their likes, dislikes, and birthdays, which is definitely information you will remember and not immediately forget. You can also get hints on how to unlock sprites.|
 |**Medium**|Mars|Ship at least 300 of a single item that you have produced on your farm, meaning crops, flowers, tree fruit, milk, eggs, or wool. For example, 300 turnips. You might find this slightly difficult early on. One of the easiest ways to get this is by having some chickens or a crop that regrows quickly, like Strawberries or Yams. After being unlocked, Mars gives you tips on running your farm.|
-|**Trivial**|Jupiter|Purchase 5 records from Jet at the Sprite Tree. This is very easy because a bunch of them are on sale from the start of the game and most are super cheap. Once unlocked, Jupiter can change your background music.|
+|**Trivial**|Jupiter|Purchase 5 records from Jet at the Sprite Tree. This is very simple because a bunch of them are on sale from the start of the game and most are super cheap. Once unlocked, Jupiter can change your background music.|
 |**Easy**|Saturn|Participate in 3 seasonal festivals. If you want to speed things up, you can enter the Cooking Festival by buying Grape Juice from the Supermarket. Once unlocked, Saturn will tell you when a Festival is being held that day, as well as talk about the festivals upcoming if you check his channel.|
-|**Trivial**|Uranus|Raise at least one villager's friendship to 100. You can show your cat to most of the villagers in the game over and over to raise their affection to max in a single day, rendering this pretty easy to get. Once unlocked, Uranus plays some little TV shows, most of which are little variety shows but I think one of them is about fishing and one is about cooking? Warning that the screen flashes while the show is playing for... some reason, I guess to imitate an old film reel, but it's pretty **photosensitivity-unfriendly** on an emulator.|
+|**Trivial**|Uranus|Raise at least one villager's friendship to 100. You can show your cat to most of the villagers in the game over and over to raise their affection to max in a single day, rendering this pretty simple to get. Once unlocked, Uranus plays some little TV shows, most of which are little variety shows but I think one of them is about fishing and one is about cooking? Warning that the screen flashes while the show is playing for... some reason, I guess to imitate an old film reel, but it's pretty **photosensitivity-unfriendly** on an emulator.|
 |**Trivial**|Neptune|Neptune is available from the beginning of the game and has some little tutorials you can go through if you need help with the basic mechanics.|
 |_**Unreasonable**_|Pluto|Much like the dwarf planet he is based on, Pluto should have been excluded from this group. But instead, the developers decided to hate us very much. Pluto is the worst sprite to unlock in the game, as he requires you to ship 100,000 of a single item **that you have produced on your farm**, meaning crops, flowers, tree fruit, milk, eggs, or wool. In fact, Pluto deserves his own section.|
 
@@ -742,7 +742,7 @@ You can also grow yams outdoors in the Fall with or without the assistance of Ha
 _Rescue 60 sprites_
 </pre></big>
 
-This is the game's "win condition". If you want advice on what sprites to prioritize, search the above section with "Trivial" or "Easy". If you want to isolate the sections where I use those words to refer to Sprites, search for |Trivial| or |Easy|.
+This is the game's "win condition". If you want advice on what sprites to prioritize, search the above section with "Trivial" or "Easy".
 
 If you desire to 100% these achievements, try to unlock her as soon as possible so you can start giving her gifts. She needs 500 gifts for a certain event to occur.
     
