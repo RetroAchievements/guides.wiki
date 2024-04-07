@@ -27,6 +27,8 @@ As a longtime Harvest Moon fan, I find it to be one of the better titles of the 
 
 That said, it is full of tedium and questionable game design decisions - and thus so are its achievements. I do not blame the RA dev for this. It is purely the game itself having a bunch of bizarre, RNG-based activities and other horrible ideas (such as giving the Harvest Goddess 500 gifts, one per day, when each ingame year is roughly 120 days, as a prerequisite for a _single event_).
 
+The win condition is relatively simple - if you want to unlock the Harvest Goddess by getting 60 sprites, that can be done in roughly an ingame year without too much trouble. I have 26 sprites marked as Easy and 31 marked as Trivial, and many of the sprites marked as Medium or Hard are just a matter of doing some grinding. Pretty simple game to simply tuck under your belt as Beaten.
+
 _**100%ing it is a foolhardy decision and not to be undertaken lightly.**_ That's not like a "haha this game is too strong for you traveler" it's "you can spend 40 minutes resetting for a single item UNSUCCESSFULLY and there are ten of them and that's not even the worst this game has to offer". It's not hardcore gamer cred. It's not even like, endurance gamer cred. It's "thou art foolish" anti-gamer cred, for clowns. I am writing this guide as I attempt to 100% it, both in order to keep my own sanity and serve as a warning for those who may walk in my footsteps.
 
 ***
