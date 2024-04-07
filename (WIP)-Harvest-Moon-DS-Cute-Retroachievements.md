@@ -45,6 +45,8 @@ Both of these anecdotes track with my experience. It seems like even 20-30 realt
 
 That said, even when you think you're safe from crashes, I've had it crash the next ingame morning after doing a bunch of turbo card buying the day before - crashes can happen on a delay, it seems. So if you want to be totally safe, reload the ROM into Retroarch after you're finished in the sprite tree and saved your game. Why does this happen? Why does it seem centered around the Sprite Tree? No idea, could be a memory leak. As long as you get in the habit of saving frequently during long fast-forward sessions, you should be fine. I recommend saving fairly frequently outside of that just because this is a game that rewards being able to easily hop back a day in your progress.
 
+_**USE BOTH SAVE SLOTS ACTIVELY FOR THE SAME SAVE. IF YOU NEED TO MAKE A "ROUTE SPLIT" WITH MULTIPLE SAVE FILES (e.g. marrying a different bachelor for the 3 marriage achievements) THEN COPY YOUR EMULATOR'S SAVE FILES, DO NOT USE THE INGAME SAVE SLOTS FOR MULTIPLE SAVES.**_ You know how games tell you "don't turn the game off while saving"? I had this game freeze mid-save once. Because I alternated save slots, I only lost a day of progress. It could've been worse. A LOT worse. Don't let that be you.
+
 # 5) Important starting info
 * **Pressing F11** will hide your mouse cursor and lock it to the DS screen. Useful if you're having trouble with your mouse cursor being offset from your touch cursor.
 * **Time does not pass indoors.** Use this for menu and inventory management.
@@ -650,7 +652,11 @@ A reminder you can unlock the fishing rod by visiting Galen, living in the house
 _Rescue all the Purple Team sprites_
 </pre></big>
 
-The Stamina Recovery Team will recover your stamina every 30 minutes, but they're a bit of an odd group to unlock, ranging from slightly to extremely tedious. You can have them heal you once every ingame half-hour. If you're hiring them just to unlock their sprites, I recommend hiring them for a day at a time because it WILL get tedious hitting the "yes, keep working tomorrow" dialogue every time and if you only hire them for a day, you can skip it. In general, these are some of the more tedious sprites to get since you basically just have to hang around talking to them every 30 minutes until it unlocks.
+The Stamina Recovery Team will recover your stamina every 30 minutes, but they're a bit of an odd group to unlock, ranging from slightly to extremely tedious. You can have them heal you once every ingame half-hour. If you're hiring them just to unlock their sprites, You may consider hiring them for a day at a time because it can get tedious hitting the "yes, keep working tomorrow" dialogue every time and if you only hire them for a day, you can skip it. In general, these are some of the more tedious sprites to get since you basically just have to hang around talking to them every 30 minutes until it unlocks.
+
+The sprites appear at 6 AM and will keep working until 9 PM, meaning you can get, assuming perfectly optimal restores every 30 minutes (you won't get perfectly optimal restores every 30 minutes), 30 uses a day. This means even the easiest recovery sprite, Nette (100 uses), requires a minimum of 4 ingame days spent sitting around doing nothing but talking to them, and Sante (1000 uses) takes ten times that: a little over an ingame month spent this way. May I suggest the fast forward button on your emulator?
+
+I guess you _could_ passively get them over time using them for their intended purpose, perhaps use their stamina restoratives early on when you're mining for accessories to get quick cash OR upgrading your tools by spamming them. That's definitely a thing you can do. However, early game sprite usage is typically better spent on the Fishing Team, because the Purple Team starts out only restoring one-tenth of your stamina per 30 minutes, AKA about 5 uses of your tools without an accessory like the Goddess Hat. They're just... not very good at their job, and you're better off buying some Bodigizer XLs.
 
 |Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
