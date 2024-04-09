@@ -130,7 +130,7 @@ _Ship every fish item_
 
 These also require you to have a Blessed or higher rod. There are various items you can catch, such as Pirate Treasure and Bottled Message, that require a Blessed or higher rod. In order to upgrade your rod to Blessed or higher, you'll need to find the Cursed Rod in the 3rd mine and bless it at the Church.
 
-Also, the Bottled Message only appears in Spring and requires you to get Leia to Yellow Heart or higher, so you'll have to do that before you get married. Leia is a mermaid in Daryl's basement, so you'll have to raise his friendship high before you can meet her (you can easily do this by showing him your cat 200 times). After that, give her a Large Fish every day til she's Yellow Heart and the Bottled Message will appear in the Spring fishing drop pool. You don't need to see the event for Bottled Message to show up - in fact, having one in your inventory is what triggers the event in the first place.
+Also, the Bottled Message only appears in Spring and requires you to get Leia to Yellow Heart or higher, so you'll have to do that before you get married. Leia is a mermaid in Daryl's basement, so you'll have to raise his friendship high before you can meet her (you can easily do this by showing him your cat 200 times). After that, give her a Large Fish every day til she's "Yellow Heart" (she does not have a visible heart indicator, use your Love Bangle, she needs to be 40000+ Love Points) and the Bottled Message will appear in the Spring fishing drop pool. You don't need to see the event for Bottled Message to show up - in fact, having one in your inventory is what triggers the event in the first place.
 
 ## The Mine Achievements Are Missable
 
@@ -139,11 +139,11 @@ Why are they marked as missable? I believe there's something where the mines can
 * **Mine 1:** Go into the Mine Entrance while Carter and Flora are not present. This can be done very early in the morning or very late at night.
 * **Mine 2:** Reach the bottom of Mine 1 (10 floors) then, again, go into the Mine Entrance while no one's there.
 * **Mine 3:** Upgrade all of your tools to Mystrile (including the Fishing Rod), reach the bottom of Mine 2 (255 floors), obtain the Legendary Sword at the bottom, then enter the Mine Entrance while no one's there.
-* **Mine 4:** Meet Keira on the 255th floor of the 3rd Mine. You may have to savescum to reach that exact floor. Entering her chamber after defeating all the monsters outside will start her Black Heart Event where she asks you to bring her a curry. **You do not have to finish the event, just starting it is enough.** Separately, reach the bottom of the 3rd mine (999 floors). Entering the Mine Entrance after both of these tasks should unlock Mine #4.
+* **Mine 4:** Meet Keira on the 255th floor of the 3rd Mine. You may have to savescum to reach that exact floor. Entering her chamber after defeating all the monsters outside will start her Black Heart Event where she asks you to bring her a curry. **You do not have to finish the event by bringing her curry, just starting it is enough.** Separately, reach the bottom of the 3rd mine (999 floors). Entering the Mine Entrance with no one around after both of these tasks should unlock Mine #4.
 
 You'll know you have them all unlocked when you see 4 entrances. That's all you need to do to prevent missing them.
 
-**Achievements you may not realize are tied to mining (and thus considered missable):**
+**Achievements you may not realize are tied to mining (and thus considered missable by not unlocking the mines):**
 * Cursed & Blessed Tools (found in 3rd mine)
 * Cursed & Blessed Accessories (found in 3rd mine)
 * The Mythic Tools (you need the Cursed Tools as a prerequisite, then you find Mythic Stone in the 3rd mine to upgrade them)
@@ -230,7 +230,7 @@ _See all 4 of Carter's heart events_
 _See all 4 of Rick's heart events [GBA]_
 </pre></big>
 
-Heart Events stop playing once you are married (I think), meaning you'll have to see all of them for all the boys before you marry if you want to 100% the game. This is somewhat tedious with the GBA boys because, again, it can take three years or more(!) of optimal gifts to get them to Yellow Heart. Something to keep in mind for if you want to 100% the game. However, this is, again, a wildly foolhardy task... because of the Special Bachelorettes left in from the For Boys version. You cannot marry them (or "best friends" them, they removed that in localization) BUT you can still see their heart events. And of course there's achievements for that.
+Heart Events stop playing once you are married (I think), meaning you'll have to see all of them for all the boys before you marry if you want to 100% the game. This is somewhat tedious with the GBA boys because, again, it can take three years or more(!) of optimal gifts to get them to Yellow Heart. Something to keep in mind for if you want to 100% the game. However, this is, again, a wildly foolhardy task... because of the Special Bachelorettes left in from the For Boys version. You cannot marry them (or "best friends" them, they removed that in localization) BUT you can still see their heart events. And of course there's achievements for that. Check out the [Heart Events](#heart-events) section.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338337.png">
 
@@ -259,7 +259,7 @@ The Witch Princess requires you to, among other things, pass out at least 100 ti
 
 Keira requires you to go to the 255th floor of the 3rd mine every time you want to see her, and like every other love interest, you can only raise her affection with one gift a day. Even assuming optimal gifts (her favorite is Golden Lumber which is insanely expensive, though less of a concern once you've broken the money system), you will have to go to the 255th floor of the mine around 40-50 times.
 
-Don't 100% this damn ass game please
+Don't 100% this damn ass game please. But if you must, check out [Heart Events](#heart-events).
 
 ## Events
 
@@ -1385,6 +1385,8 @@ There are achievements for seeing all of the boys' heart events. I will not list
 
 **An optimal gift gives 800 LP, and each boy can only receive one LP increase per day.** 40,000 to 49,999 is the threshold for a yellow heart, which should get you all the heart events. That means about 50 gifts (around 2 seasons) should do it, so you really don't need to rush! Also, the boys' birthdays multiply gifts by 5x, meaning an optimal gift on their birthday would give 4000 LP.
 
+I believe that heart events will stop playing when you are married, so get any of these you're wanting to get before marriage. I assume you also can't get them if they're married to their rivals, but that will only happen if you see all of the Rival heart events and Rival marriages can only happen in Year 4 or later.
+
 # Standard Boys
 
 |Name|Optimal Gift|Notes|
@@ -1418,6 +1420,11 @@ An easy way to find the Mineral Town boys to give them gifts is to use your Tele
 |Rick|Spa-Boiled Egg|This is trivial if you unlock the Hot Spring. You can throw eggs of any size into a Hot Spring and receive Spa-Boiled Egg in return. You can even throw stacks of eggs in to receive stacks back! You'll need to unlock a Hot Spring first, of course, which can be done by showing Flora your cat 255 times then [walking to the waterfall late at night](https://fogu.com/hm6/chan6/events/forgirl_a4_hotspring.php). You'll find him in town on Sunday and his birthday is Fall 27. Cheap alternative: bird feed.|
 |Dr. Trent|Milk (any size)|He's a doctor and he wants them bones strong. Give him milk from ur cows and he will love you forever. Fall 19 is his birthday and he'll be in town on his birthday in your 3rd year according to Ushi no Tane. He comes every Wednesday. Cheap alternative: colored grasses from around the valley.|
 
+# Special Girls
+
+"Don't 100% This God Damn Game" strikes again!!! Yay!!!!!!!! So there are 4 bachelorettes that are "special", and the devs left their heart events in for fun even if you, as a girl, cannot marry them. Cool! In the Japanese version you could become (airquoting as hard as I physically can) "best friends" and "live together" and "literally adopt a child to raise together" but in 2008 this was considered unsuitable homo propaganda and was thus norted from the English localization. All that remains is the heart events and the single tear rolling down your cheek as "All The Things She Said" by t.A.T.u. plays in the background when you realize you can't gay marry the cute mermaid.
+
+All of the girls are completely insane to get the achievements for except for Leia :)
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338337.png">
 
@@ -1426,8 +1433,32 @@ An easy way to find the Mineral Town boys to give them gifts is to use your Tele
 _See all 4 of Harvest Goddess' heart events_
 </pre></big>
 
-TODO
-    
+The Harvest Goddess must be first unlocked through getting 60 sprites. After that, you can start throwing gifts in her pond by the Sprite Tree. Yippee! The first Heart Event is super easy. In fact, gifting her things she likes is super easy - she loves Strawberries, a crop that regrows very quickly, and also loves every type of flower. The hard part is LITERALLY EVERYTHING ELSE.
+
+According to [Ushi no Tane](https://fogu.com/hm6/chan3/goddess.php), the requirements for her heart events are AS FOLLOWS:
+
+* **Gray Heart**:
+1. Find 60 Harvest Sprites.
+
+* **Purple Heart**:
+1. 10,000 steps on your Pedometer (Oh that's not so bad I wonder why they said this sucks-)
+2. **Ship at least 10,000 of 1 type of item (It's yam time, baby)**
+3. _**Catch at least 10,000 of 1 type of fish (!?!?!??!? Hope you like hiring the Indigo Team)**_
+4. Reach the bottom of the 1st Mine
+5. After requirements met, throw a gift into her pond
+6. Goddess has a purple heart color or higher (10,000+ Love Points)
+7. You have seen the black heart event
+
+* **Blue Heart**:
+1. Unlock all 9 channels of the Sprite Station. **Yes. That means [Pluto](#pluto-strategies).**
+2. Goddess has a blue heart color or higher
+3. You have seen the black and blue heart events
+
+* **Yellow Heart**:
+1. Give her at least 500 gifts, 1 gift per day. At 120 days per year, this will take you *roughly 5 years.* You can gift her things on holidays though :)
+2. Goddess has a yellow heart color or higher
+3. You have seen the black, purple, and blue heart events 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338338.png">
 
 <big><pre>
@@ -1435,7 +1466,9 @@ TODO
 _See all 4 of Leia's heart events_
 </pre></big>
 
-TODO
+Leia is a cute little mermaid hanging out in Darryl's bathtub and is comparatively pretty simple. She's honestly more like a traditional bachelorette than any of these other three. You just need to access her by befriending Darryl to get access to his basement, which can, of course, be done by showing him your cat 255 times. You also need to catch a Bottled Message for the Yellow Heart event, which can only be done in Spring, so that's kind of annoying. I tried fishing all Spring and couldn't get one.
+
+Read [here](https://fogu.com/hm6/chan3/leia.php) for information on her heart events. She likes Large Fish, so that's nice and easy.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338339.png">
 
@@ -1444,7 +1477,42 @@ TODO
 _See all 4 of the Witch Princess' heart events_
 </pre></big>
 
-TODO
+Leia sounded pretty normal. Maybe you got lured into a false sense of security, even. Maybe you started to think you could do this. Surprise. It is time for you to once again experience pain and suffering. Again, according to Ushi no Tane:
+
+* **Black Heart**:
+1. Exit Romana's mansion from 6 am to 12 am.
+
+* **Purple Heart**:
+1. Exit the Sprite Company Tree from 10:00 am to 6:00 pm
+2. Litter at least 10 times (throw an item on the ground)
+3. _**Have killed 50 or more of your animals**_ (Everyone will hate you if you do this.)
+4. Donated a Toadstool to the Harvest Festival for 5 years (Everyone will hate you if you do this.)
+5. Try to exit the valley at least 10 times
+6. Rescued the Harvest Goddess
+7. Pass out from exhaustion at least 10 times.
+8. Given 10 or more gifts to the Witch
+9. Witch has a purple heart color or higher
+10. You have seen the black heart event 
+
+The animal murder is of course the hardest part here. You may be like, "how the hell am I supposed to do that?". Well... that's what Fodder barns are for, I guess. They collapse all the time, even in Sunny weather. So once you're fine with the concept of everyone in town hating you (TODO: check if this decreases love points) and also innocent blood on your hands, start having Gotz create your murderbarns and fill them up with victims. Or you can just starve them and have them die over time as they get sick, I guess.
+
+* **Blue Heart**:
+1. Visit the Witch's hut from 6:00 am to 12:00 am
+2. Give her at least 1000 gifts (can be in a single day!)
+3. Witch has a blue heart color
+4. You have seen the black and purple heart events 
+
+Mercifully unlike SOME deities, the Witch is fine with you giving her a bunch of gifts in a single day. You can give her pretty much whatever you want. She likes red grass and toadstools, or you can just show her your cat, which counts as a gift. She'll give you a useless picture for certain gift milestones, which will raise your farm degree by a tiny bit if you leave it in your inventory, but she can't do that if the cat is in your hands, so watch out.
+
+* **Yellow Heart**:
+1. Visit the Witch's hut from 6:00 am to 12:00 am
+2. Know the cooking recipe for Elli Leaves
+3. **Pass out from exhaustion at least 100 times**
+4. Have nothing in your Items (green) slot of your Rucksack
+5. Witch has a yellow heart color or higher
+6. You have seen the black, purple, and blue heart events 
+
+You pass out from exhaustion from maxing out your fatigue. I think if you do it in the mines you just die? TODO: look that up. Enjoy nearly a year of passing out!!!!!
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338340.png">
 
@@ -1453,7 +1521,11 @@ TODO
 _See all 4 of Keira's heart events_
 </pre></big>
 
-TODO
+Keira's heart events, aside from the first one requiring an irritatingly complex curry, are quite trivial. However, the problem is that you need to raise her affection. You know, the girl who lives on the 255th floor of the 3rd Mine. And you can only give 1 gift to raise Love Points per day. :)
+
+It's Golden Lumber, too. That's her favorite gift. Save this for when you've broken the money system with the Seed Maker, or better yet, don't do it at all, because you should not 100% this game.
+
+[Here is the information on her heart events.](https://fogu.com/hm6/chan3/keira.php)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338341.png">
 
@@ -1471,7 +1543,7 @@ TODO
 _Get married to a Mineral Town Boy [GBA]_
 </pre></big>
 
-TODO (DOES NOT WORK FOR KAI)
+TODO
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338343.png">
 
