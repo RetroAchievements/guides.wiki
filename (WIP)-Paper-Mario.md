@@ -638,6 +638,10 @@ Onto Chapter 6!
 ***
 ## Chapter 6
 
+**ENEMIES TO TATTLE**: 12
+
+**ACHIEVEMENTS OBTAINABLE**: 17 (Yeah this one is big)
+
 There's three Super Blocks in this chapter so you can get another 3 of the power up achievements.
 ***
 > **MISSABLE!**
@@ -739,3 +743,150 @@ Not a lot to do left here so go talk to Merlon and then follow the Ninji to the 
 
 ***
 ## Chapter 7
+
+**ENEMIES TO TATTLE:** 10
+
+**ACHIEVEMENTS OBTAINABLE:** 6
+
+In this chapter you will probably obtain:
+
+![](https://media.retroachievements.org/Badge/86123.png) **Life Scout** (10) and ![](https://media.retroachievements.org/Badge/86115.png) **Star Piece Collector** (25)
+
+*Obtain 60 badges/Collect 80 Star Pieces*
+
+In this chapter also lie the two final super blocks (one in the cold pipe, the other in shiver mountain), so you can obtain:
+
+![](https://media.retroachievements.org/Badge/86090.png) **To the Max!** (25) for upgrading every partner and the achievement for the last partner upgraded (likely lakilester)
+***
+
+>**MISSABLE!**
+
+![](https://media.retroachievements.org/Badge/359780.png) **Let's Kick Some Ice** (5)
+
+*Stop time on Crystal King, then deal 7 or more damage in a single attack while he is frozen*
+
+This one is very very simple. Make sure you have full Star Power before the battle, and make sure you have equipped Power Plus, All or Nothing, P-Up D-Down and D-Down Pound.
+
+When you're in the fight, use Time Out, tattle and then do a D-Down Pound. The achievement will pop as soon as the indicator of the damage is higher than 7.
+
+If Time Out does not work any of the 3 times you do it, reload the save file and try again. Using a D-Down Pound is a good strategy in general against Crystal King as it does 9 damage.
+***
+
+>**STORY**
+
+![](https://media.retroachievements.org/Badge/86102.png)  **Stay Calm** (5)
+
+*Free Kalmar from the captivity of the Crystal King and gain his power*
+
+Now it's entirely about side content before defeating Bowser.
+ 
+For organizing purposes, let's do everything extra in Chapter 8.
+
+Onto the Grand Finale!
+***
+## Chapter 8
+
+**ENEMIES TO TATTLE:** 11
+
+**ACHIEVEMENTS OBTAINABLE:** 11 
+
+To trigger Chapter 8, go to Shooting Stars Summit and then fly up to Bowser's Castle in Star Haven.
+Once you get the Chapter 8 screen, come back to Toad Town.
+If you didn't already, pick up the badges you deposited with Peach in the box at Shooting Star Summit. Ignore this if you didn't 
+
+>**MISSABLE**!
+
+![](https://media.retroachievements.org/Badge/85933.png)   **Here's the Mail That Never Fails** (5)
+
+*Read every letter dedicated to your partners*
+
+The reason for this backtracking to start Chapter 8 is that so you could get this achievement earlier. For some reason, the last letter to Sushie from Raphael only appears after you come back after entering Bowser's Castle.
+***
+![](https://media.retroachievements.org/Badge/85932.png) **Unwanted Mail** (5)
+
+*Read all of Mario's letters*
+
+Simple, just go into Mario's house and check his desk to read each of his letters. Some of these are pretty cute.
+
+![](https://cdn.discordapp.com/attachments/730468850386206804/1227300817640358030/image.png?ex=6627e7f5&is=661572f5&hm=61393bffe268c8beb622f08b0dd7810625f87ba2810d74b90115202271e3bd8d&)
+***
+These next achievements are pretty lenghty/grindy, so take your time with them.
+
+![](https://media.retroachievements.org/Badge/86114.png) **Quiz Master** (25)
+
+*Answer all 64 of Chuck Quizmo questions*
+
+This might take a while but it's pretty fun and essential for the Star Pieces. Strategy to spawn him:
+1. Go in the Toad Town Sewers, in the 3 pipes room, go to the rightest one (Goomba Village) to see if he spawned there.
+2. If not, go in the one on the middle (Koopa Village) and check if he spawned near the pipe or one screen left.
+3. Once you answer the question, repeat the process and he should spawn in either of these places depending on where you answered the question.
+***
+![](https://media.retroachievements.org/Badge/86116.png) **Star Man** (50)
+
+*Collect all 160 Star Pieces*
+
+Big points! Just follow the guide for this one and i suggest writing down which star pieces letters have you picked up so you don't lose your mind searching them.
+*** 
+![](https://media.retroachievements.org/Badge/85929.png) **Kitchen Nightmare** (50)
+
+*Make all Tayce T. recipes*
+
+Title is right, this cheevo is a nightmare, easily the worst along the tattles. Again, take your time with this one and use some fast forward if needed. Tips i can give:
+
+1. Write down recipes you have done so that you don't waste resources on items you already cooked.
+2. For Jellies and Ultra Shrooms, farm them with Lil' Oinks and do the Laki clip so you don't waste 100 coins everytime. Save before doing it. https://www.youtube.com/watch?v=AiPYw3FHd7g
+3. If you see a recipe missing but you're sure you cooked it, try cooking the cake again.
+
+Time for the grand finale. Onto Bowser's castle.
+***
+![](https://media.retroachievements.org/Badge/359762.png) **Hidden Goodies** (10)
+
+*Find every hidden block (Must grab item from each box at least once)*
+
+You are going to find the last hidden blocks in the castle. Check the guide to see where they are.
+***
+
+> **MISSABLE!**
+
+![](https://media.retroachievements.org/Badge/86124.png) **Eagle Scout** (25)
+
+*Collect all the 80 badges*
+
+If you collected all the badges so far, the last Deep Focus should be right before the castle entrance obtainable after the lava goes away.
+
+![](https://mariopartylegacy.com/wp-content/uploads/2021/12/paper-mario-64-guide-walkthrough-457-275x190.jpg)
+***
+Time for the last Bowser battle. Don't be afraid to use every healing item you got, like ultra shrooms or jelly combinations. Set goombario as your partner before the fight.
+***
+![](https://media.retroachievements.org/Badge/85928.png) **Encyclopedia** (50)
+
+*Do a tattle to all enemies*
+
+The feared cheevo is finally over. If you tattled every enemy so far, right as you do it with Bowser (story or final phase) it should pop.
+***
+![](https://media.retroachievements.org/Badge/86073.png) **Full Energy Bowser** (25)
+
+*Defeat Bowser without using your Star Energy (Final part of the battle)*
+
+This is obviously excluding Peach Beam as you need it to defeat him. This should be pretty manageable as the only star powers you would use are Time Out and Smooch. You can easily replace those by getting HP Plus badges or Damage Dodge. I reccomend switching between Sushie and Watt for your partners as they provide very good damage.
+
+This should be missable in theory but this is basically the last time you can save so you can easily reload back here before the fight.
+***
+![](https://media.retroachievements.org/Badge/85931.png) **Dennis the Menace** (5)
+
+*Read all of Luigi's diary*
+
+Just go into Mario's house before the party, Tornado Jump on the panel in the room and read the last pages that Luigi wrote. 
+
+![Let's Play Paper Mario: Luigi's diary](https://i.ytimg.com/vi/BiDAjvksfEo/hqdefault.jpg)
+***
+
+> **STORY**
+
+![](https://media.retroachievements.org/Badge/86119.png) **End of Story** (25)
+
+*Rescue the Princess and sit back and watch the fireworks.*
+
+At last, the game is over. 
+
+Thank you so much for reading and hope this guide helped you get this mastery! Please let me know if i did any errors while writing this guide.
