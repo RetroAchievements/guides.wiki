@@ -41,11 +41,11 @@ Both this game and its predecessor, Harvest Moon DS, have optional connection wi
 **This is required for over 30 achievements** and unlocks a whole host of characters and is thus advisable to do. [Info + how to test it.](https://retroachievements.org/viewtopic.php?t=15068&c=208979#208979)
 
 # 4) THIS GAME IS UNSTABLE IF RAN FOR TOO LONG
-Though not as buggy as its predecessor Harvest Moon DS, Harvest Moon DS Cute is not the paragon of stability. RA user **Orph** noted that leaving the game running too long while using fast forward to buy cards can cause it to crash. I've also heard advice that the game is particularly unstable inside the Harvest Sprite tree and its casino back room.
+Though not as buggy as its predecessor Harvest Moon DS, Harvest Moon DS Cute is not the paragon of stability. RA user **Orph** noted that leaving the game running too long while using fast forward to buy cards can cause it to crash, and this tracks with my experience. The game seems particularly unstable inside the Harvest Sprite tree and its casino back room. **You're probably safe as long as you don't spend too much time inside the Harvest Sprite tree.**
 
-Both of these anecdotes track with my experience. It seems like even 20-30 realtime minutes of fast forwarding to buy card packs in the sprite tree can cause this, so you probably want to do card buying sprees or gambling in spurts instead of all at once just to be safe. Stop every 5-10 minutes to go and save. I've seen advice not to save your game in the sprite tree as well, so try saving just outside periodically instead. It seems connected specifically to the sprite tree - I've been able to spend hours in other areas, including the mines, without issue.
+It seems like even 20 realtime minutes of fast forwarding to buy card packs in the sprite tree can cause this, so you probably want to do card buying sprees or gambling in spurts instead of all at once just to be safe. Stop every 5-10 minutes to go and save. I've seen advice not to save your game in the sprite tree as well, so try saving just outside periodically instead. It seems connected specifically to the sprite tree - I've been able to spend hours in other areas, including the mines, without issue.
 
-That said, even when you think you're safe from crashes, I've had it crash the next ingame morning after doing a bunch of turbo card buying the day before - crashes can happen on a delay, it seems. So if you want to be totally safe, reload the ROM into Retroarch after you're finished in the sprite tree and saved your game. Why does this happen? Why does it seem centered around the Sprite Tree? No idea, could be a memory leak. As long as you get in the habit of saving frequently during long fast-forward sessions, you should be fine. I recommend saving fairly frequently outside of that just because this is a game that rewards being able to easily hop back a day in your progress.
+That said, even when you think you're safe from crashes, I've had it crash the next ingame morning after doing a bunch of turbo card buying the day before - crashes can happen on a delay, it seems. It even crashed my emulator once. So if you want to be totally safe, reload the ROM into Retroarch after you're finished in the sprite tree and saved your game. Why does this happen? Why does it seem centered around the Sprite Tree? No idea, could be a memory leak. As long as you get in the habit of saving frequently during long fast-forward sessions, you should be fine. I recommend saving fairly frequently outside of that just because this is a game that rewards being able to easily hop back a day in your progress.
 
 _**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "ROUTE SPLIT" WITH MULTIPLE SAVE FILES (e.g. marrying a different bachelor for the 3 marriage achievements) THEN COPY YOUR EMULATOR'S SAVE FILES, DO NOT USE THE INGAME SAVE SLOTS FOR MULTIPLE SAVES. You know how games tell you "don't turn the game off while saving"? That's because the game deletes your save before it writes a new one. And I had this very game freeze mid-save once, wiping the save in that slot. However, because I alternated save slots, I had another save, and only lost a day of progress. It could've been worse. A LOT worse. Don't let that be you.
 
@@ -74,6 +74,8 @@ _**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "RO
 # 7) Missables
 **Not all of the game's missables are marked as such.**
 
+## Tool Upgrades
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335094.png">
 
 <big><pre>
@@ -100,6 +102,207 @@ You can upgrade a tool using any metal. It goes Copper->Silver->Gold->Mystrile b
 How do you upgrade your tools in the first place? You'll need to reach that level by using your tools enough (check your progress by tapping your farmer's head on your farm status page) and get an appropriate metal.
 
 You can get metals by unlocking the first mine (go into the mine when no one is there, use the Teleport Stone to go there first thing in the morning or wait until after 9 PM) and digging around. [More information including mining inventories here,](https://fogu.com/hm6/chan5/mining.php) but in short, dig with your hoe until you find stairs, then once you're at a level you're satisfied with, break rocks with your hammer. At floor 6 you should have all the metals available in the rocks. Consider getting, in addition to at least one Copper, Silver and Gold, six Mystrile - one for each of your tools.
+
+## Fishing
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337463.png">
+
+<big><pre>
+[Legend of Forget-Me-Not Valley Queens (25)](https://retroachievements.org/achievement/303781)
+_Catch the 6 fish kings_
+</pre></big>
+
+See [here](https://fogu.com/hm6/chan5/fishlist.php) on how to catch the Fish Kings. This is NOT marked as Missable even though you require a Blessed or higher fishing rod to catch Fish Kings and you can potentially miss unlocking the mines. See below for information on how to avoid missing the mines.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337460.png">
+
+<big><pre>
+[Marine Exhibition (25)](https://retroachievements.org/achievement/303777)
+_Catch all 52 fish and items_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337460.png">
+
+<big><pre>
+[Rod Variation (10)](https://retroachievements.org/achievement/303778)
+_Ship every fish item_
+</pre></big>
+
+These also require you to have a Blessed or higher rod. There are various items you can catch, such as Pirate Treasure and Bottled Message, that require a Blessed or higher rod. In order to upgrade your rod to Blessed or higher, you'll need to find the Cursed Rod in the 3rd mine and bless it at the Church.
+
+Also, the Bottled Message only appears in Spring and requires you to get Leia to Yellow Heart or higher, so you'll have to do that before you get married. Leia is a mermaid in Daryl's basement, so you'll have to raise his friendship high before you can meet her (you can easily do this by showing him your cat 200 times). After that, give her a Large Fish every day til she's Yellow Heart and the Bottled Message will appear in the Spring fishing drop pool. You don't need to see the event for Bottled Message to show up - in fact, having one in your inventory is what triggers the event in the first place.
+
+## The Mine Achievements Are Missable
+
+Why are they marked as missable? I believe there's something where the mines cannot be unlocked after you get married, so make sure you **unlock all four of them** before you get married. Read UnT's guide [here](https://fogu.com/hm6/chan5/mining.php) on how to unlock the mines, but in short:
+
+* **Mine 1:** Go into the Mine Entrance while Carter and Flora are not present. This can be done very early in the morning or very late at night.
+* **Mine 2:** Reach the bottom of Mine 1 (10 floors) then, again, go into the Mine Entrance while no one's there.
+* **Mine 3:** Upgrade all of your tools to Mystrile (including the Fishing Rod), reach the bottom of Mine 2 (255 floors), obtain the Legendary Sword at the bottom, then enter the Mine Entrance while no one's there.
+* **Mine 4:** Meet Keira on the 255th floor of the 3rd Mine. You may have to savescum to reach that exact floor. Entering her chamber after defeating all the monsters outside will start her Black Heart Event where she asks you to bring her a curry. **You do not have to finish the event, just starting it is enough.** Separately, reach the bottom of the 3rd mine (999 floors). Entering the Mine Entrance after both of these tasks should unlock Mine #4.
+
+You'll know you have them all unlocked when you see 4 entrances. That's all you need to do to prevent missing them.
+
+**Achievements you may not realize are tied to mining (and thus considered missable):**
+* Cursed & Blessed Tools (found in 3rd mine)
+* Cursed & Blessed Accessories (found in 3rd mine)
+* The Mythic Tools (you need the Cursed Tools as a prerequisite, then you find Mythic Stone in the 3rd mine to upgrade them)
+* Find all the Mine Items (of course.)
+* Catch and ship every Fish and Fishing Item, e.g. Pirate Treasure (requires a Blessed or higher fishing rod)
+* Catch all the Fishing Kings (requires a Blessed or higher fishing rod)
+* Ship every shippable item (this includes Mine Items, and also rare Fishing items, only available from Cursed/Blessed/Mythic tools)
+
+## Marriage
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338341.png">
+
+<big><pre>
+[You Won't Forget Him (5)](https://retroachievements.org/achievement/305488)
+_Get married to a Forget-Me-Not Valley Boy_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338342.png">
+
+<big><pre>
+[Husband of Mineral Town (5)](https://retroachievements.org/achievement/305489)
+_Get married to a Mineral Town Boy [GBA]_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338343.png">
+
+<big><pre>
+[Stole Your Heart (10)](https://retroachievements.org/achievement/305490)
+_Get married to Skye_
+</pre></big>
+
+These are not marked as missable, but as one might expect, you can only marry one boy per save. You can't divorce them or anything. So, you'll have to make multiple saves if you want to get all of these!
+
+The GBA boy is the biggest pain because they only come around periodically, making them very hard to raise affection for. Kai comes around the entire summer and is the easiest by far, though.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338322.png">
+
+<big><pre>
+[Childhood Friends (10)](https://retroachievements.org/achievement/305469)
+_Celebrate Lumina and Rock's wedding_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338323.png">
+
+<big><pre>
+[Ancient Royal Wedding (10)](https://retroachievements.org/achievement/305470)
+_Celebrate Flora and Carter's wedding_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338324.png">
+
+<big><pre>
+[Farmer Couple (10)](https://retroachievements.org/achievement/305471)
+_Celebrate Celia and Marlin's wedding_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338325.png">
+
+<big><pre>
+[It Just Clicked (10)](https://retroachievements.org/achievement/305472)
+_Celebrate Muffy and Griffin's wedding_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338326.png">
+
+<big><pre>
+[You Feel Like Home (10)](https://retroachievements.org/achievement/305473)
+_Celebrate Nami and Gustafa's wedding_
+</pre></big>
+
+These are rival marriages that will trigger if you see all 4 of the rival heart events (see information on getting these to trigger [here](https://fogu.com/hm6/chan3/rivals.php) - this is written for the Boys version of the game but all the information on event triggers is still relevant). They will only trigger after 4 years on your farm to give you ample time to woo all the boys. They are also missable by their very nature, because if Gustafa is the love of your life, Nami will never be able to get that Snufkin nookie.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338328.png">
+
+<big><pre>
+[Out for a Drink (10)](https://retroachievements.org/achievement/305475)
+_See all 4 of Carter's heart events_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338335.png">
+
+<big><pre>
+[Sister's Approval (10)](https://retroachievements.org/achievement/305482)
+_See all 4 of Rick's heart events [GBA]_
+</pre></big>
+
+Heart Events stop playing once you are married (I think), meaning you'll have to see all of them for all the boys before you marry if you want to 100% the game. This is somewhat tedious with the GBA boys because, again, it can take three years or more(!) of optimal gifts to get them to Yellow Heart. Something to keep in mind for if you want to 100% the game. However, this is, again, a wildly foolhardy task... because of the Special Bachelorettes left in from the For Boys version. You cannot marry them (or "best friends" them, they removed that in localization) BUT you can still see their heart events. And of course there's achievements for that.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338337.png">
+
+<big><pre>
+[Scolded by a Human (25)](https://retroachievements.org/achievement/305484)
+_See all 4 of Harvest Goddess' heart events_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338339.png">
+
+<big><pre>
+[Dream Potion (25)](https://retroachievements.org/achievement/305486)
+_See all 4 of the Witch Princess' heart events_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338340.png">
+
+<big><pre>
+[Gold Fever (25)](https://retroachievements.org/achievement/305487)
+_See all 4 of Keira's heart events_
+</pre></big>
+
+The Harvest Goddess requires a bevy of insane completionism tasks to see all of her heart events, such as giving her 500 gifts (one per day), which is over 4 ingame years. She also requires you to ship 10,000 of a single type of fish. And unlock all 9 channels of the Sprite Station, including the guy who requires you to ship 100,000 of a single item produced on your farm (which is probably going to take you like 8 ingame years).
+
+The Witch Princess requires you to, among other things, pass out at least 100 times, have killed 50 (!!!) of your animals, and donate a toadstool to the Harvest Festival for at least 5 years IN A ROW.
+
+Keira requires you to go to the 255th floor of the 3rd mine every time you want to see her, and like every other love interest, you can only raise her affection with one gift a day. Even assuming optimal gifts (her favorite is Golden Lumber which is insanely expensive, though less of a concern once you've broken the money system), you will have to go to the 255th floor of the mine around 40-50 times.
+
+Don't 100% this damn ass game please
+
+## Events
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339003.png">
+
+<big><pre>
+[Family Argument - Part 1 (2)](https://retroachievements.org/achievement/306268)
+_Watch Kate and Grant's first argument *You are not married*_
+</pre></big>
+
+There are a variety of these events that are marked as Missable. Typically, the prerequisite for not missing them is marked in their description - as you can see with this example, you need to not be married. Events are usually a matter of being in the right place at the right time with everyone involved at high affection. Using the [cat exploit](https://fogu.com/hm6/chan5/makingfriends.php), you can easily get most people to max affection, with 255 being the max (use the Love Bangle to view their affection).
+
+I am not going to list off all of the random events you can see. You can find them [here](https://fogu.com/hm6/chan6/random_events.php) and the ones added for DS Cute specifically [here](https://fogu.com/hm6/chan6/forgirl_events.php). The names of the achievements are the same as the names of the UnT events, so you shouldn't have trouble tracking down which is which.
+
+If you're having trouble getting something to trigger, make sure their affection didn't drop below the threshold, and also try waiting a couple hours.
+
+**There is a timeskip after you have a child** and that is what causes a variety of these to be missable or require you to be married/have a child. Also, there are some that require your child to be at Stage 1, so make sure to trigger them before your child grows older!
+
+RA user **Anwonu** reported that they had trouble unlocking Family Argument Part 2 while married to Kai, so if you are married to a Mineral Town boy, be aware of that.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339011.png">
+
+<big><pre>
+[Family (2)](https://retroachievements.org/achievement/306276)
+_Watch Nami apologize to Ruby at the Inn *Nami and Gustafa are married*_
+</pre></big>
+
+Some of these require you to **not be married to a certain person**. As I said before, if Gustafa is married to you, you obviously can't trigger a random event where Nami and Gustafa are married. If you are an idiot and want to 100% the game then you will need to copy your save files.
+
+## Nina
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338378.png">
+
+<big><pre>
+[Retired Lady (5)](https://retroachievements.org/achievement/305526)
+_Become Nina's best friend_
+</pre></big>
+
+Nina DIES after you have a kid so you have to befriend her before that.
+
+:'(
+
+You can befriend her easily, as with most villagers, by showing her your cat 255 times.
 
 # 8) Buying and Buildings-Related Achievements
 
@@ -196,7 +399,7 @@ _Build a bird shed_
 _Build an animal shed_
 </pre></big>
 
-Both of these are what they say on the tin. Even though animal goods are relatively pointless as far as getting you money in the long run, it's good to get them built early so you can start raising animal affection. Ideally, build them out of Material Stone even though it's expensive, because if the buildings collapse in bad weather, the animals inside _will_ die.
+Both of these are what they say on the tin. Even though animal goods are relatively pointless as far as getting you money in the long run, it's good to get them built early so you can start raising animal affection to win festivals. Ideally, build them out of Material Stone even though it's expensive, because if the buildings collapse in bad weather, the animals inside _will_ die.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337441.png">
 
@@ -205,7 +408,7 @@ Both of these are what they say on the tin. Even though animal goods are relativ
 _Build a duck pond_
 </pre></big>
 
-The Duck Pond is a prerequisite for owning Ducks. Consider building it in front of your chicken coop so that when you take your ducks outside, they can bathe in it. I don't actually know if that raises their affection or anything but it looks cute :)
+The Duck Pond is a prerequisite for owning Ducks. Consider building it wherever you pen in your animals so that if you take your ducks outside, they can bathe in it. I don't actually know if that raises their affection or anything but it looks cute :)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337438.png">
 
@@ -241,7 +444,7 @@ The Maker Shed is only available after you upgrade your house at least once and 
 _Get all the makers_
 </pre></big>
 
-The Makers are built by the Blacksmith for 20,000g each and a piece of Adamantite, available from the 3rd Mine. In order, I would recommend the Seed Maker first, then the Cannery Maker (makes your crops sell for more), then whatever else.
+The Makers are built by the Blacksmith for 20,000g each and a piece of Adamantite, available from the 3rd Mine. In order, I would recommend the Seed Maker first, then the Cannery Maker (makes your crops sell for more), then whatever else. Getting the rest of the Makers is necessary if you're 100%ing the game because the various produces (Yogurt, Cheese, etc) count towards your shipping list.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337439.png">
 
@@ -288,7 +491,7 @@ Using the information outlined in the Missables section, upgrade a single tool t
 _Upgrade all your tools to the Mystrile tier_
 </pre></big>
 
-Upgrade all your tools. If you're having trouble getting certain tools high enough (like the Sickle or Fishing Rod), you can go inside and stare at a wall and use the tool over and over, then drink a Bodigizer XL (if you have enough money) and do it again. Leveling your Hoe, Hammer and Watering Can should be simple through regular play.
+Upgrade all your tools. Make sure you upgrade at least one through Copper-Silver-Gold. If you're having trouble getting certain tools high enough (like the Sickle or Fishing Rod), you can go inside and stare at a wall and use the tool over and over, then drink a Bodigizer XL (if you have enough money) and do it again. Leveling your Hoe, Hammer and Watering Can should be simple through regular play.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337423.png">
 
@@ -721,7 +924,7 @@ The Sprite Station sprites manage the various TV stations you can watch using yo
 
 ## Pluto Strategies
 
-Yams. Lots and lots of Yams.
+Yams. Dear god, Yams.
 
 ![A pixel art yam.](https://i.imgur.com/7KezbYI.png)
 
@@ -754,9 +957,9 @@ You can also grow yams outdoors in the Fall with or without the assistance of Ha
 _Rescue 60 sprites_
 </pre></big>
 
-This is the game's "win condition". If you want advice on what sprites to prioritize, search the above section with "Trivial" or "Easy".
+This is the game's "win condition". If you want advice on what sprites to prioritize, search the above section with "Trivial" or "Easy". This is pretty easy, all things considered.
 
-If you desire to 100% these achievements, try to unlock her as soon as possible so you can start giving her gifts. She needs 500 gifts for a certain event to occur.
+If you desire to 100% these achievements (don't), try to unlock her as soon as possible so you can start giving her gifts. She needs 500 gifts for a certain event to occur.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337475.png">
 
@@ -798,7 +1001,12 @@ You probably won't be able to participate in this until your 2nd year. If a boy 
 _Win the Duck Festival_
 </pre></big>
 
-On Spring 17, Popuri will ask if you want to enter a duck into the festival. On Spring 18th, the Duck Festival will take place. You'll probably need your duck to be between 8-10 hearts for it to win, so make sure you're using that touch glove...
+On Spring 17, Popuri will ask if you want to enter a duck into the festival. On Spring 18th, the Duck Festival will take place. You'll probably need your duck to be between 8-10 hearts for it to win, so make sure you're using that touch glove.
+
+Things you can do to raise a Duck's affection:
+* Leave it outside every day except for inclement weather. Pen it in so it does not get attacked by wild dogs. Feed it when it is indoors.
+* Talk to it by picking it up and dropping it.
+* Pet it with the Touch Glove (you can combine it with the above - pick it up with the Touch Gloves on, triggering the petting minigame, then drop it, triggering the talking increase). Try to get a Green Heart.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337659.png">
 
@@ -829,7 +1037,12 @@ Just show up to the beach on Summer 01.
 _Win the Chicken Festival_
 </pre></big>
 
-Same thing as the Duck Festival, but with a Chicken.
+Same thing as the Duck Festival, but with a Chicken. Your chicken will need to be about 8-10 hearts for this.
+
+Things you can do to raise a Chicken's affection:
+* Leave it outside every day except for inclement weather. Pen it in so it does not get attacked by wild dogs. Feed it when it is indoors.
+* Talk to it by picking it up and dropping it.
+* Pet it with the Touch Glove (you can combine it with the above - pick it up with the Touch Gloves on, triggering the petting minigame, then drop it, triggering the talking increase). Try to get a Green Heart.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337541.png">
 
@@ -838,7 +1051,14 @@ Same thing as the Duck Festival, but with a Chicken.
 _Win the Cow Festival_
 </pre></big>
 
-...and with a Cow.
+Your cow will need to be between 8-10 hearts for this.
+
+Things you can do to raise a Cow's affection:
+* Leave it outside every day in Spring/Summer/Fall, except for inclement weather. For cows and sheep, they need fully-grown grass to graze on. They cannot graze on grass in winter. Pen it in so it does not get attacked by wild dogs. Feed it when it is indoors.
+* Pet it with the Touch Glove. Try to get a Green Heart.
+* Talk to it. THIS IS SEPARATE FROM PETTING IT WITH THE TOUCH GLOVE, YOU WILL HAVE TO HIT THE A BUTTON AFTER YOU FINISH PETTING IT.
+* Brush it. Try to get a score of over 3000 if not over 7000. The threshold for +2 affection is 3000 and the threshold for +3 is 7000.
+* Milk it. Milking increases affection.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337661.png">
 
@@ -867,7 +1087,14 @@ Another "show up" event with a twist. It's a potluck, and you have to bring some
 _Win the Sheep Festival_
 </pre></big>
 
-Enter a sheep with a high number of hearts. It MUST have its wool intact and not be shorn in order to be entered.
+Enter a sheep with a high number of hearts. **It MUST have its wool intact and not be shorn in order to be entered** so don't shear it beforehand!
+
+Things you can do to raise a Sheep's affection:
+* Leave it outside every day in Spring/Summer/Fall, except for inclement weather. For cows and sheep, they need fully-grown grass to graze on. They cannot graze on grass in winter. Pen it in so it does not get attacked by wild dogs. Feed it when it is indoors.
+* Pet it with the Touch Glove. Try to get a Green Heart.
+* Talk to it. THIS IS SEPARATE FROM PETTING IT WITH THE TOUCH GLOVE, YOU WILL HAVE TO HIT THE A BUTTON AFTER YOU FINISH PETTING IT.
+* Brush it. Try to get a score of over 3000 if not over 7000. The threshold for +2 affection is 3000 and the threshold for +3 is 7000. 7000 is difficult to get with a shorn sheep, though.
+* Shear it. Shearing increases affection. If you are using the Touch Glove you can shear it in parts, up to 6 pieces of wool for a single sheep, and this seems to increase affection every single shearing.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337663.png">
 
@@ -917,7 +1144,9 @@ _Receive a present from Thomas-Claus during Christmas_
 You must have Nina (the little old lady) at 200 or more FP then give her Yarn (made with a Maker Machine and Wool from a sheep) of any size WHILE SHE IS INSIDE HER HOUSE, BETWEEN THE 1ST AND 23RD OF WINTER. If you give it to her any other season or while she's outside it won't do anything. She'll knit you a little stocking for your house.
 
 Then, on the 25th, go to bed AFTER 9 PM, NOT BEFORE and Thomas will place a gift inside your stocking.
-    
+
+If you made the mistake of not doing this before Nina dies (she fuckin dies after you have a kid), you can still get a stocking through [this super sad event](https://fogu.com/hm6/chan6/events/a8_keepsake.php) where she left one behind for you.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337668.png">
 
 <big><pre>
@@ -1104,7 +1333,46 @@ Cards are a completely worthless collectable you can get at the Casino front des
 * Step 5: Leave the game on fast forward and turbo buying for a good 10-20 minutes.
 * Step 6: Save outside, repeat until you either unlock achievements or the game freezes up and you have to reset (it's known to become unstable in the Casino, perhaps some kind of memory leak). Thanks to RetroAchievements user **Orph** for warning about the perils of mass buying cards.
 
-# 13) Category 7: Affection-based
+# 13) Affection-based, Random Event, and Heart Event-related Achievements
+
+## Affection-based
+
+!["there are like 30 achievements for befriending every villager and i am not putting them all here" over a backdrop of some achievements for befriending villagers.](https://i.imgur.com/tPxNMXb.png)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338370.png">
+
+<big><pre>
+[Proper Pianist (5)](https://retroachievements.org/achievement/305518)
+_Become Lumina's best friend_
+</pre></big>
+
+There are achievements for befriending every single villager in the valley, including the Mineral Town villagers and the special NPCs like the Harvest Goddess. Their Friend Points cap out at 255 and can be viewed with the Love Bangle. You can give them gifts to raise this, but the first gift a day will give higher points than any subsequent gifts. It's +9 for their most loved gifts the first time and +3 thereafter. While this is multiplied by birthdays ([see here](https://fogu.com/hm6/chan7/printcalendar.php) for a birthday chart) it's still tedious.
+
+However, there's a fun little exploit you can do to raise everyone's affection. You see... pretty much everyone LOVES your cat. They love it so much. Showing your cat to someone will increase their Friend Points by 1. So, all you need to do is show your cat to someone 255 times in a single day to reach max affection, and this can be done with almost every villager in the valley. Get that turbo button out! Also consider doing it inside if you can so time doesn't pass.
+
+It's worth noting this does not work for raising Love Points, but Love Points do not matter for the purposes of these achievements, only Friend Points.
+
+The villagers you CANNOT do this with, and the alternative strategies for them, are as follows:
+
+|Name|Requirement|
+|:--|:--|
+|Patrick|He's the one wearing green, don't get him twisted with his brother Kassey who wears blue. Show him your dog instead.|
+|Popuri|Popuri hates dogs and cats because she lives on a farm with birds. Give her gifts instead. She likes Chocolate, which you can buy from the supermarket, so just get a bunch of those. Her birthday is Summer 03 if you want to optimize.|
+|Rick|Rick is Popuri's sister and as the resident chicken boy he has a similar hatred of your pets. If you want to 100% the game you should be giving him Spa-Boiled Egg as early as you can anyway, but if you don't plan to 100% by getting his heart events, you can simply throw bird feed at him. Yes, plain old bird feed you can buy for 10g from his sister. It's his special snack, probably. His birthday is Fall 27.|
+|Thomas|Thomas comes to town every evening to pick up your shipments and has irritatingly expensive tastes. That said, he does like Wine, which you can buy from the supermarket for 300g. His birthday is Summer 25.|
+|Mukumuku|Mukumuku is a weird yeti that shows up by the Goddess Pond in the Winter. He's a wild animal and does not take kindly to animals. His birthday is Winter 01, so stock up on wild flowers in the seasons beforehand (any flower will do) and give them to him on his birthday. At 15 FP per flower, you should be able to get his affection up to max with 15-20 flowers.|
+|Keira|Keira lives deep in the 3rd mine, sleeping on the 255th floor, and you clearly cannot take your cat there. She loves... a lot of things that are a pain to get, but she really likes Spring/Summer/Fall/Winter Sun, which you can get in the 3rd mine fairly easily. They show up in rocks on floors ending in 1, 2, 3, and 4 respectively - e.g. the 252th floor would drop Summer Suns. Her birthday is Winter 26.|
+|Harvest Goddess|She is in a pond and you cannot throw your cat in the water you absolute monster. Just give her gifts normally, you need to give her 500 gifts (ONE PER DAY) for one of her heart events anyway. She loves strawberries. Her birthday is Spring 08. You cannot give gifts to her until you have unlocked her by finding 60 harvest sprites.|
+
+## Random events
+
+As outlined in the Missables section, there are a variety of Random Events that are both missable and non, and I am not going to go over all of them, because because Ushi no Tane has an excellent [page for random events](https://fogu.com/hm6/chan6/random_events.php) and an additional [page for events added in the For Girl version](https://fogu.com/hm6/chan6/forgirl_events.php), and their names will match each Retroachievement. Just be mindful of the requirements outlined in the missables, e.g. "you are not married".
+
+Most events simply require you to have people at 200 affection or higher, though some require 250+, meaning that once you're through the affection-raising process outlined above, you'll have a lot of them available to you. Some have irritating requirements like "be here, on a certain day, on a certain time, while it's raining"; reminder that you can manipulate the weather of the day after by saving the night before. If you want it to rain on the 27th, save on the night of the 25th and if you check the weather forecast on the morning of the 26th and it says clear, reload. Also, a lot of achievements that require it to be raining will not work if it's snowing.
+
+Some achievements will say "be here between 8:30 AM and 2:30 PM" and not trigger if you show up right away. Consider waiting until more like 11:30 AM and trying again. Also, I seemed to often only be able to **unlock one event with a given person per day**. Meaning if you have an event with Flora and Darryl then go and try to trigger one with Flora and Carter on the same day it probably won't work until another day has passed.
+
+## Heart Events
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338327.png">
 
@@ -1113,44 +1381,20 @@ Cards are a completely worthless collectable you can get at the Casino front des
 _See all 4 of Griffin's heart events_
 </pre></big>
 
-TODO
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338328.png">
+There are achievements for seeing all of the boys' heart events. I will not list the requirements for all of them, [because Ushi no Tane once again has me covered](https://fogu.com/hm6/forgirl_marriage.php), but I will list good strategies for increasing the boys' affections - an optimal gift that may not be as easy to get, and an easier gift that you can get easily in the early game if you're into early optimization. Many of these require you to have a kitchen and thus the first house upgrade. It's not bad to wait until you have these things because you have no worry about the boys marrying anyone else til your 4th year at the earliest.
 
-<big><pre>
-[Out for a Drink (10)](https://retroachievements.org/achievement/305475)
-_See all 4 of Carter's heart events_
-</pre></big>
+**An optimal gift gives 800 LP, and each boy can only receive one LP increase per day.** 40,000 to 49,999 is the threshold for a yellow heart, which should get you all the heart events. That means about 50 gifts (around 2 seasons) should do it, so you really don't need to rush! Also, the boys' birthdays multiply gifts by 5x, meaning an optimal gift on their birthday would give 4000 LP.
 
-TODO
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338329.png">
+# Standard Boys
 
-<big><pre>
-[Music Inspiration (10)](https://retroachievements.org/achievement/305476)
-_See all 4 of Gustafa's heart events_
-</pre></big>
+|Name|Optimal Gift|Notes|
+|:--|:--|:--|
+|Carter|Candied Potato|This easy-to-make gift requires a Yam and Cooking Pot and nothing else. His birthday is Spring 11. Cheap inferior gift for earlygame: Riceballs, purchaseable from the Supermarket.|
+|Griffin|Fish Stew|Another easy gift. Fish Stew requires a Medium or Large Fish in the Cooking Pot. Your Fishing Rod will struggle to catch higher fish until it's been upgraded more, but it's easiest to catch bigger fish at the Beach in my experience. Summer 13 is his birthday. Cheap alternative: Fish of any kind, or Moondrop Flowers.|
+|Gustafa|Hot Milk|Milk+Cooking Pot. See a trend? Any size of milk will do. His birthday's Spring 03. Cheap alternative: Wild flowers of any kind.|
+|Marlin|Wine|Available from the Supermarket. It actually isn't the most optimal gift, that's Elli Leaves, but good luck making those. Just give this dude wine. Spring 24 is his birthday. Cheap alternative: Wild Grapes or any kind of tree fruit.|
+|Rock|Matsutake, Cheese, or jewelry from the mine entrance|Technically Cheese Fondue is his most optimal gift, but that's Cheese+Bread in a cooking pot, and it's mildly annoying to make since it's two ingredients + you need a Cheese Maker. I found it easier to throw mushrooms or jewelry at him, personally. Spring 09 is his birthday. Why are all these boys having birthdays in Spring??? Cheap alternative: Moondrop/toy flowers or Chocolate.|
 
-TODO
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338330.png">
-
-<big><pre>
-[Can I Be as Strong as You? (10)](https://retroachievements.org/achievement/305477)
-_See all 4 of Marlin's heart events_
-</pre></big>
-
-TODO
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338331.png">
-
-<big><pre>
-[The Other One (10)](https://retroachievements.org/achievement/305478)
-_See all 4 of Rock's heart events_
-</pre></big>
-
-TODO
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338332.png">
 
 <big><pre>
@@ -1158,43 +1402,22 @@ TODO
 _See all 4 of Gray's heart events [GBA]_
 </pre></big>
 
-TODO
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338333.png">
+# Not-so-standard Boys
 
-<big><pre>
-[Don't Leave Me (10)](https://retroachievements.org/achievement/305480)
-_See all 4 of Cliff's heart events [GBA]_
-</pre></big>
+Mineral Town boys will appear if you have GBA connectivity set up and they all have heart events achievements, too. The problem with the Mineral Town boys is that they only come into town once a week, and those days will often enough be interrupted by festivals. This means that it'll take roughly FOUR YEARS of optimal(!) gift giving to reach yellow heart. Ouch. Do they have birthdays? Sure. BUT... they might not be in town on their birthday :') Don't 100% This Game
 
-TODO
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338334.png">
+Kai is a bit different since he'll be in town every day of Summer, making him easier to woo, but you'll probably still need two Summers to get him to Yellow Heart.
 
-<big><pre>
-[Where is the Goddess? (10)](https://retroachievements.org/achievement/305481)
-_See all 4 of Kai's heart events [GBA]_
-</pre></big>
+An easy way to find the Mineral Town boys to give them gifts is to use your Teleport Stone to go to the Inn at 6 am. You'll find them all in the upstairs back room on the right.
 
-TODO
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338335.png">
+|Name|Optimal Gift|Notes|
+|:--|:--|:--|
+|Cliff|Grilled Fish|Cliff's favorite gift is actually Finest Curry but uhhhhhhh nah man (go [look it up](https://fogu.com/hm6/chan5/cookingrecipes.php) if you want). Grilled Fish requires a Medium Fish and a Frying Pan. He likes a bunch of other recipes too but I found this one to be simplest. He comes into town every Saturday. His birthday is Summer 06 and according to Ushi no Tane he'll be in town for his birthday in Year 7, so make him some curry for that time, I guess, since raising his affection is really gonna drag when you can't even reliably give him the most optimal gift. Don't 100% this game. Cheap alternative: riceballs from the supermarket.|
+|Gray|Baked Corn|Gray is blissfully easy compared to Cliff - Baked Corn is just Corn in an oven, so if you grow some in the Summer make sure to keep some in your fridge for him if you want the achievement for his heart events. He comes into town every Thursday. His birthday is Winter 06. Cheap alternatives are Chocolate and, if you have the 1st Mine unlocked, he likes Copper/Silver/Gold/Mystrile as well. He hangs out in the mine entrance later in the day so it's a good way to get him a quick gift.|
+|Kai|Pineapple|As aforementioned, Kai comes every Summer and stays all month whether you have the GBA connectivity enabled or not. Pineapples are his favorite, though they take a long time to grow - you can accelerate this process by growing them in the secret field behind the Waterfall once you unlock it, or simply grow some in your basement if you have one. His birthday is Summer 22. Cheap alternative: Oil (from supermarket), medium/large fish, eggs.|
+|Rick|Spa-Boiled Egg|This is trivial if you unlock the Hot Spring. You can throw eggs of any size into a Hot Spring and receive Spa-Boiled Egg in return. You can even throw stacks of eggs in to receive stacks back! You'll need to unlock a Hot Spring first, of course, which can be done by showing Flora your cat 255 times then [walking to the waterfall late at night](https://fogu.com/hm6/chan6/events/forgirl_a4_hotspring.php). You'll find him in town on Sunday and his birthday is Fall 27. Cheap alternative: bird feed.|
+|Dr. Trent|Milk (any size)|He's a doctor and he wants them bones strong. Give him milk from ur cows and he will love you forever. Fall 19 is his birthday and he'll be in town on his birthday in your 3rd year according to Ushi no Tane. He comes every Wednesday. Cheap alternative: colored grasses from around the valley.|
 
-<big><pre>
-[Sister's Approval (10)](https://retroachievements.org/achievement/305482)
-_See all 4 of Rick's heart events [GBA]_
-</pre></big>
-
-TODO
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338336.png">
-
-<big><pre>
-[Speak of the Devil (10)](https://retroachievements.org/achievement/305483)
-_See all 4 of Trent's heart events [GBA]_
-</pre></big>
-
-TODO
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338337.png">
 
@@ -1268,774 +1491,7 @@ _Have a child_
 
 TODO
 
-!["there are like 30 achievements for befriending every villager and i am not putting them all here" over a backdrop of some achievements for befriending villagers.](https://i.imgur.com/tPxNMXb.png)
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338370.png">
-
-<big><pre>
-[Proper Pianist (5)](https://retroachievements.org/achievement/305518)
-_Become Lumina's best friend_
-</pre></big>
-
-There are achievements for befriending every single villager in the valley, including the Mineral Town villagers and the special NPCs like the Harvest Goddess. Their Friend Points cap out at 255 and can be viewed with the Love Bangle. You can give them gifts to raise this, but the first gift a day will give higher points than any subsequent gifts. It's +9 for their most loved gifts the first time and +3 thereafter. While this is multiplied by birthdays ([see here](https://fogu.com/hm6/chan7/printcalendar.php) for a birthday chart) it's still tedious.
-
-However, there's a fun little exploit you can do to raise everyone's affection. You see... pretty much everyone LOVES your cat. They love it so much. Showing your cat to someone will increase their Friend Points by 1. So, all you need to do is show your cat to someone 255 times in a single day to reach max affection, and this can be done with almost every villager in the valley. Get that turbo button out! Also consider doing it inside if you can so time doesn't pass.
-
-It's worth noting this does not work for raising Love Points, but Love Points do not matter for the purposes of these achievements, only Friend Points.
-
-The villagers you CANNOT do this with, and the alternative strategies for them, are as follows:
-
-|Name|Requirement|
-|:--|:--|
-|Patrick|He's the one wearing green, don't get him twisted with his brother Kassey who wears blue. Show him your dog instead.|
-|Popuri|Popuri hates dogs and cats because she lives on a farm with birds. Give her gifts instead. She likes Chocolate, which you can buy from the supermarket, so just get a bunch of those. Her birthday is Summer 03 if you want to optimize.|
-|Rick|Rick is Popuri's sister and as the resident chicken boy he has a similar hatred of your pets. If you want to 100% the game you should be giving him Spa-Boiled Egg as early as you can anyway, but if you don't plan to 100% by getting his heart events, you can simply throw bird feed at him. Yes, plain old bird feed you can buy for 10g from his sister. It's his special snack, probably. His birthday is Fall 27.|
-|Thomas|Thomas comes to town every evening to pick up your shipments and has irritatingly expensive tastes. That said, he does like Wine, which you can buy from the supermarket for 300g. His birthday is Summer 25.|
-|Mukumuku|Mukumuku is a weird yeti that shows up by the Goddess Pond in the Winter. He's a wild animal and does not take kindly to animals. His birthday is Winter 01, so stock up on wild flowers in the seasons beforehand (any flower will do) and give them to him on his birthday. At 15 FP per flower, you should be able to get his affection up to max with 15-20 flowers.|
-|Keira|Keira lives deep in the 3rd mine, sleeping on the 255th floor, and you clearly cannot take your cat there. She loves... a lot of things that are a pain to get, but she really likes Spring/Summer/Fall/Winter Sun, which you can get in the 3rd mine fairly easily. They show up in rocks on floors ending in 1, 2, 3, and 4 respectively - e.g. the 252th floor would drop Summer Suns. Her birthday is Winter 26.|
-|Harvest Goddess|She is in a pond and you cannot throw your cat in the water you absolute monster. Just give her gifts normally, you need to give her 500 gifts (ONE PER DAY) for one of her heart events anyway. She loves strawberries. Her birthday is Spring 08. You cannot give gifts to her until you have unlocked her by finding 60 harvest sprites.|
-
-
-
-# 14) Category 8: Random Events (Non-Missable)
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338322.png">
-
-<big><pre>
-[Childhood Friends (10)](https://retroachievements.org/achievement/305469)
-_Celebrate Lumina and Rock's wedding_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338323.png">
-
-<big><pre>
-[Ancient Royal Wedding (10)](https://retroachievements.org/achievement/305470)
-_Celebrate Flora and Carter's wedding_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338324.png">
-
-<big><pre>
-[Farmer Couple (10)](https://retroachievements.org/achievement/305471)
-_Celebrate Celia and Marlin's wedding_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338325.png">
-
-<big><pre>
-[It Just Clicked (10)](https://retroachievements.org/achievement/305472)
-_Celebrate Muffy and Griffin's wedding_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338326.png">
-
-<big><pre>
-[You Feel Like Home (10)](https://retroachievements.org/achievement/305473)
-_Celebrate Nami and Gustafa's wedding_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338948.png">
-
-<big><pre>
-[The Painting - Part 1 (2)](https://retroachievements.org/achievement/306213)
-_Hear Romana talk about Jeff and his painting_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338949.png">
-
-<big><pre>
-[Kate's Life Advice (2)](https://retroachievements.org/achievement/306214)
-_Overhear Lumina and Kate's Conversation_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338950.png">
-
-<big><pre>
-[Fierce Bargaining (2)](https://retroachievements.org/achievement/306215)
-_Watch Van do a special deal for Romana_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338951.png">
-
-<big><pre>
-[Mukumuku's Gift (2)](https://retroachievements.org/achievement/306216)
-_Receive a fish from Mukumuku_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338952.png">
-
-<big><pre>
-[Mukumuku's Sickness (2)](https://retroachievements.org/achievement/306217)
-_Take Mukumuku to the clinic after giving him a mushroom_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338953.png">
-
-<big><pre>
-[Path to Cooking Expert (2)](https://retroachievements.org/achievement/306218)
-_See Ruby's problems with cooking_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338954.png">
-
-<big><pre>
-[Attacked! (2)](https://retroachievements.org/achievement/306219)
-_See Murrey steal some food from Van_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338955.png">
-
-<big><pre>
-[New Trade Negotiations (2)](https://retroachievements.org/achievement/306220)
-_Watch Daryll offer his 'Super Ultra Great Delicious Wonderful Water Pistol' for sale_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338956.png">
-
-<big><pre>
-[Muffy's Meddling (2)](https://retroachievements.org/achievement/306221)
-_Watch Kassey complimenting Muffy at the bar_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338957.png">
-
-<big><pre>
-[Begging - Part 1 (2)](https://retroachievements.org/achievement/306222)
-_See Murrey ask for the 'usual' at the Farm Shop for the first time_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338958.png">
-
-<big><pre>
-[Secret Fireworks - Part 1 (2)](https://retroachievements.org/achievement/306223)
-_Watch Kassey work on making the fireworks for next year's Fireworks Festival_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338959.png">
-
-<big><pre>
-[Secret Fireworks - Part 2 (2)](https://retroachievements.org/achievement/306224)
-_See the two brothers quarrelling about the way fireworks are made_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338960.png">
-
-<big><pre>
-[Persuit of Beauty (2)](https://retroachievements.org/achievement/306225)
-_Be asked about what the ultimate beauty is by Cody_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338961.png">
-
-<big><pre>
-[Cody's Aesthetics (2)](https://retroachievements.org/achievement/306226)
-_Meet Cody in his house and hear about his worry about his next artwork_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338962.png">
-
-<big><pre>
-[2nd Hot Spring (2)](https://retroachievements.org/achievement/306227)
-_Get a 2nd hot spring built by using the 1st one 100 times_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338963.png">
-
-<big><pre>
-[Bonsai Contest (2)](https://retroachievements.org/achievement/306228)
-_See Galen showing off his Bonsai tree to Hardy_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338964.png">
-
-<big><pre>
-[Budding Romance (2)](https://retroachievements.org/achievement/306229)
-_Hear Mimi talk about wanting love_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338965.png">
-
-<big><pre>
-[Capture Mukumuku (2)](https://retroachievements.org/achievement/306230)
-_Watch Daryll's 'Demon Beast Capture Plan' in action_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338966.png">
-
-<big><pre>
-[Murrey the Gourmet - Part 1 (2)](https://retroachievements.org/achievement/306231)
-_Experience the 'Murrey's Lunch' ocurrence_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338967.png">
-
-<big><pre>
-[Murrey the Gourmet - Part 2 (2)](https://retroachievements.org/achievement/306232)
-_Experience the follow up to the 'Murrey's Lunch' ocurrence_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338968.png">
-
-<big><pre>
-[Barney's Scout (2)](https://retroachievements.org/achievement/306233)
-_See Barney being excited about finding the star for the circus_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338969.png">
-
-<big><pre>
-[Flora's Stalker (2)](https://retroachievements.org/achievement/306234)
-_Watch Daryll be beat up by Flora_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338970.png">
-
-<big><pre>
-[Da-chan vs. Mukumuku (2)](https://retroachievements.org/achievement/306235)
-_Watch Da-chan get frightened by Mumuku's rage_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338971.png">
-
-<big><pre>
-[Vesta vs. Van - Part 1 (2)](https://retroachievements.org/achievement/306236)
-_Watch Van proposal to Vesta about a weight-match_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338972.png">
-
-<big><pre>
-[Vesta vs. Van - Part 2 (2)](https://retroachievements.org/achievement/306237)
-_Watch Van and Vesta's weight-match_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338973.png">
-
-<big><pre>
-[Past Glory (2)](https://retroachievements.org/achievement/306238)
-_Go running with Wally_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338974.png">
-
-<big><pre>
-[Da-chan Walks (2)](https://retroachievements.org/achievement/306239)
-_See Da-chan walking at dawn_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338975.png">
-
-<big><pre>
-[Tak and Vesta (2)](https://retroachievements.org/achievement/306240)
-_Watch Takakura admire the crops that grow on Vesta's Farm_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338976.png">
-
-<big><pre>
-[Whip Practice (2)](https://retroachievements.org/achievement/306241)
-_Overhear Barney's shame about not being very good at the whip_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338977.png">
-
-<big><pre>
-[Parent Argument (2)](https://retroachievements.org/achievement/306242)
-_Scold your child for their outburst_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338978.png">
-
-<big><pre>
-[Kate vs. Hugh - Part 1 (2)](https://retroachievements.org/achievement/306243)
-_See Hugh and Kate play Shiritori for the 1st time_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338979.png">
-
-<big><pre>
-[Kate vs. Hugh - Part 2 (2)](https://retroachievements.org/achievement/306244)
-_Help Hugh get better at Shiritori *You are not married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338980.png">
-
-<big><pre>
-[Kate vs. Hugh - Part 3 (2)](https://retroachievements.org/achievement/306245)
-_See Hugh and Kate play Shiritori for the 2nd time_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338981.png">
-
-<big><pre>
-[Self Defense Practice (2)](https://retroachievements.org/achievement/306246)
-_Watch Flora practice her self-defense skills_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338982.png">
-
-<big><pre>
-[Big Emergency! (2)](https://retroachievements.org/achievement/306247)
-_Help Muffy in her big emergency!_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338983.png">
-
-<big><pre>
-[The Apprentice - Part 1 (2)](https://retroachievements.org/achievement/306248)
-_Watch Kate and Mary talking about books [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338984.png">
-
-<big><pre>
-[A Visit to Romana (2)](https://retroachievements.org/achievement/306249)
-_Watch Elli checkup on Romana [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338985.png">
-
-<big><pre>
-[Cooking Pride (2)](https://retroachievements.org/achievement/306250)
-_Eat the Takaran Pepe Special made by Sebastian [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338986.png">
-
-<big><pre>
-[Dr. Hardy's Help (2)](https://retroachievements.org/achievement/306251)
-_Watch Elli get some medicine to Dr. Hardy [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338987.png">
-
-<big><pre>
-[Cooking Bonzai (2)](https://retroachievements.org/achievement/306252)
-_Try some of Ruby's Stir Fry [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338988.png">
-
-<big><pre>
-[Karen's Earring (2)](https://retroachievements.org/achievement/306253)
-_See Muffy and Karen talk about earrings [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338989.png">
-
-<big><pre>
-[Karen's Meddling (2)](https://retroachievements.org/achievement/306254)
-_Watch Kassey complimenting Karen at the bar [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338990.png">
-
-<big><pre>
-[Fireworks Shop (2)](https://retroachievements.org/achievement/306255)
-_Be kicked out of Kassey and Patrick's house [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338991.png">
-
-<big><pre>
-[Witch Data (2)](https://retroachievements.org/achievement/306256)
-_Watch Mary questioning the Witch Princess [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338992.png">
-
-<big><pre>
-[Socializing (2)](https://retroachievements.org/achievement/306257)
-_Eavesdrop a conversation between Karen and Celia [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338993.png">
-
-<big><pre>
-[The Painting - Part 2 (2)](https://retroachievements.org/achievement/306258)
-_See Karen reveal his ancestor to Romana [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338994.png">
-
-<big><pre>
-[Excavation Data (2)](https://retroachievements.org/achievement/306259)
-_See Mary gather information for her novel at the excavation site [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338995.png">
-
-<big><pre>
-[The Apprentice - Part 2 (2)](https://retroachievements.org/achievement/306260)
-_Watch Kate asking Mukumuku to be her novel's hero [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338996.png">
-
-<big><pre>
-[Toadstool Research (2)](https://retroachievements.org/achievement/306261)
-_Teach Trent how to cultivate mushrooms [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338997.png">
-
-<big><pre>
-[Advice for Cliff - Part 1 (2)](https://retroachievements.org/achievement/306262)
-_See Galen cheer up Cliff [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338998.png">
-
-<big><pre>
-[Advice for Cliff - Part 2 (2)](https://retroachievements.org/achievement/306263)
-_See Griffin cheer up Cliff [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338999.png">
-
-<big><pre>
-[Leia's Request (2)](https://retroachievements.org/achievement/306264)
-_Watch Leia be out of her bathtub_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339000.png">
-
-<big><pre>
-[Mermaid's Easy Life (2)](https://retroachievements.org/achievement/306265)
-_Have a meal with Leia and Daryll_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339001.png">
-
-<big><pre>
-[Ann's Hidden Skills (2)](https://retroachievements.org/achievement/306266)
-_Watch Ann show her hidden circus skills [GBA]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339002.png">
-
-<big><pre>
-[The Big Plan (2)](https://retroachievements.org/achievement/306267)
-_Learn from Wally about what 'Project B' is *You are not married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339003.png">
-
-<big><pre>
-[Family Argument - Part 1 (2)](https://retroachievements.org/achievement/306268)
-_Watch Kate and Grant's first argument *You are not married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339004.png">
-
-<big><pre>
-[Family Argument - Part 2 (2)](https://retroachievements.org/achievement/306269)
-_Watch Kate and Grant's second argument_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339005.png">
-
-<big><pre>
-[Best Friends (2)](https://retroachievements.org/achievement/306270)
-_Get told that one of Mary's books has won a prize [GBA] *Not married to Lumina*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339006.png">
-
-<big><pre>
-[Ancestor's Pride (2)](https://retroachievements.org/achievement/306271)
-_Learn about Griffin's parents professions *Not married to Griffin*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339007.png">
-
-<big><pre>
-[Somewhere, Sometime (2)](https://retroachievements.org/achievement/306272)
-_See Cliff thanking Nami for helping him out [GBA] *Nami is not married_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339008.png">
-
-<big><pre>
-[Popuri Problem (2)](https://retroachievements.org/achievement/306273)
-_See Popuri discover Nami's hiding place [GBA] *Nami is not married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339009.png">
-
-<big><pre>
-[Path to Musician (2)](https://retroachievements.org/achievement/306274)
-_Learn about Gustafa's family of musicians *Nami and Gustafa are not married_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339010.png">
-
-<big><pre>
-[Original Cocktail Drink (2)](https://retroachievements.org/achievement/306275)
-_Taste test some drinks and choose the best one at the bar_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339011.png">
-
-<big><pre>
-[Family (2)](https://retroachievements.org/achievement/306276)
-_Watch Nami apologize to Ruby at the Inn *Nami and Gustafa are married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339012.png">
-
-<big><pre>
-[Thankful Feelings (2)](https://retroachievements.org/achievement/306277)
-_See Celia giving a present from herself and Marlin to Vesta *Celia and Marlin are married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339013.png">
-
-<big><pre>
-[Cocktail Challenge (2)](https://retroachievements.org/achievement/306278)
-_Tell Muffy and Griffin to work together in the creation of a new type of drink *Muffy and Griffin are married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339014.png">
-
-<big><pre>
-[Begging - Part 2 (2)](https://retroachievements.org/achievement/306279)
-_See Murrey ask for the 'usual' at the bar for the second time *Muffy and Griffin are married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339015.png">
-
-<big><pre>
-[Education Policy - Part 1 (2)](https://retroachievements.org/achievement/306280)
-_Be asked about your child's future *Have a Child at Stage 1*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/349403.png">
-
-<big><pre>
-[Education Policy - Part 2 (2)](https://retroachievements.org/achievement/306281)
-_Judge the race between Wally and Chris_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339016.png">
-
-<big><pre>
-[A Man's Back (2)](https://retroachievements.org/achievement/306282)
-_See Griffin have a drink with Takakura and talk about his daughter *Married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339017.png">
-
-<big><pre>
-[Chris' Fortune Telling (2)](https://retroachievements.org/achievement/306283)
-_Get your fortune told by Chris *Not married to Griffin*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339018.png">
-
-<big><pre>
-[Galen's Date (2)](https://retroachievements.org/achievement/306284)
-_Hear Nina joke about entering a street fighter tournament *You are not married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339019.png">
-
-<big><pre>
-[Likeable Child (2)](https://retroachievements.org/achievement/306285)
-_Let Mimi play with your child *Have a Child at Stage 1*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339020.png">
-
-<big><pre>
-[Memory Stories (2)](https://retroachievements.org/achievement/306286)
-_See Lumina sing a little song to Rock *Lumina and Rock are married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339021.png">
-
-<big><pre>
-[Small Adventure (2)](https://retroachievements.org/achievement/306287)
-_Look for a tree goblin with your kid *Have a Child at Stage 2*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339022.png">
-
-<big><pre>
-[Lumina's Advice (2)](https://retroachievements.org/achievement/306288)
-_See Lumina's realization about music *Not married to Rock*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339023.png">
-
-<big><pre>
-[Lumina's Request (2)](https://retroachievements.org/achievement/306289)
-_Rescue Sebastian from Mukumuku *You are not married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339024.png">
-
-<big><pre>
-[The Love Triangle (2)](https://retroachievements.org/achievement/306290)
-_See Popuri walk towards Kai and Muffy's conversation [GBA] *Muffy is not married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339025.png">
-
-<big><pre>
-[Marlin's Sickness - Part 1 (2)](https://retroachievements.org/achievement/306291)
-_Watch Marlin go to the clinic for a checkup [GBA] *Celia and Marlin are married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339026.png">
-
-<big><pre>
-[Marlin's Sickness - Part 2 (2)](https://retroachievements.org/achievement/306292)
-_Watch Griffin make a special healthy drink for Marlin [GBA] *Celia and Marlin are married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339027.png">
-
-<big><pre>
-[Outlook on Humanity (2)](https://retroachievements.org/achievement/306293)
-_Hear Mary talk about the Mineral Town people [GBA] *You are not married, Lumina is not married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339028.png">
-
-<big><pre>
-[Daughter's Tea (2)](https://retroachievements.org/achievement/306294)
-_Drink some tea with Lumina *Lumina is not married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339029.png">
-
-<big><pre>
-[Elder Sister (2)](https://retroachievements.org/achievement/306295)
-_Get help from Karen for your tummy ache [GBA] *You are not married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339030.png">
-
-<big><pre>
-[Popuri and the Kids (2)](https://retroachievements.org/achievement/306296)
-_Watch Popuri get upset with the kids [GBA] *You are not married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339031.png">
-
-<big><pre>
-[Memories of Travel (2)](https://retroachievements.org/achievement/306297)
-_Hear the story about Nami's travel to another country *Nami is not married*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339032.png">
-
-<big><pre>
-[Injury Helper (2)](https://retroachievements.org/achievement/306298)
-_Help Ellie treat Hugh's foot *Don't have a child*_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339033.png">
-
-<big><pre>
-[Love Letter (2)](https://retroachievements.org/achievement/306299)
-_Tell Celia what to do with her love letters *Married to Marlin*_
-</pre></big>
-
-    
-
-# 15) Category 9: Completionism
+# 14) Completionism-related Achievements
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337464.png">
 
@@ -2130,6 +1586,8 @@ _Have all song records *Must marry a Forget-Me-Not Valley boy [GBA]_
 _Ship a level 10 crop_
 </pre></big>
 
+This requires you to have a Maker Barn and a Seed Maker. Plant multiple bags of seeds overlapping to level up crops. Once those crops mature, put the higher level crops in the seed maker, etc. Repeat til level 10 crop.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337535.png">
 
 <big><pre>
@@ -2169,7 +1627,7 @@ _Get your Dog to 10 hearts_
 _Get your Horse to 10 hearts_
 </pre></big>
 
-Raising your affection for animals is a painfully slow process because for some reason each heart is 100 LP and talking to them only gives 1 LP. At a rate of 120 days per year... you do the math. Fortunately you can slightly accelerate this by using your Touch Glove. A blue heart is 1 LP, a green heart is 2 LP, and a red heart is 3 LP. I recommend sticking to Green Heart for your wrist's sake. Also, the horse can be rode and brushed for additional affection. A score of 3000+ in the brushing game is 2 LP and a score of 7000+ is 3.
+Raising your affection for animals is a painfully slow process because for some reason each heart is 100 LP and talking to them only gives 1 LP. At a rate of 120 days per year... you do the math. Fortunately you can slightly accelerate this by using your Touch Glove. A blue heart is 1 LP, a green heart is 2 LP, and a red heart is 3 LP. I recommend sticking to Green Heart for your wrist's sake. Also, the horse can be stroked, rode and brushed for affection. A score of 3000+ in the brushing game is 2 LP and a score of 7000+ is 3.
 
 I believe leaving them outside (in the sun, not bad weather) also raises affection, but I'm not 100% sure about that.
 
@@ -2181,4 +1639,4 @@ I believe leaving them outside (in the sun, not bad weather) also raises affecti
 * **A Maker shed is a worthy investment and will help you break the game's money system.** There is no better way to make money than to level up crops by planting multiple crops on a single tile then harvesting the leveled-up produce, putting it into the seed maker, planting again, etc.
 * **Start giving gifts to the Mineral Town boys as soon as possible.** You NEED to do this if you want to get their heart events because even at year 3 giving an optimal gift at every opportunity you can still be at Green Heart. A huge pain.
 * **Use the affection exploit to max out Flora's affection and unlock the Hot Spring ASAP.** It's very useful to exploit Fatigue in this way and you can get multiple sprites from this. Make sure you're in for at least an hour at a time every time you use it because the "Use the Hot Spring 100 times" et al require you to be in for at least an hour at a whack.
-* **Get the barns built and adopt one of each animal immediately so you can start raising their affection for the festivals.** That means Cow, Duck, Chicken and Sheep. Baby animals start with a higher affection level so consider hatching a baby duck and chicken because it's trivial, you just throw an egg in the incubator. Ducks require a Duck Pond to be built.
+* **Get the barns built and adopt one of each animal immediately so you can start raising their affection for the festivals.** That means Cow, Duck, Chicken and Sheep. Baby animals start with a higher affection level so consider hatching a baby duck and chicken because it's trivial, you just throw an egg in the incubator. Ducks require a Duck Pond to be built. You do not just need them for festivals - you require a small, medium, and large version of each piece of animal produce. You can get a small/medium/large milk and wool from the touch minigame but eggs are purely affection-based.
