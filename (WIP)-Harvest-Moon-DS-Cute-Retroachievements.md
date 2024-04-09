@@ -4,7 +4,7 @@
 
 |   |   |
 |:--|:--|
-|Set Difficulty|4 to beat and 10 to master, for RNG and tedium|
+|Set Difficulty|On a scale of 1 to 10, around 3 to beat and 11 to master, for RNG and tedium.|
 |Approximate time to master|Potentially months|
 |Minimum numbers of playthroughs needed|One, as long as you copy your save files|
 |Number of missable achievements|52 and then some|
