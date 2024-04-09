@@ -4,7 +4,7 @@
 
 |   |   |
 |:--|:--|
-|Set Difficulty|10 for RNG and tedium|
+|Set Difficulty|4 to beat and 10 to master, for RNG and tedium|
 |Approximate time to master|Potentially months|
 |Minimum numbers of playthroughs needed|One, as long as you copy your save files|
 |Number of missable achievements|52 and then some|
@@ -21,7 +21,7 @@ Harvest Moon DS Cute is the "For Girls" version of Harvest Moon DS - a sort of P
 
 That said, there is [a patch to replace your sprite with the male player](https://www.romhacking.net/hacks/3781/) that has been added to RA patches. I haven't tested it but if you'd prefer to woo boys as a boy, try it out! Thanks to dev **kiwipatches** for checking the memory values.
 
-The base conceit is that you are a farmgirl in Forget-Me-Not Valley. If you ever played A Wonderful Life, yes, it's the same place and the same characters. The Harvest Goddess got sealed away along with her 101 Harvest Sprites and you need to free at least 60 of them via doing a bunch of random tasks like "ship a pineapple" or "brush your animals 500 times" in order to release her.
+The base conceit is that you are a farmgirl in Forget-Me-Not Valley. If you ever played A Wonderful Life, yes, it's the same place and the same characters. The Harvest Goddess got sealed away along with her 101 Harvest Sprites and you need to free at least 60 of them via doing a bunch of random tasks like "ship a pineapple" or "brush your animals 500 times" in order to release her. (This is also the set's "Win Condition".)
 
 As a longtime Harvest Moon fan, I find it to be one of the better titles of the series. I think it's good both as a nostalgia revisit and for any hardcore farmhead who is curious about Stardew Valley's forefathers, as this was in ConcernedApe (Stardew dev)'s top 3 favorite Harvest Moons and the inspiration is obvious.
 
@@ -33,7 +33,7 @@ _**100%ing it is a foolhardy decision and not to be undertaken lightly.**_ That'
 
 ***
 
-This guide was authored by [prettypinkpansy](https://retroachievements.org/user/prettypinkpansy). Thank you first and foremost to [Bryan1150](https://retroachievements.org/user/Bryan1150) for making the set and [Ushi no Tane](https://fogu.com/hm6), a fansite whose value CANNOT be understated and you should always have open when you're playing this game. Most of the information here is from UnT.
+This guide was authored by [prettypinkpansy](https://retroachievements.org/user/prettypinkpansy). Thank you first and foremost to [Bryan1150](https://retroachievements.org/user/Bryan1150) for making the set and Cherubae for creating [Ushi no Tane](https://fogu.com/hm6), a fansite whose value CANNOT be understated and you should always have open when you're playing this game. THE VAST MAJORITY of the information here is from UnT. Thank you to authorblues' community and discord for helping to give me the retroachievements brainpoison as well as double checking my math. Thank you to my best friend for loving, unconditional support and constantly reminding me how fucking stupid this entire endeavor is.
 
 # 3) GBA connection info
 Both this game and its predecessor, Harvest Moon DS, have optional connection with the Gameboy Advance cartridges for Harvest Moon: Friends Of Mineral Town/More Friends Of Mineral Town. Unfortunately, Retroarch and Bizhawk do not currently support this, at least not that I could get working. What I ended up having to do is, in short, load the game in DesMuMe STANDALONE, load the GBA cartridge into the second slot, start the game up, save my game after going through the intro, then load that save into Retroarch with the DesMuMe core. If you like to play on Bizhawk, I'm sorry.
