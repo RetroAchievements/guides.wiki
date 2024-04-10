@@ -5,7 +5,7 @@ Welcome to the achievement guide for Paper Mario! This is a really lenghty but f
 I hope this guide will help you master this game.
 # 1) Overview
 
-**Set difficulty** | **7/10: lots of collectables and some missables**
+**Set difficulty** | **6/10: lots of collectables and some missables**
 
 **Minimum numbers of playthroughs needed:**         |  **1**    
 
