@@ -17,44 +17,58 @@
 
 # 2) Introduction
 
-Harvest Moon DS Cute is the "For Girls" version of Harvest Moon DS - a sort of Pokemon Platinum-esque release that adds new content while fixing some of the most notorious bugs of the old version. And you can play as a girl! You can only marry men, though, because even the (airquotes) "best friends" system was famously patched out due to homophobic censorship. Ah, 2008. You Stardew Valley kids have it good.
+Harvest Moon DS Cute is the "For Girls" version of Harvest Moon DS - a sort of Pokemon Platinum-esque release that adds new content while fixing some of the most notorious bugs and exploits of the old version. And you can play as a girl! You can only marry men, though, because even the (airquotes) "best friends" system was famously patched out due to homophobic censorship. Ah, 2008. You Stardew Valley kids have it good.
 
 That said, there is [a patch to replace your sprite with the male player](https://www.romhacking.net/hacks/3781/) that has been added to RA patches. I haven't tested it but if you'd prefer to woo boys as a boy, try it out! Thanks to dev **kiwipatches** for checking the memory values.
 
-The base conceit is that you are a farmgirl in Forget-Me-Not Valley. If you ever played A Wonderful Life, yes, it's the same place and the same characters. The Harvest Goddess got sealed away along with her 101 Harvest Sprites and you need to free at least 60 of them via doing a bunch of random tasks like "ship a pineapple" or "brush your animals 500 times" in order to release her. (This is also the set's "Win Condition".)
+As a longtime Harvest Moon fan, I find it to be one of the better titles of the Harvest Moon/Story Of Seasons series. I think it's good both as a nostalgia revisit and for any hardcore farmhead who is curious about Stardew Valley's forefathers, as this was in ConcernedApe (Stardew dev)'s top 3 favorite Harvest Moons and the inspiration is obvious.
 
-As a longtime Harvest Moon fan, I find it to be one of the better titles of the series. I think it's good both as a nostalgia revisit and for any hardcore farmhead who is curious about Stardew Valley's forefathers, as this was in ConcernedApe (Stardew dev)'s top 3 favorite Harvest Moons and the inspiration is obvious.
+The base conceit is that you are a farmgirl in Forget-Me-Not Valley. If you ever played A Wonderful Life, yes, same place and same characters. The Harvest Goddess got sealed away along with her 101 Harvest Sprites and you need to free at least 60 of them via doing a bunch of random tasks like "ship a pineapple" or "brush your animals 500 times" in order to release her. (This is also the set's "Win Condition".)
 
-That said, it is full of tedium and questionable game design decisions - and thus so are its achievements. I do not blame the RA dev for this. It is purely the game itself having a bunch of bizarre, RNG-based activities and other horrible ideas (such as giving the Harvest Goddess 500 gifts, one per day, when each ingame year is roughly 120 days, as a prerequisite for a _single event_).
+This win condition is relatively simple. I have 26 sprites marked as Easy and 31 marked as Trivial, and many of the sprites marked as Medium or Hard are just a matter of doing some grinding. Pretty simple game to simply tuck under your belt as Beaten.
 
-The win condition is relatively simple - if you want to unlock the Harvest Goddess by getting 60 sprites, that can be done in roughly an ingame year without too much trouble. I have 26 sprites marked as Easy and 31 marked as Trivial, and many of the sprites marked as Medium or Hard are just a matter of doing some grinding. Pretty simple game to simply tuck under your belt as Beaten.
+That said, it is full of tedium and questionable game design decisions - and thus so are its achievements.
+
+I do not blame the RA dev for this. It is purely the game itself having a bunch of bizarre, RNG-based activities and other horrible ideas (such as giving the Harvest Goddess 500 gifts, one per day, when each ingame year is roughly 120 days, as a prerequisite for a _single event_).
 
 _**100%ing it is a foolhardy decision and not to be undertaken lightly.**_ That's not like a "haha this game is too strong for you traveler" it's "you can spend 40 minutes resetting for a single item UNSUCCESSFULLY and there are ten of them and that's not even the worst this game has to offer". It's not hardcore gamer cred. It's not even like, endurance gamer cred. It's "thou art foolish" anti-gamer cred, for clowns. I am writing this guide as I attempt to 100% it, both in order to keep my own sanity and serve as a warning for those who may walk in my footsteps.
 
 ***
 
-This guide was authored by [prettypinkpansy](https://retroachievements.org/user/prettypinkpansy). Thank you first and foremost to [Bryan1150](https://retroachievements.org/user/Bryan1150) for making the set and Cherubae for creating [Ushi no Tane](https://fogu.com/hm6), a fansite whose value CANNOT be understated and you should always have open when you're playing this game. THE VAST MAJORITY of the information here is from UnT. Thank you to authorblues' community and discord for helping to give me the retroachievements brainpoison as well as double checking my math. Thank you to my best friend for loving, unconditional support and constantly reminding me how fucking stupid this entire endeavor is.
+This guide was authored by [prettypinkpansy](https://retroachievements.org/user/prettypinkpansy). Thank you first and foremost to [Bryan1150](https://retroachievements.org/user/Bryan1150) for making the set and Cherubae for creating [Ushi no Tane](https://fogu.com/hm6), a fansite whose value CANNOT be understated and you should always have open when you're playing this game. THE VAST MAJORITY of the information here is from UnT. Thank you to the RA players who have come before me and documented eccentricities of this game's set.
+
+Thank you to authorblues' community and discord for helping to give me the retroachievements brainpoison as well as double checking my math. Thank you to my best friend for loving, unconditional support and constantly reminding me how fucking stupid this entire endeavor is.
 
 # 3) GBA connection info
-Both this game and its predecessor, Harvest Moon DS, have optional connection with the Gameboy Advance cartridges for Harvest Moon: Friends Of Mineral Town/More Friends Of Mineral Town. Unfortunately, Retroarch and Bizhawk do not currently support this, at least not that I could get working. What I ended up having to do is, in short, load the game in DesMuMe STANDALONE, load the GBA cartridge into the second slot, start the game up, save my game after going through the intro, then load that save into Retroarch with the DesMuMe core. If you like to play on Bizhawk, I'm sorry.
+Both this game and its predecessor, Harvest Moon DS, have optional connection with the Gameboy Advance cartridges for Harvest Moon: Friends Of Mineral Town/More Friends Of Mineral Town. Unfortunately, Retroarch does not currently support this, at least not that I could get working, but there is a workaround. **This is required for over 30 achievements** and unlocks a whole host of characters and is thus advisable to do.
 
-**This is required for over 30 achievements** and unlocks a whole host of characters and is thus advisable to do. [Info + how to test it.](https://retroachievements.org/viewtopic.php?t=15068&c=208979#208979)
+### Retroarch
+
+Download DesMuMe STANDALONE. Load the GBA cartridge into the second slot, start the game up, save your game after going through the intro and before unlocking anything else, then load that save into Retroarch with the DesMuMe core. [Info + how to test it.](https://retroachievements.org/viewtopic.php?t=15068&c=208979#208979)
+
+### Bizhawk
+
+TODO: test Bizhawk
 
 # 4) THIS GAME IS UNSTABLE IF RAN FOR TOO LONG
-Though not as buggy as its predecessor Harvest Moon DS, Harvest Moon DS Cute is not the paragon of stability. RA user **Orph** noted that leaving the game running too long while using fast forward to buy cards can cause it to crash, and this tracks with my experience. The game seems particularly unstable inside the Harvest Sprite tree and its casino back room. **You're probably safe as long as you don't spend too much time inside the Harvest Sprite tree.**
+Though not as buggy as Harvest Moon DS, Harvest Moon DS Cute is not the paragon of stability.
 
-It seems like even 20 realtime minutes of fast forwarding to buy card packs in the sprite tree can cause this, so you probably want to do card buying sprees or gambling in spurts instead of all at once just to be safe. Stop every 5-10 minutes to go and save. I've seen advice not to save your game in the sprite tree as well, so try saving just outside periodically instead. It seems connected specifically to the sprite tree - I've been able to spend hours in other areas, including the mines, without issue.
+The game seems particularly unstable inside the Harvest Sprite Tree and its casino back room. This has been known for years, even on original hardware. RA user **Orph** noted that leaving the game running too long while using fast forward to buy cards in the Tree can cause it to crash, and this tracks with my experience. Even 20 minutes of FFWD in the Tree can cause this!
 
-That said, even when you think you're safe from crashes, I've had it crash the next ingame morning after doing a bunch of turbo card buying the day before - crashes can happen on a delay, it seems. It even crashed my emulator once. So if you want to be totally safe, reload the ROM into Retroarch after you're finished in the sprite tree and saved your game. Why does this happen? Why does it seem centered around the Sprite Tree? No idea, could be a memory leak. As long as you get in the habit of saving frequently during long fast-forward sessions, you should be fine. I recommend saving fairly frequently outside of that just because this is a game that rewards being able to easily hop back a day in your progress.
+You probably want to do card buying sprees or gambling in spurts instead of all at once just to be safe. Stop every 5-10 minutes to go and save. I've seen advice not to save your game in the sprite tree as well, so try saving just outside periodically instead.
 
-_**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "ROUTE SPLIT" WITH MULTIPLE SAVE FILES (e.g. marrying a different bachelor for the 3 marriage achievements) THEN COPY YOUR EMULATOR'S SAVE FILES, DO NOT USE THE INGAME SAVE SLOTS FOR MULTIPLE SAVES. You know how games tell you "don't turn the game off while saving"? That's because the game deletes your save before it writes a new one. And I had this very game freeze mid-save once, wiping the save in that slot. However, because I alternated save slots, I had another save, and only lost a day of progress. It could've been worse. A LOT worse. Don't let that be you.
+**You're probably safe as long as you don't spend too much time inside the Harvest Sprite tree, and brief visits to buy a few things or hire sprites should be fine.** I've been able to spend hours in other areas, including the mines, without issue. Though I have had my cow and sheep sprites start to glitch out (harmlessly) if I spend too much time in the barn.
+
+I've had it crash the next ingame morning after doing a bunch of turbo card buying the day before - crashes can happen on a delay, it seems. It even crashed my entire emulator once. So if you want to be totally safe, reload the ROM into Retroarch if you've just finished a long stint in the sprite tree and saved your game. Why does this happen? Why does it seem centered around the Sprite Tree? No idea, could be a memory leak. As long as you get in the habit of saving frequently during long fast-forward sessions, you should be fine. I recommend saving fairly frequently outside of that just because this is a game that rewards being able to easily hop back a day in your progress.
+
+_**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "ROUTE SPLIT" WITH MULTIPLE SAVE FILES (e.g. marrying a different bachelor for the 3 marriage achievements) THEN COPY YOUR EMULATOR'S SAVE FILES, DO NOT USE THE INGAME SAVE SLOTS FOR MULTIPLE SAVES. You know how video games tell you "don't turn the game off while saving"? That's because the game deletes your save before it writes a new one. And I had this very game freeze mid-save once, wiping the save in that slot. However, because I alternated save slots, I had another save, and only lost a day of progress. It could've been worse. A LOT worse. Don't let that be you.
 
 # 5) Important starting info
-* **Pressing F11** will hide your mouse cursor and lock it to the DS screen. Useful if you're having trouble with your mouse cursor being offset from your touch cursor.
+* On Retroarch, **pressing F11** will hide your mouse cursor and lock it to the DS screen. Useful if you're having trouble with your mouse cursor being offset from your touch cursor.
 * **Time does not pass indoors.** Use this for menu and inventory management.
 * **You can tap various icons on your farm info page** including your head, your animals, your shipped items, etc to view detailed breakdowns.
 * **Save every night.** You can abuse this to avoid undesirable weather. If you wake up in the morning and the weather forecast for the next day is a typhoon and you don't feel like dealing with that, reload.
-* **Get accustomed to the fast forward button** and be shameless about using it to skip tedious animations.
+* **Get accustomed to the fast forward button** and be shameless about using it.
 * **Do not throw things on the ground.** Throw them in the shipping bin. Throwing things on the ground makes villagers like you less. Yes, even weeds.
 * **You can give multiple gifts per day... but they must be given one at a time.** Even though you can give someone a stack of 50 apples they will only receive the equivalent affection increase of 1 apple. You have to split the stack and mete them out one at a time.
 * **Splitting stacks is a pain.** You have to "tap lightly" with your stylus (yes, the inventory management is entirely touch-based, no, there's no way around this) which means tapping it for a fraction of a second... which is much easier to do on real hardware. The only solution I figured out was to tap rapidly with two fingers sideways on my left click button until I finally got a brief enough click. Once you have a cabinet or refrigerator from upgrading your house and using TV Shopping, splitting stacks becomes much easier.
@@ -701,7 +715,7 @@ Unlocking the Red Team (which handles feeding your animals and shipping their pr
 |**Hard**|Essa|Ship any combination of at least 1000 milk/eggs/wool. If you're 100%ing the game, don't really go out of your way to get this, since you'll inevitably get it from the sprites below that require you to get a certain amount of produce from the touch glove, as long as you ship the resulting produce.|
 |**Medium**|Betty|Use the Touch Glove to cut wool 100 times. See below for wool strategies.|
 |**Hard**|Chamy|Use the Touch Glove to cut wool 300 times.|
-|**Hard**|Ole|Use the Touch Glove to cut wool 700 times.|
+|**Unreasonable**|Ole|Use the Touch Glove to cut wool 700 times.|
 |**Easy**|Sue|Use the Touch Glove to collect Milk 100 times.|
 |**Medium**|Magic|Use the Touch Glove to collect Milk 300 times.|
 |**Hard**|Bali|Use the Touch Glove to collect Milk 700 times. If you've built the barns for Red Ribbon, I suggest getting 10 cows for this reason - you should have this over with in 70 days.|
@@ -712,7 +726,15 @@ Unlocking the Red Team (which handles feeding your animals and shipping their pr
 You can only have a total of 7 barns and/or coops combined, meaning that having 5 coops for Woohoo and 3 barns for Red Ribbon cannot happen at the same time. But Gotz can demolish buildings for you, so consider which animals you'd like to have ahead of time. If you don't want that many animals in general, you can build cheap Wood buildings, buy the animals, sell them once you have the sprite, then have Gotz demolish them. **There is a sprite for 15 baby animal births on your farm** (see Yellow Team) and having a bunch of chicken coops built is a great opportunity to get this done fast, so consider doing that while trying to get Woohoo.
 
 ### Wool strategies
-Sheep wool is tedious and annoying because you can only shear every once in a while instead of every day. However, you can shear small parts of the sheep until you get a S wool, then back out, then shear another part, then back out, et cetera in order to get a maximum of 6 shears per sheep. Supposedly, you can also let the timer run out without shearing and it will still count as a shear, but I haven't confirmed this.
+Sheep wool is tedious and annoying because you can only shear every once in a while instead of every day. However, you can shear small parts of the sheep until you get a S wool, then back out, then shear another part, then back out, et cetera in order to get a maximum of 6 shears per sheep.
+
+HOWEVER, there is an exploit to make this less of a pain to get. **You can let the timer run out without shearing the sheep and it will count as 1 shear.** You can do this over and over hundreds of times in a single day to rush the Wool-related sprites. It's still super tedious, but yeah. Best strategy is to get your sheep inside the barn so time pauses, pin it up against a feeding bin so it can't move much (I did the pregnant bin in the top left), and then put on fast-forward. Every time the timer runs to zero and you're booted out of the minigame, shear it again.
+
+BRING A TON OF BODIGIZER XLS OR OTHER STAMINA RESTORATIVES because you will need them, every Shearing uses 8 stamina so you can only get about 12 shears in before running out of stamina and needing to recharge, so you'll need over 50 Bodigizer XLs or equivalent!!! Yes your sheep's sprite might start to glitch out after a bit but it's fine, you can save and restart to fix this if it makes you nervous.
+
+I don't know if this works for Milking. I just kept 10 cows around after I got Red Ribbon, partly because I needed to get sprites for Brushing as well (see Yellow Team below).
+
+Thank you to RA user **Orph** for documenting this exploit!
 
 ***
 
