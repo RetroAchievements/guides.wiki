@@ -778,7 +778,7 @@ The Yellow Team governs Brushing & Petting your animals, and most tasks require 
 |**Hard**|Canary (Leader)|Have 15 total baby animal births on your farm. The quickest way to do this is to hatch baby chickens or ducks. The problem, of course, is that you can only incubate one egg at a time, you can't hold more than 4 birds per coop, and birds must be adults to sell them to Popuri. Consider combining this with Woohoo (Red Team)'s requirements - you'll need a bunch of bird coops built anyway so you can incubate a bunch of chickens at once.|
 |**Trivial**|Kali|Brush, talk to, or pick up animals at least 50 times WITHOUT the touch glove. As far as I'm aware you cannot accelerate this by talking to the same animal 50 times a day.|
 |**Easy**|Johnny|Brush, talk to, or pick up animals at least 350 times WITHOUT the touch glove.|
-|**Medium**|Brushy|Brush, talk to, or pick up animals at least 900 times WITHOUT the touch glove. If you want to rush this sprite, having 20 birds on your farm with Woohoo's requirement is a good way to do it. (Did I mention birds don't need to be fed if you keep them outside on sunny days?) That said, if you want to save effort, you're going to need to talk to your animals A LOT before you get the "max affection" achievements for the horse/cat/dog.|
+|**Medium**|Brushy|Brush, talk to, or pick up animals at least 900 times WITHOUT the touch glove. If you want to rush this sprite, having 20 birds on your farm with Woohoo's requirement is a good way to do it. (Did I mention birds don't need to be fed if you keep them outside on sunny days?) That said, if you're in no rush and are 100%ing the game, you're going to need to talk to your animals A LOT before you get the "max affection" achievements for the horse/cat/dog, so you'll get this on the way.|
 |**Easy**|Mouton|Rub your animals using the Touch Glove 50 times. This is annoying, but again, you can get it pretty easily with Woohoo's requirement. If you're in no rush, again, you'll probably eventually get this just from trying to raise the affection of your horse/cat/dog.|
 |**Medium**|Boohoo|Rub your animals using the Touch Glove 100 times.|
 |**Hard**|Canal|Rub your animals using the Touch Glove 300 times.|
@@ -857,7 +857,7 @@ A reminder you can unlock the fishing rod by visiting Galen, living in the house
 
 |Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
-|**Medium**|Blue (Leader)|Use your fishing rod on the Hot Spring in the bottom right of the map, which is unlocked by being max affection with Flora and triggering an event. [See here for details.](https://fogu.com/hm6/chan6/events/forgirl_a4_hotspring.php) You can use an exploit to raise Flora's affection quickly - bring your cat to her and show her the cat over and over. Once the Hot Spring is unlocked, go around on the right to reach the top of it and cast your line into the water.|
+|**Medium**|Blue (Leader)|Use your fishing rod on the Hot Spring in the bottom right of the map, which is unlocked by being max affection with Flora and triggering an event. [See here for details.](https://fogu.com/hm6/chan6/events/forgirl_a4_hotspring.php) You can use an exploit to raise Flora's affection quickly - bring your cat to her and show her the cat repeatedly, 255 is the affection cap. Once the Hot Spring is unlocked, go around on the right to reach the top of it and cast your line into the water.|
 |**Trivial**|Paige|Catch a total of 50 fish. As mentioned, fish caught by the Indigo Team go towards this total. You can look at your shipped item list to view how many fish they've caught and shipped. Fish of any size contribute towards this goal.|
 |**Easy**|Fry|Catch a total of 500 fish.|
 |**Easy**|Rod|Catch a total of 1000 fish.|
@@ -979,7 +979,7 @@ You can also grow yams outdoors in the Fall with or without the assistance of Ha
 _Rescue 60 sprites_
 </pre></big>
 
-This is the game's "win condition". If you want advice on what sprites to prioritize, search the above section with "Trivial" or "Easy". This is pretty easy, all things considered.
+This is the game's "win condition". If you want advice on what sprites to prioritize, search the above section with "Trivial" or "Easy". This is pretty simple, all things considered.
 
 If you desire to 100% these achievements (don't), try to unlock her as soon as possible so you can start giving her gifts. She needs 500 gifts for a certain event to occur.
     
@@ -1005,7 +1005,7 @@ Most of these are "gimmes", requiring you to simply show up and participate, but
 _Pound some rice in New Years Day_
 </pre></big>
 
-A simple "just show up" festival. On the first day of Spring, visit the Beach to pound some mochi. You won't be able to participate until your 2nd year, as your 1st year starts on Spring 02.
+A simple "just show up" festival. On the first day of Spring, visit the Beach to pound some mochi. You won't be able to participate until your 2nd year, as your 1st year starts on Spring 02. Make sure to save the leftover Rice Cakes as they are used in some recipes. A lot of villagers enjoy receiving them as a gift, if you haven't already buttered them up by showing them your cat 255 times.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337658.png">
 
@@ -1109,7 +1109,7 @@ Another "show up" event with a twist. It's a potluck, and you have to bring some
 _Win the Sheep Festival_
 </pre></big>
 
-Enter a sheep with a high number of hearts. **It MUST have its wool intact and not be shorn in order to be entered** so don't shear it beforehand!
+Enter a sheep with a high number of hearts. It will need to be about 8-10 hearts. **It MUST have its wool intact and not be shorn in order to be entered** so don't shear it beforehand!
 
 Things you can do to raise a Sheep's affection:
 * Leave it outside every day in Spring/Summer/Fall, except for inclement weather. For cows and sheep, they need fully-grown grass to graze on. They cannot graze on grass in winter. Pen it in so it does not get attacked by wild dogs. Feed it when it is indoors.
@@ -1136,7 +1136,7 @@ In the days before Fall 30, make sure to buy some chocolate from the Supermarket
 _Help Thomas and get a Golden Lumber in exchange_
 </pre></big>
 
-See [this page](https://fogu.com/hm6/chan6/events/thomas_request.php) for details. In short, save your game the night of Winter 01. When you step out on Winter 02, Thomas will ask you for some kind of item. If it's something you do not have or cannot easily obtain that day, reload and try again. Completing this event is also how you unlock the leader of the Orange Team.
+See [this page](https://fogu.com/hm6/chan6/events/thomas_request.php) for details. In short, save your game the night of Winter 01. When you step out on Winter 02, Thomas will ask you for some kind of item. If it's something you do not have or cannot easily obtain that day, reload and try again. Completing this event is also how you unlock the leader of the Orange Team, so make sure you do it once, but you don't have to bother beyond that if you don't care about the Golden Lumber reward.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337665.png">
 
@@ -1176,7 +1176,7 @@ If you made the mistake of not doing this before Nina dies (she fuckin dies afte
 _Enjoy some festive Buckwheat Noodles on New Years Eve_
 </pre></big>
 
-Visit the beach at night to eat some noodles.
+Visit the beach at night to eat some noodles. Make sure you save the Buckwheat Flour as it is used in a few recipes.
 
 # 12) Casino and Minigame-Related Achievements
 
@@ -1284,7 +1284,7 @@ Buy at the casino for 5000 medals. Shows the love points and friendship value of
 _Buy the Red Cloak_
 </pre></big>
 
-Buy at the casino for 65535 (!) medals. Not as daunting as it seems. This tool allows you to tap the map and then move your animals around the map with the stylus, but unfortunately you cannot make them go in or out of a barn.
+Buy at the casino for 65535 (!) medals which is not as daunting as it seems. This tool allows you to tap the map and then move your animals around the map with the stylus, but unfortunately you cannot make them go in or out of a barn.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338002.png">
 
@@ -1370,7 +1370,9 @@ _Become Lumina's best friend_
 
 There are achievements for befriending every single villager in the valley, including the Mineral Town villagers and the special NPCs like the Harvest Goddess. Their Friend Points cap out at 255 and can be viewed with the Love Bangle. You can give them gifts to raise this, but the first gift a day will give higher points than any subsequent gifts. It's +9 for their most loved gifts the first time and +3 thereafter. While this is multiplied by birthdays ([see here](https://fogu.com/hm6/chan7/printcalendar.php) for a birthday chart) it's still tedious.
 
-However, there's a fun little exploit you can do to raise everyone's affection. You see... pretty much everyone LOVES your cat. They love it so much. Showing your cat to someone will increase their Friend Points by 1. So, all you need to do is show your cat to someone 255 times in a single day to reach max affection, and this can be done with almost every villager in the valley. Get that turbo button out! Also consider doing it inside if you can so time doesn't pass.
+However, there's a fun little exploit you can do to raise everyone's affection.
+
+You see... pretty much everyone LOVES your cat. They love it so much. Showing your cat to someone will increase their Friend Points by 1. So, all you need to do is show your cat to someone 255 times in a single day to reach max affection, and this can be done with almost every villager in the valley. Get that turbo button out! Also consider doing it inside if you can so time doesn't pass.
 
 It's worth noting this does not work for raising Love Points, but Love Points do not matter for the purposes of these achievements, only Friend Points.
 
@@ -1382,13 +1384,13 @@ The villagers you CANNOT do this with, and the alternative strategies for them, 
 |Popuri|Popuri hates dogs and cats because she lives on a farm with birds. Give her gifts instead. She likes Chocolate, which you can buy from the supermarket, so just get a bunch of those. Her birthday is Summer 03 if you want to optimize.|
 |Rick|Rick is Popuri's sister and as the resident chicken boy he has a similar hatred of your pets. If you want to 100% the game you should be giving him Spa-Boiled Egg as early as you can anyway, but if you don't plan to 100% by getting his heart events, you can simply throw bird feed at him. Yes, plain old bird feed you can buy for 10g from his sister. It's his special snack, probably. His birthday is Fall 27.|
 |Thomas|Thomas comes to town every evening to pick up your shipments and has irritatingly expensive tastes. That said, he does like Wine, which you can buy from the supermarket for 300g. His birthday is Summer 25.|
-|Mukumuku|Mukumuku is a weird yeti that shows up by the Goddess Pond in the Winter. He's a wild animal and does not take kindly to animals. His birthday is Winter 01, so stock up on wild flowers in the seasons beforehand (any flower will do) and give them to him on his birthday. At 15 FP per flower, you should be able to get his affection up to max with 15-20 flowers.|
+|Mukumuku|Mukumuku is a weird yeti that shows up by the Goddess Pond in the Winter. He's a wild animal and thus does not take kindly to animals. His birthday is Winter 01, so stock up on wild flowers in the seasons beforehand (any flower will do) and give them to him on his birthday. At 15 FP per flower, you should be able to get his affection up to max with 15-20 flowers.|
 |Keira|Keira lives deep in the 3rd mine, sleeping on the 255th floor, and you clearly cannot take your cat there. She loves... a lot of things that are a pain to get, but she really likes Spring/Summer/Fall/Winter Sun, which you can get in the 3rd mine fairly easily. They show up in rocks on floors ending in 1, 2, 3, and 4 respectively - e.g. the 252th floor would drop Summer Suns. Her birthday is Winter 26.|
 |Harvest Goddess|She is in a pond and you cannot throw your cat in the water you absolute monster. Just give her gifts normally, you need to give her 500 gifts (ONE PER DAY) for one of her heart events anyway. She loves strawberries. Her birthday is Spring 08. You cannot give gifts to her until you have unlocked her by finding 60 harvest sprites.|
 
 ## Random events
 
-As outlined in the Missables section, there are a variety of Random Events that are both missable and non, and I am not going to go over all of them, because because Ushi no Tane has an excellent [page for random events](https://fogu.com/hm6/chan6/random_events.php) and an additional [page for events added in the For Girl version](https://fogu.com/hm6/chan6/forgirl_events.php), and their names will match each Retroachievement. Just be mindful of the requirements outlined in the missables, e.g. "you are not married".
+As outlined in the Missables section, there are a variety of Random Events that are both missable and non, and I am not going to go over all of them, because Ushi no Tane has an excellent [page for random events](https://fogu.com/hm6/chan6/random_events.php) and an additional [page for events added in the For Girl version](https://fogu.com/hm6/chan6/forgirl_events.php), and their names will match each Retroachievement. Just be mindful of the requirements outlined in the missables, e.g. "you are not married".
 
 Most events simply require you to have people at 200 affection or higher, though some require 250+, meaning that once you're through the affection-raising process outlined above, you'll have a lot of them available to you. Some have irritating requirements like "be here, on a certain day, on a certain time, while it's raining"; reminder that you can manipulate the weather of the day after by saving the night before. If you want it to rain on the 27th, save on the night of the 25th and if you check the weather forecast on the morning of the 26th and it says clear, reload. Also, a lot of achievements that require it to be raining will not work if it's snowing.
 
@@ -1408,6 +1410,8 @@ There are achievements for seeing all of the boys' heart events. I will not list
 **An optimal gift gives 800 LP, and each boy can only receive one LP increase per day.** 40,000 to 49,999 is the threshold for a yellow heart, which should get you all the heart events. That means about 50 gifts (around 2 seasons) should do it, so you really don't need to rush! Also, the boys' birthdays multiply gifts by 5x, meaning an optimal gift on their birthday would give 4000 LP.
 
 I believe that heart events will stop playing when you are married, so get any of these you're wanting to get before marriage. I assume you also can't get them if they're married to their rivals, but that will only happen if you see all of the Rival heart events and Rival marriages can only happen in Year 4 or later.
+
+Also, I believe Rival events only play if they're at the given heart level OR BELOW, meaning if you never want to see Muffy and Griffin's Blue heart event, having Griffin at Green heart or above means it will never play. (Which, of course, means if you want to get the Rival events later and you raised the boys' affections real high, you'll have to purposely tank them...)
 
 # Standard Boys
 
@@ -1430,7 +1434,7 @@ _See all 4 of Gray's heart events [GBA]_
 
 Mineral Town boys will appear if you have GBA connectivity set up and they all have heart events achievements, too. The problem with the Mineral Town boys is that they only come into town once a week, and those days will often enough be interrupted by festivals. This means that it'll take roughly FOUR YEARS of optimal(!) gift giving to reach yellow heart. Ouch. Do they have birthdays? Sure. BUT... they might not be in town on their birthday :') Don't 100% This Game
 
-Kai is a bit different since he'll be in town every day of Summer, making him easier to woo, but you'll probably still need two Summers to get him to Yellow Heart.
+Kai is a bit different since he'll be in town every day of Summer, making him easier to woo, but you'll probably still need two Summers to get him to Yellow Heart. Mineral Town boys do not have rival heart events or marriages to worry about, despite their female counterparts existing in town.
 
 An easy way to find the Mineral Town boys to give them gifts is to use your Teleport Stone to go to the Inn at 6 am. You'll find them all in the upstairs back room on the right.
 
@@ -1463,7 +1467,7 @@ According to [Ushi no Tane](https://fogu.com/hm6/chan3/goddess.php), the require
 1. Find 60 Harvest Sprites.
 
 * **Purple Heart**:
-1. 10,000 steps on your Pedometer (Oh that's not so bad I wonder why they said this sucks-)
+1. 10,000 steps on your Pedometer ("Oh that's not so bad I wonder why they said this sucks-")
 2. **Ship at least 10,000 of 1 type of item (It's yam time, baby)**
 3. _**Catch at least 10,000 of 1 type of fish (!?!?!??!? Hope you like hiring the Indigo Team)**_
 4. Reach the bottom of the 1st Mine
@@ -1477,7 +1481,7 @@ According to [Ushi no Tane](https://fogu.com/hm6/chan3/goddess.php), the require
 3. You have seen the black and blue heart events
 
 * **Yellow Heart**:
-1. Give her at least 500 gifts, 1 gift per day. At 120 days per year, this will take you *roughly 5 years.* You can gift her things on holidays though :)
+1. Give her at least 500 gifts, 1 gift per day. At 120 days per year, this will take you *roughly 5 years.* You can gift her things even when it's a holiday though :)
 2. Goddess has a yellow heart color or higher
 3. You have seen the black, purple, and blue heart events 
 
@@ -1499,7 +1503,7 @@ Read [here](https://fogu.com/hm6/chan3/leia.php) for information on her heart ev
 _See all 4 of the Witch Princess' heart events_
 </pre></big>
 
-Leia sounded pretty normal. Maybe you got lured into a false sense of security, even. Maybe you started to think you could do this. Surprise. It is time for you to once again experience pain and suffering. Again, according to Ushi no Tane:
+Leia sounded pretty normal, right? Maybe you got lured into a false sense of security, even. Maybe you started to think you could do this. Surprise. It is time for you to once again experience pain and suffering. Again, according to Ushi no Tane:
 
 * **Black Heart**:
 1. Exit Romana's mansion from 6 am to 12 am.
