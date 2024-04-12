@@ -51,4 +51,5 @@ List of platforms with guides
 
 ### Other
 * [Arcade](Arcade)
+* [MSX](MSX)
 * [Watara Supervision](Watara-Supervision)
