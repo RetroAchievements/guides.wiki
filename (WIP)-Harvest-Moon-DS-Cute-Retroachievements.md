@@ -230,6 +230,12 @@ _Celebrate Nami and Gustafa's wedding_
 
 These are rival marriages that will trigger if you see all 4 of the rival heart events (see information on getting these to trigger [here](https://fogu.com/hm6/chan3/rivals.php) - this is written for the Boys version of the game but all the information on event triggers is still relevant). They will only trigger after 4 years on your farm to give you ample time to woo all the boys. They are also missable by their very nature, because if Gustafa is the love of your life, Nami will never be able to get that Snufkin nookie.
 
+The heart events are Grey Heart/Blue Heart/Green Heart/Orange Heart. Grey can happen year 1 or later, Blue is year 2 or later, Green is year 3 or later, and finally Orange will not happen until at least year 4. After the Orange event takes place, they'll get married a week later, so if you have your eyes on one of the boys, watch out!
+
+Also, these events only play if they are at that heart level OR BELOW. Meaning if you raise a boy to Yellow Heart without seeing the Green Rival Event, you cannot see it unless you drop him down to Green Heart again by giving him stuff he hates.
+
+Thankfully this is easily done because every boy has an item that loses 5000 love points, but it's annoying to raise it back up again, so if you want to 100% the game or otherwise see these events, it's most efficient to wait until you see the rival heart events to raise them above those levels for your own heart events. You can do them gradually as they unlock every year, or just leave them untouched until year 4, whatever you want.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338328.png">
 
 <big><pre>
@@ -244,7 +250,9 @@ _See all 4 of Carter's heart events_
 _See all 4 of Rick's heart events [GBA]_
 </pre></big>
 
-Heart Events stop playing once you are married (I think), meaning you'll have to see all of them for all the boys before you marry if you want to 100% the game. This is somewhat tedious with the GBA boys because, again, it can take three years or more(!) of optimal gifts to get them to Yellow Heart. Something to keep in mind for if you want to 100% the game. However, this is, again, a wildly foolhardy task... because of the Special Bachelorettes left in from the For Boys version. You cannot marry them (or "best friends" them, they removed that in localization) BUT you can still see their heart events. And of course there's achievements for that. Check out the [Heart Events](#heart-events) section.
+Heart Events stop playing once you are married (I think), meaning you'll have to see all of them for all the boys before you marry if you want to 100% the game. This is somewhat tedious with the GBA boys because, again, it can take three years or more(!) of optimal gifts to get them to Yellow Heart. Something to keep in mind for if you want to 100% the game.
+
+However, this is, again, a wildly foolhardy task... because of the Special Bachelorettes left in from the For Boys version. You cannot marry them (or "best friends" them, they removed that in localization) BUT you can still see their heart events. And of course there's achievements for that. Check out the [Heart Events](#heart-events) section.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338337.png">
 
@@ -1398,6 +1406,8 @@ Some achievements will say "be here between 8:30 AM and 2:30 PM" and not trigger
 
 ## Heart Events
 
+TODO: relocate the rival info here
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338327.png">
 
 <big><pre>
@@ -1738,3 +1748,5 @@ I believe leaving them outside (in the sun, not bad weather) also raises affecti
 * **Start giving gifts to the Mineral Town boys as soon as possible.** You NEED to do this if you want to get their heart events because even at year 3 giving an optimal gift at every opportunity you can still be at Green Heart. A huge pain.
 * **Use the affection exploit to max out Flora's affection and unlock the Hot Spring ASAP.** It's very useful to exploit Fatigue in this way and you can get multiple sprites from this. Make sure you're in for at least an hour at a time every time you use it because the "Use the Hot Spring 100 times" et al require you to be in for at least an hour at a whack.
 * **Get the barns built and adopt one of each animal immediately so you can start raising their affection for the festivals.** That means Cow, Duck, Chicken and Sheep. Baby animals start with a higher affection level so consider hatching a baby duck and chicken because it's trivial, you just throw an egg in the incubator. Ducks require a Duck Pond to be built. You do not just need them for festivals - you require a small, medium, and large version of each piece of animal produce. You can get a small/medium/large milk and wool from the touch minigame but eggs are purely affection-based.
+* **Your animals CAN AND WILL DIE.** Chickens/ducks die after 5 years, roughly and cows/sheep after 7 years, roughly. Cat/dog/horse does not die. Meaning yes, you do have to probably bother with the touch screen minigames to raise enough affection in time to get prize-winning animals for the "win x festival" achievements, yes it's annoying, I'm sorry.
+* **If you are going to get all of the achievements, it is much faster to get the Rival heart events on the way.** That means delay raising boys to blue heart until you've seen their grey heart rival event, green heart until you've seen their blue heart rival event in year 2, then delay yellow heart until at least year 3 when you can see their Green Heart rival event. Rival heart events will only trigger if they are at that heart OR LOWER so if you, say, get Griffin's yellow heart event then want to go back and see the Muffy/Griffin gray heart event, you'd have to drop Griffin's affection to gray heart. If any boy reaches his orange heart rival event, he will marry the rival a week later, so watch out if there's a Valley boy you want to marry. Skye and the Mineral Town boys do not have rivals.
