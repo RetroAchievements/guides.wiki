@@ -79,15 +79,15 @@ _**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "RO
 * **Do not throw things on the ground.** Throw them in the shipping bin. Throwing things on the ground makes villagers like you less. Yes, even weeds.
 * **You can give multiple gifts per day... but they must be given one at a time.** Even though you can give someone a stack of 50 apples they will only receive the equivalent affection increase of 1 apple. You have to split the stack and mete them out one at a time.
 * **Splitting stacks is a pain.** You have to "tap lightly" with your stylus (yes, the inventory management is entirely touch-based, no, there's no way around this) which means tapping it for a fraction of a second... much easier to do on real hardware. The only solution I figured out was to tap rapidly with two fingers sideways on my left mouse button until I finally got a brief enough click. Tapping at the very end of my left mouse button can sometimes produce a briefer click, as well. Once you have a cabinet or refrigerator from upgrading your house and using TV Shopping, splitting stacks becomes much easier.
-* **Abuse the Casino's unlocks ASAP.** It will be unlocked automatically after about a week ingame. [Go here](https://fogu.com/hm6/chan3/sprites/index.php) and look under "Brown shop and Casino" to find the casino sprites by examining various parts of the map. Once you've filled them out, buy some medals, play whichever of the games you prefer (Poker is fastest), then abuse the High/Low game to get high amounts of medals. Do this until you can buy the Love Bangle, Truth Bangle and Teleport Stone, which will respectively let you view love points, view your stamina/fatigue, and _**LET YOU TELEPORT ANYWHERE ON THE MAP INSTANTLY**_. These are all intensely useful, but that last one is your best friend.
-* **Buildings can collapse and are more likely to do so depending on their material.** Animals in a collapsed building WILL die. That Fodder shed may be very inexpensive, but I wouldn't recommend it. Lumber is a bit better. Material Stone is a solid choice - though it still has a slim chance to break, Golden Lumber is too prohibitively expensive. It is advised to save the day before a typhoon/snowstorm in case something collapses.
+* **Abuse the Casino's unlocks ASAP.** It will be unlocked automatically after about a week ingame. [See here on how to unlock the rest of the sprites](#brown-sprites). Once you've filled them out, buy some medals, play whichever of the games you prefer (Poker is fastest), then abuse the High/Low game to get high amounts of medals. Do this until you can buy the Love Bangle, Truth Bangle and Teleport Stone, which will respectively let you view love points, view your stamina/fatigue, and _**LET YOU TELEPORT ANYWHERE ON THE MAP INSTANTLY**_. These are all intensely useful, but that last one is your best friend.
+* **Buildings can collapse and are more likely to do so depending on their material.** Animals in a collapsed building WILL die. That Fodder shed may be very inexpensive, but I wouldn't recommend it. Lumber is a little bit better, and Material Stone is a solid choice. It still has a slim chance to break, but Golden Lumber, the only true indestructible option, is prohibitively expensive. It is advised to save the day before a typhoon/snowstorm in case something collapses.
 
 # 6) Less important but still good to know info
 * **Buy the rucksack upgrades as soon as you can.** More inventory space is always good.
 * **Start breaking rocks when you see them.** Larger rocks require an upgraded hammer - you can charge your tools up to use them at higher levels. Rocks will give you material stone, which you can use to make buildings and upgrades.
-* **Those sticks you find on your farm can be used as a makeshift fence** to pen in your animals. You can also use material stone/wood stumps for this but they degrade over time. Sticks do not. (Rocks can be used for the same purpose but Material Stone is more valuable for buildings.)
-* **Animals do not like being out in bad weather.** This includes your pets. Also, wild dogs come out at night and can harass your animals, so you can either pen them in or take them inside before 8 PM. I like to pen them in because I'm lazy, and I keep my dog separate from the rest of my animals because the dog can alarm them by barking at the wild dogs. I use a fence that is two sticks wide on almost all sides to make all of this less likely to happen, but sometimes your animals will just be unhappy the next morning anyway. You can largely ignore this unless they get sick, in which case they will require medicine.
-* **The touch glove is tedious but it is the best way to raise affection.** Raising affection with animals takes an absurdly long time in this game unless you use the Touch Glove and it is required to unlock a bunch of the sprites, so get accustomed to it. Swipe your "stylus" quickly and vigorously. The highest increase is red heart for petting and at least 7000 LP in the washing minigame, but it's not great for your wrist to go for these consistently, so I simply go for Green in petting and 3000+ points in washing.
+* **Those rocks and sticks you find on your farm can be used as a makeshift fence** to pen in your animals. You can also use the material stone/wood stumps you get from breaking rocks and sticks for this, but they degrade over time. Pens are useful to keep your animals from running everywhere, but also wild dogs come out at night and can harass your animals. You can either pen them in or take them inside before 8 PM. Even if you pen them in very securely, the wild dogs may bark at them anyway and your dog may bark at wild dogs, which can alarm your animals and make them unhappy. Consider keeping the dog away from the rest of your animals, and also building pens within pens: a large square fence to keep the wild dogs out, then smaller squares within to contain each type of animal.
+* **Animals do not like being out in bad weather.** This includes your pets.
+* **The touch glove is tedious but it is the best way to raise affection.** Raising affection with animals takes an absurdly long time in this game unless you use the Touch Glove and it is required to unlock a bunch of the sprites, so get accustomed to it. Swipe your "stylus" quickly and vigorously. The highest increase is Red heart for petting and at least 7000 LP in the washing minigame, but it's not great for your wrist to go for these consistently, so I simply go for Green in petting and 3000+ points in washing.
 * **You may want to start hiring the Fishing Team right away.** You can only hire one Harvest Sprite team at a time which makes their utility a bit limited - you can have them water or harvest crops, but not both. Pet or feed your animals, but not both. The Fishing Team, on the other hand, gives you a constant low-income stream that is very useful early on, and most of the Fishing Sprites are unlocked from pretty absurd amounts of fishing that are improbable to do on your own. So by having them fish, they'll help unlock their comrades. Also, the final sprite is 50,000 fish, which takes about 3 years of hiring them to accomplish.
 * **The Mines are a great place to make money.** By that I mean the surface level Mine, where Flora and Carter are walking around. Dig around in the dirt until you find accessories, which can sell for 2000g each. Very important early on.
 * **You can buy energy restoratives from Van, who comes into town every 3rd and 8th day, and sell items to him.** (13th, 18th, 23rd, etc..) Since this game doesn't have any means to increase your max stamina, having a stack of Bodigizer XLs in your inventory is extremely helpful - they restore 100 stamina each. And since he can buy items straight from you, sometimes for more than they ship for, you can sell him accessories, teleport to the mine, use Bodigizers, mine more accessories, teleport to him, sell... et cetera. A good way to brute force money early on.
@@ -122,7 +122,7 @@ You can upgrade a tool using any metal. It goes Copper->Silver->Gold->Mystrile b
 
 How do you upgrade your tools in the first place? You'll need to reach that level by using your tools enough (check your progress by tapping your farmer's head on your farm status page) and get an appropriate metal.
 
-You can get metals by unlocking the first mine (go into the mine when no one is there, use the Teleport Stone to go there first thing in the morning or wait until after 9 PM) and digging around. [More information including mining inventories here,](https://fogu.com/hm6/chan5/mining.php) but in short, dig with your hoe until you find stairs, then once you're at a level you're satisfied with, break rocks with your hammer. At floor 6 you should have all the metals available in the rocks. Consider getting, in addition to at least one Copper, Silver and Gold, six Mystrile - one for each of your tools.
+You can get metals by unlocking the first mine (go into the mine when no one is there, use the Teleport Stone to go there first thing in the morning or wait until after 9 PM) and digging around. [More information including mining inventories here,](https://fogu.com/hm6/chan5/mining.php) but in short, dig with your hoe until you find stairs, then once you're at a level you're satisfied with, break rocks with your hammer. At floor 6 or below all the metals should be available in the rocks. Consider getting, in addition to at least one Copper, Silver and Gold, six Mystrile - one for each of your tools.
 
 ## Fishing
 
@@ -151,7 +151,9 @@ _Ship every fish item_
 
 These also require you to have a Blessed or higher rod. There are various items you can catch, such as Pirate Treasure and Bottled Message, that require a Blessed or higher rod. In order to upgrade your rod to Blessed or higher, you'll need to find the Cursed Rod in the 3rd mine and bless it at the Church.
 
-Also, the Bottled Message only appears in Spring and requires you to get Leia to Yellow Heart or higher, so you'll have to do that before you get married. Leia is a mermaid in Daryl's basement, so you'll have to raise his friendship high before you can meet her (you can easily do this by showing him your cat 200 times). After that, give her a Large Fish every day til she's "Yellow Heart" (she does not have a visible heart indicator, use your Love Bangle, she needs to be 40000+ Love Points) and the Bottled Message will appear in the Spring fishing drop pool. You don't need to see the event for Bottled Message to show up - in fact, having one in your inventory is what triggers the event in the first place.
+Also, the Bottled Message only appears in Spring and requires you to get Leia to Yellow Heart or higher, so **you'll have to do that before you get married.** Leia is a mermaid in Daryl's basement, so you'll have to raise his friendship high before you can meet her (you can easily do this by showing him your cat 200 times). After that, give her a Large Fish every day til she's "Yellow Heart" (she does not have a visible heart indicator, use your Love Bangle, she needs to be 40000+ Love Points) and the Bottled Message will appear in the Spring fishing drop pool. You don't need to see the event for Bottled Message to show up - in fact, having one in your inventory is what triggers the event in the first place.
+
+**Bottled Message tip**: If your fishing rod is upgraded to Blessed, for some reason I couldn't get this thing to show up unless I charged my fishing rod to Mystrile level only (the little angry vein appears on your farmer but they don't start glowing).
 
 ## The Mine Achievements Are Missable
 
@@ -237,11 +239,7 @@ _Celebrate Nami and Gustafa's wedding_
 
 These are rival marriages that will trigger if you see all 4 of the rival heart events (see information on getting these to trigger [here](https://fogu.com/hm6/chan3/rivals.php) - this is written for the Boys version of the game but all the information on event triggers is still relevant). They will only trigger after 4 years on your farm to give you ample time to woo all the boys. They are also missable by their very nature, because if Gustafa is the love of your life, Nami will never be able to get that Snufkin nookie.
 
-The heart events are Grey Heart/Blue Heart/Green Heart/Orange Heart. Grey can happen year 1 or later, Blue is year 2 or later, Green is year 3 or later, and finally Orange will not happen until at least year 4. After the Orange event takes place, they'll get married a week later, so if you have your eyes on one of the boys, watch out!
 
-Also, these events only play if they are at that heart level OR BELOW. Meaning if you raise a boy to Yellow Heart without seeing the Green Rival Event, you cannot see it unless you drop him down to Green Heart again by giving him stuff he hates.
-
-Thankfully this is easily done because every boy has an item that loses 5000 love points, but it's annoying to raise it back up again, so if you want to 100% the game or otherwise see these events, it's most efficient to wait until you see the rival heart events to raise them above those levels for your own heart events. You can do them gradually as they unlock every year, or just leave them untouched until year 4, whatever you want.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338328.png">
 
@@ -386,6 +384,8 @@ _Fully expand your house_
 </pre></big>
 
 You don't have to buy the Bath Room and Toilet Room for this, just get both of the House Upgrades. They'll cost a lot of money unless you get the Stone yourself. Consider mining as much stone as you can then buying the remainder if you're having trouble making the difference.
+
+You need to buy the Table from the TV Shopping Network before Gotz will let you upgrade your house.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337435.png">
 
@@ -829,7 +829,7 @@ The Green Team manages harvesting your crops. Most of their sprites are extremel
 |**Easy**|Ridge|Ship 5000 items using the Shipping Bin.|
 |**Medium**|Ali|Ship 10,000 items using the Shipping Bin.|
 |**Hard**|Cady|Ship 30,000 items using the Shipping Bin.|
-|**Hard**|Paddy|Ship 50,000 items using the Shipping Bin. If you plan to 100% I wouldn't rush this, since one of the Black Sprites requires you to ship 100,000 of a single item.|
+|**Hard**|Paddy|Ship 50,000 items using the Shipping Bin.|
 |**Trivial**|Veggie|Buy the Basket from the Supermarket (using the phone in your home) for 5000g. Once the basket is delivered, throw an item into the basket to unlock this sprite.|
 |**Trivial**|Kevin|Once you get the horse from Takakura (you'll get this after shipping 1000 items, so once Fraw is unlocked), throw an item at the horse. It has saddlebags that count as a portable shipping bin, and shipping one item via the saddlebags will unlock this sprite.|
 |**Trivial**|Kamar|Ship a Cabbage. You can get Cabbage Seeds from the Sprite Casino's backroom shop and grow Cabbages during Spring. It takes 15 days for Cabbages to grow.|
@@ -848,7 +848,9 @@ The Green Team manages harvesting your crops. Most of their sprites are extremel
 _Rescue all the Blue Team sprites_
 </pre></big>
 
-The Watering Team waters your crops, and I wish I could say they were less of a pain than they are. Several of these are "water a secret square". What does that mean? Somewhere in the valley on the various plots of farmland are randomly generated secret squares. You have to till the square then water it to unlock these sprites. These spots are decided when you start a new game, so... I can't tell you where they are! Good luck! They can **not** be on your farmland, they're somewhere in the Valley. I recommend waiting until your tools are upgraded more highly and you have some stamina restoratives to make the work less tedious, then mark off the areas one by one until you've found all three.
+The Watering Team waters your crops, and I wish I could say they were less of a pain than they are. Several of these are "water a secret square". What does that mean? Somewhere in the valley on the various plots of farmland are randomly generated secret squares. You have to till the square then water it to unlock these sprites. These spots are decided when you start a new game, so... I can't tell you where they are! Good luck!
+
+They can **not** be on your farmland, they're somewhere in the Valley. I recommend waiting until your tools are upgraded more highly and you have some stamina restoratives to make the work less tedious, then mark off the areas one by one until you've found all three.
 
 |Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
@@ -856,8 +858,8 @@ The Watering Team waters your crops, and I wish I could say they were less of a 
 |**Easy**|Chorori|Water a total 1000 squares of crop land. Squares watered by the Watering Team do count towards this goal, but you'll have to water at least one square to unlock the sprite yourself.|
 |**Medium**|Walter|Water a total 5000 squares of crop land.|
 |**Hard**|Rainy|Water a total 10,000 squares of crop land.|
-|**Unreasonable**|Joro|Water a total 30,000 squares of crop land. You'll get this while working on the Black Sprite that requires you to ship 100,000 of a single item, probably.|
-|**Unreasonable**|Patty|Water a total 50,000 squares of crop land.|
+|**Unreasonable**|Joro|Water a total 30,000 squares of crop land.|
+|**Unreasonable**|Patty|Water a total 50,000 squares of crop land. If you're 100%ing the game, you'll probably get this while raising your crop levels to break the money system. You can also just till huge tracts of land and water them - the land does NOT need to have a crop growing to count for any of these.|
 |**Trivial**|Misty|Fill your Watering Can 10 times. You've start with a little pond on your farm and can fill it there.|
 |**Easy**|Roli|Upgrade your watering can to Mythril and then use it.|
 |**Hard**|Maddie|Find the Cursed Watering Can in the 3rd mine then have it blessed by the church.|
@@ -1066,12 +1068,9 @@ You probably won't be able to participate in this until your 2nd year. If a boy 
 _Win the Duck Festival_
 </pre></big>
 
-On Spring 17, Popuri will ask if you want to enter a duck into the festival. On Spring 18th, the Duck Festival will take place. You'll probably need your duck to be between 8-10 hearts for it to win, so make sure you're using that touch glove.
+On Spring 17, Popuri will ask if you want to enter a duck into the festival. On Spring 18th, the Duck Festival will take place.
 
-Things you can do to raise a Duck's affection:
-* Leave it outside every day except for inclement weather. Pen it in so it does not get attacked by wild dogs. Feed it when it is indoors.
-* Talk to it by picking it up and dropping it.
-* Pet it with the Touch Glove (you can combine it with the above - pick it up with the Touch Gloves on, triggering the petting minigame, then drop it, triggering the talking increase). Try to get a Green Heart.
+Your duck will need to be something like 10 hearts (max) to win. See the [Animal Festival Strats](#animal-festival-strats) section for tips on raising affection.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337659.png">
 
@@ -1102,12 +1101,7 @@ Just show up to the beach on Summer 01.
 _Win the Chicken Festival_
 </pre></big>
 
-Same thing as the Duck Festival, but with a Chicken. Your chicken will need to be about 8-10 hearts for this.
-
-Things you can do to raise a Chicken's affection:
-* Leave it outside every day except for inclement weather. Pen it in so it does not get attacked by wild dogs. Feed it when it is indoors.
-* Talk to it by picking it up and dropping it.
-* Pet it with the Touch Glove (you can combine it with the above - pick it up with the Touch Gloves on, triggering the petting minigame, then drop it, triggering the talking increase). Try to get a Green Heart.
+Have a prize-winning Chicken - your chicken will need to be something like 10 hearts (max) to win. See the [Animal Festival Strats](#animal-festival-strats) section for tips on raising affection.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337541.png">
 
@@ -1116,14 +1110,7 @@ Things you can do to raise a Chicken's affection:
 _Win the Cow Festival_
 </pre></big>
 
-Your cow will need to be between 8-10 hearts for this.
-
-Things you can do to raise a Cow's affection:
-* Leave it outside every day in Spring/Summer/Fall, except for inclement weather. For cows and sheep, they need fully-grown grass to graze on. They cannot graze on grass in winter. Pen it in so it does not get attacked by wild dogs. Feed it when it is indoors.
-* Pet it with the Touch Glove. Try to get a Green Heart.
-* Talk to it. THIS IS SEPARATE FROM PETTING IT WITH THE TOUCH GLOVE, YOU WILL HAVE TO HIT THE A BUTTON AFTER YOU FINISH PETTING IT.
-* Brush it. Try to get a score of over 3000 if not over 7000. The threshold for +2 affection is 3000 and the threshold for +3 is 7000.
-* Milk it. Milking increases affection.
+Have a prize-winning Cow - your cow will need to be something like 10 hearts (max) to win. See the [Animal Festival Strats](#animal-festival-strats) section for tips on raising affection.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337661.png">
 
@@ -1152,7 +1139,7 @@ Another "show up" event with a twist. It's a potluck, and you have to bring some
 _Win the Sheep Festival_
 </pre></big>
 
-Have a prize-winning Sheep - your sheep will need to be something like 10 hearts (max) to win. SHEEP MUST NOT BE SHORN IN ORDER TO BE ENTERED - THEY MUST HAVE THEIR FULL WOOL. See the Animal Festival Strats section for tips on raising affection.
+Have a prize-winning Sheep - your sheep will need to be something like 10 hearts (max) to win. SHEEP MUST NOT BE SHORN IN ORDER TO BE ENTERED - THEY MUST HAVE THEIR FULL WOOL. See the [Animal Festival Strats](#animal-festival-strats) section for tips on raising affection.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337663.png">
 
@@ -1228,12 +1215,12 @@ Make sure you start saving every night the week before an animal contest you're 
 
 So, here is what you need to do to raise the affection of your animals:
 
-* Leave them outside every day in sunny weather. Birds are resourceful and will eat bugs or something if they're left outside for a few hours, but for cows and sheep, they need a square of fully-grown grass to graze on. They cannot graze on grass in winter, so I leave them indoors, but you can leave birds out as long as they're not snowing. Feed your animals when they're indoors. If you want to check if an animal has been fed by being left outside for long enough you can tap their icon on the bottom screen to see if there's a food icon to the right of their name.
-* If you leave them out overnight, pen them in so they do not get attacked or barked at by wild dogs. If your dog is outside then keep it penned in a separate section so it does not bark at the wild dogs near your animals and startle them.
-* Pet them with the Touch Glove. Try to get a Green Heart (2 FP). You can go for Red Heart (3 FP) but it's going to strain your wrist.
-* For cows and sheep, talk to them. THIS IS SEPARATE FROM PETTING THEM WITH THE TOUCH GLOVE, YOU WILL HAVE TO HIT THE A BUTTON AFTER YOU FINISH PETTING THEM.
-* For cows and sheep, brush them with the Touch Glove. Try to get a score of over 3000 if not over 7000. The threshold for +2 affection is 3000 and the threshold for +3 is 7000. 7000 is difficult to get with a shorn sheep, though.
-* For cows and sheep, shear or milk them. Both of these seem to increase affection and shearing multiple times seems to increase affection for each shear.
+* **Leave them outside every day in sunny weather**. Birds are resourceful and will eat bugs or something if they're left outside for a few hours, but for cows and sheep, they need a square of fully-grown grass to graze on. They cannot graze on grass in winter, so I leave them indoors, but you can leave birds out as long as they're not snowing. Feed your animals when they're indoors. If you want to check if an animal has been fed by being left outside for long enough you can tap their icon on the bottom screen to see if there's a food icon to the right of their name.
+* **Pen them in so they do not get attacked or barked at by wild dogs** if you decide to leave them out overnight. If your dog is outside then keep it penned in a separate section so it does not bark at the wild dogs near your animals and startle them.
+* **Pet them with the Touch Glove.** Try to get a Green Heart (2 FP). You can go for Red Heart (3 FP) but it's going to strain your wrist.
+* **For cows and sheep, talk to them.** THIS IS SEPARATE FROM PETTING THEM WITH THE TOUCH GLOVE, YOU WILL HAVE TO HIT THE A BUTTON AFTER YOU FINISH PETTING THEM.
+* **For cows and sheep, brush them with the Touch Glove.** Try to get a score of over 3000 if not over 7000. The threshold for +2 affection is 3000 and the threshold for +3 is 7000. 7000 is difficult to get with a shorn sheep, though.
+* **For cows and sheep, shear or milk them.** Both of these seem to increase affection and shearing multiple times seems to increase affection for each shear.
 
 # 12) Casino and Minigame-Related Achievements
 
@@ -1410,7 +1397,7 @@ Cards are a completely worthless collectable you can get at the Casino front des
 * Step 3: Wait until you have enough money that you're comfortable dropping hundreds of thousands of G on cards.
 * Step 4: Save outside the casino.
 * Step 5: Leave the game on fast forward and turbo buying for a good 10-20 minutes.
-* Step 6: Save outside, repeat until you either unlock achievements or the game freezes up and you have to reset (it's known to become unstable in the Casino, perhaps some kind of memory leak). Thanks to RetroAchievements user **Orph** for warning about the perils of mass buying cards.
+* Step 6: Save outside, repeat until you either unlock achievements or the game freezes up and you have to reset (it's known to become unstable in the Casino, perhaps some kind of memory leak). Or you can just reload the ROM if you want to pre-empt a crash. Thanks to RetroAchievements user **Orph** for warning about the perils of mass buying cards.
 
 # 13) Affection-based, Random Event, and Heart Event-related Achievements
 
@@ -1447,15 +1434,15 @@ The villagers you CANNOT do this with, and the alternative strategies for them, 
 
 ## Random events
 
-As outlined in the Missables section, there are a variety of Random Events that are both missable and non, and I am not going to go over all of them, because Ushi no Tane has an excellent [page for random events](https://fogu.com/hm6/chan6/random_events.php) and an additional [page for events added in the For Girl version](https://fogu.com/hm6/chan6/forgirl_events.php), and their names will match each Retroachievement. Just be mindful of the requirements outlined in the missables, e.g. "you are not married".
+As outlined in the Missables section, there are a variety of Random Events that are both missable and non, and I am not going to go over all of them, because Ushi no Tane has an excellent [page for random events](https://fogu.com/hm6/chan6/random_events.php) and an additional [page for events added in the For Girl version](https://fogu.com/hm6/chan6/forgirl_events.php), and their names will match each Retroachievement. The RA dev has made notes of the missable requirements on all of the random events. Just be mindful of these requirements, e.g. "you are not married".
+
+Aside from being connected to the marriage status of yourself or others, or your child's growth status (your child spends about 2 years in the first growth period), there are no time-related events such as "you can only get this on your 1st year".
 
 Most events simply require you to have people at 200 affection or higher, though some require 250+, meaning that once you're through the affection-raising process outlined above, you'll have a lot of them available to you. Some have irritating requirements like "be here, on a certain day, on a certain time, while it's raining"; reminder that you can manipulate the weather of the day after by saving the night before. If you want it to rain on the 27th, save on the night of the 25th and if you check the weather forecast on the morning of the 26th and it says clear, reload. Also, a lot of achievements that require it to be raining will not work if it's snowing.
 
 Some achievements will say "be here between 8:30 AM and 2:30 PM" and not trigger if you show up right away. Consider waiting until more like 11:30 AM and trying again. Also, I seemed to often only be able to **unlock one event with a given person per day**. Meaning if you have an event with Flora and Darryl then go and try to trigger one with Flora and Carter on the same day it probably won't work until another day has passed.
 
 ## Heart Events
-
-TODO: relocate the rival info here
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338327.png">
 
@@ -1464,13 +1451,13 @@ TODO: relocate the rival info here
 _See all 4 of Griffin's heart events_
 </pre></big>
 
-There are achievements for seeing all of the boys' heart events. I will not list the requirements for all of them, [because Ushi no Tane once again has me covered](https://fogu.com/hm6/forgirl_marriage.php), but I will list good strategies for increasing the boys' affections - an optimal gift that may not be as easy to get, and an easier gift that you can get easily in the early game if you're into early optimization. Many of these require you to have a kitchen and thus the first house upgrade. It's not bad to wait until you have these things because you have no worry about the boys marrying anyone else til your 4th year at the earliest.
+There are achievements for seeing all of the boys' heart events. They are Grey, Purple, Blue, and Yellow, meaning you simply have to raise their affection to those levels and be in the right place at the right time. I will not list the requirements for all of them, [because Ushi no Tane once again has me covered](https://fogu.com/hm6/forgirl_marriage.php), but I will list good strategies for increasing the boys' affections: an optimal gift that may not be as easy to get, and an easier gift that you can get easily in the early game if you're into early optimization. Many of these require you to have a kitchen and thus the first house upgrade. It's not bad to wait until you have these things because you have no worry about the boys marrying anyone else til your 4th year at the earliest.
 
 **An optimal gift gives 800 LP, and each boy can only receive one LP increase per day.** 40,000 to 49,999 is the threshold for a yellow heart, which should get you all the heart events. That means about 50 gifts (around 2 seasons) should do it, so you really don't need to rush! Also, the boys' birthdays multiply gifts by 5x, meaning an optimal gift on their birthday would give 4000 LP.
 
-I believe that heart events will stop playing when you are married, so get any of these you're wanting to get before marriage. I assume you also can't get them if they're married to their rivals, but that will only happen if you see all of the Rival heart events and Rival marriages can only happen in Year 4 or later.
+Heart events will stop playing when you are married, so get any of these you're wanting to get before marriage. I assume you also can't get them if they're married to their rivals, but that will only happen if you see all of the Rival heart events and Rival marriages can only happen in Year 4 or later.
 
-Also, I believe Rival events only play if they're at the given heart level OR BELOW, meaning if you never want to see Muffy and Griffin's Blue heart event, having Griffin at Green heart or above means it will never play. (Which, of course, means if you want to get the Rival events later and you raised the boys' affections real high, you'll have to purposely tank them...)
+Rival events also only play if they're at the given heart level OR BELOW, meaning if you never want to see Muffy and Griffin's Blue heart event, having Griffin at Green heart or above means it will never play. But if you're trying to get the rival marriages AND all of the heart events? Well... now things get tricky. See the Rival Marriages section below for more info.
 
 # Standard Boys
 
@@ -1480,7 +1467,22 @@ Also, I believe Rival events only play if they're at the given heart level OR BE
 |Griffin|Fish Stew|Another easy gift. Fish Stew requires a Medium or Large Fish in the Cooking Pot. Your Fishing Rod will struggle to catch higher fish until it's been upgraded more, but it's easiest to catch bigger fish at the Beach in my experience. Summer 13 is his birthday. Cheap alternative: Fish of any kind, or Moondrop Flowers.|
 |Gustafa|Hot Milk|Milk+Cooking Pot. See a trend? Any size of milk will do. His birthday's Spring 03. Cheap alternative: Wild flowers of any kind.|
 |Marlin|Wine|Available from the Supermarket. It actually isn't the most optimal gift, that's Elli Leaves, but good luck making those. Just give this dude wine. Spring 24 is his birthday. Cheap alternative: Wild Grapes or any kind of tree fruit.|
-|Rock|Matsutake, Cheese, or jewelry from the mine entrance|Technically Cheese Fondue is his most optimal gift, but that's Cheese+Bread in a cooking pot, and it's mildly annoying to make since it's two ingredients + you need a Cheese Maker. I found it easier to throw mushrooms or jewelry at him, personally. Spring 09 is his birthday. Why are all these boys having birthdays in Spring??? Cheap alternative: Moondrop/toy flowers or Chocolate.|
+|Rock|Cheese Fondue|Cheese+Bread in a cooking pot. You'll need the Maker Shed and a Cheese Maker for Cheese, and buy Bread from the supermarket. Matsutake or jewelry from the mine entrance are alternatives - I found it easier to throw mushrooms or jewelry at him, personally. Spring 09 is his birthday. Why are these boys all having birthdays in Spring??? Even cheaper alternative: Moondrop/toy flowers or Chocolate.|
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338322.png">
+
+<big><pre>
+[Childhood Friends (10)](https://retroachievements.org/achievement/305469)
+_Celebrate Lumina and Rock's wedding_
+</pre></big>
+
+# Rival Marriages
+
+These heart events are Grey Heart/Blue Heart/Green Heart/Orange Heart. Grey can happen year 1 or later, Blue is year 2 or later, Green is year 3 or later, and finally Orange will not happen until at least year 4. After the Orange event takes place, they'll get married a week later, so if you have your eyes on one of the boys, watch out!
+
+These events only play if they are at that heart level OR BELOW. Meaning you can see a boy's Blue Heart rival event if he's at Grey, Purple or Blue Heart, but if you raise a boy to Yellow Heart (which you will if you want the "See all of (name)'s Heart Events") without seeing the Green Rival Event, you cannot see it unless you drop him down to Green Heart again by giving him stuff he hates. (If you want to keep a boy from ever getting married, just leave him at Red Heart so Orange Heart never triggers.)
+
+Every boy has an item that loses 5000 love points, so that's certainly doable in short order, but this can only be done once per day and not all of them are easy to obtain. Meaning if you want to 100% the achievements, it's most efficient to wait until you see the rival heart events to raise them above those levels for your own heart events. You can do them gradually as they unlock every year, or just leave them untouched until year 4, whatever you want. Just watch out for the Orange Heart event that triggers the rival marriage!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338332.png">
 
@@ -1491,7 +1493,7 @@ _See all 4 of Gray's heart events [GBA]_
 
 # Not-so-standard Boys
 
-Mineral Town boys will appear if you have GBA connectivity set up and they all have heart events achievements, too. The problem with the Mineral Town boys is that they only come into town once a week, and those days will often enough be interrupted by festivals. This means that it'll take roughly FOUR YEARS of optimal(!) gift giving to reach yellow heart. Ouch. Do they have birthdays? Sure. BUT... they might not be in town on their birthday :') Don't 100% This Game
+Mineral Town boys will appear if you have GBA connectivity set up and they all have heart events achievements, too. The problem with the Mineral Town boys is that they only come into town once a week, and those days will often enough be interrupted by festivals. This means that it'll take roughly FOUR YEARS of optimal(!) gift giving to reach yellow heart. Ouch. Do they have birthdays? Sure. BUT... they might not be in town on their birthday :')
 
 Kai is a bit different since he'll be in town every day of Summer, making him easier to woo, but you'll probably still need two Summers to get him to Yellow Heart. Mineral Town boys do not have rival heart events or marriages to worry about, despite their female counterparts existing in town.
 
@@ -1551,7 +1553,7 @@ According to [Ushi no Tane](https://fogu.com/hm6/chan3/goddess.php), the require
 _See all 4 of Leia's heart events_
 </pre></big>
 
-Leia is a cute little mermaid hanging out in Darryl's bathtub and is comparatively pretty simple. She's honestly more like a traditional bachelorette than any of these other three. You just need to access her by befriending Darryl to get access to his basement, which can, of course, be done by showing him your cat 255 times. You also need to catch a Bottled Message for the Yellow Heart event, which can only be done in Spring, so that's kind of annoying. I tried fishing all Spring and couldn't get one.
+Leia is a cute little mermaid hanging out in Darryl's bathtub and is comparatively pretty simple. She's honestly more like a traditional bachelorette than any of these other three. You just need to access her by befriending Darryl to get access to his basement, which can, of course, be done by showing him your cat 255 times. You also need to catch a Bottled Message for the Yellow Heart event, which can only be done in Spring, so that's kind of annoying. Charge your Fishing Rod to Mystrile level to catch this (where your farmer has an angry vein but isn't glowing) - I tried using it charged higher than that and it didn't work.
 
 Read [here](https://fogu.com/hm6/chan3/leia.php) for information on her heart events. She likes Large Fish, so that's nice and easy.
     
@@ -1571,7 +1573,7 @@ Leia sounded pretty normal, right? Maybe you got lured into a false sense of sec
 1. Exit the Sprite Company Tree from 10:00 am to 6:00 pm
 2. Litter at least 10 times (throw an item on the ground)
 3. _**Have killed 50 or more of your animals**_ (Everyone will hate you if you do this.)
-4. Donated a Toadstool to the Harvest Festival for 5 years (Everyone will hate you if you do this.)
+4. Donated a Toadstool to the Harvest Festival for 5 years in a row
 5. Try to exit the valley at least 10 times
 6. Rescued the Harvest Goddess
 7. Pass out from exhaustion at least 10 times.
@@ -1579,7 +1581,9 @@ Leia sounded pretty normal, right? Maybe you got lured into a false sense of sec
 9. Witch has a purple heart color or higher
 10. You have seen the black heart event 
 
-The animal murder is of course the hardest part here. You may be like, "how the hell am I supposed to do that?". Well... that's what Fodder barns are for, I guess. They collapse all the time, even in Sunny weather. So once you're fine with the concept of everyone in town hating you (TODO: check if this decreases love points) and also innocent blood on your hands, start having Gotz create your murderbarns and fill them up with victims. Or you can just starve them and have them die over time as they get sick, I guess.
+The animal murder is of course the hardest part here. You may be like, "how the hell am I supposed to do that?". Well... that's what Fodder barns are for, I guess. They collapse all the time, even in Sunny weather. So once you're fine with the concept of innocent blood on your hands, start having Gotz create your murderbarns and fill them up with victims. Or you can just starve them and have them die over time as they get sick, I guess.
+
+I was under the impression that donating a Toadstool to the Harvest Festival made everyone hate you but I documented my Love Points and Friendship Points with people before and after doing so and found no change, even if they attended the event and complained about how awful it tasted. So good news, at least you can poison people with impunity.
 
 * **Blue Heart**:
 1. Visit the Witch's hut from 6:00 am to 12:00 am
@@ -1606,11 +1610,20 @@ You pass out from exhaustion from maxing out your fatigue. I think if you do it 
 _See all 4 of Keira's heart events_
 </pre></big>
 
-Keira's heart events, aside from the first one requiring an irritatingly complex curry, are quite trivial. However, the problem is that you need to raise her affection. You know, the girl who lives on the 255th floor of the 3rd Mine. And you can only give 1 gift to raise Love Points per day. :)
+Keira's heart events, aside from the first one requiring an irritatingly complex curry, are quite trivial. However, the problem is that you need to raise her affection. You know, the girl who lives on the 255th floor of the 3rd Mine. And you can only give 1 gift to raise Love Points per day. So, about 50 forays into the mine specifically to raise her affection to Yellow Heart, if you use the most optimal gift (800 LP increase).
 
-It's Golden Lumber, too. That's her favorite gift. Save this for when you've broken the money system with the Seed Maker, or better yet, don't do it at all, because you should not 100% this game.
+And it's Golden Lumber. That's her favorite gift. Save this for when you've broken the money system with the Seed Maker, or better yet, don't do it at all, because you should not 100% this game.
 
 [Here is the information on her heart events.](https://fogu.com/hm6/chan3/keira.php)
+
+# Marriage-Specific
+
+Marriage requires the following:
+* Your boy of choice must be at 60,000 love points or more (Red Heart).
+* Own the Big Bed, available from Channel 2's shopping network after the 2nd house upgrade.
+* Unlock at least 60 sprites, thus saving the Harvest Goddess.
+* View all 4 of that boy's Heart Events. He will marry you even if you mess up all of the responses.
+* Buy the Blue Feather from the Supermarket and then use it to propose.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338341.png">
 
@@ -1619,7 +1632,7 @@ It's Golden Lumber, too. That's her favorite gift. Save this for when you've bro
 _Get married to a Forget-Me-Not Valley Boy_
 </pre></big>
 
-TODO
+If you just want to pick a boy and don't care who, Griffin is probably your best bet. His favorite gift only requires a Medium Fish and a single utensil. You can also give him fish or Moondrop Flowers.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338342.png">
 
@@ -1628,7 +1641,7 @@ TODO
 _Get married to a Mineral Town Boy [GBA]_
 </pre></big>
 
-TODO
+Kai is going to be by far the easiest to do this with, as he spends the entire month in Summer rather than having to court the other boys, who will take roughly 4-5 years of optimal gifts every time they're in town to reach Red Heart. ASK ME HOW I KNOW THIS. THANKS RICK
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338343.png">
 
@@ -1637,7 +1650,9 @@ TODO
 _Get married to Skye_
 </pre></big>
 
-TODO
+Skye's pretty annoying. He only shows up at night and will walk all over the valley, his best gift is a huge pain to make, he has more heart events than any other bachelor, and will initially rebuff your proposal.
+
+[Ushi no Tane's guide](https://fogu.com/hm6/chan3/skye.php) will tell you all you need to know. If you're wanting to kill time while waiting for him to show up, it's a good time to try and unlock the Sprites for using the Hot Spring enough times, or get some fishing in. Personally, I just gave him various colored Curries rather than bothering with the max affection gift.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338344.png">
 
@@ -1646,17 +1661,17 @@ TODO
 _Have a child_
 </pre></big>
 
-TODO
+About 30 days after your wedding your character will get pregnant as long as you haven't been feeding your husband trash or something. 60 days later you'll have a baby. Be aware:
+
+* The game will timeskip 3 years when you have a child.
+* Some Random Events require you to be unmarried. Some are tied to your child being at a certain developmental stage.
+* Nina will pass away during the timeskip, thus locking you out of the achievement for maxing her friendship if you didn't do it already.
 
 # 14) Completionism-related Achievements
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337464.png">
+## Shipping
 
-<big><pre>
-[Shipping Collection (25)](https://retroachievements.org/achievement/303772)
-_Ship every shippable item_
-</pre></big>
-
+The full shipping list can be seen [here](https://fogu.com/hm6/chan7/shippeditems.php). Some of these may be slightly inaccurate because some of it is based on guesswork (for instance, is Lithograph in Mining Items or Miscellaneous?).
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337456.png">
 
@@ -1665,6 +1680,9 @@ _Ship every shippable item_
 _Ship every animal product_
 </pre></big>
 
+This will require you to ship at least one of every animal product. So a Small Chicken Egg, Medium Chicken Egg, Large Chicken Egg, as well as its processed form: Small Mayonnaise, Medium Mayonnaise, Large Mayonnaise, etc. Animals will produce bigger produce as their affection increases, but you can use the Touch Minigame to get Milk and Wool of any size.
+
+Processed produce can be obtained from building a Maker Shed via Gotz and then having the Blacksmith make you Maker machines using Adamantite from the mines. A Small Egg would create a Small Mayonnaise. Duck Eggs create normal Mayonnaise, there is no Duck Mayonnaise in this game, though you'll still need a Small/Medium/Large Duck Egg.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337457.png">
 
@@ -1673,7 +1691,30 @@ _Ship every animal product_
 _Cook and ship all successful and failed dishes_
 </pre></big>
 
-    
+[RECIPE LIST](https://fogu.com/hm6/chan5/cookingrecipes.php)
+
+This achievement will require:
+
+* An upgraded house (from Gotz) as well as the Kitchen and all its utensils (Sprite Channel 2)
+* A basket (from Supermarket)
+* A bunch of ingredients (from Supermarket)
+* A decent amount of _every_ type of crop you can grow on your farm (try 1 or 2 dozen)
+* A lot of animal products (Milk especially, for Butter). Do not need Duck Eggs
+* Maker Shed (from Gotz) and its makers (from Blacksmith), for things like Cheese
+* Some Red Magic Flowers (spawn randomly in Fall)
+* Some of every Tree Fruit except Grape (get Tree Fruit seeds from Vesta, they will take 50-70 days to grow, growth stalls in Winter)
+* Some wild seasonal produce, such as Bamboo Shoots, Wild Grapes, and Matsutake, as well as the wild colored Grasses
+* A Mushroom Shed to grow Shiitake mushrooms (get the seeds from Vesta)
+* Buckwheat Flour and Rice Cakes from the New Years festivals
+
+Basically as soon as you get your fridge, you just want to keep a bunch of every edible item in this game that seems like it might be an ingredient in something. The Mushrooms and Trees are probably the most annoying part because they take a while to grow and Trees can get wiped out by bad enough weather.
+
+The real cherry on top is that you can't even ship these things normally by throwing them in the bin! Every dish ships for 1g. You have to throw them in the basket then empty the basket into the shipping bin. The Cannery in your maker shed might work too. You can just put your basket next to your kitchen and make the recipes and throw them in as you make them.
+
+If you're not sure what you haven't already made, you can cross-reference the [recipe list](https://fogu.com/hm6/chan5/cookingrecipes.php) and [ship item list](https://fogu.com/hm6/chan7/shippeditems.php). Click the shipping icon on your bottom screen at the stats screen to view what you haven't shipped already. I found it simplest to paste the recipes into a notepad file then remove them one by one as I made them.
+
+You will also need to make a "failed dish" with every utensil (including No Utensil) and ship at least one of each. These failed dishes are also used as a prerequisite in some wacky recipes, like Elli Leaves or Ultimate Curry. Simply make a recipe that doesn't exist while using that utensil, e.g. Weed+Frying Pan.
+ 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337458.png">
 
 <big><pre>
@@ -1681,6 +1722,10 @@ _Cook and ship all successful and failed dishes_
 _Ship every wild or purchasable edible item_
 </pre></big>
 
+* 1 of every item from the Supermarket (Oil, Curry Powder...)
+* All of the seasonal forage items (Bamboo shoots, Wild Grape, grasses...)
+* Relaxtea Leaves (from the Sprite Casino)... probably 
+* Spa Boiled Egg (throw an egg into the hot spring once the hot spring is unlocked)
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337459.png">
 
@@ -1689,14 +1734,20 @@ _Ship every wild or purchasable edible item_
 _Ship every mine item_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337460.png">
+You will need to ship one of every item in the Mines. Some of them only appear in certain mines and from there, only on certain floors. See [this page on UnT](https://fogu.com/hm6/chan5/mining.php) for more information on which floor you can find what item.
 
-<big><pre>
-[Marine Exhibition (25)](https://retroachievements.org/achievement/303777)
-_Catch all 52 fish and items_
-</pre></big>
+* Junk Ore (available in every mine)
+* Copper, Silver, Gold, Mystrile (available in mines 1 and 3)
+* The 12 colored jewels you can find in Mine 2
+* Spring Sun/Summer Sun/Autumn Sun/Winter Sun (Mine 3)
+* Orichalchum and Adamantite (mine 3)
+* Mythic Stone (Mine 3, ONLY found once you've found and Blessed all of the Cursed Tools)
+* Lithograph (Mines 2, 3, and 4, on floors ending in 50)
+* Bracelet/Necklace/Earrings/Brooch (found in the entrance to the mine)
+* Dress, Facial Pack, Skin Lotion, Sun Block (found in the entrance to the mine, changes depending on season)*
+* Perfume (found in the entrance to the mine on your 6th or later year)*
 
+*I'm not sure if these five items count towards Mining items or Miscellaneous.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337460.png">
 
@@ -1705,7 +1756,18 @@ _Catch all 52 fish and items_
 _Ship every fish item_
 </pre></big>
 
-    
+This has nothing to do with the Fishing Kings or how many species of fish you've caught - it is purely the items you can obtain from fishing.
+
+* Small Fish, Medium Fish, Large Fish (duh... found while fishing)
+* Empty Can/Boot/Fish Bones (trash found while fishing)
+* Pirate Treasure (caught in the Ocean with a Blessed or higher rod during Summer)
+* Fish Fossil (caught in the Ocean with a Blessed or higher rod during Fall)
+* Bottled Message (caught in the Ocean during Spring with a Mystrile or higher rod after reaching requirements with Leia below)
+
+Bottled Message requires you to have Leia's Yellow Heart event available. You must see [Leia's first 3 heart events](https://fogu.com/hm6/chan3/leia.php) by raising her Love Points, then raise her to Yellow Heart or higher (also raising enough affection with Daryll to get access to her in the first place). Her heart is invisible because she's a secret bachelorette (and can no longer be married in the For Girl version) so use your Love Bangle to monitor when she's gone above 40,000 love points. Giving her Large Fish is a great way to raise her points.
+
+After this is accomplished, fish in the ocean using your Fishing Rod. I recommend you try charging it up to Mystrile level and not any higher - so when the little vein appears on your farmer's head but before they start glowing.
+   
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337461.png">
 
 <big><pre>
@@ -1713,6 +1775,18 @@ _Ship every fish item_
 _Ship every miscellaneous item_
 </pre></big>
 
+I wish I knew exactly what this consisted of, but I'll have to guess.
+
+* Weed/Stone/Branch that you can find everywhere
+* Lithograph (possibly? see the Mine Item section above)
+* Dog Ball (Yes, you have to put your Dog Ball in the shipping bin. Thomas won't be happy)
+* Perfume/Dress/Facial Pack/Skin Lotion/Sun Block (possibly? see Mine Item above)
+* Witch's present (receive from Witch Princess for various tasks, such as giving her 100 gifts or littering 100 times)
+* [H. Goddess's Present](https://fogu.com/hm6/chan5/lovelystones.php)
+* Wood/Stone/Gold Lumber (obtained from chopping twigs, smacking stones, and paying out 200k to Gotz/Thomas' Winter Request)
+* Fodder/Bird Feed
+* 10,000g and 100,000g ticket, available from Jet's shop in the Sprite Tree
+* The Title Bonus won from the [Doghouse Battle](https://fogu.com/hm6/chan6/mini_doghouse.php) minigame
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337462.png">
 
@@ -1721,7 +1795,24 @@ _Ship every miscellaneous item_
 _Ship every crop, flower, mushroom and tree fruit_
 </pre></big>
 
+This is what you'd expect.
+
+* All the crops, including the ones you can buy from the Sprite Casino (so Cabbage, Pineapple, Green Pepper)
+* All the flowers (you can just get these growing anywhere in the Valley during the appropriate season - make sure you ship both a Red and Blue magic flower)
+* All 3 Mushrooms of all 3 sizes - you'll have to have the Mushroom Shed and Maker Shed and use wild Mushrooms, both Matsutake and Toadstool, to make seeds using the Seed Maker. You can buy Shiitake, the third mushroom type, from Vesta. They'll take a long time to grow but after they've grown once they'll only take a few days to grow back. Leave them growing to get mushrooms of sizes Medium and Large for all 3 types.
+* One of every tree fruit (so Peach, Banana, Orange, Apple, Grape). Bad weather can take out your trees so consider planting 2 of each if you're at a point where money isn't an object. You can buy tree seeds from Vesta's shop.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337464.png">
+
+<big><pre>
+[Shipping Collection (25)](https://retroachievements.org/achievement/303772)
+_Ship every shippable item_
+</pre></big>
+
+I'll once again link [the shipping list](https://fogu.com/hm6/chan7/shippeditems.php).
     
+## Fishing
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337463.png">
 
 <big><pre>
@@ -1729,12 +1820,31 @@ _Ship every crop, flower, mushroom and tree fruit_
 _Catch the 6 fish kings_
 </pre></big>
 
+You'll need to have your fishing rod upgraded to Blessed or higher to catch these. See the bottom of [this page](https://fogu.com/hm6/chan5/fishlist.php). Multitasking these with waiting for Skye to show up or something is a great idea.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337460.png">
+
+<big><pre>
+[Marine Exhibition (25)](https://retroachievements.org/achievement/303777)
+_Catch all 52 fish and items_
+</pre></big>
+
+I don't believe the Fishing Kings are necessary for this, though I'm not sure. There are 52 different types of fish you can catch - even if they're all lumped into Small/Medium/Large fish, when you catch a fish, it will say "I caught a Sardine!" or whatever, and that's what this is referring to. You can view how many fish you've caught on the bottom stats screen by tapping the fish icon.
+
+Having the Indigo Sprites fish all over the valley is a great way to get the majority of fish for this achievement. However, there are 3 fish that you CANNOT catch on the mainland. You must first raise 900,000,000g (yes, really) to have Thomas offer to sell you the Deserted Island. You can catch the final 3 fish here: Bonito, Tuna, and Sunfish. Tuna and Sunfish can be caught all year long. Bonito cannot be caught in winter.
+
+If you'd like to hunt the fish down one by one, [have a look at UnT's fish location guide.](https://fogu.com/hm6/chan5/fishlist.php)
+
+## Miscellaneous
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338010.png">
 
 <big><pre>
 [Nostalgic Songs (10)](https://retroachievements.org/achievement/305273)
 _Have all song records *Must marry a Forget-Me-Not Valley boy [GBA]_
 </pre></big>
+
+TODO
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338011.png">
 
@@ -1787,7 +1897,6 @@ _Get your Horse to 10 hearts_
 Raising your affection for animals is a painfully slow process because for some reason each heart is 100 LP and talking to them only gives 1 LP. At a rate of 120 days per year... you do the math. Fortunately you can slightly accelerate this by using your Touch Glove. A blue heart is 1 LP, a green heart is 2 LP, and a red heart is 3 LP. I recommend sticking to Green Heart for your wrist's sake. Also, the horse can be stroked, rode and brushed for affection. A score of 3000+ in the brushing game is 2 LP and a score of 7000+ is 3.
 
 I believe leaving them outside (in the sun, not bad weather) also raises affection, but I'm not 100% sure about that.
-
 
 # x) Important information for 100%ing the game
 
