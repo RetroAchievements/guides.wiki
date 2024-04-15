@@ -1094,7 +1094,7 @@ Just show up. If a marriage candidate is Green Heart or higher, you can watch wi
 _Provide an ingredient for the Harvest Festival pot_
 </pre></big>
 
-Another "show up" event with a twist. It's a potluck, and you have to bring something! Consider a crop or piece of fruit. A matsutake mushroom harvested from the countryside probably works in a pinch. If you want to get the Witch Princess's heart events then you have to enter a Poisonous Mushroom 5 years in a row, but since everyone's affection takes a hit and you have some other people to raise affection with first (like the difficult Mineral Town bachelors) you should probably wait until you've gotten all the other achievements.
+Another "show up" event with a twist. It's a potluck, and you have to bring something! Consider a crop or piece of fruit. A matsutake mushroom harvested from the countryside probably works in a pinch. If you want to get the Witch Princess's heart events then you have to enter a Poisonous Mushroom 5 years in a row. I actually tested it assuming it would tank the affection of those in attendance, but nobody's affection actually seemed to go down which is very funny. Poison the town with impunity I guess lmao
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337542.png">
 
