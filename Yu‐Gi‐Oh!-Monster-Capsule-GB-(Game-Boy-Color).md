@@ -36,7 +36,7 @@ In this guide and in the achievement set, characters/locations/items/etc. are na
 
 Yu-Gi-Oh! Monster Capsule GB is a simple RPG game, and is one of the few Yu-Gi-Oh! games that is _not_ based on the card game.
 
-The Death-T arc of the manga ends with Yami Yugi mind crushing Seto Kaiba, putting him into a coma. In this game, Seto Kaiba has been possessed by the spirit of the Millennium Ring. Awoken from the coma, he invites Yugi and his friends to his amusement park as a sign of good faith. But it's a trap! As soon as they arrive, Kaiba uses the power of the Millennium Ring to trap the souls of Yugi's friends (Joey, Tristan, Téa, Bakura, and Yugi's grandpa Solomon) into five lead TTRPG figurines.
+The Death-T arc of the manga ends with Yami Yugi mind crushing Seto Kaiba, putting him into a coma. In this game, Seto Kaiba has been possessed by the spirit of the Millennium Ring while unconscious. Awoken from the coma, he invites Yugi and his friends to his amusement park as a sign of good faith. But it's a trap! As soon as they arrive, Kaiba uses the power of the Millennium Ring to seal the souls of Yugi's friends (Joey, Tristan, Téa, Bakura, and Yugi's grandpa Solomon) into five lead TTRPG figurines.
 
 If Yugi wants to rescue them all, he must clear the five floors of Kaiba's Monster World tournament. And if he loses the tournament, Kaiba gets his Millennium Puzzle!
 
@@ -85,7 +85,7 @@ There are five floors to clear in total to beat the game.
 
 On each floor, you must beat opponents in Monster Capsule battles. Winning a battle earns you a star chip, but losing a battle costs you a star chip.
 
-You can spend star chips at capsule machines on each floor to earn new (random) monster capsule. The higher the floor, the higher level the monsters you get will be. You can also spend star chips to open the door leading to the Dark Master's room. This costs 10 star chips on the first two floors, 15 star chips on the next two floors, and 20 star chips on the final floor.
+You can spend star chips at capsule machines on each floor to earn a new (random) monster capsule. On later floors, the monsters you earn will be higher and higher level. You can also spend star chips to open the door leading to the Dark Master's room. This costs 10 star chips on the first two floors, 15 star chips on the next two floors, and 20 star chips on the final floor.
 
 Each Dark Master room is where the game becomes a mini-RPG session. You're given a quest, and have to complete it to clear the challenge and move on to the next floor. But be warned: **_If you lose/forfeit a battle at any point during the RPG session, you get a game over. And if you get a game over during any of the RPG sessions, you will be locked out of some missable achievements!_**
 
@@ -94,6 +94,8 @@ Each Dark Master room is where the game becomes a mini-RPG session. You're given
 [**Basic early game achievements**](#basic-early-game-achievements--total-points-10)
 
 This section covers achievements that aren't limited to any specific floor of the game, and which you're likely to get early on.
+
+***
 
 [**Floor 1 achievements**](#floor-1-achievements--total-points-47)
 
@@ -127,10 +129,10 @@ This section covers achievements earned on the third floor of Duel Tower. This i
 Missable achievements on floor 3:
 
 * [The King of Ghosts](https://retroachievements.org/achievement/362280)
-* [Anything for Rare Monsters!](https://retroachievements.org/achievement/362283)
-* [There's no Water Here!](https://retroachievements.org/achievement/362285)
-* [Extinction](https://retroachievements.org/achievement/362287)
-* [Tristan Saved](Link to achievement)
+* [Anything for Rare Monsters!](https://retroachievements.org/achievement/362330)
+* [There's no Water Here!](https://retroachievements.org/achievement/362283)
+* [Extinction](https://retroachievements.org/achievement/362285)
+* [Tristan Saved](https://retroachievements.org/achievement/362287)
 
 ***
 
@@ -773,7 +775,7 @@ To clear this area, you must defeat Summoned Skull on the top floor of the tower
 
 |RPG mid-boss|
 |:--:|
-| L26 Summoned Skull<br>L27 Feral Imp<br>L27 Imp |
+| L26 Summoned Skull<br>L27 Feral Imp<br>L27 Feral Imp |
 
 ***
 
