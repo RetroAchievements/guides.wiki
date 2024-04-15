@@ -260,9 +260,9 @@ _See all 4 of the Witch Princess' heart events_
 _See all 4 of Keira's heart events_
 </pre></big>
 
-The Harvest Goddess requires a bevy of insane completionism tasks to see all of her heart events, such as giving her 500 gifts (one per day), which is over 4 ingame years. She also requires you to ship 10,000 of a single type of fish. And unlock all 9 channels of the Sprite Station, including the guy who requires you to ship 100,000 of a single item produced on your farm (which is probably going to take you like 8 ingame years).
+The Harvest Goddess requires a bevy of insane completionism tasks to see all of her heart events, such as giving her 500 gifts (one per day), which is over 4 ingame years. She also requires you to ship 10,000 of a single type of fish. And unlock all 9 channels of the Sprite Station, including the guy who requires you to ship 100,000 of a single item produced on your farm.
 
-The Witch Princess requires you to, among other things, pass out at least 100 times, have killed 50 (!!!) of your animals, and donate a toadstool to the Harvest Festival for at least 5 years IN A ROW.
+The Witch Princess requires you to, among other things, pass out at least 100 times, have killed 50 (!!!) of your animals, and donate a toadstool to the Harvest Festival for at least 5 years in a row.
 
 Keira requires you to go to the 255th floor of the 3rd mine every time you want to see her, and like every other love interest, you can only raise her affection with one gift a day. Even assuming optimal gifts (her favorite is Golden Lumber which is insanely expensive, though less of a concern once you've broken the money system), you will have to go to the 255th floor of the mine around 40-50 times.
 
