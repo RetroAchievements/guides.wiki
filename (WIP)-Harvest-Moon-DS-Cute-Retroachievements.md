@@ -153,7 +153,7 @@ These also require you to have a Blessed or higher rod. There are various items 
 
 Also, the Bottled Message only appears in Spring and requires you to get Leia to Yellow Heart or higher, so **you'll have to do that before you get married.** Leia is a mermaid in Daryl's basement, so you'll have to raise his friendship high before you can meet her (you can easily do this by showing him your cat 200 times). After that, give her a Large Fish every day til she's "Yellow Heart" (she does not have a visible heart indicator, use your Love Bangle, she needs to be 40000+ Love Points) and the Bottled Message will appear in the Spring fishing drop pool. You don't need to see the event for Bottled Message to show up - in fact, having one in your inventory is what triggers the event in the first place.
 
-**Bottled Message tip**: If your fishing rod is upgraded to Blessed, for some reason I couldn't get this thing to show up unless I charged my fishing rod to Mystrile level only (the little angry vein appears on your farmer but they don't start glowing).
+**Bottled Message tip**: If your fishing rod is upgraded to Blessed, try fishing without your rod as charged up as it could be. For some reason I couldn't get this thing to show up unless I charged my fishing rod to Mystrile level only (the little angry vein appears on your farmer but they don't start glowing).
 
 ## The Mine Achievements Are Missable
 
@@ -200,7 +200,16 @@ _Get married to Skye_
 
 These are not marked as missable, but as one might expect, you can only marry one boy per save. You can't divorce them or anything. So, you'll have to make multiple saves if you want to get all of these!
 
-The GBA boy is the biggest pain because they only come around periodically, making them very hard to raise affection for. Kai comes around the entire summer and is the easiest by far, though.
+The GBA boy is the biggest pain because they only come around periodically, making them very difficult to raise affection for. Kai comes around the entire summer and is the easiest by far, though. See [heart events](#heart-events) for more info on all the boys.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338010.png">
+
+<big><pre>
+[Nostalgic Songs (10)](https://retroachievements.org/achievement/305273)
+_Have all song records *Must marry a Forget-Me-Not Valley boy [GBA]_
+</pre></big>
+
+The song records are bugged and cannot be unlocked if you marry a Mineral Town boy, so you must marry one of the Valley boys (Gustafa, Griffin, Marlin, Rock, Carter). Unsure if Skye counts.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338322.png">
 
@@ -209,37 +218,7 @@ The GBA boy is the biggest pain because they only come around periodically, maki
 _Celebrate Lumina and Rock's wedding_
 </pre></big>
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338323.png">
-
-<big><pre>
-[Ancient Royal Wedding (10)](https://retroachievements.org/achievement/305470)
-_Celebrate Flora and Carter's wedding_
-</pre></big>
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338324.png">
-
-<big><pre>
-[Farmer Couple (10)](https://retroachievements.org/achievement/305471)
-_Celebrate Celia and Marlin's wedding_
-</pre></big>
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338325.png">
-
-<big><pre>
-[It Just Clicked (10)](https://retroachievements.org/achievement/305472)
-_Celebrate Muffy and Griffin's wedding_
-</pre></big>
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338326.png">
-
-<big><pre>
-[You Feel Like Home (10)](https://retroachievements.org/achievement/305473)
-_Celebrate Nami and Gustafa's wedding_
-</pre></big>
-
-These are rival marriages that will trigger if you see all 4 of the rival heart events (see information on getting these to trigger [here](https://fogu.com/hm6/chan3/rivals.php) - this is written for the Boys version of the game but all the information on event triggers is still relevant). They will only trigger after 4 years on your farm to give you ample time to woo all the boys. They are also missable by their very nature, because if Gustafa is the love of your life, Nami will never be able to get that Snufkin nookie.
-
-
+There are 5 rival marriages that will trigger if you see all 4 of the rival heart events (see information on getting these to trigger [here](https://fogu.com/hm6/chan3/rivals.php) - this is written for the Boys version of the game but all the information on event triggers is still relevant). They will only trigger after 4 years on your farm to give you ample time to woo all the boys. They are also missable by their very nature, because if Gustafa is the love of your life, Nami will never be able to get that Snufkin nookie. See [rival marriages](#rival-marriages) if you want more info.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338328.png">
 
@@ -255,7 +234,7 @@ _See all 4 of Carter's heart events_
 _See all 4 of Rick's heart events [GBA]_
 </pre></big>
 
-Heart Events stop playing once you are married (I think), meaning you'll have to see all of them for all the boys before you marry if you want to 100% the game. This is somewhat tedious with the GBA boys because, again, it can take three years or more(!) of optimal gifts to get them to Yellow Heart. Something to keep in mind for if you want to 100% the game.
+Heart Events stop playing once you are married (I think), meaning you'll have to see all of them for all the boys before you marry if you want to 100% the game. There are 5 Forget-Me-Not boy heart event achievements and 5 FOMT boy achievements. This is alright for the Forget-Me-Not boys, but somewhat tedious with the GBA boys because, again, it can take three years or more(!) of optimal gifts to get them to Yellow Heart. Something to keep in mind for if you want to 100% the game.
 
 However, this is, again, a wildly foolhardy task... because of the Special Bachelorettes left in from the For Boys version. You cannot marry them (or "best friends" them, they removed that in localization) BUT you can still see their heart events. And of course there's achievements for that. Check out the [Heart Events](#heart-events) section.
 
@@ -305,7 +284,7 @@ If you're having trouble getting something to trigger, make sure their affection
 
 **There is a timeskip after you have a child** and that is what causes a variety of these to be missable or require you to be married/have a child. Also, there are some that require your child to be at Stage 1, so make sure to trigger them before your child grows older!
 
-RA user **Anwonu** reported that they had trouble unlocking Family Argument Part 2 while married to Kai, so if you are married to a Mineral Town boy, be aware of that.
+RA user **Anwonu** reported that they had trouble unlocking Family Argument Part 2 while married to Kai, so if you are married to a Mineral Town boy, be aware of that. **This may also apply to other post-marriage achievements.**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339011.png">
 
@@ -403,7 +382,7 @@ The Basements are extremely expensive but very worth it. Using **Suns** from the
 _Buy all the furniture_
 </pre></big>
 
-In order to do this, you'll have to buy everything from the TV Shopping Catalogue (sprite channel 2, unlocked by buying items from the Supermarket for at least 10 separate days, doesn't have to be consecutive) once your house has both upgrades. You will also need to buy the TV and DVD Player from Van.
+In order to do this, you'll have to buy everything from the TV Shopping Catalogue (sprite channel 2, unlocked by buying items from the Supermarket for at least 10 separate days, doesn't have to be consecutive). You will need to upgrade your house fully for this. You will also need to buy the TV and DVD Player from Van.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337426.png">
 
@@ -412,7 +391,19 @@ In order to do this, you'll have to buy everything from the TV Shopping Catalogu
 _Buy all the outfits [Except Bamboo forest]_
 </pre></big>
 
-TODO
+Outfits, bought from May's Tailoring via the phone in your house, are unlocked according to your Farm Degree. Because the RA dev is merciful, you only have to worry about getting to Farm Chief (20,000 points).
+
+What the hell is the Farm Degree? Well, when you tap your head on the bottom screen status display, you'll see a title. It probably says something like "Apprentice level 5" or "Learner level 2". This title is determined by how many Farm Degree points you have. This is an invisible score, though when you're playing the game on Retroachievements, you can see your Farm Points by [going to the RA game page](https://retroachievements.org/game/12198) and scrolling down to the "Recent Players" section.
+
+You can see the list of Farm Degrees and how to increase your points [by clicking here](https://fogu.com/hm6/chan1/farmdegree.php) and the list of outfits [by clicking here](https://fogu.com/hm6/forgirl_house.php).
+
+As outlined in the first link, your Farm Degree goes up over time from various tasks. Everything from getting pregnant to making Spa Boiled Eggs contributes. I ultimately wouldn't worry too much about this until you've done everything else you want to unlock in the game, since it's something that increases passively and I had no problem getting it through normal play while unlocking other things.
+
+That said, some of the ways you can spam points:
+
+* Throwing an item into a Maker machine, INCLUDING THE CANNERY - you can throw just about anything in there including Weeds and Stumps! It seems to only count stacks as 1 point, so you'd have to mete the stack out and put items in one by one if you're desperate for points. Otherwise, throwing your daily garbage in there is a good way to get points here and there.
+* Using the bathroom in your house (Ushi no Tane says this but I don't know if they mean the toilet or the bath...)
+* Every time you buy an item, such as from a Valley shop or the Telephone shop - you can probably get a bunch of points just by buying 1 Flour from Karen over and over with the turbo button.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337436.png">
 
@@ -491,7 +482,9 @@ The Mushroom Shed is required if you're going to 100% the game, but it's not ver
 _Build the cottage on the desert island_
 </pre></big>
 
-TODO
+You will need 900 million gold (900,000,000g) for starters. After making this amount of money (and not falling below that), Thomas will come to your door the next 1st of the month and be like, hey idiot, you have more money than God, wanna buy an island? Say yes and he'll sell it to you. Then you can get Gotz to build a cottage there, which will cost anywhere from 1 million to 300 million depending on which material you'd like. Travel to the island using the boat on the beach.
+
+How do you make this utterly stupid and astronomical amount of money? Seed upgrades. [This section of the guide](#pluto-strategy-1-the-yams) outlines pretty well how to make big money by upgrading Yams and exploiting the waterfall field/your basements, but basically, plant multiple bags of crops on top of each other to level them up, then put the leveled-up produce into the Seed Maker in your Maker Shed to make Level 2 seeds. Then plant multiple to get Level 3 produce, etc. Yams around level 30-35 should completely trivialize this and they sell for even more if you sell them directly to Van. You can put them in the Cannery in your Maker Shed to sell them for a high price as well.
 
 # 9) Tools and Mining-Related Achievements
 
@@ -580,42 +573,7 @@ Simple. Once you've found all the cursed tools, bless them.
 _Upgrade your axe to the Mythic tier_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337259.png">
-
-<big><pre>
-[Fishing Simulator (10)](https://retroachievements.org/achievement/303269)
-_Upgrade your fishing rod to the Mythic tier_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337260.png">
-
-<big><pre>
-[Megaton Hammer (10)](https://retroachievements.org/achievement/303270)
-_Upgrade your hammer to the Mythic tier_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337261.png">
-
-<big><pre>
-[Digging Drill (10)](https://retroachievements.org/achievement/303271)
-_Upgrade your hoe to the Mythic tier_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337262.png">
-
-<big><pre>
-[Farm Reaper (10)](https://retroachievements.org/achievement/303272)
-_Upgrade your sickle to the Mythic tier_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337263.png">
-
-<big><pre>
-[I Can Water (10)](https://retroachievements.org/achievement/303273)
-_Upgrade your watering can to the Mythic tier_
-</pre></big>
-
-The Mythic tier is the next (and last) tier after Blessed. Mythic Stone will appear in the mine **only after all of your tools are blessed.** I highly recommend prioritizing the Watering Can. For information on the floors the Mythic Stone appears on, [see here](https://fogu.com/hm6/chan2/alltools.php).
+The Mythic tier is the next (and last) tier after Blessed and there is an achievement for each Mythic tool upgrade. Mythic Stone will appear in the mine **only after all of your tools are blessed.** I highly recommend prioritizing the Watering Can. For information on the floors the Mythic Stone appears on, [see here](https://fogu.com/hm6/chan2/alltools.php).
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337450.png">
 
@@ -623,7 +581,6 @@ The Mythic tier is the next (and last) tier after Blessed. Mythic Stone will app
 [Cursed Jewelry (10)](https://retroachievements.org/achievement/303769)
 _Dig all the cursed accessories_
 </pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337451.png">
 
@@ -631,7 +588,6 @@ _Dig all the cursed accessories_
 [Cute Adornments: Old Testament (10)](https://retroachievements.org/achievement/303770)
 _Bless all the pendant and earrings cursed accessories_
 </pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337452.png">
 
@@ -640,7 +596,9 @@ _Bless all the pendant and earrings cursed accessories_
 _Bless all the ring, shoe and hats cursed accessories_
 </pre></big>
 
-This is not dissimilar to the cursed tools in the mine. You'll have to find the accessories through savescumming to reach certain floors (and they're not a guaranteed spawn - so you can save on the floor right before, go down, reload if it doesn't spawn, go down again, etc). More info on the floors [here](https://fogu.com/hm6/chan2/curseditems.php). Blessing each accessory will once again cost 100,000g.
+These three are not dissimilar to the cursed tools in the mine. You'll have to find the accessories through savescumming to reach certain floors (and they're not a guaranteed spawn - so you can save on the floor right before, go down, reload if it doesn't spawn, go down again, etc). More info on the floors [here](https://fogu.com/hm6/chan2/curseditems.php). Blessing each accessory will once again cost 100,000g.
+
+There are ten Accessories in total to find: Friend Broach, Goddess Broach, Kappa Broach, Witch Earrings, Kappa Earrings, Goddess Earrings, Kappa Hat, Goddess Hat, Time Ring, and Speed Boots. Some of them are incredibly useful!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337449.png">
 
@@ -649,16 +607,20 @@ This is not dissimilar to the cursed tools in the mine. You'll have to find the 
 _Kill all the mine creatures_
 </pre></big>
 
-TODO
+You will need to kill at least one of each of these:
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337455.png">
+* Dark Butterfly
+* Dark Beetle
+* Dark Chick
+* Evil Butterfly
+* Evil Beetle
+* Dark Chicken
+* Dark Duck
+* Dark Sheep
+* Dark Cow
+* Dark Hero
 
-<big><pre>
-[Deep Mining (10)](https://retroachievements.org/achievement/303763)
-_Find all the mine items_
-</pre></big>
-
-TODO
+The spawn locations for these depend on where you are (with some of the harder monsters not spawning in the earlier mines), but all can be found in the 4th mine. [See here](https://fogu.com/hm6/chan5/mining.php) for more information.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337448.png">
 
@@ -667,7 +629,7 @@ TODO
 _Find all the wonderful stones in the 4th mine and ask for the Goddess Gift_
 </pre></big>
 
-TODO
+[See here for more information.](https://fogu.com/hm6/chan5/lovelystones.php)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337445.png">
 
@@ -690,7 +652,7 @@ _Unlock the 3rd mine_
 _Unlock the 4th mine_
 </pre></big>
 
-Each of these is quite simple. You have to enter the mine entrance once you've reached the bottom of the prior mine - floors 10, 255, 999 respectively. You will get a notification from Guts/The Goddess once you reach the bottom.
+Each of these is quite simple. You have to enter the mine entrance once you've reached the bottom of the prior mine - floors 10, 255, 999 respectively. You will get a notification from Guts/The Goddess once you reach the bottom. **Make sure you do this before you get married.**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337454.png">
 
@@ -699,7 +661,9 @@ Each of these is quite simple. You have to enter the mine entrance once you've r
 _Reach the bottom of the 4th mine_
 </pre></big>
 
-TODO
+[Here's a guide from UnT on descending the mines.](https://fogu.com/hm6/chan5/mine_descent.php) There is no practical reward for doing this aside from the Goddess clapping for you and, of course, this achievement.
+
+You're going to want a LOT of Bodigizer XLs. And save. A lot. Even if you're doing well, it's possible for a floor to glitch and there not to be a viable way down! This rarely happens, but is worth keeping in mind.
 
 # 10) Sprite-Related Achievements
 
@@ -1258,7 +1222,7 @@ TODO
 _Score 10 points in the Guess High/Low minigame_
 </pre></big>
 
-This requires you to unlock the Harvest Goddess (60 sprites) and then give her a number of gifts (TODO: one per day?). 20 gifts will get her to play the game with you for the first time, and then again every 10 gifts afterward. She gives you some seeds as a prize so make sure your tool slot is empty. The game is extremely RNG, so consider saving before you throw that gift in. Simply play the odds - anything 4 or below you should answer "Higher", anything 6 or higher answer "Lower".
+This requires you to unlock the Harvest Goddess (60 sprites) and then give her a number of gifts. 20 gifts will get her to play the game with you for the first time, and then again every 10 gifts afterward. She gives you some seeds as a prize so make sure your tool slot is empty. The game is extremely RNG, so consider saving before you throw that gift in. Simply play the odds - anything 4 or below you should answer "Higher", and anything 6 or higher answer "Lower".
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337994.png">
 
@@ -1451,7 +1415,7 @@ Some achievements will say "be here between 8:30 AM and 2:30 PM" and not trigger
 _See all 4 of Griffin's heart events_
 </pre></big>
 
-There are achievements for seeing all of the boys' heart events. They are Grey, Purple, Blue, and Yellow, meaning you simply have to raise their affection to those levels and be in the right place at the right time. I will not list the requirements for all of them, [because Ushi no Tane once again has me covered](https://fogu.com/hm6/forgirl_marriage.php), but I will list good strategies for increasing the boys' affections: an optimal gift that may not be as easy to get, and an easier gift that you can get easily in the early game if you're into early optimization. Many of these require you to have a kitchen and thus the first house upgrade. It's not bad to wait until you have these things because you have no worry about the boys marrying anyone else til your 4th year at the earliest.
+There are achievements for seeing all of the boys' heart events. They are Grey, Purple, Blue, and Yellow, meaning you simply have to raise their affection to those levels and be in the right place at the right time. I will not list the requirements for all of them, [because Ushi no Tane once again has me covered](https://fogu.com/hm6/forgirl_marriage.php), but I will list good strategies for increasing the boys' affections: an optimal gift that may not be as simple to get, and an easier gift that you can get easily in the early game if you're into early optimization. Many of these require you to have a kitchen and thus the first house upgrade. It's not bad to wait until you have these things because you have no worry about the boys marrying anyone else til your 4th year at the earliest.
 
 **An optimal gift gives 800 LP, and each boy can only receive one LP increase per day.** 40,000 to 49,999 is the threshold for a yellow heart, which should get you all the heart events. That means about 50 gifts (around 2 seasons) should do it, so you really don't need to rush! Also, the boys' birthdays multiply gifts by 5x, meaning an optimal gift on their birthday would give 4000 LP.
 
@@ -1463,8 +1427,8 @@ Rival events also only play if they're at the given heart level OR BELOW, meanin
 
 |Name|Optimal Gift|Notes|
 |:--|:--|:--|
-|Carter|Candied Potato|This easy-to-make gift requires a Yam and Cooking Pot and nothing else. His birthday is Spring 11. Cheap inferior gift for earlygame: Riceballs, purchaseable from the Supermarket.|
-|Griffin|Fish Stew|Another easy gift. Fish Stew requires a Medium or Large Fish in the Cooking Pot. Your Fishing Rod will struggle to catch higher fish until it's been upgraded more, but it's easiest to catch bigger fish at the Beach in my experience. Summer 13 is his birthday. Cheap alternative: Fish of any kind, or Moondrop Flowers.|
+|Carter|Candied Potato|This simple-to-make gift requires a Yam and Cooking Pot and nothing else. His birthday is Spring 11. Cheap inferior gift for earlygame: Riceballs, purchaseable from the Supermarket.|
+|Griffin|Fish Stew|Another simple gift. Fish Stew requires a Medium or Large Fish in the Cooking Pot. Your Fishing Rod will struggle to catch higher fish until it's been upgraded more, but it's easiest to catch bigger fish at the Beach in my experience. Summer 13 is his birthday. Cheap alternative: Fish of any kind, or Moondrop Flowers.|
 |Gustafa|Hot Milk|Milk+Cooking Pot. See a trend? Any size of milk will do. His birthday's Spring 03. Cheap alternative: Wild flowers of any kind.|
 |Marlin|Wine|Available from the Supermarket. It actually isn't the most optimal gift, that's Elli Leaves, but good luck making those. Just give this dude wine. Spring 24 is his birthday. Cheap alternative: Wild Grapes or any kind of tree fruit.|
 |Rock|Cheese Fondue|Cheese+Bread in a cooking pot. You'll need the Maker Shed and a Cheese Maker for Cheese, and buy Bread from the supermarket. Matsutake or jewelry from the mine entrance are alternatives - I found it easier to throw mushrooms or jewelry at him, personally. Spring 09 is his birthday. Why are these boys all having birthdays in Spring??? Even cheaper alternative: Moondrop/toy flowers or Chocolate.|
@@ -1482,7 +1446,7 @@ These heart events are Grey Heart/Blue Heart/Green Heart/Orange Heart. Grey can 
 
 These events only play if they are at that heart level OR BELOW. Meaning you can see a boy's Blue Heart rival event if he's at Grey, Purple or Blue Heart, but if you raise a boy to Yellow Heart (which you will if you want the "See all of (name)'s Heart Events") without seeing the Green Rival Event, you cannot see it unless you drop him down to Green Heart again by giving him stuff he hates. (If you want to keep a boy from ever getting married, just leave him at Red Heart so Orange Heart never triggers.)
 
-Every boy has an item that loses 5000 love points, so that's certainly doable in short order, but this can only be done once per day and not all of them are easy to obtain. Meaning if you want to 100% the achievements, it's most efficient to wait until you see the rival heart events to raise them above those levels for your own heart events. You can do them gradually as they unlock every year, or just leave them untouched until year 4, whatever you want. Just watch out for the Orange Heart event that triggers the rival marriage!
+Every boy has an item that loses 5000 love points, so that's certainly doable in short order, but this can only be done once per day and not all of them are simple to obtain. Meaning if you want to 100% the achievements, it's most efficient to wait until you see the rival heart events to raise them above those levels for your own heart events. You can do them gradually as they unlock every year, or just leave them untouched until year 4, whatever you want. Just watch out for the Orange Heart event that triggers the rival marriage!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338332.png">
 
@@ -1497,12 +1461,12 @@ Mineral Town boys will appear if you have GBA connectivity set up and they all h
 
 Kai is a bit different since he'll be in town every day of Summer, making him easier to woo, but you'll probably still need two Summers to get him to Yellow Heart. Mineral Town boys do not have rival heart events or marriages to worry about, despite their female counterparts existing in town.
 
-An easy way to find the Mineral Town boys to give them gifts is to use your Teleport Stone to go to the Inn at 6 am. You'll find them all in the upstairs back room on the right.
+A simple way to find the Mineral Town boys to give them gifts is to use your Teleport Stone to go to the Inn at 6 am. You'll find them all in the upstairs back room on the right.
 
 |Name|Optimal Gift|Notes|
 |:--|:--|:--|
 |Cliff|Grilled Fish|Cliff's favorite gift is actually Finest Curry but uhhhhhhh nah man (go [look it up](https://fogu.com/hm6/chan5/cookingrecipes.php) if you want). Grilled Fish requires a Medium Fish and a Frying Pan. He likes a bunch of other recipes too but I found this one to be simplest. He comes into town every Saturday. His birthday is Summer 06 and according to Ushi no Tane he'll be in town for his birthday in Year 7, so make him some curry for that time, I guess, since raising his affection is really gonna drag when you can't even reliably give him the most optimal gift. Don't 100% this game. Cheap alternative: riceballs from the supermarket.|
-|Gray|Baked Corn|Gray is blissfully easy compared to Cliff - Baked Corn is just Corn in an oven, so if you grow some in the Summer make sure to keep some in your fridge for him if you want the achievement for his heart events. He comes into town every Thursday. His birthday is Winter 06. Cheap alternatives are Chocolate and, if you have the 1st Mine unlocked, he likes Copper/Silver/Gold/Mystrile as well. He hangs out in the mine entrance later in the day so it's a good way to get him a quick gift.|
+|Gray|Baked Corn|Gray is blissfully simple compared to Cliff - Baked Corn is just Corn in an oven, so if you grow some in the Summer make sure to keep some in your fridge for him if you want the achievement for his heart events. He comes into town every Thursday. His birthday is Winter 06. Cheap alternatives are Chocolate and, if you have the 1st Mine unlocked, he likes Copper/Silver/Gold/Mystrile as well. He hangs out in the mine entrance later in the day so it's a good way to get him a quick gift.|
 |Kai|Pineapple|As aforementioned, Kai comes every Summer and stays all month whether you have the GBA connectivity enabled or not. Pineapples are his favorite, though they take a long time to grow - you can accelerate this process by growing them in the secret field behind the Waterfall once you unlock it, or simply grow some in your basement if you have one. His birthday is Summer 22. Cheap alternative: Oil (from supermarket), medium/large fish, eggs.|
 |Rick|Spa-Boiled Egg|This is trivial if you unlock the Hot Spring. You can throw eggs of any size into a Hot Spring and receive Spa-Boiled Egg in return. You can even throw stacks of eggs in to receive stacks back! You'll need to unlock a Hot Spring first, of course, which can be done by showing Flora your cat 255 times then [walking to the waterfall late at night](https://fogu.com/hm6/chan6/events/forgirl_a4_hotspring.php). You'll find him in town on Sunday and his birthday is Fall 27. Cheap alternative: bird feed.|
 |Dr. Trent|Milk (any size)|He's a doctor and he wants them bones strong. Give him milk from ur cows and he will love you forever. Fall 19 is his birthday and he'll be in town on his birthday in your 3rd year according to Ushi no Tane. He comes every Wednesday. Cheap alternative: colored grasses from around the valley.|
@@ -1520,7 +1484,7 @@ All of the girls are completely insane to get the achievements for except for Le
 _See all 4 of Harvest Goddess' heart events_
 </pre></big>
 
-The Harvest Goddess must be first unlocked through getting 60 sprites. After that, you can start throwing gifts in her pond by the Sprite Tree. Yippee! The first Heart Event is super easy. In fact, gifting her things she likes is super easy - she loves Strawberries, a crop that regrows very quickly, and also loves every type of flower. The hard part is LITERALLY EVERYTHING ELSE.
+The Harvest Goddess must be first unlocked through getting 60 sprites. After that, you can start throwing gifts in her pond by the Sprite Tree. Yippee! The first Heart Event is super simple. In fact, gifting her things she likes is super simple - she loves Strawberries, a crop that regrows very quickly, and also loves every type of flower. The rough part is LITERALLY EVERYTHING ELSE.
 
 According to [Ushi no Tane](https://fogu.com/hm6/chan3/goddess.php), the requirements for her heart events are AS FOLLOWS:
 
@@ -1555,7 +1519,7 @@ _See all 4 of Leia's heart events_
 
 Leia is a cute little mermaid hanging out in Darryl's bathtub and is comparatively pretty simple. She's honestly more like a traditional bachelorette than any of these other three. You just need to access her by befriending Darryl to get access to his basement, which can, of course, be done by showing him your cat 255 times. You also need to catch a Bottled Message for the Yellow Heart event, which can only be done in Spring, so that's kind of annoying. Charge your Fishing Rod to Mystrile level to catch this (where your farmer has an angry vein but isn't glowing) - I tried using it charged higher than that and it didn't work.
 
-Read [here](https://fogu.com/hm6/chan3/leia.php) for information on her heart events. She likes Large Fish, so that's nice and easy.
+Read [here](https://fogu.com/hm6/chan3/leia.php) for information on her heart events. She likes Large Fish, so that's nice and simple.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338339.png">
 
@@ -1671,7 +1635,7 @@ About 30 days after your wedding your character will get pregnant as long as you
 
 ## Shipping
 
-The full shipping list can be seen [here](https://fogu.com/hm6/chan7/shippeditems.php). Some of these may be slightly inaccurate because some of it is based on guesswork (for instance, is Lithograph in Mining Items or Miscellaneous?).
+The full shipping list can be seen [here](https://fogu.com/hm6/chan7/shippeditems.php). A huge thank you to the very cool and smart and handsome official RA achievement developer [authorblues](https://retroachievements.org/user/authorblues) for reviewing the particulars of the achievement logic so I could give accurate info.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337456.png">
 
@@ -1683,6 +1647,8 @@ _Ship every animal product_
 This will require you to ship at least one of every animal product. So a Small Chicken Egg, Medium Chicken Egg, Large Chicken Egg, as well as its processed form: Small Mayonnaise, Medium Mayonnaise, Large Mayonnaise, etc. Animals will produce bigger produce as their affection increases, but you can use the Touch Minigame to get Milk and Wool of any size.
 
 Processed produce can be obtained from building a Maker Shed via Gotz and then having the Blacksmith make you Maker machines using Adamantite from the mines. A Small Egg would create a Small Mayonnaise. Duck Eggs create normal Mayonnaise, there is no Duck Mayonnaise in this game, though you'll still need a Small/Medium/Large Duck Egg.
+
+Also, Spa-Boiled Egg is counted under this category. You'll need to unlock one of the Hot Springs by maxing out Flora's affection then throw an egg of any size into the waters.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337457.png">
 
@@ -1724,7 +1690,8 @@ _Ship every wild or purchasable edible item_
 
 * 1 of every item from the Supermarket (Oil, Curry Powder...)
 * All of the seasonal forage items (Bamboo shoots, Wild Grape, grasses...)
-* Relaxtea Leaves (from the Sprite Casino)... probably 
+* Relaxtea Leaves (from the Sprite Casino)
+* Bodigizer/Bodigizer XL and Turbojolt/Turbojolt XL, bought from Van every 3rd and 8th day
 * Spa Boiled Egg (throw an egg into the hot spring once the hot spring is unlocked)
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337459.png">
@@ -1744,10 +1711,8 @@ You will need to ship one of every item in the Mines. Some of them only appear i
 * Mythic Stone (Mine 3, ONLY found once you've found and Blessed all of the Cursed Tools)
 * Lithograph (Mines 2, 3, and 4, on floors ending in 50)
 * Bracelet/Necklace/Earrings/Brooch (found in the entrance to the mine)
-* Dress, Facial Pack, Skin Lotion, Sun Block (found in the entrance to the mine, changes depending on season)*
-* Perfume (found in the entrance to the mine on your 6th or later year)*
-
-*I'm not sure if these five items count towards Mining items or Miscellaneous.
+* Dress, Facial Pack, Skin Lotion, Sun Block (found in the entrance to the mine, changes depending on season)
+* Perfume (found in the entrance to the mine on your 6th or later year)
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337460.png">
 
@@ -1775,12 +1740,8 @@ After this is accomplished, fish in the ocean using your Fishing Rod. I recommen
 _Ship every miscellaneous item_
 </pre></big>
 
-I wish I knew exactly what this consisted of, but I'll have to guess.
-
 * Weed/Stone/Branch that you can find everywhere
-* Lithograph (possibly? see the Mine Item section above)
 * Dog Ball (Yes, you have to put your Dog Ball in the shipping bin. Thomas won't be happy)
-* Perfume/Dress/Facial Pack/Skin Lotion/Sun Block (possibly? see Mine Item above)
 * Witch's present (receive from Witch Princess for various tasks, such as giving her 100 gifts or littering 100 times)
 * [H. Goddess's Present](https://fogu.com/hm6/chan5/lovelystones.php)
 * Wood/Stone/Gold Lumber (obtained from chopping twigs, smacking stones, and paying out 200k to Gotz/Thomas' Winter Request)
@@ -1833,7 +1794,7 @@ I don't believe the Fishing Kings are necessary for this, though I'm not sure. T
 
 Having the Indigo Sprites fish all over the valley is a great way to get the majority of fish for this achievement. However, there are 3 fish that you CANNOT catch on the mainland. You must first raise 900,000,000g (yes, really) to have Thomas offer to sell you the Deserted Island. You can catch the final 3 fish here: Bonito, Tuna, and Sunfish. Tuna and Sunfish can be caught all year long. Bonito cannot be caught in winter.
 
-If you'd like to hunt the fish down one by one, [have a look at UnT's fish location guide.](https://fogu.com/hm6/chan5/fishlist.php)
+If you'd like to hunt the fish down one by one, or you're missing fish beyond Bonito, Tuna and Sunfish, [have a look at UnT's fish location guide.](https://fogu.com/hm6/chan5/fishlist.php)
 
 ## Miscellaneous
 
@@ -1844,7 +1805,9 @@ If you'd like to hunt the fish down one by one, [have a look at UnT's fish locat
 _Have all song records *Must marry a Forget-Me-Not Valley boy [GBA]_
 </pre></big>
 
-TODO
+You can buy records from Jet, the Harvest Sprite salesman in the Sprite Tree. [Here is a list of records.](https://fogu.com/hm6/chan1/spritestation.php)
+
+There are 10 records available at the beginning, 5 after you get married, 5 after your child grows to its second stage, and 5 for having established GBA connectivity. As stated in the achievement **there is some kind of bug where marrying a Mineral Town boy will not unlock the records properly**, including Kai - you must marry one of the Valley boys, so Griffin, Marlin, Rock, Carter, or Gustafa, in order to get this. I am unsure if Skye works. Thanks to the unfortunate RA user Anwonu for documenting this.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338011.png">
 
@@ -1894,11 +1857,13 @@ _Get your Dog to 10 hearts_
 _Get your Horse to 10 hearts_
 </pre></big>
 
-Raising your affection for animals is a painfully slow process because for some reason each heart is 100 LP and talking to them only gives 1 LP. At a rate of 120 days per year... you do the math. Fortunately you can slightly accelerate this by using your Touch Glove. A blue heart is 1 LP, a green heart is 2 LP, and a red heart is 3 LP. I recommend sticking to Green Heart for your wrist's sake. Also, the horse can be stroked, rode and brushed for affection. A score of 3000+ in the brushing game is 2 LP and a score of 7000+ is 3.
+Raising your affection for animals is a painfully slow process because for some reason each heart is 100 LP and talking to them only gives 1 LP. At a rate of 120 days per year... you do the math. Fortunately you can slightly accelerate this by using your Touch Glove. A blue heart is 1 LP, a green heart is 2 LP, and a red heart is 3 LP. I recommend sticking to Green Heart for your wrist's sake. The horse can be touched and additionally brushed for affection. A score of 3000+ in the brushing game is 2 LP and a score of 7000+ is 3. You can also ride it (interact without touch glove on) for an increase in affection once per day.
 
 I believe leaving them outside (in the sun, not bad weather) also raises affection, but I'm not 100% sure about that.
 
-# x) Important information for 100%ing the game
+Your Horse will reach max affection a lot quicker than the Dog and Cat due to being able to brush it and ride it for an additional increase. There is no penalty for letting it rot in the stable after the fact.
+
+# 15) Important information for 100%ing the game
 
 * **Unlock the Goddess as soon as you can and start giving gifts to her.** It doesn't matter if the gifts suck. She has an event that requires 500 gifts given ONCE PER DAY, the equivalent of about 4 years worth of gifts. So... get cracking.
 * **Once you get the Fridge, store 10-20 of every item/crop.** This will make cooking less tedious. You'll need more milk than anything, for various Butter recipes. Make sure to save a few Magic Red Flowers too.
@@ -1907,4 +1872,4 @@ I believe leaving them outside (in the sun, not bad weather) also raises affecti
 * **Use the affection exploit to max out Flora's affection and unlock the Hot Spring ASAP.** It's very useful to exploit Fatigue in this way and you can get multiple sprites from this. Make sure you're in for at least an hour at a time every time you use it because the "Use the Hot Spring 100 times" et al require you to be in for at least an hour at a whack.
 * **Get the barns built and adopt one of each animal immediately so you can start raising their affection for the festivals.** That means Cow, Duck, Chicken and Sheep. Baby animals start with a higher affection level so consider hatching a baby duck and chicken because it's trivial, you just throw an egg in the incubator. Ducks require a Duck Pond to be built. You do not just need them for festivals - you require a small, medium, and large version of each piece of animal produce. You can get a small/medium/large milk and wool from the touch minigame but eggs are purely affection-based.
 * **Your animals CAN AND WILL DIE.** Chickens/ducks die after 5 years, roughly and cows/sheep after 7 years, roughly. Cat/dog/horse does not die. Meaning yes, you do have to probably bother with the touch screen minigames to raise enough affection in time to get prize-winning animals for the "win x festival" achievements, yes it's annoying, I'm sorry.
-* **If you are going to get all of the achievements, it is much faster to get the Rival heart events on the way.** That means delay raising boys to blue heart until you've seen their grey heart rival event, green heart until you've seen their blue heart rival event in year 2, then delay yellow heart until at least year 3 when you can see their Green Heart rival event. Rival heart events will only trigger if they are at that heart OR LOWER so if you, say, get Griffin's yellow heart event then want to go back and see the Muffy/Griffin gray heart event, you'd have to drop Griffin's affection to gray heart. If any boy reaches his orange heart rival event, he will marry the rival a week later, so watch out if there's a Valley boy you want to marry. Skye and the Mineral Town boys do not have rivals.
+* **If you are going to get all of the achievements, it is much faster to get the Rival heart events on the way.** That means delay raising Valley boys to blue heart until you've seen their grey heart rival event, green heart until you've seen their blue heart rival event in year 2, then delay yellow heart until at least year 3 when you can see their Green Heart rival event. Rival heart events will only trigger if they are at that heart OR LOWER so if you, say, get Griffin's yellow heart event then want to go back and see the Muffy/Griffin gray heart event, you'd have to drop Griffin's affection all the way down to gray heart! If any boy reaches his orange heart rival event, he will marry the rival a week later, so watch out if there's a Valley boy you want to marry. Skye and the Mineral Town boys do not have rivals. Also, mind the mention in [Missables](#7-missables) of Nostalgic Songs (have all song records) and possibly some events (such as Family Argument Part 2) being broken if you marry a Mineral Town boy. May not be broken for Skye.
