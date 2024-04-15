@@ -268,7 +268,7 @@ Keira requires you to go to the 255th floor of the 3rd mine every time you want 
 
 Don't 100% this damn ass game please. But if you must, check out [Heart Events](#heart-events).
 
-## Events
+## Random Events
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339003.png">
 
@@ -277,15 +277,15 @@ Don't 100% this damn ass game please. But if you must, check out [Heart Events](
 _Watch Kate and Grant's first argument *You are not married*_
 </pre></big>
 
-There are a variety of these events that are marked as Missable. Typically, the prerequisite for not missing them is marked in their description - as you can see with this example, you need to not be married. Events are usually a matter of being in the right place at the right time with everyone involved at high affection. Using the [cat exploit](https://fogu.com/hm6/chan5/makingfriends.php), you can easily get most people to max affection, with 255 being the max (use the Love Bangle to view their affection).
+There are a variety of these random events that are marked as Missable. Typically, the prerequisite for not missing them is marked in their description - the above example, for instance, requires you to not be married. Events are usually a matter of being in the right place at the right time with everyone involved at high affection. Using the [cat exploit](https://fogu.com/hm6/chan5/makingfriends.php), you can easily get most people to max affection, with 255 being the max (use the Love Bangle to view their affection). More information on cat exploit and alternatives for villagers who hate your cat [is in this part of the guide](#affection-based).
 
 I am not going to list off all of the random events you can see. You can find them [here](https://fogu.com/hm6/chan6/random_events.php) and the ones added for DS Cute specifically [here](https://fogu.com/hm6/chan6/forgirl_events.php). The names of the achievements are the same as the names of the UnT events, so you shouldn't have trouble tracking down which is which.
 
 If you're having trouble getting something to trigger, make sure their affection didn't drop below the threshold, and also try waiting a couple hours.
 
-**There is a timeskip after you have a child** and that is what causes a variety of these to be missable or require you to be married/have a child. Also, there are some that require your child to be at Stage 1, so make sure to trigger them before your child grows older!
+**There is a timeskip after you have a child** and that is what causes a variety of these to be missable or require you to be married/have a child. Also, there are some that require your child to be at Stage 1, so make sure to trigger them before your child grows older. Your child takes about 2 years to grow so you have a decent amount of time.
 
-RA user **Anwonu** reported that they had trouble unlocking Family Argument Part 2 while married to Kai, so if you are married to a Mineral Town boy, be aware of that. **This may also apply to other post-marriage achievements.**
+RA user **Anwonu** reported that they had trouble unlocking Family Argument Part 2 while married to Kai, so if you are married to a Mineral Town boy, be aware of that. This may also apply to other post-marriage achievements we are unaware of.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339011.png">
 
