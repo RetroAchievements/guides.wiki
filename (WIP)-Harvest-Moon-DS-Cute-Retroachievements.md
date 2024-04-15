@@ -1407,6 +1407,8 @@ Most events simply require you to have people at 200 affection or higher, though
 
 Some achievements will say "be here between 8:30 AM and 2:30 PM" and not trigger if you show up right away. Consider waiting until more like 11:30 AM and trying again. Also, I seemed to often only be able to **unlock one event with a given person per day**. Meaning if you have an event with Flora and Darryl then go and try to trigger one with Flora and Carter on the same day it probably won't work until another day has passed.
 
+RA user Anwonu had trouble getting Family Argument 2 to trigger while married to Kai, and there is a concern that this may apply to any Mineral Town boy. So if you're trying to 100%, consider having a save married to a Forget-Me-Not boy for post-marriage events.
+
 ## Heart Events
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338327.png">
