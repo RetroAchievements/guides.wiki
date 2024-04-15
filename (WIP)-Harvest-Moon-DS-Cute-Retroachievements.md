@@ -17,7 +17,7 @@
 
 # 2) Introduction
 
-Harvest Moon DS Cute is the "For Girls" version of Harvest Moon DS - a sort of Pokemon Platinum-esque release that adds new content while fixing some of the most notorious bugs and exploits of the old version. And you can play as a girl! You can only marry men, though, because even the (airquotes) "best friends" system was famously patched out due to homophobic censorship. Ah, 2008. You Stardew Valley kids have it good.
+**Harvest Moon DS Cute** is the "For Girls" version of **Harvest Moon DS** - a sort of Pokemon Platinum-esque release that adds new content while fixing some of the most notorious bugs and exploits of the old version. And you can play as a girl! You can only marry men, though, because even the (airquotes) "best friends" system was famously patched out due to homophobic censorship. Ah, 2008. You Stardew Valley kids have it good.
 
 That said, there is [a patch to replace your sprite with the male player](https://www.romhacking.net/hacks/3781/) that has been added to RA patches. I haven't tested it but if you'd prefer to woo boys as a boy, try it out! Thanks to dev **kiwipatches** for checking the memory values.
 
@@ -53,15 +53,22 @@ TODO: test Bizhawk
 # 4) THIS GAME IS UNSTABLE IF RAN FOR TOO LONG
 Though not as buggy as Harvest Moon DS, Harvest Moon DS Cute is not the paragon of stability.
 
-The game seems particularly unstable inside the Harvest Sprite Tree and its casino back room. This has been known for years, even on original hardware. RA user **Orph** noted that leaving the game running too long while using fast forward to buy cards in the Tree can cause it to crash, and this tracks with my experience. Even 20 minutes of FFWD in the Tree can cause this!
+The game seems particularly unstable inside the Harvest Sprite Tree and its casino back room. This has been known for years, even on original hardware. RA user **Orph** noted that leaving the game running too long while using fast forward to buy cards in the Tree can cause it to crash, and this tracks with my experience.
 
-You probably want to do card buying sprees or gambling in spurts instead of all at once just to be safe. Stop every 5-10 minutes to go and save. I've seen advice not to save your game in the sprite tree as well, so try saving just outside periodically instead.
+As little as 20 minutes on fast forward in the sprite tree can cause this and crashes can happen on a delay e.g. the next morning. If you want to be totally safe, reload the ROM into Retroarch if you've just finished a long stint in the sprite tree and saved your game.
 
-**You're probably safe as long as you don't spend too much time inside the Harvest Sprite tree, and brief visits to buy a few things or hire sprites should be fine.** I've been able to spend hours in other areas, including the mines, without issue. Though I have had my cow and sheep sprites start to glitch out (harmlessly) if I spend too much time in the barn.
+That said, **you're probably safe as long as you don't spend too much time inside the Harvest Sprite tree, and brief visits to buy a few things or hire sprites should be fine.** I've been able to spend hours in other areas, including the mines, without issue. Though I have had my cow and sheep sprites start to glitch out (harmlessly) if I spend too much time in the barn.
 
-I've had it crash the next ingame morning after doing a bunch of turbo card buying the day before - crashes can happen on a delay, it seems. It even crashed my entire emulator once. So if you want to be totally safe, reload the ROM into Retroarch if you've just finished a long stint in the sprite tree and saved your game. Why does this happen? Why does it seem centered around the Sprite Tree? No idea, could be a memory leak. As long as you get in the habit of saving frequently during long fast-forward sessions, you should be fine. I recommend saving fairly frequently outside of that just because this is a game that rewards being able to easily hop back a day in your progress.
+Why does this happen? Why does it seem centered around the Sprite Tree? No idea, could be a memory leak. I recommend saving fairly frequently outside of that just because this is a game that rewards being able to easily hop back a day in your progress.
 
 _**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "ROUTE SPLIT" WITH MULTIPLE SAVE FILES (e.g. marrying a different bachelor for the 3 marriage achievements) THEN COPY YOUR EMULATOR'S SAVE FILES, DO NOT USE THE INGAME SAVE SLOTS FOR MULTIPLE SAVES. You know how video games tell you "don't turn the game off while saving"? That's because the game deletes your save before it writes a new one. And I had this very game freeze mid-save once, wiping the save in that slot. However, because I alternated save slots, I had another save, and only lost a day of progress. It could've been worse. A LOT worse. Don't let that be you.
+
+## Other instability concerns
+
+* The game is known to lock up during the Oven category of the Cooking Contest, so you'll have to skip it. This takes place on Year 4 and any year with the Oven Contest thereafter (there are 6 themes and they recycle in order, so the next one would be Year 10).
+* Hitting the Start button during the brief moment of time talking to a villager before they change their facial expression from default to something else, or when there is a brief flash of purple on the bottom screen, may cause the game to lock up and freeze. Thanks Anna_Lynn on the UnT forums for documenting this.
+* I've heard of rare instability/freezing during the rival marriage events, but not experienced any personally. Consider saving before you trigger the Orange Heart event and keeping that save until the wedding proceeds normally.
+* In general, consider backing up your save at the start of every year, both as a safety measure and to have a useful rollback point for missables.
 
 # 5) Important starting info
 * On Retroarch, **pressing F11** will hide your mouse cursor and lock it to the DS screen. Useful if you're having trouble with your mouse cursor being offset from your touch cursor.
@@ -71,7 +78,7 @@ _**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "RO
 * **Get accustomed to the fast forward button** and be shameless about using it.
 * **Do not throw things on the ground.** Throw them in the shipping bin. Throwing things on the ground makes villagers like you less. Yes, even weeds.
 * **You can give multiple gifts per day... but they must be given one at a time.** Even though you can give someone a stack of 50 apples they will only receive the equivalent affection increase of 1 apple. You have to split the stack and mete them out one at a time.
-* **Splitting stacks is a pain.** You have to "tap lightly" with your stylus (yes, the inventory management is entirely touch-based, no, there's no way around this) which means tapping it for a fraction of a second... which is much easier to do on real hardware. The only solution I figured out was to tap rapidly with two fingers sideways on my left click button until I finally got a brief enough click. Once you have a cabinet or refrigerator from upgrading your house and using TV Shopping, splitting stacks becomes much easier.
+* **Splitting stacks is a pain.** You have to "tap lightly" with your stylus (yes, the inventory management is entirely touch-based, no, there's no way around this) which means tapping it for a fraction of a second... much easier to do on real hardware. The only solution I figured out was to tap rapidly with two fingers sideways on my left mouse button until I finally got a brief enough click. Tapping at the very end of my left mouse button can sometimes produce a briefer click, as well. Once you have a cabinet or refrigerator from upgrading your house and using TV Shopping, splitting stacks becomes much easier.
 * **Abuse the Casino's unlocks ASAP.** It will be unlocked automatically after about a week ingame. [Go here](https://fogu.com/hm6/chan3/sprites/index.php) and look under "Brown shop and Casino" to find the casino sprites by examining various parts of the map. Once you've filled them out, buy some medals, play whichever of the games you prefer (Poker is fastest), then abuse the High/Low game to get high amounts of medals. Do this until you can buy the Love Bangle, Truth Bangle and Teleport Stone, which will respectively let you view love points, view your stamina/fatigue, and _**LET YOU TELEPORT ANYWHERE ON THE MAP INSTANTLY**_. These are all intensely useful, but that last one is your best friend.
 * **Buildings can collapse and are more likely to do so depending on their material.** Animals in a collapsed building WILL die. That Fodder shed may be very inexpensive, but I wouldn't recommend it. Lumber is a bit better. Material Stone is a solid choice - though it still has a slim chance to break, Golden Lumber is too prohibitively expensive. It is advised to save the day before a typhoon/snowstorm in case something collapses.
 
@@ -706,6 +713,8 @@ The Harvest Sprites are divided into 10 teams. Many of their unlock conditions a
 
 ***
 
+## Red Sprites
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337465.png">
 
 <big><pre>
@@ -746,6 +755,8 @@ Thank you to RA user **Orph** for documenting this exploit!
 
 ***
 
+## Orange Sprites
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337466.png">
 
 <big><pre>
@@ -771,6 +782,8 @@ The Orange Team are some of the easiest sprites in the game to unlock, requiring
 |**Hard**|Fen|Find the Cursed Hammer in the 3rd mine then have it blessed by the Church.|
 
 ***
+
+## Yellow Sprites
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337467.png">
 
@@ -798,6 +811,8 @@ The Yellow Team governs Brushing & Petting your animals, and most tasks require 
 
 ***
 
+## Green Sprites
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337468.png">
 
 <big><pre>
@@ -823,6 +838,8 @@ The Green Team manages harvesting your crops. Most of their sprites are extremel
 |**Hard**|Matthew|Find the Cursed Sickle in the 3rd Mine then have it blessed by the church.|
 
 ***
+
+## Blue Sprites
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337469.png">
 
@@ -849,6 +866,8 @@ The Watering Team waters your crops, and I wish I could say they were less of a 
 |**Hard**|Owen|Water a secret square somewhere in the Valley.|
 
 ***
+
+## Indigo Sprites
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337470.png">
 
@@ -879,6 +898,8 @@ A reminder you can unlock the fishing rod by visiting Galen, living in the house
 |**Hard**|Reese|Cast your fishing line into the second Hot Spring next to the Goddess Pond. This Spring unlocks after you use the first Spring at least 100 times for at least 1 ingame hour at a time.|
 
 ***
+
+## Purple Sprites
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337471.png">
 
@@ -909,6 +930,8 @@ I guess you _could_ passively get them over time using them for their intended p
 |**Unreasonable**|Sacci|Use the second Hot Spring 500 times, for at least 1 hour at a time.|
 
 ***
+
+## Brown Sprites
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337472.png">
 
@@ -930,6 +953,8 @@ The members of the Casino Team work to staff the Sprite Tree and the casino insi
 |**Trivial**|Hops|Examine the water well next to the Blue Bar to unlock Hops, who works the Poker table at the Casino.|
 
 ***
+
+## Black Sprites
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337473.png">
 
@@ -952,19 +977,17 @@ The Sprite Station sprites manage the various TV stations you can watch using yo
 |**Trivial**|Neptune|Neptune is available from the beginning of the game and has some little tutorials you can go through if you need help with the basic mechanics.|
 |_**Unreasonable**_|Pluto|Much like the dwarf planet he is based on, Pluto should have been excluded from this group. But instead, the developers decided to hate us very much. Pluto is the worst sprite to unlock in the game, as he requires you to ship 100,000 of a single item **that you have produced on your farm**, meaning crops, flowers, tree fruit, milk, eggs, or wool. In fact, Pluto deserves his own section.|
 
-## Pluto Strategies
+## Pluto Strategy 1: The Yams
 
-Yams. Dear god, Yams.
+Do you want to do this legit? If so, yams. Dear god, Yams. (If not, scroll past this part.)
 
 ![A pixel art yam.](https://i.imgur.com/7KezbYI.png)
 
 You may grow them during the Fall, and grow them in your basement(s) in other seasons. Really, you could do this with any crop that regrows in 2 days, but Yams are the most optimal because of one reason: the secret fast-growing field behind the Waterfall that you unlock with the sword from the bottom of the 2nd Mine speeds up grow time for crops. Doesn't speed up regrow time, though - pineapples might grow in a fraction of the time but still take 5 days to regrow regardless... Except for Yams! For some reason they only take 1 day to regrow on the secret field, meaning that they can be harvested every single day of Fall once they're fully grown.
 
-I recommend leveling up Yams as well using the waterfall field's fast growth and the Maker Machines. Once you have them to a level you're satisfied with (you can calculate crop prices based on levels using [this calculator](https://fogu.com/hm6/chan8/croplevels.php), at least level 10 or 11 is good to start making some broken money) you can start making BIG money and it's a good investment of your time considering you need 900 million gold for a particular unlockable. You don't have to replant the entire field when you level up your crops, just keep rotating sections of it.
+I recommend leveling up Yams as well using the waterfall field's fast growth and the Maker Machines. Once you have them to a level you're satisfied with (you can calculate crop prices based on levels using [this calculator](https://fogu.com/hm6/chan8/croplevels.php)) you can start making BIG money and it's a good investment of your time considering you need 900 million gold for a particular unlockable. You don't have to replant the entire field when you level up your crops, just keep rotating sections of it.
 
 (How do you level up crops? Plant multiple of the same level of seed on top of each other. For example, sprinkling 2 bags of Level 2 seeds might create some Level 3 crops. Then you put the Level 3 crops in the seed maker, and... et cetera.)
-
-I wish I could say there was an easier strategy than this, but no. It's really just "imagine a yam growing, forever."
 
 Here are my crop layouts that I've used, though I'm sure you can think of some more optimal ones. I just wanted to make something that wouldn't take too much time to navigate.
 
@@ -977,6 +1000,18 @@ This allows for 53 yams per harvest. With 3 basements this is 159 per 2 days or 
 This is 78 yams per harvest. Assuming an optimal daily harvest this is roughly 2000 yams every year, which helps shave off some of the aforementioned time.
 
 You can also grow yams outdoors in the Fall with or without the assistance of Harvest Sprites, though they can either water or harvest, not both. Basements and the waterfall field benefit from being able to harvest indoors. Because watering can be expedited with a higher level watering can, you'll probably want to have your sprites work on harvesting if you go this route.
+
+## Pluto Strategy 2: The Van Exploit
+
+Thanks to the Ushi no Tane forums, we know of a way to accelerate this process significantly. It's still really annoying, but it helps a lot.
+
+Van is the merchant who sells on the 2nd floor of the Inn every 3rd and 8th day of the month (3rd, 8th, 13th, 18th, 23rd, 28th). He opens his shop after 10 AM. He also BUYS items from you. And herein lies our exploit.
+
+**Any items you try to sell to Van then back out of selling will count towards your total shipped items**. So offer to sell him a stack of 99 yams or whatever but cancel out, and your shipped yams will increment by 99.
+
+That means for 100,000 shipped items you'll need to offer to sell him things and then refuse a little over 1000 times, because stacks cap out at 99. You may consider fast forward for this, but you'll inevitably sell some of them on accident, so consider bringing a bunch of different stacks of whatever you've chosen as your item of choice. (I still recommend yams due to how fast they grow.) Again, remember that only crops, flowers, tree fruit, milk, eggs, or wool count.
+
+Once your shipped total reaches 100,000, you'll have to throw another one of those items in the shipping bin, at which point you should be congratulated by the Goddess. If Pluto doesn't unlock, go to bed and throw another one in. At that point, he should show up.
 
 ***
     
@@ -1117,14 +1152,7 @@ Another "show up" event with a twist. It's a potluck, and you have to bring some
 _Win the Sheep Festival_
 </pre></big>
 
-Enter a sheep with a high number of hearts. It will need to be about 8-10 hearts. **It MUST have its wool intact and not be shorn in order to be entered** so don't shear it beforehand!
-
-Things you can do to raise a Sheep's affection:
-* Leave it outside every day in Spring/Summer/Fall, except for inclement weather. For cows and sheep, they need fully-grown grass to graze on. They cannot graze on grass in winter. Pen it in so it does not get attacked by wild dogs. Feed it when it is indoors.
-* Pet it with the Touch Glove. Try to get a Green Heart.
-* Talk to it. THIS IS SEPARATE FROM PETTING IT WITH THE TOUCH GLOVE, YOU WILL HAVE TO HIT THE A BUTTON AFTER YOU FINISH PETTING IT.
-* Brush it. Try to get a score of over 3000 if not over 7000. The threshold for +2 affection is 3000 and the threshold for +3 is 7000. 7000 is difficult to get with a shorn sheep, though.
-* Shear it. Shearing increases affection. If you are using the Touch Glove you can shear it in parts, up to 6 pieces of wool for a single sheep, and this seems to increase affection every single shearing.
+Have a prize-winning Sheep - your sheep will need to be something like 10 hearts (max) to win. SHEEP MUST NOT BE SHORN IN ORDER TO BE ENTERED - THEY MUST HAVE THEIR FULL WOOL. See the Animal Festival Strats section for tips on raising affection.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337663.png">
 
@@ -1185,6 +1213,27 @@ _Enjoy some festive Buckwheat Noodles on New Years Eve_
 </pre></big>
 
 Visit the beach at night to eat some noodles. Make sure you save the Buckwheat Flour as it is used in a few recipes.
+
+## Animal Festival Strats
+
+You need 10 hearts to ensure a win.
+
+I've heard it said that 8-9 hearts can win, but I had a 10 heart cow take a *minor* affection decrease shortly before the contest (missed a day of feeding due to bad weather), knocking it just below the threshold for 10 hearts, and it lost. So now I highly recommend you make sure an animal is 10 hearts before you enter it.
+
+Animals have limited lifespans. Birds will die after about 5 years and cows/sheep after about 7. Because the developers thought that it was a good idea to make every heart for animals be 100 FP and every action raises only about 1-3 FP, it should take you 2-3 years of daily brushing/petting/feeding and sunlight exposure where possible to get them to max affection as long as you're using the touch glove. Yes, the minigame is annoying, but you probably need to bother with it to guarantee you max out the affection in the animal's lifespan, sorry. Milking and shearing seem to also increase affection.
+
+After your animal reaches 10 hearts, stop having it outside. Wild dogs can occasionally aggravate them and even if they're penned in, it can happen seemingly at random. It seems that the max love points is exactly where 10 hearts is, so losing even a single point knocks them down to 9 hearts. Keeping them in the barn/coop means their affection will never drop from these unpredictable circumstances. You can stop using the touch glove at this point, just normal talking/brushing/feeding should be enough.
+
+Make sure you start saving every night the week before an animal contest you're going to enter so if you get a forecast of severe weather that will prevent you from feeding your animals you can reload.
+
+So, here is what you need to do to raise the affection of your animals:
+
+* Leave them outside every day in sunny weather. Birds are resourceful and will eat bugs or something if they're left outside for a few hours, but for cows and sheep, they need a square of fully-grown grass to graze on. They cannot graze on grass in winter, so I leave them indoors, but you can leave birds out as long as they're not snowing. Feed your animals when they're indoors. If you want to check if an animal has been fed by being left outside for long enough you can tap their icon on the bottom screen to see if there's a food icon to the right of their name.
+* If you leave them out overnight, pen them in so they do not get attacked or barked at by wild dogs. If your dog is outside then keep it penned in a separate section so it does not bark at the wild dogs near your animals and startle them.
+* Pet them with the Touch Glove. Try to get a Green Heart (2 FP). You can go for Red Heart (3 FP) but it's going to strain your wrist.
+* For cows and sheep, talk to them. THIS IS SEPARATE FROM PETTING THEM WITH THE TOUCH GLOVE, YOU WILL HAVE TO HIT THE A BUTTON AFTER YOU FINISH PETTING THEM.
+* For cows and sheep, brush them with the Touch Glove. Try to get a score of over 3000 if not over 7000. The threshold for +2 affection is 3000 and the threshold for +3 is 7000. 7000 is difficult to get with a shorn sheep, though.
+* For cows and sheep, shear or milk them. Both of these seem to increase affection and shearing multiple times seems to increase affection for each shear.
 
 # 12) Casino and Minigame-Related Achievements
 
