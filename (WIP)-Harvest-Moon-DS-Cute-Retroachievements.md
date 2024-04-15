@@ -69,6 +69,7 @@ _**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "RO
 * Hitting the Start button during the brief moment of time talking to a villager before they change their facial expression from default to something else, or when there is a brief flash of purple on the bottom screen, may cause the game to lock up and freeze. Thanks Anna_Lynn on the UnT forums for documenting this.
 * I've heard of rare instability/freezing during the rival marriage events, but not experienced any personally. Consider saving before you trigger the Orange Heart event and keeping that save until the wedding proceeds normally.
 * In general, consider backing up your save at the start of every year, both as a safety measure and to have a useful rollback point for missables.
+* I have heard of people having instability when hitting a billion gold (1,000,000,000g) but I'm not sure if that was limited to the first game. Perhaps exercise caution when you're near that number?
 
 # 5) Important starting info
 * On Retroarch, **pressing F11** will hide your mouse cursor and lock it to the DS screen. Useful if you're having trouble with your mouse cursor being offset from your touch cursor.
