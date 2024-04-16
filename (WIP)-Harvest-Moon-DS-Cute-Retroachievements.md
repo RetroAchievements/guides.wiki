@@ -1815,7 +1815,7 @@ You'll need to have your fishing rod upgraded to Blessed or higher to catch thes
 _Catch all 52 fish and items_
 </pre></big>
 
-I don't believe the Fishing Kings are necessary for this, though I'm not sure. There are 52 different types of fish you can catch - even if they're all lumped into Small/Medium/Large fish, when you catch a fish, it will say "I caught a Sardine!" or whatever, and that's what this is referring to. You can view how many fish you've caught on the bottom stats screen by tapping the fish icon.
+The Fishing Kings are not necessary for this. There are 52 different types of fish you can catch - even if they're all lumped into Small/Medium/Large fish, when you catch a fish, it will say "I caught a Sardine!" or whatever, and that's what this is referring to. You can view how many fish you've caught on the bottom stats screen by tapping the fish icon.
 
 Having the Indigo Sprites fish all over the valley is a great way to get the majority of fish for this achievement. However, there are 3 fish that you CANNOT catch on the mainland. You must first raise 900,000,000g (yes, really) to have Thomas offer to sell you the Deserted Island. You can catch the final 3 fish here: Bonito, Tuna, and Sunfish. Tuna and Sunfish can be caught all year long. Bonito cannot be caught in winter.
 
