@@ -73,6 +73,7 @@ _**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "RO
 
 # 5) Important starting info
 * On Retroarch, **pressing F11** will hide your mouse cursor and lock it to the DS screen. Useful if you're having trouble with your mouse cursor being offset from your touch cursor.
+* **There is an ingame set of tutorials** that can be accessed by using Sprite Channel 8 on your bottom screen.
 * **Time does not pass indoors.** Use this for menu and inventory management.
 * **You can tap various icons on your farm info page** including your head, your animals, your shipped items, etc to view detailed breakdowns.
 * **Save every night.** You can abuse this to avoid undesirable weather. If you wake up in the morning and the weather forecast for the next day is a typhoon and you don't feel like dealing with that, reload.
