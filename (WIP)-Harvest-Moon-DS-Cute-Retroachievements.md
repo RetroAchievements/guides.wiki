@@ -125,7 +125,14 @@ How do you upgrade your tools in the first place? You'll need to reach that leve
 
 You can get metals by unlocking the first mine (go into the mine when no one is there, use the Teleport Stone to go there first thing in the morning or wait until after 9 PM) and digging around. [More information including mining inventories here,](https://fogu.com/hm6/chan5/mining.php) but in short, dig with your hoe until you find stairs, then once you're at a level you're satisfied with, break rocks with your hammer. At floor 6 or below all the metals should be available in the rocks. Consider getting, in addition to at least one Copper, Silver and Gold, six Mystrile - one for each of your tools.
 
-## The Mine Achievements Are Missable
+## All Of The Mine Achievements Are Missable
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337453.png">
+
+<big><pre>
+[999 Cute Floors of Death (25)](https://retroachievements.org/achievement/303766)
+_Unlock the 4th mine_
+</pre></big>
 
 Why are they marked as missable? I believe there's something where the mines cannot be unlocked after you get married, so make sure you **unlock all four of them** before you get married. Read UnT's guide [here](https://fogu.com/hm6/chan5/mining.php) on how to unlock the mines, but in short:
 
@@ -170,7 +177,7 @@ _Ship every fish item_
 
 All of these require you to have a Blessed or higher rod, as stated above, which means that you'll have to unlock the 3rd mine before you get married.
 
-Also, the Bottled Message only appears in Spring and requires you to get Leia to Yellow Heart or higher, so **you'll have to do that before you get married.** Leia is a mermaid in Daryll's basement, so you'll have to raise his friendship high before you can meet her (you can easily do this by showing him your cat 200 times). After that, give her a Large Fish every day til she's "Yellow Heart" (she does not have a visible heart indicator, use your Love Bangle, she needs to be 40000+ Love Points) and the Bottled Message will appear in the Spring fishing drop pool. You don't need to see the event for Bottled Message to show up - in fact, having one in your inventory is what triggers the event in the first place.
+Also, one of the items for "Ship every fish item" and "Catch all 52 fish and items", **Bottled Message**, only appears in Spring and requires you to get Leia to Yellow Heart or higher, so **you'll have to do that before you get married.** Leia is a mermaid in Daryll's basement, so you'll have to raise his friendship high before you can meet her (you can easily do this by showing him your cat 200 times). After that, give her a Large Fish every day til she's "Yellow Heart" (she does not have a visible heart indicator, use your Love Bangle, she needs to be 40000+ Love Points) and the Bottled Message will appear in the Spring fishing drop pool. You don't need to see the event for Bottled Message to show up - in fact, having one in your inventory is what triggers the event in the first place.
 
 **Bottled Message tip**: If your fishing rod is upgraded to Blessed, try fishing without your rod as charged up as it could be. For some reason I couldn't get this thing to show up unless I charged my fishing rod to Mystrile level only (the little angry vein appears on your farmer but they don't start glowing).
 
@@ -274,7 +281,7 @@ There are a variety of these random events that are marked as Missable. Typicall
 _Watch Nami apologize to Ruby at the Inn *Nami and Gustafa are married*_
 </pre></big>
 
-Some random events require you to **not be married to a certain person**. As I said before, if Gustafa is married to you, you obviously can't trigger a random event where Nami and Gustafa are married. If you are an idiot and want to 100% the game then you will need to copy your save files.
+Some random events require you to **not be married to a certain person**. As I said before, if Gustafa is married to you, you obviously can't trigger a random event where Nami and Gustafa are married. If you are an idiot and want to 100% the game then you will need to copy your save files. There is also an event that requires you to be married to Marlin - I think this is the only one requiring a certain bachelor be married to you.
 
 ## Nina
 
@@ -290,6 +297,10 @@ Nina DIES after you have a kid so you have to befriend her before that.
 :'(
 
 You can befriend her easily, as with most villagers, by showing her your cat 255 times.
+
+***
+
+That should cover all of the missables. Let's talk about the rest of the achievements.
 
 # 8) Buying and Buildings-Related Achievements
 
@@ -317,6 +328,36 @@ _Buy the Large Rucksack_
 </pre></big>
 
 The Rucksack upgrades are very simple. Buy them from the Supermarket. The Large rucksack upgrades after you buy the Medium rucksack. Buy them ASAP as more inventory space is always welcome.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337425.png">
+
+<big><pre>
+[Embellishing the Interior (10)](https://retroachievements.org/achievement/303739)
+_Buy all the furniture_
+</pre></big>
+
+In order to do this, you'll have to buy everything from the TV Shopping Catalogue (sprite channel 2, unlocked by buying items from the Supermarket for at least 10 separate days, doesn't have to be consecutive). You will need to upgrade your house fully for this. You will also need to buy the TV and DVD Player from Van.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337426.png">
+
+<big><pre>
+[Do I Look DS Cute? (10)](https://retroachievements.org/achievement/303740)
+_Buy all the outfits [Except Bamboo forest]_
+</pre></big>
+
+Outfits, bought from May's Tailoring via the phone in your house, are unlocked according to your Farm Degree. Because the RA dev is merciful, you only have to worry about getting to Farm Chief (20,000 points) which unlocks all but one outfit.
+
+What the hell is the Farm Degree? Well, when you tap your head on the bottom screen status display, you'll see a title. It probably says something like "Apprentice level 5" or "Learner level 2". This title is determined by how many Farm Degree points you have. This is an invisible score, though when you're playing the game on Retroachievements, you can see your Farm Points by [going to the RA game page](https://retroachievements.org/game/12198) and scrolling down to the "Recent Players" section.
+
+You can see the list of Farm Degrees and how to increase your points [by clicking here](https://fogu.com/hm6/chan1/farmdegree.php) and the list of outfits [by clicking here](https://fogu.com/hm6/forgirl_house.php).
+
+As outlined in the first link, your Farm Degree goes up over time from various tasks. Everything from getting pregnant to making Spa Boiled Eggs contributes. **I ultimately wouldn't worry too much about this until you've done everything else you want to unlock in the game,** since it's something that increases passively and I had no problem getting it through normal play while unlocking other things.
+
+That said, some of the ways you can spam points if you find yourself coming up short:
+
+* Throwing an item into a Maker machine, INCLUDING THE CANNERY - you can throw just about anything in there including Weeds and Stumps! It seems to only count stacks as 1 point, so you'd have to mete the stack out and put items in one by one if you're desperate for points. Otherwise, throwing your daily garbage in there is a good way to get points here and there.
+* Using the bathroom in your house (Ushi no Tane says this but I don't know if they mean the toilet or the bath...)
+* Every time you buy an item, such as from a Valley shop or the Telephone shop - you can probably get a bunch of points just by buying 1 Flour from Karen over and over with the turbo button.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337427.png">
 
@@ -355,36 +396,6 @@ _Build all three levels of the basement_
 </pre></big>
 
 The Basements are extremely expensive but very worth it. Using **Suns** from the 3rd Mine (Gotz gives you one for free when each basement is built, too), you can control the climate and plant crops of a certain season there no matter what season it is outside. Underground Greenhouse, basically. While it's tempting to build these out of Lumber, if one Basement collapses then all the Basements below it will collapse, so you should probably use Material Stone. Combined with the Maker Machine, this is a good way to level up crops and break the money system.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337425.png">
-
-<big><pre>
-[Embellishing the Interior (10)](https://retroachievements.org/achievement/303739)
-_Buy all the furniture_
-</pre></big>
-
-In order to do this, you'll have to buy everything from the TV Shopping Catalogue (sprite channel 2, unlocked by buying items from the Supermarket for at least 10 separate days, doesn't have to be consecutive). You will need to upgrade your house fully for this. You will also need to buy the TV and DVD Player from Van.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337426.png">
-
-<big><pre>
-[Do I Look DS Cute? (10)](https://retroachievements.org/achievement/303740)
-_Buy all the outfits [Except Bamboo forest]_
-</pre></big>
-
-Outfits, bought from May's Tailoring via the phone in your house, are unlocked according to your Farm Degree. Because the RA dev is merciful, you only have to worry about getting to Farm Chief (20,000 points).
-
-What the hell is the Farm Degree? Well, when you tap your head on the bottom screen status display, you'll see a title. It probably says something like "Apprentice level 5" or "Learner level 2". This title is determined by how many Farm Degree points you have. This is an invisible score, though when you're playing the game on Retroachievements, you can see your Farm Points by [going to the RA game page](https://retroachievements.org/game/12198) and scrolling down to the "Recent Players" section.
-
-You can see the list of Farm Degrees and how to increase your points [by clicking here](https://fogu.com/hm6/chan1/farmdegree.php) and the list of outfits [by clicking here](https://fogu.com/hm6/forgirl_house.php).
-
-As outlined in the first link, your Farm Degree goes up over time from various tasks. Everything from getting pregnant to making Spa Boiled Eggs contributes. I ultimately wouldn't worry too much about this until you've done everything else you want to unlock in the game, since it's something that increases passively and I had no problem getting it through normal play while unlocking other things.
-
-That said, some of the ways you can spam points:
-
-* Throwing an item into a Maker machine, INCLUDING THE CANNERY - you can throw just about anything in there including Weeds and Stumps! It seems to only count stacks as 1 point, so you'd have to mete the stack out and put items in one by one if you're desperate for points. Otherwise, throwing your daily garbage in there is a good way to get points here and there.
-* Using the bathroom in your house (Ushi no Tane says this but I don't know if they mean the toilet or the bath...)
-* Every time you buy an item, such as from a Valley shop or the Telephone shop - you can probably get a bunch of points just by buying 1 Flour from Karen over and over with the turbo button.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337436.png">
 
@@ -485,7 +496,7 @@ Visit Galen's home between 12 and 2 PM on a Saturday to receive this event. Make
 _Get your first Mystrile tool_
 </pre></big>
 
-Using the information outlined in the Missables section, upgrade a single tool to Mystrile.
+Keeping in mind the information outlined in [this part of the Missables section](#tool-upgrades), upgrade a single tool to Mystrile.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335731.png">
 
@@ -494,7 +505,7 @@ Using the information outlined in the Missables section, upgrade a single tool t
 _Upgrade all your tools to the Mystrile tier_
 </pre></big>
 
-Upgrade all your tools. Make sure you upgrade at least one through Copper-Silver-Gold. If you're having trouble getting certain tools high enough (like the Sickle or Fishing Rod), you can go inside and stare at a wall and use the tool over and over, then drink a Bodigizer XL (if you have enough money) and do it again. Leveling your Hoe, Hammer and Watering Can should be simple through regular play.
+Upgrade all your tools. Make sure you upgrade at least one through Copper-Silver-Gold for the missables. If you're having trouble getting certain tools high enough (like the Sickle or Fishing Rod), you can go inside and stare at a wall and use the tool over and over, then drink a Bodigizer XL (if you have enough money) and do it again. Leveling your Hoe, Hammer and Watering Can should be simple through regular play and the Fishing Rod is probably the most tedious.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337423.png">
 
@@ -505,7 +516,7 @@ _Get the legendary sword from the second mine_
 
 For info on descending the mines, [see this guide by UnT.](https://fogu.com/hm6/chan5/mine_descent.php) TLDR: bring Bodigizer XLs (bought from Van on the 3rd and 8th) and be prepared to savescum.
 
-Once your tools are **all fully upgraded to Mystrile including the Fishing Rod**, you can set about getting to the bottom of the Second Mine. That mine is unlocked after you reach the bottom of the First Mine and, again, go into the Mine Entrance while Carter and Flora aren't there (so very early in the morning or very late at night). You can unlock the Second Mine before fully upgrading your tools but you won't get the sword at the bottom without them.
+Once your tools are **all fully upgraded to Mystrile including the Fishing Rod**, you can set about getting to the bottom of the Second Mine. That mine is unlocked after you reach the bottom of the First Mine and, again, go into the Mine Entrance while Carter and Flora aren't there (so very early in the morning or very late at night). You can unlock the Second Mine before fully upgrading your tools but you can't get the sword at the bottom of the Second Mine without doing so.
 
 At the very bottom of the second mine (floor 255), clear all of the enemies, and then the rock blocking the exit should disappear. You can now get the Sword. It takes a lot of stamina but oh my god, it's a sword! It'll do a lot of damage to enemies and it can be used to destroy the big rocks surrounding the cave behind the waterfall to the left of Carter's tent, which hides a secret field that makes crops grow super fast. **You have to press the A button next to these rocks with the sword equipped, just swinging it like a tool will not work.**
     
@@ -527,7 +538,7 @@ Read [this guide on cursed tool locations](https://fogu.com/hm6/chan2/alltools.p
 _Find all the cursed tools in the 3rd Mine_
 </pre></big>
 
-Pretty simple... on paper. In practice, you can spend 20+ minutes savescumming for a single tool even when they're supposed to be on that floor. I spread it out by only getting one or two tools a day.
+Pretty simple... on paper. In practice, you can spend 20+ minutes savescumming for a single tool even when they're supposed to be on that floor. I spread it out by only getting one or two tools per ingame day.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337256.png">
 
@@ -601,16 +612,7 @@ You will need to kill at least one of each of these:
 * Dark Cow
 * Dark Hero
 
-The spawn locations for these depend on where you are (with some of the harder monsters not spawning in the earlier mines), but all can be found in the 4th mine. [See here](https://fogu.com/hm6/chan5/mining.php) for more information.
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337448.png">
-
-<big><pre>
-[Infinity Stones (10)](https://retroachievements.org/achievement/303767)
-_Find all the wonderful stones in the 4th mine and ask for the Goddess Gift_
-</pre></big>
-
-[See here for more information.](https://fogu.com/hm6/chan5/lovelystones.php)
+The spawn locations for these depend on where you are (with some of the harder monsters not spawning in the earlier mines), but all should be found in the 4th mine. [See here](https://fogu.com/hm6/chan5/mining.php) for more information.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337445.png">
 
@@ -633,7 +635,7 @@ _Unlock the 3rd mine_
 _Unlock the 4th mine_
 </pre></big>
 
-Each of these is quite simple. You have to enter the mine entrance once you've reached the bottom of the prior mine - floors 10, 255, 999 respectively. You will get a notification from Guts/The Goddess once you reach the bottom. **Make sure you do this before you get married.**
+Each of these are quite simple. You have to enter the mine entrance WHILE IT IS EMPTY (so, Carter and Flora aren't there - a good way to accomplish this is to use the Teleport Stone to go there right at 6 in the morning) once you've reached the bottom of the prior mine - floors 10, 255, 999 respectively. Carter will ask you to break out the wall and unlock the next mine. You will get a notification from Guts/The Goddess once you reach the bottom of each mine. **Make sure you unlock all 4 mines before you get married** because for some reason they won't unlock after that.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337454.png">
 
@@ -642,13 +644,32 @@ Each of these is quite simple. You have to enter the mine entrance once you've r
 _Reach the bottom of the 4th mine_
 </pre></big>
 
+You do not have to do this before getting married - you only have to worry about _unlocking_ the 4th Mine before your marriage, not completing it.
+
 [Here's a guide from UnT on descending the mines.](https://fogu.com/hm6/chan5/mine_descent.php) There is no practical reward for doing this aside from the Goddess clapping for you and, of course, this achievement.
 
 You're going to want a LOT of Bodigizer XLs. And save. A lot. Even if you're doing well, it's possible for a floor to glitch and there not to be a viable way down! This rarely happens, but is worth keeping in mind.
 
+Consider trying to get the Wonderful Stones while you're down there.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337448.png">
+
+<big><pre>
+[Infinity Stones (10)](https://retroachievements.org/achievement/303767)
+_Find all the wonderful stones in the 4th mine and ask for the Goddess Gift_
+</pre></big>
+
+[See here for more information.](https://fogu.com/hm6/chan5/lovelystones.php)
+
+Save before you get the last stone - she gives you 3 options out of 9 possible answers, so you can reload if you don't like her choices. If you're 100%ing this game, I highly recommend selecting "Give me an item" to get the Harvest Goddess's Gift because it is required for your shipping list achievement.
+
 # 10) Sprite-Related Achievements
 
-The Harvest Sprites are divided into 10 teams. Many of their unlock conditions are things like "ship 1000 items". If you, say, had another sprite that was "ship 5000 items", don't worry - you would not need to ship another whole 5000 items after unlocking the 1000 items sprite, only 4000 more. I will be marking the sprites based on difficulty.
+The Harvest Sprites are divided into 10 teams, and you require 60 of them to unlock the Harvest Goddess, but there are also achievements for unlocking every sprite on each team. Many of their unlock conditions are things like "ship 1000 items". If you, say, had another sprite that was "ship 5000 items", don't worry - you would not need to ship another whole 5000 items after unlocking the 1000 items sprite, only 4000 more.
+
+You can also hire the Sprites to work for you, but only one team at a time. I highly recommend hiring the Indigo Team (Fishing) from the moment you unlock them if you want to 100% this game. They're also just a nice source of early-game passive income in general.
+
+I will be marking the sprites based on difficulty.
 
 * **Trivial**: Something you can do with relative ease.
 * **Easy**: Something that may take slight effort, but still a simple ask.
@@ -778,7 +799,7 @@ The Green Team manages harvesting your crops. Most of their sprites are extremel
 |**Trivial**|Veggie|Buy the Basket from the Supermarket (using the phone in your home) for 5000g. Once the basket is delivered, throw an item into the basket to unlock this sprite.|
 |**Trivial**|Kevin|Once you get the horse from Takakura (you'll get this after shipping 1000 items, so once Fraw is unlocked), throw an item at the horse. It has saddlebags that count as a portable shipping bin, and shipping one item via the saddlebags will unlock this sprite.|
 |**Trivial**|Kamar|Ship a Cabbage. You can get Cabbage Seeds from the Sprite Casino's backroom shop and grow Cabbages during Spring. It takes 15 days for Cabbages to grow.|
-|**Trivial**|Moor|Ship a Pineapple. You can get Pineapple Seeds from the Sprite Casino's backroom shop and grow Pineapples during Summer. It takes 21 days for Pineapples to grow.|
+|**Trivial**|Moor|Ship a Pineapple. You can get Pineapple Seeds from the Sprite Casino's backroom shop and grow Pineapples during Summer. It takes 21 days for Pineapples to grow. They are also Kai's favorite item.|
 |**Trivial**|Vail|Ship a Green Pepper. You can get Green Pepper Seeds from the Sprite Casino's backroom shop and grow Green Peppers during Fall. It takes 8 days for Green Peppers to grow.|
 |**Hard**|Matthew|Find the Cursed Sickle in the 3rd Mine then have it blessed by the church.|
 
@@ -795,7 +816,7 @@ _Rescue all the Blue Team sprites_
 
 The Watering Team waters your crops, and I wish I could say they were less of a pain than they are. Several of these are "water a secret square". What does that mean? Somewhere in the valley on the various plots of farmland are randomly generated secret squares. You have to till the square then water it to unlock these sprites. These spots are decided when you start a new game, so... I can't tell you where they are! Good luck!
 
-They can **not** be on your farmland, they're somewhere in the Valley. I recommend waiting until your tools are upgraded more highly and you have some stamina restoratives to make the work less tedious, then mark off the areas one by one until you've found all three.
+These secret squares can **not** be on your farmland, they're somewhere in the Valley. I recommend waiting until your tools are upgraded more highly and you have some stamina restoratives to make the work less tedious, then mark off the areas one by one until you've found all three.
 
 |Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
@@ -825,7 +846,7 @@ _Rescue all the Indigo Team sprites_
 
 The Indigo Team will fish for you and instantly deposit the fish in the shipping bin. Some of them are a little annoying, but most of them can be unlocked passively by hiring the Team over and over to do the work for you, so they're very handy. In my experience it takes roughly 3 years and some change to catch the 50,000 fish required for Tricky by repeatedly hiring the Sprites.
 
-I recommend having them fish in a few different areas per season to fill out your list of acquired fish, as that goes towards a different achievement.
+I recommend having them fish in a few different areas per season to fill out your list of acquired fish, as that goes towards a different achievement. The fish they can catch depends on how high your Rod is upgraded. Also, if you're trying to 100% the game, the Harvest Goddess requires you to catch 10,000 of a single fish for one of her Heart Events, which you'll need these sprites to accomplish.
 
 A reminder you can unlock the fishing rod by visiting Galen, living in the house on the twisty hill in the bottom right of the map, during the rare times he's in his house - a Saturday between 12 pm and 2 pm.
 
@@ -855,15 +876,15 @@ A reminder you can unlock the fishing rod by visiting Galen, living in the house
 _Rescue all the Purple Team sprites_
 </pre></big>
 
-The Stamina Recovery Team will recover your stamina every 30 minutes, but they're a bit of an odd group to unlock, ranging from slightly to extremely tedious. You can have them heal you once every ingame half-hour. If you're hiring them just to unlock their sprites, You may consider hiring them for a day at a time because it can get tedious hitting the "yes, keep working tomorrow" dialogue every time and if you only hire them for a day, you can skip it. In general, these are some of the more tedious sprites to get since you basically just have to hang around talking to them every 30 minutes until it unlocks.
+The Stamina Recovery Team will recover your stamina every 30 minutes, but they're a bit of an odd group to unlock, ranging from slightly to extremely tedious. You can have them heal you once every ingame half-hour. If you're hiring them just to unlock their sprites, you may consider hiring them for a day at a time because it can get tedious hitting the "yes, keep working tomorrow" dialogue every time and if you only hire them for a day, you can skip it. In general, these are some of the more tedious sprites to get since you basically just have to hang around talking to them every 30 minutes until it unlocks.
 
-The sprites appear at 6 AM and will keep working until 9 PM, meaning you can get, assuming perfectly optimal restores every 30 minutes (you won't get perfectly optimal restores every 30 minutes), 30 uses a day. This means even the easiest recovery sprite, Nette (100 uses), requires a minimum of 4 ingame days spent sitting around doing nothing but talking to them, and Sante (1000 uses) takes ten times that: a little over an ingame month spent this way. May I suggest the fast forward button on your emulator?
+The sprites appear at 6 AM and will keep working until 9 PM, meaning you can get, assuming perfectly optimal restores every 30 minutes (you won't get perfectly optimal restores every 30 minutes), 30 uses a day. This means even the easiest recovery sprite, Nette (100 uses), requires a minimum of 4 ingame days spent sitting around doing nothing but talking to them, and Sante (1000 uses) takes ten times that: a little over an ingame month spent this way. These were some of the last sprites I unlocked. May I suggest the fast forward button on your emulator?
 
 I guess you _could_ passively get them over time using them for their intended purpose, perhaps use their stamina restoratives early on when you're mining for accessories to get quick cash OR upgrading your tools by spamming them. That's definitely a thing you can do. However, early game sprite usage is typically better spent on the Fishing Team, because the Purple Team starts out only restoring one-tenth of your stamina per 30 minutes, AKA about 5 uses of your tools without an accessory like the Goddess Hat. They're just... not very good at their job, and you're better off buying some Bodigizer XLs.
 
 |Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
-|**Hard**|Violetto (Leader)|Use the Hot Spring in the bottom right of the map (unlocked by befriending Flora as outlined in the Indigo Team section above) at least 200 times for at least 1 ingame hour at a time. If you have some spare time at the end of a day you can just hop in, wait an hour, then hop back out. I like to wait 10 extra minutes to make sure it counted a whole hour - get in at 5 PM, leave at 6:10 PM, get in at 6:10 PM, leave at 7:20 PM, et cetera.|
+|**Hard**|Violetto (Leader)|Use the Hot Spring in the bottom right of the map (unlocked by befriending Flora as outlined in the Indigo Team section above) at least 200 times for at least 1 ingame hour at a time. If you have some spare time at the end of a day you can just hop in, wait an hour, then hop back out. I like to wait 10 extra minutes to make sure it counted a whole hour - get in at 5 PM, leave at 6:10 PM, get in at 6:10 PM, leave at 7:20 PM, et cetera. If you're 100%ing, I recommend multitasking this with buttering up Skye, as it's a good way to kill time until he shows up.|
 |**Medium**|Nette|Hire the Healing Team and have them restore your Stamina 100 times.|
 |**Hard**|Whitney|Hire the Healing Team and have them restore your Stamina 500 times.|
 |**Hard**|Juna|Hire the Healing Team and have them restore your Stamina 750 times.|
@@ -873,7 +894,7 @@ I guess you _could_ passively get them over time using them for their intended p
 |**Easy**|Koto|Eat 150 pieces of wild grass.|
 |**Trivial**|Spirity|Purchase 1 drink from the Blue Bar, open in the Evenings. Water doesn't count.|
 |**Easy**|Souly|Purchase 50 drinks from the Blue Bar.|
-|**Hard**|Carey|Use the second Hot Spring (by the Goddess Pond, unlocked by using the first Hot Spring 100 times) 200 times, for at least 1 hour at a time.|
+|**Hard**|Carey|Use the second Hot Spring (by the Goddess Pond, unlocked by using the first Hot Spring 100 times) 200 times, for at least 1 hour at a time. Again, a great time to multitask buttering up Skye, as he shows up at the Goddess Pond at night every sunny day but Sunday.|
 |**Unreasonable**|Sacci|Use the second Hot Spring 500 times, for at least 1 hour at a time.|
 
 ***
@@ -893,7 +914,7 @@ The members of the Casino Team work to staff the Sprite Tree and the casino insi
 |:--|:--|:--|
 |**Trivial**|Guts|This sprite is unlocked from the start of the game. He's who you talk to in the Sprite Tree to hire Sprites.|
 |**Trivial**|Jackie|Try to leave Forget-Me-Not Valley by following the path east of Vesta's farm. Once unlocked, Jackie... continues to prevent you from leaving the valley. Wow, thanks!|
-|**Trivial**|Jet|If you go upstairs in the Inn you'll find the crate of oranges that Van uses to sell his wares on every 3rd and 8th day. Hit the A button on the top of the crate. Jet will sell you stuff for gold (!) and not medals and works at the front of the Sprite Tree.|
+|**Trivial**|Jet|If you go upstairs in the Inn you'll find the crate of oranges that Van uses to sell his wares on every 3rd and 8th day. Hit the A button while facing the top of the crate. Jet will sell you stuff for gold (!) and not medals and works at the front of the Sprite Tree.|
 |**Trivial**|Roller|This sprite takes a week to unlock. On the 8th of Spring if you walk across the bridge to Vesta's farm, Roller should appear. He runs the Casino in the back of the Sprite Tree.|
 |**Trivial**|Jum|Press the A button at the Fountain below Romana's Mansion. Jum works the Memory table at the Casino.|
 |**Trivial**|Tep|If you go to the left of the Inn, there's a stove surrounded by a fence. Hop the fence then inspect the stove. Tep works the Blackjack table at the Casino.|
@@ -910,17 +931,17 @@ The members of the Casino Team work to staff the Sprite Tree and the casino insi
 _Rescue all the Black Team sprites_
 </pre></big>
 
-The Sprite Station sprites manage the various TV stations you can watch using your touch screen. They range from "interesting novelty" to "extremely useful" and are largely _fairly_ simple to unlock... except for Pluto, arguably the worst sprite in the game.
+The Sprite Station sprites manage the various TV stations you can watch using your touch screen. They range from "interesting novelty" to "extremely useful" and are largely _fairly_ simple to unlock... except for Pluto, the worst sprite in the game.
 
 |Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
-|**Trivial**|Mercury|Mercury is unlocked from the start of the game. Once rescued Mercury tells you the weather forecast for tomorrow. Weather forecasts are only decided one day in advance, so if you'd like to game the weather for the 14th, you'd save the night of the 12th, then reload if you wake up on the 13th and find it's not what you want.|
-|**Trivial**|Venus|Purchase an item from the Supermarket for at least 10 days. You can just buy like, a riceball or something. It doesn't have to be consecutive. This unlocks TV Shopping, which will mostly sell gag products, but occasionally sell something useful, like furniture. Check this every day and buy all the items available, as even when they look worthless like the table, they'll unlock other things (and go towards your "have all the furniture" achievement).|
-|**Easy**|Earth|Rescue 20 lost Harvest Sprites. Once unlocked Earth will tell you information on the Sprites, like their likes, dislikes, and birthdays, which is definitely information you will remember and not immediately forget. You can also get hints on how to unlock sprites.|
-|**Medium**|Mars|Ship at least 300 of a single item that you have produced on your farm, meaning crops, flowers, tree fruit, milk, eggs, or wool. For example, 300 turnips. You might find this slightly difficult early on. One of the easiest ways to get this is by having some chickens or a crop that regrows quickly, like Strawberries or Yams. After being unlocked, Mars gives you tips on running your farm.|
+|**Trivial**|Mercury|Mercury is unlocked from the start of the game. Once rescued Mercury tells you the weather forecast for tomorrow. Weather forecasts are only decided one day in advance, so if you'd like to choose the weather for the 14th, you'd save the night of the 12th, then reload if you wake up on the 13th and find it's not what you want.|
+|**Trivial**|Venus|Purchase an item from the Supermarket for at least 10 days. You can just buy like, a riceball or something. It also doesn't have to be consecutive. This unlocks TV Shopping, which will mostly sell gag products, but occasionally sell something useful, like furniture. Check this every day and buy all the items available, as even when they look worthless like the table, they'll unlock other things (and go towards your "have all the furniture" achievement).|
+|**Easy**|Earth|Rescue 20 lost Harvest Sprites. Once unlocked Earth will tell you information on the Sprites, such as their likes, dislikes, and birthdays, which is definitely information you will remember and not immediately forget. This is the ingame hint system for how to unlock sprites.|
+|**Medium**|Mars|Ship at least 300 of a single item that you have produced on your farm, meaning crops, flowers, tree fruit, milk, eggs, or wool. For example, 300 turnips. You might find this slightly difficult early on. One of the easiest ways to get this is by having some chickens or a crop that regrows quickly, like Strawberries or Yams. [The Van exploit](#pluto-strategy-2-the-van-exploit) probably also applies here. After being unlocked, Mars gives you tips on running your farm.|
 |**Trivial**|Jupiter|Purchase 5 records from Jet at the Sprite Tree. This is very simple because a bunch of them are on sale from the start of the game and most are super cheap. Once unlocked, Jupiter can change your background music.|
 |**Easy**|Saturn|Participate in 3 seasonal festivals. If you want to speed things up, you can enter the Cooking Festival by buying Grape Juice from the Supermarket. Once unlocked, Saturn will tell you when a Festival is being held that day, as well as talk about the festivals upcoming if you check his channel.|
-|**Trivial**|Uranus|Raise at least one villager's friendship to 100. You can show your cat to most of the villagers in the game over and over to raise their affection to max in a single day, rendering this pretty simple to get. Once unlocked, Uranus plays some little TV shows, most of which are little variety shows but I think one of them is about fishing and one is about cooking? Warning that the screen flashes while the show is playing for... some reason, I guess to imitate an old film reel, but it's pretty **photosensitivity-unfriendly** on an emulator.|
+|**Trivial**|Uranus|Raise at least one villager's friendship to 100. This is one of the easiest sprites to get, considering you can show your cat to most of the villagers in the game over and over to raise their affection to max in a single day. Once unlocked, Uranus plays some little TV shows, most of which are little variety shows but I think one of them is about fishing and one is about cooking? Warning that the screen flashes while the show is playing for... some reason, I guess to imitate an old film reel, but it's pretty **photosensitivity-unfriendly** on an emulator.|
 |**Trivial**|Neptune|Neptune is available from the beginning of the game and has some little tutorials you can go through if you need help with the basic mechanics.|
 |_**Unreasonable**_|Pluto|Much like the dwarf planet he is based on, Pluto should have been excluded from this group. But instead, the developers decided to hate us very much. Pluto is the worst sprite to unlock in the game, as he requires you to ship 100,000 of a single item **that you have produced on your farm**, meaning crops, flowers, tree fruit, milk, eggs, or wool. In fact, Pluto deserves his own section.|
 
@@ -932,7 +953,7 @@ Do you want to do this legit? If so, yams. Dear god, Yams. (If not, scroll past 
 
 You may grow them during the Fall, and grow them in your basement(s) in other seasons. Really, you could do this with any crop that regrows in 2 days, but Yams are the most optimal because of one reason: the secret fast-growing field behind the Waterfall that you unlock with the sword from the bottom of the 2nd Mine speeds up grow time for crops. Doesn't speed up regrow time, though - pineapples might grow in a fraction of the time but still take 5 days to regrow regardless... Except for Yams! For some reason they only take 1 day to regrow on the secret field, meaning that they can be harvested every single day of Fall once they're fully grown.
 
-I recommend leveling up Yams as well using the waterfall field's fast growth and the Maker Machines. Once you have them to a level you're satisfied with (you can calculate crop prices based on levels using [this calculator](https://fogu.com/hm6/chan8/croplevels.php)) you can start making BIG money and it's a good investment of your time considering you need 900 million gold for a particular unlockable. You don't have to replant the entire field when you level up your crops, just keep rotating sections of it.
+I recommend leveling up Yams as well. This is easily done using either your basements or the waterfall field's fast growth and the Maker Machines. Once you have them to a level you're satisfied with (you can calculate crop prices based on levels using [this calculator](https://fogu.com/hm6/chan8/croplevels.php)) you can start making BIG money and it's a good investment of your time considering you need 900 million gold for a particular unlockable. You don't have to replant the entire field when you level up your crops, just keep rotating sections of it.
 
 (How do you level up crops? Plant multiple of the same level of seed on top of each other. For example, sprinkling 2 bags of Level 2 seeds might create some Level 3 crops. Then you put the Level 3 crops in the seed maker, and... et cetera.)
 
@@ -950,7 +971,7 @@ You can also grow yams outdoors in the Fall with or without the assistance of Ha
 
 ## Pluto Strategy 2: The Van Exploit
 
-Thanks to the Ushi no Tane forums, we know of a way to accelerate this process significantly. It's still really annoying, but it helps a lot.
+Thanks to the Ushi no Tane forums, we know of a way to accelerate this process significantly. It's still annoying, but far preferable to the alternative.
 
 Van is the merchant who sells on the 2nd floor of the Inn every 3rd and 8th day of the month (3rd, 8th, 13th, 18th, 23rd, 28th). He opens his shop after 10 AM. He also BUYS items from you. And herein lies our exploit.
 
@@ -1015,7 +1036,7 @@ _Win the Duck Festival_
 
 On Spring 17, Popuri will ask if you want to enter a duck into the festival. On Spring 18th, the Duck Festival will take place.
 
-Your duck will need to be something like 10 hearts (max) to win. See the [Animal Festival Strats](#animal-festival-strats) section for tips on raising affection.
+Your duck will need to be something like 10 hearts (the maximum) to win. See the [Animal Festival Strats](#animal-festival-strats) section for tips on raising affection.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337659.png">
 
@@ -1024,9 +1045,11 @@ Your duck will need to be something like 10 hearts (max) to win. See the [Animal
 _Win the Cooking Festival_
 </pre></big>
 
-The Cooking Contest is on the 22nd. Show up early, it'll boot you to your house, make a dish, then come back and enter it. Of course, you'll need to have bought the House Upgrade, the Kitchen (available from the TV Shopping Sprite channel), and some utensils. Every year has a different theme around a different utensil. Ushi no Tane has [suggested recipes](https://fogu.com/hm6/chan6/festivals_spring.php)s. Harvest Moon DS Cute supposedly has a glitch where the game will lock up during the judging of the Oven theme on Year 4, so you'll have to skip that year.
+The Cooking Contest is on the 22nd. Show up at 10 AM to hear this year's theme. Leave and you'll be booted to your kitchen in the afternoon. Make a dish then come back and enter your culinary creation. Of course, you'll need to have bought the House Upgrade, the Kitchen (available from the TV Shopping Sprite channel), and some utensils. Every year has a different theme around a different utensil and they are set, not randomized. Ushi no Tane has [suggested recipes](https://fogu.com/hm6/chan6/festivals_spring.php)s. Harvest Moon DS Cute supposedly has a glitch where the game will lock up during the judging of the Oven theme on Year 4, so you'll have to skip that year.
 
-The key, I found, is to add additional ingredients to your dish (within reason). For example, a Mixed Latte is normally Milk+1 fruit+1 vegetable, and I won the third year crafting a Mixed Latte with Milk+Pineapple+Peach+Carrot+Cabbage. You can also try using higher quality ingredients in your dish, like Large Milk.
+The key, I found, is to add additional ingredients to your dish (within reason). For example, a Mixed Latte is normally Milk+1 fruit+1 vegetable, and I won the third year crafting a Mixed Latte with Milk+Pineapple+Peach+Carrot+Cabbage. You can also try using higher quality ingredients in your dish, like Large Milk. Sometimes adding too many ingredients can cause your dish to become a Failed Dish, so make sure you save the game before you cook.
+
+You won't really be able to cook anything in your first year, but if you want to participate anyway to unlock the Sprite for participating in festivals as early as possible, you can bring a Grape Juice bought from the Supermarket.
 
 ## Summer
     
@@ -1046,7 +1069,7 @@ Just show up to the beach on Summer 01.
 _Win the Chicken Festival_
 </pre></big>
 
-Have a prize-winning Chicken - your chicken will need to be something like 10 hearts (max) to win. See the [Animal Festival Strats](#animal-festival-strats) section for tips on raising affection.
+Have a prize-winning Chicken - your chicken will need to be something like 10 hearts to win. See the [Animal Festival Strats](#animal-festival-strats) section for tips on raising affection.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337541.png">
 
@@ -1055,7 +1078,7 @@ Have a prize-winning Chicken - your chicken will need to be something like 10 he
 _Win the Cow Festival_
 </pre></big>
 
-Have a prize-winning Cow - your cow will need to be something like 10 hearts (max) to win. See the [Animal Festival Strats](#animal-festival-strats) section for tips on raising affection.
+Have a prize-winning Cow - your cow will need to be something like 10 hearts to win. See the [Animal Festival Strats](#animal-festival-strats) section for tips on raising affection.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337661.png">
 
@@ -1064,7 +1087,7 @@ Have a prize-winning Cow - your cow will need to be something like 10 hearts (ma
 _Watch the beautiful Fireworks_
 </pre></big>
 
-Just show up. If a marriage candidate is Green Heart or higher, you can watch with them to gain some Love Points, but even if you don't have anyone there, you can still watch with Kassey and Patrick. **Photosensitivity warning** that the fireworks flash very vividly blue, red, and green in a way that may be uncomfortable to look at on an emulator.
+Just show up. If a marriage candidate is Green Heart or higher, you can watch with them to gain some Love Points, but even if you don't have anyone there, you can still watch with Kassey and Patrick. **Photosensitivity warning** that the fireworks flash very vividly blue, red, and green in a way that may be uncomfortable to look at on an emulator, especially if you fast forward through them.
 
 ## Fall
 
@@ -1084,7 +1107,7 @@ Another "show up" event with a twist. It's a potluck, and you have to bring some
 _Win the Sheep Festival_
 </pre></big>
 
-Have a prize-winning Sheep - your sheep will need to be something like 10 hearts (max) to win. SHEEP MUST NOT BE SHORN IN ORDER TO BE ENTERED - THEY MUST HAVE THEIR FULL WOOL. See the [Animal Festival Strats](#animal-festival-strats) section for tips on raising affection.
+Have a prize-winning Sheep - your sheep will need to be something like 10 hearts to win. SHEEP MUST NOT BE SHORN IN ORDER TO BE ENTERED - THEY MUST HAVE THEIR FULL WOOL. See the [Animal Festival Strats](#animal-festival-strats) section for tips on raising affection.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337663.png">
 
@@ -1106,14 +1129,16 @@ _Help Thomas and get a Golden Lumber in exchange_
 
 See [this page](https://fogu.com/hm6/chan6/events/thomas_request.php) for details. In short, save your game the night of Winter 01. When you step out on Winter 02, Thomas will ask you for some kind of item. If it's something you do not have or cannot easily obtain that day, reload and try again. Completing this event is also how you unlock the leader of the Orange Team, so make sure you do it once, but you don't have to bother beyond that if you don't care about the Golden Lumber reward.
 
+Easy items to get for Thomas include White Grass (growing everywhere in Winter), Black Grass (get that from the mines), and jewelry like Bracelet or Brooch (get that from the opening area of the mines).
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337665.png">
 
 <big><pre>
 [Sweet Day (3)](https://retroachievements.org/achievement/303964)
-_Give your sweetheart some Cookies in the Spring Thanksgiving_
+_Give your sweetheart some Cookies in the Winter Thanksgiving_
 </pre></big>
 
-This achievement has a typo. You actually have to give boys Chocolate (yes, from the Supermarket again) on Winter 14. Just give them to any (and all, if you like) of the marriageable boys. Any boy who receives them will get a little love point bonus.
+You have to give boys Chocolate (yes, from the Supermarket again) on Winter 14. Just give some to any (and all, if you like) of the marriageable boys. Any boy who receives them will get a little love point bonus.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337666.png">
 
@@ -1122,7 +1147,7 @@ This achievement has a typo. You actually have to give boys Chocolate (yes, from
 _Celebrate the Starry Night with someone special_
 </pre></big>
 
-On the 23rd of Winter, find a male marriage candidate with a Green Heart or higher and ask him to party with you. GBA boys don't count. On the 24th, go to their place at night.
+On the 23rd of Winter, find a male marriage candidate with a Green Heart or higher and ask him to party with you. GBA boys don't count, though you can ask Skye by staying up late on the 22nd if his affection is high enough. You can even do it with Leia, the Goddess, or the Witch if their affection is high enough! On the 24th, go to their place at night (or in the case of Skye or the special bachelorettes, enter your house after 6 PM then leave).
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337667.png">
 
@@ -1176,7 +1201,15 @@ So, here is what you need to do to raise the affection of your animals:
 _Win the Girl Select minigame_
 </pre></big>
 
-TODO
+Wait to try this until you've bought the Clock for your house.
+
+Save the game at 6 AM before going outside at all. Go outside for just a second then immediately turn around and go back in. Check your clock - it should say 6:01. If it says 6:00, go outside and try again. If it says 6:02, reload.
+
+Once it says 6:01, walk over to the shelf that holds your records below your bed and inspect it. You will then be transported to the Girl Select minigame.
+
+You will be shown a variety of bachelorettes facing various directions and have a brief moment to memorize them before being asked a random question - how many instances of Flora there were, how many were facing a certain direction, etc. This is obviously a little difficult, so what you can do is pause the game by hitting Start to look at it a little longer. You can even take a screenshot if you want.
+
+Answer correctly and you'll get the achievement. Answer incorrectly and you won't. Either way, the game ends and you won't be able to play again until the next day.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337991.png">
 
@@ -1194,8 +1227,12 @@ TODO
 _Win the Doghouse Battle minigame_
 </pre></big>
 
-TODO
-    
+In order to initiate this minigame you will need to check the back of your Doghouse at 4:44 AM. Save your game at 4:30 AM then line up behind the Doghouse and, once it hits 4:40 AM, check it over and over until this minigame hopefully triggers. If you mess it up, just reload your game.
+
+This is a clumsy RPG-esque battle minigame in which you face off against 3 random girls and then the Witch Princess herself. [Ushi no Tane has a complete guide](https://fogu.com/hm6/chan6/mini_doghouse.php) but the strategy boils down to this: charge your Spirit over and over until Super Attack is available. If your enemy knocks you below 120 HP, charge your Spirit until Super Heal is available, then heal yourself up. That's all you need to do, really. Just alternate Super Healing forever until your health is at a place you're comfortable with and hitting them with Super Attacks. There is no limit to how many times you can heal yourself, so it's pretty much impossible to lose. It's just an exercise in tedium.
+
+Once you win, you will receive a Title Bonus item. Ship this item (you may need to use the Basket to do so, I don't remember) to fill out your Shipping List.
+ 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337993.png">
 
 <big><pre>
