@@ -125,37 +125,6 @@ How do you upgrade your tools in the first place? You'll need to reach that leve
 
 You can get metals by unlocking the first mine (go into the mine when no one is there, use the Teleport Stone to go there first thing in the morning or wait until after 9 PM) and digging around. [More information including mining inventories here,](https://fogu.com/hm6/chan5/mining.php) but in short, dig with your hoe until you find stairs, then once you're at a level you're satisfied with, break rocks with your hammer. At floor 6 or below all the metals should be available in the rocks. Consider getting, in addition to at least one Copper, Silver and Gold, six Mystrile - one for each of your tools.
 
-## Fishing
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337463.png">
-
-<big><pre>
-[Legend of Forget-Me-Not Valley Queens (25)](https://retroachievements.org/achievement/303781)
-_Catch the 6 fish kings_
-</pre></big>
-
-See [here](https://fogu.com/hm6/chan5/fishlist.php) on how to catch the Fish Kings. This is NOT marked as Missable even though you require a Blessed or higher fishing rod to catch Fish Kings and you can potentially miss unlocking the mines. See below for information on how to avoid missing the mines.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337460.png">
-
-<big><pre>
-[Marine Exhibition (25)](https://retroachievements.org/achievement/303777)
-_Catch all 52 fish and items_
-</pre></big>
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337460.png">
-
-<big><pre>
-[Rod Variation (10)](https://retroachievements.org/achievement/303778)
-_Ship every fish item_
-</pre></big>
-
-These also require you to have a Blessed or higher rod. There are various items you can catch, such as Pirate Treasure and Bottled Message, that require a Blessed or higher rod. In order to upgrade your rod to Blessed or higher, you'll need to find the Cursed Rod in the 3rd mine and bless it at the Church.
-
-Also, the Bottled Message only appears in Spring and requires you to get Leia to Yellow Heart or higher, so **you'll have to do that before you get married.** Leia is a mermaid in Daryl's basement, so you'll have to raise his friendship high before you can meet her (you can easily do this by showing him your cat 200 times). After that, give her a Large Fish every day til she's "Yellow Heart" (she does not have a visible heart indicator, use your Love Bangle, she needs to be 40000+ Love Points) and the Bottled Message will appear in the Spring fishing drop pool. You don't need to see the event for Bottled Message to show up - in fact, having one in your inventory is what triggers the event in the first place.
-
-**Bottled Message tip**: If your fishing rod is upgraded to Blessed, try fishing without your rod as charged up as it could be. For some reason I couldn't get this thing to show up unless I charged my fishing rod to Mystrile level only (the little angry vein appears on your farmer but they don't start glowing).
-
 ## The Mine Achievements Are Missable
 
 Why are they marked as missable? I believe there's something where the mines cannot be unlocked after you get married, so make sure you **unlock all four of them** before you get married. Read UnT's guide [here](https://fogu.com/hm6/chan5/mining.php) on how to unlock the mines, but in short:
@@ -175,6 +144,35 @@ You'll know you have them all unlocked when you see 4 entrances. That's all you 
 * Catch and ship every Fish and Fishing Item, e.g. Pirate Treasure (requires a Blessed or higher fishing rod)
 * Catch all the Fishing Kings (requires a Blessed or higher fishing rod)
 * Ship every shippable item (this includes Mine Items, and also rare Fishing items, only available from Cursed/Blessed/Mythic tools)
+
+## Fishing
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337463.png">
+
+<big><pre>
+[Legend of Forget-Me-Not Valley Queens (25)](https://retroachievements.org/achievement/303781)
+_Catch the 6 fish kings_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337460.png">
+
+<big><pre>
+[Marine Exhibition (25)](https://retroachievements.org/achievement/303777)
+_Catch all 52 fish and items_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337460.png">
+
+<big><pre>
+[Rod Variation (10)](https://retroachievements.org/achievement/303778)
+_Ship every fish item_
+</pre></big>
+
+All of these require you to have a Blessed or higher rod, as stated above, which means that you'll have to unlock the 3rd mine before you get married.
+
+Also, the Bottled Message only appears in Spring and requires you to get Leia to Yellow Heart or higher, so **you'll have to do that before you get married.** Leia is a mermaid in Daryll's basement, so you'll have to raise his friendship high before you can meet her (you can easily do this by showing him your cat 200 times). After that, give her a Large Fish every day til she's "Yellow Heart" (she does not have a visible heart indicator, use your Love Bangle, she needs to be 40000+ Love Points) and the Bottled Message will appear in the Spring fishing drop pool. You don't need to see the event for Bottled Message to show up - in fact, having one in your inventory is what triggers the event in the first place.
+
+**Bottled Message tip**: If your fishing rod is upgraded to Blessed, try fishing without your rod as charged up as it could be. For some reason I couldn't get this thing to show up unless I charged my fishing rod to Mystrile level only (the little angry vein appears on your farmer but they don't start glowing).
 
 ## Marriage
 
@@ -210,7 +208,7 @@ The GBA boy is the biggest pain because they only come around periodically, maki
 _Have all song records *Must marry a Forget-Me-Not Valley boy [GBA]_
 </pre></big>
 
-The song records are bugged and cannot be unlocked if you marry a Mineral Town boy, so you must marry one of the Valley boys (Gustafa, Griffin, Marlin, Rock, Carter). Unsure if Skye counts.
+The song records are bugged and seemingly cannot be unlocked if you marry a Mineral Town boy, so you must marry one of the Valley boys (Gustafa, Griffin, Marlin, Rock, Carter) for this cheevo. Unsure if Skye counts.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338322.png">
 
@@ -219,7 +217,9 @@ The song records are bugged and cannot be unlocked if you marry a Mineral Town b
 _Celebrate Lumina and Rock's wedding_
 </pre></big>
     
-There are 5 rival marriages that will trigger if you see all 4 of the rival heart events (see information on getting these to trigger [here](https://fogu.com/hm6/chan3/rivals.php) - this is written for the Boys version of the game but all the information on event triggers is still relevant). They will only trigger after 4 years on your farm to give you ample time to woo all the boys. They are also missable by their very nature, because if Gustafa is the love of your life, Nami will never be able to get that Snufkin nookie. See [rival marriages](#rival-marriages) if you want more info.
+There are 5 rival marriages that can trigger if you see all 4 of a rival's heart events. They will all only trigger after 4 years on your farm to give you ample time to woo any of the boys. They are also missable by their very nature, because if Gustafa is the love of your life, Nami will never be able to get that Snufkin nookie.
+
+See [rival marriages](#rival-marriages) if you want more info on advice for getting these and doing so optimally.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338328.png">
 
@@ -235,9 +235,9 @@ _See all 4 of Carter's heart events_
 _See all 4 of Rick's heart events [GBA]_
 </pre></big>
 
-Heart Events stop playing once you are married (I think), meaning you'll have to see all of them for all the boys before you marry if you want to 100% the game. There are 5 Forget-Me-Not boy heart event achievements and 5 FOMT boy achievements. This is alright for the Forget-Me-Not boys, but somewhat tedious with the GBA boys because, again, it can take three years or more(!) of optimal gifts to get them to Yellow Heart. Something to keep in mind for if you want to 100% the game.
+Pretty sure Heart Events stop playing once you are married, meaning you'll have to see all of them for all the boys before you marry if you want to 100% the game. There are 5 Forget-Me-Not boy heart event achievements and 5 FOMT boy achievements. This is alright for the Forget-Me-Not boys, but somewhat tedious with the GBA boys because, again, it can take three years or more(!) of optimal gifts to get them to Yellow Heart. Check out the [Heart Events](#heart-events) section for more indepth info.
 
-However, this is, again, a wildly foolhardy task... because of the Special Bachelorettes left in from the For Boys version. You cannot marry them (or "best friends" them, they removed that in localization) BUT you can still see their heart events. And of course there's achievements for that. Check out the [Heart Events](#heart-events) section.
+However, 100%ing the game is, again, a wildly foolhardy task... because of the Special Bachelorettes left in from the For Boys version. You cannot marry them (or "best friends" them, they removed that in localization) BUT you can still see their heart events. And there's achievements for that.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338337.png">
 
@@ -246,19 +246,7 @@ However, this is, again, a wildly foolhardy task... because of the Special Bache
 _See all 4 of Harvest Goddess' heart events_
 </pre></big>
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338339.png">
-
-<big><pre>
-[Dream Potion (25)](https://retroachievements.org/achievement/305486)
-_See all 4 of the Witch Princess' heart events_
-</pre></big>
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338340.png">
-
-<big><pre>
-[Gold Fever (25)](https://retroachievements.org/achievement/305487)
-_See all 4 of Keira's heart events_
-</pre></big>
+There are 4 special Bachelorettes (Harvest Goddess, Witch Princess, Keira, Leia). Leia is the only simple one, and the rest are more like built-in challenges.
 
 The Harvest Goddess requires a bevy of insane completionism tasks to see all of her heart events, such as giving her 500 gifts (one per day), which is over 4 ingame years. She also requires you to ship 10,000 of a single type of fish. And unlock all 9 channels of the Sprite Station, including the guy who requires you to ship 100,000 of a single item produced on your farm.
 
@@ -266,7 +254,7 @@ The Witch Princess requires you to, among other things, pass out at least 100 ti
 
 Keira requires you to go to the 255th floor of the 3rd mine every time you want to see her, and like every other love interest, you can only raise her affection with one gift a day. Even assuming optimal gifts (her favorite is Golden Lumber which is insanely expensive, though less of a concern once you've broken the money system), you will have to go to the 255th floor of the mine around 40-50 times.
 
-Don't 100% this damn ass game please. But if you must, check out [Heart Events](#heart-events).
+Don't 100% this damn ass game please. But if you must, check out the [Heart Events](#heart-events) section.
 
 ## Random Events
 
@@ -277,15 +265,7 @@ Don't 100% this damn ass game please. But if you must, check out [Heart Events](
 _Watch Kate and Grant's first argument *You are not married*_
 </pre></big>
 
-There are a variety of these random events that are marked as Missable. Typically, the prerequisite for not missing them is marked in their description - the above example, for instance, requires you to not be married. Events are usually a matter of being in the right place at the right time with everyone involved at high affection. Using the [cat exploit](https://fogu.com/hm6/chan5/makingfriends.php), you can easily get most people to max affection, with 255 being the max (use the Love Bangle to view their affection). More information on cat exploit and alternatives for villagers who hate your cat [is in this part of the guide](#affection-based).
-
-I am not going to list off all of the random events you can see. You can find them [here](https://fogu.com/hm6/chan6/random_events.php) and the ones added for DS Cute specifically [here](https://fogu.com/hm6/chan6/forgirl_events.php). The names of the achievements are the same as the names of the UnT events, so you shouldn't have trouble tracking down which is which.
-
-If you're having trouble getting something to trigger, make sure their affection didn't drop below the threshold, and also try waiting a couple hours.
-
-**There is a timeskip after you have a child** and that is what causes a variety of these to be missable or require you to be married/have a child. Also, there are some that require your child to be at Stage 1, so make sure to trigger them before your child grows older. Your child takes about 2 years to grow so you have a decent amount of time.
-
-RA user **Anwonu** reported that they had trouble unlocking Family Argument Part 2 while married to Kai, so if you are married to a Mineral Town boy, be aware of that. This may also apply to other post-marriage achievements we are unaware of.
+There are a variety of these random events that are marked as Missable. Typically, the prerequisite for not missing them is marked in their description - the above example, for instance, requires you to not be married. Events are usually a matter of being in the right place at the right time with everyone involved at high affection. Check out the [Random Events](#random-events-1) section for more info.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339011.png">
 
@@ -294,7 +274,7 @@ RA user **Anwonu** reported that they had trouble unlocking Family Argument Part
 _Watch Nami apologize to Ruby at the Inn *Nami and Gustafa are married*_
 </pre></big>
 
-Some of these require you to **not be married to a certain person**. As I said before, if Gustafa is married to you, you obviously can't trigger a random event where Nami and Gustafa are married. If you are an idiot and want to 100% the game then you will need to copy your save files.
+Some random events require you to **not be married to a certain person**. As I said before, if Gustafa is married to you, you obviously can't trigger a random event where Nami and Gustafa are married. If you are an idiot and want to 100% the game then you will need to copy your save files.
 
 ## Nina
 
@@ -1401,11 +1381,13 @@ The villagers you CANNOT do this with, and the alternative strategies for them, 
 
 As outlined in the Missables section, there are a variety of Random Events that are both missable and non, and I am not going to go over all of them, because Ushi no Tane has an excellent [page for random events](https://fogu.com/hm6/chan6/random_events.php) and an additional [page for events added in the For Girl version](https://fogu.com/hm6/chan6/forgirl_events.php), and their names will match each Retroachievement. The RA dev has made notes of the missable requirements on all of the random events. Just be mindful of these requirements, e.g. "you are not married".
 
-Aside from being connected to the marriage status of yourself or others, or your child's growth status (your child spends about 2 years in the first growth period), there are no time-related events such as "you can only get this on your 1st year".
+Aside from being connected to the marriage status of yourself or others, or your child's growth status (your child spends about 2 years in the first growth period and some are specific to that time period, so watch out), there are no time-related events such as "you can only get this on your 1st year". **There is a timeskip after you have a child** and that is what causes a variety of these to be missable or require you to be married/have a child.
 
-Most events simply require you to have people at 200 affection or higher, though some require 250+, meaning that once you're through the affection-raising process outlined above, you'll have a lot of them available to you. Some have irritating requirements like "be here, on a certain day, on a certain time, while it's raining"; reminder that you can manipulate the weather of the day after by saving the night before. If you want it to rain on the 27th, save on the night of the 25th and if you check the weather forecast on the morning of the 26th and it says clear, reload. Also, a lot of achievements that require it to be raining will not work if it's snowing.
+Most events simply require you to have people at 200 affection or higher, though some require 250+, meaning that once you're through the affection-raising process outlined above, you'll have a lot of them available to you. Some have irritating requirements like "be here, on a certain day, on a certain time, while it's raining"; reminder that you can manipulate the weather of the day after by saving the night before. If you want it to rain on the 27th, save on the night of the 25th and if you check the weather forecast on the morning of the 26th and it says clear, reload. Also, some achievements that require it to be raining will not work if it's snowing.
 
-Some achievements will say "be here between 8:30 AM and 2:30 PM" and not trigger if you show up right away. Consider waiting until more like 11:30 AM and trying again. Also, I seemed to often only be able to **unlock one event with a given person per day**. Meaning if you have an event with Flora and Darryl then go and try to trigger one with Flora and Carter on the same day it probably won't work until another day has passed.
+Some achievements will say "be here between 8:30 AM and 2:30 PM" and not trigger if you show up right away. Consider waiting until more like 11:30 AM and trying again. If an event says 250+ FP and it's not triggering, make sure their affection didn't drop down a little (it decays very slowly over time and at random, as well as from things like littering).
+
+Also, I seemed to often only be able to **unlock one event with a given person per day**. Meaning if you have an event with Flora and Darryl then go and try to trigger one with Flora and Carter on the same day it probably won't work until another day has passed.
 
 RA user Anwonu had trouble getting Family Argument 2 to trigger while married to Kai, and there is a concern that this may apply to any Mineral Town boy. So if you're trying to 100%, consider having a save married to a Forget-Me-Not boy for post-marriage events.
 
@@ -1450,6 +1432,8 @@ These heart events are Grey Heart/Blue Heart/Green Heart/Orange Heart. Grey can 
 These events only play if they are at that heart level OR BELOW. Meaning you can see a boy's Blue Heart rival event if he's at Grey, Purple or Blue Heart, but if you raise a boy to Yellow Heart (which you will if you want the "See all of (name)'s Heart Events") without seeing the Green Rival Event, you cannot see it unless you drop him down to Green Heart again by giving him stuff he hates. (If you want to keep a boy from ever getting married, just leave him at Red Heart so Orange Heart never triggers.)
 
 Every boy has an item that loses 5000 love points, so that's certainly doable in short order, but this can only be done once per day and not all of them are simple to obtain. Meaning if you want to 100% the achievements, it's most efficient to wait until you see the rival heart events to raise them above those levels for your own heart events. You can do them gradually as they unlock every year, or just leave them untouched until year 4, whatever you want. Just watch out for the Orange Heart event that triggers the rival marriage!
+
+See information on getting Rival Marriages to trigger [here](https://fogu.com/hm6/chan3/rivals.php) - this is written for the Boys version of the game but all the information on event triggers is still relevant.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338332.png">
 
@@ -1599,7 +1583,7 @@ Marriage requires the following:
 _Get married to a Forget-Me-Not Valley Boy_
 </pre></big>
 
-If you just want to pick a boy and don't care who, Griffin is probably your best bet. His favorite gift only requires a Medium Fish and a single utensil. You can also give him fish or Moondrop Flowers.
+If you just want to pick a boy and don't care who, Griffin is probably your best bet. His favorite gift only requires a Medium Fish and a single utensil. You can also give him fish or Moondrop Flowers. There's also a [Random Event specific to being married to Marlin](https://fogu.com/hm6/chan6/events/forgirl_a6_lovelead.php) if you're going for completionism.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338342.png">
 
