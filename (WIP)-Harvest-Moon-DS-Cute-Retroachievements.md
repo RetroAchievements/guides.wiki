@@ -1808,6 +1808,8 @@ _Catch the 6 fish kings_
 
 You'll need to have your fishing rod upgraded to Blessed or higher to catch these. See the bottom of [this page](https://fogu.com/hm6/chan5/fishlist.php). Multitasking these with waiting for Skye to show up or something is a great idea.
 
+Sometimes it can take dozens if not hundreds of casts to get one of these. That's normal and yes, it's annoying. I usually fish on fast forward with a podcast going or something.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337460.png">
 
 <big><pre>
