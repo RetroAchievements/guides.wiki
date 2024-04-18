@@ -1095,9 +1095,9 @@ Your duck will need to be something like 10 hearts (the maximum) to win. See the
 _Win the Cooking Festival_
 </pre></big>
 
-The Cooking Contest is on the 22nd. Show up at 10 AM to hear this year's theme. Leave and you'll be booted to your kitchen in the afternoon. Make a dish then come back and enter your culinary creation. Of course, you'll need to have bought the House Upgrade, the Kitchen (available from the TV Shopping Sprite channel), and some utensils. Every year has a different theme around a different utensil and they are set, not randomized. Ushi no Tane has [suggested recipes](https://fogu.com/hm6/chan6/festivals_spring.php)s. Harvest Moon DS Cute supposedly has a glitch where the game will lock up during the judging of the Oven theme on Year 4, so you'll have to skip that year.
+The **Cooking Contest** is on the 22nd. Show up at 10 AM to hear this year's theme. Leave and you'll be booted to your kitchen in the afternoon. Make a dish then come back and enter your culinary creation. Of course, you'll need to have bought the House Upgrade, the Kitchen (available from the TV Shopping Sprite channel), and some utensils. Every year has a different theme around a different utensil and they are set, not randomized. Ushi no Tane has [suggested recipes](https://fogu.com/hm6/chan6/festivals_spring.php). Harvest Moon DS Cute supposedly has a glitch where the game will lock up during the judging of the Oven theme on Year 4, so you'll have to skip that year.
 
-The key, I found, is to add additional ingredients to your dish (within reason). For example, a Mixed Latte is normally Milk+1 fruit+1 vegetable, and I won the third year crafting a Mixed Latte with Milk+Pineapple+Peach+Carrot+Cabbage. You can also try using higher quality ingredients in your dish, like Large Milk. Sometimes adding too many ingredients can cause your dish to become a Failed Dish, so make sure you save the game before you cook.
+The key, I found, is to **add additional ingredients to your dish** (within reason). For example, a Mixed Latte is normally Milk+1 fruit+1 vegetable, and **I won the third year crafting a Mixed Latte with Milk+Pineapple+Peach+Carrot+Cabbage.** You can also try using higher quality ingredients in your dish, like Large Milk. Sometimes adding too many ingredients can cause your dish to become a Failed Dish, so make sure you save the game before you cook.
 
 You won't really be able to cook anything in your first year, but if you want to participate anyway to unlock the Sprite for participating in festivals as early as possible, you can bring a Grape Juice bought from the Supermarket.
 
@@ -1150,7 +1150,7 @@ _Provide an ingredient for the Harvest Festival pot_
 
 Another "show up" event with a twist. It's a potluck, and you have to bring something! Consider a crop or piece of fruit. A matsutake mushroom harvested from the countryside probably works in a pinch.
 
-That said, if you're 100%ing or otherwise want to get the Witch Princess's heart events then you have to enter a Poisonous Mushroom 5 years in a row. I've heard it said that it'll piss the town off but I actually tested it and nobody's affection actually seemed to go down which is very funny. Poison the town with impunity I guess lmao
+That said, **if you're 100%ing or otherwise want to get the Witch Princess's heart events then you have to enter a Poisonous Mushroom 5 years in a row.** I've heard it said that it'll piss the town off but I actually tested it and nobody's affection actually seemed to go down which is very funny. Poison the town with impunity I guess lmao
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337542.png">
 
@@ -1159,7 +1159,7 @@ That said, if you're 100%ing or otherwise want to get the Witch Princess's heart
 _Win the Sheep Festival_
 </pre></big>
 
-Have a prize-winning Sheep - your sheep will need to be something like 10 hearts to win. SHEEP MUST NOT BE SHORN IN ORDER TO BE ENTERED - THEY MUST HAVE THEIR FULL WOOL. See the [Animal Festival Strats](#animal-festival-strats) section for tips on raising affection.
+Have a prize-winning Sheep - your sheep will need to be something like 10 hearts to win. **SHEEP MUST NOT BE SHORN IN ORDER TO BE ENTERED - THEY MUST HAVE THEIR FULL WOOL.** See the [Animal Festival Strats](#animal-festival-strats) section for tips on raising affection.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337663.png">
 
@@ -1168,7 +1168,7 @@ Have a prize-winning Sheep - your sheep will need to be something like 10 hearts
 _Play a part in the Pumpkin Festival and receive the 3 kids that come to your house_
 </pre></big>
 
-In the days before Fall 30, make sure to buy some chocolate from the Supermarket - at least 3 pieces. Exit your house and you'll receive Kate in the doorway, asking for chocolate. Give her some. Enter and exit your house between 8 and 9 am to see Hugh there, asking for the same. Finally, Popuri will be there if you enter and exit between 10 and 11 am. That's all there is to this event.
+In the days before Fall 30, make sure to **buy some chocolate from the Supermarket** - at least 3 pieces. Exit your house and you'll receive Kate in the doorway, asking for chocolate. Give her some. Enter and exit your house between 8 and 9 am to see Hugh there, asking for the same. Finally, Popuri will be there if you enter and exit between 10 and 11 am. That's all there is to this event.
 
 ## Winter
     
@@ -1229,11 +1229,9 @@ You need 10 hearts to ensure a win.
 
 I've heard it said that 8-9 hearts can win, but I had a 10 heart cow take a *minor* affection decrease shortly before the contest (missed a day of feeding due to bad weather), knocking it just below the threshold for 10 hearts, and it lost. I also had a Duck lose at 9 hearts. So now I highly recommend you make sure an animal is 10 hearts before you enter it.
 
-Animals have limited lifespans. Birds will die after about 5 years and cows/sheep after about 7. Because the developers thought that it was a good idea to make every heart for animals be 100 FP and every action raises only about 1-3 FP, it should take you 2-3 years of daily brushing/petting/feeding and sunlight exposure where possible to get them to max affection as long as you're using the touch glove. Yes, the minigame is annoying, but you probably need to bother with it to guarantee you max out the affection in the animal's lifespan, sorry.
+**After your animal reaches 10 hearts, stop having it outside.** Wild dogs can occasionally aggravate them and even if they're penned in, it can happen seemingly at random. It seems that the max love points is exactly the cutoff for 10 hearts, so losing even a single point knocks them down to 9 hearts. Keeping them in the barn/coop means their affection will never drop from these unpredictable circumstances. You can stop using the touch glove at this point, just normal talking/brushing/feeding should be enough.
 
-After your animal reaches 10 hearts, stop having it outside. Wild dogs can occasionally aggravate them and even if they're penned in, it can happen seemingly at random. It seems that the max love points is exactly the cutoff for 10 hearts, so losing even a single point knocks them down to 9 hearts. Keeping them in the barn/coop means their affection will never drop from these unpredictable circumstances. You can stop using the touch glove at this point, just normal talking/brushing/feeding should be enough.
-
-Make sure you start saving every night the week before an animal contest you're going to enter so if you get a forecast of severe weather that will prevent you from feeding your animals you can reload.
+Make sure you save every night the week before an animal contest you're going to enter so if you get a forecast of severe weather that will prevent you from feeding your animals you can reload.
 
 So, here is what you need to do to raise the affection of your animals:
 
@@ -1243,6 +1241,8 @@ So, here is what you need to do to raise the affection of your animals:
 * **For cows and sheep, talk to them.** THIS IS SEPARATE FROM PETTING THEM WITH THE TOUCH GLOVE, YOU WILL HAVE TO HIT THE A BUTTON AFTER YOU FINISH PETTING THEM.
 * **For cows and sheep, brush them with the Touch Glove.** Try to get a score of over 3000 if not over 7000. The threshold for +2 affection is 3000 and the threshold for +3 is 7000. 7000 is difficult to get with a shorn sheep, though.
 * **For cows and sheep, shear or milk them.** Both of these seem to increase affection and shearing multiple times seems to count.
+
+**Animals have limited lifespans.** Birds will die after about 5 years and cows/sheep after about 7. Because the developers thought that it was a good idea to make every heart for animals be 100 FP and every action raises only about 1-3 FP, it should take you 2-3 years of daily brushing/petting/feeding and sunlight exposure where possible to get them to max affection... as long as you're using the touch glove. Yes, the minigame is annoying, but you probably want to bother with it to guarantee you max out the affection in the animal's lifespan. Sorry.
 
 # 12) Casino and Minigame-Related Achievements
 
@@ -1255,7 +1255,7 @@ _Win the Girl Select minigame_
 
 Wait to try this until you've bought the Clock for your house.
 
-Save the game at 6 AM before going outside at all. Go outside for just a second then immediately turn around and go back in. Check your clock - it should say 6:01. If it says 6:00, go outside and try again. If it says 6:02, reload.
+Save the game at 6 AM before going outside at all. Go outside for just a second then immediately turn around and go back in. Check the clock next to your calendar - it should say 6:01. If it says 6:00, go outside and try again. If it says 6:02, reload.
 
 Once it says 6:01, walk over to the shelf that holds your records below your bed and inspect it. You will then be transported to the Girl Select minigame.
 
@@ -1281,7 +1281,7 @@ _Win the Doghouse Battle minigame_
 
 In order to initiate this minigame you will need to check the back of your Doghouse at 4:44 AM. Save your game at 4:30 AM then line up behind the Doghouse and, once it hits 4:40 AM, check it over and over until this minigame hopefully triggers. If you mess it up, just reload your game.
 
-This is a clumsy RPG-esque battle minigame in which you face off against 3 random girls and then the Witch Princess herself. [Ushi no Tane has a complete guide](https://fogu.com/hm6/chan6/mini_doghouse.php) but the strategy boils down to this: charge your Spirit over and over until Super Attack is available. If your enemy knocks you below 120 HP, charge your Spirit until Super Heal is available, then heal yourself up. That's all you need to do, really. Just alternate Super Healing forever until your health is at a place you're comfortable with and hitting them with Super Attacks. There is no limit to how many times you can heal yourself, so it's pretty much impossible to lose. It's just an exercise in tedium.
+This is a clumsy RPG-esque battle minigame in which you face off against 3 random girls and then the Witch Princess herself. [Ushi no Tane has a complete guide](https://fogu.com/hm6/chan6/mini_doghouse.php) but the strategy boils down to this: **charge your Spirit over and over until Super Attack is available.** If your enemy knocks you below 120 HP, **charge your Spirit until Super Heal is available, then heal yourself up.** That's all you need to do, really. Just alternate Super Healing forever until your health is at a place you're comfortable with and hitting them with Super Attacks. There is no limit to how many times you can heal yourself, so it's pretty much impossible to lose. It's just an exercise in tedium.
 
 Once you win, you will receive a Title Bonus item. Ship this item (you may need to use the Basket to do so, I don't remember) to fill out your Shipping List.
  
@@ -1424,14 +1424,20 @@ _Have 312 Super Rare cards_
 _Collect all cards_
 </pre></big>
 
-Cards are a completely worthless collectable you can get at the Casino front desk that take agonizingly long to fill out and you get nothing for completing them. There are over 3000 cards to collect with roughly 620 cards in 5 categories ranging from Common to Super. You can buy a pack of 5 cards for 150g each. There is some [minor manipulation](https://fogu.com/hm6/chan7/harvestcards.php) you can perform with the number listed in the 100th location of your money slot but it's kind of pointless since you'll be on that turbo button so you'll hit all the number places repeatedly anyway. Here's how to fill out your cards:
+Cards are a completely worthless collectable you can get at the Casino front desk. They take agonizingly long to fill out and you get nothing for completing them. There are over 3000 cards to collect with roughly 620 cards in 5 categories ranging from Common to Super. You can buy a pack of 5 cards for 150g each. There is some [minor manipulation](https://fogu.com/hm6/chan7/harvestcards.php) you can perform with the number listed in the 100th location of your money slot but it's kind of pointless since you'll be on that turbo button so you'll hit all the number places repeatedly anyway.
+
+The complication with these achievements is that the Sprite Tree, as aforementioned, is notoriously unstable.
+
+Here's how to fill out your cards:
 
 * Step 1: Map the fast forward button in Retroarch.
 * Step 2: Map the turbo button in Retroarch and set Turbo Mode to "Single Button (Toggle)" and the Turbo Default Button to "A".
 * Step 3: Wait until you have enough money that you're comfortable dropping hundreds of thousands of G on cards.
-* Step 4: Save outside the casino.
+* Step 4: Save **outside** the casino.
 * Step 5: Leave the game on fast forward and turbo buying for a good 10-20 minutes.
-* Step 6: Save outside, repeat until you either unlock achievements or the game freezes up and you have to reset (it's known to become unstable in the Casino, perhaps some kind of memory leak). Or you can just reload the ROM if you want to pre-empt a crash. Thanks to RetroAchievements user **Orph** for warning about the perils of mass buying cards.
+* Step 6: Save outside, repeat until you either unlock achievements or the game freezes up and you have to reset (it's known to become unstable in the Casino, perhaps some kind of memory leak). Or you can just reload the ROM if you want to pre-empt a crash.
+
+Thanks to RetroAchievements user **Orph** for warning about the perils of mass buying cards.
 
 # 13) Affection-based, Random Event, and Heart Event-related Achievements
 
@@ -1468,11 +1474,13 @@ The villagers you CANNOT do this with, and the alternative strategies for them, 
 
 ## Random events
 
-As outlined in the Missables section, there are a variety of Random Events that are both missable and non, and I am not going to go over all of them, because Ushi no Tane has an excellent [page for random events](https://fogu.com/hm6/chan6/random_events.php) and an additional [page for events added in the For Girl version](https://fogu.com/hm6/chan6/forgirl_events.php), and their names will match each Retroachievement. The RA dev has made notes of the missable requirements on all of the random events. Just be mindful of these requirements, e.g. "you are not married".
+As outlined in the Missables section, there are a variety of Random Events that are both missable and non. **I am not going to go over all of them,** because Ushi no Tane has an excellent [page for random events](https://fogu.com/hm6/chan6/random_events.php) and an additional [page for events added in the For Girl version](https://fogu.com/hm6/chan6/forgirl_events.php), and their names will match each Retroachievement. The RA dev has made notes of the missable requirements on all of the random events. Just be mindful of these requirements, e.g. "you are not married".
 
-Aside from being connected to the marriage status of yourself or others, or your child's growth status (your child spends about 2 years in the first growth period and some are specific to that time period, so watch out), there are no time-related events such as "you can only get this on your 1st year". **There is a timeskip after you have a child** and that is what causes a variety of these to be missable or require you to be married/have a child.
+Aside from being connected to the marriage status of yourself or others, or your child's growth status, there are no time-related events such as "you can only get this on your 1st year". **There is a timeskip after you have a child** and that is what causes a variety of these to be missable or require you to be married/have a child. Additionally your child has 3 growth stages (toddler, child and teenager), and some of these achievements are specific to one growth stage. Each stage of growth lasts about 2 years (and they will never grow older than teenager), so you have some time.
 
-Most events simply require you to have people at 200 affection or higher, though some require 250+, meaning that once you're through the affection-raising process outlined above, you'll have a lot of them available to you. Some have irritating requirements like "be here, on a certain day, on a certain time, while it's raining"; reminder that you can manipulate the weather of the day after by saving the night before. If you want it to rain on the 27th, save on the night of the 25th and if you check the weather forecast on the morning of the 26th and it says clear, reload. Also, some achievements that require it to be raining will not work if it's snowing.
+Most events simply require you to have people at 200 affection or higher, though some require 250+. Once you're through the affection-raising process outlined above, you'll have a lot of them available to you. Some have irritating requirements like "be here, on a certain day, on a certain time, while it's raining"; reminder that **you can manipulate the weather of the day after by saving the night before**. If you want it to rain on the 27th, save on the night of the 25th and if you check the weather forecast on the morning of the 26th and it says clear, reload.
+
+Some achievements that require it to be raining will not work if it's snowing.
 
 Some achievements will say "be here between 8:30 AM and 2:30 PM" and not trigger if you show up right away. Consider waiting until more like 11:30 AM and trying again. If an event says 250+ FP and it's not triggering, make sure their affection didn't drop down a little (it decays very slowly over time and at random, as well as from things like littering).
 
@@ -1489,11 +1497,13 @@ RA user Anwonu had trouble getting Family Argument 2 to trigger while married to
 _See all 4 of Griffin's heart events_
 </pre></big>
 
-There are achievements for seeing all of the boys' heart events. They are Grey, Purple, Blue, and Yellow, meaning you simply have to raise their affection to those levels and be in the right place at the right time. I will not list the requirements for all of them, [because Ushi no Tane once again has me covered](https://fogu.com/hm6/forgirl_marriage.php), but I will list good strategies for increasing the boys' affections: an optimal gift that may not be as simple to get, and an easier gift that you can get easily in the early game if you're into early optimization. Many of these require you to have a kitchen and thus the first house upgrade. It's not bad to wait until you have these things because you have no worry about the boys marrying anyone else til your 4th year at the earliest.
+There are achievements for seeing all of the boys' heart events. These are Grey, Purple, Blue, and Yellow Heart, meaning you simply have to raise their affection to those levels and be in the right place at the right time. I will not list the requirements for all of them, [because Ushi no Tane once again has me covered](https://fogu.com/hm6/forgirl_marriage.php), but I will list strategies for increasing the boys' affections: an optimal gift that may be difficult to obtain, and an easier one.
 
-**An optimal gift gives 800 LP, and each boy can only receive one LP increase per day.** 40,000 to 49,999 is the threshold for a yellow heart, which should get you all the heart events. That means about 50 gifts (around 2 seasons) should do it, so you really don't need to rush! Also, the boys' birthdays multiply gifts by 5x, meaning an optimal gift on their birthday would give 4000 LP.
+Many optimal gifts require you to have a kitchen and thus the first house upgrade. It's not bad to wait until you have these things because you have no worry about the boys marrying anyone else til your 4th year at the earliest.
 
-Heart events will stop playing when you are married, so get any of these you're wanting to get before marriage. I assume you also can't get them if they're married to their rivals, but that will only happen if you see all of the Rival heart events and Rival marriages can only happen in Year 4 or later.
+**An optimal gift gives 800 LP, and each boy can only receive one LP increase per day.** 40,000 to 49,999 is the threshold for a yellow heart, which should get you all the heart events. That means about 50 gifts (around 2 seasons) should do it! Also, the boys' birthdays multiply gifts by 5x, meaning an optimal gift on their birthday would give 4000 LP.
+
+Heart events will stop playing when you are married, so get any of these you're wanting to get before marriage. I assume you also can't get them if they're married to their rivals, but that will only happen if you see all of the Rival heart events, and Rival marriages can only happen in Year 4 or later.
 
 Rival events also only play if they're at the given heart level OR BELOW, meaning if you never want to see Muffy and Griffin's Blue heart event, having Griffin at Green heart or above means it will never play. But if you're trying to get the rival marriages AND all of the heart events? Well... now things get tricky. See the Rival Marriages section below for more info.
 
@@ -1501,7 +1511,7 @@ Rival events also only play if they're at the given heart level OR BELOW, meanin
 
 |Name|Optimal Gift|Notes|
 |:--|:--|:--|
-|Carter|Candied Potato|This simple-to-make gift requires a Yam and Cooking Pot and nothing else. His birthday is Spring 11. Cheap inferior gift for earlygame: Riceballs, purchaseable from the Supermarket.|
+|Carter|Candied Potato|Yam+Cooking Pot and nothing else. His birthday is Spring 11. Cheap alternative: Riceballs, purchaseable from the Supermarket.|
 |Griffin|Fish Stew|Another simple gift. Fish Stew requires a Medium or Large Fish in the Cooking Pot. Your Fishing Rod will struggle to catch higher fish until it's been upgraded more, but it's easiest to catch bigger fish at the Beach in my experience. Summer 13 is his birthday. Cheap alternative: Fish of any kind, or Moondrop Flowers.|
 |Gustafa|Hot Milk|Milk+Cooking Pot. See a trend? Any size of milk will do. His birthday's Spring 03. Cheap alternative: Wild flowers of any kind.|
 |Marlin|Wine|Available from the Supermarket. It actually isn't the most optimal gift, that's Elli Leaves, but good luck making those. Just give this dude wine. Spring 24 is his birthday. Cheap alternative: Wild Grapes or any kind of tree fruit.|
@@ -1520,7 +1530,7 @@ These heart events are Grey Heart/Blue Heart/Green Heart/Orange Heart. Grey can 
 
 These events only play if they are at that heart level OR BELOW. Meaning you can see a boy's Blue Heart rival event if he's at Grey, Purple or Blue Heart, but if you raise a boy to Yellow Heart (which you will if you want the "See all of (name)'s Heart Events") without seeing the Green Rival Event, you cannot see it unless you drop him down to Green Heart again by giving him stuff he hates. (If you want to keep a boy from ever getting married, just leave him at Red Heart so Orange Heart never triggers.)
 
-Every boy has an item that loses 5000 love points, so that's certainly doable in short order, but this can only be done once per day and not all of them are simple to obtain. Meaning if you want to 100% the achievements, it's most efficient to wait until you see the rival heart events to raise them above those levels for your own heart events. You can do them gradually as they unlock every year, or just leave them untouched until year 4, whatever you want. Just watch out for the Orange Heart event that triggers the rival marriage!
+Every boy has an item that loses 5000 love points, so that's certainly doable in short order, but this can only be done once per day and not all of these items are simple to obtain. Meaning if you want to 100% the achievements, it's most efficient to wait until you see the rival heart events to raise them above those levels for your own heart events. You can do them gradually as they unlock every year, or just leave them untouched until year 4, whatever you want. Just watch out for the Orange Heart event that triggers the rival marriage!
 
 See information on getting Rival Marriages to trigger [here](https://fogu.com/hm6/chan3/rivals.php) - this is written for the Boys version of the game but all the information on event triggers is still relevant.
 
@@ -1541,15 +1551,17 @@ A simple way to find the Mineral Town boys to give them gifts is to use your Tel
 
 |Name|Optimal Gift|Notes|
 |:--|:--|:--|
-|Cliff|Grilled Fish|Cliff's favorite gift is actually Finest Curry but uhhhhhhh nah man (go [look it up](https://fogu.com/hm6/chan5/cookingrecipes.php) if you want). Grilled Fish requires a Medium Fish and a Frying Pan. He likes a bunch of other recipes too but I found this one to be simplest. He comes into town every Saturday. His birthday is Summer 06 and according to Ushi no Tane he'll be in town for his birthday in Year 7, so make him some curry for that time, I guess, since raising his affection is really gonna drag when you can't even reliably give him the most optimal gift. Don't 100% this game. Cheap alternative: riceballs from the supermarket.|
-|Gray|Baked Corn|Gray is blissfully simple compared to Cliff - Baked Corn is just Corn in an oven, so if you grow some in the Summer make sure to keep some in your fridge for him if you want the achievement for his heart events. He comes into town every Thursday. His birthday is Winter 06. Cheap alternatives are Chocolate and, if you have the 1st Mine unlocked, he likes Copper/Silver/Gold/Mystrile as well. He hangs out in the mine entrance later in the day so it's a good way to get him a quick gift.|
+|Cliff|Grilled Fish|Cliff's favorite gift is actually Finest Curry but uhhhhhhh nah man (go [look it up](https://fogu.com/hm6/chan5/cookingrecipes.php) if you want). He likes a bunch of recipes but Grilled Fish (Medium Fish+Frying Pan) is probably simplest. He comes into town every Saturday. His birthday is Summer 06 and according to Ushi no Tane he'll be in town for his birthday in Year 7, so make him some curry for that time, I guess, since raising his affection is really gonna drag when you can't even reliably give him the most optimal gift. Don't 100% this game. Cheap alternative: riceballs from the supermarket.|
+|Gray|Baked Corn|Gray is blissfully simple compared to Cliff - Baked Corn is just Corn in an oven, so if you grow some in the Summer make sure to keep some in your fridge for him if you want the achievement. He comes into town every Thursday. His birthday is Winter 06. Cheap alternatives are Chocolate and, if you have the 1st Mine unlocked, he likes Copper/Silver/Gold/Mystrile as well.|
 |Kai|Pineapple|As aforementioned, Kai comes every Summer and stays all month whether you have the GBA connectivity enabled or not. Pineapples are his favorite, though they take a long time to grow - you can accelerate this process by growing them in the secret field behind the Waterfall once you unlock it, or simply grow some in your basement if you have one. His birthday is Summer 22. Cheap alternative: Oil (from supermarket), medium/large fish, eggs.|
 |Rick|Spa-Boiled Egg|This is trivial if you unlock the Hot Spring. You can throw eggs of any size into a Hot Spring and receive Spa-Boiled Egg in return. You can even throw stacks of eggs in to receive stacks back! You'll need to unlock a Hot Spring first, of course, which can be done by showing Flora your cat 255 times then [walking to the waterfall late at night](https://fogu.com/hm6/chan6/events/forgirl_a4_hotspring.php). You'll find him in town on Sunday and his birthday is Fall 27. Cheap alternative: bird feed.|
 |Dr. Trent|Milk (any size)|He's a doctor and he wants them bones strong. Give him milk from ur cows and he will love you forever. Fall 19 is his birthday and he'll be in town on his birthday in your 3rd year according to Ushi no Tane. He comes every Wednesday. Cheap alternative: colored grasses from around the valley.|
 
 # Special Girls
 
-"Don't 100% This God Damn Game" strikes again!!! Yay!!!!!!!! So there are 4 bachelorettes that are "special", and the devs left their heart events in for fun even if you, as a girl, cannot marry them. Cool! In the Japanese version you could become (airquoting as hard as I physically can) "best friends" and "live together" and "literally adopt a child to raise together" but in 2008 this was considered unsuitable homo propaganda and was thus norted from the English localization. All that remains is the heart events and the single tear rolling down your cheek as "All The Things She Said" by t.A.T.u. plays in the background when you realize you can't gay marry the cute mermaid.
+"Don't 100% This God Damn Game" strikes again!!! Yay!!!!!!!! So there are 4 bachelorettes that are "special", and the devs left their heart events in for fun even if you, as a girl, cannot marry them. Cool!
+
+In the Japanese version you could become (airquoting as hard as I physically can) "best friends" and "live together" and "literally adopt a child to raise together" but in 2008 this was considered unsuitable homo propaganda and was thus norted from the English localization. All that remains is the heart events and the single tear rolling down your cheek as "All The Things She Said" by t.A.T.u. plays in the background when you realize you can't gay marry the cute mermaid.
 
 All of the girls are completely insane to get the achievements for except for Leia :)
     
@@ -1621,7 +1633,7 @@ Leia sounded pretty normal, right? Maybe you got lured into a false sense of sec
 9. Witch has a purple heart color or higher
 10. You have seen the black heart event 
 
-The animal murder is of course the hardest part here. You may be like, "how the hell am I supposed to do that?". Well... that's what Fodder barns are for, I guess. They collapse all the time, even in Sunny weather. So once you're fine with the concept of innocent blood on your hands, start having Gotz create your murderbarns and fill them up with victims. Or you can just starve them and have them die over time as they get sick, I guess.
+The animal murder is of course the hardest part here. You may be like, "how the hell am I supposed to do that?". Well... that's what Fodder barns are for, I guess. They collapse all the time, even in Sunny weather. So once you're fine with the concept of innocent blood on your hands, start having Gotz create your murderbarns and fill them up with victims. Or you can just starve them and have them die over time as they get sick, I suppose.
 
 I was under the impression that donating a Toadstool to the Harvest Festival made everyone hate you but I documented my Love Points and Friendship Points with people before and after doing so and found no change, even if they attended the event and complained about how awful it tasted. So good news, at least you can poison people with impunity.
 
@@ -1654,7 +1666,7 @@ Keira's heart events, aside from the first one requiring an irritatingly complex
 
 And it's Golden Lumber. That's her favorite gift. Save this for when you've broken the money system with the Seed Maker, or better yet, don't do it at all, because you should not 100% this game.
 
-[Here is the information on her heart events.](https://fogu.com/hm6/chan3/keira.php)
+Her birthday is Winter 26. [Here is the information on her heart events.](https://fogu.com/hm6/chan3/keira.php)
 
 # Marriage-Specific
 
