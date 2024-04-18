@@ -668,16 +668,13 @@ Save before you get the last stone - she gives you 3 options out of 9 possible a
 
 ## Mine Strategies
 
-The basic mine navigation is this: dig around until you find stairs, or until you find a hole. Stairs will take you down 1 floor. Holes will take you down a random number of floors depending on the mine you are in, ranging from 1 floor for the first mine to **up to 300** for the fourth mine.
+The basic mine navigation is this: dig around until you find stairs, or until you find a hole. Stairs will take you down 1 floor. Holes will take you down a random number of floors depending on the mine you are in, ranging from 1 floor for the first mine to **up to 300** for the fourth mine and you will lose stamina proportionate to the amount of floors you fall.
 
-You will lose stamina depending on how many floors you fall, but you will only lose enough stamina to knock you down to zero, meaning if you have 2 stamina and you fall down a hole that takes you down 300 floors, you'll only lose 2 stamina. At 0 stamina you will start losing fatigue instead, so be careful you don't fall down a hole then immediately fall down another, knocking you to 0 stamina and 100 fatigue, killing you instantly.
+You will only lose enough stamina to knock you down to zero, meaning if you have 2 stamina and you fall down a hole that takes you down 300 floors, you'll only lose 2 stamina. At 0 stamina you will start losing fatigue instead, so be careful you don't fall down a hole then immediately fall down another, knocking you to 0 stamina and 100 fatigue and killing you instantly! Immediately pull up a stamina restorative after falling down a deep enough hole, even if enemies are harassing you - as long as the number of the item you're holding goes down, you've successfully consumed that restorative, even if the animation is interrupted.
 
-Generally as soon as you fall down a deep enough hole you want to immediately pull up a stamina restorative and consume it, even if enemies are harassing you - even if they interrupt the animation, as long as the number of the item you're holding goes down, you've successfully consumed that restorative. You don't want to fall down another hole and if you stop to kill the enemies you'll just build up fatigue from being out of stamina.
+### Mine Essentials
 
-I take the following into the mines:
-
-* Hoe and hammer
-* Legendary Sword (once you've unlocked it)
+* Hoe and hammer, and optionally Legendary Sword (once you've unlocked it)
 * Truth Bangle (to see your stamina/fatigue values)
 * Large amounts of Bodigizer XL to restore Stamina (bought from Van)
 * At least one source of Fatigue restorative (White Grass, Black Grass, Turbojolt XL)
@@ -689,17 +686,19 @@ The Harvest Goddess Hat is the real important thing here, an item that reduces S
 
 You can buy the Red Goddess hat (low effect) from Van's shop for 200k, which will unlock him selling the Blue hat (medium effect) for 500k. The Gray hat (cursed) appears in the third mine and can be blessed to become the Green hat (high effect).
 
-These items lower the amount of stamina you lose for using your tools. For your default non-charged tool use (e.g. breaking rocks and tilling dirt in the mine), the Red hat will reduce your stamina decrease from the default 2 to 1. The Blue hat will reduce it to **zero**. The hats also reduce the amount of damage you take from enemies in the mine - the Blue hat and above will reduce enemy damage to nothing, meaning you are impervious to damage and they can only knock you around harmlessly. This means the only stamina you will ever lose is from falling in holes or using your sword, and is a must-have for the 4th mine. I did the 4th mine with the Blue hat.
+These items lower the amount of stamina you lose for using your tools. For default non-charged tool use (e.g. breaking rocks and tilling dirt in the mine), the Red hat will reduce your stamina decrease from the default 2 to 1 and the Blue hat will reduce it to **zero**. The hats also reduce the amount of damage you take from enemies in the mine - the Blue hat and above will reduce damage from most enemies to zero! A must-have for the 4th mine.
 
-As detailed above, falling in holes reduces stamina proportionate to how many floors you fall and caps out at wiping out your current stamina. It is by far the best way to navigate large mines like the 4th Mine. You basically want to equip the Blue hat, run around until you fall into a hole ignoring enemies, immediately chug a Bodigizer XL, then do it again. If you can't find a hole, dig until you find a staircase, then try again.
+You basically want to equip the Blue hat, run around until you fall into a hole ignoring enemies, immediately chug a Bodigizer XL, then do it again. If you can't find a hole, dig until you find a staircase, then try again.
 
-Save. A lot. In both slots. Even if you're doing well, it's possible for a floor to glitch and there not to be a viable way down. This rarely happens, but is worth keeping in mind. As mentioned before you can also get knocked into a hole directly after getting knocked into a hole, wiping out your stamina and fatigue bars instantly.
+Save. A lot. In both slots. Even if you're doing well, it's possible for a floor to glitch and there not to be a viable way down. Also the aforementioned getting knocked into one hole after another.
 
-How much Bodigizer XL you need depends on which Mine you're on. Mine 1 is trivial. Mine 2 and 3 you should need <20 Bodigizer XLs depending on how much you stop to dig. Mine 4 I brought a dozen stacks of 99 (so roughly 1200), but that was slightly overcautious - it took only 66 Bodigizer XLs to carve through my first 10,000 floors. Still, if you've got a lot of money, why not bring more than you need?
+### Stamina Restoratives
 
-Occasionally check the Truth Bangle to see if you've accumulated some Fatigue from running out of stamina and getting pecked at by birds or something (the Blue Hat prevents Stamina loss but not Fatigue loss). The Bodigizer XL restores 1 Fatigue, so you'll restore it over time anyway, but if it's getting kind of high, you can eat a few Black Grasses to return to zero (note: the description lies, they only restore 5 Fatigue, not 10). This is why I advise bringing some Turbojolt XLs or White Grass, just to occasionally take the edge off your Fatigue if needed.
+How much Bodigizer XL you need depends on which Mine you're on. Mine 1 is trivial. Mine 2 and 3 you should need <30 Bodigizer XLs depending on how much you stop to dig. Mine 4 I brought a dozen stacks of 99 (so roughly 1200 of them), but that may be slightly overcautious - it took only 66 Bodigizer XLs to carve through my first 10,000 floors. Still, if you've got a lot of money, why not bring more than you need?
 
-Your Hoe will do more damage to enemies than your Hammer does, and your Sword will do even more. The Sword still lowers stamina a little when you use it even with the Goddess Hat on, so I only use the Sword when I'm annoyed by a large group or taking out a strong enemy.
+The Goddess Hats prevent stamina loss but not fatigue loss so occasionally check the Truth Bangle to see if you've accumulated some Fatigue from running out of stamina and getting pecked at by birds or something. Bodigizer XL restores 1 Fatigue, but if it's getting kind of high, you can eat a few Black Grasses to return to zero (the description lies, they only restore 5 Fatigue, not 10).
+
+You don't *need* the Sword. It'll use up a little stamina even with a Goddess Hat on. But it can be nice for clearing large groups of enemies or taking out beefier ones.
 
 If you're trying for a certain floor, e.g. to find a Cursed Tool or accessory, I suggest this strategy:
 
@@ -708,7 +707,7 @@ If you're trying for a certain floor, e.g. to find a Cursed Tool or accessory, I
 * Reload. Dig in the area you fell until you uncover the hole.
 * Save again.
 * Go in the hole to see if it gets you close to the floor you're aiming to. Say I'm on floor 30 and I want to reach Floor 89. I reload until the hole gets me to something like Floor 83.
-* Save on that floor then dig around until you find stairs and ascend floors one-by-one, saving as you go, until you reach the floor in question.
+* Save on that floor then dig around until you find stairs and ascend floors one-by-one, saving as you go.
 * Save right before your floor of choice when you've uncovered the stairs down.
 * Dig around on your floor of choice. If the item you're looking for does not spawn, reload to the floor just before it and go down the stairs again.
 
