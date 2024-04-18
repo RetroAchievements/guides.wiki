@@ -17,25 +17,23 @@
 
 # 2) Introduction
 
-**Harvest Moon DS Cute** is the "For Girls" version of **Harvest Moon DS** - a sort of Pokemon Platinum-esque release that adds new content while fixing some of the most notorious bugs and exploits of the old version. And you can play as a girl! You can only marry men, though, because even the (airquotes) "best friends" system was famously patched out due to homophobic censorship. Ah, 2008. You Stardew Valley kids have it good.
-
-That said, there is [a patch to replace your sprite with the male player](https://www.romhacking.net/hacks/3781/) that has been added to RA patches. I haven't tested it but if you'd prefer to woo boys as a boy, try it out! Thanks to dev **kiwipatches** for checking the memory values.
-
-As a longtime Harvest Moon fan, I find it to be one of the better titles of the Harvest Moon/Story Of Seasons series. I think it's good both as a nostalgia revisit and for any hardcore farmhead who is curious about Stardew Valley's forefathers, as this was in ConcernedApe (Stardew dev)'s top 3 favorite Harvest Moons and the inspiration is obvious.
+**Harvest Moon DS Cute** is the "For Girls" version of **Harvest Moon DS** - a sort of Pokemon Platinum-esque release that adds new content while fixing some of the most notorious bugs and exploits of the old version.
 
 The base conceit is that you are a farmgirl in Forget-Me-Not Valley. If you ever played A Wonderful Life, yes, same place and same characters. The Harvest Goddess got sealed away along with her 101 Harvest Sprites and you need to free at least 60 of them via doing a bunch of random tasks like "ship a pineapple" or "brush your animals 500 times" in order to release her. (This is also the set's "Win Condition".)
 
-This win condition is relatively simple. I have 26 sprites marked as Easy and 31 marked as Trivial, and many of the sprites marked as Medium or Hard are just a matter of doing some grinding. Pretty simple game to simply tuck under your belt as Beaten.
+You can only play as a girl and only woo boys. There is [a patch to replace your sprite with the male player](https://www.romhacking.net/hacks/3781/) that has been added to RA patches. I haven't tested it but if you'd prefer to woo boys as a boy, try it out! Thanks to dev **kiwipatches** for checking the memory values.
 
-That said, it is full of tedium and questionable game design decisions - and thus so are its achievements.
+As a longtime Harvest Moon fan, I find it to be one of the better titles of the series. I think it's good both as a nostalgia revisit and for any hardcore farmhead who is curious about Stardew Valley's forefathers, as this was in ConcernedApe (Stardew dev)'s top 3 favorite Harvest Moons and the inspiration is obvious. The win condition is quite simple and it isn't hard to tuck it under your belt as Beaten.
 
-I do not blame the RA dev for this. It is purely the game itself having a bunch of bizarre, RNG-based activities and other horrible ideas (such as giving the Harvest Goddess 500 gifts, one per day, when each ingame year is roughly 120 days, as a prerequisite for a _single event_).
+However, it is full of bizarre, RNG-based activities and horrible ideas, meaning the achievement set is likewise full of tedium and questionable game design decisions. (Not the fault of the achievement dev, just the game.)
 
-_**100%ing it is a foolhardy decision and not to be undertaken lightly.**_ That's not like a "haha this game is too strong for you traveler" it's "you can spend 40 minutes resetting for a single item UNSUCCESSFULLY and there are ten of them and that's not even the worst this game has to offer". It's not hardcore gamer cred. It's not even like, endurance gamer cred. It's "thou art foolish" anti-gamer cred, for clowns. I am writing this guide as I attempt to 100% it, both in order to keep my own sanity and serve as a warning for those who may walk in my footsteps.
+As such, _**100%ing it is a foolhardy decision and not to be undertaken lightly.**_ That's not like a "haha this game is too strong for you traveler" it's "you can spend 40 minutes resetting for a single item UNSUCCESSFULLY and there are ten of them and that's not even the worst this game has to offer". It's not hardcore gamer cred. Not even like, endurance gamer cred. It's "thou art foolish" anti-gamer cred, for clowns.
+
+I am writing this guide as I attempt to 100% it, both in order to keep my own sanity and serve as a warning.
 
 ***
 
-This guide was authored by [prettypinkpansy](https://retroachievements.org/user/prettypinkpansy). Thank you first and foremost to [Bryan1150](https://retroachievements.org/user/Bryan1150) for making the set and Cherubae for creating [Ushi no Tane](https://fogu.com/hm6), a fansite whose value CANNOT be understated and you should always have open when you're playing this game. THE VAST MAJORITY of the information here is from UnT. Thank you to the RA players who have come before me and documented eccentricities of this game's set.
+This guide was authored by [prettypinkpansy](https://retroachievements.org/user/prettypinkpansy). Thank you to [Bryan1150](https://retroachievements.org/user/Bryan1150) for making the set and Cherubae, creator of the fansite [Ushi no Tane](https://fogu.com/hm6), and her community. THE VAST MAJORITY of the information here is from UnT and you should always have the site open while playing. Thank you to the RA players who have come before me and documented eccentricities of this game's set.
 
 Thank you to authorblues' community and discord for helping to give me the retroachievements brainpoison as well as double checking my math. Thank you to my best friend for loving, unconditional support and constantly reminding me how fucking stupid this entire endeavor is.
 
@@ -51,21 +49,21 @@ Download DesMuMe STANDALONE. Load the GBA cartridge into the second slot, start 
 TODO: test Bizhawk
 
 # 4) THIS GAME IS UNSTABLE IF RAN FOR TOO LONG
-Though not as buggy as Harvest Moon DS, Harvest Moon DS Cute is not the paragon of stability.
+Though not as buggy as Harvest Moon DS, DS Cute is not the paragon of stability.
 
-The game seems particularly unstable inside the Harvest Sprite Tree and its casino back room. This has been known for years, even on original hardware. RA user **Orph** noted that leaving the game running too long while using fast forward to buy cards in the Tree can cause it to crash, and this tracks with my experience.
+The game seems particularly unstable inside the Harvest Sprite Tree and its casino back room. This has been known for years, even on original hardware. RA user **Orph** noted that leaving the game running too long while using fast forward in the Tree can cause it to crash, and this tracks with my experience.
 
-As little as 20 minutes on fast forward in the sprite tree can cause this and crashes can happen on a delay e.g. the next morning. If you want to be totally safe, reload the ROM into Retroarch if you've just finished a long stint in the sprite tree and saved your game.
+As little as 20 minutes on fast forward in the sprite tree can cause this and crashes can happen on a delay e.g. the next morning. (There are casino minigames and also a collectible card game that requires spending time in the tree, if you're wondering why someone would do such a thing.) If you want to be totally safe, reload the ROM into Retroarch if you've just finished a long stint in the sprite tree and saved your game.
 
 That said, **you're probably safe as long as you don't spend too much time inside the Harvest Sprite tree, and brief visits to buy a few things or hire sprites should be fine.** I've been able to spend hours in other areas, including the mines, without issue. Though I have had my cow and sheep sprites start to glitch out (harmlessly) if I spend too much time in the barn.
 
 Why does this happen? Why does it seem centered around the Sprite Tree? No idea, could be a memory leak. I recommend saving fairly frequently outside of that just because this is a game that rewards being able to easily hop back a day in your progress.
 
-_**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "ROUTE SPLIT" WITH MULTIPLE SAVE FILES (e.g. marrying a different bachelor for the 3 marriage achievements) THEN COPY YOUR EMULATOR'S SAVE FILES, DO NOT USE THE INGAME SAVE SLOTS FOR MULTIPLE SAVES. You know how video games tell you "don't turn the game off while saving"? That's because the game deletes your save before it writes a new one. And I had this very game freeze mid-save once, wiping the save in that slot. However, because I alternated save slots, I had another save, and only lost a day of progress. It could've been worse. A LOT worse. Don't let that be you.
+_**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "ROUTE SPLIT" WITH MULTIPLE SAVE FILES (e.g. marrying a different bachelor for the 3 marriage achievements) THEN COPY YOUR EMULATOR'S SAVE FILES, DO NOT USE THE INGAME SAVE SLOTS FOR MULTIPLE SAVES. If your game freezes mid-save it WILL wipe out the save in that slot so using both slots is vital.
 
 ## Other instability concerns
 
-* The game is known to lock up during the Oven category of the Cooking Contest, so you'll have to skip it. This takes place on Year 4 and any year with the Oven Contest thereafter (there are 6 themes and they recycle in order, so the next one would be Year 10).
+* The game is known to lock up during the Oven category of the Cooking Contest, so you'll have to skip it. This takes place on Year 4 and any year with the Oven Contest thereafter (there are 6 themes and they recycle in order, so the next one would be Year 10)
 * Hitting the Start button during the brief moment of time talking to a villager before they change their facial expression from default to something else, or when there is a brief flash of purple on the bottom screen, may cause the game to lock up and freeze. Thanks Anna_Lynn on the UnT forums for documenting this.
 * I've heard of rare instability/freezing during the rival marriage events, but not experienced any personally. Consider saving before you trigger the Orange Heart event and keeping that save until the wedding proceeds normally.
 * In general, consider backing up your save at the start of every year, both as a safety measure and to have a useful rollback point for missables.
@@ -76,21 +74,21 @@ _**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "RO
 * **There is an ingame set of tutorials** that can be accessed by using Sprite Channel 8 on your bottom screen.
 * **Time does not pass indoors.** Use this for menu and inventory management.
 * **You can tap various icons on your farm info page** including your head, your animals, your shipped items, etc to view detailed breakdowns.
-* **Save every night.** You can abuse this to avoid undesirable weather. If you wake up in the morning and the weather forecast for the next day is a typhoon and you don't feel like dealing with that, reload.
+* **Save every night.**
 * **Get accustomed to the fast forward button** and be shameless about using it.
-* **Do not throw things on the ground.** Throw them in the shipping bin. Throwing things on the ground makes villagers like you less. Yes, even weeds.
+* **Do not throw things on the ground.** Throw them in the shipping bin. Throwing things on the ground makes villagers like you less. Even weeds.
 * **You can give multiple gifts per day... but they must be given one at a time.** Even though you can give someone a stack of 50 apples they will only receive the equivalent affection increase of 1 apple. You have to split the stack and mete them out one at a time.
-* **Splitting stacks is a pain.** You have to "tap lightly" with your stylus (yes, the inventory management is entirely touch-based, no, there's no way around this) which means tapping it for a fraction of a second... much easier to do on real hardware. The only solution I figured out was to tap rapidly with two fingers sideways on my left mouse button until I finally got a brief enough click. Tapping at the very end of my left mouse button can sometimes produce a briefer click, as well. Once you have a cabinet or refrigerator from upgrading your house and using TV Shopping, splitting stacks becomes much easier.
-* **Abuse the Casino's unlocks ASAP.** It will be unlocked automatically after about a week ingame. [See here on how to unlock the rest of the sprites](#brown-sprites). Once you've filled them out, buy some medals, play whichever of the games you prefer (Poker is fastest), then abuse the High/Low game to get high amounts of medals. Do this until you can buy the Love Bangle, Truth Bangle and Teleport Stone, which will respectively let you view love points, view your stamina/fatigue, and _**LET YOU TELEPORT ANYWHERE ON THE MAP INSTANTLY**_. These are all intensely useful, but that last one is your best friend.
-* **Buildings can collapse and are more likely to do so depending on their material.** Animals in a collapsed building WILL die. That Fodder shed may be very inexpensive, but I wouldn't recommend it. Lumber is a little bit better, and Material Stone is a solid choice. It still has a slim chance to break, but Golden Lumber, the only true indestructible option, is prohibitively expensive. It is advised to save the day before a typhoon/snowstorm in case something collapses.
+* **Splitting stacks is a pain.** You have to "tap lightly" with your stylus. Try tapping rapidly with two fingers or tapping at the end of your LMB. Once you have a cabinet or refrigerator from upgrading your house and TV Shopping, splitting stacks becomes much easier.
+* **Abuse the Casino's unlocks ASAP.** It will be unlocked automatically after about a week ingame. [Then unlock the rest of the casino sprites](#brown-sprites). Once you've unlocked them, buy medals, play games, abuse the High/Low game. Do this until you can buy the Love Bangle, Truth Bangle and Teleport Stone, which will respectively let you view love points, view your stamina/fatigue, and _**LET YOU TELEPORT ANYWHERE ON THE MAP INSTANTLY**_.
+* **Buildings can collapse and are more likely to do so depending on weak materials.** Animals in a collapsed building WILL die. It is advised to save the day before a typhoon/snowstorm in case something collapses.
 
 # 6) Less important but still good to know info
 * **Buy the rucksack upgrades as soon as you can.** More inventory space is always good.
-* **Start breaking rocks when you see them.** Larger rocks require an upgraded hammer - you can charge your tools up to use them at higher levels. Rocks will give you material stone, which you can use to make buildings and upgrades.
-* **Those rocks and sticks you find on your farm can be used as a makeshift fence** to pen in your animals. You can also use the material stone/wood stumps you get from breaking rocks and sticks for this, but they degrade over time. Pens are useful to keep your animals from running everywhere, but also wild dogs come out at night and can harass your animals. You can either pen them in or take them inside before 8 PM. Even if you pen them in very securely, the wild dogs may bark at them anyway and your dog may bark at wild dogs, which can alarm your animals and make them unhappy. Consider keeping the dog away from the rest of your animals, and also building pens within pens: a large square fence to keep the wild dogs out, then smaller squares within to contain each type of animal.
+* **Start breaking rocks when you see them.** Larger rocks require an upgraded hammer - you can charge your tools up to use them at higher levels. Rocks will give you material stone, which you can use for buildings and upgrades.
+* **Those rocks and sticks you find on your farm can be used as a makeshift fence** to pen in your animals. You can also use the material stone/wood stumps you get from breaking rocks and sticks for this, but unlike rocks and sticks, they will degrade over time. Build a fence around your farm and smaller pens within for your animals to prevent wild dogs from getting at them.
 * **Animals do not like being out in bad weather.** This includes your pets.
-* **The touch glove is tedious but it is the best way to raise affection.** Raising affection with animals takes an absurdly long time in this game unless you use the Touch Glove and it is required to unlock a bunch of the sprites, so get accustomed to it. Swipe your "stylus" quickly and vigorously. The highest increase is Red heart for petting and at least 7000 LP in the washing minigame, but it's not great for your wrist to go for these consistently, so I simply go for Green in petting and 3000+ points in washing.
-* **You may want to start hiring the Fishing Team right away.** You can only hire one Harvest Sprite team at a time which makes their utility a bit limited - you can have them water or harvest crops, but not both. Pet or feed your animals, but not both. The Fishing Team, on the other hand, gives you a constant low-income stream that is very useful early on, and most of the Fishing Sprites are unlocked from pretty absurd amounts of fishing that are improbable to do on your own. So by having them fish, they'll help unlock their comrades. Also, the final sprite is 50,000 fish, which takes about 3 years of hiring them to accomplish.
+* **The touch glove is tedious but it is the best way to raise affection.** Raising affection with animals takes an absurdly long time unless you use the Touch Glove and it is required to unlock a bunch of sprites, so get accustomed to it. Swipe your "stylus" quickly and vigorously. The highest increase is Red heart for petting and at least 7000 LP in the washing minigame, but it's not great for your wrist, so I go for Green in petting and 3000+ points in washing.
+* **You may want to start hiring the Fishing Team right away.** You can only hire one Harvest Sprite team at a time which makes their utility a bit limited - you can have them pet or feed your animals, but not both. The Fishing Team, on the other hand, gives you a constant low-income stream that is very useful early on, and most of the Fishing Sprites are unlocked from pretty absurd amounts of fishing that are impossible to do on your own. By having them fish, they'll help unlock their comrades. Also, the final sprite is 50,000 fish, which takes about 3 years of hiring them to accomplish.
 * **The Mines are a great place to make money.** By that I mean the surface level Mine, where Flora and Carter are walking around. Dig around in the dirt until you find accessories, which can sell for 2000g each. Very important early on.
 * **You can buy energy restoratives from Van, who comes into town every 3rd and 8th day, and sell items to him.** (13th, 18th, 23rd, etc..) Since this game doesn't have any means to increase your max stamina, having a stack of Bodigizer XLs in your inventory is extremely helpful - they restore 100 stamina each. And since he can buy items straight from you, sometimes for more than they ship for, you can sell him accessories, teleport to the mine, use Bodigizers, mine more accessories, teleport to him, sell... et cetera. A good way to brute force money early on.
 
@@ -120,13 +118,13 @@ _Get your first Silver tool_
 _Get your first Gold tool_
 </pre></big>
 
-You can upgrade a tool using any metal. It goes Copper->Silver->Gold->Mystrile before getting into the more intense mine stuff. If you were to upgrade your tools straight from default to Mystrile, you would not unlock the prerequisites. So make sure you upgrade at least one tool one-at-a-time. May I suggest the Watering Can? Water in the morning, upgrade by one level, and it should be ready the next morning to do more watering.
+You can upgrade a tool using any metal. It goes Copper->Silver->Gold->Mystrile before getting into the more intense mine stuff. If you were to upgrade your tools straight from default to Mystrile, you would not unlock the prerequisites. So make sure you upgrade at least one tool one-at-a-time to get these achievements. May I suggest the Watering Can? Water in the morning, upgrade by one level, and it should be ready the next morning to do more watering.
 
-How do you upgrade your tools in the first place? You'll need to reach that level by using your tools enough (check your progress by tapping your farmer's head on your farm status page) and get an appropriate metal.
+How do you upgrade your tools in the first place? You'll need to reach that level by using your tools enough (check your progress by tapping your farmer's head on your farm status page) then get an appropriate metal.
 
 You can get metals by unlocking the first mine (go into the mine when no one is there, use the Teleport Stone to go there first thing in the morning or wait until after 9 PM) and digging around. [More information including mining inventories here,](https://fogu.com/hm6/chan5/mining.php) but in short, dig with your hoe until you find stairs, then once you're at a level you're satisfied with, break rocks with your hammer. At floor 6 or below all the metals should be available in the rocks. Consider getting, in addition to at least one Copper, Silver and Gold, six Mystrile - one for each of your tools.
 
-## All Of The Mine Achievements Are Missable
+## All Of The Mine Achievements Are Technically Missable
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337453.png">
 
@@ -225,7 +223,7 @@ The song records are bugged and seemingly cannot be unlocked if you marry a Mine
 _Celebrate Lumina and Rock's wedding_
 </pre></big>
     
-There are 5 rival marriages that can trigger if you see all 4 of a rival's heart events. They will all only trigger after 4 years on your farm to give you ample time to woo any of the boys. They are also missable by their very nature, because if Gustafa is the love of your life, Nami will never be able to get that Snufkin nookie.
+There are 5 rival marriages that can trigger if you see all 4 of a rival's heart events. They will all only trigger after 4 years on your farm to give you ample time to woo any of the boys. They are also missable by their very nature, because if Gustafa is the love of your life, Nami will never be able to get that Snufkin nookie. There are no rival marriages for GBA boys or Skye.
 
 See [rival marriages](#rival-marriages) if you want more info on advice for getting these and doing so optimally.
 
@@ -243,7 +241,7 @@ _See all 4 of Carter's heart events_
 _See all 4 of Rick's heart events [GBA]_
 </pre></big>
 
-Pretty sure Heart Events stop playing once you are married, meaning you'll have to see all of them for all the boys before you marry if you want to 100% the game. There are 5 Forget-Me-Not boy heart event achievements and 5 FOMT boy achievements. This is alright for the Forget-Me-Not boys, but somewhat tedious with the GBA boys because, again, it can take three years or more(!) of optimal gifts to get them to Yellow Heart. Check out the [Heart Events](#heart-events) section for more indepth info.
+Pretty sure Heart Events stop playing once you are married, meaning you'll have to see all of them for all the boys before you marry (or the boys marry off to other girls!) if you want to 100% the game. There are 5 Forget-Me-Not boy heart event achievements and 5 FOMT boy achievements. This is alright for the Forget-Me-Not boys, but somewhat tedious with the GBA boys because, again, it can take three years or more(!) of optimal gifts to get them to Yellow Heart. Check out the [Heart Events](#heart-events) section for more indepth info.
 
 However, 100%ing the game is, again, a wildly foolhardy task... because of the Special Bachelorettes left in from the For Boys version. You cannot marry them (or "best friends" them, they removed that in localization) BUT you can still see their heart events. And there's achievements for that.
 
@@ -273,7 +271,7 @@ Don't 100% this damn ass game please. But if you must, check out the [Heart Even
 _Watch Kate and Grant's first argument *You are not married*_
 </pre></big>
 
-There are a variety of these random events that are marked as Missable. Typically, the prerequisite for not missing them is marked in their description - the above example, for instance, requires you to not be married. Events are usually a matter of being in the right place at the right time with everyone involved at high affection. Check out the [Random Events](#random-events-1) section for more info.
+There are a variety of these random events that are marked as Missable. Typically, the prerequisite for not missing them is marked in their description - the above example requires you to not be married. Events are usually a matter of being in the right place at the right time with everyone involved at high affection. Check out the [Random Events](#random-events-1) section for more info.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339011.png">
 
@@ -328,7 +326,7 @@ _Buy the Medium Rucksack_
 _Buy the Large Rucksack_
 </pre></big>
 
-The Rucksack upgrades are very simple. Buy them from the Supermarket. The Large rucksack upgrades after you buy the Medium rucksack. Buy them ASAP as more inventory space is always welcome.
+The Rucksack upgrades are very simple. Buy them from the Supermarket. The Large rucksack upgrades after you buy the Medium rucksack. Buy these ASAP as more inventory space is always welcome.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337425.png">
 
@@ -385,7 +383,7 @@ The Toilet Room is just like the bath room but takes less time and restores less
 _Fully expand your house_
 </pre></big>
 
-You don't have to buy the Bath Room and Toilet Room for this, just get both of the House Upgrades. They'll cost a lot of money unless you get the Stone yourself. Consider mining as much stone as you can then buying the remainder if you're having trouble making the difference.
+You don't have to buy the Bath Room and Toilet Room for this, just get both of the House Upgrades. They'll cost a lot of money unless you get the Stone yourself. Consider mining as much stone as you can then buying the remainder if you're having trouble making up the difference.
 
 You need to buy the Table from the TV Shopping Network before Gotz will let you upgrade your house.
 
@@ -475,9 +473,9 @@ The Mushroom Shed is required if you're going to 100% the game, but it's not ver
 _Build the cottage on the desert island_
 </pre></big>
 
-You will need 900 million gold (900,000,000g) for starters. After making this amount of money (and not falling below that), Thomas will come to your door the next 1st of the month and be like, hey idiot, you have more money than God, wanna buy an island? Say yes and he'll sell it to you. Then you can get Gotz to build a cottage there, which will cost anywhere from 1 million to 300 million depending on which material you'd like. Travel to the island using the boat on the beach.
+You will need 900 million gold (900,000,000g) for starters. After making this amount of money (and not falling below that), Thomas will come to your door the next 1st of the month and be like, hey idiot, wanna buy an island? Then you can get Gotz to build a cottage there, which will cost anywhere from 1 million to 300 million depending on which material you'd like. Travel to the island using the boat on the beach.
 
-How do you make this utterly stupid and astronomical amount of money? Seed upgrades. [This section of the guide](#pluto-strategy-1-the-yams) outlines pretty well how to make big money by upgrading Yams and exploiting the waterfall field/your basements, but basically, plant multiple bags of crops on top of each other to level them up, then put the leveled-up produce into the Seed Maker in your Maker Shed to make Level 2 seeds. Then plant multiple to get Level 3 produce, etc. Yams around level 30-35 should completely trivialize this and they sell for even more if you sell them directly to Van. You can put them in the Cannery in your Maker Shed to sell them for a high price as well.
+How do you make this utterly stupid and astronomical amount of money? Seed upgrades. [This section of the guide](#pluto-strategy-1-the-yams) outlines pretty well how to make big money by upgrading Yams and exploiting the waterfall field/your basements, but basically, plant multiple bags of crops on top of each other to level them up, then put the leveled-up produce into the Seed Maker in your Maker Shed to make Level 2 seeds. Then plant multiple to get Level 3 produce, etc. Yams around level 30-35 should completely trivialize this. You can put them in the Cannery or sell them to Van for even more money.
 
 # 9) Tools and Mining-Related Achievements
 
@@ -515,7 +513,7 @@ Upgrade all your tools. Make sure you upgrade at least one through Copper-Silver
 _Get the legendary sword from the second mine_
 </pre></big>
 
-For info on descending the mines, [see this guide by UnT.](https://fogu.com/hm6/chan5/mine_descent.php) TLDR: bring Bodigizer XLs (bought from Van on the 3rd and 8th) and be prepared to savescum.
+For info on descending the mines, [see this guide by UnT](https://fogu.com/hm6/chan5/mine_descent.php) or scroll down to "Mine Strategies". TLDR: bring Bodigizer XLs (bought from Van on the 3rd and 8th) and be prepared to savescum.
 
 Once your tools are **all fully upgraded to Mystrile including the Fishing Rod**, you can set about getting to the bottom of the Second Mine. That mine is unlocked after you reach the bottom of the First Mine and, again, go into the Mine Entrance while Carter and Flora aren't there (so very early in the morning or very late at night). You can unlock the Second Mine before fully upgrading your tools but you can't get the sword at the bottom of the Second Mine without doing so.
 
@@ -695,7 +693,7 @@ These items lower the amount of stamina you lose for using your tools. For your 
 
 As detailed above, falling in holes reduces stamina proportionate to how many floors you fall and caps out at wiping out your current stamina. It is by far the best way to navigate large mines like the 4th Mine. You basically want to equip the Blue hat, run around until you fall into a hole ignoring enemies, immediately chug a Bodigizer XL, then do it again. If you can't find a hole, dig until you find a staircase, then try again.
 
-Save. A lot. Even if you're doing well, it's possible for a floor to glitch and there not to be a viable way down. This rarely happens, but is worth keeping in mind. As mentioned before you can also get knocked into a hole directly after getting knocked into a hole, wiping out your stamina and fatigue bars instantly.
+Save. A lot. In both slots. Even if you're doing well, it's possible for a floor to glitch and there not to be a viable way down. This rarely happens, but is worth keeping in mind. As mentioned before you can also get knocked into a hole directly after getting knocked into a hole, wiping out your stamina and fatigue bars instantly.
 
 How much Bodigizer XL you need depends on which Mine you're on. Mine 1 is trivial. Mine 2 and 3 you should need <20 Bodigizer XLs depending on how much you stop to dig. Mine 4 I brought a dozen stacks of 99 (so roughly 1200), but that was slightly overcautious - it took only 66 Bodigizer XLs to carve through my first 10,000 floors. Still, if you've got a lot of money, why not bring more than you need?
 
@@ -927,11 +925,11 @@ A reminder you can unlock the fishing rod by visiting Galen, living in the house
 _Rescue all the Purple Team sprites_
 </pre></big>
 
-The Stamina Recovery Team will recover your stamina every 30 minutes, but they're a bit of an odd group to unlock, ranging from slightly to extremely tedious. You can have them heal you once every ingame half-hour. If you're hiring them just to unlock their sprites, you may consider hiring them for a day at a time because it can get tedious hitting the "yes, keep working tomorrow" dialogue every time and if you only hire them for a day, you can skip it. In general, these are some of the more tedious sprites to get since you basically just have to hang around talking to them every 30 minutes until it unlocks.
+The Stamina Recovery Team will recover your stamina every 30 minutes, but they're a bit of an odd group to unlock. You can have them heal you once every ingame half-hour.
 
 The sprites appear at 6 AM and will keep working until 9 PM, meaning you can get, assuming perfectly optimal restores every 30 minutes (you won't get perfectly optimal restores every 30 minutes), 30 uses a day. This means even the easiest recovery sprite, Nette (100 uses), requires a minimum of 4 ingame days spent sitting around doing nothing but talking to them, and Sante (1000 uses) takes ten times that: a little over an ingame month spent this way. These were some of the last sprites I unlocked. May I suggest the fast forward button on your emulator?
 
-I guess you _could_ passively get them over time using them for their intended purpose, perhaps use their stamina restoratives early on when you're mining for accessories to get quick cash OR upgrading your tools by spamming them. That's definitely a thing you can do. However, early game sprite usage is typically better spent on the Fishing Team, because the Purple Team starts out only restoring one-tenth of your stamina per 30 minutes, AKA about 5 uses of your tools without an accessory like the Goddess Hat. They're just... not very good at their job, and you're better off buying some Bodigizer XLs.
+I guess you _could_ passively get them over time using them for their intended purpose. But they're just... not very good at their job, and you're better off buying some Bodigizer XLs.
 
 |Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
@@ -986,13 +984,13 @@ The Sprite Station sprites manage the various TV stations you can watch using yo
 
 |Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
-|**Trivial**|Mercury|Mercury is unlocked from the start of the game. Once rescued Mercury tells you the weather forecast for tomorrow. Weather forecasts are only decided one day in advance, so if you'd like to choose the weather for the 14th, you'd save the night of the 12th, then reload if you wake up on the 13th and find it's not what you want.|
-|**Trivial**|Venus|Purchase an item from the Supermarket for at least 10 days. You can just buy like, a riceball or something. It also doesn't have to be consecutive. This unlocks TV Shopping, which will mostly sell gag products, but occasionally sell something useful, like furniture. Check this every day and buy all the items available, as even when they look worthless like the table, they'll unlock other things (and go towards your "have all the furniture" achievement).|
-|**Easy**|Earth|Rescue 20 lost Harvest Sprites. Once unlocked Earth will tell you information on the Sprites, such as their likes, dislikes, and birthdays, which is definitely information you will remember and not immediately forget. This is the ingame hint system for how to unlock sprites.|
-|**Medium**|Mars|Ship at least 300 of a single item that you have produced on your farm, meaning crops, flowers, tree fruit, milk, eggs, or wool. For example, 300 turnips. You might find this slightly difficult early on. One of the easiest ways to get this is by having some chickens or a crop that regrows quickly, like Strawberries or Yams. [The Van exploit](#pluto-strategy-2-the-van-exploit) probably also applies here. After being unlocked, Mars gives you tips on running your farm.|
+|**Trivial**|Mercury|Mercury is unlocked from the start of the game. Once rescued, Mercury tells you the weather forecast for tomorrow. Weather forecasts are only decided one day in advance, so if you'd like to choose the weather for the 14th, you'd save the night of the 12th, then reload if you wake up on the 13th and find it's not what you want.|
+|**Trivial**|Venus|Purchase an item from the Supermarket for at least 10 days. You can just buy like, a riceball or something. It also doesn't have to be consecutive. This unlocks TV Shopping, which will mostly sell gag products, but occasionally sell something useful, like furniture. Check this every day and buy all the items available. Even when they look worthless like the table, they'll unlock other things (and go towards your "have all the furniture" achievement).|
+|**Easy**|Earth|Rescue 20 lost Harvest Sprites. Once unlocked Earth will tell you information on the Sprites, such as their likes, dislikes, and birthdays. This is also the ingame hint system for how to unlock sprites.|
+|**Medium**|Mars|Ship at least 300 of a single item that you have produced on your farm, meaning crops, flowers, tree fruit, milk, eggs, or wool. For example, 300 turnips. One of the easiest ways to get this is by having some chickens or a crop that regrows quickly, like Strawberries or Yams. [The Van exploit](#pluto-strategy-2-the-van-exploit) probably also applies here. After being unlocked, Mars gives you tips on running your farm.|
 |**Trivial**|Jupiter|Purchase 5 records from Jet at the Sprite Tree. This is very simple because a bunch of them are on sale from the start of the game and most are super cheap. Once unlocked, Jupiter can change your background music.|
 |**Easy**|Saturn|Participate in 3 seasonal festivals. If you want to speed things up, you can enter the Cooking Festival by buying Grape Juice from the Supermarket. Once unlocked, Saturn will tell you when a Festival is being held that day, as well as talk about the festivals upcoming if you check his channel.|
-|**Trivial**|Uranus|Raise at least one villager's friendship to 100. This is one of the easiest sprites to get, considering you can show your cat to most of the villagers in the game over and over to raise their affection to max in a single day. Once unlocked, Uranus plays some little TV shows, most of which are little variety shows but I think one of them is about fishing and one is about cooking? Warning that the screen flashes while the show is playing for... some reason, I guess to imitate an old film reel, but it's pretty **photosensitivity-unfriendly** on an emulator.|
+|**Trivial**|Uranus|Raise at least one villager's friendship to 100. This is one of the easiest sprites to get, considering you can show your cat to most of the villagers in the game over and over to raise their affection to max in a single day. Once unlocked, Uranus plays episodes of a fictional TV show. The screen flashes when playing it and it's pretty **photosensitivity-unfriendly** on an emulator.|
 |**Trivial**|Neptune|Neptune is available from the beginning of the game and has some little tutorials you can go through if you need help with the basic mechanics.|
 |_**Unreasonable**_|Pluto|Much like the dwarf planet he is based on, Pluto should have been excluded from this group. But instead, the developers decided to hate us very much. Pluto is the worst sprite to unlock in the game, as he requires you to ship 100,000 of a single item **that you have produced on your farm**, meaning crops, flowers, tree fruit, milk, eggs, or wool. In fact, Pluto deserves his own section.|
 
@@ -1002,9 +1000,9 @@ Do you want to do this legit? If so, yams. Dear god, Yams. (If not, scroll past 
 
 ![A pixel art yam.](https://i.imgur.com/7KezbYI.png)
 
-You may grow them during the Fall, and grow them in your basement(s) in other seasons. Really, you could do this with any crop that regrows in 2 days, but Yams are the most optimal because of one reason: the secret fast-growing field behind the Waterfall that you unlock with the sword from the bottom of the 2nd Mine speeds up grow time for crops. Doesn't speed up regrow time, though - pineapples might grow in a fraction of the time but still take 5 days to regrow regardless... Except for Yams! For some reason they only take 1 day to regrow on the secret field, meaning that they can be harvested every single day of Fall once they're fully grown.
+Grow them during the Fall, and grow them in your basement(s) in other seasons. Really, you could do this with any crop that regrows in 2 days, but Yams are the most optimal because of one reason: the secret fast-growing field behind the Waterfall that you unlock with the sword from the bottom of the 2nd Mine speeds up grow time for crops. Doesn't speed up regrow time, though - pineapples might grow in a fraction of the time but still take 5 days to regrow regardless... Except for Yams! For some reason they only take 1 day to regrow on the secret field, meaning that **they can be harvested every single day of Fall** once they're fully grown.
 
-I recommend leveling up Yams as well. This is easily done using either your basements or the waterfall field's fast growth and the Maker Machines. Once you have them to a level you're satisfied with (you can calculate crop prices based on levels using [this calculator](https://fogu.com/hm6/chan8/croplevels.php)) you can start making BIG money and it's a good investment of your time considering you need 900 million gold for a particular unlockable. You don't have to replant the entire field when you level up your crops, just keep rotating sections of it.
+I recommend leveling up Yams as well. This is easily done using either your basements or the waterfall field's fast growth and the Seed Maker Machine. Once you have them to a level you're satisfied with (you can calculate crop prices based on levels using [this calculator](https://fogu.com/hm6/chan8/croplevels.php)) you can start making BIG money and it's a good investment of your time considering you need 900 million gold for a particular unlockable. You don't have to replant the entire field when you level up your crops, just keep rotating sections of it.
 
 (How do you level up crops? Plant multiple of the same level of seed on top of each other. For example, sprinkling 2 bags of Level 2 seeds might create some Level 3 crops. Then you put the Level 3 crops in the seed maker, and... et cetera.)
 
@@ -1028,7 +1026,7 @@ Van is the merchant who sells on the 2nd floor of the Inn every 3rd and 8th day 
 
 **Any items you try to sell to Van then back out of selling will count towards your total shipped items**. So offer to sell him a stack of 99 yams or whatever but cancel out, and your shipped yams will increment by 99.
 
-That means for 100,000 shipped items you'll need to offer to sell him things and then refuse a little over 1000 times, because stacks cap out at 99. You may consider fast forward for this, but you'll inevitably sell some of them on accident, so consider bringing a bunch of different stacks of whatever you've chosen as your item of choice. (I still recommend yams due to how fast they grow.) Again, remember that only crops, flowers, tree fruit, milk, eggs, or wool count.
+That means for 100,000 shipped items you'll need to offer then refuse a stack of 99 a little over 1000 times. You may consider fast forward for this, but you'll inevitably sell some of them on accident, so bring multiple stacks of your item of choice. (I still recommend yams due to how fast they grow.) Again, remember that only crops, flowers, tree fruit, milk, eggs, or wool count.
 
 Once your shipped total reaches 100,000, you'll have to throw another one of those items in the shipping bin, at which point you should be congratulated by the Goddess. If Pluto doesn't unlock, go to bed and throw another one in. At that point, he should show up.
 
@@ -1076,7 +1074,9 @@ A simple "just show up" festival. On the first day of Spring, visit the Beach to
 _Receive Chocolates from a boy in the Spring Thanksgiving_
 </pre></big>
 
-You probably won't be able to participate in this until your 2nd year. If a boy is at least Purple Heart with you, he'll give you Cookies. Exit your house during the hours of 6 and 7 AM to meet Marlin, 8 and 9 AM for Gustafa, 10-11 AM for Rock, 12-1 PM for Carter, 2-3 PM for Griffin, and 4-5 PM for Skye. Mineral Town boys don't give you anything.
+You probably won't be able to participate in this until your 2nd year. If a boy is at least Purple Heart with you, he'll give you Cookies. Exit your house during the hours of 6 and 7 AM to meet Marlin, 8 and 9 AM for Gustafa, 10-11 AM for Rock, 12-1 PM for Carter, 2-3 PM for Griffin, and 4-5 PM for Skye. Mineral Town boys don't give you anything. Don't expect to get this on Year 1.
+
+For affection-related events: Griffin is probably the easiest boy to raise affection for (Fish, Moondrop Flowers, and ores from the Mine are favorable gifts). That said, Marlin is the only boy with a "you must be married to him specifically for this event to trigger" Random Event.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337540.png">
 
@@ -1138,7 +1138,7 @@ Have a prize-winning Cow - your cow will need to be something like 10 hearts to 
 _Watch the beautiful Fireworks_
 </pre></big>
 
-Just show up. If a marriage candidate is Green Heart or higher, you can watch with them to gain some Love Points, but even if you don't have anyone there, you can still watch with Kassey and Patrick. **Photosensitivity warning** that the fireworks flash very vividly blue, red, and green in a way that may be uncomfortable to look at on an emulator, especially if you fast forward through them.
+Just show up. If a marriage candidate is Green Heart or higher, you can watch with them to gain some Love Points, but even if you don't have anyone there, you can still watch with Kassey and Patrick to get this achievement. **Photosensitivity warning** that the fireworks flash very vividly blue, red, and green in a way that may be uncomfortable to look at on an emulator, especially if you fast forward through them.
 
 ## Fall
 
@@ -1149,7 +1149,9 @@ Just show up. If a marriage candidate is Green Heart or higher, you can watch wi
 _Provide an ingredient for the Harvest Festival pot_
 </pre></big>
 
-Another "show up" event with a twist. It's a potluck, and you have to bring something! Consider a crop or piece of fruit. A matsutake mushroom harvested from the countryside probably works in a pinch. If you want to get the Witch Princess's heart events then you have to enter a Poisonous Mushroom 5 years in a row. I actually tested it assuming it would tank the affection of those in attendance, but nobody's affection actually seemed to go down which is very funny. Poison the town with impunity I guess lmao
+Another "show up" event with a twist. It's a potluck, and you have to bring something! Consider a crop or piece of fruit. A matsutake mushroom harvested from the countryside probably works in a pinch.
+
+That said, if you're 100%ing or otherwise want to get the Witch Princess's heart events then you have to enter a Poisonous Mushroom 5 years in a row. I've heard it said that it'll piss the town off but I actually tested it and nobody's affection actually seemed to go down which is very funny. Poison the town with impunity I guess lmao
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337542.png">
 
@@ -1178,7 +1180,7 @@ In the days before Fall 30, make sure to buy some chocolate from the Supermarket
 _Help Thomas and get a Golden Lumber in exchange_
 </pre></big>
 
-See [this page](https://fogu.com/hm6/chan6/events/thomas_request.php) for details. In short, save your game the night of Winter 01. When you step out on Winter 02, Thomas will ask you for some kind of item. If it's something you do not have or cannot easily obtain that day, reload and try again. Completing this event is also how you unlock the leader of the Orange Team, so make sure you do it once, but you don't have to bother beyond that if you don't care about the Golden Lumber reward.
+See [this page](https://fogu.com/hm6/chan6/events/thomas_request.php) for details. In short, save your game the night of Winter 01. When you step out on Winter 02, Thomas will ask you for some kind of item. If it's something you do not have or cannot easily obtain that day, reload and try again. Completing this event is also how you unlock the leader of the Orange Team, so make sure you do it at least once, but you don't have to bother beyond that if you don't care about the Golden Lumber reward.
 
 Easy items to get for Thomas include White Grass (growing everywhere in Winter), Black Grass (get that from the mines), and jewelry like Bracelet or Brooch (get that from the opening area of the mines).
 
@@ -1198,7 +1200,7 @@ You have to give boys Chocolate (yes, from the Supermarket again) on Winter 14. 
 _Celebrate the Starry Night with someone special_
 </pre></big>
 
-On the 23rd of Winter, find a male marriage candidate with a Green Heart or higher and ask him to party with you. GBA boys don't count, though you can ask Skye by staying up late on the 22nd if his affection is high enough. You can even do it with Leia, the Goddess, or the Witch if their affection is high enough! On the 24th, go to their place at night (or in the case of Skye or the special bachelorettes, enter your house after 6 PM then leave).
+On the 23rd of Winter, find a male marriage candidate with a Green Heart or higher and ask him to party with you. GBA boys don't count, though you can ask Skye by staying up late on the 22nd if his affection is high enough. You can even do it with Leia or the Witch if their affection is high enough! On the 24th, go to their place at night (or in the case of Skye and the special bachelorettes, enter your house after 6 PM then leave).
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337667.png">
 
@@ -1226,11 +1228,11 @@ Visit the beach at night to eat some noodles. Make sure you save the Buckwheat F
 
 You need 10 hearts to ensure a win.
 
-I've heard it said that 8-9 hearts can win, but I had a 10 heart cow take a *minor* affection decrease shortly before the contest (missed a day of feeding due to bad weather), knocking it just below the threshold for 10 hearts, and it lost. So now I highly recommend you make sure an animal is 10 hearts before you enter it.
+I've heard it said that 8-9 hearts can win, but I had a 10 heart cow take a *minor* affection decrease shortly before the contest (missed a day of feeding due to bad weather), knocking it just below the threshold for 10 hearts, and it lost. I also had a Duck lose at 9 hearts. So now I highly recommend you make sure an animal is 10 hearts before you enter it.
 
-Animals have limited lifespans. Birds will die after about 5 years and cows/sheep after about 7. Because the developers thought that it was a good idea to make every heart for animals be 100 FP and every action raises only about 1-3 FP, it should take you 2-3 years of daily brushing/petting/feeding and sunlight exposure where possible to get them to max affection as long as you're using the touch glove. Yes, the minigame is annoying, but you probably need to bother with it to guarantee you max out the affection in the animal's lifespan, sorry. Milking and shearing seem to also increase affection.
+Animals have limited lifespans. Birds will die after about 5 years and cows/sheep after about 7. Because the developers thought that it was a good idea to make every heart for animals be 100 FP and every action raises only about 1-3 FP, it should take you 2-3 years of daily brushing/petting/feeding and sunlight exposure where possible to get them to max affection as long as you're using the touch glove. Yes, the minigame is annoying, but you probably need to bother with it to guarantee you max out the affection in the animal's lifespan, sorry.
 
-After your animal reaches 10 hearts, stop having it outside. Wild dogs can occasionally aggravate them and even if they're penned in, it can happen seemingly at random. It seems that the max love points is exactly where 10 hearts is, so losing even a single point knocks them down to 9 hearts. Keeping them in the barn/coop means their affection will never drop from these unpredictable circumstances. You can stop using the touch glove at this point, just normal talking/brushing/feeding should be enough.
+After your animal reaches 10 hearts, stop having it outside. Wild dogs can occasionally aggravate them and even if they're penned in, it can happen seemingly at random. It seems that the max love points is exactly the cutoff for 10 hearts, so losing even a single point knocks them down to 9 hearts. Keeping them in the barn/coop means their affection will never drop from these unpredictable circumstances. You can stop using the touch glove at this point, just normal talking/brushing/feeding should be enough.
 
 Make sure you start saving every night the week before an animal contest you're going to enter so if you get a forecast of severe weather that will prevent you from feeding your animals you can reload.
 
@@ -1241,7 +1243,7 @@ So, here is what you need to do to raise the affection of your animals:
 * **Pet them with the Touch Glove.** Try to get a Green Heart (2 FP). You can go for Red Heart (3 FP) but it's going to strain your wrist.
 * **For cows and sheep, talk to them.** THIS IS SEPARATE FROM PETTING THEM WITH THE TOUCH GLOVE, YOU WILL HAVE TO HIT THE A BUTTON AFTER YOU FINISH PETTING THEM.
 * **For cows and sheep, brush them with the Touch Glove.** Try to get a score of over 3000 if not over 7000. The threshold for +2 affection is 3000 and the threshold for +3 is 7000. 7000 is difficult to get with a shorn sheep, though.
-* **For cows and sheep, shear or milk them.** Both of these seem to increase affection and shearing multiple times seems to increase affection for each shear.
+* **For cows and sheep, shear or milk them.** Both of these seem to increase affection and shearing multiple times seems to count.
 
 # 12) Casino and Minigame-Related Achievements
 
@@ -1445,7 +1447,7 @@ Cards are a completely worthless collectable you can get at the Casino front des
 _Become Lumina's best friend_
 </pre></big>
 
-There are achievements for befriending every single villager in the valley, including the Mineral Town villagers and the special NPCs like the Harvest Goddess. Their Friend Points cap out at 255 and can be viewed with the Love Bangle. You can give them gifts to raise this, but the first gift a day will give higher points than any subsequent gifts. It's +9 for their most loved gifts the first time and +3 thereafter. While this is multiplied by birthdays ([see here](https://fogu.com/hm6/chan7/printcalendar.php) for a birthday chart) it's still tedious.
+There are achievements for befriending every single villager in the valley, including the Mineral Town villagers and the special NPCs like the Harvest Goddess. Their Friend Points cap out at 255 and can be viewed with the Love Bangle. You can give them gifts, but the first gift a day will give higher points than any subsequent gifts. It's +9 for their most loved gifts the first time and +3 thereafter. While this is multiplied by birthdays ([see here](https://fogu.com/hm6/chan7/printcalendar.php) for a birthday chart) it's still tedious.
 
 However, there's a fun little exploit you can do to raise everyone's affection.
 
@@ -1462,7 +1464,7 @@ The villagers you CANNOT do this with, and the alternative strategies for them, 
 |Rick|Rick is Popuri's sister and as the resident chicken boy he has a similar hatred of your pets. If you want to 100% the game you should be giving him Spa-Boiled Egg as early as you can anyway, but if you don't plan to 100% by getting his heart events, you can simply throw bird feed at him. Yes, plain old bird feed you can buy for 10g from his sister. It's his special snack, probably. His birthday is Fall 27.|
 |Thomas|Thomas comes to town every evening to pick up your shipments and has irritatingly expensive tastes. That said, he does like Wine, which you can buy from the supermarket for 300g. His birthday is Summer 25.|
 |Mukumuku|Mukumuku is a weird yeti that shows up by the Goddess Pond in the Winter. He's a wild animal and thus does not take kindly to animals. His birthday is Winter 01, so stock up on wild flowers in the seasons beforehand (any flower will do) and give them to him on his birthday. At 15 FP per flower, you should be able to get his affection up to max with 15-20 flowers.|
-|Keira|Keira lives deep in the 3rd mine, sleeping on the 255th floor, and you clearly cannot take your cat there. She loves... a lot of things that are a pain to get, but she really likes Spring/Summer/Fall/Winter Sun, which you can get in the 3rd mine fairly easily. They show up in rocks on floors ending in 1, 2, 3, and 4 respectively - e.g. the 252th floor would drop Summer Suns. Her birthday is Winter 26.|
+|Keira|Keira lives deep in the 3rd mine, sleeping on the 255th floor, and you clearly cannot take your cat there. She loves... a lot of things that are a pain to get, but she likes Spring/Summer/Fall/Winter Sun, which you can get in the 3rd mine fairly easily. They show up in rocks on floors ending in 1, 2, 3, and 4 respectively - e.g. the 252th floor would drop Summer Suns. Her birthday is Winter 26.|
 |Harvest Goddess|She is in a pond and you cannot throw your cat in the water you absolute monster. Just give her gifts normally, you need to give her 500 gifts (ONE PER DAY) for one of her heart events anyway. She loves strawberries. Her birthday is Spring 08. You cannot give gifts to her until you have unlocked her by finding 60 harvest sprites.|
 
 ## Random events
