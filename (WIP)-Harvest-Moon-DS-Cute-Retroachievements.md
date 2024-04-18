@@ -672,6 +672,10 @@ The basic mine navigation is this: dig around until you find stairs, or until yo
 
 You will only lose enough stamina to knock you down to zero, meaning if you have 2 stamina and you fall down a hole that takes you down 300 floors, you'll only lose 2 stamina. At 0 stamina you will start losing fatigue instead, so be careful you don't fall down a hole then immediately fall down another, knocking you to 0 stamina and 100 fatigue and killing you instantly! Immediately pull up a stamina restorative after falling down a deep enough hole, even if enemies are harassing you - as long as the number of the item you're holding goes down, you've successfully consumed that restorative, even if the animation is interrupted.
 
+If you're just trying to reach the bottom of a mine, an easy way to make sure your stamina never runs out is to actually keep the stack of Bodigizer XLs in your hands while you're going from hole to hole, immediately drinking one after each fall.
+
+Even though time does not pass on a mine floor, **a small amount of time will pass going down a floor**. If you're going down enough floors, this can add up into hours. For the 4th mine you'll want to make sure you start early in the day.
+
 ### Mine Essentials
 
 * Hoe and hammer, and optionally Legendary Sword (once you've unlocked it)
