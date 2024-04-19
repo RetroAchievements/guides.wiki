@@ -651,7 +651,7 @@ You do not have to do this before getting married - you only have to worry about
 
 See below for mine strats.
 
-Consider trying to get the Wonderful Stones while you're down there. Also consider killing the Dark Hero (available on floors ending in 000, so 1000, 34000, etc...) for your "Kill all the mine creatures" achievement.
+Consider trying to get the Wonderful Stones while you're down there. Also consider killing the Dark Hero (available on floors ending in 000, so 1000, 34000, etc...) for your "Kill all the mine creatures" achievement. There are also some Dark Heroes on floor 65535.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337448.png">
 
@@ -662,7 +662,7 @@ _Find all the wonderful stones in the 4th mine and ask for the Goddess Gift_
 
 [See here for more information.](https://fogu.com/hm6/chan5/lovelystones.php)
 
-You'll need to find these stones in the 4th mine. There are 9 colors and they spawn on floors ending in 10, 20, 30, 40, 50, 60, 70, 80, and 90. You can only hold one of each stone at a time.
+You'll need to find these stones in the 4th mine. There are 9 colors and they spawn on floors ending in 10, 20, 30, 40, 50, 60, 70, 80, and 90. You can only hold one of each stone at a time. The 9 stones can also potentially spawn in the rocks on the 65535th floor as well but you are not guaranteed to get all of them (I got like 5).
 
 Save before you get the last stone - she gives you 3 options out of 9 possible answers, so you can reload if you don't like her choices. If you're 100%ing this game, I highly recommend selecting "Give me an item" to get the Harvest Goddess's Gift because it is required for your shipping list achievement. The rest of the wishes kind of suck anyway.
 
@@ -671,8 +671,6 @@ Save before you get the last stone - she gives you 3 options out of 9 possible a
 The basic mine navigation is this: dig around until you find stairs, or until you find a hole. Stairs will take you down 1 floor. Holes will take you down a random number of floors depending on the mine you are in, ranging from 1 floor for the first mine to **up to 300** for the fourth mine and you will lose stamina proportionate to the amount of floors you fall.
 
 You will only lose enough stamina to knock you down to zero, meaning if you have 2 stamina and you fall down a hole that takes you down 300 floors, you'll only lose 2 stamina. At 0 stamina you will start losing fatigue instead, so be careful you don't fall down a hole then immediately fall down another, knocking you to 0 stamina and 100 fatigue and killing you instantly! Immediately pull up a stamina restorative after falling down a deep enough hole, even if enemies are harassing you - as long as the number of the item you're holding goes down, you've successfully consumed that restorative, even if the animation is interrupted.
-
-If you're just trying to reach the bottom of a mine, an easy way to make sure your stamina never runs out is to actually keep the stack of Bodigizer XLs in your hands while you're going from hole to hole, immediately drinking one after each fall.
 
 Even though time does not pass on a mine floor, **a small amount of time will pass going down a floor**. If you're going down enough floors, this can add up into hours. For the 4th mine you'll want to make sure you start early in the day.
 
@@ -699,6 +697,8 @@ Save. A lot. In both slots. Even if you're doing well, it's possible for a floor
 ### Stamina Restoratives
 
 How much Bodigizer XL you need depends on which Mine you're on. Mine 1 is trivial. Mine 2 and 3 you should need <30 Bodigizer XLs depending on how much you stop to dig. Mine 4 I brought a dozen stacks of 99 (so roughly 1200 of them), but that may be slightly overcautious - it took only 66 Bodigizer XLs to carve through my first 10,000 floors. Still, if you've got a lot of money, why not bring more than you need?
+
+If you're just trying to reach the bottom of a mine, an easy way to make sure your stamina never runs out is to actually keep the stack of Bodigizer XLs in your hands while you're going from hole to hole, immediately drinking one after each fall.
 
 The Goddess Hats prevent stamina loss but not fatigue loss so occasionally check the Truth Bangle to see if you've accumulated some Fatigue from running out of stamina and getting pecked at by birds or something. Bodigizer XL restores 1 Fatigue, but if it's getting kind of high, you can eat a few Black Grasses to return to zero (the description lies, they only restore 5 Fatigue, not 10).
 
