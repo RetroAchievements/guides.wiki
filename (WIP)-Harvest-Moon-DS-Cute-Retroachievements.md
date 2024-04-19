@@ -1235,7 +1235,7 @@ I've heard it said that 8-9 hearts can win, but I had a 10 heart cow take a *min
 
 **After your animal reaches 10 hearts, stop having it outside.** Wild dogs can occasionally aggravate them and even if they're penned in, it can happen seemingly at random. It seems that the max love points is exactly the cutoff for 10 hearts, so losing even a single point knocks them down to 9 hearts. Keeping them in the barn/coop means their affection will never drop from these unpredictable circumstances. You can stop using the touch glove at this point, just normal talking/brushing/feeding should be enough.
 
-Make sure you save every night the week before an animal contest you're going to enter so if you get a forecast of severe weather that will prevent you from feeding your animals you can reload.
+Make sure you save every night the week before an animal contest you're going to enter so if you get a forecast of severe weather that will prevent you from feeding your animals you can reload. Especially be aware of storms appearing the day before the festival, preventing you from entering your animal in the first place (lol why is this in the game).
 
 So, here is what you need to do to raise the affection of your animals:
 
@@ -1305,7 +1305,52 @@ This requires you to unlock the Harvest Goddess (60 sprites) and then give her a
 _Answer all 35 questions of Channel 9 correctly_
 </pre></big>
 
-TODO
+After unlocking Pluto, he'll quiz you on trivia from various Harvest Moon games, one question per day. All you have to do is answer his questions correctly, but if you get it wrong you'll have to wait until the next day to try again. You can save beforehand.
+
+**Some of these are slightly paraphrased.**
+
+|Game|Question|Answer|
+|:--|:--|:--|
+|A Wonderful Life|Your son could become a professional. What sports event was televised in the valley?|Pesapallo|
+|A Wonderful Life|Romana feels ill. What tool can you receive from her?|Weird Watering Can|
+|A Wonderful Life|Wally was a competitor in what sport?|Marathon|
+|A Wonderful Life|Galen and Hardy have what hobby in common?|Bonsai|
+|A Wonderful Life|What's the name of the plant in Takakura's house that lets you hybridize plants?|Tartan|
+|A Wonderful Life|What's the instrument you can get from Gustafa?|Drums|
+|A Wonderful Life|What is the thing Van always fails at?|Dieting|
+|A Wonderful Life|What is the name of Hugh's father?|Wally|
+|A Wonderful Life|In chapter 1, what fruit did Gustafa give Nami, who looked like she wasn't (it cuts off)|Tomato|
+|A Wonderful Life|What is the name of the item that keeps newly born calfs safe?|Calf Hutch|
+|A Wonderful Life|Where is Murrey's hometown?|Po-Po Valley|
+|A Wonderful Life|What fish sells for the highest?|Huge Sharshark|
+|A Wonderful Life|The bugs flying around Murrey are named Taro and?|Hanako|
+|A Wonderful Life|What did Carter excavate to learn about civilization?|Lithograph|
+|A Wonderful Life|What do you get from Ruby?|Spice|
+|A Wonderful Life|What animal competed with Nina at Turtle Pond?|Turtle|
+|A Wonderful Life|What is Samantha's daughter's name?|Kate|
+|A Wonderful Life|What is the reason for Dr. Hardy's false left eye?|To save patients|
+|A Wonderful Life|What is Chris's job?|News Anchor|
+|A Wonderful Life|What item can you get from Grant?|Clock|
+|A Wonderful Life|What milk do you get from a cow that has just given birth?|Mother's Milk|
+|A Wonderful Life|What breed of animal does Van sell?|Goat|
+|A Wonderful Life|What kind of animal did Romana bring to the farm?|Cat|
+|A Wonderful Life|Rock named a dog without consulting you. What did he name it?|Blue Sky|
+|A Wonderful Life|What can you receive from Wally?|Clippers|
+|A Wonderful Life|At the Inner Inn, who was the champion of the Milk Drinking contest?|Hugh|
+|Friends of Mineral Town|The fish in the hot spring is "King". What is it?|Catfish|
+|Friends of Mineral Town|What is the name of the flower Ellen wanted to see?|White Flower|
+|Friends of Mineral Town|Villagers will get angry at you for leaving something on your farm. What is it?|Golden Lumber|
+|Friends of Mineral Town|What item will Ellen knit for you?|A sock|
+|Friends of Mineral Town|What kind of event is performed at the Beach each year?|Dog Disk|
+|Friends of Mineral Town|Cliff has a part time job. Where is it?|Aja Winery|
+|Friends of Mineral Town|What does the doctor often do on his days off?|Herb Search|
+|Friends of Mineral Town|What is the name of the girl from the orchard that Harris likes?|Aja|
+|Friends of Mineral Town|A Kappa comes out when you throw what vegetable into a lake?|Cucumber|
+
+
+He says you get "luxury goods" for winning but you don't get anything for winning except Relaxtea Leaves.
+
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337995.png">
 
@@ -1657,7 +1702,7 @@ Mercifully unlike SOME deities, the Witch is fine with you giving her a bunch of
 5. Witch has a yellow heart color or higher
 6. You have seen the black, purple, and blue heart events 
 
-You pass out from exhaustion from maxing out your fatigue. I think if you do it in the mines you just die? TODO: look that up. Enjoy nearly a year of passing out!!!!!
+You pass out from exhaustion after running out of stamina and maxing out your fatigue. Enjoy nearly a year of passing out!!!!!
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338340.png">
 
