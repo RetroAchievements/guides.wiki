@@ -1,0 +1,330 @@
+<p align="center">
+  <img src="https://github.com/RetroAchievements/guides/assets/133049176/20dbd507-1e6b-46b4-87cc-1f42a2ece1e6"/>
+</p>
+
+# Summary
+* **Estimated Difficulty**: 4/10
+* **Approximate Time for Mastery**: 10h+
+* **Minimum Playthroughs for Mastery**: 1
+* **Missable Achievements**: 0
+* **Difficulty Specific Achievements**: 0
+* **Most Difficult Achievements**: -
+* **Free-roam/Level Select After Beating the Game?**: Yes, if going back to the hub world, speak to the fairy to select any level you wish to go. The starting ship is not included.
+* **Save System?**: Manual Save, with 5 save slots available (can save at any time).
+* **Stackable Achievements?**: No
+* **Anything that Disables Achievements?**: No
+
+# Credits
+Developer of the achievement set: [WanderingHeiho](https://retroachievements.org/user/WanderingHeiho)\
+RAguide author: [PenguGG](https://retroachievements.org/user/PenguGG)
+
+# Achievements
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375764.png">
+
+<big><pre>
+[Escaping a Cage Match to Reach the Docks (1)](https://retroachievements.org/achievement/332931)
+_Collect all the ducats in the starting ship (pause or clear the stage to trigger)_
+</pre></big>
+`MISSABLE`
+<p>
+
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 25 |
+**Crystals** | 0 |
+**Stars** | 0 |
+
+[Video Guide](https://www.youtube.com/watch?v=D2RUvMEkwts)
+
+<details><summary>Collectibles Checklist</summary>
+
+(25) Ducats: You will find all the ducats of this level on the path to the exit of this level. Move forward and jump on the boxes. Grab the ledge above the boxes and proceed until you find a door to exit the level.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375765.png">
+
+<big><pre>
+[Looking Around to Collect Docking Fees (2)](https://retroachievements.org/achievement/332932)
+_Collect all ducats and crystals in Dark Docks (pause or access a stage select to trigger)_
+</pre></big>
+
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 50 |
+**Crystals** | 5 |
+**Stars** | 0 |
+
+[Video guide](https://www.youtube.com/watch?v=_z5fjei_EZc)
+
+<details><summary>Collectibles Checklist</summary>
+
+(2) Crystals: You'll start in this hub with both of these crystals in sight.
+
+(2) Ducats: If you move past the fountain, to the right of the house you'll find two boxes that can be broken containing ducats.
+
+(3) Ducats: From where you got the two ducats, enter the house to your left. Take the right door. Proceed a little to find three boxes containing ducats.
+
+(6) Ducats: Exactly where you broke the three boxes, look behind you and to the right of the wall you'll find six boxes containing ducats.
+
+(9) Ducats: Exit the house, then enter the house to the right. This room has barrels and boxes all containing ducats.
+
+(9) Ducats: From where you destroyed the barrels, to the right you should see a corridor. In the corridor there are other barrels and boxes to break, with a ducat laying on the ground in between.
+
+(1) Crystal, (4) Ducats: Take the exit near the boxes you just broke. Move to the right, to the pile of boxes. One crystal is in front of a door, while the ducats are on top of the boxes.
+
+(6) Ducats: Go back in front of the exit of the house and move to the left. Here are four barrels and two boxes containing ducats.
+
+(6) Ducats: In front of the boxes you just broke you can drop down to find five ducats on the ground and a box with one ducat.
+
+(2) Crystals: They are in front of two doors that can be reached by jumping on the boxes on the other side of the area.
+
+(5) Ducats: Jump on the boxes to reach a gate that'll open if near it, with the ducats right behind it. This passage will also take you back to area where you started.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375766.png">
+
+<big><pre>
+[Going Nutty as You Leave it to Beaver (5)](https://retroachievements.org/achievement/332933)
+_Clear Beavers' Forest_
+</pre></big>
+`PROGRESSION`
+<p>
+
+This is a simple level that shows the basics of the game, from simply jumping onto the platforms to the combat against enemies, and bells being the designated checkpoints of the level. You'll be throwing stuff at other stuff and pressing buttons with your ground pound moveto open yourself a path, as well as riding a barrel down a river. Right at the end you'll be riding a badger to get the other badgers in their houses. This can take a while, but once you do, mushrooms will appear that'll lead you to the end of the stage.\
+This level also has stars you can collect. When you reach a certain amount of stars you'll get an upgrade to a Kao's move. These can be collected either by defeating enemies or by finding them hidden in the level.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375767.png">
+
+<big><pre>
+[Using and Throwing all the Portable Nuts You can Find (5)](https://retroachievements.org/achievement/332934)
+_Collect all ducats, crystals, and stars in Beavers' Forest (pause or clear the stage to trigger)_
+</pre></big>
+
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 150 |
+**Crystals** | 20 |
+**Stars** | 20 |
+
+[Video guide](https://www.youtube.com/watch?v=XVSDYLX9DGU)
+
+Remember to pause the game once you've collected everything to earn the achievement.
+
+<details><summary>Collectibles Checklist</summary>
+
+(3) Ducats: Right in front of you, in front of the wooden platforms on the water.
+
+(3) Ducats: To the right of the line of ducats before the wooden platforms on the water, you should see three vases that can be broken to get three ducats.
+
+(4) Ducats: They are located on top of the wooden platforms on the water, two on each platform.
+
+(5) Ducats: Past the wooden platforms, you should see them to your right, next to the locked door.
+
+(5) Ducats: You'll find two ducats on the stairs, as well as three vases at the top containing three ducats.
+
+(2) Ducats: After talking with the Beaver, to the right of the door to his house you'll find two boxes containing two ducats.
+
+(3) Crystals: To the right of the boxes you should see the three crystals.
+
+(3) Ducats: Move back in front of the house. Move left while staying close to the house on your right. You should find three barrels containing three ducats.
+
+(3) Ducats: At the end of the fence to your left you'll find three vases that contain three ducats.
+
+(18) Ducats: Proceed to the path behind the house. This path has ducats and vases you can destroy. Beware that some vases contain bombs that'll hurt you. If one comes out, simply jump to avoid the explosion. You'll find another ducat past the fence.
+
+(14) Ducats: After moving past the wooden platforms that you made them appear by hitting the Beaver's signs with nuts, you'll find one ducat in front of the barrel. The rest are all down the river, which you need to ride the barrel to go through. Even if you don't get them on your first try, you can just simply get back to the beginning to try again.
+
+(6) Ducats: These are all around the mushroom-like spring you'll find at the end of the barrel section. If you accidentally move to the spring and jump out of the area, you can just come back here through the barrel section.
+
+(6) Ducats: Past the locked door you opened, you'll find them inside the vases that are around a nut.
+
+(3) Stars, (1) Ducat: Past the log you hit with nuts, defeat the bees to get three stars from each. Then jump onto the platform to the right to get to the lone ducat on there.
+
+(2) Crystals, (1) Ducat: Move forward. Instead of dropping down below, go right and follow the path. At the end of it you'll find the two crystals and one vase containing one ducat.
+
+(3) Ducats: Go back and drop to the area down where there's a butt you'll need to ground pound to progress. Next to it there are three vases containing three ducats.
+
+(6) Ducats: Next to the button there's also a barrel. Ride it to get to the six ducats down the rivers. This is much simpler than the first ride.
+
+(1) Ducat: After the barrel ride, get back in front of the now opened gate. One ducat sits right behind it.
+
+(1) Star, (3) Ducats: Moving forward, you'll see an hammer guy and some barrels to your right. Defeat the hammer guy to get one star. The first three barrels all contains ducats, while the other two contain bombs.
+
+(3) Ducats: After the hammer guy, you should see a net. Before the net, there are three vases containing three ducats.
+
+(9) Ducats: You'll find them all on the net while moving on.
+
+(1) Star: After getting off the net, you'll find a bee that defeated gives you a star.
+
+(1) Star: Right in front of the wooden platform, you'll find another star to the left.
+
+(4) Crystals, (1) Star: Instead of jumping onto that wooden platform, check your right to find another wooden platform. You'll find four crystals and one star past it.
+
+(1) Crystals, (1) Star: Go back to the first wooden platform and go past it. You should see a stack of logs on your path. On top of this stack of logs there's a crystal. Behind it there's also a star.
+
+(3) Ducats, (3) Stars: After the stack of logs you'll find an open area. To your right there are three vases containing three ducats. Moving closer to the water, three spiky guys will appear. Defeating them will get you three stars.
+
+(1) Star: To the left of the wooden platforms that'll appear after defeating the spiky guys, you will find a star hidden behind a rock.
+
+(5) Ducats: After the wooden platforms, to the right of the mill, you'll find three barrels and three vases. One of the barrels contains a bomb.
+
+(5) Ducats: Inside the mill you'll find them right at the entrance.
+
+(2) Crystals, (2) Crystals: After freeing the Beaver, go outside in front of the mill. Instead of going up, move to the left to find a wooden platform. You'll find yourself in a hidden area that contains two crystals and two stars.
+
+(3) Ducats: Go back in front of the mill then go up. Three ducats will be next to a cage with a Beaver inside.
+
+(1) Star: Past the three ducats, you'll be introduced to a predator plant. Defeating it will give you a star.
+
+(1) Star, (4) Crystal, (9) Ducats: Past the porcupines, you'll be at a section with obstacles. Instead of jumping on the platform in front of you, drop down. Here you can find one star, one crystal, and four ducats near you. One crystal is near a spring. Continuing through this area, you'll find another three crystals and five ducats.
+
+(6) Ducats: Jump on the spring to be onto the platform before, while also collecting one ducat. Moving through the obstacles, you'll find one ducat on a platform, four on the platform next to that one.
+
+(3) Ducats: After the obstacles, the ducats are besides the bell.
+
+(5) Ducats, (2) Stars: Move forward to find an hammer guy that'll give you one star. You'll find another on top of the rock to you left. The five ducats are right behind the rock.
+
+(3) Ducats: They're located in the barrels to the left of the house, after the hammer guy.
+
+(1) Ducat: You'll find it right in the middle of the fenced area with Badgers inside.
+
+(3) Crystals: Behind the waterfall, to the left of the fence, you can find three crystals inside the water.
+
+(8) Ducat, (1) Crystal, (2) Stars: After bringing the Badgers in their homes, jump onto the mushrooms to get to these. The stars and the crystal are on a platform to the right that is reachable by using the first mushroom to get to the platforms. The ducats are all on the path to the exit of the level.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375768.png">
+
+<big><pre>
+[A Kangaroo Out of Bond With Barrels (4)](https://retroachievements.org/achievement/332935)
+_[Beavers' Forest] Collect all the ducats in the first barrel section without taking damage (activate checkpoint to start). {Check the official forum topic for info about challenges}_
+</pre></big>
+`MISSABLE`
+<p>
+
+You will take damage if you bump against the walls with the barrel, and the river's current is strong enough that if you're not careful with your movement you'll accidentally get damaged. Move to the ducats by tapping, and adjust yourself according to how close you're to the wall. Some will be close to the wall, so make sure to not move too much into it and rapidly move away once you took the ducat.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375769.png">
+
+<big><pre>
+[More Tension Than You can Bear (5)](https://retroachievements.org/achievement/332936)
+_Clear The Great Escape_
+</pre></big>
+`PROGRESSION`
+<p>
+
+This level will kick things off by being an escape from the bear. It's composed of two sections, both having many ducats scattered all around these sections. The second section of the scape has one part where you're forced to take one of two paths, both of them leading to ducats. You can in theory collect all the ducats in one way, then jump into the water to die to go back to the first bell and start all over to get to the other path that has the missing ducats, as you won't lose the ducats you've collected if you die, and neither are there lives to account for. Overall, this may take you some tries to remember and get it right if you want all the ducats.\
+Boomerangs will be introduced, your way to attack enemies from a distance. You'll be needing them to hit the vines that can hit you when landing on the platforms, possibily even dropping you off them. As the amount of boomerangs you can hold is limited, you should aim at them with R2 to make sure to hit them. They can be used against other enemies too!\
+At the end of the level, you'll need to lure the walking dynamate to the spring that is blocked by ice. Guide it in-between the rocks, and when you've arrived, jump on top of the ice to make the dynamate collide with it.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375770.png">
+
+<big><pre>
+[Using and Throwing all the Portable Nuts You can Find (5)](https://retroachievements.org/achievement/332937)
+_Collect all ducats, crystals, and stars in The Great Escape (pause or clear the stage to trigger)_
+</pre></big>
+
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 200 |
+**Crystals** | 20 |
+**Stars** | 20 |
+
+[Video guide](https://www.youtube.com/watch?v=lM0jrxV0LJQ)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375771.png">
+
+<big><pre>
+[Crashing Into the Bandicoot's Marathon (10)](https://retroachievements.org/achievement/332938)
+_[The Great Escape] In a single life, collect at least 110 ducats and crystals in the bear chase sections (ends from collecting the last ducat from the final springs)_
+</pre></big>
+`MISSABLE`
+<p>
+
+You need to be able to collect all of the ducats located down the path, and of course don't forget about the crystals in between both running sections. It's also important to note that you need to get to the right path at the split section, as it holds more ducats than the other. When you've collected everything in that path, there is just the ducats before the spring and the ducats you'll grab while jumping between the springs, in which you'll get the achievement if you've gotten the right amount.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375772.png">
+
+<big><pre>
+[Ewok the Walk, and Punch the Bunch (5)](https://retroachievements.org/achievement/332939)
+_Clear Great Trees_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375773.png">
+
+<big><pre>
+[Won't Deny That Great Trees Are Made of These (5)](https://retroachievements.org/achievement/332940)
+_Collect all ducats, crystals, and stars in Great Trees (pause or clear the stage to trigger)_
+</pre></big>
+
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 150 |
+**Crystals** | 20 |
+**Stars** | 15 |
+
+[Video guide](https://www.youtube.com/watch?v=qTXvJO3Sldg)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375774.png">
+
+<big><pre>
+[No Purple Coins on This Tall Trunk Slide (5)](https://retroachievements.org/achievement/332941)
+_[Great Trees] From the checkpoint before the slide section without jumping on the slide or falling onto it, clear the rest of the stage without taking damage_
+</pre></big>
+
+Stick to the right side of the slide to avoid some of the bombs. When you go past the first health pick-up and after 3 bombs, you need to detatch from the wall to avoid two bombs that are right on the wall. After avoiding these two, either follow the wall again or avoid the last bombs and go straight to the end of the level.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375775.png">
+
+<big><pre>
+[Initiating the Shaman's Lair Invasion (5)](https://retroachievements.org/achievement/332942)
+_Clear River Raid_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375776.png">
+
+<big><pre>
+[Ready to Make a Withdrawal From the River Banks (5)](https://retroachievements.org/achievement/332943)
+_Collect all ducats, crystals, and stars in River Raid (pause or clear the stage to trigger)_
+</pre></big>
+
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 200 |
+**Crystals** | 20 |
+**Stars** | 20 |
+
+[Video Guide](https://www.youtube.com/watch?v=QB1ZuenfeOc)
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375777.png">
+
+<big><pre>
+[The Raiding Shadow Kangaroo of Legends (10)](https://retroachievements.org/achievement/332944)
+_[River Raid] Clear the stage while getting hurt 6 times or less (starts after the giant plant cutscene)_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375778.png">
+
+<big><pre>
+[Shattering a Sham Man's Barricade (5)](https://retroachievements.org/achievement/332946)
+_Defeat the Shaman in Shaman's Cave_
+</pre></big>
+
+He starts out with his lightning attack that is aimed either where you are or where you're supposed to move to. It does so at certain intervals, but can still be annoying to dodge. If you don't hit the Shaman while the shield is down, the timing gets much shorter.\
+After a few lightning attacks, he'll start to make shockwaves. These can be dodge by jumping, naturally. While he's doing shockwaves, some tiles on the ground will lit up green. Ground Pound these tiles to make the panels reachable for your boomerangs. Hitting all the panels will take down the shield, making the Shaman vulnerable. After a few hits with the boomerangs the shield will be back. Repeat everything until he's defeated.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375779.png">
+
+<big><pre>
+[More Magical Than the Great Tiger (10)](https://retroachievements.org/achievement/332947)
+_[Shaman's Cave] Defeat the Shaman without taking damage_
+</pre></big>
+
+[Video Guide](https://www.youtube.com/watch?v=Iy48JPNkOyk)
+
+To dodge the lightning safely, run in circles. It's enough to mistarget the lightning.\
+After a few attacks, the Shaman will get ready to make shockwaves. Watch for him lifting his staff, and get ready to jump. Then ground pound the tile with the green light and hit the crystals with your boomerangs. From here just hit him constatly to make him not able to attack. Do so until his shield is back, and repeat everything until defeated.
