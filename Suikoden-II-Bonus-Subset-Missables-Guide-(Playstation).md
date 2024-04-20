@@ -136,12 +136,12 @@ You need so many levels for Hero because his strength has to be around 210+ to b
 
 **Rare Drops (10 total)**
 
-A bunch of missable rare drops during the Mercenary Fortress ambush, Sindar Ruins, Muse peace conference, and North Window segments. For the Octopus Urn from the Highland Soldier, the achievement will pop even though you’re getting an unidentified vase, so don’t worry about possibly missing it.
+A bunch of missable rare drops during the Mercenary Fortress ambush, Sindar Ruins, Muse peace conference, and North Window segments. For the Octopus Urn from the Highland Soldier, the achievement will pop even though you’re getting an unidentified vase, so don’t worry about possibly missing it. Later in the game, I recommend getting a Hunter Rune from Jude’s Guardian Deity statue, using either Unicorn/Turtle/Turtle/Unicorn or Unicorn/Unicorn/Turtle/Unicorn plans. Embed it to the character's weapon of your choice, and while their hit accuracy is dramatically lowered, you will be guaranteed an item drop if the attack connects. Some enemies have abysmally low drop chances, so a Hunter Rune will help you out a lot. Sadly, you won't be able to use it during this and the following section of rare drops due to not being able to get the necessary plans this early, so you're forced to rely on old-fashioned grinding.
 
 * XII: GoldBoar - Revenge Earth – Muse overworld #1 (cutoff is taking Tai Ho’s boat to Kuskus)
 * XIII: Highland Soldier (sword) – Octopus Urn – Mercenary Fortress (during Highland’s siege on the fortress. You can fight endless waves of soldiers at the entrance. Cutoff is confronting Luca inside the fortress)
 * XIV: Highland Soldier (spear) – Brass Armor – Mercenary Fortress
-* XV: Nightmare – Guard Robe – Sindar Ruins (cutoff is defeating Double Head)
+* XV: Nightmare – Guard Robe – Sindar Ruins (cutoff is defeating Double Head. You're more likely to find Nightmares in enemy formations _before_ draining the water, as enemy groupings change after this happens)
 * XVI: Salamander – Fire Lizard Rune – Sindar Ruins
 * XVII: Armadilloid – Blue Dragon Urn – Muse-Matilda Border (when Jess asks Hero and Jowy to infiltrate the Highland Camp. Cutoff is entering the camp in disguise)
 * XVIII: KillRabbit – Belt of Strength – Muse-Matilda Border
@@ -196,7 +196,7 @@ This occurs at the conclusion of the story events in Two River. Chaco will be at
 * XXXVII: Highland Soldier (sword) – Fire Wall x 1 – Greenhill #1
 * XXXVIII: Highland Soldier (spear) – Scale Mail – Greenhill #1
 * XL: Melonzoo – Viper Rune – Greenhill Forest #1 (cutoff is leaving Greenhill Forest with Teresa)
-* XLIV: PinkBird – Sylph Rune – Matilda overworld #1 (without Matilda Glitch, the cutoff is Camus and Miklotov joining the Allied Army. With the glitch, the cutoff is escaping from Muse City #2 to Matilda with Miklotov)
+* XLIV: PinkBird – Sylph Rune – Matilda overworld #1 (without Matilda Glitch, the cutoff is Camus and Miklotov joining the Allied Army. With the glitch, the cutoff is escaping from Muse City #3 with Teresa)
 * XLV: PinkBird – Skunk Rune – Matilda overworld #1
 * XLVI: Phantom – Healing Wind x 3 – Matilda overworld #1
 * XLVII: HawkMan – Great Hawk Rune – Rakutei Mountain #1 (same cutoff as Matilda overworld – must bring Humphrey and Futch to enter Rakutei at any time)
@@ -299,7 +299,7 @@ AND
 ![](https://media.retroachievements.org/Badge/357496.png) [Rare Drop XCV (10)](https://retroachievements.org/achievement/320954)
 BOSS Rare Drop - L'Renouille Castle - Obtain a Rage Rune from Seed
 
-For both of these, I recommend getting a Hunter Rune from Jude’s Guardian Deity statue, using either Unicorn/Turtle/Turtle/Unicorn or Unicorn/Unicorn/Turtle/Unicorn plans. Embed it to the character of your choice, and while their hit accuracy is dramatically lowered, you will be guaranteed an item drop if the attack connects. Considering that Culgan and Seed’s drops are only 0.78% likely, having a Hunter Rune would help immensely. For each attempt, you can only get one drop or the other, so resetting is mandatory.
+Considering that Culgan and Seed’s drops are only 0.78% likely, having a Hunter Rune would help immensely. For each attempt, you can only get one drop or the other, so resetting is mandatory.
 
 ***
 
