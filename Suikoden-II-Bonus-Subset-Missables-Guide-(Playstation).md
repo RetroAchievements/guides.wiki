@@ -82,7 +82,7 @@ Defeat Rowd in Kyaro
 
 Defeat Rowd in Kyaro using only Hero and Nanami (and Mukumuku if you recruit him). To trigger the fight, you have to choose “No!!!!” when Rowd confronts Hero and Nanami at their home. If you choose “Captain… why…”, the fight will be bypassed altogether. The Rowd battle is intended to be a forced loss, but with the Matilda Glitch plus some careful routing, you will be able to win this fight.
 
-Upon entering Kyaro and parting company with Jowy and the circus travelers, make a save at the inn. Do not make any saves after this. Go through the story as normal, recruiting Nanami (and Mukumuku if desired) and returning to the Mercenary Fortress. Pass through Toto to the Muse region, perform the Matilda Glitch, and gain loads of levels. Around 35 to 40 should be acceptable. I would recommend at least getting Hero to level 80 on Rakutei Mountain for **Felling the Blue Lighting**, which will be detailed there. Now have your characters die and choose “Don’t give up!” to be taken back to Kyaro. Your levels will be preserved, and you can defeat Rowd now.
+Upon entering Kyaro and parting company with Jowy and the circus travelers, make a save at the inn. _**Do not make any saves after this.**_ Go through the story as normal, recruiting Nanami (and Mukumuku if desired) and returning to the Mercenary Fortress. Pass through Toto to the Muse region, perform the Matilda Glitch, and gain loads of levels. Around 35 to 40 should be acceptable. I would recommend at least getting Hero to level 80 on Rakutei Mountain for **Felling the Blue Lighting**, which will be detailed there. Now have your characters die and choose “Don’t give up!” to be taken back to Kyaro. Your levels will be preserved, and you can defeat Rowd now.
 
 ***
 
