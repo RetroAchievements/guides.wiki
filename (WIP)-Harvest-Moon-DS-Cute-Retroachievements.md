@@ -537,7 +537,9 @@ Read [this guide on cursed tool locations](https://fogu.com/hm6/chan2/alltools.p
 _Find all the cursed tools in the 3rd Mine_
 </pre></big>
 
-Pretty simple... on paper. In practice, you can spend 20+ minutes savescumming for a single tool even when they're supposed to be on that floor. I spread it out by only getting one or two tools per ingame day.
+Pretty simple... on paper. In practice, you can spend 20+ minutes savescumming for a single tool even when they're supposed to be on that floor. I spread it out by only getting one or two tools per ingame day and doing other things at the same time. You can also get duplicates, supposedly. I was lucky and did not encounter any duplicates.
+
+Consider multitasking this with Keira's heart events (she's on the 255th floor of the 3rd mine, give her Gold Lumber or - more cheaply but less affection - the seasonal Suns from the mines) if you're 100%ing.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337256.png">
 
@@ -555,7 +557,7 @@ You will need 100,000g to bless a cursed tool - equip it and call the Church on 
 _Bless all your cursed tools_
 </pre></big>
 
-Simple. Once you've found all the cursed tools, bless them.
+Simple. Once you've found all the cursed tools, bless them. This will cost a total of 600,000g.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337258.png">
 
@@ -564,7 +566,12 @@ Simple. Once you've found all the cursed tools, bless them.
 _Upgrade your axe to the Mythic tier_
 </pre></big>
 
-The Mythic tier is the next (and last) tier after Blessed and there is an achievement for each Mythic tool upgrade. Mythic Stone will appear in the mine **only after all of your tools are blessed.** I highly recommend prioritizing the Watering Can. For information on the floors the Mythic Stone appears on, [see here](https://fogu.com/hm6/chan2/alltools.php).
+The Mythic tier is the next (and last) tier after Blessed and there is an achievement for each Mythic tool upgrade. Mythic Stone will appear in the mine **only after all of your tools are blessed. It will not appear before that.** I highly recommend prioritizing the Watering Can.
+
+Mythic Stone appears on the 3rd mine thus: From floor 0 to 255, **every floor that ends in 0**. From floor 255 to 999, **every floor that ends in 5**.
+10, 20, 40, 130, 240, 265, 355, 595... etc.
+
+Unfortunately, Mythic Stone is very much like cursed tools and accessories in that it is not at all guaranteed to show up on a certain floor, so you may consider saving before going down to a floor with one on it (e.g. save on floor 29 then go down to floor 30, then reload if you don't get any). It shows up when you break rocks instead of tilling dirt. You also need one for your shipped items list.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337450.png">
 
@@ -592,6 +599,8 @@ These three are not dissimilar to the cursed tools in the mine. You'll have to f
 There are ten Accessories in total to find: Friend Broach, Goddess Broach, Kappa Broach, Witch Earrings, Kappa Earrings, Goddess Earrings, Kappa Hat, Goddess Hat, Time Ring, and Speed Boots. Some of them are incredibly useful!
 
 However, this achievement is a pain in the ass, because the items you find are random and YOU CAN GET DUPLICATES. So you can reload and go down to a floor 5 times, finally get an accessory, and... it's one you already have. Hahahahahahahahaha! Hahahaha haahahaha
+
+Consider multitasking this with Keira's heart events (she's on the 255th floor of the 3rd mine, give her Gold Lumber or - more cheaply but less affection - the seasonal Suns from the mines) if you're 100%ing.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337449.png">
 
@@ -1953,6 +1962,8 @@ _Have all song records *Must marry a Forget-Me-Not Valley boy [GBA]_
 You can buy records from Jet, the Harvest Sprite salesman in the Sprite Tree. [Here is a list of records.](https://fogu.com/hm6/chan1/spritestation.php)
 
 There are 10 records available at the beginning, 5 after you get married, 5 after your child grows to its second stage, and 5 for having established GBA connectivity. As stated in the achievement **there is some kind of bug where marrying a Mineral Town boy will not unlock the records properly**, including Kai - you must marry one of the Valley boys, so Griffin, Marlin, Rock, Carter, or Gustafa, in order to get this. I am unsure if Skye works. Thanks to the unfortunate RA user Anwonu for documenting this.
+
+If you're not picky and 100%ing, I believe Marlin is the only one with an event unique to being married to him.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338011.png">
 
