@@ -591,6 +591,8 @@ These three are not dissimilar to the cursed tools in the mine. You'll have to f
 
 There are ten Accessories in total to find: Friend Broach, Goddess Broach, Kappa Broach, Witch Earrings, Kappa Earrings, Goddess Earrings, Kappa Hat, Goddess Hat, Time Ring, and Speed Boots. Some of them are incredibly useful!
 
+However, this achievement is a pain in the ass, because the items you find are random and YOU CAN GET DUPLICATES. So you can reload and go down to a floor 5 times, finally get an accessory, and... it's one you already have. Hahahahahahahahaha! Hahahaha haahahaha
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337449.png">
 
 <big><pre>
@@ -689,6 +691,8 @@ The Harvest Goddess Hat is the real important thing here, an item that reduces S
 You can buy the Red Goddess hat (low effect) from Van's shop for 200k, which will unlock him selling the Blue hat (medium effect) for 500k. The Gray hat (cursed) appears in the third mine and can be blessed to become the Green hat (high effect).
 
 These items lower the amount of stamina you lose for using your tools. For default non-charged tool use (e.g. breaking rocks and tilling dirt in the mine), the Red hat will reduce your stamina decrease from the default 2 to 1 and the Blue hat will reduce it to **zero**. The hats also reduce the amount of damage you take from enemies in the mine - the Blue hat and above will reduce damage from most enemies to zero! A must-have for the 4th mine.
+
+I cannot believe I am saying this but **don't equip the green hat for mining** even if you have it. It'll cut the stamina loss for other things, but for the basic non-charged use of your tools, it once again is up to 1 point of stamina instead of 0. Why? Um... probably something to do with bad math. But the blue hat is more efficient. MAKES SENSE
 
 You basically want to equip the Blue hat, run around until you fall into a hole ignoring enemies, immediately chug a Bodigizer XL, then do it again. If you can't find a hole, dig until you find a staircase, then try again.
 
@@ -1214,7 +1218,7 @@ _Receive a present from Thomas-Claus during Christmas_
 
 You must have Nina (the little old lady) at 200 or more FP then give her Yarn (made with a Maker Machine and Wool from a sheep) of any size WHILE SHE IS INSIDE HER HOUSE, BETWEEN THE 1ST AND 23RD OF WINTER. If you give it to her any other season or while she's outside it won't do anything. She'll knit you a little stocking for your house.
 
-Then, on the 25th, go to bed AFTER 9 PM, NOT BEFORE and Thomas will place a gift inside your stocking.
+Then, on the 25th, go to bed and Thomas will place a gift inside your stocking.
 
 If you made the mistake of not doing this before Nina dies (she fuckin dies after you have a kid), you can still get a stocking through [this super sad event](https://fogu.com/hm6/chan6/events/a8_keepsake.php) where she left one behind for you.
 
@@ -1239,14 +1243,17 @@ Make sure you save every night the week before an animal contest you're going to
 
 So, here is what you need to do to raise the affection of your animals:
 
-* **Leave them outside every day in sunny weather**. Birds are resourceful and will eat bugs or something if they're left outside for a few hours, but for cows and sheep, they need a square of fully-grown grass to graze on. They cannot graze on grass in winter, so I leave them indoors, but you can leave birds out as long as they're not snowing. Feed your animals when they're indoors. If you want to check if an animal has been fed by being left outside for long enough you can tap their icon on the bottom screen to see if there's a food icon to the right of their name.
-* **Pen them in so they do not get attacked or barked at by wild dogs** if you decide to leave them out overnight. If your dog is outside then keep it penned in a separate section so it does not bark at the wild dogs near your animals and startle them.
+* **Leave them outside every day in sunny weather**. Birds are resourceful and will eat bugs or something if they're left outside for a few hours, but for cows and sheep, they need a square of fully-grown grass to graze on. They cannot graze on grass in winter, so I leave them indoors, but you can leave birds out as long as they're not snowing.
+**Feed your animals when they're indoors, obviously.** If you want to check if an animal has been fed by being left outside for long enough you can tap their icon on the bottom screen to see if there's a food icon to the right of their name.
+* **Pen them in so they do not get attacked or barked at by wild dogs** if you decide to leave them out overnight. If your dog is outside then keep it penned in a separate section so it does not bark at the wild dogs near your animals and startle them. Sometimes they can just get annoyed by being left outside anyway, seemingly at random.
 * **Pet them with the Touch Glove.** Try to get a Green Heart (2 FP). You can go for Red Heart (3 FP) but it's going to strain your wrist.
 * **For cows and sheep, talk to them.** THIS IS SEPARATE FROM PETTING THEM WITH THE TOUCH GLOVE, YOU WILL HAVE TO HIT THE A BUTTON AFTER YOU FINISH PETTING THEM.
 * **For cows and sheep, brush them with the Touch Glove.** Try to get a score of over 3000 if not over 7000. The threshold for +2 affection is 3000 and the threshold for +3 is 7000. 7000 is difficult to get with a shorn sheep, though.
 * **For cows and sheep, shear or milk them.** Both of these seem to increase affection and shearing multiple times seems to count.
 
 **Animals have limited lifespans.** Birds will die after about 5 years and cows/sheep after about 7. Because the developers thought that it was a good idea to make every heart for animals be 100 FP and every action raises only about 1-3 FP, it should take you 2-3 years of daily brushing/petting/feeding and sunlight exposure where possible to get them to max affection... as long as you're using the touch glove. Yes, the minigame is annoying, but you probably want to bother with it to guarantee you max out the affection in the animal's lifespan. Sorry.
+
+If your animals start dying from old age before you've gotten them to the contest you can reload to the night before and sleep to try again, because it's random. Yes this feels grim as hell and yes I did have to revive my duck 8 times
 
 # 12) Casino and Minigame-Related Achievements
 
@@ -1311,42 +1318,41 @@ After unlocking Pluto, he'll quiz you on trivia from various Harvest Moon games,
 
 |Game|Question|Answer|
 |:--|:--|:--|
-|A Wonderful Life|Your son could become a professional. What sports event was televised in the valley?|Pesapallo|
-|A Wonderful Life|Romana feels ill. What tool can you receive from her?|Weird Watering Can|
-|A Wonderful Life|Wally was a competitor in what sport?|Marathon|
-|A Wonderful Life|Galen and Hardy have what hobby in common?|Bonsai|
-|A Wonderful Life|What's the name of the plant in Takakura's house that lets you hybridize plants?|Tartan|
-|A Wonderful Life|What's the instrument you can get from Gustafa?|Drums|
-|A Wonderful Life|What is the thing Van always fails at?|Dieting|
-|A Wonderful Life|What is the name of Hugh's father?|Wally|
-|A Wonderful Life|In chapter 1, what fruit did Gustafa give Nami, who looked like she wasn't (it cuts off)|Tomato|
-|A Wonderful Life|What is the name of the item that keeps newly born calfs safe?|Calf Hutch|
-|A Wonderful Life|Where is Murrey's hometown?|Po-Po Valley|
-|A Wonderful Life|What fish sells for the highest?|Huge Sharshark|
-|A Wonderful Life|The bugs flying around Murrey are named Taro and?|Hanako|
-|A Wonderful Life|What did Carter excavate to learn about civilization?|Lithograph|
-|A Wonderful Life|What do you get from Ruby?|Spice|
-|A Wonderful Life|What animal competed with Nina at Turtle Pond?|Turtle|
-|A Wonderful Life|What is Samantha's daughter's name?|Kate|
-|A Wonderful Life|What is the reason for Dr. Hardy's false left eye?|To save patients|
-|A Wonderful Life|What is Chris's job?|News Anchor|
-|A Wonderful Life|What item can you get from Grant?|Clock|
-|A Wonderful Life|What milk do you get from a cow that has just given birth?|Mother's Milk|
-|A Wonderful Life|What breed of animal does Van sell?|Goat|
-|A Wonderful Life|What kind of animal did Romana bring to the farm?|Cat|
-|A Wonderful Life|Rock named a dog without consulting you. What did he name it?|Blue Sky|
-|A Wonderful Life|What can you receive from Wally?|Clippers|
-|A Wonderful Life|At the Inner Inn, who was the champion of the Milk Drinking contest?|Hugh|
-|Friends of Mineral Town|The fish in the hot spring is "King". What is it?|Catfish|
-|Friends of Mineral Town|What is the name of the flower Ellen wanted to see?|White Flower|
-|Friends of Mineral Town|Villagers will get angry at you for leaving something on your farm. What is it?|Golden Lumber|
-|Friends of Mineral Town|What item will Ellen knit for you?|A sock|
-|Friends of Mineral Town|What kind of event is performed at the Beach each year?|Dog Disk|
-|Friends of Mineral Town|Cliff has a part time job. Where is it?|Aja Winery|
-|Friends of Mineral Town|What does the doctor often do on his days off?|Herb Search|
-|Friends of Mineral Town|What is the name of the girl from the orchard that Harris likes?|Aja|
-|Friends of Mineral Town|A Kappa comes out when you throw what vegetable into a lake?|Cucumber|
-
+|AWL|Your son could become a professional. What sports event was televised in the valley?|Pesapallo|
+|AWL|Romana feels ill. What tool can you receive from her?|Weird Watering Can|
+|AWL|Wally was a competitor in what sport?|Marathon|
+|AWL|Galen and Hardy have what hobby in common?|Bonsai|
+|AWL|What's the name of the plant in Takakura's house that lets you hybridize plants?|Tartan|
+|AWL|What's the instrument you can get from Gustafa?|Drums|
+|AWL|What is the thing Van always fails at?|Dieting|
+|AWL|What is the name of Hugh's father?|Wally|
+|AWL|In chapter 1, what fruit did Gustafa give Nami, who looked like she wasn't (it cuts off)|Tomato|
+|AWL|What is the name of the item that keeps newly born calfs safe?|Calf Hutch|
+|AWL|Where is Murrey's hometown?|Po-Po Valley|
+|AWL|What fish sells for the highest?|Huge Sharshark|
+|AWL|The bugs flying around Murrey are named Taro and?|Hanako|
+|AWL|What did Carter excavate to learn about civilization?|Lithograph|
+|AWL|What do you get from Ruby?|Spice|
+|AWL|What animal competed with Nina at Turtle Pond?|Turtle|
+|AWL|What is Samantha's daughter's name?|Kate|
+|AWL|What is the reason for Dr. Hardy's false left eye?|To save patients|
+|AWL|What is Chris's job?|News Anchor|
+|AWL|What item can you get from Grant?|Clock|
+|AWL|What milk do you get from a cow that has just given birth?|Mother's Milk|
+|AWL|What breed of animal does Van sell?|Goat|
+|AWL|What kind of animal did Romana bring to the farm?|Cat|
+|AWL|Rock named a dog without consulting you. What did he name it?|Blue Sky|
+|AWL|What can you receive from Wally?|Clippers|
+|AWL|At the Inner Inn, who was the champion of the Milk Drinking contest?|Hugh|
+|FOMT|The fish in the hot spring is "King". What is it?|Catfish|
+|FOMT|What is the name of the flower Ellen wanted to see?|White Flower|
+|FOMT|Villagers will get angry at you for leaving something on your farm. What is it?|Golden Lumber|
+|FOMT|What item will Ellen knit for you?|A sock|
+|FOMT|What kind of event is performed at the Beach each year?|Dog Disk|
+|FOMT|Cliff has a part time job. Where is it?|Aja Winery|
+|FOMT|What does the doctor often do on his days off?|Herb Search|
+|FOMT|What is the name of the girl from the orchard that Harris likes?|Aja|
+|FOMT|A Kappa comes out when you throw what vegetable into a lake?|Cucumber|
 
 He says you get "luxury goods" for winning but you don't get anything for winning except Relaxtea Leaves.
 
@@ -1518,7 +1524,7 @@ The villagers you CANNOT do this with, and the alternative strategies for them, 
 |Rick|Rick is Popuri's sister and as the resident chicken boy he has a similar hatred of your pets. If you want to 100% the game you should be giving him Spa-Boiled Egg as early as you can anyway, but if you don't plan to 100% by getting his heart events, you can simply throw bird feed at him. Yes, plain old bird feed you can buy for 10g from his sister. It's his special snack, probably. His birthday is Fall 27.|
 |Thomas|Thomas comes to town every evening to pick up your shipments and has irritatingly expensive tastes. That said, he does like Wine, which you can buy from the supermarket for 300g. His birthday is Summer 25.|
 |Mukumuku|Mukumuku is a weird yeti that shows up by the Goddess Pond in the Winter. He's a wild animal and thus does not take kindly to animals. His birthday is Winter 01, so stock up on wild flowers in the seasons beforehand (any flower will do) and give them to him on his birthday. At 15 FP per flower, you should be able to get his affection up to max with 15-20 flowers.|
-|Keira|Keira lives deep in the 3rd mine, sleeping on the 255th floor, and you clearly cannot take your cat there. She loves... a lot of things that are a pain to get, but she likes Spring/Summer/Fall/Winter Sun, which you can get in the 3rd mine fairly easily. They show up in rocks on floors ending in 1, 2, 3, and 4 respectively - e.g. the 252th floor would drop Summer Suns. Her birthday is Winter 26.|
+|Keira|Keira lives deep in the 3rd mine, sleeping on the 255th floor, and you clearly cannot take your cat there. Her favorite gift is Golden Lumber, so you may want to skip this until you've broken the money system. But she also likes Spring/Summer/Fall/Winter Sun, which you can get in the 3rd mine fairly easily. They show up in rocks on floors ending in 1, 2, 3, and 4 respectively - e.g. the 252th floor would drop Summer Suns. Her birthday is Winter 26.|
 |Harvest Goddess|She is in a pond and you cannot throw your cat in the water you absolute monster. Just give her gifts normally, you need to give her 500 gifts (ONE PER DAY) for one of her heart events anyway. She loves strawberries. Her birthday is Spring 08. You cannot give gifts to her until you have unlocked her by finding 60 harvest sprites.|
 
 ## Random events
@@ -1713,7 +1719,7 @@ _See all 4 of Keira's heart events_
 
 Keira's heart events, aside from the first one requiring an irritatingly complex curry, are quite trivial. However, the problem is that you need to raise her affection. You know, the girl who lives on the 255th floor of the 3rd Mine. And you can only give 1 gift to raise Love Points per day. So, about 50 forays into the mine specifically to raise her affection to Yellow Heart, if you use the most optimal gift (800 LP increase).
 
-And it's Golden Lumber. That's her favorite gift. Save this for when you've broken the money system with the Seed Maker, or better yet, don't do it at all, because you should not 100% this game.
+And it's Golden Lumber. That's her favorite gift. Save this for when you've broken the money system with the Seed Maker, or better yet, don't do it at all, because you should not 100% this game. But if you want to, consider multitasking it with the mining events like upgrading your tools to Mythic or getting all the cursed accessories.
 
 Her birthday is Winter 26. [Here is the information on her heart events.](https://fogu.com/hm6/chan3/keira.php)
 
