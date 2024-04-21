@@ -38,7 +38,7 @@ As a longtime Harvest Moon fan, I find it to be one of the better titles of the 
 
 However, it is full of bizarre, RNG-based activities and horrible ideas, meaning the achievement set is likewise full of tedium and questionable game design decisions. (Not the fault of the achievement dev, just the game.)
 
-As such, _**100%ing it is a foolhardy decision and not to be undertaken lightly.**_ That's not like a "haha this game is too strong for you traveler" it's "you can spend 40 minutes resetting for a single item UNSUCCESSFULLY and there are ten of them and that's not even the worst this game has to offer". It's not hardcore gamer cred. Not even like, endurance gamer cred. It's "thou art foolish" anti-gamer cred, for clowns.
+As such, _**100%ing it is a foolhardy decision and not to be undertaken lightly.**_ That's not like a "haha this game is too strong for you traveler" it's "you can spend 40 minutes resetting for a single item UNSUCCESSFULLY and there are ten of them and that's not even the worst this game has to offer". It's not hardcore gamer cred. Not even like, endurance gamer cred. It's "thou art foolish" anti-gamer cred, for clowns. If you want to 100% (don't) see [here](#15-important-information-for-100ing-the-game) for things to know in advance.
 
 I am writing this guide as I attempt to 100% it, both in order to keep my own sanity and serve as a warning.
 
@@ -1282,106 +1282,7 @@ If your animals start dying from old age before you've gotten them to the contes
 
 # 12) Casino and Minigame-Related Achievements
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337990.png">
-
-<big><pre>
-[Girl Remembrance (3)](https://retroachievements.org/achievement/305253)
-_Win the Girl Select minigame_
-</pre></big>
-
-Wait to try this until you've bought the Clock for your house.
-
-Save the game at 6 AM before going outside at all. Go outside for just a second then immediately turn around and go back in. Check the clock next to your calendar - it should say 6:01. If it says 6:00, go outside and try again. If it says 6:02, reload.
-
-Once it says 6:01, walk over to the shelf that holds your records below your bed and inspect it. You will then be transported to the Girl Select minigame.
-
-You will be shown a variety of bachelorettes facing various directions and have a brief moment to memorize them before being asked a random question - how many instances of Flora there were, how many were facing a certain direction, etc. This is obviously a little difficult, so what you can do is pause the game by hitting Start to look at it a little longer. You can even take a screenshot if you want.
-
-Answer correctly and you'll get the achievement. Answer incorrectly and you won't. Either way, the game ends and you won't be able to play again until the next day.
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337991.png">
-
-<big><pre>
-[Witch's Bears (10)](https://retroachievements.org/achievement/305254)
-_Win the Bear Shuffle minigame_
-</pre></big>
-
-TODO
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337992.png">
-
-<big><pre>
-[Harvest Fantasy (10)](https://retroachievements.org/achievement/305255)
-_Win the Doghouse Battle minigame_
-</pre></big>
-
-In order to initiate this minigame you will need to check the back of your Doghouse at 4:44 AM. Save your game at 4:30 AM then line up behind the Doghouse and, once it hits 4:40 AM, check it over and over until this minigame hopefully triggers. If you mess it up, just reload your game.
-
-This is a clumsy RPG-esque battle minigame in which you face off against 3 random girls and then the Witch Princess herself. [Ushi no Tane has a complete guide](https://fogu.com/hm6/chan6/mini_doghouse.php) but the strategy boils down to this: **charge your Spirit over and over until Super Attack is available.** If your enemy knocks you below 120 HP, **charge your Spirit until Super Heal is available, then heal yourself up.** That's all you need to do, really. Just alternate Super Healing forever until your health is at a place you're comfortable with and hitting them with Super Attacks. There is no limit to how many times you can heal yourself, so it's pretty much impossible to lose. It's just an exercise in tedium.
-
-Once you win, you will receive a Title Bonus item. Ship this item (you may need to use the Basket to do so, I don't remember) to fill out your Shipping List.
- 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337993.png">
-
-<big><pre>
-[RNGoddess (5)](https://retroachievements.org/achievement/305256)
-_Score 10 points in the Guess High/Low minigame_
-</pre></big>
-
-This requires you to unlock the Harvest Goddess (60 sprites) and then give her a number of gifts. 20 gifts will get her to play the game with you for the first time, and then again every 10 gifts afterward. She gives you some seeds as a prize so make sure your tool slot is empty. The game is extremely RNG, so consider saving before you throw that gift in. Simply play the odds - anything 4 or below you should answer "Higher", and anything 6 or higher answer "Lower".
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337994.png">
-
-<big><pre>
-[Bokumono Knowledge (10)](https://retroachievements.org/achievement/305257)
-_Answer all 35 questions of Channel 9 correctly_
-</pre></big>
-
-After unlocking Pluto, he'll quiz you on trivia from various Harvest Moon games, one question per day. All you have to do is answer his questions correctly, but if you get it wrong you'll have to wait until the next day to try again. You can save beforehand.
-
-**Some of these are slightly paraphrased.**
-
-|Game|Question|Answer|
-|:--|:--|:--|
-|AWL|Your son could become a professional. What sports event was televised in the valley?|Pesapallo|
-|AWL|Romana feels ill. What tool can you receive from her?|Weird Watering Can|
-|AWL|Wally was a competitor in what sport?|Marathon|
-|AWL|Galen and Hardy have what hobby in common?|Bonsai|
-|AWL|What's the name of the plant in Takakura's house that lets you hybridize plants?|Tartan|
-|AWL|What's the instrument you can get from Gustafa?|Drums|
-|AWL|What is the thing Van always fails at?|Dieting|
-|AWL|What is the name of Hugh's father?|Wally|
-|AWL|In chapter 1, what fruit did Gustafa give Nami, who looked like she wasn't (it cuts off)|Tomato|
-|AWL|What is the name of the item that keeps newly born calfs safe?|Calf Hutch|
-|AWL|Where is Murrey's hometown?|Po-Po Valley|
-|AWL|What fish sells for the highest?|Huge Sharshark|
-|AWL|The bugs flying around Murrey are named Taro and?|Hanako|
-|AWL|What did Carter excavate to learn about civilization?|Lithograph|
-|AWL|What do you get from Ruby?|Spice|
-|AWL|What animal competed with Nina at Turtle Pond?|Turtle|
-|AWL|What is Samantha's daughter's name?|Kate|
-|AWL|What is the reason for Dr. Hardy's false left eye?|To save patients|
-|AWL|What is Chris's job?|News Anchor|
-|AWL|What item can you get from Grant?|Clock|
-|AWL|What milk do you get from a cow that has just given birth?|Mother's Milk|
-|AWL|What breed of animal does Van sell?|Goat|
-|AWL|What kind of animal did Romana bring to the farm?|Cat|
-|AWL|Rock named a dog without consulting you. What did he name it?|Blue Sky|
-|AWL|What can you receive from Wally?|Clippers|
-|AWL|At the Inner Inn, who was the champion of the Milk Drinking contest?|Hugh|
-|FOMT|The fish in the hot spring is "King". What is it?|Catfish|
-|FOMT|What is the name of the flower Ellen wanted to see?|White Flower|
-|FOMT|Villagers will get angry at you for leaving something on your farm. What is it?|Golden Lumber|
-|FOMT|What item will Ellen knit for you?|A sock|
-|FOMT|What kind of event is performed at the Beach each year?|Dog Disk|
-|FOMT|Cliff has a part time job. Where is it?|Aja Winery|
-|FOMT|What does the doctor often do on his days off?|Herb Search|
-|FOMT|What is the name of the girl from the orchard that Harris likes?|Aja|
-|FOMT|A Kappa comes out when you throw what vegetable into a lake?|Cucumber|
-
-He says you get "luxury goods" for winning but you don't get anything for winning except Relaxtea Leaves.
-
-
+## Casino-related
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337995.png">
 
@@ -1461,6 +1362,8 @@ _Buy the Miracle Gloves_
 </pre></big>
 
 TODO
+
+### Trading Cards
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338004.png">
 
@@ -1519,6 +1422,107 @@ Here's how to fill out your cards:
 
 Thanks to RetroAchievements user **Orph** for warning about the perils of mass buying cards.
 
+## Minigames
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337990.png">
+
+<big><pre>
+[Girl Remembrance (3)](https://retroachievements.org/achievement/305253)
+_Win the Girl Select minigame_
+</pre></big>
+
+Wait to try this until you've bought the Clock for your house.
+
+Save the game at 6 AM before going outside at all. Go outside for just a second then immediately turn around and go back in. Check the clock next to your calendar - it should say 6:01. If it says 6:00, go outside and try again. If it says 6:02, reload.
+
+Once it says 6:01, walk over to the shelf that holds your records below your bed and inspect it. You will then be transported to the Girl Select minigame.
+
+You will be shown a variety of bachelorettes facing various directions and have a brief moment to memorize them before being asked a random question - how many instances of Flora there were, how many were facing a certain direction, etc. This is obviously a little difficult, so what you can do is pause the game by hitting Start to look at it a little longer. You can even take a screenshot if you want.
+
+Answer correctly and you'll get the achievement. Answer incorrectly and you won't. Either way, the game ends and you won't be able to play again until the next day.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337991.png">
+
+<big><pre>
+[Witch's Bears (10)](https://retroachievements.org/achievement/305254)
+_Win the Bear Shuffle minigame_
+</pre></big>
+
+TODO
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337992.png">
+
+<big><pre>
+[Harvest Fantasy (10)](https://retroachievements.org/achievement/305255)
+_Win the Doghouse Battle minigame_
+</pre></big>
+
+In order to initiate this minigame you will need to check the back of your Doghouse at 4:44 AM. Save your game at 4:30 AM then line up behind the Doghouse and, once it hits 4:40 AM, check it over and over until this minigame hopefully triggers. If you mess it up, just reload your game.
+
+This is a clumsy RPG-esque battle minigame in which you face off against 3 random girls and then the Witch Princess herself. [Ushi no Tane has a complete guide](https://fogu.com/hm6/chan6/mini_doghouse.php) but the strategy boils down to this: **charge your Spirit over and over until Super Attack is available.** If your enemy knocks you below 120 HP, **charge your Spirit until Super Heal is available, then heal yourself up.** That's all you need to do, really. Just alternate Super Healing forever until your health is at a place you're comfortable with and hitting them with Super Attacks. There is no limit to how many times you can heal yourself, so it's pretty much impossible to lose. It's just an exercise in tedium.
+
+Once you win, you will receive a Title Bonus item. Ship this item (you may need to use the Basket to do so, I don't remember) to fill out your Shipping List.
+ 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337993.png">
+
+<big><pre>
+[RNGoddess (5)](https://retroachievements.org/achievement/305256)
+_Score 10 points in the Guess High/Low minigame_
+</pre></big>
+
+This requires you to unlock the Harvest Goddess (60 sprites) and then give her a number of gifts. 20 gifts will get her to play the game with you for the first time, and then again every 10 gifts afterward. She gives you some seeds as a prize so make sure your tool slot is empty. The game is extremely RNG, so consider saving before you throw that gift in. Simply play the odds - anything 4 or below you should answer "Higher", and anything 6 or higher answer "Lower".
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337994.png">
+
+<big><pre>
+[Bokumono Knowledge (10)](https://retroachievements.org/achievement/305257)
+_Answer all 35 questions of Channel 9 correctly_
+</pre></big>
+
+After unlocking [Pluto](#pluto-strategy-1-the-yams) (ugh), he'll quiz you on trivia from various Harvest Moon games, one question per day. All you have to do is answer his questions correctly, but if you get it wrong you'll have to wait until the next day to try again. You can save beforehand.
+
+**Some of these are slightly paraphrased.**
+
+|Game|Question|Answer|
+|:--|:--|:--|
+|AWL|Your son could become a professional. What sports event was televised in the valley?|Pesapallo|
+|AWL|Romana feels ill. What tool can you receive from her?|Weird Watering Can|
+|AWL|Wally was a competitor in what sport?|Marathon|
+|AWL|Galen and Hardy have what hobby in common?|Bonsai|
+|AWL|What's the name of the plant in Takakura's house that lets you hybridize plants?|Tartan|
+|AWL|What's the instrument you can get from Gustafa?|Drums|
+|AWL|What is the thing Van always fails at?|Dieting|
+|AWL|What is the name of Hugh's father?|Wally|
+|AWL|In chapter 1, what fruit did Gustafa give Nami, who looked like she wasn't (it cuts off)|Tomato|
+|AWL|What is the name of the item that keeps newly born calfs safe?|Calf Hutch|
+|AWL|Where is Murrey's hometown?|Po-Po Valley|
+|AWL|What fish sells for the highest?|Huge Sharshark|
+|AWL|The bugs flying around Murrey are named Taro and?|Hanako|
+|AWL|What did Carter excavate to learn about civilization?|Lithograph|
+|AWL|What do you get from Ruby?|Spice|
+|AWL|What animal competed with Nina at Turtle Pond?|Turtle|
+|AWL|What is Samantha's daughter's name?|Kate|
+|AWL|What is the reason for Dr. Hardy's false left eye?|To save patients|
+|AWL|What is Chris's job?|News Anchor|
+|AWL|What item can you get from Grant?|Clock|
+|AWL|What milk do you get from a cow that has just given birth?|Mother's Milk|
+|AWL|What breed of animal does Van sell?|Goat|
+|AWL|What kind of animal did Romana bring to the farm?|Cat|
+|AWL|Rock named a dog without consulting you. What did he name it?|Blue Sky|
+|AWL|What can you receive from Wally?|Clippers|
+|AWL|At the Inner Inn, who was the champion of the Milk Drinking contest?|Hugh|
+|FOMT|The fish in the hot spring is "King". What is it?|Catfish|
+|FOMT|What is the name of the flower Ellen wanted to see?|White Flower|
+|FOMT|Villagers will get angry at you for leaving something on your farm. What is it?|Golden Lumber|
+|FOMT|What item will Ellen knit for you?|A sock|
+|FOMT|What kind of event is performed at the Beach each year?|Dog Disk|
+|FOMT|Cliff has a part time job. Where is it?|Aja Winery|
+|FOMT|What does the doctor often do on his days off?|Herb Search|
+|FOMT|What is the name of the girl from the orchard that Harris likes?|Aja|
+|FOMT|A Kappa comes out when you throw what vegetable into a lake?|Cucumber|
+
+He says you get "luxury goods" for winning but you don't get anything for winning except Relaxtea Leaves.
+
 # 13) Affection-based, Random Event, and Heart Event-related Achievements
 
 ## Affection-based
@@ -1546,11 +1550,17 @@ The villagers you CANNOT do this with, and the alternative strategies for them, 
 |:--|:--|
 |Patrick|He's the one wearing green, don't get him twisted with his brother Kassey who wears blue. Show him your dog instead.|
 |Popuri|Popuri hates dogs and cats because she lives on a farm with birds. Give her gifts instead. She likes Chocolate, which you can buy from the supermarket, so just get a bunch of those. Her birthday is Summer 03 if you want to optimize.|
-|Rick|Rick is Popuri's sister and as the resident chicken boy he has a similar hatred of your pets. If you want to 100% the game you should be giving him Spa-Boiled Egg as early as you can anyway, but if you don't plan to 100% by getting his heart events, you can simply throw bird feed at him. Yes, plain old bird feed you can buy for 10g from his sister. It's his special snack, probably. His birthday is Fall 27.|
+|Rick|Rick is Popuri's sister and as the resident chicken boy he has a similar hatred of your pets. If you want to 100% the game you should be giving him Spa-Boiled Egg as early as you can anyway, but if you don't plan to 100% by getting his heart events, you can simply throw bird feed at him. Yes, plain old bird feed you can buy for 10g from his sister. It's his special snack. His birthday is Fall 27.|
 |Thomas|Thomas comes to town every evening to pick up your shipments and has irritatingly expensive tastes. That said, he does like Wine, which you can buy from the supermarket for 300g. His birthday is Summer 25.|
-|Mukumuku|Mukumuku is a weird yeti that shows up by the Goddess Pond in the Winter. He's a wild animal and thus does not take kindly to animals. His birthday is Winter 01, so stock up on wild flowers in the seasons beforehand (any flower will do) and give them to him on his birthday. At 15 FP per flower, you should be able to get his affection up to max with 15-20 flowers.|
+|Mukumuku|Mukumuku is a weird yeti that shows up by the Goddess Pond in the Winter. He's a wild animal and thus does not take kindly to potential predators like cats and dogs. His birthday is Winter 01, so stock up on wild flowers in the seasons beforehand (any flower will do) and give them to him on his birthday. At 15 FP per flower, you should be able to get his affection up to max with 15-20 flowers.|
 |Keira|Keira lives deep in the 3rd mine, sleeping on the 255th floor, and you clearly cannot take your cat there. Her favorite gift is Golden Lumber, so you may want to skip this until you've broken the money system. But she also likes Spring/Summer/Fall/Winter Sun, which you can get in the 3rd mine fairly easily. They show up in rocks on floors ending in 1, 2, 3, and 4 respectively - e.g. the 252th floor would drop Summer Suns. Her birthday is Winter 26.|
-|Harvest Goddess|She is in a pond and you cannot throw your cat in the water you absolute monster. Just give her gifts normally, you need to give her 500 gifts (ONE PER DAY) for one of her heart events anyway. She loves strawberries. Her birthday is Spring 08. You cannot give gifts to her until you have unlocked her by finding 60 harvest sprites.|
+|Harvest Goddess|She is in a pond and you cannot throw your cat in the water you absolute monster??? Just give her gifts normally, you need to give her 500 gifts (ONE PER DAY) for one of her heart events anyway. She loves strawberries. Her birthday is Spring 08. You cannot give gifts to her until you have unlocked her by finding 60 harvest sprites.|
+
+### Special considerations
+
+You may be wondering who Barney and Mimi are. These 2 characters are only unlocked after you get married and have a child, triggering a timeskip.
+
+Additionally, Nina is very old and **will die** after said timeskip, meaning that her max affection achievement is a missable. Make sure you get it before you get married (but you can delay marriage as long as you desire so long as you're mindful of rival heart events).
 
 ## Random events
 
@@ -1558,15 +1568,19 @@ As outlined in the Missables section, there are a variety of Random Events that 
 
 Aside from being connected to the marriage status of yourself or others, or your child's growth status, there are no time-related events such as "you can only get this on your 1st year". **There is a timeskip after you have a child** and that is what causes a variety of these to be missable or require you to be married/have a child. Additionally your child has 3 growth stages (toddler, child and teenager), and some of these achievements are specific to one growth stage. Each stage of growth lasts about 2 years (and they will never grow older than teenager), so you have some time.
 
+Additionally, any event involving Nina is missable because she dies post-timeskip.
+
 Most events simply require you to have people at 200 affection or higher, though some require 250+. Once you're through the affection-raising process outlined above, you'll have a lot of them available to you. Some have irritating requirements like "be here, on a certain day, on a certain time, while it's raining"; reminder that **you can manipulate the weather of the day after by saving the night before**. If you want it to rain on the 27th, save on the night of the 25th and if you check the weather forecast on the morning of the 26th and it says clear, reload.
 
 Some achievements that require it to be raining will not work if it's snowing.
 
 Some achievements will say "be here between 8:30 AM and 2:30 PM" and not trigger if you show up right away. Consider waiting until more like 11:30 AM and trying again. If an event says 250+ FP and it's not triggering, make sure their affection didn't drop down a little (it decays very slowly over time and at random, as well as from things like littering).
 
-Also, I seemed to often only be able to **unlock one event with a given person per day**. Meaning if you have an event with Flora and Darryl then go and try to trigger one with Flora and Carter on the same day it probably won't work until another day has passed.
+Also, I seemed to often only be able to **unlock one event with a given person per day**. Meaning if you have an event with Flora and Darryl then go and try to trigger one with Flora and Carter on the same day it probably won't work until another day has passed because you already saw an event with Flora that day.
 
 RA user Anwonu had trouble getting Family Argument 2 to trigger while married to Kai, and there is a concern that this may apply to any Mineral Town boy. So if you're trying to 100%, consider having a save married to a Forget-Me-Not boy for post-marriage events.
+
+I am unsure if the random events involving Leia require her to be pre-Yellow Heart, because her Yellow Heart event causes her to go back to the ocean.
 
 ## Heart Events
 
@@ -1614,6 +1628,8 @@ Every boy has an item that loses 5000 love points, so that's certainly doable in
 
 See information on getting Rival Marriages to trigger [here](https://fogu.com/hm6/chan3/rivals.php) - this is written for the Boys version of the game but all the information on event triggers is still relevant.
 
+There are 5 sets of Rival Heart Events, one for each Forget-Me-Not Valley boy. Skye and the Mineral Town boys do not have rival heart events.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338332.png">
 
 <big><pre>
@@ -1639,7 +1655,7 @@ A simple way to find the Mineral Town boys to give them gifts is to use your Tel
 
 # Special Girls
 
-"Don't 100% This God Damn Game" strikes again!!! Yay!!!!!!!! So there are 4 bachelorettes that are "special", and the devs left their heart events in for fun even if you, as a girl, cannot marry them. Cool!
+"Don't 100% This God Damn Game" strikes again!!! Yay!!!!!!!! So there are 4 bachelorettes that are "special", and the devs left their heart events in for fun even if you, as a girl, cannot marry them. Cool! I'm pretty sure you have to be unmarried for these!
 
 In the Japanese version you could become (airquoting as hard as I physically can) "best friends" and "live together" and "literally adopt a child to raise together" but in 2008 this was considered unsuitable homo propaganda and was thus norted from the English localization. All that remains is the heart events and the single tear rolling down your cheek as "All The Things She Said" by t.A.T.u. plays in the background when you realize you can't gay marry the cute mermaid.
 
@@ -1688,6 +1704,8 @@ _See all 4 of Leia's heart events_
 Leia is a cute little mermaid hanging out in Darryl's bathtub and is comparatively pretty simple. She's honestly more like a traditional bachelorette than any of these other three. You just need to access her by befriending Darryl to get access to his basement, which can, of course, be done by showing him your cat 255 times. You also need to catch a Bottled Message for the Yellow Heart event, which can only be done in Spring, so that's kind of annoying. Charge your Fishing Rod to Mystrile level to catch this (where your farmer has an angry vein but isn't glowing) - I tried using it charged higher than that and it didn't work.
 
 Read [here](https://fogu.com/hm6/chan3/leia.php) for information on her heart events. She likes Large Fish, so that's nice and simple.
+
+Consider reloading after her Yellow Heart event triggers. I think she might need to be pre-Yellow Heart for some random events to trigger because they involve her living with Darryl?
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338339.png">
 
@@ -1800,7 +1818,7 @@ _Have a child_
 About 30 days after your wedding your character will get pregnant as long as you haven't been feeding your husband trash or something. 60 days later you'll have a baby. Be aware:
 
 * The game will timeskip 3 years when you have a child.
-* Some Random Events require you to be unmarried. Some are tied to your child being at a certain developmental stage.
+* Some Random Events require you to be unmarried. Some are tied to your child being at a certain developmental stage. Your child has 3 stages, each lasting a couple years, before capping out at Teenager.
 * Nina will pass away during the timeskip, thus locking you out of the achievement for maxing her friendship if you didn't do it already, and any random events involving her.
 
 # 14) Completionism-related Achievements
@@ -1820,7 +1838,7 @@ This will require you to ship at least one of every animal product. So a Small C
 
 Processed produce can be obtained from building a Maker Shed via Gotz and then having the Blacksmith make you Maker machines using Adamantite from the mines. A Small Egg would create a Small Mayonnaise. Duck Eggs create normal Mayonnaise, there is no Duck Mayonnaise in this game, though you'll still need a Small/Medium/Large Duck Egg.
 
-Also, Spa-Boiled Egg is counted under this category. You'll need to unlock one of the Hot Springs by maxing out Flora's affection then throw an egg of any size into the waters.
+Also, Spa-Boiled Egg is counted under this category. You'll need to unlock one of the Hot Springs by maxing out Flora's affection then throw an egg of any size into its waters.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337457.png">
 
@@ -2049,10 +2067,26 @@ Your Horse will reach max affection a lot quicker than the Dog and Cat due to be
 * **Unlock the Goddess as soon as you can and start giving gifts to her.** It doesn't matter if the gifts suck. She has an event that requires 500 gifts given ONCE PER DAY, the equivalent of about 4 years worth of gifts. So... get cracking.
 * **Start having the Indigo Sprites work as soon as you can and keep them working even after you unlock all the sprites.** There is a "catch 10,000 of a single fish" requirement for one of the Harvest Goddess's heart events. The type of fish you can catch depends on your fishing rod's current upgrade level. Also, make sure you hit every area of the valley at least once during all four seasons to bulk up the different types of fish you've caught for the Catch 52 Fish achievement. Once you've caught all 49 fish available on the mainland just have them fish in a single area until they catch 10,000 of a single fish.
 * **Once you get the Fridge, store 10-20 of every item/crop.** This will make cooking less tedious. You'll need more milk than anything, for various Butter recipes. Make sure to save a few Magic Red Flowers too.
-* **A Maker shed is a worthy investment and will help you break the game's money system.** There is no better way to make money than to level up crops by planting multiple crops on a single tile then harvesting the leveled-up produce, putting it into the seed maker, planting again, etc.
-* **Start giving gifts to the Mineral Town boys as soon as possible.** You NEED to do this if you want to get their heart events because even at year 3 giving an optimal gift at every opportunity you can still be at Green Heart. A huge pain.
-* **Use the affection exploit to max out Flora's affection and unlock the Hot Spring ASAP.** It's very useful to exploit Fatigue in this way and you can get multiple sprites from this. Make sure you're in for at least an hour at a time every time you use it because the "Use the Hot Spring 100 times" et al require you to be in for at least an hour at a whack.
-* **Get the barns built and adopt one of each animal immediately so you can start raising their affection for the festivals.** That means Cow, Duck, Chicken and Sheep. Baby animals start with a higher affection level so consider hatching a baby duck and chicken because it's trivial, you just throw an egg in the incubator. Ducks require a Duck Pond to be built. You do not just need them for festivals - you require a small, medium, and large version of each piece of animal produce. You can get a small/medium/large milk and wool from the touch minigame but eggs are purely affection-based.
-* **Your animals CAN AND WILL DIE.** Chickens/ducks die after 5 years, roughly and cows/sheep after 7 years, roughly. Cat/dog/horse does not die. Meaning yes, you do have to probably bother with the touch screen minigames to raise enough affection in time to get prize-winning animals for the "win x festival" achievements, yes it's annoying, I'm sorry.
-* **If you are going to get all of the achievements, it is much faster to get the Rival heart events on the way.** That means delay raising Valley boys to blue heart until you've seen their grey heart rival event, green heart until you've seen their blue heart rival event in year 2, then delay yellow heart until at least year 3 when you can see their Green Heart rival event. Rival heart events will only trigger if they are at that heart OR LOWER so if you, say, get Griffin's yellow heart event then want to go back and see the Muffy/Griffin gray heart event, you'd have to drop Griffin's affection all the way down to gray heart! If any boy reaches his orange heart rival event, he will marry the rival a week later, so watch out if there's a Valley boy you want to marry. Skye and the Mineral Town boys do not have rivals. Also, mind the mention in [Missables](#7-missables) of Nostalgic Songs (have all song records) and possibly some events (such as Family Argument Part 2) being broken if you marry a Mineral Town boy. May not be broken for Skye.
+* **A Maker shed is a worthy investment and will help you break the game's money system.** There is no better way to make money than to level up crops by planting multiple crops on a single tile then harvesting the leveled-up produce, putting it into the seed maker, planting again, etc. Likewise, at least one basement (equivalent of greenhouse).
+* **Start giving gifts to the Mineral Town boys as soon as possible.** You NEED to do this if you want to get their heart events because even at year 3 giving an optimal gift at every opportunity you can still be at Green Heart. A huge pain. They appear on Wednesday, Thursday, Saturday, and Sunday. You can teleport to the Inn at 6 AM and find them in the top right room upstairs. More info [here](#not-so-standard-boys).
+* **Use the affection exploit to max out Flora's affection and unlock the Hot Spring ASAP.** It's very useful to exploit Fatigue in this way and you can get multiple sprites from this. Make sure you're in for at least an hour at a time every time you use it because "Use the Hot Spring 100 times" et al require you to be in for at least an hour at a whack for it to count as 1 use.
+* **Get the barns built and adopt one of each animal immediately so you can start raising their affection for festivals and your shipping list.** That means Cow, Duck, Chicken and Sheep. Ducks require a Duck Pond. Baby animals start with a higher affection level so consider hatching a baby duck and chicken because it's trivial, you just throw an egg in the incubator.
+* **Your animals CAN AND WILL DIE.** Chickens/ducks die after 5 years and cows/sheep after 7 years, roughly. Cat/dog/horse does not die. Meaning yes, you do have to probably bother with the touch screen minigames to raise enough affection in time to get prize-winning animals for the "win x festival" achievements, yes it's annoying, I'm sorry. Deaths are random once they reach that age and can be postponed by reloading to the night before.
+* **It is much faster to get the Rival heart events on the way.** There are achievements for seeing all 5 rival marriages. Rival heart events will only trigger if they are at that heart OR LOWER so if you, say, get Griffin's yellow heart event then want to go back and see the Muffy/Griffin gray heart event, you'd have to drop Griffin's affection all the way down to gray heart, obviously a pain. So, wait to get each rival event before raising their affection above that. More info in [rival marriages](#rival-marriages).
 * **Start poisoning people at the potluck every year.** You will need to give a Toadstool (the white mushroom that spawns around the valley in Fall) at the Harvest Festival every year for 5 years in a row for the Witch Princess's heart events.
+
+## A Final Plea Against The 100%
+
+I understand this will further galvanize the sickos reading this, but I would not be able to finish this guide with a clear conscience otherwise. Here are what I consider to be some of the hardest achievements:
+
+* The game is buggy and at times feels like it is held together with sticks, glue, and earnest prayer.
+* There is an achievement for getting all 101 sprites, featuring tasks ranging from shipping 50,000 fish (3+ years of daily sprite work), interacting with the touch screen minigames thousands of times, shipping 100,000 of a SINGLE ITEM (thankfully there's an exploit but it's super tedious), tilling and watering 3 completely random spots hidden somewhere in the thousands of squares in the Valley, sitting around talking to an NPC every 30 ingame minutes 1000 times, etc, etc, etc,
+* You must dig down to the 255th floor of the mine upwards of two dozen times to give a gift to a girl, once daily, who you cannot even marry, until you see all of her heart events. The gift is the most expensive item in the game, Golden Lumber (though tbf it's trivial to wreck the money system). This is a single achievement.
+* You must give 500 items to the Harvest Goddess, once per day. This will take 5 years minimum. You must also catch 10,000 of a single type of fish for the Harvest Goddess. This can be automated with the Harvest Sprites but is partially RNG-based and will take you upwards of 5 years. You must also unlock the hardest sprite in the game, Pluto, for her. All of this is in the service of 1 single achievement.
+* You must poison people for 5 years in a row, kill 50 animals, and pass out 100 times (nearly a single year's worth) in the service of 1 single achievement.
+* There are 10 accessories that require you to dig around in the mines. It is not guaranteed that they will show up on the floors in question, and even then, you have to savescum until you get the accessory you want.
+* There is an achievement for shipping every item in game, including 134 recipes involving most every edible item in the game.
+* There are several achievements that actively conflict with each other, such as seeing all the rival heart events and getting married to a Forget-Me-Not bachelor, or getting married to a Mineral Town boy and various events that don't trigger for some reason (like the Records).
+* The Harvest Goddess actively taunts you for doing a lot of things, such as "wow you shipped every recipe, that's it, you get nothing, toodleoo"
+* You must get 900,000,000g and then some for a single achievement.
+* Dozens of random events that require you to be in the right place at the right time, many of which are missable due to stupid things.
