@@ -1,10 +1,15 @@
 ![The official game logo for Harvest Moon DS Cute.](https://i.imgur.com/uq0hvsh.png)
 
 # EASIER NAVIGATION
-**This guide is lengthy!** On the sidebar to your right, you can **click the arrow next to "Pages" to view a list of headers** that will allow you to navigate more easily.
+**This guide is lengthy!**
+
+On the sidebar to your right, you can **Click the arrow next to "Pages" to view a list of headers** that will allow you to navigate more easily to your desired section.
+
 ![A screenshot of the sidebar with a red arrow pointing to the dropdown arrow beside "Pages".](https://i.imgur.com/WydalNE.png)
 
-Using Ctrl-F to search, you can search for the name of many achievements. You can also search for "EASIER NAVIGATION" to return to the top of the page at any time.
+![A screenshot displaying the dropdown text, showing headers for each section of the guide.](https://i.imgur.com/Zwx6Zgh.png)
+
+**Using Ctrl-F to search, you can search for the name of many achievements.** You can also search for "EASIER NAVIGATION" to return to the top of this page at any time.
 
 # 1) Synopsis
 
