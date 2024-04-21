@@ -1,5 +1,11 @@
 ![The official game logo for Harvest Moon DS Cute.](https://i.imgur.com/uq0hvsh.png)
 
+# EASIER NAVIGATION
+**This guide is lengthy!** On the sidebar to your right, you can **click the arrow next to "Pages" to view a list of headers** that will allow you to navigate more easily.
+![A screenshot of the sidebar with a red arrow pointing to the dropdown arrow beside "Pages".](https://i.imgur.com/WydalNE.png)
+
+Using Ctrl-F to search, you can search for the name of many achievements. You can also search for "EASIER NAVIGATION" to return to the top of the page at any time.
+
 # 1) Synopsis
 
 |   |   |
@@ -68,6 +74,7 @@ _**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "RO
 * I've heard of rare instability/freezing during the rival marriage events, but not experienced any personally. Consider saving before you trigger the Orange Heart event and keeping that save until the wedding proceeds normally.
 * In general, consider backing up your save at the start of every year, both as a safety measure and to have a useful rollback point for missables.
 * I have heard of people having instability when hitting a billion gold (1,000,000,000g) but I'm not sure if that was limited to the first game. Perhaps exercise caution when you're near that number?
+* I had the game crash my emulator once while scrolling my shipped items list. I never had any issues with it prior to filling the list out, but afterwards, some of the icons were missing and then I had the crash. Maybe it's only after the list has been filled?
 
 # 5) Important starting info
 * On Retroarch, **pressing F11** will hide your mouse cursor and lock it to the DS screen. Useful if you're having trouble with your mouse cursor being offset from your touch cursor.
@@ -88,7 +95,7 @@ _**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "RO
 * **Those rocks and sticks you find on your farm can be used as a makeshift fence** to pen in your animals. You can also use the material stone/wood stumps you get from breaking rocks and sticks for this, but unlike rocks and sticks, they will degrade over time. Build a fence around your farm and smaller pens within for your animals to prevent wild dogs from getting at them.
 * **Animals do not like being out in bad weather.** This includes your pets.
 * **The touch glove is tedious but it is the best way to raise affection.** Raising affection with animals takes an absurdly long time unless you use the Touch Glove and it is required to unlock a bunch of sprites, so get accustomed to it. Swipe your "stylus" quickly and vigorously. The highest increase is Red heart for petting and at least 7000 LP in the washing minigame, but it's not great for your wrist, so I go for Green in petting and 3000+ points in washing.
-* **You may want to start hiring the Fishing Team right away.** You can only hire one Harvest Sprite team at a time which makes their utility a bit limited - you can have them pet or feed your animals, but not both. The Fishing Team, on the other hand, gives you a constant low-income stream that is very useful early on, and most of the Fishing Sprites are unlocked from pretty absurd amounts of fishing that are impossible to do on your own. By having them fish, they'll help unlock their comrades. Also, the final sprite is 50,000 fish, which takes about 3 years of hiring them to accomplish.
+* **You may want to start hiring the Fishing Team right away.** You can only hire one Harvest Sprite team at a time which makes their utility a bit limited - you can have them pet or feed your animals, but not both. The Fishing Team, on the other hand, gives you a constant low-income stream that is very useful early on, and most of the Fishing Sprites are unlocked from pretty absurd amounts of fishing that are impossible to do on your own. By having them fish, they'll help unlock their comrades. The final sprite is 50,000 fish, which takes about 3 years of hiring them to accomplish. Also, if you're 100%ing the game, the Harvest Goddess requires you to ship 10,000 of a single type of fish for her heart events.
 * **The Mines are a great place to make money.** By that I mean the surface level Mine, where Flora and Carter are walking around. Dig around in the dirt until you find accessories, which can sell for 2000g each. Very important early on.
 * **You can buy energy restoratives from Van, who comes into town every 3rd and 8th day, and sell items to him.** (13th, 18th, 23rd, etc..) Since this game doesn't have any means to increase your max stamina, having a stack of Bodigizer XLs in your inventory is extremely helpful - they restore 100 stamina each. And since he can buy items straight from you, sometimes for more than they ship for, you can sell him accessories, teleport to the mine, use Bodigizers, mine more accessories, teleport to him, sell... et cetera. A good way to brute force money early on.
 
@@ -133,14 +140,14 @@ You can get metals by unlocking the first mine (go into the mine when no one is 
 _Unlock the 4th mine_
 </pre></big>
 
-Why are they marked as missable? I believe there's something where the mines cannot be unlocked after you get married, so make sure you **unlock all four of them** before you get married. Read UnT's guide [here](https://fogu.com/hm6/chan5/mining.php) on how to unlock the mines, but in short:
+Why are they marked as missable? I believe there's something where the mines cannot be unlocked after you get married, so make sure you **unlock all four of them before you get married**. Read UnT's guide [here](https://fogu.com/hm6/chan5/mining.php) on how to unlock the mines, but in short:
 
 * **Mine 1:** Go into the Mine Entrance while Carter and Flora are not present. This can be done very early in the morning or very late at night.
 * **Mine 2:** Reach the bottom of Mine 1 (10 floors) then, again, go into the Mine Entrance while no one's there.
 * **Mine 3:** Upgrade all of your tools to Mystrile (including the Fishing Rod), reach the bottom of Mine 2 (255 floors), obtain the Legendary Sword at the bottom, then enter the Mine Entrance while no one's there.
 * **Mine 4:** Meet Keira on the 255th floor of the 3rd Mine. You may have to savescum to reach that exact floor. Entering her chamber after defeating all the monsters outside will start her Black Heart Event where she asks you to bring her a curry. **You do not have to finish the event by bringing her curry, just starting it is enough.** Separately, reach the bottom of the 3rd mine (999 floors). Entering the Mine Entrance with no one around after both of these tasks should unlock Mine #4.
 
-You'll know you have them all unlocked when you see 4 entrances. That's all you need to do to prevent missing them.
+You'll know you have them all unlocked when you see 4 entrances. That's **all you need to do** to prevent missing them.
 
 **Achievements you may not realize are tied to mining (and thus considered missable by not unlocking the mines):**
 * Cursed & Blessed Tools (found in 3rd mine)
@@ -258,7 +265,7 @@ The Harvest Goddess requires a bevy of insane completionism tasks to see all of 
 
 The Witch Princess requires you to, among other things, pass out at least 100 times, have killed 50 (!!!) of your animals, and donate a toadstool to the Harvest Festival for at least 5 years in a row.
 
-Keira requires you to go to the 255th floor of the 3rd mine every time you want to see her, and like every other love interest, you can only raise her affection with one gift a day. Even assuming optimal gifts (her favorite is Golden Lumber which is insanely expensive, though less of a concern once you've broken the money system), you will have to go to the 255th floor of the mine around 40-50 times.
+Keira requires you to go to the 255th floor of the 3rd mine every time you want to see her, and like every other love interest, you can only raise her affection with one gift a day. Even assuming optimal gifts (her favorite is Golden Lumber which is insanely expensive, though less of a concern once you've broken the money system), you will have to go to the 255th floor of the mine dozens of times.
 
 Don't 100% this damn ass game please. But if you must, check out the [Heart Events](#heart-events) section.
 
@@ -1711,7 +1718,7 @@ I was under the impression that donating a Toadstool to the Harvest Festival mad
 3. Witch has a blue heart color
 4. You have seen the black and purple heart events 
 
-Mercifully unlike SOME deities, the Witch is fine with you giving her a bunch of gifts in a single day. You can give her pretty much whatever you want. She likes red grass and toadstools, or you can just show her your cat - each time you show her, it'll count as a gift given. She'll give you a useless picture for certain gift milestones, which will raise your farm degree by a tiny bit if you leave it in your inventory (and is necessary for the shipped items list), but she can't do that if the cat is in your hands, so watch out.
+Mercifully unlike SOME deities, the Witch is fine with you giving her a bunch of gifts in a single day. You can give her whatever you want. She likes red grass and toadstools, or you can just show her your cat - each time you show her, it'll count as a gift given. She'll give you a useless picture for certain gift milestones, which will raise your farm degree by a tiny bit if you leave it in your inventory (and is necessary for the shipped items list), but she can't do that if the cat is in your hands, so watch out.
 
 * **Yellow Heart**:
 1. Visit the Witch's hut from 6:00 am to 12:00 am
@@ -1730,9 +1737,11 @@ You pass out from exhaustion after running out of stamina and maxing out your fa
 _See all 4 of Keira's heart events_
 </pre></big>
 
-Keira's heart events, aside from the first one requiring an irritatingly complex curry, are quite trivial. However, the problem is that you need to raise her affection. You know, the girl who lives on the 255th floor of the 3rd Mine. And you can only give 1 gift to raise Love Points per day. So, about 50 forays into the mine specifically to raise her affection to Yellow Heart, if you use the most optimal gift (800 LP increase).
+Keira's heart events, aside from the first one requiring an irritatingly complex curry, are quite trivial. However, the problem is that you need to raise her affection. You know, the girl who lives on the 255th floor of the 3rd Mine. And you can only give 1 gift to raise Love Points per day. So, dozens of forays into the mine specifically to raise her affection to Yellow Heart, if you use the most optimal gift (800 LP increase).
 
 And it's Golden Lumber. That's her favorite gift. Save this for when you've broken the money system with the Seed Maker, or better yet, don't do it at all, because you should not 100% this game. But if you want to, consider multitasking it with the mining events like upgrading your tools to Mythic or getting all the cursed accessories.
+
+One small blessing is that completing her heart events will give a small boost to her affection.
 
 Her birthday is Winter 26. [Here is the information on her heart events.](https://fogu.com/hm6/chan3/keira.php)
 
@@ -1745,6 +1754,8 @@ Marriage requires the following:
 * View all 4 of that boy's Heart Events. He will marry you even if you mess up all of the responses.
 * Buy the Blue Feather from the Supermarket and then use it to propose.
 
+Again, **you cannot marry the girl candidates**. Not even the special girls.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338341.png">
 
 <big><pre>
@@ -1752,7 +1763,7 @@ Marriage requires the following:
 _Get married to a Forget-Me-Not Valley Boy_
 </pre></big>
 
-If you just want to pick a boy and don't care who, Griffin is probably your best bet. His favorite gift only requires a Medium Fish and a single utensil. You can also give him fish or Moondrop Flowers. There's also a [Random Event specific to being married to Marlin](https://fogu.com/hm6/chan6/events/forgirl_a6_lovelead.php) if you're going for completionism.
+That means Griffin, Marlin, Gustafa, Rock, or Carter. I don't think Skye counts. If you just want to pick a boy and don't care who, Griffin is probably the easiest. His favorite gift only requires a Medium Fish and a single utensil. You can also give him fish or Moondrop Flowers. There's also a [Random Event specific to being married to Marlin](https://fogu.com/hm6/chan6/events/forgirl_a6_lovelead.php) if you're going for completionism.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338342.png">
 
@@ -1785,7 +1796,7 @@ About 30 days after your wedding your character will get pregnant as long as you
 
 * The game will timeskip 3 years when you have a child.
 * Some Random Events require you to be unmarried. Some are tied to your child being at a certain developmental stage.
-* Nina will pass away during the timeskip, thus locking you out of the achievement for maxing her friendship if you didn't do it already.
+* Nina will pass away during the timeskip, thus locking you out of the achievement for maxing her friendship if you didn't do it already, and any random events involving her.
 
 # 14) Completionism-related Achievements
 
@@ -1829,9 +1840,9 @@ This achievement will require:
 * A Mushroom Shed to grow Shiitake mushrooms (get the seeds from Vesta)
 * Buckwheat Flour and Rice Cakes from the New Years festivals
 
-Basically as soon as you get your fridge, you just want to keep a bunch of every edible item in this game that seems like it might be an ingredient in something. The Mushrooms and Trees are probably the most annoying part because they take a while to grow and Trees can get wiped out by bad enough weather.
+Basically as soon as you get your fridge, you just want to keep a bunch of every edible item in this game that seems like it might be an ingredient in something. The Mushrooms and Trees are probably the most annoying part because they take a while to grow and Trees can get wiped out by bad enough weather. Trees require a 2x2 square to grow and must have a border of 1 clear space on all sides.
 
-The real cherry on top is that you can't even ship these things normally by throwing them in the bin! Every dish ships for 1g. You have to throw them in the basket then empty the basket into the shipping bin. The Cannery in your maker shed might work too. You can just put your basket next to your kitchen and make the recipes and throw them in as you make them.
+The real cherry on top is that you can't even ship these things normally by throwing them in the bin! You have to throw them in the basket _then_ empty the basket into the shipping bin, and every dish ships for just 1g. The Cannery in your maker shed might work too? You can just put your basket next to your kitchen and make the recipes and throw them in as you make them. It only holds 30 items at a time.
 
 If you're not sure what you haven't already made, you can cross-reference the [recipe list](https://fogu.com/hm6/chan5/cookingrecipes.php) and [ship item list](https://fogu.com/hm6/chan7/shippeditems.php). Click the shipping icon on your bottom screen at the stats screen to view what you haven't shipped already. I found it simplest to paste the recipes into a notepad file then remove them one by one as I made them.
 
@@ -1848,7 +1859,6 @@ _Ship every wild or purchasable edible item_
 * All of the seasonal forage items (Bamboo shoots, Wild Grape, grasses...)
 * Relaxtea Leaves (from the Sprite Casino)
 * Bodigizer/Bodigizer XL and Turbojolt/Turbojolt XL, bought from Van every 3rd and 8th day
-* Spa Boiled Egg (throw an egg into the hot spring once the hot spring is unlocked)
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337459.png">
 
@@ -1859,12 +1869,14 @@ _Ship every mine item_
 
 You will need to ship one of every item in the Mines. Some of them only appear in certain mines and from there, only on certain floors. See [this page on UnT](https://fogu.com/hm6/chan5/mining.php) for more information on which floor you can find what item.
 
+Perhaps the most annoying one is Perfume, because you have to be in your 6th year or later for it to show up, or Mythic Stone, because it's extremely RNG.
+
 * Junk Ore (available in every mine)
 * Copper, Silver, Gold, Mystrile (available in mines 1 and 3)
 * The 12 colored jewels you can find in Mine 2
 * Spring Sun/Summer Sun/Autumn Sun/Winter Sun (Mine 3)
 * Orichalchum and Adamantite (mine 3)
-* Mythic Stone (Mine 3, ONLY found once you've found and Blessed all of the Cursed Tools)
+* Mythic Stone (Mine 3, ONLY found once you've found and Blessed all of the Cursed Tools, NOT guaranteed to show up on a given floor)
 * Lithograph (Mines 2, 3, and 4, on floors ending in 50)
 * Bracelet/Necklace/Earrings/Brooch (found in the entrance to the mine)
 * Dress, Facial Pack, Skin Lotion, Sun Block (found in the entrance to the mine, changes depending on season)
@@ -1900,7 +1912,7 @@ _Ship every miscellaneous item_
 * Dog Ball (Yes, you have to put your Dog Ball in the shipping bin. Thomas won't be happy)
 * Witch's present (receive from Witch Princess for various tasks, such as giving her 100 gifts or littering 100 times)
 * [H. Goddess's Present](https://fogu.com/hm6/chan5/lovelystones.php)
-* Wood/Stone/Gold Lumber (obtained from chopping twigs, smacking stones, and paying out 200k to Gotz/Thomas' Winter Request)
+* Wood/Stone/Gold Lumber (respectively obtained from chopping twigs, smacking stones, paying out 200k to Gotz/Thomas' Winter Request)
 * Fodder/Bird Feed
 * 10,000g and 100,000g ticket, available from Jet's shop in the Sprite Tree
 * The Title Bonus won from the [Doghouse Battle](https://fogu.com/hm6/chan6/mini_doghouse.php) minigame
@@ -1917,7 +1929,7 @@ This is what you'd expect.
 * All the crops, including the ones you can buy from the Sprite Casino (so Cabbage, Pineapple, Green Pepper)
 * All the flowers (you can just get these growing anywhere in the Valley during the appropriate season - make sure you ship both a Red and Blue magic flower)
 * All 3 Mushrooms of all 3 sizes - you'll have to have the Mushroom Shed and Maker Shed and use wild Mushrooms, both Matsutake and Toadstool, to make seeds using the Seed Maker. You can buy Shiitake, the third mushroom type, from Vesta. They'll take a long time to grow but after they've grown once they'll only take a few days to grow back. Leave them growing to get mushrooms of sizes Medium and Large for all 3 types.
-* One of every tree fruit (so Peach, Banana, Orange, Apple, Grape). Bad weather can take out your trees so consider planting 2 of each if you're at a point where money isn't an object. You can buy tree seeds from Vesta's shop.
+* One of every tree fruit (so Peach, Banana, Orange, Apple, Grape). Bad weather can take out your trees so consider planting 2 of each if you're at a point where money isn't an object. You can buy tree seeds from Vesta's shop. Plant in a 2x2 square and make sure you have 1 square of clear space around the tree or else it won't grow.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337464.png">
 
@@ -1926,7 +1938,7 @@ This is what you'd expect.
 _Ship every shippable item_
 </pre></big>
 
-I'll once again link [the shipping list](https://fogu.com/hm6/chan7/shippeditems.php).
+I'll once again link [the shipping list](https://fogu.com/hm6/chan7/shippeditems.php). Complete all the above achievements and you'll have this.
     
 ## Fishing
 
@@ -1950,9 +1962,13 @@ _Catch all 52 fish and items_
 
 The Fishing Kings are not necessary for this. There are 52 different types of fish you can catch - even if they're all lumped into Small/Medium/Large fish, when you catch a fish, it will say "I caught a Sardine!" or whatever, and that's what this is referring to. You can view how many fish you've caught on the bottom stats screen by tapping the fish icon.
 
-Having the Indigo Sprites fish all over the valley is a great way to get the majority of fish for this achievement. However, there are 3 fish that you CANNOT catch on the mainland. You must first raise 900,000,000g (yes, really) to have Thomas offer to sell you the Deserted Island. You can catch the final 3 fish here: Bonito, Tuna, and Sunfish. Tuna and Sunfish can be caught all year long. Bonito cannot be caught in winter.
+Having the Indigo Sprites fish all over the valley is a great way to get the majority of fish for this achievement, because fish they catch will absolutely fill out your fishing list. The fish they catch correspond to the highest upgrade level of your fishing rod. I believe Mythril should be enough for them to catch everything.
+
+However, there are 3 fish that you CANNOT catch on the mainland, and thus the sprites cannot catch. You must first raise 900,000,000g (yes, really) to have Thomas offer to sell you the Deserted Island. You can catch the final 3 fish here: Bonito, Tuna, and Sunfish. Tuna and Sunfish can be caught all year long. Bonito cannot be caught in winter.
 
 If you'd like to hunt the fish down one by one, or you're missing fish beyond Bonito, Tuna and Sunfish, [have a look at UnT's fish location guide.](https://fogu.com/hm6/chan5/fishlist.php)
+
+You will need a Blessed rod or higher to catch the "items" portion of this achievement (Pirate Treasure, Fish Fossil, Bottled Message) and reach Yellow Heart (40,000 LP) with Leia. Scroll up a bit to "Ship every fish item" for information on that.
 
 ## Miscellaneous
 
