@@ -9,8 +9,8 @@
 * **Missable Achievements**: 0
 * **Difficulty Specific Achievements**: 0
 * **Most Difficult Achievements**: -
-* **Free-roam/Level Select After Beating the Game?**: Yes, if going back to the hub world, speak to the fairy to select any level you wish to go. The starting ship is not included.
-* **Save System?**: Manual Save, with 5 save slots available (can save at any time).
+* **Free-roam/Level Select After Beating the Game?**: Yes, if going back to the hub world, speak to the fairy to select any level you wish to go. The starting ship is not available after the beginning.
+* **Save System?**: Manual Save, with 5 save slots available (it's possible to save the progress anytime)
 * **Stackable Achievements?**: No
 * **Anything that Disables Achievements?**: No
 
@@ -25,16 +25,16 @@ RAguide author: [PenguGG](https://retroachievements.org/user/PenguGG)
 [Escaping a Cage Match to Reach the Docks (1)](https://retroachievements.org/achievement/332931)
 _Collect all the ducats in the starting ship (pause or clear the stage to trigger)_
 </pre></big>
+
 `MISSABLE`
-<p>
+
+[Video Guide](https://www.youtube.com/watch?v=D2RUvMEkwts)
 
 Collectibles | Total | 
 --- | --- |
 **Ducats** | 25 |
 **Crystals** | 0 |
 **Stars** | 0 |
-
-[Video Guide](https://www.youtube.com/watch?v=D2RUvMEkwts)
 
 <details><summary>Collectibles Checklist</summary>
 
@@ -49,13 +49,13 @@ Collectibles | Total |
 _Collect all ducats and crystals in Dark Docks (pause or access a stage select to trigger)_
 </pre></big>
 
+[Video Guide](https://www.youtube.com/watch?v=_z5fjei_EZc)
+
 Collectibles | Total | 
 --- | --- |
 **Ducats** | 50 |
 **Crystals** | 5 |
 **Stars** | 0 |
-
-[Video Guide](https://www.youtube.com/watch?v=_z5fjei_EZc)
 
 <details><summary>Collectibles Checklist</summary>
 
@@ -89,11 +89,8 @@ Collectibles | Total |
 [Going Nutty as You Leave it to Beaver (5)](https://retroachievements.org/achievement/332933)
 _Clear Beavers' Forest_
 </pre></big>
-`PROGRESSION`
-<p>
 
-This is a simple level that shows the basics of the game, from simply jumping onto the platforms to the combat against enemies, and bells being the designated checkpoints of the level. You'll be throwing stuff at other stuff and pressing buttons with your ground pound moveto open yourself a path, as well as riding a barrel down a river. Right at the end you'll be riding a badger to get the other badgers in their houses. This can take a while, but once you do, mushrooms will appear that'll lead you to the end of the stage.\
-This level also has stars you can collect. When you reach a certain amount of stars you'll get an upgrade to a Kao's move. These can be collected either by defeating enemies or by finding them hidden in the level.
+`PROGRESSION`
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375767.png">
 
@@ -102,13 +99,13 @@ This level also has stars you can collect. When you reach a certain amount of st
 _Collect all ducats, crystals, and stars in Beavers' Forest (pause or clear the stage to trigger)_
 </pre></big>
 
+[Video guide](https://www.youtube.com/watch?v=XVSDYLX9DGU)
+
 Collectibles | Total | 
 --- | --- |
 **Ducats** | 150 |
 **Crystals** | 20 |
 **Stars** | 20 |
-
-[Video guide](https://www.youtube.com/watch?v=XVSDYLX9DGU)
 
 <details><summary>Collectibles Checklist</summary>
 
@@ -200,10 +197,10 @@ Collectibles | Total |
 [A Kangaroo Out of Bond With Barrels (4)](https://retroachievements.org/achievement/332935)
 _[Beavers' Forest] Collect all the ducats in the first barrel section without taking damage (activate checkpoint to start). {Check the official forum topic for info about challenges}_
 </pre></big>
-`MISSABLE`
-<p>
 
-You will take damage if you bump against the walls with the barrel, and the river's current is strong enough that if you're not careful with your movement you'll accidentally get damaged. Move to the ducats by tapping, and adjust yourself according to how close you're to the wall. Some will be close to the wall, so make sure to not move too much into it and rapidly move away once you took the ducat.
+`MISSABLE`
+
+You will take damage if you bump against the walls with the barrel. The river's current is strong enough that if you're not careful with your movement you'll accidentally get damaged. Move to the ducats by tapping, and adjust yourself according to how close you're to the wall. Some will be close to the wall, so make sure to not move too much into it and rapidly move away once you took the ducat.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375769.png">
 
@@ -211,12 +208,8 @@ You will take damage if you bump against the walls with the barrel, and the rive
 [More Tension Than You can Bear (5)](https://retroachievements.org/achievement/332936)
 _Clear The Great Escape_
 </pre></big>
-`PROGRESSION`
-<p>
 
-This level will kick things off by having you escaping from the bear by grabbing purple power-ups that lets you run. This part is composed of two sections, both having many ducats scattered all around these sections. The second section of the scape has one part where you're forced to take one of two paths, both of them leading to ducats. You can in theory collect all the ducats in one way, then jump into the water to die to go back to the first bell and start all over to get to the other path that has the missing ducats, as you won't lose the ducats you've collected if you die, and neither are there lives to account for. Overall, this may take you some tries to remember and get it right if you want all the ducats.\
-Boomerangs will be introduced, your way to attack enemies from a distance. You'll be needing them to hit the vines that can hit you when landing on the platforms, possibily even dropping you off them. As the amount of boomerangs you can hold is limited, you should aim at them with R2 to make sure to hit them. They can be used against other enemies too!\
-At the end of the level, you'll need to lure the walking dynamate to the spring that is blocked by ice. Guide it in-between the rocks, and when you've arrived, jump on top of the ice to make the dynamate collide with it.
+`PROGRESSION`
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375770.png">
 
@@ -225,13 +218,13 @@ At the end of the level, you'll need to lure the walking dynamate to the spring 
 _Collect all ducats, crystals, and stars in The Great Escape (pause or clear the stage to trigger)_
 </pre></big>
 
+[Video guide](https://www.youtube.com/watch?v=lM0jrxV0LJQ)
+
 Collectibles | Total | 
 --- | --- |
 **Ducats** | 200 |
 **Crystals** | 20 |
 **Stars** | 20 |
-
-[Video guide](https://www.youtube.com/watch?v=lM0jrxV0LJQ)
 
 <details><summary>Collectibles Checklist</summary>
 
@@ -345,8 +338,8 @@ Collectibles | Total |
 [Crashing Into the Bandicoot's Marathon (10)](https://retroachievements.org/achievement/332938)
 _[The Great Escape] In a single life, collect at least 110 ducats and crystals in the bear chase sections (ends from collecting the last ducat from the final springs)_
 </pre></big>
+
 `MISSABLE`
-<p>
 
 Naturally, you are needed to memorize where the ducats are located in this section, as you basically need to collect all of them. The only ones you have to skip are the ones on the left spring in the split path. The right path leads to the most ducats, making it the path you have to take. The only crystals of this section are the ones in the cave with the first checkpoint, very hard to miss them.
 
@@ -357,6 +350,8 @@ Naturally, you are needed to memorize where the ducats are located in this secti
 _Clear Great Trees_
 </pre></big>
 
+`PROGRESSION`
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375773.png">
 
 <big><pre>
@@ -364,13 +359,13 @@ _Clear Great Trees_
 _Collect all ducats, crystals, and stars in Great Trees (pause or clear the stage to trigger)_
 </pre></big>
 
+[Video guide](https://www.youtube.com/watch?v=qTXvJO3Sldg)
+
 Collectibles | Total | 
 --- | --- |
 **Ducats** | 150 |
 **Crystals** | 20 |
 **Stars** | 15 |
-
-[Video guide](https://www.youtube.com/watch?v=qTXvJO3Sldg)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375774.png">
 
@@ -388,7 +383,8 @@ Stick to the right side of the slide to avoid some of the bombs. When you go pas
 _Clear River Raid_
 </pre></big>
 
-    
+`PROGRESSION`
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375776.png">
 
 <big><pre>
@@ -396,13 +392,13 @@ _Clear River Raid_
 _Collect all ducats, crystals, and stars in River Raid (pause or clear the stage to trigger)_
 </pre></big>
 
+[Video Guide](https://www.youtube.com/watch?v=QB1ZuenfeOc)
+
 Collectibles | Total | 
 --- | --- |
 **Ducats** | 200 |
 **Crystals** | 20 |
 **Stars** | 20 |
-
-[Video Guide](https://www.youtube.com/watch?v=QB1ZuenfeOc)
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375777.png">
 
@@ -418,7 +414,9 @@ _[River Raid] Clear the stage while getting hurt 6 times or less (starts after t
 _Defeat the Shaman in Shaman's Cave_
 </pre></big>
 
-He starts out with his lightning attack that is aimed either where you are or where you're supposed to move to. It does so at certain intervals, but can still be annoying to dodge. If you don't hit the Shaman while the shield is down, the timing gets much shorter.\
+`PROGRESSION`
+
+His lightning attack aims based on where you're moving, or if you're standing still at you. It does so at certain intervals that can be timed, although it's still annoying to dodge. If you don't hit the Shaman while the shield is down, the timing also gets much shorter.\
 After a few lightning attacks, he'll start to make shockwaves. These can be dodge by jumping, naturally. While he's doing shockwaves, some tiles on the ground will lit up green. Ground Pound these tiles to make the panels reachable for your boomerangs. Hitting all the panels will take down the shield, making the Shaman vulnerable. After a few hits with the boomerangs the shield will be back. Repeat everything until he's defeated.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375779.png">
