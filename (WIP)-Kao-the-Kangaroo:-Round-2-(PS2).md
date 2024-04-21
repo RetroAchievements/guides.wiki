@@ -430,3 +430,133 @@ _[Shaman's Cave] Defeat the Shaman without taking damage_
 
 To dodge the lightning safely, run in circles. It's enough to mistarget the lightning.\
 After a few attacks, the Shaman will get ready to make shockwaves. Watch for him lifting his staff, and get ready to jump. Then ground pound the tile with the green light and hit the crystals with your boomerangs. From here just hit him constatly to make him not able to attack. Do so until his shield is back, and repeat everything until defeated.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375780.png">
+
+<big><pre>
+[Stickier Situation Than Frozen Glue (5)](https://retroachievements.org/achievement/332948)
+_Clear Igloo Village_
+</pre></big>
+
+`PROGRESSION`
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375781.png">
+
+<big><pre>
+[Searching for the Animal Gold Rush (5)](https://retroachievements.org/achievement/332949)
+_Collect all ducats, crystals, and stars in Igloo Village (pause or clear the stage to trigger)_
+</pre></big>
+
+[Video Guide](https://www.youtube.com/watch?v=mErUJXS-yo8)
+
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 150 |
+**Crystals** | 20 |
+**Stars** | 25 |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375836.png">
+
+<big><pre>
+[Blazing Through the Ice Caps (10)](https://retroachievements.org/achievement/332945)
+_[Igloo Village] Clear the stage in 6.5 minutes or less_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375782.png">
+
+<big><pre>
+[Chillier Than a Solitude Fortress (5)](https://retroachievements.org/achievement/332950)
+_Clear Ice Cave_
+</pre></big>
+
+`PROGRESSION`
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375783.png">
+
+<big><pre>
+[Sparklier Than Stalactites (5)](https://retroachievements.org/achievement/332951)
+_Collect all ducats, crystals, and stars in Ice Cave (pause or clear the stage to trigger)_
+</pre></big>
+
+[Video Guide](https://www.youtube.com/watch?v=eFtBttNwGeI)
+
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 100 |
+**Crystals** | 20 |
+**Stars** | 25 |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375784.png">
+
+<big><pre>
+[Using Barrels of Ice Instead of Buckets (5)](https://retroachievements.org/achievement/332952)
+_[Ice Cave] Collect all the ducats in the barrel section while only taking damage twice (collect a ducat after the barrel ride to trigger)_
+</pre></big>
+
+`MISSABLE`
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375785.png">
+
+<big><pre>
+[Slopes are Snow Way to Stay Board (5)](https://retroachievements.org/achievement/332953)
+_Clear Down the Mountain_
+</pre></big>
+
+`PROGRESSION`
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375786.png">
+
+<big><pre>
+[No S-Rank for This Vehicle Escape (5)](https://retroachievements.org/achievement/332954)
+_Collect all ducats in Down the Mountain (pause or clear the stage to trigger)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375787.png">
+
+<big><pre>
+[Slick Tricks for a Slick Mammal (10)](https://retroachievements.org/achievement/332955)
+_[Down the Mountain] Complete the entire stage without dying_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375788.png">
+
+<big><pre>
+[A Little Off Track With Their Operations (5)](https://retroachievements.org/achievement/332956)
+_Clear Crystal Mines_
+</pre></big>
+
+`PROGRESSION`
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375789.png">
+
+<big><pre>
+[Racking Their Minds by Looting Their Mines (5)](https://retroachievements.org/achievement/332957)
+_Collect all ducats, crystals, and stars in Crystal Mines (pause or clear the stage to trigger)_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375790.png">
+
+<big><pre>
+[A Slide of Freezing Flame Proportions (10)](https://retroachievements.org/achievement/332958)
+_[Crystal Mines] From the checkpoint before the slide, reach the next checkpoint without taking damage, and pressing X 8 times or less_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375791.png">
+
+<big><pre>
+[Manning the Stations of a Train Heist (10)](https://retroachievements.org/achievement/332959)
+_Defeat the Engineer in The Station_
+</pre></big>
+
+`PROGRESSION`
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375792.png">
+
+<big><pre>
+[More Train Cars Than Mr. Sandman's Dreamland Express (10)](https://retroachievements.org/achievement/332960)
+_[The Station] Defeat the Engineer without taking damage_
+</pre></big>
