@@ -572,6 +572,8 @@ Mythic Stone appears on the 3rd mine thus: From floor 0 to 255, **every floor th
 10, 20, 40, 130, 240, 265, 355, 595... etc.
 
 Unfortunately, Mythic Stone is very much like cursed tools and accessories in that it is not at all guaranteed to show up on a certain floor, so you may consider saving before going down to a floor with one on it (e.g. save on floor 29 then go down to floor 30, then reload if you don't get any). It shows up when you break rocks instead of tilling dirt. You also need one for your shipped items list.
+
+**There is no achievement for unlocking all of the Mythic tools, only one for each tool** meaning that if you want to avoid the RNG bullshit on this one, once you get a single Mythic Stone you can just use it to upgrade a tool, reload once you get the achievement, upgrade a different tool, etc. But if you're 100%ing you'll be in the mines for a while anyway, because of the below achievements for cursed accessories.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337450.png">
 
