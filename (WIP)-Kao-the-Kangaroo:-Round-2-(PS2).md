@@ -236,55 +236,105 @@ Collectibles | Total |
 <details><summary>Collectibles Checklist</summary>
 
 (6) Ducats: The first line of ducats is slightly to the right of the purple power-up. Do note that you can grab everything even with a little bit of distance, so you don't exactly need your placement to be perfect. If you miss a ducat, you can always fall in a pit or restart the level to go back to the beginning.
+
 (6) Ducats: Slightly to the right of the line before.
+
 (6) Ducats: Positioned right after the pit to the left.
+
 (5) Ducats: After a pit you need to jump over.
+
 (5) Ducats: After another pit you have to jump over. 
+
 (5) Ducats: After jumping over the third pit, keep to the left to grab this line.
+
 (5) Ducats: After the fourth pit, keep to the right for this next line of ducats.
+
 (5) Ducats: Keep to the center while jumping over the next pit.
+
 (2) Ducats: Keep to the center. They are right in front of the gate that'll block the bear.
+
 (3) Crystals: After passing through the gate, they're right besides the first bell.
+
 (8) Ducats: Past the first bell, keep to the center to grab this line (and to get to the spring).
+
 (5) Ducats: After jumping to this upper section with the spring, follow it to grab the ducats.
+
 (4) Ducats: When reaching the end of this cliff, jump to the right of the next platform, and move slightly left.
+
 (5) Ducats: After jumping over the first pit.
+
 (5) Ducats: Keep to the center so that you can hit the spring. While in the air, keep pressing down. This will make you lined up for this next line of ducats, and also not die to the bear due to the spring positioning you wrongly in the air.
+
 (16) Ducats: These are all positioned together in an S line. Starting center, then moved to the left, and right, then left to be back at the center.
+
 (6) Ducats: Right next to a pit, positioned at the center, then moving slightly to the right.
+
 (4) Ducats: After that line of ducats, the next jump has two springs. The right one leads you to this line and the next ones.
+
 (6) Ducats: After jumping over to the next cliff, disposed in two lines of three.
+
 (5) Ducats: In the next cliff right after, ending with a spring you have to take.
+
 (5) Ducats: Another line on the cliff you'll get after taking the spring.
+
 (5) Ducats: On the cliff right after, the last one. For the next line, jump into the water (either while running or at the end of the section, just don't pick up the bell), then run again until the part with the two springs.
+
 (4) Ducats: Jump onto the left spring. Keep going until you hit a spring. You'll land right in front of this line.
+
 (7) Ducats: Final line of ducats of this running section, positioned right in front of the spring.
+
 (3) Ducats: While bouncing between springs, you'll grab these while jumping into the final one.
+
 (3) Crystals: After landing, to your right.
+
 (3) Ducats: Insied three barrels to the left of where you landed.
+
 (5) Ducats: On the platforms with the vines. Hit the vines with the boomerangs before jumping n the platforms.
+
 (3) Stars: Past the vines, you'll find three bees, each giving a star when defeated.
+
 (5) Ducats, (1) Crystal: To the left of the house there a barrels that contain ducats and one crystal behind them. Watchout for one of the barrels containing a bomb.
+
 (1) Crystal, (1) Star: To the right of the house, just floating about.
+
 (2) Crystals: In this are there is a gate. The crystal are to the right of it.
+
 (5) Ducats, (1) Star: On the cliff you have to reach to save a beaver, reached by jumping through the wooden platforms. You'll find the ducats and a hammer guy that gives a star.
+
 (1) Star: In the cave the beaver opens up, by defeating the red hammer guy inside.
+
 (1) Star: From the entrance, look to your left. You'll find the star, and besides it a ladder.
+
 (6) Ducats: Take the ladder. You'll find a line of ducats and another ladder.
+
 (13) Ducats, (3) Crystals, (3) Stars: Take this next ladder and you'll be in a tiny section full of goodies.
+
 (1) Ducat, (3) Stars: In the are where you have to throw the nut to proceed, jump down to a barrel with one ducat and three stars.
+
 (1) Star: After reaching the other side, inside the gate, you'll be welcomed by a hammer guy that gives a star.
+
 (3) Ducats, (1) Crystal: The ducats will be on top of the platforms in the water, while the crystal will be on the left side, on top of a rock you can jump on.
+
 (1) Crystal: Right besides the Beaver you have to rescue.
+
 (2) Ducats: In front of the door the Beaver will open.
+
 (1) Star: Past the opened door, you'll find it to the right.
+
 (5) Ducats: After passing through the moving platforms, you'll find them on top of a immobile platform.
+
 (3) Ducats, (3) Crystals, (1) Star: After this set of platforms, you can find three crystals on the wall to your right. Two ducats will be laying around and one in a barrel (the other one is a bomb). Also an hammer guy that drops a star.
+
 (5) Ducats: Right on top of the platform before another set of moving platforms.
+
 (9) Ducats: After the moving platforms. Five are all bundled together to the left, while four you'll find them in the corridor, leading to a bell.
+
 (1) Ducat: Right after passing through the platforms with the fishes attacking, near the next bell.
+
 (2) Crystals, (1) Star: Behind the box that generates moving dynamates, near a wall.
+
 (1) Star: Behind the rock near the crystalized spring that'll lead you to the end of the level.
+
 (1) Ducat, (2) Stars: In a cliff that is possible to reach by jumping on a rock near the crystalized spring. Can take a bit to properly land on it. One of the barrels contains a bomb.
 
 </details>
