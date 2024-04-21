@@ -3,7 +3,7 @@
 # EASIER NAVIGATION
 **This guide is lengthy!**
 
-On the sidebar to your right, you can **Click the arrow next to "Pages" to view a list of headers** that will allow you to navigate more easily to your desired section.
+On the sidebar to the top-right, you can **click the arrow next to "Pages" to view a list of headers** that will allow you to navigate more easily to your desired section.
 
 ![A screenshot of the sidebar with a red arrow pointing to the dropdown arrow beside "Pages".](https://i.imgur.com/WydalNE.png)
 
