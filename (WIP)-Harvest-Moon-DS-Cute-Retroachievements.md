@@ -539,6 +539,8 @@ _Find all the cursed tools in the 3rd Mine_
 
 Pretty simple... on paper. In practice, you can spend 20+ minutes savescumming for a single tool even when they're supposed to be on that floor. I spread it out by only getting one or two tools per ingame day and doing other things at the same time. You can also get duplicates, supposedly. I was lucky and did not encounter any duplicates.
 
+That said, once you find an item in the ground, if it's not the one you want, you can reload from a save on the same floor and dig it again until you get the one you want.
+
 Consider multitasking this with Keira's heart events (she's on the 255th floor of the 3rd mine, give her Gold Lumber or - more cheaply but less affection - the seasonal Suns from the mines) if you're 100%ing.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337256.png">
@@ -571,7 +573,7 @@ The Mythic tier is the next (and last) tier after Blessed and there is an achiev
 Mythic Stone appears on the 3rd mine thus: From floor 0 to 255, **every floor that ends in 0**. From floor 255 to 999, **every floor that ends in 5**.
 10, 20, 40, 130, 240, 265, 355, 595... etc.
 
-Unfortunately, Mythic Stone is very much like cursed tools and accessories in that it is not at all guaranteed to show up on a certain floor, so you may consider saving before going down to a floor with one on it (e.g. save on floor 29 then go down to floor 30, then reload if you don't get any). It shows up when you break rocks instead of tilling dirt. You also need one for your shipped items list.
+Unfortunately, Mythic Stone is not at all guaranteed to show up on a certain floor, so you may consider saving before going down to a floor with one on it (e.g. save on floor 29 then go down to floor 30, then reload if you don't get any). It shows up when you break rocks instead of tilling dirt. You also need one for your shipped items list.
 
 **There is no achievement for unlocking all of the Mythic tools, only one for each tool** meaning that if you want to avoid the RNG bullshit on this one, once you get a single Mythic Stone you can just use it to upgrade a tool, reload once you get the achievement, upgrade a different tool, etc. But if you're 100%ing you'll be in the mines for a while anyway, because of the below achievements for cursed accessories.
     
@@ -600,7 +602,7 @@ These three are not dissimilar to the cursed tools in the mine. You'll have to f
 
 There are ten Accessories in total to find: Friend Broach, Goddess Broach, Kappa Broach, Witch Earrings, Kappa Earrings, Goddess Earrings, Kappa Hat, Goddess Hat, Time Ring, and Speed Boots. Some of them are incredibly useful!
 
-However, this achievement is a pain in the ass, because the items you find are random and YOU CAN GET DUPLICATES. So you can reload and go down to a floor 5 times, finally get an accessory, and... it's one you already have. Hahahahahahahahaha! Hahahaha haahahaha
+However, this achievement is a pain in the ass, because the items you find are random and YOU CAN GET DUPLICATES. That said, once you do find an item in the ground by digging, you can reload to a point before digging until you get what you want. [See here](https://fogu.com/hm6/chan2/cursedtrick.php) for more details.
 
 Consider multitasking this with Keira's heart events (she's on the 255th floor of the 3rd mine, give her Gold Lumber or - more cheaply but less affection - the seasonal Suns from the mines) if you're 100%ing.
 
