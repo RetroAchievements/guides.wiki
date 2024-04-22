@@ -551,6 +551,7 @@ _Clear Crystal Mines_
 _Collect all ducats, crystals, and stars in Crystal Mines (pause or clear the stage to trigger)_
 </pre></big>
 
+[Video Guide](https://www.youtube.com/watch?v=CxV5eGJ_oa0)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375790.png">
 
@@ -575,3 +576,5 @@ _Defeat the Engineer in The Station_
 [More Train Cars Than Mr. Sandman's Dreamland Express (10)](https://retroachievements.org/achievement/332960)
 _[The Station] Defeat the Engineer without taking damage_
 </pre></big>
+
+[Video Guide](https://www.youtube.com/watch?v=i_CMblSD_Ho)
