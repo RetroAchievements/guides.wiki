@@ -495,6 +495,10 @@ _[Ice Cave] Collect all the ducats in the barrel section while only taking damag
 
 `MISSABLE`
 
+The boomerang before the barrel is essential to avoid taking damage against the spiders. Their projectiles are essentially unavoidable while in the barrel. Your best option is to defeat them before they're capable of throwing their projectiles with your boomerangs.
+The boomerangs have good range, and as long as you're aiming correctly at the spiders they'll hit. Try to throw the boomerands at them just when they drop down from the ceiling to be fast enough to hit them.
+Two particular cases here: One part has two spiders appearing together. You may take one damage, unless you are somehow fast enough to defeat both before they attack you. Another one, at the end of the section, is a spider behind a wall high enough for your boomerangs to hit it. For this one, stick to the middle, enough to let you grab the ducats to the left, and after collecting them immediately move to the right to collect the ducats to the right and try to hit the spider. It may look like the spider is hitting you, but actually you're still in invincibility due to the first hit.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375785.png">
 
 <big><pre>
@@ -511,7 +515,14 @@ _Clear Down the Mountain_
 _Collect all ducats in Down the Mountain (pause or clear the stage to trigger)_
 </pre></big>
 
-    
+[Video Guide](https://www.youtube.com/watch?v=agFqbsHuUG0)
+
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 250 |
+**Crystals** | 0 |
+**Stars** | 0 |
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375787.png">
 
 <big><pre>
@@ -519,7 +530,11 @@ _Collect all ducats in Down the Mountain (pause or clear the stage to trigger)_
 _[Down the Mountain] Complete the entire stage without dying_
 </pre></big>
 
-    
+You CAN take damage, either by bumping against the wall or the obstacles on the way. Though it is ill advised to even take damage, considering that you lose control of Kao if you do, possibly leading to some deaths.\
+When the Snowplow appears for the first time, try to use the rails to avoid the ice it'll create. Some can be avoided by sticking either to the right or left wall. Jumping on them is not suggested because of how high they are, and only possible to do so with the very first one.\
+If you don't trust you can consistently grind the rails, especially in the part after the cave, you can opt to speed-up (keeping forward pressed) and jump over the pits at the right timing.\
+The final part where you are from the snowplow, keep pressing downard this time to move faster. At the initial part, move to the left and stay there until it'll throw the first icicles. One of the icicles will be thrown at the center, and it will hit you, even if you're speeding up. Getting hit once is not the end, but if you get hit too many times the snowplow will catch up to you and end you. Avoiding the first icicle, and keeping down pressed, will let you get some distance from the vehicle and avoid any icicle it throws. You'll then just need to not steer too far away from the track and keep on speeding up to finish this section and finish the level.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375788.png">
 
 <big><pre>
