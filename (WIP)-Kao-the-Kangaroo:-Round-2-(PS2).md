@@ -565,6 +565,12 @@ _Collect all ducats, crystals, and stars in Crystal Mines (pause or clear the st
 
 [Video Guide](https://www.youtube.com/watch?v=CxV5eGJ_oa0)
 
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 130 |
+**Crystals** | 20 |
+**Stars** | 20 |
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375790.png">
 
 <big><pre>
