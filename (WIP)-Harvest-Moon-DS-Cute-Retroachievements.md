@@ -927,7 +927,7 @@ _Rescue all the Indigo Team sprites_
 
 The Indigo Team will fish for you and instantly deposit the fish in the shipping bin. Some of them are a little annoying, but most of them can be unlocked passively by hiring the Team over and over to do the work for you, so they're very handy. In my experience it takes roughly 3 years and some change to catch the 50,000 fish required for Tricky by repeatedly hiring the Sprites.
 
-I recommend having them fish in a few different areas per season to fill out your list of acquired fish, as that goes towards a different achievement. The fish they can catch depends on how high your Rod is upgraded. Also, if you're trying to 100% the game, the Harvest Goddess requires you to catch 10,000 of a single fish for one of her Heart Events, which you'll need these sprites to accomplish.
+I recommend having them fish in a few different areas per season to fill out your list of acquired fish, as that goes towards a different achievement. The fish they can catch depends on how high your Rod is upgraded. Also, if you're trying to 100% the game, the Harvest Goddess requires you to catch 10,000 of a single fish for one of her Heart Events, which you'll need these sprites to accomplish. You can also rotate which areas they fish in to fill out your fishing list for a different achievement - they are able to catch 49 of the 52 fish required.
 
 A reminder you can unlock the fishing rod by visiting Galen, living in the house on the twisty hill in the bottom right of the map, during the rare times he's in his house - a Saturday between 12 pm and 2 pm.
 
