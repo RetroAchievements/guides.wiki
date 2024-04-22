@@ -44,9 +44,9 @@ I am writing this guide as I attempt to 100% it, both in order to keep my own sa
 
 ***
 
-This guide was authored by [prettypinkpansy](https://retroachievements.org/user/prettypinkpansy). Thank you to [Bryan1150](https://retroachievements.org/user/Bryan1150) for making the set and Cherubae, creator of the fansite [Ushi no Tane](https://fogu.com/hm6), and her community. THE VAST MAJORITY of the information here is from UnT and you should always have the site open while playing. Thank you to the RA players who have come before me and documented eccentricities of this game's set.
+This guide was authored by [prettypinkpansy](https://retroachievements.org/user/prettypinkpansy). Thank you to [Bryan1150](https://retroachievements.org/user/Bryan1150) for making the set. A huge thank-you to Cherubae, creator of the fansite [Ushi no Tane](https://fogu.com/hm6), and to her community. THE VAST MAJORITY of the information here is from UnT and you should always have the site open while playing. Thank you to the RA players who have come before me and documented eccentricities of this game's set.
 
-Thank you to authorblues' community and discord for helping to give me the retroachievements brainpoison as well as double checking my math. Thank you to my best friend for loving, unconditional support and constantly reminding me how fucking stupid this entire endeavor is.
+Thank you to [authorblues](https://www.twitch.tv/authorblues)' community and discord for helping to give me the retroachievements brainpoison as well as double checking my math. Thank you to my best friend for loving, unconditional support and constantly reminding me how fucking stupid this entire endeavor is.
 
 # 3) GBA connection info
 Both this game and its predecessor, Harvest Moon DS, have optional connection with the Gameboy Advance cartridges for Harvest Moon: Friends Of Mineral Town/More Friends Of Mineral Town. Unfortunately, Retroarch does not currently support this, at least not that I could get working, but there is a workaround. **This is required for over 30 achievements** and unlocks a whole host of characters and is thus advisable to do.
@@ -64,27 +64,27 @@ Though not as buggy as Harvest Moon DS, DS Cute is not the paragon of stability.
 
 The game seems particularly unstable inside the Harvest Sprite Tree and its casino back room. This has been known for years, even on original hardware. RA user **Orph** noted that leaving the game running too long while using fast forward in the Tree can cause it to crash, and this tracks with my experience.
 
-As little as 20 minutes on fast forward in the sprite tree can cause this and crashes can happen on a delay e.g. the next morning. (There are casino minigames and also a collectible card game that requires spending time in the tree, if you're wondering why someone would do such a thing.) If you want to be totally safe, reload the ROM into Retroarch if you've just finished a long stint in the sprite tree and saved your game.
+As little as 20 minutes on fast forward in the sprite tree can cause this and crashes can happen on a delay e.g. the next morning. (There are casino minigames and also a collectible card game that requires spending time in the tree, if you're wondering why someone would do such a thing.) If you want to be totally safe, reload the ROM into your emulator if you've just finished a long stint in the sprite tree and saved your game.
 
 That said, **you're probably safe as long as you don't spend too much time inside the Harvest Sprite tree, and brief visits to buy a few things or hire sprites should be fine.** I've been able to spend hours in other areas, including the mines, without issue. Though I have had my cow and sheep sprites start to glitch out (harmlessly) if I spend too much time in the barn.
 
 Why does this happen? Why does it seem centered around the Sprite Tree? No idea, could be a memory leak. I recommend saving fairly frequently outside of that just because this is a game that rewards being able to easily hop back a day in your progress.
 
-_**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "ROUTE SPLIT" WITH MULTIPLE SAVE FILES (e.g. marrying a different bachelor for the 3 marriage achievements) THEN COPY YOUR EMULATOR'S SAVE FILES, DO NOT USE THE INGAME SAVE SLOTS FOR MULTIPLE SAVES. If your game freezes mid-save it WILL wipe out the save in that slot so using both slots is vital.
+_**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "ROUTE SPLIT" WITH MULTIPLE SAVE FILES (e.g. marrying a different bachelor for the 3 marriage achievements) THEN COPY YOUR EMULATOR'S SAVE FILES, DO NOT USE THE INGAME SAVE SLOTS FOR MULTIPLE SAVES. If your game freezes mid-save it WILL wipe out the save in that slot so using both slots is vital. There are also savescum strategies e.g. for the mines that require both slots.
 
 ## Other instability concerns
 
-* The game is known to lock up during the Oven category of the Cooking Contest, so you'll have to skip it. This takes place on Year 4 and any year with the Oven Contest thereafter (there are 6 themes and they recycle in order, so the next one would be Year 10)
+* The game is known to lock up during the Oven category of the Cooking Contest, so you'll have to skip it. This takes place on Year 4 and any year with the Oven Contest thereafter (there are 6 themes and they recycle in order, so the next one would be Year 10).
 * Hitting the Start button during the brief moment of time talking to a villager before they change their facial expression from default to something else, or when there is a brief flash of purple on the bottom screen, may cause the game to lock up and freeze. Thanks Anna_Lynn on the UnT forums for documenting this.
 * I've heard of rare instability/freezing during the rival marriage events, but not experienced any personally. Consider saving before you trigger the Orange Heart event and keeping that save until the wedding proceeds normally.
-* In general, consider backing up your save at the start of every year, both as a safety measure and to have a useful rollback point for missables.
+* In general, consider backing up your save at the start of every year, both as a safety measure and to have a useful rollback point for missables. I simply copy my "Saves" folder and name it something descriptive, like "Saves - year 3 unmarried griffin max heart"
 * I have heard of people having instability when hitting a billion gold (1,000,000,000g) but I'm not sure if that was limited to the first game. Perhaps exercise caution when you're near that number?
-* I had the game crash my emulator once while scrolling my shipped items list. I never had any issues with it prior to filling the list out, but afterwards, some of the icons were missing and then I had the crash. Maybe it's only after the list has been filled?
+* I had the game _crash my emulator once_ while scrolling my shipped items list after completing the whole thing. I never had any issues with it prior to filling the list out, but afterwards, some of the icons were missing and then I suddenly had the crash! Maybe it's only after the list has been filled?
 
 # 5) Important starting info
 * On Retroarch, **pressing F11** will hide your mouse cursor and lock it to the DS screen. Useful if you're having trouble with your mouse cursor being offset from your touch cursor.
 * **There is an ingame set of tutorials** that can be accessed by using Sprite Channel 8 on your bottom screen.
-* **Time does not pass indoors.** Use this for menu and inventory management.
+* **Time does not pass indoors.** Use this for menu and inventory management. This is true of any indoor area including the Mines.
 * **You can tap various icons on your farm info page** including your head, your animals, your shipped items, etc to view detailed breakdowns.
 * **Save every night.**
 * **Get accustomed to the fast forward button** and be shameless about using it.
@@ -100,9 +100,10 @@ _**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "RO
 * **Those rocks and sticks you find on your farm can be used as a makeshift fence** to pen in your animals. You can also use the material stone/wood stumps you get from breaking rocks and sticks for this, but unlike rocks and sticks, they will degrade over time. Build a fence around your farm and smaller pens within for your animals to prevent wild dogs from getting at them.
 * **Animals do not like being out in bad weather.** This includes your pets.
 * **The touch glove is tedious but it is the best way to raise affection.** Raising affection with animals takes an absurdly long time unless you use the Touch Glove and it is required to unlock a bunch of sprites, so get accustomed to it. Swipe your "stylus" quickly and vigorously. The highest increase is Red heart for petting and at least 7000 LP in the washing minigame, but it's not great for your wrist, so I go for Green in petting and 3000+ points in washing.
-* **You may want to start hiring the Fishing Team right away.** You can only hire one Harvest Sprite team at a time which makes their utility a bit limited - you can have them pet or feed your animals, but not both. The Fishing Team, on the other hand, gives you a constant low-income stream that is very useful early on, and most of the Fishing Sprites are unlocked from pretty absurd amounts of fishing that are impossible to do on your own. By having them fish, they'll help unlock their comrades. The final sprite is 50,000 fish, which takes about 3 years of hiring them to accomplish. Also, if you're 100%ing the game, the Harvest Goddess requires you to ship 10,000 of a single type of fish for her heart events.
+* **You may want to start hiring the Fishing Team right away.** You can only hire one Harvest Sprite team at a time which makes their utility a bit limited - you can have them pet or feed your animals, but not both. The Fishing Team, on the other hand, gives you a constant low-income stream that is very useful early on, as well as other benefits, like unlocking more members of their own team. [See here](#indigo-sprites) for more info on their benefits.
 * **The Mines are a great place to make money.** By that I mean the surface level Mine, where Flora and Carter are walking around. Dig around in the dirt until you find accessories, which can sell for 2000g each. Very important early on.
 * **You can buy energy restoratives from Van, who comes into town every 3rd and 8th day, and sell items to him.** (13th, 18th, 23rd, etc..) Since this game doesn't have any means to increase your max stamina, having a stack of Bodigizer XLs in your inventory is extremely helpful - they restore 100 stamina each. And since he can buy items straight from you, sometimes for more than they ship for, you can sell him accessories, teleport to the mine, use Bodigizers, mine more accessories, teleport to him, sell... et cetera. A good way to brute force money early on.
+* **Van sells hats that drastically reduce stamina usage.** He sells a Red Harvest Goddess hat (looks like a visor) for 200,000g that reduces the stamina usage for tools from 2 to 1. After buying this he sells a Blue Harvest Goddess hat for 500,000g that reduces it to ZERO. Meaning that for basic, uncharged tool use, you will lose NO stamina. This is very pricy but invaluable for the later mines.
 
 # 7) Missables
 **Not all of the game's missables are marked as such.**
@@ -927,7 +928,7 @@ _Rescue all the Indigo Team sprites_
 
 The Indigo Team will fish for you and instantly deposit the fish in the shipping bin. Some of them are a little annoying, but most of them can be unlocked passively by hiring the Team over and over to do the work for you, so they're very handy. In my experience it takes roughly 3 years and some change to catch the 50,000 fish required for Tricky by repeatedly hiring the Sprites.
 
-I recommend having them fish in a few different areas per season to fill out your list of acquired fish, as that goes towards a different achievement. The fish they can catch depends on how high your Rod is upgraded. Also, if you're trying to 100% the game, the Harvest Goddess requires you to catch 10,000 of a single fish for one of her Heart Events, which you'll need these sprites to accomplish. You can also rotate which areas they fish in to fill out your fishing list for a different achievement - they are able to catch 49 of the 52 fish required.
+I recommend having them fish in a few different areas per season to fill out your list of acquired fish, as that goes towards a different achievement (they can catch 49 of the 52 fish required for "Catch all 52 fish and items"). The fish they can catch depends on how high your Rod is upgraded - at least Mythril should do it. Also, if you're trying to 100% the game, the Harvest Goddess requires you to catch 10,000 of a single fish for one of her Heart Events, which you'll need these sprites to accomplish, so once you've gotten all 49 fish they're capable of catching, set them to a single area.
 
 A reminder you can unlock the fishing rod by visiting Galen, living in the house on the twisty hill in the bottom right of the map, during the rare times he's in his house - a Saturday between 12 pm and 2 pm.
 
