@@ -2031,7 +2031,7 @@ _Ship a level 10 crop_
 
 This requires you to have a Maker Barn and a Seed Maker. Plant multiple bags of seeds overlapping to level up crops. Once those crops mature, put the higher level crops in the seed maker, etc. Repeat til level 10 crop.
 
-This is done most easily with a crop that grows very fast + the hidden cave behind the waterfall that doubles crop growth speed OR the basement(s) that act as greenhouses, letting you plant things year-round.
+This is done most easily with a crop that grows very fast + the hidden cave behind the waterfall that doubles crop growth speed and/or the basement(s) that act as greenhouses, letting you plant things year-round.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337535.png">
 
@@ -2040,7 +2040,7 @@ This is done most easily with a crop that grows very fast + the hidden cave behi
 _Have a chicken, a duck, a cow and a sheep_
 </pre></big>
 
-This achievement is relatively trivial. You need to build at least one coop and one barn, and a Duck Pond.
+This achievement is relatively trivial. You need to build at least one coop, one barn, and a Duck Pond.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337536.png">
 
