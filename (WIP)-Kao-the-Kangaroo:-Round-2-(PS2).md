@@ -42,6 +42,9 @@ Collectibles | Total |
 
 </details>
 
+> [!NOTE]  
+> Remember that you either need to pause after collecting everything or accessing the stage select in the hub area to earn the achievements. Some achievements can also require you to just beat the level. It'll be written in the achievement's description.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375765.png">
 
 <big><pre>
@@ -341,7 +344,7 @@ _[The Great Escape] In a single life, collect at least 110 ducats and crystals i
 
 `MISSABLE`
 
-Naturally, you are needed to memorize where the ducats are located in this section, as you basically need to collect all of them. The only ones you have to skip are the ones on the left spring in the split path. The right path leads to the most ducats, making it the path you have to take. The only crystals of this section are the ones in the cave with the first checkpoint, very hard to miss them.
+Naturally, you are needed to memorize where the ducats are located in this section, as you basically need to collect all of them. The only ones you have to skip are the ones on the left spring in the split path. The right path leads to the most ducats, making it the path you have to take. The only crystals of this section are the ones in the cave with the first checkpoint.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375772.png">
 
@@ -373,6 +376,8 @@ Collectibles | Total |
 [No Purple Coins on This Tall Trunk Slide (5)](https://retroachievements.org/achievement/332941)
 _[Great Trees] From the checkpoint before the slide section without jumping on the slide or falling onto it, clear the rest of the stage without taking damage_
 </pre></big>
+
+[Video Guide](https://www.youtube.com/watch?v=K9ABsdoLJTE)
 
 Stick to the right side of the slide to avoid some of the bombs. When you go past the first health pick-up and after 3 bombs, you need to detatch from the wall to avoid two bombs that are right on the wall. After avoiding these two, either follow the wall again or avoid the last bombs and go straight to the end of the level.
 
@@ -462,6 +467,12 @@ Collectibles | Total |
 _[Igloo Village] Clear the stage in 6.5 minutes or less_
 </pre></big>
 
+[Video Guide](https://www.youtube.com/watch?v=0s2_KCMmxRI)
+
+The two parts that require using the tank can be done without ever needing to shoot at the balloons. It is much harder on the second one if you don't destroy the icebergs in time, so consider destroying some projectiles or exiting the vehicle to avoid damage is also an option if you're not positive about making it in time.\
+The only enemies that you have to bother defeating are basically anybody that shoots anything at you. Which means the spiders and the hunters. It's too risky to let them be around, especially in certain parts like the spiderwebs in the cave after the second tank. Speaking of which, when you see the hunter far away at the end of the cave, stick to the right, and try to dodge his projectiles moving to the left.\
+The collapsing cave is probably the most annoying part of this level. You need to be fast, but not too fast to possibly die to an opening appearing all of the sudden in front of you. Don't double jump too much, just jump and then double jump or use you hover ability when the floor starts to break.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375782.png">
 
 <big><pre>
@@ -495,9 +506,9 @@ _[Ice Cave] Collect all the ducats in the barrel section while only taking damag
 
 `MISSABLE`
 
-The boomerang before the barrel is essential to avoid taking damage against the spiders. Their projectiles are essentially unavoidable while in the barrel. Your best option is to defeat them before they're capable of throwing their projectiles with your boomerangs.
-The boomerangs have good range, and as long as you're aiming correctly at the spiders they'll hit. Try to throw the boomerands at them just when they drop down from the ceiling to be fast enough to hit them.
-Two particular cases here: One part has two spiders appearing together. You may take one damage, unless you are somehow fast enough to defeat both before they attack you. Another one, at the end of the section, is a spider behind a wall high enough for your boomerangs to hit it. For this one, stick to the middle, enough to let you grab the ducats to the left, and after collecting them immediately move to the right to collect the ducats to the right and try to hit the spider. It may look like the spider is hitting you, but actually you're still in invincibility due to the first hit.
+First of all, hitting the walls also counts as damage, so avoid it while grabbing the ducats.\
+To avoid the unavoidable projectiles from the spiders, you have to hit them before they can shoot their projectile at you. When they drop down from the ceiling, that's the moment to throw the boomerang at them.
+There are two situations to watchout for: one part has two spiders appearing together. Taking damage here is unavoidable (unless you manage to hit both in time). The second spider is near the end, and it positions itself behind a wall that'll block your boomerangs. You need to be fast to not take another hit and to also collect the ducats. Stay at the center, near enough to the ducats to the left to collect them, and when you get the last one, move immediately to the right to collect the rest, then try to hit the spider. If it looks like you got hit, you actually didn't, because you were in invincibility from the first hit.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375785.png">
 
@@ -530,10 +541,11 @@ Collectibles | Total |
 _[Down the Mountain] Complete the entire stage without dying_
 </pre></big>
 
-You CAN take damage, either by bumping against the wall or the obstacles on the way. Though it is ill advised to even take damage, considering that you lose control of Kao if you do, possibly leading to some deaths.\
-When the Snowplow appears for the first time, try to use the rails to avoid the ice it'll create. Some can be avoided by sticking either to the right or left wall. Jumping on them is not suggested because of how high they are, and only possible to do so with the very first one.\
-If you don't trust you can consistently grind the rails, especially in the part after the cave, you can opt to speed-up (keeping forward pressed) and jump over the pits at the right timing.\
-The final part where you are from the snowplow, keep pressing downard this time to move faster. At the initial part, move to the left and stay there until it'll throw the first icicles. One of the icicles will be thrown at the center, and it will hit you, even if you're speeding up. Getting hit once is not the end, but if you get hit too many times the snowplow will catch up to you and end you. Avoiding the first icicle, and keeping down pressed, will let you get some distance from the vehicle and avoid any icicle it throws. You'll then just need to not steer too far away from the track and keep on speeding up to finish this section and finish the level.
+[Video Guide](https://www.youtube.com/watch?v=vDSwC0acvJQ)
+
+You CAN take damage, but it's ill advised as you'll lose control of Kao, and possibly leading you to a death.
+When the Snowplow appears for the first time, try to use the rails to avoid the ice it'll create or move to the sides to not bump into them. Don't try to jump over them, as they're too high, although the very first one is possible to jump over.
+The final part where you are running from the snowplow, keep pressing down this time to move faster and get a distance from the snowplow. At the beginning you need to move to the left to avoid an icicle that is aimed center. If you keep your speed and don't go off track too much, you'll outrun the snowplow and its icicles won't reach you. Keep at it until the end of the level.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375788.png">
 
@@ -560,7 +572,16 @@ _Collect all ducats, crystals, and stars in Crystal Mines (pause or clear the st
 _[Crystal Mines] From the checkpoint before the slide, reach the next checkpoint without taking damage, and pressing X 8 times or less_
 </pre></big>
 
-    
+[Video Guide](https://www.youtube.com/watch?v=Yc-XTsuXefQ)
+
+The secret is that there are some parts that you can go through without jumping, with enough speed and moving off the slide in a certain point.\
+The third jump you can just drop off easily. The penguins would normally require a jump, but you can just put yourself to the left and wait for them to charge at you and dodge them by moving to the right. After the penguins, for the next two jumps, the second jump can actually be done without jumping, but it is safer to just jump here.\
+After the big jump, the next three jumps can be done without jumping. You need to move where there is snow on the slide to make it to the other side consistently. The jump that will cause the slide to break can be done without jumping as long as you try to land on the left side, so that you can avoid falling. The final jump you simply jump.\
+When you've reached the end, there are two penguins here that can easily ruin your efforts if you don't move fast! You can't defeat them, so land to the right and move quickly before they reach you.
+
+> [!TIP]
+> There's another way to complete this challenge, requiring the usage of boomerangs. When you're about to fall from any of the jumps, throw your boomerang the moment you're starting to fall. You'll be still in the air when throwing the boomerang, allowing you to pass through the slides. Though it takes getting used to the timing.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375791.png">
 
 <big><pre>
@@ -570,6 +591,10 @@ _Defeat the Engineer in The Station_
 
 `PROGRESSION`
 
+You need to take down all the hunters of the train with boomerangs. Some can be hit if you're close enough to them or if they come out of their cover. Dodge their projectiles and throw at least two boomerangs to defeat them.\
+After defeating everyone the Engineer will appear and you'll automatically take control of the tank. His only way to attack is to throw barrels at you, which can be destroyed by simply shooting them. When it's safe, shoot at him.\
+When "defeated", you'll move to the next train with a new wave of hunters. You'll need to do this three times until you've actually defeated the Engineer.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375792.png">
 
 <big><pre>
@@ -578,3 +603,6 @@ _[The Station] Defeat the Engineer without taking damage_
 </pre></big>
 
 [Video Guide](https://www.youtube.com/watch?v=i_CMblSD_Ho)
+
+Moving in one direction is usually enough to dodge the projectiles. Moving a little back also helps a bit. After you've dodged a projectile, move to the opposite direction to dodge the next one. They're not that different from their level counterparts, except that they go down in just two hits. All three waves of hunters do start to the left and end to the right. Keep this in mind while moving.\
+Boss can be taken down easily if you shoot really fast. Do give priority to his projectiles, though they are very easy to hit if, again, you shoot really fast.
