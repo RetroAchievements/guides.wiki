@@ -694,6 +694,8 @@ You'll need to find these stones in the 4th mine. There are 9 colors and they sp
 
 Save before you get the last stone - she gives you 3 options out of 9 possible answers, so you can reload if you don't like her choices. If you're 100%ing this game, I highly recommend selecting "Give me an item" to get the Harvest Goddess's Gift because it is required for your shipping list achievement. The rest of the wishes kind of suck anyway.
 
+The stones themselves are NOT required to fill out your shipping list, only the Harvest Goddess's Gift you get from collecting them all.
+
 ## Mine Strategies
 
 The basic mine navigation is this: dig around until you find stairs, or until you find a hole. Stairs will take you down 1 floor. Holes will take you down a random number of floors depending on the mine you are in, ranging from 1 floor for the first mine to **up to 300** for the fourth mine and you will lose stamina proportionate to the amount of floors you fall.
