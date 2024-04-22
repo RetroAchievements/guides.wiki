@@ -227,7 +227,7 @@ Recruit L.C. Chan in Rockaxe
 
 To set this up, you have to have the castle at level 2, and the Hero at level 30. Go recruit Wakaba in Forest Village. Then when Teresa accompanies Hero to Muse #3 to speak with Jowy at Jowston Hill, bring Wakaba in the party, do the Matilda Glitch and go to Rockaxe’s inn to find L. C. Chan. 
 
-You are unable to do this during Muse #2, when you follow Miklotov from Rockaxe. Whenever you're in the middle of an important story segment, you're blocked from recruiting characters in the town the plot is occurring in. This means that L. C. Chan will not spawn at the inn while going through the first visit to Matilda, but will during Muse #3 when Teresa accompanies the party later in the game because the story is happening in Muse, not Matilda.
+You are unable to do this during Muse #2, when you follow Miklotov from Rockaxe. Whenever you're in the middle of an important story segment, you're blocked from recruiting characters in the town the plot is occurring in. This means that L. C. Chan will not spawn at the inn while going through the first visit to Matilda, but will during Muse #3 when Teresa accompanies the party later in the game because the story is happening in Muse, not Matilda. Lisewise, you cannot do this during Muse #4 (with the Golden Wolves) because Viktor blocks you from exiting Muse City.
 
 ***
 
@@ -342,11 +342,13 @@ Have Richmond complete at least 405 investigations
 
 **“The game is afoot…” – Sherlock Holmes**
 
-Richmond is a Star of Destiny you can recruit very early on in Radat, after Apple convinces Shu to join the cause and the war battle at North Window against Solon Jhee is completed. If you’re going for this achievement, and you’ve planned which characters to recruit, get Richmond ASAP so you can get started. Every time you initiate an investigation, you need 10 minutes to pass before he returns with the results. Televandalist looked into how many total investigations are possible, and this is what he said:
+Hoo boy, where do I begin with this one? I had quite the time figuring out how to route this to be efficient with **Dear Riou**, and it turned out to be a lot harder than I expected.
 
-“There are 422 total. 116 entries for basic info + 306 secrets. But then there's stuff like this:
+Richmond is a Star of Destiny you can recruit very early on in Radat, after Apple convinces Shu to join the cause and the war battle at North Window against Solon Jhee is completed. If you’re going for this achievement, and you’ve planned which characters to recruit, get Richmond ASAP so you can get started. Every time you initiate an investigation, you need 10 minutes to pass before he returns with the results.
 
-* Abizboah (4)
+There are 422 total investigations. 116 entries for basic info + 306 secrets. But then there's stuff like this:
+
+* Abizboah (4) - if you recruit Rulodia before doing his third investigation, **that and the fourth one will not be available**, meaning you'd only have 2 if you do this incorrectly
 * Rulodia (3)
 * Chuchara (2)
 
@@ -355,19 +357,19 @@ Richmond is a Star of Destiny you can recruit very early on in Radat, after Appl
 * Siegfried (4)
 
 * Valeria (4)
-* Kasumi (4)
+* Kasumi (3) or (4) if Suikoden I data is imported
 * Anita (3) or (4) if Valeria is picked
 
 * Ridley (3)
 * Boris (4)
 
-So, minus Abizboah and family (since Ayda, Feather, and Siegfried have more) and it's 413. Minus Kasumi is 409, which seems to be the most amount of investigations possible... Minus 4 for Boris and it's 405, but you could pick Kasumi and make up for Anita's extra secret with one of Boris' secrets.”
+To save yourself a lot of headaches, get Ayda, Feather and Siegfried for 11 investigations, then choose Valeria in Gregminster since she doesn't need the Suikoden I data, and Anita's fourth investigation is available for 8 total. Including Boris, that's 23 investigations, which is the highest number you can get from these pools of optional characters. You will have to do this separately from your **Dear Riou** file though since the recruitment requirements are different there. If you absolutely want to do this concurrently with your Suggestion Box run, you _must_ follow these steps:
 
-I need to make a correction for Kasumi. Along with her Suggestion Box letter being tied to Suikoden I’s data being imported, her fourth investigation is as well. This means Kasumi’s default is 3, so subtract one for her if you’re planning on recruiting her without the imported data.
-
-To be the most efficient, plan to get this concurrently with **Dear Riou**, and import the Suikoden I data. This means you must choose Kasumi in Gregminster, recruit Abizboah, Rulodia and Chuchara for 9 letters, do Ridley’s letter and 3 investigations before losing him in Tinto’s bad ending route, have Boris replace him, then get his letter and 4 investigations. The story also removes Nanami and Kiba from the roster permanently during Matilda’s liberation, with no possible way to affect this, so do their investigations ASAP. This should go without saying, but make sure no one dies during war battles either, or you’ll be screwed there.
-
-If your preparation is done right, you will have 405 investigations available, which is exactly what you need for this achievement. If you fail to import Suikoden I data, you’d have 404, so you wind up short. If you’re worried about messing up with Kasumi, choose Valeria instead so that Anita’s fourth investigation will be available, and forego the octopi to get Ayda, Feather, and Siegfried since they have 11 investigations compared to the octopi’s 9. Save in a separate slot from your Suggestion Box file though! Regardless of how you route this, doing Nanami, Ridley, and Kiba’s investigations ASAP will provide more security for you.
+* import Suikoden I data, to unlock Kasumi's fourth investigation
+* recruit Abizboah, but **do not recruit Rulodia yet!**
+* do Abizboah's first three investigations, with the third one mentioning that he has a wife. His fourth investigation mentions Viki, so I'm guessing you need to recruit her as well
+* now you can go get Rulodia and finish Abizboah's investigations
+* recruit Chuchara, and do his and Rulodia's investigations
 
 ***
 
