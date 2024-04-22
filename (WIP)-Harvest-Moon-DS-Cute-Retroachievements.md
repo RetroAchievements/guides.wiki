@@ -163,6 +163,7 @@ You'll know you have them all unlocked when you see 4 entrances. That's **all yo
 * Catch and ship every Fish and Fishing Item, e.g. Pirate Treasure (requires a Blessed or higher fishing rod)
 * Catch all the Fishing Kings (requires a Blessed or higher fishing rod)
 * Ship every shippable item (this includes Mine Items, and also rare Fishing items, only available from Cursed/Blessed/Mythic tools)
+* All 101 sprites, as several of them are tied to Blessing cursed items
 
 ## Fishing
 
@@ -1354,8 +1355,6 @@ Buy at the casino for 65535 (!) medals which is not as daunting as it seems. Thi
 [Get Over Here (10)](https://retroachievements.org/achievement/305265)
 _Buy the Godhand_
 </pre></big>
-
-TODO
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338003.png">
 
@@ -1364,7 +1363,19 @@ TODO
 _Buy the Miracle Gloves_
 </pre></big>
 
-TODO
+Both of these require you to have bought everything else available in the Medal Shop first. Afterwards, they will both be available for 100,000,000 medals.
+
+This is an absurd amount of medals, of course. Even once you have enough money to buy this amount of medals manually it will take an absurd amount of time to buy them in a notoriously unstable part of the game, even on fast forward. So! What do we do about this?
+
+We're going to borrow from the Harvest Moon speedrunning community and do the QPG (quick purchase glitch)! Don't worry, it is EXTREMELY simple even for non-speedrunners like myself and only took me a couple tries. Huge shoutouts to:  [Retro Girl](https://www.twitch.tv/retrogirl_2) (a HMDS speedrunner and the current WR holder) for documenting this glitch, Exadrid (another runner from the HM speedrunning community) for discovering it, and RA user Orph who brought this glitch up in the RetroAchievements thread for HMDSCute.
+
+I highly recommend watching [her video](https://www.youtube.com/watch?v=_3TzS8ZAfPM) on the subject for a thorough explanation and visual example, but in short:
+
+1. Make sure your amount of medals isn't super high. Enough that a stack of 99 items or less could wipe it out.
+2. Buy any item from Roller.
+3. After his thank-you dialogue finishes, **immediately** try to buy an item again - so right after you hit A to proceed his dialogue, hit A again. Ideally your A press will occur 5 frames after the dialogue finishes. If you don't get this right, just buy another item and try again.
+4. If you do it right, it should show a placeholder item (Axe). The trick is buying more of this placeholder item than you can currently afford.
+5. When properly performed, your medals should instantly underflow to the maximum, allowing you to buy these two items with ease.
 
 ### Trading Cards
     
@@ -1763,11 +1774,11 @@ You pass out from exhaustion after running out of stamina and maxing out your fa
 _See all 4 of Keira's heart events_
 </pre></big>
 
-Keira's heart events, aside from the first one requiring an irritatingly complex curry, are quite trivial. However, the problem is that you need to raise her affection. You know, the girl who lives on the 255th floor of the 3rd Mine. And you can only give 1 gift to raise Love Points per day. So, dozens of forays into the mine specifically to raise her affection to Yellow Heart, if you use the most optimal gift (800 LP increase).
+Keira's heart events, aside from the first one requiring an irritatingly complex curry, are quite trivial. However, the problem is that you need to raise her affection. You know, the girl who lives on the 255th floor of the 3rd Mine. Thankfully, talking to her provides a small amount of LP increase, but you can only give 1 gift to raise Love Points per day. So, dozens of forays into the mine specifically to raise her affection to Yellow Heart, if you use the most optimal gift (800 LP increase).
 
-And it's Golden Lumber. That's her favorite gift. Save this for when you've broken the money system with the Seed Maker, or better yet, don't do it at all, because you should not 100% this game. But if you want to, consider multitasking it with the mining events like upgrading your tools to Mythic or getting all the cursed accessories.
+And it's Golden Lumber. That's her favorite gift. Save this for when you've broken the money system with the Seed Maker, or better yet, don't do it at all, because you should not 100% this game. But if you want to, consider multitasking it with the mining events like upgrading your tools to Mythic or getting all the cursed accessories. (The 255th floor of the mine, where she is located, is a valid spot to find Mythic Stone.)
 
-One small blessing is that completing her heart events will give a small boost to her affection.
+One additional small blessing is that completing her heart events will give a small boost to her affection.
 
 Her birthday is Winter 26. [Here is the information on her heart events.](https://fogu.com/hm6/chan3/keira.php)
 
