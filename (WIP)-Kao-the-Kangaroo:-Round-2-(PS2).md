@@ -15,8 +15,8 @@
 * **Anything that Disables Achievements?**: No
 
 # Credits
-Developer of the achievement set: [WanderingHeiho](https://retroachievements.org/user/WanderingHeiho)\
-RAguide author: [PenguGG](https://retroachievements.org/user/PenguGG)
+* Achievement set developer: [WanderingHeiho](https://retroachievements.org/user/WanderingHeiho)
+* RAguide author: [PenguGG](https://retroachievements.org/user/PenguGG)
 
 # Achievements
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375764.png">
