@@ -589,7 +589,7 @@ Mythic Stone appears on the 3rd mine thus: From floor 0 to 255, **every floor th
 
 Unfortunately, Mythic Stone is not at all guaranteed to show up on a certain floor, so you may consider saving before going down to a floor with one on it (e.g. save on floor 29 then go down to floor 30, then reload if you don't get any). It shows up when you break rocks instead of tilling dirt. You also need one for your shipped items list.
 
-**There is no achievement for unlocking all of the Mythic tools, only one for each tool** meaning that if you want to avoid the RNG bullshit on this one, once you get a single Mythic Stone you can just use it to upgrade a tool, reload once you get the achievement, upgrade a different tool, etc. But if you're 100%ing you'll be in the mines for a while anyway, because of the below achievements for cursed accessories.
+**There is no achievement for unlocking all of the Mythic tools, only one for each tool** meaning that if you want to avoid the RNG bullshit on this one, once you get a single Mythic Stone you can just use it to upgrade a tool, reload once you get the achievement, upgrade a different tool, etc. But if you're 100%ing you'll be in the mines for a while anyway.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337450.png">
 
@@ -616,7 +616,7 @@ These three are not dissimilar to the cursed tools in the mine. You'll have to f
 
 There are ten Accessories in total to find: Friend Broach, Goddess Broach, Kappa Broach, Witch Earrings, Kappa Earrings, Goddess Earrings, Kappa Hat, Goddess Hat, Time Ring, and Speed Boots. Some of them are incredibly useful!
 
-However, this achievement is a pain in the ass, because the items you find are random and YOU CAN GET DUPLICATES. That said, once you do find an item in the ground by digging, you can reload to a point before digging until you get what you want. [See here](https://fogu.com/hm6/chan2/cursedtrick.php) for more details.
+Once you do find an item in the ground by digging, you can reload to a point before digging there until you get what you want. [See here](https://fogu.com/hm6/chan2/cursedtrick.php) for more details on optimal savescumming.
 
 Consider multitasking this with Keira's heart events (she's on the 255th floor of the 3rd mine, give her Gold Lumber or - more cheaply but less affection - the seasonal Suns from the mines) if you're 100%ing.
 
@@ -640,7 +640,7 @@ You will need to kill at least one of each of these:
 * Dark Cow
 * Dark Hero
 
-The spawn locations for these depend on where you are (with some of the harder monsters not spawning in the earlier mines), but all should be found in the 4th mine. [See here](https://fogu.com/hm6/chan5/mining.php) for more information.
+The spawn locations for these depend on where you are (with some of the harder monsters not spawning in the earlier mines), but all should be found in the 4th mine. [See here](https://fogu.com/hm6/chan5/mining.php) for more information. You should find all of them except Dark Hero as a matter of traversing the mines normally (they show up on floors ending in 000, so 1000, 22000, etc, so hard to find on accident). If you intend to 100%, you will find multiple Dark Heroes on the bottom floor of the 65535th mine.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337445.png">
 
