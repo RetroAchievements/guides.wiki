@@ -225,7 +225,9 @@ For **Rare Drop LVI**, this is only available from the two battles with soldiers
 ![](https://media.retroachievements.org/Badge/358156.png) [A Bit Out of the Way... (10)](https://retroachievements.org/achievement/321449)
 Recruit L.C. Chan in Rockaxe 
 
-To set this up, you have to have the castle at level 2, and the Hero at level 30. Go recruit Wakaba in Forest Village. Then when Teresa accompanies Hero to Muse #3 to speak with Jowy at Jowston Hill, bring Wakaba in the party, do the Matilda Glitch and go to Rockaxe’s inn to find L. C. Chan. I believe you can do this while Muse #2 is available, when you follow Miklotov from Rockaxe, but I personally didn’t do it then. If someone else can confirm this, it’d be appreciated.
+To set this up, you have to have the castle at level 2, and the Hero at level 30. Go recruit Wakaba in Forest Village. Then when Teresa accompanies Hero to Muse #3 to speak with Jowy at Jowston Hill, bring Wakaba in the party, do the Matilda Glitch and go to Rockaxe’s inn to find L. C. Chan. 
+
+You are unable to do this during Muse #2, when you follow Miklotov from Rockaxe. Whenever you're in the middle of an important story segment, you're blocked from recruiting characters in the town the plot is occurring in. This means that L. C. Chan will not spawn at the inn while going through the first visit to Matilda, but will during Muse #3 when Teresa accompanies the party later in the game because the story is happening in Muse, not Matilda.
 
 ***
 
