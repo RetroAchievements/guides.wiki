@@ -718,7 +718,7 @@ The Harvest Goddess Hat is the real important thing here, an item that reduces S
 
 You can buy the Red Goddess hat (low effect) from Van's shop for 200k, which will unlock him selling the Blue hat (medium effect) for 500k. The Gray hat (cursed) appears in the third mine and can be blessed to become the Green hat (high effect).
 
-These items lower the amount of stamina you lose for using your tools. For default non-charged tool use (e.g. breaking rocks and tilling dirt in the mine), the Red hat will reduce your stamina decrease from the default 2 to 1 and the Blue hat will reduce it to **zero**. The hats also reduce the amount of damage you take from enemies in the mine - the Blue hat and above will reduce damage from most enemies to zero! A must-have for the 4th mine.
+These items lower the amount of stamina you lose for using your tools. For default non-charged tool use (e.g. breaking rocks and tilling dirt in the mine), the Red hat will reduce your stamina decrease from the default 2 to 1 and the Blue hat will reduce it to **zero**. The hats also reduce the amount of damage you take from enemies in the mine - the Blue hat and above will reduce damage from most enemies to zero! You can do the first 3 mines with the Red hat if you want, but the blue hat is a must-have for the 4th mine.
 
 I cannot believe I am saying this but **don't equip the green hat for mining** even if you have it. It'll cut the stamina loss for other things, but for the basic non-charged use of your tools, it once again is up to 1 point of stamina instead of 0. Why? Um... probably something to do with bad math. But the blue hat is more efficient. MAKES SENSE
 
@@ -728,11 +728,11 @@ Save. A lot. In both slots. Even if you're doing well, it's possible for a floor
 
 ### Stamina Restoratives
 
-How much Bodigizer XL you need depends on which Mine you're on. Mine 1 is trivial. Mine 2 and 3 you should need <30 Bodigizer XLs depending on how much you stop to dig. Mine 4 I brought a dozen stacks of 99 (so roughly 1200 of them), but that may be slightly overcautious - it took only 66 Bodigizer XLs to carve through my first 10,000 floors. Still, if you've got a lot of money, why not bring more than you need?
+How much Bodigizer XL you need depends on which Mine you're on. Mine 1 is trivial. Mine 2 and 3 you should need <30 Bodigizer XLs depending on how much you stop to dig. Mine 4 I brought a dozen stacks of 99 (so roughly 1200 of them), but that was overcautious and I needed less than half that - it took only 66 Bodigizer XLs to carve through my first 10,000 floors. Still, if you've got a lot of money, why not bring more than you need, y'know?
 
 If you're just trying to reach the bottom of a mine, an easy way to make sure your stamina never runs out is to actually keep the stack of Bodigizer XLs in your hands while you're going from hole to hole, immediately drinking one after each fall.
 
-The Goddess Hats prevent stamina loss but not fatigue loss so occasionally check the Truth Bangle to see if you've accumulated some Fatigue from running out of stamina and getting pecked at by birds or something. Bodigizer XL restores 1 Fatigue, but if it's getting kind of high, you can eat a few Black Grasses to return to zero (the description lies, they only restore 5 Fatigue, not 10).
+The Goddess Hats may prevent stamina loss but not fatigue loss so occasionally check the Truth Bangle to see if you've accumulated some Fatigue from running out of stamina and getting pecked at by birds or something. **This is why some kind of fatigue restorative is important.** I like the White Grasses that grow in Winter for this, but the Black Grasses that you can dig up in the mine will work too. Bodigizer XL restores 1 Fatigue, but obviously that's not much.
 
 You don't *need* the Sword. It'll use up a little stamina even with a Goddess Hat on. But it can be nice for clearing large groups of enemies or taking out beefier ones.
 
@@ -1990,7 +1990,7 @@ The Fishing Kings are not necessary for this. There are 52 different types of fi
 
 Having the Indigo Sprites fish all over the valley is a great way to get the majority of fish for this achievement, because fish they catch will absolutely fill out your fishing list. The fish they catch correspond to the highest upgrade level of your fishing rod. I believe Mythril should be enough for them to catch everything.
 
-However, there are 3 fish that you CANNOT catch on the mainland, and thus the sprites cannot catch. You must first raise 900,000,000g (yes, really) to have Thomas offer to sell you the Deserted Island. You can catch the final 3 fish here: Bonito, Tuna, and Sunfish. Tuna and Sunfish can be caught all year long. Bonito cannot be caught in winter.
+However, there are 3 fish that you CANNOT catch on the mainland, and thus the sprites cannot catch. You must first raise 900,000,000g (yes, really.) to have Thomas offer to sell you the Deserted Island. You can catch the final 3 fish here: Bonito, Tuna, and Sunfish. Tuna and Sunfish can be caught all year long. Bonito cannot be caught in winter.
 
 If you'd like to hunt the fish down one by one, or you're missing fish beyond Bonito, Tuna and Sunfish, [have a look at UnT's fish location guide.](https://fogu.com/hm6/chan5/fishlist.php)
 
@@ -2019,6 +2019,8 @@ _Ship a level 10 crop_
 </pre></big>
 
 This requires you to have a Maker Barn and a Seed Maker. Plant multiple bags of seeds overlapping to level up crops. Once those crops mature, put the higher level crops in the seed maker, etc. Repeat til level 10 crop.
+
+This is done most easily with a crop that grows very fast + the hidden cave behind the waterfall that doubles crop growth speed OR the basement(s) that act as greenhouses, letting you plant things year-round.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337535.png">
 
@@ -2067,15 +2069,15 @@ Your Horse will reach max affection a lot quicker than the Dog and Cat due to be
 
 # 15) Important information for 100%ing the game
 
-* **Unlock the Goddess as soon as you can and start giving gifts to her.** It doesn't matter if the gifts suck. She has an event that requires 500 gifts given ONCE PER DAY, the equivalent of about 4 years worth of gifts. So... get cracking.
+* **Unlock the Goddess as soon as you can and start giving gifts to her.** It doesn't matter if the gifts suck. She has an event that requires 500 gifts given ONCE PER DAY, the equivalent of about 5 years worth of gifts. So... get cracking.
 * **Start having the Indigo Sprites work as soon as you can and keep them working even after you unlock all the sprites.** There is a "catch 10,000 of a single fish" requirement for one of the Harvest Goddess's heart events. The type of fish you can catch depends on your fishing rod's current upgrade level. Also, make sure you hit every area of the valley at least once during all four seasons to bulk up the different types of fish you've caught for the Catch 52 Fish achievement. Once you've caught all 49 fish available on the mainland just have them fish in a single area until they catch 10,000 of a single fish.
-* **Once you get the Fridge, store 10-20 of every item/crop.** This will make cooking less tedious. You'll need more milk than anything, for various Butter recipes. Make sure to save a few Magic Red Flowers too.
+* **Once you get the Fridge, store 10-20 of every crop/item that seems remotely edible.** This will make cooking less tedious. You'll need more milk than anything, for various Butter recipes. Make sure to save a few Magic Red Flowers too.
 * **A Maker shed is a worthy investment and will help you break the game's money system.** There is no better way to make money than to level up crops by planting multiple crops on a single tile then harvesting the leveled-up produce, putting it into the seed maker, planting again, etc. Likewise, at least one basement (equivalent of greenhouse).
 * **Start giving gifts to the Mineral Town boys as soon as possible.** You NEED to do this if you want to get their heart events because even at year 3 giving an optimal gift at every opportunity you can still be at Green Heart. A huge pain. They appear on Wednesday, Thursday, Saturday, and Sunday. You can teleport to the Inn at 6 AM and find them in the top right room upstairs. More info [here](#not-so-standard-boys).
 * **Use the affection exploit to max out Flora's affection and unlock the Hot Spring ASAP.** It's very useful to exploit Fatigue in this way and you can get multiple sprites from this. Make sure you're in for at least an hour at a time every time you use it because "Use the Hot Spring 100 times" et al require you to be in for at least an hour at a whack for it to count as 1 use.
 * **Get the barns built and adopt one of each animal immediately so you can start raising their affection for festivals and your shipping list.** That means Cow, Duck, Chicken and Sheep. Ducks require a Duck Pond. Baby animals start with a higher affection level so consider hatching a baby duck and chicken because it's trivial, you just throw an egg in the incubator.
-* **Your animals CAN AND WILL DIE.** Chickens/ducks die after 5 years and cows/sheep after 7 years, roughly. Cat/dog/horse does not die. Meaning yes, you do have to probably bother with the touch screen minigames to raise enough affection in time to get prize-winning animals for the "win x festival" achievements, yes it's annoying, I'm sorry. Deaths are random once they reach that age and can be postponed by reloading to the night before.
-* **It is much faster to get the Rival heart events on the way.** There are achievements for seeing all 5 rival marriages. Rival heart events will only trigger if they are at that heart OR LOWER so if you, say, get Griffin's yellow heart event then want to go back and see the Muffy/Griffin gray heart event, you'd have to drop Griffin's affection all the way down to gray heart, obviously a pain. So, wait to get each rival event before raising their affection above that. More info in [rival marriages](#rival-marriages).
+* **Your animals CAN AND WILL DIE.** Chickens/ducks die after 5 years and cows/sheep after 7 years, roughly. (Cat/dog/horse does not die.) Meaning yes, for the birds especially, you do have to probably bother with the touch screen minigames to raise enough affection in time to get prize-winning animals for the "win x festival" achievements. Yes it's annoying, I'm sorry. You do not have to do the minigames to utter perfection - Green heart in touching and 3k+ in brushing is fine. Deaths are random once they reach that age and can be postponed by reloading to the night before.
+* **It is much faster to get the Rival heart events on the way.** There are achievements for seeing all 5 rival marriages. Rival heart events will only trigger if they are at that heart OR LOWER so if you, say, get Griffin's yellow heart event then want to go back and see the Muffy/Griffin gray heart event, you'd have to drop Griffin's affection all the way down to gray heart, obviously a pain. So, wait to get each rival event before raising their affection above that. Be mindful of course that seeing their orange heart event will trigger a rival marriage, so after you get that achievement you'll have to reload to a point before it if you want to get married (which you will, there is a random event unique to marrying Marlin). Some random events require people to be married, though, so make sure you get those too before reloading. [More info on triggering rival marriages here](#rival-marriages).
 * **Start poisoning people at the potluck every year.** You will need to give a Toadstool (the white mushroom that spawns around the valley in Fall) at the Harvest Festival every year for 5 years in a row for the Witch Princess's heart events.
 
 ## A Final Plea Against The 100%
