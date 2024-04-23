@@ -1747,7 +1747,7 @@ Leia is a cute little mermaid hanging out in Darryl's bathtub and is comparative
 
 Read [here](https://fogu.com/hm6/chan3/leia.php) for information on her heart events. She likes Large Fish, so that's nice and simple.
 
-Consider reloading after her Yellow Heart event triggers. I think she might need to be pre-Yellow Heart for some random events to trigger because they involve her living with Darryl?
+**Consider reloading after her Yellow Heart event triggers.** I think she might need to be pre-Yellow Heart for some random events to trigger because they involve her living with Darryl?
 
 ### Witch Princess
     
@@ -1805,9 +1805,9 @@ You pass out from exhaustion after running out of stamina and maxing out your fa
 
 What I highly suggest doing is mapping your turbo button to your tool use. After you're done with the day, switch to a tool of your choice **while inside your farmhouse** and hit that mf turbo to quickly empty out your stamina and fatigue both. Be careful you don't blast through the passing-out dialogue and start wiping out the next day's stamina! If you leave the turbo button going and step away from your desk you might come back to 60 days gone by. Which is honestly fine, I ended up doing this for a while, but you may blast by her congratulating you for 100 pass-outs and not even know you accomplished it, so make sure you make a note of what day you started on.
 
-Also, love points/friendship points for villagers will slowly decrease over time at random, if you care. It didn't seem like Mineral Town boys were affected, humorously.
+Also, love points/friendship points for villagers may slowly decay at random from time passing without talking to them, if you care. It didn't seem like Mineral Town boys were affected, humorously.
 
-If you're multitasking this with other things like killing animals her "congratulations" message may be deleted by Takakura telling you an animal died, but I don't think you need to see the announcement for it to count.
+If you're multitasking this with other things like killing animals, her "congratulations" message may be deleted by Takakura telling you an animal died, but I don't think you need to see the announcement for it to count.
 
 **WP Strats: The Miscellany**
 
@@ -1826,9 +1826,9 @@ If you're multitasking this with other things like killing animals her "congratu
 _See all 4 of Keira's heart events_
 </pre></big>
 
-Keira's heart events, aside from the first one requiring an irritatingly complex curry, are quite trivial. However, the problem is that you need to raise her affection. You know, the girl who lives on the 255th floor of the 3rd Mine. Thankfully, talking to her provides a small amount of LP increase, but you can only give 1 gift to raise Love Points per day. So, dozens of daily forays into the mine specifically to raise her affection to Yellow Heart, if you use the most optimal gift (800 LP increase).
+Keira's heart events, aside from the first one requiring an irritatingly complex curry, are quite trivial. However, the problem is that you need to raise her affection. You know, the girl who lives on the 255th floor of the 3rd Mine. Thankfully, talking to her once a day provides a small amount of LP increase, but you can only give 1 gift to raise Love Points per day. So, dozens of daily forays into the mine specifically to raise her affection to Yellow Heart, if you use the most optimal gift (800 LP increase).
 
-And it's Golden Lumber. That's her favorite gift. **Save this for when you've broken the money system with the Seed Maker,** or better yet, don't do it at all, because you should not 100% this game. But if you want to, consider multitasking it with the mining events like upgrading your tools to Mythic or getting all the cursed accessories. (The 255th floor of the mine, where she is located, is a valid spot to find Mythic Stone.)
+And it's Golden Lumber. That's her favorite gift. **Save this for when you've broken the money system with the Seed Maker,** or better yet, don't do it at all, because you should not 100% this game. But if you want to, consider multitasking it with the mining achievements like upgrading your tools to Mythic or getting all the cursed accessories. (The 255th floor of the mine, where she is located, is a valid spot to find Mythic Stone.)
 
 I STRONGLY recommend you take the Blue Harvest Goddess Hat from Van's shop with you, which will reduce your stamina loss for basic tool usage to zero. Read more about this and other strats for mining [here.](#mine-strategies)
 
@@ -1845,6 +1845,24 @@ Marriage requires the following:
 
 Again, **you cannot marry the girl candidates**. Not even the special girls.
 
+For 100%ing, this is basically the optimal path:
+* Give high-value gifts to Mineral Town boys at every possible opportunity.
+* Raise Skye's LP whenever you want because there are no time constraints and he shows up any night that's sunny.
+* Wait until year 2 to raise Forget-Me-Not boys to Blue Heart.
+* Wait until year 3 to raise them to Green Heart.
+* Wait until year 4 to raise them to Yellow Heart. Be mindful of rival marriages. Get all the yellow heart events.
+* Save before Celia and Marlin's Orange Heart event. Reload to this point after they get married.
+* Raise Marlin to red heart to prevent his rival marriage.
+* Trigger all the heart events for special bachelorettes (good luck).
+* Reload after you've seen Leia's yellow heart event (in which she leaves) because some events require her to live with Daryll.
+* Trigger all the heart events for Mineral Town boys.
+* Trigger all the heart events for Skye.
+* Marry a Mineral Town boy then reload. (Kai is easiest)
+* Marry Skye then reload.
+* Marry Marlin.
+
+You should then have all marriage-related achievements. Marlin is the most optimal bachelor because he is the only bachelor with an [event specific to being married to him](https://fogu.com/hm6/chan6/events/forgirl_a6_lovelead.php) and you must marry a Forget-Me-Not boy for some events to trigger/to get the achievement for all records obtained.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338341.png">
 
 <big><pre>
@@ -1852,7 +1870,7 @@ Again, **you cannot marry the girl candidates**. Not even the special girls.
 _Get married to a Forget-Me-Not Valley Boy_
 </pre></big>
 
-That means Griffin, Marlin, Gustafa, Rock, or Carter. I don't think Skye counts. If you just want to pick a boy and don't care who, Griffin is probably the easiest. His favorite gift only requires a Medium Fish and a single utensil. You can also give him fish or Moondrop Flowers. There's also a [Random Event specific to being married to Marlin](https://fogu.com/hm6/chan6/events/forgirl_a6_lovelead.php) if you're going for completionism.
+That means Griffin, Marlin, Gustafa, Rock, or Carter. I don't think Skye counts. If you just want to pick a boy and don't care who, there's a [Random Event specific to being married to Marlin](https://fogu.com/hm6/chan6/events/forgirl_a6_lovelead.php) - he is the only bachelor with this consideration.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338342.png">
 
@@ -2146,7 +2164,7 @@ Your Horse will reach max affection a lot quicker than the Dog and Cat due to be
 * **Start poisoning people at the potluck every year.** You will need to give a Toadstool (the white mushroom that spawns around the valley in Fall) at the Harvest Festival every year for 5 years in a row for the Witch Princess's heart events.
 * **If you're trying to grind your tools up in the early game anyway** you may consider making yourself pass out inside your farm house for the Witch Princess's eventual goal of 100 passouts. As long as you pass out in your house the game doesn't seem to penalize you in any way for passing out.
 * **Make backup saves by copying your save files and labeling them. Ideally one at the start of each year.**
-* **Marlin is most likely the most 'optimal' bachelor.** Some random events and the Records achievement require you to be married to a Forget-Me-Not bachelor like Marlin and Marlin is the only one with [an event specific to being married to him](https://fogu.com/hm6/chan6/events/forgirl_a6_lovelead.php).
+* **Marlin is most likely the most 'optimal' bachelor.** Some random events and the Records achievement require you to be married to a Forget-Me-Not bachelor like Marlin and Marlin is the only one with [an event specific to being married to him](https://fogu.com/hm6/chan6/events/forgirl_a6_lovelead.php). See [here](#marriage-specific) for more info.
 * **Reload after you see Leia's yellow heart event** because it seems some random events are tied to her still living with Daryll.
 
 ## A Final Plea Against The 100%
