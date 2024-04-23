@@ -412,6 +412,10 @@ Collectibles | Total |
 _[River Raid] Clear the stage while getting hurt 6 times or less (starts after the giant plant cutscene)_
 </pre></big>
 
+Always make sure to double jump, and use the hover ability, when jumping across the bridges to avoid the spikes that'll appear from the planks. The third set of planks always has no spikes and it is safe to walk on.\
+You should know by now how to deal with the enemies in this level. With the bees, keep moving and let them attack so they get stuck on the ground for you to hit them. The predator plants will immediately start attacking you if you get close enough to them, so for the first attack you should move closer a bit and move back immediately to bait their attack. Then you can attack them, and go around them and roll when they attack you again. The hammer guys can technically still hit you if you collide with their hammers even if they're standing still, for some reason. Let them charge at you and move aside when they attack, then repeatedly hit them with normal attacks. The final part of the level has two hammer guys that can make this strategy risky to follow. For these two, you should let them attack first, dodge and then attack with a roll, then fall back and wait for them to attack again. It's not that consistent so make sure to have taken the least amount of hits for this part.\
+The boat and be quite a bother to get used to. You don't take damage here if you hit a wall, but it'll bounce the boat off which could lead it to a mine. Remember that you don't need to move all the way to the left or right to move the boat. If you need to move it just a tiny bit to the left, then, from the center, move a tiny bit to the left. Outside of this, to react better with the movement of the boat, you should move after you move past a mine.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375778.png">
 
 <big><pre>
