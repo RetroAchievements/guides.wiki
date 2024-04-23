@@ -2011,7 +2011,7 @@ You should then have all marriage-related achievements. Marlin is the most optim
 _Get married to a Forget-Me-Not Valley Boy_
 </pre></big>
 
-That means Griffin, Marlin, Gustafa, Rock, or Carter. I don't think Skye counts. If you just want to pick a boy and don't care who, there's a [Random Event specific to being married to Marlin](https://fogu.com/hm6/chan6/events/forgirl_a6_lovelead.php) - he is the only bachelor with this consideration.
+That means Griffin, Marlin, Gustafa, Rock, or Carter. I don't think Skye counts. If you just want to pick a boy and don't care who, see above about Marlin.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338342.png">
 
