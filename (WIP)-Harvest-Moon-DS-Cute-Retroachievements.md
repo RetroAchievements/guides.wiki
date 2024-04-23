@@ -1733,7 +1733,6 @@ These events require you to have a child. Your child has 3 developmental stages 
 |Icon|Ushi no Tane link|Requirement|
 |:--|:--|:--|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338963.png">|[Bonsai Contest](https://fogu.com/hm6/chan6/events/a8_bonsai.php)|POST-CHILD|
-|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338976.png">|[Whip Practice](https://fogu.com/hm6/chan6/events/a8_whip.php)|POST-CHILD|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338997.png">|[Advice for Cliff - Part 1](https://fogu.com/hm6/chan6/events/a8_cliffadvice1.php)|POST-CHILD|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338998.png">|[Advice for Cliff - Part 2](https://fogu.com/hm6/chan6/events/a5_cliffadvice2.php)|POST-CHILD|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339001.png">|[Ann's Hidden Skills](https://fogu.com/hm6/chan6/events/forgirl_a8_annhides.php)|POST-CHILD|
@@ -1741,6 +1740,7 @@ These events require you to have a child. Your child has 3 developmental stages 
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338995.png">|[The Apprentice - Part 2](https://fogu.com/hm6/chan6/events/a3_apprenti2.php)|POST-CHILD (Winter) (after The Apprentice - part 1)|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338964.png">|[Budding Romance](https://fogu.com/hm6/chan6/events/a8_romance.php)|POST-CHILD (Winter)|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338968.png">|[Barney's Scout](https://fogu.com/hm6/chan6/events/a3_barnscou.php)|POST-CHILD (Winter)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338976.png">|[Whip Practice](https://fogu.com/hm6/chan6/events/a8_whip.php)|POST-CHILD (Winter)|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339019.png">|[Likeable Child](https://fogu.com/hm6/chan6/events/a2_likechil.php)|POST-CHILD (stage 1)|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339015.png">|[Education Policy - Part 1](https://fogu.com/hm6/chan6/events/a9_educate1.php)|POST-CHILD (stage 1)|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/349403.png">|[Education Policy - Part 2](https://fogu.com/hm6/chan6/events/a9_educate2.php)|POST-CHILD (stage 2 or 3) (after Education Policy - Part 1)|
