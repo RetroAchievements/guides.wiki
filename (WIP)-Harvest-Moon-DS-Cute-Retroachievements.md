@@ -2030,9 +2030,11 @@ I'll once again link [the shipping list](https://fogu.com/hm6/chan7/shippeditems
 _Catch the 6 fish kings_
 </pre></big>
 
-You'll need to have your fishing rod upgraded to Blessed or higher to catch these. See the bottom of [this page](https://fogu.com/hm6/chan5/fishlist.php). Multitasking these with waiting for Skye to show up or something is a great idea.
+You'll need to have your fishing rod upgraded to Blessed or higher to catch these. See the bottom of [this page](https://fogu.com/hm6/chan5/fishlist.php) for locations and seasons. Multitasking these with waiting for Skye to show up or something is a great idea.
 
 Sometimes it can take dozens if not hundreds of casts to get one of these. That's normal and yes, it's annoying. I usually fish on fast forward with a podcast going or something.
+
+You will also need to purchase the Island for 900,000,000g. You will have to break the money system through the seed maker for this, as outlined in [this section of the guide](#pluto-strategy-1-the-yams). The Island is necessary for you to catch the final Fishing King, only available after you've caught the other 5.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337460.png">
 
