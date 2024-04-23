@@ -296,6 +296,15 @@ _Watch Nami apologize to Ruby at the Inn *Nami and Gustafa are married*_
 
 Some random events require you to **not be married to a certain person**. As I said before, if Gustafa is married to you, you obviously can't trigger a random event where Nami and Gustafa are married. If you are an idiot and want to 100% the game then you will need to copy your save files. There is also an event that requires you to be married to Marlin - I think this is the only one requiring a certain bachelor be married to you.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339000.png">
+
+<big><pre>
+[Mermaid's Easy Life (2)](https://retroachievements.org/achievement/306265)
+_Have a meal with Leia and Daryll_
+</pre></big>
+
+Leia is a mermaid living with Daryll in his bathtub. Her Yellow Heart event has her leave the tub and go back to the sea. This seemingly prevents a couple achievements with Leia and Daryll so simply reload after you see her Yellow Heart event occur.
+
 ## Nina
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338378.png">
@@ -1590,11 +1599,21 @@ Additionally, Nina is very old and **will die** after said timeskip, meaning tha
 
 ## Random events
 
-As outlined in the Missables section, there are a variety of Random Events that are both missable and non. **I am not going to go over all of them,** because Ushi no Tane has an excellent [page for random events](https://fogu.com/hm6/chan6/random_events.php) and an additional [page for events added in the For Girl version](https://fogu.com/hm6/chan6/forgirl_events.php), and their names will match each Retroachievement. The RA dev has made notes of the missable requirements on all of the random events. Just be mindful of these requirements, e.g. "you are not married".
+### Missable Concerns
+
+As outlined in the Missables section, there are a variety of Random Events that are both missable and non. Ushi no Tane has an excellent [page for random events](https://fogu.com/hm6/chan6/random_events.php) and an additional [page for events added in the For Girl version](https://fogu.com/hm6/chan6/forgirl_events.php), and their names will match each Retroachievement. I have also listed considerations in the table below.
+
+Many of these require GBA connectivity.
 
 Aside from being connected to the marriage status of yourself or others, or your child's growth status, there are no time-related events such as "you can only get this on your 1st year". **There is a timeskip after you have a child** and that is what causes a variety of these to be missable or require you to be married/have a child. Additionally your child has 3 growth stages (toddler, child and teenager), and some of these achievements are specific to one growth stage. Each stage of growth lasts about 2 years (and they will never grow older than teenager), so you have some time.
 
 Additionally, any event involving Nina is missable because she dies post-timeskip.
+
+RA user Anwonu had trouble getting Family Argument 2 to trigger while married to Kai, and there is a concern that this may apply to any Mineral Town boy. So if you're trying to 100%, consider having a save married to a Forget-Me-Not boy for post-marriage events.
+
+Some random events with Leia seem to require her to be pre-Yellow Heart, because her Yellow Heart event causes her to go back to the ocean.
+
+### Triggering Events
 
 Most events simply require you to have people at 200 affection or higher, though some require 250+. Once you're through the affection-raising process outlined above, you'll have a lot of them available to you. Some have irritating requirements like "be here, on a certain day, on a certain time, while it's raining"; reminder that **you can manipulate the weather of the day after by saving the night before**. If you want it to rain on the 27th, save on the night of the 25th and if you check the weather forecast on the morning of the 26th and it says clear, reload.
 
@@ -1604,9 +1623,129 @@ Some achievements will say "be here between 8:30 AM and 2:30 PM" and not trigger
 
 Also, I seemed to often only be able to **unlock one event with a given person per day**. Meaning if you have an event with Flora and Darryl then go and try to trigger one with Flora and Carter on the same day it probably won't work until another day has passed because you already saw an event with Flora that day.
 
-RA user Anwonu had trouble getting Family Argument 2 to trigger while married to Kai, and there is a concern that this may apply to any Mineral Town boy. So if you're trying to 100%, consider having a save married to a Forget-Me-Not boy for post-marriage events.
+### Random Events: Any Time
 
-I am unsure if the random events involving Leia require her to be pre-Yellow Heart, because her Yellow Heart event causes her to go back to the ocean.
+These events are seemingly not connected to marriage or child status, and thus safe to ignore. That said, consider getting them before marriage just in case there's some requirement the community is unaware of.
+
+|Icon|Ushi no Tane link|Requirement|
+|:--|:--|:--|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338948.png">|[The Painting - Part 1](https://fogu.com/hm6/chan6/events/a1_ancestor1.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338993.png">|[The Painting - Part 2](https://fogu.com/hm6/chan6/events/a1_ancestor2.php)|ANYTIME (GBA required) (after The Painting - Part 1)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338949.png">|[Kate's Life Advice](https://fogu.com/hm6/chan6/events/a1_katelife.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338950.png">|[Fierce Bargaining](https://fogu.com/hm6/chan6/events/a1_fierceba.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338953.png">|[Path to Cooking Expert](https://fogu.com/hm6/chan6/events/a5_cookingexpert.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338954.png">|[Attacked!](https://fogu.com/hm6/chan6/events/a5_attacked.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338955.png">|[New Trade Negotiations](https://fogu.com/hm6/chan6/events/a5_newtrade.php)|ANYTIME (after Attacked!)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338956.png">|[Muffy's Meddling](https://fogu.com/hm6/chan6/events/a5_mumeddle.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338957.png">|[Begging - Part 1](https://fogu.com/hm6/chan6/events/a6_begging1.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338960.png">|[Pursuit of Beauty](https://fogu.com/hm6/chan6/events/a7_beauty.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338961.png">|[Cody's Aesthetics](https://fogu.com/hm6/chan6/events/a7_aesthetics.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338962.png">|[2nd Hot Spring](https://fogu.com/hm6/chan6/events/a8_2ndhotspring.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338966.png">|[Murrey the Gourmet - part 1](https://fogu.com/hm6/chan6/events/a3_moigourm1.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338967.png">|[Murrey the Gourmet - part 2](https://fogu.com/hm6/chan6/events/a3_moigourm2.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338969.png">|[Flora's Stalker](https://fogu.com/hm6/chan6/events/a3_florstal.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338973.png">|[Past Glory](https://fogu.com/hm6/chan6/events/a5_pastglory.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338981.png">|[Self-Defense Practice](https://fogu.com/hm6/chan6/events/forgirl_a4_selfdefe.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338982.png">|[Big Emergency!](https://fogu.com/hm6/chan6/events/forgirl_a5_charturn.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339010.png">|[Original Cocktail Drink](https://fogu.com/hm6/chan6/events/a5_origcocktail.php)|ANYTIME|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339029.png">|[Elder Sister](https://fogu.com/hm6/chan6/events/forgirl_a2_eldersis.php)|ANYTIME (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338984.png">|[A Visit to Romana](https://fogu.com/hm6/chan6/events/a1_avisitto.php)|ANYTIME (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338985.png">|[Cooking Pride](https://fogu.com/hm6/chan6/events/a1_cookpride.php)|ANYTIME (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338986.png">|[Dr. Hardy's Help](https://fogu.com/hm6/chan6/events/a5_hardyhelp.php)|ANYTIME (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338987.png">|[Cooking Bonzai](https://fogu.com/hm6/chan6/events/a5_cookbonzai.php)|ANYTIME (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338988.png">|[Karen's Earring](https://fogu.com/hm6/chan6/events/a5_karearring.php)|ANYTIME (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338990.png">|[Fireworks Shop](https://fogu.com/hm6/chan6/events/a7_fireshop.php)|ANYTIME (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338991.png">|[Witch Data](https://fogu.com/hm6/chan6/events/a1_witchdat.php)|ANYTIME (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338992.png">|[Socializing](https://fogu.com/hm6/chan6/events/a6_relative.php)|ANYTIME (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338994.png">|[Excavation Data](https://fogu.com/hm6/chan6/events/a4_excadata.php)|ANYTIME (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339005.png">|[Best Friends](https://fogu.com/hm6/chan6/events/a1_bestfrie.php)|ANYTIME (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339006.png">|[Ancestor's Pride](https://fogu.com/hm6/chan6/events/a5_ancestorp.php)|ANYTIME (unmarried to Griffin??) **([Griffin/Muffy black heart needed](https://fogu.com/hm6/chan3/rivals/griffin.php))**|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338975.png">|[Tak and Vesta](https://fogu.com/hm6/chan6/events/a2_takbeth.php)|ANYTIME (NOT Winter)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338971.png">|[Vesta vs. Van - part 1](https://fogu.com/hm6/chan6/events/a5_vestavan1.php)|ANYTIME (Summer)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338958.png">|[Secret Fireworks - Part 1](https://fogu.com/hm6/chan6/events/a7_fireworks1.php)|ANYTIME (Fall)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338959.png">|[Secret Fireworks - Part 2](https://fogu.com/hm6/chan6/events/a7_fireworks2.php)|ANYTIME (Winter)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338951.png">|[Mukumuku's Gift](https://fogu.com/hm6/chan6/events/a2_mukugift.php)|ANYTIME (Winter)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338952.png">|[Mukumuku's Sickness](https://fogu.com/hm6/chan6/events/mukumuku_sick.php)|ANYTIME (Winter)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338965.png">|[Capture Mukumuku](https://fogu.com/hm6/chan6/events/a3_mukucapt.php)|ANYTIME (Winter)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338972.png">|[Vesta vs. Van - part 2](https://fogu.com/hm6/chan6/events/a5_vestavan2.php)|ANYTIME (Winter) (after Vesta vs. Van - part 1)|
+
+### Random Events: Not Married
+
+These events require you to NOT be married.
+
+|Icon|Ushi no Tane link|Requirement|
+|:--|:--|:--|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339032.png">|[Injury Helper](https://fogu.com/hm6/chan6/events/forgirl_a5_injury.php)|NOT MARRIED (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339018.png">|[Galen's Date](https://fogu.com/hm6/chan6/events/a6_galendate.php)|NOT MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338978.png">|[Kate vs. Hugh - part 1](https://fogu.com/hm6/chan6/events/a3_katehugh1.php)|NOT MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338979.png">|[Kate vs. Hugh - part 2](https://fogu.com/hm6/chan6/events/a5_katehugh2.php)|NOT MARRIED (after Kate vs. Hugh - part 1)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338980.png">|[Kate vs. Hugh - part 3](https://fogu.com/hm6/chan6/events/a3_katehugh3.php)|NOT MARRIED? (after Kate vs. Hugh - part 2)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339002.png">|[The Big Plan](https://fogu.com/hm6/chan6/events/a9_bigplan.php)|NOT MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339003.png">|[Family Argument - Part 1](https://fogu.com/hm6/chan6/events/a5_famiargu1.php)|NOT MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339023.png">|[Lumina's Request](https://fogu.com/hm6/chan6/events/a3_lumirequ.php)|NOT MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339030.png">|[Popuri and the Kids](https://fogu.com/hm6/chan6/events/forgirl_a3_popukids.php)|NOT MARRIED (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339027.png">|[Outlook on Humanity](https://fogu.com/hm6/chan6/events/forgirl_a1_outlook.php)|NOT MARRIED, LUMINA/ROCK NOT MARRIED|
+
+These events require bachelors not to be married to their corresponding rivals.
+
+|Icon|Ushi no Tane link|Requirement|
+|:--|:--|:--|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339007.png">|[Somewhere, Sometime](https://fogu.com/hm6/chan6/events/a5_somewhere.php)|NAMI/GUSTAFA NOT MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339008.png">|[Popuri Problem](https://fogu.com/hm6/chan6/events/a5_popuprob.php)|NAMI/GUSTAFA NOT MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339009.png">|[Path to Musician](https://fogu.com/hm6/chan6/events/a7_musician.php)|NAMI/GUSTAFA NOT MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339031.png">|[Memories of Travel](https://fogu.com/hm6/chan6/events/forgirl_a5_memotrav.php)|NAMI/GUSTAFA NOT MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339022.png">|[Lumina's Advice](https://fogu.com/hm6/chan6/events/a3_lumiadvi.php)|LUMINA/ROCK NOT MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339028.png">|[Daughter's Tea](https://fogu.com/hm6/chan6/events/forgirl_a1_daughtea.php)|LUMINA/ROCK NOT MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339024.png">|[The Love Triangle](https://fogu.com/hm6/chan6/events/a9_triangle.php)|MUFFY/GRIFFIN NOT MARRIED|
+
+### Random Events: Post-Marriage
+
+These events require you to be married. They can presumably occur while you have a child, but do not require it.
+
+|Icon|Ushi no Tane link|Requirement|
+|:--|:--|:--|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338974.png">|[Da-chan Walks](https://fogu.com/hm6/chan6/events/a5_dachanwalk.php)|POST-MARRIAGE|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338970.png">|[Da-chan vs. Mukumuku](https://fogu.com/hm6/chan6/events/a3_dachamuku.php)|POST-MARRIAGE (Winter) (after Mukumuku's Sickness and Da-chan Walks)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339017.png">|[Chris' Fortune Telling](https://fogu.com/hm6/chan6/events/a5_chrisfor.php)|POST-MARRIAGE (Summer)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338996.png">|[Toadstool Research](https://fogu.com/hm6/chan6/events/a2_pmushdata.php)|POST-MARRIAGE (Presumably not to Dr. Trent) (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339004.png">|[Family Argument - Part 2](https://fogu.com/hm6/chan6/events/a5_famiargu2.php)|POST-MARRIAGE (after Family Argument - Part 1) (NOT married to GBA boy)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339016.png">|[A Man's Back](https://fogu.com/hm6/chan6/events/a5_watchback.php)|POST-MARRIAGE (unmarried to Griffin??)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339033.png">|[Love Letter](https://fogu.com/hm6/chan6/events/forgirl_a6_lovelead.php)|POST-MARRIAGE (married to Marlin specifically)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338999.png">|[Leia's Request](https://fogu.com/hm6/chan6/events/a7_leiareq.php)|POST-MARRIAGE (don't see Leia's yellow heart?)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339000.png">|[Mermaid's Easy Life](https://fogu.com/hm6/chan6/events/a1_ancestor1.php)|POST-MARRIAGE (don't see Leia's yellow heart?)|
+
+These events require other bachelors to be married to their corresponding rival.
+
+|Icon|Ushi no Tane link|Requirement|
+|:--|:--|:--|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339011.png">|[Family](https://fogu.com/hm6/chan6/events/a5_family.php)|NAMI/GUSTAFA ARE MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339013.png">|[Cocktail Challenge](https://fogu.com/hm6/chan6/events/a5_drinkchallenge.php)|MUFFY/GRIFFIN ARE MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339014.png">|[Begging - Part 2](https://fogu.com/hm6/chan6/events/a5_begging2.php)|MUFFY/GRIFFIN ARE MARRIED (post-Begging - Part 1)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339020.png">|[Memory Stories](https://fogu.com/hm6/chan6/events/a9_memory.php)|LUMINA/ROCK ARE MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339012.png">|[Thankful Feelings](https://fogu.com/hm6/chan6/events/a6_thankfull.php)|CELIA/MARLIN ARE MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339025.png">|[Marlin's Sickness - Part 1](https://fogu.com/hm6/chan6/events/a5_marlinsick1.php)|CELIA/MARLIN ARE MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339026.png">|[Marlin's Sickness - Part 2](https://fogu.com/hm6/chan6/events/a5_marlinsick2.php)|CELIA/MARLIN ARE MARRIED|
+
+### Random Events: Post-child
+
+These events require you to have a child. Your child has 3 developmental stages (toddler, child, teenager) and caps out at teenager. When not otherwise mentioned, an event is presumed to be possible at any stage of your child's development. Many of these are post-child specifically due to the fact that a timeskip occurs.
+
+|Icon|Ushi no Tane link|Requirement|
+|:--|:--|:--|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338963.png">|[Bonsai Contest](https://fogu.com/hm6/chan6/events/a8_bonsai.php)|POST-CHILD|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338968.png">|[Barney's Scout](https://fogu.com/hm6/chan6/events/a3_barnscou.php)|POST-CHILD|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338976.png">|[Whip Practice](https://fogu.com/hm6/chan6/events/a8_whip.php)|POST-CHILD|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338997.png">|[Advice for Cliff - Part 1](https://fogu.com/hm6/chan6/events/a8_cliffadvice1.php)|POST-CHILD|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338998.png">|[Advice for Cliff - Part 2](https://fogu.com/hm6/chan6/events/a5_cliffadvice2.php)|POST-CHILD|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339001.png">|[Ann's Hidden Skills](https://fogu.com/hm6/chan6/events/forgirl_a8_annhides.php)|POST-CHILD|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338983.png">|[The Apprentice - Part 1](https://fogu.com/hm6/chan6/events/a1_apprenti1.php)|POST-CHILD|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338995.png">|[The Apprentice - Part 2](https://fogu.com/hm6/chan6/events/a3_apprenti2.php)|POST-CHILD (Winter) (after The Apprentice - part 1)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338964.png">|[Budding Romance](https://fogu.com/hm6/chan6/events/a8_romance.php)|POST-CHILD (Winter)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339019.png">|[Likeable Child](https://fogu.com/hm6/chan6/events/a2_likechil.php)|POST-CHILD (stage 1)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339015.png">|[Education Policy - Part 1](https://fogu.com/hm6/chan6/events/a9_educate1.php)|POST-CHILD (stage 1)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/349403.png">|[Education Policy - Part 2](https://fogu.com/hm6/chan6/events/a9_educate2.php)|POST-CHILD (stage 2 or 3) (after Education Policy - Part 1)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339021.png">|[Small Adventure](https://fogu.com/hm6/chan6/events/a2_smalladv.php)|POST-CHILD (stage 2)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338977.png">|[Parent Argument](https://fogu.com/hm6/chan6/events/a2_parent_argument.php)|POST-CHILD (stage 3)|
 
 ## Heart Events
 
@@ -1851,7 +1990,9 @@ For 100%ing, this is basically the optimal path:
 * Wait until year 2 to raise Forget-Me-Not boys to Blue Heart.
 * Wait until year 3 to raise them to Green Heart.
 * Wait until year 4 to raise them to Yellow Heart. Be mindful of rival marriages. Get all the yellow heart events.
-* Save before Celia and Marlin's Orange Heart event. Reload to this point after they get married.
+* Save before Celia and Marlin's Orange Heart event.
+* See Celia and Marlin's marriage, then the two events for them being married, [here](https://fogu.com/hm6/chan6/events/a6_argument.php) and [here](https://fogu.com/hm6/chan6/events/a6_thankfull.php).
+* Reload to before Celia and Marlin had their orange heart event.
 * Raise Marlin to red heart to prevent his rival marriage.
 * Trigger all the heart events for special bachelorettes (good luck).
 * Reload after you've seen Leia's yellow heart event (in which she leaves) because some events require her to live with Daryll.
