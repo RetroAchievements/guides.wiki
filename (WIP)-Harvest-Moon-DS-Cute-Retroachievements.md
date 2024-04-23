@@ -1684,7 +1684,7 @@ These events require you to NOT be married.
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339003.png">|[Family Argument - Part 1](https://fogu.com/hm6/chan6/events/a5_famiargu1.php)|NOT MARRIED|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339023.png">|[Lumina's Request](https://fogu.com/hm6/chan6/events/a3_lumirequ.php)|NOT MARRIED|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339030.png">|[Popuri and the Kids](https://fogu.com/hm6/chan6/events/forgirl_a3_popukids.php)|NOT MARRIED (GBA required)|
-|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339027.png">|[Outlook on Humanity](https://fogu.com/hm6/chan6/events/forgirl_a1_outlook.php)|NOT MARRIED, LUMINA/ROCK NOT MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339027.png">|[Outlook on Humanity](https://fogu.com/hm6/chan6/events/forgirl_a1_outlook.php)|NOT MARRIED, LUMINA/ROCK NOT MARRIED (GBA required)|
 
 These events require bachelors not to be married to their corresponding rivals.
 
@@ -1723,8 +1723,8 @@ These events require other bachelors to be married to their corresponding rival.
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339014.png">|[Begging - Part 2](https://fogu.com/hm6/chan6/events/a5_begging2.php)|MUFFY/GRIFFIN ARE MARRIED (post-Begging - Part 1)|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339020.png">|[Memory Stories](https://fogu.com/hm6/chan6/events/a9_memory.php)|LUMINA/ROCK ARE MARRIED|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339012.png">|[Thankful Feelings](https://fogu.com/hm6/chan6/events/a6_thankfull.php)|CELIA/MARLIN ARE MARRIED|
-|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339025.png">|[Marlin's Sickness - Part 1](https://fogu.com/hm6/chan6/events/a5_marlinsick1.php)|CELIA/MARLIN ARE MARRIED|
-|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339026.png">|[Marlin's Sickness - Part 2](https://fogu.com/hm6/chan6/events/a5_marlinsick2.php)|CELIA/MARLIN ARE MARRIED|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339025.png">|[Marlin's Sickness - Part 1](https://fogu.com/hm6/chan6/events/a5_marlinsick1.php)|CELIA/MARLIN ARE MARRIED (GBA required)|
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339026.png">|[Marlin's Sickness - Part 2](https://fogu.com/hm6/chan6/events/a5_marlinsick2.php)|CELIA/MARLIN ARE MARRIED (GBA required)|
 
 ## Random Events: Post-child
 
@@ -1991,7 +1991,7 @@ For 100%ing, this is basically the optimal path:
 * Wait until year 3 to raise them to Green Heart.
 * Wait until year 4 to raise them to Yellow Heart. Be mindful of rival marriages. Get all the yellow heart events.
 * Save before Celia and Marlin's Orange Heart event.
-* See Celia and Marlin's marriage, then the two events for them being married, [here](https://fogu.com/hm6/chan6/events/a6_argument.php) and [here](https://fogu.com/hm6/chan6/events/a6_thankfull.php).
+* See Celia and Marlin's marriage, then the three events for them being married, [here](https://fogu.com/hm6/chan6/events/a5_marlinsick1.php), [here](https://fogu.com/hm6/chan6/events/a5_marlinsick2.php) and [here](https://fogu.com/hm6/chan6/events/a6_thankfull.php).
 * Reload to before Celia and Marlin had their orange heart event.
 * Raise Marlin to red heart to prevent his rival marriage.
 * Trigger all the heart events for special bachelorettes (good luck).
