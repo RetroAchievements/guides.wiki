@@ -1451,7 +1451,7 @@ Save the game at 6 AM before going outside at all. Go outside for just a second 
 
 Once it says 6:01, walk over to the shelf that holds your records below your bed and inspect it. You will then be transported to the Girl Select minigame.
 
-You will be shown a variety of bachelorettes facing various directions and have a brief moment to memorize them before being asked a random question - how many instances of Flora there were, how many were facing a certain direction, etc. This is obviously a little difficult, so what you can do is pause the game by hitting Start to look at it a little longer. You can even take a screenshot if you want.
+You will be shown a variety of bachelorettes facing various directions and have a brief moment to memorize them before being asked a random question - how many instances of Flora there were, how many were facing a certain direction, etc. This is obviously a little difficult, so what you can do is pause the game by hitting Start to look at it a little longer. You can even take a screenshot if you want (may I suggest the Windows Snipping Tool?).
 
 Answer correctly and you'll get the achievement. Answer incorrectly and you won't. Either way, the game ends and you won't be able to play again until the next day.
     
@@ -1462,7 +1462,19 @@ Answer correctly and you'll get the achievement. Answer incorrectly and you won'
 _Win the Bear Shuffle minigame_
 </pre></big>
 
-TODO
+Wait to try this game until you've bought the clock for your house.
+
+This is probably the hardest minigame. Save your game at 11:50 PM. Go into your house EXACTLY at 12 AM and check the clock to see if it says 0:00 (not 0:01, etc). If it doesn't, reload and try again. Once you are exactly 0:00, save your game in your home in case you screw up the minigame and need to reload.
+
+Then, check your TV. The TV will glitch past a bunch of channels before bringing you to the Witch Princess Bear Shuffle minigame.
+
+She will place a colored spangle (blue, yellow, red) inside three bears and then shuffle them. Afterwards, you'll be asked where one of the colors is. The problem is that you need to do this for _ten rounds_ with them getting faster each time, and she'll occasionally fake a shuffle by moving it halfway, making things even harder. For an additional layer of confusion, there is a translation error: due to the Japanese word for blue (青) being translatable as either blue or green, when she needs the blue spangle she'll ask where the _green_ spangle is.
+
+Potential strategies:
+
+1. Hit Start to pause the game to better keep track of the bears. You can hit Start multiple times to effectively play the minigame in slow-mo. You could write down the position of the bears every time they swap.
+2. Record your screen with a program like OBS or Gifcam and play it back.
+3. (my personal favorite, and how I did this) Get a friend on a screenshare program with you, like Discord. Have them pay attention to 1 color and you pay attention to another color. Through the power of teamwork, you can figure out where every color is (the third color being a process of elimination).
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337992.png">
 
@@ -1615,7 +1627,7 @@ Heart events will stop playing when you are married, so get any of these you're 
 
 Rival events also only play if they're at the given heart level OR BELOW, meaning if you never want to see Muffy and Griffin's Blue heart event, having Griffin at Green heart or above means it will never play. But if you're trying to get the rival marriages AND all of the heart events? Well... now things get tricky. See the Rival Marriages section below for more info.
 
-# Standard Boys
+## Standard Boys
 
 |Name|Optimal Gift|Notes|
 |:--|:--|:--|
@@ -1632,7 +1644,7 @@ Rival events also only play if they're at the given heart level OR BELOW, meanin
 _Celebrate Lumina and Rock's wedding_
 </pre></big>
 
-# Rival Marriages
+## Rival Marriages
 
 These heart events are Grey Heart/Blue Heart/Green Heart/Orange Heart. Grey can happen year 1 or later, Blue is year 2 or later, Green is year 3 or later, and finally Orange will not happen until at least year 4. After the Orange event takes place, they'll get married a week later, so if you have your eyes on one of the boys, watch out!
 
@@ -1651,7 +1663,7 @@ There are 5 sets of Rival Heart Events, one for each Forget-Me-Not Valley boy. S
 _See all 4 of Gray's heart events [GBA]_
 </pre></big>
 
-# Not-so-standard Boys
+## Not-so-standard Boys
 
 Mineral Town boys will appear if you have GBA connectivity set up and they all have heart events achievements, too. The problem with the Mineral Town boys is that they only come into town once a week, and those days will often enough be interrupted by festivals. This means that it'll take roughly FOUR YEARS of optimal(!) gift giving to reach yellow heart. Ouch. Do they have birthdays? Sure. BUT... they might not be in town on their birthday :')
 
@@ -1667,13 +1679,15 @@ A simple way to find the Mineral Town boys to give them gifts is to use your Tel
 |Rick|Spa-Boiled Egg|This is trivial if you unlock the Hot Spring. You can throw eggs of any size into a Hot Spring and receive Spa-Boiled Egg in return. You can even throw stacks of eggs in to receive stacks back! You'll need to unlock a Hot Spring first, of course, which can be done by showing Flora your cat 255 times then [walking to the waterfall late at night](https://fogu.com/hm6/chan6/events/forgirl_a4_hotspring.php). You'll find him in town on Sunday and his birthday is Fall 27. Cheap alternative: bird feed.|
 |Dr. Trent|Milk (any size)|He's a doctor and he wants them bones strong. Give him milk from ur cows and he will love you forever. Fall 19 is his birthday and he'll be in town on his birthday in your 3rd year according to Ushi no Tane. He comes every Wednesday. Cheap alternative: colored grasses from around the valley.|
 
-# Special Girls
+## Special Girls
 
 "Don't 100% This God Damn Game" strikes again!!! Yay!!!!!!!! So there are 4 bachelorettes that are "special", and the devs left their heart events in for fun even if you, as a girl, cannot marry them. Cool! I'm pretty sure you have to be unmarried for these!
 
 In the Japanese version you could become (airquoting as hard as I physically can) "best friends" and "live together" and "literally adopt a child to raise together" but in 2008 this was considered unsuitable homo propaganda and was thus norted from the English localization. All that remains is the heart events and the single tear rolling down your cheek as "All The Things She Said" by t.A.T.u. plays in the background when you realize you can't gay marry the cute mermaid.
 
 All of the girls are completely insane to get the achievements for except for Leia :)
+
+### Harvest Goddess
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338337.png">
 
@@ -1708,6 +1722,18 @@ According to [Ushi no Tane](https://fogu.com/hm6/chan3/goddess.php), the require
 2. Goddess has a yellow heart color or higher
 3. You have seen the black, purple, and blue heart events 
 
+### Harvest Goddess Strategies
+
+**Shipping at least 10,000 of a single item** can be accomplished via the [Van Exploit](#pluto-strategy-2-the-van-exploit). In short, any item you back out of selling him will be added to your shipping list, so you'll need to back out of selling a stack of 99 items 102 times.
+
+It may count things like fish or weeds, I don't know. But you'll have to ship 100,000 of something anyway for the Blue Heart event, which requires [all 9 channels unlocked including Pluto](#black-sprites).
+
+**Catching 10,000 of 1 type of fish** is perhaps the most absurd requirement, because it doesn't seem to refer to things like "small fish" and "medium fish" but rather "Horse Mackerel" or "Greenling". This is why I highly recommend you start the Indigo Sprites working as early as possible and keep them working as much as you can. Keep them in a single area and keep them working nonstop. It will take years to accomplish this.
+
+**Giving her 500 gifts, 1 per day** is the second most absurd requirement. Start giving her gifts as soon as you unlock her and do this once daily. You can technically throw in anything you like, including weeds, but if you'd like to be nice about it, Strawberries are her favorite. She also enjoys wild-growing flowers of all kinds from all seasons, which are easy to gather large stacks of. You can give her gifts even on festival days - any day is fine as long as it's not weather so bad you can't leave your house.
+
+### Leia
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338338.png">
 
 <big><pre>
@@ -1720,6 +1746,8 @@ Leia is a cute little mermaid hanging out in Darryl's bathtub and is comparative
 Read [here](https://fogu.com/hm6/chan3/leia.php) for information on her heart events. She likes Large Fish, so that's nice and simple.
 
 Consider reloading after her Yellow Heart event triggers. I think she might need to be pre-Yellow Heart for some random events to trigger because they involve her living with Darryl?
+
+### Witch Princess
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338339.png">
 
@@ -1745,17 +1773,11 @@ Leia sounded pretty normal, right? Maybe you got lured into a false sense of sec
 9. Witch has a purple heart color or higher
 10. You have seen the black heart event 
 
-The animal murder is of course the hardest part here. You may be like, "how the hell am I supposed to do that?". Well... that's what Fodder barns are for, I guess. They collapse all the time, even in Sunny weather. So once you're fine with the concept of innocent blood on your hands, start having Gotz create your murderbarns and fill them up with victims. Or you can just starve them and have them die over time as they get sick, I suppose.
-
-I was under the impression that donating a Toadstool to the Harvest Festival made everyone hate you but I documented my Love Points and Friendship Points with people before and after doing so and found no change, even if they attended the event and complained about how awful it tasted. So good news, at least you can poison people with impunity.
-
 * **Blue Heart**:
 1. Visit the Witch's hut from 6:00 am to 12:00 am
 2. Give her at least 1000 gifts (can be in a single day!)
 3. Witch has a blue heart color
 4. You have seen the black and purple heart events 
-
-Mercifully unlike SOME deities, the Witch is fine with you giving her a bunch of gifts in a single day. You can give her whatever you want. She likes red grass and toadstools, or you can just show her your cat - each time you show her, it'll count as a gift given. She'll give you a useless picture for certain gift milestones, which will raise your farm degree by a tiny bit if you leave it in your inventory (and is necessary for the shipped items list), but she can't do that if the cat is in your hands, so watch out.
 
 * **Yellow Heart**:
 1. Visit the Witch's hut from 6:00 am to 12:00 am
@@ -1765,7 +1787,29 @@ Mercifully unlike SOME deities, the Witch is fine with you giving her a bunch of
 5. Witch has a yellow heart color or higher
 6. You have seen the black, purple, and blue heart events 
 
-You pass out from exhaustion after running out of stamina and maxing out your fatigue. Enjoy nearly a year of passing out!!!!!
+### Witch Princess Strategies
+
+### WP Strats: The Murdering
+
+The animal murder is of course the hardest part here. You may be like, "how the hell am I supposed to do that?". Well... that's what Fodder sheds are for, I guess. They collapse all the time, even in Sunny weather. So once you're fine with the concept of innocent blood on your hands, start having Gotz create your murderbarns and fill them up with victims. Even if they don't collapse, if you starve them they will die over time as they get sick. I suggest chickens because they're the cheapest and easiest to move. Make sure you place them indoors so they cannot forage.
+
+My fodder buildings actually ended up being way more resilient than expected, so I basically built as many chicken sheds as I could and just filled them up with chickens that would eventually get sick and die.
+
+Each animal death will **tank the friendship points of a few random villagers by 100**. HOWEVER, it seems as though your Love Points (the actual important part) are unaffected. Love points are a pain to increase but with 90% of villagers you can simply show them your cat 255 times to increase friendship back to cap so who cares when you have a turbo button? You may consider getting the max affection cheevos/the bulk of random events out of the way first, of course, or even wait to do them until after you've gotten the animal murder out of the way. Really up to you.
+
+### WP Strats: The Exhaustening
+
+You pass out from exhaustion after running out of stamina and maxing out your fatigue. You have to do this A HUNDRED TIMES. Huge pain. That said, it doesn't seem like it really negatively penalizes you in any way as long as you pass out inside your farmhouse (maybe also your farm in general?). Nobody seems upset or anything? HOWEVER **if you pass out outside of your farm you can lose half of your money**, so that's not great! Make sure you do it in your house!
+
+What I highly suggest doing is mapping your turbo button to your tool use. Then after you're done with the day's chores, switch to a tool of your choice while inside your farmhouse and hit that mf turbo to quickly empty out your stamina and fatigue both. Be careful you don't blast through the passing-out dialogue and start wiping out the next day's stamina! If you leave the turbo button going and step away from your desk you might come back to 60 days gone by! (Which, of course, you CAN do, I guess, but... love points decrease over time, so watch out!)
+
+### WP Strats: The Miscellany
+
+I was under the impression that donating a Toadstool to the Harvest Festival made everyone hate you but I documented my Love Points and Friendship Points with people before and after doing so and found no change, even if they attended the event and complained about how awful it tasted. So, good news, at least you can poison people with impunity. I have heard inconsistent information as to whether or not it has to be 5 years _in a row_ or not, but why chance it?
+
+With regards to the 1000 gifts portion, mercifully unlike SOME deities, the Witch is fine with you giving her a bunch of gifts in a single day. You can give her whatever you want. She likes red grass and toadstools, or you can just show her your cat - each time you show her, it'll count as a gift given. She'll give you a useless picture for certain gift milestones, which will raise your farm degree by a tiny bit if you leave it in your inventory (and is necessary for the shipped items list), but she can't do that if the cat is in your hands, so watch out.
+
+### Keira
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338340.png">
 
@@ -1774,15 +1818,15 @@ You pass out from exhaustion after running out of stamina and maxing out your fa
 _See all 4 of Keira's heart events_
 </pre></big>
 
-Keira's heart events, aside from the first one requiring an irritatingly complex curry, are quite trivial. However, the problem is that you need to raise her affection. You know, the girl who lives on the 255th floor of the 3rd Mine. Thankfully, talking to her provides a small amount of LP increase, but you can only give 1 gift to raise Love Points per day. So, dozens of forays into the mine specifically to raise her affection to Yellow Heart, if you use the most optimal gift (800 LP increase).
+Keira's heart events, aside from the first one requiring an irritatingly complex curry, are quite trivial. However, the problem is that you need to raise her affection. You know, the girl who lives on the 255th floor of the 3rd Mine. Thankfully, talking to her provides a small amount of LP increase, but you can only give 1 gift to raise Love Points per day. So, dozens of daily forays into the mine specifically to raise her affection to Yellow Heart, if you use the most optimal gift (800 LP increase).
 
-And it's Golden Lumber. That's her favorite gift. Save this for when you've broken the money system with the Seed Maker, or better yet, don't do it at all, because you should not 100% this game. But if you want to, consider multitasking it with the mining events like upgrading your tools to Mythic or getting all the cursed accessories. (The 255th floor of the mine, where she is located, is a valid spot to find Mythic Stone.)
+And it's Golden Lumber. That's her favorite gift. **Save this for when you've broken the money system with the Seed Maker,** or better yet, don't do it at all, because you should not 100% this game. But if you want to, consider multitasking it with the mining events like upgrading your tools to Mythic or getting all the cursed accessories. (The 255th floor of the mine, where she is located, is a valid spot to find Mythic Stone.)
 
-One additional small blessing is that completing her heart events will give a small boost to her affection.
+I STRONGLY recommend you take the Blue Harvest Goddess Hat from Van's shop with you, which will reduce your stamina loss for basic tool usage to zero. Read more about this and other strats for mining [here.](#mine-strategies)
 
-Her birthday is Winter 26. [Here is the information on her heart events.](https://fogu.com/hm6/chan3/keira.php)
+One additional small blessing is that completing her heart events will give a small boost to her affection. Also, her birthday is Winter 26, so giving her a gift on that day will give you more affection than usual. [Here is the information on her heart events.](https://fogu.com/hm6/chan3/keira.php)
 
-# Marriage-Specific
+## Marriage-Specific
 
 Marriage requires the following:
 * Your boy of choice must be at 60,000 love points or more (Red Heart).
