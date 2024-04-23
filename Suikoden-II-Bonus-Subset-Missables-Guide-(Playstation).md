@@ -46,7 +46,54 @@ A lot of the set’s exploits involve using an infamous bug called the Matilda G
 
 # **5) Missable Achievements**
 
-Literally half of the set has an extraordinarily large number of complex missables. I’ll detail them in chronological order as best as I can, but you need to pay strict attention to the story moments for the Rare Drops achievements.
+Literally half of the set has an extraordinarily large number of complex missables. I’ll detail them in chronological order as best as I can, but you need to pay strict attention to the story moments for the Rare Drops achievements. The first two achievements will involve a lot of preparation though, so plan your route for them before even starting the game.
+
+***
+
+![](https://media.retroachievements.org/Badge/435997.png) [Dear Riou (50)](https://retroachievements.org/achievement/386043)
+Read all letters from the suggestion box 
+
+This involves reading 140 letters from the Suggestion Box located on the second floor of the castle, in the same room as the save crystal. I have already made a detailed checklist for this achievement, so please peruse it for further details. As mentioned earlier, this is the one and only achievement where importing Suikoden I data is required, specifically for Kasumi’s letter. As for when the letters show up, you need to wait 10 minutes between each check. Both the senders and number of letters that show up are determined by RNG plus some character-specific rules outlined in the checklist.
+
+**CHECKLIST:** https://docs.google.com/spreadsheets/d/1VLsd4i32i7gJDTD5sJa54Kk76qhYwNSu/
+
+***
+
+![](https://media.retroachievements.org/Badge/358157.png) [All Secrets Revealed (50)](https://retroachievements.org/achievement/321450)
+Have Richmond complete at least 405 investigations 
+
+**“The game is afoot…” – Sherlock Holmes**
+
+Hoo boy, where do I begin with this one? I had quite the time figuring out how to route this to be efficient with **Dear Riou**, and it turned out to be a lot harder than I expected.
+
+Richmond is a Star of Destiny you can recruit very early on in Radat, after Apple convinces Shu to join the cause and the war battle at North Window against Solon Jhee is completed. If you’re going for this achievement, and you’ve planned which characters to recruit, get Richmond ASAP so you can get started. Every time you initiate an investigation, you need 10 minutes to pass before he returns with the results.
+
+There are 422 total investigations. 116 entries for basic info + 306 secrets. But then there's stuff like this:
+
+* Abizboah (4) - if you recruit Rulodia before doing his third investigation, **that and the fourth one will not be available**, meaning you'd only have 2 if you do this incorrectly
+* Rulodia (3)
+* Chuchara (2)
+
+* Ayda (4)
+* Feather (3)
+* Siegfried (4)
+
+* Valeria (4)
+* Kasumi (3) or (4) if Suikoden I data is imported
+* Anita (3) or (4) if Valeria is picked
+
+* Ridley (3)
+* Boris (4)
+
+To save yourself a lot of headaches, get Ayda, Feather and Siegfried for 11 investigations, then choose Valeria in Gregminster since she doesn't need the Suikoden I data, and Anita's fourth investigation is available for 8 total. Including Boris, that's 23 investigations, which is the highest number you can get from these pools of optional characters. You will have to do this separately from your **Dear Riou** file though since the recruitment requirements are different there. If you absolutely want to do this concurrently with your Suggestion Box run, you _must_ follow these steps:
+
+* import Suikoden I data, to unlock Kasumi's fourth investigation
+* recruit Abizboah, but **do not recruit Rulodia yet!**
+* do Abizboah's first three investigations, with the third one mentioning that he has a wife. His fourth investigation mentions Viki, so I'm guessing you need to recruit her as well
+* now you can go get Rulodia and finish Abizboah's investigations
+* recruit Chuchara, and do his and Rulodia's investigations
+
+If you do this correctly, you will have 406 investigations. I had messed up when I made this discovery, so I wound up with 404. Certainly wouldn't want that to happen to you after putting in all that effort, right?
 
 ***
 
@@ -325,51 +372,6 @@ The storyline is pretty straightforward, but there are some characters you need 
 **Kasumi OR Valeria:** this is the usual choice you make in Gregminster. There is no way to turn down either of them.
 
 **Jess:** at the conclusion of the Neclord events in Tinto, Jess will show up and state that he is not worthy of running Muse. You have the option to say “Let’s fight together,” or “I won’t fight together”. Choose the second option, and Jess will leave forever.
-
-***
-
-![](https://media.retroachievements.org/Badge/435997.png) [Dear Riou (50)](https://retroachievements.org/achievement/386043)
-Read all letters from the suggestion box 
-
-This involves reading 140 letters from the Suggestion Box located on the second floor of the castle, in the same room as the save crystal. I have already made a detailed checklist for this achievement, so please peruse it for further details. As mentioned earlier, this is the one and only achievement where importing Suikoden I data is required, specifically for Kasumi’s letter. As for when the letters show up, you need to wait 10 minutes between each check. Both the senders and number of letters that show up are determined by RNG plus some character-specific rules outlined in the checklist.
-
-**CHECKLIST:** https://docs.google.com/spreadsheets/d/1VLsd4i32i7gJDTD5sJa54Kk76qhYwNSu/
-
-***
-
-![](https://media.retroachievements.org/Badge/358157.png) [All Secrets Revealed (50)](https://retroachievements.org/achievement/321450)
-Have Richmond complete at least 405 investigations 
-
-**“The game is afoot…” – Sherlock Holmes**
-
-Hoo boy, where do I begin with this one? I had quite the time figuring out how to route this to be efficient with **Dear Riou**, and it turned out to be a lot harder than I expected.
-
-Richmond is a Star of Destiny you can recruit very early on in Radat, after Apple convinces Shu to join the cause and the war battle at North Window against Solon Jhee is completed. If you’re going for this achievement, and you’ve planned which characters to recruit, get Richmond ASAP so you can get started. Every time you initiate an investigation, you need 10 minutes to pass before he returns with the results.
-
-There are 422 total investigations. 116 entries for basic info + 306 secrets. But then there's stuff like this:
-
-* Abizboah (4) - if you recruit Rulodia before doing his third investigation, **that and the fourth one will not be available**, meaning you'd only have 2 if you do this incorrectly
-* Rulodia (3)
-* Chuchara (2)
-
-* Ayda (4)
-* Feather (3)
-* Siegfried (4)
-
-* Valeria (4)
-* Kasumi (3) or (4) if Suikoden I data is imported
-* Anita (3) or (4) if Valeria is picked
-
-* Ridley (3)
-* Boris (4)
-
-To save yourself a lot of headaches, get Ayda, Feather and Siegfried for 11 investigations, then choose Valeria in Gregminster since she doesn't need the Suikoden I data, and Anita's fourth investigation is available for 8 total. Including Boris, that's 23 investigations, which is the highest number you can get from these pools of optional characters. You will have to do this separately from your **Dear Riou** file though since the recruitment requirements are different there. If you absolutely want to do this concurrently with your Suggestion Box run, you _must_ follow these steps:
-
-* import Suikoden I data, to unlock Kasumi's fourth investigation
-* recruit Abizboah, but **do not recruit Rulodia yet!**
-* do Abizboah's first three investigations, with the third one mentioning that he has a wife. His fourth investigation mentions Viki, so I'm guessing you need to recruit her as well
-* now you can go get Rulodia and finish Abizboah's investigations
-* recruit Chuchara, and do his and Rulodia's investigations
 
 ***
 
