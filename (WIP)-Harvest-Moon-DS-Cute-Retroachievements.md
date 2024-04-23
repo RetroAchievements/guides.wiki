@@ -1789,7 +1789,7 @@ Leia sounded pretty normal, right? Maybe you got lured into a false sense of sec
 
 ### Witch Princess Strategies
 
-### WP Strats: The Murdering
+**WP Strats: The Murdering**
 
 The animal murder is of course the hardest part here. You may be like, "how the hell am I supposed to do that?". Well... that's what Fodder sheds are for, I guess. They collapse all the time, even in Sunny weather. So once you're fine with the concept of innocent blood on your hands, start having Gotz create your murderbarns and fill them up with victims. Even if they don't collapse, if you starve them they will die over time as they get sick. I suggest chickens because they're the cheapest and easiest to move. Make sure you place them indoors so they cannot forage.
 
@@ -1797,13 +1797,13 @@ My fodder buildings actually ended up being way more resilient than expected, so
 
 Each animal death will **tank the friendship points of a few random villagers by 100**. HOWEVER, it seems as though your Love Points (the actual important part) are unaffected. Love points are a pain to increase but with 90% of villagers you can simply show them your cat 255 times to increase friendship back to cap so who cares when you have a turbo button? You may consider getting the max affection cheevos/the bulk of random events out of the way first, of course, or even wait to do them until after you've gotten the animal murder out of the way. Really up to you.
 
-### WP Strats: The Exhaustening
+**WP Strats: The Exhaustening**
 
 You pass out from exhaustion after running out of stamina and maxing out your fatigue. You have to do this A HUNDRED TIMES. Huge pain. That said, it doesn't seem like it really negatively penalizes you in any way as long as you pass out inside your farmhouse (maybe also your farm in general?). Nobody seems upset or anything? HOWEVER **if you pass out outside of your farm you can lose half of your money**, so that's not great! Make sure you do it in your house!
 
 What I highly suggest doing is mapping your turbo button to your tool use. Then after you're done with the day's chores, switch to a tool of your choice while inside your farmhouse and hit that mf turbo to quickly empty out your stamina and fatigue both. Be careful you don't blast through the passing-out dialogue and start wiping out the next day's stamina! If you leave the turbo button going and step away from your desk you might come back to 60 days gone by! (Which, of course, you CAN do, I guess, but... love points decrease over time, so watch out!)
 
-### WP Strats: The Miscellany
+**WP Strats: The Miscellany**
 
 I was under the impression that donating a Toadstool to the Harvest Festival made everyone hate you but I documented my Love Points and Friendship Points with people before and after doing so and found no change, even if they attended the event and complained about how awful it tasted. So, good news, at least you can poison people with impunity. I have heard inconsistent information as to whether or not it has to be 5 years _in a row_ or not, but why chance it?
 
