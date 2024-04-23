@@ -1730,6 +1730,8 @@ It may count things like fish or weeds, I don't know. But you'll have to ship 10
 
 **Catching 10,000 of 1 type of fish** is perhaps the most absurd requirement, because it doesn't seem to refer to things like "small fish" and "medium fish" but rather "Horse Mackerel" or "Greenling". This is why I highly recommend you start the Indigo Sprites working as early as possible and keep them working as much as you can. Keep them in a single area and keep them working nonstop. It will take years to accomplish this.
 
+After you catch 10,000 of a single type of fish YOU MUST TRIGGER THE HARVEST GODDESS DIALOGUE BY CATCHING ONE OF THAT TYPE OF FISH YOURSELF. The Heart Event will not trigger until you go and catch a fish so that she pops up and says "hey, congrats, you've caught 10,000 horse mackerels".
+
 **Giving her 500 gifts, 1 per day** is the second most absurd requirement. Start giving her gifts as soon as you unlock her and do this once daily. You can technically throw in anything you like, including weeds, but if you'd like to be nice about it, Strawberries are her favorite. She also enjoys wild-growing flowers of all kinds from all seasons, which are easy to gather large stacks of. You can give her gifts even on festival days - any day is fine as long as it's not weather so bad you can't leave your house.
 
 ### Leia
