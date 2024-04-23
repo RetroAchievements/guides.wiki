@@ -1811,16 +1811,11 @@ If you're multitasking this with other things like killing animals her "congratu
 
 **WP Strats: The Miscellany**
 
-**Harvest Festival**
-I was under the impression that donating a Toadstool to the Harvest Festival made everyone hate you but I documented my Love Points and Friendship Points with people before and after doing so and found no change, even if they attended the event and complained about how awful it tasted. So, good news, at least you can poison people with impunity. I have heard inconsistent information as to whether or not it has to be 5 years _in a row_ or not, but why chance it?
+**Harvest Festival**: I was under the impression that donating a Toadstool to the Harvest Festival made everyone hate you but I documented my Love Points and Friendship Points with people before and after doing so and found no change, even if they attended the event and complained about how awful it tasted. So, good news, at least you can poison people with impunity. I have heard inconsistent information as to whether or not it has to be 5 years _in a row_ or not, but why chance it?
 
-**1000 gifts**
-Mercifully unlike SOME deities, the Witch is fine with you giving her a bunch of gifts in a single day. You can give her whatever you want. She likes red grass and toadstools, or you can just show her your cat - each time you show her, it'll count as a gift given. She'll give you a useless picture for certain gift milestones, which will raise your farm degree by a tiny bit if you leave it in your inventory (and at least one is necessary for the shipped items list), but she can't do that if the cat is in your hands. She gives you plenty of them for other tasks, though, like passing out 10 times.
+**1000 gifts**: Mercifully unlike SOME deities, the Witch is fine with you giving her a bunch of gifts in a single day. You can give her whatever you want or you can just show her your cat - each time you show her, it'll count as a gift given. I HIGHLY recommend you just take the cat with you, walk up to her, and turn the turbo button + fast forward on.
 
-I HIGHLY recommend you just take the cat with you, walk up to her, and turn the turbo button + fast forward on.
-
-**Leaving the valley**
-With regards to leaving the valley, you can do this multiple times in a day, so it's very trivial to accomplish.
+**Leaving the valley**: With regards to leaving the valley, you can do this multiple times in a day, so it's very trivial to accomplish.
 
 ### Keira
     
