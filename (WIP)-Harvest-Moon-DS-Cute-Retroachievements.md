@@ -1597,11 +1597,11 @@ You may be wondering who Barney and Mimi are. These 2 characters are only unlock
 
 Additionally, Nina is very old and **will die** after said timeskip, meaning that her max affection achievement is a missable. Make sure you get it before you get married (but you can delay marriage as long as you desire so long as you're mindful of rival heart events).
 
-## Random events
+## Random events: Introduction
 
 ### Missable Concerns
 
-As outlined in the Missables section, there are a variety of Random Events that are both missable and non. Ushi no Tane has an excellent [page for random events](https://fogu.com/hm6/chan6/random_events.php) and an additional [page for events added in the For Girl version](https://fogu.com/hm6/chan6/forgirl_events.php), and their names will match each Retroachievement. I have also listed considerations in the table below.
+As outlined in the Missables section, there are a variety of Random Events that are both missable and non. Ushi no Tane has an excellent [page for random events](https://fogu.com/hm6/chan6/random_events.php) and an additional [page for events added in the For Girl version](https://fogu.com/hm6/chan6/forgirl_events.php), and their names will match each Retroachievement. I have also listed considerations in the tables below.
 
 Many of these require GBA connectivity.
 
@@ -1623,7 +1623,7 @@ Some achievements will say "be here between 8:30 AM and 2:30 PM" and not trigger
 
 Also, I seemed to often only be able to **unlock one event with a given person per day**. Meaning if you have an event with Flora and Darryl then go and try to trigger one with Flora and Carter on the same day it probably won't work until another day has passed because you already saw an event with Flora that day.
 
-### Random Events: Any Time
+## Random Events: Any Time
 
 These events are seemingly not connected to marriage or child status, and thus safe to ignore. That said, consider getting them before marriage just in case there's some requirement the community is unaware of.
 
@@ -1669,7 +1669,7 @@ These events are seemingly not connected to marriage or child status, and thus s
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338965.png">|[Capture Mukumuku](https://fogu.com/hm6/chan6/events/a3_mukucapt.php)|ANYTIME (Winter)|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338972.png">|[Vesta vs. Van - part 2](https://fogu.com/hm6/chan6/events/a5_vestavan2.php)|ANYTIME (Winter) (after Vesta vs. Van - part 1)|
 
-### Random Events: Not Married
+## Random Events: Not Married
 
 These events require you to NOT be married.
 
@@ -1698,7 +1698,7 @@ These events require bachelors not to be married to their corresponding rivals.
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339028.png">|[Daughter's Tea](https://fogu.com/hm6/chan6/events/forgirl_a1_daughtea.php)|LUMINA/ROCK NOT MARRIED|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339024.png">|[The Love Triangle](https://fogu.com/hm6/chan6/events/a9_triangle.php)|MUFFY/GRIFFIN NOT MARRIED|
 
-### Random Events: Post-Marriage
+## Random Events: Post-Marriage
 
 These events require you to be married. They can presumably occur while you have a child, but do not require it.
 
@@ -1726,7 +1726,7 @@ These events require other bachelors to be married to their corresponding rival.
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339025.png">|[Marlin's Sickness - Part 1](https://fogu.com/hm6/chan6/events/a5_marlinsick1.php)|CELIA/MARLIN ARE MARRIED|
 |<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339026.png">|[Marlin's Sickness - Part 2](https://fogu.com/hm6/chan6/events/a5_marlinsick2.php)|CELIA/MARLIN ARE MARRIED|
 
-### Random Events: Post-child
+## Random Events: Post-child
 
 These events require you to have a child. Your child has 3 developmental stages (toddler, child, teenager) and caps out at teenager. When not otherwise mentioned, an event is presumed to be possible at any stage of your child's development. Many of these are post-child specifically due to the fact that a timeskip occurs.
 
