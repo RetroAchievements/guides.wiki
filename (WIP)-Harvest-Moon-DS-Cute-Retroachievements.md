@@ -1681,7 +1681,7 @@ A simple way to find the Mineral Town boys to give them gifts is to use your Tel
 
 ## Special Girls
 
-"Don't 100% This God Damn Game" strikes again!!! Yay!!!!!!!! So there are 4 bachelorettes that are "special", and the devs left their heart events in for fun even if you, as a girl, cannot marry them. Cool! I'm pretty sure you have to be unmarried for these!
+"Don't 100% This God Damn Game" strikes again!!! Yay!!!!!!!! So there are 4 bachelorettes that are "special", and the devs left their heart events in for fun even if you, as a girl, cannot marry them. Cool! **Because these are heart events, I'm pretty sure you have to be unmarried for these.**
 
 In the Japanese version you could become (airquoting as hard as I physically can) "best friends" and "live together" and "literally adopt a child to raise together" but in 2008 this was considered unsuitable homo propaganda and was thus norted from the English localization. All that remains is the heart events and the single tear rolling down your cheek as "All The Things She Said" by t.A.T.u. plays in the background when you realize you can't gay marry the cute mermaid.
 
@@ -1793,23 +1793,34 @@ Leia sounded pretty normal, right? Maybe you got lured into a false sense of sec
 
 **WP Strats: The Murdering**
 
-The animal murder is of course the hardest part here. You may be like, "how the hell am I supposed to do that?". Well... that's what Fodder sheds are for, I guess. They collapse all the time, even in Sunny weather. So once you're fine with the concept of innocent blood on your hands, start having Gotz create your murderbarns and fill them up with victims. Even if they don't collapse, if you starve them they will die over time as they get sick. I suggest chickens because they're the cheapest and easiest to move. Make sure you place them indoors so they cannot forage.
+The animal murder is of course the hardest part here. You may be like, "how the hell am I supposed to do that?". I basically built as many chicken sheds as I could and just filled them up with chickens that would eventually get sick and die. **I'm not sure if deaths from old age or building collapses count.**
 
-My fodder buildings actually ended up being way more resilient than expected, so I basically built as many chicken sheds as I could and just filled them up with chickens that would eventually get sick and die.
+Make sure you count how many animals you've killed! The scene where she congratulates you may be canceled out by Takakura or other events. I am fairly sure you don't NEED to see her congratulating you for it to count for the heart event (because I never did lol) but you may otherwise get stuck killing extra animals like "hmm do I have enough?". An easy way to do this is to build 5 chicken sheds, fill them up so you have 20 chickens, wait until they all die, then fill them up again. Then once those are all dead, buy 10 more chickens, and you'll have gotten 50 deaths.
 
-Each animal death will **tank the friendship points of a few random villagers by 100**. HOWEVER, it seems as though your Love Points (the actual important part) are unaffected. Love points are a pain to increase but with 90% of villagers you can simply show them your cat 255 times to increase friendship back to cap so who cares when you have a turbo button? You may consider getting the max affection cheevos/the bulk of random events out of the way first, of course, or even wait to do them until after you've gotten the animal murder out of the way. Really up to you.
+Each animal death will **tank the friendship points of a few random villagers by 100**. HOWEVER, it seems as though your Love Points (the actual important part) are unaffected. Remember that love points are a pain to increase but with 90% of villagers you can simply show them your cat 255 times to increase friendship back to cap, so: who cares when you have a turbo button? You may consider getting the max affection cheevos/bulk of random events out of the way first, of course, or even wait to do them until after you've gotten the animal murder out of the way. Really up to you.
 
 **WP Strats: The Exhaustening**
 
-You pass out from exhaustion after running out of stamina and maxing out your fatigue. You have to do this A HUNDRED TIMES. Huge pain. That said, it doesn't seem like it really negatively penalizes you in any way as long as you pass out inside your farmhouse (maybe also your farm in general?). Nobody seems upset or anything? HOWEVER **if you pass out outside of your farm you can lose half of your money**, so that's not great! Make sure you do it in your house!
+You pass out from exhaustion after running out of stamina and maxing out your fatigue. You have to do this A HUNDRED TIMES. Huge pain. That said, it doesn't seem like it really negatively penalizes you in any way as long as you pass out inside your farmhouse (maybe also your farm in general?). Nobody seems upset or anything? HOWEVER **if you pass out outside of your farm you can lose half of your money**, so that's not great!
 
-What I highly suggest doing is mapping your turbo button to your tool use. Then after you're done with the day's chores, switch to a tool of your choice while inside your farmhouse and hit that mf turbo to quickly empty out your stamina and fatigue both. Be careful you don't blast through the passing-out dialogue and start wiping out the next day's stamina! If you leave the turbo button going and step away from your desk you might come back to 60 days gone by! (Which, of course, you CAN do, I guess, but... love points decrease over time, so watch out!)
+What I highly suggest doing is mapping your turbo button to your tool use. After you're done with the day, switch to a tool of your choice **while inside your farmhouse** and hit that mf turbo to quickly empty out your stamina and fatigue both. Be careful you don't blast through the passing-out dialogue and start wiping out the next day's stamina! If you leave the turbo button going and step away from your desk you might come back to 60 days gone by. Which is honestly fine, I ended up doing this for a while, but you may blast by her congratulating you for 100 pass-outs and not even know you accomplished it, so make sure you make a note of what day you started on.
+
+Also, love points/friendship points for villagers will slowly decrease over time at random, if you care. It didn't seem like Mineral Town boys were affected, humorously.
+
+If you're multitasking this with other things like killing animals her "congratulations" message may be deleted by Takakura telling you an animal died, but I don't think you need to see the announcement for it to count.
 
 **WP Strats: The Miscellany**
 
+**Harvest Festival**
 I was under the impression that donating a Toadstool to the Harvest Festival made everyone hate you but I documented my Love Points and Friendship Points with people before and after doing so and found no change, even if they attended the event and complained about how awful it tasted. So, good news, at least you can poison people with impunity. I have heard inconsistent information as to whether or not it has to be 5 years _in a row_ or not, but why chance it?
 
-With regards to the 1000 gifts portion, mercifully unlike SOME deities, the Witch is fine with you giving her a bunch of gifts in a single day. You can give her whatever you want. She likes red grass and toadstools, or you can just show her your cat - each time you show her, it'll count as a gift given. She'll give you a useless picture for certain gift milestones, which will raise your farm degree by a tiny bit if you leave it in your inventory (and is necessary for the shipped items list), but she can't do that if the cat is in your hands, so watch out.
+**1000 gifts**
+Mercifully unlike SOME deities, the Witch is fine with you giving her a bunch of gifts in a single day. You can give her whatever you want. She likes red grass and toadstools, or you can just show her your cat - each time you show her, it'll count as a gift given. She'll give you a useless picture for certain gift milestones, which will raise your farm degree by a tiny bit if you leave it in your inventory (and at least one is necessary for the shipped items list), but she can't do that if the cat is in your hands. She gives you plenty of them for other tasks, though, like passing out 10 times.
+
+I HIGHLY recommend you just take the cat with you, walk up to her, and turn the turbo button + fast forward on.
+
+**Leaving the valley**
+With regards to leaving the valley, you can do this multiple times in a day, so it's very trivial to accomplish.
 
 ### Keira
     
@@ -2124,7 +2135,7 @@ Raising your affection for animals is a painfully slow process because for some 
 
 I believe leaving them outside (in the sun, not bad weather) also raises affection, but I'm not 100% sure about that.
 
-Your Horse will reach max affection a lot quicker than the Dog and Cat due to being able to brush it and ride it for an additional increase. There is no penalty for letting it rot in the stable after the fact.
+Your Horse will reach max affection a lot quicker than the Dog and Cat due to being able to brush it and ride it for an additional increase. There is no penalty for letting an animal rot after you've received its 10 heart achievement (well, their LP will slowly go down over time, but who cares?).
 
 # 15) Important information for 100%ing the game
 
@@ -2138,6 +2149,10 @@ Your Horse will reach max affection a lot quicker than the Dog and Cat due to be
 * **Your animals CAN AND WILL DIE.** Chickens/ducks die after 5 years and cows/sheep after 7 years, roughly. (Cat/dog/horse does not die.) Meaning yes, for the birds especially, you do have to probably bother with the touch screen minigames to raise enough affection in time to get prize-winning animals for the "win x festival" achievements. Yes it's annoying, I'm sorry. You do not have to do the minigames to utter perfection - Green heart in touching and 3k+ in brushing is fine. Deaths are random once they reach that age and can be postponed by reloading to the night before.
 * **It is much faster to get the Rival heart events on the way.** There are achievements for seeing all 5 rival marriages. Rival heart events will only trigger if they are at that heart OR LOWER so if you, say, get Griffin's yellow heart event then want to go back and see the Muffy/Griffin gray heart event, you'd have to drop Griffin's affection all the way down to gray heart, obviously a pain. So, wait to get each rival event before raising their affection above that. Be mindful of course that seeing their orange heart event will trigger a rival marriage, so after you get that achievement you'll have to reload to a point before it if you want to get married (which you will, there is a random event unique to marrying Marlin). Some random events require people to be married, though, so make sure you get those too before reloading. [More info on triggering rival marriages here](#rival-marriages).
 * **Start poisoning people at the potluck every year.** You will need to give a Toadstool (the white mushroom that spawns around the valley in Fall) at the Harvest Festival every year for 5 years in a row for the Witch Princess's heart events.
+* **If you're trying to grind your tools up in the early game anyway** you may consider making yourself pass out inside your farm house for the Witch Princess's eventual goal of 100 passouts. As long as you pass out in your house the game doesn't seem to penalize you in any way for passing out.
+* **Make backup saves by copying your save files and labeling them. Ideally one at the start of each year.**
+* **Marlin is most likely the most 'optimal' bachelor.** Some random events and the Records achievement require you to be married to a Forget-Me-Not bachelor like Marlin and Marlin is the only one with [an event specific to being married to him](https://fogu.com/hm6/chan6/events/forgirl_a6_lovelead.php).
+* **Reload after you see Leia's yellow heart event** because it seems some random events are tied to her still living with Daryll.
 
 ## A Final Plea Against The 100%
 
