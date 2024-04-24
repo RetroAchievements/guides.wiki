@@ -616,3 +616,121 @@ _[The Station] Defeat the Engineer without taking damage_
 
 Moving in one direction is usually enough to dodge the projectiles. Moving a little back also helps a bit. After you've dodged a projectile, move to the opposite direction to dodge the next one. They're not that different from their level counterparts, except that they go down in just two hits. All three waves of hunters do start to the left and end to the right. Keep this in mind while moving.\
 Boss can be taken down easily if you shoot really fast. Do give priority to his projectiles, though they are very easy to hit if, again, you shoot really fast.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375793.png">
+
+<big><pre>
+[A Boat Drifitng Like an AE86 (5)](https://retroachievements.org/achievement/332961)
+_Clear The Race to earn 1,000 ducats_
+</pre></big>
+
+`PROGRESSION`
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375794.png">
+
+<big><pre>
+[Better Boat Skills Than the Red Swordsman (10)](https://retroachievements.org/achievement/332962)
+_[The Race] Finish with a time of "2:40:00" or less_
+</pre></big>
+
+[Video Guide](https://www.youtube.com/watch?v=Qpg-8hnwZqE)
+
+All you need to do is to get to all the shortcuts in the level and you'll achieve the required time. Always jump on the fire rings to unlock the two gates, even the first one that'll leave you without turbo. Of course, make sure to always pick all the purple power-ups, as they make jumps on the ramps also possible.
+
+> [!TIP]
+> While you're using the turbo, you'll be able to break the wooden obstacles in the level without stopping. This can be useful to make some cuts or make some ramps easier to take.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375795.png">
+
+<big><pre>
+[Turtle Security at its Finest (5)](https://retroachievements.org/achievement/332963)
+_Clear Hostle Reef_
+</pre></big>
+
+`PROGRESSION`
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375796.png">
+
+<big><pre>
+[Exploding Into the Submerged Vault (5)](https://retroachievements.org/achievement/332964)
+_Collect all ducats and crystals in Hostile Reef (pause or clear the stage to trigger)_
+</pre></big>
+
+[Video Guide](https://www.youtube.com/watch?v=oxmMwlpmz18)
+
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 75 |
+**Crystals** | 20 |
+**Stars** | 0 |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375797.png">
+
+<big><pre>
+[Hunter Don't What Torpe-Does (10)](https://retroachievements.org/achievement/332965)
+_[Hostile Reef] Rescue each turtle without taking damage while riding the torpedoes_
+</pre></big>
+
+Get used to how the torpedo controls, and don't make too sharp turns unless necessary.\
+Even a little bump on the wall will count as damage. Also, if you are planning to break the grate at the start of the level that blocks some collectibles, know that that ride will also be counted for the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375798.png">
+
+<big><pre>
+[Always a Bigger Fish, or Torpedo (5)](https://retroachievements.org/achievement/332966)
+_Clear Deep Ocean_
+</pre></big>
+
+`PROGRESSION`
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375799.png">
+
+<big><pre>
+[A Sunken Ship Uninhabited by Unagi (5)](https://retroachievements.org/achievement/332967)
+_Collect all ducats and crystals in Deep Ocean (pause or clear the stage to trigger)_
+</pre></big>
+
+[Video Guide](https://www.youtube.com/watch?v=gQBwdV0zKcE)
+
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 90 |
+**Crystals** | 5 |
+**Stars** | 0 |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375800.png">
+
+<big><pre>
+[Riding Around on a Tourpedo (10)](https://retroachievements.org/achievement/332968)
+_[Deep Ocean] From the start of the stage, rescue the turtle near the end without dying_
+</pre></big>
+
+Despite being able to throw as many torpidoes as you want, they'll only defeat enemies if you're close enough to them. You're better off align yourself to where the enemy is coming from in your direction and then throw the torpedo at them. It is also a much safer approach.\
+Try your best to not hit any electrical obstacle, as that will result in instant death. Smokes won't kill you, but will also deal so much damage that you're better off avoiding them as best as you can. Probably the only first three smokes are the hardest to dodge. The first gate can be very unfair to not bump into because of how slow it is to open itself. You can just take damage here and move one, or try to position yourself slighty higher than the ducats before the gate to align yourself where the opening you can pass through should be. The second gate is easier to pass through at least.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375801.png">
+
+<big><pre>
+[We Challenge All Kangaroos, You Cannot Beat Us (10)](https://retroachievements.org/achievement/332969)
+_Defeat the Octopus in the Lair of Poison_
+</pre></big>
+
+`PROGRESSION`
+
+The Octopus basically tells you what you need to do for this fight...\
+Shoot at the tentacles until all of them are retracted. Then guide the torpedo to the end of the tube, making sure it doesn't take too much damage or it doesn't get destoyed by the electricity. After the first attempt with the torpedo, he will sent out jellyfishes at you. Simply shoot them all, then you'll be back to shoot its tentacles. Three torpedo hits will defeat it.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375802.png">
+
+<big><pre>
+[Someone's Gargling Popinski's Drinks (10)](https://retroachievements.org/achievement/332970)
+_[Lair of Poison] Defeat the Octopus while always holding the L2 button (not required in the torpedo sections)_
+</pre></big>
+
+[Video Guide](https://www.youtube.com/watch?v=1a-Ahb6IraM)
+
+L2 makes you swim forward. For this challenge, you basically can't stop and aim at the tentacles or the jellyfishes and you may take constant damage by bumping into them. Though on practice, this shouldn't be too bad.\
+Try to stay in the lower part and aim at the tentacles or the jellyfishes as best as you can. Your projectiles will follow the arena, meaning if they reach the curved part they will also curve, and can hit anything on the other side. You'll always get some heals whenever you reach the torpedo part, so some damage can be taken without any pressure.
+
+> [!TIP]
+> You don't need to keep L2 pressed while guiding the torpedo, but if you fill like you may fail the challenge because the achievement saw you weren't pressing L2 when taking back control of Kao, you can just keep L2 pressed for the rest of the fight. L2 doesn't do anything while guiding the torpedo anyway.
