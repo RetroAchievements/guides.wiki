@@ -23,7 +23,7 @@ Currently this game has 3 unique ROM(s) registered for it with the following RA 
 6fb2418c1078867555c2c79fd08f5746 - Resident Evil 1.5 (MZD) + (25-12-2020 patch by MartinBiohazard) + Play as Grant patch<br>
 57b8bc8a20cbc84117a4200b851b5f32 - Resident Evil 1.5 (MZD) + (25-12-2020 patch by MartinBiohazard) + Old Weapon Animations patch<br>
 
-All the above patches can be found in the official [RAPatches GitHub Page](https://github.com/RetroAchievements/RAPatches/raw/main/PS1/17454-RE1_5-BH2_fixed.7z)
+All the above patches can be found in the official [RAPatches GitHub Page](https://github.com/RetroAchievements/RAPatches/raw/main/PlayStation/Fix/17454-RE1-5-BH2-Fixed.7z)
 
 ## Leaderboards
 
