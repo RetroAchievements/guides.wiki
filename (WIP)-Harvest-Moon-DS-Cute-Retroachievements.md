@@ -101,9 +101,9 @@ _**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "RO
 * **Animals do not like being out in bad weather.** This includes your pets.
 * **The touch glove is tedious but it is the best way to raise affection.** Raising affection with animals takes an absurdly long time unless you use the Touch Glove and it is required to unlock a bunch of sprites, so get accustomed to it. Swipe your "stylus" quickly and vigorously. The highest increase is Red heart for petting and at least 7000 LP in the washing minigame, but it's not great for your wrist, so I go for Green in petting and 3000+ points in washing.
 * **You may want to start hiring the Fishing Team right away.** You can only hire one Harvest Sprite team at a time which makes their utility a bit limited - you can have them pet or feed your animals, but not both. The Fishing Team, on the other hand, gives you a constant low-income stream that is very useful early on, as well as other benefits, like unlocking more members of their own team. [See here](#indigo-sprites) for more info on their benefits.
-* **The Mines are a great place to make money.** By that I mean the surface level Mine, where Flora and Carter are walking around. Dig around in the dirt until you find accessories, which can sell for 2000g each. Very important early on.
-* **You can buy energy restoratives from Van, who comes into town every 3rd and 8th day, and sell items to him.** (13th, 18th, 23rd, etc..) Since this game doesn't have any means to increase your max stamina, having a stack of Bodigizer XLs in your inventory is extremely helpful - they restore 100 stamina each. And since he can buy items straight from you, sometimes for more than they ship for, you can sell him accessories, teleport to the mine, use Bodigizers, mine more accessories, teleport to him, sell... et cetera. A good way to brute force money early on.
-* **Van sells hats that drastically reduce stamina usage.** He sells a Red Harvest Goddess hat (looks like a visor) for 200,000g that reduces the stamina usage for tools from 2 to 1. After buying this he sells a Blue Harvest Goddess hat for 500,000g that reduces it to ZERO. Meaning that for basic, uncharged tool use, you will lose NO stamina. This is very pricy but invaluable for the later mines.
+* **The Mines are a great place to make money.** By that I mean the Mine Entrance, the same screen where Flora and Carter are walking around. Dig around in the dirt until you find jewelry, which can sell for 2000g each. Very important early on.
+* **You can buy energy restoratives from Van, who comes into town every 3rd and 8th day, and sell items to him.** (13th, 18th, 23rd, etc..) Since you only have 100 stamina and this game doesn't have any means to increase that cap, having a stack of Bodigizer XLs in your inventory is extremely helpful - they restore 100 stamina each. And since he can buy items straight from you, sometimes for more than they ship for, you can sell him jewelry from the mine, teleport to the mine, use Bodigizers, mine more jewelry, teleport to him, sell... et cetera. A good way to brute force money early on.
+* **Van sells hats that drastically reduce stamina usage.** He sells a Red Harvest Goddess hat (looks like a visor) for 200,000g that reduces the stamina usage for basic uncharged tool use from 2 to 1, which is super useful! After buying this he sells a Blue Harvest Goddess hat for 500,000g that reduces it to ZERO. Yes, you lose NO stamina for basic uncharged tool use. This is very pricy but invaluable for the later mines.
 
 # 7) Missables
 **Not all of the game's missables are marked as such.**
@@ -135,7 +135,7 @@ You can upgrade a tool using any metal. It goes Copper->Silver->Gold->Mystrile b
 
 How do you upgrade your tools in the first place? You'll need to reach that level by using your tools enough (check your progress by tapping your farmer's head on your farm status page) then get an appropriate metal.
 
-You can get metals by unlocking the first mine (go into the mine when no one is there, use the Teleport Stone to go there first thing in the morning or wait until after 9 PM) and digging around. [More information including mining inventories here,](https://fogu.com/hm6/chan5/mining.php) but in short, dig with your hoe until you find stairs, then once you're at a level you're satisfied with, break rocks with your hammer. At floor 6 or below all the metals should be available in the rocks. Consider getting, in addition to at least one Copper, Silver and Gold, six Mystrile - one for each of your tools.
+You can get these metals by unlocking the first mine (go into the mine when no one is there, use the Teleport Stone to go there first thing in the morning or wait until after 9 PM) and digging around. [More information including all mining drops here,](https://fogu.com/hm6/chan5/mining.php) but in short, dig with your hoe until you find stairs, then once you're at a level you're satisfied with, break rocks with your hammer. At floor 6 or below all the metals should be available in the rocks. Consider getting, in addition to at least one Copper, Silver and Gold, six Mystrile - one for each of your tools.
 
 ## All Of The Mine Achievements Are Technically Missable
 
@@ -146,12 +146,14 @@ You can get metals by unlocking the first mine (go into the mine when no one is 
 _Unlock the 4th mine_
 </pre></big>
 
-Why are they marked as missable? I believe there's something where the mines cannot be unlocked after you get married, so make sure you **unlock all four of them before you get married**. Read UnT's guide [here](https://fogu.com/hm6/chan5/mining.php) on how to unlock the mines, but in short:
+Why are they marked as missable? I believe there's something where mines cannot be unlocked after you get married, so make sure you **unlock all four of them before you get married**. UnT has a guide [here](https://fogu.com/hm6/chan5/mining.php) on how to unlock the mines, but in short:
 
 * **Mine 1:** Go into the Mine Entrance while Carter and Flora are not present. This can be done very early in the morning or very late at night.
 * **Mine 2:** Reach the bottom of Mine 1 (10 floors) then, again, go into the Mine Entrance while no one's there.
 * **Mine 3:** Upgrade all of your tools to Mystrile (including the Fishing Rod), reach the bottom of Mine 2 (255 floors), obtain the Legendary Sword at the bottom, then enter the Mine Entrance while no one's there.
 * **Mine 4:** Meet Keira on the 255th floor of the 3rd Mine. You may have to savescum to reach that exact floor. Entering her chamber after defeating all the monsters outside will start her Black Heart Event where she asks you to bring her a curry. **You do not have to finish the event by bringing her curry, just starting it is enough.** Separately, reach the bottom of the 3rd mine (999 floors). Entering the Mine Entrance with no one around after both of these tasks should unlock Mine #4.
+
+![A screenshot showing four cave entrances.](https://i.imgur.com/UcVeb1z.png)
 
 You'll know you have them all unlocked when you see 4 entrances. That's **all you need to do** to prevent missing them.
 
@@ -190,7 +192,9 @@ _Ship every fish item_
 
 All of these require you to have a Blessed or higher rod, as stated above, which means that you'll have to unlock the 3rd mine before you get married.
 
-Also, one of the items for "Ship every fish item" and "Catch all 52 fish and items", **Bottled Message**, only appears in Spring and requires you to get Leia to Yellow Heart or higher, so **you'll have to do that before you get married.** Leia is a mermaid in Daryll's basement, so you'll have to raise his friendship high before you can meet her (you can easily do this by showing him your cat 200 times). After that, give her a Large Fish every day til she's "Yellow Heart" (she does not have a visible heart indicator, use your Love Bangle, she needs to be 40000+ Love Points) and the Bottled Message will appear in the Spring fishing drop pool. You don't need to see the event for Bottled Message to show up - in fact, having one in your inventory is what triggers the event in the first place.
+Additionally, one of the items for "Ship every fish item", "Catch all 52 fish and items" and "Ship every shippable item", **Bottled Message**, only appears in Spring and requires you to get Leia to Yellow Heart or higher, so **you'll have to do that before you get married.** Leia is a mermaid in Daryll's basement, so you'll have to raise his friendship high before you can meet her (you can easily do this by showing him your cat 200 times).
+
+After that, give her a Large Fish every day til she's "Yellow Heart" (she does not have a visible heart indicator, use your Love Bangle, she needs to be 40000+ Love Points). At this point the Bottled Message will appear in the Spring fishing drop pool. You don't need to see the event for Bottled Message to show up - in fact, having one in your inventory is what triggers the event in the first place. (If you do see Leia's yellow heart event, which _is_ an achievement of its own, it's recommended to reload afterwards, because her returning to the ocean will prevent several random events from triggering.)
 
 **Bottled Message tip**: If your fishing rod is upgraded to Blessed, try fishing without your rod as charged up as it could be. For some reason I couldn't get this thing to show up unless I charged my fishing rod to Mystrile level only (the little angry vein appears on your farmer but they don't start glowing).
 
@@ -219,7 +223,7 @@ _Get married to Skye_
 
 These are not marked as missable, but as one might expect, you can only marry one boy per save. You can't divorce them or anything. So, you'll have to make multiple saves if you want to get all of these!
 
-The GBA boy is the biggest pain because they only come around periodically, making them very difficult to raise affection for. Kai comes around the entire summer and is the easiest by far, though. See [heart events](#heart-events) for more info on all the boys.
+The GBA boy one is the biggest pain because they only come around periodically, making them very difficult to raise affection for. Kai is the easiest by far, though, as he comes around every summer and stays for the entire season. See [heart events](#heart-events) for more info on all the boys.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338010.png">
 
@@ -228,7 +232,7 @@ The GBA boy is the biggest pain because they only come around periodically, maki
 _Have all song records *Must marry a Forget-Me-Not Valley boy [GBA]_
 </pre></big>
 
-The song records are bugged and seemingly cannot be unlocked if you marry a Mineral Town boy, so you must marry one of the Valley boys (Gustafa, Griffin, Marlin, Rock, Carter) for this cheevo. Unsure if Skye counts.
+The song records are bugged and seemingly cannot be unlocked if you marry a Mineral Town boy (Anwonu could not trigger it with Kai and I could not trigger it with Rick), so you must marry one of the Valley boys (Gustafa, Griffin, Marlin, Rock, Carter) for this cheevo. Unsure if Skye counts.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338322.png">
 
@@ -294,7 +298,7 @@ There are a variety of these random events that are marked as Missable. Typicall
 _Watch Nami apologize to Ruby at the Inn *Nami and Gustafa are married*_
 </pre></big>
 
-Some random events require you to **not be married to a certain person**. As I said before, if Gustafa is married to you, you obviously can't trigger a random event where Nami and Gustafa are married. If you are an idiot and want to 100% the game then you will need to copy your save files. There is also an event that requires you to be married to Marlin - I think this is the only one requiring a certain bachelor be married to you.
+Some random events require you to **not be married to a certain person**. As I said before, if Gustafa is married to you, you obviously can't trigger a random event where Nami and Gustafa are married. If you are an idiot and want to 100% the game then you will need to copy your save files. There is also an event that requires you to be married to Marlin - the only one requiring a specific bachelor be married to you.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339000.png">
 
@@ -838,7 +842,7 @@ The Orange Team are some of the easiest sprites in the game to unlock, requiring
 |**Easy**|Rosh|Destroy 500 small stones with your Hammer.|
 |**Easy**|Alpen|Destroy 5 large round rocks with your Hammer. You'll need a Copper or higher hammer for this.|
 |**Easy**|Rocky|Destroy 15 large round rocks with your Hammer. You'll need a Copper or higher hammer for this.|
-|**Easy**|Valie|Upgrade your axe to Mythril (level 5) then use it.|
+|**Easy**|Valie|Upgrade your axe to Mystrile (level 5) then use it.|
 |**Hard**|Fen|Find the Cursed Hammer in the 3rd mine then have it blessed by the Church.|
 
 ***
@@ -884,7 +888,7 @@ The Green Team manages harvesting your crops. Most of their sprites are extremel
 
 |Difficulty|Name|Requirement to unlock|
 |:--|:--|:--|
-|**Easy**|Forest (Leader)|Upgrade your Sickle to Mythril and use the tool.|
+|**Easy**|Forest (Leader)|Upgrade your Sickle to Mystrile and use the tool.|
 |**Trivial**|Fraw|Ship 1000 items using the Shipping Bin. This is simple once you realize you can ship ANYTHING, including weeds. Spend a few days picking all the weeds everywhere in the Valley and you'll have it.|
 |**Easy**|Ridge|Ship 5000 items using the Shipping Bin.|
 |**Medium**|Ali|Ship 10,000 items using the Shipping Bin.|
@@ -921,7 +925,7 @@ These secret squares can **not** be on your farmland, they're somewhere in the V
 |**Unreasonable**|Joro|Water a total 30,000 squares of crop land.|
 |**Unreasonable**|Patty|Water a total 50,000 squares of crop land. If you're 100%ing the game, you'll probably get this while raising your crop levels to break the money system. You can also just till huge tracts of land and water them - the land does NOT need to have a crop growing to count for any of these.|
 |**Trivial**|Misty|Fill your Watering Can 10 times. You've start with a little pond on your farm and can fill it there.|
-|**Easy**|Roli|Upgrade your watering can to Mythril and then use it.|
+|**Easy**|Roli|Upgrade your watering can to Mystrile and then use it.|
 |**Hard**|Maddie|Find the Cursed Watering Can in the 3rd mine then have it blessed by the church.|
 |**Trivial**|Karaf|Press the A Button while next to the pond on your farm, next to the horse stable.|
 |**Hard**|Eviran|Water a secret square somewhere in the Valley.|
@@ -940,7 +944,7 @@ _Rescue all the Indigo Team sprites_
 
 The Indigo Team will fish for you and instantly deposit the fish in the shipping bin. Some of them are a little annoying, but most of them can be unlocked passively by hiring the Team over and over to do the work for you, so they're very handy. In my experience it takes roughly 3 years and some change to catch the 50,000 fish required for Tricky by repeatedly hiring the Sprites.
 
-I recommend having them fish in a few different areas per season to fill out your list of acquired fish, as that goes towards a different achievement (they can catch 49 of the 52 fish required for "Catch all 52 fish and items"). The fish they can catch depends on how high your Rod is upgraded - at least Mythril should do it. Also, if you're trying to 100% the game, the Harvest Goddess requires you to catch 10,000 of a single fish for one of her Heart Events, which you'll need these sprites to accomplish, so once you've gotten all 49 fish they're capable of catching, set them to a single area.
+I recommend having them fish in a few different areas per season to fill out your list of acquired fish, as that goes towards a different achievement (they can catch 49 of the 52 fish required for "Catch all 52 fish and items"). The fish they can catch depends on how high your Rod is upgraded - at least Mystrile should do it. Also, if you're trying to 100% the game, the Harvest Goddess requires you to catch 10,000 of a single fish for one of her Heart Events, which you'll need these sprites to accomplish, so once you've gotten all 49 fish they're capable of catching, set them to a single area.
 
 A reminder you can unlock the fishing rod by visiting Galen, living in the house on the twisty hill in the bottom right of the map, during the rare times he's in his house - a Saturday between 12 pm and 2 pm.
 
@@ -954,7 +958,7 @@ A reminder you can unlock the fishing rod by visiting Galen, living in the house
 |**Hard**|Pedro|Catch a total of 10,000 fish.|
 |**Unreasonable**|Tricky|Catch a total of 50,000 fish. You'll definitely need the help of Sprites for this one. Again, it took about 3 years of hiring them constantly to unlock this, which is why I recommend hiring them early and often.|
 |**Hard**|Sammy|Find the Cursed Fishing Rod in the 3rd Mine and then have it blessed by the church.|
-|**Easy**|Fisher|Upgrade your Fishing Rod to Mythril then use it.|
+|**Easy**|Fisher|Upgrade your Fishing Rod to Mystrile then use it.|
 |**Medium**|Yacht|Build the Duck Pond then cast your rod into it. I rate this Medium because the Duck Pond is just a little expensive.|
 |**Trivial**|Riviera|Cast your fishing line into the small pond where you fill your Watering Can next to the Horse Stable.|
 |**Hard**|Reese|Cast your fishing line into the second Hot Spring next to the Goddess Pond. This Spring unlocks after you use the first Spring at least 100 times for at least 1 ingame hour at a time.|
@@ -2212,7 +2216,7 @@ _Catch all 52 fish and items_
 
 The Fishing Kings are not necessary for this. There are 52 different types of fish you can catch - even if they're all lumped into Small/Medium/Large fish, when you catch a fish, it will say "I caught a Sardine!" or whatever, and that's what this is referring to. You can view how many fish you've caught on the bottom stats screen by tapping the fish icon.
 
-Having the Indigo Sprites fish all over the valley is a great way to get the majority of fish for this achievement, because fish they catch will absolutely fill out your fishing list. The fish they catch correspond to the highest upgrade level of your fishing rod. I believe Mythril should be enough for them to catch everything.
+Having the Indigo Sprites fish all over the valley is a great way to get the majority of fish for this achievement, because fish they catch will absolutely fill out your fishing list. The fish they catch correspond to the highest upgrade level of your fishing rod. I believe Mystrile should be enough for them to catch everything.
 
 However, there are 3 fish that you CANNOT catch on the mainland, and thus the sprites cannot catch. You must first raise 900,000,000g (yes, really.) to have Thomas offer to sell you the Deserted Island. You can catch the final 3 fish here: Bonito, Tuna, and Sunfish. Tuna and Sunfish can be caught all year long. Bonito cannot be caught in winter.
 
