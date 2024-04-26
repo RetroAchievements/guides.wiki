@@ -203,7 +203,9 @@ _[Beavers' Forest] Collect all the ducats in the first barrel section without ta
 
 `MISSABLE`
 
-You will take damage if you bump against the walls with the barrel. The river's current is strong enough that if you're not careful with your movement you'll accidentally get damaged. Move to the ducats by tapping, and adjust yourself according to how close you're to the wall. Some will be close to the wall, so make sure to not move too much into it and rapidly move away once you took the ducat.
+[Video Guide](https://www.youtube.com/watch?v=xBSUAKOk18I)
+
+The river in this section is strong enough to make movement hard to avoid the walls, especially with some ducats that are placed close to them. Approach the ducats carefully (try to move by tapping the buttons, rather than pressing them), and when collected immediately get away from the wall if too close. For some of them, little movements are better to align yourself better with the ducats.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375769.png">
 
@@ -344,7 +346,9 @@ _[The Great Escape] In a single life, collect at least 110 ducats and crystals i
 
 `MISSABLE`
 
-Naturally, you are needed to memorize where the ducats are located in this section, as you basically need to collect all of them. The only ones you have to skip are the ones on the left spring in the split path. The right path leads to the most ducats, making it the path you have to take. The only crystals of this section are the ones in the cave with the first checkpoint.
+[Video Guide](https://www.youtube.com/watch?v=V49pKztlJLo)
+
+You don't actually need to collect all of them, as you'll end up with more than required with the optimal path, so you can miss a few of them, but not too much. The only ones you have to skip are the ones on the left spring in the split path. The right path leads to the most ducats, which we obviously have to take. The crystals in this level are located near the first checkpoint, you can't miss them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375772.png">
 
