@@ -53,7 +53,7 @@ Both this game and its predecessor, Harvest Moon DS, have optional connection wi
 
 ### Retroarch
 
-Download DesMuMe STANDALONE. Load the GBA cartridge into the second slot, start the game up, save your game after going through the intro and before unlocking anything else, then load that save into Retroarch with the DesMuMe core. [Info + how to test it.](https://retroachievements.org/viewtopic.php?t=15068&c=208979#208979)
+Download [DesMuMe STANDALONE](http://desmume.org/download/). Load the GBA cartridge into the second slot, start the game up, save your game after going through the intro and before unlocking anything else, then load that save into Retroarch with the DesMuMe core. [Info + how to test it.](https://retroachievements.org/viewtopic.php?t=15068&c=208979#208979)
 
 ### Bizhawk
 
@@ -86,24 +86,29 @@ _**USE BOTH SAVE SLOTS ACTIVELY AND ALTERNATE THEM.**_ IF YOU NEED TO MAKE A "RO
 * **There is an ingame set of tutorials** that can be accessed by using Sprite Channel 8 on your bottom screen.
 * **Time does not pass indoors.** Use this for menu and inventory management. This is true of any indoor area including the Mines.
 * **You can tap various icons on your farm info page** including your head, your animals, your shipped items, etc to view detailed breakdowns.
-* **Save every night.**
+* **Save every night.** Unlike Stardew, you can save at any time!
 * **Get accustomed to the fast forward button** and be shameless about using it.
-* **Do not throw things on the ground.** Throw them in the shipping bin. Throwing things on the ground makes villagers like you less. Even weeds.
-* **You can give multiple gifts per day... but they must be given one at a time.** Even though you can give someone a stack of 50 apples they will only receive the equivalent affection increase of 1 apple. You have to split the stack and mete them out one at a time.
-* **Splitting stacks is a pain.** You have to "tap lightly" with your stylus. Try tapping rapidly with two fingers or tapping at the end of your LMB. Once you have a cabinet or refrigerator from upgrading your house and TV Shopping, splitting stacks becomes much easier.
+* **Do not throw things on the ground.** Throw them in the shipping bin. Throwing things on the ground makes villagers like you less. _Even weeds._
+* **You can give multiple gifts per day... but they must be given one at a time.** Even though you can give someone a stack of 50 apples, _they will only receive the affection increase of 1 apple, wasting the other 49 apples_. You have to split the stack and mete them out one at a time.
+* **Splitting stacks is a pain.** You have to "tap lightly" (read: briefly) with your stylus. Try tapping rapidly with two fingers or tapping at the end of your left mouse button. Once you have a cabinet or refrigerator from upgrading your house and TV Shopping, splitting stacks becomes much easier.
 * **Abuse the Casino's unlocks ASAP.** It will be unlocked automatically after about a week ingame. [Then unlock the rest of the casino sprites](#brown-sprites). Once you've unlocked them, buy medals, play games, abuse the High/Low game. Do this until you can buy the Love Bangle, Truth Bangle and Teleport Stone, which will respectively let you view love points, view your stamina/fatigue, and _**LET YOU TELEPORT ANYWHERE ON THE MAP INSTANTLY**_.
 * **Buildings can collapse and are more likely to do so depending on weak materials.** Animals in a collapsed building WILL die. It is advised to save the day before a typhoon/snowstorm in case something collapses.
 
 # 6) Less important but still good to know info
 * **Buy the rucksack upgrades as soon as you can.** More inventory space is always good.
 * **Start breaking rocks when you see them.** Larger rocks require an upgraded hammer - you can charge your tools up to use them at higher levels. Rocks will give you material stone, which you can use for buildings and upgrades.
-* **Those rocks and sticks you find on your farm can be used as a makeshift fence** to pen in your animals. You can also use the material stone/wood stumps you get from breaking rocks and sticks for this, but unlike rocks and sticks, they will degrade over time. Build a fence around your farm and smaller pens within for your animals to prevent wild dogs from getting at them.
+* **Those rocks and sticks you find on your farm can be used as a makeshift fence** to pen in your animals. You can also use the material stone/wood stumps you get from breaking rocks and sticks for this, but unlike rocks and sticks, they will degrade over time. Build a fence around your farm and smaller pens within for your animals to prevent wild dogs from getting them at night.
 * **Animals do not like being out in bad weather.** This includes your pets.
-* **The touch glove is tedious but it is the best way to raise affection.** Raising affection with animals takes an absurdly long time unless you use the Touch Glove and it is required to unlock a bunch of sprites, so get accustomed to it. Swipe your "stylus" quickly and vigorously. The highest increase is Red heart for petting and at least 7000 LP in the washing minigame, but it's not great for your wrist, so I go for Green in petting and 3000+ points in washing.
-* **You may want to start hiring the Fishing Team right away.** You can only hire one Harvest Sprite team at a time which makes their utility a bit limited - you can have them pet or feed your animals, but not both. The Fishing Team, on the other hand, gives you a constant low-income stream that is very useful early on, as well as other benefits, like unlocking more members of their own team. [See here](#indigo-sprites) for more info on their benefits.
+* **The touch glove is tedious but it is the best way to raise affection.** Raising affection with animals takes an absurdly long time otherwise, and your (non-horse/cat/dog) animals have a limited lifespan. The Touch Glove is also required to unlock a bunch of sprites, so get accustomed to it. Swipe your "stylus" quickly and vigorously. The highest increase is Red heart for petting and at least 7000 in washing, but it's not great for your wrist, so I go for Green in petting and 3000+ points in washing.
+* **Hire the Fishing Team right away.** You can only hire one Harvest Sprite team at a time which makes their utility a bit limited - you can have them pet or feed your animals, but not both. The Fishing Team, on the other hand, catches and ships fish for you, which gives a constant low-income stream that is very useful early on. They also contribute to unlocking more members of their own team (most require a certain amount of fish caught). [See here](#indigo-sprites) for more info on their benefits.
 * **The Mines are a great place to make money.** By that I mean the Mine Entrance, the same screen where Flora and Carter are walking around. Dig around in the dirt until you find jewelry, which can sell for 2000g each. Very important early on.
-* **You can buy energy restoratives from Van, who comes into town every 3rd and 8th day, and sell items to him.** (13th, 18th, 23rd, etc..) Since you only have 100 stamina and this game doesn't have any means to increase that cap, having a stack of Bodigizer XLs in your inventory is extremely helpful - they restore 100 stamina each. And since he can buy items straight from you, sometimes for more than they ship for, you can sell him jewelry from the mine, teleport to the mine, use Bodigizers, mine more jewelry, teleport to him, sell... et cetera. A good way to brute force money early on.
+* **You can buy energy restoratives from Van, who comes into town every 3rd and 8th day.** (13th, 18th, 23rd, etc..) Since you only have 100 stamina and this game doesn't have any means to increase that cap, having a stack of Bodigizer XLs in your inventory is extremely helpful - they restore 100 stamina each.
+* **Van can buy your items.** Van will buy items straight from you, sometimes for more than they ship for. So using the above two tips, you could, say, sell him jewelry from the mine, teleport to the mine, mine more jewelry, use Bodigizer XLs when you run out of stamina, teleport to him, sell, buy more Bodigizer XLs... et cetera. A good way to brute force money early on depending on your patience.
 * **Van sells hats that drastically reduce stamina usage.** He sells a Red Harvest Goddess hat (looks like a visor) for 200,000g that reduces the stamina usage for basic uncharged tool use from 2 to 1, which is super useful! After buying this he sells a Blue Harvest Goddess hat for 500,000g that reduces it to ZERO. Yes, you lose NO stamina for basic uncharged tool use. This is very pricy but invaluable for the later mines.
+
+## Do you want to 100% the game? (don't)
+
+[Look at this section](#15-important-information-for-100ing-the-game) for further tips on early-game tips for long-term optimization. [Look at this section](#a-final-plea-against-the-100) for an argument on why you shouldn't 100%.
 
 # 7) Missables
 **Not all of the game's missables are marked as such.**
@@ -131,11 +136,11 @@ _Get your first Silver tool_
 _Get your first Gold tool_
 </pre></big>
 
-You can upgrade a tool using any metal. It goes Copper->Silver->Gold->Mystrile before getting into the more intense mine stuff. If you were to upgrade your tools straight from default to Mystrile, you would not unlock the prerequisites. So make sure you upgrade at least one tool one-at-a-time to get these achievements. May I suggest the Watering Can? Water in the morning, upgrade by one level, and it should be ready the next morning to do more watering.
+You can upgrade a tool using any metal. It goes Copper->Silver->Gold->Mystrile before getting into the more intense mine stuff. **If you upgrade your tools straight from default to Mystrile, you do not unlock the levels before it.** A Silver upgrade does not unlock the Copper achievement. So make sure you upgrade at least one tool one-at-a-time to get these achievements. May I suggest the Watering Can? Water in the morning, upgrade by one level, and it should be ready the next morning to do more watering.
 
 How do you upgrade your tools in the first place? You'll need to reach that level by using your tools enough (check your progress by tapping your farmer's head on your farm status page) then get an appropriate metal.
 
-You can get these metals by unlocking the first mine (go into the mine when no one is there, use the Teleport Stone to go there first thing in the morning or wait until after 9 PM) and digging around. [More information including all mining drops here,](https://fogu.com/hm6/chan5/mining.php) but in short, dig with your hoe until you find stairs, then once you're at a level you're satisfied with, break rocks with your hammer. At floor 6 or below all the metals should be available in the rocks. Consider getting, in addition to at least one Copper, Silver and Gold, six Mystrile - one for each of your tools.
+You can get these metals by unlocking the first mine (go into the mine when no one is there, use the Teleport Stone to go there first thing in the morning or wait until after 9 PM) and digging around. [More information including all mining drops here,](https://fogu.com/hm6/chan5/mining.php) but in short, dig with your hoe until you find stairs, then once you're at a level you're satisfied with, break rocks with your hammer. At floor 6 or below of the first mine, all the metals should be available in the rocks. Consider getting, in addition to at least one Copper, Silver and Gold, six Mystrile - one for each of your tools.
 
 ## All Of The Mine Achievements Are Technically Missable
 
@@ -150,7 +155,7 @@ Why are they marked as missable? I believe there's something where mines cannot 
 
 * **Mine 1:** Go into the Mine Entrance while Carter and Flora are not present. This can be done very early in the morning or very late at night.
 * **Mine 2:** Reach the bottom of Mine 1 (10 floors) then, again, go into the Mine Entrance while no one's there.
-* **Mine 3:** Upgrade all of your tools to Mystrile (including the Fishing Rod), reach the bottom of Mine 2 (255 floors), obtain the Legendary Sword at the bottom, then enter the Mine Entrance while no one's there.
+* **Mine 3:** Upgrade all of your tools to Mystrile (including the Fishing Rod), then reach the bottom of Mine 2 (255 floors). Obtain the Legendary Sword at the bottom, then enter the Mine Entrance while no one's there. **You cannot get the sword without your tools all being Mystrile.**
 * **Mine 4:** Meet Keira on the 255th floor of the 3rd Mine. You may have to savescum to reach that exact floor. Entering her chamber after defeating all the monsters outside will start her Black Heart Event where she asks you to bring her a curry. **You do not have to finish the event by bringing her curry, just starting it is enough.** Separately, reach the bottom of the 3rd mine (999 floors). Entering the Mine Entrance with no one around after both of these tasks should unlock Mine #4.
 
 ![A screenshot showing four cave entrances.](https://i.imgur.com/UcVeb1z.png)
@@ -192,7 +197,7 @@ _Ship every fish item_
 
 All of these require you to have a Blessed or higher rod, as stated above, which means that you'll have to unlock the 3rd mine before you get married.
 
-Additionally, one of the items for "Ship every fish item", "Catch all 52 fish and items" and "Ship every shippable item", **Bottled Message**, only appears in Spring and requires you to get Leia to Yellow Heart or higher, so **you'll have to do that before you get married.** Leia is a mermaid in Daryll's basement, so you'll have to raise his friendship high before you can meet her (you can easily do this by showing him your cat 200 times).
+Additionally, one of the items for "Ship every fish item" and "Catch all 52 fish and items", **Bottled Message**, only appears in Spring and requires you to get Leia to Yellow Heart or higher, so **you'll have to do that before you get married.** Leia is a mermaid in Daryll's basement, so you'll have to raise his friendship high before you can meet her (you can easily do this by showing him your cat 200 times).
 
 After that, give her a Large Fish every day til she's "Yellow Heart" (she does not have a visible heart indicator, use your Love Bangle, she needs to be 40000+ Love Points). At this point the Bottled Message will appear in the Spring fishing drop pool. You don't need to see the event for Bottled Message to show up - in fact, having one in your inventory is what triggers the event in the first place. (If you do see Leia's yellow heart event, which _is_ an achievement of its own, it's recommended to reload afterwards, because her returning to the ocean will prevent several random events from triggering.)
 
@@ -221,7 +226,7 @@ _Get married to a Mineral Town Boy [GBA]_
 _Get married to Skye_
 </pre></big>
 
-These are not marked as missable, but as one might expect, you can only marry one boy per save. You can't divorce them or anything. So, you'll have to make multiple saves if you want to get all of these!
+These are not marked as missable, but **you can only marry one boy per save**. You can't divorce them or anything. So, you'll have to either reload after the wedding to before your proposal or make copies of your save if you want to get all of these!
 
 The GBA boy one is the biggest pain because they only come around periodically, making them very difficult to raise affection for. Kai is the easiest by far, though, as he comes around every summer and stays for the entire season. See [heart events](#heart-events) for more info on all the boys.
 
@@ -241,7 +246,7 @@ The song records are bugged and seemingly cannot be unlocked if you marry a Mine
 _Celebrate Lumina and Rock's wedding_
 </pre></big>
     
-There are 5 rival marriages that can trigger if you see all 4 of a rival's heart events. They will all only trigger after 4 years on your farm to give you ample time to woo any of the boys. They are also missable by their very nature, because if Gustafa is the love of your life, Nami will never be able to get that Snufkin nookie. There are no rival marriages for GBA boys or Skye.
+There are 5 rival marriages that can trigger if you see all 4 of the rival heart events. They will all only trigger after 4 years on your farm to give you ample time to woo any of the boys. They are also missable by their very nature, because if Gustafa is the love of your life, Nami will never be able to get that Snufkin nookie. There are no rival marriages for GBA boys or Skye.
 
 See [rival marriages](#rival-marriages) if you want more info on advice for getting these and doing so optimally.
 
@@ -261,7 +266,9 @@ _See all 4 of Rick's heart events [GBA]_
 
 Pretty sure Heart Events stop playing once you are married, meaning you'll have to see all of them for all the boys before you marry (or the boys marry off to other girls!) if you want to 100% the game. There are 5 Forget-Me-Not boy heart event achievements and 5 FOMT boy achievements. This is alright for the Forget-Me-Not boys, but somewhat tedious with the GBA boys because, again, it can take three years or more(!) of optimal gifts to get them to Yellow Heart. Check out the [Heart Events](#heart-events) section for more indepth info.
 
-However, 100%ing the game is, again, a wildly foolhardy task... because of the Special Bachelorettes left in from the For Boys version. You cannot marry them (or "best friends" them, they removed that in localization) BUT you can still see their heart events. And there's achievements for that.
+However, 100%ing the game is, again, a wildly foolhardy task... because of the Special Bachelorettes left in from the For Boys version. **You cannot marry them** (or "best friends" them, they removed that in localization) BUT you can **still see their heart events**.
+
+And there's achievements for that.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/338337.png">
 
@@ -272,11 +279,11 @@ _See all 4 of Harvest Goddess' heart events_
     
 There are 4 special Bachelorettes (Harvest Goddess, Witch Princess, Keira, Leia). Leia is the only simple one, and the rest are more like built-in challenges.
 
-The Harvest Goddess requires a bevy of insane completionism tasks to see all of her heart events, such as giving her 500 gifts (one per day), which is over 4 ingame years. She also requires you to ship 10,000 of a single type of fish. And unlock all 9 channels of the Sprite Station, including the guy who requires you to ship 100,000 of a single item produced on your farm.
+**The Harvest Goddess** requires a bevy of insane completionism tasks to see all of her heart events, such as giving her 500 gifts (one per day), which is over 4 ingame years. She also requires you to ship 10,000 of a single type of fish, which will take over 4 years of hiring the Fishing Sprites nonstop. And unlock all 9 channels of the Sprite Station, including the guy who requires you to ship 100,000 of a single item produced on your farm.
 
-The Witch Princess requires you to, among other things, pass out at least 100 times, have killed 50 (!!!) of your animals, and donate a toadstool to the Harvest Festival for at least 5 years in a row.
+**The Witch Princess** requires you to, among other things, pass out at least 100 times, have killed 50 (!!!) of your animals, and donate a toadstool to the Harvest Festival for at least 5 years in a row.
 
-Keira requires you to go to the 255th floor of the 3rd mine every time you want to see her, and like every other love interest, you can only raise her affection with one gift a day. Even assuming optimal gifts (her favorite is Golden Lumber which is insanely expensive, though less of a concern once you've broken the money system), you will have to go to the 255th floor of the mine dozens of times.
+**Keira** requires you to go to the 255th floor of the 3rd mine every time you want to see her, and like every other love interest, you can only raise her affection with one gift a day. Even assuming optimal gifts (her favorite is Golden Lumber which is insanely expensive, though less of a concern once you've broken the money system), you will have to go to the 255th floor of the mine dozens of times.
 
 Don't 100% this damn ass game please. But if you must, check out the [Heart Events](#heart-events) section.
 
@@ -300,6 +307,8 @@ _Watch Nami apologize to Ruby at the Inn *Nami and Gustafa are married*_
 
 Some random events require you to **not be married to a certain person**. As I said before, if Gustafa is married to you, you obviously can't trigger a random event where Nami and Gustafa are married. If you are an idiot and want to 100% the game then you will need to copy your save files. There is also an event that requires you to be married to Marlin - the only one requiring a specific bachelor be married to you.
 
+Also one of the events doesn't trigger if you're married to a Mineral Town boy. For no reason, the event flag is just bugged.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339000.png">
 
 <big><pre>
@@ -307,7 +316,7 @@ Some random events require you to **not be married to a certain person**. As I s
 _Have a meal with Leia and Daryll_
 </pre></big>
 
-Leia is a mermaid living with Daryll in his bathtub. Her Yellow Heart event has her leave the tub and go back to the sea. This seemingly prevents a couple achievements with Leia and Daryll so simply reload after you see her Yellow Heart event occur.
+Leia is a mermaid living with Daryll in his bathtub. Her Yellow Heart event has her leave the tub and go back to the sea. This seemingly prevents a couple achievements with Leia and Daryll that only occur after you marry a bachelor, so simply reload after you see her Yellow Heart event occur.
 
 ## Nina
 
@@ -330,6 +339,8 @@ That should cover all of the missables. Let's talk about the rest of the achieve
 
 # 8) Buying and Buildings-Related Achievements
 
+## Buying
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335091.png">
 
 <big><pre>
@@ -337,7 +348,7 @@ That should cover all of the missables. Let's talk about the rest of the achieve
 _Buy the basket_
 </pre></big>
 
-The basket costs 5000g at the Supermarket (use the phone in your house). You can throw items into it and then dump it into the shipping bin, but since items stack and there's shipping bins throughout your farm, you're probably never going to use it much. That said, it's the only way to ship cooked items to fill out your shipping list (you have to throw them into the basket and then empty the basket into the bin). You can also unlock a sprite by tossing an item in.
+**The basket costs 5000g at the Supermarket** (use the phone in your house). You can throw items into it and then dump it into the shipping bin, but since items stack and there's shipping bins throughout your farm, you're probably never going to use it much. That said, it's the only way to ship cooked items to fill out your shipping list (you have to throw them into the basket and then empty the basket into the bin). You can also unlock a sprite by tossing an item in.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335092.png">
 
@@ -353,7 +364,7 @@ _Buy the Medium Rucksack_
 _Buy the Large Rucksack_
 </pre></big>
 
-The Rucksack upgrades are very simple. Buy them from the Supermarket. The Large rucksack upgrades after you buy the Medium rucksack. Buy these ASAP as more inventory space is always welcome.
+The Rucksack upgrades are very simple. **Buy them from the Supermarket.** The Large rucksack upgrades after you buy the Medium rucksack. Buy these ASAP as more inventory space is always welcome.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337425.png">
 
@@ -362,7 +373,7 @@ The Rucksack upgrades are very simple. Buy them from the Supermarket. The Large 
 _Buy all the furniture_
 </pre></big>
 
-In order to do this, you'll have to buy everything from the TV Shopping Catalogue (sprite channel 2, unlocked by buying items from the Supermarket for at least 10 separate days, doesn't have to be consecutive). You will need to upgrade your house fully for this. You will also need to buy the TV and DVD Player from Van.
+In order to do this, you'll have to **buy everything from the TV Shopping Catalogue** (sprite channel 2, unlocked by buying items from the Supermarket for at least 10 separate days, doesn't have to be consecutive). You will need to upgrade your house fully for this. **You will also need to buy the TV and DVD Player from Van.**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337426.png">
 
@@ -373,17 +384,25 @@ _Buy all the outfits [Except Bamboo forest]_
 
 Outfits, bought from May's Tailoring via the phone in your house, are unlocked according to your Farm Degree. Because the RA dev is merciful, you only have to worry about getting to Farm Chief (20,000 points) which unlocks all but one outfit.
 
-What the hell is the Farm Degree? Well, when you tap your head on the bottom screen status display, you'll see a title. It probably says something like "Apprentice level 5" or "Learner level 2". This title is determined by how many Farm Degree points you have. This is an invisible score, though when you're playing the game on Retroachievements, you can see your Farm Points by [going to the RA game page](https://retroachievements.org/game/12198) and scrolling down to the "Recent Players" section.
+**What the hell is the Farm Degree?** Well, when you tap your head on the bottom screen status display, you'll see a title, e.g. "Apprentice level 2". This title is determined by how many Farm Degree points you have. This is an invisible score, though Retroachievements keeps track of it in its Rich Presence, so when you're playing the game with RA enabled, you can see your points by [going to the RA game page](https://retroachievements.org/game/12198) and scrolling down to the "Recent Players" section.
 
-You can see the list of Farm Degrees and how to increase your points [by clicking here](https://fogu.com/hm6/chan1/farmdegree.php) and the list of outfits [by clicking here](https://fogu.com/hm6/forgirl_house.php).
+See the list of Farm Degree titles and how to increase your points [by clicking here](https://fogu.com/hm6/chan1/farmdegree.php) and the list of outfits [by clicking here](https://fogu.com/hm6/forgirl_house.php).
 
-As outlined in the first link, your Farm Degree goes up over time from various tasks. Everything from getting pregnant to making Spa Boiled Eggs contributes. **I ultimately wouldn't worry too much about this until you've done everything else you want to unlock in the game,** since it's something that increases passively and I had no problem getting it through normal play while unlocking other things.
+As outlined in the first link, your Farm Degree goes up over time from various tasks. Everything from getting pregnant to making Spa Boiled Eggs contributes. **Don't worry about this until you've done everything else you want to unlock in the game,** since it's something that increases passively and I had no problem getting it through normal play while unlocking other things.
 
 That said, some of the ways you can spam points if you find yourself coming up short:
 
-* Throwing an item into a Maker machine, INCLUDING THE CANNERY - you can throw just about anything in there including Weeds and Stumps! It seems to only count stacks as 1 point, so you'd have to mete the stack out and put items in one by one if you're desperate for points. Otherwise, throwing your daily garbage in there is a good way to get points here and there.
-* Using the bathroom in your house (Ushi no Tane says this but I don't know if they mean the toilet or the bath...)
-* Every time you buy an item, such as from a Valley shop or the Telephone shop - you can probably get a bunch of points just by buying 1 Flour from Karen over and over with the turbo button.
+* **Throwing an item into a Maker machine, INCLUDING THE CANNERY** - you can throw just about anything in there including Weeds and Stumps! It seems to only count stacks as 1 point, so you'd have to mete the stack out and put items in one by one if you're desperate for points. Otherwise, throwing your daily garbage in there is a good way to get points here and there.
+* **Using the bathroom in your house** (Ushi no Tane says this but I don't know if they mean the toilet or the bath...?)
+* **You get a point every time you buy an item**, such as from a Valley shop or the Telephone shop - you can probably get a bunch of points just by buying 1 Flour from Karen over and over with the turbo button.
+
+## Building
+
+**You need to buy the Table from the TV Shopping Network before Gotz will let you upgrade your house.**
+
+Another reminder that buildings can collapse depending on the material you use, but if you want the achievements and nothing else, it doesn't really matter if you build your bath room out of fodder.
+
+Material Stone is good if you want things to almost never collapse, but it can be expensive early on. Lumber is a good compromise if you want animals as soon as possible (good strategy to start raising their affection early) but make sure you upgrade it eventually... or simply save every night and reload if Takakura tells you your barn collapsed the next morning!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337427.png">
 
@@ -392,7 +411,7 @@ That said, some of the ways you can spam points if you find yourself coming up s
 _Build a bath room in your house_
 </pre></big>
 
-You have to upgrade your house to the 2nd level before you can get this. The Bath Room reduces a little bit of fatigue and stamina and passes a bit of time, that's it. It's like an indoor hot spring.
+**You have to upgrade your house to the 2nd level before you can get this.** Gotz builds it for you. The Bath Room reduces a little bit of fatigue and stamina and passes a bit of time, that's it. It's like an indoor hot spring.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337428.png">
 
@@ -401,7 +420,7 @@ You have to upgrade your house to the 2nd level before you can get this. The Bat
 _Build a toilet room in your house_
 </pre></big>
 
-The Toilet Room is just like the bath room but takes less time and restores less, and also raises the question of where your farmer was using the bathroom before this. If you're wondering why they're separate, it's way more common to take baths as a leisure thing in Japanese culture, so I guess a room for baths separate from your toilet isn't that weird.
+**You have to upgrade your house to the 2nd level before you can get this.** The Toilet Room is just like the bath room but takes less time and restores less, and also raises the question of where your farmer was using the bathroom before this. If you're wondering why they're separate, it's way more common to take baths as a leisure thing in Japanese culture, so I guess a room for baths separate from your toilet isn't that weird.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337424.png">
 
@@ -412,8 +431,6 @@ _Fully expand your house_
 
 You don't have to buy the Bath Room and Toilet Room for this, just get both of the House Upgrades. They'll cost a lot of money unless you get the Stone yourself. Consider mining as much stone as you can then buying the remainder if you're having trouble making up the difference.
 
-You need to buy the Table from the TV Shopping Network before Gotz will let you upgrade your house.
-
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337435.png">
 
 <big><pre>
@@ -421,7 +438,9 @@ You need to buy the Table from the TV Shopping Network before Gotz will let you 
 _Build all three levels of the basement_
 </pre></big>
 
-The Basements are extremely expensive but very worth it. Using **Suns** from the 3rd Mine (Gotz gives you one for free when each basement is built, too), you can control the climate and plant crops of a certain season there no matter what season it is outside. Underground Greenhouse, basically. While it's tempting to build these out of Lumber, if one Basement collapses then all the Basements below it will collapse, so you should probably use Material Stone. Combined with the Maker Machine, this is a good way to level up crops and break the money system.
+The Basements are extremely expensive but very worth it. Using **Suns** from the 3rd Mine (Gotz gives you one for free when each basement is built), you can control the climate and plant crops of a certain season there no matter what season it is outside. Underground Greenhouse, basically.
+
+While it's tempting to build these out of Lumber, if one Basement collapses then all the Basements below it will collapse, so consider Material Stone. Combined with the Maker Machine, this is a good way to level up crops and break the money system.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337436.png">
 
@@ -437,7 +456,7 @@ _Build a bird shed_
 _Build an animal shed_
 </pre></big>
 
-Both of these are what they say on the tin. Even though animal goods are relatively pointless as far as getting you money in the long run, it's good to get them built early so you can start raising animal affection to win festivals. Ideally, build them out of Material Stone even though it's expensive, because if the buildings collapse in bad weather, the animals inside _will_ die.
+Both of these are what they say on the tin. Even though animal goods are relatively pointless as far as getting you money in the long run, it's good to get them built early so you can start raising animal affection to win festivals. If the buildings collapse in bad weather, the animals inside _will_ die, but as aforementioned, you can reload your save until they don't.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337441.png">
 
@@ -455,7 +474,7 @@ The Duck Pond is a prerequisite for owning Ducks. Consider building it wherever 
 _Build a fodder silo_
 </pre></big>
 
-Building a Fodder silo means that, at least until you reach 999 Fodder, any Grass you cut on your farm will go into that fodder silo rather than your inventory. This means you can pull it out of the fodder storage in the barn, as well. Saves you a few inventory slots.
+Building a Fodder silo means that, at least until you reach 999 Fodder, any Grass you cut on your farm will go into that fodder silo rather than your inventory. This also allows you to pull fodder out of the dispenser in the barn.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337440.png">
 
@@ -473,7 +492,7 @@ The storage sheds for Lumber, Stone and Gold Lumber are the same as the fodder s
 _Build a maker shed_
 </pre></big>
 
-The Maker Shed is only available after you upgrade your house at least once and own at least 1 poultry barn and 1 livestock barn. Though expensive, it's a great investment, largely because of the Seed Maker that allows you to level up your crops. You will have to get the Makers made by the Blacksmith, though.
+**The Maker Shed is only available after you upgrade your house at least once and own at least 1 poultry barn and 1 livestock barn.** Though expensive, it's a great investment, largely because of the Seed Maker that allows you to level up your crops. You will have to get the Makers made by the Blacksmith, though.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337443.png">
 
@@ -502,7 +521,9 @@ _Build the cottage on the desert island_
 
 You will need 900 million gold (900,000,000g) for starters. After making this amount of money (and not falling below that), Thomas will come to your door the next 1st of the month and be like, hey idiot, wanna buy an island? Then you can get Gotz to build a cottage there, which will cost anywhere from 1 million to 300 million depending on which material you'd like. Travel to the island using the boat on the beach.
 
-How do you make this utterly stupid and astronomical amount of money? Seed upgrades. [This section of the guide](#pluto-strategy-1-the-yams) outlines pretty well how to make big money by upgrading Yams and exploiting the waterfall field/your basements, but basically, plant multiple bags of crops on top of each other to level them up, then put the leveled-up produce into the Seed Maker in your Maker Shed to make Level 2 seeds. Then plant multiple to get Level 3 produce, etc. Yams around level 30-35 should completely trivialize this. You can put them in the Cannery or sell them to Van for even more money.
+The cottage is truly, hilariously barebones, so feel free to build it out of fodder if you want.
+
+How do you make this utterly stupid and astronomical amount of money? Seed upgrades. [This section of the guide](#pluto-strategy-1-the-yams) outlines pretty well how to make big money by upgrading Yams and exploiting the waterfall field/your basements, but basically, plant multiple bags of crops on top of each other to level them up, then put the leveled-up produce into the Seed Maker in your Maker Shed to make Level 2 seeds. Then plant multiple to get Level 3 produce and make Level 3 seeds, etc. Yams around level 30-35 should completely trivialize this. You can put them in the Cannery or sell them to Van for even more money.
 
 # 9) Tools and Mining-Related Achievements
 
@@ -513,7 +534,7 @@ How do you make this utterly stupid and astronomical amount of money? Seed upgra
 _Get the fishing rod_
 </pre></big>
 
-Visit Galen's home between 12 and 2 PM on a Saturday to receive this event. Make sure ALL of your rucksack spaces are empty. Even the Accessory slot. He's the house in the bottom right corner of the map in the middle of the spiral.
+Visit Galen's home between 12 and 2 PM on a Saturday to receive this event. **Make sure ALL of your rucksack spaces are empty. Even the Accessory slot.** He's the house in the bottom right corner of the map in the middle of the spiral.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/335097.png">
 
@@ -533,6 +554,8 @@ _Upgrade all your tools to the Mystrile tier_
 
 Upgrade all your tools. Make sure you upgrade at least one through Copper-Silver-Gold for the missables. If you're having trouble getting certain tools high enough (like the Sickle or Fishing Rod), you can go inside and stare at a wall and use the tool over and over, then drink a Bodigizer XL (if you have enough money) and do it again. Leveling your Hoe, Hammer and Watering Can should be simple through regular play and the Fishing Rod is probably the most tedious.
 
+If you're 100%ing you can multitask tool grinding with [passing out 100 times for Witch Princess](#witch-princess-strategies). Just make sure you pass out inside your farmhouse or else you'll lose money.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337423.png">
 
 <big><pre>
@@ -540,11 +563,15 @@ Upgrade all your tools. Make sure you upgrade at least one through Copper-Silver
 _Get the legendary sword from the second mine_
 </pre></big>
 
+**You need all tools upgraded to Mystrile in order to get the sword, including the Fishing Rod.**
+
 For info on descending the mines, [see this guide by UnT](https://fogu.com/hm6/chan5/mine_descent.php) or scroll down to "Mine Strategies". TLDR: bring Bodigizer XLs (bought from Van on the 3rd and 8th) and be prepared to savescum.
 
-Once your tools are **all fully upgraded to Mystrile including the Fishing Rod**, you can set about getting to the bottom of the Second Mine. That mine is unlocked after you reach the bottom of the First Mine and, again, go into the Mine Entrance while Carter and Flora aren't there (so very early in the morning or very late at night). You can unlock the Second Mine before fully upgrading your tools but you can't get the sword at the bottom of the Second Mine without doing so.
+The second mine is unlocked after you reach the bottom of the first mine and go into the Mine Entrance while Carter and Flora aren't there (so very early in the morning or very late at night).
 
-At the very bottom of the second mine (floor 255), clear all of the enemies, and then the rock blocking the exit should disappear. You can now get the Sword. It takes a lot of stamina but oh my god, it's a sword! It'll do a lot of damage to enemies and it can be used to destroy the big rocks surrounding the cave behind the waterfall to the left of Carter's tent, which hides a secret field that makes crops grow super fast. **You have to press the A button next to these rocks with the sword equipped, just swinging it like a tool will not work.**
+At the very bottom of the second mine (floor 255), clear all of the enemies. The rock blocking the exit should disappear. If all of your tools are properly upgraded to Mystrile, you can now get the Sword. It takes a lot of stamina but by god, it's a sword! It'll do a lot of damage to enemies and it can be used to destroy the big rocks surrounding the cave behind the waterfall to the left of Carter's tent, which hides a secret field that makes crops grow super fast. **You have to press the A button next to these rocks with the sword equipped, just swinging it like a tool will not work.**
+
+Getting the sword will also unlock the 3rd mine.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337255.png">
 
@@ -564,9 +591,9 @@ Read [this guide on cursed tool locations](https://fogu.com/hm6/chan2/alltools.p
 _Find all the cursed tools in the 3rd Mine_
 </pre></big>
 
-Pretty simple... on paper. In practice, you can spend 20+ minutes savescumming for a single tool even when they're supposed to be on that floor. I spread it out by only getting one or two tools per ingame day and doing other things at the same time. You can also get duplicates, supposedly. I was lucky and did not encounter any duplicates.
+Pretty simple... on paper. In practice, you can spend 20+ minutes savescumming for a single tool even when they're supposed to be on that floor. I spread it out by only getting one or two tools per ingame day and doing other things at the same time.
 
-That said, once you find an item in the ground, if it's not the one you want, you can reload from a save on the same floor and dig it again until you get the one you want.
+Duplicates exist, and that is why we save on a floor before digging up the tool. Once you find an item in the ground, if it's not the one you want, you can reload from a save on the same floor and dig again to get another one.
 
 Consider multitasking this with Keira's heart events (she's on the 255th floor of the 3rd mine, give her Gold Lumber or - more cheaply but less affection - the seasonal Suns from the mines) if you're 100%ing.
 
@@ -577,7 +604,7 @@ Consider multitasking this with Keira's heart events (she's on the 255th floor o
 _Bless your first cursed tool_
 </pre></big>
 
-You will need 100,000g to bless a cursed tool - equip it and call the Church on your phone (make sure he's open first before you equip it lol). Consider putting this off until you're making money more reliably. I would definitely also prioritize blessing the Watering Can and the Hammer. The Hammer, once blessed, can break all of the big rocks by Carter's minesite and the first Hot Spring, which gives a lot of Material Stone.
+You will need 100,000g to bless a cursed tool - equip it and call the Church on your phone (make sure he's open first before you equip it lol, he's open 12-4 pm and closed weekends). Consider putting this off until you're making money more reliably. I would definitely also prioritize blessing the Watering Can and the Hammer. The Hammer, once blessed, can break all of the big rocks by Carter's minesite and the first Hot Spring, which gives a lot of Material Stone.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337257.png">
 
@@ -595,14 +622,16 @@ Simple. Once you've found all the cursed tools, bless them. This will cost a tot
 _Upgrade your axe to the Mythic tier_
 </pre></big>
 
-The Mythic tier is the next (and last) tier after Blessed and there is an achievement for each Mythic tool upgrade. Mythic Stone will appear in the mine **only after all of your tools are blessed. It will not appear before that.** I highly recommend prioritizing the Watering Can.
+The Mythic tier is the next (and last) tier after Blessed and there is an achievement for each Mythic tool upgrade. Mythic Stone will appear in the mine **only after all of your tools are blessed. It will not appear before that.** I highly recommend prioritizing the Watering Can. UnT has a [list of the effects of all fully upgraded tools](https://fogu.com/hm6/chan2/index.php).
 
 Mythic Stone appears on the 3rd mine thus: From floor 0 to 255, **every floor that ends in 0**. From floor 255 to 999, **every floor that ends in 5**.
-10, 20, 40, 130, 240, 265, 355, 595... etc.
+10, 20, 40, 130, 240, 255, 265, 355, 595... etc.
 
 Unfortunately, Mythic Stone is not at all guaranteed to show up on a certain floor, so you may consider saving before going down to a floor with one on it (e.g. save on floor 29 then go down to floor 30, then reload if you don't get any). It shows up when you break rocks instead of tilling dirt. You also need one for your shipped items list.
 
-**There is no achievement for unlocking all of the Mythic tools, only one for each tool** meaning that if you want to avoid the RNG bullshit on this one, once you get a single Mythic Stone you can just use it to upgrade a tool, reload once you get the achievement, upgrade a different tool, etc. But if you're 100%ing you'll be in the mines for a while anyway.
+**There is no achievement for unlocking all of the Mythic tools, only one for each tool** - meaning that if you want to avoid the RNG bullshit on this one, **once you get a single Mythic Stone you can just use it to upgrade all your tools**. Reload once you get the achievement, upgrade a different tool, etc.
+
+100% tip: If you're trying to 100% the game, the floor Keira is on is a valid Mythic Stone floor, so consider whacking stones after you give her a gift for the day.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337450.png">
 
@@ -627,9 +656,9 @@ _Bless all the ring, shoe and hats cursed accessories_
 
 These three are not dissimilar to the cursed tools in the mine. You'll have to find the accessories through savescumming to reach certain floors (and they're not a guaranteed spawn - so you can save on the floor right before, go down, reload if it doesn't spawn, go down again, etc). More info on the floors [here](https://fogu.com/hm6/chan2/curseditems.php). Blessing each accessory will once again cost 100,000g.
 
-There are ten Accessories in total to find: Friend Broach, Goddess Broach, Kappa Broach, Witch Earrings, Kappa Earrings, Goddess Earrings, Kappa Hat, Goddess Hat, Time Ring, and Speed Boots. Some of them are incredibly useful!
+There are ten Accessories in total to find: Friend Broach, Goddess Broach, Kappa Broach, Witch Earrings, Kappa Earrings, Goddess Earrings, Kappa Hat, Goddess Hat, Time Ring, and Speed Boots. Some of them are incredibly useful, especially the Goddess Earrings and Witch Earrings.
 
-Once you do find an item in the ground by digging, you can reload to a point before digging there until you get what you want. [See here](https://fogu.com/hm6/chan2/cursedtrick.php) for more details on optimal savescumming.
+Just like the tools, there are duplicates, so use your other slot to save on the actual floor. Once you do find an item in the ground by digging, you can reload that save and dig again until you get what you want. [See here](https://fogu.com/hm6/chan2/cursedtrick.php) for more details on optimal savescumming.
 
 Consider multitasking this with Keira's heart events (she's on the 255th floor of the 3rd mine, give her Gold Lumber or - more cheaply but less affection - the seasonal Suns from the mines) if you're 100%ing.
 
@@ -653,7 +682,7 @@ You will need to kill at least one of each of these:
 * Dark Cow
 * Dark Hero
 
-The spawn locations for these depend on where you are (with some of the harder monsters not spawning in the earlier mines), but all should be found in the 4th mine. [See here](https://fogu.com/hm6/chan5/mining.php) for more information. You should find all of them except Dark Hero as a matter of traversing the mines normally (they show up on floors ending in 000, so 1000, 22000, etc, so hard to find on accident). If you intend to 100%, you will find multiple Dark Heroes on the bottom floor of the 65535th mine.
+The spawn locations for these depend on where you are (with some of the harder monsters not spawning in the earlier mines), but all should be found in the 4th mine. [See here](https://fogu.com/hm6/chan5/mining.php) for more information. You should find all of them except Dark Hero as a matter of traversing the mines normally (Dark Hero shows up on floors ending in 000, so 1000, 22000, etc, so hard to find on accident). If you intend to 100%, you will find multiple Dark Heroes on the bottom floor of the 65535th mine.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337445.png">
 
@@ -676,7 +705,9 @@ _Unlock the 3rd mine_
 _Unlock the 4th mine_
 </pre></big>
 
-Each of these are quite simple. You have to enter the mine entrance WHILE IT IS EMPTY (so, Carter and Flora aren't there - a good way to accomplish this is to use the Teleport Stone to go there right at 6 in the morning) once you've reached the bottom of the prior mine - floors 10, 255, 999 respectively. Carter will ask you to break out the wall and unlock the next mine. You will get a notification from Guts/The Goddess once you reach the bottom of each mine. **Make sure you unlock all 4 mines before you get married** because for some reason they won't unlock after that.
+**Make sure you unlock all 4 mines before you get married** because for some reason they won't unlock after that.
+
+Each of these are quite simple. You have to enter the mine entrance WHILE IT IS EMPTY (so, Carter and Flora aren't there - a good way to accomplish this is to use the Teleport Stone to go there right at 6 in the morning) once you've reached the bottom of the prior mine - floors 10, 255, 999 respectively. Carter will ask you to break out the wall and unlock the next mine. You will get a notification from Guts/The Goddess once you reach the bottom of each mine.
 
 For tips on navigating the mine see below.
 
@@ -687,13 +718,13 @@ For tips on navigating the mine see below.
 _Reach the bottom of the 4th mine_
 </pre></big>
 
-You do not have to do this before getting married - you only have to worry about _unlocking_ the 4th Mine before your marriage, not completing it.
+**You do not have to do this before getting married** - you only have to worry about _unlocking_ the 4th Mine before your marriage, not completing it.
 
 [Here's a guide from UnT on descending the mines.](https://fogu.com/hm6/chan5/mine_descent.php) There is no practical reward for doing this aside from the Goddess clapping for you and, of course, this achievement.
 
-See below for mine strats.
+See below for my own mine strats.
 
-Consider trying to get the Wonderful Stones while you're down there. Also consider killing the Dark Hero (available on floors ending in 000, so 1000, 34000, etc...) for your "Kill all the mine creatures" achievement. There are also some Dark Heroes on floor 65535.
+Consider trying to get the Wonderful Stones while you're down there. Also consider killing the Dark Hero (available on floors ending in 000, so 1000, 34000, etc...) for your "Kill all the mine creatures" achievement. There are some Dark Heroes on floor 65535.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/337448.png">
 
@@ -706,7 +737,7 @@ _Find all the wonderful stones in the 4th mine and ask for the Goddess Gift_
 
 You'll need to find these stones in the 4th mine. There are 9 colors and they spawn on floors ending in 10, 20, 30, 40, 50, 60, 70, 80, and 90. You can only hold one of each stone at a time. The 9 stones can also potentially spawn in the rocks on the 65535th floor as well but you are not guaranteed to get all of them (I got like 5).
 
-Save before you get the last stone - she gives you 3 options out of 9 possible answers, so you can reload if you don't like her choices. If you're 100%ing this game, I highly recommend selecting "Give me an item" to get the Harvest Goddess's Gift because it is required for your shipping list achievement. The rest of the wishes kind of suck anyway.
+**Save before you get the last stone** - she gives you 3 options out of 9 possible answers, so you can reload if you don't like her choices. **If you're 100%ing this game, I highly recommend selecting "Give me an item" to get the Harvest Goddess's Gift because it is required for your shipping list achievement**. The rest of the wishes kind of suck anyway.
 
 The stones themselves are NOT required to fill out your shipping list, only the Harvest Goddess's Gift you get from collecting them all.
 
@@ -714,9 +745,9 @@ The stones themselves are NOT required to fill out your shipping list, only the 
 
 The basic mine navigation is this: dig around until you find stairs, or until you find a hole. Stairs will take you down 1 floor. Holes will take you down a random number of floors depending on the mine you are in, ranging from 1 floor for the first mine to **up to 300** for the fourth mine and you will lose stamina proportionate to the amount of floors you fall.
 
-You will only lose enough stamina to knock you down to zero, meaning if you have 2 stamina and you fall down a hole that takes you down 300 floors, you'll only lose 2 stamina. At 0 stamina you will start losing fatigue instead, so be careful you don't fall down a hole then immediately fall down another, knocking you to 0 stamina and 100 fatigue and killing you instantly! Immediately pull up a stamina restorative after falling down a deep enough hole, even if enemies are harassing you - as long as the number of the item you're holding goes down, you've successfully consumed that restorative, even if the animation is interrupted.
+**You will only lose enough stamina to knock you down to zero,** meaning if you have 2 stamina and you fall down a hole that takes you down 300 floors, you'll only lose 2 stamina. **At 0 stamina you will start losing fatigue instead,** so be careful you don't fall down a hole then immediately fall down another, knocking you to 0 stamina and 100 fatigue and killing you instantly! **Immediately pull up a stamina restorative after falling down a deep enough hole**, even if enemies are harassing you - as long as the number of the item you're holding goes down, you've successfully consumed that restorative, even if the animation is interrupted.
 
-Even though time does not pass on a mine floor, **a small amount of time will pass going down a floor**. If you're going down enough floors, this can add up into hours. For the 4th mine you'll want to make sure you start early in the day.
+Even though time does not pass on a mine floor, **a small amount of time will pass going down a floor**. If you're going down enough floors, this can add up into hours. For the 4th mine you'll want to make sure you start as early as possible in the day.
 
 ### Mine Essentials
 
@@ -732,23 +763,23 @@ The Harvest Goddess Hat is the real important thing here, an item that reduces S
 
 You can buy the Red Goddess hat (low effect) from Van's shop for 200k, which will unlock him selling the Blue hat (medium effect) for 500k. The Gray hat (cursed) appears in the third mine and can be blessed to become the Green hat (high effect).
 
-These items lower the amount of stamina you lose for using your tools. For default non-charged tool use (e.g. breaking rocks and tilling dirt in the mine), the Red hat will reduce your stamina decrease from the default 2 to 1 and the Blue hat will reduce it to **zero**. The hats also reduce the amount of damage you take from enemies in the mine - the Blue hat and above will reduce damage from most enemies to zero! You can do the first 3 mines with the Red hat if you want, but the blue hat is a must-have for the 4th mine.
+These items lower the amount of stamina you lose for using your tools. For default non-charged tool use (e.g. breaking rocks and tilling dirt in the mine), the Red hat will reduce your stamina decrease from the default 2 to 1 and the Blue hat will reduce it to **zero**. The hats also reduce the amount of damage you take from enemies in the mine - the Blue hat will reduce damage from most enemies to zero! You can do the first 3 mines with the Red hat if you want, **but the blue hat is a must-have for the 4th mine.**
 
-I cannot believe I am saying this but **don't equip the green hat for mining** even if you have it. It'll cut the stamina loss for other things, but for the basic non-charged use of your tools, it once again is up to 1 point of stamina instead of 0. Why? Um... probably something to do with bad math. But the blue hat is more efficient. MAKES SENSE
+I cannot believe I am saying this but **don't equip the green hat for mining** over the blue hat. It'll cut the stamina loss for other things, but for the basic non-charged use of your tools, it once again is up to 1 point of stamina instead of 0. Why? Um... probably something to do with bad math. But the blue hat is more efficient. MAKES SENSE
 
-You basically want to equip the Blue hat, run around until you fall into a hole ignoring enemies, immediately chug a Bodigizer XL, then do it again. If you can't find a hole, dig until you find a staircase, then try again.
+**In short: for the 4th mine you basically want to equip the Blue hat, run around until you fall into a hole ignoring enemies, immediately chug a Bodigizer XL, then do it again.** If you can't find a hole, dig until you find a staircase, then try again.
 
-Save. A lot. In both slots. Even if you're doing well, it's possible for a floor to glitch and there not to be a viable way down. Also the aforementioned getting knocked into one hole after another.
+**Save. A lot.** In both slots. Even if you're doing well, it's possible for a floor to glitch and there not to be a viable way down. Also the aforementioned getting knocked into one hole after another.
 
 ### Stamina Restoratives
 
 How much Bodigizer XL you need depends on which Mine you're on. Mine 1 is trivial. Mine 2 and 3 you should need <30 Bodigizer XLs depending on how much you stop to dig. Mine 4 I brought a dozen stacks of 99 (so roughly 1200 of them), but that was overcautious and I needed less than half that - it took only 66 Bodigizer XLs to carve through my first 10,000 floors. Still, if you've got a lot of money, why not bring more than you need, y'know?
 
-If you're just trying to reach the bottom of a mine, an easy way to make sure your stamina never runs out is to actually keep the stack of Bodigizer XLs in your hands while you're going from hole to hole, immediately drinking one after each fall.
+**If you're just trying to reach the bottom of a mine, an easy way to make sure your stamina never runs out is to actually keep the stack of Bodigizer XLs in your hands** while you're going from hole to hole, immediately drinking one after each fall.
 
-The Goddess Hats may prevent stamina loss but not fatigue loss so occasionally check the Truth Bangle to see if you've accumulated some Fatigue from running out of stamina and getting pecked at by birds or something. **This is why some kind of fatigue restorative is important.** I like the White Grasses that grow in Winter for this, but the Black Grasses that you can dig up in the mine will work too. Bodigizer XL restores 1 Fatigue, but obviously that's not much.
+The Goddess Hats may prevent stamina loss, _but they do not prevent fatigue loss_. Occasionally check the Truth Bangle to see if you've accumulated some Fatigue from running out of stamina and getting pecked at by birds or something. **This is why some kind of fatigue restorative is important.** I like the White Grasses that grow in Winter for this, but the Black Grasses that you can dig up in the mine will work too. (The Black Grass description lies, they only heal 5 stamina and 5 fatigue!) Bodigizer XL restores 1 Fatigue, but obviously that's not much.
 
-You don't *need* the Sword. It'll use up a little stamina even with a Goddess Hat on. But it can be nice for clearing large groups of enemies or taking out beefier ones.
+You don't _need_ the Sword. It'll use up a little stamina even with a Goddess Hat on. But it can be nice for clearing large groups of enemies or taking out beefier ones.
 
 If you're trying for a certain floor, e.g. to find a Cursed Tool or accessory, I suggest this strategy:
 
@@ -759,7 +790,7 @@ If you're trying for a certain floor, e.g. to find a Cursed Tool or accessory, I
 * Go in the hole to see if it gets you close to the floor you're aiming to. Say I'm on floor 30 and I want to reach Floor 89. I reload until the hole gets me to something like Floor 83.
 * Save on that floor then dig around until you find stairs and ascend floors one-by-one, saving as you go.
 * Save right before your floor of choice when you've uncovered the stairs down.
-* Dig around on your floor of choice. If the item you're looking for does not spawn, reload to the floor just before it and go down the stairs again.
+* Dig around on your floor of choice. If an item does not spawn, reload to the floor just before it and go down the stairs again.
 
 # 10) Sprite-Related Achievements
 
