@@ -740,3 +740,97 @@ Try to stay in the lower part and aim at the tentacles or the jellyfishes as bes
 
 > [!TIP]
 > You don't need to keep L2 pressed while guiding the torpedo, but if you fill like you may fail the challenge because the achievement saw you weren't pressing L2 when taking back control of Kao, you can just keep L2 pressed for the rest of the fight. L2 doesn't do anything while guiding the torpedo anyway.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375803.png">
+
+<big><pre>
+[Journey With a Pelican That Pelican't (5)](https://retroachievements.org/achievement/332971)
+_Clear Trip to Island_
+</pre></big>
+
+`PROGRESSION`
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375804.png">
+
+<big><pre>
+[Rather be Pearl Searching Than Bird Watching (5)](https://retroachievements.org/achievement/332972)
+_Collect all ducats, crystals, and stars in Trip to Island (pause or clear the stage to trigger)_
+</pre></big>
+
+[Video Guide](https://www.youtube.com/watch?v=lry6clwxRho)
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375805.png">
+
+<big><pre>
+[Burning Desire to Fly Outta Here (5)](https://retroachievements.org/achievement/332973)
+_[Trip to Island] From the last checkpoint, clear the volcano climb section without taking damage_
+</pre></big>
+
+[Video Guide](https://www.youtube.com/watch?v=cYooXR7962g)
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375806.png">
+
+<big><pre>
+[Fishing and Flying for Floating Fish (5)](https://retroachievements.org/achievement/332974)
+_Clear Treasure Island_
+</pre></big>
+
+`PROGRESSION`
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375807.png">
+
+<big><pre>
+[No Long John Silver Lining Here (5)](https://retroachievements.org/achievement/332975)
+_Collect all ducats, crystals, and stars in Treasure Island (pause or clear the stage to trigger)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375808.png">
+
+<big><pre>
+[A Cannon at the Firing Squad (10)](https://retroachievements.org/achievement/332976)
+_[Treasure Island] From the last checkpoint, clear the stage without taking damage or pressing R2_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375809.png">
+
+<big><pre>
+[Sparking Security of the Pirates (5)](https://retroachievements.org/achievement/332977)
+_Clear The Volcano_
+</pre></big>
+
+`PROGRESSION`
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375810.png">
+
+<big><pre>
+[Taking More Than Indiana at Palawan (5)](https://retroachievements.org/achievement/332978)
+_Collect all ducats, crystals, and stars in The Volcano (pause or clear the stage to trigger)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375811.png">
+
+<big><pre>
+[Melting Your Heart With Melted Loot (5)](https://retroachievements.org/achievement/332979)
+_[The Volcano] Collect all the chests at the end of the stage while only pressing the X button 20 times_
+</pre></big>
+
+`MISSABLE`
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375812.png">
+
+<big><pre>
+[Captain With a 3.14159 Rate (10)](https://retroachievements.org/achievement/332980)
+_Defeat the Pirate Captain in Pirate's Bay_
+</pre></big>
+
+`PROGRESSION`
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375813.png">
+
+<big><pre>
+[More Spins Than the Super Macho Man (10)](https://retroachievements.org/achievement/332981)
+_[Pirate's Bay]  Defeat the Pirate Captain without taking damage_
+</pre></big>
