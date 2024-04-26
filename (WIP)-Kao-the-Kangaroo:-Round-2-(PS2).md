@@ -6,7 +6,7 @@
 * **Estimated Difficulty**: 4/10
 * **Approximate Time for Mastery**: 10h+
 * **Minimum Playthroughs for Mastery**: 1
-* **Missable Achievements**: 0
+* **Missable Achievements**: 7
 * **Difficulty Specific Achievements**: 0
 * **Most Difficult Achievements**: -
 * **Free-roam/Level Select After Beating the Game?**: Yes, if going back to the hub world, speak to the fairy to select any level you wish to go. The starting ship is not available after the beginning.
