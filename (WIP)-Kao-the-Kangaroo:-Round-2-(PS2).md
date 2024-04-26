@@ -758,7 +758,13 @@ _Collect all ducats, crystals, and stars in Trip to Island (pause or clear the s
 </pre></big>
 
 [Video Guide](https://www.youtube.com/watch?v=lry6clwxRho)
-    
+
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 85 |
+**Crystals** | 20 |
+**Stars** | 20 |
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375805.png">
 
 <big><pre>
@@ -784,7 +790,14 @@ _Clear Treasure Island_
 _Collect all ducats, crystals, and stars in Treasure Island (pause or clear the stage to trigger)_
 </pre></big>
 
-    
+[Video Guide](https://www.youtube.com/watch?v=QXqLhJKkPG8)
+
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 95 |
+**Crystals** | 20 |
+**Stars** | 25 |
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375808.png">
 
 <big><pre>
@@ -792,6 +805,7 @@ _Collect all ducats, crystals, and stars in Treasure Island (pause or clear the 
 _[Treasure Island] From the last checkpoint, clear the stage without taking damage or pressing R2_
 </pre></big>
 
+[Video Guide](https://www.youtube.com/watch?v=OWp-RuGv5PE)
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375809.png">
 
@@ -809,6 +823,11 @@ _Clear The Volcano_
 _Collect all ducats, crystals, and stars in The Volcano (pause or clear the stage to trigger)_
 </pre></big>
 
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 1200 |
+**Crystals** | 20 |
+**Stars** | 25 |
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375811.png">
 
