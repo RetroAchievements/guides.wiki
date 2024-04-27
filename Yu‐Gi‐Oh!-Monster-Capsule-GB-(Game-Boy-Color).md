@@ -16,7 +16,7 @@ Do note that this is *NOT* meant to be an in-depth walkthrough of the game itsel
 For maps and detailed guides, I recommend using the site at https://www.imasaragame.com/yugiohmcgb/ (though you may need to use a translation app to parse much of it if you don't speak Japanese).
 
 For playing the game in English, Bownly has made an excellent English translation patch at https://www.romhacking.net/translations/57/ (a supported
-version of which can always be found at https://github.com/RetroAchievements/RAPatches/blob/main/GBC/Translation/English/597-YuGiOh-MonsterCapsuleGB-EnglishTranslation.zip).
+version of which can always be found in the [GitHub repository](https://github.com/RetroAchievements/RAPatches/blob/main/GBC/Translation/English/597-YuGiOh-MonsterCapsuleGB-English.zip)).
 
 In this guide and in the achievement set, characters/locations/items/etc. are named as follows:
 
@@ -89,7 +89,7 @@ You can spend star chips at capsule machines on each floor to earn a new (random
 
 Each Dark Master room is where the game becomes a mini-RPG session. You're given a quest, and have to complete it to clear the challenge and move on to the next floor. But be warned: **_If you lose/forfeit a battle at any point during the RPG session, you get a game over. And if you get a game over during any of the RPG sessions, you will be locked out of some missable achievements!_**
 
-# 3) Walkthrough
+# 4) Walkthrough
 
 [**Basic early game achievements**](#basic-early-game-achievements--total-points-10)
 
