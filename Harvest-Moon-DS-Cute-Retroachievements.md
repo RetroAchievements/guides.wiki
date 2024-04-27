@@ -61,7 +61,7 @@ Download [DesMuMe STANDALONE](http://desmume.org/download/). Load the GBA cartri
 
 ### Bizhawk
 
-TODO: test Bizhawk
+I was unable to get Bizhawk working with this but it is supposedly possible using Bizhawk 2.9.1 and the Multi-Disk Bundler (first game HM DS, second game HM GBA). Make sure you are using real BIOS for both NDS and GBA.
 
 # 4) THIS GAME IS UNSTABLE IF RAN FOR TOO LONG
 Though not as buggy as Harvest Moon DS, DS Cute is not the paragon of stability.
