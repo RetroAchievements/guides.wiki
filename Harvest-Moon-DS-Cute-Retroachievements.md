@@ -7,6 +7,8 @@ On the sidebar to the top-right, you can **click the arrow next to "Pages" to vi
 
 ![A screenshot of the sidebar with a red arrow pointing to the dropdown arrow beside "Pages".](https://i.imgur.com/WydalNE.png)
 
+(Click "Show xxx more pages..." at the bottom.)
+
 ![A screenshot displaying the dropdown text, showing headers for each section of the guide.](https://i.imgur.com/Zwx6Zgh.png)
 
 **Using Ctrl-F to search, you can search for the name of many achievements.** You can also search for "EASIER NAVIGATION" to return to the top of this page at any time.
@@ -300,7 +302,7 @@ Don't 100% this damn ass game please. But if you must, check out the [Heart Even
 _Watch Kate and Grant's first argument *You are not married*_
 </pre></big>
 
-There are a variety of these random events that are marked as Missable. Typically, the prerequisite for not missing them is marked in their description - the above example requires you to not be married. Events are usually a matter of being in the right place at the right time with everyone involved at high affection. Check out the [Random Events](#random-events-1) section for more info.
+There are a variety of these random events that are marked as Missable. Typically, the prerequisite for not missing them is marked in their description - the above example requires you to not be married. Events are usually a matter of being in the right place at the right time with everyone involved at high affection. Check out the [Random Events](#random-events-introduction) section for more info.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339011.png">
 
