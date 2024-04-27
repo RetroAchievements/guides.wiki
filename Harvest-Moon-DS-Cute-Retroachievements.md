@@ -44,7 +44,7 @@ However, it is full of bizarre, RNG-based activities and horrible ideas, meaning
 
 As such, _**100%ing it is a foolhardy decision and not to be undertaken lightly.**_ That's not like a "haha this game is too strong for you traveler" it's "you can spend 40 minutes resetting for a single item UNSUCCESSFULLY and there are ten of them and that's not even the worst this game has to offer". It's not hardcore gamer cred. Not even like, endurance gamer cred. It's "thou art foolish" anti-gamer cred, for clowns. If you want to 100% (don't) see [here](#15-important-information-for-100ing-the-game) for things to know in advance.
 
-I am writing this guide as I attempt to 100% it, both in order to keep my own sanity and serve as a warning.
+I wrote this guide as I 100%ed it, both in order to keep my own sanity and serve as a warning.
 
 ***
 
