@@ -888,7 +888,8 @@ _Clear Abandoned Town_
 _Collect all ducats, crystals, and stars in Abandoned Town (pause or clear the stage to trigger)_
 </pre></big>
 
-    
+[Video Guide](https://www.youtube.com/watch?v=MCAjvd1HY90)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375816.png">
 
 <big><pre>
@@ -896,7 +897,13 @@ _Collect all ducats, crystals, and stars in Abandoned Town (pause or clear the s
 _[Abandoned Town] Obtain every collectible and clear the stage in under 9 minutes from starting the stage_
 </pre></big>
 
-    
+`MISSABLE`
+
+[Video Guide](https://www.youtube.com/watch?v=Ua7zMzgbA9s)
+
+The infinite roll ability is essential to make it in time. It lets you move faster throughout the level and breaks boxes as you go. It also helps you breaking the rolling barrels halfway through and can defeat the pirates much easier to save more time. You should always use it whenever you can.\
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375817.png">
 
 <big><pre>
@@ -913,6 +920,7 @@ _Clear Hunter's Galleon_
 _Collect all ducats, crystals, and stars in Hunter's Galleon (pause or clear the stage to trigger)_
 </pre></big>
 
+[Video Guide](https://www.youtube.com/watch?v=-brZ2C41u_Y)
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375819.png">
 
@@ -921,7 +929,11 @@ _Collect all ducats, crystals, and stars in Hunter's Galleon (pause or clear the
 _[Hunter's Galleon] From the checkpoint before the rolling barrels, reach the next checkpoint without taking damage and only pressing X four times and Circle once (do not use Triangle or Square)_
 </pre></big>
 
-    
+[Video Guide](https://www.youtube.com/watch?v=C38iTEZIbic)
+
+Always wait for the barrels to arrive, then move to the other side. Do this until you've reached the end. Same applies to the second corridor with the spikes, of course make sure to not step on the spikes.
+The limit on button presses is basically the minimum amount you need to press to jump over the boxes half-way through and get to the second corridor. Jump, then double jump and attack in the air to destroy the barrels to land on the bigger boxes, then jump over the fence.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375820.png">
 
 <big><pre>
@@ -938,6 +950,7 @@ _Defeat the Hunter in Final Duel, bringing an end to his kidnappings_
 _[Final Duel] Defeat the Hunter without taking damage_
 </pre></big>
 
+[Video Guide](https://www.youtube.com/watch?v=rMrsLadcPUM)
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375822.png">
 
@@ -986,7 +999,8 @@ _Obtain 250 stars to unlock unlimited boomerangs_
 _Collect every ducat, crystal, and star in the game (including the starting ship)_
 </pre></big>
 
-    
+`MISSABLE`
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375828.png">
 
 <big><pre>
