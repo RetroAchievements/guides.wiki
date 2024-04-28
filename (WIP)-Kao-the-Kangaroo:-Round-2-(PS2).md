@@ -8,9 +8,9 @@
 * **Minimum Playthroughs for Mastery**: 1
 * **Missable Achievements**: 7
 * **Difficulty Specific Achievements**: 0
-* **Most Difficult Achievements**: -
-* **Free-roam/Level Select After Beating the Game?**: Yes, if going back to the hub world, speak to the fairy to select any level you wish to go. The starting ship is not available after the beginning.
-* **Save System?**: Manual Save, with 5 save slots available (it's possible to save the progress anytime)
+* **Most Difficult Achievements?**: -
+* **Free-roam/Level Select After Beating the Game?**: Yes, if going back to the hub world, speak to the fairy to select any level you wish to go (with the exception of the starting ship)
+* **Save System?**: Manual Save, with 5 save slots available
 * **Stackable Achievements?**: No
 * **Anything that Disables Achievements?**: No
 
@@ -842,6 +842,8 @@ _[The Volcano] Collect all the chests at the end of the stage while only pressin
 
 [Video Guide](https://www.youtube.com/watch?v=4G8oyxMwNqw)
 
+The moment you see bubbles appearing, move there as fast as possible, even if it might be a mine that'll appear. Sometimes, however, some bubbles appear in points where it'll still take you some time to get to them. In these cases, you're better off skipping them and wait for other bubbles to appear. You're better off skipping them if you did not get to them immediately as they appear, rather than gamble if you will grab them or not.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375812.png">
 
 <big><pre>
@@ -851,7 +853,8 @@ _Defeat the Pirate Captain in Pirate's Bay_
 
 `PROGRESSION`
 
-
+The Pirate Captain will shoot bombs at you while also sending Pirates in your way, one at a time. These Pirates are more dangerous than the hammer guys, and just attacking them at front will just get you damaged immediately. They will also jump up in the air if you roll into them, but the upgraded roll can hit them just fine. Each one needs three hits to be defeated. When you've defeated three Pirates, the Pirate Captain will appear. Just like the pirates, he can hit you if you try to normally attack him, so you need to use any of the upgraded abilities with their extra range to hit him. After being hit once, he starts to spin around to try to hit you. You need to bring him to one of the cracks on the ground where you can see water coming out. When he's on top of these cracks, he will get stuck, open for one ground pound.\
+After hitting the Pirate Captain once, in the next phase, instead of pirates, he'll send parrots, while still shooting bombs at you. These act in the same way as bees, so just wait for them to get stuck on the ground and hit them. After being defeated, the Pirate Captain appears again. Hit him and then get him stuck on another crack on the ground again and ground pound him. The next and final phase will be identical to the first one with the pirates. Dispatch the pirates, then finally defeat the Pirate Captain.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375813.png">
 
@@ -868,3 +871,157 @@ After defeating all the enemies in each wave, the Pirate Captain will appear, an
 
 > [!TIP]
 > As noted, getting the upgraded rolling ability will make taking no damage in this fight with minimal risk. It is highly suggested to collect 200 stars for this fight. If you do not have 200 stars but have at least 100 stars, you can make do with the upgraded ground pound, though it'll require you to be more careful about the bombs and how close the enemies are to you.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375814.png">
+
+<big><pre>
+[The Start of This Joey's Final Attack (5)](https://retroachievements.org/achievement/332982)
+_Clear Abandoned Town_
+</pre></big>
+
+`PROGRESSION`
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375815.png">
+
+<big><pre>
+[Grabbing the Scraps of Forgotten Wealth (10)](https://retroachievements.org/achievement/332983)
+_Collect all ducats, crystals, and stars in Abandoned Town (pause or clear the stage to trigger)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375816.png">
+
+<big><pre>
+[Rushing Through as a Kleptomaniac (25)](https://retroachievements.org/achievement/332984)
+_[Abandoned Town] Obtain every collectible and clear the stage in under 9 minutes from starting the stage_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375817.png">
+
+<big><pre>
+[Wrecking a Ship Without the Red Swordsman's Help (5)](https://retroachievements.org/achievement/332985)
+_Clear Hunter's Galleon_
+</pre></big>
+
+`PROGRESSION`
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375818.png">
+
+<big><pre>
+[Start with a Glass, End With a Gallon of Gold (5)](https://retroachievements.org/achievement/332986)
+_Collect all ducats, crystals, and stars in Hunter's Galleon (pause or clear the stage to trigger)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375819.png">
+
+<big><pre>
+[No Apes Were Hired Here (5)](https://retroachievements.org/achievement/332987)
+_[Hunter's Galleon] From the checkpoint before the rolling barrels, reach the next checkpoint without taking damage and only pressing X four times and Circle once (do not use Triangle or Square)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375820.png">
+
+<big><pre>
+[No One Hunts Like Kao, Saves Their Pals Like Kao (10)](https://retroachievements.org/achievement/332988)
+_Defeat the Hunter in Final Duel, bringing an end to his kidnappings_
+</pre></big>
+
+`PROGRESSION`
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375821.png">
+
+<big><pre>
+[Tries to Flee Faster Than Glass Joe (10)](https://retroachievements.org/achievement/332989)
+_[Final Duel] Defeat the Hunter without taking damage_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375822.png">
+
+<big><pre>
+[Not Much of a Wing Cap... (5)](https://retroachievements.org/achievement/332990)
+_Obtain 50 stars to unlock the hover after double jump_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375823.png">
+
+<big><pre>
+[Ready to Explore the Alps of Sunsine Spring (5)](https://retroachievements.org/achievement/332991)
+_Obtain 100 stars to unlock the upgraded ground pound_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375824.png">
+
+<big><pre>
+[A Kangaroo Ready to Join the King of Iron Fist Tournament (10)](https://retroachievements.org/achievement/332992)
+_Obtain 150 stars to unlock an improved tail attack_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375825.png">
+
+<big><pre>
+[Doom Room - Cosmic Zoom, Toot Toot Kao Warrior (10)](https://retroachievements.org/achievement/332993)
+_Obtain 200 stars to unlock endless rolling_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375826.png">
+
+<big><pre>
+[Accessing a Tasmanian's Endless Supply (25)](https://retroachievements.org/achievement/332994)
+_Obtain 250 stars to unlock unlimited boomerangs_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375827.png">
+
+<big><pre>
+[The Boxing Kangaroo Earns His Fight Money (25)](https://retroachievements.org/achievement/332995)
+_Collect every ducat, crystal, and star in the game (including the starting ship)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375828.png">
+
+<big><pre>
+[Roping Yourself Into Memorization (5)](https://retroachievements.org/achievement/333014)
+_Clear the Rope Mini-Game_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375829.png">
+
+<big><pre>
+[Rushing a Beaver's Business (5)](https://retroachievements.org/achievement/333016)
+_Clear the Trees Mini-Game_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375830.png">
+
+<big><pre>
+[The Closest You'll Get to the Boxart (5)](https://retroachievements.org/achievement/333018)
+_Reach a score of 50 in the Shooting Mini-Game (points after death don't count)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375831.png">
+
+<big><pre>
+[Birds of a Feather, Run Together (5)](https://retroachievements.org/achievement/333020)
+_Clear the Race Mini-Game with a time of 1:00:00 or faster_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375832.png">
+
+<big><pre>
+[Hey Ref, Can a Kangaroo Play Baseball? (5)](https://retroachievements.org/achievement/333022)
+_Clear the Baseball Mini-Game_
+</pre></big>
