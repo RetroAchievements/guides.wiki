@@ -182,7 +182,9 @@ There's really nothing else you can do at Toad Town at this point, so this marks
 
 *Play Ring Around the Rosie with a Candycane to get some life*
 
-On your way to Koopa Village, you will find this place:![](https://cdn.discordapp.com/attachments/1170467659964493894/1210635770776264854/image.png?ex=65eb476c&is=65d8d26c&hm=c7d745e56c9ba055fac5ec2339718114b20c003b20282b48cdde2b8fe37a5fd4&)
+On your way to Koopa Village, you will find this place:![](
+![image](https://github.com/RetroAchievements/guides/assets/108490168/3a56d7c8-4b3f-4bd4-90c8-0423000e2b23)
+)
 
 The first candycane follows where you go, and as soon as you spin around it, you will get the achievement along with some hearts to recover health.
 ***
