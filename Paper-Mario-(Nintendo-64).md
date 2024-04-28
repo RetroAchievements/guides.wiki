@@ -80,7 +80,9 @@ List of all the badges: https://mariopartylegacy.com/guides/paper-mario-64/badge
 
 *Make all recipes*
 
-These links are useful for this achievement: https://retroachievements.org/achievement/79593 https://retroachievements.org/achievement/79593.
+These links are useful for this achievement: https://retroachievements.org/achievement/79593
+https://www.mariowiki.com/List_of_Tayce_T._recipes
+
 For this one you need to make all of the meals, fortunately not every combination of them, so just a pick one recipe for each meal and you're good to go.
 ***
 ![](https://media.retroachievements.org/Badge/86090.png) **To The Max!**(25),
