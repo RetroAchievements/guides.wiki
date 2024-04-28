@@ -182,9 +182,8 @@ There's really nothing else you can do at Toad Town at this point, so this marks
 
 *Play Ring Around the Rosie with a Candycane to get some life*
 
-On your way to Koopa Village, you will find this place:![](
-![image](https://github.com/RetroAchievements/guides/assets/108490168/3a56d7c8-4b3f-4bd4-90c8-0423000e2b23)
-)
+On your way to Koopa Village, you will find this place: 
+![image](https://github.com/RetroAchievements/guides/assets/108490168/37164c32-fd37-4a49-ad25-dff822eafc6d)
 
 The first candycane follows where you go, and as soon as you spin around it, you will get the achievement along with some hearts to recover health.
 ***
@@ -230,7 +229,8 @@ That's it for Chapter 1. There's a couple of extra achievements you can obtain i
 
 Make sure you do not have a full inventory or this won't pop. Just buy a Lil Oink and have it drop any item. Lil Oinks can be useful later in the game to farm more rare items. Here's a drop list:
 
-![](https://cdn.discordapp.com/attachments/1170467659964493894/1210664601470107678/image.png?ex=65eb6246&is=65d8ed46&hm=464a1119ebda57cc9ddeff5ca17218dd9efc301d9e1c8288002d256e823034b0&)
+![image](https://github.com/RetroAchievements/guides/assets/108490168/db0ac339-e200-40d6-ae85-d5421ed59644)
+
 
 ***
 ![](https://media.retroachievements.org/Badge/86111.png) **Power Bouncer** (25) 
@@ -523,7 +523,7 @@ Buckle up for Chapter 5!
 
 The first achievements you can obtain at this point are when you are about to enter Mt. Lavalava. With the **Ultra Stone** Raphael gave you, you can obtain any of the following achievements:
 
-![](https://cdn.discordapp.com/attachments/1170467659964493894/1211735490345042041/image.png?ex=65ef479d&is=65dcd29d&hm=354d6c530ec9e46623dec1db16d27c8245a41210949f5c96c5ef64fe55fc85b8&)
+![image](https://github.com/RetroAchievements/guides/assets/108490168/7cc41cc7-7385-428c-8fdc-12ff9b9b780f)
 
 
 In this chapter you can power up to Ultra rank around 2 partners (5 if you to backtrack after defeating Lava Piranha).
@@ -678,7 +678,8 @@ Now is a good time to talk about Amazy Dayzees: they're the best SP farm of the 
 
 You can find them in the south-east area of the Flower Fields, here:
 
-![](https://cdn.discordapp.com/attachments/1170467659964493894/1214981320984236102/image.png?ex=65fb1688&is=65e8a188&hm=e35a50672e3979dfcbe465ad7dd953c7495b3fca65f2930fe798024e2514e29d&)
+![image](https://github.com/RetroAchievements/guides/assets/108490168/83d9b9d1-50cc-42a3-a7d3-c55df7f44e47)
+
 
 They are quite easy to defeat:
 
@@ -810,7 +811,8 @@ The reason for this backtracking to start Chapter 8 is that so you could get thi
 
 Simple, just go into Mario's house and check his desk to read each of his letters. Some of these are pretty cute.
 
-![](https://cdn.discordapp.com/attachments/730468850386206804/1227300817640358030/image.png?ex=6627e7f5&is=661572f5&hm=61393bffe268c8beb622f08b0dd7810625f87ba2810d74b90115202271e3bd8d&)
+![image](https://github.com/RetroAchievements/guides/assets/108490168/2480eb8f-edbd-4c4f-8a9b-9f0d3a01c767)
+
 ***
 These next achievements are pretty lenghty/grindy, so take your time with them.
 
