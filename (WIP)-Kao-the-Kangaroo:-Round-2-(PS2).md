@@ -823,12 +823,14 @@ _Clear The Volcano_
 _Collect all ducats, crystals, and stars in The Volcano (pause or clear the stage to trigger)_
 </pre></big>
 
+[Video Guide](https://www.youtube.com/watch?v=DjB_osTHgig)
+
 Collectibles | Total | 
 --- | --- |
 **Ducats** | 1200 |
 **Crystals** | 20 |
 **Stars** | 25 |
-    
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375811.png">
 
 <big><pre>
@@ -837,7 +839,9 @@ _[The Volcano] Collect all the chests at the end of the stage while only pressin
 </pre></big>
 
 `MISSABLE`
-    
+
+[Video Guide](https://www.youtube.com/watch?v=4G8oyxMwNqw)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375812.png">
 
 <big><pre>
@@ -846,10 +850,21 @@ _Defeat the Pirate Captain in Pirate's Bay_
 </pre></big>
 
 `PROGRESSION`
-    
+
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375813.png">
 
 <big><pre>
 [More Spins Than the Super Macho Man (10)](https://retroachievements.org/achievement/332981)
 _[Pirate's Bay]  Defeat the Pirate Captain without taking damage_
 </pre></big>
+
+[Video Guide](https://www.youtube.com/watch?v=XxAP0NFmiHQ)
+
+If you've gotten 200 stars, you should have the upgrade to your roll attack. This will make taking no damage in this fight much easier.\
+During each of the attacks, the Pirate Captain will shoot bombs at you, or where you're trying to go. These can be dodged by simply jumping, but make sure to always dodge these bombs first to make it less risky to hit the enemies. The pirates will appear one after the other, and they can immediately hit you the moment they are close to you. Simply rolling into them will just make them jump to avoid you, so attack them with the upgraded roll to dispatch them. The parrots are essentially the same as the bees and can be defeated in the same fashion. Keep moving around them to make them attack and get stuck on the ground, then hit them with anything. Only thing here is that they are usually together, so you should wait for all of them to get stuck if they are together before attacking.\
+After defeating all the enemies in each wave, the Pirate Captain will appear, and no bombs will be shot while he's in the area. He's just as risky as the pirates to simply roll into him or to try to hit him with a normal or jump attack (even if upgraded), so use the upgraded roll to hit him. After you've hit him, you need to rule him in one of the cracks on the ground. He doesn't come at you in a straight way and will move either to the left or to the right while coming at you. Keep this in mind when you're trying to bring him to one of the cracks. Also, remember that when you ground pound him when he gets stuck, water will appear that kills you if you drop in there. If you're right on top of him when you're ground pounding, move out of there quickly!
+
+> [!TIP]
+> As noted, getting the upgraded rolling ability will make taking no damage in this fight with minimal risk. It is highly suggested to collect 200 stars for this fight. If you do not have 200 stars but have at least 100 stars, you can make do with the upgraded ground pound, though it'll require you to be more careful about the bombs and how close the enemies are to you.
