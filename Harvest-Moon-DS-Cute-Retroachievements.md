@@ -55,15 +55,49 @@ This guide was authored by [prettypinkpansy](https://retroachievements.org/user/
 Thank you to [authorblues](https://www.twitch.tv/authorblues)' community and discord for helping to give me the retroachievements brainpoison as well as double checking my math. Thank you to my best friend for loving, unconditional support and constantly reminding me how fucking stupid this entire endeavor is.
 
 # 3) GBA connection info
-Both this game and its predecessor, Harvest Moon DS, have optional connection with the Gameboy Advance cartridges for Harvest Moon: Friends Of Mineral Town/More Friends Of Mineral Town. Unfortunately, Retroarch does not currently support this, at least not that I could get working, but there is a workaround. **This is required for over 30 achievements** and unlocks a whole host of characters and is thus advisable to do.
+Both this game and its predecessor, Harvest Moon DS, have optional connection with the Gameboy Advance cartridges for Harvest Moon: Friends Of Mineral Town/More Friends Of Mineral Town. **This is required for over 30 achievements** and unlocks a whole host of characters and is thus advisable to do.
 
-### Retroarch
+You can pick either FOMT or MFOMT for the second cartridge, either one will unlock the same stuff.
 
-Download [DesMuMe STANDALONE](http://desmume.org/download/). Load the GBA cartridge into the second slot, start the game up, save your game after going through the intro and before unlocking anything else, then load that save into Retroarch with the DesMuMe core. [Info + how to test it.](https://retroachievements.org/viewtopic.php?t=15068&c=208979#208979)
+## Retroarch
 
-### Bizhawk
+Retroarch does not have GBA connectivity support. However, Retroarch uses the DesMuMe core, and DesMuMe STANDALONE **does** allow GBA connectivity. The GBA connectivity does not need to be continuous - you just have to activate the flag then save your game. And the saves are cross-compatible.
 
-I was unable to get Bizhawk working with this but it is supposedly possible using Bizhawk 2.9.1 and the Multi-Disk Bundler (first game HM DS, second game HM GBA). Make sure you are using real BIOS for both NDS and GBA.
+Practically speaking, what this means is that you can activate connectivity in DesMuMe standalone, make a save, load the save in Retroarch, and have connectivity there.
+
+1. Download [DesMuMe STANDALONE](http://desmume.org/download/).
+2. Open DesMuMe STANDALONE. Load the GBA cartridge into the second slot by going to Config->Slot 2 (GBA Slot).
+3. Start HMDS Cute up by going to File->Open ROM.
+4. Go through the intro. Save your game after going through the intro and before unlocking anything else. Close DesMuMe STANDALONE.
+5. Within your DesMuMe STANDALONE folder, you should find a folder named "Battery". In there should be your save file, something like **Harvest Moon DS Cute (USA).dsv**. Copy this file.
+6. Within your Retroarch folder, you should find a folder named "saves". Paste the dsv file here.
+7. Load Retroarch up with the DesMuMe core.
+8. Test connectivity.
+
+## Bizhawk
+
+You can get GBA connectivity working with Bizhawk and the Multi-Disk Bundler! (You may need a newer version of Bizhawk if you are having trouble getting this working. This was tested and working on Bizhawk 2.9.1.)
+
+1. Make sure you are using real BIOS files for both NDS and GBA. For legal reasons, I cannot tell you where to obtain these files. You can set these by going to Config->Firmwares...
+2 Under Config->Core Settings->For Handhelds->MelonDS->Settings, under the Sync Settings tab, you must **change "Use Real BIOS" to True**. You may also need to change Firmware Override to True, not sure.
+3. Under Tools -> Multi-Disk Bundler, name your file whatever you want. Select "NDS" under System. Select Harvest Moon DS for the first game. Select Harvest Moon GBA for the second game.
+4. Go to File->Open ROM... and open the Multi-Disk Bundler XML file that you just created.
+5. Test connectivity.
+
+Thank you very much to **BigBoyAdvance** for helping me troubleshoot Bizhawk connectivity!
+
+## Testing GBA connectivity
+
+You can test connectivity easily by seeing if the GBA-specific NPCs are present. Shown below is the Inn. You can find it by leaving your farm area then heading southwest.
+
+![A screenshot showing a large, ornate building.](https://i.imgur.com/L8ySJQX.png)
+
+1. Go to sleep so that it is Spring 03, a Tuesday.
+2. Immediately head to the Inn. Go upstairs.
+3. Head to the back of the 2nd floor. The door on the back left should be accessible.
+4. If you see Karen inside, you have established connectivity!
+
+If you have any issues getting this to work you can DM me on Retroachievements.
 
 # 4) THIS GAME IS UNSTABLE IF RAN FOR TOO LONG
 Though not as buggy as Harvest Moon DS, DS Cute is not the paragon of stability.
