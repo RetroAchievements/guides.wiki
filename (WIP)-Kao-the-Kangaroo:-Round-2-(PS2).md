@@ -978,6 +978,12 @@ _Collect all ducats, crystals, and stars in Abandoned Town (pause or clear the s
 
 [Video Guide](https://www.youtube.com/watch?v=MCAjvd1HY90)
 
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 200 |
+**Crystals** | 10 |
+**Stars** | 25 |
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375816.png">
 
 <big><pre>
@@ -1009,7 +1015,13 @@ _Collect all ducats, crystals, and stars in Hunter's Galleon (pause or clear the
 </pre></big>
 
 [Video Guide](https://www.youtube.com/watch?v=-brZ2C41u_Y)
-    
+
+Collectibles | Total | 
+--- | --- |
+**Ducats** | 200 |
+**Crystals** | 10 |
+**Stars** | 15 |
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375819.png">
 
 <big><pre>
@@ -1091,6 +1103,12 @@ _Collect every ducat, crystal, and star in the game (including the starting ship
 
 `MISSABLE`
 
+Level | Ducats | Crystals | Stars
+--- | --- | --- | --- |
+**Starting Ship** | 25 | 0 | 0 |
+**Dark Docks** | 25 | 5 | 0 |
+**Beavers' Forest** | 150 | 20 | 20 |
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375828.png">
 
 <big><pre>
@@ -1098,7 +1116,9 @@ _Collect every ducat, crystal, and star in the game (including the starting ship
 _Clear the Rope Mini-Game_
 </pre></big>
 
-    
+You can get to this mini-game by going through the door in the Dark Docks that requires 100 crystals. The door can be found to the right of bossman.\
+Press any of the buttons that the Beaver will show to jump the rope enough times to win the mini-game. You can also recognize which buttons to press by the unique sound effect that they make when they show up.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375829.png">
 
 <big><pre>
@@ -1106,7 +1126,9 @@ _Clear the Rope Mini-Game_
 _Clear the Trees Mini-Game_
 </pre></big>
 
-    
+You can get to this mini-game by going through the door in the Dark Docks that requires 100 crystals. The door can be found to the left of bossman.\
+Press O and X as quickly as you can to make a bridge for Kao to pass through. You can use turbo for this if you are not able to do it quickly.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375830.png">
 
 <big><pre>
@@ -1114,6 +1136,9 @@ _Clear the Trees Mini-Game_
 _Reach a score of 50 in the Shooting Mini-Game (points after death don't count)_
 </pre></big>
 
+You can get to this mini-game by going through the door in the Dark Docks that requires 150 crystals. The door is located behind the train station, near a big stack of boxes.\
+This mini-game can go on until you get hit at least once, but for this achievement you need to reach 50 points. You earn one point by taking down one balloon. The balloons will appear in each wave in different numbers. They will also increase in speed the more waves you reach, making it more probable to reach high enough to shoot at you with a bomb. The bombs can be destroyed before they reach you.\
+You can fire the turret very quikcly by tapping O fast enough. This will make destroying the balloons much faster with no real penalty.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375831.png">
 
@@ -1122,10 +1147,15 @@ _Reach a score of 50 in the Shooting Mini-Game (points after death don't count)_
 _Clear the Race Mini-Game with a time of 1:00:00 or faster_
 </pre></big>
 
-    
+You can get to this mini-game by going through the door in the Dark Docks that requires 200 crystals. The door can be found at the entrance of the pier where you meet the Pellican, to the left.\
+Just like the Trees mini-game, press O and X very quickly to make the Pellican go faster. You can also consider using turbo here if you can't tap fast.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375832.png">
 
 <big><pre>
 [Hey Ref, Can a Kangaroo Play Baseball? (5)](https://retroachievements.org/achievement/333022)
 _Clear the Baseball Mini-Game_
 </pre></big>
+
+You can get to this mini-game by going through the door in the Dark Docks that requires 250 crystals. The door can be found at the entrance of the pier where you meet the Pellican, to the right.\
+You alternate between offense and defense. In defense, you need to press O when the bar is almost full (you can't wait for it to get full or you'll get hit). When you've hit the ball, you need to press X and O at a certain rhythm to make Kao fast enough to reach all bases and score the most points. Unfortunately, because of the rhythm required, turbo won't be as effective here. When in offense, it is basically the same as defense, though you can throw the ball when the bar is full this time. No matter how fast you make the spike guy go, the hammer guy is fast enough to at least do three points. Make sure to not make too many faults and to take all four bases in defense to win.
