@@ -10,7 +10,7 @@
 * **Difficulty Specific Achievements**: 0
 * **Most Difficult Achievements?**: -
 * **Free-roam/Level Select After Beating the Game?**: Yes, if going back to the hub world, speak to the fairy to select any level you wish to go (with the exception of the starting ship)
-* **Save System?**: Manual Save, with 5 save slots available
+* **Save System?**: Manual Save, with 6 save slots available
 * **Stackable Achievements?**: No
 * **Anything that Disables Achievements?**: No
 
@@ -373,6 +373,94 @@ Collectibles | Total |
 **Ducats** | 150 |
 **Crystals** | 20 |
 **Stars** | 15 |
+
+<details><summary>Collectibles Checklist</summary>
+
+(1) Star: Right in the beginning, by defeating the hammer guy.
+
+(2) Ducats: After passing through the lowered bridge, inside the tree, two ducats right in front of the ramp.
+
+(3) Ducats: Down the ramp, in the first entrance, close to the beginning of the ramp.
+
+(3) Ducats: In the second entrance while descending the ramp.
+
+(3) Ducats: In the third entrance while descending the ramp.
+
+(3) Ducats: In the fourth entrance while descending the ramp.
+
+(1) Star: When you reach the bottom of the tree, by defeating the hammer guy.
+
+(18) Ducats, (2) Crystals, (1) Star: You can find ducats inside all the barrels and boxes, and four ducats all inside the chest. The star is near the chest. Crystals are under the ramp, you might have accidentally picked them up while passing through the last entrance on the ramp.
+
+(6) Ducats: Beginning of the running section, to the left.
+
+(4) Ducats: After the first line of ducats, to the right.
+
+(8) Ducats: At the first turn to the right, they are located in the center, as two lines of four ducats.
+
+(4) Ducats: You will land on this line of ducats after taking the spring.
+
+(4) Ducats: Line of ducats at the center, right after the last one.
+
+(4) Ducats: After the second spring, to the right side of the bridge.
+
+(4) Ducats: Last line of ducats at center.
+
+(2) Crystals, (1) Star: The star is on top of one of the platforms in the room with the vines, while the crystals are at the end of it, near the door.
+
+(12) Ducat: On top of the clouds you can bounce on. First one has one ducat, second one has four ducats, third one has one ducat, fourth one has one ducat, sixth one has one, and seventh one has four ducats.
+
+(1) Star: One hammer guy will be waiting for you after the bouncing clouds, giving one star.
+
+(1) Crystal: Behind the tree in the are after the bouncing clouds.
+
+(3) Ducats: Passing through the first locked gate, they are placed in front of the first cloud.
+
+(5) Ducats: On top of this second set of clouds. First one has four, while the second one has one.
+
+(4) Ducats: After passing through the second set of clouds, they are in an entrance near the checkpoint.
+
+(1) Star: While descending, one hammer guy with one star will show up.
+
+(4) Ducats: In an entrance at the bottom of this tree.
+
+(1) Ducat: On the elevator at the bottom of the tree.
+
+(1) Ducat: After going down with the elevator, this one ducat will be in front when reaching the bottom.
+
+(3) Ducats: First set of ducats with the first flying helmet section.
+
+(3) Ducats: Second set of ducats with the second flying helmet section.
+
+(6) Ducats: On the third set of clouds. Five ducats on the third cloud and one on the fifth cloud.
+
+(5) Ducats, (2) Stars, (2) Crystals: After taking the checkpoint, drop down to get to a lower level of the tree. You'll find five ducats together, one star and one hammer guy that when defeated will give you one star, and two crystals after the first star.
+
+(1) Crystal: After taking the spring to get back on top, proceed further until you reach a bridge. To the left of it, there's a house, and to its right a crystal.
+
+(1) Ducat: Hit the door of the house. A beaver will show up that'll give you one ducat.
+
+(4) Stars: Passing through the bridge, one star will be to the right, and to the left you'll find three bees, one star each after being defeated.
+
+(2) Crystals: Inside the tree after the bees, two crystals will be to the left.
+
+(5) Ducats: When reaching the lower level, after the spider, they are right before the room with an hammer guy.
+
+(4) Crystals, (1) Star: Defeat the hammer guy for one star. The crystals are all four around the room.
+
+(1) Star: After the balloons where you need to pop some of them with nuts, an hammer guy will be waiting at the entrance.
+
+(8) Ducats: All ducats are positioned around the room. One of them is close to the spring.
+
+(13) Ducats, (3) Crystals, (1) Star: After jumping all the way up with the springs, drop on the mushroom to the left. Seven ducats will be on the first mushroom, three crystals will be on the third mushroom, six ducats will be on the fourth mushroom and one star will be on the last one.
+
+(2) Ducats: After the springs, inside the two barrels in front of the checkpoint.
+
+(2) Crystals: At the bottom of the slide, these are located behind the entrance, to the right.
+
+(5) Ducats: Five ducats will be on the tiny platforms, after the slide.
+
+</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375774.png">
 
@@ -959,6 +1047,8 @@ _[Final Duel] Defeat the Hunter without taking damage_
 _Obtain 50 stars to unlock the hover after double jump_
 </pre></big>
 
+You should get this during the Great Trees level.\
+Keeping X pressed after making a double jump will make you hover with a flying helmet. Very useful to make certain jumps, and can also save you if you're about to fall. But after using the hover for a while, you will star to fall much faster, so you can't use it for longer periods.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375823.png">
 
