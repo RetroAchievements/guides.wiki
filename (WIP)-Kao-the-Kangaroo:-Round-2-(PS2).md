@@ -8,7 +8,7 @@
 * **Minimum Playthroughs for Mastery**: 1
 * **Missable Achievements**: 7
 * **Difficulty Specific Achievements**: 0
-* **Most Difficult Achievements?**: -
+* **Most Difficult Achievements?**: [Rushing Through as a Kleptomaniac](https://retroachievements.org/achievement/332984)
 * **Free-roam/Level Select After Beating the Game?**: Yes, if going back to the hub world, speak to the fairy to select any level you wish to go (with the exception of the starting ship)
 * **Save System?**: Manual Save, with 6 save slots available
 * **Stackable Achievements?**: No
@@ -1108,6 +1108,21 @@ Level | Ducats | Crystals | Stars
 **Starting Ship** | 25 | 0 | 0 |
 **Dark Docks** | 25 | 5 | 0 |
 **Beavers' Forest** | 150 | 20 | 20 |
+**The Great Escape** | 200 | 20 | 20 |
+**Great Trees** | 150 | 20 | 15 |
+**River Raid** | 200 | 20 | 20 |
+**Igloo Village** | 150 | 20 | 25 |
+**Ice Cave** | 100 | 20 | 25 |
+**Down the Mountain** | 250 | 0 | 0 |
+**Crystal Mines** | 130 | 20 | 20 |
+**The Race** | 1000 | 0 | 0 |
+**Hostile Reef** | 75 | 20 | 0 |
+**Deep Ocean** | 90 | 5 | 0 |
+**Trip to Island** | 85 | 20 | 20 |
+**Treasure Island** | 95 | 20 | 25 |
+**The Volcano** | 1200 | 20 | 25 |
+**Abandoned Town** | 200 | 10 | 25 |
+**Hunter's Galleon** | 200 | 10 | 25 |
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375828.png">
 
