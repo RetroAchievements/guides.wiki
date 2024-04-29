@@ -79,7 +79,7 @@ Practically speaking, what this means is that you can activate connectivity in D
 You can get GBA connectivity working with Bizhawk and the Multi-Disk Bundler! (You may need a newer version of Bizhawk if you are having trouble getting this working. This was tested and working on Bizhawk 2.9.1.)
 
 1. Make sure you are using real BIOS files for both NDS and GBA. For legal reasons, I cannot tell you where to obtain these files. You can set these by going to Config->Firmwares...
-2 Under Config->Core Settings->For Handhelds->MelonDS->Settings, under the Sync Settings tab, you must **change "Use Real BIOS" to True**. You may also need to change Firmware Override to True, not sure.
+2. Under Config->Core Settings->For Handhelds->MelonDS->Settings, under the Sync Settings tab, you must **change "Use Real BIOS" to True**. You may also need to change Firmware Override to True, not sure.
 3. Under Tools -> Multi-Disk Bundler, name your file whatever you want. Select "NDS" under System. Select Harvest Moon DS for the first game. Select Harvest Moon GBA for the second game.
 4. Go to File->Open ROM... and open the Multi-Disk Bundler XML file that you just created.
 5. Test connectivity.
