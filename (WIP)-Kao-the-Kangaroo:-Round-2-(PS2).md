@@ -42,8 +42,8 @@ Collectibles | Total |
 
 </details>
 
-> [!NOTE]  
-> Remember that you either need to pause after collecting everything or accessing the stage select in the hub area to earn the achievements. Some achievements can also require you to just beat the level. It'll be written in the achievement's description.
+> [!WARNING]
+> You won't be able to come back here after you leave the level. Be sure to get all the ducats here, or you'll need to start a new game.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375765.png">
 
@@ -207,6 +207,9 @@ _[Beavers' Forest] Collect all the ducats in the first barrel section without ta
 
 The river in this section is strong enough to make movement hard to avoid the walls, especially with some ducats that are placed close to them. Approach the ducats carefully (try to move by tapping the buttons, rather than pressing them), and when collected immediately get away from the wall if too close. For some of them, little movements are better to align yourself better with the ducats.
 
+> [!WARNING]
+> Collecting the ducats will not make them re-appear when re-entering the level. Make a save before attempting the level.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375769.png">
 
 <big><pre>
@@ -349,6 +352,9 @@ _[The Great Escape] In a single life, collect at least 110 ducats and crystals i
 [Video Guide](https://www.youtube.com/watch?v=V49pKztlJLo)
 
 You don't actually need to collect all of them, as you'll end up with more than required with the optimal path, so you can miss a few of them, but not too much. The only ones you have to skip are the ones on the left spring in the split path. The right path leads to the most ducats, which we obviously have to take. The crystals in this level are located near the first checkpoint, you can't miss them.
+
+> [!WARNING]
+> If you couldn't get the required amount of ducats, you need to reload a save before entering the level, as the ducats won't be there anymore.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375772.png">
 
@@ -1103,6 +1109,8 @@ _Collect every ducat, crystal, and star in the game (including the starting ship
 
 `MISSABLE`
 
+Each level has a certain amount of collectables to find. While you do need the ducats to gain access to the final levels of the game, the stars and crystals can earn you new moves to more easily defeat your enemies, or access to mini-games in the Dark Docks. The following is a complete list of all the collectebles in each level.
+
 Level | Ducats | Crystals | Stars
 --- | --- | --- | --- |
 **Starting Ship** | 25 | 0 | 0 |
@@ -1123,6 +1131,9 @@ Level | Ducats | Crystals | Stars
 **The Volcano** | 1200 | 20 | 25 |
 **Abandoned Town** | 200 | 10 | 25 |
 **Hunter's Galleon** | 200 | 10 | 25 |
+
+> [!WARNING]
+> The Starting Ship will no longer be available after you leave the area. This means the ducats will be lost forever, requiring you to start a new game. Make Sure to collect all the ducats in the level before leaving.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375828.png">
 
