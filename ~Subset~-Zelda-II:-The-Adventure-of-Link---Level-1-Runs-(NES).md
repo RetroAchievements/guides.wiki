@@ -113,7 +113,9 @@ This fight is very difficult. While mounted, Rebonack can be hit with a jumping 
 
 You WILL be forced to select an upgrade after this fight due to the amount of Exp earned. Select Magic level-2.
 
-Continue right and fall down the pit, then Fairy to go right into Barba's room. Barba is not nearly as difficult as Rebonack, but will require understanding of how to dodge his fireballs. After defeating Barba, as soon as Link releases the gem at the statue, immediately pause and quit out. Do not wait for the gem to actually place itself nor for the Exp to award to begin. If when you continue, the Exp bonus tries to award, simply quit out again and that will reset it.
+Continue right and fall down the pit, then Fairy to go right into Barba's room. Barba is not nearly as difficult as Rebonack, but will require understanding of how to dodge his fireballs. After defeating Barba you'll need to upgrade to Magic level-3 as there is not enough time to quit out after collecting the key.
+
+As soon as Link releases the gem at the statue, immediately pause and quit out. Do not wait for the gem to actually place itself nor for the Exp to award to begin. If when you continue, the Exp bonus tries to award, simply quit out again and that will reset it.
 
 19. Go to the Palace on the Sea, you should have one key. Traverse the palace via normal routing and defeat Gooma. The Jump spell will make dodging Gooma's attacks easier. After defeating Gooma, make sure to quit out as soon as link release the gem. You should have zero keys after completing this palace.
 
