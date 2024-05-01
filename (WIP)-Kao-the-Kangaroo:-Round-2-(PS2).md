@@ -16,7 +16,64 @@
 
 # Credits
 * Achievement set developer: [WanderingHeiho](https://retroachievements.org/user/WanderingHeiho)
-* RAguide author: [PenguGG](https://retroachievements.org/user/PenguGG)
+* RAGuide author: [PenguGG](https://retroachievements.org/user/PenguGG)
+
+# Introduction
+
+# General
+
+## Controls
+
+**Kao**
+
+![STICK L](https://github.com/RetroAchievements/guides/assets/133049176/2b827563-2e3a-4acb-a0c3-37baedffeabc) / ![UP](https://github.com/RetroAchievements/guides/assets/133049176/4a4c94b1-1f6b-4d6b-9601-fcbf1dd0330b) / ![RIGHT](https://github.com/RetroAchievements/guides/assets/133049176/412ab0a6-c4ad-4d31-990f-06956cae17a7) / ![LEFT](https://github.com/RetroAchievements/guides/assets/133049176/3a12fe64-2737-4aaf-a16b-6fb834d5ece2) / ![DOWN](https://github.com/RetroAchievements/guides/assets/133049176/f27026ae-5e2a-4d70-ab95-75d2b22440a6): Move Kao\
+![STICK R](https://github.com/RetroAchievements/guides/assets/133049176/2d0cd14e-4858-4545-b276-7b5227f1054e): Look around\
+![L3](https://github.com/RetroAchievements/guides/assets/133049176/58a104a0-45fd-436a-8680-0ec047fed7e6) / ![R3](https://github.com/RetroAchievements/guides/assets/133049176/39e39862-740c-42a0-9a7b-b8a850ae9f93): Center the camera where Kao is currently facing\
+![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/e917b976-2b52-4bd1-ad08-74b2562a4fbd): Roll\
+![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/e917b976-2b52-4bd1-ad08-74b2562a4fbd) (Pressed): Infinite Rolling ability (requires unlocking it)\
+![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a): Punch\
+![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) + ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) + ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a): Combo (Punch, uppercat, kick)\
+![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) (While in the air): Tail attack\
+![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/b3742211-870e-47a2-92d3-ed4480d2e491): Throw boomerang (if you got any)\
+![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/c3eff764-7441-4372-bce1-6a6e660e89e8): Jump / Interact with NPCs/Vehicles\
+![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/c3eff764-7441-4372-bce1-6a6e660e89e8) + ![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/c3eff764-7441-4372-bce1-6a6e660e89e8): Double Jump\
+![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/c3eff764-7441-4372-bce1-6a6e660e89e8) (Pressed, after double jump): Hover ability (requires unlocking it)\
+![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/c3eff764-7441-4372-bce1-6a6e660e89e8) + ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/e917b976-2b52-4bd1-ad08-74b2562a4fbd): Ground pound\
+![R1](https://github.com/RetroAchievements/guides/assets/133049176/adae3765-3534-4402-9744-960ec97d4d10): Shows collectibles earned and health bar\
+![R2](https://github.com/RetroAchievements/guides/assets/133049176/3172942a-4f11-492e-8469-1879cb6c8f63): Strafe mode (also locks on targets if near)\
+![L1](https://github.com/RetroAchievements/guides/assets/133049176/f3581efd-3eed-41d1-a71e-aa62047c5493): Nothing\
+![L2](https://github.com/RetroAchievements/guides/assets/133049176/b4f31872-7e1c-4d6b-98c2-4b900833c49d): First person camera
+![SELECT](https://github.com/RetroAchievements/guides/assets/133049176/bf82a54c-3298-4449-89d3-8ec6f0f773d2) / ![START](https://github.com/RetroAchievements/guides/assets/133049176/757729cb-cd20-44bc-ad1d-a8310f5a0354): Bring up the pause menu
+
+**Tank**
+
+![STICK L](https://github.com/RetroAchievements/guides/assets/133049176/2b827563-2e3a-4acb-a0c3-37baedffeabc): Aim\
+![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/e917b976-2b52-4bd1-ad08-74b2562a4fbd) / ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) / ![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/c3eff764-7441-4372-bce1-6a6e660e89e8) / ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/b3742211-870e-47a2-92d3-ed4480d2e491): Shoot
+
+**Motorboat**
+
+![STICK L](https://github.com/RetroAchievements/guides/assets/133049176/2b827563-2e3a-4acb-a0c3-37baedffeabc): Steer\
+![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/c3eff764-7441-4372-bce1-6a6e660e89e8): Accelerate\
+![R2](https://github.com/RetroAchievements/guides/assets/133049176/3172942a-4f11-492e-8469-1879cb6c8f63): Tiny boost (can break wood obstacles)\
+![R2](https://github.com/RetroAchievements/guides/assets/133049176/3172942a-4f11-492e-8469-1879cb6c8f63) (when you've collected a turbo power-up): Turbo
+
+**Underwater**
+
+![STICK L](https://github.com/RetroAchievements/guides/assets/133049176/2b827563-2e3a-4acb-a0c3-37baedffeabc): Move around\
+![STICK R](https://github.com/RetroAchievements/guides/assets/133049176/2d0cd14e-4858-4545-b276-7b5227f1054e): Look around\
+![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/c3eff764-7441-4372-bce1-6a6e660e89e8): Swim\
+![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/c3eff764-7441-4372-bce1-6a6e660e89e8) (repeatedly): Swim faster\
+![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a): Shoot\
+![L2](https://github.com/RetroAchievements/guides/assets/133049176/b4f31872-7e1c-4d6b-98c2-4b900833c49d): Swim forward (slowly)\
+![R2](https://github.com/RetroAchievements/guides/assets/133049176/3172942a-4f11-492e-8469-1879cb6c8f63): Strafe
+
+## Tips
+
+* Rolling is safer to use than just punching if you don't want to take damage from an enemy. It does require spacing.
+* Kao's second jump slows his momentum. You can regain it by attacking in the air. It'll also give you a tiny bit of time in the air.
+* Any boxes, chests, or enemy could hold a collectable, even houses (if you knock!).
+* Wether you're strafing or not, Kao will properly target and hit an enemy if he's faced right in front of it, and near enough to land a hit.
+* If you forgot a collectable and have yet to hit the next checkpoint, you can just lose a life to teleport yourself to the latest checkpoint, since you have unlimited lives.
 
 # Achievements
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375764.png">
