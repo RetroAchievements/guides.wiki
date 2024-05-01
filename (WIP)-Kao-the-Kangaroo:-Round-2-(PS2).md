@@ -1132,6 +1132,8 @@ Keeping X pressed after making a double jump will make you hover with a flying h
 _Obtain 100 stars to unlock the upgraded ground pound_
 </pre></big>
 
+You should earn this during the Igloo Village level.\
+The ground pound move will now make a shockwave that hits multiple enemies around you (or even destroy multiple barrels and boxes if it annoys you to punch them one at a time). This is a great move that lets you keep some distance from the enemies to defeat them more easily.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375824.png">
 
@@ -1140,6 +1142,8 @@ _Obtain 100 stars to unlock the upgraded ground pound_
 _Obtain 150 stars to unlock an improved tail attack_
 </pre></big>
 
+You should earn this during Trip to Island (due to the underwater level lacking any stars to collect).\
+Just like the ground pound upgrade, this will extend the range of the tail attack to make it easier to hit enemies in the air (you can in theory use it for the normal enemies by making a short jump to reach them, but it's very easy to get hit with this move, even upgraded). The upgrade will also make you stay in the air for a little more.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375825.png">
 
@@ -1148,6 +1152,8 @@ _Obtain 150 stars to unlock an improved tail attack_
 _Obtain 200 stars to unlock endless rolling_
 </pre></big>
 
+You should earn this during The Volcano.\
+Not only this upgrade makes the roll move a good way to move faster in the levels, it also makes you almost invincible to enemies while using it, especially to pirates. This makes defeating enemies much easier, though you need to steer well to have a proper use of it.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375826.png">
 
@@ -1156,6 +1162,8 @@ _Obtain 200 stars to unlock endless rolling_
 _Obtain 250 stars to unlock unlimited boomerangs_
 </pre></big>
 
+You should earn this during Hunter's Galleon.\
+Infinite amount of boomerangs means you can actually use them whenever without worrying about their amount and against even other enemies besides those that can shoot you, though better aim is required for the other enemies. What's also of note is that you will always carry boomerangs, and can bring them even in sections that do not have them normally.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375827.png">
 
