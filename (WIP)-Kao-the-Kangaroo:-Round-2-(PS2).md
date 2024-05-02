@@ -152,6 +152,10 @@ _Clear Beavers' Forest_
 
 `PROGRESSION`
 
+The first level of the game will help you getting introduced to the platforming and combat with Kao! You'll also be introduced with the ability to throw nuts, how you can throw them far by building the bar all the way, and the very first "vehicle" section, the barrel; not too difficult, but can be in the first one with the strong river. The second barrel is not as difficult to collect the ducats, almost a straight line.\
+You'll reach a windmill that is stopped. You'll need to save a beaver inside it to make it move the platforms outside again. The platforms will take you up to another caged beaver and to the next part of the level.\
+At the end, you'll be riding a badger to try to get other tiny badgers to their homes. When you've done that, mushroom will appear from the ground that can lead you to the exit.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375767.png">
 
 <big><pre>
@@ -275,7 +279,11 @@ _Clear The Great Escape_
 </pre></big>
 
 `PROGRESSION`
-    
+
+Right away, you need to escape from a bear that can defeat you immediately if it reaches you. You need to grab the purple power-ups to escape it, while also avoiding holes and jumping on springs to get to parts of the path. This running section is divided in two parts, with a checkpoint in between, and different ducats that are scattered in each section that may require some trial and error to get them all. One part in the second section in particular is split in two directions, each having ducats to collect. You may need to fall on the water to get them all.\
+After the running part, the game will introduce you to the boomerang, you'll ranged attack, albeit limited and requiring to be restocked sometimes. Not all levels have them, but they are mostly used to defeat enemies that can shoot from a distance in later levels.\
+In between saving other beavers, throwing nuts to make platforms to cross rivers, and jumping on moving platforms in the cave, we'll find ourselves at the end, needing to lead a walking dynamate thing to a spring that is covered in ice. Lead it in between the stones and make it collide with the ice, then take the spring to the end of the level.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375770.png">
 
 <big><pre>
@@ -777,7 +785,25 @@ Collectibles | Total |
 
 (4) Crystals: After opening the house that has a tank inside, get inside the house. Two crystals are on each end of the entrance.
 
+(1) Star: after destroying the icebers with the tank and moving accross them, there'll be a hunter on the other side to defeat.
 
+(2) Ducats: Two ducats will be behind the hunter. These are in front of the cobweb.
+
+(4) Stars: Instead of jumping on the cobwebs, drop down for a star that was right under you. By dropping down, three ice spikey guy will appear.
+
+(6) Ducats: Go back up with the spring and climb the cobwebs. Five ducats are on the cobwebs, while one is at the end, to the left.
+
+(11) Ducats, (2) Stars: Before the slide, one hunter (that is in no way affected by the ice) will stand at the beginning of it that gives a star. Two ducats will star on the left, then two moving to the right. After these two is a star in the middle. Then four will be to the left, and the other three will be to the right of the slide. You can always try to jump and hover, or even hit the obstacles to get to them.
+
+(5) Ducats, (1) Crystal, (1) Star: At the end of the slide, and after your encounter with the hunter, to the right are six barrels and one star behind them. The barrel at the center contains a bomb, the rest have ducats. On top of the cages near the star is a crystal.
+
+(2) Ducats: To the left of the slide, two barrels are near a cage that contain two ducats.
+
+(1) Ducat: In front of the entrance that'll lead you to a spring, two barrels close to each other in the middle. One of the has a ducat, the other has a bomb.
+
+(2) Ducats: Near the spring, the two barrels near the wall have ducats. The one closer to the spring has a bomb.
+
+(5) Ducats:
 
 </details>
 
