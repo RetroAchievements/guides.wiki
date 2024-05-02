@@ -731,6 +731,56 @@ Collectibles | Total |
 **Crystals** | 20 |
 **Stars** | 25 |
 
+<details><summary>Collectibles Checklist</summary>
+
+(7) Ducats: You'll find them all on the path, passing through icicles and rocks.
+
+(12) Ducats: On the ice slide. This line starts to the left and then move to the center.
+
+(12) Ducats: After a jump during the ice slide, try to keep at the center to get the second formation of ducats.
+
+(7) Ducats: When you reach the end of the slide, some ducats will be on the ice, with one being outside of it, near the hanged fish.
+
+(2) Stars: In this area, two iced spike guys will show up when you're near the end of the ice. Each one has one star.
+
+(1) Star: To the left of the hanged fish, near the ice, one star sits in between two trees.
+
+(3) Ducats: From the trees near the ice, the house near them has one ducat behind it and around it. If you hit the bell, a bear will show up to give you a ducat.
+
+(4) Ducats, (2) Crystals, (1) Star: Moving to the next house near the water. Ringing the bell will make a bear appear, giving you a ducat. Behind the house there are two crystals, three ducats and a star sitting there.
+
+(1) Star: After destroying the ice with the tank to make some platforms to jump on, you'll face a hunter that gives a star on defeat.
+
+(1) Crystals: Right where you fought the hunter, behind the tree to the right is a crystal.
+
+(2) Crystals: In front of the iced lilybug, go to the right, behind a tree, to find two crystals.
+
+(1) Star: To the right of the cliff you're supposed to reach by moving the iced lilybug, there's a star.
+
+(5) Ducats: After reaching the cliff by pushing the iced lilybug, the ducats are all on this path through the icicles.
+
+(4) Ducats, (2) Crystals, (1) Star: When you reach the house by jumping down a platform, punch the bell to make a bear appear, giving you a ducat. Behind the house are three ducats and two crystals, with one star behind a tree.
+
+(4) Ducats, (1) Star: After pressing the button and going up with the spring, proceed through the platforms until there's a spring. Taking the spring will also get you these ducats and the star in the air.
+
+(1) Star: After this spring, one hunter will be on a lone platform guarding a chest with the flying helmet. He also gives out a star.
+
+(5) Ducats: In the cave you reach with the flying helmet. Some are next to where the icicle will fall if near enough.
+
+(4) Ducats, (1) Crystal: After jumping over the big icicles with another ice cube, one crystal will be on an opening to the right, while the ducats are on a line that'll lead you to a slide.
+
+(5) Ducats, (1) Stars: One ducat will be at the beginning of the slide. Two will be at the center, then the third one will be outward of the slide. Fourth one will be center, and the star will be inward of the slide, close to the wall.
+
+(2) Stars: After the slide, near the bell there are two iced spike guys that'll drop down if you move close to them.
+
+(5) Ducats, (2) Stars, (3) Crystals: On the next tiny island with a house and a hunter. Defeat the hunter for a star and then get to the island. Three crystals will be to the left, behind some trees. The ducats will be around the house, and one you can get by punching the bell of the house, from a bear. A star can be found to the right of the house.
+
+(4) Crystals: After opening the house that has a tank inside, get inside the house. Two crystals are on each end of the entrance.
+
+
+
+</details>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375836.png">
 
 <big><pre>
