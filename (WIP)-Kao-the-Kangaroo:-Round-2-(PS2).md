@@ -559,7 +559,117 @@ Collectibles | Total |
 **Ducats** | 200 |
 **Crystals** | 20 |
 **Stars** | 20 |
-    
+
+<details><summary>Collectibles Checklist</summary>
+
+(2) Ducats: In the exit of the cave where you begin/
+
+(1) Star: The predator plant that the game re-introduces holds one star.
+
+(1) Ducat: When you're out of the cave, knock at the door of the house to the left to have a Beaver come out and give you one ducat.
+
+(3) Ducats: From the right of the door of the house, there are three vases that contain three ducats.
+
+(2) Ducats: To the right of the vases, two ducats are in the direction of a tree.
+
+(3) Crystals: Behind the house.
+
+(5) Ducats, (3) Crystals, (3) Stars: In front of the house, there's a path behind a waterfall that has all of these collectibles.
+
+(4) Ducats: Onto the path you have to take, near the house, different platforms that have one ducat on each of them.
+
+(2) Ducats: One on the bridge, and one at the end of it.
+
+(2) Ducats: After crossing the bridge, to the right, on a cliff.
+
+(6) Ducats: After passing through a heart, one ducat is on the lower cliff, while five are together on the higher one.
+
+(1) Star: After these ducats, a bee will spawn, that gives you a star on defeat.
+
+(2) Ducats: After the bee, these two are on the bridge.
+
+(1) Star: After the second bridge, another bee will spawn, holding a star.
+
+(5) Ducats: Two ducats will be on two clifs that'll lead you down a shore, while three will be inside three boxes down there.
+
+(6) Ducats: After reaching the first destination with the boat, three ducats will be inside three boxes to the right of the entrance, while three are to the left.
+
+(3) Ducats: After the toxic plants, you should see three ducats at the end.
+
+(1) Star: Right next to the ducats, another bee will show up.
+
+(2) Ducats, (2) Crystals: To the right, just after passing through the toxic plants, behind a three, there are two crystals on top of two boxes, that contain two ducats.
+
+(2) Ducats, (1) Star: The two ducats on the bridges that are connecting this tiny island. In this tiny island, there's also a hammer guy that has a star.
+
+(6) Ducats, (4) Crystals, (2) Stars: After the hammer guy, in front of the platforms that'll take you up, go left instead to take all the collectibles that are surrounding the tiny island.
+
+(3) Ducats: Going back to the platforms, take them to go up, along with three ducats.
+
+(1) Ducat: When you've reached the upper part, to the right there's a lone box that contains a ducat.
+
+(2) Ducats: On the first bridge, after entering the tiny house on the upper part of the level.
+
+(7) Ducats: After passing through the first bridge, the next tiny house contains seven boxes with one ducat each.
+
+(2) Ducats: On the second bridge, after you leave the second house.
+
+(14) Ducats, (3) Crystals: After freeing the Beaver and reaching the next destination with the boat, this area behind a waterfall has three ducats on a line, seven all together to the left of this area, and four boxes next to them that have four ducats. Next to the boxes are three crystals.
+
+(3) Ducats, (2) Stars: After pressing the button and reaching the next area with the boat, you'll be greeted by two spiky enemies that have one star each. To the left of the area there are three ducats in a line.
+
+(3) Ducats: Crossing the wooden pillars to get down to a button, there are three ducats next to it.
+
+(3) Ducats: Reaching the next destination with the boat after the section with the wooden pillars, three boxes that are next to a bell.
+
+(3) Ducats: To the left, on some cliffs that'll take you up, two ducats are on each of them, and one at the end, to the right.
+
+(4) Ducats, (1) Star: An hammer guy is waiting for you at the top, giving you a star on defeat. Behind him is a chest that contains four ducats.
+
+(3) Ducats: Two are on the bridge to the left, and one is at the end of it.
+
+(1) Star: After moving forward with the cobwebs, a carnivorous plant will be at the other side, giving a star.
+
+(2) Ducats, (1) Star: After the second set of cobwebs, you'll reach an area that has one ducat on each end of it, and an hammer guy with a star in the middle of it.
+
+(5) Ducats: Five ducats will be in the second platform, in the dark cave.
+
+(5) Ducats: Another five ducats will be in the fourth platform, in the dark cave.
+
+(5) Ducats: And another five in the sixth platform, in the dark cave.
+
+(4) Ducats: At the end of the dark cave, one ducat will be in front of the caged beaver, and next to it are three vases with one ducat each.
+
+(3) Ducats: After releasing the Beaver, these three ducats will be on the path back with the spring, right next to the cage.
+
+(5) Ducats: On the final destination with the boat, you should see two ducats near a bell, and behind it three boxes containing one ducat each.
+
+(6) Ducats: Passing through the toxic plant, four ducats will be on the first platform, and the next two have one ducat each.
+
+(1) Ducats: After the porcupines, one lone ducat will be on the next platform.
+
+(4) Ducats: After reaching the shore, there are four boxes all lined up on the left containing one ducat each.
+
+(4) Ducats: The rest of the ducats in here are on the cliff and at the top of it.
+
+(2) Ducats: Take the spring to grab two ducats in the air.
+
+(1) Crystals, (1) Star: After taking the spring, one hammer guy will be on the other side, and behind you there is a crystals at the edge of the cliff.
+
+(10) Ducats: After the hammer guy, drop down to the two cliffs. The First one has five ducats, the second one has only one. Reaching the shore, four boxes will be next to the bell, containing one ducat each.
+
+(18) Ducats: All of these ducats can be gotten by just taking the spring to the left of the bell. They'll all be in between the springs you'll jump into.
+
+(12) Ducats, (2) Stars: Reaching the destination with the springs, Six boxes will be to the left, containing six ducats. To the right you'll see two spiky guys giving one star each, and a line of three ducats. To the other end of the shore, there are two boxes with two ducats, plus one more ducat on the step to the left that'll lead you to the big door.
+
+(5) Ducats, (2) Crystals: Five ducats will be to the left, near a snake head. The crystals will be on the far back of the snake.
+
+(5) Ducats, (2) Crystals: These are on the other side. The Two crystals to the back of the snake, while the five ducats will be all the way to the edge of the cliff.
+
+(2) Stars: Blocking the door are two hammer guys that'll also give you two stars.
+
+</details>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375777.png">
 
 <big><pre>
@@ -1077,7 +1187,7 @@ _Clear Hunter's Galleon_
 _Collect all ducats, crystals, and stars in Hunter's Galleon (pause or clear the stage to trigger)_
 </pre></big>
 
-[Video Guide](https://www.youtube.com/watch?v=-brZ2C41u_Y)
+[Video Guide](https://www.youtube.com/watch?v=pnTCGg47SWA)
 
 Collectibles | Total | 
 --- | --- |
@@ -1106,6 +1216,10 @@ _Defeat the Hunter in Final Duel, bringing an end to his kidnappings_
 
 `PROGRESSION`
 
+The Hunter will try to shoot you with his rifle from a balloon. Everytime you hit him two or three times, he will drop a bomb that makes a wave of fire you have to jump, and destroy a part of the ship that will damage you if you fall into. You need to keep doing this for a few times, until the Parrot saves you from the last bomb that will sink the ship.\
+The Parrot will drop you in some wooden platforms. The Hunter will drop bombs that can also damage the platforms. You need to be as fast as you can to go from platform to platform to reach the end.\
+At the end, the Hunter will come down and take cover to shoot you. Pick up boomerangs, destroy his cover, and hit him with the boomerangs. If his cover is almost gone, he will run to the next one. A few boomerangs will finally take down the Hunter.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375821.png">
 
 <big><pre>
@@ -1113,8 +1227,12 @@ _Defeat the Hunter in Final Duel, bringing an end to his kidnappings_
 _[Final Duel] Defeat the Hunter without taking damage_
 </pre></big>
 
-[Video Guide](https://www.youtube.com/watch?v=rMrsLadcPUM)
-    
+[Video Guide](https://www.youtube.com/watch?v=5ql_UJBaL9U)
+
+Always strafe and move while throwing boomerangs. Don't move immediately to the direction where his bullets lands, there may be a possibility that you'll be hurt by the blast of the bullet. When he's ready to throw the bombs, it is best to keep yourself to the most south end of the stage to not accidentally be on top of one of the holes of the ship that'll appear.\
+When you get to the platforms, try to not double jump as much (only if you can't reach one of the rock cubes or for emmergency), and prioritize getting to the next plaform.\
+In the final phase, always move to one direction while strafing from a distance to dodge consistently his shots. If you keep throwing boomerangs fast enough at him and you manage to hit him, you can make him unable to move or even shoot (though always keep moving in case he frees himself).
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375822.png">
 
 <big><pre>
