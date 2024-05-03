@@ -553,6 +553,9 @@ _Clear River Raid_
 
 `PROGRESSION`
 
+This stage will be about riding a boat in different locations to save the beavers that'll unlock the gates for you to proceed. The boat can move based on where Kao is positioned. Being positioned a bit to the right of the center will make the boat move lightly to the right, while positioning yourself all the way to the right will make the movement to the right much stronger. You'll need to keep this in mind to avoid the mines in the river.\
+At the end is a door guarded by two hammer guys. Defeating them will unlock you way to the Shaman.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375776.png">
 
 <big><pre>
@@ -723,7 +726,10 @@ _Clear Igloo Village_
 </pre></big>
 
 `PROGRESSION`
-    
+
+The first ice level will also give you the first introduction to the ice slide. It is as you'd expect, you'll be sliding all the way to the bottom, but you can also jump while sliding and even use the hover ability if you need to grab a collectable you missed. There will be also a tank you'll be using to break the ice and make platforms to move forward. The tanks will be guarded by balloons, and the moment you'll hop on it, the balloons will shoot bombs at you to destroy the tank. You can destroy the bombs while they are in the air, but it is better to also destroy the balloons.\
+The hunter will show up in a submarine to cause a cave-in. You need to be fast, but also careful as you may accidentally jump into an opening on the ground. At the end of the cave is a ring made with stones. Jumping in the circle will make an opening, taking you out of the level.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375781.png">
 
 <big><pre>
@@ -803,7 +809,19 @@ Collectibles | Total |
 
 (2) Ducats: Near the spring, the two barrels near the wall have ducats. The one closer to the spring has a bomb.
 
-(5) Ducats:
+(5) Ducats: After taking the spring, in the section whre a cave-in will happen. To your right is a group of five ducats.
+
+(4) Ducats, (3) Crystals: In front of the five ducats, is a lone ducat. Just in front of it are two barrels between two cages, and a ducat to the left of them. The crystals are all on top of the cages.
+
+(4) Ducats, (1) Star: Near a wall is a star. Follow the wall and you'll find two barrels and a ducat far away from them.
+
+(1) Ducat: At the start of the cave-in, instead of going right, if you go left and are fast enough, you should get to a barrel near a cage that has a ducat. You won't have enough time to get to this barrel if you go right, so you need to lose a life to get to this ducat.
+
+(1) Crystal: Before the corridor you need to get to to escape, there's one cage to the left, with a crystal on top.
+
+(1) Ducat: When you reach the first ducat of the corridor, the floor will collapse. You need to get to these ducats as fast as possible to not fall into the water.
+
+(30) Ducats, (1) Star: The ducats will be disperse in the corridor, alternating left side and right side, in groups of two or one. In the middle of the corridor, there's one star in between two ducats that won't be too much of a bother to collect. At the end of the tunnel is a group of seven ducats. Jumping into it is also the end of the stage.
 
 </details>
 
@@ -828,6 +846,8 @@ _Clear Ice Cave_
 </pre></big>
 
 `PROGRESSION`
+
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375783.png">
 
@@ -1152,7 +1172,11 @@ _Clear The Volcano_
 </pre></big>
 
 `PROGRESSION`
-    
+
+The temple may seem a labrynth at first, but it'll lead you to one way, to the place with the treasure.\
+After passing through the temple, you'll be in the volcano area. Proceed further and you'll find a crane, your way to get the treasure from the lava. When you see a chest appearing from the lava, position the crane on it and grab it. Avoid the mines that sometimes appear.\
+After grabbing 20 chests, totaling 1000 ducats, you'll exit the level.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375810.png">
 
 <big><pre>
@@ -1218,6 +1242,9 @@ _Clear Abandoned Town_
 
 `PROGRESSION`
 
+After finally paying bossman the 3000 ducats, you can finally get to the place where the pirates live.\
+In order to pass through, you'll need to hide inside a box and get picked up by a robotic arm to get to the factory. From here, you'll go through the whole town, all the way to the dock where the Hunter's ship is located. You'll need to run from the ship's shots by grabbing the purple power-ups and jumping over the cracks on the floor to not fall. After successfully evading it, you'll find the ship parked down the dock. Get to the pier next to it to enter the Hunter's Galleon.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375815.png">
 
 <big><pre>
@@ -1244,8 +1271,9 @@ _[Abandoned Town] Obtain every collectible and clear the stage in under 9 minute
 
 [Video Guide](https://www.youtube.com/watch?v=Ua7zMzgbA9s)
 
-The infinite roll ability is essential to make it in time. It lets you move faster throughout the level and breaks boxes as you go. It also helps you breaking the rolling barrels halfway through and can defeat the pirates much easier to save more time. You should always use it whenever you can.\
-
+The infinite roll ability is essential to make it in time. It lets you move faster throughout the level and breaks boxes as you go. It will also break the rolling barrels half way through to go through that section easier. You should always use it whenever you can.\
+For the pirates, it'll be much easier to take care of them with the upgraded ground pound ability. Use it constantly on them until they're defeated.\
+Don't forget the hidden room at the beginning and the hidden box in the factory that requires flying to get to!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375817.png">
 
@@ -1255,7 +1283,9 @@ _Clear Hunter's Galleon_
 </pre></big>
 
 `PROGRESSION`
-    
+
+In the final level you'll be inside the Hunter's ship, rescuing all the animals inside it and Parrot by pressing the buttons with your ground pound. Not much will be going on here, except when you'll save the Turtle, which causes water to get into the ship causing it to sink the moment you've saved the Parrot at the end. The Parrot will guide you to the exit in a higher floor, where you'll finally face the Hunter.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375818.png">
 
 <big><pre>
