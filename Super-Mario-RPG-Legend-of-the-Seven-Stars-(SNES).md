@@ -1,88 +1,165 @@
-[Super Mario RPG: Legend of the Seven Stars](https://retroachievements.org/game/471) game page
+[<img src="https://github.com/RetroAchievements/guides/assets/59191719/0a2d966b-f21f-4dbe-834d-810250b6852a">](https://retroachievements.org/game/471)
 
-## List of missable achievements
-Total: 8
+## Missable achievements
 
-*Marked have hints in the Spoiler section at the bottom due to being easy to miss
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376434.png">
 
-* 1 Suprise Box very early in the game in Mushroom Kingdom. (If you found 3 in Mushroom Kingdom then you got it. See Spoilers below for a hint.)
+<big><pre>
+[Hidden Treasure Hunter (50)](https://retroachievements.org/achievement/5880)
+_Find and take the contents of every Surprise Box in the game._
+</pre></big>
 
-    [![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/06384.png)](https://retroachievements.org/Achievement/34965) (1*)
+> [!TIP]
+There are 39 hidden chests in total, checkout all hidden chests locations [video](https://www.youtube.com/watch?v=7JOVDzohfOY).
 
-* Booster Fight or Hide (Do one of the 2, restart the game and then do the other. There is a save block in the room before this event.)
+---
 
-    [![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/06361.png)](https://retroachievements.org/Achievement/5819)
- or 
-[![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/06360.png)](https://retroachievements.org/Achievement/5816) (2)
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376382.png">
 
-* Booster Wedding (1 chance. There is a save block in the room before the wedding event so restart if you fail. )
+<big><pre>
+[Whomp Booster (5)](https://retroachievements.org/achievement/5819)
+_Win the optional battle against Booster, when caught behind the curtains._
+</pre></big>
 
-    [![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/55140.png)](https://retroachievements.org/Achievement/53380) (4)
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376407.png">
 
-* Refusing to return Peach (1 chance. Save right after finishing the wedding event)
+<big><pre>
+[Curtain Sneak (5)](https://retroachievements.org/achievement/5817)
+_Don't let Booster notice you're behind his curtains._
+</pre></big>
 
-    [![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/164429.png)](https://retroachievements.org/achievement/147273) (1)
+> [!TIP]
+Do one of the 2, restart the game and then do the other (There is a save block in the room before this event).
 
-* Visiting Land's End Early (Specific time frame) Has to be done before kicking the barrel blocking your path to Land's End
+---
 
-    [![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/164417.png)](https://retroachievements.org/Achievement/147254) (2*)
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376419.png">
 
-* Defeat Johnny without 1v1 (Boss Fight) Save before the fight
+<big><pre>
+[Win her Heart (5)](https://retroachievements.org/achievement/53380)
+_Receive a Kiss from Toadstool at Booster's Wedding._
+</pre></big>
 
-    [![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/164424.png)](https://retroachievements.org/achievement/147264) (5*)
+> [!TIP]
+Collect her lost items quickly as possible (There is a save block in the room before the wedding event so restart if you fail).
 
-* Special Reward in Seaside Town (Specific event) Save after the fight with Johnny
+---
 
-    [![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/164425.png)](https://retroachievements.org/Achievement/147265) (2*)
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376460.png">
 
-* Meeting Samus (Specific time frame)
+<big><pre>
+[ENOUGH ALREADY (1)](https://retroachievements.org/achievement/147273)
+_Refuse to take Princess Toadstool back to Mushroom Kingdom_
+</pre></big>
 
-    [![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/55374.png)](https://retroachievements.org/Achievement/53573) (5*)
+> [!NOTE]  
+After finishing the wedding event you will get this before leaving Marrymore.
 
-* Dodge Dodo Pecks (Specific event) There is a save right before the event
 
-    [![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/164126.png)](https://retroachievements.org/achievement/147267) (5*)
+---
 
-* Exor 9999 Damage (Boss fight) Save before fighting Exor
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376415.png">
 
-    [![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/164127.png)](https://retroachievements.org/achievement/147276) (3*)
+<big><pre>
+[The Unmentionables (1)](https://retroachievements.org/achievement/53293)
+_Find toadstool's '???'._
+</pre></big>
 
-* The following can be missed if you discard specific items that you can only get 1 of.
+---
 
-    [![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/36066.png)](https://retroachievements.org/Achievement/34965) (6)
-[![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/36041.png)](https://retroachievements.org/Achievement/34964) (7)
-[![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/06392.png)](https://retroachievements.org/Achievement/5956) (8)
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376448.png">
 
-## Spoilers! 
-Only expand the following if you don't care
-<details> 
-  <summary>The missable Surprise Box</summary>
-   The very first time you enter the castle in Mushroom Kingdom you get one chance (related to the running toad).
-</details>
+<big><pre>
+[It's Best to Turn Back Now (2)](https://retroachievements.org/achievement/147254)
+_Visit a part of Land's End early through Kero Sewers (Before knocking over barrel)_
+</pre></big>
 
-<details> 
-  <summary>Timeframe for refusing to return Peach</summary>
-   After finishing the wedding event you will get this before leaving Marrymore
-</details>
+> [!TIP]
+[video](https://youtu.be/xAPUU7aJRpU?si=xlAeDKsumg46urhl&t=30).
 
-<details> 
-  <summary>Timeframe for meeting Samus</summary>
-   After beating Belome in Belome Temple in Land's End, before reaching Nimbus Land
-</details>
+---
 
-<details> 
-  <summary>Johnny 1v1 Mechanic</summary>
-   There is a specific mechanic involved with whether or not Johnny will engage you in a 1v1 and it is not time related
-</details>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376454.png">
 
-<details> 
-  <summary>Exor Mechanic</summary>
-   This is the only boss with an exception to the 9999 damage from one of Geno's skills, aim for specific timing on a specific target
-</details>
+<big><pre>
+[Unfair Fighting (5)](https://retroachievements.org/achievement/147264)
+_Defeat Johnny without engaging in a 1v1 fight with him_
+</pre></big>
 
-<details> 
-  <summary>List of items that if you discard will prevent achievements</summary>
-   Mystery Egg, Lamb's Lure, Fertilizer, Seed, Any of the best weapons,
-   
-Bright Card (Can be sold only to old Toad and rebought, otherwise it is gone)
-</details>
+---
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376455.png">
+
+<big><pre>
+[Tickle Torture (2)](https://retroachievements.org/achievement/147265)
+_Receive a boxed reward for not torturing the citizens of Seaside Town_
+</pre></big>
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376423.png">
+
+<big><pre>
+[Sleepy Hero II (1)](https://retroachievements.org/achievement/53573)
+_Meet up with Samus, who's resting up for Mother Brain_
+</pre></big>
+
+> [!NOTE]
+After beating Belome in Belome Temple go back to Mushroom Kingdom.
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376456.png">
+
+<big><pre>
+[Polishing Pecks (5)](https://retroachievements.org/achievement/147267)
+_Dodge all of Dodo's pecks and obtain his Feather_
+</pre></big>
+
+> [!TIP]
+There is a save block right before the event.
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376463.png">
+
+<big><pre>
+[GENOcide (3)](https://retroachievements.org/achievement/147276)
+_Deal 9999 damage to Exor in a single attack_
+</pre></big>
+
+## Missable achievements (partial)
+
+> [!WARNING]
+The following can be missed if you discard specific items that you can only get 1 of.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376414.png">
+
+<big><pre>
+[Raising Sheeps (10)](https://retroachievements.org/achievement/34964)
+_Get Sheep Attack Item_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376437.png">
+
+<big><pre>
+[The Ultimate Weapons! (10)](https://retroachievements.org/achievement/34965)
+_Find the best weapon for each character._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376411.png">
+
+<big><pre>
+[Please Gamble Responsibly (5)](https://retroachievements.org/achievement/5956)
+_Enter Grate Guy's Casino._
+</pre></big>
+
+**List of items that if you discard will prevent achievements**
+
+- Mystery Egg
+- Lamb's Lure
+- Fertilizer
+- Seed
+- Lazy Shell, Frying Pan, Star Gun, Sonic Cymbal and Drill Claw
+- Bright Card (Can be sold only to old Toad and rebought, otherwise it is gone)
