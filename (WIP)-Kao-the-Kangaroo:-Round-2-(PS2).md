@@ -1130,7 +1130,10 @@ _[Trip to Island] From the last checkpoint, clear the volcano climb section with
 </pre></big>
 
 [Video Guide](https://www.youtube.com/watch?v=cYooXR7962g)
-    
+
+Excluding falling off into the lava and the obstacles, what you have to worry more about are the falling rocks, in the area after taking the first spring. There's one rock that you can avoid just by hugging the wall, but the next one you have to wait for it to fall before proceeding. There's also another one that'll fall on a wooden platform, but it's far enough that you should see it coming.\
+Some terrain will also break when you pass through them, but you do have the possibility to jump out of there if you're fast enough to react.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375806.png">
 
 <big><pre>
@@ -1163,7 +1166,11 @@ _[Treasure Island] From the last checkpoint, clear the stage without taking dama
 </pre></big>
 
 [Video Guide](https://www.youtube.com/watch?v=OWp-RuGv5PE)
-    
+
+In the area with the checkpoint, you have to worry about a hunter that will shoot you the moment you see him. You can either wait for him to reload, or hide behind cover, then jump and throw boomerang at them. Your safer waiting for them to reload, so that you can repeatedly throw boomerangs at them and defeat them faster (or even blocking them from moving if you are able to).\
+Near the first hunter are two crabs that sometimes appear from the sand. Be careful about them if you're passing through there, and defeat them with an upgraded ground pound.\
+For the last hunter, do the same as the first one, just don't get too close, or the balloon will shoot bombs at you. Once you've defeated the hunter, take care of the balloon. Get into a spot that is far enough for Kao to automatically aim at the balloon with the boomerangs. When it throws bombs, simply jump out of there, then reposition yourself. After destroying the balloon, go to the Pellican and you'll finish the stage.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375809.png">
 
 <big><pre>
