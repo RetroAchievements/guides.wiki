@@ -1,19 +1,21 @@
-Replace this sentence by inserting a picture/banner of the game here for visual flair if you want to.
+![Uploading KlonoaHeroes.png…]()
 
 # 1) Synopsis
 
 |   |   |
 |:--|:--|
-|Set Difficulty|Number between 1 to 10|
-|Approximate time to master|Time needed in hours)|
-|Minimum numbers of playthroughs needed|If more than one, specify the reason (like difficulty)|
-|Number of missable achievements|If the number is <5, specify what achievements|
-|Does difficulty affect achievements?|Yes/No/Not applicable|
-|Hardest achievement of the set|Achievement name here|
+|Set Difficulty|4/10|
+|Approximate time to master|30-40 hours|
+|Minimum numbers of playthroughs needed|1|
+|Number of missable achievements|14 (story boss achievements and stealth levels)|
+|Does difficulty affect achievements?|Not applicable|
+|Hardest achievement of the set|Dreamy Researcher - Info|
 
 # 2) Introduction
 
-In this section, you can give a short synopsis about the game, your feelings about the set, as well as placing credits to the achievement set makers if you so desire.
+Klonoa Heroes: Densetsu no Star Medal is an action role-playing game developed and published by Namco for the Game Boy Advance and released exclusively in Japan in 2002. It is the first (and only) game in the Klonoa series to combine both standard action-gaming elements with role-playing features.
+
+This set was released in 2024 thanks to developer [Gudra](https://retroachievements.org/user/Gudra), with the set featuring both progression, completion based on every Vision, items, and the bestiary, and custom challenges for each boss, both during their initial fight and their second match in a location called Momett House. It's a straightforward set, but due to the game being Japanese-only to this day, information found on the internet is sparse. So I took it upon myself to make the ultimate guide, one that will have everything you need for mastering this set!
 
 # 3) Walkthrough
 
@@ -2396,7 +2398,11 @@ _Discover 100% of the bestiary_
 The complete list of enemies can be found in the dropdown below. The guide is setup in such a way that you can search for these names with Ctrl+F, and it will tell you exactly in what Vision to find the enemy. There are a few exceptions:
 
 - Rare Moo LV1: These only spawn randomly. My most consistent location to find them is in Vision 4-4 on the second screen. Take the teleporter to the small island with the chest, and there will be a random amount between 0 to 4 Rare Moo LV1s here. You can exit and re-enter the screen to try again. Make sure you bring a character with high special attack to actually take them out.
-- Rare Moo LV2: These only spawn randomly. My most consistent location to find them is in Vision 7-3 on the fifth screen. Near the exit to the next screen is a small alclove with a treasure chest; this is where you will find between 0 to 2 Rare Moo LV2s. Since you are relatively close to the exit
+- Rare Moo LV2: These only spawn randomly. My most consistent location to find them is in Vision 7-3 on the fifth screen. Near the exit to the next screen is a small alclove with a treasure chest; this is where you will find between 0 to 2 Rare Moo LV2s. Since you are relatively close to the exit, just re-enter the screen over and over again. Make sure you bring a character with high special attack to actually take them out.
+- Rare Moo LV3: These only spawn randomly. To my knowledge, they appear in only one location in the entire game and this is Vision 4-EXTRA on the first screen. Near the exit to the next screen is a small alcove to the bottom-right fo it. You will find between 0 to 2 Rare Moo LV3s here. Since you are relatively close to the exit, just re-enter the screen over and over again. Make sure you bring a character with high special attack to actually take them out.
+- Unyo: The shadowy blobs that only appear during the boss fight with Boxmean.
+- Garlen Vespa and Garlen Beetle: The enemies that only appear during the boss fight with Garlen.
+- Death Spiker: Only appears during the second phase of the Nahatomb final boss battle.
 
 <details>
 <summary>
@@ -2541,6 +2547,7 @@ Nahatomb Dunkles
 _Discover the stats for all monsters in the bestiary_
 </pre></big>
 
+Defeat 10 of each enemy to register their stats in the bestiary. This is not necessary for bosses, but it is for the enemies they spawn.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469268.png">
 
@@ -2549,6 +2556,7 @@ _Discover the stats for all monsters in the bestiary_
 _Discover the information for all monsters in the bestiary_
 </pre></big>
 
+Defeat 50 of each enemy to register their stats in the bestiary. This is not necessary for bosses, but it is for the enemies they spawn.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469269.png">
 
@@ -2556,7 +2564,6 @@ _Discover the information for all monsters in the bestiary_
 [Casual Collector (5)](https://retroachievements.org/achievement/411892)
 _Give 20 Mamett Dolls to Mamett_
 </pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469270.png">
 
@@ -2564,7 +2571,6 @@ _Give 20 Mamett Dolls to Mamett_
 [Toy Aficionado (5)](https://retroachievements.org/achievement/411893)
 _Give 40 Mamett Dolls to Mamett_
 </pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469271.png">
 
@@ -2572,7 +2578,6 @@ _Give 40 Mamett Dolls to Mamett_
 [Doll Enthusiast (10)](https://retroachievements.org/achievement/411894)
 _Give 60 Mamett Dolls to Mamett_
 </pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469272.png">
 
@@ -2580,7 +2585,6 @@ _Give 60 Mamett Dolls to Mamett_
 [Figure Connoisseur (10)](https://retroachievements.org/achievement/411895)
 _Give 80 Mamett Dolls to Mamett_
 </pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469273.png">
 
@@ -2588,3 +2592,9 @@ _Give 80 Mamett Dolls to Mamett_
 [Master of Puppets (25)](https://retroachievements.org/achievement/411896)
 _Give 99 Mamett Dolls to Mamett_
 </pre></big>
+
+I've listed the Mamett Dolls per Vision, and there are also eight you can get for defeating each boss in Momett House at least once. If you have defeated all enemies on a screen **without leaving the screen** and have picked up the chest they dropped, you should very likely have them all or be close to done.
+
+If you are still missing Dolls, I would recommend checking out the time limit levels first in Moon World (6-2 and 6-EXTRA). While certainly possible, it's not unlikely that you didn't defeat all enemies at the same time while underlevelled, and every single screen has a Mamett Doll here for defeating all enemies.
+
+Remember, if you have all achievements for getting every chest in an area, then you are only missing dolls from Momett House or enemy drops. Make sure you have checked this first and foremost.
