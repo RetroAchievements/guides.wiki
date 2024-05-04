@@ -4,6 +4,7 @@ List of Guides (Alphabetical)
 |:--|:--:|:--:|
 |Densetsu no Stafy 2|[Full](Densetsu-no-Stafy-2-(Game-Boy-Advance))|[3652](https://retroachievements.org/game/3652)|
 |Golden Sun|[[m]](Golden-Sun-(Game-Boy-Advance))|[767](https://retroachievements.org/game/767)|
+|Klonoa Heroes: Densetsu no Star Medal|[Full](Klonoa-Heroes:-Densetsu-no-Star-Medal-(Game-Boy-Advance))|[4753](https://retroachievements.org/game/4753)|
 |Monster Rancher Advance 2|[Encyclopedia only](Monster-Rancher-Advance-2-(Game-Boy-Advance))|[7181](https://retroachievements.org/game/7181)|
 |Pokémon FireRed Version: Gotta Catch 'Em All|[[m]](https://github.com/RetroAchievements/guides/wiki/Pokemon-FireRed-Version-Gotta-Catch-Em-All-Achievement-Guide)|[515](https://retroachievements.org/game/515)
 |Pokémon Pinball: Ruby & Sapphire|[Full](https://github.com/RetroAchievements/guides/wiki/Pokemon-Pinball:-Ruby-&-Sapphire-(Game-Boy-Advance))|[789](https://retroachievements.org/game/789)|
