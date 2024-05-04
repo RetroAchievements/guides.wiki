@@ -1,4 +1,5 @@
-![Uploading KlonoaHeroes.png…]()
+![KlonoaHeroes](https://github.com/RetroAchievements/guides/assets/76693803/3de70c13-2939-4448-a513-5ed1e419d880)
+
 
 # 1) Synopsis
 
@@ -19,41 +20,44 @@ This set was released in 2024 thanks to developer [Gudra](https://retroachieveme
 
 # 3) Walkthrough
 
-[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 1: Vision Achievements (4 Missable)**](#step-1-dummy-step--total-points-999)
 
-Here you can give a detailed explanation about every step, such as what the achievements are about, if there are any missables in this step, general tips to make sure every achievement is gotten in one run etc.
+This step will lead you through all the Visions in the game, with complete data over the chests, the enemies to find and how many, and the Mamett Dolls. All generic information such as the complete amount is displayed right in your face, with data for every screen being under a toggle.
 
-To make this header link to the section with these achievements, go to where the step is and hover over the header. A link icon should be visible on the left of the header, which you can right-click + copy and then paste where #step-1-dummy-step--total-points-999 currently is. Remove everything of the link before "step".
+The following achievements are missable as they have do be done flawlessly on your first attempt. Make a save before the Vision to avoid missing them:
 
-You can create as many steps as you desire. Recommended is to have one step dedicated to unmissable story achievements, while the others cover game-specific steps (like no-damage bosses, item collection etc.)
-
-If the step has missables, be sure to make a bulletpoint list like below to inform the reader right away.
-
-* [Missable achievement 1](Link to achievement)
-* [Missable achievement 2](Link to achievement)
-* [Missable achievement 3](Link to achievement)
+- [Breezegale - Sneaky Vision 5](https://retroachievements.org/achievement/411785) - Save before Vision 1-5.
+- [Moon's Ruins - Sneaky Vision 4](https://retroachievements.org/achievement/411809) - Save before Vision 3-4.
+- [Lunar Base - Sneaky Vision 2](https://retroachievements.org/achievement/411849) - Save before Vision 7-2.
+- [Moon's Ruins - Sneaky Vision EXTRA](https://retroachievements.org/achievement/411867) - Save before Vision 3-EXTRA.
 
 ***
 
-[**Step 2: Dummy Step 2**](#step-2-dummy-step-2--total-points-999)
+[**Step 2: Boss Achievements (10 Missable)**](#step-2-dummy-step-2--total-points-999)
 
-Dummy step. Remove if unnecessary.
+These are all the guides for the boss achievements. During the story, you can only fight the boss once, making the challenges they have all missable. The game will let you know well in advance when you will be facing a boss, so just make a save and make sure you are prepared to take on the challenge.
 
-***
-
-[**Step 3: Dummy Step 3**](#step-3-dummy-step-3--total-points-999)
-
-Dummy step. Remove if unnecessary.
-
-# 4) Dummy Section (conclusion/tips and tricks)
-
-Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
+Every boss also has a secondary achievement for the Momett House. Here, bosses can be refought as often as you like, making them not missable. Every achievement will have a guide with my recommendations on how to approach them.
 
 ***
 
-## Step 1: Vision Achievements | **Total points: 999**
+[**Step 3: Miscellaneous Achievements**](#step-3-dummy-step-3--total-points-999)
 
-### Breezegale
+All of these achievements either can be done at any time, or are something involving completion that will be ongoing throughout the entire game, such as the Mamett Dolls and bestiary. The latter two will have additional tips for some of the more tricky monsters and dolls, so be sure to check them out if you are missing something!
+
+# 4) Additional Notes
+
+- Play with achievement challenge icons enabled. I can't stress this enough, because this will make your completion journey much easier. Developer Gudra has made it so that when all enemies are cleared on the screen, an icon will appear notifying you that you did. The game itself will not tell you.
+- Mamett Dolls are found in chests, but can also be obtained as drops from monsters, usually by clearing out the entire screen or a specific area. Make sure to pick up every chest that is dropped, and be absolutely sure that you defeat all enemies before leaving the screen. If not, the enemies respawn and defeating the monsters you ignore before will not make them drop the dolls.
+   - For the extermination achievements however, you can easily leave and re-enter a screen to only defeat the missing monsters.
+- The chest achievements only count **static** chests, and of these only the ones that contain weapons/accessoires. Chests containing food will respawn upon leaving the screen, and are therefore not counted with these achievements.
+- If you are missing Mamett Dolls near the end, check out Vision 6-2 and 6-EXTRA first and foremost. They are the most likely suspects for missing dolls.
+
+***
+
+## Step 1: Vision Achievements (4 Missable) | **Total points: 429**
+
+## Breezegale
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/467573.png">
 
@@ -110,7 +114,7 @@ _Defeat all enemies in Vision 2 in Breezegale_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -156,7 +160,7 @@ _Defeat all enemies in Vision 3 in Breezegale_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -204,7 +208,7 @@ _Defeat all enemies in Vision 4 in Breezegale_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -279,7 +283,7 @@ _Defeat all enemies in Vision 6 in Breezegale_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -307,7 +311,7 @@ _Open all unique chests laying in Breezegale_
 
 There are a total of 13 static chests to be found in Breezegale. Check each individual achievement for the locations.
 
-### Jugkettle
+## Jugkettle
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469168.png">
 
@@ -339,7 +343,7 @@ _Defeat all enemies in Vision 1 in Jugkettle Sea_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -393,7 +397,7 @@ _Defeat all enemies in Vision 2 in Jugkettle Sea_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -449,7 +453,7 @@ _Defeat all enemies in Vision 3 in Jugkettle Sea_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -505,7 +509,7 @@ _Defeat all enemies in Vision 4 in Jugkettle Sea_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -540,7 +544,7 @@ _Open all unique chests laying in Jugkettle Sea_
 
 There are a total of 26 static chests to be found in Jugkettle Sea. Check each individual achievement for the locations.
 
-### Moon's Ruins
+## Moon's Ruins
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469179.png">
 
@@ -572,7 +576,7 @@ _Defeat all enemies in Vision 1 in Moon's Ruins_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -627,7 +631,7 @@ _Defeat all enemies in Vision 2 in Moon's Ruins_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -683,7 +687,7 @@ _Defeat all enemies in Vision 3 in Moon's Ruins_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -778,7 +782,7 @@ _Defeat all enemies in Vision 5 in Moon's Ruins_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -816,7 +820,7 @@ _Open all unique chests laying in Moon's Ruins_
 
 There are a total of 31 static chests to be found in Moon's Ruins. Check each individual achievement for the locations.
 
-### Sky Temple
+## Sky Temple
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469192.png">
 
@@ -848,7 +852,7 @@ _Defeat all enemies in Vision 1 in Sky Temple_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -911,7 +915,7 @@ _Defeat all enemies in Vision 2 in Sky Temple_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -969,7 +973,7 @@ _Defeat all enemies in Vision 3 in Sky Temple_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1028,7 +1032,7 @@ _Defeat all enemies in Vision 4 in Sky Temple_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1065,7 +1069,7 @@ _Open all unique chests laying in Sky Temple_
 
 There are a total of 32 static chests to be found in Sky Temple. Check each individual achievement for the locations.
 
-### Volk City
+## Volk City
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469203.png">
 
@@ -1098,7 +1102,7 @@ _Defeat all enemies in Vision 1 in Volk City_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1155,7 +1159,7 @@ _Defeat all enemies in Vision 2 in Volk City_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1214,7 +1218,7 @@ _Defeat all enemies in Vision 3 in Volk City_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1274,7 +1278,7 @@ _Defeat all enemies in Vision 4 in Volk City_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1312,7 +1316,7 @@ _Open all unique chests laying in Volk City_
 
 There are a total of 31 static chests to be found in Volk City. Check each individual achievement for the locations.
 
-### Moon World
+## Moon World
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469214.png">
 
@@ -1345,7 +1349,7 @@ _Defeat all enemies in Vision 1 in Moon World_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1405,7 +1409,7 @@ _Defeat all enemies in Vision 2 in Moon World_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1469,7 +1473,7 @@ _Defeat all enemies in Vision 3 in Moon World_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1509,7 +1513,7 @@ _Open all unique chests laying in Moon World_
 
 There are a total of 35 static chests to be found in Moon World. Check each individual achievement for the locations.
 
-### Lunar Base
+## Lunar Base
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469223.png">
 
@@ -1544,7 +1548,7 @@ _Defeat all enemies in Vision 1 in Lunar Base_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1649,7 +1653,7 @@ _Defeat all enemies in Vision 3 in Lunar Base_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1693,7 +1697,7 @@ _Open all unique chests laying in Lunar Base_
 
 There are a total of 33 static chests to be found in Lunar Base. Check each individual achievement for the locations.
 
-### EXTRA visions
+## EXTRA visions
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469239.png">
 
@@ -1725,7 +1729,7 @@ _Defeat all enemies in Vision EXTRA in Breezegale_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1782,7 +1786,7 @@ _Defeat all enemies in Vision EXTRA in Jugkettle Sea_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1868,7 +1872,7 @@ _Defeat all enemies in Vision EXTRA in Sky Temple_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1926,7 +1930,7 @@ _Defeat all enemies in Vision EXTRA in Volk City_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -1985,7 +1989,7 @@ _Defeat all enemies in Vision EXTRA in Moon World_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -2042,7 +2046,7 @@ _Defeat all enemies in Vision EXTRA in Lunar Base_
 <details>
 <summary>
 
-### Data per screen
+#### Data per screen
 </summary>
 
 |Treasure Chests per screen||
@@ -2075,7 +2079,7 @@ _Open all unique chests laying in all EXTRA Visions_
 
 There are a total of 44 static chests to be found in the EXTRA visions. Check each individual achievement for the locations.
 
-## Step 2: Boss Achievements | **Total points: 999**
+## Step 2: Boss Achievements (10 Missable) | **Total points: 279**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/467586.png">
 
@@ -2286,7 +2290,7 @@ _Defeat Nahatomb Dunkles in Momett House in a single special attack_
 
 This achievement is not possible to do until you have found all 100 Mamett Dolls, as this will give you a special item that will boost your special attack higher than any other item. With that item equipped as well as a Yellow item, everything put into special, and 9 Honey Juice, head in with (who else) Guntz. Trigger his second special attack and don't let go of the button, then drink from Honey Juice whenever your special is low. As long as you don't shoot into the abyss, this achievement shouldn't be too much trouble.
 
-## Step 3: Miscellaneous Achievements | **Total points: 999**
+## Step 3: Miscellaneous Achievements | **Total points: 215**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/469255.png">
 
