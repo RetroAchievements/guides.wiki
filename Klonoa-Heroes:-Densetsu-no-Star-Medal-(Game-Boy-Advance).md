@@ -20,7 +20,7 @@ This set was released in 2024 thanks to developer [Gudra](https://retroachieveme
 
 # 3) Walkthrough
 
-[**Step 1: Vision Achievements (4 Missable)**](#step-1-dummy-step--total-points-999)
+[**Step 1: Vision Achievements (4 Missable)**](#step-1-vision-achievements-4-missable--total-points-429)
 
 This step will lead you through all the Visions in the game, with complete data over the chests, the enemies to find and how many, and the Mamett Dolls. All generic information such as the complete amount is displayed right in your face, with data for every screen being under a toggle.
 
@@ -33,7 +33,7 @@ The following achievements are missable as they have do be done flawlessly on yo
 
 ***
 
-[**Step 2: Boss Achievements (10 Missable)**](#step-2-dummy-step-2--total-points-999)
+[**Step 2: Boss Achievements (10 Missable)**](#step-2-boss-achievements-10-missable--total-points-279)
 
 These are all the guides for the boss achievements. During the story, you can only fight the boss once, making the challenges they have all missable. The game will let you know well in advance when you will be facing a boss, so just make a save and make sure you are prepared to take on the challenge.
 
@@ -41,7 +41,7 @@ Every boss also has a secondary achievement for the Momett House. Here, bosses c
 
 ***
 
-[**Step 3: Miscellaneous Achievements**](#step-3-dummy-step-3--total-points-999)
+[**Step 3: Miscellaneous Achievements**](#step-3-miscellaneous-achievements--total-points-215)
 
 All of these achievements either can be done at any time, or are something involving completion that will be ongoing throughout the entire game, such as the Mamett Dolls and bestiary. The latter two will have additional tips for some of the more tricky monsters and dolls, so be sure to check them out if you are missing something!
 
