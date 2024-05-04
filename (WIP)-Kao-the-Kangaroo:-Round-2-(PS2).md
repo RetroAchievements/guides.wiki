@@ -847,7 +847,8 @@ _Clear Ice Cave_
 
 `PROGRESSION`
 
-
+After falling through the opening, you'll slide into this cave. To go through this cave, you'll be riding a barrel and making giant icicles fall to make them into platforms with your tank. They will slowly sink into the water, so you should make sure to make them all fall in succession and then hurry up to the other side!\
+The rest of the level will be sliding through some slides, and escaping another collapsing cave full of ice to the exit!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375783.png">
 
@@ -863,6 +864,66 @@ Collectibles | Total |
 **Ducats** | 100 |
 **Crystals** | 20 |
 **Stars** | 25 |
+
+<details><summary>Collectibles Checklist</summary>
+
+(3) Ducats: To the left of the bouncer.
+
+(4) Ducats: Right in front of the boomerang, near the barrel.
+
+(13) Ducats, (1) Star: These are all in this section with the barrel. Of note are the last ducats and star that you can probably miss if you don't position yourself properly. Rather than being behind the line of ducats to the left, stay at the center, near enough that line to the left to still grab them. When you've collected them, immediately steer right to grab the star and the other ducats. You can always lose a life to get back to the beginning if not successful.
+
+(2) Ducats: At the end of the barrel section, there are two ducats to the direction of a closed gate. You'll be back to this gate later.
+
+(2) Ducats: In front of a group of icicles you need to jump over.
+
+(4) Stars: When you get near that group of icicles, four ice spikey guys will appear that will give you stars. If you have boomerangs, you can just pick them off from behind the icicles.
+
+(8) Ducats: In the area where you defeated the ice spike guys, to the right are two ducats in front of a group of icicles, and past that is a stack of six ducats lying there.
+
+(5) Ducats: The other path to the left has five ducats. You can either go back, or go forward and go left to that same path.
+
+(6) Ducats: Proceeding further, you should see a group of six ducats near a bell and boomerangs.
+
+(3) Crystals, (2) Stars: After the bell, there will be two hunters having one star each, and in between them are three crystals.
+
+(5) Stars: Moving forward just a bit after the hunters will make five ice spiky guys appear. Each of them giving you one star.
+
+(3) Stars: After you manage to get to the other side of the area with the giant icicles, another three ice spikey guys will appear close to the button.
+
+(2) Ducats: Past the gate are two barrels near a cage, containing one ducat each.
+
+(9) Ducats, (3) Cystals, (2) Stars: Take the spring to be back to the area before the bell. Go back to the closed gate mentioned earlier, to the left of where you've landed. The gate will be open now. Go through it, jump on a ladder to find different collectibles all around a pond.
+
+(3) Ducats, (1) Crystal, (1) Star: At the beginning of the slide, in the first ramp.
+
+(4) Ducats, (1) Crystal: On the second ramp. Get yourself a bit to the left to have a good positioning for the jump.
+
+(2) Ducats, (2) Crystals: After the second ramp, these are next to the wall to the right.
+
+(4) Ducats, (1) Crystal: After taking the spring, there will be a third ramp with collectibles.
+
+(4) Ducats, (1) Crystal: A bit after the third ramp, another fourth ramp will be there after a turn.
+
+(3) Ducats, (2) Crystals: After the fourth ramp, near the wall to the right.
+
+(1) Ducats, (3) Crystals, (1) Star: Right after the line of collectibles is another one on the fifth ramp.
+
+(4) Ducats: At the end of the slide are two spli paths. Take the one with the spring to the right to get these ducats. This spring will also take you all the way back to the beginning of the slide if needed.
+
+(3) Crystals: At the end of the slide, take the path to the left instead. The three crystals are to the right of a beaver on a platform.
+
+(1) Star: One lone hunter will be guardian the passage, giving a star on defeat.
+
+(4) Ducats: At the end of the first slide, take the spring to also get these ducats.
+
+(4) Ducats: These are also on the second spring.
+
+(12) Ducats, (1) Star: Go further until you reach the bell in a section with ice. After the first ducat, take the right to be able to collect one star there. The rest are on the path.
+
+(3) Stars: Reaching the end, you'll find the last three enemies with the final three stars.
+
+</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375784.png">
 
@@ -885,7 +946,7 @@ _Clear Down the Mountain_
 </pre></big>
 
 `PROGRESSION`
-    
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375786.png">
 
 <big><pre>
@@ -1233,12 +1294,9 @@ _[Pirate's Bay]  Defeat the Pirate Captain without taking damage_
 
 [Video Guide](https://www.youtube.com/watch?v=XxAP0NFmiHQ)
 
-If you've gotten 200 stars, you should have the upgrade to your roll attack. This will make taking no damage in this fight much easier.\
-During each of the attacks, the Pirate Captain will shoot bombs at you, or where you're trying to go. These can be dodged by simply jumping, but make sure to always dodge these bombs first to make it less risky to hit the enemies. The pirates will appear one after the other, and they can immediately hit you the moment they are close to you. Simply rolling into them will just make them jump to avoid you, so attack them with the upgraded roll to dispatch them. The parrots are essentially the same as the bees and can be defeated in the same fashion. Keep moving around them to make them attack and get stuck on the ground, then hit them with anything. Only thing here is that they are usually together, so you should wait for all of them to get stuck if they are together before attacking.\
-After defeating all the enemies in each wave, the Pirate Captain will appear, and no bombs will be shot while he's in the area. He's just as risky as the pirates to simply roll into him or to try to hit him with a normal or jump attack (even if upgraded), so use the upgraded roll to hit him. After you've hit him, you need to rule him in one of the cracks on the ground. He doesn't come at you in a straight way and will move either to the left or to the right while coming at you. Keep this in mind when you're trying to bring him to one of the cracks. Also, remember that when you ground pound him when he gets stuck, water will appear that kills you if you drop in there. If you're right on top of him when you're ground pounding, move out of there quickly!
-
-> [!TIP]
-> As noted, getting the upgraded rolling ability will make taking no damage in this fight with minimal risk. It is highly suggested to collect 200 stars for this fight. If you do not have 200 stars but have at least 100 stars, you can make do with the upgraded ground pound, though it'll require you to be more careful about the bombs and how close the enemies are to you.
+If you have gotten the upgraded roll ability by getting 200 stars, this will be very useful to hit the enemies while also avoiding the bombs. You can also use the upgraded ground pound ability, just make sure to use it after the bomb explodes to not be hit by the explosion.\
+The Pirate Captain is safe to hit with the upgraded roll attack, and especially useful to get yourself in position in one of the cracks. Try to bring him in one of these cracks by following his movements.\
+After you've hit him with a ground pound when he gets stuck, get out of there immediately! Or you'll fall into the water from the opening you'll create.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375814.png">
 
@@ -1250,7 +1308,7 @@ _Clear Abandoned Town_
 `PROGRESSION`
 
 After finally paying bossman the 3000 ducats, you can finally get to the place where the pirates live.\
-In order to pass through, you'll need to hide inside a box and get picked up by a robotic arm to get to the factory. From here, you'll go through the whole town, all the way to the dock where the Hunter's ship is located. You'll need to run from the ship's shots by grabbing the purple power-ups and jumping over the cracks on the floor to not fall. After successfully evading it, you'll find the ship parked down the dock. Get to the pier next to it to enter the Hunter's Galleon.
+In order to pass through, you'll need to hide inside a box and get picked up by a robotic arm to get to the factory. From here, you'll go through the factory and the whole town, all the way to the docks, where the Hunter's ship is located. You'll need to run from the ship's shots by grabbing the purple power-ups and jumping over the cracks on the floor to not fall. After successfully evading it, you'll find the ship parked down the dock. Get to the pier next to it to enter the Hunter's Galleon.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375815.png">
 
@@ -1278,7 +1336,7 @@ _[Abandoned Town] Obtain every collectible and clear the stage in under 9 minute
 
 [Video Guide](https://www.youtube.com/watch?v=Ua7zMzgbA9s)
 
-The infinite roll ability is essential to make it in time. It lets you move faster throughout the level and breaks boxes as you go. It will also break the rolling barrels half way through to go through that section easier. You should always use it whenever you can.\
+The usage of the infinite roll ability is essential to make it in time. It lets you move faster throughout the level and breaks boxes as you go. It will also break the rolling barrels half way through to go through that section easier. You should always use it whenever you can.\
 For the pirates, it'll be much easier to take care of them with the upgraded ground pound ability. Use it constantly on them until they're defeated.\
 Don't forget the hidden room at the beginning and the hidden box in the factory that requires flying to get to!
 
