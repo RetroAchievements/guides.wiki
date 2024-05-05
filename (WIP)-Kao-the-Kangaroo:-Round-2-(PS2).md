@@ -1153,11 +1153,8 @@ _[Lair of Poison] Defeat the Octopus while always holding the L2 button (not req
 
 [Video Guide](https://www.youtube.com/watch?v=1a-Ahb6IraM)
 
-L2 makes you swim forward. For this challenge, you basically can't stop and aim at the tentacles or the jellyfishes and you may take constant damage by bumping into them. Though on practice, this shouldn't be too bad.\
-Try to stay in the lower part and aim at the tentacles or the jellyfishes as best as you can. Your projectiles will follow the arena, meaning if they reach the curved part they will also curve, and can hit anything on the other side. You'll always get some heals whenever you reach the torpedo part, so some damage can be taken without any pressure.
-
-> [!TIP]
-> You don't need to keep L2 pressed while guiding the torpedo, but if you fill like you may fail the challenge because the achievement saw you weren't pressing L2 when taking back control of Kao, you can just keep L2 pressed for the rest of the fight. L2 doesn't do anything while guiding the torpedo anyway.
+Try to stay in the lower part and aim at the tentacles or the jellyfishes as best as you can. Your projectiles will follow the arena, meaning if they reach the curved part they will also curve, and can hit anything on the other side. You'll always get some heals whenever you reach the torpedo part, so some damage can be taken without any pressure.\
+While technically you're not needed to keep L2 pressed while guiding the torpedo, you can also still keep it pressed, as it does nothing with the torpedo and you won't have to worry about not pressing L2 in time when taking control of Kao again.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375803.png">
 
@@ -1365,6 +1362,86 @@ Collectibles | Total |
 **Ducats** | 200 |
 **Crystals** | 10 |
 **Stars** | 15 |
+
+<details><summary>Collectibles Checklist</summary>
+
+(5) Ducats: To your left where you begin, there are two ducats and three barrels with three ducats.
+
+(4) Ducats: Behind the barrels is a chest containing four ducats.
+
+(5) Ducats: After the chest, moving forward you'll see two barrels to the left and three ducats to the right.
+
+(7) Ducats: Go right, into a small section that has one chest with four ducats and three barrels with three ducats.
+
+(1) Ducat, (2) Crystals: Go through the door. You should see two cages with a barrel in the middle. Jump to reach the top of the cages to collect the crystals.
+
+(3) Ducats: In between the two spiky fishnets obstacles, there are three barrels with three ducats.
+
+(10) Ducats: After you pass through the fishnets, one ducat is behind the first cannon and to its right are three barrels with three ducats. To its left are another ducat near some cannonballs and three barrels with three ducats. To the left of the second cannon there's another ducat and a barrel with a ducat.
+
+(12) Ducats, (3) Stars: After you open the door with a roll, one pirate will be behind it with a star on defeat. To the right of the door, four ducats will be lying there and a barrel next to a boomerang. To the left of the door are three ducats and two barrels with two ducat. On the next door are one ducat on each of its sides. Behind the table are two stars.
+
+(4) Ducats: In the room with the caged animals, there's a line of four ducats, in front of the bear and the turtle's cages.
+
+(4) Ducats: After taking the stairs in the room with the cages, there are three barrels with ducats before the fishnets and one barrel with one ducat after the fishnets.
+
+(2) Ducats: Down the corridor after the fishnets.
+
+(5) Ducats, (2) Crystals: In the room with the button that opens the beavers' cage. The crystals are next to the windows.
+
+(4) Ducats: After you open the beaver's cage, you can proceed through the cage. Three ducats will be right in front of you, and a barrel to the left.
+
+(1) Star: Going forward, you should accidentally collect it. It is behind some boxes, to the left.
+
+(8) Ducats: Two barrels will block the way, and another six boxes will block the doorway to the next button.
+
+(7) Ducats: On some platforms and nets, on your way to the button that opens the bear's cage.
+
+(8) Ducats: Around the button at the bottom that extends a bridge to the other side.
+
+(5) Ducats, (1) Star: : Passing through the bridge, three ducats will be in front of the boomerangs. Another ducat will be on a platform nearby. Going to the right to the doorway is a star in front of it, and a barrel near the bell with a ducat.
+
+(9) Ducats: After passing through the first set of moving barrels, to your right is a barrel and a group of four ducats. On top of the boxes are four barrels, reachable with a jump attack.
+
+(6) Ducats: After the second set of moving barrels, immediatly to your right are two barrels with two ducats. By the stairs are four ducats.
+
+(6) Ducats, (1) Star: While going down the stairs, you should see a tiny room with six barrels and one star in the middle.
+
+(4) Ducats: Going further down to the button that opens the pellican's cage, next to the button are also four barrels with four ducats.
+
+(9) Ducats, (2) Crystals: Around the Parrot's cage are a bunch of ducats, and two crystals behind it.
+
+(3) Ducats, (1) Crystals: Behind the plant at the corner of the room is a crystals. Next to the wall is also a line of ducats.
+
+(2) Ducats, (5) Stars: In the lower side of the room, to the left of the stairs are two ducats. To the right of the stairs is a line of five stars.
+
+(9) Ducats: On the wooden platforms that'll take you to the higher level, where there's the button that'll open the turtle's cage.
+
+(3) Ducats, (1) Star: Next to the button are three ducats, with a star in the corner of the room.
+
+(5) Ducats: From were you collected the ducats next to the button, fly to the windows down there. The three windows have one ducat each. Reach the fourth window, and fly to the platform to the right, were there are no boxes. Two ducats are sitting behind the boxes.
+
+(4) Ducats: Now take the stairs that'll lead to a gate that was closed, behind the cage of the Parrot.
+
+(7) Ducats: At the blocked door, three barrels are blocking the first door, and four barrels are blocking the second door.
+
+(1) Crystal: After opening the blocked door with a roll, go immediately to the left to get a crystal hidden to the left of the door.
+
+(4) Ducats: Down the stairs, leading to the next blocked door.
+
+(4) Ducats: After breaking the second blocked door, four barrels will be to the left.
+
+(4) Ducats: After passing through the electrified obstacles, four barrels will be blocking the next doorway.
+
+(5) Ducats, (1) Crystal, (3) Stars: In the next room, starting from this level, is a pirate with a star. To the right are five barrels and two stars near them. To the left of the stairs is a hidden crystal.
+
+(9) Ducats: After the stairs, to the right is a group of nine barrels, all containing ducats.
+
+(10) Ducats: Taking the stairs to the left to go up to the button that'll open the parrot's cage, there a line of two ducats that starts from the left and finishes to the right, near the button.
+
+(4) Ducats, (1) Crystal: When you go back to the parrot and start escaping from the sinking room, the three ducats will be on the way, and the crystal is in the corner of the net.
+
+</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375819.png">
 
