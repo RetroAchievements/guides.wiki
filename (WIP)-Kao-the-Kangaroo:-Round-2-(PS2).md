@@ -1362,6 +1362,48 @@ Collectibles | Total |
 
 (4) Ducats: In the next room here with the bell, to the left of it is another stack of four ducats.
 
+(1) Ducat, (1) Crystal: When out of the factory, immediately to your right is a ducat and a crystal.
+
+(2) Ducats: To the left of the exit, are two ducats next to the boomerang.
+
+(9) Ducats, (1) Star: In this space is a hunter shooting at you holding a star. To the left of the hunter is a stack of four ducats. Next to them is one ducat between a barrel and a box, both containing one ducat. Also another two ducats near a lamp post.
+
+(1) Crystal: In the area underground where you're supposed to hit a button to lower a platform to proceed, before the net that takes you to the button is a crystal.
+
+(1) Ducat: After getting up from the lowered platform, in front of you is a lone ducat, near a lamp post.
+
+(2) Stars: Two parrots will be right next to the lamp post. Each one gives a star.
+
+(3) Ducats: Before continuing, from where you fought the parrots, to the left is an area behind the elevator with a line of ducats.
+
+(4) Ducats, (1) Crystal, (1) Star: Walk behind the big stack of boxes. Behind them are one star and one crystal together and a group of four ducats.
+
+(7) Ducats: On top of the boxes, some having one and some having two. Another one is at the top of the wall, reachable from the last stack of boxes by jumping.
+
+(4) Ducats: Four ducats will be on top of the "merlons", one on each of them.
+
+(6) Ducats: In direction of a closed gate from the "merlons", two ducats will be in front of it, and to your left will be a stack of four ducats.
+
+(2) Ducats: Go to the right of the closed gate to a ramp with two ducats on it.
+
+(2) Ducats, (1) Star: After the ramp are two ducats next to a bell, and a pirate waiting for you with a star.
+
+(1) Ducat, (3) Stars: From where you got the bell, go behind it to a section under the wooden platforms. One ducat and three stars to its right will be there.
+
+(1) Ducat: Proceed from where you defeated the pirate, then go left in the direction of the pier. One ducat will be there.
+
+(8) Ducats: From where you got that one ducat, to the left you should see a group of barrels you can jump on that'll take you to a section with the button that'll open the gate. In that section are also five ducats. Reaching the other end of this section are three ducats next to a fence.
+
+(1) Ducat: On top of the stairs from the other end is a ducat.
+
+(1) Ducat: Passing through the gate, at the end of the moving barrels is one ducat.
+
+(1) Ducat: From where you got the one ducat after the moving barrels, drop to the right to a ducat on a wood platform.
+
+(3) Ducats, (2) Stars: To the left from were you landed are also three ducats and two stars under the platform.
+
+(4) Ducats, (1) Crystal: Behind the ducat on the wood platform is a line of three ducats. To the right, again under the platform, is also one crystal and another ducat.
+
 </details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375816.png">
