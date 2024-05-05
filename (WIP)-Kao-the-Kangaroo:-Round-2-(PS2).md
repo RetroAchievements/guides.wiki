@@ -1404,6 +1404,24 @@ Collectibles | Total |
 
 (4) Ducats, (1) Crystal: Behind the ducat on the wood platform is a line of three ducats. To the right, again under the platform, is also one crystal and another ducat.
 
+(2) Ducats, (1) Crystal, (1) Star: Moving forward, on the left side, near a gate, there's one crystal and two crates with ducats, and one star behind a group of boxes. On the right side, four barrels with ducats next to a lamp post, and a box and a barrel with ducats near the door of a tower.
+
+(3) Stars: On the right side of the tower, you should see a wooden platform. Jump on it to be able to enter inside the tower. Inside are three stars.
+
+(6) Ducats, (1) Star: On to the next area, a hunter will be there, giving out a star. On the left side, the first stack of boxes are two ducats. On the second stack of boxes, two are nearby, and another two are on top of the boxes.
+
+(3) Ducats: After escaping from the ship, three ducats will be to the right.
+
+(2) Ducats: On top of the boxes to your left are two ducats.
+
+(2) Ducats: These will be in the middle of the road.
+
+(9) Ducats: Three ducats will be in the middle, four ducats will be inside four barrels to the right, two ducats inside the two boxes to the left.
+
+(4) Ducats: Three ducats can be found to the left of the stack of boxes, and one ducat will be near those boxes.
+
+(7) Ducats: Further ahead are four barrels and a ducat. Finally near a lamp post at the end are two ducats.
+
 </details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375816.png">
