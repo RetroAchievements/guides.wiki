@@ -1322,6 +1322,48 @@ Collectibles | Total |
 **Crystals** | 10 |
 **Stars** | 25 |
 
+<details><summary>Collectibles Checklist</summary>
+
+(6) Ducats: These six ducats will be hanging around to the left, near the benches.
+
+(7) Ducats: While these ducats will be from behind the huge stack of boxes, to near the factory entrance with a barrel and a box containing two ducats.
+
+(8) Ducats: Just in front of the entrance to the factory, you'll see groups of boxes and barrels, all containing ducats.
+
+(20) Ducats, (5) Crystals, (5) Stars: Get in front of the big house, near the big stack of boxes. Go to its left and follow this path until you find a ladder. Go up the ladder and enter inside the house to a secret room with a ton of collectibles.
+
+(5) Ducats: Get inside the entrance to the factory. Two barrels will be by the window to the left, while to the right by the gate you'll find two barrels and a box, all containing ducats.
+
+(3) Stars: When you get inside the factory, stay at the bottom level and go all the way to the upper right of this area. By the pillars you'll find three stars.
+
+(5) Ducats: Move the box and go up. One ducat will be right there, and further ahead are four boxes with ducats.
+
+(7) Ducats: Going past the electric fence with the box, to the left is a ducat, and to the right are two boxes and four barrels with ducats.
+
+(1) Ducats: Past the conveyor belt you'll find a lone ducat to the left, just near the elevator.
+
+(5) Ducats: After taking the elevator to the upper part, you'll find two boxes and two barrels containing ducats. On the conveyor belt to your left you;ll find a ducat in-between the two obstacles.
+
+(4) Ducats: Past the conveyor belts are four boxes with ducats, near the spring.
+
+(4) Ducats: After taking the spring, two boxes with ducats will be in front of you, and another two ducats on the conveyor belt to the right.
+
+(5) Ducats: After this conveyor belt, you can find two barrels in front and another two to the right containing ducats, and a lone ducat near the next conveyor belt.
+
+(3) Ducats: After the last conveyor belt, two ducats will be to the right. Instead of going down, jump on the boxes to the left to get another ducat.
+
+(1) Ducat: Keep going in this upper floor. You should see a wooden pillar with a ducat near it.
+
+(1) Ducat: From the pillar, get close to the orange grate to the other side and face in the direction of the beginning of this area. Fly north-west until you reach a hidden platform with a box.
+
+(5) Ducats: Go back to the top, where you went to the left on top of the big boxes. Drop down to the right for a ducat and a stack of four ducats near a button for the elevator.
+
+(4) Ducats: Take the elevator down. When you reach the bottom, right in front of you is a stack of four ducats.
+
+(4) Ducats: In the next room here with the bell, to the left of it is another stack of four ducats.
+
+</details>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375816.png">
 
 <big><pre>
