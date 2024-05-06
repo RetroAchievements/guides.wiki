@@ -41,7 +41,7 @@ Many achievements that are missable are about collecting any collectables under 
 * [Rushing Through as a Kleptomaniac (25)](https://retroachievements.org/achievement/332984)
 * [The Boxing Kangaroo Earns His Fight Money (25)](https://retroachievements.org/achievement/332995)
 
-### Clear the Levels, Collect Everything, Defeat the Bosses, Mini-games
+### Clear the Levels, Collect Everything, Mini-games
 
 Play through all the levels, and make sure to collect everything and get the upgrades! Many collectables will be out in the open, while others are either hidden inside vases, boxes, or barrels, or in the case of the stars, held by enemies that you have to defeat. Stars will also give you new moves or upgrades to some moves when you reach a certain amount.\
 After four or three levels you will face a boss, each one with a unique way to deal with them. They are not really a challenge... unless you are doing the damageless challenges, even then it would be just a bit challenging.\
