@@ -3,7 +3,7 @@
 </p>
 
 # Summary
-* **Estimated Difficulty**: 3/10
+* **Estimated Difficulty**: 4/10
 * **Approximate Time for Mastery**: 10h+
 * **Minimum Playthroughs for Mastery**: 1
 * **Missable Achievements**: 7
@@ -1199,7 +1199,10 @@ _Clear Trip to Island_
 </pre></big>
 
 `PROGRESSION`
-    
+
+This trip to the island will start with presenting to you a new "vehicle" section: you'll be riding the Pellican to reach far away platforms for flapping his wings a maximum of three times before he gives up and falls. It's sort of tricky to make him move like Kao, but won't take long to make it work.\
+Across this section of the island, you'll reach a section with lava that will slowly fill the whole area, with your only option to go up through obstacles and with the help of the pellican. Reached the highest point, the pellican will take you to the next area, and the end of the level.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375804.png">
 
 <big><pre>
@@ -1235,7 +1238,10 @@ _Clear Treasure Island_
 </pre></big>
 
 `PROGRESSION`
-    
+
+The pellican is back with a new gimmick. If you catch the fish in the air, he'll be able to flap his wings for another three times. The gaps between the section are much bigger, making it necessary to grab all the fishes to be able to reach the end.\
+Further ahead is a boulder that you have to make a path for to break the gate. You have to jump through the rings as fast as you can before it falls to do so. Past the gate are some ruins that'll bring you to a balloon you have to take down to let a pellican appear and take you to the place where the treasure is.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375807.png">
 
 <big><pre>
@@ -1363,6 +1369,12 @@ Collectibles | Total |
 **Ducats** | 1200 |
 **Crystals** | 20 |
 **Stars** | 25 |
+
+<details><summary>Collectibles Checklist</summary>
+
+
+
+</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375811.png">
 
