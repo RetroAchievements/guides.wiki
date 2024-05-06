@@ -1299,6 +1299,28 @@ Collectibles | Total |
 
 (1) Crystal, (1) Star: After breaking the wall with the boulder, you'll find a crystal and a star near the wall.
 
+(4) Ducats: Just proceeding further by proceeding further you'll find a chest containing four ducats.
+
+(4) Ducats, (2) Crystals: From where you opened the chest, jump to the platform to the left. In this platform is a chest with four ducats, and moving behind the pillars near there are two crystals.
+
+(2) Stars: From the pillar where you found the crystals, to the distance you should see a pillar that can be reached by gliding. Do so, and move behind it to find two stars.
+
+(1) Ducats: Jump back to the main path from the seprated pillar. One ducat shall be near a spring.
+
+(5) Ducats: From the spring, follow the road back to where you began in this area. In the middle of what is supposed to be a bridge is a ducat in the air, and down there is a chest that contains four ducats.
+
+(4) Ducats, (1) Star: To the side of that chest, you should see a platform with a pillar where you can land on. Go through in this area to see a chest with four ducats. Immediately to the right of this chest is also a star.
+
+(1) Ducats: Jump on the spring and climb the vines to proceed. One ducat is on the other side, near the bell.
+
+(4) Ducats, (1) Crystal: The path after you take the spring will have these ducats in it. Two ducats will be at the beginning, two will be at the end, near the bell. You'll also find a crystal near it.
+
+(1) Crystal, (1) Star: In the distance from the bell is a hunter that'll shoot at you. He gives a star, and just behind the platform where he was standing on is a crystal.
+
+(2) Stars: To the right of the hunter are two crabs that'll appear when close enough. They give one star each.
+
+(1) Crystal, (2) Stars: In the final area with the balloon, a hunter will be underneath it giving a star. Behind the middle pillar, right behind the hunter, is a crystal and a star.
+
 </details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375808.png">
