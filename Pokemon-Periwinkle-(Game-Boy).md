@@ -90,7 +90,7 @@ Different pokemons share the same location as in Pokemon Yellow.
 | 80 | Slowbro | Route 12, 13; Seafoam Island / Evolves from Slowbro (Lv 37) |
 | 81 | Magnemite | Route 9; Power Plant |
 | 82 | Magneton | Power Plant / Evolves from Magnemite (Lv 30) |
-| 83 | Farfetch'd | Routes 12, 13 |
+| 83 | Farfetch'd | Routes 12, 13 / atrade in Pewter City |
 | 84 | Doduo | Route 16, 18, 23; Cycling Road | 
 | 85 | Dodrio | Route 23; Cycling Road / Evolves from Doduo (Lv 31) |
 | 86 | Seel | Seafoam Island |
