@@ -3,7 +3,7 @@
 </p>
 
 # Summary
-* **Estimated Difficulty**: 4/10
+* **Estimated Difficulty**: 3/10
 * **Approximate Time for Mastery**: 10h+
 * **Minimum Playthroughs for Mastery**: 1
 * **Missable Achievements**: 7
@@ -19,6 +19,38 @@
 * RAGuide author: [PenguGG](https://retroachievements.org/user/PenguGG)
 
 # Introduction
+
+Welcome to the RAGuide for Kao the Kangaroo: Round 2 (PS2)!
+The Hunter is back with a Vengeance! He brought an army with him and is planning to capture all of the animals! With the help of the Parrot and the other animals, Kao has to save everyone and defeat the Hunter once and for all!
+
+Released in 2006, but first in 2003 for PC in Poland, Kao has gotten a very noticeable upgrade from the previous game. It is still a simple platformer with just a modest amount of collectibles to find, but comes with variety in the levels, from vehicles, to bosses and special levels. Kao has new moves to defeat the enemies, even using boomerangs to attack them from a far, and still stretches his neck to keep his head away from the water.
+
+# Walktrough
+
+## Playtrough #1
+
+### Missables
+
+Many achievements that are missable are about collecting any collectables under a challenge. If you fail to do the challenge, you won't be able to retry it, as the collectable will not reappear if you re-enter the level. Your only option here is to, first of all, make a save before attempting the challenge, then reload that save if you need to retry.
+
+* [Escaping a Cage Match to Reach the Docks](https://retroachievements.org/achievement/332931)
+* [A Kangaroo Out of Bond With Barrels](https://retroachievements.org/achievement/332935)
+* [Crashing Into the Bandicoot's Marathon](https://retroachievements.org/achievement/332938)
+* [Using Barrels of Ice Instead of Buckets (5)](https://retroachievements.org/achievement/332952)
+* [Melting Your Heart With Melted Loot (5)](https://retroachievements.org/achievement/332979)
+* [Rushing Through as a Kleptomaniac (25)](https://retroachievements.org/achievement/332984)
+* [The Boxing Kangaroo Earns His Fight Money (25)](https://retroachievements.org/achievement/332995)
+
+### Clear the Levels, Collect Everything, Defeat the Bosses, Mini-games
+
+Play through all the levels, and make sure to collect everything and get the upgrades! Many collectables will be out in the open, while others are either hidden inside vases, boxes, or barrels, or in the case of the stars, held by enemies that you have to defeat. Stars will also give you new moves or upgrades to some moves when you reach a certain amount.\
+After four or three levels you will face a boss, each one with a unique way to deal with them. They are not really a challenge... unless you are doing the damageless challenges, even then it would be just a bit challenging.\
+Mini-games will be unlocked when you reach a certain amount of crystals via doors that can be found in the hub world, the Dark Docks. These are not so bad, and are simple to play through.
+
+### Challenges
+
+Some of these are missable, so be sure to check the missables ones before anything. You can retry with anything that is not missable without a need to reload a save.\
+Each level has one achievement assigned to them, including the boss levels. The boss levels have your standard damageless fights, while the level ones are varied and can be just as challenging. 
 
 # General
 
@@ -100,7 +132,7 @@ Collectibles | Total |
 </details>
 
 > [!WARNING]
-> You won't be able to come back here after you leave the level. Be sure to get all the ducats here, or you'll need to start a new game.
+> If you leave this area, you won't be able to come back here to collect the ducats you didn't get. This will make [The Boxing Kangaroo Earns His Fight Money](https://retroachievements.org/achievement/332995) not possible to be earned, and you will need to restart from a new game.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375765.png">
 
@@ -938,6 +970,9 @@ First of all, hitting the walls also counts as damage, so avoid it while grabbin
 To avoid the unavoidable projectiles from the spiders, you have to hit them before they can shoot their projectile at you. When they drop down from the ceiling, that's the moment to throw the boomerang at them.
 There are two situations to watchout for: one part has two spiders appearing together. Taking damage here is unavoidable (unless you manage to hit both in time). The second spider is near the end, and it positions itself behind a wall that'll block your boomerangs. You need to be fast to not take another hit and to also collect the ducats. Stay at the center, near enough to the ducats to the left to collect them, and when you get the last one, move immediately to the right to collect the rest, then try to hit the spider. If it looks like you got hit, you actually didn't, because you were in invincibility from the first hit.
 
+> [!WARNING]
+> Taking damage more than twice will require you to either lose a life, without having touched any bells, or restarting the level.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375785.png">
 
 <big><pre>
@@ -1270,6 +1305,9 @@ _[The Volcano] Collect all the chests at the end of the stage while only pressin
 
 The moment you see bubbles appearing, move there as fast as possible, even if it might be a mine that'll appear. Sometimes, however, some bubbles appear in points where it'll still take you some time to get to them. In these cases, you're better off skipping them and wait for other bubbles to appear. You're better off skipping them if you did not get to them immediately as they appear, rather than gamble if you will grab them or not.
 
+> [!WARNING]
+> As you need to grab exactly 20 chests, any button press that won't grab any chest will mean a failed challenge. You can grab the mines and lose a life to restart, as long as you did not grab all 20 chests.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375812.png">
 
 <big><pre>
@@ -1438,6 +1476,9 @@ _[Abandoned Town] Obtain every collectible and clear the stage in under 9 minute
 The usage of the infinite roll ability is essential to make it in time. It lets you move faster throughout the level and breaks boxes as you go. It will also break the rolling barrels half way through to go through that section easier. You should always use it whenever you can.\
 For the pirates, it'll be much easier to take care of them with the upgraded ground pound ability. Use it constantly on them until they're defeated.\
 Don't forget the hidden room at the beginning and the hidden box in the factory that requires flying to get to!
+
+> [!WARNING]
+> You won't be able to just restart the level if you failed to make it in time. Make a save before grabbing anything so that you can retry by reloading the save.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375817.png">
 
