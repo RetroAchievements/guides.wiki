@@ -1251,6 +1251,56 @@ Collectibles | Total |
 **Crystals** | 20 |
 **Stars** | 25 |
 
+<details><summary>Collectibles Checklist</summary>
+
+(3) Ducats: Under a platform while moving forward, inside three barrels.
+
+(1) Star: Later you'll find a hunter shooting at you, giving a star on defeat.
+
+(2) Ducats: After the hunter, you'll find two barrels with ducats.
+
+(2) Ducats: Near the two barrels, two barrels that are near a boomerang.
+
+(1) Star: Just after these barrels is another hunter that gives out a star on defeat.
+
+(2) Ducats: After jumping through some springs, to the right of where you've landed are two barrels with two ducats.
+
+(1) Ducats: After the moving platform, to the right of the bell is a ducat near a tree.
+
+(3) Ducats: Walk on the sand to make three crabs appear. Each one gives one star.
+
+(2) Ducats: One the cliff that leads you up to the floating platforms, one ducat sits there, and near it are two barrels in the sand that gives two ducats.
+
+(12) Ducats, (2) Crystals: Move in the direction of the rocky arc, to the right of the cliffs. Three chests with four ducats each inside are there, and further back are two crystals.
+
+(1) Star: Climb the floating platforms to find a hunter on top, giving out a star.
+
+(5) Ducats, (2) Crystals: In the opposite direction of the hunter, is a cave with a ducat at the entrance. Inside is also a chest with four ducats and two crystals.
+
+(20) Ducats, (5) Crystals, (4) Stars: Near the crystals in the same cave, you should find a stone cube. Near that cube is a ladder. Climb it to find a secret room with lots of collectables.
+
+(1) Ducat: After the next set of moving platform is a ducat, near the bell.
+
+(9) Ducats: Around the first island you'll reach with the Pellican.
+
+(2) Ducats: On the next island, near the bell.
+
+(3) Ducats: At the third stop as a line of three.
+
+(5) Ducats: At the fourth stop, as a line that leads you to the last flight with the Pellican.
+
+(3) Stars: When you reach the beach, the last stop with the Pellican, three crabs should appear here in the sand, one star each.
+
+(3) Crystals: On your way forward to the bell, you should see three crystals behind some leaves to the right.
+
+(1) Ducat, (2) Stars: After taking the bell, go to the left for a ducat and two stars further back.
+
+(1) Ducat, (2) Crystals: Take the right path instead. On your way you'll also find a ducat and two crystals.
+
+(1) Crystal, (1) Star: After breaking the wall with the boulder, you'll find a crystal and a star near the wall.
+
+</details>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375808.png">
 
 <big><pre>
