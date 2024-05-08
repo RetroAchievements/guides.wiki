@@ -475,7 +475,9 @@ _Clear Great Trees_
 
 `PROGRESSION`
 
-You'll be catapulted into a forest with trees so big you won't be able to see the bottom. 
+You'll be catapulted into a forest with trees so big you won't be able to see the bottom.\
+Here you'll be introduced to the flying helmet. Repeatedly jumping while wearing it will have you gain altitude to make it possible to pass through some big gaps. It won't last for long so you have to move quickly.\
+After going through the trees and taking a dangerous slide with bombs scattered all around, you'll meet a beaver that takes you to a safe place, where they'll co-ordinate an attack against the Shaman.
 
 ***
 
@@ -1024,6 +1026,9 @@ _Clear Down the Mountain_
 </pre></big>
 
 `PROGRESSION`
+
+To make it quickly to the train with the animals, you'll be using a snowboard. It doesn't have the same control as with just going through a slide, but you do have the ability to slow down by pressing down, and you can jump on railings to ride them to either avoid obstacles or get to some collectables.\
+For a good part of the level you'll be avoiding a snowplow that wants to stop you at all costs. After you're successful in escaping it, you'll be on your way to the crystal mines.
 
 ***
 
