@@ -1445,7 +1445,27 @@ Collectibles | Total |
 
 (5) Ducats, (2) Crystals, (3) Stars: Past the lava is a guy shooting at you. Defeat him for a star. To his right are pillars where there are two stars and two crystals, one vase containing a ducat, and in the middle of both is a chest with four ducats.
 
+(3) Ducats, (2) Crystals: Past the door you'll find two crystals in the corner, and three ducats in the middle of the corridor.
 
+(21) Ducats, (1) Crystal, (3) Stars: From the right of the room, two vases with two ducats will be behind a barrel with a bomb inside. Further back are two chests with four ducats each. Behind the first chest is a line of four ducats, and behind the pillars is a star on each of them. To the left of the room, one vase in the middle has one ducat, and in a corner further to the left is a crystal. After that one vase is a line of four ducats, and to their left are two vases with two ducats. Finally, at the door is a guy that gives out one star. All of the barrels in this room contain bombs.
+
+(4) Ducats: Past the door is a line of four ducats.
+
+(1) Ducat, (2) Stars: Proceeding through the corridor until you see a bell, there are two scorpions there that give out two stars, and after them is a sole ducat.
+
+(1) Ducat, (1) Star: When you reach a tiny room with a spring, move to the left and to the right of the room to find a ducat and a star in each corner.
+
+(2) Ducats: Go to the spring to get to an upper area with these two ducats.
+
+(3) Crystals, (1) Star: After taking the spring and proceeding further, follow the tubes connected to the machinery to the right to find three crystals and a star at the end of it. The hovering ability might be useful here.
+
+(1) Star: Go to the left instead to a door that'll open when you'll aproach it. To the right you'll see a star.
+
+(4) Ducats, (1) Star: When you reach this area with lava, move to the right to find a star. Then go to the left for a line of three ducats. On the elevator you have to take is a ducat in there.
+
+(17) Ducats, (1) Star: Starting from the left of this area, after the first barrel that contains a bomb are three barrels that contain one ducat each. To the left is a line of five ducats and two barrels, one of them having one ducat and the other a bomb. Near the entrance to the treasure is a guy that gives a star on defeat. On the back are two barrels with bombs, and further back are two groups of two barrels, both of them being one with one ducat and one with a bomb. The barrel after them in the middle is a ducat. Proceeding here to back to the elevator, you'll find another bunch of barrels. The first and the last two barrels are bombs, while the rest have ducats.
+
+(1000) Ducats: Proceed to the treasure room. You'll have to use the crane to grab the treasure chests from the lava. After you've grabbed 20 of them, 1000 ducats will be added to the count.
 
 </details>
 
