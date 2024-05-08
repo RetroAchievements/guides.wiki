@@ -1304,6 +1304,22 @@ Collectibles | Total |
 **Crystals** | 20 |
 **Stars** | 20 |
 
+<details><summary>Collectibles Checklist</summary>
+
+(30) Ducats: All of these ducats will be right on the path with the pellican.
+
+(5) Ducats: After the ducats that are after the first bell of the level, you'll see two ducats on the platform, one in the air, and another two on a platform down there.
+
+(3) Stars: Turn around, where you jumped from. Three stars are underneath the platform.
+
+(9) Ducats: Proceede further, they'll be on the path.
+
+(3) Stars: After grabbing the last ducat on the platform, check underneath it for another three stars.
+
+(4) Ducats: Proceed to yet again get the other ducats. The final one will be right before the end of the pellican section
+
+</details>
+
 ***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375805.png">
