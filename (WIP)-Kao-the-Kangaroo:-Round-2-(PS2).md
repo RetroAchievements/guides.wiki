@@ -29,9 +29,9 @@ Released in 2006, but first in 2003 for PC in Poland, Kao has gotten a very noti
 
 ## Playtrough #1
 
-### Missables
+### 1. Missables
 
-Many achievements that are missable are about collecting any collectables under a challenge. If you fail to do the challenge, you won't be able to retry it, as the collectable will not reappear if you re-enter the level. Your only option here is to, first of all, make a save before attempting the challenge, then reload that save if you need to retry.
+Many achievements that are missable are about collecting anything under certain challenges. If you fail to do the challenge, you won't be able to retry it by re-entering the stage, as the collectable will not reappear if they've been collected. First of all, make sure to have a save that is before you collect anything in the level. Than, if you require to retry an achievement, abandon the game and reload the save.
 
 * [Escaping a Cage Match to Reach the Docks](https://retroachievements.org/achievement/332931)
 * [A Kangaroo Out of Bond With Barrels](https://retroachievements.org/achievement/332935)
@@ -41,13 +41,13 @@ Many achievements that are missable are about collecting any collectables under 
 * [Rushing Through as a Kleptomaniac (25)](https://retroachievements.org/achievement/332984)
 * [The Boxing Kangaroo Earns His Fight Money (25)](https://retroachievements.org/achievement/332995)
 
-### Clear the Levels, Collect Everything, Mini-games
+### 2. Clear the Levels, Collect Everything, Mini-games
 
 Play through all the levels, and make sure to collect everything and get the upgrades! Many collectables will be out in the open, while others are either hidden inside vases, boxes, or barrels, or in the case of the stars, held by enemies that you have to defeat. Stars will also give you new moves or upgrades to some moves when you reach a certain amount.\
 After four or three levels you will face a boss, each one with a unique way to deal with them. They are not really a challenge... unless you are doing the damageless challenges, even then it would be just a bit challenging.\
 Mini-games will be unlocked when you reach a certain amount of crystals via doors that can be found in the hub world, the Dark Docks. These are not so bad, and are simple to play through.
 
-### Challenges
+### 3. Challenges
 
 Some of these are missable, so be sure to check the missables ones before anything. You can retry with anything that is not missable without a need to reload a save.\
 Each level has one achievement assigned to them, including the boss levels. The boss levels have your standard damageless fights, while the level ones are varied and can be just as challenging. 
@@ -108,6 +108,7 @@ Each level has one achievement assigned to them, including the boss levels. The 
 * If you forgot a collectable and have yet to hit the next checkpoint, you can just lose a life to teleport yourself to the latest checkpoint, since you have unlimited lives.
 
 # Achievements
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375764.png">
 
 <big><pre>
@@ -133,6 +134,8 @@ Collectibles | Total |
 
 > [!WARNING]
 > If you leave this area, you won't be able to come back here to collect the ducats you didn't get. This will make [The Boxing Kangaroo Earns His Fight Money](https://retroachievements.org/achievement/332995) not possible to be earned, and you will need to restart from a new game.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375765.png">
 
@@ -174,6 +177,8 @@ Collectibles | Total |
 (5) Ducats: Jump on the boxes to reach a gate that'll open if near it, with the ducats right behind it. This passage will also take you back to area where you started.
 
 </details>
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375766.png">
 
@@ -1351,9 +1356,9 @@ _Clear The Volcano_
 
 `PROGRESSION`
 
-The temple may seem a labrynth at first, but it'll lead you to one way, to the place with the treasure.\
-After passing through the temple, you'll be in the volcano area. Proceed further and you'll find a crane, your way to get the treasure from the lava. When you see a chest appearing from the lava, position the crane on it and grab it. Avoid the mines that sometimes appear.\
-After grabbing 20 chests, totaling 1000 ducats, you'll exit the level.
+You'll finally land at the entrance of some ruins, the place where the treasure is. It may seem a labrynth at first, but it'll become a simple one-way to the location of where the treasure is after you've disabled the electric gates.\
+After passing through the ruins, you'll be in the volcano area. Proceed further and you'll find a crane, which you'll use to catch the trasure chests in the lava. When you see a chest appearing from the lava, position the crane on it and grab it. Avoid the mines that sometimes appear.\
+After grabbing 20 chests, totaling 1000 ducats in total, you'll exit the level.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375810.png">
 
@@ -1372,9 +1377,79 @@ Collectibles | Total |
 
 <details><summary>Collectibles Checklist</summary>
 
+(2) Stars: To your left of where you begin, near a palm tree are two stars.
+
+(2) Ducats, (2) Crystals: In front of the stars, near the ruins wall, two crystals will be in the corner, and near them are two vases with two ducats.
+
+(5) Ducats: Right at the entrance of the ruins you'll find a chest in front of you, containing four ducats. In the corner to the right is a vase with one ducat.
+
+(5) Ducats: To the right of the enemy inside a big vase, two vases are there with two ducats. Right to the left, is one vase with one ducat, and near the trap that blows fire is a ducat. In the corner after the trap is a vase with another ducat.
+
+(4) Ducats: When you enter the area with a hunter shooting at you, immediately to your left, against a wall, is a line of four vases with four ducats.
+
+(1) Ducat, (1) Star: In this area are two paths. Take the right, defeat the hunter for one star, and behind him is a vase with one ducat.
+
+(14) Ducats: In this path you'll find a box you can get into that will let you pass through the electric fences. In this path is also a multitude of ducats that are close to the walls or some in the middle. After passing through the electric fences, you'll find three vases with three ducats.
+
+(10) Ducats: Past the health refill, is another line of ducats near the walls. When you reach the second box you can push to jump over the electric fences, around it are vases all containing ducats.
+
+(3) Crystals: These are right next to the button that disables the electric fences.
+
+(9) Ducats: After disabling the electric fences, to your left are two ducats on the wall in front of you and another two near an enemy hiding in a vase. Go to the right to find another two ducats against a wall. One ducat is on top of a floor trap in the middle of the corridor. Take a left for another two ducats.
+
+(3) Ducats, (3) Crystals: Go back to the trap floor and go to the right. Three ducats will be to the right. Proceeding further you'll find another floor trap with a crystal on top, and two crystals right in front of it.
+
+(2) Ducats, (3) Crystals: To the right of the second floor trap is the button that'll open the way forward. To its left are two vases with two ducats, and around it are three crystals.
+
+(4) Ducats: Go back to where you found the two ducats after the first trap floor. Jump on the rubble and go rick to the exit of this area and four ducats sitting right in front.
+
+(1) Ducat, (1) Star: Past the door, to the left is a star. To the right is a vase near the flying helmet, with one ducat. 
+
+(5) Ducats: In the middle of the path with the flying helmet.
+
+(3) Ducats, (1) Star: After reaching the button, one scorpion will be near there, giving you a star if defeated. To the left of the door are three vases with three ducats.
+
+(6) Ducats: In the room with the boomerang, in the wall in front of you are two vases with two ducats. To the left of them is a chest with four ducats.
+
+(3) Ducats, (1) Star: In the next room is a hunter with a star. To the right of the hunter is a line of vases with three ducats.
+
+(1) Star: By taking the spring, you'll grab this star in the air.
+
+(3) Ducats: At the start of the running section, these will be in the middle of the path.
+
+(3) Ducats: This line will be slightly to the left.
+
+(2) Ducats: After a jump, in the middle.
+
+(2) Ducats: After another jump, in the middle still.
+
+(3) Ducats: In the middle of the path.
+
+(2) Ducats, (1) Star: After the jump, in the middle.
+
+(5) Ducats: After you've grabbed the two purple power-ups that were together, keep yourself slightly to the right to go through these two pillars. Past them is a line of five ducats.
+
+(4) Ducats, (1) Star: You'll find a star near a fallen pillar, and right behind the star is a line of ducats that goes from the middle to the right.
+
+(10) Ducats: By following this path to the right you'll get all of these, before the spring.
+
+(11) Ducat: After the spring, one ducat will be where you'll land. Jump after taking the purple power-up to the next platform for another line of ducats that starts from the left and goes to the middle of the path.
+
+(10) Ducats, (2) Stars: Until you get to the next spring, jump on the platforms and keep yourself in the middle to grab all of them.
+
+(3) Ducats, (1) Star: After another spring, there's a line of ducats that is indicating you to go to the left. After grabbing them, jump to the left. You'll find a star, the last collectable of this running section.
+
+(8) Ducats: Past the door, after the running section, two chests are behind it with four ducats each.
+
+(1) Crystal: To the right of these chests, there's a hidden crystal that is right on top of the lava.
+
+(5) Ducats, (2) Crystals, (3) Stars: Past the lava is a guy shooting at you. Defeat him for a star. To his right are pillars where there are two stars and two crystals, one vase containing a ducat, and in the middle of both is a chest with four ducats.
+
 
 
 </details>
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375811.png">
 
@@ -1392,6 +1467,8 @@ The moment you see bubbles appearing, move there as fast as possible, even if it
 > [!WARNING]
 > As you need to grab exactly 20 chests, any button press that won't grab any chest will mean a failed challenge. You can grab the mines and lose a life to restart, as long as you did not grab all 20 chests.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375812.png">
 
 <big><pre>
@@ -1403,6 +1480,8 @@ _Defeat the Pirate Captain in Pirate's Bay_
 
 The Pirate Captain will shoot bombs at you while also sending Pirates in your way, one at a time. These Pirates are more dangerous than the hammer guys, and just attacking them at front will just get you damaged immediately. They will also jump up in the air if you roll into them, but the upgraded roll can hit them just fine. Each one needs three hits to be defeated. When you've defeated three Pirates, the Pirate Captain will appear. Just like the pirates, he can hit you if you try to normally attack him, so you need to use any of the upgraded abilities with their extra range to hit him. After being hit once, he starts to spin around to try to hit you. You need to bring him to one of the cracks on the ground where you can see water coming out. When he's on top of these cracks, he will get stuck, open for one ground pound.\
 After hitting the Pirate Captain once, in the next phase, instead of pirates, he'll send parrots, while still shooting bombs at you. These act in the same way as bees, so just wait for them to get stuck on the ground and hit them. After being defeated, the Pirate Captain appears again. Hit him and then get him stuck on another crack on the ground again and ground pound him. The next and final phase will be identical to the first one with the pirates. Dispatch the pirates, then finally defeat the Pirate Captain.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375813.png">
 
@@ -1417,6 +1496,8 @@ If you have gotten the upgraded roll ability by getting 200 stars, this will be 
 The Pirate Captain is safe to hit with the upgraded roll attack, and especially useful to get yourself in position in one of the cracks. Try to bring him in one of these cracks by following his movements.\
 After you've hit him with a ground pound when he gets stuck, get out of there immediately! Or you'll fall into the water from the opening you'll create.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375814.png">
 
 <big><pre>
@@ -1428,6 +1509,8 @@ _Clear Abandoned Town_
 
 After finally paying bossman the 3000 ducats, you can finally get to the place where the pirates live.\
 In order to pass through, you'll need to hide inside a box and get picked up by a robotic arm to get to the factory. From here, you'll go through the factory and the whole town, all the way to the docks, where the Hunter's ship is located. You'll need to run from the ship's shots by grabbing the purple power-ups and jumping over the cracks on the floor to not fall. After successfully evading it, you'll find the ship parked down the dock. Get to the pier next to it to enter the Hunter's Galleon.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375815.png">
 
@@ -1546,6 +1629,8 @@ Collectibles | Total |
 
 </details>
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375816.png">
 
 <big><pre>
@@ -1564,6 +1649,8 @@ Don't forget the hidden room at the beginning and the hidden box in the factory 
 > [!WARNING]
 > You won't be able to just restart the level if you failed to make it in time. Make a save before grabbing anything so that you can retry by reloading the save.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375817.png">
 
 <big><pre>
@@ -1574,6 +1661,8 @@ _Clear Hunter's Galleon_
 `PROGRESSION`
 
 In the final level you'll be inside the Hunter's ship, rescuing all the animals inside it and Parrot by pressing the buttons with your ground pound. Not much will be going on here, except when you'll save the Turtle, which causes water to get into the ship causing it to sink the moment you've saved the Parrot at the end. The Parrot will guide you to the exit in a higher floor, where you'll finally face the Hunter.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375818.png">
 
@@ -1670,6 +1759,8 @@ Collectibles | Total |
 
 </details>
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375819.png">
 
 <big><pre>
@@ -1681,6 +1772,8 @@ _[Hunter's Galleon] From the checkpoint before the rolling barrels, reach the ne
 
 Always wait for the barrels to arrive, then move to the other side. Do this until you've reached the end. Same applies to the second corridor with the spikes, of course make sure to not step on the spikes.
 The limit on button presses is basically the minimum amount you need to press to jump over the boxes half-way through and get to the second corridor. Jump, then double jump and attack in the air to destroy the barrels to land on the bigger boxes, then jump over the fence.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375820.png">
 
@@ -1695,6 +1788,8 @@ The Hunter will try to shoot you with his rifle from a balloon. Everytime you hi
 The Parrot will drop you in some wooden platforms. The Hunter will drop bombs that can also damage the platforms. You need to be as fast as you can to go from platform to platform to reach the end.\
 At the end, the Hunter will come down and take cover to shoot you. Pick up boomerangs, destroy his cover, and hit him with the boomerangs. If his cover is almost gone, he will run to the next one. A few boomerangs will finally take down the Hunter.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375821.png">
 
 <big><pre>
@@ -1708,6 +1803,8 @@ Always strafe and move while throwing boomerangs. Don't move immediately to the 
 When you get to the platforms, try to not double jump as much (only if you can't reach one of the rock cubes or for emmergency), and prioritize getting to the next plaform.\
 In the final phase, always move to one direction while strafing from a distance to dodge consistently his shots. If you keep throwing boomerangs fast enough at him and you manage to hit him, you can make him unable to move or even shoot (though always keep moving in case he frees himself).
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375822.png">
 
 <big><pre>
@@ -1717,7 +1814,9 @@ _Obtain 50 stars to unlock the hover after double jump_
 
 You should get this during the Great Trees level.\
 Keeping X pressed after making a double jump will make you hover with a flying helmet. Very useful to make certain jumps, and can also save you if you're about to fall. But after using the hover for a while, you will star to fall much faster, so you can't use it for longer periods.
-    
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375823.png">
 
 <big><pre>
@@ -1727,7 +1826,9 @@ _Obtain 100 stars to unlock the upgraded ground pound_
 
 You should earn this during the Igloo Village level.\
 The ground pound move will now make a shockwave that hits multiple enemies around you (or even destroy multiple barrels and boxes if it annoys you to punch them one at a time). This is a great move that lets you keep some distance from the enemies to defeat them more easily.
-    
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375824.png">
 
 <big><pre>
@@ -1737,7 +1838,9 @@ _Obtain 150 stars to unlock an improved tail attack_
 
 You should earn this during Trip to Island (due to the underwater level lacking any stars to collect).\
 Just like the ground pound upgrade, this will extend the range of the tail attack to make it easier to hit enemies in the air (you can in theory use it for the normal enemies by making a short jump to reach them, but it's very easy to get hit with this move, even upgraded). The upgrade will also make you stay in the air for a little more.
-    
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375825.png">
 
 <big><pre>
@@ -1747,7 +1850,9 @@ _Obtain 200 stars to unlock endless rolling_
 
 You should earn this during The Volcano.\
 Not only this upgrade makes the roll move a good way to move faster in the levels, it also makes you almost invincible to enemies while using it, especially to pirates. This makes defeating enemies much easier, though you need to steer well to have a proper use of it.
-    
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375826.png">
 
 <big><pre>
@@ -1757,7 +1862,9 @@ _Obtain 250 stars to unlock unlimited boomerangs_
 
 You should earn this during Hunter's Galleon.\
 Infinite amount of boomerangs means you can actually use them whenever without worrying about their amount and against even other enemies besides those that can shoot you, though better aim is required for the other enemies. What's also of note is that you will always carry boomerangs, and can bring them even in sections that do not have them normally.
-    
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375827.png">
 
 <big><pre>
@@ -1793,6 +1900,8 @@ Level | Ducats | Crystals | Stars
 > [!WARNING]
 > The Starting Ship will no longer be available after you leave the area. This means the ducats will be lost forever, requiring you to start a new game. Make Sure to collect all the ducats in the level before leaving.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375828.png">
 
 <big><pre>
@@ -1802,6 +1911,8 @@ _Clear the Rope Mini-Game_
 
 You can get to this mini-game by going through the door in the Dark Docks that requires 100 crystals. The door can be found to the right of bossman.\
 Press any of the buttons that the Beaver will show to jump the rope enough times to win the mini-game. You can also recognize which buttons to press by the unique sound effect that they make when they show up.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375829.png">
 
@@ -1813,6 +1924,8 @@ _Clear the Trees Mini-Game_
 You can get to this mini-game by going through the door in the Dark Docks that requires 100 crystals. The door can be found to the left of bossman.\
 Press O and X as quickly as you can to make a bridge for Kao to pass through. You can use turbo for this if you are not able to do it quickly.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375830.png">
 
 <big><pre>
@@ -1823,7 +1936,9 @@ _Reach a score of 50 in the Shooting Mini-Game (points after death don't count)_
 You can get to this mini-game by going through the door in the Dark Docks that requires 150 crystals. The door is located behind the train station, near a big stack of boxes.\
 This mini-game can go on until you get hit at least once, but for this achievement you need to reach 50 points. You earn one point by taking down one balloon. The balloons will appear in each wave in different numbers. They will also increase in speed the more waves you reach, making it more probable to reach high enough to shoot at you with a bomb. The bombs can be destroyed before they reach you.\
 You can fire the turret very quikcly by tapping O fast enough. This will make destroying the balloons much faster with no real penalty.
-    
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375831.png">
 
 <big><pre>
@@ -1833,6 +1948,8 @@ _Clear the Race Mini-Game with a time of 1:00:00 or faster_
 
 You can get to this mini-game by going through the door in the Dark Docks that requires 200 crystals. The door can be found at the entrance of the pier where you meet the Pellican, to the left.\
 Just like the Trees mini-game, press O and X very quickly to make the Pellican go faster. You can also consider using turbo here if you can't tap fast.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375832.png">
 
