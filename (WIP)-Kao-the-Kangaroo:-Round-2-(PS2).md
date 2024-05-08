@@ -29,7 +29,7 @@ Released in 2006, but first in 2003 for PC in Poland, Kao has gotten a very noti
 
 ## Playtrough #1
 
-### 1. Missables
+### Missables
 
 Many achievements that are missable are about collecting anything under certain challenges. If you fail to do the challenge, you won't be able to retry it by re-entering the stage, as the collectable will not reappear if they've been collected. First of all, make sure to have a save that is before you collect anything in the level. Than, if you require to retry an achievement, abandon the game and reload the save.
 
@@ -41,13 +41,13 @@ Many achievements that are missable are about collecting anything under certain 
 * [Rushing Through as a Kleptomaniac (25)](https://retroachievements.org/achievement/332984)
 * [The Boxing Kangaroo Earns His Fight Money (25)](https://retroachievements.org/achievement/332995)
 
-### 2. Clear the Levels, Collect Everything, Mini-games
+### Clear the Levels, Collect Everything, Mini-games
 
 Play through all the levels, and make sure to collect everything and get the upgrades! Many collectables will be out in the open, while others are either hidden inside vases, boxes, or barrels, or in the case of the stars, held by enemies that you have to defeat. Stars will also give you new moves or upgrades to some moves when you reach a certain amount.\
 After four or three levels you will face a boss, each one with a unique way to deal with them. They are not really a challenge... unless you are doing the damageless challenges, even then it would be just a bit challenging.\
 Mini-games will be unlocked when you reach a certain amount of crystals via doors that can be found in the hub world, the Dark Docks. These are not so bad, and are simple to play through.
 
-### 3. Challenges
+### Challenges
 
 Some of these are missable, so be sure to check the missables ones before anything. You can retry with anything that is not missable without a need to reload a save.\
 Each level has one achievement assigned to them, including the boss levels. The boss levels have your standard damageless fights, while the level ones are varied and can be just as challenging. 
@@ -193,6 +193,8 @@ The first level of the game will help you getting introduced to the platforming 
 You'll reach a windmill that is stopped. You'll need to save a beaver inside it to make it move the platforms outside again. The platforms will take you up to another caged beaver and to the next part of the level.\
 At the end, you'll be riding a badger to try to get other tiny badgers to their homes. When you've done that, mushroom will appear from the ground that can lead you to the exit.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375767.png">
 
 <big><pre>
@@ -308,6 +310,8 @@ The river in this section is strong enough to make movement hard to avoid the wa
 > [!WARNING]
 > Collecting the ducats will not make them re-appear when re-entering the level. Make a save before attempting the level.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375769.png">
 
 <big><pre>
@@ -320,6 +324,8 @@ _Clear The Great Escape_
 Right away, you need to escape from a bear that can defeat you immediately if it reaches you. You need to grab the purple power-ups to escape it, while also avoiding holes and jumping on springs to get to parts of the path. This running section is divided in two parts, with a checkpoint in between, and different ducats that are scattered in each section that may require some trial and error to get them all. One part in the second section in particular is split in two directions, each having ducats to collect. You may need to fall on the water to get them all.\
 After the running part, the game will introduce you to the boomerang, you'll ranged attack, albeit limited and requiring to be restocked sometimes. Not all levels have them, but they are mostly used to defeat enemies that can shoot from a distance in later levels.\
 In between saving other beavers, throwing nuts to make platforms to cross rivers, and jumping on moving platforms in the cave, we'll find ourselves at the end, needing to lead a walking dynamate thing to a spring that is covered in ice. Lead it in between the stones and make it collide with the ice, then take the spring to the end of the level.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375770.png">
 
@@ -442,6 +448,8 @@ Collectibles | Total |
 
 </details>
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375771.png">
 
 <big><pre>
@@ -466,6 +474,10 @@ _Clear Great Trees_
 </pre></big>
 
 `PROGRESSION`
+
+You'll be catapulted into a forest with trees so big you won't be able to see the bottom. 
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375773.png">
 
@@ -570,6 +582,8 @@ Collectibles | Total |
 
 </details>
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375774.png">
 
 <big><pre>
@@ -580,6 +594,8 @@ _[Great Trees] From the checkpoint before the slide section without jumping on t
 [Video Guide](https://www.youtube.com/watch?v=K9ABsdoLJTE)
 
 Stick to the right side of the slide to avoid some of the bombs. When you go past the first health pick-up and after 3 bombs, you need to detatch from the wall to avoid two bombs that are right on the wall. After avoiding these two, either follow the wall again or avoid the last bombs and go straight to the end of the level.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375775.png">
 
@@ -592,6 +608,8 @@ _Clear River Raid_
 
 This stage will be about riding a boat in different locations to save the beavers that'll unlock the gates for you to proceed. The boat can move based on where Kao is positioned. Being positioned a bit to the right of the center will make the boat move lightly to the right, while positioning yourself all the way to the right will make the movement to the right much stronger. You'll need to keep this in mind to avoid the mines in the river.\
 At the end is a door guarded by two hammer guys. Defeating them will unlock you way to the Shaman.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375776.png">
 
@@ -718,6 +736,8 @@ Collectibles | Total |
 
 </details>
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375777.png">
 
 <big><pre>
@@ -731,6 +751,8 @@ Always make sure to double jump, and use the hover ability if you have it, when 
 Some of the enemies you can just avoid and go through the level without fighting them, but with some you're better off fighting them. Among the enemies in the level, the ones that'll probably give you trouble are the carnivore plants and the hammer guys. The plants you just approach carefully to make them attack and then you jump attack them to hit them. Get away from them and repeat for a few times. The hammer guys, for some reason, even just touching their hammer can damage you. Make sure to dodge them when they attack, and combo them from behind. If you don't trust them, you can always roll into them to safely hit them. You'll need to use the roll attack at the last part, where there are two of them, to be always moving and dodging the attacks.\
 The boat itself won't take damage if you hit a wall, but it does bounce you off, with the risk of leading you to a mine. Always stay in the middle and move only when needed. You don't need to move Kao to the end of the boat to move, even a little step can move the boat and gives you more control of it when trying to dodge the mines.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375778.png">
 
 <big><pre>
@@ -742,7 +764,9 @@ _Defeat the Shaman in Shaman's Cave_
 
 His lightning attack aims based on where you're moving, or if you're standing still at you. It does so at certain intervals that can be timed, although it's still annoying to dodge. If you don't hit the Shaman while the shield is down, the timing also gets much shorter.\
 After a few lightning attacks, he'll start to make shockwaves. These can be dodge by jumping, naturally. While he's doing shockwaves, some tiles on the ground will lit up green. Ground Pound these tiles to make the panels reachable for your boomerangs. Hitting all the panels will take down the shield, making the Shaman vulnerable. After a few hits with the boomerangs the shield will be back. Repeat everything until he's defeated.
-    
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375779.png">
 
 <big><pre>
@@ -754,7 +778,9 @@ _[Shaman's Cave] Defeat the Shaman without taking damage_
 
 To dodge the lightning safely, run in circles. It's enough to mistarget the lightning.\
 After a few attacks, the Shaman will get ready to make shockwaves. Watch for him lifting his staff, and get ready to jump. Then ground pound the tile with the green light and hit the crystals with your boomerangs. From here just hit him constatly to make him not able to attack. Do so until his shield is back, and repeat everything until defeated.
-    
+
+***
+ 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375780.png">
 
 <big><pre>
@@ -766,6 +792,8 @@ _Clear Igloo Village_
 
 The first ice level will also give you the first introduction to the ice slide. It is as you'd expect, you'll be sliding all the way to the bottom, but you can also jump while sliding and even use the hover ability if you need to grab a collectable you missed. There will be also a tank you'll be using to break the ice and make platforms to move forward. The tanks will be guarded by balloons, and the moment you'll hop on it, the balloons will shoot bombs at you to destroy the tank. You can destroy the bombs while they are in the air, but it is better to also destroy the balloons.\
 The hunter will show up in a submarine to cause a cave-in. You need to be fast, but also careful as you may accidentally jump into an opening on the ground. At the end of the cave is a ring made with stones. Jumping in the circle will make an opening, taking you out of the level.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375781.png">
 
@@ -862,6 +890,8 @@ Collectibles | Total |
 
 </details>
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375836.png">
 
 <big><pre>
@@ -875,6 +905,8 @@ The two parts that require using the tank can be done without ever needing to sh
 The only enemies that you have to bother defeating are basically anybody that shoots anything at you. Which means the spiders and the hunters. It's too risky to let them be around, especially in certain parts like the spiderwebs in the cave after the second tank. Speaking of which, when you see the hunter far away at the end of the cave, stick to the right, and try to dodge his projectiles moving to the left.\
 The collapsing cave is probably the most annoying part of this level. You need to be fast, but not too fast to possibly die to an opening appearing all of the sudden in front of you. Don't double jump too much, just jump and then double jump or use you hover ability when the floor starts to break.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375782.png">
 
 <big><pre>
@@ -886,6 +918,8 @@ _Clear Ice Cave_
 
 After falling through the opening, you'll slide into this cave. To go through this cave, you'll be riding a barrel and making giant icicles fall to make them into platforms with your tank. They will slowly sink into the water, so you should make sure to make them all fall in succession and then hurry up to the other side!\
 The rest of the level will be sliding through some slides, and escaping another collapsing cave full of ice to the exit!
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375783.png">
 
@@ -962,6 +996,8 @@ Collectibles | Total |
 
 </details>
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375784.png">
 
 <big><pre>
@@ -978,6 +1014,8 @@ There are two situations to watchout for: one part has two spiders appearing tog
 > [!WARNING]
 > Taking damage more than twice will require you to either lose a life, without having touched any bells, or restarting the level.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375785.png">
 
 <big><pre>
@@ -986,6 +1024,8 @@ _Clear Down the Mountain_
 </pre></big>
 
 `PROGRESSION`
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375786.png">
 
@@ -1002,6 +1042,8 @@ Collectibles | Total |
 **Crystals** | 0 |
 **Stars** | 0 |
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375787.png">
 
 <big><pre>
@@ -1015,6 +1057,8 @@ You CAN take damage, but it's ill advised as you'll lose control of Kao, and pos
 When the Snowplow appears for the first time, try to use the rails to avoid the ice it'll create or move to the sides to not bump into them. Don't try to jump over them, as they're too high, although the very first one is possible to jump over.
 The final part where you are running from the snowplow, keep pressing down this time to move faster and get a distance from the snowplow. At the beginning you need to move to the left to avoid an icicle that is aimed center. If you keep your speed and don't go off track too much, you'll outrun the snowplow and its icicles won't reach you. Keep at it until the end of the level.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375788.png">
 
 <big><pre>
@@ -1023,6 +1067,8 @@ _Clear Crystal Mines_
 </pre></big>
 
 `PROGRESSION`
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375789.png">
 
@@ -1038,6 +1084,8 @@ Collectibles | Total |
 **Ducats** | 130 |
 **Crystals** | 20 |
 **Stars** | 20 |
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375790.png">
 
@@ -1056,6 +1104,8 @@ When you've reached the end, there are two penguins here that can easily ruin yo
 > [!TIP]
 > There's another way to complete this challenge, requiring the usage of boomerangs. When you're about to fall from any of the jumps, throw your boomerang the moment you're starting to fall. You'll be still in the air when throwing the boomerang, allowing you to pass through the slides. Though it takes getting used to the timing.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375791.png">
 
 <big><pre>
@@ -1069,6 +1119,8 @@ You need to take down all the hunters of the train with boomerangs. Some can be 
 After defeating everyone the Engineer will appear and you'll automatically take control of the tank. His only way to attack is to throw barrels at you, which can be destroyed by simply shooting them. When it's safe, shoot at him.\
 When "defeated", you'll move to the next train with a new wave of hunters. You'll need to do this three times until you've actually defeated the Engineer.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375792.png">
 
 <big><pre>
@@ -1081,6 +1133,8 @@ _[The Station] Defeat the Engineer without taking damage_
 Moving in one direction is usually enough to dodge the projectiles. Moving a little back also helps a bit. After you've dodged a projectile, move to the opposite direction to dodge the next one. They're not that different from their level counterparts, except that they go down in just two hits. All three waves of hunters do start to the left and end to the right. Keep this in mind while moving.\
 Boss can be taken down easily if you shoot really fast. Do give priority to his projectiles, though they are very easy to hit if, again, you shoot really fast.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375793.png">
 
 <big><pre>
@@ -1089,7 +1143,13 @@ _Clear The Race to earn 1,000 ducats_
 </pre></big>
 
 `PROGRESSION`
-    
+
+You'll be put on a motorboat for a 3-lap race against some pirates for 1000 ducats.\
+Power-ups will be around the track that will give you a full bar of boost to go faster. Boost is also useful to break the wooden obstructions and to make jumps that might lead to shortcuts.\
+Winning the race will net you the promised 1000 ducats.
+
+***
+ 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375794.png">
 
 <big><pre>
@@ -1099,7 +1159,7 @@ _[The Race] Finish with a time of "2:40:00" or less_
 
 [Video Guide](https://www.youtube.com/watch?v=Qpg-8hnwZqE)
 
-All you need to do is to get to all the shortcuts in the level and you'll achieve the required time. Always jump on the fire rings to unlock the two gates, even the first one that'll leave you without turbo. Of course, make sure to always pick all the purple power-ups, as they make jumps on the ramps also possible.
+Get to all the shortcuts in the track and you'll achieve the required time. Jump on the rings of fire to make some shortcuts open for you to take (you might need the turbo to get to them). Of course make sure to not bump into any obstacle, and remember that while you're using turbo you can break through them.
 
 > [!TIP]
 > While you're using the turbo, you'll be able to break the wooden obstacles in the level without stopping. This can be useful to make some cuts or make some ramps easier to take.
@@ -1112,7 +1172,9 @@ _Clear Hostle Reef_
 </pre></big>
 
 `PROGRESSION`
-    
+
+***
+ 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375796.png">
 
 <big><pre>
@@ -1128,6 +1190,8 @@ Collectibles | Total |
 **Crystals** | 20 |
 **Stars** | 0 |
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375797.png">
 
 <big><pre>
@@ -1138,6 +1202,8 @@ _[Hostile Reef] Rescue each turtle without taking damage while riding the torped
 Get used to how the torpedo controls, and don't make too sharp turns unless necessary.\
 Even a little bump on the wall will count as damage. Also, if you are planning to break the grate at the start of the level that blocks some collectibles, know that that ride will also be counted for the achievement.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375798.png">
 
 <big><pre>
@@ -1146,7 +1212,9 @@ _Clear Deep Ocean_
 </pre></big>
 
 `PROGRESSION`
-    
+
+***
+ 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375799.png">
 
 <big><pre>
@@ -1162,6 +1230,8 @@ Collectibles | Total |
 **Crystals** | 5 |
 **Stars** | 0 |
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375800.png">
 
 <big><pre>
@@ -1171,6 +1241,8 @@ _[Deep Ocean] From the start of the stage, rescue the turtle near the end withou
 
 Despite being able to throw as many torpidoes as you want, they'll only defeat enemies if you're close enough to them. You're better off align yourself to where the enemy is coming from in your direction and then throw the torpedo at them. It is also a much safer approach.\
 Try your best to not hit any electrical obstacle, as that will result in instant death. Smokes won't kill you, but will also deal so much damage that you're better off avoiding them as best as you can. Probably the only first three smokes are the hardest to dodge. The first gate can be very unfair to not bump into because of how slow it is to open itself. You can just take damage here and move one, or try to position yourself slighty higher than the ducats before the gate to align yourself where the opening you can pass through should be. The second gate is easier to pass through at least.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375801.png">
 
@@ -1184,6 +1256,8 @@ _Defeat the Octopus in the Lair of Poison_
 The Octopus basically tells you what you need to do for this fight...\
 Shoot at the tentacles until all of them are retracted. Then guide the torpedo to the end of the tube, making sure it doesn't take too much damage or it doesn't get destoyed by the electricity. After the first attempt with the torpedo, he will sent out jellyfishes at you. Simply shoot them all, then you'll be back to shoot its tentacles. Three torpedo hits will defeat it.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375802.png">
 
 <big><pre>
@@ -1195,6 +1269,8 @@ _[Lair of Poison] Defeat the Octopus while always holding the L2 button (not req
 
 Try to stay in the lower part and aim at the tentacles or the jellyfishes as best as you can. Your projectiles will follow the arena, meaning if they reach the curved part they will also curve, and can hit anything on the other side. You'll always get some heals whenever you reach the torpedo part, so some damage can be taken without any pressure.\
 While technically you're not needed to keep L2 pressed while guiding the torpedo, you can also still keep it pressed, as it does nothing with the torpedo and you won't have to worry about not pressing L2 in time when taking control of Kao again.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375803.png">
 
@@ -1223,6 +1299,8 @@ Collectibles | Total |
 **Crystals** | 20 |
 **Stars** | 20 |
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375805.png">
 
 <big><pre>
@@ -1235,6 +1313,8 @@ _[Trip to Island] From the last checkpoint, clear the volcano climb section with
 Excluding falling off into the lava and the obstacles, what you have to worry more about are the falling rocks, in the area after taking the first spring. There's one rock that you can avoid just by hugging the wall, but the next one you have to wait for it to fall before proceeding. There's also another one that'll fall on a wooden platform, but it's far enough that you should see it coming.\
 Some terrain will also break when you pass through them, but you do have the possibility to jump out of there if you're fast enough to react.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375806.png">
 
 <big><pre>
@@ -1246,6 +1326,8 @@ _Clear Treasure Island_
 
 The pellican is back with a new gimmick. If you catch the fish in the air, he'll be able to flap his wings for another three times. The gaps between the section are much bigger, making it necessary to grab all the fishes to be able to reach the end.\
 Further ahead is a boulder that you have to make a path for to break the gate. You have to jump through the rings as fast as you can before it falls to do so. Past the gate are some ruins that'll bring you to a balloon you have to take down to let a pellican appear and take you to the place where the treasure is.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375807.png">
 
@@ -1334,6 +1416,8 @@ Collectibles | Total |
 
 </details>
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375808.png">
 
 <big><pre>
@@ -1347,6 +1431,8 @@ In the area with the checkpoint, you have to worry about a hunter that will shoo
 Near the first hunter are two crabs that sometimes appear from the sand. Be careful about them if you're passing through there, and defeat them with an upgraded ground pound.\
 For the last hunter, do the same as the first one, just don't get too close, or the balloon will shoot bombs at you. Once you've defeated the hunter, take care of the balloon. Get into a spot that is far enough for Kao to automatically aim at the balloon with the boomerangs. When it throws bombs, simply jump out of there, then reposition yourself. After destroying the balloon, go to the Pellican and you'll finish the stage.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375809.png">
 
 <big><pre>
@@ -1359,6 +1445,8 @@ _Clear The Volcano_
 You'll finally land at the entrance of some ruins, the place where the treasure is. It may seem a labrynth at first, but it'll become a simple one-way to the location of where the treasure is after you've disabled the electric gates.\
 After passing through the ruins, you'll be in the volcano area. Proceed further and you'll find a crane, which you'll use to catch the trasure chests in the lava. When you see a chest appearing from the lava, position the crane on it and grab it. Avoid the mines that sometimes appear.\
 After grabbing 20 chests, totaling 1000 ducats in total, you'll exit the level.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375810.png">
 
