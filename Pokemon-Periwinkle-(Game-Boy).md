@@ -1,8 +1,6 @@
-This is a guide focused in the Pokedex, in case of any error or extra information I missed, please send me a DM on Retroachievements: [My RA account](https://retroachievements.org/user/Maximdraco)
+This is a guide focused in the Pokedex, in case of any error or extra information I missed, please send me a DM on Retroachievements: [Maximdraco](https://retroachievements.org/user/Maximdraco)
 
-Some useful information about this game, the Battle Tent is in Celadon City, and the Trade Stone can be found in the ground, but I don't remember where, please let me know where you can find it and if any of this info is wrong.
-
-Aparently the trade evolution pokemons can evolve by level up, I don't know the exact levels for them, I would have to play the game again to know them, and see where the trade stones could be, because I'm very sure I found at least 1 in my playtrough.
+Some useful information about this game: the Battle Tent is in Celadon City, and aparently the trade evolution pokemons can evolve by level up, I don't know the exact levels for them, I would have to play the game again to know them, I'm sure that I found one trade stone at some point, but I could be mistaked this hack by another one with trade stones.
 
 Different pokemons share the same location as in Pokemon Yellow.
 
@@ -72,10 +70,10 @@ Different pokemons share the same location as in Pokemon Yellow.
 | 62 | Poliwrath | Evolves from Poliwhirl (Water Stone) |
 | 63 | Abra | Routes 5, 6, 7, 8 |
 | 64 | Kadabra | Route 7 / Evolves from Abra (Lv 16) |
-| 65 | Alakazam | Evolves from Kadabra (Trade Stone) |
+| 65 | Alakazam | Evolves from Kadabra (Lv 36) |
 | 66 | Machop | Rock Tunner; Route 9 |
 | 67 | Machoke | Victory Road / Evolves from Machop (Lv 28) |
-| 68 | Machamp | Evolves from Machoke (Trade Stone) |
+| 68 | Machamp | Evolves from Machoke (Lv 36) |
 | 69 | Bellsprout | Routes 1, 12, 13, 14, 15, 24, 25 |
 | 70 | Weepinbell | Routes 12, 13, 14, 15 / Evolves from Bellsprout (Lv 21) |
 | 71 | Victrebel | Evolves from Weepinbell (Leaf Stone) |
@@ -83,7 +81,7 @@ Different pokemons share the same location as in Pokemon Yellow.
 | 73 | Tentacruel | Evolves from Tentacool (Lv 30) |
 | 74 | Geodude | Victory Road, Mt. Moon, Rock Tunnel |
 | 75 | Graveler | Victory Road / Evolves from Geodude (Lv 25) |
-| 76 | Golem | Evolves from Graveler (Trade Stone) |
+| 76 | Golem | Evolves from Graveler (Lv 36) |
 | 77 | Ponyta | Victory Road, Cycling Road |
 | 78 | Rapidash | Victory Road / Evolves from Ponyta (Lv 40) |
 | 79 | Slowpoke | Route 12, 13; Seafoam Island |
@@ -101,7 +99,7 @@ Different pokemons share the same location as in Pokemon Yellow.
 | 91 | Cloyster | Evolves from Shellder (Water Stone) |
 | 92 | Gastly | Pokémon Tower |
 | 93 | Haunter | Pokémon Tower, Victory Road / Evolves from Gastly (Lv 25) |
-| 94 | Gengar | Victory Road / Evolves from Haunter (Trade Stone) |
+| 94 | Gengar | Victory Road / Evolves from Haunter (Lv 36) |
 | 95 | Onix | Victory Road, Rock Tunnel |
 | 96 | Drowzee | Route 11 |
 | 97 | Hypno | Evolves from Drowzee (Lv 26) |
