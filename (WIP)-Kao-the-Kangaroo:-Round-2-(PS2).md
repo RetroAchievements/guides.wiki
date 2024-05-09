@@ -294,6 +294,8 @@ Collectibles | Total |
 
 </details>
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375768.png">
 
 <big><pre>
@@ -465,6 +467,8 @@ You don't actually need to collect all of them, as you'll end up with more than 
 
 > [!WARNING]
 > If you couldn't get the required amount of ducats, you need to reload a save before entering the level, as the ducats won't be there anymore.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375772.png">
 
@@ -1073,6 +1077,10 @@ _Clear Crystal Mines_
 
 `PROGRESSION`
 
+After making an opening by jumping on some cracks at the center of the cave, you'll finally reach the Crystal Mines, which is where the train that is transporting all the captured animals located.\
+To reach it, you'll need to ride different carts to go further. After sliding through some ice, you'll finally reach were the train is currently parked.\
+Jump on the train to reach the station were the hunters and the Engineer of the train are.
+
 ***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375789.png">
@@ -1169,6 +1177,8 @@ Get to all the shortcuts in the track and you'll achieve the required time. Jump
 > [!TIP]
 > While you're using the turbo, you'll be able to break the wooden obstacles in the level without stopping. This can be useful to make some cuts or make some ramps easier to take.
 
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375795.png">
 
 <big><pre>
@@ -1177,6 +1187,9 @@ _Clear Hostle Reef_
 </pre></big>
 
 `PROGRESSION`
+
+After accepting to help the turtle, you'll be in your first (of the three) water levels. To save the turtles, you need to find the torpedoes and guide them to the cages to break them. When freed, they'll open the tunnels for you.\
+Near the end of the level, you will face a big fish that shoots projectiles at you. It is sort of hard to avoid them, but you can defeat it before he does. After defeating it, you'll find a torpedo that brings to to the end of the level.
 
 ***
  
@@ -1217,6 +1230,9 @@ _Clear Deep Ocean_
 </pre></big>
 
 `PROGRESSION`
+
+This level is sort of an auto-scroller now, because you'll be on the torpedo through a major part of it. Every time you launch the torpedo, another one will be sent to you for you to ride. You'll need to use them to defeat the enemies or break the gates that'll block the way. The level will also have a moltitude of obstacles, like gas that will damage you, and electric fences that can instantly destroy your torpedo.\
+At the end of this level, is a cage with a turtle that you have to break. The turtle will open up the way to a sunken ship. Going through the sunken ship, you'll find the lair of the Octopus.
 
 ***
  
@@ -1288,6 +1304,8 @@ _Clear Trip to Island_
 
 This trip to the island will start with presenting to you a new "vehicle" section: you'll be riding the Pellican to reach far away platforms for flapping his wings a maximum of three times before he gives up and falls. It's sort of tricky to make him move like Kao, but won't take long to make it work.\
 Across this section of the island, you'll reach a section with lava that will slowly fill the whole area, with your only option to go up through obstacles and with the help of the pellican. Reached the highest point, the pellican will take you to the next area, and the end of the level.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375804.png">
 
