@@ -1316,7 +1316,41 @@ Collectibles | Total |
 
 (3) Stars: After grabbing the last ducat on the platform, check underneath it for another three stars.
 
-(4) Ducats: Proceed to yet again get the other ducats. The final one will be right before the end of the pellican section
+(4) Ducats: Proceed to yet again get the other ducats. The final one will be right when you reach land, final part of this pellican section.
+
+(1) Ducat, (1) Star: By the pier, there's one pirate that gives a star on defeat and a barrel with a ducat inside.
+
+(3) Ducats: Near the straw house to the left, three barrels are near there with three ducats.
+
+(2) Ducats: In front of the straw house, between some palm trees, two barrels with two ducats.
+
+(7) Ducats: On the bridge that'll go back up from the water if you get near it, there is a line of ducats on it.
+
+(2) Stars: Right after crossing the bridge, jump to the right to a small land. Behind a palm tree are two stars.
+
+(6) Ducats, (1) Crystal: Proceed further through the platforms, until you hit a spring. On the destination of the spring are a circle of six ducats and one crystal in the middle.
+
+(2) Stars: Don't take the next spring. Go back a little and move the camera to the right until you see some stars on a platform. You need to fly to reach it.
+
+(2) Crystal, (4) Stars: Take the spring and the next one. On destination, to the left are two crystals behind some trees, and three stars in front of you hiding behind another tree. To your right is a pirate with a star.
+
+(2) Crystals: Further ahead, besides the flying helmet, two crystals near a wall.
+
+(1) Ducat: On a wooden platform, after a flying platform.
+
+(3) Crystals: Passing through the pier, under the rock arc, three crystals right in the middle.
+
+(1) Star: Past the rock arc, you'll find a pirate, giving a star on defeat.
+
+(3) Crystals, (3) Stars: After you've adjusted and passed through the platforms held by the balloons, look to the right for a wooden platform down there. Fly there to find three crystals to the right side and three stars to the left.
+
+(3) Crystal: After passing through the platforms with balloons, take the moving platform to a cave. Three crystals are there, before the barrel you have to take down the river.
+
+(3) Crystal: After riding the barrel, take the spring to another cave, with another three crystals in there.
+
+(3) Crystals: Climb the upward to escape the lava. You'll reach a rock bridge that'll collapse as you step on it. After that is a spring that'll take to another spring. Besides the next spring are three crystals.
+
+(17) Ducats: After taking the last spring with the pellican, all of these ducats will be on your path to the end.
 
 </details>
 
