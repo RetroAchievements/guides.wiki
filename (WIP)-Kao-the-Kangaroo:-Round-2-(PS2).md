@@ -1051,6 +1051,30 @@ Collectibles | Total |
 **Crystals** | 0 |
 **Stars** | 0 |
 
+<details><summary>Collectibles Checklist</summary>
+
+(5) Ducats: To the right of the second line of hay, four ducats disposed in a line from right to left, to a breakable crystal with a ducat behind it. Remember, for the other breakable crystals, you should aim at the center of them to not miss the ducat.
+
+(8) Ducats: After the hays, one crystal to the right with a ducat behind, followed by a line of ducats.
+
+(6) Ducats: To the right, a line of six ducats, before a line of hays.
+
+(1) Ducats: Behind that line of hays is a crystal with a ducat.
+
+(9) Ducats: Jump above the icicles and land on the rail to get to a line of three ducats and another line of six ducats.
+
+(9) Ducats: Get to the next rail right in front of you. 
+
+(14) Ducats: Four ducats will be before the next rail. Another ten will be on the rail.
+
+(10) Ducats: It's sort of tricky to get to this rail because of the icicle that'll appear in front of it. Try to jump at the last moment possible to jump over it. If you still get hit, align yourself to the rail to take it. Two ducats are in front of it, and seven are on the rail. A crystal will be at the end of it, slightly to the right. Without jumping, after you're off the rail move slightly to the right to get this ducat in the crystal.
+
+(1) Ducat: Before a jump, there's a crystal that requires you to move to the left to align yourself to the crystal, after dodging the icicle. Aligning yourself here will also make it better to get the ducats after the jump.
+
+(9) Ducats: After that jump is a line of four ducats leading to a rail, and five ducats on it.
+
+</details>
+
 ***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375787.png">
