@@ -1013,12 +1013,14 @@ _[Ice Cave] Collect all the ducats in the barrel section while only taking damag
 
 `MISSABLE`
 
-First of all, hitting the walls also counts as damage, so avoid it while grabbing the ducats.\
+[Video Guide](https://www.youtube.com/watch?v=t0uhRoWgwOY)
+
+First of all, hitting the walls also counts as damage, so avoid them while grabbing the ducats.\
 To avoid the unavoidable projectiles from the spiders, you have to hit them before they can shoot their projectile at you. When they drop down from the ceiling, that's the moment to throw the boomerang at them.
 There are two situations to watchout for: one part has two spiders appearing together. Taking damage here is unavoidable (unless you manage to hit both in time). The second spider is near the end, and it positions itself behind a wall that'll block your boomerangs. You need to be fast to not take another hit and to also collect the ducats. Stay at the center, near enough to the ducats to the left to collect them, and when you get the last one, move immediately to the right to collect the rest, then try to hit the spider. If it looks like you got hit, you actually didn't, because you were in invincibility from the first hit.
 
 > [!WARNING]
-> Taking damage more than twice will require you to either lose a life, without having touched any bells, or restarting the level.
+> Taking damage more than twice will require you to reload a save prior to starting the level to make the ducats re-appear.
 
 ***
 
