@@ -1126,6 +1126,28 @@ Collectibles | Total |
 
 (4) Ducats: To the left of where there's a closed gate. Before it are three barrels containing ducats. Past it is a lone ducat.
 
+(3) Ducat: Before jumping on the cobweb, there's a barrels beside the cube rock with a ducat. On the cobweb are two ducats.
+
+(4) Ducats, (1) Star: Before the second cobweb, two barrels are before the cube rock, and another two are besides it, all containing ducats. One star can be found besides the button on the other side.
+
+(2) Ducats: One ducat will be at the elevator. Going all the way up, another ducat will be on top of you.
+
+(5) Ducats, (2) Stars: After the elevator, one hammer guy with a star is at the entrance of the next room with the spring. Behind him is a ducat. Drop down from the right for a star. Around the spring are four ducats.
+
+(7) Crystals, (4) Stars: Take the spring. To the left of where you've landed is a star, and in front of you where you're supposed to proceed are three ice spikey guys, one star each. Look behind to see crystals all around the hole on the ground.
+
+(48) Ducats, (2) Star: These will all be found in the ice slides. If you miss any of them, either jump and fly to them, or lose a life in the lava to go back to the bell before the slide.
+
+(10) Ducats, (1) Star: You'll reach an ice section with two penguins skating (they don't give stars). Around this are are ducats disposed in a circle. Behind the crystals on the ground is a star.
+
+(3) Ducats: On the platform with the bell are three barrels with ducats.
+
+(6) Ducats, (6) Crystals: Past the bridge, in the middle of this platform are two barrels with ducats and three crystals close-by. Further back are three barrels with ducats close to a wall, and three crystals right at the edge of the platform. Another ducat is found on a tiny platform going forward.
+
+(5) Ducats: On the tracks above, from the direction of a gate are three ducats. In the direction of the cave, one ducat is next to the tracks, and another one inside the cave.
+
+(5) Ducats: Going through the cave to the station where the train is parked. Immediately to your right is a barrel with a ducat. Further to the right are three barrels with three ducats. Finally, to the left of the room is a barrel with one ducat.
+
 </details>
 
 ***
