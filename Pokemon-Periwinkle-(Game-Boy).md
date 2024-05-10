@@ -62,7 +62,7 @@ Different pokemons share the same location as in Pokemon Yellow.
 | 54 | Psyduck | Route 6 |
 | 55 | Golduck | Route 6; Victory Road / Evolves from Psyduck (Lv 33) |
 | 56 | Mankey | Routes 3, 4, 22, 23 |
-| 57 | Primape | Victory Road / Evolves from Mankey (Lv 28) |
+| 57 | Primape | Victory Road / Evolves from Mankey (Lv 25) |
 | 58 | Growlithe | Pokémon Mansion |
 | 59 | Arcanine | Evolves from Growlithe (Fire Stone) |
 | 60 | Poliwag | Victory Road |
