@@ -1075,6 +1075,12 @@ Collectibles | Total |
 
 (9) Ducats: After that jump is a line of four ducats leading to a rail, and five ducats on it.
 
+(5) Ducats: These ducats inside the crystals will be in a zig-zag section. Slow down here to be sure to get them.
+
+(7) Ducats: After the last crystal is a jump. To the other side is a crystal to the left, and i rail right after it. To be sure to grab the ducat in the crystal and the rail, try to jump when you're in the middle of the two hays. This way you'll land a bit away from the crystal, giving you time to get on the rail. Five ducats are on the rail, and at the end of it is another crystal, slightly to the left of it. Move left when you reach the end of the rail to grab this crystal.
+
+(60) Ducats: You'll be in front of a green rail. You don't need to move Kao left or right to collect the ducats in this, just to jump when Kao is in the red zone of the rail. All of these ducats will be in this section of green rails.
+
 </details>
 
 ***
