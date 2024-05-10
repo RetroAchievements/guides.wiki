@@ -1098,6 +1098,36 @@ Collectibles | Total |
 **Crystals** | 20 |
 **Stars** | 20 |
 
+<details><summary>Collectibles Checklist</summary>
+
+(5) Ducats: Five ducats will be in the air above the cracks you have to jump onto to enter the level.
+
+(1) Star: This star is right under the opening you'll create. Stay at the center of the opening to get this.
+
+(3) Stars: While falling, three ice spikey guys will also be falling with you. All of them have one star each.
+
+(8) Ducats: Around this room are barrels scattered all around containing ducats.
+
+(7) Ducats, (1) Star: Proceed further to a platform with a hammer guy and a crystal you'll throw it against a button on the wall. The hammer guy gives one star, and the barrels around this platform all contain ducats.
+
+(2) Ducats: After reaching the second cart's destination, go down the path next to it for two ducats right there.
+
+(3) Ducats, (1) Crystal, (2) Star: Going down, one hammer guy will be after you. He gives a star on defeat. The three barrels that should be near where you got down from. Two contain ducats and one contains a bomb. To the other side of these barrels are another two barrels. One contains a ducat, one another bomb. Move to the direction of a wood gate that you can't break for a crystal and a star besides some rock.
+
+(2) Ducats: After the bell, proceed to an open door. To the left of it are two barrels with ducats.
+
+(3) Crystals, (1) Star: Inside the room that takes you to a moving platform you activate, in the ceiling to the end of the room are three crystals. Climbing up a little on the platforms you'll also find a star.
+
+(1) Ducat: This will be right in the middle of the cart's path.
+
+(7) Ducats, (1) Star: In the second cart's pathing.
+
+(1) Star: After the cart, to the right, in the room with the button that opens the gate. Right at its entrance is a star on the right side.
+
+(4) Ducats: To the left of where there's a closed gate. Before it are three barrels containing ducats. Past it is a lone ducat.
+
+</details>
+
 ***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375790.png">
