@@ -1336,7 +1336,7 @@ Collectibles | Total |
 
 (6) Ducats: After defeating the big fish, going forward you'll see the torpedo that'll lead you to the end of the level blocked off by six barrels, all containing ducats.
 
-<details>
+</details>
 
 ***
 
@@ -1346,6 +1346,8 @@ Collectibles | Total |
 [Hunter Don't What Torpe-Does (10)](https://retroachievements.org/achievement/332965)
 _[Hostile Reef] Rescue each turtle without taking damage while riding the torpedoes_
 </pre></big>
+
+[Video Guide](https://www.youtube.com/watch?v=SQtUqEasaPU)
 
 Get used to how the torpedo controls, and don't make too sharp turns unless necessary.\
 Even a little bump on the wall will count as damage. Also, if you are planning to break the grate at the start of the level that blocks some collectibles, know that that ride will also be counted for the achievement.
@@ -1389,6 +1391,8 @@ Collectibles | Total |
 [Riding Around on a Tourpedo (10)](https://retroachievements.org/achievement/332968)
 _[Deep Ocean] From the start of the stage, rescue the turtle near the end without dying_
 </pre></big>
+
+[Video Guide](https://www.youtube.com/watch?v=yE6N_42CMaQ)
 
 Despite being able to throw as many torpidoes as you want, they'll only defeat enemies if you're close enough to them. You're better off align yourself to where the enemy is coming from in your direction and then throw the torpedo at them. It is also a much safer approach.\
 Try your best to not hit any electrical obstacle, as that will result in instant death. Smokes won't kill you, but will also deal so much damage that you're better off avoiding them as best as you can. Probably the only first three smokes are the hardest to dodge. The first gate can be very unfair to not bump into because of how slow it is to open itself. You can just take damage here and move one, or try to position yourself slighty higher than the ducats before the gate to align yourself where the opening you can pass through should be. The second gate is easier to pass through at least.
