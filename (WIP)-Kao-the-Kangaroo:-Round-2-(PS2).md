@@ -1033,8 +1033,8 @@ _Clear Down the Mountain_
 
 `PROGRESSION`
 
-To make it quickly to the train with the animals, you'll be using a snowboard. It doesn't have the same control as with just going through a slide, but you do have the ability to slow down by pressing down, and you can jump on railings to ride them to either avoid obstacles or get to some collectables.\
-For a good part of the level you'll be avoiding a snowplow that wants to stop you at all costs. After you're successful in escaping it, you'll be on your way to the crystal mines.
+To make it quickly to the train with the animals, you'll be using a snowboard. It doesn't have the same control as with just going through a slide, but you do have the ability to slow down by pressing down, and you can jump on grind rails to ride them to either avoid obstacles or get to some collectables.\
+Near the end, you'll be avoiding a snowplow that wants to stop you at all costs. Make sure to press down here to go faster and outrun the snowplow and its icicles. After you're successful in escaping it, you'll be on your way to the crystal mines.
 
 ***
 
@@ -1063,23 +1063,39 @@ Collectibles | Total |
 
 (1) Ducats: Behind that line of hays is a crystal with a ducat.
 
-(9) Ducats: Jump above the icicles and land on the rail to get to a line of three ducats and another line of six ducats.
+(9) Ducats: Jump above the icicles and land on the grind rail to get to a line of three ducats and another line of six ducats.
 
-(9) Ducats: Get to the next rail right in front of you. 
+(9) Ducats: Get to the next grind rail right in front of you. 
 
-(14) Ducats: Four ducats will be before the next rail. Another ten will be on the rail.
+(14) Ducats: Four ducats will be before the next grind rail. Another ten will be on the grind rail.
 
-(10) Ducats: It's sort of tricky to get to this rail because of the icicle that'll appear in front of it. Try to jump at the last moment possible to jump over it. If you still get hit, align yourself to the rail to take it. Two ducats are in front of it, and seven are on the rail. A crystal will be at the end of it, slightly to the right. Without jumping, after you're off the rail move slightly to the right to get this ducat in the crystal.
+(10) Ducats: It's sort of tricky to get to this grind rail because of the icicle that'll appear in front of it. Try to jump at the last moment possible to jump over it. If you still get hit, align yourself to the grind rail to take it. Two ducats are in front of it, and seven are on the grind rail. A crystal will be at the end of it, slightly to the right. Without jumping, after you're off the grind rail move slightly to the right to get this ducat in the crystal.
 
 (1) Ducat: Before a jump, there's a crystal that requires you to move to the left to align yourself to the crystal, after dodging the icicle. Aligning yourself here will also make it better to get the ducats after the jump.
 
-(9) Ducats: After that jump is a line of four ducats leading to a rail, and five ducats on it.
+(9) Ducats: After that jump is a line of four ducats leading to a grind rail, and five ducats on it.
 
 (5) Ducats: These ducats inside the crystals will be in a zig-zag section. Slow down here to be sure to get them.
 
-(7) Ducats: After the last crystal is a jump. To the other side is a crystal to the left, and i rail right after it. To be sure to grab the ducat in the crystal and the rail, try to jump when you're in the middle of the two hays. This way you'll land a bit away from the crystal, giving you time to get on the rail. Five ducats are on the rail, and at the end of it is another crystal, slightly to the left of it. Move left when you reach the end of the rail to grab this crystal.
+(7) Ducats: After the last crystal is a jump. To the other side is a crystal to the left, and a grind rail right after it. To be sure to grab the ducat in the crystal and the grind rail, try to jump when you're in the middle of the two hays. This way you'll land a bit away from the crystal, giving you time to get on the grind rail. Five ducats are on the grind rail, and at the end of it is another crystal, slightly to the left of it. Move left when you reach the end of the grind rail to grab this crystal.
 
-(60) Ducats: You'll be in front of a green rail. You don't need to move Kao left or right to collect the ducats in this, just to jump when Kao is in the red zone of the rail. All of these ducats will be in this section of green rails.
+(60) Ducats: You'll be in front of a green grind rail. You don't need to move Kao left or right to collect the ducats in this, just to jump when Kao is in the red zone. All of these ducats will be in this section of green grind rails.
+
+(6) Ducats: Move to the right, under the rock arch. Under it are four ducats. At the end of it, sligltly left are two crystals with ducats one after the other.
+
+(11) Ducats: Right after the second crystal, you need to jump to the right where there's a crystal. Behind the crystal is a grind rail with ducats.
+
+(13) Ducats: After jumping from the grind rail, in the distance is a crystal, under another rock arch. Pass through the arch for another crystal right after the other one. Behind that second crystal is also another grind rail with ducats. At the end of the grind rail, drop from the grind rail to be able to hit two crystals close together under a rock arch.
+
+(1) Ducat: Either take the grind rail to jump off from, or simply jump to the right of the next rock arch to break a crystal with a ducat.
+
+(6) Ducats: Right after is a grind rail in the middle. For the next crystal that is right after the grind rail, it is suggested to jump early, as soon as you get all the ducats, to be distant enough from the crystal to be able to break it.
+
+(3) Ducats: After the jump, some crystals are dispersed here before the final grind grind rail.
+
+(11) Ducats: On the final grind grind rail, before the section where you escape from the snowplow.
+
+(53) Ducats: Try to keep yourself to the center of the path, as all the ducats will be placed in the middle. If you miss any, you can always slow down to let the snowplow catch up to you and try again from the beginning. The most problematic part are the three final crystals at the end. After you pass through the third road and catch the ducats after it, go a bit to the right from the middle to hit the first crystal, keep this position to be able to hit the second crystal, then to slightly to the left, back on the middle, to hit the third final one. Unfortunately, if you miss any of them, you have to restart the level.
 
 </details>
 
@@ -1095,7 +1111,7 @@ _[Down the Mountain] Complete the entire stage without dying_
 [Video Guide](https://www.youtube.com/watch?v=vDSwC0acvJQ)
 
 You CAN take damage, but it's ill advised as you'll lose control of Kao, and possibly leading you to a death.
-When the Snowplow appears for the first time, try to use the rails to avoid the ice it'll create or move to the sides to not bump into them. Don't try to jump over them, as they're too high, although the very first one is possible to jump over.
+When the Snowplow appears for the first time, try to use the grind rails to avoid the ice it'll create or move to the sides to not bump into them. Don't try to jump over them, as they're too high, although the very first one is possible to jump over.
 The final part where you are running from the snowplow, keep pressing down this time to move faster and get a distance from the snowplow. At the beginning you need to move to the left to avoid an icicle that is aimed center. If you keep your speed and don't go off track too much, you'll outrun the snowplow and its icicles won't reach you. Keep at it until the end of the level.
 
 ***
