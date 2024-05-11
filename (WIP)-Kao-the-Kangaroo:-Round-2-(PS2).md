@@ -1308,6 +1308,36 @@ Collectibles | Total |
 **Crystals** | 20 |
 **Stars** | 0 |
 
+<details><summary>Collectibles Checklist</summary>
+
+(2) Ducats: Near a lamp, were you encounter your first caged turtle, are two ducats that are guiding you to a cave.
+
+(3) Crystals: Go on top of the entrance of that cave, and pass through a lamp there. Three crystals will be besides a wall.
+
+(3) Crystals: Swim over the wall were you found those crystals and go forward a bit. Behind grass are another three crystals.
+
+(2) Crystals: Locate the gate that can only be opened by the turtle. To to the left of it to find two crystals besides it.
+
+(18) Ducats, (7) Crystals: After you've freed the first turtle with the torpedo, go back to the cave and take the torpedo again. Make it go to a gate that is to the right of the cage and blow it up. You'll enter a secret place with these collectables.
+
+(3) Crystals: Right in front of the second caged turtle is a line of three crystals.
+
+(7) Ducats: Inside the tunnel you need to go with the rotating blades.
+
+(5) Ducats: Inside the tunnel opened by the second turtle, near the electrical obstacles.
+
+(22) Ducats: While swimming inside this tunnel, you should see an opening to your right. Enter it for another area with ducats inside.
+
+(4) Ducats: After exiting the tunnel to the other side. There's a chest right besides the checkpoint.
+
+(11) Ducats: Swim forward until you see a huge fishbone. Go to the left of it to find a tunnel with a torpedo. With the torpedo are also two chests and barrels with ducats.
+
+(3) Crystals: After opening the third cage, go up and swim forward. You should see a group of three crystals to the right, besides some coral.
+
+(6) Ducats: After defeating the big fish, going forward you'll see the torpedo that'll lead you to the end of the level blocked off by six barrels, all containing ducats.
+
+<details>
+
 ***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375797.png">
