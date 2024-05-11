@@ -1383,6 +1383,32 @@ Collectibles | Total |
 **Crystals** | 5 |
 **Stars** | 0 |
 
+<details><summary>Collectibles Checklist</summary>
+
+(6) Ducats: Right when you load into the level, move to the right to catch the first ducat of this line of ducats.
+
+(4) After the first checkpoint, right at the entrance of the cave are four ducats in a line.
+
+(5) Ducats: After the fourth group of electrical fence is a line of ducats.
+
+(10) Ducats: After the last electrical fence is a long line of ducats, ending before a closed gate.
+
+(11) Ducats: Five are disposed in a line before the gate that closes and than slowly opens up, and six are in a second line behind that gate. Keep the same altitude as the first line of ducats.
+
+(18) Ducats: These are disposed in disconected groups, after the checkpoint. Four are besides the checkpoint, and a bit after is a group of two. A bit higher of that group is another one of four, and lower is a group of three. Before the tunnel is a group of five that is a bit dispersed. Keep to the center of this group to collect them.
+
+(5) Ducats: In the glass tunnel, after the other tunnel with different enemies rushing at you.
+
+(7) Ducats, (3) Crystals: Inside the first room of the sinked ship, besides the window is a chest with four ducats and on top of the table is a crystal. In a corner of this room are also three barrels with ducats, and by the stairs near them are two crystals.
+
+(11) Ducats: In the room with the cannons, there are bifferent barrels, all containing ducats. At the exit of this room is a chest with four ducats (you may need to go behind the cannon near the chest and to the corner to collect them).
+
+(11) Ducats, (2) Crystals: Down the stairs after the room with the cannons. In front of you is a chest with barrels around it containing ducats. Two crystals are found to the right, one in betwen the barrels and one near a cannon. Behind the stairs are three barrels containing ducats.
+
+(2) Ducats: Go up the last stairs. On top are the last barrels with two ducats.
+
+</details>
+
 ***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/375800.png">
