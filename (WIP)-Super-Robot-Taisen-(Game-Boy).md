@@ -107,7 +107,53 @@ This is mostly a test on the new enemy AI. Texas Mack / Bood will take the north
 
 ***
 
+[**Episode 3 – Twilight River**](#episode3)
+
 ![Map3](https://github.com/RetroAchievements/guides/assets/167945285/743201af-41e5-4766-b763-479c0d15718e)
+|Items|Enemies|
+|:--|:--|
+|1. Homing Missile|1. Dom x 5|
+|2. Chobam Armor|2. Spartan K5|
+|3. Rocket Punch|3. Venus-A / Mecha Ikkakuki [Ranged]|
+|4. Iron Cutter|4. Mazinger Z / Zeong [Ranged]|
+|5. Heart of Justice|5. Z Gundam / Doven Wolf [Ranged]|
+|6. Heart of Justice|6. Zssa x 3 [Ranged, Stationary]|
+|7. Biosensor|7. Messala [Ranged, Stationary]|
+|8. Mega Bazooka| -- |
+
+
+![](https://media.retroachievements.org/Badge/473481.png) [Episode 3 – Twilight River (5)]( https://retroachievements.org/achievement/417429)   
+_Defeat Elmeth and capture the enemy base_
+
+Most enemies are land-based, so the three rivers will slow them down and cluster them together. Setting a defensive line along one of the rivers will let you control the advance and prevent them from surrounding you. Watch out for the hero units (or their replacements) since they're high level with ranged attacks, m
+
+The boss has three guards this time around, and the mountainous terrain can slow down the approach of any units that aren't airborne, so you'll want to be careful about overlapping fields of enemy fire.
+
+***
+
+![](https://media.retroachievements.org/Badge/473483.png) [Twilight Scavenger (5)]( https://retroachievements.org/achievement/417442)   
+_Find all 8 items in Episode 3_
+
+Visit the green tiles marked in the map above.
+
+***
+
+![](https://media.retroachievements.org/Badge/473482.png) [Hold the Line (10)]( https://retroachievements.org/achievement/417454)   
+_Prevent any enemy units from crossing the second river_
+
+You'll need to move fast to make it to the second river (highlighted in yellow on the map) on time.  You can let them enter the river, but have to stop them from reaching the southern shore. Venus A / Zeong will reach the river on Turn 2, and cross it on Turn 3 if you don't stop them. You can get there with a land unit with 7 movement, or a flying unit with 6 movement deployed ahead of your leader. Once you get there, if you hold the corner most of the enemy force will pile up trying to take the shortest path, but you'll need to spread out across the river as more arrive. You can to rotate out your front-line units if they take too much damage and heal at the nearby tower. Mazinger Z / Mecha Ikkakuki and Z Gunadm / Doven Wolf have ranged attacks, so you'll want to take them down before they can put too much fire on your lines, though it means that they won't try to move forward as long as they have someone to target.
+
+***
+
+## Notable Recruits
+
+* Mazinger Z is necessary for [Scrander Cross](https://retroachievements.org/achievement/417468), and becomes a strong all-around unit once fully upgraded. It's also level 5, meaning it'll be up to speed with your strongest units immediately.
+* Z Gundam is necessary for [Waverider Crash](https://retroachievements.org/achievement/418782), and its Waverider Mode gives it air movement. It's main weapon however is bad against water units, and it can be fragile without specific help.
+* Venus A isn't necessary for any specific achievements, but is also an airborne unit that comes at level 5.
+
+***
+
+
 ![Map4](https://github.com/RetroAchievements/guides/assets/167945285/3a80d3b2-74a6-4ae9-8d4c-731b7ec6b6af)
 ![Map5](https://github.com/RetroAchievements/guides/assets/167945285/db502834-9f45-40a3-8593-81578bc70d78)
 ![Map6](https://github.com/RetroAchievements/guides/assets/167945285/8ef7bc80-95af-4f08-8187-cf5b50469a45)
