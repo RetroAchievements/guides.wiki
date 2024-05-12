@@ -77,7 +77,7 @@ Since the game starts at turn 0, you've got 13 turns to cover the whole map. You
 |7. Photon Missile|7. Doublas M2 [Ranged, Stationary]|
 |8. Super Alloy-Z|8. Elmeth [Ranged, Stationary]|
 
-![](https://media.retroachievements.org/Badge/473478.png) [Episode 2 – Lakeside Battle (5)]( https://retroachievements.org/achievement/417428)
+![](https://media.retroachievements.org/Badge/473478.png) [Episode 2 – Lakeside Battle (5)]( https://retroachievements.org/achievement/417428)   
 _Defeat Elmeth and capture the enemy base_
 
 This map serves as an introduction to a new enemy AI: enemies which will prioritize towers. These tend to occupy an enemy tower, and wait there until you leave a captured tower open for them to reclaim.
@@ -86,14 +86,14 @@ The lake in the center of the map will slow down the enemy land units, stretchin
 
 ***
 
-![](https://media.retroachievements.org/Badge/473480.png) [Lakeside Scavenger (5)]( https://retroachievements.org/achievement/417441)
+![](https://media.retroachievements.org/Badge/473480.png) [Lakeside Scavenger (5)]( https://retroachievements.org/achievement/417441)   
 _Find all 8 items in Episode 2_
 
 Visit the green tiles marked in the map above.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473479.png) [Territory Control (5)]( https://retroachievements.org/achievement/417453) 
+![](https://media.retroachievements.org/Badge/473479.png) [Territory Control (5)]( https://retroachievements.org/achievement/417453)   
 _Capture both southern towers by the end of turn 3, and clear the map without the enemy recapturing either_
 
 This is mostly a test on the new enemy AI. Texas Mack / Bood will take the northern tower, and will wait there until the eastern tower has been captured and left empty. If you keep the eastern tower occupied, they'll never move. You can also intentionally leave it open to lure them off their tower, though watch their movement range. They're Air movement type, so they aren't slowed down by the water or forest.
