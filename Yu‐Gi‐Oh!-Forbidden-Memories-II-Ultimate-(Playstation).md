@@ -110,7 +110,7 @@ Associated Achievements:
 Unless you're really unlucky, Simon is a pushover. He _can_ summon Gaia Knight, Buster Blader, or the fearsome Dark Sage (2800/3200), but the odds he'll have these in his deck are almost zero. More likely, you'll see Gatekeeper of Dark World (300/2100), Jenis, Lightsworn Mender (300/2100), and Twin-Headed Fire Dragon (2200/1700). If you can field a monster with more than 2200 ATK after buffs/guardian stars, you are almost certain to win.  His rarest drops are garbage - you can get far better ones at far better rarity from Atem if you need better cards.
 ***
 
-With that done, go ahead and save. You can knock out the other two Simon achievements in Free Duel if you want - if not, it's not a big deal. Next you'll want to go to the dueling grounds. There are four people here to duel: Teana, Mahad, Ishizu, and Seto. If you don't duel both Teana and Seto now, you won't get a second chance to challenge them, and if you don't duel Seto, you will miss out on [The Trio (10)](https://retroachievements.org/achievement/417638). Additionally, if you leave, the next scene will trigger, locking you out of Seto and Teana if you haven't yet dueled them.
+With that done, go ahead and save. You can knock out the other two Simon achievements in Free Duel if you want - if not, it's not a big deal. Next you'll want to go to the dueling grounds. There are four people here to duel: Teana, Mahad, Ishizu, and Seto. If you don't duel both Teana and Seto now, you won't get a second chance to challenge them, and if you don't duel Seto, you will miss out on [The Trio (10)](https://retroachievements.org/achievement/417638). Additionally, if you leave at any point, the next scene will trigger, locking you out of Seto and Teana if you haven't yet dueled them.
 ***
 
 |Teana| |
@@ -149,5 +149,38 @@ Associated Achievements:
 [Power Duelist - Ishizu (10)](https://retroachievements.org/achievement/418977)  
 
 Ishizu is the first example of how easily this game's RNG can just ruin your day. If you're lucky, she'll open something like Dunames Dark Witch (1850/1000) and nothing stronger. If you're not, she'll plunk down a Blue-Eyes Shining Dragon (3000/2500) and destroy you. If you can make Barbaros, put it in Mercury and it will be able to run over anything she plays. If not, just play your strongest monster and hope for the best. Of note with Ishizu is that she seems to be one of the few duelists who can play a spell card (Swords of Burning Light) without any cards present on the field, though this very rarely happens (I dueled her 120 times in Free Duel and saw this happen maybe twice). Getting your own copy of Swords of Burning Light from Ishizu is something you'll want to do, but this can wait until later in the game.
+
+|Seto| |
+|-----|-----|
+|Difficulty| 5/10|  
+|Notable Drops| None|
+|Recommended ATK| 2500 or higher|  
+
+
+Associated Achievements:  
+[Master Duelist - Seto (10)](https://retroachievements.org/achievement/418012)  
+[Power Duelist - Seto (10)](https://retroachievements.org/achievement/418978)   
+
+
+Seto isn't *as* bad as Ishizu, but from here on out almost every duelist will have one or two cards that they can pull out that you will probably be unable to beat - in this case, Seto's is Blue-Eyes White Dragon (3000/2500), but it only has a 20/2048 chance of appearing in his deck. More likely, you'll see Luster Dragon #2 (2400/1400) or Kaiser Glider (2400/2200). One card of note that he does frequently play is Hyozanryu (2100/2800) which may be hard to get around - the AI always picks the first Guardian Star for any monster it uses (in this case Sun), so anything with 2400 ATK or higher set to Mercury can do the trick.  
+
+*** 
+
+With these four beaten, leave the Duel Grounds to see a cutscene with ~~Jono~~ Karim and ~~Seto~~ Marik. After that cutscene you will be able to save your game - once you have, go back into the dueling grounds to meet your next opponents. Note that whether you accept or decline Karim's challenge to duel, you will have to duel Marik. You can duel Karim afterwards, so if you're having trouble with either him or Marik it may be easier to decline his challenge, beat Marik, save, and then come back and duel Karim.
+
+***
+
+|Karim| |
+|-----|-----|
+|Difficulty| 4/10|  
+|Notable Drops| None|
+|Recommended ATK| 2500 or higher|  
+
+
+Associated Achievements:  
+[Master Duelist - Karim (10)](https://retroachievements.org/achievement/418001)  
+[Power Duelist - Karim (10)](https://retroachievements.org/achievement/418842)   
+
+Surprisingly easy compared to Ishizu or Seto. Expect his opening play to be Armed Dragon Lv5 (2400/1700) which he has a whopping 182/2048 chance of having any of his starting cards be, but his strongest base card is Dark End Dragon (2600/2100). As with every other duelist, if you can stop him from having monsters on the field, you'll be fine.  
 
 (to be continued)
