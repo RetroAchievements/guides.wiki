@@ -19,7 +19,7 @@ But what if Forbidden Memories was too easy? What if it was too well-balanced? T
 # 3) Before You Begin
 
 - If you have played Forbidden Memories or any of its related hacks, the base mechanics here are unchanged. You can only play one card per turn, be that spell, trap, or monster, you can fuse two or more cards in your hand, and the Guardian Star system works exactly as it does in Forbidden Memories (for a recap of that, check [here](https://yugioh.fandom.com/wiki/Guardian_Star).) Remember that a "strong" star gets a bonus of 500 ATK and DEF against a "weak" star - you will want to exploit this as much as you possibly can.
-- The main point of confusion from this hack (and any other FM hack for that matter) is that with the cards changed, the fusions available to the player have changed. Thankfully, Cheats linked a very useful resource for reading through these changes, which you can find [here](https://www.basededatostea.xyz/extend). Make sure the slider at the top is set to FM II Ultimate - you can find information on cards, opponent decks, fusions and so forth at the top-left by clicking "Guides".
+- The main point of confusion from this hack (and any other FM hack for that matter) is that with the cards changed, the fusions available to the player have changed. Thankfully, Cheats linked a very useful resource for reading through these changes, which you can find [here](https://www.basededatostea.xyz/extend). Make sure the slider at the top is set to FM II Ultimate - you can find information on cards, opponent decks, fusions and so forth at the top-right by clicking "Guides".
 - Your starter deck is randomly generated out of a pool of cards (the above linked database also shows you what you can potentially get). For the purposes of this game I recommend a starter deck with at least one Card Ejector, one Plant monster, and at least one other Spellcaster monster (note that Magical Plant Mandragola, despite its name, is a Spellcaster, not a Plant). 
 - The spell cards provided in the starter deck are more or less useless as singular cards, though you may consider Dark Hole useful (I personally did not, and unlike vanilla FM, getting more copies is actually easier in this game). That being said, if you somehow luck into a combination of Burst Stream of Destruction + either Stim-Pack or Odin's Eye, these can actually fuse to make a fairly strong monster - make a note of it!
 - The best thing you can do in this game to maintain advantage is to never let the opponent keep a monster on the field where possible. The way the AI works in this game, if you set a Spell/Trap or if the opponent already has a monster on the board, they will play a Spell or Trap, or fuse if they can do any of these things. If the opponent has no monsters on the field and no cards in their backrow, they will always prioritize playing a monster if they can.
@@ -49,7 +49,7 @@ In addition, there are a few cards certainly worth grinding the Starchips for, t
 |Password|Card|Starchips|Notes|
 |:--|:--:|:--:|:--:|
 |34016756|Riryoku|1500|Increases *any* monster's stats by 500|
-|23265313|Cost Down|2222|Decreases all CPU monsters stats by 1000|
+|23265313|Cost Down|2222|Decreases all CPU monster stats by 1000|
 |82432018|Mask of Brutality|5555|Increases *any* monster's stats by 1000|
 |93087299|Swords of Burning Light|8999|Reveals all the opponent's face-down monsters and stops them from attacking for 3 turns|  
 
