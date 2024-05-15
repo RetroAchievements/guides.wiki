@@ -69,7 +69,10 @@ The story progression of FM2 Ultimate is largely the same as vanilla. After ente
 |Pharaoh Atem| |
 |-----|-----|
 |Difficulty|Variable|
-|Notable Drops| Gaia Knight The Force of Earth (5/2048 SA-POW), Buster Blader (4/2048 SA-POW), Magician of Black Chaos (3/2048 SA-POW), Swords of Burning Light (33/2048 SA-TEC)|  
+|Notable Drops| Gaia Knight The Force of Earth (5/2048 SA-POW)|
+| | Buster Blader (4/2048 SA-POW)|
+| | Magician of Black Chaos (3/2048 SA-POW)|
+| | Swords of Burning Light (33/2048 SA-TEC)|  
 
 
 
