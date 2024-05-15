@@ -64,14 +64,17 @@ Aside from these, the only other thing I would use Starchips for is for getting 
 The story progression of FM2 Ultimate is largely the same as vanilla. After entering your name, you will start outside the palace where Simon (your teacher) will chastise you for sneaking out. Choose to run away, then immediately go to the card shop and check your deck. If it meets at least one of the two requirements I listed in section 3, save your game, and then choose to return to title. Before we fight any story duelists, we need to take on our first opponent:  
 
 ***
-### Pharaoh Atem
-Difficulty: Variable  
-Notable Drops: Gaia Knight The Force of Earth (5/2048 SA-POW), Buster Blader (4/2048 SA-POW), Magician of Black Chaos (3/2048 SA-POW), Swords of Burning Light (33/2048 SA-TEC)  
+
+
+|Pharaoh Atem| |
+|-----|-----|
+|Difficulty|Variable|
+|Notable Drops| Gaia Knight The Force of Earth (5/2048 SA-POW), Buster Blader (4/2048 SA-POW), Magician of Black Chaos (3/2048 SA-POW), Swords of Burning Light (33/2048 SA-TEC)|  
+
+
+
 Associated Achievement:  
-  <big><pre>
-  [Power Duelist - Atem (10)](https://retroachievements.org/achievement/419148)
-  _Win a duel against Atem in free duel with a S rank Pow in free duel._
-  </pre></big>  
+[Power Duelist - Atem (10)](https://retroachievements.org/achievement/419148)
 
 Like Deck Master K in the original game, Pharaoh Atem's deck is a mirror image of yours. This works both for and against you - the better you know your deck, the more you can win. I recommend deliberately losing a few duels so you can take note of what the computer fuses and what the results are, and then try to make those yourself. (Alternatively, you can use the database I linked in section 3 to see what fusions you can make with a given hand.) Don't worry about any of the drops here, but if you manage to get one, it will really soup up your deck. If you followed my starting deck recommendation, you can shoot for one of these fusions:  
   - Card Ejector + a Plant with less than 1600 ATK = Rose Witch + any spellcaster with less than 2900 ATK = Sorciere de Fleur (2900/0)
@@ -80,32 +83,68 @@ Like Deck Master K in the original game, Pharaoh Atem's deck is a mirror image o
 
 Your goal for this stage of the game is to try and make it so you can get into a high-ATK fusion as consistently as possible. If you can fuse two or more of these, you'll be good to go for most of the early game, so shoot for drops from Atem that can facilitate whichever fusion you choose to make. There are a few others that work well for most of the game that you can try to grind for:  
   - Any beast under 1600 ATK + any Warrior under 1600 ATK = Gaia The White Knight (1600/1200) + any Rock = Gaia Knight The Force of Earth (2600/800) + any Fairy = Gaia The Universal Force (3500/2800)
-  - Any Beast under 1500 ATK + any Beast-Warrior under 1500 ATK = Leotaur (1500/1600) + any Beast = Beast King Barbaros (3000/1200) + any Machine = Beast Machine King Barbaros Uru (3800/1200)
+  - Any Beast under 1500 ATK + any Beast-Warrior under 1500 ATK = Leotaur (1500/1600) + any Beast = Beast King Barbaros (3000/1200) + any Machine = Beast Machine King Barbaros Uru (3800/1200)  
+
+I highly recommend grinding here until you are able to field a deck that frequently can make Sorciere, Gaia or Barbaros (it's your choice which one) and enough Starchips to get Windrose and Poseidra. All of these things together will make your life significantly easier.  
 
 ***  
 
 After grinding Atem to your satisfaction, go back into Story mode, leave the Card Shop, and go back to the palace. There you'll find your next opponent:  
 ***
-### Simon Muran
-Difficulty: 3/10  
-Notable Drops: None  
-Associated Achievements:  
-<big><pre>
-[Pharaoh's Mentor (10)](https://retroachievements.org/achievement/417636)
-_Win a duel against Simon Muran during the Campaign mode._
-</pre></big>
-<big><pre>
-[Master Duelist - Simon Muran (10)](https://retroachievements.org/achievement/417999)
-_Win a duel against Simon Muran in Free Duel mode without using trap or magic cards. (Equip cards are allowed)_
-</pre></big>
-<big><pre>
-[Power Duelist - Simon Muran (10)](https://retroachievements.org/achievement/418840)
-_Win a duel against Simon Muran in free duel with a S-rank Pow._
-</pre></big>  
+|Simon Muran| |
+|-----|-----|
+|Difficulty| 3/10|  
+|Notable Drops| None|
+|Recommended ATK| 2200 or higher|  
+
  
-Unless you're really unlucky, Simon is a pushover. He _can_ summon Gaia Knight, Buster Blader, or the fearsome Dark Sage (2800/3200), but the odds he'll have these in his deck are almost zero. More likely, you'll see Gatekeeper of Dark World (300/2100), Jenis, Lightsworn Mender (300/2100), and Twin-Headed Fire Dragon (2200/1700). If you can field a monster with more than 2200 ATK after buffs/guardian stars, you are almost certain to win.  
+Associated Achievements:  
+[Pharaoh's Mentor (10)](https://retroachievements.org/achievement/417636)  
+[Master Duelist - Simon Muran (10)](https://retroachievements.org/achievement/417999)  
+[Power Duelist - Simon Muran (10)](https://retroachievements.org/achievement/418840)  
 
+ 
+Unless you're really unlucky, Simon is a pushover. He _can_ summon Gaia Knight, Buster Blader, or the fearsome Dark Sage (2800/3200), but the odds he'll have these in his deck are almost zero. More likely, you'll see Gatekeeper of Dark World (300/2100), Jenis, Lightsworn Mender (300/2100), and Twin-Headed Fire Dragon (2200/1700). If you can field a monster with more than 2200 ATK after buffs/guardian stars, you are almost certain to win.  His rarest drops are garbage - you can get far better ones at far better rarity from Atem if you need better cards.
+***
 
+With that done, go ahead and save. You can knock out the other two Simon achievements in Free Duel if you want - if not, it's not a big deal. Next you'll want to go to the dueling grounds. There are four people here to duel: Teana, Mahad, Ishizu, and Seto. If you don't duel both Teana and Seto now, you won't get a second chance to challenge them, and if you don't duel Seto, you will miss out on [The Trio (10)](https://retroachievements.org/achievement/417638). Additionally, if you leave, the next scene will trigger, locking you out of Seto and Teana if you haven't yet dueled them.
+***
 
+|Teana| |
+|-----|-----|
+|Difficulty| 2/10|  
+|Notable Drops| Rose Witch (14/2048 SA-POW)|
+|Recommended ATK| 2400 or higher|  
 
+Associated Achievements:  
+[The Master Dancer (10)](https://retroachievements.org/achievement/417637)  
+[Master Duelist - Teana (10)](https://retroachievements.org/achievement/418000)  
+[Power Duelist - Teana (10)](https://retroachievements.org/achievement/418841)  
 
+Teana isn't as strong as Simon, but she does tend to wall up with defensive monsters more than he does. Expect to see Arcanite Magician A. Mode (900/2300) show up, so as long as you can field a 2400 or higher attack monster, you should be good. If she can keep a monster on-field, she *may* use Dark Hole, but that's as much of a detriment for her as it is for you. Rose Witch is listed as a notable drop here simply because if you have one, it means you need one less card to get to Sorciere de Fleur. Don't grind for it, but if you do get one, add it.
+
+|Mahad| |
+|-----|-----|
+|Difficulty| 5/10|  
+|Notable Drops| None|
+|Recommended ATK| 2600 or higher|  
+
+Associated Achievements:  
+[Master Duelist - Mahad (10)](https://retroachievements.org/achievement/418002)  
+[Power Duelist - Mahad (10)](https://retroachievements.org/achievement/418976)  
+
+Mahad is a slight step up from Teana and Simon. He will frequently open either Dark Eradicator Warlock or Dark Magician (both 2500/2100), so that's your target to get over to win. He doesn't tend to fuse much from what I remember, but he may not need to if you brick. No notable drops, so just fuse your Fleur/Barbaros/Gaia and call it a day.
+
+|Ishizu| |
+|-----|-----|
+|Difficulty| 7/10|  
+|Notable Drops| Swords of Burning Light (2/2048 SA-POW or 40/2038 SA-TEC)|
+|Recommended ATK| 2800 or higher|  
+
+Associated Achievements:  
+[Master Duelist - Ishizu (10)](https://retroachievements.org/achievement/418003)  
+[Power Duelist - Ishizu (10)](https://retroachievements.org/achievement/418977)  
+
+Ishizu is the first example of how easily this game's RNG can just ruin your day. If you're lucky, she'll open something like Dunames Dark Witch (1850/1000) and nothing stronger. If you're not, she'll plunk down a Blue-Eyes Shining Dragon (3000/2500) and destroy you. If you can make Barbaros, put it in Mercury and it will be able to run over anything she plays. If not, just play your strongest monster and hope for the best. Of note with Ishizu is that she seems to be one of the few duelists who can play a spell card (Swords of Burning Light) without any cards present on the field, though this very rarely happens (I dueled her 120 times in Free Duel and saw this happen maybe twice). Getting your own copy of Swords of Burning Light from Ishizu is something you'll want to do, but this can wait until later in the game.
+
+(to be continued)
