@@ -22,7 +22,7 @@ But what if Forbidden Memories was too easy? What if it was too well-balanced? T
 - The main point of confusion from this hack (and any other FM hack for that matter) is that with the cards changed, the fusions available to the player have changed. Thankfully, Cheats linked a very useful resource for reading through these changes, which you can find [here](https://www.basededatostea.xyz/extend). Make sure the slider at the top is set to FM II Ultimate - you can find information on cards, opponent decks, fusions and so forth at the top-right by clicking "Guides".
 - Your starter deck is randomly generated out of a pool of cards (the above linked database also shows you what you can potentially get). For the purposes of this game I recommend a starter deck with at least one Card Ejector, one Plant monster, and at least one other Spellcaster monster (note that Magical Plant Mandragola, despite its name, is a Spellcaster, not a Plant). 
 - The spell cards provided in the starter deck are more or less useless as singular cards, though you may consider Dark Hole useful (I personally did not, and unlike vanilla FM, getting more copies is actually easier in this game). That being said, if you somehow luck into a combination of Burst Stream of Destruction + either Stim-Pack or Odin's Eye, these can actually fuse to make a fairly strong monster - make a note of it!
-- The best thing you can do in this game to maintain advantage is to never let the opponent keep a monster on the field where possible. The way the AI works in this game, if you set a Spell/Trap or if the opponent already has a monster on the board, they will play a Spell or Trap, or fuse if they can do any of these things. If the opponent has no monsters on the field and no cards in their backrow, they will always prioritize playing a monster if they can.
+- The best thing you can do in this game to maintain advantage is to never let the opponent keep a monster on the field where possible. The way the AI works in this game, if you set a Spell/Trap or a face-down monster, or if the opponent already has a monster on the board, they will likely play a Spell or Trap, or fuse if they can do any of these things. If the opponent has no monsters on the field and no cards in their backrow, they will always prioritize playing a monster if they can.
 - Two things to know about drops in this game: First, they are categorized into three tables: SA-POW, BCD-POW/TEC, and SA-TEC. These refer to both the rank and type of victory you achieve. For more information on how the game calculates this ranking, read [here](https://www.neoseeker.com/forums/3085/t2018541-calculating-duel-rank/). Second, drop tables are always an x/2048 chance. So for example, if a card has a 5/2048 chance of dropping, you have roughly a 1 in 409 chance of getting the card if you meet the ranking requirements. This sounds daunting, but even the most common cards only have about a ~70-80/2048 chance of being selected, so it's just a matter of getting favorable RNG eventually.
 - All except 4 of the missable achievements will require you to beat an opponent during Story Mode while the Field Effect is set to whatever it is at the start of the duel, and a fair few of them will also restrict you from using Equip Cards as well. They are:
   - Rex
@@ -142,13 +142,13 @@ Mahad is a slight step up from Teana and Simon. He will frequently open either D
 |-----|-----|
 |Difficulty| 7/10|  
 |Notable Drops| Swords of Burning Light (2/2048 SA-POW or 40/2038 SA-TEC)|
-|Recommended ATK| 2800 or higher|  
+|Recommended ATK| 2300 or higher|  
 
 Associated Achievements:  
 [Master Duelist - Ishizu (10)](https://retroachievements.org/achievement/418003)  
 [Power Duelist - Ishizu (10)](https://retroachievements.org/achievement/418977)  
 
-Ishizu is the first example of how easily this game's RNG can just ruin your day. If you're lucky, she'll open something like Dunames Dark Witch (1850/1000) and nothing stronger. If you're not, she'll plunk down a Blue-Eyes Shining Dragon (3000/2500) and destroy you. If you can make Barbaros, put it in Mercury and it will be able to run over anything she plays. If not, just play your strongest monster and hope for the best. Of note with Ishizu is that she seems to be one of the few duelists who can play a spell card (Swords of Burning Light) without any cards present on the field, though this very rarely happens (I dueled her 120 times in Free Duel and saw this happen maybe twice). Getting your own copy of Swords of Burning Light from Ishizu is something you'll want to do, but this can wait until later in the game.
+Ishizu is the first example of how easily this game's RNG can just ruin your day. If you're lucky, she'll open something like Dunames Dark Witch (1850/1000) and nothing stronger. If you're not, she'll plunk down a Blue-Eyes Shining Dragon (3000/2500) and destroy you. If you can make Barbaros, put it in Mercury and it will be able to run over anything she plays. If not, just play the strongest monster you can make face-up and hope for the best. Of note with Ishizu is that she seems to be one of the few duelists who can play a spell card (Swords of Burning Light) without any cards present on the field, though this very rarely happens (I dueled her 120 times in Free Duel and saw this happen maybe twice). Getting your own copy of Swords of Burning Light from Ishizu is something you'll want to do, but this can wait until later in the game.
 
 |Seto| |
 |-----|-----|
@@ -183,4 +183,36 @@ Associated Achievements:
 
 Surprisingly easy compared to Ishizu or Seto. Expect his opening play to be Armed Dragon Lv5 (2400/1700) which he has a whopping 182/2048 chance of having any of his starting cards be, but his strongest base card is Dark End Dragon (2600/2100). As with every other duelist, if you can stop him from having monsters on the field, you'll be fine.  
 
+|Marik| |
+|-----|-----|
+|Difficulty| 7/10|  
+|Notable Drops| None|
+|Recommended ATK| 2600 or higher|  
+
+Associated Achievements:  
+[Master Duelist - Marik (10)](https://retroachievements.org/achievement/418013)  
+[Power Duelist - Marik (10)](https://retroachievements.org/achievement/418979)  
+
+Marik, like Ishizu, is completely RNG-dependent as to whether or not he decides to ruin your day. His strongest base monster is Gogiga Gagagigo (2950/2800) but you are far more likely to see A. Zombie-Skull (2500/1200) or Malefic Red-Eyes B. Dragon (2400/2000) as his opening play. Note that if he gets the chance to fuse, both of these fuse into Archfiend B. Skull Dragon (3200/2500), which you probably cannot get over.  Both Zombie-Skull and Malefic Red-Eyes are available as SA-POW drops at 5/2048, but these odds are far too low to be worthwhile for cards with such low statlines.  
+
+***
+With all this out of the way, save one last time and head back to the Palace. A bunch of exposition ensues (I won't go into this as it's more or less the same as vanilla FM with a few minor differences), then you face your next opponent:  
+
+|Bakura| |
+|-----|-----|
+|Difficulty| 10/10 for this point in the game, maybe 8/10 later|  
+|Notable Drops| None|
+|Recommended ATK| 3000 or higher|  
+
+Associated Achievements:  
+[Power Duelist - Bakura (25)](https://retroachievements.org/achievement/418982)  
+[Master Duelist - Bakura (10)](https://retroachievements.org/achievement/418014)  
+
+You have one goal here and that is to lose as quickly as possible. Bakura is not worth grinding at this point in the game as he will frequently open with 3000-3500 ATK monsters, and by the time your deck is good enough to overcome these consistently there are better opponents to grind against. You can get a Lightning Vortex from him at a relatively high 70/2048 for SA-TEC, but I wouldn't as there are easier ways to get them.  
+
+As a note, just like with Heishin in the original game, if you do manage to win this duel, you simply have to do it again until you lose to progress the story. So just do that.  
+
+***
+
+After losing to Bakura, you'll see the end of the first arc of Forbidden Memories II Ultimate and get [Shattered Kingdom (5)](https://retroachievements.org/achievement/417639).  Is the game hard yet? No? Well, the next part will probably change your mind on that.  
 (to be continued)
