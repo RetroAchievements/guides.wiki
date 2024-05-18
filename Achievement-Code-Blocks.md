@@ -4,12 +4,17 @@ The following page has empty achievement code blocks that you can use in your gu
 
 ## Code Block
 
-![](Achievement icon link (no locked ones)) [Achievement name (Points)]( Achievement page link)   
+```Markdown
+
+![](Unlocked achievement icon link) [Achievement name (Points)](Achievement page link)   
 _Achievement description_
+```
 
-Here you can put the guide for the achievement. Can be text, GIFs, and videos. Use the 3 stars underneath as a horizontal line to separate achievements.
 
-***
+Here you can put the guide for the achievement. Can be text, GIFs, and videos. 
+
+> [!TIP]
+> Use the 3 stars `***` underneath as a horizontal line to separate achievements.
 
 ## Code Block visualized
 
@@ -18,20 +23,22 @@ _Complete the first act in Green Hill Zone_
 
 Beat the first act in Green Hill Zone. To do this, you have to hold right and jump whenever you see an enemy.
 
-***
 
 # Achievement Block #2
 
+> [!NOTE]
+> This block does not require a link to the achievement.
+
 ## Code Block
 
-(Note: this block does not require a link to the achievement)
-
-<img align="left" width="72" height="72" src="Achievement icon link (no locked ones)">
+````Markdown
+<img align="left" width="72" height="72" src="Unlocked achievement icon link">
 
 ```
 Achievement name [Points]
 Achievement description
 ```
+````
 
 Here you can put the guide for the achievement. Can be text, GIFs, and videos.
 
