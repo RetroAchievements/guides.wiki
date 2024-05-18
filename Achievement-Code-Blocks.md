@@ -10,7 +10,6 @@ The following page has empty achievement code blocks that you can use in your gu
 _Achievement description_
 ```
 
-
 Here you can put the guide for the achievement. Can be text, GIFs, and videos. 
 
 > [!TIP]
@@ -26,9 +25,6 @@ Beat the first act in Green Hill Zone. To do this, you have to hold right and ju
 
 # Achievement Block #2
 
-> [!NOTE]
-> This block does not require a link to the achievement.
-
 ## Code Block
 
 ````Markdown
@@ -39,6 +35,9 @@ Achievement name [Points]
 Achievement description
 ```
 ````
+
+> [!NOTE]
+> This block does not require a link to the achievement.
 
 Here you can put the guide for the achievement. Can be text, GIFs, and videos.
 
