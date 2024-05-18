@@ -216,7 +216,7 @@ This one's mostly a test of understanding the map layout. The tower south of the
 |4. Biosensor|4. Minerva X |
 |5. D. Pressure Punch|5. 𝜈Gundam [Ranged] / Sazabi [Ranged]|
 |6. Chobam Armor|6. Getter Dragon / Berga Giros|
-|7. Super Alloy-Z|7. Sazabi x 3[Ranged, Stationary]|
+|7. Super Alloy-Z|7. Sazabi x 3 [Ranged, Stationary]|
 | -- | 8. Geymalk [Ranged, Stationary]|
 | -- | R. Dom x 3 [Turn 3+]|
 
@@ -248,15 +248,62 @@ Another speed check. As long as you can clean up the main enemy wave quickly, yo
 
 ## Notable Recruits
 
-* Getter Dragon's Poseidon form is necssary for [Lord of the Sea](https://retroachievements.org/achievement/418785), and is a slightly better version of Getter-1.
+* Getter Dragon's Poseidon form is necessary for [Lord of the Sea](https://retroachievements.org/achievement/418785), and is a slightly better version of Getter-1.
 * 𝜈Gundam is necessary for [Remote Weapons Expert](https://retroachievements.org/achievement/418783).
 * Minerva X is a unique case, being considered a Super Robot type for recruitment, despite not being part of any starting roster. It's similar in power to the baseline Mazinger Z, but lacks the later upgrades to keep relevant later in the game.
 * Sazabi is another special case, being the only non-boss unit with a range 5 weapon. This means Sazabi can safely, if slowly, beat most of the stationary boss escorts and even some of the bosses.
 
 ***
 
+[**Episode 6 – Sub Sea Battle**](#episode5)
 
 ![Map6](https://github.com/RetroAchievements/guides/assets/167945285/8ef7bc80-95af-4f08-8187-cf5b50469a45)
+|Items|Enemies|
+|:--|:--|
+|1. Chobam Armor|1. Zuu x 2|
+|2. Biosensor|2. Z'Gok x 3 [Ranged]|
+|3. Super Alloy-Z|3. Bood x 2 [Ranged, Tower]|
+|4. Chobam Armor|4. Capule x 3 [Ranged, Stationary]|
+|5. Chobam Armor|5. Qubelay [Ranged, Stationary]|
+|6. Chobam Armor|6. Messala [Ranged, Stationary]|
+|7. Great Boomer|7. Pallas Athene [Ranged, Stationary]|
+|8. Heart of Justice| 8. Big Zam [Ranged, Stationary]|
+| -- | R. Bood x 4 [Ranged] [Turn 8+]|
+
+
+![](https://media.retroachievements.org/Badge/473490.png) [Episode 6 – Sub Sea Battle (5)]( https://retroachievements.org/achievement/417432)   
+_Defeat Big Zam and capture the enemy base_
+
+This is the largest map so far, and almost completely wide open. Most of the map is covered in water though, so your land units will be mostly restricted to the various land bridges.
+
+The initial enemies are lighter than usual, as half of the enemies are stationary. One of the Boods will move to a tower and wait for an open tower to activate, though the other will engage directly. The open map doesn't lend itself to any particular defensive points, but the enemies are light enough you can deal with them on the way. The reinforcements come late enough that you should have the others cleaned up before they arrive.
+
+The boss has 3 guards, but they're spread out, and all of them are Range 4 again. The Qubelay and Big Zam are both much more durable, so you'll need to bring a fair bit of firepower to bear.
+
+***
+
+![](https://media.retroachievements.org/Badge/473492.png) [Undersea Scavenger (5)]( https://retroachievements.org/achievement/417445)   
+_Find all 8 items in Episode 6_
+
+Visit the green tiles marked in the map above.
+
+***
+
+![](https://media.retroachievements.org/Badge/473491.png) [Flanking Maneuver (5)]( https://retroachievements.org/achievement/417456)   
+_Defeat Big Zam without damaging any enemy Capules_
+
+The challenge here is pretty light. You'll want to navigate around the edges of the map to get to the boss without getting worn down. It's a bit slower, so you'll probably have reinforcements appearing while you're en route, but there's ample space to set up and deal with them. Once the Big Zam is defeated, you're free to circle back to the Capules to not miss out on any XP.
+
+***
+
+## Notable Recruits
+
+* None
+
+From now on, you'll see more prior boss enemies repurposed as normal enemies. These retain their 0 Loyalty immunity to being enlisted, so you'll have fewer opportunities to enlist units as the game goes on. Qubelay, despite not being a boss, also has 0 Loyalty.
+
+***
+
 ![Map7](https://github.com/RetroAchievements/guides/assets/167945285/b5ef50bb-e0d6-4623-b4cb-a81a4f67a3bc)
 ![Map8](https://github.com/RetroAchievements/guides/assets/167945285/a8c276f0-fccd-4e1a-88d0-6c1b569d9104)
 ![Map9](https://github.com/RetroAchievements/guides/assets/167945285/c2763a48-24d5-466f-8910-e40f4bbcde0c)
