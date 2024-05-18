@@ -29,8 +29,8 @@ Super Robot Wars on the Game Boy is their first attempt. While you can certainly
 |2. Magnet Coat|2. Zaku x 4|
 |3. Rocket Punch|3. Zuu|
 |4. Heart of Justice|4. Getter Q / Dom|
-|5. Heart of Justice|5. Diana A / Zssa [Ranged, Stationary]|
-|6. Biosensor|6. Aphrodite A / Zssa [Ranged, Stationary]|
+|5. Heart of Justice|5. Diana A [Ranged, Stationary] / Zssa [Ranged, Stationary]|
+|6. Biosensor|6. Aphrodite A [Ranged, Stationary] / Zssa [Ranged, Stationary]|
 |7. Chobam Armor|7. Garada K7 [Ranged, Stationary]|
 
 ![](https://media.retroachievements.org/Badge/473475.png) [Episode 1 – Fly! Super Robots! (5)]( https://retroachievements.org/achievement/417427)   
@@ -38,7 +38,9 @@ _Defeat Garada K7 and capture the enemy base_
 
 As the first map, this one's not too difficult, and gives you a good introduction to the general flow of battle. Most of the enemies are aggressive and will immediately charge forward, while the boss and their bodyguards won't move from their starting tiles. This breaks most maps into two phases: set up somewhere defensible to weather the enemy attack, and then prepare to crack the enemy defenses around the base. 
 
-While the enemies here are all higher level than your starting team, they're generally weak base units. The tower in the central plain is the natural forward position, as towers reduce incoming damage and provide healing each turn. The boss and bodyguards aren't much stronger, but be careful about charging into their overlapping fields of fire.
+While the enemies here are all higher level than your starting team, they're generally weak base units. The tower in the central plain is the natural forward position, as towers reduce incoming damage and provide healing each turn. 
+
+The boss and bodyguards aren't much stronger. Since they're all range 4 and are spread out diagonally, you can use your own ranged units to fight the bodyguards one at a time, though that means giving up the first attack.
 
 ***
 
@@ -70,10 +72,10 @@ Since the game starts at turn 0, you've got 13 turns to cover the whole map. You
 |:--|:--|
 |1. Heart of Justice|1. Z'Gok [Ranged]|
 |2. Homing Missile|2. Capule|
-|3. Biosensor|3. Texas Mack / Bood [Tower]|
+|3. Biosensor|3. Texas Mack [Tower] / Bood [Tower]|
 |4. Mega Bazooka|4. Zaku x 4|
 |5. Super Alloy-Z|5. Gundam / Bawoo |
-|6. Chobam Armor|6. Guncannon / Zssa [Ranged, Stationary]|
+|6. Chobam Armor|6. Guncannon [Ranged, Stationary] / Zssa [Ranged, Stationary]|
 |7. Photon Missile|7. Doublas M2 [Ranged, Stationary]|
 |8. Super Alloy-Z|8. Elmeth [Ranged, Stationary]|
 
@@ -82,7 +84,9 @@ _Defeat Elmeth and capture the enemy base_
 
 This map serves as an introduction to a new enemy AI: enemies which will prioritize towers. These tend to occupy an enemy tower, and wait there until you leave a captured tower open for them to reclaim.
 
-The lake in the center of the map will slow down the enemy land units, stretching out their lines. You can set up a defensive line on the edge of the water, and take them out as they cross. When taking on the guards, the Doublas M2 only has a range 3 attack, meaning several of your units should be able to outrange it.
+It's also got much rougher terrain than the first map, so your land units will be slowed down considerably. However, this cuts both ways, as the enemy forces will be slow to cross the lake in the center of the map. The forests all provide defense cover, making it easy to set up a defensive line on the near shore and take them out as they cross. Just keep in mind which weapons suffer penalties against water targets.
+
+When taking on the boss and guards, the Doublas M2 only has a range 3 attack, meaning many of your units should be able to outrange it. The other two shouldn't be any problem to take down with a concentrated attack.
 
 ***
 
@@ -114,20 +118,20 @@ This is mostly a test on the new enemy AI. Texas Mack / Bood will take the north
 |:--|:--|
 |1. Homing Missile|1. Dom x 5|
 |2. Chobam Armor|2. Spartan K5|
-|3. Rocket Punch|3. Venus-A / Mecha Ikkakuki [Ranged]|
-|4. Iron Cutter|4. Mazinger Z / Zeong [Ranged]|
-|5. Heart of Justice|5. Z Gundam / Doven Wolf [Ranged]|
+|3. Rocket Punch|3. Venus-A [Ranged] / Mecha Ikkakuki [Ranged]|
+|4. Iron Cutter|4. Mazinger Z [Ranged] / Zeong [Ranged]|
+|5. Heart of Justice|5. Z Gundam [Ranged] / Doven Wolf [Ranged]|
 |6. Heart of Justice|6. Zssa x 3 [Ranged, Stationary]|
 |7. Biosensor|7. Messala [Ranged, Stationary]|
 |8. Mega Bazooka| -- |
 
 
 ![](https://media.retroachievements.org/Badge/473481.png) [Episode 3 – Twilight River (5)]( https://retroachievements.org/achievement/417429)   
-_Defeat Elmeth and capture the enemy base_
+_Defeat Messala and capture the enemy base_
 
-Most enemies are land-based, so the three rivers will slow them down and cluster them together. Setting a defensive line along one of the rivers will let you control the advance and prevent them from surrounding you. Watch out for the hero units (or their replacements) since they're high level with ranged attacks, m
+A long narrow map due to the switchback in the middle. Most enemies are land-based, so the three rivers will slow them down and cluster them together. Setting a defensive line along one of the rivers will let you control the advance and prevent them from surrounding you. Watch out for the hero units (or their replacements) since they're high level with ranged attacks.
 
-The boss has three guards this time around, and the mountainous terrain can slow down the approach of any units that aren't airborne, so you'll want to be careful about overlapping fields of enemy fire.
+The boss has three guards this time around, and the mountainous terrain can slow down the approach of any units that aren't airborne. You'll want to be careful about overlapping fields of enemy fire.
 
 ***
 
@@ -153,9 +157,105 @@ You'll need to move fast to make it to the second river (highlighted in yellow o
 
 ***
 
+[**Episode 4 – Pandemonium**](#episode4)
 
 ![Map4](https://github.com/RetroAchievements/guides/assets/167945285/3a80d3b2-74a6-4ae9-8d4c-731b7ec6b6af)
+|Items|Enemies|
+|:--|:--|
+|1. Magnet Coat|1. Obeleus x 4 [Ranged]|
+|2. Heart of Justice|2. Hambrabi x 3|
+|3. Heart of Justice|3. Hyakushiki / Gaplant|
+|4. Photon Missile|4. Great Mazinger Z [Ranged] / The O |
+|5. Chobam Armor|5. Getter-1 / Spartan K5|
+|6. Chobam Armor|6. Zssa x 2 [Ranged, Stationary]|
+|7. Super Alloy-Z|7. Doven Wolf [Ranged, Stationary]|
+|8. Biosensor| -- |
+
+
+![](https://media.retroachievements.org/Badge/473484.png) [Episode 4 – Pandemonium (5)]( https://retroachievements.org/achievement/417430)   
+_Defeat Doven Wolf and capture the enemy base_
+
+Welcome to your first indoor map. The impassible walls will restrict your movement, but your ranged units can still fire over them. The diamond tiles and broken floors both reduce incoming damage. The pillars instead count as Sea tiles for damage calculations, but not for movement.
+
+The enemy forces will split up and advance around both sides of the map. The west side tends to be heavier, so if you split up your forces to match, you'll want to send your stronger units West to meet them. The corners near the southern towers are easy defensive points since the enemy pathing will get hung up on them. Your ranged units can provide covering fire from behind the wall, though the Obeleus and Great Mazinger can fire back.
+
+The boss's guards are set to cover the side hallways. You can either take them down over the wall, or slip past to fight them more directly. They're far enough apart that they can't provide much help for each other.
+
+***
+
+![](https://media.retroachievements.org/Badge/473486.png) [Pandemonium Scavenger (5)]( https://retroachievements.org/achievement/417443)   
+_Find all 8 items in Episode 4_
+
+Visit the green tiles marked in the map above.
+
+***
+
+![](https://media.retroachievements.org/Badge/473485.png) [Sniper Duel (5)]( https://retroachievements.org/achievement/417455)   
+_Defeat Doven Wolf without entering the central room_
+
+This one's mostly a test of understanding the map layout. The tower south of the central room is exactly 4 tiles away from Doven Wolf, meaning that any strong enough unit with Range 4 can take it on. Claim all of the outer towers to increase the healing your towers generate, and reduce the healing that Doven Wolf gets. The rest of your team can clean up the Zssa at the same time.
+
+***
+
+## Notable Recruits
+
+* Great Mazinger is necessary for [Great Booster](https://retroachievements.org/achievement/417469). It's a strong flying unit, though it only comes at level 4 meaning it'll need some work to bring it up to speed, and limited to Range 3.
+* Getter-1 is necssary for [Getter Change Attack](https://retroachievements.org/achievement/418784), in addition to being a highly-adaptable unit in general.
+* Hyakushiki is the last option for [Heavy Weapons Pack](https://retroachievements.org/achievement/417472) if you didn't grab either Gundam or Guncannon earlier.
+
+***
+
+[**Episode 5 – Behind Trap**](#episode5)
+
 ![Map5](https://github.com/RetroAchievements/guides/assets/167945285/db502834-9f45-40a3-8593-81578bc70d78)
+|Items|Enemies|
+|:--|:--|
+|1. Drill Missile|1. Dom x 3|
+|2. Heart of Justice|2. Saki x 2|
+|3. Jet Scrander|3. Obeleus [Ranged]|
+|4. Biosensor|4. Minerva X |
+|5. D. Pressure Punch|5. 𝜈Gundam [Ranged] / Sazabi [Ranged]|
+|6. Chobam Armor|6. Getter Dragon / Berga Giros|
+|7. Super Alloy-Z|7. Sazabi x 3[Ranged, Stationary]|
+| -- | 8. Geymalk [Ranged, Stationary]|
+| -- | R. Dom x 3 [Turn 3+]|
+
+
+![](https://media.retroachievements.org/Badge/473487.png) [Episode 5 – Behind Trap (5)]( https://retroachievements.org/achievement/417431)   
+_Defeat Geymalk and capture the enemy base_
+
+The map layout is similar to Episode 2, though the locations are reversed and the center is easier to traverse. This is also your introduction to enemy reinforcements. Reinforcements are always the same unit, and appear on the same tile. One will spawn each turn as long as the tile isn't occupied at the start of the enemy turn, until the limit is reached.
+
+The enemies here are reasonably strong, but don't really offer much surprising. Set up near the central tower, andOnly the Obelius and 𝜈Gundam / Sazabi are set to use their ranged attacks, though Sazabi is special in that it's the first enemy with a Range 5 weapon. The reinforcements will spawn early enough that they'll mostly just extend the initial wave, but the Doms are probably the weakest part.
+
+The boss's guards are more Sazabi, and the Geymalk also has a Range 5 weapon, so you'll have to be careful about moving into range too soon. They're laid out diagonally, so your Range 4 units can still take them on one at a time, but your safe zones are smaller.
+
+***
+
+![](https://media.retroachievements.org/Badge/473489.png) [Trapped Scavenger (5)]( https://retroachievements.org/achievement/417444)   
+_Find all 7 items in Episode 5_
+
+Visit the green tiles marked in the map above.
+
+***
+
+![](https://media.retroachievements.org/Badge/473488.png) [Domination (5)]( https://retroachievements.org/achievement/417456)   
+_Defeat all Doms, including reinforcements, before the end of turn 9_
+
+Another speed check. As long as you can clean up the main enemy wave quickly, you should have time to push forward and get the last Dom before the time limit.
+
+***
+
+## Notable Recruits
+
+* Getter Dragon's Poseidon form is necssary for [Lord of the Sea](https://retroachievements.org/achievement/418785), and is a slightly better version of Getter-1.
+* 𝜈Gundam is necessary for [Remote Weapons Expert](https://retroachievements.org/achievement/418783).
+* Minerva X is a unique case, being considered a Super Robot type for recruitment, despite not being part of any starting roster. It's similar in power to the baseline Mazinger Z, but lacks the later upgrades to keep relevant later in the game.
+* Sazabi is another special case, being the only non-boss unit with a range 5 weapon. This means Sazabi can safely, if slowly, beat most of the stationary boss escorts and even some of the bosses.
+
+***
+
+
 ![Map6](https://github.com/RetroAchievements/guides/assets/167945285/8ef7bc80-95af-4f08-8187-cf5b50469a45)
 ![Map7](https://github.com/RetroAchievements/guides/assets/167945285/b5ef50bb-e0d6-4623-b4cb-a81a4f67a3bc)
 ![Map8](https://github.com/RetroAchievements/guides/assets/167945285/a8c276f0-fccd-4e1a-88d0-6c1b569d9104)
