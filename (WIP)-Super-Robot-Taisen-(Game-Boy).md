@@ -33,7 +33,7 @@ Super Robot Wars on the Game Boy is their first attempt. While you can certainly
 |6. Biosensor|6. Aphrodite A [Ranged, Stationary] / Zssa [Ranged, Stationary]|
 |7. Chobam Armor|7. Garada K7 [Ranged, Stationary]|
 
-![](https://media.retroachievements.org/Badge/473475.png) [Episode 1 – Fly! Super Robots! (5)]( https://retroachievements.org/achievement/417427)   
+![](https://media.retroachievements.org/Badge/473475.png) [Episode 1 – Fly! Super Robots! (5)](https://retroachievements.org/achievement/417427)   
 _Defeat Garada K7 and capture the enemy base_
 
 As the first map, this one's not too difficult, and gives you a good introduction to the general flow of battle. Most of the enemies are aggressive and will immediately charge forward, while the boss and their bodyguards won't move from their starting tiles. This breaks most maps into two phases: set up somewhere defensible to weather the enemy attack, and then prepare to crack the enemy defenses around the base. 
@@ -44,14 +44,14 @@ The boss and bodyguards aren't much stronger. Since they're all range 4 and are 
 
 ***
 
-![](https://media.retroachievements.org/Badge/473477.png) [Flying Scavenger (5)]( https://retroachievements.org/achievement/417440)   
+![](https://media.retroachievements.org/Badge/473477.png) [Flying Scavenger (5)](https://retroachievements.org/achievement/417440)   
 _Find all 7 items in Episode 1_
 
 Visit the green tiles marked in the map above.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473476.png) [Supersonic Flight (5)]( https://retroachievements.org/achievement/417452)   
+![](https://media.retroachievements.org/Badge/473476.png) [Supersonic Flight (5)](https://retroachievements.org/achievement/417452)   
 _Clear the map before the end of turn 12_
 
 Since the game starts at turn 0, you've got 13 turns to cover the whole map. Your basic strategy won't need to change much, but you'll need to be efficient in dealing with initial enemies, and you may not have have the spare time to heal fully before advancing. Remember that you need to move a unit onto the base to end the mission, so you can't rely on Garada K7 dying to a counterattack.
@@ -79,7 +79,7 @@ Since the game starts at turn 0, you've got 13 turns to cover the whole map. You
 |7. Photon Missile|7. Doublas M2 [Ranged, Stationary]|
 |8. Super Alloy-Z|8. Elmeth [Ranged, Stationary]|
 
-![](https://media.retroachievements.org/Badge/473478.png) [Episode 2 – Lakeside Battle (5)]( https://retroachievements.org/achievement/417428)   
+![](https://media.retroachievements.org/Badge/473478.png) [Episode 2 – Lakeside Battle (5)](https://retroachievements.org/achievement/417428)   
 _Defeat Elmeth and capture the enemy base_
 
 This map serves as an introduction to a new enemy AI: enemies which will prioritize towers. These tend to occupy an enemy tower, and wait there until you leave a captured tower open for them to reclaim.
@@ -90,14 +90,14 @@ When taking on the boss and guards, the Doublas M2 only has a range 3 attack, me
 
 ***
 
-![](https://media.retroachievements.org/Badge/473480.png) [Lakeside Scavenger (5)]( https://retroachievements.org/achievement/417441)   
+![](https://media.retroachievements.org/Badge/473480.png) [Lakeside Scavenger (5)](https://retroachievements.org/achievement/417441)   
 _Find all 8 items in Episode 2_
 
 Visit the green tiles marked in the map above.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473479.png) [Territory Control (5)]( https://retroachievements.org/achievement/417453)   
+![](https://media.retroachievements.org/Badge/473479.png) [Territory Control (5)](https://retroachievements.org/achievement/417453)   
 _Capture both southern towers by the end of turn 3, and clear the map without the enemy recapturing either_
 
 This is mostly a test on the new enemy AI. Texas Mack / Bood will take the northern tower, and will wait there until the eastern tower has been captured and left empty. If you keep the eastern tower occupied, they'll never move. You can also intentionally leave it open to lure them off their tower, though watch their movement range. They're Air movement type, so they aren't slowed down by the water or forest.
@@ -126,7 +126,7 @@ This is mostly a test on the new enemy AI. Texas Mack / Bood will take the north
 |8. Mega Bazooka| -- |
 
 
-![](https://media.retroachievements.org/Badge/473481.png) [Episode 3 – Twilight River (5)]( https://retroachievements.org/achievement/417429)   
+![](https://media.retroachievements.org/Badge/473481.png) [Episode 3 – Twilight River (5)](https://retroachievements.org/achievement/417429)   
 _Defeat Messala and capture the enemy base_
 
 A long narrow map due to the switchback in the middle. Most enemies are land-based, so the three rivers will slow them down and cluster them together. Setting a defensive line along one of the rivers will let you control the advance and prevent them from surrounding you. Watch out for the hero units (or their replacements) since they're high level with ranged attacks.
@@ -135,14 +135,14 @@ The boss has three guards this time around, and the mountainous terrain can slow
 
 ***
 
-![](https://media.retroachievements.org/Badge/473483.png) [Twilight Scavenger (5)]( https://retroachievements.org/achievement/417442)   
+![](https://media.retroachievements.org/Badge/473483.png) [Twilight Scavenger (5)](https://retroachievements.org/achievement/417442)   
 _Find all 8 items in Episode 3_
 
 Visit the green tiles marked in the map above.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473482.png) [Hold the Line (10)]( https://retroachievements.org/achievement/417454)   
+![](https://media.retroachievements.org/Badge/473482.png) [Hold the Line (10)](https://retroachievements.org/achievement/417454)   
 _Prevent any enemy units from crossing the second river_
 
 You'll need to move fast to make it to the second river (highlighted in yellow on the map) on time.  You can let them enter the river, but have to stop them from reaching the southern shore. Venus A / Zeong will reach the river on Turn 2, and cross it on Turn 3 if you don't stop them. You can get there with a land unit with 7 movement, or a flying unit with 6 movement deployed ahead of your leader. Once you get there, if you hold the corner most of the enemy force will pile up trying to take the shortest path, but you'll need to spread out across the river as more arrive. You can to rotate out your front-line units if they take too much damage and heal at the nearby tower. Mazinger Z / Mecha Ikkakuki and Z Gunadm / Doven Wolf have ranged attacks, so you'll want to take them down before they can put too much fire on your lines, though it means that they won't try to move forward as long as they have someone to target.
@@ -172,7 +172,7 @@ You'll need to move fast to make it to the second river (highlighted in yellow o
 |8. Biosensor| -- |
 
 
-![](https://media.retroachievements.org/Badge/473484.png) [Episode 4 – Pandemonium (5)]( https://retroachievements.org/achievement/417430)   
+![](https://media.retroachievements.org/Badge/473484.png) [Episode 4 – Pandemonium (5)](https://retroachievements.org/achievement/417430)   
 _Defeat Doven Wolf and capture the enemy base_
 
 Welcome to your first indoor map. The impassible walls will restrict your movement, but your ranged units can still fire over them. The diamond tiles and broken floors both reduce incoming damage. The pillars instead count as Sea tiles for damage calculations, but not for movement.
@@ -183,14 +183,14 @@ The boss's guards are set to cover the side hallways. You can either take them d
 
 ***
 
-![](https://media.retroachievements.org/Badge/473486.png) [Pandemonium Scavenger (5)]( https://retroachievements.org/achievement/417443)   
+![](https://media.retroachievements.org/Badge/473486.png) [Pandemonium Scavenger (5)](https://retroachievements.org/achievement/417443)   
 _Find all 8 items in Episode 4_
 
 Visit the green tiles marked in the map above.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473485.png) [Sniper Duel (5)]( https://retroachievements.org/achievement/417455)   
+![](https://media.retroachievements.org/Badge/473485.png) [Sniper Duel (5)](https://retroachievements.org/achievement/417455)   
 _Defeat Doven Wolf without entering the central room_
 
 This one's mostly a test of understanding the map layout. The tower south of the central room is exactly 4 tiles away from Doven Wolf, meaning that any strong enough unit with Range 4 can take it on. Claim all of the outer towers to increase the healing your towers generate, and reduce the healing that Doven Wolf gets. The rest of your team can clean up the Zssa at the same time.
@@ -221,7 +221,7 @@ This one's mostly a test of understanding the map layout. The tower south of the
 | -- | R. Dom x 3 [Turn 3+]|
 
 
-![](https://media.retroachievements.org/Badge/473487.png) [Episode 5 – Behind Trap (5)]( https://retroachievements.org/achievement/417431)   
+![](https://media.retroachievements.org/Badge/473487.png) [Episode 5 – Behind Trap (5)](https://retroachievements.org/achievement/417431)   
 _Defeat Geymalk and capture the enemy base_
 
 The map layout is similar to Episode 2, though the locations are reversed and the center is easier to traverse. This is also your introduction to enemy reinforcements. Reinforcements are always the same unit, and appear on the same tile. One will spawn each turn as long as the tile isn't occupied at the start of the enemy turn, until the limit is reached.
@@ -232,14 +232,14 @@ The boss's guards are more Sazabi, and the Geymalk also has a Range 5 weapon, so
 
 ***
 
-![](https://media.retroachievements.org/Badge/473489.png) [Trapped Scavenger (5)]( https://retroachievements.org/achievement/417444)   
+![](https://media.retroachievements.org/Badge/473489.png) [Trapped Scavenger (5)](https://retroachievements.org/achievement/417444)   
 _Find all 7 items in Episode 5_
 
 Visit the green tiles marked in the map above.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473488.png) [Domination (5)]( https://retroachievements.org/achievement/417456)   
+![](https://media.retroachievements.org/Badge/473488.png) [Domination (5)](https://retroachievements.org/achievement/417456)   
 _Defeat all Doms, including reinforcements, before the end of turn 9_
 
 Another speed check. As long as you can clean up the main enemy wave quickly, you should have time to push forward and get the last Dom before the time limit.
@@ -255,7 +255,7 @@ Another speed check. As long as you can clean up the main enemy wave quickly, yo
 
 ***
 
-[**Episode 6 – Sub Sea Battle**](#episode5)
+[**Episode 6 – Sub Sea Battle**](#episode6)
 
 ![Map6](https://github.com/RetroAchievements/guides/assets/167945285/8ef7bc80-95af-4f08-8187-cf5b50469a45)
 |Items|Enemies|
@@ -271,7 +271,7 @@ Another speed check. As long as you can clean up the main enemy wave quickly, yo
 | -- | R. Bood x 4 [Ranged] [Turn 8+]|
 
 
-![](https://media.retroachievements.org/Badge/473490.png) [Episode 6 – Sub Sea Battle (5)]( https://retroachievements.org/achievement/417432)   
+![](https://media.retroachievements.org/Badge/473490.png) [Episode 6 – Sub Sea Battle (5)](https://retroachievements.org/achievement/417432)   
 _Defeat Big Zam and capture the enemy base_
 
 This is the largest map so far, and almost completely wide open. Most of the map is covered in water though, so your land units will be mostly restricted to the various land bridges.
@@ -282,14 +282,14 @@ The boss has 3 guards, but they're spread out, and all of them are Range 4 again
 
 ***
 
-![](https://media.retroachievements.org/Badge/473492.png) [Undersea Scavenger (5)]( https://retroachievements.org/achievement/417445)   
+![](https://media.retroachievements.org/Badge/473492.png) [Undersea Scavenger (5)](https://retroachievements.org/achievement/417445)   
 _Find all 8 items in Episode 6_
 
 Visit the green tiles marked in the map above.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473491.png) [Flanking Maneuver (5)]( https://retroachievements.org/achievement/417456)   
+![](https://media.retroachievements.org/Badge/473491.png) [Flanking Maneuver (5)](https://retroachievements.org/achievement/417456)   
 _Defeat Big Zam without damaging any enemy Capules_
 
 The challenge here is pretty light. You'll want to navigate around the edges of the map to get to the boss without getting worn down. It's a bit slower, so you'll probably have reinforcements appearing while you're en route, but there's ample space to set up and deal with them. Once the Big Zam is defeated, you're free to circle back to the Capules to not miss out on any XP.
@@ -304,8 +304,106 @@ From now on, you'll see more prior boss enemies repurposed as normal enemies. Th
 
 ***
 
+[**Episode 7 – Relay Base Battle**](#episode7)
+
 ![Map7](https://github.com/RetroAchievements/guides/assets/167945285/b5ef50bb-e0d6-4623-b4cb-a81a4f67a3bc)
+|Items|Enemies|
+|:--|:--|
+|1. Heart of Justice|1. Zaku x 3|
+|2. Mega Bazooka|2. Ryne X1|
+|3. Breast Fire|3. Zssa [Ranged]|
+|4. Chobam Armor|4. Messala [Ranged]|
+|5. Super Alloy-Z|5. Vigna Ghina|
+|6. Biosensor|6. Bawoo x 2|
+|7. Magnet Coat|7. Pallas Athene x 2 [Ranged, Stationary]|
+| -- | 8. Psycho Gundam [Ranged, Stationary]|
+| -- | R. Messala x 5 [Ranged] [Turn 12+]|
+
+
+![](https://media.retroachievements.org/Badge/473493.png) [Episode 7 – Relay Base Battle (10)](https://retroachievements.org/achievement/417433)   
+_Defeat Psycho Gundam and capture the enemy base_
+
+Another indoor map, and we're back to tight spaces. There's a mostly clear route in the center, but it's chopped up with walls of columns and scattered broken floor tiles.
+
+The aggressive force is an eclectic mix of units, including the last appearance of the Zaku. The Vigna Ghina is remarkably fast and hits hard, so you'll want to keep it away from your softer units. Ranged support comes from a Zssa and a Messala, though the Messala's terrible move speed means that it'll often be late to the party.
+
+When approaching the boss, land units will probably need to take the east path, since the rough terrain on the west side would slow them to a crawl. Psycho Gundam is a bit of a bruiser, but the columns nearby offer some solid protection for grounded units, since all of their weapons are only 60% effective on Sea tiles. Watch out for the reinforcements, since they're likely to pop in as you're nearing the boss, and can fire as soon as they appear.
+
+***
+
+![](https://media.retroachievements.org/Badge/473495.png) [Base Scavenger (5)](https://retroachievements.org/achievement/417446)   
+_Find all 7 items in Episode 7_
+
+Visit the green tiles marked in the map above.
+
+***
+
+![](https://media.retroachievements.org/Badge/473494.png) [Divide and Conquer (10)](https://retroachievements.org/achievement/417457)   
+_Defeat Psycho Gundam before reinforcements arrive_
+
+You're on the clock again, and while getting through the initial wave won't take too long, you may be hard pressed to cut through the Psycho Gundam in time. Splitting off a few weaker units to capture towers to the sides while your heavy hitters push forward will cut down on the healing Psycho Gundam gets from the base. The Pallas Athenes don't need to be beaten, so you can just run past and weather the extra attacks. You've only got until the end of your turn 12 to finish things, since reinforcements spawn at the start of the enemy turn.
+
+If you're having trouble getting it done, there is a plan B. Reinforcements always spawn in the same place, and _can't_ spawn if that tile is occupied. Putting one of your units on the spawn tile will delay the reinforcements until you move away, meaning you can stall for time while the rest of your team finishes the job. It's a bit of a gamble though, as the spawn tile is within firing range of Psycho Gundam and adjacent to a Pallas Athene.
+
+***
+
+## Notable Recruits
+
+* The Vigna Ghina is the standout recuitable unit this time. It's got overall solid stats, and 8 movement to compensate for being stuck on land. It lacks any ranged weapons though. Worth picking up if your team is a bit thin, but by no means critical.
+
+***
+
+[**Episode 8 – Mountain Memories**](#episode8)
+
 ![Map8](https://github.com/RetroAchievements/guides/assets/167945285/a8c276f0-fccd-4e1a-88d0-6c1b569d9104)
+|Items|Enemies|
+|:--|:--|
+|1. Biosensor|1. Berga Giros x 2|
+|2. Chobam Armor|2. Gabthley x 2|
+|3. Breast Burn|3. Gaplant x 2|
+|4. Heart of Justice|4. Zai x 2|
+|5. Biosensor|5. The O|
+| -- |6. Zssa x 2 [Ranged, Stationary]|
+| -- |7. Qubelay x 2 [Ranged, Stationary]|
+| -- | 8. Quin Mantha [Ranged, Stationary]|
+| -- | R. Gaplant x 5 [Ranged] [Turn 4+]|
+
+
+![](https://media.retroachievements.org/Badge/473496.png) [Episode 8 – Mountain Memories (10)](https://retroachievements.org/achievement/417434)   
+_Defeat Quin Mantha and capture the enemy base_
+
+A deceptively small map, given that half of the area is covered with impassible tiles. Land units are basically forced to navigate down and around the central mountains, but the path is clear of obstacles meaning that they'll mostly be able to keep pace.
+
+Another mixed force on offense. Most of the units are pretty fast, aside from the Zai who trade speed for durability. However, they're all grounded and none of them have ranged options. You can easily set up a choke point in the mountains around the southern tower. Reinforcements spawn pretty close to the front lines and pop up early, but they shouldn't really change your strategy.
+
+The boss is a bit tougher, with a range 5 weapon and four bodyguards. There's a lot of firepower available, and no cover, so anyone charging in will need to be tough to survive the barrage. Only the Quin Mantha can heal though, so you can eventually wear down the bodyguards and leave it isolated for a final push.
+
+***
+
+![](https://media.retroachievements.org/Badge/473498.png) [Mountain Scavenger (5)](https://retroachievements.org/achievement/417447)   
+_Find all 5 items in Episode 8_
+
+Visit the green tiles marked in the map above.
+
+***
+
+![](https://media.retroachievements.org/Badge/473497.png) [Divide and Conquer (10)](https://retroachievements.org/achievement/417458)   
+_Defeat Quin Mantha only attacking it or being attacked by it at range 1_
+
+This one's a puzzle challenge, completely block* Ting out most of the area around the boss. There's two ways to handle this:
+* The slow easy way - If you recruited a Sazabi on Episode 5, it can hit all of the bodyguards from outside the Quin Mantha's range. It may take a while, given how durable the Qubelays are, but all but the rear Qubelay are perfectly safe. For the rear Qubelay, there's a blind spot in the southwest corner where a range 4 unit can fight the Qubelay from outside the Quin Mantha's range. Once all the bodyguards are down, your strongest units can rush in to finish the job.
+* The hard way - Without the Sazabi, you can only remove the upper Zssa and rear Qubelay without risking an attack from Quin Mantha. Take those out, and then choose your two strongest/most durable units. Move them around the north side, dodging Quin Mantha's range, and then rush them both in to fight Quin Mantha at close range. You'll eat some fire from the remaining bodyguards, but Quin Mantha will have to engage you directly, eating counter attacks along the way. Retreat if you get too worn down, and rotate in some backup if you've got extra units that are tough enough. Quin Mantha will get some healing from the base, but it should be pretty limited if you've captured all of the other towers.
+
+***
+
+## Notable Recruits
+
+* The O is the strongest recuitable unit here, but this map clearly demonstrates its limitations.
+
+***
+
+
+
 ![Map9](https://github.com/RetroAchievements/guides/assets/167945285/c2763a48-24d5-466f-8910-e40f4bbcde0c)
 ![Map10](https://github.com/RetroAchievements/guides/assets/167945285/1a75bba2-4308-4b27-bbb1-0640380abfc6)
 ![Map11](https://github.com/RetroAchievements/guides/assets/167945285/b1dd054f-657f-445b-844c-9aa7f72ae33f)
