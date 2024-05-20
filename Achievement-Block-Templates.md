@@ -1,4 +1,4 @@
-# Achievement Block Templates
+# Introduction
 
 The following page has achievement code blocks templates that you can use in your guide. If you have additional ideas, please do feel free to edit this page and put them at the very bottom for review!
 
