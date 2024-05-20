@@ -1,7 +1,7 @@
 The following page has achievement code blocks templates that you can use in your guide. If you have additional ideas, please do feel free to edit this page and put them at the very bottom for review!
 
 > [!TIP]
-> - Use the 3 stars `***` underneath as a horizontal line to separate achievements.
+> - Use 3 dash `---` or asterisks `***` to add an horizontal rule to separate achievements.
 
 # Achievement Block #1
 
