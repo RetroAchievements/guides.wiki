@@ -1,3 +1,253 @@
+![](https://i.ibb.co/GWpthF1/Screenshot-2024-05-24-140227-removebg-preview.png)
+## $\color{magenta}{\textsf{What is this Guide?}}$
+This guide is designed to get you all the achievements for this game. Anything beyond that such as boss strategies, detailed walkthroughs, or any information not focused around obtaining achievements will not be here. I recommend looking up a guide over at [GameFAQs](https://gamefaqs.gamespot.com/).
+
+## $\color{magenta}{\textsf{Introduction}}$
+- Estimated achievement difficulty: 3/10
+- Completion Time: 20 hours
+- Minimum number of playthroughs needed: 2 (1 Normal and 1 NG+)
+- Missable achievements: XX
+- Skill based achievements: None
+- Unobtainable/glitched achievements: None
+
+## $\color{magenta}{\textsf{Walkthrough}}$
+> $\color{goldenrod}{\textsf{The Empire of Baron}}$
+> - [ ] 🎎 480 Gil, Ether, Tent from switch room (3/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+> - [ ] 🐰 Talk to Namingway
+
+> $\color{goldenrod}{\textsf{Town of Baron}}$
+> - [ ] 🎎 Potion (bush right of inn) (4/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+> - [ ] 🎎 Potion (inside pot in inn) (5/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+> - [ ] 🎎 Gnomish Bread, Tent, Eye Drops (upstairs inn switch room) (8/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+> - [ ] 🎎 Potion (pot north of inn) (9/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+> - [ ] 🎎 Potion (bush next to previous pot) (10/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+> - [ ] 🎎 Tent, Bronze Hourglass (go in water, all the way south) (12/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+> - [ ] 🎎 Eye Drops (go east by dancer and then south to dead end) (13/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+> - [ ] 🎎 Phoenix Down (go north past old lady then all the west) (14/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+> - [ ] 🎎 Gold Needle (go east from the Phoenix Down by the flowers) (15/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+
+> $\color{goldenrod}{\textsf{Mist Cave 1F}}$
+> - [ ] 🐰 Talk to Mappingway
+> - [ ] 🎎 Eye Drops, Potion x2, Tent (19/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+> - [ ] 🗺️ 100% Complete Mist Map (1/3 for [Cartographer II (1)](https://retroachievements.org/achievement/146392))
+> - [ ] 💀 Defeat Mist Dragon
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163491.png"><big><pre>
+[I'm the Map (1)](https://retroachievements.org/achievement/146387)
+_Listen to Mappingway's explanation on the maps_</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161591.png"><big><pre>
+[Misty (5)](https://retroachievements.org/achievement/146388)
+_Defeat the Mist Dragon [New Game] [Active Battle] [Speed 1]_</pre></big>
+
+> $\color{goldenrod}{\textsf{Kaipo}}$
+> - [ ] 🎎 Auto-Potion Augment
+> - [ ] 🐰 Talk to Livingway
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163490.png"><big><pre>
+[Record Keeper (1)](https://retroachievements.org/achievement/146389)
+_Speak with Livingway and obtain the Bestiary_</pre></big>
+
+> $\color{goldenrod}{\textsf{Underground Waterway South B1}}$
+> - [ ] 🎎 Dry Ether, Ether, Hi-Potion, Madien's Kiss, Phoenix Down, Potion, Tent (7/XX for [Treasure Hunter II (10)](https://retroachievements.org/achievement/146385))
+> - [ ] 🗺️ 100% Complete Map (1/7 for [Cartographer I (5)](https://retroachievements.org/achievement/146390))
+
+> $\color{goldenrod}{\textsf{Underground Waterway South B2}}$
+> - [ ] 🎎 Ether, Ice Rod, Potion (10/XX for [Treasure Hunter II (10)](https://retroachievements.org/achievement/146385))
+> - [ ] 🗺️ 100% Complete Map (2/7 for [Cartographer I (5)](https://retroachievements.org/achievement/146390))
+
+> $\color{goldenrod}{\textsf{Underground Waterway South B3}}$
+> - [ ] 🎎 580 Gil, Bomb Fragment (12/XX for [Treasure Hunter II (10)](https://retroachievements.org/achievement/146385))
+> - [ ] 🗺️ 100% Complete Map (3/7 for [Cartographer I (5)](https://retroachievements.org/achievement/146390))
+
+> $\color{goldenrod}{\textsf{Underground Waterway North B2}}$
+> - [ ] 🎎 Feather Cap, Potion (14/XX for [Treasure Hunter II (10)](https://retroachievements.org/achievement/146385))
+> - [ ] 🗺️ 100% Complete Map (4/7 for [Cartographer I (5)](https://retroachievements.org/achievement/146390))
+
+> $\color{goldenrod}{\textsf{Underground Waterway North B1}}$
+> - [ ] 🎎 Bronze Hourglass, Ether, Shadowblade, Zeus's Wrath (18/XX for [Treasure Hunter II (10)](https://retroachievements.org/achievement/146385))
+> - [ ] 🗺️ 100% Complete Map (5/7 for [Cartographer I (5)](https://retroachievements.org/achievement/146390))
+
+> $\color{goldenrod}{\textsf{Underground Waterway Underground Lake B2}}$
+> - [ ] 🎎 Hades Gloves, Hades Helm (20/XX for [Treasure Hunter II (10)](https://retroachievements.org/achievement/146385))
+> - [ ] 🗺️ 100% Complete Map (6/7 for [Cartographer I (5)](https://retroachievements.org/achievement/146390))
+
+> $\color{goldenrod}{\textsf{Underground Waterway Underground Lake B1}}$
+> - [ ] 🎎 Hades Armor, Hermes Sandals (22/XX for [Treasure Hunter II (10)](https://retroachievements.org/achievement/146385))
+> - [ ] 🗺️ 100% Complete Map (7/7 for [Cartographer I (5)](https://retroachievements.org/achievement/146390))
+> - [ ] 💀 Defeat Octomammoth
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163600.png"><big><pre>
+[Cartographer I (5)](https://retroachievements.org/achievement/146390)
+_Obtain 100% map completion [Waterway maps]_</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161748.png"><big><pre>
+[Deep Fried (5)](https://retroachievements.org/achievement/146391)
+_Defeat Octomammoth [New Game] [Active Battle] [Speed 1]_</pre></big>
+
+> $\color{goldenrod}{\textsf{Damcyan Castle}}$
+> - [ ] 🎎 Power Bow, Ruby Ring, Feathered Cap (dungeon) (25/XX for [Treasure Hunter II (10)](https://retroachievements.org/achievement/146385))
+> - [ ] 🎎 Potion, Antidote, Eye Drops, Gold Needle, Phoenix Down, Ether (hidden room in SW corner) (31/XX for [Treasure Hunter II (10)](https://retroachievements.org/achievement/146385))
+> - [ ] 🎎 Elixir, Holy Arrows, Ice Arrows (corners of treasure room) (34/XX for [Treasure Hunter II (10)](https://retroachievements.org/achievement/146385))
+> - [ ] 🎎 Tent (chest on main path) (35/XX for [Treasure Hunter II (10)](https://retroachievements.org/achievement/146385))
+
+> $\color{goldenrod}{\textsf{Antlion's Den B1}}$
+> - [ ] 🎎 Gold Needle, Potion x3, Spider Silk, Tent (41/XX for [Treasure Hunter II (10)](https://retroachievements.org/achievement/146385))
+
+> $\color{goldenrod}{\textsf{Antlion's Den B2}}$
+> - [ ] 🎎 Antarctic Wind, Ice Rod, Lamia Harp, Potion, Shadowblade, Spider Silk (47/XX for [Treasure Hunter II (10)](https://retroachievements.org/achievement/146385))
+> - [ ] 🗺️ 100% Complete Map (2/3 for [Cartographer II (1)](https://retroachievements.org/achievement/146392))
+
+> $\color{goldenrod}{\textsf{Antlion's Den B1 Again}}$
+> - [ ] 🎎 Emergency Exit, Ether, Phoenix Down (50/XX for [Treasure Hunter II (10)](https://retroachievements.org/achievement/146385))
+> - [ ] 🗺️ 100% Complete Map (3/3 for [Cartographer II (1)](https://retroachievements.org/achievement/146392))
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163601.png"><big><pre>
+[Cartographer II (1)](https://retroachievements.org/achievement/146392)
+_Obtain 100% map completion [Mist Cave] [Antlion's Den]_</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163590.png"><big><pre>
+[Treasure Hunter II (10)](https://retroachievements.org/achievement/146385)
+_Obtain all Treasures [Underground Waterways] [Damcyan Castle] [Antlion Cave]_</pre></big>
+
+> $\color{goldenrod}{\textsf{Antlion's Den B3}}$
+> - [ ] 💀 Defeat Antlion (1/1 for [Ants on a Log (5)](https://retroachievements.org/achievement/146393))
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161751.png"><big><pre>
+[Ants on a Log (5)](https://retroachievements.org/achievement/146393)
+_Defeat Antlion [New Game] [Active Battle] [Speed 1]_</pre></big>
+
+> $\color{goldenrod}{\textsf{Return to Kaipo}}$
+> - [ ] 🎎 Item Lore Augment (North of Inn sparkling on ground)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161756.png"><big><pre>
+[Amplification (1)](https://retroachievements.org/achievement/146394)
+_Obtain [Item Lore] Augment_</pre></big>
+
+> $\color{goldenrod}{\textsf{Mount Hobs - West Slope}}$
+> - [ ] 🗺️ 100% Complete Map [Cartographer III (1)](https://retroachievements.org/achievement/146395))
+
+> $\color{goldenrod}{\textsf{Mount Hobs - Vista}}$
+> - [ ] 🎎 960 Gil, Gold Needle, Potion, Text (4/XX for [Treasure Hunter III (5)](https://retroachievements.org/achievement/146386))
+
+> $\color{goldenrod}{\textsf{Mount Hobs - Summit}}$
+> - [ ] 🎎 Holy Arrows (5/XX for [Treasure Hunter III (5)](https://retroachievements.org/achievement/146386))
+> - [ ] 💀 Defeat Mom Bomb
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161766.png"><big><pre>
+[Not the Mama (5)](https://retroachievements.org/achievement/146396)
+_Defeat Mom Bomb [New Game] [Active Battle] [Speed 1]_</pre></big>
+
+> $\color{goldenrod}{\textsf{Mount Hobs - East Slope}}$
+> - [ ] 🗺️ 100% Complete Map [Cartographer III (1)](https://retroachievements.org/achievement/146395))
+
+> $\color{goldenrod}{\textsf{Fabul Castle}}$
+> - [ ] 🐰 Talk to Recordingway (by Innkeeper)
+> - [ ] 🎎 Potion, Antarctic Wind, Bomb Fragment (3 Chests) (8/XX for [Treasure Hunter III (5)](https://retroachievements.org/achievement/146386))
+> - [ ] 🎎 Zeus's Wrath (candle by stairs) (9/XX for [Treasure Hunter III (5)](https://retroachievements.org/achievement/146386))
+> - [ ] 🎎 Bacchus's Wine (2nd floor vase) (10/XX for [Treasure Hunter III (5)](https://retroachievements.org/achievement/146386))
+> - [ ] 🎎 Tent (top floor chest) (11/XX for [Treasure Hunter III (5)](https://retroachievements.org/achievement/146386))
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161774.png"><big><pre>
+[Music to my Ears (1)](https://retroachievements.org/achievement/146397)
+_Speak with Recordingway and obtain the Event Theatre_</pre></big>
+
+> $\color{goldenrod}{\textsf{Battle of Fabul Castle}}$
+> - [ ] 🎎 Hermes Sandals (after fights, crystal room, in pot) (11/XX for ([Treasure Hunter III (5)](https://retroachievements.org/achievement/146386))
+> - [ ] 🎎 Spider Silk, Demon Shield, Ether (secret 3 chests to east) (11/XX for ([Treasure Hunter III (5)](https://retroachievements.org/achievement/146386))
+> - [ ] 🎎 Deathbringer and Counter Augment (auto gift before leaving) (11/XX for ([Treasure Hunter III (5)](https://retroachievements.org/achievement/146386))
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161780.png"><big><pre>
+[Right Back at Ya! (1)](https://retroachievements.org/achievement/146398)
+_Obtain [Counter] Augment_</pre></big>
+
+> $\color{goldenrod}{\textsf{Mysidia}}$
+> - [ ] 🪄 Equip Cecil with Counter Augment (Just a good fit for him)
+> - [ ] 🪄 Equip Porom with Auto-Potion Augment (Gives Cry for later)
+> - [ ] 🪄 Equip Palom with Item Lore Augment (Gives Bluff later)
+
+> $\color{goldenrod}{\textsf{On The Way to Mount Ordeals}}$
+> - [ ] 🐰 Talk to Campingway (SW of Mount Ordeals)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161789.png"><big><pre>
+[Outdoor Man (1)](https://retroachievements.org/achievement/145539)
+_Speak with Campingway the outdoorsman_</pre></big>
+
+> $\color{goldenrod}{\textsf{Mount Ordeals - Entrance}}$
+> - [ ] 🎎 Potion x2 (11/XX for ([Treasure Hunter III (5)](https://retroachievements.org/achievement/146386))
+> - [ ] 🗺️ 100% Complete Map [Cartographer III (1)](https://retroachievements.org/achievement/146395))
+
+> $\color{goldenrod}{\textsf{Mount Ordeals - Trail}}$
+> - [ ] 🎎 Hi-Potion x3 (11/XX for ([Treasure Hunter III (5)](https://retroachievements.org/achievement/146386))
+> - [ ] 🗺️ 100% Complete Map [Cartographer III (1)](https://retroachievements.org/achievement/146395))
+
+> $\color{goldenrod}{\textsf{Mount Ordeals - Crossing}}$
+> - [ ] 🎎 Ether x2 (11/XX for ([Treasure Hunter III (5)](https://retroachievements.org/achievement/146386))
+> - [ ] 🗺️ 100% Complete Map [Cartographer III (1)](https://retroachievements.org/achievement/146395))
+
+> $\color{goldenrod}{\textsf{Mount Ordeals - Summit}}$
+> - [ ] 🗺️ 100% Complete Map [Cartographer III (1)](https://retroachievements.org/achievement/146395))
+> - [ ] 💀 Defeat Scarmiglione
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161791.png"><big><pre>
+[Blighted Despot (5)](https://retroachievements.org/achievement/145538)
+_Defeat Scarmiglione [New Game] [Active Battle] [Speed 1]_</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163602.png"><big><pre>
+[Cartographer III (1)](https://retroachievements.org/achievement/146395)
+_Obtain 100% map completion [Mt.Hobs] [Mt.Ordeals]_</pre></big>
+
+> $\color{goldenrod}{\textsf{Mount Ordeals - Crossing - Back Down}}$
+> - [ ] 🎎 Curse Augment (shiny of floor)
+> - [ ] 🪄 Equip Palom with Curse Augment (Gives Dualcast later)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163591.png"><big><pre>
+[Treasure Hunter III (5)](https://retroachievements.org/achievement/146386)
+_Obtain all Treasures [Mt.Hobs] [Fabul] [Mt.Ordeals]_</pre></big>
+
+> $\color{goldenrod}{\textsf{Town of Mist - Go Past Baron, Through Cave}}$
+> - [ ] 🎎 Bomb Fragment (NE from Inn in bush) (20/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+> - [ ] 🎎 Bomb Fragment x2 (south past trees in clearing) (22/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+> - [ ] 🎎 Gold Hairpin, Clothing (NW building fireplace) (24/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+> - [ ] 🎎 Polymorph Rod, Ruby Ring (south of fireplace hidden area) (26/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+
+> $\color{goldenrod}{\textsf{Town of Baron}}$
+> - [ ] 🐰 Talk to Jammingway in the Weapon/Armor Shop
+> - [ ] 🎎 2000 Gil, Zeus's Wrath (behind shopkeepers) (28/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+> - [ ] 🎎 1000 Gil (right before secret passage) (29/45 for [Treasure Hunter I (10)](https://retroachievements.org/achievement/146364))
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161796.png"><big><pre>
+[Carry On (1)](https://retroachievements.org/achievement/145537)
+_Speak with Jammingway the Bard_</pre></big>
+
+
+
+
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163589.png"><big><pre>
+[Treasure Hunter I (10)](https://retroachievements.org/achievement/146364)
+_Obtain all Treasures [Baron Castle] [Baron Village] [Mist Cave] [Mist Village]_</pre></big>
+
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
+
+
+
+
+
+> [!TIP]
+> Optional information to help a user be more successful.
+
+> [!IMPORTANT]  
+> Crucial information necessary for users to succeed.
+
+> [!WARNING]  
+> Critical content demanding immediate user attention due to potential risks.
+
+> [!CAUTION]
+> Negative potential consequences of an action.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161810.png">
 
 <big><pre>
@@ -133,29 +383,6 @@ _Defeat Cagnazzo [New Game] [Active Battle] [Speed 1]_
 _Defeat Baigan [New Game] [Active Battle] [Speed 1]_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161796.png">
-
-<big><pre>
-[Carry On (1)](https://retroachievements.org/achievement/145537)
-_Speak with Jammingway the Bard_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161791.png">
-
-<big><pre>
-[Blighted Despot (5)](https://retroachievements.org/achievement/145538)
-_Defeat Scarmiglione [New Game] [Active Battle] [Speed 1]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161789.png">
-
-<big><pre>
-[Outdoor Man (1)](https://retroachievements.org/achievement/145539)
-_Speak with Campingway the outdoorsman_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161784.png">
@@ -262,12 +489,7 @@ _Obtain the Spo...on?_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163589.png">
 
-<big><pre>
-[Treasure Hunter I (10)](https://retroachievements.org/achievement/146364)
-_Obtain all Treasures [Baron Castle] [Baron Village] [Mist Cave] [Mist Village]_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161799.png">
@@ -430,116 +652,45 @@ _Defeat Zeromus [New Game] [Active Battle] [Speed 1]_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163590.png">
 
-<big><pre>
-[Treasure Hunter II (10)](https://retroachievements.org/achievement/146385)
-_Obtain all Treasures [Underground Waterways] [Damcyan Castle] [Antlion Cave]_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163591.png">
-
-<big><pre>
-[Treasure Hunter III (5)](https://retroachievements.org/achievement/146386)
-_Obtain all Treasures [Mt.Hobs] [Fabul] [Mt.Ordeals]_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163491.png">
 
-<big><pre>
-[I'm the Map (1)](https://retroachievements.org/achievement/146387)
-_Listen to Mappingway's explanation on the maps_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161591.png">
 
-<big><pre>
-[Misty (5)](https://retroachievements.org/achievement/146388)
-_Defeat the Mist Dragon [New Game] [Active Battle] [Speed 1]_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163490.png">
 
-<big><pre>
-[Record Keeper (1)](https://retroachievements.org/achievement/146389)
-_Speak with Livingway and obtain the Bestiary_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163600.png">
 
-<big><pre>
-[Cartographer I (5)](https://retroachievements.org/achievement/146390)
-_Obtain 100% map completion [Waterway maps]_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161748.png">
 
-<big><pre>
-[Deep Fried (5)](https://retroachievements.org/achievement/146391)
-_Defeat Octomammoth [New Game] [Active Battle] [Speed 1]_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163601.png">
 
-<big><pre>
-[Cartographer II (1)](https://retroachievements.org/achievement/146392)
-_Obtain 100% map completion [Mist Cave] [Antlion's Den]_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161751.png">
 
-<big><pre>
-[Ants on a Log (5)](https://retroachievements.org/achievement/146393)
-_Defeat Antlion [New Game] [Active Battle] [Speed 1]_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161756.png">
 
-<big><pre>
-[Amplification (1)](https://retroachievements.org/achievement/146394)
-_Obtain [Item Lore] Augment_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/163602.png">
 
-<big><pre>
-[Cartographer III (1)](https://retroachievements.org/achievement/146395)
-_Obtain 100% map completion [Mt.Hobs] [Mt.Ordeals]_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161766.png">
 
-<big><pre>
-[Not the Mama (5)](https://retroachievements.org/achievement/146396)
-_Defeat Mom Bomb [New Game] [Active Battle] [Speed 1]_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161774.png">
 
-<big><pre>
-[Music to my Ears (1)](https://retroachievements.org/achievement/146397)
-_Speak with Recordingway and obtain the Event Theatre_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161780.png">
 
-<big><pre>
-[Right Back at Ya! (1)](https://retroachievements.org/achievement/146398)
-_Obtain [Counter] Augment_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/161782.png">
