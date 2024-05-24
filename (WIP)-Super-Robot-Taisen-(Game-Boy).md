@@ -5,7 +5,7 @@
 |Set Difficulty|4/10|
 |Approximate time to master|15 hours|
 |Minimum numbers of playthroughs needed|1|
-|Number of missable achievements|39|
+|Number of missable achievements|40|
 |Does difficulty affect achievements?|Not applicable|
 |Hardest achievement of the set|Achievement name here|
 
@@ -202,6 +202,8 @@ This one's mostly a test of understanding the map layout. The tower south of the
 * Great Mazinger is necessary for [Great Booster](https://retroachievements.org/achievement/417469). It's a strong flying unit, though it only comes at level 4 meaning it'll need some work to bring it up to speed, and limited to Range 3.
 * Getter-1 is necssary for [Getter Change Attack](https://retroachievements.org/achievement/418784), in addition to being a highly-adaptable unit in general.
 * Hyakushiki is the last option for [Heavy Weapons Pack](https://retroachievements.org/achievement/417472) if you didn't grab either Gundam or Guncannon earlier.
+* Hambrabi is your first chance for [Form Over Function](https://retroachievements.org/achievement/429336), though they're pretty poor units overall.
+* Gaplant is also an option for [Form Over Function](https://retroachievements.org/achievement/429336), but they're only available if you already have Hyakushiki on your team.
 
 ***
 
@@ -398,14 +400,151 @@ This one's a puzzle challenge, completely block* Ting out most of the area aroun
 
 ## Notable Recruits
 
-* The O is the strongest recuitable unit here, but this map clearly demonstrates its limitations.
+* The O is the strongest recruitable unit here, similar to the Vigna Ghina from the prior Episode, but this map clearly demonstrates its limitations.
+* Gaplant and Gabthley are options for [Form Over Function](https://retroachievements.org/achievement/429336). Both are mediocre but mobile units particularly in their Mobile Armor forms. 
+
+***
+
+[**Episode 9 – Death Labyrinth**](#episode9)
+
+![Map9](https://github.com/RetroAchievements/guides/assets/167945285/c2763a48-24d5-466f-8910-e40f4bbcde0c)
+|Items|Enemies|
+|:--|:--|
+|1. Biosensor|1. Mecha Ikkakuki x 2 [Ranged]|
+|2. Chobam Armor|2. Berga Dalas x 3|
+|3. Chobam Armor|3. Dahgi Iris|
+|4. Heart of Justice|4. Capule x 2 [Ranged, Stationary]|
+|5. Super Alloy-Z|5. Elmeth x 2 [Ranged, Stationary]|
+| -- |6. Geymalk x 2 [Ranged, Stationary]|
+| -- |7. Azieru Alpha [Ranged, Stationary]|
+| -- | R. Dahgi Iris x 5 [Ranged] [Turn 5+]|
+
+
+![](https://media.retroachievements.org/Badge/473499.png) [Episode 9 – Death Labyrinth (10)](https://retroachievements.org/achievement/417435)   
+_Defeat Azieru Alpha and capture the enemy base_
+
+The overall layout of this map is super tight, with several 1-tile wide paths. There also aren't any towers near the player start point, so you'll have to make significant progress before you have access to their healing. Your leader's Spirit commands can come in handy here, with Guts healing your leader and Friends healing your whole team.
+
+There's only a few aggressive enemies at the start, but there's a nasty surprise included. Mixed in with the unremarkable Berga Dalas, there's a dangerously powerful Dahgi Iris. It's much faster than the rest of the enemy team, meaning it can land double-attacks on your slower units. To make things worse, around when you're dealing with the first one, more Dahgi Iris will spawn as reinforcements in the middle of the map, and these can use a range 3 weapon. There's no shortage of chokepoints to set up at, but you'll need some strong point units to endure their attacks.
+
+The boss's bodyguards are holding a chokepoint at the top of the map. It's a mix of range 4 and range 5, laid out such that any of your range 4 units is going to be in range of multiple enemies. The Azieru Alpha has a whopping 6 range, meaning it also helps cover the enemy line. Once the front line is down though, dealing with the Azieru Alpha is much easier, thanks to a tower you can capture within firing range. 
+
+***
+
+![](https://media.retroachievements.org/Badge/473501.png) [Labyrinth Scavenger (5)](https://retroachievements.org/achievement/417448)   
+_Find all 5 items in Episode 9_
+
+Visit the green tiles marked in the map above.
+
+***
+
+![](https://media.retroachievements.org/Badge/473500.png) [King of the Hill (10)](https://retroachievements.org/achievement/417460)   
+_Defeat both Capules and capture the center tower before the end of turn 10_
+
+This challenge asks you to head directly into the most dangerous part of the map, where the reinforcements are actively spawning. You'll have to split your team up to advance on both sides of the map, as the narrow halls mean that having all six initial enemies on one side will stall you too long. The west side will probably clear first since the Dahgi Iris will be on the East, but this will lure the reinforcements to that side. You only need to defeat the stationary Capules and capture the tower in time, so you can try dodging past the reinforcements or blocking their spawn until the goal is complete.
+
+***
+
+## Notable Recruits
+
+* Unsurprisingly, the Dahgi Iris is the strongest recruit here. It's limited by it's 6 move and land movement, and it's only range 3, but it brings a lot of raw stats.
+
+***
+
+[**Episode 10 – Archipelago Attack**](#episode10)
+
+![Map10](https://github.com/RetroAchievements/guides/assets/167945285/1a75bba2-4308-4b27-bbb1-0640380abfc6)
+|Items|Enemies|
+|:--|:--|
+|1. Chobam Armor|1. Baund Doc x 3 [Ranged]|
+|2. Biosensor|2. Glossam X2 x 4 [Ranged]|
+|3. Biosensor|3. Gratonios x 2 [Tower]|
+|4. Chobam Armor|4. Berga Giros|
+|5. Chobam Armor|5. Berga Dalas|
+|6. Chobam Armor|6. Qubelay x 2 [Ranged, Stationary]|
+|7. Biosensor|7. Zssa x 2 [Ranged, Stationary]|
+| -- |8. Pidgoron [Ranged, Stationary]|
+| -- | R. Gratonios x 6 [Turn 26+]|
+
+
+![](https://media.retroachievements.org/Badge/473502.png) [Episode 10 – Archipelago Attack (10)](https://retroachievements.org/achievement/417436)   
+_Defeat Pigdoron and capture the enemy base_
+
+Another pretty large and open map, but the flow of the enemy units means that most of the action will take place on the east side of the map. There's a lot of water in the middle, but the start and end of the map are both solidly on land.
+
+There are a lot of different aggressive enemies, but they start spread out, meaning they won't be able to concentrate their forces. Take out the Baund Docs coming in from the west, and then prepare for the waves from the north. The Qubelays won't move, so you can ignore them until everything else has been handled.
+
+Pigdoron only has two Zssa as backup, but it doesn't really need it. His 6 range covers the entire northern plain, and he's got a whopping 40 defense, meaning you'll need to bring at least 40 attack to damage him. He's an air movement unit, so he doesn't get the defense bonus from the enemy base, but he'll still heal from it. Just make sure your weapons have 100% air affinity. The reinforcements here show up very late, so you may need to break off from fighting Pigdoron to handle them.
+
+***
+
+![](https://media.retroachievements.org/Badge/473504.png) [Archipelago Scavenger (5)](https://retroachievements.org/achievement/417449)   
+_Find all 7 items in Episode 10_
+
+Visit the green tiles marked in the map above.
+
+***
+
+![](https://media.retroachievements.org/Badge/473503.png) [Cornered (10)](https://retroachievements.org/achievement/417460)   
+_Defeat all Baund Docs and Glossam X2s without moving north or west of the southeast tower_
+
+This one's a bit of a breather compared to most recent challenges. You can capture the southeast tower, labeled in yellow on the map, but you can't move past it. You'll probably have to fall back from the tower a bit as the Glossam X2s arrive, since they've got ranged attacks and will gladly use them. The other aggressive units aren't part of the challenge, but they'll likely end up in the melee. Just be careful with your positioning, since you can't move through your own units.
+
+***
+
+## Notable Recruits
+
+* The Baund Docs are your last chance for [Form Over Function](https://retroachievements.org/achievement/429336) as well as being reasonable mobile units albeit limited to range 3.
+
+***
+
+[**Episode 11 – Girgilgun Mystery**](#episode11)
+
+![Map11](https://github.com/RetroAchievements/guides/assets/167945285/b1dd054f-657f-445b-844c-9aa7f72ae33f)
+|Items|Enemies|
+|:--|:--|
+|1. Chobam Armor|1. Bawoo x 2|
+|2. Heart of Justice|2. Zai x 3|
+|3. Chobam Armor|3. The O x 2|
+|4. Biosensor|4. Obeleus x 2 [Ranged, Tower]|
+|5. Chobam Armor|5. Doven Wolf x 2 [Ranged, Stationary]|
+|6. Biosensor|6. Quin Mantha x 4 [Ranged, Stationary]|
+|7. Chobam Armor|7. Girgilgun (First Form) [Ranged, Stationary]|
+|8. Super Alloy-Z| R. The O x 8 [Turn 14+]|
+|9. Chobam Armor| -- |
+
+
+![](https://media.retroachievements.org/Badge/473505.png) [Episode 11 – Girgilgun Mystery(10)](https://retroachievements.org/achievement/417437)   
+_Defeat Girgilgun and capture the enemy base_
+
+The mountainous terrain on this map means that land units will either have to navigate the twisting passes in the south, or head north and follow the coast.
+
+The enemies are mostly spread out, though the ones coming from the north will cluster around the stationary Doven Wolf duo. They're guarding the nearest tower, so you won't be able to set up there unless you rush them down quickly. You could also go around to the northern islands, or head though the mountains, avoiding them for now. The enemies aren't particularly dangerous, so you shouldn't have too much trouble cleaning things up. Reinforcements will likely show up after you've dealt with the initial waves, but before you engage the boss.
+
+Girgilgun is your first look at the main villain, but his first form is a bit underwhelming. He can hit pretty hard, but he's limited to range 4. Each of the Quin Mantha bodyguards are almost as dangerous, if not as durable. There's limited solid ground around the boss, so you'll want air units to cover the other angles.
+
+***
+
+![](https://media.retroachievements.org/Badge/473507.png) [Mystery Scavenger (5)](https://retroachievements.org/achievement/417450)   
+_Find all 9 items in Episode 11_
+
+Visit the green tiles marked in the map above.
+
+***
+
+![](https://media.retroachievements.org/Badge/473506.png) [Amphibious Assault(10)](https://retroachievements.org/achievement/417461)   
+_Prevent the reinforcements from leaving the water_
+
+You'll need to head to the north end of the map for this one. The O reinforcements will appear out in the middle of the water, and their movement is low enough that they'll need several turns to reach land. You'll need to bring enough flying / aquatic units or ranged land units to defeat them in time. 8 is the most reinforcements you've seen so far, so you can't take too long with each or you risk getting overwhelmed. You'll want weapons with 100% sea affinity where possible.
+
+***
+
+## Notable Recruits
+
+* None
 
 ***
 
 
-
-![Map9](https://github.com/RetroAchievements/guides/assets/167945285/c2763a48-24d5-466f-8910-e40f4bbcde0c)
-![Map10](https://github.com/RetroAchievements/guides/assets/167945285/1a75bba2-4308-4b27-bbb1-0640380abfc6)
-![Map11](https://github.com/RetroAchievements/guides/assets/167945285/b1dd054f-657f-445b-844c-9aa7f72ae33f)
 ![Map12](https://github.com/RetroAchievements/guides/assets/167945285/ff5a3143-7623-4ecd-8604-1a5cdf23a2b9)
 ![Map13](https://github.com/RetroAchievements/guides/assets/167945285/e9d55048-5a12-4b5f-9c90-3d7257ecc64e)
