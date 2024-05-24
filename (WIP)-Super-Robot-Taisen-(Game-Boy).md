@@ -545,6 +545,85 @@ You'll need to head to the north end of the map for this one. The O reinforcemen
 
 ***
 
+[**Episode 12 – Girgilgun Revival**](#episode12)
 
 ![Map12](https://github.com/RetroAchievements/guides/assets/167945285/ff5a3143-7623-4ecd-8604-1a5cdf23a2b9)
+|Items|Enemies|
+|:--|:--|
+|1. Biosensor|1. Bawoo x 2|
+|2. Chobam Armor|2. Big Zam x 2|
+|3. Heart of Justice|3. Zeong x 4|
+|4. Biosensor|4. Bood x 2 [Tower]|
+|5. Chobam Armor|5. Pallas Athene x 2 [Ranged, Stationary]|
+|6. Chobam Armor|6. Messala x 2 [Ranged, Stationary]|
+|7. Chobam Armor|7. Girgilgun (Second Form) [Ranged, Stationary]|
+| -- | R. Big Zam x 4 [Turn 2+]|
+
+![](https://media.retroachievements.org/Badge/473508.png) [Episode 12 – Girgilgun Revival(10)](https://retroachievements.org/achievement/417438)   
+_Defeat Girgilgun's Second Form and capture the enemy base_
+
+A simple ring layout with you starting at the south end and the enemy in the north. The east side of the map has a much wider path, and the initial force is in the southwest, so you're pushed towards one side, but since the bulk of the northern forces are stationary you can realistically head either way.
+
+The southern group are very close to your initial position, and some are in range to hit on the first turn. You can try to take them on right away, though you'll have more reinforcements spawning almost immediately. The more cautious option is to retreat to the west and use the two towers and mountains there to set up defensively. The Big Zams can hit really hard, so you'll want your toughest units up front.
+
+Girgilgun's Second Form is a lot more impressive, with a range 6 weapon and some of the highest stats you've seen so far. The bodyguards are a downgrade, but they're lined up close enough that Girgilgun is going to take some shots at you when you engage. By now, you should know how to peel apart a boss formation.
+
+***
+
+![](https://media.retroachievements.org/Badge/473510.png) [Penultimate Scavenger (5)](https://retroachievements.org/achievement/417451)   
+_Find all 7 items in Episode 12_
+
+Visit the green tiles marked in the map above.
+
+***
+
+![](https://media.retroachievements.org/Badge/473509.png) [War of Attrition(10)](https://retroachievements.org/achievement/417463)   
+_Defeat all southern enemies, including reinforcements, without claiming any towers_
+
+With the Big Zam's having nearly 50 attack (counting weapon power) and there being six, this may seem like a lot of damage to endure without any healing from the towers. There's a trick here though. All of the Big Zam's weapons are only have 60% affinity in water, so a unit with 30+ defense under water is perfectly safe with them. And there's some convenient lakes in the middle of the enemy force. The Bawoo and Zeong can still hurt you, but they don't hit as hard are are much less durable. Your leader can heal up with the Guts of Friends spirit.
+
+***
+
+## Notable Recruits
+
+* None, though this is your last chance to recruit any units to for [Humanity's Greatest... Ally?](https://retroachievements.org/achievement/417474) or [The Dynamic Dozen](https://retroachievements.org/achievement/417475)
+
+***
+
+[**Episode 13 – The Last Stand**](#episode13)
+
 ![Map13](https://github.com/RetroAchievements/guides/assets/167945285/e9d55048-5a12-4b5f-9c90-3d7257ecc64e)
+|Enemies|
+|:--|
+|1. Qubelay x 2 [Ranged]|
+|2. Elmeth x 2 [Ranged]|
+|3. Quin Mantha x 2|
+|4. Psycho Gundam x 2|
+|5. Big Zam|
+|6. Geymalk x 5 [Ranged, Stationary]|
+|7. Girgilgun (Final Form) [Ranged, Stationary]|
+|R. Psycho Gundam x 6 [Turn 2+]|
+
+![](https://media.retroachievements.org/Badge/473508.png) [Episode 12 – Girgilgun Revival(10)](https://retroachievements.org/achievement/417438)   
+_Defeat Girgilgun's Second Form and capture the enemy base_
+
+The final map is a complex layout, with lots of narrow paths and pillars to navigate. The only easily accessible towers are a pair in the center and a lone one at the end of a narrow passage in the north.
+
+You start out surrounded, with enemies in each corner, and all but the northwest group moving in right away. Plus reinforcements will start showing up early on to add even more pressure. Your best bet is to move to the center, and wear them down as they approach. Most of the enemies, despite having ranged attacks, are coded not to use them. With strong units on good terrain, you should be able to weather the assault.
+
+Then comes cracking Girgilgun's defenses. You've got a whopping 5 range 5 Geymalks lined up, with impassible walls forcing you into the middle of it. You can try slipping past the corners to wear down the ends, but you'll also need to dodge Girgilgun's 6 range that covers the area behind. The center Geymalk is also sitting on a tower, but Girgilgun isn't on a base this time. So any damage you can do to him is permanent. Once you land the final blow, you'll automatically finish the Episode and the game.
+
+***
+
+![](https://media.retroachievements.org/Badge/473510.png) [Invincible Heroes(10)](https://retroachievements.org/achievement/417464)   
+_Defeat Girgilgun without losing any units_
+
+This one's pretty reasonable if you've got a well-trained team. There's a lot of firepower here, so you'll need to keep your softer units out of the way, particularly of the scattered ranged units. If your backup forces aren't strong enough, there's no requirement to field a full team, so you can leave them behind for the final Episode. There's no item hunting left to do here.
+
+## Notable Recruits
+
+* None - Everything here is flagged as a boss, and can't be recruited.
+
+***
+
+
