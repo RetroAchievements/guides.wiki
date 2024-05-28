@@ -52,7 +52,7 @@ Visit the green tiles marked in the map above.
 ***
 
 ![](https://media.retroachievements.org/Badge/473476.png) [Supersonic Flight (5)](https://retroachievements.org/achievement/417452)   
-_Clear the map before the end of turn 12_
+_On Episode 1, clear the map before the end of turn 12_
 
 Since the game starts at turn 0, you've got 13 turns to cover the whole map. Your basic strategy won't need to change much, but you'll need to be efficient in dealing with initial enemies, and you may not have have the spare time to heal fully before advancing. Remember that you need to move a unit onto the base to end the mission, so you can't rely on Garada K7 dying to a counterattack.
 
@@ -98,7 +98,7 @@ Visit the green tiles marked in the map above.
 ***
 
 ![](https://media.retroachievements.org/Badge/473479.png) [Territory Control (5)](https://retroachievements.org/achievement/417453)   
-_Capture both southern towers by the end of turn 3, and clear the map without the enemy recapturing either_
+_On Episode 2, capture both southern towers by the end of turn 3, and prevent the enemy recapturing either_
 
 This is mostly a test on the new enemy AI. Texas Mack / Bood will take the northern tower, and will wait there until the eastern tower has been captured and left empty. If you keep the eastern tower occupied, they'll never move. You can also intentionally leave it open to lure them off their tower, though watch their movement range. They're Air movement type, so they aren't slowed down by the water or forest.
 
@@ -143,7 +143,7 @@ Visit the green tiles marked in the map above.
 ***
 
 ![](https://media.retroachievements.org/Badge/473482.png) [Hold the Line (10)](https://retroachievements.org/achievement/417454)   
-_Prevent any enemy units from crossing the second river_
+_On Episode 3, prevent any enemy units from crossing the second river_
 
 You'll need to move fast to make it to the second river (highlighted in yellow on the map) on time.  You can let them enter the river, but have to stop them from reaching the southern shore. Venus A / Zeong will reach the river on Turn 2, and cross it on Turn 3 if you don't stop them. You can get there with a land unit with 7 movement, or a flying unit with 6 movement deployed ahead of your leader. Once you get there, if you hold the corner most of the enemy force will pile up trying to take the shortest path, but you'll need to spread out across the river as more arrive. You can to rotate out your front-line units if they take too much damage and heal at the nearby tower. Mazinger Z / Mecha Ikkakuki and Z Gunadm / Doven Wolf have ranged attacks, so you'll want to take them down before they can put too much fire on your lines, though it means that they won't try to move forward as long as they have someone to target.
 
@@ -191,7 +191,7 @@ Visit the green tiles marked in the map above.
 ***
 
 ![](https://media.retroachievements.org/Badge/473485.png) [Sniper Duel (5)](https://retroachievements.org/achievement/417455)   
-_Defeat Doven Wolf without entering the central room_
+_On Episode 4, defeat Doven Wolf without entering the central room_
 
 This one's mostly a test of understanding the map layout. The tower south of the central room is exactly 4 tiles away from Doven Wolf, meaning that any strong enough unit with Range 4 can take it on. Claim all of the outer towers to increase the healing your towers generate, and reduce the healing that Doven Wolf gets. The rest of your team can clean up the Zssa at the same time.
 
@@ -203,7 +203,7 @@ This one's mostly a test of understanding the map layout. The tower south of the
 * Getter-1 is necssary for [Getter Change Attack](https://retroachievements.org/achievement/418784), in addition to being a highly-adaptable unit in general.
 * Hyakushiki is the last option for [Heavy Weapons Pack](https://retroachievements.org/achievement/417472) if you didn't grab either Gundam or Guncannon earlier.
 * Hambrabi is your first chance for [Form Over Function](https://retroachievements.org/achievement/429336), though they're pretty poor units overall.
-* Gaplant is also an option for [Form Over Function](https://retroachievements.org/achievement/429336), but they're only available if you already have Hyakushiki on your team.
+* Gaplant is also an option for [Form Over Function](https://retroachievements.org/achievement/429336), but they're only available here if you already have Hyakushiki on your team.
 
 ***
 
@@ -242,7 +242,7 @@ Visit the green tiles marked in the map above.
 ***
 
 ![](https://media.retroachievements.org/Badge/473488.png) [Domination (5)](https://retroachievements.org/achievement/417456)   
-_Defeat all Doms, including reinforcements, before the end of turn 9_
+_On Episode 5, defeat all Doms, including reinforcements, before the end of turn 9_
 
 Another speed check. As long as you can clean up the main enemy wave quickly, you should have time to push forward and get the last Dom before the time limit.
 
@@ -252,7 +252,7 @@ Another speed check. As long as you can clean up the main enemy wave quickly, yo
 
 * Getter Dragon's Poseidon form is necessary for [Lord of the Sea](https://retroachievements.org/achievement/418785), and is a slightly better version of Getter-1.
 * 𝜈Gundam is necessary for [Remote Weapons Expert](https://retroachievements.org/achievement/418783).
-* Minerva X is a unique case, being considered a Super Robot type for recruitment, despite not being part of any starting roster. It's similar in power to the baseline Mazinger Z, but lacks the later upgrades to keep relevant later in the game.
+* Minerva X is a unique case, being considered a Super Robot type for recruitment, despite not being part of any starting roster. It's similar in power to the baseline Mazinger Z, but lacks the later upgrades to keep it relevant later in the game.
 * Sazabi is another special case, being the only non-boss unit with a range 5 weapon. This means Sazabi can safely, if slowly, beat most of the stationary boss escorts and even some of the bosses.
 
 ***
@@ -291,8 +291,8 @@ Visit the green tiles marked in the map above.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473491.png) [Flanking Maneuver (5)](https://retroachievements.org/achievement/417456)   
-_Defeat Big Zam without damaging any enemy Capules_
+![](https://media.retroachievements.org/Badge/473491.png) [Flanking Maneuver (5)](https://retroachievements.org/achievement/417457)   
+_On Episode 6, defeat Big Zam without damaging any enemy Capules_
 
 The challenge here is pretty light. You'll want to navigate around the edges of the map to get to the boss without getting worn down. It's a bit slower, so you'll probably have reinforcements appearing while you're en route, but there's ample space to set up and deal with them. Once the Big Zam is defeated, you're free to circle back to the Capules to not miss out on any XP.
 
@@ -302,7 +302,7 @@ The challenge here is pretty light. You'll want to navigate around the edges of 
 
 * None
 
-From now on, you'll see more prior boss enemies repurposed as normal enemies. These retain their 0 Loyalty immunity to being enlisted, so you'll have fewer opportunities to enlist units as the game goes on. Qubelay, despite not being a boss, also has 0 Loyalty.
+From now on, you'll see more prior boss enemies repurposed as normal enemies. These retain their 0 Loyalty immunity to being enlisted, so you'll have fewer opportunities to enlist units as the game goes on. Qubelay, despite not being a boss, also has 0 Loyalty, making it similarly immune.
 
 ***
 
@@ -340,8 +340,8 @@ Visit the green tiles marked in the map above.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473494.png) [Divide and Conquer (10)](https://retroachievements.org/achievement/417457)   
-_Defeat Psycho Gundam before reinforcements arrive_
+![](https://media.retroachievements.org/Badge/473494.png) [Divide and Conquer (10)](https://retroachievements.org/achievement/417458)   
+_On Episode 7, defeat Psycho Gundam before reinforcements arrive_
 
 You're on the clock again, and while getting through the initial wave won't take too long, you may be hard pressed to cut through the Psycho Gundam in time. Splitting off a few weaker units to capture towers to the sides while your heavy hitters push forward will cut down on the healing Psycho Gundam gets from the base. The Pallas Athenes don't need to be beaten, so you can just run past and weather the extra attacks. You've only got until the end of your turn 12 to finish things, since reinforcements spawn at the start of the enemy turn.
 
@@ -389,8 +389,8 @@ Visit the green tiles marked in the map above.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473497.png) [Divide and Conquer (10)](https://retroachievements.org/achievement/417458)   
-_Defeat Quin Mantha only attacking it or being attacked by it at range 1_
+![](https://media.retroachievements.org/Badge/473497.png) [Close Quarters Combat (10)](https://retroachievements.org/achievement/417459)   
+_On Episode 8, defeat Quin Mantha only attacking it or being attacked by it at range 1_
 
 This one's a puzzle challenge, completely block* Ting out most of the area around the boss. There's two ways to handle this:
 * The slow easy way - If you recruited a Sazabi on Episode 5, it can hit all of the bodyguards from outside the Quin Mantha's range. It may take a while, given how durable the Qubelays are, but all but the rear Qubelay are perfectly safe. For the rear Qubelay, there's a blind spot in the southwest corner where a range 4 unit can fight the Qubelay from outside the Quin Mantha's range. Once all the bodyguards are down, your strongest units can rush in to finish the job.
@@ -439,7 +439,7 @@ Visit the green tiles marked in the map above.
 ***
 
 ![](https://media.retroachievements.org/Badge/473500.png) [King of the Hill (10)](https://retroachievements.org/achievement/417460)   
-_Defeat both Capules and capture the center tower before the end of turn 10_
+_On Episode 9, defeat both Capules and capture the center tower before the end of turn 10_
 
 This challenge asks you to head directly into the most dangerous part of the map, where the reinforcements are actively spawning. You'll have to split your team up to advance on both sides of the map, as the narrow halls mean that having all six initial enemies on one side will stall you too long. The west side will probably clear first since the Dahgi Iris will be on the East, but this will lure the reinforcements to that side. You only need to defeat the stationary Capules and capture the tower in time, so you can try dodging past the reinforcements or blocking their spawn until the goal is complete.
 
@@ -447,7 +447,7 @@ This challenge asks you to head directly into the most dangerous part of the map
 
 ## Notable Recruits
 
-* Unsurprisingly, the Dahgi Iris is the strongest recruit here. It's limited by it's 6 move and land movement, and it's only range 3, but it brings a lot of raw stats.
+* Unsurprisingly, the Dahgi Iris is the strongest recruit here. It's limited by it's 6 move and land movement, and it's only range 3, but it brings a lot of raw stats. The one that spawns initially is one level higher than the reinforcements.
 
 ***
 
@@ -478,15 +478,15 @@ Pigdoron only has two Zssa as backup, but it doesn't really need it. His 6 range
 
 ***
 
-![](https://media.retroachievements.org/Badge/473504.png) [Archipelago Scavenger (5)](https://retroachievements.org/achievement/417449)   
+![](https://media.retroachievements.org/Badge/473503.png) [Archipelago Scavenger (5)](https://retroachievements.org/achievement/417449)   
 _Find all 7 items in Episode 10_
 
 Visit the green tiles marked in the map above.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473503.png) [Cornered (10)](https://retroachievements.org/achievement/417460)   
-_Defeat all Baund Docs and Glossam X2s without moving north or west of the southeast tower_
+![](https://media.retroachievements.org/Badge/473340.png) [Cornered (10)](https://retroachievements.org/achievement/417461)   
+_On Episode 10, defeat all Baund Docs and Glossam X2s without moving north or west of the southeast tower_
 
 This one's a bit of a breather compared to most recent challenges. You can capture the southeast tower, labeled in yellow on the map, but you can't move past it. You'll probably have to fall back from the tower a bit as the Glossam X2s arrive, since they've got ranged attacks and will gladly use them. The other aggressive units aren't part of the challenge, but they'll likely end up in the melee. Just be careful with your positioning, since you can't move through your own units.
 
@@ -514,7 +514,7 @@ This one's a bit of a breather compared to most recent challenges. You can captu
 |9. Chobam Armor| -- |
 
 
-![](https://media.retroachievements.org/Badge/473505.png) [Episode 11 – Girgilgun Mystery(10)](https://retroachievements.org/achievement/417437)   
+![](https://media.retroachievements.org/Badge/473504.png) [Episode 11 – Girgilgun Mystery(10)](https://retroachievements.org/achievement/417437)   
 _Defeat Girgilgun and capture the enemy base_
 
 The mountainous terrain on this map means that land units will either have to navigate the twisting passes in the south, or head north and follow the coast.
@@ -525,15 +525,15 @@ Girgilgun is your first look at the main villain, but his first form is a bit un
 
 ***
 
-![](https://media.retroachievements.org/Badge/473507.png) [Mystery Scavenger (5)](https://retroachievements.org/achievement/417450)   
+![](https://media.retroachievements.org/Badge/473506.png) [Mystery Scavenger (5)](https://retroachievements.org/achievement/417450)   
 _Find all 9 items in Episode 11_
 
 Visit the green tiles marked in the map above.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473506.png) [Amphibious Assault(10)](https://retroachievements.org/achievement/417461)   
-_Prevent the reinforcements from leaving the water_
+![](https://media.retroachievements.org/Badge/473505.png) [Amphibious Assault(10)](https://retroachievements.org/achievement/417462)   
+_On Episode 11, prevent the reinforcements from leaving the water_
 
 You'll need to head to the north end of the map for this one. The O reinforcements will appear out in the middle of the water, and their movement is low enough that they'll need several turns to reach land. You'll need to bring enough flying / aquatic units or ranged land units to defeat them in time. 8 is the most reinforcements you've seen so far, so you can't take too long with each or you risk getting overwhelmed. You'll want weapons with 100% sea affinity where possible.
 
@@ -559,7 +559,7 @@ You'll need to head to the north end of the map for this one. The O reinforcemen
 |7. Chobam Armor|7. Girgilgun (Second Form) [Ranged, Stationary]|
 | -- | R. Big Zam x 4 [Turn 2+]|
 
-![](https://media.retroachievements.org/Badge/473508.png) [Episode 12 – Girgilgun Revival(10)](https://retroachievements.org/achievement/417438)   
+![](https://media.retroachievements.org/Badge/473507.png) [Episode 12 – Girgilgun Revival(10)](https://retroachievements.org/achievement/417438)   
 _Defeat Girgilgun's Second Form and capture the enemy base_
 
 A simple ring layout with you starting at the south end and the enemy in the north. The east side of the map has a much wider path, and the initial force is in the southwest, so you're pushed towards one side, but since the bulk of the northern forces are stationary you can realistically head either way.
@@ -570,15 +570,15 @@ Girgilgun's Second Form is a lot more impressive, with a range 6 weapon and some
 
 ***
 
-![](https://media.retroachievements.org/Badge/473510.png) [Penultimate Scavenger (5)](https://retroachievements.org/achievement/417451)   
+![](https://media.retroachievements.org/Badge/473509.png) [Penultimate Scavenger (5)](https://retroachievements.org/achievement/417451)   
 _Find all 7 items in Episode 12_
 
 Visit the green tiles marked in the map above.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473509.png) [War of Attrition(10)](https://retroachievements.org/achievement/417463)   
-_Defeat all southern enemies, including reinforcements, without claiming any towers_
+![](https://media.retroachievements.org/Badge/473508.png) [War of Attrition(10)](https://retroachievements.org/achievement/417463)   
+_On Episode 12, defeat all southern enemies, including reinforcements, without claiming any towers_
 
 With the Big Zam's having nearly 50 attack (counting weapon power) and there being six, this may seem like a lot of damage to endure without any healing from the towers. There's a trick here though. All of the Big Zam's weapons are only have 60% affinity in water, so a unit with 30+ defense under water is perfectly safe with them. And there's some convenient lakes in the middle of the enemy force. The Bawoo and Zeong can still hurt you, but they don't hit as hard are are much less durable. Your leader can heal up with the Guts of Friends spirit.
 
@@ -604,7 +604,7 @@ With the Big Zam's having nearly 50 attack (counting weapon power) and there bei
 |7. Girgilgun (Final Form) [Ranged, Stationary]|
 |R. Psycho Gundam x 6 [Turn 2+]|
 
-![](https://media.retroachievements.org/Badge/473508.png) [Episode 12 – Girgilgun Revival(10)](https://retroachievements.org/achievement/417438)   
+![](https://media.retroachievements.org/Badge/473686.png) [Episode 13 – The Last Stand (10)](https://retroachievements.org/achievement/417439)   
 _Defeat Girgilgun's Second Form and capture the enemy base_
 
 The final map is a complex layout, with lots of narrow paths and pillars to navigate. The only easily accessible towers are a pair in the center and a lone one at the end of a narrow passage in the north.
@@ -616,9 +616,9 @@ Then comes cracking Girgilgun's defenses. You've got a whopping 5 range 5 Geymal
 ***
 
 ![](https://media.retroachievements.org/Badge/473510.png) [Invincible Heroes(10)](https://retroachievements.org/achievement/417464)   
-_Defeat Girgilgun without losing any units_
+_On Episode 13, defeat Girgilgun without losing any units_
 
-This one's pretty reasonable if you've got a well-trained team. There's a lot of firepower here, so you'll need to keep your softer units out of the way, particularly of the scattered ranged units. If your backup forces aren't strong enough, there's no requirement to field a full team, so you can leave them behind for the final Episode. There's no item hunting left to do here.
+This one's pretty reasonable if you've got a well-trained team. There's a lot of firepower here, so you'll need to keep your softer units out of the way, particularly of the scattered ranged units. If your backup forces aren't strong enough, there's no requirement to field a full team, so you can leave them behind for the final Episode. There's no item hunting left to do here. Note that the challenge is failed as soon as any unit is lost. Reviving them with the Love spirit doesn't count.
 
 ## Notable Recruits
 
@@ -626,4 +626,108 @@ This one's pretty reasonable if you've got a well-trained team. There's a lot of
 
 ***
 
+# 5) Recruiting Enemy Units
 
+***
+
+# 6) Unit-Specific Achievements
+
+![](https://media.retroachievements.org/Badge/473687.png) [Newtype (10)](https://retroachievements.org/achievement/417465)   
+_Reach level 10 with any Gundam, Guncannon, or Hyakushiki_
+
+![](https://media.retroachievements.org/Badge/473688.png) [God or Demon? (10)](https://retroachievements.org/achievement/417466)   
+_Reach level 10 with Mazinger Z, Great Mazinger, Aphrodite-A, Diana-A, or Venus-A_
+
+![](https://media.retroachievements.org/Badge/473689.png) [Getter Ray Evolution(10)](https://retroachievements.org/achievement/417467)   
+_Reach level 10 with Getter Robo, Getter Robo G, Getter Q, or Texas Mack_
+
+These require one unit from each starting team, so you'll need to enlist at least one from each other team along the way to get this in a single playthrough. Your main combat units should hit level 10 by the end of the game. There's a soft cap on level of Episode # plus 2, so the earliest you'll be able to see any unit reach this is Episode 8. When a unit starts getting only 1 EXP per level, that's your indicator to let others get the finishing blow.
+
+* Any Gundam includes original Gundam, Z Gundam, ZZ Gundam, 𝜈Gundam, and F-91. Psycho Gundam isn't valid, as it's an enemy boss unit.
+* Getter Robo is Getter 1 / 2 / 3 and Getter Robo G is Getter Dragon / Liger / Poseidon.
+
+***
+
+![](https://media.retroachievements.org/Badge/473690.png) [Scrander Cross (10)](https://retroachievements.org/achievement/417468)   
+_Upgrade Mazinger Z with the Iron Cutter, Drill Missile, Breast Fire, and Jet Scrander_
+
+You'll need to either start with Mazinger Z or enlist them on Episode 3. The listed items are all exclusive to Mazinger Z, so you don't need to worry about wasting them and can use them right away. They'll just need to survive until you can collect all the parts.
+* Iron Cutter - Episode 3
+* Drill Missile - Episode 5
+* Breast Fire - Episode 7
+* Jet Scrander - Episode 5
+
+***
+
+![](https://media.retroachievements.org/Badge/473691.png) [Great Booster (10)](https://retroachievements.org/achievement/417469)   
+_Upgrade Great Mazinger with the Drill Pressure Punch, Great Boomerang, and Breast Burn_
+
+You'll need to either start with Great Mazinger or enlist them on Episode 4. The listed items are all exclusive to Great Mazinger, so you don't need to worry about wasting them and can use them right away. They'll just need to survive until you can collect all the parts.
+* Drill Pressure Punch - Episode 5
+* Great Boomerang - Episode 6
+* Breast Burn - Episode 8
+
+***
+
+![](https://media.retroachievements.org/Badge/473692.png) [Battlefield Goddess (4)](https://retroachievements.org/achievement/417470)   
+_Upgrade Aphrodite-A or Diana-A with the Rocket Punch and Photon Missile_
+
+You'll need to either start with Aphrodite-A and Diana-A or enlist one of them on Episode 1. You only need one of the two. Both items need to be used on one unit, and it is possible to waste copies of each item by using them on the same unit more than once.
+* Rocket Punch - Episodes 1, 3
+* Photon Missile - Episodes 2, 4
+
+***
+
+
+![](https://media.retroachievements.org/Badge/473693.png) [Way Too Much High Power Man (3)](https://retroachievements.org/achievement/417471)   
+_Upgrade Getter Q or Texas Mack with a Homing Missile_
+
+You'll need to either start with Getter Q and Texas Mack or enlist one of them on Episode 1 or Episode 2. You only need one of the two.
+* Homing Missile - Episodes 2, 3
+
+***
+
+![](https://media.retroachievements.org/Badge/473694.png) [Heavy Weapons Pack (3)](https://retroachievements.org/achievement/417472)   
+_Upgrade Gundam, Guncannon, or Hyakushiki with a Mega Bazooka_
+
+You'll need to either start with the original Gundam, Guncannon, and Hyakushiki or enlist one of them on Episode 2 or Episode 4. You only need one of the three. The other Gundams aren't valid for this upgrade.
+* Mega Bazooka - Episodes 2, 3, 7
+
+***
+
+![](https://media.retroachievements.org/Badge/473102.png) [Getter Change Attack (3)](https://retroachievements.org/achievement/418784)   
+_In a single Episode, defeat an enemy with each of Getter 1, Getter 2, and Getter 3_
+
+You'll need to either start with Getter Robo or enlist them on Episode 4. As long as they're up to speed with your main combat team, it shouldn't be hard to get them 3 kills. Getter 3 will be the slowest on most maps due to Sea movement type, but it's also got a range 4 weapon, so it can pick something off to get the necessary kill.
+
+***
+
+![](https://media.retroachievements.org/Badge/473103.png) [Lord of the Sea (2)](https://retroachievements.org/achievement/418785)   
+_With Getter Poseidon, defeat an enemy Sea-type enemy in the water_
+
+You'll need to either start with Getter Robo G or enlist them on Episode 5. Both Getter Poseidon and the enemy have to be in the water during the final blow. There are relatively few Sea movement enemies, especially later in the game, so you'll want to grab this early on.
+* If you're starting with the Getter team, this one's easy to grab on Episode 1. The enemy Z'Goks will stick to the water on the north edge of the map if they can, so you can send Getter Poseidon to meet them. Even starting at level 1 they should be easy targets.
+* Otherwise, Episode 6 is the easiest as there's lots of water and lots of targets in the Z'Goks, Zuus, and even the stationary Capules. Just make sure to defeat the Big Zam before the Capules if you're going for [Flanking Maneuver](https://retroachievements.org/achievement/417457).
+* The Glossam X2s on Episode 10 are your last chance, though you can't get this and [Cornered](https://retroachievements.org/achievement/417461) in the same run, since there's no water tiles in your starting corner.
+
+***
+
+![](https://media.retroachievements.org/Badge/473100.png) [Waverider Crash (3)](https://retroachievements.org/achievement/418782)   
+_With Z Gundam's Wave Rider mode, move the maximum distance and defeat an enemy in the same turn_
+
+You'll need to either start with Z Gundam or enlist them on Episode 3. Wave Rider's maximum movement is 6 tiles, and since it's Air movement, you don't need to worry about terrain slowing you down. It also retains access to Z Gundam's highest power weapon, though it's bad against units in the water.
+
+***
+
+![](https://media.retroachievements.org/Badge/473101.png) [Remote Weapons Expert (2)](https://retroachievements.org/achievement/418783)   
+_With 𝜈Gundam, defeat an enemy equipped with Funnels at range 4_
+
+You'll need to either start with 𝜈Gundam or enlist them on Episode 5. Only enemy units that have specifically a weapon named Funnel count, which are listed below. You won't be able to out-range any of them, but you're safe from counter attacks and can easily set up a finishing blow for 𝜈Gundam.
+* Sazabi - Episode 5
+* Azieru Alpha - Episode 9
+* Qubelay - Episode 6, 8, 10, 13
+* Quin Mantha - Episode 8*, 11, 13 (Episode 8 will prevent you from earning [Close Quarters Combat](https://retroachievements.org/achievement/417459) in the same run.)
+* Geymalk - 5, 9, 13
+
+
+***
