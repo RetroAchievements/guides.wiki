@@ -17,6 +17,20 @@ Super Robot Wars on the Game Boy is their first attempt. While you can certainly
 
 # 3) Mechanical Notes
 
+Damage calculations use the following formula:
+> `((Attack Power + Weapon Power [Will]) * Terrain Compatibility * Terrain Defense) - Target Defense`
+
+Terrain Compatibility is set 100%, 80%, or 60% for each of Land, Sea, and Air targeting. The values are set for each weapon individually, but there are certain patterns. (e.g. Beam weapons tend to be poor in water.)
+* Land is used for Land or Sea movement type units on most terrain types.
+* Sea is used for Land or Sea movement type units on water spaces for outdoor maps, or column spaces for indoor maps.
+* Air is used for any Air movement type units, regardless of terrain.
+
+Terrain Defense is:
+* 1 (no reduction) for any Air movement type units.
+* 1 (no reduction) on plains and water spaces for outdoor maps, or brick floor and column spaces for indoor maps.
+* 0.95 (5% reduction) on forest and mountain spaces for outdoor maps, or tiled floor and broken floor spaces for indoor maps
+* 0.9 (10% reduction) on tower and base spaces
+Final damage values always round down, so any Terrain Defense is always worth at least 1 less damage.
 
 # 4) Main Walkthrough
 
@@ -628,6 +642,71 @@ This one's pretty reasonable if you've got a well-trained team. There's a lot of
 
 # 5) Recruiting Enemy Units
 
+When adjacent to an enemy unit, instead of attacking them, you have the option to try to enlist them, causing them to join your team. Enemy units may also rarely try to enlist your units. Enlisting an enemy unit uses the following formulas:
+
+> `Persuasion Power = Charisma + (Level * 10) + (2 * (Target Max HP / Target Cur. HP)) + Compatibility Factor`
+>
+> `Persuasion Resistance = Loyalty + (Level * 10) + (# of Towers * 10)`
+>
+> `Persuasion Chance = Persuasion Power - Persuasion Resistance`
+
+Compatibility Factor depends on the type of unit attempting to persuade (on the left of the table) vs. the type of unit being persuaded (on the top of the table).
+
+| -- |Super Robot|Gundam Hero|Generic Enemy|Mechabeast|
+|:--|:--|:--|:--|:--|
+|Super Robot|50|40|-30|-50|
+|Gundam Hero|40|40|0|-40|
+|Generic Enemy|30|0|30|20|
+|Mechabeast|-50|-50|0|20|
+
+> Super Robot includes all of the Mazinger starting team, all of the Getter starting team (except Getter Q), and Minerva X.
+> Gundam Hero includes all of the Gundam starting team.
+> Generic Enemy includes all Gundam-origin enemy units and Getter Q.
+> Mechabeast includes all Mazinger-origin and Getter-origin enemy units. (Any units with the letter-number suffix, like Doublas M2, and any of the animal-like units, like Zuu.)
+
+There are a few limitations on enlisting:
+* You can only have 8 units on the map at any given time.
+* You can only have 12 units total at any given time, including reserve units you didn't deploy on the map.
+* Enemies with 0 Loyalty have maxed persuasion resistance, preventing them from being recruited normally.
+  * Your leader is set to 0 Loyalty.
+  * There's a bug where 0 Loyalty units at very low HP have a very small chance of being recruited.
+* Having your leader cast the Heart Spirit Command will cause your next enlist chance to always succeed.
+  * This doesn't work against 0 Loyalty units.
+
+***
+
+![](https://media.retroachievements.org/Badge/473695.png) [The Power of Friendship (5)](https://retroachievements.org/achievement/417473)   
+_Enlist an enemy unit_
+
+Any unit counts here, including units from other starting teams.
+
+***
+
+![](https://media.retroachievements.org/Badge/473696.png) [Humanity's Greatest... Ally? (10)](https://retroachievements.org/achievement/417474)   
+_Enlist an enemy mechabeast_
+
+Mechabeasts have a negative compatibility with Super Robot or Gundam Hero units, meaning you'll have a better chance enlisting a Generic Enemy first and have that enlist the Mechabeast. Getter Q is a Generic Enemy, giving the Getter team a bit of early advantage. There are one or two Mechabeasts on most Episodes, so you've got time to complete this. However, Episode 12 is your last chance.
+
+***
+
+![](https://media.retroachievements.org/Badge/484163.png) [Form Over Function (5)](https://retroachievements.org/achievement/429336)   
+_Enlist a Hambrabi, Gaplant, Gabthley, or Baund Doc and transform it into its Mobile Armor form_
+
+The AI will never use the Form command, meaning you'll never see the Mobile Armor forms for any of these units on the enemy side. These units are only available on the following Episodes:
+* Hambrabi - Episode 4
+* Gaplant - Episode 4 (Hyakushiki replacement), 8
+* Gabthley - Episode 8
+* Baund Doc - Episode 10
+
+Messala and Psycho Gundam also have unused Mobile Armor forms, but since both are 0 Loyalty boss units, they don't count for this achievement.
+
+***
+
+![](https://media.retroachievements.org/Badge/473697.png) [The Dynamic Dozen (10)](https://retroachievements.org/achievement/417475)   
+_Complete a stage and reach the intermission with a full team of 12 units, including reserve units_
+
+You'll have to reach the end of the mission for this to count, so make sure any new recruits survive.
+
 ***
 
 # 6) Unit-Specific Achievements
@@ -648,7 +727,7 @@ These require one unit from each starting team, so you'll need to enlist at leas
 
 ***
 
-![](https://media.retroachievements.org/Badge/473690.png) [Scrander Cross (10)](https://retroachievements.org/achievement/417468)   
+![](https://media.retroachievements.org/Badge/473690.png) [Scrander Cross (5)](https://retroachievements.org/achievement/417468)   
 _Upgrade Mazinger Z with the Iron Cutter, Drill Missile, Breast Fire, and Jet Scrander_
 
 You'll need to either start with Mazinger Z or enlist them on Episode 3. The listed items are all exclusive to Mazinger Z, so you don't need to worry about wasting them and can use them right away. They'll just need to survive until you can collect all the parts.
@@ -659,7 +738,7 @@ You'll need to either start with Mazinger Z or enlist them on Episode 3. The lis
 
 ***
 
-![](https://media.retroachievements.org/Badge/473691.png) [Great Booster (10)](https://retroachievements.org/achievement/417469)   
+![](https://media.retroachievements.org/Badge/473691.png) [Great Booster (5)](https://retroachievements.org/achievement/417469)   
 _Upgrade Great Mazinger with the Drill Pressure Punch, Great Boomerang, and Breast Burn_
 
 You'll need to either start with Great Mazinger or enlist them on Episode 4. The listed items are all exclusive to Great Mazinger, so you don't need to worry about wasting them and can use them right away. They'll just need to survive until you can collect all the parts.
@@ -678,7 +757,6 @@ You'll need to either start with Aphrodite-A and Diana-A or enlist one of them o
 
 ***
 
-
 ![](https://media.retroachievements.org/Badge/473693.png) [Way Too Much High Power Man (3)](https://retroachievements.org/achievement/417471)   
 _Upgrade Getter Q or Texas Mack with a Homing Missile_
 
@@ -695,14 +773,14 @@ You'll need to either start with the original Gundam, Guncannon, and Hyakushiki 
 
 ***
 
-![](https://media.retroachievements.org/Badge/473102.png) [Getter Change Attack (3)](https://retroachievements.org/achievement/418784)   
+![](https://media.retroachievements.org/Badge/473102.png) [Getter Change Attack (5)](https://retroachievements.org/achievement/418784)   
 _In a single Episode, defeat an enemy with each of Getter 1, Getter 2, and Getter 3_
 
 You'll need to either start with Getter Robo or enlist them on Episode 4. As long as they're up to speed with your main combat team, it shouldn't be hard to get them 3 kills. Getter 3 will be the slowest on most maps due to Sea movement type, but it's also got a range 4 weapon, so it can pick something off to get the necessary kill.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473103.png) [Lord of the Sea (2)](https://retroachievements.org/achievement/418785)   
+![](https://media.retroachievements.org/Badge/473103.png) [Lord of the Sea (5)](https://retroachievements.org/achievement/418785)   
 _With Getter Poseidon, defeat an enemy Sea-type enemy in the water_
 
 You'll need to either start with Getter Robo G or enlist them on Episode 5. Both Getter Poseidon and the enemy have to be in the water during the final blow. There are relatively few Sea movement enemies, especially later in the game, so you'll want to grab this early on.
@@ -712,22 +790,38 @@ You'll need to either start with Getter Robo G or enlist them on Episode 5. Both
 
 ***
 
-![](https://media.retroachievements.org/Badge/473100.png) [Waverider Crash (3)](https://retroachievements.org/achievement/418782)   
+![](https://media.retroachievements.org/Badge/473100.png) [Waverider Crash (5)](https://retroachievements.org/achievement/418782)   
 _With Z Gundam's Wave Rider mode, move the maximum distance and defeat an enemy in the same turn_
 
 You'll need to either start with Z Gundam or enlist them on Episode 3. Wave Rider's maximum movement is 6 tiles, and since it's Air movement, you don't need to worry about terrain slowing you down. It also retains access to Z Gundam's highest power weapon, though it's bad against units in the water.
 
 ***
 
-![](https://media.retroachievements.org/Badge/473101.png) [Remote Weapons Expert (2)](https://retroachievements.org/achievement/418783)   
+![](https://media.retroachievements.org/Badge/473101.png) [Remote Weapons Expert (5)](https://retroachievements.org/achievement/418783)   
 _With 𝜈Gundam, defeat an enemy equipped with Funnels at range 4_
 
 You'll need to either start with 𝜈Gundam or enlist them on Episode 5. Only enemy units that have specifically a weapon named Funnel count, which are listed below. You won't be able to out-range any of them, but you're safe from counter attacks and can easily set up a finishing blow for 𝜈Gundam.
 * Sazabi - Episode 5
 * Azieru Alpha - Episode 9
 * Qubelay - Episode 6, 8, 10, 13
-* Quin Mantha - Episode 8*, 11, 13 (Episode 8 will prevent you from earning [Close Quarters Combat](https://retroachievements.org/achievement/417459) in the same run.)
+* Quin Mantha - Episode 8*, 11, 13
+  * Episode 8 will prevent you from earning [Close Quarters Combat](https://retroachievements.org/achievement/417459) in the same run.
 * Geymalk - 5, 9, 13
 
+***
+
+# 7) Miscellaneous Achievements
+
+![](https://media.retroachievements.org/Badge/484162.png) [Double Barrel (10)](https://retroachievements.org/achievement/426022)   
+_Have enough speed advantage to get a second attack, and defeat an enemy with it_
+
+You'll need a 20-point speed advantage to get a second attack. Higher level Gundam units can get this pretty easily, but Super Robots can also get this when fighting slower enemies like the Zai. These slow units also tend to be tougher, which makes it easier to set them up so the second attack kills.
+
+***
+
+![](https://media.retroachievements.org/Badge/473335.png) [Solo Robot War (10)](https://retroachievements.org/achievement/418975)   
+_Clear an Episode with only your leader_
+
+If your leader is near the current level cap, this can be pretty easy to pull off on most Episodes. You'll need to play it safe, as you don't have any other units to draw fire, but you can leverage the Guts, Flash, or Friends Spirit Commands to mitigate incoming damage. Since your leader is alone, they'll get all of the EXP for the mission, which can help propel them to the cap and give them an extra boost for the latter half of the mission.
 
 ***
