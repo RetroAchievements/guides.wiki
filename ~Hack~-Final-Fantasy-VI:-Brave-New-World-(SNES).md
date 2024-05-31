@@ -1070,10 +1070,10 @@ Everyone is Backrow except Sabin. Banon should only use Health. Sabin should use
 ### <a name="hellangel"></a>Hell Angel (Locke's Scenario)
 | Name | Right Hand | Left Hand | Head | Body | Relic | Relic | Esper |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Celes | Iron Cutlass | Iron Shield | Hair Band | Iron Armor | Knight Cape | Knight Cape | N/A |
+| Celes | Iron Cutlass | Iron Shield | Hair Band | Iron Armor | Knight Cape | Fairy Charm | N/A |
 | Locke | Boomerang | Boomerang | Bandana | Karate Gi | Bracelet | Goggles | N/A |
 
-Both are Backrow. Celes should do nothing but Runic, but be careful with the timing as Hell Angel is faster than Celes, so find a rhythm and let her turn pause for a bit if necessary. Locke will either attack or use items to heal people; your only real threats are Tek Laser (which ignores Runic) and Sleep. Drill Gun is not a threat as long as everyone's HP is high. If Celes is put to Sleep for some reason, Locke should immediately wake her up. If Locke is put to Sleep, just wait for the Unicorn to appear to wake him up; Celes should never do anything except Runic. Depending on the boss's attitude, this could be a long or short fight, but it is still simple.
+Both are Backrow. Celes should do nothing but Runic, but be careful with the timing as Hell Angel is faster than Celes, so find a rhythm and let her turn pause for a bit if necessary. Locke will either attack or use items to heal people; your only real threats are Tek Laser (which ignores Runic) and Sleep. Drill Gun is not a threat as long as everyone's HP is high. If Locke is put to Sleep, just wait for the Unicorn to appear to wake him up; Celes should never do anything except Runic. Depending on the boss's attitude, this could be a long or short fight, but it is still simple.
 
 [Top](#top)
 ### <a name="train"></a>Soul Train (Sabin's Scenario)
@@ -1090,9 +1090,9 @@ Cyan should use Mindblow three times, ending the battle. Shadow and Locke should
 | Name | Right Hand | Left Hand | Head | Body | Relic | Relic | Esper |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gau | None | Buckler | Bandana | Karate Gi | Fairy Charm | Talisman | N/A |
-| Sabin | Poison Claw | Poison Claw | Bandana | Karate Gi | Talisman | Life Bell | N/A |
+| Sabin | Poison Claw | Poison Claw | Bandana | Karate Gi | Black Belt | Life Bell | N/A |
 | Edgar | Stout Spear | None | Iron Helm | Iron Armor | Power Glove | Dragoon Seal | N/A |
-| Cyan | Kotetsu | None | Iron Helm | Iron Armor | Black Belt | Knight Cape | N/A |
+| Cyan | Kotetsu | None | Iron Helm | Iron Armor | Talisman | Knight Cape | N/A |
 | Celes | Iron Cutlass | Iron Shield | Hair Band | Cotton Robe | Sprint Shoes | Magic Cube | N/A |
 | Locke | Butterfly | Boomerang | Bandana | Karate Gi | Barrier Cube | Talisman | N/A |
 | Terra | Iron Cutlass | Iron Shield | Hair Band | Cotton Robe | Bracelet | Bracelet | N/A |
@@ -1107,10 +1107,10 @@ No matter your party, Celes, Locke, and Terra are the only ones "fragile," but K
 ### <a name="dadaluma"></a>Dadaluma
 | Name | Right Hand | Left Hand | Head | Body | Relic | Relic | Esper |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sabin | Poison Claw | Poison Claw | Green Beret | Cotton Robe | Stat Stick | Knight Cape | N/A |
+| Sabin | Poison Claw | Poison Claw | Green Beret | Cotton Robe | Stat Stick | Black Belt | N/A |
 | Gau | None | Targe | Bandana | Ninja Gear | Magic Cube | Sprint Shoes | N/A |
 | Edgar | Stout Spear | None | Iron Helm | Iron Armor | Power Glove | Dragoon Seal | N/A |
-| Cyan | Kotetsu | None | Iron Helm | Iron Armor | Black Belt | Knight Cape | N/A |
+| Cyan | Kotetsu | None | Iron Helm | Iron Armor | Knight Cape | Knight Cape | N/A |
 
 Gau and Edgar are Backrow. Sabin should Pummel once to inflict Sap and then attack, healing as needed. Gau should use Sewer Rat Rage; Poison will do over 1,000 damage! Cyan should use Dispatch, which also does over 1,000 damage! Edgar should heal or Jump as needed, in that order.
 
@@ -2163,7 +2163,7 @@ _Steal a Healing Shive from a Hobo._
 
 [Top](#top)
 ### <a name="wob"></a>Zozo to Floating Continent
-You have some Espers, now.  If you are using Esper Levels, then go ahead and start grinding out some spells and levels since our next level restriction is 19.  If you are NOT using Esper Levels, you are going to go grind out spells by going ALL the way back to the Veldt.
+You have some Espers, now.  If you are using Esper Levels, then go ahead and start grinding out some spells and levels since our next level restriction is 19.  If you are NOT using Esper Levels, you are going to go grind out spells by going ALL the way back to the Veldt. Before actually getting to the Veldt, head up north past Figaro Castle to where the old man who will build the Dragon Coliseum lives. For 10,000 GP, you can buy Golem.
 
 To get to the Veldt, you need to go back to Figaro Castle, back to the Figaro continent, back to South Figaro, back to Mt. Koltz, through the Lethe River, to the Imperial Camp location, through the Phantom Forest, and down Baren Falls.  On the Veldt, you will not gain Esper Levels but you can still gain Spell Points for learning spells.  Get what you need, especially the Imp spell as we need it for an achievement.  Then jump back into Serpent's Trench, to Nikeah, on the boat back to Narshe, back to Figaro Castle, and back to Jidoor.
 
@@ -2297,7 +2297,7 @@ _Find and defeat a cactuar in the world of balance._
 
 Now, do you need GP to buy things, now that you have an airship?  A good GP grinding party:  Setzer, Gau, Edgar, Cyan, with whatever you consider best equipment. Take them around Jidoor and have Cyan use Dispatch, Gau use Albatross, Edgar use Autocrossbow, and Setzer use Slots. Hold fast forward, hold A, and profit! Setzer's failed Slots will keep people alive, and you may occasionally lose Cyan, but you can just rest at Jidoor.  You get a few thousand GP every few seconds with minimal effort on your part.  Use this to pick up some Sprint Shoes, new weapons/armor from Narshe, a bunch of Potions/Tonics/Tinctures/Red Bulls/Dry Meats/Remedies, and the two Espers from the man in the northwest corner of the map who later builds the Dragon Gate Coliseum.
 
-Speaking of, make sure you go to the home of the man who will build the Dragon's Gate Coliseum to pick up Golem and Seraph (10,000 GP each!).  Also go to Tzen and buy Starlet for 3,000 GP, and that will be all the Espers in the World of Balance!
+Speaking of, make sure you go to the home of the man who will build the Dragon's Gate Coliseum to pick up Zoneseek and Golem for 10,000 GP each (you may have gotten Golem earlier, after finishing Zozo the first time).  Also go to Tzen and buy Seraph for 3,000 GP, and that will be all the Espers in the World of Balance!
 
 Head to Narshe, and let the story play out.  In Narshe, head to the treasure room just southeast of Arvis's home you leave, and follow Lone Wolf north, through the mines, and to the canyon to rescue and recruit Mog.
 
@@ -2330,17 +2330,17 @@ Now back to Vector for the banquet!  You have 24 soldiers to talk to which lead 
 
 Feel free to unequip everyone except Terra and/or Locke before time runs out.
 
-Banquet: 
-"To our fallen comrades"
-"Leave him in jail"
-"That, we can't forgive"
-"We trust Celes"
-Ask each question exactly once before talking about Espers
-"Yes, they are a danger"
-First question you picked
-Take a break and go fight the three Templars (easy fight, use best attacks)
-Resume banquet
-"That your war is truly over"
+Banquet: \
+"To our fallen comrades"\
+"Leave him in jail"\
+"That, we can't forgive"\
+"We trust Celes"\
+Ask each question exactly once before talking about Espers\
+"Yes, they are a danger"\
+First question you picked\
+Take a break and go fight the three Templars (easy fight, use best attacks)\
+Resume banquet\
+"That your war is truly over"\
 "Yes"
 
 
