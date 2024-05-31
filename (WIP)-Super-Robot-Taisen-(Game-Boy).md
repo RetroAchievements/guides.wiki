@@ -32,6 +32,29 @@ Terrain Defense is:
 * 0.9 (10% reduction) on tower and base spaces
 Final damage values always round down, so any Terrain Defense is always worth at least 1 less damage.
 
+## Spirit Commands
+
+Spirit Commands are exclusive to your leader unit.  When you select Spirit, spend 1 SP and be given three options to choose from. Cancelling out of this selection wastes the SP, and re-rolling the options will cost another. Your maximum SP increases as your leader levels up, and refills to maximum at the start of each Episode.
+
+* **Hot Blood** - Your leader will deal 1.25x damage on the next 1-4 attacks.
+  * Re-casting Hot Blood will overwrite your prior value, wasting any unused attacks.
+  * The damage is multiplied before applying enemy defense, so you'll get more than 25% extra net damage.
+* **Flash** - Your leader will automatically dodge the next 1-4 attacks targeting it.
+  * Re-casting Flash will overwrite your prior value, wasting any unused dodges.
+* **Guts** - Your leader's HP is restored to maximum.
+* **Friends** - All allied units are healed for 10-20 HP.
+* **Love** - One destroyed allied unit is revived to full HP.
+  * The revived unit is placed adjacent to your leader.
+  * Love cannot be cast if you have no destroyed allied units.
+* **Justice** - All allied units gain 5-25 Loyalty, up to your leader's Charisma.
+  * If a unit already has more Loyalty than your leader's Charisma, their Loyalty will be _reduced_ to that value.
+* **Heart** - Your next Enlist attempt is guaranteed to succeed.
+  * Heart can only be cast if your leader is adjacent to an enemy unit.
+  * You will automatically be set to target an Enlist after casting Heart, but you can cancel out and preserve the effect to allow your leader to move or another unit to Enlist an enemy.
+  * Heart has no effect on Loyalty 0 enemies.
+* **Train** - The selected allied unit gains a permanent +1 to a random stat. (Attack, Defense, Speed, or Charisma)
+
+
 # 4) Main Walkthrough
 
 [**Episode 1 - Fly! Super Robots!**](#episode1)
@@ -815,7 +838,7 @@ You'll need to either start with 𝜈Gundam or enlist them on Episode 5. Only en
 ![](https://media.retroachievements.org/Badge/484162.png) [Double Barrel (10)](https://retroachievements.org/achievement/426022)   
 _Have enough speed advantage to get a second attack, and defeat an enemy with it_
 
-You'll need a 20-point speed advantage to get a second attack. Higher level Gundam units can get this pretty easily, but Super Robots can also get this when fighting slower enemies like the Zai. These slow units also tend to be tougher, which makes it easier to set them up so the second attack kills.
+You'll need a 20-point speed advantage to get a second attack. Higher level Gundam units can get this pretty easily, but Super Robots can also get this when fighting slower enemies like the Zai. These slow units also tend to be tougher, which makes it easier to set them up so the second attack kills. Using Magnet Coats can help boost middling units over the threshold as well.
 
 ***
 
