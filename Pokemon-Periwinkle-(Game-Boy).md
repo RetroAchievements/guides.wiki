@@ -1,6 +1,6 @@
 This is a guide focused in the Pokedex, in case of any error or extra information I missed, please send me a DM on Retroachievements: [Maximdraco](https://retroachievements.org/user/Maximdraco)
 
-Some useful information about this game: the Battle Tent is in Celadon City, and aparently the trade evolution pokemons can evolve by level up, I don't know the exact levels for them, I would have to play the game again to know them, I'm sure that I found one trade stone at some point, but I could be mistaked this hack by another one with trade stones.
+Some useful information about this game: the Battle Tent is in Celadon City, and the trade evolution pokemons can evolve by level up, they should evolve at level 32-36.
 
 Different pokemons share the same location as in Pokemon Yellow.
 
