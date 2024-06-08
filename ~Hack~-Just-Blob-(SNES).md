@@ -33,7 +33,7 @@ This set was developed by [Bl4h8L4hBl4h](https://retroachievements.org/user/Bl4h
 
 # 3) Achievements
 
-**1) Progression**
+**1) Progression (Total Score: 10 softcore, 10 hardcore)**
 
 The tutorial is fully optional but recommended for new players.
 
@@ -129,7 +129,7 @@ There are chains (which are basically ladders), wall-jumping blocks and also led
 
 And that's some information about the levels of this game, now let's move on to the...
 
-**2) Challenges!**
+**2) Challenges! (Total Score: 70 softcore, 97 hardcore)**
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/103003.png">
@@ -199,7 +199,7 @@ Finish stages 1-1 to 1-6 without any deaths (Save the castle for last)
 
 This one is very hard, you, of course, have to beat all the levels (not necessarily in order, but play 1-6 last) without dying. This will definitely take a lot of tries.
 
-**3) Credits**
+**3) Credits (Total Score: 45 softcore, 58 hardcore)**
 
 This section right here is dedicated to the credits level, where the credits (duh) scroll in the background going down (but with the text in an unusual order) while blue blobs with capes (that act just like the caped Koopas without powerups) attack you. Here are the achievements for this level:
  
