@@ -2,12 +2,12 @@
 
 ## Nintendo
 
-- [GameBoy](Game-Boy)
-- [GameBoy Color](Game-Boy-Color)
-- [GameBoy Advance](Game-Boy-Advance)
+- [Game Boy](Game-Boy)
+- [Game Boy Color](Game-Boy-Color)
+- [Game Boy Advance](Game-Boy-Advance)
 - [NES/Famicom Disk System](NES)
 - [SNES/Super Famicom](SNES)
-- [Nintendo 64 / 64DD](Nintendo-64)
+- [Nintendo 64(DD)](Nintendo-64)
 - [Nintendo DS](Nintendo-DS)
 - [Virtual Boy](Virtual-Boy)
 - [Pokémon Mini](Pokemon-Mini)
@@ -22,6 +22,7 @@
 - [Sega CD](Sega-CD)
 - [Sega 32X](32X)
 - [Sega Saturn](Saturn)
+- [Sega Dreamcast](Dreamcast)
 
 
 ## Atari
@@ -42,21 +43,34 @@
 ## NEC
 
 - [PC Engine/TurboGrafx-16](PC-Engine)
+- [PC Engine CD/TurboGrafx-CD](PC-Engine-CD)
 - [PC-8000/8800](PC-88)
 - [PC-FX](PC-FX)
 
+## SNK
 
+- [Neo Geo CD](Neo-Geo-CD)
+- [Neo Geo Pocket](Neo-Geo-Pocket)
 ## Other
 
 - [3DO](3DO-Interactive-Multiplayer)
-- [Arcade](Arcade)
+- [Amstrad CPC](Amstrad-CPC)
 - [Apple II](Apple-II)
+- [Arcade](Arcade)
+- [Arcadia 2001](Arcadia-2001)
+- [Arduboy](Arduboy)
 - [ColecoVision](ColecoVision)
+- [Elektor TV Games Computer](Elektor-TV-Games-Computer)
+- [Fairchild Channel F](Fairchild-Channel-F)
 - [Intellivision](Intellivision)
+- [Interton VC 4000](Interton-VC-4000)
 - [Magnavox Odyssey 2](Magnavox-Odyssey-2)
+- [Mega Duck](Mega-Duck)
 - [MSX/MSX2](MSX)
-- [Neo Geo Pocket](Neo-Geo-Pocket)
+- [Standalone](Standalone)
+- [Uzebox](Uzebox)
 - [Vectrex](Vectrex)
+- [WASM-4](WASM-4)
 - [Watara Supervision](Watara-Supervision)
 - [WonderSwan](WonderSwan)
 
