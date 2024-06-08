@@ -201,7 +201,7 @@ This one is very hard, you, of course, have to beat all the levels (not necessar
 
 **3) Credits**
 
-This section right here is dedicated to the credits level, where the credits (duh) scroll in the background going up while blue blobs with capes (that act just like the caped Koopas without powerups) attack you. Here are the achievements for this level:
+This section right here is dedicated to the credits level, where the credits (duh) scroll in the background going down (but with the text in an unusual order) while blue blobs with capes (that act just like the caped Koopas without powerups) attack you. Here are the achievements for this level:
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/103001.png">
 
