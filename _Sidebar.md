@@ -9,29 +9,30 @@
 - [SNES/Super Famicom](SNES)
 - [Nintendo 64(DD)](Nintendo-64)
 - [Nintendo DS](Nintendo-DS)
-- [Nintendo DSi](Nintendo-DSi)
-- [Virtual Boy](Virtual-Boy)
-- [Pokémon Mini](Pokemon-Mini)
+- [Nintendo DSi](Nintendo-DSi) (Nothing yet!)
+- [Virtual Boy](Virtual-Boy) (Nothing yet!)
+- [Pokémon Mini](Pokemon-Mini) (Nothing yet!)
 
 
 ## Sega
 
-- [SG-1000](SG-1000)
+- [SG-1000](SG-1000) (Nothing yet!)
 - [Master System](Master-System)
 - [Game Gear](Game-Gear)
 - [Genesis/Mega Drive](Mega-Drive)
 - [Sega CD](Sega-CD)
-- [Sega 32X](32X)
+- [Sega 32X](32X) (Nothing yet!)
 - [Sega Saturn](Saturn)
-- [Sega Dreamcast](Dreamcast)
+- [Sega Dreamcast](Dreamcast) (Nothing yet!)
 
 
 ## Atari
 
 - [2600](Atari-2600)
-- [7800](Atari-7800)
-- [Jaguar](Atari-Jaguar)
-- [Lynx](Atari-Lynx)
+- [7800](Atari-7800) (Nothing yet!)
+- [Jaguar](Atari-Jaguar) (Nothing yet!)
+- [Jaguar CD](Atari-Jaguar-CD) (Nothing yet!)
+- [Lynx](Atari-Lynx) (Nothing yet!)
 
 
 ## Sony
@@ -44,35 +45,35 @@
 ## NEC
 
 - [PC Engine/TurboGrafx-16](PC-Engine)
-- [PC Engine CD/TurboGrafx-CD](PC-Engine-CD)
-- [PC-8000/8800](PC-88)
-- [PC-FX](PC-FX)
+- [PC Engine CD/TurboGrafx-CD](PC-Engine-CD) (Nothing yet!)
+- [PC-8000/8800](PC-88) (Nothing yet!)
+- [PC-FX](PC-FX) (Nothing yet!)
 
 ## SNK
 
-- [Neo Geo CD](Neo-Geo-CD)
-- [Neo Geo Pocket](Neo-Geo-Pocket)
+- [Neo Geo CD](Neo-Geo-CD) (Nothing yet!)
+- [Neo Geo Pocket](Neo-Geo-Pocket) (Nothing yet!)
 ## Other
 
-- [3DO](3DO-Interactive-Multiplayer)
-- [Amstrad CPC](Amstrad-CPC)
-- [Apple II](Apple-II)
+- [3DO](3DO-Interactive-Multiplayer) (Nothing yet!)
+- [Amstrad CPC](Amstrad-CPC) (Nothing yet!)
+- [Apple II](Apple-II) (Nothing yet!)
 - [Arcade](Arcade)
-- [Arcadia 2001](Arcadia-2001)
-- [Arduboy](Arduboy)
-- [ColecoVision](ColecoVision)
-- [Elektor TV Games Computer](Elektor-TV-Games-Computer)
-- [Fairchild Channel F](Fairchild-Channel-F)
-- [Intellivision](Intellivision)
-- [Interton VC 4000](Interton-VC-4000)
-- [Magnavox Odyssey 2](Magnavox-Odyssey-2)
-- [Mega Duck](Mega-Duck)
+- [Arcadia 2001](Arcadia-2001) (Nothing yet!)
+- [Arduboy](Arduboy) (Nothing yet!)
+- [ColecoVision](ColecoVision) (Nothing yet!)
+- [Elektor TV Games Computer](Elektor-TV-Games-Computer) (Nothing yet!)
+- [Fairchild Channel F](Fairchild-Channel-F) (Nothing yet!)
+- [Intellivision](Intellivision) (Nothing yet!)
+- [Interton VC 4000](Interton-VC-4000) (Nothing yet!)
+- [Magnavox Odyssey 2](Magnavox-Odyssey-2) (Nothing yet!)
+- [Mega Duck](Mega-Duck) (Nothing yet!)
 - [MSX/MSX2](MSX)
-- [Standalone](Standalone)
-- [Uzebox](Uzebox)
-- [Vectrex](Vectrex)
-- [WASM-4](WASM-4)
+- [Standalone](Standalone) (Nothing yet!)
+- [Uzebox](Uzebox) (Nothing yet!)
+- [Vectrex](Vectrex) (Nothing yet!)
+- [WASM-4](WASM-4) (Nothing yet!)
 - [Watara Supervision](Watara-Supervision)
-- [WonderSwan](WonderSwan)
+- [WonderSwan](WonderSwan) (Nothing yet!)
 
 
