@@ -240,5 +240,5 @@ Here are some tips to make your life easier:
 - Do not use your balls in the credits level. You may kill too many blue blobs.
 - But it is highly recommended to hold down the Y/X buttons to go faster, even in mid-air.
 
-I hope you have enjoyed my first RAGuide and see you in [RetroAchievemnts!](https://retroachievements.org/user/SuperGamer18)
+I hope you have enjoyed my first RAGuide and see you in [RetroAchievements!](https://retroachievements.org/user/SuperGamer18)
 
