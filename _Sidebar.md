@@ -9,6 +9,7 @@
 - [SNES/Super Famicom](SNES)
 - [Nintendo 64(DD)](Nintendo-64)
 - [Nintendo DS](Nintendo-DS)
+- [Nintendo DSi](Nintendo-DSi)
 - [Virtual Boy](Virtual-Boy)
 - [Pokémon Mini](Pokemon-Mini)
 
