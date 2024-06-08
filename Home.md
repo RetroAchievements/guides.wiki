@@ -2,9 +2,9 @@
 
 ## How to use it
 
-1. Log into your github account (or [create an account](https://github.com/join) if you don't have one). 
+1. Log into your GitHub account (or [create an account](https://github.com/join) if you don't have one). 
 > [!WARNING]
-Be wary that if your account has been made recently and you receive an error upon trying to create or edit a page, you may be forced to activate two-factor authentication to prevent triggering Github's security against potential malicious accounts/bots.
+Be wary that if your account has been made recently and you receive an error upon trying to create or edit a page, you may be forced to activate two-factor authentication to prevent triggering GitHub's security against potential malicious accounts/bots.
 2. Go to [the wiki section of this repository](https://github.com/RetroAchievements/guides/wiki).
 3. Click on the New Page button (top right part of the page).
 4. Create/edit your guide formatting it with [markdown](https://commonmark.org/help/). Alternatively, you can browse an existing guide by clicking edit in the top-right corner and then copying the contents to your own page, or use any of the following as base:
@@ -23,21 +23,20 @@ Any user or developer can add or improve guides here.
 List of platforms with guides
 
 ### Nintendo
-* [NES](NES)
-* [SNES](SNES)
+* [Game Boy](Game-Boy)
+* [Game Boy Color](Game-Boy-Color)
+* [Game Boy Advance](Game-Boy-Advance)
+* [NES/Famicom](NES)
+* [SNES/Super Famicom](SNES)
 * [Nintendo 64](Nintendo-64)
-* [GameBoy](Game-Boy)
-* [GameBoy Color](Game-Boy-Color)
-* [GameBoy Advance](Game-Boy-Advance)
 * [Nintendo DS](Nintendo-DS)
 
 ### Sega
-* [Master System](https://github.com/RetroAchievements/guides/wiki/Master-System)
+* [Master System](Master-System)
+* [Game Gear](Game-Gear)
 * [Genesis/Mega Drive](Mega-Drive)
 * [Sega CD](Sega-CD)
-* [Game Gear](Game-Gear)
 * [Saturn](Saturn)
-
 
 ### Atari
 * [Atari 2600](Atari-2600)
@@ -47,9 +46,8 @@ List of platforms with guides
 * [PlayStation 2](PlayStation-2)
 * [PlayStation Portable](PlayStation-Portable)
 
-
 ### NEC
-* [PC Engine](PC-Engine)
+* [PC Engine/TurboGrafx-16](PC-Engine)
 
 ### Other
 * [Arcade](Arcade)
