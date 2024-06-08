@@ -61,7 +61,7 @@ Stage 2:
 Collect the flag at the end of stage 2
 </pre></big>
 
-The second stage. Also very straightforward. It only features the gray and blue blobs, but some of them appear while sliding and a few of the blue ones throw the equivalent of shells at you. It also has ledges and wall-jumping blocks. There is a heart right after the checkpoint, but beware of the blue blob that comes after! There is also another heart before the checkpoint, which is blocked by a new feature, brown blocks which you can break with your balls. You can't take the "shells" with you because you have to let go of the X/Y buttons to go down ledges.
+The second stage. Also very straightforward. It only features the gray and blue blobs, but some of them appear while sliding and a few of the blue ones throw the equivalent of shells at you (this is the only level where they appear). It also has ledges and wall-jumping blocks. There is a heart right after the checkpoint, but beware of the blue blob that comes after! There is also another heart before the checkpoint, which is blocked by a new feature, brown blocks which you can break with your balls. You can't take the "shells" with you because you have to let go of the X/Y buttons to go down ledges.
 
 Stage 3:
     
@@ -72,6 +72,8 @@ Stage 3:
 Collect the flag at the end of stage 3
 </pre></big>
 
+Set in a forest full of trees, this level has lots of death pits. Be careful with the camera! As usual, you get the gray and blue blobs, as well as the jumping gray ones returning here, but now there is a new blob! The yellow blob essentially acts like a Clappin' Chuck but with the properties of a gray blob, making it much easier to defeat, as well as yet another gray blob, but this gets shot out of a cannon, a la Bullet Bill. The slime blocks are also (properly) introduced here with a heart above the first one you'll see in this level.
+
 Stage 4:
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/102995.png">
@@ -80,6 +82,8 @@ Stage 4:
 [Beat Stage 4 (2) (2)](https://retroachievements.org/achievement/93569)
 Collect the flag at the end of stage 4
 </pre></big>
+
+The only underwater level in the game. Yet again, the gray and blue blobs are here, in lower quantities, as well as 2 new enemies exclusive to this level. The green blobs swim in the direction they're placed in indefinitely, like Cheep Cheeps. The lime-ish ones swim in a determined place, either horizontally or vertically, also like Cheep Cheeps. You can get 2 1-ups here by bouncing on all of the land blobs, but it's not worth it because there's no achievement for it. Bummer. There is a heart before the checkpoint, at the right of the second split path (yes, this level features many of them).
 
 Stage 5:
     
