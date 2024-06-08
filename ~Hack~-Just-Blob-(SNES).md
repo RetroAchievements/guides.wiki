@@ -25,7 +25,11 @@ Just Blob is an easy Super Mario World hack by TheDutchLuigi with 6 exits. It fe
 
 This set was developed by [Bl4h8L4hBl4h](https://retroachievements.org/user/Bl4h8L4hBl4h) and the patch can be downloaded [here.](https://retroachievements.org/game/14757/hashes) There will be two numbers after the achievement names, the left one referring to softcore points and the right one to the hardcore ones (which will be different due to the rarity multiplier).
 
-(Quick note: do not take my use of the word balls as in the sexual way, when you play the game, you'll get the context) (Also I have yet to master this set btw)
+(Quick note: do not take my use of the word balls as in the sexual way, when you play the game, you'll get the context)
+ 
+(Misc. Notes:
+- I have to master this game
+- I have to provide screenshots for the player, enemies, etc.)
 
 # 3) Achievements
 
