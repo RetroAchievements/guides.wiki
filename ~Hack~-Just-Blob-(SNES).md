@@ -23,13 +23,12 @@
 
 Just Blob is an easy Super Mario World hack by TheDutchLuigi with 6 exits. It features custom graphics, music (can you guess what are the original songs?), gameplay, etc. The game prompts you to save every time you beat a regular level. The game stars the titular Blob trying to rescue his friends from the evil Dr. Bloo. Blob can jump much higher than Mario, but he cannot spinjump. He can also throw a limited supply of balls that act just like your good old fireballs, found throughout the levels. Blob can store up to 99 balls (otherwise, they would have acted like coins and gave you a 1-up). There are no powerups, (visible) score, Yoshis, secret exits or anything like that. Instead, there is a health system with 3 hearts per life (your hearts are kept if you beat a stage and a checkpoint recovers one, but only if you have one heart for some reason).
 
+
 This set was developed by [Bl4h8L4hBl4h](https://retroachievements.org/user/Bl4h8L4hBl4h) and the patch can be downloaded [here.](https://retroachievements.org/game/14757/hashes) There will be two numbers after the achievement names, the left one referring to softcore points and the right one to the hardcore ones (which will be different due to the rarity multiplier).
 
 (Quick note: do not take my use of the word balls as in the sexual way, when you play the game, you'll get the context)
  
-(Misc. Notes:
-- I have to master this game
-- I have to provide screenshots for the player, enemies, etc.)
+(Misc. Note: I have to master this game and get screenshots)
 
 # 3) Achievements
 
@@ -48,12 +47,11 @@ Collect the flag at the end stage 1
 
 The true first level in the game. It features the following enemies:
 - Gray blobs (they act exactly like Goombas)
-- Blue blobs (they act more like the blue Koopas without a shell, but they can only be defeated with jump, balls just stun them briefly)
+- Blue blobs (they act more like the blue Koopas without a shell, but they can only be defeated with jumps, balls just stun them briefly)
 - Gray blobs with parachutes
 - Jumping gray blobs (they act like Thwimps but with the properties of the gray blobs)
 
 It also features ledges (which you can fall off from by using the down button) and wall-jumping blocks (which act just like you'd expect). There is a heart close to the end of the stage, and before that is a bonus pipe with balls.
-
 ---
 
 Stage 2:
