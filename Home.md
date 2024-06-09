@@ -1,3 +1,5 @@
+![RA Logo](https://static.retroachievements.org/assets/images/ra-icon.webp)
+
 **Welcome to the RetroAchievements guides wiki!**
 
 ## How to use it
