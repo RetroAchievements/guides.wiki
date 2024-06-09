@@ -19,6 +19,7 @@
 
 Changelog:
 1.1: Added screenshots for pretty much anything (WIP) and revised some stuff
+
 1.0: First released version, constantly being fixed
 
 # 2) Some explanation and lore
@@ -29,10 +30,7 @@ Just Blob is an easy Super Mario World hack by TheDutchLuigi with 6 exits. It fe
 
 Gallery:
 
-![Blob happy](https://github.com/RetroAchievements/guides/assets/121266512/db0237be-2202-4ccd-892d-32385ecb0e6e)
-A happy Blob throwing his balls.
-
-![Balls](https://github.com/RetroAchievements/guides/assets/121266512/80ba630d-10c1-4c21-ba78-3b23c6a2f75c)
+![Blob happy](https://github.com/RetroAchievements/guides/assets/121266512/db0237be-2202-4ccd-892d-32385ecb0e6e) Blob feels happy throwing his balls. ![Balls](https://github.com/RetroAchievements/guides/assets/121266512/80ba630d-10c1-4c21-ba78-3b23c6a2f75c)
 The collectable balls.
 
 ![HUD](https://github.com/RetroAchievements/guides/assets/121266512/a46e9a5e-28dd-4f2c-8163-8baaf4a28f19)
@@ -44,7 +42,7 @@ This set was developed by [Bl4h8L4hBl4h](https://retroachievements.org/user/Bl4h
 
 (Quick note: do not take my use of the word balls as in the sexual way, when you play the game, you'll get the context)
  
-(Misc. Note: I have to master this game and get screenshots)
+(Misc. Note: I have to master this game)
 
 # 3) Achievements
 
@@ -63,11 +61,40 @@ Collect the flag at the end stage 1
 
 The true first level in the game. It features the following enemies:
 - Gray blobs (they act exactly like Goombas)
+
+![Gray blob](https://github.com/RetroAchievements/guides/assets/121266512/5baae508-ea2c-4cd8-8aa4-84dff7526b21)
+
 - Blue blobs (they act more like the blue Koopas without a shell, but they can only be defeated with jumps, balls just stun them briefly)
+
+![Blue blob](https://github.com/RetroAchievements/guides/assets/121266512/aae4aef8-1db7-4601-8239-107dc2125d48)
+
 - Gray blobs with parachutes
+
+![Parachute gray blob](https://github.com/RetroAchievements/guides/assets/121266512/d92cd4c1-32ce-46f9-b01c-5cd61ee390a7)
+
 - Jumping gray blobs (they act like Thwimps but with the properties of the gray blobs)
 
-It also features ledges (which you can fall off from by using the down button) and wall-jumping blocks (which act just like you'd expect). There is a heart close to the end of the stage, and before that is a bonus pipe with balls.
+![Jumping gray blob](https://github.com/RetroAchievements/guides/assets/121266512/d9648755-96d6-4bc9-bd37-a63259620582)
+
+It also features 
+ledges (which you can fall off from by using the down button) 
+
+![Ledge](https://github.com/RetroAchievements/guides/assets/121266512/a9e30a0c-5e34-4345-a7be-1abea59ec741) 
+
+and wall-jumping blocks (which act just like you'd expect).
+
+![Wall-jumping blocks](https://github.com/RetroAchievements/guides/assets/121266512/b2bb22d5-a369-46ea-a936-1a922ddfca18)
+
+There is a heart close to the end of the stage,
+
+![Heart 1](https://github.com/RetroAchievements/guides/assets/121266512/5715f6b9-c4de-4dc5-b743-896720539fe5)
+
+and before that is a bonus pipe with balls.
+
+![Bonus pipe](https://github.com/RetroAchievements/guides/assets/121266512/1185e985-119b-4c82-aee5-08dac58ede2f) 
+
+![Bonus room](https://github.com/RetroAchievements/guides/assets/121266512/abb18e06-1da3-4451-b882-c0b63dd50829)
+
 ---
 
 Stage 2:
