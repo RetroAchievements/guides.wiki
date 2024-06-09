@@ -2,7 +2,7 @@
 
 ![Boxart](https://media.retroachievements.org/Images/035031.png)
 
-# 1) Quick Data
+# 1) Quick Info
 
 |   |   |
 |:--|:--|
@@ -17,11 +17,27 @@
 |Number of missable achievements|0|
 |Hardest achievements of the set|You Deserve Some Credit and Yolo|
 
+Changelog:
+1.1: Added screenshots for pretty much anything (WIP) and revised some stuff
+1.0: First released version, constantly being fixed
+
 # 2) Some explanation and lore
 
 ![Game Badge](https://media.retroachievements.org/Images/051014.png)
 
 Just Blob is an easy Super Mario World hack by TheDutchLuigi with 6 exits. It features custom graphics, music (can you guess what are the original songs?), gameplay, etc. The game prompts you to save every time you beat a regular level. The game stars the titular Blob trying to rescue his friends from the evil Dr. Bloo. Blob can jump much higher than Mario, but he cannot spinjump. He can also throw a limited supply of balls that act just like your good old fireballs, found throughout the levels. Blob can store up to 99 balls (otherwise, they would have acted like coins and gave you a 1-up). There are no powerups, (visible) score, Yoshis, secret exits or anything like that. Instead, there is a health system with 3 hearts per life (your hearts are kept if you beat a stage and a checkpoint recovers one, but only if you have one heart for some reason).
+
+Gallery:
+
+![Blob happy](https://github.com/RetroAchievements/guides/assets/121266512/db0237be-2202-4ccd-892d-32385ecb0e6e)
+A happy Blob throwing his balls.
+
+![Balls](https://github.com/RetroAchievements/guides/assets/121266512/80ba630d-10c1-4c21-ba78-3b23c6a2f75c)
+The collectable balls.
+
+![HUD](https://github.com/RetroAchievements/guides/assets/121266512/a46e9a5e-28dd-4f2c-8163-8baaf4a28f19)
+
+The HUD.
 
 
 This set was developed by [Bl4h8L4hBl4h](https://retroachievements.org/user/Bl4h8L4hBl4h) and the patch can be downloaded [here.](https://retroachievements.org/game/14757/hashes) There will be two numbers after the achievement names, the left one referring to softcore points and the right one to the hardcore ones (which will be different due to the rarity multiplier).
@@ -63,7 +79,7 @@ Stage 2:
 Collect the flag at the end of stage 2
 </pre></big>
 
-The second stage. Also very straightforward. It only features the gray and blue blobs, but some of them appear while sliding and a few of the blue ones throw the equivalent of shells at you (this is the only level where they appear). It also has ledges and wall-jumping blocks. There is a heart right after the checkpoint, but beware of the blue blob that comes after! There is also another heart before the checkpoint, which is blocked by a new feature, brown blocks which you can break with your balls. You can't take the "shells" with you because you have to let go of the Y/X buttons to go down ledges.
+The second stage. Also very straightforward. It only features the gray and blue blobs, but some of them appear while sliding and a few of the blue ones throw the equivalent of shells at you (this is the only level where they appear). It also has ledges and wall-jumping blocks. There is a heart right after the checkpoint, but beware of the blue blob that comes after! There is also another heart before the checkpoint, which is blocked by a new feature, bricks which you can break with your balls. You can't take the "shells" with you because you have to let go of the Y/X buttons to go down ledges.
 
 ---
 
@@ -89,7 +105,7 @@ Stage 4:
 Collect the flag at the end of stage 4
 </pre></big>
 
-The only underwater level in the game. Yet again, the gray and blue blobs are here, in lower quantities, as well as 2 new enemies exclusive to this level. The green blobs swim in the direction they're placed in indefinitely, like Cheep Cheeps. The lime-ish ones swim in a determined place, either horizontally or vertically, also like Cheep Cheeps. There's also brown blocks here. You can get 2 1-ups here by bouncing on all of the land blobs, but it's not worth it because there's no achievement for it. Bummer. There is a heart before the checkpoint, at the right of the second split path (yes, this level features many of them).
+The only underwater level in the game. Yet again, the gray and blue blobs are here, in lower quantities, as well as 2 new enemies exclusive to this level. The green blobs swim in the direction they're placed in indefinitely, like Cheep Cheeps. The lime-ish ones swim in a determined place, either horizontally or vertically, also like Cheep Cheeps. There's also bricks here. You can get 2 1-ups here by bouncing on all of the land blobs, but it's not worth it because there's no achievement for it. Bummer. There is a heart before the checkpoint, at the right of the second split path (yes, this level features many of them).
 
 ---
 
@@ -102,7 +118,7 @@ Stage 5:
 Collect the flag at the end of stage 5
 </pre></big>
 
-Set in a cave. Yet again, we still have the gray and blue blobs, as well as again, 2 new ones, one of them exclusive to this stage. The brown ones are essentially Monty Moles in disguise, while the black ones bounce and bounce without changing their direction (and can't be defeated with balls, just like with the blue blobs). There's also ladders you can climb, but be careful when you reach the small corner to the left of the first set of stairs, as it has a somewhat buggy collision detection, but it's not that big of a deal. The ledges make their grand return as well as the brown blocks. There is a heart that you can take by going to the bottom route after the checkpoint.
+Set in a cave. Yet again, we still have the gray and blue blobs, as well as again, 2 new ones, one of them exclusive to this stage. The brown ones are essentially Monty Moles in disguise, while the black ones bounce and bounce without changing their direction (and can't be defeated with balls, just like with the blue blobs). There's also ladders you can climb, but be careful when you reach the small corner to the left of the first set of stairs, as it has a somewhat buggy collision detection, but it's not that big of a deal. The ledges make their grand return as well as the bricks. There is a heart that you can take by going to the bottom route after the checkpoint.
 
 ---
 
