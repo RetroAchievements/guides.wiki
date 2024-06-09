@@ -17,10 +17,10 @@ Be wary that if your account has been made recently and you receive an error upo
 7. When the achievement guide is complete, please go to the directory of the game and add it to the table in alphabetical order. In the "Guide" column, use either "**Full**", "**[m]**", or anything else that describes your guide in a few words. You can always update your own guide, as noted below.
 
 ## Take note!
-Any user or developer can add or improve guides here.
+Any user or developer can add or improve guides here!
 
 ## Directory
-List of platforms with guides
+List of platforms with guides:
 
 ### Nintendo
 * [Game Boy](Game-Boy)
