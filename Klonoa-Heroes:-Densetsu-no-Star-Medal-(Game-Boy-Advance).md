@@ -967,7 +967,7 @@ _Defeat all enemies in Vision 3 in Sky Temple_
 |-|-|-|
 |Boin LV2|Sassamie LV2|Shield Moo LV2|
 |Mydo LV1|Tsuzura LV2|Glibz LV2|
-|Armored Moo - Silver|Magic Magi LV1|Hordle LV1|
+|Armored Moo - Silver|Magic Magi LV1|Holdle LV1|
 |G Shield Moo LV2|Flying Moo LV2|Rare Moo LV1|
 
 <details>
@@ -1779,7 +1779,7 @@ _Defeat all enemies in Vision EXTRA in Jugkettle Sea_
 |Enemies|||
 |-|-|-|
 |Moo LV3|Tsuzura LV3|Glibz LV4|
-|Hordle LV2|Mydo LV2|Heart Magi LV3|
+|Holdle LV2|Mydo LV2|Heart Magi LV3|
 |Magic Magi LV3|Spiker LV3|Spear Moo LV2|
 |G Spear Moo LV2|Glibz Phalanx LV2|G Glibz Phalanx LV1|
 
