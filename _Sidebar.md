@@ -57,7 +57,7 @@
 
 - [3DO](3DO-Interactive-Multiplayer) (Nothing yet!)
 - [Amstrad CPC](Amstrad-CPC) (Nothing yet!)
-- [Apple II](Apple-II) (Nothing yet!)
+- [Apple II](Apple-II)
 - [Arcade](Arcade)
 - [Arcadia 2001](Arcadia-2001) (Nothing yet!)
 - [Arduboy](Arduboy) (Nothing yet!)
