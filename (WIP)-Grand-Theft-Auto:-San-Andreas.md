@@ -13,7 +13,7 @@
 
 # 2) Introduction
 
-### Welcome to the Legendary GTA game [San Andreas](https://retroachievements.org/game/2772?v=1)! The Lovely 262 (2052 Points) Achievement Set made by [voiceofautumn](https://retroachievements.org/user/voiceofautumn) and [DanielARP](https://retroachievements.org/user/DanielARP)!
+### Welcome to the Legendary GTA game [San Andreas](https://retroachievements.org/game/2772)! The Lovely 262 (2052 Points) Achievement Set made by [voiceofautumn](https://retroachievements.org/user/voiceofautumn) and [DanielARP](https://retroachievements.org/user/DanielARP)!
 
 **Before we Begin, To go over the Cheevos you can MISS!! Again there are 34 of them, 31 relate to Missions so make sure that you figure what needs to be done on what mission before you finish that mission otherwise you wont get a second chance. The other 3 However are Misc. listed right below.**
 1. ![](https://media.retroachievements.org/Badge/317448.png)[Kinky Stuff - Go on the Extra Date with Millie Perkins (1)](https://retroachievements.org/achievement/282284)
