@@ -18,9 +18,10 @@
 |Hardest achievements of the set|You Deserve Some Credit and Yolo|
 
 Changelog:
-1.1: Added screenshots for pretty much anything (WIP) and revised some stuff
 
-1.0: First released version, constantly being fixed
+1.1: Added screenshots for everything that needs it (WIP) and revised some stuff
+
+1.0: First released version, constantly getting fixed after it
 
 # 2) Some explanation and lore
 
@@ -30,7 +31,12 @@ Just Blob is an easy Super Mario World hack by TheDutchLuigi with 6 exits. It fe
 
 Gallery:
 
-![Blob happy](https://github.com/RetroAchievements/guides/assets/121266512/db0237be-2202-4ccd-892d-32385ecb0e6e) Blob feels happy throwing his balls. ![Balls](https://github.com/RetroAchievements/guides/assets/121266512/80ba630d-10c1-4c21-ba78-3b23c6a2f75c)
+![Blob happy](https://github.com/RetroAchievements/guides/assets/121266512/db0237be-2202-4ccd-892d-32385ecb0e6e)
+
+Blob feels happy throwing his balls.
+
+![Balls](https://github.com/RetroAchievements/guides/assets/121266512/80ba630d-10c1-4c21-ba78-3b23c6a2f75c)
+
 The collectable balls.
 
 ![HUD](https://github.com/RetroAchievements/guides/assets/121266512/a46e9a5e-28dd-4f2c-8163-8baaf4a28f19)
@@ -76,8 +82,7 @@ The true first level in the game. It features the following enemies:
 
 ![Jumping gray blob](https://github.com/RetroAchievements/guides/assets/121266512/d9648755-96d6-4bc9-bd37-a63259620582)
 
-It also features 
-ledges (which you can fall off from by using the down button) 
+It also features ledges (which you can fall off from by using the down button) 
 
 ![Ledge](https://github.com/RetroAchievements/guides/assets/121266512/a9e30a0c-5e34-4345-a7be-1abea59ec741) 
 
@@ -106,7 +111,23 @@ Stage 2:
 Collect the flag at the end of stage 2
 </pre></big>
 
-The second stage. Also very straightforward. It only features the gray and blue blobs, but some of them appear while sliding and a few of the blue ones throw the equivalent of shells at you (this is the only level where they appear). It also has ledges and wall-jumping blocks. There is a heart right after the checkpoint, but beware of the blue blob that comes after! There is also another heart before the checkpoint, which is blocked by a new feature, bricks which you can break with your balls. You can't take the "shells" with you because you have to let go of the Y/X buttons to go down ledges.
+The second stage. Also very straightforward. It only features the gray and blue blobs, but some of them appear while sliding and a few of the blue ones throw the equivalent of shells at you (this is the only level where they appear).
+
+![Blue shell blob](https://github.com/RetroAchievements/guides/assets/121266512/00e5a3d8-ae22-4fec-8e1c-5959ce8333f3)
+
+It also has ledges and wall-jumping blocks. There is a heart right after the checkpoint, but beware of the blue blob that comes after!
+
+![Heart 3](https://github.com/RetroAchievements/guides/assets/121266512/96e0cb75-6c85-45f5-9cd0-c04b512236bd)
+
+There is also another heart before the checkpoint, which is blocked by a new feature, bricks which you can break with your balls.
+
+![Bricks](https://github.com/RetroAchievements/guides/assets/121266512/03dd37e9-3cf1-4d81-9704-b8cf1d2321a6)
+
+![Heart 2](https://github.com/RetroAchievements/guides/assets/121266512/47228bfb-735e-4c1b-b8a9-dbf7b74fa173)
+
+You can't take the "shells" with you because you have to let go of the Y/X buttons to go down ledges.
+
+![You can't take the shell with you down there, silly](https://github.com/RetroAchievements/guides/assets/121266512/e9b8893b-3127-4b60-9e88-a964347ddbf4)
 
 ---
 
@@ -119,7 +140,7 @@ Stage 3:
 Collect the flag at the end of stage 3
 </pre></big>
 
-Set in a forest full of trees, this level has lots of death pits. Be careful with the camera! As usual, you get the gray and blue blobs, as well as the jumping gray ones returning here, but now there is a new blob! The yellow blob essentially acts like a Clappin' Chuck but with the properties of a gray blob, making it much easier to defeat, as well as yet another gray blob, but this gets shot out of a cannon, a la Bullet Bill. The slime blocks are also (properly) introduced here with a heart above the first one you'll see in this level.
+Set in a forest full of trees, this level has lots of death pits. Be careful with the camera! As usual, you get the gray and blue blobs, as well as the jumping gray ones returning here, but now there is a new blob! The yellow blob essentially acts like a Clappin' Chuck but with the properties of a gray blob, making it much easier to defeat, as well as yet another gray blob, but this one gets shot out of a cannon, a la Bullet Bill and only appears here. The slime blocks are also (properly) introduced here with a heart above the first one you'll see in this level.
 
 ---
 
