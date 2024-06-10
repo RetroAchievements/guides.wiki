@@ -55,3 +55,4 @@ List of platforms with guides:
 * [Arcade](Arcade)
 * [MSX](MSX)
 * [Watara Supervision](Watara-Supervision)
+* [WIP Guides](WIP-Guides)
