@@ -1,10 +1,10 @@
-# \~Hack~ Just Blob (SNES)
+``# \~Hack~ Just Blob (SNES)
 
 ![Boxart](https://media.retroachievements.org/Images/035031.png)
 
 # 1) Quick Info
 
-|   |   |
+|Info|Answer|
 |:--|:--|
 |Hacker|TheDutchLuigi|
 |Hacked Game|Super Mario World (SNES)|
