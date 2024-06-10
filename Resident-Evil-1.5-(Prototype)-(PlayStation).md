@@ -3,26 +3,17 @@
  
 Welcome to the achievement guide for [\~Prototype\~ Biohazard 2 | Resident Evil 1.5](https://retroachievements.org/game/17454)! This guide was made on the fact that the game is highly undocumented and would prove difficult to get all the achievements only by trial and error, let alone progress the story normally. This guide will cover all the achievements currently on the set and if the set gets updated to include more achievements this guide will also be updated.
 
-## Achievement Summary
- 
-There are currently **84 achievements** worth a total of **1015 points**.
-
 ## Debug Protection
 
 Due to this game being a Prototype it has easily accessed debug features that the original developers used to easily test their code ingame, due to the nature of these features the achievement set has protection against all of them, If you noticed an achievement didn't trigger when it was supposed to it most likely was this protection kicking in and pausing it. The easiest way to not trigger them when you don't want to by mistake is disabling the input for the **Select** button in your emulator of choice, Don't worry you don't actually need them to finish the game with either character. If you did use the debug functions however you can unpause the achievements by starting a new game with either character normally.
 
 ## Save Support
 
-The game currently lacks any sort of save support so if you die in the game you need to start from the beginning all over again, making these challenges more hard to get than in any other Resident Evil game, this is reflected in their values being double what the would normally be plus the game difficulty is increased due to the amount of hits it takes to kill any enemy so beware.
+The game currently lacks any sort of save support so if you die in the game you need to start from the beginning all over again.
 
 ## Compatibility
 
-Currently this game has 3 unique ROM(s) registered for it with the following RA Checksums:
-
-42bd3a24c993b993a4f7992d0a29720d - Resident Evil 1.5 (MZD) + (25-12-2020 patch by MartinBiohazard) **Main**<br>
-6fb2418c1078867555c2c79fd08f5746 - Resident Evil 1.5 (MZD) + (25-12-2020 patch by MartinBiohazard) + Play as Grant patch<br>
-57b8bc8a20cbc84117a4200b851b5f32 - Resident Evil 1.5 (MZD) + (25-12-2020 patch by MartinBiohazard) + Old Weapon Animations patch<br>
-
+Currently this game has 3 unique ROM(s) [registered](https://retroachievements.org/game/17454/hashes).
 All the above patches can be found in the official [RAPatches GitHub Page](https://github.com/RetroAchievements/RAPatches/raw/main/PlayStation/Fix/17454-RE1-5-BH2-Fixed.7z)
 
 ## Leaderboards
@@ -36,16 +27,16 @@ There are six leaderboards currently associated with the game.
 - [⏰ Leon • Fastest G-Birkin Defeat Time [Underground Sublevels]](https://retroachievements.org/leaderboardinfo.php?i=25403) - Defeat G-Birkin in the Underground Sublevels with Leon as fast as possible!
 - [⏰ Elza • Fastest G-Birkin Defeat Time [Underground Sublevels]](https://retroachievements.org/leaderboardinfo.php?i=25404) - Defeat G-Birkin in the Underground Sublevels with Elza as fast as possible!
 
-## Achievements Guide (Spoilers)
+## Achievements Guide
 
-There are a total of 84 achievements, which can be broken down into the following categories:
+There are a total of **84 achievements** worth a total of **1015 points**, which can be broken down into the following categories:
 
-- **Leon’s Scenario**: 17 achievements (**2 are missable**) Earned naturally through the course of Leon’s story
-- **Elza’s Scenario**: 18 achievements (**3 are missable**) Earned naturally through the course of Elza’s story
-- **Interactions**: 9 achievements (**4 are missable**) Interactions that can be achieved regardless of the scenario chosen
-- **Loot**: 6 achievements (**All 6 are missable**) Compassing both easter eggs and the four guns you can find along the story
-- **Enemies**: 24 achievements (**All 23 are missable**) Related to the enemies found all across the game
-- **Challenges**: 10 achievements (**8 are missable**) Which require specific conditions to finish the game
+- [Leon’s Scenario](#leons-scenario): 17 achievements (**2 are missable**) Earned naturally through the course of Leon’s story
+- [Elza’s Scenario](#elzas-scenario): 18 achievements (**3 are missable**) Earned naturally through the course of Elza’s story
+- [Interactions](#interactions): 9 achievements (**4 are missable**) Interactions that can be achieved regardless of the scenario chosen
+- [Loot](#loot): 6 achievements (**All 6 are missable**) Compassing both easter eggs and the four guns you can find along the story
+- [Enemies](#enemies): 24 achievements (**All 23 are missable**) Related to the enemies found all across the game
+- [Challenges](#challenges): 10 achievements (**8 are missable**) Which require specific conditions to finish the game
 
 ### Leon’s Scenario
  
@@ -661,7 +652,6 @@ _Leon: Kill all the creatures in the R.P.D Station_
  
 <details><summary>Spoilers</summary>The achievement is there to notify you how many enemies you have left in the R.P.D Station before moving to the next stage, there’s a total of **105** enemies you’ll need to kill for this achievement, which makes critical use of every ammunition box you’ll find at the R.P.D Station with great accuracy so as to not miss any. It’s recommended to use the knife whenever possible to not waste good ammo you’ll need later and also you can backtrack after getting more ammo the later stages.
 
-The list of enemies includes:
 - 3 Missable zombies in B1 Corridor before you turn on the power
 - All 20 zombies in the Lobby
 - All 20 zombies in the West Corridor
@@ -693,7 +683,7 @@ _Leon: Kill all the creatures in the Sewers_
 _Leon: Kill all the creatures in the Factory_
 </pre></big>
  
-<details><summary>Spoilers</summary>There's a total of 28 creatures you must kill in the Factory. The list includes:
+<details><summary>Spoilers</summary>There's a total of 28 creatures you must kill in the Factory.
 
 - Twenty two zombies
 - Two gorillas
@@ -707,7 +697,7 @@ _Leon: Kill all the creatures in the Factory_
 _Leon: Kill all the creatures in the Umbrella Laboratory_
 </pre></big>
  
-<details><summary>Spoilers</summary>There's a total of 5 creatures you must kill in the Umbrella Laboratory. The list includes:
+<details><summary>Spoilers</summary>There's a total of 5 creatures you must kill in the Umbrella Laboratory.
 
 -Two gorillas in the Cell Cultivation Room after registering yourself in the computer in the Underground Sublevels's Server Room 
 -One gorrila in the Left Corridor
@@ -721,7 +711,7 @@ _Leon: Kill all the creatures in the Umbrella Laboratory_
 _Leon: Kill all the creatures in the Underground Sublevels_
 </pre></big>
  
-<details><summary>Spoilers</summary>There's a total of 24 creatures you must kill in the Underground Sublevels. The list includes:
+<details><summary>Spoilers</summary>There's a total of 24 creatures you must kill in the Underground Sublevels.
 
 - One Man-Spider in B-2 Corridor
 - Two Man-Spiders in D-2 Corridor
@@ -744,13 +734,12 @@ _Elza: Kill all the creatures in the R.P.D Station_
  
 <details><summary>Spoilers</summary>There's a total of *111* enemies in total that you must kill in the R.P.D. Station making the use of the knife and all the ammo available critical.
 
-The list of enemies includes:
 - 3 Missable zombies in B1 Corridor before you turn on the power
 - All 20 zombies in the Lobby
 - All 20 zombies in the West Corridor
 - All the Crows
 - All the zombie dogs
-- Both Giant Gorrilas.</details>
+- Both Giant Gorrilas</details>
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/189129.png">
 
@@ -759,7 +748,7 @@ The list of enemies includes:
 _Elza: Kill all the creatures in the Sewers_
 </pre></big>
  
-<details><summary>Spoilers</summary>There's a total of 17 creatures you must kill in the Sewers. That includes:
+<details><summary>Spoilers</summary>There's a total of 17 creatures you must kill in the Sewers.
  
 - Two Zombies in the L Tunnel
 - Four zombies in the Zombie Tunnel
@@ -776,7 +765,7 @@ _Elza: Kill all the creatures in the Sewers_
 _Elza: Kill all the creatures in the Factory_
 </pre></big>
  
-<details><summary>Spoilers</summary>There's a total of 28 creatures you must kill in the Factory. The list includes:
+<details><summary>Spoilers</summary>There's a total of 28 creatures you must kill in the Factory.
 
 - Twenty two zombies
 - Two gorillas
@@ -790,7 +779,7 @@ _Elza: Kill all the creatures in the Factory_
 _Elza: Kill all the creatures in the Umbrella Laboratory_
 </pre></big>
  
-<details><summary>Spoilers</summary>There's a total of 5 creatures you must kill in the Factory. The list includes:
+<details><summary>Spoilers</summary>There's a total of 5 creatures you must kill in the Factory.
 
 - Two gorillas in the Cell Cultivation Room after registering yourself in the computer in the Underground Sublevels's Server Room 
 - One gorrila in the Left Corridor
@@ -804,7 +793,7 @@ _Elza: Kill all the creatures in the Umbrella Laboratory_
 _Elza: Kill all the creatures in the Underground Sublevels_
 </pre></big>
  
-<details><summary>Spoilers</summary>There's a total of 22 creatures you must kill in the Underground Sublevels. The list includes:
+<details><summary>Spoilers</summary>There's a total of 22 creatures you must kill in the Underground Sublevels.
 
 - One Man-Spider in B-2 Corridor
 - Two Man-Spiders in D-2 Corridor
@@ -815,8 +804,7 @@ _Elza: Kill all the creatures in the Underground Sublevels_
 - Five zombies in P4 Laboratory
 - Two zombies in flames in F B-2 Corridor
 - Four zombies in flames in F C-2 Corridor
-- G-Birkin.</details>
-
+- G-Birkin</details>
 
 ### Challenges
  
@@ -826,8 +814,12 @@ _Elza: Kill all the creatures in the Underground Sublevels_
 [One Man Army (25)](https://retroachievements.org/achievement/163826)
 _Leon: Get every gun in one playthrough_
 </pre></big>
- 
-<details><summary>Spoilers</summary>You’ll need to get the four guns that can be obtained in Leon's scenario in the same run, that being the H&K MC51, Remington M870, Super Redhawk and the Flamethrower.</details>
+
+> [!TIP]
+> - H&K MC51
+> - Remington M870
+> - Super Redhawk
+> - Flamethrower
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/184395.png">
 
@@ -835,8 +827,11 @@ _Leon: Get every gun in one playthrough_
 [Armed to the Teeth (25)](https://retroachievements.org/achievement/163827)
 _Elza: Get every gun in one playthrough_
 </pre></big>
- 
-<details><summary>Spoilers</summary>You’ll need to get the three guns that can be obtained in Elza's scenario in the same run, that being the H&K MC51, Remington M870 and the Super Redhawk.</details>
+
+> [!TIP]
+> - H&K MC51
+> - Remington M870
+> - Super Redhawk
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/184379.png">
 
@@ -859,16 +854,12 @@ _Elza: Clear the game in under one hour_
 _Leon: Clear the game without firing a single bullet or picking up a single gun [Allowed during last fight]_
 </pre></big>
  
-<details><summary>Spoilers</summary>This is one of the hardest achievements on the set, You’ll need to finish the game basically only using the knife for means of defending yourself. You should learn enemy patterns,a fast route and avoid conflict as much as possible to be able to earn this achievement.</details>
- 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/184662.png">
 
 <big><pre>
 [Who Needs Guns Anyway? (50)](https://retroachievements.org/achievement/164099)
 _Elza: Clear the game without firing a single bullet or picking up a single gun_
 </pre></big>
- 
-<details><summary>Spoilers</summary>This is one of the hardest achievements on the set, You’ll need to finish the game basically only using the knife for means of defending yourself. You should learn enemy patterns, a fast route and avoid conflict as much as possible to be able to earn this achievement.</details>
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/188498.png">
 
