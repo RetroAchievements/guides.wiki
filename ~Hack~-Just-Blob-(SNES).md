@@ -19,7 +19,7 @@
 
 Changelog:
 
-1.1: Added screenshots for everything that needs it (WIP) and revised some stuff
+1.1: Added screenshots for everything that needs it and revised some stuff
 
 1.0: First released version, constantly getting fixed after it
 
@@ -192,7 +192,25 @@ Stage 5:
 Collect the flag at the end of stage 5
 </pre></big>
 
-Set in a cave. Yet again, we still have the gray and blue blobs, as well as again, 2 new ones, one of them exclusive to this stage. The brown ones are essentially Monty Moles in disguise, while the black ones bounce and bounce without changing their direction (and can't be defeated with balls, just like with the blue blobs). There's also ladders you can climb, but be careful when you reach the small corner to the left of the first set of stairs, as it has a somewhat buggy collision detection, but it's not that big of a deal. The ledges make their grand return as well as the bricks. There is a heart that you can take by going to the bottom route after the checkpoint.
+Set in a cave. Yet again, we still have the gray and blue blobs, as well as again, 2 new ones, one of them exclusive to this stage. The brown ones are essentially Monty Moles in disguise,
+
+![Brown blob](https://github.com/RetroAchievements/guides/assets/121266512/3f1fec23-858c-490e-b1e6-b331b1521f1d)
+
+while the black ones bounce and bounce without changing their direction (and can't be defeated with balls, just like with the blue blobs).
+
+![Black blob](https://github.com/RetroAchievements/guides/assets/121266512/904e5d9a-c44a-4985-ae00-1a178fd1a9e3)
+
+There's also ladders you can climb,
+
+![Ladders](https://github.com/RetroAchievements/guides/assets/121266512/05cc3222-0587-4330-b46d-a01760b54391)
+
+but be careful when you reach the small corner to the left of the first set of stairs, as it has a somewhat buggy collision detection, but it's not that big of a deal.
+
+![Buggy collision detection](https://github.com/RetroAchievements/guides/assets/121266512/20d253fd-cc1a-4da3-a441-942fa8caa658)
+
+The ledges make their grand return as well as the bricks. There is a heart that you can take by going to the bottom route after the checkpoint.
+
+![Heart 6](https://github.com/RetroAchievements/guides/assets/121266512/8b16d80d-5e4d-4d2c-b8a6-5d95f396033d)
 
 ---
 
@@ -212,8 +230,28 @@ The final stage of the game (minus the credits), set in a castle. The hardest le
 - Yellow blobs
 - Black blobs
 - And exclusive to this stage are orange blobs which are essentially Lava Bubbles but they can be defeated just like the gray blobs.
+
+![Orange blob](https://github.com/RetroAchievements/guides/assets/121266512/2c4b3034-63c4-4b2b-bb8c-937337407d68)
+
 - There's also the big gray blobs, which are basically Thwomps.
-There are chains (which are basically ladders), wall-jumping blocks and also ledges. There are 2 hearts, one at the first wall-jumping section and the second one at the end of the stage. SPOILER ALERT: THE CAKE IS A LIE! The cake will take you to the only boss of the game, Dr. Bloo, which only takes 4 hits (by jumping, balls will just phase through him) and just throws blocks at you and jumps sometimes. There are blocks where you can walljump in the arena but you don't need them.
+
+![Big gray blob](https://github.com/RetroAchievements/guides/assets/121266512/84efac8b-238f-4fa4-ab21-5ddf7f7d1a26)
+
+There are chains (which are basically ladders),
+
+![Chains](https://github.com/RetroAchievements/guides/assets/121266512/88011804-ddf0-4153-b832-689b52f9615a)
+
+wall-jumping blocks and also ledges. There are 2 hearts, one at the first wall-jumping section
+
+![Heart 7](https://github.com/RetroAchievements/guides/assets/121266512/0e181074-1eea-4b6f-bf7b-d2f213278c22)
+
+and the second one at the end of the stage.
+
+![Heart 8](https://github.com/RetroAchievements/guides/assets/121266512/bc29d740-01f6-4e81-ac90-ec8b0fe80a1a)
+
+SPOILER ALERT: THE CAKE IS A LIE! The cake will take you to the only boss of the game, Dr. Bloo, which only takes 4 hits (by jumping, balls will just phase through him) and just throws "shells" at you and jumps sometimes. There are blocks where you can walljump in the arena but you don't really need them that much.
+
+![Dr  Bloo and his arena](https://github.com/RetroAchievements/guides/assets/121266512/fa6b6af7-46cc-4082-80b7-a24d0e5784ad)
 
 And that's some information about the levels of this game, now let's move on to the...
 
@@ -289,6 +327,8 @@ This one is very hard, you, of course, have to beat all the levels (not necessar
 
 **3) Credits (Total Score: 45 softcore, 58 hardcore)**
 
+![Credits](https://github.com/RetroAchievements/guides/assets/121266512/3a9e0383-02e3-4d27-805b-623764cb748d)
+
 This section right here is dedicated to the credits level, where the credits (duh) scroll in the background going down (but with the text in an unusual order) while blue blobs with capes (that act just like the caped Koopas without powerups) attack you. Here are the achievements for this level:
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/103001.png">
@@ -324,9 +364,12 @@ This is a rather good set from an advanced set developer, definitely check it ou
 
 Here are some tips to make your life easier:
 - Using your balls on blue blobs might be a better idea than you think.
+
+![Bro's got balls](https://github.com/RetroAchievements/guides/assets/121266512/0bcf3f3b-a3a3-42d0-924c-eccc065297ba)
+
 - Sometimes slowing down (especially on the 3rd and 6th levels) will help you get through the levels easier
 - Do not use your balls in the credits level. You may kill too many blue blobs.
 - But it is highly recommended to hold down the Y/X buttons to go faster, even in mid-air.
 
-I hope you have enjoyed my first RAGuide and see you at [RetroAchievements!](https://retroachievements.org/user/SuperGamer18)
+I hope you have enjoyed my first RAGuide and see you at [RetroAchievements!](https://retroachievements.org/user/SuperGamer18) More of these will come soon :3
 
