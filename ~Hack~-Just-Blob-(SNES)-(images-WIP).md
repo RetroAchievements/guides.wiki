@@ -140,7 +140,23 @@ Stage 3:
 Collect the flag at the end of stage 3
 </pre></big>
 
-Set in a forest full of trees, this level has lots of death pits. Be careful with the camera! As usual, you get the gray and blue blobs, as well as the jumping gray ones returning here, but now there is a new blob! The yellow blob essentially acts like a Clappin' Chuck but with the properties of a gray blob, making it much easier to defeat, as well as yet another gray blob, but this one gets shot out of a cannon, a la Bullet Bill and only appears here. The slime blocks are also (properly) introduced here with a heart above the first one you'll see in this level.
+Set in a forest full of trees, this level has lots of death pits. Be careful with the camera!
+
+![Forest death pit](https://github.com/RetroAchievements/guides/assets/121266512/dbf3c591-4acb-44d4-8d3e-119f337e1803)
+
+As usual, you get the gray and blue blobs, as well as the jumping gray ones returning here, but now there is a new blob! The yellow blob essentially acts like a Clappin' Chuck but with the properties of a gray blob, making it much easier to defeat,
+
+![Jumping yellow blob](https://github.com/RetroAchievements/guides/assets/121266512/1a9fdd8f-c1a5-4f77-b09a-4ef8e31e588a)
+
+as well as yet another gray blob, but this one gets shot out of a cannon, a la Bullet Bill and only appears here.
+
+![Bullet blobs](https://github.com/RetroAchievements/guides/assets/121266512/d1087851-4224-4935-bc09-35cac6ec4c7a)
+
+The slime blocks are also (properly) introduced here with a heart above the first one you'll see in this level.
+
+![Heart 4](https://github.com/RetroAchievements/guides/assets/121266512/2b7bb322-f736-44a2-bc12-a34e35cfb39e)
+
+![Slime block](https://github.com/RetroAchievements/guides/assets/121266512/e72d84ea-668d-431f-92c7-e77be3c1de5a)
 
 ---
 
@@ -153,7 +169,17 @@ Stage 4:
 Collect the flag at the end of stage 4
 </pre></big>
 
-The only underwater level in the game. Yet again, the gray and blue blobs are here, in lower quantities, as well as 2 new enemies exclusive to this level. The green blobs swim in the direction they're placed in indefinitely, like Cheep Cheeps. The lime-ish ones swim in a determined place, either horizontally or vertically, also like Cheep Cheeps. There's also bricks here. You can get 2 1-ups here by bouncing on all of the land blobs, but it's not worth it because there's no achievement for it. Bummer. There is a heart before the checkpoint, at the right of the second split path (yes, this level features many of them).
+The only underwater level in the game. Yet again, the gray and blue blobs are here, in lower quantities, as well as 2 new enemies exclusive to this level. The green blobs swim in the direction they're placed in indefinitely, like Cheep Cheeps.
+
+![Green blobs](https://github.com/RetroAchievements/guides/assets/121266512/11016bff-8e0d-4deb-8f0d-563d0f8c132e)
+
+The lime-ish ones swim in a determined place, either horizontally or vertically, also like Cheep Cheeps.
+
+![Lime blob](https://github.com/RetroAchievements/guides/assets/121266512/b066d073-07b2-4d7f-9211-e3e93e1b0def)
+
+There's also bricks here. You can get 2 1-ups here by bouncing on all of the land blobs, but it's not worth it because there's no achievement for it. Bummer. There is a heart before the checkpoint, at the right of the first split path (yes, this level features many of them).
+
+![Heart 5](https://github.com/RetroAchievements/guides/assets/121266512/e8512796-38e7-4743-b8fa-27d6c2eb91dc)
 
 ---
 
@@ -298,7 +324,7 @@ This is a rather good set from an advanced set developer, definitely check it ou
 
 Here are some tips to make your life easier:
 - Using your balls on blue blobs might be a better idea than you think.
-- Sometimes slowing down (especially on the 3rd level) will help you get through the levels easier
+- Sometimes slowing down (especially on the 3rd and 6th levels) will help you get through the levels easier
 - Do not use your balls in the credits level. You may kill too many blue blobs.
 - But it is highly recommended to hold down the Y/X buttons to go faster, even in mid-air.
 
