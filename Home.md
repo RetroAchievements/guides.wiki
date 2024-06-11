@@ -53,6 +53,7 @@ List of platforms with guides:
 
 ### Other
 * [Arcade](Arcade)
+* [Arduboy](Arduboy)
 * [MSX](MSX)
 * [Watara Supervision](Watara-Supervision)
 * [WIP Guides](WIP-Guides)
