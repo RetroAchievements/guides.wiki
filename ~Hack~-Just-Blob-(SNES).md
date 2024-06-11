@@ -12,8 +12,8 @@
 |Set Difficulty|4|
 |Set Developer|Bl4h8L4hBl4h|
 |Number of achievements|17|
-|Total Score|125 (softcore), 165 (hardcore)|
-|Minimum numbers of playthroughs needed|1|
+|Total Score|125 (normal points), 165 (RetroPoints)|
+|Minimum number of playthroughs needed|1|
 |Number of missable achievements|0|
 |Hardest achievements of the set|You Deserve Some Credit and Yolo|
 
@@ -52,7 +52,7 @@ This set was developed by [Bl4h8L4hBl4h](https://retroachievements.org/user/Bl4h
 
 # 3) Achievements
 
-**1) Progression (Total Score: 10 softcore, 10 hardcore)**
+**1) Progression (Total Score: 10 normal points, 10 RetroPoints)**
 
 The tutorial is fully optional but recommended for new players.
 
@@ -255,7 +255,7 @@ SPOILER ALERT: THE CAKE IS A LIE! The cake will take you to the only boss of the
 
 And that's some information about the levels of this game, now let's move on to the...
 
-**2) Challenges! (Total Score: 70 softcore, 97 hardcore)**
+**2) Challenges! (Total Score: 70 normal points, 97 RetroPoints)**
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/103003.png">
@@ -325,7 +325,7 @@ Finish stages 1-1 to 1-6 without any deaths (Save the castle for last)
 
 This one is very hard, you, of course, have to beat all the levels (not necessarily in order, but play 1-6 last) without dying. This will definitely take a lot of tries.
 
-**3) Credits (Total Score: 45 softcore, 58 hardcore)**
+**3) Credits (Total Score: 45 normal points, 58 RetroPoints)**
 
 ![Credits](https://github.com/RetroAchievements/guides/assets/121266512/3a9e0383-02e3-4d27-805b-623764cb748d)
 
