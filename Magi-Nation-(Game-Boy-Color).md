@@ -27,9 +27,9 @@ Ormagon is the strongest dream creature in the game. The Ormagon Quest was a sec
 
 Here are the steps you must take to complete the Ormagon Quest:
 1. Shortly after completing the second Shadow Geyser, you will end up waking up in Wence's house. Before going to talk to Gia, you must go to the town in the Underneath and talk to the hunter to learn about Ormagon.
-1. In the Cald, when using the ferry for the first time, you must pay the Ferryman to wait for you. Note that this locks you out of two achievements, and so you should save the game before taking the ferry.
-* Since you need to go through the game twice to get all the achievements, you can simply choose the alternative option on your second playthrough.
-* Alternatively, one strategy can be to refuse to pay the Ferryman, quickly unlock the two necessary achievements (So That's Where Soap Comes From and Bargainer), and then reload the game.
+1. In the Cald, when using the ferry for the first time, you must pay the Ferryman to wait for you. Note that this locks you out of two achievements (So That's Where Soap Comes From and Bargainer)!
+* Since you need to go through the game twice to get all the achievements, a good strategy is to simply refuse to pay the Ferryman in the second playthrough to unlock the two achievements.
+* Alternatively, one strategy can be to save the game, refuse to pay the Ferryman, quickly unlock the two necessary achievements, and then reload the game.
 3. In the Orothe Tunnels, you must find some Algae and leave the tunnels WITHOUT getting Agadon's Boots.
 1. Take the ferry back and give the Algae to the hunter who is now located in the Abandoned Tower in the Underneath.
 1. After getting Agadon's Boots, before completing the third Shadow Geyser, you must head to Vash Naroom and go to the Training Grounds. Yaki will be gone to the Cald, and so you will be able to enter the training equipment door and get some Fungicide. To open this door, you must run counter-clockwise around the statue exactly 5 times and then interact with the empty eye. Note that at this point you can unlock one achievement by closing the door (Gentleman Thief).
