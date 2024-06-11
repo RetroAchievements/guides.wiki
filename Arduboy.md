@@ -2,7 +2,4 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--:|:--:|
-|Title|Type of guide with link to it|RA Game ID with link to page|
-
-**Currently nothing, but you can fix that.** \:\-\)  
-_Please replace the template line and remove all text below when you do. \<3_
+|Ardu-EZ Button|[Mini](https://github.com/RetroAchievements/guides/wiki/Ardu%E2%80%90EZ-Button-(Arduboy))|[19548](https://retroachievements.org/game/19548)|
