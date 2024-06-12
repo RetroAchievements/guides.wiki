@@ -32,6 +32,7 @@ List of platforms with guides:
 * [SNES/Super Famicom](SNES)
 * [Nintendo 64](Nintendo-64)
 * [Nintendo DS](Nintendo-DS)
+* [Pokémon Mini](Pokemon-Mini)
 
 ### Sega
 * [Master System](Master-System)
