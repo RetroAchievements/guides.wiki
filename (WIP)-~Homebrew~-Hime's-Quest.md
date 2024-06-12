@@ -7,7 +7,7 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 |Set Difficulty|4/10|
 |Approximate time to master|~6 hours|
 |Minimum numbers of playthroughs needed|2 (One for normal, one for cursed)|
-|Number of missable achievements|<img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431306.png">[An Arid Route (10)](https://retroachievements.org/achievement/382657)<br><img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431307.png">[A Marshy Route (10)](https://retroachievements.org/achievement/382659)<br>|
+|Number of missable achievements|<img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431306.png">[An Arid Route (10)](https://retroachievements.org/achievement/382657)<br><img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431307.png">[A Marshy Route (10)](https://retroachievements.org/achievement/382659)<br><img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431308.png">[A Craggy Route (10)](https://retroachievements.org/achievement/382668)|
 |Does difficulty affect achievements?|Yes (Cursed mode achievements)|
 |Hardest achievement of the set|<img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431474.png">[The Millenial Curse (25)](https://retroachievements.org/achievement/382144)|
 
@@ -35,7 +35,7 @@ the Swamp Dungeon,
 
 the Hills Dungeon,
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431470.png">[Salty Delivery (3)](https://retroachievements.org/achievement/380623)
-* [A Cheeky Trade (3)](https://retroachievements.org/achievement/379607)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431302.png">[A Cheeky Trade (3)](https://retroachievements.org/achievement/379607)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431471.png">[Politely Accepted (5)](https://retroachievements.org/achievement/381674)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431308.png">(!)[A Craggy Route (10)](https://retroachievements.org/achievement/382668)
 
