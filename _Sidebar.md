@@ -10,8 +10,8 @@
 - [Nintendo 64(DD)](Nintendo-64)
 - [Nintendo DS](Nintendo-DS)
 - [Nintendo DSi](Nintendo-DSi) (Nothing yet!)
+- [Pokémon Mini](Pokemon-Mini)
 - [Virtual Boy](Virtual-Boy) (Nothing yet!)
-- [Pokémon Mini](Pokemon-Mini) (Nothing yet!)
 
 
 ## Sega
