@@ -7,9 +7,9 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 |Set Difficulty|4/10|
 |Approximate time to master|~6 hours|
 |Minimum numbers of playthroughs needed|2 (One for normal, one for cursed)|
-|Number of missable achievements|If the number is <5, specify what achievements|
+|Number of missable achievements|<img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431306.png">[An Arid Route (10)](https://retroachievements.org/achievement/382657)<br><img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431307.png">[A Marshy Route (10)](https://retroachievements.org/achievement/382659)<br>|
 |Does difficulty affect achievements?|Yes (Cursed mode achievements)|
-|Hardest achievement of the set|[The Millenial Curse (25)](https://retroachievements.org/achievement/382144)|
+|Hardest achievement of the set|<img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431474.png">[The Millenial Curse (25)](https://retroachievements.org/achievement/382144)|
 
 # 2) Introduction
 
@@ -24,24 +24,24 @@ Your main objective is to locate the items needed to access four dungeons and cl
 It's worth noting that each of the first three dungeons each have their own missable achievements for clearing them in as few screen transitions as possible. You may save at the entrances of the dungeons, but if you have any progression (keys, locks, etc.) after you save, you will miss your achievements.
 
 You must clear the Desert Dungeon,
-* [Do Hairclips Count? (1)](https://retroachievements.org/achievement/380621)
-* [It'sss Mine to Keep! (5)](https://retroachievements.org/achievement/381672)
-* (!)[An Arid Route (10)](https://retroachievements.org/achievement/382657)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431466.png">[Do Hairclips Count? (1)](https://retroachievements.org/achievement/380621)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431467.png">[It'sss Mine to Keep! (5)](https://retroachievements.org/achievement/381672)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431306.png">(!)[An Arid Route (10)](https://retroachievements.org/achievement/382657)
 
 the Swamp Dungeon,
-* [Freshly Plundered Swag! (3)](https://retroachievements.org/achievement/381672)
-* [Eww... No Thank You (5)](https://retroachievements.org/achievement/381673)
-* (!)[A Marshy Route (10)](https://retroachievements.org/achievement/382659)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431468.png">[Freshly Plundered Swag! (3)](https://retroachievements.org/achievement/381672)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431469.png">[Eww... No Thank You (5)](https://retroachievements.org/achievement/381673)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431307.png">(!)[A Marshy Route (10)](https://retroachievements.org/achievement/382659)
 
 the Hills Dungeon,
-* [Salty Delivery (3)](https://retroachievements.org/achievement/380623)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431470.png">[Salty Delivery (3)](https://retroachievements.org/achievement/380623)
 * [A Cheeky Trade (3)](https://retroachievements.org/achievement/379607)
-* [Politely Accepted (5)](https://retroachievements.org/achievement/381674)
-* (!)[A Craggy Route (10)](https://retroachievements.org/achievement/382668)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431471.png">[Politely Accepted (5)](https://retroachievements.org/achievement/381674)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431308.png">(!)[A Craggy Route (10)](https://retroachievements.org/achievement/382668)
 
 and finally, the Dream Casino.
-* [Unwavering Anime Fan (5)](https://retroachievements.org/achievement/380624)
-* [THIS IS FOR ANIME! (10)](https://retroachievements.org/achievement/381671)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431472.png">[Unwavering Otaku (5)](https://retroachievements.org/achievement/380624)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431320.png">[THIS IS FOR ANIME! (10)](https://retroachievements.org/achievement/381671)
 
 ***
 
@@ -50,8 +50,8 @@ and finally, the Dream Casino.
 These achievements may be unlocked at any point after you obtain the necessary items. It is recommended to do these alongside the progression achievements.
 
 From the start of the game:
-* [In the Neko Time (5)](https://retroachievements.org/achievement/379603)
-* [Kowai!!! (2)](https://retroachievements.org/achievement/381675)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431295.png">[In the Neko Time (5)](https://retroachievements.org/achievement/379603)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431322.png">[Kowai!!! (2)](https://retroachievements.org/achievement/381675)
 
 After getting the sword:
 
