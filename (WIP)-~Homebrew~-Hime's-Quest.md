@@ -56,7 +56,7 @@ Chest achievements, unlocked by retrieving items from all chests in an area.
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431293.png">[Fridged Fortunes (5)](https://retroachievements.org/achievement/379605)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431294.png">[Cliffside Cache (5)](https://retroachievements.org/achievement/379606)
 
-Shop achievements, unlocked by purchasing certain items from the shops. Be sure not to purchase anything from the bottom row of the shops. Otherwise, you will need to grind.
+Shop achievements, unlocked by purchasing certain items from the shops. You will need 670 yenny to obtain all of the achievement relevant items.
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431319.png">[License to Detonate (3)](https://retroachievements.org/achievement/382176)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431317.png">[Compound Quiver (3)](https://retroachievements.org/achievement/382179)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431315.png">[Doling out Destruction (3)](https://retroachievements.org/achievement/382177)
@@ -116,7 +116,7 @@ Kleptopatra is the boss of this stage. If she stands in the middle, she'll do he
 [An Arid Route (10)](https://retroachievements.org/achievement/382657)
 _In one session, and without leaving, clear the Desert Dungeon in 17 screen transitions or less (Cursed or Normal, Reloads OK, No prior progress)_
 </pre></big>
-The ideal route for this dungeon is right, right, up, get key, down, left, left, left, left, left, get key, right, up right, up (unlock), right, rotate falcon, ledge drop, right, up (unlock), left, rotate snake, ledge drop, up.<br><br>
+The ideal route for this dungeon is right, right, up, key, down, left, left, left, left, left, key, right, up right, up (unlock), right, rotate falcon, ledge drop, right, up (unlock), left, rotate snake, ledge drop, up.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431468.png">
 
@@ -133,7 +133,11 @@ If you go to the lower right corner of the map, you'll end up in Beach Town. Go 
 _Defeat the sporeling commander Nofungus and obtain the Bishum Mushroom_
 </pre></big>
 
-After getting the boots, you can then access the swamp. When you get to the lower left corner of the map, you'll find the Swamp Dungeon.<br><br>
+After getting the boots, you can then access the swamp. When you get to the lower left corner of the map, you'll find the Swamp Dungeon.
+
+The Swamp Dungeon's main gimmick is the pipes you have to go through. The directions they take you can be changed by hitting nearby switches with your sword. The skeletons and bats here can be annoying to deal with, so it's better to run away from them if you can help it. The sporelings only shoot diagonally, so they're pretty easy to defeat and get health from if you can get close. There are mandatory keys on all three of the forks, so progression is rather linear. Be sure to hit the switches that activate the boss gate on your way (Down the second fork in the area with the bats and in the area after the portal) and once you've looped around the area the boss gate should open.
+
+Nofungus is rather easy. Stay in the left corner, dodge his spread shots, kill the sporelings that spawn from the left pipe or wander too close to you, and hit him whenever they try to punch. Keep in mind that Nofungus can't spread shot and spawn sporelings at the same time, so you're free to stand in front of the left pipe to dodge his spread shot. Defeating Nofungus will reward you with the Bishum Mushroom.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431307.png">
 
@@ -141,7 +145,7 @@ After getting the boots, you can then access the swamp. When you get to the lowe
 [A Marshy Route (10)](https://retroachievements.org/achievement/382659)
 _In one session, and without leaving, clear the Swamp Dungeon in 25 screen transitions or less (Cursed or Normal, Reloads OK, No prior progress)_
 </pre></big>
-Ideal route is up, first pipe, second pipe, chest, second pipe, switch, second pipe, up (unlock), up, left, pipe, switch, pipe, pipe, chest, pipe, right, right, switch, pipe, up, pipe, chest, pipe, down, pipe, switch, pipe, right (unlock), switch, up, switch, down, left, pipe, switch, pipe, up, pipe, up (unlock), right, get key, left, left, left, switch, down (unlock), pipe, switch, pipe, switch, pipe, down, ledge drop, pipe, right, up.
+Ideal route is up, first pipe, second pipe, chest, second pipe, switch, second pipe, up (unlock), up, left, pipe, switch, pipe, pipe, chest, pipe, right, right, switch, pipe, up, pipe, chest, pipe, down, pipe, switch, pipe, right (unlock), switch, up, switch, down, left, pipe, switch, pipe, up, pipe, up (unlock), right, key, left, left, left, down (unlock), pipe, switch, pipe, switch, pipe, down, ledge drop, pipe, right, up.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431470.png">
 
@@ -150,6 +154,8 @@ Ideal route is up, first pipe, second pipe, chest, second pipe, switch, second p
 _Obtained the Bicep Card from a mushroom powered witch_
 </pre></big>
 
+Go to the house with the purple roof next to the border between the desert and the swamp and you'll find Salty the Witch, who will exchange a Bicep Card for your freshly-obtained mushroom.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431302.png">
 
 <big><pre>
@@ -157,12 +163,15 @@ _Obtained the Bicep Card from a mushroom powered witch_
 _Obtain the Skeleton Key from a cat loving cosmic horror enthusiast_
 </pre></big>
 
+With the Bicep Card in hand, you can now access the northern part of the map. You want to reach Willem Fumble's Pig Farm Lifestyle Resort. I tend to go there by going north from Beach Town to reach the hills, going west until I get to the mountains, and looking for green grass on a downward screen transition. Once you're there, go west to the Wellbeing Barn and there you'll find a cat named Tenmaru. Interact with him and you'll pick him up as an item. Now go back to town, look for the Japanese-looking castle (Junji Ito's house) and head to the northmost room. Then you'll meet popular manga artist Junji Ito, who wants Tenmaru. Hand him over to receive the Skeleton Key needed to enter the Hills Dungeon.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431471.png">
 
 <big><pre>
 [Politely Accepted (5)](https://retroachievements.org/achievement/381674)
 _Defeat the benevolent ruler Underlord and obtain the Dream Casino Key_
 </pre></big>
+In the northeast corner of the map lies the Hills Dungeon. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431308.png">
 
@@ -170,6 +179,7 @@ _Defeat the benevolent ruler Underlord and obtain the Dream Casino Key_
 [A Craggy Route (10)](https://retroachievements.org/achievement/382668)
 _In one session, and without leaving, clear the Hills Dungeon in 36 screen transitions or less (Cursed or Normal, Reloads OK, No prior progress)_
 </pre></big>
+Ideal route is right, chest, left,
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431472.png">
 
@@ -177,7 +187,7 @@ _In one session, and without leaving, clear the Hills Dungeon in 36 screen trans
 [Unwavering Otaku (5)](https://retroachievements.org/achievement/380624)
 _Obtain the Anime Club Membership Card from a dedicated anime fan_
 </pre></big>
-If you were to enter the Dream Casino now, the Porter would stop you because you're not a big enough anime fan. First, if you haven't already, trade in the fishing rod to the fisherman and he will give you a yellowtail. With the yellowtail, go to the Animal Village in the mountains (the upper-left corner of the map) and look for the Big Cheese's house. Talk to the Big Cheese and he will offer you a TV for a yellowtail. Turn it in and head back to New Crunchy City. Now go to your house, enter the room on the left, and pet the cat. This will give you an anime DVD if it took you this long to pet the cat. Shame on you. Now head back to the library and talk to the guy next to the TV to claim your membership card.<br><br>
+If you were to enter the Dream Casino now, the Porter would stop you because you're not a big enough anime fan. First, if you haven't already, trade in the fishing rod to the fisherman at the desert entrance to the hills and he will give you a yellowtail. With the yellowtail, go to the Animal Village in the mountains (the upper-left corner of the map) and look for the Big Cheese's house. Talk to the Big Cheese and he will offer you a TV for a yellowtail. Turn it in and head back to New Crunchy City. Now go to your house, enter the room on the left, and pet the cat. This will give you an anime DVD if it took you this long to pet the cat. Now head back to the library and talk to the guy next to the TV to claim your membership card.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431320.png">
 
@@ -223,7 +233,7 @@ _Open all treasure chests found in the Swamp and the Swamp Dungeon_
 </pre></big>
 * You will need to remove the glitches by hitting the switches first. You can get to them from the Hills train station and the Swamp-NCC border. (Office Key)
 * 3 mandatory key chests in the Swamp Dungeon
-* 2 chests behind a bombable rock in the Swamp Dungeon
+* 2 chests behind a bombable rock in the Swamp Dungeon<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431293.png">
 
@@ -239,6 +249,7 @@ _Open all treasure chests found in the Mountains_
 _Open all treasure chests found in the Hills and the Hills Dungeon_
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431319.png">
+* 4 mandatory key chests in the Hills Dungeon<br><br>
 
 <big><pre>
 [License to Detonate (3)](https://retroachievements.org/achievement/382176)
@@ -260,6 +271,7 @@ This item can be purchased from the Beach Town general store for 50 yenny. You w
 [Doling out Destruction (3)](https://retroachievements.org/achievement/382177)
 _Expand your capacity for destruction and buy the Bomb Bag_
 </pre></big>
+This item can be purchased from the Animal Village Cafe and Store for 50 yenny. You will need the bomb license for this (see License to Detonate)<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431309.png">
 
@@ -267,6 +279,7 @@ _Expand your capacity for destruction and buy the Bomb Bag_
 [In this Economy?! (5)](https://retroachievements.org/achievement/382180)
 _Bust your budget and buy the Boomerang_
 </pre></big>
+This item can be purchased from the Animal Village Cafe and Store for an outrageous 400 yenny.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431316.png">
 
@@ -282,7 +295,7 @@ In the desert, right and up from the mall, you'll find a shrine, whose maiden wi
 [Chiptune Devotee (5)](https://retroachievements.org/achievement/382181)
 _Recieve the CD Player from a chiptune prodigy_
 </pre></big>
-After getting the Office Key (see Putrid Prizes) go to NCC and enter the house right outside of the forest. The guy at the entrance will give you the CD player for the achievement.
+After getting the Office Key (see Putrid Prizes) go to NCC and enter the house right outside of the forest. The guy at the entrance will give you the CD player for the achievement.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431473.png">
 
@@ -306,7 +319,7 @@ You should get this achievement naturally as you explore the map. Once you've fi
 [Ace of Hearts (5)](https://retroachievements.org/achievement/382110)
 _Obtained all hearts and max out Hime's Health_
 </pre></big>
-You can find eight of the ten health upgrades throughout the game's chests. There's also one health upgrade in both Eunice & Co. and the Animal Village shop for 40 yenny each.<br><br>
+You can find eight of the ten health upgrades throughout the game's chests. There's also one health upgrade in both Eunice & Co. and the Animal Village Cafe and Store for 40 yenny each.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431312.png">
 
@@ -360,7 +373,9 @@ In the Desert Dungeon, the only real threat is the right key room because there'
 _Clear the Swamp Dungeon on Cursed Mode_
 </pre></big>
 
-My Swamp Dungeon setup is pretty normal, buy the fishing rod, talk to the Porter, trade in the disk, go to the swamp, talk to the Porter again, go to the dungeon.<br><br>
+My Swamp Dungeon setup is pretty normal, buy the fishing rod, talk to the Porter, trade in the disk, go to the swamp, talk to the Porter again, go to the dungeon. I collect the 20 yenny chest down from the Desert Dungeon so I'll have money for something later.<br>
+The bats and skeletons in the Swamp Dungeon were still pretty tricky for me, but there's still plenty of sporelings to grind for health.<br>
+Believe it or not, Nofungus has actually cost me a couple of runs. Probably just because I forgot how to fight them properly. They should not be an issue.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431299.png">
 
@@ -368,6 +383,8 @@ My Swamp Dungeon setup is pretty normal, buy the fishing rod, talk to the Porter
 [The Curse of the Foothills (10)](https://retroachievements.org/achievement/382115)
 _Clear the Hills Dungeon on Cursed Mode_
 </pre></big>
+
+I tend to just do one big errand run in New Crunchy City. Talk to Salty, go to Beach Town, go north, trade with the fisherman, talk to the Porter in the hills, go to the mountains, find Tenmaru, trade with the Big Cheese, go to the mountains train station, go to New Crunchy, go home and pet the cat, go to the library and get the card, go to Junji Ito's house and get the skeleton key.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431474.png">
 
