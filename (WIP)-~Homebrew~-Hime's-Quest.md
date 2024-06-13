@@ -171,7 +171,9 @@ With the Bicep Card in hand, you can now access the northern part of the map. Yo
 [Politely Accepted (5)](https://retroachievements.org/achievement/381674)
 _Defeat the benevolent ruler Underlord and obtain the Dream Casino Key_
 </pre></big>
-In the northeast corner of the map lies the Hills Dungeon. 
+In the northeast corner of the map lies the Hills Dungeon. Head around the dungeon collecting the four keys you need to unlock the stone puzzle at the end. The solution to the stone puzzle at the end is laid out by signs strewn throughout the dungeon, and it is up down right left. This will cause the boss gate to open.
+
+The Underlord has a rather annoying attack where he unpredictably moves to the middle and starts spinning his sword around the arena. <br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431308.png">
 
@@ -179,7 +181,7 @@ In the northeast corner of the map lies the Hills Dungeon.
 [A Craggy Route (10)](https://retroachievements.org/achievement/382668)
 _In one session, and without leaving, clear the Hills Dungeon in 36 screen transitions or less (Cursed or Normal, Reloads OK, No prior progress)_
 </pre></big>
-Ideal route is right, chest, left,
+Ideal route is right, chest, left, left, left, down, key, up, up right, stairs, right, stairs, right, up right, chest, up left, down left, ledge drop, chest, down, left, left, up right, stairs, right, stairs, right, up left, up, stairs, down, up left, stairs, down, chest, up, stairs, down, stone puzzle, up<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431472.png">
 
@@ -249,7 +251,7 @@ _Open all treasure chests found in the Mountains_
 _Open all treasure chests found in the Hills and the Hills Dungeon_
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431319.png">
-* 4 mandatory key chests in the Hills Dungeon<br><br>
+* 3 mandatory key chests in the Hills Dungeon<br><br>
 
 <big><pre>
 [License to Detonate (3)](https://retroachievements.org/achievement/382176)
