@@ -3,6 +3,8 @@
 ![Boxart](https://media.retroachievements.org/Images/057643.png)
 
 # 1) Quick Info
+![Game Badge](https://media.retroachievements.org/Images/057628.png)
+
 |Info|Answer|
 |:--|:--|
 |Developer|shiyouganai|
@@ -11,8 +13,6 @@
 |Number of achievements|7|
 |Total Score|7 (regardless of normal or RetroPoints, all achievements are worth 1)|
 |Hardest achievement of the set|Button Masher|
-
-![Game Badge](https://media.retroachievements.org/Images/057628.png)
 
 This is the first Mini guide I will be doing. A Mini guide is like a full guide but with much less info due to the game being very/too easy/simple/etc. to provide specific details.
 
