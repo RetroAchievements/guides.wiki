@@ -13,7 +13,7 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 
 # 2) Introduction
 
-In this section, you can give a short synopsis about the game, your feelings about the set, as well as placing credits to the achievement set makers if you so desire.
+Hime's Quest is an Action RPG developed for the Crunchyroll video streaming service. It is themed around Crunchyroll's virtual YouTuber, Crunchyroll-Hime. A mysterious dark force has trashed Hime's anime club's setup and caused strange changes to her world, and it's up to you to find who's responsible and put a stop to them.
 
 # 3) Roadmap
 
@@ -49,7 +49,7 @@ and finally, the Dream Casino.
 
 These achievements may be unlocked at any point after you obtain the necessary items. It is recommended to do these alongside the progression achievements. 
 
-Chest achievements, unlocked by retrieving items from all chests in an area
+Chest achievements, unlocked by retrieving items from all chests in an area.
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431290.png">[Arboreal Abundance (5)](https://retroachievements.org/achievement/380250)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431291.png">[Wasteland Wealth (5)](https://retroachievements.org/achievement/379604)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431292.png">[Putrid Prizes (5)](https://retroachievements.org/achievement/380249)
@@ -62,17 +62,17 @@ Shop achievements, unlocked by purchasing certain items from the shops. Be sure 
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431315.png">[Doling out Destruction (3)](https://retroachievements.org/achievement/382177)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431309.png">[In this Economy?! (5)](https://retroachievements.org/achievement/382180)
 
-Other Item achievements, unlocked by obtaining items by any other means
+Other Item achievements, unlocked by obtaining items by any other means.
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431316.png">[Archery Accouterments (3)](https://retroachievements.org/achievement/382178)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431310.png">[Chiptune Devotee (5)](https://retroachievements.org/achievement/382181)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431473.png">[Hopelessly Hexed (5)](https://retroachievements.org/achievement/382182)
 
-Completion achievements, unlocked by completions of certain long-term goals
+Completion achievements, unlocked by completions of certain long-term goals.
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431297.png">[Chibi Cartographer (5)](https://retroachievements.org/achievement/382109)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431313.png">[Ace of Hearts (5)](https://retroachievements.org/achievement/382110)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431312.png">[All Aboard! (3)](https://retroachievements.org/achievement/382111)
 
-And finally, miscellaneous achievements, which do not follow any of the above guidelines
+And finally, miscellaneous achievements, which do not follow any of the above guidelines.
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431295.png">[In the Neko Time (5)](https://retroachievements.org/achievement/379603)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431322.png">[Kowai!!! (2)](https://retroachievements.org/achievement/381675)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431321.png">[Debt Collector (3)](https://retroachievements.org/achievement/382116)
@@ -267,6 +267,7 @@ _Recieve the CD Player from a chiptune prodigy_
 [Hopelessly Hexed (5)](https://retroachievements.org/achievement/382182)
 _Find the Cursed Amulet by applying your classic cheat code knowledge in the Hills_
 </pre></big>
+In the area of the Hills Dungeon with the stone puzzle, input the Konami Code (Up Up Down Down Left Right Left Right) to acquire the cursed amulet.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431297.png">
 
@@ -274,6 +275,7 @@ _Find the Cursed Amulet by applying your classic cheat code knowledge in the Hil
 [Chibi Cartographer (5)](https://retroachievements.org/achievement/382109)
 _Explored the entire map and revealed all map tiles_
 </pre></big>
+You should get this achievement naturally as you explore the map. Once you've filled out every space of the map, you'll have the achievement.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431313.png">
 
@@ -326,9 +328,9 @@ Go to your house, go through the doorway under the stairs, and go through the st
 _Clear the Desert Dungeon on Cursed Mode_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431298.png">
 The first thing I do is activate the city train station. After that, I go to the gamer house, get the money, and buy the packed lunch to trade in for the bow. Then, I go to the shrine to get the bow and bolt for the Desert Dungeon. I only fight enemies if they either are in my way or I'm missing health. I don't bother with skeletons.<br>
-In the Desert Dungeon, the only real threat is the right key room because there's a mandatory skeleton, but I've only lost one run to the Desert Dungeon. I go collect the 20 yenny chest guarded by slimes and do the dungeon as normal.
+In the Desert Dungeon, the only real threat is the right key room because there's a mandatory skeleton, but I've only lost one run to the Desert Dungeon. I go collect the 20 yenny chest guarded by slimes and do the dungeon as normal.<br><br>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431298.png">
 
 <big><pre>
 [The Quagmire Curse (10)](https://retroachievements.org/achievement/382113)
