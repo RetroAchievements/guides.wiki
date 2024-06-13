@@ -133,7 +133,6 @@ If you go to the lower right corner of the map, you'll end up in Beach Town. Go 
 _Defeat the sporeling commander Nofungus and obtain the Bishum Mushroom_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431470.png">
 After getting the boots, you can then access the swamp. When you get to the lower left corner of the map, you'll find the Swamp Dungeon.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431307.png">
@@ -142,6 +141,8 @@ After getting the boots, you can then access the swamp. When you get to the lowe
 [A Marshy Route (10)](https://retroachievements.org/achievement/382659)
 _In one session, and without leaving, clear the Swamp Dungeon in 25 screen transitions or less (Cursed or Normal, Reloads OK, No prior progress)_
 </pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431470.png">
 
 <big><pre>
 [Salty Delivery! (3)](https://retroachievements.org/achievement/380623)
@@ -183,7 +184,8 @@ If you were to enter the Dream Casino now, the Porter would stop you because you
 [THIS IS FOR ANIME! (10)](https://retroachievements.org/achievement/381671)
 _Save the world, technology, and anime by defeating the Y2K Bug!_
 </pre></big>
-Now that you like anime, it's time to go beat up a piece of computer history.<br>
+Now that you like anime, it's time to go beat up a piece of computer history. The Dream Casino can be found to the right of Salty's place up the staircase. When you enter, you will need to show the Porter your membership card. Then, he will let you enter the casino proper. There, you must fight all previous bosses to unblock the way to the final boss. You can refill health between fights, so it shouldn't be too hard.<br><br>
+
 ## Step 2: Optional Achievements | **Total points: 75**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431290.png">
