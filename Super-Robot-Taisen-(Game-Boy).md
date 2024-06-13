@@ -6,7 +6,6 @@
 |Approximate time to master|15 hours|
 |Minimum numbers of playthroughs needed|1|
 |Number of missable achievements|40|
-|Does difficulty affect achievements?|Not applicable|
 
 # 2) Introduction
 
