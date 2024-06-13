@@ -7,7 +7,6 @@
 |Minimum numbers of playthroughs needed|1|
 |Number of missable achievements|40|
 |Does difficulty affect achievements?|Not applicable|
-|Hardest achievement of the set|Achievement name here|
 
 # 2) Introduction
 
