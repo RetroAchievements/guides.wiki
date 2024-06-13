@@ -52,16 +52,26 @@ These achievements may be unlocked at any point after you obtain the necessary i
 Chest achievements, unlocked by retrieving items from all chests in an area
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431290.png">[Arboreal Abundance (5)](https://retroachievements.org/achievement/380250)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431291.png">[Wasteland Wealth (5)](https://retroachievements.org/achievement/379604)
-* <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431292.png">[Putrid Prizes (5)](https://retroachievements.org/achievement/380249)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431292.png">[Putrid Prizes (5)](https://retroachievements.org/achievement/380249)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431293.png">[Fridged Fortunes (5)](https://retroachievements.org/achievement/379605)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431294.png">[Cliffside Cache (5)](https://retroachievements.org/achievement/379606)
+
 Shop achievements, unlocked by purchasing certain items from the shops. Be sure not to purchase anything from the bottom row of the shops. Otherwise, you will need to grind.
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431319.png">[License to Detonate (3)](https://retroachievements.org/achievement/382176)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431317.png">[Compound Quiver (3)](https://retroachievements.org/achievement/382179)
-Gift achievements, unlocked by trading with certain NPCs throughout the world
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431315.png">[Doling out Destruction (3)](https://retroachievements.org/achievement/382177)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431309.png">[In this Economy?! (5)](https://retroachievements.org/achievement/382180)
+
+Other Item achievements, unlocked by obtaining items by any other means
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431316.png">[Archery Accouterments (3)](https://retroachievements.org/achievement/382178)
-Completion achievements, unlocked by major completions of certain long-term goals
-* <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431313.png">[Ace of Hearts (5)](https://retroachievements.org/achievement/382110)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431310.png">[Chiptune Devotee (5)](https://retroachievements.org/achievement/382181)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431473.png">[Hopelessly Hexed (5)](https://retroachievements.org/achievement/382182)
+
+Completion achievements, unlocked by completions of certain long-term goals
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431297.png">[Chibi Cartographer (5)](https://retroachievements.org/achievement/382109)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431313.png">[Ace of Hearts (5)](https://retroachievements.org/achievement/382110)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431312.png">[All Aboard! (3)](https://retroachievements.org/achievement/382111)
+
 And finally, miscellaneous achievements, which do not follow any of the above guidelines
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431295.png">[In the Neko Time (5)](https://retroachievements.org/achievement/379603)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431322.png">[Kowai!!! (2)](https://retroachievements.org/achievement/381675)
@@ -73,11 +83,11 @@ And finally, miscellaneous achievements, which do not follow any of the above gu
 
 Upon beating the game with the cursed amulet in hand, Curse Mode will unlock. In Curse Mode, all kitsune statues and health upgrades are removed, making health much more valuable and forcing you to beat the game in one sitting. Dying will force you to go back to the start. Finally, once you enter the Dream Casino, an NPC blocks your way out, forcing you to clear the entire boss rush on 4 health.
 
-* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431301.png">[The Landlord's Curse (5)](https://retroachievements.org/achievement/382117)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431296.png">[The Curse of the Badlands (5)](https://retroachievements.org/achievement/382112)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431298.png">[The Quagmire Curse (10)](https://retroachievements.org/achievement/382113)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431299.png">[The Curse of the Foothills (10)](https://retroachievements.org/achievement/382115)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431474.png">[The Millenial Curse (25)](https://retroachievements.org/achievement/382144)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431301.png">[The Landlord's Curse (5)](https://retroachievements.org/achievement/382117)
 
 # 4) Walkthrough
 
@@ -114,13 +124,48 @@ The ideal route for this dungeon is right, right, up, get key, down, left, left,
 [Freshly Plundered Swag! (3)](https://retroachievements.org/achievement/380622)
 _Obtained the Winged Boots from an elderly retro gaming collector_
 </pre></big>
-If you go to the lower right corner of the map, you'll end up in Beach Town. Go to the straw hut in this area and you'll find an old man looking for a legendary game disk. Give him yours and he will trade you some winged boots.
+If you go to the lower right corner of the map, you'll end up in Beach Town. Go to the straw hut in this area and you'll find an old man looking for a legendary game disk. Give him yours and he will trade you some winged boots.<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431469.png">
+
+<big><pre>
+[Eww... No Thank You (5)](https://retroachievements.org/achievement/381673)
+_Defeat the sporeling commander Nofungus and obtain the Bishum Mushroom_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431470.png">
+
+<big><pre>
+[Salty Delivery! (3)](https://retroachievements.org/achievement/380623)
+_Obtained the Bicep Card from a mushroom powered witch_
+</pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431302.png">
 
 <big><pre>
 [A Cheeky Trade! (3)](https://retroachievements.org/achievement/379607)
 _Obtain the Skeleton Key from a cat loving cosmic horror enthusiast_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431471.png">
+
+<big><pre>
+[Politely Accepted (5)](https://retroachievements.org/achievement/381674)
+_Defeat the benevolent ruler Underlord and obtain the Dream Casino Key_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431472.png">
+
+<big><pre>
+[Unwavering Otaku (5)](https://retroachievements.org/achievement/380624)
+_Obtain the Anime Club Membership Card from a dedicated anime fan_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431320.png">
+
+<big><pre>
+[THIS IS FOR ANIME! (10)](https://retroachievements.org/achievement/381671)
+_Save the world, technology, and anime by defeating the Y2K Bug!_
 </pre></big>
 
 ## Step 2: Optional Achievements | **Total points: 75**
@@ -148,8 +193,8 @@ _Open all treasure chests found in the Desert and the Desert Dungeon_
 * Down and to the right from the Dream Casino. (20 yenny)
 * In the Desert Dungeon, all the way to the right from where you start, guarded by bats and a skeleton (20 yenny)
 * In the Desert Dungeon, in the upper left of the room before the left key room, guarded by slimes (20 yenny)
-* The cave north of Beach Town behind a bombable rock (Health upgrade)<br><br>
-* Drop down the second hole blocking entrance to the Hills (Health upgrade)
+* The cave north of Beach Town behind a bombable rock (Health upgrade)
+* Drop down the second hole blocking entrance to the Hills (Health upgrade)<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431292.png">
 
@@ -165,15 +210,88 @@ _Open all treasure chests found in the Swamp and the Swamp Dungeon_
 _Open all treasure chests found in the Mountains_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431295.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431294.png">
 
 <big><pre>
 [Cliffside Cache (5)](https://retroachievements.org/achievement/379606)
 _Open all treasure chests found in the Hills and the Hills Dungeon_
-</pre></big>
-## Step 3: Curse Mode | **Total points: 55**
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431301.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431319.png">
+
+<big><pre>
+[License to Detonate (3)](https://retroachievements.org/achievement/382176)
+_Get your demolition certification and buy the Bomb License_
+</pre></big>
+This item can be purchased from the Beach Town general store for 50 yenny.<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431317.png">
+
+<big><pre>
+[Compound Quiver (3)](https://retroachievements.org/achievement/382179)
+_Expand your capacity for archery and buy the Arrow Bag_
+</pre></big>
+This item can be purchased from the Beach Town general store for 50 yenny.<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431315.png">
+
+<big><pre>
+[Doling out Destruction (3)](https://retroachievements.org/achievement/382177)
+_Expand your capacity for destruction and buy the Bomb Bag_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431309.png">
+
+<big><pre>
+[In this Economy?! (5)](https://retroachievements.org/achievement/382180)
+_Bust your budget and buy the Boomerang_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431316.png">
+
+<big><pre>
+[Archery Accouterments (3)](https://retroachievements.org/achievement/382178)
+_Trade a tastey snack for the Bow_
+</pre></big>
+In the desert, right and up from the mall, you'll find a Shinto shrine, whose maiden will trade you a bow for onigiri. You can find the onigiri at Eunice & Co for 20 yenny.<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431310.png">
+
+<big><pre>
+[Chiptune Devotee (5)](https://retroachievements.org/achievement/382181)
+_Recieve the CD Player from a chiptune prodigy_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431473.png">
+
+<big><pre>
+[Hopelessly Hexed (5)](https://retroachievements.org/achievement/382182)
+_Find the Cursed Amulet by applying your classic cheat code knowledge in the Hills_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431297.png">
+
+<big><pre>
+[Chibi Cartographer (5)](https://retroachievements.org/achievement/382109)
+_Explored the entire map and revealed all map tiles_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431313.png">
+
+<big><pre>
+[Ace of Hearts (5)](https://retroachievements.org/achievement/382110)
+_Obtained all hearts and max out Hime's Health_
+</pre></big>
+You can find eight of the ten health upgrades throughout the game's chests. There's also one health upgrade in both Eunice & Co. and the Animal Village shop for 40 yenny each.<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431312.png">
+
+<big><pre>
+[All Aboard! (3)](https://retroachievements.org/achievement/382111)
+_Visit and activate all Train Stations_
+</pre></big>
+Train stations can be found throughout the world, one for each major location. Simply find them and activate them all.<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431295.png">
 
 <big><pre>
 [In the Neko Time (5)](https://retroachievements.org/achievement/379603)
@@ -197,44 +315,9 @@ _Defeat Gorgo and receive your overdue rent!_
 </pre></big>
 Go to your house, go through the doorway under the stairs, and go through the staircase on the right to access a hidden mini dungeon. Do the simple block puzzles and beat the enemies and you'll eventually come across Gorgo. Gorgo's pretty easy, just deflect his speech bubbles back at him with your sword. Upon beating him, you'll get 120 yenny for your troubles.<br><br>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431316.png">
-
-<big><pre>
-[Archery Accouterments (3)](https://retroachievements.org/achievement/382178)
-_Trade a tastey snack for the Bow_
 </pre></big>
-In the desert, right and up from the mall, you'll find a Shinto shrine, whose maiden will trade you a bow for onigiri. You can find the onigiri at Eunice & Co for 20 yenny.<br><br>
+## Step 3: Curse Mode | **Total points: 55**
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431319.png">
-
-<big><pre>
-[License to Detonate (3)](https://retroachievements.org/achievement/382176)
-_Get your demolition certification and buy the Bomb License_
-</pre></big>
-This item can be purchased from the Beach Town general store for 50 yenny.<br><br>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431317.png">
-
-<big><pre>
-[Compound Quiver (3)](https://retroachievements.org/achievement/382179)
-_Expand your capacity for archery and buy the Arrow Bag_
-</pre></big>
-This item can be purchased from the Beach Town general store for 50 yenny.<br><br>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431313.png">
-
-<big><pre>
-[Ace of Hearts (5)](https://retroachievements.org/achievement/382110)
-_Obtained all hearts and max out Hime's Health_
-</pre></big>
-You can find eight of the ten health upgrades throughout the game's chests. There's also one health upgrade in both Eunice & Co. and the Animal Village shop for 40 yenny each.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431294.png">
-
-<big><pre>
-[The Landlord's Curse (5)](https://retroachievements.org/achievement/382117)
-_Clear Gorgo's Basement on Cursed Mode_
-</pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431296.png">
 
@@ -244,6 +327,8 @@ _Clear the Desert Dungeon on Cursed Mode_
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431298.png">
+The first thing I do is activate the city train station. After that, I go to the gamer house, get the money, and buy the packed lunch to trade in for the bow. Then, I go to the shrine to get the bow and bolt for the Desert Dungeon. I only fight enemies if they either are in my way or I'm missing health. I don't bother with skeletons.<br>
+In the Desert Dungeon, the only real threat is the right key room because there's a mandatory skeleton, but I've only lost one run to the Desert Dungeon. I go collect the 20 yenny chest guarded by slimes and do the dungeon as normal.
 
 <big><pre>
 [The Quagmire Curse (10)](https://retroachievements.org/achievement/382113)
@@ -263,3 +348,14 @@ _Clear the Hills Dungeon on Cursed Mode_
 [The Millenial Curse (25)](https://retroachievements.org/achievement/382114)
 _Clear the Dream Casino on Cursed Mode_
 </pre></big>
+With the Hills Dungeon complete, I refill any health I lost with the demons in the final key area. I then leave the dungeon and book it for the train station. I head off for Beach Town to refill my arrows, and then it's off to the swamp train station for my final challenge.<br>
+The Dream Casino is easily the most dangerous part of the run. Four bosses in a row, at least one of which has to be done no damage, is obviously a huge threat. I go for Underlord first because he's the hardest, then Kleptopatra, then Nofungus. 
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431301.png">
+
+<big><pre>
+[The Landlord's Curse (5)](https://retroachievements.org/achievement/382117)
+_Clear Gorgo's Basement on Cursed Mode_
+</pre></big>
+oh and this guy's here too for some reason<br>
+Gorgo is no different in Curse Mode than he is in Normal Mode. Just fight him one run and forget about him. You won't need his money anyway.
