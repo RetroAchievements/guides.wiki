@@ -2,11 +2,6 @@ List of WIP Guides (Alphabetical, ordered by console)
 
 ## Nintendo
 
-### Game Boy
-|Game|Guide/Status|RA Page|
-|:--|:--|:--|
-|Super Robot Taisen|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Super-Robot-Taisen-(Game-Boy))|[7262](https://retroachievements.org/game/7262)
-
 ### Game Boy Color
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
