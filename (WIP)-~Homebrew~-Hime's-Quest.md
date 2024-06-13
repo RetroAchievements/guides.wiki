@@ -47,13 +47,17 @@ and finally, the Dream Casino.
 
 [**Step 2: Optional Achievements**](#step-2-optional-achievements--total-points-75)
 
-These achievements may be unlocked at any point after you obtain the necessary items. It is recommended to do these alongside the progression achievements.
+These achievements may be unlocked at any point after you obtain the necessary items. It is recommended to do these alongside the progression achievements. Be sure not to purchase anything from the bottom row of the shops. Otherwise, you will need to grind.
 
 From the start of the game:
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431295.png">[In the Neko Time (5)](https://retroachievements.org/achievement/379603)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431322.png">[Kowai!!! (2)](https://retroachievements.org/achievement/381675)
 
 After getting the sword:
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431321.png">[Debt Collector (3)](https://retroachievements.org/achievement/382116)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431316.png">[Archery Accouterments (3)](https://retroachievements.org/achievement/382178)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431319.png">[License to Detonate (3)](https://retroachievements.org/achievement/382176)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431317.png">[Compound Quiver (3)](https://retroachievements.org/achievement/382179)
 
 ***
 
@@ -71,7 +75,7 @@ Dummy step. Remove if unnecessary.
 [Do Hairclips Count? (1)](https://retroachievements.org/achievement/380621)
 _Obtain the Sword from a mysterious stranger from another land_
 </pre></big>
-Go east from your starting point until you come across the forest. Progress through the forest until you find a person calling for help. This is Alma, and they will give you your sword.
+Go east from the library until you come across the forest. Progress through the forest until you find a person calling for help. This is Alma, and they will give you a sword.
 
 ## Step 2: Optional Achievements | **Total points: 75**
 
@@ -97,7 +101,41 @@ Go to Junji Ito's house, go to the room on the left, and try to use the light sw
 [Debt Collector (3)](https://retroachievements.org/achievement/382116)
 _Defeat Gorgo and receive your overdue rent!_
 </pre></big>
-Go to your house, go through the doorway under the stairs, and go through the staircase on the right to access a hidden mini dungeon. Do the simple block puzzles and beat the enemies and you'll eventually come across Gorgo. Gorgo's pretty easy, just deflect his speech bubbles back at him with your sword. Upon beating him, you'll get 120 yenny for your troubles.
+Go to your house, go through the doorway under the stairs, and go through the staircase on the right to access a hidden mini dungeon. Do the simple block puzzles and beat the enemies and you'll eventually come across Gorgo. Gorgo's pretty easy, just deflect his speech bubbles back at him with your sword. Upon beating him, you'll get 120 yenny for your troubles.<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431316.png">
+
+<big><pre>
+[Archery Accouterments (3)](https://retroachievements.org/achievement/382178)
+_Trade a tastey snack for the Bow_
+</pre></big>
+In the desert, right and up from the mall, you'll find a Shinto shrine, whose maiden will trade you a bow for onigiri. You can find the onigiri at Eunice & Co for 20 yenny.<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431319.png">
+
+<big><pre>
+[License to Detonate (3)](https://retroachievements.org/achievement/382176)
+_Get your demolition certification and buy the Bomb License_
+</pre></big>
+This item can be purchased from the Beach Town general store for 50 yenny.<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431317.png">
+
+<big><pre>
+[Compound Quiver (3)](https://retroachievements.org/achievement/382179)
+_Expand your capacity for archery and buy the Arrow Bag_
+</pre></big>
+This item can be purchased from the Beach Town general store for 50 yenny.<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431291.png">
+
+<big><pre>
+[Wasteland Wealth (5)](https://retroachievements.org/achievement/379604)
+_Open all treasure chests found in the Desert and the Desert Dungeon_
+</pre></big>
+
+* Up and to the left from Beach Town. (20 yenny)
+* Down and to the right from the Dream Casino. (20 yenny)<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431290.png">
 
@@ -105,8 +143,9 @@ Go to your house, go through the doorway under the stairs, and go through the st
 [Arboreal Abundance (5)](https://retroachievements.org/achievement/380250)
 _Open all treasure chests found in New Crunchy City and the Forest_
 </pre></big>
-* In the gamer house to the left of the coffee shop (20 yenny)
-* The end of Gorgo's basement (20 yenny)<br><br>
+* In the gamer house to the left of Eunice & Co. (20 yenny)
+* The end of Gorgo's basement (20 yenny)
+* The lower right corner of the mall (20 yenny)<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431313.png">
 
@@ -114,6 +153,7 @@ _Open all treasure chests found in New Crunchy City and the Forest_
 [Ace of Hearts (5)](https://retroachievements.org/achievement/382110)
 _Obtained all hearts and max out Hime's Health_
 </pre></big>
+You can find seven of the ten health upgrades throughout the game's chests. There's also one health upgrade in each shop for 40 yenny each.
 
 ## Step 3: Cursed Mode | **Total points: 55**
 
