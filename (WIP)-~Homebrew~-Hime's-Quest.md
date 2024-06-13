@@ -47,25 +47,25 @@ and finally, the Dream Casino.
 
 [**Step 2: Optional Achievements**](#step-2-optional-achievements--total-points-75)
 
-These achievements may be unlocked at any point after you obtain the necessary items. It is recommended to do these alongside the progression achievements. Be sure not to purchase anything from the bottom row of the shops. Otherwise, you will need to grind.
+These achievements may be unlocked at any point after you obtain the necessary items. It is recommended to do these alongside the progression achievements. 
 
-From the start of the game:
-* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431295.png">[In the Neko Time (5)](https://retroachievements.org/achievement/379603)
-* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431322.png">[Kowai!!! (2)](https://retroachievements.org/achievement/381675)
-
-After getting the sword:
-* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431321.png">[Debt Collector (3)](https://retroachievements.org/achievement/382116)
-* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431316.png">[Archery Accouterments (3)](https://retroachievements.org/achievement/382178)
+Chest achievements, unlocked by retrieving items from all chests in an area
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431290.png">[Arboreal Abundance (5)](https://retroachievements.org/achievement/380250)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431291.png">[Wasteland Wealth (5)](https://retroachievements.org/achievement/379604)
+* <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431292.png">[Putrid Prizes (5)](https://retroachievements.org/achievement/380249)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431293.png">[Fridged Fortunes (5)](https://retroachievements.org/achievement/379605)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431294.png">[Cliffside Cache (5)](https://retroachievements.org/achievement/379606)
+Shop achievements, unlocked by purchasing certain items from the shops. Be sure not to purchase anything from the bottom row of the shops. Otherwise, you will need to grind.
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431319.png">[License to Detonate (3)](https://retroachievements.org/achievement/382176)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431317.png">[Compound Quiver (3)](https://retroachievements.org/achievement/382179)
-
-After getting the winged boots and bombs:
-* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431291.png">[Arboreal Abundance (5)](https://retroachievements.org/achievement/380250)
-* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431313.png">[Wasteland Wealth (5)](https://retroachievements.org/achievement/379604)
-
-After getting the bicep card:
-
-After getting the skeleton key:
+Gift achievements, unlocked by trading with certain NPCs throughout the world
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431316.png">[Archery Accouterments (3)](https://retroachievements.org/achievement/382178)
+Completion achievements, unlocked by major completions of certain long-term goals
+* <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431313.png">[Ace of Hearts (5)](https://retroachievements.org/achievement/382110)
+And finally, miscellaneous achievements, which do not follow any of the above guidelines
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431295.png">[In the Neko Time (5)](https://retroachievements.org/achievement/379603)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431322.png">[Kowai!!! (2)](https://retroachievements.org/achievement/381675)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431321.png">[Debt Collector (3)](https://retroachievements.org/achievement/382116)
 
 ***
 
@@ -114,11 +114,66 @@ The ideal route for this dungeon is right, right, up, get key, down, left, left,
 [Freshly Plundered Swag! (3)](https://retroachievements.org/achievement/380622)
 _Obtained the Winged Boots from an elderly retro gaming collector_
 </pre></big>
-If you go to the lower right corner of the map, you'll end up in Beach Town. Go to the straw hut in this area and you'll find an old man looking for a legendary game disk. Give him yours and he will trade you some winged boots. 
+If you go to the lower right corner of the map, you'll end up in Beach Town. Go to the straw hut in this area and you'll find an old man looking for a legendary game disk. Give him yours and he will trade you some winged boots.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431302.png">
+
+<big><pre>
+[A Cheeky Trade! (3)](https://retroachievements.org/achievement/379607)
+_Obtain the Skeleton Key from a cat loving cosmic horror enthusiast_
+</pre></big>
 
 ## Step 2: Optional Achievements | **Total points: 75**
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431290.png">
+
+<big><pre>
+[Arboreal Abundance (5)](https://retroachievements.org/achievement/380250)
+_Open all treasure chests found in New Crunchy City and the Forest_
+</pre></big>
+
+* In the gamer house to the left of Eunice & Co. (20 yenny)
+* The end of Gorgo's basement (20 yenny)
+* The lower right corner of the mall (20 yenny)
+* The hidden area behind the train station (Health upgrade)<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431291.png">
+
+<big><pre>
+[Wasteland Wealth (5)](https://retroachievements.org/achievement/379604)
+_Open all treasure chests found in the Desert and the Desert Dungeon_
+</pre></big>
+
+* Up and to the left from Beach Town. (20 yenny)
+* Down and to the right from the Dream Casino. (20 yenny)
+* In the Desert Dungeon, all the way to the right from where you start, guarded by bats and a skeleton (20 yenny)
+* In the Desert Dungeon, in the upper left of the room before the left key room, guarded by slimes (20 yenny)
+* The cave north of Beach Town behind a bombable rock (Health upgrade)<br><br>
+* Drop down the second hole blocking entrance to the Hills (Health upgrade)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431292.png">
+
+<big><pre>
+[Putrid Prizes (5)](https://retroachievements.org/achievement/380249)
+_Open all treasure chests found in the Swamp and the Swamp Dungeon_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431293.png">
+
+<big><pre>
+[Fridged Fortunes (5)](https://retroachievements.org/achievement/379605)
+_Open all treasure chests found in the Mountains_
+</pre></big>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431295.png">
+
+<big><pre>
+[Cliffside Cache (5)](https://retroachievements.org/achievement/379606)
+_Open all treasure chests found in the Hills and the Hills Dungeon_
+</pre></big>
+## Step 3: Curse Mode | **Total points: 55**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431301.png">
 
 <big><pre>
 [In the Neko Time (5)](https://retroachievements.org/achievement/379603)
@@ -166,40 +221,15 @@ _Expand your capacity for archery and buy the Arrow Bag_
 </pre></big>
 This item can be purchased from the Beach Town general store for 50 yenny.<br><br>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431291.png">
-
-<big><pre>
-[Arboreal Abundance (5)](https://retroachievements.org/achievement/380250)
-_Open all treasure chests found in New Crunchy City and the Forest_
-</pre></big>
-* In the gamer house to the left of Eunice & Co. (20 yenny)
-* The end of Gorgo's basement (20 yenny)
-* The lower right corner of the mall (20 yenny)<br><br>
-
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431313.png">
-
-<big><pre>
-[Wasteland Wealth (5)](https://retroachievements.org/achievement/379604)
-_Open all treasure chests found in the Desert and the Desert Dungeon_
-</pre></big>
-
-* Up and to the left from Beach Town. (20 yenny)
-* Down and to the right from the Dream Casino. (20 yenny)
-* In the Desert Dungeon, all the way to the right from where you start, guarded by bats and a skeleton (20 yenny)
-* In the Desert Dungeon, in the upper left of the room before the left key room, guarded by slimes (20 yenny)<br><br>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431290.png">
-
 
 <big><pre>
 [Ace of Hearts (5)](https://retroachievements.org/achievement/382110)
 _Obtained all hearts and max out Hime's Health_
 </pre></big>
-You can find seven of the ten health upgrades throughout the game's chests. There's also one health upgrade in each shop for 40 yenny each.
+You can find eight of the ten health upgrades throughout the game's chests. There's also one health upgrade in both Eunice & Co. and the Animal Village shop for 40 yenny each.
 
-## Step 3: Curse Mode | **Total points: 55**
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431301.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431294.png">
 
 <big><pre>
 [The Landlord's Curse (5)](https://retroachievements.org/achievement/382117)
