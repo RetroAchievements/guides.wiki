@@ -124,7 +124,7 @@ The ideal route for this dungeon is right, right, up, get key, down, left, left,
 [Freshly Plundered Swag! (3)](https://retroachievements.org/achievement/380622)
 _Obtained the Winged Boots from an elderly retro gaming collector_
 </pre></big>
-If you go to the lower right corner of the map, you'll end up in Beach Town. Go to the straw hut in this area and you'll find an old man looking for a legendary game disk. Give him yours and he will trade you some winged boots.<br><br>
+If you go to the lower right corner of the map, you'll end up in Beach Town. Go to the straw hut in this area and you'll find an old man looking for a legendary game disk. Give him yours and he will trade you some winged boots. Additionally, buy the fishing rod from the general store while you're here. It will be important later.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431469.png">
 
@@ -134,6 +134,14 @@ _Defeat the sporeling commander Nofungus and obtain the Bishum Mushroom_
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431470.png">
+After getting the boots, you can then access the swamp. When you get to the lower left corner of the map, you'll find the Swamp Dungeon.<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431307.png">
+
+<big><pre>
+[A Marshy Route (10)](https://retroachievements.org/achievement/382659)
+_In one session, and without leaving, clear the Swamp Dungeon in 25 screen transitions or less (Cursed or Normal, Reloads OK, No prior progress)_
+</pre></big>
 
 <big><pre>
 [Salty Delivery! (3)](https://retroachievements.org/achievement/380623)
@@ -154,12 +162,20 @@ _Obtain the Skeleton Key from a cat loving cosmic horror enthusiast_
 _Defeat the benevolent ruler Underlord and obtain the Dream Casino Key_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431308.png">
+
+<big><pre>
+[A Craggy Route (10)](https://retroachievements.org/achievement/382668)
+_In one session, and without leaving, clear the Hills Dungeon in 36 screen transitions or less (Cursed or Normal, Reloads OK, No prior progress)_
+</pre></big>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431472.png">
 
 <big><pre>
 [Unwavering Otaku (5)](https://retroachievements.org/achievement/380624)
 _Obtain the Anime Club Membership Card from a dedicated anime fan_
 </pre></big>
+If you were to enter the Dream Casino now, the Porter would stop you because you're not a big enough anime fan. First, if you haven't already, trade in the fishing rod to the fisherman and he will give you a yellowtail. With the yellowtail, go to the Animal Village in the mountains (the upper-left corner of the map) and look for the Big Cheese's house. Talk to the Big Cheese and he will offer you a TV for a yellowtail. Turn it in and head back to New Crunchy City. Now go to your house, enter the room on the left, and pet the cat. This will give you an anime DVD if it took you this long to pet the cat. Shame on you. Now head back to the library and talk to the guy next to the TV to claim your membership card.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431320.png">
 
@@ -167,7 +183,7 @@ _Obtain the Anime Club Membership Card from a dedicated anime fan_
 [THIS IS FOR ANIME! (10)](https://retroachievements.org/achievement/381671)
 _Save the world, technology, and anime by defeating the Y2K Bug!_
 </pre></big>
-
+Now that you like anime, it's time to go beat up a piece of computer history.<br>
 ## Step 2: Optional Achievements | **Total points: 75**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431290.png">
@@ -202,6 +218,7 @@ _Open all treasure chests found in the Desert and the Desert Dungeon_
 [Putrid Prizes (5)](https://retroachievements.org/achievement/380249)
 _Open all treasure chests found in the Swamp and the Swamp Dungeon_
 </pre></big>
+* You will need to remove the glitches by hitting the switches first. You can get to them from the Hills train station and the Swamp-NCC border. (Office Key)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431293.png">
 
@@ -230,7 +247,7 @@ This item can be purchased from the Beach Town general store for 50 yenny.<br><b
 [Compound Quiver (3)](https://retroachievements.org/achievement/382179)
 _Expand your capacity for archery and buy the Arrow Bag_
 </pre></big>
-This item can be purchased from the Beach Town general store for 50 yenny.<br><br>
+This item can be purchased from the Beach Town general store for 50 yenny. You will need the bow to purchase this (see Archery Accouterments)<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431315.png">
 
@@ -260,6 +277,7 @@ In the desert, right and up from the mall, you'll find a Shinto shrine, whose ma
 [Chiptune Devotee (5)](https://retroachievements.org/achievement/382181)
 _Recieve the CD Player from a chiptune prodigy_
 </pre></big>
+After getting the Office Key (see Putrid Prizes)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431473.png">
 
@@ -291,7 +309,7 @@ You can find eight of the ten health upgrades throughout the game's chests. Ther
 [All Aboard! (3)](https://retroachievements.org/achievement/382111)
 _Visit and activate all Train Stations_
 </pre></big>
-Train stations can be found throughout the world, one for each major location. Simply find them and activate them all.<br><br>
+Train stations can be found throughout the world, one for each major location. Simply find them and talk to the Porter inside to activate them all.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431295.png">
 
@@ -330,6 +348,7 @@ _Clear the Desert Dungeon on Cursed Mode_
 
 The first thing I do is activate the city train station. After that, I go to the gamer house, get the money, and buy the packed lunch to trade in for the bow. Then, I go to the shrine to get the bow and bolt for the Desert Dungeon. I only fight enemies if they either are in my way or I'm missing health. I don't bother with skeletons.<br>
 In the Desert Dungeon, the only real threat is the right key room because there's a mandatory skeleton, but I've only lost one run to the Desert Dungeon. I go collect the 20 yenny chest guarded by slimes and do the dungeon as normal.<br><br>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431298.png">
 
 <big><pre>
@@ -338,6 +357,7 @@ _Clear the Swamp Dungeon on Cursed Mode_
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431299.png">
+My Swamp Dungeon setup is pretty normal, buy the fishing rod, talk to the Porter, trade in the disk, go to the swamp, talk to the Porter again, go to the dungeon.
 
 <big><pre>
 [The Curse of the Foothills (10)](https://retroachievements.org/achievement/382115)
