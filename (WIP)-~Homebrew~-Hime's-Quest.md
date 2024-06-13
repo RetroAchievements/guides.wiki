@@ -6,9 +6,9 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 |:--|:--|
 |Set Difficulty|4/10|
 |Approximate time to master|~6 hours|
-|Minimum numbers of playthroughs needed|2 (One for normal, one for cursed)|
+|Minimum numbers of playthroughs needed|2 (One for normal, one for curse)|
 |Number of missable achievements|<img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431306.png">[An Arid Route (10)](https://retroachievements.org/achievement/382657)<br><img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431307.png">[A Marshy Route (10)](https://retroachievements.org/achievement/382659)<br><img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431308.png">[A Craggy Route (10)](https://retroachievements.org/achievement/382668)|
-|Does difficulty affect achievements?|Yes (Cursed mode achievements)|
+|Does difficulty affect achievements?|Yes (Curse mode achievements)|
 |Hardest achievement of the set|<img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431474.png">[The Millenial Curse (25)](https://retroachievements.org/achievement/382144)|
 
 # 2) Introduction
@@ -61,7 +61,7 @@ After getting the sword:
 
 ***
 
-[**Step 3: Cursed Mode**](#step-3-cursed-mode-total-points--55)
+[**Step 3: Curse Mode**](#step-3-curse-mode-total-points--55)
 
 Dummy step. Remove if unnecessary.
 
@@ -155,6 +155,6 @@ _Obtained all hearts and max out Hime's Health_
 </pre></big>
 You can find seven of the ten health upgrades throughout the game's chests. There's also one health upgrade in each shop for 40 yenny each.
 
-## Step 3: Cursed Mode | **Total points: 55**
+## Step 3: Curse Mode | **Total points: 55**
 
 Empty Dummy Step, remove if unnecessary.
