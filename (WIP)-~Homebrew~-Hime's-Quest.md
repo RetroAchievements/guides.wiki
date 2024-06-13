@@ -116,7 +116,7 @@ Kleptopatra is the boss of this stage. If she stands in the middle, she'll do he
 [An Arid Route (10)](https://retroachievements.org/achievement/382657)
 _In one session, and without leaving, clear the Desert Dungeon in 17 screen transitions or less (Cursed or Normal, Reloads OK, No prior progress)_
 </pre></big>
-The ideal route for this dungeon is right, right, up, get key, down, left, left, left, left, left, get key, right, up right, up (unlock), right, rotate falcon, drop down the ledge, right, up (unlock), left, rotate snake, drop down the ledge, up.<br><br>
+The ideal route for this dungeon is right, right, up, get key, down, left, left, left, left, left, get key, right, up right, up (unlock), right, rotate falcon, ledge drop, right, up (unlock), left, rotate snake, ledge drop, up.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431468.png">
 
@@ -141,6 +141,7 @@ After getting the boots, you can then access the swamp. When you get to the lowe
 [A Marshy Route (10)](https://retroachievements.org/achievement/382659)
 _In one session, and without leaving, clear the Swamp Dungeon in 25 screen transitions or less (Cursed or Normal, Reloads OK, No prior progress)_
 </pre></big>
+Ideal route is up, first pipe, second pipe, chest, second pipe, switch, second pipe, up (unlock), up, left, pipe, switch, pipe, pipe, chest, pipe, right, right, switch, pipe, up, pipe, chest, pipe, down, pipe, switch, pipe, right (unlock), switch, up, switch, down, left, pipe, switch, pipe, up, pipe, up (unlock), right, get key, left, left, left, switch, down (unlock), pipe, switch, pipe, switch, pipe, down, ledge drop, pipe, right, up.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431470.png">
 
@@ -221,6 +222,8 @@ _Open all treasure chests found in the Desert and the Desert Dungeon_
 _Open all treasure chests found in the Swamp and the Swamp Dungeon_
 </pre></big>
 * You will need to remove the glitches by hitting the switches first. You can get to them from the Hills train station and the Swamp-NCC border. (Office Key)
+* 3 mandatory key chests in the Swamp Dungeon
+* 2 chests behind a bombable rock in the Swamp Dungeon
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431293.png">
 
@@ -271,7 +274,7 @@ _Bust your budget and buy the Boomerang_
 [Archery Accouterments (3)](https://retroachievements.org/achievement/382178)
 _Trade a tastey snack for the Bow_
 </pre></big>
-In the desert, right and up from the mall, you'll find a Shinto shrine, whose maiden will trade you a bow for onigiri. You can find the onigiri at Eunice & Co for 20 yenny.<br><br>
+In the desert, right and up from the mall, you'll find a shrine, whose maiden will trade you a bow for onigiri. You can find the onigiri at Eunice & Co for 20 yenny.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431310.png">
 
@@ -279,7 +282,7 @@ In the desert, right and up from the mall, you'll find a Shinto shrine, whose ma
 [Chiptune Devotee (5)](https://retroachievements.org/achievement/382181)
 _Recieve the CD Player from a chiptune prodigy_
 </pre></big>
-After getting the Office Key (see Putrid Prizes)
+After getting the Office Key (see Putrid Prizes) go to NCC and enter the house right outside of the forest. The guy at the entrance will give you the CD player for the achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431473.png">
 
@@ -340,7 +343,6 @@ Go to your house, go through the doorway under the stairs, and go through the st
 </pre></big>
 ## Step 3: Curse Mode | **Total points: 55**
 
-
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431296.png">
 
 <big><pre>
@@ -349,7 +351,7 @@ _Clear the Desert Dungeon on Cursed Mode_
 </pre></big>
 
 The first thing I do is activate the city train station. After that, I go to the gamer house, get the money, and buy the packed lunch to trade in for the bow. Then, I go to the shrine to get the bow and bolt for the Desert Dungeon. I only fight enemies if they either are in my way or I'm missing health. I don't bother with skeletons.<br>
-In the Desert Dungeon, the only real threat is the right key room because there's a mandatory skeleton, but I've only lost one run to the Desert Dungeon. I go collect the 20 yenny chest guarded by slimes and do the dungeon as normal.<br><br>
+In the Desert Dungeon, the only real threat is the right key room because there's a mandatory skeleton, but it's cost me a couple of runs. I go collect the 20 yenny chest guarded by slimes and do the dungeon as normal.<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431298.png">
 
@@ -358,8 +360,9 @@ In the Desert Dungeon, the only real threat is the right key room because there'
 _Clear the Swamp Dungeon on Cursed Mode_
 </pre></big>
 
+My Swamp Dungeon setup is pretty normal, buy the fishing rod, talk to the Porter, trade in the disk, go to the swamp, talk to the Porter again, go to the dungeon.<br><br>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431299.png">
-My Swamp Dungeon setup is pretty normal, buy the fishing rod, talk to the Porter, trade in the disk, go to the swamp, talk to the Porter again, go to the dungeon.
 
 <big><pre>
 [The Curse of the Foothills (10)](https://retroachievements.org/achievement/382115)
