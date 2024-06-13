@@ -135,7 +135,9 @@ _Open all treasure chests found in the Desert and the Desert Dungeon_
 </pre></big>
 
 * Up and to the left from Beach Town. (20 yenny)
-* Down and to the right from the Dream Casino. (20 yenny)<br><br>
+* Down and to the right from the Dream Casino. (20 yenny)
+* In the Desert Dungeon, all the way to the right from where you start, guarded by bats and skeletons
+* In the Desert Dungeon, in the upper left of the room before the left key room, guarded by slimes (20 yenny)<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431290.png">
 
