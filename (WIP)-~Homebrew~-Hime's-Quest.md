@@ -59,11 +59,25 @@ After getting the sword:
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431319.png">[License to Detonate (3)](https://retroachievements.org/achievement/382176)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431317.png">[Compound Quiver (3)](https://retroachievements.org/achievement/382179)
 
+After getting the winged boots and bombs:
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431291.png">[Arboreal Abundance (5)](https://retroachievements.org/achievement/380250)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431313.png">[Wasteland Wealth (5)](https://retroachievements.org/achievement/379604)
+
+After getting the bicep card:
+
+After getting the skeleton key:
+
 ***
 
 [**Step 3: Curse Mode**](#step-3-curse-mode-total-points--55)
 
-Dummy step. Remove if unnecessary.
+Upon beating the game with the cursed amulet in hand, Curse Mode will unlock. In Curse Mode, all kitsune statues and health upgrades are removed, making health much more valuable and forcing you to beat the game in one sitting. Dying will force you to go back to the start. Finally, once you enter the Dream Casino, an NPC blocks your way out, forcing you to clear the entire boss rush on 4 health.
+
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431301.png">[The Landlord's Curse (5)](https://retroachievements.org/achievement/382117)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431296.png">[The Curse of the Badlands (5)](https://retroachievements.org/achievement/382112)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431298.png">[The Quagmire Curse (10)](https://retroachievements.org/achievement/382113)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431299.png">[The Curse of the Foothills (10)](https://retroachievements.org/achievement/382115)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431474.png">[The Millenial Curse (25)](https://retroachievements.org/achievement/382144)
 
 # 4) Walkthrough
 
@@ -75,7 +89,32 @@ Dummy step. Remove if unnecessary.
 [Do Hairclips Count? (1)](https://retroachievements.org/achievement/380621)
 _Obtain the Sword from a mysterious stranger from another land_
 </pre></big>
-Go east from the library until you come across the forest. Progress through the forest until you find a person calling for help. This is Alma, and they will give you a sword.
+Go east from the library until you come across the forest. Progress through the forest until you find a person calling for help. This is Alma, and they will give you a sword.<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431467.png">
+
+<big><pre>
+[It'sss Mine to Keep! (5)](https://retroachievements.org/achievement/381672)
+_Defeat the desert thief Kleptopatra and obtain the Legendary Game Disk_
+</pre></big>
+You'll find the Desert Dungeon one screen down from the end of the forest. In the area with Steve, push the cyclops stone and the water will drain, revealing the entrance to the Desert Dungeon. You need to find two keys that will allow you to access the two animal statues near the boss gate. You'll find these keys by going through the enemy gauntlets on both sides of the dungeon. Once you have the keys, you can go up to the locked gates. While the right gate has enemies behind it, the left gate has a puzzle involving three cyclops stones. Push the two outer cyclops stones in and the other either left or right. Once you're up on the balcony, you will need to rotate the animal statues so that they face each other. Once that is done, the boss gate will open up.<br><br>
+Kleptopatra is the boss of this stage. If she stands in the middle, she'll do her waterspout attack. Get out of the way and you should dodge it.  Be sure not to stand to her left or right because she could move there. If she moves to the left or the right, she will do her water gun attack. Stand on the edge of the screen and you should be fine. Hit her with your sword enough and she should go down and surrender the Legendary Game Disk.<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431306.png">
+
+<big><pre>
+[An Arid Route (10)](https://retroachievements.org/achievement/382657)
+_In one session, and without leaving, clear the Desert Dungeon in 17 screen transitions or less (Cursed or Normal, Reloads OK, No prior progress)_
+</pre></big>
+The ideal route for this dungeon is right, right, up, get key, down, left, left, left, left, left, get key, right, up right, up (unlock), right, rotate falcon, drop down the ledge, right, up (unlock), left, rotate snake, drop down the ledge, up.<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431468.png">
+
+<big><pre>
+[Freshly Plundered Swag! (3)](https://retroachievements.org/achievement/380622)
+_Obtained the Winged Boots from an elderly retro gaming collector_
+</pre></big>
+If you go to the lower right corner of the map, you'll end up in Beach Town. Go to the straw hut in this area and you'll find an old man looking for a legendary game disk. Give him yours and he will trade you some winged boots. 
 
 ## Step 2: Optional Achievements | **Total points: 75**
 
@@ -130,18 +169,6 @@ This item can be purchased from the Beach Town general store for 50 yenny.<br><b
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431291.png">
 
 <big><pre>
-[Wasteland Wealth (5)](https://retroachievements.org/achievement/379604)
-_Open all treasure chests found in the Desert and the Desert Dungeon_
-</pre></big>
-
-* Up and to the left from Beach Town. (20 yenny)
-* Down and to the right from the Dream Casino. (20 yenny)
-* In the Desert Dungeon, all the way to the right from where you start, guarded by bats and skeletons
-* In the Desert Dungeon, in the upper left of the room before the left key room, guarded by slimes (20 yenny)<br><br>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431290.png">
-
-<big><pre>
 [Arboreal Abundance (5)](https://retroachievements.org/achievement/380250)
 _Open all treasure chests found in New Crunchy City and the Forest_
 </pre></big>
@@ -152,6 +179,19 @@ _Open all treasure chests found in New Crunchy City and the Forest_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431313.png">
 
 <big><pre>
+[Wasteland Wealth (5)](https://retroachievements.org/achievement/379604)
+_Open all treasure chests found in the Desert and the Desert Dungeon_
+</pre></big>
+
+* Up and to the left from Beach Town. (20 yenny)
+* Down and to the right from the Dream Casino. (20 yenny)
+* In the Desert Dungeon, all the way to the right from where you start, guarded by bats and a skeleton (20 yenny)
+* In the Desert Dungeon, in the upper left of the room before the left key room, guarded by slimes (20 yenny)<br><br>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431290.png">
+
+
+<big><pre>
 [Ace of Hearts (5)](https://retroachievements.org/achievement/382110)
 _Obtained all hearts and max out Hime's Health_
 </pre></big>
@@ -159,4 +199,37 @@ You can find seven of the ten health upgrades throughout the game's chests. Ther
 
 ## Step 3: Curse Mode | **Total points: 55**
 
-Empty Dummy Step, remove if unnecessary.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431301.png">
+
+<big><pre>
+[The Landlord's Curse (5)](https://retroachievements.org/achievement/382117)
+_Clear Gorgo's Basement on Cursed Mode_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431296.png">
+
+<big><pre>
+[The Curse of the Badlands (5)](https://retroachievements.org/achievement/382112)
+_Clear the Desert Dungeon on Cursed Mode_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431298.png">
+
+<big><pre>
+[The Quagmire Curse (10)](https://retroachievements.org/achievement/382113)
+_Clear the Swamp Dungeon on Cursed Mode_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431299.png">
+
+<big><pre>
+[The Curse of the Foothills (10)](https://retroachievements.org/achievement/382115)
+_Clear the Hills Dungeon on Cursed Mode_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431474.png">
+
+<big><pre>
+[The Millenial Curse (25)](https://retroachievements.org/achievement/382114)
+_Clear the Dream Casino on Cursed Mode_
+</pre></big>
