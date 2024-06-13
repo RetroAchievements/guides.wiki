@@ -10,7 +10,7 @@ List of WIP Guides (Alphabetical, ordered by console)
 ### Game Boy Color
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|\~Homebrew~ Hime's Quest|[Heavy WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Homebrew~-Hime's-Quest)|[22353](https://retroachievements.org/game/22353)
+|\~Homebrew~ Hime's Quest|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Homebrew~-Hime's-Quest)|[22353](https://retroachievements.org/game/22353)
 ### Game Boy Advance
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
