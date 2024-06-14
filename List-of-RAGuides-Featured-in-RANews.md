@@ -4,7 +4,7 @@ You can also find an on-site hub containing all games [here](https://retroachiev
 # 2020
 
 |Month (Issue)|Game|News Article|Current Guide|
-|:---:|:---:|:---:|:---:|
+|:---|:---|:---|:---|
 |No Previous|
 |[October (98)](https://news.retroachievements.org/issues/2020-10/)|[Ghoul School (NES)](https://retroachievements.org/game/1711)|[RANews](https://news.retroachievements.org/issues/2020-10/guide.html)|[RAGuide](Ghoul-School-(NES))|
 |[November (99)](https://news.retroachievements.org/issues/2020-11/)|[Pokemon Pinball (Game Boy Color)](https://retroachievements.org/game/725)|[RANews](https://news.retroachievements.org/issues/2020-11/guide.html)|[RAGuide](Pokemon-Pinball-(Game-Boy-Color))|
@@ -13,7 +13,7 @@ You can also find an on-site hub containing all games [here](https://retroachiev
 # 2021
 
 |Month (Issue)|Game|News Article|Current Guide|
-|:---:|:---:|:---:|:---:|
+|:---|:---|:---|:---|
 |[January (101)](https://news.retroachievements.org/issues/2021-01/)|[Suikoden (PlayStation)](https://retroachievements.org/game/11255)|[RANews](https://news.retroachievements.org/issues/2021-01/guide.html)|[RAGuide](Suikoden-(PlayStation))|
 |[February (102)](https://news.retroachievements.org/issues/2021-02/)|[Gradius (PC Engine)](https://retroachievements.org/game/8979)|[RANews](https://news.retroachievements.org/issues/2021-02/guide.html)|None|
 |[March (103)](https://news.retroachievements.org/issues/2021-03/)|[Final Fantasy IV (SNES)](https://retroachievements.org/game/3528)|[RANews](https://news.retroachievements.org/issues/2021-03/guide.html)|[RAGuide](Final-Fantasy-IV-(J)-(SNES))|
@@ -30,7 +30,7 @@ You can also find an on-site hub containing all games [here](https://retroachiev
 # 2022
 
 |Month (Issue)|Game|News Article|Current Guide|
-|:---:|:---:|:---:|:---:|
+|:---|:---|:---|:---|
 |[January (113)](https://news.retroachievements.org/issues/2022-01/)|[Legend of Zelda, The: A Link to the Past](https://retroachievements.org/game/355)|[RANews](https://news.retroachievements.org/issues/2022-01/guide.html)|[RAGuide](The-Legend-of-Zelda,-A-Link-to-the-Past-(SNES))|
 |[February (114)](https://news.retroachievements.org/issues/2022-02/)|[Robin Hood: Prince of Thieves (NES)](https://retroachievements.org/game/1913)|[RANews](https://news.retroachievements.org/issues/2022-02/guide.html)|[RAGuide](Robin-Hood-Prince-of-Thieves-(NES))|
 |[March (115)](https://news.retroachievements.org/issues/2022-03/)|[Digimon World 2](https://retroachievements.org/game/11360)|[RANews](https://news.retroachievements.org/issues/2022-03/guide.html)|[RAGuide](Digimon-World-2-(PlayStation))|
@@ -47,7 +47,7 @@ You can also find an on-site hub containing all games [here](https://retroachiev
 # 2023
 
 |Month (Issue)|Game|News Article|Current Guide|
-|:---:|:---:|:---:|:---:|
+|:---|:---|:---|:---|
 |[January (125)](https://news.retroachievements.org/issues/2023-01/)|[E.T.: The Extra-Terrestrial (Atari 2600)](https://retroachievements.org/game/11710)|[RANews](https://news.retroachievements.org/issues/2023-01/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/E.T.:-The-Extra-Terrestrial-(Atari-2600))|
 |[February (126)](https://news.retroachievements.org/issues/2023-02/)|[RoboCop (NES)](https://retroachievements.org/game/1497)|[RANews](https://news.retroachievements.org/issues/2023-02/raguide.html)|[RAGuide](RoboCop-(NES))|
 |[March (127)](https://news.retroachievements.org/issues/2023-03/)|[Pokémon Yellow (Game Boy)](https://retroachievements.org/game/723)|[RANews](https://news.retroachievements.org/issues/2023-03/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Pok%C3%A9mon-Yellow-(Game-Boy))|
@@ -62,3 +62,11 @@ You can also find an on-site hub containing all games [here](https://retroachiev
 |[December (136)](https://news.retroachievements.org/issues/2023-12/)|[The Legend of Zelda: Oracle of Ages](https://retroachievements.org/game/710) [& Oracle of Seasons](https://retroachievements.org/game/676)|[RANews](https://news.retroachievements.org/issues/2023-12/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Legend-of-Zelda,-The-%E2%80%90-Oracle-of-Ages-and-Oracle-of-Seasons-(GBC))|
 
 # 2024
+
+|Month (Issue)|Game|News Article|Current Guide|
+|:---|:---|:---|:---|
+|[January (137)](https://news.retroachievements.org/issues/2024-01/)|[\~Hack~ Final Fantasy VI: Brave New World](https://retroachievements.org/game/1247)|[RANews](https://news.retroachievements.org/issues/2024-01/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/~Hack~-Final-Fantasy-VI:-Brave-New-World-(SNES))
+|[February (138)](https://news.retroachievements.org/issues/2024-02/)|[Clash at Demonhead (NES)](https://retroachievements.org/game/1620)|[RANews](https://news.retroachievements.org/issues/2024-02/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Clash-at-Demonhead-(NES))
+|[March (139)](https://news.retroachievements.org/issues/2024-03/)|[Pokémon Pinball: Ruby & Sapphire](https://retroachievements.org/game/789)|[RANews](https://news.retroachievements.org/issues/2024-03/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Pokemon-Pinball:-Ruby-&-Sapphire-(Game-Boy-Advance))
+|[April (140)](https://news.retroachievements.org/issues/2024-04/)|[Zupapa! (Arcade)](https://retroachievements.org/game/11861)|[RANews](https://news.retroachievements.org/issues/2024-04/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Zupapa!-(Arcade))
+|[May (141)](https://news.retroachievements.org/issues/2024-05/)|[Dragon Quest VIII - Journey of the Cursed King](https://retroachievements.org/game/2721)|[RANews](https://news.retroachievements.org/issues/2024-05/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Dragon-Quest-VIII-%E2%80%90-Journey-of-the-Cursed-King)
