@@ -58,5 +58,7 @@ You can also find an on-site hub containing all games [here](https://retroachiev
 |[August (132)](https://news.retroachievements.org/issues/2023-08/)|[\~Homebrew\~ Repugnant Bounty (Game Boy Color)](https://retroachievements.org/game/22650)|[RANews](https://news.retroachievements.org/issues/2023-08/raguide.html)|[RAGuide](~Homebrew~-Repugnant-Bounty-(Game-Boy-Color))|
 |[September (133)](https://news.retroachievements.org/issues/2023-09/)|[Phantom Brave: The Hermuda Triangle](https://retroachievements.org/game/18761)|[RANews](https://news.retroachievements.org/issues/2023-09/raguide.html)|[RAGuide](Phantom-Brave-The-Hermuda-Triangle-(PSP))|
 |[October (134)](https://news.retroachievements.org/issues/2023-10/)|[Legend of Heroes, The: A Tear of Vermillion](https://retroachievements.org/game/3562)|[RANews](https://news.retroachievements.org/issues/2023-10/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Legend-of-Heroes,-The:-A-Tear-of-Vermillion-(PlayStation-Portable))|
-|[]()|[]()|[]()|[]()|
-|[]()|[]()|[]()|[]()|
+|[November (135)](https://news.retroachievements.org/issues/2023-11/)|[Eternal Eyes](https://retroachievements.org/game/9039)|[RANews](https://news.retroachievements.org/issues/2023-11/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Eternal-Eyes)|
+|[December (136)](https://news.retroachievements.org/issues/2023-12/)|[The Legend of Zelda: Oracle of Ages](https://retroachievements.org/game/710) [& Oracle of Seasons](https://retroachievements.org/game/676)|[RANews](https://news.retroachievements.org/issues/2023-12/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Legend-of-Zelda,-The-%E2%80%90-Oracle-of-Ages-and-Oracle-of-Seasons-(GBC))|
+
+# 2024
