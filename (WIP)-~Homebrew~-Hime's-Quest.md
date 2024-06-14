@@ -5,7 +5,7 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 |   |   |
 |:--|:--|
 |Set Difficulty|4/10|
-|Approximate time to master|~6 hours|
+|Approximate time to master|~7 hours|
 |Minimum numbers of playthroughs needed|2 (One for normal, one for curse)|
 |Number of missable achievements|<img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431306.png">[An Arid Route (10)](https://retroachievements.org/achievement/382657)<br><img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431307.png">[A Marshy Route (10)](https://retroachievements.org/achievement/382659)<br><img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431308.png">[A Craggy Route (10)](https://retroachievements.org/achievement/382668)|
 |Does difficulty affect achievements?|Yes (Curse mode achievements)|
@@ -13,7 +13,7 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 
 # 2) Introduction
 
-Hime's Quest is an Action RPG developed for the Crunchyroll video streaming service. It is themed around Crunchyroll's virtual YouTuber, Crunchyroll-Hime. A mysterious dark force has trashed Hime's anime club's setup and caused strange changes to her world, and it's up to you to find who's responsible and put a stop to them.
+Hime's Quest is an Zeldalike Action RPG made by Poppy Works developed for the anime video streaming service Crunchyroll. It is themed around Crunchyroll's virtual YouTuber, Crunchyroll-Hime. A mysterious dark force has trashed Hime's anime club's setup and caused strange changes to her world, and it's up to you to find who's responsible and put a stop to them.
 
 # 3) Roadmap
 
