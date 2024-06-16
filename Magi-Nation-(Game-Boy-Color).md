@@ -84,7 +84,12 @@ Before completing the second Shadow Geyser, learn about mushrooms from one of th
 ![](https://media.retroachievements.org/Badge/459101.png) [Solo Operative](https://retroachievements.org/achievement/404372)   
 _Obtain Maelstrom by defeating all the ShadowMagi without any help_
 
+
 After getting to the Cald, defeat the first ShadowMagi on the bridge, then head southeast for a few seconds to fight the ShadowMagi that is standing around. After that, work your way counter-clockwise around the map, fighting a total of 7 ShadowMagi. Valkan should not help at all. Talk to Valkan later to receive your reward.
+
+The schematic below shows all possible battles. Note that the "Coward" battles when you try to escape via a bridge, and the battle inside the east house are not required to obtain Maelstrom. Valkan will kill the 2 north ShadowMagi when you cross the purple line, and Valkan will kill the 2 south ShadowMagi when you cross the pink line.
+![ShadowMagi Battle](https://github.com/RetroAchievements/guides/assets/32421754/490588c6-8a8b-44bf-848f-b04e9efd72c2)
+
 
 ***
 
