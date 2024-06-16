@@ -18,7 +18,7 @@ This guide goes through all the achievements that are not automatically unlocked
 # 3) Tips and Warnings
 * There is an infinite money glitch: buying and re-selling most Gems to the same shop will yield a profit.
 * If you would like to encounter Ormagon, follow an Ormagon guide from early on. Remember not to cure Orwin until after reaching the end of the quest.
-* If you do not return Ashgar's key before defeating the Cald Shadow Geyser, you will no longer be able to forge Cald dream creatures and nobody in the Cald will want to talk to you.
+* If you do not return Ashgar's key before the Cald party surprise, you will no longer be able to forge Cald dream creatures and nobody in the Cald will want to talk to you.
 * You will be forced to leave the Shadowhold when you look down the pier, so avoid doing so until you have finished exploring.
 * There are two different endings based on whether Orwin was cured. You can wait to cure Orwin until the end of the game, allowing you to quickly unlock both endings without having to restart the entire game.
 
