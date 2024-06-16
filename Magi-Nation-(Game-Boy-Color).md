@@ -261,7 +261,11 @@ Shadowhold Relics:
 ![](https://media.retroachievements.org/Badge/463338.png) [Gotta Catch 'Em All](https://retroachievements.org/achievement/408602)   
 _Forge all 77 forgeable dream creatures, and browse through all of them in the Equip Menu_
 
-These following Dream Creatures cannot be encountered without using a patch, and are therefore not included in the achievement:
+There are two rare dream creatures that you should make sure not to miss (only on your second playthrough). All other forgeable creatures can be encountered an unlimited amount of times.
+* Chaos Jile (only 1 encounter)
+* Jingjack (up to 5 encounters)
+
+These following Dream Creatures cannot be encountered without using a ROM patch, and are therefore not included in the achievement:
 * Bolt Hyren
 * Platheus
 * Sphor
