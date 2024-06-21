@@ -215,7 +215,7 @@ Any Earth attack on an allied or enemy creature afflicted with Stone will appear
 ![](https://media.retroachievements.org/Badge/463339.png) [Archaeologist](https://retroachievements.org/achievement/408603)   
 _Obtain all 32 obtainable relics, and browse though all of them, unequipped, in the Start Menu_
 
-To get PinchOfLife and SpiceOfLine, you must try to flee from Morag in the Cald. This way, Karyn and Eryn will survive. After they surviving, talking to one of them will give one of the two relics. Since you can only obtain one of the two relics in each playthrough, you need to get the other relic by talking to the other sister in New Game Plus. 
+To get PinchOfLife and SpiceOfLine, you must try to flee from Morag in the Cald. This way, Karyn and Eryn will survive. After they have survived, talking to one of them will give you one of the two relics. Since you can only obtain one of the two relics in each playthrough, you need to get the other relic by talking to the other sister in New Game Plus. 
 
 Naroom Relics:
 * Archaic Leaf
