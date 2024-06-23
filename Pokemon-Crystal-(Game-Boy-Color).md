@@ -512,7 +512,7 @@ _Defeat all trainers in Team Rocket's hideout._
 
 **Happens between: Gym 6 and Gym 7**
 
-There are a total of 16 fights in Team Rocket's Hideout, with 5 of them being triggered by the statues on the first basement floor. Aside from that, there are 2 fights on B1F, 3 on B2F, and 4 on B3F. Make sure you take care of all of these before fighting the mandatory story battle at the end of B3F, as that will be the point of no return.
+There are a total of 16 fights in Team Rocket's Hideout, with 5 of them being triggered by the statues on the first basement floor. Be wary that you do not flip the switch on B1F behind the scientist, as this will permanently deactive statues and you will be unable to fight team rocket members you hadn't fought yet before. Aside from that, there are 2 fights on B1F, 3 on B2F, and 4 on B3F. Make sure you take care of all of these before fighting the mandatory story battle at the end of B3F, as that will be the point of no return.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/228688.png">
 
