@@ -243,8 +243,11 @@ The flying squirrel squad have each slaughtered over 108 enemies using physical 
 Easy peasy. Once you have access to the Greenhill area after the events in Two River, you're able to recruit the four optional squirrels. You will need to recruit Mukumuku first, so if you don't get him in Kyaro, walk around on the road between Greenhill and the Greenhill-Muse border to encounter him. For the others, you have to get them in this order:
 
 Makumaku (blue): path between Greenhill and Two River
+
 Mikumiku (pink): path between Greenhill and Forest Village
+
 Mekumeku (green): path between Greenhill and Greenhill-Matilda border
+
 Mokumoku (yellow): [directly south of Forest Village is an opening in the forest](https://lparchive.org/Suikoden-II-(by-The-White-Dragon)/Update%2038/48-PSOGL169.jpg)
 
 The chance of getting them to show up in your party is random, so long as you have an empty slot in your party for them to fit in. If you're not having any luck, go into one of the towns and immediately exit to reset the RNG. Once you have your squirrels, it's just a simple matter of going into a low-level area and defeating enemies using their physical attacks. The website keeps tracks of your kills for you, but for information's sake, 108 x 5 = 540 total kills, so this might be a bit of a grind. You can either use the squirrels during your natural gameplay, or grind in the Ryube area late in the game.
