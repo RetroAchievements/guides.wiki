@@ -237,6 +237,20 @@ This occurs at the conclusion of the story events in Two River. Chaco will be at
 
 ***
 
+![](https://media.retroachievements.org/Badge/495480.png) [Squirrel Squadron Supreme (10)](https://retroachievements.org/achievement/320809)
+The flying squirrel squad have each slaughtered over 108 enemies using physical attacks 
+
+Easy peasy. Once you have access to the Greenhill area after the events in Two River, you're able to recruit the four optional squirrels. You will need to recruit Mukumuku first, so if you don't get him in Kyaro, walk around on the road between Greenhill and the Greenhill-Muse border to encounter him. For the others, you have to get them in this order:
+
+Makumaku (blue): path between Greenhill and Two River
+Mikumiku (pink): path between Greenhill and Forest Village
+Mekumeku (green): path between Greenhill and Greenhill-Matilda border
+Mokumoku (yellow): [directly south of Forest Village is an opening in the forest](https://lparchive.org/Suikoden-II-(by-The-White-Dragon)/Update%2038/48-PSOGL169.jpg)
+
+The chance of getting them to show up in your party is random, so long as you have an empty slot in your party for them to fit in. If you're not having any luck, go into one of the towns and immediately exit to reset the RNG. Once you have your squirrels, it's just a simple matter of going into a low-level area and defeating enemies using their physical attacks. The website keeps tracks of your kills for you, but for information's sake, 108 x 5 = 540 total kills, so this might be a bit of a grind. You can either use the squirrels during your natural gameplay, or grind in the Ryube area late in the game.
+
+***
+
 **More Rare Drops (13 total)**
 
 * XXXIV: RaggedOne – Knight Statue – Greenhill overworld #2 (not 100% sure on the cutoff for this pool of monsters, but it’s definitely before liberating Greenhill later in the story)
@@ -340,6 +354,11 @@ Once you have your stones, have Hero alone in the party and below level 60. Get 
 
 ***
 
+![](https://media.retroachievements.org/Badge/495473.png) [Rare Drop XCI (10)](https://retroachievements.org/achievement/439544)
+Rare Drop - L'Renouille Castle - Obtain a Mother Earth Crystal from Lucia 
+
+AND
+
 ![](https://media.retroachievements.org/Badge/357495.png) [Rare Drop XCIV (10)](https://retroachievements.org/achievement/320953)
 BOSS Rare Drop - L'Renouille Castle - Obtain a Thunder Rune from Culgan 
 
@@ -348,7 +367,7 @@ AND
 ![](https://media.retroachievements.org/Badge/357496.png) [Rare Drop XCV (10)](https://retroachievements.org/achievement/320954)
 BOSS Rare Drop - L'Renouille Castle - Obtain a Rage Rune from Seed
 
-Considering that Culgan and Seed’s drops are only 0.78% likely, having a Hunter Rune would help immensely. For each attempt, you can only get one drop or the other, so resetting is mandatory.
+Considering that the trio's drops are only 0.78% likely, having a Hunter Rune would help immensely. For each attempt against Culgan and Seed, you can only get one drop or the other, so resetting is mandatory.
 
 ***
 
