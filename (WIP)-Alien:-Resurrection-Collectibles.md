@@ -22,7 +22,8 @@ Badge | Name | Points | Items |
 ![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384271.png) | The Betty Collector | 3 | 7
 
 # Guide
-## Detention Block Alpha Collector ![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384260.png)
+## Detention Block Alpha Collector
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384260.png)
 * Items to collect: 17
 * Small Medikit: 9
 * Medium Medikit: 2
@@ -79,6 +80,7 @@ Badge | Name | Points | Items |
 
 
 ## Engineering Deck Collector
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384261.png)
 * Items to collect:
 
 ***
