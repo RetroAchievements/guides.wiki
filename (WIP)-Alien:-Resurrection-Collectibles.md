@@ -33,50 +33,53 @@ Alien Resurrection is a 2000 [first-person shooter](https://en.wikipedia.org/wik
 
 ***
 
-* Small Medikit 1/9
-![image](https://github.com/RetroAchievements/guides/assets/53708024/2bf45221-9c48-41ae-ac65-cccd7064d397)
+### 1.) Small Medikit
+![2024-06-25T12-30-51Z](https://github.com/RetroAchievements/guides/assets/53708024/2edfbe7a-bda8-4e4d-aaa3-0d92d5083d27)
 
-* Pistol 1/2
-![image](https://github.com/RetroAchievements/guides/assets/53708024/eeef88b3-f5c3-4b92-8fc5-ccc9856e7078)
+### 2.) Pistol
+![2024-06-25T12-34-20Z](https://github.com/RetroAchievements/guides/assets/53708024/b9dfa67c-ea69-467e-aa1a-915e3085bbf2)
 
-* Small Medikit 2/9
-![image](https://github.com/RetroAchievements/guides/assets/53708024/dc03c909-7f70-4a6a-94d1-2a5da9b5bf1f)
+### 3.) Small Medikit
+![2024-06-25T12-35-36Z](https://github.com/RetroAchievements/guides/assets/53708024/19bf07b0-eef5-4bd1-8845-34e3cab2137c)
 
-* Small Medikit 3/9
-![image](https://github.com/RetroAchievements/guides/assets/53708024/22fb27a3-352b-4868-81ce-92a45aa88320)
+### 4.) Small Medikit (Right after climbing down the first latter)
+![2024-06-25T12-52-02Z](https://github.com/RetroAchievements/guides/assets/53708024/72ebcbee-5ef0-43f9-85e8-042e72868f39)
 
-* Small Medikit 4/9
-![grafik](https://github.com/RetroAchievements/guides/assets/53708024/d4d2e7b0-9ee6-4d65-bb9a-87c58931fa2c)
+### 5. & 6.) Small Medikit, Shotgun Shells
+![2024-06-25T12-47-34Z](https://github.com/RetroAchievements/guides/assets/53708024/b7f235aa-14ba-42ca-a21c-b70b8489feb4)
 
-* Shotgun Shells 1/3
-![grafik](https://github.com/RetroAchievements/guides/assets/53708024/71aec470-283a-4b2f-8fa2-b37f1b6ad8b5)
+### 7.) Shotgun Shells
+![2024-06-25T12-53-45Z](https://github.com/RetroAchievements/guides/assets/53708024/4eb1a5c6-b29a-4147-b2c3-3b355cd95a53)
 
-* Shotgun Shells 2/3
-![grafik](https://github.com/RetroAchievements/guides/assets/53708024/ce2c90e5-eb5f-4845-80bf-9e892cce113e)
+### 8.) Medium Medikit
+![2024-06-25T12-53-54Z](https://github.com/RetroAchievements/guides/assets/53708024/f6373ecc-f967-4897-b2b3-d19cbca45a7e)
 
-* Medium Medikit 1/2
-![grafik](https://github.com/RetroAchievements/guides/assets/53708024/660bf499-4ee5-42d7-a0bd-2430a4d0a994)
+### 9.) Small Medikit
+![2024-06-25T12-56-01Z](https://github.com/RetroAchievements/guides/assets/53708024/486cdc15-d708-4cd8-bba5-28f4e4824ecf)
 
-* Small Medikit 5/9
-![grafik](https://github.com/RetroAchievements/guides/assets/53708024/2a6764a6-6288-48c1-8a6b-4680f76e9390)
+### 10.) Small Medikit
+![2024-06-25T12-56-57Z](https://github.com/RetroAchievements/guides/assets/53708024/3182e009-478c-4ad5-9780-90a16e5006c3)
 
-* Small Medikit 6/9
-![grafik](https://github.com/RetroAchievements/guides/assets/53708024/30c88436-f251-47ab-9e44-527867c0cb43)
+### 11.) Pistol
+![2024-06-25T12-57-03Z](https://github.com/RetroAchievements/guides/assets/53708024/c25aa457-ebc8-48c6-b617-502dbc7184bf)
 
-*Pistol 2/2
-![grafik](https://github.com/RetroAchievements/guides/assets/53708024/950cb9ec-fb99-488a-877e-383dca13d83d)
+### 12.) Small Medikit
+![2024-06-25T12-59-50Z](https://github.com/RetroAchievements/guides/assets/53708024/d3e9239a-4783-4f20-b719-1712be40bf12)
 
-* Small Medikit 7/9
-![grafik](https://github.com/RetroAchievements/guides/assets/53708024/26ea9b64-7d65-4c6a-8afb-6767e9758c31)
+### 13.) Small Medikit
+![2024-06-25T13-00-17Z](https://github.com/RetroAchievements/guides/assets/53708024/b1cf8fcf-f922-47e9-ac38-fdef888870d9)
 
-* Small Medikit 8/9
-![grafik](https://github.com/RetroAchievements/guides/assets/53708024/66786363-6fec-4381-8072-b528cf7c97a5)
+### 14.) Medium Medikit
+![2024-06-25T13-01-25Z](https://github.com/RetroAchievements/guides/assets/53708024/3017625e-c061-476f-999e-db57b6412d04)
 
-* Medium Medikit 2/2
-![grafik](https://github.com/RetroAchievements/guides/assets/53708024/d1304a98-f295-44fe-af39-0b76e01ca98c)
+### 15.) Small Medikit
+![2024-06-25T13-02-29Z](https://github.com/RetroAchievements/guides/assets/53708024/506f7ddd-68a9-4c47-b6a3-092ee5332b4a)
 
-* Small Medikit 9/9
-![grafik](https://github.com/RetroAchievements/guides/assets/53708024/59f10efb-aa40-4356-8568-b56c3f0f96a0)
+### 16. & 17.) Shotgun, Shotgun Shells
+![2024-06-25T13-03-40Z](https://github.com/RetroAchievements/guides/assets/53708024/ac62675d-64a9-480a-990b-2a201aa9621f)
 
-*Shotgun 1/1, Shotgun Shells 3/3
-![grafik](https://github.com/RetroAchievements/guides/assets/53708024/8eb3b7d7-ea0e-4ea7-9b48-70bc23742907)
+
+## Engineering Deck
+* Items to collect:
+
+***
