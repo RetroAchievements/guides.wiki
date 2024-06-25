@@ -37,7 +37,15 @@ This step is for all the other achievements, generally sorted in a chronological
 
 # 4) Alefgard Map
 
+<details>
+<summary>
+
+## Click here to see the map in the toggle
+</summary>
+
 ![DragonWarrior Map](https://github.com/RetroAchievements/guides/assets/76693803/79d94c29-ecd0-47b6-beff-767b6e6634d7)
+
+</details>
 
 ***
 
