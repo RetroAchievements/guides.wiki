@@ -5,19 +5,22 @@ Alien Resurrection is a 2000 [first-person shooter](https://en.wikipedia.org/wik
 
 # **Achievement List**
 * Difficulty: 3 (Easy), 5 (Normal), 8 (Hard)
-* Items to collect: 477
 * Total Points: 178
+* Items to collect: 477
 
-1. Detention Block Alpha Collector (5 Points, 17 Items)
-1. Egineering Deck Collector (10 Points, 35 Items)
-3. Clone Research Collector (25 Points, 77 Items)
-4. Quarantine and R&D Collector (25 Points, 76 Items)
-5. Military Systems Complex Collector (25 Points, 63 Items)
-6. Maximum Security Collector (25 Points, 51 Items)
-7. Mess Hall Complex Collector (10 Points, 16 Items)
-8. Warehouse Complex Collector (25 Points, 80 Items)
-9. Docking Bay Collector (25 Points, 55 Items)
-10. The Betty Collector (3 Points, 7 Items)
+| Level | Points | Items|
+|-|-|-|
+| Detention Block Alpha | 5 | 17 |
+| Engineering Deck | 10 | 35 |
+| Clone Research | 25 | 77 |
+| Quarantine and R&D | 25 | 76 |
+| Military Systems Complex | 25 | 63 |
+| Maximum Security | 25 | 51 |
+| Mess Hall Complex | 10 | 16 |
+| Warehouse Complex | 25 | 80 |
+| Docking Bay | 25 | 55 |
+| The Betty | 3 | 7 |
+| **Summary** | **178** | **477** |
 
 # Guide
 ## Detention Block Alpha
