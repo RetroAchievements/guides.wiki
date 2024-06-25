@@ -6,6 +6,7 @@ List of Guides (Alphabetical)
 |Beetlejuice|[Full](Beetlejuice-(NES))|[1575](https://retroachievements.org/game/1575)|
 |Blaster Master|[Full](Blaster-Master-(NES))|[1459](https://retroachievements.org/game/1459)|
 |Clash at Demonhead|[Full](Clash-at-Demonhead-(NES))|[1620](https://retroachievements.org/game/1620)|
+|Dragon Warrior|[Full](Dragon-Warrior-(NES))|[1471](https://retroachievements.org/game/1471)|
 |Final Fantasy III (J)|[Full](Final-Fantasy-III-(J)-(NES))|[5553](https://retroachievements.org/game/5553)|
 |Ghoul School|[Full](Ghoul-School-(NES))|[1711](https://retroachievements.org/game/1711)|
 |Kid Icarus|[Full](Kid-Icarus-(NES))|[1478](https://retroachievements.org/game/1478)|
