@@ -8,22 +8,21 @@ Alien Resurrection is a 2000 [first-person shooter](https://en.wikipedia.org/wik
 * Total Points: 178
 * Items to collect: 477
 
-| Level | Points | Items|
-|-|-|-|
-| Detention Block Alpha | 5 | 17 |
-| Engineering Deck | 10 | 35 |
-| Clone Research | 25 | 77 |
-| Quarantine and R&D | 25 | 76 |
-| Military Systems Complex | 25 | 63 |
-| Maximum Security | 25 | 51 |
-| Mess Hall Complex | 10 | 16 |
-| Warehouse Complex | 25 | 80 |
-| Docking Bay | 25 | 55 |
-| The Betty | 3 | 7 |
-| **Summary** | **178** | **477** |
+Badge | Name | Points | Items |
+-|-|-|-
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384260.png) | Detention Block Alpha Collector | 5 | 17
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384261.png) | Engineering Deck Collector | 10 | 35
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384262.png) | Clone Research Collector | 25 | 77
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384263.png) | Quarantine and R&D Collector | 25 | 76
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384264.png) | Military Systems Complex Collector | 25 | 63
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384265.png) | Maximum Security Collector | 25 | 51
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384266.png) | Mess Hall Complex Collector | 10 | 16
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384267.png) | Warehouse Complex Collector | 25 | 80
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384270.png) | Docking Bay Collector | 25 | 55
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384271.png) | The Betty Collector | 3 | 7
 
 # Guide
-## Detention Block Alpha
+## Detention Block Alpha Collector ![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/384260.png)
 * Items to collect: 17
 * Small Medikit: 9
 * Medium Medikit: 2
@@ -79,7 +78,7 @@ Alien Resurrection is a 2000 [first-person shooter](https://en.wikipedia.org/wik
 ![2024-06-25T13-03-40Z](https://github.com/RetroAchievements/guides/assets/53708024/ac62675d-64a9-480a-990b-2a201aa9621f)
 
 
-## Engineering Deck
+## Engineering Deck Collector
 * Items to collect:
 
 ***
