@@ -6,7 +6,7 @@
 |:--|:--|
 |Set Difficulty|2/10|
 |Approximate time to master|6-8 hours|
-|Minimum numbers of playthroughs needed|1 with save copying, 2 without|
+|Minimum numbers of playthroughs needed|1 (with save copying)|
 |Number of missable achievements|3, related to the above|
 |Does difficulty affect achievements?|Not applicable|
 |Hardest achievement of the set|Thou Hast Acquired Master Grinder|
