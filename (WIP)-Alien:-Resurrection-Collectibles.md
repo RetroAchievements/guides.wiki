@@ -28,6 +28,8 @@ Alien Resurrection is a 2000 [first-person shooter](https://en.wikipedia.org/wik
 * Shotgun: 1
 * Shotgun Shells: 3
 
+***
+
 * Small Medikit 1/9
 ![image](https://github.com/RetroAchievements/guides/assets/53708024/2bf45221-9c48-41ae-ac65-cccd7064d397)
 
@@ -53,7 +55,7 @@ Alien Resurrection is a 2000 [first-person shooter](https://en.wikipedia.org/wik
 ![grafik](https://github.com/RetroAchievements/guides/assets/53708024/660bf499-4ee5-42d7-a0bd-2430a4d0a994)
 
 * Small Medikit 5/9
-![grafik](https://github.com/RetroAchievements/guides/assets/53708024/18e21c5d-57af-4354-a775-832b64587161)
+![grafik](https://github.com/RetroAchievements/guides/assets/53708024/2a6764a6-6288-48c1-8a6b-4680f76e9390)
 
 * Small Medikit 6/9
 ![grafik](https://github.com/RetroAchievements/guides/assets/53708024/30c88436-f251-47ab-9e44-527867c0cb43)
