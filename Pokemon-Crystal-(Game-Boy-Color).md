@@ -936,7 +936,7 @@ There are four puzzles scattered throughout the ruins, all showing a different P
 _Catch all 26 types of Unown._
 </pre></big>
 
-As the description implies, you need to catch every letter of the alphabet here. The Pokédex has an additional tab for Unown to check which ones you already have. More Unown letters spawn after each puzzle is solved within the ruins, so you can use that to your advantage to either limit the ones you want to see or just have them all unlocked at once. A-K is available after the Kabuto Puzzle, L-R after Omanyt, S-W after Ho-oh, and X-Z after Aerodactyl.
+As the description implies, you need to catch every letter of the alphabet here. The Pokédex has an additional tab for Unown to check which ones you already have. More Unown letters spawn after each puzzle is solved within the ruins, so you can use that to your advantage to either limit the ones you want to see or just have them all unlocked at once. A-K is available after the Kabuto Puzzle, L-R after Omanyte, S-W after Aerodactyl, and X-Z after Ho-oh.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/229522.png">
 
