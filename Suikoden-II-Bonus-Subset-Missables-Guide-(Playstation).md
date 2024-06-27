@@ -4,7 +4,7 @@ This guide serves as a detailed walkthrough of the Suikoden II Bonus Subset's mi
 
 Before ever starting this set, you’re going to need three things: 
 
-1.	Save data from Suikoden I to import, required for one achievement, and is an option for another. This means you have to play through the whole game and reach the final save point inside Gregminster Castle.
+1.	Save data from Suikoden I to import, required for one achievement, and is an option for another. This means you have to play through all of Suikoden I and reach the final save point inside Gregminster Castle.
 2.	Optional, but you’ll want to have played Suikoden II as normal to understand the story route and how to recruit SoDs, since I won’t be covering those here. For more details, you can search through GameFAQs and/or SuikoSource.
 3.	Lots, and lots, and lots, and LOTS of patience. This is an exceptionally grind-heavy set, so if you don’t think you can handle it, don’t attempt this set.
 
