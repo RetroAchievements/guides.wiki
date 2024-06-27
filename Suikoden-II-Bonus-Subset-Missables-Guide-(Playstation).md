@@ -357,6 +357,13 @@ Once you have your stones, have Hero alone in the party and below level 60. Get 
 
 ***
 
+![](https://media.retroachievements.org/Badge/357492.png) [Rare Drop XC (10)](https://retroachievements.org/achievement/439543)
+Rare Drop - Tenzan Pass - Obtain a Cyclone Rune from a Chimera 
+
+For those not in the know, the Chimera enemies do not spawn in the vanilla game due to a programming glitch, so it's normally impossible to get a Cyclone Rune from them. If you're thinking of hunting the Chimeras in L'Renouille, it won't work because their item drops are different. Fortunately, Televandalist included a bugfix for the subset's patch so that Tenzan Pass' Chimeras will spawn. From there, it's just a simple matter of using a Hunter Rune to get one.
+
+***
+
 ![](https://media.retroachievements.org/Badge/495473.png) [Rare Drop XCI (10)](https://retroachievements.org/achievement/439544)
 Rare Drop - L'Renouille Castle - Obtain a Mother Earth Crystal from Lucia 
 
