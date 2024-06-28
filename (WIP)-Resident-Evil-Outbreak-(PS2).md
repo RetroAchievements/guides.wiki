@@ -10,6 +10,18 @@
 > [!TIP]
 > - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/outbreak)
 
+#### Complete Stages
+
+| Badge                                                     | Title                      | Description                                                                          |
+| --------------------------------------------------------- | -------------------------- | ------------------------------------------------------------------------------------ |
+| ![](https://media.retroachievements.org/Badge/477159.png) | Outbreak                   | Complete "Outbreak" on Easy/Normal                                                   |
+| ![](https://media.retroachievements.org/Badge/477160.png) | Outbreak - Hard            | Complete "Outbreak" on Hard                                                          |
+| ![](https://media.retroachievements.org/Badge/477161.png) | Outbreak - Very Hard       | Complete "Outbreak" on Very Hard (No NPC Characters)                                 |
+| ![](https://media.retroachievements.org/Badge/477162.png) | Outbreak - Lone Wolf       | Complete "Outbreak" in Lone Wolf Mode (Normal+ - No NPC Characters/Typewriters)      |
+| ![](https://media.retroachievements.org/Badge/477164.png) | Outbreak - No Damage Clear | Complete "Outbreak" with a No Damage Clear (Normal+ - No NPC Characters/Typewriters) |
+| ![](https://media.retroachievements.org/Badge/477165.png) | Outbreak - No Weapon Clear | Complete "Outbreak" with a No Weapon Clear (Normal+ - No NPC Characters/Typewriters) |
+| ![](https://media.retroachievements.org/Badge/477163.png) | Outbreak - Rank S          | Complete "Outbreak" with Rank S (Normal+ - No NPC Characters/Typewriters)            |
+
 #### Events
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477166.png">
