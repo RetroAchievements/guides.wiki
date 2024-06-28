@@ -1,0 +1,105 @@
+# Introduction
+
+![outbreak](https://github.com/RetroAchievements/guides/assets/59191719/12ace613-4f25-47b7-90fb-58bd75904f5f)
+
+
+## Walkthrough
+
+### Outbreak
+
+> [!TIP]
+> - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/outbreak)
+
+#### Events
+
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477166.png">
+
+```
+Outbreak - Event Checklist
+Obtain all "Outbreak" Events [Infinity Allowed]
+```
+
+<details><summary>Checklist</summary>
+
+- Built barricade out of barrels.
+- Used the staff room key.
+- Used the key with blue tag.
+- Solved painting puzzle.
+- Unlocked cabinet (Alyssa).
+- Moved cargo with the forklift.
+- Destroyed liquor room shutter.
+- Destroyed wire fence on rooftop.
+- Read all graffiti with lighter.
+- Built patrol car barricade.
+- opened gasoline tanker valve.
+- Used lighter to ignite gas.
+- Activated detonator.
+- Killed zombies and survived.
+- Escaped zombies and survived.
+- Collected every map.
+- Died in gas tanker explosion
+- Obtained "newpaper."
+- Obtained "Jack's memo."
+- Obtained "staffer's diary."
+- Obtained "Raccoon Today."
+- Heard a scream in the owner's room.
+- Saw crow fly into drawing room.
+- Saw bottle break in wine room.
+- Saw bottle break in liquor room.
+- Heard a scream in front of J's Bar.
+- Watched "Will Becomes A Zombie."
+- Watched "Bob Gets Worse."
+- Watched "Bob's Suicide."
+- Watched "Bob Becomes A zombie."
+- Watched "Block Staff Door."
+</details>
+
+#### SP Items
+
+| Badge                                                     | Title                 | Description                                       | Points |
+| --------------------------------------------------------- | --------------------- | ------------------------------------------------- | :----: |
+| ![](https://media.retroachievements.org/Badge/477167.png) | Outbreak - 8 SP Items | Complete "Outbreak" with 8 SP Items               |   10   |
+| ![](https://media.retroachievements.org/Badge/477232.png) | Outbreak - SP Items   | Obtain all "Outbreak" SP Items [Infinity Allowed] |   10   |
+
+<details><summary>Easy / Normal</summary>
+
+| SP Item                  | Room                        | Character | Path A | Path B |
+| ------------------------ | --------------------------- | --------- | :----: | :----: |
+| Bean soup recipe         | 1F J's BAR                  | Any       |   ✅   |   ✅   |
+| Book on herb cultivation | Locker room                 | Any       |   ✅   |   ✅   |
+| Brown Belt               | In front of J's BAR         | Mark      |   ✅   |   ✅   |
+| Canoe catalog            | In front of Apple Inn       | George    |   ✅   |   ✅   |
+| Cheap watch              | 1F of the apartment         | George    |   ✅   |   ✅   |
+| Cheating coin            | Staff room                  | Jim       |   ✅   |   ❌   |
+| Credit slip              | 1F J's BAR                  | Any       |   ✅   |   ✅   |
+| Cute Strap               | Staff room                  | Yoko      |   ❌   |   ✅   |
+| Dart score chart         | Staff room                  | Any       |   ✅   |   ✅   |
+| Exercise Uniform         | break room                  | Yoko      |   ✅   |   ❌   |
+| Glasses                  | Women's restroom            | Any       |   ❌   |   ✅   |
+| Golden Umbrella          | 1F J's BAR                  | Any       |   ✅   |   ✅   |
+| Happy times photo        | Locker room                 | Any       |   ✅   |   ✅   |
+| Hiding Place Memo        | Liquor room                 | Cindy     |   ✅   |   ✅   |
+| Insurance Notice         | 1F passage                  | Mark      |   ❌   |   ✅   |
+| Jack's diary             | Wine room                   | Any       |   ❌   |   ✅   |
+| Leather Datebook         | Footbridge                  | Alyssa    |   ✅   |   ✅   |
+| Leather Pants            | break room                  | David     |   ✅   |   ✅   |
+| Lion Ring                | Behind the residential area | David     |   ✅   |   ❌   |
+| Manly Hankerchief        | Women's restroom            | Yoko      |   ✅   |   ❌   |
+| Mark's bottle            | Liquor room                 | Any       |   ✅   |   ❌   |
+| "Perfect Dad"            | Owner's room                | Mark      |   ✅   |   ❌   |
+| Pump-style Shoes         | In front of Apple Inn       | Jim       |   ❌   |   ✅   |
+| R.P.D. cap               | In front of J's Bar         | Any       |   ✅   |   ✅   |
+| S.T.A.R.S. Guide         | 1F J's BAR                  | Kevin     |   ✅   |   ✅   |
+| Safety Shoes             | In front of Apple Inn       | David     |   ❌   |   ✅   |
+| Scissors                 | Women's restroom            | Any       |   ✅   |   ❌   |
+| Slot Coin                | Men's bathroom              | Any       |   ❌   |   ✅   |
+| "Unlock the Brain"       | Owner's room                | Yoko      |   ❌   |   ✅   |
+| Vinyl sheet              | Rooftop                     | Alyssa    |   ✅   |   ✅   |
+| Western Boots            | Shed                        | Kevin     |   ✅   |   ✅   |
+| White Tanktop            | Locker room                 | Jim       |   ✅   |   ✅   |
+| Will's diary             | break room                  | Any       |   ✅   |   ❌   |
+| Will's Recipe            | 1F J's BAR                  | Cindy     |   ✅   |   ✅   |
+
+</details>
+
+
