@@ -56,10 +56,10 @@ Obtain all "Outbreak" Events [Infinity Allowed]
 
 #### SP Items
 
-| Badge                                                     | Title                 | Description                                       | Points |
-| --------------------------------------------------------- | --------------------- | ------------------------------------------------- | :----: |
-| ![](https://media.retroachievements.org/Badge/477167.png) | Outbreak - 8 SP Items | Complete "Outbreak" with 8 SP Items               |   10   |
-| ![](https://media.retroachievements.org/Badge/477232.png) | Outbreak - SP Items   | Obtain all "Outbreak" SP Items [Infinity Allowed] |   10   |
+| Badge                                                     | Title                 | Description                                       |
+| --------------------------------------------------------- | --------------------- | ------------------------------------------------- |
+| ![](https://media.retroachievements.org/Badge/477167.png) | Outbreak - 8 SP Items | Complete "Outbreak" with 8 SP Items               |
+| ![](https://media.retroachievements.org/Badge/477232.png) | Outbreak - SP Items   | Obtain all "Outbreak" SP Items [Infinity Allowed] |
 
 <details><summary>Easy / Normal</summary>
 
