@@ -148,6 +148,52 @@ Obtain all "Outbreak" Events [Infinity Allowed]
 
 #### Events
 
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477237.png">
+
+```
+Below Freezing Point - Event Checklist 
+Obtain all "Below Freezing Point" Events [Infinity Allowed]
+```
+
+<details><summary>Checklist</summary>
+
+- Unlocked locker with lockpick.
+- Thawed frozen wrench.
+- Used wrench to open panel.
+- Used valve handle to open door.
+- Watched "Used V-JOLT in B7F."
+- Watched "Used V-JOLT in B6F."
+- Watched "Monica Runs Off."
+- Watched "Giant Moth Attacks."
+- Watched "Comp. Room Desertion."
+- Unlocked comp. room w/ card key.
+- Unlocked shutter with card key.
+- Watched "Used Blowtorch."
+- Used key to activate turn table.
+- Watched "Missed Turntable."
+- Watched "Turn Table Goes Up."
+- Moved locomotive.
+- Watched "Defeated Mutated G."
+- Received item from researcher 1.
+- Got item from staffer 2 (Yoko).
+- Obtained map.
+- Obtained "Top-Secret Memo."
+- Obtained "Researcher's Will."
+- Obtained "Staff Memo."
+- Obtained "Interoffice Memo."
+- Obtained "Laboratory Memo."
+- Obtained "Monthly Passcode."
+- Obtained "Custodian's Diary."
+</details>
+
+
+### The Hive
+
+> [!TIP]
+> - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/the-hive)
+
+#### Events
+
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477184.png">
 
 ```
@@ -155,7 +201,12 @@ The Hive - Event Checklist
 Obtain all "The Hive" Events [Infinity Allowed] 
 ```
 
-<details><summary>Checklist</summary>
+### Hellfire
 
+> [!TIP]
+> - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/hellfire)
 
-</details>
+### Decisons, Decisions
+
+> [!TIP]
+> - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/decisons-decisions)
