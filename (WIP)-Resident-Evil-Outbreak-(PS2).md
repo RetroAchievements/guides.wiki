@@ -9,8 +9,10 @@
 
 > [!TIP]
 > - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/outbreak)
+> - [No Weapon Video](https://www.youtube.com/watch?v=tNgi_-cN1Rk)
+> - [No Damage Video](https://youtu.be/e1GvjmJOqjQ?si=jo6dwZrdFLVzk9Jn)
 
-#### Complete Stages
+#### Complete Stage
 
 | Badge                                                     | Title                      | Description                                                                          |
 | --------------------------------------------------------- | -------------------------- | ------------------------------------------------------------------------------------ |
@@ -68,6 +70,12 @@ Obtain all "Outbreak" Events [Infinity Allowed]
 
 #### SP Items
 
+> [!NOTE]
+> SP Items can appear depending on the difficulty (Easy-Normal or Hard-Very Hard)
+> - Easy / Normal: You can only start with one path, either A or B.
+> - Hard / Very Hard: You can only start with one path, either C or D.
+> - You can only pick up 8 SP Items per playthrough.
+
 | Badge                                                     | Title                 | Description                                       |
 | --------------------------------------------------------- | --------------------- | ------------------------------------------------- |
 | ![](https://media.retroachievements.org/Badge/477167.png) | Outbreak - 8 SP Items | Complete "Outbreak" with 8 SP Items               |
@@ -114,4 +122,12 @@ Obtain all "Outbreak" Events [Infinity Allowed]
 
 </details>
 
+### Below Freezing Point
 
+> [!TIP]
+> - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/below-freezing-point)
+> - [No Weapon Video](https://www.youtube.com/watch?v=vvm6jZ1VWPE)
+> - [No Damage Video](https://www.youtube.com/watch?v=V4jNswg8rdY)
+> - B4F Passage Door (Shutter 17): `A194`, `B482` or `D580`
+> - B5F Computer Room: `A375`, `C582` or `J126`
+> - B7F Chemical Storage: `0634`, `4509` or `9741`
