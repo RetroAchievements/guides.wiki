@@ -128,6 +128,34 @@ Obtain all "Outbreak" Events [Infinity Allowed]
 > - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/below-freezing-point)
 > - [No Weapon Video](https://www.youtube.com/watch?v=vvm6jZ1VWPE)
 > - [No Damage Video](https://www.youtube.com/watch?v=V4jNswg8rdY)
-> - B4F Passage Door (Shutter 17): `A194`, `B482` or `D580`
-> - B5F Computer Room: `A375`, `C582` or `J126`
+> - B6F Security Center:
+>   - B4F Passage Door (Shutter 17): `A194`, `B482` or `D580`
+>   - B5F Computer Room: `A375`, `C582` or `J126`
 > - B7F Chemical Storage: `0634`, `4509` or `9741`
+
+#### Complete Stage
+
+| Badge                                                     | Title                                            | Description                                                                                               |
+| --------------------------------------------------------- | ------------------------------------------------ | --------------------------------------------------------------------------------------------------------- |
+| ![](https://media.retroachievements.org/Badge/477169.png) | Below Freezing Point                             | Complete "Below Freezing Point" on Easy/Normal                                                            |
+| ![](https://media.retroachievements.org/Badge/477233.png) | Below Freezing Point - Hard                      | Complete "Below Freezing Point" on Hard                                                                   |
+| ![](https://media.retroachievements.org/Badge/477234.png) | Below Freezing Point - Very Hard                 | Complete "Below Freezing Point" on Very Hard (No NPC Characters)                                          |
+| ![](https://media.retroachievements.org/Badge/477280.png) | Below Freezing Point - Very Hard [No Locomotive] | Complete "Below Freezing Point" on Very Hard without using the Locomotive (No NPC Characters/Typewriters) |
+| ![](https://media.retroachievements.org/Badge/477235.png) | Below Freezing Point - Lone Wolf                 | Complete "Below Freezing Point" in Lone Wolf Mode (Normal+ - No NPC Characters/Typewriters)               |
+| ![](https://media.retroachievements.org/Badge/477174.png) | Below Freezing Point - No Damage Clear           | Complete "Below Freezing Point" with a No Damage Clear (Normal+ - No NPC Characters/Typewriters)          |
+| ![](https://media.retroachievements.org/Badge/477308.png) | Below Freezing Point - No Weapon Clear           | Complete "Below Freezing Point" with a No Weapon Clear (Normal+ - No NPC Characters/Typewriters)          |
+| ![](https://media.retroachievements.org/Badge/477236.png) | Below Freezing Point - Rank S                    | Complete "Below Freezing Point" with Rank S (Normal+ - No NPC Characters/Typewriters)                     |
+
+#### Events
+
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477184.png">
+
+```
+The Hive - Event Checklist
+Obtain all "The Hive" Events [Infinity Allowed] 
+```
+
+<details><summary>Checklist</summary>
+
+
+</details>
