@@ -71,7 +71,7 @@ Obtain all "Outbreak" Events [Infinity Allowed]
 #### SP Items
 
 > [!NOTE]
-> SP Items can appear depending on the difficulty (Easy-Normal or Hard-Very Hard)
+> SP Items can appear depending on the difficulty (Easy/Normal or Hard/Very Hard)
 > - Easy / Normal: You can only start with one path, either A or B.
 > - Hard / Very Hard: You can only start with one path, either C or D.
 > - You can only pick up 8 SP Items per playthrough.
@@ -84,42 +84,81 @@ Obtain all "Outbreak" Events [Infinity Allowed]
 <details><summary>Easy / Normal</summary>
 
 | SP Item                  | Room                        | Character | Path A | Path B |
-| ------------------------ | --------------------------- | --------- | :----: | :----: |
+| ------------------------ | --------------------------- | :-------: | :----: | :----: |
 | Bean soup recipe         | 1F J's BAR                  | Any       |   ✅   |   ✅   |
 | Book on herb cultivation | Locker room                 | Any       |   ✅   |   ✅   |
-| Brown Belt               | In front of J's BAR         | Mark      |   ✅   |   ✅   |
-| Canoe catalog            | In front of Apple Inn       | George    |   ✅   |   ✅   |
-| Cheap watch              | 1F of the apartment         | George    |   ✅   |   ✅   |
-| Cheating coin            | Staff room                  | Jim       |   ✅   |   ❌   |
+| Brown Belt               | In front of J's BAR         | `Mark`    |   ✅   |   ✅   |
+| Canoe catalog            | In front of Apple Inn       | `George`  |   ✅   |   ✅   |
+| Cheap watch              | 1F of the apartment         | `George`  |   ✅   |   ✅   |
+| Cheating coin            | Staff room                  | `Jim`     |   ✅   |   ❌   |
 | Credit slip              | 1F J's BAR                  | Any       |   ✅   |   ✅   |
-| Cute Strap               | Staff room                  | Yoko      |   ❌   |   ✅   |
+| Cute Strap               | Staff room                  | `Yoko`    |   ❌   |   ✅   |
 | Dart score chart         | Staff room                  | Any       |   ✅   |   ✅   |
-| Exercise Uniform         | break room                  | Yoko      |   ✅   |   ❌   |
+| Exercise Uniform         | break room                  | `Yoko`    |   ✅   |   ❌   |
 | Glasses                  | Women's restroom            | Any       |   ❌   |   ✅   |
 | Golden Umbrella          | 1F J's BAR                  | Any       |   ✅   |   ✅   |
 | Happy times photo        | Locker room                 | Any       |   ✅   |   ✅   |
-| Hiding Place Memo        | Liquor room                 | Cindy     |   ✅   |   ✅   |
-| Insurance Notice         | 1F passage                  | Mark      |   ❌   |   ✅   |
+| Hiding Place Memo        | Liquor room                 | `Cindy`   |   ✅   |   ✅   |
+| Insurance Notice         | 1F passage                  | `Mark`    |   ❌   |   ✅   |
 | Jack's diary             | Wine room                   | Any       |   ❌   |   ✅   |
-| Leather Datebook         | Footbridge                  | Alyssa    |   ✅   |   ✅   |
-| Leather Pants            | break room                  | David     |   ✅   |   ✅   |
-| Lion Ring                | Behind the residential area | David     |   ✅   |   ❌   |
-| Manly Hankerchief        | Women's restroom            | Yoko      |   ✅   |   ❌   |
+| Leather Datebook         | Footbridge                  | `Alyssa`  |   ✅   |   ✅   |
+| Leather Pants            | break room                  | `David`   |   ✅   |   ✅   |
+| Lion Ring                | Behind the residential area | `David`   |   ✅   |   ❌   |
+| Manly Hankerchief        | Women's restroom            | `Yoko`    |   ✅   |   ❌   |
 | Mark's bottle            | Liquor room                 | Any       |   ✅   |   ❌   |
-| "Perfect Dad"            | Owner's room                | Mark      |   ✅   |   ❌   |
-| Pump-style Shoes         | In front of Apple Inn       | Jim       |   ❌   |   ✅   |
+| "Perfect Dad"            | Owner's room                | `Mark`    |   ✅   |   ❌   |
+| Pump-style Shoes         | In front of Apple Inn       | `Jim`     |   ❌   |   ✅   |
 | R.P.D. cap               | In front of J's Bar         | Any       |   ✅   |   ✅   |
-| S.T.A.R.S. Guide         | 1F J's BAR                  | Kevin     |   ✅   |   ✅   |
-| Safety Shoes             | In front of Apple Inn       | David     |   ❌   |   ✅   |
+| S.T.A.R.S. Guide         | 1F J's BAR                  | `Kevin`   |   ✅   |   ✅   |
+| Safety Shoes             | In front of Apple Inn       | `David`   |   ❌   |   ✅   |
 | Scissors                 | Women's restroom            | Any       |   ✅   |   ❌   |
 | Slot Coin                | Men's bathroom              | Any       |   ❌   |   ✅   |
-| "Unlock the Brain"       | Owner's room                | Yoko      |   ❌   |   ✅   |
-| Vinyl sheet              | Rooftop                     | Alyssa    |   ✅   |   ✅   |
-| Western Boots            | Shed                        | Kevin     |   ✅   |   ✅   |
-| White Tanktop            | Locker room                 | Jim       |   ✅   |   ✅   |
+| "Unlock the Brain"       | Owner's room                | `Yoko`    |   ❌   |   ✅   |
+| Vinyl sheet              | Rooftop                     | `Alyssa`  |   ✅   |   ✅   |
+| Western Boots            | Shed                        | `Kevin`   |   ✅   |   ✅   |
+| White Tanktop            | Locker room                 | `Jim`     |   ✅   |   ✅   |
 | Will's diary             | break room                  | Any       |   ✅   |   ❌   |
-| Will's Recipe            | 1F J's BAR                  | Cindy     |   ✅   |   ✅   |
+| Will's Recipe            | 1F J's BAR                  | `Cindy`   |   ✅   |   ✅   |
+</details>
 
+<details><summary>Hard / Very Hard</summary>
+
+| SP Item               | Room                        | Character | Path C | Path D |
+| --------------------- | --------------------------- | :-------: | :----: | :----: |
+| Black list memo       | 1F J's BAR                  | Any       |   ✅   |   ✅   |
+| S.T.A.R.S. Guide      | 1F J's BAR                  | `Kevin`   |   ❌   |   ✅   |
+| Insurance Notice      | 1F passage                  | `Mark`    |   ✅   |   ❌   |
+| Lion Ring             | Behind the residential area | `David`   |   ✅   |   ❌   |
+| Alarm clock           | break room                  | `George`  |   ✅   |   ✅   |
+| Exercise Uniform      | break room                  | `Yoko`    |   ✅   |   ❌   |
+| Will's Secret Saving  | break room                  | Any       |   ✅   |   ❌   |
+| Army photo            | Drawing room                | `Mark`    |   ✅   |   ✅   |
+| Leather Datebook      | Footbridge                  | `Alyssa`  |   ❌   |   ✅   |
+| City guide            | In front of Apple Inn       | Any       |   ✅   |   ✅   |
+| Pump-style Shoes      | In front of Apple Inn       | `Jim`     |   ❌   |   ✅   |
+| Safety Shoes          | In front of Apple Inn       | `David`   |   ✅   |   ✅   |
+| R.P.D. cap            | In front of J's Bar         | Any       |   ✅   |   ✅   |
+| Cargo pants           | In front of J's BAR         | `George`  |   ✅   |   ✅   |
+| Barry's bottle        | Liquor room                 | Any       |   ✅   |   ❌   |
+| Hiding Place Memo     | Liquor room                 | `Cindy`   |   ✅   |   ❌   |
+| Stiletto Heels        | Liquor room                 | `Alyssa`  |   ✅   |   ❌   |
+| Bunny Cuffs           | Locker room                 | `Cindy`   |   ✅   |   ✅   |
+| Sportswear bottom     | Locker room                 | `Alyssa`  |   ✅   |   ✅   |
+| Restaurant invitation | Main street                 | Any       |   ✅   |   ✅   |
+| Friend's Shoes        | Men's bathroom              | `Jim`     |   ✅   |   ✅   |
+| Slot Coin             | Men's bathroom              | Any       |   ❌   |   ✅   |
+| Favorite record       | Owner's room                | Any       |   ✅   |   ✅   |
+| "Perfect Dad"         | Owner's room                | `Mark`    |   ❌   |   ✅   |
+| Title Certificate     | Owner's room                | `Cindy`   |   ❌   |   ✅   |
+| "Unlock the Brain"    | Owner's room                | `Yoko`    |   ✅   |   ❌   |
+| Cheating coin         | Staff room                  | `Jim`     |   ✅   |   ❌   |
+| Cute Strap            | Staff room                  | `Yoko`    |   ❌   |   ✅   |
+| Marksman Trophy       | Staff room                  | `Kevin`   |   ✅   |   ❌   |
+| Gold Nail Puller      | Storage room                | `David`   |   ❌   |   ✅   |
+| Jack's favorite brew  | Wine room                   | Any       |   ❌   |   ✅   |
+| Glasses               | Women's restroom            | Any       |   ✅   |   ✅   |
+| Manly Hankerchief     | Women's restroom            | `Yoko`    |   ❌   |   ✅   |
+| Scissors              | Women's restroom            | Any       |   ✅   |   ❌   |
 </details>
 
 ### Below Freezing Point
