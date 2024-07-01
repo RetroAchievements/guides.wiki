@@ -640,7 +640,7 @@ _Catch Ho-Oh without using a Master Ball and register their Pokedex entry._
 
 -=MISSABLE=-
 
-After having captured the three Legendary Dogs and talking to Eusine in Celadon City, go to the Tin Tower in Ecruteak City and make your way to the top, where a level 60 Ho-oh is waiting for you. Both Lugia and Ho-oh have the unfortunate downside of having Recover as move, so it's recommended to bring a Pokémon that can put them asleep to prevent them from spamming it while you lower their HP. Once their HP is low, just chuck Ultra Balls again as usual.
+After having captured the three Legendary Dogs and entering the hall of fame, go to the Tin Tower in Ecruteak City and the sage at the back of the room will give you the Rainbow Wing. Make your way to the top, where a level 60 Ho-oh is waiting for you. Both Lugia and Ho-oh have the unfortunate downside of having Recover as move, so it's recommended to bring a Pokémon that can put them asleep to prevent them from spamming it while you lower their HP. Once their HP is low, just chuck Ultra Balls again as usual.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/228692.png">
 
