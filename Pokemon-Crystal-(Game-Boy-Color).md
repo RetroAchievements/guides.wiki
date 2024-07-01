@@ -573,7 +573,7 @@ _Catch the Snorlax in Vermilion City and register their Pokedex entry._
 
 -=MISSABLE=-
 
-After having obtained the flute to wake Snorlax, make sure to catch it. Not catching it will permanently make it unavailable, and will therefore also void the Catch 'em All achievement.
+After having obtained access to the PokeFlute radio station by fixing the power plant and obtaining the Kanto EXPN card from the Lavender Town radio station, you can wake Snorlax. Make sure to catch it, as not catching it will permanently make it unavailable, and will therefore also void the Catch 'em All achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/228654.png">
 
