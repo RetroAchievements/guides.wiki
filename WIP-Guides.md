@@ -33,6 +33,7 @@ List of WIP Guides (Alphabetical, ordered by console)
 ### PlayStation
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
+|Alien Resurrection|[Collectibles (WIP)](https://github.com/RetroAchievements/guides/wiki/(WIP)-Alien:-Resurrection-Collectibles)|[746](https://retroachievements.org/game/746)
 |Final Fantasy VII|[David and Goliath (WIP)](https://github.com/RetroAchievements/guides/wiki/(WIP)-Final-Fantasy-VII-%E2%80%90-David-and-Goliath-Achievement-Guide)|[11242](https://retroachievements.org/game/11242)
 |Frogger|[Almost Complete](https://github.com/RetroAchievements/guides/wiki/(WIP)-Frogger-(PlayStation))|[11412](https://retroachievements.org/game/11412)
 
@@ -43,6 +44,7 @@ List of WIP Guides (Alphabetical, ordered by console)
 |Grand Theft Auto: San Andreas|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Grand-Theft-Auto:-San-Andreas)|[2772](https://retroachievements.org/game/2772)
 |Gregory Horror Show|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Gregory-Horror-Show-(PlayStation-2))|[19128](https://retroachievements.org/game/19128)
 |Incredible Hulk, The: Ultimate Destruction|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-The-Incredible-Hulk:-Ultimate-Destruction)|[19198](https://retroachievements.org/game/19198)
+|Resident Evil Outbreak|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Resident-Evil-Outbreak-(PS2))|[5761](https://retroachievements.org/game/5761)
 
 ## Atari
 
