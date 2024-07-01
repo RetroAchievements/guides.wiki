@@ -999,7 +999,7 @@ Catch a Magikarp at the Lake of Rage, then show it to the Fisherman Guru. It's p
 _Earn a Ticket for the Magnet Train._
 </pre></big>
 
-Buy a Pokédoll from any of the two department stores, then give it to the copycat girl in Saffron City in exchange for the ticket.
+Receive the Pokédoll from the man on the left side of the table in the Pokémon Fan Club in Vermillion City, then give it to the copycat girl in Saffron City in exchange for the ticket.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/228707.png">
 
