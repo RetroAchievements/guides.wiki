@@ -2,6 +2,21 @@
 
 ![outbreak](https://github.com/RetroAchievements/guides/assets/59191719/12ace613-4f25-47b7-90fb-58bd75904f5f)
 
+#### About SP Items
+
+> [!NOTE]
+> SP Items can appear depending on the difficulty (Easy/Normal or Hard/Very Hard)
+> - Easy / Normal: You can only start with one path, either A or B.
+> - Hard / Very Hard: You can only start with one path, either C or D.
+> - You can only pick up 8 SP Items per playthrough.
+
+
+```mermaid
+flowchart TD
+   id1[Easy / Normal]--> id2[Path A] & id3[Path B]
+   id4[Hard / Very Hard]--> id5[Path C] & id6[Path D]
+```
+
 
 ## Walkthrough
 
@@ -70,11 +85,7 @@ Obtain all "Outbreak" Events [Infinity Allowed]
 
 #### SP Items
 
-> [!NOTE]
-> SP Items can appear depending on the difficulty (Easy/Normal or Hard/Very Hard)
-> - Easy / Normal: You can only start with one path, either A or B.
-> - Hard / Very Hard: You can only start with one path, either C or D.
-> - You can only pick up 8 SP Items per playthrough.
+<!--- TODO: LINK AT TOP SP ITEMS INFO -->
 
 | Badge                                                     | Title                 | Description                                       |
 | --------------------------------------------------------- | --------------------- | ------------------------------------------------- |
