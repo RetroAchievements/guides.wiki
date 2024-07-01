@@ -2,6 +2,11 @@ List of WIP Guides (Alphabetical, ordered by console)
 
 ## Nintendo
 
+## Game Boy
+|Game|Guide/Status|RA Page|
+|:--|:--|:--|
+|\~Homebrew~ Gunman Clive|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Homebrew~-Gunman-Clive-(Game-Boy))|[13080](https://retroachievements.org/game/13080)
+
 ### Game Boy Color
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
