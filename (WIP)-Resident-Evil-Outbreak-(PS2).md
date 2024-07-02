@@ -172,6 +172,8 @@ Obtain all "Outbreak" Events [Infinity Allowed]
 | Scissors              | Women's restroom            | Any       |   ✅   |   ❌   |
 </details>
 
+---
+
 ### Below Freezing Point
 
 > [!TIP]
@@ -236,11 +238,36 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]
 - Obtained "Custodian's Diary."
 </details>
 
+#### SP Items
+
+<!--- TODO: LINK AT TOP SP ITEMS INFO -->
+
+| Badge                                                     | Title                             | Description                                                   |
+| --------------------------------------------------------- | --------------------------------- | ------------------------------------------------------------- |
+| ![](https://media.retroachievements.org/Badge/477238.png) | Below Freezing Point - 8 SP Items | Complete "Below Freezing Point" with 8 SP Items               |
+| ![](https://media.retroachievements.org/Badge/477239.png) | Below Freezing Point - SP Items   | Obtain all "Below Freezing Point" SP Items [Infinity Allowed] |
+
+
+---
 
 ### The Hive
 
 > [!TIP]
 > - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/the-hive)
+> - [No Weapon Video](https://www.youtube.com/watch?v=NEN2ppPDrv8)
+> - [No Damage Video](https://www.youtube.com/watch?v=Ey4zWIoyMdQ)
+
+#### Complete Stage
+
+| Badge                                                     | Title                      | Description                                                                          |
+| --------------------------------------------------------- | -------------------------- | ------------------------------------------------------------------------------------ |
+| ![](https://media.retroachievements.org/Badge/477240.png) | The Hive                   | Complete "The Hive" on Easy/Normal                                                   |
+| ![](https://media.retroachievements.org/Badge/477179.png) | The Hive - Hard            | Complete "The Hive" on Hard                                                          |
+| ![](https://media.retroachievements.org/Badge/477284.png) | The Hive - Very Hard       | Complete "The Hive" on Very Hard (No NPC Characters)                                 |
+| ![](https://media.retroachievements.org/Badge/477285.png) | The Hive - Lone Wolf       | Complete "The Hive" in Lone Wolf Mode (Normal+ - No NPC Characters/Typewriters)      |
+| ![](https://media.retroachievements.org/Badge/477287.png) | The Hive - No Damage Clear | Complete "The Hive" with a No Damage Clear (Normal+ - No NPC Characters/Typewriters) |
+| ![](https://media.retroachievements.org/Badge/477331.png) | The Hive - No Weapon Clear | Complete "The Hive" with a No Weapon Clear (Normal+ - No NPC Characters/Typewriters) |
+| ![](https://media.retroachievements.org/Badge/477286.png) | The Hive - Rank S          | Complete "The Hive" with Rank S (Normal+ \| No NPC Characters/Typewriters)           |
 
 #### Events
 
@@ -251,12 +278,39 @@ The Hive - Event Checklist
 Obtain all "The Hive" Events [Infinity Allowed] 
 ```
 
+#### SP Items
+
+<!--- TODO: LINK AT TOP SP ITEMS INFO -->
+
+| Badge                                                     | Title                 | Description                                       |
+| --------------------------------------------------------- | --------------------- | ------------------------------------------------- |
+| ![](https://media.retroachievements.org/Badge/477245.png) | The Hive - 8 SP Items | Complete "The Hive" with 8 SP Items               |
+| ![](https://media.retroachievements.org/Badge/477288.png) | The Hive - SP Items   | Obtain all "The Hive" SP Items [Infinity Allowed] |
+
+---
+
 ### Hellfire
 
 > [!TIP]
 > - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/hellfire)
 
+#### Complete Stage
+
+#### Events
+
+#### SP Items
+
+---
+
 ### Decisons, Decisions
 
 > [!TIP]
 > - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/decisons-decisions)
+
+#### Complete Stage
+
+#### Events
+
+#### SP Items
+
+## Master
