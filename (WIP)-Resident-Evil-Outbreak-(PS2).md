@@ -278,6 +278,11 @@ The Hive - Event Checklist
 Obtain all "The Hive" Events [Infinity Allowed] 
 ```
 
+<details><summary>Checklist</summary>
+
+</details>
+
+
 #### SP Items
 
 <!--- TODO: LINK AT TOP SP ITEMS INFO -->
@@ -296,9 +301,37 @@ Obtain all "The Hive" Events [Infinity Allowed]
 
 #### Complete Stage
 
+| Badge                                                     | Title                      | Description                                                                          |
+| --------------------------------------------------------- | -------------------------- | ------------------------------------------------------------------------------------ |
+| ![](https://media.retroachievements.org/Badge/477289.png) | Hellfire                   | Complete "Hellfire" on Easy/Normal                                                   |
+| ![](https://media.retroachievements.org/Badge/477290.png) | Hellfire - Hard            | Complete "Hellfire" on Hard                                                          |
+| ![](https://media.retroachievements.org/Badge/477291.png) | Hellfire - Very Hard       | Complete "Hellfire" on Very Hard (No NPC Characters)                                 |
+| ![](https://media.retroachievements.org/Badge/477190.png) | Hellfire - Lone Wolf       | Complete "Hellfire" in Lone Wolf Mode (Normal+ - No NPC Characters/Typewriters)      |
+| ![](https://media.retroachievements.org/Badge/477292.png) | Hellfire - No Damage Clear | Complete "Hellfire" with a No Damage Clear (Normal+ - No NPC Characters/Typewriters) |
+| ![](https://media.retroachievements.org/Badge/477332.png) | Hellfire - No Weapon Clear | Complete "Hellfire" with a No Weapon Clear (Normal+ - No NPC Characters/Typewriters) |
+| ![](https://media.retroachievements.org/Badge/477250.png) | Hellfire - Rank S          | Complete "Hellfire" with Rank S (Normal+ - No NPC Characters/Typewriters)            |
+
 #### Events
 
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477293.png">
+
+```
+Hellfire - Event Checklist
+Obtain all "Hellfire" Events [Infinity Allowed] 
+```
+
+<details><summary>Checklist</summary>
+
+</details>
+
 #### SP Items
+
+<!--- TODO: LINK AT TOP SP ITEMS INFO -->
+
+| Badge                                                     | Title                 | Description                                       |
+| --------------------------------------------------------- | --------------------- | ------------------------------------------------- |
+| ![](https://media.retroachievements.org/Badge/477194.png) | Hellfire - 8 SP Items | Complete "Hellfire" with 8 SP Items               |
+| ![](https://media.retroachievements.org/Badge/477294.png) | Hellfire - SP Items   | Obtain all "Hellfire" SP Items [Infinity Allowed] |
 
 ---
 
@@ -311,6 +344,25 @@ Obtain all "The Hive" Events [Infinity Allowed]
 
 #### Events
 
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477259.png">
+
+```
+Decisions, Decisions - Event Checklist
+Obtain all "Decisions, Decisions" Events [Infinity Allowed]
+```
+
+<details><summary>Checklist</summary>
+
+</details>
+
 #### SP Items
+
+<!--- TODO: LINK AT TOP SP ITEMS INFO -->
+
+| Badge                                                     | Title                             | Description                                                   |
+| --------------------------------------------------------- | --------------------------------- | ------------------------------------------------------------- |
+| ![](https://media.retroachievements.org/Badge/477260.png) | Decisions, Decisions - 8 SP Items | Complete "Decisions, Decisions" with 8 SP Items               |
+| ![](https://media.retroachievements.org/Badge/477314.png) | Decisions, Decisions - SP Items   | Obtain all "Decisions, Decisions" SP Items [Infinity Allowed] |
+
 
 ## Master
