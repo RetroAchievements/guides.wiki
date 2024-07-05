@@ -47,8 +47,6 @@ The HUD.
 This set was developed by [Bl4h8L4hBl4h](https://retroachievements.org/user/Bl4h8L4hBl4h) and the patch can be downloaded [here.](https://retroachievements.org/game/14757/hashes) There will be two numbers after the achievement names, the left one referring to softcore points and the right one to the hardcore ones (which will be different due to the rarity multiplier).
 
 (Quick note: do not take my use of the word balls as in the sexual way, when you play the game, you'll get the context)
- 
-(Misc. Note: I have to master this game)
 
 # 3) Achievements
 
@@ -374,4 +372,3 @@ Here are some tips to make your life easier:
 I hope you have enjoyed my first RAGuide and see you at [RetroAchievements!](https://retroachievements.org/user/SuperGamer18)
 
 More of these will come soon! :3
-
