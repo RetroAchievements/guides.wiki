@@ -342,6 +342,18 @@ Obtain all "Hellfire" Events [Infinity Allowed]
 
 #### Complete Stage
 
+| Badge                                                     | Title                                      | Description                                                                                                    |
+| --------------------------------------------------------- | ------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+| ![](https://media.retroachievements.org/Badge/477254.png) | Decisions, Decisions                       | Complete "Decisions, Decisions" on Easy/Normal                                                                 |
+| ![](https://media.retroachievements.org/Badge/477255.png) | Decisions, Decisions - Hard                | Complete "Decisions, Decisions" on Hard                                                                        |
+| ![](https://media.retroachievements.org/Badge/491320.png) | Decisions, Decisions - Very Hard [Hopeful] | Complete "Decisions, Decisions" on Very Hard {Hopeful Ending} (No NPC Characters)                              |
+| ![](https://media.retroachievements.org/Badge/477333.png) | Decisions, Decisions - Very Hard [Purist]  | Complete "Decisions, Decisions" on Very Hard without the Rocket Launcher or Ampule Shooter (No NPC Characters) |
+| ![](https://media.retroachievements.org/Badge/477199.png) | Decisions, Decisions - Lone Wolf           | Complete "Decisions, Decisions" in Lone Wolf Mode (Normal+ - No NPC Characters/Typewriters)                    |
+| ![](https://media.retroachievements.org/Badge/477258.png) | Decisions, Decisions - No Damage Clear     | Complete "Decisions, Decisions" with a No Damage Clear (Normal+ - No NPC Characters/Typewriters)               |
+| ![](https://media.retroachievements.org/Badge/477227.png) | Decisions, Decisions - No Weapon Clear     | Complete "Decisions, Decisions" with a No Weapon Clear (Normal+ - No NPC Characters/Typewriters)               |
+| ![](https://media.retroachievements.org/Badge/477257.png) | Decisions, Decisions - Rank S              | Complete "Decisions, Decisions" with Rank S (Normal+ - No NPC Characters/Typewriters)                          |
+
+
 #### Events
 
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477259.png">
