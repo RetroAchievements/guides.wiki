@@ -1,5 +1,5 @@
-The following guides have been featured in [RANews](https://news.retroachievements.org/).  
-You can also find an on-site hub containing all games [here](https://retroachievements.org/game/8822).
+The following guides have been featured in [RANews.](https://news.retroachievements.org)
+You can also find an on-site hub containing all games [here.](https://retroachievements.org/game/8822)
 
 # 2020
 
@@ -70,3 +70,4 @@ You can also find an on-site hub containing all games [here](https://retroachiev
 |[March (139)](https://news.retroachievements.org/issues/2024-03/)|[Pokémon Pinball: Ruby & Sapphire](https://retroachievements.org/game/789)|[RANews](https://news.retroachievements.org/issues/2024-03/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Pokemon-Pinball:-Ruby-&-Sapphire-(Game-Boy-Advance))
 |[April (140)](https://news.retroachievements.org/issues/2024-04/)|[Zupapa! (Arcade)](https://retroachievements.org/game/11861)|[RANews](https://news.retroachievements.org/issues/2024-04/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Zupapa!-(Arcade))
 |[May (141)](https://news.retroachievements.org/issues/2024-05/)|[Dragon Quest VIII - Journey of the Cursed King](https://retroachievements.org/game/2721)|[RANews](https://news.retroachievements.org/issues/2024-05/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Dragon-Quest-VIII-%E2%80%90-Journey-of-the-Cursed-King)
+|[June (142)](https://news.retroachievements.org/issues/2024-06/)|[Pokémon Crystal Version](https://retroachievements.org/game/810)|[RANews](https://news.retroachievements.org/issues/2024-06/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Pokemon-Crystal-(Game-Boy-Color))
