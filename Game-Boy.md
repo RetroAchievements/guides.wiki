@@ -1,10 +1,11 @@
 List of Guides (Alphabetical) 
 
 |Game|Guide|RA Page|
-|:--|:--:|:--:|
-|Pokémon Red and Blue Versions|[Outdated](Pokemon-Red-and-Blue-Versions-(Game-Boy))|[724](https://retroachievements.org/game/724)|
+|:--|:--|:--|
+|Pokémon Red and Blue Versions|[Outdated](Pokemon-Red-and-Blue-Versions-(Game-Boy))|[724](https://retroachievements.org/game/724)
 |Pokémon Yellow|[Full](Pok%C3%A9mon-Yellow-(Game-Boy))|[723](https://retroachievements.org/game/723)
 |Super Robot Taisen|[Full](Super-Robot-Taisen-(Game-Boy))|[7262](https://retroachievements.org/game/7262)
-|\~Hack~ Pokemon Blue Kaizo|[[m]](Pokemon-Blue-Kaizo-(Hack)-(Game-Boy))|[6690](https://retroachievements.org/game/6690)|
-|\~Hack~ Pokemon Brown|[[m]](Pokemon-Brown-(Hack)-(Game-Boy))|[7317](https://retroachievements.org/game/7317)
-|\~Hack~ Pokemon Periwinkle|[Pokedex](https://github.com/RetroAchievements/guides/wiki/Pokemon-Periwinkle-(Game-Boy))|[7798](https://retroachievements.org/game/7798)
+|\~Hack~ Pokémon Blue Kaizo|[[m]](Pokemon-Blue-Kaizo-(Hack)-(Game-Boy))|[6690](https://retroachievements.org/game/6690)
+|\~Hack~ Pokémon Brown|[[m]](Pokemon-Brown-(Hack)-(Game-Boy))|[7317](https://retroachievements.org/game/7317)
+|\~Hack~ Pokémon Periwinkle|[Pokédex](https://github.com/RetroAchievements/guides/wiki/Pokemon-Periwinkle-(Game-Boy))|[7798](https://retroachievements.org/game/7798)
+|\~Homebrew~ Gunman Clive|[Full](https://github.com/RetroAchievements/guides/wiki/~Homebrew~-Gunman-Clive-(Game-Boy))|[13080](https://retroachievements.org/game/13080)
