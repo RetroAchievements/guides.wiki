@@ -13,11 +13,15 @@
 |Minimum number of playthroughs needed|3 (you may end up doing more)|
 |Hardest achievements of the set|Oh Duck Off and The Fastest Hand in the West|
 
+Changelog:
+
+1.0: Initial release.
+
 # 2) Some explanation and lore
 
 ![Game Badge](https://media.retroachievements.org/Images/054923.png)
 
-Gunman Clive is a short run 'n gun homebrew game for the Game Boy made by the creator of the series Bertil Hörberg as a demo of the game of the same name released for iPhone, iPad, Windows, Mac, Android and 3DS. If features smooth scrolling, detailed sprites and lots of pew-pews! This set was developed by [ventuz](https://retroachievements.org/user/ventuz) and the game can be downloaded directly from RetroArch or [here.](http://www.gunmanclive.com/gameboy)
+Gunman Clive is a short run 'n gun homebrew game for the Game Boy made by the creator of the series Bertil Hörberg as a demo of the game of the same name released for iPhone, iPad, Windows, Mac, Android and 3DS. It features smooth scrolling, detailed sprites and lots of pew-pews! This set was developed by [ventuz](https://retroachievements.org/user/ventuz) and the game can be downloaded directly from RetroArch or [here.](http://www.gunmanclive.com/gameboy)
 
 ![Title Screen](https://media.retroachievements.org/Images/054921.png)
 ![In-game Screenshot](https://media.retroachievements.org/Images/054922.png)
@@ -152,7 +156,31 @@ No change in strategy is needed for the third enemy. When you reach the first lo
 No need to change your strategy for either the enemy after this duck nor screen 2.
 
 ### Screen 3 (must take damage)
-WIP
+Jump on the first wolf instead of killing him. Just as easy as usual.
+
+![Pacifist wolf](https://github.com/RetroAchievements/guides/assets/121266512/224457ac-61d5-41de-8f27-d36a1983b409)
+
+Then, reach the platform where the enemy near the second wolf resides. Either keep moving and hope the wolf doesn't throw you into the bottomless pits or wait until the wolf goes to the left side, but be careful not to die (either from the fox or from the last enemy)!
+
+![Pacifist I-frames 1](https://github.com/RetroAchievements/guides/assets/121266512/8e68d5ac-8f0c-453a-b383-78842911f1a7)
+![Pacifist I-frames 2](https://github.com/RetroAchievements/guides/assets/121266512/4a72c745-d355-4c53-bb75-f4a4db6fbff7)
+
+![Pacifist wolf death](https://github.com/RetroAchievements/guides/assets/121266512/fc02b0e2-e441-4390-aa67-cdeb9509f28e)
+
+![Pacifist I-frames alt](https://github.com/RetroAchievements/guides/assets/121266512/a845fd16-47d8-4a7e-9764-d7d6df8069f1)
 
 # 4) Conclusion and some extras
-WIP
+Short but sweet set, despite being under the Free Points category. If you want some challenge but don't want extremely difficult games to master definitely check out this game, and if possible, buy the actual game on [Steam!](http://store.steampowered.com/app/262550)
+
+Here are some tips to make your life easier:
+- I HEAVILY recommend the use of turbo buttons for this game. It helps more than you think.
+- You can only shoot 3 bullets at a time (or 2 groups of 3 if using the gun upgrade).
+- The controls are fairly straightforward: D-Pad to move, A to jump and B to shoot (unfortunately you cannot shoot diagonally like enemies do).
+- Pausing or dying in the game will NOT reset the timer. Reset the game instead, you don't lose anything for that.
+
+Here's some behind the scenes! :3
+- I used MobyGames for a small part of the information seen here. Also, the iOS and Android versions are no longer available.
+- Unlike with Just Blob, I took all these screenshots at native resolution as I didn't have to focus on as much stuff as that game. Sorry if the pics from that guide look too stretched.
+- I had to replay the game both on softcore AND on hardcore for taking screenshots and calculating the time of the speedrun, respectively. A similar approach was utilized in the previously mentioned game, but only softcore was used.
+
+I know it's been a while since I did a more serious guide, but I hope you enjoyed it and see you at [RetroAchievements!](https://retroachievements.org/user/SuperGamer18) :3
