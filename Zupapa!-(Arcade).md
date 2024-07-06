@@ -188,7 +188,7 @@ To get the Golden Zupapa (which is worth 10000 points) you have to clear the sta
 Clear any world before the last one without losing a life [Difficulty 4 or higher, Lives 3 or less]
 </pre></big>
 
-This achievement should be kind of easy to do on the very first world (as you probably know, this will have a low difficulty).
+This achievement should be kind of easy to do on the very first world you choose (as you probably know, this will have a low difficulty).
 
 ### Bonus Stage Achievements  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/433879.png">
