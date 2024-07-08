@@ -1,4 +1,4 @@
-You will see all of the locations for Catch Em All Achievement as below. NOTE: Blaziken not counted for the achievement to keep a consistent number.
+You will see all of the locations for Catch Em All Achievement as below. NOTE: The Blaziken & Tyrogue line are not counted for the achievement to keep a consistent number for all players. Two separate achievements are available for each individual line!
 Pokemon marked with `???` are unavailable.
 | National Dex Number | Pokemon                            | Location                                    |
 |---------------------|------------------------------------|---------------------------------------------|
@@ -107,8 +107,8 @@ Pokemon marked with `???` are unavailable.
 | 103                 | Exeggutor                          | Leaf Stone                                  |
 | 104                 | Cubone                             | Pokemon Tower                               |
 | 105                 | Marowak                            | Evolve/Route 4 (Surf)                       |
-| 106                 | Hitmonlee^                         | ???                                         |
-| 107                 | Hitmonchan^                        | ???                                         |
+| 106                 | Hitmonlee^                         | Evolve Tyrogue                              |
+| 107                 | Hitmonchan^                        | Evolve Tyrogue                              |
 | 108                 | Lickitung                          | Trade (Route 18)                            |
 | 109                 | Koffing                            | Surf (Celadon City)/Pokemon Mansion         |
 | 110                 | Weezing                            | Evolve/Pokemon Mansion                      |
@@ -135,9 +135,9 @@ Pokemon marked with `???` are unavailable.
 | 131                 | Lapras                             | Gift (Silph Co.)                            |
 | 132                 | Ditto                              | Route 15/Safari Zone                        |
 | 133                 | Eevee                              | Gift (Celadon City)                         |
-| 134                 | Vaporeon                           | Choice                                      |
-| 135                 | Jolteon                            | Choice                                      |
-| 136                 | Flareon                            | Choice                                      |
+| 134                 | Vaporeon                           | Evolve from Eevee (Water Stone)             |
+| 135                 | Jolteon                            | Evolve from Eevee (Thunder Stone)           |
+| 136                 | Flareon                            | Evolve from Eevee (Fire Stone)              |
 | 137                 | Porygon                            | Celadon Game Corner                         |
 | 138                 | Omanyte^                           | Fossil Choice                               |
 | 139                 | Omastar                            | Evolve                                      |
@@ -174,8 +174,8 @@ Pokemon marked with `???` are unavailable.
 | 170                 | Chinchou                           | Route 21 (Fishing Rod)                      |
 | 171                 | Lanturn                            | Evolve                                      |
 | 172                 | Pichu                              | Viridian Forest                             |
-| 173                 | Cleffa                             | ???                                         |
-| 174                 | Igglybuff                          | ???                                         |
+| 173                 | Cleffa                             | Breed (Clefairy/Clefable)                   |
+| 174                 | Igglybuff                          | Breed (Jigglypuff/Wigglytuff)               |
 | 175                 | Togepi^                            | Purchase Viridian Pokemon Building          |
 | 176                 | Togetic                            | Evolve                                      |
 | 177                 | Natu                               | Route 14                                    |
@@ -197,8 +197,8 @@ Pokemon marked with `???` are unavailable.
 | 193                 | Yanma                              | ???                                         |
 | 194                 | Wooper                             | Route 6                                     |
 | 195                 | Quagsire                           | Evolve                                      |
-| 196                 | Espeon                             | Choice (Sun Stone)                          |
-| 197                 | Umbreon                            | Choice (Moon Stone)                         |
+| 196                 | Espeon                             | Evolve from Eevee (Sun Stone)               |
+| 197                 | Umbreon                            | Evolve from Eevee (Moon Stone)              |
 | 198                 | Murkrow                            | Lavender Town (Grass)                       |
 | 199                 | Slowking                           | Evolve Slowpoke with Water Stone            |
 | 200                 | Misdreavus                         | Pokemon Tower                               |
@@ -237,9 +237,9 @@ Pokemon marked with `???` are unavailable.
 | 233                 | Porygon2                           | Evolve Porygon at Level 35                  |
 | 234                 | Stantler                           | Route 5 (Grass)                             |
 | 235                 | Smeargle                           | Route 7 (Grass)                             |
-| 236                 | Tyrogue                            | ???                                         |
+| 236                 | Tyrogue                            | Breed Hitmontop                             |
 | 237                 | Hitmontop                          | Dojo Option                                 |
-| 238                 | Smoochum                           | ???                                         |
+| 238                 | Smoochum                           | Breed Jynx                                  |
 | 239                 | Elekid                             | Route 10 (Grass)                            |
 | 240                 | Magby                              | Deepthroat Volcano                          |
 | 241                 | Miltank                            | Route 5 (Grass)                             |
@@ -256,9 +256,9 @@ Pokemon marked with `???` are unavailable.
 | 252                 | Treecko                            | Starter                                     |
 | 253                 | Grovyle                            | Starter                                     |
 | 254                 | Sceptile                           | Starter                                     |
-| 255                 | Torchic                            | ???                                         |
-| 256                 | Combusken                          | Fighting Dojo Option                        |
-| 257                 | Blaziken: NOT COUNTED FOR POKEDEX! | Evolve Combusken                            |
+| 255                 | Torchic                            | Breed Combusken/Blaziken                    |
+| 256                 | Combusken                          | Dojo Option                                 |
+| 257                 | Blaziken: NOT COUNTED FOR POKEDEX! | Evolve                                      |
 | 258                 | Mudkip                             | Starter                                     |
 | 259                 | Marshtomp                          | Starter                                     |
 | 260                 | Swampert                           | Starter                                     |
@@ -361,7 +361,7 @@ Pokemon marked with `???` are unavailable.
 | 357                 | Tropius                            | ???                                         |
 | 358                 | Chimecho                           | ???                                         |
 | 359                 | Absol                              | Lavender Town (Grass)                       |
-| 360                 | Wynaut                             | ???                                         |
+| 360                 | Wynaut                             | Breed Wobbuffet                             |
 | 361                 | Snorunt                            | Seafoam Islands                             |
 | 362                 | Glalie                             | Evolve                                      |
 | 363                 | Spheal                             | Seafoam Islands                             |
