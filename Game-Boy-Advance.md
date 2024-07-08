@@ -10,3 +10,4 @@ List of Guides (Alphabetical)
 |Pokémon FireRed Version: Gotta Catch 'Em All|[[m]](https://github.com/RetroAchievements/guides/wiki/Pokemon-FireRed-Version-Gotta-Catch-Em-All-Achievement-Guide)|[515](https://retroachievements.org/game/515)
 |Pokémon Pinball: Ruby & Sapphire|[Full](https://github.com/RetroAchievements/guides/wiki/Pokemon-Pinball:-Ruby-&-Sapphire-(Game-Boy-Advance))|[789](https://retroachievements.org/game/789)|
 |\~Hack\~ Pokémon Glazed|[Full](Pokemon-Glazed-(Hack)-(Game-Boy-Advance))|[6353](https://retroachievements.org/game/6353)|
+|\~Hack\~ Pokémon My Ass|[Full](Pokemon-MyAss-(Hack)-(Game-Boy-Advance))|[6031](https://retroachievements.org/game/6031)|
