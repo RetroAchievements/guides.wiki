@@ -26,6 +26,7 @@ flowchart TD
 > - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/outbreak)
 > - [No Weapon Video](https://www.youtube.com/watch?v=tNgi_-cN1Rk)
 > - [No Damage Video](https://youtu.be/e1GvjmJOqjQ?si=jo6dwZrdFLVzk9Jn)
+> - Rank S (Below 10 mins.)
 
 #### Complete Stage
 
@@ -184,6 +185,7 @@ Obtain all "Outbreak" Events [Infinity Allowed]
 >   - B4F Passage Door (Shutter 17): `A194`, `B482` or `D580`
 >   - B5F Computer Room: `A375`, `C582` or `J126`
 > - B7F Chemical Storage: `0634`, `4509` or `9741`
+> - Rank S (Below 20 mins.)
 
 #### Complete Stage
 
@@ -256,6 +258,7 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]
 > - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/the-hive)
 > - [No Weapon Video](https://www.youtube.com/watch?v=NEN2ppPDrv8)
 > - [No Damage Video](https://www.youtube.com/watch?v=Ey4zWIoyMdQ)
+> - Rank S (Below 10 mins.)
 
 #### Complete Stage
 
@@ -298,6 +301,7 @@ Obtain all "The Hive" Events [Infinity Allowed]
 
 > [!TIP]
 > - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/hellfire)
+> - Rank S (Below 9 mins.)
 
 #### Complete Stage
 
@@ -339,6 +343,7 @@ Obtain all "Hellfire" Events [Infinity Allowed]
 
 > [!TIP]
 > - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/decisons-decisions)
+> - Rank S (Below 28 mins.)
 
 #### Complete Stage
 
