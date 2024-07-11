@@ -58,13 +58,6 @@ Align the very bottom of the blinds with the horizontal window grill and wait a 
 
 ***
 
-![Blind Run](https://user-images.githubusercontent.com/35505658/172464708-8e3d6cc5-43f6-465d-8b8e-12e3ba876db6.png) [Blind Run (1)](http://retroachievements.org/achievement/58096)    
-_Use a shortcut to lower the blinds quickly after raising them._
-
-Raise the blinds as high as they'll go, then flick the reset switch, whatever you might have that bound to in RetroArch. By default for Stella 2014, this will be the start button on the controller or Enter on your keyboard.
-
-***
-
 ![Colorblind](https://user-images.githubusercontent.com/35505658/172464749-1bfaab16-b815-4c97-a3c1-40e416257a30.png) [Colorblind (1)](http://retroachievements.org/achievement/58092)    
 _Raise the Venetian blinds in black and white mode._
 
