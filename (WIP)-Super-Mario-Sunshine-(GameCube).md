@@ -126,9 +126,7 @@ Add steps here
 _Collect the Shine Sprite in the Super Slide_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+The entrance to the Super Slide is located in the Green Pipe on the island pillars in Delfino Plaza. Slide to the bottom of the course to collect the Shine Sprite.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446502.png">
 
@@ -137,9 +135,7 @@ Add steps here
 _Collect the Shine Sprite in Pachinko Game_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+The entrance to Pachinko Game is located under an archway that connects two buildings over water in Delfino Plaza. This level is very frustrating, and there's not really a method to the madness. Just continue until all 8 Red Coins are collected and then collect the Shine Sprite.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446503.png">
 
@@ -148,9 +144,9 @@ Add steps here
 _Collect the Shine Sprite in the Lily Pad Ride_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+This title is a reference to LillyJade, the one who implemented RetroAchievements support into the Dolphin emulator. Thank you for your work and dedication Lilly!
+ 
+The entrance to Lily Pad Ride is located on an island with a campfire in Delfino Plaza. Stand on the lily pad and pilot it by spraying F.L.U.D.D. in the opposite direction. Collect all 8 Red Coins and collect the Shine Sprite.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446504.png">
 
@@ -159,9 +155,7 @@ Add steps here
 _Collect the Shine Sprite in the Turbo Track_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+The entrance to Turbo Track is behind a gate that is guarded by two Piantas at the base of the Police Station. Break the gate with the Turbo Nozzle and make your way to end of the track to collect the Shine Sprite.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446505.png">
 
@@ -817,9 +811,9 @@ Add steps here
 _Collect the 100-coin Shine Sprite while riding Yoshi in an unflooded Delfino Plaza without using the boats_
 </pre></big>
 
-[Video Guide](Add video link here)
-
 Add steps here
+
+[Video Guide](https://youtu.be/8csqFuGLDXw)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/452819.png">
 
@@ -828,9 +822,9 @@ Add steps here
 _Throw a coconut into the orange Pianta's basket during a terminal velocity Ground Pound in Delfino Plaza_
 </pre></big>
 
-[Video Guide](Add video link here)
+Grab a coconut from the tree near the orange Pianta with the basket, and then ground pound into the sewer. Jump from the sewer, and start a Ground Pound at the peak of the jump. When you reach terminal velocity (a meteor like effect surrounding Mario), throw the Coconut into the basket.
 
-Add steps here
+[Video Guide](https://youtu.be/Ujl6dKvkpnk)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/448805.png">
 
@@ -839,9 +833,9 @@ Add steps here
 _Throw a pineapple into the yellow Pianta's basket from behind the third line in Delfino Plaza_
 </pre></big>
 
-[Video Guide](Add video link here)
+Perform a Spin Jump, and throw the pineapple towards the yellow Piantas basket.
 
-Add steps here
+[Video Guide](https://youtu.be/bwJ1T63U-cg)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/452824.png">
 
@@ -850,9 +844,9 @@ Add steps here
 _Throw bananas into the purple Pianta's basket while backflipping off the roof in Delfino Plaza_
 </pre></big>
 
-[Video Guide](Add video link here)
+Stand on the roof above the purple Pianta's basket. With the Spray Nozzle equipped, hold down R and them press A to perform a Backflip. When you pass the edge of the roof during the jump, press B to throw the bananas into the basket.
 
-Add steps here
+[Video Guide](https://youtu.be/O_kRnJzbj8s)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/453158.png">
 
@@ -861,9 +855,9 @@ Add steps here
 _Juggle a durian 10 times by jumping in Delfino Plaza_
 </pre></big>
 
-[Video Guide](Add video link here)
+Stand as close as you can to a Durian without kicking it and then jump. This will launch the Durian directly into the air. Repeatedly jump under the Durian to keep bouncing it back into the air. Stay a few steps behind it to hit it more effectively.
 
-Add steps here
+[Video Guide](https://youtu.be/CD6PFtRbeQY)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/448935.png">
 
@@ -872,9 +866,9 @@ Add steps here
 _Collect the Shine Sprite in the Super Slide without touching the ground past the starting point_
 </pre></big>
 
-[Video Guide](Add video link here)
+Before entering the Super Slide, grab the Turbo Nozzle. Use the Turbo Nozzle all the way down and land directly onto the Shine Sprite. Move the left analog stick back to control your speed.
 
-Add steps here
+[Video Guide](https://youtu.be/F7eohnGr558)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/449006.png">
 
@@ -883,9 +877,9 @@ Add steps here
 _Collect the Shine Sprite in the Turbo Track using only the Hover Nozzle_
 </pre></big>
 
-[Video Guide](Add video link here)
+Break the entrance to the Turbo Track, but go back and grab the Hover Nozzle before entering. Perform Spin Jumps for extra distance before hovering.
 
-Add steps here
+[Video Guide](https://youtu.be/QvbalntqXqI)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/449886.png">
 
@@ -929,9 +923,15 @@ Add steps here
 _Clean and talk to the Pianta with a brown hat that rewards a Blue Coin in all 6 episodes that he appears in Bianco Hills in one session_
 </pre></big>
 
-[Video Guide](Add video link here)
+Locations by Episode:
+ 3. On the road to the big windmill
+ 4. On the ledge below and to the left of Hillside Cave
+ 5. On the river bank across from the trees
+ 6. On top of the cliff behind the village
+ 7. On top of the big windmill
+ 8. Inside the well formed by two branches of the wall
 
-Add steps here
+[Video Guide](https://youtu.be/TgoIBiUg1yI)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/449812.png">
 
@@ -940,9 +940,9 @@ Add steps here
 _Complete Episode 2 in Episode 1 of Bianco Hills_
 </pre></big>
 
-[Video Guide](Add video link here)
+The title is a reference to what the Pianta at the base of the big windmill says when you talk to him in Episode 1.
 
-Add steps here
+Simply climb to the top of the windmill and then defeat Petey while in Episode 1. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/449813.png">
 
@@ -951,9 +951,9 @@ Add steps here
 _Initiate the fight with Petey Piranha in Episode 1 or 2 of Bianco Hills without using the windmill platforms or the Hover Nozzle_
 </pre></big>
 
-[Video Guide](Add video link here)
+Spray a Sketter in the water near the big windmill to stun them. When they are stunned, you can jump on top of them to get a huge vertical boost. Do this to reach the base of the windmill. Them perform a series of Wall Jumps on the windmill propellors to reach Petey. Perform Spinning Wall Jumps to control your speed more effectively.
 
-Add steps here
+[Video Guide](https://youtu.be/jZUozFvd66w)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/455874.png">
 
@@ -962,9 +962,9 @@ Add steps here
 _Fall asleep with Petey Piranha in Episode 5 of Bianco Hills_
 </pre></big>
 
-[Video Guide](Add video link here)
+Get as close as you can to Petey while he's sleeping. You will see the achievement icon appear at the bottom-right of the screen when you're in the right place. Wait for a little while to get some shut-eye. 
 
-Add steps here
+[Video Guide](https://youtu.be/gL4ePQMUNxc)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/449054.png">
 
@@ -973,9 +973,9 @@ Add steps here
 _Enter The Secret of the Dirty Lake in Episode 6 of Bianco Hills without swimming or using F.L.U.D.D._
 </pre></big>
 
-[Video Guide](Add video link here)
+Climb to the top of the big windmill and then perform a Triple Jump Dive towards the logs in front of the entrance. Enter Y camera mode during the jump for a moment to control your trajectory.
 
-Add steps here
+[Video Guide](https://youtu.be/rlqO-k0DE5g)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/449036.png">
 
@@ -984,9 +984,9 @@ Add steps here
 _Collect the normal Shine Sprite in The Hillside Cave Secret without jumping or using F.L.U.D.D._
 </pre></big>
 
-[Video Guide](Add video link here)
+Perform Dives and Rollouts (pressing A after a dive) to reach the Shine Sprite. Use the height gained from Rollouts to grab  ledges.
 
-Add steps here
+[Video Guide](https://youtu.be/AFnTjlMbNlE)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459321.png">
 
@@ -995,9 +995,9 @@ Add steps here
 _Collect the normal Shine Sprite in The Secret of the Dirty Lake without touching any moving platforms for more than 1 second or using the Rocket Storage glitch_
 </pre></big>
 
-[Video Guide](Add video link here)
+Before entering the secret, grab the Rocket Nozzle. Use it to avoid moving platforms as much as possible, and skip both cube segments entirely.
 
-Add steps here
+[Video Guide](https://youtu.be/mB-f51EA4nM)
 
 ## Ricco Harbor
 
@@ -1041,9 +1041,9 @@ Add steps here
 _Earn the Shine Sprite in Blooper Surfing Safari while riding the purple Blooper Racer_
 </pre></big>
 
-[Video Guide](Add video link here)
+The purple Blooper Racer is the hardest to control. Jump over short walls to completely avoid sharp turning sections.
 
-Add steps here
+[Video Guide](https://youtu.be/M4Cq1pT-L2M)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446788.png">
 
@@ -1052,9 +1052,9 @@ Add steps here
 _Complete Episode 3 of Ricco Harbor without using the metal scaffolding or the Rocket Nozzle_
 </pre></big>
 
-[Video Guide](Add video link here)
+Stand atop the crane that is near the central cage. Align yourself towards the cage, and hover at just the right height so that you'll grab onto the bottom of the cage. Press A on the Flip Panel to gain entrance to the cage.
 
-Add steps here
+[Video Guide](https://youtu.be/QJ_NG39PEsY)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/449037.png">
 
@@ -1063,9 +1063,9 @@ Add steps here
 _Enter The Secret of Ricco Tower in Episode 4 of Ricco Harbor without using F.L.U.D.D._
 </pre></big>
 
-[Video Guide](Add video link here)
+Wall Jump up the scaffolding in the back to the reach the entrance. Spin Wall Jump to control your speed if you need to.
 
-Add steps here
+[Video Guide](https://youtu.be/H_HtZo8Okig)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/447028.png">
 
@@ -1074,9 +1074,9 @@ Add steps here
 _Defeat Gooper Blooper in Episode 5 of Ricco Harbor without ripping off any of his tentacles_
 </pre></big>
 
-[Video Guide](Add video link here)
+Squash the ends of Gooper's tentacles in quick succession. Then quickly pull its nose back while the tentacles are still squashed to avoid interruption. Do this twice to send it back to its natural habitat safe and sound.
 
-Add steps here
+[Video Guide](https://youtu.be/OEu6R1YEWtY)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/448333.png">
 
@@ -1085,9 +1085,11 @@ Add steps here
 _Complete Episode 8 of Ricco Harbor without stepping on any grass or metal platforms while riding Yoshi or using the Rocket Nozzle_
 </pre></big>
 
-[Video Guide](Add video link here)
+Spray the Cheep Cheeps with Yoshi to create moving platforms. As the platforms have a time limit, be very quick when creating and moving between platforms. Perform Spin Jumps while riding Yoshi for maximum height and distance. When you are close the cage, spray the Orange Juice Generator from a distance so that you can dismount Yoshi if you need to do so when jumping towards the cage.
 
-Add steps here
+Tip: You can eat a different type of fruit if you want to try a different approach. Different colored platforms created by Yoshi will have different effects.
+
+[Video Guide](https://youtu.be/rYW9PkyDiJc)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459143.png">
 
@@ -1096,9 +1098,11 @@ Add steps here
 _Collect the normal Shine Sprite in The Secret of Ricco Tower without letting go of the Turbo Nozzle or running out of water past the starting area_
 </pre></big>
 
-[Video Guide](Add video link here)
+The title is a reference to the YouTuber [ParticularMushroom](https://www.youtube.com/@ParticularMushroom), who inspired this challenge.
 
-Add steps here
+Before entering the secret, grab the Turbo Nozzle. Pull back the left analog stick if you need to control your speed. Grab either 1-Up, as doing so will refill your water supply.
+
+[Video Guide](https://youtu.be/LNqD28UaDC8)
 
 ## Gelato Beach
 
@@ -1142,9 +1146,9 @@ Add steps here
 _Open the Dune Bud Sand Castle secret while standing on a palm tree and enter without touching the sand in Episode 1 of Gelato Beach_
 </pre></big>
 
-[Video Guide](Add video link here)
+Wait until the Cataquacks between you and where the secret entrance appear are in a somewhat linear formation. Spray the closest Cataquack and then the Sand Bomb sprout until the secret entrance appears. Bounce on the Cataquacks to reach the secret entrance before it disappears. Perform a "[Spam Spray](https://youtu.be/zUMLD7kT5hY?si=3FsNz6Ez4gyVto0E)" towards the next Cataquack just as you land on the current one to quickly prepare the next bounce. 
 
-Add steps here
+[Video Guide](https://youtu.be/a9d-f2V1RLU)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/449058.png">
 
@@ -1153,9 +1157,9 @@ Add steps here
 _Beat Il Piantissimo's initial time of 35 seconds in Episode 5 of Gelato Beach without touching grass or using F.L.U.D.D._
 </pre></big>
 
-[Video Guide](Add video link here)
+ggg
 
-Add steps here
+[Video Guide](https://youtu.be/GW6vqkaNIRw)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/452386.png">
 
@@ -1164,9 +1168,9 @@ Add steps here
 _Have 10 Cataquacks chase you at the same time in Episode 8 of Gelato Beach_
 </pre></big>
 
-[Video Guide](Add video link here)
+It's time to raise a army of Cataquacks to defeat Shadow Mario once and for all. Walk near them to get their attention. Ensure they don't bump into the Sand Bomb sprouts. This is cause them to become stunned, and removed from your army as a result.
 
-Add steps here
+[Video Guide](https://youtu.be/SFOwF7IaQvg)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/452387.png">
 
@@ -1175,9 +1179,9 @@ Add steps here
 _Sink 15 Cataquacks at the same time in Episode 8 of Gelato Beach_
 </pre></big>
 
-[Video Guide](Add video link here)
+The army started to rebel, so you must put them down quickly to avoid catastrophic damage! Spray them overtop sand to sink them. Alternatively, spray them overtop grass and then stomp them to sink them.
 
-Add steps here
+[Video Guide](https://youtu.be/SFOwF7IaQvg)
 
 ## Pinna Park
 
@@ -1232,9 +1236,9 @@ Add steps here
 _Defeat Mecha-Bowser in Episode 1 of Pinna Park within one lap of the Roller Coaster_
 </pre></big>
 
-[Video Guide](Add video link here)
+It takes 4 rockets to defeat Mecha-Bowser. All 4 can be done towards the second half of the first lap, but try to get early shots in to make it easier. Aim lower than you think you need to.
 
-Add steps here
+[Video Guide](https://youtu.be/DM1C8vctUdQ)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/448885.png">
 
@@ -1243,9 +1247,9 @@ Add steps here
 _Enter The Beach Cannon's Secret in Episode 2 of Pinna Park without defeating Monty Mole_
 </pre></big>
 
-[Video Guide](Add video link here)
+Right after Monty throws a Bob-omb, perform a Dive directly towards him. You'll be able to enter the secret just as he's retreating into the red Cannon.
 
-Add steps here
+[Video Guide](https://youtu.be/6EnzN116cxg)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/448342.png">
 
@@ -1254,9 +1258,9 @@ Add steps here
 _Complete Episode 5 of Pinna Park without climbing on any vertical fences_
 </pre></big>
 
-[Video Guide](Add video link here)
+Climb to the top of the fence structure in the center of the park. Since collision is optional, hover through the Ferris wheel onto the platform on the other side. Bounce on the rope beneath the Electro-Koopa King and then send him packing.
 
-Add steps here
+[Video Guide](https://youtu.be/pDcqKHKiTRQ)
 
 ## Sirena Beach
 
@@ -1311,9 +1315,9 @@ Add steps here
 _Enter The Hotel Lobby's Secret in Episode 2 of Sirena Beach without wall-jumping or using F.L.U.D.D._
 </pre></big>
 
-[Video Guide](Add video link here)
+You must bounce on top of the Boos to reach the entrance of the secret. On a third consecutive bounce, Mario will gain considerable height. Use this to your advantage to reach the top of the hotel and enter the secret.
 
-Add steps here
+[Video Guide](https://youtu.be/hSzW9zIOsh4)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/448535.png">
 
@@ -1322,9 +1326,16 @@ Add steps here
 _Paint King Boo with all 3 different colors of goop in Episode 5 of Sirena Beach_
 </pre></big>
 
-[Video Guide](Add video link here)
+When you toss fruit at King Boo, he will be covered in a color that corresponds to the fruit.
 
-Add steps here
+There are 3 different colors in total:
+ 1. Pink: Coconut
+ 2. Purple: Durian
+ 1. Yellow: Papaya, Pineapple
+ 
+ Tip: As you can't grab a Durian, you must dive towards one to launch it towards King Boo
+
+[Video Guide](https://youtu.be/aF0sRvAu7Ds)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/448439.png">
 
@@ -1333,9 +1344,9 @@ Add steps here
 _Scrub the beach clean with at least 1 minute left on the timer in Episode 6 of Sirena Beach without refilling F.L.U.D.D._
 </pre></big>
 
-[Video Guide](Add video link here)
+Be mindful of where you're spraying and do it fast. Perform a "[Spam Spray](https://youtu.be/zUMLD7kT5hY?si=3FsNz6Ez4gyVto0E)" to cover a large area very quickly
 
-Add steps here
+[Video Guide](https://youtu.be/rk7UVZx70Uo)
 
 ## Noki Bay
 
@@ -1379,9 +1390,9 @@ Add steps here
 _Complete Episode 1 of Noki Bay without revealing any hidden platforms or touching any goop_
 </pre></big>
 
-[Video Guide](Add video link here)
-
 Add steps here
+
+[Video Guide](https://youtu.be/huzWOagc-0E)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/451427.png">
 
@@ -1390,9 +1401,9 @@ Add steps here
 _Complete Episode 2 of Noki Bay without revealing the hidden path or grabbing the springboard_
 </pre></big>
 
-[Video Guide](Add video link here)
+Climb to the cliff to the right of the starting point until you reach the springboard. Bounce on the springboard to reach the higher cliff above. Look towards the highest cliff to the left, perform a Triple Jump, and then start hovering at the peak of the jump. You will be able to grab the ledge and continue on the defeat Gooper Blooper and collect the Shine Sprite.
 
-Add steps here
+[Video Guide](https://youtu.be/qeJGJNubIHM)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/449010.png">
 
@@ -1401,9 +1412,9 @@ Add steps here
 _Beat Il Piantissimo's initial time of 40 seconds in Episode 5 of Noki Bay without swimming or using the Hover Nozzle_
 </pre></big>
 
-[Video Guide](Add video link here)
+Hug the right path down and towards the flagpole. Perform Triple Jump Dives to reach tough platforms.
 
-Add steps here
+[Video Guide](https://youtu.be/FaBO7enMCxE)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/451518.png">
 
@@ -1412,9 +1423,9 @@ Add steps here
 _Enter The Shell's Secret in Episode 6 of Noki Bay without using any ropes or the Rocket Nozzle_
 </pre></big>
 
-[Video Guide](Add video link here)
+Climb to the top of the nearby cliff and hover towards the central platforms to skip the first section of ropes. Once you reach the top of this section, perform a Triple Jump towards the entrance of The Shell's Secret, and then start hovering at the peak of the jump. You should be able to grab onto the ledge and enter the secret.
 
-Add steps here
+[Video Guide](https://youtu.be/zZK6W533d_o)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458589.png">
 
@@ -1423,9 +1434,9 @@ Add steps here
 _Collect the normal Shine Sprite in The Shell's Secret in Episode 6 of Noki Bay without using the pole, the rope, or F.L.U.D.D._
 </pre></big>
 
-[Video Guide](Add video link here)
+The trickiest section of this sequence is when you reach the first rope that you are expected to use. You must perform a high jump and then a spinning wall-jump at the peak of the jump. The spin will force your speed to reduce so that you can change direction and land on the platform above.
 
-Add steps here
+[Video Guide](https://youtu.be/7MxinVh9Xwc)
 
 ## Pianta Village
 
@@ -1469,9 +1480,9 @@ Add steps here
 _Dive into the hot spring directly from the Shine Sprite platform during the daytime in Pianta Village_
 </pre></big>
 
-[Video Guide](Add video link here)
+You can enter Pianta Village during the daytime in Episodes 2, 4, 6, or 8. Climb to the top of the tall central tree, and then onto the Shine Sprite platform. Perform a dive towards the spa by pressing A and B simultaneously. Control your trajectory to land directly into the water. 
 
-Add steps here
+[Video Guide](https://youtu.be/eFKaNAPyN9g)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/452330.png">
 
@@ -1480,9 +1491,9 @@ Add steps here
 _Complete Episode 1 of Pianta Village without stunning any Chain Chomplets_
 </pre></big>
 
-[Video Guide](Add video link here)
+You must launch the Chain Chomplets directly into the central pool after grabbing them. Otherwise, they will become stunned. Wait until they get close to the pool to grab them.
 
-Add steps here
+[Video Guide](https://youtu.be/rFEJhv3uEzk)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/452156.png">
 
@@ -1491,9 +1502,9 @@ Add steps here
 _Reach the flagpole in Episode 2 of Pianta Village while only touching tree trunks past the first Pianta_
 </pre></big>
 
-[Video Guide](Add video link here)
+The trick is that 
 
-Add steps here
+[Video Guide](https://youtu.be/lcZp8_0NUSw)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/448209.png">
 
@@ -1502,9 +1513,9 @@ Add steps here
 _Complete Episode 3 of Pianta Village without going under the village or taking damage_
 </pre></big>
 
-[Video Guide](Add video link here)
+The intended way to complete this episode is to traverse under the village, but there are many alternatives. Climb the tall tree to the left side of the village after crossing the bridge. Walk close to the edge to prevent touching the Goop. Then, Spin Jump from the top of the tree directly to the central platform.
 
-Add steps here
+[Video Guide](https://youtu.be/8OXAj3_oz6A)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/452302.png">
 
@@ -1513,9 +1524,9 @@ Add steps here
 _Have the Chain Chomp jump into the spa in Episode 4 of Pianta Village without pulling it directly into the spa_
 </pre></big>
 
-[Video Guide](Add video link here)
+In other words, Mario must not be between the Chain Chomp and the spa. The trick is to lead the Chain Chomp towards the spa. Lead the Chain Chomp towards the spa. Just after it reaches the spa and turns out, pull its chain. This will cause the Chain Chomp to jump into the spa.
 
-Add steps here
+[Video Guide](https://youtu.be/pXIgm-SUhh0)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/452125.png">
 
@@ -1524,9 +1535,9 @@ Add steps here
 _Rescue all the Piantas in Episode 6 of Pianta Village while only touching treetops and mushrooms past the bridge_
 </pre></big>
 
-[Video Guide](Add video link here)
+The main thing to remember is to **conserve your water**. No useless hovering and use dives to further extend your jumps. Also, after you spray a Pianta to get them to emerge from the ground, wait until they finish the shake animation to continue to clean them. They completely ignore water during this animation.
 
-Add steps here
+[Video Guide](https://youtu.be/F0t_Wa_TRiM)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/452128.png">
 
@@ -1535,9 +1546,9 @@ Add steps here
 _Collect the Shine Sprite in Secret of the Village Underside without enraging any Chucksters_
 </pre></big>
 
-[Video Guide](Add video link here)
+A Chuckster becomes enraged when you step on top of them. This is used to force them to face the direction that you want them to throw Mario in. However, Mario is an upstanding individual who is trying to recover his reputation, so let's be nice.
 
-Add steps here
+[Video Guide](https://youtu.be/iX6dShutPKM)
 
 ## Miscellaneous
 
@@ -1614,9 +1625,9 @@ Add steps here
 _Reach maximum sliding speed on a completely flat surface_
 </pre></big>
 
-[Video Guide](Add video link here)
+First, find a long stretch of a completely flat surface. The places that come to mind are the Delfino Airstrip and Delfino Plaza. Spray the ground in front of Mario, and then dive onto it. Continue to hold the left analog stick forward, and you will eventually reach maximum sliding speed. This is the fastest normal method of movement.
 
-Add steps here
+[Video Guide](Add video link here)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/458539.png">
 
@@ -1636,9 +1647,9 @@ Add steps here
 _Get thrown by a Chuckster while riding Yoshi_
 </pre></big>
 
-[Video Guide](Add video link here)
+Enter Episode 8 of Ricco Harbor and find the Chuckster near the yellow ship. Simply talk to him while riding Yoshi.
 
-Add steps here
+[Video Guide](https://youtu.be/g1SfyzoWc0Y)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459151.png">
 
