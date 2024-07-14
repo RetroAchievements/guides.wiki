@@ -1,3 +1,6 @@
+# Introduction
+![enter image description here](https://preview.redd.it/vrzjg957a0t51.png?width=3840&format=png&auto=webp&s=1e81fe85eac5fa9e2072a54dec56d2206d012263)
+
 # Progression
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446460.png">
@@ -7,9 +10,7 @@
 _Collect the first Shine Sprite in the Delfino Airstrip_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+Use F.L.U.D.D. to quickly dispatch the pink Gatekeeper, and collect your first Shine Sprite.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446461.png">
 
@@ -18,9 +19,7 @@ Add steps here
 _Defeat the brown Gatekeeper covering the Grand Pianta Statue in Delfino Plaza_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+Once you defeat the brown Gatekeeper, the entrance to Bianco Hills will be revealed on the Grand Pianta Statue.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446462.png">
 
@@ -29,9 +28,7 @@ Add steps here
 _Collect 3 Shine Sprites_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+Once you collect 3 Shine Sprites, a black Gatekeeper will appear on a pier. Once you defeat this Gatekeeper, the entrance to Ricco Harbor will be revealed along with the Boathouse.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446463.png">
 
@@ -40,9 +37,7 @@ Add steps here
 _Collect 5 Shine Sprites_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+Once you collect 5 Shine Sprites, a black Gatekeeper will appear near the beach. Once you defeat this Gatekeeper, the entrance to Gelato Beach will be revealed along with the Lighthouse.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446464.png">
 
@@ -51,9 +46,7 @@ Add steps here
 _Collect 10 Shine Sprites_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+Once you collect 10 Shine Sprites, Shadow Mario will successfully kidnap Princess Peach and take her to Pinna Park. You can now use the red Cannon to travel there.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446466.png">
 
@@ -62,9 +55,7 @@ Add steps here
 _Collect 20 Shine Sprites_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+Once you collect 20 Shine Sprites, a prismatic pillar of light will emerge from the Shine Sprite emblem near a fountain. Stand inside this pillar, enter Mario's camera view by pressing Y, and then look at the sun to enter Noki Bay.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446730.png">
 
@@ -73,9 +64,7 @@ Add steps here
 _Befriend Yoshi in Delfino Plaza_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+Yoshi will appear in Delfino Plaza once you have completed Episode 4 of Pinna Park. Provide Yoshi with his fruit of choice and then mount him to befriend him.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457424.png">
 
@@ -84,9 +73,7 @@ Add steps here
 _Unlock the Turbo Nozzle in Delfino Plaza_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+Once you collect 25 Shine Sprites, Shadow Mario will appear in Delfino Plaza holding the Turbo Nozzle. Defeat him with F.L.U.D.D. and grab the nozzle to unlock it.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446540.png">
 
@@ -95,9 +82,7 @@ Add steps here
 _Unlock the Rocket Nozzle in Delfino Plaza_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+Once you collect 30 Shine Sprites, Shadow Mario will appear in Delfino Plaza holding the Rocket Nozzle. Defeat him with F.L.U.D.D. and grab the nozzle to unlock it.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446469.png">
 
@@ -106,9 +91,7 @@ Add steps here
 _Complete Episode 7 in all 7 main courses_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+Once you complete Episode 7 in all 7 main courses, Shadow Mario will flood Delfino Plaza and then flee into Corona Mountain.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446471.png">
 
@@ -117,9 +100,9 @@ Add steps here
 _Collect the final Shine Sprite in Corona Mountain_
 </pre></big>
 
-[Video Guide](Add video link here)
+The final showdown is with Bowser Jr. and none other than Bowser himself, having some family bath time. Mario will be constantly attacked with fire and Bullet Bills. Make your way around the bathtub and look for the big fire emblems. Use you Rocket Nozzle above these emblems, and perform a Ground Pound at the peak of the jump. This will allow you to reach terminal velocity during the ground pound to break the fire emblems. Break all of them to claim victory and collect the final Shine Sprite.
 
-Add steps here
+Tip: You can spray bowser to stun him for a short period of time.
 
 # Completion
 
@@ -221,8 +204,7 @@ _Collect all 19 Blue Coins in Delfino Plaza_
 </pre></big>
 
 [Video Guide](Add video link here)
-
-Add steps here
+![enter image description here](https://preview.redd.it/071v7lf8a0t51.png?width=3840&format=png&auto=webp&s=a575fd693512ecf0755c5582b8331453708e2a99)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446509.png">
 
@@ -299,9 +281,7 @@ Add steps here
 _Collect all 30 Blue Coins in Bianco Hills_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+![enter image description here](https://preview.redd.it/pv2h1hqda0t51.png?width=3840&format=png&auto=webp&s=b7bbe3252a3143b669d424be262aed43cae15ab9)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/456278.png">
 
@@ -356,9 +336,7 @@ Add steps here
 _Collect all 30 Blue Coins in Ricco Harbor_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+![enter image description here](https://preview.redd.it/pmucnzgea0t51.png?width=3840&format=png&auto=webp&s=a7351c6eb73bb2ddd2259b76f4c30e90f346833a)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/456279.png">
 
@@ -413,9 +391,7 @@ Add steps here
 _Collect all 30 Blue Coins in Gelato Beach_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+![enter image description here](https://preview.redd.it/4xmjjrvea0t51.png?width=3840&format=png&auto=webp&s=be92a05c184f4bd754b051e8fdb1ab2597afa50e)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/456280.png">
 
@@ -470,9 +446,7 @@ Add steps here
 _Collect all 30 Blue Coins in Pinna Park_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+![enter image description here](https://preview.redd.it/dqzsdaifa0t51.png?width=1500&format=png&auto=webp&s=55b2bb09801e7d8c72f706eeda2f4993073ad738)
 
 ## Sirena Beach
 
@@ -516,9 +490,9 @@ Add steps here
 _Collect all 30 Blue Coins in Sirena Beach_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+![enter image description here](https://preview.redd.it/5s9r5puia0t51.png?width=1910&format=png&auto=webp&s=b685ba95b4d3ec3d2e2ae971051b81d385f17d65)
+![enter image description here](https://preview.redd.it/y23kp99ja0t51.png?width=1920&format=png&auto=webp&s=dd8ba90b90bc79bae1a1bac6f12f9edae6b15b72)
+![enter image description here](https://preview.redd.it/bjrdpokja0t51.png?width=2880&format=png&auto=webp&s=3e545817eb7523a2446090026fec7274bd137908)
 
 ## Noki Bay
 
@@ -562,9 +536,7 @@ Add steps here
 _Collect all 30 Blue Coins in Noki Bay_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+![enter image description here](https://preview.redd.it/j5oy5kzja0t51.png?width=3840&format=png&auto=webp&s=3329e83ba9e3e618755889c71f536762b2b8ac24)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/456281.png">
 
@@ -619,9 +591,7 @@ Add steps here
 _Collect all 30 Blue Coins in Pianta Village_
 </pre></big>
 
-[Video Guide](Add video link here)
-
-Add steps here
+![enter image description here](https://preview.redd.it/gg3xb4eka0t51.png?width=3840&format=png&auto=webp&s=86921b2f15df69c62dd342de747cd32e2c08165a)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/456282.png">
 
