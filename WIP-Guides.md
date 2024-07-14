@@ -22,6 +22,11 @@ List of WIP Guides (Alphabetical, ordered by console)
 |:--|:--|:--|
 |\~Hack~ Final Fantasy IV: Ultima|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Final-Fantasy-IV:-Ultima-(SNES))|[1072](https://retroachievements.org/game/1072)
 
+### GameCube
+|Game|Guide/Status|RA Page|
+|:--|:--|:--|
+|Super Mario Sunshine|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Super-Mario-Sunshine-(GameCube))|[6049](https://retroachievements.org/game/6049)
+
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
