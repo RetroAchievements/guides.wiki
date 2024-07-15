@@ -6,6 +6,7 @@ List of WIP Guides (Alphabetical, ordered by console)
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |\~Homebrew~ Hime's Quest|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Homebrew~-Hime's-Quest)|[22353](https://retroachievements.org/game/22353)
+
 ### Game Boy Advance
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
@@ -21,11 +22,6 @@ List of WIP Guides (Alphabetical, ordered by console)
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |\~Hack~ Final Fantasy IV: Ultima|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Final-Fantasy-IV:-Ultima-(SNES))|[1072](https://retroachievements.org/game/1072)
-
-### GameCube
-|Game|Guide/Status|RA Page|
-|:--|:--|:--|
-|Super Mario Sunshine|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Super-Mario-Sunshine-(GameCube))|[6049](https://retroachievements.org/game/6049)
 
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
