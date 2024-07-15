@@ -72,7 +72,7 @@ Before you press A, press B to enable the Sound (which is off by default), then 
 Complete 30 tasks without having more than a single popup active at a time
 </pre></big>
 
-This one requires a bit more strategy and patience. Instead of spamming the A button like a maniac, you gotta press it once per time. Wait a bit, then press the button once. It takes a bit of time, but it's not that big of a deal.
+This one requires a bit more strategy and patience. Instead of spamming the A button like a maniac, you gotta press it once at a time (aka only one THAT WAS EZ! message on screen). Wait a bit, then press the button again, then repeat the process. It takes some of time, but it's not that big of a deal compared to what comes below.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/240791.png">
 
@@ -81,7 +81,7 @@ This one requires a bit more strategy and patience. Instead of spamming the A bu
 Starting from 0, Reach 255 tasks completed in under 40 seconds.
 </pre></big>
 
-Easily the most stressing cheevo out of this simple set. **I highly recommend mapping multiple buttons to the A button, especially on mobile.** This one will take a few to a lot of tries if you don't/can't talk that fast. If you call the cheevo, DO NOT RESET THE GAME. Just press A until you get back to 0. This is especially useful when trying to get into the only leaderboard of this game (hold the B button for 5 seconds after you've finished).
+Easily the most stressing cheevo out of this simple set. **I highly recommend mapping multiple buttons to the A button, especially on mobile.** This one will take a few to a lot of tries if you don't/can't press buttons that fast. If you fail the cheevo, DO NOT RESET THE GAME. Just keep pressing A until you get back to 0. This is especially useful when trying to get into the only leaderboard of this game (hold the B button for 5 seconds after you've finished to post your high score).
 
 # 3) Conclusion
 Free points for you. It's not much, but it's something.
