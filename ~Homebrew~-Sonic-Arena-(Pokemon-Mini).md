@@ -67,7 +67,7 @@ Score 99 points
 Score so many points that the score rolls back to 0.
 </pre></big>
 
-You're not gonna believe this, but the game is so easy you can just jump wherever you started. Yes, it's that easy. Add your trusty fast-forward feature and you can get on the leaderboard!
+You're not gonna believe this, but the game is so easy you can just jump at the same place you started. Yes, it's that easy. Add your trusty fast-forward feature and you could get onto the leaderboard and get a high score!
 
 # 3) Conclusion
 
