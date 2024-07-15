@@ -1,3 +1,4 @@
+
 ![Banner](https://cdn2.steamgriddb.com/hero_thumb/9a60f48f5298395dc0d6e0cf062d8cd7.png)
 
 # Synopsis
@@ -11,6 +12,8 @@
 |Hardest achievement of the set|[Horticulture Hero](https://retroachievements.org/achievement/399782) (25)|
 
 # Introduction
+
+Super Mario Sunshine is a 3D platforming game for the GameCube, released in 2002. It is the ninth entry in the Super Mario series and the second 3D entry in the series. The game's principal mechanic centers around F.L.U.D.D., a refillable water device that can be used to spray enemies and goop, hover or launch through the air, and dash at high speeds.
 
 # Progression
 
