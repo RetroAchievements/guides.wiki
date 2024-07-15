@@ -13,7 +13,7 @@
 
 # Introduction
 
-Super Mario Sunshine is a 3D platforming game for the GameCube, released in 2002. It is the ninth entry in the Super Mario series and the second 3D entry in the series. The game's principal mechanic centers around F.L.U.D.D., a refillable water device that can be used to spray enemies and goop, hover or launch through the air, and dash at high speeds.
+Super Mario Sunshine is a 3D platforming game for the GameCube, released in 2002. It is the ninth entry in the Super Mario series and the second 3D entry in the series. The game's revolves around F.L.U.D.D., a refillable water device that can be used to spray enemies and goop, hover/launch through the air, and dash at high speeds.
 
 # Progression
 
