@@ -116,7 +116,7 @@ _Collect the final Shine Sprite in Corona Mountain_
 
 The final showdown is with Bowser Jr. and none other than Bowser himself, having some family bath time. Mario will be constantly attacked with fire and Bullet Bills. Make your way around the bathtub and look for the big fire emblems. Use you Rocket Nozzle above these emblems, and perform a Ground Pound at the peak of the jump. This will allow you to reach terminal velocity during the ground pound to break the fire emblems. Break all of them to claim victory and collect the final Shine Sprite.
 
-Tip: You can spray bowser to stun him for a short period of time.
+Tip: You can spray Bowser to stun him for a short period of time.
 
 # Completion
 
