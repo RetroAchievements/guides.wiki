@@ -1640,6 +1640,9 @@ First start using the Turbo Nozzle, and then perform a Spin Jump while still usi
 Thank you so much a-for-to playing my set!
 
 Guide Author/Achievement Developer: [timenoe](https://retroachievements.org/user/timenoe)
+
 References: [MarioWiki](https://www.mariowiki.com/Delfino_Plaza)
+
 Blue Coin Maps: [branflakv](https://www.reddit.com/user/branflakv/)
+
 Nozzle Box Screenshots: [MisirterE](https://www.reddit.com/user/MisirterE/)
