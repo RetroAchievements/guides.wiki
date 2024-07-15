@@ -10,7 +10,7 @@ Zupapa! is an arcade game for the Neo Geo MVS with lots of cute and colorful pix
 ## How to play
 
 ### Basics
-The game only uses directional movement controls and two keys: one for jumping/stepping (B) down and another for punching/throwing (A).
+The game only uses directional movement controls and two keys: one for jumping/stepping down (B) and another for punching/throwing (A).
 
 Your goal is to clear the stage by defeating your enemies by touching them when they are stunned. There are 9 Worlds in the game, and all of them (except the last one) have 5 stages. The last stage of the World always has a boss.
 
