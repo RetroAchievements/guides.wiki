@@ -8,7 +8,7 @@
 - [NES/Famicom Disk System](NES)
 - [SNES/Super Famicom](SNES)
 - [Nintendo 64(DD)](Nintendo-64)
-- [GameCube](GameCube) (Nothing yet!)
+- [GameCube](GameCube)
 - [Nintendo DS](Nintendo-DS)
 - [Nintendo DSi](Nintendo-DSi) (Nothing yet!)
 - [Pokémon Mini](Pokemon-Mini)
