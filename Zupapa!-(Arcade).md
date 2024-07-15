@@ -5,7 +5,7 @@
 
 ## Preface
 
-Zupapa! is an arcade game for Neo Geo MVS with lots of cute and colorful pixel art. I remember playing it as a kid, so here I revisited the game and made an achievement set for it. The basic part of the set (aka progression) doesn't have restrictions on how to play. However, there are also challenge achievements, which require specific settings. The default ones should be good enough. I also intended to make the set multiplayer friendly, so you can invite another person to play the game with you (unfortunately, there is one achievement which had to be done in 1-player mode, as that's the requirement from the game developers). It is possible to get all achievements in one playthrough.
+Zupapa! is an arcade game for the Neo Geo MVS with lots of cute and colorful pixel art. I remember playing it as a kid, so here I revisited the game and made an achievement set for it. The basic part of the set (aka progression) doesn't have restrictions on how to play. However, there are also challenge achievements, which require specific settings. The default ones should be good enough. I also intended to make the set multiplayer friendly, so you can invite another person to play the game with you (unfortunately, there is one achievement which had to be done in 1-player mode, as that's the requirement from the game developers). It is possible to get all achievements in one playthrough.
 
 ## How to play
 
