@@ -178,7 +178,7 @@ The best stages to get this achievement:
 Get Golden Zupapa on any stage [Difficulty 4 or higher]
 </pre></big>
 
-To get the Golden Zupapa (which is worth 10000 points) you have to clear the stage by beating only one enemy (and clearing the rest with its circle-combo). In fact, the game ggives you a guide on how to do that in one of the demos (and showing it on Japanese World Stage 1, which is probably the easiest stage to try this challenge).
+To get the Golden Zupapa (which is worth 10000 points) you have to clear the stage by beating only one enemy (and clearing the rest with its circle-combo). In fact, the game gives you a guide on how to do that in one of the demos (and showing it on Japanese World Stage 1, which is probably the easiest stage to try this challenge).
 
 ### The Great Zupapa Will Not Be Defeated
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/433883.png">
@@ -233,5 +233,5 @@ You probably won't get this on your first playthrough, but if you know the world
 * The game was developed by Face in 1994, showcased back then at AOU Show and appeared in multiple publications, but it was eventually released much later in September 2001 by SNK.
 * The game has free play mode, where you don't need credits to continue. However, in this mode the game sometimes doesn't let the player continue the game (I would consider it a bug).
 * At the end of the game, we have credits with names of fictional characters in the game, but there is no information about the real people who made it.
-* At the credits scene, we have the text "Zupapa Episode 1", which could suggest, that sequel was being considered (and we didn't get it).
+* At the credits scene, we have the text "Zupapa Episode 1", which could suggest, that a sequel was being considered and/or developed (and we didn't get it).
 * The game was re-released on modern platforms (PC, Xbox, Playstation, Nintendo Switch, Android, iOS) in the ACA NEOGEO series by HAMSTER Corporation.
