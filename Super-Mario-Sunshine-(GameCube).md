@@ -1234,7 +1234,7 @@ It takes 4 rockets to defeat Mecha-Bowser. All 4 can be done towards the second 
 
 <big><pre>
 [Nice Place You Got Here (10)](https://retroachievements.org/achievement/397012)
-_Enter The Beach Cannon's Secret in Episode 2 of Pinna Park without defeating Monty Mole_
+_Enter The Beach Cannon's Secret in Episode 2 of Pinna Park without picking up a Bob-omb_
 </pre></big>
 
 Right after Monty throws a Bob-omb, perform a Dive directly towards him. You'll be able to enter the secret just as he's retreating into the red Cannon.
