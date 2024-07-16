@@ -1493,10 +1493,10 @@ The intended way to complete this episode is to traverse under the village, but 
 
 <big><pre>
 [Chain Chomp Whisperer (10)](https://retroachievements.org/achievement/399822)
-_Have the Chain Chomp jump into the spa in Episode 4 of Pianta Village without pulling it directly into the spa_
+_Have the Chain Chomp jump into the spa in Episode 4 of Pianta Village while standing on the dirt path_
 </pre></big>
 
-In other words, Mario must not be between the Chain Chomp and the spa. Lead the Chain Chomp towards the spa. Just after it reaches the spa and turns out, pull its chain. This will cause the Chain Chomp to jump directly into the spa.
+Lead the Chain Chomp towards the spa. Just after it reaches the spa and turns out, pull its chain. This will cause the Chain Chomp to jump directly into the spa.
 
 [Video Guide](https://youtu.be/pXIgm-SUhh0)
 
