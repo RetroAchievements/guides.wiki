@@ -258,6 +258,9 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]
 > - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/the-hive)
 > - [No Weapon Video](https://www.youtube.com/watch?v=NEN2ppPDrv8)
 > - [No Damage Video](https://www.youtube.com/watch?v=Ey4zWIoyMdQ)
+> - B1F Elevator Control Room:
+>   - B2F: `3555`, `5315` or `8211`
+>   - Hospital Rooftop: `0930`
 > - Rank S (Below 10 mins.)
 
 #### Complete Stage
@@ -301,6 +304,12 @@ Obtain all "The Hive" Events [Infinity Allowed]
 
 > [!TIP]
 > - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/hellfire)
+> - [No Weapon Video](https://youtu.be/Vg5GCoM0_yE?si=nEwMU6j5gk6FClBA&t=863)
+> - [No Damage Video](https://youtu.be/2BR2WblcXo4?si=ahWNo7GnxE-KSnnP)
+> - 2F:
+>   - Room 204 (Puzzle Map): `No. 1 (Room 102)`, `No. 2 (Room 103)`, `No. 3 (Room 104)`, `No. 4 (Room 202)`
+>   - Security Office: `0721`, `2287`, `5128` or `6354`
+> - 1F Room 101: `BAE`, `DCH`, `GGF` or `JIA`
 > - Rank S (Below 9 mins.)
 
 #### Complete Stage
