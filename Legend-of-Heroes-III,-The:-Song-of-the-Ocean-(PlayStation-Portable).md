@@ -1124,10 +1124,700 @@ Story-related, cannot be missed. Triggers after crossing the checkpoint east of 
 
 </details>
 
+***
 
+### Chapter 4
 
+***
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280602.png">
 
+<big><pre>
+[Wishes for a Happy Marriage (3)](https://retroachievements.org/achievement/253092)
+_Give a performance to celebrate the marriage of the newlywed couple on Grim Bridge._
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before heading to the Oasis.**
+
+Before heading up the Grim Bridge, head to the left to see two people starting at the ocean. Give them a performance and the achievement is yours.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280603.png">
+
+<big><pre>
+[Making a Wish Come True (3)](https://retroachievements.org/achievement/253093)
+_Play for a tour group and receive 100 gents as a tip._
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before heading to the Oasis.**
+
+After joining in on the guide's tour group, talk to the man on the right side to perform. Play any song, and get 100 gents as a tip.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280604.png">
+
+<big><pre>
+[The Boy Became a Man (3)](https://retroachievements.org/achievement/253094)
+_Purchase Doll Knight 17 at the Western Checkpoint._
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before finishing business at the Limestone Cave definitively.**
+
+At the western checkpoint just past the Grim Bridge, head to the tool shop and buy Doll Knight 17.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280605.png">
+
+<big><pre>
+[The Battle between Red and Blue (3)](https://retroachievements.org/achievement/253095)
+_After Fred joins the party, get Doll Knight 18 from the Jeweler in the Oasis._
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before finishing business at the Limestone Cave definitively.**
+
+Once Fred is in your party, head to the Jeweler to receive Doll Knight 18.
+
+<details>
+<summary>
+
+### Story-related achievement in toggle: 1
+</summary>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280966.png">
+
+<big><pre>
+[The Sins of the Past (5)](https://retroachievements.org/achievement/253335)
+_After finding the Resonance Stone of Fire, find the true reason the Underground Ruins were created._
+</pre></big>
+
+Story-related, cannot be missed. Happens after finding the Resonance Stone, and witnessing the cutscene afterwards.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280604.png">
+
+<big><pre>
+[The Burning Roars (3)](https://retroachievements.org/achievement/253338)
+_Purchase Doll Knight 19 in Ened._
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Heading to the docks in Ened at the end of the chapter.**
+
+Head to Ened after having found the Resonance Stone of Fire, and buy Doll Knight 19 from the tool shop. This achievement can be obtained all the way until the end of Chapter 4.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280969.png">
+
+<big><pre>
+[Solving the Mystery of the Harp (3)](https://retroachievements.org/achievement/253340)
+_Obtained Fred Book 9 from Fin in Ened._
+</pre></big>
+
+-=MISSABLE=-
+    
+**Point of no return: Before finishing business at the Limestone Cave definitively.**
+
+Talk to Fin to the south of the tavern to obtain Fred Book 9. This must absolutely be done before heading to the Limestone Cave again, otherwise you will miss out on this book.
+
+<details>
+<summary>
+
+### Story-related achievement in toggle: 4
+</summary>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280968.png">
+
+<big><pre>
+[Remembering Past Meetings (5)](https://retroachievements.org/achievement/253339)
+_Find the Resonance Stone Darkness._
+</pre></big>
+
+Story-related, cannot be missed. Triggers after finding the Resonance Stone in Oasis.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281022.png">
+
+<big><pre>
+[The Test of the Spirits (10)](https://retroachievements.org/achievement/253506)
+_After passing all the tests of the spirits, gain the Resonance Stone of Spirit._
+</pre></big>
+
+Story-related, cannot be missed. Triggers after finding the Resonance Stone in the Limestone Cave.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281254.png">
+
+<big><pre>
+[Time to Chop Some Firewood (5)](https://retroachievements.org/achievement/253652)
+_Defeat the Wood Soldiers in front of the ruined chapel in Selbart._
+</pre></big>
+
+Story-related, cannot be missed. Triggers after defeating the Wood Soldiers at Selbart.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281261.png">
+
+<big><pre>
+[Time to Set Sail (10)](https://retroachievements.org/achievement/253654)
+_After fighting off many wooden soldiers, board the Planetos II and depart for the Numeros Empire and the conclusion of chapter 4._
+</pre></big>
+
+Story-related, cannot be missed. Triggers after boarding the Planetos II and ending Chapter 4.
+
+</details>
+
+***
+
+### Chapter 5
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281427.png">
+
+<big><pre>
+[The Outcome of the Death Match (3)](https://retroachievements.org/achievement/253843)
+_Received Doll Knight 20 from Kiska in Gezalg_
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before approaching the Soldiers' Barracks in Gezalg.**
+
+Yet again a very tight window. When you enter Gezalg and are stopped by Kiska, rather than continuing on in town, go to the house behind you and talk to him again for Doll Knight 20. Triggering any event in town will void this achievement.
+
+<details>
+<summary>
+
+### Story-related achievement in toggle: 1
+</summary>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281490.png">
+
+<big><pre>
+[Stick and Stones Will Break Their Bones (5)](https://retroachievements.org/achievement/253855)
+_Successfully escape from Gezalg._
+</pre></big>
+
+Story-related, cannot be missed. Triggers after leaving Gezalg.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281564.png">
+
+<big><pre>
+[The Design of Puppeteers (3)](https://retroachievements.org/achievement/253924)
+_Purchase Doll Knight 21 in Cleda._
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before heading to Pucasas.**
+
+Once in Cleda, head to the tool shop and buy Doll Knight 21.
+
+<details>
+<summary>
+
+### Story-related achievement in toggle: 5
+</summary>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281712.png">
+
+<big><pre>
+[Dangerous Reflections (5)](https://retroachievements.org/achievement/254184)
+_After defeating the party's mirror selves, obtain the Resonance Stone of Mirror_
+</pre></big>
+
+Story-related, cannot be missed. Triggers after obtaining the Resonance Stone in the Mirror Cave.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281713.png">
+
+<big><pre>
+[Taking Out the Wood Army Whittle By Whittle (10)](https://retroachievements.org/achievement/254185)
+_Defeat all the wood soldiers threatening Gezalg._
+</pre></big>
+
+Story-related, cannot be missed. Triggers after taking care of all 9 encounters involving wood soldiers around Gezalg.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281715.png">
+
+<big><pre>
+[Going Against the Grain (10)](https://retroachievements.org/achievement/254187)
+_Defeat the Resonant Soldier and obtain the Resonance Stone Confusion._
+</pre></big>
+
+Story-related, cannot be missed. Triggers after defeating the Resonant Soldier and obtaining the stone.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281716.png">
+
+<big><pre>
+[Quite the Sunburn (10)](https://retroachievements.org/achievement/254188)
+_Defeat Ambassador Bureger._
+</pre></big>
+
+Story-related, cannot be missed. Triggers after the final fight with Ambassador Bureger.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281771.png">
+
+<big><pre>
+[No Strings Attached (5)](https://retroachievements.org/achievement/254211)
+_Successfully fool the Numeros soldiers by defeating the fake wood soldiers._
+</pre></big>
+
+Story-related, cannot be missed. Triggers after defeating the fake wood soldiers as Pucases.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282078.png">
+
+<big><pre>
+[Grand Finale - A Brief Peace (3)](https://retroachievements.org/achievement/254259)
+_Purchase Doll Knight 22 in Pucasas._
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before leaving to the checkpoint east of Pucasas.**
+
+Once in Pucasas, head to the tool shop and buy Doll Knight 22.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282079.png">
+
+<big><pre>
+[Reporting For Duty! (10)](https://retroachievements.org/achievement/254260)
+_Accomplish all tasks and gather all possible information while Forte is delivering rations by himself._
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before talking to the cook after delivering four dishes.**
+
+There are a total of 12 tasks to do while controlling Forte by himself. Several of these are part of the story, such as delivering the four rations and then the three books after, as well as seeing Rish escorted out of the throne room. There are only two that are optional at this point, which are talking to the soldier in the top-right of the castle to learn about Aria, as well as another book in the data room that is not mandatory.
+
+<details>
+<summary>
+
+### Story-related achievement in toggle: 2
+</summary>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282082.png">
+
+<big><pre>
+[A Sticky Situation (5)](https://retroachievements.org/achievement/254261)
+_Obtain the Resonance Stone Quagmire._
+</pre></big>
+
+Story-related, cannot be missed. Triggers after finding the Resonance Stone in the Mud Cave.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282084.png">
+
+<big><pre>
+[Overwhelming Darkness (10)](https://retroachievements.org/achievement/254263)
+_Deal with the results of the Empire's failed experiment, concluding chapter 5._
+</pre></big>
+
+Story-related, cannot be missed. Triggers after the fight with the experiment that ends Chapter 5.
+
+</details>
+
+***
+
+### Chapter 6
+
+***
+
+<details>
+<summary>
+
+### Story-related achievement in toggle: 1
+</summary>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282267.png">
+
+<big><pre>
+[The McBain Company Here to Clean Up Again (5)](https://retroachievements.org/achievement/254580)
+_Help the people at the checkpoint deal with the wood soldiers running amok._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after the second fight at the checkpoint.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282268.png">
+
+<big><pre>
+[Death Match against a Bylodine Soldier (3)](https://retroachievements.org/achievement/254581)
+_Receive Fred Book 10 from Yajji at the Burodain Checkpoint after assisting with the wood soldiers._
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before rescuing Prince Duorl.**
+
+Talk to Yajji standing near the beds of the guards to receive Fred Book 10.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282306.png">
+
+<big><pre>
+[Dealing with the Cache of Wood (5)](https://retroachievements.org/achievement/254610)
+_Find and defeat a bunch of wood soldiers in the Badel Cave before going to Grabadel.  Cannot be done on NG+_
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before entering Grabadel.**
+
+Before heading to Grabadel, head to the cave that you will find if you keep going right from the checkpoint. Here you will be faced with four battles again wood soldiers. **Make absolutely sure to do this on your first playthrough.**
+
+<details>
+<summary>
+
+### Story-related achievement in toggle: 1
+</summary>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282307.png">
+
+<big><pre>
+[Just a Light, Right? (5)](https://retroachievements.org/achievement/254611)
+_See the strange light that appears at Rect Island for the first time._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after witnessing the strange light watching from the north wall.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282308.png">
+
+<big><pre>
+[God Has No Mercy! (3)](https://retroachievements.org/achievement/254612)
+_Received Fred Book 11 from the librarian in Grabadel Castle._
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before heading out to rescue Prince Duorl.**
+
+Once you gain access to the library in the castle, talk to the librarian at the bottom of the room to obtain Fred Book 11.
+
+<details>
+<summary>
+
+### Story-related achievement in toggle: 2
+</summary>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282310.png">
+
+<big><pre>
+[Timber! (5)](https://retroachievements.org/achievement/254613)
+_Assist Prince Duorl with clearing Badel Cave of wood soldiers and stop them from creating more._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after dealing with the final wood soldiers at the end of the cave.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282311.png">
+
+<big><pre>
+[It's About Time! (5)](https://retroachievements.org/achievement/254614)
+_Receive the Resonance Stone of Time from Prince Duorl._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after receiving the Resonance Stone from Duorl.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282452.png">
+
+<big><pre>
+[Avoiding the Cracks Like a Pro (10)](https://retroachievements.org/achievement/254636)
+_Navigate through all the Rect Island floor puzzles and reach the abandoned buildings without falling more than four times.  Reload save before pressing the first switch to retry._
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before solving the final puzzle on Rect Island.**
+
+For the first three floors, you only need to avoid the brown squares, as this will reset the puzzle. Walking on any other square is fair game. The last two floors follow the same idea, but you also need to watch out for floors with cracks in them. You can walk back as many times as you want, so just try to find the path with trial and error.
+
+<details>
+<summary>
+
+### Story-related achievement in toggle: 2
+</summary>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282458.png">
+
+<big><pre>
+[Only One Stone Left! (10)](https://retroachievements.org/achievement/254639)
+_Defeat the old Wood Soldiers and use Leone's message to obtain the Resonance Stone Hermit._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after receiving the Resonance Stone at Rect Island.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282459.png">
+
+<big><pre>
+[The Hermit Opens the Way Forward (10)](https://retroachievements.org/achievement/254640)
+_Find the path to Another World and complete chapter 6._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after departing for Another World.
+
+</details>
+
+***
+
+### Chapter 7
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282461.png">
+
+<big><pre>
+[Information Gatherer (5)](https://retroachievements.org/achievement/254641)
+_Learn about Another World from the people of Aprout_
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before leaving for Esfin.**
+
+There are a total of 10 conversations to be had. Talk to every NPC in town and near the boat, as well as witnessing the event when nearing the exit of town. Finally, after having talked to the grandma, head back to the boat and talk to the two NPCs there staring at the boat again.
+
+<details>
+<summary>
+
+### Story-related achievement in toggle: 1
+</summary>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282487.png">
+
+<big><pre>
+[Such a Warm Welcome (5)](https://retroachievements.org/achievement/254673)
+_Defeat the monsters summoned by the three masked people in the Fossil Forest._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger shortly after the battle with the summoned monsters in Fossil Forest.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282562.png">
+
+<big><pre>
+[Knowledge Seeker (5)](https://retroachievements.org/achievement/254747)
+_Before getting turned away at the palace, speak with the citizens of Esfin and learn more about how the land is ruled._
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before walking up to the palace in Esfin.**
+
+Before approaching the palace, talk to every NPC in town. There are a total of 8 conversations to be had for this achievement.
+
+<details>
+<summary>
+
+### Story-related achievement in toggle: 1
+</summary>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282577.png">
+
+<big><pre>
+[A Look into the Future (5)](https://retroachievements.org/achievement/254762)
+_Gain an audience with Queen Merveel, learn about the Otherworldly Moon, Leone's possible whereabouts and see some familiar faces._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after the conversations with Queen Merveel.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282675.png">
+
+<big><pre>
+[A Great Source of History (5)](https://retroachievements.org/achievement/254888)
+_After speaking with Queen Merveel, explore Esfin Castle to gain more information before departing for the Neverdawn Land._
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: Before going back to Aprout.**
+
+There are three locations to check out before going to bed, which include: the library in the top-left, the library in the bottom-right, and the sleeping location where you will find more information about Leone. Keep the sleeping location one for last, and check the red exclamation at each location to get this achievement.
+
+<details>
+<summary>
+
+### Story-related achievement in toggle: 4
+</summary>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282672.png">
+
+<big><pre>
+[Breaking the Sound Barrier (5)](https://retroachievements.org/achievement/254879)
+_Solve the puzzle of the Ancient Ruins and release the barrier._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after solving the puzzle at the Ancient Ruins.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282676.png">
+
+<big><pre>
+[A Girl Worth Saving (10)](https://retroachievements.org/achievement/254889)
+_After a long journey, find Leone and also meet a very special little girl._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after finding Leone beyond the ruins.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282677.png">
+
+<big><pre>
+[A Better Way Exists (10)](https://retroachievements.org/achievement/254890)
+_Defeated the assassins sent by Revas._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after defeating the assassins at Leone's Hut.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282678.png">
+
+<big><pre>
+[Time to Save Borth Worlds (10)](https://retroachievements.org/achievement/254892)
+_Deal with the Guard Core and get the Resonance Stone of Birth.  Now all Resonance Stones have been found and chapter 7 is complete._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after the boss fight with the Guard Core.
+
+</details>
+
+***
+
+### Final Chapter**
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282692.png">
+
+<big><pre>
+[A Donation of Much Academic Worth (5)](https://retroachievements.org/achievement/254900)
+_Agree to donate all the Fred Books to the Grabadel Library and get a Magnolia Catapult in return._
+</pre></big>
+
+**Point of no return: The end**
+
+-=MISSABLE=-
+
+After having found every Fred Book, head to the library in Grabadel Castle and talk to the librarian to exchange them for the Magnolia Catapult.
+
+<details>
+<summary>
+
+### Story-related achievement in toggle: 7
+</summary>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282693.png">
+
+<big><pre>
+[The First of the Guardians (5)](https://retroachievements.org/achievement/254901)
+_Defeat the guardian of the ruins._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after defeating the first guardian in the ruins.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282694.png">
+
+<big><pre>
+[In Deep Waters (5)](https://retroachievements.org/achievement/254902)
+_Defeat the Heavy Arms and Fireballs guarding a trap in the barometric control room._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after defeating the second guardians in the ruins.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282820.png">
+
+<big><pre>
+[The Ensemble of Wind and Thunder (5)](https://retroachievements.org/achievement/255046)
+_Successfully combine Light and Wind and defeat the first set of guardians in the Water Cloister._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after defeating the first set of guardians in the Water Cloister.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282821.png">
+
+<big><pre>
+[The Ensemble of Fire and Wind (5)](https://retroachievements.org/achievement/255047)
+_Successfully combine Fire and Wind to defeat the second set of guardians._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after defeating the second set of guardians in the Water Cloister.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282822.png">
+
+<big><pre>
+[The Ensemble of Fire and Darkness (5)](https://retroachievements.org/achievement/255048)
+_Successfully combine Fire and Darkness to defeat the third set of guardians._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after defeating the third set of guardians in the Water Cloister.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282823.png">
+
+<big><pre>
+[The Ensemble of Earth and Darkness (5)](https://retroachievements.org/achievement/255049)
+_Successfully combine Earth and Darkness to defeat the fourth set of guardians._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after defeating the fourth set of guardians in the Water Cloister.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282824.png">
+
+<big><pre>
+[The Final Ensemble (10)](https://retroachievements.org/achievement/255050)
+_Show your incredible skill with the Resonance Stones by combing Water, Light and Earth along with Mind's Eye to defeat the final set of guardians._
+</pre></big>
+
+Story-related, cannot be missed. Will trigger after defeating the fifth set of guardians in the Water Cloister.
+
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282826.png">
+
+<big><pre>
+[Kindling Dreams (5)](https://retroachievements.org/achievement/255052)
+_Traded all volumes of Doll Knight to Esil for either a Blueknight Sword, Black Glove or Blazing Claw._
+</pre></big>
+
+-=MISSABLE=-
+
+**Point of no return: The end.**
+
+After having collected every Doll Knight, head to Esil at the inn in Grabadel to exchange for an item. He will appear there after having raised the Heavenly Cloister.
+
+<details>
+<summary>
+
+### Story-related achievement in toggle: 2
+</summary>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282827.png">
+
+<big><pre>
+[The Plans Are Failing (10)](https://retroachievements.org/achievement/255053)
+_Defeat Stigma._
+</pre></big>
+
+Story-related, cannot be missed. Triggers after the boss fight with Stigma.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282828.png">
+
+<big><pre>
+[The Performance of Their Lives (25)](https://retroachievements.org/achievement/255054)
+_Defeat Dogma and watch the ending._
+</pre></big>
+
+Story-related, cannot be missed. Triggers after beating the game. Congratulations!
+
+</details>
 
 ## Step 2: Dummy Step 2 | **Total points: 999**
 
