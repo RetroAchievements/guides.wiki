@@ -1,0 +1,735 @@
+
+![Banner](https://cdn2.steamgriddb.com/hero_thumb/be767243ca8f574c740fb4c26cc6dceb.jpg)
+
+# Synopsis
+|   |   |
+|:--|:--|
+|**Set Difficulty**|5/10|
+|**Approximate time to master**|30 hours|
+|**Minimum numbers of playthroughs needed**|3|
+|**Number of missable achievements**|12+|
+|**Does difficulty affect achievements?**|N/A|
+|**Hardest achievement of the set**|[Love Hurts](https://retroachievements.org/achievement/427592) (25)|
+
+# Introduction
+
+_**Eternal Darkness: Sanity's Requiem**_ is an action-adventure survival horror game developed by Silicon Knights, and produced and directed by Denis Dyack. It tells the story of ancient gods vying for power, putting you in the role of deciding which god takes power, and then defeating them. The game visits a small number of locations repeatedly, such as a forgotten city, the ruins of Angkor Thom in Cambodia, the Oublié Cathedral in Amiens, France, and the Roivas family mansion in (regrettably) Rhode Island.
+
+This game features two interesting mechanics:
+1. At the end of the first chapter, you get an opportunity to make a significant choice which decides which of three ancient gods Pious, our _player-character-cum-villain_, is aligned with. This has significant impact on the cutscenes, minor impact on the story, and changes what "flavor" of enemies the player will encounter throughout the game. We will talk more about this below.
+2. In addition to a health meter and a magick meter (the "k" is important here), standard for adventure games, there is a third bar: a sanity meter, in green. When your character beholds sights too strange or grotesque to be believed, their sanity will be lowered. When they deliver a finishing blow to these vulgar abominations, the sanity bar will refill a bit. Once your sanity is empty, further sanity-draining effects will instead deal health damage.
+
+Additionally, as the sanity meter lowers, strange effects begin to happen. You might see blood flowing from the walls. You might hear voices that shouldn't be there. Maybe it isn't the game at all. Maybe you are the one starting to see things. Are you feeling alright? Maybe you should take a break, dear reader.
+
+# Getting Started
+
+A few things you'll want to know before you start your playthrough.
+1. Turn up the brightness. This game can be dark and oversaturated at times. Raising the brightness will help you quite a bit.
+2. **Save Often!** You cannot save in rooms with enemies or traps, so don't wait until things get dire, or you might find it hard to find a place to save. The chapter challenge achievements may not work when you load in the middle of a chapter, so I recommend keeping one save before you start a new chapter, and another one for saving in the middle of a chapter. We will talk more about the chapter challenges below.
+3. Which alignment you choose in Chapter 1 matters more than you might think. I am going to outline the three ancients and what to expect from a playthrough with each one of them. The ancient Pious aligns himself will affect the alignment of the majority (but not all) of the creatures you will encounter. You'll have to do them all if you want to master the set, but if you just want to beat the game, here is what you need to know to have the most enjoyable time:
+
+# The Ancients
+
+* **Chattur'gha** 🔴 dominates **Xel'lotath** 🟢 with strength, but is weak to the magick of **Ulyaoth** 🔵.
+* **Ulyaoth** 🔵 dominates **Chattur'gha** 🔴 with magick, but is weak to the cunning of **Xel'lotath** 🟢.
+* **Xel'lotath** 🟢 dominates **Ulyaoth** 🔵 with cunning, but is weak to the strength of **Chattur'gha** 🔴.
+* If you need a mnemonic to help you remember, it's Pokémon rules (water beats fire, grass beats water, fire beats grass) 
+
+## Chattur'gha, the Warrior 🔴
+
+**Chattur'gha** 🔴 is the ancient most closely associated with your _health meter_. Creatures aligned with **Chattur'gha** have red, sinewy, muscular bodies, a huge amount of health, and-- frankly-- hit like a truck. If you are trying to do the chapter challenges, which focus on either not taking any damage, or not using restorative abilities, this playthrough might make your life tough. Fortunately, they don't drain as much sanity as other creatures, so there are some benefits, but their health pool is going to make fights against crowds a pain.
+
+## Ulyaoth, the Sorcerer 🔴
+
+**Ulyaoth** 🔵 is the ancient most closely associated with your _magick meter_. Creatures aligned with **Ulyaoth** share in his design: **Ulyaoth**'s form is similar to that of a jellyfish, and so his creatures look drowned or gelatinous as well. **Ulyaoth**'s creatures have an average amount of health, and are often easily downed (which you need to do to deliver a finishing blow to restore sanity), but many of them drain your magick meter. In a normal playthrough this would be tedious, but as you won't be using as much magick in the chapter challenges, this might be an acceptable compromise.
+
+## Xel'lotath, the Scholar 🟢
+
+**Xel'lotath** 🟢 is the ancient most closely associated with your _sanity meter_. Creatures aligned with **Xel'lotath** have a miserable, wrapped appearance, relatively low health, and are downed somewhat easily. They can still function even when body parts are removed, and they inflict sanity damage, often repeatedly, during combat. Of the three alignments, **Xel'lotath** zombies are the only ones who are susceptible to fire, which can down them in one hit, leaving them free for a finishing blow if you don't wait too long. If you are planning to do the chapter challenges on **Xel'lotath**, be warned: you will need to be much more diligent about sanity management or you will quickly find yourself losing health.
+
+## Mantorok, the Corpse God 🟣
+
+**Mantorok** 🟣 is the god of chaos and is not an alignment that Pious can choose. **Mantorok**'s role is to keep balance among the other ancients, but due to a binding spell that Pious casts in Chapter 2, **Mantorok**'s power is weakened. Occasionally, you will encounter zombies that look black and withered. These husks are considered to be aligned with **Mantorok**. They are extremely weak, except in large numbers, and are also susceptible to fire.
+
+# Achievement Information
+
+The achievements have been ordered by chapter, for your convenience. This will not be a complete walkthrough of the game, but will include information you might want to know to get each achievement.
+
+## Full Game
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494524.png">
+
+<big><pre>
+[Ackbar Is Pleased (25)](https://retroachievements.org/achievement/427600)
+_Complete the game without ever ending up in the trapper dimension_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493309.png">
+
+<big><pre>
+[Yer a Wizard, Alex (10)](https://retroachievements.org/achievement/437285)
+_Collect every Circle of Power, Rune, Codex and Spell Scroll in the game_
+</pre></big>
+
+## Chapters
+
+### Chapter Interludes
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493263.png">
+
+<big><pre>
+[Goodbye, Reality (5)](https://retroachievements.org/achievement/425074)
+_As Alex Rovias, find and read all three letters of Maximillian Rovias' journal_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493264.png">
+
+<big><pre>
+[Your Exploits Tell a Tale That's Sad and Boring (5)](https://retroachievements.org/achievement/427575)
+_Find and read all three notes and letters from Edward_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493308.png">
+
+<big><pre>
+[What Lies Beneath (3)](https://retroachievements.org/achievement/426463)
+_Playing as Alex, find a body in the bathtub_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494501.png">
+
+<big><pre>
+[The Call is Coming From Inside the House! (3)](https://retroachievements.org/achievement/415199)
+_Playing as Alex, answer the phone..._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493294.png">
+
+<big><pre>
+[Don't Leave Me Hanging (3)](https://retroachievements.org/achievement/415200)
+_Playing as Alex, find a dude just hanging around_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493307.png">
+
+<big><pre>
+[Here I Opened Wide the Door. Darkness There and Nothing More (4)](https://retroachievements.org/achievement/428438)
+_Playing as Alex in Roivas Manor, find all 9 doors with a spirit knocking_
+</pre></big>
+
+### Chapter 1: The Chosen One
+
+|   |   |
+|:--|:--|
+|**Character**|Pious Augustus|
+|**Location**|The Forbidden City, Persia|
+|**Date**|26 BCE|
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493248.png">
+
+<big><pre>
+[The Chosen One (5)](https://retroachievements.org/achievement/409870)
+_Complete Chapter 1_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494513.png">
+
+<big><pre>
+[Just Roman Around (10)](https://retroachievements.org/achievement/427589)
+_Complete Chapter 1: The Chosen One without taking damage_
+</pre></big>
+
+### Chapter 2: The Binding of the Corpse God
+
+|   |   |
+|:--|:--|
+|**Character**|Ellia|
+|**Location**|Angkor Thom, Cambodia|
+|**Date**|1150 AD|
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493249.png">
+
+<big><pre>
+[The Binding of the Corpse God (5)](https://retroachievements.org/achievement/412035)
+_Complete Chapter 2_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494514.png">
+
+<big><pre>
+[Indiana Ellia (10)](https://retroachievements.org/achievement/427590)
+_Complete Chapter 2: The Binding of the Corpse God without taking damage_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494506.png">
+
+<big><pre>
+[Tomb Raider (2)](https://retroachievements.org/achievement/429852)
+_Playing as Ellia, repair your broken short sword_
+</pre></big>
+
+### Chapter 3: Suspicions of a Conspiracy
+
+|   |   |
+|:--|:--|
+|**Character**|Anthony|
+|**Location**|Oublié Cathedral, Amiens, France|
+|**Date**|814 AD|
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493250.png">
+
+<big><pre>
+[Suspicions of Conspiracy (5)](https://retroachievements.org/achievement/411989)
+_Complete Chapter 3_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494515.png">
+
+<big><pre>
+[I'm Gonna Be Frank. You Be Anthony (25)](https://retroachievements.org/achievement/427591)
+_Complete Chapter 3: Suspicions of a Conspiracy without taking damage_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494505.png">
+
+<big><pre>
+[A Slice of Life (3)](https://retroachievements.org/achievement/429458)
+_Witness Anthony practice self-mutilation_
+</pre></big>
+
+### Chapter 4: The Gift of Forever
+
+|   |   |
+|:--|:--|
+|**Character**|Karim|
+|**Location**|The Forbidden City, Persia|
+|**Date**|565 AD|
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493251.png">
+
+<big><pre>
+[The Gift of Forever (5)](https://retroachievements.org/achievement/412036)
+_Complete Chapter 4_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494516.png">
+
+<big><pre>
+[Love Hurts (25)](https://retroachievements.org/achievement/427592)
+_Complete Chapter 4: The Gift of Forever without using any Regen Platforms and without casting Recover spells_
+</pre></big>
+
+### Chapter 5: The Lurking Horror
+
+|   |   |
+|:--|:--|
+|**Character**|Maximillian Roivas|
+|**Location**|The Roivas Mansion, Rhode Island|
+|   |Ehn'gha|
+|**Date**|565 AD|
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493252.png">
+
+<big><pre>
+[The Lurking Horror (5)](https://retroachievements.org/achievement/411990)
+_Complete Chapter 5_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494517.png">
+
+<big><pre>
+[Don't Be a Big-Time Cherry (10)](https://retroachievements.org/achievement/427593)
+_Complete Chapter 5: The Lurking Horror without using any Regen Platforms, and without casting Recover or Shield spells_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493265.png">
+
+<big><pre>
+[Aaron On the Side of Caution (5)](https://retroachievements.org/achievement/423060)
+_As Maximillian Roivas, find and read all four letters from Aaron Roivas_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494525.png">
+
+<big><pre>
+[Not the Greatest Roof, But It's Up There (4)](https://retroachievements.org/achievement/415201)
+_Playing as Maximilian, walk around on the ceiling of the foyer_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494504.png">
+
+<big><pre>
+[We All Go a Little Mad Sometimes (4)](https://retroachievements.org/achievement/427588)
+_Playing as Maximilian Roivas, find yourself locked in a strange room_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493272.png">
+
+<big><pre>
+[You Red My Mind (5)](https://retroachievements.org/achievement/428444)
+_As Maximillian Roivas, perform autopies on the Chattur'gha Zombie, Bonethief, Horror, and Guardian_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493274.png">
+
+<big><pre>
+[I'm Blue, if I Was Green I Would Die (5)](https://retroachievements.org/achievement/428446)
+_As Maximillian Roivas, perform autopies on the Ulyaoth Zombie, Bonethief, Horror, and Guardian_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493273.png">
+
+<big><pre>
+[Green Piece (5)](https://retroachievements.org/achievement/428445)
+_As Maximillian Roivas, perform autopies on the Xel'lotath Zombie, Bonethief, Horror, and Guardian_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493295.png">
+
+<big><pre>
+[All We Wanna Do Is Eat Your Brains! (5)](https://retroachievements.org/achievement/427579)
+_As Maximillian Roivas, perform an autopsy on a Mantorok Zombie and a Trapper_
+</pre></big>
+
+### Chapter 6: A Journey Into Darkness
+
+|   |   |
+|:--|:--|
+|**Character**|Dr. Edwin Lindsey|
+|**Location**|Angkor Thom, Cambodia|
+|**Date**|1983 AD|
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493253.png">
+
+<big><pre>
+[A Journey Into Darkness (5)](https://retroachievements.org/achievement/412037)
+_Complete Chapter 6_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494518.png">
+
+<big><pre>
+[Fortune and Glory (25)](https://retroachievements.org/achievement/427594)
+_Complete Chapter 6: A Journey Into Darkness without using any Regen Platforms, and without casting Recover, Shield, Magick Pool, or Mantorok spells_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493268.png">
+
+<big><pre>
+[Purple Haze (10)](https://retroachievements.org/achievement/427577)
+_Obtain the Mantorok Rune and Codex_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493271.png">
+
+<big><pre>
+[Magic is Just Science We Don't Understand Yet (10)](https://retroachievements.org/achievement/437082)
+_Learn 10 spells before beginning Chapter 7_
+</pre></big>
+
+### Chapter 7: Heresy!
+
+|   |   |
+|:--|:--|
+|**Character**|Paul Luther (no relation)|
+|**Location**|Oublié Cathedral, Amiens, France|
+|**Date**|1485 AD|
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493254.png">
+
+<big><pre>
+[Heresy! (10)](https://retroachievements.org/achievement/411991)
+_Complete Chapter 7_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494519.png">
+
+<big><pre>
+[Rejoice in Hope, Endure in Affliction, Persevere in Prayer (10)](https://retroachievements.org/achievement/427595)
+_Complete Chapter 7: Heresy! without using any Regen Platforms, and without casting Recover, Shield, Magick Pool, or Mantorok spells_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493266.png">
+
+<big><pre>
+[Hey Jude, Don’t Make It Bad. Take a Sad Song and Make It Better (5)](https://retroachievements.org/achievement/427576)
+_Find and read all of Brother Andrew's diary pages and the Book of Reliquaries_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494507.png">
+
+<big><pre>
+[All I Wanna Do is Go the Distance (10)](https://retroachievements.org/achievement/429853)
+_Do not collect the Two-Handed Sword in Anthony's chapter. In Paul's chapter, defeat the Monk using only your fists_
+</pre></big>
+
+### Chapter 8: The Forbidden City
+
+|   |   |
+|:--|:--|
+|**Character**|Roberto Bianchi|
+|**Location**|The Forbidden City, Persia|
+|**Date**|1460 AD|
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493255.png">
+
+<big><pre>
+[The Forbidden City (10)](https://retroachievements.org/achievement/412038)
+_Complete Chapter 8_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494520.png">
+
+<big><pre>
+[On Solid Ground (10)](https://retroachievements.org/achievement/427596)
+_Complete Chapter 8: The Forbidden City without using any Regen Platforms, and without casting Recover, Magick Pool, or Mantorok spells_
+</pre></big>
+
+### Chapter 9: A War to End All Wars
+
+|   |   |
+|:--|:--|
+|**Character**|Peter Jacob|
+|**Location**|Oublié Cathedral, Amiens, France|
+|**Date**|1916 AD|
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493256.png">
+
+<big><pre>
+[A War to End All Wars (10)](https://retroachievements.org/achievement/411992)
+_Complete Chapter 9_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494521.png">
+
+<big><pre>
+[All Quiet on the Western Front (10)](https://retroachievements.org/achievement/427597)
+_Complete Chapter 9: A War to End All Wars without using any Regen Platforms, and without casting Recover, Shield, Magick Pool, or Mantorok spells_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493267.png">
+
+<big><pre>
+[Dear John.. (5)](https://retroachievements.org/achievement/424993)
+_As Peter Jacob, find and read all three Soldier's letters_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494508.png">
+
+<big><pre>
+[A Smashing Success (10)](https://retroachievements.org/achievement/427580)
+_Defeat the Black Guardian without taking damage_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494509.png">
+
+<big><pre>
+[A Crushing Defeat (10)](https://retroachievements.org/achievement/427581)
+_Defeat the Black Guardian using no more than 4 magickal Attacks_
+</pre></big>
+
+### Chapter 10: A Legacy of Darkness
+
+|   |   |
+|:--|:--|
+|**Character**|Edward Roivas|
+|**Location**|The Roivas Mansion, Rhode Island|
+|   |Ehn'gha|
+|**Date**|1952 AD|
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493257.png">
+
+<big><pre>
+[A Legacy of Darkness (10)](https://retroachievements.org/achievement/412039)
+_Complete Chapter 10_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494522.png">
+
+<big><pre>
+[Forget-Me-Not (25)](https://retroachievements.org/achievement/427598)
+_Complete Chapter 10: A Legacy of Darkness without using any Regen Platforms, and without casting Recover, Shield, Magick Pool, or Mantorok spells_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493269.png">
+
+<big><pre>
+[Thought I Kept This in the Trunk (5)](https://retroachievements.org/achievement/424994)
+_As Edward Roivas, defeat the vampire and obtain the Elephant Gun_
+</pre></big>
+
+### Chapter 11: Ashes to Ashes
+
+|   |   |
+|:--|:--|
+|**Character**|Michael Edwards|
+|**Location**|The Forbidden City|
+|**Date**|1991 AD|
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493258.png">
+
+<big><pre>
+[Ashes to Ashes (10)](https://retroachievements.org/achievement/411993)
+_Complete Chapter 11_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494523.png">
+
+<big><pre>
+[In the Hot Seat (10)](https://retroachievements.org/achievement/427599)
+_Complete Chapter 11: Ashes to Ashes without using any Regen Platforms, and without casting Recover, Magick Pool, or Mantorok spells_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493270.png">
+
+<big><pre>
+[Statue of No Limitations (10)](https://retroachievements.org/achievement/427578)
+_Obtain the Enchanted Gladius_
+</pre></big>
+
+### Finale
+
+|   |   |
+|:--|:--|
+|**Character**|Alex Roivas|
+|**Location**|The Roivas Mansion, Rhode Island|
+|   |Ehn'gha|
+|**Date**|2000 AD|
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493259.png">
+
+<big><pre>
+[The Mighty Chattur'gha (25)](https://retroachievements.org/achievement/412040)
+_Complete the game under the Chattur'gha alignment_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493260.png">
+
+<big><pre>
+[The Boundless Ulyaoth (25)](https://retroachievements.org/achievement/411994)
+_Complete the game under the Ulyaoth alignment_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493261.png">
+
+<big><pre>
+[The Madness of Xel'lotath (25)](https://retroachievements.org/achievement/412041)
+_Complete the game under the Xel'lotath alignment_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493262.png">
+
+<big><pre>
+[Hello, Darkness, My Old Friend (25)](https://retroachievements.org/achievement/411995)
+_Defeat Pious with each of the alignments on the same file and view the secret epilogue_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494510.png">
+
+<big><pre>
+[Never Spit Against the Wind (0)](https://retroachievements.org/achievement/432446)
+_Perish in your final attempt to stop the Eternal Darkness™_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494511.png">
+
+<big><pre>
+[Oh, My Darkness! (10)](https://retroachievements.org/achievement/410009)
+_Defeat Pious Augustus without taking damage_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494512.png">
+
+<big><pre>
+[Strong Female Protagonist (10)](https://retroachievements.org/achievement/427582)
+_After destroying the artifact, defeat Pious Augustus using only your fists and without using any spells except Sanity Recover_
+</pre></big>
+
+## Sanity Effects
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493297.png">
+
+<big><pre>
+[Plug & Pray (4)](https://retroachievements.org/achievement/409867)
+_Witness the Blue Screen of Death_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493278.png">
+
+<big><pre>
+[Tripping Over Cables (4)](https://retroachievements.org/achievement/409868)
+_Your video signal is as weak as your sanity_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493296.png">
+
+<big><pre>
+[Sanity's Redemption (3)](https://retroachievements.org/achievement/409869)
+_Congratulations! You have completed the demo of the game!_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493298.png">
+
+<big><pre>
+[Who's Been Messing with My Computer? (3)](https://retroachievements.org/achievement/409871)
+_Witness the Pious Augustus screensaver_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493299.png">
+
+<big><pre>
+[Butt Dialled (3)](https://retroachievements.org/achievement/409872)
+_Did you sit on the TV remote?_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493300.png">
+
+<big><pre>
+[The Silence is Deafening (3)](https://retroachievements.org/achievement/409873)
+_Sound gone, sanity gone_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493301.png">
+
+<big><pre>
+[Lights Out (3)](https://retroachievements.org/achievement/409874)
+_Is it a power cut or is someone else in control?_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493306.png">
+
+<big><pre>
+[Tech Support! (4)](https://retroachievements.org/achievement/426464)
+_Experience a game-breaking "bug"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493291.png">
+
+<big><pre>
+[I'm Half the Person I Once Was (2)](https://retroachievements.org/achievement/426465)
+_Use the healing spell and suffer the consequences_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493302.png">
+
+<big><pre>
+[Call My Name and Save Me From the Dark (4)](https://retroachievements.org/achievement/427583)
+_Erase your saves_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493303.png">
+
+<big><pre>
+[Grab the Rope! (3)](https://retroachievements.org/achievement/427584)
+_Sink into the floor_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493304.png">
+
+<big><pre>
+[You Are One. We Are Mini (4)](https://retroachievements.org/achievement/427585)
+_Do battle with a group of adorable little evil monsters_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493305.png">
+
+<big><pre>
+[Though This Be Madness, Yet There Is Method in It (4)](https://retroachievements.org/achievement/427586)
+_Collect your head_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494503.png">
+
+<big><pre>
+[You Better Promise Me I'll Be Back in Time (4)](https://retroachievements.org/achievement/427587)
+_Do some time travelling_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493289.png">
+
+<big><pre>
+[Hasta La Vista, Baby! (3)](https://retroachievements.org/achievement/432444)
+_Stumble upon a room full of ammo!_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493290.png">
+
+<big><pre>
+[They're Coming to Get You, Barbara! (4)](https://retroachievements.org/achievement/432445)
+_You've been infected!_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493284.png">
+
+<big><pre>
+[A New Beginning (4)](https://retroachievements.org/achievement/437074)
+_At the start-up screen peering, long I stood there. Wondering... Fearing... Doubting..._
+</pre></big>
