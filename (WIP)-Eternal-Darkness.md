@@ -146,6 +146,7 @@ Use the following list to make sure you don't miss any items:
 
 ### Chapter Interludes
 
+These achievements can all be earned between chapters, when control returns to Alex in the Roivas Mansion. Some of them are only available after a few chapters have passed.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493263.png">
 
@@ -154,7 +155,9 @@ Use the following list to make sure you don't miss any items:
 _As Alex Rovias, find and read all three letters of Maximillian Rovias' journal_
 </pre></big>
 
-- [ ] One letter is given
+- [ ] 
+- [ ] 
+- [ ] 
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493264.png">
@@ -164,6 +167,10 @@ _As Alex Rovias, find and read all three letters of Maximillian Rovias' journal_
 _Find and read all three notes and letters from Edward_
 </pre></big>
 
+- [ ] 
+- [ ] 
+- [ ] 
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493308.png">
 
@@ -171,6 +178,8 @@ _Find and read all three notes and letters from Edward_
 [What Lies Beneath (3)](https://retroachievements.org/achievement/426463)
 _Playing as Alex, find a body in the bathtub_
 </pre></big>
+
+[Mild Jumpscare Warning] Once you have access to the second floor, after Anthony's chapter, enter the bathroom of the master bedroom and examine the bathtub.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494501.png">
@@ -180,6 +189,8 @@ _Playing as Alex, find a body in the bathtub_
 _Playing as Alex, answer the phone..._
 </pre></big>
 
+You'll usually encounter this after Anthony's chapter, since the first three chapters can be done entirely from inside your grandfather's secret study. When you walk into the foyer, answer the phone. Not sure what else to tell you.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493294.png">
 
@@ -187,6 +198,8 @@ _Playing as Alex, answer the phone..._
 [Don't Leave Me Hanging (3)](https://retroachievements.org/achievement/415200)
 _Playing as Alex, find a dude just hanging around_
 </pre></big>
+
+After Alex's sanity begins to drain, you'll find a man hanging by a noose in the piano room. If you don't find him before Paul Luther's chapter, you're sure to find him after because the next chapter page is in this room. Just examine him for an unsettling close-up.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493307.png">
@@ -196,6 +209,9 @@ _Playing as Alex, find a dude just hanging around_
 _Playing as Alex in Roivas Manor, find all 9 doors with a spirit knocking_
 </pre></big>
 
+There are a lot of doors that have spirits knocking. Just walk around. You'll get em all. A few of the doors have spirits knocking on both sides. I expect you'll get this one naturally without needing any instruction.
+
+
 ### Chapter 1: The Chosen One
 <a name="ch1"></a>
 |   |   |
@@ -204,6 +220,7 @@ _Playing as Alex in Roivas Manor, find all 9 doors with a spirit knocking_
 |**Location**|The Forbidden City, Persia|
 |**Date**|26 BCE|
 
+Start this chapter by entering your grandfather's secret study and discovering the Tome of Eternal Darkness.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493248.png">
 
@@ -227,6 +244,8 @@ _Complete Chapter 1: The Chosen One without taking damage_
 |**Character**|Ellia|
 |**Location**|Angkor Thom, Cambodia|
 |**Date**|1150 AD|
+
+Start this chapter by collecting the chapter page hanging in a frame on the wall of the study and reading it.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493249.png">
@@ -260,6 +279,8 @@ _Playing as Ellia, repair your broken short sword_
 |**Location**|Oublié Cathedral, Amiens, France|
 |**Date**|814 AD|
 
+Start this chapter by solving the candle puzzle in the study to reveal a message tube. Open it to find the chapter page (and then read it, duh).
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493250.png">
 
@@ -291,6 +312,8 @@ _Witness Anthony practice self-mutilation_
 |**Character**|Karim|
 |**Location**|The Forbidden City, Persia|
 |**Date**|565 AD|
+
+Start this chapter by heading upstairs (you'll need to repair the key when it breaks). Turn left and head into the last door on the right. The chapter page is behind the painting on the wall.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493251.png">
 
@@ -312,9 +335,10 @@ _Complete Chapter 4: The Gift of Forever without using any Regen Platforms and w
 |   |   |
 |:--|:--|
 |**Character**|Maximillian Roivas|
-|**Location**|The Roivas Mansion, Rhode Island|
-|   |Ehn'gha|
+|**Location**|The Roivas Mansion, Rhode Island 🡒 Ehn'gha|
 |**Date**|565 AD|
+
+Start this chapter by collecting the gladius and heading to the kitchen. Enchant the gladius with the correct alignment and use it on the door to open it. The chapter page is in a spice jar on the shelf.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493252.png">
@@ -340,6 +364,11 @@ _Complete Chapter 5: The Lurking Horror without using any Regen Platforms, and w
 _As Maximillian Roivas, find and read all four letters from Aaron Roivas_
 </pre></big>
 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494525.png">
 
@@ -348,6 +377,8 @@ _As Maximillian Roivas, find and read all four letters from Aaron Roivas_
 _Playing as Maximilian, walk around on the ceiling of the foyer_
 </pre></big>
 
+This is a sanity effect that is random and might be difficult to trigger. You need the "walking on the ceiling" sanity effect to happen specifically when you walk into the foyer. Keep your sanity low and hope for the best.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494504.png">
 
@@ -355,6 +386,8 @@ _Playing as Maximilian, walk around on the ceiling of the foyer_
 [We All Go a Little Mad Sometimes (4)](https://retroachievements.org/achievement/427588)
 _Playing as Maximilian Roivas, find yourself locked in a strange room_
 </pre></big>
+
+This is a sanity effect that is scripted/guaranteed to play when you go down the ladder in the mansion's basement. Just a bit of foreshadowing for Maximillian's sordid end.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493272.png">
@@ -380,6 +413,13 @@ _As Maximillian Roivas, perform autopies on the Ulyaoth Zombie, Bonethief, Horro
 _As Maximillian Roivas, perform autopies on the Xel'lotath Zombie, Bonethief, Horror, and Guardian_
 </pre></big>
 
+Just make sure to autopsy all of the aligned creatures over the course of the chapter.
+
+- Zombie: there are two zombies in the basement, after you go down the stairs, before heading into Ehn'gha
+- Bonethief: a bonethief breaks the stained glass window at the end of the second floor hallway, but if you miss that autopsy, some of the aggressive servants in the house have bonethieves inside them
+- Horror: the horror that contains the Redgormor rune near the start of the chapter
+- Guardian: you will fight one of these at the entrance to Ehn'gha, and killing it will end the chapter. This performs an autopsy automatically
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493295.png">
 
@@ -388,6 +428,10 @@ _As Maximillian Roivas, perform autopies on the Xel'lotath Zombie, Bonethief, Ho
 _As Maximillian Roivas, perform an autopsy on a Mantorok Zombie and a Trapper_
 </pre></big>
 
+This one can be a little tricky. The Mantorok zombie is pretty easy, since the Bankorok rune is held by a Mantorok zombie at the entrance to Ehn'gha. You could miss the autopsy, but you probably won't.
+
+The trapper is a little harder. If it attacks, you probably won't get a great chance to autopsy it. The key is to shoot it and rush in before it disappears. There is a trapper in the kitchen, and another one in the upstairs bathroom.
+
 ### Chapter 6: A Journey Into Darkness
 <a name="ch6"></a>
 |   |   |
@@ -395,6 +439,8 @@ _As Maximillian Roivas, perform an autopsy on a Mantorok Zombie and a Trapper_
 |**Character**|Dr. Edwin Lindsey|
 |**Location**|Angkor Thom, Cambodia|
 |**Date**|1983 AD|
+
+Start this chapter by getting the dresser key from the clock on the foyer table. Head upstairs and to the right to go to the master bedroom. Cast _Reveal Invisible_ of the correct alignment to reveal the keyhole, and use the key to open the dresser.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493253.png">
@@ -545,8 +591,7 @@ _Defeat the Black Guardian using no more than 4 magickal Attacks_
 |   |   |
 |:--|:--|
 |**Character**|Edward Roivas|
-|**Location**|The Roivas Mansion, Rhode Island|
-|   |Ehn'gha|
+|**Location**|The Roivas Mansion, Rhode Island 🡒 Ehn'gha|
 |**Date**|1952 AD|
 
     
@@ -610,8 +655,7 @@ _Obtain the Enchanted Gladius_
 |   |   |
 |:--|:--|
 |**Character**|Alex Roivas|
-|**Location**|The Roivas Mansion, Rhode Island|
-|   |Ehn'gha|
+|**Location**|The Roivas Mansion, Rhode Island 🡒 Ehn'gha|
 |**Date**|2000 AD|
 
     
