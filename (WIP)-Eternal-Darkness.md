@@ -10,6 +10,8 @@
 |**Number of missable achievements**|12+|
 |**Does difficulty affect achievements?**|N/A|
 |**Hardest achievement of the set**|[Love Hurts](https://retroachievements.org/achievement/427592) (25)|
+|**Set Developers**|[BoomEX](https://retroachievements.org/user/BoomEX), [WilHiteWarrior](https://retroachievements.org/user/WilHiteWarrior)|
+|**Guide Author**|[authorblues](https://retroachievements.org/user/authorblues)|
 
 # Introduction
 
