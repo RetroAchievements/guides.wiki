@@ -410,9 +410,9 @@ _Complete Chapter 6_
 _Complete Chapter 6: A Journey Into Darkness without using any Regen Platforms, and without casting Recover, Shield, Magick Pool, or Mantorok spells_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493268.png">
 <a name="ach-purple-haze"></a>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493268.png">
+
 <big><pre>
 [Purple Haze (10)](https://retroachievements.org/achievement/427577)
 _Obtain the Mantorok Rune and Codex_
