@@ -47,6 +47,8 @@ A few things you'll want to know before you start your playthrough.
 
 ## Xel'lotath, the Scholar 🟢
 
+(_Author's note: Xel'lotath route is considered to be, in some ways, the easiest and most enjoyable route, so if you don't plan to master the game, this is probably the one I would recommend. It is also my opinion that Xel'lotath's cutscenes have the best writing._)
+
 **Xel'lotath** 🟢 is the ancient most closely associated with your _sanity meter_. Creatures aligned with **Xel'lotath** have a miserable, wrapped appearance, relatively low health, and are downed somewhat easily. They can still function even when body parts are removed, and they inflict sanity damage, often repeatedly, during combat. Of the three alignments, **Xel'lotath** zombies are the only ones who are susceptible to fire, which can down them in one hit, leaving them free for a finishing blow if you don't wait too long. If you are planning to do the chapter challenges on **Xel'lotath**, be warned: you will need to be much more diligent about sanity management or you will quickly find yourself losing health.
 
 ## Mantorok, the Corpse God 🟣
