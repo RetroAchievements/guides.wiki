@@ -646,6 +646,8 @@ _Complete the game under the Xel'lotath alignment_
 _Defeat Pious with each of the alignments on the same file and view the secret epilogue_
 </pre></big>
 
+Just beat the game three times.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494510.png">
 
@@ -653,6 +655,8 @@ _Defeat Pious with each of the alignments on the same file and view the secret e
 [Never Spit Against the Wind (0)](https://retroachievements.org/achievement/432446)
 _Perish in your final attempt to stop the Eternal Darkness™_
 </pre></big>
+
+Die against Pious. It shows a special cutscene. I hope you remembered to save when the game told you to.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494511.png">
@@ -662,6 +666,14 @@ _Perish in your final attempt to stop the Eternal Darkness™_
 _Defeat Pious Augustus without taking damage_
 </pre></big>
 
+By the time you get to this point in the game, you're a bit of an expert on combat. A little bit of advice couldn't hurt, though.
+
+1. The fight has two main phases: (1) While the artifact is still intact, hitting him will make the artifact appear. When the artifact appears, hit it. Eventually this will transition into ghost forms of the characters you've played before joining in. Ghosts should look for the artifact and attack it. (2) Once the artifact breaks, just keep attacking Pious. If you got the Enchanted Gladius from Michael's chapter, be aware, if you hold R to target Pious, it shoots projectiles. These are very powerful!
+
+2. **Mantorok** 🟣 or **Chattur'gha** 🔴 _Magick Pool_ keeps your stamina maxed out, meaning you can run indefinitely without tiring. This can be helpful in combat. Don't bother casting more than a 3-point version because it can be dangerous if mistimed, and Pious loves to cast _Dispel Magick_ which will clear both _magick pool_ and _shields_.
+
+3. Avoid damage by running in front of Pious to bait out a melee attack, take a _wide_ berth around him to avoid getting hit by the backswing, and then come up from behind and attack his head whenever possible.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494512.png">
 
@@ -669,6 +681,12 @@ _Defeat Pious Augustus without taking damage_
 [Strong Female Protagonist (10)](https://retroachievements.org/achievement/427582)
 _After destroying the artifact, defeat Pious Augustus using only your fists and without using any spells except Sanity Recover_
 </pre></big>
+
+The reason Sanity Recover is allowed here is because you're gonna be here a _long_ time. Seriously, tuck in.
+
+Once the artifact breaks, put away your sword. It's time for old fashioned fisticuffs, Marquess de Queensberry rules. Pious has 200 HP (plus whatever his 7-point _Shield_ spell adds, if he chooses to cast that), and your punches do 1 damage (2 damage if you target his head), so get ready. Use the advice from the previous achievement for avoiding damage, and when Pious uses _Magickal Attack_ position yourself far away from him to give yourself a chance to stop moving and recover stamina.
+
+If you do manage to get into a position where you can punch him safely (from behind), keep in mind that you can usually get multiple hits in a row. He still takes damage even if he's teleporting away, so just keep swinging like your name is Jack Dempsey.
 
 ## Sanity Effects
 
