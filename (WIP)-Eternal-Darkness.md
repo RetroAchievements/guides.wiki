@@ -66,6 +66,10 @@ The achievements have been ordered by chapter, for your convenience. This will n
 _Complete the game without ever ending up in the trapper dimension_
 </pre></big>
 
+The first trapper you encounter in the game is in Anthony's chapter. This one is in a tight hallway, and Anthony doesn't have a ranged weapon. **Save before attempting this.** Your two options are to either attempt to sneak by, or bait it into attacking (which kills it) without being transported. Trappers are blind, and use sound to detect. Sneaking by it might be possible, but the hallway is narrow, and to sneak by, you need to move slowly enough not to excite it, making this dangerous. My preferred method is to wait until it reaches the bend in the hallway, run near it to excite it, and run out of range as it attacks.
+
+This is the only trapper that should give you problems. Every other trapper in the game can be killed either with a ranged weapon (gun, crossbow) or with the _magickal attack_ spell, which you should do rather than risking it.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493309.png">
 
@@ -73,6 +77,68 @@ _Complete the game without ever ending up in the trapper dimension_
 [Yer a Wizard, Alex (10)](https://retroachievements.org/achievement/437285)
 _Collect every Circle of Power, Rune, Codex and Spell Scroll in the game_
 </pre></big>
+
+Use the following list to make sure you don't miss any items:
+| Type | Name | Location |
+|:--|:--|:--|
+|Circle of Power|3-point|Anthony's chapter, on a lectern in the upstairs library|
+|Circle of Power|5-point||
+|Circle of Power|7-point||
+|Rune|Chattur'gha 🔴|_location depends, note below_|
+|Codex|Chattur'gha 🔴|_location depends, note below_|
+|Rune|Ulyaoth 🔵|_location depends, note below_|
+|Codex|Ulyaoth 🔵|_location depends, note below_|
+|Rune|Xel'lotath 🟢|_location depends, note below_|
+|Codex|Xel'lotath 🟢|_location depends, note below_|
+|Rune|Mantorok 🟣|_read Purple Haze achievement description_|
+|Codex|Mantorok 🟣|Edwin Lindsey's chapter, inside room across from Mantorok rune. Sweep cobwebs.|
+|Rune|Bankorok|Maximillian Roivas' chapter, after descending ladder to Ehn'gha, held by Mantorok zombie|
+|Codex|Bankorok||
+|Rune|Tier|Edwin Lindsey's chapter, held by a zombie near the end of the stage|
+|Codex|Tier||
+|Rune|Narokath|Karim's chapter, held by a horror at the end of a hallway|
+|Codex|Narokath|Karim's chapter, on a ledge in a hallway at the bottom of a ladder|
+|Rune|Nethlek||
+|Codex|Nethlek||
+|Rune|Antorbok|Anthony's chapter, held by a zombie in the secret passage|
+|Codex|Antorbok|Anthony's chapter, on the floor of the bishop's study|
+|Rune|Margormor|Anthony's chapter, in a stairwell, held by a Mantorok zombie|
+|Codex|Margormor|Anthony's chapter, in a stairwell after saving a priest|
+|Rune|Regormor||
+|Codex|Regormor||
+|Rune|Aretak||
+|Codex|Aretak||
+|Rune|Santak|Karim's chapter, held by a zombie in a tunnel|
+|Codex|Santak|Karim's chapter, on a table near the horror holding the Narokath rune|
+|Rune|Pargon|||
+|Codex|Pargon||
+|Spell Scroll|Enchant Item|Anthony's chapter, on a pile of books in the bishop's study|
+|Spell Scroll|Recover|Karim's chapter, in a dead man's hands in a hub room|
+|Spell Scroll|Reveal Invisible||
+|Spell Scroll|Damage Field||
+|Spell Scroll|Dispel Magick||
+|Spell Scroll|Summon Trapper||
+|Spell Scroll|Shield||
+|Spell Scroll|Summon Zombie||
+|Spell Scroll|Magickal Attack||
+|Spell Scroll|Summon Horror||
+|Spell Scroll|Magick Pool||
+|Spell Scroll|Bind||
+
+**Note:** the order that you receive the Chattur'gha 🔴, Ulyaoth 🔵, and Xel'lotath 🟢 runes/codices depends on what alignment you chose for Pious, so below is a list of where they can be found.
+
+- If Pious is aligned with Chattur'gha 🔴, the order is 🟢🔴🔵
+- If Pious is aligned with Ulyaoth 🔵, the order is 🔴🔵🟢
+- If Pious is aligned with Xel'lotath 🟢, the order is 🔵🟢🔴
+
+| Order | Type | Location |
+|:-:|:--|:--|
+|1st|Rune|Anthony's chapter, break the Blue Urn by filling it in the fountain|
+|1st|Codex|Anthony's chapter, on a platform in the middle of the room with the fountain|
+|2nd|Rune|Karim's chapter, held by a zombie after fighting several waves of enemies|
+|2nd|Codex|Karim's chapter, on the floor next to the black Statuette|
+|3rd|Rune||
+|3rd|Codex||
 
 ## Chapters
 
