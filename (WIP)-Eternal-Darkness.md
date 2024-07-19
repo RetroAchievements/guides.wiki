@@ -154,6 +154,8 @@ Use the following list to make sure you don't miss any items:
 _As Alex Rovias, find and read all three letters of Maximillian Rovias' journal_
 </pre></big>
 
+- [ ] One letter is given
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493264.png">
 
@@ -670,6 +672,63 @@ _After destroying the artifact, defeat Pious Augustus using only your fists and 
 
 ## Sanity Effects
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493296.png">
+
+<big><pre>
+[Sanity's Redemption (3)](https://retroachievements.org/achievement/409869)
+_Congratulations! You have completed the demo of the game!_
+</pre></big>
+
+This sanity effect will trigger automatically following the end of Karim's chapter. The War against the Darkness rages on in... Eternal Darkness: Sanity's Redemption. Coming soon. (Yeah, I'm sure! We all saw what happened to _Shadow of the Eternals_.)
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493298.png">
+
+<big><pre>
+[Who's Been Messing with My Computer? (3)](https://retroachievements.org/achievement/409871)
+_Witness the Pious Augustus screensaver_
+</pre></big>
+
+When your sanity meter is low, find a safe place to remain unpaused, and then get up and walk away. Yes, seriously. It's a screensaver. Get up, go get a drink, use the restroom, call your mother (you haven't called your mother recently). Just be prepared for a fright when you come back to the image of a spooky skeleton on your screen!
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493291.png">
+
+<big><pre>
+[I'm Half the Person I Once Was (2)](https://retroachievements.org/achievement/426465)
+_Use the healing spell and suffer the consequences_
+</pre></big>
+
+When your sanity meter is low, use the healing spell. This one does not trigger arbitrarily, but rather is in response to using the Recover spell while being low on sanity. It may not happen the first time you cast Recover, but over the course of a playthrough, this will almost certainly happen naturally once or twice.
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493302.png">
+
+<big><pre>
+[Call My Name and Save Me From the Dark (4)](https://retroachievements.org/achievement/427583)
+_Erase your saves_
+</pre></big>
+
+When your sanity meter is low, save your game. This one does not trigger arbitrarily, but rather is in response to saving your game. If you are looking this one up, you definitely aren't saving your game enough. **Save your game**, ya putz!
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494503.png">
+
+<big><pre>
+[You Better Promise Me I'll Be Back in Time (4)](https://retroachievements.org/achievement/427587)
+_Do some time travelling_
+</pre></big>
+
+This is probably the rarest unscripted sanity effect, so try to be patient with this one.
+
+This has been reported to happen between Alex and Maximillian's chapters, and between Paul Luther and Paul Jacob's chapters. The premise is that, sometimes, when walking through a door or passage, rather than going to the room you intended to, you instead experience a sanity effect where you end up in the other person's environment. Paul Luther might walk into the nave of the church and it might be a field hospital during WWI, like in Paul's chapter.
+
+I had some success triggering this by lowering my sanity and just walking around a bit, but sanity effects are random and it could take some time. Here is what I recommend: when you complete Edwin Lindsey's chapter, and you are back in the mansion with Alex, summon a trapper and walk around with it a bit. Summoning a creature drains your sanity. Once your sanity is empty, just walk around the house for a while, preferably in some of the main areas. There aren't a lot of options for sanity effects in the Roivas mansion, so you might be more likely to get this one.
+
+***
+
+Everything below here is totally random. In the course of three playthroughs, you will _most likely_ see them all, but I'll keep my fingers crossed for you!
+    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493297.png">
 
 <big><pre>
@@ -683,21 +742,6 @@ _Witness the Blue Screen of Death_
 <big><pre>
 [Tripping Over Cables (4)](https://retroachievements.org/achievement/409868)
 _Your video signal is as weak as your sanity_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493296.png">
-
-<big><pre>
-[Sanity's Redemption (3)](https://retroachievements.org/achievement/409869)
-_Congratulations! You have completed the demo of the game!_
-</pre></big>
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493298.png">
-
-<big><pre>
-[Who's Been Messing with My Computer? (3)](https://retroachievements.org/achievement/409871)
-_Witness the Pious Augustus screensaver_
 </pre></big>
 
     
@@ -733,22 +777,6 @@ _Experience a game-breaking "bug"_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493291.png">
-
-<big><pre>
-[I'm Half the Person I Once Was (2)](https://retroachievements.org/achievement/426465)
-_Use the healing spell and suffer the consequences_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493302.png">
-
-<big><pre>
-[Call My Name and Save Me From the Dark (4)](https://retroachievements.org/achievement/427583)
-_Erase your saves_
-</pre></big>
-
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493303.png">
 
 <big><pre>
@@ -770,14 +798,6 @@ _Do battle with a group of adorable little evil monsters_
 <big><pre>
 [Though This Be Madness, Yet There Is Method in It (4)](https://retroachievements.org/achievement/427586)
 _Collect your head_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494503.png">
-
-<big><pre>
-[You Better Promise Me I'll Be Back in Time (4)](https://retroachievements.org/achievement/427587)
-_Do some time travelling_
 </pre></big>
 
     
