@@ -49,7 +49,7 @@ Dummy section that can be used for any other comments not already applied in the
 
 ***
 
-## Step 1: Walkthrough per Chapter | **Total points: 999**
+## Step 1: Walkthrough per Chapter | **Total points: 731**
 
 ### Prologue
 
@@ -1692,7 +1692,7 @@ Story-related, cannot be missed. Will trigger after the boss fight with the Guar
 
 ***
 
-### Final Chapter**
+### Final Chapter
 
 ***
 
@@ -1830,7 +1830,7 @@ _Complete the history.  Vermilion and Moonlight Data need to be loaded to get 10
 
 If you have followed the guide up to this point and have loaded Vermillion and Moonlight data at the tuning forks, then this achievement will be yours. Aside from the books and a few miscellaneous achievements, all of them are required to complete the history.
 
-## Step 2: Chests, Orbs, Sonomemories, and NG+ | **Total points: 999**
+## Step 2: Chests, Orbs, Sonomemories, and NG+ | **Total points: 300**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/257137.png">
 
@@ -2436,7 +2436,7 @@ Finally, once you have gotten all Sonomemories up to this point, it's time for t
 
 1. **Sonomemory 31** - From the ruins, go right and then behind the sign on the ground to find the chest with the sword. Check this again for Sonomemory 31. Rememember, you cannot get this if you did not get Sonomemory 1-30.
 
-## Step 3: Special Scenario | **Total points: 999**
+## Step 3: Special Scenario | **Total points: 147**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/259516.png">
 
@@ -2529,6 +2529,23 @@ You gain access to these scenarios after transfering data from The Legend of Her
 [Friends from Tirasweel and Weltluna (10)](https://retroachievements.org/achievement/248412)
 _Unlock all characters from Prophecy of the Moonlight Witch and Song of the Ocean for use in the Special Scenario_
 </pre></big>
+
+Every Prophecy of the Moonlight Witch character unlocks automatically through story progression, with more added to the castle after every two chapters. However, this also includes the Song of the Ocean characters, and that's the catch where you need to absolutely make sure to go to a tuning fork whenever a new character joins your team. This is especially relevant for the following characters:
+
+- **Slade/Fred**: These two are registered as separate characters, and therefore you need to go to a tuning fork during Chapter 2 on Ryutom island, and Chapter 4 any time before going to Ened.
+- **Palman**: For Palman, you'll have two opportunities: during Chapter 3 near the swamp, and Chapter 5 at the... other swamp. Both have fairly short windows, so make sure to do this whenever you got a chance.
+- **Duorl**: Duorl has an extremely short window of being added to your party through the tuning fork, and that is between rescuing him at the cave and going back to Grabadel Castle. Make sure that once he is in your party, to go west to the tuning fork near the checkpoint. **This is your only chance.**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274923.png">
+
+<big><pre>
+[Friends from El Phildin (10)](https://retroachievements.org/achievement/248420)
+_Unlock all characters from A Tear of Vermillion for use in the Special Scenario._
+</pre></big>
+
+This is an achievement that should be pretty straightforward: finish every extra scenario, unlock more characters, talk to them in the cathedral, and that's all you need to do. However, there is one anomaly: Rutice.
+
+Rutice is a bit bugged, and the exact conditions to unlock her are a bit vague, but one that has consistently worked for me is to clear your party and then talk to *every* character in the Special Scenario. Every single one; just say no when they ask to join you as that's not necessary. Then, do the Extra Scenario "Sealed Land" again, and she *should* pop up in a small patch of grass after going through the Catherdral underground.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274922.png">
 
@@ -2537,16 +2554,15 @@ _Unlock all characters from Prophecy of the Moonlight Witch and Song of the Ocea
 _[Special Scenario] Collect all 101 Moonlight Orbs_
 </pre></big>
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274923.png">
-
-<big><pre>
-[Friends from El Phildin (10)](https://retroachievements.org/achievement/248420)
-_Unlock all characters from A Tear of Vermillion for use in the Special Scenario._
-</pre></big>
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274924.png">
 
 <big><pre>
 [Memories of El Phildin (25)](https://retroachievements.org/achievement/248421)
 _[Special Scenario] Collect all 121 Vermilion Orbs.  Note: Vermilion Orb 47 doesn't exist so you need to collect up to Vermilion Orb 122._
 </pre></big>
+
+To unlock Moonlight/Vermillion Orbs, you need to clear an Extra Scenario with each of the Moonlight/Vermillion characters in your party, multiple times as the Orb droprate is random. At the end of a scenario, these Orbs unlock, and it will tell you whenever you got each orb of a character.
+
+The recommended strategy is to just repeat the first Extra Scenario repeatedly, and have only Forte in your party with 5 different characters as he alone will be more than enough to clear it. Keep repeating this over, switching our characters until the game says you got all their orbs, and eventually you will get all orbs without problem.
+
+Obviously, having all characters is a requirement for these achievements.
