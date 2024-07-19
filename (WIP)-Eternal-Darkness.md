@@ -92,7 +92,7 @@ Use the following list to make sure you don't miss any items:
 |Codex|Ulyaoth 🔵|_location depends, note below_|
 |Rune|Xel'lotath 🟢|_location depends, note below_|
 |Codex|Xel'lotath 🟢|_location depends, note below_|
-|Rune|Mantorok 🟣|_read **Purple Haze** achievement description_|
+|Rune|Mantorok 🟣|_read [Purple Haze](#ach-purple-haze) achievement description_|
 |Codex|Mantorok 🟣|Edwin Lindsey's chapter, brush the cobwebs inside room across from Mantorok rune|
 |Rune|Bankorok|Maximillian Roivas' chapter, after descending ladder to Ehn'gha, held by Mantorok zombie|
 |Codex|Bankorok|Maximillian Roivas' chapter, in the basement of the mansion|
@@ -195,7 +195,7 @@ _Playing as Alex in Roivas Manor, find all 9 doors with a spirit knocking_
 </pre></big>
 
 ### Chapter 1: The Chosen One
-
+<a name="ch1"></a>
 |   |   |
 |:--|:--|
 |**Character**|Pious Augustus|
@@ -219,7 +219,7 @@ _Complete Chapter 1: The Chosen One without taking damage_
 </pre></big>
 
 ### Chapter 2: The Binding of the Corpse God
-
+<a name="ch2"></a>
 |   |   |
 |:--|:--|
 |**Character**|Ellia|
@@ -251,7 +251,7 @@ _Playing as Ellia, repair your broken short sword_
 </pre></big>
 
 ### Chapter 3: Suspicions of a Conspiracy
-
+<a name="ch3"></a>
 |   |   |
 |:--|:--|
 |**Character**|Anthony|
@@ -283,7 +283,7 @@ _Witness Anthony practice self-mutilation_
 </pre></big>
 
 ### Chapter 4: The Gift of Forever
-
+<a name="ch4"></a>
 |   |   |
 |:--|:--|
 |**Character**|Karim|
@@ -306,7 +306,7 @@ _Complete Chapter 4: The Gift of Forever without using any Regen Platforms and w
 </pre></big>
 
 ### Chapter 5: The Lurking Horror
-
+<a name="ch5"></a>
 |   |   |
 |:--|:--|
 |**Character**|Maximillian Roivas|
@@ -387,7 +387,7 @@ _As Maximillian Roivas, perform an autopsy on a Mantorok Zombie and a Trapper_
 </pre></big>
 
 ### Chapter 6: A Journey Into Darkness
-
+<a name="ch6"></a>
 |   |   |
 |:--|:--|
 |**Character**|Dr. Edwin Lindsey|
@@ -412,7 +412,7 @@ _Complete Chapter 6: A Journey Into Darkness without using any Regen Platforms, 
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493268.png">
-
+<a name="ach-purple-haze"></a>
 <big><pre>
 [Purple Haze (10)](https://retroachievements.org/achievement/427577)
 _Obtain the Mantorok Rune and Codex_
@@ -427,7 +427,7 @@ _Learn 10 spells before beginning Chapter 7_
 </pre></big>
 
 ### Chapter 7: Heresy!
-
+<a name="ch7"></a>
 |   |   |
 |:--|:--|
 |**Character**|Paul Luther (no relation)|
@@ -467,7 +467,7 @@ _Do not collect the Two-Handed Sword in Anthony's chapter. In Paul's chapter, de
 </pre></big>
 
 ### Chapter 8: The Forbidden City
-
+<a name="ch8"></a>
 |   |   |
 |:--|:--|
 |**Character**|Roberto Bianchi|
@@ -491,7 +491,7 @@ _Complete Chapter 8: The Forbidden City without using any Regen Platforms, and w
 </pre></big>
 
 ### Chapter 9: A War to End All Wars
-
+<a name="ch9"></a>
 |   |   |
 |:--|:--|
 |**Character**|Peter Jacob|
@@ -539,7 +539,7 @@ _Defeat the Black Guardian using no more than 4 magickal Attacks_
 </pre></big>
 
 ### Chapter 10: A Legacy of Darkness
-
+<a name="ch10"></a>
 |   |   |
 |:--|:--|
 |**Character**|Edward Roivas|
@@ -572,7 +572,7 @@ _As Edward Roivas, defeat the vampire and obtain the Elephant Gun_
 </pre></big>
 
 ### Chapter 11: Ashes to Ashes
-
+<a name="ch11"></a>
 |   |   |
 |:--|:--|
 |**Character**|Michael Edwards|
@@ -604,7 +604,7 @@ _Obtain the Enchanted Gladius_
 </pre></big>
 
 ### Finale
-
+<a name="ch12"></a>
 |   |   |
 |:--|:--|
 |**Character**|Alex Roivas|
