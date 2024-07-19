@@ -136,7 +136,7 @@ Use the following list to make sure you don't miss any items:
 |1st|🟢|🔴|🔵|Rune|Anthony's chapter, break the Blue Urn by filling it in the fountain|
 |1st|🟢|🔴|🔵|Codex|Anthony's chapter, on a platform in the middle of the room with the fountain|
 |2nd|🔴|🔵|🟢|Rune|Karim's chapter, held by a zombie after fighting several waves of enemies|
-|2nd|🔴|🔵|🟢Codex|Karim's chapter, on the floor next to the black Statuette|
+|2nd|🔴|🔵|🟢|Codex|Karim's chapter, on the floor next to the black Statuette|
 |3rd|🔵|🟢|🔴|Rune|Maximillian Roivas' chapter, held by a horror in a "sanity effect" in the foyer|
 |3rd|🔵|🟢|🔴|Codex|Maximillian Roivas' chapter, sitting on a counter in the kitchen|
 
