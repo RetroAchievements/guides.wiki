@@ -133,7 +133,7 @@ Use the following list to make sure you don't miss any items:
 - If Pious is aligned with Ulyaoth 🔵, the order is 🔴🔵🟢
 - If Pious is aligned with Xel'lotath 🟢, the order is 🔵🟢🔴
 
-| Order | 🔴 | 🔵 | 🟢 | Type | Location |
+| Pious 🡒 | 🔴 | 🔵 | 🟢 | Type | Location |
 |:-:|:-:|:-:|:-:|:--|:--|
 |1st|🟢|🔴|🔵|Rune|Anthony's chapter, break the Blue Urn by filling it in the fountain|
 |1st|🟢|🔴|🔵|Codex|Anthony's chapter, on a platform in the middle of the room with the fountain|
