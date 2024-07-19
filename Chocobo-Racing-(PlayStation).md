@@ -111,7 +111,7 @@ Finish Story Mode for the seventh time to automatically unlock Aya.
 ![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/90759.png) [8bit Racing (10)]( https://retroachievements.org/achievement/83620)   
 _Unlock Classic Chocobo as a playable character._
 
-Finish Story Mode for the eight time to automatically unlock Classic Chocobo.
+Finish Story Mode for the eighth time to automatically unlock Classic Chocobo.
 
 ***
 
@@ -146,7 +146,7 @@ The following times need to be met:
 * Floating Gardens - 2:05
 * Gingerbread Land - 2:40
 * Vulcan-O Valley - 2:50
-* Fantasia - 3:15 
+* Fantasia - 3:10 
 
 ***
 
@@ -208,24 +208,24 @@ Win all four races in a Grand Prix run that consists of one random track, Vulcan
 
 ***
 
-![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/90749.png) [Bronze Trophie (10)]( https://retroachievements.org/achievement/83623)   
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/90749.png) [Bronze Trophy (10)]( https://retroachievements.org/achievement/83623)   
 _Win all Bronze Trophies on Grand Prix._
 
 Win all tracks in the Grand Prix mode at least once. When one is won, a bronze crown should be shown on the left when a stage is highlighted. A good reminder that you don't have to finish a Grand Prix run for a win to count, so if you're missing one crown, just race on that track in a Grand Prix run, win it, then go back to the main menu.
 
 ***
 
-![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/90750.png) [Silver Trophie (10)]( https://retroachievements.org/achievement/83623)   
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/90750.png) [Silver Trophy (10)]( https://retroachievements.org/achievement/83623)   
 _Win all Silver Trophies on Grand Prix._
 
-Win all tracks in the Grand Prix mode on Behemoth difficulty at least once. Behemoth difficulty unlocks after a bronze crown has been obtained on every single track. Once done, select four tracks of your liking and the option to change difficulties should be visible. Like the Bronze Trophie achievement, you don't have to finish a Grand Prix run for a win to count, so if you're missing one crown, just race on that track in a Grand Prix run, win it, then go back to the main menu.
+Win all tracks in the Grand Prix mode on Behemoth difficulty at least once. Behemoth difficulty unlocks after a bronze crown has been obtained on every single track. Once done, select four tracks of your liking and the option to change difficulties should be visible. Like the Bronze Trophy achievement, you don't have to finish a Grand Prix run for a win to count, so if you're missing one crown, just race on that track in a Grand Prix run, win it, then go back to the main menu.
 
 ***
 
-![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/90751.png) [Gold Trophie (10)]( https://retroachievements.org/achievement/83625)   
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/90751.png) [Gold Trophy (10)]( https://retroachievements.org/achievement/83625)   
 _Win all Gold Trophies on Grand Prix and unlock Mirror Mode._
 
-Win all tracks in the Grand Prix mode on Bahamut difficulty at least once. Bahamut difficulty unlocks after a silver crown has been obtained on every single track. Once done, select four tracks of your liking and the option to change difficulties should be visible. Like the Bronze Trophie achievement, you don't have to finish a Grand Prix run for a win to count, so if you're missing one crown, just race on that track in a Grand Prix run, win it, then go back to the main menu.
+Win all tracks in the Grand Prix mode on Bahamut difficulty at least once. Bahamut difficulty unlocks after a silver crown has been obtained on every single track. Once done, select four tracks of your liking and the option to change difficulties should be visible. Like the Bronze Trophy achievement, you don't have to finish a Grand Prix run for a win to count, so if you're missing one crown, just race on that track in a Grand Prix run, win it, then go back to the main menu.
 
 When struggling with races on this difficulty, remember to put on handicap mode. For the final harder stages, a character with high mobility is useful, like Fat Chocobo. I also recommend using a different Magicite for the tougher stages, like Megaflare.
 
