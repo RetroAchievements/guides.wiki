@@ -39,7 +39,7 @@ A few things you'll want to know before you start your playthrough.
 
 **Chattur'gha** 🔴 is the ancient most closely associated with your _health meter_. Creatures aligned with **Chattur'gha** have red, sinewy, muscular bodies, a huge amount of health, and-- frankly-- hit like a truck. If you are trying to do the chapter challenges, which focus on either not taking any damage, or not using restorative abilities, this playthrough might make your life tough. Fortunately, they don't drain as much sanity as other creatures, so there are some benefits, but their health pool is going to make fights against crowds a pain.
 
-## Ulyaoth, the Sorcerer 🔴
+## Ulyaoth, the Sorcerer 🔵
 
 **Ulyaoth** 🔵 is the ancient most closely associated with your _magick meter_. Creatures aligned with **Ulyaoth** share in his design: **Ulyaoth**'s form is similar to that of a jellyfish, and so his creatures look drowned or gelatinous as well. **Ulyaoth**'s creatures have an average amount of health, and are often easily downed (which you need to do to deliver a finishing blow to restore sanity), but many of them drain your magick meter. In a normal playthrough this would be tedious, but as you won't be using as much magick in the chapter challenges, this might be an acceptable compromise.
 
