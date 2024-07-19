@@ -7,45 +7,130 @@
 |Set Difficulty|5/10|
 |Approximate time to master|60-65 hours|
 |Minimum numbers of playthroughs needed|2 (one normal, one NG+ playthrough)|
-|Number of missable achievements|If the number is <5, specify what achievements|
+|Number of missable achievements|Everything except progression and extra scenario. 2 must absolutely be done on a first playthrough.|
 |Does difficulty affect achievements?|Not applicable|
 |Hardest achievement of the set|The Sounds of Adventures|
 
 # 2) Introduction
 
-In this section, you can give a short synopsis about the game, your feelings about the set, as well as placing credits to the achievement set makers if you so desire.
+The Legend of Heroes III: Song of the Ocean is a 1999 role-playing video game developed by [Nihon Falcom](https://en.wikipedia.org/wiki/Nihon_Falcom). It is the fifth game in [The Legend of Heroes](https://en.wikipedia.org/wiki/The_Legend_of_Heroes) series, and the third and final title in the Gagharv Trilogy. It was originally released for Windows and was remade for the PlayStation Portable in 2006.
+
+The game takes place in Weltluna, the third realm in Gagharv, seven years after [A Tear of Vermillion](https://retroachievements.org/game/3562) and forty-nine years before [Prophecy of the Moonlight Witch](https://retroachievements.org/game/3563). It centers around Forte, Una and McBain and their quest in seeking Leone's Resonance Stones.
+
+This achievement set is created by developer [ladynadiad](https://retroachievements.org/user/ladynadiad), who has done an excellent job covering everything the game has to offer. There are a lot of missable achievements in this set that are chronologically ordered on the game page, but I wanted to emphasise on them further by introducing a completely spoiler-free guide. This guide hides all the story achievements in a toggle with the amount described, making it so that this guide can be approached without the worry that you will be spoiling yourself. For example, if the toggle says 2 achievements, then everything between this toggle and the next toggle can be gained in-between that time. If you are a veteran of the series however, you are most likely familiar with how this game handles missables: talking to every NPC after every major happening in the story. By following this approach, most if not all achievements shouldn't be a problem for you!
+
+**Do note: you need a save file of both A Tear of Vermillion and Prophecy of the Moonlight Witch to master this game. They do NOT need to be a complete save file.**
 
 # 3) Walkthrough
 
-[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 1: Walkthrough per Chapter**](#step-1-walkthrough-per-chapter--total-points-731)
 
-Here you can give a detailed explanation about every step, such as what the achievements are about, if there are any missables in this step, general tips to make sure every achievement is gotten in one run etc.
+Unlike previous guides where I split up the steps per chapter, I have opted to put them all together in one step due to how big this set is in comparison to the other two. However, everything is still split up per chapter within this step to give you an idea of how many missables there are per chapter, as well as hiding the story achievements so you can still approach this guide without spoiling yourself. History progress, books, and Orbs of Ocean carries over to NG+, so if you want to play this game casually first, you can get everything you missed on a second playthrough... except for:
 
-To make this header link to the section with these achievements, go to where the step is and hover over the header. A link icon should be visible on the left of the header, which you can right-click + copy and then paste where #step-1-dummy-step--total-points-999 currently is. Remove everything of the link before "step".
+While every non-progression achievement is missable, you must absolutely make sure to get the following two achievements during your first playthrough. You can NOT get these on a second playthrough.
 
-You can create as many steps as you desire. Recommended is to have one step dedicated to unmissable story achievements, while the others cover game-specific steps (like no-damage bosses, item collection etc.)
+- [Went Too Easy on Her](https://retroachievements.org/achievement/240087) - Near the end of Chapter 1, before gaining access to the lower half of the quarry. Defeat the boss giving you access with Una.
+- [Dealing with the Cache of Wood](https://retroachievements.org/achievement/254610) - During Chapter 6, while you are travelling to Grabadel, instead go to a cave that is located on the south-east of the route. Do NOT go to Grabadel first, at least not until you are asked to go back to the cave.
 
-If the step has missables, be sure to make a bulletpoint list like below to inform the reader right away.
-
-* [Missable achievement 1](Link to achievement)
-* [Missable achievement 2](Link to achievement)
-* [Missable achievement 3](Link to achievement)
+Books per chapter are detailed in section 4.
 
 ***
 
-[**Step 2: Dummy Step 2**](#step-2-dummy-step-2--total-points-999)
+[**Step 2: Chests, Orbs, Sonomemories, and NG+**](#step-2-chests-orbs-sonomemories-and-ng--total-points-300)
 
-Dummy step. Remove if unnecessary.
+This step covers all locations, orbs, and sonomemories found per location. As long as you get every achievement in this section, you will get the full Orb of Ocean list completed no problem. As mentioned however, NG+ is required for a few Orbs and Sonomemories, so you cannot avoid a second playthrough.
+
+A few additional notes:
+
+- Check every chest again, as well as the back of every chest. While my guide is 99% accurate as to where the item locations are, you can avoid looking at the guide altogether by triple-checking every chest. It's not uncommon for a chest to have three items: opening it the first time, checking it again, and checking the back. Just make sure that you always do this.
+- That said... some chests are hidden very nastily, like not being easily spottable or hidden through a non-visible passage. You can trust my guide on those but if you want to try and find everything yourself, hug every wall in every cave and on every route, because you'll undeniably find some.
+- Pay very close attention to the Sonomemories on a New Game+ playthrough, as well as on your first playthrough beyond Chapter 7. On a New Game+ playthrough, the final Sonomemory is locked behind getting ALL other Sonomemories, and you can get this final one in Chapter 7 of New Game+. If you do not have all the sonomemories found through the regular story (not including special scenario), you will have to replay the entire game again.
 
 ***
 
-[**Step 3: Dummy Step 3**](#step-3-dummy-step-3--total-points-999)
+[**Step 3: Special Scenario**](#step-3-special-scenario--total-points-147)
 
-Dummy step. Remove if unnecessary.
+All of these achievements require a save file from both The Legend of Heroes: A Tear of Vermillion, and The Legend of Heroes II: Prophecy of the Moonlight Witch. Once you have done that, all achievements can be gotten throughout the game, with more unlocking depending on progress made in Song of the Ocean.
 
-# 4) Dummy Section (conclusion/tips and tricks)
+However, do be wary specifically of [Friends from Tirasweel and Weltluna](https://retroachievements.org/achievement/248412), as this accounts for Song of the Ocean characters as well. Every time you get a new character, you *must* go to a tuning fork to register them. For more information, see the achievement in the guide.
 
-Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
+# 4) Books to Collect
+
+Like the previous two games, there are two series of books to collect--and there are a lot of them too. You can safely do this across two playthroughs, but allow me to detail every book's location down below for convenience. Having every book of a series is mandatory to get a weapon in the final chapter; miss one, and you won't get that weapon until you get the missing book on another playthrough.
+
+### Doll Knight
+
+**Prologue**
+
+- [Doll Knight 1](https://retroachievements.org/achievement/199036) - Bought from the tool shop in Cranka.
+- [Doll Knight 2](https://retroachievements.org/achievement/237121) - Gained by performing in Fargot.
+
+**Chapter 1**
+
+- [Doll Knight 3](https://retroachievements.org/achievement/237597) - Bought from the tool shop in Trim.
+- [Doll Knight 4](https://retroachievements.org/achievement/238806) - Give a Cure Bottle M to a character in the inn at Kantus.
+- [Doll Knight 5](https://retroachievements.org/achievement/239410) - Bought from the tool shop in the Hilltop Tavern.
+
+**Chapter 2**
+
+- [Doll Knight 6](https://retroachievements.org/achievement/240561) - Exchanged for 30 gent at the checkpoint to Dogarna.
+- [Doll Knight 7](https://retroachievements.org/achievement/241815) - Found through a secret passage in Dogarna.
+- [Doll Knight 8](https://retroachievements.org/achievement/244258) - Bought from the tool shop in Mooth.
+- [Doll Knight 9](https://retroachievements.org/achievement/246122) - Bought from the tool shop on Ryutom Island.
+- [Doll Knight 10](https://retroachievements.org/achievement/246376) - Gained from Argus after the contest.
+
+**Chapter 3**
+
+- [Doll Knight 11](https://retroachievements.org/achievement/246990) - Bought from the tool shop in Polka.
+- [Doll Knight 12](https://retroachievements.org/achievement/247349) - Play a lullaby at the lake inn.
+- [Doll Knight 13](https://retroachievements.org/achievement/247917) - Gained from Grandma Koon in Kavara south-west of the town hall.
+- [Doll Knight 14](https://retroachievements.org/achievement/250481) - Bought from the tool shop in Marcha.
+- [Doll Knight 15](https://retroachievements.org/achievement/251556) - Trade some Marbles at the Ekyul inn.
+- [Doll Knight 16](https://retroachievements.org/achievement/252386) - Talk to the Fisherman in Giraffe **before approaching the fish barrels standing in the way.**
+
+**Chapter 4**
+
+- [Doll Knight 17](https://retroachievements.org/achievement/253094) - Bought from the tool shop at the western checkpoint.
+- [Doll Knight 18](https://retroachievements.org/achievement/253095) - Received from the jeweler with Fred in the party at the oasis.
+- [Doll Knight 19](https://retroachievements.org/achievement/253338) - Bought from the tool shop in Ened.
+
+**Chapter 5**
+
+- [Doll Knight 20](https://retroachievements.org/achievement/253843) - Received from Kiska in Gezalg **before approaching the soldiers' barracks.**
+- [Doll Knight 21](https://retroachievements.org/achievement/253924) - Bought from the tool shop in Cleda.
+- [Doll Knight 22](https://retroachievements.org/achievement/254259) - Bought from the tool shop in Pucasas.
+
+### Fred Book
+
+**Prologue**
+
+- Fred Book 1 - Found in a chest under the well in Racos Palma.
+- [Fred Book 2](https://retroachievements.org/achievement/237122) - Gained from the mother in Pinzel after reuniting her with her missing daughter in Fargot.
+
+**Chapter 1**
+
+- [Fred Book 3](https://retroachievements.org/achievement/238559) - Talk to Anessa in the Viento mansion after rescuing her and the others from the Aquaharp cave.
+- [Fred Book 4](https://retroachievements.org/achievement/240082) - Talk the Excy the maid in Bozerl.
+
+**Chapter 2**
+
+- [Fred Book 5](https://retroachievements.org/achievement/242126) - Talk to Matia in Envorin.
+
+**Chapter 3**
+
+- [Fred Book 6](https://retroachievements.org/achievement/247104) - Talk to Marine in Edel shortly after beating up the rogues.
+- [Fred Book 7](https://retroachievements.org/achievement/247488) - Talk to the Data Manager in Kavaro.
+- [Fred Book 8](https://retroachievements.org/achievement/252387) - Return Bang Bang to Taby in Ekyul.
+
+**Chapter 4**
+
+- [Fred Book 9](https://retroachievements.org/achievement/253340) - Received from the NPC at the bottom-right of Ened **before solving the puzzle at the Limestone Cave.**
+
+**Chapter 6**
+
+- [Fred Book 10](https://retroachievements.org/achievement/254581) - Talk to Yajji at the checkpoint shortly after resolving the problems there.
+- [Fred Book 11](https://retroachievements.org/achievement/254612) - Talk to the librarian in Grabadel Castle.
+- Fred Book 12 - Found in a chest on Rect Island.
 
 ***
 
