@@ -315,7 +315,7 @@ _Witness Anthony practice self-mutilation_
 _Do not collect the Two-Handed Sword in Anthony's chapter. In Paul's chapter, defeat the Monk using only your fists_
 </pre></big>
 
-The only thing you need to know for the setup of this achievement is to not collect the two-handed sword in this chapter. The priest in the catacombs who drops the torch will give it to you if you talk to him after saving him. Save him, but don't talk to him. [Then wait until Paul Luther's chapter](#ach-distance-pt2)
+The only thing you need to know for the setup of this achievement is to not collect the two-handed sword in this chapter. The priest in the catacombs who drops the torch will give it to you if you talk to him after saving him. Save him, but don't talk to him. [Then wait until Paul Luther's chapter.](#ach-distance-pt2)
 
 ### Chapter 4: The Gift of Forever
 <a name="ch4"></a>
