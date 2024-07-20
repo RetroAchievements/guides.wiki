@@ -85,51 +85,51 @@ All of the codices and spell scrolls are technically missable. I've added a warn
 
 Use the following list to make sure you don't miss any items:
 
-| Type | Name | Location |
-|:--|:--|:--|
-|Circle of Power|3-point|Anthony's chapter, on a lectern in the upstairs library|
-|Circle of Power|5-point|Paul Luther's chapter, in the cabinet opened by playing the organ|
-|Circle of Power|7-point|Peter Jacob's chapter, in the blocked closet of the boiler room|
-|Rune|Chattur'gha 🔴|_location depends, note below_|
-|Codex|Chattur'gha 🔴|_location depends, note below_|
-|Rune|Ulyaoth 🔵|_location depends, note below_|
-|Codex|Ulyaoth 🔵|_location depends, note below_|
-|Rune|Xel'lotath 🟢|_location depends, note below_|
-|Codex|Xel'lotath 🟢|_location depends, note below_|
-|Rune ⚠️|Mantorok 🟣|_read [Purple Haze](#ach-purple-haze) achievement description_|
-|Codex⚠️ |Mantorok 🟣|Edwin Lindsey's chapter, brush the cobwebs inside room across from Mantorok rune|
-|Rune|Bankorok|Maximillian Roivas' chapter, after descending ladder to Ehn'gha, held by Mantorok zombie|
-|Codex|Bankorok|Maximillian Roivas' chapter, in the basement of the mansion|
-|Rune|Tier|Edwin Lindsey's chapter, held by a zombie near the end of the stage|
-|Codex ⚠️|Tier|Edwin Lindsey's chapter, brush the cobwebs at the end of a trap hallway|
-|Rune|Narokath|Karim's chapter, held by a horror at the end of a hallway|
-|Codex|Narokath|Karim's chapter, on a ledge in a hallway at the bottom of a ladder|
-|Rune|Nethlek|Edwin Lindsey's chapter, held by a zombie in one of the temple corners|
-|Codex ⚠️|Nethlek|Edwin Lindsey's chapter, sweep the cobwebs in a trap hallway on the main floor|
-|Rune|Antorbok|Anthony's chapter, held by a zombie in the secret passage|
-|Codex|Antorbok|Anthony's chapter, on the floor of the bishop's study|
-|Rune|Margormor|Anthony's chapter, in a stairwell, held by a Mantorok zombie|
-|Codex|Margormor|Anthony's chapter, in a stairwell after saving a priest|
-|Rune|Redgormor|Maximillian Roivas' chapter, held by a horror summoned in the foyer|
-|Codex ⚠️|Redgormor|Maximillian Roivas' chapter, on the mantle of the master bedroom|
-|Rune|Aretak|Edwin Lindsey's chapter, held by a zombie on a stairwell leading down|
-|Codex ⚠️|Aretak|Edwin Lindsey's chapter, sweep the cobwebs near the end of the temple|
-|Rune|Santak|Karim's chapter, held by a zombie in a tunnel|
-|Codex ⚠️|Santak|Karim's chapter, on an altar near the horror holding the Narokath rune|
-|Rune|Pargon|Paul Luther's chapter, held by a zombie in the tunnels under the cathedral|
-|Codex|Pargon|Paul Luther's chapter, in the deepest chamber|
-|Spell Scroll ⚠️ |Enchant Item|Anthony's chapter, on a pile of books in the bishop's study|
-|Spell Scroll|Recover|Karim's chapter, in a dead man's hands in a hub room|
-|Spell Scroll|Reveal Invisible|Maximillian Roivas' chapter, in the secret study in the mansion|
-|Spell Scroll|Damage Field|Maximillian Roivas' chapter, in the basement of the mansion|
-|Spell Scroll ⚠️|Dispel Magick|Edwin Lindsey's chapter, sweep the cobwebs in an alcove of a trap hallway|
-|Spell Scroll|Summon Trapper|Edwin Lindsey's chapter, sitting by a fire near the end of the temple|
-|Spell Scroll|Shield|Paul Luther's chapter, on the altar of the sanctuary|
-|Spell Scroll ⚠️|Summon Zombie|Roberto Bianchi's chapter, in the center of a circular room|
-|Spell Scroll|Magickal Attack|Peter Jacob's chapter, hanging on the wall of a stairwell|
-|Spell Scroll|Summon Horror|Edward Roivas' chapter, in the basement of the mansion|
-|Spell Scroll|Magick Pool|Edward Roivas' chapter, on a chair at the end of the library|
-|Spell Scroll|Bind|Michael Edwards' chapter, on the skeleton hand shrine at the bottom of a ladder|
+|   | Type | Name | Location |
+|:-:|:--|:--|:--|
+||Circle of Power|3-point|Anthony's chapter, on a lectern in the upstairs library|
+||Circle of Power|5-point|Paul Luther's chapter, in the cabinet opened by playing the organ|
+||Circle of Power|7-point|Peter Jacob's chapter, in the blocked closet of the boiler room|
+||Rune|Chattur'gha 🔴|_location depends, note below_|
+||Codex|Chattur'gha 🔴|_location depends, note below_|
+||Rune|Ulyaoth 🔵|_location depends, note below_|
+||Codex|Ulyaoth 🔵|_location depends, note below_|
+||Rune|Xel'lotath 🟢|_location depends, note below_|
+||Codex|Xel'lotath 🟢|_location depends, note below_|
+|⚠️|Rune |Mantorok 🟣|_read [Purple Haze](#ach-purple-haze) achievement description_|
+|⚠️|Codex|Mantorok 🟣|Edwin Lindsey's chapter, brush the cobwebs inside room across from Mantorok rune|
+||Rune|Bankorok|Maximillian Roivas' chapter, after descending ladder to Ehn'gha, held by Mantorok zombie|
+||Codex|Bankorok|Maximillian Roivas' chapter, in the basement of the mansion|
+||Rune|Tier|Edwin Lindsey's chapter, held by a zombie near the end of the stage|
+|⚠️|Codex|Tier|Edwin Lindsey's chapter, brush the cobwebs at the end of a trap hallway|
+|||Rune|Narokath|Karim's chapter, held by a horror at the end of a hallway|
+||Codex|Narokath|Karim's chapter, on a ledge in a hallway at the bottom of a ladder|
+||Rune|Nethlek|Edwin Lindsey's chapter, held by a zombie in one of the temple corners|
+|⚠️|Codex|Nethlek|Edwin Lindsey's chapter, sweep the cobwebs in a trap hallway on the main floor|
+||Rune|Antorbok|Anthony's chapter, held by a zombie in the secret passage|
+||Codex|Antorbok|Anthony's chapter, on the floor of the bishop's study|
+||Rune|Margormor|Anthony's chapter, in a stairwell, held by a Mantorok zombie|
+||Codex|Margormor|Anthony's chapter, in a stairwell after saving a priest|
+||Rune|Redgormor|Maximillian Roivas' chapter, held by a horror summoned in the foyer|
+|⚠️|Codex|Redgormor|Maximillian Roivas' chapter, on the mantle of the master bedroom|
+||Rune|Aretak|Edwin Lindsey's chapter, held by a zombie on a stairwell leading down|
+|⚠️|Codex|Aretak|Edwin Lindsey's chapter, sweep the cobwebs near the end of the temple|
+||Rune|Santak|Karim's chapter, held by a zombie in a tunnel|
+|⚠️|Codex|Santak|Karim's chapter, on an altar near the horror holding the Narokath rune|
+||Rune|Pargon|Paul Luther's chapter, held by a zombie in the tunnels under the cathedral|
+||Codex|Pargon|Paul Luther's chapter, in the deepest chamber|
+|⚠️|Spell Scroll |Enchant Item|Anthony's chapter, on a pile of books in the bishop's study|
+||Spell Scroll|Recover|Karim's chapter, in a dead man's hands in a hub room|
+||Spell Scroll|Reveal Invisible|Maximillian Roivas' chapter, in the secret study in the mansion|
+||Spell Scroll|Damage Field|Maximillian Roivas' chapter, in the basement of the mansion|
+|⚠️|Spell Scroll|Dispel Magick|Edwin Lindsey's chapter, sweep the cobwebs in an alcove of a trap hallway|
+||Spell Scroll|Summon Trapper|Edwin Lindsey's chapter, sitting by a fire near the end of the temple|
+||Spell Scroll|Shield|Paul Luther's chapter, on the altar of the sanctuary|
+|⚠️|Spell Scroll|Summon Zombie|Roberto Bianchi's chapter, in the center of a circular room|
+||Spell Scroll|Magickal Attack|Peter Jacob's chapter, hanging on the wall of a stairwell|
+||Spell Scroll|Summon Horror|Edward Roivas' chapter, in the basement of the mansion|
+||Spell Scroll|Magick Pool|Edward Roivas' chapter, on a chair at the end of the library|
+||Spell Scroll|Bind|Michael Edwards' chapter, on the skeleton hand shrine at the bottom of a ladder|
 
 **Note:** the order that you receive the Chattur'gha 🔴, Ulyaoth 🔵, and Xel'lotath 🟢 runes/codices depends on what alignment you chose for Pious, so below is a list of where they can be found.
 
@@ -137,14 +137,14 @@ Use the following list to make sure you don't miss any items:
 - If Pious is aligned with Ulyaoth 🔵, the order is 🔴🔵🟢
 - If Pious is aligned with Xel'lotath 🟢, the order is 🔵🟢🔴
 
-| Type | Pious 🡒 | 🔴 | 🔵 | 🟢 | Location |
-|:-:|:-:|:-:|:-:|:--|:--|
-|Rune|1st|🟢|🔴|🔵|Anthony's chapter, break the Blue Urn by filling it in the fountain|
-|Codex|1st|🟢|🔴|🔵|Anthony's chapter, on a platform in the middle of the room with the fountain|
-|Rune|2nd|🔴|🔵|🟢|Karim's chapter, held by a zombie after fighting several waves of enemies|
-|Codex|2nd|🔴|🔵|🟢|Karim's chapter, on the floor next to the black Statuette|
-|Rune|3rd|🔵|🟢|🔴|Maximillian Roivas' chapter, held by a horror in a "sanity effect" in the foyer|
-|Codex ⚠️|3rd|🔵|🟢|🔴|Maximillian Roivas' chapter, sitting on a counter in the kitchen|
+|   | Type | Pious 🡒 | 🔴 | 🔵 | 🟢 | Location |
+|:-:|:-:|:-:|:-:|:-:|:--|:--|
+||Rune|1st|Anthony's chapter, break the Blue Urn by filling it in the fountain|
+||Codex|1st|Anthony's chapter, on a platform in the middle of the room with the fountain|
+||Rune|2nd|Karim's chapter, held by a zombie after fighting several waves of enemies|
+||Codex|2nd|Karim's chapter, on the floor next to the black Statuette|
+||Rune|3rd|Maximillian Roivas' chapter, held by a horror in a "sanity effect" in the foyer|
+|⚠️|Codex|3rd|Maximillian Roivas' chapter, sitting on a counter in the kitchen|
 
 ## Chapters
 
