@@ -85,51 +85,51 @@ All of the codices and spell scrolls are technically missable. I've added a warn
 
 Use the following list to make sure you don't miss any items:
 
-|   | Type | Name | Location |
-|:-:|:--|:--|:--|
-||Circle of Power|3-point|Anthony's chapter, on a lectern in the upstairs library|
-||Circle of Power|5-point|Paul Luther's chapter, in the cabinet opened by playing the organ|
-||Circle of Power|7-point|Peter Jacob's chapter, in the blocked closet of the boiler room|
-||Rune|Chattur'gha 🔴|_location depends, note below_|
-||Codex|Chattur'gha 🔴|_location depends, note below_|
-||Rune|Ulyaoth 🔵|_location depends, note below_|
-||Codex|Ulyaoth 🔵|_location depends, note below_|
-||Rune|Xel'lotath 🟢|_location depends, note below_|
-||Codex|Xel'lotath 🟢|_location depends, note below_|
-|⚠️|Rune |Mantorok 🟣|_read [Purple Haze](#ach-purple-haze) achievement description_|
-|⚠️|Codex|Mantorok 🟣|Edwin Lindsey's chapter, brush the cobwebs inside room across from Mantorok rune|
-||Rune|Bankorok|Maximillian Roivas' chapter, after descending ladder to Ehn'gha, held by Mantorok zombie|
-||Codex|Bankorok|Maximillian Roivas' chapter, in the basement of the mansion|
-||Rune|Tier|Edwin Lindsey's chapter, held by a zombie near the end of the stage|
-|⚠️|Codex|Tier|Edwin Lindsey's chapter, brush the cobwebs at the end of a trap hallway|
-||Rune|Narokath|Karim's chapter, held by a horror at the end of a hallway|
-||Codex|Narokath|Karim's chapter, on a ledge in a hallway at the bottom of a ladder|
-||Rune|Nethlek|Edwin Lindsey's chapter, held by a zombie in one of the temple corners|
-|⚠️|Codex|Nethlek|Edwin Lindsey's chapter, sweep the cobwebs in a trap hallway on the main floor|
-||Rune|Antorbok|Anthony's chapter, held by a zombie in the secret passage|
-||Codex|Antorbok|Anthony's chapter, on the floor of the bishop's study|
-||Rune|Margormor|Anthony's chapter, in a stairwell, held by a Mantorok zombie|
-||Codex|Margormor|Anthony's chapter, in a stairwell after saving a priest|
-||Rune|Redgormor|Maximillian Roivas' chapter, held by a horror summoned in the foyer|
-|⚠️|Codex|Redgormor|Maximillian Roivas' chapter, on the mantle of the master bedroom|
-||Rune|Aretak|Edwin Lindsey's chapter, held by a zombie on a stairwell leading down|
-|⚠️|Codex|Aretak|Edwin Lindsey's chapter, sweep the cobwebs near the end of the temple|
-||Rune|Santak|Karim's chapter, held by a zombie in a tunnel|
-|⚠️|Codex|Santak|Karim's chapter, on an altar near the horror holding the Narokath rune|
-||Rune|Pargon|Paul Luther's chapter, held by a zombie in the tunnels under the cathedral|
-||Codex|Pargon|Paul Luther's chapter, in the deepest chamber|
-|⚠️|Spell Scroll |Enchant Item|Anthony's chapter, on a pile of books in the bishop's study|
-||Spell Scroll|Recover|Karim's chapter, in a dead man's hands in a hub room|
-||Spell Scroll|Reveal Invisible|Maximillian Roivas' chapter, in the secret study in the mansion|
-||Spell Scroll|Damage Field|Maximillian Roivas' chapter, in the basement of the mansion|
-|⚠️|Spell Scroll|Dispel Magick|Edwin Lindsey's chapter, sweep the cobwebs in an alcove of a trap hallway|
-||Spell Scroll|Summon Trapper|Edwin Lindsey's chapter, sitting by a fire near the end of the temple|
-||Spell Scroll|Shield|Paul Luther's chapter, on the altar of the sanctuary|
-|⚠️|Spell Scroll|Summon Zombie|Roberto Bianchi's chapter, in the center of a circular room|
-||Spell Scroll|Magickal Attack|Peter Jacob's chapter, hanging on the wall of a stairwell|
-||Spell Scroll|Summon Horror|Edward Roivas' chapter, in the basement of the mansion|
-||Spell Scroll|Magick Pool|Edward Roivas' chapter, on a chair at the end of the library|
-||Spell Scroll|Bind|Michael Edwards' chapter, on the skeleton hand shrine at the bottom of a ladder|
+| Type | Name | Location |
+|:--|:--|:--|
+|Circle of Power|3-point|Anthony's chapter, on a lectern in the upstairs library|
+|Circle of Power|5-point|Paul Luther's chapter, in the cabinet opened by playing the organ|
+|Circle of Power|7-point|Peter Jacob's chapter, in the blocked closet of the boiler room|
+|Rune|Chattur'gha 🔴|_location depends, note below_|
+|Codex|Chattur'gha 🔴|_location depends, note below_|
+|Rune|Ulyaoth 🔵|_location depends, note below_|
+|Codex|Ulyaoth 🔵|_location depends, note below_|
+|Rune|Xel'lotath 🟢|_location depends, note below_|
+|Codex|Xel'lotath 🟢|_location depends, note below_|
+|Rune |Mantorok 🟣|⚠️ _read [Purple Haze](#ach-purple-haze) achievement description_|
+|Codex|Mantorok 🟣|⚠️ Edwin Lindsey's chapter, brush the cobwebs inside room across from Mantorok rune|
+|Rune|Bankorok|Maximillian Roivas' chapter, after descending ladder to Ehn'gha, held by Mantorok zombie|
+|Codex|Bankorok|Maximillian Roivas' chapter, in the basement of the mansion|
+|Rune|Tier|Edwin Lindsey's chapter, held by a zombie near the end of the stage|
+|Codex|Tier|⚠️ Edwin Lindsey's chapter, brush the cobwebs at the end of a trap hallway|
+|Rune|Narokath|Karim's chapter, held by a horror at the end of a hallway|
+|Codex|Narokath|Karim's chapter, on a ledge in a hallway at the bottom of a ladder|
+|Rune|Nethlek|Edwin Lindsey's chapter, held by a zombie in one of the temple corners|
+|Codex|Nethlek|⚠️ Edwin Lindsey's chapter, sweep the cobwebs in a trap hallway on the main floor|
+|Rune|Antorbok|Anthony's chapter, held by a zombie in the secret passage|
+|Codex|Antorbok|Anthony's chapter, on the floor of the bishop's study|
+|Rune|Margormor|Anthony's chapter, in a stairwell, held by a Mantorok zombie|
+|Codex|Margormor|Anthony's chapter, in a stairwell after saving a priest|
+|Rune|Redgormor|Maximillian Roivas' chapter, held by a horror summoned in the foyer|
+|Codex|Redgormor|⚠️ Maximillian Roivas' chapter, on the mantle of the master bedroom|
+|Rune|Aretak|Edwin Lindsey's chapter, held by a zombie on a stairwell leading down|
+|Codex|Aretak|⚠️ Edwin Lindsey's chapter, sweep the cobwebs near the end of the temple|
+|Rune|Santak|Karim's chapter, held by a zombie in a tunnel|
+|Codex|Santak|⚠️ Karim's chapter, on an altar near the horror holding the Narokath rune|
+|Rune|Pargon|Paul Luther's chapter, held by a zombie in the tunnels under the cathedral|
+|Codex|Pargon|Paul Luther's chapter, in the deepest chamber|
+|Spell Scroll|Enchant Item|⚠️ Anthony's chapter, on a pile of books in the bishop's study|
+|Spell Scroll|Recover|Karim's chapter, in a dead man's hands in a hub room|
+|Spell Scroll|Reveal Invisible|Maximillian Roivas' chapter, in the secret study in the mansion|
+|Spell Scroll|Damage Field|Maximillian Roivas' chapter, in the basement of the mansion|
+|Spell Scroll|Dispel Magick|⚠️ Edwin Lindsey's chapter, sweep the cobwebs in an alcove of a trap hallway|
+|Spell Scroll|Summon Trapper|Edwin Lindsey's chapter, sitting by a fire near the end of the temple|
+|Spell Scroll|Shield|Paul Luther's chapter, on the altar of the sanctuary|
+|Spell Scroll|Summon Zombie|⚠️ Roberto Bianchi's chapter, in the center of a circular room|
+|Spell Scroll|Magickal Attack|Peter Jacob's chapter, hanging on the wall of a stairwell|
+|Spell Scroll|Summon Horror|Edward Roivas' chapter, in the basement of the mansion|
+|Spell Scroll|Magick Pool|Edward Roivas' chapter, on a chair at the end of the library|
+|Spell Scroll|Bind|Michael Edwards' chapter, on the skeleton hand shrine at the bottom of a ladder|
 
 **Note:** the order that you receive the Chattur'gha 🔴, Ulyaoth 🔵, and Xel'lotath 🟢 runes/codices depends on what alignment you chose for Pious, so below is a list of where they can be found.
 
@@ -137,14 +137,14 @@ Use the following list to make sure you don't miss any items:
 - If Pious is aligned with Ulyaoth 🔵, the order is 🔴🔵🟢
 - If Pious is aligned with Xel'lotath 🟢, the order is 🔵🟢🔴
 
-|   | Type | Order | Location |
-|:-:|:-:|:--|:--|
-||Rune|1st|Anthony's chapter, break the Blue Urn by filling it in the fountain|
-||Codex|1st|Anthony's chapter, on a platform in the middle of the room with the fountain|
-||Rune|2nd|Karim's chapter, held by a zombie after fighting several waves of enemies|
-||Codex|2nd|Karim's chapter, on the floor next to the black Statuette|
-||Rune|3rd|Maximillian Roivas' chapter, held by a horror in a "sanity effect" in the foyer|
-|⚠️|Codex|3rd|Maximillian Roivas' chapter, sitting on a counter in the kitchen|
+| Type | Order | Location |
+|:-:|:--|:--|
+|Rune|1st|Anthony's chapter, break the Blue Urn by filling it in the fountain|
+|Codex|1st|Anthony's chapter, on a platform in the middle of the room with the fountain|
+|Rune|2nd|Karim's chapter, held by a zombie after fighting several waves of enemies|
+|Codex|2nd|Karim's chapter, on the floor next to the black Statuette|
+|Rune|3rd|Maximillian Roivas' chapter, held by a horror in a "sanity effect" in the foyer|
+|Codex|3rd|⚠️ Maximillian Roivas' chapter, sitting on a counter in the kitchen|
 
 ## Chapters
 
@@ -176,16 +176,6 @@ _Find and read all three notes and letters from Edward_
 - [ ] 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493308.png">
-
-<big><pre>
-[What Lies Beneath (3)](https://retroachievements.org/achievement/426463)
-_Playing as Alex, find a body in the bathtub_
-</pre></big>
-
-[Mild Jumpscare Warning] Once you have access to the second floor, after Anthony's chapter, enter the bathroom of the master bedroom and examine the bathtub.
-
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494501.png">
 
 <big><pre>
@@ -194,6 +184,16 @@ _Playing as Alex, answer the phone..._
 </pre></big>
 
 You'll usually encounter this after Anthony's chapter, since the first three chapters can be done entirely from inside your grandfather's secret study. When you walk into the foyer, answer the phone. Not sure what else to tell you.
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493308.png">
+
+<big><pre>
+[What Lies Beneath (3)](https://retroachievements.org/achievement/426463)
+_Playing as Alex, find a body in the bathtub_
+</pre></big>
+
+[Mild Jumpscare Warning] Once you have access to the second floor, after Anthony's chapter, enter the bathroom of the master bedroom and examine the bathtub.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493294.png">
@@ -213,7 +213,7 @@ After Alex's sanity begins to drain, you'll find a man hanging by a noose in the
 _Playing as Alex in Roivas Manor, find all 9 doors with a spirit knocking_
 </pre></big>
 
-There are a lot of doors that have spirits knocking. Just walk around. You'll get em all. A few of the doors have spirits knocking on both sides. I expect you'll get this one naturally without needing any instruction.
+Where the heck do all of these spirits keep coming from? Just walk around. You'll get them all. A few of the doors have spirits knocking on both sides. Once you have access to the whole house, just walk around methodically, systematically checking doors. There's no art to this one.
 
 
 ### Chapter 1: The Chosen One
@@ -275,6 +275,9 @@ _Complete Chapter 2: The Binding of the Corpse God without taking damage_
 _Playing as Ellia, repair your broken short sword_
 </pre></big>
 
+After picking up the blowgun and falling down the trap door, your sword breaks. Use your blowgun to kill the two zombies before they kill the guard. If he survives, pick up your broken sword and he will cast _Enchant Item_ for you to repair it. What a nice guy!
+
+
 ### Chapter 3: Suspicions of a Conspiracy
 <a name="ch3"></a>
 |   |   |
@@ -301,14 +304,6 @@ _Complete Chapter 3_
 _Complete Chapter 3: Suspicions of a Conspiracy without taking damage_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494505.png">
-
-<big><pre>
-[A Slice of Life (3)](https://retroachievements.org/achievement/429458)
-_Witness Anthony practice self-mutilation_
-</pre></big>
-
 
 <a name="ach-distance-pt1">
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494507.png">
@@ -319,6 +314,16 @@ _Do not collect the Two-Handed Sword in Anthony's chapter. In Paul's chapter, de
 </pre></big>
 
 The only thing you need to know for the setup of this achievement is to not collect the two-handed sword in this chapter. The priest in the catacombs who drops the torch will give it to you if you talk to him after saving him. Save him, but don't talk to him. [Then wait until Paul Luther's chapter.](#ach-distance-pt2)
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494505.png">
+
+<big><pre>
+[A Slice of Life (3)](https://retroachievements.org/achievement/429458)
+_Witness Anthony practice self-mutilation_
+</pre></big>
+
+After Anthony goes through a few transformations and his body starts decaying, with the two-handed sword equipped, stand still for a moment. Part of Anthony's idle animation is for him to stick his sword through his hand. Ouch!
 
 ### Chapter 4: The Gift of Forever
 <a name="ch4"></a>
@@ -345,6 +350,21 @@ _Complete Chapter 4_
 [Love Hurts (25)](https://retroachievements.org/achievement/427592)
 _Complete Chapter 4: The Gift of Forever without using any Regen Platforms and without casting Recover spells_
 </pre></big>
+
+    
+<a name="ach-gladius-pt1">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493270.png">
+
+<big><pre>
+[Statue of No Limitations (10)](https://retroachievements.org/achievement/427578)
+_Obtain the Enchanted Gladius_
+</pre></big>
+
+TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO 
+
+- [Instructions for Roberto's chapter](#ach-gladius-pt2)
+- [Instructions for Michael's chapter](#ach-gladius-pt3)
+
 
 ### Chapter 5: The Lurking Horror
 <a name="ch5"></a>
@@ -482,6 +502,12 @@ _Complete Chapter 6: A Journey Into Darkness without using any Regen Platforms, 
 _Obtain the Mantorok Rune and Codex_
 </pre></big>
 
+After descending into the temple one level, you'll encounter a wall protected by a magical barrier, powered by one rune for each of the ancients. These runes can be cleared by using _Dispel Magick_ on the plinths in each of the corner rooms. Once you've dispelled the barrier, there is still one problem: the gap in the wall is too small for Edwin to crawl through.
+
+After collecting the _Tier_ and _Aretak_ runes, you can now build the _Summon Trapper_ spell, backtrack to that wall (it's a long walk, pack a lunch), and summon a trapper to walk through the hole. Have the trapper step on the purple switch, and a door will open in the main hall, revealing the **Mantorok** 🟣 rune. Just collect it.
+
+Once you collect the **Mantorok** 🟣 rune, one of the horrors will break down the wall. Kill him or don't (I don't care, I'm not your mom), but run into the room behind him. Sweep the cobwebs on the floor near the Mantorok switch to reveal the **Mantorok** 🟣 codex.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493271.png">
 
@@ -489,6 +515,20 @@ _Obtain the Mantorok Rune and Codex_
 [Magic is Just Science We Don't Understand Yet (10)](https://retroachievements.org/achievement/437082)
 _Learn 10 spells before beginning Chapter 7_
 </pre></big>
+
+Upon collecting the runes in this level, you now have all but one rune, which is enough to build 10 of the 12 spells in the game, even if you don't know their names. The spells are listed below for your convenience (alignment specific variations marked with their color).
+
+- [ ] #1 **Enchant Item** (_Antorbok_ + _Magormor_) - fix broken items, enhance weapons, 🟣 add poison
+- [ ] #2 **Recover** (_Narokath_ + _Santak_) - restore meter, 🟣 restore all meters
+- [ ] #3 **Reveal Invisible** (_Narokath_ + _Redgormor_) - reveal hidden things, 🟣 make player invisible
+- [ ] #4 **Damage Field** (_Bankorok_ + _Redgormor_) - create protective barrier
+- [ ] #5 **Dispel Magick** (_Nethlek_ + _Redgormor_) - dispel damage fields and statuses (shield, magick pool)
+- [ ] #6 **Summon Trapper** (_Tier_ + _Aretak_) - summon trapper and control it (🟣 cannot summon)
+- [ ] #7 **Shield** (_Bankorork_ + _Santak_) - add protective shields
+- [ ] #9 **Magickal Attack** (_Antorbok_ + _Redgormor_) - deal damage to enemies
+- [ ] #11 **Magick Pool** (_Tier_ + _Redgormor_) - restore meter over time, 🔴🟣 additionally restore stamina
+- [ ] #12 **Bind** (_Bankorok_ + _Aretak_) - compel a creature to fight on your behalf, 🟣 adds shield
+
 
 ### Chapter 7: Heresy!
 <a name="ch7"></a>
@@ -522,10 +562,10 @@ _Complete Chapter 7: Heresy! without using any Regen Platforms, and without cast
 _Find and read all of Brother Andrew's diary pages and the Book of Reliquaries_
 </pre></big>
 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] BOOK OF RELIQUARIES is downstairs in the 
+- [ ] DIARY #1
+- [ ] DIARY #2
+- [ ] DIARY #3
 
   
     
@@ -538,6 +578,7 @@ _Do not collect the Two-Handed Sword in Anthony's chapter. In Paul's chapter, de
 </pre></big>
 
 [This requires some setup in Anthony's chapter.](#ach-distance-pt1) When you get to Paul Luther's chapter, just punch the man for god's sake! He's a bit slow, so just run behind him to get a few free headshots before moving again.
+
 
 ### Chapter 8: The Forbidden City
 <a name="ch8"></a>
@@ -562,6 +603,22 @@ _Complete Chapter 8_
 [On Solid Ground (10)](https://retroachievements.org/achievement/427596)
 _Complete Chapter 8: The Forbidden City without using any Regen Platforms, and without casting Recover, Magick Pool, or Mantorok spells_
 </pre></big>
+
+    
+<a name="ach-gladius-pt2">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493270.png">
+
+<big><pre>
+[Statue of No Limitations (10)](https://retroachievements.org/achievement/427578)
+_Obtain the Enchanted Gladius_
+</pre></big>
+
+- [Instructions for Karim's chapter](#ach-gladius-pt1)
+
+TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO 
+
+- [Instructions for Michael's chapter](#ach-gladius-pt3)
+
 
 ### Chapter 9: A War to End All Wars
 <a name="ch9"></a>
@@ -663,6 +720,11 @@ _Complete Chapter 10: A Legacy of Darkness without using any Regen Platforms, an
 _As Edward Roivas, defeat the vampire and obtain the Elephant Gun_
 </pre></big>
 
+The vampire is easy to kill, and with careful planning, can even be caught before it reaches the master bedroom. As early as possible in Edward's chapter, head to the piano room to grab the saber off the wall. Once you encounter the vampire for the first time, collect the bottom of the basement key and head to the foyer. Cast _Reveal Invisible_ of the appropriate alignment, and _Enchant Item_ of the appropriate alignment on your saber.
+
+Fight the vampire, either in the foyer if you can catch it there, or chase it up the stairs, into the hallway, or even in the master bedroom if it gets that far. Attack the vampire a few more times to make it retreat again. Before continuing the fight, talk to the servant in the master bedroom, and he will give you a key to the gun cabinet in the upstairs study. Go get your elephant gun. (_Note: there are no elephants in the game, so what's the point even?_)
+
+
 ### Chapter 11: Ashes to Ashes
 <a name="ch11"></a>
 |   |   |
@@ -688,6 +750,7 @@ _Complete Chapter 11: Ashes to Ashes without using any Regen Platforms, and with
 </pre></big>
 
     
+<a name="ach-gladius-pt3">
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493270.png">
 
 <big><pre>
@@ -695,10 +758,12 @@ _Complete Chapter 11: Ashes to Ashes without using any Regen Platforms, and with
 _Obtain the Enchanted Gladius_
 </pre></big>
 
-TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO 
-- [ ] Karim's chapter
-- [ ] Roberto's chapter
-- [ ] Michael's chapter
+- [Instructions for Karim's chapter](#ach-gladius-pt1)
+- [Instructions for Roberto's chapter](#ach-gladius-pt2)
+
+TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO 
+
+At the beginning of Michael's chapter, you will be given whichever effigies you've collected in the previous Forbidden City chapters. The only one remaining to be collected is here in Michael's stage.
 
 ### Finale
 <a name="ch12"></a>
