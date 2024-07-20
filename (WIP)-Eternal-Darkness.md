@@ -9,7 +9,7 @@
 |**Minimum numbers of playthroughs needed**|3|
 |**Number of missable achievements**|12+|
 |**Does difficulty affect achievements?**|N/A|
-|**Hardest achievement of the set**|[Love Hurts](https://retroachievements.org/achievement/427592) (25)|
+|**Hardest achievement of the set**|[Love Hurts (25)](#ach-love-hurts)|
 |**Set Developers**|[BoomEX](https://retroachievements.org/user/BoomEX), [WilHiteWarrior](https://retroachievements.org/user/WilHiteWarrior)|
 |**Guide Author**|[authorblues](https://retroachievements.org/user/authorblues)|
 
@@ -335,6 +335,7 @@ _Complete Chapter 4_
 </pre></big>
 
     
+<a name="ach-love-hurts"></a>
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494516.png">
 
 <big><pre>
