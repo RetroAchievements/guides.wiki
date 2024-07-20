@@ -71,7 +71,7 @@ _Complete the game without ever ending up in the trapper dimension_
 
 The first trapper you encounter in the game is in Anthony's chapter. This one is in a tight hallway, and Anthony doesn't have a ranged weapon. **Save before attempting this.** Your two options are to either attempt to sneak by, or bait it into attacking (which kills it) without being transported. Trappers are blind, and use sound to detect. Sneaking by it might be possible, but the hallway is narrow, and to sneak by, you need to move slowly enough not to excite it, making this dangerous. My preferred method is to wait until it reaches the bend in the hallway, run near it to excite it, and run out of range as it attacks.
 
-This is the only trapper that should give you problems. Every other trapper in the game can be killed either with a ranged weapon (gun, crossbow) or with the _magickal attack_ spell, which you should do rather than risking it.
+This is the only trapper that should give you problems. Every other trapper in the game can be killed either with a ranged weapon (gun, chakram, crossbow) or with the _magickal attack_ spell, which you should do rather than risking it.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493309.png">
@@ -360,7 +360,7 @@ _Complete Chapter 4: The Gift of Forever without using any Regen Platforms and w
 _Obtain the Enchanted Gladius_
 </pre></big>
 
-TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO 
+Shortly after using the enchanted ram dao to get through the locked door, but before climbing over the rubble to reach the end of the chapter, there is a ladder leading up to a room filled with trappers. Use the chakrams to dispatch them quickly, and grab the **Ruby Effigy** in the center of the room.
 
 - [Instructions for Roberto's chapter](#ach-gladius-pt2)
 - [Instructions for Michael's chapter](#ach-gladius-pt3)
@@ -504,7 +504,7 @@ _Obtain the Mantorok Rune and Codex_
 
 After descending into the temple one level, you'll encounter a wall protected by a magical barrier, powered by one rune for each of the ancients. These runes can be cleared by using _Dispel Magick_ on the plinths in each of the corner rooms. Once you've dispelled the barrier, there is still one problem: the gap in the wall is too small for Edwin to crawl through.
 
-After collecting the _Tier_ and _Aretak_ runes, you can now build the _Summon Trapper_ spell, backtrack to that wall (it's a long walk, pack a lunch), and summon a trapper to walk through the hole. Have the trapper step on the purple switch, and a door will open in the main hall, revealing the **Mantorok** 🟣 rune. Just collect it.
+After collecting the _Tier_ and _Aretak_ runes much later in the chapter, you can now build the _Summon Trapper_ spell. It's time to backtrack to that wall (it's a long walk, pack a lunch), and summon a trapper to walk through the hole. Walk across the bridge between the two horrors, and have the trapper step on the purple switch. A door will open in the hallway, revealing the **Mantorok** 🟣 rune. Just collect it.
 
 Once you collect the **Mantorok** 🟣 rune, one of the horrors will break down the wall. Kill him or don't (I don't care, I'm not your mom), but run into the room behind him. Sweep the cobwebs on the floor near the Mantorok switch to reveal the **Mantorok** 🟣 codex.
 
@@ -615,7 +615,7 @@ _Obtain the Enchanted Gladius_
 
 - [Instructions for Karim's chapter](#ach-gladius-pt1)
 
-TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO 
+After using the _Reveal Invisible_ spell to reveal the bridge to reach the "Forgotten Corridor" Key, leave the room again. Back in the narrow hallway leading back to the ladder, there is a **Sapphire Effigy** sitting on a small ledge on the left. It's pretty easy to miss it (especially if _Reveal Invisible_ runs out) so make sure you don't miss it. This one is really easy to overlook and will lock you out of the Enchanted Gladius in Michael's chapter.
 
 - [Instructions for Michael's chapter](#ach-gladius-pt3)
 
@@ -761,9 +761,13 @@ _Obtain the Enchanted Gladius_
 - [Instructions for Karim's chapter](#ach-gladius-pt1)
 - [Instructions for Roberto's chapter](#ach-gladius-pt2)
 
-TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO 
+At the beginning of Michael's chapter, you will be given whichever effigies you've collected in the previous Forbidden City chapters (Karim's and Bianchi's). The only one remaining to be collected is here in Michael's stage.
 
-At the beginning of Michael's chapter, you will be given whichever effigies you've collected in the previous Forbidden City chapters. The only one remaining to be collected is here in Michael's stage.
+After assembling the staff and opening the secret passage, Michael gets the Tome of Eternal Darkness. At this point, either head forward or backtrack until you reach the underground tunnel leading to the rest of the temple. In this dusty tunnel, there is an **Emerald Effigy** surrounded by a 5-point _Damage Field_, which you can dispell with your own 5-point _Dispel Magick_.
+
+Later, in a small hallway, you will find 3 bas-relief sculptures on the wall, colored red, green, and blue. These represent the three ancients in positions of power. If you've looked at the effigies in your inventory, they are all red, green, and blue statues in positions of being subjugated. Place each of your effigies in front of the sculpture that _dominates_ it. For instance, place your 🟢 **Emerald Effigy** in front of the 🔴 red bas-relief. (Placing the wrong statue will summon a horror for each wrong one, so-- uh-- don't mess up!) Once you've placed all three, a stairwell will appear in a room two rooms before this one revealing the Enchanted Gladius.
+
+(_The real kicker: Michael can't even use it! His only job is to give it to Alex. What a rip-off!_)
 
 ### Finale
 <a name="ch12"></a>
@@ -831,7 +835,7 @@ By the time you get to this point in the game, you're a bit of an expert on comb
 
 2. **Mantorok** 🟣 or **Chattur'gha** 🔴 _Magick Pool_ keeps your stamina maxed out, meaning you can run indefinitely without tiring. This can be helpful in combat. Don't bother casting more than a 3-point version because it can be dangerous if mistimed, and Pious loves to cast _Dispel Magick_ which will clear both _magick pool_ and _shields_.
 
-3. Avoid damage by running in front of Pious to bait out a melee attack, take a _wide_ berth around him to avoid getting hit by the backswing, and then come up from behind and attack his head whenever possible.
+3. Avoid damage by running in front of Pious to bait out a melee attack, take a _wide_ berth around him (wider than you think is necessary, you'll be surprised) to avoid getting hit by the backswing, and then come up from behind and attack his head whenever possible.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494512.png">
