@@ -31,6 +31,7 @@ A few things you'll want to know before you start your playthrough.
 3. Which alignment you choose in Chapter 1 matters more than you might think. I am going to outline the three ancients and what to expect from a playthrough with each one of them. The ancient Pious aligns himself will affect the alignment of the majority (but not all) of the creatures you will encounter. You'll have to do them all if you want to master the set, but if you just want to beat the game, here is what you need to know to have the most enjoyable time:
 
 # The Ancients
+<a name="ancients"></a>
 
 * **Chattur'gha** 🔴 dominates **Xel'lotath** 🟢 with strength, but is weak to the magick of **Ulyaoth** 🔵.
 * **Ulyaoth** 🔵 dominates **Chattur'gha** 🔴 with magick, but is weak to the cunning of **Xel'lotath** 🟢.
@@ -305,6 +306,17 @@ _Complete Chapter 3: Suspicions of a Conspiracy without taking damage_
 _Witness Anthony practice self-mutilation_
 </pre></big>
 
+
+<a name="ach-distance-pt1">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494507.png">
+
+<big><pre>
+[All I Wanna Do is Go the Distance (10)](https://retroachievements.org/achievement/429853)
+_Do not collect the Two-Handed Sword in Anthony's chapter. In Paul's chapter, defeat the Monk using only your fists_
+</pre></big>
+
+The only thing you need to know for the setup of this achievement is to not collect the two-handed sword in this chapter. The priest in the catacombs who drops the torch will give it to you if you talk to him after saving him. Save him, but don't talk to him. [Then wait until Paul Luther's chapter](#ach-distance-pt2)
+
 ### Chapter 4: The Gift of Forever
 <a name="ch4"></a>
 |   |   |
@@ -506,13 +518,22 @@ _Complete Chapter 7: Heresy! without using any Regen Platforms, and without cast
 _Find and read all of Brother Andrew's diary pages and the Book of Reliquaries_
 </pre></big>
 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+
+  
     
+<a name="ach-distance-pt2">
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494507.png">
 
 <big><pre>
 [All I Wanna Do is Go the Distance (10)](https://retroachievements.org/achievement/429853)
 _Do not collect the Two-Handed Sword in Anthony's chapter. In Paul's chapter, defeat the Monk using only your fists_
 </pre></big>
+
+[This requires some setup in Anthony's chapter.](#ach-distance-pt1) When you get to Paul Luther's chapter, just punch the man for god's sake! He's a bit slow, so just run behind him to get a few free headshots before moving again.
 
 ### Chapter 8: The Forbidden City
 <a name="ch8"></a>
@@ -570,6 +591,10 @@ _Complete Chapter 9: A War to End All Wars without using any Regen Platforms, an
 _As Peter Jacob, find and read all three Soldier's letters_
 </pre></big>
 
+- [ ] SOLDIER'S LETTER #1 can be found right next to you at the start
+- [ ] SOLDIER'S LETTER #2 is sitting on a box on the way up to the bell tower
+- [ ] SOLDIER'S LETTER #3
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494508.png">
 
@@ -585,6 +610,22 @@ _Defeat the Black Guardian without taking damage_
 [A Crushing Defeat (10)](https://retroachievements.org/achievement/427581)
 _Defeat the Black Guardian using no more than 4 magickal Attacks_
 </pre></big>
+
+Surprisingly, the above two achievements should be done at the same time. Before entering the fight, be sure to grab the magickal potion from the binding hall. It has 5 doses, and fully refills Peter's magick meter each time. Also, assign [the 7-point _magickal attack_ that is strong against Pious's ancient](#ancients) to a quick button. 
+
+Make sure your sanity is topped off before entering the fight, if you can afford to. You don't want your spell to fizzle because you were dealt sanity damage that became health damage.
+
+This fight is one of the parts of the game that differs significantly depending on Pious's alignment.
+
+- **Chattur'gha** 🔴 Black Guardian has giant lobster claws and attempts to deal damage directly. First phase it will shoot missles that can be dodged, then a tongue attack that tries to grab the player. If the tongue misses, the boss will be vulnerable for a few seconds. Cast your 7-point _magickal attack_ as soon as you avoid the tongue to have enough time for the incantation.
+
+- **Ulyaoth** 🔵 Black Guardian is a jellyfish-like body with hooks and long legs. First phase it will setup three orbs that it will send out toward you. These can be targeted and destroyed with your gun if you want to do that. Once the third one is gone, it will instantly become vulnerable for a few seconds. Rush to cast the 7-point _magickal attack_ and it should connect. If you want to improve your chances, you could do this in two cycles, with a 3-point and a 5-point respectively, but the 7-point should work consistently.
+
+- **Xel'lotath** 🟢 Black Guardian is a giant headless creature with a Xel'lotath rune where its head should be. First phase, it will repeatedly charge an "electric" attack to target you. There are two versions of this. One will never miss you, but it only drains a bit of sanity, not actual damage. Another is one that targets the ground where you're standing, so it can be avoided. After the ground target, it immediately becomes vulnerable. Rush to cast the 7-point _magickal attack_ and you _might_ have enough time to land it. If you want to improve your chances, you could do this in two cycles, with a 3-point and a 5-point respectively. 7-point has a high chance of being too slow, but it _can_ be done.
+
+- The second phase is similar with all three versions: first it will summon 3 same-alignment zombies, then after a few seconds it will become vulnerable. The best timing is to begin your 7-point _magickal attack_ timing when the third zombie begins to spawn. With this timing, the magickal attack should connect around the same time as the window of the Black Guardian's vulnerability.
+
+- For the last phase, you are in close quarters. With **Ulyaoth** 🔵 and **Xel'lotath** 🟢, you can run around the Black Guardian; with the **Chattur'gha** 🔴 fight, you are constrained to stay in front. In all three versions, after a number of avoidable close range attacks (🔴 claw slam, 🔵 big stomp, 🟢 shock attack) it will stop attacking and then become vulnerable. If you start a 7-point _magickal attack_ right when the attacking stops, the magickal attack should connect during the window of vulnerability, finishing the fight.
 
 ### Chapter 10: A Legacy of Darkness
 <a name="ch10"></a>
