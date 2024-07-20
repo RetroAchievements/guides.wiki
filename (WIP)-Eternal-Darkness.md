@@ -81,7 +81,10 @@ This is the only trapper that should give you problems. Every other trapper in t
 _Collect every Circle of Power, Rune, Codex and Spell Scroll in the game_
 </pre></big>
 
+All of the codices and spell scrolls are technically missable. I've added an asterisk (*) to the ones that are _easily_ missable. The rest should be easy to see and easy to collect in the course of a normal playthrough.
+
 Use the following list to make sure you don't miss any items:
+
 | Type | Name | Location |
 |:--|:--|:--|
 |Circle of Power|3-point|Anthony's chapter, on a lectern in the upstairs library|
@@ -98,31 +101,31 @@ Use the following list to make sure you don't miss any items:
 |Rune|Bankorok|Maximillian Roivas' chapter, after descending ladder to Ehn'gha, held by Mantorok zombie|
 |Codex|Bankorok|Maximillian Roivas' chapter, in the basement of the mansion|
 |Rune|Tier|Edwin Lindsey's chapter, held by a zombie near the end of the stage|
-|Codex|Tier|Edwin Lindsey's chapter, brush the cobwebs at the end of a trap hallway|
+|Codex|Tier*|Edwin Lindsey's chapter, brush the cobwebs at the end of a trap hallway|
 |Rune|Narokath|Karim's chapter, held by a horror at the end of a hallway|
 |Codex|Narokath|Karim's chapter, on a ledge in a hallway at the bottom of a ladder|
 |Rune|Nethlek|Edwin Lindsey's chapter, held by a zombie in one of the temple corners|
-|Codex|Nethlek|Edwin Lindsey's chapter, sweep the cobwebs in a trap hallway on the main floor|
+|Codex|Nethlek*|Edwin Lindsey's chapter, sweep the cobwebs in a trap hallway on the main floor|
 |Rune|Antorbok|Anthony's chapter, held by a zombie in the secret passage|
 |Codex|Antorbok|Anthony's chapter, on the floor of the bishop's study|
 |Rune|Margormor|Anthony's chapter, in a stairwell, held by a Mantorok zombie|
 |Codex|Margormor|Anthony's chapter, in a stairwell after saving a priest|
 |Rune|Redgormor|Maximillian Roivas' chapter, held by a horror summoned in the foyer|
-|Codex|Redgormor|Maximillian Roivas' chapter, on the mantle of the master bedroom|
+|Codex|Redgormor*|Maximillian Roivas' chapter, on the mantle of the master bedroom|
 |Rune|Aretak|Edwin Lindsey's chapter, held by a zombie on a stairwell leading down|
-|Codex|Aretak|Edwin Lindsey's chapter, sweep the cobwebs near the end of the temple|
+|Codex|Aretak*|Edwin Lindsey's chapter, sweep the cobwebs near the end of the temple|
 |Rune|Santak|Karim's chapter, held by a zombie in a tunnel|
-|Codex|Santak|Karim's chapter, on a table near the horror holding the Narokath rune|
+|Codex|Santak*|Karim's chapter, on an altar near the horror holding the Narokath rune|
 |Rune|Pargon|Paul Luther's chapter, held by a zombie in the tunnels under the cathedral|
-|Codex|Pargon|Paul Luther's chapter, upon the deepest altar|
-|Spell Scroll|Enchant Item|Anthony's chapter, on a pile of books in the bishop's study|
+|Codex|Pargon|Paul Luther's chapter, in the deepest chamber|
+|Spell Scroll|Enchant Item*|Anthony's chapter, on a pile of books in the bishop's study|
 |Spell Scroll|Recover|Karim's chapter, in a dead man's hands in a hub room|
 |Spell Scroll|Reveal Invisible|Maximillian Roivas' chapter, in the secret study in the mansion|
 |Spell Scroll|Damage Field|Maximillian Roivas' chapter, in the basement of the mansion|
-|Spell Scroll|Dispel Magick|Edwin Lindsey's chapter, sweep the cobwebs in an alcove of a trap hallway|
+|Spell Scroll|Dispel Magick*|Edwin Lindsey's chapter, sweep the cobwebs in an alcove of a trap hallway|
 |Spell Scroll|Summon Trapper|Edwin Lindsey's chapter, sitting by a fire near the end of the temple|
 |Spell Scroll|Shield|Paul Luther's chapter, on the altar of the sanctuary|
-|Spell Scroll|Summon Zombie|Roberto Bianchi's chapter, in the center of a circular room|
+|Spell Scroll|Summon Zombie*|Roberto Bianchi's chapter, in the center of a circular room|
 |Spell Scroll|Magickal Attack|Peter Jacob's chapter, hanging on the wall of a stairwell|
 |Spell Scroll|Summon Horror|Edward Roivas' chapter, in the basement of the mansion|
 |Spell Scroll|Magick Pool|Edward Roivas' chapter, on a chair at the end of the library|
@@ -141,7 +144,7 @@ Use the following list to make sure you don't miss any items:
 |2nd|🔴|🔵|🟢|Rune|Karim's chapter, held by a zombie after fighting several waves of enemies|
 |2nd|🔴|🔵|🟢|Codex|Karim's chapter, on the floor next to the black Statuette|
 |3rd|🔵|🟢|🔴|Rune|Maximillian Roivas' chapter, held by a horror in a "sanity effect" in the foyer|
-|3rd|🔵|🟢|🔴|Codex|Maximillian Roivas' chapter, sitting on a counter in the kitchen|
+|3rd|🔵|🟢|🔴|Codex*|Maximillian Roivas' chapter, sitting on a counter in the kitchen|
 
 ## Chapters
 
