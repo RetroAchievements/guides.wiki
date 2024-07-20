@@ -102,7 +102,7 @@ Use the following list to make sure you don't miss any items:
 ||Codex|Bankorok|Maximillian Roivas' chapter, in the basement of the mansion|
 ||Rune|Tier|Edwin Lindsey's chapter, held by a zombie near the end of the stage|
 |⚠️|Codex|Tier|Edwin Lindsey's chapter, brush the cobwebs at the end of a trap hallway|
-|||Rune|Narokath|Karim's chapter, held by a horror at the end of a hallway|
+||Rune|Narokath|Karim's chapter, held by a horror at the end of a hallway|
 ||Codex|Narokath|Karim's chapter, on a ledge in a hallway at the bottom of a ladder|
 ||Rune|Nethlek|Edwin Lindsey's chapter, held by a zombie in one of the temple corners|
 |⚠️|Codex|Nethlek|Edwin Lindsey's chapter, sweep the cobwebs in a trap hallway on the main floor|
@@ -137,8 +137,8 @@ Use the following list to make sure you don't miss any items:
 - If Pious is aligned with Ulyaoth 🔵, the order is 🔴🔵🟢
 - If Pious is aligned with Xel'lotath 🟢, the order is 🔵🟢🔴
 
-|   | Type | Pious 🡒 | 🔴 | 🔵 | 🟢 | Location |
-|:-:|:-:|:-:|:-:|:-:|:--|:--|
+|   | Type | Order | Location |
+|:-:|:-:|:--|:--|
 ||Rune|1st|Anthony's chapter, break the Blue Urn by filling it in the fountain|
 ||Codex|1st|Anthony's chapter, on a platform in the middle of the room with the fountain|
 ||Rune|2nd|Karim's chapter, held by a zombie after fighting several waves of enemies|
@@ -694,6 +694,11 @@ _Complete Chapter 11: Ashes to Ashes without using any Regen Platforms, and with
 [Statue of No Limitations (10)](https://retroachievements.org/achievement/427578)
 _Obtain the Enchanted Gladius_
 </pre></big>
+
+TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO 
+- [ ] Karim's chapter
+- [ ] Roberto's chapter
+- [ ] Michael's chapter
 
 ### Finale
 <a name="ch12"></a>
