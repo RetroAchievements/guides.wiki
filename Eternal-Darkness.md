@@ -117,7 +117,7 @@ Use the following list to make sure you don't miss any items:
 |Rune|Santak|Karim's chapter, held by a zombie in a tunnel|
 |Codex|Santak|⚠️ Karim's chapter, on an altar near the horror holding the Narokath rune|
 |Rune|Pargon|Paul Luther's chapter, held by a zombie in the tunnels under the cathedral|
-|Codex|Pargon|Paul Luther's chapter, in the deepest chamber|
+|Codex|Pargon|Paul Luther's chapter, in the catacombs, in the shrine behind the old study|
 |Spell Scroll|Enchant Item|⚠️ Anthony's chapter, on a pile of books in the bishop's study|
 |Spell Scroll|Recover|Karim's chapter, in a dead man's hands in a hub room|
 |Spell Scroll|Reveal Invisible|Maximillian Roivas' chapter, in the secret study in the mansion|
@@ -159,9 +159,9 @@ These achievements can all be earned between chapters, when control returns to A
 _As Alex Rovias, find and read all three letters of Maximillian Rovias' journal_
 </pre></big>
 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] DIARY PAGE #1 is sitting on the back of the toilet in the master bathroom
+- [ ] DIARY PAGE #2 is in the upstairs bathroom
+- [ ] DIARY PAGE #3 is in the _Damage Field_ in the barricaded servant's quarters
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493264.png">
@@ -171,9 +171,9 @@ _As Alex Rovias, find and read all three letters of Maximillian Rovias' journal_
 _Find and read all three notes and letters from Edward_
 </pre></big>
 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] NOTE FROM EDWARD #1 is given to you automatically upon completion of "Chapter 7: Heresy!"
+- [ ] NOTE FROM EDWARD #2 is given to you automatically upon completion of "Chapter 10: A Legacy of Darkness"
+- [ ] LETTER FROM EDWARD is found in the safe after "Chapter 10: A Legacy of Darkness"
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494501.png">
@@ -241,6 +241,8 @@ _Complete Chapter 1_
 _Complete Chapter 1: The Chosen One without taking damage_
 </pre></big>
 
+This is by far the easiest of these challenges. Pious doesn't have a sanity meter, so there is often no reason to engage with combat at all. Avoid enemies, just run past them, and rush through this chapter. If you know where you're going, this takes about 3 minutes to get through the whole chapter. My advice is to just ignore as much combat as possible.
+
 ### Chapter 2: The Binding of the Corpse God
 <a name="ch2"></a>
 |   |   |
@@ -267,6 +269,10 @@ _Complete Chapter 2_
 _Complete Chapter 2: The Binding of the Corpse God without taking damage_
 </pre></big>
 
+The trap rooms are the real challenge here. Make sure you save the guard to get your sword back (read below), as it will be invaluable for restoring your sanity meter. Don't neglect your sanity meter or it **will** be the reason you fail this challenge. Near the end of the chapter, when you're running through the rooms filled with zombies, just be aware that you will be running back through these rooms a few times. Some zombies can deal further sanity damage on the runback, and new enemies will be added during the runback, so managing your sanity meter diligently will save you.
+
+This one is mostly about learning the layouts of the trap rooms to avoid stepping on the pressure plates. Once you've done this, it's pretty straightforward. If you trigger a trap near the start of one of the trap corridors, don't be afraid to just back out of the hall and return immediately to reset them. Traps can be easily dodged, but it's even easier not to risk it.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494506.png">
 
@@ -275,7 +281,7 @@ _Complete Chapter 2: The Binding of the Corpse God without taking damage_
 _Playing as Ellia, repair your broken short sword_
 </pre></big>
 
-After picking up the blowgun and falling down the trap door, your sword breaks. Use your blowgun to kill the two zombies before they kill the guard. If he survives, pick up your broken sword and he will cast _Enchant Item_ for you to repair it. What a nice guy!
+After picking up the blowgun and falling down the trap door, your sword breaks. Use your blowgun to kill the two zombies before they kill the guard. If he survives, pick up your broken sword and take it to him. He will cast _Enchant Item_ for you to repair it. What a nice guy!
 
 
 ### Chapter 3: Suspicions of a Conspiracy
@@ -304,6 +310,13 @@ _Complete Chapter 3_
 _Complete Chapter 3: Suspicions of a Conspiracy without taking damage_
 </pre></big>
 
+Of the three damageless chapters, this might be the hardest one, depending on how comfortable you are with combat.
+
+Saving the priest will earn you a two-handed sword, but the real prize here is that torch. There are a number of **Mantorok** 🟣 zombies, which all die in 1 hit to the torch, and if you're playing the **Xel'lotath** 🟢 route, the aligned zombies will too. That is going to simplify a lot of this stage, honestly.
+
+In fact, the real danger here is that you have to fight an aligned horror at the end of the stage. _Enchant Item_ on your two-handed sword before heading up the ladder. The trick to not taking damage in this fight is to bait out punches by running near enough for him to swing, back up out of range, then quickly run in to attack one of the heads, and then _immediately_ run far enough again that his small AOE punish can't hit you.
+
+Once you win, head down the stairs and use your torch on the last three zombies, and you're in the clear!
 
 <a name="ach-distance-pt1">
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494507.png">
@@ -351,6 +364,20 @@ _Complete Chapter 4_
 _Complete Chapter 4: The Gift of Forever without using any Regen Platforms and without casting Recover spells_
 </pre></big>
 
+The chapters are starting to get longer, and with that, the chapter challenges are loosening their restrictions. Now you can take damage, but you can't recover. Basically, all means of recovery are blocked here (this includes healing items, since all of the healing inventory items just cast _Recover_ on your behalf, and yes, that counts)
+
+If you are good at combat, you might find the **Chattur'gha** 🔴 or **Ulyaoth** 🔵 routes to be easier here, surprisingly. Their creatures have more health and deal more damage than **Xel'lotath** 🟢, but they don't inflict quite as much sanity damage, and sanity is secretly the killer in this stage.
+
+After clearing the rune barrier (_Santak_ rune) blocking the ladder, go down. Make sure you grab the torch off the wall here. That will help you with **Xel'lotath** 🟢 and **Mantorok** 🟣 zombies.
+
+Grab the second Tulwar if you want, but the weapon you'll probably have the most success with is the Ram Dao, at the bottom of the ladder blocked by the _Narokath_ rune barrier. Unfortunately, after grabbing this, you'll start the first of **two, different** enemy rushes. These are the real killer.
+
+The first enemy rush is four (4) waves, two waves of **Mantorok** 🟣 zombies, followed by two waves of aligned zombies, the last of which also has bonethieves. This is going to drain your sanity _a lot_. It can be helpful to space out downing enemies (the Ram Dao targetting a zombie's head will down them in 1 or 2 hits) so that you have time to go back and clean them up with finishing moves.
+
+After reaching the inner shrine of the city, you'll find yourself at the end of a blocked hallway in _another_ enemy rush. Same deal here. These aren't quite so cleanly separated into waves, but rather enemies will constantly trickle in. Finding time to deliver finishing moves will be _crucial_ to your success. This ends with a few bonethieves and then (ugh) a horror.
+
+If you managed all that, kudos to you!
+
     
 <a name="ach-gladius-pt1">
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493270.png">
@@ -371,7 +398,7 @@ Shortly after using the enchanted ram dao to get through the locked door, but be
 |   |   |
 |:--|:--|
 |**Character**|Maximillian Roivas|
-|**Location**|The Roivas Mansion, Rhode Island 🡒 Ehn'gha|
+|**Location**|The Roivas Mansion, Rhode Island|
 |**Date**|565 AD|
 
 Start this chapter by collecting the gladius and heading to the kitchen. Enchant the gladius with the correct alignment and use it on the door to open it. The chapter page is in a spice jar on the shelf.
@@ -392,6 +419,12 @@ _Complete Chapter 5_
 _Complete Chapter 5: The Lurking Horror without using any Regen Platforms, and without casting Recover or Shield spells_
 </pre></big>
 
+With all the practice you've had dealing with horrors, this stage will hopefully feel a little more doable. The stage begins with fighting a horror immediately after discovering the Tome of Eternal Darkness. Make sure to deal finishing blows after each autopsy.
+
+When you encounter the horror holding one of the primary runes in your "sanity effect" later, the damage dealt by this one will be undone (it was a figment of your troubled mind, remember). Just didn't want you to worry too much. I've got you!
+
+Now you can head down into the basement with _Reveal Invisible_. Run past the two zombies or fight them (those are in fact the only two options). You'll encounter a _Lesser Guardian_ at the entrance to Ehn'gha, so cast _Enchant Item_ on your sword with the appropriate alignment on the stairs after you clear the _Bankorok_ rune barrier.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493265.png">
 
@@ -400,10 +433,10 @@ _Complete Chapter 5: The Lurking Horror without using any Regen Platforms, and w
 _As Maximillian Roivas, find and read all four letters from Aaron Roivas_
 </pre></big>
 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] LETTER #1 is on the nightstand in the master bedroom
+- [ ] LETTER #2 is on the table between the stairs in the foyer
+- [ ] LETTER #3 is in the hidden study, under the Tome of Eternal Darkness
+- [ ] LETTER #4 is found in the sealed envelope by the second floor stained glass window
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494525.png">
@@ -452,7 +485,7 @@ _As Maximillian Roivas, perform autopies on the Xel'lotath Zombie, Bonethief, Ho
 Just make sure to autopsy all of the aligned creatures over the course of the chapter.
 
 - Zombie: there are two zombies in the basement, after you go down the stairs, before heading into Ehn'gha
-- Bonethief: a bonethief breaks the stained glass window at the end of the second floor hallway, but if you miss that autopsy, some of the aggressive servants in the house have bonethieves inside them
+- Bonethief: a bonethief breaks the stained glass window at the end of the second floor hallway, but if you miss that autopsy, some of the aggressive servants in the house have bonethieves inside them. Additionally, one of the zombies in the basement has a bonethief as well. They're like grotesque Matryoshka dolls
 - Horror: the horror that contains the Redgormor rune near the start of the chapter
 - Guardian: you will fight one of these at the entrance to Ehn'gha, and killing it will end the chapter. This performs an autopsy automatically
 
@@ -464,7 +497,7 @@ Just make sure to autopsy all of the aligned creatures over the course of the ch
 _As Maximillian Roivas, perform an autopsy on a Mantorok Zombie and a Trapper_
 </pre></big>
 
-This one can be a little tricky. The Mantorok zombie is pretty easy, since the Bankorok rune is held by a Mantorok zombie at the entrance to Ehn'gha. You could miss the autopsy, but you probably won't.
+This one can be a little tricky. The Mantorok zombie is pretty easy, since the _Bankorok_ rune is held by a Mantorok zombie at the entrance to Ehn'gha. You could miss the autopsy, but you probably won't.
 
 The trapper is a little harder. If it attacks, you probably won't get a great chance to autopsy it. The key is to shoot it and rush in before it disappears. There is a trapper in the kitchen, and another one in the upstairs bathroom.
 
@@ -493,6 +526,13 @@ _Complete Chapter 6_
 [Fortune and Glory (25)](https://retroachievements.org/achievement/427594)
 _Complete Chapter 6: A Journey Into Darkness without using any Regen Platforms, and without casting Recover, Shield, Magick Pool, or Mantorok spells_
 </pre></big>
+
+This is a tough one. This chapter is *so long*! Normal advice applies: manage your sanity diligently. Some rooms can be freebies for sanity management. For instance, a few of the stairwells have zombies that start on the ground, but they don't deal sanity damage until they stand up. If you behead them before they look at you, you can finish them off for a sanity bonus without having ever taken the initial sanity loss. That's pure profit, baby!
+
+Some of the trap hallways have switches that will fill the room with green gas, which slowly drains your health. This is bad news. If this happens to you, make sure to get out of there as quickly as possible.
+
+I would recommend **not** attempting this challenge in the same run that you get the **Mantorok** 🟣 rune (read below), because the _massive amount_ of backtracking is really going to stretch your meager resources. Some people reading this might take that as a challenge (I see you), so honestly, you do you, but I would advise against it.
+
 
 <a name="ach-purple-haze"></a>
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493268.png">
@@ -554,6 +594,21 @@ _Complete Chapter 7_
 _Complete Chapter 7: Heresy! without using any Regen Platforms, and without casting Recover, Shield, Magick Pool, or Mantorok spells_
 </pre></big>
 
+This one isn't too bad. Understanding the structure of this chapter does a lot to help. In short, the chapter goes like this:
+
+1. get the Tome of Eternal Darkness and the emerald
+2. go to the bell tower to get the old tower key
+3. go to the old tower to find Anthony and get the ruby
+4. go to the basement to fight the horror and get the sapphire
+5. head down into the catacombs to find the hidden shrine (proof of heresy)
+6. take proof back to the custodian in the bell tower
+7. take knife back down to the catacombs
+8. finish stage
+
+There are a few techniques to help with combat in Paul Luther's chapter and chapters going forward. First, your two new favorite spells are _Enchant Item_ and _Damage Field_. Use _Enchant Item_ to make your weapon strong against whoever you're fighting. Use _Damage Field_ to put a wall between you and enemies. It doesn't have to be a large field; 3-point _Damage Field_ can be quite effective. Just focus on using it to stun and hurt enemies, and stand behind it (while still doing damage of your own on top of it).
+
+Use _Damage Field_ to make the fight against Anthony easier. Your _Damage Field_ probably won't do much against the horror, nor will you have a great opportunity to set one up, but _Enchant Item_ on your mace can help. Just remember that **all Mantorok 🟣 spells are prohibited**! _Damage Field_ on the narrow bridge in the sacrifice room before examining the custodian's body on the table will make the fight against the bonethieves trivial.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493266.png">
 
@@ -562,10 +617,10 @@ _Complete Chapter 7: Heresy! without using any Regen Platforms, and without cast
 _Find and read all of Brother Andrew's diary pages and the Book of Reliquaries_
 </pre></big>
 
-- [ ] BOOK OF RELIQUARIES is downstairs in the 
-- [ ] DIARY #1
-- [ ] DIARY #2
-- [ ] DIARY #3
+- [ ] BOOK OF RELIQUARIES is downstairs in the guest quarters
+- [ ] DIARY PAGE #1 is in the podium drawer (key is in the vestry, examine the robes)
+- [ ] DIARY PAGE #2 is on the lectern in the old tower upstairs library
+- [ ] DIARY PAGE #3 is in the catacombs, on the podium in the shrine behind the old study
 
   
     
@@ -603,6 +658,8 @@ _Complete Chapter 8_
 [On Solid Ground (10)](https://retroachievements.org/achievement/427596)
 _Complete Chapter 8: The Forbidden City without using any Regen Platforms, and without casting Recover, Magick Pool, or Mantorok spells_
 </pre></big>
+
+Due to the damage floors near the end of the stage, note that **_Shield_ is not prohibited**. This one should be straightforward. Keep your shield on at all times, and then all that you need to really worry about is sanity drain. Don't get cocky, manage your sanity levels, and this one shouldn't give you too much trouble.
 
     
 <a name="ach-gladius-pt2">
@@ -644,6 +701,8 @@ _Complete Chapter 9_
 _Complete Chapter 9: A War to End All Wars without using any Regen Platforms, and without casting Recover, Shield, Magick Pool, or Mantorok spells_
 </pre></big>
 
+This is just a long chapter. No real advice, other than to try to clear out the bonethieves in the nave when you get a chance to. Combat is a bit sparse here, and much of it can be avoided, but as always, don't forget to manage the sanity drain. Ostensibly, the challenge here should be fighting the Black Guardian without taking too much damage, but that's an achievement of its own, and [there are instructions below](#ach-black-guardian) on how to do this without too much trouble.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493267.png">
 
@@ -654,9 +713,10 @@ _As Peter Jacob, find and read all three Soldier's letters_
 
 - [ ] SOLDIER'S LETTER #1 can be found right next to you at the start
 - [ ] SOLDIER'S LETTER #2 is sitting on a box on the way up to the bell tower
-- [ ] SOLDIER'S LETTER #3
+- [ ] SOLDIER'S LETTER #3 is on the chair in the old study in the catacombs
 
     
+<a name="ach-black-guardian"></a>
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/494508.png">
 
 <big><pre>
@@ -712,6 +772,11 @@ _Complete Chapter 10_
 _Complete Chapter 10: A Legacy of Darkness without using any Regen Platforms, and without casting Recover, Shield, Magick Pool, or Mantorok spells_
 </pre></big>
 
+The major challenges here are:
+
+- **The fight against the vampire.** A combination of _Enchant Item_ and _Reveal Invisible_ will go a long way to making this more manageable. Remember that once you get access to the basement, destroying the obelisk is priority #1, since that's how he heals. Hit it 3-4 times with your enchanted saber and it'll break. Then finish off the vampire to get some sanity back. Then, it's time to head down to Ehn'gha.
+- **Ehn'gha is filled with enemies.** The two stages that actually spend time in Ehn'gha are _so long_. If you keep moving as quickly as possible, avoiding combat as much as you can, you might be alright. For most stages, that strategy doesn't work, but Edward has a flask of "liquid courage". 7 doses that each refill about 30% of his sanity. It is very possible to get through all of Ehn'gha using this alone. Really, the greater hazard at that point is just being low on stamina and getting winded.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/493269.png">
 
@@ -722,7 +787,7 @@ _As Edward Roivas, defeat the vampire and obtain the Elephant Gun_
 
 The vampire is easy to kill, and with careful planning, can even be caught before it reaches the master bedroom. As early as possible in Edward's chapter, head to the piano room to grab the saber off the wall. Once you encounter the vampire for the first time, collect the bottom of the basement key and head to the foyer. Cast _Reveal Invisible_ of the appropriate alignment, and _Enchant Item_ of the appropriate alignment on your saber.
 
-Fight the vampire, either in the foyer if you can catch it there, or chase it up the stairs, into the hallway, or even in the master bedroom if it gets that far. Attack the vampire a few more times to make it retreat again. Before continuing the fight, talk to the servant in the master bedroom, and he will give you a key to the gun cabinet in the upstairs study. Go get your elephant gun. (_Note: there are no elephants in the game, so what's the point even?_)
+**Wait for the vampire to reach the master bedroom before engaging with it again!** Cruelly, if the vampire doesn't attack the servant in the master bedroom, he won't give you the key as thanks. Once he does, attack the vampire a few times to make it retreat. Before hunting the vampire down again, talk to the servant in the master bedroom, and he will give you a key to the gun cabinet in the upstairs guest room. Go get your elephant gun. (_Note: there are no elephants in the game, so what's the point even?_)
 
 
 ### Chapter 11: Ashes to Ashes
@@ -748,6 +813,10 @@ _Complete Chapter 11_
 [In the Hot Seat (10)](https://retroachievements.org/achievement/427599)
 _Complete Chapter 11: Ashes to Ashes without using any Regen Platforms, and without casting Recover, Magick Pool, or Mantorok spells_
 </pre></big>
+
+- Good news: Michael is one of the best characters in the game. A ton of health, which means a ton of stamina.
+- More good news: **_Shield_ is not prohibited once again** due to the damage floors near the end of the stage.
+- Bad news: Michael has a tiny magick meter, and so casting all the spells you need to _and_ keeping your shields up is going to be tedious.
 
     
 <a name="ach-gladius-pt3">
