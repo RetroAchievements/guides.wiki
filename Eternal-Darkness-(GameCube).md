@@ -223,7 +223,7 @@ Where the heck do all of these spirits keep coming from? Just walk around. You'l
 _Crack open the RetroAchievements safe_
 </pre></big>
 
-Open the safe. The combination is 59-81-46.
+After "Chapter 10: A Legacy of Darkness", go to the basement and find the **pickaxe** between the barrels on the left. Take it upstairs and break into the walled off servants' quarters. Once you get the stethoscope, take it back to the basement to open the safe. The combination is 59-81-46.
 
 
 ### Chapter 1: The Chosen One
