@@ -208,9 +208,9 @@ Just like the last wrestling achievement. You can quickly retry it by letting yo
 _Defeat Gor Coron in Sumo Wrestlin' without being grabbed_
 </pre></big>
 The Mini-boss of the dungeon and kind of a pain. (But still pretty easy).
-The general strategy here is to equip your iron boots, get close to him and start charging a spin slash. He always prepares his attacks so just hit him when he charges up. He'll start rolling and you want to grab him and yeet him into the lava. Make sure your back is close to lava because if you throw him onto the platform once you have to restart.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476169.png"> 
+The general strategy here is to equip your iron boots, get close to him and start charging a spin slash. He always prepares his attacks so just hit him when he charges up. He'll start rolling and you want to grab him and yeet him into the lava. Make sure your back is close to lava because if you throw him onto the platform once you have to restart.   
+   
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476169.png">   
 
 <big><pre>
 [You Can't Fyrus! (10)](https://retroachievements.org/achievement/420684)
