@@ -244,3 +244,5 @@ I don't have a lot of advice aside from "get lucky" because that's what happened
 This only becomes missable when you miss the first shot or use the hawkeye and pass the mini-game. I'm not sure if you can cancel out of it and retry.
 
 # Act 3: Hyrule City, Zora's Domain and Lakebed Dungeon
+
+I'll write it later
