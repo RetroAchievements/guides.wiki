@@ -207,6 +207,7 @@ Just like the last wrestling achievement. You can quickly retry it by letting yo
 [Armored Goron Guard (10)](https://retroachievements.org/achievement/411131)
 _Defeat Gor Coron in Sumo Wrestlin' without being grabbed_
 </pre></big>
+
 The Mini-boss of the dungeon and kind of a pain. (But still pretty easy).
 The general strategy here is to equip your iron boots, get close to him and start charging a spin slash. He always prepares his attacks so just hit him when he charges up. He'll start rolling and you want to grab him and yeet him into the lava. Make sure your back is close to lava because if you throw him onto the platform once you have to restart.   
    
@@ -239,6 +240,7 @@ Be careful the boss does contact damage!
 _Show Malo and Talo that you do know how to use a bow by hitting
 the pole in a single shot and without using the hawkeye_
 </pre></big>
+
 After clearing the Goron Mines, Gorons will come and be friends with the village again. With the help of Goron's you can get up to the watchtower. Where Talo is. If you talk to him you trigger a shooting mini-game, It's a series of 3 progressively harder shots.
 Ending with an exteremaly hard one aiming at the tower on the watch tower from very far away.
 I don't have a lot of advice aside from "get lucky" because that's what happened to me.
