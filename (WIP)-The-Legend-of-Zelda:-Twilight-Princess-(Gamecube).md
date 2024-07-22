@@ -221,7 +221,8 @@ _Defeat Fyrus without taking damage and only firing 3 arrows_
 
 <big><pre>
 [Weight Duel (25)](https://retroachievements.org/achievement/411197)
-_Defeat Fyrus without taking damage, equipping the Iron Boots before the fight starts and without taking it off_
+_Defeat Fyrus without taking damage, equipping the Iron Boots before
+the fight starts and without taking it off_
 </pre></big>
 
 These two are both for the same boss so I'll be writing them up together. These can be a little tough but should be doable. I'd probably advise trying to do them seperately, since together they're harder.
@@ -235,7 +236,8 @@ Be careful the boss does contact damage!
 
 <big><pre>
 [Call Me Halo (10)](https://retroachievements.org/achievement/419979)
-_Show Malo and Talo that you do know how to use a bow by hitting the pole in a single shot and without using the hawkeye_
+_Show Malo and Talo that you do know how to use a bow by hitting
+the pole in a single shot and without using the hawkeye_
 </pre></big>
 After clearing the Goron Mines, Gorons will come and be friends with the village again. With the help of Goron's you can get up to the watchtower. Where Talo is. If you talk to him you trigger a shooting mini-game, It's a series of 3 progressively harder shots.
 Ending with an exteremaly hard one aiming at the tower on the watch tower from very far away.
