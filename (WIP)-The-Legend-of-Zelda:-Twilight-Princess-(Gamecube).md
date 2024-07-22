@@ -1,0 +1,246 @@
+
+![Banner](https://cdn2.steamgriddb.com/hero_thumb/e105b88b3e1ac23ec811a708cd7edebf.jpg)
+
+# Synopsis
+|   |   |
+|:--|:--|
+|**Set Difficulty**|idk|
+|**Approximate time to master**|idk|
+|**Minimum numbers of playthroughs needed**|2|
+|**Number of missable achievements**|55|
+|**Does difficulty affect achievements?**|N/A|
+|**Hardest achievement of the set**|[Heart of Gold (25)](#ach-heart-of-gold)|
+|**Set Developers**|[AlexGatao](https://retroachievements.org/user/AlexGatao), [WilHiteWarrior](https://retroachievements.org/user/WilHiteWarrior), [pinguupinguu](https://retroachievements.org/user/pinguupinguu), [SporyTike](https://retroachievements.org/user/SporyTike)|
+|**Guide Author**|[QuinnWasTaken](https://retroachievements.org/user/QuinnWasTaken)|
+
+# Introduction
+
+_**The Legend of Zelda: Twilight Princess**_ is a game that almost everyone knows so I won't be getting too descriptive with what the game is.
+This guide however will be only focusing on the missable achievements and the rough order of aquisition - Including why and when you miss them completely, If you spot anything out of place or have advice for any of the specific achievements please let me know!
+
+You will have to do two playthroughs. One 100% one where you do all the quests and find all collectibles. And another 3 Heart Challenge run.
+I'd reccomend doing the 100% playthrough first and getting all boss and dungeon challenges out of the way so you can focus on the 3 heart run when you do it and are familiar with the various mechanics of the game if it's your first playthrough.
+
+# Act 0 - Pre-Twilight
+
+It's the start of the game! A lot of these are based on dialogue with the various npc's at the start of the game. Take your time, save sporadically. Shouldn't take longer then an hour to get all of these and finish this "prologue" section
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476134.png"> 
+
+<big><pre>
+[Buzz Off! (2)](https://retroachievements.org/achievement/419986)
+_Watch as Hanch stupidly gets himself stung_
+</pre></big>
+
+This one is pretty simple, The game through dialogue leads you to throwing an eagle at the nest to get rid of it and access the rupees it blocks off. However if you ignore it when you come back after rescuing Talo and the monkey he'll be throwing rocks at the hive, Just talk to him and step away, The achievement and a cutscene will trigger.
+
+*This one becomes missable after story events occur (Twilight) or if you knock down the hive.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/508242.png"> 
+
+<big><pre>
+[Smiling Politely (1)](https://retroachievements.org/achievement/419987)
+_Smash pumpkins until Jaggle gets fed up with you_
+</pre></big>
+
+This is accessible as soon as you start the game (Might have to wait until the kids tell you about the slingshot?), Just throw the four pumpkings near the raised area Jaggle is at the start.
+
+*This becomes missable as soon as Jaggle moves from that area
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/477036.png"> 
+
+<big><pre>
+[Link Is the GOAT! (2)](https://retroachievements.org/achievement/422640)
+_Stop the goats from escaping twice_
+</pre></big>
+
+This can only be done twice during specific areas of the story to my knowledge. Each of the two goat escapes occurs when you talk with the mayor after doing the 1st and 2nd goat herdings.
+1st Herding is right at the start and the 2nd is right after rescuing Talo,
+
+This becomes unavailable if you skip either of the conversations with the mayor. If you miss a goat just talk to the mayor again and you can retry it.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476179.png"> 
+
+<big><pre>
+[Doing Anything for Money (2)](https://retroachievements.org/achievement/398929)
+_Get the yellow Rupee above Rusl's house before obtaining the Gale Boomerang_
+</pre></big>
+
+Rusl's house is where you obtain the fishing rod after getting the cradle. You can jump onto the the sign from the raised platform around the house. Then if you angle yourself properly you can jump and grab the ledge of the roof and pull yourself up. There's 20 rupees waiting there for you!
+
+*This becomes missable as soon as you pick up the Gale Boomerang
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476138.png"> 
+
+<big><pre>
+[I'm Just Winging It (3)](https://retroachievements.org/achievement/419990)
+_Bring Trill the Bird an uninvited guest, then send them away_
+</pre></big>
+
+This is the only missable Trill achievement. When the kids chase down the monkey and you're trying to find Talo, right after opening up the gate enter and you can kill the two bokoblins in the first area just don't kill the one next to Trill's shop, instead get his attention and bait him into the area, You'll get a dialogue about "punishing evildoers", After that you can kill it and you'll get the achievement,
+
+The enemies on this map don't respawn so this is the only time you can get this.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/477051.png"> 
+
+<big><pre>
+[You Herd Me! (10)](https://retroachievements.org/achievement/422648)
+_Finish the Goat Herding mini-game in under 1 minute_
+</pre></big>
+After saving Talo you have your first proper shot at the Goat Herding mini-game. Just get them all in the shed in under a minute. Keep in mind that they will move away from you and Epona and if you yell at them they will dash in whatever direction you're facing.
+Don't be worried if you don't get it since I don't think this is actually missable?
+
+Opinions on whenever this is missable are mixed. It seems you can only do this mini-game once each in game day. I personally got the cheevo with the heart piece that the mini-game offers after you return to Ordon during the next part of the game.
+
+# Act 1 - First time in Twilight + Forest Temple
+
+Thankfully this part of the game relaxes on missables a little (After the deluge of them in the prologue)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476180.png"> 
+
+<big><pre>
+[What Happened Here? (4)](https://retroachievements.org/achievement/398931)
+_Listen to all the stories from the ghosts in Dark Hyrule Castle in a single session_
+</pre></big>
+
+There are five ghosts spread about Twilight Hyrule Castle, use your senses as Wolf Link and interact with each of them.
+1st is right outside of the cell area after which Midna joins you.
+2nd is right past the spikes you raise the water level to avoid.
+3rd is right by the pull thingy you use to lower the water level afterwards (To the left of the 2nd)
+4th is in the cave you walk through after Midna teases you and goes through some iron bars
+5th is on the rooftop right after escaping through the tower.
+
+These only appear in this part of the game. You get to revisit this section much later but it's no longer in twilight so there's no spirits. Make sure to talk to each since I don't think there's a way to backtrack after you lower the water level (for the 1st spirit), or back down the tower when you get to the rooftops (After you leave the tower)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476183.png"> 
+
+<big><pre>
+[Spank the Monkey (10)](https://retroachievements.org/achievement/411048)
+_Defeat Ook, the boss monkey without taking damage and only allowing him to throw his boomerang 2 times_
+</pre></big>
+
+The first of the boss achievements. A quick tip for all of them is to warp out of the dungeon save and then warp back. This way you can reset and won't have to redo the whole dungeon.
+General advice is, If you're about to enter a large circular room. It's probably a boss fight of some kind.
+All in all this one is pretty easy. Roll into the pillar Ook is standing on and jump attack him repeatedly, each time you knock him down you can get in 4 hits.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476181.png"> 
+
+<big><pre>
+[Don't Spit at Dinner Time (5)](https://retroachievements.org/achievement/398932)
+_Defeat Diababa without taking damage and without letting her spit poison_
+</pre></big>
+
+I found this one harder then Ook, The goal is to one cycle Diababa, When she properly emerges from the water and Ook now that he's cured of monkey madness will help via throwing bombs down. Throw the boomerang at him so the bomb comes to you. When it arrives put it down then quickly use the boomerang to tag it and Diababa. Go and hit her a bunch, Jump Attacks as always do most damage, When she rises Ook should be back with the 2nd bomb and just repeat this.
+
+If you miss the one cycle you can throw the boomerang at her and it will distract her from spitting acid. There's some precise timing there.
+
+# Act 2 Kakariko Village + Goron Mines
+
+In this part of the game the number of missables goes up but a lot of them are retryable so long as you don't progress the story.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476125.png"> 
+
+<big><pre>
+[No One Could Tame That Horse! (5)](https://retroachievements.org/achievement/419977)
+_Calm down Epona without being thrown off_
+</pre></big>
+
+Talking of achievements that you can retry. Here's one you can't, After freeing Kakariko village from Twilight and getting rejected by Goron's save immediately upon entering Kakariko village again. This will be your reset point. Simply walk forward and the cutscene of Epona running into town will play.
+The QTE isn't impossible but might take a few tries.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476166.png"> 
+
+<big><pre>
+[This Does Not Bo'd Well (10)](https://retroachievements.org/achievement/420681)
+_Defeat Mayor Bo in the second Sumo Wrestlin' match without being grabbed_
+</pre></big>
+
+This one you can reset by just letting the mayor throw you out. Generally you want to avoid slaps and instead push or dodge. I don't really have wrestling advice so good luck!
+You can't refight the mayor after beating him once.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476164.png"> 
+
+<big><pre>
+[This Fight is Boaring (10)](https://retroachievements.org/achievement/420679)
+_Chase down King Bulblin in the Eldin Province in under 60 seconds_
+</pre></big>
+
+Save right before entering Kakariko because you're in for a double whammy, Two different challenges one after another. 
+My best advice is to stick close the King Bulblin and just keep hitting him. 
+If you fail to get it don't restart since you have a shot at earning the next achievement (Which I found way harder)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476165.png"> 
+
+<big><pre>
+[A Bridge Too Far (10)](https://retroachievements.org/achievement/420680)
+_Chase down King Bulblin in the Eldin Province in under 60 seconds_
+</pre></big>
+
+The strategy here for me was to stick to one side and sprint to the side while hitting him. After enough tries you'll get the timing down.
+After this fight you get a pretty cool cutscene and can start on your journey into the mines!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476167.png"> 
+
+<big><pre>
+[Just Roll With It (5)](https://retroachievements.org/achievement/420680)
+_Successfully toss all 7 rolling Gorons during your ascent up Death Mountain_
+</pre></big>
+
+This one you can redo! But it's probably still faster to save at the bottom and just make your way up. If you leave heading to Kakariko Village and Re-enter the path to Death Mountain you can retry this one.
+Remember to always have your Iron Boots on hand and it shouldn't be a challenge.
+You'll encounter 5 on the way to Death Mountain and the last 2 one after another on the way up top.
+
+This becomes missable after reaching the Goron Mines entrance.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476168.png"> 
+
+<big><pre>
+[You Want Sumo This? (10)](https://retroachievements.org/achievement/420683)
+_Defeat Gor Coron in Sumo Wrestlin' without being grabbed_
+</pre></big>
+
+Just like the last wrestling achievement. You can quickly retry it by letting yourself get thrown out. It's a harder then wrestling with the mayor of course. Make sure to equip your iron boots before starting to wrestle!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476185.png"> 
+
+<big><pre>
+[Armored Goron Guard (10)](https://retroachievements.org/achievement/411131)
+_Defeat Gor Coron in Sumo Wrestlin' without being grabbed_
+</pre></big>
+The Mini-boss of the dungeon and kind of a pain. (But still pretty easy).
+The general strategy here is to equip your iron boots, get close to him and start charging a spin slash. He always prepares his attacks so just hit him when he charges up. He'll start rolling and you want to grab him and yeet him into the lava. Make sure your back is close to lava because if you throw him onto the platform once you have to restart.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476169.png"> 
+
+<big><pre>
+[You Can't Fyrus! (10)](https://retroachievements.org/achievement/420684)
+_Defeat Fyrus without taking damage and only firing 3 arrows_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476186.png"> 
+
+<big><pre>
+[Weight Duel (25)](https://retroachievements.org/achievement/411197)
+_Defeat Fyrus without taking damage, equipping the Iron Boots before the fight starts and without taking it off_
+</pre></big>
+
+These two are both for the same boss so I'll be writing them up together. These can be a little tough but should be doable. I'd probably advise trying to do them seperately, since together they're harder.
+
+For the accuracy one make sure to aim when the boss is still (Just don't get hit) and aim at the gem. You can shoot it as soon as it light up after he stands up.
+When you're slowed you should have enough time to roll up to him (It's faster I think) and smack him a bunch. When you can't hit him anymore roll away to a safe position and aim. You have a moment after he gets up where the gem lights up and is hittable before he starts moving hit it then and then drag him down!
+
+Be careful the boss does contact damage!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476127.png"> 
+
+<big><pre>
+[Call Me Halo (10)](https://retroachievements.org/achievement/419979)
+_Show Malo and Talo that you do know how to use a bow by hitting the pole in a single shot and without using the hawkeye_
+</pre></big>
+After clearing the Goron Mines, Gorons will come and be friends with the village again. With the help of Goron's you can get up to the watchtower. Where Talo is. If you talk to him you trigger a shooting mini-game, It's a series of 3 progressively harder shots.
+Ending with an exteremaly hard one aiming at the tower on the watch tower from very far away.
+I don't have a lot of advice aside from "get lucky" because that's what happened to me.
+
+This only becomes missable when you miss the first shot or use the hawkeye and pass the mini-game. I'm not sure if you can cancel out of it and retry.
+
+# Act 3: Hyrule City, Zora's Domain and Lakebed Dungeon
