@@ -148,6 +148,21 @@ _Calm down Epona without being thrown off_
 Talking of achievements that you can retry. Here's one you can't, After freeing Kakariko village from Twilight and getting rejected by Goron's save immediately upon entering Kakariko village again. This will be your reset point. Simply walk forward and the cutscene of Epona running into town will play.
 The QTE isn't impossible but might take a few tries.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476142.png"> 
+
+<big><pre>
+[Ordon't Worry (5)](https://retroachievements.org/achievement/419979)
+_Set everyone's minds at ease in Ordon Village_
+</pre></big>
+
+This one requires you to talk to everyone in the village about how the kids are in Kakariko,
+Sera, Jaggle, Uli, Fado, Pergie and Hanch all need to be spoken to.
+Sera will be in her shop, Hanch will be up where Jaggle was at the start of the game,
+Jaggle will be outside of his house while his wife is inside,
+Uli is in her house and Fado will be up on the farm (You can talk to him again with Epona on the map you can do the Goat Herder mini-game again)
+
+It seems to become missable when you first enter Lanayru province.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476166.png"> 
 
 <big><pre>
