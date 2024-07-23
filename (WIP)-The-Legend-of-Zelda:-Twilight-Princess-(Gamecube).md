@@ -1,4 +1,3 @@
-
 ![Banner](https://cdn2.steamgriddb.com/hero_thumb/e105b88b3e1ac23ec811a708cd7edebf.jpg)
 
 # Synopsis
@@ -263,5 +262,117 @@ I don't have a lot of advice aside from "get lucky" because that's what happened
 This only becomes missable when you miss the first shot or use the hawkeye and pass the mini-game. I'm not sure if you can cancel out of it and retry.
 
 # Act 3: Hyrule City, Zora's Domain and Lakebed Dungeon
+In this part of the game there are less missables but a few are much more of a pain. The worst part being the Escort mission right at the start of the human section.
 
-I'll write it later
+https://retroachievements.org/achievement/420685
+https://media.retroachievements.org/Badge/476170.png
+
+https://retroachievements.org/achievement/420686
+https://media.retroachievements.org/Badge/476171.png
+
+https://retroachievements.org/achievement/411421
+https://media.retroachievements.org/Badge/476187.png
+
+https://retroachievements.org/achievement/411907
+https://media.retroachievements.org/Badge/476190.png
+
+https://retroachievements.org/achievement/411771
+https://media.retroachievements.org/Badge/476189.png
+
+https://retroachievements.org/achievement/422210
+https://media.retroachievements.org/Badge/476850.png
+
+# Act 4: Master Sword + Arbiter's Grounds
+https://retroachievements.org/achievement/421645
+https://media.retroachievements.org/Badge/476318.png
+
+https://retroachievements.org/achievement/420687
+https://media.retroachievements.org/Badge/476172.png
+
+https://retroachievements.org/achievement/420000
+https://media.retroachievements.org/Badge/476148.png
+
+https://retroachievements.org/achievement/419978
+https://media.retroachievements.org/Badge/476126.png
+
+https://retroachievements.org/achievement/420689
+https://media.retroachievements.org/Badge/476174.png
+
+https://retroachievements.org/achievement/411933
+https://media.retroachievements.org/Badge/476191.png
+
+https://retroachievements.org/achievement/411947
+https://media.retroachievements.org/Badge/476193.png
+
+# Act 5: Snowpeak, Temple of Time and the City in the Sky
+
+https://retroachievements.org/achievement/412026
+https://media.retroachievements.org/Badge/476194.png
+
+https://retroachievements.org/achievement/412308
+https://media.retroachievements.org/Badge/476196.png
+
+https://retroachievements.org/achievement/421793
+https://media.retroachievements.org/Badge/476322.png
+
+https://retroachievements.org/achievement/412759
+https://media.retroachievements.org/Badge/476197.png
+
+https://retroachievements.org/achievement/412792
+https://media.retroachievements.org/Badge/476200.png
+
+https://retroachievements.org/achievement/412791
+https://media.retroachievements.org/Badge/476199.png
+
+https://retroachievements.org/achievement/417407
+https://media.retroachievements.org/Badge/476098.png
+
+https://retroachievements.org/achievement/421547
+https://media.retroachievements.org/Badge/476177.png
+
+https://retroachievements.org/achievement/413260
+https://media.retroachievements.org/Badge/476202.png
+
+# Act 6: Palace of Twilight and Hyrule Castle
+
+https://retroachievements.org/achievement/413435
+https://media.retroachievements.org/Badge/476206.png
+
+https://retroachievements.org/achievement/413440
+https://media.retroachievements.org/Badge/476208.png
+
+https://retroachievements.org/achievement/413441
+https://media.retroachievements.org/Badge/476209.png
+
+https://retroachievements.org/achievement/413712
+https://media.retroachievements.org/Badge/476211.png
+
+# Bonus Run: 3 Hearts, 1 Bottle and you
+I'm not sure how plausible it would be but it's been theorised that the following can be done in one playthrough where you go after all the collectibles afterwards? I haven't tested it myself so your mileage may vary.
+
+https://retroachievements.org/achievement/420008
+https://media.retroachievements.org/Badge/476156.png
+
+https://retroachievements.org/achievement/420009
+https://media.retroachievements.org/Badge/476157.png
+
+https://retroachievements.org/achievement/420010
+https://media.retroachievements.org/Badge/476158.png
+
+https://retroachievements.org/achievement/420011
+https://media.retroachievements.org/Badge/476159.png
+
+https://retroachievements.org/achievement/420012
+https://media.retroachievements.org/Badge/476160.png
+
+https://retroachievements.org/achievement/420013
+https://media.retroachievements.org/Badge/476161.png
+
+https://retroachievements.org/achievement/420014
+https://media.retroachievements.org/Badge/476162.png
+
+https://retroachievements.org/achievement/417494
+https://media.retroachievements.org/Badge/476117.png
+
+https://retroachievements.org/achievement/420015
+https://media.retroachievements.org/Badge/476163.png
