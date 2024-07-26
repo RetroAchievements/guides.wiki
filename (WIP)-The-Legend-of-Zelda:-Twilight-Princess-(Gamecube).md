@@ -28,7 +28,7 @@ It's the start of the game! A lot of these are based on dialogue with the variou
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476134.png"> 
 
 <big><pre>
-[ Buzz Off! (2)](https://retroachievements.org/achievement/419986)
+[Buzz Off! (2)](https://retroachievements.org/achievement/419986)
 _Watch as Hanch stupidly gets himself stung_
 </pre></big>
 
@@ -39,7 +39,7 @@ This one is pretty simple, The game through dialogue leads you to throwing an ea
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/508242.png"> 
 
 <big><pre>
-[ Smiling Politely (1)](https://retroachievements.org/achievement/419987)
+[Smiling Politely (1)](https://retroachievements.org/achievement/419987)
 _Smash pumpkins until Jaggle gets fed up with you_
 </pre></big>
 
@@ -50,7 +50,7 @@ This is accessible as soon as you start the game (Might have to wait until the k
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/477036.png"> 
 
 <big><pre>
-[ Link Is the GOAT! (2)](https://retroachievements.org/achievement/422640)
+[Link Is the GOAT! (2)](https://retroachievements.org/achievement/422640)
 _Stop the goats from escaping twice_
 </pre></big>
 
@@ -62,7 +62,7 @@ This becomes unavailable if you skip either of the conversations with the mayor.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476179.png"> 
 
 <big><pre>
-[ Doing Anything for Money (2)](https://retroachievements.org/achievement/398929)
+[Doing Anything for Money (2)](https://retroachievements.org/achievement/398929)
 _Get the yellow Rupee above Rusl's house before obtaining the Gale Boomerang_
 </pre></big>
 
@@ -73,7 +73,7 @@ Rusl's house is where you obtain the fishing rod after getting the cradle. You c
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476138.png"> 
 
 <big><pre>
-[ I'm Just Winging It (3)](https://retroachievements.org/achievement/419990)
+[I'm Just Winging It (3)](https://retroachievements.org/achievement/419990)
 _Bring Trill the Bird an uninvited guest, then send them away_
 </pre></big>
 
@@ -84,7 +84,7 @@ The enemies on this map don't respawn so this is the only time you can get this.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/477051.png"> 
 
 <big><pre>
-[ You Herd Me! (10)](https://retroachievements.org/achievement/422648)
+[You Herd Me! (10)](https://retroachievements.org/achievement/422648)
 _Finish the Goat Herding mini-game in under 1 minute_
 </pre></big>
 After saving Talo you have your first proper shot at the Goat Herding mini-game. Just get them all in the shed in under a minute. Keep in mind that they will move away from you and Epona and if you yell at them they will dash in whatever direction you're facing.
@@ -99,7 +99,7 @@ Thankfully this part of the game relaxes on missables a little (After the deluge
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476180.png"> 
 
 <big><pre>
-[ What Happened Here? (4)](https://retroachievements.org/achievement/398931)
+[What Happened Here? (4)](https://retroachievements.org/achievement/398931)
 _Listen to all the stories from the ghosts in Dark Hyrule Castle in a single session_
 </pre></big>
 
@@ -115,7 +115,7 @@ These only appear in this part of the game. You get to revisit this section much
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476183.png"> 
 
 <big><pre>
-[ Spank the Monkey (10)](https://retroachievements.org/achievement/411048)
+[Spank the Monkey (10)](https://retroachievements.org/achievement/411048)
 _Defeat Ook, the boss monkey without taking damage and only allowing him to throw his boomerang 2 times_
 </pre></big>
 
@@ -126,7 +126,7 @@ All in all this one is pretty easy. Roll into the pillar Ook is standing on and 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476181.png"> 
 
 <big><pre>
-[ Don't Spit at Dinner Time (5)](https://retroachievements.org/achievement/398932)
+[Don't Spit at Dinner Time (5)](https://retroachievements.org/achievement/398932)
 _Defeat Diababa without taking damage and without letting her spit poison_
 </pre></big>
 
@@ -141,7 +141,7 @@ In this part of the game the number of missables goes up but a lot of them are r
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476125.png"> 
 
 <big><pre>
-[ No One Could Tame That Horse! (5)](https://retroachievements.org/achievement/419977)
+[No One Could Tame That Horse! (5)](https://retroachievements.org/achievement/419977)
 _Calm down Epona without being thrown off_
 </pre></big>
 
@@ -151,7 +151,7 @@ The QTE isn't impossible but might take a few tries.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476142.png"> 
 
 <big><pre>
-[ Ordon't Worry (5)](https://retroachievements.org/achievement/419979)
+[Ordon't Worry (5)](https://retroachievements.org/achievement/419979)
 _Set everyone's minds at ease in Ordon Village_
 </pre></big>
 
@@ -166,7 +166,7 @@ It seems to become missable when you first enter Lanayru province.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476166.png"> 
 
 <big><pre>
-[ This Does Not Bo'd Well (10)](https://retroachievements.org/achievement/420681)
+[This Does Not Bo'd Well (10)](https://retroachievements.org/achievement/420681)
 _Defeat Mayor Bo in the second Sumo Wrestlin' match without being grabbed_
 </pre></big>
 
@@ -176,7 +176,7 @@ You can't refight the mayor after beating him once.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476164.png"> 
 
 <big><pre>
-[ This Fight is Boaring (10)](https://retroachievements.org/achievement/420679)
+[This Fight is Boaring (10)](https://retroachievements.org/achievement/420679)
 _Chase down King Bulblin in the Eldin Province in under 60 seconds_
 </pre></big>
 
@@ -187,7 +187,7 @@ If you fail to get it don't restart since you have a shot at earning the next ac
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476165.png"> 
 
 <big><pre>
-[ A Bridge Too Far (10)](https://retroachievements.org/achievement/420680)
+[A Bridge Too Far (10)](https://retroachievements.org/achievement/420680)
 _Chase down King Bulblin in the Eldin Province in under 60 seconds_
 </pre></big>
 
@@ -197,7 +197,7 @@ After this fight you get a pretty cool cutscene and can start on your journey in
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476167.png"> 
 
 <big><pre>
-[ Just Roll With It (5)](https://retroachievements.org/achievement/420680)
+[Just Roll With It (5)](https://retroachievements.org/achievement/420680)
 _Successfully toss all 7 rolling Gorons during your ascent up Death Mountain_
 </pre></big>
 
@@ -210,7 +210,7 @@ This becomes missable after reaching the Goron Mines entrance.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476168.png"> 
 
 <big><pre>
-[ You Want Sumo This? (10)](https://retroachievements.org/achievement/420683)
+[You Want Sumo This? (10)](https://retroachievements.org/achievement/420683)
 _Defeat Gor Coron in Sumo Wrestlin' without being grabbed_
 </pre></big>
 
@@ -219,7 +219,7 @@ Just like the last wrestling achievement. You can quickly retry it by letting yo
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476185.png"> 
 
 <big><pre>
-[ Armored Goron Guard (10)](https://retroachievements.org/achievement/411131)
+[Armored Goron Guard (10)](https://retroachievements.org/achievement/411131)
 _Defeat Gor Coron in Sumo Wrestlin' without being grabbed_
 </pre></big>
 
@@ -229,14 +229,14 @@ The general strategy here is to equip your iron boots, get close to him and star
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476169.png">   
 
 <big><pre>
-[ You Can't Fyrus! (10)](https://retroachievements.org/achievement/420684)
+[You Can't Fyrus! (10)](https://retroachievements.org/achievement/420684)
 _Defeat Fyrus without taking damage and only firing 3 arrows_
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476186.png"> 
 
 <big><pre>
-[ Weight Duel (25)](https://retroachievements.org/achievement/411197)
+[Weight Duel (25)](https://retroachievements.org/achievement/411197)
 _Defeat Fyrus without taking damage, equipping the Iron Boots before
 the fight starts and without taking it off_
 </pre></big>
@@ -251,7 +251,7 @@ Be careful the boss does contact damage!
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476127.png"> 
 
 <big><pre>
-[ Call Me Halo (10)](https://retroachievements.org/achievement/419979)
+[Call Me Halo (10)](https://retroachievements.org/achievement/419979)
 _Show Malo and Talo that you do know how to use a bow by hitting
 the pole in a single shot and without using the hawkeye_
 </pre></big>
@@ -268,7 +268,7 @@ In this part of the game there are less missables but a few are much more of a p
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476170.png">
 
 <big><pre>
-[ Water under the Bridge (1)](https://retroachievements.org/achievement/420685)
+[Water under the Bridge (1)](https://retroachievements.org/achievement/420685)
 _Defeat King Bulblin at the Great Bridge of Hylia without letting him reach
 the north side of the bridge_
 </pre></big>
@@ -280,7 +280,7 @@ I'd suggest saving right before the Escort Mission and even if you fail continui
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476171.png">
 
 <big><pre>
-[ Jump on the Bandwagon (25)](https://retroachievements.org/achievement/420686)
+[Jump on the Bandwagon (25)](https://retroachievements.org/achievement/420686)
 _Get the Zora boy to Kakariko Village without letting the wagon get set on fire_
 </pre></big>
 
@@ -293,7 +293,7 @@ This one took me a couple of resets but it's easier then it seems since as said 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476187.png"> 
 
 <big><pre>
-[ Adrenaline  (25)](https://retroachievements.org/achievement/411421)
+[Adrenaline  (25)](https://retroachievements.org/achievement/411421)
 _Defeat the Deku Toad without taking damage and without using bombs_
 </pre></big>
 
@@ -306,7 +306,7 @@ Once the babies are dead the Deku Toad will take the offensive and jump into the
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476190.png"> 
 
 <big><pre>
-[ Where Do You Think You're Going? (1)](https://retroachievements.org/achievement/411907)
+[Where Do You Think You're Going? (1)](https://retroachievements.org/achievement/411907)
 _Try to return to the top of the room during the fight against Morpheel_
 </pre></big>
 
@@ -315,7 +315,7 @@ Right after you start the Morpheel boss fight (Can be done in phase 1) Just try 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476189.png"> 
 
 <big><pre>
-[ Where Do You Think You're Going? (10)](https://retroachievements.org/achievement/411771)
+[Where Do You Think You're Going? (10)](https://retroachievements.org/achievement/411771)
 _Defeat Morpheel without taking damage_
 </pre></big>
 
@@ -325,7 +325,7 @@ During Phase 2 stay above him and out of the way of his mouth, Just grapple onto
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476850.png"> 
 
 <big><pre>
-[ My Heart Will Go On (5)](https://retroachievements.org/achievement/422210)
+[My Heart Will Go On (5)](https://retroachievements.org/achievement/422210)
 _Catch the Piece of Heart while Hena is in the boat with you_
 </pre></big>
 After bringing the region out of twilight near the Zora's domain there's a fishing hole. This fishing hole has around 10 achievements related to it. Only one is truly missable since you can obtain the heart piece on your own don't.
@@ -335,21 +335,21 @@ After bringing the region out of twilight near the Zora's domain there's a fishi
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476172.png"> 
 
 <big><pre>
-[ On Geno's Side (5)](https://retroachievements.org/achievement/420687)
+[On Geno's Side (5)](https://retroachievements.org/achievement/420687)
 _Kill 100 of the Skull Kid's puppets without leaving the Sacred Grove_
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476318.png"> 
 
 <big><pre>
-[ You've Suffered a Terrible Fate, Haven't You? (10)](https://retroachievements.org/achievement/421645)
+[You've Suffered a Terrible Fate, Haven't You? (10)](https://retroachievements.org/achievement/421645)
 _Chase down the Skull Kid for the first time in under 3 minutes and 40 seconds_
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476173.png"> 
 
 <big><pre>
-[ Statue of Limitations (10)](https://retroachievements.org/achievement/420688)
+[Statue of Limitations (10)](https://retroachievements.org/achievement/420688)
 _Complete the Sacred Grove puzzle in 12 moves_
 </pre></big>
 
@@ -357,7 +357,7 @@ _Complete the Sacred Grove puzzle in 12 moves_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476148.png"> 
 
 <big><pre>
-[ Hostile Takeover (5)](https://retroachievements.org/achievement/420000)
+[Hostile Takeover (5)](https://retroachievements.org/achievement/420000)
 _Get a huge donation discount and then help buy out Chudley's Fine Goods
 and Fancy Trinkets Emporium_
 </pre></big>
@@ -365,7 +365,7 @@ and Fancy Trinkets Emporium_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476126.png"> 
 
 <big><pre>
-[ The Greatest Adventurer of the 9th Century (10)](https://retroachievements.org/achievement/419978)
+[The Greatest Adventurer of the 9th Century (10)](https://retroachievements.org/achievement/419978)
 _Get the key to the boar pen in the Bulblin Fortress without raising an alert_
 </pre></big>
 
@@ -373,7 +373,7 @@ _Get the key to the boar pen in the Bulblin Fortress without raising an alert_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476174.png"> 
 
 <big><pre>
-[ It's Not Easy Being Green (10)](https://retroachievements.org/achievement/420689)
+[It's Not Easy Being Green (10)](https://retroachievements.org/achievement/420689)
 _Defeat King Bulblin in the Bulblin Fortress without taking damage or using
 the Magic Armor_
 </pre></big>
@@ -382,7 +382,7 @@ the Magic Armor_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476191.png"> 
 
 <big><pre>
-[ In the Shadows of the Abyss (10)](https://retroachievements.org/achievement/411933)
+[In the Shadows of the Abyss (10)](https://retroachievements.org/achievement/411933)
 _Defeat Death Sword, firing no more than 3 arrows and without taking damage
 or using the Magic Armor_
 </pre></big>
@@ -391,79 +391,189 @@ or using the Magic Armor_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476193.png"> 
 
 <big><pre>
-[ What a Bonehead (25)](https://retroachievements.org/achievement/411947)
+[What a Bonehead (25)](https://retroachievements.org/achievement/411947)
 _Defeat Stallord without taking damage or using the Magic Armor, or using the sword during the second form_
 </pre></big>
 
 # Act 5: Snowpeak, Temple of Time and the City in the Sky
 
-https://retroachievements.org/achievement/412026
-https://media.retroachievements.org/Badge/476194.png
 
-https://retroachievements.org/achievement/412308
-https://media.retroachievements.org/Badge/476196.png
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476194.png"> 
 
-https://retroachievements.org/achievement/421793
-https://media.retroachievements.org/Badge/476322.png
+<big><pre>
+[Knights Duel (25)](https://retroachievements.org/achievement/412026)
+_Defeat Darkhammer without taking damage or using the Magic Armor and without using the Clawshot_
+</pre></big>
 
-https://retroachievements.org/achievement/412759
-https://media.retroachievements.org/Badge/476197.png
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476196.png"> 
 
-https://retroachievements.org/achievement/412792
-https://media.retroachievements.org/Badge/476200.png
+<big><pre>
+[Playing on the Ice (25)](https://retroachievements.org/achievement/412308)
+_Defeat Blizzeta without taking damage or using the Magic Armor and using the Ball and Chain no more than 13 times_
+</pre></big>
 
-https://retroachievements.org/achievement/412791
-https://media.retroachievements.org/Badge/476199.png
 
-https://retroachievements.org/achievement/417407
-https://media.retroachievements.org/Badge/476098.png
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476322.png"> 
 
-https://retroachievements.org/achievement/421547
-https://media.retroachievements.org/Badge/476177.png
+<big><pre>
+[You Hadn't Forgotten About Me? (10)](https://retroachievements.org/achievement/421793)
+_Chase down the Skull Kid for the second time in under 3 minutes and 50 seconds_
+</pre></big>
 
-https://retroachievements.org/achievement/413260
-https://media.retroachievements.org/Badge/476202.png
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476197.png"> 
+
+<big><pre>
+[Duel of the Titans (25)](https://retroachievements.org/achievement/412759)
+_Defeat Darknut without taking damage or using the Magic Armor, equipping the Iron Boots before the fight starts and without taking it off_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476200.png"> 
+
+<big><pre>
+[A Crushing Defeat (10)](https://retroachievements.org/achievement/412792)
+_Defeat Armogohma without taking damage or using the Magic Armor and without using the Sword_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476199.png"> 
+
+<big><pre>
+[Spider Puree (3)](https://retroachievements.org/achievement/412791)
+_Smash the Armogohma Eye_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476098.png"> 
+
+<big><pre>
+[You're Pretty Good! (10)](https://retroachievements.org/achievement/417407)
+_Defeat the Bulblins in the Hidden Village without being seen_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476177.png"> 
+
+<big><pre>
+[You're Grounded (10)](https://retroachievements.org/achievement/421547)
+_Defeat the Aeralfos in the City in the Sky without taking damage or using the Magic Armor_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476202.png"> 
+
+<big><pre>
+[Dragon Barbecue (10)](https://retroachievements.org/achievement/413260)
+_Defeat Argorok without taking damage or using the Magic Armor_
+</pre></big>
+
 
 # Act 6: Palace of Twilight and Hyrule Castle
 
-https://retroachievements.org/achievement/413435
-https://media.retroachievements.org/Badge/476206.png
 
-https://retroachievements.org/achievement/413440
-https://media.retroachievements.org/Badge/476208.png
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476206.png"> 
 
-https://retroachievements.org/achievement/413441
-https://media.retroachievements.org/Badge/476209.png
+<big><pre>
+[The Deadly Challenge (10)](https://retroachievements.org/achievement/413435)
+_Defeat either Phantom Zant without taking damage or using the Magic Armor and using only the Mortal Draw_
+</pre></big>
 
-https://retroachievements.org/achievement/413712
-https://media.retroachievements.org/Badge/476211.png
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476208.png"> 
+
+<big><pre>
+[It's Like Taking Candy from a Child (25)](https://retroachievements.org/achievement/413440)
+_Defeat all of Zant's forms without taking damage or using the Magic Armor_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476209.png"> 
+
+<big><pre>
+[He Always Did Have an Inflated Opinion of Himself (25)](https://retroachievements.org/achievement/413441)
+_Defeat Zant's last form using only the Mortal Draw while equipped with the Iron Boots_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476211.png">
+
+<big><pre>
+[If Only Link Could Learn That Trick... (25)](https://retroachievements.org/achievement/413712)
+_Defeat King Bulblin in Hyrule Castle using only the Iron Boots without taking damage or using the Magic Armor_
+</pre></big>
+
 
 # Bonus Run: 3 Hearts, 1 Bottle and you
-I'm not sure how plausible it would be but it's been theorised that the following can be done in one playthrough where you go after all the collectibles afterwards? I haven't tested it myself so your mileage may vary.
 
-https://retroachievements.org/achievement/420008
-https://media.retroachievements.org/Badge/476156.png
 
-https://retroachievements.org/achievement/420009
-https://media.retroachievements.org/Badge/476157.png
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476156.png"> 
 
-https://retroachievements.org/achievement/420010
-https://media.retroachievements.org/Badge/476158.png
+<big><pre>
+[Shot Through the Heart, And You're to Blame (10)](https://retroachievements.org/achievement/420008)
+_Complete the Goron Mines with only 3 Heart Containers and possessing no more than one bottle_
+</pre></big>
 
-https://retroachievements.org/achievement/420011
-https://media.retroachievements.org/Badge/476159.png
 
-https://retroachievements.org/achievement/420012
-https://media.retroachievements.org/Badge/476160.png
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476157.png"> 
 
-https://retroachievements.org/achievement/420013
-https://media.retroachievements.org/Badge/476161.png
+<big><pre>
+[Your Cheatin' Heart Will Tell On You (10)](https://retroachievements.org/achievement/420009)
+_Complete the Lakebed Temple with only 3 Heart Containers and possessing no more than one bottle_
+</pre></big>
 
-https://retroachievements.org/achievement/420014
-https://media.retroachievements.org/Badge/476162.png
 
-https://retroachievements.org/achievement/417494
-https://media.retroachievements.org/Badge/476117.png
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476158.png"> 
 
-https://retroachievements.org/achievement/420015
-https://media.retroachievements.org/Badge/476163.png
+<big><pre>
+[Owner of a Lonely Heart (25)](https://retroachievements.org/achievement/420010)
+_Complete the Arbiter's Grounds with only 3 Heart Containers, not possessing the Magic Armor and no more than one bottle_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476159.png"> 
+
+<big><pre>
+[You're Playin' With the Queen of Hearts (25) ](https://retroachievements.org/achievement/420011)
+_Complete the Snowpeak Ruins with only 3 Heart Containers, not possessing the Magic Armor and no more than one bottle_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476160.png"> 
+
+<big><pre>
+[Heartbreaker, Dream Maker, Love Taker (25))](https://retroachievements.org/achievement/420012)
+_Complete the Temple of Time with only 3 Heart Containers, not possessing the Magic Armor and no more than one bottle_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476161.png"> 
+
+<big><pre>
+[Kickstart My Heart (25)](https://retroachievements.org/achievement/420013)
+_Complete the City in the Sky with only 3 Heart Containers, not possessing the Magic Armor and no more than one bottle_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476162.png"> 
+
+<big><pre>
+[Total Eclipse of My Heart (25)](https://retroachievements.org/achievement/420014)
+_Complete the Palace of Twilight with only 3 Heart Containers, not possessing the Magic Armor and no more than one bottle_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476117.png"> 
+
+<big><pre>
+[Cave of Despair (50)](https://retroachievements.org/achievement/417494)
+_Clear the 50th floor of the Cave of Ordeals with 3 Heart Containers and possessing only 1 bottle_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476163.png"> 
+
+<big><pre>
+[Heart of Gold (50)](https://retroachievements.org/achievement/420015)
+_Complete Hyrule Castle with only 3 Heart Containers, not possessing the Magic Armor and no more than one bottle_
+</pre></big>
+
