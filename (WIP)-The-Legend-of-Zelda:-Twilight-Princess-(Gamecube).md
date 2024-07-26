@@ -7,7 +7,7 @@
 |**Set Difficulty**|idk|
 |**Approximate time to master**|idk|
 |**Minimum numbers of playthroughs needed**|1-2|
-|**Number of missable achievements**|55|
+|**Number of missable achievements**|56|
 |**Does difficulty affect achievements?**|N/A|
 |**Hardest achievement of the set**|[Heart of Gold (50)](#ach-heart-of-gold)|
 |**Set Developers**|[AlexGatao](https://retroachievements.org/user/AlexGatao), [WilHiteWarrior](https://retroachievements.org/user/WilHiteWarrior), [pinguupinguu](https://retroachievements.org/user/pinguupinguu), [SporyTike](https://retroachievements.org/user/SporyTike)|
