@@ -1,3 +1,4 @@
+
 ![Banner](https://cdn2.steamgriddb.com/hero_thumb/e105b88b3e1ac23ec811a708cd7edebf.jpg)
 
 # Synopsis
@@ -5,7 +6,7 @@
 |:--|:--|
 |**Set Difficulty**|idk|
 |**Approximate time to master**|idk|
-|**Minimum numbers of playthroughs needed**|2|
+|**Minimum numbers of playthroughs needed**|1-2|
 |**Number of missable achievements**|55|
 |**Does difficulty affect achievements?**|N/A|
 |**Hardest achievement of the set**|[Heart of Gold (25)](#ach-heart-of-gold)|
@@ -27,7 +28,7 @@ It's the start of the game! A lot of these are based on dialogue with the variou
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476134.png"> 
 
 <big><pre>
-[Buzz Off! (2)](https://retroachievements.org/achievement/419986)
+[ Buzz Off! (2)](https://retroachievements.org/achievement/419986)
 _Watch as Hanch stupidly gets himself stung_
 </pre></big>
 
@@ -38,7 +39,7 @@ This one is pretty simple, The game through dialogue leads you to throwing an ea
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/508242.png"> 
 
 <big><pre>
-[Smiling Politely (1)](https://retroachievements.org/achievement/419987)
+[ Smiling Politely (1)](https://retroachievements.org/achievement/419987)
 _Smash pumpkins until Jaggle gets fed up with you_
 </pre></big>
 
@@ -49,7 +50,7 @@ This is accessible as soon as you start the game (Might have to wait until the k
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/477036.png"> 
 
 <big><pre>
-[Link Is the GOAT! (2)](https://retroachievements.org/achievement/422640)
+[ Link Is the GOAT! (2)](https://retroachievements.org/achievement/422640)
 _Stop the goats from escaping twice_
 </pre></big>
 
@@ -61,7 +62,7 @@ This becomes unavailable if you skip either of the conversations with the mayor.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476179.png"> 
 
 <big><pre>
-[Doing Anything for Money (2)](https://retroachievements.org/achievement/398929)
+[ Doing Anything for Money (2)](https://retroachievements.org/achievement/398929)
 _Get the yellow Rupee above Rusl's house before obtaining the Gale Boomerang_
 </pre></big>
 
@@ -72,7 +73,7 @@ Rusl's house is where you obtain the fishing rod after getting the cradle. You c
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476138.png"> 
 
 <big><pre>
-[I'm Just Winging It (3)](https://retroachievements.org/achievement/419990)
+[ I'm Just Winging It (3)](https://retroachievements.org/achievement/419990)
 _Bring Trill the Bird an uninvited guest, then send them away_
 </pre></big>
 
@@ -83,7 +84,7 @@ The enemies on this map don't respawn so this is the only time you can get this.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/477051.png"> 
 
 <big><pre>
-[You Herd Me! (10)](https://retroachievements.org/achievement/422648)
+[ You Herd Me! (10)](https://retroachievements.org/achievement/422648)
 _Finish the Goat Herding mini-game in under 1 minute_
 </pre></big>
 After saving Talo you have your first proper shot at the Goat Herding mini-game. Just get them all in the shed in under a minute. Keep in mind that they will move away from you and Epona and if you yell at them they will dash in whatever direction you're facing.
@@ -98,7 +99,7 @@ Thankfully this part of the game relaxes on missables a little (After the deluge
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476180.png"> 
 
 <big><pre>
-[What Happened Here? (4)](https://retroachievements.org/achievement/398931)
+[ What Happened Here? (4)](https://retroachievements.org/achievement/398931)
 _Listen to all the stories from the ghosts in Dark Hyrule Castle in a single session_
 </pre></big>
 
@@ -114,7 +115,7 @@ These only appear in this part of the game. You get to revisit this section much
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476183.png"> 
 
 <big><pre>
-[Spank the Monkey (10)](https://retroachievements.org/achievement/411048)
+[ Spank the Monkey (10)](https://retroachievements.org/achievement/411048)
 _Defeat Ook, the boss monkey without taking damage and only allowing him to throw his boomerang 2 times_
 </pre></big>
 
@@ -125,7 +126,7 @@ All in all this one is pretty easy. Roll into the pillar Ook is standing on and 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476181.png"> 
 
 <big><pre>
-[Don't Spit at Dinner Time (5)](https://retroachievements.org/achievement/398932)
+[ Don't Spit at Dinner Time (5)](https://retroachievements.org/achievement/398932)
 _Defeat Diababa without taking damage and without letting her spit poison_
 </pre></big>
 
@@ -140,7 +141,7 @@ In this part of the game the number of missables goes up but a lot of them are r
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476125.png"> 
 
 <big><pre>
-[No One Could Tame That Horse! (5)](https://retroachievements.org/achievement/419977)
+[ No One Could Tame That Horse! (5)](https://retroachievements.org/achievement/419977)
 _Calm down Epona without being thrown off_
 </pre></big>
 
@@ -150,7 +151,7 @@ The QTE isn't impossible but might take a few tries.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476142.png"> 
 
 <big><pre>
-[Ordon't Worry (5)](https://retroachievements.org/achievement/419979)
+[ Ordon't Worry (5)](https://retroachievements.org/achievement/419979)
 _Set everyone's minds at ease in Ordon Village_
 </pre></big>
 
@@ -165,7 +166,7 @@ It seems to become missable when you first enter Lanayru province.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476166.png"> 
 
 <big><pre>
-[This Does Not Bo'd Well (10)](https://retroachievements.org/achievement/420681)
+[ This Does Not Bo'd Well (10)](https://retroachievements.org/achievement/420681)
 _Defeat Mayor Bo in the second Sumo Wrestlin' match without being grabbed_
 </pre></big>
 
@@ -175,7 +176,7 @@ You can't refight the mayor after beating him once.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476164.png"> 
 
 <big><pre>
-[This Fight is Boaring (10)](https://retroachievements.org/achievement/420679)
+[ This Fight is Boaring (10)](https://retroachievements.org/achievement/420679)
 _Chase down King Bulblin in the Eldin Province in under 60 seconds_
 </pre></big>
 
@@ -186,7 +187,7 @@ If you fail to get it don't restart since you have a shot at earning the next ac
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476165.png"> 
 
 <big><pre>
-[A Bridge Too Far (10)](https://retroachievements.org/achievement/420680)
+[ A Bridge Too Far (10)](https://retroachievements.org/achievement/420680)
 _Chase down King Bulblin in the Eldin Province in under 60 seconds_
 </pre></big>
 
@@ -196,7 +197,7 @@ After this fight you get a pretty cool cutscene and can start on your journey in
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476167.png"> 
 
 <big><pre>
-[Just Roll With It (5)](https://retroachievements.org/achievement/420680)
+[ Just Roll With It (5)](https://retroachievements.org/achievement/420680)
 _Successfully toss all 7 rolling Gorons during your ascent up Death Mountain_
 </pre></big>
 
@@ -209,7 +210,7 @@ This becomes missable after reaching the Goron Mines entrance.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476168.png"> 
 
 <big><pre>
-[You Want Sumo This? (10)](https://retroachievements.org/achievement/420683)
+[ You Want Sumo This? (10)](https://retroachievements.org/achievement/420683)
 _Defeat Gor Coron in Sumo Wrestlin' without being grabbed_
 </pre></big>
 
@@ -218,7 +219,7 @@ Just like the last wrestling achievement. You can quickly retry it by letting yo
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476185.png"> 
 
 <big><pre>
-[Armored Goron Guard (10)](https://retroachievements.org/achievement/411131)
+[ Armored Goron Guard (10)](https://retroachievements.org/achievement/411131)
 _Defeat Gor Coron in Sumo Wrestlin' without being grabbed_
 </pre></big>
 
@@ -228,14 +229,14 @@ The general strategy here is to equip your iron boots, get close to him and star
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476169.png">   
 
 <big><pre>
-[You Can't Fyrus! (10)](https://retroachievements.org/achievement/420684)
+[ You Can't Fyrus! (10)](https://retroachievements.org/achievement/420684)
 _Defeat Fyrus without taking damage and only firing 3 arrows_
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476186.png"> 
 
 <big><pre>
-[Weight Duel (25)](https://retroachievements.org/achievement/411197)
+[ Weight Duel (25)](https://retroachievements.org/achievement/411197)
 _Defeat Fyrus without taking damage, equipping the Iron Boots before
 the fight starts and without taking it off_
 </pre></big>
@@ -250,7 +251,7 @@ Be careful the boss does contact damage!
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476127.png"> 
 
 <big><pre>
-[Call Me Halo (10)](https://retroachievements.org/achievement/419979)
+[ Call Me Halo (10)](https://retroachievements.org/achievement/419979)
 _Show Malo and Talo that you do know how to use a bow by hitting
 the pole in a single shot and without using the hawkeye_
 </pre></big>
@@ -259,50 +260,140 @@ After clearing the Goron Mines, Gorons will come and be friends with the village
 Ending with an exteremaly hard one aiming at the tower on the watch tower from very far away.
 I don't have a lot of advice aside from "get lucky" because that's what happened to me.
 
-This only becomes missable when you miss the first shot or use the hawkeye and pass the mini-game. I'm not sure if you can cancel out of it and retry.
+This only becomes missable if you pass the mini-game. It's been reported by [Xelrog](https://retroachievements.org/user/Xelrog) that you can indeed exit out of the trial after missing and retry it, You just need to climb up all the way to Talo again to restart from the third shot.
 
 # Act 3: Hyrule City, Zora's Domain and Lakebed Dungeon
 In this part of the game there are less missables but a few are much more of a pain. The worst part being the Escort mission right at the start of the human section.
 
-https://retroachievements.org/achievement/420685
-https://media.retroachievements.org/Badge/476170.png
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476170.png">
 
-https://retroachievements.org/achievement/420686
-https://media.retroachievements.org/Badge/476171.png
+<big><pre>
+[ Water under the Bridge (1)](https://retroachievements.org/achievement/420685)
+_Defeat King Bulblin at the Great Bridge of Hylia without letting him reach
+the north side of the bridge_
+</pre></big>
 
-https://retroachievements.org/achievement/411421
-https://media.retroachievements.org/Badge/476187.png
+Here is where bow practive with Fyrus comes in really useful, You just need to hit King Bulblin with your bow twice, During the first shot he's charging straight at you and during the second he'll start weaving, My best advice is to not follow him and keep aiming down center hitting him when he enters your crosshairs (You can use the hawkeye if you're struggling with your aim)
 
-https://retroachievements.org/achievement/411907
-https://media.retroachievements.org/Badge/476190.png
+I'd suggest saving right before the Escort Mission and even if you fail continuing with the escort mission since you can always save in another slot and return to this.
 
-https://retroachievements.org/achievement/411771
-https://media.retroachievements.org/Badge/476189.png
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476171.png">
 
-https://retroachievements.org/achievement/422210
-https://media.retroachievements.org/Badge/476850.png
+<big><pre>
+[ Jump on the Bandwagon (25)](https://retroachievements.org/achievement/420686)
+_Get the Zora boy to Kakariko Village without letting the wagon get set on fire_
+</pre></big>
 
-# Act 4: Master Sword + Arbiter's Grounds
-https://retroachievements.org/achievement/421645
-https://media.retroachievements.org/Badge/476318.png
+The other harder side of the Escort Quest, And it starts right after the bridge battle. The moment you can control Epona immediatly race ahead, You can ignore all the archers aside from the last two as those are the only ones who can hit the wagon, So charge ahead stop and shoot them down with your bow. After that you just follow the wagon.
+You'll be attacked by birds and more archers on boars. The birds are the worse threat even if they don't set the wagon aflame as their bombs will push the wagon off course making you have to redo this whole section.
+You can dispose of the birds with your Gale Boomerang, For Boar Archers you can shoot them down while Locked onto them or swing your sword.
 
-https://retroachievements.org/achievement/420687
-https://media.retroachievements.org/Badge/476172.png
+This one took me a couple of resets but it's easier then it seems since as said before during the cliffs only the last two archers are a threat and during the chase the boar archers aim is awful. As long as you don't let them get too close to the wagon and dispose of the birds you'll be good!
 
-https://retroachievements.org/achievement/420000
-https://media.retroachievements.org/Badge/476148.png
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476187.png"> 
 
-https://retroachievements.org/achievement/419978
-https://media.retroachievements.org/Badge/476126.png
+<big><pre>
+[ Adrenaline  (25)](https://retroachievements.org/achievement/411421)
+_Defeat the Deku Toad without taking damage and without using bombs_
+</pre></big>
 
-https://retroachievements.org/achievement/420689
-https://media.retroachievements.org/Badge/476174.png
+Probably amongst the harder boss achievements in the whole set, The Deku Toad itself is mostly harmless but it's spawn tend to travel almost randomly and can be a bit unpredictable.
+My general strategy was to charge up a spin slash as soon as I saw she was dropping eggs and waiting until they get close. Sometimes you can get several sometimes you can only hit one. Just whatever you do don't let them ram into you since that'll warrant a reset.
+After getting the spin slash off get out of there and charge up for another while a safe distance away. You can get around 3-4 spin slashes off before the Deku Toad gets involved you ideally want to avoid that and have the little ones dead before that. After 3 spin slashes pull out your bow or slingshot and start killing off the remainder while dodging any hits. I managed to lower the number to around 10 with my 3 spin slashes.
 
-https://retroachievements.org/achievement/411933
-https://media.retroachievements.org/Badge/476191.png
+Once the babies are dead the Deku Toad will take the offensive and jump into the air slamming wherever you are, just keep rolling away and once she lands roll to her face and slash away. The fight should be over in 3 cycles.
 
-https://retroachievements.org/achievement/411947
-https://media.retroachievements.org/Badge/476193.png
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476190.png"> 
+
+<big><pre>
+[ Where Do You Think You're Going? (1)](https://retroachievements.org/achievement/411907)
+_Try to return to the top of the room during the fight against Morpheel_
+</pre></big>
+
+Right after you start the Morpheel boss fight (Can be done in phase 1) Just try swimming out of the room, Midna will scold you and the achievement will pop!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476189.png"> 
+
+<big><pre>
+[ Where Do You Think You're Going? (10)](https://retroachievements.org/achievement/411771)
+_Defeat Morpheel without taking damage_
+</pre></big>
+
+Morpheel is probably amongst easier dungeon bosses to beat. His challenge achievement not requiring anything extra makes it easier. During the first phase just stay away from the tentacles grappling hook the eye when you can and smack him.
+During Phase 2 stay above him and out of the way of his mouth, Just grapple onto the eye and start stabbing,
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476850.png"> 
+
+<big><pre>
+[ My Heart Will Go On (5)](https://retroachievements.org/achievement/422210)
+_Catch the Piece of Heart while Hena is in the boat with you_
+</pre></big>
+After bringing the region out of twilight near the Zora's domain there's a fishing hole. This fishing hole has around 10 achievements related to it. Only one is truly missable since you can obtain the heart piece on your own don't.
+
+# Act 4: The Sacred Grove and Arbiter's Grounds
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476172.png"> 
+
+<big><pre>
+[ On Geno's Side (5)](https://retroachievements.org/achievement/420687)
+_Kill 100 of the Skull Kid's puppets without leaving the Sacred Grove_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476318.png"> 
+
+<big><pre>
+[ You've Suffered a Terrible Fate, Haven't You? (10)](https://retroachievements.org/achievement/421645)
+_Chase down the Skull Kid for the first time in under 3 minutes and 40 seconds_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476173.png"> 
+
+<big><pre>
+[ Statue of Limitations (10)](https://retroachievements.org/achievement/420688)
+_Complete the Sacred Grove puzzle in 12 moves_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476148.png"> 
+
+<big><pre>
+[ Hostile Takeover (5)](https://retroachievements.org/achievement/420000)
+_Get a huge donation discount and then help buy out Chudley's Fine Goods
+and Fancy Trinkets Emporium_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476126.png"> 
+
+<big><pre>
+[ The Greatest Adventurer of the 9th Century (10)](https://retroachievements.org/achievement/419978)
+_Get the key to the boar pen in the Bulblin Fortress without raising an alert_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476174.png"> 
+
+<big><pre>
+[ It's Not Easy Being Green (10)](https://retroachievements.org/achievement/420689)
+_Defeat King Bulblin in the Bulblin Fortress without taking damage or using
+the Magic Armor_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476191.png"> 
+
+<big><pre>
+[ In the Shadows of the Abyss (10)](https://retroachievements.org/achievement/411933)
+_Defeat Death Sword, firing no more than 3 arrows and without taking damage
+or using the Magic Armor_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476193.png"> 
+
+<big><pre>
+[ What a Bonehead (25)](https://retroachievements.org/achievement/411947)
+_Defeat Stallord without taking damage or using the Magic Armor, or using the sword during the second form_
+</pre></big>
 
 # Act 5: Snowpeak, Temple of Time and the City in the Sky
 
