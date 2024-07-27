@@ -19,17 +19,25 @@
 
 Changelog:
 
+1.2: Added and corrected some info. Also you're now able to access this guide directly from this game's RA page! :3
+
 1.1: Added screenshots for everything that needs it and revised some stuff
 
 1.0: First released version, constantly getting fixed after it
 
-# 2) Some explanation and lore
+# 2) Explanation and Plot
 
 ![Game Badge](https://media.retroachievements.org/Images/051014.png)
 
-Just Blob is an easy Super Mario World hack by TheDutchLuigi with 6 exits. It features custom graphics, music (can you guess what are the original songs?), gameplay, etc. The game prompts you to save every time you beat a regular level. The game stars the titular Blob trying to rescue his friends from the evil Dr. Bloo. Blob can jump much higher than Mario, but he cannot spinjump. He can also throw a limited supply of balls that act just like your good old fireballs, found throughout the levels. Blob can store up to 99 balls (otherwise, they would have acted like coins and gave you a 1-up). There are no powerups, (visible) score, Yoshis, secret exits or anything like that. Instead, there is a health system with 3 hearts per life (your hearts are kept if you beat a stage and a checkpoint recovers one, but only if you have one heart for some reason).
+Just Blob is an easy Super Mario World hack by TheDutchLuigi with 6 exits. It features custom graphics, music (can you guess what are the original songs?), gameplay, etc. The game prompts you to save every time you beat a regular level. 
 
-Gallery:
+The plot goes like this:
+"Young Blob is the main hero of this game. His friends are kidnapped by the evil Dr. Bloo. Dr. Bloo is hiding in his castle and it's up to Blob to find his way through the obstacles thrown at him."
+
+## Abilities
+Blob can jump much higher than Mario, but he cannot spinjump. He can also throw a limited supply of balls that act just like your good old fireballs, found throughout the levels. Blob can store up to 99 balls (otherwise, they would have acted like coins and gave you a 1-up). There are no powerups, (visible) score, Yoshis, secret exits or anything like that. Instead, there is a health system with 3 hearts per life (your hearts are kept if you beat a stage and a checkpoint recovers one, but only if you have one heart due to how the SMW powerup system works).
+
+## Small Gallery
 
 ![Blob happy](https://github.com/RetroAchievements/guides/assets/121266512/db0237be-2202-4ccd-892d-32385ecb0e6e)
 
@@ -43,10 +51,7 @@ The collectable balls.
 
 The HUD.
 
-
-This set was developed by [Bl4h8L4hBl4h](https://retroachievements.org/user/Bl4h8L4hBl4h) and the patch can be downloaded [here.](https://retroachievements.org/game/14757/hashes) There will be two numbers after the achievement names, the left one referring to softcore points and the right one to the hardcore ones (which will be different due to the rarity multiplier).
-
-(Quick note: do not take my use of the word balls as in the sexual way, when you play the game, you'll get the context)
+This set was developed by [Bl4h8L4hBl4h](https://retroachievements.org/user/Bl4h8L4hBl4h) and the patch can be downloaded [here](https://retroachievements.org/game/14757/hashes) or [here.](https://www.smwcentral.net/?p=section&a=details&id=5492) There are two numbers after the achievement names, the former referring to normal points and the latter to RetroPoints (which will be different due to the rarity multiplier, which is 1.31x in this case). Fun fact: this game has been featured in [AotW (Achievement of the Week) 2022!](https://retroachievements.org/game/7610) :3
 
 # 3) Achievements
 
