@@ -4,8 +4,8 @@
 # Synopsis
 |   |   |
 |:--|:--|
-|**Set Difficulty**|idk|
-|**Approximate time to master**|idk|
+|**Set Difficulty**|6-7|
+|**Approximate time to master**|40-50 Hours|
 |**Minimum numbers of playthroughs needed**|1-2|
 |**Number of missable achievements**|56|
 |**Does difficulty affect achievements?**|N/A|
