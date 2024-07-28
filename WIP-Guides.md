@@ -33,7 +33,12 @@ List of WIP Guides (Alphabetical, ordered by console)
 |:--|:--|:--|
 |Final Fantasy IV|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Final-Fantasy-IV-(NDS))|[9994](https://retroachievements.org/game/9994)
 |\~Hack~ New Super Mario Bros. Deluxe!|[Heavy WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-New-Super-Mario-Bros.-Deluxe!-(Hack)-(Nintendo-DS))|[17374](https://retroachievements.org/game/17374)
+## Atari
 
+### Atari 2600
+|Game|Guide/Status|RA Page|
+|:--|:--|:--|
+|Phoenix|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Phoenix-(Atari-2600))|[16351](https://retroachievements.org/game/16351)
 ## Sony
 
 ### PlayStation
@@ -51,10 +56,3 @@ List of WIP Guides (Alphabetical, ordered by console)
 |Gregory Horror Show|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Gregory-Horror-Show-(PlayStation-2))|[19128](https://retroachievements.org/game/19128)
 |Incredible Hulk, The: Ultimate Destruction|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-The-Incredible-Hulk:-Ultimate-Destruction)|[19198](https://retroachievements.org/game/19198)
 |Resident Evil Outbreak|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Resident-Evil-Outbreak-(PS2))|[5761](https://retroachievements.org/game/5761)
-
-## Atari
-
-### Atari 2600
-|Game|Guide/Status|RA Page|
-|:--|:--|:--|
-|Phoenix|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Phoenix-(Atari-2600))|[16351](https://retroachievements.org/game/16351)
