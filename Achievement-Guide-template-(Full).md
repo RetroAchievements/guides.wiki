@@ -5,9 +5,9 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 |   |   |
 |:--|:--|
 |Set Difficulty|Number between 1 to 10|
-|Approximate time to master|Time needed in hours)|
-|Minimum numbers of playthroughs needed|If more than one, specify the reason (like difficulty)|
-|Number of missable achievements|If the number is <5, specify what achievements|
+|Approximate time to master|Time needed in hours|
+|Minimum numbers of playthroughs needed|If more than one, specify a reason (like difficulty)|
+|Number of missable achievements|If the number is less than 5, specify the achievements|
 |Does difficulty affect achievements?|Yes/No/Not applicable|
 |Hardest achievement of the set|Achievement name here|
 
