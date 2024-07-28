@@ -359,7 +359,7 @@ Both of these are self-explanatory. Something of note is that for some reason, t
 Get 50 or more lives on the credits screen
 </pre></big>
 
-For this achievement, you have to have already bounced 8 times (first time you get an extra life) and keep bouncing as much as you can. It's okay if you stop bouncing and hit the floor, but try to do this as little as possible so you can get more 1-ups.
+For this achievement, you have to bounce at least 8 times (first time you get an extra life) and keep bouncing as much as you can. It's okay if you stop bouncing and hit the floor, but try to do this as little as possible so you can get more 1-ups.
 
 # 4) Final Notes and some Tips
 
@@ -370,10 +370,7 @@ Here are some tips to make your life easier:
 
 ![Bro's got balls](https://github.com/RetroAchievements/guides/assets/121266512/0bcf3f3b-a3a3-42d0-924c-eccc065297ba)
 
-- Sometimes slowing down (especially on the 3rd and 6th levels) will help you get through the levels easier
-- Do not use your balls in the credits level. You may kill too many blue blobs.
-- But it is highly recommended to hold down the Y/X buttons to go faster, even in mid-air.
+- Sometimes slowing down (especially on the 3rd and 6th levels) will help you get through the levels easier.
+- Do not use your balls too much in the credits level. You may kill too many blue blobs, BUT it is highly recommended to hold down the Y/X buttons to go faster, including in mid-air.
 
-I hope you have enjoyed my first RAGuide and see you at [RetroAchievements!](https://retroachievements.org/user/SuperGamer18)
-
-More of these will come soon! :3
+I hope you have enjoyed my first RAGuide and see you at [RetroAchievements!](https://retroachievements.org/user/SuperGamer18) More of these will come soon! :3
