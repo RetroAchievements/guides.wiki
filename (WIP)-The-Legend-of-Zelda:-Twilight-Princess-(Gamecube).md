@@ -533,6 +533,7 @@ Bit harder then the last fight but still pretty easy. The main thing's I'd say t
 _Defeat either Phantom Zant without taking damage or using the Magic Armor and using only the Mortal Draw_
 </pre></big>
 
+I found it significantly easier to do on the 2nd Phantom Zant, He waits around much more and aside from summoning shadow beasts and using projectiles you can do this easier then with the 1st one.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476208.png"> 
 
