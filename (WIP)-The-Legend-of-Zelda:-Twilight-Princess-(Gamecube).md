@@ -542,6 +542,15 @@ I found it significantly easier to do on the 2nd Phantom Zant, He waits around m
 _Defeat all of Zant's forms without taking damage or using the Magic Armor_
 </pre></big>
 
+Just like Fyrus this and the next cheevo are probably best done seperately. Zant goes through 6 different phases each with it's own annoyances:
+1. Forest Temple: Starting off easy, Equip the boomerang, lock on and yeet, he'll fall in the acid and will be hittable with your sword.
+2. Goron Mines Mini-Boss Room: My personal bane. The gimmick is that Zant will slam on the platform a lot making you fall off, Equip your iron boots and you'll be Gucci. He has a tendency to teleport around and after he starts shooting projectiles you have a window to give him a few smacks. (Just be wary of losing him. I got shot in the ass more times then I care to count.
+3. Lakebed Temple. Equip your Iron Boots and Zora Armor while also having quick access to the hookshot. Zant will raise up a series of helmets (one at first) and shoot you with a bunch of lasers. after he's done you can hookshot him and smack him around. The second time Zant will raise up a series of six helmets all around the central area. He'll pop out of a random one. Yes his gimmick is random teleportation you'll get sick of it quickly
+4. Monke Mode, Personally I found this one to be the 2nd easiest. Just roll into whichever pole he's standing on twice and smack away. Just be careful of standing too close since the bastard will do contact damage as he falls.
+5. Snowpeak Ruins, Get the Iron Ball on quick access and run to dodge big Zant. He'll land on the ice and stomp at you slowly. Hit one of his feet causing him to shrink and be hittable with the sword. Another of the easier phases. I don't think It's ended a single attempt for me yet
+6. The Final Phase in front of Hyrule Castle, He'll grow swords out of his hands and rotate between attacks where he charges at you swinging wildly and spinning like it's beyblade. Roll around him and backslash when he's charging block and wait for him to tire out when he's spinning.
+
+I personally find Phases 2,3 and 6 the worst. Mortal Draw is supposed to be able to 2 shot Zant in the final phase but I've not tried it yet (I plan to go back to both Zant cheevos after I finish the game)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476209.png"> 
 
@@ -550,6 +559,8 @@ _Defeat all of Zant's forms without taking damage or using the Magic Armor_
 _Defeat Zant's last form using only the Mortal Draw while equipped with the Iron Boots_
 </pre></big>
 
+The strategy here is be wary of his teleportation and block a lot. After he gets tired after spinning quickly walk up to him and Mortal Draw. Doing this twice should lead to the end of the fight and the cheevo.
+(I personally haven't earned this one yet but that's what all the comments say)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476211.png">
 
@@ -558,6 +569,10 @@ _Defeat Zant's last form using only the Mortal Draw while equipped with the Iron
 _Defeat King Bulblin in Hyrule Castle using only the Iron Boots without taking damage or using the Magic Armor_
 </pre></big>
 
+This is the last missable Cheevo in the list (I'm not sure why the other upcoming boss ones aren't marked as missable (perhaps the game loads you before the final boss fight if you load)
+
+All you need to do is put on the iron boots and continuously roll into the King Bulblin. And yeah that's more or less it...
+I do like how the game establishes itself as the darkest Zelda game when he speaks to you implying that yeah all the Bulblins are to some degree sentient and you murdered hundreds ^_^
 
 # Bonus Run: 3 Hearts, 1 Bottle and you
 
