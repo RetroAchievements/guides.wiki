@@ -339,12 +339,18 @@ After bringing the region out of twilight near the Zora's domain there's a fishi
 _Kill 100 of the Skull Kid's puppets without leaving the Sacred Grove_
 </pre></big>
 
+This one is pretty easy to get, Save on entering the Sacred Woods, Trigger the Skull Kid chase and just stand around killing the puppets on fast forward,
+If you don't do this on your first visit you can do it on the 2nd chase, This cheevo is kind of mutually exclusive with getting to skull kid quickly enough for the other achievements so upon getting it you can restart and load up at the start of the area.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476318.png"> 
 
 <big><pre>
 [You've Suffered a Terrible Fate, Haven't You? (10)](https://retroachievements.org/achievement/421645)
 _Chase down the Skull Kid for the first time in under 3 minutes and 40 seconds_
 </pre></big>
+
+Skull Kid is kind of a pain, I noticed that you'll see moving lights through whatever path you're supposed to take and you can hear him playing if he's in the same room as you.
+The last segment just wait for him to summon puppets and jump on him. Can be kind of a pain since sometimes the elevation will cause you to bounce off.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476173.png"> 
 
@@ -353,6 +359,19 @@ _Chase down the Skull Kid for the first time in under 3 minutes and 40 seconds_
 _Complete the Sacred Grove puzzle in 12 moves_
 </pre></big>
 
+1. Right
+2. Down
+3. Up
+4. Up
+5. Up
+6. Left
+7. Left
+8. Down
+9. Down
+10. Down
+11. Right
+12. Up
+Big ups to [hjzdgf](https://retroachievements.org/user/hjzdgf) for posting the solution in the comments.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476148.png"> 
 
@@ -362,6 +381,10 @@ _Get a huge donation discount and then help buy out Chudley's Fine Goods
 and Fancy Trinkets Emporium_
 </pre></big>
 
+This cheevo is honestly hard to miss. It's only missable because you can pay 1000, then pay 2000's to Malo's charity fund thing.
+If you follow the questline normally and help the bridge goron you'll earn the achievement normally
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476126.png"> 
 
 <big><pre>
@@ -369,6 +392,8 @@ and Fancy Trinkets Emporium_
 _Get the key to the boar pen in the Bulblin Fortress without raising an alert_
 </pre></big>
 
+The Icon for this pops up only when you enter the fortress proper. Enter at night and use the hawkeye with your bow. Be slow and methodical check your corners and always look up at any new towers.
+You should be fine if you take your time. At the end if you hit the meat there's a heart piece.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476174.png"> 
 
@@ -378,6 +403,7 @@ _Defeat King Bulblin in the Bulblin Fortress without taking damage or using
 the Magic Armor_
 </pre></big>
 
+Honestly a really easy mini boss fight. Just jump around him and use the back slash technique. I managed to do it on first try so I have faith you can too!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476191.png"> 
 
@@ -387,6 +413,7 @@ _Defeat Death Sword, firing no more than 3 arrows and without taking damage
 or using the Magic Armor_
 </pre></big>
 
+Use the hookshot, You don't need to limit your arrows then, Pretty easy aside from that just fight the boss normally.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476193.png"> 
 
@@ -394,6 +421,9 @@ or using the Magic Armor_
 [What a Bonehead (25)](https://retroachievements.org/achievement/411947)
 _Defeat Stallord without taking damage or using the Magic Armor, or using the sword during the second form_
 </pre></big>
+
+This one will take a few attempts, Just be wary of the spinners in phase 1 (I had a few spawn on top of me which was unfortunate),
+For phase 2 when you hit him with the spinner use bomb arrows, You'll need at least 20
 
 # Act 5: Snowpeak, Temple of Time and the City in the Sky
 
@@ -405,6 +435,9 @@ _Defeat Stallord without taking damage or using the Magic Armor, or using the sw
 _Defeat Darkhammer without taking damage or using the Magic Armor and without using the Clawshot_
 </pre></big>
 
+This one was probably the hardest for me initially, You want to roll past him quickly when he approaches you, do it in two rolls, If you're too slow he just won't throw the iron ball, just dodge the throw and hit him.
+If you hug him and roll after a little bit it seems he just won't throw it as if there's some kind of timer?
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476196.png"> 
 
 <big><pre>
@@ -412,6 +445,9 @@ _Defeat Darkhammer without taking damage or using the Magic Armor and without us
 _Defeat Blizzeta without taking damage or using the Magic Armor and using the Ball and Chain no more than 13 times_
 </pre></big>
 
+This one is pretty precise. 13 is exacly the amount of hits the boss needs to be taken out. 7 for phase 1 and 6 for phase 2.
+Be careful when the boss spawns the little ice dudes and throws them at you as if they clip your foot you take damage. (Instead of blocking it if it's straight ahead). Take your time and hit the boss when she's close and be wary of the little dudes. When she slows down she's going to spawn them and immediatly charge you.
+For Phase 2 dodge the ice as per normal and after the 10th lands turn around and break one of the icycles. Now when she tries to pin you in stand move into where the missing icycle would've been and hit her with the iron ball. I found that if you're too far away you'll hit one of hte other icycles and have to reset. Whereas if you're closer you'll immediatly hit her instead of clipping something.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476322.png"> 
 
@@ -420,6 +456,8 @@ _Defeat Blizzeta without taking damage or using the Magic Armor and using the Ba
 _Chase down the Skull Kid for the second time in under 3 minutes and 50 seconds_
 </pre></big>
 
+2nd Chase is honestly easier then the 1st. Follow the lights and keep in mind he'll be hiding in tricker locations this time. (Including high up),
+During the final phase you can shoot him from the spot you land whenever he's summoning his dudes. All in all I found this one easier then the first (thanks to no bonkable ledges)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476197.png"> 
 
@@ -428,6 +466,8 @@ _Chase down the Skull Kid for the second time in under 3 minutes and 50 seconds_
 _Defeat Darknut without taking damage or using the Magic Armor, equipping the Iron Boots before the fight starts and without taking it off_
 </pre></big>
 
+This miniboss is weirdly easy? As long as you hold block he can't damage you. Just need to dodge the high swings and hit him right after. It's pretty slow but all in all pretty easy? Don't unequip the boots right after the fight though since some people lost out on the cheevo when they did that. Wait until it pops then unqeuip.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476200.png"> 
 
 <big><pre>
@@ -435,6 +475,8 @@ _Defeat Darknut without taking damage or using the Magic Armor, equipping the Ir
 _Defeat Armogohma without taking damage or using the Magic Armor and without using the Sword_
 </pre></big>
 
+The Spinner and Bow are your friends. The spinner will let you dodge the laser with ease (The tracking gets funky when you're on it, and I managed to somehow phase through it once without taking damage), The spinner will also help you clear out the baby spiders. You can use the bow or slingshot to clear out any remains and then shoot the boss down and give her a smack.
+One of the easier boss challenges which is kind of a trend in the final few dungeons since they're more about item gimmicks instead of being skill based.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476199.png"> 
 
@@ -443,6 +485,7 @@ _Defeat Armogohma without taking damage or using the Magic Armor and without usi
 _Smash the Armogohma Eye_
 </pre></big>
 
+Just wait by one of the statues and wait for the eye to get closer and give it a smack. You'll miss this cheevo if you kill the eye spider in any other way. Also don't use your sword the prior cheevo is still active.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476098.png"> 
 
@@ -451,6 +494,16 @@ _Smash the Armogohma Eye_
 _Defeat the Bulblins in the Hidden Village without being seen_
 </pre></big>
 
+Another stealth mission, much harder then the fortress. Make sure to save at the entrance and do a few scout runs!
+Rough Locations:
+2 are in the first house on the left, one on the ground floor and one up the stairs, the ground floor enemy will run out if he hears any explosions.
+4 are in the next house, 1 on the balcony up top, 1 on the ground floor, one on the inside balcony and the final on the roof.
+3 are in the final house, 2 up on the inside balcony one's looking through the window the other looking down. 1 is on the ground floor
+1 on a tower near Impaz house
+5-6 are patrolling the outside of the village (Main road, and beyond)
+3 are up on the balconies on the right side
+1 is hidden in a corner on the right side of the village (He has a pretty long sight range even during night)
+Apologies if these locations are imprecise I'm writing them purely based on memory.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476177.png"> 
 
@@ -459,6 +512,7 @@ _Defeat the Bulblins in the Hidden Village without being seen_
 _Defeat the Aeralfos in the City in the Sky without taking damage or using the Magic Armor_
 </pre></big>
 
+All in all a pretty easy boss fight. Just don't get hit and hook shot him when he has his shield up. You might have to manual aim if he's too high to L-Target.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476202.png"> 
 
@@ -467,6 +521,7 @@ _Defeat the Aeralfos in the City in the Sky without taking damage or using the M
 _Defeat Argorok without taking damage or using the Magic Armor_
 </pre></big>
 
+Bit harder then the last fight but still pretty easy. The main thing's I'd say to do is be wary of his claws during phase 1 he can hit you on the rare chance you're in the way and during phase 2 be wary of the fire attack after the 2nd hit. He'll do a 180 rotation and you can easily hookshot into the fire.
 
 # Act 6: Palace of Twilight and Hyrule Castle
 
@@ -505,6 +560,7 @@ _Defeat King Bulblin in Hyrule Castle using only the Iron Boots without taking d
 
 # Bonus Run: 3 Hearts, 1 Bottle and you
 
+These are possible on your first playthrough. I probably would not advise it if you never played the game before. But it is doable. I don't have much advice to provide here since I don't plan on doing it myself for some time.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476156.png"> 
 
