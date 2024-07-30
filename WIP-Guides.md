@@ -11,7 +11,6 @@ List of WIP Guides (Alphabetical, ordered by console)
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |Open Season|[Almost Complete](https://github.com/RetroAchievements/guides/wiki/(WIP)-Open-Season-(GBA))|[12833](https://retroachievements.org/game/12833)
-|Tweety & the Magic Gems|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Tweety-&-the-Magic-Gems)|[9051](https://retroachievements.org/game/9051)
 |\~Hack~ Pokémon Unbound|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Pokemon-Unbound-(Hack)-(Game-Boy-Advance))|[17530](https://retroachievements.org/game/17530)
 
 ### NES/Famicom
