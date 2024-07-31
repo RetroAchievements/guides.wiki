@@ -10,20 +10,26 @@ The following table contains every crossbreeding combination.
 | :------- | :------- | :----- |
 | Black Drone Beetle | Japanese Dynastid Beetle | Atlas Beetle |
 |  |  | Giant Jaw Stag Beetle |
-|  |  | Giant |
-|  |  | Giant |
-|  |  | Giant |
-|  |  | Giant |
-|  |  | Giant |
-|  |  | Giant |
-|  |  | Giant |
-|  |  | Giant |
-|  |  | Giant |
-|  |  | Giant |
-|  |  | Giant |
-|  |  | Giant |
-|  |  | Giant |
-|  |  | Giant |
-|  |  | Giant |
+|  |  | Long Horn Stag Beetle |
+|  |  | Darwins Beetle |
+|  |  | Speciosus Stag Beetle |
+|  |  | Red-Backed Jaw Stag Beetle |
+|  |  | Dual Saber Stag Beetle |
+|  |  | Dual Saber Stag Beetle |
+|  |  | Rainbow Stag Beetle |
+|  |  | Palawan Hirata Stag Beetle |
+|  |  | Burmeisteri Stag Beetle |
+|  |  | Mengata Stag Beetle |
+|  |  | Wallace's Longicorn Beetle |
+|  |  | Brown Gem Longicorn Beetle |
+|  |  | Water Longicorn Beetle |
+|  |  | Giant Mantis (Brown) |
+|  |  | Scarlet Mantis |
+|  |  | Scarlet Mantis |
+|  |  | Narrow-winged Mantis (Brown) |
+|  |  | Death Scythe Mantis |
+|  |  | Death Scythe Mantis |
+|  |  | Flower Mantis |
+|  |  | Flower Mantis |
 
 This guide is Work In Progress whenever I find time.
