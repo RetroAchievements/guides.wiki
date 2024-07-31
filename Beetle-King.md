@@ -21,5 +21,9 @@ The following table contains every crossbreeding combination.
 |  |  | Giant |
 |  |  | Giant |
 |  |  | Giant |
+|  |  | Giant |
+|  |  | Giant |
+|  |  | Giant |
+|  |  | Giant |
 
 This guide is Work In Progress whenever I find time.
