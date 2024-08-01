@@ -44,6 +44,7 @@ List of platforms with guides:
 
 ### Atari
 * [Atari 2600](Atari-2600)
+* [Atari Jaguar](Atari-Jaguar)
 
 ### Sony
 * [PlayStation](PlayStation)
