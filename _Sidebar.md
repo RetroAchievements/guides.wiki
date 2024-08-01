@@ -26,7 +26,7 @@
 
 - [2600](Atari-2600)
 - [7800](Atari-7800) (Nothing yet!)
-- [Jaguar](Atari-Jaguar) (Nothing yet!)
+- [Jaguar](Atari-Jaguar)
 - [Jaguar CD](Atari-Jaguar-CD) (Nothing yet!)
 - [Lynx](Atari-Lynx) (Nothing yet!)
 ## Sony
