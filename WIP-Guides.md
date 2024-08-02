@@ -23,11 +23,6 @@ List of WIP Guides (Alphabetical, ordered by console)
 |:--|:--|:--|
 |\~Hack~ Final Fantasy IV: Ultima|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Final-Fantasy-IV:-Ultima-(SNES))|[1072](https://retroachievements.org/game/1072)
 
-### GameCube
-|Game|Guide/Status|RA Page|
-|:--|:--|:--|
-|The Legend of Zelda: Twilight Princess (GameCube)|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-The-Legend-of-Zelda:-Twilight-Princess-(Gamecube))|[3934](https://retroachievements.org/game/3934)
-
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
