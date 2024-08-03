@@ -1,4 +1,4 @@
-This is a guide for the game [Catz: Your Virtual Petz Palz for Game Boy Color](https://retroachievements.org/game/18593).
+This is a guide for the game [Catz: Your Virtual Petz Palz (Game Boy Color)](https://retroachievements.org/game/18593).
 
 _Guide created by SporyTike._
 
