@@ -4,7 +4,7 @@ List of Guides (Alphabetical)
 | :--------------------------------------------------------- | :---------------------------------------------------------------------: | :-----------------------------------------------: |
 | Bomberman Quest                                            |             [Full](Bomberman-Quest-(Game-Boy-Color))                    |  [5108](https://retroachievements.org/game/5108)  |
 | Catz: Your Virtual Petz Palz                               |      [Partial](Catz-Your-Virtual-Petz-Palz-(Game-Boy-Color))           |  [18593](https://retroachievements.org/game/18593) |
-| Dogz: Your Virtual Petz Palz                               |      [Partial](Dogz-Your-Virtual-Petz-Palz-(Game-Boy-Color))           |  [18593](https://retroachievements.org/game/4982) |
+| Dogz: Your Virtual Petz Palz                               |      [Partial](Dogz-Your-Virtual-Petz-Palz-(Game-Boy-Color))           |  [4982](https://retroachievements.org/game/4982) |
 | Hamtaro: Ham-Hams Unite!                                   |         [Full](Hamtaro-Ham-Hams-Unite-(Game-Boy-Color))                 |  [4920](https://retroachievements.org/game/4920)  |
 | Legend of Zelda, The: Link's Awakening DX                  | [Full](The-Legend-of-Zelda,-Links-Awakening-DX-(Game-Boy-Color))        |  [5371](https://retroachievements.org/game/5371)  |
 | Legend of Zelda, The: Oracle of Ages and Oracle of Seasons | [Full](Legend-of-Zelda,-The-‐-Oracle-of-Ages-and-Oracle-of-Seasons-(GBC)) |  [710](https://retroachievements.org/game/710) & [676](https://retroachievements.org/game/676)  |
