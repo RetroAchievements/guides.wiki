@@ -41,7 +41,8 @@ This guide is written with new players in mind, so I will explain some things th
 
 This section will focus on going through the story, noting missable achievements along the way. I'll also note some miscellaneous achievements that are convenient to pick up at the same time, or that become available to be completed. Achievements will be arranged in roughly chronological order as you go through the story. I may also provide information not directly related to the achievement if it is useful in an upcoming part.
 
-* [Missable achievement 1](Link to achievement)
+**Missable achievements:**
+* [He Knows About Timed Hits!](https://retroachievements.org/achievement/446746)
 * [Missable achievement 2](Link to achievement)
 * [Missable achievement 3](Link to achievement)
 
@@ -65,13 +66,13 @@ Some tips about the Pit:
 
 [**Step 3: 100% Completion / Overworld Items**](#step-3-dummy-step-3--total-points-999)
 
-Dummy step. Remove if unnecessary.
+This section will focus on collection achievements, such as collecting all the Tattles, Recipes, Badges, and Troubles. I won't provide a location for each and every item/badge/tattle, but I'll try to provide links to guides for those as well as information on ones that may be particularly tricky to find.
 
 ***
 
 [**Step 4: Cleanup/Misc**](#step-3-dummy-step-3--total-points-999)
 
-Dummy step. Remove if unnecessary.
+Other achievements will go here, including the Pianta Parlor minigames, the Special Move challenges, and other miscellaneous things that can be done at any time.
 
 ***
 
