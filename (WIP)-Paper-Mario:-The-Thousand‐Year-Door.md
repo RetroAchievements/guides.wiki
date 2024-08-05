@@ -17,6 +17,8 @@ Paper Mario: The Thousand-Year Door is a classic turn-based RPG for the Gamecube
 
 This set, developed by LogicalFallacy and ilikepie345, contains 123 achievements, worth 1000 points and covers nearly every aspect of the game. There are achievements for progression, 100% completion (badges, recipes, tattles, troubles, collecting every item in the overworld), as well as unique (missable) challenges for every boss fight in the game. There are achievements for obscure interactions that even veteran fans may not have seen, like the secret Glitz Pit fight or destroying the fire bars in the Palace of Shadow. Overall, it is a very well-rounded set that overall isn't too challenging (with perhaps one notable exception).
 
+This guide is written with new players in mind, so I will explain some things that may be familiar already to veteran players.
+
 
 
 # 3) General Tips / Strategy
@@ -37,7 +39,7 @@ This set, developed by LogicalFallacy and ilikepie345, contains 123 achievements
 
 [**Step 1: Story**](#step-1-dummy-step--total-points-999)
 
-This section will focus on going through the story, noting missable achievements along the way. I'll also note some miscellaneous achievements that are convenient to pick up at the same time, or that become available to be completed. Achievements will be arranged in roughly chronological order as you go through the story.
+This section will focus on going through the story, noting missable achievements along the way. I'll also note some miscellaneous achievements that are convenient to pick up at the same time, or that become available to be completed. Achievements will be arranged in roughly chronological order as you go through the story. I may also provide information not directly related to the achievement if it is useful in an upcoming part.
 
 * [Missable achievement 1](Link to achievement)
 * [Missable achievement 2](Link to achievement)
@@ -47,11 +49,17 @@ This section will focus on going through the story, noting missable achievements
 
 [**Step 2: Pit of 100 Trials**](#step-2-dummy-step-2--total-points-999)
 
-You can complete the Pit of 100 Trials at any point during or after the story (even during the Prologue, using glitches). Generally speaking, the later through the story you wait to do it, the easier it will be (especially if you're going for the missable achievement).
+You can complete the Pit of 100 Trials at any point during or after the story (even during the Prologue, using glitches). Generally speaking, the later through the story you wait to do it, the easier it will be (especially if you're going for [Trials and Tribulations](https://retroachievements.org/achievement/430320)).
 
 Some tips about the Pit:
 
-* 
+* You can challenge the Pit as many times as you like, but you can only beat the final boss **ONCE.** This is why the [Trials and Tribulations](https://retroachievements.org/achievement/430320) achievement is missable.
+* Each 10 levels you go in the Pit, you get a reward chest. Several of these rewards are exclusive badges, and the level 50 reward is a key item doubling the size of your inventory. Very useful. Every reward room has a pipe to the entrance to bail out - the only other way to exit is death or victory.
+* Dying in the Pit is a full Game Over. You go back to your last save, with all your progress wasted.
+* It may be worth doing more than one partial run of the pit (in fact, it's required for 100% completion), as the rewards can be very useful outside of it. The Strange Sack on Level 50 is particularly useful, and Fire Drive (Level 20) and Zap Tap (Level 30) are decently useful as well.
+* There are two troubles involving the Pit: one to get to level 20 after Chapter 2, and one to get to Level 50 after beating the game. For that reason alone, it's probably worth saving your full run until after the game so that you don't have to go through half of it again.
+* There are many enemies that only appear in the Pit that are required for the Tattle Log. For the love of God, **MAKE SURE** that when fighting the Dark Lakitu from floors 61-69 that you tattle him **AND** the blue spiny that he throws. That one's very easy to miss.
+* The enemies on the later floors (~80-99) can be very nasty. You may not want to spend a turn Tattling them, so what you can do is just Tattle with Goombella and run away with Mario. Depending on your confidence, it might also be worth running away if you don't get a First Strike - every bit helps!
 
 ***
 
