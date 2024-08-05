@@ -57,9 +57,18 @@ This section will focus on going through the story, noting missable achievements
 * [Surprise Showdown](https://retroachievements.org/achievement/430293) - Defeat Bowser in the Glitz Pit.
 * [Scuffling Solo](https://retroachievements.org/achievement/430294) - Win a fight in the Glitz Pit after eating the Poisoned Cake.
 * [Flaunting for the Fans](https://retroachievements.org/achievement/430296) - Defeat Rawk Hawk after performing 20 Stylish moves. 
-* [ach](link)
-* [ach](link)
-* [ach](link)
+* [Winners Don't Use Drugs](https://retroachievements.org/achievement/430298) - Defeat Macho Grubba without having him buff his Fast Status more than once. 
+* [Raising the Stakes](https://retroachievements.org/achievement/430308) - Receive the maximum amount of coins from investing in Lumpy. 
+* [Let's Eat, Grandma](https://retroachievements.org/achievement/446759) - Recieve a Shooting Star as a reward for helping a single mother feed her kids. 
+* [Ouch, I Got a Boo-Boo](https://retroachievements.org/achievement/446760) - Defeat the Atomic Boo with only Mario in your party. 
+* [I Fight My Friends](https://retroachievements.org/achievement/446758) - Defeat Doopliss in Chapter 4 after defeating all your partners. 
+* [A Pirate uses his Sword](https://retroachievements.org/achievement/430303)
+* [Deadly Diary](https://retroachievements.org/achievement/446763) - Didn't anyone ever tell you not to read through other people's things? 
+* [It's Just Like a Real RPG](https://retroachievements.org/achievement/446762) - Defeat Smorg without landing any successful Action Commands. 
+* [Dunce Destroyer](https://retroachievements.org/achievement/430313) - Fail the 66th Annual Quirk Quiz and win the fight afterwards. 
+* [Non-Contractual Boss Immunity](https://retroachievements.org/achievement/446767) - Defeat Bowser or Kammy with the Showstopper special move. 
+* [And Make it Double](https://retroachievements.org/achievement/446768) - Defeat the Shadow Queen with the Double Pain badge equipped. 
+
 
 ***
 
@@ -77,11 +86,17 @@ Some tips about the Pit:
 * There are many enemies that only appear in the Pit that are required for the Tattle Log. For the love of God, **MAKE SURE** that when fighting the Dark Lakitu from floors 61-69 that you tattle him **AND** the blue spiny that he throws. That one's very easy to miss.
 * The enemies on the later floors (~80-99) can be very nasty. You may not want to spend a turn Tattling them, so what you can do is just Tattle with Goombella and run away with Mario. Depending on your confidence, it might also be worth running away if you don't get a First Strike - every bit helps!
 
+**Missable achievement:**
+* [Trials and Tribulations](https://retroachievements.org/achievement/430320) - Defeat the terror at the bottom of the Pit of 100 Trials without using Special Moves or equipping any Danger-related badges during the entire pit. 
+
 ***
 
 [**Step 3: 100% Completion / Overworld Items**](#step-3-dummy-step-3--total-points-999)
 
 This section will focus on collection achievements, such as collecting all the Tattles, Recipes, Badges, and Troubles. I won't provide a location for each and every item/badge/tattle, but I'll try to provide links to guides for those as well as information on ones that may be particularly tricky to find.
+
+**Missable achievement:**
+* [Thousand Year Old Treasures](https://retroachievements.org/achievement/446765) - Collect all items in Chapter 8 areas.
 
 ***
 
