@@ -15,28 +15,29 @@ Work in progress guide for Paper Mario: TTYD by Paradise1. Collaborators welcome
 
 Paper Mario: The Thousand-Year Door is a classic turn-based RPG for the Gamecube featuring simple yet addictive gameplay, charming visuals, and unforgettable characters and setting. The game is on the easy side as RPGs go, but the robust customization system leaves plenty of room for players to challenge themselves.
 
-This set, developed by LogicalFallacy and ilikepie345, covers nearly every aspect of the game. There are achievements for progression, 100% completion (badges, recipes, tattles, troubles, collecting every item in the overworld), as well as unique (missable) challenges for every boss fight in the game. There are achievements for obscure interactions that even veteran fans may not have seen, like the secret Glitz Pit fight or destroying the fire bars in the Palace of Shadow. Overall, it is a very well-rounded set that overall isn't too challenging (with perhaps one notable exception).
+This set, developed by LogicalFallacy and ilikepie345, contains 123 achievements, worth 1000 points and covers nearly every aspect of the game. There are achievements for progression, 100% completion (badges, recipes, tattles, troubles, collecting every item in the overworld), as well as unique (missable) challenges for every boss fight in the game. There are achievements for obscure interactions that even veteran fans may not have seen, like the secret Glitz Pit fight or destroying the fire bars in the Palace of Shadow. Overall, it is a very well-rounded set that overall isn't too challenging (with perhaps one notable exception).
 
-Before we begin, here are a few general tips:
 
-* It might be worth playing the European release instead of the USA release. The European release is able to switch between 50hz and 60Hz, and the 50Hz setting makes an achievement that requires several frame perfect inputs in a row just that much easier, and the ability to switch to 60hz means there are no drawbacks in other areas of the game.
+
+# 3) General Tips / Strategy
+
+* It might be worth playing the European release instead of the USA release. The European release is able to switch between 50hz and 60Hz, and the 50Hz setting makes [an achievement](https://retroachievements.org/achievement/430336) that requires several frame perfect inputs in a row just that much easier, and the ability to switch to 60hz means there are no drawbacks in other areas of the game.
 * Coin management is ultimately not a problem by the end game, as you will likely have more coins than you know what to do with. However, in order to avoid missing achievements, you will need to have 300 coins before finishing the intro to Chapter 4, and 180 coins before finishing the intro to Chapter 5. So don't go on too much of a spending spree during the early game.
-* If you don't know what stat to choose when leveling up, BP is usually a good option. Throughout the game, you will find several "HP plus" and "FP Plus" badges which add 5 HP and FP at the cost of 3 BP, meaning a BP level up is equivalent to leveling HP or FP but with added flexibility. That being said, it may be worth leveling HP with your first level in order to make some early-game achievements easier, and leveling FP not long after, as 5 FP is pretty pitiful.
+* If you don't know what stat to choose when leveling up, BP is usually a good option. Throughout the game, you will find several "HP plus" and "FP Plus" badges which add 5 HP and FP at the cost of 3 BP, meaning a BP level up is equivalent to leveling HP or FP but with added flexibility. That being said, it may be worth leveling HP with your first level in order to make some early-game achievements easier, and leveling FP not long after, as 5 FP is pretty pitiful. And don't worry about ruining your stats, as you can respec with Chet Rippo (surely a trustworthy guy) in the Rogueport Sewers after Chapter 5.
 * Ms. Mowz is often considered the worst partner in the game. Combat-wise, that might well be true, but her overworld ability is insanely valuable for completing the "collect all items' achievements. Once you get her, using her ability as often as you can will save a lot of backtracking in the long run. The ability works like this: when you press X, she will sniff, and then if there's an item anywhere on the screen, she will tell you. She will also point either left or right, and this will tell you what direction the item is in. This will help you pinpoint the location of the item on one axis. If you don't find it at the point where she switches between left and right, the item may be further back on the screen, or it may be up/down. When near an item, Ms. Mowz will start sniffing on her own, and when X is pressed she will do a flip and say the item is close by.
-* [Mario Wiki](https://www.mariowiki.com/) is a very useful resource for this run. They have detailed enemy data, recipe data and, most importantly, detailed data on items and hidden items in each area.
+* Make sure to save before bosses. Most bosses in this set have an extra challenge as a missable achievement
+* [Mario Wiki](https://www.mariowiki.com/) is a very useful resource for this run. They have detailed enemy data, badge data and, most importantly, detailed data on items and hidden items in each area.
 * [This checklist](https://docs.google.com/spreadsheets/d/1xIBSqebqr8FeI9BdnVj_nQkNBOCFC09ivJfd06O4a8A/edit?gid=436387290#gid=436387290) is very useful for keeping track of recipes and what you need to make them. The other tabs may be useful too. When making a copy, make sure you change the folder to your own drive, otherwise it will say you don't have permission.
+* If you haven't played this game before, I won't get too far into the nitty-gritty of strategy, but I will give a few pointers if you're completely lost. A good basic strategy is to buff attack (After Chapter 3, Power Lift is a good way) and then use Power Bounce and/or Goombella's Multibonk to inflict massive damage. This will get you through most, if not all, boss encounters in the game.
+* As for badges, the beauty of the system is that it is so customizable and you can change things on the fly, so you can tailor your build for specific fights, or go with a general set that does well against everything. I personally like to go with a jump build, including Jumpman, Power Bounce, Multibounce, Power Jump, Spike Shield, and various attack-boosting badges. For jumps, any attack bonus is applied to each individual hit of the jump, meaning you typically get twice the bang for your BP (and meaning that Power Bounce is absolutely bonkers). Finally the Quick Change badge available from Dazzle has a steep 7 BP cost, but it is (in my opinion) absolutely worth it. Being able to switch partners without using a turn opens up so many options, like being able to put away an injured partner or bringing out a partner who does well against specific enemies. Of course, this is all my personal opinion - there are infinite viable builds, so feel free to experiment and figure out what works for you.
+* As this is a beloved game, there are many resources out there to learn about more advanced builds (such as the iconic "Peril Strats"). You can get through this set without doing anything too crazy, but it might be worth taking a look if you're interested.
+* The missable boss challenges may have different ideal (or required) badge setups or strategies. In that case, I will comment on it in the achievement guide.
 
-# 3) Walkthrough
+# 4) Walkthrough
 
-[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 1: Story**](#step-1-dummy-step--total-points-999)
 
-Here you can give a detailed explanation about every step, such as what the achievements are about, if there are any missables in this step, general tips to make sure every achievement is gotten in one run etc.
-
-To make this header link to the section with these achievements, go to where the step is and hover over the header. A link icon should be visible on the left of the header, which you can right-click + copy and then paste where #step-1-dummy-step--total-points-999 currently is. Remove everything of the link before "step".
-
-You can create as many steps as you desire. Recommended is to have one step dedicated to unmissable story achievements, while the others cover game-specific steps (like no-damage bosses, item collection etc.)
-
-If the step has missables, be sure to make a bulletpoint list like below to inform the reader right away.
+This section will focus on going through the story, noting missable achievements along the way. I'll also note some miscellaneous achievements that are convenient to pick up at the same time, or that become available to be completed. Achievements will be arranged in roughly chronological order as you go through the story.
 
 * [Missable achievement 1](Link to achievement)
 * [Missable achievement 2](Link to achievement)
@@ -44,19 +45,25 @@ If the step has missables, be sure to make a bulletpoint list like below to info
 
 ***
 
-[**Step 2: Dummy Step 2**](#step-2-dummy-step-2--total-points-999)
+[**Step 2: Pit of 100 Trials**](#step-2-dummy-step-2--total-points-999)
+
+You can complete the Pit of 100 Trials at any point during or after the story (even during the Prologue, using glitches). Generally speaking, the later through the story you wait to do it, the easier it will be (especially if you're going for the missable achievement).
+
+Some tips about the Pit:
+
+* 
+
+***
+
+[**Step 3: 100% Completion / Overworld Items**](#step-3-dummy-step-3--total-points-999)
 
 Dummy step. Remove if unnecessary.
 
 ***
 
-[**Step 3: Dummy Step 3**](#step-3-dummy-step-3--total-points-999)
+[**Step 4: Cleanup/Misc**](#step-3-dummy-step-3--total-points-999)
 
 Dummy step. Remove if unnecessary.
-
-# 4) Dummy Section (conclusion/tips and tricks)
-
-Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
 
 ***
 
