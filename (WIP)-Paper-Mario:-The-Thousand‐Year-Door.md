@@ -1,4 +1,4 @@
-Work in progress guide for Paper Mario: TTYD by Paradise1. Collaborators welcome!
+Work in progress guide for Paper Mario: TTYD by Paradise1. Collaborators are welcome!
 
 # 1) Synopsis
 
@@ -25,14 +25,13 @@ This guide is written with new players in mind, so I will explain some things th
 
 * It might be worth playing the European release instead of the USA release. The European release is able to switch between 50hz and 60Hz, and the 50Hz setting makes [an achievement](https://retroachievements.org/achievement/430336) that requires several frame perfect inputs in a row just that much easier, and the ability to switch to 60hz means there are no drawbacks in other areas of the game.
 * Coin management is ultimately not a problem by the end game, as you will likely have more coins than you know what to do with. However, in order to avoid missing achievements, you will need to have 300 coins before finishing the intro to Chapter 4, and 180 coins before finishing the intro to Chapter 5. So don't go on too much of a spending spree during the early game.
-* If you don't know what stat to choose when leveling up, BP is usually a good option. Throughout the game, you will find several "HP plus" and "FP Plus" badges which add 5 HP and FP at the cost of 3 BP, meaning a BP level up is equivalent to leveling HP or FP but with added flexibility. That being said, it may be worth leveling HP with your first level in order to make some early-game achievements easier, and leveling FP not long after, as 5 FP is pretty pitiful. And don't worry about ruining your stats, as you can respec with Chet Rippo (surely a trustworthy guy) in the Rogueport Sewers after Chapter 5.
-* Ms. Mowz is often considered the worst partner in the game. Combat-wise, that might well be true, but her overworld ability is insanely valuable for completing the "collect all items' achievements. Once you get her, using her ability as often as you can will save a lot of backtracking in the long run. The ability works like this: when you press X, she will sniff, and then if there's an item anywhere on the screen, she will tell you. She will also point either left or right, and this will tell you what direction the item is in. This will help you pinpoint the location of the item on one axis. If you don't find it at the point where she switches between left and right, the item may be further back on the screen, or it may be up/down. When near an item, Ms. Mowz will start sniffing on her own, and when X is pressed she will do a flip and say the item is close by.
+* If you don't know what stat to choose when leveling up, BP is usually a good option. Throughout the game, you will find several "HP plus" and "FP Plus" badges which add 5 HP and FP at the cost of 3 BP, meaning a BP level up is equivalent to leveling HP or FP but with added flexibility. That being said, it may be worth leveling HP in the beginning in order to make some early-game achievements easier, and leveling FP not long after, as 5 FP is pretty pitiful. And don't worry about ruining your stats, as you can respec with Chet Rippo (surely a trustworthy guy) in the Rogueport Sewers after Chapter 5.
+* Ms. Mowz is often considered the worst partner in the game. Combat-wise, that might well be true, but her overworld ability is insanely valuable for completing the "collect all items' achievements. Once you get her, using her ability as often as you can will save a lot of backtracking in the long run. The ability works like this: when you press X, she will sniff, and then if there's an item anywhere on the screen, she will tell you. She will also point either left or right, and this will tell you what direction the item is in. This will help you pinpoint the location of the item on one axis. If you don't find it at the point where she switches between left and right, the item may be further back on the screen, or it may be up/down. When near an item, Ms. Mowz will start sniffing on her own, and when X is pressed she will do a flip and say the item is close by. Finally, if there are any items (coins, hearts, flowers) from an enemy battle, Mowz will count that as an item, so either collect them or wait for them to despawn.
 * Make sure to save before bosses. Most bosses in this set have an extra challenge as a missable achievement
 * [Mario Wiki](https://www.mariowiki.com/) is a very useful resource for this run. They have detailed enemy data, badge data and, most importantly, detailed data on items and hidden items in each area.
 * [This checklist](https://docs.google.com/spreadsheets/d/1xIBSqebqr8FeI9BdnVj_nQkNBOCFC09ivJfd06O4a8A/edit?gid=436387290#gid=436387290) is very useful for keeping track of recipes and what you need to make them. The other tabs may be useful too. When making a copy, make sure you change the folder to your own drive, otherwise it will say you don't have permission.
 * If you haven't played this game before, I won't get too far into the nitty-gritty of strategy, but I will give a few pointers if you're completely lost. A good basic strategy is to buff attack (After Chapter 3, Power Lift is a good way) and then use Power Bounce and/or Goombella's Multibonk to inflict massive damage. This will get you through most, if not all, boss encounters in the game.
 * As for badges, the beauty of the system is that it is so customizable and you can change things on the fly, so you can tailor your build for specific fights, or go with a general set that does well against everything. I personally like to go with a jump build, including Jumpman, Power Bounce, Multibounce, Power Jump, Spike Shield, and various attack-boosting badges. For jumps, any attack bonus is applied to each individual hit of the jump, meaning you typically get twice the bang for your BP (and meaning that Power Bounce is absolutely bonkers). Finally the Quick Change badge available from Dazzle has a steep 7 BP cost, but it is (in my opinion) absolutely worth it. Being able to switch partners without using a turn opens up so many options, like being able to put away an injured partner or bringing out a partner who does well against specific enemies. Of course, this is all my personal opinion - there are infinite viable builds, so feel free to experiment and figure out what works for you.
-* As this is a beloved game, there are many resources out there to learn about more advanced builds (such as the iconic "Peril Strats"). You can get through this set without doing anything too crazy, but it might be worth taking a look if you're interested.
 * The missable boss challenges may have different ideal (or required) badge setups or strategies. In that case, I will comment on it in the achievement guide.
 
 # 4) Walkthrough
@@ -53,7 +52,7 @@ This section will focus on going through the story, noting missable achievements
 * [In Numbers, We Are Strong](https://retroachievements.org/achievement/446756) - Reach Magnus von Grapple in The Great Tree with all your punies by your side. 
 * [Magnus von Grapple's Got Hands](https://retroachievements.org/achievement/446755) - Defeat Magnus von Grapple without destroying his hands while they're on the field. 
 * [I Guess He's Part Dragon?](https://retroachievements.org/achievement/446757) - Collect all 12 coins in World 1-1. 
-* [Suck Around and Find Out](https://retroachievements.org/achievement/430299)
+* [Suck Around and Find Out](https://retroachievements.org/achievement/430299) - Win a match against the Wings of Night team in the Glitz Pit. 
 * [Surprise Showdown](https://retroachievements.org/achievement/430293) - Defeat Bowser in the Glitz Pit.
 * [Scuffling Solo](https://retroachievements.org/achievement/430294) - Win a fight in the Glitz Pit after eating the Poisoned Cake.
 * [Flaunting for the Fans](https://retroachievements.org/achievement/430296) - Defeat Rawk Hawk after performing 20 Stylish moves. 
@@ -62,7 +61,7 @@ This section will focus on going through the story, noting missable achievements
 * [Let's Eat, Grandma](https://retroachievements.org/achievement/446759) - Recieve a Shooting Star as a reward for helping a single mother feed her kids. 
 * [Ouch, I Got a Boo-Boo](https://retroachievements.org/achievement/446760) - Defeat the Atomic Boo with only Mario in your party. 
 * [I Fight My Friends](https://retroachievements.org/achievement/446758) - Defeat Doopliss in Chapter 4 after defeating all your partners. 
-* [A Pirate uses his Sword](https://retroachievements.org/achievement/430303)
+* [A Pirate uses his Sword](https://retroachievements.org/achievement/430303) - Defeat Cortez with the Hammerman badge equipped and while only using Bobbery the entire fight. 
 * [Deadly Diary](https://retroachievements.org/achievement/446763) - Didn't anyone ever tell you not to read through other people's things? 
 * [It's Just Like a Real RPG](https://retroachievements.org/achievement/446762) - Defeat Smorg without landing any successful Action Commands. 
 * [Dunce Destroyer](https://retroachievements.org/achievement/430313) - Fail the 66th Annual Quirk Quiz and win the fight afterwards. 
@@ -85,6 +84,7 @@ Some tips about the Pit:
 * There are two troubles involving the Pit: one to get to level 20 after Chapter 2, and one to get to Level 50 after beating the game. For that reason alone, it's probably worth saving your full run until after the game so that you don't have to go through half of it again.
 * There are many enemies that only appear in the Pit that are required for the Tattle Log. For the love of God, **MAKE SURE** that when fighting the Dark Lakitu from floors 61-69 that you tattle him **AND** the blue spiny that he throws. That one's very easy to miss.
 * The enemies on the later floors (~80-99) can be very nasty. You may not want to spend a turn Tattling them, so what you can do is just Tattle with Goombella and run away with Mario. Depending on your confidence, it might also be worth running away if you don't get a First Strike - every bit helps!
+* Every so often you may find a small guy called the Mover who will move you down 2 floors for 10 coins or 5 floors for 30. This is almost always worth it, especially on the later floors. Just make sure you don't skip past a reward you haven't obtained, or the target of a trouble (floors 18 and 50).
 
 **Missable achievement:**
 * [Trials and Tribulations](https://retroachievements.org/achievement/430320) - Defeat the terror at the bottom of the Pit of 100 Trials without using Special Moves or equipping any Danger-related badges during the entire pit. 
@@ -94,6 +94,14 @@ Some tips about the Pit:
 [**Step 3: 100% Completion / Overworld Items**](#step-3-dummy-step-3--total-points-999)
 
 This section will focus on collection achievements, such as collecting all the Tattles, Recipes, Badges, and Troubles. I won't provide a location for each and every item/badge/tattle, but I'll try to provide links to guides for those as well as information on ones that may be particularly tricky to find.
+
+Notes:
+* Tattles are thankfully not missable. Any Tattles of one-time enemies that you miss will be found in Professor Frankly's garbage can.
+* Generally try to get as many items as you can on your first run through, but don't sweat it if you miss some. All necessary areas can be revisited after the game if you need to (with one exception in Chapter 8). What's more, some items can't be collected without certain partners or abilities, so you can't finish some chapters' achievements on your first run anyways.
+* Some items can be found by hitting trees with your hammer or searching bushes. Others can be found by hitting blocks (red blocks are Badges) or hidden blocks.
+* Star Pieces count as items, as do badges and Shine Sprites (I'm pretty sure). Coins from trees, bushes, and blocks, hidden or visible, also count as items. Ms. Mowz will be drawn to all of these items for you.
+* An item doesn't count as "picked up" until it enters your inventory. If you don't have room, you can throw the new item away, but it won't count for the achievement. Thankfully, it will respawn in the same spot until it enters your inventory (but once it does, it will no longer respawn even if you throw it away again).
+* When running around to get ingredients or finish Troubles, the Bump Attack badge (Floor 80 of the Pit) is very useful.
 
 **Missable achievement:**
 * [Thousand Year Old Treasures](https://retroachievements.org/achievement/446765) - Collect all items in Chapter 8 areas.
@@ -106,11 +114,302 @@ Other achievements will go here, including the Pianta Parlor minigames, the Spec
 
 ***
 
-## Step 1: Dummy Step | **Total points: 999**
+## Step 1: Story | **Total points: 999**
 
-Here is where you list the achievements and a guide for each. If multiple achievements are similar to each other and don't need a separate guide, feel free to put multiple achievement blocks below each other with a description after the final one.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505830.png">
 
-For achievement blocks, please copy the one you prefer from [this page](https://github.com/RetroAchievements/guides/wiki/Achievement-Code-Blocks), or use this [generator](https://raguides-template-generator.vercel.app/) to convert all achievements of a set.
+<big><pre>
+[Go Goombas! (1)](https://retroachievements.org/achievement/446713)
+_Rescue Goombella from the X-Nauts._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505892.png">
+
+<big><pre>
+[He Knows About Timed Hits! (3)](https://retroachievements.org/achievement/446746)
+_Defeat Crump in only 2 attacks._
+</pre></big>
+
+To defeat him in only 2 attacks, you will need to successfully hit both of the Action Commands. For new players, the Hammer is probably easier - hold the stick left until the big circle lights up. That will get you to 4 out of 5 damage. The last point of damage comes from a Superguard. To execute the Superguard, press B just as Crump hits you - the timing is pretty tight. If you miss it and you've already done 2 attacks, you can choose Defend under the Tactics menu to try again (the achievement is 2 attacks, not 2 turns).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505893.png">
+
+<big><pre>
+[Reverse Robbing (3)](https://retroachievements.org/achievement/430330)
+_Find the Bandit that stole your coins and get them back._
+</pre></big>
+
+As you enter East Rogueport, a Bandit will come and jack half of your coins. To find him, go back to the main plaza and into the graffiti-covered alley in the back. Once the camera pans around, go left and into a door. You should see the Bandit living in filth - simply talk to him to get your coins back.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505831.png">
+
+<big><pre>
+[Just Plane Cursed (3)](https://retroachievements.org/achievement/446714)
+_Recieve the awful, horrible curse of being able to transform into a paper airplane._
+</pre></big>
+
+Story-related, cannot be missed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505832.png">
+
+<big><pre>
+[You're Just a Spear Carrier (3)](https://retroachievements.org/achievement/446750)
+_Defeat Gus in Rogueport._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505833.png">
+
+<big><pre>
+[An Early Bird (5)](https://retroachievements.org/achievement/446748)
+_Defeat Gus before beating the Blooper._
+</pre></big>
+
+Gus is the spear-carrying bird guarding a door in East Rogueport. He has 20 HP and 3 attack, which is quite a bit for this point in the game. To defeat him, switch Goombella to the front (press Y) and have her Defend (She can't attack him anyway due to the spear). Gus' spear charge will only hit the player in front, and Goombella will be able to take up to 5 hits while defending (10 if you guard at the right time by pressing A). With Mario, whale away with Power Smash and regular hammers, and use Sweet Treat if needed. If you're really having trouble, you can give Goombella some Fire Flowers for extra damage (just save some for Blooper).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505834.png">
+
+<big><pre>
+[Bloop Bloop! (5)](https://retroachievements.org/achievement/446715)
+_Defeat the Blooper in Rogueport Sewers._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505835.png">
+
+<big><pre>
+[Two for One Sushi Special (5)](https://retroachievements.org/achievement/446747)
+_Defeat the Blooper in Rogueport Sewers while defeating his tentacles at the same time every time._
+</pre></big>
+
+To defeat his tentacles at the same time, use Fire Flowers (sold in the Rogueport square store). These will target all enemies, causing Blooper to fall to the ground. Whale away with Power Smash, and he should be done, but bring a second Flower just in case.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505894.png">
+
+<big><pre>
+[Brawns over Brains (5)](https://retroachievements.org/achievement/430290)
+_Fail the 65th Super Fun Quirk Quiz and win the fight afterwards._
+</pre></big>
+
+Bring an extra POW block (or 2) from Petalburg for this one. Failing this event will summon 4 Clefts. These guys have 2 Defense, so at this point the only way to damage them is items, Power Smash, and Superguards. A POW block will make short work of them.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505895.png">
+
+<big><pre>
+[Guarding for Gold (5)](https://retroachievements.org/achievement/430285)
+_Defeat the Gold Fuzzy in the Petalburg Sewers without sustaining 3 or more HP worth of damage._
+</pre></big>
+
+The good news is that the Gold Fuzzy only has 10 HP, so he'll go down in 2 turns if you use Power Smash with Mario and Headbonk with Goombella. The bad news is that he summons a Fuzzy Horde after taking some damage. In order to get through with 2 damage or less, you'll have to guard against most of the attacks by pressing A. The Fuzzy Horde will attack 5 times at full health, and the Gold Fuzzy himself will also attack. Thankfully, both of them just try and bonk you instead of doing the normal Fuzzy attack with the weird timing, so it shouldn't be tooo hard to guard against them. I would recommend focusing on the Gold Fuzzy and skipping the Tattles in order to end the fight quickly (the Horde will disperse when the Gold Fuzzy dies). 
+
+One final thing - if you hadn't noticed already, sometimes when you attack, it will bring parts of the stage crashing down on you. This is very common when using Power Smash, so make sure you guard against that too. If you look closely, you can see the background wobbling after the attack, letting you know it's going to fall.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505836.png">
+
+<big><pre>
+[Sensitive Shell (5)](https://retroachievements.org/achievement/430286)
+_Have Koops join the party!_
+</pre></big>
+
+Story-related, cannot be missed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505837.png">
+
+<big><pre>
+[Dance of the Deceased (5)](https://retroachievements.org/achievement/430288)
+_Defeat the Red Bones in Hooktail Castle._
+</pre></big>
+
+Use Koops' Power Shell to clear out all the Dull Bones, or else you may get overwhelmed by their attacks.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505838.png">
+
+<big><pre>
+[Flat-Out Cursed (3)](https://retroachievements.org/achievement/430289)
+_Receive the no-good, horrendous curse of being able to turn into Paper._
+</pre></big>
+
+Story-related, cannot be missed. 
+
+While exploring the castle, you will likely find the Attack FX R badge. Equipping it will make the Hooktail fight a lot easier (the game _very_ subtly hints at this). Anyways, make sure you DON"T equip it, because you need to beat Hooktail without it for an achievement.
+
+Also, make sure you grab the Life Shroom you can see while riding a block up. Once you get to the top, just drop off the bridge in the top left corner and use the paper mode to go through the gate. Was I the only kid who tried this part over and over thinking you had to do a Koops trickshot to get it?
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505839.png">
+
+<big><pre>
+[The Belly of the Beast (5)](https://retroachievements.org/achievement/430281)
+_Defeat Hooktail in her castle and obtain the Diamond Star._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505840.png">
+
+<big><pre>
+[Muted Massacre (10)](https://retroachievements.org/achievement/430282)
+_Defeat Hooktail without utilizing the sound of a cricket._
+</pre></big>
+
+In order to get the Muted Massacre achievement, you have to beat Hooktail **WITHOUT** equipping the Attack FX R badge. This can be a little tough, depending on how much you've leveled HP. Hooktail has three attacks that deal 4-5 damage: a stomp that's pretty slow and decently easy to guard, a bite that comes out fast and is hard to guard, and fire breath that targets both party members and pierces defense. What's more, she has 1 defense, meaning that Power Bounce will be useless (unless you buy a Power Plus from Dazzle, which is theoretically possible if you get every star piece available), as will Goombella. I would recommend equipping at least HP Plus, Power Smash, and Close Call (might as well), and bringing a couple items for your partner to use (the burn damage from Fire Flowers will help). 
+
+Have Mario use Power Smash, and have Koops use items or Shell Toss. Switch positions as necessary. Have Mario use Sweet Treat sooner rather than later, as once Hooktail reaches 0 HP she will eat the audience and you will no longer gain Star Power. With the 4 Stylish opportunities from Power Smash, you should hopefully be able to use it twice throughout the fight. All this combined with the Life Shroom you hopefully picked up earlier should make this fight winnable.
+
+If you're really having trouble, you could make your way back to Rogueport and stock up on items, and even upgrade one of your partners if you got all of the Shine Sprites available. That probably shouldn't be necessary, though.
+
+If you end up using the Life Shroom, it might be worth reloading your save to beat Hooktail with the badge to save it for later. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505841.png">
+
+<big><pre>
+[She'll Blow You Away (5)](https://retroachievements.org/achievement/446716)
+_Have Madame Flurrie join the party!_
+</pre></big>
+
+Story-related, can't be missed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505896.png">
+
+<big><pre>
+[A Super Upgrade Is Afoot (5)](https://retroachievements.org/achievement/446717)
+_Obtain the Super Boots._
+</pre></big>
+
+Story-related, can't be missed. This upgrade allows you to begin collecting Star Pieces from panels in the ground.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505842.png">
+
+<big><pre>
+[What's the Rabble, Jabble? (2)](https://retroachievements.org/achievement/446752)
+_Recruit Jabble into your ranks._
+</pre></big>
+
+Jabble is found in the Secret Shop inside the Great Tree. You can find the Secret Shop in the room with the zig-zag path and the Piders by dropping to the floor, going all the way to the left and blowing away a paper with Flurrie. Jabble is found inside the shop all the way to the left, hiding behind a few logs. If you bully him, he won't join you, but you can revisit the room to make him come back.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505897.png">
+
+<big><pre>
+[In Numbers, We Are Strong (3)](https://retroachievements.org/achievement/446756)
+_Reach Magnus von Grapple in The Great Tree with all your punies by your side._
+</pre></big>
+
+It's not very difficult, the time limit is very lenient. Basically, just keep going upward whenever the opportunity presents itself, and keep an eye on your Puni count to make sure you don't lose any. Watch out for the bubble room, though - if you're going to lose one, it's probably going to be there.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505843.png">
+
+<big><pre>
+[Not So Puny Anymore (5)](https://retroachievements.org/achievement/446718)
+_Defeat Magnus von Grapple in the Great Tree and obtain the Emerald Star._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505844.png">
+
+<big><pre>
+[Magnus von Grapple's Got Hands (5)](https://retroachievements.org/achievement/446755)
+_Defeat Magnus von Grapple without destroying his hands while they're on the field._
+</pre></big>
+
+Not too bad. Magnus' hands do 4 damage each and attack every turn if not destroyed, but you shouldn't have to take too many attacks from them if you kill him quickly enough. Just make sure you don't kill them accidentally with something like Earth Tremor or an item. It might be worth bringing a Life Shroom from either Chapter 1 or the shop in West Rogueport, though do note you can't exit the tree once the timer starts counting down.
+
+Power Bounce is a good option here, especially if you picked up a Power Punch in the tree. If you didn't know already, Power Bounce is arbitrarily capped on most bosses - even if you successfully pull off the action command, it will stop your chain (presumably so you can't just blast through bosses too fast).
+
+If you haven't got the hang of Power Bounce, going with Power Smash is decent too.
+
+Magnus is also susceptible to Soft (90% chance of success), so if you have Soft Stomp, you could use that at the beginning of the fight to help out.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505898.png">
+
+<big><pre>
+[I Guess He's Part Dragon? (3)](https://retroachievements.org/achievement/446757)
+_Collect all 12 coins in World 1-1._
+</pre></big>
+
+Wow, this one's pretty creative. This takes place during the Bowser intermission after Chapter 2. If you make your way through the level normally, you will probably collect only 10 coins. Where do the other 2 coins come from? The answer is that you have to intentionally take damage, and the other two coins will be located in hidden blocks placed to make it possible to complete the level when small.
+
+Note that if you die, the coin counter will stay, but your achievement progress will be reset. You must collect all 12 coins in one life.
+
+(Thanks to EazyMatt and SirBunting in the comments)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505899.png">
+
+<big><pre>
+[Suck Around and Find Out (10)](https://retroachievements.org/achievement/430299)
+_Win a match against the Wings of Night team in the Glitz Pit._
+</pre></big>
+
+After King K disappears, his team will be replaced by the Wings of Night. You can tell because Sir Swoop the bat will be in the Minor League locker room. In order to fight them, you will have to derank all the way to the bottom. As EazyMatt notes in the comments, the easiest way to do that is to just run away from battle over and over again. The Wings of Night will leave after Chapter 3, so you have to do it before the chapter ends.
+
+Leviathan01 has another tip: save before you start deranking and then reload the save once you get the achievement. This will save you from having to rank back up, and you don't get anything special for defeating the Wings of night anyway, so nothing is lost.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505845.png">
+
+<big><pre>
+[Colorful Companion (5)](https://retroachievements.org/achievement/430287)
+_Have Yoshi join the party!_
+</pre></big>
+
+Story-related, cannot be missed. Once you rank up to the Major Leagues, look in the top left corner of the locker room for an Ice Storm. This item isn't missable, but it is a pain to get if you miss it the first time.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505900.png">
+
+<big><pre>
+[Super Smasher (5)](https://retroachievements.org/achievement/430291)
+_Obtain the Super Hammer._
+</pre></big>
+
+Story-related, cannot be missed. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505846.png">
+
+<big><pre>
+[Surprise Showdown (5)](https://retroachievements.org/achievement/430293)
+_Defeat Bowser in the Glitz Pit._
+</pre></big>
+
+Bowser will ambush you after you defeat the 5th-place team, so make sure you pay attention to your ranking and save beforehand. Usually that's the Magikoopa team, but apparently it might be possible for other teams to be in that spot too. Anyway, in this appearance Bowser is pretty weak. You shouldn't have too much trouble defeating him unless you're really beat from the fight beforehand. It's probably a good idea to save before, just in case.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505901.png">
+
+<big><pre>
+[Scuffling Solo (5)](https://retroachievements.org/achievement/430294)
+_Win a fight in the Glitz Pit after eating the Poisoned Cake._
+</pre></big>
+
+The Poisoned Cake will appear before the 2nd place fight against Chomp Country. Save before attempting the battle, and bring attack items if you have them. Eating the cake will cause Mario to fight without his partners (apparently all 4 of them had a bite?). The Chomps have 3 Defense and 6 Health, meaning a perfect Earth Tremor will take them out. If you can't use special moves, using attack items and Power Smash is your best bet. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505847.png">
+
+<big><pre>
+[An Unsurprising Upset (5)](https://retroachievements.org/achievement/430295)
+_Defeat Rawk Hawk and become the new champion._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505848.png">
+
+<big><pre>
+[Flaunting for the Fans (10)](https://retroachievements.org/achievement/430296)
+_Defeat Rawk Hawk after performing 20 Stylish moves._
+</pre></big>
+
+You only need to see the Stylish! text 20 times, you don't actually need to do 20 individual moves. Power Smash has 4 Stylish prompts that are pretty easy to hit, and Koops' Shell Toss has 2 (Rawk Hawk can flip Koops over, though, so be careful). If you need to get more without damaging him, you can Tattle with Goombella repeatedly.
+
+In terms of the fight itself, it's not too bad. He's 85% weak to Tiny, so Shrink stomp might be helpful - he can dish out some damage when his health gets low. When he goes on the ceiling, you can hit him with attack items, Quake Hammer, or Flurrie's Body Slam. Ultimately, he shouldn't give you too much trouble (In fact, you might have trouble not killing him TOO quickly).
+
+Flaunting for the Fans is marked as missable, although you can rematch Rawk Hawk after Chapter 3. Just to be safe, I would recommend getting it the first time around, just in case something in the achievement logic prevents you from getting it in the rematch.
+
+(Credit to gotenks and 14ausher in the comments for parallel thinking)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505849.png">
+
+<big><pre>
+[What happens in the Pit Stays in the Pit (5)](https://retroachievements.org/achievement/430297)
+_Defeat Macho Grubba in the Glitz Pit and obtain the Gold Star._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505850.png">
+
+<big><pre>
+[Winners Don't Use Drugs (10)](https://retroachievements.org/achievement/430298)
+_Defeat Macho Grubba without having him buff his Fast Status more than once._
+</pre></big>
+
+Grubba will use his Fast buff on the first turn and then buff himself and attack for three more turns, before using the fast buff again on the fifth turn. Essentially, then, what we have to do is defeat him within the first five turns. The easiest way to do this is to combine the badge Mega Rush P (found in Petalburg) and Quick Change (bought from Dazzle). Equip these badges, then bring Yoshi to 1 HP. There are several ways to do this - either just let some Goombas hit him, or let him faint and pick up a single heart, or use the Point Swap item when you have 1 FP. With this, Yoshi will do 6+5+4+3 = 18 (!) damage every time he attacks with Ground Pound (20 if upgraded). And with Quick change, it's super easy to keep him alive - just switch him in, have him attack **FIRST** and then have Mario switch him back out before attacking. Mario can pretty much do whatever he wants, but it might be worth it to try a Soft Stomp. Soft doesn't lower enemies' defense below 0, but it will cancel out Grubba's defense buff if he puts it up. Grubba is 90% susceptible to soft, so it is very likely to work.
 
 ## Step 2: Dummy Step 2 | **Total points: 999**
 
