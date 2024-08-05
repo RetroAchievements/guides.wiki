@@ -42,9 +42,24 @@ This guide is written with new players in mind, so I will explain some things th
 This section will focus on going through the story, noting missable achievements along the way. I'll also note some miscellaneous achievements that are convenient to pick up at the same time, or that become available to be completed. Achievements will be arranged in roughly chronological order as you go through the story. I may also provide information not directly related to the achievement if it is useful in an upcoming part.
 
 **Missable achievements:**
-* [He Knows About Timed Hits!](https://retroachievements.org/achievement/446746)
-* [Missable achievement 2](Link to achievement)
-* [Missable achievement 3](Link to achievement)
+* [He Knows About Timed Hits!](https://retroachievements.org/achievement/446746) - Defeat Crump in only 2 attacks.
+* [Reverse Robbing](https://retroachievements.org/achievement/430330) - Find the Bandit that stole your coins and get them back.
+* [An Early Bird](https://retroachievements.org/achievement/446748t) - Defeat Gus before beating the Blooper.
+* [Two for One Sushi Special](https://retroachievements.org/achievement/446747) - Defeat the Blooper in Rogueport Sewers while defeating his tentacles at the same time every time. 
+* [Brawns over Brain](https://retroachievements.org/achievement/430290) - Fail the 65th Super Fun Quirk Quiz and win the fight afterwards. 
+* [Guarding for Gold](https://retroachievements.org/achievement/430285) - Defeat the Gold Fuzzy in the Petalburg Sewers without sustaining 3 or more HP worth of damage.
+* [Muted Massacre](https://retroachievements.org/achievement/430282) - Defeat Hooktail without utilizing the sound of a cricket. 
+* [What's the Rabble, Jabble?](https://retroachievements.org/achievement/446752) - Recruit Jabble into your ranks.
+* [In Numbers, We Are Strong](https://retroachievements.org/achievement/446756) - Reach Magnus von Grapple in The Great Tree with all your punies by your side. 
+* [Magnus von Grapple's Got Hands](https://retroachievements.org/achievement/446755) - Defeat Magnus von Grapple without destroying his hands while they're on the field. 
+* [I Guess He's Part Dragon?](https://retroachievements.org/achievement/446757) - Collect all 12 coins in World 1-1. 
+* [Suck Around and Find Out](https://retroachievements.org/achievement/430299)
+* [Surprise Showdown](https://retroachievements.org/achievement/430293) - Defeat Bowser in the Glitz Pit.
+* [Scuffling Solo](https://retroachievements.org/achievement/430294) - Win a fight in the Glitz Pit after eating the Poisoned Cake.
+* [Flaunting for the Fans](https://retroachievements.org/achievement/430296) - Defeat Rawk Hawk after performing 20 Stylish moves. 
+* [ach](link)
+* [ach](link)
+* [ach](link)
 
 ***
 
