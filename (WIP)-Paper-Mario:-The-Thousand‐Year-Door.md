@@ -1,4 +1,4 @@
-Work in progress guide for Paper Mario: TTYD by Paradise1. Collaborators are welcome!
+Work in progress guide for Paper Mario: TTYD by Paradise1. Collaborators welcome!
 
 # 1) Synopsis
 
@@ -33,6 +33,9 @@ This guide is written with new players in mind, so I will explain some things th
 * If you haven't played this game before, I won't get too far into the nitty-gritty of strategy, but I will give a few pointers if you're completely lost. A good basic strategy is to buff attack (After Chapter 3, Power Lift is a good way) and then use Power Bounce and/or Goombella's Multibonk to inflict massive damage. This will get you through most, if not all, boss encounters in the game.
 * As for badges, the beauty of the system is that it is so customizable and you can change things on the fly, so you can tailor your build for specific fights, or go with a general set that does well against everything. I personally like to go with a jump build, including Jumpman, Power Bounce, Multibounce, Power Jump, Spike Shield, and various attack-boosting badges. For jumps, any attack bonus is applied to each individual hit of the jump, meaning you typically get twice the bang for your BP (and meaning that Power Bounce is absolutely bonkers). Finally the Quick Change badge available from Dazzle has a steep 7 BP cost, but it is (in my opinion) absolutely worth it. Being able to switch partners without using a turn opens up so many options, like being able to put away an injured partner or bringing out a partner who does well against specific enemies. Of course, this is all my personal opinion - there are infinite viable builds, so feel free to experiment and figure out what works for you.
 * The missable boss challenges may have different ideal (or required) badge setups or strategies. In that case, I will comment on it in the achievement guide.
+
+* **The Peril Strat:** If you don't mind cheese, you can use a simple and incredibly effective strategy known as the Peril Strat. To do so, you need two badges, both available by midway through Chapter 1. The first is Mega Rush P, found in Petalburg (after acquiring the Paper Mode upgrade from Hooktail's Castle), which increases your partner's attack by 5 when they are at 1 HP. The Second is Quick Change, available from Dazzle in the Rogueport Sewers for 8 Star Pieces. In order to utilize the strat, you have to first get your partner to 1 HP. To do this, you can either calculate the damage enemies will do and Defend or Guard as needed, or you can let your partner faint and collect a single heart on the overworld. Just make sure you're not carrying a Life Shroom, or your partner will eat that and make you feel really silly. You can also use the Point Swap item when your FP is at 1. Now that your partner is at 1 HP, they will gain a massive 5 attack boost. And the Quick Change badge means they will never be exposed to attack during battle. Simply switch your damaged partner in, have them attack **FIRST** and then switch them out with Mario before he attacks. Goombella and Yoshi are typically the best partners for this, as (without upgrades) they will go from dealing 1-1 and 1-1-1-1 damage to 6-6 and 6-5-4-3 damage. Add additional boosts from badges like Power Plus P, the upgraded moves Multibonk and Stampede, and buffs from Power Lift and Power Punch, and you have a recipe for trivializing almost every encounter in the game. The downside is that it can kind of be a pain to maintain your partner at 1 HP. Inns and Heal Blocks are right out, of course, but you also need to watch out for levelups and hearts that spawn after battle. Both of these only affect your active partner, so they can be avoided with careful play. Sometimes the Audience will throw hearts at you as well, so you'll need to mercilessly beat them down if they try to. Overall, the Peril Strat probably makes the game a little too easy, so for the sake of fun I wouldn't recommend using it unless it's clearly the best way to get an annoying achievement (e.g. with the Chapter 3 boss). But it's a good thing to keep in your back pocket to use as a last resort. Or a first resort. I'm not the boss of you.
+* **It should be noted** that [Trials and Tribulations] (https://retroachievements.org/achievement/430320) requires you to beat the pit without any Danger-related badges, meaning you cannot use the Peril Strat.
 
 # 4) Walkthrough
 
@@ -229,7 +232,7 @@ _Receive the no-good, horrendous curse of being able to turn into Paper._
 
 Story-related, cannot be missed. 
 
-While exploring the castle, you will likely find the Attack FX R badge. Equipping it will make the Hooktail fight a lot easier (the game _very_ subtly hints at this). Anyways, make sure you DON"T equip it, because you need to beat Hooktail without it for an achievement.
+While exploring the castle, you will likely find the Attack FX R badge. Equipping it will make the Hooktail fight a lot easier (the game very subtly hints at this). Anyways, make sure you DON"T equip it, because you need to beat Hooktail without it for an achievement.
 
 Also, make sure you grab the Life Shroom you can see while riding a block up. Once you get to the top, just drop off the bridge in the top left corner and use the paper mode to go through the gate. Was I the only kid who tried this part over and over thinking you had to do a Koops trickshot to get it?
 
@@ -251,7 +254,7 @@ In order to get the Muted Massacre achievement, you have to beat Hooktail **WITH
 
 Have Mario use Power Smash, and have Koops use items or Shell Toss. Switch positions as necessary. Have Mario use Sweet Treat sooner rather than later, as once Hooktail reaches 0 HP she will eat the audience and you will no longer gain Star Power. With the 4 Stylish opportunities from Power Smash, you should hopefully be able to use it twice throughout the fight. All this combined with the Life Shroom you hopefully picked up earlier should make this fight winnable.
 
-If you're really having trouble, you could make your way back to Rogueport and stock up on items, and even upgrade one of your partners if you got all of the Shine Sprites available. That probably shouldn't be necessary, though.
+If all else fails, you can unleash the wrath of Peril Goombella (see the General Tips section) if you're willing to backtrack to Rogueport. With an upgrade, you can deal 6-6 to Hooktail with a Headbonk and potentially even more with a Multibonk. This is 100% overkill and I wouldn't recommend it, but the option is there.
 
 If you end up using the Life Shroom, it might be worth reloading your save to beat Hooktail with the badge to save it for later. 
 
@@ -393,6 +396,8 @@ In terms of the fight itself, it's not too bad. He's 85% weak to Tiny, so Shrink
 
 Flaunting for the Fans is marked as missable, although you can rematch Rawk Hawk after Chapter 3. Just to be safe, I would recommend getting it the first time around, just in case something in the achievement logic prevents you from getting it in the rematch.
 
+After beating Rawk Hawk, it is a good idea to save **immediately** to prepare for the next boss fight.
+
 (Credit to gotenks and 14ausher in the comments for parallel thinking)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505849.png">
@@ -409,7 +414,12 @@ _Defeat Macho Grubba in the Glitz Pit and obtain the Gold Star._
 _Defeat Macho Grubba without having him buff his Fast Status more than once._
 </pre></big>
 
-Grubba will use his Fast buff on the first turn and then buff himself and attack for three more turns, before using the fast buff again on the fifth turn. Essentially, then, what we have to do is defeat him within the first five turns. The easiest way to do this is to combine the badge Mega Rush P (found in Petalburg) and Quick Change (bought from Dazzle). Equip these badges, then bring Yoshi to 1 HP. There are several ways to do this - either just let some Goombas hit him, or let him faint and pick up a single heart, or use the Point Swap item when you have 1 FP. With this, Yoshi will do 6+5+4+3 = 18 (!) damage every time he attacks with Ground Pound (20 if upgraded). And with Quick change, it's super easy to keep him alive - just switch him in, have him attack **FIRST** and then have Mario switch him back out before attacking. Mario can pretty much do whatever he wants, but it might be worth it to try a Soft Stomp. Soft doesn't lower enemies' defense below 0, but it will cancel out Grubba's defense buff if he puts it up. Grubba is 90% susceptible to soft, so it is very likely to work.
+Grubba will use his Fast buff on the first turn and then buff himself and attack for three more turns, before using the fast buff again on the fifth turn. Essentially, then, what we have to do is defeat him within the first five turns. The easiest and most consistent way to do this is to use the Peril Strat (see General Tips / Strategy section). I would recommend Yoshi - even without any upgrades or additional badges, he will do 6-5-4-3 (18) damage to Grubba. With that kind of damage, Mario can pretty much do whatever he wants, but it might be a good idea to try Soft Stomp. Soft won't lower defense past 0, but it will proactively cancel out Grubba's defense buff it he decides to use it (and if he does, it will crater Yoshi's damage). Luckily, Grubba has a 90% chance of being affected by Soft, so it shouldn't take too many tries to affect him.
+
+If you can't or don't want to do the Peril Strat, the achievement comments have several alternative strategies you can try. I myself used JaxonH99's proposed strategy of stacking several Charges and Charge Ps and unleashing a massive Power Bounce and Multibonk, which was admittedly incredibly satisfying. It might be difficult to pull off if you don't have the Power Bounce timing down, but the Simplifier available in the Rogueport Badge shop can help with that. And trust me, if you want to master this set, you will need to become _very_ familiar with the Power Bounce timing.
+
+
+Whatever you choose, please note that once you confront Grubba in his office, you're not able to leave the Glitz Pit hallway. Make any preparations you need to and only save after confronting Grubba if you're confident that you have what you need.
 
 ## Step 2: Dummy Step 2 | **Total points: 999**
 
