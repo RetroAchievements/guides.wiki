@@ -51,37 +51,37 @@ Obtain all "Outbreak" Events [Infinity Allowed]
 
 <details><summary>Checklist</summary>
 
-- Built barricade out of barrels.
-- Used the staff room key.
-- Used the key with blue tag.
-- Solved painting puzzle.
-- Unlocked cabinet (Alyssa).
-- Moved cargo with the forklift.
-- Destroyed liquor room shutter.
-- Destroyed wire fence on rooftop.
-- Read all graffiti with lighter.
-- Built patrol car barricade.
-- opened gasoline tanker valve.
-- Used lighter to ignite gas.
-- Activated detonator.
-- Killed zombies and survived.
-- Escaped zombies and survived.
-- Collected every map.
-- Died in gas tanker explosion
-- Obtained "newpaper."
-- Obtained "Jack's memo."
-- Obtained "staffer's diary."
-- Obtained "Raccoon Today."
-- Heard a scream in the owner's room.
-- Saw crow fly into drawing room.
-- Saw bottle break in wine room.
-- Saw bottle break in liquor room.
-- Heard a scream in front of J's Bar.
-- Watched "Will Becomes A Zombie."
-- Watched "Bob Gets Worse."
-- Watched "Bob's Suicide."
-- Watched "Bob Becomes A zombie."
-- Watched "Block Staff Door."
+- [ ] Built barricade out of barrels.
+- [ ] Used the staff room key.
+- [ ] Used the key with blue tag.
+- [ ] Solved painting puzzle.
+- [ ] Unlocked cabinet (Alyssa).
+- [ ] Moved cargo with the forklift.
+- [ ] Destroyed liquor room shutter.
+- [ ] Destroyed wire fence on rooftop.
+- [ ] Read all graffiti with lighter.
+- [ ] Built patrol car barricade.
+- [ ] opened gasoline tanker valve.
+- [ ] Used lighter to ignite gas.
+- [ ] Activated detonator.
+- [ ] Killed zombies and survived.
+- [ ] Escaped zombies and survived.
+- [ ] Collected every map.
+- [ ] Died in gas tanker explosion
+- [ ] Obtained "newpaper."
+- [ ] Obtained "Jack's memo."
+- [ ] Obtained "staffer's diary."
+- [ ] Obtained "Raccoon Today."
+- [ ] Heard a scream in the owner's room.
+- [ ] Saw crow fly into drawing room.
+- [ ] Saw bottle break in wine room.
+- [ ] Saw bottle break in liquor room.
+- [ ] Heard a scream in front of J's Bar.
+- [ ] Watched "Will Becomes A Zombie."
+- [ ] Watched "Bob Gets Worse."
+- [ ] Watched "Bob's Suicide."
+- [ ] Watched "Bob Becomes A zombie."
+- [ ] Watched "Block Staff Door."
 </details>
 
 #### SP Items
@@ -211,33 +211,33 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]
 
 <details><summary>Checklist</summary>
 
-- Unlocked locker with lockpick.
-- Thawed frozen wrench.
-- Used wrench to open panel.
-- Used valve handle to open door.
-- Watched "Used V-JOLT in B7F."
-- Watched "Used V-JOLT in B6F."
-- Watched "Monica Runs Off."
-- Watched "Giant Moth Attacks."
-- Watched "Comp. Room Desertion."
-- Unlocked comp. room w/ card key.
-- Unlocked shutter with card key.
-- Watched "Used Blowtorch."
-- Used key to activate turn table.
-- Watched "Missed Turntable."
-- Watched "Turn Table Goes Up."
-- Moved locomotive.
-- Watched "Defeated Mutated G."
-- Received item from researcher 1.
-- Got item from staffer 2 (Yoko).
-- Obtained map.
-- Obtained "Top-Secret Memo."
-- Obtained "Researcher's Will."
-- Obtained "Staff Memo."
-- Obtained "Interoffice Memo."
-- Obtained "Laboratory Memo."
-- Obtained "Monthly Passcode."
-- Obtained "Custodian's Diary."
+- [ ] Unlocked locker with lockpick.
+- [ ] Thawed frozen wrench.
+- [ ] Used wrench to open panel.
+- [ ] Used valve handle to open door.
+- [ ] Watched "Used V-JOLT in B7F."
+- [ ] Watched "Used V-JOLT in B6F."
+- [ ] Watched "Monica Runs Off."
+- [ ] Watched "Giant Moth Attacks."
+- [ ] Watched "Comp. Room Desertion."
+- [ ] Unlocked comp. room w/ card key.
+- [ ] Unlocked shutter with card key.
+- [ ] Watched "Used Blowtorch."
+- [ ] Used key to activate turn table.
+- [ ] Watched "Missed Turntable."
+- [ ] Watched "Turn Table Goes Up."
+- [ ] Moved locomotive.
+- [ ] Watched "Defeated Mutated G."
+- [ ] Received item from researcher 1.
+- [ ] Got item from staffer 2 (Yoko).
+- [ ] Obtained map.
+- [ ] Obtained "Top-Secret Memo."
+- [ ] Obtained "Researcher's Will."
+- [ ] Obtained "Staff Memo."
+- [ ] Obtained "Interoffice Memo."
+- [ ] Obtained "Laboratory Memo."
+- [ ] Obtained "Monthly Passcode."
+- [ ] Obtained "Custodian's Diary."
 </details>
 
 #### SP Items
@@ -286,6 +286,29 @@ Obtain all "The Hive" Events [Infinity Allowed]
 
 <details><summary>Checklist</summary>
 
+- [ ] Used blood pack.
+- [ ] Used nurse call button.
+- [ ] Turn on power to shutter.
+- [ ] Opened 1F shutter.
+- [ ] Opened waiting room shutter.
+- [ ] Had the elevator get to B2F.
+- [ ] Elevator reached the roof.
+- [ ] Bled at the nurse station.
+- [ ] Unlocked door with B1F card key.
+- [ ] Unlocked door with B2F card key
+- [ ] Defeated Leech Man.
+- [ ] Got item from policeman on roof.
+- [ ] Used chain key.
+- [ ] Obtained map.
+- [ ] Obtained "Male Nurse's Diary."
+- [ ] Obtained "Setting Manual."
+- [ ] Obtained "Repair Work Manual."
+- [ ] Obtained "Piece of Memo."
+- [ ] Got "Chemical Code Message."
+- [ ] Obtained "Researcher's Diary."
+- [ ] Obtained "Investigation Request."
+- [ ] Got "Card Memo."
+- [ ] Obtained "Security Guard Guide."
 </details>
 
 
@@ -335,6 +358,35 @@ Obtain all "Hellfire" Events [Infinity Allowed]
 
 <details><summary>Checklist</summary>
 
+- [ ] Unlocked safe in room 101.
+- [ ] Provided emergency power.
+- [ ] Solved Europe maps puzzle.
+- [ ] Dropped crate in the owner's room.
+- [ ] Destroyed 304/305 wall.
+- [ ] Cleared with Len's tag.
+- [ ] Cleared with Charlie's tag
+- [ ] Cleared w/Len and Charlie tags.
+- [ ] Obtained Apple Inn map.
+- [ ] Obtained "Guest Memo 1."
+- [ ] Obtained "Guest Memo 2."
+- [ ] Obtained "Guest Memo 3."
+- [ ] Obtained "Janitor's Repair Memo."
+- [ ] Obtained "Janitor's Daily Report."
+- [ ] Obtained "Guard's Notebook."
+- [ ] Obtained "Emergency Manual."
+- [ ] Obtained "Guest List Copy."
+- [ ] Got "Hotel Charge Breakdown."
+- [ ] Defeated Regis Licker.
+- [ ] Opened secret security rm. door.
+- [ ] Used motorized ladder.
+- [ ] Used card key to unlock door.
+- [ ] Used passcode to unlock door.
+- [ ] Used gold relief key.
+- [ ] Used silver relief key.
+- [ ] Rang front lobby bell.
+- [ ] Opened locker with lockpick.
+- [ ] Watched "Call over Radio."
+- [ ] Watched "Regis Licker Appears."
 </details>
 
 #### SP Items
@@ -379,6 +431,50 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]
 
 <details><summary>Checklist</summary>
 
+- [ ] Set red jewel in stuffed moose.
+- [ ] Set blue jewel in stuffed moose.
+- [ ] Solved Cuckoo Clock Puzzle.
+- [ ] Play Piano on 2F (Cindy).
+- [ ] Pulled string, moved statue arm.
+- [ ] Pulled string, zombies came out.
+- [ ] Use V-Poison in incubator.
+- [ ] Use P-Base in incubator.
+- [ ] Use T-Blood in incubator.
+- [ ] Used Daylight on yourself.
+- [ ] Kill Thanatos R with Daylight.
+- [ ] Defeated Thanatos R.
+- [ ] Routed power to emission tower.
+- [ ] Unlock door with red tag key.
+- [ ] Unlocked water tank area door.
+- [ ] Electrocuted Thanatos.
+- [ ] Thanatos come in through window.
+- [ ] Collected every map.
+- [ ] Used glasses on 2nd statue.
+- [ ] Used card key.
+- [ ] Input elevator code.
+- [ ] Unlock university doors.
+- [ ] Restarted incubator.
+- [ ] Obtained "Geneology Facts."
+- [ ] Obtained "Blood-stained Memo."
+- [ ] Got "Reagent Generation Memo."
+- [ ] Obtained "Section of a Diary."
+- [ ] Obtained "Cable Repair Request."
+- [ ] Obtained "Torn Memo."
+- [ ] Obtained "Part of Torn memo."
+- [ ] Obtained "Orders."
+- [ ] Obtained "Peter's Diary."
+- [ ] Obtained "Number Memo."
+- [ ] Watched "Peter Discovered."
+- [ ] Watched "UBCS vs Thanatos."
+- [ ] Watched "Hunter Gamma Appears."
+- [ ] Watched "Greg and Yoko."
+- [ ] Watched "ED: Chopper Zombie."
+- [ ] Watched "ED: George and Cindy."
+- [ ] Watched "ED: Mark and David."
+- [ ] Watched "ED: Kevin and Jim."
+- [ ] Watched "ED: Alyssa and Yoko."
+- [ ] Watched "ED: Regretful Ending."
+- [ ] Watched "ED: Remain Hopeful."
 </details>
 
 #### SP Items
