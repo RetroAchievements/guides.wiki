@@ -31,11 +31,11 @@ This guide is written with new players in mind, so I will explain some things th
 * [Mario Wiki](https://www.mariowiki.com/) is a very useful resource for this run. They have detailed enemy data, badge data and, most importantly, detailed data on items and hidden items in each area.
 * [This checklist](https://docs.google.com/spreadsheets/d/1xIBSqebqr8FeI9BdnVj_nQkNBOCFC09ivJfd06O4a8A/edit?gid=436387290#gid=436387290) is very useful for keeping track of recipes and what you need to make them. The other tabs may be useful too. When making a copy, make sure you change the folder to your own drive, otherwise it will say you don't have permission.
 * If you haven't played this game before, I won't get too far into the nitty-gritty of strategy, but I will give a few pointers if you're completely lost. A good basic strategy is to buff attack (After Chapter 3, Power Lift is a good way) and then use Power Bounce and/or Goombella's Multibonk to inflict massive damage. This will get you through most, if not all, boss encounters in the game.
-* As for badges, the beauty of the system is that it is so customizable and you can change things on the fly, so you can tailor your build for specific fights, or go with a general set that does well against everything. I personally like to go with a jump build, including Jumpman, Power Bounce, Multibounce, Power Jump, Spike Shield, and various attack-boosting badges. For jumps, any attack bonus is applied to each individual hit of the jump, meaning you typically get twice the bang for your BP (and meaning that Power Bounce is absolutely bonkers). Finally the Quick Change badge available from Dazzle has a steep 7 BP cost, but it is (in my opinion) absolutely worth it. Being able to switch partners without using a turn opens up so many options, like being able to put away an injured partner or bringing out a partner who does well against specific enemies. Of course, this is all my personal opinion - there are infinite viable builds, so feel free to experiment and figure out what works for you.
+* As for badges, the beauty of the system is that it is so customizable and you can change things on the fly, so you can tailor your build for specific fights, or go with a general set that does well against everything. I personally like to go with a jump build, including Jumpman, Power Bounce, Multibounce, Power Jump, Spike Shield, and various attack-boosting badges. For jumps, any attack bonus is applied to each individual hit of the jump, meaning you typically get twice the bang for your BP (and meaning that Power Bounce is absolutely bonkers). I'm also partial to the Flower Saver badge, available from Dazzle. -1 FP for each move doesn't sound like much, but there are many moves that cost 2 FP (Power Smash, Multibounce) and many that cost 3 FP (Power Bounce), and effectively cutting their cost in half or by a third is a godsend. Finally, the Quick Change badge, also available from Dazzle, has a steep 7 BP cost, but it is (in my opinion) absolutely worth it. Being able to switch partners without using a turn opens up so many options, like being able to put away an injured partner or bringing out a partner who does well against specific enemies. Of course, this is all my personal opinion - there are infinite viable builds, so feel free to experiment and figure out what works for you.
 * The missable boss challenges may have different ideal (or required) badge setups or strategies. In that case, I will comment on it in the achievement guide.
 
 * **The Peril Strat:** If you don't mind cheese, you can use a simple and incredibly effective strategy known as the Peril Strat. To do so, you need two badges, both available by midway through Chapter 1. The first is Mega Rush P, found in Petalburg (after acquiring the Paper Mode upgrade from Hooktail's Castle), which increases your partner's attack by 5 when they are at 1 HP. The Second is Quick Change, available from Dazzle in the Rogueport Sewers for 8 Star Pieces. In order to utilize the strat, you have to first get your partner to 1 HP. To do this, you can either calculate the damage enemies will do and Defend or Guard as needed, or you can let your partner faint and collect a single heart on the overworld. Just make sure you're not carrying a Life Shroom, or your partner will eat that and make you feel really silly. You can also use the Point Swap item when your FP is at 1. Now that your partner is at 1 HP, they will gain a massive 5 attack boost. And the Quick Change badge means they will never be exposed to attack during battle. Simply switch your damaged partner in, have them attack **FIRST** and then switch them out with Mario before he attacks. Goombella and Yoshi are typically the best partners for this, as (without upgrades) they will go from dealing 1-1 and 1-1-1-1 damage to 6-6 and 6-5-4-3 damage. Add additional boosts from badges like Power Plus P, the upgraded moves Multibonk and Stampede, and buffs from Power Lift and Power Punch, and you have a recipe for trivializing almost every encounter in the game. The downside is that it can kind of be a pain to maintain your partner at 1 HP. Inns and Heal Blocks are right out, of course, but you also need to watch out for levelups and hearts that spawn after battle. Both of these only affect your active partner, so they can be avoided with careful play. Sometimes the Audience will throw hearts at you as well, so you'll need to mercilessly beat them down if they try to. Overall, the Peril Strat probably makes the game a little too easy, so for the sake of fun I wouldn't recommend using it unless it's clearly the best way to get an annoying achievement (e.g. with the Chapter 3 boss). But it's a good thing to keep in your back pocket to use as a last resort. Or a first resort. I'm not the boss of you.
-* **It should be noted** that [Trials and Tribulations](https://retroachievements.org/achievement/430320) requires you to beat the pit without any Danger-related badges, meaning you cannot use the Peril Strat.
+* **It should be noted** that [Trials and Tribulations] (https://retroachievements.org/achievement/430320) requires you to beat the pit without any Danger-related badges, meaning you cannot use the Peril Strat.
 
 # 4) Walkthrough
 
@@ -133,7 +133,7 @@ _Rescue Goombella from the X-Nauts._
 _Defeat Crump in only 2 attacks._
 </pre></big>
 
-To defeat him in only 2 attacks, you will need to successfully hit both of the Action Commands. For new players, the Hammer is probably easier - hold the stick left until the big circle lights up. That will get you to 4 out of 5 damage. The last point of damage comes from a Superguard. To execute the Superguard, press B just as Crump hits you - the timing is pretty tight. If you miss it and you've already done 2 attacks, you can choose Defend under the Tactics menu to try again (the achievement is 2 attacks, not 2 turns).
+To defeat him in only 2 attacks, you will need to successfully hit both of the Action Commands. For new players, the Hammer is probably easier - hold the stick left until the big circle lights up. That will get you to 4 out of 5 damage. The last point of damage comes from a Superguard. To execute the Superguard, press B just as Crump hits you - the timing is pretty tight. If you miss it and you've already done 2 attacks, you can choose Defend under the Tactics menu to try again (the achievement is 2 attacks, not 2 turns). Crump won't be able to hurt you if you're defending, so you can try as many times as you'd like.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505893.png">
 
@@ -167,7 +167,9 @@ _Defeat Gus in Rogueport._
 _Defeat Gus before beating the Blooper._
 </pre></big>
 
-Gus is the spear-carrying bird guarding a door in East Rogueport. He has 20 HP and 3 attack, which is quite a bit for this point in the game. To defeat him, switch Goombella to the front (press Y) and have her Defend (She can't attack him anyway due to the spear). Gus' spear charge will only hit the player in front, and Goombella will be able to take up to 5 hits while defending (10 if you guard at the right time by pressing A). With Mario, whale away with Power Smash and regular hammers, and use Sweet Treat if needed. If you're really having trouble, you can give Goombella some Fire Flowers for extra damage (just save some for Blooper).
+Gus is the spear-carrying bird guarding a door in East Rogueport. He has 20 HP and 3 attack, which is quite a bit for this point in the game. Before fighting him, stop by the Rogueport store and buy a Mushroom and a Honey Syrup. To defeat him, switch Goombella to the front (press Y) and have her Defend (She can't attack him anyway due to the spear). Gus' spear charge will only hit the player in front, and Goombella will be able to take up to 5 hits while defending (10 if you guard at the right time by pressing A). With Mario, whale away with Power Smash and regular hammers, and use Sweet Treat to replenish HP and FP as needed. If you're really having trouble, you can give Goombella some Fire Flowers for extra damage (just save some for Blooper).
+
+You can also Tattle with Goombella if you would like, but it's OK if you don't. If you miss a Tattle on a one-time enemy, their Tattle Log entry will be in Professor Frankly's trash can.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505834.png">
 
@@ -183,9 +185,18 @@ _Defeat the Blooper in Rogueport Sewers._
 _Defeat the Blooper in Rogueport Sewers while defeating his tentacles at the same time every time._
 </pre></big>
 
-To defeat his tentacles at the same time, use Fire Flowers (sold in the Rogueport square store). These will target all enemies, causing Blooper to fall to the ground. Whale away with Power Smash, and he should be done, but bring a second Flower just in case.
+To defeat his tentacles at the same time, use Fire Flowers (sold in the Rogueport square store). These will target all enemies, causing Blooper to fall to the ground. Whale away with Power Smash and Headbonk, and he should be done. Bring a second Flower just in case, though.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505925.png">
+
+<big><pre>
+[Knocked down a peg (2)](https://retroachievements.org/achievement/430283)
+_Receive a Horsetail from a Candy Cane._
+</pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505894.png">
+
+On the screen in Petal Meadows right before the bridge (coming from Rogueport) there's a Candy Cane (stripy guy with eyes) that will pop down when you hit it with a hammer. Hit it 10 times to get a Horsetail, which can be used in some recipes.
 
 <big><pre>
 [Brawns over Brains (5)](https://retroachievements.org/achievement/430290)
@@ -232,9 +243,9 @@ _Receive the no-good, horrendous curse of being able to turn into Paper._
 
 Story-related, cannot be missed. 
 
-While exploring the castle, you will likely find the Attack FX R badge. Equipping it will make the Hooktail fight a lot easier (the game very subtly hints at this). Anyways, make sure you DON"T equip it, because you need to beat Hooktail without it for an achievement.
+While exploring the castle, you will likely find the Attack FX R badge. Equipping it will make the Hooktail fight a lot easier (the game _very_ subtly hints at this). Anyways, make sure you DON"T equip it, because you need to beat Hooktail without it for an achievement.
 
-Also, make sure you grab the Life Shroom you can see while riding a block up. Once you get to the top, just drop off the bridge in the top left corner and use the paper mode to go through the gate. Was I the only kid who tried this part over and over thinking you had to do a Koops trickshot to get it?
+Also, at some point, you will ride a large green block up. On the left side, you'll be able to see a Life Shroom, a very useful item that revives you at 10 HP when you die. Once you get to the top, just drop off the bridge in the top left corner and use the paper mode to go through the gate. Was I the only kid who tried this part over and over thinking you had to do a Koops trickshot to get it?
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505839.png">
 
@@ -250,7 +261,7 @@ _Defeat Hooktail in her castle and obtain the Diamond Star._
 _Defeat Hooktail without utilizing the sound of a cricket._
 </pre></big>
 
-In order to get the Muted Massacre achievement, you have to beat Hooktail **WITHOUT** equipping the Attack FX R badge. This can be a little tough, depending on how much you've leveled HP. Hooktail has three attacks that deal 4-5 damage: a stomp that's pretty slow and decently easy to guard, a bite that comes out fast and is hard to guard, and fire breath that targets both party members and pierces defense. What's more, she has 1 defense, meaning that Power Bounce will be useless (unless you buy a Power Plus from Dazzle, which is theoretically possible if you get every star piece available), as will Goombella. I would recommend equipping at least HP Plus, Power Smash, and Close Call (might as well), and bringing a couple items for your partner to use (the burn damage from Fire Flowers will help). 
+In order to get the Muted Massacre achievement, you have to beat Hooktail **WITHOUT** equipping the Attack FX R badge. This can be a little tough, depending on how much you've leveled HP. Hooktail has three attacks that deal 4-5 damage: a stomp that's pretty slow and decently easy to guard, a bite that comes out fast and is hard to guard, and fire breath that targets both party members and pierces defense. What's more, she has 1 defense, meaning that Power Bounce and Goombella will most likely be useless. I would recommend equipping at least HP Plus, Power Smash, and Close Call (might as well), and bringing a couple items for your partner to use (the burn damage from Fire Flowers will help). 
 
 Have Mario use Power Smash, and have Koops use items or Shell Toss. Switch positions as necessary. Have Mario use Sweet Treat sooner rather than later, as once Hooktail reaches 0 HP she will eat the audience and you will no longer gain Star Power. With the 4 Stylish opportunities from Power Smash, you should hopefully be able to use it twice throughout the fight. All this combined with the Life Shroom you hopefully picked up earlier should make this fight winnable.
 
@@ -308,13 +319,11 @@ _Defeat Magnus von Grapple in the Great Tree and obtain the Emerald Star._
 _Defeat Magnus von Grapple without destroying his hands while they're on the field._
 </pre></big>
 
-Not too bad. Magnus' hands do 4 damage each and attack every turn if not destroyed, but you shouldn't have to take too many attacks from them if you kill him quickly enough. Just make sure you don't kill them accidentally with something like Earth Tremor or an item. It might be worth bringing a Life Shroom from either Chapter 1 or the shop in West Rogueport, though do note you can't exit the tree once the timer starts counting down.
+Not too bad. Magnus' hands do 4 damage each and attack every turn if not destroyed, but you shouldn't have to take too many attacks from them if you kill him quickly enough. Just make sure you don't kill them accidentally with something like Earth Tremor or a Superguard. It might be worth bringing a Life Shroom from either Chapter 1 or the shop in West Rogueport, though do note you can't exit the tree once the timer starts counting down.
 
-Power Bounce is a good option here, especially if you picked up a Power Punch in the tree. If you didn't know already, Power Bounce is arbitrarily capped on most bosses - even if you successfully pull off the action command, it will stop your chain (presumably so you can't just blast through bosses too fast).
+If you have the Power Punch found inside the Tree, you can have Goombella use it on Mario turn 1, and have Mario start using Spin Jumps. If you hit all the action commands and use Headbonk with upgraded Goombella, Magnus should go down turn 4 after only one round of attacks from the fists.
 
-If you haven't got the hang of Power Bounce, going with Power Smash is decent too.
-
-Magnus is also susceptible to Soft (90% chance of success), so if you have Soft Stomp, you could use that at the beginning of the fight to help out.
+If you don't have the Power Punch, the strategy is much the same, but you may need to use Sweet Treat to offset some of the damage done by the hands.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505898.png">
 
@@ -420,6 +429,63 @@ If you can't or don't want to do the Peril Strat, the achievement comments have 
 
 
 Whatever you choose, please note that once you confront Grubba in his office, you're not able to leave the Glitz Pit hallway. Make any preparations you need to and only save after confronting Grubba if you're confident that you have what you need.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505927.png">
+
+<big><pre>
+[Raising the Stakes (10)](https://retroachievements.org/achievement/430308)
+_Receive the maximum amount of coins from investing in Lumpy._
+</pre></big>
+
+Lumpy is a green mouse located on the right side of Rogueport Harbor. If you talk to him, he gives you the opportunity to invest up to 300 coins (3x 100 coin increments). It is well worth investing the full 300, as you will get 999 coins when Lumpy returns after Chapter 6. Hopefully you have 300 coins, but if you don't, you can try doing some Troubles (many have a coin reward) or grinding enemies. If you're going to grind enemies, I might recommend either trying out the Pit of 100 Trials (and doing the "Help my Daddy" trouble while you're at it) or, if you want, you can rank back up through the Glitz Pit. Becoming the Chamion again isn't required for this set, though, unless you missed the Ice Storm in the Major League locker room.
+
+Lumpy will leave after Chapter 4 ends, but you'll be unable to return to Rogueport halfway through the chapter, so it's probably best to pay him the coins before you leave to begin Chapter 4.
+
+When he comes back after Chapter 6, he will completely fill your wallet with 999 coins. Any excess will be wasted, so make sure to spend as much as you can before talking to him.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505930.png">
+
+<big><pre>
+[Let's Eat, Grandma (2)](https://retroachievements.org/achievement/446759)
+_Recieve a Shooting Star as a reward for helping a single mother feed her kids._
+</pre></big>
+
+You should do this as soon as you enter Twilight Town. She is located in the house to the left of the store on the eastern screen of the town. You can give her any food item you wish. Even a Dried Shroom, if you're feeling particularly cruel. If you didn't bring anything, you can get a Peachy Peach by staying at the inn. You won't be able to earn this achievement after you break the curse by defeating the monster in the steeple.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505851.png">
+
+<big><pre>
+[A Tubular Curse (3)](https://retroachievements.org/achievement/446719)
+_Recieve the terrible, soul-rending curse of being able to transform into a paper tube._
+</pre></big>
+
+Story-related, impossible to miss.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506747.png">
+
+<big><pre>
+[Glittering and Gold (5)](https://retroachievements.org/achievement/432182)
+_Defeat an Amazy Dayzee._
+</pre></big>
+
+While traversing through the forest, you may rarely come across an Amazy Dayzee. At this point, attempting to defeat one is probably a bad idea - they have 20 HP, 20(!) Attack, and their singing attack is very hard to Guard against. It even has a chance to put you to sleep. 
+
+Later on, when you're more powerful, you'll be able to defeat them without too much trouble.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505873.png">
+
+<big><pre>
+[This Is Getting Out of Hand (5)](https://retroachievements.org/achievement/446720)
+_Defeat ??? in Creepy Steeple and obtain the Ruby Star._
+</pre></big>
+
+For some reason, the devs didn't make a special challenge achievement for this guy like they did for all the other chapter bosses. He is pretty forgettable, to be fair - I can't even remember his name.
+
+Anyways, after Macho Grubba, this boss doesn't put up too much of a fight. Power Lift really starts to shine here - with a high attack boost, you can use Power Bounce and Multibonk to shred his HP. You probably don't even need to go that far - with only 40 HP, Spin Jump will get the job done. Near the end of the battle, the boss will transform into a shadow version of Mario, but won't really become any more threatening. Defeat him to claim his Crystal Star and end a surprisingly short chapter.
+
+If you want to try something different, the boss is 50% susceptible to Freeze and 60% susceptible to Stop, so you could try the Ice Smash Hammer move (conveniently found in Creepy Steeple) or the Clock Out special move. If he's affected by either of those, you'll be able to whale on him with no resistance. Not that he was putting up much resistance to begin with.
+
+
 
 ## Step 2: Dummy Step 2 | **Total points: 999**
 
