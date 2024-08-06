@@ -302,12 +302,12 @@ Obtain all "The Hive" Events [Infinity Allowed]
 - [ ] Obtained map.
 - [ ] Obtained "Male Nurse's Diary."
 - [ ] Obtained "Setting Manual."
-- [ ] Obtained "Repair Work Manual."
+- [ ] Obtained "Repair Work Memo."
 - [ ] Obtained "Piece of Memo."
 - [ ] Got "Chemical Code Message."
 - [ ] Obtained "Researcher's Diary."
-- [ ] Obtained "Investigation Request."
-- [ ] Got "Card Memo."
+- [ ] Got "Investigation Request."
+- [ ] Obtained "Card Memo."
 - [ ] Obtained "Security Guard Guide."
 </details>
 
