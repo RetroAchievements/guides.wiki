@@ -1,4 +1,5 @@
-Work in progress guide for Paper Mario: TTYD by Paradise1. Collaborators welcome!
+Work in progress guide for Paper Mario: TTYD by Paradise1. If you have an extra tip for something I've already written, feel free to add it!
+
 
 # 1) Synopsis
 
@@ -167,7 +168,7 @@ _Defeat Gus in Rogueport._
 _Defeat Gus before beating the Blooper._
 </pre></big>
 
-Gus is the spear-carrying bird guarding a door in East Rogueport. He has 20 HP and 3 attack, which is quite a bit for this point in the game. Before fighting him, stop by the Rogueport store and buy a Mushroom and a Honey Syrup. To defeat him, switch Goombella to the front (press Y) and have her Defend (She can't attack him anyway due to the spear). Gus' spear charge will only hit the player in front, and Goombella will be able to take up to 5 hits while defending (10 if you guard at the right time by pressing A). With Mario, whale away with Power Smash and regular hammers, and use Sweet Treat to replenish HP and FP as needed. If you're really having trouble, you can give Goombella some Fire Flowers for extra damage (just save some for Blooper).
+Gus is the spear-carrying bird guarding a door in East Rogueport. He has 20 HP and 3 attack, which is quite a bit for this point in the game. Before fighting him, stop by the Rogueport store and buy a Mushroom and a Honey Syrup. To defeat him, switch Goombella to the front (press Y) and have her Defend (She can't attack him anyway due to the spear). Gus' spear charge will only hit the player in front, and Goombella will be able to take up to 5 hits while defending (10 if you guard at the right time by pressing A). With Mario, whale away with Power Smash and regular hammers, and use Sweet Treat and items to replenish HP and FP as needed. If you're really having trouble, you can give Goombella some Fire Flowers for extra damage (just save some for Blooper).
 
 You can also Tattle with Goombella if you would like, but it's OK if you don't. If you miss a Tattle on a one-time enemy, their Tattle Log entry will be in Professor Frankly's trash can.
 
@@ -194,9 +195,9 @@ To defeat his tentacles at the same time, use Fire Flowers (sold in the Roguepor
 _Receive a Horsetail from a Candy Cane._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505894.png">
-
 On the screen in Petal Meadows right before the bridge (coming from Rogueport) there's a Candy Cane (stripy guy with eyes) that will pop down when you hit it with a hammer. Hit it 10 times to get a Horsetail, which can be used in some recipes.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505894.png">
 
 <big><pre>
 [Brawns over Brains (5)](https://retroachievements.org/achievement/430290)
@@ -332,7 +333,7 @@ If you don't have the Power Punch, the strategy is much the same, but you may ne
 _Collect all 12 coins in World 1-1._
 </pre></big>
 
-Wow, this one's pretty creative. This takes place during the Bowser intermission after Chapter 2. If you make your way through the level normally, you will probably collect only 10 coins. Where do the other 2 coins come from? The answer is that you have to intentionally take damage, and the other two coins will be located in hidden blocks placed to make it possible to complete the level when small.
+Wow, this one's pretty creative. This takes place during the Bowser intermission after Chapter 2. If you make your way through the level normally, you will probably collect only 10 coins. Where do the other 2 coins come from? The answer is that you have to intentionally take damage, and the other two coins will be located in hidden blocks strategically placed to make it possible to complete the level when small.
 
 Note that if you die, the coin counter will stay, but your achievement progress will be reset. You must collect all 12 coins in one life.
 
@@ -347,7 +348,7 @@ _Win a match against the Wings of Night team in the Glitz Pit._
 
 After King K disappears, his team will be replaced by the Wings of Night. You can tell because Sir Swoop the bat will be in the Minor League locker room. In order to fight them, you will have to derank all the way to the bottom. As EazyMatt notes in the comments, the easiest way to do that is to just run away from battle over and over again. The Wings of Night will leave after Chapter 3, so you have to do it before the chapter ends.
 
-Leviathan01 has another tip: save before you start deranking and then reload the save once you get the achievement. This will save you from having to rank back up, and you don't get anything special for defeating the Wings of night anyway, so nothing is lost.
+Leviathan01 has another tip: Save before you start deranking and then reload the save once you get the achievement. This will save you from having to rank back up, and you don't get anything special for defeating the Wings of Night anyway, so nothing of value is lost.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505845.png">
 
@@ -403,9 +404,11 @@ You only need to see the Stylish! text 20 times, you don't actually need to do 2
 
 In terms of the fight itself, it's not too bad. He's 85% weak to Tiny, so Shrink stomp might be helpful - he can dish out some damage when his health gets low. When he goes on the ceiling, you can hit him with attack items, Quake Hammer, or Flurrie's Body Slam. Ultimately, he shouldn't give you too much trouble (In fact, you might have trouble not killing him TOO quickly).
 
+The condition is always "use a special move," but you don't actually need to to become the champion. Still, a Sweet Treat may be a good idea if you're hurting near the end of the fight.
+
 Flaunting for the Fans is marked as missable, although you can rematch Rawk Hawk after Chapter 3. Just to be safe, I would recommend getting it the first time around, just in case something in the achievement logic prevents you from getting it in the rematch.
 
-After beating Rawk Hawk, it is a good idea to save **immediately** to prepare for the next boss fight.
+After beating Rawk Hawk, it is a good idea to save **immediately** to prepare for the next boss fight. **Once you investigate the ghost in the Champion's room, you willnot be able to leave the Glitz Pit hallway,** so make sure you're prepared to do the missable boss achievement for this chapter before you continue.
 
 (Credit to gotenks and 14ausher in the comments for parallel thinking)
 
@@ -428,7 +431,7 @@ Grubba will use his Fast buff on the first turn and then buff himself and attack
 If you can't or don't want to do the Peril Strat, the achievement comments have several alternative strategies you can try. I myself used JaxonH99's proposed strategy of stacking several Charges and Charge Ps and unleashing a massive Power Bounce and Multibonk, which was admittedly incredibly satisfying. It might be difficult to pull off if you don't have the Power Bounce timing down, but the Simplifier available in the Rogueport Badge shop can help with that. And trust me, if you want to master this set, you will need to become _very_ familiar with the Power Bounce timing.
 
 
-Whatever you choose, please note that once you confront Grubba in his office, you're not able to leave the Glitz Pit hallway. Make any preparations you need to and only save after confronting Grubba if you're confident that you have what you need.
+Whatever you choose, please note that once you confront Grubba in his office, **you're not able to leave the Glitz Pit hallway.** Make any preparations you need to and only save after confronting Grubba if you're confident that you have what you need.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505927.png">
 
@@ -437,11 +440,11 @@ Whatever you choose, please note that once you confront Grubba in his office, yo
 _Receive the maximum amount of coins from investing in Lumpy._
 </pre></big>
 
-Lumpy is a green mouse located on the right side of Rogueport Harbor. If you talk to him, he gives you the opportunity to invest up to 300 coins (3x 100 coin increments). It is well worth investing the full 300, as you will get 999 coins when Lumpy returns after Chapter 6. Hopefully you have 300 coins, but if you don't, you can try doing some Troubles (many have a coin reward) or grinding enemies. If you're going to grind enemies, I might recommend either trying out the Pit of 100 Trials (and doing the "Help my Daddy" trouble while you're at it) or, if you want, you can rank back up through the Glitz Pit. Becoming the Chamion again isn't required for this set, though, unless you missed the Ice Storm in the Major League locker room.
+Lumpy is a green mouse located on the right side of Rogueport Harbor. If you talk to him, he gives you the opportunity to invest up to 300 coins (3x 100 coin increments). It is well worth investing the full 300, as you will get 999 coins when Lumpy returns after Chapter 6. Hopefully you have 300 coins, but if you don't, you can try doing some Troubles (many have a coin reward) or grinding enemies. If you're going to grind enemies, I might recommend either trying out the Pit of 100 Trials (and doing the "Help my Daddy" trouble while you're at it) or, if you want, you can rank back up through the Glitz Pit. Becoming the Champion again isn't required for this set, though, unless you missed the Ice Storm in the Major League locker room.
 
-Lumpy will leave after Chapter 4 ends, but you'll be unable to return to Rogueport halfway through the chapter, so it's probably best to pay him the coins before you leave to begin Chapter 4.
+Lumpy will leave after Chapter 4 ends, but you'll be unable to return to Rogueport halfway through the chapter, so it's probably best to pay him the coins before you leave for Twilight Town.
 
-When he comes back after Chapter 6, he will completely fill your wallet with 999 coins. Any excess will be wasted, so make sure to spend as much as you can before talking to him.
+When he comes back after Chapter 6, he will completely fill your wallet with 999 coins, and this achievement will pop. Any excess coins you may have already had will be wasted, so make sure to spend as much as you can before talking to him.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505930.png">
 
@@ -479,18 +482,195 @@ Later on, when you're more powerful, you'll be able to defeat them without too m
 _Defeat ??? in Creepy Steeple and obtain the Ruby Star._
 </pre></big>
 
-For some reason, the devs didn't make a special challenge achievement for this guy like they did for all the other chapter bosses. He is pretty forgettable, to be fair - I can't even remember his name.
+Hey! How come this boss doesn't get a special condition achievement like the rest of the chapter bosses? He is pretty forgettable, to be fair - I can't even remember his name.
 
-Anyways, after Macho Grubba, this boss doesn't put up too much of a fight. Power Lift really starts to shine here - with a high attack boost, you can use Power Bounce and Multibonk to shred his HP. You probably don't even need to go that far - with only 40 HP, Spin Jump will get the job done. Near the end of the battle, the boss will transform into a shadow version of Mario, but won't really become any more threatening. Defeat him to claim his Crystal Star and end a surprisingly short chapter.
+Anyways, after Macho Grubba, this boss doesn't put up too much of a fight. He has 40 HP and 4 Attack. Power Lift really starts to shine here. A decent Defense boost will make his attacks basically useless, and with a high attack boost, you can use Power Bounce and Multibonk to shred his HP. You probably don't even need to go that far - with only 40 HP, Spin Jump will get the job done. Near the end of the battle, the boss will transform into a shadow version of Mario, but won't really become any more threatening. Defeat him to claim his Crystal Star and end a surprisingly short chapter.
 
 If you want to try something different, the boss is 50% susceptible to Freeze and 60% susceptible to Stop, so you could try the Ice Smash Hammer move (conveniently found in Creepy Steeple) or the Clock Out special move. If he's affected by either of those, you'll be able to whale on him with no resistance. Not that he was putting up much resistance to begin with.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505853.png">
+
+<big><pre>
+[Gamer Beware, You're in for a Scare... (5)](https://retroachievements.org/achievement/446754)
+_Defeat the Atomic Boo in Creepy Steeple._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505854.png">
+
+<big><pre>
+[Ouch, I Got a Boo-Boo (10)](https://retroachievements.org/achievement/446760)
+_Defeat the Atomic Boo with only Mario in your party._
+</pre></big>
+
+Immediately after waking up from your fight with ???, you should save and heal. You won't need to go far to challenge the Atomic Boo, and if you want to get the Ouch, I Got a Boo-Boo achievement, you'll have to do it now while you have no partners. To fight the Atomic Boo, return to the main hall of Creepy Steeple, where Boos will start floating around you. Eventually the Boos will start to latch on to Mario, at which point you should use the Super Hammer's spin move to knock them off. If too many of them latch on, they will toss you outside the building, but you can just re-enter and try again. After a few Hammer spins, the Boos will come together into the Atomic Boo, and the fight will begin.
+
+Atomic Boo has 40 HP and 4 Attack, just like ???, but this time your damage output and flexibility are greatly lessened due to not having a partner. Power Lift is a decent option to start, although less so than usual because you don't have a partner to take advantage of it too. Using Power Lift is probably better than just attacking, though, especially if you factor in the defense buff. Use Spin Jump or Power Bounce as you prefer. If you need to, use Sweet Treat or healing items to recover.
+
+Atomic Boo has two attacks that you need to watch out for. On some turns, instead of attacking, he will hide his face in his hands. The next turn, he will use his Spook attack, which has a chance to Confuse Mario if it's not guarded. While Confused, Mario has a chance to do something besides what you told him to, like run away or Defend (usually, he can attack his partner, too, but we can't in this case). The other attack to watch out for is when Boos circle around Mario. When they attack, they have a chance of causing the Stop status effect, which will completely immobilize Mario for several turns. In order to prevent these status effects, you should try to guard against the attacks, although the timing can be tricky.
+
+Before you leave the Creepy Steeple, make sure to heal and save again. Also, if you haven't found it already, you can get a Golden Leaf (or several) from a tree hidden in the northern outside hallway. Just squeeze through the hole in the fence and head off-screen to the right to find a gold-colored tree you can hit with your Hammer. It will drop a Golden Leaf, an item that heals 10 FP by itself, and can be used in many recipes. The leaf will respawn if you leave the screen, so you can collect as many as you want. It might be worth grabbing a few to keep in storage for recipes, but don't sweat it if you don't have space. You can always come back later (or very shortly, as the case may be).
+
+The trip back to Twilight Town can be pretty brutal without a partner. Don't be shy about avoiding enemies or running from battle, as you can very easily get overwhelmed, especially if Crazy Dayzees put you to sleep.
 
 
-## Step 2: Dummy Step 2 | **Total points: 999**
+
+## Step 2: Pit of 100 Trials | **Total points: 999**
 
 Empty Dummy Step, remove if unnecessary.
 
-## Step 3: Dummy Step 3 | **Total points: 999**
+## Step 3: 100% Completion / Overworld Items | **Total points: 999**
 
 Empty Dummy Step, remove if unnecessary.
+
+## Step 4: Cleanup/Misc | **Total points: 999**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506731.png">
+
+<big><pre>
+[Pianta Precision (5)](https://retroachievements.org/achievement/430315)
+_Match 7-7-7 on the slots to win a jackpot of Piantas._
+</pre></big>
+
+There are two ways to do this. The first way is to learn the timing. As SleeplessSP in the comments states, the reels run in cycles, with 4 green Don Piantas, 3 blue stars, and 1 orange 7. Each panel is on screen for three frames (.05 seconds at 60 FPS). Once you press A, it stops the reel after two frames. What you want to do, then, is look for the orange flash and press A very slightly BEFORE it shows up. If you practice, you can hopefully get consistent enough to do it three times in a row. [Here](https://www.youtube.com/watch?v=CYqZiDKUE5I) is a good video to watch if you would prefer a visualization.
+
+The other method is trying to brute force it through RNG. As FerretPlayingPS4 states in the comments, assuming the reels are stopped completely randomly, there is a (1/8)^3, or .195% chance that you get 3 7s. That's 1/512. The best way to grind it is to put on speedup and keep mashing A, taking it off speedup to collect the piantas when you win. It's probably best not to use Turbo, because we don't really want to press the button consistently if we're aiming for randomness. Apparently the machine's expected value is 120 piantas out for every 100 you put in (one wonders how Don Pianta can stay in business), so you should on average be profiting. This method is probably less efficient (and probably more annoying) than trying to time your presses, but it's there if you're unwilling or unable to get the hang of the timing.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506732.png">
+
+<big><pre>
+[Overshooting the Opposition (5)](https://retroachievements.org/achievement/430335)
+_Attain a distance greater than 375.14 in the Plane Game._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506733.png">
+
+<big><pre>
+[Advanced Aviation (25)](https://retroachievements.org/achievement/430317)
+_Finish the Plane Game with 40 or more Piantas tokens collected._
+</pre></big>
+
+In order to play the Plane Game, you'll have to find the Special Card by completing the "Try to find me!" Trouble, available after Chapter 1. This Trouble requires you to go deep into Hooktail's Castle, so you might want to do it while trying to get the Up Arrow after Chapter 5 to save yourself a trip. Unfortunately, you can't combine it with the Trouble to unlock Ms. Mowz, as you can only have one Trouble active at a time.
+
+In the comments, jaqqqln shared [this Reddit post](https://www.reddit.com/r/papermario/comments/1czung2/strategy_for_plane_game_with_video_ttydr/) and accompanying video that gives a good general strategy (even though it's for the remake, the strategy works for the original as well). Using this strategy, you should easily be able to get well beyond 375.
+
+The hard part is getting 40+ Piantas. As jaqqqln points out, there's only one really feasible way to do this: at around 450, there's a large -20 panel, but beyond it, there's a X3 multiplier panel that moves around in a loop. If you can get right past the -20 panel and hit that x3 multiplier, you'll clear 40 Piantas. If you practice, you should get a technique down to clear 450, and then it's just a matter of hitting the ground when the 3x multiplier is in place. The movement of all the panels doesn't reset when you continue the plane game, so you just have to keep trying until you get a good cycle.
+
+If you're still having trouble, here are some more tips:
+
+* zomblified in the comments notes that you only want to tilt the stick left and neutral, and you want to limit the time you have the stick pointed fully left to avoid killing your momentum.
+* zomblified also recommends changing the timing based on how much speed you gained, as your momentum isn't entirely based on the curve you just did, but is to some degree cumulative over the entire flight. I'm not sure it's fully necessary - maintaining a pretty consistent rhythm worked well enough for me, but it might be something to try if you are consistently coming up short.
+* As you're approaching the ground, you can tilt left more rapidly to stall your descent, or hold left to stop yourself completely and drop straight down. This can be useful for timing your hit on the 3x multiplier.
+
+All in all, this is definitely the hardest Pianta Parlor achievement and one of the hardest in the set. If you're burning yourself out grinding it, try doing something else and come back later.
+
+Distort8936 notes that in the Boat and Tube Game playing at 50Hz in the European version produces some wonky effects (I assume with the timer). I'm not sure if the Plane Game has similar quirks, but it's probably worth playing on the 60Hz mode just to be safe. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506734.png">
+
+<big><pre>
+[Flapping in the Wind (5)](https://retroachievements.org/achievement/430334)
+_Attain the first place ranking in the Paper Game._
+</pre></big>
+
+To play the Paper Game, you'll need to get the Silver Card from the "Help my Daddy!" Trouble accessible after Chapter 2. In this game, the idea is to run in Paper Mode when the fans are blowing and run in regular mode when the fans are off. You might start out be looking at the fans in the background, but there's an easier way: when the wind is blowing little dots appear on the field showing which direction the wind is blowing. Focusing on these dots has two benefits: it lets you keep an eye on the obstacles, and it shows you when you actually need to enter Paper Mode. Most of your opponents will enter Paper Mode as soon as the fans start spinning, but you actually have about a second before the wind gets strong enough to move you. If you take advantage of these few extra seconds, you should finish far ahead of the rest of the pack and easily earn this achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506735.png">
+
+<big><pre>
+[Swirling Obstacle Course (10)](https://retroachievements.org/achievement/430316)
+_Attain a remaining time greater than 2:13:20 in the Tube Game._
+</pre></big>
+
+You can play the Tube Game with the Gold Card you get from the "Important thing!" Trouble accessible after Chapter 6.
+
+This timing is a little bit tight, but is very doable with practice. The good news is that you don't need to optimize the first half of the race, as you have to wait for the moving platforms at the top anyways (something something, imagine a bus station...). Unless you're the Tube Game world record holder, you'll likely be going on the north platform if you make it there decently fast. Just don't completely fumble the staircase and don't fall off the thin path, and you'll be fine.
+
+The second half is where you'll have to shave off some time to meet the requirements. Start by getting a running (rolling?) jump off the moving platform. Take the ramp down and then try to take the curve as tight as you can. At the end of the curve you might need to point the stick almost straight up to get yourself pointing the right way. Go through the hurdle, and if you manage to make it through without hitting one of them, you're probably home free. The sloped curve is relatively easy to navigate, and then it's a straight shot to the finish.
+
+Distort8936 notes that if you're playing the European version, you're going to want to be on 60Hz mode, or else you'll have a bad time. Probably something to do with the timer.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506736.png">
+
+<big><pre>
+[Windward Whirlpools (10)](https://retroachievements.org/achievement/430318)
+_Attain a remaining time greater than 1:33:15 in the Boat Game._
+</pre></big>
+
+You can play the Boat Game after obtaining the Platinum Card from the "I need my magazine" Trouble after Chapter 6.
+
+I found this time limit surprisingly lenient after the Tube Game - I hit a couple whirlpools and still managed to finish in time. Just practice a few times, and it should be relatively easy.
+
+Note that the whirlpools don't reset between runs, so each run will be different. This makes creating a consistent strategy difficult, but my advice is to try and take the corner as close as you can (hopefully the 4 small whirlpools cooperate) and stick close to the bottom for most of the rest.
+
+Distort8936 notes that if you're playing the European version, you're going to want to be on 60Hz mode, or else you'll have a bad time. Probably something to do with the timer.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506737.png">
+
+<big><pre>
+[A Real Treat (5)](https://retroachievements.org/achievement/446769)
+_Recover at least 10 HP and 6 FP from the Sweet Treat special move._
+</pre></big>
+
+This one is very easy, you'll probably get it without even trying. Note that the 10 HP is for Mario and his partner combined.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506751.png">
+
+<big><pre>
+[Gorged On Sweets (5)](https://retroachievements.org/achievement/446770)
+_Recover at least 40 HP and 18 FP from the Sweet Feast special move._
+</pre></big>
+
+This one, on the other hand, is quite difficult. Like the previous achievement, the 40 HP is between Mario and his partner combined. You're going to need to hit almost all of the bonuses to get 40 HP and 18 FP, and that's assuming you get a pattern that will cooperate in the first place. In other words, you're going to need to have good luck and good execution for this one, but I came up with a strategy that mitigates the execution element somewhat. I noticed that I was often ending up with 35-39 HP, and found that it was because I was playing too cautiously trying to avoid the Poison Mushrooms. So I decided to throw caution to the wind and try a hybrid brute-force strategy.
+
+* Unlike Sweet Treat, if you hold the Control Stick left during Sweet Feast, Mario will continuously throw stars. As he does this, you might notice that he doesn't actually get all of the bonuses - some will slip through and be impossible to hit.
+* With that in mind, right after you activate Sweet Feast, just hold the stick left to spray as many stars as you can. You can use speedup too during this part, if you'd like. You'll get almost all of the bonuses, and probably hit a Poison Mushroom when it comes out, but that's okay. Just keep trying the same thing over multiple attempts. Eventually, you'll get a pattern where the first Poison Mushroom slips by, and now we're in business.
+* There are only 2 Poison Mushrooms during Sweet Feast, so now you can try throwing more cautiously to try and avoid the second Poison Mushroom. Try and get as many bonuses as you can still, but be sure that you miss the second Poison Mushroom. It shouldn't be too long before it appears. Once that one's past, resume spraying to get as many of the remaining bonuses as you can. If all goes well, you should have gotten the vast majority of the bonuses and hopefully put yourself over the threshold.
+* You _could_ also go full spray-and-pray and wait for a pattern where both Poison Mushrooms slip by, but that would be a lot more unlikely and probably isn't worth it over the hybrid approach I outlined above.
+* The best way to grind multiple attempts is to equip a bunch of Super Appeals and Super Appeal Ps and go find some weak enemy somewhere. You can buy infinite Super Appeals from the Pianta Parlor (and you'll need 8-10 of them for another achievement). Once you use Sweet Feast, have Mario and his partner appeal until your SP is back up enough, then use Sweet Treat again. If you use speedup, you can get a pretty good rhythm going. I would recommend waiting to try this achievement until you have 7-8 SP, just to make it easier. If you really wanted to, you could also use an inn (such as the one in Petalburg) to grind progress for [Just Another Nap](https://retroachievements.org/achievement/430306), but there's an easier way to grind that achievement anyways.
+
+All in all, I found this strategy much less frustrating than trying to get it normally. If you're having trouble and feeling frustrated, give it a try!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506738.png">
+
+<big><pre>
+[Gold Star Gains (5)](https://retroachievements.org/achievement/446771)
+_Boost your attack and defense both by 3 in the Power Lift special move._
+</pre></big>
+
+This one is also pretty tough, and like the last one, relies both on luck and execution. Sometimes you just won't have enough of both arrows (I can't remember how many times I ended up at 4/2), and sometimes you just won't be able to get to them in time. I don't have a perfect strategy for this one, but here are a few general tips:
+
+* Try to go for the arrows that are closest to your current position. The more time you spend with empty slots, the more arrows totol you're going to get. 
+* If you're waiting (typically for a bunch of Poison Mushrooms to disappear), go back to the middle so you can react faster to upcoming arrows.
+* When you're getting close to the end, take a quick glance at the stats to see if one of them is at 3 already. If it is, prioritize arrows for the other stat. 
+* As with the Sweet Feast achievement, the easiest way to grind attempts is to equip a bunch of super appeals and alternate between appealing and using Power Lift. It's a little easier, since this move only uses 3 SP as opposed to 5.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506739.png">
+
+<big><pre>
+[Fan Freebie (3)](https://retroachievements.org/achievement/430339)
+_Receive an item from the Audience._
+</pre></big>
+
+You'll likely get this one without even trying. Just note that if your inventory is full, the item will sail past you onto the floor.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506740.png">
+
+<big><pre>
+[I Like That Jump! (10)](https://retroachievements.org/achievement/430336)
+_Perform 15 consecutive Power Bounce jumps in any fight._
+</pre></big>
+
+_"15? I remember being pretty good at Power Bounce, so this shouldn't be that hard."_ - me, seconds before disaster 
+
+Hoo boy. This achievement probably singlehandedly takes this set up a point or two in the difficulty rating. To figure out why, let's take a look at [this website](https://supermariofiles.wordpress.com/2016/09/14/power-bounce-caps-not-quite-infinity1/) which shows the timings for Power Bounce (scroll down to TTYD).
+
+As you can see, the first hit of Power Bounce normally requires you to hit an 8-frame window. Each hit after that, the window decreases by 1 frame until you reach a 1-frame window on the 8th hit and every hit beyond. Now, what this means is that under normal conditions, in order to reach 15 hits, you would have to do 8 frame-perfect A presses in a row. Thankfully, there are a few things we can do to make this a little easier. First, the Rogueport Badge Shop sells 2 Simplifier badges that make all Action Commands easier. Notably for Power Bounce, having 2 Simplifiers equipped makes it so only bounces 11+ are frame perfect, cutting it from 8 to 5 frame-perfect inputs. 5 is still a lot, don't get me wrong, but it's orders of magnitude easier than 8. If you're playing on the European version, you can switch to 50Hz mode to increase the length of the frames and make them slightly easier to hit. Do note that this will change the timing, so if you're used to doing it on the 60Hz mode, you'll have to adjust. After that, it's all up to you. Here's a few tips:
+
+* The first Simplifier is available from the start, but the second seems to only be available after Chapter 6. If you played on the USA version like I did and are thinking about starting over, keep that in mind. I'll leave it up to you to decide if it's worth it.
+* I would recommend practicing a lot, but not necessarily grinding a lot. What I mean by that is, while you're doing other things like Troubles, recipes or the Story, try Power Bouncing enemies on your way, but don't just sit in Petal Meadows massacring Goombas for Hours on end. One, you'll burn yourself out, and two, you might as well make some progress on the other parts of the set. 
+* What helped me most was focusing on the audio cues and getting into a rhythm. Either focus on the EXCELLENT! chime, or the noise that the crowd makes, and try and press A rhythmically. See [this video](https://www.youtube.com/watch?v=S8QbzK2ZGF0) of someone sitting in Petal Meadows massacring Goombas to see what I mean (note: this is the 60Hz timing). 
+* The visual cue shouldn't be neglected, though. Some enemies are harder to visualize it on than others (or at least they were for me). I had particular trouble with Koopas and other enemies who flip over, as well as Spanias, who go into a weird shaking pose when you hit them that makes it difficult to see where thier hitbox is at. I had the most success with enemies that stay relatively still when you hit them, like Goombas, Hammer Bros, and Magikoopas (I eventually got mine on a Magikoopa in the Rogueport Sewers).
+* All bosses have a soft cap on bounces. You usually won't be able to get more than 5-10 bounces even if your timing is perfect. No other enemies have a cap (well, technically it's 9999), so use it on whoever you'd like.
+* Eventually, you'll probably get to the point where you're able to do 9 or 10 bounces pretty consistently. Maybe 10% of the time, you'll get 11 bounces, maybe 5% of the time you'll get 12 or more.  Trust me, this means you're _almost_ there. When I got my 15 bounces, ~80% of my bounces were still ending at 10 (if that), but every once in a while I would have enough good vibes and good luck to get into the zone and go beyond 11. I failed at 14 once or twice before I got 15, and when I finally got it I even made it up to 16. So don't give up hope. If you're able to get to 11, 12, 13, or 14, you've definitely got the skills to make it to 15.
+* If you're getting stressed or burned out, definitely take a break. Getting the timing right is only going to get harder the more stressed you are. Do something else in game, play a different game, or, like Distort8936 recommends in the comments, get a good night's sleep and try again later.
+* In the entrance to the Pit of 100 Trials, there is a sign that lists your maximum number of Power Bounces. Take a look at it to see how close you've gotten, or to bask in your own glory after you get 15.
