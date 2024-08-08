@@ -64,11 +64,11 @@ If you want to focus specifically on forcing this event to trigger, then move yo
 ![](https://media.retroachievements.org/Badge/505791.png) [Sightseeing: Sydney](https://retroachievements.org/achievement/448275)    
 *Learn about all of Sydney's monuments in one game on Normal difficulty or higher and against 3 CPUs.*       
 
-<details><summary>Guide</summary><p>The above 16 "Sightseeing" achievements all work in an idential manner, less the location. Likewise, "Tourist" and "Explorer" work in a similar fashion, with the exception being quantity of monuments found.</p> 
+<details><summary>Guide</summary><p>The above 16 "Sightseeing" achievements all work in an identical manner, less the location. Likewise, "Tourist" and "Explorer" work in a similar fashion, with the exception being quantity of monuments found.</p> 
      
 There are 16 cities in total. Each city ranges from having 2 to 4 monuments which can be found inside.
     
-By using *Routes* view (third option down) you can navigate a cursor around the map without having to take a turn. Doing this inside a city and pressing Select upon a monument tile will provide you with some factual trivia. 
+By using *Routes* view (third option down during your turn) you can navigate a cursor around the map. Doing this inside a city and pressing Select upon a monument tile will provide you with some factual trivia. 
 
 It is recommended to focus solely on these achievements during a single playthrough in order to reach the requirements for "Explorer". Ensure to visit every city you come across and their respective monuments.
 
