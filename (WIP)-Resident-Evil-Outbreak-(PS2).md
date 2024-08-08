@@ -61,22 +61,22 @@ Obtain all "Outbreak" Events [Infinity Allowed]
 - [ ] Destroyed wire fence on rooftop.
 - [ ] Read all graffiti with lighter.
 - [ ] Built patrol car barricade.
-- [ ] opened gasoline tanker valve.
+- [ ] Opened gasoline tanker valve.
 - [ ] Used lighter to ignite gas.
 - [ ] Activated detonator.
 - [ ] Killed zombies and survived.
 - [ ] Escaped zombies and survived.
 - [ ] Collected every map.
-- [ ] Died in gas tanker explosion
-- [ ] Obtained "newpaper."
+- [ ] Died in gas tanker explosion.
+- [ ] Obtained "newspaper."
 - [ ] Obtained "Jack's memo."
 - [ ] Obtained "staffer's diary."
 - [ ] Obtained "Raccoon Today."
-- [ ] Heard a scream in the owner's room.
+- [ ] Screams in the owner's room.
 - [ ] Saw crow fly into drawing room.
 - [ ] Saw bottle break in wine room.
 - [ ] Saw bottle break in liquor room.
-- [ ] Heard a scream in front of J's Bar.
+- [ ] Heard screams in front of J's.
 - [ ] Watched "Will Becomes A Zombie."
 - [ ] Watched "Bob Gets Worse."
 - [ ] Watched "Bob's Suicide."
