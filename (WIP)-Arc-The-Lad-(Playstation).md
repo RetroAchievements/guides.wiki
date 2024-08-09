@@ -50,6 +50,15 @@ At the beginning of the game when you have control of Arc. After putting on Yosh
 
 Point of no return - Leave your house.
 
+### [Why Must All Whom I Love Leave?](https://retroachievements.org/achievement/410341)
+
+![Badge](https://media.retroachievements.org/Badge/464879.png) 
+*Receive a Whirlwind Bandanna, Revival Tonic and Sacred Water from Polta.*
+
+This cheevo may have to be done on a separate file since you will need the Kaiser Glove for the Accessory cheevo. But to get this one after taking first control of Arc, after grabbing all your father's gear just leave without speaking to your Polta. Although the game will repeatedly tell you not to do it just keep doing it. Eventually Arc will leave without saying goodbye. After the battle in the mountain & you gain control again return back home for Polta to give you these items. (Thanks to [thenintendodude](https://retroachievements.org/user/thenintendodude) on help with this one)
+
+Point of no return - Get the starter items from Polta at the beginning. Or if you earn this cheevo:[Mother's Concerns ](https://retroachievements.org/achievement/410243)
+
 ### [Frozen Jello Pops](https://retroachievements.org/achievement/410307)
 
 ![Badge](https://media.retroachievements.org/Badge/464845.png) 
@@ -144,7 +153,7 @@ Point of no return - After the battle
 ### [One Being's Trash Is Another's Treasure](https://retroachievements.org/achievement/410272)
 
 ![Badge](https://media.retroachievements.org/Badge/464810.png) 
-*Witness the pathetic discussion between Tosh, Kukuru and Chongara after he finds a "great item" and wants it just for him. Hahaha ~*
+*Witness the pathetic discussion between Tosh, Kukuru and Chongara after he finds a "great item" and wants it just for him. Hahaha ~.*
 
 Before going to Amaidar Temple for the first time revisit the Ancient Monolith to earn this cheevo
 
@@ -157,7 +166,7 @@ Point of no return - Battle Iga at the Amaidar Temple
 
 After meeting the Light Guardian return back to the Forest Spirit in Toyoke Forest.
 
-Point of no return - Visiting the Water Guardian
+Point of no return - Visiting the Earth Guardian
 
 ### [Game Show Fever~](https://retroachievements.org/achievement/410328)
 
@@ -185,6 +194,123 @@ Point of no return - Obtaining the Wind Orb
 Before going to Niedel head back to Touvil and read the letter from Yoshua.
 
 Point of no return - Obtaining the Wind Orb
+
+### [My Favorite Toy!](https://retroachievements.org/achievement/410342)
+
+![Badge](https://media.retroachievements.org/Badge/464880.png) 
+*Acquire the Toy Ring after winning the Tournament of Champions for fighting so spectacularly.*
+
+When doing the Tournament in Niedel when selecting who will compete for the Wind Orb choose Poco.
+
+Point of no return - Obtaining the Wind Orb/Winning the Tournament (Not with Poco)
+
+### [Everything Has A Purpose](https://retroachievements.org/achievement/410283)
+
+![Badge](https://media.retroachievements.org/Badge/464821.png) 
+*Hear what Forest Spirit has to say about the Wind Guardian and receive a Cure-All.*
+
+After freeing the Wind Guardian return back to Toyoke Forest to visit the Forest Spirit again.
+
+Point of no return - Meet the Water Guardian
+
+### [One Day, I Pray, We Shall Meet Again](https://retroachievements.org/achievement/410254)
+
+![Badge](https://media.retroachievements.org/Badge/464792.png) 
+*Read the third letter left in your mailbox by Yoshua.*
+
+After freeing the Wind Guardian return back Touvil and check your mailbox.
+
+Point of no return - Meet the Water Guardian
+
+### [Don't Let The Scars Open](https://retroachievements.org/achievement/410288)
+
+![Badge](https://media.retroachievements.org/Badge/464826.png) 
+*Hear what Forest Spirit has to say about the world and receive a Cure-All.*
+
+After freeing the Water Guardian return back to Toyoke Forest to visit the Forest Spirit again.
+
+Point of no return - Meet the Fire Guardian
+
+### [Regardless Of The Cost, Never Abandon The Fight, Arc](https://retroachievements.org/achievement/410255)
+
+![Badge](https://media.retroachievements.org/Badge/464793.png) 
+*Read the fourth letter left in your mailbox by Yoshua.*
+
+After freeing the Water Guardian return back Touvil and check your mailbox.
+
+Point of no return - Meet the Fire Guardian
+
+### [All Creatures Have Energy Within](https://retroachievements.org/achievement/410291)
+
+![Badge](https://media.retroachievements.org/Badge/464829.png) 
+*Hear what Forest Spirit has to say about the energy flow and receive a Cure-All.*
+
+After freeing the Fire Guardian return back to Toyoke Forest to visit the Forest Spirit again.
+
+Point of no return - Light the Flame Cion for the 2nd time.
+
+### [I Feel Joy That You Heeded The Words I Imparted To You!](https://retroachievements.org/achievement/410399)
+
+![Badge](https://media.retroachievements.org/Badge/464937.png) 
+*Acquire the Silk Belt.*
+
+You MUST have visited the Forest spirit all 6 times before to obtain this item. If you missed any of them before she will NOT give you the Silk Belt. Luckily you earn a cheevo each time you visit so if you have all of them unlocked you should be good to receive this item. But like many times before visit the Forest Spirit in Toyoke Forest after lighting the Flam Cion for the 2nd time.
+
+Point of no return - Light the Flame Cion for the 2nd time.
+
+### [There's a Worm in My Apple](https://retroachievements.org/achievement/410245)
+
+![Badge](https://media.retroachievements.org/Badge/464783.png) 
+*Level up by eating a strange-looking fruit.*
+
+Eat a Power Apple. You can obtain these at a variety of locations but it's possible you can go the whole game without getting one. Just have any character eat it.
+
+Point of no return - Unknown
+
+### [I Hope This "Drama" Has A Happy Ending For You](https://retroachievements.org/achievement/410357)
+
+![Badge](https://media.retroachievements.org/Badge/464895.png) 
+*Acquire the Romancing Stone 4.*
+
+At the 50th floor of the Forbidden Ruins before beating Choko there is a chest right next to the starting position of the party. Open that chest as soon as you can. If you beat the 50th floor before getting the chest it's gone for good.
+
+Point of no return - Beat the 50th floor of Forbidden Ruins
+
+### [Blessing Of Osiris](https://retroachievements.org/achievement/410295)
+
+![Badge](https://media.retroachievements.org/Badge/464833.png) 
+*Get your HP boosted when you gain a level by equipping an ancient artifact.*
+
+On the 46th Floor of the Forbidden Ruins you'll obtain a accessory called 'Necklace'. Equip this on any of your party members to gain a HP boost when they level up.
+
+Point of no return - All characters are max (level 60 is max)
+
+### [Can't Stop The Romance](https://retroachievements.org/achievement/410400)
+
+![Badge](https://media.retroachievements.org/Badge/464938.png) 
+*Equip the combo that makes all abilities cost 0 MP.*
+
+If you have been collecting all the Romance Stones, equip all 4 of them onto one character.
+
+Point of no return - Miss any of the Romance Stones.
+
+### [Ready For A New Adventure](https://retroachievements.org/achievement/410410)
+
+![Badge](https://media.retroachievements.org/Badge/464948.png) 
+*Have at least 1 of each accessory in your inventory.*
+
+A lot of Accessories can be collected in the Forbidden Ruins - but some notable misses is the Kaiser Glove, Throw Scroll, Prayer Beads, Senior Bandana, Toy Ring, All the Romance Stones, Monolith Crest & the Silk Belt. But if you have been following this guide or another one you should be okay. Remember some of the Accessories can only be obtained by certain enemies and some of those enemies will 'explode'. If they do you will not get the item. (Maybe at some point I will come here and list out all of them but for the time being I'm leaving majority of this up to the player).
+
+Point of no return - Miss any of the Accessories.
+
+### [Chongara Will Become Rich If He Sells That Book](https://retroachievements.org/achievement/410406)
+
+![Badge](https://media.retroachievements.org/Badge/464944.png) 
+*Complete 100% of Choronga's Monster Book.*
+
+I omitted the 75% cheevo because it would be the same thing here. Chongara has a 'Search' ability where he will gather information on a monster. You can view the entries of this book during a battle screen if you press 'select'. When the option screen pops, at the bottom will be Chongara's Monster Book. Most of the ones that are truly 'missable' or from stopping you from getting the 100% is also linked to other cheevos! (Which is why I didn't list them all). But the group of missable achievements that involve Chongara "saying..." anything, like this one for reference: [... BURN ME DOWN ...](https://retroachievements.org/achievement/410250) it's a hint to use that 'Search' function on that boss because it's the only way you can get 100%. Also don't forget you can also 'Search' your party members for the first 8 entries.
+
+Point of no return - If you don't 'Search' any of the unique bosses.
 
 # 5) Credits
 
