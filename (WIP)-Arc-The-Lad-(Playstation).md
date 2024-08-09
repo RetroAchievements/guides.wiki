@@ -166,7 +166,25 @@ Point of no return - Visiting the Water Guardian
 
 Answers to the First Quiz: Seven - Kukuru - Ouka raibaku zen - Andel - None - Silver Noah - Autoharp - Gale Flash - Gate to Palencia Castle
 
-Point of no return - Visiting the Water Guardian
+Point of no return - Visiting the Fire Guardian
+
+### [You Can Never Truly Own Anything](https://retroachievements.org/achievement/410277)
+
+![Badge](https://media.retroachievements.org/Badge/464815.png) 
+*Hear what the Forest Spirit has to say about humankind and receive a Cure-All and a Throw Scroll.*
+
+Before going to Niedel head back to Toyoke Forest to visit the Forest Spirit.
+
+Point of no return - Obtaining the Wind Orb
+
+### [See The Light In Others](https://retroachievements.org/achievement/410327)
+
+![Badge](https://media.retroachievements.org/Badge/464865.png) 
+*Acquire the Romancing Stone 2.*
+
+Before going to Niedel head back to Touvil and read the letter from Yoshua.
+
+Point of no return - Obtaining the Wind Orb
 
 # 5) Credits
 
