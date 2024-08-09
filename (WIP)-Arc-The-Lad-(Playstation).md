@@ -84,6 +84,90 @@ Upon gaining access to the ship shortly after the start of the game, enter the S
 
 Point of no return - Fly to Millmana for the first time
 
+### [Thank You Dear, But You Sholdn't Talk To Strangers!](https://retroachievements.org/achievement/410247)
+
+![Badge](https://media.retroachievements.org/Badge/464785.png) 
+*Receive a gift from a child in Capital HQ.*
+
+This can be obtained when arriving Millmana for the first time, once all the areas become available (Or when General Yagun gives you the mission to clear out all the monsters) head back to the Capital HQ and speak to the child. Have to walk up and speak to them on the side the child is on. In front won't trigger it.
+
+Point of no return - Completing General Yagun's request of clearing out the monsters (Not entirely sure if this is the point of no return but better safe than sorry)
+
+### [Listen To Your Heart](https://retroachievements.org/achievement/410262)
+
+![Badge](https://media.retroachievements.org/Badge/464800.png) 
+*Hear what Forest Spirit has to say about your future and receive a Cure-All.*
+
+Right after you meet the Forest Spirit and she gives you the Hero Crest. Revisit her right after to hear her wisdom and receive a Cure-All
+
+Point of no return - Unsure on the exact time but best to do it before the battle to rescue Tosh.
+
+### [Suicidal Tendencies](https://retroachievements.org/achievement/410278)
+
+![Badge](https://media.retroachievements.org/Badge/464816.png) 
+*Acquire Senior Bandanna in battle at Palencia Castle Warehouse.*
+
+During the battle when rescuing Tosh, you have to beat each one of the ninja enemies. If they use a bomb as a sacrifice on you, you will not collect any items. The item can be on any of them too. (This needed for the accessory cheevo since this is the only spot you can collect this item)
+
+Point of no return - After the battle
+
+### [Mother, I Miss You...](https://retroachievements.org/achievement/410317)
+
+![Badge](https://media.retroachievements.org/Badge/464855.png) 
+*Acquire the Romancing Stone 1.*
+
+Before going to the Ancient Monolith for the first time head back to Touvil. Within the upper right hand corner of the house search to find this item
+
+Point of no return - Not entirely sure the cutoff on this since you'll return hear a handful of times.
+
+### [Dark Forces Seek To Overtake You](https://retroachievements.org/achievement/410253)
+
+![Badge](https://media.retroachievements.org/Badge/464791.png) 
+*Read the first letter left in your mailbox by Yoshua.*
+
+You can read this anytime between before the Ancient Monolith or before going to Amaidar Temple
+
+Point of no return - I think it's after meeting the Water Guardian
+
+### [... Mofly The Buidler ...](https://retroachievements.org/achievement/410322)
+### [On The Edge Of Danger](https://retroachievements.org/achievement/410320)
+
+![Badge](https://media.retroachievements.org/Badge/464860.png) 
+*Open all treasure chests in Azenda Highland Cave.*
+![Badge](https://media.retroachievements.org/Badge/464858.png)
+*Defeat all enemies in Azenda Highland Cave without KOs.*
+
+These two I believe can be obtained in the same run. If not it's not a bad idea to have two saves for this. But Mofly can create a platform for you to walk on even over cliffs. Normally he won't have enough MP to do a full bridge to all the chests. Although when you summon him again his MP will return but the only way to do that is if he is defeated during battle which would cancel out the other Cheevo. So - using stone throws and magic (Which can open up chests) I believe achieving both of these are possible in one run. Just plan carefully (will try to upload a image of the best layout for this)
+
+Point of no return - After the battle
+
+### [One Being's Trash Is Another's Treasure](https://retroachievements.org/achievement/410272)
+
+![Badge](https://media.retroachievements.org/Badge/464810.png) 
+*Witness the pathetic discussion between Tosh, Kukuru and Chongara after he finds a "great item" and wants it just for him. Hahaha ~*
+
+Before going to Amaidar Temple for the first time revisit the Ancient Monolith to earn this cheevo
+
+Point of no return - Battle Iga at the Amaidar Temple
+
+### [Wisdom From The Waters](https://retroachievements.org/achievement/410273)
+
+![Badge](https://media.retroachievements.org/Badge/464811.png) 
+*Hear what Forest Spirit has to say about the Water Guardian and receive a Cure-All.*
+
+After meeting the Light Guardian return back to the Forest Spirit in Toyoke Forest.
+
+Point of no return - Visiting the Water Guardian
+
+### [Game Show Fever~](https://retroachievements.org/achievement/410328)
+
+![Badge](https://media.retroachievements.org/Badge/464866.png) 
+*Complete the first trivia game in Amaidar Temple and receive your reward.*
+
+Answers to the First Quiz: Seven - Kukuru - Ouka raibaku zen - Andel - None - Silver Noah - Autoharp - Gale Flash - Gate to Palencia Castle
+
+Point of no return - Visiting the Water Guardian
+
 # 5) Credits
 
 * Achievement Guide by [8bitmazter](https://retroachievements.org/user/8bitmazter)
