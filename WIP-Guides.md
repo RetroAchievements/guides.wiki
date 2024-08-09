@@ -37,6 +37,7 @@ List of WIP Guides (Alphabetical, ordered by console)
 |Alien Resurrection|[Collectibles (WIP)](https://github.com/RetroAchievements/guides/wiki/(WIP)-Alien:-Resurrection-Collectibles)|[746](https://retroachievements.org/game/746)
 |Final Fantasy VII|[David and Goliath (WIP)](https://github.com/RetroAchievements/guides/wiki/(WIP)-Final-Fantasy-VII-%E2%80%90-David-and-Goliath-Achievement-Guide)|[11242](https://retroachievements.org/game/11242)
 |Frogger|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Frogger-(PlayStation))|[11412](https://retroachievements.org/game/11412)
+|Arc The Lad|[WIP[m]](https://github.com/RetroAchievements/guides/wiki/(WIP)-Arc-The-Lad-(Playstation))|[14369](https://retroachievements.org/game/14369)
 
 ### PlayStation 2
 |Game|Guide/Status|RA Page|
