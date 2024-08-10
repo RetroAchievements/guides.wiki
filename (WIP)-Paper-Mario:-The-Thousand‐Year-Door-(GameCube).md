@@ -524,6 +524,53 @@ Empty Dummy Step, remove if unnecessary.
 
 ## Step 4: Cleanup/Misc | **Total points: 999**
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506726.png">
+
+<big><pre>
+[Shopaholic (25)](https://retroachievements.org/achievement/430329)
+_Obtain 300 shop points._
+</pre></big>
+
+As JaxonH99 states in the comments, the easiest way to get this is to go to the shop in West Rogueport and buy a whole bunch of Dried Shrooms and then immediately sell them. Turbo-A and speedup will help greatly. The shrooms buy for 2 coins and sell for 1, so you will need 1 coin per point (although if you sell the rewards you get too, you'll probably end up profiting). I would recommend doing this after you finish most of everything else (especially the recipe grind), so you get as many shop points to start with as you can. I would also recommend the Strange Sack from the Pit of 100 Trials, as it will make this process a lot less tedious.
+
+RetroTippi in the comments mentions that Dried Shrooms sell in Twilight Town for 4 coins, meaning you can actually make a sizable profit by selling them there. If you're grinding this at the very end it's probably not worth the time, as you should be swimming in coins anyway. But if you need to grind extra coins for whatever reason, it's a decent option.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506727.png">
+
+<big><pre>
+[Just Another Nap (25)](https://retroachievements.org/achievement/430306)
+_Sleep at inns a total of 50 times for a reward._
+</pre></big>
+
+The easiest way to do this is to go to the Rogueport Inn and Turbo-A and speedup through the dialogue. You'll need at least 250 coins for this achievement, but they will give you 200 coins as a present after you're done, so you won't need to end up spending too much in the long run. I would recommend doing this achievement as late as possible, to get as many inn stays as you can naturally.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506728.png">
+
+<big><pre>
+[Shifty Grifty (5)](https://retroachievements.org/achievement/430304)
+_Listen to all of Grifty's tales._
+</pre></big>
+
+Grifty is found on the rooftops of East Rogueport, next to a green umbrella. He charges 5 coins per tale, and has 16 of them, meaning you will need 80 coins to hear them all. Not all tales are accessible at first, meaning you will need to wait until the beginning of Chapter 8 for this achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506729.png">
+
+<big><pre>
+[Wise Wonky Wisdom (5)](https://retroachievements.org/achievement/432181)
+_Listen to all of Wonky's stories._
+</pre></big>
+
+Wonky is found in the Rogueport Underground. He's the big egg-shaped guy in the bar area to the left of the item shop. He has 39 tales, each of which cost 5 coins (for a total of 195). His Tales don't unlock all at once, though - you'll need to come back in the postgame to hear them all. If you're grinding them all out at the same time, Turbo-A plus speedup can help you get through if you don't care about listening to him.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506730.png">
+
+<big><pre>
+[Paper Luigi (25)](https://retroachievements.org/achievement/430305)
+_Purchase all 5 Super Luigi books._
+</pre></big>
+
+The Super Luigi books will start appearing in the Rogueport Square shop starting after Chapter 4. After clearing each additional chapter, a new volume will be added. The first volume sells for 64 coins, the next three for 128, and the final one, available after beating the game, sells for 256. All told, you'll need 704 coins to purchase all five volumes.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506731.png">
 
 <big><pre>
@@ -674,3 +721,77 @@ As you can see, the first hit of Power Bounce normally requires you to hit an 8-
 * Eventually, you'll probably get to the point where you're able to do 9 or 10 bounces pretty consistently. Maybe 10% of the time, you'll get 11 bounces, maybe 5% of the time you'll get 12 or more.  Trust me, this means you're _almost_ there. When I got my 15 bounces, ~80% of my bounces were still ending at 10 (if that), but every once in a while I would have enough good vibes and good luck to get into the zone and go beyond 11. I failed at 14 once or twice before I got 15, and when I finally got it I even made it up to 16. So don't give up hope. If you're able to get to 11, 12, 13, or 14, you've definitely got the skills to make it to 15.
 * If you're getting stressed or burned out, definitely take a break. Getting the timing right is only going to get harder the more stressed you are. Do something else in game, play a different game, or, like Distort8936 recommends in the comments, get a good night's sleep and try again later.
 * In the entrance to the Pit of 100 Trials, there is a sign that lists your maximum number of Power Bounces. Take a look at it to see how close you've gotten, or to bask in your own glory after you get 15.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506741.png">
+
+<big><pre>
+[The Crowd Goes Wild (10)](https://retroachievements.org/achievement/430331)
+_Perform any action in battle that awards more than 3 full bars of Star Power._
+</pre></big>
+
+The easiest way to do this is to buy a whole bunch of the badge Super Appeal from the Pianta Parlor. Depending on your crowd size, you might need 8-10 of them to get three whole bars. You should probably do this after you reach level 30 to have the biggest crowd. 
+
+Unfortunately, you can't use a star Bingo or a Trial Stew to completely fill your SP meter. According to the Mario Wiki, though, the Trial Stew triples the SP gained "for a while." Based on some limited testing it doesn't seem to work with Appeals, so just buying a whole bunch of appeals from the Pianta Parlor is still probably the easiest strategy. It's not like you'll be hurting for coins by the end of the game, anyways.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506742.png">
+
+<big><pre>
+['Tis the Season (3)](https://retroachievements.org/achievement/430309)
+_Afflict Mario with the Allergic status._
+</pre></big>
+
+You can easily get the Allergic status by having Mario eat some Space Food. It's not a 100% chance, so if it doesn't happen, try again. You can easily get Space Food by staying at the inn in Fahr Outpost (make sure you pick it up before you leave). Otherwise you can (and will, for 100%) cook it by using a Dried Bouquet with almost any healing item. The Allergic status will prevent any other status conditions, positive or negative.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506743.png">
+
+<big><pre>
+[Palliative Palate (3)](https://retroachievements.org/achievement/430326)
+_Have Mario benefit from the effects of a Poison Shroom._
+</pre></big>
+
+The easiest way to get a Poison Shroom is to cook a Point Swap (from the Glitzville shop) with a Slow Shroom (from the store in the Rogueport Underground). For whatever reason, eating it **in battle** gives a small chance to restore all of your HP instead of poisoning you. Simply keep trying until it works. I would recommend saving before battle and reloading if you don't get it. You'll also need a Poison Shroom to make a Trial Stew eventually, so it might be a good idea to reload after you get it too.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506744.png">
+
+<big><pre>
+[Tastes Like Pain (5)](https://retroachievements.org/achievement/430327)
+_Have Yoshi eat a Pokey or a Poison Pokey whole._
+</pre></big>
+
+If you use Yoshi's Gulp on a Pokey who only has the head remaining, there's a chance that Yoshi will swallow the head whole instead of spitting it back out. It's not guaranteed, so if you don't get it the first time just try again. As JaxonH99 notes in the comments, you can either hit the Pokey (specifically with Koops' Shell Toss or Power Shell) to knock its segments out, or you can wait for it to throw them at you itself.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506748.png">
+
+<big><pre>
+[Impossible Thief? (5)](https://retroachievements.org/achievement/446772)
+_Steal an item or badge from an enemy that wasn't holding anything at the start of the battle._
+</pre></big>
+
+As Zomoroko notes in the comments, using Kiss Thief on an enemy not holding an item will give an 18% chance to steal either an item or a badge from the enemy's drop table. Just make sure you're targeting an enemy that has items on its drop table - most do, but some (Yux & variants, Bulky Bob-ombs, and most boss enemies) do not.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506746.png">
+
+<big><pre>
+[Stylin'! (10)](https://retroachievements.org/achievement/446745)
+_Get every move's unique Stylish commands in a single session._
+</pre></big>
+
+[Here](https://www.mariowiki.com/Stylish_move#Paper_Mario:_The_Thousand-Year_Door) is a good list of all the Stylish moves, and the timing for each. Naturally, you will have to have every partner fully upgraded and have quite a few badges collected to get every Stylish Command in one session. The Timing Tutor badge, obtained from Charlieton in Rogueport, is very useful for this achievement.
+
+Now, it may be confusing as to what counts as a "unique" Stylish command. As noted by Leviathan01 and Zomoroko in the comments, several moves share a similar (or exactly alike) Stylish timing. Shrink/Sleepy/Soft Stomp all share with the default Jump, Head Rattle and Ice Smash share with the default Hammer, and Piercing Blow shares with Power Smash. For these, you only need to do one of the options to get full credit. Spin Jump and Power Jump share a timing, but based on my testing, Power Jump doesn't seem to count, so just use Spin Jump. Multibounce and Power Bounce have a similar timing, but don't seem to be required for the achievement at all (and don't count for each other, or for the default jump), even if you hit all 4 Stylishes during Multibounce (or all 9998 during Power Bounce, presumably). Super Hammer and Ultra Hammer have similar timings, but you **must do both.** This also applies to Bomb / Bobombast for Bobbery, and Shell Toss / Shell Slam for Koops - you must do each of them despite their similar timing. 
+
+Here's some tips on ones I found especially tricky:
+
+* Spring Jump, much like regular Jump, requires you to bounce higher off the enemy by pressing A when you hit them (after the spinning ground pound part). The Timing Tutor arrow won't even show up if you miss this part.
+* Tornado Jump has two commands: one when Mario is falling back down, and one when he returns to his original spot. If you press A too early for the second one, while Mario is rolling, he will play a dizzy animation and it will not count.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506747.png">
+
+<big><pre>
+[Glittering and Gold (5)](https://retroachievements.org/achievement/432182)
+_Defeat an Amazy Dayzee._
+</pre></big>
+
+Amazy Dayzees are found as early as Chapter 4 on the Twilight Trail, and are sometimes found on later floors (90+) if the Pit of 100 Trials. They have 20 HP, 1 Defense, 20(!) attack, and their attack pierces defense, has a chance to inflict Sleep, and is hard to guard. For that reason, it's a good idea to wait until close to the endgame to try and take them out, unless you want to try the Peril Strat. They have a good chance of running from battle, so the best strategy is to try and take them out in one turn. Power Bounce is probably the easiest way - a 7-6-5-4 or 6-5-4-3-2 will take them out in one go (remember that 1 defense, though). You can use a Power Punch with your partner if your badge setup isn't enough. Otherwise, gang up with your partner to take it down quickly - Multibonk, Shell Slam, and Bobombast are good options, as are Ground Pound and Stampede with enough boosts. They are also decently (50%) susceptible to Sleep, but that's a bit of a gamble with that 20 Attack.
+
+Once you defeat them, enjoy a boatload of Star Points.
