@@ -135,42 +135,42 @@ Obtain all "Outbreak" Events [Infinity Allowed]
 
 <details><summary>Hard / Very Hard</summary>
 
-| SP Item               | Room                        | Character | Path C | Path D |
-| --------------------- | --------------------------- | :-------: | :----: | :----: |
-| Black list memo       | 1F J's BAR                  | Any       |   ✅   |   ✅   |
-| S.T.A.R.S. Guide      | 1F J's BAR                  | `Kevin`   |   ❌   |   ✅   |
-| Insurance Notice      | 1F passage                  | `Mark`    |   ✅   |   ❌   |
-| Lion Ring             | Behind the residential area | `David`   |   ✅   |   ❌   |
-| Alarm clock           | break room                  | `George`  |   ✅   |   ✅   |
-| Exercise Uniform      | break room                  | `Yoko`    |   ✅   |   ❌   |
-| Will's Secret Saving  | break room                  | Any       |   ✅   |   ❌   |
-| Army photo            | Drawing room                | `Mark`    |   ✅   |   ✅   |
-| Leather Datebook      | Footbridge                  | `Alyssa`  |   ❌   |   ✅   |
-| City guide            | In front of Apple Inn       | Any       |   ✅   |   ✅   |
-| Pump-style Shoes      | In front of Apple Inn       | `Jim`     |   ❌   |   ✅   |
-| Safety Shoes          | In front of Apple Inn       | `David`   |   ✅   |   ✅   |
-| R.P.D. cap            | In front of J's Bar         | Any       |   ✅   |   ✅   |
-| Cargo pants           | In front of J's BAR         | `George`  |   ✅   |   ✅   |
-| Barry's bottle        | Liquor room                 | Any       |   ✅   |   ❌   |
-| Hiding Place Memo     | Liquor room                 | `Cindy`   |   ✅   |   ❌   |
-| Stiletto Heels        | Liquor room                 | `Alyssa`  |   ✅   |   ❌   |
-| Bunny Cuffs           | Locker room                 | `Cindy`   |   ✅   |   ✅   |
-| Sportswear bottom     | Locker room                 | `Alyssa`  |   ✅   |   ✅   |
-| Restaurant invitation | Main street                 | Any       |   ✅   |   ✅   |
-| Friend's Shoes        | Men's bathroom              | `Jim`     |   ✅   |   ✅   |
-| Slot Coin             | Men's bathroom              | Any       |   ❌   |   ✅   |
-| Favorite record       | Owner's room                | Any       |   ✅   |   ✅   |
-| "Perfect Dad"         | Owner's room                | `Mark`    |   ❌   |   ✅   |
-| Title Certificate     | Owner's room                | `Cindy`   |   ❌   |   ✅   |
-| "Unlock the Brain"    | Owner's room                | `Yoko`    |   ✅   |   ❌   |
-| Cheating coin         | Staff room                  | `Jim`     |   ✅   |   ❌   |
-| Cute Strap            | Staff room                  | `Yoko`    |   ❌   |   ✅   |
-| Marksman Trophy       | Staff room                  | `Kevin`   |   ✅   |   ❌   |
-| Gold Nail Puller      | Storage room                | `David`   |   ❌   |   ✅   |
-| Jack's favorite brew  | Wine room                   | Any       |   ❌   |   ✅   |
-| Glasses               | Women's restroom            | Any       |   ✅   |   ✅   |
-| Manly Hankerchief     | Women's restroom            | `Yoko`    |   ❌   |   ✅   |
-| Scissors              | Women's restroom            | Any       |   ✅   |   ❌   |
+| SP Item               | Room                                 | Character | Path C | Path D |
+| --------------------- | ------------------------------------ | :-------: | :----: | :----: |
+| Black list memo       | 1F - J's Bar                         |    Any    |   ✅   |   ✅   |
+| S.T.A.R.S. Guide      | 1F - J's Bar                         |  `Kevin`  |   ❌   |   ✅   |
+| Glasses               | 1F - Women's Bathroom                |    Any    |   ✅   |   ✅   |
+| Scissors              | 1F - Women's Bathroom                |    Any    |   ✅   |   ❌   |
+| Manly Hankerchief     | 1F - Women's Bathroom                |  `Yoko`   |   ❌   |   ✅   |
+| Slot Coin             | 1F - Men's Bathroom                  |    Any    |   ❌   |   ✅   |
+| Friend's Shoes        | 1F - Men's Bathroom                  |   `Jim`   |   ✅   |   ✅   |
+| Cheating coin         | 2F - Staff Room                      |   `Jim`   |   ✅   |   ❌   |
+| Cute Strap            | 2F - Staff Room                      |  `Yoko`   |   ❌   |   ✅   |
+| Marksman Trophy       | 2F - Staff Room                      |  `Kevin`  |   ✅   |   ❌   |
+| Will's Secret Saving  | 2F - Break Room                      |    Any    |   ✅   |   ❌   |
+| Alarm clock           | 2F - Break Room                      | `George`  |   ✅   |   ✅   |
+| Exercise Uniform      | 2F - Break Room                      |  `Yoko`   |   ✅   |   ❌   |
+| Bunny Cuffs           | 2F - Locker Room                     |  `Cindy`  |   ✅   |   ✅   |
+| Sportswear bottom     | 2F - Locker Room                     | `Alyssa`  |   ✅   |   ✅   |
+| Army photo            | 2F - Drawing room                    |  `Mark`   |   ✅   |   ✅   |
+| Favorite record       | 2F - Owner's Room                    |    Any    |   ✅   |   ✅   |
+| "Perfect Dad"         | 2F - Owner's Room                    |  `Mark`   |   ❌   |   ✅   |
+| Title Certificate     | 2F - Owner's Room                    |  `Cindy`  |   ❌   |   ✅   |
+| "Unlock the Brain"    | 2F - Owner's Room                    |  `Yoko`   |   ✅   |   ❌   |
+| Jack's favorite brew  | 3F - Wine Room                       |    Any    |   ❌   |   ✅   |
+| Barry's bottle        | 3F - Liquor room                     |    Any    |   ✅   |   ❌   |
+| Hiding Place Memo     | 3F - Liquor room                     |  `Cindy`  |   ✅   |   ❌   |
+| Stiletto Heels        | 3F - Liquor room                     | `Alyssa`  |   ✅   |   ❌   |
+| Gold Nail Puller      | Storage room                         |  `David`  |   ❌   |   ✅   |
+| City guide            | Town 1 - In front of Apple Inn       |    Any    |   ✅   |   ✅   |
+| Pump-style Shoes      | Town 1 - In front of Apple Inn       |   `Jim`   |   ❌   |   ✅   |
+| Safety Shoes          | Town 1 - In front of Apple Inn       |  `David`  |   ✅   |   ✅   |
+| R.P.D. cap            | Town 1 - In Front of J's Bar         |    Any    |   ✅   |   ✅   |
+| Cargo pants           | Town 1 - In Front of J's Bar         | `George`  |   ✅   |   ✅   |
+| Insurance Notice      | Town 2 - Behind the Residential Area |  `Mark`   |   ✅   |   ❌   |
+| Lion Ring             | Town 2 - Behind the Residential Area |  `David`  |   ✅   |   ❌   |
+| Leather Datebook      | Town 2 - Footbridge                  | `Alyssa`  |   ❌   |   ✅   |
+| Restaurant invitation | Town 2 - Main street                 |    Any    |   ✅   |   ✅   |
 </details>
 
 ---
