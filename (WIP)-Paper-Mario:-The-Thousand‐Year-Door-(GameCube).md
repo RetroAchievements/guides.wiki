@@ -27,7 +27,7 @@ This guide is written with new players in mind, so I will explain some things th
 * It might be worth playing the European release instead of the USA release. The European release is able to switch between 50hz and 60Hz, and the 50Hz setting makes [an achievement](https://retroachievements.org/achievement/430336) that requires several frame perfect inputs in a row just that much easier, and the ability to switch to 60hz means there are no drawbacks in other areas of the game.
 * Coin management is ultimately not a problem by the end game, as you will likely have more coins than you know what to do with. However, in order to avoid missing achievements, you will need to have 300 coins before finishing the intro to Chapter 4, and 180 coins before finishing the intro to Chapter 5. So don't go on too much of a spending spree during the early game.
 * If you don't know what stat to choose when leveling up, BP is usually a good option. Throughout the game, you will find several "HP Plus" and "FP Plus" badges which add 5 HP and FP at the cost of 3 BP, meaning a BP level up is equivalent to leveling HP or FP but with added flexibility. That being said, it may be worth leveling HP in the beginning in order to make some early-game achievements easier, and leveling FP not long after, as 5 FP is pretty pitiful. And don't worry about ruining your stats, as you can respec with Chet Rippo (surely a trustworthy guy) in the Rogueport Sewers after Chapter 5.
-* Ms. Mowz is often considered the worst partner in the game. Combat-wise, that might well be true, but her overworld ability is insanely valuable for completing the "collect all items' achievements. Once you get her, using her ability as often as you can will save a lot of backtracking in the long run. The ability works like this: when you press X, she will sniff, and then if there's an item anywhere on the screen, she will tell you. She will also point either left or right, and this will tell you what direction the item is in. This will help you pinpoint the location of the item on one axis. If you don't find it at the point where she switches between left and right, the item may be further back on the screen, or it may be up/down. When near an item, Ms. Mowz will start sniffing on her own, and when X is pressed she will do a flip and say the item is close by. Finally, if there are any items (coins, hearts, flowers) from an enemy battle, Mowz will count that as an item, so either collect them or wait for them to despawn.
+* Ms. Mowz is often considered the worst partner in the game. Combat-wise, that might well be true, but her overworld ability is incredibly valuable for completing the "collect all items' achievements. I would recommend getting her as early as possible, and using her ability as often as you can to save a lot of backtracking in the long run.
 * Make sure to save before bosses. Most bosses in this set have an extra challenge as a missable achievement
 * [Mario Wiki](https://www.mariowiki.com/) is a very useful resource for this run. They have detailed enemy data, badge data and, most importantly, detailed data on items and hidden items in each area.
 * [This checklist](https://docs.google.com/spreadsheets/d/1xIBSqebqr8FeI9BdnVj_nQkNBOCFC09ivJfd06O4a8A/edit?gid=436387290#gid=436387290) is very useful for keeping track of recipes and what you need to make them. The other tabs may be useful too. When making a copy, make sure you change the folder to your own drive, otherwise it will say you don't have permission.
@@ -35,7 +35,7 @@ This guide is written with new players in mind, so I will explain some things th
 * As for badges, the beauty of the system is that it is so customizable and you can change things on the fly, so you can tailor your build for specific fights, or go with a general set that does well against everything. I personally like to go with a jump build, including Jumpman, Power Bounce, Multibounce, Power Jump, Spike Shield, and various attack-boosting badges. For jumps, any attack bonus is applied to each individual hit of the jump, meaning you typically get twice the bang for your BP (and meaning that Power Bounce is absolutely bonkers). I'm also partial to the Flower Saver badge, available from Dazzle. -1 FP for each move doesn't sound like much, but there are many moves that cost 2 FP (Power Smash, Multibounce) and many that cost 3 FP (Power Bounce), and effectively cutting their cost in half or by a third is a godsend. Finally, the Quick Change badge, also available from Dazzle, has a steep 7 BP cost, but it is (in my opinion) absolutely worth it. Being able to switch partners without using a turn opens up so many options, like being able to put away an injured partner or bringing out a partner who does well against specific enemies. Of course, this is all my personal opinion - there are infinite viable builds, so feel free to experiment and figure out what works for you.
 * The missable boss challenges may have different ideal (or required) badge setups or strategies. In that case, I will comment on it in the achievement guide.
 
-* **The Peril Strat:** If you don't mind cheese, you can use a simple and incredibly effective strategy known as the Peril Strat. To do so, you need two badges, both available by midway through Chapter 1. The first is Mega Rush P, found in Petalburg (after acquiring the Paper Mode upgrade from Hooktail's Castle), which increases your partner's attack by 5 when they are at 1 HP. The Second is Quick Change, available from Dazzle in the Rogueport Sewers for 8 Star Pieces. In order to utilize the strat, you have to first get your partner to 1 HP. To do this, you can either calculate the damage enemies will do and Defend or Guard as needed, or you can let your partner faint and collect a single heart on the overworld. Just make sure you're not carrying a Life Shroom, or your partner will eat that and make you feel really silly. You can also use the Point Swap item when your FP is at 1. Now that your partner is at 1 HP, they will gain a massive 5 attack boost. And the Quick Change badge means they will never be exposed to attack during battle. Simply switch your damaged partner in, have them attack **FIRST** and then switch them out with Mario before he attacks. Goombella and Yoshi are typically the best partners for this, as (without upgrades) they will go from dealing 1-1 and 1-1-1-1 damage to 6-6 and 6-5-4-3 damage. Add additional boosts from badges like Power Plus P, the upgraded moves Multibonk and Stampede, and buffs from Power Lift and Power Punch, and you have a recipe for trivializing almost every encounter in the game. The downside is that it can kind of be a pain to maintain your partner at 1 HP. Inns and Heal Blocks are right out, of course, but you also need to watch out for levelups and hearts that spawn after battle. Both of these only affect your active partner, so they can be avoided with careful play. Sometimes the Audience will throw hearts at you as well, so you'll need to mercilessly beat them down if they try to. Overall, the Peril Strat probably makes the game a little too easy, so for the sake of fun I wouldn't recommend using it unless it's clearly the best way to get an annoying achievement (e.g. with the Chapter 3 boss). But it's a good thing to keep in your back pocket to use as a last resort. Or a first resort. I'm not the boss of you.
+* **The Peril Strat:** If you don't mind cheese, you can use a simple and incredibly effective strategy known as the Peril Strat. To do so, you need two badges, both available by midway through Chapter 1. The first is Mega Rush P, found in Petalburg (after acquiring the Paper Mode upgrade from Hooktail's Castle), which increases your partner's attack by 5 when they are at 1 HP. The Second is Quick Change, available from Dazzle in the Rogueport Sewers for 8 Star Pieces. In order to utilize the strat, you have to first get your partner to 1 HP. To do this, you can either calculate the damage enemies will do and Defend or Guard as needed, or you can let your partner faint and collect a single heart on the overworld. Just make sure you're not carrying a Life Shroom, or your partner will eat that and make you feel really silly. You can also use the Point Swap item when your FP is at 1. Now that your partner is at 1 HP, they will gain a massive 5 attack boost. And the Quick Change badge means they will never be exposed to attack during battle. Simply switch your damaged partner in, have them attack **FIRST** and then switch them out with Mario before he attacks. Goombella and Yoshi are typically the best partners for this, as (without upgrades) they will go from dealing 1-1 and 1-1-1-1 damage to 6-6 and 6-5-4-3 damage. Add additional boosts from badges like Power Plus P or Power Rush P, the upgraded moves Multibonk and Stampede, and buffs from Power Lift and Power Punch, and you have a recipe for trivializing almost every encounter in the game. The downside is that it can kind of be a pain to maintain your partner at 1 HP. Inns and Heal Blocks are right out, of course, but you also need to watch out for levelups and hearts that spawn after battle. Both of these only affect your active partner, so they can be avoided with careful play. Sometimes the Audience will throw hearts at you as well, so you'll need to mercilessly beat them down if they try to. Overall, the Peril Strat probably makes the game a little too easy, so for the sake of fun I wouldn't recommend using it unless it's clearly the best way to get an annoying achievement (e.g. with the Chapter 3 boss). But it's a good thing to keep in your back pocket to use as a last resort. Or a first resort. I'm not the boss of you.
 * **It should be noted** that [Trials and Tribulations] (https://retroachievements.org/achievement/430320) requires you to beat the pit without any Danger-related badges, meaning you cannot use the Peril Strat.
 
 # 4) Walkthrough
@@ -82,7 +82,7 @@ You can complete the Pit of 100 Trials at any point during or after the story (e
 Some tips about the Pit:
 
 * You can challenge the Pit as many times as you like, but you can only beat the final boss **ONCE.** This is why the [Trials and Tribulations](https://retroachievements.org/achievement/430320) achievement is missable.
-* Each 10 levels you go in the Pit, you get a reward chest. Several of these rewards are exclusive badges, and the level 50 reward is a key item doubling the size of your inventory. Very useful. Every reward room has a pipe to the entrance to bail out - the only other way to exit is death or victory.
+* Each 10 levels you go in the Pit, you get a reward chest. Several of these rewards are exclusive badges, and the level 50 reward is a key item doubling the size of your inventory. Very useful! Every reward room has a pipe to the entrance to bail out - the only other way to exit is death or victory.
 * Dying in the Pit is a full Game Over. You go back to your last save, with all your progress wasted.
 * It may be worth doing more than one partial run of the pit (in fact, it's required for 100% completion), as the rewards can be very useful outside of it. The Strange Sack on Level 50 is particularly useful, and Fire Drive (Level 20) and Zap Tap (Level 30) are decently useful as well.
 * There are two troubles involving the Pit: one to get to level 20 after Chapter 2, and one to get to Level 50 after beating the game. For that reason alone, it's probably worth saving your full run until after the game so that you don't have to go through half of it again.
@@ -102,8 +102,8 @@ This section will focus on collection achievements, such as collecting all the T
 Notes:
 * Tattles are thankfully not missable. Any Tattles of one-time enemies that you miss will be found in Professor Frankly's garbage can.
 * Generally try to get as many items as you can on your first run through, but don't sweat it if you miss some. All necessary areas can be revisited after the game if you need to (with one exception in Chapter 8). What's more, some items can't be collected without certain partners or abilities, so you can't finish some chapters' achievements on your first run anyways.
-* Some items can be found by hitting trees with your hammer or searching bushes. Others can be found by hitting blocks (red blocks are Badges) or hidden blocks.
-* Star Pieces count as items, as do badges and Shine Sprites (I'm pretty sure). Coins from trees, bushes, and blocks, hidden or visible, also count as items. Ms. Mowz will be drawn to all of these items for you.
+* Some items can be found by hitting trees with your hammer or searching bushes. Others can be found by hitting blocks (red blocks are Badges) or hidden blocks. I would try to search every tree and bush on your first pass through to try not to miss anything.
+* Star Pieces count as items, as do badges and Shine Sprites. Coins from trees, bushes, and blocks, hidden or visible, also count as items. Ms. Mowz will be drawn to all of these items for you.
 * An item doesn't count as "picked up" until it enters your inventory. If you don't have room, you can throw the new item away, but it won't count for the achievement. Thankfully, it will respawn in the same spot until it enters your inventory (but once it does, it will no longer respawn even if you throw it away again).
 * When running around to get ingredients or finish Troubles, the Bump Attack badge (Floor 80 of the Pit) is very useful.
 
@@ -339,6 +339,15 @@ Note that if you die, the coin counter will stay, but your achievement progress 
 
 (Thanks to EazyMatt and SirBunting in the comments)
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505935.png">
+
+<big><pre>
+[Draft from Behind (3)](https://retroachievements.org/achievement/430325)
+_Find the hidden entrance to the Trouble Center and talk to the person inside._
+</pre></big>
+
+This can be done as early as after Chapter 2. In East Rogueport, squeeze in the gap between the Trouble Center and the building next door using Paper Mode. Then, use Flurrie to blow away an obstruction hiding the back door to the Trouble Center. Enter and talk to the person within, and the achievement is yours.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505899.png">
 
 <big><pre>
@@ -408,7 +417,7 @@ The condition is always "use a special move," but you don't actually need to to 
 
 Flaunting for the Fans is marked as missable, although you can rematch Rawk Hawk after Chapter 3. Just to be safe, I would recommend getting it the first time around, just in case something in the achievement logic prevents you from getting it in the rematch.
 
-After beating Rawk Hawk, it is a good idea to save **immediately** to prepare for the next boss fight. **Once you investigate the ghost in the Champion's room, you willnot be able to leave the Glitz Pit hallway,** so make sure you're prepared to do the missable boss achievement for this chapter before you continue.
+After beating Rawk Hawk, it is a good idea to save **immediately** to prepare for the next boss fight. **Once you investigate the ghost in the Champion's room, you will not be able to leave the Glitz Pit hallway,** so make sure you're prepared to do the missable boss achievement for this chapter before you continue.
 
 (Credit to gotenks and 14ausher in the comments for parallel thinking)
 
@@ -512,7 +521,257 @@ Before you leave the Creepy Steeple, make sure to heal and save again. Also, if 
 
 The trip back to Twilight Town can be pretty brutal without a partner. Don't be shy about avoiding enemies or running from battle, as you can very easily get overwhelmed, especially if Crazy Dayzees put you to sleep.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505855.png">
 
+<big><pre>
+[Shadow Beauty (5)](https://retroachievements.org/achievement/446721)
+_Have Vivian join the party!_
+</pre></big>
+
+Story-related, cannot be missed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505874.png">
+
+<big><pre>
+[Ghost in Plumber's Clothing (5)](https://retroachievements.org/achievement/446722)
+_Defeat Doopliss in Creepy Steeple and obtain the Ruby Star._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505857.png">
+
+<big><pre>
+[I Fight My Friends (10)](https://retroachievements.org/achievement/446758)
+_Defeat Doopliss in Chapter 4 after defeating all your partners._
+</pre></big>
+
+This will likely be a longer battle than the first one, as we have to work our way through all of Mario's partners. It may be a good idea to bring HP and FP restoring items. Do remember that you can get unlimited Golden Leaves (which restore 10 FP each) right here in Creepy Steeple. 
+
+Anyways, simply battle as you see fit. Each partner shouldn't pose too much of a threat, and most are completely nullified with a defense buff from Power Lift. Koops is especially easy - simply jump on him and he will flip onto his back, unable to attack. Use Sweet Treat or items as needed to keep your HP and FP up, and remember to save Doopliss himself for the end, and you shouldn't have too much trouble with this one. 
+
+When you return to Rogueport, **make sure** that you have the Hammerman badge from Charlieton (180 coins) **before you depart for Keelhaul Key.** If you don't, you will lock yourself out of the missable boss achievement for Chapter 5. The Hammer Throw badge will also come in handy (for once), so pick that up from the Twilight Trail if you haven't already (You probably have, as it's pretty hard to miss).  
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506725.png">
+
+<big><pre>
+[Mysterious Trouble (5)](https://retroachievements.org/achievement/446738)
+_Complete the anonymous trouble for a special reward..._
+</pre></big>
+
+After Chapter 4, you can complete the "Elusive badge!" Trouble from the Trouble Center in order to unlock Ms. Mowz. This Trouble requires you to go all the way back to Hooktail's lair, and use Flurrie to uncover a hidden chest in the middle of the room. If you really wanted, you could combine this with the trip back for the Up Arrow available after Chapter 5, but Ms. Mowz' ability is so useful for the "collect all items' achievements, that I would recommend getting her as soon as you can. Besides, you'll need to make a trip back for the "Try to find me!" Trouble anyways (Unfortunately, you can't do that trouble while doing the Ms. Mowz one, as you can only have one Trouble active at a time, and the badge for Ms. Mowz is not spawned unless the Trouble is active).
+
+Ms. Mowz is not exceptional in combat, although her ability to pierce defense can come in handy sometimes. Her overworld ability is absolutely invaluable for this run, though, as stated above. The ability works like this: when you press X, she will sniff, and then if there's an item anywhere on the screen, she will tell you. She will also point either left or right, and this will tell you what direction the item is in. This will help you pinpoint the location of the item on one axis. If you don't find it at the point where she switches between left and right, the item may be further back on the screen, or it may be up/down on a different floor. When near an item, Ms. Mowz will start sniffing on her own, and when X is pressed she will do a flip and say the item is close by. Finally, if there are any items (coins, hearts, flowers) from an enemy battle, Mowz will count that as an item, so either collect them or wait for them to despawn.
+
+While revisiting Hooktail's Castle, try to get items for the [Over the Meadows](https://retroachievements.org/achievement/430284) achievement if you haven't already. There are several Star Pieces in Spin Jump panels that you couldn't get the first time through.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505926.png">
+
+<big><pre>
+[Bonked and Bumped (2)](https://retroachievements.org/achievement/430301)
+_Whack Whacka until he does not want to be whacked anymore._
+</pre></big>
+
+_"That's a rare Whacka. I don't think you see many of his kind anymore, nope. If you whack a Whacka, they drop a Whacka Bump. Those are supposed to be delicious. They fetch a high price in gourmet auctions, too. Yup, super-precious delicacies. Still, whacking a defenseless creature to get one... You'd never do that, right, Mario?"_ - Goombella
+
+Despite what it says at the top of this guide, this might actually be the hardest achievement in the game (because you have to carry the weight of what you've done). 
+
+Whacka is an endangered species that appears on the north end of the Beach in Keelhaul Key. If you hit him with a hammer, he will drop a Whacka Bump, an item that heals 25 HP and 25 FP. Simply leave the screen and come back to make him respawn. You can hit Whacka 8 times before he leaves for good.
+
+You don't need to whack him all 8 times in a row, though - Whacka will be waiting for you whenever you need him. Also, it's probably worth keeping at least 1 Whacka Bump to cook with a Golden Leaf into a Zess Deluxe, as that's probably the easiest way to get one.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505858.png">
+
+<big><pre>
+[Bombardio Bucko (5)](https://retroachievements.org/achievement/430300)
+_Have Admiral Bobbery join the party!_
+</pre></big>
+
+Story-related, impossible to miss.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505875.png">
+
+<big><pre>
+[Accursed Waters (5)](https://retroachievements.org/achievement/430302)
+_Receive the unspeakably dreadful curse of being able to turn into a paper boat._
+</pre></big>
+
+Story-related, impossible to miss.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505860.png">
+
+<big><pre>
+[Plundering the Booty (5)](https://retroachievements.org/achievement/430340)
+_Defeat Cortez at the end of Pirate's Grotto and obtain the Sapphire Star._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505861.png">
+
+<big><pre>
+[A Pirate uses his Sword (10)](https://retroachievements.org/achievement/430303)
+_Defeat Cortez with the Hammerman badge equipped and while only using Bobbery the entire fight._
+</pre></big>
+
+**Make sure** you buy the Hammerman badge from Charlieton in Rogueport before leaving for Keelhaul Key in Chapter 5, otherwise you will lock yourself out of this achievement! (Thanks to Aquator in the comments for also warning people).
+
+This battle has three phases (each with 20 HP), and during the third phase, the boss will be floating in the air along with his four swords, meaning Mario's Hammer and Bobbery won't be able to reach him. As 14ausher notes, this means that attack items will be pretty essential. Thunder Rages (from Twilight Town) are probably the best, but if you don't have them, then Fire Flowers or Ice Storms from Keelhaul Key will get the job done. Note that Earth Quakes and POW blocks won't work, as the enemies are not grounded.
+
+The Hammerman badge boosts your power by 1, but prevents you from using any Jump attacks. This means that it's a good idea to reconfigure your badge setup for this battle. Any Jump attacks like Multibounce or Power Bounce are out, of course. You can also get rid of Spike Shield or Ice Power if you have them equipped. Finally, as we will be only using Bobbery, Quick Change can be ditched if you have it. Using your new wealth of BP, I would recommend equipping Hammerman itself, as well as Power Smash and Hammer Throw (perhaps the one time in recorded history that this badge is useful), assuming you have them. Use any remaining BP as you see fit, perhaps with a Power Plus or some HP/FP Plus badges. Cortez is also 50% susceptible to Confuse, so you could bring Head Rattle if you really wanted to. Make sure you heal, save, and have Bobbery out, and enter the ship to start the fight.
+
+The first two phases of the fight aren't too bad. Just use Power Smash with Mario and Bomb with Bobbery, and heal with Sweet Treat or items as needed. Cortez has a charge attack that we really have no option but to tank, so keep an eye on your and your partner's health.
+
+The third phase is where things can go south if you're not prepared. In this phase, Cortez will start floating, as will all 4 of his weapons. On Cortez' turn, each weapon will do its own attack (as will Cortez himself), meaning it is imperative that we deal with them to avoid taking massive damage. Multi-target attack items are the best way, and since Bobbery can't do much else, it's a good idea to have him use them. Thunder Rages will defeat the weapons outright, and do the most damage to Cortez. If you don't have them, Fire Flowers will do 3 damage, which is not enough to KO the weapons. However, they will burn the weapons (100% chance), meaning that they will go down after they attack once. Ice Storms also do 3 damage, and have an 85%% chance to freeze the weapons (and a 25% chance to freeze Cortez, if you're lucky), which might actually be preferable to KOing them. In any case, if you KO the weapons, they will come back after a few turns, so make sure you bring a good amount of items to use.
+
+Meanwhile, Mario should use try to focus on taking down Cortez. Cortez has 20 HP during this round, and will eat the audience members souls' to heal fully when he gets low, effectively giving him 40 HP during this phase. Because he's floating. normal Hammer attacks and Power Smash won't work. I highly recommend using Hammer Throw for consistent easy damage. If you don't have Hammer Throw for whatever reason, your best option is likely either to use items along with Bobbery or to use Special moves like Earth Tremor or Art Attack. Earth Tremor will take the weapons out too if you get a high enough Action Command, which is probably the best move if you run out of items. Art Attack will let you focus damage on Cortez himself, but has a steep 4 SP cost, which, when combined with Cortez nerfing your SP gain by eating half the audience, may leave you without enough resources to finish the fight. If you're in this situation, it might be worth fishing for a freeze with Ice Storms and using Art Attack to move in for the kill, as (I believe) Cortez will be unable to heal himself if he is frozen.
+
+After defeating Cortez, make sure that you change your badge setup back to whatever you prefer before the next boss fight.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505876.png">
+
+<big><pre>
+[Giving no Quarter (5)](https://retroachievements.org/achievement/430328)
+_Defeat Lord Crump in a ship battle._
+</pre></big>
+
+In this battle, Crump will fight alongside an X-Naut platoon. You should try and focus on Crump, as he will summon more X-Nauts if you defeat them. Using multi-target attacks like Fiery Jinx can be a good idea to save some damage, though. Crump has 30 HP, but will run offstage to heal himself back up to full after the first bar is depleted, giving him effectively 60 HP. During the second phase, the X-Naut platoon will roll up into a ball, dealing 5 damage to both characters on their turn, so make sure you keep both characters healthy. Keep your focus on Crump, and you should send him packing without too much trouble.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505954.png">
+
+<big><pre>
+[Shining Even Further (25)](https://retroachievements.org/achievement/430322)
+_Upgrade every partner to Ultra Rank._
+</pre></big>
+
+After Chapter 5, you'll probably see Merlon standing just outside his house. Talk to him to learn about a hidden treasure in Hooktail's Castle that will be very useful. The treasure is located just beyond the room where the black chest was - in the room with the falling spike ceiling, there is a crack in the eastern wall that Bobbery can blow up. This treasure turns out to be an underwhelming Up Arrow, but bringing it back to Merlon will allow you to upgrade your partners to Ultra Rank. While you're in Hooktail's Castle, you might want to do the "Try to find me!" or "Elusive badge!" Trouble if you haven't already.
+
+At this point you can have up to 32 Shine Sprites, meaning you should be able to fully upgrade several of your partners. If you're struggling to choose, here are my suggestions:
+
+* Goombella gains Rally Wink, which gives Mario an extra turn. Great for flexibility and for Mario-centric builds.
+* Yoshi gains Stampede, an absolutely busted move that hits every enemy (despite it saying  grounded, it actually hits everyone) 6 times for 1 damage. While this doesn't sound all that impressive at first, if you stack enough attack boosts, you will be able to absolutely shred everything on the field. 
+* Koops gains Shell Slam, an attack that hits all enemies and pierces Defense. A great move for enemies with high Defense, and is especially useful for the Pit.
+* Bobbery gains Bobombast, a powerful move that attacks all enemies on the field. It has a very high FP cost (9 by default), meaning it's often not economical to use, but can be good if you have no other options. Having an Ultra Rank Bobbery will also probably be useful for the missable boss achievement in Chapter 6, as he has the largest HP pool of all the partners when fully upgraded.
+
+As for the rest, here's why I might wait on themL
+
+* Vivian's first upgrade is quite good - Fiery Jinx is very useful, especially for the point in the game which you get it. For whatever reason, though, Fiery Jinx specifically doesn't increase its damage with Ultra Rank, and Vivian's new move, Infatuate, is situational at best. 
+* Flurrie was very useful for me during my Bonetail fight, as she could basically keep herself alive and do some decent damage with Lip Lock. I would definitely get her to Ultra Rank before you challenge the Pit, especially if you're going for Trials and Tribulations. Her lack of AoE attacks or devastating single-target damage means she's outclassed in most other situations, though, so she's probably not a pritority unless you're gearing up for an early Pit clear.
+* Ms. Mowz' most useful move is probably Kiss Thief, and she has that from the start. Love Slap piercing defense can come in handy sometimes, but you'll typically have much better options with other partners, like Shell Slam or Lip Lock.
+
+By the midpoint of Chapter 7, you will have enough Shine Sprites to Ultra-rank everyone, so don't worry about missing out. If you want to reassign upgrades, you can even do that by visiting Chet Rippo in the Rogueport underground.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505902.png">
+
+<big><pre>
+[A Hundred Strong (3)](https://retroachievements.org/achievement/446723)
+_Watch Frankie confess his true love to Francesca._
+</pre></big>
+
+Story-related, impossible to miss.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505903.png">
+
+<big><pre>
+[Stewing Over a Mystery (2)](https://retroachievements.org/achievement/446724)
+_Solve the mystery of the stolen stew._
+</pre></big>
+
+Story-related, impossible to miss.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505904.png">
+
+<big><pre>
+[Deadly Diary (0)](https://retroachievements.org/achievement/446763)
+_Didn't anyone ever tell you not to read through other people's things?_
+</pre></big>
+
+After retrieving the ghost's diary from the baggage car, you can read it by going to your key items in your inventory. Note that this will instantly give you a Game Over, so save before you do. If you give the diary back to the ghost without reading it, you will miss this achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505905.png">
+
+<big><pre>
+[A Sticky Situation (3)](https://retroachievements.org/achievement/446725)
+_Solve the mystery of the sticky, yummy explosion._
+</pre></big>
+
+Story-related, impossible to miss.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505906.png">
+
+<big><pre>
+[Spring In Your Step (5)](https://retroachievements.org/achievement/446726)
+_Obtain the Ultra Boots._
+</pre></big>
+
+Story-related, impossible to miss. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505863.png">
+
+<big><pre>
+[It's a Smorgasbord! (5)](https://retroachievements.org/achievement/446727)
+_Defeat Smorg on top of the Excess Express._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505864.png">
+
+<big><pre>
+[It's Just Like a Real RPG (10)](https://retroachievements.org/achievement/446762)
+_Defeat Smorg without landing any successful Action Commands._
+</pre></big>
+
+For this achievement, you're allowed to use Special moves (and can do their inputs), use items, use Guards or Superguards, or use attacks so long as you don't succeed the Action Command. If a move has different "levels" of succeeding the action command (like Bobombast), you can only use the bare minimum or else it will void the achievement. Before fighting the boss, pick up a few Thunder Rages, Super Shrooms, and Maple Syrups at the train's item shop. You can talk to the clerk to wake him up if you have anything useful in storage. You can also change around your badges - get rid of any that rely on successful action commands, like Power Bounce, as well as ones like Spike Shield that won't be useful during this fight. If you have Jumpman equipped, I would remove it too - hammer attacks will be useful, as jumps will have their damage cut in half due to the lack of Action Commands. Use your spare BP to equip Power Smash, Power Plus badges (especially P), HP/FP plus badges, FLower Saver, and Double Dip if you have it. 
+
+The first phase will feature three tentacles that must be defeated before you can damage the core. Use a Thunder Rage to open the battle, and then attack the core. Bobbery is a good choice for a partner - his Bomb does decent damage even if you fail the action command. For Mario, either Power Smash or regular Hammer is probably your best bet for damage while failing the Action Command. On the second turn, have Mario use Power Lift and continue attacking with your partner. At this point, the tentacles should return and attack immediately. They will each do 5 damage, but a defense boost from Power Lift will help a lot. From this point forward, if you have Double Dip, have Mario play a support role, using Thunder Rage and healing items as necessary, and Power Smash when he can. Have him use Power Lift again when it runs out (Note that failed attacks won't generate Star Power, so unless you Appeal you'll only have six points for the entire fight). Have Bobbery attack using Bomb when the core is exposed. During the second phase, the three tentacles will be replaced by a large claw that will deal 10 damage to Mario **and** his partner every turn. The good news is that the core is now unprotected, so you can attack it directly without defeating the claw. It's still probably worth taking the claw out, though, so use two Thunder Rages with Double Dip to 
+
+If you don't have Double Dip, the fight might be a little harder. You should still grab Thunder Rages, as they're by far the best way to get rid of the tentacles. The problem is that it's hard to keep up the attack tempo if you have to use a full turn for healing, especially if you only have access to Super Shrooms. You might need to play more defensively, using Appeals, Sweet Treats (Sweet Feast is probably infeasible with needing 5 SP), and Earth Tremor. Or you might want to play more agressively, going all in on power-boosting badges and using Power Lift and Bomb / Power Smash to get through the second phase quickly before you take too much damage.
+
+(Thanks to EazyMatt, JaxonH99, Leviathan01, PerilKnight, 14ausher, rtarroyo, SirBunting, BlitzsBeast, and Xelrog for their contributions in the comments!)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505933.png">
+
+<big><pre>
+[Wahrio (3)](https://retroachievements.org/achievement/430307)
+_Combine the powers of L and W._
+</pre></big>
+
+Inside the hidden chamber in the Poshley Sanctum, you can find the L Emblem in the northwest corner of the room. To get there, you'll have to Spring Jump up to the pipes crossing the room (stand on the star emblem on the ground), shimmy to the left, and repeat a few more times to get to the third level. When you equip the L emblem, your clothes will change to look like Luigi's. All is not lost, however, as you can then purchase the W Emblem from Charlieton in Rogueport for 360 coins. Equipping this badge will change your clothes to look like Wario. An improvement, to be sure, but in order to unlock your final form, you will need to equip both the L emblem and the W emblem at the same time, changing your clothes to look like Waluigi. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505907.png">
+
+<big><pre>
+[Like It's June 1996 (3)](https://retroachievements.org/achievement/446728)
+_Obtain the Garnet Star and end Chapter 6._
+</pre></big>
+
+Story-related, impossible to miss. 
+
+After Chapter 6, Lumpy will return to Rogueport - if you invested with him, visit him again to earn your achievement (but make sure to spend as much as you can first).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505908.png">
+
+<big><pre>
+[Power Pounder (5)](https://retroachievements.org/achievement/430310)
+_Obtain the Ultra Hammer._
+</pre></big>
+
+Story-related, cannot be missed. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505909.png">
+
+<big><pre>
+[Wondering Whence White's Whereabouts (5)](https://retroachievements.org/achievement/430311)
+_Convince the mayor of Fahr Outpost to use their cannon._
+</pre></big>
+
+Story-related, cannot be missed. Once you reach Fahr Outpost, you have access to all the Shine Sprites in the game, and can Ultra-rank all your partners. Merluvlee in the Rogueport Underground can help you find any Shine Sprites you're missing.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505910.png">
+
+<big><pre>
+[Dunce Destroyer (3)](https://retroachievements.org/achievement/430313)
+_Fail the 66th Annual Quirk Quiz and win the fight afterwards._
+</pre></big>
+
+Upon failing the quiz, you will fight 2 X-Yuxes. They aren't too bad on their own, but if they manage to Stop you with one of their attacks, things will go south fast. If they get 4 mini X-Yuxes up, they will unleash a devastating beam attack that will likely leave you Stopped, so make sure you use an AoE attack like Fiery Jinx or Stampede to take them out before they have a chance to. 
 
 ## Step 2: Pit of 100 Trials | **Total points: 999**
 
@@ -524,7 +783,29 @@ Empty Dummy Step, remove if unnecessary.
 
 ## Step 4: Cleanup/Misc | **Total points: 999**
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505931.png">
+
+<big><pre>
+[Should I Remember This? (2)](https://retroachievements.org/achievement/446764)
+_Take the Toad kid's quiz on the Excess Express._
+</pre></big>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506726.png">
+
+Any time after Chapter 6, there is a chance that a Toad Kid will be sitting in room 007, and will give you a quiz about the events of _Paper Mario_ on the N64. If you don't get him, you can either finish the trip normally or reset the game to try again. 
+
+(Thanks to Leviathan01 in the comments)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505934.png">
+
+<big><pre>
+[Fortune's Favor (5)](https://retroachievements.org/achievement/430324)
+_Become charmed by Merlee's special path._
+</pre></big>
+
+Merlee is a fortune teller found in the Rogueport Underground, accessible after Chapter 1. She is found in the pipe near the plane panel leading to Chapter 1, just go into the house in the background. For this achievement, you must buy the 50-coin "Special Path."
+
+Merlee's charm will kick in randomly during and after battle, and will boost Mario's attack, defense, or the amount of Star Points or Coins earned after battle. The Special Path can be very useful during the Pit of 100 Trials.
 
 <big><pre>
 [Shopaholic (25)](https://retroachievements.org/achievement/430329)
