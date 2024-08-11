@@ -5,7 +5,7 @@
 #### About SP Items
 
 > [!NOTE]
-> SP Items can appear depending on the difficulty (Easy/Normal or Hard/Very Hard)
+> SP Items can appear depending on the difficulty (Easy / Normal or Hard / Very Hard)
 > - Easy / Normal: You can only start with one path, either A or B.
 > - Hard / Very Hard: You can only start with one path, either C or D.
 > - You can only pick up 8 SP Items per playthrough.
@@ -249,6 +249,49 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]
 | ![](https://media.retroachievements.org/Badge/477238.png) | Below Freezing Point - 8 SP Items | Complete "Below Freezing Point" with 8 SP Items               |
 | ![](https://media.retroachievements.org/Badge/477239.png) | Below Freezing Point - SP Items   | Obtain all "Below Freezing Point" SP Items [Infinity Allowed] |
 
+<details><summary>Easy / Normal</summary>
+
+| SP Item           | Room                             | Character | Path A | Path B |
+| ----------------- | -------------------------------- | :-------: | :----: | :----: |
+| "Evolution"       | B7F - chemical storage room      |  `Yoko`   |   ✅   |   ✅   |
+| DNA Model         | B7F - laboratory                 |    Any    |   ❌   |   ✅   |
+| Cool sunglasses   | B7F - laboratory                 |  `Cindy`  |   ✅   |   ✅   |
+| "Family Talk"     | B7F - laboratory                 |  `Mark`   |   ✅   |   ✅   |
+| Fax               | B7F - south passage              |    Any    |   ✅   |   ✅   |
+| Dangerous liquid  | B7F - chemical disposal room     |    Any    |   ✅   |   ❌   |
+| Small Massager    | B7F - duct                       | `Alyssa`  |   ❌   |   ✅   |
+| Name plate 3      | B6F - south passage              |    Any    |   ✅   |   ❌   |
+| Expired ID card   | B6F - security center            |    Any    |   ✅   |   ❌   |
+| "Long Marriage"   | B6F - security center            |  `Mark`   |   ✅   |   ❌   |
+| Motion Watch      | B6F - security center            | `George`  |   ❌   |   ✅   |
+| White T-Shirt     | B6F - security center            |  `Kevin`  |   ✅   |   ✅   |
+| "Fun Gardening"   | B6F - east area passage          |  `Mark`   |   ❌   |   ✅   |
+| Work gloves       | B6F - east area passage          |  `David`  |   ✅   |   ❌   |
+| Backup glasses    | B6F - break room                 |    Any    |   ✅   |   ❌   |
+| Yoko's lab coat   | B6F - break room                 |    Any    |   ❌   |   ✅   |
+| Lightweight Shoes | B6F - break room                 |   `Jim`   |   ✅   |   ✅   |
+| "Seize Tomorrow!" | B6F - break room                 |  `Yoko`   |   ✅   |   ✅   |
+| Steering Wheel    | B6F - break room                 |  `Kevin`  |   ✅   |   ✅   |
+| Chess watch       | B5F - emergency passage          |    Any    |   ❌   |   ✅   |
+| Steel Chain       | B5F - area C passage             |  `David`  |   ❌   |   ✅   |
+| Incense           | B5F - area B passage             | `Alyssa`  |   ✅   |   ❌   |
+| Puzzle Watch      | B5F - computer room              | `George`  |   ✅   |   ✅   |
+| Bloody lab coat   | B4F - Culture Room               |    Any    |   ✅   |   ✅   |
+| Light Blue Shirt  | B4F - Culture Room               |  `Cindy`  |   ✅   |   ✅   |
+| Sportswear Top    | B4F - Culture Room               | `Alyssa`  |   ✅   |   ✅   |
+| Frozen Seeds      | B4F - low temperature laboratory |    Any    |   ✅   |   ❌   |
+| Open-neck Shirt   | B4F - low temperature laboratory |  `David`  |   ✅   |   ✅   |
+| Monica's barrette | B4F - turntable room             |    Any    |   ✅   |   ✅   |
+| Empty ink ribbon  | B4F - west area passage          |    Any    |   ✅   |   ✅   |
+| Name plate 1      | B4F - Duct                       |    Any    |   ✅   |   ✅   |
+| Belly Watch       | B4F - Main shaft                 | `George`  |   ✅   |   ❌   |
+| Blue Umbrella     | Turn Table - Marshaling yard     |    Any    |   ✅   |   ✅   |
+| Japanese Clogs    | Turn Table - Marshaling yard     |   `Jim`   |   ✅   |   ✅   |
+</details>
+
+<details><summary>Hard / Very Hard</summary>
+
+</details>
 
 ---
 
