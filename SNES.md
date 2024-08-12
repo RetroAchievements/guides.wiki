@@ -6,7 +6,7 @@ List of Guides (Alphabetical)
 |Final Fantasy VI|[Full](Final-Fantasy-VI-(SNES))|[341](https://retroachievements.org/game/341)|
 |Go Go Ackman|[Full](Go-Go-Ackman-(SNES))|[2945](https://retroachievements.org/game/2945)|
 |Illusion of Gaia|[[m]](Illusion-of-Gaia-(SNES))|[945](https://retroachievements.org/game/945)|
-|Legend of Zelda, The: A Link to the Past|[Full](The-Legend-of-Zelda,-A-Link-to-the-Past-(SNES))|[355](https://retroachievements.org/game/355)|
+|Legend of Zelda, The: A Link to the Past|[Full](https://github.com/RetroAchievements/guides/wiki/Legend-of-Zelda,-The:-A-Link-to-the-Past-(SNES))|[355](https://retroachievements.org/game/355)|
 |Ogre Battle: March of the Black Queen|[Full](https://github.com/RetroAchievements/guides/wiki/Ogre-Battle:-March-of-the-Black-Queen-(SNES))|[1412](https://retroachievements.org/game/1412)|
 |Shadowrun|[Full](Shadowrun-(SNES))|[566](https://retroachievements.org/game/566)|
 |Soul Blazer|[Full](Soul-Blazer-(SNES))|[1168](https://retroachievements.org/game/1168)|
