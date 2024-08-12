@@ -398,6 +398,50 @@ Obtain all "The Hive" Events [Infinity Allowed]
 | ![](https://media.retroachievements.org/Badge/477245.png) | The Hive - 8 SP Items | Complete "The Hive" with 8 SP Items               |
 | ![](https://media.retroachievements.org/Badge/477288.png) | The Hive - SP Items   | Obtain all "The Hive" SP Items [Infinity Allowed] |
 
+<details><summary>Easy / Normal</summary>
+
+| SP Item               | Room                             | Character | Path A | Path B |
+| --------------------- | -------------------------------- | :-------: | :----: | :----: |
+| Sit-up Machine        | Rooftop                          | `Alyssa`  |   ❌   |   ✅   |
+| Nuts & Bolts          | Rooftop                          |  `David`  |   ✅   |   ❌   |
+| Awful strap           | 3F - Room 301                    |  `Yoko`   |   ❌   |   ✅   |
+| Basketball uniform    | 3F - Room 302                    |   `Jim`   |   ✅   |   ✅   |
+| Long Underwear        | 3F - Room 302                    | `George`  |   ✅   |   ✅   |
+| Sandals               | 3F - Room 302                    |  `Cindy`  |   ✅   |   ✅   |
+| "Discipline"          | 3F - Nurses' center              |  `Mark`   |   ❌   |   ✅   |
+| Sexy Lipstick         | 3F - Nurses' center              |  `Cindy`  |   ✅   |   ❌   |
+| Travel Brochure       | 3F - passage                     |  `Mark`   |   ✅   |   ✅   |
+| Advanced glasses      | 2F - Nurses' station             |  `Yoko`   |   ✅   |   ✅   |
+| Diet Pills            | 2F - Nurses' station             | `Alyssa`  |   ✅   |   ❌   |
+| Health promo poster   | 2F - passage                     |    Any    |   ✅   |   ✅   |
+| Subway Time Table     | 2F - passage                     |   `Jim`   |   ✅   |   ✅   |
+| "DNA Diagrams"        | 1F - doctors' station            |  `Yoko`   |   ✅   |   ❌   |
+| Old Watch             | 1F - doctors' station            | `George`  |   ❌   |   ✅   |
+| Hursh's razor         | 1F - Office                      |    Any    |   ✅   |   ❌   |
+| Expensive Makeup      | 1F - Office                      | `Alyssa`  |   ✅   |   ✅   |
+| Black Umbrella        | 1F - Hall                        |    Any    |   ✅   |   ✅   |
+| Tomato juice          | 1F - Hall                        |    Any    |   ✅   |   ✅   |
+| Doctor's ID card      | 1F - central waiting room        |    Any    |   ❌   |   ✅   |
+| Insurance Guide       | 1F - passage                     |  `Kevin`  |   ✅   |   ✅   |
+| Pocket Watch          | 1F - Night reception             | `George`  |   ✅   |   ❌   |
+| Stockings (white)     | 1F - Locker room                 |    Any    |   ✅   |   ✅   |
+| Leather Jacket        | 1F - Locker room                 |  `David`  |   ✅   |   ✅   |
+| Chris's x-ray picture | 1F - Examination room            |    Any    |   ✅   |   ❌   |
+| Power Vitamin         | 1F - Examination room            |  `Mark`   |   ✅   |   ❌   |
+| Deformed body model   | 1F - Treatment room              |    Any    |   ✅   |   ✅   |
+| Surgical gloves       | 1F - Treatment room              |    Any    |   ❌   |   ✅   |
+| Angel set             | B1F - reposing room              |    Any    |   ❌   |   ✅   |
+| Hair Growth Formula   | B1F - reposing room              |    Any    |   ✅   |   ✅   |
+| Miniature car         | B1F - elevator control room      |  `Kevin`  |   ❌   |   ✅   |
+| Strainer              | B1F - waste liquid disposal room |  `David`  |   ❌   |   ✅   |
+| Old Cigarette Box     | B1F - waste liquid disposal room |  `Kevin`  |   ✅   |   ✅   |
+| Lion Knife            | B2F - Underpass entrance         |  `David`  |   ❌   |   ✅   |
+</details>
+
+<details><summary>Hard / Very Hard</summary>
+
+</details>
+
 ---
 
 ### Hellfire
@@ -475,6 +519,14 @@ Obtain all "Hellfire" Events [Infinity Allowed]
 | ![](https://media.retroachievements.org/Badge/477194.png) | Hellfire - 8 SP Items | Complete "Hellfire" with 8 SP Items               |
 | ![](https://media.retroachievements.org/Badge/477294.png) | Hellfire - SP Items   | Obtain all "Hellfire" SP Items [Infinity Allowed] |
 
+
+<details><summary>Easy / Normal</summary>
+
+</details>
+
+<details><summary>Hard / Very Hard</summary>
+
+</details>
 ---
 
 ### Decisons, Decisions
@@ -563,5 +615,12 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]
 | ![](https://media.retroachievements.org/Badge/477260.png) | Decisions, Decisions - 8 SP Items | Complete "Decisions, Decisions" with 8 SP Items               |
 | ![](https://media.retroachievements.org/Badge/477314.png) | Decisions, Decisions - SP Items   | Obtain all "Decisions, Decisions" SP Items [Infinity Allowed] |
 
+<details><summary>Easy / Normal</summary>
+
+</details>
+
+<details><summary>Hard / Very Hard</summary>
+
+</details>
 
 ## Master
