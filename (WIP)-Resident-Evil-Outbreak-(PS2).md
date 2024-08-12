@@ -291,6 +291,40 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]
 
 <details><summary>Hard / Very Hard</summary>
 
+| SP Item                   | Room                             | Character | Path C | Path D |
+| ------------------------- | -------------------------------- | :-------: | :----: | :----: |
+| Cute Sneakers             | B8F - platform                   |  `Yoko`   |   ✅   |   ✅   |
+| Different color shoes     | B8F - elevator                   |    Any    |   ✅   |   ✅   |
+| Silver framed photo stand | B7F - chemical storage room      |    Any    |   ✅   |   ❌   |
+| "Evolution"               | B7F - chemical storage room      |  `Yoko`   |   ❌   |   ✅   |
+| Chess chart               | B7F - east passage               |    Any    |   ✅   |   ✅   |
+| DNA Model                 | B7F - laboratory                 |    Any    |   ❌   |   ✅   |
+| "From Sea to Land"        | B7F - laboratory                 |  `Yoko`   |   ✅   |   ❌   |
+| Dangerous liquid          | B7F - chemical disposal room     |    Any    |   ✅   |   ✅   |
+| Small Massager            | B7F - duct                       | `Alyssa`  |   ✅   |   ❌   |
+| Name plate 2              | B6F - break room                 |    Any    |   ✅   |   ✅   |
+| Expired ID card           | B6F - security center            |    Any    |   ✅   |   ❌   |
+| Motion Watch              | B6F - security center            | `George`  |   ❌   |   ✅   |
+| "Long Marriage"           | B6F - security center            |  `Mark`   |   ✅   |   ❌   |
+| Work gloves               | B6F - east area passage          |  `David`  |   ✅   |   ❌   |
+| Rare Card                 | B6F - east area passage          |   `Jim`   |   ❌   |   ✅   |
+| Bermuda Shorts            | B6F - break room                 |  `Mark`   |   ✅   |   ✅   |
+| Car magazine              | B6F - break room                 |  `Kevin`  |   ✅   |   ✅   |
+| "Seize Tomorrow!"         | B6F - break room                 |  `Yoko`   |   ✅   |   ❌   |
+| Sport Sunglasses          | B6F - break room                 | `George`  |   ✅   |   ✅   |
+| Name plate 3              | B6F - south passage              |    Any    |   ❌   |   ✅   |
+| Rare Shoes                | B6F - duct                       |   `Jim`   |   ✅   |   ✅   |
+| Rainbow color ring        | B5F - area c passage             |    Any    |   ✅   |   ❌   |
+| Silver Nail               | B5F - emergency passage          |  `David`  |   ✅   |   ✅   |
+| Incense                   | B5F - area B passage             | `Alyssa`  |   ❌   |   ✅   |
+| Women's sunglasses        | B5F - computer room              | `Alyssa`  |   ✅   |   ✅   |
+| Empty ink ribbon          | B4F - west area passage          |    Any    |   ✅   |   ✅   |
+| Belly Watch               | B4F - main shaft                 | `George`  |   ✅   |   ❌   |
+| Mr. Raccoon Badge         | B4F - culture room               |  `Cindy`  |   ✅   |   ✅   |
+| Frozen Seeds              | B4F - low temperature laboratory |    Any    |   ✅   |   ✅   |
+| Soft Blanket              | B4F - low temperature laboratory |  `Kevin`  |   ✅   |   ✅   |
+| Hunter's claw             | B4F - turntable room             |    Any    |   ❌   |   ✅   |
+| Bunny Bow Tie             | B4F - turntable room             |  `Cindy`  |   ✅   |   ❌   |
 </details>
 
 ---
