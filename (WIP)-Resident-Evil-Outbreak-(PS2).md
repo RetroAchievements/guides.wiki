@@ -440,6 +440,47 @@ Obtain all "The Hive" Events [Infinity Allowed]
 
 <details><summary>Hard / Very Hard</summary>
 
+| SP Item               | Room                             | Character | Path C | Path D |
+| --------------------- | -------------------------------- | :-------: | :----: | :----: |
+| Sit-up Machine        | Rooftop                          | `Alyssa`  |   ✅   |   ❌   |
+| Nuts & Bolts          | Rooftop                          |  `David`  |   ❌   |   ✅   |
+| Awful strap           | 3F - Room 301                    |  `Yoko`   |   ❌   |   ✅   |
+| Shoe Repair Kit       | 3F - Room 301                    |   `Jim`   |   ✅   |   ❌   |
+| Earthworm toy         | 3F - Room 302                    |    Any    |   ❌   |   ✅   |
+| Tin Watch             | 3F - Room 302                    | `George`  |   ✅   |   ✅   |
+| Allegation memo       | 3F - Nurses' center              |    Any    |   ❌   |   ✅   |
+| "Discipline"          | 3F - Nurses' center              |  `Mark`   |   ❌   |   ✅   |
+| Sexy Lipstick         | 3F - Nurses' center              |  `Cindy`  |   ✅   |   ❌   |
+| Travel Brochure       | 3F - passage                     |  `Mark`   |   ✅   |   ✅   |
+| Wonder nurse's hat    | 2F - Nurses' station             |    Any    |   ❌   |   ✅   |
+| Advanced glasses      | 2F - Nurses' station             |  `Yoko`   |   ✅   |   ❌   |
+| Diet Pills            | 2F - Nurses' station             | `Alyssa`  |   ❌   |   ✅   |
+| Health promo poster   | 2F - passage                     |    Any    |   ❌   |   ✅   |
+| Exercise Shoes        | 2F - Room 202                    |  `Yoko`   |   ❌   |   ✅   |
+| "Sports for Kids"     | 2F - Room 202                    |  `Mark`   |   ✅   |   ❌   |
+| Gold auscultator      | 1F - doctors' station            |    Any    |   ✅   |   ❌   |
+| "DNA Diagrams"        | 1F - doctors' station            |  `Yoko`   |   ✅   |   ❌   |
+| Old Watch             | 1F - doctors' station            | `George`  |   ❌   |   ✅   |
+| Hursh's razor         | 1F - Office                      |    Any    |   ❌   |   ✅   |
+| Expensive Makeup      | 1F - Office                      | `Alyssa`  |   ❌   |   ✅   |
+| Tomato juice          | 1F - Hall                        |    Any    |   ✅   |   ✅   |
+| Insurance Guide       | 1F - passage                     |  `Kevin`  |   ❌   |   ✅   |
+| Pocket Watch          | 1F - Night reception             | `George`  |   ✅   |   ❌   |
+| Cheap shoes           | 1F - Locker room                 |   `Jim`   |   ✅   |   ✅   |
+| Fishnet Tights        | 1F - Locker room                 |  `Cindy`  |   ❌   |   ✅   |
+| Red Lipstick          | 1F - Locker room                 | `Alyssa`  |   ✅   |   ❌   |
+| Chris's medical chart | 1F - Examination room            |    Any    |   ✅   |   ❌   |
+| Thermometer           | 1F - Examination room            |    Any    |   ❌   |   ✅   |
+| Bracelet              | 1F - Examination room            |  `Cindy`  |   ✅   |   ✅   |
+| Ceramic scalpel       | 1F - Treatment room              |    Any    |   ✅   |   ❌   |
+| Angel set             | B1F - reposing room              |    Any    |   ✅   |   ❌   |
+| Hair Growth Formula   | B1F - reposing room              |    Any    |   ❌   |   ✅   |
+| Blue leech figurine   | B1F - elevator control room      |    Any    |   ❌   |   ✅   |
+| Miniature car         | B1F - elevator control room      |  `Kevin`  |   ❌   |   ✅   |
+| Strainer              | B1F - waste liquid disposal room |  `David`  |   ✅   |   ❌   |
+| Red leech figurine    | B2F - laboratory                 |    Any    |   ✅   |   ❌   |
+| Polished Wheel        | B2F - Underpass entrance         |  `Kevin`  |   ✅   |   ❌   |
+| Lion Knife            | B2F - Underpass entrance         |  `David`  |   ❌   |   ✅   |
 </details>
 
 ---
