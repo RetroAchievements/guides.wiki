@@ -304,7 +304,7 @@ Point of no return - Light the Flame Cion for the 2nd time.
 
 You MUST have visited the Forest spirit all 6 times before to obtain this item. If you missed any of them before she will NOT give you the Silk Belt. Luckily, you earn a cheevo each time you visit so if you have all of them unlocked you should be good to receive this item. But like many times before, visit the Forest Spirit in Toyoke Forest after lighting the Flam Cion for the 2nd time.
 
-Point of no return - Light the Flame Cion for the 2nd time.
+Point of no return - Miss any of the visits to the Forest Spirit.
 
 ***
 
