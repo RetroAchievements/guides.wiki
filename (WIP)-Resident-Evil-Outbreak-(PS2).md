@@ -5,7 +5,7 @@
 #### About SP Items
 
 > [!NOTE]
-> SP Items can appear depending on the difficulty (Easy / Normal or Hard / Very Hard)
+> SP Items can appear depending on the difficulty (<mark>Easy / Normal</mark> or <mark>Hard / Very Hard</mark>)
 > - Easy / Normal: You can only start with one path, either A or B.
 > - Hard / Very Hard: You can only start with one path, either C or D.
 > - You can only pick up 8 SP Items per playthrough.
