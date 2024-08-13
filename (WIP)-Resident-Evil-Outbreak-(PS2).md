@@ -42,12 +42,11 @@ flowchart TD
 
 #### Events
 
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477166.png">
-
-```
-Outbreak - Event Checklist
-Obtain all "Outbreak" Events [Infinity Allowed]
-```
+<figure>
+  <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477166.png">
+  <pre><b>Outbreak - Event Checklist</b>
+Obtain all "Outbreak" Events [Infinity Allowed]</pre>
+</figure>
 
 <details><summary>Checklist</summary>
 
@@ -202,12 +201,11 @@ Obtain all "Outbreak" Events [Infinity Allowed]
 
 #### Events
 
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477237.png">
-
-```
-Below Freezing Point - Event Checklist 
-Obtain all "Below Freezing Point" Events [Infinity Allowed]
-```
+<figure>
+  <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477237.png">
+  <pre><b>Below Freezing Point - Event Checklist</b>
+Obtain all "Below Freezing Point" Events [Infinity Allowed]</pre>
+</figure>
 
 <details><summary>Checklist</summary>
 
@@ -354,12 +352,11 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]
 
 #### Events
 
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477184.png">
-
-```
-The Hive - Event Checklist
-Obtain all "The Hive" Events [Infinity Allowed] 
-```
+<figure>
+  <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477184.png">
+  <pre><b>The Hive - Event Checklist</b>
+Obtain all "The Hive" Events [Infinity Allowed]</pre>
+</figure>
 
 <details><summary>Checklist</summary>
 
@@ -511,12 +508,11 @@ Obtain all "The Hive" Events [Infinity Allowed]
 
 #### Events
 
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477293.png">
-
-```
-Hellfire - Event Checklist
-Obtain all "Hellfire" Events [Infinity Allowed] 
-```
+<figure>
+  <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477293.png">
+  <pre><b>Hellfire - Event Checklist</b>
+Obtain all "Hellfire" Events [Infinity Allowed]</pre>
+</figure>
 
 <details><summary>Checklist</summary>
 
@@ -630,12 +626,11 @@ Obtain all "Hellfire" Events [Infinity Allowed]
 
 #### Events
 
-<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477259.png">
-
-```
-Decisions, Decisions - Event Checklist
-Obtain all "Decisions, Decisions" Events [Infinity Allowed]
-```
+<figure>
+  <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477259.png">
+  <pre><b>Decisions, Decisions - Event Checklist</b>
+Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
+</figure>
 
 <details><summary>Checklist</summary>
 
