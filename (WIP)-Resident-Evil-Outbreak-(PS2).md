@@ -563,6 +563,43 @@ Obtain all "Hellfire" Events [Infinity Allowed]
 
 <details><summary>Easy / Normal</summary>
 
+| SP Item                | Room                          | Character | Path A | Path B |
+| ---------------------- | ----------------------------- | :-------: | :----: | :----: |
+| Mr. Raccoon's postcard | 1F - Boiler room              |    Any    |   ✅   |   ✅   |
+| Umbrella noodles       | 1F - Room 101                 |    Any    |   ✅   |   ✅   |
+| Owner's Notes          | 1F - Owner's room             |    Any    |   ✅   |   ✅   |
+| Memorial medal 1       | 1F - Northwest passage 1      |    Any    |   ✅   |   ❌   |
+| Screwdriver Set        | 1F - Power supply room        |  `David`  |   ✅   |   ✅   |
+| Small Camera           | 1F - Power supply room        | `Alyssa`  |   ✅   |   ✅   |
+| Red Umbrella           | 1F - Apple Inn front lobby    |    Any    |   ✅   |   ✅   |
+| Free Lodging Pass      | 1F - Apple Inn front lobby    |    Any    |   ❌   |   ✅   |
+| Flower Bouquet         | 1F - Apple Inn front lobby    |  `Mark`   |   ✅   |   ❌   |
+| Fish dish fair pass    | 1F - Room 102                 |    Any    |   ✅   |   ❌   |
+| "Survival Tips"        | 1F - Room 102                 |  `David`  |   ✅   |   ❌   |
+| Meat dish fair pass    | 1F - Room 103                 |    Any    |   ✅   |   ❌   |
+| Green Dress            | 1F - Room 103                 |  `Yoko`   |   ✅   |   ✅   |
+| Ben's datebook         | 1F - Room 104                 |    Any    |   ❌   |   ✅   |
+| Apple Inn towel        | 2F - Room 204                 |    Any    |   ✅   |   ✅   |
+| Bunny Ears             | 2F - Room 204                 |  `Cindy`  |   ❌   |   ✅   |
+| Cute Pen               | 2F - Room 204                 | `Alyssa`  |   ✅   |   ❌   |
+| "Knowledge Book"       | 2F - Room 204                 |  `Yoko`   |   ✅   |   ❌   |
+| Jeweled Ring           | 2F - Room 204                 |  `Mark`   |   ❌   |   ✅   |
+| Chinese food pass      | 2F - Room 202                 |    Any    |   ❌   |   ✅   |
+| Brand Name Watch       | 2F - Room 202                 | `George`  |   ❌   |   ✅   |
+| Crossword Magazine     | 2F - Room 202                 |   `Jim`   |   ✅   |   ✅   |
+| Fire Warning           | 2F - Northwest Passage 2      |    Any    |   ❌   |   ✅   |
+| Memorial medal 2       | 2F - Northwest Passage 2      |    Any    |   ✅   |   ✅   |
+| Measuring Device       | 2F - store room               |  `David`  |   ❌   |   ✅   |
+| Hand Cream             | 2F - Owner's room             |  `Cindy`  |   ✅   |   ✅   |
+| High Grade Oil         | 2F - Boiler management office |  `Kevin`  |   ✅   |   ✅   |
+| Tasty cookies          | 3F - Room 301                 |    Any    |   ✅   |   ❌   |
+| "Love Yourself"        | 3F - Room 301                 |  `Yoko`   |   ❌   |   ✅   |
+| Baggy shorts           | 3F - Linen room               |   `Jim`   |   ✅   |   ✅   |
+| Polo Shirt             | 3F - Linen room               |  `Mark`   |   ✅   |   ✅   |
+| "Watch Fan"            | 3F - Room 30*                 | `George`  |   ✅   |   ✅   |
+| Dumbbell               | 3F - Room 306                 | `Alyssa`  |   ❌   |   ✅   |
+| High-tech Watch        | 3F - Room 306                 | `George`  |   ✅   |   ❌   |
+| New Sunglasses         | 3F - Room 306                 |  `Kevin`  |   ✅   |   ✅   |
 </details>
 
 <details><summary>Hard / Very Hard</summary>
