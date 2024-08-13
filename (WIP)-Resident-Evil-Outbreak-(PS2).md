@@ -605,6 +605,7 @@ Obtain all "Hellfire" Events [Infinity Allowed]
 <details><summary>Hard / Very Hard</summary>
 
 </details>
+
 ---
 
 ### Decisons, Decisions
