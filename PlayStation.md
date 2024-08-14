@@ -2,6 +2,7 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--:|:--:|
+|Arc The Lad|[[m]](Arc-The-Lad-(Playstation))|[14369](https://retroachievements.org/game/14369)
 |Chocobo Racing|[Full](Chocobo-Racing-(PlayStation))|[11352](https://retroachievements.org/game/11352)
 |Digimon World 2|[Full](Digimon-World-2-(PlayStation))|[11360](https://retroachievements.org/game/11360)|
 |Eternal Eyes|[Full](https://github.com/RetroAchievements/guides/wiki/Eternal-Eyes)|[9039](https://retroachievements.org/game/9039)|
