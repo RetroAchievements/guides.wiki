@@ -3,7 +3,7 @@ This is a guide for the game [Catz: Your Virtual Petz Palz (Game Boy Color)](htt
 _Guide created by SporyTike._
 
 ### Cat Unlocks
-The game starts with the three catz _Jester_, _Homebody_ and _Sophisto_, which will unlock more catz when being registered to the Hall oF Fame with certain stats. When registering it's not relevant if the cat was actually raised to maturity or was retired early from the status screen. Therefore it is possible to unlock many catz fast by adopting them and then immediately retiring them again.
+The game starts with the three catz _Jester_, _Homebody_ and _Sophisto_, which will unlock more catz when being registered to the Hall of Fame with certain stats. When registering it's not relevant if the cat was actually raised to maturity or was retired early from the status screen. Therefore it is possible to unlock many catz fast by adopting them and then immediately retiring them again.
 
 | # | Retired Cat| Unlocked Cat | Requirement while Retiring |
 | - | :------- | :------- | :----- |
