@@ -3,7 +3,7 @@ This is a guide for the game [Dogz Your Virtual Petz Palz (Game Boy Color)](http
 _Guide created by SporyTike._
 
 ### Dog Unlocks
-The game starts with the three dogz _Scrappy_, _Chip_ and _Chi Chi_, which will unlock more dogz when being registered to the Hall oF Fame with certain stats. When registering it's not relevant if the dog was actually raised to maturity or was retired early from the status screen. Therefore it is possible to unlock many dogz fast by adopting them and then immediately retiring them again.
+The game starts with the three dogz _Scrappy_, _Chip_ and _Chi Chi_, which will unlock more dogz when being registered to the Hall of Fame with certain stats. When registering it's not relevant if the dog was actually raised to maturity or was retired early from the status screen. Therefore it is possible to unlock many dogz fast by adopting them and then immediately retiring them again.
 
 | # | Retired Dog | Unlocked Dog | Requirement while Retiring |
 | - | :------- | :------- | :----- |
