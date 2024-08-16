@@ -38,7 +38,6 @@ List of WIP Guides (Alphabetical, ordered by console)
 |Final Fantasy VII|[David and Goliath (WIP)](https://github.com/RetroAchievements/guides/wiki/(WIP)-Final-Fantasy-VII-%E2%80%90-David-and-Goliath-Achievement-Guide)|[11242](https://retroachievements.org/game/11242)
 |Frogger|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Frogger-(PlayStation))|[11412](https://retroachievements.org/game/11412)
 
-
 ### PlayStation 2
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
@@ -47,3 +46,10 @@ List of WIP Guides (Alphabetical, ordered by console)
 |Gregory Horror Show|[Heavy WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Gregory-Horror-Show-(PlayStation-2))|[19128](https://retroachievements.org/game/19128)
 |Incredible Hulk, The: Ultimate Destruction|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-The-Incredible-Hulk:-Ultimate-Destruction)|[19198](https://retroachievements.org/game/19198)
 |Resident Evil Outbreak|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Resident-Evil-Outbreak-(PS2))|[5761](https://retroachievements.org/game/5761)
+
+## Other
+
+### Arcade
+|Game|Guide/Status|RA Page|
+|:--|:--|:--|
+|Battlezone|[Heavy WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Battlezone-(Arcade))|[15018](https://retroachievements.org/game/15018)
