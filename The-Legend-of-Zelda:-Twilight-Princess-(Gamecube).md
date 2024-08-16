@@ -416,7 +416,8 @@ _Defeat Death Sword, firing no more than 3 arrows and without taking damage
 or using the Magic Armor_
 </pre></big>
 
-Use the hookshot, as you don't need to limit your arrows then. Pretty easy aside from that, just fight the boss normally.
+This achievement got updated. You're no longer allowed to use the hookshot or the boomerang and only the bow is allowed.
+Just aim down the bow and wait for him to stop moving left and right, Attack him once he's close and focus on doing damage.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/476193.png"> 
 
