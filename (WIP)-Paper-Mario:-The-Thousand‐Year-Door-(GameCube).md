@@ -5,7 +5,7 @@ Work in progress guide for Paper Mario: TTYD by Paradise1. If you have an extra 
 
 |   |   |
 |:--|:--|
-|Set Difficulty|4/10|
+|Set Difficulty|2/10 to beat, 5/10 to master|
 |Approximate time to master|25-30 hours|
 |Minimum numbers of playthroughs needed|1|
 |Number of missable achievements|28|
@@ -24,6 +24,7 @@ This guide is written with new players in mind, so I will explain some things th
 
 # 3) General Tips / Strategy
 
+* This set contains quite a few missable achievements, so be careful if you're aiming to master the set. Be especially careful with [A Pirate uses his Sword](https://retroachievements.org/achievement/430303), which requires you to buy a badge **BEFORE LEAVING FOR CHAPTER 5,** and with [Thousand Year Old Treasures](https://retroachievements.org/achievement/446765), which comes very close to the end of the game, and is very easy to miss if you don't know what you're looking for. If you end up missing an achievement and overwriting your save file, unfortunately your only recourse is to start a new game.
 * It might be worth playing the European release instead of the USA release. The European release is able to switch between 50hz and 60Hz, and the 50Hz setting makes [an achievement](https://retroachievements.org/achievement/430336) that requires several frame perfect inputs in a row just that much easier, and the ability to switch to 60hz means there are no drawbacks in other areas of the game.
 * Coin management is ultimately not a problem by the end game, as you will likely have more coins than you know what to do with. However, in order to avoid missing achievements, you will need to have 300 coins before finishing the intro to Chapter 4, and 180 coins before finishing the intro to Chapter 5. So don't go on too much of a spending spree during the early game.
 * If you don't know what stat to choose when leveling up, BP is usually a good option. Throughout the game, you will find several "HP Plus" and "FP Plus" badges which add 5 HP and FP at the cost of 3 BP, meaning a BP level up is equivalent to leveling HP or FP but with added flexibility. That being said, it may be worth leveling HP in the beginning in order to make some early-game achievements easier, and leveling FP not long after, as 5 FP is pretty pitiful. And don't worry about ruining your stats, as you can respec with Chet Rippo (surely a trustworthy guy) in the Rogueport Sewers after Chapter 5.
@@ -36,7 +37,7 @@ This guide is written with new players in mind, so I will explain some things th
 * The missable boss challenges may have different ideal (or required) badge setups or strategies. In that case, I will comment on it in the achievement guide.
 
 * **The Peril Strat:** If you don't mind cheese, you can use a simple and incredibly effective strategy known as the Peril Strat. To do so, you need two badges, both available by midway through Chapter 1. The first is Mega Rush P, found in Petalburg (after acquiring the Paper Mode upgrade from Hooktail's Castle), which increases your partner's attack by 5 when they are at 1 HP. The Second is Quick Change, available from Dazzle in the Rogueport Sewers for 8 Star Pieces. In order to utilize the strat, you have to first get your partner to 1 HP. To do this, you can either calculate the damage enemies will do and Defend or Guard as needed, or you can let your partner faint and collect a single heart on the overworld. Just make sure you're not carrying a Life Shroom, or your partner will eat that and make you feel really silly. You can also use the Point Swap item when your FP is at 1. Now that your partner is at 1 HP, they will gain a massive 5 attack boost. And the Quick Change badge means they will never be exposed to attack during battle. Simply switch your damaged partner in, have them attack **FIRST** and then switch them out with Mario before he attacks. Goombella and Yoshi are typically the best partners for this, as (without upgrades) they will go from dealing 1-1 and 1-1-1-1 damage to 6-6 and 6-5-4-3 damage. Add additional boosts from badges like Power Plus P or Power Rush P, the upgraded moves Multibonk and Stampede, and buffs from Power Lift and Power Punch, and you have a recipe for trivializing almost every encounter in the game. The downside is that it can kind of be a pain to maintain your partner at 1 HP. Inns and Heal Blocks are right out, of course, but you also need to watch out for levelups and hearts that spawn after battle. Both of these only affect your active partner, so they can be avoided with careful play. Sometimes the Audience will throw hearts at you as well, so you'll need to mercilessly beat them down if they try to. Overall, the Peril Strat probably makes the game a little too easy, so for the sake of fun I wouldn't recommend using it unless it's clearly the best way to get an annoying achievement (e.g. with the Chapter 3 boss). But it's a good thing to keep in your back pocket to use as a last resort. Or a first resort. I'm not the boss of you.
-* **It should be noted** that [Trials and Tribulations] (https://retroachievements.org/achievement/430320) requires you to beat the pit without any Danger-related badges, meaning you cannot use the Peril Strat.
+* **It should be noted** that [Trials and Tribulations](https://retroachievements.org/achievement/430320) requires you to beat the pit without any Danger-related badges, meaning you cannot use the Peril Strat.
 
 # 4) Walkthrough
 
@@ -65,7 +66,7 @@ This section will focus on going through the story, noting missable achievements
 * [Let's Eat, Grandma](https://retroachievements.org/achievement/446759) - Recieve a Shooting Star as a reward for helping a single mother feed her kids. 
 * [Ouch, I Got a Boo-Boo](https://retroachievements.org/achievement/446760) - Defeat the Atomic Boo with only Mario in your party. 
 * [I Fight My Friends](https://retroachievements.org/achievement/446758) - Defeat Doopliss in Chapter 4 after defeating all your partners. 
-* [A Pirate uses his Sword](https://retroachievements.org/achievement/430303) - Defeat Cortez with the Hammerman badge equipped and while only using Bobbery the entire fight. 
+* [A Pirate uses his Sword](https://retroachievements.org/achievement/430303) - Defeat Cortez with the Hammerman badge equipped and while only using Bobbery the entire fight. **THIS ONE IS VERY EASY TO LOCK YOURSELF OUT OF**
 * [Deadly Diary](https://retroachievements.org/achievement/446763) - Didn't anyone ever tell you not to read through other people's things? 
 * [It's Just Like a Real RPG](https://retroachievements.org/achievement/446762) - Defeat Smorg without landing any successful Action Commands. 
 * [Dunce Destroyer](https://retroachievements.org/achievement/430313) - Fail the 66th Annual Quirk Quiz and win the fight afterwards. 
@@ -576,7 +577,7 @@ Despite what it says at the top of this guide, this might actually be the hardes
 
 Whacka is an endangered species that appears on the north end of the Beach in Keelhaul Key. If you hit him with a hammer, he will drop a Whacka Bump, an item that heals 25 HP and 25 FP. Simply leave the screen and come back to make him respawn. You can hit Whacka 8 times before he leaves for good.
 
-You don't need to whack him all 8 times in a row, though - Whacka will be waiting for you whenever you need him. Also, it's probably worth keeping at least 1 Whacka Bump to cook with a Golden Leaf into a Zess Deluxe, as that's probably the easiest way to get one.
+You don't need to whack him all 8 times in a row, though - Whacka will be waiting for you whenever you need him. Also, it's worth keeping at least 1 Whacka Bump to cook with a Golden Leaf into a Zess Deluxe, as that's probably the easiest way to get one.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505858.png">
@@ -619,9 +620,9 @@ The Hammerman badge boosts your power by 1, but prevents you from using any Jump
 
 The first two phases of the fight aren't too bad. Just use Power Smash with Mario and Bomb with Bobbery, and heal with Sweet Treat or items as needed. Cortez has a charge attack that we really have no option but to tank, so keep an eye on your and your partner's health.
 
-The third phase is where things can go south if you're not prepared. In this phase, Cortez will start floating, as will all 4 of his weapons. On Cortez' turn, each weapon will do its own attack (as will Cortez himself), meaning it is imperative that we deal with them to avoid taking massive damage. Multi-target attack items are the best way, and since Bobbery can't do much else, it's a good idea to have him use them. Thunder Rages will defeat the weapons outright, and do the most damage to Cortez. If you don't have them, Fire Flowers will do 3 damage, which is not enough to KO the weapons. However, they will burn the weapons (100% chance), meaning that they will go down after they attack once. Ice Storms also do 3 damage, and have an 85%% chance to freeze the weapons (and a 25% chance to freeze Cortez, if you're lucky), which might actually be preferable to KOing them. In any case, if you KO the weapons, they will come back after a few turns, so make sure you bring a good amount of items to use.
+The third phase is where things can go south if you're not prepared. In this phase, Cortez will start floating, as will all 4 of his weapons. On Cortez' turn, each weapon will do its own attack (as will Cortez himself), meaning it is imperative that we deal with them to avoid taking massive damage. Multi-target attack items are the best way, and since Bobbery can't do much else, it's a good idea to have him use them. Thunder Rages will defeat the weapons outright, and do the most damage to Cortez. If you don't have them, Fire Flowers will do 3 damage, which is not enough to KO the weapons. However, they will burn the weapons (100% chance), meaning that they will go down after they attack once. Ice Storms also do 3 damage, and have an 85% chance to freeze the weapons (and a 25% chance to freeze Cortez, if you're lucky), which might actually be preferable to KOing them. In any case, if you KO the weapons, they will come back after a few turns, so make sure you bring a good amount of items to use.
 
-Meanwhile, Mario should use try to focus on taking down Cortez. Cortez has 20 HP during this round, and will eat the audience members souls' to heal fully when he gets low, effectively giving him 40 HP during this phase. Because he's floating. normal Hammer attacks and Power Smash won't work. I highly recommend using Hammer Throw for consistent easy damage. If you don't have Hammer Throw for whatever reason, your best option is likely either to use items along with Bobbery or to use Special moves like Earth Tremor or Art Attack. Earth Tremor will take the weapons out too if you get a high enough Action Command, which is probably the best move if you run out of items. Art Attack will let you focus damage on Cortez himself, but has a steep 4 SP cost, which, when combined with Cortez nerfing your SP gain by eating half the audience, may leave you without enough resources to finish the fight. If you're in this situation, it might be worth fishing for a freeze with Ice Storms and using Art Attack to move in for the kill, as (I believe) Cortez will be unable to heal himself if he is frozen.
+Meanwhile, Mario should try to focus on taking down Cortez. Cortez has 20 HP during this round, and will eat the audience members souls' to heal fully when he gets low, effectively giving him 40 HP during this phase. Because he's floating. normal Hammer attacks and Power Smash won't work. I highly recommend using Hammer Throw for consistent easy damage. If you don't have Hammer Throw for whatever reason, your best option is likely either to use items along with Bobbery or to use Special moves like Earth Tremor or Art Attack. Earth Tremor will take the weapons out too if you get a high enough Action Command, which is probably the best move if you run out of items. Art Attack will let you focus damage on Cortez himself, but has a steep 4 SP cost, which, when combined with Cortez nerfing your SP gain by eating half the audience, may leave you without enough resources to finish the fight. If you're in this situation, it might be worth fishing for a freeze with Ice Storms and using Art Attack to move in for the kill, as (I believe) Cortez will be unable to heal himself if he is frozen.
 
 After defeating Cortez, make sure that you change your badge setup back to whatever you prefer before the next boss fight.
 
@@ -647,13 +648,13 @@ At this point you can have up to 32 Shine Sprites, meaning you should be able to
 
 * Goombella gains Rally Wink, which gives Mario an extra turn. Great for flexibility and for Mario-centric builds.
 * Yoshi gains Stampede, an absolutely busted move that hits every enemy (despite it saying  grounded, it actually hits everyone) 6 times for 1 damage. While this doesn't sound all that impressive at first, if you stack enough attack boosts, you will be able to absolutely shred everything on the field. 
-* Koops gains Shell Slam, an attack that hits all enemies and pierces Defense. A great move for enemies with high Defense, and is especially useful for the Pit.
+* Koops gains Shell Slam, an attack that hits all grounded enemies and pierces Defense. A great move for enemies with high Defense, and is especially useful for the Pit.
 * Bobbery gains Bobombast, a powerful move that attacks all enemies on the field. It has a very high FP cost (9 by default), meaning it's often not economical to use, but can be good if you have no other options. Having an Ultra Rank Bobbery will also probably be useful for the missable boss achievement in Chapter 6, as he has the largest HP pool of all the partners when fully upgraded.
 
-As for the rest, here's why I might wait on themL
+As for the rest, here's why I might wait on them:
 
 * Vivian's first upgrade is quite good - Fiery Jinx is very useful, especially for the point in the game which you get it. For whatever reason, though, Fiery Jinx specifically doesn't increase its damage with Ultra Rank, and Vivian's new move, Infatuate, is situational at best. 
-* Flurrie was very useful for me during my Bonetail fight, as she could basically keep herself alive and do some decent damage with Lip Lock. I would definitely get her to Ultra Rank before you challenge the Pit, especially if you're going for Trials and Tribulations. Her lack of AoE attacks or devastating single-target damage means she's outclassed in most other situations, though, so she's probably not a pritority unless you're gearing up for an early Pit clear.
+* Flurrie was very useful for me during my Bonetail fight, as she could basically keep herself alive and do some decent damage with Lip Lock. I would definitely get her to Ultra Rank before you challenge the Pit, especially if you're going for Trials and Tribulations. Her lack of AoE attacks or devastating single-target damage means she's outclassed in most other situations, though, so she's probably not a priority unless you're gearing up for an early Pit clear.
 * Ms. Mowz' most useful move is probably Kiss Thief, and she has that from the start. Love Slap piercing defense can come in handy sometimes, but you'll typically have much better options with other partners, like Shell Slam or Lip Lock.
 
 By the midpoint of Chapter 7, you will have enough Shine Sprites to Ultra-rank everyone, so don't worry about missing out. If you want to reassign upgrades, you can even do that by visiting Chet Rippo in the Rogueport underground.
@@ -718,11 +719,11 @@ _Defeat Smorg on top of the Excess Express._
 _Defeat Smorg without landing any successful Action Commands._
 </pre></big>
 
-For this achievement, you're allowed to use Special moves (and can do their inputs), use items, use Guards or Superguards, or use attacks so long as you don't succeed the Action Command. If a move has different "levels" of succeeding the action command (like Bobombast), you can only use the bare minimum or else it will void the achievement. Before fighting the boss, pick up a few Thunder Rages, Super Shrooms, and Maple Syrups at the train's item shop. You can talk to the clerk to wake him up if you have anything useful in storage. You can also change around your badges - get rid of any that rely on successful action commands, like Power Bounce, as well as ones like Spike Shield that won't be useful during this fight. If you have Jumpman equipped, I would remove it too - hammer attacks will be useful, as jumps will have their damage cut in half due to the lack of Action Commands. Use your spare BP to equip Power Smash, Power Plus badges (especially P), HP/FP plus badges, FLower Saver, and Double Dip if you have it. 
+For this achievement, you're allowed to use Special moves (and can do their inputs), use items, use Guards or Superguards, or use attacks so long as you don't succeed the Action Command. If a move has different "levels" of succeeding the action command (like Bobombast), you can only use the bare minimum or else it will void the achievement. Before fighting the boss, pick up a few Thunder Rages, Super Shrooms, and Maple Syrups at the train's item shop. You can talk to the clerk to wake him up if you have anything useful in storage. You can also change around your badges - get rid of any that rely on successful action commands, like Power Bounce, as well as ones like Spike Shield that won't be useful during this fight. If you have Jumpman equipped, I would remove it too - Hammer attacks will be more useful, as jumps will have their damage cut in half due to the lack of Action Commands. Use your spare BP to equip Power Smash, Power Plus badges (especially P), HP/FP plus badges, Flower Saver, and Double Dip if you have it. 
 
-The first phase will feature three tentacles that must be defeated before you can damage the core. Use a Thunder Rage to open the battle, and then attack the core. Bobbery is a good choice for a partner - his Bomb does decent damage even if you fail the action command. For Mario, either Power Smash or regular Hammer is probably your best bet for damage while failing the Action Command. On the second turn, have Mario use Power Lift and continue attacking with your partner. At this point, the tentacles should return and attack immediately. They will each do 5 damage, but a defense boost from Power Lift will help a lot. From this point forward, if you have Double Dip, have Mario play a support role, using Thunder Rage and healing items as necessary, and Power Smash when he can. Have him use Power Lift again when it runs out (Note that failed attacks won't generate Star Power, so unless you Appeal you'll only have six points for the entire fight). Have Bobbery attack using Bomb when the core is exposed. During the second phase, the three tentacles will be replaced by a large claw that will deal 10 damage to Mario **and** his partner every turn. The good news is that the core is now unprotected, so you can attack it directly without defeating the claw. It's still probably worth taking the claw out, though, so use two Thunder Rages with Double Dip to 
+The first phase will feature three tentacles that must be defeated before you can damage the core. Use a Thunder Rage to open the battle, and then attack the core. Bobbery is a good choice for a partner - his Bomb does decent damage even if you fail the action command. For Mario, either Power Smash or regular Hammer is probably your best bet for damage while failing the Action Command. On the second turn, have Mario use Power Lift and continue attacking with your partner. At this point, the tentacles should return and attack immediately. They will each do 5 damage, but a defense boost from Power Lift will help a lot. From this point forward, if you have Double Dip, have Mario play a support role, using Thunder Rage and healing items as necessary, and Power Smash when he can. Have him use Power Lift again when it runs out (Note that failed attacks won't generate Star Power, so unless you Appeal you'll only have six points for the entire fight). Have Bobbery attack using Bomb when the core is exposed. During the second phase, the three tentacles will be replaced by a large claw that will deal 10 damage to Mario **and** his partner every turn. The good news is that the core is now unprotected, so you can attack it directly without defeating the claw. It's still probably worth taking the claw out, though, so use two Thunder Rages with Double Dip to defeat it in one turn.
 
-If you don't have Double Dip, the fight might be a little harder. You should still grab Thunder Rages, as they're by far the best way to get rid of the tentacles. The problem is that it's hard to keep up the attack tempo if you have to use a full turn for healing, especially if you only have access to Super Shrooms. You might need to play more defensively, using Appeals, Sweet Treats (Sweet Feast is probably infeasible with needing 5 SP), and Earth Tremor. Or you might want to play more agressively, going all in on power-boosting badges and using Power Lift and Bomb / Power Smash to get through the second phase quickly before you take too much damage.
+If you don't have Double Dip, the fight might be a little harder. You should still grab Thunder Rages, as they're by far the best way to get rid of the tentacles. The problem is that it's hard to keep up the attack tempo if you have to use a full turn for healing, especially if you only have access to Super Shrooms. You might need to play more defensively, using Appeals, Sweet Treats (Sweet Feast is probably infeasible with needing 5 SP), and Earth Tremor. Or you might want to play more aggressively, going all in on power-boosting badges and using Power Lift and Bomb / Power Smash to get through the second phase quickly before you take too much damage.
 
 (Thanks to EazyMatt, JaxonH99, Leviathan01, PerilKnight, 14ausher, rtarroyo, SirBunting, BlitzsBeast, and Xelrog for their contributions in the comments!)
 
@@ -733,7 +734,7 @@ If you don't have Double Dip, the fight might be a little harder. You should sti
 _Combine the powers of L and W._
 </pre></big>
 
-Inside the hidden chamber in the Poshley Sanctum, you can find the L Emblem in the northwest corner of the room. To get there, you'll have to Spring Jump up to the pipes crossing the room (stand on the star emblem on the ground), shimmy to the left, and repeat a few more times to get to the third level. When you equip the L emblem, your clothes will change to look like Luigi's. All is not lost, however, as you can then purchase the W Emblem from Charlieton in Rogueport for 360 coins. Equipping this badge will change your clothes to look like Wario. An improvement, to be sure, but in order to unlock your final form, you will need to equip both the L emblem and the W emblem at the same time, changing your clothes to look like Waluigi. 
+Inside the hidden chamber in the Poshley Sanctum, you can find the L Emblem in the northwest corner of the room. To get there, you'll have to Spring Jump up to the pipes crossing the room (stand on the star emblem on the ground), shimmy to the left, and repeat a few more times to get to the third level. When you equip the L emblem, your clothes will change to look like Luigi's. All is not lost, however, as you can also purchase the W Emblem from Charlieton in Rogueport for 360 coins. Equipping this badge will change your clothes to look like Wario. An improvement, to be sure, but in order to unlock your final form, you will need to equip both the L emblem and the W emblem at the same time, changing your clothes to look like Waluigi. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505907.png">
 
@@ -744,7 +745,7 @@ _Obtain the Garnet Star and end Chapter 6._
 
 Story-related, impossible to miss. 
 
-After Chapter 6, Lumpy will return to Rogueport - if you invested with him, visit him again to earn your achievement (but make sure to spend as much as you can first).
+After Chapter 6, Lumpy will return to Rogueport - if you invested with him, visit him again to earn your achievement. Make sure to spend as much as you can first.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505908.png">
 
@@ -773,6 +774,138 @@ _Fail the 66th Annual Quirk Quiz and win the fight afterwards._
 
 Upon failing the quiz, you will fight 2 X-Yuxes. They aren't too bad on their own, but if they manage to Stop you with one of their attacks, things will go south fast. If they get 4 mini X-Yuxes up, they will unleash a devastating beam attack that will likely leave you Stopped, so make sure you use an AoE attack like Fiery Jinx or Stampede to take them out before they have a chance to. 
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505928.png">
+
+<big><pre>
+[Little Mario in a Big World (2)](https://retroachievements.org/achievement/430312)
+_Temporarily become 8-bit._
+</pre></big>
+
+On Sublevel 2 of the X-Naut Fortress, you will find an open vent in the ceiling you can jump into. If you head right and drop down, you'll fall into one of the booths in a changing room - simply open the curtain, and Mario and his partner will be transformed into 8-bit sprites! The effect ends when you leave the room.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505865.png">
+
+<big><pre>
+[Titular Takedown (5)](https://retroachievements.org/achievement/430332)
+_Defeat Magnus von Grapple 2.0 in the X-Naut Fortress and obtain the Crystal Star._
+</pre></big>
+
+If you're using P-Up D-Down, you might want to take it off for this fight. 
+
+There aren't any special conditions/achievements for this fight, so go ahead and go all-out with whatever strategy you'd like! I would highly recommend using some kind of AoE attack (Fiery Jinx, Stampede) to defeat the fists as they appear, as they do 9 damage each. Magnus is also 80% vulnerable to Soft, so you could try Soft Stomp to get rid of his 2 Defense if you'd like.
+
+Once Magnus gets to low health, he will unleash the most ludicrous attack in the game: the Audience Cannon. He'll suck up 10 audience members and then shoot them rapid-fire at Mario and his partner, dealing 3 damage each. This adds up to a whopping 30 damage, and potentially even more depending on your badge setup. As the hits are individually calculated, raising or lowering your defense by 1 will decrease or increase the damage you take by 10, respectively. This also means that Guarding will go a long way in reducing the damage. Don't bother trying to Defend, though, as Magnus will keep using this move, so you'll need to keep your damage output up and end the fight as quickly as possible. 
+
+**Before starting Chapter 8,** make sure you buy the Double Pain badge (36 coins) from Charlieton if you haven't already. Unlike Chapter 5, you can go back and get it, but it is much more convenient if you buy it before entering the Palace of Shadow.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505932.png">
+
+<big><pre>
+[Yo, These Bars Are Straight Fire (2)](https://retroachievements.org/achievement/446766)
+_Destroy all five Fire Bars in the Palace of Shadow._
+</pre></big>
+
+You can jump over the fire bars 10 times to make them disappear. Note that they will speed up after every jump. If you need to, you can do a Spin Jump to stall in midair. 
+
+Near the end of the area, you'll find two fire bars rotating around a platform. Jump up from the platform to reveal a Hidden Block containing a Boo's Sheet. I highly recommend saving this Boo's Sheet for the final battle against the Shadow Queen, especially if you're going for [And Make it Double](https://retroachievements.org/achievement/446768).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505877.png">
+
+<big><pre>
+[For Every Castle, There Is a Dragon (5)](https://retroachievements.org/achievement/446729)
+_Defeat Gloomtail in the Palace of Shadow._
+</pre></big>
+
+Again, there are no special conditions, so use whatever strategy you're comfortable with. Gloomtail's attacks are quite damaging and his Poison Breath and Earthquake attacks target both party members, so make sure to keep your HP up. He is also susceptible (70%) to Soft, so a Soft Stomp could eliminate his 2 defense if you need to. When he charges up for his Megabreath attack, use Vivian's Veil to avoid it.
+
+**AFTER DEFEATING GLOOMTAIL, IMMEDIATELY GO TO THE RIGHT SIDE OF THE ROOM AND BLOW IT UP USING BOBBERY.** This will lead to a room with a few item blocks. These items are **MISSABLE,** as once you activate the keys in the tower, Gloomtail's lair will become inaccessible.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505867.png">
+
+<big><pre>
+[The Three Shadow Sirens...? (5)](https://retroachievements.org/achievement/446730)
+_Defeat the Shadow Sirens (and Doopliss) in the Palace of Shadow._
+</pre></big>
+
+Again, no special conditions. After Gloomtail, these three are pushovers (just make sure you heal and save once you get back to the tower). You might want to focus Beldam first, as getting frozen will likely ruin your day. All three are decently vulnerable to Stop (50%) and Sleep (40-50%), so a Stopwatch (you likely found one earlier in this chapter, even), Sleepy Sheep, or Clock Out will, will, with any luck, take 1 or 2 of them out of commission. Just remember that if they're sleeping, attacking them has a chance to wake them up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505868.png">
+
+<big><pre>
+[Grodus's Plans, All for Naut (10)](https://retroachievements.org/achievement/446731)
+_Defeat Grodus in the Palace of Shadow._
+</pre></big>
+
+Before fighting Grodus, it might be worth it to get your Star Points close to 100 so you level up for the subsequent Bowser fight.
+
+No special conditions with this one either. Grodus will summon Grodus Xs that will boost his defense and, if all 4 are up, will make him invincible. My recommendation is to use an AoE attack like Fiery Jinx or Stampede (Fiery Jinx will pierce Defense, while Stampede will deal bonkers damage to Grodus **if it's buffed enough**) to clear out the Grodus Xs, and then use Power Bounce with Mario to whale on Grodus. Or vice versa - use a Multibounce or Tornado Jump with Mario to clear out the Grodus Xs, and use a buffed Multibonk or Stampede to ruin Grodus. 
+
+Grodus has a few magic attacks at his disposal - of these, the ice beam and the Stop attack are probably the most threatening. Try to Guard them as best as you can, although the timing is a little tricky. The Stop attack deals no damage, so don't try and go for a Superguard unless you're just showing off.
+
+Immediately after the Grodus fight, you'll be thrown into the next boss fight against Bowser and Kammy Koopa.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505878.png">
+
+<big><pre>
+[Hail To The Koopa King (10)](https://retroachievements.org/achievement/446732)
+_Defeat Bowser and Kammy in the Palace of Shadow._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505870.png">
+
+<big><pre>
+[Non-Contractual Boss Immunity (5)](https://retroachievements.org/achievement/446767)
+_Defeat Bowser or Kammy with the Showstopper special move._
+</pre></big>
+
+As EzLo54 notes in the comments, for whatever reason, Showstopper has a 5% chance to instantly KO both Bowser and Kammy. Thankfully, you only need to KO one of them this way, so just keep using the move and hope that you get lucky. With your partner, either Appeal (Super Appeal P is useful here), use healing items, or try Yoshi's Mini-Egg to reduce the bosses' damage output (75% chance for Bowser, 60% for Kammy). Heal as necessary, and hopefully you'll get it after a few attempts. FerretPlayingPS4 notes in the game comments that if you end up using a lot of healing items trying to grind this out, it's probably worth resetting and going through the fight normally to get them back. This is especially true if you're going for [And Make it Double,](https://retroachievements.org/achievement/446768) as you'll want all the healing items you can get for that achievement.
+
+If you're going through the fight normally, it's not too hard, especially if you leveled up after Grodus. Just focus Kammy first, as she will cause all kinds of havoc with her buffs. Note that if you don't Guard Bowser's Stomp attack, you will lose one of your commands temporarily, which might cause a bit of trouble if you're using Jumpman. In that case, you can try a few items or special moves. Besides that, these two shouldn't be too hard to take down.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505911.png">
+
+<big><pre>
+[And Make it Double (10)](https://retroachievements.org/achievement/446768)
+_Defeat the Shadow Queen with the Double Pain badge equipped._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505871.png">
+
+<big><pre>
+[Epilogue (25)](https://retroachievements.org/achievement/446733)
+_Complete the final chapter and close the book on a long, long journey..._
+</pre></big>
+
+This one seems pretty intimidating, but isn't all that bad if you prepare accordingly.
+
+Before fighting the Shadow Queen, make sure to get your inventory and badge setup ready. Bring some good healing items (you can get up to 3 Ultra Shrooms in Chapter 8 itself, including the one in the passage to the Shadow Queen), at least one Boo's Sheet (you can find one in Chapter 8), and a few Life Shrooms (you can find 3 in Chapter 8). Repel Capes can be useful too, but Flurrie's Dodgy Fog move can also have the same effect.
+
+As for badges, here are some notes:
+
+* Double Pain is required, of course. This badge doubles the damage Mario receives, but not his partner. Note that this is applied at the very end of damage calculations, so Defending and Guarding will reduce the damage by 2 instead of 1. Because of that, you might think that equipping badges to boost your Defense is a good strategy.
+* As 14ausher points out in the comments, however, most of the Shadow Queen's attacks pierce Defense. This means that badges like Defend Plus and Damage Dodge (note that it says "increases Defense" and not "decreases damage") are not useful for this fight. The exception is P-Down D-Up and its counterpart, which directly modify the damage taken instead of Mario's Defense. So, you could use that to decrease the damage, although I myself stuck with P-Up D-Down to maximize my damage potential. Just don't equip them at the same time, or they will cancel each other out and waste 4 BP.
+* Make sure to unequip any badges that aren't useful for this fight. like Spike Shield, Ice Power, Flower/Heart Finder, etc. 
+* Use any new BP to equip power boosting badges, HP Plus badges, and Quick Change. I would recommend a jump-focused build with Jumpman, Power Bounce, and Multibounce (just in case you need to KO the hands with Mario). Power Jump is probably not as useful in this fight, so you can ditch it. Double Dip and/or Double Dip P can come in handy, as well - you can heal Mario and use an attacking item or a buffing item on the same turn. 
+* 1 or 2 copies of Pretty Lucky might be helpful, if you have nothing else to spend your BP on. 1 copy will give a 10% chance to dodge, and 2 will give a 19% chance. Combined with Dodgy, the chance increases to 55% and 59.5%.
+
+Once you're ready, save and begin the fight with the Shadow Queen. During the first phase, try to get her down as soon as you can. Power Lift (remember, prioritize the Attack arrows since the Defense boost doesn't do much) and Power Bounce / Ground Pound / Multibonk is, as always, a good option. Hopefully you won't have taken too much damage. Next, the Shadow Queen will transform into her true form, and we won't be able to damage her. The Shadow Queen and her two Hands will attack, dealing 14 damage if they target Mario and 7 if they target his partner. Mario will have to withstand an onslaught of attacks, so now's a good time to use the Boo's Sheet if you have it. Once that runs out, you can use Flurrie's Dodgy Fog, which will cause 50% of attacks to miss Mario. Now is also a good time to Tattle her if you haven't already. You can't just sit around healing and buffing, though, as it seems that you need to attempt to attack the Shadow Queen a few times before she will transition into the next phase of the fight. You will be fully restored before the next phase starts, so feel free to go for broke with your FP and SP. Try and conserve your items if you can, but don't sweat it if you need to use an Ultra Shroom. Right after the Shadow Queen eats the audience to restore her HP, a cutscene will play and the second half of the fight will begin. 
+
+
+In the second half of the fight, as 14ausher recommends in the comments, you're going to want to keep the Shadow Queen's hands down as much as possible. Having to deal with only 1 attack per turn instead of 3 will make keeping Mario's health up a lot easier. AoE attacks like Stampede, Fiery Jinx or Bobombast will take care of them, and will do solid damage to the Shadow Queen herself (especially Stampede, if you use Power Lift and have a few other boosts). Otherwise, Power Lift with Mario and use Power Bounce, or Spin Jump, if you prefer. You'll get a guaranteed Shine Bingo a few turns in, so feel free to go all-out until then. After that, keep up consistent damage, keep the hands down, and try to keep Mario's health above ~30 if you can, so he can survive two attacks. Heal Mario with a healing item or Sweet Feast if he gets too low (and if you have Double Dip, throw in a buffing or attacking item while you're at it), and you should have it in the bag. Here's a few stray observations:
+
+* Power Bounce (and Multibonk) will likely cap at 5-7 bounces, even if you hit the timing perfectly. Even so, if you can consistently get to the cap it's by far the best option for Mario.
+* Goombella's Rally Wink is a great option if your partner doesn't need to do anything else and you want to have Mario attack again.
+* Occasionally, the Shadow Queen will Charge, doubling the power of her next attack. You may want to use Vivian's Veil to avoid it, but honestly that causes more problems that it solves. It will likely waste a Power Lift tick if you have it up, the hands might spawn again after, meaning possibly more damage than if you just decided to tank it, and because the move takes up 1 Mario turn and 1 partner turn, it robs you of some attack tempo that is crucial to finishing the fight fast. And because the Shadow Queen is spending a turn adding 7 to her attack anyways, it's effectively the same as her choosing to attack 2 turns in a row. What I might recommend instead is (assuming Mario has more than 28 Hp to tank it) having Flurrie use Dodgy Fog, which will grant a 50% chance to dodge the attack anyway, and will last for 4 turns, meaning you will likely dodge at least 1 more attack.
+* You might want to consider using Dodgy Fog in general - 4 turns of 50% chance to dodge is a decent investment for 1 partner turn. Even better, if you put away a partner with a Power Lift boost, they will still have the boost when you swap them back in, so you don't have to worry about an opportunity cost.
+* Occasionally, the Shadow Queen will use a breath attack. If it's green, it has a chance to Poison, which isn't too bad, all things considered. If it's pink, if has a chance to Confuse, which can be pretty bad, at it can cause Mario to attack hsi partner, or vice versa. If it's blue, it has a chance to inflict the Allergic status effect, which outside of giving you an [achievement](https://retroachievements.org/achievement/430309) is pretty bad for our purposes (You can also get this achievement from eating Space Food, so don't feel like you need to get it here). If Mario is Allergic, he will be immune to all status changes, good or bad. This means that Power Lift and Dodgy Fog (among other moves and items) will be useless, so don't waste a turn on them. Fortunately, it won't cancel out existing status effects. You'll know that Allergic has been inflicted if you see the confusing message "Status hasn't changed!" or if you see the red NO sign flashing next to Mario. Sweet Treat/Feast will cure all status effects, so use one of those, especially if you get Confused.
+* You'll probably want to bring along a few Life Shrooms. Do note that they will leave Mario with 10 HP when resurrecting him, so if he's hit by multiple attacks in one turn he might burn through them all. If you're good about keeping your health up, hopefully you won't get into that situation.
+* If you're having trouble, do note that despite the threatening music, you can make the long trip back to Rogueport if you need to resupply. Grodus will patiently wait for you to return before he realizes his life's goal of summoning the Shadow Queen. What a considerate guy!
+* Chet Rippo in the Rogueport Underground can respec your stats if you feel like that's necessary.
+* If all else fails, the Peril Strat is always an option. You can buy unlimited Power Rush Ps from the Pianta Parlor (if you have the Gold Card), meaning for 1 BP you can raise your partner's attack by 2. If you stack enough of them and use Peril Yoshi's Stampede, the Shadow Queen won't stand a chance.
+* If you've completed the Pit of 100 Trials, you could potentially use the Return Postage badge. It's still probably not worth the 7 BP, but it could be funny.
+* Hilariously, because the Poison Mushroom Bingo takes away half of your health, getting one with Double Pain equipped will kill Mario instantly. If you're going to get one, try your best to time **not** getting it (which is theoretically easer than getting it, I guess), unless you want to burn a Life Shroom and leave Mario in a bad position.
+
+
 ## Step 2: Pit of 100 Trials | **Total points: 999**
 
 Empty Dummy Step, remove if unnecessary.
@@ -790,7 +923,6 @@ Empty Dummy Step, remove if unnecessary.
 _Take the Toad kid's quiz on the Excess Express._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506726.png">
 
 Any time after Chapter 6, there is a chance that a Toad Kid will be sitting in room 007, and will give you a quiz about the events of _Paper Mario_ on the N64. If you don't get him, you can either finish the trip normally or reset the game to try again. 
 
@@ -806,6 +938,8 @@ _Become charmed by Merlee's special path._
 Merlee is a fortune teller found in the Rogueport Underground, accessible after Chapter 1. She is found in the pipe near the plane panel leading to Chapter 1, just go into the house in the background. For this achievement, you must buy the 50-coin "Special Path."
 
 Merlee's charm will kick in randomly during and after battle, and will boost Mario's attack, defense, or the amount of Star Points or Coins earned after battle. The Special Path can be very useful during the Pit of 100 Trials.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506726.png">
 
 <big><pre>
 [Shopaholic (25)](https://retroachievements.org/achievement/430329)
@@ -1021,7 +1155,7 @@ Unfortunately, you can't use a star Bingo or a Trial Stew to completely fill you
 _Afflict Mario with the Allergic status._
 </pre></big>
 
-You can easily get the Allergic status by having Mario eat some Space Food. It's not a 100% chance, so if it doesn't happen, try again. You can easily get Space Food by staying at the inn in Fahr Outpost (make sure you pick it up before you leave). Otherwise you can (and will, for 100%) cook it by using a Dried Bouquet with almost any healing item. The Allergic status will prevent any other status conditions, positive or negative.
+You can get the Allergic status by having Mario eat some Space Food. It's not a 100% chance, so if it doesn't happen, try again. You can easily get Space Food by staying at the inn in Fahr Outpost (make sure you pick it up before you leave). Otherwise you can (and will, for 100%) cook it by using a Dried Bouquet with almost any healing item. The Allergic status will prevent any other status conditions, positive or negative.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506743.png">
 
