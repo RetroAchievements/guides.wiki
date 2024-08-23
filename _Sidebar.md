@@ -59,7 +59,7 @@
 - [Interton VC 4000](Interton-VC-4000) (Nothing yet!)
 - [Magnavox Odyssey 2](Magnavox-Odyssey-2) (Nothing yet!)
 - [Mega Duck](Mega-Duck) (Nothing yet!)
-- [MSX/MSX2](MSX)
+- [MSX(2)](MSX)
 - [Standalone](Standalone) (Nothing yet!)
 - [Uzebox](Uzebox) (Nothing yet!)
 - [Vectrex](Vectrex) (Nothing yet!)
