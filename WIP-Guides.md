@@ -1,4 +1,4 @@
-List of WIP Guides (Alphabetical, ordered by console) 
+List of WIP Guides (Alphabetical, ordered by console and company) 
 
 ## Nintendo
 
