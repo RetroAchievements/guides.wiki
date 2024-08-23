@@ -59,4 +59,5 @@ List of platforms with guides:
 * [Arduboy](Arduboy)
 * [MSX](MSX)
 * [Watara Supervision](Watara-Supervision)
+* [Misc. Pages](Misc.-Pages)
 * [WIP Guides](WIP-Guides)
