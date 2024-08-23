@@ -10,7 +10,7 @@ Be aware that if your account has been made recently and you receive an error up
 2. Go to the Wiki section of this repository (you are already there).
 3. Click on the New page button (top right part of the page) or the Edit button (to the left of the New page button).
 4. Create or edit your guide by formatting it with [Markdown](https://commonmark.org/help/). Alternatively, you can browse an existing guide by clicking edit in the top-right corner and then copying the contents to your own page, or use any of the following as base:
-   * [Complete Guide Template](https://github.com/RetroAchievements/guides/wiki/Achievement-Guide-template-(Full)), used for writing complete guides covering every achievement of a game.
+   * [Complete Guide Template](https://github.com/RetroAchievements/guides/wiki/Achievement-Guide-Template-(Full)), used for writing complete guides covering every achievement of a game.
    * [Simple Guide Template](https://github.com/RetroAchievements/guides/wiki/Achievement-Guide-Template-(Simple)), best used for if you only want to describe parts of a game, like only the missables or a specific chapter or region of a game.
 5. For the achievements within your guide, you can use either of the following to make it convenient for yourself and just focus on writing:
    * [Achievement Block Generator](https://raguides-template-generator.vercel.app/), to convert all of the achievements of a set into achievement code blocks that can easily be copied to your guide (requires using your Web API Key, which can be found in your settings). Made by WCopeland (Wes Copeland).
