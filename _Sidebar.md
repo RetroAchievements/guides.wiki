@@ -66,4 +66,5 @@
 - [WASM-4](WASM-4) (Nothing yet!)
 - [Watara Supervision](Watara-Supervision)
 - [WonderSwan](WonderSwan) (Nothing yet!)
+- [Misc. Pages](Misc.-Pages)
 - [WIP Guides](WIP-Guides)
