@@ -5,6 +5,6 @@ This is for miscellaneous pages that are not necessarily a guide for a game but 
 * [Dragon Quest VIII Roadmap](Dragon-Quest-VIII-Roadmap)
 * [Final Fantasy IV Roadmap](Final-Fantasy-IV-Roadmap)
 * [List of RAGuides Featured in RANews](List-of-RAGuides-Featured-in-RANews)
-* [Retreon setup guide](Retreon-setup-guide)
+* [Retreon Setup Guide](Retreon-Setup-Guide)
 * [Template (RAGuides)](Template-(RAGuides))
 * [WIP Guides](WIP-Guides)
