@@ -1,4 +1,5 @@
 This is for miscellaneous pages that are not necessarily a guide for a game but are still related to RAGuides or other useful or similar topics. Note: console pages will not be listed here due to redundancy. (Ordered alphabetically)
+* [32X Compatibility List](32X-Compatibility-List)
 * [Achievement Block Templates](Achievement-Block-Templates)
 * [Achievement Guide Template (Full)](Achievement-Guide-Template-(Full))
 * [Achievement Guide Template (Simple)](Achievement-Guide-Template-(Simple))
