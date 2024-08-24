@@ -2,7 +2,7 @@
 It's an app that gives you a dynamic overlay in OBS for the current game you're playing for RetroAchievements.
 
 # Setup
-1. Download Retreon from the releases page on https://github.com/spaceglace/retreon/releases
+1. Download Retreon from the releases page [here.](https://github.com/spaceglace/retreon/releases)
 
 2. Extract the archive.
 
@@ -16,7 +16,7 @@ It's an app that gives you a dynamic overlay in OBS for the current game you're 
 
 7. Enter your RA user name.
 
-8. For the **API Key**, open the **Settings** page on the RA website: https://retroachievements.org/controlpanel.php - and copy the **Web API Key** to the Retreon profile. Click **Submit** to create your profile.
+8. For the **API Key**, open the [**Settings** page](https://retroachievements.org/controlpanel.php) on the RA website and copy the **Web API Key** to the Retreon profile. Click **Submit** to create your profile.
 
 9. Switch over to the **Settings** tab.
 
@@ -30,7 +30,7 @@ It's an app that gives you a dynamic overlay in OBS for the current game you're 
 
 12. Switch to the **Layout** tab inside the **Settings** tab. Adjust the panel's height and width to your liking.
 
-13. If you're using the **'Focussed achievement'** widget, switch to the **Game** tab and drag-and-drop the achievements on the list so that the achievement you're actively working on is on top of the list. Preferably, put the next one you'll be working on 2nd on the list and so forth.
+13. If you're using the **'Focused achievement'** widget, switch to the **Game** tab and drag-and-drop the achievements on the list so that the achievement you're actively working on is on top of the list. Preferably, put the next one you'll be working on 2nd on the list and so forth.
 
 # Setting up OBS
 
