@@ -18,6 +18,11 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |:--|:--|:--|
 |\~Hack~ Final Fantasy IV: Ultima|[Heavy WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Final-Fantasy-IV:-Ultima-(SNES))|[1072](https://retroachievements.org/game/1072)
 
+### GameCube
+|Game|Guide/Status|RA Page|
+|:--|:--|:--|
+|Paper Mario: The Thousand-Year Door|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Paper-Mario:-The-Thousand%E2%80%90Year-Door-(GameCube))|[4000](https://retroachievements.org/game/4000)
+
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
