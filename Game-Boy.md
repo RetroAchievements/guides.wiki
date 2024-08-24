@@ -3,7 +3,7 @@ List of Guides (Alphabetical)
 |Game|Guide|RA Page|
 |:--|:--|:--|
 |Pokémon Red and Blue Versions|[Outdated](Pokemon-Red-and-Blue-Versions-(Game-Boy))|[724](https://retroachievements.org/game/724)
-|Pokémon Yellow|[Full](Pok%C3%A9mon-Yellow-(Game-Boy))|[723](https://retroachievements.org/game/723)
+|Pokémon Yellow|[Full](Pokémon-Yellow-(Game-Boy))|[723](https://retroachievements.org/game/723)
 |Super Robot Taisen|[Full](Super-Robot-Taisen-(Game-Boy))|[7262](https://retroachievements.org/game/7262)
 |\~Hack~ Pokémon Blue Kaizo|[[m]](Pokemon-Blue-Kaizo-(Hack)-(Game-Boy))|[6690](https://retroachievements.org/game/6690)
 |\~Hack~ Pokémon Brown|[[m]](Pokemon-Brown-(Hack)-(Game-Boy))|[7317](https://retroachievements.org/game/7317)
