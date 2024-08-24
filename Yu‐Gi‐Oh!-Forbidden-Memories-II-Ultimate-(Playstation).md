@@ -1,4 +1,4 @@
-(_This is a work in progress. Please pester [manakate](https://retroachievements.org/user/manakate) if any information is incorrect!_)
+Please pester [manakate](https://retroachievements.org/user/manakate) if any information is incorrect!
 
 # 1) Summary
 
