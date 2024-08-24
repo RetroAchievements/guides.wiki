@@ -1,7 +1,7 @@
 List of Guides (Alphabetical) 
 
 |Game|Guide|RA Page|
-|:--|:--:|:--:|
+|:--|:--|:--|
 |Final Fantasy IV (J)|[Full](Final-Fantasy-IV-(J)-(SNES))|[3528](https://retroachievements.org/game/3528)
 |Final Fantasy VI|[Full](Final-Fantasy-VI-(SNES))|[341](https://retroachievements.org/game/341)
 |Go Go Ackman|[Full](Go-Go-Ackman-(SNES))|[2945](https://retroachievements.org/game/2945)
