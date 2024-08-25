@@ -25,7 +25,7 @@ This is a compatibility list for 32X games so you can decide which emulator(s) t
 |[\~Prototype~ Virtua Hamster](https://retroachievements.org/game/14207)|Yes|Probably|Probably
 
 Extra notes for certain games:
-- The reason certain games are not compatible with RetroArch/RALibretro is either unexposed memory or glitchy emulation.
+- The reason certain games are not compatible with RetroArch/RALibretro is either unexposed memory or glitchy emulation, as seen in the examples below.
   - In the case of Brutal: Above the Claw, enemies can heal but you can't until you learn how to taunt.
   - In the case of Virtua Fighter, you'll get constant glitches like the game suddenly rewinding a couple seconds, attacks whiffing when they clearly hit, etc. The only problem BizHawk has is that it has slightly more input delay.
 - For Cosmic Carnage, disable Dynamic Recompilers if your emulator keeps crashing.
