@@ -1,5 +1,5 @@
 List of Guides (Alphabetical) 
 
 |Game|Guide|RA Page|
-|:--|:--:|:--:|
-|Odell Lake|[Best Actions](Odell-Lake-(Apple-II))|[14231](https://retroachievements.org/game/14231)|
+|:--|:--|:--|
+|Odell Lake|[Best Actions](Odell-Lake-(Apple-II))|[14231](https://retroachievements.org/game/14231)
