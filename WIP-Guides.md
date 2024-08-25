@@ -1,5 +1,4 @@
 List of WIP Guides (Alphabetical, ordered by console and company) 
-
 ## Nintendo
 
 ### Game Boy Color
@@ -16,18 +15,17 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### SNES/Super Famicom
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|\~Hack~ Final Fantasy IV: Ultima|[Heavy WIP]((WIP)-~Hack~-Final-Fantasy-IV,-Ultima-(SNES))|[1072](https://retroachievements.org/game/1072)
+|\~Hack~ Final Fantasy IV: Ultima|[Heavy WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Final-Fantasy-IV:-Ultima-(SNES))|[1072](https://retroachievements.org/game/1072)
 
 ### GameCube
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|Paper Mario: The Thousand-Year Door|[WIP]((WIP)-Paper-Mario,-The-Thousand-Year-Door-(GameCube))|[4000](https://retroachievements.org/game/4000)
+|Paper Mario: The Thousand-Year Door|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Paper-Mario:-The-Thousand%E2%80%90Year-Door-(GameCube))|[4000](https://retroachievements.org/game/4000)
 
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |Final Fantasy IV|[WIP]((WIP)-Final-Fantasy-IV-(NDS))|[9994](https://retroachievements.org/game/9994)
-|\~Hack~ New Super Mario Bros. Deluxe!|[Heavy WIP]((WIP)-New-Super-Mario-Bros.-Deluxe!-(Hack)-(Nintendo-DS))|[17374](https://retroachievements.org/game/17374)
 ## Atari
 
 ### Atari 2600
@@ -39,17 +37,17 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### PlayStation
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|Alien Resurrection|[Collectibles (WIP)]((WIP)-Alien,-Resurrection-Collectibles)|[746](https://retroachievements.org/game/746)
-|Final Fantasy VII|[David and Goliath (WIP)]((WIP)-Final-Fantasy-VII---David-and-Goliath-Achievement-Guide)|[11242](https://retroachievements.org/game/11242)
+|Alien: Resurrection|[Collectibles (WIP)](https://github.com/RetroAchievements/guides/wiki/(WIP)-Alien:-Resurrection-Collectibles)|[746](https://retroachievements.org/game/746)
+|Final Fantasy VII|[David and Goliath (WIP)](https://github.com/RetroAchievements/guides/wiki/(WIP)-Final-Fantasy-VII-%E2%80%90-David-and-Goliath-Achievement-Guide)|[11242](https://retroachievements.org/game/11242)
 |Frogger|[WIP]((WIP)-Frogger-(PlayStation))|[11412](https://retroachievements.org/game/11412)
 
 ### PlayStation 2
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|Final Fantasy XII: International Zodiac Job System|[WIP]((WIP)-Final-Fantasy-XII,-International-Zodiac-Job-System-(PS2))|[5803](https://retroachievements.org/game/5803)
-|Grand Theft Auto: San Andreas|[WIP]((WIP)-Grand-Theft-Auto,-San-Andreas)|[2772](https://retroachievements.org/game/2772)
+|Final Fantasy XII: International Zodiac Job System|[WIP]()|[5803](https://retroachievements.org/game/5803)
+|Grand Theft Auto: San Andreas|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Grand-Theft-Auto:-San-Andreas)|[2772](https://retroachievements.org/game/2772)
 |Gregory Horror Show|[Heavy WIP]((WIP)-Gregory-Horror-Show-(PlayStation-2))|[19128](https://retroachievements.org/game/19128)
-|Incredible Hulk, The: Ultimate Destruction|[WIP]((WIP)-The-Incredible-Hulk,-Ultimate-Destruction)|[19198](https://retroachievements.org/game/19198)
+|Incredible Hulk, The: Ultimate Destruction|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-The-Incredible-Hulk:-Ultimate-Destruction)|[19198](https://retroachievements.org/game/19198)
 |Resident Evil Outbreak|[WIP]((WIP)-Resident-Evil-Outbreak-(PS2))|[5761](https://retroachievements.org/game/5761)
 
 ## Other
