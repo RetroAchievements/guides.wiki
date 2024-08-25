@@ -5,7 +5,7 @@ Work in progress guide for Paper Mario: TTYD by Paradise1. If you have an extra 
 
 |   |   |
 |:--|:--|
-|Set Difficulty|2/10 to beat, 5/10 to master|
+|Set Difficulty|3/10 to beat, 5/10 to master|
 |Approximate time to master|25-30 hours|
 |Minimum numbers of playthroughs needed|1|
 |Number of missable achievements|28|
@@ -14,11 +14,13 @@ Work in progress guide for Paper Mario: TTYD by Paradise1. If you have an extra 
 
 # 2) Introduction
 
-Paper Mario: The Thousand-Year Door is a classic turn-based RPG for the Gamecube featuring simple yet addictive gameplay, charming visuals, and unforgettable characters and setting. The game is on the easy side as RPGs go, but the iconic badge customization system leaves plenty of room for experimenting, strategizing, and for players to challenge themselves.
+Paper Mario: The Thousand-Year Door is a classic turn-based RPG developed by Intelligent Systems for the Gamecube featuring simple yet addictive gameplay, charming visuals, and unforgettable characters and setting. The sequel to [Paper Mario](https://retroachievements.org/game/10154) on the Nintendo 64, TTYD polishes and perfects the mechanics introduced in that game, including simple inputs that increase your damage called Action Commands, a highly customizable Badge system that lets you tailor Mario's attacks and bonuses to your liking, and a group of Partners who unlock overworld abilities and powerful battle techniques. The game is on the easy side as RPGs go, but the iconic Badge system leaves plenty of room for experimenting, strategizing, and for players of all skill levels to challenge themselves. Fearing stagnation in the series, following TTYD's release Nintendo decided to take the Paper Mario series in new directions, for [better](https://retroachievements.org/game/187) or [worse](https://retroachievements.org/game/5223). But to those who grew up with the Gamecube, TTYD remains the peak of the series, and probably the Mario RPG series as a whole (and possibly the _Mario_ series as a whole, although that's more debatable). If you have any doubt as to how iconic this game is, [just look at the effect](https://www.youtube.com/watch?v=YvWtTD0gdhY) _the first three seconds of the intro_ have on a whole generation of Nintendo streamers (and it had about the same effect on me).
 
-This set, developed by LogicalFallacy and ilikepie345, contains 123 achievements, worth 1000 points and covers nearly every aspect of the game. There are achievements for progression, 100% completion (badges, recipes, tattles, troubles, collecting every item in the overworld), as well as unique (missable) challenges for every boss fight in the game. There are achievements for obscure interactions that even veteran fans may not have seen, like the secret Glitz Pit fight or destroying the fire bars in the Palace of Shadow. Overall, it is a very well-rounded set that overall isn't too challenging (with perhaps one notable exception).
+This set, developed by LogicalFallacy and ilikepie345, contains 123 achievements, worth 1000 points and covers nearly every aspect of the game. There are achievements for progression, 100% completion (badges, recipes, tattles, troubles, collecting every item in the overworld), as well as unique (missable) challenges for many boss fights in the game that will have players trying out unique playstyles or challenges. There are achievements for obscure interactions that even veteran players may not have seen, like the secret Glitz Pit fight or destroying the fire bars in the Palace of Shadow. Overall, it is a very well-rounded set that isn't too challenging (with perhaps one or two notable exceptions).
 
-This guide is written with new players in mind, so I will explain some things that may be familiar already to veteran players.
+I've written this guide to be decently thorough and friendly to new players, so I've probably over-explained a lot of stuff. I don't have a beat-by-beat walkthrough of the story, but the game is simple enough that you probably don't need one. The Story section of this guide is structured so that you can follow along as you're doing the story and make sure you don't miss out on any achievements. Many achievements will have tips about items you can grab or preparations you can make at that point in the story, even if it's not directly related to the achievement itself. I've also placed some achievements out of order if it's convenient to get them at a certain point, or if they become available to be completed. That being said, feel free to look at individual achievements instead if you don't feel like following the guide step-by-step, but you might need to Ctrl-F - like I said, some are out of order. I've written this guide with a combination of memory, research, and testing, but it's very possible that I got something wrong. Please, let me know if you have any suggestions or corrections to make.
+
+
 
 
 
@@ -416,9 +418,11 @@ In terms of the fight itself, it's not too bad. He's 85% weak to Tiny, so Shrink
 
 The condition is always "use a special move," but you don't actually need to to become the champion. Still, a Sweet Treat may be a good idea if you're hurting near the end of the fight.
 
-Flaunting for the Fans is marked as missable, although you can rematch Rawk Hawk after Chapter 3. Just to be safe, I would recommend getting it the first time around, just in case something in the achievement logic prevents you from getting it in the rematch.
+Flaunting for the Fans is not missable, as you can rematch Rawk Hawk after Chapter 3. I would recommend getting it the first time around, though, as you will have to defeat all of the Glitz Pit teams again to have a chance to rematch the champion.
 
 After beating Rawk Hawk, it is a good idea to save **immediately** to prepare for the next boss fight. **Once you investigate the ghost in the Champion's room, you will not be able to leave the Glitz Pit hallway,** so make sure you're prepared to do the missable boss achievement for this chapter before you continue.
+
+User scatter also reminds me that there are two Star Pieces hidden in Grubba's office - one in one of the desk drawers, and one hidden behind a plant in the bottom left corner of the room. You can enter the office again after Chapter 3 to complete a few Troubles, but if you miss them those times, the office is inaccessible unless you become the Champion again. So, it's probably best to just grab them now.
 
 (Credit to gotenks and 14ausher in the comments for parallel thinking)
 
@@ -450,7 +454,7 @@ Whatever you choose, please note that once you confront Grubba in his office, **
 _Receive the maximum amount of coins from investing in Lumpy._
 </pre></big>
 
-Lumpy is a green mouse located on the right side of Rogueport Harbor. If you talk to him, he gives you the opportunity to invest up to 300 coins (3x 100 coin increments). It is well worth investing the full 300, as you will get 999 coins when Lumpy returns after Chapter 6. Hopefully you have 300 coins, but if you don't, you can try doing some Troubles (many have a coin reward) or grinding enemies. If you're going to grind enemies, I might recommend either trying out the Pit of 100 Trials (and doing the "Help my Daddy" trouble while you're at it) or, if you want, you can rank back up through the Glitz Pit. Becoming the Champion again isn't required for this set, though, unless you missed the Ice Storm in the Major League locker room.
+Lumpy is a green mouse located on the right side of Rogueport Harbor. If you talk to him, he gives you the opportunity to invest up to 300 coins (3x 100 coin increments). It is well worth investing the full 300, as you will get 999 coins when Lumpy returns after Chapter 6. Hopefully you have 300 coins, but if you don't, you can try doing some Troubles (many have a coin reward) or grinding enemies. If you're going to grind enemies, I might recommend either trying out the Pit of 100 Trials (and doing the "Help my Daddy" trouble while you're at it) or, if you want, you can rank back up through the Glitz Pit. Ranking back up through the Glitz Pit again isn't required for this set, though, unless you missed the Ice Storm in the Major League locker room.
 
 Lumpy will leave after Chapter 4 ends, but you'll be unable to return to Rogueport halfway through the chapter, so it's probably best to pay him the coins before you leave for Twilight Town.
 
@@ -612,7 +616,7 @@ _Defeat Cortez at the end of Pirate's Grotto and obtain the Sapphire Star._
 _Defeat Cortez with the Hammerman badge equipped and while only using Bobbery the entire fight._
 </pre></big>
 
-**Make sure** you buy the Hammerman badge from Charlieton in Rogueport before leaving for Keelhaul Key in Chapter 5, otherwise you will lock yourself out of this achievement! (Thanks to Aquator in the comments for also warning people).
+**Make sure** you buy the Hammerman badge from Charlieton in Rogueport before leaving for Keelhaul Key in Chapter 5, otherwise you will lock yourself out of this achievement! (Thanks to Aquator and TrashCity in the comments for also warning people).
 
 This battle has three phases (each with 20 HP), and during the third phase, the boss will be floating in the air along with his four swords, meaning Mario's Hammer and Bobbery won't be able to reach him. As 14ausher notes, this means that attack items will be pretty essential. Thunder Rages (from Twilight Town) are probably the best, but if you don't have them, then Fire Flowers or Ice Storms from Keelhaul Key will get the job done. Note that Earth Quakes and POW blocks won't work, as the enemies are not grounded.
 
@@ -883,7 +887,7 @@ Before fighting the Shadow Queen, make sure to get your inventory and badge setu
 As for badges, here are some notes:
 
 * Double Pain is required, of course. This badge doubles the damage Mario receives, but not his partner. Note that this is applied at the very end of damage calculations, so Defending and Guarding will reduce the damage by 2 instead of 1. Because of that, you might think that equipping badges to boost your Defense is a good strategy.
-* As 14ausher points out in the comments, however, most of the Shadow Queen's attacks pierce Defense. This means that badges like Defend Plus and Damage Dodge (note that it says "increases Defense" and not "decreases damage") are not useful for this fight. The exception is P-Down D-Up and its counterpart, which directly modify the damage taken instead of Mario's Defense. So, you could use that to decrease the damage, although I myself stuck with P-Up D-Down to maximize my damage potential. Just don't equip them at the same time, or they will cancel each other out and waste 4 BP.
+* As 14ausher points out in the comments, however, most of the Shadow Queen's attacks pierce Defense. This means that badges like Defend Plus and Damage Dodge (Despite it saying "decrease damage," it actually increases your Defense) are not useful for this fight. The exception is P-Down D-Up and its counterpart, which directly modify the damage taken instead of Mario's Defense. So, you could use that to decrease the damage, although I myself stuck with P-Up D-Down to maximize my damage potential. Just don't equip them at the same time, or they will cancel each other out and waste 4 BP.
 * Make sure to unequip any badges that aren't useful for this fight. like Spike Shield, Ice Power, Flower/Heart Finder, etc. 
 * Use any new BP to equip power boosting badges, HP Plus badges, and Quick Change. I would recommend a jump-focused build with Jumpman, Power Bounce, and Multibounce (just in case you need to KO the hands with Mario). Power Jump is probably not as useful in this fight, so you can ditch it. Double Dip and/or Double Dip P can come in handy, as well - you can heal Mario and use an attacking item or a buffing item on the same turn. 
 * 1 or 2 copies of Pretty Lucky might be helpful, if you have nothing else to spend your BP on. 1 copy will give a 10% chance to dodge, and 2 will give a 19% chance. Combined with Dodgy, the chance increases to 55% and 59.5%.
@@ -899,7 +903,7 @@ In the second half of the fight, as 14ausher recommends in the comments, you're 
 * You might want to consider using Dodgy Fog in general - 4 turns of 50% chance to dodge is a decent investment for 1 partner turn. Even better, if you put away a partner with a Power Lift boost, they will still have the boost when you swap them back in, so you don't have to worry about an opportunity cost.
 * Occasionally, the Shadow Queen will use a breath attack. If it's green, it has a chance to Poison, which isn't too bad, all things considered. If it's pink, if has a chance to Confuse, which can be pretty bad, at it can cause Mario to attack hsi partner, or vice versa. If it's blue, it has a chance to inflict the Allergic status effect, which outside of giving you an [achievement](https://retroachievements.org/achievement/430309) is pretty bad for our purposes (You can also get this achievement from eating Space Food, so don't feel like you need to get it here). If Mario is Allergic, he will be immune to all status changes, good or bad. This means that Power Lift and Dodgy Fog (among other moves and items) will be useless, so don't waste a turn on them. Fortunately, it won't cancel out existing status effects. You'll know that Allergic has been inflicted if you see the confusing message "Status hasn't changed!" or if you see the red NO sign flashing next to Mario. Sweet Treat/Feast will cure all status effects, so use one of those, especially if you get Confused.
 * You'll probably want to bring along a few Life Shrooms. Do note that they will leave Mario with 10 HP when resurrecting him, so if he's hit by multiple attacks in one turn he might burn through them all. If you're good about keeping your health up, hopefully you won't get into that situation.
-* If you're having trouble, do note that despite the threatening music, you can make the long trip back to Rogueport if you need to resupply. Grodus will patiently wait for you to return before he realizes his life's goal of summoning the Shadow Queen. What a considerate guy!
+* If you're having trouble, do note that despite the threatening music, you can make the long trip back to Rogueport if you need to resupply (or buy Double Pain if you forgot). Grodus will patiently wait for you to return before he realizes his life's goal of summoning the Shadow Queen. What a considerate guy!
 * Chet Rippo in the Rogueport Underground can respec your stats if you feel like that's necessary.
 * If all else fails, the Peril Strat is always an option. You can buy unlimited Power Rush Ps from the Pianta Parlor (if you have the Gold Card), meaning for 1 BP you can raise your partner's attack by 2. If you stack enough of them and use Peril Yoshi's Stampede, the Shadow Queen won't stand a chance.
 * If you've completed the Pit of 100 Trials, you could potentially use the Return Postage badge. It's still probably not worth the 7 BP, but it could be funny.
@@ -908,7 +912,131 @@ In the second half of the fight, as 14ausher recommends in the comments, you're 
 
 ## Step 2: Pit of 100 Trials | **Total points: 999**
 
-Empty Dummy Step, remove if unnecessary.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505923.png">
+
+<big><pre>
+[Heavy Pockets (25)](https://retroachievements.org/achievement/430319)
+_Claim your reward on the 50th floor of the Pit of 100 Trials._
+</pre></big>
+
+After clearing the 50th floor, you'll get the Strange Sack, a key item that doubles the size of your inventory from 10 to 20. It's incredibly useful, so it might be worth making a partial trip to get it earlier in the story. The extra inventory space is also very helpful for the "collect all items" achievements, as well as some achievements like [And Make it Double](https://retroachievements.org/achievement/446768) or [Trials and Tribulations](https://retroachievements.org/achievement/430320) that benefit from being able to carry increased healing items. You should be able to make it down to 50 without too much trouble in the Chapter 4-6 area.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505879.png">
+
+<big><pre>
+[All That Remains (50)](https://retroachievements.org/achievement/430337)
+_Defeat the terror awaiting at the bottom of the Pit of 100 Trials._
+</pre></big>
+
+I'm going to assume that you want to get [Trials and Tribulations](https://retroachievements.org/achievement/430320), so I won't say too much about a default Pit run. If you really want to, though, the advice is pretty much the same, with the addition that Sweet Treat is your best friend, and you can use the Peril Strat to take down Bonetail (It's a little harder to set it up, though, especially if you brought Life Shrooms). *Remember that Bonetail DOES NOT come back after you defeat him,* so if you do a normal Pit run, you will lock yourself out of [Trials and Tribulations](https://retroachievements.org/achievement/430320).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505924.png">
+
+<big><pre>
+[Trials and Tribulations (50)](https://retroachievements.org/achievement/430320)
+_Defeat the terror at the bottom of the Pit of 100 Trials without using Special Moves or equipping any Danger-related badges during the entire pit._
+</pre></big>
+
+First, let's clarify the terms of this achievement. You cannot use Mario's Special Moves (the Crystal Star moves, including Sweet Treat), and you cannot equip any badges that take effect when Mario or his partner are in Danger (or Peril). Zomoroko has provided a list of the forbidden badges, to be specific: Power Rush, Power Rush P, Last Stand, Last Stand P, Mega Rush, Mega Rush P, Close Call, and Close Call P. If you really wanted to be sure you don't accidentally equip them, you can sell them to the Rogueport badge shop. Don't worry about losing them permanently, as you can buy them back later whenever you'd like.
+
+These two conditions have several implications. First, the Peril Strat (and other Danger-related strats) are out. Second, Power Lift is out, meaning we lose our easiest buff. Finally, and most pressingly, not being able to use Sweet Treat and Sweet Feast means that we will be severely limited in terms of recovering HP and FP. Basically, our only source of healing will be the hearts and flowers dropped after battle, levelups, and items that you bring down or find in the Pit (Bingos, too, but those aren't exactly consistent). All this may seem pretty daunting, but with some savvy badge choices and good preparation, it's very manageable.
+
+You can challenge the Pit whenever you like, but if you want to have the easiest time, you'll probably want to do it after you complete the main story. If you're going for 100%, it's even pretty efficient to wait until after the story, as the "Erase that graffiti!" Trouble that requires you to reach floor 50 of the Pit is only unlocked after you finish Chapter 8 (if you're going for it, *make sure* you accept the trouble AND talk to the guy in Fahr Outpost before you enter the Pit). The later rewards (60+) from the Pit are pretty underwhelming, so you're not missing out on much if you wait until the end. But if you want to try earlier, it's very much possible. Some hardcore people even do the whole Pit in the Prologue, so you definitely can do it earlier than the postgame if you'd like. That being said, my guide will assume that you're in the postgame, have all partners fully upgraded, have access to all badges, and that you have the Strange Sack unlocked already. 
+
+To start with, let's get our inventory ready. As this is our final challenge, we'll want to go all-out with our healing items - if you have any Ultra Shrooms or Jammin' Jellies left over, now's the time to bring them. Whacka Bumps are also a good choice - cook them with a Golden Leaf to create a Zess Deluxe, which heals 40 HP and 40 FP. Bringing an attack item or two could also be a good idea, just in case you need to get yourself out of a bad situation. Shooting Stars or a Zess Dynamite (just don't throw it at a Bob-ulk)
+are probably your best bet. Also, make sure you bring several (3-4) Life Shrooms. If you have the Strange Sack, you should be able to bring more than enough healing items - I myself barely used any until the Bonetail fight (albeit thanks to an incredibly clutch Mover on Floor 91).
+
+Next, we'll need to work on our badge setup. Here are some notes on Badges:
+
+* I would recommend, if you haven't already, pressing Z in the badge menu to sort by BP required. This will group all of the Danger badges next to each other, to help you remember NOT to equip them.
+* As I've stated before, I usually like to run a Jump-focused build. Power Bounce is fantastic, as always. Multibounce is very useful here - often enough, a Multibounce and Power Shell / Shell Slam combo will wipe the whole enemy team. Power Jump is also worth bringing for high-Defense enemies.
+* If you're going to use a Jump build, Spike Shield is a must. Some enemies, especially the flying Spiky Parabuzzy OR Dark Koopatrol are awful to deal with without Spike Shield, and Power Bounce is very useful for taking down tough spiky enemies like the Piranha Plant or Dark Bristle. Ice Power is useful too, although to a more limited extent.
+* You're going to want to equip some sort of power-boosting badge. I myself like Jumpman and P-Up D-Down (and P), as they require less BP. 
+* Heart Finder and Flower Finder are VERY helpful (borderline essential, even) for this run. These will drop increased hearts and flowers after battle, which will probably be our main source of healing. 
+* Flower Saver and Flower Saver P are also VERY helpful. Over the course of the run, they will save you dozens (if not hundreds) of FP. I usually run 1 Flower Saver and 2 Flower Saver Ps. This will make a Multibounce + Power Shell combo (which will get you quite far) only 2 FP.
+* Quick Change is very good, as always. Being able to switch partners on the fly to deal with different situations is especially valuable in the Pit.
+* Simplifiers can help with making Power Bounce and running away more consistent. And we don't need SP anyways, so the downside doesn't matter.
+* I usually don't equip Defense badges, but they could be very useful in reducing the damage you take on the earlier floors, where defense-piercing attacks are less common. Depending on your level, you'll likely be going from floor 1-70 with 0 or 1 levelups, so shaving 1 damage off of every attack you take might really add up in the long run. Damage Dodge might also be a good option for fewer BP, if you're good at Guarding. Just don't equip Defense Plus with P-up D-Down - you might as well just equip Power Plus and save a BP.
+* HP Plus and FP Plus are obviously very useful if you can spare the BP. Just note that they don't heal you when you equip them.
+* Pretty Lucky or Pretty Lucky P could be useful - they'll effectively reduce the total damage you take by 10%. On Floor 90, you'll find Lucky Day, which reduces the enemies' chance to hit by 25%. At 7 BP, though, it's probably too steep a price to consider using. (You can get a 19% chance to miss for 4 BP with 2 Pretty Luckys, anyway). Remember, **DO NOT USE CLOSE CALL.**
+* Double Dip might be good in a pinch, but is probably less useful when clearing the floors, as we will not be using items as much. It could be worth equipping it for Bonetail, though.
+* Don't bother with HP or FP Drain, they're not worth it. Maybe if it were 1 HP per hit instead of per attack, it would be decent, but as it stands it's too much of a downside for a pitiful reward. 
+* Speaking of pitiful, Pity Flower is probably not worth the 3 BP either. You'll be much better off equipping Flower Finder or Flower Saver.
+* Of course, Super Appeal and Super Appeal P are useless for this run, as is Unsimplifier (unless you're a masochist).
+* Zap Tap is situationally very useful, as it will prevent enemies from latching on and sucking HP. This will be very useful against Swampires in the 90s. Zap Tap is found on Floor 30 of the Pit, if you don't have it already.
+* If you're really sweaty, you could change your badge setup before every battle to minmax your strengths against the specific enemies, but this isn't necessary for the most part. It may be worth it for specific battles in the 90-99 range, though.
+
+Once you're ready, go ahead and enter the Pit. Each floor has 1 visible enemy, and [3 or 4 possible enemy configurations](https://www.mariowiki.com/List_of_Paper_Mario:_The_Thousand-Year_Door_enemy_formations#Pit_of_100_Trials). Make sure to keep that list handy, as well as this [bestiary](https://www.mariowiki.com/Paper_Mario:_The_Thousand-Year_Door_bestiary) to take a look at enemy stats. The enemies are susceptible to a First Strike, so try to get one if you can (try for a Spin Jump to do some free extra damage!). Every 10 levels there's a reward room, where you can leave if you want.
+
+Floors 1-60 are probably not going to cause you too much trouble at this point. Here's some notes on them, and the Pit in general:
+
+
+* Here's [a very helpful Youtube playlist](https://www.youtube.com/playlist?list=PLk_3La2VD1Ini0ar3sS37CjczsfNG5WLG) that shows the attacks of every enemy in the game. It's presented as a "Superguarding guide," but feel free to use it just to see how the attacks work or for the normal Guard timing.
+* You will come across many enemies exclusive to the Pit. Make sure you Tattle them, as you won't want to have to make another trip to get one that you missed. 
+* If you're able to defeat all the enemies in 1 turn (Multibounce + Power Shell / Shell Slam will often do it), then go for it. The HP you save from not getting hit multiple times is usually worth the FP you spend, especially the further you go.
+* If you can't defeat all the enemies in 1 turn, then it may be worth focusing on defeating 1 or 2 of them to limit the damage that you take. Power Bounce comes in handy here - if your base power and timing are good enough, you can take down pretty much anything in 1 turn (although it gets a little dicey with the 90+ enemies).
+* Remember, running away is always an option. If you mess up an opening move or miss a First Strike, it may be a good idea to run away and try again, especially on the higher floors.
+* If you're in the postgame, you're likely at a high enough level that you won't be getting many Star Points. This will make things a bit more difficult, as we won't have any levelups to heal us until we're decently deep in the Pit. You will gain at least one Star Point every battle, though, so you could start at 30-40 Star Points to plan a level up somewhere in the 60s.
+* Every once in a while, you'll find a small guy called a Mover, who can take you down 5 floors for 30 coins. This is almost always worth it - just make sure you don't skip past a reward you haven't obtained, or floor 50 if you're doing the "Erase that graffiti!" Trouble.
+* If a Bandit steals something from you and gets away, the battle won't count as completed and you'll have to start the floor all over again. Guarding or the Zap Tap badge will stop them from stealing.
+* Try to conserve your healing items as much as you can at this point, but don't sweat it if you need to use some during this part. This first stretch without levelups is a long battle of attrition, so do your best to top yourself up with Flower Finder and Heart Finder and try to end battles quickly so you don't take too much damage.
+* If you're doing the "Erase that graffiti!" Trouble, make sure you don't skip Floor 50. You'll find the graffiti on the left side of the room, and you can blow it away with Bobbery.
+
+Floors 61-79 aren't too much harder, but things definitely start to pick up. Here's some tips for them:
+
+* When fighting the Dark Lakitu, **MAKE SURE** you Tattle both him and the blue Spiny that he throws. It's very easy to miss (no, I'm not mad).
+* Depending on your level going in, you'll probably start gaining SP in the 70s (Chapter 8 enemies), which will honestly help a lot. 
+* Depending on your badge setup, you might still be able to use the Multibounce / Power Shell combo to defeat all enemies in one turn. At this point (especially in the 70s), enemies may start having higher Defense, so Shell Slam might be a better option. Remember, *DO NOT* use Earth Tremor.
+
+Levels 81-89 are where things start to get difficult. At this point, you'll start facing enemies that can dish out tons of damage, especially if there's 4 or 5 of them. You should be leveling up a decent amount (which will help), but make sure that you keep an eye on your health.
+
+* At this point, you may not be able to defeat all of the enemies in 1 turn. Refer to the [bestiary](https://www.mariowiki.com/Paper_Mario:_The_Thousand-Year_Door_bestiary) - you may be able to take down Spunias or Dark Bristles with Multibounce + Shell Slam, but probably not Arantulas or Piranha Plants unless you've gone all-in on power badges. Because of that, it might be worth trying to focus a single enemy to take them down instead of doing medium damage to all enemies, in order to limit the amount of damage you're taking. Enemies on this floor will do 7-9 damage by default, so 4 or 5 of them will do 30+ damage every turn. Mario's Power Bounce and Goombella's Multibonk (or Rally Wink, so Mario can Power Bounce again) are probably the best options, if you can hit them. Just make sure you're using Spike Shield (which I would recommend for these floors anyways, as we have many spiky enemies).
+* Because enemies are doing so much damage, it might be worth going for a Superguard instead of a Guard (unless you've stacked up on Damage Dodges or something). If you hit one Superguard, it saves as much damage as 7-8 Guards, so I'd say it's worth going for. Refer to the [Superguarding guide](https://www.youtube.com/playlist?list=PLk_3La2VD1Ini0ar3sS37CjczsfNG5WLG) playlist for timings. I found that Spunias and Dark Bristles were decently easy to superguard. Remember that Simplifiers increase the SUperguard window too!
+* On that note, I'd say that Simplifiers are definitely worth using from now on if you aren't already. You get more consistent Power Bounces and easier Superguards, and the downside of decreased SP gain doesn't even matter because we're not using Special Moves anyways.
+* Remember, running away is sometimes a good option. You can use it to Tattle enemies without taking more attacks than you need to, or run away if you don't get a First Strike.
+
+Levels 91-99 have some of the toughest enemies in the game. These enemies have high damage output, high health pools, and most of them have high Defense. I'd recommend taking a look at the [enemy layouts](https://www.mariowiki.com/List_of_Paper_Mario:_The_Thousand-Year_Door_enemy_formations#91-99) and [bestiary](https://www.mariowiki.com/Paper_Mario:_The_Thousand-Year_Door_bestiary) to know what you're contending with.
+
+* The good news is that you can unequip Spike Shield, as there are no more spiky enemies for the rest of the Pit.
+* You may run into an Amazy Dayzee (or 2) on a floor. These should be your highest priority to eliminate - they have 20 attack, hit both party members, and their attack has a chance to put you to sleep, which can be disastrous. Plus, they give a ton of Star Points, so they will help you level up and heal. Use Mario's Power Bounce to try and take them down in one turn. If there are 2, use Power Bounce and Multibonk or Rally Wink. It might be worth equipping Feeling Fine if you're going to fight one, as despite the description, it prevents sleep too.
+* Many of these enemies are quite susceptible to Flurrie's Gale Force (see the [Mario Wiki page](https://www.mariowiki.com/Gale_Force) for mechanics). Elite Wizzerds and Swampires have a 75% susceptibility, and Poison Puffs have an 85% susceptibility. Note that this chance is modified by -1% for each level below the enemy you are, and these enemies are level 34-36. Still, it might be a good idea to open with Gale Force and likely clear out a few of them, especially if you have 5 Elite Wizzerds or 4 Poison Puffs. You even get Star Points for enemies you defeat this way (for some reason, I thought you didn't).
+* Remember you can always run away to reset if things get dicey, or even less than ideal. I would highly recommend using the Tattle and run combo to get these enemies.
+* If you equip Zap Tap, Swampires will be unable to damage Mario at all. They can still attack your partner, but even so, this will make them a lot less annoying to deal with.
+* The Bob-ulks might seem scary, but they aren't too big of a deal. A few Power Shells or Shell Slams will take care of them nicely. Just make sure that you don't hit them with a fire attack or explosion attack.
+* **MAKE SURE** you keep track of the floor numbers, especially as you get closer to 100. You're going to want to heal and change your badge setup before you fight Bonetail, and the fight begins automatically when you enter Floor 100.
+
+Bonetail is probably the hardest single fight in the game (Unless you fight the Shadow Queen with Double Pain equipped, but who would do something as silly as that?). That being said, his damage output per turn is low compared to what we've been going through the past 20 floors, so with a few strong healing items and careful play, he shouldn't be too hard to take down.
+
+(N.B. If you remember Bonetail being female, you're not wrong! For whatever reason, Bonetail is male in the original English version and is female in every other version, including the English remake.)
+
+As I said earlier, you'll probably want to change your badge setup before you fight Bonetail. Here are my notes:
+
+* **WHHATEVER YOU DO, DO NOT EQUIP ANY DANGER BADGES. DO NOT EQUIP CLOSE CALL. DO NOT EQUIP LAST STAND. DON'T EVEN THINK ABOUT MEGA RUSH P. IN FACT, GO TO YOUR BADGE SCREEN RIGHT NOW, PRESS Z, AND SORT BY BP USED. THIS WILL GROUP ALL OF YOUR DANGER BADGES TOGETHER. AVOID THIS AREA. ERASE THIS AREA FROM YOUR MIND. THIS AREA DOES NOT EXIST TO YOU.**
+* You can now unequip Heart Finder and Flower Finder to free up some BP. You can also unequip Spike Shield and Ice Power if you still have them on. Multibounce can also come off, although I would definitely keep Power Bounce. Bonetail is completely immune to all status effects except Burn, so if you have any status attacks, those should come off. Zap Tap can come off too, since Bonetail will not be making contact with Mario with the strategy below.
+* Use your newly-found BP to equip power-boosting badges. Defense badges won't be too useful - the strategy below means that Mario will only be hit by Bonetail's fire breath, which pierces Defense anyways. 
+* Feeling Fine might also be a good option (despite the description, it makes you immune to almost every status - the notable exceptions being burn and freeze), although Guarding produces the same effect.
+* I would keep the Simplifiers if you have them on - they'll make it easier to Guard Bonetail's breath attack and avoid the statuses. 
+* I would recommend equipping 2 Flower Saver Ps, as that means you'll be able to spam Flurrie's Lip Lock for just 1 FP.
+* Double Dip might be good for a pinch, but you should probably be able to get by without it, especially if you have any Life Shrooms left.
+* You might be able to get by without Quick Change if you need the BP, as we'll be using Flurrie for the majority. It's still nice to have, though.
+
+Once you're prepared and healed, go down the pipe to challenge Bonetail. The fight will begin immediately, so don't enter the pipe until you're ready.
+
+* **DURING THE FIGHT, DO NOT USE SPECIAL MOVES. DO NOT USE POWER LIFT. DO NOT USE SWEET FEAST. DON'T EVEN THINK ABOUT CLOCK OUT (it's useless against Bonetail, anyway). THE SPACE BETWEEN ITEMS AND TACTICS ON MARIO'S MENU DOES NOT EXIST.**
+* Bonetail has a massive 200 HP, 8 Attack (honestly, not too bad, especially since there's only one of him), and 2 Defense. When his HP gets low, he'll heal for 20 HP twice, effectively giving him 240 HP total. Because we don't have access to buffs or Peril Strat shenanigans, we'll have to fight him the old-fashioned way, with consistent, sustained damage.
+* Bonetail has 3 attacks: a quick bite, a slower stomp, and a breath attack that hits both party members, pierces Defense, and can inflict a few nasty statuses (sleep, confuse, shrink, and freeze, depending on the color). Thankfully, Bonetail's damage output isn't as high per turn as the floors we've been trekking through, so getting any of these conditions isn't automatically run-ending. It's not ideal, though, so try and Guard Bonetail's breath attack if you can. 
+* On the first turn, go ahead and Tattle with Goombella. The Tattle isn't missable, but being able to see Bonetail's HP will be nice.
+* After that, put Flurrie in front and have her use Lip Lock. Lip Lock pierces Defense and heals Flurrie for the damage dealt. What that means is that she will be able to tank Bonetail's attacks, keep herself reasonably healthy, and do decent damage all at the same time. If you have 2 Flower Saver Ps on, it will only cost 1 FP, and depending on your partner's power boost, it will do 6+ damage. 
+* While she's doing that, have Mario whale away with Power Bounce or Spin Jump, whichever you prefer. If Mario or Flurrie get low, or you get low on FP, go ahead and heal. This is the final battle, so don't be afraid to go all-out with healing items.
+* And that's pretty much it! Guard the fire breath, use Lip Lock with Flurrie, Power Bounce / Spin Jump with Mario, and heal as needed, and you'll have it in the bag. You'll have to keep it up for a while to whittle down Bonetail's 240 HP, but there aren't any more surprises or nasty tricks.
+* If you're running low on healing items, consider using Dodgy Fog on Mario, which will allow him to avoid 50% of attacks.
+
+Once you've defeated Bonetail, make sure to open the chest he gives you. The Badge you get is pretty underwhelming, but it is unique, so pick it up unless you loved the Pit so much you want to go through it again!
+
+Congratulations! You've conquered the hardest challenge in Paper Mario: the Thousand-Year Door, with a pretty significant restriction on top! If you're still not satisfied, feel free to check out the legendary Pre-Hooktail Pit challenge (or the ludicrous Prologue Pit), which would honestly make a pretty cool subset.
+
+(Thanks to Leviathan01, Zomoroko, Xelrog, TrashCity, and PaddyShade for their contributions in the comments! And my sincere thanks to jaqqqln, BlitzsBeast, weeps, and firkinblin for their warnings in the comments - I've tried to make sure that anyone reading my guide doesn't lose hours of progress like they unfortunately did.)
+
 
 ## Step 3: 100% Completion / Overworld Items | **Total points: 999**
 
@@ -1101,7 +1229,7 @@ _Boost your attack and defense both by 3 in the Power Lift special move._
 
 This one is also pretty tough, and like the last one, relies both on luck and execution. Sometimes you just won't have enough of both arrows (I can't remember how many times I ended up at 4/2), and sometimes you just won't be able to get to them in time. I don't have a perfect strategy for this one, but here are a few general tips:
 
-* Try to go for the arrows that are closest to your current position. The more time you spend with empty slots, the more arrows totol you're going to get. 
+* Try to go for the arrows that are closest to your current position. The more time you spend with empty slots, the more arrows total you're going to get. 
 * If you're waiting (typically for a bunch of Poison Mushrooms to disappear), go back to the middle so you can react faster to upcoming arrows.
 * When you're getting close to the end, take a quick glance at the stats to see if one of them is at 3 already. If it is, prioritize arrows for the other stat. 
 * As with the Sweet Feast achievement, the easiest way to grind attempts is to equip a bunch of super appeals and alternate between appealing and using Power Lift. It's a little easier, since this move only uses 3 SP as opposed to 5.
@@ -1129,7 +1257,7 @@ Hoo boy. This achievement probably singlehandedly takes this set up a point or t
 As you can see, the first hit of Power Bounce normally requires you to hit an 8-frame window. Each hit after that, the window decreases by 1 frame until you reach a 1-frame window on the 8th hit and every hit beyond. Now, what this means is that under normal conditions, in order to reach 15 hits, you would have to do 8 frame-perfect A presses in a row. Thankfully, there are a few things we can do to make this a little easier. First, the Rogueport Badge Shop sells 2 Simplifier badges that make all Action Commands easier. Notably for Power Bounce, having 2 Simplifiers equipped makes it so only bounces 11+ are frame perfect, cutting it from 8 to 5 frame-perfect inputs. 5 is still a lot, don't get me wrong, but it's orders of magnitude easier than 8. If you're playing on the European version, you can switch to 50Hz mode to increase the length of the frames and make them slightly easier to hit. Do note that this will change the timing, so if you're used to doing it on the 60Hz mode, you'll have to adjust. After that, it's all up to you. Here's a few tips:
 
 * The first Simplifier is available from the start, but the second seems to only be available after Chapter 6. If you played on the USA version like I did and are thinking about starting over, keep that in mind. I'll leave it up to you to decide if it's worth it.
-* I would recommend practicing a lot, but not necessarily grinding a lot. What I mean by that is, while you're doing other things like Troubles, recipes or the Story, try Power Bouncing enemies on your way, but don't just sit in Petal Meadows massacring Goombas for Hours on end. One, you'll burn yourself out, and two, you might as well make some progress on the other parts of the set. 
+* I would recommend practicing a lot, but not necessarily grinding a lot. What I mean by that is, while you're doing other things like Troubles, recipes or the Story, try Power Bouncing enemies on your way, but don't just sit in Petal Meadows massacring Goombas for hours on end. One, you'll burn yourself out, and two, you might as well make some progress on the other parts of the set. 
 * What helped me most was focusing on the audio cues and getting into a rhythm. Either focus on the EXCELLENT! chime, or the noise that the crowd makes, and try and press A rhythmically. See [this video](https://www.youtube.com/watch?v=S8QbzK2ZGF0) of someone sitting in Petal Meadows massacring Goombas to see what I mean (note: this is the 60Hz timing). 
 * The visual cue shouldn't be neglected, though. Some enemies are harder to visualize it on than others (or at least they were for me). I had particular trouble with Koopas and other enemies who flip over, as well as Spanias, who go into a weird shaking pose when you hit them that makes it difficult to see where thier hitbox is at. I had the most success with enemies that stay relatively still when you hit them, like Goombas, Hammer Bros, and Magikoopas (I eventually got mine on a Magikoopa in the Rogueport Sewers).
 * All bosses have a soft cap on bounces. You usually won't be able to get more than 5-10 bounces even if your timing is perfect. No other enemies have a cap (well, technically it's 9999), so use it on whoever you'd like.
@@ -1195,6 +1323,8 @@ _Get every move's unique Stylish commands in a single session._
 
 Now, it may be confusing as to what counts as a "unique" Stylish command. As noted by Leviathan01 and Zomoroko in the comments, several moves share a similar (or exactly alike) Stylish timing. Shrink/Sleepy/Soft Stomp all share with the default Jump, Head Rattle and Ice Smash share with the default Hammer, and Piercing Blow shares with Power Smash. For these, you only need to do one of the options to get full credit. Spin Jump and Power Jump share a timing, but based on my testing, Power Jump doesn't seem to count, so just use Spin Jump. Multibounce and Power Bounce have a similar timing, but don't seem to be required for the achievement at all (and don't count for each other, or for the default jump), even if you hit all 4 Stylishes during Multibounce (or all 9998 during Power Bounce, presumably). Super Hammer and Ultra Hammer have similar timings, but you **must do both.** This also applies to Bomb / Bobombast for Bobbery, and Shell Toss / Shell Slam for Koops - you must do each of them despite their similar timing. 
 
+As alkalinity mentions in the comments, it's probably best to start from a clean boot and go through all the moves systematically (one partner at a time, and down the list for Mario) to make sure you don't miss any. Also, make sure you have "Enable Progress Notifications" checked in your Dolphin settings, as the popups you get are borderline essential to figuring out whether you pulled off the Stylish move correctly and keeping track of how many you have left.
+
 Here's some tips on ones I found especially tricky:
 
 * Spring Jump, much like regular Jump, requires you to bounce higher off the enemy by pressing A when you hit them (after the spinning ground pound part). The Timing Tutor arrow won't even show up if you miss this part.
@@ -1207,6 +1337,6 @@ Here's some tips on ones I found especially tricky:
 _Defeat an Amazy Dayzee._
 </pre></big>
 
-Amazy Dayzees are found as early as Chapter 4 on the Twilight Trail, and are sometimes found on later floors (90+) if the Pit of 100 Trials. They have 20 HP, 1 Defense, 20(!) attack, and their attack pierces defense, has a chance to inflict Sleep, and is hard to guard. For that reason, it's a good idea to wait until close to the endgame to try and take them out, unless you want to try the Peril Strat. They have a good chance of running from battle, so the best strategy is to try and take them out in one turn. Power Bounce is probably the easiest way - a 7-6-5-4 or 6-5-4-3-2 will take them out in one go (remember that 1 defense, though). You can use a Power Punch with your partner if your badge setup isn't enough. Otherwise, gang up with your partner to take it down quickly - Multibonk, Shell Slam, and Bobombast are good options, as are Ground Pound and Stampede with enough boosts. They are also decently (50%) susceptible to Sleep, but that's a bit of a gamble with that 20 Attack.
+Amazy Dayzees are found as early as Chapter 4 on the Twilight Trail, and you will likely run into one on later floors (90+) of the Pit of 100 Trials. They have 20 HP, 1 Defense, 20(!) attack, and their attack pierces defense, has a chance to inflict Sleep, and is hard to guard. For that reason, it's a good idea to wait until close to the endgame to try and take them out, unless you want to try the Peril Strat. They have a good chance of running from battle, so the best strategy is to try and take them out in one turn. Power Bounce is probably the easiest way - a 7-6-5-4 or 6-5-4-3-2 will take them out in one go (remember that 1 defense, though). You can use a Power Punch with your partner if your badge setup isn't enough. Otherwise, gang up with your partner to take it down quickly - Multibonk, Shell Slam, and Bobombast are good options, as are Ground Pound and Stampede with enough boosts. They are also decently (50%) susceptible to Sleep, but that's a bit of a gamble with that 20 Attack.
 
 Once you defeat them, enjoy a boatload of Star Points.
