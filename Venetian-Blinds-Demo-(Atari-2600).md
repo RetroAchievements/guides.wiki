@@ -61,7 +61,7 @@ Align the very bottom of the blinds with the horizontal window grill and wait a 
 ![Colorblind](https://user-images.githubusercontent.com/35505658/172464749-1bfaab16-b815-4c97-a3c1-40e416257a30.png) [Colorblind (1)](http://retroachievements.org/achievement/58092)    
 _Raise the Venetian blinds in black and white mode._
 
-Set the core to black and white. By default for Stella 2014, this will be the R3 button on the controller. Then raise the blinds as high as they'll go.
+Set the core to black and white. By default for Stella, this will be the R3 button on the controller. Then raise the blinds as high as they'll go.
 
 ***
 
@@ -81,4 +81,4 @@ These require, in total, 100 blind open/close cycles, meaning 100 opens and 100 
 ![Admire the View](https://user-images.githubusercontent.com/35505658/172464915-76e3637f-978b-40d0-a1b2-8ea35ab5a96f.png) [Admire the View (5)](http://retroachievements.org/achievement/58095)    
 _Gaze upon the lovely sunset for one hour._
 
-Open the blinds completely and wait an hour in real time. I went to bed for this one and woke up with it completed. Leaving RetroArch open for an hour works just as well, of course.
+Open the blinds completely and wait an hour in real time. I went to bed for this one and woke up with it completed. Leaving RetroArch open for an hour works just as well, of course. If you're impatient or just want all of this to end, using the fast-forward option is also recommended.
