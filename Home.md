@@ -2,7 +2,17 @@
 
 **Welcome to the RetroAchievements guides wiki!**
 
-## How to use it
+RAGuides have been around for a while as a separate place where people can create guides to help other people out. Is there a long RPG with a lot of missable achievements, or a platformer with tough achievements that have a consistent strategy to make them easier? Or maybe you just want to make a general guide to specific parts of a game? Then RAGuides may be a place to check out! At this point in time, we already have more than 100 guides, with many people having been helped out by them. And assuredly, there will be many more to come from members across the community. And best of all... anyone can contribute!
+
+The RAGuide Wiki is managed by [Nepiki](https://retroachievements.org/user/Nepiki). You can reach out for any further questions through a DM on site, as well as through Discord under the same name.
+
+## Take note!
+
+Any user or developer can add or improve guides here! Regular back-ups are made to prevent malicious action, but be aware that non-malicious action can be made by anyone, such as grammar fixes and corrections to guides.
+
+To prevent the amount of WIP guides, as well as helping people who are less experienced with the markdown language, it is highly recommended to check out an online markdown editor, such as [StackEdit](https://stackedit.io/). These come with easier visualization of your end product, and will be very helpful to anyone looking to start writing guides. Your guides are stored as cookies in the browser, but you can also create an account for extra protection.
+
+## How to use the wiki
 
 1. Log into your GitHub account (or [create an account](https://github.com/join) if you don't have one). 
 > [!WARNING]
@@ -16,10 +26,8 @@ Be aware that if your account has been made recently and you receive an error up
    * [Achievement Block Generator](https://raguides-template-generator.vercel.app/), to convert all of the achievements of a set into achievement code blocks that can easily be copied to your guide (requires using your Web API Key, which can be found in your settings). Made by WCopeland (Wes Copeland).
    * [Achievement Block Templates](https://github.com/RetroAchievements/guides/wiki/Achievement-Block-Templates), loose achievement block templates if you prefer to create your own.
 6. Save the page. Remember that you can also save it if it's not finished yet, but if you do, please put **(WIP)** before the title of the game to indicate so!
-7. When the achievement guide is complete, please go to the directory of the game and add it to the table in alphabetical order. In the "Guide" column, use either "**Full**", "**[m]**", or anything else that describes your guide in a few words. You can always update your own guide, as noted below.
-
-## Take note!
-Any user or developer can add or improve guides here!
+7. When the achievement guide is complete, please go to the directory of the game and add it to the table in alphabetical order. In the "Guide" column, use either "**Full**", "**[m]**", or anything else that describes your guide in a few words.
+8. **This point is for non-developers only.** Reach out to Nepiki, or make a post in the #site-cleanup channel on Discord to get your guide linked to the game page, as well as in the [Has RAguide](https://retroachievements.org/game/4637) hub.
 
 ## Directory
 List of platforms with guides:
