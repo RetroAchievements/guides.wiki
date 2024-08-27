@@ -2,7 +2,7 @@
 
 **Welcome to the RetroAchievements guides wiki!**
 
-RAGuides have been around for a while as a separate place where people can create guides to help other people out. Is there a long RPG with a lot of missable achievements, or a platformer with tough achievements that have a consistent strategy to make them easier? Or maybe you just want to make a general guide to specific parts of a game? Then RAGuides may be a place to check out! At this point in time, we already have more than 100 guides, with many people having been helped out by them. And assuredly, there will be many more to come from members across the community. And best of all... anyone can contribute!
+RAGuides have been around for a while as a separate place where people can create guides to help other people out. Is there a long RPG with a lot of missable achievements, or a platformer with tough achievements that have a consistent strategy to make them easier? Or maybe you just want to make a general guide to specific parts of a game? Then RAGuides may be a place to check out! At this point in time, we already have more than 145 guides, with many people having been helped out by them. And assuredly, there will be many more to come from members across the community. And best of all... anyone can contribute!
 
 The RAGuide Wiki is managed by [Nepiki](https://retroachievements.org/user/Nepiki). You can reach out for any further questions through a DM on site, as well as through Discord under the same name.
 
