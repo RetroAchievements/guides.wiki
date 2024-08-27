@@ -1,5 +1,6 @@
-Work in progress guide for Paper Mario: TTYD by Paradise1. If you have an extra tip for something I've already written, feel free to add it!
+![Banner](https://mario.wiki.gallery/images/d/d1/PMTTYD_Logo.jpg)
 
+Guide by Paradise1
 
 # 1) Synopsis
 
@@ -18,7 +19,7 @@ Paper Mario: The Thousand-Year Door is a classic turn-based RPG developed by Int
 
 This set, developed by LogicalFallacy and ilikepie345, contains 123 achievements, worth 1000 points and covers nearly every aspect of the game. There are achievements for progression, 100% completion (badges, recipes, tattles, troubles, collecting every item in the overworld), as well as unique (missable) challenges for many boss fights in the game that will have players trying out unique playstyles or challenges. There are achievements for obscure interactions that even veteran players may not have seen, like the secret Glitz Pit fight or destroying the fire bars in the Palace of Shadow. Overall, it is a very well-rounded set that isn't too challenging (with perhaps one or two notable exceptions).
 
-I've written this guide to be decently thorough and friendly to new players, so I've probably over-explained a lot of stuff. I don't have a beat-by-beat walkthrough of the story, but the game is simple enough that you probably don't need one. The Story section of this guide is structured so that you can follow along as you're doing the story and make sure you don't miss out on any achievements. Many achievements will have tips about items you can grab or preparations you can make at that point in the story, even if it's not directly related to the achievement itself. I've also placed some achievements out of order if it's convenient to get them at a certain point, or if they become available to be completed. That being said, feel free to look at individual achievements instead if you don't feel like following the guide step-by-step, but you might need to Ctrl-F - like I said, some are out of order. I've written this guide with a combination of memory, research, and testing, but it's very possible that I got something wrong. Please, let me know if you have any suggestions or corrections to make.
+I've written this guide to be thorough (maybe a little too thorough in some parts) and friendly to new players. I don't have a beat-by-beat walkthrough of the story, but the game is simple enough that you probably don't need one. The Story section of this guide is structured so that you can follow along as you're doing the story and make sure you don't miss out on any achievements. Many achievements will have tips about items you can grab or preparations you can make at that point in the story, even if it's not directly related to the achievement itself. I've also placed some achievements out of order if it's convenient to get them at a certain point, or if they become available to be completed. That being said, feel free to look at individual achievements instead if you don't feel like following the guide step-by-step, but you might need to Ctrl-F - like I said, some are out of order. I've written this guide with a combination of memory, research, and testing, but it's very possible that I got something wrong. Please, let me know if you have any suggestions or corrections to make.
 
 
 
@@ -43,7 +44,7 @@ I've written this guide to be decently thorough and friendly to new players, so 
 
 # 4) Walkthrough
 
-[**Step 1: Story**](#step-1-dummy-step--total-points-999)
+[**Step 1: Story**](#step-1-story--total-points-377)
 
 This section will focus on going through the story, noting missable achievements along the way. I'll also note some miscellaneous achievements that are convenient to pick up at the same time, or that become available to be completed. Achievements will be arranged in roughly chronological order as you go through the story. I may also provide information not directly related to the achievement if it is useful in an upcoming part.
 
@@ -78,7 +79,7 @@ This section will focus on going through the story, noting missable achievements
 
 ***
 
-[**Step 2: Pit of 100 Trials**](#step-2-dummy-step-2--total-points-999)
+[**Step 2: Pit of 100 Trials**](#step-2-pit-of-100-trials--total-points-125)
 
 You can complete the Pit of 100 Trials at any point during or after the story (even during the Prologue, using glitches). Generally speaking, the later through the story you wait to do it, the easier it will be (especially if you're going for [Trials and Tribulations](https://retroachievements.org/achievement/430320)).
 
@@ -98,7 +99,7 @@ Some tips about the Pit:
 
 ***
 
-[**Step 3: 100% Completion / Overworld Items**](#step-3-dummy-step-3--total-points-999)
+[**Step 3: 100% Completion / Overworld Items**](#step-3-100-completion--overworld-items--total-points-277)
 
 This section will focus on collection achievements, such as collecting all the Tattles, Recipes, Badges, and Troubles. I won't provide a location for each and every item/badge/tattle, but I'll try to provide links to guides for those as well as information on ones that may be particularly tricky to find.
 
@@ -106,8 +107,10 @@ Notes:
 * Tattles are thankfully not missable. Any Tattles of one-time enemies that you miss will be found in Professor Frankly's garbage can.
 * Generally try to get as many items as you can on your first run through, but don't sweat it if you miss some. All necessary areas can be revisited after the game if you need to (with one exception in Chapter 8). What's more, some items can't be collected without certain partners or abilities, so you can't finish some chapters' achievements on your first run anyways.
 * Some items can be found by hitting trees with your hammer or searching bushes. Others can be found by hitting blocks (red blocks are Badges) or hidden blocks. I would try to search every tree and bush on your first pass through to try not to miss anything.
+* There are some Hidden Blocks placed in pretty obtuse locations. BlessedGamer7 shared [this video](https://www.youtube.com/watch?v=l0aLr9MunOM) showing all of their locations. I'll also post some images under the relevant achievements, courtesy of the Mario Wiki.
 * Star Pieces count as items, as do badges and Shine Sprites. Coins from trees, bushes, and blocks, hidden or visible, also count as items. Ms. Mowz will be drawn to all of these items for you.
 * An item doesn't count as "picked up" until it enters your inventory. If you don't have room, you can throw the new item away, but it won't count for the achievement. Thankfully, it will respawn in the same spot until it enters your inventory (but once it does, it will no longer respawn even if you throw it away again).
+* I won't list every single item to pick up (this guide is long-winded enough as it is), but I'll link the Mario Wiki pages for each chapter, which includes a list of items found in those areas. Note that this list includes Key Items and items given as rewards for Troubles, which are not typically required for these achievements. Also note that these lists don't typically include coins from trees and bushes, so make sure to check those too. There's also information on Hidden Blocks, which can be very helpful. **Do note that on these pages there are some items exclusive to the Switch remake** - these will be denoted with a red Switch icon next to the item (or sometimes there will be a whole Switch-exclusive section), so make sure to pay attention or you will be frantically searching for an item that isn't actually there.
 * When running around to get ingredients or finish Troubles, the Bump Attack badge (Floor 80 of the Pit) is very useful.
 
 **Missable achievement:**
@@ -115,13 +118,13 @@ Notes:
 
 ***
 
-[**Step 4: Cleanup/Misc**](#step-3-dummy-step-3--total-points-999)
+[**Step 4: Cleanup/Misc**](#step-4-cleanupmisc--total-points-221)
 
 Other achievements will go here, including the Pianta Parlor minigames, the Special Move challenges, and other miscellaneous things that can be done at any time.
 
 ***
 
-## Step 1: Story | **Total points: 999**
+## Step 1: Story | **Total points: 377**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505830.png">
 
@@ -822,7 +825,7 @@ _Defeat Gloomtail in the Palace of Shadow._
 
 Again, there are no special conditions, so use whatever strategy you're comfortable with. Gloomtail's attacks are quite damaging and his Poison Breath and Earthquake attacks target both party members, so make sure to keep your HP up. He is also susceptible (70%) to Soft, so a Soft Stomp could eliminate his 2 defense if you need to. When he charges up for his Megabreath attack, use Vivian's Veil to avoid it.
 
-**AFTER DEFEATING GLOOMTAIL, IMMEDIATELY GO TO THE RIGHT SIDE OF THE ROOM AND BLOW IT UP USING BOBBERY.** This will lead to a room with a few item blocks. These items are **MISSABLE,** as once you activate the keys in the tower, Gloomtail's lair will become inaccessible.
+**AFTER DEFEATING GLOOMTAIL, IMMEDIATELY GO TO THE RIGHT SIDE OF THE ROOM AND BLOW IT UP USING BOBBERY.** This will lead to a room with a few item blocks. These items are **MISSABLE,** as once you activate the keys in the tower, Gloomtail's lair will become inaccessible. Make sure they actually enter your inventory - if it's full, throw something else away.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505867.png">
 
@@ -910,7 +913,7 @@ In the second half of the fight, as 14ausher recommends in the comments, you're 
 * Hilariously, because the Poison Mushroom Bingo takes away half of your health, getting one with Double Pain equipped will kill Mario instantly. If you're going to get one, try your best to time **not** getting it (which is theoretically easer than getting it, I guess), unless you want to burn a Life Shroom and leave Mario in a bad position.
 
 
-## Step 2: Pit of 100 Trials | **Total points: 999**
+## Step 2: Pit of 100 Trials | **Total points: 125**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505923.png">
 
@@ -928,7 +931,7 @@ After clearing the 50th floor, you'll get the Strange Sack, a key item that doub
 _Defeat the terror awaiting at the bottom of the Pit of 100 Trials._
 </pre></big>
 
-I'm going to assume that you want to get [Trials and Tribulations](https://retroachievements.org/achievement/430320), so I won't say too much about a default Pit run. If you really want to, though, the advice is pretty much the same, with the addition that Sweet Treat is your best friend, and you can use the Peril Strat to take down Bonetail (It's a little harder to set it up, though, especially if you brought Life Shrooms). *Remember that Bonetail DOES NOT come back after you defeat him,* so if you do a normal Pit run, you will lock yourself out of [Trials and Tribulations](https://retroachievements.org/achievement/430320).
+I'm going to assume that you want to get [Trials and Tribulations](https://retroachievements.org/achievement/430320), so I won't say too much about a default Pit run. If you really want to, though, the advice is pretty much the same, with the addition that Sweet Treat is your best friend, and you can use the Peril Strat to take down Bonetail (It's a little harder to set it up, though, especially if you brought Life Shrooms). **Remember that Bonetail DOES NOT come back after you defeat him,** so if you do a normal Pit run, you will lock yourself out of [Trials and Tribulations](https://retroachievements.org/achievement/430320).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505924.png">
 
@@ -943,8 +946,10 @@ These two conditions have several implications. First, the Peril Strat (and othe
 
 You can challenge the Pit whenever you like, but if you want to have the easiest time, you'll probably want to do it after you complete the main story. If you're going for 100%, it's even pretty efficient to wait until after the story, as the "Erase that graffiti!" Trouble that requires you to reach floor 50 of the Pit is only unlocked after you finish Chapter 8 (if you're going for it, *make sure* you accept the trouble AND talk to the guy in Fahr Outpost before you enter the Pit). The later rewards (60+) from the Pit are pretty underwhelming, so you're not missing out on much if you wait until the end. But if you want to try earlier, it's very much possible. Some hardcore people even do the whole Pit in the Prologue, so you definitely can do it earlier than the postgame if you'd like. That being said, my guide will assume that you're in the postgame, have all partners fully upgraded, have access to all badges, and that you have the Strange Sack unlocked already. 
 
-To start with, let's get our inventory ready. As this is our final challenge, we'll want to go all-out with our healing items - if you have any Ultra Shrooms or Jammin' Jellies left over, now's the time to bring them. Whacka Bumps are also a good choice - cook them with a Golden Leaf to create a Zess Deluxe, which heals 40 HP and 40 FP. Bringing an attack item or two could also be a good idea, just in case you need to get yourself out of a bad situation. Shooting Stars or a Zess Dynamite (just don't throw it at a Bob-ulk)
-are probably your best bet. Also, make sure you bring several (3-4) Life Shrooms. If you have the Strange Sack, you should be able to bring more than enough healing items - I myself barely used any until the Bonetail fight (albeit thanks to an incredibly clutch Mover on Floor 91).
+To start with, let's get our inventory ready. As this is our final challenge, we'll want to go all-out with our healing items - if you have any Ultra Shrooms or Jammin' Jellies left over, now's the time to bring them. You might want to use them in a Recipe first, though, just so you don't have to buy more than you need to later. Whacka Bumps are also a good choice - cook them with a Golden Leaf to create a Zess Deluxe, which heals 40 HP and 40 FP. Bringing an attack item or two could also be a good idea, just in case you need to get yourself out of a bad situation. Shooting Stars or a Zess Dynamite (just don't throw it at a Bob-ulk)
+are probably your best bet. Also, make sure you bring several (3-5) Life Shrooms. If you have the Strange Sack, you should be able to bring more than enough healing items - I myself barely used any until the Bonetail fight (albeit thanks to an incredibly clutch Mover on Floor 91).
+
+You can also go to Merlee in the Rogueport Underground and get the Special Path. This is more than worth the 50 coins, as it will occasionally boost the damage you deal, reduce the damage you take, or increase the coins or Star points you get from battle. These are all very useful, needless to say. It also lasts for quite a while too.
 
 Next, we'll need to work on our badge setup. Here are some notes on Badges:
 
@@ -1005,7 +1010,7 @@ Levels 91-99 have some of the toughest enemies in the game. These enemies have h
 * The Bob-ulks might seem scary, but they aren't too big of a deal. A few Power Shells or Shell Slams will take care of them nicely. Just make sure that you don't hit them with a fire attack or explosion attack.
 * **MAKE SURE** you keep track of the floor numbers, especially as you get closer to 100. You're going to want to heal and change your badge setup before you fight Bonetail, and the fight begins automatically when you enter Floor 100.
 
-Bonetail is probably the hardest single fight in the game (Unless you fight the Shadow Queen with Double Pain equipped, but who would do something as silly as that?). That being said, his damage output per turn is low compared to what we've been going through the past 20 floors, so with a few strong healing items and careful play, he shouldn't be too hard to take down.
+Bonetail is probably the hardest single fight in the game (Unless you fight the Shadow Queen with Double Pain equipped, but who would do something as silly as that?). That being said, his damage output per turn is quite low compared to what we've been going through the past 20 floors, so with a few strong healing items and careful play, he shouldn't be too hard to take down. If you've come this far, then you've made it through the hard part.
 
 (N.B. If you remember Bonetail being female, you're not wrong! For whatever reason, Bonetail is male in the original English version and is female in every other version, including the English remake.)
 
@@ -1015,7 +1020,7 @@ As I said earlier, you'll probably want to change your badge setup before you fi
 * You can now unequip Heart Finder and Flower Finder to free up some BP. You can also unequip Spike Shield and Ice Power if you still have them on. Multibounce can also come off, although I would definitely keep Power Bounce. Bonetail is completely immune to all status effects except Burn, so if you have any status attacks, those should come off. Zap Tap can come off too, since Bonetail will not be making contact with Mario with the strategy below.
 * Use your newly-found BP to equip power-boosting badges. Defense badges won't be too useful - the strategy below means that Mario will only be hit by Bonetail's fire breath, which pierces Defense anyways. 
 * Feeling Fine might also be a good option (despite the description, it makes you immune to almost every status - the notable exceptions being burn and freeze), although Guarding produces the same effect.
-* I would keep the Simplifiers if you have them on - they'll make it easier to Guard Bonetail's breath attack and avoid the statuses. 
+* I would equip the Simplifiers if you haven't already - they'll make it easier to Guard Bonetail's breath attack and avoid the statuses. 
 * I would recommend equipping 2 Flower Saver Ps, as that means you'll be able to spam Flurrie's Lip Lock for just 1 FP.
 * Double Dip might be good for a pinch, but you should probably be able to get by without it, especially if you have any Life Shrooms left.
 * You might be able to get by without Quick Change if you need the BP, as we'll be using Flurrie for the majority. It's still nice to have, though.
@@ -1038,11 +1043,396 @@ Congratulations! You've conquered the hardest challenge in Paper Mario: the Thou
 (Thanks to Leviathan01, Zomoroko, Xelrog, TrashCity, and PaddyShade for their contributions in the comments! And my sincere thanks to jaqqqln, BlitzsBeast, weeps, and firkinblin for their warnings in the comments - I've tried to make sure that anyone reading my guide doesn't lose hours of progress like they unfortunately did.)
 
 
-## Step 3: 100% Completion / Overworld Items | **Total points: 999**
+## Step 3: 100% Completion / Overworld Items | **Total points: 277**
 
-Empty Dummy Step, remove if unnecessary.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505953.png">
 
-## Step 4: Cleanup/Misc | **Total points: 999**
+<big><pre>
+[Time to Shine (10)](https://retroachievements.org/achievement/430338)
+_Upgrade every partner to Super Rank._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505954.png">
+
+<big><pre>
+[Shining Even Further (25)](https://retroachievements.org/achievement/430322)
+_Upgrade every partner to Ultra Rank._
+</pre></big>
+
+You are able to get all of the Shine Sprites by the time you reach Fahr Outpost in Chapter 7. You have enough to Ultra-rank all of your partners, so don't worry about missing out on anyone. If you're missing any Shine Sprites, Merluvlee in the Rogueport Underground can help you find them.
+
+Keep in mind that you'll also have to have recruited Ms. Mowz to get both of these achievements.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505955.png">
+
+<big><pre>
+[Rogueport Scavenger (10)](https://retroachievements.org/achievement/446749)
+_Collect all items in Rogueport._
+</pre></big>
+
+Rogueport areas:
+
+[Rogueport](https://www.mariowiki.com/Rogueport#Items_found)
+[Rogueport Underground](https://www.mariowiki.com/Rogueport_Underground#Items)
+
+As TrashCity states in the comments, this doesn't include any of the reward items from the Pit of 100 Trials. You are first able to get this achievement after obtaining the Ultra Boots in Chapter 6.
+
+There is one Hidden Block in Rogueport, in the room to the right of the Thousand-Year Door. It's straight down from the tiny hole in the wall.
+
+![Rogueport Hidden Block](https://www.mariowiki.com/images/0/0a/PMTTYDHiddenBlocks1R.png)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505956.png">
+
+<big><pre>
+[Over the Meadows (10)](https://retroachievements.org/achievement/430284)
+_Collect all items in Chapter 1 areas._
+</pre></big>
+
+Chapter 1 areas:
+
+[Petal Meadows](https://www.mariowiki.com/Petal_Meadows#Items)
+[Petalburg](https://www.mariowiki.com/Petalburg#Items)
+[Path to Shhwonk Fortress](https://www.mariowiki.com/Path_to_Shhwonk_Fortress#Items)
+[Shhwonk Fortress](https://www.mariowiki.com/Shhwonk_Fortress#Items)
+[Hooktail Castle](https://www.mariowiki.com/Hooktail_Castle#Items)
+
+This achievement can first be earned after Chapter 3, as apparently you need Yoshi to grab a coin in Petal Meadows. Furthermore, there are a few Star Pieces that require Spin Jump. The game really loves making you go back to Hooktail Castle, though, so you might as well  wait until after Chapter 5 when you go grab the Up Arrow to get all the things you missed. As key items don't count, the Up Arrow doesn't count for this achievement, and I'm pretty sure the badge Ms. Mowz asks you to get doesn't count either (it is a key item until she gives it back to you). 
+
+No Hidden Blocks in this Chapter!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505957.png">
+
+<big><pre>
+[Through the Woods (10)](https://retroachievements.org/achievement/446751)
+_Collect all items in Chapter 2 areas._
+</pre></big>
+
+Chapter 2 areas:
+
+[Boggly Woods](https://www.mariowiki.com/Boggly_Woods#Items)
+[The Great Tree](https://www.mariowiki.com/The_Great_Tree#Items)
+
+You could get this on your first time through Chapter 2, although you'd have to backtrack out to Flurrie's house after getting the Super Boots. It's probably easier to just come back once you're done.
+
+There are two Hidden Blocks in this Chapter. One is in the Boggly woods in the room with the tall pipe and airplane panel. In the background, jump in front of the tenth tree from the left to find a hidden block containing a Badge.
+
+![Boggly Woods hidden block](https://mario.wiki.gallery/images/7/7e/PMTTYDHiddenBlocks2R.png)
+
+The second is located inside the Great Tree, in the zigzag room with the Piders. Directly below the red ? block, there is a hidden block containing a single coin (still counts) that you can hit with Koops.
+
+![Great Tree hidden block](https://mario.wiki.gallery/images/a/ab/PMTTYDHiddenBlocks3R.png)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505958.png">
+
+<big><pre>
+[The Spoils of Champions (5)](https://retroachievements.org/achievement/430292)
+_Collect all items in Chapter 3 areas._
+</pre></big>
+
+Chapter 3 areas:
+
+[Glitzville](https://www.mariowiki.com/Glitzville#Items)
+[Glitz Pit](https://www.mariowiki.com/Glitz_Pit#Items)
+
+You can get this on your first run through Chapter 3, but there are a few items to look out for. First of all, there's an Ice Storm in the top left corner of the Major League locker room. Second, as scatter notes in the comments, there are two Star Pieces in Grubba/Jolene's office - one in one of the desk drawers, and one behind a plant in the bottom left corner. These items are not missable, but in order to access these locations at will, you'll have to rank back up through the Glitz Pit, which can be tedious. If you missed the Star Pieces in Jolene's office, there are several opportunities to get back in there. When you first return to the Glitz Pit, you'll be able to enter to talk to Jolene about competing again, and during the "Help wanted!" and "I need my magazine." Troubles, available after Chapter 3 and Chapter 6, respectively, you'll have access to Jolene's office to talk to her. Thankfully, Jolene doesn't seem to mind you rifling through her desk drawers right in front of her, so go ahead and grab those Star Pieces if you missed them the first time. If you've missed these opportunities, though, the only way to get back into her office is to go through the Champion's room. If you missed the Ice Storm, you'll have to rank back up as well. Note that you can lose the fight to Rawk Hawk (just run away) to rank back down to the major leagues if you need to.
+
+There's one Hidden Block in Glitzville, right underneath the Shine Sprite. Just whack it with your hammer!
+
+![Glitzville Hidden Block](https://mario.wiki.gallery/images/3/34/PMTTYDHiddenBlocks4R.png)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505959.png">
+
+<big><pre>
+[Cat-Eyed (10)](https://retroachievements.org/achievement/446753)
+_Collect all items in Chapter 4 areas._
+</pre></big>
+
+Chapter 4 areas:
+
+[Twilight Town](https://www.mariowiki.com/Twilight_Town#Items)
+[Twilight Trail](https://www.mariowiki.com/Twilight_Trail#Items)
+[Creepy Steeple](https://www.mariowiki.com/Creepy_Steeple#Items)
+
+You can get this on your first run through. As jaqqqln notes, the Ultra Shroom you get for correctly answering the Boo's question isn't required, and there is a coin block in the shed where you find the black key that's easy to miss.
+
+As firkinblin notes, there are three Hidden Blocks in this Chapter. The first one is in the Twilight Trail, in the second area coming from Twilight Town. Located above another ? block, it contains a Super Shroom.
+
+![Twilight Trail Hidden Block 1](https://mario.wiki.gallery/images/4/44/PMTTYDHiddenBlocks5R.png)
+
+The second one is also in Twilight Trail, in the area where you need to push a boulder. Left of the first hole, there's a hidden coin block that's partially obscured by a tree.
+
+![Twilight Trail Hidden Block 2](https://mario.wiki.gallery/images/2/27/PMTTYDHiddenBlocks6R.png)
+
+The third Hidden Block is located on the steps in front of Creepy Steeple, above the fourth step from the top. It contains a single coin. Imagine hearing about this special secret from Wonky, making the trek from Rogueport _all the wat to Creepy Steeple_ and getting a single coin for your trouble.
+
+![Creepy Steeple Hidden Block](https://mario.wiki.gallery/images/f/fa/PMTTYDHiddenBlocks7R.png)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505960.png">
+
+<big><pre>
+[Secrets of Keelhaul Island (10)](https://retroachievements.org/achievement/430323)
+_Collect all items in Chapter 5 areas._
+</pre></big>
+
+Chapter 5 areas:
+
+[Keelhaul Key](https://www.mariowiki.com/Keelhaul_Key#Items)
+[Pirate's Grotto](https://www.mariowiki.com/Pirate%27s_Grotto#Items)
+
+You're able to get this on the first run-through. If you have Ms. Mowz, she will be an invaluable asset if you're trying to get these achievements on your first run through. There are 4 Hidden Blocks in this Chapter.
+
+The first is one you need to find to progress - it's above the ? block on the ground. You'll have to use it with Yoshi to get across.
+
+![Keelhaul Key Hidden Block 1](https://mario.wiki.gallery/images/f/f5/PMTTYDHiddenBlocks8R.png)
+
+The second is a well-hidden one directly above the first. You can either use a Spring Jump from the previous one (after Chapter 6), or come from the top and use either a Bobbery explosion or Mario's Super Hammer.
+
+![Keelhaul Key Hidden Block 2](https://mario.wiki.gallery/images/6/6b/PMTTYDHiddenBlocks9R.png)
+
+The next two are in Pirate's Grotto. The first you can find in the staircase-like room. Use Koops to reveal a hidden block next to the Shine Sprite.
+
+![Pirate's Grotto Hidden Block 1](https://mario.wiki.gallery/images/5/5a/PMTTYDHiddenBlocks10R.png)
+
+The second is also right near a Shine Sprite, in the room before the hallway with Bill Blasters. The block is right underneath - just hit it with your hammer.
+
+![Pirate's Grotto Hidden Block 2](https://mario.wiki.gallery/images/b/b2/PMTTYDHiddenBlocks11R.png)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505961.png">
+
+<big><pre>
+[Boy, You're Rich! (5)](https://retroachievements.org/achievement/446761)
+_Collect all items in Chapter 6 areas._
+</pre></big>
+
+Chapter 6 areas:
+
+[Excess Express](https://www.mariowiki.com/Excess_Express#Items_found)
+[Riverside Station](https://www.mariowiki.com/Riverside_Station#Items)
+[Poshley Heights](https://www.mariowiki.com/Poshley_Heights#Items)
+
+You can get this one on your first time through the Chapter. If you need to return to Riverside Station, you can take another trip on the Excess Express. As Eggman notes in the comments, the Express is actually different depending on which way it's going, so there is a Star Piece that's only accessible when traveling from Rogueport to Poshley Heights, and not the other way around.
+
+There's only one Hidden Block in Chapter 6, located in Riverside Station. In the outside portion near the Poison Pokeys, it's above a ? Block.
+
+![Riverside hidden block](https://mario.wiki.gallery/images/f/fc/PMTTYDHiddenBlocks12R.png)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505962.png">
+
+<big><pre>
+[To the Moon and Back (10)](https://retroachievements.org/achievement/430333)
+_Collect all items in Chapter 7 areas._
+</pre></big>
+
+Chapter 7 areas:
+
+[Path to Fahr Outpost](https://www.mariowiki.com/Path_to_Fahr_Outpost#Items)
+[Fahr Outpost](https://www.mariowiki.com/Fahr_Outpost#Items)
+[Moon](https://www.mariowiki.com/Moon#Items)
+[X-Naut Fortress](https://www.mariowiki.com/X-Naut_Fortress#Items)
+
+This achievement can be earned during your first run of the Chapter. If you don't, you'll have to wait until after Chapter 8. Despite TEC blowing up the moon base, it miraculously survives and you can revisit it using the teleporter in the Rogueport Underground. Also note that once you beat Magnus Von Grapple, you can't return to the Moon's surface. The coins on the crane game also don't seem to count for the achievement (I got them all anyway, because I'm paranoid). Make sure you grab the badges and Star Piece, though.
+
+There's one Hidden Block in Chapter 7, located on the Path to Fahr Outpost. On the screen you exit the pipe, it's in front of the rightmost tree.
+
+![Fahr Hidden Block](https://mario.wiki.gallery/images/6/64/PMTTYDHiddenBlocks13R.png)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505963.png">
+
+<big><pre>
+[Thousand Year Old Treasures (5)](https://retroachievements.org/achievement/446765)
+_Collect all items in Chapter 8 areas._
+</pre></big>
+
+Chapter 8 areas:
+
+[Palace of Shadow](https://www.mariowiki.com/Palace_of_Shadow#Items)
+[Palace of Shadow Tower](https://www.mariowiki.com/Palace_of_Shadow_Tower)
+
+**NOTE THAT THIS ACHIEVEMENT IS MISSABLE**
+
+The only missable items are in one location, though. In Gloomtail's room, there is an easily-missed crack in the right wall you can blow up with Bobbery. Inside, there is an Ultra Shroom and a Jammin' Jelly. Make sure you  get these immediately after defeating Gloomtail, as once you put all of the keys into the Palace of Shadow Tower, Gloomtail's lair becomes inaccessible.
+
+Other than that, though, no items are missable. You can re-enter the Palace of Shadow through the Thousand-Year Door at any time after beating the game. Note that in this chapter especially there are many differences item-wise between the original and the Switch remake, so be very careful if you're reading the Mario Wiki article I linked above. 
+
+If you're using Ms. Mowz, she might indicate there are items in the hallways leading up to Gloomtail before you fight him. Don't worry, she's just (I assume) locating items that are underneath the floor that will be revealed once the rooms transform.
+
+There are two Hidden Blocks in this Chapter. The first is in the room with all of the Fire Bars. 2 Fire Bars will rotate around a pedestal, and above that pedestal there is a Hidden Block containing a Boo's Sheet.
+
+![Palace of Shadow Hidden Block 1](https://mario.wiki.gallery/images/8/86/PMTTYDHiddenBlocks14R.png)
+
+The second is located in one of the mechanical hallways. Above a grounded ? Block containing a coin, there's a Hidden Block containing a Point Swap.
+
+![Palace of Shadow Hidden Block 2](https://mario.wiki.gallery/images/6/6f/PMTTYDHiddenBlocks15R.png)
+
+(Thanks to whitekirby9 and Griffin for their warnings in the comments)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505964.png">
+
+<big><pre>
+[Dazzling in the Dark (25)](https://retroachievements.org/achievement/430321)
+_Collect all 100 Star Pieces._
+</pre></big>
+
+You will probably get this when going for the "Collect all items" achievements, as Star Pieces typically count as items for that purpose. If you're missing any, you can talk to Merluvlee in the Rogueport Underground to find the ones you're missing.
+
+Note that 100 Star Pieces will let you buy all of the badges Dazzle offers, so don't worry about missing out!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505965.png">
+
+<big><pre>
+[Boy Scout Mario (10)](https://retroachievements.org/achievement/446773)
+_Collect half of all badges in the game._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505966.png">
+
+<big><pre>
+[Badges of Honor (25)](https://retroachievements.org/achievement/446743)
+_Collect every badge in the game._
+</pre></big>
+
+To earn this, you'll need to obtain at least 1 copy of every badge in the game. To see which ones you're missing, go to the Journal in the pause menu. You can compare with [this list](https://www.mariowiki.com/List_of_badges_in_Paper_Mario:_The_Thousand-Year_Door) on Mario Wiki to see the ones you're missing (sort by number) and how to get them.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505967.png">
+
+<big><pre>
+[I Cook-A Da Pasta (25)](https://retroachievements.org/achievement/446742)
+_Cook every recipe in the game._
+</pre></big>
+
+This one's going to be a grind. I recommend speedup, and having the Bump Attack badge (Floor 80 of the Pit) before you run around to collect ingredients. Note that you need to actually cook the disehes, finding them some other way doesn't count. I can highly recommend [this Completionist Checklist](https://docs.google.com/spreadsheets/d/1xIBSqebqr8FeI9BdnVj_nQkNBOCFC09ivJfd06O4a8A/edit?gid=910108171#gid=910108171) to keep track of what you've cooked and what ingredients you need to get still. When you make a copy, make sure that you change the folder to your own Drive, otherwise it will say you don't have permission. Also, when you're filling it out for the first time, you can sort the in-game Journal alphabetically to make it easier.
+
+Here's a list of all the ingredients you need, where to get them, and approximately how many you'll need, depending on what recipes you use. Make sure you look at the spreadsheet to see what you specifically need.
+
+Things you can buy in Rogueport:
+
+* 14 Cake Mix, from the Pianta Parlor (including 1 for a Trouble)
+* 2 Dried Shroom, from the West Rogueport shop.
+* 4 Fire Flower, from the Rogueport Square Shop
+* 7 Honey Syrup, from the Rogueport Square shop
+* 4 Jammin' Jelly, from the Rogueport Underground shop. They're kinda steep, though, so hopefully you have some left over. The Pianta Parlor also sells them.
+* 2 Life Shroom, from the West Rogueport shop (including 1 for a Trouble)
+* 8 Mushroom, from Rogueport Square shop, including 1 to cook Space Food (you can use any healing item).
+* 3 Slow Shroom, from the Rogueport Underground Shop.
+* 3 Super Shroom, from the West Rogueport shop.
+* 4 Ultra Shroom, from the Rogueport Underground shop. They're kinda steep, though, so hopefully you have some left over. The Pianta Parlor also sells them.
+* 1 Volt Shroom (not listed under Electro Pop in the spreadsheet), from the West Rogueport shop
+
+
+Things you can buy at other Shops:
+
+* 6 Courage Shells (including 5 for a Trouble), sold in Petalburg
+* 3 Hot Sauce, bought in Glitzville after the "Securty code..." Trouble post-Chapter 6. You'll need to make 2 Inky Sauces.
+* 3 Ice Storm, bought in the Great Tree, Keelhaul Key, or Fahr Outpost.
+* 5 Fresh Pasta, bought for 50 coins in Poshley Heights. If you wanted to save some money, you could cook Spaghetti and Koopasta, then add the Inky Sauce to the Spaghetti and the Hot Sauce to the Koopasta, saving you from having to buy 2 Fresh Pasta.
+* 5 Maple Syrup, bought in Twilight Town, the Excess Express, or Fahr Outpost.
+* 1 Point Swap, bought in Glitzville.
+* 1 Ruin Powder, bought in Fahr Outpost.
+* 1 Shooting Star, bought in Fahr Outpost.
+
+Ingredients you have to find elsewhere:
+
+* 2 Coconut, found on Keelhaul Key.
+* 1 Dried Bouquet, from Bub-ulber in Petalburg after the "The Food I want." Trouble post-Chapter 3.
+* 4-6 Golden Leaf (including 1 for a Trouble), found in Creepy Steeple.
+* 1-2 Horsetail, found in Petal Meadows.
+* 3-4 Keel Mango (including 1 for a Trouble), found on Keelhaul Key after Chapter 5.
+* 5 Mystic Egg (including 1 for a Trouble), found by talking to Petuni in the Great Tree. You'll need to leave the area and come back to reset her.
+* 1-3 Peachy Peach, found by staying at the Inn in Twilight Town.
+* 6-7 Turtley Leaf, found outside Mayor Kroop's house in Petalburg.
+* 1 Whacka Bump, found by whacking Whacka on Keelhaul Key. If you don't have any left, you'll have to use another recipe for the Zess Deluxe.
+ 
+Zess T recipes:
+
+* 1 Coconut Bomb (Coconut + Fire Flower)
+* 1 Couple's Cake (Snow Bunny + Spicy Soup)
+* 1 Egg Bomb (Mystic Egg + Fire FLower)
+* 2 Inky Sauce (Hot Sauce + Turtley Leaf)
+* 1 Mango Delight (Keel Mango + Cake Mix)
+* 1 Mousse Cake, for a Trouble (Cake Mix)
+* 1 Poison Shroom (Slow Shroom + Point Swap)
+* 1 Shroom Fry (Mushroom), or a Shroom Roast or Shroom Steak, if you prefer.
+* 1 Snow Bunny (Ice Storm + Golden Leaf)
+* 1 Spicy Soup (Fire Flower)
+* 1 Zess Dinner (Mushroom + Horsetail), or Zess Deluxe or Zess Special if you prefer.
+
+And finally, you'll need to make a Mistake using anything that doesn't count as a valid Recipe. 
+
+Make sure you hang onto something you cook if it's in the Zess T recipes section above, otherwise it can be sold or used. Note that this list assumes you use the recipes linked in the spreadsheet, and that you don't need/want to make extra of anything except for the Inky Sauce (you'll need 2).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505968.png">
+
+<big><pre>
+[B-List Bliss (5)](https://retroachievements.org/achievement/446739)
+_Reach Level 10 and become a B-List star._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505969.png">
+
+<big><pre>
+[Where Everybody Knows Your Fame (10)](https://retroachievements.org/achievement/446740)
+_Reach Level 20 and become an A-List star._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505970.png">
+
+<big><pre>
+[You Are the Superstar! (10)](https://retroachievements.org/achievement/446741)
+_Reach Level 30 and become a Superstar._
+</pre></big>
+
+If you don't reach level 30 by the end of the story, you definitely should by the end of the Pit of 100 Trials. If for some reason you still haven't, the easiest way to grind is probably either fighting Chapter 8 enemies or going to Twilight Trail to look for Amazy Dayzees.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505971.png">
+
+<big><pre>
+[Big Book of Mostly Everything (10)](https://retroachievements.org/achievement/446774)
+_Catalogue half of all tattles in the Tattle Log._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505972.png">
+
+<big><pre>
+[Tattler's Tales (25)](https://retroachievements.org/achievement/446744)
+_Catalogue every tattle in the Tattle Log._
+</pre></big>
+
+Thankfully, no Tattles are missable. If you missed one, check the trash can in Professor Frankly's house and it will be added to your log. Otherwise, take a look at the Mario Wiki [bestiary](https://www.mariowiki.com/Paper_Mario:_The_Thousand-Year_Door_bestiary) to see what you're missing.
+
+If you missed any during the Pit of 100 Trials run (besides Bonetail), you'll unfortunately have to go back down and get it. You don't have to go all the way down, though - you can simply exit after you had the Tattles you need.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506721.png">
+
+<big><pre>
+[Troubling Request (2)](https://retroachievements.org/achievement/446734)
+_Complete your first trouble._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506722.png">
+
+<big><pre>
+[I Don't Mean to Trouble You (5)](https://retroachievements.org/achievement/446735)
+_Complete ten troubles._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506723.png">
+
+<big><pre>
+[But Are You in Trouble? (5)](https://retroachievements.org/achievement/446736)
+_Complete twenty troubles._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506724.png">
+
+<big><pre>
+[It's No Trouble At All (10)](https://retroachievements.org/achievement/446737)
+_Complete every trouble._
+</pre></big>
+
+[Here](https://www.mariowiki.com/Trouble_Center) is a list of all the Troubles, and guides for each. I would recommend spacing these out throughout the story and not trying to do all of them at once. You'll also be backtracking quite a bit, so I would recommend taking the opportunity to work on the "collect all items" achievements if you didn't finish them before. 
+
+## Step 4: Cleanup/Misc | **Total points: 221**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505931.png">
 
@@ -1217,6 +1607,7 @@ This one, on the other hand, is quite difficult. Like the previous achievement, 
 * There are only 2 Poison Mushrooms during Sweet Feast, so now you can try throwing more cautiously to try and avoid the second Poison Mushroom. Try and get as many bonuses as you can still, but be sure that you miss the second Poison Mushroom. It shouldn't be too long before it appears. Once that one's past, resume spraying to get as many of the remaining bonuses as you can. If all goes well, you should have gotten the vast majority of the bonuses and hopefully put yourself over the threshold.
 * You _could_ also go full spray-and-pray and wait for a pattern where both Poison Mushrooms slip by, but that would be a lot more unlikely and probably isn't worth it over the hybrid approach I outlined above.
 * The best way to grind multiple attempts is to equip a bunch of Super Appeals and Super Appeal Ps and go find some weak enemy somewhere. You can buy infinite Super Appeals from the Pianta Parlor (and you'll need 8-10 of them for another achievement). Once you use Sweet Feast, have Mario and his partner appeal until your SP is back up enough, then use Sweet Treat again. If you use speedup, you can get a pretty good rhythm going. I would recommend waiting to try this achievement until you have 7-8 SP, just to make it easier. If you really wanted to, you could also use an inn (such as the one in Petalburg) to grind progress for [Just Another Nap](https://retroachievements.org/achievement/430306), but there's an easier way to grind that achievement anyways.
+* If you're playing the European version, 50Hz mode makes things go a bit slower, and might make the execution part a little easier.
 
 All in all, I found this strategy much less frustrating than trying to get it normally. If you're having trouble and feeling frustrated, give it a try!
 
@@ -1233,6 +1624,7 @@ This one is also pretty tough, and like the last one, relies both on luck and ex
 * If you're waiting (typically for a bunch of Poison Mushrooms to disappear), go back to the middle so you can react faster to upcoming arrows.
 * When you're getting close to the end, take a quick glance at the stats to see if one of them is at 3 already. If it is, prioritize arrows for the other stat. 
 * As with the Sweet Feast achievement, the easiest way to grind attempts is to equip a bunch of super appeals and alternate between appealing and using Power Lift. It's a little easier, since this move only uses 3 SP as opposed to 5.
+* If you're playing the European version, 50Hz mode makes things go a little bit slower, and might make the execution part a little easier.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506739.png">
 
@@ -1272,9 +1664,24 @@ As you can see, the first hit of Power Bounce normally requires you to hit an 8-
 _Perform any action in battle that awards more than 3 full bars of Star Power._
 </pre></big>
 
-The easiest way to do this is to buy a whole bunch of the badge Super Appeal from the Pianta Parlor. Depending on your crowd size, you might need 8-10 of them to get three whole bars. You should probably do this after you reach level 30 to have the biggest crowd. 
+There are two ways to do this: the foolproof method and the smart method.
 
-Unfortunately, you can't use a star Bingo or a Trial Stew to completely fill your SP meter. According to the Mario Wiki, though, the Trial Stew triples the SP gained "for a while." Based on some limited testing it doesn't seem to work with Appeals, so just buying a whole bunch of appeals from the Pianta Parlor is still probably the easiest strategy. It's not like you'll be hurting for coins by the end of the game, anyways.
+The foolproof method is just stacking a whole bunch of Super Appeal badges and having Mario Appeal. Infinite Super Appeals are sold at the Pianta Parlor. Depending on your crowd size, you might need 8-10 of them to get three whole bars. You should probably do this after you reach level 30 to have the biggest crowd. 
+
+The smart method requires understanding [the mechanics behind SP calculation](https://www.mariowiki.com/Star_Power#Star_Power_calculation). To make a long story short, there are 4 factors that affect SP gain:
+
+* Size and composition of the audience (Toads are worth more, Dull Bones are worth 0)
+* How successful the action command is (Nice/Good/Great/Wonderful/Excellent). This is greatly buffed if you hit at least 1 Stylish prompt (you don't need to hit all of them, just one).
+* If Mario or his Partner are in Danger or Peril, it increase SP gain. If both are in Peril, it multiplies it by 6.
+* If you've had a Bingo recently, it will increase your SP gain for a while. 
+
+Therefore, to maximize SP gain, we'll want to hit a high Action Command while Mario and his Partner are in Danger or Peril. Here are two setups that worked for me, with ~150 crowd size.
+
+* Mario in Peril, Yoshi in Peril. Use Ground Pound (Great Action Command), and hit at least 1 Stylish. 
+* Mario in Peril, Yoshi in Danger. Use Power Bounce to get an Excellent Action Command, and hit at least 1 Stylish.
+
+You can easily get Mario in Peril by taking some damage in battle and then going down the rest of the way by falling in the water repeatedly. You can get your partner in Peril by either calculating the damage they need to take, and Defending and/or Guarding appropriately, or by having them faint (just make sure you don't have a Life Shroom) and picking up a single heart on the Overworld. I did this in Petalburg / Petal Meadows. Make sure you save once you've got your setup ready.
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506742.png">
 
@@ -1340,3 +1747,10 @@ _Defeat an Amazy Dayzee._
 Amazy Dayzees are found as early as Chapter 4 on the Twilight Trail, and you will likely run into one on later floors (90+) of the Pit of 100 Trials. They have 20 HP, 1 Defense, 20(!) attack, and their attack pierces defense, has a chance to inflict Sleep, and is hard to guard. For that reason, it's a good idea to wait until close to the endgame to try and take them out, unless you want to try the Peril Strat. They have a good chance of running from battle, so the best strategy is to try and take them out in one turn. Power Bounce is probably the easiest way - a 7-6-5-4 or 6-5-4-3-2 will take them out in one go (remember that 1 defense, though). You can use a Power Punch with your partner if your badge setup isn't enough. Otherwise, gang up with your partner to take it down quickly - Multibonk, Shell Slam, and Bobombast are good options, as are Ground Pound and Stampede with enough boosts. They are also decently (50%) susceptible to Sleep, but that's a bit of a gamble with that 20 Attack.
 
 Once you defeat them, enjoy a boatload of Star Points.
+
+# Acknowledgements
+
+* Thanks to all the designers at Intelligent Systems for making a masterpiece of a game!
+* Thanks to the RA set developers, LogicalFallacy and ilikepie345 for making a seriously awesome set.
+* Thanks to the many commenters who have shared tips and strategies. I've tried to credit them as much as I can within the guide.
+* Thanks to Mario Wiki, which was an invaluable resource. All pictures of Hidden Blocks are pulled from Mario Wiki, as well as the banner logo at the top.
