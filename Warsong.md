@@ -44,5 +44,11 @@ I recommend 2 playthroughs:
 - Having 2 `Rangers` or additional spellcasters will make the game very easy.
 
 ---
+WIP - Stage by stage walkthrough.
+
+---
+WIP - Achievement lists
+
+---
 ### Credits
 Achievement Guide by ~Zero (shauntmw)
