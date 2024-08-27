@@ -23,6 +23,12 @@ Achievement Guide for Warsong (aka. Langrisser: The Descendants of Light) for th
 ---
 # Overview
 
+This achievement set can be grouped into a few types.
+- Story Progression (this cannot be missed, and completing these will mark the game as beaten for you).
+- Story Challenges - Every Scenario has a special challenge condition.
+- Class Promotion - You'll need to promote every commander to the max class.
+- No-Troop Challenges - You'll need to clear a few scenarios consecutively in a single session without hiring any troops.
+
 ---
 # Strategy & Roadmap
 
