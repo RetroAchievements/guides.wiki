@@ -17,7 +17,7 @@ Achievement Guide for Warsong (aka. Langrisser: The Descendants of Light) for th
 |Image|Description|Remarks|
 |-----|-----------|-------|
 |![](https://media.retroachievements.org/Badge/133171.png)|**Falling Off The Edge Of The World**<br>_Show Chaos humans won't be kept down by bringing and keeping your 8 core commanders alive to the end of Scenario 20_|Because of this, you MUST keep all your commanders alive on your first play-through. If any of your commander has died (or turned into stone), reload a save.|
-|![](https://media.retroachievements.org/Badge/133169.png)|**I Speed At Night**<br>_With a well-positioned, leveled, and classed party, instantly crush Mortimus on Turn 1 in Scenario 19_|Because of this, you MUST be leveling up most of your commanders efficiently. You will need a lot of strong spell casters. More info on the strategy/roadmap section.|
+|![](https://media.retroachievements.org/Badge/133169.png)|**I Speed At Night**<br>_With a well-positioned, leveled, and classed party, instantly crush Mortimus on Turn 1 in Scenario 19_|Because of this, you **MUST** be leveling up most of your commanders efficiently. You will need a lot of strong spell casters. More info on the [Strategy & Roadmap](#strategy-&-roadmap) section.|
 |![](https://media.retroachievements.org/Badge/133005.png)|**Tenacious Rival**<br>_In one session and without Interruption, encounter and defeat Lance in Scenarios 7, 8, and 9_|Special mention for this. I'd keep a save at Scenario 7.|
 
 ---
