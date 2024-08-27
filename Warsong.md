@@ -11,7 +11,7 @@ Achievement Guide for Warsong (aka. Langrisser: The Descendants of Light) for th
 ---
 # Missable Achievements!!!
 
-- Basically every stage has a special challenge achievement, which means every stage has a missable achievement.
+- Basically every Scenarios has a special challenge achievement, which means every Scenarios has a missable achievement.
 - I will be listing some more important ones below.
 
 |Image|Description|Remarks|
