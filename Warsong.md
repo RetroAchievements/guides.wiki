@@ -29,8 +29,7 @@ This achievement set can be grouped into a few types.
 - Class Promotion - You'll need to promote every commander to the max class.
 - No-Troop Challenges - You'll need to clear a few scenarios consecutively in a single session without hiring any troops.
 
----
-# Strategy & Roadmap
+## Strategy & Roadmap
 
 I recommend 2 playthroughs:
 
