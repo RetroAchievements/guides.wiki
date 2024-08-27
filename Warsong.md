@@ -44,6 +44,40 @@ I recommend 2 playthroughs:
 - Having 2 `Rangers` or additional spellcasters will make the game very easy.
 
 ---
+# First Playthough (Optimal Run)
+
+**General Strategy & Tips**
+
+- Backup your saves! The game only allow 3 save slots, I recommend making a copy of your save file for every Scenarios!
+- Interruption save is allowed for this playthrough. If you think you hit a certain milestone in the Scenario, or that you're going to try a risky move, it's a good idea to make interruption save.
+- Spread out your exp gain and level-up your commanders evenly. You'll want `Sabra` to be a `Dragon Knight`, and plenty of high-level high-rank spellcasters by the end of Scenario 18. If you need to power-level low level commanders, let high-level commanders stay at 9 HP and help weaken enemy troops.
+- Reload a save when any of your commanders die. We need them all to stay alive under the end for this playthrough.
+
+Below are the stage-by-stage walkthrough for each of the challenges.
+
+|Image|Description|Strategy|
+|-----|-----------|--------|
+|![](https://media.retroachievements.org/Badge/132688.png)|**Lord Of The Last Day**<br>_Repel all invaders attacking Castle Baltia in Scenario 1_|WIP|
+|![](https://media.retroachievements.org/Badge/132693.png)|**Between Two Hearts**<br>_Protect Mina from engaging in direct combat in Scenario 2_|WIP|
+|![](https://media.retroachievements.org/Badge/132694.png)|**Blood From A Stone**<br>_Allow Thorne to reach level 5 in Scenario 3_|WIP|
+|![](https://media.retroachievements.org/Badge/132711.png)|**Holy Diver**<br>_See to it at least one Great Slime is destroyed by combat in Scenario 4_|WIP|
+|![](https://media.retroachievements.org/Badge/132717.png)|**Here's To You**<br>_Attack and destroy the 3rd Commander with Baldarov before Lance gives him orders in Scenario 5_|WIP|
+|![](https://media.retroachievements.org/Badge/132765.png)|**Shame On The Night**<br>_Eliminate every enemy group of soldiers before their respective commanders fall in Scenario 6_|WIP|
+|![](https://media.retroachievements.org/Badge/132772.png)|**Rainbow In The Dark**<br>_Repel the siege of Anzel by defeating Momus before Bayard loses all his soldiers in Scenario 7_|WIP|
+|![](https://media.retroachievements.org/Badge/132805.png)|**Hunter Of The Heart**<br>_On offense, land over 50 hits with Tiberion riding a Crocodile or Serpent during Scenario 9 (in the same session)_|WIP|
+|![](https://media.retroachievements.org/Badge/133103.png)|**Double Monday**<br>_Defeat the High Priest the before slaying either of the two Serpent Knights in Scenario 10_|WIP|
+|![](https://media.retroachievements.org/Badge/133117.png)|**Caught In The Middle**<br>_Bring only Garett, Carleon, and two other commanders of your choosing and clear Scenario 11_|WIP|
+|![](https://media.retroachievements.org/Badge/133138.png)|**Stay Out Of My Mind**<br>_Overthrow Emperor Pythion without killing his Chief Commander in Scenario 12_|WIP|
+|![](https://media.retroachievements.org/Badge/133144.png)|**As Long As It's Not About Love**<br>_Bring only Mina and Sabra with Garett, rescue Lance, and win together in Scenario 13_|WIP|
+|![](https://media.retroachievements.org/Badge/133151.png)|**Lock Up The Wolves**<br>_Protect all Citizens from any attack using only Thorne, Garett, and two other commanders in Scenario 14_|WIP|
+|![](https://media.retroachievements.org/Badge/133153.png)|**Fever Dreams**<br>_Disregard the Priest and take out the Dragon with your own power in Scenario 15_|WIP|
+|![](https://media.retroachievements.org/Badge/133160.png)|**Magica**<br>_Pick up the Dragon Slayer with Calais before Turn 12 in Scenario 16_|WIP|
+|![](https://media.retroachievements.org/Badge/133163.png)|**The Mob Rules**<br>_Pick only Calais, Sabra, Tiberon, and use them to keep Garett out of direct combat in Scenario 17_|WIP|
+|![](https://media.retroachievements.org/Badge/133166.png)|**Die Young**<br>_Just Lance and Garett- no one else, and no troops, to take on Naxos and win in Scenario 18_|WIP|
+|![](https://media.retroachievements.org/Badge/133169.png)|**I Speed At Night**<br>_With a well-positioned, leveled, and classed party, instantly crush Mortimus on Turn 1 in Scenario 19_|WIP|
+|![](https://media.retroachievements.org/Badge/133171.png)|**Falling Off The Edge Of The World**<br>_Show Chaos humans won't be kept down by bringing and keeping your 8 core commanders alive to the end of Scenario 20_|WIP|
+
+---
 WIP - Stage by stage walkthrough.
 
 ---
