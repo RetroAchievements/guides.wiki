@@ -48,7 +48,7 @@ There is another stat that isn't directly mentioned but can be affected by acces
 
 ## Character Summaries
 
-### Yoshiki
+### Yoshiki <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457287.png">
 *  **Power** - Average
 *  **Control** - Slightly Below Average
 *  **Impact** - Great
@@ -57,7 +57,7 @@ There is another stat that isn't directly mentioned but can be affected by acces
 
 Yoshiki is a good starter character with decent driving distance.  He lacks the massive power of some unlockable characters, but has enough points to run good accessories.
 
-### Miho
+### Miho <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457288.png">
 *  **Power** - Bad
 *  **Control** - Great
 *  **Impact** - Great
@@ -67,7 +67,7 @@ Yoshiki is a good starter character with decent driving distance.  He lacks the 
 Miho is your answer if you're struggling to the C-stick controls with this game.  She has little randomness to her shots and a huge range to hit workable shots.  Unfortunately, it comes at the cost of distance.  She's absolutely unusable on late game courses, and struggles to green-in-two on Par 5s even with maxed out accessories.  If you're using her at the start, just be prepared to pivot to a character as you get deeper into the game.
 
 
-### Sonny
+### Sonny <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457289.png">
 *  **Power** - Above Average
 *  **Control** - Bad
 *  **Impact** - Average
@@ -76,7 +76,7 @@ Miho is your answer if you're struggling to the C-stick controls with this game.
 
 Sonny is the early game "power" character.  The only problem is that his power isn't great and the stat sacrifices elsewhere are massive.  The only saving grace is that his impact is pretty good, meaning your shots do have some leeway.
 
-### Carlos
+### Carlos <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457290.png">
 *  **Power** - Slightly Below Average
 *  **Control** - Below Average
 *  **Impact** - Great
@@ -85,7 +85,7 @@ Sonny is the early game "power" character.  The only problem is that his power i
 
 Carlos is pretty good as an upgrade to Miho.  Sacrifices her incredibly high control for a little bit of distance and great spin, but still possesses her massive impact to make shooting easier.  Because he unlocks so early, you can definitely transition over to him before unlocking later characters that are more powerful.
 
-### Lorraine
+### Lorraine <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457291.png">
 *  **Power** - Below Average
 *  **Control** - Above Average
 *  **Impact** - Great
@@ -94,7 +94,7 @@ Carlos is pretty good as an upgrade to Miho.  Sacrifices her incredibly high con
 
 Another potential Miho replacement.  Same stat archtype as Miho, with a little bit more power in exchange for losing some item points.  A potential downside on harder courses is her "weakness" which is that doing bad shots will lower her stats.  I haven't used her much to see this in practice, but the game and various communities mention this.
 
-### Lisa
+### Lisa <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457292.png">
 *  **Power** - Average
 *  **Control** - Great
 *  **Impact** - Average
@@ -105,7 +105,7 @@ Lisa is by and large the character that I beat the game with.  Her high control 
 
 She's also one of the better women characters in this game, which is important as there are some women only events that you need to clear and you won't have access to Sandy until the very end of Tour Mode after all of those have been cleared.  I highly recommend swapping to Lisa once you unlock her.
 
-### Kenneth
+### Kenneth <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457293.png">
 *  **Power** - Average
 *  **Control** - Below Average
 *  **Impact** - Fantastic
@@ -114,7 +114,7 @@ She's also one of the better women characters in this game, which is important a
 
 Kenneth is hard to play in this game not because of his stats (which are mediocre), but because there's an entire season of the game where he loses even more stats.  He's nearly unplayable in winter.  He's a high impact character with okay power, but at what cost?
 
-### Rosetta
+### Rosetta <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457294.png">
 *  **Power** - Below Average
 *  **Control** - Great
 *  **Impact** - Great
@@ -123,7 +123,7 @@ Kenneth is hard to play in this game not because of his stats (which are mediocr
 
 Rosetta is a tough one to gauge.  By the time you unlock her, she is one of the better precision characters, but some of the late game courses absolutely need distance.  If you level up power accessories with her, she can be an absolute power house and she has more points than Lisa to let you use some more exotic accessory combinations.  Unfortunately, she does have a fade, which means you won't be able to just get straight shots on every course, and some courses will be harder with her.
 
-### Kanunu
+### Kanunu <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457295.png">
 *  **Power** - Fantastic
 *  **Control** - Awful
 *  **Impact** - Awful
@@ -134,7 +134,7 @@ Need an absolute power house?  Kanunu is the answer.  Much like Kenneth, he has 
 
 Definitely a useful character, but unlikely to be your daily driver in this game.
 
-### Parmella
+### Parmella <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457296.png">
 *  **Power** - Average
 *  **Control** - Average
 *  **Impact** - Average
@@ -143,16 +143,16 @@ Definitely a useful character, but unlikely to be your daily driver in this game
 
 Parmella has no weakness, but she also doesn't have anything that'd make her stand out over a character that you've already got some leveled up accessories.  You can absolutely swap over to her and she'll be an excellent character with a straight shot and good overall stats.  She does unlock late into tour mode, so she might be more useful for players going for mastery than those going for a beat.
 
-### Cody
+### Cody <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457297.png">
 *  **Power** - Above Average
 *  **Control** - Average
 *  **Impact** - Below Average
 *  **Spin** - Fantastic
 *  **Item Points** - 36
 
-Cody is rather interesting.  Good power paired with nothing else being awful means he can do a lot.  His low trajectory shots also mean his shots are affected less by wind - albeit with the caveat that you might struggle shooting over trees.  He's a good character instead of a weakness season, he has a bonus season.  During summer events, his power goes from above average to great.
+Cody is rather interesting.  Good power paired with nothing else being awful means he can do a lot.  His low trajectory shots also mean his shots are affected less by wind - albeit with the caveat that you might struggle shooting over trees.  He's a good character and instead of a weakness season, he has a bonus season.  During summer events, his power goes from above average to great.
 
-### Charles
+### Charles <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457298.png">
 *  **Power** - Great
 *  **Control** - Average
 *  **Impact** - Below Average
@@ -161,7 +161,7 @@ Cody is rather interesting.  Good power paired with nothing else being awful mea
 
 Charles is a strong character with good stats, but requires steady inputs to master.  He hits high shots, which are bad for the wind, but can be incredibly useful for taking shortcuts over trees and mountains.  It might be worth investing 3 of his item points on the sun charm in order to prevent his debuff (plays bad in rain) from coming into play.
 
-### Sandy
+### Sandy <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457299.png">
 *  **Power** - Above Average
 *  **Control** - Great
 *  **Impact** - Non-existent
@@ -170,7 +170,7 @@ Charles is a strong character with good stats, but requires steady inputs to mas
 
 Sandy has the highest ceiling in terms of raw stats.  Her downside depends on if you can hit the c-stick up straight or not.  Her lack of accessory points is a bit annoying, and the fact she's unlocked near the very end of the game means that you won't get much out of her just beating the game.
 
-### Mack
+### Mack <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457300.png">
 *  **Power** - Average
 *  **Control** - Below Average
 *  **Impact** - Average
@@ -623,7 +623,9 @@ In order to master Swingerz Golf, you're going to have to obtain and master a to
 
 In general, clubs that need drives can be upgraded extremely fast on Mission J-8, meanwhile the HIO missions can be used for clubsets that need iron shots.  If there's a specific condition that can be shortcut in some way using missions on clubsets, balls, or accessories, I'll try to note it.  If you struggle with excellent shots, you can use different missions that let you drive, or choose courses and hit out of bounds to substitute for drives.  Basically, when I say mission J-8, it's mostly because it's a really easy way to do a lot of drives fast.
 
-A quick rundown of how this works.  Items have multiple levels, and each level takes so many of a specific action to obtain it.  For example, the Ice Clubs require 20 Great or Excellent shots with the irons or wedges to level up.  It can be leveled up five times, meaning in total you need 100 shots fulfilling the requirements.  Some items do not use shots, but instead use holeouts as their requirement, but the same rule applies except to the holeout requirement.
+A quick rundown of how this works.  Items have multiple levels, and each level takes so many of a specific action to obtain it.  For example, the Ice Clubs require 20 Great or Excellent shots with the irons or wedges to level up.  It can be leveled up five times, meaning in total you need 100 shots fulfilling the requirements.  Some items do not use shots, but instead use holeouts as their requirement, but the same rule applies except to the holeout requirement.  As an extra note - on a few clubs, such as the Normal Clubs, Poor/Bad shots will provide *some* experience, but it's a fractional amount that I couldn't track down the exact memory address.  Only the lowest possible shot that gives a full chunk of experience is listed.
+
+Currently, unlock requirements are only listed for hidden items, but I'll probably add the unlock requirements to every item at a later date.
 
 ## Clubsets
 
@@ -634,7 +636,7 @@ A quick rundown of how this works.  Items have multiple levels, and each level t
 _Fully Upgrade the Normal Clubs with Any Golfer_
 </pre></big>
 
-Normal Clubs are pretty easy to upgrade.  You have to use Woods, but only 20 Great or Excellent shots are needed for each level.  These will usually be leveled up to max after just a round or two.
+Normal Clubs are pretty easy to upgrade.  You have to use Woods, but only 20 Good, Great, or Excellent shots are needed for each level.  These will usually be leveled up to max after just a round or two.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457652.png">
 
@@ -745,7 +747,7 @@ These clubs don't appear to have any special conditions.  23 Great or Excellent 
 _Fully Upgrade the Normal LVL10 Clubs with Any Golfer_
 </pre></big>
 
-Normal LVL10 Clubs can be leveled up with great or excellent iron or wedge shots just like the originals.  This time it's 25 for each level.  Mission E-6 can work for this.
+Normal LVL10 Clubs can be leveled up with Good, Great, or Excellent iron or wedge shots unlike the normal clubs.  This time it's 25 for each level.  Mission E-6 can work for this.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457664.png">
 
@@ -896,4 +898,174 @@ _Fully Upgrade the Beginner Ball with Any Golfer_
 
 Beginner Balls require 30 shots of any quality per level.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457783.png">
+
+<big><pre>
+[Sky-High Ball (2)](https://retroachievements.org/achievement/404452)
+_Fully Upgrade the Sky-High Ball with Any Golfer_
+</pre></big>
+
+Sky-High Ball has two requirements.  You must hit the ball with 90% power with an iron or wedge with Good, Great, or Excellent shots.  Fulfill these requirements 25 times, and you'll level up the ball.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457784.png">
+
+<big><pre>
+[Precision Ball (2)](https://retroachievements.org/achievement/404453)
+_Fully Upgrade the Precision Ball with Any Golfer_
+</pre></big>
+
+Precision Ball has one requirement.  You must hit the ball with a Wood with a Good, Great, or Excellent shot.  Fulfill this requirement 35 times in order to level up the ball.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457785.png">
+
+<big><pre>
+[Rainproof Ball (2)](https://retroachievements.org/achievement/404454)
+_Fully Upgrade the Rainproof Ball with Any Golfer_
+</pre></big>
+
+Rainproof Ball has one requirement - Holeout on a rainy hole.  You could literally hit the ball out of bounds until your character gives up and it will count.  Birdies or better does not give additional experience.  Every 12 completed rainy holes it will level up.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457786.png">
+
+<big><pre>
+[Wilson Spin Ball (2)](https://retroachievements.org/achievement/404455)
+_Fully Upgrade the Wilson Spin Ball with Any Golfer_
+</pre></big>
+
+Wilson Spin Ball has two requirements.  Firstly, your shot must be in approach mode.  To activate approach mode, simply be within 60 yards or meters from the hole.  Secondly, your approach shot must be top or backspin applied.  With these requirements fulfilled, do 22 shots of any quality to level up the ball.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457787.png">
+
+<big><pre>
+[Fire Ball (2)](https://retroachievements.org/achievement/404456)
+_Fully Upgrade the Fire Ball with Any Golfer_
+</pre></big>
+
+The Fireball has a single requirement to fulfill.  Simply take shots during the summer season.  30 shots of Good, Great, or Excellent quality will level up the ball.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457788.png">
+
+<big><pre>
+[Just-A-Little-More Ball (2)](https://retroachievements.org/achievement/404457)
+_Fully Upgrade the Just-A-Little-More Ball with Any Golfer_
+</pre></big>
+
+The Just-A-Little-More ball has a single requirement - to putt on the putting green.  Your putt does not have to go in, so you can zoom over to the putting green and just mash putts to level it up fast.  Every 20 putts will level up the club.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457789.png">
+
+<big><pre>
+[Ice Ball (2)](https://retroachievements.org/achievement/404458)
+_Fully Upgrade the Ice Ball with Any Golfer_
+</pre></big>
+
+The Iceball has three requirements to fulfill.  Firstly, the season of the course must be winter.  Secondly, you must be in approach mode (within 60y of cup).  Lastly, you must apply top spin or back spin to the ball.  With all of these requirements fulfilled, 20 shots of any quality will level up the ball.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457790.png">
+
+<big><pre>
+[Grass Ball (2)](https://retroachievements.org/achievement/404459)
+_Fully Upgrade the Grass Ball with Any Golfer_
+</pre></big>
+
+The Grass Ball has a single requirement - a shot of any quality must be taken from the rough.  Fulfill that requirement 12 times, and the ball will level up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457791.png">
+
+<big><pre>
+[Rainbow Ball (2)](https://retroachievements.org/achievement/404460)
+_Fully Upgrade the Rainbow Ball with Any Golfer_
+</pre></big>
+
+The Rainbow Ball has one rather interesting requirement - it wants shots that travel over 180y of distance.  It does not care what club accomplishes this, so using this ball with a power build can have it level up faster.  For every 30 hits that fulfill this requirement, the ball will level up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457792.png">
+
+<big><pre>
+[Lost Ball (2)](https://retroachievements.org/achievement/404461)
+_Fully Upgrade the Lost Ball with Any Golfer_
+</pre></big>
+
+The Lost Ball (or Famitsu Ball in the japanese version) is another of the hidden items that can only be gotten by scoring +5 or worse in Tour Mode tournaments.  This one took a long time to show up for me, so you might have to be patient.
+
+Figuring out how to level this one up was a nightmare, but eventually I figured it out.  Essentially, it takes on a random balls *level up properties for every shot*.  So there's no consistent way to do this one.  Sometimes, the ball will "flash" what ball it is copying, but even that doesn't tell you what it wants to level up. I had it take the properties of the fire ball, but then it leveled up in autumn!  Just be patient with this one and keep doing common ball level up actions and it'll get done.
+
+If you don't level it up for a while, it'll eventually start flashing what ball it is copying in the pause menu.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457793.png">
+
+<big><pre>
+[Windproof Ball (2)](https://retroachievements.org/achievement/404462)
+_Fully Upgrade the Windproof Ball with Any Golfer_
+</pre></big>
+
+The Windproof ball has one requirement.  Simply holeout (any score) on a hole with 5+ MPH of wind.  Do this 15 times and the ball will level up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457794.png">
+
+<big><pre>
+[Wilson True Ball (2)](https://retroachievements.org/achievement/404463)
+_Fully Upgrade the Wilson True Ball with Any Golfer_
+</pre></big>
+
+This one is a bit confusing, and I couldn't figure out exactly what it was looking for, but I did find ways to level it up pretty fast.  Unlike every other ball, it requires *1* of whatever it's looking for when it goes to level up.  You can literally get level ups 3 shots apart if you're lucky.
+
+My method was to go to J-10 and just spam excellent iron shots.  I just dumped them into the water below the hole, and every minute or two I'd get an upgrade.  I tried doing memory watching to see if there was some address it was keeping track of countables, but I was unable to find anything.  If anyone does figure out what this ball wants, let me know.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457795.png">
+
+<big><pre>
+[Wake-Up Ball (2)](https://retroachievements.org/achievement/404464)
+_Fully Upgrade the Wake-Up Ball with Any Golfer_
+</pre></big>
+
+The Wake-Up Ball has 2 conditions.  Firstly, the season must be spring.  This is convenient because the season is spring in missions.  Secondly, you must be an iron or wedge.  Complete 40 shots of any quality with these conditions and the ball will gain a level.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457796.png">
+
+<big><pre>
+[Harvest Ball (2)](https://retroachievements.org/achievement/404465)
+_Fully Upgrade the Harvest Ball with Any Golfer_
+</pre></big>
+
+The Harvest Ball has a little trick up its sleeve compared to the spring version.  Its first condition is obvious - the season must be autumn.  The second condition isn't a club condition though - you simply need to use power shots.  40 Power shots of any quality during autumn will level this club up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457797.png">
+
+<big><pre>
+[Upper Ball (2)](https://retroachievements.org/achievement/404466)
+_Fully Upgrade the Upper Ball with Any Golfer_
+</pre></big>
+
+The Upper Ball has a single condition - the shot must be hit with backspin.  35 shots of any quality fulfilling this condition will level up the ball.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457798.png">
+
+<big><pre>
+[Neutral Ball (2)](https://retroachievements.org/achievement/404467)
+_Fully Upgrade the Neutral Ball with Any Golfer_
+</pre></big>
+
+The Neutral Ball has a single condition - the shot must be hit with no spin or curve.  35 shots of any quality fulfilling this condition will level up the ball.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457798.png">
+
+<big><pre>
+[Thunder Ball (2)](https://retroachievements.org/achievement/404468)
+_Fully Upgrade the Thunder Ball with Any Golfer_
+</pre></big>
+
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457799.png">
+
+<big><pre>
+[Low Ball (2)](https://retroachievements.org/achievement/404469)
+_Fully Upgrade the Low Ball with Any Golfer_
+</pre></big>
+
+The Low Ball has a single condition - the shot must be hit with topspin.  35 shots of any quality fulfilling this condition will level up the ball.
 
