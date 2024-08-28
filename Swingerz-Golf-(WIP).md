@@ -876,3 +876,24 @@ _Fully Upgrade the Thunder Clubs with Any Golfer_
 
 For Thunder Clubs, you have two major conditions to fulfill.  Firstly, you must be playing during summer, and the shot you're taking must be with a Wood Club.  Irons and Wedges will not count.  30 great or excellent wood shots during the summer will level this one up.
 
+## Balls
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457781.png">
+
+<big><pre>
+[Normal Ball (2)](https://retroachievements.org/achievement/404450)
+_Fully Upgrade the Normal Ball with Any Golfer_
+</pre></big>
+
+Normal Balls require 30 Excellent or Great shots per level.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457782.png">
+
+<big><pre>
+[Beginner Ball (2)](https://retroachievements.org/achievement/404451)
+_Fully Upgrade the Beginner Ball with Any Golfer_
+</pre></big>
+
+Beginner Balls require 30 shots of any quality per level.
+
+
