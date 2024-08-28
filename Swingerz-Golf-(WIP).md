@@ -2,7 +2,7 @@
 |   |   |
 |:--|:--|
 |**Set Difficulty**|8/10|
-|**Approximate time to master**|30 - 40 hours|
+|**Approximate time to master**|30 - 50 hours|
 |**Minimum numbers of playthroughs needed**|1|
 |**Number of missable achievements**|0|
 |**Does difficulty affect achievements?**|N/A|
@@ -619,7 +619,7 @@ In Dolphin, this is as simple as turning off the memory card when going into tha
 
 In order to master Swingerz Golf, you're going to have to obtain and master a ton of items.  If you know what you're doing, some of these aren't that bad.  But if you don't know what the game wants, it can sometimes take days or grinding for a single item.  Some items, even to this day, do not have the exact level up methods known.  Let's get started.
 
-In general, clubs that need drives can be upgraded extremely fast on Mission J-8, meanwhile the HIO missions can be used for clubsets that need iron shots.  If there's a specific condition that can be shortcut in some way using missions on clubsets, balls, or accessories, I'll try to note it.
+In general, clubs that need drives can be upgraded extremely fast on Mission J-8, meanwhile the HIO missions can be used for clubsets that need iron shots.  If there's a specific condition that can be shortcut in some way using missions on clubsets, balls, or accessories, I'll try to note it.  If you struggle with excellent shots, you can use different missions that let you drive, or choose courses and hit out of bounds to substitute for drives.  Basically, when I say mission J-8, it's mostly because it's a really easy way to do a lot of drives fast.
 
 ## Clubsets
 
@@ -722,3 +722,114 @@ Hit curve shots.  Can take them to J-8, hold a direction, and mash excellent sho
 _Fully Upgrade the Expert Clubs with Any Golfer_
 </pre></big>
 
+Expert Clubs can be upgraded by doing excellent drive shots over 90% power.  Recommended to just grind it on J-8.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457662.png">
+
+<big><pre>
+[Groovy Clubs (2)](https://retroachievements.org/achievement/404227)
+_Fully Upgrade the Groovy Clubs with Any Golfer_
+</pre></big>
+
+Doing normal shots seems to work.  On J-8, 23 excellent shots will increase its level.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457663.png">
+
+<big><pre>
+[Normal LVL10 Clubs (2)](https://retroachievements.org/achievement/404228)
+_Fully Upgrade the Normal LVL10 Clubs with Any Golfer_
+</pre></big>
+
+Normal LVL10 Clubs can be leveled up with iron shots.  Mission E-6 can work for this.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457664.png">
+
+<big><pre>
+[Master Clubs (2)](https://retroachievements.org/achievement/404229)
+_Fully Upgrade the Master Clubs with Any Golfer_
+</pre></big>
+
+Master Clubs can be leveled up with 45 Excellent shots.  Recommended to do this on J-8.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457665.png">
+
+<big><pre>
+[Silly Clubs (2)](https://retroachievements.org/achievement/404230)
+_Fully Upgrade the Silly Clubs with Any Golfer_
+</pre></big>
+
+This is the first of the "secret" clubsets in the game.  In order to unlock these clubs, you must finish +5 or worse in a tour mode tournament.  Then, if the game feels like it, you'll unlock the Silly Clubs.  As far as I can tell, it is completely random.  Worse yet, in my experience, you can only unlock one of the secret items per day through this method.  I can't confirm this, because it seems random.
+
+Once you've unlocked it the Silly Clubs have yet another trick up its sleeve.  In order to level it up, you must do *good* shots.  Not excellent, not great, not bad, not poor, only good.  Which means you have to purposefully make fairly inaccurate shots with them.  If you're playing on keyboard, you may not be able to do this without having some kind of custom analog mapping.  Be warned.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457666.png">
+
+<big><pre>
+[Gambling Clubs (2)](https://retroachievements.org/achievement/404231)
+_Fully Upgrade the Gambling Clubs with Any Golfer_
+</pre></big>
+
+These clubs have an extremely fast swing bar.  So what do they want?  25 shots with 100% power per level.  Anything less than absolutely max won't level them up.  Luckily, you can use J-8 to just grind these.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457667.png">
+
+<big><pre>
+[Heavy Clubs (2)](https://retroachievements.org/achievement/404232)
+_Fully Upgrade the Heavy Clubs with Any Golfer_
+</pre></big>
+
+Another of the secret clubs.  This one also has an unlock method of finishing +5 or worse in a tour mode tournament.  In my experience, you can only unlock one of the secret items per day through this method.
+
+Thankfully, these ones are fairly easy to upgrade.  Just spam power drives on J-8 and they'll be maxed out in no time. 13 Power drives per level will get these up and running in no time.  Note that your meter's power doesn't matter, just make sure you're doing a power shot.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457668.png">
+
+<big><pre>
+[Dead Clubs (2)](https://retroachievements.org/achievement/404233)
+_Fully Upgrade the Dead Clubs with Any Golfer_
+</pre></big>
+
+One of the most annoying clubs to unlock.  Sometimes, you'll just unlock them through normal play, but other times they won't want to show up.  On a fresh savefile, I unlocked them in my second full round by just hitting *every single shot* as poor on Nanohana Cup.  It might be RNG, but you can do this.
+
+Leveling them up is an exercise in frustration.  Possibly the hardest level up in the whole game (now that most of the level up methods have been sussed out.)  These are the worst clubs in the game, and they want you to get 29 birdies *per level*.  This takes a while, and the clubs are bad enough that it's hard to use it while doing tour mode.  Don't worry about going for Eagles/Albatross/HIOs either - they're only worth the same as one birdie!  Yikes.  Your reward?  The blessed clubs!  But... they're just kind of good.  Their high cost locks them out of most late game equipment sets.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457669.png">
+
+<big><pre>
+[Wake-Up Clubs (2)](https://retroachievements.org/achievement/404234)
+_Fully Upgrade the Wake-Up Clubs with Any Golfer_
+</pre></big>
+
+While the club's meaning was somewhat lost in translation, the description at least says the important bit.  These clubs level up in the spring time.  30 shots during spring (no matter their quality!  Poor shots work too, making these clubs applicable for use for unlocking the dead clubs later) will level these up.  Because J-8 is in spring time, you can also just level it up there without having to play any courses.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457670.png">
+
+<big><pre>
+[Harvest Time Clubs (2)](https://retroachievements.org/achievement/404235)
+_Fully Upgrade the Harvest Time Clubs with Any Golfer_
+</pre></big>
+
+These are the Autumn seasonal clubs.  Load up any of the courses on autumn and every 30 shots it will level up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457671.png">
+
+<big><pre>
+[Wilson Power Clubs (2)](https://retroachievements.org/achievement/404236)
+_Fully Upgrade the Wilson Power Clubs with Any Golfer_
+</pre></big>
+
+The Wilson Power clubs are great clubs that you can upgrade pretty easily if you put in the time.  They just want 40 power shots per level.  Unfortunately, it has 10 levels.  400 power shots might be simple, but it is time consuming.  J-8 is your friend for this one.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457672.png">
+
+<big><pre>
+[Rain Clubs (2)](https://retroachievements.org/achievement/404237)
+_Fully Upgrade the Rain Clubs with Any Golfer_
+</pre></big>
+
+These ones are thankfully pretty easy to level up.  Just take the rain pendant to Mission J-8 (or your mission/course of choice if you struggle with excellent shots) and hit shots in the rain.  25 shots in the rain will level these up just like that.
+
+Note that if it isn't raining on the mission, you can quickly fail it to reroll the rain.  It will stay raining for every attempt until you fail.  So, if you find a mission with a 30 shot limit, you can use that to get a lot of rain shots in short order.
