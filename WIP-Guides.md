@@ -20,7 +20,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### GameCube
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|Paper Mario: The Thousand-Year Door|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Paper-Mario:-The-Thousand%E2%80%90Year-Door-(GameCube))|[4000](https://retroachievements.org/game/4000)
+
 
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
