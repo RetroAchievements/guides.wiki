@@ -12,6 +12,8 @@ Any user or developer can add or improve guides here! Regular back-ups are made 
 
 To prevent the amount of WIP guides, as well as helping people who are less experienced with the markdown language, it is highly recommended to check out an online markdown editor, such as [StackEdit](https://stackedit.io/). These come with easier visualization of your end product, and will be very helpful to anyone looking to start writing guides. Your guides are stored as cookies in the browser, but you can also create an account for extra protection.
 
+Low effort/low quality achievement guides, as well as "free points" achievement guides, will generally not be accepted here. However, do not be discouraged as we welcome all contributions, be it for the entire game or only a specific part of the set. If you feel you can point other achievers into the right direction, don't hesitate to contribute!
+
 ## How to use the wiki
 
 1. Log into your GitHub account (or [create an account](https://github.com/join) if you don't have one). 
