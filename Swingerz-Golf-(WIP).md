@@ -548,6 +548,8 @@ This loadout should give you a good basis to do things, and you'll be able to tr
 
 Stage 3 is home to the first "Women's" event.  This means you can't use any of the male characters for it.  Panorama Memorial is also home to the Wilson Power Clubs, which are a really fun set of clubs that can give even weaker characters some power.  Water Clubs can be tricky to upgrade (we'll get to that later) but are extremely good.  If you're struggling to putt, switch to Robo once you unlock him.
 
+Note that because the Water Clubs are a fairly good clubset and have a *horrific* upgrade condition, it might be worthwhile to use them as your main club throughout tour mode if you're planning on mastering it.  It'll save you time, as you need to get tons of birdies with it.
+
 ### Tour Mode Stage 4
 
 This is where the game starts to get difficult.  If you're planning on mastering the game, the Wilson Recovery Glove can be obtained in the Queen's Masters, which will be very useful during Mission Mode.
@@ -617,9 +619,11 @@ In Dolphin, this is as simple as turning off the memory card when going into tha
 
 # Item Achievements
 
-In order to master Swingerz Golf, you're going to have to obtain and master a ton of items.  If you know what you're doing, some of these aren't that bad.  But if you don't know what the game wants, it can sometimes take days or grinding for a single item.  Some items, even to this day, do not have the exact level up methods known.  Let's get started.
+In order to master Swingerz Golf, you're going to have to obtain and master a ton of items.  If you know what you're doing, some of these aren't that bad.  But if you don't know what the game wants, it can sometimes take days or grinding for a single item.  Some items, even to this day, do not have the exact level up methods known.  The main reason this guide was written was in order to address the fact that most of these items upgrade information was either lost or never unearthed in the first place.  So, let's get started.
 
 In general, clubs that need drives can be upgraded extremely fast on Mission J-8, meanwhile the HIO missions can be used for clubsets that need iron shots.  If there's a specific condition that can be shortcut in some way using missions on clubsets, balls, or accessories, I'll try to note it.  If you struggle with excellent shots, you can use different missions that let you drive, or choose courses and hit out of bounds to substitute for drives.  Basically, when I say mission J-8, it's mostly because it's a really easy way to do a lot of drives fast.
+
+A quick rundown of how this works.  Items have multiple levels, and each level takes so many of a specific action to obtain it.  For example, the Ice Clubs require 20 Great or Excellent shots with the irons or wedges to level up.  It can be leveled up five times, meaning in total you need 100 shots fulfilling the requirements.  Some items do not use shots, but instead use holeouts as their requirement, but the same rule applies except to the holeout requirement.
 
 ## Clubsets
 
@@ -630,7 +634,7 @@ In general, clubs that need drives can be upgraded extremely fast on Mission J-8
 _Fully Upgrade the Normal Clubs with Any Golfer_
 </pre></big>
 
-Normal Clubs are pretty easy to upgrade.  Hitting Great/Excellent shots should have them upgraded before you've unlocked better clubs to use.
+Normal Clubs are pretty easy to upgrade.  You have to use Woods, but only 20 Great or Excellent shots are needed for each level.  These will usually be leveled up to max after just a round or two.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457652.png">
 
@@ -639,8 +643,7 @@ Normal Clubs are pretty easy to upgrade.  Hitting Great/Excellent shots should h
 _Fully Upgrade the Beginner Clubs with Any Golfer_
 </pre></big>
 
-Same as the Normal Clubs.  Just hit some excellent shots and they'll be upgraded in no time.
-
+Much like Normal Clubs, beginner clubs only level up with wood shots.  This time, you need 25 Great or Excellent shots needed for each level.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457653.png">
 
@@ -649,7 +652,7 @@ Same as the Normal Clubs.  Just hit some excellent shots and they'll be upgraded
 _Fully Upgrade the Flight Clubs with Any Golfer_
 </pre></big>
 
-Similar to the previous clubs.  The Flight Clubs also require the shot to be over 90% power to count toward upgrading it.
+Another club with a wood focus.  This time though, you need 20 Great or Excellent full power shots (anything high enough power to give you a nice shot message, so either completely full or *just* off) for each level.  At five levels, these ones are the most difficult of the early game clubs, but mission J-8 can make them extremely fast given the fact it lets you do drive after drive. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457654.png">
 
@@ -658,7 +661,7 @@ Similar to the previous clubs.  The Flight Clubs also require the shot to be ove
 _Fully Upgrade the Precision Clubs with Any Golfer_
 </pre></big>
 
-Much like the previous clubs, except this one needs excellent shots, or at least gets a bigger bonus from them.
+Precision Clubs are the first club that won't allow you to use Woods to level them up.  Instead, you need to use the irons and wedges to level them up.  25 Great or Excellent shots with the irons or wedges will obtain each level up.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457655.png">
@@ -668,7 +671,7 @@ Much like the previous clubs, except this one needs excellent shots, or at least
 _Fully Upgrade the Spin Clubs with Any Golfer_
 </pre></big>
 
-This one wants shots with spin.  So apply spin to your shots and this one will level up very quickly.
+Spin Clubs are more specific than the precision clubs, this time with two conditions.  Firstly, you need to apply topspin or backspin to your shot.  Secondly, you need to be using a wedge on the shot.  This time, only 18 Great or Excellent shots fulfilling these requirements are needed.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457656.png">
 
@@ -677,7 +680,7 @@ This one wants shots with spin.  So apply spin to your shots and this one will l
 _Fully Upgrade the Ice Clubs with Any Golfer_
 </pre></big>
 
-Use it on the winter courses and it should upgrade pretty fast.  Not sure on the exact condition.  If you don't know what season a course is in on tour mode, you can always go into stroke mode and manually set it to whichever you want.
+These seasonal clubs have two conditions applied.  Most obviously is that they will only gain experience when used during the winter season.  Secondly, they do not gain experience from wood shots.  20 Great or Excellent Iron or Wedge shots will do the job for each level up.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457657.png">
 
@@ -732,7 +735,7 @@ Expert Clubs can be upgraded by doing excellent drive shots over 90% power.  Rec
 _Fully Upgrade the Groovy Clubs with Any Golfer_
 </pre></big>
 
-Doing normal shots seems to work.  On J-8, 23 excellent shots will increase its level.
+Doing normal shots seems to work.  On J-8, 23 great or excellent shots will increase its level.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457663.png">
@@ -742,7 +745,7 @@ Doing normal shots seems to work.  On J-8, 23 excellent shots will increase its 
 _Fully Upgrade the Normal LVL10 Clubs with Any Golfer_
 </pre></big>
 
-Normal LVL10 Clubs can be leveled up with iron shots.  Mission E-6 can work for this.
+Normal LVL10 Clubs can be leveled up with great or excellent iron shots.  Mission E-6 can work for this.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457664.png">
 
@@ -794,7 +797,7 @@ _Fully Upgrade the Dead Clubs with Any Golfer_
 
 One of the most annoying clubs to unlock.  Sometimes, you'll just unlock them through normal play, but other times they won't want to show up.  On a fresh savefile, I unlocked them in my second full round by just hitting *every single shot* as poor on Nanohana Cup.  It might be RNG, but you can do this.
 
-Leveling them up is an exercise in frustration.  Possibly the hardest level up in the whole game (now that most of the level up methods have been sussed out.)  These are the worst clubs in the game, and they want you to get 29 birdies *per level*.  This takes a while, and the clubs are bad enough that it's hard to use it while doing tour mode.  Don't worry about going for Eagles/Albatross/HIOs either - they're only worth the same as one birdie!  Yikes.  Your reward?  The blessed clubs!  But... they're just kind of good.  Their high cost locks them out of most late game equipment sets.
+Leveling them up is an exercise in frustration.  Possibly the hardest level up in the whole game (now that most of the level up methods have been sussed out.)  These are the worst clubs in the game, and they want you to get 29 birdies *per level* - or 290 birdies required to finish this achievement.  This takes a while, and the clubs are bad enough that it's hard to use it while doing tour mode.  Don't worry about going for Eagles/Albatross/HIOs either - they're only worth the same as one birdie!  Yikes.  Your reward?  The blessed clubs!  But... they're just kind of good.  Their high cost locks them out of most late game equipment sets.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457669.png">
 
@@ -833,3 +836,42 @@ _Fully Upgrade the Rain Clubs with Any Golfer_
 These ones are thankfully pretty easy to level up.  Just take the rain pendant to Mission J-8 (or your mission/course of choice if you struggle with excellent shots) and hit shots in the rain.  25 shots in the rain will level these up just like that.
 
 Note that if it isn't raining on the mission, you can quickly fail it to reroll the rain.  It will stay raining for every attempt until you fail.  So, if you find a mission with a 30 shot limit, you can use that to get a lot of rain shots in short order.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457673.png">
+
+<big><pre>
+[Water Clubs (2)](https://retroachievements.org/achievement/404238)
+_Fully Upgrade the Water Clubs with Any Golfer_
+</pre></big>
+
+With the Rain clubs having to do with the rain, surely the water clubs have something to do with water, right?  **Nope**.  All water clubs want you to do is get birdies.  Lots and lots of birdies.  Season doesn't matter, it doesn't matter if it's raining.  Just play the game and get birdies.  Good thing is, these are pretty good clubs, so it isn't as bad as upgrading the dead clubs and you can use these throughout tour mode.
+
+To fully level these up, you need to get 400 total birdies, or 50 birdies per level.  Do yourself a favor and make sure you do this while you're doing other achievements if you're mastering the game.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457674.png">
+
+<big><pre>
+[Toy Clubs (2)](https://retroachievements.org/achievement/404239)
+_Fully Upgrade the Toy Clubs with Any Golfer_
+</pre></big>
+
+Back to normalcy with these clubs.  20 Great or Excellent shots will level this up.  J-8 can get this done in a few minutes, or you can just go to a course and hit short ducks over and over again.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457675.png">
+
+<big><pre>
+[Lesson Clubs (2)](https://retroachievements.org/achievement/404240)
+_Fully Upgrade the Lesson Clubs with Any Golfer_
+</pre></big>
+
+30 Great or Excellent shots are required for each level.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457676.png">
+
+<big><pre>
+[Thunder Clubs (2)](https://retroachievements.org/achievement/404241)
+_Fully Upgrade the Thunder Clubs with Any Golfer_
+</pre></big>
+
+For Thunder Clubs, you have two major conditions to fulfill.  Firstly, you must be playing during summer, and the shot you're taking must be with a Wood Club.  Irons and Wedges will not count.  30 great or excellent wood shots during the summer will level this one up.
+
