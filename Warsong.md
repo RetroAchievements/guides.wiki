@@ -113,6 +113,15 @@ Below are the stage-by-stage walkthrough for each of the challenges.
 |![](https://media.retroachievements.org/Badge/133159.png)|**Killing The Dragon**<br>_Finish off the Great Dragon in Scenario 16_|![](https://media.retroachievements.org/Badge/133165.png)|**Discovery**<br>_Crush the monster force to reach Seneferia in Scenario 17_|![](https://media.retroachievements.org/Badge/133168.png)|**Stargazer**<br>_Overcome the challenge of Naxos in Scenario 18_|
 |![](https://media.retroachievements.org/Badge/133170.png)|**Turn Up The Night**<br>_As with Naxos, clear Mortimus out of the way in Scenario 19_|![](https://media.retroachievements.org/Badge/133172.png)|**Heaven And Hell**<br>_Bring Light and Justice to the evil Magic Knight Ganelon in Scenario 20_|
 
+## Commander Recuitment & Item Acquisition
+- No difference from story progression milestone. You'll gain all the allies and items eventually when playing the story normally.
+
+|Image|Description|Image|Description|Image|Description|
+|-----|-----------|-----|-----------|-----|-----------|
+|![](https://media.retroachievements.org/Badge/132702.png)|**Remnants Of Home**<br>_Join forces with Sabra and receive the Great Sword_|![](https://media.retroachievements.org/Badge/132712.png)|**Reinforcements From Sulras**<br>_Carleon sends Thorne with Mina, and the power of the Cross_|![](https://media.retroachievements.org/Badge/132770.png)|**Legacy of Warsong Revealed**<br>_Rescue Calais and Tiberon, and aquire the magical Shield_|
+|![](https://media.retroachievements.org/Badge/133101.png)|**Royal Reaffirmation**<br>_Duke Carleon joins Prince Garett, and locates a Magic Wand_|![](https://media.retroachievements.org/Badge/133142.png)|**Cursed Blessing**<br>_Your soldier has come upon an Evil Axe when reclaiming Warsong_|![](https://media.retroachievements.org/Badge/133149.png)|**Commanding Power**<br>_Find the Amulet of Power in the town ruined by Basilisks_|
+|![](https://media.retroachievements.org/Badge/133167.png)|**Twice The Magic**<br>_With the Mystic Orb, all magical items are at Garett's disposal_|
+
 ---
 ### Credits
 Achievement Guide by ~Zero (shauntmw)
