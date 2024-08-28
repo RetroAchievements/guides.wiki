@@ -98,7 +98,16 @@ Below are the stage-by-stage walkthrough for each of the challenges.
 |![](https://media.retroachievements.org/Badge/133179.png)|**Troopless V: Restore**<br>_In one session, clear Scenarios 17-20 without hiring any troops_|WIP|
 
 ---
-WIP - Achievement lists
+# Story Progression Achievements
+## Story Milestones
+- All these are tied to story progression and cannot be missed.
+- Clearing all these will mark your game as beaten.
+
+|Image|Description|Image|Description|Image|Description|Image|Description|
+|-----|-----------|-----|-----------|-----|-----------|-----|-----------|
+|![](https://media.retroachievements.org/Badge/132689.png)|**Before The Fall**<br>_Escape Castle Baltia in Scenario 1_|![](https://media.retroachievements.org/Badge/132692.png)|**Strange Highways**<br>_Escort Mina safely to Sulras or wipe out the enemy force in Scenario 2_|![](https://media.retroachievements.org/Badge/132696.png)|**Evil On Queen Street**<br>_Stop the invasion by defeating Malvese in Scenario 3_|![](https://media.retroachievements.org/Badge/132709.png)|**Evilution**<br>_Survive the slimy monsters of the forest in Scenario 4_|
+|![](https://media.retroachievements.org/Badge/132756.png)|**Institutional Man**<br>_Outmaneuver the enemy commander Lance and make him flee in Scenario 5_|![](https://media.retroachievements.org/Badge/132766.png)|**Faces In The Window**<br>_Arrive back home, storm the castle, and take it from Geryon in Scenario 6_|![](https://media.retroachievements.org/Badge/132774.png)|**Born On The Sun**<br>_Slay Momus before Bayard in Anzel burns out in Scenario 7_|![](https://media.retroachievements.org/Badge/132807.png)|**All The Fools Sailed Away**<br>_Stop the enemy from escaping by bringing down the Chief Commander in Scenario 8_|
+|![](https://media.retroachievements.org/Badge/132816.png)|**Like The Beat Of A Heart**<br>_Escape to the north or wipe out all other forces in Scenario 9_|![](https://media.retroachievements.org/Badge/133102.png)|**Push**<br>_Eliminate the Chief Commander at the fortress of Valk in Scenario 10_|![](https://media.retroachievements.org/Badge/133137.png)|**The Last In Line**<br>_Clear Dalsis by escaping through the center in Scenario 11_|![](https://media.retroachievements.org/Badge/133141.png)|**Losing My Insanity**<br>_End Emperor Pythion at the top of the Twin Castles in Scenario 12_|
 
 ---
 ### Credits
