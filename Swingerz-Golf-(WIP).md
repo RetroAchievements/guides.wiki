@@ -698,7 +698,7 @@ Designer clubs are the first of the clubs with a different, much more annoying r
 _Fully Upgrade the Fire Clubs with Any Golfer_
 </pre></big>
 
-Use these during the summer to protect you from the heat (?!) and preserve stamina.  These clubs make your stronger in the summer, and level up in the summer as well.  This time, you need 30 Great or Excellent Wood shots during the summer season for each level up.
+Use these during the summer to protect you from the heat (?!) and preserve stamina.  These clubs make your stronger in the summer, and level up in the summer as well.  This time, you need 30 Wood shots of any quality during the summer season for each level up.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457659.png">
 
@@ -754,7 +754,7 @@ Normal LVL10 Clubs can be leveled up with great or excellent iron or wedge shots
 _Fully Upgrade the Master Clubs with Any Golfer_
 </pre></big>
 
-Master Clubs can be leveled up with 45 Excellent shots.  Recommended to do this on J-8.
+Like the Expert Clubs, the Master Clubs can only be leveled up with Excellent shots.  This time, it is 45 per level, but at least there are no other special requirements.  Recommended to do this on J-8.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457665.png">
 
@@ -765,7 +765,7 @@ _Fully Upgrade the Silly Clubs with Any Golfer_
 
 This is the first of the "secret" clubsets in the game.  In order to unlock these clubs, you must finish +5 or worse in a tour mode tournament.  Then, if the game feels like it, you'll unlock the Silly Clubs.  As far as I can tell, it is completely random.  Worse yet, in my experience, you can only unlock one of the secret items per day through this method.  I can't confirm this, because it seems random.
 
-Once you've unlocked it the Silly Clubs have yet another trick up its sleeve.  In order to level it up, you must do *good* shots.  Not excellent, not great, not bad, not poor, only good.  Which means you have to purposefully make fairly inaccurate shots with them.  If you're playing on keyboard, you may not be able to do this without having some kind of custom analog mapping.  Be warned.
+Once you've unlocked it the Silly Clubs have yet another trick up its sleeve.  In order to level it up, you must do *good* shots.  Not excellent, not great, not bad, not poor, only good.  27 Good shots will take care of each level up.  This one can actually be very annoying to get, considering you have to be *just* inaccurate enough without being too inaccurate.  If you're playing on keyboard, you may not be able to do this without having some kind of custom analog mapping.  Be warned.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457666.png">
 
@@ -774,7 +774,7 @@ Once you've unlocked it the Silly Clubs have yet another trick up its sleeve.  I
 _Fully Upgrade the Gambling Clubs with Any Golfer_
 </pre></big>
 
-These clubs have an extremely fast swing bar.  So what do they want?  25 shots with 100% power per level.  Anything less than absolutely max won't level them up.  Luckily, you can use J-8 to just grind these.
+These clubs have an extremely fast swing bar.  So what do they want?  25 shots Excellent, Great, or even Good shots with 100% power for each level up.  Anything less than absolute max won't count.  Luckily, you can use J-8 to just grind this one out.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457667.png">
 
@@ -785,8 +785,7 @@ _Fully Upgrade the Heavy Clubs with Any Golfer_
 
 Another of the secret clubs.  This one also has an unlock method of finishing +5 or worse in a tour mode tournament.  In my experience, you can only unlock one of the secret items per day through this method.
 
-Thankfully, these ones are fairly easy to upgrade.  Just spam power drives on J-8 and they'll be maxed out in no time. 13 Power drives per level will get these up and running in no time.  Note that your meter's power doesn't matter, just make sure you're doing a power shot.
-
+Thankfully, these ones are fairly easy to upgrade.  A Great or Excellent power shot with any of the clubs will count toward it. And just 13 shots per level will get these up and running in no time.  Note that your meter's actual power level doesn't matter, just make sure you're doing a power shot with the B button.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457668.png">
 
@@ -795,7 +794,7 @@ Thankfully, these ones are fairly easy to upgrade.  Just spam power drives on J-
 _Fully Upgrade the Dead Clubs with Any Golfer_
 </pre></big>
 
-One of the most annoying clubs to unlock.  Sometimes, you'll just unlock them through normal play, but other times they won't want to show up.  On a fresh savefile, I unlocked them in my second full round by just hitting *every single shot* as poor on Nanohana Cup.  It might be RNG, but you can do this.
+One of the most annoying clubs to unlock.  Sometimes, you'll just unlock them through normal play, but other times they won't want to show up.  On a fresh savefile, I unlocked them in a fresh savefile in my second full round by just hitting *every single shot* as poor on Nanohana Cup.  It might be RNG, but you can do this.
 
 Leveling them up is an exercise in frustration.  Possibly the hardest level up in the whole game (now that most of the level up methods have been sussed out.)  These are the worst clubs in the game, and they want you to get 29 birdies *per level* - or 290 birdies required to finish this achievement.  This takes a while, and the clubs are bad enough that it's hard to use it while doing tour mode.  Don't worry about going for Eagles/Albatross/HIOs either - they're only worth the same as one birdie!  Yikes.  Your reward?  The blessed clubs!  But... they're just kind of good.  Their high cost locks them out of most late game equipment sets.
 
@@ -806,7 +805,7 @@ Leveling them up is an exercise in frustration.  Possibly the hardest level up i
 _Fully Upgrade the Wake-Up Clubs with Any Golfer_
 </pre></big>
 
-While the club's meaning was somewhat lost in translation, the description at least says the important bit.  These clubs level up in the spring time.  30 shots during spring (no matter their quality!  Poor shots work too, making these clubs applicable for use for unlocking the dead clubs later) will level these up.  Because J-8 is in spring time, you can also just level it up there without having to play any courses.
+While the club's meaning was somewhat lost in translation, the in-game description at least says the important bit.  These clubs level up in the spring time and also provide their bonuses during it.  However there is a secondary condition - you must be using a Wood for the shots to count. 30 Wood shots during spring (no matter their quality!  Poor shots work too, making it so you can level up these clubs while unlocking the dead clubs if you want!) will level these up.  Because J-8 is in spring time, you can also just level it up there without having to play any courses.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457670.png">
 
@@ -815,7 +814,7 @@ While the club's meaning was somewhat lost in translation, the description at le
 _Fully Upgrade the Harvest Time Clubs with Any Golfer_
 </pre></big>
 
-These are the Autumn seasonal clubs.  Load up any of the courses on autumn and every 30 shots it will level up.
+These are the Autumn seasonal clubs.  While they do not care about the quality of your shot, they do require that you put some kind of spin or curve on an iron or wedge shot or else they won't level up.  30 iron or wedge shots with spin on an autumn course will take care of each level up.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457671.png">
 
@@ -824,7 +823,9 @@ These are the Autumn seasonal clubs.  Load up any of the courses on autumn and e
 _Fully Upgrade the Wilson Power Clubs with Any Golfer_
 </pre></big>
 
-The Wilson Power clubs are great clubs that you can upgrade pretty easily if you put in the time.  They just want 40 power shots per level.  Unfortunately, it has 10 levels.  400 power shots might be simple, but it is time consuming.  J-8 is your friend for this one.
+The Wilson Power clubs are great clubs that you can upgrade pretty easily if you put in the time.  It has two conditions - that your shot be a Wood shot, and that a power shot be active.  Otherwise, it doesn't care - you could hit a poor shot and it'll count towards leveling it up!
+
+It wants 40 power shots per level and, unfortunately, it has 10 levels.  400 power shots might be simple, but it is time consuming.  J-8 or going to a course and just slamming poor shots over and over again are your best bet.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457672.png">
 
@@ -833,9 +834,9 @@ The Wilson Power clubs are great clubs that you can upgrade pretty easily if you
 _Fully Upgrade the Rain Clubs with Any Golfer_
 </pre></big>
 
-These ones are thankfully pretty easy to level up.  Just take the rain pendant to Mission J-8 (or your mission/course of choice if you struggle with excellent shots) and hit shots in the rain.  25 shots in the rain will level these up just like that.
+These ones are thankfully pretty easy to level up.  Just take the rain pendant to Mission J-8 and wait for it to rain.  The secondary condition on upgrading them is that your shots need to be excellent.  25 Excellent shots in the rain will level them up, making J-8 the perfect fit.
 
-Note that if it isn't raining on the mission, you can quickly fail it to reroll the rain.  It will stay raining for every attempt until you fail.  So, if you find a mission with a 30 shot limit, you can use that to get a lot of rain shots in short order.
+Note that if it isn't raining on the mission, you can quickly fail it to reroll the rain chance.  It will stay raining for every attempt until you fail.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457673.png">
 
@@ -844,7 +845,7 @@ Note that if it isn't raining on the mission, you can quickly fail it to reroll 
 _Fully Upgrade the Water Clubs with Any Golfer_
 </pre></big>
 
-With the Rain clubs having to do with the rain, surely the water clubs have something to do with water, right?  **Nope**.  All water clubs want you to do is get birdies.  Lots and lots of birdies.  Season doesn't matter, it doesn't matter if it's raining.  Just play the game and get birdies.  Good thing is, these are pretty good clubs, so it isn't as bad as upgrading the dead clubs and you can use these throughout tour mode.
+With the Rain clubs having to do with the rain, surely the water clubs have something to do with water, right?  **Nope**.  All water clubs want you to do is get birdies.  Lots and lots of birdies.  Season doesn't matter, it doesn't matter if it's raining.  Just play the game and get birdies.  There's one saving grace - these are pretty good clubs that you'll want to use anyway, unlike the dead clubs.
 
 To fully level these up, you need to get 400 total birdies, or 50 birdies per level.  Do yourself a favor and make sure you do this while you're doing other achievements if you're mastering the game.
 
