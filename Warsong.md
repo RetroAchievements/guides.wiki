@@ -123,5 +123,26 @@ Below are the stage-by-stage walkthrough for each of the challenges.
 |![](https://media.retroachievements.org/Badge/133167.png)|**Twice The Magic**<br>_With the Mystic Orb, all magical items are at Garett's disposal_|
 
 ---
+# Class Promotion
+- You'll need to level up each commanders to the highest rank at least once.
+- With the exception of `Tiberon`, everyone will need to rank up at least twice to reach the highest rank.
+
+|Image|Description|Image|Description|Remarks|
+|-----|-----------|-----|-----------|-------|
+|![](https://media.retroachievements.org/Badge/132691.png)|**Class Change I: Garett**<br>_Promote Garett to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132690.png)|**Class Change II: Garett**<br>_Promote Garett to a King, Magic Knight, Grand Knight, or Knight Master_|WIP|
+|![](https://media.retroachievements.org/Badge/132775.png)|**Class Change I: Calais**<br>_Promote Calais to a Wizard or Priestess_|![](https://media.retroachievements.org/Badge/132776.png)|**Class Change II: Calais**<br>_Promote Calais to an Arch Mage, Magic Knight, Saint, or High Priestess_|WIP|
+|![](https://media.retroachievements.org/Badge/132715.png)|**Class Change I: Mina**<br>_Promote Mina to a Priestess, Wizard, or Bishop_|![](https://media.retroachievements.org/Badge/132716.png)|**Class Change II: Mina**<br>_Promote Mina to a Saint, High Priestess, Arch Mage, or Magic Knight_|WIP|
+|![](https://media.retroachievements.org/Badge/132708.png)|**Class Change I: Sabra**<br>_Promote Sabra to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132707.png)|**Class Change II: Sabra**<br>_Promote Sabra to a Dragon Knight, Magic Knight, Grand Knight, or Knight Master_|WIP|
+|![](https://media.retroachievements.org/Badge/132713.png)|**Class Change I: Thorne**<br>_Promote Thorne to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132757.png)|**Class Change II: Thorne**<br>_Promote Thorne to a Magic Knight or Knight Master_|WIP|
+|![](https://media.retroachievements.org/Badge/132761.png)|**Class Change I: Bayard**<br>_Promote Bayard to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132762.png)|**Class Change II: Bayard**<br>_Promote Bayard to a Magic Knight or Knight Master_|WIP|
+|![](https://media.retroachievements.org/Badge/132763.png)|**Class Change I: Carleon**<br>_Promote Carleon to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132764.png)|**Class Change II: Carleon**<br>_Promote Carleon to a Magic Knight or Knight Master_|WIP|
+
+### Special Mentions
+|Image|Description|Remarks|
+|-----|-----------|-------|
+|![](https://media.retroachievements.org/Badge/132778.png)|**Class Change III: Tiberon**<br>_Promote Tiberon to Serpent Knight or Knight Master_|WIP|
+|![](https://media.retroachievements.org/Badge/132771.png)|**Class Change III: Ranger**<br>_Promote Mina, Calais, or Sabra to a Ranger_|WIP|
+
+---
 ### Credits
 Achievement Guide by ~Zero (shauntmw)
