@@ -78,7 +78,24 @@ Below are the stage-by-stage walkthrough for each of the challenges.
 |![](https://media.retroachievements.org/Badge/133171.png)|**Falling Off The Edge Of The World**<br>_Show Chaos humans won't be kept down by bringing and keeping your 8 core commanders alive to the end of Scenario 20_|WIP|
 
 ---
-WIP - Stage by stage walkthrough.
+# Second Playthrough (No-Troop Run)
+
+**General Strategy & Tips**
+- Again, backup your save files!
+- Target to get `Garett` up to max rank ASAP. I recommend going the `King` path so you get access to a weak `Heal`.
+- Next, target to get `Sabra` or `Calais` into `Ranger`.
+- You don't have to play the entire playthrough without hiring any troops. Each no-troop achievements span for 4 Scenarios, you can rush and clear 4 Scenarios quickly, get the achievement unlocked, and then load a save and level up optimally.
+- You should be able to clear the game with just `Garett` and a `Ranger`, but if you can get a second `Ranger`, or make `Mina` into a `Saint`, the later Scenarios will become very easy.
+- Prioritize equiping `DEF` boosting items.
+- It is okay to let unimportant commanders die in this playthrough.
+
+|Image|Description|Strategy|
+|-----|-----------|--------|
+|![](https://media.retroachievements.org/Badge/133175.png)|**Troopless I: Escape**<br>_In one session, clear Scenarios 1-4 without hiring any troops_|WIP|
+|![](https://media.retroachievements.org/Badge/133176.png)|**Troopless II: Avenge**<br>_In one session, clear Scenarios 5-8 without hiring any troops_|WIP|
+|![](https://media.retroachievements.org/Badge/133178.png)|**Troopless III: Vanquish**<br>_In one session, clear Scenarios 9-12 without hiring any troops_|WIP|
+|![](https://media.retroachievements.org/Badge/133177.png)|**Troopless IV: Defend**<br>_In one session, clear Scenarios 13-16 without hiring any troops_|WIP|
+|![](https://media.retroachievements.org/Badge/133179.png)|**Troopless V: Restore**<br>_In one session, clear Scenarios 17-20 without hiring any troops_|WIP|
 
 ---
 WIP - Achievement lists
