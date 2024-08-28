@@ -689,7 +689,7 @@ These seasonal clubs have two conditions applied.  Most obviously is that they w
 _Fully Upgrade the Designer Clubs with Any Golfer_
 </pre></big>
 
-This one isn't documented as being anything special.  Not completely sure on the conditions, it upgraded through general use when I was doing my playthrough before I started getting scientific with things.  Just going to J-8 and mashing shots didn't work, so it has to be something more than just doing drives.
+Designer clubs are the first of the clubs with a different, much more annoying requirement.  Instead of being based on shots, they're based on holeouts.  In this case, you need to obtain 12 birdies or better for each level.  At 7 levels, that's 84 birdies!  If you're going for mastery, using these clubs during tour mode will save you a little bit of time.  They're not bad clubs in general.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457658.png">
 
@@ -698,7 +698,7 @@ This one isn't documented as being anything special.  Not completely sure on the
 _Fully Upgrade the Fire Clubs with Any Golfer_
 </pre></big>
 
-Use these during the summer to protect you from the heat (?!) and preserve stamina.  Basically, summer use will level these up.  If you're not sure what season a course is, you can always go into stroke mode and set it yourself.
+Use these during the summer to protect you from the heat (?!) and preserve stamina.  These clubs make your stronger in the summer, and level up in the summer as well.  This time, you need 30 Great or Excellent Wood shots during the summer season for each level up.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457659.png">
 
@@ -707,7 +707,7 @@ Use these during the summer to protect you from the heat (?!) and preserve stami
 _Fully Upgrade the Curve Clubs with Any Golfer_
 </pre></big>
 
-Hit curve shots.  Can take them to J-8, hold a direction, and mash excellent shots to get this one done in mere minutes.
+Curve Clubs require left or right curve to be applied to the ball with the dpad when shooting Wood shots.  20 Great or Excellent shots fulfilling these conditions will cause a level up.  Because these require wood shots, you can do this one really fast in Mission J-8.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457660.png">
 
@@ -716,7 +716,9 @@ Hit curve shots.  Can take them to J-8, hold a direction, and mash excellent sho
 _Fully Upgrade the Bend Clubs with Any Golfer_
 </pre></big>
 
-Hit curve shots.  Can take them to J-8, hold a direction, and mash excellent shots to get this one done in mere minutes.
+Bend Clubs require left or right curve to be applied to the ball with the dpad when shooting Wood shots.  10 Great or Excellent shots fulfilling these conditions will cause a level up.  Because these require wood shots, you can do this one really fast in Mission J-8.
+
+You ever feel deja vu?
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457661.png">
 
@@ -725,8 +727,7 @@ Hit curve shots.  Can take them to J-8, hold a direction, and mash excellent sho
 _Fully Upgrade the Expert Clubs with Any Golfer_
 </pre></big>
 
-Expert Clubs can be upgraded by doing excellent drive shots over 90% power.  Recommended to just grind it on J-8.
-
+Expert clubs are the first club on this list to absolutely require **Excellent Shots**.  This can be tough, but there's no other requirements.  35 Excellent Shots will take care of each level up.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457662.png">
 
@@ -735,8 +736,7 @@ Expert Clubs can be upgraded by doing excellent drive shots over 90% power.  Rec
 _Fully Upgrade the Groovy Clubs with Any Golfer_
 </pre></big>
 
-Doing normal shots seems to work.  On J-8, 23 great or excellent shots will increase its level.
-
+These clubs don't appear to have any special conditions.  23 Great or Excellent shots are required for each level up.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457663.png">
 
@@ -745,7 +745,7 @@ Doing normal shots seems to work.  On J-8, 23 great or excellent shots will incr
 _Fully Upgrade the Normal LVL10 Clubs with Any Golfer_
 </pre></big>
 
-Normal LVL10 Clubs can be leveled up with great or excellent iron shots.  Mission E-6 can work for this.
+Normal LVL10 Clubs can be leveled up with great or excellent iron or wedge shots just like the originals.  This time it's 25 for each level.  Mission E-6 can work for this.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457664.png">
 
