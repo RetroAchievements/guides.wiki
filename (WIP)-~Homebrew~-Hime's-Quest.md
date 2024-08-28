@@ -9,7 +9,7 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 |Minimum numbers of playthroughs needed|2 (One for normal, one for curse)|
 |Number of missable achievements|<img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431306.png">[An Arid Route (10)](https://retroachievements.org/achievement/382657)<br><img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431307.png">[A Marshy Route (10)](https://retroachievements.org/achievement/382659)<br><img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431308.png">[A Craggy Route (10)](https://retroachievements.org/achievement/382668)|
 |Does difficulty affect achievements?|Yes (Curse mode achievements)|
-|Hardest achievement of the set|<img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431474.png">[The Millenial Curse (25)](https://retroachievements.org/achievement/382144)|
+|Hardest achievement of the set|<img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431474.png">[The Millenial Curse (25)](https://retroachievements.org/achievement/382114)|
 
 # 2) Introduction
 
@@ -86,7 +86,7 @@ Upon beating the game with the cursed amulet in hand, Curse Mode will unlock. In
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431296.png">[The Curse of the Badlands (5)](https://retroachievements.org/achievement/382112)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431298.png">[The Quagmire Curse (10)](https://retroachievements.org/achievement/382113)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431299.png">[The Curse of the Foothills (10)](https://retroachievements.org/achievement/382115)
-* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431474.png">[The Millenial Curse (25)](https://retroachievements.org/achievement/382144)
+* <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431474.png">[The Millenial Curse (25)](https://retroachievements.org/achievement/382114)
 * <img align="left" width="24" height="24" src="https://media.retroachievements.org/Badge/431301.png">[The Landlord's Curse (5)](https://retroachievements.org/achievement/382117)
 
 # 4) Walkthrough
@@ -233,9 +233,11 @@ _Open all treasure chests found in the Desert and the Desert Dungeon_
 [Putrid Prizes (5)](https://retroachievements.org/achievement/380249)
 _Open all treasure chests found in the Swamp and the Swamp Dungeon_
 </pre></big>
-* You will need to remove the glitches by hitting the switches first. You can get to them from the Hills train station and the Swamp-NCC border. (Office Key)
+* A ledge to the north of the Swamp Dungeon. Accessible from the staircase north of the border between the swamp and Salty's house. (50 yenny)
 * 3 mandatory key chests in the Swamp Dungeon
-* 2 chests behind a bombable rock in the Swamp Dungeon<br><br>
+* 2 chests behind a bombable rock in the Swamp Dungeon
+* Complete the pushable block puzzle blocking the border west of Beach Town
+* You will need to remove the glitches by hitting the switches first. You can get to them from the Hills train station and the Swamp-NCC border. (Office Key)<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431293.png">
 
@@ -249,9 +251,11 @@ _Open all treasure chests found in the Mountains_
 <big><pre>
 [Cliffside Cache (5)](https://retroachievements.org/achievement/379606)
 _Open all treasure chests found in the Hills and the Hills Dungeon_
+</pre></big>
+
+* 3 mandatory key chests in the Hills Dungeon<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/431319.png">
-* 3 mandatory key chests in the Hills Dungeon<br><br>
 
 <big><pre>
 [License to Detonate (3)](https://retroachievements.org/achievement/382176)
