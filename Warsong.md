@@ -63,7 +63,9 @@ Below are the stage-by-stage walkthrough for each of the challenges.
 |![](https://media.retroachievements.org/Badge/132711.png)|**Holy Diver**<br>_See to it at least one Great Slime is destroyed by combat in Scenario 4_|WIP|
 |![](https://media.retroachievements.org/Badge/132717.png)|**Here's To You**<br>_Attack and destroy the 3rd Commander with Baldarov before Lance gives him orders in Scenario 5_|WIP|
 |![](https://media.retroachievements.org/Badge/132765.png)|**Shame On The Night**<br>_Eliminate every enemy group of soldiers before their respective commanders fall in Scenario 6_|WIP|
+|![](https://media.retroachievements.org/Badge/133005.png)|**Tenacious Rival**<br>_In one session and without Interruption, encounter and defeat Lance in Scenarios 7, 8, and 9_|WIP - Special mention!|
 |![](https://media.retroachievements.org/Badge/132772.png)|**Rainbow In The Dark**<br>_Repel the siege of Anzel by defeating Momus before Bayard loses all his soldiers in Scenario 7_|WIP|
+|![](https://media.retroachievements.org/Badge/132805.png)|**Sunset Superman**<br>_Only bring Garett, Bayard and one other commander of your choosing to complete Scenario 8_|WIP|
 |![](https://media.retroachievements.org/Badge/132805.png)|**Hunter Of The Heart**<br>_On offense, land over 50 hits with Tiberion riding a Crocodile or Serpent during Scenario 9 (in the same session)_|WIP|
 |![](https://media.retroachievements.org/Badge/133103.png)|**Double Monday**<br>_Defeat the High Priest the before slaying either of the two Serpent Knights in Scenario 10_|WIP|
 |![](https://media.retroachievements.org/Badge/133117.png)|**Caught In The Middle**<br>_Bring only Garett, Carleon, and two other commanders of your choosing and clear Scenario 11_|WIP|
