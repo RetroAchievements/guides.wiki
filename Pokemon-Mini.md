@@ -2,4 +2,7 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
-|\~Homebrew~ Sonic Arena|[Mini](~Homebrew~-Sonic-Arena-(Pokemon-Mini))|[15729](https://retroachievements.org/game/15729)
+|Title|Type of guide with link to it|RA Game ID with link to page
+
+**Currently nothing, but you can fix that.** \:\-\)  
+_Please replace the template line and remove all text below when you do. \<3_
