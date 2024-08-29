@@ -12,7 +12,7 @@
 
 # Introduction
 
-Grab your clubs and hit the links in _**Swingerz Golf**_ (Ace Golf in Europe and わいわいゴルフ Wai Wai Gorufu in Japan). You'll tee up on six courses featuring diverse terrains, from a cactus-filled desert to a classic English course. Play as or against 14 offbeat golfers, each with distinct personalities and golfing abilities. You can battle three of your friends in various gameplay modes, including Tournament, Stroke, Match, and Short Course. With challenging weather conditions, minigames, and intense tournaments, Swingerz Golf gives you a realistic and fun golfing experience.
+Grab your clubs and hit the links in _**Swingerz Golf**_ (Ace Golf in Europe and わいわいゴルフ Wai Wai Gorufu in Japan). You'll tee up on six courses featuring diverse terrains, from a cactus-filled desert to a classic English course. Play as or against 14 offbeat golfers, each with distinct personalities and golfing abilities. You can battle three of your friends in various gameplay modes, including Tournament, Stroke, Match, and Short Course. With challenging weather conditions, mini-games, and intense tournaments, Swingerz Golf gives you a realistic and fun golfing experience.
 
 The crux of this game is it the swinging mechanics.  Rather than using a traditional 3 button swing bar like contemporary golf game Mario Golf: Toadstool Tour, you instead pull down on the C-stick to initiate the swing bar and then push up when the swing bar hits your desired power.  Power is then set by the swing bar, but *accuracy* is set by how straight you pushed up the stick.  How stringent the requirements are on the stick depend on the club, ball, lie, accessories, and your selected character.  There are times you will have to hit poor/bad/good shots on purpose if you're looking to truly master this game.  You can add some risk to your shots by going for power shots with the B button.  This adds some distance, but can consume a ton of stamina fast, leaving your golfer with no distance in the later holes!
 
@@ -584,22 +584,20 @@ Getting through the first stage should be pretty easy.  Just make sure you equip
 
 The Designer Clubs are very strong clubs for how early you get them into the game.  If you give them to a character early, you can ride them until you get a specialty club down the line.  Stage 2 also has Lisa, which is the character I recommend the most for beating this game.  There shouldn't be anything too hard here yet.
 
-Recommended Loadout
-
-* Character: Lisa (once unlocked)
-* Clubset: Flight Clubs
-* Ball: Fireball
-* Accessory 1: Power Glove
-* Accessory 2: Wilson Relax Shoes
-* Caddie: Frank (if unlocked)
-
-This loadout should give you a good basis to do things, and you'll be able to trust your caddie for putts once you understand how to translate their recommendations.  Transition to other items that you like as you go.
-
 ### Tour Mode: Stage 3
 
 Stage 3 is home to the first "Women's" event.  This means you can't use any of the male characters for it.  Panorama Memorial is also home to the Wilson Power Clubs, which are a really fun set of clubs that can give even weaker characters some power.  Water Clubs can be tricky to upgrade (we'll get to that later) but are extremely good.  If you're struggling to putt, switch to Robo once you unlock him.
 
-Note that because the Water Clubs are a fairly good clubset and have a *horrific* upgrade condition, it might be worthwhile to use them as your main club throughout tour mode if you're planning on mastering it.  It'll save you time, as you need to get tons of birdies with it.
+Recommended Loadout
+
+* Character: Lisa (once unlocked)
+* Club set: Flight Clubs
+* Ball: Fireball
+* Accessory 1: Power Glove
+* Accessory 2: Wilson Relax Shoes
+* Caddie: Frank or Robo (if unlocked)
+
+Note that because the Water Clubs are a fairly good club set and have a *horrific* upgrade condition, it might be worthwhile to use them as your main club throughout Tour Mode if you're planning on mastering this game.  You need to get **400 birdies** with this club in order to fully upgrade it, so it is highly recommended to get it done while you still have game to play and aren't just grinding holes away.
 
 ### Tour Mode Stage 4
 
@@ -623,9 +621,9 @@ Final Grand Prix is on The National.  Go back through the Course Guide to hear t
 
 For just beating the game, you don't need to beat Yoshiki or Miho on this stage, and they're not as problematic as Sandy due to their limited stats.
 
-## Mini Games
+## Mini-Games
 
-If you're just going for beating the game, technically you don't even need to touch minigames.  However, there are a bunch of useful items and unlocks throughout each mode, so they're worth going through.
+If you're just going for beating the game, technically you don't even need to touch mini-games.  However, there are a bunch of useful items and unlocks throughout each mode, so they're worth going through.
 
 ### Mission Mode
 
@@ -682,7 +680,7 @@ Currently, unlock requirements are only listed for hidden items, but I'll probab
 
 *As an extra note - on a few clubs, such as the Normal Clubs, Poor/Bad shots will provide *some* experience, but it's a fractional amount that I couldn't track down the exact memory address.  Only the lowest possible shot that gives a full chunk of experience is listed.*
 
-## Clubsets
+## Club sets
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457651.png">
 
@@ -820,7 +818,7 @@ Like the Expert Clubs, the Master Clubs can only be leveled up with Excellent sh
 _Fully Upgrade the Silly Clubs with Any Golfer_
 </pre></big>
 
-This is the first of the "secret" clubsets in the game.  In order to unlock these clubs, you must finish +5 or worse in a tour mode tournament.  Then, if the game feels like it, you'll unlock the Silly Clubs.  As far as I can tell, it is completely random.  Worse yet, in my experience, you can only unlock one of the secret items per day through this method.  I can't confirm this, because it seems random.
+This is the first of the "secret" club sets in the game.  In order to unlock these clubs, you must finish +5 or worse in a tour mode tournament.  Then, if the game feels like it, you'll unlock the Silly Clubs.  As far as I can tell, it is completely random.  Worse yet, in my experience, you can only unlock one of the secret items per day through this method.  I can't confirm this, because it seems random.
 
 Once you've unlocked it the Silly Clubs have yet another trick up its sleeve.  In order to level it up, you must do *good* shots.  Not excellent, not great, not bad, not poor, only good.  27 Good shots will take care of each level up.  This one can actually be very annoying to get, considering you have to be *just* inaccurate enough without being too inaccurate.  If you're playing on keyboard, you may not be able to do this without having some kind of custom analog mapping.  Be warned.
 
@@ -902,7 +900,7 @@ Note that if it isn't raining on the mission, you can quickly fail it to reroll 
 _Fully Upgrade the Water Clubs with Any Golfer_
 </pre></big>
 
-With the Rain clubs having to do with the rain, surely the water clubs have something to do with water, right?  **Nope**.  All water clubs want you to do is get birdies.  Lots and lots of birdies.  Season doesn't matter, it doesn't matter if it's raining.  Just play the game and get birdies.  There's one saving grace - these are pretty good clubs that you'll want to use anyway, unlike the dead clubs.
+With the Rain clubs having to do with the rain, surely the Water clubs have something to do with water, right?  **Nope**.  All Water clubs want you to do is get birdies.  Lots and lots of birdies.  Season doesn't matter, it doesn't matter if it's raining.  Just play the game and get birdies.  There's one saving grace - these are pretty good clubs that you'll want to use anyway, unlike the dead clubs.
 
 To fully level these up, you need to get 400 total birdies, or 50 birdies per level.  Do yourself a favor and make sure you do this while you're doing other achievements if you're mastering the game.
 
@@ -1301,3 +1299,15 @@ _Fully Upgrade the Power Glove Mk. III with Any Golfer_
 </pre></big>
 
 Power Glove Mk. III has two conditions.  You have to be doing a power shot, and your power meter has to be over 90%.  Reach those two conditions and make 25 shots of Good, Great, or Excellent quality and it will level up.
+
+# Author's Notes
+
+Mastering this game was an exercise in frustration.  Beating Tour Mode was fairly painless, and the Mini-Games, while frustrating at times, weren't awful.  Survival was a real test of patience, too.  But all of that paled in comparison to the absolute nightmare that was unlocking and leveling up all of the club sets, balls, and accessories.
+
+There was so little information on this guide, that there were serious doubts (to the point that some achievements were going to get removed!) that some items even existed in the NTSC version of the game.  There was almost no English documentation on how to level up any of the items, except for a vague hint on the Dead Clubs.  There was no guide for this game out there.  The only thing left is some old Japanese fanposts talking about their guesses and tips of leveling up equipment.  Special thanks to Layton for finding those, as without them I would have never have thought of some of the requirements due to translation errors.
+
+Coming from almost no information and trying to level up items with no clue (or indication) that what you're doing is correct was an awful experience that I wouldn't wish on anyone.  As I got closer to Mastery, I realized that unless I documented what I found, anyone else coming to this game would end up in the same position as me.
+
+With this guide being out there, I think this game will be much more enjoyable.  There's still a few mysteries that I couldn't quite figure out (darn you Wilson True Ball!) but for the most part I think that this is a very doable achievement set now with this information available.  My biggest hope is that people can enjoy this game and this achievement set.
+
+Thanks for reading this far.
