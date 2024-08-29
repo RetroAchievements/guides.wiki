@@ -280,7 +280,9 @@ This is a tricky par 5 that you're going to want to play safe until you have a l
 
 The general strategy once you have the power is to aim over the trees to the fairway near the clearing, and then just aim at the green and over hit to avoid the water.
 
-## Resort Links <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457281.png">
+## Resort Links 
+
+<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457281.png">
 
 A tropical resort with a golf course on islands.  A lot of low hanging palm trees can get in the way and there's always the risk of getting an OB with the vast amounts of water around the course.
 
@@ -324,7 +326,9 @@ If you're low on distance, stay right on the fairway or you risk an unplayable s
 
 Do not try to land on the islands.  It's just not a good idea.  If you have the power to clear it, then just do that.  If you don't, play it short.
 
-## Canyon Valley <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457282.png">
+## Canyon Valley 
+
+<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457282.png">
 
 A fairly simple course with a few very difficult holes sprinkled into the mix.  Play consistent and careful, or else this course will make you pay.
 
@@ -376,7 +380,9 @@ That giant tree sure does look scary, right?  It's not, especially with high dis
 
 A really long par 5 for this course.  A low-end power character will have to two shot to get before the second bunker and then just take the green-in-regulation.  If your power is high enough, you can kind of ignore both bunkers by shooting past the first one onto the flat spot of the fairway, and then just launching a wood or iron at the hole, depending on your distance.
 
-## Blue Olympus <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457283.png">
+## Blue Olympus 
+
+<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457283.png">
 
 This course has lots of slopes and some fairly dangerous winds.  At times, you won't be able to aim for flat spots on the fairways, so you'll have to get used to how the slope affects your ball to really excel at this course.  There are some very dangerous holes, but also some very good opportunities to grab birdies and even eagles.
 
@@ -446,7 +452,9 @@ This is a very simple hole, but it needs to be mentioned how dangerous the front
 
 It's not worth going past the river, just stick to the left side of the fairway and get the chip to green.  If you really want to go past the river, it does make the second chip easier, but you need a 300+ drive to consistently get past that bunker.
 
-## Royal Classic <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457284.png">
+## Royal Classic 
+
+<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457284.png">
 
 An absolutely brutal course full of difficult holes and treacherous high winds.  This is the point where pretty much every hole has something to it, but if you've gotten this far in the game, you can probably handle a lot of the tricks it's ready to throw at you.  If you have the Windproof Ball, this is the course to use it on.
 
@@ -484,7 +492,9 @@ After a bit of a break with some rather easy layouts (with diabolical greens...)
 
 Just mentioning this one because of how short it is.  If you're running a high distance character, you can straight up drive this green.  Just be careful of the hill on the right side of the fairway near the green.
 
-## The National <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457285.png">
+## The National 
+
+<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457285.png">
 
 The final challenge of the game.  While the wind isn't nearly as bad as the Royal Classic, it has some diabolical and tricky holes that don't always have easy solutions like in past courses.  Playing safe and consistently and then taking birdies and eagles when they come is the way to go.
 
