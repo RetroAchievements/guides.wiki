@@ -70,7 +70,7 @@ Escape Castle Baltia in Scenario 1
 <image align="left" src="https://media.retroachievements.org/Badge/132688.png" />
 
 <big><pre>
-**Lord Of The Last Day** <sub>(Challenge)</sub>
+**Lord Of The Last Day** <sub>_(Challenge)_</sub>
 Repel all invaders attacking Castle Baltia in Scenario 1
 </pre></big>
 
@@ -90,7 +90,7 @@ Escort Mina safely to Sulras or wipe out the enemy force in Scenario 2
 <image align="left" src="https://media.retroachievements.org/Badge/132693.png" />
 
 <big><pre>
-**Between Two Hearts** <sub>(Challenge)</sub>
+**Between Two Hearts** <sub>_(Challenge)_</sub>
 Protect Mina from engaging in direct combat in Scenario 2
 </pre></big>
 
@@ -110,7 +110,7 @@ Stop the invasion by defeating Malvese in Scenario 3
 <image align="left" src="https://media.retroachievements.org/Badge/132694.png" />
 
 <big><pre>
-**Blood From A Stone** <sub>(Challenge)</sub>
+**Blood From A Stone** <sub>_(Challenge)_</sub>
 Allow Thorne to reach level 5 in Scenario 3
 </pre></big>
 
@@ -130,7 +130,7 @@ Survive the slimy monsters of the forest in Scenario 4
 <image align="left" src="https://media.retroachievements.org/Badge/132711.png" />
 
 <big><pre>
-**Holy Diver** <sub>(Challenge)</sub>
+**Holy Diver** <sub>_(Challenge)_</sub>
 See to it at least one Great Slime is destroyed by combat in Scenario 4
 </pre></big>
 
@@ -150,7 +150,7 @@ Outmaneuver the enemy commander Lance and make him flee in Scenario 5
 <image align="left" src="https://media.retroachievements.org/Badge/132717.png" />
 
 <big><pre>
-**Here's To You** <sub>(Challenge)</sub>
+**Here's To You** <sub>_(Challenge)_</sub>
 Attack and destroy the 3rd Commander with Baldarov before Lance gives him orders in Scenario 5
 </pre></big>
 
@@ -170,7 +170,7 @@ Arrive back home, storm the castle, and take it from Geryon in Scenario 6
 <image align="left" src="https://media.retroachievements.org/Badge/132765.png" />
 
 <big><pre>
-**Shame On The Night** <sub>(Challenge)</sub>
+**Shame On The Night** <sub>_(Challenge)_</sub>
 Eliminate every enemy group of soldiers before their respective commanders fall in Scenario 6
 </pre></big>
 
@@ -183,7 +183,7 @@ WIP
 <image align="left" src="https://media.retroachievements.org/Badge/133005.png" />
 
 <big><pre>
-**Tenacious Rival** (⚠️ Special Mention!)
+**Tenacious Rival** (⚠️⚠️⚠️ Special Mention!)
 In one session and without Interruption, encounter and defeat Lance in Scenarios 7, 8, and 9
 </pre></big>
 
@@ -197,7 +197,7 @@ Slay Momus before Bayard in Anzel burns out in Scenario 7
 <image align="left" src="https://media.retroachievements.org/Badge/132772.png" />
 
 <big><pre>
-**Rainbow In The Dark** <sub>(Challenge)</sub>
+**Rainbow In The Dark** <sub>_(Challenge)_</sub>
 Repel the siege of Anzel by defeating Momus before Bayard loses all his soldiers in Scenario 7
 </pre></big>
 
@@ -217,7 +217,7 @@ Stop the enemy from escaping by bringing down the Chief Commander in Scenario 8
 <image align="left" src="https://media.retroachievements.org/Badge/132805.png" />
 
 <big><pre>
-**Sunset Superman** <sub>(Challenge)</sub>
+**Sunset Superman** <sub>_(Challenge)_</sub>
 Only bring Garett, Bayard and one other commander of your choosing to complete Scenario 8
 </pre></big>
 
@@ -238,7 +238,7 @@ Escape to the north or wipe out all other forces in Scenario 9
 <image align="left" src="https://media.retroachievements.org/Badge/132817.png" />
 
 <big><pre>
-**Hunter Of The Heart** <sub>(Challenge)</sub>
+**Hunter Of The Heart** <sub>_(Challenge)_</sub>
 On offense, land over 50 hits with Tiberion riding a Crocodile or Serpent during Scenario 9 (in the same session)
 </pre></big>
 
@@ -258,7 +258,7 @@ Eliminate the Chief Commander at the fortress of Valk in Scenario 10
 <image align="left" src="https://media.retroachievements.org/Badge/133103.png" />
 
 <big><pre>
-**Double Monday** <sub>(Challenge)</sub>
+**Double Monday** <sub>_(Challenge)_</sub>
 Defeat the High Priest the before slaying either of the two Serpent Knights in Scenario 10
 </pre></big>
 
@@ -278,7 +278,7 @@ Clear Dalsis by escaping through the center in Scenario 11
 <image align="left" src="https://media.retroachievements.org/Badge/133117.png" />
 
 <big><pre>
-**Caught In The Middle** <sub>(Challenge)</sub>
+**Caught In The Middle** <sub>_(Challenge)_</sub>
 Bring only Garett, Carleon, and two other commanders of your choosing and clear Scenario 11
 </pre></big>
 
@@ -298,7 +298,7 @@ End Emperor Pythion at the top of the Twin Castles in Scenario 12
 <image align="left" src="https://media.retroachievements.org/Badge/133138.png" />
 
 <big><pre>
-**Stay Out Of My Mind** <sub>(Challenge)</sub>
+**Stay Out Of My Mind** <sub>_(Challenge)_</sub>
 Overthrow Emperor Pythion without killing his Chief Commander in Scenario 12
 </pre></big>
 
@@ -318,7 +318,7 @@ Slay all the monsters in Scenario 13
 <image align="left" src="https://media.retroachievements.org/Badge/133144.png" />
 
 <big><pre>
-**As Long As It's Not About Love** <sub>(Challenge)</sub>
+**As Long As It's Not About Love** <sub>_(Challenge)_</sub>
 Bring only Mina and Sabra with Garett, rescue Lance, and win together in Scenario 13
 </pre></big>
 
@@ -338,7 +338,7 @@ Stop the city invasion in Scenario 14
 <image align="left" src="https://media.retroachievements.org/Badge/133151.png" />
 
 <big><pre>
-**Lock Up The Wolves** <sub>(Challenge)</sub>
+**Lock Up The Wolves** <sub>_(Challenge)_</sub>
 Protect all Citizens from any attack using only Thorne, Garett, and two other commanders in Scenario 14
 </pre></big>
 
@@ -358,7 +358,7 @@ Fight back the Great Dragon by any means in Scenario 15
 <image align="left" src="https://media.retroachievements.org/Badge/133153.png" />
 
 <big><pre>
-**Fever Dreams** <sub>(Challenge)</sub>
+**Fever Dreams** <sub>_(Challenge)_</sub>
 Disregard the Priest and take out the Dragon with your own power in Scenario 15
 </pre></big>
 
@@ -378,7 +378,7 @@ Finish off the Great Dragon in Scenario 16
 <image align="left" src="https://media.retroachievements.org/Badge/133160.png" />
 
 <big><pre>
-**Magica** <sub>(Challenge)</sub>
+**Magica** <sub>_(Challenge)_</sub>
 Pick up the Dragon Slayer with Calais before Turn 12 in Scenario 16
 </pre></big>
 
@@ -398,7 +398,7 @@ Crush the monster force to reach Seneferia in Scenario 17
 <image align="left" src="https://media.retroachievements.org/Badge/133163.png" />
 
 <big><pre>
-**The Mob Rules** <sub>(Challenge)</sub>
+**The Mob Rules** <sub>_(Challenge)_</sub>
 Pick only Calais, Sabra, Tiberon, and use them to keep Garett out of direct combat in Scenario 17
 </pre></big>
 
@@ -418,7 +418,7 @@ Overcome the challenge of Naxos in Scenario 18
 <image align="left" src="https://media.retroachievements.org/Badge/133166.png" />
 
 <big><pre>
-**Die Young** <sub>(Challenge)</sub>
+**Die Young** <sub>_(Challenge)_</sub>
 Just Lance and Garett- no one else, and no troops, to take on Naxos and win in Scenario 18
 </pre></big>
 
@@ -438,7 +438,7 @@ As with Naxos, clear Mortimus out of the way in Scenario 19
 <image align="left" src="https://media.retroachievements.org/Badge/133169.png" />
 
 <big><pre>
-**I Speed At Night** <sub>(Challenge)</sub>
+**I Speed At Night** <sub>_(Challenge)_</sub>
 With a well-positioned, leveled, and classed party, instantly crush Mortimus on Turn 1 in Scenario 19
 </pre></big>
 
@@ -458,37 +458,13 @@ Bring Light and Justice to the evil Magic Knight Ganelon in Scenario 20
 <image align="left" src="https://media.retroachievements.org/Badge/133171.png" />
 
 <big><pre>
-**Falling Off The Edge Of The World** <sub>(Challenge)</sub>
+**Falling Off The Edge Of The World** <sub>_(Challenge)_</sub>
 Show Chaos humans won't be kept down by bringing and keeping your 8 core commanders alive to the end of Scenario 20
 </pre></big>
 
 **Strategy & Tips**
 
 WIP
-
-|Image|Description|Strategy|
-|-----|-----------|--------|
-|![](https://media.retroachievements.org/Badge/132688.png)|**Lord Of The Last Day**<br>_Repel all invaders attacking Castle Baltia in Scenario 1_|WIP|
-|![](https://media.retroachievements.org/Badge/132693.png)|**Between Two Hearts**<br>_Protect Mina from engaging in direct combat in Scenario 2_|WIP|
-|![](https://media.retroachievements.org/Badge/132694.png)|**Blood From A Stone**<br>_Allow Thorne to reach level 5 in Scenario 3_|WIP|
-|![](https://media.retroachievements.org/Badge/132711.png)|**Holy Diver**<br>_See to it at least one Great Slime is destroyed by combat in Scenario 4_|WIP|
-|![](https://media.retroachievements.org/Badge/132717.png)|**Here's To You**<br>_Attack and destroy the 3rd Commander with Baldarov before Lance gives him orders in Scenario 5_|WIP|
-|![](https://media.retroachievements.org/Badge/132765.png)|**Shame On The Night**<br>_Eliminate every enemy group of soldiers before their respective commanders fall in Scenario 6_|WIP|
-|![](https://media.retroachievements.org/Badge/133005.png)|**Tenacious Rival**<br>_In one session and without Interruption, encounter and defeat Lance in Scenarios 7, 8, and 9_|WIP - Special mention!|
-|![](https://media.retroachievements.org/Badge/132772.png)|**Rainbow In The Dark**<br>_Repel the siege of Anzel by defeating Momus before Bayard loses all his soldiers in Scenario 7_|WIP|
-|![](https://media.retroachievements.org/Badge/132805.png)|**Sunset Superman**<br>_Only bring Garett, Bayard and one other commander of your choosing to complete Scenario 8_|WIP|
-|![](https://media.retroachievements.org/Badge/132817.png)|**Hunter Of The Heart**<br>_On offense, land over 50 hits with Tiberion riding a Crocodile or Serpent during Scenario 9 (in the same session)_|WIP|
-|![](https://media.retroachievements.org/Badge/133103.png)|**Double Monday**<br>_Defeat the High Priest the before slaying either of the two Serpent Knights in Scenario 10_|WIP|
-|![](https://media.retroachievements.org/Badge/133117.png)|**Caught In The Middle**<br>_Bring only Garett, Carleon, and two other commanders of your choosing and clear Scenario 11_|WIP|
-|![](https://media.retroachievements.org/Badge/133138.png)|**Stay Out Of My Mind**<br>_Overthrow Emperor Pythion without killing his Chief Commander in Scenario 12_|WIP|
-|![](https://media.retroachievements.org/Badge/133144.png)|**As Long As It's Not About Love**<br>_Bring only Mina and Sabra with Garett, rescue Lance, and win together in Scenario 13_|WIP|
-|![](https://media.retroachievements.org/Badge/133151.png)|**Lock Up The Wolves**<br>_Protect all Citizens from any attack using only Thorne, Garett, and two other commanders in Scenario 14_|WIP|
-|![](https://media.retroachievements.org/Badge/133153.png)|**Fever Dreams**<br>_Disregard the Priest and take out the Dragon with your own power in Scenario 15_|WIP|
-|![](https://media.retroachievements.org/Badge/133160.png)|**Magica**<br>_Pick up the Dragon Slayer with Calais before Turn 12 in Scenario 16_|WIP|
-|![](https://media.retroachievements.org/Badge/133163.png)|**The Mob Rules**<br>_Pick only Calais, Sabra, Tiberon, and use them to keep Garett out of direct combat in Scenario 17_|WIP|
-|![](https://media.retroachievements.org/Badge/133166.png)|**Die Young**<br>_Just Lance and Garett- no one else, and no troops, to take on Naxos and win in Scenario 18_|WIP|
-|![](https://media.retroachievements.org/Badge/133169.png)|**I Speed At Night**<br>_With a well-positioned, leveled, and classed party, instantly crush Mortimus on Turn 1 in Scenario 19_|WIP|
-|![](https://media.retroachievements.org/Badge/133171.png)|**Falling Off The Edge Of The World**<br>_Show Chaos humans won't be kept down by bringing and keeping your 8 core commanders alive to the end of Scenario 20_|WIP|
 
 ---
 # Second Playthrough (No-Troop Run)
@@ -516,6 +492,11 @@ WIP
 - All these are tied to story progression and cannot be missed.
 - Clearing all these will mark your game as beaten.
 
+<details>
+<summary>They are all repeats in the <a href="#first-playthough-optimal-run">Optimal Playthrough</a> section, so I have hidden them in a collapse. Click to expand.</summary>
+
+&nbsp;
+
 |Image|Description|Image|Description|Image|Description|
 |-----|-----------|-----|-----------|-----|-----------|
 |![](https://media.retroachievements.org/Badge/132689.png)|**Before The Fall**<br>_Escape Castle Baltia in Scenario 1_|![](https://media.retroachievements.org/Badge/132692.png)|**Strange Highways**<br>_Escort Mina safely to Sulras or wipe out the enemy force in Scenario 2_|![](https://media.retroachievements.org/Badge/132696.png)|**Evil On Queen Street**<br>_Stop the invasion by defeating Malvese in Scenario 3_|
@@ -525,6 +506,8 @@ WIP
 |![](https://media.retroachievements.org/Badge/133143.png)|**Turn To Stone**<br>_Slay all the monsters in Scenario 13_|![](https://media.retroachievements.org/Badge/133152.png)|**One Night In The City**<br>_Stop the city invasion in Scenario 14_|![](https://media.retroachievements.org/Badge/133155.png)|**Dream Evil**<br>_Fight back the Great Dragon by any means in Scenario 15_|
 |![](https://media.retroachievements.org/Badge/133159.png)|**Killing The Dragon**<br>_Finish off the Great Dragon in Scenario 16_|![](https://media.retroachievements.org/Badge/133165.png)|**Discovery**<br>_Crush the monster force to reach Seneferia in Scenario 17_|![](https://media.retroachievements.org/Badge/133168.png)|**Stargazer**<br>_Overcome the challenge of Naxos in Scenario 18_|
 |![](https://media.retroachievements.org/Badge/133170.png)|**Turn Up The Night**<br>_As with Naxos, clear Mortimus out of the way in Scenario 19_|![](https://media.retroachievements.org/Badge/133172.png)|**Heaven And Hell**<br>_Bring Light and Justice to the evil Magic Knight Ganelon in Scenario 20_|
+
+</details>
 
 ## Commander Recuitment & Item Acquisition
 - No difference from story progression milestone. You'll gain all the allies and items eventually when playing the story normally.
