@@ -209,7 +209,7 @@ Yes, backspin will cause wind to have a great effect on your ball.  However, it 
 
 Stamina can be frustrating if you're not able to consistently hit excellent shots or are running extremely aggressive items (Heavy Clubs/Heavy Shoes, Normal Clubs LVL10).  If you're able to string together multiple excellent shots, up to 4x the normal amount of stamina from a single excellent shot.  If your stamina drops below 100% (visible in the pause menu), you'll start to lose distance.  Use power shots responsibly, and consider using stamina increasing items if you're struggling.
 
-## Wakawasu GCC
+## Wakawasu GCC <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457280.png">
 
 The easiest course in the game, you'll spend a lot of time her leveling accessories, clubs, and balls here if you're going for mastery.
 
@@ -239,7 +239,7 @@ This is a tricky par 5 that you're going to want to play safe until you have a l
 
 The general strategy once you have the power is to aim over the trees to the fairway near the clearing, and then just aim at the green and over hit to avoid the water.
 
-## Resort Links
+## Resort Links <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457281.png">
 
 A tropical resort with a golf course on islands.  A lot of low hanging palm trees can get in the way and there's always the risk of getting an OB with the vast amounts of water around the course.
 
@@ -283,7 +283,7 @@ If you're low on distance, stay right on the fairway or you risk an unplayable s
 
 Do not try to land on the islands.  It's just not a good idea.  If you have the power to clear it, then just do that.  If you don't, play it short.
 
-## Canyon Valley
+## Canyon Valley <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457282.png">
 
 A fairly simple course with a few very difficult holes sprinkled into the mix.  Play consistent and careful, or else this course will make you pay.
 
@@ -335,7 +335,7 @@ That giant tree sure does look scary, right?  It's not, especially with high dis
 
 A really long par 5 for this course.  A low-end power character will have to two shot to get before the second bunker and then just take the green-in-regulation.  If your power is high enough, you can kind of ignore both bunkers by shooting past the first one onto the flat spot of the fairway, and then just launching a wood or iron at the hole, depending on your distance.
 
-## Blue Olympus
+## Blue Olympus <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457283.png">
 
 This course has lots of slopes and some fairly dangerous winds.  At times, you won't be able to aim for flat spots on the fairways, so you'll have to get used to how the slope affects your ball to really excel at this course.  There are some very dangerous holes, but also some very good opportunities to grab birdies and even eagles.
 
@@ -405,7 +405,7 @@ This is a very simple hole, but it needs to be mentioned how dangerous the front
 
 It's not worth going past the river, just stick to the left side of the fairway and get the chip to green.  If you really want to go past the river, it does make the second chip easier, but you need a 300+ drive to consistently get past that bunker.
 
-## Royal Classic
+## Royal Classic <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457284.png">
 
 An absolutely brutal course full of difficult holes and treacherous high winds.  This is the point where pretty much every hole has something to it, but if you've gotten this far in the game, you can probably handle a lot of the tricks it's ready to throw at you.  If you have the Windproof Ball, this is the course to use it on.
 
@@ -443,7 +443,7 @@ After a bit of a break with some rather easy layouts (with diabolical greens...)
 
 Just mentioning this one because of how short it is.  If you're running a high distance character, you can straight up drive this green.  Just be careful of the hill on the right side of the fairway near the green.
 
-## The National
+## The National <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457285.png">
 
 The final challenge of the game.  While the wind isn't nearly as bad as the Royal Classic, it has some diabolical and tricky holes that don't always have easy solutions like in past courses.  Playing safe and consistently and then taking birdies and eagles when they come is the way to go.
 
@@ -621,11 +621,15 @@ In Dolphin, this is as simple as turning off the memory card when going into tha
 
 In order to master Swingerz Golf, you're going to have to obtain and master a ton of items.  If you know what you're doing, some of these aren't that bad.  But if you don't know what the game wants, it can sometimes take days or grinding for a single item.  Some items, even to this day, do not have the exact level up methods known.  The main reason this guide was written was in order to address the fact that most of these items upgrade information was either lost or never unearthed in the first place.  So, let's get started.
 
-In general, clubs that need drives can be upgraded extremely fast on Mission J-8, meanwhile the HIO missions can be used for clubsets that need iron shots.  If there's a specific condition that can be shortcut in some way using missions on clubsets, balls, or accessories, I'll try to note it.  If you struggle with excellent shots, you can use different missions that let you drive, or choose courses and hit out of bounds to substitute for drives.  Basically, when I say mission J-8, it's mostly because it's a really easy way to do a lot of drives fast.
+In order to level up items you need to complete specific *hidden* tasks.  A lot of these tasks are general enough that you'd complete them during normal gameplay.  Others... not so much.  An item has to be equipped in order for it to gain experience toward a level up.  The game will save progress even if you do not "visibly" level up the item.  It's keeping track of everything under the hood. For example, the Ice Clubs require 20 Great or Excellent shots with the irons or wedges to level up.  It has five levels.  If you do 19 Great or Excellent shots and then swap it out, the next time you use them and fulfill the requirement, it'll gain a level because you hit 20.
 
-A quick rundown of how this works.  Items have multiple levels, and each level takes so many of a specific action to obtain it.  For example, the Ice Clubs require 20 Great or Excellent shots with the irons or wedges to level up.  It can be leveled up five times, meaning in total you need 100 shots fulfilling the requirements.  Some items do not use shots, but instead use holeouts as their requirement, but the same rule applies except to the holeout requirement.  As an extra note - on a few clubs, such as the Normal Clubs, Poor/Bad shots will provide *some* experience, but it's a fractional amount that I couldn't track down the exact memory address.  Only the lowest possible shot that gives a full chunk of experience is listed.
+Most items are looking for specific shots, but a few do use holeouts as their requirement, but the same continuation rules applies to the holeout requirements.
+
+One way to "power level" items is to find a "Mission" mode hole that fulfills the requirements.  You need to do a lot of drives?  J-8 gives you 20 drives for free.  Desperate need a Par 5 or Hole 18?  B-10 gives you free access to a Hole 18 and a Par 5 without needing to play through a whole course.  There are so many items that shortcuts like this will be necessary if you want to master this game in any reasonable amount of time.  If you're just looking for the beat and want to upgrade items, feel free to look through here and find some that appeal to you.
 
 Currently, unlock requirements are only listed for hidden items, but I'll probably add the unlock requirements to every item at a later date.
+
+*As an extra note - on a few clubs, such as the Normal Clubs, Poor/Bad shots will provide *some* experience, but it's a fractional amount that I couldn't track down the exact memory address.  Only the lowest possible shot that gives a full chunk of experience is listed.*
 
 ## Clubsets
 
@@ -916,7 +920,6 @@ _Fully Upgrade the Precision Ball with Any Golfer_
 
 Precision Ball has one requirement.  You must hit the ball with a Wood with a Good, Great, or Excellent shot.  Fulfill this requirement 35 times in order to level up the ball.
 
-
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457785.png">
 
 <big><pre>
@@ -1051,16 +1054,16 @@ _Fully Upgrade the Neutral Ball with Any Golfer_
 The Neutral Ball has a single condition - the shot must be hit with no spin or curve.  35 shots of any quality fulfilling this condition will level up the ball.
 
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457798.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457799.png">
 
 <big><pre>
 [Thunder Ball (2)](https://retroachievements.org/achievement/404468)
 _Fully Upgrade the Thunder Ball with Any Golfer_
 </pre></big>
 
+The Thunder Ball has 4 separate conditions.  The season must be summer.  The shot itself must be coming from a fairway.  The shot must have backspin.  The shot must have come from an iron or a wedge.  20 shots fulfilling these condition will level up the clubs.
 
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457799.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457800.png">
 
 <big><pre>
 [Low Ball (2)](https://retroachievements.org/achievement/404469)
@@ -1069,3 +1072,181 @@ _Fully Upgrade the Low Ball with Any Golfer_
 
 The Low Ball has a single condition - the shot must be hit with topspin.  35 shots of any quality fulfilling this condition will level up the ball.
 
+## Accessories
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457813.png">
+
+<big><pre>
+[Sand Charm (2)](https://retroachievements.org/achievement/404482)
+_Fully Upgrade the Sand Charm with Any Golfer_
+</pre></big>
+
+The Sand Charm has a single condition to fulfill.  The shot must come from a bunker.  Fulfill this requirement 20 times in order to level up the accessory.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457814.png">
+
+<big><pre>
+[Power Glove (2)](https://retroachievements.org/achievement/404483)
+_Fully Upgrade the Power Glove with Any Golfer_
+</pre></big>
+
+I love the Power Glove.  It's so bad.  But not in this game, it's a great low-cost item to throw on when you're limited on points.  It has a single condition that is easy to fulfill - just hit power shots of any quality.  Just 15 of those will level it up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457815.png">
+
+<big><pre>
+[Rain Pendant (2)](https://retroachievements.org/achievement/404484)
+_Fully Upgrade the Rain Pendant with Any Golfer_
+</pre></big>
+
+The Rain Pendant has a single condition.  Hole out in the rain with any score.  Every 5 rain holes will level it up.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457816.png">
+
+<big><pre>
+[Wilson Relax Shoes (2)](https://retroachievements.org/achievement/404485)
+_Fully Upgrade the Wilson Relax Shoes with Any Golfer_
+</pre></big>
+
+As far as I can tell, the Wilson Relax Shoes have no special conditions.  30 shots of Great or Excellent quality will level them up.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457817.png">
+
+<big><pre>
+[Drive Killer (2)](https://retroachievements.org/achievement/404486)
+_Fully Upgrade the Drive Killer with Any Golfer_
+</pre></big>
+
+Drive Killer is one of the best items in the game when leveled up, albeit they only affect the first shot of a Par 5 hole.  They boost your distance massively, and their requirement makes sense.  On a Par 5 drive, simply hit the ball more than 200 yards onto the fairway.  If the ball goes onto the rough or out of bounds, it will not count.  Do this 10 times to level up the club.
+
+Going to Mission B-10 will give you a repeatable Par 5 hole to level this up quickly.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457818.png">
+
+<big><pre>
+[Sun Charm (2)](https://retroachievements.org/achievement/404487)
+_Fully Upgrade the Sun Charm with Any Golfer_
+</pre></big>
+
+The Sun Charm has a rather interesting single condition.  It wants you to hole out in the rain with any score.  Every 5 rain holes will level it up.  Since you have two inventory slots, I highly recommend leveling up the Rain Pendant first and then equip the Sun Charm into another slot alongside it to make leveling it up faster.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457819.png">
+
+<big><pre>
+[Light Shoes (2)](https://retroachievements.org/achievement/404488)
+_Fully Upgrade the Light Shoes with Any Golfer_
+</pre></big>
+
+The Light Shoes have a single condition.  They require you to holeout with Birdie or better.  Do this 26 times in order to level them up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457820.png">
+
+<big><pre>
+[Wilson Recovery Glove (2)](https://retroachievements.org/achievement/404489)
+_Fully Upgrade the Wilson Recovery Glove with Any Golfer_
+</pre></big>
+
+Despite being a end-game item that costs a ton of points, the level condition is very simple.  Just hit shots of any quality from rough and bunkers.  Do this 20 times and you'll level it up.  There are some missions where you can do around one level a minute and have this done in no time.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457821.png">
+
+<big><pre>
+[Power Glove Mk. II (2)](https://retroachievements.org/achievement/404490)
+_Fully Upgrade the Power Glove Mk. II with Any Golfer_
+</pre></big>
+
+Power Glove Mk. II has two conditions.  You have to be doing a power shot, and your power meter has to be over 90%.  Reach those two conditions and make 22 shots of Good, Great, or Excellent quality and it will level up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457822.png">
+
+<big><pre>
+[Recovery Shoes (2)](https://retroachievements.org/achievement/404491)
+_Fully Upgrade the Recovery Shoes with Any Golfer_
+</pre></big>
+
+The Recovery Shoes have one condition - to be hitting from the rough or sand.  Do this with 30 shots of any quality and you'll level up this item.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457823.png">
+
+<big><pre>
+[Heavy Shoes (2)](https://retroachievements.org/achievement/404492)
+_Fully Upgrade the Heavy Shoes with Any Golfer_
+</pre></big>
+
+The Heavy Shoes have one condition to fulfill - you must be doing a power shot.  30 power shots of any quality will level up this item.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457824.png">
+
+<big><pre>
+[Fade Necklace (2)](https://retroachievements.org/achievement/404493)
+_Fully Upgrade the Fade Necklace with Any Golfer_
+</pre></big>
+
+The Fade Necklace has one condition to fulfill - you must be applying fade (dpad left spin) to the ball when shooting.  40 fade shots of any quality will level up this item.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457825.png">
+
+<big><pre>
+[Straight Necklace (2)](https://retroachievements.org/achievement/404494)
+_Fully Upgrade the Straight Necklace with Any Golfer_
+</pre></big>
+
+The Straight Necklace has no particular requirements outside of shot quality.  In order to level up the Straight Necklace, you need to hit 75 Excellent shots.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457826.png">
+
+<big><pre>
+[Draw Necklace (2)](https://retroachievements.org/achievement/404495)
+_Fully Upgrade the Draw Necklace with Any Golfer_
+</pre></big>
+
+The Draw Necklace has one condition to fulfill - you must be applying draw (dpad right spin) to the ball when shooting.  40 draw shots of any quality will level up this item.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457827.png">
+
+<big><pre>
+[Aurora Ring (2)](https://retroachievements.org/achievement/404496)
+_Fully Upgrade the Aurora Ring with Any Golfer_
+</pre></big>
+
+This is one of the "Time of Day" boosters as I call them.  The descriptions for these items are all over the place, but this one is essentially the "morning" item.  It gives a massive boost to stats on holes 1 - 3.  Any time you get a birdie on any course on the first three holes will count for this.  After 20 birdies on holes 1 - 3, you'll gain one level on the item.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457828.png">
+
+<big><pre>
+[Daylight Necklace (2)](https://retroachievements.org/achievement/404497)
+_Fully Upgrade the Daylight Necklace with Any Golfer_
+</pre></big>
+
+Another "Time of Day" item with another incorrect description.  This one *says* it's for the early holes, but really the daylight is referring to high noon.  It gives a massive boost to stats on holes 8 - 11.  Any time you get a birdie on any of these holes, it counts toward leveling it up.  After 20 birdies on holes 8 - 11, you'll gain one level on the item.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457829.png">
+
+<big><pre>
+[Twilight Pendant (2)](https://retroachievements.org/achievement/4045498)
+_Fully Upgrade the Twilight Pendant with Any Golfer_
+</pre></big>
+
+The last "Time of Day" item.  For a change of pace, the actual item description is correct!  It gives a massive boost to stats on holes 16 - 18  Any time you get a birdie on any of these holes, it counts toward leveling it up.  After 20 birdies on holes 16 - 18, you'll gain one level on the item.
+
+It can be really annoying to have to play 15 holes just to get a chance at 3 birdies, so there's a shortcut I saw from japanese players.  Missions B-10 and C-10 will count toward the Twilight Pendant's level up.  While playing the same hole 120 times may sound a bit annoying, it's way better than having to play 15 useless holes to get 3 chances at a birdie.  Of course, this advice only applies if you've finished all other Tour/Survival content and just want to get this one done fast.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457830.png">
+
+<big><pre>
+[No-Shake (2)](https://retroachievements.org/achievement/404499)
+_Fully Upgrade the No-Shake with Any Golfer_
+</pre></big>
+
+The No-Shake has one special condition you need to fulfill.  Your shot has to land on the fairway or green.  43 Excellent shots that fulfill this condition will level it up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457831.png">
+
+<big><pre>
+[Power Glove Mk. III (2)](https://retroachievements.org/achievement/404500)
+_Fully Upgrade the Power Glove Mk. III with Any Golfer_
+</pre></big>
+
+Power Glove Mk. III has two conditions.  You have to be doing a power shot, and your power meter has to be over 90%.  Reach those two conditions and make 25 shots of Good, Great, or Excellent quality and it will level up.
