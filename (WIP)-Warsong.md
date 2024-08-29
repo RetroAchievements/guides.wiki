@@ -180,6 +180,13 @@ WIP
 
 ## Scenario 7
 
+<image align="left" src="https://media.retroachievements.org/Badge/133005.png />
+
+<big><pre>
+**Tenacious Rival** (⚠️ Special Mention!)
+In one session and without Interruption, encounter and defeat Lance in Scenarios 7, 8, and 9
+</pre></big>
+
 <image align="left" src="https://media.retroachievements.org/Badge/132774.png" />
 
 <big><pre>
