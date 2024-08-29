@@ -17,11 +17,6 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |:--|:--|:--|
 |\~Hack~ Final Fantasy IV: Ultima|[Heavy WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Final-Fantasy-IV:-Ultima-(SNES))|[1072](https://retroachievements.org/game/1072)
 
-### GameCube
-|Game|Guide/Status|RA Page|
-|:--|:--|:--|
-
-
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
@@ -50,6 +45,12 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Incredible Hulk, The: Ultimate Destruction|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-The-Incredible-Hulk:-Ultimate-Destruction)|[19198](https://retroachievements.org/game/19198)
 |Resident Evil Outbreak|[WIP]((WIP)-Resident-Evil-Outbreak-(PS2))|[5761](https://retroachievements.org/game/5761)
 
+## Sega
+
+### Genesis/Mega Drive
+|Game|Guide/Status|RA Page|
+|:--|:--|:--|
+|Warsong|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Warsong)|[2157](https://retroachievements.org/game/2157)
 ## Other
 
 ### Arcade
