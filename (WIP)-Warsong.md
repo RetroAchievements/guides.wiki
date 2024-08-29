@@ -118,6 +118,106 @@ Allow Thorne to reach level 5 in Scenario 3
 
 WIP
 
+## Scenario 4
+
+<image align="left" src="https://media.retroachievements.org/Badge/132709.png" />
+
+<big><pre>
+**Evilution** <sub>_(Progression)_</sub>
+Survive the slimy monsters of the forest in Scenario 4
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/132711.png" />
+
+<big><pre>
+**Holy Diver** <sub>(Challenge)</sub>
+See to it at least one Great Slime is destroyed by combat in Scenario 4
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 5
+
+<image align="left" src="https://media.retroachievements.org/Badge/132756.png" />
+
+<big><pre>
+**Institutional Man** <sub>_(Progression)_</sub>
+Outmaneuver the enemy commander Lance and make him flee in Scenario 5
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/132717.png" />
+
+<big><pre>
+**Here's To You** <sub>(Challenge)</sub>
+Attack and destroy the 3rd Commander with Baldarov before Lance gives him orders in Scenario 5
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 6
+
+<image align="left" src="https://media.retroachievements.org/Badge/132766.png" />
+
+<big><pre>
+**Faces In The Window** <sub>_(Progression)_</sub>
+Arrive back home, storm the castle, and take it from Geryon in Scenario 6
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/132765.png" />
+
+<big><pre>
+**Shame On The Night** <sub>(Challenge)</sub>
+Eliminate every enemy group of soldiers before their respective commanders fall in Scenario 6
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 7
+
+<image align="left" src="https://media.retroachievements.org/Badge/132774.png" />
+
+<big><pre>
+**Born On The Sun** <sub>_(Progression)_</sub>
+Slay Momus before Bayard in Anzel burns out in Scenario 7
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/132772.png" />
+
+<big><pre>
+**Rainbow In The Dark** <sub>(Challenge)</sub>
+Repel the siege of Anzel by defeating Momus before Bayard loses all his soldiers in Scenario 7
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 8
+
+<image align="left" src="https://media.retroachievements.org/Badge/132807.png" />
+
+<big><pre>
+**All The Fools Sailed Away** <sub>_(Progression)_</sub>
+Stop the enemy from escaping by bringing down the Chief Commander in Scenario 8
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/132805.png" />
+
+<big><pre>
+**Sunset Superman** <sub>(Challenge)</sub>
+Only bring Garett, Bayard and one other commander of your choosing to complete Scenario 8
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
 
 |Image|Description|Strategy|
 |-----|-----------|--------|
