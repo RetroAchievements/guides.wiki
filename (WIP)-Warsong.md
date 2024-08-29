@@ -58,6 +58,67 @@ I recommend 2 playthroughs:
 
 Below are the stage-by-stage walkthrough for each of the challenges.
 
+## Scenario 1
+
+<image align="left" src="https://media.retroachievements.org/Badge/132689.png" />
+
+<big><pre>
+**Before The Fall** <sub>_(Progression)_</sub>
+Escape Castle Baltia in Scenario 1
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/132688.png" />
+
+<big><pre>
+**Lord Of The Last Day** <sub>(Challenge)</sub>
+Repel all invaders attacking Castle Baltia in Scenario 1
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 2
+
+<image align="left" src="https://media.retroachievements.org/Badge/132692.png" />
+
+<big><pre>
+**Strange Highways** <sub>_(Progression)_</sub>
+Escort Mina safely to Sulras or wipe out the enemy force in Scenario 2
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/132693.png" />
+
+<big><pre>
+**Between Two Hearts** <sub>(Challenge)</sub>
+Protect Mina from engaging in direct combat in Scenario 2
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 3
+
+<image align="left" src="https://media.retroachievements.org/Badge/132696.png" />
+
+<big><pre>
+**Evil On Queen Street** <sub>_(Progression)_</sub>
+Stop the invasion by defeating Malvese in Scenario 3
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/132694.png" />
+
+<big><pre>
+**Blood From A Stone** <sub>(Challenge)</sub>
+Allow Thorne to reach level 5 in Scenario 3
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+
 |Image|Description|Strategy|
 |-----|-----------|--------|
 |![](https://media.retroachievements.org/Badge/132688.png)|**Lord Of The Last Day**<br>_Repel all invaders attacking Castle Baltia in Scenario 1_|WIP|
