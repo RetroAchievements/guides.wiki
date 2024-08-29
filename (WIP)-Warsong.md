@@ -299,6 +299,86 @@ Overthrow Emperor Pythion without killing his Chief Commander in Scenario 12
 
 WIP
 
+## Scenario 13
+
+<image align="left" src="https://media.retroachievements.org/Badge/133143.png" />
+
+<big><pre>
+**Turn To Stone** <sub>_(Progression)_</sub>
+Slay all the monsters in Scenario 13
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/133144.png" />
+
+<big><pre>
+**As Long As It's Not About Love** <sub>(Challenge)</sub>
+Bring only Mina and Sabra with Garett, rescue Lance, and win together in Scenario 13
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 14
+
+<image align="left" src="https://media.retroachievements.org/Badge/133152.png" />
+
+<big><pre>
+**One Night In The City** <sub>_(Progression)_</sub>
+Stop the city invasion in Scenario 14
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/133151.png" />
+
+<big><pre>
+**Lock Up The Wolves** <sub>(Challenge)</sub>
+Protect all Citizens from any attack using only Thorne, Garett, and two other commanders in Scenario 14
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 15
+
+<image align="left" src="https://media.retroachievements.org/Badge/133155.png" />
+
+<big><pre>
+**Dream Evil** <sub>_(Progression)_</sub>
+Fight back the Great Dragon by any means in Scenario 15
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/133153.png" />
+
+<big><pre>
+**Fever Dreams** <sub>(Challenge)</sub>
+Disregard the Priest and take out the Dragon with your own power in Scenario 15
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 16
+
+<image align="left" src="https://media.retroachievements.org/Badge/133159.png" />
+
+<big><pre>
+**Killing The Dragon** <sub>_(Progression)_</sub>
+Finish off the Great Dragon in Scenario 16
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/133160.png" />
+
+<big><pre>
+**Magica** <sub>(Challenge)</sub>
+Pick up the Dragon Slayer with Calais before Turn 12 in Scenario 16
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
 
 |Image|Description|Strategy|
 |-----|-----------|--------|
