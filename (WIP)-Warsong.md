@@ -219,6 +219,87 @@ Only bring Garett, Bayard and one other commander of your choosing to complete S
 WIP
 
 
+## Scenario 9
+
+<image align="left" src="https://media.retroachievements.org/Badge/132816.png" />
+
+<big><pre>
+**Like The Beat Of A Heart** <sub>_(Progression)_</sub>
+Escape to the north or wipe out all other forces in Scenario 9
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/132817.png" />
+
+<big><pre>
+**Hunter Of The Heart** <sub>(Challenge)</sub>
+On offense, land over 50 hits with Tiberion riding a Crocodile or Serpent during Scenario 9 (in the same session)
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 10
+
+<image align="left" src="https://media.retroachievements.org/Badge/133102.png" />
+
+<big><pre>
+**Push** <sub>_(Progression)_</sub>
+Eliminate the Chief Commander at the fortress of Valk in Scenario 10
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/133103.png" />
+
+<big><pre>
+**Double Monday** <sub>(Challenge)</sub>
+Defeat the High Priest the before slaying either of the two Serpent Knights in Scenario 10
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 11
+
+<image align="left" src="https://media.retroachievements.org/Badge/133137.png" />
+
+<big><pre>
+**The Last In Line** <sub>_(Progression)_</sub>
+Clear Dalsis by escaping through the center in Scenario 11
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/133117.png" />
+
+<big><pre>
+**Caught In The Middle** <sub>(Challenge)</sub>
+Bring only Garett, Carleon, and two other commanders of your choosing and clear Scenario 11
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 12
+
+<image align="left" src="https://media.retroachievements.org/Badge/133141.png" />
+
+<big><pre>
+**Losing My Insanity** <sub>_(Progression)_</sub>
+End Emperor Pythion at the top of the Twin Castles in Scenario 12
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/133138.png" />
+
+<big><pre>
+**Stay Out Of My Mind** <sub>(Challenge)</sub>
+Overthrow Emperor Pythion without killing his Chief Commander in Scenario 12
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+
 |Image|Description|Strategy|
 |-----|-----------|--------|
 |![](https://media.retroachievements.org/Badge/132688.png)|**Lord Of The Last Day**<br>_Repel all invaders attacking Castle Baltia in Scenario 1_|WIP|
