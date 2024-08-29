@@ -43,14 +43,6 @@ List of platforms with guides:
 * [Nintendo 64](Nintendo-64)
 * [GameCube](GameCube)
 * [Nintendo DS](Nintendo-DS)
-* [Pokémon Mini](Pokemon-Mini)
-
-### Sega
-* [Master System](Master-System)
-* [Game Gear](Game-Gear)
-* [Genesis/Mega Drive](Mega-Drive)
-* [Sega CD](Sega-CD)
-* [Saturn](Saturn)
 
 ### Atari
 * [Atari 2600](Atari-2600)
@@ -61,12 +53,18 @@ List of platforms with guides:
 * [PlayStation 2](PlayStation-2)
 * [PlayStation Portable](PlayStation-Portable)
 
+### Sega
+* [Master System](Master-System)
+* [Game Gear](Game-Gear)
+* [Genesis/Mega Drive](Mega-Drive)
+* [Sega CD](Sega-CD)
+* [Saturn](Saturn)
+
 ### NEC
 * [PC Engine/TurboGrafx-16](PC-Engine)
 
 ### Other
 * [Arcade](Arcade)
-* [Arduboy](Arduboy)
 * [MSX](MSX)
 * [Watara Supervision](Watara-Supervision)
 * [Misc. Pages](Misc.-Pages)
