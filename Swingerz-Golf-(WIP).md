@@ -60,32 +60,36 @@ There is another stat that isn't directly mentioned but can be affected by acces
 
 ## Character Summaries
 
-### Yoshiki <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457287.png">
+### Yoshiki <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457287.png">
 *  **Power** - Average
 *  **Control** - Slightly Below Average
 *  **Impact** - Great
 *  **Spin** - Average
 *  **Item Points** - 46
 *  **Shot Type** - Straight
-*  **Shot Height ** - Mid
+*  **Shot Height** - Mid
 
 Yoshiki is a good starter character with decent driving distance.  He lacks the massive power of some unlockable characters, but has enough points to run good accessories.  My recommended starter as long as you can consistently hit Great Shots.
 
-### Miho <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457288.png">
+### Miho <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457288.png">
 *  **Power** - Bad
 *  **Control** - Great
 *  **Impact** - Great
 *  **Spin** - Bad
 *  **Item Points** - 52
+*  **Shot Type** - Straight
+*  **Shot Height** - Mid
 
 Miho is your answer if you're struggling to adapt to the shot controls in this game.  She has little randomness to her shots and a huge range to hit workable shots.  Unfortunately, it comes at the cost of distance.  She's absolutely unusable on late game courses, and struggles to green-in-two on Par 5s unless you have maxed out power accessories.  Use her at the start if you're struggling, but by the time you reach Stage 3 of Tour Mode, it is recommended that you swap to a mid-game character.
 
-### Sonny <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457289.png">
+### Sonny <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457289.png">
 *  **Power** - Above Average
 *  **Control** - Bad
 *  **Impact** - Average
 *  **Spin** - Awful
 *  **Item Points** - 40
+*  **Shot Type** - Straight
+*  **Shot Height** - Mid
 
 Sonny is the early game "power" character.  The only problem is that his power isn't that great and the stat sacrifices elsewhere are massive.  The only saving grace is that his impact is pretty good, meaning your shots do have some leeway.
 
@@ -95,64 +99,78 @@ Sonny is the early game "power" character.  The only problem is that his power i
 *  **Impact** - Great
 *  **Spin** - Great
 *  **Item Points** - 46
+*  **Shot Type** - Draw
+*  **Shot Height** - Mid
 
-Carlos is pretty good as an upgrade to Miho.  Sacrifices her incredibly high control for a little bit of distance and great spin, but still possesses her massive impact to make shooting easier.  Because he unlocks so early, you can definitely transition over to him before unlocking later characters that are more powerful.
+Carlos is pretty good as an upgrade to Miho.  Sacrifices her incredibly high control for a little bit of distance and great spin, but still possesses her massive impact to make shooting easier.  Because he unlocks so early, you can definitely transition over to him before unlocking later characters that are more powerful.  Be careful though, he's the first character you unlock with a draw shot type.
 
-### Lorraine <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457291.png">
+### Lorraine <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457291.png">
 *  **Power** - Below Average
 *  **Control** - Above Average
 *  **Impact** - Great
 *  **Spin** - Average
 *  **Item Points** - 48
+*  **Shot Type** - Fade
+*  **Shot Height** - Mid
 
-Another potential Miho replacement.  Same stat archtype as Miho, with a little bit more power in exchange for losing some item points.  A potential downside on harder courses is that her in-game bio mentions that doing bad shots will lower her stats on recovery shots. However, in practice?  I didn't really notice anything.
+Another potential Miho replacement.  Same stat archtype as Miho, with a little bit more power in exchange for losing some item points.  A potential downside on harder courses is that her in-game bio mentions that doing bad shots will lower her stats on recovery shots. However, in practice?  I didn't really notice anything.  Be careful, she's the first character you unlock with a fade shot type.
 
-### Lisa <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457292.png">
+### Lisa <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457292.png">
 *  **Power** - Average
 *  **Control** - Great
 *  **Impact** - Average
 *  **Spin** - Fantastic
 *  **Item Points** - 40
+*  **Shot Type** - Straight
+*  **Shot Height** - Mid
 
-Lisa is by and large the character that I beat the game with.  Her high control alongside every stat being at least average means that you're never completely wanting.  She also hits her shots straight - meaning you don't have to worry about draw or fade unless you add the spin yourself.  This makes her adaptable for any course type.  Her low accessory points can make things difficult, but you're not having to waste points on a straight necklace to fix a draw/fade and can more or less pump her full of power while still having decent stats elsewhere.
+Lisa is by and large the character that I beat the game with.  Her high control alongside every stat being at least average means that you're never completely wanting.  She also hits her shots straight - meaning you don't have to worry about draw or fade unless you add the spin yourself.  This makes her adaptable for any course type.  Her low accessory points can make things difficult, but you're not having to waste points on a straight necklace to fix a draw/fade and her shot typing works pretty well on just about every course.
 
-She's also one of the better women characters in this game, which is important as there are some women only events that you need to clear and you won't have access to Sandy until the very end of Tour Mode after all of those have been cleared.  I highly recommend swapping to Lisa once you unlock her.
+She's also one of the better women characters for this point in the game.  This is important as there are some women only events that you need to clear and you won't have access to Sandy until the very end of Tour Mode after all of those have been cleared.  I highly recommend swapping to Lisa once you unlock her.
 
-### Kenneth <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457293.png">
+### Kenneth <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457293.png">
 *  **Power** - Average
 *  **Control** - Below Average
 *  **Impact** - Fantastic
 *  **Spin** - Below Average
 *  **Item Points** - 44
+*  **Shot Type** - Straight
+*  **Shot Height** - Low
 
 Kenneth is hard to play in this game not because of his stats (which are mediocre), but because there's an entire season of the game where he loses even more stats.  He's nearly unplayable in winter.  He's a high impact character with okay power, but at what cost?
 
-### Rosetta <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457294.png">
+### Rosetta <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457294.png">
 *  **Power** - Below Average
 *  **Control** - Great
 *  **Impact** - Great
 *  **Spin** - Above Average
 *  **Item Points** - 50
+*  **Shot Type** - Draw
+*  **Shot Height** - Mid
 
 Rosetta is a tough one to gauge.  By the time you unlock her, she is one of the better precision characters, but some of the late game courses absolutely need distance.  If you level up power accessories with her, she can be an absolute power house and she has more points than Lisa to let you use some more exotic accessory combinations.  Unfortunately, she does have a fade, which means you won't be able to just get straight shots on every course, and some courses will be harder with her.
 
-### Kanunu <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457295.png">
+### Kanunu <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457295.png">
 *  **Power** - Fantastic
 *  **Control** - Awful
 *  **Impact** - Awful
 *  **Spin** - Average
 *  **Item Points** - 38
+*  **Shot Type** - Straight
+*  **Shot Height** - Mid
 
 Need an absolute power house?  Kanunu is the answer.  Much like Kenneth, he has a weakness season (summer in this case,) but this time the upsides do outweigh the downsides - when you need to use him.  This guy will absolutely drive par 4s in one shot, making for some easy eagles.  It's possible there's a Par 5 he could drive with the right accessory combination.  He also hits straight drives.  The problem?  Control and Impact.  His shots have quite a bit of randomness, and you need to have a precision with your inputs to make sure you always hit an excellent shot.
 
 Definitely a useful character, but unlikely to be your daily driver in this game.
 
-### Parmella <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457296.png">
+### Parmella <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457296.png">
 *  **Power** - Average
 *  **Control** - Average
 *  **Impact** - Average
 *  **Spin** - Average
 *  **Item Points** - 42
+*  **Shot Type** - Straight
+*  **Shot Height** - Mid
 
 Parmella has no weakness, but she also doesn't have anything that'd make her stand out over a character that you've already got some leveled up accessories.  You can absolutely swap over to her and she'll be an excellent character with a straight shot and good overall stats.  She does unlock late into tour mode, so she might be more useful for players going for mastery than those going for a beat.
 
@@ -162,6 +180,8 @@ Parmella has no weakness, but she also doesn't have anything that'd make her sta
 *  **Impact** - Below Average
 *  **Spin** - Fantastic
 *  **Item Points** - 36
+*  **Shot Type** - Straight
+*  **Shot Height** - Low
 
 Cody is rather interesting.  Good power paired with nothing else being awful means he can do a lot.  His low trajectory shots also mean his shots are affected less by wind - albeit with the caveat that you might struggle shooting over trees.  He's a good character and instead of a weakness season, he has a bonus season.  During summer events, his power goes from above average to great.
 
@@ -171,6 +191,8 @@ Cody is rather interesting.  Good power paired with nothing else being awful mea
 *  **Impact** - Below Average
 *  **Spin** - Average
 *  **Item Points** - 38
+*  **Shot Type** - Straight
+*  **Shot Height** - High
 
 Charles is a strong character with good stats, but requires steady inputs to master.  He hits high shots, which are bad for the wind, but can be incredibly useful for taking shortcuts over trees and mountains.  It might be worth investing 3 of his item points on the sun charm in order to prevent his debuff (plays bad in rain) from coming into play.
 
@@ -180,6 +202,8 @@ Charles is a strong character with good stats, but requires steady inputs to mas
 *  **Impact** - Non-existent
 *  **Spin** - Fantastic
 *  **Item Points** - 34
+*  **Shot Type** - Fade
+*  **Shot Height** - Mid
 
 Sandy has the highest ceiling in terms of raw stats.  Her downside depends on if you can hit the c-stick up straight or not.  Her lack of accessory points is a bit annoying, and the fact she's unlocked near the very end of the game means that you won't get much out of her just beating the game.
 
@@ -189,6 +213,8 @@ Sandy has the highest ceiling in terms of raw stats.  Her downside depends on if
 *  **Impact** - Average
 *  **Spin** - Average
 *  **Item Points** - 63
+*  **Shot Type** - Straight
+*  **Shot Height** - High
 
 Essentially a blank slate.  Unlocked for clearing 40 characters in one survival run, Mack's stats don't impress.  His straight and high shot type is useful, but he needs leveled up accessories to get enough distance to use them.  If you like aliens and want to play as the alien?  Go for it, he's got enough accessory points to fix his stat deficiencies!
 
@@ -201,7 +227,7 @@ Caddies are incredibly important in this game.  Putting is hard, some holes are 
 * **Shane** - Slightly more accurate, but still bad.
 * **Kaede** - The first "good" caddie.  Gives up to 10 ball widths (half a putting square?) and two levels of power information.
 * **Frank** - Gives up to 10 ball widths (half a putting square?) and two levels of power information.  Also has really good info on how to play any hole.
-* **Robo** - If you suck at putting.  Even after mastering the game, putting is just really hard, so having Robo give you the exact answer is nice.  The big thing is that you want to get used to translating its measurements into the game.  This is where choosing meters vs feet at the beginning of the game matters.  Once you get used to Robo, you'll be a deadly sniper on the putting greens.  He malfunctions in summer, but there's a little advanced technique to fix that.  You can quit out (saving) and reload, and he'll be fixed.  There are some limitations to this technique in terms of achievements, and we'll get into it later.
+* **Robo** - If you suck at putting.  Even after mastering the game, putting is just really hard, so having Robo give you the exact answer is nice.  The big thing is that you want to get used to translating its measurements into the game.  This is where choosing meters vs feet at the beginning of the game matters.  Once you get used to Robo, you'll be a deadly sniper on the putting greens.  He malfunctions in summer, but there's a little advanced technique to fix that.  You can quit out (saving) and reload, and he'll be fixed.  Just don't do this on the Character Unlock Match Play events in Tour Mode.  The achievements for those matches currently need to be completed without returning to the main menu.
 
 # Course Guide
 
