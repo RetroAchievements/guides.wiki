@@ -9,7 +9,7 @@
 - [GameCube](GameCube)
 - [Nintendo DS](Nintendo-DS)
 - [Nintendo DSi](Nintendo-DSi) (Nothing yet!)
-- [Pokémon Mini](Pokemon-Mini)
+- [Pokémon Mini](Pokemon-Mini) (Nothing yet!)
 - [Virtual Boy](Virtual-Boy) (Nothing yet!)
 ## Atari
 - [2600](Atari-2600)
@@ -44,7 +44,7 @@
 - [Apple II](Apple-II)
 - [Arcade](Arcade)
 - [Arcadia 2001](Arcadia-2001) (Nothing yet!)
-- [Arduboy](Arduboy)
+- [Arduboy](Arduboy) (Nothing yet!)
 - [ColecoVision](ColecoVision) (Nothing yet!)
 - [Elektor TV Games Computer](Elektor-TV-Games-Computer) (Nothing yet!)
 - [Fairchild Channel F](Fairchild-Channel-F) (Nothing yet!)
