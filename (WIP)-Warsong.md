@@ -379,6 +379,85 @@ Pick up the Dragon Slayer with Calais before Turn 12 in Scenario 16
 
 WIP
 
+## Scenario 17
+
+<image align="left" src="https://media.retroachievements.org/Badge/133165.png" />
+
+<big><pre>
+**Discovery** <sub>_(Progression)_</sub>
+Crush the monster force to reach Seneferia in Scenario 17
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/133163.png" />
+
+<big><pre>
+**The Mob Rules** <sub>(Challenge)</sub>
+Pick only Calais, Sabra, Tiberon, and use them to keep Garett out of direct combat in Scenario 17
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 18
+
+<image align="left" src="https://media.retroachievements.org/Badge/133168.png" />
+
+<big><pre>
+**Stargazer** <sub>_(Progression)_</sub>
+Overcome the challenge of Naxos in Scenario 18
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/133166.png" />
+
+<big><pre>
+**Die Young** <sub>(Challenge)</sub>
+Just Lance and Garett- no one else, and no troops, to take on Naxos and win in Scenario 18
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 19
+
+<image align="left" src="https://media.retroachievements.org/Badge/133170.png" />
+
+<big><pre>
+**Turn Up The Night** <sub>_(Progression)_</sub>
+As with Naxos, clear Mortimus out of the way in Scenario 19
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/133169.png" />
+
+<big><pre>
+**I Speed At Night** <sub>(Challenge)</sub>
+With a well-positioned, leveled, and classed party, instantly crush Mortimus on Turn 1 in Scenario 19
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
+
+## Scenario 20
+
+<image align="left" src="https://media.retroachievements.org/Badge/133172.png" />
+
+<big><pre>
+**Heaven And Hell** <sub>_(Progression)_</sub>
+Bring Light and Justice to the evil Magic Knight Ganelon in Scenario 20
+</pre></big>
+
+<image align="left" src="https://media.retroachievements.org/Badge/133171.png" />
+
+<big><pre>
+**Falling Off The Edge Of The World** <sub>(Challenge)</sub>
+Show Chaos humans won't be kept down by bringing and keeping your 8 core commanders alive to the end of Scenario 20
+</pre></big>
+
+**Strategy & Tips**
+
+WIP
 
 |Image|Description|Strategy|
 |-----|-----------|--------|
