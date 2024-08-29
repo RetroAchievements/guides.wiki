@@ -220,7 +220,7 @@ Essentially a blank slate.  Unlocked for clearing 40 characters in one survival 
 
 # Caddies
 
-Caddies are incredibly important in this game.  Putting is hard, some holes are hard to play.  Good caddies will give you tips on how to play holes, and will give you *exactly* where you need to aim when putting.
+Caddies are incredibly important in this game.  Putting is hard, some holes are hard to play.  Good caddies will give you tips on how to play holes, and will give you *exactly* where you need to aim when putting.  You can pause on the first shot of a hole and ask a caddie for advice with the Z button.  Depending on the quality of caddie, they'll give you general advice on how to tackle the hole.  If you pause and ask a caddie for advice on a putt, they'll actually break down how the ball will move on the putt.  Don't be afraid to ask your caddie for help on putts - putting in this game is intentionally hard in order to give better caddies value.
 
 * **Yuka** - Usually tells you between 0 and 2.5 ball widths what the correct aim is on putting.  Not reliable, and sometimes won't give you an answer even on a straight putt.
 * **Hanako** - Same as Yuka.
@@ -327,7 +327,7 @@ Survival Mode has you going up against random golfers on random holes in a sudde
 
 As a way to cope with the random holes, you can actually change your accessories, balls and club sets at the start of every hole by pausing and hitting the A button.  This means you can grab powerful items like the Drive Killer for Par 5s, or grab your Windproof Ball when a 9m wind is about to ruin your day.  I highly recommend having powerful items at their max level before even attempting survival mode.
 
-Despite this making it easier, the difficulty still remains incredibly high.  And, unlike other modes in this game, the developers actually made good on their thread to delete the progress save as soon as you load it.  This means you can't savescum Survival Mode like you can Tour and Stroke mode. If you load in-progress save and reset, your in-progress save will be gone in Survival mode.  So without being able to save and quit, how can you defeat 100 AI in a row that are liable to just destroy you with a chip-in eagle at any moment?
+Despite this making it easier, the difficulty still remains incredibly high.  And, unlike other modes in this game, the developers actually made good on their threat to delete the progress save as soon as you load it.  This means you can't savescum Survival Mode like you can Tour and Stroke mode. If you load in-progress save and reset, your in-progress save will be gone in Survival mode.  So without being able to save and quit, how can you defeat 100 AI in a row that are liable to just destroy you with a chip-in eagle at any moment?
 
 Well, players figured out an exploit that allows you to preserve your in progress saves in Survival Mode.  One of the Japanese players on a fansite described their method for doing this and I've cleaned up a machine translation of what they said.
 
