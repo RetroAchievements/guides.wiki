@@ -93,7 +93,7 @@ Miho is your answer if you're struggling to adapt to the shot controls in this g
 
 Sonny is the early game "power" character.  The only problem is that his power isn't that great and the stat sacrifices elsewhere are massive.  The only saving grace is that his impact is pretty good, meaning your shots do have some leeway.
 
-### Carlos <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457290.png">
+### Carlos <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457290.png">
 *  **Power** - Slightly Below Average
 *  **Control** - Below Average
 *  **Impact** - Great
@@ -248,7 +248,7 @@ Yes, backspin will cause wind to have a great effect on your ball.  However, it 
 
 Stamina can be frustrating if you're not able to consistently hit excellent shots or are running extremely aggressive items (Heavy Clubs/Heavy Shoes, Normal Clubs LVL10).  If you're able to string together multiple excellent shots, up to 4x the normal amount of stamina from a single excellent shot.  If your stamina drops below 100% (visible in the pause menu), you'll start to lose distance.  Use power shots responsibly, and consider using stamina increasing items if you're struggling.
 
-## Wakawasu GCC <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457280.png">
+## Wakawasu GCC <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457280.png">
 
 The easiest course in the game, you'll spend a lot of time her leveling accessories, clubs, and balls here if you're going for mastery.
 
@@ -278,7 +278,7 @@ This is a tricky par 5 that you're going to want to play safe until you have a l
 
 The general strategy once you have the power is to aim over the trees to the fairway near the clearing, and then just aim at the green and over hit to avoid the water.
 
-## Resort Links <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457281.png">
+## Resort Links <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457281.png">
 
 A tropical resort with a golf course on islands.  A lot of low hanging palm trees can get in the way and there's always the risk of getting an OB with the vast amounts of water around the course.
 
@@ -322,7 +322,7 @@ If you're low on distance, stay right on the fairway or you risk an unplayable s
 
 Do not try to land on the islands.  It's just not a good idea.  If you have the power to clear it, then just do that.  If you don't, play it short.
 
-## Canyon Valley <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457282.png">
+## Canyon Valley <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457282.png">
 
 A fairly simple course with a few very difficult holes sprinkled into the mix.  Play consistent and careful, or else this course will make you pay.
 
@@ -374,7 +374,7 @@ That giant tree sure does look scary, right?  It's not, especially with high dis
 
 A really long par 5 for this course.  A low-end power character will have to two shot to get before the second bunker and then just take the green-in-regulation.  If your power is high enough, you can kind of ignore both bunkers by shooting past the first one onto the flat spot of the fairway, and then just launching a wood or iron at the hole, depending on your distance.
 
-## Blue Olympus <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457283.png">
+## Blue Olympus <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457283.png">
 
 This course has lots of slopes and some fairly dangerous winds.  At times, you won't be able to aim for flat spots on the fairways, so you'll have to get used to how the slope affects your ball to really excel at this course.  There are some very dangerous holes, but also some very good opportunities to grab birdies and even eagles.
 
@@ -444,7 +444,7 @@ This is a very simple hole, but it needs to be mentioned how dangerous the front
 
 It's not worth going past the river, just stick to the left side of the fairway and get the chip to green.  If you really want to go past the river, it does make the second chip easier, but you need a 300+ drive to consistently get past that bunker.
 
-## Royal Classic <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457284.png">
+## Royal Classic <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457284.png">
 
 An absolutely brutal course full of difficult holes and treacherous high winds.  This is the point where pretty much every hole has something to it, but if you've gotten this far in the game, you can probably handle a lot of the tricks it's ready to throw at you.  If you have the Windproof Ball, this is the course to use it on.
 
@@ -482,7 +482,7 @@ After a bit of a break with some rather easy layouts (with diabolical greens...)
 
 Just mentioning this one because of how short it is.  If you're running a high distance character, you can straight up drive this green.  Just be careful of the hill on the right side of the fairway near the green.
 
-## The National <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457285.png">
+## The National <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457285.png">
 
 The final challenge of the game.  While the wind isn't nearly as bad as the Royal Classic, it has some diabolical and tricky holes that don't always have easy solutions like in past courses.  Playing safe and consistently and then taking birdies and eagles when they come is the way to go.
 
@@ -574,12 +574,12 @@ The Designer Clubs are very strong clubs for how early you get them into the gam
 
 Recommended Loadout
 
-Character: Lisa (once unlocked)
-Clubset: Flight Clubs
-Ball: Fireball
-Accessory 1: Power Glove
-Accessory 2: Wilson Relax Shoes
-Caddie: Frank (if unlocked)
+* Character: Lisa (once unlocked)
+* Clubset: Flight Clubs
+* Ball: Fireball
+* Accessory 1: Power Glove
+* Accessory 2: Wilson Relax Shoes
+* Caddie: Frank (if unlocked)
 
 This loadout should give you a good basis to do things, and you'll be able to trust your caddie for putts once you understand how to translate their recommendations.  Transition to other items that you like as you go.
 
