@@ -17,7 +17,7 @@ Achievement Guide for Warsong (aka. Langrisser: The Descendants of Light) for th
 - Basically every Scenarios has a special challenge achievement, which means every Scenarios has a missable achievement.
 - I will be listing some more important ones below.
 
-|Image|Description|Remarks|
+|Badge|Description|Remarks|
 |-----|-----------|-------|
 |![](https://media.retroachievements.org/Badge/133171.png)|**Falling Off The Edge Of The World**<br>_Show Chaos humans won't be kept down by bringing and keeping your 8 core commanders alive to the end of Scenario 20_|Because of this, you **MUST** keep all your commanders alive on your first playthrough. If any of your commander has died (or turned into stone), reload a save.|
 |![](https://media.retroachievements.org/Badge/133169.png)|**I Speed At Night**<br>_With a well-positioned, leveled, and classed party, instantly crush Mortimus on Turn 1 in Scenario 19_|Because of this, you **MUST** be leveling up most of your commanders efficiently. You will need a lot of strong spell casters. More info on the [Strategy & Roadmap](#strategy--roadmap) section.|
@@ -478,7 +478,7 @@ WIP
 - Prioritize equiping `DEF` boosting items.
 - It is okay to let unimportant commanders die in this playthrough.
 
-|Image|Description|Strategy|
+|Badge|Description|Strategy|
 |-----|-----------|--------|
 |![](https://media.retroachievements.org/Badge/133175.png)|**Troopless I: Escape**<br>_In one session, clear Scenarios 1-4 without hiring any troops_|WIP|
 |![](https://media.retroachievements.org/Badge/133176.png)|**Troopless II: Avenge**<br>_In one session, clear Scenarios 5-8 without hiring any troops_|WIP|
@@ -497,7 +497,7 @@ WIP
 
 &nbsp;
 
-|Image|Description|Image|Description|Image|Description|
+|Badge|Description|Badge|Description|Badge|Description|
 |-----|-----------|-----|-----------|-----|-----------|
 |![](https://media.retroachievements.org/Badge/132689.png)|**Before The Fall**<br>_Escape Castle Baltia in Scenario 1_|![](https://media.retroachievements.org/Badge/132692.png)|**Strange Highways**<br>_Escort Mina safely to Sulras or wipe out the enemy force in Scenario 2_|![](https://media.retroachievements.org/Badge/132696.png)|**Evil On Queen Street**<br>_Stop the invasion by defeating Malvese in Scenario 3_|
 |![](https://media.retroachievements.org/Badge/132709.png)|**Evilution**<br>_Survive the slimy monsters of the forest in Scenario 4_|![](https://media.retroachievements.org/Badge/132756.png)|**Institutional Man**<br>_Outmaneuver the enemy commander Lance and make him flee in Scenario 5_|![](https://media.retroachievements.org/Badge/132766.png)|**Faces In The Window**<br>_Arrive back home, storm the castle, and take it from Geryon in Scenario 6_|
@@ -512,7 +512,7 @@ WIP
 ## Commander Recuitment & Item Acquisition
 - No difference from story progression milestone. You'll gain all the allies and items eventually when playing the story normally.
 
-|Image|Description|Image|Description|Image|Description|
+|Badge|Description|Badge|Description|Badge|Description|
 |-----|-----------|-----|-----------|-----|-----------|
 |![](https://media.retroachievements.org/Badge/132702.png)|**Remnants Of Home**<br>_Join forces with Sabra and receive the Great Sword_|![](https://media.retroachievements.org/Badge/132712.png)|**Reinforcements From Sulras**<br>_Carleon sends Thorne with Mina, and the power of the Cross_|![](https://media.retroachievements.org/Badge/132770.png)|**Legacy of Warsong Revealed**<br>_Rescue Calais and Tiberon, and aquire the magical Shield_|
 |![](https://media.retroachievements.org/Badge/133101.png)|**Royal Reaffirmation**<br>_Duke Carleon joins Prince Garett, and locates a Magic Wand_|![](https://media.retroachievements.org/Badge/133142.png)|**Cursed Blessing**<br>_Your soldier has come upon an Evil Axe when reclaiming Warsong_|![](https://media.retroachievements.org/Badge/133149.png)|**Commanding Power**<br>_Find the Amulet of Power in the town ruined by Basilisks_|
@@ -523,21 +523,21 @@ WIP
 - You'll need to level up each commanders to the highest rank at least once.
 - With the exception of `Tiberon`, everyone will need to rank up at least twice to reach the highest rank.
 
-|Image|Description|Image|Description|Remarks|
+|Badge|Description|Badge|Description|Remarks|
 |-----|-----------|-----|-----------|-------|
-|![](https://media.retroachievements.org/Badge/132691.png)|**Class Change I: Garett**<br>_Promote Garett to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132690.png)|**Class Change II: Garett**<br>_Promote Garett to a King, Magic Knight, Grand Knight, or Knight Master_|WIP|
-|![](https://media.retroachievements.org/Badge/132775.png)|**Class Change I: Calais**<br>_Promote Calais to a Wizard or Priestess_|![](https://media.retroachievements.org/Badge/132776.png)|**Class Change II: Calais**<br>_Promote Calais to an Arch Mage, Magic Knight, Saint, or High Priestess_|WIP|
-|![](https://media.retroachievements.org/Badge/132715.png)|**Class Change I: Mina**<br>_Promote Mina to a Priestess, Wizard, or Bishop_|![](https://media.retroachievements.org/Badge/132716.png)|**Class Change II: Mina**<br>_Promote Mina to a Saint, High Priestess, Arch Mage, or Magic Knight_|WIP|
-|![](https://media.retroachievements.org/Badge/132708.png)|**Class Change I: Sabra**<br>_Promote Sabra to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132707.png)|**Class Change II: Sabra**<br>_Promote Sabra to a Dragon Knight, Magic Knight, Grand Knight, or Knight Master_|WIP|
-|![](https://media.retroachievements.org/Badge/132713.png)|**Class Change I: Thorne**<br>_Promote Thorne to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132757.png)|**Class Change II: Thorne**<br>_Promote Thorne to a Magic Knight or Knight Master_|WIP|
-|![](https://media.retroachievements.org/Badge/132761.png)|**Class Change I: Bayard**<br>_Promote Bayard to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132762.png)|**Class Change II: Bayard**<br>_Promote Bayard to a Magic Knight or Knight Master_|WIP|
-|![](https://media.retroachievements.org/Badge/132763.png)|**Class Change I: Carleon**<br>_Promote Carleon to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132764.png)|**Class Change II: Carleon**<br>_Promote Carleon to a Magic Knight or Knight Master_|WIP|
+|![](https://media.retroachievements.org/Badge/132691.png)|**Class Change I: Garett**<br>_Promote Garett to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132690.png)|**Class Change II: Garett**<br>_Promote Garett to a King, Magic Knight, Grand Knight, or Knight Master_|I recommend going for `Grand Knight` in the first playthrough, and then going for `King` in the no-troop playthrough. `Grand Knight` has slightly better stats and a way better troop-bonus. `King` has access to a weak `Heal` which come in handy sometimes.|
+|![](https://media.retroachievements.org/Badge/132775.png)|**Class Change I: Calais**<br>_Promote Calais to a Wizard or Priestess_|![](https://media.retroachievements.org/Badge/132776.png)|**Class Change II: Calais**<br>_Promote Calais to an Arch Mage, Magic Knight, Saint, or High Priestess_|The `Wizard` path is better IMO. She's a good candidate to be your first `Ranger` in the no-troop playthrough.|
+|![](https://media.retroachievements.org/Badge/132715.png)|**Class Change I: Mina**<br>_Promote Mina to a Priestess, Wizard, or Bishop_|![](https://media.retroachievements.org/Badge/132716.png)|**Class Change II: Mina**<br>_Promote Mina to a Saint, High Priestess, Arch Mage, or Magic Knight_|Promote her into a `Saint`. It is the best.|
+|![](https://media.retroachievements.org/Badge/132708.png)|**Class Change I: Sabra**<br>_Promote Sabra to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132707.png)|**Class Change II: Sabra**<br>_Promote Sabra to a Dragon Knight, Magic Knight, Grand Knight, or Knight Master_|I highly recommend making her into `Dragon Knight` in the first playthrough. She being able to fly over walls make up part of the core strategy for the 1-turn-kill achievement. She's a good candidate for your first `Ranger` in the no-troop playthrough.|
+|![](https://media.retroachievements.org/Badge/132713.png)|**Class Change I: Thorne**<br>_Promote Thorne to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132757.png)|**Class Change II: Thorne**<br>_Promote Thorne to a Magic Knight or Knight Master_|He's one of your generic male `Fighters`. `Magic Knight` is the best for them IMO.|
+|![](https://media.retroachievements.org/Badge/132761.png)|**Class Change I: Bayard**<br>_Promote Bayard to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132762.png)|**Class Change II: Bayard**<br>_Promote Bayard to a Magic Knight or Knight Master_|Same as above.|
+|![](https://media.retroachievements.org/Badge/132763.png)|**Class Change I: Carleon**<br>_Promote Carleon to a Lord or Knight_|![](https://media.retroachievements.org/Badge/132764.png)|**Class Change II: Carleon**<br>_Promote Carleon to a Magic Knight or Knight Master_|Same as above.|
 
 ### Special Mentions
-|Image|Description|Remarks|
+|Badge|Description|Remarks|
 |-----|-----------|-------|
-|![](https://media.retroachievements.org/Badge/132778.png)|**Class Change III: Tiberon**<br>_Promote Tiberon to Serpent Knight or Knight Master_|WIP|
-|![](https://media.retroachievements.org/Badge/132771.png)|**Class Change III: Ranger**<br>_Promote Mina, Calais, or Sabra to a Ranger_|WIP|
+|![](https://media.retroachievements.org/Badge/132778.png)|**Class Change III: Tiberon**<br>_Promote Tiberon to Serpent Knight or Knight Master_|He's most useful when you first got him, and then he become very useless at the later part of the game. Although `Knight Master` might be more optimal, it still sucks badly. Personally I'd just make him into `Serpent Knight`, and then put him on bench once he's outlived his usefulness and let others get more share of exp.|
+|![](https://media.retroachievements.org/Badge/132771.png)|**Class Change III: Ranger**<br>_Promote Mina, Calais, or Sabra to a Ranger_|You'll be making either `Sabra` or `Calais` (or both) into a `Ranger` during the no-troop playthrough. I don't recommend getting one in the first playthrough since we will need a well-optimized team near the end.|
 
 ---
 ### Credits
