@@ -24,27 +24,39 @@ The other interesting mechanic is that there are only six full courses and a Par
 
 When you first boot up the game you're greeted with the main menu screen.  Here will be several modes.
 
-1. Tour Mode:  Play in tournaments like many other golf games, and strive to win.  Placing first unlocks new items and accessories in tournaments.  Additionally, you'll be able to unlock other golfers.  The tour is split into 6 stages and a final SP stage that has the the precious win condition.  You can literally ignore every other mode if you're just looking to beat the game.
-2. Stroke Play:  Kind of useful mode that is mostly unnecessary for beat/mastery, but can make things easier.  You can choose stroke mode to select a specific course + season.  The only time you'll absolutely need to use stroke mode is to get to the Wai Wai GC 9 hole course for the character achievements on it.
-3. Match Play:  You won't be playing this mode, but it's like the character matches in tour mode, except you can play multiplayer and set each characters loadout instead of the opponent being preset.
-4. Mini-Games:  Arguably the hardest part of the game - there's no cheese or scumming around the challenges in here.  They will be frustrating, but there are ways to mitigate the some of the luck.
-5. Training:  Extremely useful mode normally, but you don't need it for this game.  Let's you practice any hole in any season with the ability to replay any shot!  If you're having trouble on any hole, come here and iron out your issues.
-6. Data: Unfortunately, the game doesn't track a lot of the stats it uses for accessory upgrades, so data is mostly useless.
-7. Options: Let's you change audio options, and units.  If you're relying on certain caddies, it might be worth setting putting units to Meters for easier conversion.  But, be warned, one you're used to one or the other, it's extremely hard to swap.
+1. Tour Mode:  Play in tournaments against a leaderboard like in many other golf games.  Placing first unlocks new items and accessories alongside extra start points that go toward unlocking later stages in the tour.  Additionally, each stage has Match Play events that will let you face off head to head with an AI golfer with the chance to unlock them if you beat them.  Tour Mode is split into 6 stages and a final SP stage that has the achievement set's precious win condition.  You can literally ignore every other mode if you're just looking to beat the game.
+2. Stroke Play:  Let's you pick any unlocked course, in any season, with a choice of back or front tees.  Extremely useful when looking for a particular setting to level up items.  The only time you'll absolutely need to use stroke mode is to get to the Wai Wai GC 9 hole course for the character achievements on it.
+3. Match Play:  Play against a friend of CPU opponent on a single course.  Not necessary for the achievement set.
+4. Mini-Games:  Arguably the hardest part of the game - there's no cheese or scumming around the challenges in here.  Later challenges will ask you to get Hole in Ones and complete full courses with special restrictions that force you to change the way you play.
+5. Training:  Extremely useful mode normally, but you don't need it for this achievement set.  Let's you practice any hole in any season with the ability to replay any shot!  If you're having trouble on any hole, come here and *iron* out your issues.
+6. Data: Unfortunately, the game doesn't track a lot of the stats it uses for accessory upgrades, so data is mostly useless unless you're looking to relive your greatest shots.
+7. Options: Lets you change audio options, and measurement units.  If you're relying on certain caddies, it might be worth setting putting units to Meters for easier conversion.  But, be warned, once you're used to one or the other, it's extremely hard to swap.
 
 # Characters
 
-Unlike in most golf games, choosing a character is a big deal here.  Club/Ball/Accessory levels do not carry between characters, so changing characters often means losing stats.  Later characters that you unlock often have better stats, but more stringent requirements to get perfect shots, or some other caveat that balances them.  There are even characters that are bad in certain seasons!
+Characters in Swingerz Golf are incredibly different and will greatly alter your experience and swapping characters isn't that simple because  Club/Ball/Accessory levels do not carry between characters.  Often times, "upgrading" to a stronger character will leave you a bit weaker until you get some leveled up clubs and accessories on them.  It's worth it in the end to switch over to a mid-game character versus the starters, but don't be surprised if it's a bit rough.  The game does promote swapping characters though, by having some characters be stronger in certain weather, seasons, and some are actually debuffed in certain conditions.
 
 Characters have 5 stat points to keep in mind.
 
 1. **Power** - How far can you hit the ball?  This can be really, really important for your game.  Chipping with a Wedge vs a low iron is a lot easier, so having longer drives can greatly improve your score - even at the cost to other stats.
-2. **Control** - How random is your shot?  Basically, in front of your ball will be a "cone" coming out of it.  That cone is how far the ball can veer with an excellent/great shot.  Lower end shots can veer even more!  More control means less randomness on shots, which is important on some missions.
+2. **Control** - How random is your shot?  How fast is your shot bar?  Basically, in front of your ball will be a "cone" coming out of it.  That cone is how far the ball can veer with an excellent/great shot.  Lower end shots can veer even more!  More control means less randomness on shots and makes it easier to hit the right power, which is important on some missions.
 3. **Impact** - How easy is it to push the c-stick on this character?  Less impact means tighter windows for the c-stick.
 4. **Spin** - Higher spin means the ball will stick better when using backspin and roll further with topspin, curve more with left/right spin.  High enough spin stats will allow for a "Mario Golf" style super spin when using backspin, but with less control over it because it's simply based on your ball spin.  To apply spin to the ball, hold the d-pad in a direction during the shot.
 5. **Points** - How many points do you have for equipment and caddies.  The least amount of points you can use for a caddie is 5, so in reality you have to subtract 5 from a character's point total to see how much stuff they can actually equip.  More points means you can equip stronger items. No character has enough points to equip the absolute best items, so you'll always be compromising.
 
-There is another stat that isn't directly mentioned but can be affected by accessories called Stamina.  Basically, characters have a stamina meter, and doing shots use up stamina.  However, doing *excellent shots* will also recover stamina, so if you get good at hitting excellent shots, you'll be able to play more aggressive with more power shots and 
+Additionally, characters have a built-in "Shot Type" that can be altered by items, but remember, you have limited points and slots to spend on items.
+
+1. **Draw Shot**: Characters with a "right arrow" above their name have a draw shot.  This means their shot will curve right as it leaves the club before curving back around and landing roughly parallel with where it started on flat ground.  Be warned, with elevation changes, a straight shot in no wind may land left or right of where you aimed it even with a perfect shot.
+2. **Fade Shot**: Characters with a "left arrow" above their name have a fade shot.  This means their shot will curve left as it leaves the club before curving back around and landing roughly parallel with where it started on flat ground. Be warned, with elevation changes, a straight shot in no wind may land left or right of where you aimed it even with a perfect shot.
+3. **Straight Shot**: Characters with an "up arrow" above their name have a straight shot.  This shot has neither draw or nor fade, which means you don't get the advantage of being able to curve around obstacles by default.  In exchange, your shots are a lot easier to aim precisely.
+
+Shot Trajectory is listed in game on the player's shot type arrow.  There are three types.
+
+1. **Low**: Characters with a Low shot type hit the ball lower than other characters.  These shots are affected less by wind, but may have trouble clearing obstacles like trees and mountains.
+2. **Mid**: Characters with a Mid shot type hit the ball at an average height.  As expected, these shots are more affected by wind than low shots, but also are better at clearing obstacles.
+3. **High**: Characters with a High shot type hit the ball higher than other characters.  These shots are great for avoiding obstacles and taking shortcuts over trees, but are greatly affected by the wind.
+
+There is another stat that isn't directly mentioned but can be affected by accessories called Stamina.  Basically, characters have a stamina meter, and doing shots use up stamina.  However, doing *excellent shots* will also recover stamina, so if you get good at hitting excellent shots, you'll be able to play more aggressive with more power shots and a power oriented item loadout.
 
 ## Character Summaries
 
@@ -54,8 +66,10 @@ There is another stat that isn't directly mentioned but can be affected by acces
 *  **Impact** - Great
 *  **Spin** - Average
 *  **Item Points** - 46
+*  **Shot Type** - Straight
+*  **Shot Height ** - Mid
 
-Yoshiki is a good starter character with decent driving distance.  He lacks the massive power of some unlockable characters, but has enough points to run good accessories.
+Yoshiki is a good starter character with decent driving distance.  He lacks the massive power of some unlockable characters, but has enough points to run good accessories.  My recommended starter as long as you can consistently hit Great Shots.
 
 ### Miho <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457288.png">
 *  **Power** - Bad
@@ -64,8 +78,7 @@ Yoshiki is a good starter character with decent driving distance.  He lacks the 
 *  **Spin** - Bad
 *  **Item Points** - 52
 
-Miho is your answer if you're struggling to the C-stick controls with this game.  She has little randomness to her shots and a huge range to hit workable shots.  Unfortunately, it comes at the cost of distance.  She's absolutely unusable on late game courses, and struggles to green-in-two on Par 5s even with maxed out accessories.  If you're using her at the start, just be prepared to pivot to a character as you get deeper into the game.
-
+Miho is your answer if you're struggling to adapt to the shot controls in this game.  She has little randomness to her shots and a huge range to hit workable shots.  Unfortunately, it comes at the cost of distance.  She's absolutely unusable on late game courses, and struggles to green-in-two on Par 5s unless you have maxed out power accessories.  Use her at the start if you're struggling, but by the time you reach Stage 3 of Tour Mode, it is recommended that you swap to a mid-game character.
 
 ### Sonny <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457289.png">
 *  **Power** - Above Average
@@ -74,7 +87,7 @@ Miho is your answer if you're struggling to the C-stick controls with this game.
 *  **Spin** - Awful
 *  **Item Points** - 40
 
-Sonny is the early game "power" character.  The only problem is that his power isn't great and the stat sacrifices elsewhere are massive.  The only saving grace is that his impact is pretty good, meaning your shots do have some leeway.
+Sonny is the early game "power" character.  The only problem is that his power isn't that great and the stat sacrifices elsewhere are massive.  The only saving grace is that his impact is pretty good, meaning your shots do have some leeway.
 
 ### Carlos <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457290.png">
 *  **Power** - Slightly Below Average
@@ -92,7 +105,7 @@ Carlos is pretty good as an upgrade to Miho.  Sacrifices her incredibly high con
 *  **Spin** - Average
 *  **Item Points** - 48
 
-Another potential Miho replacement.  Same stat archtype as Miho, with a little bit more power in exchange for losing some item points.  A potential downside on harder courses is her "weakness" which is that doing bad shots will lower her stats.  I haven't used her much to see this in practice, but the game and various communities mention this.
+Another potential Miho replacement.  Same stat archtype as Miho, with a little bit more power in exchange for losing some item points.  A potential downside on harder courses is that her in-game bio mentions that doing bad shots will lower her stats on recovery shots. However, in practice?  I didn't really notice anything.
 
 ### Lisa <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457292.png">
 *  **Power** - Average
