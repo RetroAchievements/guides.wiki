@@ -180,7 +180,7 @@ WIP
 
 ## Scenario 7
 
-<image align="left" src="https://media.retroachievements.org/Badge/133005.png />
+<image align="left" src="https://media.retroachievements.org/Badge/133005.png" />
 
 <big><pre>
 **Tenacious Rival** (⚠️ Special Mention!)
