@@ -1,6 +1,5 @@
 # [Guides Wiki Home Page](https://github.com/RetroAchievements/guides/wiki)
 ## Nintendo
-
 - [Game Boy](Game-Boy)
 - [Game Boy Color](Game-Boy-Color)
 - [Game Boy Advance](Game-Boy-Advance)
@@ -12,8 +11,17 @@
 - [Nintendo DSi](Nintendo-DSi) (Nothing yet!)
 - [Pokémon Mini](Pokemon-Mini)
 - [Virtual Boy](Virtual-Boy) (Nothing yet!)
+## Atari
+- [2600](Atari-2600)
+- [7800](Atari-7800) (Nothing yet!)
+- [Jaguar](Atari-Jaguar)
+- [Jaguar CD](Atari-Jaguar-CD) (Nothing yet!)
+- [Lynx](Atari-Lynx) (Nothing yet!)
+## Sony
+- [PlayStation](PlayStation)
+- [PlayStation 2](PlayStation-2)
+- [PlayStation Portable](PlayStation-Portable)
 ## Sega
-
 - [SG-1000](SG-1000) (Nothing yet!)
 - [Master System](Master-System)
 - [Game Gear](Game-Gear)
@@ -22,30 +30,15 @@
 - [Sega 32X](32X) (Nothing yet!)
 - [Sega Saturn](Saturn)
 - [Sega Dreamcast](Dreamcast) (Nothing yet!)
-## Atari
-
-- [2600](Atari-2600)
-- [7800](Atari-7800) (Nothing yet!)
-- [Jaguar](Atari-Jaguar)
-- [Jaguar CD](Atari-Jaguar-CD) (Nothing yet!)
-- [Lynx](Atari-Lynx) (Nothing yet!)
-## Sony
-
-- [PlayStation](PlayStation)
-- [PlayStation 2](PlayStation-2)
-- [PlayStation Portable](PlayStation-Portable)
 ## NEC
-
 - [PC Engine/TurboGrafx-16](PC-Engine)
 - [PC Engine CD/TurboGrafx-CD](PC-Engine-CD) (Nothing yet!)
 - [PC-8000/8800](PC-88) (Nothing yet!)
 - [PC-FX](PC-FX) (Nothing yet!)
 ## SNK
-
 - [Neo Geo CD](Neo-Geo-CD) (Nothing yet!)
 - [Neo Geo Pocket](Neo-Geo-Pocket) (Nothing yet!)
 ## Other
-
 - [3DO](3DO-Interactive-Multiplayer) (Nothing yet!)
 - [Amstrad CPC](Amstrad-CPC) (Nothing yet!)
 - [Apple II](Apple-II)
