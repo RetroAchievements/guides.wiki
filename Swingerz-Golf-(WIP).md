@@ -174,7 +174,7 @@ Definitely a useful character, but unlikely to be your daily driver in this game
 
 Parmella has no weakness, but she also doesn't have anything that'd make her stand out over a character that you've already got some leveled up accessories.  You can absolutely swap over to her and she'll be an excellent character with a straight shot and good overall stats.  She does unlock late into tour mode, so she might be more useful for players going for mastery than those going for a beat.
 
-### Cody <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457297.png">
+### Cody <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457297.png">
 *  **Power** - Above Average
 *  **Control** - Average
 *  **Impact** - Below Average
@@ -185,7 +185,7 @@ Parmella has no weakness, but she also doesn't have anything that'd make her sta
 
 Cody is rather interesting.  Good power paired with nothing else being awful means he can do a lot.  His low trajectory shots also mean his shots are affected less by wind - albeit with the caveat that you might struggle shooting over trees.  He's a good character and instead of a weakness season, he has a bonus season.  During summer events, his power goes from above average to great.
 
-### Charles <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457298.png">
+### Charles <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457298.png">
 *  **Power** - Great
 *  **Control** - Average
 *  **Impact** - Below Average
@@ -196,7 +196,7 @@ Cody is rather interesting.  Good power paired with nothing else being awful mea
 
 Charles is a strong character with good stats, but requires steady inputs to master.  He hits high shots, which are bad for the wind, but can be incredibly useful for taking shortcuts over trees and mountains.  It might be worth investing 3 of his item points on the sun charm in order to prevent his debuff (plays bad in rain) from coming into play.
 
-### Sandy <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457299.png">
+### Sandy <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457299.png">
 *  **Power** - Above Average
 *  **Control** - Great
 *  **Impact** - Non-existent
@@ -207,7 +207,7 @@ Charles is a strong character with good stats, but requires steady inputs to mas
 
 Sandy has the highest ceiling in terms of raw stats.  Her downside depends on if you can hit the c-stick up straight or not.  Her lack of accessory points is a bit annoying, and the fact she's unlocked near the very end of the game means that you won't get much out of her just beating the game.
 
-### Mack <img align="left" width="175" height="175" src="https://media.retroachievements.org/Badge/457300.png">
+### Mack <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457300.png">
 *  **Power** - Average
 *  **Control** - Below Average
 *  **Impact** - Average
@@ -248,7 +248,9 @@ Yes, backspin will cause wind to have a great effect on your ball.  However, it 
 
 Stamina can be frustrating if you're not able to consistently hit excellent shots or are running extremely aggressive items (Heavy Clubs/Heavy Shoes, Normal Clubs LVL10).  If you're able to string together multiple excellent shots, up to 4x the normal amount of stamina from a single excellent shot.  If your stamina drops below 100% (visible in the pause menu), you'll start to lose distance.  Use power shots responsibly, and consider using stamina increasing items if you're struggling.
 
-## Wakawasu GCC <img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457280.png">
+## Wakawasu GCC 
+
+<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457280.png">
 
 The easiest course in the game, you'll spend a lot of time her leveling accessories, clubs, and balls here if you're going for mastery.
 
