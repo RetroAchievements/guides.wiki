@@ -229,350 +229,11 @@ Caddies are incredibly important in this game.  Putting is hard, some holes are 
 * **Frank** - Gives up to 10 ball widths (half a putting square?) and two levels of power information.  Also has really good info on how to play any hole.
 * **Robo** - If you suck at putting.  Even after mastering the game, putting is just really hard, so having Robo give you the exact answer is nice.  The big thing is that you want to get used to translating its measurements into the game.  This is where choosing meters vs feet at the beginning of the game matters.  Once you get used to Robo, you'll be a deadly sniper on the putting greens.  He malfunctions in summer, but there's a little advanced technique to fix that.  You can quit out (saving) and reload, and he'll be fixed.  Just don't do this on the Character Unlock Match Play events in Tour Mode.  The achievements for those matches currently need to be completed without returning to the main menu.
 
-# Course Guide
+# Obtaining the Beat
 
-While each course has various seasons that might *slightly* move some hazards, you can mostly treat each hole as each hole.  I will only go into details on holes that might have a certain strategy and/or problem to avoid.
+To obtain the beat, we're going to have to go through Tour Mode.  Tour Mode is comprised of 6 stages and a "final boss" stage with one course and two extra character battles for unlockables.  Each stage is comprised of 4 tournaments and 2 Match games.  If you're struggling on a particular course, note that you can save by returning to the main menu.  When you return to the mode, it'll let you continue where you left off, warning you that loading it will delete the savefile.  However, that's not true!  You can save before a particular shot by pausing and returning to the main menu, and *then* try the shot.  If you fail, you can reset the game and the save will still be there (except on survival, but we will get to that later for those attempting mastery.)
 
-## General Strategies
-
-### Stay on the Fairways
-Unlike some other golf games, the rough and bunkers can be absolutely brutal, adding difficulty to getting a good shot and tons of RNG that will ruin your shot even if you do everything perfectly.  There are accessories that can help with this, but considering you have limited slots, it's better to just keep things on the fairway when possible.  When in the rough or bunkers, overhit any hazard by whatever percentage is the worst case, unless there's an out of bounds ahead.
-
-### Aim for the flat spots!
-This game applies draw/fade if you're on a sloped surface - even if it's up or down.  Finding a flat spot on the fairway will keep your shot more consistent and make this game a lot less frustrating.
-
-### Backspin backspin backspin
-Yes, backspin will cause wind to have a great effect on your ball.  However, it helps so much on approach shots that you'll want to use backspin almost all the time.  If you have enough spin with that club to get super spin, then you can even just aim slightly long and let it roll back to the hole.  There are some cases where you won't be able to use backspin, but most of the time you'll want to use backspin to try to pin the ball right at the hole for an easy putt.
-
-### Manage your stamina
-
-Stamina can be frustrating if you're not able to consistently hit excellent shots or are running extremely aggressive items (Heavy Clubs/Heavy Shoes, Normal Clubs LVL10).  If you're able to string together multiple excellent shots, up to 4x the normal amount of stamina from a single excellent shot.  If your stamina drops below 100% (visible in the pause menu), you'll start to lose distance.  Use power shots responsibly, and consider using stamina increasing items if you're struggling.
-
-## Wakawasu GCC 
-
-<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457280.png">
-
-The easiest course in the game, you'll spend a lot of time her leveling accessories, clubs, and balls here if you're going for mastery.
-
-### Hole 4 - Par 3
-
-Because this is a short hole downhill, you might need to slightly underpower your shot here or else you'll go long of the green.  I won't mention this on other Par 3s that go downhill - this will apply to a lot of par 3s.
-
-### Hole 6 - Par 4
-
-Stay on the right side of the fairway to avoid being blocked by a tree.  If your power is high enough, the tree isn't a problem anyway.
-
-### Hole 7 - Par 4
-
-Easy strat is to just go across with a wood/iron, and then hit uphill, however, you can aim up the hill slightly if your character has a high enough distance + trajectory.  You can't go directly to the green (at least in my testing), but you can get a much easier approach shot clearing some of the trees.
-
-### Hole 9 - Par 5
-
-This is a really easy hole to eagle once you have some power, but I wanted to mention this as a candidate for a potential albatross.  I didn't level up all of my accessories, but if you mix Drive Killer with a power character?  You might be able to drive the green, or at least get very close.  You need an albatross for one of the achievements, so keep this hole in mind!
-
-### Hole 11 - Par 5
-
-This one is a bit deceiving due to the hill midway up.  Low power characters will want to stay on the left side of the fairway, where as mid/high power characters will also stay a little left, as that bunker near the hill will swallow them up!  However if you have massive power (300+), you can actually just clear the hill, bunker, and tree and get a free shot at the green.\
-
-### Hole 16 - Par 5
-
-This is a tricky par 5 that you're going to want to play safe until you have a little bit of power.  Don't bother going over that lake to get the green in two unless you're able to get to the green with at least a 3 iron (and then go up to a 2 iron and overhit lest you go into the water).
-
-The general strategy once you have the power is to aim over the trees to the fairway near the clearing, and then just aim at the green and over hit to avoid the water.
-
-## Resort Links 
-
-<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457281.png">
-
-A tropical resort with a golf course on islands.  A lot of low hanging palm trees can get in the way and there's always the risk of getting an OB with the vast amounts of water around the course.
-
-### Hole 2 - Par 5
-
-There are some islands on the left, but I generally don't find them worth it.  If you have enough power to green in two, you can do it without risking a water hazard anyway.  The RNG in this game makes landing those islands perilous even with a perfect shot.
-
-### Hole 3 - Par 4
-
-All the noisy options at the start are just distractions.  Hit straight and land before the hill for a pretty easy approach shot.  If you have enough distance, there's a crest on the hill for a second flat spot closer to the green.
-
-### Hole 8 - Par 3
-
-This massive uphill can make landing a shot hard!  If you lack distance, you'll have to aim for a fairway bounce with backspin and hole it stops before sliding off the green.
-
-### Hole 9 - Par 4
-
-Island hoping adventure!  This one isn't *too* bad.  Just play it safe and aim for the second island before the lip at the end of the fairway.  The bunker isn't a huge threat as it has hills leading up to it.  There's a nice, big clearing toward the green.
-
-### Hole 10 - Par 4
-
-Unless your playing base Miho, you can aim right over the mountain and with a little backspin, get to the free flat fairway with a clear shot at the green.  You just need a little bit of distance and height.  Even base Yoshiki can make it with the 3 wood.  After that, it's a simple chip to the green and hopefully a birdie!
-
-### Hole 12 - Par 3
-
-This is a tricky hole.  Unless you have super spin and enough power, just play it safe and hit at power with backspin so you don't end up in the water.  If you have a long two putt, so be it.
-
-### Hole 13 - Par 4
-
-This hole is a problem, until it isn't.  At certain power levels, there are trees right between you and the green.  Aim for the gap at lower powers, there's a little offshoot of the fairway to mark it, and aim past the trees at higher power for an even easier chip.  If you end up in the rough, don't panic, just overhit and try to dodge the bunker.  If you end up in the bunker, just chip out and try to save par.
-
-### Hole 14 - Par 5
-
-This hole has a massive drop after the second shot.  Just avoid the trees with the first shot, and on the second shot, have fun.  If you end up on the green at all, it's a huge win.  Just take your lucky eagle opportunity or safely two putt to convert an easy birdie.
-
-### Hole 15 - Par 4
-
-If you're low on distance, stay right on the fairway or you risk an unplayable spot that can block your follow up, or potentially force redo that costs you two strokes.  Those little trees are dangerous!  As long as you stay right, you'll have an opportunity for the green-in-two.  If your distance is high enough, you can play aggressive and hit left past the little trees and make your approach easier.  *Note*: Those trees may not be present on every season.
-
-### Hole 17 - Par 4
-
-Do not try to land on the islands.  It's just not a good idea.  If you have the power to clear it, then just do that.  If you don't, play it short.
-
-## Canyon Valley 
-
-<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457282.png">
-
-A fairly simple course with a few very difficult holes sprinkled into the mix.  Play consistent and careful, or else this course will make you pay.
-
-### Hole 2 - Par 5
-
-One of the harder par 5 holes to this point.  With the giant mountain in the way on the left, most characters will have to lay up and take three shots to get to the green.  If you have monster build with the drive killer or other distance increasing items, you can aim over the tree on the right and try to hit the right side of the green near the cactus.  If you can get there, then it's pretty easy to get a green-in-two and an eagle opportunity.
-
-### Hole 3 - Par 4
-
-The first hole where a curve shot may look enticing.  However, unless your character has a low trajectory, you can just ignore this one and aim straight for the flat spot on the green.  If you're nervous about clipping the cliffside, simply hold left on the dpad to apply the correct curve and just go around it.
-
-### Hole 5 - Par 4
-
-The bridge may look scary, but it's hard to hit.  I've tried hitting and couldn't.  If you have an absolutely monster drive distance, maybe it can happen, but if you're that deep into the game you probably don't care.
-
-### Hole 6 - Par 4
-
-A very dangerous hole with dangerous out of bounds potential.  The rocks directly in front of you can easily lead to an out of bounds.  Unless your 1w drive is in the 260s or higher and you're confident in calculating how the wind will affect your ball, it's better to just stay left and take the harder chip.
-
-If you do go for the clearing, be careful - left and right of the rough is straight up out of bounds.  If you miss long, you're potentially going to eat two strokes for it!  And short?  Well, that's also a problem.  Oddly enough, hitting the trees branches to slow down the ball works great if you can nail it.  It'll usually drop it right onto the fairway.
-
-### Hole 7 - Par 5
-
-One of the most dangerous holes in survival mode, and a dangerous hole in general.  While it may be tempting to just blast the ball here, you're actually going to want to lay up as early onto the fairway as possible.  Somewhere left of the bunker works well for characters with decent drive distances.
-
-Based on your first shot, you have a decision to make then.  If you look right, there's a gap between the cliffs that lead right to the hole.  You can apply some curve to help out even to make it through.  And even if you miss the green, as long as you land nearby, it can be an easy chip + birdie.  However, if your first shot ends up in the rough and bunker, it's better to just cut your losses and go around for the par.  Technically it's possible to chip back to the fairway and then go for the gap, but if you miss the gap at that point, you're getting a par at best.
-
-Going around usually results in a par unless you have pretty high distance, so in survival mode where the AI will usually birdie (or triple bogey with no inbetween) here, you need to go for the gap.
-
-### Hole 12 - Par 5
-
-A hole that looks pretty difficult, but actually gives birdies almost consistently.  The key here is to land on the right side of the early fairway so that you can hit around the rock with a little bit of dpad right curve on the second shot.  If you landed right and can do that, you'll either land on the fairway, bunker, or even sometimes the green.  Regardless, you'll be close enough to the hole for an easy chip into a birdie opportunity.
-
-If you're on a good round and don't want to risk hitting the rock on an awkward first shot, going around can still yield birdie opportunities on the other side.
-
-### Hole 13 - Par 4
-
-If you want to make your chip easier and find the flat spot of the fairway, you're going to want to use dpad right curve to curve around the mountain. Unlike the tee shot on Hole 3, this one is definitely in the way, and will deflect your shot.  Once your around it, this hole is fairly clear and open.  Even if you lay up, you still get a long green-in-regulation attempt.
-
-### Hole 16 - Par 4
-
-This one puts some trees right in the way, and you have two options to deal with them.  On low distance characters, you'll want to stick close to the left side of the fairway and find a gap in the trees.  High distance characters will instead go left side of the fairway and hit past/around the trees.  If you do it right, either strategy will lead to a very easy chip that could lead to a birdie.
-
-### Hole 17 - Par 4
-
-That giant tree sure does look scary, right?  It's not, especially with high distance characters with medium or higher shot arc.  Aim for the left side of the first fairway unless you have a monster drive, and just hit over the tree.  Even base Yoshiki can do it.  The only worry would be hitting too far up the fairway and placing yourself too close to the tree.  Just hang back a little to give your shot room to gain height and you'll be fine for an easy birdie opportunity.
-
-### Hole 18 - Par 5
-
-A really long par 5 for this course.  A low-end power character will have to two shot to get before the second bunker and then just take the green-in-regulation.  If your power is high enough, you can kind of ignore both bunkers by shooting past the first one onto the flat spot of the fairway, and then just launching a wood or iron at the hole, depending on your distance.
-
-## Blue Olympus 
-
-<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457283.png">
-
-This course has lots of slopes and some fairly dangerous winds.  At times, you won't be able to aim for flat spots on the fairways, so you'll have to get used to how the slope affects your ball to really excel at this course.  There are some very dangerous holes, but also some very good opportunities to grab birdies and even eagles.
-
-By the time you unlock this course, you should have some accessories maxed out on your character and a decent drive distance to help make things easier.  Otherwise, this is the course where a short drive and limited stats will start to hurt.  Aim for a 250+ drive.
-
-### Hole 2 - Par 4
-
-A dangerous hole with trees and water that may get in the way depending on your distance.  There's a flat spot ~230 yards in that leaves you with a tree in your way toward the hole.  However, with backspin, you can simply clear that tree for an easy birdie opportunity.  If you're character has a low shot arc, use curve to get around the issue.
-
-### Hole 4 - Par 4
-
-Fairly simple hole, but the bunker on the left side is dangerous.  If you're worried about sliding in, aim short of it.  If your distance is long enough, it can be worth hitting a power shot past it for a really easy approach shot to a fairly big green.  The green is on a hill, so aim toward the center of the green and try to let the ball bounce toward whichever hole location you have.  At worst, two putt for par.
-
-### Hole 5 - Par 5
-
-This is a very difficult to eagle Par 5, with two tricky shots to get past if you want to go for it.  For a real chance, you're going to need a monster drive (potentially with drive killer to help the first shot get past that second bunker).  If you are going for it, you may want to apply dpad right curve to the ball to push it as far left on the fairway as you can.  Further left on the fairway will let you potentially green in two, but conservatively you can just hit anywhere on the fairway and then iron over the trees for a VERY EASY approach shot and birdie.
-
-If you're laying up before the second bunker, just be careful of the first one.  Try to land your second shot past the tree on the bend to give yourself a birdie opportunity.  If not, just chip closer to the hole and try to save par.
-
-### Hole 6 - Par 4
-
-If you're strong enough, you can literally just hit through the gap on the trees to the left, go past the bunker, and then get a really easy approach shot toward the green.  If your close enough, you don't have to worry about those bunkers since the high irons (7/8/9) should have a high enough arc to land on the green and stop.
-
-Going around isn't too bad - apply some top spin to give your ball a bigger roll and then try to chip to the back end of the green.  If you try to hit the front of the green, you will land in that bunker, so beware.
-
-### Hole 7 - Par 3
-
-While the building may seem like a problem, I haven't had an issue with it.  If you're super nervous, you can put dpad right curve on this and go around it for sure.  But most characters can just ignore that it's there - their shots will go over the hill and even the lower rung of the building.
-
-### Hole 8 - Par 5
-
-A rather interesting hole that has eagle potential.  You'll want to aim over the trees on the right and go for a long drive on the fairway.  Your goal is the gap between the trees over the farm.  If you get that gap, you'll have an opportunity to go for the green.  The second shot won't be easy though - under hit it and you're doomed to an OB!  Play long for the big green, and if it slides off, just chip back on for an easy birdie.
-
-### Hole 10 - Par 5
-
-Depending on your distance, there are two ways to play this.
-
-Method 1 - Monster Drive:  If you have a 300+ drive, you can just drive straight on this hole and give yourself a flat spot on the fairway with a straight shot at the hole for a very good eagle opportunity.  All you have to do is avoid the green side bunker, but there's a nice big spot on the green just waiting for a chip.  If you're running a maxed out drive killer, this is a very realistic strategy.
-
-Method 2 - Tricky Curve: Most characters will have to go to the right side fairway.  If you go far enough right on the right side fairway, you'll have an opportunity for a green-in-two.  Apply some dpad right curve (if necessary) and go around those trees.  The fairway will help you get onto the green and avoid both bunkers.  This works pretty well with 265ish drives.
-
-I don't recommend laying up regardless - even if you mess up on Method 2, most of the time you'll be in a green side bunker and still manage to get a birdie.
-
-### Hole 13 - Par 4
-
-While it may be tempting to go to the right to the fully flat fairway past the river, it's actually a pretty tough shot to get to the green.  That route will usually yield a par, but having to hit through trees with the correct power to land on the green for a birdie is tough.  If you master going through trees, it's definitely possible.
-
-Instead, just go left and lay up a bit to find the gap in the trees.  If you see the tree on the left of the fairway, if you stop the ball right before that tree and look right, you'll have a direct path to the cup with no obstructions and a fairway lead up that makes chipping even easier.  Do this right, and you'll be sinking birdies here all the time.
-
-### Hole 14 - Par 4
-
-One of the rare cases where if you have a 320+ drive and good wind, you can straight up green-in-one.  Unfortunately, because this is a par 4, the drive killer won't help you here and you'll need to rely on other methods to get your drive that high.  Realistically, you should be aiming left of the first bunch of trees for the gap, and trying to land on the close half of the fairway for a chance to chip at the green.  It's not that hard of a hole, but the tree near the green can make it tricky.  At worst, just settle for the par and move on.
-
-### Hole 15 - Par 4
-
-This hole looks harder than it is.  There's a tall tree on the corner around the fairway - just go a little left of it with backspin and drive over the smaller trees for a very easy chip opportunity.
-
-### Hole 16 - Par 5
-
-A very long par 5.  If you have a 280+ drive, you can probably get past tree for an opportunity to green-in-two.  Otherwise, just play it safe and get the green-in-regulation for a birdie putt.  It's not a complicated hole, but that tree does make it a little tricky for the second shot.
-
-### Hole 17 - Par 3
-
-This is a very simple hole, but it needs to be mentioned how dangerous the front hole positions can be.  Don't be a hero - just aim for the middle of the green and avoid the water hazard.
-
-### Hole 18 - Par 4
-
-It's not worth going past the river, just stick to the left side of the fairway and get the chip to green.  If you really want to go past the river, it does make the second chip easier, but you need a 300+ drive to consistently get past that bunker.
-
-## Royal Classic 
-
-<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457284.png">
-
-An absolutely brutal course full of difficult holes and treacherous high winds.  This is the point where pretty much every hole has something to it, but if you've gotten this far in the game, you can probably handle a lot of the tricks it's ready to throw at you.  If you have the Windproof Ball, this is the course to use it on.
-
-### Hole 4 - Par 5
-
-The course starts off fairly simple with 4 holes that are mostly about just dealing with the high winds.  Hole 4 does have an eagle opportunity, but it requires you to position your ball just right to give yourself an angle between the building and the tree.  Or, if you're running a maxed out drive killer, you can just hit past the tree and give yourself an easy way out - just beware of the bunker.
-
-### Hole 6 - Par 4
-
-A really tricky hole due to the two bunkers around the second fairway.  If you're feeling daring, you can try to split them to give yourself an easier chip, but just laying up still gives you a pretty good opportunity for a birdie try.  Once your distance is long enough, you can just go over the bunkers and it does get a bit easier.  Just beware of the wind.
-
-### Hole 7 - Par 3
-
-This is the first hole where I need to stress how evil the greens are on this course.  If the hole is on either of the humps, you need to try to land right on the uphill part of the hump with backspin (but not super spin!) to get a landing near the top.  If you fail this?  Odds will you'll roll off into the rough or bunker.  This is a very hard hole, and it's easy to end up with a double bogey or worse if you're not careful.  Take the two putt for par.
-
-### Hole 9 - Par 5
-
-A huge downhill means huge distance and an eagle opportunity, right?  Well, yes, but the game is trying to trick you here.  The huge downhill means that your first shot will be affected by wind even more than useful.  Use top-spin to counteract it and hit a monster drive to give yourself a chance at an eagle.
-
-### Hole 10 - Par 4
-
-Hole 10 has a learning curve to it.  The first time you play, you'll aim left of the lake with your 255 - 270 build that you've brought here and expect a really easy chip for a chance at birdie.  You do the hit, and boom - you're in the water.  If your ball hits the crest of that hill, it bounces straight into the water, so either aim far left (use the leftmost bunker as a marker) or lay up (if you don't think your power is enough to get over the rough when aiming at the bunker).
-
-### Hole 12 - Par 4
-
-Those trees look scary, but they're actually not bad.  In fact, most of the time just aiming at the fairway through the trees works fine.  Worst case scenario is that you catch some branches and land on the fairway and still get a chance at a green-in-two.  If you manage to miss the branches, you get an even easier chip.  Don't aim too far left, though - landing on the rough will kill your chances.
-
-Going to the right fairway is also an option, but I find the shorter approach worth the risk of dancing with the trees.
-
-### Hole 17 - Par 5
-
-After a bit of a break with some rather easy layouts (with diabolical greens...), we have this monstrosity of a par 5.  There's two methods here depending on your loadout.  With a 300+ drive and decent wind, you can hit right of the third bunker and give yourself an opportunity for an eagle.  Otherwise, just lay up before the first bunker so that the cliff isn't in your way and try to give yourself a good chip for a birdie opportunity.
-
-### Hole 18 - Par 4
-
-Just mentioning this one because of how short it is.  If you're running a high distance character, you can straight up drive this green.  Just be careful of the hill on the right side of the fairway near the green.
-
-## The National 
-
-<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457285.png">
-
-The final challenge of the game.  While the wind isn't nearly as bad as the Royal Classic, it has some diabolical and tricky holes that don't always have easy solutions like in past courses.  Playing safe and consistently and then taking birdies and eagles when they come is the way to go.
-
-### Hole 1 - Par 4
-
-Stay left to avoid the tree branches hanging over the green.  Beware of the water hazard on left side cup positions.
-
-### Hole 2 - Par 5
-
-This is a weird hole that is tricky to figure out.  The long, thing fairways can be difficult to hit with high wind, so be careful of missing and landing in the water.  The left fairway makes for a much harder approach to the hole, but the right fairway means you have more distance to go.  With a drive killer build, you should just go right fairway and give yourself the opportunity for an eagle.
-
-### Hole 4 - Par 4
-
-The tee shot is a little tricky, as the fairway is heavily sloped.  Unless you have a huge drive build, you'll want to lay up and aim near the right bunker and try to get it to roll toward the gap between the two bunkers.  Going too far to the left risks getting blocked by the low trees, forcing a curve shot that could be difficult with bad wind.  The green itself has a nice flat spot in the middle, making it so that you can get a birdie opportunity if you play safe, but you can also hit at other hole positions if you're feeling aggressive.
-
-### Hole 6 - Par 4
-
-This is a very tricky hole that the AI will often get triple bogeys or worse on.  There are two methods to getting to the green in two shots.
-
-Right Fairway:  This isn't usually an option on the back tees, but on the front tees you can aim right of the bunker on the left fairway and get a nice and short chip to the hole.  Depending on where you last in the fairway, you may need to apply curve to get around the trees.  Note that if you end up in the bunker, you need to just do a safe chip out - don't attempt to go to the green from the bunker.
-
-Left Fairway:  This is pretty much your only option on the back tees.  Just aim toward the tip of this fairway, and if you do it well enough, you'll get a shot at the green without any of the tall trees in the way.  You'll likely end up on the left half of the green with it rolling if you use the fairway to help push the ball on the bounce.
-
-### Hole 9 - Par 4
-
-If you're on the front tees, just aim straight and give yourself an easy chip toward the green.  If you're on the back tees, apply some dpad right curve to give yourself a similar position to the front tees.
-
-### Hole 11 - Par 3
-
-This is one of the hardest par 3s in the game.  The front tees are actually harder than the back tees as they put you right in the way of a tree.  You might have to curve around it depending on your cup location.  Landing on this green with anything less than an 8 iron can be really tough, as the back half of the green has a huge slop that can lead you into the rough or worse.
-
-If you're not confident, just lay up and hit the early fairway, and then give yourself an easier chip and take a par chance or even a bogey.  It's better than the alternative.
-
-### Hole 12 - Par 4
-
-A tough hole that can requires a little bit of finesse if you want that birdie opportunity.  An odd thing I noticed while watching the AI is that you can to the left of the two trees on the corner and go through their branches and you'll usually end up on the fairway with a perfect angle to the green.  I always made it through when doing that, and the biggest problem was rolling too far and ending up in the rough.
-
-If that's too spicy, just lay up and take the longer chip.  Or, if you're strong enough, just clear the water outright and give yourself a super easy chip and an excellent birdie opportunity.
-
-### Hole 13 - Par 4
-
-This is another tough hole.  In this case, it's actually better to land on the right side of the fairway, but the fairway wants to roll you to the deep left.  If you end up there, you'll have trees blocking your way to the hole.  If that happens, lay up and head to the fairway just across the river and then take the par opportunity from there.
-
-If you do get into a favorable position for the second shot, you still may have the rightmost tree in your way.  While it may look scary, you can usually go between the rightmost tree and the tree left of it when chipping to the green.  This can give you a birdie opportunity on left side cup locations, but clipping a branch will usually mean a water hazard.
-
-### Hole 14 - Par 5
-
-This is a drive killer hole - without it, you're going to just have to lay up unless you're a power build.  I'll split things into two strategies.
-
-Drive Killer/300+ yard drive:  The right bunker has a little bit of fairway past it.  If you can manage to hit that spot, you'll have an opportunity to drive for the green-in-two along with the potential eagle.  If you miss that, you can drive past the pond and get onto the fairway connected to the green.  From there, a short chip should yield you a birdie if you aim correctly
-
-Standard/Spin Build:  You'll have to lay up to the left of the first bunker, and then lay up again to the edge of the fairway before the lake.  The whole fairway works, but toward there is a downhill lip at the very end you want to avoid.  Find a flat spot, and then chip to the green from there for a birdie opportunity.
-
-### Hole 16 - Par 4
-
-The hardest par 4 in the game requiring two tricky shots to get a simple green-in-regulation.
-
-Shot 1:  From the front tee, you'll have an opportunity to go through the trees.  Basically, the first left on the fairway you get, the better your next shot will go.  And given this hole's difficulty, going through the trees is actually recommended.  The gap to the left of the two rightmost trees should be visible - just adjust for wind and go for it!  You may need some top spin to avoid the branches overhanging it.  On the back tee, your angle is even worse, forcing you to do this with curve.  Otherwise, just lay up and aim for the fairway.
-
-Shot 2:  The further left you are on the fairway, the easier this shot is.  If you've got a ton of trees in your way, cross over to the fairway past the rivers and chip from there.  If you have a shot at the green, beware of overhanging branches and apply curve as necessary.  There is a gap in the trees if you're very far left, but this one cannot be recommended.
-
-A par on this hole is a victory.
-
-### Hole 18 - Par 5
-
-This whole is fairly self explanatory.  If you're going for the eagle, you need to have the distance to cross the lake on the first shot.  Otherwise, just hit before the water hazard and stick to the fairways.  Simple hole to finish off a very difficult course.
-
-## Wai Wai Golf Center
-
-A simple par 3 course.  Use it to practice your approaches, and there are a few character specific achievements here.  No need to go into detail on any of the holes, each one is fairly self explanatory.
-
-# Achievement Information
-
-Whether you're just here to get a few points, beat the game, or achieve full mastery, there's a general process that you'll want to follow.  This game has no missable achievements, so the first thing you want to do is go through Tour Mode and unlock characters, caddies, clubs, balls, and accessories.  Don't worry about achievements involving leveling up items yet - that's a whole different can of worms and it's easier to do later in mission mode for many items
-
-## Obtaining the Beat
-
-To obtain the beat, we're going to have to go through Tour Mode.  Tour Mode is comprised of 6 stages and a "final boss" stage with one course and two extra character battles for unlockables.  Each stage is comprised of 4 tournaments and 2 Match games.  If you're struggling on a particular course, note that you can save by returning to the main menu.  When you return to the mode, it'll let you continue where you left off, warning you that loading it will delete the savefile.  However, that's not true!  You can save before a particular shot by pausing and returning to the main menu, and *then* try the shot.  If you fail, you can reset the game and the save will still be there (except on survival, but we'll get to that later.)
+If you're struggling on any of the courses, I've provided a [Course Guide](#course-guide) that goes through some of the most problematic holes of every course.
 
 **Warning** - Currently, saving in Matches against characters will break the achievement.  Do not return to menu when doing the character matches.
 
@@ -617,9 +278,13 @@ Sandy can be quite difficult to beat - you'll probably want to bring Robo and ho
 
 ### Tour Mode Stage SP
 
-Final Grand Prix is on The National.  Go back through the Course Guide to hear thoughts on the trickier holes.  Your putting needs to be on point to steal birdies, and you might need to get a bit lucky.  
+For just beating the game, you don't need to beat Yoshiki or Miho on this stage, and they're not as problematic as Sandy due to their limited stats.  If you're just going for the beat, ignore them.
 
-For just beating the game, you don't need to beat Yoshiki or Miho on this stage, and they're not as problematic as Sandy due to their limited stats.
+Final Grand Prix is on The National.  Go back through the Course Guide to hear thoughts on the trickier holes.  Your putting needs to be on point to steal birdies, and you might need to get a bit lucky.  If you take care of this last tournament, then congratulations, you've beaten Swingerz Golf!
+
+## Preparing for Mastery
+
+Whether you're just here to get a few points, beat the game, or achieve full mastery, there's a general process that you'll want to follow.  This game has no missable achievements, so the first thing you want to do is go through Tour Mode and unlock characters, caddies, clubs, balls, and accessories.  Don't worry about achievements involving leveling up items yet - that's a whole different can of worms and it's easier to do later in mission mode for many items
 
 ## Mini-Games
 
@@ -639,17 +304,17 @@ These start off easy, but, then they throw in a twist.  Sometimes they want you 
 
 #### "Make a Hole in One!"
 
-These are difficult missions and my only tip is similar to chip-ins.  Find a spot where there's a chance it can go in with the right RNG, and just swing away.  Given the RNG in this game, there's no way to consistently do it, so getting consistent with the power and making sure you hit excellent shots is the only way to get these done.
+Missions E10, F10, G10, H10, I10, and J10 are of this mission type.  These are difficult missions and my only tip is similar to chip-ins.  Find a spot where there's a chance it can go in with the right RNG, and just swing away.  Given the RNG in this game, there's no perfect aim that you can use to instantly pass these.  Just keep swinging, and eventually it'll go in.
 
 #### "Finish Within a Total Putting Distance of X and Total Score of 5 over!"
 
-Mission E9, F9, G9, H9, I9, and J9 are of this mission type.  The first 3 give a lenient 330ft of putting, and the last 3 give only 165ft of putting. My strategy with these missions was to purposefully avoid long drives onto the green, and instead hit the nearby fairway and do an extremely safe approach shot.  You'll get mostly pars, but that's fine, as you don't need birdies.  Putting from fairways/fringe does not count against your limit, so feel free to use the putter in those situations.
+Missions E9, F9, G9, H9, I9, and J9 are of this mission type.  The first 3 give a lenient 330ft of putting, and the last 3 give only 165ft of putting. My strategy with these missions was to purposefully avoid long drives onto the green, and instead hit the nearby fairway and do an extremely safe approach shot.  You'll get mostly pars, but that's fine, as you don't need birdies.  Putting from fairways/fringe does not count against your limit, so feel free to use the putter in those situations.
 
-These are among the most difficult challenges in the game, and you can't do any kind of saving like in Tour mode.
+Unlike normal 18 hole games, you **cannot** save and quit to the menu.  That makes these rather difficult, but if you have a good build and can get yourself into short chip shot situations, it isn't impossible.  Definitely make sure you're ready to do these if you're planning on a mastery attempt, as they are one of the walls.
 
 ### Survival Mode
 
-Let's put it plainly, this is home to the most frustrating achievement in the set.
+Let's put it plainly, this is home to the most frustrating achievement in the set.  It's so absurdly difficult, that without some clever tricks the developers didn't intend, I'd wager that this is nearly impossible.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457113.png">
 
@@ -658,13 +323,19 @@ Let's put it plainly, this is home to the most frustrating achievement in the se
 _Reach 100 consecutive wins in Survival Mode_
 </pre></big>
 
-Survival Mode has you going up against random golfers on random holes in a sudden death match play scenario.  If you lose one hole, it is over.  And while the AI start off somewhat reasonable, by the time you reach the 30s, it's not uncommon for them to get chip-ins, eagles, and more.  This mode is hard.  And, unlike tour mode, when you load a save in survival, the message isn't joking - it deletes it as soon as you load, preventing any kind of savescumming.
+Survival Mode has you going up against random golfers on random holes in a sudden death match play scenario.  If you lose one hole, you have to start over from zero.  The AI is incredibly random, sometimes getting birdies on the first matchup, but other times hitting off into the water for no reason.  By the time you've beaten 30 opponents, the AI starts making less mistakes and you have to constantly get birdies and eagles in order to just stay alive.  One mistake, one *par* and your attempt is over.
 
-Or so I thought.  I know some people are against the practice of savescumming, but based on everyone who's beaten this mode, I'm not convinced it's reasonably possible without it.  When searching the japanese version of the game, one of the biggest tips and first recommendations for Survival Mode is a method to savescum it on console.
+As a way to cope with the random holes, you can actually change your accessories, balls and club sets at the start of every hole by pausing and hitting the A button.  This means you can grab powerful items like the Drive Killer for Par 5s, or grab your Windproof Ball when a 9m wind is about to ruin your day.  I highly recommend having powerful items at their max level before even attempting survival mode.
 
-"When you get to the screen that says Interrupted game data exists.  Do you wish to resume play?  Before proceeding, remove your memory card.  When you want to save again, simply put it back in.  Doing this allows you to save and continue in Survival Mode."
+Despite this making it easier, the difficulty still remains incredibly high.  And, unlike other modes in this game, the developers actually made good on their thread to delete the progress save as soon as you load it.  This means you can't savescum Survival Mode like you can Tour and Stroke mode. If you load in-progress save and reset, your in-progress save will be gone in Survival mode.  So without being able to save and quit, how can you defeat 100 AI in a row that are liable to just destroy you with a chip-in eagle at any moment?
 
-In Dolphin, this is as simple as turning off the memory card when going into that screen, and then swapping it back in when you're ready to save next time.  If you lose, simply use the reset functionality in Dolphin and put the memory card back in and try again.  Again, if someone can manage to beat Survival Mode without doing this, I haven't seen it.  For the Mastery, you need to get the full 100 and get the big achievement.  Even with savescumming, this can be very difficult, and you can often put yourself in unwinnable situations.  Play carefully, and make backups of your savedata if necessary.
+Well, players figured out an exploit that allows you to preserve your in progress saves in Survival Mode.  One of the Japanese players on a fansite described their method for doing this and I've cleaned up a machine translation of what they said.
+
+"When you get to the screen that says Interrupted game data exists.  Do you wish to resume play?  Before proceeding, remove your memory card.  When you want to save again, simply put it back in.  Doing this allows you to save and continue in Survival Mode.  It will load despite the memory card not being in, but it can't delete it because the memory card has been removed."
+
+In Dolphin, this is as simple as turning off the memory card once you're on that screen.  Then, when you're ready to save (or have reset and need to reload), you can simply put the memory card back in and you are good to go.  I normally wouldn't recommend blatant savescumming like this, but in this case what the developers are asking you to do is completely unreasonable.  For the Mastery, you need to get to a full 100 and get the big achievement.  If you think the ability to save will make this achievement a cakewalk, you're wrong.  Even with savescumming, the AI are ruthless later on, and you'll have to be perfect for multiple holes in a row just to take out a single opponent.  Play carefully, and make backups of your savedata if necessary.
+
+I do not recommend attempting survival mode until you have powerful accessories maxed out.
 
 # Item Achievements
 
@@ -672,7 +343,7 @@ In order to master Swingerz Golf, you're going to have to obtain and master a to
 
 In order to level up items you need to complete specific *hidden* tasks.  A lot of these tasks are general enough that you'd complete them during normal gameplay.  Others... not so much.  An item has to be equipped in order for it to gain experience toward a level up.  The game will save progress even if you do not "visibly" level up the item.  It's keeping track of everything under the hood. For example, the Ice Clubs require 20 Great or Excellent shots with the irons or wedges to level up.  It has five levels.  If you do 19 Great or Excellent shots and then swap it out, the next time you use them and fulfill the requirement, it'll gain a level because you hit 20.
 
-Most items are looking for specific shots, but a few do use holeouts as their requirement, but the same continuation rules applies to the holeout requirements.
+Most items are looking for specific shots, but a few do use hole-outs as their requirement, but the same continuation rules applies to the hole-out requirements.
 
 One way to "power level" items is to find a "Mission" mode hole that fulfills the requirements.  You need to do a lot of drives?  J-8 gives you 20 drives for free.  Desperate need a Par 5 or Hole 18?  B-10 gives you free access to a Hole 18 and a Par 5 without needing to play through a whole course.  There are so many items that shortcuts like this will be necessary if you want to master this game in any reasonable amount of time.  If you're just looking for the beat and want to upgrade items, feel free to look through here and find some that appeal to you.
 
@@ -1299,6 +970,349 @@ _Fully Upgrade the Power Glove Mk. III with Any Golfer_
 </pre></big>
 
 Power Glove Mk. III has two conditions.  You have to be doing a power shot, and your power meter has to be over 90%.  Reach those two conditions and make 25 shots of Good, Great, or Excellent quality and it will level up.
+
+# Congratulations
+
+If you've completed Mini-Games, Survival Mode, and Tour Mode, and are done with leveling up items, then you're at the finish line.  Any remaining achievements now are going to be easy cleanup.  If you *are* missing something, it's most likely just some of the Course Score achievements.  If they scare you?  Don't worry!  With your upgraded items, they'll be a breeze.  If you're struggling on the courses, feel free to go through the course guide for tips on some of the problematic holes.
+
+# Course Guide
+
+While each course has various seasons that might *slightly* move some hazards, you can mostly treat each hole as each hole.  I will only go into details on holes that might have a certain strategy and/or problem to avoid.  In order to master this set, you will have to shoot -10 or better on all 6 of the main courses.  If you know how to handle these courses and have leveled up items, you'll be shooting amazing scores in no-time.
+
+## General Strategies
+
+### Stay on the Fairways
+Unlike some other golf games, the rough and bunkers can be absolutely brutal, adding difficulty to getting a good shot and tons of RNG that will ruin your shot even if you do everything perfectly.  There are accessories that can help with this, but considering you have limited slots, it's better to just keep things on the fairway when possible.  When in the rough or bunkers, overhit any hazard by whatever percentage is the worst case, unless there's an out of bounds ahead.
+
+### Aim for the flat spots!
+This game applies draw/fade if you're on a sloped surface - even if it's up or down.  Finding a flat spot on the fairway will keep your shot more consistent and make this game a lot less frustrating.
+
+### Backspin backspin backspin
+Yes, backspin will cause wind to have a great effect on your ball.  However, it helps so much on approach shots that you'll want to use backspin almost all the time.  If you have enough spin with that club to get super spin, then you can even just aim slightly long and let it roll back to the hole.  There are some cases where you won't be able to use backspin, but most of the time you'll want to use backspin to try to pin the ball right at the hole for an easy putt.
+
+### Manage your stamina
+
+Stamina can be frustrating if you're not able to consistently hit excellent shots or are running extremely aggressive items (Heavy Clubs/Heavy Shoes, Normal Clubs LVL10).  If you're able to string together multiple excellent shots, up to 4x the normal amount of stamina from a single excellent shot.  If your stamina drops below 100% (visible in the pause menu), you'll start to lose distance.  Use power shots responsibly, and consider using stamina increasing items if you're struggling.
+
+## Wakawasu GCC 
+
+<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457280.png">
+
+The easiest course in the game, you'll spend a lot of time her leveling accessories, clubs, and balls here if you're going for mastery.
+
+### Hole 4 - Par 3
+
+Because this is a short hole downhill, you might need to slightly underpower your shot here or else you'll go long of the green.  I won't mention this on other Par 3s that go downhill - this will apply to a lot of par 3s.
+
+### Hole 6 - Par 4
+
+Stay on the right side of the fairway to avoid being blocked by a tree.  If your power is high enough, the tree isn't a problem anyway.
+
+### Hole 7 - Par 4
+
+Easy strat is to just go across with a wood/iron, and then hit uphill, however, you can aim up the hill slightly if your character has a high enough distance + trajectory.  You can't go directly to the green (at least in my testing), but you can get a much easier approach shot clearing some of the trees.
+
+### Hole 9 - Par 5
+
+This is a really easy hole to eagle once you have some power, but I wanted to mention this as a candidate for a potential albatross.  I didn't level up all of my accessories, but if you mix Drive Killer with a power character?  You might be able to drive the green, or at least get very close.  You need an albatross for one of the achievements, so keep this hole in mind!
+
+### Hole 11 - Par 5
+
+This one is a bit deceiving due to the hill midway up.  Low power characters will want to stay on the left side of the fairway, where as mid/high power characters will also stay a little left, as that bunker near the hill will swallow them up!  However if you have massive power (300+), you can actually just clear the hill, bunker, and tree and get a free shot at the green.\
+
+### Hole 16 - Par 5
+
+This is a tricky par 5 that you're going to want to play safe until you have a little bit of power.  Don't bother going over that lake to get the green in two unless you're able to get to the green with at least a 3 iron (and then go up to a 2 iron and overhit lest you go into the water).
+
+The general strategy once you have the power is to aim over the trees to the fairway near the clearing, and then just aim at the green and over hit to avoid the water.
+
+## Resort Links 
+
+<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457281.png">
+
+A tropical resort with a golf course on islands.  A lot of low hanging palm trees can get in the way and there's always the risk of getting an OB with the vast amounts of water around the course.
+
+### Hole 2 - Par 5
+
+There are some islands on the left, but I generally don't find them worth it.  If you have enough power to green in two, you can do it without risking a water hazard anyway.  The RNG in this game makes landing those islands perilous even with a perfect shot.
+
+### Hole 3 - Par 4
+
+All the noisy options at the start are just distractions.  Hit straight and land before the hill for a pretty easy approach shot.  If you have enough distance, there's a crest on the hill for a second flat spot closer to the green.
+
+### Hole 8 - Par 3
+
+This massive uphill can make landing a shot hard!  If you lack distance, you'll have to aim for a fairway bounce with backspin and hole it stops before sliding off the green.
+
+### Hole 9 - Par 4
+
+Island hoping adventure!  This one isn't *too* bad.  Just play it safe and aim for the second island before the lip at the end of the fairway.  The bunker isn't a huge threat as it has hills leading up to it.  There's a nice, big clearing toward the green.
+
+### Hole 10 - Par 4
+
+Unless your playing base Miho, you can aim right over the mountain and with a little backspin, get to the free flat fairway with a clear shot at the green.  You just need a little bit of distance and height.  Even base Yoshiki can make it with the 3 wood.  After that, it's a simple chip to the green and hopefully a birdie!
+
+### Hole 12 - Par 3
+
+This is a tricky hole.  Unless you have super spin and enough power, just play it safe and hit at power with backspin so you don't end up in the water.  If you have a long two putt, so be it.
+
+### Hole 13 - Par 4
+
+This hole is a problem, until it isn't.  At certain power levels, there are trees right between you and the green.  Aim for the gap at lower powers, there's a little offshoot of the fairway to mark it, and aim past the trees at higher power for an even easier chip.  If you end up in the rough, don't panic, just overhit and try to dodge the bunker.  If you end up in the bunker, just chip out and try to save par.
+
+### Hole 14 - Par 5
+
+This hole has a massive drop after the second shot.  Just avoid the trees with the first shot, and on the second shot, have fun.  If you end up on the green at all, it's a huge win.  Just take your lucky eagle opportunity or safely two putt to convert an easy birdie.
+
+### Hole 15 - Par 4
+
+If you're low on distance, stay right on the fairway or you risk an unplayable spot that can block your follow up, or potentially force redo that costs you two strokes.  Those little trees are dangerous!  As long as you stay right, you'll have an opportunity for the green-in-two.  If your distance is high enough, you can play aggressive and hit left past the little trees and make your approach easier.  *Note*: Those trees may not be present on every season.
+
+### Hole 17 - Par 4
+
+Do not try to land on the islands.  It's just not a good idea.  If you have the power to clear it, then just do that.  If you don't, play it short.
+
+## Canyon Valley 
+
+<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457282.png">
+
+A fairly simple course with a few very difficult holes sprinkled into the mix.  Play consistent and careful, or else this course will make you pay.
+
+### Hole 2 - Par 5
+
+One of the harder par 5 holes to this point.  With the giant mountain in the way on the left, most characters will have to lay up and take three shots to get to the green.  If you have monster build with the drive killer or other distance increasing items, you can aim over the tree on the right and try to hit the right side of the green near the cactus.  If you can get there, then it's pretty easy to get a green-in-two and an eagle opportunity.
+
+### Hole 3 - Par 4
+
+The first hole where a curve shot may look enticing.  However, unless your character has a low trajectory, you can just ignore this one and aim straight for the flat spot on the green.  If you're nervous about clipping the cliffside, simply hold left on the dpad to apply the correct curve and just go around it.
+
+### Hole 5 - Par 4
+
+The bridge may look scary, but it's hard to hit.  I've tried hitting and couldn't.  If you have an absolutely monster drive distance, maybe it can happen, but if you're that deep into the game you probably don't care.
+
+### Hole 6 - Par 4
+
+A very dangerous hole with dangerous out of bounds potential.  The rocks directly in front of you can easily lead to an out of bounds.  Unless your 1w drive is in the 260s or higher and you're confident in calculating how the wind will affect your ball, it's better to just stay left and take the harder chip.
+
+If you do go for the clearing, be careful - left and right of the rough is straight up out of bounds.  If you miss long, you're potentially going to eat two strokes for it!  And short?  Well, that's also a problem.  Oddly enough, hitting the trees branches to slow down the ball works great if you can nail it.  It'll usually drop it right onto the fairway.
+
+### Hole 7 - Par 5
+
+One of the most dangerous holes in survival mode, and a dangerous hole in general.  While it may be tempting to just blast the ball here, you're actually going to want to lay up as early onto the fairway as possible.  Somewhere left of the bunker works well for characters with decent drive distances.
+
+Based on your first shot, you have a decision to make then.  If you look right, there's a gap between the cliffs that lead right to the hole.  You can apply some curve to help out even to make it through.  And even if you miss the green, as long as you land nearby, it can be an easy chip + birdie.  However, if your first shot ends up in the rough and bunker, it's better to just cut your losses and go around for the par.  Technically it's possible to chip back to the fairway and then go for the gap, but if you miss the gap at that point, you're getting a par at best.
+
+Going around usually results in a par unless you have pretty high distance, so in survival mode where the AI will usually birdie (or triple bogey with no inbetween) here, you need to go for the gap.
+
+### Hole 12 - Par 5
+
+A hole that looks pretty difficult, but actually gives birdies almost consistently.  The key here is to land on the right side of the early fairway so that you can hit around the rock with a little bit of dpad right curve on the second shot.  If you landed right and can do that, you'll either land on the fairway, bunker, or even sometimes the green.  Regardless, you'll be close enough to the hole for an easy chip into a birdie opportunity.
+
+If you're on a good round and don't want to risk hitting the rock on an awkward first shot, going around can still yield birdie opportunities on the other side.
+
+### Hole 13 - Par 4
+
+If you want to make your chip easier and find the flat spot of the fairway, you're going to want to use dpad right curve to curve around the mountain. Unlike the tee shot on Hole 3, this one is definitely in the way, and will deflect your shot.  Once your around it, this hole is fairly clear and open.  Even if you lay up, you still get a long green-in-regulation attempt.
+
+### Hole 16 - Par 4
+
+This one puts some trees right in the way, and you have two options to deal with them.  On low distance characters, you'll want to stick close to the left side of the fairway and find a gap in the trees.  High distance characters will instead go left side of the fairway and hit past/around the trees.  If you do it right, either strategy will lead to a very easy chip that could lead to a birdie.
+
+### Hole 17 - Par 4
+
+That giant tree sure does look scary, right?  It's not, especially with high distance characters with medium or higher shot arc.  Aim for the left side of the first fairway unless you have a monster drive, and just hit over the tree.  Even base Yoshiki can do it.  The only worry would be hitting too far up the fairway and placing yourself too close to the tree.  Just hang back a little to give your shot room to gain height and you'll be fine for an easy birdie opportunity.
+
+### Hole 18 - Par 5
+
+A really long par 5 for this course.  A low-end power character will have to two shot to get before the second bunker and then just take the green-in-regulation.  If your power is high enough, you can kind of ignore both bunkers by shooting past the first one onto the flat spot of the fairway, and then just launching a wood or iron at the hole, depending on your distance.
+
+## Blue Olympus 
+
+<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457283.png">
+
+This course has lots of slopes and some fairly dangerous winds.  At times, you won't be able to aim for flat spots on the fairways, so you'll have to get used to how the slope affects your ball to really excel at this course.  There are some very dangerous holes, but also some very good opportunities to grab birdies and even eagles.
+
+By the time you unlock this course, you should have some accessories maxed out on your character and a decent drive distance to help make things easier.  Otherwise, this is the course where a short drive and limited stats will start to hurt.  Aim for a 250+ drive.
+
+### Hole 2 - Par 4
+
+A dangerous hole with trees and water that may get in the way depending on your distance.  There's a flat spot ~230 yards in that leaves you with a tree in your way toward the hole.  However, with backspin, you can simply clear that tree for an easy birdie opportunity.  If you're character has a low shot arc, use curve to get around the issue.
+
+### Hole 4 - Par 4
+
+Fairly simple hole, but the bunker on the left side is dangerous.  If you're worried about sliding in, aim short of it.  If your distance is long enough, it can be worth hitting a power shot past it for a really easy approach shot to a fairly big green.  The green is on a hill, so aim toward the center of the green and try to let the ball bounce toward whichever hole location you have.  At worst, two putt for par.
+
+### Hole 5 - Par 5
+
+This is a very difficult to eagle Par 5, with two tricky shots to get past if you want to go for it.  For a real chance, you're going to need a monster drive (potentially with drive killer to help the first shot get past that second bunker).  If you are going for it, you may want to apply dpad right curve to the ball to push it as far left on the fairway as you can.  Further left on the fairway will let you potentially green in two, but conservatively you can just hit anywhere on the fairway and then iron over the trees for a VERY EASY approach shot and birdie.
+
+If you're laying up before the second bunker, just be careful of the first one.  Try to land your second shot past the tree on the bend to give yourself a birdie opportunity.  If not, just chip closer to the hole and try to save par.
+
+### Hole 6 - Par 4
+
+If you're strong enough, you can literally just hit through the gap on the trees to the left, go past the bunker, and then get a really easy approach shot toward the green.  If your close enough, you don't have to worry about those bunkers since the high irons (7/8/9) should have a high enough arc to land on the green and stop.
+
+Going around isn't too bad - apply some top spin to give your ball a bigger roll and then try to chip to the back end of the green.  If you try to hit the front of the green, you will land in that bunker, so beware.
+
+### Hole 7 - Par 3
+
+While the building may seem like a problem, I haven't had an issue with it.  If you're super nervous, you can put dpad right curve on this and go around it for sure.  But most characters can just ignore that it's there - their shots will go over the hill and even the lower rung of the building.
+
+### Hole 8 - Par 5
+
+A rather interesting hole that has eagle potential.  You'll want to aim over the trees on the right and go for a long drive on the fairway.  Your goal is the gap between the trees over the farm.  If you get that gap, you'll have an opportunity to go for the green.  The second shot won't be easy though - under hit it and you're doomed to an OB!  Play long for the big green, and if it slides off, just chip back on for an easy birdie.
+
+### Hole 10 - Par 5
+
+Depending on your distance, there are two ways to play this.
+
+Method 1 - Monster Drive:  If you have a 300+ drive, you can just drive straight on this hole and give yourself a flat spot on the fairway with a straight shot at the hole for a very good eagle opportunity.  All you have to do is avoid the green side bunker, but there's a nice big spot on the green just waiting for a chip.  If you're running a maxed out drive killer, this is a very realistic strategy.
+
+Method 2 - Tricky Curve: Most characters will have to go to the right side fairway.  If you go far enough right on the right side fairway, you'll have an opportunity for a green-in-two.  Apply some dpad right curve (if necessary) and go around those trees.  The fairway will help you get onto the green and avoid both bunkers.  This works pretty well with 265ish drives.
+
+I don't recommend laying up regardless - even if you mess up on Method 2, most of the time you'll be in a green side bunker and still manage to get a birdie.
+
+### Hole 13 - Par 4
+
+While it may be tempting to go to the right to the fully flat fairway past the river, it's actually a pretty tough shot to get to the green.  That route will usually yield a par, but having to hit through trees with the correct power to land on the green for a birdie is tough.  If you master going through trees, it's definitely possible.
+
+Instead, just go left and lay up a bit to find the gap in the trees.  If you see the tree on the left of the fairway, if you stop the ball right before that tree and look right, you'll have a direct path to the cup with no obstructions and a fairway lead up that makes chipping even easier.  Do this right, and you'll be sinking birdies here all the time.
+
+### Hole 14 - Par 4
+
+One of the rare cases where if you have a 320+ drive and good wind, you can straight up green-in-one.  Unfortunately, because this is a par 4, the drive killer won't help you here and you'll need to rely on other methods to get your drive that high.  Realistically, you should be aiming left of the first bunch of trees for the gap, and trying to land on the close half of the fairway for a chance to chip at the green.  It's not that hard of a hole, but the tree near the green can make it tricky.  At worst, just settle for the par and move on.
+
+### Hole 15 - Par 4
+
+This hole looks harder than it is.  There's a tall tree on the corner around the fairway - just go a little left of it with backspin and drive over the smaller trees for a very easy chip opportunity.
+
+### Hole 16 - Par 5
+
+A very long par 5.  If you have a 280+ drive, you can probably get past tree for an opportunity to green-in-two.  Otherwise, just play it safe and get the green-in-regulation for a birdie putt.  It's not a complicated hole, but that tree does make it a little tricky for the second shot.
+
+### Hole 17 - Par 3
+
+This is a very simple hole, but it needs to be mentioned how dangerous the front hole positions can be.  Don't be a hero - just aim for the middle of the green and avoid the water hazard.
+
+### Hole 18 - Par 4
+
+It's not worth going past the river, just stick to the left side of the fairway and get the chip to green.  If you really want to go past the river, it does make the second chip easier, but you need a 300+ drive to consistently get past that bunker.
+
+## Royal Classic 
+
+<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457284.png">
+
+An absolutely brutal course full of difficult holes and treacherous high winds.  This is the point where pretty much every hole has something to it, but if you've gotten this far in the game, you can probably handle a lot of the tricks it's ready to throw at you.  If you have the Windproof Ball, this is the course to use it on.
+
+### Hole 4 - Par 5
+
+The course starts off fairly simple with 4 holes that are mostly about just dealing with the high winds.  Hole 4 does have an eagle opportunity, but it requires you to position your ball just right to give yourself an angle between the building and the tree.  Or, if you're running a maxed out drive killer, you can just hit past the tree and give yourself an easy way out - just beware of the bunker.
+
+### Hole 6 - Par 4
+
+A really tricky hole due to the two bunkers around the second fairway.  If you're feeling daring, you can try to split them to give yourself an easier chip, but just laying up still gives you a pretty good opportunity for a birdie try.  Once your distance is long enough, you can just go over the bunkers and it does get a bit easier.  Just beware of the wind.
+
+### Hole 7 - Par 3
+
+This is the first hole where I need to stress how evil the greens are on this course.  If the hole is on either of the humps, you need to try to land right on the uphill part of the hump with backspin (but not super spin!) to get a landing near the top.  If you fail this?  Odds will you'll roll off into the rough or bunker.  This is a very hard hole, and it's easy to end up with a double bogey or worse if you're not careful.  Take the two putt for par.
+
+### Hole 9 - Par 5
+
+A huge downhill means huge distance and an eagle opportunity, right?  Well, yes, but the game is trying to trick you here.  The huge downhill means that your first shot will be affected by wind even more than useful.  Use top-spin to counteract it and hit a monster drive to give yourself a chance at an eagle.
+
+### Hole 10 - Par 4
+
+Hole 10 has a learning curve to it.  The first time you play, you'll aim left of the lake with your 255 - 270 build that you've brought here and expect a really easy chip for a chance at birdie.  You do the hit, and boom - you're in the water.  If your ball hits the crest of that hill, it bounces straight into the water, so either aim far left (use the leftmost bunker as a marker) or lay up (if you don't think your power is enough to get over the rough when aiming at the bunker).
+
+### Hole 12 - Par 4
+
+Those trees look scary, but they're actually not bad.  In fact, most of the time just aiming at the fairway through the trees works fine.  Worst case scenario is that you catch some branches and land on the fairway and still get a chance at a green-in-two.  If you manage to miss the branches, you get an even easier chip.  Don't aim too far left, though - landing on the rough will kill your chances.
+
+Going to the right fairway is also an option, but I find the shorter approach worth the risk of dancing with the trees.
+
+### Hole 17 - Par 5
+
+After a bit of a break with some rather easy layouts (with diabolical greens...), we have this monstrosity of a par 5.  There's two methods here depending on your loadout.  With a 300+ drive and decent wind, you can hit right of the third bunker and give yourself an opportunity for an eagle.  Otherwise, just lay up before the first bunker so that the cliff isn't in your way and try to give yourself a good chip for a birdie opportunity.
+
+### Hole 18 - Par 4
+
+Just mentioning this one because of how short it is.  If you're running a high distance character, you can straight up drive this green.  Just be careful of the hill on the right side of the fairway near the green.
+
+## The National 
+
+<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457285.png">
+
+The final challenge of the game.  While the wind isn't nearly as bad as the Royal Classic, it has some diabolical and tricky holes that don't always have easy solutions like in past courses.  Playing safe and consistently and then taking birdies and eagles when they come is the way to go.
+
+### Hole 1 - Par 4
+
+Stay left to avoid the tree branches hanging over the green.  Beware of the water hazard on left side cup positions.
+
+### Hole 2 - Par 5
+
+This is a weird hole that is tricky to figure out.  The long, thing fairways can be difficult to hit with high wind, so be careful of missing and landing in the water.  The left fairway makes for a much harder approach to the hole, but the right fairway means you have more distance to go.  With a drive killer build, you should just go right fairway and give yourself the opportunity for an eagle.
+
+### Hole 4 - Par 4
+
+The tee shot is a little tricky, as the fairway is heavily sloped.  Unless you have a huge drive build, you'll want to lay up and aim near the right bunker and try to get it to roll toward the gap between the two bunkers.  Going too far to the left risks getting blocked by the low trees, forcing a curve shot that could be difficult with bad wind.  The green itself has a nice flat spot in the middle, making it so that you can get a birdie opportunity if you play safe, but you can also hit at other hole positions if you're feeling aggressive.
+
+### Hole 6 - Par 4
+
+This is a very tricky hole that the AI will often get triple bogeys or worse on.  There are two methods to getting to the green in two shots.
+
+Right Fairway:  This isn't usually an option on the back tees, but on the front tees you can aim right of the bunker on the left fairway and get a nice and short chip to the hole.  Depending on where you last in the fairway, you may need to apply curve to get around the trees.  Note that if you end up in the bunker, you need to just do a safe chip out - don't attempt to go to the green from the bunker.
+
+Left Fairway:  This is pretty much your only option on the back tees.  Just aim toward the tip of this fairway, and if you do it well enough, you'll get a shot at the green without any of the tall trees in the way.  You'll likely end up on the left half of the green with it rolling if you use the fairway to help push the ball on the bounce.
+
+### Hole 9 - Par 4
+
+If you're on the front tees, just aim straight and give yourself an easy chip toward the green.  If you're on the back tees, apply some dpad right curve to give yourself a similar position to the front tees.
+
+### Hole 11 - Par 3
+
+This is one of the hardest par 3s in the game.  The front tees are actually harder than the back tees as they put you right in the way of a tree.  You might have to curve around it depending on your cup location.  Landing on this green with anything less than an 8 iron can be really tough, as the back half of the green has a huge slop that can lead you into the rough or worse.
+
+If you're not confident, just lay up and hit the early fairway, and then give yourself an easier chip and take a par chance or even a bogey.  It's better than the alternative.
+
+### Hole 12 - Par 4
+
+A tough hole that can requires a little bit of finesse if you want that birdie opportunity.  An odd thing I noticed while watching the AI is that you can to the left of the two trees on the corner and go through their branches and you'll usually end up on the fairway with a perfect angle to the green.  I always made it through when doing that, and the biggest problem was rolling too far and ending up in the rough.
+
+If that's too spicy, just lay up and take the longer chip.  Or, if you're strong enough, just clear the water outright and give yourself a super easy chip and an excellent birdie opportunity.
+
+### Hole 13 - Par 4
+
+This is another tough hole.  In this case, it's actually better to land on the right side of the fairway, but the fairway wants to roll you to the deep left.  If you end up there, you'll have trees blocking your way to the hole.  If that happens, lay up and head to the fairway just across the river and then take the par opportunity from there.
+
+If you do get into a favorable position for the second shot, you still may have the rightmost tree in your way.  While it may look scary, you can usually go between the rightmost tree and the tree left of it when chipping to the green.  This can give you a birdie opportunity on left side cup locations, but clipping a branch will usually mean a water hazard.
+
+### Hole 14 - Par 5
+
+This is a drive killer hole - without it, you're going to just have to lay up unless you're a power build.  I'll split things into two strategies.
+
+Drive Killer/300+ yard drive:  The right bunker has a little bit of fairway past it.  If you can manage to hit that spot, you'll have an opportunity to drive for the green-in-two along with the potential eagle.  If you miss that, you can drive past the pond and get onto the fairway connected to the green.  From there, a short chip should yield you a birdie if you aim correctly
+
+Standard/Spin Build:  You'll have to lay up to the left of the first bunker, and then lay up again to the edge of the fairway before the lake.  The whole fairway works, but toward there is a downhill lip at the very end you want to avoid.  Find a flat spot, and then chip to the green from there for a birdie opportunity.
+
+### Hole 16 - Par 4
+
+The hardest par 4 in the game requiring two tricky shots to get a simple green-in-regulation.
+
+Shot 1:  From the front tee, you'll have an opportunity to go through the trees.  Basically, the first left on the fairway you get, the better your next shot will go.  And given this hole's difficulty, going through the trees is actually recommended.  The gap to the left of the two rightmost trees should be visible - just adjust for wind and go for it!  You may need some top spin to avoid the branches overhanging it.  On the back tee, your angle is even worse, forcing you to do this with curve.  Otherwise, just lay up and aim for the fairway.
+
+Shot 2:  The further left you are on the fairway, the easier this shot is.  If you've got a ton of trees in your way, cross over to the fairway past the rivers and chip from there.  If you have a shot at the green, beware of overhanging branches and apply curve as necessary.  There is a gap in the trees if you're very far left, but this one cannot be recommended.
+
+A par on this hole is a victory.
+
+### Hole 18 - Par 5
+
+This whole is fairly self explanatory.  If you're going for the eagle, you need to have the distance to cross the lake on the first shot.  Otherwise, just hit before the water hazard and stick to the fairways.  Simple hole to finish off a very difficult course.
+
+## Wai Wai Golf Center
+
+<img align="right" width="175" height="175" src="https://media.retroachievements.org/Badge/457286.png">
+
+A simple par 3 course.  Use it to practice your approaches while you're getting the achievements for shooting -5 or better with every character here.  With your main character, you'll want to go for the [Wai Wai Wait What?!](https://retroachievements.org/achievement/403904) achievement with your most upgraded character and a good caddie.  Once you've done all that, you'll never have to return to this course.
 
 # Author's Notes
 
