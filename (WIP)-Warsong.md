@@ -3,7 +3,7 @@
 Achievement Guide for Warsong (aka. Langrisser: The Descendants of Light) for the Mega Drive (aka. Sega Genesis).
 
 > [!NOTE]
-> **Disclaimer**: I wrote this guide based from my personal opinion and experience when mastering the game. I'm sure there will have more than one way to clear this game. Feel free to explore and find the approach that works best for you.
+> **Disclaimer**: I wrote this guide based from my personal opinion and experience when mastering the game. I'm sure there are more than one way to clear this game. Feel free to explore and find the approach that works best for you.
 
 ⛔⛔ **\*\* CONTAINS MINOR SPOILERS! \*\*** ⛔⛔
 
