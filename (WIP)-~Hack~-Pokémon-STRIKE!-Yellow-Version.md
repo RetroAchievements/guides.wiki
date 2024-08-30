@@ -118,6 +118,7 @@ Poliwag
 - Water Gun
 10. Hypnosis
 16. Doubleslap
+22. Bubblebeam
 
 Cubone
 - Growl
