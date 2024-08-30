@@ -114,6 +114,10 @@ Paras
 - Absorb
 HM01: Cut
 
+Diglett
+- Scratch
+- Growl
+
 Meowth (evolves at Lvl 28)
 - Scratch
 - Growl
