@@ -45,4 +45,7 @@ Growlithe
 - Ember
 - Leer
 - Bite
+
+Poliwag
+- Water Gun
 </pre>
