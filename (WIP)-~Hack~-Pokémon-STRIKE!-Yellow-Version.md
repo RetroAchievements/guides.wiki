@@ -22,6 +22,12 @@ Pidgey
 - Tackle
 - Sand-Attack
 
+Pidgeotto
+- Tackle
+- Sand-Attack
+- Gust
+- Quick Attack
+
 Pikachu
 - Thundershock
 - Growl
