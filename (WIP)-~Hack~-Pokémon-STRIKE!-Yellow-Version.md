@@ -32,6 +32,10 @@ Kakuna
 - Poison Sting
 - String Shot
 
+Beedrill
+- String Shot
+- Fury Attack
+
 Pidgey
 - Tackle
 - Sand-Attack
