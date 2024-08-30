@@ -53,7 +53,8 @@ Get some Dugtrio from the nearby cave, spam Dig for all the non-flying type Pok√
 
 <big><pre>
 [Elegant Flower (10)](https://retroachievements.org/achievement/319426)
-_Defeat Erika, set mode, max level at the start of battle 47 and no Bag. (m: there are no rematches)._
+_Defeat Erika, set mode, max level at the start of battle 47 and no Bag
+(m: there are no rematches)_
 </pre></big>
 ***
 Pok√©mon Learnsets
