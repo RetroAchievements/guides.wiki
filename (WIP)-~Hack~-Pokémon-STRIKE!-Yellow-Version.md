@@ -1,23 +1,28 @@
 Brock Guide
 <pre>
+Before this, get your Pikachu to Level 15 and make sure to keep Thundershock in its moveset,
+Also catch a Poliwag south of Pewter City and get it up to level 15 as well.
+Have Pikachu as your slot 1 Pokémon and make sure the game is in Set mode.
+
 Lvl 14 Zubat
 - Wing Attack
 - Leech Life
 - Supersonic
 
-Get your Pikachu to lvl 15 and use thundershock once or twice,
-only thing that can go wrong here would be terrible confusion luck
+With Pikachu, just use Thundershock one or two times for an easy knockout against the Zubat.
+The only thing that can go wrong here would be if you have terrible confusion luck.
+Even then, you can just use Poliwag as a backup.
 
 Lvl 14 Geodude
 - Rock Throw
 
-Catch a Poliwag (can be easily found in the tall grass south of Pewter City),
-bring it up to lvl 15 and use a single Water Gun to easily OHKO the Geodude
+With Pikachu presumably still out, just spam Quick Attacks or whatever until it gets knocked out for a safe switch to a Poliwag.
+Once your Poliwag is out, just simply use one Water Gun for an easy OHKO against the Geodude.
 
 Lvl 14 Vulpix
 </pre>
 
-Learnsets
+Pokémon Learnsets
 <pre>
 Caterpie
 - Tackle
