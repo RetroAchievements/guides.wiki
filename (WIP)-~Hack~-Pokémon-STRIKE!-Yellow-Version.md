@@ -56,6 +56,7 @@ Meowth
 - Scratch
 - Growl
 12. Bite
+16. Pay Day
 
 Growlithe
 - Ember
