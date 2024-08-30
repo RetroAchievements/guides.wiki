@@ -96,4 +96,7 @@ Cubone
 - Growl
 - Leer
 - Tackle
+
+Magikarp
+- Tackle
 </pre>
