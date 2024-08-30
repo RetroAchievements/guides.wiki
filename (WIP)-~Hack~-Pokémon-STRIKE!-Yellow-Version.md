@@ -10,6 +10,11 @@ only thing that can go wrong here would be terrible confusion luck
 
 Lvl 14 Geodude
 - Rock Throw
+
+Catch a Poliwag (can be easily found in the tall grass south of Pewter City),
+bring it up to lvl 15 and use a single Water Gun to easily OHKO the Geodude
+
+Lvl 14 Vulpix
 </pre>
 
 Learnsets
