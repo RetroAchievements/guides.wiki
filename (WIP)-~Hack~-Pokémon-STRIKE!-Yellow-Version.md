@@ -22,7 +22,7 @@ Pikachu can easily take care of the lead Zubat with a couple Thundershocks, and 
 _Defeat Blaine, set mode, max level at the start of battle 25 and no Bag. (m: there are no rematches)._
 </pre></big>
 Blaine has the following Pokémon:
-1. Charmeleon
+1. Charmeleon (Is now Fire/Dragon Type)
 2. Flareon
 3. Ninetales
 4. Porygon
@@ -31,12 +31,14 @@ Blaine has the following Pokémon:
 ***
 Pokémon Learnsets
 <pre>
-Charmander
+Charmander (Evolves at Lvl 16)
 - Leer
 - Scratch
 - Ember
 - Smokescreen
-14. Dragon Roar
+14. Dragon Roar (Does damage, can lower attack)
+
+Charmeleon (Is now Fire/Dragon Type)
 
 Caterpie
 - Tackle
@@ -124,3 +126,5 @@ Cubone
 Magikarp
 - Tackle
 </pre>
+Type matchup changes
+<pre>Poison types resists dragon attacks</pre>
