@@ -4,7 +4,6 @@
 [The Strongest Rock (10)](https://retroachievements.org/achievement/319432)
 _Defeat Brock, set mode, max level at the start of battle 15 and no Bag. (m: there are no rematches)._
 </pre></big>
-
 Brock has the following Pokémon:
 1. Zubat
 2. Geodude
@@ -30,6 +29,13 @@ Blaine has the following Pokémon:
 6. Magmar
 
 Bring your own Charmeleon (being given away as a gift Pokémon north of the Pokémon center and through a house) and use its Dragon Roar against Blaine's Charmeleon, which is now weak to this due to having Dragon type added to it. For the rest of his fire Pokémon, bring a few Poliwhirls and use Bubble Beam. Finally, for the Porygon just simply bring a Machop and use Karate Chop which is now a fighting type move and super effective. Machop can be found in the grass to the west of the gym.
+***
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/355378.png">
+
+<big><pre>
+[Thunder Storm (10)](https://retroachievements.org/achievement/319425)
+_Defeat Lt. Surge, set mode, max level at the start of battle 36 and no Bag. (m: there are no rematches)._
+</pre></big>
 ***
 Pokémon Learnsets
 <pre>
