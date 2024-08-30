@@ -55,6 +55,7 @@ Nidoran(m)
 Meowth
 - Scratch
 - Growl
+12. Bite
 
 Growlithe
 - Ember
