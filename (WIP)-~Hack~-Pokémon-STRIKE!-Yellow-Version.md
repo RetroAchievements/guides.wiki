@@ -13,7 +13,7 @@ Brock has the following Pokémon:
 5. Onix
 6. Aerodactyl
 
-Pikachu can easily take care of the lead Zubat with a couple Thundershocks, and then you can catch a few Poliwags (found in the tall grass south of Pewter City) to spam Water Gun against everything else, as they are all weak to water. Just make sure that all members of your party are at the level cap of 15 and that the game options is on Set mode. You can even do this with a single Poliwag with enough luck, the extras are just there for insurance.
+Pikachu can easily take care of the lead Zubat with a couple Thundershocks, and then you can catch a few Poliwags (found in the tall grass south of Pewter City) to spam Water Gun against everything else, as they are all weak to water. Also, don't forget that Aerodactyl is weak to Thundershocks. Just make sure that all members of your party are at the level cap of 15 and that the game options is on Set mode. You can even do this with a single Poliwag with enough luck, the extras are just there for insurance.
 ***
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/355377.png">
 
@@ -62,6 +62,7 @@ Pikachu
 6. Tail Whip
 8. Thunder Wave
 11. Quick Attack
+16. Double Team
 
 Nidoran(f)
 - Growl
