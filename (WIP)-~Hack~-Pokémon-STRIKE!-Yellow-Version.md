@@ -24,6 +24,12 @@ _Defeat Blaine, set mode, max level at the start of battle 25 and no Bag. (m: th
 ***
 Pokémon Learnsets
 <pre>
+Charmander
+- Leer
+- Scratch
+- Ember
+- Smokescreen
+
 Caterpie
 - Tackle
 - String Shot
