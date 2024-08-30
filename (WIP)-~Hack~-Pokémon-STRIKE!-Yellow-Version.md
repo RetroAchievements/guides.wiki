@@ -22,12 +22,14 @@ Pikachu can easily take care of the lead Zubat with a couple Thundershocks, and 
 _Defeat Blaine, set mode, max level at the start of battle 25 and no Bag. (m: there are no rematches)._
 </pre></big>
 Blaine has the following Pokémon:
-1. Charmeleon (Is now Fire/Dragon Type)
+1. Charmeleon (Is Fire/Dragon Type)
 2. Flareon
 3. Ninetales
 4. Porygon
 5. Arcanine
 6. Magmar
+
+Bring your own Charmeleon and use Dragon Roar against Blaine's Charmeleon, which is now weak to this due to having Dragon type added to it. For the rest of his fire Pokémon, bring a few Poliwhirls and use Bubble Beam. Finally, for the Porygon just simply bring a Machop and use Karate Chop which is now a fighting type move and super effective. Machop can be found in the grass to the west of the gym.
 ***
 Pokémon Learnsets
 <pre>
@@ -40,6 +42,7 @@ Charmander (Evolves at Lvl 16)
 
 Charmeleon (Is now Fire/Dragon Type)
 23. Fire Punch
+TM38: Fire Blast
 
 Caterpie
 - Tackle
@@ -123,8 +126,9 @@ Poliwag (Evolves at Lvl 25)
 Machop
 - Leer
 - Low Kick
-- Karate Chop
+- Karate Chop (Fighting type now)
 21. Headbutt
+TM38: Fire Blast
 
 Cubone
 - Growl
