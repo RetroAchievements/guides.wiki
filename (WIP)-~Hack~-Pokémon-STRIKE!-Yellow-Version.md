@@ -36,6 +36,7 @@ Charmander
 - Scratch
 - Ember
 - Smokescreen
+14. Dragon Roar
 
 Caterpie
 - Tackle
