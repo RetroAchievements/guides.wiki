@@ -48,6 +48,7 @@ Growlithe
 
 Poliwag
 - Water Gun
+10. Hypnosis
 
 Cubone
 - Growl
