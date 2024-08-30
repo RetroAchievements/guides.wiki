@@ -114,11 +114,16 @@ Growlithe
 - Leer
 - Bite
 
-Poliwag
+Poliwag (Evolves at Lvl 25)
 - Water Gun
 10. Hypnosis
 16. Doubleslap
 22. Bubblebeam
+
+Machop
+- Leer
+- Low Kick
+- Karate Chop
 
 Cubone
 - Growl
