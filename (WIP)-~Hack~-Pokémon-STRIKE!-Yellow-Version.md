@@ -16,7 +16,7 @@ Even then, you can just use Poliwag as a backup.
 Lvl 14 Geodude
 - Rock Throw
 
-With Pikachu presumably still out, just spam Quick Attacks or whatever until it gets knocked out for a safe switch to a Poliwag.
+With Pikachu presumably still out, just spam whatever and let it get knocked out for a safe switch to Poliwag.
 Once your Poliwag is out, just simply use one Water Gun for an easy OHKO against the Geodude.
 
 Lvl 14 Vulpix
