@@ -85,6 +85,7 @@ Meowth (evolves at Lvl 28)
 TM12: Water Gun
 
 Persian
+TM04: Headbutt
 TM12: Water Gun
 
 Growlithe
