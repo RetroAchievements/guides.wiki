@@ -29,7 +29,7 @@ Blaine has the following Pokémon:
 5. Arcanine
 6. Magmar
 
-Bring your own Charmeleon and use Dragon Roar against Blaine's Charmeleon, which is now weak to this due to having Dragon type added to it. For the rest of his fire Pokémon, bring a few Poliwhirls and use Bubble Beam. Finally, for the Porygon just simply bring a Machop and use Karate Chop which is now a fighting type move and super effective. Machop can be found in the grass to the west of the gym.
+Bring your own Charmeleon (being given away as a gift Pokémon north of the Pokémon center and through a house) and use its Dragon Roar against Blaine's Charmeleon, which is now weak to this due to having Dragon type added to it. For the rest of his fire Pokémon, bring a few Poliwhirls and use Bubble Beam. Finally, for the Porygon just simply bring a Machop and use Karate Chop which is now a fighting type move and super effective. Machop can be found in the grass to the west of the gym.
 ***
 Pokémon Learnsets
 <pre>
