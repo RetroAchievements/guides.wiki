@@ -41,11 +41,12 @@ _Defeat Lt. Surge, set mode, max level at the start of battle 36 and no Bag
 </pre></big>
 Lt. Surge's Pokémon:
 1. Electrode
-2. ???
+2. Magneton
 3. ???
 4. ???
 5. ???
 6. ???
+Use Dugtrio, spam Dig
 ***
 Pokémon Learnsets
 <pre>
