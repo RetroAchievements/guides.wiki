@@ -1,47 +1,20 @@
-Brock Guide
-<pre>
-Before this, get your Pikachu to Level 15 and make sure to keep Thundershock in its moveset,
-Also catch a Poliwag south of Pewter City and get it up to level 15 as well.
-Have Pikachu as your slot 1 Pokémon and make sure the game is in Set mode.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/355385.png">
 
-Lvl 14 Zubat
-- Wing Attack
-- Leech Life
-- Supersonic
+<big><pre>
+[The Strongest Rock (10)](https://retroachievements.org/achievement/319432)
+_Defeat Brock, set mode, max level at the start of battle 15 and no Bag. (m: there are no rematches)._
+</pre></big>
 
-With Pikachu, just use Thundershock one or two times for an easy knockout against the Zubat.
-The only thing that can go wrong here would be if you have terrible confusion luck.
-Even then, you can just use Poliwag as a backup.
+Brock has the following Pokémon:
+1. Zubat
+2. Geodude
+3. Vulpix
+4. Rhyhorn
+5. Onix
+6. Aerodactyl
 
-Lvl 14 Geodude
-- Rock Throw
-
-With Pikachu presumably still out, just spam whatever and let it get knocked out for a safe switch to Poliwag.
-Once your Poliwag is out, simply use one Water Gun for an easy OHKO against the Geodude.
-
-Lvl 14 Vulpix
-- Confuse Ray
-- Quick Attack
-
-Use Water Gun a few times
-
-Lvl 15 Rhyhorn
-- ???
-
-Use Water Gun for easy OHKO
-
-Lvl 15 Onix
-- Bind
-
-Use Water Gun a couple of times
-
-Lvl 15 Aerodactyl
-- Supersonic
-- Toxic
-
-Use more Water Gun
-</pre>
-
+Pikachu can easily take care of the lead Zubat with a couple Thundershocks, and then you can catch a few Poliwags (found in the tall grass south of Pewter City) to spam Water Gun against everything else, as they are all weak to water. Just make sure that all members of your party are at the level cap of 15 and that the game options is on Set mode. You can even do this with a single Poliwag with enough luck, the extras are just there for insurance.
+***
 Pokémon Learnsets
 <pre>
 Caterpie
