@@ -124,6 +124,7 @@ Dugtrio
 - Slash
 - Rock Slide
 - Fissure
+HM01: Cut
 
 Meowth (evolves at Lvl 28)
 - Scratch
