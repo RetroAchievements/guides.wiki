@@ -47,7 +47,7 @@ Lt. Surge's Pokémon:
 5. Raichu
 6. Zapdos
 
-Use Dugtrio, spam Dig for all the non-flying type Pokémon
+Get some Dugtrio from the nearby cave, spam Dig for all the non-flying type Pokémon, then use Rock Slide against Zapdos.
 ***
 Pokémon Learnsets
 <pre>
