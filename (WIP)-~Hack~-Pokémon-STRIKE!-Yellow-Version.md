@@ -20,6 +20,7 @@ With Pikachu presumably still out, just spam whatever and let it get knocked out
 Once your Poliwag is out, simply use one Water Gun for an easy OHKO against the Geodude.
 
 Lvl 14 Vulpix
+- Confuse Ray
 </pre>
 
 Pokémon Learnsets
