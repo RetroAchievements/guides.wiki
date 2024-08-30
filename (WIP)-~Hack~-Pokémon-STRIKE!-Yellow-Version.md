@@ -23,7 +23,12 @@ Lvl 14 Vulpix
 - Confuse Ray
 - Quick Attack
 
+Use a few water guns
+
 Lvl 15 Rhyhorn
+- ???
+
+Use water gun for easy OHKO
 </pre>
 
 Pokémon Learnsets
