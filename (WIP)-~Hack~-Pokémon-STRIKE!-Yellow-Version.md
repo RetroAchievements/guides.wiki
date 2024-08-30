@@ -21,6 +21,13 @@ Pikachu can easily take care of the lead Zubat with a couple Thundershocks, and 
 [You Shouldn't Be Here (10)](https://retroachievements.org/achievement/319424)
 _Defeat Blaine, set mode, max level at the start of battle 25 and no Bag. (m: there are no rematches)._
 </pre></big>
+Blaine has the following Pokémon:
+1. Charmeleon
+2. Flareon
+3. Ninetales
+4. Porygon
+5. Arcanine
+6. Magmar
 ***
 Pokémon Learnsets
 <pre>
@@ -92,6 +99,7 @@ TM12: Water Gun
 
 Persian
 36. Fury Swipes
+48. Slash
 TM04: Headbutt
 TM08: Body Slam
 TM12: Water Gun
