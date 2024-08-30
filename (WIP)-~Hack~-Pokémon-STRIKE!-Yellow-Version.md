@@ -47,7 +47,14 @@ Lt. Surge's Pokémon:
 5. Raichu
 6. Zapdos
 
-Get some Dugtrio from the nearby cave, spam Dig for all the non-flying type Pokémon, then use Rock Slide against Zapdos.
+Get some Dugtrio from the nearby cave, spam Dig for all the non-flying type Pokémon, then use Rock Slide against Zapdos. Dugtrio can even learn cut so you don't need an HM slave to enter the gym.
+***
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/355379.png">
+
+<big><pre>
+[Elegant Flower (10)](https://retroachievements.org/achievement/319426)
+_Defeat Erika, set mode, max level at the start of battle 47 and no Bag. (m: there are no rematches)._
+</pre></big>
 ***
 Pokémon Learnsets
 <pre>
