@@ -22,6 +22,11 @@ Weedle
 - Poison Sting
 - String Shot
 
+Kakuna
+- Harden
+- Poison Sting
+- String Shot
+
 Pidgey
 - Tackle
 - Sand-Attack
