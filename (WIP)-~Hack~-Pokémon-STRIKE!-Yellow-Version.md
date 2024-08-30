@@ -81,6 +81,7 @@ Meowth
 - Growl
 12. Bite
 16. Pay Day
+TM12: Water Gun
 
 Growlithe
 - Ember
