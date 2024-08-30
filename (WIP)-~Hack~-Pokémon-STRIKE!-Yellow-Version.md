@@ -117,6 +117,7 @@ HM01: Cut
 Diglett
 - Scratch
 - Growl
+19. Dig
 
 Meowth (evolves at Lvl 28)
 - Scratch
