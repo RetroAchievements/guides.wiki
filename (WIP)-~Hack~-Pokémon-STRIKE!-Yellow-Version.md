@@ -1,0 +1,48 @@
+Brock Guide
+<pre>
+Lvl 14 Zubat
+- Wing Attack
+- Leech Life
+- Supersonic
+
+Get your Pikachu to lvl 15 and use thundershock once or twice, only thing that can go wrong here would be terrible confusion luck
+
+
+Lvl 14 Geodude
+- Rock Throw
+</pre>
+
+Learnsets
+<pre>
+Weedle
+- Poison Sting
+- String Shot
+
+Pidgey
+- Tackle
+- Sand-Attack
+
+Pikachu
+- Thundershock
+- Growl
+6. Tail Whip
+8. Thunder Wave
+11. Quick Attack
+
+Nidoran(f)
+- Growl
+- Scratch
+
+Nidoran(m)
+- Leer
+- Tackle
+
+Meowth
+- Scratch
+- Growl
+
+Growlithe
+- Ember
+- Leer
+- Bite
+</pre>
