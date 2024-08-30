@@ -119,6 +119,12 @@ Diglett
 - Growl
 19. Dig
 
+Dugtrio
+- Dig
+- Slash
+- Rock Slide
+- Fissure
+
 Meowth (evolves at Lvl 28)
 - Scratch
 - Growl
