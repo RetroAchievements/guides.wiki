@@ -37,6 +37,7 @@ Use Water Gun a couple of times
 
 Lvl 15 Aerodactyl
 - ???
+- Supersonic
 </pre>
 
 Pokémon Learnsets
