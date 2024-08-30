@@ -91,6 +91,7 @@ Meowth (evolves at Lvl 28)
 TM12: Water Gun
 
 Persian
+36. Fury Swipes
 TM04: Headbutt
 TM12: Water Gun
 
