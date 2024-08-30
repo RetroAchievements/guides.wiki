@@ -76,12 +76,15 @@ Paras
 - Scratch
 - Absorb
 
-Meowth
+Meowth (evolves at Lvl 28)
 - Scratch
 - Growl
 12. Bite
 16. Pay Day
 22. Screech
+TM12: Water Gun
+
+Persian
 TM12: Water Gun
 
 Growlithe
