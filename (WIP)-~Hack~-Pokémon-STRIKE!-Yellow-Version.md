@@ -5,8 +5,8 @@ Lvl 14 Zubat
 - Leech Life
 - Supersonic
 
-Get your Pikachu to lvl 15 and use thundershock once or twice, only thing that can go wrong here would be terrible confusion luck
-
+Get your Pikachu to lvl 15 and use thundershock once or twice,
+only thing that can go wrong here would be terrible confusion luck
 
 Lvl 14 Geodude
 - Rock Throw
