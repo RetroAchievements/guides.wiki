@@ -48,4 +48,9 @@ Growlithe
 
 Poliwag
 - Water Gun
+
+Cubone
+- Growl
+- Leer
+- Tackle
 </pre>
