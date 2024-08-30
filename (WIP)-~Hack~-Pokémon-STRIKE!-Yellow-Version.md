@@ -18,6 +18,11 @@ Caterpie
 - Tackle
 - String Shot
 
+Metapod
+- Harden
+- Tackle
+- String Shot
+
 Weedle
 - Poison Sting
 - String Shot
