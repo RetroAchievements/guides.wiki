@@ -39,6 +39,11 @@ Bring your own Charmeleon (being given away as a gift Pokémon north of the Pok�
 _Defeat Lt. Surge, set mode, max level at the start of battle 36 and no Bag
 (m: there are no rematches)_
 </pre></big>
+Lt. Surge Pokemon:
+1. Electrode
+2. ???
+2. ???
+2. ???
 ***
 Pokémon Learnsets
 <pre>
