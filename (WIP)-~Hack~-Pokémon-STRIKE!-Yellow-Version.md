@@ -39,6 +39,7 @@ Charmander (Evolves at Lvl 16)
 14. Dragon Roar (Does damage, can lower attack)
 
 Charmeleon (Is now Fire/Dragon Type)
+23. Fire Punch
 
 Caterpie
 - Tackle
