@@ -61,6 +61,10 @@ Nidoran(m)
 - Leer
 - Tackle
 
+Paras
+- Scratch
+- Absorb
+
 Meowth
 - Scratch
 - Growl
