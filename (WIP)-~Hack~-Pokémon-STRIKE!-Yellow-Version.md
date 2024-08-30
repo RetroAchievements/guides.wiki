@@ -52,6 +52,7 @@ Charmander (Evolves at Lvl 16)
 Charmeleon (Is now Fire/Dragon Type)
 23. Fire Punch
 TM38: Fire Blast
+HM01: Cut
 
 Caterpie
 - Tackle
@@ -104,6 +105,7 @@ Nidoran(m)
 Paras
 - Scratch
 - Absorb
+HM01: Cut
 
 Meowth (evolves at Lvl 28)
 - Scratch
