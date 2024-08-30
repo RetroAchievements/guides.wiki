@@ -2,7 +2,8 @@
 
 <big><pre>
 [The Strongest Rock (10)](https://retroachievements.org/achievement/319432)
-_Defeat Brock, set mode, max level at the start of battle 15 and no Bag. (m: there are no rematches)._
+_Defeat Brock, set mode, max level at the start of battle 15 and no Bag
+(m: there are no rematches)_
 </pre></big>
 Brock has the following Pokémon:
 1. Zubat
@@ -18,7 +19,8 @@ Pikachu can easily take care of the lead Zubat with a couple Thundershocks, and 
 
 <big><pre>
 [You Shouldn't Be Here (10)](https://retroachievements.org/achievement/319424)
-_Defeat Blaine, set mode, max level at the start of battle 25 and no Bag. (m: there are no rematches)._
+_Defeat Blaine, set mode, max level at the start of battle 25 and no Bag
+(m: there are no rematches)_
 </pre></big>
 Blaine has the following Pokémon:
 1. Charmeleon (Is Fire/Dragon Type)
@@ -34,7 +36,8 @@ Bring your own Charmeleon (being given away as a gift Pokémon north of the Pok�
 
 <big><pre>
 [Thunder Storm (10)](https://retroachievements.org/achievement/319425)
-_Defeat Lt. Surge, set mode, max level at the start of battle 36 and no Bag. (m: there are no rematches)._
+_Defeat Lt. Surge, set mode, max level at the start of battle 36 and no Bag
+(m: there are no rematches)_
 </pre></big>
 ***
 Pokémon Learnsets
