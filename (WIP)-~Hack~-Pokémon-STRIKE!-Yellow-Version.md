@@ -124,6 +124,7 @@ Machop
 - Leer
 - Low Kick
 - Karate Chop
+21. Headbutt
 
 Cubone
 - Growl
