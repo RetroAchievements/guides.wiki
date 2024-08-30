@@ -14,6 +14,10 @@ Lvl 14 Geodude
 
 Learnsets
 <pre>
+Caterpie
+- Tackle
+- String Shot
+
 Weedle
 - Poison Sting
 - String Shot
