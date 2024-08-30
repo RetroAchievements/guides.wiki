@@ -93,7 +93,9 @@ TM12: Water Gun
 Persian
 36. Fury Swipes
 TM04: Headbutt
+TM08: Body Slam
 TM12: Water Gun
+TM44: Rest
 
 Growlithe
 - Ember
