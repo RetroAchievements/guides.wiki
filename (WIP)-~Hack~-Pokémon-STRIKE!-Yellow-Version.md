@@ -21,6 +21,7 @@ Once your Poliwag is out, simply use one Water Gun for an easy OHKO against the 
 
 Lvl 14 Vulpix
 - Confuse Ray
+- Quick Attack
 </pre>
 
 Pokémon Learnsets
