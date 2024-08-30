@@ -38,6 +38,8 @@ Use Water Gun a couple of times
 Lvl 15 Aerodactyl
 - Supersonic
 - Toxic
+
+Use more Water Gun
 </pre>
 
 Pokémon Learnsets
