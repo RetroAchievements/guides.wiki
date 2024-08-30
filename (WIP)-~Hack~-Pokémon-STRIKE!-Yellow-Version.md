@@ -46,6 +46,7 @@ Lt. Surge's Pokémon:
 4. ???
 5. ???
 6. ???
+
 Use Dugtrio, spam Dig
 ***
 Pokémon Learnsets
