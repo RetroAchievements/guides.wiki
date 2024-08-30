@@ -118,6 +118,7 @@ Diglett
 - Scratch
 - Growl
 19. Dig
+HM01: Cut
 
 Dugtrio
 - Dig
