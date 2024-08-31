@@ -20,7 +20,7 @@ Here there is a mandatory battle with your rival. If you struggle to win here, f
 
 New common Pokémon to catch here:
 
-Nidoran(f), Nidoran(m), Vulpix, Mankey
+Nidoran(f), Nidoran(m), Vulpix, Mankey, Growlithe
 ***
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/355385.png">
 
