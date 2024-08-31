@@ -112,6 +112,7 @@ Pidgey
 - Tackle
 6. Sand-Attack
 10. Gust
+15. Quick Attack
 
 Pidgeotto
 - Tackle
