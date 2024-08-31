@@ -158,6 +158,7 @@ Nidoran(f)
 - Growl
 - Scratch
 8. Bite
+12. Double Kick
 
 Nidoran(m)
 - Leer
