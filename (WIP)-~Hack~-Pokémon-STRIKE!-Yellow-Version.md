@@ -111,6 +111,7 @@ Beedrill
 Pidgey
 - Tackle
 6. Sand-Attack
+10. Gust
 
 Pidgeotto
 - Tackle
