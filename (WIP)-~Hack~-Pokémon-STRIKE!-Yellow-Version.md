@@ -4,11 +4,13 @@ Try to leave the town to the north through the tall grass and Oak will stop you,
 ### Route 1
 On your first trip through here, just simply pass through to Viridian city, as you have no pokéballs yet in which to catch Pokémon with.
 
-Later when you have pokéballs you will want to return and catch the following Pokémon:
+Later when you have pokéballs you will want to return and catch the following common Pokémon:
 
 Pidgey, Rattata, Meowth, Psyduck, Poliwag
 
 Doing this will get you <img align="center" width="36" height="36" src="https://media.retroachievements.org/Badge/331391.png"> [Full Party (5):](https://retroachievements.org/achievement/28109) _Assemble a full Team of Pokemon._ 
+
+There is also a rare chance of finding a Raticate, if you see it you may as well try to catch it, but this isn't necessary
 ***
 ### Viridian city
 All you can really do here right now is to enter the Pokémart and get Oak's package.
@@ -124,6 +126,13 @@ Rattata
 - Tackle
 - Tail Whip
 7. Quick Attack
+14. Hyper Fang
+
+Raticate
+- Quick Attack
+- Body Slam
+- Tail Whip
+- Hyper Fang
 
 Pikachu
 - Thundershock
