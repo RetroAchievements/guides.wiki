@@ -162,6 +162,122 @@ Good news: the King of Red Lions will rescue you. You have your new mission.
 
 ## Part 10: Decorations For the New Garden
 
+# General Completion Cheevos
+
+The next section of the guide will focus on each individual island. Altogether, the following cheevos can be earned regardless of which island you focus on.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500852.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444189">Boukalophile (10)</a>
+<i>Collect all 4 bottles.</i>
+</pre></big>
+
+Each Bottle's location will be mentioned on the specific island.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496583.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/431157">You Can't Teach Heart (10)</a>
+<i>Have 20 Heart Containers.</i>
+</pre></big>
+
+If you're going for the three heart run at first, remember that each boss's Heart Container will be back where the boss was fought. The exception is Forsaken Fortress: you will find that Heart Container where you fought Phantom Ganon instead.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496584.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/431155">Cartophile (10)</a>
+<i>Obtain all special charts.</i>
+</pre></big>
+
+There are 12 charts marked as special for this purpose. These are _not_ the Triforce charts.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500817.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439029">Rookie Cartographer (5)</a>
+<i>Map 50% of the islands on your Sea Chart.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496593.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/423382">Master Cartographer (10)</a>
+<i>Map the entire Great Sea.</i>
+</pre></big>
+
+Both of the above cheevos work the same way: use All-Purpose Bait and gain knowledge of the islands from the Mer-folk.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505401.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/445513">Treasure Hunter (5)</a>
+<i>Collect 20 Treasure Charts.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505461.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/445530">Legendary Atlas (10)</a>
+<i>Collect all Treasure Charts.</i>
+</pre></big>
+
+Collect all of the Treasure Charts that require opening them to view a treasure spot and dig with the Grapple Claw. You do not have to dig up every treasure. The Triforce Charts do not count for these.
+
+The GameCube version has 41 Treasure Charts, whereas the WiiU version has 46 Treasure Charts.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496590.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/431149">High Seas Heist (10)</a>
+<i>Open all treasure chests on sea platforms.</i>
+</pre></big>
+
+Every square with at least one sea platform has at least one treasure chest. Some will have multiple.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500832.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439043">Pirate Wannabe (5)</a>
+<i>Open all treasure chests on sea platforms.</i>
+</pre></big>
+
+Each Submarine will be covered in the Atlas below.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500813.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439028">Spelunker (10)</a>
+<i>Open the optional treasure chests in all secret caves.</i>
+</pre></big>
+
+Each cave will be covered below. Remember that Pawprint has two caves.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500814.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444183">Krakenslayer (10)</a>
+<i>Defeat all 6 Big Octos.</i>
+</pre></big>
+
+You will need a Boomerang at minimum to defeat each one, though you may prefer to wait until you get Bombs or the Bow and Arrow. No matter your selection, each individual Big Octo will be covered at their island.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497250.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439043">VIP Customer (5)</a>
+<i>Earn a Silver Membership from Beedle's Shop Ship.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500857.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439043">Indulgent Shopper (10)</a>
+<i>Earn a Gold Membership from Beedle's Shop Ship.</i>
+</pre></big>
+
+Use any of Beedle's Shop Ship locations (except for Rock Spire Island) and purchase as many random things as you can. Use what you've got when you get full.
+
+At this time, using the rewards Beedle gives you is not a requirement for an achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500867.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444186">A Tree a Day Keeps the Oceans at Bay (10)</a>
+<i>Cure all 8 withered tree sprouts within 20 minutes.</i>
+</pre></big>
+
+This one starts at Forest Haven, but you will end up visiting 8 distinct islands as you go. Each tree is mentioned on their specific island. The reward will be granted if all 8 are watered before the silent timer expires and the Forest Water is no longer sparkly.
+
+The WiiU version has a longer time limit of 30 minutes, and you can see how long the timer lasts.
+
 # The Hyrulean Atlas
 
 ![A map of the Great Sea](https://www.zeldadungeon.net/wiki/images/a/a8/Great_Sea_Map.png)
@@ -265,6 +381,8 @@ Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 200
 ## Boating Course
 
 ## Five-Star Isle
+
+# The Nintendo Gallery
 
 # Credits
 
