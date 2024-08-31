@@ -144,6 +144,24 @@ Bad news: you are caught by the Helmaroc King and cast aside to the ocean.
 
 Good news: the King of Red Lions will rescue you. You have your new mission.
 
+## Part 2: Are We Learning Power or Courage?
+
+## Part 3: The Forest of Beginnings and Backtrackings
+
+## Part 4: The First Signs of a Rushed Product
+
+## Part 5: Ascension And Descent-ion
+
+## Part 6: Revenge! Sweet Kidnap-py Bird-y Revenge!
+
+## Part 7: Flying to the Earth
+
+## Part 8: Growing with the Wind
+
+## Part 9: Link's Worst Enemy: CAPITALISM!
+
+## Part 10: Decorations For the New Garden
+
 # The Hyrulean Atlas
 
 # Credits
