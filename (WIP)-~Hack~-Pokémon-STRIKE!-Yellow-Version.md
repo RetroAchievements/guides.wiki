@@ -5,6 +5,11 @@ Head north through Route 1, to Viridian city and then to the Pokémart. Get Oak'
 ***
 ### Route 1
 Pokémon that you can find here:
+* Pidgey
+* Rattata
+* Meowth
+* Psyduck
+* Poliwag
 ***
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/355385.png">
 
