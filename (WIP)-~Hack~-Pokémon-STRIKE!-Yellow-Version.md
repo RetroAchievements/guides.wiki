@@ -1,15 +1,11 @@
 ### Pallet Town
 Try to leave the town to the north through the tall grass and Oak will stop you, catch a Pikachu and then take you to his Lab. Once in his lab, you will be offered a Pokémon. When you try to get the Pokémon, your Rival will take it instead, and you will be given a Pikachu. Try to leave the lab, and you'll be forced into a battle with your rival. You can win or lose this battle, it really doesn't matter. After this, you will be able to leave Pallet Town.
-
-Head north through Route 1, to Viridian city and then to the Pokémart. Get Oak's package and return it to him at his lab. He will give you the Pokédex, and now you can buy pokéballs from the Viridian City Pokémart.
 ***
 ### Route 1
-Pokémon that you can find here:
-* Pidgey
-* Rattata
-* Meowth
-* Psyduck
-* Poliwag
+On your first trip through here, just simply pass through to Viridian city, as you have no pokéballs yet in which to catch Pokémon with.
+***
+### Viridian city
+All you can really do here right now is to enter the Pokémart and get Oak's package.
 ***
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/355385.png">
 
