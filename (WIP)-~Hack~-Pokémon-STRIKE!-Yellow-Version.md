@@ -1,5 +1,5 @@
 ### Pallet Town
-Try to leave the town to the north through the tall grass and Oak will stop you, catch a Pikachu and then take you to his Lab. Once in his lab, you will be offered a Pokémon. When you try to get the Pokémon, your Rival will take it instead, and you will be given a Pikachu. Try to leave the lab, and you'll be forced into a battle with your rival. You can win or lose this battle, it really doesn't matter. After this, you will be able to leave Pallet Town and enter Route 1.
+Try to leave the town to the north through the tall grass and Oak will stop you, have you watch him catch a Pikachu and then take you to his Lab. Once in his lab, you will be offered a Pokémon. When you try to get the Pokémon, your Rival will take it instead, and you will be given a Pikachu. Try to leave the lab, and you'll be forced into a battle with your rival. You can win or lose this battle, it really doesn't matter. After this, you will be able to leave Pallet Town and enter Route 1.
 ***
 ### Route 1
 On your first trip through here, just simply pass through to Viridian city, as you have no pokéballs yet in which to catch Pokémon with.
