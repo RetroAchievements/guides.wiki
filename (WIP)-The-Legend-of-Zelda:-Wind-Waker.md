@@ -30,12 +30,12 @@ This section will be filled in when the set comes out.
 * There are many items to collect and passages to go through. Take down some notes, use a spreadsheet, or perhaps try using a Randomizer tracker to keep up with everything. While all of the collection cheevos will be marked, they only show how many of something you have, rather than what specific ones you have done.
 * If going for [Glass Cannon (50)](https://retroachievements.org/achievement/438802), you will realistically only have one heart piece to spare. One is required for a Triforce Piece, and a second will be delivered to you via mail just for story progression. Decide wisely which piece you take, if any.
 * There is a New Game Plus of sorts in this game. Beat the game for the first time, and you can start a new game with the following changes:
-** All of the Hylian text you've seen spoken by Valoo, the Deku Tree, and Jabun will be translated into your local language.
-** All of the figurines you made in the previous game will transfer over.
-** As long as you collected the original Picto Box, you will start with the Deluxe Picto Box.
-** Aryll will wear a pirate outfit throughout all of the game.
-** Link will wear his pajamas the entire game. The hero's clothes are...well, invisible in this game.
-** The locations of deep sea treasures may change slightly.
+  * All of the Hylian text you've seen spoken by Valoo, the Deku Tree, and Jabun will be translated into your local language.
+  * All of the figurines you made in the previous game will transfer over.
+  * As long as you collected the original Picto Box, you will start with the Deluxe Picto Box.
+  * Aryll will wear a pirate outfit throughout all of the game.
+  * Link will wear his pajamas the entire game. The hero's clothes are...well, invisible in this game.
+  * The locations of deep sea treasures may change slightly.
 * Note that if anything is missed in this New Game Plus, that is it. There is no third game to carry things over. Everything can be accomplished in the first game, though the second game is a good fallback.
 
 # Tingle's Items
