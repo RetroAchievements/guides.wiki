@@ -215,6 +215,7 @@ Growlithe
 - Ember
 - Leer
 - Bite
+15. Dig
 
 Poliwag (Evolves at Lvl 25)
 - Water Gun
