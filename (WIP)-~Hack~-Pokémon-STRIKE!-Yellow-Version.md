@@ -110,7 +110,7 @@ Beedrill
 
 Pidgey
 - Tackle
-- Sand-Attack
+6. Sand-Attack
 
 Pidgeotto
 - Tackle
