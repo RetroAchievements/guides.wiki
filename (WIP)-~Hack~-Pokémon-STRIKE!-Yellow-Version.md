@@ -120,6 +120,11 @@ Pidgeotto
 - Gust
 - Quick Attack
 
+Rattata
+- Tackle
+- Tail Whip
+7. Quick Attack
+
 Pikachu
 - Thundershock
 - Growl
