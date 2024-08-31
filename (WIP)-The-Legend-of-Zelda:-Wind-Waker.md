@@ -164,8 +164,111 @@ Good news: the King of Red Lions will rescue you. You have your new mission.
 
 # The Hyrulean Atlas
 
+![A map of the Great Sea](https://www.zeldadungeon.net/wiki/images/a/a8/Great_Sea_Map.png)
+
+Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 2000 units across by 2000 units down. Islands will be listed from Top Left to Bottom Right.
+
+## Forsaken Fortress
+
+## Star Island
+
+## Northern Fairy Island
+
+## Gale Isle
+
+## Crescent Moon Island
+
+## Seven Star Isles
+
+## Overlook Island
+
+## Four-Eye Reef
+
+## Mother & Child Islands
+
+## Spectacle Island
+
+## Windfall Island
+
+## Pawprint Isle
+
+## Dragon Roost Island
+
+## Flight Control Platform
+
+## Western Fairy Island
+
+## Rock Spire Island
+
+## Tingle Island
+
+## Northern Triangle Island
+
+## Eastern Fairy Island
+
+## Fire Mountain
+
+## Star Belt Archipelago
+
+## Three-Eye Reef
+
+## Greatfish Island
+
+## Cyclops Reef
+
+## Six-Eye Reef
+
+## Tower of the Gods
+
+## Eastern Triangle Island
+
+## Throned Fairy Island
+
+## Needle Rock Island
+
+## Islet of Steel
+
+## Stone Watcher Island
+
+## Southern Triangle Island
+
+## Private Oasis
+
+## Bomb Island
+
+## Bird's Peak Rock
+
+## Diamonde Steppe Island
+
+## Five-Eye Reef
+
+## Shark Island
+
+## Southern Fairy Island
+
+## Ice Ring Isle
+
+## Forest Haven
+
+## Cliff Plateau Isles
+
+## Horseshoe Island
+
+## Outset Island
+
+## Headstone Isle
+
+## Two-Eye Reef
+
+## Angular Isles
+
+## Boating Course
+
+## Five-Star Isle
+
 # Credits
 
 * The RA Community in general.
 * [Zelda Dungeon](https://www.zeldadungeon.net/wiki/The_Legend_of_Zelda:_The_Wind_Waker) for their extensive coverage of the game.
+* [zantaff](https://www.deviantart.com/zantaff/art/The-Wind-Waker-Full-Sea-Chart-w-Pictures-363706730) for a huge sea chart explaining what is in each quadrant.
 * [GameFAQs](https://gamefaqs.gamespot.com/wii-u/701110-the-legend-of-zelda-the-wind-waker-hd/answers/362535-what-carries-over-into-the-new-game-plus-) for confirming what transfers to New Game Plus.
