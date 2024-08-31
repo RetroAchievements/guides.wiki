@@ -47,7 +47,7 @@ Lt. Surge's Pokémon:
 5. Raichu
 6. Zapdos
 
-Get some Dugtrio from the nearby cave, spam Dig for all the non-flying type Pokémon, then use Rock Slide against Zapdos. Dugtrio can even learn cut so you don't need an HM slave to enter the gym.
+Get some Dugtrio from the nearby cave, spam Dig for all the non-flying type Pokémon, then use Rock Slide against Zapdos. Dugtrio can even learn cut, so you don't need an HM slave to enter the gym.
 ***
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/355379.png">
 
@@ -151,6 +151,7 @@ Persian
 TM04: Headbutt
 TM08: Body Slam
 TM12: Water Gun
+TM24: Thunderbolt
 TM44: Rest
 
 Growlithe
@@ -196,6 +197,7 @@ TM18: Counter
 TM19: Seismic Toss
 TM20: Waterfall
 TM21: Mega Drain
+TM24: Thunderbolt
 TM28: Dig
 TM30: Teleport
 TM34: Rock Throw
@@ -203,4 +205,7 @@ TM38: Fire Blast
 TM39: Swift
 TM44: Rest
 TM45: Thunder Wave
+TM46: Volt Tackle
+TM48: Rock Slide
+TM49: Tri Attack
 </pre>
