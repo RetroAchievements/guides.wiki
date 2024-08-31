@@ -13,7 +13,14 @@ Doing this will get you <img align="center" width="36" height="36" src="https://
 There is also a rare chance of finding a Raticate, if you see it you may as well try to catch it, but this isn't necessary
 ***
 ### Viridian city
-All you can really do here right now is to enter the Pokémart and get Oak's package.
+All you can really do here right now is to enter the Pokémart and get Oak's package. Once you return, you can buy pokéballs very cheaply at the mart. Also to note is that you can purchase TM26 Earthquake for 7000 pokédollars at the mart here. The only way to proceed to Pewter City is through Route 22 to the west.
+***
+### Route 22
+Here there is a mandatory battle with your rival. If you struggle to win here, feel free to simply overlevel some wild Pokémon. Keep your Pikachu under level 16 though, as you'll want to use it during the Brock battle and that has a level cap of 15. My personal strategy is to catch a Meowth, overlevel it and make sure it learns Pay Day at lvl 16. Later it can learn Water Gun from a TM and is an infinite source of money as well as able to knock out any non-gym trainer quite trivially and long as you let it get all the xp from trainer battles and allow it to eventually evolve.
+
+New common Pokémon to catch here:
+
+Nidoran(f)
 ***
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/355385.png">
 
@@ -228,6 +235,7 @@ TM18: Counter
 TM19: Seismic Toss
 TM20: Waterfall
 TM21: Mega Drain
+TM23: Earthquake
 TM24: Thunderbolt
 TM28: Dig
 TM30: Teleport
