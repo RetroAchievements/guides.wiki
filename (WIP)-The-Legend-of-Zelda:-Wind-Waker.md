@@ -52,6 +52,8 @@ The equivalent of [Ignoramus Idolatry](https://retroachievements.org/achievement
 
 # Playthrough
 
+The playthrough below will focus on the minimum path required to finish the game, though a few side quests and key things may be mentioned early. The idea is to show one way of playing without needing much more than the minimum for [Glass Cannon (50)](https://retroachievements.org/achievement/438802).
+
 ## Part 1: A Taste of Adventure...and Stealth
 
 Get through the intro cutscene, and save right away. There are some missables right off the bat, and you don't want to deal with the three-four minutes of waiting.
