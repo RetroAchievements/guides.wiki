@@ -157,6 +157,7 @@ Pikachu
 Nidoran(f)
 - Growl
 - Scratch
+8. Bite
 
 Nidoran(m)
 - Leer
