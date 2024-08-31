@@ -52,6 +52,100 @@ The equivalent of [Ignoramus Idolatry](https://retroachievements.org/achievement
 
 # Playthrough
 
+## Part 1: A Taste of Adventure...and Stealth
+
+Get through the intro cutscene, and save right away. There are some missables right off the bat, and you don't want to deal with the three-four minutes of waiting.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/482087.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/399843">Granny's Stash (2)</a>
+<i>Find Grandma's hidden treasure.</i>
+</pre></big>
+
+You have to head to your house at the start, so go earn some money while you're at it. Crawl underneath the house through the opening, and you'll find the chest with some quick rupees.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500801.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/402392">Birthday Fine (1)</a>
+<i>Destroy the pot Sue-Belle's carrying and pay the full fine.</i>
+</pre></big>
+
+Upon leaving your house, you'll see Sue-Belle carrying a pot on her head. Use the other nearby pots and rocks and destroy the pot. Talk to Sue-Belle afterwards. If you earned Granny's Stash from earlier (or picked up 10 rupees from other means), you'll have enough for the fine.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500803.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/402393">Hog Wild (5)</a> <strong>Missable</strong>
+<i>Wrangle all 3 pigs on Outset Island without crawling or going indoors.</i>
+</pre></big>
+
+There are three small pigs around Outset Island. You can pick them up by getting close, though it's recommended to either lead them to water first, utilize all purpose bait (see below), or be very quiet while moving. This cheevo will pop when the third pig is standing up-right in the dedicated pig pen.
+
+For those wondering why this cheevo is not listed first, there is an interesting characteristic with this cheevo. As long as no pigs are brought in to the pen, you are able to enter and exit any building you want to reset the pig's positions. This can come in handy if you ever cause one pig to sink below the ground. Yes, this is a thing that can happen.
+
+Testing has not been done to see if any pigs in their pen stay in their pen in the early game. This is why it's recommended to save early.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500870.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/402934">With Enemies Like These (25)</a> <strong>Missable</strong>
+<i>Rescue Tetra from the 2 Bokoblins without using your sword and without leaving the area.</i>
+</pre></big>
+
+Continue the story until you enter the woods above Outset. Put your sword away until two Bokoblins fall down. If your sword is still out when they fall and the cheevo icon is still active, get far away from the Bokoblins without leaving the area and put it away to be safe. The best thing to do is bait the Bokoblins into attacking you, and watch as Friendly Fire is turned on for you. If you are lucky, the two will somehow attack each other to finish themselves off. If you are not so lucky, there should be some rocks you can throw for the final hit.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500800.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/402931">Ready for Hunting (3)</a>
+<i>Obtain the Bait Bag.</i>
+</pre></big>
+
+Right in the water by Outset's docks is Beedle's Shop Ship. Beedle appears in a few different islands, but this is your first (and best) opportunity to get the Bait Bag. It only costs 20 rupees, which shouldn't be an issue at this stage.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/482088.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/399844">Anchors Away (5)</a> <strong>Progression</strong>
+<i>Set sail from Outset Island with new friends.</i>
+</pre></big>
+
+After rescuing Tetra, get the wooden shield from your house and then speak to the pirates to get on board.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500804.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/402935">Ninja Warrior I (10)</a> <strong>Missable</strong>
+<i>Complete Niko's obstacle course within 20 seconds.</i>
+</pre></big>
+
+Save your game while on the ship, but ideally before talking with Niko. The good news is that you have as many attempts as you want: if the target time goes by, simply wait for the time to expire or hit the reset button early and you will get another chance.
+
+The best tip is to go from rope to platform quickly. Upon grabbing a rope, you can hit the A button to immediately jump off.
+
+A [video example by MrDynamite](https://www.youtube.com/watch?v=fyEJTPaZl2k) is available.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/482089.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/402961">Unarmed Robbery (10)</a> <strong>Missable</strong>
+<i>Open all chests in the Forsaken Fortress before retrieving your sword.</i>
+</pre></big>
+
+Save your game upon landing in the Forsaken Fortress. The challenge icon will stay up as long as you don't have your sword.
+
+There are four chests that count for this achievement: a map, compass, yellow rupee, and a piece of heart. Simply get them all and the cheevo is yours.
+
+For those going for [Glass Cannon (50)](https://retroachievements.org/achievement/438802), you will have to make a decision whether you want this to be the spare heart piece you want. If not, reset the game after earning this achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500805.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/402396">Carried by the Currents (3)</a> <strong>Progression</strong>
+<i>Meet the King of Red Lions.</i>
+</pre></big>
+
+Get your sword at the top of the Forsaken Fortress and meet up with the kidnapped maidens. Aryll is among them.
+
+Bad news: you are caught by the Helmaroc King and cast aside to the ocean.
+
+Good news: the King of Red Lions will rescue you. You have your new mission.
+
+# The Hyrulean Atlas
+
 # Credits
 
 * The RA Community in general.
