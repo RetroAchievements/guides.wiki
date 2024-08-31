@@ -181,3 +181,26 @@ Magikarp
 </pre>
 Type matchup changes
 <pre>Poison types resists dragon attacks</pre>
+TMs
+<pre>
+TM01: Mega Punch
+TM03: Swords Dance
+TM04: Headbutt
+TM05: Mega Kick
+TM08: Body Slam
+TM12: Water Gun
+TM13: Ice Beam
+TM14: Blizzard
+TM17: Submission
+TM18: Counter
+TM19: Seismic Toss
+TM20: Waterfall
+TM21: Mega Drain
+TM28: Dig
+TM30: Teleport
+TM34: Rock Throw
+TM38: Fire Blast
+TM39: Swift
+TM44: Rest
+TM45: Thunder Wave
+</pre>
