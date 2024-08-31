@@ -53,12 +53,13 @@ I recommend 2 playthroughs:
 
 - Backup your saves! The game only allow 3 save slots, I recommend making a copy of your save file for every Scenarios!
 - Interruption save is allowed for this playthrough. If you think you hit a certain milestone in the Scenario, or that you're going to try a risky move, it's a good idea to make interruption save.
-- Spread out your exp gain and level-up your commanders evenly. You'll want `Sabra` to be a `Dragon Knight`, and plenty of high-level high-rank spellcasters by the end of Scenario 18. If you need to power-level low level commanders, let high-level commanders stay at 9 HP and help weaken enemy troops.
-- Reload a save when any of your commanders die. We need them all to stay alive under the end for this playthrough.
+- `EXP` is the most important limited resource in the game. Try to optimize exp gain by killing every troops before killing enemy commanders.
+- Spread out your exp gain and level-up your commanders evenly. You'll want `Sabra` to be a `Dragon Knight`, and plenty of high-level high-rank spellcasters by the end of Scenario 18. If you need to train your low-level commanders, let high-level commanders stay at 9 HP and help weaken enemy troops.
+- Reload a save when any of your commanders die. We need them all to stay alive until the end for this playthrough.
 
 Below are the stage-by-stage walkthrough for each of the challenges.
 
-## Scenario 1
+## Scenario 1 - Escape from the castle
 
 <image align="left" src="https://media.retroachievements.org/Badge/132689.png" />
 
@@ -76,9 +77,14 @@ Repel all invaders attacking Castle Baltia in Scenario 1
 
 **Strategy & Tips**
 
-WIP
+- This is one of the hardest challenge to clear in the game, so it'll take quite a few tries.
+- There is an entire GameFAQs guide dedicated to clear this exact challenge: [GameFAQs - Scenario 1 Guide (GEN) by ZSJesse](https://gamefaqs.gamespot.com/genesis/586591-warsong/faqs/36578)
+  - Above guide tries to kill all enemies and let `Garett` gain exp optimally. IMO to make things easier, it is okay to make full use of `Baldarov` and the `King`, no need to be too greedy about leveling `Garett`. Optimizing `Garett`'s exp for this Scenario matters very little in the grand scheme of things.
+- Abuse 2 things:
+  - Enemy commanders will not actively attack you unless their troops are all wiped out. Use this to strategize.
+  - Standing on top of castle walls give you very high extra boost.
 
-## Scenario 2
+## Scenario 2 - To Sulras
 
 <image align="left" src="https://media.retroachievements.org/Badge/132692.png" />
 
@@ -96,9 +102,11 @@ Protect Mina from engaging in direct combat in Scenario 2
 
 **Strategy & Tips**
 
-WIP
+- It'll be easier to clear the challenge first, then replay the Scenario and clear optimally.
+- To clear the challenge, use `Garett` and his troops to block `Mina`'s path so she stays stuck at the bottom of the map. Just line `Garett` and his troops directly on top of `Mina` and put them in `Manual` mode. Then send `Baldarov` and his troops alone to kill all the enemies.
+- If played optimally, `Garett` should already be promoted to rank 2. I recommend going for the `Grand Knight` path for this playthrough, so promote him to `Knight`.
 
-## Scenario 3
+## Scenario 3 - Surprise Attack
 
 <image align="left" src="https://media.retroachievements.org/Badge/132696.png" />
 
@@ -116,9 +124,11 @@ Allow Thorne to reach level 5 in Scenario 3
 
 **Strategy & Tips**
 
-WIP
+- To clear the challenge is just a matter of patience. Let the enemies all go to `Thorne` and let him kill.
+- Just in case, you can let `Garett` and `Baldarov` stay just 1 space beside `Thorne` so at least he won't be surrounded.
+- You can also hire a few archers to protect him if he needs to heal.
 
-## Scenario 4
+## Scenario 4 - The Wood of Dead Souls
 
 <image align="left" src="https://media.retroachievements.org/Badge/132709.png" />
 
@@ -136,7 +146,8 @@ See to it at least one Great Slime is destroyed by combat in Scenario 4
 
 **Strategy & Tips**
 
-WIP
+- Reinforcements will appear at the left of the map after a few turns, so try to stay near the left so that when they appear, they'll be nearer to the enemies and hopefully they are able to kill one `Great Slime`.
+- If you have trouble staying alive, stay on the mountains.
 
 ## Scenario 5
 
