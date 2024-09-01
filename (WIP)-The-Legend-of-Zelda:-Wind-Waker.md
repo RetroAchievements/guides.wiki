@@ -391,7 +391,7 @@ Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 200
 
 ## Shark Island
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500823.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505460.png">
 <big><pre>
 <a href="https://retroachievements.org/achievement/439035">A Leaf in the Wind (25)</a> <strong>Missable</strong>
 <i>Clear the enemy gauntlet in the Shark Island grotto without getting hit 10 times and without using magic.</i>
