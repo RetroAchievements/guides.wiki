@@ -21,6 +21,8 @@ Here there is a mandatory battle with your rival. If you struggle to win here, f
 New common Pokémon to catch here:
 
 Nidoran(f), Nidoran(m), Vulpix, Mankey, Growlithe, Eevee, Spearow
+
+Rarely a Ditto can be found here too
 ***
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/355385.png">
 
@@ -245,6 +247,7 @@ Eevee
 - Tackle
 - Tail Whip
 8. Sand-Attack
+13. Quick Attack
 </pre>
 Type matchup changes
 <pre>Poison types resists dragon attacks</pre>
