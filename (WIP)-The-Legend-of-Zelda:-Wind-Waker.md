@@ -342,7 +342,7 @@ Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 200
 
 ## Throned Fairy Island
 
-## Needle Rock Island
+## Needle Rock Isle
 
 ## Islet of Steel
 
@@ -394,7 +394,7 @@ The Picto Box can only carry three pictures at a time. When you take a picture, 
 
 WiiU owners are able to take 12 pictures a day, and have all of them converted to figurines at once. Furthermore, a notice will appear when taking a Pictograph whether it will be good enough for Carlov to use. While the usage of the Tingle Bottle is not available for additional images, that is an optional tool in this case.
 
-Some characters come in "pairs". Usually taking a picture of one will result in both being counted. Some characters may also have alternate conditions available. Specific deviations will be mentioned below.
+There are some Legendary Pictographs that are a part of this quest. You can get them when the moon phase is correct and you've encounted the appropriate character in a cutscene before finishing the game. It's best to knock all of these out at once when you complete the Triforce.
 
 There are seven sub-rooms of the Nintendo Gallery, and each one is worth a cheevo.
 
@@ -406,31 +406,35 @@ There are seven sub-rooms of the Nintendo Gallery, and each one is worth a cheev
 <i>Obtain all Nintendo Gallery figurines in the Great Sea room via pictographs.</i>
 </pre></big>
 
+Tetra is missable, and she doesn't make it easy to get a good photo of her.
+
+Knuckle is also missable in the GameCube version: make sure to get his pictograph before getting every other character's first! If you don't have him by the time you complete the Triforce, make it a priority to do so.
+
 |User/Creature|Location|
 |-------------|--------|
-|Fairy||
-|Great Fairy||
-|Queen of Fairies||
-|Traveling Merchants||
-|Old Man Ho Ho||
-|Mako||
-|Niko||
-|Zuko||
-|Nudge||
-|Senza||
-|Gonzo||
-|Tetra||
-|Fishman||
-|King of Hyrule||
-|Princess Zelda||
-|Salvage Corp||
-|Salvatore||
-|Loot||
-|Beedle||
-|Tingle||
-|Ankle||
-|David Jr.||
-|Knuckle||
+|Fairy|Any of the Fairy Islands alongside Mother Isle of Mother and Child Isles are good locations.|
+|Great Fairy|Speak to Lenzo when the moon is in its Waning Gibbous phase.|
+|Queen of Fairies|Speak to Lenzo when the moon is in its Waning Crescent phase.|
+|Traveling Merchants|Bomb Island, Greatfish Isle, Child Isle of Mother and Child Isles. Yes, they are Gorons. Only one needs to be pictographed.|
+|Old Man Ho Ho|He has a telescope and looks out to see. Try Bomb Island, Flight Control Platform, Outset Island, Private Oasis, Crescent Moon Island, Northern Fairy Island, and Stone Watcher Island.|
+|Mako|Get Tetra's figurine.|
+|Niko|Get Tetra's figurine. A standalone opportunity also exists before the second trial.|
+|Zuko|Get Tetra's figurine.|
+|Nudge|Get Tetra's figurine.|
+|Senza|Get Tetra's figurine.|
+|Gonzo|Get Tetra's figurine.|
+|Tetra|Get it while you escort her to safety in Hyrule Castle.|
+|Fishman|All around the Great Sea near the islands. Watch for them jumping up and making a splash.|
+|King of Hyrule|Speak to Lenzo when the moon is in its Waxing Gibbous phase.|
+|Princess Zelda|Get the King of Hyrule's figurine. You could save and quit during the final battle, but that's not recommended.|
+|Salvage Corp|They travel around Pawprint Isle, Eastern Triangle Island, Western Fairy Island, and Northern Triangle Island.|
+|Salvatore|He's the bored mini-game person managing stations in Windfall Island and Spectacle Island.|
+|Loot|Works the Boating Course during the day, chills at the Windfall Island Cafe Bar at night.|
+|Beedle|Just enter Beedle's Shop Ship. Good recommendation spots include Outset Island, Forest Haven, Windfall Island, and Rock Spire isle.|
+|Tingle|The top of Tingle Island Tower|
+|Ankle|The guy in red clothes rotating Tingle Island Tower|
+|David Jr.|The guy in white clothes rotating Tingle Island Tower|
+|Knuckle|The guy in blue clothes on the base of Tingle Island. GameCube users needs to complete the Tingle Tuner tasks, while WiiU users need to find the Tingle Statues first instead.|
 
 ## Windfall Island Room
 
@@ -440,35 +444,37 @@ There are seven sub-rooms of the Nintendo Gallery, and each one is worth a cheev
 <i>Obtain all Nintendo Gallery figurines in the Windfall Island room.</i>
 </pre></big>
 
+Both Maggie's Father and Mila's Father have two different figurine variations depending on whether they are taken before or after clearing Forsaken Fortress. Either should do.
+
 |User/Creature|Location|
 |-------------|--------|
-|Minenco||
-|Anton||
-|Missy||
-|Kreeb||
-|Garrickson||
-|Pompie and Vera||
-|Zunari||
-|Tott||
-|Lenzo||
-|Killer Bees||
-|Mrs. Marie||
-|Joanna and Potova||
-|Maggie's Father||
-|Maggie||
-|Mila||
-|Mila's Father||
-|Gummy||
-|Kane||
-|Dampa||
-|Candy||
-|Linda||
-|Sam||
-|Gillian||
-|Gossack||
-|Cannon||
-|Doc Bandam||
-|Kamo||
+|Minenco|Usually outside of Doc Bandam's shop in Windfall, but can be seen in Lenzo's house when you enter from above.|
+|Anton|Green striped shirt guy who walks around Windfall. Eventually starts to date Linda.|
+|Missy|Windfall Island on the small dock somewhat near Zunari's Shop|
+|Kreeb|Near Windfall's Lighthouse|
+|Garrickson|Windfall Island: walks in a red jumpsuit|
+|Pompie and Vera|The gossiping adults of Windfall Island: get a picture of both of them.|
+|Zunari|Windfall Island: his shop by day, the auction house by night.|
+|Tott|Windfall Island by the solitary gravestone.|
+|Lenzo|The Pictograph Master of Windfall Island.|
+|Killer Bees|The group of four kids in Windfall's town square: get a picture of all four ideally.|
+|Mrs. Marie|The teacher of Windfall Island: check inside the School of Joy.|
+|Joanna and Potova|The gossiping kids of Windfall Island: get a picture of both of them.|
+|Maggie's Father|Outside of Windfall Island initially, but moves to the top floor of the auction house after Forsaken Fortress.|
+|Maggie|Lives in luxury in the top floor of the auction house after Forsaken Fortress.|
+|Mila|Works by Zunari's Shop after Forsaken Fortress.|
+|Mila's Father|The reverse of Maggie's Father.|
+|Gummy|Try the stone wall near the School of Joy.|
+|Kane|Usually by the main gate to town, but can be seen at the Cafe Bar.|
+|Dampa|Near the Bomb Shop at day, but in the Cafe Bar at night.|
+|Candy|Near the docks of Windfall at day, but in the Cafe Bar at night.|
+|Linda|In the town square by wooden stairs in Windfall. Eventually appears in the Cafe Bar as well, but by this point you already have Linda's picture.|
+|Sam|Sitting on the bench by Zunari's Shop.|
+|Gillian|Works in the Cafe Bar.|
+|Gossack|Gets startled easily in the Cafe Bar.|
+|Cannon|Inside the Windfall Island Bomb Shop. Getting a picture after Forbidden Woods is a good time to do so since he's not manning the counter.|
+|Doc Bandam|Has a potion shop in Windfall.|
+|Kamo|Sits on the steps towers Zunari's Shop during the day.|
 
 ## Outset Island Room
 
@@ -480,19 +486,20 @@ There are seven sub-rooms of the Nintendo Gallery, and each one is worth a cheev
 
 |User/Creature|Location|
 |-------------|--------|
-|Crab||
-|Mesa||
-|Jabun||
-|Orca||
-|Sturgeon||
-|Sue-Belle||
-|Aryll||
-|Grandma||
-|Wild Pig||
-|Rose||
-|Abe||
-|Joel||
-|Zill||
+|Crab|The beaches of Outset Island, Headstone Island, and Gale Isle are good spots|
+|Mesa|Outset Island usually cutting grass: has a sickle.|
+|Jabun|Speak to Lenzo when the moon is in its Last Quarter.|
+|Orca|Outset Island, always in his house|
+|Sturgeon|Outside Island, lives above Orca|
+|Sue-Belle|Outset Island, carries the pot above her head|
+|Seagulls|Outset Island around Aryll's lookout tower is a recommended spot, though they can be spotted around many of the islands.|
+|Aryll|Get Grandma's figurine|
+|Grandma|Outset Island inside your house|
+|Wild Pig|Size doesn't matter for this pigs. Try Outset Island or Windfall Island.|
+|Rose|Outset Island. She lives in the house by the pig pen.|
+|Abe|Outset Island: manages the pigs.|
+|Joel|Outset Island: the child with the stick.|
+|Zill|Outset Island: the child with the forever hanging booger.|
 
 ## Forsaken Fortress Room
 
@@ -502,26 +509,30 @@ There are seven sub-rooms of the Nintendo Gallery, and each one is worth a cheev
 <i>Obtain all Nintendo Gallery figurines in the Forsaken Fortress room.</i>
 </pre></big>
 
+This gallery contains bosses, mini-bosses, and strong enemies. Needless to say, plenty of one and two shot opportunities here.
+
+Any of the non-unique mini-bosses can found in the Savage Labyrinth.
+
 |User/Creature|Location|
 |-------------|--------|
 |Darknut|Tower of the Gods (miniboss), Overlook Island, Stone Watcher Island, Shark Island, Ice Ring Isle, Wind Temple|
-|Gohdan||
+|Gohdan|Tower of the Gods Boss. Unlike other bosses, you can return after this one is defeated and get a picture then.|
 |Darknut|Earth Temple (yes, this is a different variation). Possible sightings may include the Savage Labyrinth, but this has not been tested.|
-|Wizzrobe||
-|Red Wizzrobe|Wind Temple Miniboss|
+|Wizzrobe|Any basic variant will do. They first appear in Temple of the Gods, but the Great Sea platforms may offer good solo opportunities for pictures.|
+|Red Wizzrobe|Wind Temple Miniboss. Unlike other mini-bosses, this one only appears here. VERY annoying to capture in a pictograph: make sure no other enemy is in the frame!|
 |Mighty Darknut|Hyrule Castle's final dive|
-|Moblin||
-|Phantom Ganon||
-|Stalfos||
-|Jalhalla||
-|Ganondorf||
-|Helmaroc King||
-|Mothula||
-|Puppet Ganon||
-|Molgera||
-|Kalle Demos||
-|Gohma||
-|Big Octo||
+|Moblin|Dragon Roost Cavern miniboss: appears in Forbidden Woods, Forsaken Fortress, and Earth Temple afterwards alongside other caves.|
+|Phantom Ganon|Forsaken Fortress and Ganon's Tower|
+|Stalfos|Earth Temple as a mini-boss, Overlook Island in a cave. Sometimes can be summoned by a Wind Temple Wizzrobe.|
+|Jalhalla|Earth Temple Boss, Ganon's Tower rematch.|
+|Ganondorf|Speak to Lenzo on the night of a Full Moon. Technically you could save and quit during the final battle, but that's not recommended.|
+|Helmaroc King|Forsaken Fortress Boss. This is your only shot.|
+|Mothula|Either grounded or flying variant will do. Forbidden Woods is the main location, though Dragon Roost Island's cave has a few too.|
+|Puppet Ganon|Ganon's Tower as the penultimate boss. Consider saving and quitting after getting a picture but before defeating him.|
+|Molgera|Wind Temple Boss, Ganon's Tower rematch.|
+|Kalle Demos|Forbidden Woods Boss, Ganon's Tower rematch. You can get a picture of Kalle Demos while it's hanging on the ceiling.|
+|Gohma|Dragon Roost Cavern Boss (WiiU or New Game Plus), Ganon's Tower rematch.|
+|Big Octo|The waters by Seven-Star Isles, Tingle Island, Fire Mountain, Private Oasis, Diamond Steppe Island, Two-Eye Reef|
 
 ## Enemies Room
 
@@ -531,27 +542,29 @@ There are seven sub-rooms of the Nintendo Gallery, and each one is worth a cheev
 <i>Obtain all Nintendo Gallery figurines in the enemies room.</i>
 </pre></big>
 
+Most enemies below can also be found in the Savage Labyrinth.
+
 |User/Creature|Location|
 |-------------|--------|
-|Floormaster||
-|Magtail||
-|Keese and Fire Keese||
-|Bokoblin||
-|Bubble||
-|Rat||
-|Boko Baba||
-|Miniblin||
-|ChuChu||
-|Peahat||
-|Gyorg||
-|Octorok||
-|Seahat||
-|Kargaroc||
-|Armos||
-|Armos Knight||
-|Morth||
-|Poe||
-|ReDead||
+|Floormaster|Forsaken Fortress, Earth Temple, Wind Temple, and Diamond Steppe Island's cave|
+|Magtail|Dragon Roost Cavern, Fire Mountain, Star Island, and Bomb Island|
+|Keese and Fire Keese|Either Keese will reward the figurine for both. Just use Dragon Roost Cavern, but they appear in many places.|
+|Bokoblin|Any variant of Bokoblin will do. Check the sea platforms, Dragon Roost's secret cave, etc.|
+|Bubble|Tower of the Gods, Wind Temple, Earth Temple. Any variant will do.|
+|Rat|Any variant will do. Try Dragon Roost Cavern, Private Oasis, or some Great Sea Submarines.|
+|Boko Baba|Forest Haven, Forbidden Woods|
+|Miniblin|Any variant will do. Forsaken Fortress, Star Island, and Crescent Moon Island are good locations.|
+|ChuChu|Any variant will do. They are in most dungeons. The Blue Chu Chu locations are mentioned in the Atlas section above.|
+|Peahat|Forbidden Woods, Pawprint Isle, and Wind Temple are good photo locations. Forest Haven is technically possible, but not recommended.|
+|Gyorg|All around the Great Sea. Some like to hang around Crescent Moon Island.|
+|Octorok|Either variant will do. Try Forest Haven while going up to visit the Deku Tree.|
+|Seahat|The Great Sea in general, though the Star Belt Archipelago may have better photo opportunities.|
+|Kargaroc|All over the Great Sea platforms, though you may have better options at Dragon Roost Cavern, Bird's Peak Rock, and Needle Rock Isle.|
+|Armos|Tower of the Gods, Wind Temple, Stone Watcher Island|
+|Armos Knight|Tower of the Gods, Wind Temple, Overlook Island|
+|Morth|Forbidden Woods, Pawprint Isle, Dragon Roost Island secret cave are guaranteed locations. Don't rely on Wind Temple.|
+|Poe|Earth Temple|
+|ReDead|Earth Temple (with some in the Private Oasis)|
 
 ## Dragon Roost Island Room
 
@@ -561,26 +574,30 @@ There are seven sub-rooms of the Nintendo Gallery, and each one is worth a cheev
 <i>Obtain all Nintendo Gallery figurines in the Dragon Roost Island room.</i>
 </pre></big>
 
+Kogoli can be missed forever. Get his picture before Medli is awakened as a sage.
+
+Cyclos goes away once you unlock the Ballad of Gales.
+
 |User/Creature|Location|
 |-------------|--------|
-|Medli||
-|Laurto||
-|Komali||
-|Chieftain||
-|Kogoli||
-|Pashli||
-|Skett and Akoot||
-|Koboli||
-|Baito||
-|Hoskit||
-|Quill||
-|Valoo||
-|Zephos and Cyclos||
-|Ilari||
-|Namali||
-|Basht and Bisht||
-|Obli||
-|Willi||
+|Medli|Dragon Roost Island initially, Earth Temple at the end|
+|Laurto|Speak to Lenzo when the moon is in its First Quarter.|
+|Komali|Dragon Roost Island: best to wait until after completing Wind Temple.|
+|Chieftain|His room in Dragon Roost Island after the Cavern is completed.|
+|Kogoli|Just oustide the door by the Postman's Desk.|
+|Pashli|Walking around the Mail Center|
+|Skett and Akoot|Both guard the Rito Chieftan's Room: get a picture of both at once.|
+|Koboli|Usually by the Mail Center|
+|Baito|Outside Dragon Roost initially, but works at Postman's desk later|
+|Hoskit|Waits outside the Chieftan's room|
+|Quill|Automatically acquired when you have the Chieftain's figurine|
+|Valoo|Top of Dragon Roost Cavern|
+|Zephos and Cyclos|Either Mother and Child Isles, Northern Triangle Island, or Shark Island. Zephos is free if you get Cyclos.|
+|Ilari|Initially Dragon Roost Island, but also found in Windfall's Cafe Bar while dealing with Maggie's Faster|
+|Namali|Wandering inside Dragon Roost Island|
+|Basht and Bisht|Two guards not always seen together in Dragon Roost Island: only one needs to be picto-graphed.|
+|Obli|Flight Control Platform: pay to try the mini-game and you can get a picture.|
+|Willi|Flight Control Platform: this one doesn't cost rupees.|
 
 ## Forest Haven Room
 
@@ -590,22 +607,24 @@ There are seven sub-rooms of the Nintendo Gallery, and each one is worth a cheev
 <i>Obtain all Nintendo Gallery figurines in the Forest Haven room.</i>
 </pre></big>
 
+All of the Koroks initially start in Forest Haven. Once you clear Forbidden Woods, most will move to their new locations. Only the new locations will be mentioned for brevity.
+
 |User/Creature|Location|
 |-------------|--------|
-|Makar||
-|Fado||
-|Deku Tree||
-|Elma||
-|Hollo||
-|Olivio||
-|Drona||
-|Rown||
-|Irch||
-|Linder||
-|Aldo||
-|Oakin||
-|Carlov||
-|Manny||
+|Makar|Forbidden Woods just after defeating Kalle Demos, Forest Haven before starting Wind Temple, Wind Temple afterwards|
+|Fado|Speak to Lenzo when the moon is a Waxing Crescent.|
+|Deku Tree|Forest Haven|
+|Elma|Needle Rock Isle|
+|Hollo|Potion Cave in Forest Haven|
+|Olivio|Eastern Fairy Island|
+|Drona|Private Oasis|
+|Rown|Child Isle of Mother and Child Isles|
+|Irch|Shark Island|
+|Linder|Greatfish Isle|
+|Aldo|Cliff Plateau Isles|
+|Oakin|Star Island|
+|Carlov|Nintendo Gallery|
+|Manny|Nintendo Gallery: may be outside at first|
 
 ## The Final Figurine
 
