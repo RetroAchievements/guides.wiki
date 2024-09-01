@@ -147,6 +147,7 @@ Spearow
 - Growl
 - Leer
 - Peck
+15. Fury Attack
 
 Pikachu
 - Thundershock
