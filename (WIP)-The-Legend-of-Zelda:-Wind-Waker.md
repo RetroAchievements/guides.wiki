@@ -390,7 +390,7 @@ The Nintendo Gallery is one of the first collection sidequests that speedrunners
 
 As a reminder, you must first earn earn the Deluxe Picto Box. GameCube users must earn [Apprentice Pictographer](https://retroachievements.org/achievement/404243) and [Let There Be Light](https://retroachievements.org/achievement/430033). WiiU owners only need to become the Apprentice Pictographer for the Deluxe Picto Box. Then, you must photograph everyone.
 
-The Picto Box can only carry three pictures at a time. When you take a picture, you must hope to have a good view of the face and body. Visit Carlov in Forest Haven to turn any good pictures to figurines. Carlov can only turn one pictograph into a figurine per day. Utilize the Song of Passing (via [From Dusk 'til Dawn](https://retroachievements.org/achievement/439047) to have this process go by quicker.
+The Picto Box can only carry three pictures at a time. When you take a picture, you must hope to have a good view of the face and body. Visit Carlov in Forest Haven to turn any good pictures to figurines. Carlov can only turn one pictograph into a figurine per day. Utilize the Song of Passing (via [From Dusk 'til Dawn](https://retroachievements.org/achievement/439047)) to have this process go by quicker.
 
 WiiU owners are able to take 12 pictures a day, and have all of them converted to figurines at once. Furthermore, a notice will appear when taking a Pictograph whether it will be good enough for Carlov to use. While the usage of the Tingle Bottle is not available for additional images, that is an optional tool in this case.
 
