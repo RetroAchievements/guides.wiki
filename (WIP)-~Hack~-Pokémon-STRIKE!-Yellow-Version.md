@@ -163,6 +163,7 @@ Nidoran(f)
 Nidoran(m)
 - Leer
 - Tackle
+9. Horn Attack
 
 Vulpix
 - Ember
