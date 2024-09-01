@@ -355,7 +355,7 @@ Overthrow Emperor Pythion without killing his Chief Commander in Scenario 12
   - To make the `Chief Commander` move out of the way, kill all his troops. He will move out and attack your units.
 
 
-## Scenario 13
+## Scenario 13 - The City of Stone Statues
 
 <image align="left" src="https://media.retroachievements.org/Badge/133143.png" />
 
@@ -373,9 +373,15 @@ Bring only Mina and Sabra with Garett, rescue Lance, and win together in Scenari
 
 **Strategy & Tips**
 
-WIP
+- This is the most annoying Scenario to play.
+- I recommend quickly clear the challenge, and then restart to play optimally.
+- To clear the challenge, have `Sabra` quickly go up and rescue `Lance`, then quickly kill all enemy commanders to win.
+- Since the `Basilisks` are so annoying, I recommend to just quickly kill them without worrying too much about losing exp.
+  - You can optimize your exp kills from the ants and slimes.
+- Remember to rescue `Lance` just before you clear the Scenario.
 
-## Scenario 14
+
+## Scenario 14 - Wolf Pack
 
 <image align="left" src="https://media.retroachievements.org/Badge/133152.png" />
 
@@ -393,7 +399,10 @@ Protect all Citizens from any attack using only Thorne, Garett, and two other co
 
 **Strategy & Tips**
 
-WIP
+- It is better to clear the challenge achievement, and then restart and play optimally.
+- To clear the challenge, bring `Garett`, `Thorn`, and 2 strongest commanders with archers. Quickly kill the enemy commanders to end the stage.
+- Try to spread out the exp to the commanders that need them the most.
+
 
 ## Scenario 15
 
@@ -413,7 +422,13 @@ Disregard the Priest and take out the Dragon with your own power in Scenario 15
 
 **Strategy & Tips**
 
-WIP
+- I'd skip the challenge for now. Go up and summon the help for this playthrough.
+  - We can take on this challenge achievement during the no-troop playthrough, since we'll be having a `Ranger` (or two).
+- But if you still intend to take on this challenge in this run:
+  - Give `Warsong` and `Evil Axe` to the 2 strongest commanders you have (probably `Garett` and `Sabra`).
+  - Save up some MP of your spellcasters.
+  - When you're ready, make an interruption save, spam all your spells on the `Dragon` to lower its HP as much as possible, then use your 2 strongest commanders to kill him, all within the same turn.
+
 
 ## Scenario 16
 
@@ -433,7 +448,15 @@ Pick up the Dragon Slayer with Calais before Turn 12 in Scenario 16
 
 **Strategy & Tips**
 
-WIP
+- To clear the challenge, deploy `Calais` to the left-most position with an army of guardmen.
+  - Use the guardmen to kill the slimes, and make `Calais` run non-stop.
+  - Make an interruption save just before she pick up the sword. After she pick it up, reload the save. It is better to let someone stronger to pick up the sword to kill the `Dragon` easier.
+- You can also choose to ignore the challenge for now. We can clear it in the no-troop run if you intend to make `Calais` into a `Ranger`.
+  - `Ranger` run a lot faster and she can reach the sword with less turns if unobstructed.
+- To kill the `Dragon`, use the same strategy as before:
+  - Save up some MP for all your spellcasters.
+  - Make interruption save, spam your spells on the `Dragon` to lower its HP as much as possible, then kill them with the strongest commanders within the same turn.
+
 
 ## Scenario 17
 
