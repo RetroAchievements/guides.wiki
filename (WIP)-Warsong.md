@@ -59,6 +59,7 @@ I recommend 2 playthroughs:
 
 Below are the stage-by-stage walkthrough for each of the challenges.
 
+
 ## Scenario 1 - Escape from the castle
 
 <image align="left" src="https://media.retroachievements.org/Badge/132689.png" />
@@ -283,7 +284,6 @@ On offense, land over 50 hits with Tiberion riding a Crocodile or Serpent during
 > Reminder: If you haven't already, now is a good time to reload your save from Scenario 7 and clear the **Tenacious Rival** achievement.
 
 
-
 ## Scenario 10 - Castle on the Water
 
 <image align="left" src="https://media.retroachievements.org/Badge/133102.png" />
@@ -408,7 +408,7 @@ Protect all Citizens from any attack using only Thorne, Garett, and two other co
 - Try to spread out the exp to the commanders that need them the most.
 
 
-## Scenario 15
+## Scenario 15 - Roar of the Dragon
 
 <image align="left" src="https://media.retroachievements.org/Badge/133155.png" />
 
@@ -434,7 +434,7 @@ Disregard the Priest and take out the Dragon with your own power in Scenario 15
   - When you're ready, make an interruption save, spam all your spells on the `Dragon` to lower its HP as much as possible, then use your 2 strongest commanders to kill him, all within the same turn.
 
 
-## Scenario 16
+## Scenario 16 - In the Darkness
 
 <image align="left" src="https://media.retroachievements.org/Badge/133159.png" />
 
@@ -489,7 +489,7 @@ Pick only Calais, Sabra, Tiberon, and use them to keep Garett out of direct comb
 - Nothing special here. Just play like normal. Read a GameFAQs guide if you need help.
 
 
-## Scenario 18
+## Scenario 18 - Seneferia
 
 <image align="left" src="https://media.retroachievements.org/Badge/133168.png" />
 
@@ -542,7 +542,7 @@ With a well-positioned, leveled, and classed party, instantly crush Mortimus on 
   - If you still need exp (to promote commanders still yet to reach their rank 3 class), restart and level them up.
 
 
-## Scenario 20
+## Scenario 20 - The Confinement of Darkness
 
 <image align="left" src="https://media.retroachievements.org/Badge/133172.png" />
 
