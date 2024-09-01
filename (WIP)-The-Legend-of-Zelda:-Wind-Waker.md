@@ -244,7 +244,7 @@ Each Submarine will be covered in the Atlas below.
 <i>Open the optional treasure chests in all secret caves.</i>
 </pre></big>
 
-Each cave will be covered below. Remember that Pawprint has two caves.
+The term secret cave and grotto will be used interchangeably throughout this guide. Each cave will be covered below. Remember that Pawprint has two caves.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500814.png">
 <big><pre>
@@ -354,35 +354,217 @@ Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 200
 
 ## Bomb Island
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Goron Trader|One of three locations.|
+|Ghost Ship|One possible location depending on the moon phase.|
+|Submarine/Bottle|Get to the other end and the prize is yours.|
+|Lookout Platform|Defeat the enemies to reveal the chest.|
+|Grotto Chest/Piece of Heart|Use the Bombs or Power Bracelets to open the grotto. Utilize the magtails to weigh down switches and reveal your prize.|
+|Piece of Heart|Salvage when you view Treasure Chart 20.|
+
 ## Bird's Peak Rock
 
-## Diamonde Steppe Island
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Blue ChuChu|Use the Grappling Hook to latch onto a peg above the steel door, and the Chu will greet you there.|
+|200 Rupees|Salvage when you view Treasure Chart 36.|
+
+## Diamond Steppe Island
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Big Octo/Rupees|Defeat the 8 eyed Big Octo.|
+|Ghost Ship|One possible location depending on the moon phase.|
+|Blue ChuChu|While climbing to the Grotto (use the Hookshot), you'll run into this one.|
+|Special Chart (Ghost Ship)|Navigate the warp jar maze.|
+|Grotto Chest|Find the other chest within the warp jar maze.|
+|Piece of Heart|Salvage when you view Treasure Chart 23.|
 
 ## Five-Eye Reef
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Treasure Chart 41|Defeat all ships and cannons within the reef using Bombs, and use the Deku Leaf to claim the reward.|
+|Lookout Platform|Destroy the cannons, then use the Deku Leaf to reach the chest.|
+|200 Rupees|Salvage when you view Treasure Chart 12.|
+
 ## Shark Island
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500823.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439035">A Leaf in the Wind (25)</a> <strong>Missable</strong>
+<i>Clear the enemy gauntlet in the Shark Island grotto without getting hit 10 times and without using magic.</i>
+</pre></big>
+
+Activate the four switches (you will need the Iron Boots and Skull Hammer for two of them). Then enter and pray to the Three Goddesses. The Miniblins will be the worst enemies you fight for they spawn infinitely until you have the final challenge of three Darknuts at the same time. Two Wizzrobes also join in to spoil the fun: take them out as soon as you can. You can heal all you want, but once you get hit for the 10th time, that is it.
+
+For those doing this during their three heart run, watch out for jump attacks. The enemies can use them too, complete with the double damage effect. Darknut attacks can cause you to lose two hearts!
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Korok|Irch is freely available on this island.|
+|200 Rupees|Salvage when you view Treasure Chart 16.|
 
 ## Southern Fairy Island
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500823.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439035">Gunboat Diplomacy (10)</a>
+<i>Be able to carry 99 bombs.</i>
+</pre></big>
+
+Use bombs to access this Great Fairy. If you are out of bombs, Fire Arrows work in a pinch.
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Treasure Chart 40/Sea Platforms (x2)|Destroy the cannons on the platforms. One chest contains the chart: the other isn't as great but must be opened regardless.|
+|Piece of Heart|Salvage when you view Treasure Chart 4.|
+
 ## Ice Ring Isle
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Treasure Chart 36|Melt the ice surrounding the treasure chest with the Fire Arrows.|
+|Grotto Chest|Use the Iron Boots you just got and enter the secret grotto. Defeat the enemies within.|
+|200 Rupees|Salvage when you view Treasure Chart 17.|
 
 ## Forest Haven
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Treasure Chart 3|It's on a remote island within the Forest Haven. You'll need the Deku Leaf and Grappling Hook for it.|
+|Treasure Charts 1, 15|Located within the Forbidden Woods.|
+|Piece of Heart|Salvage when you view Treasure Chart 31.|
+
 ## Cliff Plateau Isles
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Grotto Chest|Enter the grotto. Get on top via the Deku Babas, and fall onto the chest.|
+|Blue ChuChu|Get to the other end of the grotto with the Deku Leaf. The chu waits for you there.|
+|Treasure Chart 13|Beside the Blue ChuChu.|
+|Korok|Aldo waits for you after completing the grotto.|
+|Lookout Platform|The prize is free if you can climb up.|
+|Triforce Piece|Salvage when you decipher Triforce Chart 5.|
 
 ## Horseshoe Island
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Blue ChuChu|By the second golf hole. This one only shows up at night.|
+|Treasure Chart 8|Complete your round of golf, then enter the grotto. The treasure is inside.
+|Treasure Chart 28|Complete your round of golf, then hookshot to the treasure chest in the middle.|
+|Lookout Platform (x2)|Both chests are free for the taking.|
+|200 Rupees|Salvage when you view Treasure Chart 9.|
+
 ## Outset Island
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497253.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430057">En Garde (5)</a>
+<i>Win a Piece of Heart from Orca for your sword proficiency.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500847.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430057">First Intention (5)</a>
+<i>Score 1,000 hits on Orca during sword training. </i>
+</pre></big>
+
+This is a game of patience. Attack when you feel you can, but pay attention to when Orca is about to attack. It may be better to adopt a more defensive play here: blocking instead of parrying could be more successful.
+
+Note that there are technically rewards that can be skipped if you get 500 right away instead of 100 or 300, but they are not covered in achievements at this time.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500848.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444198">Like a Record, Baby (3)</a>
+<i>Learn the Hurricane Spin.</i>
+</pre></big>
+
+Give Orca 10 Knight Crests. Defeat enough Darknuts and this should be easily obtainable.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495678.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/423383">Deep Pockets (10)</a>
+<i>Obtain the largest wallet.</i>
+</pre></big>
+
+Return to the Outset Woods with Bombs or the Power Bracelets. Take out the big rock and gain the wallet.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500865.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/423383">Bait Marks the Spot (3)</a>
+<i>Collect the rare treasure that the black pig can dig up on Outset Island.</i>
+</pre></big>
+
+Return to Outset with the Power Bracelets and some All Purpose Bait. Escort the big pig to the fields on the other side of the island, and use the Bait to entice it to dig for the Piece of Heart.
+
+If you attack or throw this pig willy nilly, it may feel like attacking you. This pig can cause more damage thatn even Ganondorf!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500860.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444203">Through Fire and Water (10)</a>
+<i>Complete the Savage Labyrinth.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500861.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444197">Lasting Trauma (50)</a>
+<i>Complete the Savage Labyrinth without losing more than a total of 15 hearts and without using magic.</i>
+</pre></big>
+
+Have both Power Bracelets and Mirror Shield alongside whatever else you feel you need. This is a long gauntlet of floors with minimal rest floors, and even those floors will heal you for 2 or 3 hearts at best in the early going. This is a long process, so consider bringing with you some Soup from Grandma.
+
+If going for the challenge cheevo, good luck. Be very careful when doing spin attacks: if you hold the charge too long, you will do the Hurricane Spin, which uses magic. Any damage healed will **not** undo the lost health for the purposes of this challenge: if you enter with 14 hearts, heal at 4 hearts remaining, and lose 5 more, that's it. Exercise extreme patience and caution. If you've already earned [Cave of Despair](https://retroachievements.org/achievement/417494) from [Twilight Princess](https://retroachievements.org/game/3934), this one is (probably) easier.
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Triforce Piece|Salvage when you decipher Triforce Chart 4.|
 
 ## Headstone Island
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Piece of Heart|Using the Bait Bag and Hyoi Pear, guide a seagull to the top of the island.|
+|Treasure Chart 14|Enter the submarine and get to the other side.|
+|Treasure Charts 12 and 20|Inside Earth Temple.|
+|200 Rupees|Salvage when you view Treasure Chart 40.|
+
 ## Two-Eye Reef
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Big Octo/Double Magic|Defeat the 4 eyed Big Octo.|
+|Treasure Chart 13|Defeat all ships and cannons within the reef using Bombs, and use the Deku Leaf to claim the reward.|
+|Lookout Platform|The prize is free if you can climb up.|
+|Triforce Piece|Salvage when you decipher Triforce Chart 8.|
 
 ## Angular Isles
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Piece of Heart|Just get to the top of the island.|
+|Blue ChuChu|Near the Piece of Heart mentioned above.|
+|Rupee Grotto|Use the Deku Leaf or Hooshot to enter the grotto, then use the Mirror Shield to earn the reward.|
+|Piece of Heart|Salvage when you view Treasure Chart 15.|
+
 ## Boating Course
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Blue ChuChu|Use the Deku Leaf or Hookshot to go towards the grotto. The Chu will appear by it.|
+|Special Chart (Submarine)|Enter the grotto mentioned above. Hit the crystals with a Boomerang, Bow, or Hookshot.|
+|Special Chart (Sea Hearts)|Salvage when you view Treasure Chart 32.|
+
 ## Five-Star Isles
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Lookout Platform|Destroy the Cannons with the Bombs or Boomerang.|
+|Submarine/Piece of Heart|Defeat the enemies inside the sub.|
+|Ghost Ship|One possible location depending on the moon phase.|
+|Piece of Heart|Salvage when you view Treasure Chart 33.|
 
 # The Nintendo Gallery
 
