@@ -286,6 +286,10 @@ The WiiU version has a longer time limit of 30 minutes, and you can see how long
 
 Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 2000 units across by 2000 units down. Islands will be listed from Top Left to Bottom Right.
 
+Note that the majority of the descriptions found assume the GameCube version. The WiiU version changes some items around, and places five rewards behind new treasure charts that replace the Triforce charts. There shouldn't be many difficulties, however.
+
+As a general note, the Salvage Corp go around different islands. Talk to them once for Treasure Chart 34.
+
 ## Forsaken Fortress
 
 ## Star Island
@@ -302,6 +306,11 @@ Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 200
 
 ## Four-Eye Reef
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Treasure Chart 19|Defeat all ships and cannons within the reef using Bombs, and use the Deku Leaf to claim the reward.|
+|Special Chart (Fairies)|Salvage when you view Treasure Chart 41.|
+
 ## Mother & Child Islands
 
 ## Spectacle Island
@@ -310,47 +319,257 @@ Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 200
 
 ## Pawprint Isle
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Blue ChuChu|Hop on one of the smaller rock platforms and this one should spawn.|
+|Sea Platform|Defeat the enemies to spawn this chest.|
+|ChuChu Grotto Cave (x4)/Piece of Heart|Come here with Bombs or the Power Bracelets to get everything in one sitting. There's one chest with no obstacles, two needing the Bombs/Power Bracelets, and one requiring the Grappling Hook. One of those chests has a Piece of Heart.|
+|Wizzrobe Grotto Cave|Use the Hookshot to reach this grotto, and defeat the enemies within.|
+|Piece of Heart|Salvage when you view Treasure Chart 30.|
+
 ## Dragon Roost Island
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500808.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439025">Part-Time Clerk (5)</a>
+<i>Complete the first letter-sorting sidequest.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500851.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444185">A Mother's Thanks (1)</a>
+<i>Receive a letter from the mother of Baito, the part-time mail sorter on Dragon Roost Island. </i>
+</pre></big>
+
+Sort 15 letters in the Post Office in 30 seconds for the first cheevo. Then sort 20 letters. Finally, sort 25 letters.
+
+At this point, leave the area and return. Baito wants to see a 25 letter sort. Do so, and mail the letter he asks you to. You'll get a reply an in-game day or so later with your reward.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506522.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/431148">Birds of a Feather (5)</a>
+<i>Receive a reward in the mail for helping a Rito collect Golden Feathers.</i>
+</pre></big>
+
+One of the Rito guards wants 20 golden feathers to give to his girlfriend. Provide the feathers, and the girlfriend will mail you the Piece of Heart later.
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Piece of Heart|This one will happen automatically after clearing Forbidden Woods. Blame the Rito Chieftain if your [Glass Cannon](https://retroachievements.org/achievement/438802) run fails at this point.|
+|Grotto Cave|Destroy the boulder with Bombs or Power Bracelets, and then defeat the enemies in each room. If you are feeling lazy, consider Fire Arrows.|
+|200 Rupees|Salvage when you view Treasure Chart 39.|
 
 ## Flight Control Platform
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500831.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430459">Controlled Flight Into Water (5)</a>
+<i>Set a new record at the Flight Control Platform.</i>
+</pre></big>
+
+You need a full magic meter for this challenge. Pay the entry fee, adjust the wind, and glide with the Deku Leaf. Make sure to catch one or two cyclones to gain an altitude boost, but keep moving forward.
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Submarine/Special Chart (Platforms)|You'll need the Bow or Hookshot to clear this challenge and get the prize.|
+|Special Chart (Island Hearts)|Salvage when you view Treasure Chart 19.|
+
 ## Western Fairy Island
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500831.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439042">Adept Archery (3)</a>
+<i>Be able to carry 60 arrows.</i>
+</pre></big>
+
+Use the Skull Hammer to access this Great Fairy.
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Lookout Platform|Just climb up and get the chest.|
+|200 Rupees|Salvage when you view Treasure Chart 8.|
 
 ## Rock Spire Island
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Bottle|Purchase for 500 rupees. WiiU owners won't need a wallet for this one, but if you are on GameCube, hope you have one!|
+|Treasure Chart 4|Purchase for 900 rupees. Hope you have a wallet!|
+|Piece of Heart|Purchase for 950 rupees. Hope you have a wallet!|
+|Grotto Cave/Treasure Chart 37|Use Bombs to blow up the rocks and get into this grotto. Defeat the Keese inside.|
+|Blue ChuChu|This one should be on the way to the above grotto.|
+|Sea Platform (x3)|Destroy all of the cannons. One chest can be grabbed easily, but the other two need the Deku Leaf.|
+|Piece of Heart|Salvage when you view Treasure Chart 2.|
+|Piece of Heart|Destroy the gunboats near the island. One of them offers this upon salvaging.|
+
 ## Tingle Island
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Big Octo/Piece of Heart|Defeat the 12 eyed Big Octo.|
+|Blue ChuChu|Check near the sign.|
+|200 Rupees|Salvage when you view Treasure Chart 10.|
 
 ## Northern Triangle Island
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Special Chart (Big Octos)|Salvage when you view Treasure Chart 26.|
+
 ## Eastern Fairy Island
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495682.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/423384">Kaboom (5)</a>
+<i>Be able to carry 60 bombs.</i>
+</pre></big>
+
+Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a pinch.
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Sea Platform|Destroy the cannons and subdue the enemies on this platform.|
+|200 Rupees|Salvage when you view Treasure Chart 3.|
 
 ## Fire Mountain
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Big Octo/Rupees|Defeat the 8 eyed Big Octo.|
+|Sea Platform (x2)|One chest is freely available, but a second requires destroying the cannons.|
+|Treasure Chart 27|The optional chest within the Oasis basement.|
+|200 Rupees|Salvage when you view Treasure Chart 37.|
+
 ## Star Belt Archipelago
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Ghost Ship|One possible location depending on the moon phase.|
+|Sea Platform|This one is free for the taking.|
+|200 Rupees|Salvage when you view Treasure Chart 27.|
 
 ## Three-Eye Reef
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Treasure Chart 32|Defeat all ships and cannons within the reef using Bombs, and use the Deku Leaf to claim the reward.|
+|Piece of Heart|Salvage when you view Treasure Chart 38.|
+
 ## Greatfish Isle
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Goron Trader|One of three locations.|
+|Ghost Ship|One possible location depending on the moon phase.|
+|Korok|Linder is on the small spiral island.|
+|Piece of Heart|Use the Deku Leaf to glide to the upper alcove.|
+|Triforce Piece|Salvage when you decipher Triforce Chart 1.|
 
 ## Cyclops Reef
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Lookout Platform|Destroy the enemies, and the chest will spawn.|
+|Treasure Chart 21|Defeat all ships and cannons within the reef using Bombs, and use the Deku Leaf to claim the reward.|
+|Special Chart (Light Rings)|Salvage when you view Treasure Chart 21. Yes, you can get this one immediately.|
+
 ## Six-Eye Reef
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Treasure Chart 26|Defeat all ships and cannons within the reef using Bombs, and use the Deku Leaf to claim the reward.|
+|Lookout Platform|Destroy the cannons, and the chest will spawn.|
+|Submarine/Piece of Heart|Enter, get to the other side, and the prize is yours.|
+|200 Rupees|Salvage when you view Treasure Chart 6.|
 
 ## Tower of the Gods
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Treasure Charts 6 and 30|Within the Tower of the Gods.|
+|200 Rupees|Salvage when you view Treasure Chart 14.|
+
 ## Eastern Triangle Island
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|200 Rupees|Salvage when you view Treasure Chart 34.|
 
 ## Throned Fairy Island
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495675.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/423385">Full Quiver (5)</a>
+<i>Be able to carry 99 arrows.</i>
+</pre></big>
+
+Use the Skull Hammer to access this Great Fairy.
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Blue Chuchu|This one is by one of the palm trees.|
+|Sea Platforms (x2)|Destroy the cannons and defeat the enemies. You will need the Deku Leaf for one of the chests.|
+|Piece of Heart|Salvage when you view Treasure Chart 5.|
+
 ## Needle Rock Isle
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Blue Chuchu|Try searching around the ring isle portion.|
+|Piece of Heart|Use the Hyoi Pear and hit the switch at the top of the island. The flames surrounding the chest will go away.|
+|Grotto Chest|Melt the ice surrounding the grotto, and light the torches within.|
+|Korok|Elma is freely available on this island.|
+|200 Rupees|Salvage when you view Treasure Chart 28.|
 
 ## Islet of Steel
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Sea Platform|Defeat the enemies on this platform. You may need the Bow or Hookshot here.|
+|200 Rupees|Salvage when you view Treasure Chart 35.|
+
 ## Stone Watcher Island
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Blue ChuChu|Try checking behind the giant stone faced rock.|
+|Sea Platform (x2)/Piece of Heart|One chest is available for free. The other requires destroying the cannons.|
+|Triforce Piece|Salvage when you decipher Triforce Chart 3.|
 
 ## Southern Triangle Island
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Triforce Piece|Salvage when you decipher Triforce Chart 6.|
+
 ## Private Oasis
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490207.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430455">Sliding Novice (3)</a>
+<i>Complete a slide puzzle in the cabana.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500864.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444200">Sliding Adept (5)</a>
+<i>Complete 8 slide puzzles in the cabana.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490206.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430458">Sliding Master (10)</a>
+<i>Complete all 16 slide puzzles in the cabana.</i>
+</pre></big>
+
+Enter the Cabana once you have the Deed from Mrs. Marie. Look at the completed picture to your left, then look to the jumbled up picture to your right. Welcome to the [sliding puzzle](https://en.wikipedia.org/wiki/Sliding_puzzle). There are many strategies available, but it is best for you to discover what works best. Note that the top right piece always seems to be missing when doing these.
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Big Octo/Rupees|Defeat the 8 eyed Big Octo.|
+|Korok|Drona is freely available on the island.|
+|Treasure Chart 27|The optional chest within the Oasis basement.|
+|200 Rupees|Salvage when you view Treasure Chart 1.|
 
 ## Bomb Island
 
@@ -533,9 +752,16 @@ If going for the challenge cheevo, good luck. Be very careful when doing spin at
 
 ## Two-Eye Reef
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496594.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/423386">Kazam (5)</a>
+<i>Obtain the magic power upgrade.</i>
+</pre></big>
+
+Simply defeat the 4 eyed Big Octo. No need to salvage this reward unlike the others.
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
-|Big Octo/Double Magic|Defeat the 4 eyed Big Octo.|
 |Treasure Chart 13|Defeat all ships and cannons within the reef using Bombs, and use the Deku Leaf to claim the reward.|
 |Lookout Platform|The prize is free if you can climb up.|
 |Triforce Piece|Salvage when you decipher Triforce Chart 8.|
