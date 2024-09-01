@@ -279,6 +279,10 @@ On offense, land over 50 hits with Tiberion riding a Crocodile or Serpent during
 - Hopefully `Tiberon` is close to promotion (or already promoted to `Serpent Knight`). To clear the challenge, make everyone else hide at the bottom, and use `Tiberon` to swim around killing enemy troops. You can hire troops for `Tiberon`, but only use the troops as fodders to protect him. Use `Tiberon` himself to attack enemy troops until you clear the challenge achievement.
 - By the end of this Scenario, everyone should already be promoted to their rank 2 class, with `Garett` and `Sabra` be at their rank 3 class, or close to it.
 
+> [!TIP]
+> Reminder: If you haven't already, now is a good time to reload your save from Scenario 7 and clear the **Tenacious Rival** achievement.
+
+
 
 ## Scenario 10 - Castle on the Water
 
