@@ -569,20 +569,71 @@ Show Chaos humans won't be kept down by bringing and keeping your 8 core command
 
 **General Strategy & Tips**
 - Again, backup your save files!
+- Do not be intimidated by the nature of this playthrough, it is a lot easier than you think.
 - Target to get `Garett` up to max rank ASAP. I recommend going the `King` path so you get access to a weak `Heal`.
 - Next, target to get `Sabra` or `Calais` into `Ranger`.
 - You don't have to play the entire playthrough without hiring any troops. Each no-troop achievements span for 4 Scenarios, you can rush and clear 4 Scenarios quickly, get the achievement unlocked, and then load a save and level up optimally.
 - You should be able to clear the game with just `Garett` and a `Ranger`, but if you can get a second `Ranger`, or make `Mina` into a `Saint`, the later Scenarios will become very easy.
 - Prioritize equiping `DEF` boosting items.
-- It is okay to let unimportant commanders die in this playthrough.
+- It is okay to let unimportant commanders die in this playthrough (unless you're still trying to clear the **Falling Off The Edge Of The World** achievement).
 
-|Badge|Description|Strategy|
-|-----|-----------|--------|
-|![](https://media.retroachievements.org/Badge/133175.png)|**Troopless I: Escape**<br>_In one session, clear Scenarios 1-4 without hiring any troops_|WIP|
-|![](https://media.retroachievements.org/Badge/133176.png)|**Troopless II: Avenge**<br>_In one session, clear Scenarios 5-8 without hiring any troops_|WIP|
-|![](https://media.retroachievements.org/Badge/133178.png)|**Troopless III: Vanquish**<br>_In one session, clear Scenarios 9-12 without hiring any troops_|WIP|
-|![](https://media.retroachievements.org/Badge/133177.png)|**Troopless IV: Defend**<br>_In one session, clear Scenarios 13-16 without hiring any troops_|WIP|
-|![](https://media.retroachievements.org/Badge/133179.png)|**Troopless V: Restore**<br>_In one session, clear Scenarios 17-20 without hiring any troops_|WIP|
+## Scenario 1 to 4
+
+<image align="left" src="https://media.retroachievements.org/Badge/133175.png" />
+
+<big><pre>
+**Troopless I: Escape**
+In one session, clear Scenarios 1-4 without hiring any troops
+</pre></big>
+
+WIP
+
+
+## Scenario 5 to 8
+
+<image align="left" src="https://media.retroachievements.org/Badge/133176.png" />
+
+<big><pre>
+**Troopless II: Avenge**
+In one session, clear Scenarios 5-8 without hiring any troops
+</pre></big>
+
+WIP
+
+
+## Scenario 9 to 12
+
+<image align="left" src="https://media.retroachievements.org/Badge/133178.png" />
+
+<big><pre>
+**Troopless III: Vanquish**
+In one session, clear Scenarios 9-12 without hiring any troops
+</pre></big>
+
+WIP
+
+
+## Scenario 13 to 16
+
+<image align="left" src="https://media.retroachievements.org/Badge/133177.png" />
+
+<big><pre>
+**Troopless IV: Defend**
+In one session, clear Scenarios 13-16 without hiring any troops
+</pre></big>
+
+WIP
+
+
+## Scenario 17 to 20
+
+<image align="left" src="https://media.retroachievements.org/Badge/133179.png" />
+
+<big><pre>
+**Troopless V: Restore**
+In one session, clear Scenarios 17-20 without hiring any troops
+</pre></big>
+
 
 ---
 # Story Progression Achievements
