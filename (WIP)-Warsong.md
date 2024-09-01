@@ -84,6 +84,7 @@ Repel all invaders attacking Castle Baltia in Scenario 1
   - Enemy commanders will not actively attack you unless their troops are all wiped out. Use this to strategize.
   - Standing on top of castle walls give you very high extra boost.
 
+
 ## Scenario 2 - To Sulras
 
 <image align="left" src="https://media.retroachievements.org/Badge/132692.png" />
@@ -105,6 +106,7 @@ Protect Mina from engaging in direct combat in Scenario 2
 - It'll be easier to clear the challenge first, then replay the Scenario and clear optimally.
 - To clear the challenge, use `Garett` and his troops to block `Mina`'s path so she stays stuck at the bottom of the map. Just line `Garett` and his troops directly on top of `Mina` and put them in `Manual` mode. Then send `Baldarov` and his troops alone to kill all the enemies.
 - If played optimally, `Garett` should already be promoted to rank 2. I recommend going for the `Grand Knight` path for this playthrough, so promote him to `Knight`.
+
 
 ## Scenario 3 - Surprise Attack
 
@@ -128,6 +130,7 @@ Allow Thorne to reach level 5 in Scenario 3
 - Just in case, you can let `Garett` and `Baldarov` stay just 1 space beside `Thorne` so at least he won't be surrounded.
 - You can also hire a few archers to protect him if he needs to heal.
 
+
 ## Scenario 4 - The Wood of Dead Souls
 
 <image align="left" src="https://media.retroachievements.org/Badge/132709.png" />
@@ -149,7 +152,8 @@ See to it at least one Great Slime is destroyed by combat in Scenario 4
 - Reinforcements will appear at the left of the map after a few turns, so try to stay near the left so that when they appear, they'll be nearer to the enemies and hopefully they are able to kill one `Great Slime`.
 - If you have trouble staying alive, stay on the mountains.
 
-## Scenario 5
+
+## Scenario 5 - Army of the Empire
 
 <image align="left" src="https://media.retroachievements.org/Badge/132756.png" />
 
@@ -167,9 +171,12 @@ Attack and destroy the 3rd Commander with Baldarov before Lance gives him orders
 
 **Strategy & Tips**
 
-WIP
+- I recommend clearing the challenge first, then restart the Scenario and play optimally.
+- The `3rd Commander` starts out at the immediate north of your units, so just hire a full army of archers for `Baldarov`, put him at the north-most position, and rush him over to kill him. Restart the Scenario after this.
+- The Scenario will end when you kill `Lance`, so optimize your exp by killing him last.
 
-## Scenario 6
+
+## Scenario 6 - Battle for the Castle of Baltia
 
 <image align="left" src="https://media.retroachievements.org/Badge/132766.png" />
 
@@ -187,9 +194,13 @@ Eliminate every enemy group of soldiers before their respective commanders fall 
 
 **Strategy & Tips**
 
-WIP
+- My strategy is to deploy 3 commanders on the right side, and 1 on the left side.
+  - The one on the left will run north, and then run right to meet-up with the rest of your army.
+  - The enemies from the left will try to chase your left commander. Be careful when killing the enemy commander from the left, as some of their troops might get stuck midway while chasing. Be very sure that you kill all the enemy troops before killing their commanders.
+- Try to focus on promoting `Thorne` or `Sabra` into `Lord`. Or `Garett` into `Grand Knight`. You need someone that can hire archers starting from the next Scenario.
 
-## Scenario 7
+
+## Scenario 7 - A Brave Man of the Fortress
 
 <image align="left" src="https://media.retroachievements.org/Badge/133005.png" />
 
@@ -214,9 +225,15 @@ Repel the siege of Anzel by defeating Momus before Bayard loses all his soldiers
 
 **Strategy & Tips**
 
-WIP
+- ⚠️⚠️⚠️ KEEP A SAVE FILE HERE!!!
+  - We will clear the **Tenacious Rival** achievement separately with this save (unless you plan to clear the next 3 Scenarios within the same session).
+- You'll need to rush someone strong to the north to save `Bayard` before his troops are wiped out.
+- To save time, make an interruption save when you are near to `Momus`, kill him to clear the challenge achievement, then reload the interruption save and play optimally.
+- `Lance` will appear from the north after a few turns, have your archer units be ready to intercept him.
+- Hopefully you have a rank 3 commander by now (most likely is `Garett` as `Grand Knight`).
 
-## Scenario 8
+
+## Scenario 8 - The Follow-up Attack
 
 <image align="left" src="https://media.retroachievements.org/Badge/132807.png" />
 
@@ -234,7 +251,10 @@ Only bring Garett, Bayard and one other commander of your choosing to complete S
 
 **Strategy & Tips**
 
-WIP
+- It'll be better to clear the challenge first, then restart and play optimally.
+- Rush your best commanders to kill the enemy `Chief Commander`, then restart and play optimally.
+- `Lance` will appear from the bottom-left of the map after a few turns, alongside a bunch of horsemen. Have your archer units be ready to intercept.
+- If you care about promoting `Tiberon` to `Knight Master`, then do not promote him in this Scenario. You'll need him to be a `Crocodile Knight` or `Serpent Knight` in the next Scenario. Personally, I choose to make him into a `Serpent Knight` since a `Knight Master` is still quite useless, not worth investing.
 
 
 ## Scenario 9
