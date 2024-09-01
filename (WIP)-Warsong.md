@@ -458,7 +458,7 @@ Pick up the Dragon Slayer with Calais before Turn 12 in Scenario 16
   - Make interruption save, spam your spells on the `Dragon` to lower its HP as much as possible, then kill them with the strongest commanders within the same turn.
 
 
-## Scenario 17
+## Scenario 17 - The Fierce Attack
 
 <image align="left" src="https://media.retroachievements.org/Badge/133165.png" />
 
@@ -476,7 +476,14 @@ Pick only Calais, Sabra, Tiberon, and use them to keep Garett out of direct comb
 
 **Strategy & Tips**
 
-WIP
+- It is better to clear the challenge, and then restart and play optimally.
+- You better have most of your commanders be in their 3rd class already (or close to it).
+  - You only have 2 more Scenarios for good exp left.
+  - Prioritize these targets:
+    - `Sabra` as `Dragon Knight`.
+	- 3x spellcasters, priotize in these order: `Mina` as `Saint`, `Calais`, then `Magic Knight`.
+- Nothing special here. Just play like normal. Read a GameFAQs guide if you need help.
+
 
 ## Scenario 18
 
@@ -496,9 +503,11 @@ Just Lance and Garett- no one else, and no troops, to take on Naxos and win in S
 
 **Strategy & Tips**
 
-WIP
+- It is better to clear the challenge, and then restart and play optimally.
+- You don't even need `Garett`. Just fly `Lance` over, lure the golems out of position, and kill `Naxos` with `Lance` alone.
 
-## Scenario 19
+
+## Scenario 19 - The Elusive Knight
 
 <image align="left" src="https://media.retroachievements.org/Badge/133170.png" />
 
@@ -516,7 +525,18 @@ With a well-positioned, leveled, and classed party, instantly crush Mortimus on 
 
 **Strategy & Tips**
 
-WIP
+- Here it goes, the final showdown for all the optimized leveling, for this challenge achievement!
+- Position `Sabra` at the immediate north of `Mortimus`. Equip her with `Amulet` and hire some troops.
+- Position your 3x strongest spellcasters at the bottom-most positions.
+  - If `Calais` is an `Arch Mage`, her `Earthquake` can also reach from the 4th place from the bottom.
+  - Equip the `Wand` to your strongest spellcaster.
+- Now, at the start, have your spellcasters all cast their strongest spells at `Mortimus`.
+  - Hopefully after all the spells, some of his troops will die. Mortimus should also be terribly weak after all these.
+  - If the skeletons protecting him are still alive, with the `Amulet` equipped, `Sabra`'s troops will still be in range to fly in and kill the skeletons, exposing `Mortimus`.
+  - Fly `Sabra` in and kill the weakened `Mortimus`.
+- Congratulations! You have done the most important challenge achievement in the game!
+  - If you still need exp (to promote commanders still yet to reach their rank 3 class), restart and level them up.
+
 
 ## Scenario 20
 
@@ -536,7 +556,9 @@ Show Chaos humans won't be kept down by bringing and keeping your 8 core command
 
 **Strategy & Tips**
 
-WIP
+- Nothing special here. As long as you keep all your commanders alive, just clear this stage as normal.
+- If you forgot and accidentally let someone die... too bad, you've just missed this achievement. Try again in the next playthrough, it should be quite easy as well since you can bench them all in most of the Scenarios.
+
 
 ---
 # Second Playthrough (No-Troop Run)
