@@ -808,7 +808,7 @@ There are seven sub-rooms of the Nintendo Gallery, and each one is worth a cheev
 
 ## Great Sea Room
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497255.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500844.png">
 <big><pre>
 <a href="https://retroachievements.org/achievement/439222">Great Sea Glaze (10)</a> <strong>Missable</strong>
 <i>Obtain all Nintendo Gallery figurines in the Great Sea room via pictographs.</i>
