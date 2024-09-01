@@ -164,6 +164,7 @@ Nidoran(m)
 - Leer
 - Tackle
 9. Horn Attack
+12. Double Kick
 
 Vulpix
 - Ember
