@@ -197,7 +197,7 @@ Eliminate every enemy group of soldiers before their respective commanders fall 
 - My strategy is to deploy 3 commanders on the right side, and 1 on the left side.
   - The one on the left will run north, and then run right to meet-up with the rest of your army.
   - The enemies from the left will try to chase your left commander. Be careful when killing the enemy commander from the left, as some of their troops might get stuck midway while chasing. Be very sure that you kill all the enemy troops before killing their commanders.
-- Try to focus on promoting `Thorne` or `Sabra` into `Lord`. Or `Garett` into `Grand Knight`. You need someone that can hire archers starting from the next Scenario.
+- Try to focus on promoting `Sabra` into `Lord`. You need someone that can hire archers starting from the next Scenario.
 
 
 ## Scenario 7 - A Brave Man of the Fortress
@@ -230,7 +230,7 @@ Repel the siege of Anzel by defeating Momus before Bayard loses all his soldiers
 - You'll need to rush someone strong to the north to save `Bayard` before his troops are wiped out.
 - To save time, make an interruption save when you are near to `Momus`, kill him to clear the challenge achievement, then reload the interruption save and play optimally.
 - `Lance` will appear from the north after a few turns, have your archer units be ready to intercept him.
-- Hopefully you have a rank 3 commander by now (most likely is `Garett` as `Grand Knight`).
+- Hopefully you have a rank 3 commander by now (most likely is `Garett` as `Grand Knight`, or `Sabra` as `Dragon Knight` is also a good choice).
 
 
 ## Scenario 8 - The Follow-up Attack
@@ -257,7 +257,7 @@ Only bring Garett, Bayard and one other commander of your choosing to complete S
 - If you care about promoting `Tiberon` to `Knight Master`, then do not promote him in this Scenario. You'll need him to be a `Crocodile Knight` or `Serpent Knight` in the next Scenario. Personally, I choose to make him into a `Serpent Knight` since a `Knight Master` is still quite useless, not worth investing.
 
 
-## Scenario 9
+## Scenario 9 - The Torrents of Worth
 
 <image align="left" src="https://media.retroachievements.org/Badge/132816.png" />
 
@@ -275,9 +275,12 @@ On offense, land over 50 hits with Tiberion riding a Crocodile or Serpent during
 
 **Strategy & Tips**
 
-WIP
+- It'll be easier to clear the challenge first, then restart and play optimally.
+- Hopefully `Tiberon` is close to promotion (or already promoted to `Serpent Knight`). To clear the challenge, make everyone else hide at the bottom, and use `Tiberon` to swim around killing enemy troops. You can hire troops for `Tiberon`, but only use the troops as fodders to protect him. Use `Tiberon` himself to attack enemy troops until you clear the challenge achievement.
+- By the end of this Scenario, everyone should already be promoted to their rank 2 class, with `Garett` and `Sabra` be at their rank 3 class, or close to it.
 
-## Scenario 10
+
+## Scenario 10 - Castle on the Water
 
 <image align="left" src="https://media.retroachievements.org/Badge/133102.png" />
 
@@ -295,9 +298,13 @@ Defeat the High Priest the before slaying either of the two Serpent Knights in S
 
 **Strategy & Tips**
 
-WIP
+- Kill everyone that leaves the castle, but keep the 2 `Serpent Knights` alive. Only kill them after you've cleared the challenge achievement.
+  - Have someone with high DEF lure them to the mountains, and keep them occupied.
+- You can park `Tiberon` (as `Serpent Knight`) or `Sabra` (as `Dragon Knight`) outside the castle near the enemy spellcasters (but outside of their troop range), and have them waste their MP on them.
+- To save time, make interruption save, rush in and kill the `High Priest` to clear the challenge achievement, then reload the interruption save and go back to play optimally.
 
-## Scenario 11
+
+## Scenario 11 - The Castle of Dalsis
 
 <image align="left" src="https://media.retroachievements.org/Badge/133137.png" />
 
@@ -315,9 +322,16 @@ Bring only Garett, Carleon, and two other commanders of your choosing and clear 
 
 **Strategy & Tips**
 
-WIP
+- It is better to clear the challenge first, then restart and play optimally.
+- To clear the challenge, bring `Garett`, `Carleon`, and 2 other strongest commanders you have.
+  - Deploy them only on top-left and top-right.
+  - If `Sabra` is a `Dragon Knight`, you can fly her straight to the center to end the stage quickly.
+- `Lance` will appear at the bottom-left after a few turns. So hire archers and station there.
+- Flying monsters will appear on the top and bottom of the map after a few turns.
+  - In order to not waste any exp, hire archers and put them near the corners of the castle closest to them to try to lure them to your units. Otherwise they will fly to the middle and engage the enemies.
 
-## Scenario 12
+
+## Scenario 12 - The Twin Castle
 
 <image align="left" src="https://media.retroachievements.org/Badge/133141.png" />
 
@@ -335,7 +349,11 @@ Overthrow Emperor Pythion without killing his Chief Commander in Scenario 12
 
 **Strategy & Tips**
 
-WIP
+- This is one of the toughest Scenario to play. You don't get to choose your commander placements, and they start out with very awkward match-ups. Good luck!
+- If `Sabra` is a `Dragon Knight`, she can fly into unreachable tile to absorb enemy spells (on the wall behind a pillar).
+- To clear the challenge, you can either try to kill the `Emperor` with just the units on the right room, or try to get the `Chief Commander` to move out of the way.
+  - To make the `Chief Commander` move out of the way, kill all his troops. He will move out and attack your units.
+
 
 ## Scenario 13
 
