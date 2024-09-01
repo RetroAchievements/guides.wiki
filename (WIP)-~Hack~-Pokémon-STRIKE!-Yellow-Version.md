@@ -169,6 +169,7 @@ Nidoran(m)
 Vulpix
 - Ember
 - Tail Whip
+8. Quick Attack
 
 Paras
 - Scratch
