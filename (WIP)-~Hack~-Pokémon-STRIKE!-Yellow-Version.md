@@ -216,6 +216,7 @@ Psyduck
 Mankey
 - Leer
 - Scratch
+9. Low Kick
 
 Growlithe
 - Ember
