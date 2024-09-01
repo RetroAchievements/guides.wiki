@@ -217,6 +217,7 @@ Mankey
 - Leer
 - Scratch
 9. Low Kick
+14. Karate Chop
 
 Growlithe
 - Ember
