@@ -172,6 +172,7 @@ Vulpix
 - Ember
 - Tail Whip
 8. Quick Attack
+14. Confuse Ray
 
 Paras
 - Scratch
