@@ -238,6 +238,11 @@ Cubone
 
 Magikarp
 - Tackle
+
+Eevee
+- Tackle
+- Tail Whip
+8. Sand-Attack
 </pre>
 Type matchup changes
 <pre>Poison types resists dragon attacks</pre>
