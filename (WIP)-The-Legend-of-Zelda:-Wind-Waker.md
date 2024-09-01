@@ -296,7 +296,7 @@ Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 200
 
 ## Crescent Moon Island
 
-## Seven Star Isles
+## Seven-Star Isles
 
 ## Overlook Island
 
@@ -330,7 +330,7 @@ Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 200
 
 ## Three-Eye Reef
 
-## Greatfish Island
+## Greatfish Isle
 
 ## Cyclops Reef
 
@@ -374,7 +374,7 @@ Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 200
 
 ## Outset Island
 
-## Headstone Isle
+## Headstone Island
 
 ## Two-Eye Reef
 
@@ -382,7 +382,7 @@ Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 200
 
 ## Boating Course
 
-## Five-Star Isle
+## Five-Star Isles
 
 # The Nintendo Gallery
 
