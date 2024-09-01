@@ -4,7 +4,7 @@
 | Set Difficulty | 5/10 |
 | Approximate time to master | 25-35 hours |
 | Minimum number of playthroughs needed | 1-2 |
-| Number of missable achievements | 21 |
+| Number of missable achievements | 21 (technically 22) |
 | Does difficulty affect achievements? | N/A |
 | Hardest achievement of the set | Either [Gotta Get 'Em All](https://retroachievements.org/achievement/431159) or [Lasting Trauma](https://retroachievements.org/achievement/444197) (Both 50 points) |
 
@@ -18,7 +18,7 @@ The game has been remastered in [an HD Release for the WiiU](https://retroachiev
 
 ## GameCube
 
-There are 126 achievements in Wind Waker. 21 of them are marked as missable. 28 are marked as progression. There's only one win condition achievement to defeat Ganondorf.
+There are 126 achievements in Wind Waker. 21 of them are marked as missable, with one additional cheevo needing a missable mark. 28 are marked as progression. There's only one win condition achievement to defeat Ganondorf.
 
 ## WiiU
 
@@ -385,6 +385,237 @@ Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 200
 ## Five-Star Isle
 
 # The Nintendo Gallery
+
+The Nintendo Gallery is one of the first collection sidequests that speedrunners like to skip in 100% races, and for good reason. This quest requires constant vigilance in making sure you take all of your Pictographs correctly: a single mistake can force a second run.
+
+As a reminder, you must first earn earn the Deluxe Picto Box. GameCube users must earn [Apprentice Pictographer](https://retroachievements.org/achievement/404243) and [Let There Be Light](https://retroachievements.org/achievement/430033). WiiU owners only need to become the Apprentice Pictographer for the Deluxe Picto Box. Then, you must photograph everyone.
+
+The Picto Box can only carry three pictures at a time. When you take a picture, you must hope to have a good view of the face and body. Visit Carlov in Forest Haven to turn any good pictures to figurines. Carlov can only turn one pictograph into a figurine per day. Utilize the Song of Passing (via [From Dusk 'til Dawn](https://retroachievements.org/achievement/439047) to have this process go by quicker.
+
+WiiU owners are able to take 12 pictures a day, and have all of them converted to figurines at once. Furthermore, a notice will appear when taking a Pictograph whether it will be good enough for Carlov to use. While the usage of the Tingle Bottle is not available for additional images, that is an optional tool in this case.
+
+Some characters come in "pairs". Usually taking a picture of one will result in both being counted. Some characters may also have alternate conditions available. Specific deviations will be mentioned below.
+
+There are seven sub-rooms of the Nintendo Gallery, and each one is worth a cheevo.
+
+## Great Sea Room
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497255.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439222">Great Sea Glaze (10)</a> <strong>Missable</strong>
+<i>Obtain all Nintendo Gallery figurines in the Great Sea room via pictographs.</i>
+</pre></big>
+
+|User/Creature|Location|
+|-------------|--------|
+|Fairy||
+|Great Fairy||
+|Queen of Fairies||
+|Traveling Merchants||
+|Old Man Ho Ho||
+|Mako||
+|Niko||
+|Zuko||
+|Nudge||
+|Senza||
+|Gonzo||
+|Tetra||
+|Fishman||
+|King of Hyrule||
+|Princess Zelda||
+|Salvage Corp||
+|Salvatore||
+|Loot||
+|Beedle||
+|Tingle||
+|Ankle||
+|David Jr.||
+|Knuckle||
+
+## Windfall Island Room
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497255.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439222">Crowded House (10)</a>
+<i>Obtain all Nintendo Gallery figurines in the Windfall Island room.</i>
+</pre></big>
+
+|User/Creature|Location|
+|-------------|--------|
+|Minenco||
+|Anton||
+|Missy||
+|Kreeb||
+|Garrickson||
+|Pompie and Vera||
+|Zunari||
+|Tott||
+|Lenzo||
+|Killer Bees||
+|Mrs. Marie||
+|Joanna and Potova||
+|Maggie's Father||
+|Maggie||
+|Mila||
+|Mila's Father||
+|Gummy||
+|Kane||
+|Dampa||
+|Candy||
+|Linda||
+|Sam||
+|Gillian||
+|Gossack||
+|Cannon||
+|Doc Bandam||
+|Kamo||
+
+## Outset Island Room
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500845.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439222">Busts from the Beginning (10)</a>
+<i>Obtain all Nintendo Gallery figurines in the Outset Island room.</i>
+</pre></big>
+
+|User/Creature|Location|
+|-------------|--------|
+|Crab||
+|Mesa||
+|Jabun||
+|Orca||
+|Sturgeon||
+|Sue-Belle||
+|Aryll||
+|Grandma||
+|Wild Pig||
+|Rose||
+|Abe||
+|Joel||
+|Zill||
+
+## Forsaken Fortress Room
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497256.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/431230">Forsaken Figurines (10)</a> <strong>Missable</strong>
+<i>Obtain all Nintendo Gallery figurines in the Forsaken Fortress room.</i>
+</pre></big>
+
+|User/Creature|Location|
+|-------------|--------|
+|Darknut|Tower of the Gods (miniboss), Overlook Island, Stone Watcher Island, Shark Island, Ice Ring Isle, Wind Temple|
+|Gohdan||
+|Darknut|Earth Temple (yes, this is a different variation). Possible sightings may include the Savage Labyrinth, but this has not been tested.|
+|Wizzrobe||
+|Red Wizzrobe|Wind Temple Miniboss|
+|Mighty Darknut|Hyrule Castle's final dive|
+|Moblin||
+|Phantom Ganon||
+|Stalfos||
+|Jalhalla||
+|Ganondorf||
+|Helmaroc King||
+|Mothula||
+|Puppet Ganon||
+|Molgera||
+|Kalle Demos||
+|Gohma||
+|Big Octo||
+
+## Enemies Room
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500846.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/431275">Effigies of My Foes (10)</a>
+<i>Obtain all Nintendo Gallery figurines in the enemies room.</i>
+</pre></big>
+
+|User/Creature|Location|
+|-------------|--------|
+|Floormaster||
+|Magtail||
+|Keese and Fire Keese||
+|Bokoblin||
+|Bubble||
+|Rat||
+|Boko Baba||
+|Miniblin||
+|ChuChu||
+|Peahat||
+|Gyorg||
+|Octorok||
+|Seahat||
+|Kargaroc||
+|Armos||
+|Armos Knight||
+|Morth||
+|Poe||
+|ReDead||
+
+## Dragon Roost Island Room
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497257.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/431275">Draconic Dolls (10)</a> <strong>Missable</strong>
+<i>Obtain all Nintendo Gallery figurines in the Dragon Roost Island room.</i>
+</pre></big>
+
+|User/Creature|Location|
+|-------------|--------|
+|Medli||
+|Laurto||
+|Komali||
+|Chieftain||
+|Kogoli||
+|Pashli||
+|Skett and Akoot||
+|Koboli||
+|Baito||
+|Hoskit||
+|Quill||
+|Valoo||
+|Zephos and Cyclos||
+|Ilari||
+|Namali||
+|Basht and Bisht||
+|Obli||
+|Willi||
+
+## Forest Haven Room
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500843.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439220">Totems of the Forest (10)</a>
+<i>Obtain all Nintendo Gallery figurines in the Forest Haven room.</i>
+</pre></big>
+
+|User/Creature|Location|
+|-------------|--------|
+|Makar||
+|Fado||
+|Deku Tree||
+|Elma||
+|Hollo||
+|Olivio||
+|Drona||
+|Rown||
+|Irch||
+|Linder||
+|Aldo||
+|Oakin||
+|Carlov||
+|Manny||
+
+## The Final Figurine
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490212.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/431159">Gotta Get 'Em All (50)</a> <strong>Unmarked Missable</strong>
+<i>Obtain all figurines in the Nintendo Gallery.</i>
+</pre></big>
+
+Upon having all other figurines made, exit the Nintendo Gallery and re-enter once more. This cheevo will pop automatically. View your final figurine in the Great Sea Room.
 
 # Credits
 
