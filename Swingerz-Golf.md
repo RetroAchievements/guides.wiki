@@ -433,7 +433,7 @@ Use these during the summer to protect you from the heat (?!) and preserve stami
 _Fully Upgrade the Curve Clubs with Any Golfer_
 </pre></big>
 
-Curve Clubs require left or right curve to be applied to the ball with the dpad when shooting Wood shots.  20 Great or Excellent shots fulfilling these conditions will cause a level up.  Because these require wood shots, you can do this one really fast in Mission J-8.
+Curve Clubs require left or right curve to be applied to the ball with the dpad when shooting Wood shots.  Doing 20 shots of any quality fulfilling these conditions will cause a level up.  Because these require wood shots, you can do this one really fast in Mission J-8.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/457660.png">
 
