@@ -286,25 +286,47 @@ The WiiU version has a longer time limit of 30 minutes, and you can see how long
 
 Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 2000 units across by 2000 units down. Islands will be listed from Top Left to Bottom Right.
 
+Each island will have points of interest and specific cheevos that are not covered in the story playthrough above. There may be some overlap, but not much.
+
 Note that the majority of the descriptions found assume the GameCube version. The WiiU version changes some items around, and places five rewards behind new treasure charts that replace the Triforce charts. There shouldn't be many difficulties, however.
 
-As a general note, the Salvage Corp go around different islands. Talk to them once for Treasure Chart 34.
+## Multiple Islands
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Treasure Chart 34|Speak to the Salvage Corp once. They go around different islands. Pawprint Isle is an easy location to spot for them, though.|
 
 ## Forsaken Fortress
 
+### General Things
+
 ## Star Island
+
+### General Things
 
 ## Northern Fairy Island
 
+### General Things
+
 ## Gale Isle
+
+### General Things
 
 ## Crescent Moon Island
 
+### General Things
+
 ## Seven-Star Isles
+
+### General Things
 
 ## Overlook Island
 
+### General Things
+
 ## Four-Eye Reef
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -313,11 +335,121 @@ As a general note, the Salvage Corp go around different islands. Talk to them on
 
 ## Mother & Child Islands
 
+### General Things
+
 ## Spectacle Island
+
+### General Things
 
 ## Windfall Island
 
+### Cheevos
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497249.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/423364">You Sank My Battlesquid (10)</a>
+<i>Win all 3 special prizes from the Squid-Hunt Battleship minigame.</i>
+</pre></big>
+
+Roughly across from the School of Joy is Salvatore's Sinking Ships home. You have 24 shots on an 8 by 8 board to defeat three squids. One squid has a length of 2, one 3, and one 4. Each one is aligned horizontally or vertically. Hope RNG is in your favor.
+
+|Prize|Condition|
+|-----|---------|
+|Piece of Heart|Win for the first time.|
+|Treasure Chart 7|Win for the second time.|
+|Treasure Chart 23|Win while firing 19 shots or less.|
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500862.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444202">The Face of a Champion (5)</a>
+<i>Obtain the Hero's Charm.</i>
+</pre></big>
+
+This cheevo's activation is specific to the GameCube version. Simply turn in a total of 41 Joy Pendants to Mrs. Marie and she'll give you this charm.
+
+If you attempt to do this on the WiiU version, you will instead receive Treasure Chart 45. Following this chart will eventually give you 200 additional rupees.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/482090.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/423387">Impervious (5)</a>
+<i>Obtain the Magic Armor.</i>
+</pre></big>
+
+Purchase a town flower from Zunari. Using that flower, start trading with the Wandering Merchants (aka the Gorons) to gain additional merchandise. Once you get a few new materials through this trading sequence (ideally the Exotic Flower), speak to Zunari to receive the Magic Armor.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495673.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/431150">Everybody's Got a Hungry Heart (5)</a>
+<i>Receive a reward for facilitating a voracious marriage proposal.</i>
+</pre></big>
+
+Ensure the Helmaroc King is defeated first. Speak to Maggie, who is now fancily dressed and near the windows in the fancy house, above the Auction Floor. She misses a Moblin named Moe, and wants to send a letter to him. Receive the letter, and deposit it in a Post Box. Let time pass, and return to Maggie's location to witness an altercation between Ilari the Rito and Maggie's Father, who is [violating the Obstruction of Mail Statute](https://www.usestable.com/blog/what-you-need-to-know-about-federal-laws-on-mail-delivery). Ilari goes to cool off in the Cafe Bar, so speak to him there and retrieve the letter yourself. Deliver the letter to Maggie yourself, get confused by what is written, and accept the Piece of Heart.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506524.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/431154">The Rich Get Richer (5)</a>
+<i>Receive a reward in exchange for Skull Necklaces.</i>
+</pre></big>
+
+Ensure the Helmaroc King is defeated first. Speak to Maggie's Father, who is now fancily dressed and near the door in the fancy house, above the Auction Floor. While he may not approve of anyone dating his daughter (Moblins especially so), he's more than willing to make money through the necklaces they often carry. Give 20 Skull Necklaces to Maggie's Father and you'll receive Treasure Chart 2 in exchange.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497251.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430051">There's Always a Lighthouse. There's Always a Man. (5)</a>
+<i>Restore function to Windfall Island's lighthouse and receive a reward from a grateful townsman.</i>
+</pre></big>
+
+It is recommended to perform this quest at night. Land on Windfall and set the wind direction to North. Take the path behind Salvatore's Sinking Ships game and you'll find a ladder. Get to the top and hit the switch: if the wind direction is set correctly, the windmill will start to move.
+
+At this point, enter Slavatore's house. Instead of playing the game, take the upstairs exit where Kreeb waits by the Windmill...which doubles as a lighthouse apparently. Ride the Windmill to the top, and shoot a Fire Arrow into the rotating hole at the top to light the lighthouse. Speak to Kreeb after doing so to receive a Piece of Heart and the cheevo.
+
+Doing the above, however, also activates a treasure chest on the small island by the Bomb Shop. You can either use your Deku Leaf to glide to the island, or use the Hookshot to drag yourself to the chest. It is this specific chest that can only be opened at night.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506828.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/448883">Lot Sniper (5)</a> <strong>Missable</strong>
+<i>Win an auction with a bid of 75 Rupees or less.</i>
+</pre></big>
+
+Enter the Auction Floor at night, and wait for the prize in question to show. (See the section below for the prizes.) Each prize has a unique starting bid: go for the one where the starting bid is 5 Rupees. If it's not this one, you can exit the Auction Floor and re-enter and hope for a new prize. If you continuously see Joy Pendants, you probably already have this one.
+
+The key to earning this achievement is to stun your opponents into not bidding at all, but remember to pace yourself. While the total is below 40 rupees, you probably have to increase the bid by 10 rupees in order to stun the crowd. Once 40 rupees has been crossed, bidding 10% is usually safe, though you can probably toss in an extre rupee or two along the way. Try to not bid again until the stun timer expires (usually around 10 seconds).
+
+Zunari will let you know when the auction is at 30 seconds, 15/10 seconds (forgot which one), and 5 seconds.
+
+Bid smart, and the Treasure Chart is yours.
+
+|Prize|Starting Bid|
+|-----|------------|
+|Treasure Chart 18|5 Rupees|
+|Joy Pendant|40 Rupees|
+|Treasure Chart 38|60 Rupees|
+|Piece of Heart|80 Rupees|
+|Swift Sail (WiiU)|100 Rupees|
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500868.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444196">Invisible, But Not Intangible (5)</a>
+<i>Bring Anton and Linda together.</i>
+</pre></big>
+
+Once you have the Deluxe Picto Box, speak to Linda (orange dress) and Anton (striped shirt). Both express secret desires to date the other. Linda will request you get a good photo of her, so oblige. Show the photo to Anton, and let time pass. They may start to say they will see each other in the Cafe Bar. If, after passing time, you don't see Linda by the wooden stairs in the square, go to the Cafe Bar and the two of them should be there. Speak to them to receive a Piece of Heart.
+
+### General Things
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Bottle|Visit at night, and follow Mila without getting caught. When she's trying to break into Zunari's safe, select all of the top answers and you will receive the Bottle.|
+|Treasure Chart 29|Access Lenzo's house from the top floor. One of the trasure chests contains this chart.|
+|Treasure Chart 24|After getting the above chart, crawl through the gap between the charts and attempt to leave through the front door. You'll have interrupted a secret rendevous between Lenzo and Minenco. Use the Deluxe Picto Box to take a picture of the encounter, and show it to the gossiping adults by Zunari's shop for this chart.|
+|Treasure Chart 31|Using the Deluxe Picto Box, take a picture of the Full Moon. Speak to Kamo during the day (he sits on the steps) and show the picture.|
+|Treasure Chart 33|Take a picture of Minenco, and show it to her. You are allowed to re-use the rendevous encounter if it's good.|
+|Piece of Heart|Buy more trade items from Zunari. Instead of trading them, place them on the 14 pedestals around the outside of Windfall. The pedestals inside of buildings do not count for this. Once all 14 are placed, speak to Kamo on the bench by Zunari's Shop and you'll get this Piece of Heart.|
+|GREG (The Green Rupee of Eternal Glory) (or 50 rupees on the WiiU version)|Salvage when you view Treasure Chart 18.|
+
 ## Pawprint Isle
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -328,6 +460,8 @@ As a general note, the Salvage Corp go around different islands. Talk to them on
 |Piece of Heart|Salvage when you view Treasure Chart 30.|
 
 ## Dragon Roost Island
+
+### Cheevos
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500808.png">
 <big><pre>
@@ -351,7 +485,9 @@ At this point, leave the area and return. Baito wants to see a 25 letter sort. D
 <i>Receive a reward in the mail for helping a Rito collect Golden Feathers.</i>
 </pre></big>
 
-One of the Rito guards wants 20 golden feathers to give to his girlfriend. Provide the feathers, and the girlfriend will mail you the Piece of Heart later.
+One of the Rito guards, Hoskit, wants 20 golden feathers to give to his girlfriend. Provide the feathers, and his girlfriend will mail you the Piece of Heart later.
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -361,6 +497,8 @@ One of the Rito guards wants 20 golden feathers to give to his girlfriend. Provi
 
 ## Flight Control Platform
 
+### Cheevos
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500831.png">
 <big><pre>
 <a href="https://retroachievements.org/achievement/430459">Controlled Flight Into Water (5)</a>
@@ -369,12 +507,16 @@ One of the Rito guards wants 20 golden feathers to give to his girlfriend. Provi
 
 You need a full magic meter for this challenge. Pay the entry fee, adjust the wind, and glide with the Deku Leaf. Make sure to catch one or two cyclones to gain an altitude boost, but keep moving forward.
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Submarine/Special Chart (Platforms)|You'll need the Bow or Hookshot to clear this challenge and get the prize.|
 |Special Chart (Island Hearts)|Salvage when you view Treasure Chart 19.|
 
 ## Western Fairy Island
+
+### Cheevos
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500831.png">
 <big><pre>
@@ -384,12 +526,16 @@ You need a full magic meter for this challenge. Pay the entry fee, adjust the wi
 
 Use the Skull Hammer to access this Great Fairy.
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Lookout Platform|Just climb up and get the chest.|
 |200 Rupees|Salvage when you view Treasure Chart 8.|
 
 ## Rock Spire Island
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -404,6 +550,8 @@ Use the Skull Hammer to access this Great Fairy.
 
 ## Tingle Island
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Big Octo/Piece of Heart|Defeat the 12 eyed Big Octo.|
@@ -412,11 +560,15 @@ Use the Skull Hammer to access this Great Fairy.
 
 ## Northern Triangle Island
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Special Chart (Big Octos)|Salvage when you view Treasure Chart 26.|
 
 ## Eastern Fairy Island
+
+### Cheevos
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495682.png">
 <big><pre>
@@ -426,12 +578,16 @@ Use the Skull Hammer to access this Great Fairy.
 
 Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a pinch.
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Sea Platform|Destroy the cannons and subdue the enemies on this platform.|
 |200 Rupees|Salvage when you view Treasure Chart 3.|
 
 ## Fire Mountain
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -442,6 +598,8 @@ Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a 
 
 ## Star Belt Archipelago
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Ghost Ship|One possible location depending on the moon phase.|
@@ -450,12 +608,26 @@ Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a 
 
 ## Three-Eye Reef
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Treasure Chart 32|Defeat all ships and cannons within the reef using Bombs, and use the Deku Leaf to claim the reward.|
 |Piece of Heart|Salvage when you view Treasure Chart 38.|
 
 ## Greatfish Isle
+
+### Cheevos
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495672.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430462">Used Shop Guru Statue Dealer (10)</a>
+<i>Be rewarded by a traveling merchant for trading him a valuable item.</i>
+</pre></big>
+
+Do enough trades with the Goron merchants until you have your hands on the Shop Guru Statue. Bring it to the Goron Trader here and you will receive the Piece of Heart.
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -467,6 +639,8 @@ Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a 
 
 ## Cyclops Reef
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Lookout Platform|Destroy the enemies, and the chest will spawn.|
@@ -474,6 +648,8 @@ Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a 
 |Special Chart (Light Rings)|Salvage when you view Treasure Chart 21. Yes, you can get this one immediately.|
 
 ## Six-Eye Reef
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -484,6 +660,8 @@ Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a 
 
 ## Tower of the Gods
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Treasure Charts 6 and 30|Within the Tower of the Gods.|
@@ -491,11 +669,15 @@ Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a 
 
 ## Eastern Triangle Island
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |200 Rupees|Salvage when you view Treasure Chart 34.|
 
 ## Throned Fairy Island
+
+### Cheevos
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495675.png">
 <big><pre>
@@ -505,6 +687,8 @@ Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a 
 
 Use the Skull Hammer to access this Great Fairy.
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Blue Chuchu|This one is by one of the palm trees.|
@@ -512,6 +696,8 @@ Use the Skull Hammer to access this Great Fairy.
 |Piece of Heart|Salvage when you view Treasure Chart 5.|
 
 ## Needle Rock Isle
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -523,12 +709,16 @@ Use the Skull Hammer to access this Great Fairy.
 
 ## Islet of Steel
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Sea Platform|Defeat the enemies on this platform. You may need the Bow or Hookshot here.|
 |200 Rupees|Salvage when you view Treasure Chart 35.|
 
 ## Stone Watcher Island
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -538,11 +728,15 @@ Use the Skull Hammer to access this Great Fairy.
 
 ## Southern Triangle Island
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Triforce Piece|Salvage when you decipher Triforce Chart 6.|
 
 ## Private Oasis
+
+### Cheevos
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490207.png">
 <big><pre>
@@ -564,6 +758,8 @@ Use the Skull Hammer to access this Great Fairy.
 
 Enter the Cabana once you have the Deed from Mrs. Marie. Look at the completed picture to your left, then look to the jumbled up picture to your right. Welcome to the [sliding puzzle](https://en.wikipedia.org/wiki/Sliding_puzzle). There are many strategies available, but it is best for you to discover what works best. Note that the top right piece always seems to be missing when doing these.
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Big Octo/Rupees|Defeat the 8 eyed Big Octo.|
@@ -572,6 +768,8 @@ Enter the Cabana once you have the Deed from Mrs. Marie. Look at the completed p
 |200 Rupees|Salvage when you view Treasure Chart 1.|
 
 ## Bomb Island
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -584,12 +782,16 @@ Enter the Cabana once you have the Deed from Mrs. Marie. Look at the completed p
 
 ## Bird's Peak Rock
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Blue ChuChu|Use the Grappling Hook to latch onto a peg above the steel door, and the Chu will greet you there.|
 |200 Rupees|Salvage when you view Treasure Chart 36.|
 
 ## Diamond Steppe Island
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -602,6 +804,8 @@ Enter the Cabana once you have the Deed from Mrs. Marie. Look at the completed p
 
 ## Five-Eye Reef
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Treasure Chart 41|Defeat all ships and cannons within the reef using Bombs, and use the Deku Leaf to claim the reward.|
@@ -609,6 +813,8 @@ Enter the Cabana once you have the Deed from Mrs. Marie. Look at the completed p
 |200 Rupees|Salvage when you view Treasure Chart 12.|
 
 ## Shark Island
+
+### Cheevos
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505460.png">
 <big><pre>
@@ -620,12 +826,16 @@ Activate the four switches (you will need the Iron Boots and Skull Hammer for tw
 
 For those doing this during their three heart run, watch out for jump attacks. The enemies can use them too, complete with the double damage effect. Darknut attacks can cause you to lose two hearts!
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Korok|Irch is freely available on this island.|
 |200 Rupees|Salvage when you view Treasure Chart 16.|
 
 ## Southern Fairy Island
+
+### Cheevos
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500823.png">
 <big><pre>
@@ -635,12 +845,16 @@ For those doing this during their three heart run, watch out for jump attacks. T
 
 Use bombs to access this Great Fairy. If you are out of bombs, Fire Arrows work in a pinch.
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Treasure Chart 40/Sea Platforms (x2)|Destroy the cannons on the platforms. One chest contains the chart: the other isn't as great but must be opened regardless.|
 |Piece of Heart|Salvage when you view Treasure Chart 4.|
 
 ## Ice Ring Isle
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -650,6 +864,18 @@ Use bombs to access this Great Fairy. If you are out of bombs, Fire Arrows work 
 
 ## Forest Haven
 
+### Cheevos
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506608.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439048">Seeds of Nightshade (3)</a>
+<i>Get a bottle of Blue Potion after trading in Boko Baba Seeds.</i>
+</pre></big>
+
+Defeat each Boko Baba (the carnivorous plant thing that leaves a flower to jump out from) and collect the seeds they drop. Bring 15-20 of them to Hollo and you'll get a bottle of Blue Potion as a reward. Make sure to have an empty bottle before doing so.
+
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Treasure Chart 3|It's on a remote island within the Forest Haven. You'll need the Deku Leaf and Grappling Hook for it.|
@@ -657,6 +883,8 @@ Use bombs to access this Great Fairy. If you are out of bombs, Fire Arrows work 
 |Piece of Heart|Salvage when you view Treasure Chart 31.|
 
 ## Cliff Plateau Isles
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -669,6 +897,8 @@ Use bombs to access this Great Fairy. If you are out of bombs, Fire Arrows work 
 
 ## Horseshoe Island
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Blue ChuChu|By the second golf hole. This one only shows up at night.|
@@ -678,6 +908,8 @@ Use bombs to access this Great Fairy. If you are out of bombs, Fire Arrows work 
 |200 Rupees|Salvage when you view Treasure Chart 9.|
 
 ## Outset Island
+
+### Cheevos
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497253.png">
 <big><pre>
@@ -719,7 +951,7 @@ Return to the Outset Woods with Bombs or the Power Bracelets. Take out the big r
 
 Return to Outset with the Power Bracelets and some All Purpose Bait. Escort the big pig to the fields on the other side of the island, and use the Bait to entice it to dig for the Piece of Heart.
 
-If you attack or throw this pig willy nilly, it may feel like attacking you. This pig can cause more damage thatn even Ganondorf!
+If you attack or throw this pig willy nilly, it may feel like attacking you. This pig can deal more damage to you per hit than even Ganondorf!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500860.png">
 <big><pre>
@@ -737,11 +969,15 @@ Have both Power Bracelets and Mirror Shield alongside whatever else you feel you
 
 If going for the challenge cheevo, good luck. Be very careful when doing spin attacks: if you hold the charge too long, you will do the Hurricane Spin, which uses magic. Any damage healed will **not** undo the lost health for the purposes of this challenge: if you enter with 14 hearts, heal at 4 hearts remaining, and lose 5 more, that's it. Exercise extreme patience and caution. If you've already earned [Cave of Despair](https://retroachievements.org/achievement/417494) from [Twilight Princess](https://retroachievements.org/game/3934), this one is (probably) easier.
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Triforce Piece|Salvage when you decipher Triforce Chart 4.|
 
 ## Headstone Island
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -752,6 +988,8 @@ If going for the challenge cheevo, good luck. Be very careful when doing spin at
 
 ## Two-Eye Reef
 
+### Cheevos
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496594.png">
 <big><pre>
 <a href="https://retroachievements.org/achievement/423386">Kazam (5)</a>
@@ -760,6 +998,8 @@ If going for the challenge cheevo, good luck. Be very careful when doing spin at
 
 Simply defeat the 4 eyed Big Octo. No need to salvage this reward unlike the others.
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Treasure Chart 13|Defeat all ships and cannons within the reef using Bombs, and use the Deku Leaf to claim the reward.|
@@ -767,6 +1007,8 @@ Simply defeat the 4 eyed Big Octo. No need to salvage this reward unlike the oth
 |Triforce Piece|Salvage when you decipher Triforce Chart 8.|
 
 ## Angular Isles
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
@@ -777,6 +1019,8 @@ Simply defeat the 4 eyed Big Octo. No need to salvage this reward unlike the oth
 
 ## Boating Course
 
+### General Things
+
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
 |Blue ChuChu|Use the Deku Leaf or Hookshot to go towards the grotto. The Chu will appear by it.|
@@ -784,6 +1028,8 @@ Simply defeat the 4 eyed Big Octo. No need to salvage this reward unlike the oth
 |Special Chart (Sea Hearts)|Salvage when you view Treasure Chart 32.|
 
 ## Five-Star Isles
+
+### General Things
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
