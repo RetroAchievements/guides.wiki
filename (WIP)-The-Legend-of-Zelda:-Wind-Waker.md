@@ -300,29 +300,79 @@ Note that the majority of the descriptions found assume the GameCube version. Th
 
 ### General Things
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|200 Rupees|Salvage when you view Treasure Chart 25.|
+
 ## Star Island
 
 ### General Things
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Korok|Oakin is in the center of the island.|
+|Grotto Chest/Piece of Heart|Use Bombs or Power Bracelets to access this grotto, and complete the challenge.|
+|Sea Platform|Get to the top of the platform and you're good.|
+|200 Rupees|Salvage when you view Treasure Chart 7.|
+
 ## Northern Fairy Island
 
+### Cheevos
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497249.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439032">Silver Status (5)</a>
+<i>Obtain the first wallet upgrade.</i>
+</pre></big>
+
+Simply visit the island and enter the grotto. There should be no obstacles on this one.
+
 ### General Things
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Submarine/Treasure Chart 22|Get to the end of the submarine.|
+|200 Rupees|Salvage when you view Treasure Chart 24.|
 
 ## Gale Isle
 
 ### General Things
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Treasure Charts 5 and 35|These are found within the Wind Temple.|
+|Triforce Piece|Salvage when you decipher Triforce Chart 2.|
+
 ## Crescent Moon Island
 
 ### General Things
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Ghost Ship|One possible location depending on the moon phase.|
+|Submarine/Treasure Chart 9|Get to the other end of the Submarine.|
+|Treasure Chart 10|This one is just sitting there, freely available.|
+|Blue ChuChu (x2)|Of course, the Chus guard the chest.|
+|Piece of Heart|Salvage when you view Treasure Chart 11.|
 
 ## Seven-Star Isles
 
 ### General Things
 
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Big Octo/Piece of Heart|Defeat the 12 eyed Big Octo.|
+|Sea Platform (x3)/Treasure Chart 16|Two chests are freely available, but a third requires destroying the enemies with a ranged weapon like the Bow or Hookshot.|
+|Triforce Piece|Salvage when you decipher Triforce Chart 7.|
+
 ## Overlook Island
 
 ### General Things
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Blue ChuChu|Use the Hookshot while heading towards the grotto to reach this Chu.|
+|Special Chart (Secret Caves)|Salvage when you view Treasure Chart 13.|
 
 ## Four-Eye Reef
 
@@ -335,11 +385,28 @@ Note that the majority of the descriptions found assume the GameCube version. Th
 
 ## Mother & Child Islands
 
+All of the relevant checks are on the Child Isle, which means you cannot use the Ballad of the Gales to warp.
+
 ### General Things
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Goron Trader|One of three locations.|
+|Blue ChuChu|This Chu is also on the small island.|
+|Korok|Rown is near the Goron.|
+|200 Rupees|Salvage when you view Treasure Chart 29.|
 
 ## Spectacle Island
 
 ### General Things
+
+|Point of Interest|How to Obtain|
+|-----------------|-------------|
+|Ghost Ship|One possible location depending on the moon phase.|
+|Piece of Heart|Complete the Barrel Shoot mini-game once.|
+|Treasure Chart 17|Complete the Barrel Shoot mini-game twice.|
+|Blue ChuChu|Find this one near the wooden bridge.|
+|200 Rupees|Salvage when you view Treasure Chart 22.|
 
 ## Windfall Island
 
@@ -434,6 +501,16 @@ Bid smart, and the Treasure Chart is yours.
 </pre></big>
 
 Once you have the Deluxe Picto Box, speak to Linda (orange dress) and Anton (striped shirt). Both express secret desires to date the other. Linda will request you get a good photo of her, so oblige. Show the photo to Anton, and let time pass. They may start to say they will see each other in the Cafe Bar. If, after passing time, you don't see Linda by the wooden stairs in the square, go to the Cafe Bar and the two of them should be there. Speak to them to receive a Piece of Heart.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500834.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439045">Distinguished Apothecary (5)</a> <strong>Missable</strong>
+<i>Expand the inventory of the Chu Jelly Juice Shop to three different types of potions.</i>
+</pre></big>
+
+Visit Doc Bandam in his Chu Jelly Juice Shop in Windfall. He needs 15 Green ChuChu Jelly for a green potion, and 15 Blue ChuChu Jelly for a blue potion. Be sure to have an empty bottle before turning in the jelly for best results.
+
+This is missable because each Blue ChuChu Jelly can only be encountered once, and you can accidentally sell the jelly.
 
 ### General Things
 
