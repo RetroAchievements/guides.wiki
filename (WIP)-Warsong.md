@@ -20,7 +20,7 @@ Achievement Guide for Warsong (aka. Langrisser: The Descendants of Light) for th
 |Badge|Description|Remarks|
 |-----|-----------|-------|
 |![](https://media.retroachievements.org/Badge/133171.png)|**Falling Off The Edge Of The World**<br>_Show Chaos humans won't be kept down by bringing and keeping your 8 core commanders alive to the end of Scenario 20_|Because of this, you **MUST** keep all your commanders alive on your first playthrough. If any of your commander has died (or turned into stone), reload a save.|
-|![](https://media.retroachievements.org/Badge/133169.png)|**I Speed At Night**<br>_With a well-positioned, leveled, and classed party, instantly crush Mortimus on Turn 1 in Scenario 19_|Because of this, you **MUST** be leveling up most of your commanders efficiently. You will need a lot of strong spell casters. More info on the [Strategy & Roadmap](#strategy--roadmap) section.|
+|![](https://media.retroachievements.org/Badge/133169.png)|**I Speed At Night**<br>_With a well-positioned, leveled, and classed party, instantly crush Mortimus on Turn 1 in Scenario 19_|Because of this, you **MUST** be leveling up most of your commanders efficiently. You will a lot of strong spell casters. More info on the [Strategy & Roadmap](#strategy--roadmap) section.|
 |![](https://media.retroachievements.org/Badge/133005.png)|**Tenacious Rival**<br>_In one session and without Interruption, encounter and defeat Lance in Scenarios 7, 8, and 9_|Special mention for this. I'd keep a save at Scenario 7.|
 
 ---
@@ -231,7 +231,7 @@ Repel the siege of Anzel by defeating Momus before Bayard loses all his soldiers
 - You'll need to rush someone strong to the north to save `Bayard` before his troops are wiped out.
 - To save time, make an interruption save when you are near to `Momus`, kill him to clear the challenge achievement, then reload the interruption save and play optimally.
 - `Lance` will appear from the north after a few turns, have your archer units be ready to intercept him.
-- Hopefully you have a rank 3 commander by now (most likely is `Garett` as `Grand Knight`, or `Sabra` as `Dragon Knight` is also a good choice).
+- Hopefully you have a rank 3 commander by now (most likely is `Garett` as `Grand Knight`. `Sabra` as `Dragon Knight` is also a good choice).
 
 
 ## Scenario 8 - The Follow-up Attack
@@ -380,7 +380,7 @@ Bring only Mina and Sabra with Garett, rescue Lance, and win together in Scenari
 - This is the most annoying Scenario to play.
 - I recommend quickly clear the challenge, and then restart to play optimally.
 - To clear the challenge, have `Sabra` quickly go up and rescue `Lance`, then quickly kill all enemy commanders to win.
-- Since the `Basilisks` are so annoying, I recommend to just quickly kill them without worrying too much about losing exp.
+- Since the `Basilisks` are so annoying, I recommend just kill them quickly without worrying too much about losing exp.
   - You can optimize your exp kills from the ants and slimes.
 - Remember to rescue `Lance` just before you clear the Scenario.
 
@@ -590,11 +590,11 @@ In one session, clear Scenarios 1-4 without hiring any troops
 - **Scenario 1** - Just escape normally.
 - **Scenario 2** - This one of the hardest to play without any troops.
   - `Mina` will constantly try to push forward and suicide.
-  - I find it easier to just quickly kill the enemy behind, and then run way ahead of `Mina` to draw the attention of enemies away from `Mina`.
-  - Always try to attack high HP enemy troops so they will retreat to heal. Don't be too greedy on killing low HP troops off. Defence is the best offence here in this stage.
+  - I find it easier to just quickly kill the enemy behind, and then run way ahead of `Mina` to draw the attention of enemies.
+  - Always try to attack enemy troops with high HP so they will retreat to heal. Don't be greedy on finishing troops with low HP.
   - If you keep one troop alive, the enemy leader will not actively attack you. Use this to your advantage.
 - **Scenario 3** - Run into a church, and have `Garett` block the entrance.
-  - `Garett` will likely promote in this Scenario.
+  - `Garett` will likely promote in this Scenario. I recommend going for the `King` path in this playthrough, so promote him into `Lord`.
 - **Scenario 4** - Run and stay alive on top of a mountain.
 
 
@@ -612,12 +612,11 @@ In one session, clear Scenarios 5-8 without hiring any troops
 - **Scenario 5** - Unless you still need everyone to be alive, it is okay to let `Thorne` die here.
   - Camp at the bottom-right mountain area, and let the enemies attack you with terrain disadvantage.
 - **Scenario 6** - Just start everyone on the right side, and stay alive on the mountains. Let the enemies come to you.
-  - If you still need `Thorne` to be alive, start him on the left, make him escape to the north and run to the right. Slowly move your right team north to meet up with `Thorne`.
-  - `Garett` should be promoted to the rank 3 class by now, or close to it.
-- **Scenario 7** - Using the rank 3 `Garett`, quickly run over to rescue `Bayard`.
-- **Scenario 8** - Rank 3 `Garett` should have no problem clearing this Scenario.
-- By the end of this, `Garett` should be rank 3 (preferrably a `King`).
-  - Your first `Ranger` should be a `Magic Knight` by now (either `Sabra` or `Calais`).
+  - If you still need `Thorne` to be alive, start him on the left, make him escape to the north and run to the right. Slowly move your right team to the north to rescue him.
+  - `Garett` should be promoted to `King` by now, or close to it.
+- **Scenario 7** - Using `Garett` as `King`, quickly run over to rescue `Bayard`.
+- **Scenario 8** - `Garett` should have no problem clearing this Scenario.
+- By the end of this, your first `Ranger` candidate should be a `Magic Knight` by now.
 
 
 ## Scenario 9 to 12
@@ -634,7 +633,9 @@ In one session, clear Scenarios 9-12 without hiring any troops
 - **Scenario 9** - Abuse the mountains. Let the enemies come to you. It is okay to let the enemies fight among themselves.
 - **Scenario 10** - Abuse the starting mountains, and then move in and abuse the castle walls.
 - **Scenario 11** - The monsters will probably help you clear a lot of the enemies.
-- **Scenario 12** - Lure the emperor out by killing all his troops, and sit on his throne to gain the terrain advantage. If you have a `Ranger`, `Garett` and `Ranger` should have no problem killing him in a 2v1. Shoot a `Fireball` at him to lower his HP a little so he won't accidentally kill you.
+- **Scenario 12** - Lure the emperor out by killing all his troops, and sit on his throne to gain the terrain advantage.
+  - If you have a `Ranger`, `Garett` and `Ranger` should have no problem killing him in a 2v1.
+  - Shoot a `Fireball` at him to lower his HP a little so he won't accidentally kill you.
 - If you are being diligent and optimal, by the end of this, you should already have your first `Ranger`, and your 2nd `Ranger` candidate should already be a `Magic Knight` by now.
   - Don't need to stress about having multiple `Rangers`. It is still doable with just `Garett` and a single `Ranger`. Having more is just making things easier.
 
