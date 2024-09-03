@@ -608,6 +608,7 @@ In one session, clear Scenarios 5-8 without hiring any troops
 </pre></big>
 
 - Again, it'll be easier to quickly clear 4 Scenarios using `Garett`, and then restart and level-up your `Ranger` candidate optimally with troops (`Sabra` or `Calais`).
+  - If you still need the **Magica** achievement, you might want to make `Calais` be your first `Ranger`.
 - **Scenario 5** - Unless you still need everyone to be alive, it is okay to let `Thorne` die here.
   - Camp at the bottom-right mountain area, and let the enemies attack you with terrain disadvantage.
 - **Scenario 6** - Just start everyone on the right side, and stay alive on the mountains. Let the enemies come to you.
@@ -628,7 +629,14 @@ In one session, clear Scenarios 5-8 without hiring any troops
 In one session, clear Scenarios 9-12 without hiring any troops
 </pre></big>
 
-WIP
+- Starting from now, things will be getting easier from now on.
+- There is no need to be super optimized from now, just try to level-up your `Ranger` candidate as much as possible.
+- **Scenario 9** - Abuse the mountains. Let the enemies come to you. It is okay to let the enemies fight among themselves.
+- **Scenario 10** - Abuse the starting mountains, and then move in and abuse the castle walls.
+- **Scenario 11** - The monsters will probably help you clear a lot of the enemies.
+- **Scenario 12** - Lure the emperor out by killing all his troops, and sit on his throne to gain the terrain advantage. If you have a `Ranger`, `Garett` and `Ranger` should have no problem killing him in a 2v1. Shoot a `Fireball` at him to lower his HP a little so he won't accidentally kill you.
+- If you are being diligent and optimal, by the end of this, you should already have your first `Ranger`, and your 2nd `Ranger` candidate should already be a `Magic Knight` by now.
+  - Don't need to stress about having multiple `Rangers`. It is still doable with just `Garett` and a single `Ranger`. Having more is just making things easier.
 
 
 ## Scenario 13 to 16
@@ -640,7 +648,12 @@ WIP
 In one session, clear Scenarios 13-16 without hiring any troops
 </pre></big>
 
-WIP
+- **Scenario 13** - The `Basilisks` are still the most annoying enemies to deal with. Try to kill them quickly.
+  - Remember to rescue `Lance`. He is very useful to have in your team.
+- **Scenario 14** - Really nothing much to say here. `Garett` and your `Rangers` can win with ease.
+- **Scenario 15** - Equip the `Warsong` on `Garett`, and the `Shield` to your `Ranger`.
+  - If you still need the **Fever Dreams** achievement, you can kill the dragon using your `Ranger`.
+- **Scenario 16** - Equip the `Warsong` to your `Ranger`. `Garett` will take the `Dragon Slayer`.
 
 
 ## Scenario 17 to 20
@@ -651,6 +664,9 @@ WIP
 **Troopless V: Restore**
 In one session, clear Scenarios 17-20 without hiring any troops
 </pre></big>
+
+- Nothing special to mention. `Garett` and your `Ranger` can easily push and clear the rest of the game.
+- **Scenario 20** - Sit on the throne to get the extra terrain bonus when fighting the boss.
 
 
 ---
