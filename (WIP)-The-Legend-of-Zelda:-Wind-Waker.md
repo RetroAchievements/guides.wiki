@@ -148,6 +148,67 @@ Good news: the King of Red Lions will rescue you. You have your new mission.
 
 ## Part 2: Are We Learning Power or Courage?
 
+If we are to rescue Aryll and the others, we must prepare for the journey. Of course, that starts with giving the King of Red Lions, a talking boat, a sail. Please don't ask how he rescued you in the first place without one.
+
+There are a few sidequests worth doing while you are here. One of them leads to actual story progression later on, so it's worth taking this detour.
+
+Start things off by going to the Windfall Jail. You'll find Tingle inside the jail. Nearby should be a hidden switch: step on it. You'll receive both the Tingle Tuner (Tingle Bottle in the WiiU version) and the special chart, Tingle's Chart, from the recently freed fairy-man. Go into his jail and crawl through the maze successfully to get the Picto Box.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497261.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/402396">Otherworldly Connection (3)</a> <strong>GameCube Only</strong>
+<i>Complete Tingle's first Tingle Tuner quest and collect a red rupee as reward.</i>
+</pre></big>
+
+With the Tingle Tuner, you can use the Controller 2 port with a Game Boy Advance and gain special abilities. Of course, Tingle sometimes likes to play games with you, so you may as well go along with it. You'll learn more about what the Tingle Tuner can do, and eventually gain 20 rupees out of the deal.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500806.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/402396">Apprentice Pictographer (5)</a>
+<i>Complete Lenzo's pictograph sidequest.</i>
+</pre></big>
+
+With the Picto Box, you can visit Lenzo's shop and start the journey to become an apprentice. You have three pictures to take: one of Garrickson putting mail in the post box, one of Gossack being startled in the Cafe Bar, and one of Anton and Linda glancing at each other. Do so and you'll get a Joy Pendant.
+
+Note that if you are on the WiiU version, you will get the Deluxe Picto Box immediately instead of a Joy Pendant.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497248.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/402396">Stirred Up the Hive (5)</a>
+<i>Beat the Killer Bees in a game of hide-and-seek.</i>
+</pre></big>
+
+The Killer Bees are a group of four rambunctious kids that like to cause mischief. Of course, they will respect those who are better at them at games. Talk to them, then talk to Mrs. Marie inside the school, and finally talk back to the Killer Bees. They'll start a Hide & Seek competition. They always go to the same locations.
+
+* One is on top of the tall tree by the Windfall docks. Roll into it.
+* One is hiding in the back of the Bomb Shop. Sidle or Roll Jump to get to that area.
+* One is hiding behind the grave that Tott is trying to dance by.
+* One is hiding on a secluded platform close to the square.
+
+Spook the kids, then catch all of them. You'll get a Piece of Heart for the trouble. You actually have to do this quest eventually because of some interactions with Mrs. Marie, so you may as well accept it.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497248.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/402396">Teacher of the Year (3)</a>
+<i>Give Mrs. Marie a birthday present.</i>
+</pre></big>
+
+After completing the Hide and Seek game, talk to Mrs. Marie. She'll be so excited that she gives you 50 rupees.
+
+It may be that you require a Joy Pendant for this cheevo: it's been awhile. If you need one, exit back to Windfall and roll into that big tree again. One should pop out.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500807.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/402396">Maestro of the Mistral (3)</a> <strong>Progression</strong>
+<i>Obtain the Wind Waker.</i>
+</pre></big>
+
+Go to Zunari's Shop (outdoors) and purchase the Sail Cloth for 80 rupees. You've done plenty so far for your first visit, but it makes more sense to come back later when you have more gear.
+
+You can stop by Pawprint Isle if you want and get a Treasure Chart from the Salvage Corps, but otherwise just get to Dragon Roost Island. Upon landing, you will gain the Wind Waker and learn how to use it.
+
+
+
 ## Part 3: The Forest of Beginnings and Backtrackings
 
 ## Part 4: The First Signs of a Rushed Product
