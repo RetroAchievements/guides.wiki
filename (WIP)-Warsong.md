@@ -586,7 +586,16 @@ Show Chaos humans won't be kept down by bringing and keeping your 8 core command
 In one session, clear Scenarios 1-4 without hiring any troops
 </pre></big>
 
-WIP
+- It's pretty hard to level-up `Garett` optimally without any troops. I suggest quickly clearing all 4 Scenarios using `Baldarov`, and then restart and level-up `Garett` optimally with troops.
+- **Scenario 1** - Just escape normally.
+- **Scenario 2** - This one of the hardest to play without any troops.
+  - `Mina` will constantly try to push forward and suicide.
+  - I find it easier to just quickly kill the enemy behind, and then run way ahead of `Mina` to draw the attention of enemies away from `Mina`.
+  - Always try to attack high HP enemy troops so they will retreat to heal. Don't be too greedy on killing low HP troops off. Defence is the best offence here in this stage.
+  - If you keep one troop alive, the enemy leader will not actively attack you. Use this to your advantage.
+- **Scenario 3** - Run into a church, and have `Garett` block the entrance.
+  - `Garett` will likely promote in this Scenario.
+- **Scenario 4** - Run and stay alive on top of a mountain.
 
 
 ## Scenario 5 to 8
@@ -598,7 +607,16 @@ WIP
 In one session, clear Scenarios 5-8 without hiring any troops
 </pre></big>
 
-WIP
+- Again, it'll be easier to quickly clear 4 Scenarios using `Garett`, and then restart and level-up your `Ranger` candidate optimally with troops (`Sabra` or `Calais`).
+- **Scenario 5** - Unless you still need everyone to be alive, it is okay to let `Thorne` die here.
+  - Camp at the bottom-right mountain area, and let the enemies attack you with terrain disadvantage.
+- **Scenario 6** - Just start everyone on the right side, and stay alive on the mountains. Let the enemies come to you.
+  - If you still need `Thorne` to be alive, start him on the left, make him escape to the north and run to the right. Slowly move your right team north to meet up with `Thorne`.
+  - `Garett` should be promoted to the rank 3 class by now, or close to it.
+- **Scenario 7** - Using the rank 3 `Garett`, quickly run over to rescue `Bayard`.
+- **Scenario 8** - Rank 3 `Garett` should have no problem clearing this Scenario.
+- By the end of this, `Garett` should be rank 3 (preferrably a `King`).
+  - Your first `Ranger` should be a `Magic Knight` by now (either `Sabra` or `Calais`).
 
 
 ## Scenario 9 to 12
