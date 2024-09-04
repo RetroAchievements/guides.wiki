@@ -222,7 +222,7 @@ Use that bottle to collect some water, and water the Bomb Flower plants. Break t
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495668.png">
 <big><pre>
-<a href="https://retroachievements.org/achievement/430465">Wind Walker (5)</a>
+<a href="https://retroachievements.org/achievement/430465">Wind Walker (5)</a> <strong>GameCube Only</strong>
 <i>Cross the gap with the lava jet on the exterior of Dragon Roost Cavern without stepping on the wooden planks or using the Deku Leaf.</i>
 </pre></big>
 
@@ -261,6 +261,116 @@ The Grappling Hook is the key to this two phase battle. Don't aim at Gohma. Inst
 After every major boss, a Heart Container will spawn in. Ignore it if you are going for [Glass Cannon](https://retroachievements.org/achievement/438802), or pick it up otherwise. Enter the Wind Warp to be taken back to the exterior of Dragon Roost Island, where Komali will give you Din's Pearl for defeating Gohma.
 
 ## Part 3: The Forest of Beginnings and Backtrackings
+
+Din's Pearl is now yours. Valoo also speaks up, asking you to use the Wind God's Wind or something like that.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495404.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/399845">Blown Away (3)</a> <strong>Progression</strong>
+<i>Learn Wind's Requiem.</i>
+</pre></big>
+
+Fortunately, the in-game cutscenes point you to where you need to go. Visit the Wind Shrine on Dragon Roost Island and bring out your Wind Waker. You'll learn the Wind's Reqiuem and gain control of the winds. You'll also learn of the two brothers, Zephos and Cyclos.
+
+For now, follow the story and head South towards Forest Haven. Upon landing, purchase a Hyoi Pear or two from Beedle's Shop Ship and start climbing up. You'll have to defeat some Boko Babas and Octoroks along the way: utilize your skills and tools to make your way to the island interior.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495400.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/399847">Flapping in the Breeze (5)</a> <strong>Progression</strong>
+<i>Obtain the Deku Leaf.</i>
+</pre></big>
+
+Follow the water source inside and you'll eventually be led to the Deku Tree. He's currently dealing with a Chu infestation. Roll into the Deku Tree (he'll be fine) and take out the Chus.
+
+At this point, the Koroks and the Deku Tree inform you that Makar is missing, and you'll need the Deku Leaf at the top of the tree. Before hopping up, search the floor you are on for a Firefly, and put it in a bottle. This will minimize backtracking for later.
+
+With Firefly in Bottle, hop into the Boko Bulb and make your way up. Keep the Grappling Hook equipped for it's needed to jump into a far Boko Bulb. With enough patience, you'll make it to the top where the Deku Leaf is available. You'll also gain the ability to use magic power at the same time as a bonus.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500819.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/399847">Scalper's Beware (3)</a>
+<i>Gain access to the Nintendo Gallery.</i>
+</pre></big>
+
+It's time to immediately put that Deku Leaf to use. Glide towards the visible Boko Bulb and take the highest exit to the outside. You should see an island in the northern direction with a circular hatch/door thing. Play the Wind's Requiem and have the wind blow north, then glide on over with the Deku Leaf. The man on this island, Manny, wants you to hit a switch on top of Forest Haven. Now use a Hyoi Pear and you'll control a Seagull for a time. Guide the Seagull to the switch and this cheevo should be yours.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500836.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439047">From Dusk 'til Dawn (3)</a>
+<i>Learn the Song of Passing.</i>
+</pre></big>
+
+Now is the time for the first major backtracking segment. Sail back to Windfall Island. You can only sail on regions you have reached already: the King of Red Lions will prevent exploring additional areas at this time.
+
+Upon landing, make your way to the lone grave where you'll find Tott trying to dance and gain a sense of rhythm. Bring out the Wind Waker and he'll show you the dance he's trying to perform. Follow the movements and you'll learn the song.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495667.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439047">Let There Be Light (5)</a>
+<i>Obtain the Deluxe Picto Box.</i>
+</pre></big>
+
+You can also visit Lenzo's Shop with the bottled Firefly at this time. Bring it to him and you'll gain the Deluxe Picto Box.
+
+Doing the same thing in the WiiU version will instead give you a Joy Pendant, though the game will at least acknowledge how things have changed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490211.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/431158">That's Cute (3)</a>
+<i>Obtain a figurine in the Nintendo Gallery.</i>
+</pre></big>
+
+<big><pre>
+<strong>Missable Photo Opportunity: Kogoli</strong>
+</pre></big>
+
+You have to head back to Forest Haven, so why not stop at Dragon Roost Island for a bit? You are allowed to take three pictographs (12 on the WiiU version), so may as well fill in the slots while we have space.
+
+Head towards the Postman's Desk, and take the nearby exit. Kogoli should be there: play the Song of Passing if you don't see him. Take his picture. You have until Medli awakens as a sage to do this, but best to get it now and not forget.
+
+Bring the photo with you (alongside whoever else you decided to photograph) to the Nintendo Gallery on Forest Haven. If you hit the crystal to open the way, a ladder will be available for you to climb, skipping the need to get to the top of Forest Haven every time. Enter the gallery, and give Carlov the picture of Kogoli. Step outside and play the Song of Passing twice, then re-enter. Speak to Carlov to have the cheevo pop.
+
+WiiU owners can give 12 photos at a time instead of just one. Take advantage of this opportunity!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500818.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439030">Back at Ya...Fivefold! (3)</a> <strong>Progression</strong>
+<i>Obtain the Boomerang.</i>
+</pre></big>
+
+It's time to enter the Forbidden Woods. Go back to where you found the Deku Leaf, and find the grassy arrow. Take that passage outside, and utilize both the Wind Waker and Deku Leaf to enter the dungeon properly.
+
+You'll only find one small key in this dungeon. Use it to gain access to the mini boss. You already fought some grounded Mothulas, so now enjoy fighting the winged variant. While it is possible to land a sword swing if it flies down low enough, it may be best to use the Grappling Hook to stun it for the time being. You can parry its long charge attack if you time it right as well.
+
+Upon defeating Mothula, the Boomerang is now yours.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490208.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/423363">Bountiful Forest (10)</a>
+<i>Open all treasure chests in the Forbidden Woods.</i>
+</pre></big>
+
+I will advise looking at [the list of Forbidden Woods Checks](https://twwrando.com/index.php/Forbidden_Woods#Checks) for this one. Utilize Tingle Bombs for the one chest, or come back here with regular bombs if you are on the WiiU.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495403.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/406872">It's Got What Plants Crave (10)</a> <strong>Missable</strong>
+<i>Defeat Kalle Demos without attacking its core.</i>
+</pre></big>
+
+You'll have to step out of Forbidden Woods for a time and go back to the Forest Haven interior. Fill a bottle with the water inside. It's magical Forest Water: for 20 minutes (30 on the WiiU), you can use it as many times as you want. Now, bring it with you to the boss room.
+
+Kalle Demos hangs above the room, suspected by creepy tentacles/vines. Use the Boomerang to send him down, making him vulnerable. Use the Forest Water and instantly win.
+
+If you don't have Forest Water, use the sword to defeat Kalle Demos. It may take two or three cycles since he will attempt to swallow you whole after a few seconds.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/501486.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/423365">Farore's Dream (5)</a> <strong>Progression</strong>
+<i>Obtain Farore's Pearl.</i>
+</pre></big>
+
+Simply clear Forbidden Woods and the Deku Tree will grant you Farore's Pearl.
 
 ## Part 4: The First Signs of a Rushed Product
 
@@ -392,7 +502,7 @@ This one starts at Forest Haven, but you will end up visiting 8 distinct islands
 
 The WiiU version has a longer time limit of 30 minutes, and you can see how long the timer lasts.
 
-# The Hyrulean Atlas
+# The Great Sea Atlas
 
 ![A map of the Great Sea](https://www.zeldadungeon.net/wiki/images/a/a8/Great_Sea_Map.png)
 
