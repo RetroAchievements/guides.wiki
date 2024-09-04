@@ -28,7 +28,7 @@ This section will be filled in when the set comes out.
 
 * Most enemies offer a tell when they will attack. If you have your sword out during this time, you will hear a panic sound and see the A button light up more than normal. Press the A button to parry/counter the attack and deliver a special blow that can damage or even one-shot certain enemies.
 * There are many items to collect and passages to go through. Take down some notes, use a spreadsheet, or perhaps try using a Randomizer tracker to keep up with everything. While all of the collection cheevos will be marked, they only show how many of something you have, rather than what specific ones you have done.
-* If going for [Glass Cannon (50)](https://retroachievements.org/achievement/438802), you will realistically only have one heart piece to spare. One is required for a Triforce Piece, and a second will be delivered to you via mail just for story progression. Decide wisely which piece you take, if any.
+* If going for [Glass Cannon](https://retroachievements.org/achievement/438802), you will realistically only have one heart piece to spare. One is required for a Triforce Piece, and a second will be delivered to you via mail just for story progression. Decide wisely which piece you take, if any.
 * There is a New Game Plus of sorts in this game. Beat the game for the first time, and you can start a new game with the following changes:
   * All of the Hylian text you've seen spoken by Valoo, the Deku Tree, and Jabun will be translated into your local language.
   * All of the figurines you made in the previous game will transfer over.
@@ -207,7 +207,58 @@ Go to Zunari's Shop (outdoors) and purchase the Sail Cloth for 80 rupees. You've
 
 You can stop by Pawprint Isle if you want and get a Treasure Chart from the Salvage Corps, but otherwise just get to Dragon Roost Island. Upon landing, you will gain the Wind Waker and learn how to use it.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495399.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/406873">Bottom's Up (3)</a> <strong>Progression</strong>
+<i>Obtain a bottle.</i>
+</pre></big>
 
+Talk to the various Rito. This will include the Chieftain and Quill, who gives you the Delivery Bag. Medli is also inside: she has Father's Letter that is meant for Prince Komali. Deliver it yourself, and...well, he's not happy.
+
+If you want Din's Pearl that Komali is clutching, you'll have to help The 
+and you'll eventually be directed to visit Komali, who is afraid and clutching Din's Pearl. At this point, chase after Melia who is in chaotic windy cavern. Wait for the wind to blow in a favorable direction and toss Medli to the other side of the broken bridge. She'll give you a bottle for free.
+
+Use that bottle to collect some water, and water the Bomb Flower plants. Break the rock, use some more Bomb Flowers, and enter Dragon Roost Cavern.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495668.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430465">Wind Walker (5)</a>
+<i>Cross the gap with the lava jet on the exterior of Dragon Roost Cavern without stepping on the wooden planks or using the Deku Leaf.</i>
+</pre></big>
+
+As you make your way across Dragon Roost Cavern, you'll end up outside temporarily. Climb the tall ladder and you'll see the gap in question. In order to get across without using the wooden planks or the Deku Leaf (which you won't even **have** at this point), ask for the Tingle Balloon via the Tingle Tuner. Wait for the rupees to be subtracted and a target to appear below you, then simply walk across the air to the other side.
+
+As this cheevo requires the Tingle Tuner, WiiU owners will not be able to replicate this feat.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495671.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/406873">Rope a Dope (5)</a> <strong>Progression</strong>
+<i>Obtain the Grappling Hook.</i>
+</pre></big>
+
+Weave through more of the caverns and you'll be outside once again. Climb up the collapsing walkway to locate Melia...trapped by the local enemies. Take them out (along with the special guest Moblin) and she'll give you the Grappling Hook she used to get up here.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500811.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430465">Dragon's Hoard (5)</a>
+<i>Open all treasure chests in Dragon Roost Cavern.</i>
+</pre></big>
+
+I will advise looking at [the list of Dragon Roost Cavern Checks](https://twwrando.com/index.php/Dragon_Roost_Cavern#Checks) for this one, courtesy of [blipblo](https://retroachievements.org/user/blipblo).
+
+Note that two of the chests are Tingle Tuner chests. If on the GameCube version, use the Tingle Bombs from the Tingle Tuner to activate them. If on the WiiU version, come back here and use Bombs on those spots instead.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/502207.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/406873">Jewel of Power (5)</a> <strong>Progression</strong>
+<i>Obtain Din's Pearl.</i>
+</pre></big>
+
+With Big Key in hand (or is it Boss Key?), it is time to deal with whowever is messing with Valoo. It turns out that Gohma is here, and rocking a new body of sorts.
+
+The Grappling Hook is the key to this two phase battle. Don't aim at Gohma. Instead, aim at Valoo's tail! You'll latch on successfully. Swing to the other side, and you'll cause the ceiling to collapse on Gohma. Do that three times to pierce through Gohma's armor. At this point, aim the Grappling hook at Gohma himself (Lock On helps). Lang a hit on the eye, and start using your sword. Two or three phases should knock Gohma out for good.
+
+After every major boss, a Heart Container will spawn in. Ignore it if you are going for [Glass Cannon](https://retroachievements.org/achievement/438802), or pick it up otherwise. Enter the Wind Warp to be taken back to the exterior of Dragon Roost Island, where Komali will give you Din's Pearl for defeating Gohma.
 
 ## Part 3: The Forest of Beginnings and Backtrackings
 
