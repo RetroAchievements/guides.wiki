@@ -386,6 +386,86 @@ Simply clear Forbidden Woods and the Deku Tree will grant you Farore's Pearl.
 
 ## Part 10: Decorations For the New Garden
 
+With the Triforce assembled, you are now ready to descend into Hyrule one more time. If you do not care about sidequests or pictographes, this will be the final time you go down. Whenever you are ready, head to the Tower of the Gods.
+
+Head to where you first pulled the Master Sword. Zelda should be there waiting for you...wait a second!
+
+<big><pre>
+<strong>Missable Photo Opportunity: Mighty Darknuts</strong>
+</pre></big>
+
+The Mighty Darknuts are ready to face off against you. They are just like the other Darknuts, only with a fancier armor set and cape. At this point, the chase is on.
+
+Take the other exit out of Hyrule Castle. Go down the archway and you'll eventually come across a barrier. With the power of the Master Sword and Triforce, you can shatter the barrier. Take the path ahead and you will eventually reach Ganon's Tower.
+
+<big><pre>
+<strong>Missable Photo Opportunity: Gohma, Kalle Demos, Jalhalla, Molgera</strong>
+</pre></big>
+
+To continue on, you must go through mini trials of four previous dungeons: Dragon Roost Cavern, Forbidden Woods, Earth Temple, and Wind Temple. Use what you've learned in each dungeon and you should be able to make it to the other side. Ganondorf apparently started to take lessons from Dr. Wily because the four guardians want a rematch with you! They can be defeated with the same strategies as before...and in fact, they must be. You can't use any weapons that you gained later on in the journey! Only the Deluxe Picto Box is guaranteed to be available if you have it, so use it to get any pictures you have missed. I think the WiiU version allows re-fighting these four bosses as many times as necessary, but GameCube owners will only get the one shot.
+
+After taking on the four trials, you will progress through a creepy passageway a strange pig wall ahead, and two passageways to the sides. Enter the right door and observe the lit torches. Now head to the room opposite you and hit the switches with your Boomerang in the correct order. You will activate a portal you can use with the King of Red Lions to head back to the Great Sea via Forsaken Fortress. When you are ready, head back to the torch room and jump down to the Tower Maze.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/502211.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430139">The Power to Kill (5)</a> <strong>Progression</strong>
+<i>Obtain the Light Arrow.</i>
+</pre></big>
+
+<big><pre>
+<strong>Missable Photo Opportunity: Phantom Ganon</strong>
+</pre></big>
+
+Phantom Ganon wants revenge on you as well! The same tactics work as before: reflect the shots back, get some quick sword hits in should he try to clone you, and otherwise be cautious. One phase is enough to cause Phantom Ganon to escape, but he left his sword behind. The sword will actually point you to the next room you need to go to. This cycle will repeat until you enter a room where a treasure chest will spawn after your victory. Open the chest for the Light Arrow.
+
+At this point, make your way back to the initial room above the Tower Maze. Phantom Ganon wants one more crack at you. Use the newly acquired Light Arrows and snuff him out. Then shoot out the pig wall. At this stage, it's a straight shot with many enemies to defeat to open the way to the penultimate battle against Puppet Ganon.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/502211.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444201">Ten Years At Sea (25)</a> <strong>Missable</strong>
+<i>Defeat Puppet Ganon without leaving the water.</i>
+</pre></big>
+
+<big><pre>
+<strong>Missable Photo Opportunity: Phantom Ganon</strong>
+</pre></big>
+
+To get a figurine for Phantom Ganon, get the picture, save, and quit. Head back to Carlov in the Nintendo Gallery for the figurine. You should already have the warp between he Forsaken Fortress and Ganon's Tower active.
+
+For those going for the challenge achievement, pretend the water is a donut. Do not leave the donut. There is minor leeway if you get knocked down close to the border, but in general you don't want to push your luck. Otherwise, the strategies remain the same.
+
+Puppet Ganon will have the same weak spot in all three phases: a giant blue ball at the back of the creature in question. Attack it with the Light Arrow three times to move on to the next phase. Of course, it's not as easy as aiming and firing (unless you are [Linkus7](https://retroachievements.org/user/Linkus7)). You will need to work around Ganondorf's own defenses.
+
+The first phase is the Beast phase. There are multiple strings holding the Beast puppet up. This may remind you of Kalle Demos, and it should. Use the Boomerang across the strings, and eventually you'll bring the blue ball down. Now with one less dimension to worry about, aiming and firing should be simple.
+
+The second phase is the Spider phase, or Bug phase. Puppet Ganon will spin wildly around until he suddenly stops. Then he will fall down. Note the shadow's position and get into a better position yourself. You will not have long to get a shot off.
+
+The third phase is the Moldorm phase. Puppet Ganon moves very fast in this form, so stunning the entire body is a good idea. Utilize your Bombs and try to cause some explosions to hit Puppet Ganon and force him to stop for a short time. Use that time to aim and fire.
+
+After your victory, use the Grappling Hook and Hookshot to make your way up to the top. The final battle awaits.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505459.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444187">As Dandelions (25)</a> <strong>Win Condition</strong>
+<i>Defeat Ganondorf and set sail for a new land.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496586.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/438802">Glass Cannon (50)</a> <strong>Missable</strong>
+<i>Defeat Ganon with only 3 Heart Containers and 1 bottle.</i>
+</pre></big>
+
+No matter what you call this Gerudo warrior, he will show why he's the final boss. This is a three phase battle.
+
+For the first phase, stay on the defensive. Zelda has your Bow and Light Arrows, and is not afraid to use them. She will aim for Ganondorf, so make sure he is between the two of you. Once he is attacked with a Light Arrow, start unleashing your attacks until Ganondorf blocks. Keep this up until Ganondorf backhands Zelda, forcing Phase 2.
+
+For the second phase, still stick to defense. Ganondorf will eventually do his own sword combo, leaving him open to a parry attack. Press the A button when indicated. If the parry lands, start your own attack combo. If it does not land, either change your position or try a pre-emptive dodge before the parry mechanic starts. After you land enough combos, Zelda wakes up from the slap.
+
+For the third phase, it may seem like a repeat of the first phase. Ganondorf learned from his mistakes, however, and will dodge any Light Arrows shot at him. Approach Zelda, and she will give the solution: your shield! Stand at an angle while trying to face both Ganondorf and Zelda at the same time, and keep your shield out. You don't want to be hit with a Light Arrow yourself! Once the Light Arrow is reflected onto Ganondorf, approach him and perform one more parry attack.
+
+At this point, you can rest your fingers. You may have to accept a few more cutscene dialog boxes, but at this point you've won.
+
 # General Completion Cheevos
 
 The next section of the guide will focus on each individual island. Altogether, the following cheevos can be earned regardless of which island you focus on.
