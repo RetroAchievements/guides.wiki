@@ -382,7 +382,120 @@ Simply clear Forbidden Woods and the Deku Tree will grant you Farore's Pearl.
 
 ## Part 8: Growing with the Wind
 
-## Part 9: Link's Worst Enemy: CAPITALISM!
+With Medli safe in the Earth Temple, it's time to address the situation with the Wind Temple. If you attempt to head to Gale Isle immediately, however, you'll find a stone statue blowing a lot of wind against you. While sequence breaking to go past is possible, you'll want the Iron Boots for the intended strategy due to everything else within the dungeon that requires them.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500837.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439217">Anchors Aweigh! (3)</a> <strong>Unmarked Progression</strong>
+<i>Obtain the Iron Boots.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500838.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439219">Run off the Cold (10)</a> <strong>Missable</strong>
+<i>Open the chest that contains the Iron Boots within 1 minute and 15 seconds of thawing Ice Ring Isle.</i>
+</pre></big>
+
+On circling Ice Ring Isle, find either the treasure chest or the initial steps to take you to the upper level. Launch a Fire Arrow into the "mouth" of Ice Ring Isle to start the five minute timer. Make sure the Deku Leaf and Wind Waker are equipped regardless.
+
+If using the treasure chest to climb up, you may have to open it first. At this point, jump attack on top and then reach a ledge with the Deku Leaf. If starting from the initial steps, climb up and start the rush.
+
+Make your way to the floating ice platforms. If you feel you are slipping too much, use the Wind Waker to stop yourself before you fall flat on your bum. This will pause the in-game timer, giving you a reprieve. Hop across successfully and you'll be inside.
+
+If you feel brave, take the "exit" path where the wind is blowing from a secret cave grotto, and time a good roll or two to get past. Otherwise, take the normal path with the ice slides. You can use the Deku Leaf to skip a slide or two if you feel lucky.
+
+With practice, getting the Iron Boots under the time limit should be second nature.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500856.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444191">Fado's Fate (5)</a> <strong>Progression</strong>
+<i>Learn the Wind God's Aria.</i>
+</pre></big>
+
+Head to Gale Isle. Utilize both the Iron Boots and Skull Hammer to enter the dungeon. You'll see a familiar stone slab, just with a different song this time. Play the song, and you'll get the cheevo.
+
+At this point, head to Forest Haven. Makar will be hiding in a waterfall. Use the Grappling Hook to swing into the correct waterfall (observe the musical notes) and play the Wind God's Aria to have Makar join you. Head back to Gale Isle and start the trek through the Wind Temple.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496592.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430040">Reach Out and Touch Someone (5)</a> <strong>Progression</strong>
+<i>Obtain the Hookshot.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/502209.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444190">Bound to Earth (10)</a> <strong>Missable</strong>
+<i>Defeat the miniboss of the Wind Temple with the Iron Boots equipped the entire time and without being resurrected.</i>
+</pre></big>
+
+<big><pre>
+<strong>Missable Photo Opportunity: Red Wizzrobe</strong>
+</pre></big>
+
+Getting the Pictograph of the Red Wizzrobe is very annoying because they can summon additional enemies. Be careful to take a picture of ONLY the Wizzrobe in question: you don't want a summoned Peahat to photo bomb the opportunity. Yes, that can and will happen...
+
+Equip the Iron Boots immediately upon entering the room, and also have Arrows of some kind for the battle. Locking on may be tricky since the Darknuts may get higher priority, so dodge them and aim manually when you can. Take out the summoned enemies if there are too many, then get more good shots in. The challenge cheevo will pop when the Red Wizzrobe dies.
+
+If there are any additional monsters remaining, defeat them and then you will gain the Hookshot as a reward.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500858.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444193">Gifts from the Wind (10)</a>
+<i>Open all treasure chests in the Wind Temple.</i>
+</pre></big>
+
+I will advise looking at [the list of Wind Temple Checks](https://twwrando.com/index.php/Wind_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the WiiU.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490205.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/431156">Ignoramus Idolatry (10)</a>
+<i>Obtain all Tingle statues.</i>
+</pre></big>
+
+This will fire upon picking up the 5th Tingle Statue, assuming all of the others have been collected at this point.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500859.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444194">Hylia's Blessing (5)</a> <strong>Progression</strong>
+<i>Completely restore the Master Sword's power.</i>
+</pre></big>
+
+Molgera must be defeated before the Master Sword can gain its full power. Watch the sand pits that form, and maintain a respectable distance. Fire the Hookshot into the eye and start slashing. Molgera will soon retreat, only to pop up and attempt to fly around and swallow you! This attack can nearly one shot you if you are on a 3 Heart Run, so be careful. The cycle will now repeat with mini Molgeras joining the fray. They should not be infinite, but they can interfere with your aiming, so feel free to slash them away first. Three or four cycles of this should knock Molgera out.
+
+Makar will add his song/blessings to the Master Sword, allowing it to be at full power.
+
+## Part 9: Money Makes the World Go Round
+
+You have your new goal: obtain the Triforce of Courage to re-gain access to Hyrule.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496596.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/438801">Some Assembly Required (10)</a> <strong>Progression</strong>
+<i>Gather all 8 Triforce shards and reassemble the Triforce of Courage.</i>
+</pre></big>
+
+That's it. That's the one cheevo in this section.
+
+If you feel you are missing anything at this stage, the Great Sea Atlas has the locations of everything not covered in this walkthrough, sorted by island. GameCube owners will want this for the wallets.
+
+Most of the Fishmen have mentioned various locations of the "Triumph Forks". You will be heading to these locations to get the Triforce Charts. Upon trying to read them, however, you find yourself unable to do that.
+
+Do you remember Tingle? He gave you the IN-credible chart pointing to where the Triforce Charts are located. (How he knows of them in the first place is a mystery for another day.) He has the power to make the charts legible...for 398 rupees. Once deciphered, you can treat them as treasure charts and salvage them from the depths of the ocean.
+
+WiiU owners will be lucky and only have to decipher three charts. The other five are replaced with the actual pieces.
+
+|Location|Details|
+|--------|-------|
+|Islet of Steel|Destroy the cannons and armed ships to gain entry, then play the Wind's Requiem on the crest.|
+|Private Oasis|Give Mrs. Marie 20 joy pendants to receive the Cabana Deed. Then visit the Oasis once you have the Skull Hammer. Grapple the switch inside the Cabana to enter the basement, and make your way through the maze for the chart.|
+|Bird's Peak Rock|Use a Hyoi Pear to summon a seagull, and bring some more for safety. The Kargarok nests all have a crystal on them, and you must hit them all. You are allowed to use multiple seagulls for this. Your reward is inside the sealed grotto.|
+|Ghost Ship|The Ghost Ship changes locations each night depending on the moon. You can look at the moon phase by pressing Right on the D-Pad while sailing...or just look up. Match the moon location with the Ghost Ship Chart on hand and sail to that area. You should see the Ghost Ship. Simply "run" into it, and treat it as a Submarine where you must get to the other side. Consider breaking the pots at the end before opening the chest for extra cash.|
+|Needle Rock Isle|There's a golden war ship near this island. Destroy it and salvage its treasure.|
+|Outset Island|Access the Savage Labyrinth. The best way to do this is to pretend you are heading to the woods, but veer a little to the right and follow the cliff walls. Then use the Power Bracelets to enter. Make it through 30 floors and the prize is yours.|
+|Stone Watcher Island|Access the grotto with the Power Bracelets, and defeat all of the enemies inside.|
+|Overlook Island|Access the grotto using the Hookshot and Bombs, and you should have your reward.|
+
+Translate the charts with Tingle, and then go sailing to each salvage point. The Great Sea Atlas tells you where they are located.
 
 ## Part 10: Decorations For the New Garden
 
@@ -506,7 +619,7 @@ There are 12 charts marked as special for this purpose. These are _not_ the Trif
 <i>Map the entire Great Sea.</i>
 </pre></big>
 
-Both of the above cheevos work the same way: use All-Purpose Bait and gain knowledge of the islands from the Mer-folk.
+Both of the above cheevos work the same way: use All-Purpose Bait and gain knowledge of the islands from the Fishmen.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505401.png">
 <big><pre>
