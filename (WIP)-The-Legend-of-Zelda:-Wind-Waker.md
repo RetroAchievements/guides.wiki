@@ -320,10 +320,6 @@ Doing the same thing in the WiiU version will instead give you a Joy Pendant, th
 <i>Obtain a figurine in the Nintendo Gallery.</i>
 </pre></big>
 
-<big><pre>
-<strong>Missable Photo Opportunity: Kogoli</strong>
-</pre></big>
-
 You have to head back to Forest Haven, so why not stop at Dragon Roost Island for a bit? You are allowed to take three pictographs (12 on the WiiU version), so may as well fill in the slots while we have space.
 
 Head towards the Postman's Desk, and take the nearby exit. Kogoli should be there: play the Song of Passing if you don't see him. Take his picture. You have until Medli awakens as a sage to do this, but best to get it now and not forget.
@@ -374,11 +370,223 @@ Simply clear Forbidden Woods and the Deku Tree will grant you Farore's Pearl.
 
 ## Part 4: The First Signs of a Rushed Product
 
+With Farore's Pearl in hand, you are instructed to head to Greatfish Isle. You can also head just about anywhere you want now, so consider this a good opportunity to start some sidequests if up for them.
+
+On arriving at Greatfish Isle, you will find the island in tatters, and the land in a perpetual night. Jabun has hidden himself in a water cave in Outset Island, but you need some bombs to gain entry.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495664.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430034">Have a Blast (5)</a> <strong>Progression</strong>
+<i>Obtain bombs.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500822.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439034">Ninja Warrior II (25)</a> <strong>Missable</strong>
+<i>Complete Niko's second obstacle course within 45 seconds.</i>
+</pre></big>
+
+Visit Windfall Island's Bomb Shop (from the docks, turn left). You'll have to enter through the back. Tetra will spot you but not give your position away. Learn the password to enter Tetra's ship and then supply it to the guard.
+
+Niko is ready and waiting to test your rope swinging abilities again. This time, there's no upper platform, but there are boxes. You don't need every rope, and you are allowed to use the boxes. The cheevo comments provide plenty of tips. There's also a YT video of a speedrunner doing it, but that one involves tricky double jumps off the same rope that make it hard to recommend. You can keep resetting the challenge manually for clean runs, so take your time. Eventually you'll get to the other side and have bombs.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/501487.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430035">For the Love of Nayru (5)</a> <strong>Progression</strong>
+<i>Obtain Nayru's Pearl.</i>
+</pre></big>
+
+Take your bombs to Outset, and sail around until you find a stone wall. You're under a time limit to destroy the barrier before the vortex pulls you under. Just aim carefully and you should be fine. Jabun will be there, and after a (mostly) one-sided conversation, you'll...just...be...given the pearl. Huh?
+
+You can skip to the next part now if you wish, but this part feels empty. We need more distractions, more rewards...ah, here we go!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497258.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430454">Lethal Ledgework (5)</a>
+<i>Get some help from Tingle to find an explosive surprise on Outset Island.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497254.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430453">Second Hand Junk (5)</a>
+<i>Obtain the Hand-Me-Down Tuner.</i>
+</pre></big>
+
+Activate the Tingle Tuner and land on Outset Island proper. Both Tingle and Knuckle will offer mini quests for cheevos, so just listen to their prompts and good luck.
+
+<big><pre>
+<strong>Missable Photo Opportunity: Knuckle</strong>
+</pre></big>
+
+Once you complete Knuckle's quest, you'll want to head to Tingle Island and get a pictograph of him. He may no longer be in the world if you get every other figurine made!
+
 ## Part 5: Ascension And Descent-ion
 
 ## Part 6: Revenge! Sweet Kidnap-py Bird-y Revenge!
 
+With the Master Sword in hand, it's time to rescue your sister Aryll.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500829.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439040">The Voice of Boreas (3)</a> <strong>Unmarked Progression</strong>
+<i>Learn the Ballad of Gales.</i>
+</pre></big>
+
+<big><pre>
+<strong>Missable Photo Opportunity: Cyclos</strong>
+</pre></big>
+
+Make your way to Northern Triangle Island from your current location. You should see a cyclone near the island. You want to sail towards it to start this encounter. Get a good pictograph if you care about that, and then hit Cyclos 3 times with your newly acquired Bow and Arrows. You'll learn this warping song as a reward.
+
+If you cannot defeat Cyclos in time, you may be sent closer to either Shark Island or the Mother and Child Isles. Double check your Sea Chart and sail to whichever of the three mentioned islands is closest.
+
+From here, make your way to the Forsaken Fortress. If you decide to warp, use either Windfall Island, Tingle Island, or Greatfish Isle. (The next part explains why Mother and Child Isles isn't going to work, but you can get that reward early if you wish.) Destroy the cannons if you wish, and then break down the door.
+
+It is heavily advised you save your game here, while still on the boat.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495676.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430037">Drop the Hammer (5)</a> <strong>Progression</strong>
+<i>Obtain the Skull Hammer.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500830.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439041">Eyes off the Prize (5)</a> <strong>Missable</strong>
+<i>Defeat Phantom Ganon in the Forsaken Fortress without L-Targeting or equipping an empty bottle, and without being resurrected.</i>
+</pre></big>
+
+You will immediately be thrust into a mid-boss battle with Phantom Ganon upon stepping into the courtyard. Phantom Ganon likes to send blue balls of energy towards you. You can reflect them back with sword attacks, but know it may take awhile. Sometimes Phantom Ganon will teleport near you for a cheap shot. You can attack him during this time as well, causing a similar stun as if you won a tennis match. Once you pull off a stun, unleash your combos.
+
+Upon your victory, the Skull Hammer is yours for the taking.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500830.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439041">Left-Over magic Broth (5)</a>
+<i>Receive a permanent discount on Tingle's Tings.</i>
+</pre></big>
+
+Turn on the Tingle Tuner. One of the rooms is actually a kitchen of sorts, complete with a big pot of stew or something. Simply land in the stew.
+
+<big><pre>
+<strong>Missable Photo Opportunity: Helmaroc King</strong>
+</pre></big>
+
+Make your way to the top of the Forsaken Fortress, and use the Skull Hammer to open the door to the captured maidens. Tetra and her pirate crew will rescue them, but command you to deal with the distracted Helmaroc King. Once they escpae, the Helmaroc King returns, ready to do battle.
+
+This is a two phase battle: the pictograph can be taken on either phase, so decide which one while also equipping the Skull Hammer and Grappling Book.
+
+The first phase is more of an escape sequence. The tower you are in is being flooded, and the Helmaroc King is trying to destroy the platforms you are using. Keep on rolling to get past everything. If you get knocked down, use the Grappling Hook when necessary to swing ahead. Once you get to the top, attack Helmaroc King with the Skull Hammer to climb to the flat portion of the arena and start phase 2.
+
+The second phase requires baiting the Helmaroc King to attack you via pecking. Dodge during the windup, and then swing the Skull Hammer down on the mask. Do that a few times and the mask will fall off, exposing the vulnerable head. Repeat this action a few times, using the sword if you wish at this stage. Eventually Helmaroc King will go down.
+
+There's only one place to go now, so start the cutscene and learn of some possibly forshadowed truths.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495677.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430600">The Little Sea Rat (10)</a> <strong>Progression</strong>
+<i>Learn Tetra's true identity.</i>
+</pre></big>
+
+<big><pre>
+<strong>Missable Photo Opportunity: Tetra</strong>
+</pre></big>
+
+Both you and Tetra are now in Hyrule. The cheevo is easy to earn: return to the Master Sword chamber. The pictograph, however, can be tricky. Tetra likes to follow you. WiiU owners should consider Selfie Mode, but GameCube owners will have to consider rolling away a bit, then turning around to get a good picture. You have to do this in either the outside courtyard or the main hall: once you enter the chamber, it is too late.
+
 ## Part 7: Flying to the Earth
+
+The good news: Zelda is safe. The bad news: the Master Sword is not as powerful as it could be, so it's time to fix that.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500835.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439046">Warmest Regards (1)</a>
+<i>Receive a letter from Aryll.</i>
+</pre></big>
+
+This letter will be waiting for you at the nearest post box. There's no reason to not read the letter, so go ahead and earn the free point.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/502206.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439044">Diametrically Opposed (3)</a> <strong>Unmarked Progression</strong>
+<i>Obtain the Fire and Ice Arrows.</i>
+</pre></big>
+
+Use the Ballad of the Gales to warp to the Mother and Child Isles. If this was any other island, you would be warped near the island and would have to sail to it. Here, though, you warp inside the Mother Isle. Inside this hallowed location is the Queen of all Fairies, who will give you the ability to shoot Fire and Ice arrows.
+
+At this point, the story splits into two paths. You can do either the Earth Temple or the Wind Temple first. This playthrough will assume you go for the Earth Temple first.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495674.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430038">Double Up to Catch Up (5)</a> <strong>Progression</strong>
+<i>Obtain the Power Bracelets.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496588.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/438790">Hot Take (10)</a> <strong>Missable</strong>
+<i>Retrieve the Power Bracelets from Fire Mountain within 1 minute and 15 seconds.</i>
+</pre></big>
+
+You may want to follow [ToastedSyrup's advice](https://retroachievements.org/user/ToastedSyrup) and start from the north-east side of the value with the wind also blowing north-east. Equip the Ice Arrows and Deku Leaf at minimum.
+
+Shoot an Ice Arrow at the spewing fire from the mountain to cool the island off for 5 minutes. Climb up as fast as you can. If you reach a part where you are expected to sidle across a small gap, you can use the Deku Leaf instead.
+
+Once inside, you have to hop across some platforms and do battle with Magtails. You have two options for quick kills here. You can use a parry attack to instantly defeat them. If you'd rather control the pace yourself, use the Boomerang to force-curl the Magtails up, and then smash them with the Skull Hammer. Either way, open the chest that's spawned in to retrieve the Power Bracelets.
+
+If going for the speed time cheevo, how did you do?
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495401.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430039">Laruto's Legacy (5)</a> <strong>Progression</strong>
+<i>Learn the Earth God's Lyric.</i>
+</pre></big>
+
+<big><pre>
+<strong>Missable Photo Opportunity: Kogoli</strong>
+</pre></big>
+
+Travel to Headstone Isle. The Power Bracelets are necessary to enter the dungeon. You'll see a huge stone slab with some note markings on it. Use the Wind Waker to play the song, and you'll earn this cheevo.
+
+Of course, you'll need Medli. Travel back to Dragon Roost Island. If you have **not** taken Kogoli's pictograph yet, do so now before the opportunity is lost. After that, you'll find Medli playing with her harp outside of the aerie. Play the Earth God's Lyric and she'll awaken as a sage. Bring her with you to Headstone Isle and start your trek through the Earth Temple.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500855.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444204">Under the Gods' Aegis (5)</a> <strong>Progression</strong>
+<i>Obtain the Mirror Shield.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/502208.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/444199">Skull Crusher (10)</a> <strong>Missable</strong>
+<i>Defeat the miniboss of the Earth Temple using only the Skull Hammer and without being resurrected.</i>
+</pre></big>
+
+This will be your first, but not last, encounter with this game's iteration of Stalfos. They like to get up close and perform their own spin attack. Attack them while they are dizzy. Eventually, the bones will all separate. Destroying the head will take out all parts instantly, but destroying the other parts first may make it easier to take out the Stalfos later on. The choice is yours.
+
+If you use the hammer throughout this fight, the skull hopping phase will be annoying. Either try to use side swipes or jump attacks for more effectiveness.
+
+The Mirror Shield is yours after defeating the Stalfos.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495670.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/431146">Earthenwares (10)</a>
+<i>Open all treasure chests in the Eart Temple.</i>
+</pre></big>
+
+I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Earth_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the WiiU.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506101.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430138">Re-energized (5)</a> <strong>Progression</strong>
+<i>Restore some of the Master Sword's former energy.</i>
+</pre></big>
+
+Jalhalla must be defeated to allow Medli to do her part. The Mirror Shield and Power Bracelets are essential for this battle.
+
+Jalhalla is simply a bigger Poe, so get under a light beam and reflect it back to him. The beam of light can move, and Jalhalla also has some dangerous attacks to watch for, so do be careful. Once enough light hits Jalhalla to make him solid, pick him up and toss him into one of the spiked pillars around the room. He'll split up into 15 different Poes...wait: isn't this just [Boolossus](https://retroachievements.org/achievement/427086) at this point? Either way, you'll need at least three phases to take out all of the smaller Poes. If you already have the Hurricane Spin, now's an excellent time to use it.
+
+Medli will add her song/blessings to the Master Sword, allowing it to regain some of its full power.
 
 ## Part 8: Growing with the Wind
 
@@ -529,7 +737,7 @@ After taking on the four trials, you will progress through a creepy passageway a
 <strong>Missable Photo Opportunity: Phantom Ganon</strong>
 </pre></big>
 
-Phantom Ganon wants revenge on you as well! The same tactics work as before: reflect the shots back, get some quick sword hits in should he try to clone you, and otherwise be cautious. One phase is enough to cause Phantom Ganon to escape, but he left his sword behind. The sword will actually point you to the next room you need to go to. This cycle will repeat until you enter a room where a treasure chest will spawn after your victory. Open the chest for the Light Arrow.
+Phantom Ganon wants revenge on you as well! The same tactics work as before: reflect the shots back, get some quick sword hits in should he try to clone you, and otherwise be cautious. He also has a pink energy attack that requires the spin attack to send back, along with a clone attack. No matter which attack is used, stopping it and then starting a combo once should cause Phantom Ganon to escape, leaving his sword behind in the process. The sword will actually point you to the next room you need to go to. This cycle will repeat until you enter a room where a treasure chest will spawn after your victory. Open the chest for the Light Arrow.
 
 At this point, make your way back to the initial room above the Tower Maze. Phantom Ganon wants one more crack at you. Use the newly acquired Light Arrows and snuff him out. Then shoot out the pig wall. At this stage, it's a straight shot with many enemies to defeat to open the way to the penultimate battle against Puppet Ganon.
 
@@ -665,6 +873,10 @@ The term secret cave and grotto will be used interchangeably throughout this gui
 <big><pre>
 <a href="https://retroachievements.org/achievement/444183">Krakenslayer (10)</a>
 <i>Defeat all 6 Big Octos.</i>
+</pre></big>
+
+<big><pre>
+<strong>Missable Photo Opportunity: Big Octo</strong>
 </pre></big>
 
 You will need a Boomerang at minimum to defeat each one, though you may prefer to wait until you get Bombs or the Bow and Arrow. No matter your selection, each individual Big Octo will be covered at their island.
