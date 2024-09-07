@@ -2112,10 +2112,11 @@ Again, **you cannot marry the girl candidates**. Not even the special girls.
 
 * Give high-value gifts to Mineral Town boys at every possible opportunity.
 * Raise Skye's LP whenever you want because there are no time constraints and he shows up any night that's sunny.
-* Wait until year 2 to raise Forget-Me-Not boys to Blue Heart.
-* Wait until year 3 to raise them to Green Heart.
+* Get all black rival heart events.
+* Wait until year 2 to raise Forget-Me-Not boys to Blue Heart. Get all blue rival heart events.
+* Wait until year 3 to raise them to Green Heart. Get all green heart rival events.
 * Wait until year 4 to raise them to Yellow Heart. Be mindful of rival marriages. Get all yellow heart events.
-* Get all the rival marriages except Marlin's.
+* Trigger the orange heart rival events and thus get all rival marriages, except Marlin's.
 * Save before Celia and Marlin's Orange Heart event.
 * See Celia and Marlin's marriage, then the three events for them being married, [here](https://fogu.com/hm6/chan6/events/a5_marlinsick1.php), [here](https://fogu.com/hm6/chan6/events/a5_marlinsick2.php) and [here](https://fogu.com/hm6/chan6/events/a6_thankfull.php).
 * Reload to before Celia and Marlin had their orange heart event.
