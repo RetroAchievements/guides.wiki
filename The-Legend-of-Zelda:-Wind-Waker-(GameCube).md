@@ -880,7 +880,7 @@ Note that the majority of the descriptions found assume the GameCube version. Th
 
 ### Cheevos
 
- ![](https://media.retroachievements.org/Badge/497249.png) [Silver Status (5)](https://retroachievements.org/achievement/439032) 
+ ![](https://media.retroachievements.org/Badge/500820.png) [Silver Status (5)](https://retroachievements.org/achievement/439032) 
 
 _Obtain the first wallet upgrade._
 
