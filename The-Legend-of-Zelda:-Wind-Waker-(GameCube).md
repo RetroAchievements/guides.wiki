@@ -717,7 +717,7 @@ _Defeat Puppet Ganon without leaving the water._
 <strong>Missable Photo Opportunity: Phantom Ganon</strong>
 </pre></big>
 
-To get a figurine for Phantom Ganon, get the picture, save, and quit. Head back to Carlov in the Nintendo Gallery for the figurine. You should already have the warp between he Forsaken Fortress and Ganon's Tower active.
+To get a figurine for Phantom Ganon, get the picture, save, and quit. Head back to Carlov in the Nintendo Gallery for the figurine. You should already have the warp between the Forsaken Fortress and Ganon's Tower active.
 
 For those going for the challenge achievement, pretend the water is a donut. Do not leave the donut. There is minor leeway if you get knocked down close to the border, but in general you don't want to push your luck. Otherwise, the strategies remain the same.
 
