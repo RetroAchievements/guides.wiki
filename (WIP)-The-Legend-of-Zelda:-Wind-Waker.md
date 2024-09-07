@@ -59,7 +59,7 @@ The playthrough below will focus on the minimum path required to finish the game
 Get through the intro cutscene, and save right away. There are some missables right off the bat, and you don't want to deal with the three-four minutes of waiting.
 
 ![](https://media.retroachievements.org/Badge/482087.png) [Granny's Stash (2)](https://retroachievements.org/achievement/399843) 
-_Find Grandma's hidden treasure_
+_Find Grandma's hidden treasure._
 
 You have to head to your house at the start, so go earn some money while you're at it. Crawl underneath the house through the opening, and you'll find the chest with some quick rupees.
 
