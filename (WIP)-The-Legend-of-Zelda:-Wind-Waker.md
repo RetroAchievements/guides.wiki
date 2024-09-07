@@ -52,7 +52,7 @@ The equivalent of [Ignoramus Idolatry](https://retroachievements.org/achievement
 
 # Playthrough
 
-The playthrough below will focus on the minimum path required to finish the game, though a few side quests and key things may be mentioned early. The idea is to show one way of playing without needing much more than the minimum for [Glass Cannon (50)](https://retroachievements.org/achievement/438802).
+The playthrough below will focus on the minimum path required to finish the game, though a few side quests and key things may be mentioned early. The idea is to show one way of playing without needing much more than the minimum for [Glass Cannon](https://retroachievements.org/achievement/438802).
 
 ## Part 1: A Taste of Adventure...and Stealth
 
@@ -303,6 +303,14 @@ It's time to immediately put that Deku Leaf to use. Glide towards the visible Bo
 Now is the time for the first major backtracking segment. Sail back to Windfall Island. You can only sail on regions you have reached already: the King of Red Lions will prevent exploring additional areas at this time.
 
 Upon landing, make your way to the lone grave where you'll find Tott trying to dance and gain a sense of rhythm. Bring out the Wind Waker and he'll show you the dance he's trying to perform. Follow the movements and you'll learn the song.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497259.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430452">Head of the Class (5)</a>
+<i>Receive a permanent discount on the Tingle Balloon and Tingle Shield.</i>
+</pre></big>
+
+Head to the square on Windfall with the Tingle Tuner turned on. Simply get onto the canopy above the School of Joy. If this seems tricky, try searching for a ladder to the left of the school and go from there.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495667.png">
 <big><pre>
@@ -556,7 +564,7 @@ Upon your victory, the Skull Hammer is yours for the taking.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500830.png">
 <big><pre>
-<a href="https://retroachievements.org/achievement/439041">Left-Over magic Broth (5)</a>
+<a href="https://retroachievements.org/achievement/439041">Left-Over Magic Broth (5)</a>
 <i>Receive a permanent discount on Tingle's Tings.</i>
 </pre></big>
 
@@ -1270,12 +1278,12 @@ This is missable because each Blue ChuChu Jelly can only be encountered once, an
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500851.png">
 <big><pre>
 <a href="https://retroachievements.org/achievement/444185">A Mother's Thanks (1)</a>
-<i>Receive a letter from the mother of Baito, the part-time mail sorter on Dragon Roost Island. </i>
+<i>Receive a letter from the mother of Baito, the part-time mail sorter on Dragon Roost Island.</i>
 </pre></big>
 
 Sort 15 letters in the Post Office in 30 seconds for the first cheevo. Then sort 20 letters. Finally, sort 25 letters.
 
-At this point, leave the area and return. Baito wants to see a 25 letter sort. Do so, and mail the letter he asks you to. You'll get a reply an in-game day or so later with your reward.
+At this point, leave the area and return. Baito wants to see a 25 letter sort. Do so, and mail the letter he asks you to. You'll get a letter in the mail box an in-game day or so later with your reward.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506522.png">
 <big><pre>
@@ -1709,6 +1717,14 @@ Defeat each Boko Baba (the carnivorous plant thing that leaves a flower to jump 
 
 ### Cheevos
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497252.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430054">Soup is a Hug in a Bottle (5)</a>
+<i>Heal Grandma and receive a brothy boon.</i>
+</pre></big>
+
+Put a fairy in a bottle. You can utilize any visited fairy fountain, or Mother and Child Isles if you have the Ballad of the Gales. Then visit Grandma. Release the fairy while standing next to Grandma and you'll earn both the soup and a cheevo. Even better, you can get more soup once you run out.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497253.png">
 <big><pre>
 <a href="https://retroachievements.org/achievement/430057">En Garde (5)</a>
@@ -1817,6 +1833,18 @@ Simply defeat the 4 eyed Big Octo. No need to salvage this reward unlike the oth
 
 ## Boating Course
 
+### Cheevos
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500842.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439218">Racing for Rupees (10)</a>
+<i>Complete a perfect boating course run within 1 minute and 45 seconds.</i>
+</pre></big>
+
+Pay 50 rupees to enter the boating course proper. When the time starts, immediately start sailing. You have to collect every rupee without stopping, hitting the sides of tall barrels, or getting blown up. Even then, it will be tight. Remember that you can jump on barrels to maintain most of your speed, but jumping over is generally better.
+
+Each time you complete the course, 10 seconds is taken off the time. It's not known if it can ever go below 1 minute 45 seconds, but it hasn't been tested that far. Consider saving before doing multiple attempts in a row.
+
 ### General Things
 
 |Point of Interest|How to Obtain|
@@ -1846,7 +1874,7 @@ The Picto Box can only carry three pictures at a time. When you take a picture, 
 
 WiiU owners are able to take 12 pictures a day, and have all of them converted to figurines at once. Furthermore, a notice will appear when taking a Pictograph whether it will be good enough for Carlov to use. While the usage of the Tingle Bottle is not available for additional images, that is an optional tool in this case.
 
-There are some Legendary Pictographs that are a part of this quest. You can get them when the moon phase is correct and you've encounted the appropriate character in a cutscene before finishing the game. It's best to knock all of these out at once when you complete the Triforce.
+There are some Legendary Pictographs that are a part of this quest. Every night, Lenzo offers these for sale at 50 rupees a-piece. The picture you get is based on the moon phase. Not every character is available immediately: certain cutscenes and events must take place for them to be available. As such, it's best to knock all of these out at once when you complete the Triforce.
 
 There are seven sub-rooms of the Nintendo Gallery, and each one is worth a cheevo.
 
@@ -2033,7 +2061,7 @@ Cyclos goes away once you unlock the Ballad of Gales.
 |User/Creature|Location|
 |-------------|--------|
 |Medli|Dragon Roost Island initially, Earth Temple at the end|
-|Laurto|Speak to Lenzo when the moon is in its First Quarter.|
+|Laruto|Speak to Lenzo when the moon is in its First Quarter.|
 |Komali|Dragon Roost Island: best to wait until after completing Wind Temple.|
 |Chieftain|His room in Dragon Roost Island after the Cavern is completed.|
 |Kogoli|Just oustide the door by the Postman's Desk.|
