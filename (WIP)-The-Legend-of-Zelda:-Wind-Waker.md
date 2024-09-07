@@ -58,27 +58,18 @@ The playthrough below will focus on the minimum path required to finish the game
 
 Get through the intro cutscene, and save right away. There are some missables right off the bat, and you don't want to deal with the three-four minutes of waiting.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/482087.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/399843">Granny's Stash (2)</a>
-<i>Find Grandma's hidden treasure.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/482087.png) [Granny's Stash (2)](https://retroachievements.org/achievement/399843)
+_Find Grandma's hidden treasure._
 
 You have to head to your house at the start, so go earn some money while you're at it. Crawl underneath the house through the opening, and you'll find the chest with some quick rupees.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500801.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/402392">Birthday Fine (1)</a>
-<i>Destroy the pot Sue-Belle's carrying and pay the full fine.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500801.png) [Birthday Fine (1)](https://retroachievements.org/achievement/402392)
+_Destroy the pot Sue-Belle's carrying and pay the full fine._
 
 Upon leaving your house, you'll see Sue-Belle carrying a pot on her head. Use the other nearby pots and rocks and destroy the pot. Talk to Sue-Belle afterwards. If you earned Granny's Stash from earlier (or picked up 10 rupees from other means), you'll have enough for the fine.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500803.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/402393">Hog Wild (5)</a> <strong>Missable</strong>
-<i>Wrangle all 3 pigs on Outset Island without crawling or going indoors.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500803.png) [Hog Wild (5)](https://retroachievements.org/achievement/402393) (Missable)
+_Wrangle all 3 pigs on Outset Island without crawling or going indoors._
 
 There are three small pigs around Outset Island. You can pick them up by getting close, though it's recommended to either lead them to water first, utilize all purpose bait (see below), or be very quiet while moving. This cheevo will pop when the third pig is standing up-right in the dedicated pig pen.
 
@@ -86,35 +77,23 @@ For those wondering why this cheevo is not listed first, there is an interesting
 
 Testing has not been done to see if any pigs in their pen stay in their pen in the early game. This is why it's recommended to save early.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500870.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/402934">With Enemies Like These (25)</a> <strong>Missable</strong>
-<i>Rescue Tetra from the 2 Bokoblins without using your sword and without leaving the area.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500870.png) [With Enemies Like These (25)](https://retroachievements.org/achievement/402934) (Missable)
+_Rescue Tetra from the 2 Bokoblins without using your sword and without leaving the area._
 
 Continue the story until you enter the woods above Outset. Put your sword away until two Bokoblins fall down. If your sword is still out when they fall and the cheevo icon is still active, get far away from the Bokoblins without leaving the area and put it away to be safe. The best thing to do is bait the Bokoblins into attacking you, and watch as Friendly Fire is turned on for you. If you are lucky, the two will somehow attack each other to finish themselves off. If you are not so lucky, there should be some rocks you can throw for the final hit.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500800.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/402931">Ready for Hunting (3)</a>
-<i>Obtain the Bait Bag.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500800.png) [Ready for Hunting (3)](https://retroachievements.org/achievement/402931)
+_Obtain the Bait Bag._
 
 Right in the water by Outset's docks is Beedle's Shop Ship. Beedle appears in a few different islands, but this is your first (and best) opportunity to get the Bait Bag. It only costs 20 rupees, which shouldn't be an issue at this stage.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/482088.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/399844">Anchors Away (5)</a> <strong>Progression</strong>
-<i>Set sail from Outset Island with new friends.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/482088.png) [Anchors Away (5)](https://retroachievements.org/achievement/399844) (Progression)
+_Set sail from Outset Island with new friends._
 
 After rescuing Tetra, get the wooden shield from your house and then speak to the pirates to get on board.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500804.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/402935">Ninja Warrior I (10)</a> <strong>Missable</strong>
-<i>Complete Niko's obstacle course within 20 seconds.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500804.png) [Ninja Warrior I (10)](https://retroachievements.org/achievement/402935) (Missable)
+_Complete Niko's obstacle course within 20 seconds._
 
 Save your game while on the ship, but ideally before talking with Niko. The good news is that you have as many attempts as you want: if the target time goes by, simply wait for the time to expire or hit the reset button early and you will get another chance.
 
@@ -122,11 +101,8 @@ The best tip is to go from rope to platform quickly. Upon grabbing a rope, you c
 
 A [video example by MrDynamite](https://www.youtube.com/watch?v=fyEJTPaZl2k) is available.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/482089.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/402961">Unarmed Robbery (10)</a> <strong>Missable</strong>
-<i>Open all chests in the Forsaken Fortress before retrieving your sword.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/482089.png) [Unarmed Robbery (10)](https://retroachievements.org/achievement/402961) (Missable)
+_Open all chests in the Forsaken Fortress before retrieving your sword._
 
 Save your game upon landing in the Forsaken Fortress. The challenge icon will stay up as long as you don't have your sword.
 
@@ -134,11 +110,8 @@ There are four chests that count for this achievement: a map, compass, yellow ru
 
 For those going for [Glass Cannon](https://retroachievements.org/achievement/438802), you will have to make a decision whether you want this to be the spare heart piece you want. If not, reset the game after earning this achievement.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500805.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/402396">Carried by the Currents (3)</a> <strong>Progression</strong>
-<i>Meet the King of Red Lions.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500805.png) [Carried by the Currents (3)](https://retroachievements.org/achievement/402396) (Progression)
+_Meet the King of Red Lions._
 
 Get your sword at the top of the Forsaken Fortress and meet up with the kidnapped maidens. Aryll is among them.
 
@@ -154,29 +127,20 @@ There are a few sidequests worth doing while you are here. One of them leads to 
 
 Start things off by going to the Windfall Jail. You'll find Tingle inside the jail. Nearby should be a hidden switch: step on it. You'll receive both the Tingle Tuner (Tingle Bottle in the WiiU version) and the special chart, Tingle's Chart, from the recently freed fairy-man. Go into his jail and crawl through the maze successfully to get the Picto Box.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497261.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/402396">Otherworldly Connection (3)</a> <strong>GameCube Only</strong>
-<i>Complete Tingle's first Tingle Tuner quest and collect a red rupee as reward.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497261.png) [Otherworldly Connection (3)](https://retroachievements.org/achievement/402396) (GameCube Only)
+_Complete Tingle's first Tingle Tuner quest and collect a red rupee as reward._
 
 With the Tingle Tuner, you can use the Controller 2 port with a Game Boy Advance and gain special abilities. Of course, Tingle sometimes likes to play games with you, so you may as well go along with it. You'll learn more about what the Tingle Tuner can do, and eventually gain 20 rupees out of the deal.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500806.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/402396">Apprentice Pictographer (5)</a>
-<i>Complete Lenzo's pictograph sidequest.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500806.png) [Apprentice Pictographer (5)](https://retroachievements.org/achievement/402396)
+_Complete Lenzo's pictograph sidequest._
 
 With the Picto Box, you can visit Lenzo's shop and start the journey to become an apprentice. You have three pictures to take: one of Garrickson putting mail in the post box, one of Gossack being startled in the Cafe Bar, and one of Anton and Linda glancing at each other. Do so and you'll get a Joy Pendant.
 
 Note that if you are on the WiiU version, you will get the Deluxe Picto Box immediately instead of a Joy Pendant.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497248.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/402396">Stirred Up the Hive (5)</a>
-<i>Beat the Killer Bees in a game of hide-and-seek.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497248.png) [Stirred Up the Hive (5)](https://retroachievements.org/achievement/402396)
+_Beat the Killer Bees in a game of hide-and-seek._
 
 The Killer Bees are a group of four rambunctious kids that like to cause mischief. Of course, they will respect those who are better at them at games. Talk to them, then talk to Mrs. Marie inside the school, and finally talk back to the Killer Bees. They'll start a Hide & Seek competition. They always go to the same locations.
 
@@ -187,31 +151,22 @@ The Killer Bees are a group of four rambunctious kids that like to cause mischie
 
 Spook the kids, then catch all of them. You'll get a Piece of Heart for the trouble. You actually have to do this quest eventually because of some interactions with Mrs. Marie, so you may as well accept it.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497248.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/402396">Teacher of the Year (3)</a>
-<i>Give Mrs. Marie a birthday present.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497248.png) [Teacher of the Year (3)](https://retroachievements.org/achievement/402396)
+_Give Mrs. Marie a birthday present._
 
 After completing the Hide and Seek game, talk to Mrs. Marie. She'll be so excited that she gives you 50 rupees.
 
 It may be that you require a Joy Pendant for this cheevo: it's been awhile. If you need one, exit back to Windfall and roll into that big tree again. One should pop out.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500807.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/402396">Maestro of the Mistral (3)</a> <strong>Progression</strong>
-<i>Obtain the Wind Waker.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500807.png) [Maestro of the Mistral (3)](https://retroachievements.org/achievement/402396) (Progression)
+_Obtain the Wind Waker._
 
 Go to Zunari's Shop (outdoors) and purchase the Sail Cloth for 80 rupees. You've done plenty so far for your first visit, but it makes more sense to come back later when you have more gear.
 
 You can stop by Pawprint Isle if you want and get a Treasure Chart from the Salvage Corps, but otherwise just get to Dragon Roost Island. Upon landing, you will gain the Wind Waker and learn how to use it.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495399.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/406873">Bottom's Up (3)</a> <strong>Progression</strong>
-<i>Obtain a bottle.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495399.png) [Bottom's Up (3)](https://retroachievements.org/achievement/406873) (Progression)
+_Obtain a bottle._
 
 Talk to the various Rito. This will include the Chieftain and Quill, who gives you the Delivery Bag. Medli is also inside: she has Father's Letter that is meant for Prince Komali. Deliver it yourself, and...well, he's not happy.
 
@@ -220,39 +175,27 @@ and you'll eventually be directed to visit Komali, who is afraid and clutching D
 
 Use that bottle to collect some water, and water the Bomb Flower plants. Break the rock, use some more Bomb Flowers, and enter Dragon Roost Cavern.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495668.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430465">Wind Walker (5)</a> <strong>GameCube Only</strong>
-<i>Cross the gap with the lava jet on the exterior of Dragon Roost Cavern without stepping on the wooden planks or using the Deku Leaf.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495668.png) [Wind Walker (5)](https://retroachievements.org/achievement/430465) (GameCube Only)
+_Cross the gap with the lava jet on the exterior of Dragon Roost Cavern without stepping on the wooden planks or using the Deku Leaf._
 
 As you make your way across Dragon Roost Cavern, you'll end up outside temporarily. Climb the tall ladder and you'll see the gap in question. In order to get across without using the wooden planks or the Deku Leaf (which you won't even **have** at this point), ask for the Tingle Balloon via the Tingle Tuner. Wait for the rupees to be subtracted and a target to appear below you, then simply walk across the air to the other side.
 
 As this cheevo requires the Tingle Tuner, WiiU owners will not be able to replicate this feat.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495671.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/406873">Rope a Dope (5)</a> <strong>Progression</strong>
-<i>Obtain the Grappling Hook.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495671.png) [Rope a Dope (5)](https://retroachievements.org/achievement/406873) (Progression)
+_Obtain the Grappling Hook._
 
 Weave through more of the caverns and you'll be outside once again. Climb up the collapsing walkway to locate Melia...trapped by the local enemies. Take them out (along with the special guest Moblin) and she'll give you the Grappling Hook she used to get up here.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500811.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430465">Dragon's Hoard (5)</a>
-<i>Open all treasure chests in Dragon Roost Cavern.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500811.png) [Dragon's Hoard (5)](https://retroachievements.org/achievement/430465)
+_Open all treasure chests in Dragon Roost Cavern._
 
 I will advise looking at [the list of Dragon Roost Cavern Checks](https://twwrando.com/index.php/Dragon_Roost_Cavern#Checks) for this one, courtesy of [blipblo](https://retroachievements.org/user/blipblo).
 
 Note that two of the chests are Tingle Tuner chests. If on the GameCube version, use the Tingle Bombs from the Tingle Tuner to activate them. If on the WiiU version, come back here and use Bombs on those spots instead.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/502207.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/406873">Jewel of Power (5)</a> <strong>Progression</strong>
-<i>Obtain Din's Pearl.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/502207.png) [Jewel of Power (5)](https://retroachievements.org/achievement/406873) (Progression)
+_Obtain Din's Pearl._
 
 With Big Key in hand (or is it Boss Key?), it is time to deal with whowever is messing with Valoo. It turns out that Gohma is here, and rocking a new body of sorts.
 
@@ -264,21 +207,15 @@ After every major boss, a Heart Container will spawn in. Ignore it if you are go
 
 Din's Pearl is now yours. Valoo also speaks up, asking you to use the Wind God's Wind or something like that.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495404.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/399845">Blown Away (3)</a> <strong>Progression</strong>
-<i>Learn Wind's Requiem.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495404.png) [Blown Away (3)](https://retroachievements.org/achievement/399845) (Progression)
+_Learn Wind's Requiem._
 
 Fortunately, the in-game cutscenes point you to where you need to go. Visit the Wind Shrine on Dragon Roost Island and bring out your Wind Waker. You'll learn the Wind's Reqiuem and gain control of the winds. You'll also learn of the two brothers, Zephos and Cyclos.
 
 For now, follow the story and head South towards Forest Haven. Upon landing, purchase a Hyoi Pear or two from Beedle's Shop Ship and start climbing up. You'll have to defeat some Boko Babas and Octoroks along the way: utilize your skills and tools to make your way to the island interior.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495400.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/399847">Flapping in the Breeze (5)</a> <strong>Progression</strong>
-<i>Obtain the Deku Leaf.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495400.png) [Flapping in the Breeze (5)](https://retroachievements.org/achievement/399847) (Progression)
+_Obtain the Deku Leaf._
 
 Follow the water source inside and you'll eventually be led to the Deku Tree. He's currently dealing with a Chu infestation. Roll into the Deku Tree (he'll be fine) and take out the Chus.
 
@@ -286,47 +223,32 @@ At this point, the Koroks and the Deku Tree inform you that Makar is missing, an
 
 With Firefly in Bottle, hop into the Boko Bulb and make your way up. Keep the Grappling Hook equipped for it's needed to jump into a far Boko Bulb. With enough patience, you'll make it to the top where the Deku Leaf is available. You'll also gain the ability to use magic power at the same time as a bonus.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500819.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/399847">Scalper's Beware (3)</a>
-<i>Gain access to the Nintendo Gallery.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500819.png) [Scalper's Beware (3)](https://retroachievements.org/achievement/399847)
+_Gain access to the Nintendo Gallery._
 
 It's time to immediately put that Deku Leaf to use. Glide towards the visible Boko Bulb and take the highest exit to the outside. You should see an island in the northern direction with a circular hatch/door thing. Play the Wind's Requiem and have the wind blow north, then glide on over with the Deku Leaf. The man on this island, Manny, wants you to hit a switch on top of Forest Haven. Now use a Hyoi Pear and you'll control a Seagull for a time. Guide the Seagull to the switch and this cheevo should be yours.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500836.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439047">From Dusk 'til Dawn (3)</a>
-<i>Learn the Song of Passing.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500836.png) [From Dusk 'til Dawn (3)](https://retroachievements.org/achievement/439047)
+_Learn the Song of Passing._
 
 Now is the time for the first major backtracking segment. Sail back to Windfall Island. You can only sail on regions you have reached already: the King of Red Lions will prevent exploring additional areas at this time.
 
 Upon landing, make your way to the lone grave where you'll find Tott trying to dance and gain a sense of rhythm. Bring out the Wind Waker and he'll show you the dance he's trying to perform. Follow the movements and you'll learn the song.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497259.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430452">Head of the Class (5)</a>
-<i>Receive a permanent discount on the Tingle Balloon and Tingle Shield.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497259.png) [Head of the Class (5)](https://retroachievements.org/achievement/430452)
+_Receive a permanent discount on the Tingle Balloon and Tingle Shield._
 
 Head to the square on Windfall with the Tingle Tuner turned on. Simply get onto the canopy above the School of Joy. If this seems tricky, try searching for a ladder to the left of the school and go from there.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495667.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439047">Let There Be Light (5)</a>
-<i>Obtain the Deluxe Picto Box.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495667.png) [Let There Be Light (5)](https://retroachievements.org/achievement/439047)
+_Obtain the Deluxe Picto Box._
 
 You can also visit Lenzo's Shop with the bottled Firefly at this time. Bring it to him and you'll gain the Deluxe Picto Box.
 
 Doing the same thing in the WiiU version will instead give you a Joy Pendant, though the game will at least acknowledge how things have changed.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490211.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/431158">That's Cute (3)</a>
-<i>Obtain a figurine in the Nintendo Gallery.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/490211.png) [That's Cute (3)](https://retroachievements.org/achievement/431158)
+_Obtain a figurine in the Nintendo Gallery._
 
 You have to head back to Forest Haven, so why not stop at Dragon Roost Island for a bit? You are allowed to take three pictographs (12 on the WiiU version), so may as well fill in the slots while we have space.
 
@@ -336,11 +258,8 @@ Bring the photo with you (alongside whoever else you decided to photograph) to t
 
 WiiU owners can give 12 photos at a time instead of just one. Take advantage of this opportunity!
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500818.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439030">Back at Ya...Fivefold! (3)</a> <strong>Progression</strong>
-<i>Obtain the Boomerang.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500818.png) [Back at Ya...Fivefold! (3)](https://retroachievements.org/achievement/439030) (Progression)
+_Obtain the Boomerang._
 
 It's time to enter the Forbidden Woods. Go back to where you found the Deku Leaf, and find the grassy arrow. Take that passage outside, and utilize both the Wind Waker and Deku Leaf to enter the dungeon properly.
 
@@ -348,19 +267,13 @@ You'll only find one small key in this dungeon. Use it to gain access to the min
 
 Upon defeating Mothula, the Boomerang is now yours.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490208.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/423363">Bountiful Forest (10)</a>
-<i>Open all treasure chests in the Forbidden Woods.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/490208.png) [Bountiful Forest (10)](https://retroachievements.org/achievement/423363)
+_Open all treasure chests in the Forbidden Woods._
 
 I will advise looking at [the list of Forbidden Woods Checks](https://twwrando.com/index.php/Forbidden_Woods#Checks) for this one. Utilize Tingle Bombs for the one chest, or come back here with regular bombs if you are on the WiiU.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495403.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/406872">It's Got What Plants Crave (10)</a> <strong>Missable</strong>
-<i>Defeat Kalle Demos without attacking its core.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495403.png) [It's Got What Plants Crave (10)](https://retroachievements.org/achievement/406872) (Missable)
+_Defeat Kalle Demos without attacking its core._
 
 You'll have to step out of Forbidden Woods for a time and go back to the Forest Haven interior. Fill a bottle with the water inside. It's magical Forest Water: for 20 minutes (30 on the WiiU), you can use it as many times as you want. Now, bring it with you to the boss room.
 
@@ -368,11 +281,8 @@ Kalle Demos hangs above the room, suspected by creepy tentacles/vines. Use the B
 
 If you don't have Forest Water, use the sword to defeat Kalle Demos. It may take two or three cycles since he will attempt to swallow you whole after a few seconds.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/501486.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/423365">Farore's Dream (5)</a> <strong>Progression</strong>
-<i>Obtain Farore's Pearl.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/501486.png) [Farore's Dream (5)](https://retroachievements.org/achievement/423365) (Progression)
+_Obtain Farore's Pearl._
 
 Simply clear Forbidden Woods and the Deku Tree will grant you Farore's Pearl.
 
@@ -382,43 +292,28 @@ With Farore's Pearl in hand, you are instructed to head to Greatfish Isle. You c
 
 On arriving at Greatfish Isle, you will find the island in tatters, and the land in a perpetual night. Jabun has hidden himself in a water cave in Outset Island, but you need some bombs to gain entry.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495664.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430034">Have a Blast (5)</a> <strong>Progression</strong>
-<i>Obtain bombs.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495664.png) [Have a Blast (5)](https://retroachievements.org/achievement/430034) (Progression)
+_Obtain bombs._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500822.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439034">Ninja Warrior II (25)</a> <strong>Missable</strong>
-<i>Complete Niko's second obstacle course within 45 seconds.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500822.png) [Ninja Warrior II (25)](https://retroachievements.org/achievement/439034) (Missable)
+_Complete Niko's second obstacle course within 45 seconds._
 
 Visit Windfall Island's Bomb Shop (from the docks, turn left). You'll have to enter through the back. Tetra will spot you but not give your position away. Learn the password to enter Tetra's ship and then supply it to the guard.
 
 Niko is ready and waiting to test your rope swinging abilities again. This time, there's no upper platform, but there are boxes. You don't need every rope, and you are allowed to use the boxes. The cheevo comments provide plenty of tips. There's also a YT video of a speedrunner doing it, but that one involves tricky double jumps off the same rope that make it hard to recommend. You can keep resetting the challenge manually for clean runs, so take your time. Eventually you'll get to the other side and have bombs.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/501487.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430035">For the Love of Nayru (5)</a> <strong>Progression</strong>
-<i>Obtain Nayru's Pearl.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/501487.png) [For the Love of Nayru (5)](https://retroachievements.org/achievement/430035) (Progression)
+_Obtain Nayru's Pearl._
 
 Take your bombs to Outset, and sail around until you find a stone wall. You're under a time limit to destroy the barrier before the vortex pulls you under. Just aim carefully and you should be fine. Jabun will be there, and after a (mostly) one-sided conversation, you'll...just...be...given the pearl. Huh?
 
 You can skip to the next part now if you wish, but this part feels empty. We need more distractions, more rewards...ah, here we go!
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497258.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430454">Lethal Ledgework (5)</a>
-<i>Get some help from Tingle to find an explosive surprise on Outset Island.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497258.png) [Lethal Ledgework (5)](https://retroachievements.org/achievement/430454)
+_Get some help from Tingle to find an explosive surprise on Outset Island._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497254.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430453">Second Hand Junk (5)</a>
-<i>Obtain the Hand-Me-Down Tuner.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497254.png) [Second Hand Junk (5)](https://retroachievements.org/achievement/430453)
+_Obtain the Hand-Me-Down Tuner._
 
 Activate the Tingle Tuner and land on Outset Island proper. Both Tingle and Knuckle will offer mini quests for cheevos, so just listen to their prompts and good luck.
 
@@ -432,11 +327,8 @@ Once you complete Knuckle's quest, you'll want to head to Tingle Island and get 
 
 With all three Pearls, it's time to head to both the highest point in the land...and the lowest.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500824.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439036">From the Sea to the Heavens (3)</a> <strong>Progression</strong>
-<i>Reveal the Tower of the Gods.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500824.png) [From the Sea to the Heavens (3)](https://retroachievements.org/achievement/439036) (Progression)
+_Reveal the Tower of the Gods._
 
 Take the three Pearls to the three Triangle Islands, and place them on the statues.
 
@@ -448,27 +340,18 @@ On placing the third one, you will see a cutscene and earn a cheevo. ...poor Lin
 
 With the Tower of the Gods now revealed, enter it for your next dungeon.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495666.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430036">Tench Hut (3)</a> <strong>Progression</strong>
-<i>Learn the Command Melody.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495666.png) [Tench Hut (3)](https://retroachievements.org/achievement/430036) (Progression)
+_Learn the Command Melody._
 
 Escape the first floor of the Tower of the Gods to be brought to a central lobby of sorts with three paths. Only one path is available, so take it to the end. You'll find a statue you can convince to follow you. Safely navigate above the light platform so the statue doesn't fall into the abyss and bring it back to the central lobby. You'll then learn the Command Melody, which is needed for the other two statues.
 
 It's recommended to save your game at this point. The next challenge cheevo can sneak up on you.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500826.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430038">A Bowyer's Wrath (3)</a> <strong>Progression</strong>
-<i>Obtain the Hero's Bow.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500826.png) [A Bowyer's Wrath (3)](https://retroachievements.org/achievement/430038) (Progression)
+_Obtain the Hero's Bow._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500825.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439037">Familiar Tactics... (5)</a> <strong>Missable</strong>
-<i>Defeat the Darknut in the Tower of the Gods without using a sword, save for a single parry attack.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500825.png) [Familiar Tactics... (5)](https://retroachievements.org/achievement/439037) (Missable)
+_Defeat the Darknut in the Tower of the Gods without using a sword, save for a single parry attack._
 
 One of the statue paths leads to the midboss battle against Darknut. He is heavily armored, but telegraphs just about all of his attacks. The best way to fight him is to parry at the start. You will either cut the strings holding the armor up, or do a Helm Splitter to destroy the helmet and expose the head. If you did the Helm Splitter, the Darknut should be stunned long enough to go to the back and cut the strings yourself. Note that the Darknut will move faster without the armor, so it is a tradeoff you must decide if it's worth it. Patience is key to taking them out.
 
@@ -478,19 +361,13 @@ It's not clear which parry attack is chosen when you use it, but as long as you 
 
 No matter how you defeat the Darknut, the Bow is your reward.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490209.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430464">Treasure of the Gods (10)</a>
-<i>Open all treasure chests in the Tower of the Gods.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/490209.png) [Treasure of the Gods (10)](https://retroachievements.org/achievement/430464)
+_Open all treasure chests in the Tower of the Gods._
 
 I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Tower_of_the_Gods_(dungeon)#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the WiiU.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496591.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430038">A Bell of Awakening (10)</a> <strong>Progression</strong>
-<i>Ring the bell atop the Tower of the Gods.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/496591.png) [A Bell of Awakening (10)](https://retroachievements.org/achievement/430038) (Progression)
+_Ring the bell atop the Tower of the Gods._
 
 When you enter the boss room, you see Wham Bam Rock just...sitting in the wall. Approach the center of the arena, though, and Bongo Bongo will speak to you saying that you have done well, but must pass one more final challenge: the [Giant Hands of Doom](https://tvtropes.org/pmwiki/pmwiki.php/Main/GiantHandsOfDoom)!
 
@@ -508,19 +385,13 @@ If you are concerned about missing a pictograph, there is no need. Wham Bam Jewe
 
 Hopefully the above section wasn't too repetitive. Unfortunately, we have peaked in both altitude and cheesy trope references, so the only way forward...is down. Beneath the ocean. Welcome to the sunken land of Hyrule.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500827.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439039">The Successor (10)</a> <strong>Progression</strong>
-<i>Obtain the Master Sword.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500827.png) [The Successor (10)](https://retroachievements.org/achievement/439039) (Progression)
+_Obtain the Master Sword._
 
 From the courtyard you are now in, enter Hyrule Castle. Solve the triangle block puzzle and you will have the Master Sword. **Save your game now!**
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506060.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/448433">Hero of the Hall (10)</a> <strong>Missable</strong>
-<i>Exit the basement and defeat the enemies in Hyrule Castle's Great Hall without recovering health.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/506060.png) [Hero of the Hall (10)](https://retroachievements.org/achievement/448433) (Missable)
+_Exit the basement and defeat the enemies in Hyrule Castle's Great Hall without recovering health._
 
 By pulling the Master Sword out of its pedestal, you not only restored color, but also time. The Moblins and Darknuts are still causing a mess in Hyrule Castle's hall, so it's time to clean them out. They can be defeated the same ways as before, but be careful: they can sometimes work together. Once you defeat an enemy, step away from their corpse: almost all enemies drop something in this room, and you don't want to accidentally pick up a recovery heart. Darknuts in particular always drop a prize orb: these contain recovery hearts almost all of the time if you've taken damage, and the goal is to not heal any damage taken during the challenge. If you take a death and want to try again, you have to reload the save. Keep a cool head and you'll escape back to the Great Sea alive with another cheevo.
 
@@ -528,11 +399,8 @@ By pulling the Master Sword out of its pedestal, you not only restored color, bu
 
 With the Master Sword in hand, it's time to rescue your sister Aryll.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500829.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439040">The Voice of Boreas (3)</a> <strong>Unmarked Progression</strong>
-<i>Learn the Ballad of Gales.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500829.png) [The Voice of Boreas (3)](https://retroachievements.org/achievement/439040) (Unmarked Progression)
+_Learn the Ballad of Gales._
 
 <big><pre>
 <strong>Missable Photo Opportunity: Cyclos</strong>
@@ -546,27 +414,18 @@ From here, make your way to the Forsaken Fortress. If you decide to warp, use ei
 
 It is heavily advised you save your game here, while still on the boat.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495676.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430037">Drop the Hammer (5)</a> <strong>Progression</strong>
-<i>Obtain the Skull Hammer.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495676.png) [Drop the Hammer (5)](https://retroachievements.org/achievement/430037) (Progression)
+_Obtain the Skull Hammer._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500830.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439041">Eyes off the Prize (5)</a> <strong>Missable</strong>
-<i>Defeat Phantom Ganon in the Forsaken Fortress without L-Targeting or equipping an empty bottle, and without being resurrected.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500830.png) [Eyes off the Prize (5)](https://retroachievements.org/achievement/439041) (Missable)
+_Defeat Phantom Ganon in the Forsaken Fortress without L-Targeting or equipping an empty bottle, and without being resurrected._
 
 You will immediately be thrust into a mid-boss battle with Phantom Ganon upon stepping into the courtyard. Phantom Ganon likes to send blue balls of energy towards you. You can reflect them back with sword attacks, but know it may take awhile. Sometimes Phantom Ganon will teleport near you for a cheap shot. You can attack him during this time as well, causing a similar stun as if you won a tennis match. Once you pull off a stun, unleash your combos.
 
 Upon your victory, the Skull Hammer is yours for the taking.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500830.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439041">Left-Over Magic Broth (5)</a>
-<i>Receive a permanent discount on Tingle's Tings.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500830.png) [Left-Over Magic Broth (5)](https://retroachievements.org/achievement/439041)
+_Receive a permanent discount on Tingle's Tings._
 
 Turn on the Tingle Tuner. One of the rooms is actually a kitchen of sorts, complete with a big pot of stew or something. Simply land in the stew.
 
@@ -584,11 +443,8 @@ The second phase requires baiting the Helmaroc King to attack you via pecking. D
 
 There's only one place to go now, so start the cutscene and learn of some possibly forshadowed truths.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495677.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430600">The Little Sea Rat (10)</a> <strong>Progression</strong>
-<i>Learn Tetra's true identity.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495677.png) [The Little Sea Rat (10)](https://retroachievements.org/achievement/430600) (Progression)
+_Learn Tetra's true identity._
 
 <big><pre>
 <strong>Missable Photo Opportunity: Tetra</strong>
@@ -600,35 +456,23 @@ Both you and Tetra are now in Hyrule. The cheevo is easy to earn: return to the 
 
 The good news: Zelda is safe. The bad news: the Master Sword is not as powerful as it could be, so it's time to fix that.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500835.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439046">Warmest Regards (1)</a>
-<i>Receive a letter from Aryll.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500835.png) [Warmest Regards (1)](https://retroachievements.org/achievement/439046)
+_Receive a letter from Aryll._
 
 This letter will be waiting for you at the nearest post box. There's no reason to not read the letter, so go ahead and earn the free point.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/502206.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439044">Diametrically Opposed (3)</a> <strong>Unmarked Progression</strong>
-<i>Obtain the Fire and Ice Arrows.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/502206.png) [Diametrically Opposed (3)](https://retroachievements.org/achievement/439044) (Unmarked Progression)
+_Obtain the Fire and Ice Arrows._
 
 Use the Ballad of the Gales to warp to the Mother and Child Isles. If this was any other island, you would be warped near the island and would have to sail to it. Here, though, you warp inside the Mother Isle. Inside this hallowed location is the Queen of all Fairies, who will give you the ability to shoot Fire and Ice arrows.
 
 At this point, the story splits into two paths. You can do either the Earth Temple or the Wind Temple first. This playthrough will assume you go for the Earth Temple first.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495674.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430038">Double Up to Catch Up (5)</a> <strong>Progression</strong>
-<i>Obtain the Power Bracelets.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495674.png) [Double Up to Catch Up (5)](https://retroachievements.org/achievement/430038) (Progression)
+_Obtain the Power Bracelets._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496588.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/438790">Hot Take (10)</a> <strong>Missable</strong>
-<i>Retrieve the Power Bracelets from Fire Mountain within 1 minute and 15 seconds.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/496588.png) [Hot Take (10)](https://retroachievements.org/achievement/438790) (Missable)
+_Retrieve the Power Bracelets from Fire Mountain within 1 minute and 15 seconds._
 
 You may want to follow [ToastedSyrup's advice](https://retroachievements.org/user/ToastedSyrup) and start from the north-east side of the value with the wind also blowing north-east. Equip the Ice Arrows and Deku Leaf at minimum.
 
@@ -638,11 +482,8 @@ Once inside, you have to hop across some platforms and do battle with Magtails. 
 
 If going for the speed time cheevo, how did you do?
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495401.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430039">Laruto's Legacy (5)</a> <strong>Progression</strong>
-<i>Learn the Earth God's Lyric.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495401.png) [Laruto's Legacy (5)](https://retroachievements.org/achievement/430039) (Progression)
+_Learn the Earth God's Lyric._
 
 <big><pre>
 <strong>Missable Photo Opportunity: Kogoli</strong>
@@ -652,17 +493,11 @@ Travel to Headstone Isle. The Power Bracelets are necessary to enter the dungeon
 
 Of course, you'll need Medli. Travel back to Dragon Roost Island. If you have **not** taken Kogoli's pictograph yet, do so now before the opportunity is lost. After that, you'll find Medli playing with her harp outside of the aerie. Play the Earth God's Lyric and she'll awaken as a sage. Bring her with you to Headstone Isle and start your trek through the Earth Temple.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500855.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444204">Under the Gods' Aegis (5)</a> <strong>Progression</strong>
-<i>Obtain the Mirror Shield.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500855.png) [Under the Gods' Aegis (5)](https://retroachievements.org/achievement/444204) (Progression)
+_Obtain the Mirror Shield._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/502208.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444199">Skull Crusher (10)</a> <strong>Missable</strong>
-<i>Defeat the miniboss of the Earth Temple using only the Skull Hammer and without being resurrected.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/502208.png) [Skull Crusher (10)](https://retroachievements.org/achievement/444199) (Missable)
+_Defeat the miniboss of the Earth Temple using only the Skull Hammer and without being resurrected._
 
 This will be your first, but not last, encounter with this game's iteration of Stalfos. They like to get up close and perform their own spin attack. Attack them while they are dizzy. Eventually, the bones will all separate. Destroying the head will take out all parts instantly, but destroying the other parts first may make it easier to take out the Stalfos later on. The choice is yours.
 
@@ -670,19 +505,13 @@ If you use the hammer throughout this fight, the skull hopping phase will be ann
 
 The Mirror Shield is yours after defeating the Stalfos.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495670.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/431146">Earthenwares (10)</a>
-<i>Open all treasure chests in the Earth Temple.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495670.png) [Earthenwares (10)](https://retroachievements.org/achievement/431146)
+_Open all treasure chests in the Earth Temple._
 
 I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Earth_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the WiiU.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506101.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430138">Re-energized (5)</a> <strong>Progression</strong>
-<i>Restore some of the Master Sword's former energy.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/506101.png) [Re-energized (5)](https://retroachievements.org/achievement/430138) (Progression)
+_Restore some of the Master Sword's former energy._
 
 Jalhalla must be defeated to allow Medli to do her part. The Mirror Shield and Power Bracelets are essential for this battle.
 
@@ -694,17 +523,11 @@ Medli will add her song/blessings to the Master Sword, allowing it to regain som
 
 With Medli safe in the Earth Temple, it's time to address the situation with the Wind Temple. If you attempt to head to Gale Isle immediately, however, you'll find a stone statue blowing a lot of wind against you. While sequence breaking to go past is possible, you'll want the Iron Boots for the intended strategy due to everything else within the dungeon that requires them.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500837.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439217">Anchors Aweigh! (3)</a> <strong>Unmarked Progression</strong>
-<i>Obtain the Iron Boots.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500837.png) [Anchors Aweigh! (3)](https://retroachievements.org/achievement/439217) (Unmarked Progression)
+_Obtain the Iron Boots._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500838.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439219">Run off the Cold (10)</a> <strong>Missable</strong>
-<i>Open the chest that contains the Iron Boots within 1 minute and 15 seconds of thawing Ice Ring Isle.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500838.png) [Run off the Cold (10)](https://retroachievements.org/achievement/439219) (Missable)
+_Open the chest that contains the Iron Boots within 1 minute and 15 seconds of thawing Ice Ring Isle._
 
 On circling Ice Ring Isle, find either the treasure chest or the initial steps to take you to the upper level. Launch a Fire Arrow into the "mouth" of Ice Ring Isle to start the five minute timer. Make sure the Deku Leaf and Wind Waker are equipped regardless.
 
@@ -716,27 +539,18 @@ If you feel brave, take the "exit" path where the wind is blowing from a secret 
 
 With practice, getting the Iron Boots under the time limit should be second nature.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500856.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444191">Fado's Fate (5)</a> <strong>Progression</strong>
-<i>Learn the Wind God's Aria.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500856.png) [Fado's Fate (5)](https://retroachievements.org/achievement/444191) (Progression)
+_Learn the Wind God's Aria._
 
 Head to Gale Isle. Utilize both the Iron Boots and Skull Hammer to enter the dungeon. You'll see a familiar stone slab, just with a different song this time. Play the song, and you'll get the cheevo.
 
 At this point, head to Forest Haven. Makar will be hiding in a waterfall. Use the Grappling Hook to swing into the correct waterfall (observe the musical notes) and play the Wind God's Aria to have Makar join you. Head back to Gale Isle and start the trek through the Wind Temple.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496592.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430040">Reach Out and Touch Someone (5)</a> <strong>Progression</strong>
-<i>Obtain the Hookshot.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/496592.png) [Reach Out and Touch Someone (5)](https://retroachievements.org/achievement/430040) (Progression)
+_Obtain the Hookshot._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/502209.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444190">Bound to Earth (10)</a> <strong>Missable</strong>
-<i>Defeat the miniboss of the Wind Temple with the Iron Boots equipped the entire time and without being resurrected.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/502209.png) [Bound to Earth (10)](https://retroachievements.org/achievement/444190) (Missable)
+_Defeat the miniboss of the Wind Temple with the Iron Boots equipped the entire time and without being resurrected._
 
 <big><pre>
 <strong>Missable Photo Opportunity: Red Wizzrobe</strong>
@@ -748,27 +562,18 @@ Equip the Iron Boots immediately upon entering the room, and also have Arrows of
 
 If there are any additional monsters remaining, defeat them and then you will gain the Hookshot as a reward.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500858.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444193">Gifts from the Wind (10)</a>
-<i>Open all treasure chests in the Wind Temple.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500858.png) [Gifts from the Wind (10)](https://retroachievements.org/achievement/444193)
+_Open all treasure chests in the Wind Temple._
 
 I will advise looking at [the list of Wind Temple Checks](https://twwrando.com/index.php/Wind_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the WiiU.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490205.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/431156">Ignoramus Idolatry (10)</a>
-<i>Obtain all Tingle statues.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/490205.png) [Ignoramus Idolatry (10)](https://retroachievements.org/achievement/431156)
+_Obtain all Tingle statues._
 
 This will fire upon picking up the 5th Tingle Statue, assuming all of the others have been collected at this point.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500859.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444194">Hylia's Blessing (5)</a> <strong>Progression</strong>
-<i>Completely restore the Master Sword's power.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500859.png) [Hylia's Blessing (5)](https://retroachievements.org/achievement/444194) (Progression)
+_Completely restore the Master Sword's power._
 
 Molgera must be defeated before the Master Sword can gain its full power. Watch the sand pits that form, and maintain a respectable distance. Fire the Hookshot into the eye and start slashing. Molgera will soon retreat, only to pop up and attempt to fly around and swallow you! This attack can nearly one shot you if you are on a 3 Heart Run, so be careful. The cycle will now repeat with mini Molgeras joining the fray. They should not be infinite, but they can interfere with your aiming, so feel free to slash them away first. Three or four cycles of this should knock Molgera out.
 
@@ -778,11 +583,8 @@ Makar will add his song/blessings to the Master Sword, allowing it to be at full
 
 You have your new goal: obtain the Triforce of Courage to re-gain access to Hyrule.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496596.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/438801">Some Assembly Required (10)</a> <strong>Progression</strong>
-<i>Gather all 8 Triforce shards and reassemble the Triforce of Courage.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/496596.png) [Some Assembly Required (10)](https://retroachievements.org/achievement/438801) (Progression)
+_Gather all 8 Triforce shards and reassemble the Triforce of Courage._
 
 That's it. That's the one cheevo in this section.
 
@@ -829,11 +631,8 @@ To continue on, you must go through mini trials of four previous dungeons: Drago
 
 After taking on the four trials, you will progress through a creepy passageway a strange pig wall ahead, and two passageways to the sides. Enter the right door and observe the lit torches. Now head to the room opposite you and hit the switches with your Boomerang in the correct order. You will activate a portal you can use with the King of Red Lions to head back to the Great Sea via Forsaken Fortress. When you are ready, head back to the torch room and jump down to the Tower Maze.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/502211.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430139">The Power to Kill (5)</a> <strong>Progression</strong>
-<i>Obtain the Light Arrow.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/502211.png) [The Power to Kill (5)](https://retroachievements.org/achievement/430139) (Progression)
+_Obtain the Light Arrow._
 
 <big><pre>
 <strong>Missable Photo Opportunity: Phantom Ganon</strong>
@@ -843,11 +642,8 @@ Phantom Ganon wants revenge on you as well! The same tactics work as before: ref
 
 At this point, make your way back to the initial room above the Tower Maze. Phantom Ganon wants one more crack at you. Use the newly acquired Light Arrows and snuff him out. Then shoot out the pig wall. At this stage, it's a straight shot with many enemies to defeat to open the way to the penultimate battle against Puppet Ganon.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/502211.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444201">Ten Years At Sea (25)</a> <strong>Missable</strong>
-<i>Defeat Puppet Ganon without leaving the water.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/502211.png) [Ten Years At Sea (25)](https://retroachievements.org/achievement/444201) (Missable)
+_Defeat Puppet Ganon without leaving the water._
 
 <big><pre>
 <strong>Missable Photo Opportunity: Phantom Ganon</strong>
@@ -867,17 +663,11 @@ The third phase is the Moldorm phase. Puppet Ganon moves very fast in this form,
 
 After your victory, use the Grappling Hook and Hookshot to make your way up to the top. The final battle awaits.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505459.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444187">As Dandelions (25)</a> <strong>Win Condition</strong>
-<i>Defeat Ganondorf and set sail for a new land.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/505459.png) [As Dandelions (25)](https://retroachievements.org/achievement/444187) (Win Condition)
+_Defeat Ganondorf and set sail for a new land._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496586.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/438802">Glass Cannon (50)</a> <strong>Missable</strong>
-<i>Defeat Ganon with only 3 Heart Containers and 1 bottle.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/496586.png) [Glass Cannon (50)](https://retroachievements.org/achievement/438802) (Missable)
+_Defeat Ganon with only 3 Heart Containers and 1 bottle._
 
 No matter what you call this Gerudo warrior, he will show why he's the final boss. This is a three phase battle.
 
@@ -893,89 +683,56 @@ At this point, you can rest your fingers. You may have to accept a few more cuts
 
 The next section of the guide will focus on each individual island. Altogether, the following cheevos can be earned regardless of which island you focus on.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500852.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444189">Boukalophile (10)</a>
-<i>Collect all 4 bottles.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500852.png) [Boukalophile (10)](https://retroachievements.org/achievement/444189)
+_Collect all 4 bottles._
 
 Each Bottle's location will be mentioned on the specific island.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496583.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/431157">You Can't Teach Heart (10)</a>
-<i>Have 20 Heart Containers.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/496583.png) [You Can't Teach Heart (10)](https://retroachievements.org/achievement/431157)
+_Have 20 Heart Containers._
 
 If you're going for the three heart run at first, remember that each boss's Heart Container will be back where the boss was fought. The exception is Forsaken Fortress: you will find that Heart Container where you fought Phantom Ganon instead.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496584.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/431155">Cartophile (10)</a>
-<i>Obtain all special charts.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/496584.png) [Cartophile (10)](https://retroachievements.org/achievement/431155)
+_Obtain all special charts._
 
 There are 12 charts marked as special for this purpose. These are _not_ the Triforce charts.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500817.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439029">Rookie Cartographer (5)</a>
-<i>Map 50% of the islands on your Sea Chart.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500817.png) [Rookie Cartographer (5)](https://retroachievements.org/achievement/439029)
+_Map 50% of the islands on your Sea Chart._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496593.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/423382">Master Cartographer (10)</a>
-<i>Map the entire Great Sea.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/496593.png) [Master Cartographer (10)](https://retroachievements.org/achievement/423382)
+_Map the entire Great Sea._
 
 Both of the above cheevos work the same way: use All-Purpose Bait and gain knowledge of the islands from the Fishmen.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505401.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/445513">Treasure Hunter (5)</a>
-<i>Collect 20 Treasure Charts.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/505401.png) [Treasure Hunter (5)](https://retroachievements.org/achievement/445513)
+_Collect 20 Treasure Charts._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505461.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/445530">Legendary Atlas (10)</a>
-<i>Collect all Treasure Charts.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/505461.png) [Legendary Atlas (10)](https://retroachievements.org/achievement/445530)
+_Collect all Treasure Charts._
 
 Collect all of the Treasure Charts that require opening them to view a treasure spot and dig with the Grapple Claw. You do not have to dig up every treasure. The Triforce Charts do not count for these.
 
 The GameCube version has 41 Treasure Charts, whereas the WiiU version has 46 Treasure Charts.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496590.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/431149">High Seas Heist (10)</a>
-<i>Open all treasure chests on sea platforms.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/496590.png) [High Seas Heist (10)](https://retroachievements.org/achievement/431149)
+_Open all treasure chests on sea platforms._
 
 Every square with at least one sea platform has at least one treasure chest. Some will have multiple.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500832.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439043">Pirate Wannabe (5)</a>
-<i>Open all treasure chests on sea platforms.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500832.png) [Pirate Wannabe (5)](https://retroachievements.org/achievement/439043)
+_Open all treasure chests on sea platforms._
 
 Each Submarine will be covered in the Atlas below.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500813.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439028">Spelunker (10)</a>
-<i>Open the optional treasure chests in all secret caves.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500813.png) [Spelunker (10)](https://retroachievements.org/achievement/439028)
+_Open the optional treasure chests in all secret caves._
 
 The term secret cave and grotto will be used interchangeably throughout this guide. Each cave will be covered below. Remember that Pawprint has two caves.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500814.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444183">Krakenslayer (10)</a>
-<i>Defeat all 6 Big Octos.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500814.png) [Krakenslayer (10)](https://retroachievements.org/achievement/444183)
+_Defeat all 6 Big Octos._
 
 <big><pre>
 <strong>Missable Photo Opportunity: Big Octo</strong>
@@ -983,27 +740,18 @@ The term secret cave and grotto will be used interchangeably throughout this gui
 
 You will need a Boomerang at minimum to defeat each one, though you may prefer to wait until you get Bombs or the Bow and Arrow. No matter your selection, each individual Big Octo will be covered at their island.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497250.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439043">VIP Customer (5)</a>
-<i>Earn a Silver Membership from Beedle's Shop Ship.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497250.png) [VIP Customer (5)](https://retroachievements.org/achievement/439043)
+_Earn a Silver Membership from Beedle's Shop Ship._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500857.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439043">Indulgent Shopper (10)</a>
-<i>Earn a Gold Membership from Beedle's Shop Ship.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500857.png) [Indulgent Shopper (10)](https://retroachievements.org/achievement/439043)
+_Earn a Gold Membership from Beedle's Shop Ship._
 
 Use any of Beedle's Shop Ship locations (except for Rock Spire Island) and purchase as many random things as you can. Use what you've got when you get full.
 
 At this time, using the rewards Beedle gives you is not a requirement for an achievement.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500867.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444186">A Tree a Day Keeps the Oceans at Bay (10)</a>
-<i>Cure all 8 withered tree sprouts within 20 minutes.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500867.png) [A Tree a Day Keeps the Oceans at Bay (10)](https://retroachievements.org/achievement/444186)
+_Cure all 8 withered tree sprouts within 20 minutes._
 
 This one starts at Forest Haven, but you will end up visiting 8 distinct islands as you go. Each tree is mentioned on their specific island. The reward will be granted if all 8 are watered before the silent timer expires and the Forest Water is no longer sparkly.
 
@@ -1048,11 +796,8 @@ Note that the majority of the descriptions found assume the GameCube version. Th
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497249.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439032">Silver Status (5)</a>
-<i>Obtain the first wallet upgrade.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497249.png) [Silver Status (5)](https://retroachievements.org/achievement/439032)
+_Obtain the first wallet upgrade._
 
 Simply visit the island and enter the grotto. There should be no obstacles on this one.
 
@@ -1141,11 +886,8 @@ All of the relevant checks are on the Child Isle, which means you cannot use the
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497249.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/423364">You Sank My Battlesquid (10)</a>
-<i>Win all 3 special prizes from the Squid-Hunt Battleship minigame.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497249.png) [You Sank My Battlesquid (10)](https://retroachievements.org/achievement/423364)
+_Win all 3 special prizes from the Squid-Hunt Battleship minigame._
 
 Roughly across from the School of Joy is Salvatore's Sinking Ships home. You have 24 shots on an 8 by 8 board to defeat three squids. One squid has a length of 2, one 3, and one 4. Each one is aligned horizontally or vertically. Hope RNG is in your favor.
 
@@ -1155,45 +897,30 @@ Roughly across from the School of Joy is Salvatore's Sinking Ships home. You hav
 |Treasure Chart 7|Win for the second time.|
 |Treasure Chart 23|Win while firing 19 shots or less.|
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500862.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444202">The Face of a Champion (5)</a>
-<i>Obtain the Hero's Charm.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500862.png) [The Face of a Champion (5)](https://retroachievements.org/achievement/444202)
+_Obtain the Hero's Charm._
 
 This cheevo's activation is specific to the GameCube version. Simply turn in a total of 41 Joy Pendants to Mrs. Marie and she'll give you this charm.
 
 If you attempt to do this on the WiiU version, you will instead receive Treasure Chart 45. Following this chart will eventually give you 200 additional rupees.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/482090.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/423387">Impervious (5)</a>
-<i>Obtain the Magic Armor.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/482090.png) [Impervious (5)](https://retroachievements.org/achievement/423387)
+_Obtain the Magic Armor._
 
 Purchase a town flower from Zunari. Using that flower, start trading with the Wandering Merchants (aka the Gorons) to gain additional merchandise. Once you get a few new materials through this trading sequence (ideally the Exotic Flower), speak to Zunari to receive the Magic Armor.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495673.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/431150">Everybody's Got a Hungry Heart (5)</a>
-<i>Receive a reward for facilitating a voracious marriage proposal.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495673.png) [Everybody's Got a Hungry Heart (5)](https://retroachievements.org/achievement/431150)
+_Receive a reward for facilitating a voracious marriage proposal._
 
 Ensure the Helmaroc King is defeated first. Speak to Maggie, who is now fancily dressed and near the windows in the fancy house, above the Auction Floor. She misses a Moblin named Moe, and wants to send a letter to him. Receive the letter, and deposit it in a Post Box. Let time pass, and return to Maggie's location to witness an altercation between Ilari the Rito and Maggie's Father, who is [violating the Obstruction of Mail Statute](https://www.usestable.com/blog/what-you-need-to-know-about-federal-laws-on-mail-delivery). Ilari goes to cool off in the Cafe Bar, so speak to him there and retrieve the letter yourself. Deliver the letter to Maggie yourself, get confused by what is written, and accept the Piece of Heart.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506524.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/431154">The Rich Get Richer (5)</a>
-<i>Receive a reward in exchange for Skull Necklaces.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/506524.png) [The Rich Get Richer (5)](https://retroachievements.org/achievement/431154)
+_Receive a reward in exchange for Skull Necklaces._
 
 Ensure the Helmaroc King is defeated first. Speak to Maggie's Father, who is now fancily dressed and near the door in the fancy house, above the Auction Floor. While he may not approve of anyone dating his daughter (Moblins especially so), he's more than willing to make money through the necklaces they often carry. Give 20 Skull Necklaces to Maggie's Father and you'll receive Treasure Chart 2 in exchange.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497251.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430051">There's Always a Lighthouse. There's Always a Man. (5)</a>
-<i>Restore function to Windfall Island's lighthouse and receive a reward from a grateful townsman.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497251.png) [There's Always a Lighthouse. There's Always a Man. (5)](https://retroachievements.org/achievement/430051)
+_Restore function to Windfall Island's lighthouse and receive a reward from a grateful townsman._
 
 It is recommended to perform this quest at night. Land on Windfall and set the wind direction to North. Take the path behind Salvatore's Sinking Ships game and you'll find a ladder. Get to the top and hit the switch: if the wind direction is set correctly, the windmill will start to move.
 
@@ -1201,11 +928,8 @@ At this point, enter Slavatore's house. Instead of playing the game, take the up
 
 Doing the above, however, also activates a treasure chest on the small island by the Bomb Shop. You can either use your Deku Leaf to glide to the island, or use the Hookshot to drag yourself to the chest. It is this specific chest that can only be opened at night.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506828.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/448883">Lot Sniper (5)</a> <strong>Missable</strong>
-<i>Win an auction with a bid of 75 Rupees or less.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/506828.png) [Lot Sniper (5)](https://retroachievements.org/achievement/448883) (Missable)
+_Win an auction with a bid of 75 Rupees or less._
 
 Enter the Auction Floor at night, and wait for the prize in question to show. (See the section below for the prizes.) Each prize has a unique starting bid: go for the one where the starting bid is 5 Rupees. If it's not this one, you can exit the Auction Floor and re-enter and hope for a new prize. If you continuously see Joy Pendants, you probably already have this one.
 
@@ -1223,19 +947,13 @@ Bid smart, and the Treasure Chart is yours.
 |Piece of Heart|80 Rupees|
 |Swift Sail (WiiU)|100 Rupees|
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500868.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444196">Invisible, But Not Intangible (5)</a>
-<i>Bring Anton and Linda together.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500868.png) [Invisible, But Not Intangible (5)](https://retroachievements.org/achievement/444196)
+_Bring Anton and Linda together._
 
 Once you have the Deluxe Picto Box, speak to Linda (orange dress) and Anton (striped shirt). Both express secret desires to date the other. Linda will request you get a good photo of her, so oblige. Show the photo to Anton, and let time pass. They may start to say they will see each other in the Cafe Bar. If, after passing time, you don't see Linda by the wooden stairs in the square, go to the Cafe Bar and the two of them should be there. Speak to them to receive a Piece of Heart.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500834.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439045">Distinguished Apothecary (5)</a> <strong>Missable</strong>
-<i>Expand the inventory of the Chu Jelly Juice Shop to three different types of potions.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500834.png) [Distinguished Apothecary (5)](https://retroachievements.org/achievement/439045) (Missable)
+_Expand the inventory of the Chu Jelly Juice Shop to three different types of potions._
 
 Visit Doc Bandam in his Chu Jelly Juice Shop in Windfall. He needs 15 Green ChuChu Jelly for a green potion, and 15 Blue ChuChu Jelly for a blue potion. Be sure to have an empty bottle before turning in the jelly for best results.
 
@@ -1269,27 +987,18 @@ This is missable because each Blue ChuChu Jelly can only be encountered once, an
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500808.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439025">Part-Time Clerk (5)</a>
-<i>Complete the first letter-sorting sidequest.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500808.png) [Part-Time Clerk (5)](https://retroachievements.org/achievement/439025)
+_Complete the first letter-sorting sidequest._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500851.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444185">A Mother's Thanks (1)</a>
-<i>Receive a letter from the mother of Baito, the part-time mail sorter on Dragon Roost Island.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500851.png) [A Mother's Thanks (1)](https://retroachievements.org/achievement/444185)
+_Receive a letter from the mother of Baito, the part-time mail sorter on Dragon Roost Island._
 
 Sort 15 letters in the Post Office in 30 seconds for the first cheevo. Then sort 20 letters. Finally, sort 25 letters.
 
 At this point, leave the area and return. Baito wants to see a 25 letter sort. Do so, and mail the letter he asks you to. You'll get a letter in the mail box an in-game day or so later with your reward.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506522.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/431148">Birds of a Feather (5)</a>
-<i>Receive a reward in the mail for helping a Rito collect Golden Feathers.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/506522.png) [Birds of a Feather (5)](https://retroachievements.org/achievement/431148)
+_Receive a reward in the mail for helping a Rito collect Golden Feathers._
 
 One of the Rito guards, Hoskit, wants 20 golden feathers to give to his girlfriend. Provide the feathers, and his girlfriend will mail you the Piece of Heart later.
 
@@ -1305,11 +1014,8 @@ One of the Rito guards, Hoskit, wants 20 golden feathers to give to his girlfrie
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500831.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430459">Controlled Flight Into Water (5)</a>
-<i>Set a new record at the Flight Control Platform.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500831.png) [Controlled Flight Into Water (5)](https://retroachievements.org/achievement/430459)
+_Set a new record at the Flight Control Platform._
 
 You need a full magic meter for this challenge. Pay the entry fee, adjust the wind, and glide with the Deku Leaf. Make sure to catch one or two cyclones to gain an altitude boost, but keep moving forward.
 
@@ -1324,11 +1030,8 @@ You need a full magic meter for this challenge. Pay the entry fee, adjust the wi
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500831.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439042">Adept Archery (3)</a>
-<i>Be able to carry 60 arrows.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500831.png) [Adept Archery (3)](https://retroachievements.org/achievement/439042)
+_Be able to carry 60 arrows._
 
 Use the Skull Hammer to access this Great Fairy.
 
@@ -1376,11 +1079,8 @@ Use the Skull Hammer to access this Great Fairy.
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495682.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/423384">Kaboom (5)</a>
-<i>Be able to carry 60 bombs.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495682.png) [Kaboom (5)](https://retroachievements.org/achievement/423384)
+_Be able to carry 60 bombs._
 
 Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a pinch.
 
@@ -1425,11 +1125,8 @@ Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a 
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495672.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430462">Used Shop Guru Statue Dealer (10)</a>
-<i>Be rewarded by a traveling merchant for trading him a valuable item.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495672.png) [Used Shop Guru Statue Dealer (10)](https://retroachievements.org/achievement/430462)
+_Be rewarded by a traveling merchant for trading him a valuable item._
 
 Do enough trades with the Goron merchants until you have your hands on the Shop Guru Statue. Bring it to the Goron Trader here and you will receive the Piece of Heart.
 
@@ -1485,11 +1182,8 @@ Do enough trades with the Goron merchants until you have your hands on the Shop 
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495675.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/423385">Full Quiver (5)</a>
-<i>Be able to carry 99 arrows.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495675.png) [Full Quiver (5)](https://retroachievements.org/achievement/423385)
+_Be able to carry 99 arrows._
 
 Use the Skull Hammer to access this Great Fairy.
 
@@ -1544,23 +1238,14 @@ Use the Skull Hammer to access this Great Fairy.
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490207.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430455">Sliding Novice (3)</a>
-<i>Complete a slide puzzle in the cabana.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/490207.png) [Sliding Novice (3)](https://retroachievements.org/achievement/430455)
+_Complete a slide puzzle in the cabana._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500864.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444200">Sliding Adept (5)</a>
-<i>Complete 8 slide puzzles in the cabana.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500864.png) [Sliding Adept (5)](https://retroachievements.org/achievement/444200)
+_Complete 8 slide puzzles in the cabana._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490206.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430458">Sliding Master (10)</a>
-<i>Complete all 16 slide puzzles in the cabana.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/490206.png) [Sliding Master (10)](https://retroachievements.org/achievement/430458)
+_Complete all 16 slide puzzles in the cabana._
 
 Enter the Cabana once you have the Deed from Mrs. Marie. Look at the completed picture to your left, then look to the jumbled up picture to your right. Welcome to the [sliding puzzle](https://en.wikipedia.org/wiki/Sliding_puzzle). There are many strategies available, but it is best for you to discover what works best. Note that the top right piece always seems to be missing when doing these.
 
@@ -1622,11 +1307,8 @@ Enter the Cabana once you have the Deed from Mrs. Marie. Look at the completed p
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505460.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439035">A Leaf in the Wind (25)</a> <strong>Missable</strong>
-<i>Clear the enemy gauntlet in the Shark Island grotto without getting hit 10 times and without using magic.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/505460.png) [A Leaf in the Wind (25)](https://retroachievements.org/achievement/439035) (Missable)
+_Clear the enemy gauntlet in the Shark Island grotto without getting hit 10 times and without using magic._
 
 Activate the four switches (you will need the Iron Boots and Skull Hammer for two of them). Then enter and pray to the Three Goddesses. The Miniblins will be the worst enemies you fight for they spawn infinitely until you have the final challenge of three Darknuts at the same time. Two Wizzrobes also join in to spoil the fun: take them out as soon as you can. You can heal all you want, but once you get hit for the 10th time, that is it.
 
@@ -1643,11 +1325,8 @@ For those doing this during their three heart run, watch out for jump attacks. T
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500823.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439035">Gunboat Diplomacy (10)</a>
-<i>Be able to carry 99 bombs.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500823.png) [Gunboat Diplomacy (10)](https://retroachievements.org/achievement/439035)
+_Be able to carry 99 bombs._
 
 Use bombs to access this Great Fairy. If you are out of bombs, Fire Arrows work in a pinch.
 
@@ -1672,11 +1351,8 @@ Use bombs to access this Great Fairy. If you are out of bombs, Fire Arrows work 
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506608.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439048">Seeds of Nightshade (3)</a>
-<i>Get a bottle of Blue Potion after trading in Boko Baba Seeds.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/506608.png) [Seeds of Nightshade (3)](https://retroachievements.org/achievement/439048)
+_Get a bottle of Blue Potion after trading in Boko Baba Seeds._
 
 Defeat each Boko Baba (the carnivorous plant thing that leaves a flower to jump out from) and collect the seeds they drop. Bring 15-20 of them to Hollo and you'll get a bottle of Blue Potion as a reward. Make sure to have an empty bottle before doing so.
 
@@ -1717,67 +1393,43 @@ Defeat each Boko Baba (the carnivorous plant thing that leaves a flower to jump 
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497252.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430054">Soup is a Hug in a Bottle (5)</a>
-<i>Heal Grandma and receive a brothy boon.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497252.png) [Soup is a Hug in a Bottle (5)](https://retroachievements.org/achievement/430054)
+_Heal Grandma and receive a brothy boon._
 
 Put a fairy in a bottle. You can utilize any visited fairy fountain, or Mother and Child Isles if you have the Ballad of the Gales. Then visit Grandma. Release the fairy while standing next to Grandma and you'll earn both the soup and a cheevo. Even better, you can get more soup once you run out.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497253.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430057">En Garde (5)</a>
-<i>Win a Piece of Heart from Orca for your sword proficiency.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497253.png) [En Garde (5)](https://retroachievements.org/achievement/430057)
+_Win a Piece of Heart from Orca for your sword proficiency._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500847.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/430057">First Intention (5)</a>
-<i>Score 1,000 hits on Orca during sword training. </i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500847.png) [First Intention (5)](https://retroachievements.org/achievement/430057)
+_Score 1,000 hits on Orca during sword training. _
 
 This is a game of patience. Attack when you feel you can, but pay attention to when Orca is about to attack. It may be better to adopt a more defensive play here: blocking instead of parrying could be more successful.
 
 Note that there are technically rewards that can be skipped if you get 500 right away instead of 100 or 300, but they are not covered in achievements at this time.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500848.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444198">Like a Record, Baby (3)</a>
-<i>Learn the Hurricane Spin.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500848.png) [Like a Record, Baby (3)](https://retroachievements.org/achievement/444198)
+_Learn the Hurricane Spin._
 
 Give Orca 10 Knight Crests. Defeat enough Darknuts and this should be easily obtainable.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495678.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/423383">Deep Pockets (10)</a>
-<i>Obtain the largest wallet.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/495678.png) [Deep Pockets (10)](https://retroachievements.org/achievement/423383)
+_Obtain the largest wallet._
 
 Return to the Outset Woods with Bombs or the Power Bracelets. Take out the big rock and gain the wallet.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500865.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/423383">Bait Marks the Spot (3)</a>
-<i>Collect the rare treasure that the black pig can dig up on Outset Island.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500865.png) [Bait Marks the Spot (3)](https://retroachievements.org/achievement/423383)
+_Collect the rare treasure that the black pig can dig up on Outset Island._
 
 Return to Outset with the Power Bracelets and some All Purpose Bait. Escort the big pig to the fields on the other side of the island, and use the Bait to entice it to dig for the Piece of Heart.
 
 If you attack or throw this pig willy nilly, it may feel like attacking you. This pig can deal more damage to you per hit than even Ganondorf!
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500860.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444203">Through Fire and Water (10)</a>
-<i>Complete the Savage Labyrinth.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500860.png) [Through Fire and Water (10)](https://retroachievements.org/achievement/444203)
+_Complete the Savage Labyrinth._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500861.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/444197">Lasting Trauma (50)</a>
-<i>Complete the Savage Labyrinth without losing more than a total of 15 hearts and without using magic.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500861.png) [Lasting Trauma (50)](https://retroachievements.org/achievement/444197)
+_Complete the Savage Labyrinth without losing more than a total of 15 hearts and without using magic._
 
 Have both Power Bracelets and Mirror Shield alongside whatever else you feel you need. This is a long gauntlet of floors with minimal rest floors, and even those floors will heal you for 2 or 3 hearts at best in the early going. This is a long process, so consider bringing with you some Soup from Grandma.
 
@@ -1804,11 +1456,8 @@ If going for the challenge cheevo, good luck. Be very careful when doing spin at
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496594.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/423386">Kazam (5)</a>
-<i>Obtain the magic power upgrade.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/496594.png) [Kazam (5)](https://retroachievements.org/achievement/423386)
+_Obtain the magic power upgrade._
 
 Simply defeat the 4 eyed Big Octo. No need to salvage this reward unlike the others.
 
@@ -1835,11 +1484,8 @@ Simply defeat the 4 eyed Big Octo. No need to salvage this reward unlike the oth
 
 ### Cheevos
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500842.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439218">Racing for Rupees (10)</a>
-<i>Complete a perfect boating course run within 1 minute and 45 seconds.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500842.png) [Racing for Rupees (10)](https://retroachievements.org/achievement/439218)
+_Complete a perfect boating course run within 1 minute and 45 seconds._
 
 Pay 50 rupees to enter the boating course proper. When the time starts, immediately start sailing. You have to collect every rupee without stopping, hitting the sides of tall barrels, or getting blown up. Even then, it will be tight. Remember that you can jump on barrels to maintain most of your speed, but jumping over is generally better.
 
@@ -1880,11 +1526,8 @@ There are seven sub-rooms of the Nintendo Gallery, and each one is worth a cheev
 
 ## Great Sea Room
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500844.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439222">Great Sea Glaze (10)</a> <strong>Missable</strong>
-<i>Obtain all Nintendo Gallery figurines in the Great Sea room via pictographs.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500844.png) [Great Sea Glaze (10)](https://retroachievements.org/achievement/439222) (Missable)
+_Obtain all Nintendo Gallery figurines in the Great Sea room via pictographs._
 
 Tetra is missable, and she doesn't make it easy to get a good photo of her.
 
@@ -1918,11 +1561,8 @@ Knuckle is also missable in the GameCube version: make sure to get his pictograp
 
 ## Windfall Island Room
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497255.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439222">Crowded House (10)</a>
-<i>Obtain all Nintendo Gallery figurines in the Windfall Island room.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497255.png) [Crowded House (10)](https://retroachievements.org/achievement/439222)
+_Obtain all Nintendo Gallery figurines in the Windfall Island room._
 
 Both Maggie's Father and Mila's Father have two different figurine variations depending on whether they are taken before or after clearing Forsaken Fortress. Either should do.
 
@@ -1958,11 +1598,8 @@ Both Maggie's Father and Mila's Father have two different figurine variations de
 
 ## Outset Island Room
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500845.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439222">Busts from the Beginning (10)</a>
-<i>Obtain all Nintendo Gallery figurines in the Outset Island room.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500845.png) [Busts from the Beginning (10)](https://retroachievements.org/achievement/439222)
+_Obtain all Nintendo Gallery figurines in the Outset Island room._
 
 |User/Creature|Location|
 |-------------|--------|
@@ -1983,11 +1620,8 @@ Both Maggie's Father and Mila's Father have two different figurine variations de
 
 ## Forsaken Fortress Room
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497256.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/431230">Forsaken Figurines (10)</a> <strong>Missable</strong>
-<i>Obtain all Nintendo Gallery figurines in the Forsaken Fortress room.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497256.png) [Forsaken Figurines (10)](https://retroachievements.org/achievement/431230) (Missable)
+_Obtain all Nintendo Gallery figurines in the Forsaken Fortress room._
 
 This gallery contains bosses, mini-bosses, and strong enemies. Needless to say, plenty of one and two shot opportunities here.
 
@@ -2016,11 +1650,8 @@ Any of the non-unique mini-bosses can found in the Savage Labyrinth.
 
 ## Enemies Room
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500846.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/431275">Effigies of My Foes (10)</a>
-<i>Obtain all Nintendo Gallery figurines in the enemies room.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500846.png) [Effigies of My Foes (10)](https://retroachievements.org/achievement/431275)
+_Obtain all Nintendo Gallery figurines in the enemies room._
 
 Most enemies below can also be found in the Savage Labyrinth.
 
@@ -2048,11 +1679,8 @@ Most enemies below can also be found in the Savage Labyrinth.
 
 ## Dragon Roost Island Room
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/497257.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/431275">Draconic Dolls (10)</a> <strong>Missable</strong>
-<i>Obtain all Nintendo Gallery figurines in the Dragon Roost Island room.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/497257.png) [Draconic Dolls (10)](https://retroachievements.org/achievement/431275) (Missable)
+_Obtain all Nintendo Gallery figurines in the Dragon Roost Island room._
 
 Kogoli can be missed forever. Get his picture before Medli is awakened as a sage.
 
@@ -2081,11 +1709,8 @@ Cyclos goes away once you unlock the Ballad of Gales.
 
 ## Forest Haven Room
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500843.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/439220">Totems of the Forest (10)</a>
-<i>Obtain all Nintendo Gallery figurines in the Forest Haven room.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/500843.png) [Totems of the Forest (10)](https://retroachievements.org/achievement/439220)
+_Obtain all Nintendo Gallery figurines in the Forest Haven room._
 
 All of the Koroks initially start in Forest Haven. Once you clear Forbidden Woods, most will move to their new locations. Only the new locations will be mentioned for brevity.
 
@@ -2108,11 +1733,8 @@ All of the Koroks initially start in Forest Haven. Once you clear Forbidden Wood
 
 ## The Final Figurine
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490212.png">
-<big><pre>
-<a href="https://retroachievements.org/achievement/431159">Gotta Get 'Em All (50)</a> <strong>Unmarked Missable</strong>
-<i>Obtain all figurines in the Nintendo Gallery.</i>
-</pre></big>
+![](https://media.retroachievements.org/Badge/490212.png) [Gotta Get 'Em All (50)](https://retroachievements.org/achievement/431159) (Unmarked Missable)
+_Obtain all figurines in the Nintendo Gallery._
 
 Upon having all other figurines made, exit the Nintendo Gallery and re-enter once more. This cheevo will pop automatically. View your final figurine in the Great Sea Room.
 
