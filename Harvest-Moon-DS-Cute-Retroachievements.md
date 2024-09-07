@@ -2129,7 +2129,7 @@ Again, **you cannot marry the girl candidates**. Not even the special girls.
 * Reload after you've seen Leia's yellow heart event (in which she leaves) because some events require her to live with Daryll.
 * Marry Marlin (warning, his love points may decay from years spent grinding out murder and death for Witch Princess).
 * Trigger random events related to being married.
-* Have a child.
+* Have a child (warning: will lock you out of Nina-related achievements, see "You're a Mama" below).
 * Trigger random events related to having a child.
 
 You should then have all marriage and child-related achievements. Marlin is the most optimal bachelor because he is the only bachelor with an [event specific to being married to him](https://fogu.com/hm6/chan6/events/forgirl_a6_lovelead.php) and you must marry a Forget-Me-Not boy for some events to trigger/to get the achievement for all records obtained.
