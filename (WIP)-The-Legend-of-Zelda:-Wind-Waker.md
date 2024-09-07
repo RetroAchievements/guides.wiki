@@ -132,7 +132,7 @@ Save your game upon landing in the Forsaken Fortress. The challenge icon will st
 
 There are four chests that count for this achievement: a map, compass, yellow rupee, and a piece of heart. Simply get them all and the cheevo is yours.
 
-For those going for [Glass Cannon (50)](https://retroachievements.org/achievement/438802), you will have to make a decision whether you want this to be the spare heart piece you want. If not, reset the game after earning this achievement.
+For those going for [Glass Cannon](https://retroachievements.org/achievement/438802), you will have to make a decision whether you want this to be the spare heart piece you want. If not, reset the game after earning this achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500805.png">
 <big><pre>
@@ -422,6 +422,100 @@ Once you complete Knuckle's quest, you'll want to head to Tingle Island and get 
 
 ## Part 5: Ascension And Descent-ion
 
+With all three Pearls, it's time to head to both the highest point in the land...and the lowest.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500824.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439036">From the Sea to the Heavens (3)</a> <strong>Progression</strong>
+<i>Reveal the Tower of the Gods.</i>
+</pre></big>
+
+Take the three Pearls to the three Triangle Islands, and place them on the statues.
+
+* Northern Triangle Island is just south of Windfall.
+* Southern Triangle Island is two regions south of Nothern Triangle Island.
+* Eastern Triangle Island is two regions north of Forest Haven.
+
+On placing the third one, you will see a cutscene and earn a cheevo. ...poor Link just gets launched by everything in this game, doesn't he?
+
+With the Tower of the Gods now revealed, enter it for your next dungeon.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495666.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430036">Tench Hut (3)</a> <strong>Progression</strong>
+<i>Learn the Command Melody.</i>
+</pre></big>
+
+Escape the first floor of the Tower of the Gods to be brought to a central lobby of sorts with three paths. Only one path is available, so take it to the end. You'll find a statue you can convince to follow you. Safely navigate above the light platform so the statue doesn't fall into the abyss and bring it back to the central lobby. You'll then learn the Command Melody, which is needed for the other two statues.
+
+It's recommended to save your game at this point. The next challenge cheevo can sneak up on you.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500826.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430038">A Bowyer's Wrath (3)</a> <strong>Progression</strong>
+<i>Obtain the Hero's Bow.</i>
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500825.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439037">Familiar Tactics... (5)</a> <strong>Missable</strong>
+<i>Defeat the Darknut in the Tower of the Gods without using a sword, save for a single parry attack.</i>
+</pre></big>
+
+One of the statue paths leads to the midboss battle against Darknut. He is heavily armored, but telegraphs just about all of his attacks. The best way to fight him is to parry at the start. You will either cut the strings holding the armor up, or do a Helm Splitter to destroy the helmet and expose the head. If you did the Helm Splitter, the Darknut should be stunned long enough to go to the back and cut the strings yourself. Note that the Darknut will move faster without the armor, so it is a tradeoff you must decide if it's worth it. Patience is key to taking them out.
+
+For those going for the challenge cheevo, be careful with even drawing your sword. You can only parry with a drawn sword, but if you face your opponent while doing so, you will instantly launch an attack towards them, disqualifying you from the cheevo. Instead, face away from the Darknut.
+
+It's not clear which parry attack is chosen when you use it, but as long as you connect with it, you are good. No matter which piece you take out, you have to rely on your munitions supplies to finish this battle. This means bombs. Yes, you can knock the Darknut's Sword out, but it is still a sword, so don't pick it up. Either time your bomb throws, or just stay close and go for risky face tanking strategies. Sometimes you can get lucky and have the Darknuts always run from you while you have a bomb out...but then get stuck trying to run out of bounds but failing to. Don't rely on that happening all the time, but sometimes luck is all you need.
+
+No matter how you defeat the Darknut, the Bow is your reward.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490209.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430464">Treasure of the Gods (10)</a>
+<i>Open all treasure chests in the Tower of the Gods.</i>
+</pre></big>
+
+I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Tower_of_the_Gods_(dungeon)#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the WiiU.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/496591.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/430038">A Bell of Awakening (10)</a> <strong>Progression</strong>
+<i>Ring the bell atop the Tower of the Gods.</i>
+</pre></big>
+
+When you enter the boss room, you see Wham Bam Rock just...sitting in the wall. Approach the center of the arena, though, and Bongo Bongo will speak to you saying that you have done well, but must pass one more final challenge: the [Giant Hands of Doom](https://tvtropes.org/pmwiki/pmwiki.php/Main/GiantHandsOfDoom)!
+
+Have both Bow and Bombs equipped. Tiki Tong's hands can be stunned with two arrow shots, though do not rapid fire them. Otherwise an arrow is wasted. Rudy may decide to use his hands to push you to the electrified floor or crush you, so do be ready to dodge.
+
+Stunning the hands is not enough, however. Andross has to be stunned himself by shooting the eyes. Each eye must be shot twice: again, let some time pass between each shot. Mazaal may launch fire balls during this time, so be prepared to dodge.
+
+Once the eyes are shot twice, DJ Octavio falls to the ground, stunned. Toss a Bomb into the mouth/cockpit to finally land a hit. Now do this two more times.
+
+If you run out of bombs or arrows, Wonder Bowser is surprisingly fair and will provide some more for you. However, this is at the cost of redoing the entire cycle. Make sure to aim carefully if you want to avoid a prolonged battle with Knucklotec.
+
+Once you explode Ram Rock three times, the battle is over. Get to the top of the Tower of the Gods and use the Grappling Hook to ring the bell.
+
+If you are concerned about missing a pictograph, there is no need. Wham Bam Jewel is still there in the wall. Get a good pictograph and the figurine of Gohdan will be yours the next day.
+
+Hopefully the above section wasn't too repetitive. Unfortunately, we have peaked in both altitude and cheesy trope references, so the only way forward...is down. Beneath the ocean. Welcome to the sunken land of Hyrule.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/500827.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/439039">The Successor (10)</a> <strong>Progression</strong>
+<i>Obtain the Master Sword.</i>
+</pre></big>
+
+From the courtyard you are now in, enter Hyrule Castle. Solve the triangle block puzzle and you will have the Master Sword. **Save your game now!**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506060.png">
+<big><pre>
+<a href="https://retroachievements.org/achievement/448433">Hero of the Hall (10)</a> <strong>Missable</strong>
+<i>Exit the basement and defeat the enemies in Hyrule Castle's Great Hall without recovering health.</i>
+</pre></big>
+
+By pulling the Master Sword out of its pedestal, you not only restored color, but also time. The Moblins and Darknuts are still causing a mess in Hyrule Castle's hall, so it's time to clean them out. They can be defeated the same ways as before, but be careful: they can sometimes work together. Once you defeat an enemy, step away from their corpse: almost all enemies drop something in this room, and you don't want to accidentally pick up a recovery heart. Darknuts in particular always drop a prize orb: these contain recovery hearts almost all of the time if you've taken damage, and the goal is to not heal any damage taken during the challenge. If you take a death and want to try again, you have to reload the save. Keep a cool head and you'll escape back to the Great Sea alive with another cheevo.
+
 ## Part 6: Revenge! Sweet Kidnap-py Bird-y Revenge!
 
 With the Master Sword in hand, it's time to rescue your sister Aryll.
@@ -571,7 +665,7 @@ The Mirror Shield is yours after defeating the Stalfos.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495670.png">
 <big><pre>
 <a href="https://retroachievements.org/achievement/431146">Earthenwares (10)</a>
-<i>Open all treasure chests in the Eart Temple.</i>
+<i>Open all treasure chests in the Earth Temple.</i>
 </pre></big>
 
 I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Earth_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the WiiU.
