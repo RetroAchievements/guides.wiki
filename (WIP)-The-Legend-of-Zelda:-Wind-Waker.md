@@ -58,12 +58,12 @@ The playthrough below will focus on the minimum path required to finish the game
 
 Get through the intro cutscene, and save right away. There are some missables right off the bat, and you don't want to deal with the three-four minutes of waiting.
 
-![](https://media.retroachievements.org/Badge/482087.png) [Granny's Stash (2)](https://retroachievements.org/achievement/399843)
+![](https://media.retroachievements.org/Badge/482087.png) [Granny's Stash (2)](https://retroachievements.org/achievement/399843) 
 _Find Grandma's hidden treasure._
 
 You have to head to your house at the start, so go earn some money while you're at it. Crawl underneath the house through the opening, and you'll find the chest with some quick rupees.
 
-![](https://media.retroachievements.org/Badge/500801.png) [Birthday Fine (1)](https://retroachievements.org/achievement/402392)
+![](https://media.retroachievements.org/Badge/500801.png) [Birthday Fine (1)](https://retroachievements.org/achievement/402392) 
 _Destroy the pot Sue-Belle's carrying and pay the full fine._
 
 Upon leaving your house, you'll see Sue-Belle carrying a pot on her head. Use the other nearby pots and rocks and destroy the pot. Talk to Sue-Belle afterwards. If you earned Granny's Stash from earlier (or picked up 10 rupees from other means), you'll have enough for the fine.
@@ -82,7 +82,7 @@ _Rescue Tetra from the 2 Bokoblins without using your sword and without leaving 
 
 Continue the story until you enter the woods above Outset. Put your sword away until two Bokoblins fall down. If your sword is still out when they fall and the cheevo icon is still active, get far away from the Bokoblins without leaving the area and put it away to be safe. The best thing to do is bait the Bokoblins into attacking you, and watch as Friendly Fire is turned on for you. If you are lucky, the two will somehow attack each other to finish themselves off. If you are not so lucky, there should be some rocks you can throw for the final hit.
 
-![](https://media.retroachievements.org/Badge/500800.png) [Ready for Hunting (3)](https://retroachievements.org/achievement/402931)
+![](https://media.retroachievements.org/Badge/500800.png) [Ready for Hunting (3)](https://retroachievements.org/achievement/402931) 
 _Obtain the Bait Bag._
 
 Right in the water by Outset's docks is Beedle's Shop Ship. Beedle appears in a few different islands, but this is your first (and best) opportunity to get the Bait Bag. It only costs 20 rupees, which shouldn't be an issue at this stage.
@@ -132,14 +132,14 @@ _Complete Tingle's first Tingle Tuner quest and collect a red rupee as reward._
 
 With the Tingle Tuner, you can use the Controller 2 port with a Game Boy Advance and gain special abilities. Of course, Tingle sometimes likes to play games with you, so you may as well go along with it. You'll learn more about what the Tingle Tuner can do, and eventually gain 20 rupees out of the deal.
 
-![](https://media.retroachievements.org/Badge/500806.png) [Apprentice Pictographer (5)](https://retroachievements.org/achievement/402396)
+![](https://media.retroachievements.org/Badge/500806.png) [Apprentice Pictographer (5)](https://retroachievements.org/achievement/402396) 
 _Complete Lenzo's pictograph sidequest._
 
 With the Picto Box, you can visit Lenzo's shop and start the journey to become an apprentice. You have three pictures to take: one of Garrickson putting mail in the post box, one of Gossack being startled in the Cafe Bar, and one of Anton and Linda glancing at each other. Do so and you'll get a Joy Pendant.
 
 Note that if you are on the WiiU version, you will get the Deluxe Picto Box immediately instead of a Joy Pendant.
 
-![](https://media.retroachievements.org/Badge/497248.png) [Stirred Up the Hive (5)](https://retroachievements.org/achievement/402396)
+![](https://media.retroachievements.org/Badge/497248.png) [Stirred Up the Hive (5)](https://retroachievements.org/achievement/402396) 
 _Beat the Killer Bees in a game of hide-and-seek._
 
 The Killer Bees are a group of four rambunctious kids that like to cause mischief. Of course, they will respect those who are better at them at games. Talk to them, then talk to Mrs. Marie inside the school, and finally talk back to the Killer Bees. They'll start a Hide & Seek competition. They always go to the same locations.
@@ -151,7 +151,7 @@ The Killer Bees are a group of four rambunctious kids that like to cause mischie
 
 Spook the kids, then catch all of them. You'll get a Piece of Heart for the trouble. You actually have to do this quest eventually because of some interactions with Mrs. Marie, so you may as well accept it.
 
-![](https://media.retroachievements.org/Badge/497248.png) [Teacher of the Year (3)](https://retroachievements.org/achievement/402396)
+![](https://media.retroachievements.org/Badge/497248.png) [Teacher of the Year (3)](https://retroachievements.org/achievement/402396) 
 _Give Mrs. Marie a birthday present._
 
 After completing the Hide and Seek game, talk to Mrs. Marie. She'll be so excited that she gives you 50 rupees.
@@ -187,7 +187,7 @@ _Obtain the Grappling Hook._
 
 Weave through more of the caverns and you'll be outside once again. Climb up the collapsing walkway to locate Melia...trapped by the local enemies. Take them out (along with the special guest Moblin) and she'll give you the Grappling Hook she used to get up here.
 
-![](https://media.retroachievements.org/Badge/500811.png) [Dragon's Hoard (5)](https://retroachievements.org/achievement/430465)
+![](https://media.retroachievements.org/Badge/500811.png) [Dragon's Hoard (5)](https://retroachievements.org/achievement/430465) 
 _Open all treasure chests in Dragon Roost Cavern._
 
 I will advise looking at [the list of Dragon Roost Cavern Checks](https://twwrando.com/index.php/Dragon_Roost_Cavern#Checks) for this one, courtesy of [blipblo](https://retroachievements.org/user/blipblo).
@@ -223,31 +223,31 @@ At this point, the Koroks and the Deku Tree inform you that Makar is missing, an
 
 With Firefly in Bottle, hop into the Boko Bulb and make your way up. Keep the Grappling Hook equipped for it's needed to jump into a far Boko Bulb. With enough patience, you'll make it to the top where the Deku Leaf is available. You'll also gain the ability to use magic power at the same time as a bonus.
 
-![](https://media.retroachievements.org/Badge/500819.png) [Scalper's Beware (3)](https://retroachievements.org/achievement/399847)
+![](https://media.retroachievements.org/Badge/500819.png) [Scalper's Beware (3)](https://retroachievements.org/achievement/399847) 
 _Gain access to the Nintendo Gallery._
 
 It's time to immediately put that Deku Leaf to use. Glide towards the visible Boko Bulb and take the highest exit to the outside. You should see an island in the northern direction with a circular hatch/door thing. Play the Wind's Requiem and have the wind blow north, then glide on over with the Deku Leaf. The man on this island, Manny, wants you to hit a switch on top of Forest Haven. Now use a Hyoi Pear and you'll control a Seagull for a time. Guide the Seagull to the switch and this cheevo should be yours.
 
-![](https://media.retroachievements.org/Badge/500836.png) [From Dusk 'til Dawn (3)](https://retroachievements.org/achievement/439047)
+![](https://media.retroachievements.org/Badge/500836.png) [From Dusk 'til Dawn (3)](https://retroachievements.org/achievement/439047) 
 _Learn the Song of Passing._
 
 Now is the time for the first major backtracking segment. Sail back to Windfall Island. You can only sail on regions you have reached already: the King of Red Lions will prevent exploring additional areas at this time.
 
 Upon landing, make your way to the lone grave where you'll find Tott trying to dance and gain a sense of rhythm. Bring out the Wind Waker and he'll show you the dance he's trying to perform. Follow the movements and you'll learn the song.
 
-![](https://media.retroachievements.org/Badge/497259.png) [Head of the Class (5)](https://retroachievements.org/achievement/430452)
+![](https://media.retroachievements.org/Badge/497259.png) [Head of the Class (5)](https://retroachievements.org/achievement/430452) 
 _Receive a permanent discount on the Tingle Balloon and Tingle Shield._
 
 Head to the square on Windfall with the Tingle Tuner turned on. Simply get onto the canopy above the School of Joy. If this seems tricky, try searching for a ladder to the left of the school and go from there.
 
-![](https://media.retroachievements.org/Badge/495667.png) [Let There Be Light (5)](https://retroachievements.org/achievement/439047)
+![](https://media.retroachievements.org/Badge/495667.png) [Let There Be Light (5)](https://retroachievements.org/achievement/439047) 
 _Obtain the Deluxe Picto Box._
 
 You can also visit Lenzo's Shop with the bottled Firefly at this time. Bring it to him and you'll gain the Deluxe Picto Box.
 
 Doing the same thing in the WiiU version will instead give you a Joy Pendant, though the game will at least acknowledge how things have changed.
 
-![](https://media.retroachievements.org/Badge/490211.png) [That's Cute (3)](https://retroachievements.org/achievement/431158)
+![](https://media.retroachievements.org/Badge/490211.png) [That's Cute (3)](https://retroachievements.org/achievement/431158) 
 _Obtain a figurine in the Nintendo Gallery._
 
 You have to head back to Forest Haven, so why not stop at Dragon Roost Island for a bit? You are allowed to take three pictographs (12 on the WiiU version), so may as well fill in the slots while we have space.
@@ -267,7 +267,7 @@ You'll only find one small key in this dungeon. Use it to gain access to the min
 
 Upon defeating Mothula, the Boomerang is now yours.
 
-![](https://media.retroachievements.org/Badge/490208.png) [Bountiful Forest (10)](https://retroachievements.org/achievement/423363)
+![](https://media.retroachievements.org/Badge/490208.png) [Bountiful Forest (10)](https://retroachievements.org/achievement/423363) 
 _Open all treasure chests in the Forbidden Woods._
 
 I will advise looking at [the list of Forbidden Woods Checks](https://twwrando.com/index.php/Forbidden_Woods#Checks) for this one. Utilize Tingle Bombs for the one chest, or come back here with regular bombs if you are on the WiiU.
@@ -309,10 +309,10 @@ Take your bombs to Outset, and sail around until you find a stone wall. You're u
 
 You can skip to the next part now if you wish, but this part feels empty. We need more distractions, more rewards...ah, here we go!
 
-![](https://media.retroachievements.org/Badge/497258.png) [Lethal Ledgework (5)](https://retroachievements.org/achievement/430454)
+![](https://media.retroachievements.org/Badge/497258.png) [Lethal Ledgework (5)](https://retroachievements.org/achievement/430454) 
 _Get some help from Tingle to find an explosive surprise on Outset Island._
 
-![](https://media.retroachievements.org/Badge/497254.png) [Second Hand Junk (5)](https://retroachievements.org/achievement/430453)
+![](https://media.retroachievements.org/Badge/497254.png) [Second Hand Junk (5)](https://retroachievements.org/achievement/430453) 
 _Obtain the Hand-Me-Down Tuner._
 
 Activate the Tingle Tuner and land on Outset Island proper. Both Tingle and Knuckle will offer mini quests for cheevos, so just listen to their prompts and good luck.
@@ -361,7 +361,7 @@ It's not clear which parry attack is chosen when you use it, but as long as you 
 
 No matter how you defeat the Darknut, the Bow is your reward.
 
-![](https://media.retroachievements.org/Badge/490209.png) [Treasure of the Gods (10)](https://retroachievements.org/achievement/430464)
+![](https://media.retroachievements.org/Badge/490209.png) [Treasure of the Gods (10)](https://retroachievements.org/achievement/430464) 
 _Open all treasure chests in the Tower of the Gods._
 
 I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Tower_of_the_Gods_(dungeon)#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the WiiU.
@@ -424,7 +424,7 @@ You will immediately be thrust into a mid-boss battle with Phantom Ganon upon st
 
 Upon your victory, the Skull Hammer is yours for the taking.
 
-![](https://media.retroachievements.org/Badge/500830.png) [Left-Over Magic Broth (5)](https://retroachievements.org/achievement/439041)
+![](https://media.retroachievements.org/Badge/500830.png) [Left-Over Magic Broth (5)](https://retroachievements.org/achievement/439041) 
 _Receive a permanent discount on Tingle's Tings._
 
 Turn on the Tingle Tuner. One of the rooms is actually a kitchen of sorts, complete with a big pot of stew or something. Simply land in the stew.
@@ -456,7 +456,7 @@ Both you and Tetra are now in Hyrule. The cheevo is easy to earn: return to the 
 
 The good news: Zelda is safe. The bad news: the Master Sword is not as powerful as it could be, so it's time to fix that.
 
-![](https://media.retroachievements.org/Badge/500835.png) [Warmest Regards (1)](https://retroachievements.org/achievement/439046)
+![](https://media.retroachievements.org/Badge/500835.png) [Warmest Regards (1)](https://retroachievements.org/achievement/439046) 
 _Receive a letter from Aryll._
 
 This letter will be waiting for you at the nearest post box. There's no reason to not read the letter, so go ahead and earn the free point.
@@ -505,7 +505,7 @@ If you use the hammer throughout this fight, the skull hopping phase will be ann
 
 The Mirror Shield is yours after defeating the Stalfos.
 
-![](https://media.retroachievements.org/Badge/495670.png) [Earthenwares (10)](https://retroachievements.org/achievement/431146)
+![](https://media.retroachievements.org/Badge/495670.png) [Earthenwares (10)](https://retroachievements.org/achievement/431146) 
 _Open all treasure chests in the Earth Temple._
 
 I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Earth_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the WiiU.
@@ -562,12 +562,12 @@ Equip the Iron Boots immediately upon entering the room, and also have Arrows of
 
 If there are any additional monsters remaining, defeat them and then you will gain the Hookshot as a reward.
 
-![](https://media.retroachievements.org/Badge/500858.png) [Gifts from the Wind (10)](https://retroachievements.org/achievement/444193)
+![](https://media.retroachievements.org/Badge/500858.png) [Gifts from the Wind (10)](https://retroachievements.org/achievement/444193) 
 _Open all treasure chests in the Wind Temple._
 
 I will advise looking at [the list of Wind Temple Checks](https://twwrando.com/index.php/Wind_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the WiiU.
 
-![](https://media.retroachievements.org/Badge/490205.png) [Ignoramus Idolatry (10)](https://retroachievements.org/achievement/431156)
+![](https://media.retroachievements.org/Badge/490205.png) [Ignoramus Idolatry (10)](https://retroachievements.org/achievement/431156) 
 _Obtain all Tingle statues._
 
 This will fire upon picking up the 5th Tingle Statue, assuming all of the others have been collected at this point.
@@ -683,55 +683,55 @@ At this point, you can rest your fingers. You may have to accept a few more cuts
 
 The next section of the guide will focus on each individual island. Altogether, the following cheevos can be earned regardless of which island you focus on.
 
-![](https://media.retroachievements.org/Badge/500852.png) [Boukalophile (10)](https://retroachievements.org/achievement/444189)
+![](https://media.retroachievements.org/Badge/500852.png) [Boukalophile (10)](https://retroachievements.org/achievement/444189) 
 _Collect all 4 bottles._
 
 Each Bottle's location will be mentioned on the specific island.
 
-![](https://media.retroachievements.org/Badge/496583.png) [You Can't Teach Heart (10)](https://retroachievements.org/achievement/431157)
+![](https://media.retroachievements.org/Badge/496583.png) [You Can't Teach Heart (10)](https://retroachievements.org/achievement/431157) 
 _Have 20 Heart Containers._
 
 If you're going for the three heart run at first, remember that each boss's Heart Container will be back where the boss was fought. The exception is Forsaken Fortress: you will find that Heart Container where you fought Phantom Ganon instead.
 
-![](https://media.retroachievements.org/Badge/496584.png) [Cartophile (10)](https://retroachievements.org/achievement/431155)
+![](https://media.retroachievements.org/Badge/496584.png) [Cartophile (10)](https://retroachievements.org/achievement/431155) 
 _Obtain all special charts._
 
 There are 12 charts marked as special for this purpose. These are _not_ the Triforce charts.
 
-![](https://media.retroachievements.org/Badge/500817.png) [Rookie Cartographer (5)](https://retroachievements.org/achievement/439029)
+![](https://media.retroachievements.org/Badge/500817.png) [Rookie Cartographer (5)](https://retroachievements.org/achievement/439029) 
 _Map 50% of the islands on your Sea Chart._
 
-![](https://media.retroachievements.org/Badge/496593.png) [Master Cartographer (10)](https://retroachievements.org/achievement/423382)
+![](https://media.retroachievements.org/Badge/496593.png) [Master Cartographer (10)](https://retroachievements.org/achievement/423382) 
 _Map the entire Great Sea._
 
 Both of the above cheevos work the same way: use All-Purpose Bait and gain knowledge of the islands from the Fishmen.
 
-![](https://media.retroachievements.org/Badge/505401.png) [Treasure Hunter (5)](https://retroachievements.org/achievement/445513)
+![](https://media.retroachievements.org/Badge/505401.png) [Treasure Hunter (5)](https://retroachievements.org/achievement/445513) 
 _Collect 20 Treasure Charts._
 
-![](https://media.retroachievements.org/Badge/505461.png) [Legendary Atlas (10)](https://retroachievements.org/achievement/445530)
+![](https://media.retroachievements.org/Badge/505461.png) [Legendary Atlas (10)](https://retroachievements.org/achievement/445530) 
 _Collect all Treasure Charts._
 
 Collect all of the Treasure Charts that require opening them to view a treasure spot and dig with the Grapple Claw. You do not have to dig up every treasure. The Triforce Charts do not count for these.
 
 The GameCube version has 41 Treasure Charts, whereas the WiiU version has 46 Treasure Charts.
 
-![](https://media.retroachievements.org/Badge/496590.png) [High Seas Heist (10)](https://retroachievements.org/achievement/431149)
+![](https://media.retroachievements.org/Badge/496590.png) [High Seas Heist (10)](https://retroachievements.org/achievement/431149) 
 _Open all treasure chests on sea platforms._
 
 Every square with at least one sea platform has at least one treasure chest. Some will have multiple.
 
-![](https://media.retroachievements.org/Badge/500832.png) [Pirate Wannabe (5)](https://retroachievements.org/achievement/439043)
+![](https://media.retroachievements.org/Badge/500832.png) [Pirate Wannabe (5)](https://retroachievements.org/achievement/439043) 
 _Open all treasure chests on sea platforms._
 
 Each Submarine will be covered in the Atlas below.
 
-![](https://media.retroachievements.org/Badge/500813.png) [Spelunker (10)](https://retroachievements.org/achievement/439028)
+![](https://media.retroachievements.org/Badge/500813.png) [Spelunker (10)](https://retroachievements.org/achievement/439028) 
 _Open the optional treasure chests in all secret caves._
 
 The term secret cave and grotto will be used interchangeably throughout this guide. Each cave will be covered below. Remember that Pawprint has two caves.
 
-![](https://media.retroachievements.org/Badge/500814.png) [Krakenslayer (10)](https://retroachievements.org/achievement/444183)
+![](https://media.retroachievements.org/Badge/500814.png) [Krakenslayer (10)](https://retroachievements.org/achievement/444183) 
 _Defeat all 6 Big Octos._
 
 <big><pre>
@@ -740,17 +740,17 @@ _Defeat all 6 Big Octos._
 
 You will need a Boomerang at minimum to defeat each one, though you may prefer to wait until you get Bombs or the Bow and Arrow. No matter your selection, each individual Big Octo will be covered at their island.
 
-![](https://media.retroachievements.org/Badge/497250.png) [VIP Customer (5)](https://retroachievements.org/achievement/439043)
+![](https://media.retroachievements.org/Badge/497250.png) [VIP Customer (5)](https://retroachievements.org/achievement/439043) 
 _Earn a Silver Membership from Beedle's Shop Ship._
 
-![](https://media.retroachievements.org/Badge/500857.png) [Indulgent Shopper (10)](https://retroachievements.org/achievement/439043)
+![](https://media.retroachievements.org/Badge/500857.png) [Indulgent Shopper (10)](https://retroachievements.org/achievement/439043) 
 _Earn a Gold Membership from Beedle's Shop Ship._
 
 Use any of Beedle's Shop Ship locations (except for Rock Spire Island) and purchase as many random things as you can. Use what you've got when you get full.
 
 At this time, using the rewards Beedle gives you is not a requirement for an achievement.
 
-![](https://media.retroachievements.org/Badge/500867.png) [A Tree a Day Keeps the Oceans at Bay (10)](https://retroachievements.org/achievement/444186)
+![](https://media.retroachievements.org/Badge/500867.png) [A Tree a Day Keeps the Oceans at Bay (10)](https://retroachievements.org/achievement/444186) 
 _Cure all 8 withered tree sprouts within 20 minutes._
 
 This one starts at Forest Haven, but you will end up visiting 8 distinct islands as you go. Each tree is mentioned on their specific island. The reward will be granted if all 8 are watered before the silent timer expires and the Forest Water is no longer sparkly.
@@ -796,7 +796,7 @@ Note that the majority of the descriptions found assume the GameCube version. Th
 
 ### Cheevos
 
-![](https://media.retroachievements.org/Badge/497249.png) [Silver Status (5)](https://retroachievements.org/achievement/439032)
+![](https://media.retroachievements.org/Badge/497249.png) [Silver Status (5)](https://retroachievements.org/achievement/439032) 
 _Obtain the first wallet upgrade._
 
 Simply visit the island and enter the grotto. There should be no obstacles on this one.
@@ -886,7 +886,7 @@ All of the relevant checks are on the Child Isle, which means you cannot use the
 
 ### Cheevos
 
-![](https://media.retroachievements.org/Badge/497249.png) [You Sank My Battlesquid (10)](https://retroachievements.org/achievement/423364)
+![](https://media.retroachievements.org/Badge/497249.png) [You Sank My Battlesquid (10)](https://retroachievements.org/achievement/423364) 
 _Win all 3 special prizes from the Squid-Hunt Battleship minigame._
 
 Roughly across from the School of Joy is Salvatore's Sinking Ships home. You have 24 shots on an 8 by 8 board to defeat three squids. One squid has a length of 2, one 3, and one 4. Each one is aligned horizontally or vertically. Hope RNG is in your favor.
@@ -897,29 +897,29 @@ Roughly across from the School of Joy is Salvatore's Sinking Ships home. You hav
 |Treasure Chart 7|Win for the second time.|
 |Treasure Chart 23|Win while firing 19 shots or less.|
 
-![](https://media.retroachievements.org/Badge/500862.png) [The Face of a Champion (5)](https://retroachievements.org/achievement/444202)
+![](https://media.retroachievements.org/Badge/500862.png) [The Face of a Champion (5)](https://retroachievements.org/achievement/444202) 
 _Obtain the Hero's Charm._
 
 This cheevo's activation is specific to the GameCube version. Simply turn in a total of 41 Joy Pendants to Mrs. Marie and she'll give you this charm.
 
 If you attempt to do this on the WiiU version, you will instead receive Treasure Chart 45. Following this chart will eventually give you 200 additional rupees.
 
-![](https://media.retroachievements.org/Badge/482090.png) [Impervious (5)](https://retroachievements.org/achievement/423387)
+![](https://media.retroachievements.org/Badge/482090.png) [Impervious (5)](https://retroachievements.org/achievement/423387) 
 _Obtain the Magic Armor._
 
 Purchase a town flower from Zunari. Using that flower, start trading with the Wandering Merchants (aka the Gorons) to gain additional merchandise. Once you get a few new materials through this trading sequence (ideally the Exotic Flower), speak to Zunari to receive the Magic Armor.
 
-![](https://media.retroachievements.org/Badge/495673.png) [Everybody's Got a Hungry Heart (5)](https://retroachievements.org/achievement/431150)
+![](https://media.retroachievements.org/Badge/495673.png) [Everybody's Got a Hungry Heart (5)](https://retroachievements.org/achievement/431150) 
 _Receive a reward for facilitating a voracious marriage proposal._
 
 Ensure the Helmaroc King is defeated first. Speak to Maggie, who is now fancily dressed and near the windows in the fancy house, above the Auction Floor. She misses a Moblin named Moe, and wants to send a letter to him. Receive the letter, and deposit it in a Post Box. Let time pass, and return to Maggie's location to witness an altercation between Ilari the Rito and Maggie's Father, who is [violating the Obstruction of Mail Statute](https://www.usestable.com/blog/what-you-need-to-know-about-federal-laws-on-mail-delivery). Ilari goes to cool off in the Cafe Bar, so speak to him there and retrieve the letter yourself. Deliver the letter to Maggie yourself, get confused by what is written, and accept the Piece of Heart.
 
-![](https://media.retroachievements.org/Badge/506524.png) [The Rich Get Richer (5)](https://retroachievements.org/achievement/431154)
+![](https://media.retroachievements.org/Badge/506524.png) [The Rich Get Richer (5)](https://retroachievements.org/achievement/431154) 
 _Receive a reward in exchange for Skull Necklaces._
 
 Ensure the Helmaroc King is defeated first. Speak to Maggie's Father, who is now fancily dressed and near the door in the fancy house, above the Auction Floor. While he may not approve of anyone dating his daughter (Moblins especially so), he's more than willing to make money through the necklaces they often carry. Give 20 Skull Necklaces to Maggie's Father and you'll receive Treasure Chart 2 in exchange.
 
-![](https://media.retroachievements.org/Badge/497251.png) [There's Always a Lighthouse. There's Always a Man. (5)](https://retroachievements.org/achievement/430051)
+![](https://media.retroachievements.org/Badge/497251.png) [There's Always a Lighthouse. There's Always a Man. (5)](https://retroachievements.org/achievement/430051) 
 _Restore function to Windfall Island's lighthouse and receive a reward from a grateful townsman._
 
 It is recommended to perform this quest at night. Land on Windfall and set the wind direction to North. Take the path behind Salvatore's Sinking Ships game and you'll find a ladder. Get to the top and hit the switch: if the wind direction is set correctly, the windmill will start to move.
@@ -947,7 +947,7 @@ Bid smart, and the Treasure Chart is yours.
 |Piece of Heart|80 Rupees|
 |Swift Sail (WiiU)|100 Rupees|
 
-![](https://media.retroachievements.org/Badge/500868.png) [Invisible, But Not Intangible (5)](https://retroachievements.org/achievement/444196)
+![](https://media.retroachievements.org/Badge/500868.png) [Invisible, But Not Intangible (5)](https://retroachievements.org/achievement/444196) 
 _Bring Anton and Linda together._
 
 Once you have the Deluxe Picto Box, speak to Linda (orange dress) and Anton (striped shirt). Both express secret desires to date the other. Linda will request you get a good photo of her, so oblige. Show the photo to Anton, and let time pass. They may start to say they will see each other in the Cafe Bar. If, after passing time, you don't see Linda by the wooden stairs in the square, go to the Cafe Bar and the two of them should be there. Speak to them to receive a Piece of Heart.
@@ -987,17 +987,17 @@ This is missable because each Blue ChuChu Jelly can only be encountered once, an
 
 ### Cheevos
 
-![](https://media.retroachievements.org/Badge/500808.png) [Part-Time Clerk (5)](https://retroachievements.org/achievement/439025)
+![](https://media.retroachievements.org/Badge/500808.png) [Part-Time Clerk (5)](https://retroachievements.org/achievement/439025) 
 _Complete the first letter-sorting sidequest._
 
-![](https://media.retroachievements.org/Badge/500851.png) [A Mother's Thanks (1)](https://retroachievements.org/achievement/444185)
+![](https://media.retroachievements.org/Badge/500851.png) [A Mother's Thanks (1)](https://retroachievements.org/achievement/444185) 
 _Receive a letter from the mother of Baito, the part-time mail sorter on Dragon Roost Island._
 
 Sort 15 letters in the Post Office in 30 seconds for the first cheevo. Then sort 20 letters. Finally, sort 25 letters.
 
 At this point, leave the area and return. Baito wants to see a 25 letter sort. Do so, and mail the letter he asks you to. You'll get a letter in the mail box an in-game day or so later with your reward.
 
-![](https://media.retroachievements.org/Badge/506522.png) [Birds of a Feather (5)](https://retroachievements.org/achievement/431148)
+![](https://media.retroachievements.org/Badge/506522.png) [Birds of a Feather (5)](https://retroachievements.org/achievement/431148) 
 _Receive a reward in the mail for helping a Rito collect Golden Feathers._
 
 One of the Rito guards, Hoskit, wants 20 golden feathers to give to his girlfriend. Provide the feathers, and his girlfriend will mail you the Piece of Heart later.
@@ -1014,7 +1014,7 @@ One of the Rito guards, Hoskit, wants 20 golden feathers to give to his girlfrie
 
 ### Cheevos
 
-![](https://media.retroachievements.org/Badge/500831.png) [Controlled Flight Into Water (5)](https://retroachievements.org/achievement/430459)
+![](https://media.retroachievements.org/Badge/500831.png) [Controlled Flight Into Water (5)](https://retroachievements.org/achievement/430459) 
 _Set a new record at the Flight Control Platform._
 
 You need a full magic meter for this challenge. Pay the entry fee, adjust the wind, and glide with the Deku Leaf. Make sure to catch one or two cyclones to gain an altitude boost, but keep moving forward.
@@ -1030,7 +1030,7 @@ You need a full magic meter for this challenge. Pay the entry fee, adjust the wi
 
 ### Cheevos
 
-![](https://media.retroachievements.org/Badge/500831.png) [Adept Archery (3)](https://retroachievements.org/achievement/439042)
+![](https://media.retroachievements.org/Badge/500831.png) [Adept Archery (3)](https://retroachievements.org/achievement/439042) 
 _Be able to carry 60 arrows._
 
 Use the Skull Hammer to access this Great Fairy.
@@ -1079,7 +1079,7 @@ Use the Skull Hammer to access this Great Fairy.
 
 ### Cheevos
 
-![](https://media.retroachievements.org/Badge/495682.png) [Kaboom (5)](https://retroachievements.org/achievement/423384)
+![](https://media.retroachievements.org/Badge/495682.png) [Kaboom (5)](https://retroachievements.org/achievement/423384) 
 _Be able to carry 60 bombs._
 
 Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a pinch.
@@ -1125,7 +1125,7 @@ Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a 
 
 ### Cheevos
 
-![](https://media.retroachievements.org/Badge/495672.png) [Used Shop Guru Statue Dealer (10)](https://retroachievements.org/achievement/430462)
+![](https://media.retroachievements.org/Badge/495672.png) [Used Shop Guru Statue Dealer (10)](https://retroachievements.org/achievement/430462) 
 _Be rewarded by a traveling merchant for trading him a valuable item._
 
 Do enough trades with the Goron merchants until you have your hands on the Shop Guru Statue. Bring it to the Goron Trader here and you will receive the Piece of Heart.
@@ -1182,7 +1182,7 @@ Do enough trades with the Goron merchants until you have your hands on the Shop 
 
 ### Cheevos
 
-![](https://media.retroachievements.org/Badge/495675.png) [Full Quiver (5)](https://retroachievements.org/achievement/423385)
+![](https://media.retroachievements.org/Badge/495675.png) [Full Quiver (5)](https://retroachievements.org/achievement/423385) 
 _Be able to carry 99 arrows._
 
 Use the Skull Hammer to access this Great Fairy.
@@ -1238,13 +1238,13 @@ Use the Skull Hammer to access this Great Fairy.
 
 ### Cheevos
 
-![](https://media.retroachievements.org/Badge/490207.png) [Sliding Novice (3)](https://retroachievements.org/achievement/430455)
+![](https://media.retroachievements.org/Badge/490207.png) [Sliding Novice (3)](https://retroachievements.org/achievement/430455) 
 _Complete a slide puzzle in the cabana._
 
-![](https://media.retroachievements.org/Badge/500864.png) [Sliding Adept (5)](https://retroachievements.org/achievement/444200)
+![](https://media.retroachievements.org/Badge/500864.png) [Sliding Adept (5)](https://retroachievements.org/achievement/444200) 
 _Complete 8 slide puzzles in the cabana._
 
-![](https://media.retroachievements.org/Badge/490206.png) [Sliding Master (10)](https://retroachievements.org/achievement/430458)
+![](https://media.retroachievements.org/Badge/490206.png) [Sliding Master (10)](https://retroachievements.org/achievement/430458) 
 _Complete all 16 slide puzzles in the cabana._
 
 Enter the Cabana once you have the Deed from Mrs. Marie. Look at the completed picture to your left, then look to the jumbled up picture to your right. Welcome to the [sliding puzzle](https://en.wikipedia.org/wiki/Sliding_puzzle). There are many strategies available, but it is best for you to discover what works best. Note that the top right piece always seems to be missing when doing these.
@@ -1325,7 +1325,7 @@ For those doing this during their three heart run, watch out for jump attacks. T
 
 ### Cheevos
 
-![](https://media.retroachievements.org/Badge/500823.png) [Gunboat Diplomacy (10)](https://retroachievements.org/achievement/439035)
+![](https://media.retroachievements.org/Badge/500823.png) [Gunboat Diplomacy (10)](https://retroachievements.org/achievement/439035) 
 _Be able to carry 99 bombs._
 
 Use bombs to access this Great Fairy. If you are out of bombs, Fire Arrows work in a pinch.
@@ -1351,7 +1351,7 @@ Use bombs to access this Great Fairy. If you are out of bombs, Fire Arrows work 
 
 ### Cheevos
 
-![](https://media.retroachievements.org/Badge/506608.png) [Seeds of Nightshade (3)](https://retroachievements.org/achievement/439048)
+![](https://media.retroachievements.org/Badge/506608.png) [Seeds of Nightshade (3)](https://retroachievements.org/achievement/439048) 
 _Get a bottle of Blue Potion after trading in Boko Baba Seeds._
 
 Defeat each Boko Baba (the carnivorous plant thing that leaves a flower to jump out from) and collect the seeds they drop. Bring 15-20 of them to Hollo and you'll get a bottle of Blue Potion as a reward. Make sure to have an empty bottle before doing so.
@@ -1393,42 +1393,42 @@ Defeat each Boko Baba (the carnivorous plant thing that leaves a flower to jump 
 
 ### Cheevos
 
-![](https://media.retroachievements.org/Badge/497252.png) [Soup is a Hug in a Bottle (5)](https://retroachievements.org/achievement/430054)
+![](https://media.retroachievements.org/Badge/497252.png) [Soup is a Hug in a Bottle (5)](https://retroachievements.org/achievement/430054) 
 _Heal Grandma and receive a brothy boon._
 
 Put a fairy in a bottle. You can utilize any visited fairy fountain, or Mother and Child Isles if you have the Ballad of the Gales. Then visit Grandma. Release the fairy while standing next to Grandma and you'll earn both the soup and a cheevo. Even better, you can get more soup once you run out.
 
-![](https://media.retroachievements.org/Badge/497253.png) [En Garde (5)](https://retroachievements.org/achievement/430057)
+![](https://media.retroachievements.org/Badge/497253.png) [En Garde (5)](https://retroachievements.org/achievement/430057) 
 _Win a Piece of Heart from Orca for your sword proficiency._
 
-![](https://media.retroachievements.org/Badge/500847.png) [First Intention (5)](https://retroachievements.org/achievement/430057)
+![](https://media.retroachievements.org/Badge/500847.png) [First Intention (5)](https://retroachievements.org/achievement/430057) 
 _Score 1,000 hits on Orca during sword training. _
 
 This is a game of patience. Attack when you feel you can, but pay attention to when Orca is about to attack. It may be better to adopt a more defensive play here: blocking instead of parrying could be more successful.
 
 Note that there are technically rewards that can be skipped if you get 500 right away instead of 100 or 300, but they are not covered in achievements at this time.
 
-![](https://media.retroachievements.org/Badge/500848.png) [Like a Record, Baby (3)](https://retroachievements.org/achievement/444198)
+![](https://media.retroachievements.org/Badge/500848.png) [Like a Record, Baby (3)](https://retroachievements.org/achievement/444198) 
 _Learn the Hurricane Spin._
 
 Give Orca 10 Knight Crests. Defeat enough Darknuts and this should be easily obtainable.
 
-![](https://media.retroachievements.org/Badge/495678.png) [Deep Pockets (10)](https://retroachievements.org/achievement/423383)
+![](https://media.retroachievements.org/Badge/495678.png) [Deep Pockets (10)](https://retroachievements.org/achievement/423383) 
 _Obtain the largest wallet._
 
 Return to the Outset Woods with Bombs or the Power Bracelets. Take out the big rock and gain the wallet.
 
-![](https://media.retroachievements.org/Badge/500865.png) [Bait Marks the Spot (3)](https://retroachievements.org/achievement/423383)
+![](https://media.retroachievements.org/Badge/500865.png) [Bait Marks the Spot (3)](https://retroachievements.org/achievement/423383) 
 _Collect the rare treasure that the black pig can dig up on Outset Island._
 
 Return to Outset with the Power Bracelets and some All Purpose Bait. Escort the big pig to the fields on the other side of the island, and use the Bait to entice it to dig for the Piece of Heart.
 
 If you attack or throw this pig willy nilly, it may feel like attacking you. This pig can deal more damage to you per hit than even Ganondorf!
 
-![](https://media.retroachievements.org/Badge/500860.png) [Through Fire and Water (10)](https://retroachievements.org/achievement/444203)
+![](https://media.retroachievements.org/Badge/500860.png) [Through Fire and Water (10)](https://retroachievements.org/achievement/444203) 
 _Complete the Savage Labyrinth._
 
-![](https://media.retroachievements.org/Badge/500861.png) [Lasting Trauma (50)](https://retroachievements.org/achievement/444197)
+![](https://media.retroachievements.org/Badge/500861.png) [Lasting Trauma (50)](https://retroachievements.org/achievement/444197) 
 _Complete the Savage Labyrinth without losing more than a total of 15 hearts and without using magic._
 
 Have both Power Bracelets and Mirror Shield alongside whatever else you feel you need. This is a long gauntlet of floors with minimal rest floors, and even those floors will heal you for 2 or 3 hearts at best in the early going. This is a long process, so consider bringing with you some Soup from Grandma.
@@ -1456,7 +1456,7 @@ If going for the challenge cheevo, good luck. Be very careful when doing spin at
 
 ### Cheevos
 
-![](https://media.retroachievements.org/Badge/496594.png) [Kazam (5)](https://retroachievements.org/achievement/423386)
+![](https://media.retroachievements.org/Badge/496594.png) [Kazam (5)](https://retroachievements.org/achievement/423386) 
 _Obtain the magic power upgrade._
 
 Simply defeat the 4 eyed Big Octo. No need to salvage this reward unlike the others.
@@ -1484,7 +1484,7 @@ Simply defeat the 4 eyed Big Octo. No need to salvage this reward unlike the oth
 
 ### Cheevos
 
-![](https://media.retroachievements.org/Badge/500842.png) [Racing for Rupees (10)](https://retroachievements.org/achievement/439218)
+![](https://media.retroachievements.org/Badge/500842.png) [Racing for Rupees (10)](https://retroachievements.org/achievement/439218) 
 _Complete a perfect boating course run within 1 minute and 45 seconds._
 
 Pay 50 rupees to enter the boating course proper. When the time starts, immediately start sailing. You have to collect every rupee without stopping, hitting the sides of tall barrels, or getting blown up. Even then, it will be tight. Remember that you can jump on barrels to maintain most of your speed, but jumping over is generally better.
@@ -1561,7 +1561,7 @@ Knuckle is also missable in the GameCube version: make sure to get his pictograp
 
 ## Windfall Island Room
 
-![](https://media.retroachievements.org/Badge/497255.png) [Crowded House (10)](https://retroachievements.org/achievement/439222)
+![](https://media.retroachievements.org/Badge/497255.png) [Crowded House (10)](https://retroachievements.org/achievement/439222) 
 _Obtain all Nintendo Gallery figurines in the Windfall Island room._
 
 Both Maggie's Father and Mila's Father have two different figurine variations depending on whether they are taken before or after clearing Forsaken Fortress. Either should do.
@@ -1598,7 +1598,7 @@ Both Maggie's Father and Mila's Father have two different figurine variations de
 
 ## Outset Island Room
 
-![](https://media.retroachievements.org/Badge/500845.png) [Busts from the Beginning (10)](https://retroachievements.org/achievement/439222)
+![](https://media.retroachievements.org/Badge/500845.png) [Busts from the Beginning (10)](https://retroachievements.org/achievement/439222) 
 _Obtain all Nintendo Gallery figurines in the Outset Island room._
 
 |User/Creature|Location|
@@ -1650,7 +1650,7 @@ Any of the non-unique mini-bosses can found in the Savage Labyrinth.
 
 ## Enemies Room
 
-![](https://media.retroachievements.org/Badge/500846.png) [Effigies of My Foes (10)](https://retroachievements.org/achievement/431275)
+![](https://media.retroachievements.org/Badge/500846.png) [Effigies of My Foes (10)](https://retroachievements.org/achievement/431275) 
 _Obtain all Nintendo Gallery figurines in the enemies room._
 
 Most enemies below can also be found in the Savage Labyrinth.
@@ -1709,7 +1709,7 @@ Cyclos goes away once you unlock the Ballad of Gales.
 
 ## Forest Haven Room
 
-![](https://media.retroachievements.org/Badge/500843.png) [Totems of the Forest (10)](https://retroachievements.org/achievement/439220)
+![](https://media.retroachievements.org/Badge/500843.png) [Totems of the Forest (10)](https://retroachievements.org/achievement/439220) 
 _Obtain all Nintendo Gallery figurines in the Forest Haven room._
 
 All of the Koroks initially start in Forest Haven. Once you clear Forbidden Woods, most will move to their new locations. Only the new locations will be mentioned for brevity.
