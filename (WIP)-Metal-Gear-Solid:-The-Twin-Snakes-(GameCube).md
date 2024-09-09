@@ -26,6 +26,7 @@ There are a few control quirks introduced in MGS2 that aren't really explained t
 * When aiming in First-Person, you can lean one direction or the other by holding the triggers. If you hold both at the same time, Snake will stand on his tiptoes. This can come in handy if you're trying to line up a shot from around a corner or over a railing.
 * When pressed up against a wall, you can shimmy to the right or left by holding the triggers instead of using the analog stick. This can be helpful if the camera angle changes and you don't know which direction to hold to move Snake.
 * Snake can flip and hang below some railings when pressed up against them by pressing Y. While hinging, you can move from side to side, press Y to flip back up, or press x to drop down. Hanging can be useful for avoiding guards, rapidly moving to a lower floor, or for accessing new areas. If you hold down L and R while hanging, Snake will do a pull-up. Pull-ups provide no tactical advantage whatsoever, but if you do enough of them, you will upgrade your Grip Level, which will let you hang for longer. In some rooms, you'll be able to drop and catch another ledge. Press X to drop, and at the right moment, press Y while you're falling to catch the ledge. The easiest way to do this is to just mash Y as you're falling. Not only does this let you access new areas, it also counts as 10 pull-ups, letting you rapidly increase your grip strength. There is a great spot to do this in the Metal Gear Rex hangar (and we will be doing it for an achievement), so don't worry too much about grinding out your Grip Rank before then.
+* You can open some lockers by pressing Y next to them. Many lockers will have extra items in them! You can also press Snake into the locker to hide inside. Note that this will disable your radar, so it can be hard to judge if an enemy is going to see you when you exit. You can press L and R to look through the grate at different angles, and Snake's heartbeat will get faster when there are enemies nearby the locker.
 
 If you're not playing with a GameCube controller, the default control scheme might be a bit strange (especially if you're used to MGS2). If you'd like, you can customize your controls in Dolphin to whatever you'd like. Even better, you can save it as a profile so you can switch to it easily when playing TTS and switch back when playing something else! Here are my recommendations to make the controls more similar to MGS2, with heavy inspiration from [this video](https://www.youtube.com/watch?v=0dGHElCQc0c) and NoxYokai/XeroLimitGaming's posts in [the game's forum topic](https://www.youtube.com/watch?v=0dGHElCQc0c):
 * If your controller's analog triggers work with Dolphin, great! If not, you might want to set "L-Analog" and "R-Analog" to L3 and R3 (for example), as this will allow you to quick-switch weapons. 
@@ -55,7 +56,8 @@ If you're not playing with a GameCube controller, the default control scheme mig
 	* Pressing the elevator button multiple times will in fact make it come faster. Just like real life!
 	* You can mash Y while unarmed to make Snake hold his breath. This gives you more time in gas rooms and underwater.
 	* When Snake's health gets low, he'll start bleeding and his health will turn orange. You can stop the bleeding (and recover health, too!) by crouching or going prone and staying still. If you do something like aim a weapon, though, Snake will continue bleeding.
-	* *Don't use turbo during the torture sequence. Ocelot will know.
+	* Ocelot says he'll know if you use turbo during the torture sequence, but reports are mixed as to if it works or not. From what I can gather, there's some threshold of presses per second that causes the game to assume you're using a turbo controller (some speedrunners can mash so fast they set it off, actually!), at which point Ocelot will just electrocute you to death. But some turbo controllers don't seem to mash fast enough to register. I would still tread with caution, especially if you're going for the achievement where you get through 3 torture sessions without saving.
+		* You could maybe combine turbo with speedup to make it easier than mashing without going over the threshold.
 
 # 4) Walkthrough
 
@@ -329,6 +331,8 @@ There are two ways to do this. On the far side of the corridor is a fire extingu
 
 As you enter the Canyon, Snake will receive an optional Codec call. **MAKE SURE** you answer it, as it is required for an achievement. After that, equip the Mine Detector and either avoid the Claymores, or collect them by crawling over them.
 
+There are some soldiers who have Dog Tags in the Canyon, but they don't show up until later in the game, so don't worry about them for now.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484936.png">
 
 <big><pre>
@@ -345,6 +349,364 @@ _Take out both gunners in the M1 Tank using non-lethal means_
 </pre></big>
 
 There are a few ways to take out the tank. You can either chuck grenades or stun grenades into the gunner's seat (Snake will automatically throw them in if you get the angle close enough), or you can try to hit the gunner with rounds from the SOCOM or M9. Chaff grenades will prevent the tank from using its main gun, allowing you to close the distance at the start.
+
+
+---
+|Nuke Building|  1F|
+|--|--|
+| Dog Tags |8/27 |
+|Missables| 0|
+
+The guards on this floor don't have any Dog Tags, even though you can use the M9 to hold them up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485018.png">
+
+<big><pre>
+[Uh-Oh! The Truck Have Started to Move! (5)](https://retroachievements.org/achievement/429696)
+_Use a box to hitch a ride_
+</pre></big>
+
+You can do this now, but you might want to wait until you get Box 2 (available behind a L4 door on B1 of this building) so you don't have to walk all the way back. Simply get into a truck (located at the Heliport, 1F of the Nuke Building, or the Snowfield) and equip a box to be transported to the area it says on the side.
+
+---
+|Nuke Building|  B1|
+|--|--|
+| Dog Tags |10/27 |
+|Missables| 0|
+
+For Dog Tags, there's one guy who starts at the urinal in the bathroom.  After getting both of the Dog Tags, grab the Nikita and head to B2 - there's not much else to do here right now. 
+
+---
+|Nuke Building|  B2|
+|--|--|
+| Dog Tags |10/27 |
+|Missables| 1|
+
+When you first get to B2, make sure you save so you can blow up the electrical panel in 1 shot. If you miss it, you can leave the floor and come back to try again, but it's good to have a backup just in case.
+
+When exploring B2, you can have Snake hold his breath by mashing Y. When combined with the Gas Mask you find on this floor, you can survive a pretty long time.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484962.png">
+
+<big><pre>
+[Maggie Q (10)](https://retroachievements.org/achievement/400398)
+_Destroy the high-voltage panel in one shot from the Nikita launcher_
+</pre></big>
+
+On Very Easy, it's not too bad. The Nikita will speed up after a second if you don't turn it, so if you have a straight section, let it fly fast to make sure you don't run out of fuel. 
+
+If you're doing it on a harder difficulty, there will be gun cameras in the office room that will try and shoot the missile down. You'll probably have to go on the right side of the room where there's a clear path and let the missile speed up to avoid them.
+
+If you miss, you can (at least on Very Easy) exit the floor and come back to try again. It's probably worth having a backup save just in case, though.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485029.png">
+
+<big><pre>
+[Hey, Dum-Dum. You Bring Me Gum-Gum? (3)](https://retroachievements.org/achievement/429705)
+_Find a Moai_
+</pre></big>
+
+After blowing up the panel, the Moai is located in the first door on the right. Simply walk up to the table to unlock the achievement.
+
+---
+|Nuke Building|  B2 Office|
+|--|--|
+| Dog Tags |10/27 |
+|Missables| 0|
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484938.png">
+
+<big><pre>
+[Urine Trouble Now (5)](https://retroachievements.org/achievement/429644)
+_Defeat That Ninja and rescue Dr. Emmerich_
+</pre></big>
+
+The easiest way to beat Gray Fox is to put away your weapon and engage in hand-to-hand combat. Bait him into doing a strike, and then follow up with one of your own. If you have the Thermal Goggles, they might be helpful during the phase where he turns invisible and hides.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485001.png">
+
+<big><pre>
+[This Is the Chance of a Lifetime! Show Him What You’re Made Of! (3)](https://retroachievements.org/achievement/429678)
+_Execute the plumber to restore some health_
+</pre></big>
+
+In the office, there's two figurines of Mario and Yoshi. Shoot the Mario figure to play the 1-up sound and restore a tiny bit of health.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485002.png">
+
+<big><pre>
+[Nintendomachines, Son! (2)](https://retroachievements.org/achievement/429679)
+_Test the Gamecube's durability by throwing a hand grenade onto the desk with it_
+</pre></big>
+
+In the office, there's a purple GameCube sitting on a desk.  Use First Person view to toss a grenade right next to it. It does need to be decently close, so it might take a few tries. What worked best for me was getting as close to the desk as possible and very briefly tapping A.
+
+---
+|Nuke Building|  B1|
+|--|--|
+| Dog Tags |12/27 |
+|Missables| 2|
+
+I would save when you get back here, just so you don't miss the achievements in this area.
+
+Note that we also have our first **MISSABLE** Dog Tags here. While disguised as a Genome Soldier, Meryl will be carrying Johnny Sasaki's Dog Tag, and after changing her outfit she will be carrying her own Dog Tag. In both cases, you'll have to tranq her and shake her body (press A with nothing equipped) to get them. Holding her up while she's disguised **does not work.** Meryl is the one walking around the left side of the lower room - you'll know it's her because she makes a different noise when you tranq her. Meryl will get spooked and run to the women's bathroom if she sees you, so make sure you stay out of her sight until you're ready.
+
+Also, while you're here, make sure you grab the Box 2 for the [Uh-Oh! The Truck Have Started to Move!](https://retroachievements.org/achievement/429696) achievement if you haven't already got it.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485003.png">
+
+<big><pre>
+[Now This Is a Topic I Can Get Behind! (4)](https://retroachievements.org/achievement/429680)
+_Follow Meryl into the bathroom and catch her before she can finish preparing for your arrival_
+</pre></big>
+
+For this achievement, you'll have to follow Meryl into the bathroom very quickly, so she'll show up without her pants on in the following cutscene. The easiest way to do this is to have her spot you while she's facing North so you get a small head start and just beeline for the women's bathroom (it's the one on the right).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485004.png">
+
+<big><pre>
+[Stop and Stare (3)](https://retroachievements.org/achievement/429681)
+_Stare at Meryl for a while_
+</pre></big>
+
+Simply go into first-person view and stare at Meryl for a little bit. Unlike the original, she won't turn the color of a tomato, but you'll get the achievement once she starts repeating her lines. Also, make sure you tranq her and shake her body to get the Meryl Silverburgh Dog Tag. Note that you have to shoot her in the head to knock her out. She also will be (understandably) pretty mad once she wakes up, and will try and punch you, so make sure you're not on low health for whatever reason. (Or do be on low health, it's actually pretty funny if she kills you).
+
+---
+|Commander's Room|  |
+|--|--|
+| Dog Tags |13/27 |
+|Missables| 4|
+
+And here we have the iconic Psycho Mantis boss fight. If you somehow didn't know, the way to beat this boss fight is to plug your controller into Controller Port 4 so Mantis can't read your mind. If you want to do that in Dolphin, just set the 4th controller to "Standard Controller" and map the exact same controls to it (use a preset, if you have one). There is an alternate way to beat him that grants an achievement, though, so you may want to do that instead. After the fight, make sure you shake his body for the Dog Tag before you leave the room. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484939.png">
+
+<big><pre>
+[It's Etched Into My Memory (5)](https://retroachievements.org/achievement/429645)
+_Do not doubt Mantis' power! He knows all about you!_
+</pre></big>
+
+Before the fight, Mantis will give a few comments about your playstyle, and will read your memory card for a few select games. Don't skip the cutscene, or else it won't trigger. To get this achievement, you'll need save files for four games:
+
+ 1. Super Mario Sunshine
+ 2. Super Smash Bros. Melee
+ 3. The Legend of Zelda: The Wind Waker
+ 4. Eternal Darkness: Sanity's Requiem
+
+(If you're wondering why Eternal Darkness is included seemingly out of nowhere, it's because it was developed by Silicon Knights, the same developers of this game.)
+
+Mantis only checks for the presence of these save files, so you don't need to actually have any progress in these games beyond creating a save file. As TrogdorTheBurninator points out in the comments, the save files need to be from the same region as whatever copy of TTS you are running. That is to say, if you're running the USA version of TTS, you need saves from the USA version of all 4 games, and if you're running the EUR version of TTS, you'll need saves from the EUR version of these games.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484965.png">
+
+<big><pre>
+[Busted! (10)](https://retroachievements.org/achievement/400401)
+_Defeat Psycho Mantis using an alternate method_
+</pre></big>
+
+To earn this achievement, you'll have to call the Colonel until he tells you to use a different controller socket. Don't do that, though - instead just let Psycho Mantis kill you (try placing some C4 and see what happens!) and then continue. You'll have to do this three times - on the 4th time, call the Colonel again and he'll tell you you can destroy the busts on either side of the room. Do this, and you should be able to fight Mantis normally.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484940.png">
+
+<big><pre>
+[Left Alone in My Own World (5)](https://retroachievements.org/achievement/429646)
+_Defeat Psycho Mantis using lethal means_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484941.png">
+
+<big><pre>
+[No Past. No Future. We Live In the Moment (5)](https://retroachievements.org/achievement/429647)
+_Defeat Psycho Mantis using non-lethal means_
+</pre></big>
+
+Psycho Mantis has a few tricks, but he shouldn't be that hard to take down on this difficulty. Note that if you use first-person view to aim, your view will switch to Mantis' POV after a few seconds. Mantis will attack by shooting psychic orbs at you and by attacking with the furniture in the room. Dodge his attacks and shoot him with the SOCOM or M9 to take him down. When he controls Meryl, shoot her in the head with the M9 (not the SOCOM, obviously) to put her to sleep. Again, **MAKE SURE** you shake his body for the Dog Tag once you're done.
+
+---
+|Caves|  |
+|--|--|
+| Dog Tags |13/27 |
+|Missables| 1|
+
+Note that this is the last chance you have to get the Meryl Silverburgh Dog Tag, if you haven't already. Before you leave the Caves, make sure you place all of your Claymores to empty your inventory before the next area. Just make sure you don't hit the doggos (or Meryl) with them, as that wouldn't be very nice. There will be plenty of opportunity for animal cruelty later in the set, anyways.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485005.png">
+
+<big><pre>
+[And They Called It Puppy Love (3)](https://retroachievements.org/achievement/429682)
+_Lose ownership of your box to a puppy_
+</pre></big>
+
+To get this achievement, you'll have to punch Meryl and then **very quickly** open the item menu to equip a box. Open it after the punch connects, but before the animation finishes, if you can. If you did it right, a cutscene will play where Meryl instructs a wolf puppy to pee on Snake's box. This isn't actually all that bad, however, as the box will now make the wolves unaggressive towards Snake, similar to Sniper Wolf's Handkerchief.
+
+---
+|Underground Passage|  |
+|--|--|
+| Dog Tags |13/27 |
+|Missables| 1|
+
+I would save upon entering this area - it's easy to accidentally trigger the story continuing without getting all of the mines.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485006.png">
+
+<big><pre>
+[Mine Now (5)](https://retroachievements.org/achievement/429683)
+_Collect or destroy all the claymore mines in the Underground Passage_
+</pre></big>
+
+There are 14 mines on Very Easy. If you have the Thermal Goggles, you can see them easily. Otherwise, just crawl back and forth, bottom to top of the screen to collect them all. If you emptied your inventory of Claymores, you should be able to pick them all up. If not, you might need to blow up a few of them (which counts for the achievement too). Either walk in front of them or shoot them (with Thermal Goggles). 
+
+It is pretty easy to trigger the Sniper Wolf cutscene at the top of the screen, so be careful. 
+
+---
+
+At this point, you have two options for the Sniper Wolf fight. You can grab the PSG1-T from the B1 level of the Nuke Building, or you can head back to the Armory to grab the PSG1 proper. The PSG1-T is quicker, but there is an achievement for grabbing the PSG1 and you'll be able to grab a few Dog Tags from the Canyon along the way. You can grab all of those after the torture sequence anyways, though, so it's really up to you. I'm going to write this guide assuming you go back to the Armory, and grab the three Dog Tags from the Canyon. To get to the Armory, you can either walk back through the Canyon or take the truck to the Heliport using Box 1.
+
+---
+|Canyon|  |
+|--|--|
+| Dog Tags |16/27 |
+|Missables| 0|
+
+The Canyon will feature three new guards and a few security cameras, so go ahead and grab their Dog Tags and shoot the Cameras out with the SOCOM to make things easier. Once you reach the Tank Hangar, grab the Thermal Goggles from the SE room of the 1st floor if you didn't have them already.
+
+---
+|Armory| B2 |
+|--|--|
+| Dog Tags |16/27 |
+|Missables| 1|
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485007.png">
+
+<big><pre>
+[I Am the Type Who is Liable to Snipe You (4)](https://retroachievements.org/achievement/429684)
+_Collect the PSG-1 in the armory without triggering an alert_
+</pre></big>
+
+The PSG-1 is located behind an L5 door in the northwest of the Armory. There are lasers in this room, so make sure to equip your Thermal Goggles to avoid them. After you grab the PSG-1, backtrack to the Underground Passage to face off against Sniper Wolf. If you want, you can grab the PSG1-T from B1 of the Nuke Building, as well as some Pentazemin in the same room. You won't need the Pentazemin if you're playing on Very Easy, though. You can also find some extra ammo for both rifles in the Caves.
+
+---
+|Underground Passage|  |
+|--|--|
+| Dog Tags |16/27 |
+|Missables| 2|
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484942.png">
+
+<big><pre>
+[I Always Kill What I Aim At (5)](https://retroachievements.org/achievement/429648)
+_Defeat Sniper Wolf in the Underground Passage using lethal means_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484943.png">
+
+<big><pre>
+[Kept You Waiting, Huh? (5)](https://retroachievements.org/achievement/429649)
+_Defeat Sniper Wolf in the Underground Passage using non-lethal means_
+</pre></big>
+
+If you're playing on Very Easy, Snake's aim will be steady without the help of Pentazemin. With that in mind, it's just a matter of following where Sniper Wolf is and landing shots on her.  Note that when she crouches she will be able to line up a shot very quickly, so try and hit her before she can. When she's standing, she takes a while to fire, so try and go for a headshot. When she's hiding behind the pillar, you can see the condensation from her breath coming out - aim around there, and when she pops out your crosshair should be about at head level. After you beat Sniper Wolf, make sure you save (Mei Ling will tell you she has a bad feeling).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485027.png">
+
+<big><pre>
+[You Dirty Rat! (4)](https://retroachievements.org/achievement/429703)
+_Kill rats until the Colonel gets tired of it_
+</pre></big>
+
+Right above where Sniper Wolf was is a railing. If you look closely, you'll see rats walking back and forth across it (Thermal Goggles help a lot here). There will be two walking across the top, and one walking inside the beam. Use the PSG-1 to snipe all three of them, and the Colonel will call and tell you to knock it off.
+
+---
+|Medical Room|  B1|
+|--|--|
+| Dog Tags |16/27 |
+|Missables| 4|
+
+During the Torture sequence, there are several mutually exclusive achievements, There are three different ways to escape the cell, each with their own achievement, and whether you decide to resist the torture or submit will ultimately determine the ending you get. On this Very Easy run, I would recommend you resist 5 rounds of torture and have Gray Fox come and rescue you, as the torture is easier here than on other difficulties. You can also save in between torture sessions to get all three achievements, too, if you'd like!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485008.png">
+
+<big><pre>
+[Let's Ketchup Later (5)](https://retroachievements.org/achievement/429685)
+_Escape the cell using Otacon's plan that he didn't bother to tell you, then kick the crap out of the guard to vent your frustrations_
+</pre></big>
+
+After the second torture session (or the first if you surrender),  Johnny will run to the bathroom and Otacon will bring you a ration and a bottle of ketchup. While Snake is lying down, use the Ketchup and it will look like he's lying in a pool of blood. When Johnny returns, he will investigate, at which point you should leave the cell, so he doesn't lock you in again. Make sure you don't exit the next door, though, as you'll have to KO Johnny in order to get the achievement!
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485009.png">
+
+<big><pre>
+[Chickenshit (5)](https://retroachievements.org/achievement/429686)
+_Escape the cell using your own ingenuity and escape without knocking the guard out_
+</pre></big>
+
+After the second torture sequence (or the first if you surrender), Johnny will run to the bathroom. Ignore Otacon's meager offerings and hide yourself under the bed. When Johnny returns, he will open the cell door to check things out. Once he does, run straight out the door as fast as you can, and run out the other door too. Johnny will run to the bathroom again and the achievement will pop.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485011.png">
+
+<big><pre>
+[Tough Enough to Eat Nails and Ask for Seconds (10)](https://retroachievements.org/achievement/429688)
+_Successfully resist 5 torture sessions and finally receive some help from an unexpected source_
+</pre></big>
+
+If you resist 5 torture sessions, Gray Fox will come and slice the lock open for you. What a nice guy! For this one, you can either KO Johnny or run away, whatever you prefer.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484944.png">
+
+<big><pre>
+[Pain Is Inevitable. Suffering Is Optional (5)](https://retroachievements.org/achievement/429650)
+_Successfully resist the torture and escape your cell_
+</pre></big>
+
+If you resisted the torture, this achievement will pop when you retrieve your gear. If you surrendered to the torture, you'll miss it (but you can get it again on subsequent playthroughs. 
+
+Once you pick up your gear, **DO NOT** throw away the time bomb that Ocelot placed in your items - we'll need to have it for the second Deepthroat call.
+
+---
+|Armory / Armory South| B2|
+|--|--|
+| Dog Tags |16/27 |
+|Missables| 1, kinda|
+
+After escaping the prison, our first stop will actually be the Armory South on B2 to grab the Camera. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485026.png">
+
+<big><pre>
+[Nice to Have a Fan Like You (5)](https://retroachievements.org/achievement/429702)
+_Answer both of Deepthroat's optional calls_
+</pre></big>
+
+Once the time bomb in your items reaches about 30 seconds, you'll get an optional Codec call. Make sure you answer it! If you also answered the call about the mines way back in the Canyon, this achievement will pop.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485012.png">
+
+<big><pre>
+[I Repeat: Do Not Engage the Enemy (3)](https://retroachievements.org/achievement/429689)
+_Find the camera on a new game file_
+</pre></big>
+
+Now that we have the L6 Card, head to the hallway in Armory South right before the room where you fought Ocelot. On the rightmost wall, there will be a spot you can blow open using C4, which leads to another hallway. In this hallway, there's an L4 and L6 room, both filled with gun cameras. Toss a Chaff Grenade and snipe them with your SOCOM, and you should be able to grab the Camera from the L6 room. You'll need to squeeze into a hole in the fence.
+
+Note that this achievement is kinda missable - after you beat the game, you'll have the Camera from the start, and it won't show up in this room. Remember that all of your Dog Tag runs have to be on the same file, so we really don't want to have to do another run if we can avoid it. It's best to grab the camera on your first playthrough. You don't have to do it right now if you really don't want to, but this is the last time we'll be close to the Armory, so you should just grab it now.
+
+---
+|Nuke Building|B2|
+|--|--|
+| Dog Tags |16/27 |
+|Missables| 2|
+
+Our next stop is going to be back to the Nuke Building. Before continuing, we're going to grab the Body Armor from B2.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485013.png">
+
+<big><pre>
+[Not a Real Man (3)](https://retroachievements.org/achievement/429690)
+_Find the Body Armor before reaching the Communications Tower_
+</pre></big>
+
+The Body Armor is located behind an L6 door in B2 of the Nuke Building. It's the southernmost door in the western room.
 
 ## Step 2: Dummy Step 2 | **Total points: 999**
 
