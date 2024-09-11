@@ -185,8 +185,7 @@ _Obtain a bottle._
 
 Talk to the various Rito. This will include the Chieftain and Quill, who gives you the Delivery Bag. Medli is also inside: she has Father's Letter that is meant for Prince Komali. Deliver it yourself, and...well, he's not happy.
 
-If you want Din's Pearl that Komali is clutching, you'll have to help The 
-and you'll eventually be directed to visit Komali, who is afraid and clutching Din's Pearl. At this point, chase after Melia who is in chaotic windy cavern. Wait for the wind to blow in a favorable direction and toss Medli to the other side of the broken bridge. She'll give you a bottle for free.
+Komali will _maybe_ consider giving up Din's Pearl if you can somehow do something to help Valoo. At this point, chase after Melia who is in chaotic windy cavern. Wait for the wind to blow in a favorable direction and toss Medli to the other side of the broken bridge. She'll give you a bottle for free.
 
 Use that bottle to collect some water, and water the Bomb Flower plants. Break the rock, use some more Bomb Flowers, and enter Dragon Roost Cavern.
 
