@@ -136,13 +136,13 @@ There are a few sidequests worth doing while you are here. One of them leads to 
 
 Start things off by going to the Windfall Jail. You'll find Tingle inside the jail. Nearby should be a hidden switch: step on it. You'll receive both the Tingle Tuner (Tingle Bottle in the WiiU version) and the special chart, Tingle's Chart, from the recently freed fairy-man. Go into his jail and crawl through the maze successfully to get the Picto Box.
 
- ![](https://media.retroachievements.org/Badge/497261.png) [Otherworldly Connection (3)](https://retroachievements.org/achievement/402396) (**GameCube Only**)
+ ![](https://media.retroachievements.org/Badge/497261.png) [Otherworldly Connection (3)](https://retroachievements.org/achievement/399846) (**GameCube Only**)
 
 _Complete Tingle's first Tingle Tuner quest and collect a red rupee as reward._
 
 With the Tingle Tuner, you can use the Controller 2 port with a Game Boy Advance and gain special abilities. Of course, Tingle sometimes likes to play games with you, so you may as well go along with it. You'll learn more about what the Tingle Tuner can do, and eventually gain 20 rupees out of the deal.
 
- ![](https://media.retroachievements.org/Badge/500806.png) [Apprentice Pictographer (5)](https://retroachievements.org/achievement/402396) 
+ ![](https://media.retroachievements.org/Badge/500806.png) [Apprentice Pictographer (5)](https://retroachievements.org/achievement/404243) 
 
 _Complete Lenzo's pictograph sidequest._
 
@@ -150,7 +150,7 @@ With the Picto Box, you can visit Lenzo's shop and start the journey to become a
 
 Note that if you are on the WiiU version, you will get the Deluxe Picto Box immediately instead of a Joy Pendant.
 
- ![](https://media.retroachievements.org/Badge/497248.png) [Stirred Up the Hive (5)](https://retroachievements.org/achievement/402396) 
+ ![](https://media.retroachievements.org/Badge/497248.png) [Stirred Up the Hive (5)](https://retroachievements.org/achievement/399848) 
 
 _Beat the Killer Bees in a game of hide-and-seek._
 
@@ -163,7 +163,7 @@ The Killer Bees are a group of four rambunctious kids that like to cause mischie
 
 Spook the kids, then catch all of them. You'll get a Piece of Heart for the trouble. You actually have to do this quest eventually because of some interactions with Mrs. Marie, so you may as well accept it.
 
- ![](https://media.retroachievements.org/Badge/497248.png) [Teacher of the Year (3)](https://retroachievements.org/achievement/402396) 
+ ![](https://media.retroachievements.org/Badge/497248.png) [Teacher of the Year (3)](https://retroachievements.org/achievement/439033) 
 
 _Give Mrs. Marie a birthday present._
 
@@ -171,7 +171,7 @@ After completing the Hide and Seek game, talk to Mrs. Marie. She'll be so excite
 
 It may be that you require a Joy Pendant for this cheevo: it's been awhile. If you need one, exit back to Windfall and roll into that big tree again. One should pop out.
 
- ![](https://media.retroachievements.org/Badge/500807.png) [Maestro of the Mistral (3)](https://retroachievements.org/achievement/402396) (**Progression**)
+ ![](https://media.retroachievements.org/Badge/500807.png) [Maestro of the Mistral (3)](https://retroachievements.org/achievement/405066) (**Progression**)
 
 _Obtain the Wind Waker._
 
