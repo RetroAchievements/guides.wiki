@@ -481,7 +481,7 @@ Turn on the Tingle Tuner. One of the rooms is actually a kitchen of sorts, compl
 
 Make your way to the top of the Forsaken Fortress, and use the Skull Hammer to open the door to the captured maidens. Tetra and her pirate crew will rescue them, but command you to deal with the distracted Helmaroc King. Once they escpae, the Helmaroc King returns, ready to do battle.
 
-This is a two phase battle: the pictograph can be taken on either phase, so decide which one while also equipping the Skull Hammer and Grappling Book.
+This is a two phase battle: the pictograph can be taken on either phase, so decide which one while also equipping the Skull Hammer and Grappling Hook.
 
 The first phase is more of an escape sequence. The tower you are in is being flooded, and the Helmaroc King is trying to destroy the platforms you are using. Keep on rolling to get past everything. If you get knocked down, use the Grappling Hook when necessary to swing ahead. Once you get to the top, attack Helmaroc King with the Skull Hammer to climb to the flat portion of the arena and start phase 2.
 
