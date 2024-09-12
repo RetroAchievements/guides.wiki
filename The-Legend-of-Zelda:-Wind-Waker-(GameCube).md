@@ -48,7 +48,7 @@ On rescuing Tingle in the GameCube version, you will receive the Tingle Tuner. T
 
 If on the WiiU version, you will receive the Tingle Bottle instead. This allows sending and receiving messages and pictographs through Miiverse. At least, it would if there was a solid connection to a working Miiverse server. As Nintendo's Miiverse server is down, this item is functionally useless at this point.
 
-The equivalent of [Ignoramus Idolatry](https://retroachievements.org/achievement/438802) can be achieved in the WiiU version. The treasure chests still exist. You just have to use regular bombs instead of Tingle Bombs.
+The equivalent of [Ignoramus Idolatry](https://retroachievements.org/achievement/431156) can be achieved in the WiiU version. The treasure chests still exist. You just have to use regular bombs instead of Tingle Bombs.
 
 # Playthrough
 
