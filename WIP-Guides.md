@@ -12,15 +12,15 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Open Season|[Almost Complete]((WIP)-Open-Season-(GBA))|[12833](https://retroachievements.org/game/12833)
 |\~Hack~ Pokémon Unbound|[WIP]((WIP)-Pokemon-Unbound-(Hack)-(Game-Boy-Advance))|[17530](https://retroachievements.org/game/17530)
 
-### GameCube
-|Game|Guide/Status|RA Page|
-|:--|:--|:--|
-|Metal Gear Solid: the Twin Snakes|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Metal-Gear-Solid:-The-Twin-Snakes-(GameCube))|[3535](https://retroachievements.org/game/3535)
-
 ### SNES/Super Famicom
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |\~Hack~ Final Fantasy IV: Ultima|[Heavy WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Final-Fantasy-IV:-Ultima-(SNES))|[1072](https://retroachievements.org/game/1072)
+
+### GameCube
+|Game|Guide/Status|RA Page|
+|:--|:--|:--|
+|Metal Gear Solid: The Twin Snakes|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Metal-Gear-Solid:-The-Twin-Snakes-(GameCube))|[3535](https://retroachievements.org/game/3535)
 
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
