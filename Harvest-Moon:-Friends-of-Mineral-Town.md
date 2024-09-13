@@ -514,9 +514,9 @@ You will **NOT** get those achievements playing normally. Your game needs to be 
 
 I suggest working on the candidates on the following order:
 >- *Elli/Doctor* and *Mary/Gray* **first**, since they are very straightfoward *(reload save)*;
->- *Ann/Cliff* **second**, because you'll need to make friends with Doug to trigger the last event *(reload save)*;
->- *Popuri/Kai* **third**, because it needs to be Summer **AND** is required for the next couple (***DON'T** reload save*);
->- *Karen/Rick* **last**, because Popuri needs to be married to trigger the last event.
+>- *Popuri/Kai* **second**, because it needs to be Summer **AND** is required for the next couple (***DON'T** reload save*);
+>- *Karen/Rick* **third**, because Popuri needs to be married to trigger the last event *(reload save);
+>- *Ann/Cliff* **last**, because you'll need to make friends with Doug to trigger the last event.
 
 If you don't want to take the time needed to skip all those years, I'll provide a save file that is on Spring 2, Year 4, in which Cliff hasn't moved out. You can find the file at the **Conclusion**.
 
