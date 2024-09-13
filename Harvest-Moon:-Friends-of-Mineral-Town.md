@@ -21,6 +21,9 @@ Achievements will be grouped per category. Since this game is pretty "sandboxy",
 
 Guide authored by [Konamon](https://retroachievements.org/user/Konamon). Credits goes to [lordpsycho](https://retroachievements.org/user/lordpsycho) for the set, the site [Ushi no Tane](https://fogu.com/hm4) for being the main source of information for the game, and for [Nepiki](https://retroachievements.org/user/Nepiki) for writing and grammar checking on this guide.
 
+- 1.0 - Initial guide release
+- 1.1 - Updated the guide for specific events. Fixed a few events dates.
+
 # 3) Activities
 Things related to farming, mining, cooking, fishing, husbandry, shopping and a few miscellaneous ones. This session includes the most of problematic achievements of the set, keep an eye for those, marked with a 🚩. No missables ❗️ here.
 ## Shopping
@@ -274,7 +277,7 @@ _Celebrate Ann and Cliff's wedding_
 
 | Heart Level| Season| Day| Time| Location|
 | ----------------------------------- | -|----- |----------- | :----: |
-|  ![](https://fogu.com/hm4/img/odds/heart_black.png) **Black** | 🌸Spring  | Any day| Between 7pm - 9pm | 2nd floor of Doug's Inn
+|  ![](https://fogu.com/hm4/img/odds/heart_black.png) **Black** | 🌸Spring  | **Only** Friday | Between 7pm - 9pm | 2nd floor of Doug's Inn
 | ❗️ 🚩 ![](https://fogu.com/hm4/img/odds/heart_blue.png) **Blue** | 🌸Spring and 🌻Summer, **Year 1 only**| **Except** Saturday| Between 11am - 4pm| Church
 | ![](https://fogu.com/hm4/img/odds/heart_green.png) **Green** | 🌸🌻🍂❄️ All Seasons | **Only** Saturday| Between 10am - 1pm| 2nd floor of Doug's Inn
 | ![](https://fogu.com/hm4/img/odds/heart_orange.png) **Orange** | 🌸🌻🍂❄️ All Seasons| **Except** Saturday| Between 10am - 1 pm| Aja Winery cellar.
@@ -470,18 +473,24 @@ You will still need to get ![](https://fogu.com/hm4/img/moo/wool_x.png) 4 **Wool
 And that's it for this part. Basically, following this guide, you won't need to wait **A WHOLE YEAR** to participate on the festivals, just because you got another chicken producing ( P ) Eggs and you haven't yet obtained the (G) Eggs.
 
 ## Triggering specific events.
+
+## Triggering specific events.
 ![](https://media.retroachievements.org/Badge/156804.png) [Advice for Manna (1)](https://retroachievements.org/achievement/140731)   
 _Learn about Aja from Manna at Rose Square_
 
-This achievement specifics seems to need some luck to happen. On a sunny day of the **first year**, **before** Autumn 14, if you walk to the Plaza from south between 1pm and 4pm, the event *might* trigger. Particulary speaking, it didn't for me.
-I'll do some experiments on a new game, and this time I'll try to increase their friendship while trying to make the event happen. Will follow [NamelessPlushie](https://retroachievements.org/user/NamelessPlushie) suggestion on the achievement comment session, and will give flowers to Sasha, flour to Anna and honey to Manna daily.
+This event triggers **only on the first year, before Fall 14**, on a sunny day. It happens if you walk to the plaza from south, between 1pm and 4pm.
 
----
+Following [NamelessPlushie](https://retroachievements.org/user/NamelessPlushie) advice on the achievement comment session, it's possible that you need to be friends with Sasha, Anna and Manna for the event to trigger. The event can happen on Spring 8 if you give gifts to the women every day. Give ![](https://fogu.com/hm4/img/items/sell_redmagicred.gif) *Flowers* to **Sasha**, ![](https://fogu.com/hm4/img/items/cook_flour.png) *Flour* to **Anna** and ![](https://fogu.com/hm4/img/items/free_honey.png) *Honey* to **Manna**.
+
+In the meantime, if you started a new game, I suggest starting to work on the following achievement as well:
+
 ![](https://media.retroachievements.org/Badge/156413.png) [Inverted Stereotypes (10)](https://retroachievements.org/achievement/140825)  
 _Celebrate Ann and Cliff's wedding_
 
+*Blue heart* event can **ONLY** be triggered during Spring and Summer of Year 1. You will want to watch both the *Black heart* and *Blue heart* events before skipping to **year 4**. You can find how to trigger those events on the **Rival Marriage** session. Step by step guide on what to do is found ahead.
 
-    
+---
+
 ![](https://media.retroachievements.org/Badge/156414.png)[Doctor And Nurse (10)](https://retroachievements.org/achievement/140826)
 _Celebrate Elli and Doctor's wedding_
 
@@ -495,31 +504,30 @@ _Celebrate Mary and Gray's wedding_
 ![](https://media.retroachievements.org/Badge/156417.png)[Ebony and Ivory (10)](https://retroachievements.org/achievement/140829)
 _Celebrate Popuri and Kai's wedding_
 
-You will **NOT** get those achievements playing normally. Your game needs to be **at least on year 4** for Orange heart events to trigger, and you'll need some complicated relationship and love points with the backelorettes and rivals to trigger the rival events. Realistically, you'll play the game normally for just 3 years. After that, most of the stuff that needs to be done will be realized after you do a some fast foward for days or seasons ahead.
+For the remaining rival marriages, you will **NOT** get those achievements playing normally. Your game needs to be **at least on year 4** for Orange heart events to trigger, and you'll need some complicated relationship and love points with the backelorettes and rivals to trigger the rival events. Realistically, you'll play the game normally for just 3 years. After that, most of the stuff that needs to be done will be realized after you do a some fast foward for days or seasons ahead.
 
 - The following is the best steps you can do to **start** working on the achievements.
 
 > - Start a New Game
+> - **Watch black heart and blue heart events for Cliff.**
 > - Skip to **Fall 14**, accept the job at the winery, and recruit Cliff.
 > - **Fall 15**, at 10am, go to the winery and play the cutscene.
 > - Sleep until **Spring 2, Year 4**. Save your game.
-> - **Talk at least once to the bachelorettes and rivals. The events won't trigger if you never talked to both of them.**
+> - *Optional*: Talk at least once to the bachelorettes and rivals. The events won't trigger if you never talked to both of them.
 > - Follow the guide on "**Rival Weddings and Events**" page for each candidate.
 > - After seeing the Orange heart event, they will get married in a week. **You will not get invited**, but you still can crash at the wedding. If there is a festival happening on the day, go to the church
 > on the next day.
 > - Don't forget to watch their post-wedding event, since there are achievements for that as well.
-> - *Optional*: Reload save, just in case something gets messed up.
-> - Work on the next couple, and repeat.
+> - Work on the next couple.
 
 
 I suggest working on the candidates on the following order:
->- *Elli/Doctor* and *Mary/Gray* **first**, since they are very straightfoward *(reload save)*;
->- *Popuri/Kai* **second**, because it needs to be Summer **AND** is required for the next couple (***DON'T** reload save*);
->- *Karen/Rick* **third**, because Popuri needs to be married to trigger the last event *(reload save);
->- *Ann/Cliff* **last**, because you'll need to make friends with Doug to trigger the last event.
+>- *Ann/Cliff* **first**, because you'll need heart events that have happened on Year 1 **AND**  to make friends with Doug to trigger the post-marriage event *(reload save)*;
+>- *Elli/Doctor* and *Mary/Gray* **second** and **third**, since they are very straightfoward *(reload save)*;
+>- *Popuri/Kai* **fourth**, because it needs to be Summer **AND** is required for the next couple (***DON'T** reload save*);
+>- *Karen/Rick* **last**, because Popuri needs to be married to trigger the last event.
 
-If you don't want to take the time needed to skip all those years, I'll provide a save file that is on Spring 2, Year 4, in which Cliff hasn't moved out. You can find the file at the **Conclusion**.
-
+If you don't want to take the time needed to skip all those years, I'll provide a save file that is on Spring 2, Year 4. Both heart events for Cliff have been triggered on year 1, and didn't moved out. You can find the file at the **Conclusion**.
 
 ## Mine efficiency
 If you follow the next guides, you'll descend deep into the mines just twice. Be mentally prepared, because you will need to hammer and dig **A LOT** on floors that are **very big**. It's important to use both save slots, since there is a chance you will not find desired items, and need to reload a save that your character is on a previous floor. It also helps to know the shortcuts to quick change your tools **(L + B)**.
