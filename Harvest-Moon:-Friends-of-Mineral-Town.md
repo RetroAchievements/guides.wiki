@@ -297,9 +297,9 @@ _Celebrate Karen and Rick's wedding_
 
 | Heart Level| Season| Day| Time| Location|
 | ----------------------------------- | -|----- |----------- | :----: |
-|  ![](https://fogu.com/hm4/img/odds/heart_black.png) **Black** | 🌸🌻🍂❄️ All Seasons | **Except** Sunday, Monday and Tuesday| Between 11am - 6pm| Hot Spring|
+|  ![](https://fogu.com/hm4/img/odds/heart_black.png) **Black** | 🌸🌻🍂❄️ All Seasons | **Except** Sunday, Monday and Tuesday| Between 11am - 6pm| Hot Spring (Exit from mine)|
 |  ![](https://fogu.com/hm4/img/odds/heart_blue.png) **Blue** | 🌻Summer, 🍂Fall, ❄️Winter|**Only** Monday and Sunday| Between 11am - 6pm| Walk out from Gotz's House|
-| ![](https://fogu.com/hm4/img/odds/heart_green.png) **Green** | 🌸🌻🍂❄️ All Seasons|**Only Sunny** Wednesday and Friday| Between 11am - 6pm| Hot Spring|
+| ![](https://fogu.com/hm4/img/odds/heart_green.png) **Green** | 🌸🌻🍂❄️ All Seasons|**Only Sunny** Wednesday and Friday| Between 11am - 6pm| Hot Spring (Exit from mine)|
 | ![](https://fogu.com/hm4/img/odds/heart_orange.png) **Orange** | 🌸🌻🍂❄️ All Seasons|**Only Sunny** Tuesday, Thursday and Saturday| Between 1pm - 4pm| Poultry Farm. **Popuri must be married to Kai**.|
 
 
@@ -503,7 +503,7 @@ You will **NOT** get those achievements playing normally. Your game needs to be 
 > - Skip to **Fall 14**, accept the job at the winery, and recruit Cliff.
 > - **Fall 15**, at 10am, go to the winery and play the cutscene.
 > - Sleep until **Spring 2, Year 4**. Save your game.
-> - *Optional*: Talk at least once to the bachelorettes and rivals. The events won't trigger if you never talked to both of them.
+> - **Talk at least once to the bachelorettes and rivals. The events won't trigger if you never talked to both of them.**
 > - Follow the guide on "**Rival Weddings and Events**" page for each candidate.
 > - After seeing the Orange heart event, they will get married in a week. **You will not get invited**, but you still can crash at the wedding. If there is a festival happening on the day, go to the church
 > on the next day.
