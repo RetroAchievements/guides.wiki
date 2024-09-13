@@ -4,6 +4,7 @@ List of Guides (Alphabetical)
 |:--|:--|:--|
 |Densetsu no Stafy 2|[Full](Densetsu-no-Stafy-2-(Game-Boy-Advance))|[3652](https://retroachievements.org/game/3652)
 |Golden Sun|[[m]](Golden-Sun-(Game-Boy-Advance))|[767](https://retroachievements.org/game/767)
+|Harvest Moon: Friends of Mineral Town|[Full](https://github.com/RetroAchievements/guides/wiki/Harvest-Moon:-Friends-of-Mineral-Town)|[4853](https://retroachievements.org/game/4853)
 |Klonoa Heroes: Densetsu no Star Medal|[Full](https://github.com/RetroAchievements/guides/wiki/Klonoa-Heroes:-Densetsu-no-Star-Medal-(Game-Boy-Advance))|[4753](https://retroachievements.org/game/4753)
 |Magi Nation|[Partial](https://github.com/RetroAchievements/guides/wiki/Magi-Nation-(Game-Boy-Advance))|[13941](https://retroachievements.org/game/13941)
 |Monster Rancher Advance 2|[Encyclopedia](Monster-Rancher-Advance-2-(Game-Boy-Advance))|[7181](https://retroachievements.org/game/7181)
