@@ -524,7 +524,7 @@ I suggest working on the candidates on the following order:
 If you don't want to take the time needed to skip all those years, I'll provide a save file that is on Spring 2, Year 4. Both heart events for Cliff have been triggered on year 1, and he didn't moved out. You can find the file at the **Conclusion**.
 
 ## Mine efficiency
-If you follow the next guides, you'll descend deep into the mines just twice. Be mentally prepared, because you will need to hammer and dig **A LOT** on floors that are **very big**. It's important to use both save slots, since there is a chance you will not find desired items, and need to reload a save that your character is on a previous floor. It also helps to know the shortcuts to quick change your tools **(L + B)**.
+If you follow the next guides, you'll descend deep into the mines just twice for each mine. Be mentally prepared, because you will need to hammer and dig **A LOT** on floors that are **very big**. It's important to use both save slots, since there is a chance you will not find desired items, and need to reload a save that your character is on a previous floor. It also helps to know the shortcuts to quick change your tools **(L + B)**.
 
 ![](https://media.retroachievements.org/Badge/156430.png) [Spring Digger (10)](https://retroachievements.org/achievement/140749)   
 _Get every type of item from the Spring Mine_
