@@ -420,7 +420,7 @@ Keep an eye for the events that can take a while to happen, or need some specifi
 | ![](https://media.retroachievements.org/Badge/156437.png) | Glamorous Fabric|🍂Fall 21| _Have one of your sheep win the sheep festival_| Remember that wool takes a week to grow. Do not have sprites working with animals after **day 13.**|
 | ![](https://media.retroachievements.org/Badge/156435.png) | Dohyo Owner|🌻Summer 07| _Have one of your chickens win the sumo contest during the chicken festival_ | Save and reload until you win. The more hearts the chicken have, the better.|
 | ![](https://media.retroachievements.org/Badge/156436.png) | Holstein Friesian  |🌻Summer 20| _Have one of your cows win the cow festival_| |
-| ![](https://media.retroachievements.org/Badge/156432.png) | ❗️ Equestrian |🌸Spring 16| _Win a horse race either in the Spring or Fall_| Missable because you can reject to have the horse. The more hearts you have with the it, the better the odds to win.|
+| ![](https://media.retroachievements.org/Badge/156432.png) | ❗️ Equestrian |🌸Spring 16| _Win a horse race either in the Spring or Fall_| Missable because you can reject to have the horse. The more hearts you have with it, the better the odds to win.|
 | ![](https://media.retroachievements.org/Badge/156434.png) | Frisbee Hunter|🌻Summer 01| _Win the frisbee competition with your dog_| Remember to practice frisbee with your dog from time to time.|
 
 
