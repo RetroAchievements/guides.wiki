@@ -473,8 +473,6 @@ You will still need to get ![](https://fogu.com/hm4/img/moo/wool_x.png) 4 **Wool
 And that's it for this part. Basically, following this guide, you won't need to wait **A WHOLE YEAR** to participate on the festivals, just because you got another chicken producing ( P ) Eggs and you haven't yet obtained the (G) Eggs.
 
 ## Triggering specific events.
-
-## Triggering specific events.
 ![](https://media.retroachievements.org/Badge/156804.png) [Advice for Manna (1)](https://retroachievements.org/achievement/140731)   
 _Learn about Aja from Manna at Rose Square_
 
@@ -527,7 +525,7 @@ I suggest working on the candidates on the following order:
 >- *Popuri/Kai* **fourth**, because it needs to be Summer **AND** is required for the next couple (***DON'T** reload save*);
 >- *Karen/Rick* **last**, because Popuri needs to be married to trigger the last event.
 
-If you don't want to take the time needed to skip all those years, I'll provide a save file that is on Spring 2, Year 4. Both heart events for Cliff have been triggered on year 1, and didn't moved out. You can find the file at the **Conclusion**.
+If you don't want to take the time needed to skip all those years, I'll provide a save file that is on Spring 2, Year 4. Both heart events for Cliff have been triggered on year 1, and he didn't moved out. You can find the file at the **Conclusion**.
 
 ## Mine efficiency
 If you follow the next guides, you'll descend deep into the mines just twice. Be mentally prepared, because you will need to hammer and dig **A LOT** on floors that are **very big**. It's important to use both save slots, since there is a chance you will not find desired items, and need to reload a save that your character is on a previous floor. It also helps to know the shortcuts to quick change your tools **(L + B)**.
