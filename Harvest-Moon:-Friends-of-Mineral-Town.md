@@ -213,7 +213,7 @@ Most of this session is very straightfoward. Achievements that needs more detail
 10- ![](https://fogu.com/hm4/img/items/icon_pberry.gif)
 
 # 5) Friendship and Marriage
-This page is dedicated to the achievements for maxing friendship with the villagers. Important characters to befriend are marked with "🤝", mostly because there missable, achievements and important events related to them, so be sure to befriend those characters as soon as possible.
+This page is dedicated to the achievements for maxing friendship with the villagers. Important characters to befriend are marked with "🤝", mostly because there are missable, achievements and important events related to them. Be sure to keep them in mind, and max their friendship out as soon as possible.
 ## Bachelorettes and Your Marriage
 
 The following is a chart with the bachelorettes birthdays and gift *suggestions*. While there is more options on what to give, I've placed just those that are easier to get or cook. 
