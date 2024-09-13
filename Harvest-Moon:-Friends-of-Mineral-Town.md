@@ -443,11 +443,7 @@ Keep an eye for the events that can take a while to happen, or need some specifi
 | ![](https://media.retroachievements.org/Badge/157024.png) | Gotz's Past|_Learn about what happened to Gotz's family_| Happens on Gotz house, on a Sunday, between 10am and 1pm.|
 
 # 7) Important Achievements
-Now, the most important thing for this set is planning ahead. The following video is me getting a bunch of achievements because I managed to find a way to eficiently get them.
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/a_I-N-o2XCA?si=jWijm56Ewo8OsdJ-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-It can take time to get to this point. But you won't need to replay the game to get to that point. 
+Now, the most important thing for this set is planning ahead. If you do it properly, there are about 5 achievements that will pop consecutively if you play your cards right while storing your items and cooking them.
 
 ## Animal Planning: Shipping and Cooking
 To start things off, there are two achievements that will be your main goal on your farm activities:
