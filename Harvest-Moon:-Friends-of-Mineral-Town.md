@@ -503,11 +503,11 @@ For the remaining rival marriages, you will **NOT** get those achievements playi
 - The following is the best steps you can do to **start** working on the achievements.
 
 > - Start a New Game
+> - Talk at least once to the bachelorettes and rivals. The events won't trigger if you never talked to both of them.
 > - **Watch black heart and blue heart events for Cliff.**
 > - Skip to **Fall 14**, accept the job at the winery, and recruit Cliff.
 > - **Fall 15**, at 10am, go to the winery and play the cutscene.
 > - Sleep until **Spring 2, Year 4**. Save your game.
-> - *Optional*: Talk at least once to the bachelorettes and rivals. The events won't trigger if you never talked to both of them.
 > - Follow the guide on "**Rival Weddings and Events**" page for each candidate.
 > - After seeing the Orange heart event, they will get married in a week. **You will not get invited**, but you still can crash at the wedding. If there is a festival happening on the day, go to the church
 > on the next day.
