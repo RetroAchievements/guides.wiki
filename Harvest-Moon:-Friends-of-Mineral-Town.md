@@ -333,7 +333,7 @@ _Celebrate Popuri and Kai's wedding_
 
 | Badge                               | Title | Description | Notes |
 | ----------------------------------- | ----- |----------- | :----: |
-| ![](https://media.retroachievements.org/Badge/156878.png) | 🚩 A Girl's Feelings| _Watch Ann and Cliff's post-marriage event_| Needs to be friend with **Doug**. Happens at the Inn between 6am and 8am, except on Winter, and when it's raining.|
+| ![](https://media.retroachievements.org/Badge/156878.png) | 🚩 A Girl's Feelings| _Watch Ann and Cliff's post-marriage event_| Needs to be friend with **Doug**. Happens at the Inn between 6am and 8am, when it's raining, except on Winter.|
 | ![](https://media.retroachievements.org/Badge/156879.png) | A Student's Dedication| _Watch Elli and Doctor's post-marriage event_| Event happens at Clinic between 12pm and 7pm.  |
 | ![](https://media.retroachievements.org/Badge/156877.png) | 🚩 A Spouse's Duty| _Watch Karen and Rick's post-marriage event_ | Event happens **only if Popuri is married**. Happens on Poultry Farm between 4:30pm and 7pm, except on Summer.  |
 | ![](https://media.retroachievements.org/Badge/156880.png) | A Husband's Worry| _Watch Mary and Gray's post-marriage event_| Happens at Summit between 1pm and 4pm, on Thursday.   |
