@@ -275,7 +275,7 @@ _Celebrate Ann and Cliff's wedding_
 | Heart Level| Season| Day| Time| Location|
 | ----------------------------------- | -|----- |----------- | :----: |
 |  ![](https://fogu.com/hm4/img/odds/heart_black.png) **Black** | 🌸Spring  | Any day| Between 7pm - 9pm | 2nd floor of Doug's Inn
-|  ![](https://fogu.com/hm4/img/odds/heart_blue.png) **Blue** | 🌸Spring, 🌻Summer, ❄️Winter| **Except** Saturday| Between 11am - 4pm| Church
+| ❗️ 🚩 ![](https://fogu.com/hm4/img/odds/heart_blue.png) **Blue** | 🌸Spring and 🌻Summer, **Year 1 only**| **Except** Saturday| Between 11am - 4pm| Church
 | ![](https://fogu.com/hm4/img/odds/heart_green.png) **Green** | 🌸🌻🍂❄️ All Seasons | **Only** Saturday| Between 10am - 1pm| 2nd floor of Doug's Inn
 | ![](https://fogu.com/hm4/img/odds/heart_orange.png) **Orange** | 🌸🌻🍂❄️ All Seasons| **Except** Saturday| Between 10am - 1 pm| Aja Winery cellar.
 
