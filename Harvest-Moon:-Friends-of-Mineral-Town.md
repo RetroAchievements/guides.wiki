@@ -538,7 +538,7 @@ Requirements for first time going deep:
 Items you will need to find:
 - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) *Power Berry* on **floor 100** (save on previous floor if you don't find it);
 - ![](https://fogu.com/hm4/img/items/mine_gjewel.png) *Goddess Jewels* found on floors 60, 102 and 123 (save on previous floor. You got the drill);
-- ![](https://fogu.com/hm4/img/items/mine_sagestone.png) At least 3 *Mythic Stones* found of floors 60, 102 and 123, your priority is to upgrade the ![](https://fogu.com/hm4/img/farm/tool_can_nor.png) Watering Can, the ![](https://fogu.com/hm4/img/farm/tool_hoe_nor.png) Hoe and the ![](https://fogu.com/hm4/img/farm/tool_fpole_nor.png) Fishing Pole. *If possible, try to get 4 or 5.*
+- ![](https://fogu.com/hm4/img/items/mine_sagestone.png) At least 3 *Mythic Stones* found of floors 60, 102 and 123, your priority is to upgrade the ![](https://fogu.com/hm4/img/farm/tool_can_nor.png) Watering Can, the ![](https://fogu.com/hm4/img/farm/tool_hoe_nor.png) Hoe and the ![](https://fogu.com/hm4/img/farm/tool_fpole_nor.png) Fishing Pole. *If possible, try to get 4 or 5, because for the next one, you might run out of space on your inventory.*
 ---
 Requirements for second time going deep:
 
