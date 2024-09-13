@@ -592,7 +592,7 @@ Lastly, there is a ![](https://fogu.com/hm4/img/items/mine_kappa.gif) *Kappa Jew
 # 8) Conclusion
 Always keep in mind that this set is a beast to master. It *IS* possible, and it is possible to play it casually without worrying too much about the achievements.
 
-[Link for the save file on Year 4.](https://drive.google.com/file/d/1UHPaWmd8iqT0XcHiaHOcJm3XWpsiClP0/view?usp=sharing)
+[Link for the save file on Year 4.](https://drive.google.com/file/d/1UHPaWmd8iqT0XcHiaHOcJm3XWpsiClP0/view?usp=sharing) Save 1, Cliff didn't moved out. Save 2, Black and Blue heart events for Cliff have been seen on Year 1.
 
 File name: Harvest Moon - Friends of Mineral Town (USA)
 
