@@ -322,7 +322,7 @@ _Celebrate Popuri and Kai's wedding_
 | Heart Level| Season| Day| Time| Location|
 | ----------------------------------- | -|----- |----------- | :----: |
 |  ![](https://fogu.com/hm4/img/odds/heart_black.png) **Black** | 🌻Summer | **Only Sunny** Sunday| Between 1pmm - 4pm| Beach|
-|  ![](https://fogu.com/hm4/img/odds/heart_blue.png) **Blue** | 🌻Summer|**Only Sunny** Tuesday, Thursday and Saturday| Between XXm - XXm| Beach|
+|  ![](https://fogu.com/hm4/img/odds/heart_blue.png) **Blue** | 🌻Summer|**Only Sunny** Tuesday, Thursday and Saturday| Between 9pm - 7pm| Beach|
 | ![](https://fogu.com/hm4/img/odds/heart_green.png) **Green** | 🌻Summer|**Only Sunny** Sunday| Between 1pm - 4pm| Beach|
 | ![](https://fogu.com/hm4/img/odds/heart_orange.png) **Orange** | 🌻Summer|**Only Sunny** Tuesday, Thursday and Saturday| Between 9am - 7pm| Poultry Farm|
 
