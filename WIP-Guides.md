@@ -4,7 +4,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### Game Both
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|\~Hack~ Pokémon STRIKE! Yellow Version|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Pok%C3%A9mon-STRIKE!-Yellow-Version|[6684](https://retroachievements.org/game/6684)
+|\~Hack~ Pokémon STRIKE! Yellow Version|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Pok%C3%A9mon-STRIKE!-Yellow-Version)|[6684](https://retroachievements.org/game/6684)
 
 ### Game Boy Color
 |Game|Guide/Status|RA Page|
@@ -25,7 +25,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### GameCube
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|Metal Gear Solid: The Twin Snakes|[WIP]((WIP)-Metal-Gear-Solid:-The-Twin-Snakes-(GameCube))|[3535](https://retroachievements.org/game/3535)
+|Metal Gear Solid: The Twin Snakes|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Metal-Gear-Solid:-The-Twin-Snakes-(GameCube))|[3535](https://retroachievements.org/game/3535)
 
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
