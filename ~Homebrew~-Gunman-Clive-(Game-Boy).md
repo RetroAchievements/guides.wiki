@@ -15,7 +15,7 @@
 
 Changelog:
 
-1.1: Minor revision.
+1.1: Minor revision. Also you're now able to access this guide directly from this game's RA page! :3
 1.0: Initial release.
 
 # 2) Some explanation and lore
