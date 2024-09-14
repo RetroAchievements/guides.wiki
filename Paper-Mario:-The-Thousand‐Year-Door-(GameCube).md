@@ -1659,7 +1659,7 @@ As you can see, the first hit of Power Bounce normally requires you to hit an 8-
 * Eventually, you'll probably get to the point where you're able to do 9 or 10 bounces pretty consistently. Maybe 10% of the time, you'll get 11 bounces, maybe 5% of the time you'll get 12 or more.  Trust me, this means you're _almost_ there. When I got my 15 bounces, ~80% of my bounces were still ending at 10 (if that), but every once in a while I would have enough good vibes and good luck to get into the zone and go beyond 11. I failed at 14 once or twice before I got 15, and when I finally got it I even made it up to 16. So don't give up hope. If you're able to get to 11, 12, 13, or 14, you've definitely got the skills to make it to 15.
 * If you're getting stressed or burned out, definitely take a break. Getting the timing right is only going to get harder the more stressed you are. Do something else in game, play a different game, or, like Distort8936 recommends in the comments, get a good night's sleep and try again later.
 * In the entrance to the Pit of 100 Trials, there is a sign that lists your maximum number of Power Bounces. Take a look at it to see how close you've gotten, or to bask in your own glory after you get 15.
-* I would recommend taking a look through the achievement comments for this one, as other users may have shared additional strategies you might want ot try.
+* I would recommend taking a look through the achievement comments for this one, as other users may have shared additional strategies you might want to try.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506741.png">
 
