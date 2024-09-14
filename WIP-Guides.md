@@ -1,7 +1,7 @@
 List of WIP Guides (Alphabetical, ordered by console and company) 
 ## Nintendo
 
-### Game Both
+### Game Boy
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |\~Hack~ Pokémon STRIKE! Yellow Version|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Pok%C3%A9mon-STRIKE!-Yellow-Version)|[6684](https://retroachievements.org/game/6684)
