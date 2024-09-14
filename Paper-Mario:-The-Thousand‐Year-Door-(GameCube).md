@@ -1164,7 +1164,7 @@ The second one is also in Twilight Trail, in the area where you need to push a b
 
 ![Twilight Trail Hidden Block 2](https://mario.wiki.gallery/images/2/27/PMTTYDHiddenBlocks6R.png)
 
-The third Hidden Block is located on the steps in front of Creepy Steeple, above the fourth step from the top. It contains a single coin. Imagine hearing about this special secret from Wonky, making the trek from Rogueport _all the wat to Creepy Steeple_ and getting a single coin for your trouble.
+The third Hidden Block is located on the steps in front of Creepy Steeple, above the fourth step from the top. It contains a single coin. Imagine hearing about this special secret from Wonky, making the trek from Rogueport _all the way to Creepy Steeple_ and getting a single coin for your trouble.
 
 ![Creepy Steeple Hidden Block](https://mario.wiki.gallery/images/f/fa/PMTTYDHiddenBlocks7R.png)
 
@@ -1231,13 +1231,15 @@ Chapter 7 areas:
 [Moon](https://www.mariowiki.com/Moon#Items)
 [X-Naut Fortress](https://www.mariowiki.com/X-Naut_Fortress#Items)
 
-This achievement can be earned during your first run of the Chapter. If you don't, you'll have to wait until after Chapter 8. Despite TEC blowing up the moon base, it miraculously survives and you can revisit it using the teleporter in the Rogueport Underground. Also note that once you beat Magnus Von Grapple, you can't return to the Moon's surface. The coins on the crane game also don't seem to count for the achievement (I got them all anyway, because I'm paranoid). Make sure you grab the badges and Star Piece, though.
+This achievement can be earned during your first run of the Chapter. If you don't, you'll have to wait until after Chapter 8 to return to the base. Despite TEC blowing up the moon base, it miraculously survives and you can revisit it using the teleporter in the Rogueport Underground. Also note that once you beat Magnus Von Grapple 2.0, the base will lock down and you won't be able to return to the Moon's surface until you come back in the postgame. The coins on the crane game also don't seem to count for the achievement (I got them all anyway, because I'm paranoid). Make sure you grab the badges and Star Piece, though.
 
 There's one Hidden Block in Chapter 7, located on the Path to Fahr Outpost. On the screen you exit the pipe, it's in front of the rightmost tree.
 
 ![Fahr Hidden Block](https://mario.wiki.gallery/images/6/64/PMTTYDHiddenBlocks13R.png)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505963.png">
+
+(Thanks to user EmilyYohane for her clarification on returning to the Moon)
 
 <big><pre>
 [Thousand Year Old Treasures (5)](https://retroachievements.org/achievement/446765)
@@ -1251,7 +1253,7 @@ Chapter 8 areas:
 
 **NOTE THAT THIS ACHIEVEMENT IS MISSABLE**
 
-The only missable items are in one location, though. In Gloomtail's room, there is an easily-missed crack in the right wall you can blow up with Bobbery. Inside, there is an Ultra Shroom and a Jammin' Jelly. Make sure you  get these immediately after defeating Gloomtail, as once you put all of the keys into the Palace of Shadow Tower, Gloomtail's lair becomes inaccessible.
+The only missable items are in one location, though. In Gloomtail's room after his fight, there is an easily-missed crack in the right wall you can blow up with Bobbery. Inside, there is an Ultra Shroom and a Jammin' Jelly. Make sure you  get these immediately after defeating Gloomtail, as once you put all of the keys into the Palace of Shadow Tower, Gloomtail's lair becomes inaccessible.
 
 Other than that, though, no items are missable. You can re-enter the Palace of Shadow through the Thousand-Year Door at any time after beating the game. Note that in this chapter especially there are many differences item-wise between the original and the Switch remake, so be very careful if you're reading the Mario Wiki article I linked above. 
 
@@ -1540,6 +1542,7 @@ If you're still having trouble, here are some more tips:
 * zomblified in the comments notes that you only want to tilt the stick left and neutral, and you want to limit the time you have the stick pointed fully left to avoid killing your momentum.
 * zomblified also recommends changing the timing based on how much speed you gained, as your momentum isn't entirely based on the curve you just did, but is to some degree cumulative over the entire flight. I'm not sure it's fully necessary - maintaining a pretty consistent rhythm worked well enough for me, but it might be something to try if you are consistently coming up short.
 * As you're approaching the ground, you can tilt left more rapidly to stall your descent, or hold left to stop yourself completely and drop straight down. This can be useful for timing your hit on the 3x multiplier.
+* I might also recommend checking out the achievement comments for this one, as many users have shared strategies and additional resources.
 
 All in all, this is definitely the hardest Pianta Parlor achievement and one of the hardest in the set. If you're burning yourself out grinding it, try doing something else and come back later.
 
@@ -1656,6 +1659,7 @@ As you can see, the first hit of Power Bounce normally requires you to hit an 8-
 * Eventually, you'll probably get to the point where you're able to do 9 or 10 bounces pretty consistently. Maybe 10% of the time, you'll get 11 bounces, maybe 5% of the time you'll get 12 or more.  Trust me, this means you're _almost_ there. When I got my 15 bounces, ~80% of my bounces were still ending at 10 (if that), but every once in a while I would have enough good vibes and good luck to get into the zone and go beyond 11. I failed at 14 once or twice before I got 15, and when I finally got it I even made it up to 16. So don't give up hope. If you're able to get to 11, 12, 13, or 14, you've definitely got the skills to make it to 15.
 * If you're getting stressed or burned out, definitely take a break. Getting the timing right is only going to get harder the more stressed you are. Do something else in game, play a different game, or, like Distort8936 recommends in the comments, get a good night's sleep and try again later.
 * In the entrance to the Pit of 100 Trials, there is a sign that lists your maximum number of Power Bounces. Take a look at it to see how close you've gotten, or to bask in your own glory after you get 15.
+* I would recommend taking a look through the achievement comments for this one, as other users may have shared additional strategies you might want ot try.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/506741.png">
 
