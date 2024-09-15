@@ -52,7 +52,7 @@ If you're not playing with a GameCube controller, the default control scheme mig
 * **Kills:** It's a little hard to tell sometimes what counts as a kill or not. Obviously, shooting someone in the head with your SOCOM does, but things like "accidentally" sending someone tumbling over a railing to their death or "inadvertently" blowing someone up with an explosive barrel don't. For good measure, if you're going for a no-kill run, it's probably a good idea to check your Rich Presence on your profile page to make sure you're still at 0 kills.
 * **Saving:** When you save, the game saves what your progress was *when you entered* the room you're currently in. Therefore, don't grab a bunch of items, save, and expect to keep the items - you'll have to exit to a different room to be able to save that progress. The one exception seems to be Dog Tags - if you save after collecting one of them, it will count as collected even if you reset before going to another room.
 * **Continues:** Much like saving, using a Continue will put you at the point you entered the room you're currently in. If you got any alerts or kills before dying, they will still be counted, though, so be careful! For the Big Boss run this is a bit of a moot point, as you can't use any continues anyways.
-* **Mutually Exclusive Achievements:** Many of the achievements in this set are mutually exclusive. Most bosses have a both a lethal and non-lethal achievement, some challenges are impossible to do at the same time, and of course the game has two different endings. I will list all of the obtainable achievements in their respective playthroughs, and leave it up to you if you want to reload a save to get the other one, or leave it for a future run. Note that if you're going for a Big Boss run, you'll have to do all the bosses non-lethally anyways.
+* **Mutually Exclusive Achievements:** Many of the achievements in this set are mutually exclusive. Most bosses have both a lethal and non-lethal achievement, some challenges are impossible to do at the same time, and of course the game has two different endings. I will list all of the obtainable achievements in their respective playthroughs, and leave it up to you if you want to reload a save to get the other one, or leave it for a future run. Note that if you're going for a Big Boss run, you'll have to do all the bosses non-lethally anyways.
 * **Miscellaneous tips:** Here are a few other tips:
 	* Pressing the elevator button multiple times will in fact make it come faster. Just like real life!
 	* You can mash Y to make Snake hold his breath. This gives you more time in gas rooms and underwater.
@@ -84,15 +84,15 @@ This run will focus on doing the challenges that say "on Normal difficulty or ab
 
 ***
 
-[**Step 4: Hard + Saves/Rations/Shots/Damage**](#step-3-dummy-step-3--total-points-999)
+[**Step 4: Hard + Rations/Shots/Damage**](#step-3-dummy-step-3--total-points-999)
 
-This run will focus on getting through the game with the four criteria that aren't actually required for Big Boss in this game. You could combine it with your Big Boss run, too, if you'd prefer. 
+This run will focus on getting through the game with three of the four four criteria that aren't actually required for Big Boss in this game. You could combine those with your Big Boss run instead, if you'd prefer. 
 
 ***
 
-[**Step 5: Extreme**](#step-3-dummy-step-3--total-points-999)
+[**Step 5: Extreme + Saves**](#step-3-dummy-step-3--total-points-999)
 
-This run will focus on a few Extreme-exclusive achievements, and will be good practice for the Big Boss run.
+This run will focus on a few Extreme-exclusive achievements, as well as getting through the game with less than 5 saves.
 
 ***
 
@@ -110,7 +110,7 @@ Dummy step. Remove if unnecessary.
 
 ### Run Intro
 
-On this run, we'll be focused on playing through the game, earning the story achievements, and earning any optional achievements that don't have a difficulty requirement. Use this playthrough to enjoy the story (especially if you've never played before), and familiarize yourself with the games' mechanics. All missable achievements can be done on other playthroughs (with [one exception](https://retroachievements.org/achievement/429689)), so don't sweat it too much if you 
+On this run, we'll be focused on playing through the game, earning the story achievements, and earning any optional achievements that don't have a difficulty requirement. Use this playthrough to enjoy the story (especially if you've never played before), and familiarize yourself with the games' mechanics. All missable achievements can be done on other playthroughs (with [one exception](https://retroachievements.org/achievement/429689)), so don't sweat it too much if you don't get all of them.
 
 In each new area, I'll give a Dog Tag counter. This will represent the *maximum* Dog Tags you could have at the end of the area. Regular guards' Dog Tags aren't missable (see the General Strategy section for those Tags that are missable), so feel free  to come back later to get them if you'd like. You can check the number of Dog Tags that you have in the Item Menu (and the achievement popup when you collect one), and you can check which Dog Tags you have specifically from the main menu of the game.
 
@@ -946,6 +946,7 @@ This is one of the more universally-beloved additions in Twin Snakes. In the ori
 First, input the room temperature PAL key. Once that's done, on the right side of the top floor, head to the area shown in the image below:
 
 ![](https://i.imgur.com/dPw2Esy.png)
+
 Flip over the railing on the left, and get ready to drop to the next floor down. Drop Down using X, and mash Y to catch the next floor. Flip up, and you should see two pipes, one labeled "LIQUID NITROGEN" and one labeled "STEAM." If you shoot these, they will spray out at you and cool/warm the PAL key instantly. Flip over the railing again once you're done, and do the same thing as before to grab onto the rope before you drop onto the ground. You can drop straight to the ground, too, but you'll take some damage.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485030.png">
@@ -1040,10 +1041,401 @@ _Complete the game on Very Easy or higher difficulty_
 
 The Jeep Escape is the last thing you have to get through. There are a few Rations tucked away in the first room of the garage, so grab those before you get in the car. Shoot the explosive barrels to clear the way. In the final sequence with Liquid, make sure to keep shooting him. It may not look like it, but he does have a health bar in this section that needs to be depleted before he goes to the next phase. Once you get to the end, you've beaten the game!
 
-## Step 2: Dummy Step 2 | **Total points: 999**
+## Step 2: Easy + No Save + Ghost Photos | **Total points: 999**
 
-Empty Dummy Step, remove if unnecessary.
+### Run Intro
+On this run, we'll go through the game up to the torture sequence without saving, and we'll start to work on the Ghost Photos at the same time.
 
-## Step 3: Dummy Step 3 | **Total points: 999**
+### No Saving
+On this run, we won't save until after the torture sequence. Starting from a New Game + is okay for the achievement, as is saving the Ghost Photos. Continues are OK too. Just make sure the save counter on your profile's Rich Presence stays at 0.
 
-Empty Dummy Step, remove if unnecessary.
+Note that this means you must play through to the torture sequence in one session. If you want to wait to grab Dog Tags and Ghost Photos until you're able to save, you mostly can - just remember that some are missable (I will note those that are).
+
+### Ghost Photos
+After beating the game once, you will start with the Camera item, which you can use to take pictures. Pictures are saved onto the Memory Card directly. If you take pictures of certain areas, when you view them in the Photo Viewer accessible from the main menu, there will be a "ghost" of a staff member overlaid on top. Make sure you save each one independently (don't overwrite any), as you'll have to have all 40 of them at the same time. **Once you have them all,** you can go through and "edit" each picture with a ghost. There will be an option to "Exorcise" the ghost under each photo. Make sure you don't do that before you collect all the photos, though, as you'll need to exorcise all 40 ghosts in one session.
+
+Before you take any pictures, though, there's a quirk on Dolphin that causes all photos to come out as a pink screen for some reason. To solve this, go to Graphics Settings>Hacks>External Frame Buffer (XFB) and uncheck "Store XFB Copies to Texture Only." This will also fix the CODEC screen being blue instead of black like it's supposed to be. The ghosts still show up even on the pink screen photos, so I don't know that it's fully necessary to do this to get the achievement, but it's probably a good idea anyways to better keep track of which photos you have.
+
+Each photo is stored directly on the memory card (taking up 3 blocks each), meaning that you don't have to get all of them on 1 run if you don't want to. I'm mostly putting these all in 1 run to structure the guide a little better, but feel free to spread them out over multiple playthroughs if you'd like. I'll be describing the general location of each photo, but you can also consult this [FAQ](https://gamefaqs.gamespot.com/gamecube/589712-metal-gear-solid-the-twin-snakes/faqs/29261) if you'd like a little more detail on where exactly to stand. I'll also provide a photo (without ghosts) of each site to help you line it up. [Here's a full gallery](https://imgur.com/a/metal-gear-solid-twin-snakes-ghost-photos-raw-zRIaaCR) of the photos if you'd like, and [here's a gallery](https://imgur.com/a/metal-gear-solid-twin-snakes-ghost-photos-7TbsodY) of the photos with the ghosts! Finally, [here is a video](https://www.youtube.com/watch?v=b6E_DFvBjaY) detailing the location of all ghost photos if you're having a lot of trouble with any of them specifically.
+
+
+|Dock||
+|--|--|
+| Dog Tags |0/28|
+|Photos|1/40|
+
+Our very first Ghost Photo is of the Forklift in the northwest of the Dock. 
+![](https://i.imgur.com/5XGIX76.png)
+Note that this photo is missable, as you can't return to the Dock. It's at the very beginning of the game, though, so it's not a big deal if you miss it.
+
+---
+|Heliport||
+|--|--|
+| Dog Tags |3/28|
+|Photos|4/40|
+
+There are 3 photos in the Heliport. The first one is of the large door to the Tank Hangar.
+
+![](https://i.imgur.com/jpe7h97.png)
+
+The second is at the entrance to the room west of the Helipad itself:
+
+![](https://i.imgur.com/ibZWHRa.png)
+And the third is the Helipad H. Make sure you stand far enough south to get as much of the H as you can.
+
+![](https://i.imgur.com/qt833KP.png)
+
+---
+|Tank Hangar||
+|--|--|
+| Dog Tags |5/28|
+|Photos|4/40|
+
+Remember, there's a guy behind the L1 door that has a Dog Tag that's inaccessible for now.
+
+---
+|Holding Cells||
+|--|--|
+| Dog Tags |5/28|
+|Photos|6/40|
+
+After the guard fight, there's two photos we can snap in the Holding cells. The first is of Decoy Octopus' corpse. (You can also get it without the corpse there, like I did).
+
+![](https://i.imgur.com/rjn19tU.png)
+
+The second is obtained looking out of the cell Meryl was in:
+
+![](https://i.imgur.com/jv5QlKw.png)
+
+---
+|Armory/Armory South||
+|--|--|
+| Dog Tags |7/28|
+|Photos|7/40|
+
+To get this photo, you'll need to use C4 to access a hidden room east of the elevator.
+
+![](https://i.imgur.com/PfCZGSk.png)
+
+|Tank Hangar||
+|--|--|
+| Dog Tags |8/28|
+|Photos|8/40|
+
+Once Meryl opens the airlock with the lasers, stand at the door and take a pic:
+
+![](https://i.imgur.com/eg0TG4n.png)
+
+---
+|Canyon||
+|--|--|
+| Dog Tags |8/28|
+|Photos|9/40|
+
+There's a large rock on the east side as you enter. Go up really close to it and take a pic:
+
+![](https://i.imgur.com/CsywIrS.png)
+
+---
+|Nuke Building|1F|
+|--|--|
+| Dog Tags |8/28|
+|Photos|11/40|
+
+Before you enter the room itself, head to the window on the catwalk on the right side and snap a picture:
+![](https://i.imgur.com/3zlcJF9.png)
+On Easy, you can still use your M9 in this building if you'd like. Use it to tranq the guards, and take a picture of the lockers on the west side (stand back a little):
+![](https://i.imgur.com/nKB36Na.png)
+
+---
+|Nuke Building|B1|
+|--|--|
+| Dog Tags |10/28|
+|Photos|13/40|
+
+Our first photo is of the men's room mirror. Make sure to tranq the guy at the urinal so he doesn't surprise you.
+
+![](https://i.imgur.com/RPXuyAE.png)
+The Second photo is of the door to the Commander's Room.
+
+![](https://i.imgur.com/VXHsKuS.png)
+
+---
+|Nuke Building|B2|
+|--|--|
+| Dog Tags |10/28|
+|Photos|15/40|
+
+The first photo is of the hallway with the electric floor:
+
+![](https://i.imgur.com/xVmKxi1.png)
+The second is of the northeast corner in the hallway with all of the dead soldiers leading to the Laboratory. This one can be a little tricky; position yourself in between the two bodies 
+closest to the corner and try to just get the wall, no floor or ceiling.
+
+![](https://i.imgur.com/IKzx2Xq.png)
+
+---
+|Laboratory|B2|
+|--|--|
+| Dog Tags |10/28|
+|Photos|17/40|
+
+After the Gray Fox fight, we can grab two pictures in here. The first is the poster on the wall for Zone of the Enders 2:
+
+![](https://i.imgur.com/eywyqqM.png)
+The second is of the broken windows in front of the supercomputers on the west side of the room. You'll have to get the top of the leftmost two windows:
+
+![](https://i.imgur.com/7c2s3lV.png)
+
+---
+|Nuke Building|B1|
+|--|--|
+| Dog Tags |12/28|
+|Photos|17/40|
+
+Remember to grab the Johnny and Meryl Dog Tags before the Psycho Mantis fight.
+
+---
+|Commander's Room||
+|--|--|
+| Dog Tags |13/28|
+|Photos|19/40|
+
+After the Mantis fight, make sure to get his Dog Tag. There are two photos in this room. he first is of the holographic model of the Communication Towers on the west side of the room. Try to get the whole towers in the picture:
+
+![](https://i.imgur.com/RMtTYRQ.png)
+The second is the mirror in the room, next to the bookcase:
+
+![](https://i.imgur.com/iMPyWbY.png)
+
+---
+|Caves||
+|--|--|
+| Dog Tags |13/28|
+|Photos|22/40|
+
+There are three photos available in the caves. Tranq the dogs to make them easier to get. The first is at the end of the area, looking at the door to the Underground Passage:
+
+![](https://i.imgur.com/CUGVW5K.png)
+The second is looking out from the first crawlspace (on the Commander's Room side):
+
+![](https://i.imgur.com/h7qGE1x.png)
+The third is pretty tricky. It's a photo of the puddle in the northern part of the Caves, and needs a pretty precise setup to get. Go to the southeast side of the puddle, and as guddentehpwner recommends in the comments, crouch before you take the picture. Watch [this video](https://youtu.be/b6E_DFvBjaY?t=1349) if you're having trouble.
+
+![](https://i.imgur.com/LbbpCyV.png)
+
+---
+|Canyon||
+|--|--|
+| Dog Tags |16/28|
+|Photos|22/40|
+
+Head back to grab the Dog Tags in the Canyon (and 1 new one in the Armory!)
+
+---
+
+|Armory||
+|--|--|
+|Dog Tags |17/28|
+|Photos|22/40|
+
+Starting on this difficulty, there will be a third guard in the Armory who shows up to guard the PSG-1 after Meryl is shot. He may be missable if you don't go back to get it right away (I'll try and test further).
+
+---
+|Underground Passage||
+|--|--|
+|Dog Tags |17/28|
+|Photos|24/40|
+
+After the Sniper Wolf fight, there are two photos you can grab. The first is a picture of Meryl's blood taken from the north side:
+
+![](https://i.imgur.com/KzDXm3O.png)
+The second is a picture of the platform Sniper Wolf was on, taken from the ground.
+
+![](https://i.imgur.com/FnQqNq1.png)
+
+---
+|Medical Room||
+|--|--|
+|Dog Tags |17/28|
+|Photos|26/40|
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485010.png">
+
+<big><pre>
+[Just Can't Wait to Get On the Road Again (10)](https://retroachievements.org/achievement/429687)
+_Successfully resist at least 3 torture scenes and escape the cell without ever saving_
+</pre></big>
+
+If you've made it here without saving, make sure you resist the torture for three sessions before escaping however you wish (Also, make sure you don't save in between sessions).
+
+After retrieving your gear, we can grab a few photos. The first is of the DARPA Chief's body. If you're following the FAQ I linked above, you're going to want to stand farther away from his body than the guide makes it seem. Stand closer to the middle of the room.
+
+![](https://i.imgur.com/ODFDJJl.png)
+The second photo is of the torture machine:
+
+![](https://i.imgur.com/FPxU1Gg.png)
+After that, we don't have any more photos until we reach the top of Communications Tower A.
+
+---
+|Communication Tower A|Roof|
+|--|--|
+|Dog Tags |17/28|
+|Photos|27/40|
+
+For this photo, you're going to want to stand on the platform near the broken bridge and shoot a photo of the other tower.
+
+![](https://i.imgur.com/4jaxiEJ.png)
+
+---
+|Walkway||
+|--|--|
+|Dog Tags |17/28|
+|Photos|28/40|
+
+After you take care of the guards on the Walkway, head to the south end of Tower B and take a picture facing north.
+
+![](https://i.imgur.com/SRx1scl.png)
+
+---
+|Communication Tower B||
+|--|--|
+|Dog Tags |17/28|
+|Photos|29/40|
+
+Once you get in to the tower, go down to the broken stairway and take a picture of the opposite wall.
+
+![](https://i.imgur.com/vxuxcQs.png)
+
+---
+|Communication Tower B|Roof|
+|--|--|
+|Dog Tags |17/28|
+|Photos|30/40|
+
+During or after the fight with the Hind, stand on the southern platform and take a picture facing Tower A:
+
+![](https://i.imgur.com/HIimQMo.png)
+
+---
+|Snowfield||
+|--|--|
+|Dog Tags |18/28|
+|Photos|31/40|
+
+After defeating Sniper Wolf, shake her down for her Dog Tag and then go prone to her south so you can take a picture of her body and the door behind her:
+
+![](https://i.imgur.com/06Awokl.png)
+
+You can also take the picture without her body there if you come back later.
+
+---
+|Blast Furnace||
+|--|--|
+|Dog Tags |20/28|
+|Photos|33/40|
+
+There are two photos in here. First, go to the southern walkway, and take one facing straight north:
+
+![](https://i.imgur.com/J3Ta05n.png)
+
+Second, go to the ground floor on the northern side and grab a pic of the molten metal pit, standing east of it:
+
+![](https://i.imgur.com/2lTik59.png)
+
+---
+|Cargo Elevator||
+|--|--|
+|Dog Tags |20/28|
+|Photos|34/40|
+
+One simple photo: just snap the first cargo elevator:
+
+![](https://i.imgur.com/wA72TYd.png)
+
+---
+|Warehouse||
+|--|--|
+|Dog Tags |21/28|
+|Photos|36/40|
+
+After the Raven fight, grab his Dog Tag from near his gun. While you're there, grab a pic facing the wall with his gun slightly visible at the bottom:
+
+![](https://i.imgur.com/nzRaT8Q.png)
+Then, go north in between the second set of crates and take a picture facing south:
+
+![](https://i.imgur.com/b39kbrM.png)
+
+---
+|Warehouse North||
+|--|--|
+|Dog Tags |23/28|
+|Photos|37/40|
+
+Take care of the two guards (and grab their Dog Tags), and then take a picture of the majestic sewage waterfall:
+
+![](https://i.imgur.com/s8LEfZ2.png)
+
+---
+|Underground Base||
+|--|--|
+|Dog Tags |25/28|
+|Photos|39/40|
+
+There are two photos to grab in here. The first is a head-on view of Metal Gear REX, fro right in front of the Control Room at the top. As guddentehpwner notes in the comments, this one can be tricky. Don't stand too close to the back wall, or else you might miss it.
+
+![](https://i.imgur.com/wlERITa.png)
+The last picture before the endgame is of the World Map on the south side of the Control Room at the top:
+
+![](https://i.imgur.com/HGbPymx.png)
+
+---
+|Warehouse||
+|--|--|
+|Dog Tags |27/28|
+|Photos|39/40|
+
+Remember to grab the Dog Tags from the guys who show up in the Warehouse, even if you're using the pipes for the PAL key. As always, inputting the PAL key codes is the point of no return, so make sure you have all the Dog Tags and photos you need before you put them in.
+
+---
+|Supply Route||
+|--|--|
+|Dog Tags |28/28|
+|Photos|40/40|
+
+The final photo of the run is taken during the Metal Gear REX fight. Without moving from your starting position, just quickly take a photo between REX's legs. You may want to save and reset to check that it came out right.
+
+![](https://i.imgur.com/CL1WUk1.png)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485035.png">
+
+<big><pre>
+[Howl I Live Without You? (10)](https://retroachievements.org/achievement/400428)
+_Collect all dog tags on Easy difficulty_
+</pre></big>
+
+During the Liquid fight, remember to knock him off of REX to get his Dog Tag. Once you pick it up, the achievment should pop!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485044.png">
+
+<big><pre>
+[Rookie (5)](https://retroachievements.org/achievement/400436)
+_Complete the game on Easy or higher difficulty_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485033.png">
+
+<big><pre>
+[Who Ya Gonna Call? Luigi! (25)](https://retroachievements.org/achievement/400421)
+_Exorcise all 40 ghosts in one session_
+</pre></big>
+
+Once you beat the game, head to the photo gallery (under Special). When you open each photo, the menu should be colored red, and there should be a button that says "exorcise" that will remove the ghosts. Make sure you're ready to do all of them - it takes a while, and you have to do them all in one session for it to count. TO save some time, you can select "no" when it asks you if you want to keep your changes. This won't actually put the ghosts back, but it will prevent a few seconds of saving for every picture.
+
+
+
+## Step 3: Normal + Challenges | **Total points: 999**
+
+### Run Intro
+
+During this run, we'll do all of the challenges that require you to be on Normal Difficulty or above. These are mostly challenges with boss encounters or other "difficult" portions of the game. Many bosses have challenges that are mutually exclusive, so I'll leave it up to you to determine if you want to reload a save do do both of them in this run, or if you want to do them on a later run. Do note that higher difficulties typically increase boss difficulty, so strategies will be easiest on Normal difficulty.
