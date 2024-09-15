@@ -56,13 +56,13 @@ Things related to farming, mining, cooking, fishing, husbandry, shopping and a f
 | ![](https://media.retroachievements.org/Badge/156384.png) | 🚩 Sun Of Seasons| _Cook the Spring, Summer, Autumn and Winter Sun recipes_| 
 
 - I'll elaborate better on the **"Specific Achievements"** session, but don't forget to store a little of everything you get on your shelves and refrigerator. Special attention to the following:
--- **Animals**:  ![](https://fogu.com/hm4/img/moo/egg_sm.png)![](https://fogu.com/hm4/img/moo/egg_me.png)![](https://fogu.com/hm4/img/moo/egg_la.png)![](https://fogu.com/hm4/img/moo/egg_go.png)![](https://fogu.com/hm4/img/moo/egg_p.png)![](https://fogu.com/hm4/img/moo/egg_x.png) ![](https://fogu.com/hm4/img/moo/milk_me.png) ![](https://fogu.com/hm4/img/moo/milk_go.png) ![](https://fogu.com/hm4/img/moo/wool_x.png) All types of Eggs, Milk (M) and (G), Wool (X)
--- **Won**: ![](https://fogu.com/hm4/img/items/free_apple.gif) SUGDW, HMSGB and AEPFE Apples
--- **Mines**: ![](https://fogu.com/hm4/img/items/mine_sagestone.png) ![](https://fogu.com/hm4/img/items/mine_pinkdiamond.gif) ![](https://fogu.com/hm4/img/items/mine_alexandrite.gif) Mythic Stone, Pink Diamond and Alexandrite
--- **Flower**: ![](https://fogu.com/hm4/img/items/sell_redmagicred.gif) Red Magic Grass
--- **Harvest Sprites event**: ![](https://fogu.com/hm4/img/items/food_relaxtealvs.gif) RelaxTea Leaves
--- **Fishing**: ![](https://fogu.com/hm4/img/items/pirate_treasure.gif) ![](https://fogu.com/hm4/img/items/mine_fossil.gif) Pirate Treasure and Fossil of Fish
--- **New year event**: ![](https://fogu.com/hm4/img/items/food_nysoba.gif) Buckwheat Floor
+   - **Animals**:  ![](https://fogu.com/hm4/img/moo/egg_sm.png)![](https://fogu.com/hm4/img/moo/egg_me.png)![](https://fogu.com/hm4/img/moo/egg_la.png)![](https://fogu.com/hm4/img/moo/egg_go.png)![](https://fogu.com/hm4/img/moo/egg_p.png)![](https://fogu.com/hm4/img/moo/egg_x.png) ![](https://fogu.com/hm4/img/moo/milk_me.png) ![](https://fogu.com/hm4/img/moo/milk_go.png) ![](https://fogu.com/hm4/img/moo/wool_x.png) All types of Eggs, Milk (M) and (G), Wool (X)
+   - **Won**: ![](https://fogu.com/hm4/img/items/free_apple.gif) SUGDW, HMSGB and AEPFE Apples
+   - **Mines**: ![](https://fogu.com/hm4/img/items/mine_sagestone.png) ![](https://fogu.com/hm4/img/items/mine_pinkdiamond.gif) ![](https://fogu.com/hm4/img/items/mine_alexandrite.gif) Mythic Stone, Pink Diamond and Alexandrite
+   - **Flower**: ![](https://fogu.com/hm4/img/items/sell_redmagicred.gif) Red Magic Grass
+   - **Harvest Sprites event**: ![](https://fogu.com/hm4/img/items/food_relaxtealvs.gif) RelaxTea Leaves
+   - **Fishing**: ![](https://fogu.com/hm4/img/items/pirate_treasure.gif) ![](https://fogu.com/hm4/img/items/mine_fossil.gif) Pirate Treasure and Fossil of Fish
+   - **New year event**: ![](https://fogu.com/hm4/img/items/food_nysoba.gif) Buckwheat Floor
 
 
 
@@ -125,16 +125,17 @@ There is a guide on the **"Important Achievements"** on how to proceed in the mi
 | ![](https://media.retroachievements.org/Badge/156382.png) | Seeker of Truth  | _Find 6 Jewels of Truth_| 
 
 - The obtainable **Jewels of Truth** are the following:
-1- ![](https://fogu.com/hm4/img/odds/truth_jewel.png) On your dog house roof.
-2- ![](https://fogu.com/hm4/img/odds/truth_jewel.png) Inside the water trough, on the horse barn.
-3- ![](https://fogu.com/hm4/img/odds/truth_jewel.png) Exchange for 1000 medals at the Horse festival.
-4- ![](https://fogu.com/hm4/img/odds/truth_jewel.png) Buy from Won for 50.000G
-5- ![](https://fogu.com/hm4/img/odds/truth_jewel.png) On a lampost between the Church and the Plaza.
-6- ![](https://fogu.com/hm4/img/odds/truth_jewel.png) In Mary's Library, 2nd floor, middle set of shelves, furthest one to the right
+   - ![](https://fogu.com/hm4/img/odds/truth_jewel.png) 1. On your dog house roof.
+   - ![](https://fogu.com/hm4/img/odds/truth_jewel.png) 2. Inside the water trough, on the horse barn.
+   - ![](https://fogu.com/hm4/img/odds/truth_jewel.png) 3. Exchange for 1000 medals at the Horse festival.
+   - ![](https://fogu.com/hm4/img/odds/truth_jewel.png) 4. Buy from Won for 50.000G
+   - ![](https://fogu.com/hm4/img/odds/truth_jewel.png) 5. On a lampost between the Church and the Plaza.
+   - ![](https://fogu.com/hm4/img/odds/truth_jewel.png) 6. In Mary's Library, 2nd floor, middle set of shelves, furthest one to the right
+
 - The following Jewels aren't required for the achievement:
-7- ![](https://fogu.com/hm4/img/odds/truth_jewel.png) Play the New Years gameshow on the tv inside of the *Town Cottage*.
-8- ![](https://fogu.com/hm4/img/odds/truth_jewel.png) Drops from the calendar in the *Mountain Cottage*
-9- ![](https://fogu.com/hm4/img/odds/truth_jewel.png) Take *all* 8 to Thomas' house and check the refrigerator
+   - ![](https://fogu.com/hm4/img/odds/truth_jewel.png) 7. Play the New Years gameshow on the tv inside of the *Town Cottage*.
+   - ![](https://fogu.com/hm4/img/odds/truth_jewel.png) 8. Drops from the calendar in the *Mountain Cottage*
+   - ![](https://fogu.com/hm4/img/odds/truth_jewel.png) 9. Take *all* 8 to Thomas' house and check the refrigerator
 
 *(You won't need to be married for 50 YEARS, or spend 100.000.000G on a house for this achievement.)*
 
@@ -164,12 +165,12 @@ Most of this session is very straightfoward. Achievements that needs more detail
 | ![](https://media.retroachievements.org/Badge/156370.png) | By Divine Grace| _Have all the Blessed tools_| Needed to get Mythic Stones. |
 
 - You need to do the following to bless each cursed tool:
- ![](https://fogu.com/hm4/img/farm/tool_hoe_ble.png) **Hoe**: Have Carter "bless" it 10 times for 1000 G each time.
- ![](https://fogu.com/hm4/img/farm/tool_can_ble.png) **Watering Can**: Have Carter "bless" it 10 times for 1000 G each time.
- ![](https://fogu.com/hm4/img/farm/tool_sickle_ble.png) **Sickle**: Equip it for 10 days straight. (Do it on Winter)
- ![](https://fogu.com/hm4/img/farm/tool_hammer_ble.png) **Hammer**: Equip it for 10 days straight. (Do it on Winter)
-![](https://fogu.com/hm4/img/farm/tool_ax_ble.png) **Ax**: Use the tool 255 times. Use on clinic or in front of the spring.
-![](https://fogu.com/hm4/img/farm/tool_rod_ble.png) **Fishing Pole**: Use the tool 255 times. Use on clinic or in front of the spring.
+   - ![](https://fogu.com/hm4/img/farm/tool_hoe_ble.png) **Hoe**: Have Carter "bless" it 10 times for 1000 G each time.
+   - ![](https://fogu.com/hm4/img/farm/tool_can_ble.png) **Watering Can**: Have Carter "bless" it 10 times for 1000 G each time.
+   - ![](https://fogu.com/hm4/img/farm/tool_sickle_ble.png) **Sickle**: Equip it for 10 days straight. (Do it on Winter)
+   - ![](https://fogu.com/hm4/img/farm/tool_hammer_ble.png) **Hammer**: Equip it for 10 days straight. (Do it on Winter)
+   - ![](https://fogu.com/hm4/img/farm/tool_ax_ble.png) **Ax**: Use the tool 255 times. Use on clinic or in front of the spring.
+   - ![](https://fogu.com/hm4/img/farm/tool_rod_ble.png) **Fishing Pole**: Use the tool 255 times. Use on clinic or in front of the spring.
 
 | Badge                               | Title | Description | Notes |
 | ----------------------------------- | ----- | ----------- | :----: |
@@ -201,16 +202,16 @@ Most of this session is very straightfoward. Achievements that needs more detail
 | ![](https://media.retroachievements.org/Badge/156381.png) |  Berry Special Gift| _Get the mysterious Blue Berry_| Throw a cucumber on the lake of Mother's Hill for 10 days.|
     
 - The power berries are the following:
- 1- ![](https://fogu.com/hm4/img/items/icon_pberry.gif) Dig on your farm field. 
-2-  ![](https://fogu.com/hm4/img/items/icon_pberry.gif) Gift crops to the Goddess for 10 days.
- 3-![](https://fogu.com/hm4/img/items/icon_pberry.gif) Exchange for 900 medals on the Horse festival.
-4- ![](https://fogu.com/hm4/img/items/icon_pberry.gif) Win the Horse race. (After second year)
- 5-![](https://fogu.com/hm4/img/items/icon_pberry.gif) Win the Dog Frisbee event. 
-6- ![](https://fogu.com/hm4/img/items/icon_pberry.gif) Fish at the beach with a Mystril pole, in the Winter.
-7- ![](https://fogu.com/hm4/img/items/icon_pberry.gif) Dig on the 100th floor of the spring mine
-8- ![](https://fogu.com/hm4/img/items/icon_pberry.gif) Buy on TV Shopping Channel for 10.000G
-9- ![](https://fogu.com/hm4/img/items/icon_pberry.gif) Behind the entrace of lake Mine.
-10- ![](https://fogu.com/hm4/img/items/icon_pberry.gif)
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 1. Dig on your farm field. 
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 2. Gift crops to the Goddess for 10 days.
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 3. Exchange for 900 medals on the Horse festival.
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 4. Win the Horse race. (After second year)
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 5. Win the Dog Frisbee event. 
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 6. Fish at the beach with a Mystril pole, in the Winter.
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 7. Dig on the 100th floor of the spring mine
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 8. Buy on TV Shopping Channel for 10.000G
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 9. Behind the entrace of lake Mine.
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif)
 
 # 5) Friendship and Marriage
 This page is dedicated to the achievements for maxing friendship with the villagers. Important characters to befriend are marked with "🤝", mostly because there are missable, achievements and important events related to them. Be sure to keep them in mind, and max their friendship out as soon as possible.
