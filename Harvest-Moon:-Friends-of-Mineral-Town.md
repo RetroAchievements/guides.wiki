@@ -24,6 +24,14 @@ Guide authored by [Konamon](https://retroachievements.org/user/Konamon). Credits
 - 1.0 - Initial guide release
 - 1.1 - Updated the guide for specific events. Fixed a few events dates.
 
+# Legend:
+
+### - [3. Activities](#3-activities)
+### - [4. Tools, Upgrades and Level Ups](#4-tools-upgrades-and-level-ups)
+### - [5. Friendship and Marriage](#5-friendship-and-marriage)
+### - [6. Festivals and Events](#6-festivals-and-events)
+### - [7. Important Achievements](#7-important-achievements)
+
 # 3) Activities
 Things related to farming, mining, cooking, fishing, husbandry, shopping and a few miscellaneous ones. This session includes the most of problematic achievements of the set, keep an eye for those, marked with a 🚩. No missables ❗️ here.
 ## Shopping
