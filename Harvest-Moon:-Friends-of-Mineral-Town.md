@@ -19,7 +19,7 @@ While the set achievements are very straightfoward, some proper planning will he
 
 Achievements will be grouped per category. Since this game is pretty "sandboxy", it's not necessary a walkthrough. *For most part*.
 
-Guide authored by [Konamon](https://retroachievements.org/user/Konamon). Credits goes to [lordpsycho](https://retroachievements.org/user/lordpsycho) for the set, the site [Ushi no Tane](https://fogu.com/hm4) for being the main source of information for the game, and for [Nepiki](https://retroachievements.org/user/Nepiki) for writing and grammar checking on this guide.
+Guide authored by [Konamon](https://retroachievements.org/user/Konamon). Credits goes to [lordpsycho](https://retroachievements.org/user/lordpsycho) for the set, the site [Ushi no Tane](https://fogu.com/hm4) for being the main source of information for the game, and for [Nepiki](https://retroachievements.org/user/Nepiki) for fixing broken formating and grammar issues on this guide.
 
 - 1.0 - Initial guide release
 - 1.1 - Updated the guide for specific events. Fixed a few events dates.
@@ -64,12 +64,12 @@ Things related to farming, mining, cooking, fishing, husbandry, shopping and a f
 | ![](https://media.retroachievements.org/Badge/156384.png) | 🚩 Sun Of Seasons| _Cook the Spring, Summer, Autumn and Winter Sun recipes_| 
 
 - I'll elaborate better on the **"Specific Achievements"** session, but don't forget to store a little of everything you get on your shelves and refrigerator. Special attention to the following:
-   - **Animals**:  ![](https://fogu.com/hm4/img/moo/egg_sm.png)![](https://fogu.com/hm4/img/moo/egg_me.png)![](https://fogu.com/hm4/img/moo/egg_la.png)![](https://fogu.com/hm4/img/moo/egg_go.png)![](https://fogu.com/hm4/img/moo/egg_p.png)![](https://fogu.com/hm4/img/moo/egg_x.png) ![](https://fogu.com/hm4/img/moo/milk_me.png) ![](https://fogu.com/hm4/img/moo/milk_go.png) ![](https://fogu.com/hm4/img/moo/wool_x.png) All types of Eggs, Milk (M) and (G), Wool (X)
+   - **Animals**: ![](https://fogu.com/hm4/img/moo/egg_sm.png)![](https://fogu.com/hm4/img/moo/egg_me.png)![](https://fogu.com/hm4/img/moo/egg_la.png)![](https://fogu.com/hm4/img/moo/egg_go.png)![](https://fogu.com/hm4/img/moo/egg_p.png)![](https://fogu.com/hm4/img/moo/egg_x.png) All types of Eggs, ![](https://fogu.com/hm4/img/moo/milk_me.png) ![](https://fogu.com/hm4/img/moo/milk_go.png) Milk (M) and (G), ![](https://fogu.com/hm4/img/moo/wool_x.png) Wool (X)
    - **Won**: ![](https://fogu.com/hm4/img/items/free_apple.gif) SUGDW, HMSGB and AEPFE Apples
-   - **Mines**: ![](https://fogu.com/hm4/img/items/mine_sagestone.png) ![](https://fogu.com/hm4/img/items/mine_pinkdiamond.gif) ![](https://fogu.com/hm4/img/items/mine_alexandrite.gif) Mythic Stone, Pink Diamond and Alexandrite
+   - **Mines**: ![](https://fogu.com/hm4/img/items/mine_sagestone.png) Mythic Stone, ![](https://fogu.com/hm4/img/items/mine_pinkdiamond.gif) Pink Diamond and ![](https://fogu.com/hm4/img/items/mine_alexandrite.gif) Alexandrite
    - **Flower**: ![](https://fogu.com/hm4/img/items/sell_redmagicred.gif) Red Magic Grass
    - **Harvest Sprites event**: ![](https://fogu.com/hm4/img/items/food_relaxtealvs.gif) RelaxTea Leaves
-   - **Fishing**: ![](https://fogu.com/hm4/img/items/pirate_treasure.gif) ![](https://fogu.com/hm4/img/items/mine_fossil.gif) Pirate Treasure and Fossil of Fish
+   - **Fishing**: ![](https://fogu.com/hm4/img/items/pirate_treasure.gif) Pirate Treasure and ![](https://fogu.com/hm4/img/items/mine_fossil.gif) Fossil of Fish
    - **New year event**: ![](https://fogu.com/hm4/img/items/food_nysoba.gif) Buckwheat Floor
 
 
@@ -213,13 +213,13 @@ Most of this session is very straightfoward. Achievements that needs more detail
    - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 1. Dig on your farm field. 
    - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 2. Gift crops to the Goddess for 10 days.
    - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 3. Exchange for 900 medals on the Horse festival.
-   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 4. Win the Horse race. (After second year)
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) ❗️ 4. Win the Horse race. (After second year)
    - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 5. Win the Dog Frisbee event. 
    - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 6. Fish at the beach with a Mystril pole, in the Winter.
-   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 7. Dig on the 100th floor of the spring mine
-   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 8. Buy on TV Shopping Channel for 10.000G
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 7. Dig on the 100th floor of the spring mine.
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 8. Buy on TV Shopping Channel for 10.000G.
    - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 9. Behind the entrace of lake Mine.
-   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif)
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 10. Dig on the 119th floor of the lake mine.
 
 # 5) Friendship and Marriage
 This page is dedicated to the achievements for maxing friendship with the villagers. Important characters to befriend are marked with "🤝", mostly because there are missable, achievements and important events related to them. Be sure to keep them in mind, and max their friendship out as soon as possible.
@@ -507,7 +507,7 @@ _Celebrate Mary and Gray's wedding_
 ![](https://media.retroachievements.org/Badge/156417.png)[Ebony and Ivory (10)](https://retroachievements.org/achievement/140829)
 _Celebrate Popuri and Kai's wedding_
 
-For the remaining rival marriages, you will **NOT** get those achievements playing normally. Your game needs to be **at least on year 4** for Orange heart events to trigger, and you'll need some complicated relationship and love points with the backelorettes and rivals to trigger the rival events. Realistically, you'll play the game normally for just 3 years. After that, most of the stuff that needs to be done will be realized after you do a some fast foward for days or seasons ahead.
+For the remaining rival marriages, you will **NOT** get those achievements playing normally. Your game needs to be **at least on year 4** for Orange heart events to trigger, and you'll need some complicated relationship and love points with the bachelorettes and rivals to trigger the rival events. Realistically, you'll play the game normally for just 3 years. After that, most of the stuff that needs to be done will be realized after you do a some fast foward for days or seasons ahead.
 
 - The following is the best steps you can do to **start** working on the achievements.
 
