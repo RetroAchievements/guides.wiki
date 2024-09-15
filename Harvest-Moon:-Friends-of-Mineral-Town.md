@@ -219,7 +219,7 @@ Most of this session is very straightfoward. Achievements that needs more detail
    - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 7. Dig on the 100th floor of the spring mine.
    - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 8. Buy on TV Shopping Channel for 10.000G.
    - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 9. Behind the entrace of lake Mine.
-   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 10. Dig on the 119th floor of the lake mine.
+   - ![](https://fogu.com/hm4/img/items/icon_pberry.gif) 10. Dig on the 19th floor of the lake mine.
 
 # 5) Friendship and Marriage
 This page is dedicated to the achievements for maxing friendship with the villagers. Important characters to befriend are marked with "🤝", mostly because there are missable, achievements and important events related to them. Be sure to keep them in mind, and max their friendship out as soon as possible.
