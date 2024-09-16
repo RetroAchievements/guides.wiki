@@ -22,7 +22,7 @@ Achievements will be grouped per category. Since this game is pretty "sandboxy",
 Guide authored by [Konamon](https://retroachievements.org/user/Konamon). Credits goes to [lordpsycho](https://retroachievements.org/user/lordpsycho) for the set, the site [Ushi no Tane](https://fogu.com/hm4) for being the main source of information for the game, and for [Nepiki](https://retroachievements.org/user/Nepiki) for fixing broken formatting and grammar issues on this guide.
 
 - 1.0 - Initial guide release
-- 1.1 - Updated the guide for specific events. Fixed a few events dates.
+- 1.1 - Updated the guide for specific events. Fixed a few events dates. Removed save file.
 
 # Legend:
 
@@ -528,8 +528,6 @@ I suggest working on the candidates on the following order:
 3. *Popuri/Kai* **fourth**, because it needs to be Summer **AND** is required for the next couple (***DON'T** reload save*);
 4. *Karen/Rick* **last**, because Popuri needs to be married to trigger the last event.
 
-If you don't want to take the time needed to skip all those years, I'll provide a save file that is on Spring 2, Year 4. Both heart events for Cliff have been triggered on year 1, and he didn't moved out. You can find the file at the **Conclusion**.
-
 ## Mine efficiency
 If you follow the next guides, you'll descend deep into the mines just twice for each mine. Be mentally prepared, because you will need to hammer and dig **A LOT** on floors that are **very big**. It's important to use both save slots, since there is a chance you will not find desired items, and need to reload a save that your character is on a previous floor. It also helps to know the shortcuts to quick change your tools **(L + B)**.
 
@@ -598,9 +596,3 @@ Lastly, there is a ![](https://fogu.com/hm4/img/items/mine_kappa.gif) *Kappa Jew
 
 # 8) Conclusion
 Always keep in mind that this set is a beast to master. It *IS* possible, and it is possible to play it casually without worrying too much about the achievements.
-
-[Link for the save file on Year 4.](https://drive.google.com/file/d/1UHPaWmd8iqT0XcHiaHOcJm3XWpsiClP0/view?usp=sharing) Save 1, Cliff didn't moved out. Save 2, Black and Blue heart events for Cliff have been seen on Year 1. You're friends with Doug.
-
-File name: Harvest Moon - Friends of Mineral Town (USA)
-
-Rom hash: 80355C831A7A25B0F70DC021EBD344F1
