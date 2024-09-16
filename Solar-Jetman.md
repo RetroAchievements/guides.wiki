@@ -48,6 +48,7 @@ Item Procurement
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490127.png" id="shields">
+<a id="shields">
 
 [Find The Shield Upgrade (1)](https://retroachievements.org/achievement/420178)
 _Find the Shield Upgrade on a planet._
@@ -59,7 +60,7 @@ Once your pod is close to the item, it will automatically latch on and you can l
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490128.png" id="thrusters">
-
+<a id="thrusters">
 
 [Find The Thruster Upgrade (2)](https://retroachievements.org/achievement/420182)
 _Find the Thruster Upgrade on a planet._
@@ -71,6 +72,7 @@ After leaving your Mother Ship, head to the left and follow the contour of the p
 ---  
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490129.png" id="navigator">
+<a id="navigator">
 
 [Find The Map Upgrade (2)](https://retroachievements.org/achievement/420184)
 _Find the Map Upgrade on a planet._
@@ -84,6 +86,7 @@ This item is on Planet 2, **Mexomorf**. It will add a mapping device to your jet
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490189.png" id="absolutelynothing">
+<a id="absolutelynothing">
 
 [ABSOLUTELY NOTHING! (10)](https://retroachievements.org/achievement/420224)
 _Find a box of relics that are filled with absolutely nothing._
@@ -171,6 +174,7 @@ Super Shields are available for 500 points each and will show up in the store af
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490501.png" id="nippon">
+<a id="nippon">
 
 [The Original Sporty Jetpod (5)](https://retroachievements.org/achievement/434521)
 _Purchase the Nippon Sports Jetpod._
@@ -186,6 +190,7 @@ Coming up with the points for this is not terribly difficult as there are plenty
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490135.png" id="supermappingdevice">
+<a id="supermappingdevice">
 
 [The Super Mapping Device (5)](https://retroachievements.org/achievement/420235)
 _Purchase the Super Mapping Device_
@@ -222,6 +227,7 @@ Double Strength Thrusters are available for 1,000 points each and will show up a
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490500.png" id="italian">
+<a id="italian">
 
 [The Italian Job (5)](https://retroachievements.org/achievement/434520)
 _Purchase the Italian Racing Pod._
@@ -281,6 +287,7 @@ If you're feeling brave, you can try to achieve both this and [Cosmic Prospector
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490137.png" id="salvagescout">
+<a id="salvagescout">
 
 [Salvage Scout (5)](https://retroachievements.org/achievement/420230)
 _Earn a minimum of 25,000 points._
@@ -294,6 +301,7 @@ There are lots of ways to earn points, and playing through the game naturally sh
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490138.png" id="cosmicprospector">
+<a id="cosmicprospector">
 
 [Cosmic Prospector (5)](https://retroachievements.org/achievement/420199)
 _Earn a minimum of 50,000 points._
@@ -579,6 +587,7 @@ Connected Achievements:
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490175.png" id="escapemiplezur">
+<a id="escapemiplezur">
 
 [Escape Miplezur (10)](https://retroachievements.org/achievement/420332)
 _Fuel up, collect the warp ship piece and escape Miplezur._
@@ -621,6 +630,7 @@ Plunder the Planet
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490140.png" id="plunderedpreludon">
+<a id="plunderedpreludon">
 
 [Plundered Preludon (5)](https://retroachievements.org/achievement/420174)
 _Collect all towables on the planet._
@@ -635,6 +645,7 @@ _Collect all towables on the planet._
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490146.png" id="plunderedmexomorf">
+<a id="plunderedmexomorf">
 
 
 [Plundered Mexomorf (5)](https://retroachievements.org/achievement/420180)
@@ -655,6 +666,7 @@ There are four towable items in the secret area. If your jet pod explodes in the
 ---  
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490150.png" id="plunderedomebru">
+<a id="plunderedomebru">
 
 [Plundered Omebru (5)](https://retroachievements.org/achievement/420185)
 _Collect all towables on the planet._
@@ -672,6 +684,7 @@ _Collect all towables on the planet._
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490192.png" id="plunderedcorsoqwero">
+<a id="plunderedcorsoqwero">
 
 
 [Plundered Corso Qwero (5)](https://retroachievements.org/achievement/420188)
@@ -690,6 +703,7 @@ The fourth planet, **Corso Qwero**, is one of the more difficult planets and a m
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490193.png" id="plunderedbokky">
+<a id="plunderedbokky">
 
 [Plundered Bokky (5)](https://retroachievements.org/achievement/420189)
 _Collect all towables on the planet._
@@ -706,6 +720,7 @@ _Collect all towables on the planet._
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490160.png" id="plunderedlemonte">
+<a id="plunderedlemonte">
 
 [Plundered Lemonte (5)](https://retroachievements.org/achievement/420191)
 _Collect all towables on the planet._
@@ -722,6 +737,7 @@ _Collect all towables on the planet._
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490163.png" id="plunderedchorlton">
+<a id="plunderedchorlton">
 
 [Plundered Chorlton (5)](https://retroachievements.org/achievement/420192)
 _Collect all towables on the planet._
@@ -738,6 +754,7 @@ _Collect all towables on the planet._
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490166.png" id="plunderedshishkebab">
+<a id="plunderedshishkebab">
 
 [Plundered Shishkebab (5)](https://retroachievements.org/achievement/420225)
 _Collect all towables on the planet._
@@ -756,6 +773,7 @@ In a normal play session, this is the first planet you may have the **Italian Ra
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490169.png" id="plunderedzlaztordus">
+<a id="plunderedzlaztordus">
 
 [Plundered Zlaz Tordus (5)](https://retroachievements.org/achievement/420226)
 _Collect all towables on the planet._
@@ -776,6 +794,7 @@ This planet is divided into three main areas accessible by a left, middle, and r
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490172.png" id="plunderedshammygen">
+<a id="plunderedshammygen">
 
 [Plundered Shammy Gen (5)](https://retroachievements.org/achievement/420227)
 _Collect all towables on the planet._
@@ -796,6 +815,7 @@ This planet features a right entrance with a few available items, and a left ent
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490174.png" id="plunderedshankoo">
+<a id="plunderedshankoo">
 
 [Plundered Shankoo (10)](https://retroachievements.org/achievement/420196)
 _Collect all towables on the planet._
@@ -814,6 +834,7 @@ This planet is very large, with only one entrance that immediately branches out 
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490200.png" id="plunderedmiplezur">
+<a id="plunderedmiplezur">
 
 [Plundered Miplezur (10)](https://retroachievements.org/achievement/420228)
 _Collect all towables on the planet._
@@ -832,6 +853,7 @@ This planet is huge and everything is tucked away. Use of an online resource to 
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490178.png" id="plunderedurownd">
+<a id="plunderedurownd">
 
 [Plundered Urownd (10)](https://retroachievements.org/achievement/420198)
 _Collect all towables on the planet._
@@ -856,6 +878,7 @@ Planet Races
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490190.png" id="mexomorfrace">
+<a id="mexomorfrace">
 
 [Mexomorf Race (5)](https://retroachievements.org/achievement/420183)
 _From the entrance of the left pit, race through the planet and out the right pit within 1:23 minutes._
@@ -871,6 +894,7 @@ It may take a few tries to get it down but if you run out of time and the challe
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490196.png" id="chorltonrace">
+<a id="chorltonrace">
 
 [Chorlton Race (5)](https://retroachievements.org/achievement/420193)
 _From the planet entrance, race through the underwater cavern within 5 minutes 33 seconds. (No Warps)_
@@ -890,6 +914,7 @@ If time expires, the race can be reset by simply returning to your Mother Ship a
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490201.png" id="urowndrace">
+<a id="urowndrace">
 
 [Urownd Race (10)](https://retroachievements.org/achievement/420209)
 _Enter the planet. Race clockwise through the outside layer and the planet in under 1 minute 52 seconds._
@@ -910,6 +935,7 @@ Warps and Bonus Stages
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490141.png" id="areyouready">
+<a id="areyouready">
 
 [You Sure You Are Ready? (5)](https://retroachievements.org/achievement/420175)
 _Find the Warp in Stage 1 that takes you to Stage 7._
@@ -921,6 +947,7 @@ It helps to start blindly shooting into the cavern area as you approach it headi
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490143.png" id="preludonssecret">
+<a id="preludonssecret">
 
 [Preludon's Secret! (5)](https://retroachievements.org/achievement/420177)
 _Be quick and access the secret Cyberzone on Preludon._
@@ -936,6 +963,7 @@ This achievement leads directly into the [Money Grubber](#moneygrubber) achievem
 --- 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490147.png" id="notime">
+<a id="notime">
 
 [THERE IS NO TIME!! (5)](https://retroachievements.org/achievement/420181)
 _Make your way into the secret wormhole on Mexomorf._
@@ -949,6 +977,7 @@ Use the following password to go directly to Level 2 if you need to re-attempt: 
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490152.png" id="stage3warp">
+<a id="stage3warp">
 
 [Thread The Needle (5)](https://retroachievements.org/achievement/420187)
 _Gain access to the Omebru Warp Cyberzone without damaging any of the turrets protecting it._
@@ -962,6 +991,7 @@ Very shortly after entering the third planet, **Omebru**, you'll find a set of e
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490191.png" id="guardian">
+<a id="guardian">
 
 [Warp Guardian Destroyed. (5)](https://retroachievements.org/achievement/420186)
 _Reach the hidden Omebru Warp cyberzone, and destroy the guardian without losing a pod._
@@ -979,6 +1009,7 @@ You can use this password to go directly to **Omebru** if you don't want to play
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490157.png" id="bokkyssecret">
+<a id="bokkyssecret">
 
 [Bokky's Secret! (5)](https://retroachievements.org/achievement/420190)
 _Be quick and access the secret Cyberzone on Bokky._
@@ -990,6 +1021,7 @@ You only get one shot to go into the warp zone. If you miss it, the only way to 
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490161.png" id="stage6warp">
+<a id="stage6warp">
 
 [Lake Discovery (5)](https://retroachievements.org/achievement/420223)
 _Discover the subterranean lake's secret warp zone in Lemonte._
@@ -1003,6 +1035,7 @@ As this passage opens up into another lake-filled chamber, keep moving to the ri
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490167.png" id="planet8warp">
+<a id="planet8warp">
 
 [Did You forget anything? (5)](https://retroachievements.org/achievement/420194)
 _Find the Warp in Shishkebab that takes you to Urownd._
@@ -1014,6 +1047,7 @@ Use this password to go directly to **Shishkebab** or to reset the level if you 
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490144.png" id="moneygrubber">
+<a id="moneygrubber">
 
 [Money Grubber (10)](https://retroachievements.org/achievement/420179)
 _Exit Preludon with all 21 gems to be found on the planet._
@@ -1029,6 +1063,7 @@ The achievement unlocks on collection of the 21st total gem. If you miss a gem i
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490158.png" id="stage5secret">
+<a id="stage5secret">
 
 [Covetous Space Man (10)](https://retroachievements.org/achievement/420222)
 _Exit Bokky with all 21 gems to be found on the planet._
@@ -1044,6 +1079,7 @@ The achievement unlocks on collection of the 21st total gem. If you fail to coll
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490198.png" id="stage9secret">
+<a id="stage9secret">
 
 [Rapacious Loony (10)](https://retroachievements.org/achievement/420195)
 _Exit Zlaz Tordus with all 24 gems that can be found on the planet._
@@ -1062,6 +1098,7 @@ Low % Challenges
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490142.png" id="madman">
+<a id="madman">
 
 [The Mad Man Did It! (10)](https://retroachievements.org/achievement/420176)
 _Don't get the shields, find the Warp in Stage 1, then beat stage 7._
@@ -1085,6 +1122,7 @@ There is a way to game the system on this achievement - the logic checks to make
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/492276.png" id="lemontegauntlet">
+<a id="lemontegauntlet">
 
 [Bare Bones Lemonte Gauntlet (10)](https://retroachievements.org/achievement/436455)
 _Escape Lemonte with no upgrades except the Thruster and Maps, and no equipment equipped._
@@ -1101,6 +1139,7 @@ This achievement is essentially a skill check to see if you can finish a level o
 ---
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/492277.png" id="miplezurstruggle">
+<a id="miplezurstruggle">
 
 [The Miplezur Struggle Session (25)](https://retroachievements.org/achievement/436456)
 _Fuel up, collect the warp ship piece and escape Miplezur while using a standard pod with no upgrades(Map+Thrusters = OK)._
@@ -1122,6 +1161,7 @@ System Survivors
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490202.png" id="zandor">
+<a id="zandor">
 
 [Zandor Survivor (10)](https://retroachievements.org/achievement/420221)
 _Starting from Preludon, clear the Zandor System without losing a life._
@@ -1175,6 +1215,7 @@ Game Finishers
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490180.png" id="perfect">
+<a id="perfect">
 
 
 [It's Perfect (25)](https://retroachievements.org/achievement/420197)
@@ -1189,6 +1230,7 @@ Also worth noting that assembling the Warpship is not the end of the game and do
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490181.png" id="missionaccomplished">
+<a id="missionaccomplished">
 
 [Mission Accomplished (25)](https://retroachievements.org/achievement/420229)
 _Beat the game._
@@ -1211,6 +1253,7 @@ A final boss appears at the end. It's a large rock with five eyes that open and 
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490186.png" id="celestialsurvivor">
+<a id="celestialsurvivor">
 
 [Celestial Survivor (100)](https://retroachievements.org/achievement/420207)
 _Visit all of the core 12 planets (Planet 13 not included) and complete the game without losing a life in one play session._
@@ -1249,6 +1292,7 @@ The good news is that playing through the first two planets will get you [Shield
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/490204.png" id="ducktape">
+<a id="ducktape">
 
 [Ducktape And Bubblegum (50)](https://retroachievements.org/achievement/420200)
 _Beat the game by visiting only Planets: 1,7,8,13,12_
