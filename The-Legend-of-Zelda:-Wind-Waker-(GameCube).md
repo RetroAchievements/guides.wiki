@@ -1,18 +1,18 @@
 # Synopsis
-|||
-|-|-|
-| Set Difficulty | 5/10 |
-| Approximate time to master | 25-35 hours |
-| Minimum number of playthroughs needed | 1-2 |
-| Number of missable achievements | 21 (technically 22) |
-| Does difficulty affect achievements? | N/A |
-| Hardest achievement of the set | Either [Gotta Get 'Em All](https://retroachievements.org/achievement/431159) or [Lasting Trauma](https://retroachievements.org/achievement/444197) (Both 50 points) |
+| | |
+|:--|:--|
+|Set Difficulty|5/10
+|Approximate time to master|25-35 hours
+|Minimum number of playthroughs needed |1-2
+|Number of missable achievements|21 (technically 22)
+|Does difficulty affect achievements?|N/A
+|Hardest achievement of the set|Either [Gotta Get 'Em All](https://retroachievements.org/achievement/431159) or [Lasting Trauma](https://retroachievements.org/achievement/444197) (50 points each)
 
 # Game Introduction
 
 The Legend of Zelda: Wind Waker is a fun romp across a flooded Hyrule. The graphics offer a more artistic/cartoony vibe making you feel like you are on a grand adventure. The game received mostly positive reviews, though some were not a fan of the sailing mechanic or the end game side quest. Those that have played [Metroid Prime](https://retroachievements.org/game/3154) will recognize some of the end bits.
 
-The game has been remastered in [an HD Release for the WiiU](https://retroachievements.org/game/13243). The vast majority of the game is the same, with the primary difference being a new item in the Swift Sail, some modified quests/rewards, and better Pictograph recognition. Should Wind Waker HD get an achievement set, this guide should work well enough for that release.
+The game has been remastered in [an HD Release for the Wii U](https://retroachievements.org/game/13243). The vast majority of the game is the same, with the primary difference being a new item in the Swift Sail, some modified quests/rewards, and better Pictograph recognition. Should the Wii U get supported and Wind Waker HD get an achievement set, this guide should work well enough for that release.
 
 # Set Introduction
 
@@ -20,9 +20,9 @@ The game has been remastered in [an HD Release for the WiiU](https://retroachiev
 
 There are 126 achievements in Wind Waker. 21 of them are marked as missable, with one additional cheevo needing a missable mark. 28 are marked as progression. There's only one win condition achievement to defeat Ganondorf.
 
-## WiiU
+## Wii U
 
-This section will be filled in when the set comes out.
+This section will be filled in whenever the set comes out.
 
 # General Tips
 
@@ -46,9 +46,9 @@ On rescuing Tingle in the GameCube version, you will receive the Tingle Tuner. T
 
 ## The Tingle Bottle
 
-If on the WiiU version, you will receive the Tingle Bottle instead. This allows sending and receiving messages and pictographs through Miiverse. At least, it would if there was a solid connection to a working Miiverse server. As Nintendo's Miiverse server is down, this item is functionally useless at this point.
+If on the Wii U version, you will receive the Tingle Bottle instead. This allows sending and receiving messages and pictographs through Miiverse. At least, it would if there was a solid connection to a working Miiverse server. As Nintendo's Miiverse server is down, this item is functionally useless at this point.
 
-The equivalent of [Ignoramus Idolatry](https://retroachievements.org/achievement/431156) can be achieved in the WiiU version. The treasure chests still exist. You just have to use regular bombs instead of Tingle Bombs.
+The equivalent of [Ignoramus Idolatry](https://retroachievements.org/achievement/431156) can be achieved in the Wii U version. The treasure chests still exist. You just have to use regular bombs instead of Tingle Bombs.
 
 # Playthrough
 
@@ -134,7 +134,7 @@ If we are to rescue Aryll and the others, we must prepare for the journey. Of co
 
 There are a few sidequests worth doing while you are here. One of them leads to actual story progression later on, so it's worth taking this detour.
 
-Start things off by going to the Windfall Jail. You'll find Tingle inside the jail. Nearby should be a hidden switch: step on it. You'll receive both the Tingle Tuner (Tingle Bottle in the WiiU version) and the special chart, Tingle's Chart, from the recently freed fairy-man. Go into his jail and crawl through the maze successfully to get the Picto Box.
+Start things off by going to the Windfall Jail. You'll find Tingle inside the jail. Nearby should be a hidden switch: step on it. You'll receive both the Tingle Tuner (Tingle Bottle in the Wii U version) and the special chart, Tingle's Chart, from the recently freed fairy-man. Go into his jail and crawl through the maze successfully to get the Picto Box.
 
  ![](https://media.retroachievements.org/Badge/497261.png) [Otherworldly Connection (3)](https://retroachievements.org/achievement/399846) (**GameCube Only**)
 
@@ -148,7 +148,7 @@ _Complete Lenzo's pictograph sidequest._
 
 With the Picto Box, you can visit Lenzo's shop and start the journey to become an apprentice. You have three pictures to take: one of Garrickson putting mail in the post box, one of Gossack being startled in the Cafe Bar, and one of Anton and Linda glancing at each other. Do so and you'll get a Joy Pendant.
 
-Note that if you are on the WiiU version, you will get the Deluxe Picto Box immediately instead of a Joy Pendant.
+Note that if you are on the Wii U version, you will get the Deluxe Picto Box immediately instead of a Joy Pendant.
 
  ![](https://media.retroachievements.org/Badge/497248.png) [Stirred Up the Hive (5)](https://retroachievements.org/achievement/399848) 
 
@@ -195,7 +195,7 @@ _Cross the gap with the lava jet on the exterior of Dragon Roost Cavern without 
 
 As you make your way across Dragon Roost Cavern, you'll end up outside temporarily. Climb the tall ladder and you'll see the gap in question. In order to get across without using the wooden planks or the Deku Leaf (which you won't even **have** at this point), ask for the Tingle Balloon via the Tingle Tuner. Wait for the rupees to be subtracted and a target to appear below you, then simply walk across the air to the other side.
 
-As this cheevo requires the Tingle Tuner, WiiU owners will not be able to replicate this feat.
+As this cheevo requires the Tingle Tuner, Wii U users will not be able to replicate this feat.
 
  ![](https://media.retroachievements.org/Badge/495671.png) [Rope a Dope (5)](https://retroachievements.org/achievement/406873) (**Progression**)
 
@@ -209,7 +209,7 @@ _Open all treasure chests in Dragon Roost Cavern._
 
 I will advise looking at [the list of Dragon Roost Cavern Checks](https://twwrando.com/index.php/Dragon_Roost_Cavern#Checks) for this one, courtesy of [blipblo](https://retroachievements.org/user/blipblo).
 
-Note that two of the chests are Tingle Tuner chests. If on the GameCube version, use the Tingle Bombs from the Tingle Tuner to activate them. If on the WiiU version, come back here and use Bombs on those spots instead.
+Note that two of the chests are Tingle Tuner chests. If on the GameCube version, use the Tingle Bombs from the Tingle Tuner to activate them. If on the Wii U version, come back here and use Bombs on those spots instead.
 
  ![](https://media.retroachievements.org/Badge/502207.png) [Jewel of Power (5)](https://retroachievements.org/achievement/406873) (**Progression**)
 
@@ -269,19 +269,19 @@ _Obtain the Deluxe Picto Box._
 
 You can also visit Lenzo's Shop with the bottled Firefly at this time. Bring it to him and you'll gain the Deluxe Picto Box.
 
-Doing the same thing in the WiiU version will instead give you a Joy Pendant, though the game will at least acknowledge how things have changed.
+Doing the same thing in the Wii U version will instead give you a Joy Pendant, though the game will at least acknowledge how things have changed.
 
  ![](https://media.retroachievements.org/Badge/490211.png) [That's Cute (3)](https://retroachievements.org/achievement/431158) 
 
 _Obtain a figurine in the Nintendo Gallery._
 
-You have to head back to Forest Haven, so why not stop at Dragon Roost Island for a bit? You are allowed to take three pictographs (12 on the WiiU version), so may as well fill in the slots while we have space.
+You have to head back to Forest Haven, so why not stop at Dragon Roost Island for a bit? You are allowed to take three pictographs (12 on the Wii U version), so may as well fill in the slots while we have space.
 
 Head towards the Postman's Desk, and take the nearby exit. Kogoli should be there: play the Song of Passing if you don't see him. Take his picture. You have until Medli awakens as a sage to do this, but best to get it now and not forget.
 
 Bring the photo with you (alongside whoever else you decided to photograph) to the Nintendo Gallery on Forest Haven. If you hit the crystal to open the way, a ladder will be available for you to climb, skipping the need to get to the top of Forest Haven every time. Enter the gallery, and give Carlov the picture of Kogoli. Step outside and play the Song of Passing twice, then re-enter. Speak to Carlov to have the cheevo pop.
 
-WiiU owners can give 12 photos at a time instead of just one. Take advantage of this opportunity!
+Wii U users can give 12 photos at a time instead of just one. Take advantage of this opportunity!
 
  ![](https://media.retroachievements.org/Badge/500818.png) [Back at Ya...Fivefold! (3)](https://retroachievements.org/achievement/439030) (**Progression**)
 
@@ -297,13 +297,13 @@ Upon defeating Mothula, the Boomerang is now yours.
 
 _Open all treasure chests in the Forbidden Woods._
 
-I will advise looking at [the list of Forbidden Woods Checks](https://twwrando.com/index.php/Forbidden_Woods#Checks) for this one. Utilize Tingle Bombs for the one chest, or come back here with regular bombs if you are on the WiiU.
+I will advise looking at [the list of Forbidden Woods Checks](https://twwrando.com/index.php/Forbidden_Woods#Checks) for this one. Utilize Tingle Bombs for the one chest, or come back here with regular bombs if you are on the Wii U.
 
  ![](https://media.retroachievements.org/Badge/495403.png) [It's Got What Plants Crave (10)](https://retroachievements.org/achievement/406872) (**Missable**)
 
 _Defeat Kalle Demos without attacking its core._
 
-You'll have to step out of Forbidden Woods for a time and go back to the Forest Haven interior. Fill a bottle with the water inside. It's magical Forest Water: for 20 minutes (30 on the WiiU), you can use it as many times as you want. Now, bring it with you to the boss room.
+You'll have to step out of Forbidden Woods for a time and go back to the Forest Haven interior. Fill a bottle with the water inside. It's magical Forest Water: for 20 minutes (30 on the Wii U), you can use it as many times as you want. Now, bring it with you to the boss room.
 
 Kalle Demos hangs above the room, suspected by creepy tentacles/vines. Use the Boomerang to send him down, making him vulnerable. Use the Forest Water and instantly win.
 
@@ -403,7 +403,7 @@ No matter how you defeat the Darknut, the Bow is your reward.
 
 _Open all treasure chests in the Tower of the Gods._
 
-I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Tower_of_the_Gods_(dungeon)#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the WiiU.
+I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Tower_of_the_Gods_(dungeon)#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the Wii U.
 
  ![](https://media.retroachievements.org/Badge/496591.png) [A Bell of Awakening (10)](https://retroachievements.org/achievement/430038) (**Progression**)
 
@@ -497,7 +497,7 @@ _Learn Tetra's true identity._
 <strong>Missable Photo Opportunity: Tetra</strong>
 </pre></big>
 
-Both you and Tetra are now in Hyrule. The cheevo is easy to earn: return to the Master Sword chamber. The pictograph, however, can be tricky. Tetra likes to follow you. WiiU owners should consider Selfie Mode, but GameCube owners will have to consider rolling away a bit, then turning around to get a good picture. You have to do this in either the outside courtyard or the main hall: once you enter the chamber, it is too late.
+Both you and Tetra are now in Hyrule. The cheevo is easy to earn: return to the Master Sword chamber. The pictograph, however, can be tricky. Tetra likes to follow you. Wii U owners should consider Selfie Mode, but GameCube owners will have to consider rolling away a bit, then turning around to get a good picture. You have to do this in either the outside courtyard or the main hall: once you enter the chamber, it is too late.
 
 ## Part 7: Flying to the Earth
 
@@ -563,7 +563,7 @@ The Mirror Shield is yours after defeating the Stalfos.
 
 _Open all treasure chests in the Earth Temple._
 
-I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Earth_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the WiiU.
+I will advise looking at [the list of Earth Temple Checks](https://twwrando.com/index.php/Earth_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the Wii U.
 
  ![](https://media.retroachievements.org/Badge/506101.png) [Re-energized (5)](https://retroachievements.org/achievement/430138) (**Progression**)
 
@@ -627,7 +627,7 @@ If there are any additional monsters remaining, defeat them and then you will ga
 
 _Open all treasure chests in the Wind Temple._
 
-I will advise looking at [the list of Wind Temple Checks](https://twwrando.com/index.php/Wind_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the WiiU.
+I will advise looking at [the list of Wind Temple Checks](https://twwrando.com/index.php/Wind_Temple#Checks) for this one. Utilize Tingle Bombs for the one chest, or regular bombs if you are on the Wii U.
 
  ![](https://media.retroachievements.org/Badge/490205.png) [Ignoramus Idolatry (10)](https://retroachievements.org/achievement/431156) 
 
@@ -659,7 +659,7 @@ Most of the Fishmen have mentioned various locations of the "Triumph Forks". You
 
 Do you remember Tingle? He gave you the IN-credible chart pointing to where the Triforce Charts are located. (How he knows of them in the first place is a mystery for another day.) He has the power to make the charts legible...for 398 rupees. Once deciphered, you can treat them as treasure charts and salvage them from the depths of the ocean.
 
-WiiU owners will be lucky and only have to decipher three charts. The other five are replaced with the actual pieces.
+Wii U owners will be lucky and only have to decipher three charts. The other five are replaced with the actual pieces.
 
 |Location|Details|
 |--------|-------|
@@ -692,7 +692,7 @@ Take the other exit out of Hyrule Castle. Go down the archway and you'll eventua
 <strong>Missable Photo Opportunity: Gohma, Kalle Demos, Jalhalla, Molgera</strong>
 </pre></big>
 
-To continue on, you must go through mini trials of four previous dungeons: Dragon Roost Cavern, Forbidden Woods, Earth Temple, and Wind Temple. Use what you've learned in each dungeon and you should be able to make it to the other side. Ganondorf apparently started to take lessons from Dr. Wily because the four guardians want a rematch with you! They can be defeated with the same strategies as before...and in fact, they must be. You can't use any weapons that you gained later on in the journey! Only the Deluxe Picto Box is guaranteed to be available if you have it, so use it to get any pictures you have missed. I think the WiiU version allows re-fighting these four bosses as many times as necessary, but GameCube owners will only get the one shot.
+To continue on, you must go through mini trials of four previous dungeons: Dragon Roost Cavern, Forbidden Woods, Earth Temple, and Wind Temple. Use what you've learned in each dungeon and you should be able to make it to the other side. Ganondorf apparently started to take lessons from Dr. Wily because the four guardians want a rematch with you! They can be defeated with the same strategies as before...and in fact, they must be. You can't use any weapons that you gained later on in the journey! Only the Deluxe Picto Box is guaranteed to be available if you have it, so use it to get any pictures you have missed. I think the Wii U version allows re-fighting these four bosses as many times as necessary, but GameCube owners will only get the one shot.
 
 After taking on the four trials, you will progress through a creepy passageway a strange pig wall ahead, and two passageways to the sides. Enter the right door and observe the lit torches. Now head to the room opposite you and hit the switches with your Boomerang in the correct order. You will activate a portal you can use with the King of Red Lions to head back to the Great Sea via Forsaken Fortress. When you are ready, head back to the torch room and jump down to the Tower Maze.
 
@@ -790,7 +790,7 @@ _Collect all Treasure Charts._
 
 Collect all of the Treasure Charts that require opening them to view a treasure spot and dig with the Grapple Claw. You do not have to dig up every treasure. The Triforce Charts do not count for these.
 
-The GameCube version has 41 Treasure Charts, whereas the WiiU version has 46 Treasure Charts.
+The GameCube version has 41 Treasure Charts, whereas the Wii U version has 46 Treasure Charts.
 
  ![](https://media.retroachievements.org/Badge/496590.png) [High Seas Heist (10)](https://retroachievements.org/achievement/431149) 
 
@@ -838,7 +838,7 @@ _Cure all 8 withered tree sprouts within 20 minutes._
 
 This one starts at Forest Haven, but you will end up visiting 8 distinct islands as you go. Each tree is mentioned on their specific island. The reward will be granted if all 8 are watered before the silent timer expires and the Forest Water is no longer sparkly.
 
-The WiiU version has a longer time limit of 30 minutes, and you can see how long the timer lasts.
+The Wii U version has a longer time limit of 30 minutes, and you can see how long the timer lasts.
 
 # The Great Sea Atlas
 
@@ -848,7 +848,7 @@ Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 200
 
 Each island will have points of interest and specific cheevos that are not covered in the story playthrough above. There may be some overlap, but not much.
 
-Note that the majority of the descriptions found assume the GameCube version. The WiiU version changes some items around, and places five rewards behind new treasure charts that replace the Triforce charts. There shouldn't be many difficulties, however.
+Note that the majority of the descriptions found assume the GameCube version. The Wii U version changes some items around, and places five rewards behind new treasure charts that replace the Triforce charts. There shouldn't be many difficulties, however.
 
 ## Multiple Islands
 
@@ -988,7 +988,7 @@ _Obtain the Hero's Charm._
 
 This cheevo's activation is specific to the GameCube version. Simply turn in a total of 41 Joy Pendants to Mrs. Marie and she'll give you this charm.
 
-If you attempt to do this on the WiiU version, you will instead receive Treasure Chart 45. Following this chart will eventually give you 200 additional rupees.
+If you attempt to do this on the Wii U version, you will instead receive Treasure Chart 45. Following this chart will eventually give you 200 additional rupees.
 
  ![](https://media.retroachievements.org/Badge/482090.png) [Impervious (5)](https://retroachievements.org/achievement/423387) 
 
@@ -1036,7 +1036,7 @@ Bid smart, and the Treasure Chart is yours.
 |Joy Pendant|40 Rupees|
 |Treasure Chart 38|60 Rupees|
 |Piece of Heart|80 Rupees|
-|Swift Sail (WiiU)|100 Rupees|
+|Swift Sail (Wii U)|100 Rupees|
 
  ![](https://media.retroachievements.org/Badge/500868.png) [Invisible, But Not Intangible (5)](https://retroachievements.org/achievement/444196) 
 
@@ -1062,7 +1062,7 @@ This is missable because each Blue ChuChu Jelly can only be encountered once, an
 |Treasure Chart 31|Using the Deluxe Picto Box, take a picture of the Full Moon. Speak to Kamo during the day (he sits on the steps) and show the picture.|
 |Treasure Chart 33|Take a picture of Minenco, and show it to her. You are allowed to re-use the rendevous encounter if it's good.|
 |Piece of Heart|Buy more trade items from Zunari. Instead of trading them, place them on the 14 pedestals around the outside of Windfall. The pedestals inside of buildings do not count for this. Once all 14 are placed, speak to Kamo on the bench by Zunari's Shop and you'll get this Piece of Heart.|
-|GREG (The Green Rupee of Eternal Glory) (or 50 rupees on the WiiU version)|Salvage when you view Treasure Chart 18.|
+|GREG (The Green Rupee of Eternal Glory) (or 50 rupees on the Wii U version)|Salvage when you view Treasure Chart 18.|
 
 ## Pawprint Isle
 
@@ -1146,7 +1146,7 @@ Use the Skull Hammer to access this Great Fairy.
 
 |Point of Interest|How to Obtain|
 |-----------------|-------------|
-|Bottle|Purchase for 500 rupees. WiiU owners won't need a wallet for this one, but if you are on GameCube, hope you have one!|
+|Bottle|Purchase for 500 rupees. Wii U owners won't need a wallet for this one, but if you are on GameCube, hope you have one!|
 |Treasure Chart 4|Purchase for 900 rupees. Hope you have a wallet!|
 |Piece of Heart|Purchase for 950 rupees. Hope you have a wallet!|
 |Grotto Cave/Treasure Chart 37|Use Bombs to blow up the rocks and get into this grotto. Defeat the Keese inside.|
@@ -1631,11 +1631,11 @@ Each time you complete the course, 10 seconds is taken off the time. It's not kn
 
 The Nintendo Gallery is one of the first collection sidequests that speedrunners like to skip in 100% races, and for good reason. This quest requires constant vigilance in making sure you take all of your Pictographs correctly: a single mistake can force a second run.
 
-As a reminder, you must first earn earn the Deluxe Picto Box. GameCube users must earn [Apprentice Pictographer](https://retroachievements.org/achievement/404243) and [Let There Be Light](https://retroachievements.org/achievement/430033). WiiU owners only need to become the Apprentice Pictographer for the Deluxe Picto Box. Then, you must photograph everyone.
+As a reminder, you must first earn earn the Deluxe Picto Box. GameCube users must earn [Apprentice Pictographer](https://retroachievements.org/achievement/404243) and [Let There Be Light](https://retroachievements.org/achievement/430033). Wii U users only need to become the Apprentice Pictographer for the Deluxe Picto Box. Then, you must photograph everyone.
 
 The Picto Box can only carry three pictures at a time. When you take a picture, you must hope to have a good view of the face and body. Visit Carlov in Forest Haven to turn any good pictures to figurines. Carlov can only turn one pictograph into a figurine per day. Utilize the Song of Passing (via [From Dusk 'til Dawn](https://retroachievements.org/achievement/439047)) to have this process go by quicker.
 
-WiiU owners are able to take 12 pictures a day, and have all of them converted to figurines at once. Furthermore, a notice will appear when taking a Pictograph whether it will be good enough for Carlov to use. While the usage of the Tingle Bottle is not available for additional images, that is an optional tool in this case.
+Wii U users are able to take 12 pictures a day, and have all of them converted to figurines at once. Furthermore, a notice will appear when taking a Pictograph whether it will be good enough for Carlov to use. While the usage of the Tingle Bottle is not available for additional images, that is an optional tool in this case.
 
 There are some Legendary Pictographs that are a part of this quest. Every night, Lenzo offers these for sale at 50 rupees a-piece. The picture you get is based on the moon phase. Not every character is available immediately: certain cutscenes and events must take place for them to be available. As such, it's best to knock all of these out at once when you complete the Triforce.
 
@@ -1675,7 +1675,7 @@ Knuckle is also missable in the GameCube version: make sure to get his pictograp
 |Tingle|The top of Tingle Island Tower|
 |Ankle|The guy in red clothes rotating Tingle Island Tower|
 |David Jr.|The guy in white clothes rotating Tingle Island Tower|
-|Knuckle|The guy in blue clothes on the base of Tingle Island. GameCube users needs to complete the Tingle Tuner tasks, while WiiU users need to find the Tingle Statues first instead.|
+|Knuckle|The guy in blue clothes on the base of Tingle Island. GameCube users needs to complete the Tingle Tuner tasks, while Wii U users need to find the Tingle Statues first instead.|
 
 ## Windfall Island Room
 
@@ -1766,7 +1766,7 @@ Any of the non-unique mini-bosses can found in the Savage Labyrinth.
 |Puppet Ganon|Ganon's Tower as the penultimate boss. Consider saving and quitting after getting a picture but before defeating him.|
 |Molgera|Wind Temple Boss, Ganon's Tower rematch.|
 |Kalle Demos|Forbidden Woods Boss, Ganon's Tower rematch. You can get a picture of Kalle Demos while it's hanging on the ceiling.|
-|Gohma|Dragon Roost Cavern Boss (WiiU or New Game Plus), Ganon's Tower rematch.|
+|Gohma|Dragon Roost Cavern Boss (Wii U or New Game Plus), Ganon's Tower rematch.|
 |Big Octo|The waters by Seven-Star Isles, Tingle Island, Fire Mountain, Private Oasis, Diamond Steppe Island, Two-Eye Reef|
 
 ## Enemies Room
