@@ -2,6 +2,9 @@
 
 ![outbreak](https://github.com/RetroAchievements/guides/assets/59191719/12ace613-4f25-47b7-90fb-58bd75904f5f)
 
+> [!IMPORTANT]  
+> This guide is not intended to be a walkthrough on how to beat each scenario or the game itself, as there are multiple strategies depending on the character and difficulty. However, it will provide tips and videos to help you progress toward mastering the set.
+
 #### About SP Items
 
 > [!NOTE]
