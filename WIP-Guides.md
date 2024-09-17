@@ -1,4 +1,5 @@
 List of WIP Guides (Alphabetical, ordered by console and company) 
+
 ## Nintendo
 
 ### Game Boy
@@ -32,12 +33,14 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |:--|:--|:--|
 |Beetle King|[WIP]((WIP)-Beetle-King)|[17858](https://retroachievements.org/game/17858)
 |Final Fantasy IV|[WIP]((WIP)-Final-Fantasy-IV-(NDS))|[9994](https://retroachievements.org/game/9994)
+
 ## Atari
 
 ### Atari 2600
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |Phoenix|[WIP]((WIP)-Phoenix-(Atari-2600))|[16351](https://retroachievements.org/game/16351)
+
 ## Sony
 
 ### PlayStation
@@ -57,12 +60,6 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Incredible Hulk, The: Ultimate Destruction|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-The-Incredible-Hulk:-Ultimate-Destruction)|[19198](https://retroachievements.org/game/19198)
 |Resident Evil Outbreak|[WIP]((WIP)-Resident-Evil-Outbreak-(PS2))|[5761](https://retroachievements.org/game/5761)
 
-## Sega
-
-### Genesis/Mega Drive
-|Game|Guide/Status|RA Page|
-|:--|:--|:--|
-|Warsong|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Warsong)|[2157](https://retroachievements.org/game/2157)
 ## Other
 
 ### Arcade
