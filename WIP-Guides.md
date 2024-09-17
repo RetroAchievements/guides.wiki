@@ -30,6 +30,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
+|Beetle King|[WIP]((WIP)-Beetle-King)|[17858](https://retroachievements.org/game/17858)
 |Final Fantasy IV|[WIP]((WIP)-Final-Fantasy-IV-(NDS))|[9994](https://retroachievements.org/game/9994)
 ## Atari
 
@@ -49,9 +50,10 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### PlayStation 2
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|Final Fantasy XII: International Zodiac Job System|[WIP]()|[5803](https://retroachievements.org/game/5803)
+|Final Fantasy XII: International Zodiac Job System|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Final-Fantasy-XII:-International-Zodiac-Job-System-(PS2))|[5803](https://retroachievements.org/game/5803)
 |Grand Theft Auto: San Andreas|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Grand-Theft-Auto:-San-Andreas)|[2772](https://retroachievements.org/game/2772)
 |Gregory Horror Show|[Heavy WIP]((WIP)-Gregory-Horror-Show-(PlayStation-2))|[19128](https://retroachievements.org/game/19128)
+|Harry Potter and the Chamber of Secrets|[Heavy WIP]((WIP)-Harry-Potter-and-the-Chamber-of-Secrets)|[20721](https://retroachievements.org/game/20721)
 |Incredible Hulk, The: Ultimate Destruction|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-The-Incredible-Hulk:-Ultimate-Destruction)|[19198](https://retroachievements.org/game/19198)
 |Resident Evil Outbreak|[WIP]((WIP)-Resident-Evil-Outbreak-(PS2))|[5761](https://retroachievements.org/game/5761)
 
