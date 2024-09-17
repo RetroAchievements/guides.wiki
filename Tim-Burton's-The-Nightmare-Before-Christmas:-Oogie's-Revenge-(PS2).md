@@ -3,29 +3,28 @@
 </p>
 
 # Summary
-* **Estimated Difficulty**: 6/10
-* **Approximate Time for Mastery**: 20h+
-* **Minimum Playthroughs for Mastery**: 2 (1 on Nightmare Mode to do everything, 1 for speedrun)
-* **Missable Achievements**: 0
-* **Difficulty Specific Achievements**: 16 (on Nightmare Mode)
-* **Most Difficult Achievements**: [You Faced My Rage](https://retroachievements.org/achievement/224635), [A Filthy Finale](https://retroachievements.org/achievement/224851), [The Seven Holidays King](https://retroachievements.org/achievement/224865)
-* **Free-roam/Level Select After Beating the Game?**: Yes, chapters can be selected at anytime.
-* **Save System?**: Manual Save, with 5 save slots available (can only save after finishing a chapter, or by speaking to Mr. Hyde to save while in a chapter).
-* **Stackable Achievements?**: Yes, getting the S Rank achievement will also earn you the lower ranks achievements.
-* **Anything that Disables Achievements?**: Yes. Because the linked game is european, you're required to select **60hz** Video Mode to be able to earn achievements. Using cheats will also get them disabled.
+* **Estimated Difficulty:** 6/10
+* **Approximate Time for Mastery:** 20h+
+* **Minimum Playthroughs for Mastery:** 2 (1 on Nightmare Mode to do everything, 1 for speedrun)
+* **Missable Achievements:** 0
+* **Difficulty Specific Achievements:** 16 (on Nightmare Mode)
+* **Most Difficult Achievements:** [You Faced My Rage](https://retroachievements.org/achievement/224635), [A Filthy Finale](https://retroachievements.org/achievement/224851), [The Seven Holidays King](https://retroachievements.org/achievement/224865)
+* **Free-roam/Level Select After Beating the Game?:** Yes, chapters can be selected at any time.
+* **Save System?:** Manual Save, with 5 save slots available (can only save after finishing a chapter, or by speaking to Mr. Hyde to save while in a chapter).
+* **Stackable Achievements?:** Yes, getting the S Rank achievement will also earn you the lower rank achievements.
+* **Anything that Disables Achievements?:** Yes. Because the linked game is from the European region, you're required to select **60hz** Video Mode to be able to earn achievements. Using cheats will also disable them.
 
 # Credits
-Achievement Set Author: [Bryan1150](https://retroachievements.org/user/Bryan1150)\
-RAGuide Author: [PenguGG](https://retroachievements.org/user/PenguGG)
-
-The defunct site Pumpkin Patch, that contained many tips and informations about the game and more.\
-[bullseye strider](https://www.youtube.com/@hiryualastor), for its video walktrough, showcasing some useful strategies and tricks.
+* Achievement Set Author: [Bryan1150](https://retroachievements.org/user/Bryan1150)
+* RAGuide Author: [PenguGG](https://retroachievements.org/user/PenguGG)
+* The defunct site Pumpkin Patch, that contained many tips and informations about the game and more.
+* [bullseye strider](https://www.youtube.com/@hiryualastor), for its video walktrough, showcasing some useful strategies and tricks.
 
 # Introduction
 
-Welcome to the RA guide for **Tim Burton's The Nightmare Before Christmas: Oogie's Revenge** for the PS2!
+Welcome to the RA guide for **Tim Burton's The Nightmare Before Christmas: Oogie's Revenge** on the PS2!
 
-The game released in 2005 for PS2 and XBOX, developed by **CAPCOM**, and it proposes itself as a sequel to the 1993 movie **Tim Burton's The Nightmare Before Christmas**. The game strikes some similiarity to Devil May Cry, like the combat and its combo counter, the exploration with its secret areas that contain upgrades or collectibles, and the ranking system based on performance. All the while it keeps true to the artistic style of the film. It also features re-arranged music from the film that gets used especially during boss fights, transforming them more into a duet. The game was also released alongside another game, developed by **Tose**, that features a story taking place before the events of the film, sort of an origin story, called **Tim Burton's The Nightmare Before Christmas: The Pumpkin King**.
+The game released in 2005 for PS2 and Xbox, developed by Capcom and it proposes itself as a sequel to the 1993 movie **Tim Burton's The Nightmare Before Christmas**. The game strikes some similiarity to Devil May Cry, like the combat and its combo counter, the exploration with its secret areas that contain upgrades or collectibles, and the ranking system based on performance. All the while it keeps true to the artistic style of the film. It also features re-arranged music from the film that gets used especially during boss fights, transforming them more into a duet. The game was also released alongside another game, developed by TOSE, that features a story taking place before the events of the film, sort of an origin story, called **Tim Burton's The Nightmare Before Christmas: The Pumpkin King**.
 
 The game takes place some time after the events of the film. Jack Skellington, yet again, found the latest Halloween celebration boring. Seeking for ideas, he goes to Doctor Finkelstein for advice in how to make Halloween more scary and. The Doctor gives him his newest creation: SOUL ROBBER! A green slime that acts like a whip, even capable of grabbing stuff with ease. Jack decides to leave Halloween Town with the Doctor's gift in search for new ideas, and leaves the Doctor in charge of the town. But Lock, Shock, and Barrel took this opportunity to stitch back together Oogie Boogie. He then began to plot his revenge against Halloween Town, but not only that - he also plans to take over all the other holidays, to become the **Seven Holidays King**. When Jack comes back to his Town, he notices that something was off in his town, and that the new inhabitants are not exactly friendly towards him.
 
@@ -36,13 +35,13 @@ The game takes place some time after the events of the film. Jack Skellington, y
 **Normal Controls**
 
 ![STICK L](https://github.com/RetroAchievements/guides/assets/133049176/b8ba627a-ceb8-4901-9c49-375d02691bd0): Move Jack\
-![UP](https://github.com/RetroAchievements/guides/assets/133049176/d6212521-ea50-4ecc-920a-76faf7e7760a) / ![RIGHT](https://github.com/RetroAchievements/guides/assets/133049176/7788dcc2-c397-461c-837e-1ae2120af3d2) / ![DOWN](https://github.com/RetroAchievements/guides/assets/133049176/7ea76aac-cd2a-4076-8437-f49e99dc0fae) / ![LEFT](https://github.com/RetroAchievements/guides/assets/133049176/e181fdc7-e47f-45f9-b750-ae154fa7e95e) : Taunt \ Move cursor\
+![UP](https://github.com/RetroAchievements/guides/assets/133049176/d6212521-ea50-4ecc-920a-76faf7e7760a)/![RIGHT](https://github.com/RetroAchievements/guides/assets/133049176/7788dcc2-c397-461c-837e-1ae2120af3d2)/![DOWN](https://github.com/RetroAchievements/guides/assets/133049176/7ea76aac-cd2a-4076-8437-f49e99dc0fae)/![LEFT](https://github.com/RetroAchievements/guides/assets/133049176/e181fdc7-e47f-45f9-b750-ae154fa7e95e): Taunt/Move cursor\
 ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/98f8ef87-9020-4138-af08-532a1461c244): Dodge\
 ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/98f8ef87-9020-4138-af08-532a1461c244) ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/98f8ef87-9020-4138-af08-532a1461c244) ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/98f8ef87-9020-4138-af08-532a1461c244): Jump\
-![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/446552a0-77b6-4568-8abe-b8f34be63605): Interact / Confirm\
+![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/446552a0-77b6-4568-8abe-b8f34be63605): Interact/Confirm\
 ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56): Cancel\
 ![L1](https://github.com/RetroAchievements/guides/assets/133049176/1a49e409-5d18-42d8-ad96-de75ffa7fa26): Change into the Pumpkin King or revert back to Jack\
-![R1](https://github.com/RetroAchievements/guides/assets/133049176/79ec18d4-154e-47d8-b6a0-1f944cd27943): Change into the Santa Jack or revert back to Jack\
+![R1](https://github.com/RetroAchievements/guides/assets/133049176/79ec18d4-154e-47d8-b6a0-1f944cd27943): Change into Santa Jack or revert back to Jack\
 ![SELECT](https://github.com/RetroAchievements/guides/assets/133049176/7076afcd-fd90-4938-8681-f026637e6185): Open map of the current area\
 ![START](https://github.com/RetroAchievements/guides/assets/133049176/54e3b0c9-94f3-49dc-9ec6-246c3e4f1ab6): Open pause menu
 
@@ -50,9 +49,9 @@ The game takes place some time after the events of the film. Jack Skellington, y
 
 ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6): Normal attack (number of attacks based on Lvl of Soul Robber, up to 4)\
 ![STICK L](https://github.com/RetroAchievements/guides/assets/133049176/8d28d822-a9b6-43fa-bd77-590e766aeb4e) (full circle motion) ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6): Soul Spin\
-![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6) (hold): Empowered normal attack / Empowered Soul Spin\
+![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6) (hold): Empowered normal attack/Empowered Soul Spin\
 ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/80cfd600-6799-47eb-ac87-dbebd34ca355): Grab enemies\
-![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/80cfd600-6799-47eb-ac87-dbebd34ca355) ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6): Throw grabbed enemies\
+![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/80cfd600-6799-47eb-ac87-dbebd34ca355)![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6): Throw grabbed enemies\
 ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/80cfd600-6799-47eb-ac87-dbebd34ca355) (repeatedly): Soul Slam\
 ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/80cfd600-6799-47eb-ac87-dbebd34ca355) (hold): Soul Cycle\
 ![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/80cfd600-6799-47eb-ac87-dbebd34ca355) (when pointing at a spiral): Soul Jump
