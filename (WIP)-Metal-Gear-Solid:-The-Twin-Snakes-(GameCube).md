@@ -129,7 +129,7 @@ In each new area, I'll give a Dog Tag counter. This will represent the *maximum*
 _Find the Anti-Personnel Sensor before leaving the Cargo Dock_
 </pre></big>
 
-Now that Snake has made the long swim into Shadow Moses, grab the M9 tranquilizer pistol to the right and then head right back into the water. Underwater you can find a ration (mmm, soggy!) and, if you head to the right, the AP sensor. will be at the foot of the stairs. This item will make your controller vibrate when an enemy nears. 
+Now that Snake has made the long swim into Shadow Moses, grab the M9 tranquilizer pistol to the right and then head right back into the water. Underwater you can find a ration (mmm, soggy!) and, if you head to the right, the AP sensor will be at the foot of the stairs. This item will make your controller vibrate when an enemy approaches. 
 
 ---
 |Heliport  |  |
@@ -137,7 +137,7 @@ Now that Snake has made the long swim into Shadow Moses, grab the M9 tranquilize
 | Dog Tags |3/27 |
 |Missables| 3|
 
-Here we have our first mutually exclusive achievements. Grab the SOCOM in the truck for [All I Can See is Red](https://retroachievements.org/achievement/429671), or leave it for [Rookie Rookie! My Super Rookie Rookie!](https://retroachievements.org/achievement/429674) Infiltrate both ducts without being spotted for [I Spy With My Little Eye](https://retroachievements.org/achievement/429670), or infiltrate both ducts after being spotted for [Sorry to Intrude](https://retroachievements.org/achievement/429668) and [I'm Not Being Stealthy At All!](https://retroachievements.org/achievement/429669)
+Here we have our first mutually exclusive achievements. Grab the SOCOM in the truck for [All I Can See is Red](https://retroachievements.org/achievement/429671), or leave it for [Rookie Rookie! My Super Rookie Rookie!](https://retroachievements.org/achievement/429674) Infiltrate both ducts without being spotted for [I Spy With My Little Eye](https://retroachievements.org/achievement/429670), or infiltrate both ducts after being spotted for [Sorry to Intrude](https://retroachievements.org/achievement/429668) and [I'm Not Being Stealthy At All!](https://retroachievements.org/achievement/429669) It's up to you, but I might recommend leaving the SOCOM on this run, as the Thermal Goggles will be useful in upcoming runs (especially the Normal one).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485023.png">
 
@@ -254,7 +254,7 @@ Story-related, cannot be missed.
 _Standoff with the soldier in the prison without the SOCOM_
 </pre></big>
 
-If you skipped the SOCOM in the truck and in the Tank Hangar, you'll get this achievement A SOCOM will spawn for you in the battle - go ahead and pick it up now.
+If you skipped the SOCOM in the truck and in the Tank Hangar, you'll get this achievement! A SOCOM will spawn for you in the battle - go ahead and pick it up now.
 
 ---
 |Armory / Armory South | B2 |
@@ -313,7 +313,7 @@ The FAMAS is found behind a L2 door in the southeast corner of the Armory. **BE 
 | Dog Tags |8/27 |
 |Missables| 1|
 
-Now you can access the L1 door on the first floor, which contains the final Dog Tag for this area, and the SOCOM Suppressor. Also Make sure to check out the room on the NE of the second floor, which contains the Mine Detector.
+Now you can access the L1 door on the first floor, which contains the final Dog Tag for this area, and the SOCOM Suppressor. Also make sure to check out the room on the NE of the second floor, which contains the Mine Detector.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484997.png">
 
@@ -322,7 +322,7 @@ Now you can access the L1 door on the first floor, which contains the final Dog 
 _Collect the suppressor_
 </pre></big>
 
-The SOCOM Suppressor is located behind a L1 door in the first floor of the Tank Hangar.  It's stashed in the corner of the room, so don't miss it. You can get it before you fight Ocelot, or you can grab it on your way out after beating him. To equip it, simply equip the suppressor and SOCOM at the same time.
+The SOCOM Suppressor is located behind a L1 door in the first floor of the Tank Hangar.  It's stashed in the corner of the room, so don't miss it. You can get it before you fight Ocelot, or you can grab it on your way out after beating him. To attach it, simply equip the suppressor and SOCOM at the same time.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485000.png">
 
@@ -331,7 +331,7 @@ The SOCOM Suppressor is located behind a L1 door in the first floor of the Tank 
 _Get through the laser corridor in the Tank Hangar without using the cigarettes or thermal goggles_
 </pre></big>
 
-There are two ways to do this. On the far side of the corridor is a fire extinguisher - you can shoot it with either the m9 or SOCOM to have it spray everywhere and reveal the lasers. Alternatively, on the bottom left corner past each laser is a control unit (like the SEMTEX control units from MGS2) that will disable the laser if you shoot it with the SOCOM (but not the M9!). Good thing we found a SOCOM suppressor a few moments ago, right?
+There are two ways to do this. On the far side of the corridor is a fire extinguisher - you can shoot it with either the M9 or SOCOM to have it spray everywhere and reveal the lasers. Alternatively, on the bottom left corner past each laser is a control unit (like the SEMTEX control units from MGS2) that will disable the laser if you shoot it with the SOCOM (but not the M9!). Good thing we found a SOCOM suppressor a few moments ago, right?
 
 ---
 |Canyon|  |
@@ -431,7 +431,7 @@ After blowing up the panel, the Moai is located in the first door on the right. 
 _Defeat That Ninja and rescue Dr. Emmerich_
 </pre></big>
 
-The easiest way to beat Gray Fox is to put away your weapon and engage in hand-to-hand combat. Bait him into doing a strike, and then follow up with one of your own. If you have the Thermal Goggles, they might be helpful during the phase where he turns invisible and hides.
+The way to beat Gray Fox is to put away your weapon and engage in hand-to-hand combat. Bait him into doing a strike, and then follow up with one of your own. It shouldn't be too bad on this difficulty. If you have the Thermal Goggles, they might be helpful during the phase where he turns invisible and hides.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485001.png">
 
@@ -479,7 +479,7 @@ For this achievement, you'll have to follow Meryl into the bathroom very quickly
 _Stare at Meryl for a while_
 </pre></big>
 
-Simply go into first-person view and stare at Meryl for a little bit. Unlike the original, she won't turn the color of a tomato, but you'll get the achievement once she starts repeating her lines. Also, make sure you tranq her and shake her body to get the Meryl Silverburgh Dog Tag. Note that you have to shoot her in the head to knock her out. She also will be (understandably) pretty mad once she wakes up, and will try and punch you, so make sure you're not on low health for whatever reason. (Or do be on low health, it's actually pretty funny if she kills you).
+Simply go into first-person view and stare at Meryl for a little bit. Unlike the original, she won't turn the color of a tomato, but you'll get the achievement once she starts repeating her lines. Also, make sure you tranq her and shake her body to get the Meryl Silverburgh Dog Tag. Note that you have to shoot her in the head to knock her out. She also will be (understandably) pretty mad once she wakes up, and will try and punch you, so make sure you're not on low health for whatever reason. Or do be on low health, it's actually pretty funny if she kills you.
 
 ---
 |Commander's Room|  |
@@ -487,7 +487,7 @@ Simply go into first-person view and stare at Meryl for a little bit. Unlike the
 | Dog Tags |13/27 |
 |Missables| 4|
 
-And here we have the iconic Psycho Mantis boss fight. If you somehow didn't know, the way to beat this boss fight is to plug your controller into Controller Port 4 so Mantis can't read your mind. If you want to do that in Dolphin, just set the 4th controller to "Standard Controller" and map the exact same controls to it (use a preset, if you have one). There is an alternate way to beat him that grants an achievement, though, so you may want to do that instead. After the fight, make sure you shake his body for the Dog Tag before you leave the room. 
+And here we have the iconic Psycho Mantis boss fight. If you somehow didn't know, the way to beat this boss fight is to plug your controller into Controller Port 4 so Mantis can't read your mind. If you want to do that in Dolphin, just set the 4th controller to "Standard Controller" and map the exact same controls to it (use a preset, if you have one). There is an alternate way to beat him that grants an achievement, though, so let's do that instead. After the fight, make sure you shake his body for the Dog Tag before you leave the room. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484939.png">
 
@@ -642,7 +642,7 @@ During the Torture sequence, there are several mutually exclusive achievements, 
 _Escape the cell using Otacon's plan that he didn't bother to tell you, then kick the crap out of the guard to vent your frustrations_
 </pre></big>
 
-After the second torture session (or the first if you surrender),  Johnny will run to the bathroom and Otacon will bring you a ration and a bottle of ketchup. While Snake is lying down, use the Ketchup by pressing A and it will look like he's lying in a pool of blood. When Johnny returns, he will investigate, at which point you should leave the cell, so he doesn't lock you in again. Make sure you don't exit the next door, though, as you'll have to KO Johnny in order to get the achievement!
+After the second torture session (or the first if you surrender),  Johnny will run to the bathroom and Otacon will bring you a ration and a bottle of ketchup. While Snake is lying down, use the Ketchup by pressing A and it will look like he's lying in a pool of blood. When Johnny returns, he will investigate, at which point you should immediately get up and leave the cell, so he doesn't lock you in again. Make sure you don't exit the next door, though, as you'll have to KO Johnny in order to get the achievement!
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485009.png">
 
@@ -669,7 +669,7 @@ If you resist 5 torture sessions, Gray Fox will come and slice the lock open for
 _Successfully resist the torture and escape your cell_
 </pre></big>
 
-If you resisted the torture, this achievement will pop when you retrieve your gear. If you surrendered to the torture, you'll miss it (but you can get it again on subsequent playthroughs. 
+If you resisted the torture, this achievement will pop when you retrieve your gear. If you surrendered to the torture, you'll miss it, but you can get it again on subsequent playthroughs. 
 
 Once you pick up your gear, **DO NOT** throw away the time bomb that Ocelot placed in your items - we'll need to have it for the second Deepthroat call.
 
@@ -688,7 +688,7 @@ After escaping the prison, our first stop will actually be the Armory South on B
 _Answer both of Deepthroat's optional calls_
 </pre></big>
 
-Once the time bomb in your items reaches about 30 seconds, you'll get an optional Codec call. Make sure you answer it! If you also answered the call about the mines way back in the Canyon, this achievement will pop. Once you answer it, you can throw away the bomb - just note that this will likely cause an alert if there are conscious guards, and is entirely impossible if you're on 1F of the Nuke Building.
+Once the time bomb in your items reaches about 30 seconds, you'll get an optional Codec call. Make sure you answer it! If you also answered the call about the mines way back in the Canyon, this achievement will pop. Once you answer it, you can throw away the bomb - just note that this will likely cause an alert if there are awake guards, and is entirely impossible if you're on 1F of the Nuke Building.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485012.png">
 
@@ -709,7 +709,7 @@ Note that this achievement is kinda missable - after you beat the game, you'll h
 
 Our next stop is going to be back to the Nuke Building. Before continuing, we're going to grab the Body Armor from B2.
 
-At this point, you might also be wondering about the Medicine in B1 of the Nuke Building, and how to catch a cold for that achievement. Based on my (limited) testing, you seem to get a cold after surrendering to Ocelot's torture on Normal difficulty or above. In MGS2, you can get a cold from staying out in the rain too long on Hard or Extreme difficulty, but that doesn't seem to happen in Twin Snakes. 
+At this point, you might also be wondering about the Medicine in B1 of the Nuke Building, and how to catch a cold for that achievement. Based on my (limited) testing, you seem to get a cold after surrendering to Ocelot's torture on Normal difficulty or above. In MGS2, you can get a cold from staying out in the rain too long on Hard or Extreme difficulty, but that doesn't seem to happen in Twin Snakes, as far as I can tell.  
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485013.png">
 
@@ -726,7 +726,9 @@ The Body Armor is located behind an L6 door in B2 of the Nuke Building. It's the
 | Dog Tags |16/27 |
 |Missables| 0|
 
-Make your way back to the area you fought Sniper Wolf, and head through the door at the end. You'll be prompted to change discs - the easiest way is to go to the Dolphin menu, right click Disc 2, and click "Change Disc." There aren't any achievements to worry about on Very Easy difficulty, just make sure you get the Rope at the bottom before you climb up to save time.
+Make your way back to the area you fought Sniper Wolf, and head through the door at the end. You'll be prompted to change discs - the easiest way is to go to the Dolphin menu, right click Disc 2, and click "Change Disc." 
+
+For the climb, there aren't any achievements to worry about on Very Easy difficulty, just make sure you get the Rope at the bottom before you climb up to save time.
 
 If you're having trouble with the climb, I would suggest liberal use of Stun Grenades and/or the FAMAS (remember, press A + B to run and shoot), the Body Armor, and Rations if you get low. Once you reach the top, rappel back down with the Rope. While rappelling, you may notice you're making progress towards an achievement. This is your Grip Strength increasing! You may want to stall a bit during the rappel to try and get it your strength as high as you can to save some effort later. In fact, you can get your Grip Strength all the way to 3 if you'd like! If you need to refill your grip stamina, you can stand on the metal beams with the right positioning.
 
@@ -816,7 +818,7 @@ Before you leave the Snowfield, pick up the Box 3 from the northwestern room. Th
 _Completely destroy the crane in the blast furnace_
 </pre></big>
 
-The crane is the thing in the west side of the room that will knock you off the narrow platform if you're not crouching. Hit it once with the Stinger to break it, and hit it again to completely destroy it. It won't show up as a target - just shoot the part that moves. Note that this will cause an alert if there are any guards still conscious.
+The crane is the thing in the west side of the room that will knock you off the narrow platform if you're not crouching. Hit it once with the Stinger to break it, and hit it again to completely destroy it. It won't show up as a target - just shoot the part that moves. Note that this will cause an alert if there are any awake guards.
 
 ---
 |Cargo Elevator||
@@ -842,7 +844,7 @@ You can do this earlier, but the set puts it around here. If you call Nastasha e
 _Listen to a gloomy poem from Master Miller_
 </pre></big>
 
-On the second elevator, when ravens start swirling overhead, call Master Miller. He'll recite a poem by 16th-century English poet Kit Marlowe, which Snake will describe as "gloomy." It's possible to call him too early, so if he just has his usual things to say, try exiting the Codec and calling him a few seconds later. Miller will segue into his normal dialogue afterward.
+On the second elevator, when ravens start swirling overhead, call Master Miller. He'll recite a poem by 16th-century English poet Kit Marlowe, which Snake will describe as "gloomy." It's possible to call him too early, so if he just has his usual things to say, try exiting the Codec and calling him a few seconds later. Miller will awkwardly segue into his normal dialogue afterward.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485028.png">
 
@@ -1439,3 +1441,59 @@ Once you beat the game, head to the photo gallery (under Special). When you open
 ### Run Intro
 
 During this run, we'll do all of the challenges that require you to be on Normal Difficulty or above. These are mostly challenges with boss encounters or other "difficult" portions of the game. Many bosses have challenges that are mutually exclusive, so I'll leave it up to you to determine if you want to reload a save do do both of them in this run, or if you want to do them on a later run. Do note that higher difficulties typically increase boss difficulty, so strategies will be easiest on Normal difficulty.
+
+## Step 7: Boss Rush + Cleanup | **Total points: 999**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485040.png">
+
+<big><pre>
+[Let's Call Him 'Little Boss' (10)](https://retroachievements.org/achievement/400432)
+_Complete Boss Survival_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485041.png">
+
+<big><pre>
+[Bigger Boss (25)](https://retroachievements.org/achievement/400433)
+_Complete Boss Survival on Hard difficulty_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485042.png">
+
+<big><pre>
+[You Are Above Even the Boss (50)](https://retroachievements.org/achievement/400434)
+_Complete Boss Survival in 30 minutes on Hard difficulty_
+</pre></big>
+
+This one is very hard. In Boss Survival mode, you'll face all the major bosses (specifically Ocelot, M1 Tank, Ninja, Mantis, Wolf 1, Hind D, Wolf 2, Raven, Metal Gear REX, and Liquid). What's more, on Hard mode, the bosses will be on Extreme difficulty. WHAT'S MORE, you'll have to do them all in a row with limited resources. Ammo will be somewhat scarce, and you'll have to do them all on 1 health bar with no healing besides a measly Ration you get halfway through (and Mario). ***WHAT'S MORE,*** for some *ungodly* reason the developers decided to **BOOST** the damage done by many boss attacks, so even one single mistake can shred up to half your health bar. This is probably the toughest challenge in the game (at least as far as the combat mechanics go), but with enough practice and the right strategy, you'll be able to get through it.
+
+The first thing I would recommend is trying to go for this on Softcore mode before you try it on Hardcore. Not only does this mean you'll be able to continue instead of losing your progress, you'll also be able to make save states on each boss so you can practice them individually instead of spending hours resetting and listening to Ocelot ramble on about how the power of a gun isn't in its muzzle velocity or whatever. Trust me, you're going to want to practice the Liquid fight a few times before you get to it at the end of a 25-minute run when your nerves are high.
+
+The second thing I would recommend is not worrying too much about the time limit. As Bumegg94 and Hdot12 note in the comments, the time limit isn't too strict as long as you do the bosses reasonably fast. The fights that can drag on the most if you let them are probably the Sniper Wolf fights and the Raven fight, but there are some strategies that let you finish these fights a lot quicker (especially Raven's). 
+
+The final thing I would recommend is to use a simple trick I call **Menu Aiming**. I don't think I've ever seen anyone do this or talk about it (although I'm sure *someone* definitely has), but I found it to be very helpful, especially during the Sniper Wolf and Raven fights. When aiming with the PSG-1, open your item menu to pause the action and see where your crosshair is relative to your target. Once you close the menu, you can adjust your aim, open the menu again if you need to, and if your crosshair is on your target, close the menu and fire! I found this to be insanely valuable in lining up headshots on Sniper Wolf and Vulcan Raven, and you could maybe use it for the Stinger as well during the Hind D fight, although it's probably not quite as valuable there. There is one caveat, however - while the item/weapon menus are open, the timer **does not stop.** If you use this trick effectively, you should still probably save more time than you lose, but just keep that in mind. Also, if you have an item equipped (like a Ration), it can be easy to accidentally use it, so be careful with your menuing.
+
+Here are my individual boss strategies:
+
+### Revolver Ocelot
+* Ocelot is the easiest boss in the game. 3 headshots from the M9 will take him down. I would recommend using the M9 because we'll be saving our SOCOM ammo for the Ninja fight. He has a long invincibility period anyways, so the slower rate of fire of the M9 doesn't matter too much.
+* When the fight starts, head to the right side of the beam closest to you, and use the L and R buttons to lean and aim a shot on his head while he's lecturing you about how hiding won't help (we'll see about that)
+* After the first shot, lean out and land another shot on his head. You could also shoot the pipe behind him to distract him with the steam. In first-person view, crouching will make it harder for Ocelot to hit you.
+* Once you've hit him twice, retreat into the bottom right corner and wait for him to waste the rest of his shots. When he reloads, head north to grab the SOCOM ammo, then line up your third headshot while he's reloading. If all goes well, you'll be done in less than 30 seconds.
+* If Ocelot manages to hit you, I would suggest you just reset immediately by running into the C4 in the middle. We're going to need all the health we can get, and it's super easy to reset this fight.
+
+### M1 Tank
+* When the battle starts, grab the three pickups in front of you and the chaff grenades in the bottom right, then immediately throw a chaff grenade. While the grenade is cooking, head to the left and grab the stun grenades. Equip the claymores you picked up, and (since the chaff has exploded by now) head straight north.
+* If all has gone well, you should reach the tank as it's facing west. Head right up to the treads and set all 4 claymores point blank so they immediately explode. This should render the tank pretty immobile.
+	* If the tank turns, it might be a little harder, but still doable.
+* The rest of the fight, you should run in circles around the tank and throw grenades liberally. Make sure you pick up as much as you can while you're at it - the SOCOM ammo in the top left, the chaff grenades in the right and top right, and the claymores on the bottom right (for Raven, just in case). There's M9 ammo and Stun grenades in the trench, too, but those aren't quite as useful.
+	* Beware that if you get far enough from the tank, it may shoot you with the main gun. It shouldn't be too much of a problem unless the tank veers far south.
+* Snake will throw the grenades in the general area of the top of the tank, but if you're at just the right angle and distance, you'll get a perfect throw where it will play a cutscene of the grenade going into the hatch and will do increased damage. This is hard to do consistently, but here's a few tips from my personal observations:
+	* It seems to depend on the angle you throw the grenade and how hard you throw it. The longer you hold A, the farther Snake will throw the grenade. Therefore, the closer Snake is to the tank, the shorter you should hold the button.
+	* It seems to happen a lot more often when Snake is standing still. If you're not in immediate danger of being shot, try pausing for a second to let Snake throw it while stationary.
+	* Standing on the hill south of the ditch seems to help too.
+	* You can get one pretty consistently after you claymore the tank. The barrel should be pointing south at this point - put Snake around 80% of the way down the barrel, face him north, and tap the button, and it should have a higher chance of a perfect throw.
+* You may run out of grenades at some point. Fortunately, this doesn't mean you're completely out of luck. In this mode, ammo will respawn if and only if you completely run out of it. So, if you run out of grenades, you can return to one of the spawn points at the top or the left to grab some more. Note that the ammo will only respawn if it's not in your field of vision, so you may need to scroll the screen a little bit to get it there.
+* You can also try to snipe the gunners with the M9 or SOCOM, which is likely faster if you have good aim. I found this to be pretty frustrating, though, and the grenade method is fast enough.
