@@ -26,10 +26,10 @@ flowchart TD
 ### Outbreak
 
 > [!TIP]
-> - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/outbreak)
-> - [No Weapon Video](https://www.youtube.com/watch?v=tNgi_-cN1Rk)
-> - [No Damage Video](https://youtu.be/e1GvjmJOqjQ?si=jo6dwZrdFLVzk9Jn)
-> - Rank S (Below 10 mins.)
+> | Maps                                                                      | S Rank         | No Damage                                                 | No Weapon                                            |
+> | ------------------------------------------------------------------------- | -------------- | --------------------------------------------------------- | ---------------------------------------------------- |
+> | [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/outbreak) | Below 10 mins. | [Video](https://youtu.be/e1GvjmJOqjQ?si=jo6dwZrdFLVzk9Jn) | [Video](https://www.youtube.com/watch?v=tNgi_-cN1Rk) |
+
 
 #### Complete Stage
 
@@ -180,14 +180,18 @@ Obtain all "Outbreak" Events [Infinity Allowed]</pre>
 ### Below Freezing Point
 
 > [!TIP]
-> - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/below-freezing-point)
-> - [No Weapon Video](https://www.youtube.com/watch?v=vvm6jZ1VWPE)
-> - [No Damage Video](https://www.youtube.com/watch?v=V4jNswg8rdY)
-> - B6F Security Center:
->   - B4F Passage Door (Shutter 17): `A194`, `B482` or `D580`
->   - B5F Computer Room: `A375`, `C582` or `J126`
-> - B7F Chemical Storage: `0634`, `4509` or `9741`
-> - Rank S (Below 20 mins.)
+> | Maps                                                                      | S Rank         | No Damage                                                 | No Weapon                                            |
+> | ------------------------------------------------------------------------- | -------------- | --------------------------------------------------------- | ---------------------------------------------------- |
+> | [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/below-freezing-point) | Below 20 mins. | [Video](https://www.youtube.com/watch?v=V4jNswg8rdY) | [Video](https://www.youtube.com/watch?v=vvm6jZ1VWPE) |
+
+<details><summary>Puzzles 🧩</summary>
+
+- B6F Security Center:
+  - B4F Passage Door (Shutter 17): `A194`, `B482` or `D580`
+  - B5F Computer Room: `A375`, `C582` or `J126`
+- B7F Chemical Storage: `0634`, `4509` or `9741`
+
+</details>
 
 #### Complete Stage
 
@@ -333,13 +337,17 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]</pre>
 ### The Hive
 
 > [!TIP]
-> - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/the-hive)
-> - [No Weapon Video](https://www.youtube.com/watch?v=NEN2ppPDrv8)
-> - [No Damage Video](https://www.youtube.com/watch?v=Ey4zWIoyMdQ)
-> - B1F Elevator Control Room:
->   - B2F: `3555`, `5315` or `8211`
->   - Hospital Rooftop: `0930`
-> - Rank S (Below 10 mins.)
+> | Maps | S Rank | No Damage | No Weapon |
+> | --- | --- | ---  | --- |
+> | [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/the-hive) | Below 10 mins. | [Video](https://www.youtube.com/watch?v=Ey4zWIoyMdQ) | [Video](https://www.youtube.com/watch?v=NEN2ppPDrv8) |
+
+<details><summary>Puzzles 🧩</summary>
+
+- B1F Elevator Control Room:
+  - B2F: `3555`, `5315` or `8211`
+  - Hospital Rooftop: `0930`
+
+</details>
 
 #### Complete Stage
 
@@ -488,26 +496,30 @@ Obtain all "The Hive" Events [Infinity Allowed]</pre>
 ### Hellfire
 
 > [!TIP]
-> - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/hellfire)
-> - [No Weapon Video](https://youtu.be/Vg5GCoM0_yE?si=nEwMU6j5gk6FClBA&t=863)
-> - [No Damage Video](https://youtu.be/2BR2WblcXo4?si=ahWNo7GnxE-KSnnP)
-> - 2F:
->   - Room 204 (Puzzle Map): `No. 1 (Room 102)`, `No. 2 (Room 103)`, `No. 3 (Room 104)`, `No. 4 (Room 202)`
->   - Security Office: `0721`, `2287`, `5128` or `6354`
-> - 1F Room 101: `BAE`, `DCH`, `GGF` or `JIA`
-> - Rank S (Below 9 mins.)
+> | Maps | S Rank | No Damage  | No Weapon |
+> | --- | --- | --- | --- |
+> | [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/hellfire) | Below 9 mins. | [Video](https://youtu.be/2BR2WblcXo4?t=4386&si=a2usu-O7KSjpxlOd) | [Video](https://youtu.be/Vg5GCoM0_yE?si=nEwMU6j5gk6FClBA&t=863) |
+
+<details><summary>Puzzles 🧩</summary>
+
+- 2F:
+  - Room 204 (Puzzle Map): `No. 1 (Room 102)`, `No. 2 (Room 103)`, `No. 3 (Room 104)`, `No. 4 (Room 202)`
+  - Security Office: `0721`, `2287`, `5128` or `6354`
+- 1F Room 101: `BAE`, `DCH`, `GGF` or `JIA`
+
+</details>
 
 #### Complete Stage
 
-| Badge                                                     | Title                      | Description                                                                          |
-| --------------------------------------------------------- | -------------------------- | ------------------------------------------------------------------------------------ |
-| ![](https://media.retroachievements.org/Badge/477289.png) | Hellfire                   | Complete "Hellfire" on Easy/Normal                                                   |
-| ![](https://media.retroachievements.org/Badge/477290.png) | Hellfire - Hard            | Complete "Hellfire" on Hard                                                          |
-| ![](https://media.retroachievements.org/Badge/477291.png) | Hellfire - Very Hard       | Complete "Hellfire" on Very Hard (No NPC Characters)                                 |
-| ![](https://media.retroachievements.org/Badge/477190.png) | Hellfire - Lone Wolf       | Complete "Hellfire" in Lone Wolf Mode (Normal+ - No NPC Characters/Typewriters)      |
-| ![](https://media.retroachievements.org/Badge/477292.png) | Hellfire - No Damage Clear | Complete "Hellfire" with a No Damage Clear (Normal+ - No NPC Characters/Typewriters) |
-| ![](https://media.retroachievements.org/Badge/477332.png) | Hellfire - No Weapon Clear | Complete "Hellfire" with a No Weapon Clear (Normal+ - No NPC Characters/Typewriters) |
-| ![](https://media.retroachievements.org/Badge/477250.png) | Hellfire - Rank S          | Complete "Hellfire" with Rank S (Normal+ - No NPC Characters/Typewriters)            |
+| Badge                                                     | Title                      | Description                                                                                     |
+| --------------------------------------------------------- | -------------------------- | ----------------------------------------------------------------------------------------------- |
+| ![](https://media.retroachievements.org/Badge/477289.png) | Hellfire                   | Complete "Hellfire" on Easy/Normal                                                              |
+| ![](https://media.retroachievements.org/Badge/477290.png) | Hellfire - Hard            | Complete "Hellfire" on Hard                                                                     |
+| ![](https://media.retroachievements.org/Badge/477291.png) | Hellfire - Very Hard       | Complete "Hellfire" on Very Hard (No NPC Characters)                                            |
+| ![](https://media.retroachievements.org/Badge/477190.png) | Hellfire - Lone Wolf       | Complete "Hellfire" in Lone Wolf Mode (Normal+ - No NPC Characters/Typewriters)                 |
+| ![](https://media.retroachievements.org/Badge/477292.png) | Hellfire - No Damage Clear | Complete "Hellfire" with a No Damage Clear (Normal+ - No NPC Characters/Typewriters)            |
+| ![](https://media.retroachievements.org/Badge/477332.png) | Hellfire - No Weapon       | Reach the finale of "Hellfire" without using Weapons (Normal+ \| No NPC Characters/Typewriters) |
+| ![](https://media.retroachievements.org/Badge/477250.png) | Hellfire - Rank S          | Complete "Hellfire" with Rank S (Normal+ - No NPC Characters/Typewriters)                       |
 
 #### Events
 
@@ -610,8 +622,39 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 ### Decisons, Decisions
 
 > [!TIP]
-> - [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/decisons-decisions)
-> - Rank S (Below 28 mins.)
+> | Maps | S Rank | No Damage | No Weapon |
+> | --- | --- | ---  | --- |
+> | [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/decisons-decisions) | Below 28 mins. | DC | DC |
+
+<details><summary>Puzzles 🧩</summary>
+
+- Clock Puzzle
+
+  | Easy  | Normal | Hard  | Very Hard |
+  | ----- | ------ | ----- | --------- |
+  | 03:25 | 10:05  | 07:40 | 02:50     |
+
+- 1F Passage elevator: `4032`, `4161`, `4927`, `4284`
+
+- Power Console ([Spare power supply room](https://www.evilresource.com/resident-evil-outbreak/maps/decisions-decisions#!emission-tower-facility/spare-power-supply-room))
+
+  |  |   |   |  |
+  | ----- | ----- | ----- | ----- |
+  | 1     | 2     | 3     | 4     |
+  | 5     | 6     | 7     | 8     |
+  | 9     | 10    | 11    | 12    |
+  | 13    | 14    | 15    | 16    |
+
+- Easy - No lights are lit. Press: 2, 9, 15, 8
+- Normal 01 - Corner lights are lit. Press: 6, 11, 10, 7
+- Normal 02 - The lights form a square with corners missing. Press: 1, 4, 13, 16, 6, 11, 7, 10
+- Hard 01 - Four lights are lit. Press: 11, 6, 4, 13
+- Hard 02 - Top four & bottom lights are lit. Press: 2, 15, 10, 7, 1, 16
+- Very Hard 01 - Four edge lights are unlit. Press: 1, 6, 14, 15, 7, 4
+- Very Hard 02 - Four lights in the middle are unlit. Press: 1, 2, 6, 7, 3, 4
+
+   [source](https://wiki.goblin6.com/index.php?title=Resident_Evil_Outbreak_-_Puzzles)
+</details>
 
 #### Complete Stage
 
@@ -623,9 +666,8 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 | ![](https://media.retroachievements.org/Badge/477333.png) | Decisions, Decisions - Very Hard [Purist]  | Complete "Decisions, Decisions" on Very Hard without the Rocket Launcher or Ampule Shooter (No NPC Characters) |
 | ![](https://media.retroachievements.org/Badge/477199.png) | Decisions, Decisions - Lone Wolf           | Complete "Decisions, Decisions" in Lone Wolf Mode (Normal+ - No NPC Characters/Typewriters)                    |
 | ![](https://media.retroachievements.org/Badge/477258.png) | Decisions, Decisions - No Damage Clear     | Complete "Decisions, Decisions" with a No Damage Clear (Normal+ - No NPC Characters/Typewriters)               |
-| ![](https://media.retroachievements.org/Badge/477227.png) | Decisions, Decisions - No Weapon Clear     | Complete "Decisions, Decisions" with a No Weapon Clear (Normal+ - No NPC Characters/Typewriters)               |
+| ![](https://media.retroachievements.org/Badge/477227.png) | Decisions, Decisions - No Weapon           | Reach the finale of "Decisions, Decisions" without using Weapons (Normal+ \| No NPC Characters/Typewriters)    |
 | ![](https://media.retroachievements.org/Badge/477257.png) | Decisions, Decisions - Rank S              | Complete "Decisions, Decisions" with Rank S (Normal+ - No NPC Characters/Typewriters)                          |
-
 
 #### Events
 
