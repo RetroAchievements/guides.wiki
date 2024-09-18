@@ -645,13 +645,14 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
   | 9     | 10    | 11    | 12    |
   | 13    | 14    | 15    | 16    |
 
-- Easy - No lights are lit. Press: 2, 9, 15, 8
-- Normal 01 - Corner lights are lit. Press: 6, 11, 10, 7
-- Normal 02 - The lights form a square with corners missing. Press: 1, 4, 13, 16, 6, 11, 7, 10
-- Hard 01 - Four lights are lit. Press: 11, 6, 4, 13
-- Hard 02 - Top four & bottom lights are lit. Press: 2, 15, 10, 7, 1, 16
-- Very Hard 01 - Four edge lights are unlit. Press: 1, 6, 14, 15, 7, 4
-- Very Hard 02 - Four lights in the middle are unlit. Press: 1, 2, 6, 7, 3, 4
+  - Easy 01 - Four light on the bottom-left & four lights on the top right are lit. Press: 1, 5, 15, 16
+  - Easy 02 - Middle four lights are unlit. Press: 2, 5, 14, 9
+  - Normal 01 - Corner lights are lit. Press: 5, 8, 9, 12
+  - Normal 02 - Middle top & middle bottom lights are lit. Press: 6, 7, 11, 5, 13
+  - Hard 01 - Bottom left & top right lights are lit. Press: 6, 5, 12, 8, 16
+  - Hard 02 - Middle lights are lit in "L" shape. Press: 6, 11, 4, 5, 10, 2
+  - Very Hard 01 - No lights are lit. Press: 2, 6, 7, 11, 10, 14, 9, 5
+  - Very Hard 02 - Two lights lit. Press: 1, 13, 14, 15, 16, 8, 7
 
    [source](https://wiki.goblin6.com/index.php?title=Resident_Evil_Outbreak_-_Puzzles)
 </details>
