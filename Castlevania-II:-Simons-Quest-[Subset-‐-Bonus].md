@@ -422,7 +422,7 @@ For these Low % Challenges, it's always important to lay out the restrictions an
 
 * You cannot collect any subweapons. This leads to some interesting situations, for instance - **you cannot kill Death**, or you'll obtain the Golden Knife, which negates the achievement.
 * You cannot buy Laurels. This will impact how you get to Laruba Mansion, which requires crossing a deadly marsh. You may need to beef up your experience level. Consequently, you cannot **receive** Laurels from the old man in Laruba Mansion either! **Do not talk to him!**
-* Without Holy Water, you cannot get some items, like the Chain Whip. It also will force you to accomplish some goals in Rover Mansion and Dracula's Castle by [questionable means](#floordrop).
+* Without Holy Water, you cannot get some items, like the Chain Whip. It also will force you to accomplish some goals in Bodley Mansion and Dracula's Castle by [questionable means](#floordrop).
 
 With that out of the way, here's what you can do to make this achievement a little easier.
 
