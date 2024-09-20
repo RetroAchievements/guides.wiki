@@ -28,10 +28,10 @@ Guide authored by [Konamon](https://retroachievements.org/user/Konamon). Credits
 |**Thunder**|🗡️ Deals 800 damage.|1 enemy|80
 |**Chicken**|💀 If successful, transform all enemies into chickens.|All enemies|98
 |**Magna Hazard**|🗡️ Deals 1600 damage.|1 enemy|100
-|Medusa Eye (???)|💀 If successful, turns all enemies into stone.|All enemies|120
-|Quake (Earthquake???)|🗡️ Deals 800 damage.|All enemies|220
+|**Medusa Eye**|💀 If successful, turns all enemies into stone.|All enemies|120
+|**Quake**|🗡️ Deals 800 damage.|All enemies|220
 |**Blaster**|🗡️ Deals 1200 damage.|All enemies|340
-|Meteorite (Meteor???)|🗡️ Deals 2500 damage.|All enemies|480
+|**Meteor**|🗡️ Deals 2500 damage.|All enemies|480
 
 ## Support Spells
 
@@ -51,7 +51,7 @@ Guide authored by [Konamon](https://retroachievements.org/user/Konamon). Credits
 |**Heal**|💚 Heals 70 HP.|1 ally|8|
 |**High Heal**|💚 Heals 300 HP.|1 ally|24|
 |**Mega Heal**|💚 Full heal.|1 ally|48|
-|Magna Hall (???)|💚 Full heal.|All allies|250|
+|**Magna Heal**|💚 Full heal.|All allies|250|
 
 # 3) Items
 
@@ -87,8 +87,8 @@ All items needs to be used on "tactics" to properly work.
 |Light Scroll (???)|🗡️ Casts Delight. Deals 64 damage.|1 enemy|350 G|
 |Ice Scroll (???)|🗡️ Casts Blizzard. Deals 80 damage.|1 enemy|400 G|
 |**Thunder Stone**|🗡️ Casts Thunder. Deals 800 damage.|1 enemy|2500 G|
-|**Earth Hammer**|🗡️ Casts Quake (???). Deals 800 damage.|All enemies|2500 G|
-|**Star Frag.**|🗡️ Casts Meteor (???) Deals 2500 damage.|All enemies|5780 G|
+|**Earth Hammer**|🗡️ Casts Quake. Deals 800 damage.|All enemies|2500 G|
+|**Star Frag.**|🗡️ Casts Meteor. Deals 2500 damage.|All enemies|5780 G|
 |**Smoke Bomb**|💨 Casts Escape. Escapes from the battle.|1 ally|30 G|
 |**Stun Rope**|💫 Casts Bind Web. Stuns all(???) enemies.|All enemies (???)|250 G|
 |Cursed Scroll (???)|💀 Casts Death. Causes instant death.|All enemies (???)|666 G|
