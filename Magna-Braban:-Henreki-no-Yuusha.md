@@ -93,7 +93,7 @@ All items needs to be used on "tactics" to properly work.
 |**Stun Rope**|💫 Casts Bind Web. Stuns all(???) enemies.|All enemies (???)|250 G|
 |Cursed Scroll (???)|💀 Casts Death. Causes instant death.|All enemies (???)|666 G|
 |Scholar Stone (???)|💀 Casts Gold. Turns certain enemies into money.|All enemies (???)|250 G|
-|Troll Drink (???)|💪 Casts Strong. Double attack power. |Item user|250 G|
+|**Troll Juice**|💪 Casts Strong. Double attack power. |Item user|250 G|
 |**Safety Ball**|💪 Casts Protect. Protects against 3 hits.|Item user|250 G|
 |Yellow Powder (???)|🗡️ 💚 Casts Poison Mist. Absorbs up to 200 HP.|All enemies|300 G|
 |Smell Bag (???)|💨 Starts battle (???)|(???)|15 G|
