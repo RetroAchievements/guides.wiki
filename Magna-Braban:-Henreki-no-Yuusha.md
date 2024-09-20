@@ -86,7 +86,7 @@ All items needs to be used on "tactics" to properly work.
 |**Flame Scroll**|🗡️ Casts Fire. Deals 48 damage.|1 enemy|300 G|
 |Light Scroll (???)|🗡️ Casts Delight. Deals 64 damage.|1 enemy|350 G|
 |Ice Scroll (???)|🗡️ Casts Blizzard. Deals 80 damage.|1 enemy|400 G|
-|(???)|🗡️ Casts Thunder. Deals 800 damage.|1 enemy|2500 G|
+|**Thunder Stone**|🗡️ Casts Thunder. Deals 800 damage.|1 enemy|2500 G|
 |**Earth Hammer**|🗡️ Casts Quake (???). Deals 800 damage.|All enemies|2500 G|
 |**Star Frag.**|🗡️ Casts Meteor (???) Deals 2500 damage.|All enemies|5780 G|
 |**Smoke Bomb**|💨 Casts Escape. Escapes from the battle.|1 ally|30 G|
@@ -94,6 +94,6 @@ All items needs to be used on "tactics" to properly work.
 |Cursed Scroll (???)|💀 Casts Death. Causes instant death.|All enemies (???)|666 G|
 |Scholar Stone (???)|💀 Casts Gold. Turns certain enemies into money.|All enemies (???)|250 G|
 |Troll Drink (???)|💪 Casts Strong. Double attack power. |Item user|250 G|
-|Tama Ball (???)|💪 Casts Protect. Protects against 3 hits.|Item user|250 G|
+|**Safety Ball**|💪 Casts Protect. Protects against 3 hits.|Item user|250 G|
 |Yellow Powder (???)|🗡️ 💚 Casts Poison Mist. Absorbs up to 200 HP.|All enemies|300 G|
 |Smell Bag (???)|💨 Starts battle (???)|(???)|15 G|
