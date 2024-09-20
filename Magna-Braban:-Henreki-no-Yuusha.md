@@ -96,4 +96,4 @@ All items needs to be used on "tactics" to properly work.
 |**Troll Juice**|💪 Casts Strong. Double attack power. |Item user|250 G|
 |**Safety Ball**|💪 Casts Protect. Protects against 3 hits.|Item user|250 G|
 |**Yellow Powder**|🗡️ 💚 Casts Poison Mist. Absorbs up to 200 HP.|All enemies|300 G|
-|Smell Bag (???)|💨 Starts battle (???)|(???)|15 G|
+|Smell Bag (???)|💨 Starts a random battle (???)|(???)|15 G|
