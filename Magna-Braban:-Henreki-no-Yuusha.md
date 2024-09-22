@@ -4,8 +4,9 @@ This small guide aims to describes the function of each spell and item in Magna 
 
 Guide authored by [Konamon](https://retroachievements.org/user/Konamon). Credits goes to  [EulerMoises1981](https://retroachievements.org/user/EulerMoises1981) for the set.
 
-- 1.0 - Initial guide release
-- 1.1 - Name fixing and general adjustments
+- 1.0 - Initial guide release.
+- 1.1 - Name fixing and general adjustments.
+- 1.2 - Added items that were found in the game's memory.
 
 ## Legend:
 
@@ -75,15 +76,15 @@ Guide authored by [Konamon](https://retroachievements.org/user/Konamon). Credits
 | ----------------------------------- | ----- |---|----------- | 
 |**Power Seed**|💪 Increases 2 STR.|🙍‍♂️ 1 ally|2 G|
 |**Speed Basis**|💪 Increases 2 DEX.|🙍‍♂️ 1 ally|2 G|
-|Lucky Sand (???)|💪 Increases 2 LUC.|🙍‍♂️ 1 ally|2 G|
-|(???Water???)|💪 Increases 2 INT.|🙍‍♂️ 1 ally|2 G|
+|**Lucky Powder**|💪 Increases 2 LUC.|🙍‍♂️ 1 ally|2 G|
+|**Wisdom Water**|💪 Increases 2 INT.|🙍‍♂️ 1 ally|2 G|
 
 ## Damage and utility items
 All items needs to be used on "tactics" to properly work.
 
 | Item                              | Effect|Affects| Gold cost|
 | ----------------------------------- | ----- |---|----------- | 
-|Wind Scroll (???)|🗡️ Casts Air Cutter. Deals 16 damage.|🙍‍♂️ 1 enemy|300 G|
+|**Wind Scroll**|🗡️ Casts Air Cutter. Deals 16 damage.|🙍‍♂️ 1 enemy|300 G|
 |**Flame Scroll**|🗡️ Casts Fire. Deals 48 damage.|🙍‍♂️ 1 enemy|300 G|
 |**Light Scroll**|🗡️ Casts Delight. Deals 64 damage.|🙍‍♂️ 1 enemy|350 G|
 |**Ice Scroll**|🗡️ Casts Blizzard. Deals 80 damage.|🙍‍♂️ 1 enemy|400 G|
@@ -91,10 +92,9 @@ All items needs to be used on "tactics" to properly work.
 |**Earth Hammer**|🗡️ Casts Quake. Deals 800 damage.|👨‍👩‍👧‍👦 All enemies|2500 G|
 |**Star Frag.**|🗡️ Casts Meteor. Deals 2500 damage.|👨‍👩‍👧‍👦 All enemies|5780 G|
 |**Smoke Bomb**|💨 Casts Escape. Escapes from the battle.|🙍‍♂️ 1 ally|30 G|
-|**Stun Rope**|💫 Casts Bind Web. Stuns all(???) enemies.|👨‍👩‍👧‍👦 All enemies (???)|250 G|
-|**Cursed Scroll**|💀 Casts Death. Causes instant death.|👨‍👩‍👧‍👦 All enemies (???)|666 G|
-|Scholar Stone (???)|💀 Casts Gold. Turns certain enemies into money.|👨‍👩‍👧‍👦 All enemies (???)|250 G|
+|**Stun Rope**|💫 Casts Bind Web. Stuns allenemies.|👨‍👩‍👧‍👦 All enemies|250 G|
+|**Cursed Scroll**|💀 Casts Death. Causes instant death.|👨‍👩‍👧‍👦 All enemies|666 G|
+|**Study Stone**|💀 Casts Gold. Turns certain enemies into money.|👨‍👩‍👧‍👦 All enemies|250 G|
 |**Troll Juice**|💪 Casts Strong. Double attack power. |🙋‍♂️ Item user|250 G|
 |**Safety Ball**|💪 Casts Protect. Protects against 3 hits.|🙋‍♂️ Item user|250 G|
 |**Yellow Powder**|🗡️ 💚 Casts Poison Mist. Absorbs up to 200 HP.|👨‍👩‍👧‍👦 All enemies|300 G|
-|Smell Bag (???)|💨 Starts a random battle (???)|(???)|15 G|
