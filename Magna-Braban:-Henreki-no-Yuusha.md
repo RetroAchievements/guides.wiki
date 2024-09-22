@@ -6,7 +6,6 @@ Guide authored by [Konamon](https://retroachievements.org/user/Konamon). Credits
 
 - 1.0 - Initial guide release.
 - 1.1 - Name fixing and general adjustments.
-- 1.2 - Added items that were found in the game's memory.
 
 ## Legend:
 
