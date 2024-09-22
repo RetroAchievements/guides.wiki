@@ -1207,7 +1207,7 @@ The **Shobas System** contains Planets 10 through 12. These three planets must b
 
 You can start at Planet 10, **Shammy Gen**, using this password: **KBGMBBBBNVTB** - giving you the **Italian Racing Pod**, Shield Boosters, Thrusters, and the Super Mapping Device, which would all be standard issue at this point in the game.
 
-As long as you haven't lost a life, the achievement will unlock upon completion of the twelvth Planet, **Miplezur**.
+[Beating the final autoscrolling section is required.](#missionaccomplished)  **If you explode during this section, you need to start the whole challenge over again.**
 
 ---
 
