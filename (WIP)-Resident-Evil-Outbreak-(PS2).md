@@ -416,6 +416,7 @@ Obtain all "The Hive" Events [Infinity Allowed]</pre>
 | Basketball uniform    | 3F - Room 302                    |   `Jim`   |   ✅   |   ✅   |
 | Long Underwear        | 3F - Room 302                    | `George`  |   ✅   |   ✅   |
 | Sandals               | 3F - Room 302                    |  `Cindy`  |   ✅   |   ✅   |
+| Allegation memo       | 3F - Nurses' center              |    Any    |   ❌   |   ✅   |
 | "Discipline"          | 3F - Nurses' center              |  `Mark`   |   ❌   |   ✅   |
 | Sexy Lipstick         | 3F - Nurses' center              |  `Cindy`  |   ✅   |   ❌   |
 | Travel Brochure       | 3F - passage                     |  `Mark`   |   ✅   |   ✅   |
@@ -456,7 +457,6 @@ Obtain all "The Hive" Events [Infinity Allowed]</pre>
 | Shoe Repair Kit       | 3F - Room 301                    |   `Jim`   |   ✅   |   ❌   |
 | Earthworm toy         | 3F - Room 302                    |    Any    |   ❌   |   ✅   |
 | Tin Watch             | 3F - Room 302                    | `George`  |   ✅   |   ✅   |
-| Allegation memo       | 3F - Nurses' center              |    Any    |   ❌   |   ✅   |
 | "Discipline"          | 3F - Nurses' center              |  `Mark`   |   ❌   |   ✅   |
 | Sexy Lipstick         | 3F - Nurses' center              |  `Cindy`  |   ✅   |   ❌   |
 | Travel Brochure       | 3F - passage                     |  `Mark`   |   ✅   |   ✅   |
