@@ -615,7 +615,7 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 
 <details><summary>Hard / Very Hard</summary>
 
-| SP Item                | Room                          | Character | Path A | Path B |
+| SP Item                | Room                          | Character | Path C | Path D |
 | ---------------------- | ----------------------------- | :-------: | :----: | :----: |
 | Mr. Raccoon's postcard | 1F - Boiler room              |    Any    |   ✅   |   ✅   |
 | Diet Meal              | 1F - Room 101                 | `Alyssa`  |   ✅   |   ✅   |
