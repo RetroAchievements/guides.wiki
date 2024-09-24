@@ -163,6 +163,7 @@ Obtain all "Outbreak" Events [Infinity Allowed]</pre>
 | Barry's bottle        | 3F - Liquor room                     |    Any    |   ✅   |   ❌   |
 | Hiding Place Memo     | 3F - Liquor room                     |  `Cindy`  |   ✅   |   ❌   |
 | Stiletto Heels        | 3F - Liquor room                     | `Alyssa`  |   ✅   |   ❌   |
+| Racing Flag           | Rooftop                              | `Kevin`   |   ✅   |   ✅   |
 | Gold Nail Puller      | Storage room                         |  `David`  |   ❌   |   ✅   |
 | City guide            | Town 1 - In front of Apple Inn       |    Any    |   ✅   |   ✅   |
 | Pump-style Shoes      | Town 1 - In front of Apple Inn       |   `Jim`   |   ❌   |   ✅   |
