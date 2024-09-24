@@ -615,6 +615,46 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 
 <details><summary>Hard / Very Hard</summary>
 
+| SP Item                | Room                          | Character | Path A | Path B |
+| ---------------------- | ----------------------------- | :-------: | :----: | :----: |
+| Mr. Raccoon's postcard | 1F - Boiler room              |    Any    |   ✅   |   ✅   |
+| Diet Meal              | 1F - Room 101                 | `Alyssa`  |   ✅   |   ✅   |
+| Faded Jeans            | 1F - Room 101                 |  `Kevin`  |   ✅   |   ✅   |
+| "Take Control!"        | 1F - Room 101                 |  `Yoko`   |   ✅   |   ❌   |
+| Land deed              | 1F - Owner's room             |    Any    |   ✅   |   ❌   |
+| Memorial medal 1       | 1F - Northwest passage 1      |    Any    |   ❌   |   ✅   |
+| Memorial medal 3       | 1F - lounge stairs            |    Any    |   ✅   |   ❌   |
+| Flower Bouquet         | 1F - Apple Inn front lobby    |  `Mark`   |   ✅   |   ❌   |
+| Free Lodging Pass      | 1F - Apple Inn front lobby    |    Any    |   ✅   |   ❌   |
+| Hotel register         | 1F - Apple Inn front lobby    |    Any    |   ❌   |   ✅   |
+| Mr. Raccoon Doll       | 1F - Apple Inn front lobby    |  `Cindy`  |   ✅   |   ✅   |
+| Fish dish fair pass    | 1F - Room 102                 |    Any    |   ❌   |   ✅   |
+| "Survival Tips"        | 1F - Room 102                 |  `David`  |   ❌   |   ✅   |
+| Meat dish fair pass    | 1F - Room 103                 |    Any    |   ✅   |   ❌   |
+| Skateboard             | 1F - Room 103                 |  `Mark`   |   ✅   |   ✅   |
+| Ben's datebook         | 1F - Room 104                 |    Any    |   ✅   |   ❌   |
+| Ben's passport         | 1F - Room 104                 |    Any    |   ❌   |   ✅   |
+| Bunny Ears             | 2F - Room 204                 |  `Cindy`  |   ✅   |   ❌   |
+| Cute Pen               | 2F - Room 204                 | `Alyssa`  |   ✅   |   ❌   |
+| Jeweled Ring           | 2F - Room 204                 |  `Mark`   |   ❌   |   ✅   |
+| "Knowledge Book"       | 2F - Room 204                 |  `Yoko`   |   ❌   |   ✅   |
+| Chinese food pass      | 2F - Room 202                 |    Any    |   ❌   |   ✅   |
+| Brand Name Watch       | 2F - Room 202                 | `George`  |   ✅   |   ❌   |
+| Crossword Magazine     | 2F - Room 202                 |   `Jim`   |   ✅   |   ❌   |
+| Football Tickets       | 2F - Room 202                 |  `Kevin`  |   ❌   |   ✅   |
+| Outdoor Shoes          | 2F - Security office          | `George`  |   ✅   |   ✅   |
+| Fire Warning           | 2F - Northwest Passage 2      |    Any    |   ✅   |   ❌   |
+| Measuring Device       | 2F - store room               |  `David`  |   ✅   |   ❌   |
+| Japanese food pass     | 2F - Room 201                 |    Any    |   ✅   |   ✅   |
+| High Grade Oil         | 2F - Boiler management office |  `Kevin`  |   ✅   |   ❌   |
+| High Heels             | 3F - Room 301                 |  `Cindy`  |   ❌   |   ✅   |
+| Model train            | 3F - Room 301                 |   `Jim`   |   ✅   |   ✅   |
+| "Love Yourself"        | 3F - Room 301                 |  `Yoko`   |   ✅   |   ✅   |
+| New Sneakers           | 3F - Room 30*                 |   `Jim`   |   ❌   |   ✅   |
+| Boots                  | 3F - Room 30*                 |  `David`  |   ✅   |   ✅   |
+| Big E's ring           | 3F - Room 306                 |    Any    |   ❌   |   ✅   |
+| Dumbbell               | 3F - Room 306                 | `Alyssa`  |   ❌   |   ✅   |
+| High-tech Watch        | 3F - Room 306                 | `George`  |   ❌   |   ✅   |
 </details>
 
 ---
