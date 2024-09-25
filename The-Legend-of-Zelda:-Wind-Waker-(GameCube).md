@@ -108,7 +108,7 @@ The best tip is to go from rope to platform quickly. Upon grabbing a rope, you c
 
 A [video example by MrDynamite](https://www.youtube.com/watch?v=fyEJTPaZl2k) is available.
 
- ![](https://media.retroachievements.org/Badge/482089.png) [Unarmed Robbery (10)](https://retroachievements.org/achievement/402961) (**Missable**)
+ ![](https://media.retroachievements.org/Badge/482089.png) [Unarmed Robbery (10)](https://retroachievements.org/achievement/423361) (**Missable**)
 
 _Open all chests in the Forsaken Fortress before retrieving your sword._
 
