@@ -163,7 +163,7 @@ The Killer Bees are a group of four rambunctious kids that like to cause mischie
 
 Spook the kids, then catch all of them. You'll get a Piece of Heart for the trouble. You actually have to do this quest eventually because of some interactions with Mrs. Marie, so you may as well accept it.
 
- ![](https://media.retroachievements.org/Badge/497248.png) [Teacher of the Year (3)](https://retroachievements.org/achievement/439033) 
+ ![](https://media.retroachievements.org/Badge/500821.png) [Teacher of the Year (3)](https://retroachievements.org/achievement/439033) 
 
 _Give Mrs. Marie a birthday present._
 
