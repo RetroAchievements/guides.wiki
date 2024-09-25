@@ -80,13 +80,13 @@ For those wondering why this cheevo is not listed first, there is an interesting
 
 Testing has not been done to see if any pigs in their pen stay in their pen in the early game. This is why it's recommended to save early.
 
- ![](https://media.retroachievements.org/Badge/500870.png) [With Enemies Like These (25)](https://retroachievements.org/achievement/402934) (**Missable**)
+ ![](https://media.retroachievements.org/Badge/500870.png) [With Enemies Like These (25)](https://retroachievements.org/achievement/402394) (**Missable**)
 
 _Rescue Tetra from the 2 Bokoblins without using your sword and without leaving the area._
 
 Continue the story until you enter the woods above Outset. Put your sword away until two Bokoblins fall down. If your sword is still out when they fall and the cheevo icon is still active, get far away from the Bokoblins without leaving the area and put it away to be safe. The best thing to do is bait the Bokoblins into attacking you, and watch as Friendly Fire is turned on for you. If you are lucky, the two will somehow attack each other to finish themselves off. If you are not so lucky, there should be some rocks you can throw for the final hit.
 
- ![](https://media.retroachievements.org/Badge/500800.png) [Ready for Hunting (3)](https://retroachievements.org/achievement/402931) 
+ ![](https://media.retroachievements.org/Badge/500800.png) [Ready for Hunting (3)](https://retroachievements.org/achievement/402391) 
 
 _Obtain the Bait Bag._
 
