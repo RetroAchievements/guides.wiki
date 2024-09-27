@@ -24,7 +24,7 @@ Guide authored by [Konamon](https://retroachievements.org/user/Konamon). Credits
 |**Blizzard**|🗡️ Deals 80 damage. Effective against ice type.|🙍‍♂️ 1 enemy|20
 |**Poison Mist**|🗡️ 💚 Absorbs HP, up to 200 damage.|👨‍👩‍👧‍👦 All enemies|28
 |**Sonic Burn**|🗡️ Deals 240 damage.|🙍‍♂️ 1 enemy|32
-|**Death**|💀 If successful, causes instant death.|1 enemy (???)|66
+|**Death**|💀 If successful, causes instant death.|🙍‍♂️ 1 enemy (???)|66
 |**Thunder**|🗡️ Deals 800 damage.|🙍‍♂️ 1 enemy|80
 |**Chicken**|💀 If successful, transform all enemies into chickens.|👨‍👩‍👧‍👦 All enemies|98
 |**Magna Hazard**|🗡️ Deals 1600 damage.|🙍‍♂️ 1 enemy|100
@@ -37,7 +37,7 @@ Guide authored by [Konamon](https://retroachievements.org/user/Konamon). Credits
 
 | Spell                               | Effect|Affects| POW Cost|
 | ----------------------------------- | ----- |---|----------- | 
-|**Gold**|💀 If successful, turns certain enemies into money.|??? enemies|44|
+|**Gold**|💀 If successful, turns certain enemies into money.|👨‍👩‍👧‍👦 All enemies|44|
 |**Bind Web**|💫 If successful, paralyze all enemies.|👨‍👩‍👧‍👦 All enemies|27|
 |**Absorb** |💫 Blow away enemies that makes direct contact.|🙍‍♂️ 1 enemy|32|
 |**Escape**|💨 Instantly escapes from battle.|🙋‍♂️ Caster|8|
@@ -90,7 +90,7 @@ All items needs to be used on "tactics" to properly work.
 |**Thunder Stone**|🗡️ Casts Thunder. Deals 800 damage.|🙍‍♂️ 1 enemy|2500 G|
 |**Earth Hammer**|🗡️ Casts Quake. Deals 800 damage.|👨‍👩‍👧‍👦 All enemies|2500 G|
 |**Star Frag.**|🗡️ Casts Meteor. Deals 2500 damage.|👨‍👩‍👧‍👦 All enemies|5780 G|
-|**Smoke Bomb**|💨 Casts Escape. Escapes from the battle.|🙍‍♂️ 1 ally|30 G|
+|**Smoke Bomb**|💨 Casts Escape. Escapes from the battle.|🙋‍♂️ Item user|30 G|
 |**Stun Rope**|💫 Casts Bind Web. Stuns allenemies.|👨‍👩‍👧‍👦 All enemies|250 G|
 |**Cursed Scroll**|💀 Casts Death. Causes instant death.|👨‍👩‍👧‍👦 All enemies|666 G|
 |**Study Stone**|💀 Casts Gold. Turns certain enemies into money.|👨‍👩‍👧‍👦 All enemies|250 G|
