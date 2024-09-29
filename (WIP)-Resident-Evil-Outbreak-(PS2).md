@@ -660,7 +660,7 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 
 ---
 
-### Decisons, Decisions
+### Decisions, Decisions
 
 > [!TIP]
 > | Maps | S Rank | No Damage | No Weapon |
@@ -778,6 +778,49 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 
 <details><summary>Easy / Normal</summary>
 
+| SP Item                       | Room                                                    | Character | Path A | Path B |
+| ----------------------------- | ------------------------------------------------------- | :-------: | :----: | :----: |
+| White Umbrella                | 3F - Experiment preparation room                        |    Any    |   ✅   |   ✅   |
+| Bed restraints                | 3F - Laboratory                                         |    Any    |   ✅   |   ❌   |
+| Small gold principal statue 4 | 3F - Laboratory                                         |    Any    |   ✅   |   ✅   |
+| Hair Growth Tonic             | 3F - Laboratory                                         |  `Mark`   |   ❌   |   ✅   |
+| UBCS beret cap                | 3F - machine storage room                               |    Any    |   ✅   |   ✅   |
+| Greg's fountain pen           | 3F - Second hall                                        |    Any    |   ✅   |   ✅   |
+| Bunny Costume                 | 2F - Drawing room                                       |  `Cindy`  |   ❌   |   ✅   |
+| "Programming Tips"            | 2F - Drawing room                                       |  `Yoko`   |   ✅   |   ✅   |
+| Small gold principal statue 3 | 2F - Presidents' room                                   |    Any    |   ✅   |   ❌   |
+| Necklace                      | 2F - Presidents' room                                   | `Alyssa`  |   ✅   |   ❌   |
+| Tasteless Watch               | 2F - Presidents' room                                   | `George`  |   ✅   |   ❌   |
+| Hand-wound Watch              | 2F - Art gallery                                        | `George`  |   ❌   |   ✅   |
+| "Easy Painting"               | 2F - Art gallery                                        |  `Mark`   |   ✅   |   ✅   |
+| Small gold principal statue 1 | 1F - Entrance hall                                      |    Any    |   ❌   |   ✅   |
+| Red Dress                     | 1F - Entrance hall                                      | `Alyssa`  |   ✅   |   ❌   |
+| Coffee maker                  | 1F - Student affairs office                             |  `Cindy`  |   ✅   |   ✅   |
+| Thick Glasses                 | 1F - General manager's room                             |  `Yoko`   |   ❌   |   ✅   |
+| Brand new pencils             | 1F - passage A                                          |    Any    |   ✅   |   ✅   |
+| Car navigator                 | 1F - passage B                                          |  `Kevin`  |   ✅   |   ✅   |
+| Mental computation trophy     | B1F - Study room                                        |    Any    |   ✅   |   ❌   |
+| Peter's photo                 | B1F - Study room                                        |    Any    |   ✅   |   ✅   |
+| Switchblade Ring              | B2F - Passage elevator                                  |  `David`  |   ❌   |   ✅   |
+| Lovely Brooch                 | B3F - Restroom                                          |  `Cindy`  |   ✅   |   ❌   |
+| Cell phone strap              | B3F - Quality assurance testing room                    |    Any    |   ❌   |   ✅   |
+| Sport Shoes                   | B3F - Water tank                                        | `Alyssa`  |   ✅   |   ✅   |
+| Yellow parka                  | B3F - Water tank                                        | `George`  |   ✅   |   ✅   |
+| High-capacity HDD             | B3F - Water works management office                     |  `Yoko`   |   ✅   |   ❌   |
+| Peter's Article               | B3F - Water works management office                     |    Any    |   ✅   |   ✅   |
+| Swiss Army Knife              | B3F - Passage B                                         |  `David`  |   ✅   |   ❌   |
+| Puzzle Ring                   | B3F - Shed                                              |   `Jim`   |   ❌   |   ✅   |
+| Mr. Raccoon's ring            | B4F - Corridor                                          |    Any    |   ✅   |   ✅   |
+| Small gold principal statue 2 | B4F - Old subway tracks                                 |    Any    |   ✅   |   ✅   |
+| Vitamin tabs                  | Emission Tower Facility - Storeroom                     | `Alyssa`  |   ❌   |   ✅   |
+| Cowboy hat                    | Emission Tower Facility - Control room                  |  `Kevin`  |   ✅   |   ✅   |
+| "Easy Photography"            | Emission Tower Facility - Underground management office |  `Mark`   |   ✅   |   ❌   |
+| Peter's notebook              | Emission Tower Lower Level - Emission tower lower part  |    Any    |   ✅   |   ✅   |
+| Overworn boots                | Emission Tower Upper Level 2 - Emission tower station   |    Any    |   ✅   |   ✅   |
+| Club invitation flyer         | University yard 1 - Back square                         |    Any    |   ✅   |   ✅   |
+| School emblem                 | University yard 1 - Back square                         |    Any    |   ❌   |   ✅   |
+| Marine Sport Shoes            | University yard 1 - Pier                                |   `Jim`   |   ✅   |   ✅   |
+| Lion Bracelet                 | University yard 1 - Unloading passage                   |  `David`  |   ✅   |   ✅   |
 </details>
 
 <details><summary>Hard / Very Hard</summary>
