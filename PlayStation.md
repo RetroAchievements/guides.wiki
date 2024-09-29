@@ -4,6 +4,7 @@ List of Guides (Alphabetical)
 |:--|:--|:--|
 |Arc The Lad|[[m]](Arc-The-Lad-(Playstation))|[14369](https://retroachievements.org/game/14369)
 |Chocobo Racing|[Full](Chocobo-Racing-(PlayStation))|[11352](https://retroachievements.org/game/11352)
+|Crash Bandicoot 2: Cortex Strikes Back|[Full](https://github.com/RetroAchievements/guides/wiki/Crash-Bandicoot-2:-Cortex-Strikes-Back-(Playstation))|[10432](https://retroachievements.org/game/10432)
 |Digimon World 2|[Full](Digimon-World-2-(PlayStation))|[11360](https://retroachievements.org/game/11360)
 |Eternal Eyes|[Full](https://github.com/RetroAchievements/guides/wiki/Eternal-Eyes)|[9039](https://retroachievements.org/game/9039)
 |Lunar: Silver Star Story Complete|[[m]](Lunar,-Silver-Star-Story-Complete-(PlayStation))|[11254](https://retroachievements.org/game/11254)
