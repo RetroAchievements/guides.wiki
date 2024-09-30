@@ -1,5 +1,5 @@
 <h1> 
-    Retro Achievements Guide <br> 🔶 Red Dead Revolver (PS2)
+    RetroAchievements Guide <br> 🔶 Red Dead Revolver (PS2)
 </h1>
 
 [![Achievement badge icon](https://i.retroachievements.org/Images/052991.png "Mastery badge icon")](https://retroachievements.org/game/11094 "Retro Achievements game page - Red Dead Revolver") 
