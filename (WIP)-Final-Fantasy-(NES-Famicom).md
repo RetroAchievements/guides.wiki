@@ -19,13 +19,13 @@ _Defeat Chaos without opening any optional treasure chests, except the Tail if d
 </pre></big>
 
 The list of non-optional treasure chests includes:
-- the CROWN found on the third floor of the Marsh Cave (in a chest surrounded by pillars, you will be attacked by a group of WIZARDs when you approach);
+- the Crown found on the third floor of the Marsh Cave (in a chest surrounded by pillars, you will be attacked by a group of WIZARDs when you approach);
 - the TNT found in Coneria Castle after obtaining the magic key (there are two treasure rooms locked by the magic key; enter the left one and open the right-hand chest);
-- the RUBY found on the third floor of the Earth Cave (VAMPIRE is standing in the way, enter the room and take the chest after [defeating him](https://retroachievements.org/achievement/3572));
-- the FLOATER, found in the treasure room on the second floor of the Ice Cave (you'll have to drop through a hole on the floor above to get to the place where it's located, and when you step in front of the chest you'll be attacked by the EYE);
-- the SLAB, found in the highest floor of the Sea Shrine where the mermaids live (the room in the top-right corner of this floor, reached by wrapping around from the top-left corner, has three treasure chests in it; only open the right chest in this room)
+- the Ruby found on the third floor of the Earth Cave (Vampire is standing in the way, enter the room and take the chest after [defeating him](https://retroachievements.org/achievement/3572));
+- the Floater, found in the treasure room on the second floor of the Ice Cave (you'll have to drop through a hole on the floor above to get to the place where it's located, and when you step in front of the chest you'll be attacked by the Eye);
+- the Slab, found in the highest floor of the Sea Shrine where the mermaids live (the room in the top-right corner of this floor, reached by wrapping around from the top-left corner, has three treasure chests in it; only open the right chest in this room)
 
-The TAIL is not required for story progression and you don't have to go for it if you're also aiming for [Don't Change For Anyone](https://retroachievements.org/achievement/398475), but if you wish to obtain it, it's on the third floor of the Castle of Ordeals, the sole chest in the room with the throne and the forced ZombieD encounter.
+The Tail is not required for story progression and you don't have to go for it if you're also aiming for [Don't Change For Anyone](https://retroachievements.org/achievement/398475), but if you wish to obtain it, it's on the third floor of the Castle of Ordeals, the sole chest in the room with the throne and the forced ZombieD encounter.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450092.png">
 
@@ -34,7 +34,7 @@ The TAIL is not required for story progression and you don't have to go for it i
 _Defeat Chaos without changing classes._
 </pre></big>
 
-The class change is triggered by turning in the TAIL to Bahamut and earning [Class Upgrade](https://retroachievements.org/achievement/3577).
+The class change is triggered by turning in the Tail to Bahamut and earning [Class Upgrade](https://retroachievements.org/achievement/3577).
 
 [Merchandise Madness](https://retroachievements.org/achievement/398476) is relevant as early as the first dungeon area in the game, while [Don't Change For Anyone](https://retroachievements.org/achievement/398475) only becomes an issue after beating [Lich](https://retroachievements.org/achievement/3573) and gaining access to the ability to change classes; the lack of access to non-buyable equipment starts to become a considerable restriction at around the same point, however. 
 
@@ -56,7 +56,7 @@ Notably, Final Fantasy 1 never prevents you from accessing an area after your pa
 _Open all treasure chests in the Temple of Fiends._
 </pre></big>
 
-If you're not doing [Merchandise Madness](https://retroachievements.org/achievement/398476), or if you just finished it and are doing a victory lap, you can pick up a few chests here right away. As soon as you enter the Temple of Fiends to the northwest of Coneria, you can find 3 chests on the left corners of the main floor, which contain a CAP, a CABIN, and a HEAL potion. The upper right and upper left corner of this area also have some chests, but they require the magic key to get to.
+If you're not doing [Merchandise Madness](https://retroachievements.org/achievement/398476), or if you just finished it and are doing a victory lap, you can pick up a few chests here right away. As soon as you enter the Temple of Fiends to the northwest of Coneria, you can find 3 chests on the left corners of the main floor, which contain a Cap, a Cabin, and a Heal potion. The upper right and upper left corner of this area also have some chests, but they require the magic key to get to.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450095.png">
 
@@ -65,7 +65,7 @@ If you're not doing [Merchandise Madness](https://retroachievements.org/achievem
 _Open all treasure chests in the Marsh, Dwarf and Matoya's caves._
 </pre></big>
 
-Once you've knocked down Garland and obtained [Sara's gift](https://retroachievements.org/achievement/3569) (don't forget to talk to her until you get the LUTE!), you can now cross the bridge north of Coneria to a new landmass. If you cross the bridge and keep heading straight north until you can't anymore, you'll bump into Matoya's Cave, which contains 3 chests with a HEAL potion, another HEAL potion, and a PURE potion. Afterwards, head eastwards to Pravoka, where you can restock and get a few new pieces of equipment before bumping into the first missable challenge.
+Once you've knocked down Garland and obtained [Sara's gift](https://retroachievements.org/achievement/3569) (don't forget to talk to her until you get the Lute!), you can now cross the bridge north of Coneria to a new landmass. If you cross the bridge and keep heading straight north until you can't anymore, you'll bump into Matoya's Cave, which contains 3 chests with a Heal potion, another Heal potion, and a Pure potion. Afterwards, head eastwards to Pravoka, where you can restock and get a few new pieces of equipment before bumping into the first missable challenge.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450088.png">
 
@@ -74,7 +74,7 @@ Once you've knocked down Garland and obtained [Sara's gift](https://retroachieve
 _Win a battle on the Peninsula of Power before confronting the pirates in Pravoka._
 </pre></big>
 
-This must be done before talking to Bikke and his two pirate buddies in the top left corner of the town of Pravoka (earning [Pirate Bay](https://retroachievements.org/achievement/3570)). The Peninsula of Power is an area reached by walking south of Pravoka, east through the mountain pass, turning north as soon as you can, and then continuing north past the boat dock until you reach the edge of the landmass. The two grass tiles at the very end of this peninsula have bugged encounter data and contain enemies from the Lefein area that you are meant to encounter much later in the game. You'll want to use a TENT or other saving item before walking on those tiles, as many of the potential encounters on the Peninsula of Power are highly dangerous. The encounter you're most likely to make it out alive from is a single ZomBULL, which is blessedly not that uncommon; exploit its weakness to fire if possible and hope you get through its HP before it finishes chewing through your team with its melee attacks.
+This must be done before talking to Bikke and his two pirate buddies in the top left corner of the town of Pravoka (earning [Pirate Bay](https://retroachievements.org/achievement/3570)). The Peninsula of Power is an area reached by walking south of Pravoka, east through the mountain pass, turning north as soon as you can, and then continuing north past the boat dock until you reach the edge of the landmass. The two grass tiles at the very end of this peninsula have bugged encounter data and contain enemies from the Lefein area that you are meant to encounter much later in the game. You'll want to use a Tent or other saving item before walking on those tiles, as many of the potential encounters on the Peninsula of Power are highly dangerous. The encounter you're most likely to make it out alive from is a single ZomBull, which is blessedly not that uncommon; exploit its weakness to fire if possible and hope you get through its 224 HP before it finishes chewing through your team with its melee attacks.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450095.png">
 
@@ -102,4 +102,154 @@ _Pay respects to a rival hero._
 </pre></big>
 
 The southern port you can access with the ship at this point will drop you off in the vicinity of Elfland. Go into the town and head around north of the inn to happen on some graves; interact with them to find an easter egg.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450095.png">
+
+<big><pre>
+[Cave Dweller (5)](https://retroachievements.org/achievement/398478)
+_Open all treasure chests in the Marsh, Dwarf and Matoya's caves._
+</pre></big>
+
+You can't quite sweep the Marsh Cave on your first visit, as you won't have the magic key until after you're done here. You can still pick up most of the chests, though. The northern side of the second floor has 4 chests (680 G, Large Knife, Short Sword, 620 G); the south part of the floor has a few empty chests inside the rooms. The third floor has 6 non-empty chests you can open at this point, including Iron Armor, 295 G, Copper Bracelet, House, 385 G, and a **required chest** (in the room down 3 rows and right 1 column from the entrance stairs) containing the CROWN. There's three more chests along the bottom of this floor, but all of them are in locked rooms.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450094.png">
+
+<big><pre>
+[Plundered the Keeps (5)](https://retroachievements.org/achievement/398477)
+_Open all treasure chests in Coneria, Elfland and the Northwest castles._
+</pre></big>
+
+Speaking of locked rooms, once you've taken the Crown to Astos and defeated him, you can trade off the Crystal he dropped to Matoya, who will give you the Herb, which will [wake up the prince of Elfland](https://retroachievements.org/achievement/3571) to give you the magic key. The key will open up a couple dozen new treasures. Starting with the Elfland region, walking around the outside edge of the castle to the top-right corner of the map will lead you to a locked door containing 4 chests (Silver Hammer, 400 G, 330 G, Copper Gauntlet). Making your way back to Astos' castle northwest of Elfland will allow you to crack open a room with several forced encounter tiles and three more chests (Power Staff, Falchon, Iron Gauntlet).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450095.png">
+
+<big><pre>
+[Cave Dweller (5)](https://retroachievements.org/achievement/398478)
+_Open all treasure chests in the Marsh, Dwarf and Matoya's caves._
+</pre></big>
+
+After cleaning out Elfland castle and the northwest castle, the Marsh Cave isn't too far off, and we can now grab the last three chests along the south edge of the third floor (Silver Bracelet, Silver Dagger, 1020 G).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450094.png">
+
+<big><pre>
+[Plundered the Keeps (5)](https://retroachievements.org/achievement/398477)
+_Open all treasure chests in Coneria, Elfland and the Northwest castles._
+</pre></big>
+
+We're done with magic key chests in the Elfland region now, so sail back to Coneria; the castle contains six chests that are available now that we have the key, including one **required** chest. The left locked room in Coneria Castle contains three chests (from left to right: Iron Armor, Iron Shield, **TNT**-which you must obtain to progress). The right room contains another three chests (Iron Staff, Sabre, Silver Dagger). This collection achievement should be completed now if you've been keeping up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450102.png">
+
+<big><pre>
+[What's Old Is New Again (10)](https://retroachievements.org/achievement/398485)
+_Open all treasure chests in the Temple of Fiends._
+</pre></big>
+
+While we're in the Coneria region, you can clear out the last few chests currently accessible in the Temple of Fiends; the rest won't be available until much later on. Unlock the doors in the top right and bottom right corners of the temple for a total of 3 chests (Were Sword, Soft potion, Rune Sword).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450095.png">
+
+<big><pre>
+[Cave Dweller (5)](https://retroachievements.org/achievement/398478)
+_Open all treasure chests in the Marsh, Dwarf and Matoya's caves._
+</pre></big>
+
+We'll be sailing back to the Dwarf Cave to progress the plot anyway at this point; you can open up a treasure trove there now that you have the magic key. The south chamber of the Dwarf Cave is locked; opening it up reveals a bounty of 8 chests (Cabin, Iron Helmet, Dragon Sword, Silver Dagger, Wooden Helmet, Silver Armor, 575 G, House). Talking to the nearby Dwarf while in possession of TNT will result in a new sea passage being opened, meaning you can now sail to Melmond and the Earth Cave.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450096.png">
+
+<big><pre>
+[Gaia's Greed (5)](https://retroachievements.org/achievement/398479)
+_Open all treasure chests in the Earth Cave and Titan's Tunnel._
+</pre></big>
+
+You could go to the Titan's Tunnel as soon as you arrive in the Melmond region, but there's nothing doable there until you have the RUBY. Heading into the Earth Cave, you can go three floors in on the first visit; the first floor contains 5 chests (1975 G, Pure potion, 795 G, 880 G, Heal potion). Heading west from the entrance on this floor will lead you through a looping hallway where you repeatedly encounter Giants each step; these enemies are sturdy and hit hard, but don't do anything special otherwise and have large EXP rewards compared to the average encounter, so if you can survive a few rounds of them you can get some quick levels on your party. 
+
+Floor 2 of the Earth Cave contains another 6 chests split between two treasure rooms (Coral Sword, Cabin, 330 G, 5000 G, Wooden Shield, 575 G). The lowest floor we can access right now is floor 3, which includes four chests before reaching the boss room (Tent, Heal potion, 3400 G, 1020 G), and one additional **required** chest which can be opened after beating Vampire (the one in the left corner of Vampire's room; contains **Ruby** required to proceed further).
+
+After managing to make it back out of the Earth Cave the long way, you're next bound out of this peninsula and then west to Titan's Tunnel. Talking to Titan with the Ruby in your possession will clear it out of the way. You are now free to access the treasure room in the south chamber of Titan's Tunnel, containing 4 chests (Silver Helmet, 450 G, 620 G, Great Axe). Take the other exit out of Titan's Tunnel now, head down to Sarda's Cave, and talk to the sage to get the Rod.
+
+Taking the Rod back to the Earth Cave will unlock the weird slab accessible from the right exit of Vampire's room on floor 3. You can now proceed down to floor 4, which has two treasure rooms and a total of 8 chests (top treasure room: 5450 G, 1520 G, Wooden Staff, 3400 G, 1455 G; southwest treasure room: 1250 G, Silver Shield, Cabin). That should account for all the chests in this region; all that's left is to defeat [Lich](https://retroachievements.org/achievement/3573).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450844.png">
+
+<big><pre>
+[Oh, Death, Where is Thy Sting? (5)](https://retroachievements.org/achievement/398940)
+_Defeat Lich in the Earth Cave without anyone dying._
+</pre></big>
+
+Lich statistics: 400 HP, Weak to Fire, Susceptible to Harm spells, Neutral to Lightning and Earth, Resistant to Ice, Status, Poison, and Death, physical attacks can inflict Paralysis (Fire-elemental)
+
+This will be a bit of a stat check no matter what, but understanding Lich's AI script can help you make it out of a prolonged engagement if you can't deal enough damage to it. Lich has a 25% chance to spend its turn using a physical attack and a 75% chance of casting a spell. Enemies that cast spells in pre-Pixel Remaster versions of Final Fantasy 1 do not select their spells randomly or by any sort of AI consideration; they simply have a list of spells that starts in the same place every time and then advances by one spell each time the AI rolls its chance of casting magic. Lich's spell list is Ice2 -> Slp2 -> Fast -> Lit2 -> Hold -> Fir2 -> Slow -> Slep.
+
+What this means for you is that Lich will most likely spend its first turn casting Ice2, which can deal anywhere from 80 to 160 damage if you don't resist it. Ice2 has 96% base hit rate and most characters at this stage will have somewhere between 40% and 60% magic defense, so the chances of having your whole party flattened by a 160 roll are pretty slim, but at least one character is liable to take a big hit here. If you have access to level 4 white magic, you can try casting AIce immediately to cut in front of Lich and grant your party ice resistance, but you'll be gambling on your white magic user getting to go before Lich does. Fortunately, if you survive Ice2 you'll be granted a brief reprieve to regroup. The next two spells in his list are Slp2 and Fast, which are relatively non-threatening; Slp2 can disable a party member for one turn but due to the wonky mechanics of the Sleep status ailment they will only fail to wake up immediately if they have less than 80 maximum HP, and Fast would be more threatening if Lich weren't so prone to cast spells instead of taking swings at you. White magic users can cast ALit upon seeing Fast to significantly reduce the damage of the upcoming Lit2.
+
+You should probably not try to outlast Lich, given the limits of healing in battle at this point in the game. If you brought a White Mage, dropping a Hel2 after the initial Ice2 is probably a good idea, but outside of that your efforts should mainly be focused on making sure Lich is dead before it gets around to casting something dangerous again. Black magic users who can cast Fir3 should consider buying the spell here; a high roll from Fir3 can take out over half of Lich's health in one cast, and even a low roll does a significant chunk. The White Mage's Hrm3 is also capable of solid results and probably the best thing they could be doing if the party is at high health. Fighters and Black Belts may have trouble with Lich's physical defense at this point; having Fast cast on them can help to fish for critical hits. 
+
+Ultimately, due to the relative lack of options available at this point, this fight can be a stat check even if you aren't playing with any other restrictions. Level 15 to 16 should be doable for most parties, but if you are losing a lot, you can consider going to the giant's hallway on the first floor of the Earth Cave or returning to the Peninsula of Power. A good HP level and a bit more magic resistance can make the difference between failing to a high roll and making it out alive.
+
+## Quest for the Airship
+
+At this point in the game, we have multiple options of what progression objective to pursue next for the first time. Any route taken after the Earth Crystal is restored will first take you to the opposite side of the continent and the town of Crescent Lake, where you'll grab the [canoe](https://retroachievements.org/achievement/3574). Getting the Canoe opens up three dungeon areas immediately: Gurgu Volcano, Ice Cave, and the Castle of Ordeals. All three of these areas can be cleaned out with the tools we currently have. Gurgu Volcano is a required area but has no progression items in it; the Castle of Ordeals is entirely optional, containing the item required for class changing but leaving us unable to turn it in until we finish the Ice Cave anyway. The Ice Cave is the only dungeon here that actually gates further progression in the plot. You can tackle these three areas in any order, but for the moment I will be listing them in the order Castle of Ordeals (a section you can skip entirely if you are stacking [Merchandise Madness](https://retroachievements.org/achievement/398476) and [Don't Change For Anyone](https://retroachievements.org/achievement/398475)), then Gurgu Volcano, then Ice Cave. Notably, Gurgu Volcano is the easiest of the three to get through and has a convenient spot for grinding levels, so if you aren't confident in your party's strength you may want to go there first even if you are planning to clear out the Castle of Ordeals as well.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450099.png">
+
+<big><pre>
+[Regal Recon (5)](https://retroachievements.org/achievement/398482)
+_Open all treasure chests in the Castle of Ordeals and Cardia caves._
+</pre></big>
+
+Getting to the Castle of Ordeals from Crescent Lake will be one of the longest sailing trips you've taken thus far. Follow the coastline north from where you parked your ship near Crescent Lake until you see the familiar Peninsula of Power; go west through the gap, then proceed northwest past the large area of desert. The castle can be reached by sailing into the inlet above it and then trying to move down onto the darker green river; if you have the Canoe, you'll automatically anchor the ship and move onto the river in the canoe instead. From there, just move left to get onto solid ground and head through the western forest to arrive at the castle.
+
+The Castle of Ordeals consists of an entryway followed by a teleporter maze floor and then a boss floor. The entry floor is empty; you'd be stopped from proceeding if you didn't have the Crown, but you got here in the first place, so you did indeed go get it. Floor 2 (the teleporter maze) contains one chest in the top right room (containing the Zeus Gauntlets, which cast Lit2 when used in battle). The "maze" is relatively simple; there are four steps and only the last one gives you more than one incorrect option. Choosing the wrong one will send you back to the start. The correct choices are southern pillar at the first choice, southern pillar again at the second choice, eastern pillar at the third choice, and the pillar furthest south for the fourth.
+
+Getting through the teleporter maze will let you reach floor 3. This simple spiral-shaped map has three groups of treasure chests (top right: Heal Staff, grabbing it will require you to refight the guaranteed Nightmare encounter, casts HEAL on use; top left: Gold Bracelet, Ice Sword, Iron Gauntlet; bottom left: House, 1455 G, 7340 G). Once you've gone around the floor counterclockwise, you'll arrive at a final room with a throne. The chest in here contains the **Tail**, which you're allowed to pick up even if you're running [Merchandise Madness](https://retroachievements.org/achievement/398476). Walking towards the throne will require you to fight a fixed encounter with one or two ZombieD; if you make it out of that, you can step on the throne to be teleported back to the first floor and leave the castle.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450097.png">
+
+<big><pre>
+[Hot Take (5)](https://retroachievements.org/achievement/398480)
+_Open all treasure chests in the Gurgu Volcano._
+</pre></big>
+
+Getting back to Crescent Lake (or starting from there, if you're not planning to get to the Castle of Ordeals yet), take your new Canoe onto the river above the town and head west. When you get to forks in the river, take the west fork, then the north one, then east, then west twice more, then follow the path when it bends south to arrive at the volcano.
+
+Gurgu Volcano's first floor has nothing interesting except lava floors that will sap your health when you walk on them but will also not trigger random encounters. The second floor has a straight shot west to the next floor, but if you go into the doors (other than the furthest west one, which is a dead end), you'll enter a labyrinth of passages containing a staggering 15 chests. 9 of these are in one treasure chamber (containing 6710 G, Heal Potion, Heal Potion, Pure Potion, Cabin, Silver Gauntlet, Silver Helmet, Silver Shield, and Silver Axe). The other 6 are scattered throughout the rest of the tunnels and usually guarded by forced encounters; you'll find 1520 G, Silver Helmet, 4150 G, Giant Sword, 795 G, and 650 G.
+
+Floor 3 has no chests on it; proceed east from the floor 2 entrance to get down to floor 4 (south). This section of Floor 4 also has nothing interesting in it, so go to the southeast corner to go back to Floor 3. Floor 3 continues to have nothing going on, so proceed south, west, south again, and west to the Floor 4 stairs.
+
+Floor 4 (North) has a treasure room near the stairs you just went down (2 chests, Soft potion, 2750 G). Another treasure room you'll bump into along the path (one chest, 1760 G). Heading northwest from there leads you to a room with 5 chests in it (7340 G, Flame Shield, Ice Sword, 880 G, Pure potion). Leaving here and backtracking along the path, you'll run into a room at the fork of the path with two more chests (10 G, 155 G). Northeast of here is another chest room with two non-empty chests (House, 2000 G). Go back to the fork again and head south along the path to find the last chest room on this floor (2 chests, Wooden Staff, 1250 G). This room is notable for having two guaranteed encounter tiles immediately adjacent to each other, so you can guarantee an encounter every step by walking up and down between them, which makes for a convenient way to grind some levels if you can kill the enemies quickly. The end of the line is the stairs down to Floor 5. 
+
+Floor 5 has one chest, to the west of the entrance; you'll have to fight an Agama at the start of the candle-lined passage up to the chest, and the tile in front of the chest forces a further encounter with a Red D (significantly more dangerous). The chest contains the Flame Armor. After securing that last chest, the only thing we still need to do here is fight [Kary](https://retroachievements.org/achievement/3575).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450845.png">
+
+<big><pre>
+[Fight Fire With Fire (5)](https://retroachievements.org/achievement/398941)
+_Defeat Kary in the Gurgu Volcano with a Fire spell or the Flame Sword._
+</pre></big>
+
+Kary statistics: 600 max HP, Weak to Status, Neutral to Earth, Time and Death, Resistant to Fire, Cold, Lightning, and Poison, physical attacks hit 6 times
+
+For the first time, Kary's challenge requires tools that not all characters have access to; if your entire party consists of some combination of White Mages and Black Belts, or your only potential fire user is a Thief and you're not allowing him to undergo a class change, you're probably not going to have a great time grabbing this one. Kary has a 62.5% chance to make a physical attack and a 37.5% chance to cast magic, with her spell cycle being Fir2 -> Dark -> Fir2 -> Dark -> Fir2 -> Hold -> Fir2 -> Hold. If you happen to have learned Hold yourself, casting it on her isn't a terrible idea, along with Slow; thanks to her weakness to Status, these spells will have about a 1/3 chance of landing and will give you plenty of free breathing room if they do. Hold will Paralyze her, giving you completely free turns until Kary hits the roughly 10% chance to recover from it, while Slow will indefinitely reduce her number of attacks per round to 1, significantly blunting their impact.
+
+Overall, you prefer to see Kary cast spells, since her Fir2 isn't actually any stronger than Lich's was and isn't nearly as impressive when your party is at a higher level (potentially carrying resistance to the fire element as well). The main point of contention here is dealing with her beefy physical attacks while also trying to defeat her with fire damage. This is the first time [Merchandise Madness](https://retroachievements.org/achievement/398476) demands a potential change in strategy, so we'll cover that first.
+
+*No optional chests*: You're not getting the Flame Sword unless you do a bit of save scumming that would involve going through a dungeon and a half on a forked save just for this one thing, so unless your party has no black magic access at all you should probably try and use fire magic instead. The main issue is that Kary resists fire, so your spell's damage range is going to get halved by the elemental resistance, and then halved again by the fact that your spell is not going to pass the magic resistance check. This means Fire's damage range is roughly 5-10, Fir2 only manages 15-30, and Fir3 can get around 25-50. Counting Kary's HP carefully and doing anything possible to protect your black magic users (AFir, physical protection buffs like Invs or Fog, maybe trying a Slow on her) will be important. Fast-boosted physical fighters can be good for chipping down Kary's health, but be wary of criticals. Lit3 and other offensive spells that don't take up a fire slot can be used to deal reliable damage, though since they'll also get resisted their damage range will be pretty similar to the fire ones listed above.
+
+*Optional chests allowed*: If you haven't been to the Ice Cave yet, your options will basically look like the ones above, but you've got the advantage of better defenses all around and a few pieces of equipment that resist fire. You'll be focusing on slugging it out until Kary's taken 500+ damage and then stalling until you can manage to do enough damage with fire magic to finish her off. If you *have* been to the Ice Cave already, your Fighter/Red Mage/Ninja can swing a Flame Sword. This weapon, like all other weapons that are supposed to be elementally aligned or super-effective against a family of monsters, is instead entirely generic because its special property doesn't function correctly, so you won't be doing any less damage than with any other 26-attack-power sword; just buff up your sword wielder of choice (as long as you didn't choose Thief, because they don't get to equip it until after class changing) and swing until you win. Who needs a calculator anyway?
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450098.png">
+
+<big><pre>
+[Cold Hard Cash, Mostly (5)](https://retroachievements.org/achievement/398481)
+_Open all treasure chests in the Ice Cave._
+</pre></big>
+
+Speaking of having been to the Ice Cave, if you're done with Gurgu Volcano or have decided to put it off for the moment, you're heading here. It's also located in the Crescent Lake area, but you'll have to enter the river maze from a different area. Sail north from the Crescent Lake port and either dock at the next port up or just sail directly into the river in the bay; either way you'll be getting on your canoe to head west into the interior of the continent again. From the four-way river intersection, head north, go east at the next fork, continue around the corner and keep west, take the west fork when you get to it, and continue south around the next corner to arrive at the Ice Cave.
+
+Ice Cave's first floor has nothing immediately accessible, so take the stairs down to Floor 2 (west). Nothing interesting here either, just proceed to the bottom left corner of the floor to reach Floor 3 (East). This room's just two sets of stairs up, so go to the ones you didn't come from. This will lead to Floor 2 (east). The interior treasure room of this floor has 3 treasure chests, but you're only going to be able to grab two of them coming from this entrance; walking around the holes to the top-left chest will earn you the Flame Sword (which, if you haven't beaten Kary yet, could be taken out of here and used to fight her more conveniently as long as you have somebody who can wield it). Going around to the top-right chest will result in a forced encounter with some Mages (particularly nasty random encounter foes) and a chest that contains Clothes (particularly insulting reward for the trouble). In order to get that last one, you'll have to step into one of the pits in the treasure room, which all land in the same place: the starting room of Floor 3 (West).
+
+Floor 3 (West) has a couple more treasure rooms in it, one to the west of the starting room (2 chests, Silver Gauntlet, Ice Armor, guarded by forced encounter with Frost D x1-2) and one at the far south of this floor (6 chests, 7900 G, 5450 G, 180 G, 9900 G, 5000 G, 12350 G, forced FrWolf gang encounter between the two right side chests). The stairs up are at the southeast part of the room, leading back to Floor 1 but in the west portion this time. This part of the floor has 5 total chests (Heal potion, 10000 G, 9500 G, Tent, Ice Shield) and a hole to drop through. Going down this pit will lead you to Floor 2 (East) again, placed in a position to go grab the **required** chest containing the Floater; you'll have to fight an Eye when you step in front of the chest. Getting back out after getting the Floater will be a process; you'll have to fall down a pit in this room again to get back to Floor 3 (West), make it through that floor again, take the stairs back up to Floor 1 (West), and take the stairs leading up in the top-right corner of this area to leave the cave.
 
