@@ -253,3 +253,215 @@ Ice Cave's first floor has nothing immediately accessible, so take the stairs do
 
 Floor 3 (West) has a couple more treasure rooms in it, one to the west of the starting room (2 chests, Silver Gauntlet, Ice Armor, guarded by forced encounter with Frost D x1-2) and one at the far south of this floor (6 chests, 7900 G, 5450 G, 180 G, 9900 G, 5000 G, 12350 G, forced FrWolf gang encounter between the two right side chests). The stairs up are at the southeast part of the room, leading back to Floor 1 but in the west portion this time. This part of the floor has 5 total chests (Heal potion, 10000 G, 9500 G, Tent, Ice Shield) and a hole to drop through. Going down this pit will lead you to Floor 2 (East) again, placed in a position to go grab the **required** chest containing the Floater; you'll have to fight an Eye when you step in front of the chest. Getting back out after getting the Floater will be a process; you'll have to fall down a pit in this room again to get back to Floor 3 (West), make it through that floor again, take the stairs back up to Floor 1 (West), and take the stairs leading up in the top-right corner of this area to leave the cave.
 
+## Post-Airship Exploration
+
+After [using the Floater to summon the Airship](https://retroachievements.org/achievement/3576), you technically don't have to defeat any further bosses to open up the rest of the game world; the chain of progression items implies you should defeat the fiend of water and then the fiend of wind, but you can fight Kary, Kraken and Tiamat in any order if you wish. First things first, though: if you haven't done the Castle of Ordeals and you're planning on going through a class change before the final boss, this is a good time to go do it. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450099.png">
+
+<big><pre>
+[Regal Recon (5)](https://retroachievements.org/achievement/398482)
+_Open all treasure chests in the Castle of Ordeals and Cardia caves._
+</pre></big>
+
+The Cardia Isles had nowhere for us to dock the normal ship, but with the airship we can enter the island caves and grab some easy treasure. There are 13 chests in total, spread across 3 caves (one with Cabin, 575 G, and Soft potion; one with 10 G, House, and 500 G; and a last one with 160 G, 9500 G, 2750 G, 1520 G, another 2750 G, 2000 G, and 1455 G). 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/116752.png">
+
+<big><pre>
+[Class Upgrade (25)](https://retroachievements.org/achievement/3577)
+_Receive King Bahamut's praise and his reward._
+</pre></big>
+
+If you went out and got the Tail from the Castle of Ordeals, here's where you can turn in that seemingly important but also seemingly useless sidequest reward. Find Bahamut in the Cardia Isles cave that's a long hallway with a staircase leading down at the end; if you have the Tail on hand, he'll grant your party a class upgrade, giving them the ability to use high-level equipment, the power to use magic (for knights and ninjas) or the higher tiers of magic that have thus far been inaccessible (for the mage classes), and the Black Belt gets... a different outfit, mostly. Doing this last step of the class change sidequest before [Don't Change For Anyone](https://retroachievements.org/achievement/398475) will stop that achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/116764.png">
+
+<big><pre>
+[Of Mighty Magic (10)](https://retroachievements.org/achievement/27656)
+_Have a character learn 24 spells._
+</pre></big>
+
+If you've gone through the class change, it's viable to do this without any further progression items, though being able to use the magic shop in Lefein (locked behind the Slab) will unlock a couple of very useful level 8 spells. The first 6 levels of magic were buyable before having the airship - level 1 in Coneria, level 2 in Pravoka, levels 3 and 4 in Elfland, level 5 in Melmond, level 6 in Crescent Lake. Level 7 spells are split between Gaia, a town in the mountains at the northeast corner of the world map only accessible by flight, and Onrac, which is on the eastern edge of the continent to the west of the Cardia Isles (also requiring flight to get to). Gaia sells three level 8 white and black magic spells each. However, if you fill up here you'll be missing out on the fourth options Lefein offers, which are Lif2 for the White Wizard (fully revives a fallen ally outside of combat, could do literally anything and would be a superior option to Xfer which does nothing) and Nuke for the Black Wizard (deals significant, reliable damage; all the level 8 black spells in Gaia are gimmicky instakills). This is a good time to round out your magic capabilities in general, since you can visit every town that sells lower level magic easily and some of your party may have just gained the ability to use low level spells. Bonus: if you have a wizard now, you can finally make use of those Warp/Exit spells that have been staring you in the face promising quality of life for a while.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450100.png">
+
+<big><pre>
+[Sunken Treasures (5)](https://retroachievements.org/achievement/398483)
+_Open all treasure chests in the Sea Shrine and waterfall._
+</pre></big>
+
+The most immediate things we can do at this point are either clear out the Waterfall or make our way to the Sea Shrine. Since the Waterfall gives us an item that's only useful after we also have the Chime, which is only accessible after we have the Slab, which is in the Sea Shrine anyway, we will of course be addressing the Waterfall first.
+
+Flying west from the Cardia Isles will bring us to the continent that Onrac is located in. Land on the patch of brighter green grass at the south end and canoe up the river; this time it's just a straight shot to the waterfall, and canoeing into it will put you in Waterfall Cave.
+
+Waterfall Cave is basically just a long series of blocky intersections with a treasure room located at the southwest corner. Walking through the door will result in a fight with a mob of annoying but individually weak enemies which you can blast with spells at your leisure; the room contains 6 chests (Wizard Staff, Ribbon, 13450 G, 6400 G, 5000 G, Defense sword). It also contains some sort of weird robot; you'll have to talk to it to obtain the Cube, then leave.
+
+We've got no immediate options of things to do that don't require going to the Sea Shrine now, so purchase the Bottled Fairy from the caravan west of Onrac, release it in the springs at Gaia to receive [Oxyale](https://retroachievements.org/achievement/3578), and go back to Onrac to take the submarine down to the Sea Shrine.
+
+You enter the Sea Shrine on Floor 3 (West). There are two immediately available chests here (9900 G, 2000 G). We have a choice of going up or down; there's more treasure and a progression item on the higher floors, so we'll start out with the stairs leading up on the right side of this floor. This brings you to the main portion of Floor 2, which contains 5 more treasures scattered around the rooms (Opal Armor, 20 G, Light Axe, Mage Staff, 12350 G). Taking the stairs up at the bottom right corner of Floor 2 will lead you to Floor 1.
+
+Floor 1 features no random encounters and 13 treasure chests, one of which is **required** for progression. The required chest room is found by making your way to the northwest corner of the floor from your starting position and walking west along the passage until you wrap around to the northeast corner. The treasure room that's only accessible from here contains 3 chests. The left one is an Opal Helmet, the middle one is Opal Armor, and the right one is the **Slab**, which you must get in order to unlock the next dungeon. After that, you can go back around the passage and collect the other 10 chests at your leisure (2750 G, 10000 G, 10 G, 4150 G, 5000 G, 9000 G, 1760 G, Opal Bracelet, Pure potion, Opal Shield).
+
+At this point, you don't actually need to finish the dungeon; once you have the Slab, you can [learn the language of Lefein](https://retroachievements.org/achievement/3651) from an NPC in Melmond. Doing so will enable you to grab the Chime from Lefein and access the next dungeon, as well as hit up the last two magic shops in the game (see earlier notes on [Of Mighty Magic](https://retroachievements.org/achievement/27656)). Whenever you're ready to progress through the rest of Sea Shrine, return to Floor 3 (West) and take the downward stairs.
+
+The path down on Floor 3 (West) leads to a long and empty stretch of Floor 4; don't bother with the door and head north to the next stairs. These will take you to an island on Floor 3 with a different set of stairs leading up. Taking these will put you on Floor 2; walk around the square island to take another set of down stairs and enter Floor 3 (East), a relatively small area with 2 chests out in the open (110 G, 450 G). Head out the south door and take the stairs down to enter the main part of Floor 4.
+
+Floor 4 (West) has four treasure rooms; the northeast one has 4 chests (Ribbon, 9900 G, 7340 G, 2750 G), the northwest one has one chest (Light Axe), southeast has 2 chests (7690 G, 8135 G), and southwest has 3 chests (5450 G, 385 G, Power Gauntlet). The stairs leading to Floor 5 are northwest of the room with 4 chests. Floor 5 looks like it might have something to it, but there's nothing interesting except the path up to [Kraken](https://retroachievements.org/achievement/3579).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450846.png">
+
+<big><pre>
+[One for Each Arm (5)](https://retroachievements.org/achievement/398942)
+_Defeat Kraken in the Sea Shrine in 8 or fewer actions. Running does not count as an action._
+</pre></big>
+
+Kraken statistics: 800 HP, weak to Lightning, neutral to Cold, Status, Poison, Time, and Death, resists Fire and Earth; attacks hit 8 times
+
+Kraken's game-plan is very simple: 75% of the time he will use a regular attack, 25% of the time he will use Ink to try and blind your party. The nature of the challenge here is that you are engaging Kraken in a damage race; at this point the tools that you have to do that will vary pretty significantly based on the other restrictions you are dealing with. It should also be noted early on that due to the logic of the challenge, casting spells that target your whole party will count as one action for each target affected - don't go pressing Inv2 or Hel2 here. You can feasibly Slow Kraken to make its physical damage less threatening, but don't expect it to work reliably, and if you can go without spending the action then you might be better off for it.
+
+*Chests and class changing allowed*: Most physical attackers should have the gear and stats to punch through Kraken's defense at this point. Spending turns casting Fast is still most likely a good idea, but if your attackers are capable of doing without it, your wizards may have a chance to burn some slots on attack magic instead; Lit3 can potentially do up to 360 damage per cast, though somewhere in the 200 range is more likely. White Wizards can either just run or try Fade (if you've got it by now). Most characters should be able to contribute enough damage that running to conserve actions shouldn't be necessary; just hit Kraken as hard as possible and it should keel over within two full rounds with room to spare.
+
+*No optional chests*: Depending on your party composition, beating Kraken with raw physical damage may not be ideal; if you have some Wizards to work with, high level offensive magic may be more of a core strat, since Kraken's 60 Absorb is making the Knight's good old fashioned Silver Sword look a bit outdated. Running to save actions is more of a concern here. If you're going to put Fast on a physical attacker and try to swing for game, I'd recommend spending your attacker's first turn running so you don't spend actions on relatively ineffectual non-hasted attacks. 
+
+*No optional chests and no class change*: If you have a Black Mage on this team (which you likely should), Lit3 can still put in the same work as it does in any other situation. Besides that, the Black Belt can put in a great showing of not caring about this set of restrictions at all; a decently leveled black belt with Fast dropped on him can turn this boss into paste within a couple rounds at most, and if it doesn't work out you just need more levels. This runs the risk of getting blinded but is the fastest way to do the challenge even moreso than usual.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/116764.png">
+
+<big><pre>
+[Of Mighty Magic (10)](https://retroachievements.org/achievement/27656)
+_Have a character learn 24 spells._
+</pre></big>
+
+If you didn't do this in the middle of the Sea Shrine, there's no further reason to put it off, since once you can speak Lefeinish you've got access to all the spells you're ever going to have. Go pick up Lif2 and Nuke and nab the Chime while you're at it. White Wizards can run back to Gaia and fill in the rest of their slots with Fade and Wall (Xfer doesn't do anything when cast); Black Wizards can do the same with any two of the 8th level spells there (you're most likely not going to do anything with them either way).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450101.png">
+
+<big><pre>
+[Sky Raider (5)](https://retroachievements.org/achievement/398484)
+_Open all treasure chests in the Mirage Tower and Floating Castle._
+</pre></big>
+
+Now that we have the Chime and the Cube, we have access to the last fiend dungeon. Mirage Tower's located in the vast desert northwest of Lefein and you'll have to land the airship on a small patch of grass to the south then walk the rest of the way in order to get there. After entering Mirage Tower, there are 8 chests accessible in the interior of floor 1 (Cabin, Aegis Shield, 2750 G, 3400 G, 18010 G, Vorpal sword, Heal Helmet, 880 G). The stairs up to Floor 2 are just across the wall from the entrance.
+
+You'll have to make it through a bit of a pillar maze upon entering Floor 2; getting to the stairs and the treasure room requires going counterclockwise around half the room, then weaving your way through the rows of pillars to get to the interior of the floor.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/116765.png">
+
+<big><pre>
+[Mjolnir Cometh (5)](https://retroachievements.org/achievement/27659)
+_Obtain Thor's Hammer._
+</pre></big>
+
+Found in the treasure room in the middle of Floor 2 of the Mirage Tower; it's the middle-left chest, specifically.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450101.png">
+
+<big><pre>
+[Sky Raider (5)](https://retroachievements.org/achievement/398484)
+_Open all treasure chests in the Mirage Tower and Floating Castle._
+</pre></big>
+
+After that specific treasure, crack open the rest in this floor 2 treasure room (13000 G, 12350 G, 7900 G, 8135 G, Dragon Armor, 10000 G, Sun Sword, 7690 G, House). Continue up the stairs to the north and get to Floor 3. Floor 3 doesn't actually have anything on it besides a teleporter that goes up to the Floating Castle and requires the Cube to operate (hopefully you have it; if not, it's in the Waterfall Cave near Onrac).
+
+Teleporting to the first floor of the Floating Castle, there's a treasure room to the west (4 chests, 9900 G, Heal potion, 4150 G, 7900 G), a treasure room to the east (5 chests, 5000 G, ProRing, 6720 G, Heal Helmet, 180 G), and a treasure room to the south (1 chest, Bane Sword). The teleporter to Floor 2 is up north. Floor 2 is laid out like a compass; northwest is a room containing 2 chests (Silver Helmet, House). West contains 2 more chests (880 G, 13000 G). Southwest contains 1 chest (Adamant). Southeast has 2 chests (Black Shirt, White Shirt). East has 2 chests (Opal Shield, Ribbon). Northeast contains 1 chest (Opal Gauntlet). Directly south from the starting teleporter is the teleporter to Floor 3, which has a couple standalone tasks to deal with right away.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450090.png">
+
+<big><pre>
+[God's Eye View (3)](https://retroachievements.org/achievement/398473)
+_Get a glimpse of where the four forces are flowing together._
+</pre></big>
+
+As soon as you teleport up to Floor 3, you can talk to the green robot nearby and then examine the hole in the bottom of the rectangular "window" to get this bit of text.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450091.png">
+
+<big><pre>
+[Slice and Dice (5)](https://retroachievements.org/achievement/398474)
+_Obtain a Katana._
+</pre></big>
+
+Found in the treasure room along the left-hand path from where you got the previous achievement; there's 4 chests, it's the one furthest to the right.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450101.png">
+
+<big><pre>
+[Sky Raider (5)](https://retroachievements.org/achievement/398484)
+_Open all treasure chests in the Mirage Tower and Floating Castle._
+</pre></big>
+
+Continuing on from the room where we just grabbed the Katana, there's three other chests in there (Soft potion, 4150 G, 3400 G). Heading back to the teleporter from Floor 2 and going north this time, there's another room with 4 chests (9000 G, Heal potion, ProRing, 5450 G). This floor's east wing has one more treasure room containing 6 chests (6400 G, Cloth, ProCape, Soft potion, 9500 G, 8135 G). That should do it for this zone's chests. Go up to Floor 4 via the teleporter under the room where you got the Katana. Floor 4 is massive but also empty; go east past one grid intersection, then once you reach a second intersection head south to find the Floor 5 teleporter.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/116763.png">
+
+<big><pre>
+[Rage Against the Machine (25)](https://retroachievements.org/achievement/27655)
+_Defeat a Warmech in the Floating Castle._
+</pre></big>
+
+Floor 5 of the Floating Castle has a 4.7% chance of spawning a Warmech as a random encounter. This creature is something of a bonus boss; its 1000 max HP and 80 absorb make it bulkier than any boss you've seen thus far and it resists every element except Time (you have a 7% chance to hit it with Stop and a 0% chance to hit it with Zap!, so that defensive gap isn't doing much). Warmech also has a pair of extremely accurate physical attacks that hit harder than even Chaos' and has a 25% chance to blast your party with a slightly buffed version of the Black Wizard's Nuke spell, potentially hitting for over 300 AOE non-resistable damage. Considering its ridiculous offense and 100% magic evade, the main strategy here is to buff up a physical attacker and hope they can kill it before it kills you. There's no shame in leaving this one for after the final dungeon and hoping Warmech doesn't come to visit while you're trying to fight Tiamat instead.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450103.png">
+
+<big><pre>
+[Choking Hazard (5)](https://retroachievements.org/achievement/398486)
+_Defeat Tiamat in the Floating Castle with poison gas._
+</pre></big>
+
+Tiamat statistics: 1000 HP, weak to Poison, neutral to Status, Time and Death, resists Fire, Cold, Lightning, and Earth, attacks hit 4 times
+
+Tiamat has a 50% chance of attacking you and a 50% chance of cycling through a set of special attacks that do Lightning, Poison, Cold, and Fire damage, in that order. She has 100% magic evade and is neutral to Status, so most spells that inflict status ailments won't reasonably work. The way this fight will go down is pretty heavily influenced by whether you're allowing optional chests; not only do Ribbon-wearers have an easier time living out her waves of elemental attacks, you also hopefully picked up the Bane Sword in this dungeon.
+
+Essentially, your one means of offense in this challenge is the Bane spell, which is a Poison-elemental level 5 black magic spell that instantly kills an enemy which fails to resist it. Tiamat is weak to Poison, which makes it *possible* for the spell to connect, but not terribly likely - the chance of any given cast connecting is around 20%. If you didn't pick up the Bane Sword, your amount of tries is the amount of level 5 black magic slots you went into the fight with. With class changing allowed, Red Wizards and Black Wizards can both learn Bane; if you're banning both optional chests and class changing, Red Mages can't use it at all, so only Black Mages can even try to win here. You'll have to be past level 32 to have enough level 5 spell slots for the odds to be in your favor. Considering how long it takes to run back, and the possibility of having your black mage killed by Tiamat due to bad equipment/HP before they can even run out of those spell slots, this is one case where I say "just go for the Bane Sword and deal with the extra dungeon run". The Bane Sword's use effect is exactly as likely to hit as the black magic spell and you can use it unlimited times per fight; you also don't need to be able to equip it to cast Bane with it. Just spam the sword and have everybody else focus on keeping the party alive as long as possible and eventually it'll connect.
+
+## Heading For The Finale
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/116766.png">
+
+<big><pre>
+[The True King (5)](https://retroachievements.org/achievement/27658)
+_Obtain Excalibur._
+</pre></big>
+
+If you got the Adamant from the chest in the Floating Castle, deliver it to the blacksmith in the Dwarf Cave and he'll whip up the Excalibur for you.
+
+Time to head on into the final dungeon. There's not much else to be done on the world map at this point; just make sure you have the Lute before you go back into the Temple of Fiends.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450102.png">
+
+<big><pre>
+[What's Old Is New Again (10)](https://retroachievements.org/achievement/398485)
+_Open all treasure chests in the Temple of Fiends._
+</pre></big>
+
+After defeating all four fiends, a black orb will manifest in the Temple of Fiends near Coneria; touching it will send you back to the Temple of Fiends (Past). Once you go in, you'll need to have Exit or Warp to get out, so for no-class-change runs (or any team comp otherwise lacking a Wizard) this is a one way trip. 
+
+You start the Temple of Fiends (Past) on Floor 3. No chests here, aim for the bottom right corner of the floor and take the stairs to Floor 2. This small interior chamber has another set of stairs leading up to Floor 1. Head to the central room of this floor to find two chests (45000 G, 65000 G), then use the Lute on the stone plate to uncover a ladder leading down. The ladder will drop you off in the main part of Floor 2; make tracks for the northwest corner of this floor to get back to Floor 3, then take the path heading west to find another set of stairs down leading to Floor 4. 
+
+Nothing useful on Floor 4, follow the path along the outside of the floor to reach the southeast corner and refight Lich to proceed down to floor 5. Floor 5 has 4 treasures; head through the door to the north and around to get to the east side of this area. Don't approach the stairs yet, take the path south to reach a pair of doors. The left one leads to two chests (a ProRing and a Katana), the right one leads to another two chests (ProCape, 26000 G). Afterwards, retrace your steps to the stairs down, approach them to refight Kary, and make it down to floor 6.
+
+Floor 6 has no treasures to worry about and making your way through is just a matter of navigating the rooms with multiple doors; your goal and the Kraken refight are in the southeast corner of the floor.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/116767.png">
+
+<big><pre>
+[Blade of Purity (10)](https://retroachievements.org/achievement/27657)
+_Obtain Masamune._
+</pre></big>
+
+Pick this up on Floor 7 of the Temple of Fiends (Past). From the entry stairs, head south and then east through a couple of the boxy rooms; you'll see a corridor extending from the southeast corner of the southeast room. Follow it to pick up the Masamune, then take out Tiamat again and move down to Floor 8. This should also finish off your treasure completion for the Temple of Fiends.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/450847.png">
+
+<big><pre>
+[Balmless Battler of Cruel Chaos (5)](https://retroachievements.org/achievement/398943)
+_Defeat Chaos without healing yourself._
+</pre></big>
+
+Chaos Statistics: 2000 HP, Resistant to All Elements, Attack hits twice, Attack can inflict paralysis (non-elemental)
+
+Chaos has a 25% chance of attacking you physically, a 25% chance to use a special attack from a list of Crack (Earth-elemental instant KO), Inferno (heavy fire magic damage to all allies), Swirl, and Tornado (identical non-elemental full party magic attacks, not as much raw power as Inferno but can't be resisted), and a 50% chance of cycling through a spell list of Ice3 -> Lit3 -> Slo2 -> Cur4 -> Fir3 -> Ice2 -> Fast -> Nuke. That Cur4 is a particularly nasty trick that will negate any damage he's taken so far, so protracted engagements would be likely to end in his favor anyway. Chaos has a 100% magic resistance on top of his full suite of elemental resists, so offensive magic is suboptimal here. White magic users should focus on improving the party's physical durability or patching up any elements they may not resist; black magic users should prioritize buffing physical attackers with Fast and then either attacking if they have a decent attack stat to work with, or throwing whatever high level damage spells they may have left (the effects will be moderate even for Nuke, but it's better than doing nothing).
+
+It should be noted that Chaos is technically a fully repeatable fight, and a run that beat him without picking up any optional items will have a considerable victory lap to mastery anyway since they will have to go clear out every dungeon (including the Temple of Fiends). If you find that you need healing to win in the no-optional-chests fight, you can go back and do this after your collecting spree, putting a pretty fitting cap on your mastery.
+
