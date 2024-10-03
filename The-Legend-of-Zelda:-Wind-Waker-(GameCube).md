@@ -696,7 +696,7 @@ To continue on, you must go through mini trials of four previous dungeons: Drago
 
 After taking on the four trials, you will progress through a creepy passageway a strange pig wall ahead, and two passageways to the sides. Enter the right door and observe the lit torches. Now head to the room opposite you and hit the switches with your Boomerang in the correct order. You will activate a portal you can use with the King of Red Lions to head back to the Great Sea via Forsaken Fortress. When you are ready, head back to the torch room and jump down to the Tower Maze.
 
- ![](https://media.retroachievements.org/Badge/502211.png) [The Power to Kill (5)](https://retroachievements.org/achievement/430139) (**Progression**)
+ ![](https://media.retroachievements.org/Badge/496589.png) [The Power to Kill (5)](https://retroachievements.org/achievement/430139) (**Progression**)
 
 _Obtain the Light Arrow._
 
@@ -713,10 +713,10 @@ At this point, make your way back to the initial room above the Tower Maze. Phan
 _Defeat Puppet Ganon without leaving the water._
 
 <big><pre>
-<strong>Missable Photo Opportunity: Phantom Ganon</strong>
+<strong>Missable Photo Opportunity: Puppet Ganon</strong>
 </pre></big>
 
-To get a figurine for Phantom Ganon, get the picture, save, and quit. Head back to Carlov in the Nintendo Gallery for the figurine. You should already have the warp between the Forsaken Fortress and Ganon's Tower active.
+To get a figurine for Puppet Ganon, get the picture, save, and quit. Head back to Carlov in the Nintendo Gallery for the figurine. You should already have the warp between the Forsaken Fortress and Ganon's Tower active.
 
 For those going for the challenge achievement, pretend the water is a donut. Do not leave the donut. There is minor leeway if you get knocked down close to the border, but in general you don't want to push your luck. Otherwise, the strategies remain the same.
 
