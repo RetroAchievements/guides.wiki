@@ -2,6 +2,7 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
+|Baten Kaitos Origins Magnus Upgrade Checklist|[Full](https://github.com/RetroAchievements/guides/wiki/Baten-Kaitos-Origins-Magnus-Upgrade-Checklist)|[1362](https://retroachievements.org/game/1362)
 |Eternal Darkness|[Full](Eternal-Darkness-(GameCube))|[8492](https://retroachievements.org/game/8492)
 |Legend of Zelda, The: Twilight Princess|[[m]](https://github.com/RetroAchievements/guides/wiki/The-Legend-of-Zelda:-Twilight-Princess-(Gamecube))|[3934](https://retroachievements.org/game/3934)
 |Legend of Zelda, The: Wind Waker|[Full](https://github.com/RetroAchievements/guides/wiki/The-Legend-of-Zelda:-Wind-Waker-(GameCube))|[9190](https://retroachievements.org/game/9190)
