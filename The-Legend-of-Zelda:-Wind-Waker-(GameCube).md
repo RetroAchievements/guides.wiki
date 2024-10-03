@@ -844,7 +844,7 @@ The Wii U version has a longer time limit of 30 minutes, and you can see how lon
 
 ![A map of the Great Sea](https://www.zeldadungeon.net/wiki/images/a/a8/Great_Sea_Map.png)
 
-Wind Waker's oceans occupy a 7x7 grid of about squares. Each square measures 2000 units across by 2000 units down. Islands will be listed from Top Left to Bottom Right.
+Wind Waker's oceans occupy a 7x7 grid of squares. Each square measures 2000 units across by 2000 units down. Islands will be listed from Top Left to Bottom Right.
 
 Each island will have points of interest and specific cheevos that are not covered in the story playthrough above. There may be some overlap, but not much.
 
