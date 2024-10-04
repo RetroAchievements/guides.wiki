@@ -23,10 +23,6 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |:--|:--|:--|
 |\~Hack~ Final Fantasy IV: Ultima|[Heavy WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Final-Fantasy-IV:-Ultima-(SNES))|[1072](https://retroachievements.org/game/1072)
 
-### GameCube
-|Game|Guide/Status|RA Page|
-|:--|:--|:--|
-|Metal Gear Solid: The Twin Snakes|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Metal-Gear-Solid:-The-Twin-Snakes-(GameCube))|[3535](https://retroachievements.org/game/3535)
 
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
