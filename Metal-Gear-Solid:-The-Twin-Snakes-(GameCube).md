@@ -38,7 +38,7 @@ This guide is quite sprawling, so here's a table of contents:
       * [Hind D](#hind-d)
       * [Sniper Wolf 2](#sniper-wolf-2)
       * [Vulcan Raven](#vulcan-raven)
-      * [Metal Gear REX](#metal-gear-rex)
+      * [Metal Gear Rex](#metal-gear-rex)
       * [Liquid Snake](#liquid-snake)
 * [Acknowledgements](#acknowledgements)
 
@@ -2591,7 +2591,7 @@ As the game begins, quickly crawl under the big structure in the middle, instead
 
 Once the elevator comes, you should be safe to exit the locker and head to the left side of the opening of the elevator. If you're in the right spot, the guard exiting the elevator should walk right past you, and you can slip behind him to enter the elevator. 
 
-In the Heliport, grab the SOCOM if you want (just don't fire it), and head for the upper grate. The Thermal Goggles will (as always) be decently useful during this run, so you might want to go ahead and grab the SOCOM now. In the Tank Hangar, head to the left upon exiting the grate and use first-person to look at the guards on the first floor. When the coast is clear, drop down from the railing (you shouldn't take any damage) and take the elevator to B1. After that, it's a straight shot to the DARPA Chief! **MAKE SURE** you equip the M9 (not the SOCOM!) before you start the guard rush to minimize the damage you take.
+In the Heliport, grab the SOCOM if you want (just don't fire it), and head for the upper grate. The Thermal Goggles will (as always) be decently useful during this run, but you can grab them without picking up the SOCOM if you go immediately after the guard rush. In the Tank Hangar, head to the left upon exiting the grate and use first-person to look at the guards on the first floor. When the coast is clear, drop down from the railing (you shouldn't take any damage) and take the elevator to B1. After that, it's a straight shot to the DARPA Chief! **MAKE SURE** you equip the M9 (not the SOCOM!) before you start the guard rush to minimize the damage you take.
 
 ---
 | Guard Encounter |      |
@@ -2666,7 +2666,7 @@ _After reaching the Nuclear Warhead Storage Building, rescue Otacon and meet wit
 
 This achievement poses a few problems for our run as a whole. First, it's more difficult to do the Ninja without damage if you don't have access to the SOCOM and chaff grenades. Second, it's harder to get the Johnny Sasaki Dog Tag (remember, it's missable!) without access to the M9. To solve these problems, you could either use the ninja's jump-baiting strategy from the Normal run (or loop him with the Nikita, lol), and KO disguised Meryl with punches. Alternatively, you could just reload your original Nuke Building save and use the easier strategies. I'll leave it up to you.
 
-Nuke Building B1 is a tough stealth section. What worked best for me was crawling up to the big door and waiting for the close guard to go by. Make sure you're not too close to the entrance, as he *can* see you through the opening. Once he passes, head to the shadowy corner south of the lockers on the west wall. Stand in there, facing the elevator. You should be able to see the guy on the second floor. He'll head to the top of the staircase and look in your direction (but hopefully won't see you). Another guard will also come close to you, but won't look in your direction. Once those two have turned, it should be a straight shot to the elevator.
+Nuke Building 1F is a tough stealth section. What worked best for me was crawling up to the big door and waiting for the close guard to go by. Make sure you're not too close to the entrance, as he *can* see you through the opening. Once he passes, head to the shadowy corner south of the lockers on the west wall. Stand in there, facing the elevator. You should be able to see the guy on the second floor. He'll head to the top of the staircase and look in your direction (but hopefully won't see you). Another guard will also come close to you, but won't look in your direction. Once those two have turned, it should be a straight shot to the elevator.
 
 On B1, just make a beeline for the Nikita and head back out as quickly as possible - the guard shouldn't see you.
 
