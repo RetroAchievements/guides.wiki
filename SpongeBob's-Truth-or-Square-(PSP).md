@@ -14,7 +14,7 @@
 
 **Note:** Finish the game **without buying any health upgrades** and at the end buy them all so you don't have to go through the game again.
 
-**Note:** Don't use any **cheats** or any in-game codes because then you won't get any of the achievements (Except the the coins cheat code 3141 (put the code in the telephone in the living room), quit the game enter again to get the achievemnets) .
+**Note:** Don't use any **cheats** or any in-game codes because then you won't get any of the achievements (Except the coins cheat code 3141 (put the code in the telephone in the living room), quit the game, then enter again to get the achievements).
 # 2) Introduction
 
 In this game, there aren’t distinct difficulty levels, and all achievements accumulate over time. Typically, these achievements involve collecting or destroying various items. Just smash everything—enemies, boxes, you name it. But first, check if there are any extra lives waiting above those targets.
@@ -278,7 +278,7 @@ Who You Callin’ Pinhead? [5]
 Defeat the Wee Yellow Bot in "Meeting Sandy Cheeks!" or "Krusty Krab" without taking damage
 Recommended to defeat in Krusty Krab.
 ```
-This Boss is the first and reletively the easiest. In order to defeat it without taking any damage you need to get close and jump and spin once or twice and then the Boss will hammer its head down and to deal damage you need to hit its bottom where the mark is.You need to do the 3 times.
+This Boss is the first and relatively the easiest. In order to defeat it without taking any damage, you need to get close, then jump and spin once or twice and then the Boss will hammer its head down. To deal damage, you need to hit its bottom where the mark is. You need to do this 3 times.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339135.png">
 
@@ -287,7 +287,7 @@ Tenderized [5]
 Defeat the Tenderizer Bot in "Santa! Santa!! SANTA!!!" or "Krusty Krab" without taking damage
 Recommended to defeat in Krusty Krab.
 ```
-This is the second Boss. In order to defeat it you need to get close to it and then run circles around him to avoid its hammers when its opens its mouth attack the face (or the mark). Do this 4 times to beat it.
+This is the second Boss. In order to defeat it, you need to get close to it and then run circles around him to avoid its hammers. When it opens its mouth, attack the face (or the mark). Do this 4 times to beat it.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339137.png">
 
@@ -296,7 +296,7 @@ Black Belt [5]
 Defeat the Demento Bot in "Kara-TAY with Sandy!" or "Krusty Krab" without taking damage
 Recommended to defeat in Krusty Krab.
 ```
-This is the third Boss. In order to defeat it you need to try to get it close to a place where you can get cover from its ballon attack, get close and jump and use spatula to hit its head then the Boss will get into drill mode and shoots  ballons a series of ballons(either run around trying not get hit or get cover behind somewhere.). do this 4 times to beat the Boss.
+This is the third Boss. In order to defeat it you need to try to get it close to a place where you can get cover from its balloon attack. Then, get close and jump and use the spatula to hit its head. Then the Boss will get into drill mode and shoots a series of balloons (either run around trying not to get hit or get cover behind somewhere). Do this 4 times to beat the Boss.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339134.png">
 
@@ -304,8 +304,8 @@ This is the third Boss. In order to defeat it you need to try to get it close to
 Weenie Hut General [5]
 Defeat PatBot without taking damage.
 ```
-This Boss has three phases. In the first phase it attacks by spinning towards you, just run away from him (it spins in almost straight line), while running you need to get the muscle buff, when it stops spinnig, its belt (with a hand mark) will grow so jump and hammer it then its pants will drop go behind him and hammer him twice. Then the Boss will retreat and you must beat some bots after that the second phase begins. repeat the same tactic until you win.
-Note: Use ballons to beat the bigger bots after the second phase,
+This Boss has three phases. In the first phase, it attacks by spinning towards you. Just run away from him (it spins in an almost straight line), while running you need to get the muscle buff. When it stops spinning its belt (with a hand mark) will grow, so jump and hammer it. Then its pants will drop, so go behind him and hammer him twice. Then the Boss will retreat and you must beat some bots, after which the second phase begins. Repeat the same tactic until you win.   
+Note: Use balloons to beat the bigger bots after the second phase.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339136.png">
 
@@ -314,7 +314,7 @@ What’s Gonna Happen? Am I Gonna Blow Up? [5]
 Defeat SquidBot without taking damage
 Story related, Cannot be missed.
 ```
-This Boss has three phases. In the first phase run towards the platform with gum on it, two rows behind the platform there is a button, hit it and it will give you a box with a buff on it, take it and go toward the gum and hit the squidbot. After hitting it 3 times and then it goes to the second phase. At the start of the second phase don't move and jump from the tenticals coming at you, after it stops again go towards the gum platform and hit the squidbot. do this tactic again for the third phase. 
+This Boss has three phases. In the first phase, run towards the platform with gum on it. Located two rows behind the platform is a button, hit it and it will give you a box with a buff on it. Take it and go toward the gum and hit the SquidBot. After hitting it 3 times, it goes to the second phase. At the start of the second phase, don't move and jump from the tentacles coming at you. After it stops, go towards the gum platform again and hit the SquidBot. Do this tactic again for the third phase. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339138.png">
 
@@ -322,11 +322,10 @@ This Boss has three phases. In the first phase run towards the platform with gum
 Welcome to the Chum Bucket [10]
 Defeat PlanktoBot without taking damage
 ```
-This is the final Boss and has three phases. In the first phase you jump from roofs and follow the Chum Bucket, as you jump through the roofs first you fight 4 normal bots and and then you jump on a platform with a gum on it the the boss will initial a series of ballon attacks so jump on the gum and do nothing, after the ballons it will use its fist to hammer you down **3** times, to avoid the fist use the gum to go in the oposite direction every time it brings its fist up. After using its fist 3 times it will open its mouth so use the gum to go inside. once inside your goal is to destroy the 3 genarators ( first destry the one beside you then the one on the right side and use ballons to destroy the one on the left because there is a spining bot that will attack you once you go near the left generator) and after that the heart. Again you go through the roofs until you are on a empty platform (stay on the left side), there will be to bots a hammering bot and a spining bot attack the hammering bot first one the left side then the spining bot on the right.
-After that you go through the roofs and be on the platform with a gum on it do the same tactic again and go inside the mouth. Becareful there is a normal bot behind you, first destroy the generator beside then the one on the right ( there is a hammer bot) and then use the ballon to destroy the one on the left.  Again you go through the roofs until you are on a empty platform (stay on the right ride). now you are going to fight the wee yellow bot (first boss in the game), because the platform is small you need to double jump and spin in the air so you don't get hit, defeat the bot like you did previously and continue on to the gum platformdo the past tactic and get inside. once inside becareful the demento bot (third boss) is there, destroy the generator beside you and then destroy the generator on the left and run around to avoid the bot then use ballons to destroy the right generator and finally the heart in the middle. 
+This is the final Boss and has three phases. In the first phase, you jump from roofs and follow the Chum Bucket. As you jump across the roofs, first you fight 4 normal bots and then you jump on a platform with a gum on it. The the boss will initiate a series of balloon attacks, so jump on the gum and do nothing. After the balloons attack, it will use its fist to hammer you down **3** times. To avoid the fist, use the gum to go in the opposite direction every time it brings its fist up. After using its fist 3 times, it will open its mouth so use the gum to go inside. Once inside, your goal is to destroy the 3 generators (first destroy the one beside you, then the one on the right side, and use balloons to destroy the one on the left because there is a spinning bot that will attack you once you go near the left generator) and after that the heart. Afterwards, you again go across the roofs until you are on an empty platform (stay on the left side), there will be to bots: a hammering bot and a spinning bot. Attack the hammering bot first on the left side, then the spinning bot on the right. After that, you go through the roofs and be on the platform with a gum on it. Do the same tactic again and go inside the mouth. Be careful, there is a normal bot behind you. First, destroy the generator next to you, then the one on the right (there is a hammer bot), and then use the balloon to destroy the one on the left. Afterwards, you again go across the roofs until you are on an empty platform (stay on the right ride). Now you are going to fight the wee yellow bot (first boss in the game). Because the platform is small, you need to double jump and spin in the air so you don't get hit. Defeat the bot like you did previously, and continue on to the gum platform. Do the past tactic and get inside. once inside, be careful as the demento bot (third boss) is there. Destroy the generator next to you, and then destroy the generator on the left, and run around to avoid the bot. Then use balloons to destroy the right generator and finally the heart in the middle. 
 # 5) House
-In the house you can upgrade the furniture and buy customes and upgrade health.
-Note: Upgrade your  health after you get all the happiness objects so you don't need to go through the game again.
+In the house you can upgrade the furniture and buy costumes and upgrade health.
+Note: Upgrade your health after you get all the happiness objects so you don't need to go through the game again.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339129.png">
 
@@ -334,23 +333,25 @@ Note: Upgrade your  health after you get all the happiness objects so you don't 
 Home Sweet Pineapple [10]
 Purchase all furniture upgrades
 ```
-There are a total of 20 furnitures you need to upgrade and it will cost a total of 15000 coins, here is a list of the furnitures:
+There are a total of 20 furniture you need to upgrade and it will cost a total of 15,000 coins, here is a list of the furniture:
+
 **Living room**
+
 Picture Upgrade: 200c *3 =600c
 
-Chair Upgrade: 1000c
+Chair Upgrade: 1,000c
 
-Sofa Upgrade: 2000c
+Sofa Upgrade: 2,000c
 
 **Kitchen**
 
-Stove Upgrade: 1000c
+Stove Upgrade: 1,000c
 
 Sink Upgrade: 500c
 
 **Bedroom (Upstairs)**
 
-Bed Upgrade: 1000c
+Bed Upgrade: 1,000c
 
 Gary Bowl Upgrade: 500c
 
@@ -360,17 +361,17 @@ Picture Upgrade: 200c *2 =400c
 
 **Bathroom Upstairs**
 
-Dryer Upgrade: 2000c
+Dryer Upgrade: 2,000c
 
 Picture Upgrade: 200c
 
 Mirror and Sink Upgrade: 600c
 
-Tub Upgrade: 2000c
+Tub Upgrade: 2,000c
 
 Toilet Upgrade: 200c
 
-Note: I couldn't find the last three ( apparently the two cabinets in the kitchen are upgradable but wouldn't show for me, every time to go and out of the game the toilet will reset so upgrade the toilet a few times to get the achievement).
+Note: I couldn't find the last three (apparently the two cabinets in the kitchen are upgradable but wouldn't show for me. Every time you go out of the game the toilet will reset, so upgrade the toilet a few times to get the achievement).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339132.png">
 
@@ -384,7 +385,7 @@ Collect all 30 Happiness Objects without purchasing any health upgrades
 I Feel like a New Sponge! [10]
 Purchase all health upgrades
 ```
-There are a total of 3 health upgrades each costing 2500 coin ( a total of 7500 coins).
+There are a total of 3 health upgrades each costing 2,500 coins (for a total of 7,500 coins).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339128.png">
 
@@ -392,7 +393,7 @@ There are a total of 3 health upgrades each costing 2500 coin ( a total of 7500 
 Costume Party [5]
 Purchase all costumes
 ```
-There are a total of 12 customes each costing 500 coins ( total of 6000 coin) 
+There are a total of 12 costumes each costing 500 coins (for a total of 6,000 coins) 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339131.png">
 
@@ -401,10 +402,11 @@ Long Lasting Memory [5]
 Have 50 or more lives
 Recommended to get this near the end. 
 ```
-The later missions give more lives than the first ones. To farm for lives fast either do the "Kara-TAY with Sandy!" mission where at the start you see a platform whre to can get 3 lives get that and quit or go through the whole "Hashslinging Slasher" mission and get a total of 11 lives.
+The later missions give more lives than the first ones. To farm for lives fast, either do the "Kara-TAY with Sandy!" mission where at the start you see a platform where you can get 3 lives. Get that and quit, or go through the whole "Hashslinging Slasher" mission and get a total of 11 lives.
 # 6) Mini Games
 [**Check Please**]
-This basiclly a hockey game. Best choose spongebob and patrick as opponents and squidword and Barnacleboy as your team.
+
+This is basically a hockey game. Best choose SpongeBob and Patrick as opponents, and Squidword and Barnacleboy as your team.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339147.png">
 
@@ -421,7 +423,7 @@ Win a game of Check Please
 ```
 [**Incoming!**]
 
-The game is confusing at first and the dificulties don't make much difference. Basicly click the circle button and choose teleport and go near any of the opponents (click the square button) then in the next turn click the circle button choose the Karate Glove and bring the mark on the opponent and click square. each Karate Glove deals 40 damage (keep in mind for the heavy hitter achievement). Repeat the same tactic until you win.
+The game is confusing at first and the difficulties don't make much difference. Basically, click the circle button and choose teleport to go near any of the opponents (click the square button). Then in the next turnn click the circle button to choose the Karate Glove, bring the mark on the opponent and click square. Each Karate Glove deals 40 damage (keep this in mind for the heavy hitter achievement). Repeat the same tactic until you win.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339143.png">
 
@@ -449,7 +451,7 @@ Deal 150 or more total damage in a game of Incoming!!
 ```
 [**Collide & Conch-Er**]
 
-The game is a bit hard to navigate around( Recommended to use the left and right d-pad instead of the joysteak). Choose Spongebob for yourself and sandy, patrick and plankton as th rest. In this game you need to catch jellyfish and then bring them to your home base.
+The game is a bit hard to navigate around (Recommended to use the left and right d-pad instead of the joystick). Choose SpongeBob for yourself and Sandy, Patrick and Plankton as the rest. In this game, you need to catch jellyfish and then bring them to your home base.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339140.png">
 
@@ -461,7 +463,7 @@ Win a game of Collide & Conch-Er in Downtown Bikini Bottom on Advanced difficult
 
 ```
 Conch-Ered Mrs. Puff's Driving School [3]
-Win a game of Collide & Conch-Er in Mrs. Puff's Drving School on Advanced difficulty
+Win a game of Collide & Conch-Er in Mrs. Puff's Driving School on Advanced difficulty
 ```
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339142.png">
 
@@ -478,7 +480,7 @@ Score 80 or more points in a game of Collide & Conch-Er
 
 # 7) Conclusion
 
-This was a fun game for me and brought back a lot of memories because of the references to spongebobs show.
+This was a fun game for me and brought back a lot of memories because of the references to SpongeBob's show.
 I hope you guys enjoy the game and find this guide helpful in **mastering** the game.
 
 ![spongebob thank you](https://media.makeameme.org/created/thank-you-thank-a134605dc3.jpg)
