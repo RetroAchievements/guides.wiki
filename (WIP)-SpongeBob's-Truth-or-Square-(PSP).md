@@ -43,6 +43,13 @@ Jellyfishing [5]
 Collect SpongeBob's Jellyfishing Net
 This is the Happiness object at the end of the level.
 ```
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339146.png">
+
+```
+Super Strike [1]
+Defeat an enemy by performing a Spatula Slam in midair for twice the damage
+Just double jump and spatula a bot.
+```
 
 [**_Level 2 : Meeting Sandy_**]
 
@@ -397,7 +404,7 @@ Recommended to get this near the end.
 The later missions give more lives than the first ones. To farm for lives fast either do the "Kara-TAY with Sandy!" mission where at the start you see a platform whre to can get 3 lives get that and quit or go through the whole "Hashslinging Slasher" mission and get a total of 11 lives.
 # 6) Mini Games
 [**Check Please**]
-This basiclly a hockey game. Best choose spongebob and patrick as opponents and squidword and fanboy as your team.
+This basiclly a hockey game. Best choose spongebob and patrick as opponents and squidword and Barnacleboy as your team.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339147.png">
 
