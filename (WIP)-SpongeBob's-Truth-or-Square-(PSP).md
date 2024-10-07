@@ -469,6 +469,13 @@ Win a game of Collide & Conch-Er in Mrs. Puff's Drving School on Advanced diffic
 Conch-Ered Jellyfish Fields [3]
 Win a game of Collide & Conch-Er in Jellyfish Fields on Advanced difficulty
 ```
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339148.png">
+
+```  
+Jellyfish Hunter [5]
+Score 80 or more points in a game of Collide & Conch-Er
+```
+
 # 7) Conclusion
 
 This was a fun game for me and brought back a lot of memories because of the references to spongebobs show.
