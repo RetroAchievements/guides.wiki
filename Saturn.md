@@ -4,5 +4,5 @@ List of Guides (Alphabetical)
 |:--|:--|:--|
 |Dragon Force|[Full](Dragon-Force-(Saturn))|[14512](https://retroachievements.org/game/14512)|
 |Virtual Hydlide|[Full](Virtual-Hydlide)|[14552](https://retroachievements.org/game/14552)
-|Mobile Suit Gundam Side Story I: Senritsu no Blue /| Blue Fear
+|Mobile Suit Gundam Side Story I: Senritsu no Blue \| Blue Fear
 |[Full](Mobile-Suit-Gundam-Side-Story-I:-Senritsu-no-Blue-%7C-Blue-Fear)|[14552](https://retroachievements.org/game/25887)
