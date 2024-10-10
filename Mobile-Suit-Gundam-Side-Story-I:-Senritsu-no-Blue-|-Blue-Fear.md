@@ -8,7 +8,7 @@
 |**Minimum number of playthroughs needed** |1-2
 |**Number of missable achievements**|N/A
 |**Does difficulty affect achievements?**|Yes
-|**Hardest achievement**|[Ace Defender](https://retroachievements.org/achievement/388496) (25 points)
+|**Hardest achievement**|[Ace Defender](https://retroachievements.org/achievement/388496) (25)
 
 # 2) Introduction
 
