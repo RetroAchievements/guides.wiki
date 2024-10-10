@@ -62,7 +62,9 @@ Your boosters are your friends. Sword slashes from dashing is great, as is straf
 
 Double tapping any direction with make you dash in that direction. If you hold the second tap, you'll keep boosting - a useful move in a pinch but one that will put serious strain on your thrusters. If you keep tapping in a good rhythm, you can keep dashing with much less booster drain. It won't be as fast thanks to the slight pauses in boosting, but it's supremely effective when circle strafing a suit. It's also great if you need to back or front dash a little ways out of a fight before slamming the boosters to fully retreat and get your bearings.
 
-Even just tapping jump without boosting can give you a second to squirm out of dangerous sorties. Just remember to use short bursts - it takes forever for boosters to return if fully used up, and you'll be a sitting duck the whole time.
+Tapping jump without boosting can give you time to maneuver out of dangerous sorties. Constantly hopping without boosting is a very viable evasive response. Just remember to use short bursts - it takes forever for boosters to return if fully used up, and you'll be a sitting duck the whole time.
+
+Lastly, don't forget to use your brakes. Stopping dead in your tracks can be great to avoid enemies charging at you, especially if you use the distance to blast a rifle shot in their face. It's also very useful for reorienting your lock-on. 
 ## Lock On, Lock Off
 Lock on is obviously very valuable. You're going to struggle to get any hits without it, and sword slashes virtually require it. However, breaking your lock on at key moments can be just as important. Your movement when locked on will be restricted to your target - imagine if you and your target are tied together by a string. Great to keep a bead on an enemy, terribly if you need to bug out because you found yourself in a bad position. Breaking the lock so you can sprint in one direction as fast as possible is key to preserving your health.
 ## They Get Knocked Down, They Get Up Again...
