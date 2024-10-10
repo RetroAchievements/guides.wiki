@@ -52,6 +52,9 @@ Meet your friend, a modified GM. For the less Gundam-oriented among us, the GM w
  - **Vulcans**: Small machine guns from the head of the suit. Fire by holding the shoot button. Fast but extremely weak. I had some success at times circling a single enemy in close quarters constantly like a wild animal while pelting them with locked on vulcans. They can also be helpful taking down tanks and helicopters. Ultimately, I think your rifle/saber is the better option in most scenarios, but there's one or two times they may be worth testing. One final note: vulcans cannot ever stun or kncok down a mobile suit.
  - **Grenades**: Your only weapon with limited ammo. Grenades make your suit pause to chuck a grenade, which fairly slowly lobs in an arc before exploding in a decently wide radius. Generally, enemies are too mobile and dash-happy to stick around in the blast zone unless you can somehow predict or force enemies into one about to explode (or if you time your throw at a downed enemy). Feel free to experiment - they do pack a decent punch - but overall, there's only two spots they have real utility.
 
+## Radar and Map
+First, make sure you have radar on in the setting menus, as your mini-map is very useful for getting your bearing in a fight. But also don't forget to use the full map by hitting start in game. It's very helpful for knowing where a new wave of enemies has spawned, if anyone is trying to flank you, and just giving you good sense of the battlefield.
+
 ## Stay Mobile, Stay Distant
 Whenever you don't have a pressing objective and can afford to be a little slow, stay at the absolutely maximum of your rifle range and constantly fire shots toward enemies while strafing. When they get up close, really use your boosts to keep strafing and keep peppering with rifles shots and sword slashes. Speaking of...
 ## GAS GAS GAS
