@@ -6,7 +6,7 @@
 |**Set Difficulty**|7/10
 |**Approximate time to master**|5-10 hours
 |**Minimum number of playthroughs needed** |1-2
-|**Number of missable achievements**|21 (technically 22)
+|**Number of missable achievements**|N/A
 |**Does difficulty affect achievements?**|Yes
 |**Hardest achievement**|[Ace Defender](https://retroachievements.org/achievement/388496) (25 points)
 
