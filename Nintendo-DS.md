@@ -2,5 +2,6 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
+|Beetle King|[Partially](https://github.com/RetroAchievements/guides/wiki/Beetle-King-(Nintendo-DS))|[17858](https://retroachievements.org/game/17858)
 |Golden Sun: Dark Dawn|[[m]](https://github.com/RetroAchievements/guides/wiki/Golden-Sun:-Dark-Dawn-(Nintendo-DS))|[11788](https://retroachievements.org/game/11788)
 |Harvest Moon DS Cute|[Full](Harvest-Moon-DS-Cute-Retroachievements)|[12198](https://retroachievements.org/game/12198)
