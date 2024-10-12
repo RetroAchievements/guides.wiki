@@ -33,7 +33,7 @@ None
 **Max Units**: 1
 
 **Allies**\
-Ike, Obbligatory
+Ike (Obbligatory)
 
 ## Items
 
@@ -42,10 +42,10 @@ After defeating Boyd - ![Vulnerary](https://github.com/user-attachments/assets/3
 ## Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Boyd
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Boyd (Fighter)
 
 **Reinforcements**\
-![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil (After Boyd is defeated)
+![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil (Hero, appears after Boyd is defeated)
 
 **Bosses**
 
@@ -67,7 +67,7 @@ After defeating Boyd - ![Vulnerary](https://github.com/user-attachments/assets/3
 
 ## Guide
 
-We'll start the game with the introductory chapter and in control of our main lord, Ike. He's a well balanced unit that can be very strong with the right amount of help, with BEXP and stat boosters like Speedwing, Secret Book, or Seraph Robe. It's important that he becomes strong for the achievements [Child of Gawain](https://retroachievements.org/achievement/399734) and [An End to the Terror](https://retroachievements.org/achievement/399737). More will be explained in their corresponding chapters.
+We'll start the game with the introductory chapter and in control of our main lord, Ike. He's a well balanced unit that can be very strong with the right amount of help, with BEXP and stat boosters like Speedwing, Secret Book, or Seraph Robe. It's important that he becomes strong for the achievements [Child of Gawain](https://retroachievements.org/achievement/399734) and [An End to the Terror](https://retroachievements.org/achievement/399737). More will be explained in their corresponding chapters. More information about this achievements on their respective chapters, Chapter 27: Moment of Fate, and Final Chapter: Repatriation.
 
 For this chapter, simply attack Boyd. Then you should defeat him during enemy turn.
 
@@ -88,7 +88,7 @@ Simply open your inventory during your turn, select the Trainer and discard it. 
 
 ## Map
 
-![Map 1](https://github.com/user-attachments/assets/47601535-5aa0-4be0-8a78-3f8852fb5814)
+![Map 1](https://github.com/user-attachments/assets/f6e809a4-8103-4a35-8ec2-442f6673fadd)
 
 **Victory**: Seize\
 **Defeat**: Ike dies
@@ -119,7 +119,7 @@ Beginning of chapter - ![Iron Sword](https://github.com/user-attachments/assets/
 Fighters x4\
 Myrmidons x2\
 Bandits x3\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana (Boss)
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana (Bandit, Boss)
 
 **Reinforcements**\
 None
@@ -153,7 +153,7 @@ _Clear 'The Battle Begins'_
 
 ## Map
 
-![Map 2](https://github.com/user-attachments/assets/bfb41089-d3f8-4001-a588-b487123f31e0)
+![Map 2](https://github.com/user-attachments/assets/0d1cc5e5-2555-4c04-8072-793772829867)
 
 **Objective**: Rout Enemy\
 **Game Over**: Ike dies
@@ -182,7 +182,7 @@ Titania (Reinforcement, turn 3)
 Bandits x5\
 Myrmidons x2\
 Fighters x6\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau (Boss)
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau (Bandit, Boss)
 
 **Reinforcements**\
 None
@@ -216,7 +216,7 @@ _Clear 'Rescue'_
 
 ## Map
 
-![Map 3](https://github.com/user-attachments/assets/831f6bff-5635-4a1d-8916-0da6d9467407)
+![Map 3](https://github.com/user-attachments/assets/c93d86dc-78b4-4f49-b546-37f53e2be0e2)
 
 **Objective**: Defeat Boss\
 **Game Over**: Ike dies
@@ -244,11 +244,11 @@ Gatrie (Obbligatory)\
 ## Enemies
 
 **Units**\
-3 Myrmidons\
-2 Fighters\
-1 Archer\
-8 Bandits\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti (Boss)
+Myrmidons x3\
+Fighters x2\
+Archer x1\
+Bandits x8\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti (Bandit, Boss)
 
 **Reinforcements**\
 None
@@ -281,6 +281,64 @@ _Clear 'Pirates Aground'_
 </pre></big>
 
 # Chapter 4: Roadside Battle
+
+![Map 4](https://github.com/user-attachments/assets/472e6343-3a1e-4c92-8c5c-3ab4975bbfc1)
+
+**Objective**: Defeat Boss\
+**Game Over**: Ike dies
+
+**Extra EXP**\
+Clear the chapter in 4 turns or less: 300 EXP (-10 EXP for each extra turn)
+
+**Max Units**: 6
+
+**Allies**\
+Ike (Obbligatory)\
+Titania (Obbligatory)\
+Rhys (Obbligatory)\
+Shion (Obbligatory)\
+Gatrie (Obbligatory)\
+Soren (Obbligatory)
+
+## Items
+
+Beginning of Chapter - ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword (Exclusive to Ike)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Maijin, Boss) - ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
+
+## Enemies
+
+**Units**\
+Soldiers x13\
+Myrmidons x2\
+Fighter x1\
+Archers x5\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Maijin (Knight, Boss)
+
+**Reinforcements**\
+None
+
+**Bosses**
+
+| ![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7) Maijin   | Lv 10 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 5 | WT 16 | Build 12 ![Armored](https://github.com/user-attachments/assets/448f9d5d-06a6-4d30-a723-2bc0a2d9a187)|     |     |     |
+|--------------|------------|------------|------------|---------|-----|-----|-----|-----|
+| **Stats**        | **HP**         | **STR**        | **MAG**        | **SKL**     | **SPD** | **LCK** | **DEF** | **RES** |
+| **Hard Difficulty**        | 32         | 9          | 0          | 7       | 6   | 2   | 11   | 1   |
+| **Equipment**    | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin   | ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary |            |         |     |     |     |     |
+| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) C   |       |            |         |     |     |     |     |
+| **Skills**       |   |            |            |         |     |     |     |     |
+
+## Guide
+
+Soren will be the first mage of the game that you'll recruit. He can be really good if you give him at the last one Speedwing and some weapon levels to use higher tier tomes, and his skill, Adept, can come in cluch on certain occasions. When he changes class, you can also make him use staves, which can make him very useful when necessary. Not only this, but with enough MAG stat and Staff Level he can also used for a late game achievement, [Shining Light](https://retroachievements.org/achievement/400729). More information about this on Final Chapter: Repatriation.
+
+Because of the large number of enemies and you now having 2 units that are fragile (Rhys and Soren), you need to make sure they are out of harm's way by blocking all the enemies with your other units. Even Shion can be used for this, since he's "technically" overleveled for them to deal serious damage. There will be archers here that can attack anyone from a distance, so be aware of that.
+
+This map has many Thickets and Healhedges that will grant you 10 Avoidance and 1 Defense if you stand on them, on top of the Healhedges also healing you by 2 HP at the start of your turn. Do try to make use of them to lower the amount of damage that they'll inflict to you. But if you feel like you're getting overwhelmed, feel free to use Titania or Shion to lower their number or the get rid of the most annoying enemy.
+
+The boss this time around is an armored unit. They have higher defense but low resistance, which means they're vulnerable to magic. Ike can kill him by using the Regal Sword, which grants him effective damage against Knights and Armored units. You can also take him down with Titania (which is a waste), or by using Soren, though the boss has a Javelin, which can be a bit dangerous for him and his 2 defense.
+
+Defeating the boss will finish the chapter and give you the achievement [The War Begins](https://media.retroachievements.org/Badge/460348.png), but do try to kill all the enemies here with the units that you want to build up, as there is a good amount of EXP here.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460348.png">
 
