@@ -435,7 +435,7 @@ If you skipped the SOCOM in the truck and in the Tank Hangar, you'll get this ac
 | Armory / Armory South | B2   |
 |-----------------------|------|
 | Dog Tags              | 5/27 |
-| Missables             | 0    |
+| Missables             | 2    |
 
 Watch out for the pits in the floor. There aren't any guards in this area before you beat Ocelot.
 
@@ -757,10 +757,10 @@ At this point, you have two options for the Sniper Wolf fight. You can grab the 
 The Canyon will feature three new guards and a few security cameras, so go ahead and grab their Dog Tags and shoot the Cameras out with the SOCOM to make things easier. Once you reach the Tank Hangar, grab the Thermal Goggles from the SE room of the 2nd floor if you didn't have them already.
 
 ---
-|Armory| B2 |
-|--|--|
-| Dog Tags |16/27 |
-|Missables| 1|
+| Armory    | B2    |
+|-----------|-------|
+| Dog Tags  | 16/27 |
+| Missables | 1     |
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485007.png">
 
@@ -772,10 +772,10 @@ _Collect the PSG-1 in the armory without triggering an alert_
 The PSG-1 is located behind an L5 door in the northwest of the Armory. There are lasers in this room, so make sure to equip your Thermal Goggles to avoid them. After you grab the PSG-1, backtrack to the Underground Passage to face off against Sniper Wolf. If you want, you can grab the PSG1-T from B1 of the Nuke Building, as well as some Pentazemin in the same room. You won't need the Pentazemin if you're playing on Very Easy, though. You can also find some extra ammo for both rifles in the Caves.
 
 ---
-|Underground Passage|  |
-|--|--|
-| Dog Tags |16/27 |
-|Missables| 2|
+| Underground Passage |       |
+|---------------------|-------|
+| Dog Tags            | 16/27 |
+| Missables           | 2     |
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484942.png">
 
@@ -849,10 +849,10 @@ If you resisted the torture, this achievement will pop when you retrieve your ge
 If you resisted the torture, Ocelot will have placed a time bomb in your items. **DO NOT** throw it away - we'll need to have it for the second Deepthroat call.
 
 ---
-| Armory / Armory South | B2       |
-|-----------------------|----------|
-| Dog Tags              | 16/27    |
-| Missables             | 1, kinda |
+| Armory / Armory South | B2    |
+|-----------------------|-------|
+| Dog Tags              | 16/27 |
+| Missables             | 2     |
 
 After escaping the prison, our first stop will actually be the Armory South on B2 to grab the Camera. 
 
@@ -877,10 +877,10 @@ Now that we have the L6 Card, head to the hallway in Armory South right before t
 Note that this achievement is kinda missable - after you beat the game, you'll have the Camera from the start, and it won't show up in this room. Remember that all of your Dog Tag runs have to be on the same file, so we really don't want to have to do another run if we can avoid it. It's best to grab the camera on your first playthrough. You have until the end of the game to do so, but this is the last time we'll be close to the Armory, so you should just grab it now.
 
 ---
-|Nuke Building|B2|
-|--|--|
-| Dog Tags |16/27 |
-|Missables| 2|
+| Nuke Building | B2    |
+|---------------|-------|
+| Dog Tags      | 16/27 |
+| Missables     | 1     |
 
 Our next stop is going to be back to the Nuke Building. Before continuing, we're going to grab the Body Armor from B2.
 
@@ -946,7 +946,7 @@ During the fight, Liquid will launch 2 missile volleys. The first one will hit t
 | Snowfield |       |
 |-----------|-------|
 | Dog Tags  | 17/27 |
-| Missables | 0     |
+| Missables | 2     |
 
 Remember to shake Sniper Wolf's body **by the legs** to get her Dog Tag after you defeat her.
 
@@ -1031,10 +1031,10 @@ _Kill at least 3 crows, then encounter Vulcan Raven in the Warehouse_
 To get this, you'll have to kill 3 of the ravens circling overhead as you ride the elevator down. You can pick them off with the SOCOM, spray with the FAMAS, or shoot them with the Stinger if you really want. After you shoot 3, the Colonel and Naomi will call you, disappointed. Once you enter the room with Raven, he will scold you for killing them before the battle.
 
 ---
-|Warehouse||
-|--|--|
-| Dog Tags |20/27 |
-|Missables| 2|
+| Warehouse |       |
+|-----------|-------|
+| Dog Tags  | 20/27 |
+| Missables | 2     |
 
 There are Dog Tags from soldiers in the Warehouse, but they won't show up until later. Once you defeat Raven, make sure you find his Dog Tag. It will be near his gun.
 
@@ -1060,18 +1060,18 @@ In TTS, there's [a speedrun trick](https://youtu.be/VB9Rh7gSivY?t=2690) you can 
 Once Raven is defeated, his Dog Tag will drop directly (as his body disappears). It will be next to his gun.
 
 ---
-|Warehouse North||
-|--|--|
-| Dog Tags |22/27 |
-|Missables| 0|
+| Warehouse North |       |
+|-----------------|-------|
+| Dog Tags        | 22/27 |
+| Missables       | 0     |
 
 2 guys with Dog Tags here, and not much else.
 
 ---
-|Underground Base||
-|--|--|
-| Dog Tags |24/27 |
-|Missables| 3|
+| Underground Base |       |
+|------------------|-------|
+| Dog Tags         | 24/27 |
+| Missables        | 2     |
 
 There are two guards with Dog Tags in this room. The floor is very noisy, so be careful sneaking up on them. Where the PAL key will go is dependent on how many alerts you have - if you have less than 30 (which you probably do) a rat will eat it, and if you have more than 30, it will fall into the ditch.
 
@@ -1096,18 +1096,18 @@ Unless you're specifically trying to get 30 alerts, this is probably what's goin
 Once you retrieve the PAL key, **DON'T** start entering it quite yet - first we're going to go to the Warehouse to collect the two normal Dog Tags we're still missing.
 
 ---
-|Warehouse||
-|--|--|
-| Dog Tags |26/27 |
-|Missables| 0|
+| Warehouse |       |
+|-----------|-------|
+| Dog Tags  | 26/27 |
+| Missables | 0     |
 
 There are now two guards inside the Warehouse - take their Dog Tags and then go back to the Underground Base. We'll get the final Dog Tag during the boss fight with Liquid.
 
 ---
-|Underground Base||
-|--|--|
-| Dog Tags |26/27 |
-|Missables| 1|
+| Underground Base |       |
+|------------------|-------|
+| Dog Tags         | 26/27 |
+| Missables        | 1     |
 
 Note that entering all the PAL keys is the point of no return, so make sure that you've collected all 26 of the Dog Tags you can get up to this point and picked up the Camera from the Armory before you continue.
 
@@ -1154,10 +1154,10 @@ _Input the PAL codes_
 Once you input the PAL codes, the room will lock and fill with gas. Equip the Gas Mask and call Otacon immediately, and he'll start working on unlocking the door.
 
 ---
-|Supply Route||
-|--|--|
-| Dog Tags |26/27 |
-|Missables| 0|
+| Supply Route |       |
+|--------------|-------|
+| Dog Tags     | 26/27 |
+| Missables    | 0     |
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484954.png">
 
@@ -1171,10 +1171,10 @@ To make this fight much easier, toss chaff grenades. This will prevent REX's mis
 In the second phase, the cockpit will be open, exposing Liquid, so you'll have to shoot the Stinger in there. Keep tossing chaff grenades, and use a similar strategy to the first phase. REX will be destroyed, and the next boss fight will begin.
 
 ---
-|Supply Route||
-|--|--|
-| Dog Tags |27/27 |
-|Missables| 0|
+| Supply Route |       |
+|--------------|-------|
+| Dog Tags     | 27/27 |
+| Missables    | 0     |
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484955.png">
 
