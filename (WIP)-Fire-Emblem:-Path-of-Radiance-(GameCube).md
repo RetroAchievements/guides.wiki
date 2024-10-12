@@ -22,7 +22,7 @@
 
 ## Map
 
-![Prologue](https://github.com/user-attachments/assets/84470881-ec1e-4455-9e15-2ff4328cbb6e)
+![Prologue](https://github.com/user-attachments/assets/c0e335c4-bd17-4341-a5c4-294763d65677)
 
 **Objective**: Defeat boss\
 **Game Over**: Ike dies
@@ -33,7 +33,7 @@ None
 **Max Units**: 1
 
 **Allies**\
-Ike (Obbligatory)
+Ike (Obligatory)
 
 ## Items
 
@@ -45,7 +45,7 @@ After defeating Boyd - ![Vulnerary](https://github.com/user-attachments/assets/3
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Boyd (Fighter)
 
 **Reinforcements**\
-![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil (Hero, appears after Boyd is defeated)
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) After defeating Boyd - ![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil (Hero, boss) appears to the west
 
 **Bosses**
 
@@ -99,10 +99,10 @@ Clear the chapter in 3 turns or less: 200 EXP (-10 EXP penalty for each extra tu
 **Max Units**: 4
 
 **Allies**\
-Ike (Obbligatory)\
-Titania (Obbligatory)\
-Boyd (Obbligatory)\
-Oscar (Obbligatory)
+Ike (Obligatory)\
+Titania (Obligatory)\
+Boyd (Obligatory)\
+Oscar (Obligatory)
 
 ## Items
 
@@ -164,10 +164,10 @@ Clear the chapter in 5 turns or less: 200 EXP (-10 penalty for each extra turn)
 **Max Units**: 4 + 1 (Turn 3)
 
 **Allies**\
-Ike (Obbligatory)\
-Boyd (Obbligatory)\
-Oscar (Obbligatory)\
-Rhys (Obbligatory)\
+Ike (Obligatory)\
+Boyd (Obligatory)\
+Oscar (Obligatory)\
+Rhys (Obligatory)\
 Titania (Reinforcement, turn 3)
 
 ## Items
@@ -227,10 +227,10 @@ Clear the chapter in 6 turns or less: 200 EXP (-10 EXP for each extra turn)
 **Max Units**: 4
 
 **Allies**\
-Ike (Obbligatory)\
-Titania (Obbligatory)\
-Shion (Obbligatory)\
-Gatrie (Obbligatory)\
+Ike (Obligatory)\
+Titania (Obligatory)\
+Shinon (Obligatory)\
+Gatrie (Obligatory)\
 ![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia (appears when crossing the green line on the map above)
 
 ## Items
@@ -265,9 +265,9 @@ None
 
 ## Guide
 
-You'll be introduced to Gatrie and Shion. Gatrie can be good at defending against the advances of the enemy, though he does have movement issues. Shion is a promoted unit that doesn't have good stats, so he would need work to get better. Plus, he and Gatrie will be missing for some chapters, Shion especially missing for many more, making it very difficult to make him good.
+You'll be introduced to Gatrie and Shinon. Gatrie can be good at defending against the advances of the enemy, though he does have movement issues. Shinon is a promoted unit that doesn't have good stats, so he would need work to get better. Plus, he and Gatrie will be missing for some chapters, Shinon especially missing for many more, making it very difficult to make him good.
 
-If you go past the green line on the map above, or rather past the house on the right, Marcia will appear, near some enemy units. If you want to recruit her in a later chapter, you need to make sure that Ike talks with her, so that she retreats from the map and survives. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shion and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
+If you go past the green line on the map above, or rather past the house on the right, Marcia will appear, near some enemy units. If you want to recruit her in a later chapter, you need to make sure that Ike talks with her, so that she retreats from the map and survives. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shinon and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
 
 For the rest of the map, simply defeat all the enemies to get the exp to your units, and then defeat the boss, with either Ike or Titania. The boss this time has and Hand Axe, letting him attack from a distance of 2 spaces. Just be aware of that if Ike needs to heal.
 
@@ -293,12 +293,12 @@ Clear the chapter in 4 turns or less: 300 EXP (-10 EXP for each extra turn)
 **Max Units**: 6
 
 **Allies**\
-Ike (Obbligatory)\
-Titania (Obbligatory)\
-Rhys (Obbligatory)\
-Shion (Obbligatory)\
-Gatrie (Obbligatory)\
-Soren (Obbligatory)
+Ike (Obligatory)\
+Titania (Obligatory)\
+Rhys (Obligatory)\
+Shinon (Obligatory)\
+Gatrie (Obligatory)\
+Soren (Obligatory)
 
 ## Items
 
@@ -332,9 +332,9 @@ None
 
 Soren will be the first mage of the game that you'll recruit. He can be really good if you give him at the last one Speedwing and some weapon levels to use higher tier tomes, and his skill, Adept, can come in cluch on certain occasions. When he changes class, you can also make him use staves, which can make him very useful when necessary. Not only this, but with enough MAG stat and Staff Level he can also used for a late game achievement, [Shining Light](https://retroachievements.org/achievement/400729). More information about this on Final Chapter: Repatriation.
 
-Because of the large number of enemies and you now having 2 units that are fragile (Rhys and Soren), you need to make sure they are out of harm's way by blocking all the enemies with your other units. Even Shion can be used for this, since he's "technically" overleveled for them to deal serious damage. There will be archers here that can attack anyone from a distance, so be aware of that.
+Because of the large number of enemies and you now having 2 units that are fragile (Rhys and Soren), you need to make sure they are out of harm's way by blocking all the enemies with your other units. Even Shinon can be used for this, since he's "technically" overleveled for them to deal serious damage. There will be archers here that can attack anyone from a distance, so be aware of that.
 
-This map has many Thickets and Healhedges that will grant you 10 Avoidance and 1 Defense if you stand on them, on top of the Healhedges also healing you by 2 HP at the start of your turn. Do try to make use of them to lower the amount of damage that they'll inflict to you. But if you feel like you're getting overwhelmed, feel free to use Titania or Shion to lower their number or the get rid of the most annoying enemy.
+This map has many Thickets and Healhedges that will grant you 10 Avoidance and 1 Defense if you stand on them, on top of the Healhedges also healing you by 2 HP at the start of your turn. Do try to make use of them to lower the amount of damage that they'll inflict to you. But if you feel like you're getting overwhelmed, feel free to use Titania or Shinon to lower their number or the get rid of the most annoying enemy.
 
 The boss this time around is an armored unit. They have higher defense but low resistance, which means they're vulnerable to magic. Ike can kill him by using the Regal Sword, which grants him effective damage against Knights and Armored units. You can also take him down with Titania (which is a waste), or by using Soren, though the boss has a Javelin, which can be a bit dangerous for him and his 2 defense.
 
@@ -349,19 +349,82 @@ _Clear 'Roadside Battle'_
 
 # Chapter 5: Flight!
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460349.png">
+## Map
 
-<big><pre>
-[Into the Mist (5)](https://retroachievements.org/achievement/394774)
-_Clear 'Flight!'_
-</pre></big>
+![Map 5](https://github.com/user-attachments/assets/e6c1ca23-fcda-403a-beeb-e78f8acec064)
 
-    
+**Objective**: Defend for 6 turns\
+**Game Over**: Ike dies, Enemy seizes location
+
+**Extra EXP**\
+None
+
+**Max Units**: 8
+
+**Allies**\
+Ike (Obligatory)\
+Titania (Obligatory)\
+Boyd (Obligatory)\
+Oscar (Obligatory)\
+Rhys (Obligatory)\
+Shinon (Obligatory)\
+Gatrie (Obligatory)\
+Soren (Obligatory)
+
+## Items
+
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Torch](https://github.com/user-attachments/assets/321ceb96-9d9f-4c96-82df-b96fb9ea6872) Torch\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hammer](https://github.com/user-attachments/assets/c7cbd707-7fa6-42e3-98fb-14cdb0500758) Hammer\
+![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Sword Knight) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary\
+![D - White](https://github.com/user-attachments/assets/7a50cb23-9621-4ccf-8426-80217e9f466a) (Myrmidon) - ![Iron Blade](https://github.com/user-attachments/assets/958bb1fe-9675-4ac8-8ecc-76bb23c742cc) Iron Blade\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Dakova, Boss) - ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon
+
+## Enemies
+
+**Units**\
+x7 Soldiers\
+x2 Myrmidons\
+x2 Fighters\
+x3 Archers\
+x2 Sword Knights\
+x2 Lance Knights\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova
+
+**Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) On turn 4 and 5 - 3x Soldiers to the south, x1 Soldier and x1 Archer x1 to the west
+
+**Bosses**
+
+| ![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) Dakova  | Lv 13 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 5 | WT 16 | Build 12 ![Armored](https://github.com/user-attachments/assets/448f9d5d-06a6-4d30-a723-2bc0a2d9a187)|     |     |     |
+|--------------|------------|------------|------------|---------|-----|-----|-----|-----|
+| **Stats**        | **HP**         | **STR**        | **MAG**        | **SKL**     | **SPD** | **LCK** | **DEF** | **RES** |
+| **Hard Difficulty**        | 30         | 10          | 0          | 8       | 5   | 0   | 9   | 0   |
+| **Equipment**    | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance  | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon           |         |     |     |     |     |
+| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) C   |       |            |         |     |     |     |     |
+| **Skills**       |   |            |            |         |     |     |     |     |
+
+## Guide
+
+Because we are playing on hard difficulty, this map will have fog of war, meaning parts of the maps will be obscured to you, and enemies will be hidden. If you move a unit to where one of the hidden enemies are located, the unit will stop in front of them and end immediately their move. Units will let you see a bit of the map for a certain distance, with Thiefs giving you a wider vision of the map. Bear in mind that enemy units will still move inside the fog of war, so be careful who you're moving. Move units that can safely move forward (Knights for example), or make sure that nobody can possibly slip in front of you and go towards your weaker units on the back.
+
+The objective of the map is to not let any enemy unit move towards the location for 6 turns. Almost all of the enemy units will move towards this location, so you need to defend each point where they can come from. You can do this in many ways, but it is suggested to make Ike defend the road to the west, since the one south has many soldiers with lances that can hurt him badly, and to the left there are two Fighters that need to be taken care of. Speaking of Fighters, one of them has an Hammer, which can hurt Gatrie very badly too, so maybe have Gatrie defend the south road instead, or just be careful about him. Titania should be used to make sure you complete this chapter, so have her defend south, where there are the most enemies. You should also take note that there are Archers in here, and they can surprise you by hitting either Soren or Rhys, so be wary about their positioning. Lastly, make use of the Healhedges to the left, to take less damage from the enemies.
+
+The boss of this chapter, Dakova, is nothing in particular, but one is about killing him, [Dakova the Slain](https://retroachievements.org/achievement/394775).
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460350.png">
 
 <big><pre>
 [Dakova the Slain (5)](https://retroachievements.org/achievement/394775)
 _Clear 'Flight!' after killing Dakova_
+</pre></big>
+
+Leaving alone the fact that he is a Knight with 9 defense, the most difficult part is more to be able to approach him, rather than killing him. The south road has many enemies, plus most of the reinforcements will come through here. The only ones that can push through are Oscar, Gatrie, and of course Titania. Have all of them diminish their numbers a bit at the gate, then you can even send Titania out right away, as she most likely will be fine, even better if she has and Hand Axe to take care of the Archers. Only thing scary is the Myrmidons besides the boss, but just have her equipped with a Steel Lance (borrowed by Gatrie) and she will do fine. If you think she might be in danger, you can use Vulneraries or even the Elixir that you got in Chapter 3: Pirates Aground. Either way, she should be able to kill Dakota, and when you've reached the end of turn 6 (or even if you killed all of the enemies on the map), you'll get the achievement. Of course, you'll also get the achievement [Into the Mist](https://retroachievements.org/achievement/394774).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460349.png">
+
+<big><pre>
+[Into the Mist (5)](https://retroachievements.org/achievement/394774)
+_Clear 'Flight!'_
 </pre></big>
 
 # Chapter 6: A Brief Diversion
