@@ -49,21 +49,21 @@ After defeating Boyd - ![Vulnerary](https://github.com/user-attachments/assets/3
 
 **Bosses**
 
-|  ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/3d667abb-cea3-4fb5-8a47-6ea52ba577b7) Boyd        | Lv 2 Fighter | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 10 | Build 10 |     |     |     |
-|--------------|------------|------------|------------|---------|-----|-----|-----|-----|
-| **Stats**        | **HP**         | **STR**        | **MAG**        | **SKL**     | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty**        | 18         | 6          | 0          | 5       | 6   | 3   | 3   | 0   |
-| **Equipment**    | ![Practice Axe](https://github.com/user-attachments/assets/1bf6c2ad-c937-47e5-8558-c620a0a4b0f8) Practice Axe   |   |            |         |     |     |     |     |
-| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D    |       |            |         |     |     |     |     |
-| **Skills**       | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline |            |            |         |     |     |     |     |
+|  ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/3d667abb-cea3-4fb5-8a47-6ea52ba577b7) Boyd | Lv 2 Fighter | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 10 | Build 10 | | | |
+|---|---|---|---|---|---|---|---|---|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+| **Hard Difficulty** | 18 | 6 | 0 | 5 | 6 | 3 | 3 | 0 |
+| **Equipment** | ![Practice Axe](https://github.com/user-attachments/assets/1bf6c2ad-c937-47e5-8558-c620a0a4b0f8) Practice Axe   | |  | | | | | |
+| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D | | | | | | | |
+| **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline | | | | | | | |
 
-| ![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c) Greil        | Lv 10 Hero | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 12 | Build 13 |     |     |     |
-|--------------|------------|------------|------------|---------|-----|-----|-----|-----|
-| **Stats**        | **HP**         | **STR**        | **MAG**        | **SKL**     | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty**        | 22         | 5          | 4          | 4       | 6   | 4   | 4   | 4   |
-| **Equipment**    | ![Trainer](https://github.com/user-attachments/assets/26485e55-2d22-4246-95d5-71607afa08f9) Trainer    |   |            |         |     |     |     |     |
-| **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/ee3f4577-8d62-4097-9c8d-e19329ff42cc) Sword A    | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe S      |            |         |     |     |     |     |
-| **Skills**       | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline |            |            |         |     |     |     |     |
+| ![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c) Greil | Lv 10 Hero | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 12 | Build 13 | | | |
+|---|---|---|---|---|---|---|---|---|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+| **Hard Difficulty** | 22 | 5 | 4 | 4 | 6 | 4 | 4 | 4 |
+| **Equipment** | ![Trainer](https://github.com/user-attachments/assets/26485e55-2d22-4246-95d5-71607afa08f9) Trainer | | | | | | | |
+| **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/ee3f4577-8d62-4097-9c8d-e19329ff42cc) Sword A | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe S | | | | | | |
+| **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline | | | | | | | |
 
 ## Guide
 
