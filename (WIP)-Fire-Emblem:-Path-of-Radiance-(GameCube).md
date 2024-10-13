@@ -320,7 +320,7 @@ None
 
 **Bosses**
 
-| ![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7) Maijin | Lv 10 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 5 | WT 16 | Build 12 ![Armored](https://github.com/user-attachments/assets/448f9d5d-06a6-4d30-a723-2bc0a2d9a187) | | | |
+| ![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7) Maijin | Lv 10 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 5 | WT 16 | Build 12 | | | |
 |----|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 32  | 9 | 0 | 7 | 6 | 2 | 11 | 1 |
@@ -382,20 +382,20 @@ Soren (Obligatory)
 ## Enemies
 
 **Units**\
-x7 Soldiers\
-x2 Myrmidons\
-x2 Fighters\
-x3 Archers\
-x2 Sword Knights\
-x2 Lance Knights\
+Soldiers x7\
+Myrmidons x2\
+Fighters x2\
+Archers x3\
+Sword Knights x2\
+Lance Knights x2\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova
 
 **Reinforcements**\
-![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) On turn 4 and 5 - 3x Soldiers to the south, x1 Soldier and x1 Archer x1 to the west
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) On turn 4 and 5 - 3x Soldiers to the south, x1 Soldier and x1 Archer to the west
 
 **Bosses**
 
-| ![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) Dakova | Lv 13 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 7 | WT 12  | Build 13 ![Armored](https://github.com/user-attachments/assets/448f9d5d-06a6-4d30-a723-2bc0a2d9a187) | | | |
+| ![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) Dakova | Lv 13 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 7 | WT 12  | Build 13 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **H**P | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 30 | 10 | 0 | 8 | 5 | 0 | 9 | 0 |
