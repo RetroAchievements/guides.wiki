@@ -325,7 +325,7 @@ None
 | **Stats**        | **HP**         | **STR**        | **MAG**        | **SKL**     | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty**        | 32         | 9          | 0          | 7       | 6   | 2   | 11   | 1   |
 | **Equipment**    | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin   | ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary |            |         |     |     |     |     |
-| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) C   |       |            |         |     |     |     |     |
+| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) Spear C   |       |            |         |     |     |     |     |
 | **Skills**       |   |            |            |         |     |     |     |     |
 
 ## Guide
@@ -395,13 +395,13 @@ x2 Lance Knights\
 
 **Bosses**
 
-| ![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) Dakova        | Lv 13 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor |     Movement 7 | Weight 12  | Build 13 ![Armored](https://github.com/user-attachments/assets/448f9d5d-06a6-4d30-a723-2bc0a2d9a187) |     |     |     |
+| ![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) Dakova        | Lv 13 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor |     Movement 7 | Weight 12  | Build 13 |     |     |     |
 |--------------|------------|------------|-------------|---------|-----|-----|-----|-----|
-| Stats        | HP         | STR        | MAG         | SKL     | SPD | LCK | DEF | RES |
-| Hard         | 30         | 10         | 0           | 8       | 5   | 0   | 9   | 0   |
-| Equipment    | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin    | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon |         |     |     |     |     |
-| Weapon Level | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) Spear C    |            |             |         |     |     |     |     |
-| Skills       |            |            |             |         |     |     |     |     |
+| **Stats**        | HP         | STR        | MAG         | SKL     | SPD | LCK | DEF | RES |
+| **Hard Difficulty** | 30         | 10         | 0           | 8       | 5   | 0   | 9   | 0   |
+| **Equipment**    | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin    | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon |         |     |     |     |     |
+| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) Spear C    |            |             |         |     |     |     |     |
+| **Skills**       |            |            |             |         |     |     |     |     |
 
 ## Guide
 
