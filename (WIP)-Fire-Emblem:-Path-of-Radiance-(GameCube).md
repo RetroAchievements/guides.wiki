@@ -126,13 +126,13 @@ None
 
 **Bosses**
 
-| ![Small_portrait_zawana_fe09](https://github.com/user-attachments/assets/46d79189-ccdb-4814-a60a-76f5ff8a7284) Zawana        | Lv 5 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 11 | Build 10 |     |     |     |
-|--------------|------------|------------|------------|---------|-----|-----|-----|-----|
-| **Stats**        | **HP**         | **STR**        | **MAG**        | **SKL**     | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** | 29         | 6          | 0          | 5       | 6   | 0   | 5   | 0   |
-| **Equipment**    | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe    |   |            |         |     |     |     |     |
-| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D    |      |            |         |     |     |     |     |
-| **Skills**       |     |            |            |         |     |     |     |     |
+| ![Small_portrait_zawana_fe09](https://github.com/user-attachments/assets/46d79189-ccdb-4814-a60a-76f5ff8a7284) Zawana | Lv 5 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 11 | Build 10 | | | |
+|---|---|---|---|---|---|---|---|---|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+| **Hard Difficulty** | 29 | 6 | 0 | 5 | 6 | 0 | 5 | 0 |
+| **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe | | | | | | | |
+| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D | | | | | | | |
+| **Skills** | | | | | | | | |
 
 ## Guide
 
@@ -189,13 +189,13 @@ None
 
 **Boss**
 
-| ![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b)       | Lv 7 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 14 | Build 13 |     |     |     |
-|--------------|------------|------------|------------|---------|-----|-----|-----|-----|
-| **Stats**        | **HP**         | **STR**        | **MAG**        | **SKL**     | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty**        | 31         | 8          | 0          | 3       | 6   | 1   | 4   | 0   |
-| **Equipment**    | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe    | ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing  |            |         |     |     |     |     |
-| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D    |       |            |         |     |     |     |     |
-| **Skills**       |   |            |            |         |     |     |     |     |
+| ![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b) | Lv 7 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 14 | Build 13 | | | |
+|---|---|---|---|---|---|---|---|---|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+| **Hard Difficulty** | 31 | 8 | 0 | 3 | 6 | 1 | 4 | 0 |
+| **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe | ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing  | | | | | | |
+| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D | | | | | | | |
+| **Skills** | | | | | | | | |
 
 ## Guide
 
@@ -255,13 +255,13 @@ None
 
 **Boss**
 
-| ![Small_portrait_havetti_fe09](https://github.com/user-attachments/assets/5d5ab80a-30a4-4748-89e5-3e8391cb0d1f) Havetti     | Lv 9 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 15 | Build 14 |     |     |     |
-|--------------|------------|------------|------------|---------|-----|-----|-----|-----|
-| **Stats**        | **HP**         | **STR**        | **MAG**        | **SKL**     | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty**        | 33         | 10          | 0          | 7       | 9   | 0   | 7   | 0   |
-| **Equipment**    | ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe    | ![Thief Band](https://github.com/user-attachments/assets/e9a5c922-3325-445b-ab1f-42821ad1384d) Thief Band  |            |         |     |     |     |     |
-| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D    |       |            |         |     |     |     |     |
-| **Skills**       |   |            |            |         |     |     |     |     |
+| ![Small_portrait_havetti_fe09](https://github.com/user-attachments/assets/5d5ab80a-30a4-4748-89e5-3e8391cb0d1f) Havetti | Lv 9 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 15 | Build 14 | | | |
+|---|---|---|---|---|---|---|---|---|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+| **Hard Difficulty** | 33 | 10 | 0 | 7 | 9 | 0 | 7 | 0 |
+| **Equipment** | ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe | ![Thief Band](https://github.com/user-attachments/assets/e9a5c922-3325-445b-ab1f-42821ad1384d) Thief Band | | | | | | |
+| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D | | | | | | | |
+| **Skills** | | | | | | | | |
 
 ## Guide
 
@@ -320,13 +320,13 @@ None
 
 **Bosses**
 
-| ![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7) Maijin   | Lv 10 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 5 | WT 16 | Build 12 ![Armored](https://github.com/user-attachments/assets/448f9d5d-06a6-4d30-a723-2bc0a2d9a187)|     |     |     |
-|--------------|------------|------------|------------|---------|-----|-----|-----|-----|
-| **Stats**        | **HP**         | **STR**        | **MAG**        | **SKL**     | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty**        | 32         | 9          | 0          | 7       | 6   | 2   | 11   | 1   |
-| **Equipment**    | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin   | ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary |            |         |     |     |     |     |
-| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) Spear C   |       |            |         |     |     |     |     |
-| **Skills**       |   |            |            |         |     |     |     |     |
+| ![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7) Maijin | Lv 10 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 5 | WT 16 | Build 12 ![Armored](https://github.com/user-attachments/assets/448f9d5d-06a6-4d30-a723-2bc0a2d9a187)| | | |
+|----|---|---|---|---|---|---|---|---|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+| **Hard Difficulty** | 32  | 9 | 0 | 7 | 6 | 2 | 11 | 1 |
+| **Equipment** | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary | | | | | | |
+| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) Spear C | | | | | | | |
+| **Skills** | | | | | | | | |
 
 ## Guide
 
@@ -396,12 +396,12 @@ x2 Lance Knights\
 **Bosses**
 
 | ![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) Dakova | Lv 13 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 7 | WT 12  | Build 13 | | | |
-|--------------|------------|------------|-------------|---------|-----|-----|-----|-----|
-| **Stats** | HP | STR | MAG | SKL | SPD | LCK | DEF | RES |
-| **Hard Difficulty** | 30         | 10         | 0           | 8       | 5   | 0   | 9   | 0   |
-| **Equipment**    | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin    | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon |         |     |     |     |     |
-| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) Spear C    |            |             |         |     |     |     |     |
-| **Skills**       |            |            |             |         |     |     |     |     |
+|---|---|---|---|---|---|---|---|---|
+| **Stats** | **H**P | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+| **Hard Difficulty** | 30 | 10 | 0 | 8 | 5 | 0 | 9 | 0 |
+| **Equipment** | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon | | | | | |
+| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) Spear C | | | | | | | |
+| **Skills** | | | | | | | | |
 
 ## Guide
 
