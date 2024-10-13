@@ -401,7 +401,7 @@ x2 Lance Knights\
 | **Hard Difficulty**        | 30         | 10          | 0          | 8       | 5   | 0   | 9   | 0   |
 | **Equipment**    | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance  | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon           |         |     |     |     |     |
 | **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) C   |       |            |         |     |     |     |     |
-| **Skills**       |   |            |            |         |     |     |     |     |
+| **Skills**       |      |            |            |         |     |     |     |     |
 
 ## Guide
 
