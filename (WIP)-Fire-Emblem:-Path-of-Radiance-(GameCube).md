@@ -34,7 +34,7 @@
 _Ike should be high level to make sure he survives, on top of having enough Vunleraries._
 * [Merchant Mercenary](https://retroachievements.org/achievement/394826)
 * [On Wings](https://retroachievements.org/achievement/394828)\
-_Marcia needs to survive in Chapter 3 by talking to her with Ike._
+<sub>_Marcia needs to survive in Chapter 3 by talking to her with Ike._</sub>
 * [Solid Ike](https://retroachievements.org/achievement/394830)\
 _Tecnically requires to just exit the level through the escape point without being in the Soldiers' attack range at the end of turn. If you want a strategy to also get the recruitable units and items, more information on the relevant chapter section of the guide._
 * [A Classic Profession](https://retroachievements.org/achievement/394831)
@@ -483,7 +483,7 @@ Soldiers x13\
 Myrmidons x2\
 Fighter x1\
 Archers x5\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Maijin Knight (Boss)
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Maijin, Knight (Boss)
 
 **Reinforcements**\
 None
@@ -573,7 +573,7 @@ Lance Knights x2\
 
 | ![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) Dakova | Lv 13 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 7 | WT 12  | Build 13 | | | |
 |---|---|---|---|---|---|---|---|---|
-| **Stats** | **H**P | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 30 | 10 | 0 | 8 | 5 | 0 | 9 | 0 |
 | **Equipment** | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon | | | | | |
 | **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) Spear C | | | | | | | |
@@ -642,6 +642,7 @@ Soren (Obligatory)
 
 ### Items
 
+If Rhys survives this chapter - ![Mend](https://github.com/user-attachments/assets/795a6c5c-5f24-46e8-b272-e6463562670f) Mend (on Rhys' inventory)\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Emil, Boss) - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Lance Knight) - ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
@@ -665,9 +666,27 @@ None
 
 **Bosses**
 
+| ![Small_portrait_emil_fe09](https://github.com/user-attachments/assets/a76769c1-51f9-489a-b883-3c4e46188ae7) Emil | Lv 2 Halberdier | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 15 | Build 11 | | | |
+|---|---|---|---|---|---|---|---|---|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+| **Hard Difficulty** | 32 | 8 | 1 | 13 | 12 | 2 | 10 | 4 |
+| **Equipment** | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear | | | | | | | |
+| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) Spear B | | | | | | | |
+| **Skills** | ![Serenity](https://github.com/user-attachments/assets/019b4cb6-d00b-4f07-9e31-bdddc36c5ded) Serenity | | | | | | | |
+
 ***
 
 ### Strategy
+
+This is an escape map. To complete it, Ike needs to reach the yellow square and escape. It doesn't matter if no enemy units are killed or if some are remaining.   However, you do get some BEXP if you also let your other units escape the map, as you should try to do, once you made sure to get everything or every enemy unit is killed to get the most EXP.
+
+This chapter has the particularity where enemies won't be moving towards you until you move out of the thicket. You can take this opportunity to move to a better position based on what bridge you want to take. It doesn't really matter, but the left path has fewer enemies to kill, which can give you more breathing space for the rest and the ones around the boss (boss doesn't move even if you're near).
+
+If you still have the Hammer, that can be put to good use against the Knights, or even the Regal Sword of Ike can be used. Oscar can be very useful against the Mage on the right, though it should not that problematic for everyone except Boyd.
+
+The boss this time around is an Halberdier, a promotion of the Soldier class, and it does have respectable defense and resistance, on top of a good speed. The Short Spear makes it so that Soren won't be able to safely attack him, so instead have Titania whittle him down, and preferably have someone else finish him off.
+
+Killing the boss will earn you the achievement [Escaping the Homeland](https://retroachievements.org/achievement/394776).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460351.png">
 
@@ -676,10 +695,25 @@ None
 _Clear 'A Brief Diversion'_
 </pre></big>
 
-    
+Also, if you're playing on Hard difficulty, you'll also earn [A Hard March Towards the South](https://retroachievements.org/achievement/394777).
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460352.png">
 
 <big><pre>
 [A Hard March Towards the South (25)](https://retroachievements.org/achievement/394777)
 _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your march towards Gallia_
 </pre></big>
+
+## Chapter 7: Shades of Evil
+
+## Chapter 8: Despair and Hope
+
+## Chapter 9: Gallia
+
+## Chapter 10: Prisoner Release
+
+## Chapter 11: Blood Runs Red
+
+## Chapter 12: A Strange Land
+
+## Chapter 13: A Guiding Wind
