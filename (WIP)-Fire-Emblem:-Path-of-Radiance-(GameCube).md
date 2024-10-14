@@ -3,7 +3,7 @@
 </p>
 
 # Summary
-* **Estimated Difficulty**: 4/10
+* **Estimated Difficulty**: 7/10
 * **Approximate Time for Mastery**: 50h+
 * **Minimum Playthroughs for Mastery**: 1
 * **Missable Achievements**: 40
@@ -652,13 +652,13 @@ If Rhys survives this chapter - ![Mend](https://github.com/user-attachments/asse
 ### Enemies
 
 **Units**\
-Soldiers x5\
-Myrmidons x3\
-Archers x3\
+Soldiers x9\
+Myrmidons x2\
+Archers x4\
 Knights x2\
 Axe Knights x2\
-Mage x1\
-Priest x1\
+Mage x2\
+Priests x2\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Emil, Knight (Boss)
 
 **Reinforcements**\
@@ -705,6 +705,8 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 </pre></big>
 
 ## Chapter 7: Shades of Evil
+
+![Map 7](https://github.com/user-attachments/assets/d369e368-e85d-4782-a43e-484c2324585b)
 
 ## Chapter 8: Despair and Hope
 
