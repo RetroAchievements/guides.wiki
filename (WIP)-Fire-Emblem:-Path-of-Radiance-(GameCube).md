@@ -15,8 +15,11 @@
 * **Anything that Disables Achievements?**: No
 
 # Credits
-[Sprite Resources](https://www.spriters-resource.com/), for the different sprites of weapons, items, icons, and more.\
-[Fire Emblem Wiki](https://fireemblemwiki.org/), for various informations about the maps, and the portraits of the characters.
+* Retroachievement set developer: [voiceofautumn](https://retroachievements.org/user/voiceofautumn)
+* RAGuide Author: [PenguGG](https://retroachievements.org/user/PenguGG)
+
+* [Sprite Resources](https://www.spriters-resource.com/), for the different sprites of weapons, items, icons, and more.\
+* [Fire Emblem Wiki](https://fireemblemwiki.org/), for various informations about the maps, and the portraits of the characters.
 
 # Roadmap
 
@@ -27,29 +30,36 @@
 * [Dakova the Slain](https://retroachievements.org/achievement/394775)
 * [A Hard March Towards the South](https://retroachievements.org/achievement/394777)
 * [Heya, Boss!](https://retroachievements.org/achievement/394822)
-* [Hero Training](https://retroachievements.org/achievement/394825)
+* [Hero Training](https://retroachievements.org/achievement/394825)\
+_Ike should be high level to make sure he survives, on top of having enough Vunleraries._
 * [Merchant Mercenary](https://retroachievements.org/achievement/394826)
-* [On Wings](https://retroachievements.org/achievement/394828)
-* [Solid Ike](https://retroachievements.org/achievement/394830)
+* [On Wings](https://retroachievements.org/achievement/394828)\
+_Marcia needs to survive in Chapter 3 by talking to her with Ike._
+* [Solid Ike](https://retroachievements.org/achievement/394830)\
+_Tecnically requires to just exit the level through the escape point without being in the Soldiers' attack range at the end of turn. If you want a strategy to also get the recruitable units and items, more information on the relevant chapter section of the guide._
 * [A Classic Profession](https://retroachievements.org/achievement/394831)
 * [United We Stand](https://retroachievements.org/achievement/394840)
 * [Stowaway](https://retroachievements.org/achievement/394891)
 * [Laguz Hunter](https://retroachievements.org/achievement/394892)
-* [The True Lord of Begnion](https://retroachievements.org/achievement/394895)
+* [The True Lord of Begnion](https://retroachievements.org/achievement/394895)\
+_Requires again an high level Ike to get this achievement._
 * [Shiny!](https://retroachievements.org/achievement/394898)
 * [Halfway through a Hard Journey](https://retroachievements.org/achievement/394899)
 * [Pushed by the Storm](https://retroachievements.org/achievement/394894)
 * [Stupid Brother](https://retroachievements.org/achievement/394902)
-* [Freedom and Peace](https://retroachievements.org/achievement/394905)
+* [Freedom and Peace](https://retroachievements.org/achievement/394905)\
+_Requires a strong enough unit to kill the boss in one turn, like a high level Soren with forged fire tome._
 * [Is That an OSRS Reference?](https://retroachievements.org/achievement/394906)
 * [Hidden Swordsmaster](https://retroachievements.org/achievement/394907)
 * [Polite and Well Mannered!](https://retroachievements.org/achievement/394909)
 * [Bullseye!](https://retroachievements.org/achievement/394914)
 * [Birds of a Feather Flock Together](https://retroachievements.org/achievement/394913)
 * [Pacifist Route](https://retroachievements.org/achievement/394916)
-* [Challenger Route](https://retroachievements.org/achievement/394917)
+* [Challenger Route](https://retroachievements.org/achievement/394917)\
+_Requires not only anything available that is effective against flying units or laguz and any of your strongest units, but also to be able to be as fast as possibile to both defeat Naesala and the boss of the chapter._
 * [Dialogue Route](https://retroachievements.org/achievement/394918)
-* [What Side Are You On?](https://retroachievements.org/achievement/406780)
+* [What Side Are You On?](https://retroachievements.org/achievement/406780)\
+_Requires both Jill and Mist's support level to be A by the time you reach this chapter._
 * [The First Lover](https://retroachievements.org/achievement/395177)
 * [Finders Keepers](https://retroachievements.org/achievement/395179)
 * [Arrival](https://retroachievements.org/achievement/395181)
@@ -57,13 +67,16 @@
 * [Pacifist](https://retroachievements.org/achievement/395183)
 * [Peter's Pence](https://retroachievements.org/achievement/395184)
 * [Taking a Nap](https://retroachievements.org/achievement/395186)
-* [Early Exit](https://retroachievements.org/achievement/395188)
+* [Early Exit](https://retroachievements.org/achievement/395188)\
+_Requires Ike to be resistant enough to survive against the Black Knight's attack._
 * [Bad Omen](https://retroachievements.org/achievement/399731)
 * [Growth](https://retroachievements.org/achievement/399732)
-* [Child of Gawain](https://retroachievements.org/achievement/399734)
+* [Child of Gawain](https://retroachievements.org/achievement/399734)\
+_Requires Ike to have high enough stats to defeat the Black Knight, and to have learned Aether to have a bigger chance to win._
 * [Last Call](https://retroachievements.org/achievement/399733)
 * [An End to the Terror](https://retroachievements.org/achievement/399737)
-* [Shining Light](https://retroachievements.org/achievement/400729)
+* [Shining Light](https://retroachievements.org/achievement/400729)\
+_Requires a staff user with high MAG stat to have a good chance to land silence._
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460357.png">
 
@@ -227,7 +240,7 @@ Simply open your inventory during your turn, select the Trainer and discard it. 
 **Defeat**: Ike dies
 
 **Extra EXP**\
-Clear the chapter in 3 turns or less: 200 EXP (-10 EXP penalty for each extra turn taken)
+Clear the chapter in 3 turns or less: 200 BEXP (-10 EXP penalty for each extra turn taken)
 
 **Max Units**: 4
 
@@ -256,7 +269,7 @@ Beginning of chapter - ![Iron Sword](https://github.com/user-attachments/assets/
 Fighters x4\
 Myrmidons x2\
 Bandits x3\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana (Bandit, Boss)
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana, Bandit (Boss)
 
 **Reinforcements**\
 None
@@ -298,7 +311,7 @@ _Clear 'The Battle Begins'_
 **Game Over**: Ike dies
 
 **Extra EXP**\
-Clear the chapter in 5 turns or less: 200 EXP (-10 penalty for each extra turn)
+Clear the chapter in 5 turns or less: B200 EXP (-10 penalty for each extra turn)
 
 **Max Units**: 4 + 1 (Turn 3)
 
@@ -307,7 +320,7 @@ Ike (Obligatory)\
 Boyd (Obligatory)\
 Oscar (Obligatory)\
 Rhys (Obligatory)\
-Titania (Reinforcement, turn 3)
+Titania (Reinforcement, turn 3, near starting point of player units)
 
 ***
 
@@ -325,7 +338,7 @@ Titania (Reinforcement, turn 3)
 Bandits x5\
 Myrmidons x2\
 Fighters x6\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau (Bandit, Boss)
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau, Bandit (Boss)
 
 **Reinforcements**\
 None
@@ -367,7 +380,7 @@ _Clear 'Rescue'_
 **Game Over**: Ike dies
 
 **Extra EXP**\
-Clear the chapter in 6 turns or less: 200 EXP (-10 EXP for each extra turn)
+Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 
 **Max Units**: 4
 
@@ -397,7 +410,7 @@ Myrmidons x3\
 Fighters x2\
 Archer x1\
 Bandits x8\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti (Bandit, Boss)
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti, Bandit (Boss)
 
 **Reinforcements**\
 None
@@ -441,7 +454,7 @@ _Clear 'Pirates Aground'_
 **Game Over**: Ike dies
 
 **Extra EXP**\
-Clear the chapter in 4 turns or less: 300 EXP (-10 EXP for each extra turn)
+Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
 **Max Units**: 6
 
@@ -470,7 +483,7 @@ Soldiers x13\
 Myrmidons x2\
 Fighter x1\
 Archers x5\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Maijin (Knight, Boss)
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Maijin Knight (Boss)
 
 **Reinforcements**\
 None
@@ -551,7 +564,7 @@ Fighters x2\
 Archers x3\
 Sword Knights x2\
 Lance Knights x2\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova, Knight (Boss)
 
 **Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) On turn 4 and 5 - 3x Soldiers to the south, x1 Soldier and x1 Archer to the west
@@ -608,13 +621,49 @@ _Clear 'Flight!'_
 
 ![Map 6](https://github.com/user-attachments/assets/d6febe00-33ab-43a6-890b-5f616fd8b51c)
 
+**Objective**: Escape\
+**Game Over**: Ike dies
+
+**Extra EXP**\
+Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
+Player units escape through the escape point: 10 BEXP per unit
+
+**Max Units**: 6
+
+**Allies**\
+Ike (Obligatory)\
+Titania (Obligatory)\
+Boyd (Obligatory)\
+Oscar (Obligatory)\
+Rhys (Obligatory)\
+Soren (Obligatory)
+
 ***
 
 ### Items
 
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Emil, Boss) - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Lance Knight) - ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
+
 ***
 
 ### Enemies
+
+**Units**\
+Soldiers x5\
+Myrmidons x3\
+Archers x3\
+Knights x2\
+Axe Knights x2\
+Mage x1\
+Priest x1\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Emil, Knight (Boss)
+
+**Reinforcements**\
+None
+
+**Bosses**
 
 ***
 
