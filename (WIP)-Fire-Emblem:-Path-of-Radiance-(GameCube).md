@@ -18,9 +18,136 @@
 [Sprite Resources](https://www.spriters-resource.com/), for the different sprites of weapons, items, icons, and more.\
 [Fire Emblem Wiki](https://fireemblemwiki.org/), for various informations about the maps, and the portraits of the characters.
 
-# Prologue: Mercenaries
+# Roadmap
 
-## Map
+## Beat the Game
+
+## Missables
+
+* [Dakova the Slain](https://retroachievements.org/achievement/394775)
+* [A Hard March Towards the South](https://retroachievements.org/achievement/394777)
+* [Heya, Boss!](https://retroachievements.org/achievement/394822)
+* [Hero Training](https://retroachievements.org/achievement/394825)
+* [Merchant Mercenary](https://retroachievements.org/achievement/394826)
+* [On Wings](https://retroachievements.org/achievement/394828)
+* [Solid Ike](https://retroachievements.org/achievement/394830)
+* [A Classic Profession](https://retroachievements.org/achievement/394831)
+* [United We Stand](https://retroachievements.org/achievement/394840)
+* [Stowaway](https://retroachievements.org/achievement/394891)
+* [Laguz Hunter](https://retroachievements.org/achievement/394892)
+* [The True Lord of Begnion](https://retroachievements.org/achievement/394895)
+* [Shiny!](https://retroachievements.org/achievement/394898)
+* [Halfway through a Hard Journey](https://retroachievements.org/achievement/394899)
+* [Pushed by the Storm](https://retroachievements.org/achievement/394894)
+* [Stupid Brother](https://retroachievements.org/achievement/394902)
+* [Freedom and Peace](https://retroachievements.org/achievement/394905)
+* [Is That an OSRS Reference?](https://retroachievements.org/achievement/394906)
+* [Hidden Swordsmaster](https://retroachievements.org/achievement/394907)
+* [Polite and Well Mannered!](https://retroachievements.org/achievement/394909)
+* [Bullseye!](https://retroachievements.org/achievement/394914)
+* [Birds of a Feather Flock Together](https://retroachievements.org/achievement/394913)
+* [Pacifist Route](https://retroachievements.org/achievement/394916)
+* [Challenger Route](https://retroachievements.org/achievement/394917)
+* [Dialogue Route](https://retroachievements.org/achievement/394918)
+* [What Side Are You On?](https://retroachievements.org/achievement/406780)
+* [The First Lover](https://retroachievements.org/achievement/395177)
+* [Finders Keepers](https://retroachievements.org/achievement/395179)
+* [Arrival](https://retroachievements.org/achievement/395181)
+* [Honorable General](https://retroachievements.org/achievement/395180)
+* [Pacifist](https://retroachievements.org/achievement/395183)
+* [Peter's Pence](https://retroachievements.org/achievement/395184)
+* [Taking a Nap](https://retroachievements.org/achievement/395186)
+* [Early Exit](https://retroachievements.org/achievement/395188)
+* [Bad Omen](https://retroachievements.org/achievement/399731)
+* [Growth](https://retroachievements.org/achievement/399732)
+* [Child of Gawain](https://retroachievements.org/achievement/399734)
+* [Last Call](https://retroachievements.org/achievement/399733)
+* [An End to the Terror](https://retroachievements.org/achievement/399737)
+* [Shining Light](https://retroachievements.org/achievement/400729)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460357.png">
+
+<big><pre>
+[Hero Training (10)](https://retroachievements.org/achievement/394825)
+_Clear 'Despair and Hope' using only Ike_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460425.png">
+
+<big><pre>
+[Solid Ike (10)](https://retroachievements.org/achievement/394830)
+_Clear 'Prisoner Release' without alarming the guards_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460508.png">
+
+<big><pre>
+[Freedom and Peace (10)](https://retroachievements.org/achievement/394905)
+_Clear 'The Feral Frontier' while not killing any Laguz_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460515.png">
+
+<big><pre>
+[Challenger Route (25)](https://retroachievements.org/achievement/394917)
+_Clear 'Entrusted' after defeating Naesala and having no Ravens die during the chapter_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460567.png">
+
+<big><pre>
+[What Side Are You On? (10)](https://retroachievements.org/achievement/406780)
+_During 'Defending Talrega', witness the special conversation without skipping it between Shiharam and Jill without her leaving the army on hard difficulty_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460403.png">
+
+<big><pre>
+[Early Exit (5)](https://retroachievements.org/achievement/395188)
+_Have the Black Knight leave early during 'Battle Reunion', then clear the chapter_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460544.png">
+
+<big><pre>
+[Shining Light (10)](https://retroachievements.org/achievement/400729)
+_Steal the Rexaura during 'Repatriation'_
+</pre></big>
+
+## Trial Maps
+
+* [Upwards! (10)](https://retroachievements.org/achievement/400731)
+* [Stranded (10)](https://retroachievements.org/achievement/400732)
+* [Hostage (10)](https://retroachievements.org/achievement/400733)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460415.png">
+
+<big><pre>
+[Upwards! (10)](https://retroachievements.org/achievement/400731)
+_Clear the Trial Map 'Hillside Battle'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460469.png">
+
+<big><pre>
+[Stranded (10)](https://retroachievements.org/achievement/400732)
+_Clear the Trial Map 'Lonely Isle'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460507.png">
+
+<big><pre>
+[Hostage (10)](https://retroachievements.org/achievement/400733)
+_Clear the Trial Map 'Strange Turn'_
+</pre></big>
+
+# Walktrough
+
+## Prologue: Mercenaries
+
+### Map
 
 ![Prologue](https://github.com/user-attachments/assets/c0e335c4-bd17-4341-a5c4-294763d65677)
 
@@ -35,11 +162,15 @@ None
 **Allies**\
 Ike (Obligatory)
 
-## Items
+***
+
+### Items
 
 After defeating Boyd - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary (given by Mist)
 
-## Enemies
+***
+
+### Enemies
 
 **Units**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Boyd (Fighter)
@@ -65,7 +196,9 @@ After defeating Boyd - ![Vulnerary](https://github.com/user-attachments/assets/3
 | **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/ee3f4577-8d62-4097-9c8d-e19329ff42cc) Sword A | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe S | | | | | | |
 | **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline | | | | | | | |
 
-## Guide
+***
+
+### Strategy
 
 We'll start the game with the introductory chapter and in control of our main lord, Ike. He's a well balanced unit that can be very strong with the right amount of help, with BEXP and stat boosters like Speedwing, Secret Book, or Seraph Robe. It's important that he becomes strong for the achievements [Child of Gawain](https://retroachievements.org/achievement/399734) and [An End to the Terror](https://retroachievements.org/achievement/399737). More will be explained in their corresponding chapters. More information about this achievements on their respective chapters, Chapter 27: Moment of Fate, and Final Chapter: Repatriation.
 
@@ -84,9 +217,9 @@ _Have Mist scold you for not handling your sword properly_
 
 Simply open your inventory during your turn, select the Trainer and discard it. A cutscene will play, were Mist scolds you and gives back your sword. You'll get the achievement, and you'll also be an idiot.
 
-# Chapter 1: The Battle Begins
+## Chapter 1: The Battle Begins
 
-## Map
+### Map
 
 ![Map 1](https://github.com/user-attachments/assets/f6e809a4-8103-4a35-8ec2-442f6673fadd)
 
@@ -104,7 +237,9 @@ Titania (Obligatory)\
 Boyd (Obligatory)\
 Oscar (Obligatory)
 
-## Items
+***
+
+### Items
 
 **Items**\
 Beginning of chapter - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword x4 (Ike will start with these if you skip the tutorial in this chapter, otherwise just 1)\
@@ -113,7 +248,9 @@ Beginning of chapter - ![Iron Sword](https://github.com/user-attachments/assets/
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Boss, Zawana) - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe
 
-## Enemies
+***
+
+### Enemies
 
 **Units**\
 Fighters x4\
@@ -134,7 +271,9 @@ None
 | **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D | | | | | | | |
 | **Skills** | | | | | | | | |
 
-## Guide
+***
+
+### Strategy
 
 In this chapter, we'll take control of Titania, Boyd and Oscar. Titania is a pre-promoted unit that can kill any unit easily in the first chapters, and will continue to be relevant in later chapters due to her good stats and growth rates. However, you should not use her too much in the initial chapters, or the EXP you'll get will be wasted, since she needs an higher amount to even get 10. Boyd and Oscar are two units that are really good later on, especially Oscar, since he's a Knight with good Speed. Boyd can be very scary if he gets good level ups, especially for speed and skill. If you want to build either of them, make sure they get enough EXP.
 
@@ -149,9 +288,9 @@ The boss can be easily defeated by Titania, but consider sending Ike instead, so
 _Clear 'The Battle Begins'_
 </pre></big>
 
-# Chapter 2: Rescue
+## Chapter 2: Rescue
 
-## Map
+### Map
 
 ![Map 2](https://github.com/user-attachments/assets/0d1cc5e5-2555-4c04-8072-793772829867)
 
@@ -170,13 +309,17 @@ Oscar (Obligatory)\
 Rhys (Obligatory)\
 Titania (Reinforcement, turn 3)
 
-## Items
+***
+
+### Items
 
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Ikanau, Boss) - ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Steel Axe](https://github.com/user-attachments/assets/8961d63c-f098-4b89-8402-a254f6652d1c) Steel Axe
 
-## Enemies
+***
+
+### Enemies
 
 **Units**\
 Bandits x5\
@@ -197,7 +340,9 @@ None
 | **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D | | | | | | | |
 | **Skills** | | | | | | | | |
 
-## Guide
+***
+
+### Strategy
 
 You'll get your very first Priest, Rhys, whose job is to recover other units' HP. Priestes can class change into a Bishop and have the capability of using Light Tomes to hit the enemies, but it's not a thing that'll make him remarkable. Honestly, being able to use staff is the most important thing here. Another important thing to note is that Priestes can only gain EXP by using staves, and the amount will depend on the staves themselves (for example, Heal will give 10 EXP for each use, no matter how much you heal).
 
@@ -212,9 +357,9 @@ Titania will appear on turn 3 to the south of the map, near where you should be.
 _Clear 'Rescue'_
 </pre></big>
 
-# Chapter 3: Pirates Aground
+## Chapter 3: Pirates Aground
 
-## Map
+### Map
 
 ![Map 3](https://github.com/user-attachments/assets/c93d86dc-78b4-4f49-b546-37f53e2be0e2)
 
@@ -233,7 +378,9 @@ Shinon (Obligatory)\
 Gatrie (Obligatory)\
 ![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia (appears when crossing the green line on the map above)
 
-## Items
+***
+
+### Items
 
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Havetti, Boss) - ![Thief Band](https://github.com/user-attachments/assets/3881d7f7-c228-4846-93d5-a16dd267a903) Thief's Band (Available only if you've beaten the game once)\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Bandit) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
@@ -241,7 +388,9 @@ Gatrie (Obligatory)\
 ![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
 ![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (House) - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
 
-## Enemies
+***
+
+### Enemies
 
 **Units**\
 Myrmidons x3\
@@ -263,11 +412,13 @@ None
 | **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D | | | | | | | |
 | **Skills** | | | | | | | | |
 
-## Guide
+***
+
+### Strategy
 
 You'll be introduced to Gatrie and Shinon. Gatrie can be good at defending against the advances of the enemy, though he does have movement issues. Shinon is a promoted unit that doesn't have good stats, so he would need work to get better. Plus, he and Gatrie will be missing for some chapters, Shinon especially missing for many more, making it very difficult to make him good.
 
-If you go past the green line on the map above, or rather past the house on the right, Marcia will appear, near some enemy units. If you want to recruit her in a later chapter, you need to make sure that Ike talks with her, so that she retreats from the map and survives. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shinon and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
+If you go past the green line on the map above, or rather past the house on the right, Marcia will appear, near some enemy units. If you want to recruit her in a later chapter and earn the corresponding achievement, [On Wings](https://retroachievements.org/achievement/394828), you need to make sure that Ike talks with her in this chapter, so that she retreats from the map and survives. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shinon and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
 
 For the rest of the map, simply defeat all the enemies to get the exp to your units, and then defeat the boss, with either Ike or Titania. The boss this time has and Hand Axe, letting him attack from a distance of 2 spaces. Just be aware of that if Ike needs to heal.
 
@@ -280,7 +431,9 @@ Defeating the boss will end the chapter and get you the achievement [Sea Scum](h
 _Clear 'Pirates Aground'_
 </pre></big>
 
-# Chapter 4: Roadside Battle
+## Chapter 4: Roadside Battle
+
+### Map
 
 ![Map 4](https://github.com/user-attachments/assets/472e6343-3a1e-4c92-8c5c-3ab4975bbfc1)
 
@@ -300,13 +453,17 @@ Shinon (Obligatory)\
 Gatrie (Obligatory)\
 Soren (Obligatory)
 
-## Items
+***
+
+### Items
 
 Beginning of Chapter - ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword (Exclusive to Ike)\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Maijin, Boss) - ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
-## Enemies
+***
+
+### Enemies
 
 **Units**\
 Soldiers x13\
@@ -328,7 +485,9 @@ None
 | **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) Spear C | | | | | | | |
 | **Skills** | | | | | | | | |
 
-## Guide
+***
+
+### Strategy
 
 Soren will be the first mage of the game that you'll recruit. He can be really good if you give him at the last one Speedwing and some weapon levels to use higher tier tomes, and his skill, Adept, can come in cluch on certain occasions. When he changes class, you can also make him use staves, which can make him very useful when necessary. Not only this, but with enough MAG stat and Staff Level he can also used for a late game achievement, [Shining Light](https://retroachievements.org/achievement/400729). More information about this on Final Chapter: Repatriation.
 
@@ -347,9 +506,9 @@ Defeating the boss will finish the chapter and give you the achievement [The War
 _Clear 'Roadside Battle'_
 </pre></big>
 
-# Chapter 5: Flight!
+## Chapter 5: Flight!
 
-## Map
+### Map
 
 ![Map 5](https://github.com/user-attachments/assets/e6c1ca23-fcda-403a-beeb-e78f8acec064)
 
@@ -371,7 +530,9 @@ Shinon (Obligatory)\
 Gatrie (Obligatory)\
 Soren (Obligatory)
 
-## Items
+***
+
+### Items
 
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Torch](https://github.com/user-attachments/assets/321ceb96-9d9f-4c96-82df-b96fb9ea6872) Torch\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hammer](https://github.com/user-attachments/assets/c7cbd707-7fa6-42e3-98fb-14cdb0500758) Hammer\
@@ -379,7 +540,9 @@ Soren (Obligatory)
 ![D - White](https://github.com/user-attachments/assets/7a50cb23-9621-4ccf-8426-80217e9f466a) (Myrmidon) - ![Iron Blade](https://github.com/user-attachments/assets/958bb1fe-9675-4ac8-8ecc-76bb23c742cc) Iron Blade\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Dakova, Boss) - ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon
 
-## Enemies
+***
+
+### Enemies
 
 **Units**\
 Soldiers x7\
@@ -403,13 +566,19 @@ Lance Knights x2\
 | **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) Spear C | | | | | | | |
 | **Skills** | | | | | | | | |
 
-## Guide
+***
 
-Because we are playing on hard difficulty, this map will have fog of war, meaning parts of the maps will be obscured to you, and enemies will be hidden. If you move a unit to where one of the hidden enemies are located, the unit will stop in front of them and end immediately their move. Units will let you see a bit of the map for a certain distance, with Thiefs giving you a wider vision of the map. Bear in mind that enemy units will still move inside the fog of war, so be careful who you're moving. Move units that can safely move forward (Knights for example), or make sure that nobody can possibly slip in front of you and go towards your weaker units on the back.
+### Strategy
 
-The objective of the map is to not let any enemy unit move towards the location for 6 turns. Almost all of the enemy units will move towards this location, so you need to defend each point where they can come from. You can do this in many ways, but it is suggested to make Ike defend the road to the west, since the one south has many soldiers with lances that can hurt him badly, and to the left there are two Fighters that need to be taken care of. Speaking of Fighters, one of them has an Hammer, which can hurt Gatrie very badly too, so maybe have Gatrie defend the south road instead, or just be careful about him. Titania should be used to make sure you complete this chapter, so have her defend south, where there are the most enemies. You should also take note that there are Archers in here, and they can surprise you by hitting either Soren or Rhys, so be wary about their positioning. Lastly, make use of the Healhedges to the left, to take less damage from the enemies.
+Because we are playing on hard difficulty, this map will have fog of war, meaning parts of the maps will be obscured to you, and enemies will be hidden. If you move a unit to where one of the hidden enemies are located, the unit will stop in front of them and end immediately their move. Units will let you see a bit of the map for a certain distance, with Thiefs giving you a wider vision of the map. Bear in mind that enemy units will still move inside the fog of war, so be careful who you're moving. Move units that can safely move forward (Knights for example), and don't put your most fragile units in danger.
 
-The boss of this chapter, Dakova, is nothing in particular, but one is about killing him, [Dakova the Slain](https://retroachievements.org/achievement/394775).
+The objective of the map is to not let any enemy unit move towards the location for 6 turns. Almost all of the enemy units will move towards this location to try to capute it. You don't need to kill all of the enemies to finish the chapter, which typically in this type of map has many of them rushing in, with also reinforcements at different intervals. You need to just make sure nobody caputers the green point on the map under the allocated amount of turns.
+
+An effective strategy is to make Ike defend the road to the west, since the one south has many soldiers with lances that can hurt him badly, and he can use the Healhedges for more survival. Despite Boyd being a Fighter, you probably would want him to the left, since he doesn't really have a high defense to take one many units. One of the enemy Fighters to the west has an Hammer, a weapon that is effective against Knights like Gatrie, so have him defend the south road instead to be safe. Oscar and Titania can be put to defend the south road, especially if you have the Javelin and Hand Axe from previous chapters to take care of the Archers. Meanwhile Shinon and Soren can either be used to kill low HP enemies or to weaken them enough to be killed by your other units, plus Shinon can technically be used to block the enemies, since he does have higher stats for this map.
+
+You should also take note that there are Archers, Spear Knights and Sword Knights here, and they can surprise you if you're not careful with your positioning and potentially kill Soren or Rhys. Always make sure to block the roads with your most resistant units, and that there is no risk of enemy Archers bein nerby.
+
+The boss of this chapter, Dakova, is nothing in particular, and not even required to kill him to complete the chapter. But one achievement requires to kill him and finish the chapter, [Dakova the Slain](https://retroachievements.org/achievement/394775).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460350.png">
 
@@ -418,7 +587,13 @@ The boss of this chapter, Dakova, is nothing in particular, but one is about kil
 _Clear 'Flight!' after killing Dakova_
 </pre></big>
 
-Leaving alone the fact that he is a Knight with 9 defense, the most difficult part is more to be able to approach him, rather than killing him. The south road has many enemies, plus most of the reinforcements will come through here. The only ones that can push through are Oscar, Gatrie, and of course Titania. Have all of them diminish their numbers a bit at the gate, then you can even send Titania out right away, as she most likely will be fine, even better if she has and Hand Axe to take care of the Archers. Only thing scary is the Myrmidons besides the boss, but just have her equipped with a Steel Lance (borrowed by Gatrie) and she will do fine. If you think she might be in danger, you can use Vulneraries or even the Elixir that you got in Chapter 3: Pirates Aground. Either way, she should be able to kill Dakota, and when you've reached the end of turn 6 (or even if you killed all of the enemies on the map), you'll get the achievement. Of course, you'll also get the achievement [Into the Mist](https://retroachievements.org/achievement/394774).
+The most difficult part is more to be able to approach him, rather than killing him. For killing him, you could try to kill the Fighter on the left with the Hammer, then give it to Titania and make her kill the boss with it, although not exactly necessary, and a Steel Axe is just as fine.
+
+The boss is to the south, where there are many enemies, plus most of the reinforcements will come through here too. The only units at your disposal that can push through this many lance units with minimal risk would be Oscar, Gatrie, and of course Titania. Even then, they might need to use some Vulneraries to survive, Titania too. Boyd, despite being an axe unit, is not really that resistant to put him against many enemies at once, and Ike is a sword unit, meaning he'll always be on a disadvantage and possibly die to a Soldier.
+
+First and foremost, kill all the enemies right outside the gate. When their numbers are low enough, you can send Titania outside with an Hand Axe or Javelin, so that she can take care of the Archers that are around the area while also taking care of some Soldiers. Only thing to worry about would be the Sword Knight and the two Myrmidons besides the boss, so make sure to take from Gatrie the Steel Lance and give it to Titania, so that she won't be at a disadvantage. If you're worried that she can die, you can also give her an Elixir that you should've gotten in Chapter 3: Pirates Aground.
+
+After Titania has killed the boss, send her back to the entrance of the base, and you should get the achievement at the end of turn 6 (or if you somehow kill all of the enemies on the map). Of course, you'll also get the achievement for finishing the chapter, [Into the Mist](https://retroachievements.org/achievement/394774).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460349.png">
 
@@ -427,7 +602,23 @@ Leaving alone the fact that he is a Knight with 9 defense, the most difficult pa
 _Clear 'Flight!'_
 </pre></big>
 
-# Chapter 6: A Brief Diversion
+## Chapter 6: A Brief Diversion
+
+### Map
+
+![Map 6](https://github.com/user-attachments/assets/d6febe00-33ab-43a6-890b-5f616fd8b51c)
+
+***
+
+### Items
+
+***
+
+### Enemies
+
+***
+
+### Strategy
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460351.png">
 
