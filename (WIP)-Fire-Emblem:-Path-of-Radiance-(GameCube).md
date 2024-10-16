@@ -706,7 +706,70 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 
 ## Chapter 7: Shades of Evil
 
-![Map 7](https://github.com/user-attachments/assets/d369e368-e85d-4782-a43e-484c2324585b)
+### Map
+
+![Map 7](https://github.com/user-attachments/assets/17790929-dc4c-4fcc-a5f5-34a151a5caf7)
+
+**Objective**: Rout Enemy\
+**Game Over**: Ike dies
+
+**Extra EXP**\
+Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
+
+**Max Units**: 6 + 2 (Reinforcement)
+
+**Allies**\
+Ike (Obligatory)\
+Titania (Obligatory)\
+Boyd (Obligatory)\
+Oscar (Obligatory)\
+Rhys (Obligatory)\
+Soren (Obligatory)\
+Shinon (Reinforcement, when surpassing the orange line on the map)\
+Gatrie (Reinforcement, when surpassing the orange line on the map)
+
+***
+
+### Items
+
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Baulmer, Boss) - ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band (Available only if you've beaten the game once)\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
+![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) (Mage) - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire\
+![1-White](https://github.com/user-attachments/assets/0bf2eb4f-615d-4354-b217-f0d46e5dce3f) (Chest) - ![Armorslayer](https://github.com/user-attachments/assets/5539c3a3-5146-4bef-b147-deb7a137d76d) Armorslayer\
+![2-White](https://github.com/user-attachments/assets/57635474-afaa-4643-9f24-4c1a0c5bc8d7) (Chest) - ![Ward](https://github.com/user-attachments/assets/d1295674-dff3-4663-ad08-12211e2241f3) Ward\
+![3-White](https://github.com/user-attachments/assets/86de8e7a-abad-41eb-aa25-8dbb9a903a89) (Chest) - ![Miracle (Scroll)](https://github.com/user-attachments/assets/cfad76e5-b234-4073-9e52-a65434fd1496) Miracle
+
+***
+
+### Enemies
+
+**Units**\
+Soldiers x11\
+Knights x5\
+Fighter x2\
+Archer x3
+
+**Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/df5e164f-eedc-4da5-932a-fe550364a55b) Turn 2: Thief, on the lower-left side of the map.\
+![Reinforcement - Orange](https://github.com/user-attachments/assets/7ef8d136-7a2a-49f3-b93d-74bdae0d0829) When moving towards the top part of the map, designated by the orange line:
+* 1 Soldier and 1 Mage, both to the south and to the lower-left side of the map.
+* 2 Knights to the left side of the map.
+* ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer (Sage, Boss), 2 Myrmidons, 1 Knight, 1 Priest on the top part of the map.
+
+**Bosses**
+
+| ![Small_portrait_balmer_fe09](https://github.com/user-attachments/assets/ff2e876a-e9cb-4e28-bb27-6ce6df487281) Baulmer | Lv 1 Sage | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 9 | Build 9 | | | |
+|---|---|---|---|---|---|---|---|---|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+| **Hard Difficulty** | 27 | 1 | 8 | 10 | 11 | 5 | 6 | 14 |
+| **Equipment** | ![Elfire Tome](https://github.com/user-attachments/assets/3ac5eff0-b816-46dc-a7fa-13f394fa41f3) Elfire | ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band | | | | | | |
+| **Weapon Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/2b44c4c0-6eaf-4771-8c92-b5be895058a3) Fire C | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ecbbe1b3-3b46-49a9-a723-621184deea36) Thunder D | ![Wind (Weapon)](https://github.com/user-attachments/assets/6c1169e8-abd8-4f71-b121-3d00159bb57d) Wind D | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) Staff E | | | | |
+| **Skills** | | | | | | | | |
+
+***
+
+### Strategy
 
 ## Chapter 8: Despair and Hope
 
