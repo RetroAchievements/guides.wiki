@@ -174,10 +174,10 @@ _Clear the Trial Map 'Strange Turn'_
 **Extra EXP**\
 None
 
-**Max Units**: 1
+**Max Units**: 1 (Ike, Obligatory)
 
 **Allies**\
-Ike (Obligatory)
+None
 
 ***
 
@@ -195,7 +195,7 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 **Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) After defeating Boyd - ![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil (Hero, boss) appears to the west
 
-**Bosses**
+**Boss**
 
 |  ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/3d667abb-cea3-4fb5-8a47-6ea52ba577b7) Boyd | Lv 2 Fighter | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 10 | Build 10 | | | |
 |---|---|---|---|---|---|---|---|---|
@@ -246,13 +246,10 @@ Simply open your inventory during your turn, select the Trainer and discard it. 
 **Extra EXP**\
 Clear the chapter in 3 turns or less: 200 BEXP (-10 EXP penalty for each extra turn taken)
 
-**Max Units**: 4
+**Max Units**: 4 (Ike, Titania, Boyd, Oscar, Obligatory)
 
 **Allies**\
-Ike (Obligatory)\
-Titania (Obligatory)\
-Boyd (Obligatory)\
-Oscar (Obligatory)
+None
 
 ***
 
@@ -278,7 +275,7 @@ Bandits x3\
 **Reinforcements**\
 None
 
-**Bosses**
+**Boss**
 
 | ![Small_portrait_zawana_fe09](https://github.com/user-attachments/assets/46d79189-ccdb-4814-a60a-76f5ff8a7284) Zawana | Lv 5 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 11 | Build 10 | | | |
 |---|---|---|---|---|---|---|---|---|
@@ -315,14 +312,10 @@ _Clear 'The Battle Begins'_
 **Extra EXP**\
 Clear the chapter in 5 turns or less: B200 EXP (-10 penalty for each extra turn)
 
-**Max Units**: 4 + 1 (Turn 3)
+**Max Units**: 4 (Ike, Boyd, Oscar, Rhys, Obligatory) + 1 (Titania, Reinforcement)
 
 **Allies**\
-Ike (Obligatory)\
-Boyd (Obligatory)\
-Oscar (Obligatory)\
-Rhys (Obligatory)\
-Titania (Reinforcement, turn 3, near starting point of player units)
+None
 
 ***
 
@@ -382,13 +375,9 @@ _Clear 'Rescue'_
 **Extra EXP**\
 Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 
-**Max Units**: 4
+**Max Units**: 4 (Ike, Titania, Shinon, Gatrie, Obligatory)
 
 **Allies**\
-Ike (Obligatory)\
-Titania (Obligatory)\
-Shinon (Obligatory)\
-Gatrie (Obligatory)\
 ![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia (appears when crossing the green line on the map above)
 
 ***
@@ -454,15 +443,10 @@ _Clear 'Pirates Aground'_
 **Extra EXP**\
 Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
-**Max Units**: 6
+**Max Units**: 6 (Ike, Titania, Rhys, Shinon, Gatrie, Soren, Obligatory)
 
 **Allies**\
-Ike (Obligatory)\
-Titania (Obligatory)\
-Rhys (Obligatory)\
-Shinon (Obligatory)\
-Gatrie (Obligatory)\
-Soren (Obligatory)
+None
 
 ***
 
@@ -486,7 +470,7 @@ Archers x5\
 **Reinforcements**\
 None
 
-**Bosses**
+**Boss**
 
 | ![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7) Maijin | Lv 10 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 5 | WT 16 | Build 12 | | | |
 |----|---|---|---|---|---|---|---|---|
@@ -527,17 +511,10 @@ _Clear 'Roadside Battle'_
 **Extra EXP**\
 None
 
-**Max Units**: 8
+**Max Units**: 8 (Ike, Titania, Boyd, Oscar, Rhys, Shinon, Gatrie, Soren, Obligatory)
 
 **Allies**\
-Ike (Obligatory)\
-Titania (Obligatory)\
-Boyd (Obligatory)\
-Oscar (Obligatory)\
-Rhys (Obligatory)\
-Shinon (Obligatory)\
-Gatrie (Obligatory)\
-Soren (Obligatory)
+None
 
 ***
 
@@ -567,7 +544,7 @@ Lance Knights x2\
 \- 3x Soldiers to the south\
 \- 1x Soldier and 1x Archer to the west
 
-**Bosses**
+**Boss**
 
 | ![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) Dakova | Lv 13 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 7 | WT 12  | Build 13 | | | |
 |---|---|---|---|---|---|---|---|---|
@@ -626,15 +603,10 @@ _Clear 'Flight!'_
 Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 Player units escape through the escape point: 10 BEXP per unit
 
-**Max Units**: 6
+**Max Units**: 6 (Ike, Titania, Boyd, Oscar, Soren, Rhys, Obligatory)
 
 **Allies**\
-Ike (Obligatory)\
-Titania (Obligatory)\
-Boyd (Obligatory)\
-Oscar (Obligatory)\
-Rhys (Obligatory)\
-Soren (Obligatory)
+None
 
 ***
 
@@ -662,7 +634,7 @@ Priests x2\
 **Reinforcements**\
 None
 
-**Bosses**
+**Boss**
 
 | ![Small_portrait_emil_fe09](https://github.com/user-attachments/assets/a76769c1-51f9-489a-b883-3c4e46188ae7) Emil | Lv 2 Halberdier | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 15 | Build 11 | | | |
 |---|---|---|---|---|---|---|---|---|
@@ -714,17 +686,9 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 **Extra EXP**\
 Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
-**Max Units**: 6 + 2 (Reinforcement)
+**Max Units**: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, Reinforcement)
 
 **Allies**\
-Ike (Obligatory)\
-Titania (Obligatory)\
-Boyd (Obligatory)\
-Oscar (Obligatory)\
-Rhys (Obligatory)\
-Soren (Obligatory)\
-Shinon (Reinforcement, when surpassing the orange line on the map)\
-Gatrie (Reinforcement, when surpassing the orange line on the map)\
 ![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Mia (Appears at end of turn 1, to the right side of the map)
 
 ***
@@ -756,7 +720,7 @@ Archer x3
 \- 2 Knights to the left side of the map.\
 \- ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer (Sage, Boss), 2 Myrmidons, 1 Knight, 1 Priest on the top part of the map.
 
-**Bosses**
+**Boss**
 
 | ![Small_portrait_balmer_fe09](https://github.com/user-attachments/assets/ff2e876a-e9cb-4e28-bb27-6ce6df487281) Baulmer | Lv 1 Sage | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 9 | Build 9 | | | |
 |---|---|---|---|---|---|---|---|---|
@@ -797,6 +761,96 @@ _Clear 'Shades of Evil'_
 </pre></big>
 
 ## Chapter 8: Despair and Hope
+
+### Map
+
+![Map 8](https://github.com/user-attachments/assets/69065ae8-231a-4932-b35a-04904b8d8420)
+
+**Objective**: Defend for 8 turns\
+**Game Over**: Ike dies, Enemy seizes location
+
+**Extra EXP**\
+For each unit you don't select: 50 BEXP
+
+**Max Units**: 6
+
+**Allies**\
+None
+
+***
+
+### Items
+
+![B-Red](https://github.com/user-attachments/assets/01e499f3-424d-4ef7-846e-ba15eb358dc9) (Kamura, Boss): ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band\
+![A-White](https://github.com/user-attachments/assets/3ab9bbae-4119-4ee8-9c3f-60068f9d3559) (Archer): ![Longbow](https://github.com/user-attachments/assets/3967f55f-bcc0-499e-9701-a7de4aa826ce) Longbow\
+![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) (Priest): ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
+![C-White](https://github.com/user-attachments/assets/544ea9cd-b1ab-423d-b24e-4ad413945697) (Priest): ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
+
+***
+
+### Enemies
+
+**Units**\
+1 Fighter\
+4 Myrmidons\
+3 Archers\
+3 Soldiers\
+6 Knights\
+2 Lance Knights\
+2 Sword Knights\
+2 Axe Knights\
+2 Priests\
+![I-Red](https://github.com/user-attachments/assets/451c9a70-08bc-41b9-b195-e5ea7de45fb1) Ilyana, Mage\
+![B-Red](https://github.com/user-attachments/assets/1c055b35-abc3-4a47-b1b3-dfc3b661cb6b) Kamura, Knight (Boss)
+
+**Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/1b3e8666-0436-4dfd-9907-2b4482bf464a) Turn 5:\
+\- 2 Knights North\
+\- 2 Soldiers South-East, near the boss\
+![Reinforcement - Orange](https://github.com/user-attachments/assets/dd8e76e7-d385-44f6-8c68-e1bf17a770d0) Turn 6:\
+\- 2 Soldiers West\
+\- 1 Soldier East\
+![Reinforcement - Red](https://github.com/user-attachments/assets/eb8e67ec-faee-4255-8c77-ffcdbb69542e) Turn 7:\
+\- 1 Mage and 1 Soldier West\
+\- 2 Soldiers South-West\
+\- 2 Lance Knights South-East, near the boss\
+![Reinforcement - Purple](https://github.com/user-attachments/assets/71941385-f83a-4837-8f98-5fcc11cc5ba7) Turn 8:\
+\- 1 Soldier and 1 Myrmidon East
+
+**Boss**
+
+| ![Small_portrait_kamura_fe09](https://github.com/user-attachments/assets/14573915-9f5c-4810-944a-04685745957b) Kamura | Lv 18 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 16 | Build 12 | | | |
+|---|---|---|---|---|---|---|---|---|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+| **Hard Difficulty** | 35 | 13 | 2 | 8 | 6 | 8 | 13 | 8 |
+| **Equipment** |  ![Steel Lance](https://github.com/user-attachments/assets/538adfd3-28bd-4c85-ab77-5be90ff213d1) Steel Lance | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear | ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band |  |  |  |  |  |
+| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) Spear B |  |  |  |  |  |  |  |
+| **Skills** |  |  |  |  |  |  |  |  |
+
+***
+
+### Strategy
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460357.png">
+
+<big><pre>
+[Hero Training (10)](https://retroachievements.org/achievement/394825)
+_Clear 'Despair and Hope' using only Ike_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460421.png">
+
+<big><pre>
+[Merchant Mercenary (5)](https://retroachievements.org/achievement/394826)
+_Recruit Ilyana_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460420.png">
+
+<big><pre>
+[Backed into a Corner (5)](https://retroachievements.org/achievement/394824)
+_Clear 'Despair and Hope'_
+</pre></big>
 
 ## Chapter 9: Gallia
 
