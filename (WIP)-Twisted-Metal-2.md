@@ -29,51 +29,51 @@ This guide will be split into these sections:
  
  
 ## 3) Weapons
- - Fire
+ - **Fire**
 	- Has poor damage and homing. Better than nothing, but you should prioritize other weapons over these.
- - Homing
+ - **Homing**
 	 - Good damage and great homing capabilities. Can also knock enemies back. Definitely get these when you can.
- - Power
+ - **Power**
 	 - Great damage but no homing capabilities. Best used in conjunction with a freeze and ram. If your aim is good enough though, a freeze may not be necessary.
- - Napalm
+ - **Napalm**
 	 - Freeze + Shield + Ram + Napalm is a great damage-dealing combo
 	 - Freeze + Napalm on its own does decent damage as well
- - Remote
+ - **Remote**
 	- Detonate them on slopes and around groups of enemies to maximize damage
- - Ricochet
+ - **Ricochet**
 	- Useful for knocking enemies off cliffs and away from you in a sticky situation.
 	- Can also hit enemies not directly in your line of sight
- - Lightning
+ - **Lightning**
 	 - Has poor hit detection and barely does any damage. Would recommend avoiding this weapon.
 
 ## 4) Energy Attacks
 **NOTE:** If you input these combos too quickly, they won't work. Delay your button presses slightly to make the combos more reliable.
 
 The color of the energy bar indicates which moves you have enough energy to use. The colors are green, then yellow, then red. I will put what color each move can be used at.
--   Freeze Missile: Left, Right, Up
+-   **Freeze Missile:** Left, Right, Up
 	- Can be used at Green bar 
 	- Use this to ram opponents and rack up massive damage.
 	- You can use multiple freezes in a row to keep opponents frozen for long periods
--  Napalm: Right, Left, Up
+-  **Napalm:** Right, Left, Up
 	- Can be used at Green bar
 	- WIP
--   High Jump: Up, Up, Left
+-   **High Jump:** Up, Up, Left
 	- You can reach places you never thought possible with this move. I recommend going into challenge mode and experimenting to see where you can go using this move.
--   Energy Shield: Up, Up, Right
+-   **Energy Shield:** Up, Up, Right
 	- WIP
--   Rear Attack: Left, Right, Down
+-   **Rear Attack:** Left, Right, Down
 	- Uses no energy																			 
 	- WIP
--   Drop Mine: Right, Left, Down
+-   **Drop Mine:** Right, Left, Down
 	- Can be used at Green or Yellow bar
 	- Lay these down after using a teleporter to damage opponents (not necessary on Antarctica)
 	- Useful against opponents chasing you
 	- Use this against Mr. Slam in conjunction with a shield to most effectively escape his special
--   Invisibility Cloak: Right, Down, Left, Up
+-   **Invisibility Cloak:** Right, Down, Left, Up
 	- Useless, the AI sees right through it
--   Minion's Special: Up, Down, Up, Up, R2. You can hold R2 while pressing Up, Down, Up, Up, also. 
+-   **Minion's Special:** Up, Down, Up, Up, R2. You can hold R2 while pressing Up, Down, Up, Up, also. 
 	- Does a large amount of damage but requires all of your meter. I would only recommend using this if there are no other enemies around as it leaves you without energy for a shield or freeze.
--   Weapons for Health: Down, Up, Right, Left, Up, Up, Down, Down  
+-   **Weapons for Health:** Down, Up, Right, Left, Up, Up, Down, Down  
 	- Sacrifices all your weapons to refill health. The health gained is proportional to the amount of weapons you have.
 	- I generally find it better to just use your weapons to kill the enemy instead of using this code, but it is useful to know this code if you're low on health and all the pickups are gone.
 
@@ -83,7 +83,7 @@ The color of the energy bar indicates which moves you have enough energy to use.
 
 <img align="left" width="90" height="90"  src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.ytimg.com%2Fvi%2FDAKb_pAoTkw%2Fmaxresdefault.jpg&f=1&nofb=1&ipt=4d1ed9805fa0db226f79edaebb25ddcb02ee30be23715c08b2949612da114107&ipo=images">
 
-Spectre: 
+**Spectre:** 
 
  - The most dangerous opponent. He spams every weapon in the game
    besides remotes. His special will constantly harass you through walls
@@ -96,7 +96,7 @@ Spectre:
    
   
  
- Outlaw 2: 
+ **Outlaw 2:** 
 
  - Will spend most of the match running away from you until all other
    combatants are dead(although she may attack you occasionally). Then
@@ -111,7 +111,7 @@ Spectre:
 
 
 
-Shadow: 
+**Shadow:** 
 
  - Spams his special from his rear and front constantly. This special
    can shred your health in an instant if you get too close. Kill Shadow
@@ -123,7 +123,7 @@ Shadow:
   
   
 
-Mr. Grimm: 
+**Mr. Grimm:** 
 
  - Spams his special and freezelocks you. High priority target as if he
    freezes you once, chances are your run is over.  Freeze + Special +
@@ -134,7 +134,7 @@ Mr. Grimm:
 
  
 
-Axel: 
+**Axel:** 
 
  - Spams homing missiles and his special. Try to stay out of his line of
    sight or else his homing missiles will knock you around when you
@@ -146,7 +146,7 @@ Axel:
 
 
 
-Twister: 
+**Twister:** 
 
  - Loves to trap you in her special. You can escape the special by
    equipping a ricochet and spamming the fire button. Keep a ricochet on
@@ -157,7 +157,7 @@ Twister:
  
 
  
- Mr. Slam:
+ **Mr. Slam:**
 
   - Spams freezes so he can grab you with his special and ricochets. When you get caught in his special, use a shield to prevent damage and a mine to prevent him from grabbing you again. High priority, but less likely to end your run than other freezelockers like Grimm or Roadkill since he will stop freezing you to grab you
 
@@ -165,7 +165,7 @@ Twister:
   
   
 
-Grasshopper: 
+**Grasshopper:** 
 
  - Loves to chase you relentlessly with her special. Homing missiles are great for hitting her out of the special. Running from her and laying down a mine is also effective. Once you hit her
    out of it and do significant damage, she will rear fire freezes and
@@ -175,7 +175,7 @@ Grasshopper:
   <img align="left" width="90" height="90"  src="https://lh3.googleusercontent.com/pw/AM-JKLVHH8-txFtH769dAul5E1J_5fGi74cicTVqp6Sg6zDcEvAgpJfKWymd_jf4Rryt_y7Ak7nvpoNxudTcsQ9PRDecZdUN-LuGga-YhSBk6WUQespFWWfvm5V7IRZv0ty5axudWFJSDD9xzCByNrf4vJB9=w800"> 
   
   
-  Warthog: 
+  **Warthog:** 
 
  - Very tanky but has a low dmg special. Only dangerous if you're at low
    health as his special has good homing capabilities and travels far.
@@ -184,7 +184,7 @@ Grasshopper:
   <img align="left" width="90" height="90"  src="https://lh3.googleusercontent.com/pw/AM-JKLWqQPi6dqbJyAToIIAv86fk7p1bWJ02Ri6NYiSe4BhLwUXj76VliU_LTU9LJhlk5pRj5AfSFmEPbSYR9I7h3ia7q5uT1uU6e_gkGNLYC8JfZ1KowXVvzTZOe2eQTgUtK6zeccPfmG0werGIbRX2X1BN=w800"> 
   
 
-Thumper: 
+**Thumper:** 
 
  - His special does a massive amount of damage, but as long as you avoid
    the front of his vehicle, the special is a non-issue. He likes to
@@ -196,7 +196,7 @@ Thumper:
   <img align="left" width="90" height="90"  src="https://lh3.googleusercontent.com/pw/AL9nZEWA9RRnuvHlaj_WPILHDhIzK0AcyeMK-niL-8rmBQSMlBUHxC4kHStP5jlpn6p4yrv8QJ4GSEIZzWVfRa66xyqQOvSkgj23PIBEjk4_MUOD3MSqVpbE42ObfYFs1QcPMvb9mAXRHw4O94OiPepUlamv=w800"> 
   
   
-Hammerhead: 
+**Hammerhead:** 
 
  - Likes fire missiles, napalm, ricochets, and front + rear freezes. Nothing too
    difficult to deal with, but be careful near cliffs to not get hit by
@@ -206,7 +206,7 @@ Hammerhead:
   
   
 
-Roadkill: 
+**Roadkill:** 
 
  - Spams freezes and his special. The special will rebound towards
    himself and deal 3x damage if it hits you. Either freeze him or
@@ -234,7 +234,7 @@ A few recommendations for Sweet Tooth
  <img align="left" width="120" height="120"  src="https://i.imgur.com/cLG9l7a.png"> 
 
 
-Los Angeles
+**Los Angeles**
    - Gather remotes and turbo. Save at least one remote (preferably more)
    for Moscow
    	  - The glass windows can be broken to reveal pickups above them
@@ -242,12 +242,13 @@ Los Angeles
   
   <img align="left" width="120" height="120"  src="https://i.imgur.com/GJ6fFEv.png">  
   
-  Moscow
+  **Moscow**
 - Use a remote in the middle of the arena to destroy the ramps and reveal pickups
 - Don't be hesitant to grab the health pickups, chances are the AI will pick them up and regain health if you don't do it first.
 		 
 <img align="left" width="120" height="120" src="https://i.imgur.com/fuWuDfe.png"> 
-Paris
+
+**Paris**
 
 - Enemies like to ambush you in this level. Pay close attention to your radar.
 	 
@@ -260,30 +261,33 @@ Paris
  <img align="left" width="120" height="120" src="https://i.imgur.com/KAFGGa6.png "> 
  
  
- Amazonia
+ **Amazonia**
 - Most of the level is sloped so remotes are highly effective.
 - WIP
  
-  <img align="left" width="120" height="120" src="https://i.imgur.com/LrnbugR.png">  New York
+  <img align="left" width="120" height="120" src="https://i.imgur.com/LrnbugR.png">  **New York**
 	- The grey platform with ricochets on it is a great place to camp and wait for enemies. You can use the ricochets to knock enemies off the roofs and get an instakill. The timing on this is tricky, so I recommend going into challenge mode and practicing it.
- <img align="left" width="120" height="120" src="https://i.imgur.com/w1V3Wjk.png"> Antarctica
-	- Make sure you have at least 4 ricochets 
+ <img align="left" width="120" height="120" src="https://i.imgur.com/w1V3Wjk.png">
+  
+  **Antarctica**
+  
+  - Make sure you have at least 4 ricochets 
   - Go into the teleporter and wait for enemies to follow you. Use the ricochets to knock the enemies off the stage
 - If you have less than six ricochets, destroy the red tower to get an additional two.
 - If you hear enemies crashing into each other, then you will have to go back into the teleporter and fight them so they get unstuck. You can either continue fighting them or use the teleporter again.
 - If you're low on turbo, pick some up in the ditch. It is essential for Holland.
 	  <img align="left" width="120" height="120" src="https://i.imgur.com/TrPcPZf.png"> 
 	 
-	 Holland
-	- WIP
-	- Also
+**Holland**
+- WIP
+- Also
 	
 
 
 
 <img align="left" width="120" height="120" src="https://i.imgur.com/dgtZFds.png "> 
  
- Hong Kong
+ **Hong Kong**
 - The subways have a lot of turbo and a health pickup. As long as Spectre is dead, it is a great place to refill supplies and get your bearings (the AI will chase you in here eventually, so don't linger for too long)
   - KILL SPECTRE ASAP. He will make it impossible to navigate the subways if you don't.
   - The AI loves to team up on you in this level. Keep an eye on your radar for any enemy ambushes.
