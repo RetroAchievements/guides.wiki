@@ -27,6 +27,8 @@
 
 ## Missables
 
+<details>
+<summary>Missables (40)</summary>
 * [Dakova the Slain](https://retroachievements.org/achievement/394775)
 * [A Hard March Towards the South](https://retroachievements.org/achievement/394777)
 * [Heya, Boss!](https://retroachievements.org/achievement/394822)
@@ -77,6 +79,8 @@ _Requires Ike to have high enough stats to defeat the Black Knight, and to have 
 * [An End to the Terror](https://retroachievements.org/achievement/399737)
 * [Shining Light](https://retroachievements.org/achievement/400729)\
 _Requires a staff user with high MAG stat to have a good chance to land silence._
+</details>
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460357.png">
 
@@ -213,11 +217,11 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 
 ### Strategy
 
-We'll start the game with the introductory chapter and in control of our main lord, Ike. He's a well balanced unit that can be very strong with the right amount of help, with BEXP and stat boosters like Speedwing, Secret Book, or Seraph Robe. It's important that he becomes strong for the achievements [Child of Gawain](https://retroachievements.org/achievement/399734) and [An End to the Terror](https://retroachievements.org/achievement/399737). More will be explained in their corresponding chapters. More information about this achievements on their respective chapters, Chapter 27: Moment of Fate, and Final Chapter: Repatriation.
-
-For this chapter, simply attack Boyd. Then you should defeat him during enemy turn.
+We'll start the game with the introductory chapter and in control of our main lord, Ike. For this chapter, simply attack Boyd. Then you should defeat him during enemy turn.
 
 Greil will appear after you've defeated Boyd. Get close to him and heal with the vulnerary given to you by Mist, or you'll be defeated. After the first turn, check your HP and how much damage Greil does, and either attack or do nothing if you're at risk of being defeated during enemy turn. Next turn, attack him and you should be done with this chapter.
+
+As a forewarning, Ike will always be Obligatory in all the chapters of the game, since he is the Lord of the game. It is especially important that he becomes strong to get two achievements in particular, [Child of Gawain](https://retroachievements.org/achievement/399734) and [An End to the Terror](https://retroachievements.org/achievement/399737). More information about these achievements on their respective chapters, Chapter 27: Moment of Fate, and Final Chapter: Repatriation.
 
 There is no achievement for completing the prologue, but there is one achievement here, [Tough Love](https://retroachievements.org/achievement/400730).
 
@@ -288,8 +292,6 @@ None
 
 ### Strategy
 
-In this chapter, we'll take control of Titania, Boyd and Oscar. Titania is a pre-promoted unit that can kill any unit easily in the first chapters, and will continue to be relevant in later chapters due to her good stats and growth rates. However, you should not use her too much in the initial chapters, or the EXP you'll get will be wasted, since she needs an higher amount to even get 10. Boyd and Oscar are two units that are really good later on, especially Oscar, since he's a Knight with good Speed. Boyd can be very scary if he gets good level ups, especially for speed and skill. If you want to build either of them, make sure they get enough EXP.
-
 Top right house is impossible to save, so don't you bother trying to save it. For the top left house, especially on hard, it requires one of the Knights to reach it in time before the bandits do. Send Titania there, as she can easily kill any bandit there by herself, making it safe to grab the Seraphic Robe. This can also make sure that Titania won't steal kills to other units so they get more EXP, but do use her if you feel like you're in danger (though if you are, consider using a Vulnerary). It's best to put Oscar and Ike at the center, while Boyd stays behind to kill the Fighter that is south, and then send him to the center when possible.
 
 The boss can be easily defeated by Titania, but consider sending Ike instead, so that he gets some EXP out of it. Seize the mansion after defeating Zawana, and you've cleared your first chapter and earned [Fresh Member of the Greil Mercenaries](https://retroachievements.org/achievement/394770).
@@ -357,11 +359,9 @@ None
 
 ### Strategy
 
-You'll get your very first Priest, Rhys, whose job is to recover other units' HP. Priestes can class change into a Bishop and have the capability of using Light Tomes to hit the enemies, but it's not a thing that'll make him remarkable. Honestly, being able to use staff is the most important thing here. Another important thing to note is that Priestes can only gain EXP by using staves, and the amount will depend on the staves themselves (for example, Heal will give 10 EXP for each use, no matter how much you heal).
+Many enemy units will move towards you at the beginning, and you now have one unit that is fragile and also important for your survival (Rhys, a Priest that can heal other units). Have the other units block the movement of the enemies to keep Rhys safe, and position them in a way so that Rhys can also heal them when needed (remember that he also gains EXP only when using staves). Titania will appear on turn 3 to the south of the map, near where you should be. Remember that you're better off making the others get EXP, and use her more to block other enemies, or in case someone is in danger of dying.
 
-You have to make sure to not have Rhys, or any other healer for that regard, be in danger of enemy attack, while also using him to heal. None of the units here have ranged weapons, so you should put everyone else around Rhys, or make a wall depending on the enemies' position, so that Rhys won't be attacked and he can still heal.
-
-Titania will appear on turn 3 to the south of the map, near where you should be. But again, let everyone get EXP, and only use Titania in case of emergency (Rhys at risk of dying, for example), or to block enemies' path (you might consider unequipping her weapon, so that she can't counterattack). As you move forward, make use of the thickest in the middle of the map to gain more avoidability to per chance dodge enemies' attack. Reaching the boss, Ikanu, have Ike go against him, but make sure to drag the boss away from the thicket. On hard difficulty, the boss moves if you're near his range, so use that to move him out of there. Completing the chapter will earn you [Kidnapped!](https://retroachievements.org/achievement/394771).
+As you move forward, make use of the thickest in the middle of the map to per chance avoid enemies attacks. Reaching the boss, have Ike killing him, but make sure to drag the boss away from the thicket. On hard difficulty, the boss moves if you're near his range, so use that to move him out of there. Killing all of the enemies will finish the chapter and earn you [Kidnapped!](https://retroachievements.org/achievement/394771).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460346.png">
 
@@ -429,13 +429,11 @@ None
 
 ### Strategy
 
-You'll be introduced to Gatrie and Shinon. Gatrie can be good at defending against the advances of the enemy, though he does have movement issues. Shinon is a promoted unit that doesn't have good stats, so he would need work to get better. Plus, he and Gatrie will be missing for some chapters, Shinon especially missing for many more, making it very difficult to make him good.
+If you go past the green line on the map above, past the house on the right, Marcia will appear, near some enemy units. If you want to recruit her in a later chapter and earn the corresponding achievement, [On Wings](https://retroachievements.org/achievement/394828), you need to make sure that Ike talks with her in this chapter, so that she retreats from the map and survives. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shinon and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
 
-If you go past the green line on the map above, or rather past the house on the right, Marcia will appear, near some enemy units. If you want to recruit her in a later chapter and earn the corresponding achievement, [On Wings](https://retroachievements.org/achievement/394828), you need to make sure that Ike talks with her in this chapter, so that she retreats from the map and survives. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shinon and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
+Once you've made sure to talk with Marcia, simply defeat all of the enemies on the map to get the EXP to your units, and then defeat the boss, with either Ike or Titania. The boss this time has and Hand Axe, letting him attack from a distance of 2 spaces. Just be aware of that if Ike needs to heal.
 
-For the rest of the map, simply defeat all the enemies to get the exp to your units, and then defeat the boss, with either Ike or Titania. The boss this time has and Hand Axe, letting him attack from a distance of 2 spaces. Just be aware of that if Ike needs to heal.
-
-Defeating the boss will end the chapter and get you the achievement [Sea Scum](https://media.retroachievements.org/Badge/460347.png).
+Killing the boss will end the chapter and get you the achievement [Sea Scum](https://media.retroachievements.org/Badge/460347.png).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460347.png">
 
@@ -502,15 +500,13 @@ None
 
 ### Strategy
 
-Soren will be the first mage of the game that you'll recruit. He can be really good if you give him at the last one Speedwing and some weapon levels to use higher tier tomes, and his skill, Adept, can come in cluch on certain occasions. When he changes class, you can also make him use staves, which can make him very useful when necessary. Not only this, but with enough MAG stat and Staff Level he can also used for a late game achievement, [Shining Light](https://retroachievements.org/achievement/400729). More information about this on Final Chapter: Repatriation.
+Soren will be the first mage you'll recruit in the game. Due to his capability of gaining high MAG and the possibility of learning Staff by advancing to Sage, he can be one of the units to consider for a future achievement, [Shining Light](https://retroachievements.org/achievement/400729). More information about this on the corresponding chapter, Final Chapter: Repatriation.
 
-Because of the large number of enemies and you now having 2 units that are fragile (Rhys and Soren), you need to make sure they are out of harm's way by blocking all the enemies with your other units. Even Shinon can be used for this, since he's "technically" overleveled for them to deal serious damage. There will be archers here that can attack anyone from a distance, so be aware of that.
-
-This map has many Thickets and Healhedges that will grant you 10 Avoidance and 1 Defense if you stand on them, on top of the Healhedges also healing you by 2 HP at the start of your turn. Do try to make use of them to lower the amount of damage that they'll inflict to you. But if you feel like you're getting overwhelmed, feel free to use Titania or Shinon to lower their number or the get rid of the most annoying enemy.
+Because of the large number of enemies and you now having 2 units that are fragile (Rhys and Soren), you need to make sure they are out of harm's way by blocking all the enemies with your other units, and to also not be in range of Archers, that can attack from two spaces of distance. Even Shinon can be used for this, since he's "technically" overleveled for them to deal serious damage. Do try to make use of the Thickets or Healheadges if needed, to lower the amount of damage that the enemy units inflict on you.
 
 The boss this time around is an armored unit. They have higher defense but low resistance, which means they're vulnerable to magic. Ike can kill him by using the Regal Sword, which grants him effective damage against Knights and Armored units. You can also take him down with Titania (which is a waste), or by using Soren, though the boss has a Javelin, which can be a bit dangerous for him and his 2 defense.
 
-Defeating the boss will finish the chapter and give you the achievement [The War Begins](https://media.retroachievements.org/Badge/460348.png), but do try to kill all the enemies here with the units that you want to build up, as there is a good amount of EXP here.
+Killing the boss will finish the chapter and give you the achievement [The War Begins](https://media.retroachievements.org/Badge/460348.png), however you should try to kill all the enemies here with the units that you want to build up, as there is a good amount of EXP here.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460348.png">
 
@@ -589,11 +585,11 @@ Because we are playing on hard difficulty, this map will have fog of war, meanin
 
 The objective of the map is to not let any enemy unit move towards the location for 6 turns. Almost all of the enemy units will move towards this location to try to capute it. You don't need to kill all of the enemies to finish the chapter, which typically in this type of map has many of them rushing in, with also reinforcements at different intervals. You need to just make sure nobody caputers the green point on the map under the allocated amount of turns.
 
-An effective strategy is to make Ike defend the road to the west, since the one south has many soldiers with lances that can hurt him badly, and he can use the Healhedges for more survival. Despite Boyd being a Fighter, you probably would want him to the left, since he doesn't really have a high defense to take one many units. One of the enemy Fighters to the west has an Hammer, a weapon that is effective against Knights like Gatrie, so have him defend the south road instead to be safe. Oscar and Titania can be put to defend the south road, especially if you have the Javelin and Hand Axe from previous chapters to take care of the Archers. Meanwhile Shinon and Soren can either be used to kill low HP enemies or to weaken them enough to be killed by your other units, plus Shinon can technically be used to block the enemies, since he does have higher stats for this map.
+Have Ike defend the road to the west, since the one south has many soldiers with lances that can hurt him badly, and he can use the Healhedges for more survival. Despite Boyd being a Fighter, you probably would want him to the left, since he doesn't really have a high defense to take one many units. One of the enemy Fighters to the west has an Hammer, a weapon that is effective against Knights like Gatrie, so have him defend the south road instead to be safe. Oscar and Titania can be put to defend the south road, especially if you have the Javelin and Hand Axe from previous chapters to take care of the Archers. Meanwhile Shinon and Soren can either be used to kill low HP enemies or to weaken them enough to be killed by your other units, plus Shinon can technically be used to block the enemies, since he does have higher stats for this map.
 
 You should also take note that there are Archers, Spear Knights and Sword Knights here, and they can surprise you if you're not careful with your positioning and potentially kill Soren or Rhys. Always make sure to block the roads with your most resistant units, and that there is no risk of enemy Archers bein nerby.
 
-The boss of this chapter, Dakova, is nothing in particular, and not even required to kill him to complete the chapter. But one achievement requires to kill him and finish the chapter, [Dakova the Slain](https://retroachievements.org/achievement/394775).
+The boss of this chapter, Dakova, is not really required to be killed to complete the chapter. But one achievement requires to kill him and finish the chapter, [Dakova the Slain](https://retroachievements.org/achievement/394775).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460350.png">
 
@@ -788,8 +784,6 @@ Before the thief appears, Mia, a Myrmidon, will appear on the right side of the 
 [Heya, Boss! (2)](https://retroachievements.org/achievement/394822)
 _Recruit Mia_
 </pre></big>
-
-Mia has good SPD and SKL, but her low STR makes her not able to kill many units by herself, requiring her either an Energy Drop or a forged sword with high MT. Plus, she will be only able to use Swords even after advancing to Swordmaster, lowering her usefulness.
 
 The boss of this map, Baulmer, will appear only when you cross the orange line on the map. He won't move from where he is, but he is guarded by 2 Myrmidons, a Knights, and a Priest, on top of the 2 Knights in front and another 2 appearing to the left. However, Shinon and Gatrie will also appear on the map, outside of the room with the 2 chests. Gatrie especially will be very useful to block the entrance, while Shinon can kill the Soldier in the room, grab the key and open the chests, or go down and help the other units in killing the rest of the enemies.
 
