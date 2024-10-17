@@ -728,7 +728,8 @@ Oscar (Obligatory)\
 Rhys (Obligatory)\
 Soren (Obligatory)\
 Shinon (Reinforcement, when surpassing the orange line on the map)\
-Gatrie (Reinforcement, when surpassing the orange line on the map)
+Gatrie (Reinforcement, when surpassing the orange line on the map)\
+![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Mia (Appears at end of turn 1, to the right side of the map)
 
 ***
 
@@ -773,12 +774,26 @@ Archer x3
 
 ### Strategy
 
+This map will have many Soldiers and also a bunch of Knights on the map. They can get a bit overwhelming even for Titania, so you have to take it one step at a time to eliminate all of them. Soren will help you against the Knights, since they have low RES, so will Boyd if you give him an Hammer. Make sure to not cross the orange line drawn on the map, or even more units will appear, including Mages that can be dangerous to your units with low RES (Boyd, Ike).
+
+The first reinforcement happens after turn 1, which is a lone Thief to the lower-left side of the map. These units aren't exactly dangerous to you, but they can steal items contained in the chests on the map, to then run away from the map with the items. You need to make sure to eliminate this thief, and Oscar and Titania are the only ones with enough Movement to reach it fast, although you need to make sure that the others catch up to them as soon as possible for assistance. You can also retrieve the items they hold by killing the thief, but you can only get one stolen item on them, and if they have two or more, the other items are lost.
+
+This will be especially important in future maps that have Thieves, as some achievements will require you to open the chests before any enemy Thief does.
+
+Before the thief appears, Mia, a Myrmidon, will appear on the right side of the map as a green unit. She will try to move in the current Ike's location by herself to talk with him and auto-recruit herself. For convenience sake, put Ike near to where she will appear, so that she'll be available right away on the next turn and not have you waste an action on Ike. This can also let you move Ike towards the room near there to kill the Fighter in there and then the Soldier to get the Key and grab the chest with an Armorslayer in it. Recruiting Mia will also get you the achievement [Heya, Boss!](https://retroachievements.org/achievement/394822).
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460418.png">
 
 <big><pre>
 [Heya, Boss! (2)](https://retroachievements.org/achievement/394822)
 _Recruit Mia_
 </pre></big>
+
+Mia has good SPD and SKL, but her low STR makes her not able to kill many units by herself, requiring her either an Energy Drop or a forged sword with high MT. Plus, she will be only able to use Swords even after advancing to Swordmaster, lowering her usefulness.
+
+The boss of this map, Baulmer, will appear only when you cross the orange line on the map. He won't move from where he is, but he is guarded by 2 Myrmidons, a Knights, and a Priest, on top of the 2 Knights in front and another 2 appearing to the left. However, Shinon and Gatrie will also appear on the map, outside of the room with the 2 chests. Gatrie especially will be very useful to block the entrance, while Shinon can kill the Soldier in the room, grab the key and open the chests, or go down and help the other units in killing the rest of the enemies.
+
+After taking care of all the enemies carefully, you can go and kill the boss. Make sure that the units have enough HP to take another hit next turn, especially Ike with his low RES, and to remember to use ranged weapons anyway, like the Short Spear or the Hand Axe, or Shinon's Bows. After killing every enemy on the map, there will be some cutscenes, and then you'll earn the achievement, [Reunited](https://retroachievements.org/achievement/394821).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460353.png">
 
