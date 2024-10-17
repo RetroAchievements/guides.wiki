@@ -340,7 +340,7 @@ None
 
 **Boss**
 
-| ![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b) | Lv 7 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 14 | Build 13 | | | |
+| ![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b) Ikanau | Lv 7 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 14 | Build 13 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 31 | 8 | 0 | 3 | 6 | 1 | 4 | 0 |
