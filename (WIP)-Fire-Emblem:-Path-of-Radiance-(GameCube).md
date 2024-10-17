@@ -764,13 +764,13 @@ _Clear 'Shades of Evil'_
 
 ### Map
 
-![Map 8](https://github.com/user-attachments/assets/69065ae8-231a-4932-b35a-04904b8d8420)
+![Map 8](https://github.com/user-attachments/assets/fcb06589-f26b-4db2-9d56-8c66fbfda3a8)
 
 **Objective**: Defend for 8 turns\
 **Game Over**: Ike dies, Enemy seizes location
 
 **Extra EXP**\
-For each unit you don't select: 50 BEXP
+For each unit not selected: 50 BEXP
 
 **Max Units**: 6
 
@@ -810,7 +810,7 @@ None
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/dd8e76e7-d385-44f6-8c68-e1bf17a770d0) Turn 6:\
 \- 2 Soldiers West\
 \- 1 Soldier East\
-![Reinforcement - Red](https://github.com/user-attachments/assets/eb8e67ec-faee-4255-8c77-ffcdbb69542e) Turn 7:\
+![Reinforcement - Red](https://github.com/user-attachments/assets/3d50f2dd-5ac6-4d2e-a937-000c5d08132c) Turn 7:\
 \- 1 Mage and 1 Soldier West\
 \- 2 Soldiers South-West\
 \- 2 Lance Knights South-East, near the boss\
@@ -831,6 +831,10 @@ None
 
 ### Strategy
 
+You will have to select the units that you want to use for each map in the game. Choose which ones are best for the map, or that you want to make stronger by getting EXP. Gatrie and Shinon will leave the group (and leave behind any items on them on the convoy), so you'll have exactly the amount of units available for this map. It is not advisable to try and go for maximum Bonus EXP, as compared to just going on the map and killing the enemies yourself will yield more EXP all around.
+
+Firstly, make a save for this chapter, so that we can get one achievement out of the way first, [Hero Training](https://retroachievements.org/achievement/394825).
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460357.png">
 
 <big><pre>
@@ -838,12 +842,24 @@ None
 _Clear 'Despair and Hope' using only Ike_
 </pre></big>
 
+It may sound scary, but it actually not that much. You'd simply want Ike as high level as possible so that he survives all 8 turns. It doesn't really matter if he can't kill anyone, and you can even take off his weapons so that he doesn't waste their usage.
+
+To reliably resist for 8 turns, Ike would need to have at the least 10 or more points in DEF and SPD, which he should get at level 15 or so. If he has lower SPD, consider using a Speedwing on him, and also consider using a Seraph Robe to increase his HP to make him survive better. Naturally, do give him a multitude of Vulneraries (or the Elixir if you still have that) so he can heal himself. The defense point does heal him for 3 HP, which can be useful.
+
+As far as strategy goes, you just either skip your turn or make him use a Vulnerary everytime he is missing 10 HP. Like mentioned before, it doesn't matter if he kills anybody, and unequipping his weapon would also make sure nobody attacks him twice too, besides not using his weapons. At the end of turn 8, if Ike survies, you'll earn the achievement. After being done with this, reload the save. If you, somehow, managed to recruit Ilyana here, then you're technically done with this chapter. If you didn't, we'll have to go through it again in a "normal" way.
+
+Among the enemy units, there is Ilyana,. She is positioned to the north of the map, and will move towards Ike, but she won't attack him, even if she's an enemy unit. You need then to decrease the number of enemies to the left side as fast as possible, so that she can reach Ike, so that you can talk to her and recruit her. Put Ike and Boyd in front of the left entrance, so that they are positioned safely enough to get heals by Rhys and letting them attack all the enemies together. Boyd should also use his Hand Axe to pick up any Archers, while Ike should use his Regal Blade or Armorslayer to take care of the Knights. Once you see an opportunity to talk to Ilyana, do so, and on recruitment you'll get the achievement, [Merchant Mercenary (5)](https://retroachievements.org/achievement/394826).
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460421.png">
 
 <big><pre>
 [Merchant Mercenary (5)](https://retroachievements.org/achievement/394826)
 _Recruit Ilyana_
 </pre></big>
+
+As this is a defense chapter, you need to defend the other entrances so that enemies won't run you over. For the right side, Oscar would be best, even if he can't kill the Knights, if you put him right in front of the stairs he won't possibile be attacked by two enemies at a time (excluding the one archer with a Longbow, but it won't do that much to him). For the lower path, you can either put Boyd or Titania there. If you put Titania, you would also have a chance to possibily defeat all the Knights down there by using a Poleaxe, and even go after the Priest and the Boss with an Hammer to grab their items, although certainly risky.
+
+Make sure that everyone has Vulneraries and that Rhys is at no risk of being targeted by any Archers, and you should be able to survive
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460420.png">
 
