@@ -81,7 +81,6 @@ _Requires Ike to have high enough stats to defeat the Black Knight, and to have 
 _Requires a staff user with high MAG stat to have a good chance to land silence._
 </details>
 
-
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460357.png">
 
 <big><pre>
@@ -162,13 +161,55 @@ _Clear the Trial Map 'Strange Turn'_
 
 ## General
 
-### Stats Explanation
+### Weapons
 
-### Weapon Triangle
+### Stats
 
-### Support
+The main stats in the game are as follows:
+* **Strenght (STR)**: Determines the amount of damage dealt with physical weapons (Swords, Axes, Spears, Bows). It also determines if your speed is penalized if there is a difference between this stat and the Weight stat of the weapon used.
+* **Magic (MAG)**: Determines the amount of damage dealt with tomes (Fire, Wind, Thunder, Light, elemental weapons). It also determines the amount of healing done with staves, and the range of certain Staves.
+* **Defense (DEF)**: Determines how much damage from physical weapons is lessened.
+* **Resistance (RES)**: Determines how much damage from magical weapons is lessened.
+* **Skill (SKL)**: Determines the accuracy of the unit's attack and the probability of doing critical hits. Also determines the probability of a skill's activation.
+* **Speed (SPD)**: Determines the capability of the unit to dodge enemey's attacks, and the possibility of performing an extra attack against enemy units.
+* **Luck (LCK)**: Determines the accuracy of the unit's attacks, as well as the capability of dodging enemies's attacks. Most importantly diminishes the possibility of being hit by a critical hit by an enemy.
+* **Weight (WT)**: Determines the heaviness of the unit. If a unit has 2 points or more of WT compared to another unit, they are capable of rescuing that unit, or to shove them one space in front.
+* **Build**: Determines the Weight of a unit.
+
+### Support Bonus
 
 The support system in this game is similiar to other games, but works a bit differenly. Units can support each other simply by being deployed on the same map together, with no need to be together all the time, and they also need to have a support conversation in the base to increase said level, once they've been in enough maps together. Different characters require a different amount of partecipation in each map to get to a specific level of support,
+
+### Biorhythm Bonus
+
+The Biorhythm is a factor randomized each turn for each unit in a map that can determine wether you get a bonus or a penalty in accuracy, or if it stays neutral. There's no way to control this, and c
+
+![GFEE01_2024-10-19_14-49-05](https://github.com/user-attachments/assets/a06914f8-d24f-4f9d-9df4-dec1f3a4e07a)
+
+
+### Important Formulas
+
+There are some calculations that are important to keep in mind that can determine different outcomes during a fight:
+* **Attack (Physical/Magical)**: STR/MAG + [(Weapon's Might + Triangle Bonus) + Weapon Effectiveness] + Support Bonus
+* **Damage Dealt**: (Attack (Physical/Magical) - Enemy's DEF/RES) + x3 if Critical
+* **Damage Taken**: DEF/RES + Support Bonus + Terrain Bonus
+* **Attack Speed**: SPD - (Weapon's Weight - Unit's Strenght)
+* **Double Attack**: Player Unit's Attack Speed > = 4 of enemy unit's Attack Speed
+* **Accuracy**: Weapon Hit + (SKL x 2) + LCK + Biorhythm Bonus + Support Bonus
+* **Avoidability**: (Attack Speed x 2) + LCL + Biorhythm bonus + Support bonus + Terrain bonus
+* **Combat Accuracy**: Player Unit's Accuracy - Enemy Unit's Avoidability
+* **Staff's Accuracy**: {30 + [(MAG – Enemy Unit’s RES) x 5] + SKL} – (Distance between units x 2)
+* **Critical Chance**: Weapon's Critical + (SKL / 2) + Support Bonus + Critical Bonus
+* **Critical Avoidability**: LCK + Support Bonus
+* **Combat Critical**: Player Unit's Critical Chance + Enemy Unit's Avoidability
+
+Explanation of some bonuses:\
+**Triangle Bonus**: If a weapon is effective against enemy's weapon, **+10** and **+1**. Otherwise, **-10** and **-1**.\
+**Weapon Effectiveness**: If a weapon is effective against an enemy unit, **x2**. Otherwise, **x1**.\
+**Support Bonus**: If a unit is at least 3 spaces of distance near another a supported unit, they can get bonuses based on both unit's affinities and support level.\
+**Biorhythm Bonus**: Random factor that can be consulted in the unit's stats page at any time. If good, **+5**, or **+10** with the skill **Tempest**, or **+2** with the skill **Serenity**. Otherwise, **-5**, or **-10** with the skill **Tempest**, or **-2** with the skill **Serenity**.\
+**Terrain Bonus**: Some terrain can either give **+10 Avoidability** or **+1 Defense** or both. Flying units can't get these bonuses.\
+**Critical Bonus**: If the unit is a Swordmaster, a Berserker, or a Sniper, **+15**.
 
 # Walktrough
 
