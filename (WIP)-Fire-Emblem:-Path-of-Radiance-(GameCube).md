@@ -140,11 +140,31 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 ## General
 
+### Characters
+
+| Ike (Ranger) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Stats | 19 | 5 | 1 | 6 | 7 | 6 | 5 | 0 | 9 | 9 |
+| Growth Rates | 75% | 50% | 20% | 50% | 55% | 35% | 40% | 40% |  |  |
+
+Ike is the "Lord" of the game that you'll be obligated to deploy in every map. He is a solid unit that has good stats and growth rates all around, and can learn a powerful skill, Aether, which is composed of two hits, one that heals, and one that ignores defense, that can be very powerful with high enough SKL. He could just use 
+
+| Boyd (Fighter) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Stats | 30 | 7 | 0 | 4 | 6 | 4 | 5 | 0 | 10 | 10 |
+| Growth Rates | 75% | 60% | 5% | 50% | 45% | 35% | 25% | 25% |  |  |
+
+Boyd 
+
 ### Weapons
 
 ### Stats
 
-The main stats in the game are as follows:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c8044696-7692-485f-b46a-d5eb5c12d723"/>
+</p>
+
+Each unit has different stats, which can be different between each one of them. They are as follows:
 * **Strenght (STR)**: Determines the amount of damage dealt with physical weapons (Swords, Axes, Spears, Bows). It also determines if your attack speed is penalized if there is a difference between this stat and the Weight stat of the weapon used.
 * **Magic (MAG)**: Determines the amount of damage dealt with magical weapons (Fire, Wind, Thunder, Light, elemental weapons). It also determines the amount of healing done with staves, and the range or the accuracy of certain Staves' effects.
 * **Defense (DEF)**: Determines how much damage from physical weapons is lessened.
@@ -153,7 +173,38 @@ The main stats in the game are as follows:
 * **Speed (SPD)**: Determines the capability of the unit to dodge enemey's attacks, and the possibility of performing an extra attack against enemy units.
 * **Luck (LCK)**: Determines the accuracy of the unit's attacks, as well as the capability of dodging enemies's attacks. Most importantly diminishes the possibility of being hit by a critical hit by an enemy.
 * **Weight (WT)**: Determines the heaviness of the unit. If a unit has 2 points or more of WT compared to another unit, they are capable of rescuing that unit, or to shove them one space in front.
-* **Build**: Determines the Weight of a unit.
+* **Build/Constitution (CON)**: Determines the Weight of a unit.
+
+There are items that are known as stat boosters that can give to a unit some points in a specific stat. This can be useful if you feel like a unit is lacking in a certain stat, or if they could use more points in a specific stat to be able to do something. There are only a certain amount of them throughout the game, and can either be found in chests, villages, or on enemies.
+
+| Item | Effect |
+|---|---|
+| Seraph Robe | Increases HP by 7 points |
+| Energy Drop | Increases STR by 2 points |
+| Spirit Dust | Increases MAG by 2 points |
+| Secret Book | Increases SKL by 2 points |
+| Speedwing | Increases SPD by 2 points |
+| Draco Shield | Increases DEF by 2 points |
+| Talisman | Increases RES by 2 points |
+| Boots | Increases MOV by 2 points |
+| Statue Frag | Increases CON by 2 points |
+
+There are also items that are only available to you if you have beaten the game once, that can increase for a tiny amount the growth rates of a unit if equipped, making it more probable that they increase a certain stat when leveling up. These bands can either be found already equipped on certain units or instead equipped on certain enemies, requiring you to kill them in order to get them.
+
+| Item | Effect |
+|---|---|
+| Paladin Band | +5% HP, +5% SPD |
+| Fighter Band | +5% HP, +5% STR |
+| Knight Band | +5% STR, +5% DEF |
+| Priest Band | +5% LCK, +5% RES |
+| Archer Band | +5% SKIL, +5% SPD |
+| Thief Band | +5% SKL, +5% SPD |
+| Wyvern Band | +5% STR, +5% DEF |
+| Mage Band | +10% MAG |
+| Sword Band | +5% SKL, +5% SKL |
+| Soldier Band | +5% HP, +5% DEF |
+| Pegasus Band | +5% LCK, +5% RES |
+
 
 ### Support Bonus
 
@@ -169,11 +220,13 @@ Some characters can have an extra support bonus based on the relationship with a
   <img src="https://github.com/user-attachments/assets/06675249-a262-4c99-8264-3468b7f688f7"/>
 </p>
 
-The Biorhythm is a factor randomized each turn for each unit in a map that can determine wether you get a bonus or a penalty in accuracy, or if it stays neutral. The bonus or penalty will be determined based on where the highlighted point is located on the graphic. 
+The Biorhythm is a factor randomized each turn for each unit in a map that can determine wether you get a bonus or a penalty in accuracy and evasion, or if it stays neutral. The bonus or penalty is determined based on where the highlighted point is located on the graphic in the unit's information.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9339ba0c-cff1-4115-a355-2cbcf36b2345"/>
 </p>
+
+If the point is in the two highest spaces, you'll get a bonus of 5 points to the accuracy and evasion of that unit. If the point is in the two lowest points, that unit suffers a loss of 5 points in accuracy and evasion. If instead the point is in the middle two spaces, there is no increase or decrease, and both stats stay neutral.
 
 Further more, skills like Tempest and Serenity can change the amount of bonus you get from the Biorhythm. Tempest doubles the amount of bonus, which can become either +10 if it is good, or -10 if it becomes bad. Serenity can halve the amount of bonus, which can become either +2 if it is good, or -2 if it becomes bad.
 
