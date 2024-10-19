@@ -157,15 +157,23 @@ The main stats in the game are as follows:
 
 ### Support Bonus
 
-The support system in this game is similiar to other games, but works a bit differenly. Units can support each other simply by being deployed on the same map together, with no need to be together all the time, and they also need to have a support conversation in the base to increase said level, once they've been in enough maps together. Different characters require a different amount of partecipation in each map to get to a specific level of support,
+The support system in this game is similiar to other games, but works a bit differenly in Path of Radiance. Units that have a support can simply increase it by being deployed on the same map for a certain amount of time, with no need to be close with each other all the time. They also need to have a support conversation in the base to increase said level, once they've been in enough maps together. Each unit can also at most have 5 support levels between in total, with any amount of units.
+
+The bonuses gotten from the support will depend on the affinity between both units. For example, Ike (Fire) and Soren (Darkness) will get +3 damage, and +7.5% to accuracy and avoidability, when their support is at level A.
+
+Some characters can have an extra support bonus based on the relationship with a specific character, which increases their critical chance, or nullifying critical attacks from enemy units. For example, if Oscar, Boyd, Rolf are together, all three get a boost of 10% in critical chance. Meanwhile, if Elincia is together with Ike, they both will nullify any critical attack from the enemies.
 
 ### Biorhythm Bonus
 
-![GFEE01_2024-10-19_14-50-16](https://github.com/user-attachments/assets/06675249-a262-4c99-8264-3468b7f688f7)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/06675249-a262-4c99-8264-3468b7f688f7"/>
+</p>
 
 The Biorhythm is a factor randomized each turn for each unit in a map that can determine wether you get a bonus or a penalty in accuracy, or if it stays neutral. The bonus or penalty will be determined based on where the highlighted point is located on the graphic. 
 
-![Biorhythm](https://github.com/user-attachments/assets/9339ba0c-cff1-4115-a355-2cbcf36b2345)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9339ba0c-cff1-4115-a355-2cbcf36b2345"/>
+</p>
 
 Further more, skills like Tempest and Serenity can change the amount of bonus you get from the Biorhythm. Tempest doubles the amount of bonus, which can become either +10 if it is good, or -10 if it becomes bad. Serenity can halve the amount of bonus, which can become either +2 if it is good, or -2 if it becomes bad.
 
