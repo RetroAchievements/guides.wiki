@@ -884,11 +884,15 @@ _Clear 'Despair and Hope'_
 Lethe (Yellow Unit, Can be controlled with Ike's Order command)\
 Mordecai (Yellow Unit, Can be controlled with Ike's Order command)
 
+***
+
 ### Items
 
-![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff, Boss): ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll
-![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) (House): ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore
+![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff, Boss): ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll\
+![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) (House): ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore\
 ![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) (House): ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
+
+***
 
 ### Enemies
 
@@ -902,8 +906,8 @@ Knights x3\
 Mages x6
 
 **Reinforcements**\
-![Reinforcement - Yellow](https://github.com/user-attachments/assets/55357b9b-0aea-46e8-8d45-a095f06e3acf) Turn 5: 2 Bandits to the north and Nedata (Bandit), near where the houses are.\
-![Reinforcement - Orange](https://github.com/user-attachments/assets/c24a2a9e-80e0-4e0b-8f17-266ed5aadd33) Turn 8: 2 Bandits in the same spot as the previouse reinforcement.\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/55357b9b-0aea-46e8-8d45-a095f06e3acf) Turn 5: 2 Bandits to the north and ![N-Red](https://github.com/user-attachments/assets/f5e75b58-2b8c-41b3-9f16-a6e86b0512ad) Nedata (Bandit), near where the houses are.\
+![Reinforcement - Orange](https://github.com/user-attachments/assets/c24a2a9e-80e0-4e0b-8f17-266ed5aadd33) Turn 8: 2 Bandits in the same spot as the previous reinforcement.\
 ![Reinforcement - Red](https://github.com/user-attachments/assets/65637681-8a42-4de9-8862-a1ab8b7e1abf) When crossing the red line: 4 Myrmidons besides the trees, and 2 Soldiers in front of the boss.
 
 **Boss**
@@ -923,6 +927,24 @@ Mages x6
 | **Equipment** | ![Knight Kiler](https://github.com/user-attachments/assets/7dcc32e6-ce84-487f-b0f8-33be2a845d09) Knight Killer | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll |  |  |  |  |  |
 | **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) Spear A |  |  |  |  |  |  |  |
 | **Skills** | ![Counter](https://github.com/user-attachments/assets/c2b42b89-7e03-46e8-ba76-ca892729425a) Counter |  |  |  |  |  |  |  |
+
+***
+
+### Strategy
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460423.png">
+
+<big><pre>
+[On Wings (5)](https://retroachievements.org/achievement/394828)
+_Recruit Marcia_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460422.png">
+
+<big><pre>
+[Pirates! (5)](https://retroachievements.org/achievement/394827)
+_Clear 'Gallia'_
+</pre></big>
 
 ## Chapter 10: Prisoner Release
 
