@@ -686,7 +686,7 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 **Extra EXP**\
 Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
-**Max Units**: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, Reinforcement)
+**Max Units**: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, Reinforcement) + 1 (Mia, can be recruited by talking to her with Ike)
 
 **Allies**\
 ![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Mia (Appears at end of turn 1, to the right side of the map)
@@ -772,7 +772,7 @@ _Clear 'Shades of Evil'_
 **Extra EXP**\
 For each unit not selected: 50 BEXP
 
-**Max Units**: 6
+**Max Units**: 6 + 1 (Ilyana, can be recruited by talking to her with Ike)
 
 **Allies**\
 None
@@ -870,7 +870,60 @@ _Clear 'Despair and Hope'_
 
 ## Chapter 9: Gallia
 
+### Map
+
 ![Map 9](https://github.com/user-attachments/assets/9383f907-31d4-498c-9291-f83c39fb1469)
+
+**Objective**: Seize\
+**Game Over**: Ike Dies
+
+**Max Units**: 8 + 2 (Mist and Rolf join on first turn) + 1 (Marcia, reinforcement on turn 3 if she talked with Ike on Chapter 3, can be recruited by talking to her with Ike)
+
+**Allies**\
+![M-Green](https://github.com/user-attachments/assets/8d924713-3993-42c6-80b1-bbdcbe24730d) Marcia (Reinforcement on turn 3 if she talked with Ike on Chapter 3, can be recruited by talking to her with Ike)\
+Lethe (Yellow Unit, Can be controlled with Ike's Order command)\
+Mordecai (Yellow Unit, Can be controlled with Ike's Order command)
+
+### Items
+
+![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff, Boss): Arms Scroll
+![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) (House): Restore
+![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) (House): Talisman
+
+### Enemies
+
+**Units**\
+Bandit x1\
+Soldiers x2\
+Fighters x5\
+Myrmidons x3\
+Archers x2\
+Knights x3\
+Mages x6
+
+**Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/55357b9b-0aea-46e8-8d45-a095f06e3acf) Turn 5: 2 Bandits to the north and Nedata (Bandit), near where the houses are.\
+![Reinforcement - Orange](https://github.com/user-attachments/assets/c24a2a9e-80e0-4e0b-8f17-266ed5aadd33) Turn 8: 2 Bandits in the same spot as the previouse reinforcement.\
+![Reinforcement - Red](https://github.com/user-attachments/assets/65637681-8a42-4de9-8862-a1ab8b7e1abf) When crossing the red line: 4 Myrmidons besides the trees, and 2 Soldiers in front of the boss.
+
+**Boss**
+
+| ![Small_portrait_nedata_fe09](https://github.com/user-attachments/assets/b4879463-534b-43c8-865d-f9c47a4ff2a1)
+ Nedata | Lv 18 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 13 | Build 12 | | | |
+|---|---|---|---|---|---|---|---|---|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+| **Hard Difficulty** | 40 | 15 | 1 | 7 | 12 | 1 | 9 | 5 |
+| **Equipment** | ![Venin Axe](https://github.com/user-attachments/assets/62ff87aa-3847-48da-8a23-062cbf8b9186) Venin Axe |  |  |  |  |  |  |  |
+| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D |  |  |  |  |  |  |  |
+| **Skills** |  |  |  |  |  |  |  |  |
+
+| ![Small_portrait_kotaff_fe09](https://github.com/user-attachments/assets/e1b444c2-643c-4f91-8c77-c6f239b95825) Kamura | Lv  | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Kotaff | MOV  | WT  | Build  | | | |
+|---|---|---|---|---|---|---|---|---|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+| **Hard Difficulty** |  |  |  |  |  |  |  |  |
+| **Equipment** |   |  |  |  |  |  |  |  |
+| **Weapon Level** |  |  |  |  |  |  |  |  |
+| **Skills** |  |  |  |  |  |  |  |  |
 
 ## Chapter 10: Prisoner Release
 
