@@ -160,6 +160,16 @@ _Clear the Trial Map 'Lonely Isle'_
 _Clear the Trial Map 'Strange Turn'_
 </pre></big>
 
+## General
+
+### Stats Explanation
+
+### Weapon Triangle
+
+### Support
+
+The support system in this game is similiar to other games, but works a bit differenly. Units can support each other simply by being deployed on the same map together, with no need to be together all the time, and they also need to have a support conversation in the base to increase said level, once they've been in enough maps together. Different characters require a different amount of partecipation in each map to get to a specific level of support,
+
 # Walktrough
 
 ## Prologue: Mercenaries
@@ -831,9 +841,9 @@ None
 
 ### Strategy
 
-You will have to select the units that you want to use for each map in the game. Choose which ones are best for the map, or that you want to make stronger by getting EXP. Gatrie and Shinon will leave the group (and leave behind any items on them on the convoy), so you'll have exactly the amount of units available for this map. For this map, it is not advisable to try and go for maximum Bonus EXP, as you would get more EXP for your characters by just killing the enemies (of course, make sure to have bought new weapons and items from the shop at the base).
+Before talking about the map, you'll now have access to the shop and the forge. Make sure to have bought a reserve of weapons, especially Hand Axes or Javelins, and to have used the forge before getting in the map. You mainly want to forge Iron Lances or Iron Axes, as they are the most used weapons, and when available to shift into Steel Lances and Axes, if gold will permit that. You mostly would want to just increase their MT, as other stats are not that noticeable, except for decresing the WT of the weapons if you're using units that don't have a STR stat that is higher or equal than that, to not have their attack speed penalized (Mia, Soren). Also, choose wisely who to give the BEXP. You can use it to bring a character too far behind on levels on par with the others, or to give them a higher level so that they would be strong enough to be reliable against specific threats (Boyd). You can even use it to promote someone early when they are close or are level 20, by giving them another level (you won't be able to use it on Ike, as his promotiong is connected to the story).
 
-Firstly, make a save for this chapter, so that we can get one achievement out of the way first, [Hero Training](https://retroachievements.org/achievement/394825).
+First things first, make a save for this chapter, so that we can get one achievement out of the way, [Hero Training](https://retroachievements.org/achievement/394825).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460357.png">
 
@@ -877,6 +887,9 @@ _Clear 'Despair and Hope'_
 **Objective**: Seize\
 **Game Over**: Ike Dies
 
+**Bonus EXP**\
+Complete the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
+
 **Max Units**: 8 + 2 (Mist and Rolf join on first turn) + 1 (Marcia, reinforcement on turn 3 if she talked with Ike on Chapter 3, can be recruited by talking to her with Ike)
 
 **Allies**\
@@ -915,7 +928,7 @@ Mages x6
 | ![Small_portrait_nedata_fe09](https://github.com/user-attachments/assets/b4879463-534b-43c8-865d-f9c47a4ff2a1) Nedata | Lv 18 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 13 | Build 12 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** | 40 | 15 | 1 | 7 | 12 | 1 | 9 | 5 |
+| **Hard Difficulty** | 40 | 13 | 1 | 7 | 11 | 0 | 7 | 2 |
 | **Equipment** | ![Venin Axe](https://github.com/user-attachments/assets/62ff87aa-3847-48da-8a23-062cbf8b9186) Venin Axe |  |  |  |  |  |  |  |
 | **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D |  |  |  |  |  |  |  |
 | **Skills** |  |  |  |  |  |  |  |  |
@@ -932,12 +945,20 @@ Mages x6
 
 ### Strategy
 
+You need to be fast to reach the two houses top-left, before the Bandits get to them. Anyone strong enough that is on foot will do well here (Boyd, Ike), since the terrain will lower the movement of your Knights. Also have a healer (Mist or Rhys) accompanying them, or also Soren if you feel like you don't need him south for the Knights. One other think to do is to also command both Lethe and Mordecai to move to the right of the exact place where you can enter the house farther away, the one on the edge of the map. Doing this, will buy you some time to get there and to also take care of any enemies on the beach. You also wouldn't want them to randomly roam around the map, in case they decide to go to the boss and trigger the reinforcement. Lethe wouldn't be able to have enough gauge to stay transformed and would rely on Mordecai to transform as soon as possible, so you're better off keep them off of there.
+
+The "boss", Nedata, is very tanky and also kind of strong, so make sure to have eliminated all the other enemies and that your units are healthy enough to take some hits from him. You can use Soren or Ilyana to attack him from afar, since he won't be able to respond to ranged attacks. That would make it safer to kill him with your closed range units. Also, make use of the fact that his movements, and the Bandit's, is reduced when moving on sea, making it easier to block his way.
+
+On turn 3, Marcia will appear again to the right side of the map. You don't really need to go after her, as she will just try to move to Ike and recruit herself by talking to him by herself. Let her do so, and you'll get the following achievement, [On Wings (5)](https://retroachievements.org/achievement/394828). As a reminder, you need to have talked to her in chapter 3 to make her appear in this chapter.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460423.png">
 
 <big><pre>
 [On Wings (5)](https://retroachievements.org/achievement/394828)
 _Recruit Marcia_
 </pre></big>
+
+As for the south part of the map, you can send the rest of your units, mainly Titania and Oscar since they wouldn't be able to do much north, and the other healer on standby, that would be either Rhys or Mist. Slowly make your way in front of the line where the myrmidons will appear. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460422.png">
 
