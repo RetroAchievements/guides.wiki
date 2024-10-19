@@ -161,7 +161,7 @@ The support system in this game is similiar to other games, but works a bit diff
 
 The bonuses gotten from the support will depend on the affinity between both units. For example, Ike (Fire) and Soren (Darkness) will get +3 damage, and +7.5% to accuracy and avoidability, when their support is at level A.
 
-Some characters can have an extra support bonus based on the relationship with a specific character, which increases their critical chance, or nullifying critical attacks from enemy units. For example, if Oscar, Boyd, Rolf are together, all three get a boost of 10% in critical chance. Meanwhile, if Elincia is together with Ike, they both will nullify any critical attack from the enemies.
+Some characters can have an extra support bonus based on the relationship with a specific character, which increases their critical chance, or nullifying critical attacks from enemy units. For example, if Oscar, Boyd, Rolf are together, all three get a boost of 10% in critical chance. Meanwhile, if Marcia is together with Tanith, they both will nullify any critical attacks from the enemies.
 
 ### Biorhythm Bonus
 
