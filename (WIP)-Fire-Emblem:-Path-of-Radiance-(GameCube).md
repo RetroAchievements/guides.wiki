@@ -886,9 +886,9 @@ Mordecai (Yellow Unit, Can be controlled with Ike's Order command)
 
 ### Items
 
-![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff, Boss): Arms Scroll
-![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) (House): Restore
-![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) (House): Talisman
+![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff, Boss): ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll
+![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) (House): ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore
+![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) (House): ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
 
 ### Enemies
 
@@ -916,13 +916,13 @@ Mages x6
 | **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D |  |  |  |  |  |  |  |
 | **Skills** |  |  |  |  |  |  |  |  |
 
-| ![Small_portrait_kotaff_fe09](https://github.com/user-attachments/assets/e1b444c2-643c-4f91-8c77-c6f239b95825) Kamura | Lv  | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Kotaff | MOV  | WT  | Build  | | | |
+| ![Small_portrait_kotaff_fe09](https://github.com/user-attachments/assets/e1b444c2-643c-4f91-8c77-c6f239b95825) Kotaff | Lv 3 Helberdier | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 14 | Build 10 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** |  |  |  |  |  |  |  |  |
-| **Equipment** |   |  |  |  |  |  |  |  |
-| **Weapon Level** |  |  |  |  |  |  |  |  |
-| **Skills** |  |  |  |  |  |  |  |  |
+| **Hard Difficulty** | 37 | 14 | 3 | 13 | 13 | 7 | 12 | 6 |
+| **Equipment** | ![Knight Kiler](https://github.com/user-attachments/assets/7dcc32e6-ce84-487f-b0f8-33be2a845d09) Knight Killer | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll |  |  |  |  |  |
+| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) Spear A |  |  |  |  |  |  |  |
+| **Skills** | ![Counter](https://github.com/user-attachments/assets/c2b42b89-7e03-46e8-ba76-ca892729425a) Counter |  |  |  |  |  |  |  |
 
 ## Chapter 10: Prisoner Release
 
