@@ -17,90 +17,22 @@
 # Credits
 * Retroachievement set developer: [voiceofautumn](https://retroachievements.org/user/voiceofautumn)
 * RAGuide Author: [PenguGG](https://retroachievements.org/user/PenguGG)
-
 * [Sprite Resources](https://www.spriters-resource.com/), for the different sprites of weapons, items, icons, and more.\
-* [Fire Emblem Wiki](https://fireemblemwiki.org/), for various informations about the maps, and the portraits of the characters.
+* [Fire Emblem Wiki](https://fireemblemwiki.org/), [Serenes Forest](https://serenesforest.net/), and [Fire Emblem Wars of Dragons](https://www.fireemblemwod.com/) for various informations about the game mechanics and the maps.
+
+# Presentation
 
 # Roadmap
 
 ## Beat the Game
 
+Beating the game requires to go through each chapter of the game, up until the last chapter, Final Chapter: Repatriation. Each chapter has an achievement related to completing them, except for Prologue and Epilogue.
+
 ## Missables
 
-<details>
-<summary>Missables (40)</summary>
-* [Dakova the Slain](https://retroachievements.org/achievement/394775)
-* [A Hard March Towards the South](https://retroachievements.org/achievement/394777)
-* [Heya, Boss!](https://retroachievements.org/achievement/394822)
-* [Hero Training](https://retroachievements.org/achievement/394825)\
-_Ike should be high level to make sure he survives, on top of having enough Vunleraries._
-* [Merchant Mercenary](https://retroachievements.org/achievement/394826)
-* [On Wings](https://retroachievements.org/achievement/394828)\
-<sub>_Marcia needs to survive in Chapter 3 by talking to her with Ike._</sub>
-* [Solid Ike](https://retroachievements.org/achievement/394830)\
-_Tecnically requires to just exit the level through the escape point without being in the Soldiers' attack range at the end of turn. If you want a strategy to also get the recruitable units and items, more information on the relevant chapter section of the guide._
-* [A Classic Profession](https://retroachievements.org/achievement/394831)
-* [United We Stand](https://retroachievements.org/achievement/394840)
-* [Stowaway](https://retroachievements.org/achievement/394891)
-* [Laguz Hunter](https://retroachievements.org/achievement/394892)
-* [The True Lord of Begnion](https://retroachievements.org/achievement/394895)\
-_Requires again an high level Ike to get this achievement._
-* [Shiny!](https://retroachievements.org/achievement/394898)
-* [Halfway through a Hard Journey](https://retroachievements.org/achievement/394899)
-* [Pushed by the Storm](https://retroachievements.org/achievement/394894)
-* [Stupid Brother](https://retroachievements.org/achievement/394902)
-* [Freedom and Peace](https://retroachievements.org/achievement/394905)\
-_Requires a strong enough unit to kill the boss in one turn, like a high level Soren with forged fire tome._
-* [Is That an OSRS Reference?](https://retroachievements.org/achievement/394906)
-* [Hidden Swordsmaster](https://retroachievements.org/achievement/394907)
-* [Polite and Well Mannered!](https://retroachievements.org/achievement/394909)
-* [Bullseye!](https://retroachievements.org/achievement/394914)
-* [Birds of a Feather Flock Together](https://retroachievements.org/achievement/394913)
-* [Pacifist Route](https://retroachievements.org/achievement/394916)
-* [Challenger Route](https://retroachievements.org/achievement/394917)\
-_Requires not only anything available that is effective against flying units or laguz and any of your strongest units, but also to be able to be as fast as possibile to both defeat Naesala and the boss of the chapter._
-* [Dialogue Route](https://retroachievements.org/achievement/394918)
-* [What Side Are You On?](https://retroachievements.org/achievement/406780)\
-_Requires both Jill and Mist's support level to be A by the time you reach this chapter._
-* [The First Lover](https://retroachievements.org/achievement/395177)
-* [Finders Keepers](https://retroachievements.org/achievement/395179)
-* [Arrival](https://retroachievements.org/achievement/395181)
-* [Honorable General](https://retroachievements.org/achievement/395180)
-* [Pacifist](https://retroachievements.org/achievement/395183)
-* [Peter's Pence](https://retroachievements.org/achievement/395184)
-* [Taking a Nap](https://retroachievements.org/achievement/395186)
-* [Early Exit](https://retroachievements.org/achievement/395188)\
-_Requires Ike to be resistant enough to survive against the Black Knight's attack._
-* [Bad Omen](https://retroachievements.org/achievement/399731)
-* [Growth](https://retroachievements.org/achievement/399732)
-* [Child of Gawain](https://retroachievements.org/achievement/399734)\
-_Requires Ike to have high enough stats to defeat the Black Knight, and to have learned Aether to have a bigger chance to win._
-* [Last Call](https://retroachievements.org/achievement/399733)
-* [An End to the Terror](https://retroachievements.org/achievement/399737)
-* [Shining Light](https://retroachievements.org/achievement/400729)\
-_Requires a staff user with high MAG stat to have a good chance to land silence._
-</details>
+Most of the chapters have one or more extra achievements in them related to something you can do on them. They can either be recruiting one character in said chapter, triggering a special event or a challenge. There are some achievements that will require you to beat specific chapters or to finish the game on hard difficulty. For convenience, the whole guide will be written with hard difficulty in mind, besides making it so that you'll only need one playthrough to master the game.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460357.png">
-
-<big><pre>
-[Hero Training (10)](https://retroachievements.org/achievement/394825)
-_Clear 'Despair and Hope' using only Ike_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460425.png">
-
-<big><pre>
-[Solid Ike (10)](https://retroachievements.org/achievement/394830)
-_Clear 'Prisoner Release' without alarming the guards_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460508.png">
-
-<big><pre>
-[Freedom and Peace (10)](https://retroachievements.org/achievement/394905)
-_Clear 'The Feral Frontier' while not killing any Laguz_
-</pre></big>
+Among these missable achievements, there are some achievements that need an early heads up to prepare you better.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460515.png">
 
@@ -116,12 +48,27 @@ _Clear 'Entrusted' after defeating Naesala and having no Ravens die during the c
 _During 'Defending Talrega', witness the special conversation without skipping it between Shiharam and Jill without her leaving the army on hard difficulty_
 </pre></big>
 
+You need to have a support level A between Mist and Jill, and to also have deployed Jill and have her talk with Shiharam, the boss of the chapter. Mist is not needed to be deployed to trigger the conversation, but you're needed to play on hard difficulty.
+
+As a note, if Jill speaks with Shiraham while not having a support level A with Mist, she becomes an enemy unit, with no possibility to recruit her again.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460403.png">
 
 <big><pre>
 [Early Exit (5)](https://retroachievements.org/achievement/395188)
 _Have the Black Knight leave early during 'Battle Reunion', then clear the chapter_
 </pre></big>
+
+Ike needs to have enough DEF to resist the Black Knight's attack, as well as having enough attack speed to not have him attack Ike twice. Making Ike at maximum level can help, but if he doesn't have enough SPD, consider giving him Speedwing on him, or a Seraph Robe to give him more HP to survive.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460409.png">
+
+<big><pre>
+[Child of Gawain (50)](https://retroachievements.org/achievement/399734)
+_Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
+</pre></big>
+
+The premise is similiar to [Early Exit (5)](https://retroachievements.org/achievement/395188), only you'll also need to be able to kill the Black Knight with the Ragnell. The only feasible way to do so is to have Ike use an Occult Scroll to learn Aether, which helps greatly when it lands on the Black Knight.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460544.png">
 
@@ -130,34 +77,66 @@ _Have the Black Knight leave early during 'Battle Reunion', then clear the chapt
 _Steal the Rexaura during 'Repatriation'_
 </pre></big>
 
+You're normally not capable of stealing the Rexaura in the final chapter, due to the Bishop having it equiped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL to increase the hit the Bishop with a Silence.
+
+**Related Achievements**:
+* [Dakova the Slain](https://retroachievements.org/achievement/394775)
+* [A Hard March Towards the South](https://retroachievements.org/achievement/394777)
+* [Heya, Boss!](https://retroachievements.org/achievement/394822)
+* [Hero Training](https://retroachievements.org/achievement/394825)
+* [Merchant Mercenary](https://retroachievements.org/achievement/394826)
+* [On Wings](https://retroachievements.org/achievement/394828)
+* [Solid Ike](https://retroachievements.org/achievement/394830)
+* [A Classic Profession](https://retroachievements.org/achievement/394831)
+* [United We Stand](https://retroachievements.org/achievement/394840)
+* [Stowaway](https://retroachievements.org/achievement/394891)
+* [Laguz Hunter](https://retroachievements.org/achievement/394892)
+* [The True Lord of Begnion](https://retroachievements.org/achievement/394895)
+* [Shiny!](https://retroachievements.org/achievement/394898)
+* [Halfway through a Hard Journey](https://retroachievements.org/achievement/394899)
+* [Pushed by the Storm](https://retroachievements.org/achievement/394894)
+* [Stupid Brother](https://retroachievements.org/achievement/394902)
+* [Freedom and Peace](https://retroachievements.org/achievement/394905)
+* [Is That an OSRS Reference?](https://retroachievements.org/achievement/394906)
+* [Hidden Swordsmaster](https://retroachievements.org/achievement/394907)
+* [Polite and Well Mannered!](https://retroachievements.org/achievement/394909)
+* [Bullseye!](https://retroachievements.org/achievement/394914)
+* [Birds of a Feather Flock Together](https://retroachievements.org/achievement/394913)
+* [Pacifist Route](https://retroachievements.org/achievement/394916)
+* [Challenger Route](https://retroachievements.org/achievement/394917)
+* [Dialogue Route](https://retroachievements.org/achievement/394918)
+* [What Side Are You On?](https://retroachievements.org/achievement/406780)
+* [The First Lover](https://retroachievements.org/achievement/395177)
+* [Finders Keepers](https://retroachievements.org/achievement/395179)
+* [Arrival](https://retroachievements.org/achievement/395181)
+* [Honorable General](https://retroachievements.org/achievement/395180)
+* [Pacifist](https://retroachievements.org/achievement/395183)
+* [Peter's Pence](https://retroachievements.org/achievement/395184)
+* [Taking a Nap](https://retroachievements.org/achievement/395186)
+* [Early Exit](https://retroachievements.org/achievement/395188)
+* [Bad Omen](https://retroachievements.org/achievement/399731)
+* [Growth](https://retroachievements.org/achievement/399732)
+* [Child of Gawain](https://retroachievements.org/achievement/399734)
+* [Last Call](https://retroachievements.org/achievement/399733)
+* [An End to the Terror](https://retroachievements.org/achievement/399737)
+* [Shining Light](https://retroachievements.org/achievement/400729)
+
 ## Trial Maps
 
+Trial Maps are extra content that can be unlocked either by finishing the game on a certain difficulty or connecting the gamecube with either of the Fire Emblem GBA games through link cable. Only maps that can be unlocked in-game have achievements about them, while the ones through link cable have been left out.
+
+Trial Maps will let you use characters that you've used up until the final chapter, as well as your convoy. You also have to possibility of using extra characters that you can unlock by finishing the game multiple times:
+
+* **Ashanard**: Beat the game fifteen times
+* **Bryce**: Beat the game ten times
+* **Petrine**: Beat the game seven times
+* **Shihiram**: Beat the game five times
+* **Oliver**: Beat the game three times
+
+**Related Achievements**:
 * [Upwards! (10)](https://retroachievements.org/achievement/400731)
 * [Stranded (10)](https://retroachievements.org/achievement/400732)
 * [Hostage (10)](https://retroachievements.org/achievement/400733)
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460415.png">
-
-<big><pre>
-[Upwards! (10)](https://retroachievements.org/achievement/400731)
-_Clear the Trial Map 'Hillside Battle'_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460469.png">
-
-<big><pre>
-[Stranded (10)](https://retroachievements.org/achievement/400732)
-_Clear the Trial Map 'Lonely Isle'_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460507.png">
-
-<big><pre>
-[Hostage (10)](https://retroachievements.org/achievement/400733)
-_Clear the Trial Map 'Strange Turn'_
-</pre></big>
 
 ## General
 
@@ -166,11 +145,11 @@ _Clear the Trial Map 'Strange Turn'_
 ### Stats
 
 The main stats in the game are as follows:
-* **Strenght (STR)**: Determines the amount of damage dealt with physical weapons (Swords, Axes, Spears, Bows). It also determines if your speed is penalized if there is a difference between this stat and the Weight stat of the weapon used.
-* **Magic (MAG)**: Determines the amount of damage dealt with tomes (Fire, Wind, Thunder, Light, elemental weapons). It also determines the amount of healing done with staves, and the range of certain Staves.
+* **Strenght (STR)**: Determines the amount of damage dealt with physical weapons (Swords, Axes, Spears, Bows). It also determines if your attack speed is penalized if there is a difference between this stat and the Weight stat of the weapon used.
+* **Magic (MAG)**: Determines the amount of damage dealt with magical weapons (Fire, Wind, Thunder, Light, elemental weapons). It also determines the amount of healing done with staves, and the range or the accuracy of certain Staves' effects.
 * **Defense (DEF)**: Determines how much damage from physical weapons is lessened.
 * **Resistance (RES)**: Determines how much damage from magical weapons is lessened.
-* **Skill (SKL)**: Determines the accuracy of the unit's attack and the probability of doing critical hits. Also determines the probability of a skill's activation.
+* **Skill (SKL)**: Determines the accuracy of the unit's attack and the probability of doing critical hits. Also determines the probability of a skill's activation and the probability of landing staves' effects.
 * **Speed (SPD)**: Determines the capability of the unit to dodge enemey's attacks, and the possibility of performing an extra attack against enemy units.
 * **Luck (LCK)**: Determines the accuracy of the unit's attacks, as well as the capability of dodging enemies's attacks. Most importantly diminishes the possibility of being hit by a critical hit by an enemy.
 * **Weight (WT)**: Determines the heaviness of the unit. If a unit has 2 points or more of WT compared to another unit, they are capable of rescuing that unit, or to shove them one space in front.
@@ -182,10 +161,15 @@ The support system in this game is similiar to other games, but works a bit diff
 
 ### Biorhythm Bonus
 
-The Biorhythm is a factor randomized each turn for each unit in a map that can determine wether you get a bonus or a penalty in accuracy, or if it stays neutral. There's no way to control this, and c
+![GFEE01_2024-10-19_14-50-16](https://github.com/user-attachments/assets/06675249-a262-4c99-8264-3468b7f688f7)
 
-![GFEE01_2024-10-19_14-49-05](https://github.com/user-attachments/assets/a06914f8-d24f-4f9d-9df4-dec1f3a4e07a)
+The Biorhythm is a factor randomized each turn for each unit in a map that can determine wether you get a bonus or a penalty in accuracy, or if it stays neutral. The bonus or penalty will be determined based on where the highlighted point is located on the graphic. 
 
+![Biorhythm](https://github.com/user-attachments/assets/9339ba0c-cff1-4115-a355-2cbcf36b2345)
+
+Further more, skills like Tempest and Serenity can change the amount of bonus you get from the Biorhythm. Tempest doubles the amount of bonus, which can become either +10 if it is good, or -10 if it becomes bad. Serenity can halve the amount of bonus, which can become either +2 if it is good, or -2 if it becomes bad.
+
+Tipically, this is not a really important mechanic to keep track of, except maybe against some bosses where being able to hit them might be important.
 
 ### Important Formulas
 
@@ -986,7 +970,7 @@ Mages x6
 
 ### Strategy
 
-You need to be fast to reach the two houses top-left, before the Bandits get to them. Anyone strong enough that is on foot will do well here (Boyd, Ike), since the terrain will lower the movement of your Knights. Also have a healer (Mist or Rhys) accompanying them, or also Soren if you feel like you don't need him south for the Knights. One other think to do is to also command both Lethe and Mordecai to move to the right of the exact place where you can enter the house farther away, the one on the edge of the map. Doing this, will buy you some time to get there and to also take care of any enemies on the beach. You also wouldn't want them to randomly roam around the map, in case they decide to go to the boss and trigger the reinforcement. Lethe wouldn't be able to have enough gauge to stay transformed and would rely on Mordecai to transform as soon as possible, so you're better off keep them off of there.
+You need to be fast to reach the two houses top-left, before the Bandits get to them. Anyone strong enough that is on foot will do well here (Boyd, Ike, Soren), since the terrain will lower the movement of your Knights. Also have a healer (Mist or Rhys) accompanying them, in case you'll get poisoned often. One other thing to do is to also command both Lethe and Mordecai to move right in front of the entrance of the house farther away. Doing this, they can help you eliminated some enemy units to the north, while also protectic the houses. You also wouldn't want them to randomly roam around the map, because they might accidentally trigger the reinforcement near the boss, and possiblt die due to their transformation running out, or Mordecai getting constant attacked twice by the Myrmidons.
 
 The "boss", Nedata, is very tanky and also kind of strong, so make sure to have eliminated all the other enemies and that your units are healthy enough to take some hits from him. You can use Soren or Ilyana to attack him from afar, since he won't be able to respond to ranged attacks. That would make it safer to kill him with your closed range units. Also, make use of the fact that his movements, and the Bandit's, is reduced when moving on sea, making it easier to block his way.
 
@@ -999,7 +983,13 @@ On turn 3, Marcia will appear again to the right side of the map. You don't real
 _Recruit Marcia_
 </pre></big>
 
-As for the south part of the map, you can send the rest of your units, mainly Titania and Oscar since they wouldn't be able to do much north, and the other healer on standby, that would be either Rhys or Mist. Slowly make your way in front of the line where the myrmidons will appear. 
+For the south part of the map, send there Titania and Oscar, since they both can't do much north due to the terrain, also Boyd if you did not bring him north, considering he can weild a Hammer if he levels up his Axe level and can help to kill the Knights and the Soldiers. Also have them be accompanied by a healer, so that they can survive better.
+
+Make sure to not go through the red line unless you're sure to be ready. Have both Titania and Oscar with spears blocking the way, near the tree, so that they can respond to the Myrmidons that will appear. If needed, when finished with the top part of the map, you can take your time to reposition everyone south, if needed.
+
+The actual boss, Kotaff, has a Knight Killer, which he can easily kill Titania with it. The boss does not move, so you can just attack him from the distance to take less damage. Since he has the Knight Killer equipped, one thing you can do is have Titania and Oscar attack with Javelins or Hand Axes, and reposition them away from his Javelin's attack range. This way, he'll be stuck with the Knight Killer, with no possibility to counterattack. Because of this, Soren and Ilyana can safely attack him, as long as you do rescue or push them away from the boss.
+
+When defeated, have Ike seize the point to finish the map. You'll also earn [Pirates! (5)](https://retroachievements.org/achievement/394827).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460422.png">
 
