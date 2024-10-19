@@ -199,12 +199,11 @@ There are also items that are only available to you if you have beaten the game 
 | Priest Band | +5% LCK, +5% RES |
 | Archer Band | +5% SKIL, +5% SPD |
 | Thief Band | +5% SKL, +5% SPD |
-| Wyvern Band | +5% STR, +5% DEF |
-| Mage Band | +10% MAG |
 | Sword Band | +5% SKL, +5% SKL |
+| Mage Band | +10% MAG |
 | Soldier Band | +5% HP, +5% DEF |
 | Pegasus Band | +5% LCK, +5% RES |
-
+| Wyvern Band | +5% STR, +5% DEF |
 
 ### Support Bonus
 
