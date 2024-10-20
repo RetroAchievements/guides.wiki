@@ -1569,9 +1569,3 @@ The best place to earn exp is Dinosaur Forest.  By the time the party is fully e
 _Deal 9,999 base damage in a single attack (Final value may be reduced)_
 
 There are many opportunities to reach this threshold.  This will be earned naturally as the party uses Ultima while leveling to 99.
-
-**![image](https://user-images.githubusercontent.com/120497130/223579194-b7884c6c-6e28-4ba0-987c-25cf78efff15.png)
-[Gillionaire (10)](https://retroachievements.org/achievement/7200)**  
-_Earn 5,000,000 Gp_
-
-Cactrot Desert near Maranda is the best place to earn GP.  Cactrots and Hoovers will both give 10k GP per kill.  Double GP can be obtained by equipping Relm with the Cat Hood (Cat-Ear Hood) won by betting an Imp Halberd (Impartisan) at the Colloseum.  Don't forget that the Veldt will also give GP, so you will earn GP while farming Rages.
