@@ -193,25 +193,46 @@ There are also items that are only available to you if you have beaten the game 
 
 | Item | Effect |
 |---|---|
-| Paladin Band | +5% HP, +5% SPD |
-| Fighter Band | +5% HP, +5% STR |
-| Knight Band | +5% STR, +5% DEF |
-| Priest Band | +5% LCK, +5% RES |
-| Archer Band | +5% SKIL, +5% SPD |
-| Thief Band | +5% SKL, +5% SPD |
-| Sword Band | +5% SKL, +5% SKL |
-| Mage Band | +10% MAG |
-| Soldier Band | +5% HP, +5% DEF |
-| Pegasus Band | +5% LCK, +5% RES |
-| Wyvern Band | +5% STR, +5% DEF |
+| ![Paladin Band](https://github.com/user-attachments/assets/ff41108c-d016-4363-8cf2-552c7c27a353) Paladin Band | +5% HP, +5% SPD |
+| ![Fighter Band](https://github.com/user-attachments/assets/82ced3c3-65e3-4a1e-9b0b-685789b2fb13) Fighter Band | +5% HP, +5% STR |
+| ![Knight Band](https://github.com/user-attachments/assets/ea6f459d-ddc9-4e26-b93e-d4e3ff48c8f8) Knight Band | +5% STR, +5% DEF |
+| ![Priest Band](https://github.com/user-attachments/assets/0e3dbc56-9d65-4fec-bea1-5daebdc74288) Priest Band | +5% LCK, +5% RES |
+| ![Archer Band](https://github.com/user-attachments/assets/00a8e594-0938-4b33-a69e-eb845d9c11e6) Archer Band | +5% SKIL, +5% SPD |
+| ![Thief Band](https://github.com/user-attachments/assets/c7f3d8fe-dd10-461b-b9bf-ecfb5de5a57b) Thief Band | +5% SKL, +5% SPD |
+| ![Sword Band](https://github.com/user-attachments/assets/d89d56de-e59c-4853-a3b6-5b0ff0245b26) Sword Band | +5% SKL, +5% SKL |
+| ![Mage Band](https://github.com/user-attachments/assets/3e355ed2-2aec-4b84-a099-2ffcb9ee9110) Mage Band | +10% MAG |
+| ![Soldier Band](https://github.com/user-attachments/assets/0496282b-d226-4383-a98b-f4029d45110c) Soldier Band | +5% HP, +5% DEF |
+| ![Pegasus Band](https://github.com/user-attachments/assets/287ce2d3-4e80-4576-af55-4c0c9ff13034) Pegasus Band | +5% LCK, +5% RES |
+| ![Wyvern Band](https://github.com/user-attachments/assets/ecda27d4-0af4-42b0-aae0-dc7c37bfcd8b) Wyvern Band | +5% STR, +5% DEF |
 
 ## Support Bonus
 
-The support system in this game is similiar to other games, but works a bit differenly in Path of Radiance. Units that have a support can simply increase it by being deployed on the same map for a certain amount of time, with no need to be close with each other all the time. They also need to have a support conversation in the base to increase said level, once they've been in enough maps together. Each unit can also at most have 5 support levels between in total, with any amount of units.
+The support system in this game is similiar to other games, but works a bit differenly in Path of Radiance. Units that have a support can simply increase it by being deployed on the same map for a certain amount of time, with no need to be close with each other all the time. They also need to have a support conversation in the base to increase said level, once they've been in enough maps together. Each unit can have at most 5 support levels in total with all units they can have support with.
 
-The bonuses gotten from the support will depend on the affinity between both units. For example, Ike (Fire) and Soren (Darkness) will get +3 damage, and +7.5% to accuracy and avoidability, when their support is at level A.
+The bonuses from the support will depend on the type of affinity between both units. These bonuses can increase based on the level of support, meaning that if two units reach level A, the bonuses increase by 3 times.
 
-Some characters can have an extra support bonus based on the relationship with a specific character, which increases their critical chance, or nullifying critical attacks from enemy units. For example, if Oscar, Boyd, Rolf are together, all three get a boost of 10% in critical chance. Meanwhile, if Marcia is together with Tanith, they both will nullify any critical attacks from the enemies.
+| Affinity | Effect |
+|---|---|
+| ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Fire | Attack +0.5, Accuracy +2.5 |
+| ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Water | Attack +0.5, Defence +0.5 |
+| ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Wind | Accuracy +2.5, Avoidance +2.5 |
+| ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Thunder | Defence +0.5, Avoidance +2.5 |
+| ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Earth | Avoidance +5 |
+| ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Light | Defence +0.5, Accuracy +2.5 |
+| ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Darkness | Attack +0.5, Avoidance +2.5 |
+| ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Heaven | Accuracy +5 |
+
+For example, Ike (Fire) and Soren (Darkness) will both get +3 damage, and +7.5% to accuracy and avoidability, when their support is at level A.
+
+Some characters can have an extra support bonus based on the relationship with a specific character, which increases their critical chance, or nullifying critical attacks from enemy units. For example, if Oscar, Boyd, Rolf are together, all three get a boost of 10% in critical chance. Meanwhile, if Marcia is together with Tanith, they both will nullify any critical attacks from the enemies. Compared to the support bonuses, these bonuses only applay if the units are close together.
+
+| Affinity | Critical Chance |
+|---|---|
+| Ike, Mist | +10% |
+| Oscar, Boyd, Rolf | +10% |
+| Rolf, Shinon | +5% |
+| Marcia, Makalov | +5% |
+
 
 ## Biorhythm Bonus
 
