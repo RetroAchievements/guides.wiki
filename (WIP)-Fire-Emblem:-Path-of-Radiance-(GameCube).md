@@ -22,11 +22,18 @@
 
 # Presentation
 
+> [!WARNING]
+> This guide will be based around the hard difficulty. Each difficulty not only changes the stats of the enemies, but also the number of enemies and their position in each map, and also the availability of certain items held by enemies.
+
 # Roadmap
 
 ## Beat the Game
 
-Beating the game requires to go through each chapter of the game, up until the last chapter, Final Chapter: Repatriation. Each chapter has an achievement related to completing them, except for Prologue and Epilogue.
+Beating the game requires to go through each chapter of the game, up until the last chapter, Final Chapter: Repatriation. Each chapter will have an achievement related to completing them, except for Prologue and Epilogue.
+
+We'll also be playing on hard difficulty to earn the missable achievements about beating specific chapter and the entire game in hard difficulty. You can play through the game on a lower difficulty if you need to familiarize a bit with the game, but some information on this guide may not be accurate on any difficulty other than hard difficulty.
+
+This guide will be set-up to be a guide for each of the chapters in the game, giving you all the information you'll need for each of them, a suggested strategy to beat them, and of course any information about getting any achievement that may be in them.
 
 ## Missables
 
@@ -79,7 +86,8 @@ _Steal the Rexaura during 'Repatriation'_
 
 You're normally not capable of stealing the Rexaura in the final chapter, due to the Bishop having it equiped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL to increase the hit the Bishop with a Silence.
 
-**Related Achievements**:
+### Related Achievements
+
 * [Dakova the Slain](https://retroachievements.org/achievement/394775)
 * [A Hard March Towards the South](https://retroachievements.org/achievement/394777)
 * [Heya, Boss!](https://retroachievements.org/achievement/394822)
@@ -133,7 +141,8 @@ Trial Maps will let you use characters that you've used up until the final chapt
 * **Shihiram**: Beat the game five times
 * **Oliver**: Beat the game three times
 
-**Related Achievements**:
+### Related Achievements
+
 * [Upwards! (10)](https://retroachievements.org/achievement/400731)
 * [Stranded (10)](https://retroachievements.org/achievement/400732)
 * [Hostage (10)](https://retroachievements.org/achievement/400733)
@@ -208,7 +217,7 @@ There are also items that are only available to you if you have beaten the game 
 
 The support system in this game is similiar to other games, but works a bit differenly in Path of Radiance. Units that have a support can simply increase it by being deployed on the same map for a certain amount of time, with no need to be close with each other all the time. They also need to have a support conversation in the base to increase said level, once they've been in enough maps together. Each unit can have at most 5 support levels in total with all units they can have support with.
 
-The bonuses from the support will depend on the type of affinity between both units. These bonuses can increase based on the level of support, meaning that if two units reach level A, the bonuses increase by 3 times.
+The bonuses from the support will depend on the type of affinity between both units. These bonuses can increase based on the level of support, meaning that if two units reach level A, the bonuses increase by 3 times. For example, Ike (Fire) and Soren (Darkness) will both get +3 damage, and +7.5% to accuracy and avoidability, when their support is at level A.
 
 | Affinity | Effect |
 |---|---|
@@ -221,41 +230,45 @@ The bonuses from the support will depend on the type of affinity between both un
 | ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Darkness | Attack +0.5, Avoidance +2.5 |
 | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Heaven | Accuracy +5 |
 
-For example, Ike (Fire) and Soren (Darkness) will both get +3 damage, and +7.5% to accuracy and avoidability, when their support is at level A.
-
 ### Special Support Bonus
-Some characters can have an extra support bonus based on the relationship with a specific character, which increases their critical chance, or one unit protecting the other from critical hits. For example, if Oscar, Boyd, Rolf are together, all three get a boost of 10% in critical chance. Meanwhile, if Tanith is together with Tanith, she can nullify any critical attack aimed at Marcia. Compared to the support bonuses, these bonuses only applay if the units are close together.
+Some units can have an extra support bonus based on the relationship with another unit, which can grant them either an increase in their critical chance, or the ability to protect that unit from critical attacks. These effects can only be in effect when these units are close together while in the map.
 
-**Support Bonus (Critical Chance)**
-| Affinity | Critical Chance |
+<table>
+<tr><th> Critical Chance </th><th> Critical Protection </th></tr>
+<tr><td>
+
+| Units | Critical Chance |
 |---|---|
 | ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/f906dc62-0466-4a86-9917-d6fa574a31c0) ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/927eb8ed-aaab-4c23-9091-9ed5829af536) | +10% |
 | ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/fcd12f25-3341-4db6-a103-c09791a35081) ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a6e64788-49d6-40d0-a3e8-bd7d4945e861) ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/b9292fed-9a0c-4479-a8c4-2f74f8a438c2) | +10% |
-| ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/b9292fed-9a0c-4479-a8c4-2f74f8a438c2) ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/c8ffb59d-ed23-40e8-a317-ce5683f83fd7) | +5% |
-| ![Small_portrait_marcia_fe09](https://github.com/user-attachments/assets/36f0a2d2-fadc-40ae-8880-29cbb01489f8) ![Small_portrait_makalov_fe09](https://github.com/user-attachments/assets/5625afdd-772c-4381-a21e-fee419242c16) | +5% |
-| ![Small_portrait_calill_fe09](https://github.com/user-attachments/assets/8a94da0c-89cb-4413-83b9-ce93a5a4c924) ![Small_portrait_largo_fe09](https://github.com/user-attachments/assets/7568d951-f303-4d43-bea2-91395808cdd1) | +10% |
-| ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/e3c4d35a-9c8e-447b-a1f7-9b0d1403642d) | +5% |
-| ![Small_portrait_tormod_fe09](https://github.com/user-attachments/assets/f5bb727e-ad77-488c-8f92-e68f59bd5506) ![Small_portrait_muarim_fe09](https://github.com/user-attachments/assets/c1d70b98-f939-46cf-bc12-99dde307854e) | +10% |
 | ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/41dd07eb-d1fc-4820-bde0-1bdc964f47f8) ![Small_portrait_mordecai_fe09](https://github.com/user-attachments/assets/3813e960-4bfc-411f-a572-a709f514229e) | +5% |
+| ![Small_portrait_marcia_fe09](https://github.com/user-attachments/assets/36f0a2d2-fadc-40ae-8880-29cbb01489f8) ![Small_portrait_makalov_fe09](https://github.com/user-attachments/assets/5625afdd-772c-4381-a21e-fee419242c16) | +5% |
+| ![Small_portrait_tormod_fe09](https://github.com/user-attachments/assets/f5bb727e-ad77-488c-8f92-e68f59bd5506) ![Small_portrait_muarim_fe09](https://github.com/user-attachments/assets/c1d70b98-f939-46cf-bc12-99dde307854e) | +10% |
 | ![Small_portrait_ulki_fe09](https://github.com/user-attachments/assets/a7998e55-5323-4cc9-ad5c-6d2fd8a03157) ![Small_portrait_janaff_fe09](https://github.com/user-attachments/assets/19ab9dc3-223e-439c-99e0-10ea58650c46) ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/571dc551-3d4c-4e6f-b64f-93ff1c8bf0a6) | +5% |
-| ![Small_portrait_tibarn_fe09](https://github.com/user-attachments/assets/8f0c9321-daa1-49ae-a75c-07242a49e96f) ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/27ced0ec-c8b6-4890-be50-a77e75260479) | +10% |
-| ![Small_portrait_naesala_fe09](https://github.com/user-attachments/assets/f6022a4a-c352-4d63-b700-0381548aa109) ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/571dc551-3d4c-4e6f-b64f-93ff1c8bf0a6) | +5% |
+| ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/b9292fed-9a0c-4479-a8c4-2f74f8a438c2) ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/c8ffb59d-ed23-40e8-a317-ce5683f83fd7) | +5% |
+| ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/e3c4d35a-9c8e-447b-a1f7-9b0d1403642d) | +5% |
 | ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) ![Small_portrait_bastian_fe09](https://github.com/user-attachments/assets/f0219207-a363-48ae-9c2b-bb7f03b7082b) | +10% |
 | ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3)  ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/0df64942-bc1b-4625-8474-05514f0294e4) | +5% |
+| ![Small_portrait_calill_fe09](https://github.com/user-attachments/assets/8a94da0c-89cb-4413-83b9-ce93a5a4c924) ![Small_portrait_largo_fe09](https://github.com/user-attachments/assets/7568d951-f303-4d43-bea2-91395808cdd1) | +10% |
 | ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/e3c4d35a-9c8e-447b-a1f7-9b0d1403642d) | +10% |
+| ![Small_portrait_tibarn_fe09](https://github.com/user-attachments/assets/8f0c9321-daa1-49ae-a75c-07242a49e96f) ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/27ced0ec-c8b6-4890-be50-a77e75260479) | +10% |
+| ![Small_portrait_naesala_fe09](https://github.com/user-attachments/assets/f6022a4a-c352-4d63-b700-0381548aa109) ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/571dc551-3d4c-4e6f-b64f-93ff1c8bf0a6) | +5% |
 
-**Support Bonus (Critical Protection)**
+</td><td>
+
 | Unit | Protects |
 |---|---|
 | ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/f906dc62-0466-4a86-9917-d6fa574a31c0) | ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/e39aaa98-d19f-474a-a492-8a785c5e883d) |
+| ![Small_portrait_tanith_fe09](https://github.com/user-attachments/assets/12b22ba6-bdfa-41da-8c3b-7c5b87132892) | ![Small_portrait_marcia_fe09](https://github.com/user-attachments/assets/36f0a2d2-fadc-40ae-8880-29cbb01489f8) |
+| ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) | ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/0df64942-bc1b-4625-8474-05514f0294e4) |
 | ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) | ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) |
 | ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) | ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/e3c4d35a-9c8e-447b-a1f7-9b0d1403642d) |
 | ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) | ![Small_portrait_bastian_fe09](https://github.com/user-attachments/assets/f0219207-a363-48ae-9c2b-bb7f03b7082b) | ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/e3c4d35a-9c8e-447b-a1f7-9b0d1403642d) |
 | ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) | ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/0df64942-bc1b-4625-8474-05514f0294e4) |
-| ![Small_portrait_tanith_fe09](https://github.com/user-attachments/assets/12b22ba6-bdfa-41da-8c3b-7c5b87132892) | ![Small_portrait_marcia_fe09](https://github.com/user-attachments/assets/36f0a2d2-fadc-40ae-8880-29cbb01489f8) |
 | ![Small_portrait_tibarn_fe09](https://github.com/user-attachments/assets/8f0c9321-daa1-49ae-a75c-07242a49e96f) | ![Small_portrait_ulki_fe09](https://github.com/user-attachments/assets/a7998e55-5323-4cc9-ad5c-6d2fd8a03157) |
 | ![Small_portrait_tibarn_fe09](https://github.com/user-attachments/assets/8f0c9321-daa1-49ae-a75c-07242a49e96f) | ![Small_portrait_janaff_fe09](https://github.com/user-attachments/assets/19ab9dc3-223e-439c-99e0-10ea58650c46) |
-| ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) | ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/0df64942-bc1b-4625-8474-05514f0294e4) |
+
+</td></tr> </table>
 
 ## Biorhythm Bonus
 
@@ -277,7 +290,8 @@ Tipically, this is not a really important mechanic to keep track of, except mayb
 
 ## Formulas
 
-Important formulas used during combat:
+### Important formulas used during combat
+
 * **Attack (Physical/Magical)**: STR/MAG + [(Weapon's Might + Triangle Bonus) + Weapon Effectiveness] + Support Bonus
 * **Damage Dealt**: (Attack (Physical/Magical) - Enemy's DEF/RES) + x3 if Critical
 * **Damage Taken**: DEF/RES + Support Bonus + Terrain Bonus
@@ -291,7 +305,8 @@ Important formulas used during combat:
 * **Critical Avoidability**: LCK + Support Bonus
 * **Combat Critical**: Player Unit's Critical Chance + Enemy Unit's Avoidability
 
-Explanation of some bonuses:\
+### Explanation of some bonuses
+
 **Triangle Bonus**: If a weapon is effective against enemy's weapon, **+10** and **+1**. Otherwise, **-10** and **-1**.\
 **Weapon Effectiveness**: If a weapon is effective against an enemy unit, **x2**. Otherwise, **x1**.\
 **Support Bonus**: If a unit is at least 3 spaces of distance near another a supported unit, they can get bonuses based on both unit's affinities and support level.\
