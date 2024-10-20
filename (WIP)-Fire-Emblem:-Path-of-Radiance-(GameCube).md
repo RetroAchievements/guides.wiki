@@ -24,12 +24,16 @@
 
 Welcome to the RA Guide for Fire Emblem: Path of Radiance! Released for the Gamecube in 2005, it was the first title of the Fire Emblem series that got released for consoles, as such it features 3D modoles and enviroments, voice acting and cutscenes. It is considered among the best titles of the series, along with its sequel, Fire Emblem: Radiant Dawn
 
-This Fire Emblem title takes place in the continent of Tellius, divided into different nations, inhabited by humans, known as Beorcs, and a new race known as Laguz, which are capable of transforming into beasts with an incredible power. The game deals with the many atrocities done by the Beorc race against the Laguz race, sparking hatred and conflict against one another.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3364a9cb-a320-416a-91bd-b1ee930566a5"/>
+</p>
+
+Fire Emblem: Path of Radiance takes place in the continent of Tellius, divided into different nations, inhabited by humans, known as Beorcs, and a new race known as Laguz, which are capable of transforming into beasts with an incredible power. The game deals with the many atrocities done by the Beorc race against the Laguz race, sparking hatred and conflict against one another.
 
 One of the continents, Daein, starts to invade Crimea to expand their territory, causing the princess of Crimea to escape. She later gets found by Ike and the Greil Mercenaries, and makes it their objective to support the princess and bring her back to the throne of Crimea, and help them fend off the assult of the Daein army.
 
 > [!WARNING]
-> This guide will be based around the hard difficulty. Each difficulty not only changes the stats of the enemies, but also the number of enemies and their position in each map, and also the availability of certain items held by enemies.
+> This guide will be based around the hard difficulty. Each difficulty not only changes the stats of the enemies, but also the number of enemies and their position in each map, and also the availability of certain items held by the enemies.
 
 # Roadmap
 
