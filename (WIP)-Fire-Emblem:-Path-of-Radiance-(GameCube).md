@@ -159,15 +159,37 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 ## Characters
 
-| Ike (Ranger) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+| ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) Ike (Ranger) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Stats | 19 | 5 | 1 | 6 | 7 | 6 | 5 | 0 | 9 | 9 |
 | Growth Rates | 75% | 50% | 20% | 50% | 55% | 35% | 40% | 40% |  |  |
+| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar | ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Lethe | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Elincia |  |  | |
 
-| Boyd (Fighter) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+<Details><Summary>Review</Summary>
+
+Ike is the lord of the game, making him an obligation to bring him in every map of the map. He doesn't start with much in particular and can only use swords, but does have really good growth rates, especially on his poor RES stat. Making sure that he gets level ups will ensure that he becomes really powerful, especially in maps where you can only rely on him due to story reasons, like in Chapter 27 and Final Chapter.What he might just need to be more self-sufficient would be just a Seraph Robe to increase his HP more and Talisman to increase his RES. A Secret Book to increase his SKL is to be considered if you want to make it more probable to trigger his signature skill, Aether.
+
+He is the only unit that has a unique Occult Scroll skill, Aether, an attack composed of two hits, one that heals (Sol), and one that ignores defence (Luna), making it a really powerful skill to give him. Ike can also use a combination of Wrath and Resolve, due to his high HP and decente defence, letting him annihilate every unit in the game, especially when he gets his signature weapon, Ragnell, letting him attacking from distance.
+
+The best support to get with Ike is with Oscar. Both are earth affinity, making the both of them get 30 Avoidance, a very substantial increase in dodge probability that can help both of them survive for longer. Soren is also another good candidate, not only giving him a bit of Avoidance but also giving it to Soren so that he can survive better, and the Attack bonus is fine.
+
+</Details>
+
+| ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/22fd3673-2d4e-4ab5-9fa6-b04b6db9c8d3) Boyd (Fighter) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Stats | 30 | 7 | 0 | 4 | 6 | 4 | 5 | 0 | 10 | 10 |
 | Growth Rates | 75% | 60% | 5% | 50% | 45% | 35% | 25% | 25% |  |  |
+| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki |  |  |  |  |  |  |
+
+<Details><Summary>Review</Summary>
+
+Boyd is Fighter that has really good growths in HP, STR and SPD, meaning he is bound to be a very strong unit if given enough levels. When advancing to a Warrior, he can also use Bows, giving him an alternative for ranged attack that is also effective against flying units. He might still want a Speedwing to increase his SPD so that he can attack enemies twice more consistently, or a Dracoshield for his DEF so that he can take more hits.
+
+He starts with the skill Tempest, that you are better off dropping it at first opportunity. It's not worth it to have the risk of decreasing his accuracy, considering that Axes are also not as accurate as other weapons. You could instead give him Wrath and Resolve, since he has the HP to have better chance of survival and to not be at risk of dying when activating it. The Occult Scroll will give him instead the skill Colossus, which when triggered it adds mode damage to the attack if the CON stat excels the CON of the enemy unit. Boyd does sport a good amount of CON, and you can use a Statue Fragment to increase this even further and getting a bigger bonus (he is basically the only one that could use them).
+
+None of the support options for Boyd are particularly good for him. Titania could give him Defence and Accuracy that can help him, while he himself can give that same bonus to Titania with his fire affinity, but Titania is a mounted unit, meaning she might not be always in range of Boyd, even ever. Mist can be a fine choice, though instead of accuracy she can give him Attack with her water affinity.
+
+</Details>
 
 ## Weapons
 
