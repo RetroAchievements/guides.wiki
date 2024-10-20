@@ -179,15 +179,16 @@ There are items that are known as stat boosters that can give to a unit some poi
 
 | Item | Effect |
 |---|---|
-| Seraph Robe | Increases HP by 7 points |
-| Energy Drop | Increases STR by 2 points |
-| Spirit Dust | Increases MAG by 2 points |
-| Secret Book | Increases SKL by 2 points |
-| Speedwing | Increases SPD by 2 points |
-| Draco Shield | Increases DEF by 2 points |
-| Talisman | Increases RES by 2 points |
-| Boots | Increases MOV by 2 points |
-| Statue Frag | Increases CON by 2 points |
+| ![Seraph Robe](https://github.com/user-attachments/assets/20e9e9c6-1a45-47b4-a3c0-c6a3045547d8) Seraph Robe | Increases HP by 7 points |
+| ![Energy Drop](https://github.com/user-attachments/assets/da1d433b-83ad-4c65-becb-5793be2a7749) Energy Drop | Increases STR by 2 points |
+| ![Spirit Dust](https://github.com/user-attachments/assets/1abe66f3-105a-41c2-8e56-242c36156c28) Spirit Dust | Increases MAG by 2 points |
+| ![Secret Book](https://github.com/user-attachments/assets/42878aca-bd8e-4258-a06a-ae3439103bf7)Secret Book | Increases SKL by 2 points |
+| ![Speedwing](https://github.com/user-attachments/assets/394635dc-e2d6-40e4-a49a-9a775ee40d33) Speedwing | Increases SPD by 2 points |
+| ![Ashera Icon](https://github.com/user-attachments/assets/76417c6b-926c-4570-841a-978ec69ad2d2) Ashera Icon | Increases LCK by 2 points |
+| ![Dracoshield](https://github.com/user-attachments/assets/8f40fd42-2bbf-44d4-abfb-623e6942100d) Draco Shield | Increases DEF by 2 points |
+| ![Talisman](https://github.com/user-attachments/assets/857de727-3f43-4c78-8873-5c90bf9e59a6) Talisman | Increases RES by 2 points |
+| ![Boots](https://github.com/user-attachments/assets/3e87a11d-1f4d-4536-adb0-f673fd76b965) Boots | Increases MOV by 2 points |
+| ![Statue Fragment](https://github.com/user-attachments/assets/6ecfefd2-9dfe-44bc-9a9b-8607102928ce) Statue Frag | Increases CON by 2 points |
 
 There are also items that are only available to you if you have beaten the game once, that can increase for a tiny amount the growth rates of a unit if equipped, making it more probable that they increase a certain stat when leveling up. These bands can either be found already equipped on certain units or instead equipped on certain enemies, requiring you to kill them in order to get them.
 
@@ -224,15 +225,24 @@ The bonuses from the support will depend on the type of affinity between both un
 
 For example, Ike (Fire) and Soren (Darkness) will both get +3 damage, and +7.5% to accuracy and avoidability, when their support is at level A.
 
-Some characters can have an extra support bonus based on the relationship with a specific character, which increases their critical chance, or nullifying critical attacks from enemy units. For example, if Oscar, Boyd, Rolf are together, all three get a boost of 10% in critical chance. Meanwhile, if Marcia is together with Tanith, they both will nullify any critical attacks from the enemies. Compared to the support bonuses, these bonuses only applay if the units are close together.
+Some characters can have an extra support bonus based on the relationship with a specific character, which increases their critical chance, or one unit protecting the other from critical hits. For example, if Oscar, Boyd, Rolf are together, all three get a boost of 10% in critical chance. Meanwhile, if Tanith is together with Tanith, she can nullify any critical attack aimed at Marcia. Compared to the support bonuses, these bonuses only applay if the units are close together.
 
 | Affinity | Critical Chance |
 |---|---|
-| Ike, Mist | +10% |
-| Oscar, Boyd, Rolf | +10% |
-| Rolf, Shinon | +5% |
-| Marcia, Makalov | +5% |
-
+| ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/f906dc62-0466-4a86-9917-d6fa574a31c0) ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/927eb8ed-aaab-4c23-9091-9ed5829af536) | +10% |
+| ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/fcd12f25-3341-4db6-a103-c09791a35081) ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a6e64788-49d6-40d0-a3e8-bd7d4945e861) ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/b9292fed-9a0c-4479-a8c4-2f74f8a438c2) | +10% |
+| ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/b9292fed-9a0c-4479-a8c4-2f74f8a438c2) ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/c8ffb59d-ed23-40e8-a317-ce5683f83fd7) | +5% |
+| ![Small_portrait_marcia_fe09](https://github.com/user-attachments/assets/36f0a2d2-fadc-40ae-8880-29cbb01489f8) ![Small_portrait_makalov_fe09](https://github.com/user-attachments/assets/5625afdd-772c-4381-a21e-fee419242c16) | +5% |
+| ![Small_portrait_calill_fe09](https://github.com/user-attachments/assets/8a94da0c-89cb-4413-83b9-ce93a5a4c924) ![Small_portrait_largo_fe09](https://github.com/user-attachments/assets/7568d951-f303-4d43-bea2-91395808cdd1) | +10% |
+| ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/e3c4d35a-9c8e-447b-a1f7-9b0d1403642d) | +5% |
+| ![Small_portrait_tormod_fe09](https://github.com/user-attachments/assets/f5bb727e-ad77-488c-8f92-e68f59bd5506) ![Small_portrait_muarim_fe09](https://github.com/user-attachments/assets/c1d70b98-f939-46cf-bc12-99dde307854e) | +10% |
+| ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/41dd07eb-d1fc-4820-bde0-1bdc964f47f8) ![Small_portrait_mordecai_fe09](https://github.com/user-attachments/assets/3813e960-4bfc-411f-a572-a709f514229e) | +5% |
+| ![Small_portrait_ulki_fe09](https://github.com/user-attachments/assets/a7998e55-5323-4cc9-ad5c-6d2fd8a03157) ![Small_portrait_janaff_fe09](https://github.com/user-attachments/assets/19ab9dc3-223e-439c-99e0-10ea58650c46) ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/571dc551-3d4c-4e6f-b64f-93ff1c8bf0a6) | +5% |
+| ![Small_portrait_tibarn_fe09](https://github.com/user-attachments/assets/8f0c9321-daa1-49ae-a75c-07242a49e96f) ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/27ced0ec-c8b6-4890-be50-a77e75260479) | +10% |
+| ![Small_portrait_naesala_fe09](https://github.com/user-attachments/assets/f6022a4a-c352-4d63-b700-0381548aa109) ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/571dc551-3d4c-4e6f-b64f-93ff1c8bf0a6) | +5% |
+| ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) ![Small_portrait_bastian_fe09](https://github.com/user-attachments/assets/f0219207-a363-48ae-9c2b-bb7f03b7082b) | +10% |
+| ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3)  ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/0df64942-bc1b-4625-8474-05514f0294e4) | +5% |
+| ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/e3c4d35a-9c8e-447b-a1f7-9b0d1403642d) | +10% |
 
 ## Biorhythm Bonus
 
