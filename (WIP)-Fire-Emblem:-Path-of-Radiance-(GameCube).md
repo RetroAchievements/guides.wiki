@@ -231,9 +231,9 @@ Further more, skills like Tempest and Serenity can change the amount of bonus yo
 
 Tipically, this is not a really important mechanic to keep track of, except maybe against some bosses where being able to hit them might be important.
 
-## Important Formulas
+## Formulas
 
-There are some calculations that are important to keep in mind that can determine different outcomes during a fight:
+Important formulas used during combat:
 * **Attack (Physical/Magical)**: STR/MAG + [(Weapon's Might + Triangle Bonus) + Weapon Effectiveness] + Support Bonus
 * **Damage Dealt**: (Attack (Physical/Magical) - Enemy's DEF/RES) + x3 if Critical
 * **Damage Taken**: DEF/RES + Support Bonus + Terrain Bonus
