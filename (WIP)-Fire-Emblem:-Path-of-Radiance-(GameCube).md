@@ -147,14 +147,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | Stats | 19 | 5 | 1 | 6 | 7 | 6 | 5 | 0 | 9 | 9 |
 | Growth Rates | 75% | 50% | 20% | 50% | 55% | 35% | 40% | 40% |  |  |
 
-Ike is the "Lord" of the game that you'll be obligated to deploy in every map. He is a solid unit that has good stats and growth rates all around, and can learn a powerful skill, Aether, which is composed of two hits, one that heals, and one that ignores defense, that can be very powerful with high enough SKL. He could just use 
-
 | Boyd (Fighter) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Stats | 30 | 7 | 0 | 4 | 6 | 4 | 5 | 0 | 10 | 10 |
 | Growth Rates | 75% | 60% | 5% | 50% | 45% | 35% | 25% | 25% |  |  |
-
-Boyd 
 
 ## Weapons
 
