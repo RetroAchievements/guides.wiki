@@ -175,6 +175,7 @@ Each unit has different stats, which can be different between each one of them. 
 * **Weight (WT)**: Determines the heaviness of the unit. If a unit has 2 points or more of WT compared to another unit, they are capable of rescuing that unit, or to shove them one space in front.
 * **Build/Constitution (CON)**: Determines the Weight of a unit.
 
+### Stat Boosters
 There are items that are known as stat boosters that can give to a unit some points in a specific stat. This can be useful if you feel like a unit is lacking in a certain stat, or if they could use more points in a specific stat to be able to do something. There are only a certain amount of them throughout the game, and can either be found in chests, villages, or on enemies.
 
 | Item | Effect |
@@ -190,6 +191,7 @@ There are items that are known as stat boosters that can give to a unit some poi
 | ![Boots](https://github.com/user-attachments/assets/3e87a11d-1f4d-4536-adb0-f673fd76b965) Boots | Increases MOV by 2 points |
 | ![Statue Fragment](https://github.com/user-attachments/assets/6ecfefd2-9dfe-44bc-9a9b-8607102928ce) Statue Frag | Increases CON by 2 points |
 
+### Bands (Only after beating the game once)
 There are also items that are only available to you if you have beaten the game once, that can increase for a tiny amount the growth rates of a unit if equipped, making it more probable that they increase a certain stat when leveling up. These bands can either be found already equipped on certain units or instead equipped on certain enemies, requiring you to kill them in order to get them.
 
 | Item | Effect |
@@ -225,8 +227,10 @@ The bonuses from the support will depend on the type of affinity between both un
 
 For example, Ike (Fire) and Soren (Darkness) will both get +3 damage, and +7.5% to accuracy and avoidability, when their support is at level A.
 
+### Special Support Bonus
 Some characters can have an extra support bonus based on the relationship with a specific character, which increases their critical chance, or one unit protecting the other from critical hits. For example, if Oscar, Boyd, Rolf are together, all three get a boost of 10% in critical chance. Meanwhile, if Tanith is together with Tanith, she can nullify any critical attack aimed at Marcia. Compared to the support bonuses, these bonuses only applay if the units are close together.
 
+**Support Bonus (Critical Chance)**
 | Affinity | Critical Chance |
 |---|---|
 | ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/f906dc62-0466-4a86-9917-d6fa574a31c0) ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/927eb8ed-aaab-4c23-9091-9ed5829af536) | +10% |
@@ -243,6 +247,19 @@ Some characters can have an extra support bonus based on the relationship with a
 | ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) ![Small_portrait_bastian_fe09](https://github.com/user-attachments/assets/f0219207-a363-48ae-9c2b-bb7f03b7082b) | +10% |
 | ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3)  ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/0df64942-bc1b-4625-8474-05514f0294e4) | +5% |
 | ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/e3c4d35a-9c8e-447b-a1f7-9b0d1403642d) | +10% |
+
+**Support Bonus (Critical Protection)**
+| Unit | Protects |
+|---|---|
+| ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/f906dc62-0466-4a86-9917-d6fa574a31c0) | ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/e39aaa98-d19f-474a-a492-8a785c5e883d) |
+| ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) | ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) |
+| ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) | ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/e3c4d35a-9c8e-447b-a1f7-9b0d1403642d) |
+| ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) | ![Small_portrait_bastian_fe09](https://github.com/user-attachments/assets/f0219207-a363-48ae-9c2b-bb7f03b7082b) | ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/e3c4d35a-9c8e-447b-a1f7-9b0d1403642d) |
+| ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) | ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/0df64942-bc1b-4625-8474-05514f0294e4) |
+| ![Small_portrait_tanith_fe09](https://github.com/user-attachments/assets/12b22ba6-bdfa-41da-8c3b-7c5b87132892) | ![Small_portrait_marcia_fe09](https://github.com/user-attachments/assets/36f0a2d2-fadc-40ae-8880-29cbb01489f8) |
+| ![Small_portrait_tibarn_fe09](https://github.com/user-attachments/assets/8f0c9321-daa1-49ae-a75c-07242a49e96f) | ![Small_portrait_ulki_fe09](https://github.com/user-attachments/assets/a7998e55-5323-4cc9-ad5c-6d2fd8a03157) |
+| ![Small_portrait_tibarn_fe09](https://github.com/user-attachments/assets/8f0c9321-daa1-49ae-a75c-07242a49e96f) | ![Small_portrait_janaff_fe09](https://github.com/user-attachments/assets/19ab9dc3-223e-439c-99e0-10ea58650c46) |
+| ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) | ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/0df64942-bc1b-4625-8474-05514f0294e4) |
 
 ## Biorhythm Bonus
 
@@ -291,7 +308,7 @@ Explanation of some bonuses:\
 * Horse Knights and Pegasus Knights are the best units in the game, due to having high movement and generally having good stats. Pegasus Knights can also move anywhere in the map, giving more map coverage. They also possess the innate canto ability, where it lets them move again after attacking based on how much movement they have left from before attacking, if they have moved at all.
 * Thieves are able to steal any item an enemy unit has that is not equipped if they have at the least 1 SPD more than the enemy unit, and also if they have 1 STR more than the WT stat of the weapon they want to steal. Prioritize stealling important items and weapons that are not often found in the game (Physic, Elixir), and if a map has nothing worth of note, do not feel obligated to bring the thief in the map (unless you want to give them EXP or build support).
 * You can highlight the enemy units' movement and attack range while it is your turn, up to how many you wish to highlight. This can greatly help you make decisions on where to move your units. Though some enemy units won't move at all, like in most cases with the bosses.
-* Rather than trying to level up every character at your disposal, select a few of them and give them all the resources to make them good. To progress through the game, you will need at the least 10, covering all the classes available in the game.
+* Rather than trying to level up every character at your disposal, select just a few of them, so that they make better use of the resources. To progress through the game, you will need at the least 10, covering all the classes available in the game.
 * Support Level, although not exactly a necessity to beat the game even on hard, can give a great boost to your units' stats when they're in at least 3 spaces of proximity. One example is Ike and Oscar's A support, which grants them 30% evasion when together, allowing them to basically dodge any attack more often.
 * Weapon Level is extremely important for making units use the highest level weapons, like the Silver Weapons. Best and only way to level it up is to make that unit fight repeatedly with that type of weapon. Whenever possible, make units use specific weapons when fighting so that they can use better weapons later on.
 * Stat Booster items can either be used to cover a unit's weakness or to fix a unit's bad stat due to a bad level up, while Bands, if you're playing on a completed save file, can be used to make it more probable for a unit to gain a certain stat when leveling up that they might need. In the end, you can use them how you wish.
