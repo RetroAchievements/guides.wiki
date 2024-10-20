@@ -138,9 +138,9 @@ Trial Maps will let you use characters that you've used up until the final chapt
 * [Stranded (10)](https://retroachievements.org/achievement/400732)
 * [Hostage (10)](https://retroachievements.org/achievement/400733)
 
-## General
+# General
 
-### Characters
+## Characters
 
 | Ike (Ranger) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -156,9 +156,9 @@ Ike is the "Lord" of the game that you'll be obligated to deploy in every map. H
 
 Boyd 
 
-### Weapons
+## Weapons
 
-### Stats
+## Stats
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c8044696-7692-485f-b46a-d5eb5c12d723"/>
@@ -205,7 +205,7 @@ There are also items that are only available to you if you have beaten the game 
 | Pegasus Band | +5% LCK, +5% RES |
 | Wyvern Band | +5% STR, +5% DEF |
 
-### Support Bonus
+## Support Bonus
 
 The support system in this game is similiar to other games, but works a bit differenly in Path of Radiance. Units that have a support can simply increase it by being deployed on the same map for a certain amount of time, with no need to be close with each other all the time. They also need to have a support conversation in the base to increase said level, once they've been in enough maps together. Each unit can also at most have 5 support levels between in total, with any amount of units.
 
@@ -213,7 +213,7 @@ The bonuses gotten from the support will depend on the affinity between both uni
 
 Some characters can have an extra support bonus based on the relationship with a specific character, which increases their critical chance, or nullifying critical attacks from enemy units. For example, if Oscar, Boyd, Rolf are together, all three get a boost of 10% in critical chance. Meanwhile, if Marcia is together with Tanith, they both will nullify any critical attacks from the enemies.
 
-### Biorhythm Bonus
+## Biorhythm Bonus
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/06675249-a262-4c99-8264-3468b7f688f7"/>
@@ -231,7 +231,7 @@ Further more, skills like Tempest and Serenity can change the amount of bonus yo
 
 Tipically, this is not a really important mechanic to keep track of, except maybe against some bosses where being able to hit them might be important.
 
-### Important Formulas
+## Important Formulas
 
 There are some calculations that are important to keep in mind that can determine different outcomes during a fight:
 * **Attack (Physical/Magical)**: STR/MAG + [(Weapon's Might + Triangle Bonus) + Weapon Effectiveness] + Support Bonus
@@ -254,6 +254,21 @@ Explanation of some bonuses:\
 **Biorhythm Bonus**: Random factor that can be consulted in the unit's stats page at any time. If good, **+5**, or **+10** with the skill **Tempest**, or **+2** with the skill **Serenity**. Otherwise, **-5**, or **-10** with the skill **Tempest**, or **-2** with the skill **Serenity**.\
 **Terrain Bonus**: Some terrain can either give **+10 Avoidability** or **+1 Defense** or both. Flying units can't get these bonuses.\
 **Critical Bonus**: If the unit is a Swordmaster, a Berserker, or a Sniper, **+15**.
+
+# Tips and Tricks
+
+* Horse Knights and Pegasus Knights are the best units in the game, due to having high movement and generally having good stats. Pegasus Knights can also move anywhere in the map, giving more map coverage. They also possess the innate canto ability, where it lets them move again after attacking based on how much movement they have left from before attacking, if they have moved at all.
+* Thieves are able to steal any item an enemy unit has that is not equipped if they have at the least 1 SPD more than the enemy unit, and also if they have 1 STR more than the WT stat of the weapon they want to steal. Prioritize stealling important items and weapons that are not often found in the game (Physic, Elixir), and if a map has nothing worth of note, do not feel obligated to bring the thief in the map (unless you want to give them EXP or build support).
+* You can highlight the enemy units' movement and attack range while it is your turn, up to how many you wish to highlight. This can greatly help you make decisions on where to move your units. Though some enemy units won't move at all, like in most cases with the bosses.
+* Rather than trying to level up every character at your disposal, select a few of them and give them all the resources to make them good. To progress through the game, you will need at the least 10, covering all the classes available in the game.
+* Support Level, although not exactly a necessity to beat the game even on hard, can give a great boost to your units' stats when they're in at least 3 spaces of proximity. One example is Ike and Oscar's A support, which grants them 30% evasion when together, allowing them to basically dodge any attack more often.
+* Weapon Level is extremely important for making units use the highest level weapons, like the Silver Weapons. Best and only way to level it up is to make that unit fight repeatedly with that type of weapon. Whenever possible, make units use specific weapons when fighting so that they can use better weapons later on.
+* Stat Booster items can either be used to cover a unit's weakness or to fix a unit's bad stat due to a bad level up, while Bands, if you're playing on a completed save file, can be used to make it more probable for a unit to gain a certain stat when leveling up that they might need. In the end, you can use them how you wish.
+* The contents of the shop whill change in each chapter, and sometimes a certain weapon won't be available until at least 2 chapters later. Make sure to always store some extra weapons for safety, especially in the case of Handaxes and Javelins.
+* Always check your inventory for the status of your weapons or items, and sell anything that you don't need. More importantly, sell any Gem that you get immediately when possible, since they're only useful to be sold for funds.
+* Weapons that you would want to make in the Forge are Iron Spears and Iron Axes, or their Steel variant when available and if the funds permit it. This is because they are the more widely used. Exception to this might be some Tomes, if their effectiveness is requires in some maps.
+* Increasing MT in the forge is the only stat change worth considering. The only exception is decreasing WT, when you're considering bringing a unit that does not have enough STR to not have their Attack Speed penalized.
+* Bonus EXP can be very useful to level up units, without requiring them to be always in any fight, and can help you promoting them easily, by just leveling them up again when at level 20. Though it is not suggested to always go for the maximum possible BEXP in any map, since in some cases it may not be too difficult to do so.
 
 # Walktrough
 
