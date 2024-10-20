@@ -22,6 +22,12 @@
 
 # Presentation
 
+Welcome to the RA Guide for Fire Emblem: Path of Radiance! Released for the Gamecube in 2005, it was the first title of the Fire Emblem series that got released for consoles, as such it features 3D modoles and enviroments, voice acting and cutscenes. It is considered among the best titles of the series, along with its sequel, Fire Emblem: Radiant Dawn
+
+This Fire Emblem title takes place in the continent of Tellius, divided into different nations, inhabited by humans, known as Beorcs, and a new race known as Laguz, which are capable of transforming into beasts with an incredible power. The game deals with the many atrocities done by the Beorc race against the Laguz race, sparking hatred and conflict against one another.
+
+One of the continents, Daein, starts to invade Crimea to expand their territory, causing the princess of Crimea to escape. She later gets found by Ike and the Greil Mercenaries, and makes it their objective to support the princess and bring her back to the throne of Crimea, and help them fend off the assult of the Daein army.
+
 > [!WARNING]
 > This guide will be based around the hard difficulty. Each difficulty not only changes the stats of the enemies, but also the number of enemies and their position in each map, and also the availability of certain items held by enemies.
 
@@ -29,11 +35,9 @@
 
 ## Beat the Game
 
-Beating the game requires to go through each chapter of the game, up until the last chapter, Final Chapter: Repatriation. Each chapter will have an achievement related to completing them, except for Prologue and Epilogue.
+Beating the game will require to go through each chapter of the game, with one achievement related to beating them, and the final one about beating the Final Chapter: Repatriation.
 
 We'll also be playing on hard difficulty to earn the missable achievements about beating specific chapter and the entire game in hard difficulty. You can play through the game on a lower difficulty if you need to familiarize a bit with the game, but some information on this guide may not be accurate on any difficulty other than hard difficulty.
-
-This guide will be set-up to be a guide for each of the chapters in the game, giving you all the information you'll need for each of them, a suggested strategy to beat them, and of course any information about getting any achievement that may be in them.
 
 ## Missables
 
