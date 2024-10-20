@@ -172,7 +172,7 @@ Trial Maps will let you use characters that you've used up until the final chapt
 Each unit has different stats, which can be different between each one of them. They are as follows:
 * **Strenght (STR)**: Determines the amount of damage dealt with physical weapons (Swords, Axes, Spears, Bows). It also determines if your attack speed is penalized if there is a difference between this stat and the Weight stat of the weapon used.
 * **Magic (MAG)**: Determines the amount of damage dealt with magical weapons (Fire, Wind, Thunder, Light, elemental weapons). It also determines the amount of healing done with staves, and the range or the accuracy of certain Staves' effects.
-* **Defense (DEF)**: Determines how much damage from physical weapons is lessened.
+* **Defence (DEF)**: Determines how much damage from physical weapons is lessened.
 * **Resistance (RES)**: Determines how much damage from magical weapons is lessened.
 * **Skill (SKL)**: Determines the accuracy of the unit's attack and the probability of doing critical hits. Also determines the probability of a skill's activation and the probability of landing staves' effects.
 * **Speed (SPD)**: Determines the capability of the unit to dodge enemey's attacks, and the possibility of performing an extra attack against enemy units.
@@ -311,7 +311,7 @@ Tipically, this is not a really important mechanic to keep track of, except mayb
 **Weapon Effectiveness**: If a weapon is effective against an enemy unit, **x2**. Otherwise, **x1**.\
 **Support Bonus**: If a unit is at least 3 spaces of distance near another a supported unit, they can get bonuses based on both unit's affinities and support level.\
 **Biorhythm Bonus**: Random factor that can be consulted in the unit's stats page at any time. If good, **+5**, or **+10** with the skill **Tempest**, or **+2** with the skill **Serenity**. Otherwise, **-5**, or **-10** with the skill **Tempest**, or **-2** with the skill **Serenity**.\
-**Terrain Bonus**: Some terrain can either give **+10 Avoidability** or **+1 Defense** or both. Flying units can't get these bonuses.\
+**Terrain Bonus**: Some terrain can either give **+10 Avoidability** or **+1 Defence** or both. Flying units can't get these bonuses.\
 **Critical Bonus**: If the unit is a Swordmaster, a Berserker, or a Sniper, **+15**.
 
 # Tips and Tricks
@@ -657,7 +657,7 @@ Soren will be the first mage you'll recruit in the game. Due to his capability o
 
 Because of the large number of enemies and you now having 2 units that are fragile (Rhys and Soren), you need to make sure they are out of harm's way by blocking all the enemies with your other units, and to also not be in range of Archers, that can attack from two spaces of distance. Even Shinon can be used for this, since he's "technically" overleveled for them to deal serious damage. Do try to make use of the Thickets or Healheadges if needed, to lower the amount of damage that the enemy units inflict on you.
 
-The boss this time around is an armored unit. They have higher defense but low resistance, which means they're vulnerable to magic. Ike can kill him by using the Regal Sword, which grants him effective damage against Knights and Armored units. You can also take him down with Titania (which is a waste), or by using Soren, though the boss has a Javelin, which can be a bit dangerous for him and his 2 defense.
+The boss this time around is an armored unit. They have higher defence but low resistance, which means they're vulnerable to magic. Ike can kill him by using the Regal Sword, which grants him effective damage against Knights and Armored units. You can also take him down with Titania (which is a waste), or by using Soren, though the boss has a Javelin, which can be a bit dangerous for him and his 2 defence.
 
 Killing the boss will finish the chapter and give you the achievement [The War Begins](https://media.retroachievements.org/Badge/460348.png), however you should try to kill all the enemies here with the units that you want to build up, as there is a good amount of EXP here.
 
@@ -731,7 +731,7 @@ Because we are playing on hard difficulty, this map will have fog of war, meanin
 
 The objective of the map is to not let any enemy unit move towards the location for 6 turns. Almost all of the enemy units will move towards this location to try to capute it. You don't need to kill all of the enemies to finish the chapter, which typically in this type of map has many of them rushing in, with also reinforcements at different intervals. You need to just make sure nobody caputers the green point on the map under the allocated amount of turns.
 
-Have Ike defend the road to the west, since the one south has many soldiers with lances that can hurt him badly, and he can use the Healhedges for more survival. Despite Boyd being a Fighter, you probably would want him to the left, since he doesn't really have a high defense to take one many units. One of the enemy Fighters to the west has an Hammer, a weapon that is effective against Knights like Gatrie, so have him defend the south road instead to be safe. Oscar and Titania can be put to defend the south road, especially if you have the Javelin and Hand Axe from previous chapters to take care of the Archers. Meanwhile Shinon and Soren can either be used to kill low HP enemies or to weaken them enough to be killed by your other units, plus Shinon can technically be used to block the enemies, since he does have higher stats for this map.
+Have Ike defend the road to the west, since the one south has many soldiers with lances that can hurt him badly, and he can use the Healhedges for more survival. Despite Boyd being a Fighter, you probably would want him to the left, since he doesn't really have a high defence to take one many units. One of the enemy Fighters to the west has an Hammer, a weapon that is effective against Knights like Gatrie, so have him defend the south road instead to be safe. Oscar and Titania can be put to defend the south road, especially if you have the Javelin and Hand Axe from previous chapters to take care of the Archers. Meanwhile Shinon and Soren can either be used to kill low HP enemies or to weaken them enough to be killed by your other units, plus Shinon can technically be used to block the enemies, since he does have higher stats for this map.
 
 You should also take note that there are Archers, Spear Knights and Sword Knights here, and they can surprise you if you're not careful with your positioning and potentially kill Soren or Rhys. Always make sure to block the roads with your most resistant units, and that there is no risk of enemy Archers bein nerby.
 
@@ -823,7 +823,7 @@ This chapter has the particularity where enemies won't be moving towards you unt
 
 If you still have the Hammer, that can be put to good use against the Knights, or even the Regal Sword of Ike can be used. Oscar can be very useful against the Mage on the right, though it should not that problematic for everyone except Boyd.
 
-The boss this time around is an Halberdier, a promotion of the Soldier class, and it does have respectable defense and resistance, on top of a good speed. The Short Spear makes it so that Soren won't be able to safely attack him, so instead have Titania whittle him down, and preferably have someone else finish him off.
+The boss this time around is an Halberdier, a promotion of the Soldier class, and it does have respectable defence and resistance, on top of a good speed. The Short Spear makes it so that Soren won't be able to safely attack him, so instead have Titania whittle him down, and preferably have someone else finish him off.
 
 Killing the boss will earn you the achievement [Escaping the Homeland](https://retroachievements.org/achievement/394776).
 
@@ -1011,7 +1011,7 @@ First things first, make a save for this chapter, so that we can get one achieve
 _Clear 'Despair and Hope' using only Ike_
 </pre></big>
 
-It may sound scary, but actually not that much. You'd simply want Ike as high level as possible so that he survives all 8 turns. It doesn't really matter if he can't kill anyone, and you can even take off his weapons so that he doesn't waste their usage. To reliably resist for 8 turns, Ike would need to have at the least 10 or more points in DEF and SPD, which he should get at level 15 or so. If he has lower SPD, consider using a Speedwing on him, and also consider using a Seraph Robe to increase his HP to make him survive better. Naturally, do give him a multitude of Vulneraries (or the Elixir if you still have that) so he can heal himself. The defense point does heal him for 3 HP, which can be useful.
+It may sound scary, but actually not that much. You'd simply want Ike as high level as possible so that he survives all 8 turns. It doesn't really matter if he can't kill anyone, and you can even take off his weapons so that he doesn't waste their usage. To reliably resist for 8 turns, Ike would need to have at the least 10 or more points in DEF and SPD, which he should get at level 15 or so. If he has lower SPD, consider using a Speedwing on him, and also consider using a Seraph Robe to increase his HP to make him survive better. Naturally, do give him a multitude of Vulneraries (or the Elixir if you still have that) so he can heal himself. The defence point does heal him for 3 HP, which can be useful.
 
 As far as strategy goes, you just either skip your turn or make him use a Vulnerary everytime he is missing 10 HP. Like mentioned before, it doesn't matter if he kills anybody, and unequipping his weapon would also make sure nobody attacks him twice too, besides not using his weapons. At the end of turn 8, if Ike survies, you'll earn the achievement.
 
@@ -1026,7 +1026,7 @@ Among the enemy units, there is Ilyana, to the north of the map. She will move t
 _Recruit Ilyana_
 </pre></big>
 
-As this is a defense chapter, you need to defend the other entrances so that enemies won't run you over. For the right side, Oscar would be best, even if he can't kill the Knights, if you put him right in front of the stairs he won't be attacked by two enemies at a time (excluding the one archer with a Longbow, but it won't do that much to him). For the lower path, you can put either Boyd or Titania. If you put Titania, you would also have a chance to defeat all the Knights down there, and even go after the Priest and the Boss with an Hammer to grab their items, though it is not necessary to do.
+As this is a defence chapter, you need to defend the other entrances so that enemies won't run you over. For the right side, Oscar would be best, even if he can't kill the Knights, if you put him right in front of the stairs he won't be attacked by two enemies at a time (excluding the one archer with a Longbow, but it won't do that much to him). For the lower path, you can put either Boyd or Titania. If you put Titania, you would also have a chance to defeat all the Knights down there, and even go after the Priest and the Boss with an Hammer to grab their items, though it is not necessary to do.
 
 Make sure that everyone has Vulneraries, and that Rhys is at no risk of being targeted by any Archers or being rushed down by a Knight, and you'll be able to survive and finish the map. This will also result in earning the achievement [Backed into a Corner](https://retroachievements.org/achievement/394824).
 
@@ -1108,7 +1108,7 @@ You need to be fast to reach the two houses top-left, before the Bandits get to 
 
 The "boss", Nedata, is very tanky and also kind of strong, so make sure to have eliminated all the other enemies and that your units are healthy enough to take some hits from him. You can use Soren or Ilyana to attack him from afar, since he won't be able to respond to ranged attacks. That would make it safer to kill him with your closed range units. Also, make use of the fact that his movements, and the Bandit's, is reduced when moving on sea, making it easier to block his way.
 
-On turn 3, Marcia will appear again to the right side of the map. You don't really need to go after her, as she will just try to move to Ike and recruit herself by talking to him by herself. Let her do so, and you'll get the following achievement, [On Wings (5)](https://retroachievements.org/achievement/394828). As a reminder, you need to have talked to her in chapter 3 to make her appear in this chapter.
+On turn 3, Marcia will appear again to the right side of the map. You don't really need to go after her, as she will just try to move to Ike and recruit herself by talking to him by herself. Let her do so, and you'll get the following achievement, [On Wings](https://retroachievements.org/achievement/394828). As a reminder, you need to have talked to her in chapter 3 to make her appear in this chapter.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460423.png">
 
@@ -1123,7 +1123,7 @@ Make sure to not go through the red line unless you're sure to be ready. Have bo
 
 The actual boss, Kotaff, has a Knight Killer, which he can easily kill Titania with it. The boss does not move, so you can just attack him from the distance to take less damage. Since he has the Knight Killer equipped, one thing you can do is have Titania and Oscar attack with Javelins or Hand Axes, and reposition them away from his Javelin's attack range. This way, he'll be stuck with the Knight Killer, with no possibility to counterattack. Because of this, Soren and Ilyana can safely attack him, as long as you do rescue or push them away from the boss.
 
-When defeated, have Ike seize the point to finish the map. You'll also earn [Pirates! (5)](https://retroachievements.org/achievement/394827).
+When defeated, have Ike seize the point to finish the map. You'll also earn [Pirates!](https://retroachievements.org/achievement/394827).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460422.png">
 
