@@ -197,7 +197,7 @@ None of the support options for Boyd are particularly good for him. Titania coul
 | Growth Rates | 55% | 45% | 20% | 50% | 45% | 30% | 35% | 30% |  |  |
 | Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Tanith |  |  |  |  |  |  |
 
-</Details><Summary>Review</Summary>
+<Details><Summary>Review</Summary>
 
 Oscar is well balanced all around, both in damage and defence, and his growth rates are also evenly spread, which makes him a really good unit to bring with you. Early game he can have difficulties, but keep in mind that the other cavelier, Titania, is promoted, while he is not. He doesn't need much except for an Ashera Icon to increase his LCK. and make it less probable to take crits from enemies. I would suggest to keep any stat boosters to fix his stats, if he gets some bad level ups.
 
@@ -213,13 +213,13 @@ Ike is certainly a good option for support, and so is Tanith, both earth affinit
 | Growth Rates | 80% | 45% | 25% | 60% | 50% | 45% | 40% | 45% |  |  |
 | Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist |  |  |  |  |  |  |
 
-</Details><Summary>Review</Summary>
+<Details><Summary>Review</Summary>
 
 Titania is your "Jagen", as in your pre-promoted starting unit. Her usage is to get you out of difficult situations and deal with any bosses that can pose some problems for you, with her higher than intended stats for the first chapters of the game. However, contrary to the Jagens of other games, she has good growth rates, meaning that she is still a good unit to use throughout the game, even dare say among the best ones. Worth consideration is to also have her level up her spear level, so that she can also use other powerful spears and Silver Lances. She can feel like a bit lacking in STR later in the game, so you could give her an Energy Drop to give her more STR, or a Draco Shield and a Talisman if you feel like she needs to be more tanky with either a boost in DEF or RES.
 
 She starts with the skill Counter. It is not an ability that will be noticeable at all, because of how rare it is to activate it and how low the damage pushed back to the enemy is. You could instead give her an Occult Scroll and have her learn Sol, giving her a better survival.
 
-If you promote Mist, she can be a good support for Titania, by giving her attack and defence, although you probably won't be able to bring the support to A level due to the achievement [What Side Are You On?](https://retroachievements.org/achievement/406780). You could also consider Boyd, though issue where he won't be able to be near Titania all the time might occur,
+If you promote Mist, she can be a good support for Titania, by giving her attack and defence, although you probably won't be able to bring the support to A level due to the achievement [What Side Are You On?](https://retroachievements.org/achievement/406780). You could also consider Boyd, though issues where he won't be able to be near Titania all the time might occur.
 
 </Details>
 
