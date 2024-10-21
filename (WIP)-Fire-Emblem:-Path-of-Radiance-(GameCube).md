@@ -223,6 +223,22 @@ If you promote Mist, she can be a good support for Titania, by giving her attack
 
 </Details>
 
+| Rhys (Priest) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Stats | 22 | 0 | 10 | 8 | 5 | 8 | 0 | 14 | 8 | 8 |
+| Growth Rates | 40% | 5% | 60% | 50% | 40% | 50% | 25% | 55% |  |  |
+| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki |  |  |  |  |  |
+
+<Details><Summary>Review</Summary>
+
+Rhys is your first Priest of the game. It's very difficult to not consider him useful, since having someone that uses the different staves of the game is always helpful. Compared to the other staff user of the game, Mist (and Soren if you give him the ability to use Staves on promotion), Rhys' promotion makes him a Bishop, and gaining access to the Light Tomes, which uses the Staff Level to determine what level of Light Tomes he can use. Sadly, these tomes don't have any afficiency like other tomes, and usually have low MT, amounting to nothing most of the time for damage. Usually he should not be in the front lines at all, but you may consider giving him a Seraph Robe to make him survive better against some attacks.
+
+Serenity is the opposite of Tempest, halving the amount of bonus or penalty Rhys gets from the Biorhythm. It is not particularly useful to him, but it is neither detrimental to him either. He can make use of the skill he can get from the Occult Scroll, Flare, but the skill itself is not that useful, since only so few units deal magic damage.
+
+None of the support options for Rhys are beneficial to him directly, since he is better off either not attacking or being away from any confrontation, supporting his allies. You can however consider supporting Mia, since they are both fire affinity, meaning Mia gets 3 attack and 3 accuracy with Rhys, that is if you're using her of course.
+
+</Details>
+
 ## Weapons
 
 ## Stats
@@ -231,7 +247,7 @@ If you promote Mist, she can be a good support for Titania, by giving her attack
   <img src="https://github.com/user-attachments/assets/c8044696-7692-485f-b46a-d5eb5c12d723"/>
 </p>
 
-Each unit has different stats, which can be different between each one of them. They are as follows:
+Each unit has different stats that determine each one's strenght and weakness. They are as follows:
 * **Strenght (STR)**: Determines the amount of damage dealt with physical weapons (Swords, Axes, Spears, Bows). It also determines if your attack speed is penalized if there is a difference between this stat and the Weight stat of the weapon used.
 * **Magic (MAG)**: Determines the amount of damage dealt with magical weapons (Fire, Wind, Thunder, Light, elemental weapons). It also determines the amount of healing done with staves, and the range or the accuracy of certain Staves' effects.
 * **Defence (DEF)**: Determines how much damage from physical weapons is lessened.
