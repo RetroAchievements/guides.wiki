@@ -223,7 +223,7 @@ If you promote Mist, she can be a good support for Titania, by giving her attack
 
 </Details>
 
-| Rhys (Priest) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+| ![Small_portrait_rhys_fe09](https://github.com/user-attachments/assets/3dfb9d9d-e793-4224-a528-5d0f1a8fb3a4) Rhys (Priest) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Stats | 22 | 0 | 10 | 8 | 5 | 8 | 0 | 14 | 8 | 8 |
 | Growth Rates | 40% | 5% | 60% | 50% | 40% | 50% | 25% | 55% |  |  |
