@@ -195,7 +195,7 @@ None of the support options for Boyd are particularly good for him. Titania coul
 |---|---|---|---|---|---|---|---|---|---|---|
 | Stats | 26 | 6 | 1 | 6 | 7 | 5 | 8 | 0 | 10 | 33 |
 | Growth Rates | 55% | 45% | 20% | 50% | 45% | 30% | 35% | 30% |  |  |
-| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike |  | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Tanith |  |  |  |  |  |
+| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Tanith |  |  |  |  |  |  |
 
 </Details><Summary>Review</Summary>
 
@@ -211,7 +211,7 @@ Ike is certainly a good option for support, and so is Tanith, both earth affinit
 |---|---|---|---|---|---|---|---|---|---|---|
 | Stats | 33 | 12 | 4 | 13 | 14 | 11 | 11 | 7 | 8 | 31 |
 | Growth Rates | 80% | 45% | 25% | 60% | 50% | 45% | 40% | 45% |  |  |
-| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike |  | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist |  |  |  |  |  |
+| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist |  |  |  |  |  |  |
 
 </Details><Summary>Review</Summary>
 
