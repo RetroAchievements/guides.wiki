@@ -241,6 +241,47 @@ None of the support options for Rhys are beneficial to him directly, since he is
 
 ## Weapons
 
+### Weapon Triangle
+
+The weapon triangle dictates wether a unit will be at an advantage or in a disadvantage against the enemy unit based on the weapons they have equipped. A unit whose weapon is at an advantage gets **+1 damage** and **+10 accuracy**, but if at a disadvantage they instead suffer **-1 damage** and **-10 accuracy**. For example, Swords are at an advantage against Axes, but at a disadvantage against Spears. Only exception to the rule are the Bows and the Knifes, who are considered outliers, therefore neutral. There is also a variant of the triangle involving Tomes, with the same concept. Fire has an advantage againt Wind, but suffers a disadvantage against Thunder. In this case too, Light is considered neutral in this triangle.
+
+<table>
+<tr><th> Weapon Triangle </th><th> Magic Triangle </th></tr>
+<tr><td>
+
+| Weapon | Advantage | Disadvantage |
+|---|---|---|
+| ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears |
+| ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords |
+| ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes |
+| ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) Bows | Neutral | Neutral |
+| ![Knife](https://github.com/user-attachments/assets/52a9f54f-8c9b-44d0-ad7d-43d394601d55) Knife | Neutral | Neutral |
+
+</td><td>
+
+| Weapon | Advantage | Disadvantage |
+|---|---|---|
+| ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder |
+| ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire |
+| ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind |
+| ![Lumina](https://github.com/user-attachments/assets/3e355718-b332-4ee9-86c7-2d9f5a58935f) Light | Neutral | Neutral |
+
+</td></tr> </table>
+
+One particularity about Knifes and Light Tomes is that they can only be used through class specific skills. Thieves/Assassins and Sages are the only ones capable of using Knifes (Sage can choose to learn Staves instead), while only Bishop, promotion of Priest, can learn Lumina, or Light Tomes. For the purpose of level weapon, the Lumina skill will use the weapon level of Staves to determine which level of Light Tome the unit can use.
+
+### Weapon Effectiveness
+
+There are certain weapons that can increase the damage by x2 against certain type of units. The most usual weapon that offers this is the Bow, which doubles the damage done against flying units (Pegasus Knights, Wyvern Rider, Hawk Laguz, Raven Laguz), or the Regal Blade of Ike, that has an effectiveness against Knights and Mounted Units (Lance Knights, Axe Knights, Sword Knights, Bow Knights, Paladins, Valkyrie). In Path of Radiance, there is also another type of weapon, the Laguz series weapons, that offer a damage effectiveness against Laguz enemies of any type.
+
+| | ![Armor](https://github.com/user-attachments/assets/1ddc7bbc-0d67-45d6-9977-0456e3db2761) Armor | ![Horse](https://github.com/user-attachments/assets/ec70f98f-1799-498b-87ac-9ab7a8186ac5) Horse | ![Pegasus Knight](https://github.com/user-attachments/assets/8ac5f958-eae5-494f-a7eb-210f8c426a03) Pegasus ![Wyvern](https://github.com/user-attachments/assets/cd1f7844-b15d-42f4-b79f-fb1fe834ec70) Wyvern | ![Beast](https://github.com/user-attachments/assets/b108949c-c021-4b80-a25b-37a1cc55b774) Laguz (Beast) | ![Bird](https://github.com/user-attachments/assets/afc19d9e-a8bd-42d8-8e25-94d5f0164952) Laguz (Bird) | ![Dragon](https://github.com/user-attachments/assets/f656d9cf-d307-4b20-bb18-ab19311ea89d) Laguz (Dragon)|
+|---|---|---|---|---|---|---|
+| ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) **Swords** | ![Armorslayer](https://github.com/user-attachments/assets/0495783f-6c9c-4488-b4b4-536752947e5f) Armorslayer | ![Longsword](https://github.com/user-attachments/assets/44bf3b0c-2765-4bc2-8395-239dfdef56da) Long Sword | ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword | ![Laguzslayer](https://github.com/user-attachments/assets/da416a88-5fc3-4401-8f98-1c7400a3949c) Laguzslayer | ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword ![Laguzslayer](https://github.com/user-attachments/assets/da416a88-5fc3-4401-8f98-1c7400a3949c) Laguzslayer | ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword | ![Laguzslayer](https://github.com/user-attachments/assets/da416a88-5fc3-4401-8f98-1c7400a3949c) Laguzslayer |
+
+### Forge
+
+
+
 ## Stats
 
 <p align="center">
@@ -256,7 +297,7 @@ Each unit has different stats that determine each one's strenght and weakness. T
 * **Speed (SPD)**: Determines the capability of the unit to dodge enemey's attacks, and the possibility of performing an extra attack against enemy units.
 * **Luck (LCK)**: Determines the accuracy of the unit's attacks, as well as the capability of dodging enemies's attacks. Most importantly diminishes the possibility of being hit by a critical hit by an enemy.
 * **Weight (WT)**: Determines the heaviness of the unit. If a unit has 2 points or more of WT compared to another unit, they are capable of rescuing that unit, or to shove them one space in front.
-* **Build/Constitution (CON)**: Determines the Weight of a unit.
+* **Build/Constitution (CON)**: Determines the Weight of a unit. Compared to older Fire Emblem titles, CON is not used to determine the attack speed of a unit.
 
 ### Stat Boosters
 There are items that are known as stat boosters that can give to a unit some points in a specific stat. This can be useful if you feel like a unit is lacking in a certain stat, or if they could use more points in a specific stat to be able to do something. There are only a certain amount of them throughout the game, and can either be found in chests, villages, or on enemies.
