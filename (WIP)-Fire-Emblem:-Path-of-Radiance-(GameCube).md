@@ -243,7 +243,7 @@ None of the support options for Rhys are beneficial to him directly, since he is
 
 ### Weapon Triangle
 
-The weapon triangle dictates wether a unit will be at an advantage or in a disadvantage against the enemy unit based on the weapons they have equipped. A unit whose weapon is at an advantage gets **+1 damage** and **+10 accuracy**, but if at a disadvantage they instead suffer **-1 damage** and **-10 accuracy**. For example, Swords are at an advantage against Axes, but at a disadvantage against Spears. Only exception to the rule are the Bows and the Knifes, who are considered outliers, therefore neutral. There is also a variant of the triangle involving Tomes, with the same concept. Fire has an advantage againt Wind, but suffers a disadvantage against Thunder. In this case too, Light is considered neutral in this triangle.
+The weapon triangle dictates wether a unit will be at an advantage or in a disadvantage against the enemy unit based on the weapons they have equipped. A unit whose weapon is at an advantage gets **+1 damage** and **+10 accuracy**, but if at a disadvantage they instead suffer **-1 damage** and **-10 accuracy**. Bows, Knifes, and Light Tomes are not part of the triangle and don't get any positive or negative effects, thus considered neutral.
 
 <table>
 <tr><th> Weapon Triangle </th><th> Magic Triangle </th></tr>
@@ -268,7 +268,7 @@ The weapon triangle dictates wether a unit will be at an advantage or in a disad
 
 </td></tr> </table>
 
-One particularity about Knifes and Light Tomes is that they can only be used through class specific skills. Thieves/Assassins and Sages are the only ones capable of using Knifes (Sage can choose to learn Staves instead), while only Bishop, promotion of Priest, can learn Lumina, or Light Tomes. For the purpose of level weapon, the Lumina skill will use the weapon level of Staves to determine which level of Light Tome the unit can use.
+One particularity about Knifes and Light Tomes is that they can only be used through class specific skills. Thieves/Assassins and Sages are the only ones capable of using Knifes (Sage can choose to learn Staves instead), while only Bishop, promotion of Priest, can learn Lumina, or Light Tomes. For the purpose of level weapon, the Lumina skill will use the weapon level with Staves to determine which level of Light Tome the unit can use.
 
 ### Weapon Effectiveness
 
@@ -286,25 +286,30 @@ There are certain weapons that can increase the damage by **x2** against certain
 | ![Bird](https://github.com/user-attachments/assets/afc19d9e-a8bd-42d8-8e25-94d5f0164952) **Laguz (Bird)** | ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword - ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Any Bow - ![Wind Tome](https://github.com/user-attachments/assets/822b960f-74d9-43a2-965e-eacf94db5cdd) Any Wind Tome|
 | ![Dragon](https://github.com/user-attachments/assets/f656d9cf-d307-4b20-bb18-ab19311ea89d) **Laguz (Dragon)** | ![Bolt Axe](https://github.com/user-attachments/assets/52905019-6886-4fdf-87eb-d1cc2d1e4636) Bolt Axe - ![Thunder Tome](https://github.com/user-attachments/assets/93f1fe57-30e3-427a-aae2-a0557bcd40f4) Any Thunder Tome |
 
+## Skills
+
+
+
 ## Stats
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c8044696-7692-485f-b46a-d5eb5c12d723"/>
 </p>
 
-Each unit has different stats that determine each one's strenght and weakness. They are as follows:
+Each unit has different stats that can determine each one's strenght and weakness.
 * **Strenght (STR)**: Determines the amount of damage dealt with physical weapons (Swords, Axes, Spears, Bows). It also determines if your attack speed is penalized if there is a difference between this stat and the Weight stat of the weapon used.
-* **Magic (MAG)**: Determines the amount of damage dealt with magical weapons (Fire, Wind, Thunder, Light, elemental weapons). It also determines the amount of healing done with staves, and the range or the accuracy of certain Staves' effects.
-* **Defence (DEF)**: Determines how much damage from physical weapons is lessened.
-* **Resistance (RES)**: Determines how much damage from magical weapons is lessened.
+* **Magic (MAG)**: Determines the amount of damage dealt with magical weapons (Fire, Wind, Thunder, Light, Elemental Weapons). It also determines the amount of healing done with Staves, and the range or the accuracy of certain Staves.
+* **Defence (DEF)**: Determines how much physical damage is lessened.
+* **Resistance (RES)**: Determines how much magical damage is lessened.
 * **Skill (SKL)**: Determines the accuracy of the unit's attack and the probability of doing critical hits. Also determines the probability of a skill's activation and the probability of landing staves' effects.
-* **Speed (SPD)**: Determines the capability of the unit to dodge enemey's attacks, and the possibility of performing an extra attack against enemy units.
-* **Luck (LCK)**: Determines the accuracy of the unit's attacks, as well as the capability of dodging enemies's attacks. Most importantly diminishes the possibility of being hit by a critical hit by an enemy.
-* **Weight (WT)**: Determines the heaviness of the unit. If a unit has 2 points or more of WT compared to another unit, they are capable of rescuing that unit, or to shove them one space in front.
+* **Speed (SPD)**: Determines the possibility of performing an extra attack against enemy units, and the capability of dodging attacks.
+* **Luck (LCK)**: Determines the accuracy of the unit's attacks, as well as the capability of dodging enemies's attacks. Most importantly decreases the possibility of being hit by a critical hit.
+* **Weight (WT)**: Determines the heaviness of the unit. If a unit has 2 points compared to another unit, they are capable of rescuing that unit, or to shove them one space in front (also possible against enemy units).
 * **Build/Constitution (CON)**: Determines the Weight of a unit. Compared to older Fire Emblem titles, CON is not used to determine the attack speed of a unit.
 
 ### Stat Boosters
-There are items that are known as stat boosters that can give to a unit some points in a specific stat. This can be useful if you feel like a unit is lacking in a certain stat, or if they could use more points in a specific stat to be able to do something. There are only a certain amount of them throughout the game, and can either be found in chests, villages, or on enemies.
+
+These items can increase a certain stat by some points after usage. These can be useful if you feel like a unit is lacking in a certain stat, or if they could use more points in a specific stat to be able to do something. There are only a certain amount of them throughout the game, and can be found either in chests or on enemies.
 
 | Item | Effect |
 |---|---|
@@ -320,7 +325,8 @@ There are items that are known as stat boosters that can give to a unit some poi
 | ![Statue Fragment](https://github.com/user-attachments/assets/6ecfefd2-9dfe-44bc-9a9b-8607102928ce) Statue Frag | Increases CON by 2 points |
 
 ### Bands (Only after beating the game once)
-There are also items that are only available to you if you have beaten the game once, that can increase for a tiny amount the growth rates of a unit if equipped, making it more probable that they increase a certain stat when leveling up. These bands can either be found already equipped on certain units or instead equipped on certain enemies, requiring you to kill them in order to get them.
+
+These items are only available on a completed save file, and can increase the equipped unit's growth rate of a stat. This can make it more probable to level up one stat, although the increase is not that much. They can be found on some allied units or on some enemy units.
 
 | Item | Effect |
 |---|---|
@@ -338,9 +344,9 @@ There are also items that are only available to you if you have beaten the game 
 
 ## Support Bonus
 
-The support system in this game is similiar to other games, but works a bit differenly in Path of Radiance. Units that have a support can simply increase it by being deployed on the same map for a certain amount of time, with no need to be close with each other all the time. They also need to have a support conversation in the base to increase said level, once they've been in enough maps together. Each unit can have at most 5 support levels in total with all units they can have support with.
+The support system in this game is similiar to other games, but works a bit differenly in Path of Radiance. Units that have a support between eachother can simply increase it by being deployed on the same map for a certain amount of time, with no need to be close with each other all the time. They are also required to start a conversation when available to increase the level of support. Each unit can have at most 5 support levels in total with all units they can have support with.
 
-The bonuses from the support will depend on the type of affinity between both units. These bonuses can increase based on the level of support, meaning that if two units reach level A, the bonuses increase by 3 times. For example, Ike (Fire) and Soren (Darkness) will both get +3 damage, and +7.5% to accuracy and avoidability, when their support is at level A.
+The bonuses from the support will depend on the type of affinity between both units. These bonuses can increase based on the level of support, meaning that if two units reach level A, the bonuses increases by 3 times.
 
 | Affinity | Effect |
 |---|---|
@@ -354,7 +360,7 @@ The bonuses from the support will depend on the type of affinity between both un
 | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Heaven | Accuracy +5 |
 
 ### Special Support Bonus
-Some units can have an extra support bonus based on the relationship with another unit, which can grant them either an increase in their critical chance, or the ability to protect that unit from critical attacks. These effects can only be in effect when these units are close together while in the map.
+Some units can have an extra support bonus, based on their relationship. These bonuses can grant these units an increase in their critical chance, or the ability of one unit to protect the other from critical hits. These effects can only be in effect when these units are close together in the same map.
 
 <table>
 <tr><th> Critical Chance </th><th> Critical Protection </th></tr>
@@ -399,15 +405,15 @@ Some units can have an extra support bonus based on the relationship with anothe
   <img src="https://github.com/user-attachments/assets/06675249-a262-4c99-8264-3468b7f688f7"/>
 </p>
 
-The Biorhythm is a factor randomized each turn for each unit in a map that can determine wether you get a bonus or a penalty in accuracy and evasion, or if it stays neutral. The bonus or penalty is determined based on where the highlighted point is located on the graphic in the unit's information.
+The Biorhythm is another factor that can randomly grant a unit an increase in accuracy and in evasion, but also decrease them. This can be determined based on where the highlighted point stands on the Biorhythm screen of the unit.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9339ba0c-cff1-4115-a355-2cbcf36b2345"/>
 </p>
 
-If the point is in the two highest spaces, you'll get a bonus of 5 points to the accuracy and evasion of that unit. If the point is in the two lowest points, that unit suffers a loss of 5 points in accuracy and evasion. If instead the point is in the middle two spaces, there is no increase or decrease, and both stats stay neutral.
+If the point is in the two highest spaces, that unit will get **+5 accuracy** and **+5 evasion** for that turn. If the point is in the two lowest points, that unit suffers **-5 accuracy** and **-5 evasion**. If it is instead in the middle two, than the stats stay neutral.
 
-Further more, skills like Tempest and Serenity can change the amount of bonus you get from the Biorhythm. Tempest doubles the amount of bonus, which can become either +10 if it is good, or -10 if it becomes bad. Serenity can halve the amount of bonus, which can become either +2 if it is good, or -2 if it becomes bad.
+Further more, skills like **Tempest** and **Serenity** can change the amount you get from the Biorhythm. **Tempest** doubles the amount of bonus, meaning an increase of **+10** if the Biorhythm is good, or **-10** if it becomes bad. **Serenity** halves the amount of bonus, making it into a +2 if it's good, or **-2** if it's bad.
 
 Tipically, this is not a really important mechanic to keep track of, except maybe against some bosses where being able to hit them might be important.
 
