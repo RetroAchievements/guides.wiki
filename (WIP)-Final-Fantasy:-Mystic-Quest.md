@@ -35,9 +35,9 @@ _Defeat the Dark King without having learned any spells. **(Missable)**_
 
 Of all the missable achievements this is the only one that spans the entire game and limits your abilities within the game. Magic in Final Fantasy: Mystic Quest is extremely strong and trivializes most of the fights (assuming you keep an adequate supply of seeds on hand). Playing without magic provides an additional challenge and changes the strategy needed for some fights. In particular you will be relying more heavily on the "Defend" command as you are reliant on your allies to heal in battle with their magic supply. 
 
-This achievement also interferes with [The Bright Side (10)](https://retroachievements.org/achievement/449365) which is also missable so choose earlier whether or not you would like to do two playthroughs or reset to get both achievements in the same run.
+This achievement also interferes with [The Bright Side (10)](https://retroachievements.org/achievement/449365) which is also missable as you get locked out of the Heal Spell after obtaining the second crystal. You can either do two playthroughs (1 100% and 1 without magic) or you can make an extra save before getting the Heal Spell and revert back once you have all the white magic obtained. 
 
-# Walkthrough
+# Walkthrough (Progression/Missables)
 ## Part 1 - The Crystal of Earth
 Available Equipment:
 * Steel Sword - Starting Equipment
@@ -50,6 +50,7 @@ Available Equipment:
 Available Spells:
 * Cure - Found in Foresta
 * Quake - Found in Bone Dungeon B2
+* Fire - Found in Focus Tower 2F
 
 Missable Achievements: [No Grinding Allowed (10)](https://retroachievements.org/achievement/8133), [Bone Collector (10)](https://retroachievements.org/achievement/449394)
 
@@ -104,7 +105,7 @@ Collecting all chests inside the Bone Dungeon will grant the following acheiveme
 _Open all optional treasure chests in the Bone Dungeon. **(Missable)**_
 </pre></big>
 
-Defeating the boss of the area, Flamerus Rex, will grant you the Sand Coin and the Crystal of Earth restoring life to the region. Beating the boss under level for is required for another missable achievement. This is the only level cap achievement in the set so you are free to grind and clear Battlefields after this. 
+Defeating the boss of the area, Flamerus Rex, will grant you the Sand Coin and the Crystal of Earth restoring life to the region. You will also be given the Elixir to heal Kaili. Beating the boss under level four is required for another missable achievement. This is the only level cap achievement in the set so you are free to grind and clear Battlefields after this. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241428.png">
 
@@ -118,4 +119,143 @@ _Obtain the Sand Coin._
 <big><pre>
 [No Grinding Allowed (10)](https://retroachievements.org/achievement/8133)
 _Defeat Flamerus Rex before reaching level 5. **(Missable)**_
+</pre></big>
+
+### Foresta
+You're alone again. Return the Elixir to Kaeli and continue on.
+
+### Focus Tower
+This tower serves as the main hub that connects all the regions in the game. You will receive coins in your travels that will unlock the doors to new regions (Like the Sand Coin from the Bone Dungeon). The Sand Coin will let you travel up the tower to the next area. During this visit you can collect the Fire Spell from a chest. 
+
+## Part 2 - The Crystal of Water
+Available Equipment:
+* Knight's Sword - Found in Ice Pyramid B1
+* Cat Claw - Given by Phoebe in the Wintry Cave
+* Jumbo Bomb - Given by Phoebe in Falls Basin
+* Noble Armor - Found in Ice Pyramid 4F
+* Venus Shield - Found in Focus Tower 2F
+* Steel Helm - Bought in Aquaria
+* Magic Ring - Obtained from a battlefield south of Aquaria
+
+Available Spells:
+* Heal **(Missable)** - Found in Falls Basin (This area becomes unavailable after clearing the Ice Pyramid)
+* Exit - Obtained from a battlefield north of Libra Temple
+* Blizzard - Found in Focus Tower 2F
+
+Missable Achievements: [Never Saw It Coming (10)](https://retroachievements.org/achievement/449391), [The Bright Side (10)](https://retroachievements.org/achievement/449365)
+
+# Collectable Achievements
+## Weapons
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241468.png">
+
+<big><pre>
+[En Garde (5)](https://retroachievements.org/achievement/449367)
+_Obtain all Swords._
+</pre></big>
+
+* Steel Sword - Starting Equipment
+* Knight's Sword - Found in a chest in Ice Pyramid B1
+* Excalibur - Found in a chest in Pazuzu's Tower 4F
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241473.png">
+
+<big><pre>
+[Chop Chop (5)](https://retroachievements.org/achievement/449368)
+_Obtain all Axes._
+</pre></big>
+
+* Axe - Given by Kaeli upon clearing Level Forest
+* Battle Axe - Purchased in Fireburg
+* Giant's Axe - Found in a chest in Alive Forest
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241438.png">
+
+<big><pre>
+[Great Value Vega (5)](https://retroachievements.org/achievement/449370)
+_Obtain all Claws._
+</pre></big>
+
+* Cat Claw - Given by Phoebe in Wintry Cave
+* Charm Claw - Found in a chest in the Mine
+* Dragon Claw - Given by Tristam in Aquaria
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241460.png">
+
+<big><pre>
+[Just Throw It (5)](https://retroachievements.org/achievement/449369)
+_Obtain all Bombs._
+</pre></big>
+
+* Bomb - Given by Tristam in the Bone Dungeon
+* Jumbo Bomb - Given by Phoebe in Falls Basin
+* Mega Grenade - Found in a house in Fireburg
+
+## Armor
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241446.png">
+
+<big><pre>
+[Looking Sharp (5)](https://retroachievements.org/achievement/449372)
+_Obtain all armors._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241477.png">
+
+<big><pre>
+[Duck and Cover (5)](https://retroachievements.org/achievement/449373)
+_Obtain all shields. **(Missable)**_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241489.png">
+
+<big><pre>
+[Can't Be Too Careful (5)](https://retroachievements.org/achievement/449371)
+_Obtain all Helmets._
+</pre></big>
+
+* Steel Helm - Bought in Aquaria
+* Moon Helm - Found in a chest in Lava Dome
+* Apollo Helm - Found in a chest in Mount Gale
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241428.png">
+
+<big><pre>
+[But What About the Dragon Claw? (3)](https://retroachievements.org/achievement/449394)
+_Obtain the Sand Coin._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241428.png">
+
+<big><pre>
+[But What About the Dragon Claw? (3)](https://retroachievements.org/achievement/449394)
+_Obtain the Sand Coin._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241428.png">
+
+<big><pre>
+[But What About the Dragon Claw? (3)](https://retroachievements.org/achievement/449394)
+_Obtain the Sand Coin._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241428.png">
+
+<big><pre>
+[But What About the Dragon Claw? (3)](https://retroachievements.org/achievement/449394)
+_Obtain the Sand Coin._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241428.png">
+
+<big><pre>
+[But What About the Dragon Claw? (3)](https://retroachievements.org/achievement/449394)
+_Obtain the Sand Coin._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241428.png">
+
+<big><pre>
+[But What About the Dragon Claw? (3)](https://retroachievements.org/achievement/449394)
+_Obtain the Sand Coin._
 </pre></big>
