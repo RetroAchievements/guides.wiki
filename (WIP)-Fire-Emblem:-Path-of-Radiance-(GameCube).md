@@ -268,7 +268,7 @@ The weapon triangle dictates wether a unit will be at an advantage or in a disad
 
 </td></tr> </table>
 
-One particularity about Knifes and Light Tomes is that they can only be used through class specific skills. Thieves/Assassins and Sages are the only ones capable of using Knifes (Sage can choose to learn Staves instead), while only Bishop, promotion of Priest, can learn Lumina, or Light Tomes. For the purpose of level weapon, the Lumina skill will use the weapon level with Staves to determine which level of Light Tome the unit can use.
+Knifes are solely used by Thieves/Assassions and Sages, if they have choosen to learn to use Knives. While Light Tomes can only be used by Bishops, the promotion of Priestes, and their weapon level is determined by the weapon level with the Staves, to determine what Light Tome they can use.
 
 ### Weapon Effectiveness
 
