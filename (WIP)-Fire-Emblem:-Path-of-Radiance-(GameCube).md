@@ -92,7 +92,7 @@ Available in Chapter 27, Moment of Fate. You need to consistely survive each tur
 _Steal the Rexaura during 'Repatriation'_
 </pre></big>
 
-Available in Final Chapter: Repatriation. You're normally not capable of stealing the Rexaura in the final chapter, due to the Bishop having it equiped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL to increase the hit the Bishop with a Silence.
+Available in Final Chapter: Repatriation. You're normally not capable of stealing the Rexaura in the final chapter, due to the Bishop having it equipped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL and the Silence staff. Naturally, you'll also need a Thief/Assassin, who has high enough SPD.
 
 ### Related Achievements
 
@@ -141,7 +141,7 @@ Available in Final Chapter: Repatriation. You're normally not capable of stealin
 
 Trial Maps are extra content that can be unlocked either by finishing the game on a certain difficulty or connecting the gamecube with either of the Fire Emblem GBA games through link cable. Only maps that can be unlocked in-game have achievements about them, while the ones through link cable have been left out.
 
-Trial Maps will let you use characters that you've used up until the final chapter, as well as your convoy. You also have to possibility of using extra characters that you can unlock by finishing the game multiple times:
+Trial Maps will let you use characters that you've used up until the final chapter, as well as your convoy and how you left it. You also have the possibility of using extra characters that can be unlocked by finishing the game a number of times, only usable in Trial Maps.
 
 * **Ashanard**: Beat the game fifteen times
 * **Bryce**: Beat the game ten times
@@ -159,7 +159,7 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 ## Characters
 
-| ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) Ike (Ranger) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+| ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) Ike | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Stats | 19 | 5 | 1 | 6 | 7 | 6 | 5 | 0 | 9 | 9 |
 | Growth Rates | 75% | 50% | 20% | 50% | 55% | 35% | 40% | 40% |  |  |
@@ -169,13 +169,13 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 Ike is the lord of the game, making him an obligation to bring him in every map of the map. He doesn't start with much in particular and can only use swords, but does have really good growth rates, especially on his poor RES stat. Making sure that he gets level ups will ensure that he becomes really powerful, especially in maps where you can only rely on him due to story reasons, like in Chapter 27 and Final Chapter.What he might just need to be more self-sufficient would be just a Seraph Robe to increase his HP more and Talisman to increase his RES. A Secret Book to increase his SKL is to be considered if you want to make it more probable to trigger his signature skill, Aether.
 
-He is the only unit that has a unique Occult Scroll skill, Aether, an attack composed of two hits, one that heals (Sol), and one that ignores defence (Luna), making it a really powerful skill to give him. Ike can also use a combination of Wrath and Resolve, due to his high HP and decente defence, letting him annihilate every unit in the game, especially when he gets his signature weapon, Ragnell, letting him attacking from distance.
+He is the only unit that has a unique Occult Scroll skill, Aether, an attack composed of two hits, one that heals (Sol), and one that ignores defence (Luna), making it a really powerful skill to give him. Ike can also use a combination of Wrath and Resolve, due to his high HP and decente defence, letting him annihilate every unit in the game, especially when he gets his signature weapon, Ragnell, letting him attacking from distance. This combo is especially powerfull against Ashnard, and it will annihilate him if it triggers a critical hit. If you want, you can consider changing Aether with Wrath and Resolve, if you want an easier time against Ashnard.
 
-The best support to get with Ike is with Oscar. Both are earth affinity, making the both of them get 30 Avoidance, a very substantial increase in dodge probability that can help both of them survive for longer. Soren is also another good candidate, not only giving him a bit of Avoidance but also giving it to Soren so that he can survive better, and the Attack bonus is fine.
+The best support to get with Ike is with Oscar. Both are earth affinity, making the both of them get 30 Avoidance, a very substantial increase in dodge probability that can help both of them survive for longer. Soren is also another good choice, not only giving him a bit of Avoidance but also giving it to Soren so that he can survive better, and the Attack bonus is a fine amount.
 
 </Details>
 
-| ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/22fd3673-2d4e-4ab5-9fa6-b04b6db9c8d3) Boyd (Fighter) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+| ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/22fd3673-2d4e-4ab5-9fa6-b04b6db9c8d3) Boyd | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Stats | 30 | 7 | 0 | 4 | 6 | 4 | 5 | 0 | 10 | 10 |
 | Growth Rates | 75% | 60% | 5% | 50% | 45% | 35% | 25% | 25% |  |  |
@@ -191,7 +191,7 @@ None of the support options for Boyd are particularly good for him. Titania coul
 
 </Details>
 
-| ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a729a9a5-f0b1-4a6e-b285-871cfac03f76) Oscar (Lance Knight) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+| ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a729a9a5-f0b1-4a6e-b285-871cfac03f76) Oscar | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Stats | 26 | 6 | 1 | 6 | 7 | 5 | 8 | 0 | 10 | 33 |
 | Growth Rates | 55% | 45% | 20% | 50% | 45% | 30% | 35% | 30% |  |  |
@@ -207,7 +207,7 @@ Ike is certainly a good option for support, and so is Tanith, both earth affinit
 
 </Details>
 
-| ![Small_portrait_titania_fe09](https://github.com/user-attachments/assets/d8a9a353-1f68-4cd8-8b28-20c52063684f) Titania (Paladin) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+| ![Small_portrait_titania_fe09](https://github.com/user-attachments/assets/d8a9a353-1f68-4cd8-8b28-20c52063684f) Titania | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Stats | 33 | 12 | 4 | 13 | 14 | 11 | 11 | 7 | 8 | 31 |
 | Growth Rates | 80% | 45% | 25% | 60% | 50% | 45% | 40% | 45% |  |  |
@@ -223,7 +223,7 @@ If you promote Mist, she can be a good support for Titania, by giving her attack
 
 </Details>
 
-| ![Small_portrait_rhys_fe09](https://github.com/user-attachments/assets/3dfb9d9d-e793-4224-a528-5d0f1a8fb3a4) Rhys (Priest) | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+| ![Small_portrait_rhys_fe09](https://github.com/user-attachments/assets/3dfb9d9d-e793-4224-a528-5d0f1a8fb3a4) Rhys | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Stats | 22 | 0 | 10 | 8 | 5 | 8 | 0 | 14 | 8 | 8 |
 | Growth Rates | 40% | 5% | 60% | 50% | 40% | 50% | 25% | 55% |  |  |
@@ -238,6 +238,34 @@ Serenity is the opposite of Tempest, halving the amount of bonus or penalty Rhys
 None of the support options for Rhys are beneficial to him directly, since he is better off either not attacking or being away from any confrontation, supporting his allies. You can however consider supporting Mia, since they are both fire affinity, meaning Mia gets 3 attack and 3 accuracy with Rhys, that is if you're using her of course.
 
 </Details>
+
+| ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/3dc20590-4190-438e-b4cf-9ba664dc7951) Shinon | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Stats | 32 | 9 | 6 | 15 | 13 | 9 | 9 | 6 | 9 | 10 |
+| Growth Rates | 75% | 65% | 20% | 70% | 65% | 35% | 50% | 40% |  |  |
+| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff |  |  |  |  |  |  |  |
+
+<Details><Summary>Review</Summary>
+
+Shinon is another pre-promoted unit that joins you early on in the game. At first glance, he may seem like a powerful unit, and his growth rates are also really good that will make him powerful late game, kind of like Titania and Oscar. There is just one small issue, that is he, with Gatrie, disband from your group. Shinon won't be available again until Chapter 18: Crimea Marches, and by then his stats are going to look behind compared to other units, or even compared to Rolf and Astrid. We are also talking about a pre-promoted, meaning he won't have many levels to rely on either way. If you want to use him, you could give him a Speedwing to give him SPD, or maybe an Ashera Icon to increase his LCK and make him do a bit more criticals.
+
+He comes with the skill Provoke, which makes him more prone to be attacked by enemies. The skill can be used to make sure enemies that can attack from range will attack Shinon to make his job in killing them easier, as long as you don't put him in an unnecessary danger against other enemy units that can attack close range. The skill he gets from the Occult Scroll, Deadeye, is not that useful to him, he doesn't need more accuracy, and rather than putting enemies to sleep you'd rather kill them. It becomes a wast of Occult Scroll on him.
+
+The support options for Shinon aren't going to help him make more kills, but do help him with his survival. One of note is with Gatrie, since he has thunder affinity and Gatrie is light affinity, Gatrie gains 3 defence, 7,5 avoidance, and 7,5 accuracy, which do help him a little with his job.
+
+</Details>
+
+| ![Small_portrait_gatrie_fe09](https://github.com/user-attachments/assets/83e4c56b-881f-4b6e-966d-c0c2148f017d) Gatrie | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Stats | 31 | 12 | 0 | 6 | 5 | 5 | 14 | 0 | 12 | 16 |
+| Growth Rates | 80% | 55% | 5% | 55% | 25% | 25% | 60% | 30% |  |  |
+| Support | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Astrid |  |  |  |  |  |  |
+
+| ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/87c7cab1-ac6c-4544-9098-e62b7d3c6cb6) Soren | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Stats | 18 | 0 | 6 | 8 | 8 | 5 | 2 | 7 | 6 | 6 |
+| Growth Rates | 45% | 5% | 60% | 55% | 40% | 30% | 15% | 55% |  |  |
+| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Stefan |  |  |  |  |  |  |  |  |
 
 ## Weapons
 
@@ -272,7 +300,7 @@ Knifes are solely used by Thieves/Assassions and Sages, if they have choosen to 
 
 ### Weapon Effectiveness
 
-There are certain weapons that can increase the damage by **x2** against certain type of units. The most usual weapon that offers this is the Bow, which doubles the damage done against flying units (Pegasus Knights, Wyvern Rider, Hawk Laguz, Raven Laguz), or the Regal Sword of Ike, that has an effectiveness against Knights and Mounted Units (Lance Knights, Axe Knights, Sword Knights, Bow Knights, Paladins, Valkyrie). In Path of Radiance, there is also another type of weapon, the Laguz series weapons, that offer a damage effectiveness against Laguz enemies of any type.
+Certain weapons can increase the damage by **x2** if it is used against a certain type of enemy unit. In Path of Radiance there is also a new weapon type, the Laguz series weapons, that are effective against Laguz enemies of any type.
 
 | Unit Type | Weapon Effective |
 |---|---|
@@ -422,22 +450,22 @@ Tipically, this is not a really important mechanic to keep track of, except mayb
 * **Damage Taken**: DEF/RES + Support Bonus + Terrain Bonus
 * **Attack Speed**: SPD - (Weapon's Weight - Unit's Strenght)
 * **Double Attack**: Player Unit's Attack Speed > = 4 of enemy unit's Attack Speed
-* **Accuracy**: Weapon Hit + (SKL x 2) + LCK + Biorhythm Bonus + Support Bonus
-* **Avoidability**: (Attack Speed x 2) + LCL + Biorhythm bonus + Support bonus + Terrain bonus
-* **Combat Accuracy**: Player Unit's Accuracy - Enemy Unit's Avoidability
+* **Accuracy**: Weapon Hit + (SKL x 2) + LCK + Triangle Bonus + Biorhythm Bonus + Support Bonus
+* **Avoidance**: (Attack Speed x 2) + LCL + Biorhythm bonus + Support bonus + Terrain bonus
+* **Combat Accuracy**: Player Unit's Accuracy - Enemy Unit's Avoidance
 * **Staff's Accuracy**: {30 + [(MAG – Enemy Unit’s RES) x 5] + SKL} – (Distance between units x 2)
 * **Critical Chance**: Weapon's Critical + (SKL / 2) + Support Bonus + Critical Bonus
-* **Critical Avoidability**: LCK + Support Bonus
-* **Combat Critical**: Player Unit's Critical Chance + Enemy Unit's Avoidability
+* **Critical Avoidance**: LCK + Support Bonus
+* **Combat Critical**: Player Unit's Critical Chance + Enemy Unit's Avoidance
 
 ### Explanation of some bonuses
 
-**Triangle Bonus**: If a weapon is effective against enemy's weapon, **+10** and **+1**. Otherwise, **-10** and **-1**.\
+**Triangle Bonus**: If a weapon is effective against enemy's weapon, **+10 Accuracy** and **+1 Damage**. Otherwise, **-10 Accuracy** and **-1 Damage**.\
 **Weapon Effectiveness**: If a weapon is effective against an enemy unit, **x2**. Otherwise, **x1**.\
 **Support Bonus**: If a unit is at least 3 spaces of distance near another a supported unit, they can get bonuses based on both unit's affinities and support level.\
 **Biorhythm Bonus**: Random factor that can be consulted in the unit's stats page at any time. If good, **+5**, or **+10** with the skill **Tempest**, or **+2** with the skill **Serenity**. Otherwise, **-5**, or **-10** with the skill **Tempest**, or **-2** with the skill **Serenity**.\
-**Terrain Bonus**: Some terrain can either give **+10 Avoidability** or **+1 Defence** or both. Flying units can't get these bonuses.\
-**Critical Bonus**: If the unit is a Swordmaster, a Berserker, or a Sniper, **+15**.
+**Terrain Bonus**: Some terrain can either give **+10 Avoidance** or **+1 Defence** or both. Flying units cannot use these bonuses.\
+**Critical Bonus**: If the unit is a Swordmaster, a Berserker, or a Sniper,**+15**.
 
 # Tips and Tricks
 
