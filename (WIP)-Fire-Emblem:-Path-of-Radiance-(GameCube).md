@@ -56,6 +56,8 @@ Among these missable achievements, there are some achievements that need an earl
 _Clear 'Entrusted' after defeating Naesala and having no Ravens die during the chapter_
 </pre></big>
 
+You need to have at your disposal at least a good Archer, a Mage that can use Wind tomes, and any unit that can use the Laguz weapons that you should have gotten up until this chapter. 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460567.png">
 
 <big><pre>
@@ -63,9 +65,7 @@ _Clear 'Entrusted' after defeating Naesala and having no Ravens die during the c
 _During 'Defending Talrega', witness the special conversation without skipping it between Shiharam and Jill without her leaving the army on hard difficulty_
 </pre></big>
 
-You need to have a support level A between Mist and Jill, and to also have deployed Jill and have her talk with Shiharam, the boss of the chapter. Mist is not needed to be deployed to trigger the conversation, but you're needed to play on hard difficulty.
-
-As a note, if Jill speaks with Shiraham while not having a support level A with Mist, she becomes an enemy unit, with no possibility to recruit her again.
+You need to have a support level A between Mist and Jill, and to also have deployed Jill and have her talk with Shiharam, the boss of the chapter. You're needed to do this on hard difficulty, but it is not required to have Mist deployed.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460403.png">
 
@@ -74,7 +74,7 @@ As a note, if Jill speaks with Shiraham while not having a support level A with 
 _Have the Black Knight leave early during 'Battle Reunion', then clear the chapter_
 </pre></big>
 
-Ike needs to have enough DEF to resist the Black Knight's attack, as well as having enough attack speed to not have him attack Ike twice. Making Ike at maximum level can help, but if he doesn't have enough SPD, consider giving him Speedwing on him, or a Seraph Robe to give him more HP to survive.
+Ike needs to have enough DEF to resist the Black Knight's attack, as well as having enough SPD to not have him attack Ike twice. If Ike is lacking in any stat, consider using a stat booster to fix them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460409.png">
 
@@ -83,7 +83,7 @@ Ike needs to have enough DEF to resist the Black Knight's attack, as well as hav
 _Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
 </pre></big>
 
-Not only are you needed to be able to survive against the Black Knight, just like in  [Early Exit](https://retroachievements.org/achievement/395188), but you're also needed to be able to defeat the Black Knight, with the Ragnell given to you in the same chapter. The only feasible way to do so is to have Ike use an Occult Scroll to learn Aether, and mostly hoping it lands on the Black Knight to be able to defeat him.
+You both need to consistely survive each turn against the Black Knight, and to be able to kill him before you reach the maximum amount of turns. Ike should need a good amount of DEF and SPD to survive, while to defeat the Black Knight the only possible way would be to use the skill Aether.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460544.png">
 
@@ -285,10 +285,6 @@ There are certain weapons that can increase the damage by **x2** against certain
 | ![Beast](https://github.com/user-attachments/assets/b108949c-c021-4b80-a25b-37a1cc55b774) **Laguz (Beast)** | ![Flame Lance](https://github.com/user-attachments/assets/608f3bd5-1497-46a2-ba64-31ffb9ab996b) Flame Lance - ![Fire Tome](https://github.com/user-attachments/assets/125f5743-059b-4140-8d78-e496aecb3326) Any Fire Tome |
 | ![Bird](https://github.com/user-attachments/assets/afc19d9e-a8bd-42d8-8e25-94d5f0164952) **Laguz (Bird)** | ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword - ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Any Bow - ![Wind Tome](https://github.com/user-attachments/assets/822b960f-74d9-43a2-965e-eacf94db5cdd) Any Wind Tome|
 | ![Dragon](https://github.com/user-attachments/assets/f656d9cf-d307-4b20-bb18-ab19311ea89d) **Laguz (Dragon)** | ![Bolt Axe](https://github.com/user-attachments/assets/52905019-6886-4fdf-87eb-d1cc2d1e4636) Bolt Axe - ![Thunder Tome](https://github.com/user-attachments/assets/93f1fe57-30e3-427a-aae2-a0557bcd40f4) Any Thunder Tome |
-
-## Skills
-
-
 
 ## Stats
 
