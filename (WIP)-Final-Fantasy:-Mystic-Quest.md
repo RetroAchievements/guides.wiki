@@ -38,19 +38,22 @@ Of all the missable achievements this is the only one that spans the entire game
 This achievement also interferes with [The Bright Side (10)](https://retroachievements.org/achievement/449365) which is also missable as you get locked out of the Heal Spell after obtaining the second crystal. You can either do two playthroughs (1 100% and 1 without magic) or you can make an extra save before getting the Heal Spell and revert back once you have all the white magic obtained. 
 
 # Walkthrough (Progression/Missables)
+
+The following sections will a rough guide to the game including where to go next and will contain some spoilers. Available rewards and missable achievements will be listed at the top of each section for easy review. 
+
 ## Part 1 - The Crystal of Earth
 Available Equipment:
-* Steel Sword - Starting Equipment
+* Steel Sword - Starting equipment
 * Axe - Given by Kaeli upon clearing Alive Forest
 * Bomb - Given by Tristam in the Bone Dungeon
-* Steel Armor - Starting Equipment
-* Steel Shield **(Missable)** - Found in Bone Dungeon B1 (Can no longer be obtained after getting Jumbo Bombs in the next section)
-* Charm - Obtained from a battlefield west of the Sand Temple
+* Steel Armor - Starting equipment
+* Steel Shield **(Missable)** - Found in a chest in Bone Dungeon B1 (Can no longer be obtained after getting Jumbo Bombs in the next section)
+* Charm - Obtained from a Battlefield west of the Sand Temple
 
 Available Spells:
-* Cure - Found in Foresta
-* Quake - Found in Bone Dungeon B2
-* Fire - Found in Focus Tower 2F
+* Cure - Found in a chest in Foresta
+* Quake - Found in a chest in Bone Dungeon B2
+* Fire - Found in a chest in Focus Tower 2F
 
 Missable Achievements: [No Grinding Allowed (10)](https://retroachievements.org/achievement/8133), [Bone Collector (10)](https://retroachievements.org/achievement/449394)
 
@@ -129,22 +132,25 @@ This tower serves as the main hub that connects all the regions in the game. You
 
 ## Part 2 - The Crystal of Water
 Available Equipment:
-* Knight's Sword - Found in Ice Pyramid B1
+* Knight's Sword - Found in a chest in Ice Pyramid B1
 * Cat Claw - Given by Phoebe in the Wintry Cave
 * Jumbo Bomb - Given by Phoebe in Falls Basin
-* Noble Armor - Found in Ice Pyramid 4F
-* Venus Shield - Found in Focus Tower 2F
+* Noble Armor - Found in a chest in Ice Pyramid 4F
+* Venus Shield - Found in a chest in Focus Tower 2F
 * Steel Helm - Bought in Aquaria
-* Magic Ring - Obtained from a battlefield south of Aquaria
+* Magic Ring - Obtained from a Battlefield south of Aquaria
 
 Available Spells:
-* Heal **(Missable)** - Found in Falls Basin (This area becomes unavailable after clearing the Ice Pyramid)
-* Exit - Obtained from a battlefield north of Libra Temple
-* Blizzard - Found in Focus Tower 2F
+* Heal **(Missable)** - Found in a chest in Falls Basin (This area becomes unavailable after clearing the Ice Pyramid)
+* Exit - Obtained from a Battlefield north of Libra Temple
+* Blizzard - Found in a chest in Focus Tower 2F
 
 Missable Achievements: [Never Saw It Coming (10)](https://retroachievements.org/achievement/449391), [The Bright Side (10)](https://retroachievements.org/achievement/449365)
 
 # Collectable Achievements
+
+These achievements are all related to having each version of a specific type of equipment
+
 ## Weapons
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241468.png">
@@ -154,7 +160,7 @@ Missable Achievements: [Never Saw It Coming (10)](https://retroachievements.org/
 _Obtain all Swords._
 </pre></big>
 
-* Steel Sword - Starting Equipment
+* Steel Sword - Starting equipment
 * Knight's Sword - Found in a chest in Ice Pyramid B1
 * Excalibur - Found in a chest in Pazuzu's Tower 4F
 
@@ -200,12 +206,20 @@ _Obtain all Bombs._
 _Obtain all armors._
 </pre></big>
 
+* Steel Armor - Starting equipment
+* Noble Armor - Found in a chest in Ice Pyramid 4F
+* Gaia's Armor - Found in a chest in Mac's Ship B1
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241477.png">
 
 <big><pre>
 [Duck and Cover (5)](https://retroachievements.org/achievement/449373)
 _Obtain all shields. **(Missable)**_
 </pre></big>
+
+* Steel Shield **(Missable)** - Found in a chest in Bone Dungeon B1
+* Venus Shield - Found in a chest in Focus Tower 2F
+* Aegis Shield - Found in a chest in Focus Tower B2
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241489.png">
 
@@ -218,44 +232,71 @@ _Obtain all Helmets._
 * Moon Helm - Found in a chest in Lava Dome
 * Apollo Helm - Found in a chest in Mount Gale
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241428.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241474.png">
 
 <big><pre>
-[But What About the Dragon Claw? (3)](https://retroachievements.org/achievement/449394)
+[Blinged Out (5)](https://retroachievements.org/achievement/449374)
 _Obtain the Sand Coin._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241428.png">
+* Charm - Obtained from a Battlefield west of the Sand Temple
+* Magic Ring - Obtained from a Battlefield south of Aquaria
+* Cupid Locket - Purchased in Windia
+
+## Magic
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241441.png">
 
 <big><pre>
-[But What About the Dragon Claw? (3)](https://retroachievements.org/achievement/449394)
-_Obtain the Sand Coin._
+[The Bright Side (10)](https://retroachievements.org/achievement/449365)
+_Obtain all White magic spellbooks. **(Missable)**_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241428.png">
+* Exit - Obtained from a Battlefield north of Libra Temple
+* Cure - Found in a chest in Foresta
+* Heal **(Missable)** - Found in a chest in Falls Basin
+* Life - Found in a chest in Lava Dome
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241444.png">
 
 <big><pre>
-[But What About the Dragon Claw? (3)](https://retroachievements.org/achievement/449394)
-_Obtain the Sand Coin._
+[The Dark Side (10)](https://retroachievements.org/achievement/449364)
+_Obtain all Black magic spellbooks._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241428.png">
+* Quake - Found in a chest in Bone Dungeon 2F
+* Blizzard - Found in a chest in Focus Tower 2F
+* Fire - Found in a chest in Focus Tower 2F
+* Aero - Found in a chest in Doom Castle B2
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241471.png">
 
 <big><pre>
-[But What About the Dragon Claw? (3)](https://retroachievements.org/achievement/449394)
-_Obtain the Sand Coin._
+[Wild Wizardry (10)](https://retroachievements.org/achievement/449366)
+_Obtain all Wizard magic spellbooks._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241428.png">
+* Thunder - Found in Battlefield south of the Mine
+* White - Found in a chest in the Volcano
+* Meteor - Found in a chest in Giant Tree 2F
+* Flare - Found in a chest in Pazuzu's Tower 6F
+
+# Miscellaneous Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241502.png">
 
 <big><pre>
-[But What About the Dragon Claw? (3)](https://retroachievements.org/achievement/449394)
-_Obtain the Sand Coin._
+[Well, Now You Can Afford it (4)](https://retroachievements.org/achievement/9012)
+_Accumulate enough GP to afford an elixir._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241428.png">
+Have more then 9000 GP at any given time. Should come naturally while progressing through the mid to late game
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241420.png">
 
 <big><pre>
-[But What About the Dragon Claw? (3)](https://retroachievements.org/achievement/449394)
-_Obtain the Sand Coin._
+[Battlefield Expert (5)](https://retroachievements.org/achievement/7513)
+_Clear all battlefields._
 </pre></big>
+
+There are 20 Battlefields throughout the game. Recommend completing these as you come across them (with the exception of the ones containing spells) in order to keep Benjamin at an appropriate level.
