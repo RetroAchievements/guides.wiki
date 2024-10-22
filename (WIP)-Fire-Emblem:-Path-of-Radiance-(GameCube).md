@@ -56,7 +56,7 @@ Among these missable achievements, there are some achievements that need an earl
 _Clear 'Entrusted' after defeating Naesala and having no Ravens die during the chapter_
 </pre></big>
 
-You need to have at your disposal at least a good Archer, a Mage that can use Wind tomes, and any unit that can use the Laguz weapons that you should have gotten up until this chapter. 
+Available in Chapter 19: Entrusted. You need to have at your disposal at least a good Archer, a Mage that can use Wind tomes, and any unit that can use the Laguz weapons that you should have gotten up until this chapter
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460567.png">
 
@@ -65,7 +65,7 @@ You need to have at your disposal at least a good Archer, a Mage that can use Wi
 _During 'Defending Talrega', witness the special conversation without skipping it between Shiharam and Jill without her leaving the army on hard difficulty_
 </pre></big>
 
-You need to have a support level A between Mist and Jill, and to also have deployed Jill and have her talk with Shiharam, the boss of the chapter. You're needed to do this on hard difficulty, but it is not required to have Mist deployed.
+Available in Chapter 20: Defending Talrega. You need to have a support level A between Mist and Jill, and to also have deployed Jill and have her talk with Shiharam, the boss of the chapter. You're needed to do this on hard difficulty, but it is not required to have Mist deployed.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460403.png">
 
@@ -74,7 +74,7 @@ You need to have a support level A between Mist and Jill, and to also have deplo
 _Have the Black Knight leave early during 'Battle Reunion', then clear the chapter_
 </pre></big>
 
-Ike needs to have enough DEF to resist the Black Knight's attack, as well as having enough SPD to not have him attack Ike twice. If Ike is lacking in any stat, consider using a stat booster to fix them.
+Available in Chapter 24: Battle Reunion. Ike needs to have enough DEF to resist the Black Knight's attack, as well as having enough SPD to not have him attack Ike twice. If Ike is lacking in any stat, consider using a stat booster to fix them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460409.png">
 
@@ -83,7 +83,7 @@ Ike needs to have enough DEF to resist the Black Knight's attack, as well as hav
 _Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
 </pre></big>
 
-You both need to consistely survive each turn against the Black Knight, and to be able to kill him before you reach the maximum amount of turns. Ike should need a good amount of DEF and SPD to survive, while to defeat the Black Knight the only possible way would be to use the skill Aether.
+Available in Chapter 27, Moment of Fate. You need to consistely survive each turn against the Black Knight, and to be able to kill him before you reach the maximum amount of turns. Ike should need a good amount of DEF and SPD to survive, while to defeat the Black Knight the only possible way would be to use the skill Aether.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460544.png">
 
@@ -92,7 +92,7 @@ You both need to consistely survive each turn against the Black Knight, and to b
 _Steal the Rexaura during 'Repatriation'_
 </pre></big>
 
-You're normally not capable of stealing the Rexaura in the final chapter, due to the Bishop having it equiped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL to increase the hit the Bishop with a Silence.
+Available in Final Chapter: Repatriation. You're normally not capable of stealing the Rexaura in the final chapter, due to the Bishop having it equiped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL to increase the hit the Bishop with a Silence.
 
 ### Related Achievements
 
