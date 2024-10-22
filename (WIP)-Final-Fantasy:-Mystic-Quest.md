@@ -29,7 +29,7 @@ The game itself focuses on a young man named Benjamin who meets a mysterious old
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/508107.png">
 
 <big><pre>
-[Illiterate (10)](https://retroachievements.org/achievement/449400)
+[Illiterate (25)](https://retroachievements.org/achievement/449400)
 _Defeat the Dark King without having learned any spells. **(Missable)**_
 </pre></big>
 
