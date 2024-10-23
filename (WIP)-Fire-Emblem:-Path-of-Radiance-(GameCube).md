@@ -161,11 +161,11 @@ Trial Maps are extra content that can be unlocked either by finishing the game o
 
 Trial Maps will let you use characters that you've used up until the final chapter, as well as your convoy and how you left it. You also have the possibility of using extra characters that can be unlocked by finishing the game a number of times, only usable in Trial Maps.
 
-* **Ashanard**: Beat the game fifteen times
-* **Bryce**: Beat the game ten times
-* **Petrine**: Beat the game seven times
-* **Shihiram**: Beat the game five times
-* **Oliver**: Beat the game three times
+* ![Small_portrait_ashnard_01_fe09](https://github.com/user-attachments/assets/3321f68d-0f24-46e0-9aac-ea689bb62cdd) **Ashanard**: Beat the game fifteen times
+* ![Small_portrait_bryce_fe09](https://github.com/user-attachments/assets/653da72a-9d33-452c-9e9e-b5dab62a7c9e) **Bryce**: Beat the game ten times
+* ![Small_portrait_petrine_fe09](https://github.com/user-attachments/assets/71d93fe8-2c1e-4c66-afc3-c5b2fa8ba6a2) **Petrine**: Beat the game seven times
+* ![Small_portrait_shiharam_fe09](https://github.com/user-attachments/assets/d02e2273-0ca5-44e3-9b69-8186b4805bb1) **Shiharam**: Beat the game five times
+* ![Small_portrait_oliver_fe09](https://github.com/user-attachments/assets/59e7076a-4e80-4267-a1e7-3f2f56202ddf) **Oliver**: Beat the game three times
 
 ### Related Achievements
 
@@ -180,7 +180,7 @@ Trial Maps will let you use characters that you've used up until the final chapt
 ### ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) Ike (Ranger)
 
 | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Base Stats | 19 | 5 | 1 | 6 | 7 | 6 | 5 | 0 | 9 | 9 | 6 |
 | Growth Rates | 75% | 50% | 20% | 50% | 55% | 35% | 40% | 40% |  |  |  |
 | Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar | ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Lethe | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Elincia |  |  |  |  |
@@ -200,7 +200,7 @@ The best support to get with Ike is with Oscar. Both are earth affinity, making 
 ### ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/22fd3673-2d4e-4ab5-9fa6-b04b6db9c8d3) Boyd (Fighter)
 
 | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 30 | 7 | 0 | 4 | 6 | 4 | 5 | 0 | 10 | 10 | 6 |
 | Growth Rates | 75% | 60% | 5% | 50% | 45% | 35% | 25% | 25% |  |  | |
 | Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki |  |  |  |  |  |  | |
@@ -220,7 +220,7 @@ None of the support options for Boyd are particularly good for him. Titania coul
 ### ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a729a9a5-f0b1-4a6e-b285-871cfac03f76) Oscar (Lance Knight)
 
 | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 26 | 6 | 1 | 6 | 7 | 5 | 8 | 0 | 10 | 33 | 8 |
 | Growth Rates | 55% | 45% | 20% | 50% | 45% | 30% | 35% | 30% |  |  | |
 | Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Tanith |  |  |  |  |  |  | |
@@ -240,7 +240,7 @@ Ike is certainly a good option for support, and so is Tanith, both earth affinit
 ### ![Small_portrait_titania_fe09](https://github.com/user-attachments/assets/d8a9a353-1f68-4cd8-8b28-20c52063684f) Titania (Paladin)
 
 | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 33 | 12 | 4 | 13 | 14 | 11 | 11 | 7 | 8 | 31 | 9 |
 | Growth Rates | 80% | 45% | 25% | 60% | 50% | 45% | 40% | 45% |  |  | |
 | Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist |  |  |  |  |  |  | |
@@ -260,7 +260,7 @@ If you promote Mist, she can be a good support for Titania, by giving her attack
 ### ![Small_portrait_rhys_fe09](https://github.com/user-attachments/assets/3dfb9d9d-e793-4224-a528-5d0f1a8fb3a4) Rhys (Priest)
 
 | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 22 | 0 | 10 | 8 | 5 | 8 | 0 | 14 | 8 | 8 | 5 |
 | Growth Rates | 40% | 5% | 60% | 50% | 40% | 50% | 25% | 55% |  |  | |
 | Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki |  |  |  |  |  | |
@@ -280,7 +280,7 @@ None of the support options for Rhys are beneficial to him directly, since he is
 ### ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/3dc20590-4190-438e-b4cf-9ba664dc7951) Shinon
 
 | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 32 | 9 | 6 | 15 | 13 | 9 | 9 | 6 | 9 | 10 | 7 |
 | Growth Rates | 75% | 65% | 20% | 70% | 65% | 35% | 50% | 40% |  |  | |
 | Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff |  |  |  |  |  |  |  | |
@@ -300,7 +300,7 @@ The support options for Shinon aren't going to help him make more kills, but do 
 ### ![Small_portrait_gatrie_fe09](https://github.com/user-attachments/assets/83e4c56b-881f-4b6e-966d-c0c2148f017d) Gatrie (Knight)
 
 | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 31 | 12 | 0 | 6 | 5 | 5 | 14 | 0 | 12 | 16 | 5 |
 | Growth Rates | 80% | 55% | 5% | 55% | 25% | 25% | 60% | 30% |  |  | |
 | Support | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Astrid |  |  |  |  |  |  | |
@@ -310,7 +310,7 @@ The support options for Shinon aren't going to help him make more kills, but do 
 ### ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/87c7cab1-ac6c-4544-9098-e62b7d3c6cb6) Soren (Mage)
 
 | ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 18 | 0 | 6 | 8 | 8 | 5 | 2 | 7 | 6 | 6 | 6 |
 | Growth Rates | 45% | 5% | 60% | 55% | 40% | 30% | 15% | 55% |  |  | |
 | Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Stefan |  |  |  |  |  |  |  |  | |
@@ -320,7 +320,7 @@ The support options for Shinon aren't going to help him make more kills, but do 
 ### ![Small_portrait_mia_fe09](https://github.com/user-attachments/assets/f1b9b169-8b7c-4de4-a4fb-7ecdb09d43c3) Mia (Myrmidon)
 
 | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 21 | 7 | 0 | 10 | 13 | 6 | 7 | 2 | 6 | 6 | 6 |
 | Growth Rates | 50% | 40% | 30% | 45% | 60% | 45% | 20% | 25% |  |  | |
 | Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Largo |  |  |  |  |  |  |  | |
@@ -340,7 +340,7 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 ### ![Small_portrait_ilyana_fe09](https://github.com/user-attachments/assets/2c3704f7-c656-4dac-b45b-ec0c4c877fd1) Ilyana (Mage)
 
 | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 20 | 1 | 8 | 10 | 9 | 6 | 3 | 10 | 5 | 5 | 5 |
 | Growth Rates | 45% | 25% | 50% | 45% | 30% | 45% | 15% | 50% |  |  | |
 | Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Lucia |  |  |  |  |  | |
@@ -350,7 +350,7 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 ### ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/30f618fe-f627-4123-9ba1-23ad515e6553) Mist (Cleric)
 
 | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 16 | 1 | 4 | 4 | 7 | 6 | 2 | 7 | 5 | 5 | 5 |
 | Growth Rates | 50% | 35% | 50% | 25% | 40% | 60% | 15% | 40% |  |  | |
 | Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill |  |  |  |  |  | |
@@ -370,7 +370,7 @@ Among her support options, Jill is an important one to get the achievement X. Be
 ### ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/7b695583-643f-4713-92fa-a8e7b3fbac9d) Rolf (Archer)
 
 | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 18 | 5 | 0 | 8 | 6 | 4 | 6 | 2 | 6 | 4 | 4 |
 | Growth Rates | 60% | 40% | 20% | 45% | 50% | 40% | 30% | 25% |  |  | |
 | Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Tauroneo |  |  |  |  |  | |
@@ -399,7 +399,7 @@ Each unit has different stats that can determine each one's strenght and weaknes
 These items can increase a certain stat by some points after usage. These can be useful if you feel like a unit is lacking in a certain stat, or if they could use more points in a specific stat to be able to do something. There are only a certain amount of them throughout the game, and can be found either in chests or on enemies.
 
 | Item | Effect |
-|---|---|
+|:--|:--|
 | ![Seraph Robe](https://github.com/user-attachments/assets/20e9e9c6-1a45-47b4-a3c0-c6a3045547d8) Seraph Robe | Increases HP by 7 points |
 | ![Energy Drop](https://github.com/user-attachments/assets/da1d433b-83ad-4c65-becb-5793be2a7749) Energy Drop | Increases STR by 2 points |
 | ![Spirit Dust](https://github.com/user-attachments/assets/1abe66f3-105a-41c2-8e56-242c36156c28) Spirit Dust | Increases MAG by 2 points |
@@ -416,7 +416,7 @@ These items can increase a certain stat by some points after usage. These can be
 These items are only available on a completed save file, and can increase the equipped unit's growth rate of a stat. This can make it more probable to level up one stat, although the increase is not that much. They can be found on some allied units or on some enemy units.
 
 | Item | Effect |
-|---|---|
+|:--|:--|
 | ![Paladin Band](https://github.com/user-attachments/assets/ff41108c-d016-4363-8cf2-552c7c27a353) Paladin Band | +5% HP, +5% SPD |
 | ![Fighter Band](https://github.com/user-attachments/assets/82ced3c3-65e3-4a1e-9b0b-685789b2fb13) Fighter Band | +5% HP, +5% STR |
 | ![Knight Band](https://github.com/user-attachments/assets/ea6f459d-ddc9-4e26-b93e-d4e3ff48c8f8) Knight Band | +5% STR, +5% DEF |
@@ -436,7 +436,7 @@ The support system in this game is similiar to other games, but works a bit diff
 The bonuses from the support will depend on the type of affinity between both units. These bonuses can increase based on the level of support, meaning that if two units reach level A, the bonuses increases by 3 times.
 
 | Affinity | Effect |
-|---|---|
+|:--|:--|
 | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Fire | Attack +0.5, Accuracy +2.5 |
 | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Water | Attack +0.5, Defence +0.5 |
 | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Wind | Accuracy +2.5, Avoidance +2.5 |
@@ -454,7 +454,7 @@ Some units can have an extra support bonus, based on their relationship. These b
 <tr><td>
 
 | Units | Critical Chance |
-|---|---|
+|:--|:--|
 | ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/f906dc62-0466-4a86-9917-d6fa574a31c0) ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/927eb8ed-aaab-4c23-9091-9ed5829af536) | +10% |
 | ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/fcd12f25-3341-4db6-a103-c09791a35081) ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a6e64788-49d6-40d0-a3e8-bd7d4945e861) ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/b9292fed-9a0c-4479-a8c4-2f74f8a438c2) | +10% |
 | ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/41dd07eb-d1fc-4820-bde0-1bdc964f47f8) ![Small_portrait_mordecai_fe09](https://github.com/user-attachments/assets/3813e960-4bfc-411f-a572-a709f514229e) | +5% |
@@ -473,7 +473,7 @@ Some units can have an extra support bonus, based on their relationship. These b
 </td><td>
 
 | Unit | Protects |
-|---|---|
+|:--|:--|
 | ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/f906dc62-0466-4a86-9917-d6fa574a31c0) | ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/e39aaa98-d19f-474a-a492-8a785c5e883d) |
 | ![Small_portrait_tanith_fe09](https://github.com/user-attachments/assets/12b22ba6-bdfa-41da-8c3b-7c5b87132892) | ![Small_portrait_marcia_fe09](https://github.com/user-attachments/assets/36f0a2d2-fadc-40ae-8880-29cbb01489f8) |
 | ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) | ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/0df64942-bc1b-4625-8474-05514f0294e4) |
@@ -515,7 +515,7 @@ The weapon triangle dictates wether a unit will be at an advantage or in a disad
 <tr><td>
 
 | Weapon | Advantage | Disadvantage |
-|---|---|---|
+|:--|:--|:--|
 | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears |
 | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords |
 | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes |
@@ -525,7 +525,7 @@ The weapon triangle dictates wether a unit will be at an advantage or in a disad
 </td><td>
 
 | Weapon | Advantage | Disadvantage |
-|---|---|---|
+|:--|:--|:--|
 | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder |
 | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire |
 | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind |
@@ -540,7 +540,7 @@ Knifes are solely used by Thieves/Assassions and Sages, if they have choosen to 
 Certain weapons can increase the damage by **x2** if it is used against a certain type of enemy unit. In Path of Radiance there is also a new weapon type, the Laguz series weapons, that are effective against Laguz enemies of any type.
 
 | Unit Type | Weapon Effective |
-|---|---|
+|:--|:--|
 | ![Beorc](https://github.com/user-attachments/assets/094b40b6-80d3-428e-9027-d45645f4967b) **Beorc (General)** | None |
 | ![Armor](https://github.com/user-attachments/assets/1ddc7bbc-0d67-45d6-9977-0456e3db2761) **Armor** | ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword - ![Armorslayer](https://github.com/user-attachments/assets/0495783f-6c9c-4488-b4b4-536752947e5f) Armorslayer - ![Hammer](https://github.com/user-attachments/assets/4ccadb4e-6383-403d-a120-bf50273a4f6f) Hammer - ![Heavy Spear](https://github.com/user-attachments/assets/ef1c6f7b-b14c-4076-a069-b268fdb02872) Heavy Spear - ![Stiletto](https://github.com/user-attachments/assets/d805d058-80bf-48da-82bd-6bc1fb446c14) Stiletto |
 | ![Horse](https://github.com/user-attachments/assets/ec70f98f-1799-498b-87ac-9ab7a8186ac5) **Horse** | ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword - ![Longsword](https://github.com/user-attachments/assets/44bf3b0c-2765-4bc2-8395-239dfdef56da) Long Sword - ![Poleaxe](https://github.com/user-attachments/assets/f55160e5-7ca5-4130-92ba-4cb7814a59a2) Poleaxe - ![Knight Killer](https://github.com/user-attachments/assets/c7d11678-191c-490e-a5bc-2b5de6d76739) Knight Killer |
@@ -636,7 +636,7 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 **Boss**
 
 |  ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/3d667abb-cea3-4fb5-8a47-6ea52ba577b7) Boyd | Lv 2 Fighter | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 10 | CON 10 | | | |
-|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 18 | 6 | 0 | 5 | 6 | 3 | 3 | 0 |
 | **Equipment** | ![Practice Axe](https://github.com/user-attachments/assets/1bf6c2ad-c937-47e5-8558-c620a0a4b0f8) Practice Axe   | |  | | | | | |
@@ -644,7 +644,7 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 | **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline | | | | | | | |
 
 | ![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c) Greil | Lv 10 Hero | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 12 | CON 13 | | | |
-|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 22 | 5 | 4 | 4 | 6 | 4 | 4 | 4 |
 | **Equipment** | ![Trainer](https://github.com/user-attachments/assets/26485e55-2d22-4246-95d5-71607afa08f9) Trainer | | | | | | | |
@@ -716,7 +716,7 @@ None
 **Boss**
 
 | ![Small_portrait_zawana_fe09](https://github.com/user-attachments/assets/46d79189-ccdb-4814-a60a-76f5ff8a7284) Zawana | Lv 5 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 11 | CON 10 | | | |
-|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 29 | 6 | 0 | 5 | 6 | 0 | 5 | 0 |
 | **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe | | | | | | | |
@@ -779,7 +779,7 @@ None
 **Boss**
 
 | ![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b) Ikanau | Lv 7 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 14 | CON 13 | | | |
-|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 31 | 8 | 0 | 3 | 6 | 1 | 4 | 0 |
 | **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe | ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing  | | | | | | |
@@ -845,7 +845,7 @@ None
 **Boss**
 
 | ![Small_portrait_havetti_fe09](https://github.com/user-attachments/assets/5d5ab80a-30a4-4748-89e5-3e8391cb0d1f) Havetti | Lv 9 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 15 | CON 14 | | | |
-|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 33 | 10 | 0 | 7 | 9 | 0 | 7 | 0 |
 | **Equipment** | ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe | ![Thief Band](https://github.com/user-attachments/assets/e9a5c922-3325-445b-ab1f-42821ad1384d) Thief Band | | | | | | |
@@ -911,7 +911,7 @@ None
 **Boss**
 
 | ![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7) Maijin | Lv 10 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 5 | WT 16 | CON 12 | | | |
-|----|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 32  | 9 | 0 | 7 | 6 | 2 | 11 | 1 |
 | **Equipment** | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary | | | | | | |
@@ -985,7 +985,7 @@ Lance Knights x2\
 **Boss**
 
 | ![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) Dakova | Lv 13 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 7 | WT 12 | CON 13 | | | |
-|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 30 | 10 | 0 | 8 | 5 | 0 | 9 | 0 |
 | **Equipment** | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon | | | | | |
@@ -1075,7 +1075,7 @@ None
 **Boss**
 
 | ![Small_portrait_emil_fe09](https://github.com/user-attachments/assets/a76769c1-51f9-489a-b883-3c4e46188ae7) Emil | Lv 2 Halberdier | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 15 | CON 11 | | | |
-|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 32 | 8 | 1 | 13 | 12 | 2 | 10 | 4 |
 | **Equipment** | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear | | | | | | | |
@@ -1161,7 +1161,7 @@ Archer x3
 **Boss**
 
 | ![Small_portrait_balmer_fe09](https://github.com/user-attachments/assets/ff2e876a-e9cb-4e28-bb27-6ce6df487281) Baulmer | Lv 1 Sage | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 9 | CON 9 | | | |
-|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 27 | 1 | 8 | 10 | 11 | 5 | 6 | 14 |
 | **Equipment** | ![Elfire Tome](https://github.com/user-attachments/assets/3ac5eff0-b816-46dc-a7fa-13f394fa41f3) Elfire | ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band | | | | | | |
@@ -1258,7 +1258,7 @@ None
 **Boss**
 
 | ![Small_portrait_kamura_fe09](https://github.com/user-attachments/assets/14573915-9f5c-4810-944a-04685745957b) Kamura | Lv 18 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 16 | CON 12 | | | |
-|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 35 | 13 | 2 | 8 | 6 | 8 | 13 | 8 |
 | **Equipment** |  ![Steel Lance](https://github.com/user-attachments/assets/538adfd3-28bd-4c85-ab77-5be90ff213d1) Steel Lance | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear | ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band |  |  |  |  |  |
@@ -1354,7 +1354,7 @@ Mages x6
 **Boss**
 
 | ![Small_portrait_nedata_fe09](https://github.com/user-attachments/assets/b4879463-534b-43c8-865d-f9c47a4ff2a1) Nedata | Lv 18 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 13 | CON 12 | | | |
-|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 40 | 13 | 1 | 7 | 11 | 0 | 7 | 2 |
 | **Equipment** | ![Venin Axe](https://github.com/user-attachments/assets/62ff87aa-3847-48da-8a23-062cbf8b9186) Venin Axe |  |  |  |  |  |  |  |
@@ -1362,7 +1362,7 @@ Mages x6
 | **Skills** |  |  |  |  |  |  |  |  |
 
 | ![Small_portrait_kotaff_fe09](https://github.com/user-attachments/assets/e1b444c2-643c-4f91-8c77-c6f239b95825) Kotaff | Lv 3 Helberdier | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 14 | CON 10 | | | |
-|---|---|---|---|---|---|---|---|---|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 37 | 14 | 3 | 13 | 13 | 7 | 12 | 6 |
 | **Equipment** | ![Knight Kiler](https://github.com/user-attachments/assets/7dcc32e6-ce84-487f-b0f8-33be2a845d09) Knight Killer | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll |  |  |  |  |  |
