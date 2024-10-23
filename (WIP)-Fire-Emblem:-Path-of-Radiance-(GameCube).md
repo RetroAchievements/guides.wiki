@@ -377,53 +377,6 @@ Among her support options, Jill is an important one to get the achievement X. Be
 
 ***
 
-## Weapons
-
-### Weapon Triangle
-
-The weapon triangle dictates wether a unit will be at an advantage or in a disadvantage against the enemy unit based on the weapons they have equipped. A unit whose weapon is at an advantage gets **+1 damage** and **+10 accuracy**, but if at a disadvantage they instead suffer **-1 damage** and **-10 accuracy**. Bows, Knifes, and Light Tomes are not part of the triangle and don't get any positive or negative effects, thus considered neutral.
-
-<table>
-<tr><th> Weapon Triangle </th><th> Magic Triangle </th></tr>
-<tr><td>
-
-| Weapon | Advantage | Disadvantage |
-|---|---|---|
-| ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears |
-| ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords |
-| ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes |
-| ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) Bows | Neutral | Neutral |
-| ![Knife](https://github.com/user-attachments/assets/52a9f54f-8c9b-44d0-ad7d-43d394601d55) Knife | Neutral | Neutral |
-
-</td><td>
-
-| Weapon | Advantage | Disadvantage |
-|---|---|---|
-| ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder |
-| ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire |
-| ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind |
-| ![Lumina](https://github.com/user-attachments/assets/3e355718-b332-4ee9-86c7-2d9f5a58935f) Light | Neutral | Neutral |
-
-</td></tr> </table>
-
-Knifes are solely used by Thieves/Assassions and Sages, if they have choosen to learn to use Knives. While Light Tomes can only be used by Bishops, the promotion of Priestes, and their weapon level is determined by the weapon level with the Staves, to determine what Light Tome they can use.
-
-### Weapon Effectiveness
-
-Certain weapons can increase the damage by **x2** if it is used against a certain type of enemy unit. In Path of Radiance there is also a new weapon type, the Laguz series weapons, that are effective against Laguz enemies of any type.
-
-| Unit Type | Weapon Effective |
-|---|---|
-| ![Beorc](https://github.com/user-attachments/assets/094b40b6-80d3-428e-9027-d45645f4967b) **Beorc (General)** | None |
-| ![Armor](https://github.com/user-attachments/assets/1ddc7bbc-0d67-45d6-9977-0456e3db2761) **Armor** | ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword - ![Armorslayer](https://github.com/user-attachments/assets/0495783f-6c9c-4488-b4b4-536752947e5f) Armorslayer - ![Hammer](https://github.com/user-attachments/assets/4ccadb4e-6383-403d-a120-bf50273a4f6f) Hammer - ![Heavy Spear](https://github.com/user-attachments/assets/ef1c6f7b-b14c-4076-a069-b268fdb02872) Heavy Spear - ![Stiletto](https://github.com/user-attachments/assets/d805d058-80bf-48da-82bd-6bc1fb446c14) Stiletto |
-| ![Horse](https://github.com/user-attachments/assets/ec70f98f-1799-498b-87ac-9ab7a8186ac5) **Horse** | ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword - ![Longsword](https://github.com/user-attachments/assets/44bf3b0c-2765-4bc2-8395-239dfdef56da) Long Sword - ![Poleaxe](https://github.com/user-attachments/assets/f55160e5-7ca5-4130-92ba-4cb7814a59a2) Poleaxe - ![Knight Killer](https://github.com/user-attachments/assets/c7d11678-191c-490e-a5bc-2b5de6d76739) Knight Killer |
-| ![Pegasus Knight](https://github.com/user-attachments/assets/8ac5f958-eae5-494f-a7eb-210f8c426a03) **Pegasus** | ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword - ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Any Bow - ![Wind Tome](https://github.com/user-attachments/assets/822b960f-74d9-43a2-965e-eacf94db5cdd) Any Wind Tome |
-| ![Wyvern](https://github.com/user-attachments/assets/cd1f7844-b15d-42f4-b79f-fb1fe834ec70) **Wyvern** | ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Any Bow - ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword - ![Wind Tome](https://github.com/user-attachments/assets/822b960f-74d9-43a2-965e-eacf94db5cdd) Any Wind Tome |
-| ![Laguz](https://github.com/user-attachments/assets/7b7f7d55-cecd-4de7-9fa5-36df6b262bbe) **Laguz (General)** | ![Laguzslayer](https://github.com/user-attachments/assets/da416a88-5fc3-4401-8f98-1c7400a3949c) Laguzslayer - ![Laguz Axe](https://github.com/user-attachments/assets/546b08c0-03f3-457f-90f7-3eea902d054d) Laguz Axe - ![Laguz Lance](https://github.com/user-attachments/assets/e5d7a54a-bd0b-4bea-9ae5-04a25656941f) Laguz Lance - ![Laguz Bow](https://github.com/user-attachments/assets/cc4f00c6-8847-42db-b698-68e5b5676f70) Laguz Bow |
-| ![Beast](https://github.com/user-attachments/assets/b108949c-c021-4b80-a25b-37a1cc55b774) **Laguz (Beast)** | ![Flame Lance](https://github.com/user-attachments/assets/608f3bd5-1497-46a2-ba64-31ffb9ab996b) Flame Lance - ![Fire Tome](https://github.com/user-attachments/assets/125f5743-059b-4140-8d78-e496aecb3326) Any Fire Tome |
-| ![Bird](https://github.com/user-attachments/assets/afc19d9e-a8bd-42d8-8e25-94d5f0164952) **Laguz (Bird)** | ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword - ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Any Bow - ![Wind Tome](https://github.com/user-attachments/assets/822b960f-74d9-43a2-965e-eacf94db5cdd) Any Wind Tome|
-| ![Dragon](https://github.com/user-attachments/assets/f656d9cf-d307-4b20-bb18-ab19311ea89d) **Laguz (Dragon)** | ![Bolt Axe](https://github.com/user-attachments/assets/52905019-6886-4fdf-87eb-d1cc2d1e4636) Bolt Axe - ![Thunder Tome](https://github.com/user-attachments/assets/93f1fe57-30e3-427a-aae2-a0557bcd40f4) Any Thunder Tome |
-
 ## Stats
 
 <p align="center">
@@ -550,6 +503,59 @@ If the point is in the two highest spaces, that unit will get **+5 accuracy** an
 Further more, skills like **Tempest** and **Serenity** can change the amount you get from the Biorhythm. **Tempest** doubles the amount of bonus, meaning an increase of **+10** if the Biorhythm is good, or **-10** if it becomes bad. **Serenity** halves the amount of bonus, making it into a +2 if it's good, or **-2** if it's bad.
 
 Tipically, this is not a really important mechanic to keep track of, except maybe against some bosses where being able to hit them might be important.
+
+## Weapons
+
+### Weapon Triangle
+
+The weapon triangle dictates wether a unit will be at an advantage or in a disadvantage against the enemy unit based on the weapons they have equipped. A unit whose weapon is at an advantage gets **+1 damage** and **+10 accuracy**, but if at a disadvantage they instead suffer **-1 damage** and **-10 accuracy**. Bows, Knifes, and Light Tomes are not part of the triangle and don't get any positive or negative effects, thus considered neutral.
+
+<table>
+<tr><th> Weapon Triangle </th><th> Magic Triangle </th></tr>
+<tr><td>
+
+| Weapon | Advantage | Disadvantage |
+|---|---|---|
+| ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears |
+| ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords |
+| ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes |
+| ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) Bows | Neutral | Neutral |
+| ![Knife](https://github.com/user-attachments/assets/52a9f54f-8c9b-44d0-ad7d-43d394601d55) Knife | Neutral | Neutral |
+
+</td><td>
+
+| Weapon | Advantage | Disadvantage |
+|---|---|---|
+| ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder |
+| ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire |
+| ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind |
+| ![Lumina](https://github.com/user-attachments/assets/3e355718-b332-4ee9-86c7-2d9f5a58935f) Light | Neutral | Neutral |
+
+</td></tr> </table>
+
+Knifes are solely used by Thieves/Assassions and Sages, if they have choosen to learn to use Knives. While Light Tomes can only be used by Bishops, the promotion of Priestes, and their weapon level is determined by the weapon level with the Staves, to determine what Light Tome they can use.
+
+### Weapon Effectiveness
+
+Certain weapons can increase the damage by **x2** if it is used against a certain type of enemy unit. In Path of Radiance there is also a new weapon type, the Laguz series weapons, that are effective against Laguz enemies of any type.
+
+| Unit Type | Weapon Effective |
+|---|---|
+| ![Beorc](https://github.com/user-attachments/assets/094b40b6-80d3-428e-9027-d45645f4967b) **Beorc (General)** | None |
+| ![Armor](https://github.com/user-attachments/assets/1ddc7bbc-0d67-45d6-9977-0456e3db2761) **Armor** | ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword - ![Armorslayer](https://github.com/user-attachments/assets/0495783f-6c9c-4488-b4b4-536752947e5f) Armorslayer - ![Hammer](https://github.com/user-attachments/assets/4ccadb4e-6383-403d-a120-bf50273a4f6f) Hammer - ![Heavy Spear](https://github.com/user-attachments/assets/ef1c6f7b-b14c-4076-a069-b268fdb02872) Heavy Spear - ![Stiletto](https://github.com/user-attachments/assets/d805d058-80bf-48da-82bd-6bc1fb446c14) Stiletto |
+| ![Horse](https://github.com/user-attachments/assets/ec70f98f-1799-498b-87ac-9ab7a8186ac5) **Horse** | ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword - ![Longsword](https://github.com/user-attachments/assets/44bf3b0c-2765-4bc2-8395-239dfdef56da) Long Sword - ![Poleaxe](https://github.com/user-attachments/assets/f55160e5-7ca5-4130-92ba-4cb7814a59a2) Poleaxe - ![Knight Killer](https://github.com/user-attachments/assets/c7d11678-191c-490e-a5bc-2b5de6d76739) Knight Killer |
+| ![Pegasus Knight](https://github.com/user-attachments/assets/8ac5f958-eae5-494f-a7eb-210f8c426a03) **Pegasus** | ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword - ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Any Bow - ![Wind Tome](https://github.com/user-attachments/assets/822b960f-74d9-43a2-965e-eacf94db5cdd) Any Wind Tome |
+| ![Wyvern](https://github.com/user-attachments/assets/cd1f7844-b15d-42f4-b79f-fb1fe834ec70) **Wyvern** | ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Any Bow - ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword - ![Wind Tome](https://github.com/user-attachments/assets/822b960f-74d9-43a2-965e-eacf94db5cdd) Any Wind Tome |
+| ![Laguz](https://github.com/user-attachments/assets/7b7f7d55-cecd-4de7-9fa5-36df6b262bbe) **Laguz (General)** | ![Laguzslayer](https://github.com/user-attachments/assets/da416a88-5fc3-4401-8f98-1c7400a3949c) Laguzslayer - ![Laguz Axe](https://github.com/user-attachments/assets/546b08c0-03f3-457f-90f7-3eea902d054d) Laguz Axe - ![Laguz Lance](https://github.com/user-attachments/assets/e5d7a54a-bd0b-4bea-9ae5-04a25656941f) Laguz Lance - ![Laguz Bow](https://github.com/user-attachments/assets/cc4f00c6-8847-42db-b698-68e5b5676f70) Laguz Bow |
+| ![Beast](https://github.com/user-attachments/assets/b108949c-c021-4b80-a25b-37a1cc55b774) **Laguz (Beast)** | ![Flame Lance](https://github.com/user-attachments/assets/608f3bd5-1497-46a2-ba64-31ffb9ab996b) Flame Lance - ![Fire Tome](https://github.com/user-attachments/assets/125f5743-059b-4140-8d78-e496aecb3326) Any Fire Tome |
+| ![Bird](https://github.com/user-attachments/assets/afc19d9e-a8bd-42d8-8e25-94d5f0164952) **Laguz (Bird)** | ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword - ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Any Bow - ![Wind Tome](https://github.com/user-attachments/assets/822b960f-74d9-43a2-965e-eacf94db5cdd) Any Wind Tome|
+| ![Dragon](https://github.com/user-attachments/assets/f656d9cf-d307-4b20-bb18-ab19311ea89d) **Laguz (Dragon)** | ![Bolt Axe](https://github.com/user-attachments/assets/52905019-6886-4fdf-87eb-d1cc2d1e4636) Bolt Axe - ![Thunder Tome](https://github.com/user-attachments/assets/93f1fe57-30e3-427a-aae2-a0557bcd40f4) Any Thunder Tome |
+
+## Skills
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/56718830-30bd-4ba7-a3e7-5449f5344c41"/>
+</p>
 
 ## Formulas
 
