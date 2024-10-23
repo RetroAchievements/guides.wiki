@@ -30,7 +30,7 @@ Welcome to the RA Guide for Fire Emblem: Path of Radiance! Released for the Game
 
 Fire Emblem: Path of Radiance takes place in the continent of Tellius, divided into different nations, inhabited by humans, known as Beorcs, and a new race known as Laguz, which are capable of transforming into beasts with an incredible power. The game deals with the many atrocities done by the Beorc race against the Laguz race, sparking hatred and conflict against one another.
 
-One of the continents, Daein, starts to invade Crimea to expand their territory, causing the princess of Crimea to escape. She later gets found by Ike and the Greil Mercenaries, and makes it their objective to support the princess and bring her back to the throne of Crimea, and help them fend off the assult of the Daein army.
+One of the continents, Daein, starts to invade Crimea, causing the princess of Crimea to escape. She later gets found by Ike and the Greil Mercenaries, and decide to help her by bringing her back to the throne of Crimea, and fending off the constant assault of the Daein army.
 
 > [!WARNING]
 > This guide will be based around the hard difficulty. Each difficulty not only changes the stats of the enemies, but also the number of enemies and their position in each map, and also the availability of certain items held by the enemies.
