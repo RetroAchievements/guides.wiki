@@ -304,7 +304,7 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 | ![Small_portrait_ilyana_fe09](https://github.com/user-attachments/assets/2c3704f7-c656-4dac-b45b-ec0c4c877fd1) Ilyana | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Stats | 20 | 1 | 8 | 10 | 9 | 6 | 3 | 10 | 5 | 5 | 5 |
-| Growth Rates | 45% | 25% | 50% | 45% | 30% | 45% | 16% | 50% |  |  | |
+| Growth Rates | 45% | 25% | 50% | 45% | 30% | 45% | 15% | 50% |  |  | |
 | Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Lucia |  |  |  |  |  | |
 
 ## Weapons
