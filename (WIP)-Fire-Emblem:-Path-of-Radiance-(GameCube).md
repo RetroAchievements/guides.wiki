@@ -307,6 +307,18 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 | Growth Rates | 45% | 25% | 50% | 45% | 30% | 45% | 15% | 50% |  |  | |
 | Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Lucia |  |  |  |  |  | |
 
+| ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/30f618fe-f627-4123-9ba1-23ad515e6553) Mist | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Stats | 16 | 1 | 4 | 4 | 7 | 6 | 2 | 7 | 5 | 5 | 5 |
+| Growth Rates | 50% | 35% | 50% | 25% | 40% | 60% | 15% | 40% |  |  | |
+| Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill |  |  |  |  |  | |
+
+| ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/7b695583-643f-4713-92fa-a8e7b3fbac9d) Rolf | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Stats | 18 | 5 | 0 | 8 | 6 | 4 | 6 | 2 | 6 | 4 | 4 |
+| Growth Rates | 60% | 40% | 20% | 45% | 50% | 40% | 30% | 25% |  |  | |
+| Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Tauroneo |  |  |  |  |  | |
+
 ## Weapons
 
 ### Weapon Triangle
@@ -510,7 +522,7 @@ Tipically, this is not a really important mechanic to keep track of, except mayb
 # Tips and Tricks
 
 * Horse Knights and Pegasus Knights are the best units in the game, due to having high movement and generally having good stats. Pegasus Knights can also move anywhere in the map, giving more map coverage. They also possess the innate canto ability, where it lets them move again after attacking based on how much movement they have left from before attacking, if they have moved at all.
-* Thieves are able to steal any item an enemy unit has that is not equipped if they have at the least 1 SPD more than the enemy unit, and also if they have 1 STR more than the WT stat of the weapon they want to steal. Prioritize stealling important items and weapons that are not often found in the game (Physic, Elixir), and if a map has nothing worth of note, do not feel obligated to bring the thief in the map (unless you want to give them EXP or build support).
+* Thieves are able to steal any item an enemy unit has that is not equipped if they have at the least 1 SPD more than the enemy unit, and also if they have 1 STR more than the WT stat of the weapon they want to steal. Prioritize stealling important items and weapons that are not often found in the game (Physic, Elixir), and if a map has nothing worth of note, do not feel obligated to bring the thief in the map (unless you want to give them EXP).
 * You can highlight the enemy units' movement and attack range while it is your turn, up to how many you wish to highlight. This can greatly help you make decisions on where to move your units. Though some enemy units won't move at all, like in most cases with the bosses.
 * Rather than trying to level up every character at your disposal, select just a few of them, so that they make better use of the resources. To progress through the game, you will need at the least 10, covering all the classes available in the game.
 * Support Level, although not exactly a necessity to beat the game even on hard, can give a great boost to your units' stats when they're in at least 3 spaces of proximity. One example is Ike and Oscar's A support, which grants them 30% evasion when together, allowing them to basically dodge any attack more often.
@@ -559,7 +571,7 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 
 **Boss**
 
-|  ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/3d667abb-cea3-4fb5-8a47-6ea52ba577b7) Boyd | Lv 2 Fighter | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 10 | Build 10 | | | |
+|  ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/3d667abb-cea3-4fb5-8a47-6ea52ba577b7) Boyd | Lv 2 Fighter | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 10 | CON 10 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 18 | 6 | 0 | 5 | 6 | 3 | 3 | 0 |
@@ -567,7 +579,7 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 | **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D | | | | | | | |
 | **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline | | | | | | | |
 
-| ![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c) Greil | Lv 10 Hero | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 12 | Build 13 | | | |
+| ![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c) Greil | Lv 10 Hero | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 12 | CON 13 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 22 | 5 | 4 | 4 | 6 | 4 | 4 | 4 |
@@ -639,7 +651,7 @@ None
 
 **Boss**
 
-| ![Small_portrait_zawana_fe09](https://github.com/user-attachments/assets/46d79189-ccdb-4814-a60a-76f5ff8a7284) Zawana | Lv 5 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 11 | Build 10 | | | |
+| ![Small_portrait_zawana_fe09](https://github.com/user-attachments/assets/46d79189-ccdb-4814-a60a-76f5ff8a7284) Zawana | Lv 5 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 11 | CON 10 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 29 | 6 | 0 | 5 | 6 | 0 | 5 | 0 |
@@ -702,7 +714,7 @@ None
 
 **Boss**
 
-| ![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b) Ikanau | Lv 7 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 14 | Build 13 | | | |
+| ![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b) Ikanau | Lv 7 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 14 | CON 13 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 31 | 8 | 0 | 3 | 6 | 1 | 4 | 0 |
@@ -768,7 +780,7 @@ None
 
 **Boss**
 
-| ![Small_portrait_havetti_fe09](https://github.com/user-attachments/assets/5d5ab80a-30a4-4748-89e5-3e8391cb0d1f) Havetti | Lv 9 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 15 | Build 14 | | | |
+| ![Small_portrait_havetti_fe09](https://github.com/user-attachments/assets/5d5ab80a-30a4-4748-89e5-3e8391cb0d1f) Havetti | Lv 9 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 15 | CON 14 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 33 | 10 | 0 | 7 | 9 | 0 | 7 | 0 |
@@ -834,7 +846,7 @@ None
 
 **Boss**
 
-| ![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7) Maijin | Lv 10 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 5 | WT 16 | Build 12 | | | |
+| ![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7) Maijin | Lv 10 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 5 | WT 16 | CON 12 | | | |
 |----|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 32  | 9 | 0 | 7 | 6 | 2 | 11 | 1 |
@@ -908,7 +920,7 @@ Lance Knights x2\
 
 **Boss**
 
-| ![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) Dakova | Lv 13 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 7 | WT 12  | Build 13 | | | |
+| ![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) Dakova | Lv 13 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 7 | WT 12 | CON 13 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 30 | 10 | 0 | 8 | 5 | 0 | 9 | 0 |
@@ -998,7 +1010,7 @@ None
 
 **Boss**
 
-| ![Small_portrait_emil_fe09](https://github.com/user-attachments/assets/a76769c1-51f9-489a-b883-3c4e46188ae7) Emil | Lv 2 Halberdier | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 15 | Build 11 | | | |
+| ![Small_portrait_emil_fe09](https://github.com/user-attachments/assets/a76769c1-51f9-489a-b883-3c4e46188ae7) Emil | Lv 2 Halberdier | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 15 | CON 11 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 32 | 8 | 1 | 13 | 12 | 2 | 10 | 4 |
@@ -1084,7 +1096,7 @@ Archer x3
 
 **Boss**
 
-| ![Small_portrait_balmer_fe09](https://github.com/user-attachments/assets/ff2e876a-e9cb-4e28-bb27-6ce6df487281) Baulmer | Lv 1 Sage | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 9 | Build 9 | | | |
+| ![Small_portrait_balmer_fe09](https://github.com/user-attachments/assets/ff2e876a-e9cb-4e28-bb27-6ce6df487281) Baulmer | Lv 1 Sage | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 9 | CON 9 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 27 | 1 | 8 | 10 | 11 | 5 | 6 | 14 |
@@ -1181,7 +1193,7 @@ None
 
 **Boss**
 
-| ![Small_portrait_kamura_fe09](https://github.com/user-attachments/assets/14573915-9f5c-4810-944a-04685745957b) Kamura | Lv 18 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 16 | Build 12 | | | |
+| ![Small_portrait_kamura_fe09](https://github.com/user-attachments/assets/14573915-9f5c-4810-944a-04685745957b) Kamura | Lv 18 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 16 | CON 12 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 35 | 13 | 2 | 8 | 6 | 8 | 13 | 8 |
@@ -1277,7 +1289,7 @@ Mages x6
 
 **Boss**
 
-| ![Small_portrait_nedata_fe09](https://github.com/user-attachments/assets/b4879463-534b-43c8-865d-f9c47a4ff2a1) Nedata | Lv 18 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 13 | Build 12 | | | |
+| ![Small_portrait_nedata_fe09](https://github.com/user-attachments/assets/b4879463-534b-43c8-865d-f9c47a4ff2a1) Nedata | Lv 18 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 13 | CON 12 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 40 | 13 | 1 | 7 | 11 | 0 | 7 | 2 |
@@ -1285,7 +1297,7 @@ Mages x6
 | **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) Axe D |  |  |  |  |  |  |  |
 | **Skills** |  |  |  |  |  |  |  |  |
 
-| ![Small_portrait_kotaff_fe09](https://github.com/user-attachments/assets/e1b444c2-643c-4f91-8c77-c6f239b95825) Kotaff | Lv 3 Helberdier | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 14 | Build 10 | | | |
+| ![Small_portrait_kotaff_fe09](https://github.com/user-attachments/assets/e1b444c2-643c-4f91-8c77-c6f239b95825) Kotaff | Lv 3 Helberdier | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 14 | CON 10 | | | |
 |---|---|---|---|---|---|---|---|---|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
 | **Hard Difficulty** | 37 | 14 | 3 | 13 | 13 | 7 | 12 | 6 |
