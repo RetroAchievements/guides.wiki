@@ -49,6 +49,24 @@ Most of the chapters have one or more extra achievements in them related to some
 
 Among these missable achievements, there are some achievements that need an early heads up to prepare you better.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460425.png">
+
+<big><pre>
+[Solid Ike (10)](https://retroachievements.org/achievement/394830)
+_Clear 'Prisoner Release' without alarming the guards_
+</pre></big>
+
+Not much is needed to prepare for here, really. At most, you'd want someone strong enough to kill the boss, like Soren, carried by another unit that will help killing him, like Oscar or Titania. As for the rest, you need the necessary units to move around the map, especially the recruitable Thief in this map, Volke, and lots of patience.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460508.png">
+
+<big><pre>
+[Freedom and Peace (10)](https://retroachievements.org/achievement/394905)
+_Clear 'The Feral Frontier' while not killing any Laguz_
+</pre></big>
+
+This is one of the requirements to get BEXP in this chapter, Chapter 15: The Feral Frontier. You have to make sure that you kill only the boss, Muarim, while not killing any other Laguz in the map. This is possible by simply rushing to the boss with a flying unit, either Marcia or Jill that have more than 20 SPD and equipped with Laguz Lance, while carrying someone to deal damage to Muarim, like a promoted Soren with a forged Fire tome, or an Ike with a Killing Edge (hoping for a critical). You're better off saving some BEXP and forge usage for this chapter, as some preparation to do this may be necessary, especially if you also want all the treasure and the recruitable unit in this map.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460515.png">
 
 <big><pre>
@@ -247,7 +265,7 @@ None of the support options for Rhys are beneficial to him directly, since he is
 
 <Details><Summary>Review</Summary>
 
-Shinon is another pre-promoted unit that joins you early on in the game. At first glance, he may seem like a powerful unit, and his growth rates are also really good that will make him powerful late game, kind of like Titania and Oscar. There is just one small issue, that is he, with Gatrie, disband from your group. Shinon won't be available again until Chapter 18: Crimea Marches, and by then his stats are going to look behind compared to other units, or even compared to Rolf and Astrid. We are also talking about a pre-promoted, meaning he won't have many levels to rely on either way. If you want to use him, you could give him a Speedwing to give him SPD, or maybe an Ashera Icon to increase his LCK and make him do a bit more criticals.
+Shinon is another pre-promoted unit that joins you early on in the game. At first glance, he may seem like a powerful unit, and his growth rates are also really good that will make him powerful late game, kind of like Titania and Oscar. There is just one small issue, that is he, with Gatrie, disband from your group. Shinon won't be available again until Chapter 18: Crimea Marches, and by then his stats are going to look behind compared to other units, or even compared to Rolf and Astrid. We are also talking about a pre-promoted, meaning he won't have many levels to rely on either way. If you want to use him, you could give him a Speedwing to give him SPD so that he can attack twice more consistently, or maybe an Ashera Icon to increase his LCK and make him do a bit more criticals.
 
 He comes with the skill Provoke, which makes him more prone to be attacked by enemies. The skill can be used to make sure enemies that can attack from range will attack Shinon to make his job in killing them easier, as long as you don't put him in an unnecessary danger against other enemy units that can attack close range. The skill he gets from the Occult Scroll, Deadeye, is not that useful to him, he doesn't need more accuracy, and rather than putting enemies to sleep you'd rather kill them. It becomes a wast of Occult Scroll on him.
 
@@ -266,6 +284,22 @@ The support options for Shinon aren't going to help him make more kills, but do 
 | Stats | 18 | 0 | 6 | 8 | 8 | 5 | 2 | 7 | 6 | 6 |
 | Growth Rates | 45% | 5% | 60% | 55% | 40% | 30% | 15% | 55% |  |  |
 | Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Stefan |  |  |  |  |  |  |  |  |
+
+| ![Small_portrait_mia_fe09](https://github.com/user-attachments/assets/f1b9b169-8b7c-4de4-a4fb-7ecdb09d43c3) Mia | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Stats | 21 | 7 | 0 | 10 | 13 | 6 | 7 | 2 | 6 | 6 |
+| Growth Rates | 50% | 40% | 30% | 45% | 60% | 45% | 20% | 25% |  |  |
+| Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Largo |  |  |  |  |  |  |  |
+
+<Details><Summary>Review</Summary>
+
+Mia is a Myrmidon who is lacking in STR to do actual damage to the enemies, even with triangle advantage. Starting out, it can be very rough to try and give her some kills because of this, plus the fact that, even if promoted, she wll be only able to use Swords, putting her in a disadvantage against lance units, which are more prevalent in the game. You may need to give her some BEXP in hopes of her getting some STR. On the plus side, she does have very high SPD and growth rate, meaning she doesn't have to worry about attacking anybody twice, unless screwed by the weight of her weapon. If you want to use her anyway, you may need to give her a forged Iron Sword that has its weight decreased and maximum might to make her work. Also, one Energy Drop to increase her STR would be nice to increase her damage potential.
+
+She comes with the skill Vantage, which lets her attack first if an enemy unit engages. The skill is powerful by itself, but it requires Mia to fix her damage issue to fully utilize it. You could also utilize Wrath with it, combined with an high critical chance weapon like a Killing Edge means that she will often make a critical hit when an enemy attacks her. If it sounds like too dangerous for her, you could give her a Seraph Robe to increase her HP, letting you safely activate Wrath, but she is not exactly that defensive either way. The skill she gets with the occult scroll, Astra, while it may sound nice to have not 1 but 5 possible critical chances, it is still not that remarkable. The probability to activate this skill is very low (SKL/2), and when activated it actually reduces the usage of the weapon down to 5 (if you kill an enemy earlier, the rest of the hits won't lower the usage). It's more detrimental than actually good.
+
+Rhys's support technically gives her basically what she needs, which is attack. Both possess fire affinity, which gives Mia 3 attack, and accuracy isn't exactly a bad thing to have. Also if you want to go with the Wrath + Vantage strategy, having Rhys around would be a wise choice.
+
+</Details>
 
 ## Weapons
 
