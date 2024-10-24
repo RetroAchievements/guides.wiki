@@ -247,13 +247,13 @@ With one suit remaining, you'll want to have either roughly 28k (if that suit is
 ### Achievements
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/439111.png">
 <pre><code><a href="https://retroachievements.org/achievement/388488">They Came from the Deep (10)</a>
-<em>Clear Mission 4</em></code></pre>
+<em>Clear Mission 5</em></code></pre>
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/439112.png">
 <pre><code><a href="https://retroachievements.org/achievement/388489">Tri-Stars?! (10)</a>
-<em>Clear Mission 4 in Hard Mode</em></code></pre>
+<em>Clear Mission 5 in Hard Mode</em></code></pre>
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/439113.png">
 <pre><code><a href="https://retroachievements.org/achievement/388490">Ace Pilot (25)</a>
-<em>Clear Mission 4 with an A Rank</em></code></pre>
+<em>Clear Mission 5 with an A Rank</em></code></pre>
 
 ### General Overview
  - A Rank Difficulty: Easy/Medium
