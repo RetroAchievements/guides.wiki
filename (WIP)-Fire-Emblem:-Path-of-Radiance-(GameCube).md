@@ -180,7 +180,7 @@ Trial Maps will let you use characters that you've used up until the final chapt
 ### ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) Ike (Ranger/Lord)
 
 | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
+|:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|
 | Base Stats | 19 | 5 | 1 | 6 | 7 | 6 | 5 | 0 | 9 | 9 | 6 |
 | Promotion Gains | +4 | +3 | +2 | +2 | +2 | 0 | +3 | +2 | +1 | 0 | +1 |
 | Growth Rates | 75% | 50% | 20% | 50% | 55% | 35% | 40% | 40% |  |  |  |
@@ -427,6 +427,7 @@ Among her support options, Jill is an important one to get the achievement [What
 | Transformation Gains | 0 | +7 | 0 | +4 | +3 | 0 | +3 | +3 | +15 | 0 | +2 |
 | Growth Rates | 150% | 65% | 0% | 55% | 50% | 40% | 40% | 20% |  |  |  |
 | Starting Gauge | 0/20 |  |  |  |  |  |  |  |  |  |  |
+| Skills | Smite |  |  |  |  |  |  |  |  |  |
 | Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Stefan | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf |  |  |  |  |  |  |
 
 ***
