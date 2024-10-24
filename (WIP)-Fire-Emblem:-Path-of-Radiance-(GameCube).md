@@ -783,7 +783,7 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 
 ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/3d667abb-cea3-4fb5-8a47-6ea52ba577b7) **Boyd**
 
-| **Lv 2 Fighter** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  | |  |  |  |  |  |  |
+| **Fighter Lv 2** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  | |  |  |  |  |  |  |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 | **Hard Stats** | 18 | 6 | 0 | 5 | 6 | 3 | 3 | 0 | 10 | 10 | 6 |
@@ -794,7 +794,7 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 
 ![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c) **Greil**
 
-| **Lv 10 Hero** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+| **Hero Lv 10** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 | **Hard Stats** | 22 | 5 | 4 | 4 | 6 | 4 | 4 | 4 | 12 | 13 | 7 |
@@ -867,16 +867,15 @@ None
 
 **Boss**
 
-![Small_portrait_zawana_fe09](https://github.com/user-attachments/assets/46d79189-ccdb-4814-a60a-76f5ff8a7284) Zawana
+![Small_portrait_zawana_fe09](https://github.com/user-attachments/assets/46d79189-ccdb-4814-a60a-76f5ff8a7284) **Zawana**
 
-| **Lv 5 Bandit** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+| **Bandit Lv 5** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 | **Hard Stats** | 29 | 6 | 0 | 5 | 6 | 0 | 5 | 0 | 10 | 11 | 5 |
 
 | **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe |
 |:-----|:-----|
-| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) D |
 | **Skills** | None |
 
 ***
@@ -934,16 +933,15 @@ None
 
 **Boss**
 
-![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b) Ikanau
+![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b) **Ikanau**
 
-| **Lv 7 Bandit** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+| **Bandit Lv 7** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 | **Hard Stats** | 31 | 8 | 0 | 3 | 6 | 1 | 4 | 0 | 13 | 14 | 5 |
 
 | **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe | ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing |
 |:-----|:-----|:-----|
-| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) D |  |
 | **Skills** | None |  | 
 
 ***
@@ -1006,14 +1004,13 @@ None
 
 ![Small_portrait_havetti_fe09](https://github.com/user-attachments/assets/5d5ab80a-30a4-4748-89e5-3e8391cb0d1f) **Havetti**
 
-| Lv 9 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+| **Bandit Lv 9** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 | **Hard Stats** | 33 | 10 | 0 | 7 | 9 | 0 | 7 | 0 | 14 | 15 | 5 |
 
 | **Equipment** | ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe | ![Thief Band](https://github.com/user-attachments/assets/e9a5c922-3325-445b-ab1f-42821ad1384d) Thief Band* |
 |:-----|:-----|:-----|
-| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) D |  |
 | **Skills** | None |  |
 
 <sub>*Available only on a completed game file</sub>
@@ -1076,13 +1073,16 @@ None
 
 **Boss**
 
-| ![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7) Maijin | Lv 10 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 5 | WT 16 | CON 12 | | | |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** | 32  | 9 | 0 | 7 | 6 | 2 | 11 | 1 |
-| **Equipment** | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary | | | | | | |
-| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) C | | | | | | | |
-| **Skills** | | | | | | | | |
+![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7) **Maijin**
+
+| **Knight Lv 10** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) | ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) |  |  |  |  |  |  |  |  |  |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+| **Hard Stats** | 32 | 9 | 0 | 7 | 6 | 2 | 11 | 1 | 12 | 16 | 5 |
+
+| **Equipment** | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary |
+|:-----|:-----|:-----|
+| **Skills** | None |  |
 
 ***
 
@@ -1150,13 +1150,16 @@ Lance Knights x2\
 
 **Boss**
 
-| ![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) Dakova | Lv 13 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor | MOV 7 | WT 12 | CON 13 | | | |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** | 30 | 10 | 0 | 8 | 5 | 0 | 9 | 0 |
-| **Equipment** | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon | | | | | |
-| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) C | | | | | | | |
-| **Skills** | | | | | | | | |
+![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) **Dakova**
+
+| **Knight Lv 13** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) | ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) |  |  |  |  |  |  |  |  |  |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+| **Hard Stats** | 30 | 10 | 0 | 8 | 5 | 0 | 9 | 0 | 13 | 12 | 7 |
+
+| **Equipment** | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon |
+|:-----|:-----|:-----|:-----|
+| **Skills** | None |  |  |
 
 ***
 
@@ -1240,13 +1243,16 @@ None
 
 **Boss**
 
-| ![Small_portrait_emil_fe09](https://github.com/user-attachments/assets/a76769c1-51f9-489a-b883-3c4e46188ae7) Emil | Lv 2 Halberdier | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 15 | CON 11 | | | |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** | 32 | 8 | 1 | 13 | 12 | 2 | 10 | 4 |
-| **Equipment** | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear | | | | | | | |
-| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) B | | | | | | | |
-| **Skills** | ![Serenity](https://github.com/user-attachments/assets/019b4cb6-d00b-4f07-9e31-bdddc36c5ded) Serenity | | | | | | | |
+![Small_portrait_emil_fe09](https://github.com/user-attachments/assets/a76769c1-51f9-489a-b883-3c4e46188ae7) Emil
+
+| **Halberdier Lv 2** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+| **Hard Stats** | 32 | 8 | 1 | 13 | 12 | 2 | 10 | 4 | 11 | 15 | 7 |
+
+| **Equipment** | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear |
+|:-----|:-----|
+| **Skills** | ![Serenity](https://github.com/user-attachments/assets/019b4cb6-d00b-4f07-9e31-bdddc36c5ded) Serenity |
 
 ***
 
@@ -1326,13 +1332,18 @@ Archer x3
 
 **Boss**
 
-| ![Small_portrait_balmer_fe09](https://github.com/user-attachments/assets/ff2e876a-e9cb-4e28-bb27-6ce6df487281) Baulmer | Lv 1 Sage | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 9 | CON 9 | | | |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** | 27 | 1 | 8 | 10 | 11 | 5 | 6 | 14 |
-| **Equipment** | ![Elfire Tome](https://github.com/user-attachments/assets/3ac5eff0-b816-46dc-a7fa-13f394fa41f3) Elfire | ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band | | | | | | |
-| **Weapon Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/2b44c4c0-6eaf-4771-8c92-b5be895058a3) C | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ecbbe1b3-3b46-49a9-a723-621184deea36) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/6c1169e8-abd8-4f71-b121-3d00159bb57d) D | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E | | | | |
-| **Skills** | | | | | | | | |
+![Small_portrait_balmer_fe09](https://github.com/user-attachments/assets/ff2e876a-e9cb-4e28-bb27-6ce6df487281) **Baulmer**
+
+| **Sage Lv 1** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | CON | WT | MOV |
+| **Hard Difficulty** | 27 | 1 | 8 | 10 | 11 | 5 | 6 | 14 | 9 | 9 | 6 |
+
+| **Equipment** | ![Elfire Tome](https://github.com/user-attachments/assets/3ac5eff0-b816-46dc-a7fa-13f394fa41f3) Elfire | ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band* |
+|:-----|:-----|:-----|
+| **Skills** |  |  |
+
+<sub>*Available only on a completed game file</sub>
 
 ***
 
@@ -1423,13 +1434,18 @@ None
 
 **Boss**
 
-| ![Small_portrait_kamura_fe09](https://github.com/user-attachments/assets/14573915-9f5c-4810-944a-04685745957b) Kamura | Lv 18 Knight | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 16 | CON 12 | | | |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** | 35 | 13 | 2 | 8 | 6 | 8 | 13 | 8 |
-| **Equipment** |  ![Steel Lance](https://github.com/user-attachments/assets/538adfd3-28bd-4c85-ab77-5be90ff213d1) Steel Lance | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear | ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band |  |  |  |  |  |
-| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) B |  |  |  |  |  |  |  |
-| **Skills** |  |  |  |  |  |  |  |  |
+![Small_portrait_kamura_fe09](https://github.com/user-attachments/assets/14573915-9f5c-4810-944a-04685745957b) Kamura
+
+| **Knight Lv 18** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+| **Hard Difficulty** | 35 | 13 | 2 | 8 | 6 | 8 | 13 | 8 | 12 | 16 | 5 |
+
+| **Equipment** |  ![Steel Lance](https://github.com/user-attachments/assets/538adfd3-28bd-4c85-ab77-5be90ff213d1) Steel Lance | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear | ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band* |
+|:-----|:-----|:-----|:-----|
+| **Skills** | None |  |  |
+
+<sub>*Available only on a completed game file</sub>
 
 ***
 
