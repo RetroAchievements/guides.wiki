@@ -459,16 +459,28 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 
 ***
 
-### ![Small_portrait_ilyana_fe09](https://github.com/user-attachments/assets/2c3704f7-c656-4dac-b45b-ec0c4c877fd1) Ilyana (Mage/Sage)
+### ![Small_portrait_ilyana_fe09](https://github.com/user-attachments/assets/2c3704f7-c656-4dac-b45b-ec0c4c877fd1) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Ilyana
 
-| ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| Stats | 20 | 1 | 8 | 10 | 9 | 6 | 3 | 10 | 5 | 5 | 5 |
-| Promotion Gains | +4 | +2 | +1 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
-| Growth Rates | 45% | 25% | 50% | 45% | 30% | 45% | 15% | 50% |  |  |  |
-| Weapon | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) E | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) E | On Promotion |![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) D | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D | (![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E) |  |  |  |
-| Skills | Shade | On Promotion | ![Knife](https://github.com/user-attachments/assets/52a9f54f-8c9b-44d0-ad7d-43d394601d55)* |  |  |  |  |  |  |  |
-| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Lucia |  |  |  |  |  |  |
+| **Mage Lv 6** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | 20 | 1 | 8 | 10 | 9 | 6 | 3 | 10 | 5 | 5 | 5 |
+| **Growth Rates** | 45% | 25% | 50% | 45% | 30% | 45% | 15% | 50% |  |  |  |
+| **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
+
+| **Weapon Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) E | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) E |  |
+|:-----|:-----|:-----|:-----|:-----|
+| **Promotion Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) D | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E* |
+
+| Skills | ![Shade](https://github.com/user-attachments/assets/3262b2bd-10f8-404f-95f6-6885cc7948bf) Shade | ![Knife](https://github.com/user-attachments/assets/52a9f54f-8c9b-44d0-ad7d-43d394601d55) Knife* |
+|:-----|:-----:|:-----:|
+
+| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Lucia |
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **C** | 4 | 4 | 2 | 4 | 1 |
+| **B** | 8 | 8 | 5 | 9 | 2 |
+| **A** | 12 | 12 | 8 | 14 | 3 |
+
+<sub>*Has to be chosen over the other option on promotion</sub>
 
 ***
 
@@ -794,10 +806,12 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 
 ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/3d667abb-cea3-4fb5-8a47-6ea52ba577b7) **Boyd**
 
-| **Fighter Lv 2** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  | |  |  |  |  |  |  |
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
+|:-----|:-----:|
+
+| **Fighter Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-| **Hard Stats** | 18 | 6 | 0 | 5 | 6 | 3 | 3 | 0 | 10 | 10 | 6 |
+| **Hard Difficulty** | 18 | 6 | 0 | 5 | 6 | 3 | 3 | 0 | 10 | 10 | 6 |
 
 | **Equipment** | ![Practice Axe](https://github.com/user-attachments/assets/1bf6c2ad-c937-47e5-8558-c620a0a4b0f8) Practice Axe |
 |:-----:|:-----:|
@@ -807,10 +821,12 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 
 ![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c) **Greil**
 
-| **Hero Lv 10** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
-|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-| **Hard Stats** | 22 | 5 | 4 | 4 | 6 | 4 | 4 | 4 | 12 | 13 | 7 |
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
+|:-----|:-----|
+
+| **Hero Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Hard Difficulty** | 22 | 5 | 4 | 4 | 6 | 4 | 4 | 4 | 12 | 13 | 7 |
 
 | **Equipment** | ![Trainer](https://github.com/user-attachments/assets/26485e55-2d22-4246-95d5-71607afa08f9) Trainer |
 |:-----:|:-----:|
@@ -884,10 +900,12 @@ None
 
 ![Small_portrait_zawana_fe09](https://github.com/user-attachments/assets/46d79189-ccdb-4814-a60a-76f5ff8a7284) **Zawana**
 
-| **Bandit Lv 5** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
+|:-----|:-----:|
+
+| **Bandit Lv 5** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-| **Hard Stats** | 29 | 6 | 0 | 5 | 6 | 0 | 5 | 0 | 10 | 11 | 5 |
+| **Hard Difficulty** | 29 | 6 | 0 | 5 | 6 | 0 | 5 | 0 | 10 | 11 | 5 |
 
 | **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe |
 |:-----|:-----|
@@ -952,10 +970,12 @@ None
 
 ![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b) **Ikanau**
 
-| **Bandit Lv 7** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc|
+|:-----|:-----:|
+
+| **Bandit Lv 7** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-| **Hard Stats** | 31 | 8 | 0 | 3 | 6 | 1 | 4 | 0 | 13 | 14 | 5 |
+| **Hard Difficulty** | 31 | 8 | 0 | 3 | 6 | 1 | 4 | 0 | 13 | 14 | 5 |
 
 | **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe | ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing |
 |:-----|:-----|:-----|
@@ -1023,10 +1043,12 @@ None
 
 ![Small_portrait_havetti_fe09](https://github.com/user-attachments/assets/5d5ab80a-30a4-4748-89e5-3e8391cb0d1f) **Havetti**
 
-| **Bandit Lv 9** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
+|:-----|:-----|
+
+| **Bandit Lv 9** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-| **Hard Stats** | 33 | 10 | 0 | 7 | 9 | 0 | 7 | 0 | 14 | 15 | 5 |
+| **Hard Difficulty** | 33 | 10 | 0 | 7 | 9 | 0 | 7 | 0 | 14 | 15 | 5 |
 
 | **Equipment** | ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe | ![Thief Band](https://github.com/user-attachments/assets/e9a5c922-3325-445b-ab1f-42821ad1384d) Thief Band* |
 |:-----|:-----|:-----|
@@ -1096,10 +1118,12 @@ None
 
 ![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7) **Maijin**
 
-| **Knight Lv 10** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) | ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) |  |  |  |  |  |  |  |  |  |
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor |
+|:-----|:-----:|:-----:|
+
+| **Knight Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-| **Hard Stats** | 32 | 9 | 0 | 7 | 6 | 2 | 11 | 1 | 12 | 16 | 5 |
+| **Hard Difficulty** | 32 | 9 | 0 | 7 | 6 | 2 | 11 | 1 | 12 | 16 | 5 |
 
 | **Equipment** | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary |
 |:-----|:-----|:-----|
@@ -1175,10 +1199,12 @@ Lance Knights x2\
 
 ![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) **Dakova**
 
-| **Knight Lv 13** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) | ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) |  |  |  |  |  |  |  |  |  |
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor |
+|:-----|:-----:|:-----:|
+
+| **Knight Lv 13** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-| **Hard Stats** | 30 | 10 | 0 | 8 | 5 | 0 | 9 | 0 | 13 | 12 | 7 |
+| **Hard Difficulty** | 30 | 10 | 0 | 8 | 5 | 0 | 9 | 0 | 13 | 12 | 7 |
 
 | **Equipment** | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon |
 |:-----|:-----|:-----|:-----|
@@ -1270,10 +1296,12 @@ None
 
 ![Small_portrait_emil_fe09](https://github.com/user-attachments/assets/a76769c1-51f9-489a-b883-3c4e46188ae7) Emil
 
-| **Halberdier Lv 2** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
+|:-----|:-----|
+
+| **Halberdier Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-| **Hard Stats** | 32 | 8 | 1 | 13 | 12 | 2 | 10 | 4 | 11 | 15 | 7 |
+| **Hard Difficulty** | 32 | 8 | 1 | 13 | 12 | 2 | 10 | 4 | 11 | 15 | 7 |
 
 | **Equipment** | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear |
 |:-----|:-----|
@@ -1361,9 +1389,11 @@ Archer x3
 
 ![Small_portrait_balmer_fe09](https://github.com/user-attachments/assets/ff2e876a-e9cb-4e28-bb27-6ce6df487281) **Baulmer**
 
-| **Sage Lv 1** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |
+|:-----|:-----|
+
+| **Sage Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | CON | WT | MOV |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | CON | WT | MOV |
 | **Hard Difficulty** | 27 | 1 | 8 | 10 | 11 | 5 | 6 | 14 | 9 | 9 | 6 |
 
 | **Equipment** | ![Elfire Tome](https://github.com/user-attachments/assets/3ac5eff0-b816-46dc-a7fa-13f394fa41f3) Elfire | ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band* |
@@ -1465,9 +1495,11 @@ None
 
 ![Small_portrait_kamura_fe09](https://github.com/user-attachments/assets/14573915-9f5c-4810-944a-04685745957b) Kamura
 
-| **Knight Lv 18** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
+|:-----|:-----:|
+
+| **Knight Lv 18** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 | **Hard Difficulty** | 35 | 13 | 2 | 8 | 6 | 8 | 13 | 8 | 12 | 16 | 5 |
 
 | **Equipment** |  ![Steel Lance](https://github.com/user-attachments/assets/538adfd3-28bd-4c85-ab77-5be90ff213d1) Steel Lance | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear | ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band* |
@@ -1568,10 +1600,12 @@ Mages x6
 
 ![Small_portrait_nedata_fe09](https://github.com/user-attachments/assets/b4879463-534b-43c8-865d-f9c47a4ff2a1) Nedata
 
-| **Bandit Lv 18** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
+|:-----|:-----:|
+
+| **Bandit Lv 18** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-| **Hard Stats** | 40 | 13 | 1 | 7 | 11 | 0 | 7 | 2 | 12 | 13 | 6 |
+| **Hard Difficulty** | 40 | 13 | 1 | 7 | 11 | 0 | 7 | 2 | 12 | 13 | 6 |
 
 | **Equipment** | ![Venin Axe](https://github.com/user-attachments/assets/62ff87aa-3847-48da-8a23-062cbf8b9186) Venin Axe |
 |:-----|:-----|
@@ -1581,10 +1615,12 @@ Mages x6
 
 ![Small_portrait_kotaff_fe09](https://github.com/user-attachments/assets/e1b444c2-643c-4f91-8c77-c6f239b95825) Kotaff
 
-| Helberdier Lv 3 | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
+|:-----|:-----|
+
+| **Helberdier Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-| **Hard Stats** | 37 | 14 | 3 | 13 | 13 | 7 | 12 | 6 | 10 | 14 | 7 |
+| **Hard Difficulty** | 37 | 14 | 3 | 13 | 13 | 7 | 12 | 6 | 10 | 14 | 7 |
 
 | **Equipment** | ![Knight Kiler](https://github.com/user-attachments/assets/7dcc32e6-ce84-487f-b0f8-33be2a845d09) Knight Killer | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll |
 |:-----|:-----|:-----|:-----|
