@@ -177,15 +177,32 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 ## Characters
 
-### ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) Ike (Ranger/Lord)
+### ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike
 
-| ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
-| Base Stats | 19 | 5 | 1 | 6 | 7 | 6 | 5 | 0 | 9 | 9 | 6 |
-| Promotion Gains | +4 | +3 | +2 | +2 | +2 | 0 | +3 | +2 | +1 | 0 | +1 |
-| Growth Rates | 75% | 50% | 20% | 50% | 55% | 35% | 40% | 40% |  |  |  |
-| Weapon | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) D | On Promotion | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |  |  |  |  |  |  |  |  |
-| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar | ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Lethe | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Elincia |  |  |  |  |
+| **Ranger Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 19 | 5 | 1 | 6 | 7 | 6 | 5 | 0 | 9 | 9 | 6 |
+| **Growth Rates** | 75% | 50% | 20% | 50% | 55% | 35% | 40% | 40% |  |  |  |
+| **Promotion** | +4 | +3 | +2 | +2 | +2 | 0 | +3 | +2 | +1 | 0 | +1 |
+
+| **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) D |
+|:-----|:-----|
+| **Promotion** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |
+
+| **Skill** | ![Aether](https://github.com/user-attachments/assets/ea0fa07d-c848-4bf2-a993-8f4e1ab57d08) Aether* |
+|:-----|:-----|
+
+| **Support** | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar | ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Lethe | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Elincia |
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **C** | 8 | 5 | 5 | 4 | 5 | 1 | 1 |
+| **B** | 11 | 8 | 12 | 9 | 8 | 2 | 1 |
+| **A** | 26 | 11 | 19 | 14 | 11 | 3 | 2 |
+
+| **Bond** | ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/fbb1e106-ab13-4fb5-8f3a-d5860516fcf8)  | ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/f995238f-63a0-403e-a78c-ba3ef4489f62) |
+|:-----:|:-----:|:-----:|
+| **Effect** | +10% Crit | Crit Protection |
+
+<sub>*Requires Occult Scroll to learn</sub>
 
 <Details><Summary>Review</Summary>
 
@@ -199,15 +216,33 @@ The best support to get with Ike is with Oscar. Both are earth affinity, making 
 
 ***
 
-### ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/22fd3673-2d4e-4ab5-9fa6-b04b6db9c8d3) Boyd (Fighter/Warrior)
+### ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/22fd3673-2d4e-4ab5-9fa6-b04b6db9c8d3) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd
 
-| ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| Stats | 30 | 7 | 0 | 4 | 6 | 4 | 5 | 0 | 10 | 10 | 6 |
-| Promotion Gains | +6 | +2 | +1 | +2 | +1 | 0 | +2 | +2 | +1 | 0 | +1 |
-| Growth Rates | 75% | 60% | 5% | 50% | 45% | 35% | 25% | 25% |  |  |  |
-| Weapon | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) D | On Promotion | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) C | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E |  |  |  |  |  |  |  |
-| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki |  |  |  |  |  |  |  |
+| **Fighter Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 30 | 7 | 0 | 4 | 6 | 4 | 5 | 0 | 10 | 10 | 6 |
+| **Growth Rates** | 75% | 60% | 5% | 50% | 45% | 35% | 25% | 25% |  |  |  |
+| **Promotion** | +6 | +2 | +1 | +2 | +1 | 0 | +2 | +2 | +1 | 0 | +1 |
+
+| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) D |  |
+|:-----|:-----|:-----|
+| **Promotion** | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) C | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E |
+
+| **Skills** | ![Tempest](https://github.com/user-attachments/assets/bf5e361c-e23f-445a-b171-cd99b123d76b) Tempest | ![Colossus](https://github.com/user-attachments/assets/3b86f077-3968-47c6-81d7-1f921cead3b7) Colossus** |
+|:-----|:-----|:-----|
+
+| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki | 
+|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **C** | 7 | 6 | 4 | 2 |
+| **B** | 15 | 10 | 8 | 5 |
+| **A** | 20 | 178 | 11 | 8 |
+
+| **Bond** | ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/6f8f567c-47de-4ba0-9637-412c736c845d) | ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/9139ea52-0e41-4a3c-aca4-23ddbdbfc407) |
+|:-----:|:-----:|:-----:|
+| **Effect** | +10% Crit | +10% Crit |
+
+<sub>*Has to be chosen over the other options</sub>\
+<sub>**Requires Occult Scroll to learn</sub>
 
 <Details><Summary>Review</Summary>
 
@@ -224,21 +259,17 @@ None of the support options for Boyd are particularly good for him. Titania coul
 ### ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a729a9a5-f0b1-4a6e-b285-871cfac03f76) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar
 
 | **Lance Knight Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
-| **Starting Stats** | 26 | 6 | 1 | 6 | 7 | 5 | 8 | 0 | 10 | 33 | 8 |
-| **Max Stats** | 60 | 26 | 20 | 26 | 27 | 40 | 27 | 25 |  |  |  |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 26 | 6 | 1 | 6 | 7 | 5 | 8 | 0 | 10 | 33 | 8 |
 | **Growth Rates** | 55% | 45% | 20% | 50% | 45% | 30% | 35% | 30% |  |  |  |
-| **Promotion Gains** | +3 | +2 | +2 | +2 | +2 | 0 | +2 | +3 | +1 | 0 | +1 |
+| **Promotion** | +3 | +2 | +2 | +2 | +2 | 0 | +2 | +3 | +1 | 0 | +1 |
 
 | **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C |  |  |  |
 |:-----|:-----|:-----|:-----|:-----|
 | **Promotion** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E* | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) E* | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E* |
 
-| **Skills** | ![Sol](https://github.com/user-attachments/assets/5bb8bc0a-abfe-4192-af66-ddf9a1b7fe11)** |
+| **Skills** | ![Sol](https://github.com/user-attachments/assets/91e8d2f6-eb92-4b5d-8c85-58c62ec1c188) Sol** |
 |:-----|:-----|
-
-<sub>*Has to be chosen over the other options</sub>\
-<sub>**Requires Occult Scroll to learn</sub>
 
 | **Support** | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Tanith |
 |:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -246,9 +277,12 @@ None of the support options for Boyd are particularly good for him. Titania coul
 | **B** | 8 | 5 | 6 | 6 |
 | **A** | 11 | 8 | 9 | 8 |
 
-| **Bond** | Oscar | Boyd | Rolf |
-|:-----|:-----|:-----|:-----|
-| **Effect** | +10% Crit | +10% Crit | +10% Crit |
+| **Bond** | ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/8a88cdf9-c9b6-4ee9-9fec-1932c91d7a99) | ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/f7427aaf-e05f-49f4-b7f0-41733355212f) |
+|:-----:|:-----:|:-----:|
+| **Effect** | +10% Crit | +10% Crit |
+
+<sub>*Has to be chosen over the other options</sub>\
+<sub>**Requires an Occult Scroll to learn</sub>
 
 <Details><Summary>Review</Summary>
 
