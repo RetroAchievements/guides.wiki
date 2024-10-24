@@ -192,7 +192,7 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **Skill** | None |
 |:-----|:-----|
 
-| **Support** | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar | ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Lethe | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Elincia |
+| **Support** | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar | ![Affinity Dark](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Lethe | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Elincia |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **C** | 8 | 5 | 5 | 4 | 5 | 1 | 1 |
 | **B** | 11 | 8 | 12 | 9 | 8 | 2 | 1 |
@@ -400,7 +400,7 @@ The support options for Shinon aren't going to help him make more kills, but do 
 
 ***
 
-### ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/75311684-f6f4-4c04-bb49-2ebca3551aea) ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren 
+### ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/75311684-f6f4-4c04-bb49-2ebca3551aea) ![Affinity Dark](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren 
 
 | **Mage Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
@@ -425,16 +425,27 @@ The support options for Shinon aren't going to help him make more kills, but do 
 
 ***
 
-### ![Small_portrait_mia_fe09](https://github.com/user-attachments/assets/f1b9b169-8b7c-4de4-a4fb-7ecdb09d43c3) Mia (Myrmidon/Swordmaster)
+### ![Small_portrait_mia_fe09](https://github.com/user-attachments/assets/f1b9b169-8b7c-4de4-a4fb-7ecdb09d43c3) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Affinity Mia 
 
-| ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| Stats | 21 | 7 | 0 | 10 | 13 | 6 | 7 | 2 | 6 | 6 | 6 |
-| Promotion Gains | +4 | +1 | +2 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
-| Growth Rates | 50% | 40% | 30% | 45% | 60% | 45% | 20% | 25% |  |  |  |
-| Weapon | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) D | On Promotion | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |  |  |  |  |  |  |  |  |
-| Skills | Vantage |  |  |  |  |  |  |  |  |  |
-| Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Largo |  |  |  |  |  |  |  |  |
+| **Myrmidon Lv 6** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 21 | 7 | 0 | 10 | 13 | 6 | 7 | 2 | 6 | 6 | 6 |
+| **Growth Rates** | 50% | 40% | 30% | 45% | 60% | 45% | 20% | 25% |  |  |  |
+| **Promotion Gains** | +4 | +1 | +2 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
+
+| **Weapon** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) D |
+|:-----|:-----|
+| **Promotion** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |
+
+
+| Skills | ![Vantage](https://github.com/user-attachments/assets/1fe1d80b-a6ea-405f-9645-45d04f0a9edb) Vantage |
+|:-----|:-----|
+
+| Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Largo |
+|:-----:|:-----:|:-----:|:-----:|
+| **C** | 4 | 4 | 1 |
+| **B** | 8 | 8 | 2 |
+| **A** | 12 | 12 | 3 |
 
 <Details><Summary>Review</Summary>
 
@@ -586,7 +597,7 @@ The bonuses from the support will depend on the type of affinity between both un
 | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Thunder | Defence +0.5, Avoidance +2.5 |
 | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Earth | Avoidance +5 |
 | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Light | Defence +0.5, Accuracy +2.5 |
-| ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Darkness | Attack +0.5, Avoidance +2.5 |
+| ![Affinity Dark](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Dark | Attack +0.5, Avoidance +2.5 |
 | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Heaven | Accuracy +5 |
 
 ### Bond Bonus
@@ -777,7 +788,7 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Boyd (Fighter)
 
 **Reinforcements**\
-![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) After defeating Boyd - ![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil (Hero, boss) appears to the west
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) After defeating Boyd: ![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil (Hero, boss) appears to the west
 
 **Boss**
 
@@ -790,7 +801,9 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 
 | **Equipment** | ![Practice Axe](https://github.com/user-attachments/assets/1bf6c2ad-c937-47e5-8558-c620a0a4b0f8) Practice Axe |
 |:-----:|:-----:|
+
 | **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline |
+|:-----|:-----|
 
 ![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c) **Greil**
 
@@ -801,7 +814,9 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 
 | **Equipment** | ![Trainer](https://github.com/user-attachments/assets/26485e55-2d22-4246-95d5-71607afa08f9) Trainer |
 |:-----:|:-----:|
+
 | **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline |
+|:-----|:-----|
 
 ***
 
@@ -876,7 +891,9 @@ None
 
 | **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe |
 |:-----|:-----|
+
 | **Skills** | None |
+|:-----|:-----|
 
 ***
 
@@ -942,7 +959,9 @@ None
 
 | **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe | ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing |
 |:-----|:-----|:-----|
-| **Skills** | None |  | 
+
+| **Skills** | None |
+|:-----|:-----| 
 
 ***
 
@@ -1011,7 +1030,9 @@ None
 
 | **Equipment** | ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe | ![Thief Band](https://github.com/user-attachments/assets/e9a5c922-3325-445b-ab1f-42821ad1384d) Thief Band* |
 |:-----|:-----|:-----|
-| **Skills** | None |  |
+
+| **Skills** | None |
+|:-----|:-----|
 
 <sub>*Available only on a completed game file</sub>
 
@@ -1082,7 +1103,9 @@ None
 
 | **Equipment** | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary |
 |:-----|:-----|:-----|
-| **Skills** | None |  |
+
+| **Skills** | None |
+|:-----|:-----|
 
 ***
 
@@ -1159,7 +1182,9 @@ Lance Knights x2\
 
 | **Equipment** | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon |
 |:-----|:-----|:-----|:-----|
-| **Skills** | None |  |  |
+
+| **Skills** | None |
+|:-----|:-----|
 
 ***
 
@@ -1252,7 +1277,9 @@ None
 
 | **Equipment** | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear |
 |:-----|:-----|
+
 | **Skills** | ![Serenity](https://github.com/user-attachments/assets/019b4cb6-d00b-4f07-9e31-bdddc36c5ded) Serenity |
+|:-----|:-----|
 
 ***
 
@@ -1341,7 +1368,9 @@ Archer x3
 
 | **Equipment** | ![Elfire Tome](https://github.com/user-attachments/assets/3ac5eff0-b816-46dc-a7fa-13f394fa41f3) Elfire | ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band* |
 |:-----|:-----|:-----|
-| **Skills** |  |  |
+
+| **Skills** | None |
+|:-----|:-----|
 
 <sub>*Available only on a completed game file</sub>
 
@@ -1437,13 +1466,15 @@ None
 ![Small_portrait_kamura_fe09](https://github.com/user-attachments/assets/14573915-9f5c-4810-944a-04685745957b) Kamura
 
 | **Knight Lv 18** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
-|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 | **Hard Difficulty** | 35 | 13 | 2 | 8 | 6 | 8 | 13 | 8 | 12 | 16 | 5 |
 
 | **Equipment** |  ![Steel Lance](https://github.com/user-attachments/assets/538adfd3-28bd-4c85-ab77-5be90ff213d1) Steel Lance | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear | ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band* |
 |:-----|:-----|:-----|:-----|
-| **Skills** | None |  |  |
+
+| **Skills** | None |
+|:-----|:-----|
 
 <sub>*Available only on a completed game file</sub>
 
@@ -1535,21 +1566,31 @@ Mages x6
 
 **Boss**
 
-| ![Small_portrait_nedata_fe09](https://github.com/user-attachments/assets/b4879463-534b-43c8-865d-f9c47a4ff2a1) Nedata | Lv 18 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 13 | CON 12 | | | |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** | 40 | 13 | 1 | 7 | 11 | 0 | 7 | 2 |
-| **Equipment** | ![Venin Axe](https://github.com/user-attachments/assets/62ff87aa-3847-48da-8a23-062cbf8b9186) Venin Axe |  |  |  |  |  |  |  |
-| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) D |  |  |  |  |  |  |  |
-| **Skills** |  |  |  |  |  |  |  |  |
+![Small_portrait_nedata_fe09](https://github.com/user-attachments/assets/b4879463-534b-43c8-865d-f9c47a4ff2a1) Nedata
 
-| ![Small_portrait_kotaff_fe09](https://github.com/user-attachments/assets/e1b444c2-643c-4f91-8c77-c6f239b95825) Kotaff | Lv 3 Helberdier | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 14 | CON 10 | | | |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** | 37 | 14 | 3 | 13 | 13 | 7 | 12 | 6 |
-| **Equipment** | ![Knight Kiler](https://github.com/user-attachments/assets/7dcc32e6-ce84-487f-b0f8-33be2a845d09) Knight Killer | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll |  |  |  |  |  |
-| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/6f64e1ef-6587-4733-b0e3-91e7bb605aa5) A |  |  |  |  |  |  |  |
-| **Skills** | ![Counter](https://github.com/user-attachments/assets/c2b42b89-7e03-46e8-ba76-ca892729425a) Counter |  |  |  |  |  |  |  |
+| **Bandit Lv 18** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+| **Hard Stats** | 40 | 13 | 1 | 7 | 11 | 0 | 7 | 2 | 12 | 13 | 6 |
+
+| **Equipment** | ![Venin Axe](https://github.com/user-attachments/assets/62ff87aa-3847-48da-8a23-062cbf8b9186) Venin Axe |
+|:-----|:-----|
+
+| **Skills** | None |
+|:-----|:-----|
+
+![Small_portrait_kotaff_fe09](https://github.com/user-attachments/assets/e1b444c2-643c-4f91-8c77-c6f239b95825) Kotaff
+
+| Helberdier Lv 3 | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+| **Hard Stats** | 37 | 14 | 3 | 13 | 13 | 7 | 12 | 6 | 10 | 14 | 7 |
+
+| **Equipment** | ![Knight Kiler](https://github.com/user-attachments/assets/7dcc32e6-ce84-487f-b0f8-33be2a845d09) Knight Killer | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll |
+|:-----|:-----|:-----|:-----|
+
+| **Skills** | ![Counter](https://github.com/user-attachments/assets/c2b42b89-7e03-46e8-ba76-ca892729425a) Counter |
+|:-----|:-----|
 
 ***
 
