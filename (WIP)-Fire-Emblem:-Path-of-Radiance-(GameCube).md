@@ -221,23 +221,42 @@ None of the support options for Boyd are particularly good for him. Titania coul
 
 ***
 
-### ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a729a9a5-f0b1-4a6e-b285-871cfac03f76) Oscar (Lance Knight/Paladin)
+### ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a729a9a5-f0b1-4a6e-b285-871cfac03f76) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar
 
-| ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| Stats | 26 | 6 | 1 | 6 | 7 | 5 | 8 | 0 | 10 | 33 | 8 |
-| Promotion Gains | +3 | +2 | +2 | +2 | +2 | 0 | +2 | +1 | 0 | +1 |
-| Growth Rates | 55% | 45% | 20% | 50% | 45% | 30% | 35% | 30% |  |  |  |
-| Weapon | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | On Promotion | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E* | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) E* | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E* |  |  |  |  |  |
-| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Tanith |  |  |  |  |  |  |  |
+| **Lance Knight Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
+| **Starting Stats** | 26 | 6 | 1 | 6 | 7 | 5 | 8 | 0 | 10 | 33 | 8 |
+| **Max Stats** | 60 | 26 | 20 | 26 | 27 | 40 | 27 | 25 |  |  |  |
+| **Growth Rates** | 55% | 45% | 20% | 50% | 45% | 30% | 35% | 30% |  |  |  |
+| **Promotion Gains** | +3 | +2 | +2 | +2 | +2 | 0 | +2 | +3 | +1 | 0 | +1 |
+
+| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C |  |  |  |
+|:-----|:-----|:-----|:-----|:-----|
+| **Promotion** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E* | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) E* | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E* |
+
+| **Skills** | ![Sol](https://github.com/user-attachments/assets/5bb8bc0a-abfe-4192-af66-ddf9a1b7fe11)** |
+|:-----|:-----|
+
+<sub>*Has to be chosen over the other options</sub>\
+<sub>**Requires Occult Scroll to learn</sub>
+
+| **Support** | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Tanith |
+|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **C** | 5 | 2 | 3 | 3 |
+| **B** | 8 | 5 | 6 | 6 |
+| **A** | 11 | 8 | 9 | 8 |
+
+| **Bond** | Oscar | Boyd | Rolf |
+|:-----|:-----|:-----|:-----|
+| **Effect** | +10% Crit | +10% Crit | +10% Crit |
 
 <Details><Summary>Review</Summary>
 
-Oscar is well balanced all around, both in damage and defence, and his growth rates are also evenly spread, which makes him a really good unit to bring with you. Early game he can have difficulties, but keep in mind that the other cavelier, Titania, is promoted, while he is not. He doesn't need much except for an Ashera Icon to increase his LCK. and make it less probable to take crits from enemies. I would suggest to keep any stat boosters to fix his stats, if he gets some bad level ups.
+Oscar is well balanced all around, both in damage and defence, and his growth rates are also evenly spread, which makes him a really good unit to bring with you. Early game he can have difficulties, but keep in mind that the other cavelier, Titania, is promoted, while he is not. He doesn't need much except for an Ashera Icon to increase his LCK, and make it less probable to take crits from enemies, or a Speedwing to increase his SPD, if he gets too behind in that stat. His promotion lets him choose any physical weapon of his choice. Axe is generally good on him, so that he has an advantage against lances. Bow can also be good, if you want another unit who can deal with flying units.
 
 Sol is a really good ability that he should learn when you get an Occult Scroll. It lets him attack an enemy and heal for the damage that he inflicts, giving him a boost to his survivability. His good LCK will make this skill more probable to trigger.
 
-Ike is certainly a good option for support, and so is Tanith, both earth affinities that gets them 30 evasion, although Ike would be the one more in need of that. Kieran, wind affinity, is also another option, although that accuracy bonus will be more for him than for Oscar.
+Ike is certainly a good option for support, and so is Tanith, both earth affinities that gets them 30 evasion with Oscar's earth affinity. Kieran, wind affinity, is also another option, although that accuracy bonus will be more for him than for Oscar.
 
 </Details>
 
@@ -501,8 +520,8 @@ The bonuses from the support will depend on the type of affinity between both un
 | ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Darkness | Attack +0.5, Avoidance +2.5 |
 | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Heaven | Accuracy +5 |
 
-### Special Support Bonus
-Some units can have an extra support bonus, based on their relationship. These bonuses can grant these units an increase in their critical chance, or the ability of one unit to protect the other from critical hits. These effects can only be in effect when these units are close together in the same map.
+### Bond Bonus
+Some units can have an extra bonus, the Bond Bonus, which is based on their relationships. These bonuses can grant these units an increase in their critical chance, or the ability of one unit to protect the other unit who they have a bond with from critical hits. These effects can only be in effect when these units are placed close together.
 
 <table>
 <tr><th> Critical Chance </th><th> Critical Protection </th></tr>
@@ -625,8 +644,8 @@ Certain weapons can increase the damage by **x2** if it is used against a certai
 * **Avoidance**: (Attack Speed x 2) + LCL + Biorhythm bonus + Support bonus + Terrain bonus
 * **Combat Accuracy**: Player Unit's Accuracy - Enemy Unit's Avoidance
 * **Staff's Accuracy**: {30 + [(MAG – Enemy Unit’s RES) x 5] + SKL} – (Distance between units x 2)
-* **Critical Chance**: Weapon's Critical + (SKL / 2) + Support Bonus + Critical Bonus
-* **Critical Avoidance**: LCK + Support Bonus
+* **Critical Chance**: Weapon's Critical + (SKL / 2) + Support Bonus + Bond Bonus + Critical Bonus
+* **Critical Avoidance**: LCK + Support Bonus (100% if Bond Bonus in effect)
 * **Combat Critical**: Player Unit's Critical Chance + Enemy Unit's Avoidance
 
 ### Explanation of some bonuses
@@ -634,6 +653,7 @@ Certain weapons can increase the damage by **x2** if it is used against a certai
 **Triangle Bonus**: If a weapon is effective against enemy's weapon, **+10 Accuracy** and **+1 Damage**. Otherwise, **-10 Accuracy** and **-1 Damage**.\
 **Weapon Effectiveness**: If a weapon is effective against an enemy unit, **x2**. Otherwise, **x1**.\
 **Support Bonus**: If a unit is at least 3 spaces of distance near another a supported unit, they can get bonuses based on both unit's affinities and support level.\
+**Bond Bonus**: If a unit has a Bond with another unit, either **+5** or **+10** depending on the bond.
 **Biorhythm Bonus**: Random factor that can be consulted in the unit's stats page at any time. If good, **+5**, or **+10** with the skill **Tempest**, or **+2** with the skill **Serenity**. Otherwise, **-5**, or **-10** with the skill **Tempest**, or **-2** with the skill **Serenity**.\
 **Terrain Bonus**: Some terrain can either give **+10 Avoidance** or **+1 Defence** or both. Flying units cannot use these bonuses.\
 **Critical Bonus**: If the unit is a Swordmaster, a Berserker, or a Sniper,**+15**.
