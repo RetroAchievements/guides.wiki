@@ -183,11 +183,11 @@ Trial Maps will let you use characters that you've used up until the final chapt
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 19 | 5 | 1 | 6 | 7 | 6 | 5 | 0 | 9 | 9 | 6 |
 | **Growth Rates** | 75% | 50% | 20% | 50% | 55% | 35% | 40% | 40% |  |  |  |
-| **Promotion** | +4 | +3 | +2 | +2 | +2 | 0 | +3 | +2 | +1 | 0 | +1 |
+| **Promotion Gains** | +4 | +3 | +2 | +2 | +2 | 0 | +3 | +2 | +1 | 0 | +1 |
 
 | **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) D |
 |:-----|:-----|
-| **Promotion** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |
+| **Promotion Level** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |
 
 | **Skill** | None |
 |:-----|:-----|
@@ -220,11 +220,11 @@ The best support to get with Ike is with Oscar. Both are earth affinity, making 
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 30 | 7 | 0 | 4 | 6 | 4 | 5 | 0 | 10 | 10 | 6 |
 | **Growth Rates** | 75% | 60% | 5% | 50% | 45% | 35% | 25% | 25% |  |  |  |
-| **Promotion** | +6 | +2 | +1 | +2 | +1 | 0 | +2 | +2 | +1 | 0 | +1 |
+| **Promotion Gains** | +6 | +2 | +1 | +2 | +1 | 0 | +2 | +2 | +1 | 0 | +1 |
 
 | **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) D |  |
 |:-----|:-----|:-----|
-| **Promotion** | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) C | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E |
+| **Promotion Level** | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) C | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E |
 
 | **Skills** | ![Tempest](https://github.com/user-attachments/assets/bf5e361c-e23f-445a-b171-cd99b123d76b) Tempest |
 |:-----|:-----|
@@ -234,10 +234,6 @@ The best support to get with Ike is with Oscar. Both are earth affinity, making 
 | **C** | 7 | 6 | 4 | 2 |
 | **B** | 15 | 10 | 8 | 5 |
 | **A** | 20 | 178 | 11 | 8 |
-
-| **Bond** | ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/6f8f567c-47de-4ba0-9637-412c736c845d) | ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/9139ea52-0e41-4a3c-aca4-23ddbdbfc407) |
-|:-----:|:-----:|:-----:|
-| **Effect** | +10% Crit | +10% Crit |
 
 <Details><Summary>Review</Summary>
 
@@ -257,11 +253,11 @@ None of the support options for Boyd are particularly good for him. Titania coul
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 26 | 6 | 1 | 6 | 7 | 5 | 8 | 0 | 10 | 33 | 8 |
 | **Growth Rates** | 55% | 45% | 20% | 50% | 45% | 30% | 35% | 30% |  |  |  |
-| **Promotion** | +3 | +2 | +2 | +2 | +2 | 0 | +2 | +3 | +1 | 0 | +1 |
+| **Promotion Gains** | +3 | +2 | +2 | +2 | +2 | 0 | +2 | +3 | +1 | 0 | +1 |
 
 | **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C |  |  |  |
 |:-----|:-----|:-----|:-----|:-----|
-| **Promotion** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E* | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) E* | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E* |
+| **Promotion Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E* | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) E* | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E* |
 
 | **Skills** | None |
 |:-----|:-----|
@@ -272,11 +268,7 @@ None of the support options for Boyd are particularly good for him. Titania coul
 | **B** | 8 | 5 | 6 | 6 |
 | **A** | 11 | 8 | 9 | 8 |
 
-| **Bond** | ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/8a88cdf9-c9b6-4ee9-9fec-1932c91d7a99) | ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/f7427aaf-e05f-49f4-b7f0-41733355212f) |
-|:-----:|:-----:|:-----:|
-| **Effect** | +10% Crit | +10% Crit |
-
-<sub>*Has to be chosen over the other options</sub>
+<sub>*Has to be chosen over the other options on promotion</sub>
 
 <Details><Summary>Review</Summary>
 
@@ -332,13 +324,13 @@ If you promote Mist, she can be a good support for Titania, by giving her attack
 
 | **Weapon Level** | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) D |
 |:-----|:-----|
-| **Promotion** | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) C |
+| **Promotion Level** | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) C |
 
 | **Skills** | ![Serenity](https://github.com/user-attachments/assets/d3eb93fe-110e-4010-92fc-b17b9e8a00e5) Serenity | ![Lumina](https://github.com/user-attachments/assets/3e355718-b332-4ee9-86c7-2d9f5a58935f) Lumina* |
 |:-----|:-----|:-----|
 
 | **Support** | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki |
-|:-----|:-----|:-----|:-----|:-----|:-----|
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **C** | 5 | 4 | 3 | 3 | 4 |
 | **B** | 8 | 8 | 6 | 6 | 7 |
 | **A** | 11 | 12 | 9 | 9 | 10 |
@@ -357,16 +349,25 @@ None of the support options for Rhys are beneficial to him directly, since he is
 
 ***
 
-### ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/3dc20590-4190-438e-b4cf-9ba664dc7951) Shinon (Sniper)
+### ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/3dc20590-4190-438e-b4cf-9ba664dc7951) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon 
 
-| ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| Stats | 32 | 9 | 6 | 15 | 13 | 9 | 9 | 6 | 9 | 10 | 7 |
-| Promotion Gains | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Growth Rates | 75% | 65% | 20% | 70% | 65% | 35% | 50% | 40% |  |  |  |
-| Weapon | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) A |  |  |  |  |  |  |  |  |  |  |
-| Skill | Provoke |  |  |  |  |  |  |  |  |  |
-| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff |  |  |  |  |  |  |  |  |
+| Sniper Lv 1 | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 32 | 9 | 6 | 15 | 13 | 9 | 9 | 6 | 9 | 10 | 7 |
+| **Growth Rates** | 75% | 65% | 20% | 70% | 65% | 35% | 50% | 40% |  |  |  |
+| **Promotion Gains** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+| **Weapon Level** | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) A |
+|:-----|:-----|
+
+| **Skill** | ![Provoke](https://github.com/user-attachments/assets/2e96ff28-7466-4569-b380-9d566cda0f38) Provoke |
+|:-----|:-----|
+
+| **Support** | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff |
+|:-----|:-----:|:-----:|:-----:|
+| **C** | 3 | 0 | 1 |
+| **B** | 8 | 2 | 4 |
+| **A** | 10 | 4 | 8 |
 
 <Details><Summary>Review</Summary>
 
@@ -380,29 +381,51 @@ The support options for Shinon aren't going to help him make more kills, but do 
 
 ***
 
-### ![Small_portrait_gatrie_fe09](https://github.com/user-attachments/assets/83e4c56b-881f-4b6e-966d-c0c2148f017d) Gatrie (Knight/General)
+### ![Small_portrait_gatrie_fe09](https://github.com/user-attachments/assets/83e4c56b-881f-4b6e-966d-c0c2148f017d) ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie
 
-| ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| Stats | 31 | 12 | 0 | 6 | 5 | 5 | 14 | 0 | 12 | 16 | 5 |
-| Promotion Gains | +3 | +3 | +2 | +2 | +2 | 0 | +1 | +3 | +1 | 0 | +1 |
-| Growth Rates | 80% | 55% | 5% | 55% | 25% | 25% | 60% | 30% |  |  |  |
-| Weapon | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) D | On Promotion | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E |  |  |  |  |  |  |  |
-| Skills |  |  |  |  |  |  |  |  |  |  |
-| Support | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Astrid |  |  |  |  |  |  |  |
+| **Knight Lv 9** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 31 | 12 | 0 | 6 | 5 | 5 | 14 | 0 | 12 | 16 | 5 |
+| **Growth Rates** | 80% | 55% | 5% | 55% | 25% | 25% | 60% | 30% |  |  |  |
+| **Promotion Gains** | +3 | +3 | +2 | +2 | +2 | 0 | +1 | +3 | +1 | 0 | +1 |
+
+| **Weapon** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) D |  |
+|:-----|:-----|:-----|
+| **Promotion** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E |
+
+| **Skills** | None |
+|:-----|:-----|
+
+| **Support** | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Astrid |
+|:-----|:-----:|:-----:|:-----:|:-----:|
+| **C** | 3 | 4 | 3 | 3 |
+| **B** | 8 | 8 | 7 | 6 |
+| **A** | 10 | 12 | 10 | 11 |
 
 ***
 
-### ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/75311684-f6f4-4c04-bb49-2ebca3551aea) Soren (Mage/Sage)
+### ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/75311684-f6f4-4c04-bb49-2ebca3551aea) ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren 
 
-| ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| Stats | 18 | 0 | 6 | 8 | 8 | 5 | 2 | 7 | 6 | 6 | 6 |
-| Promotion Gains | +4 | +2 | +1 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
-| Growth Rates | 45% | 5% | 60% | 55% | 40% | 30% | 15% | 55% |  |  |  |
-| Weapon | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) E | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) E | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D | On Promotion |![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) D | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E* |  |  |  |
-| Skills | Adept | On Promotion | ![Knife](https://github.com/user-attachments/assets/52a9f54f-8c9b-44d0-ad7d-43d394601d55) Knife* |  |  |  |  |  |  |  |
-| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Stefan |  |  |  |  |  |  |  |  |  |
+| **Mage Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
+| **Base Stats** | 18 | 0 | 6 | 8 | 8 | 5 | 2 | 7 | 6 | 6 | 6 |
+| **Growth Rates** | 45% | 5% | 60% | 55% | 40% | 30% | 15% | 55% |  |  |  |
+| **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
+
+| **Weapon Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) E | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) E | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D |  |
+|:-----|:-----|:-----|:-----|:-----|
+| **Promotion Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) D | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E* |
+
+| **Skills** | ![Adept](https://github.com/user-attachments/assets/91c89e6e-d8df-4990-a8b2-5401ea7718ef) Adept | ![Knife](https://github.com/user-attachments/assets/52a9f54f-8c9b-44d0-ad7d-43d394601d55) Knife* |
+|:-----|:-----|:-----|
+
+| **Support** | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Stefan |
+|:-----|:-----|:-----|
+| **C** | 5 | 4 |
+| **B** | 12 | 9 |
+| **A** | 19 | 12 |
+
+<sub>*Has to be chosen over the other option on promotion</sub>
 
 ***
 
