@@ -177,12 +177,14 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 ## Characters
 
-### ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) Ike (Ranger)
+### ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) Ike (Ranger/Lord)
 
 | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Base Stats | 19 | 5 | 1 | 6 | 7 | 6 | 5 | 0 | 9 | 9 | 6 |
+| Promotion Gains | +4 | +3 | +2 | +2 | +2 | 0 | +3 | +2 | +1 | 0 | +1 |
 | Growth Rates | 75% | 50% | 20% | 50% | 55% | 35% | 40% | 40% |  |  |  |
+| Weapon | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) D | On Promotion | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |  |  |  |  |  |  |  |  |
 | Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar | ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Lethe | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Elincia |  |  |  |  |
 
 <Details><Summary>Review</Summary>
@@ -197,13 +199,15 @@ The best support to get with Ike is with Oscar. Both are earth affinity, making 
 
 ***
 
-### ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/22fd3673-2d4e-4ab5-9fa6-b04b6db9c8d3) Boyd (Fighter)
+### ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/22fd3673-2d4e-4ab5-9fa6-b04b6db9c8d3) Boyd (Fighter/Warrior)
 
 | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 30 | 7 | 0 | 4 | 6 | 4 | 5 | 0 | 10 | 10 | 6 |
-| Growth Rates | 75% | 60% | 5% | 50% | 45% | 35% | 25% | 25% |  |  | |
-| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki |  |  |  |  |  |  | |
+| Promotion Gains | +6 | +2 | +1 | +2 | +1 | 0 | +2 | +2 | +1 | 0 | +1 |
+| Growth Rates | 75% | 60% | 5% | 50% | 45% | 35% | 25% | 25% |  |  |  |
+| Weapon | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) D | On Promotion | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) C | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E |  |  |  |  |  |  |  |
+| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki |  |  |  |  |  |  |  |
 
 <Details><Summary>Review</Summary>
 
@@ -217,13 +221,15 @@ None of the support options for Boyd are particularly good for him. Titania coul
 
 ***
 
-### ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a729a9a5-f0b1-4a6e-b285-871cfac03f76) Oscar (Lance Knight)
+### ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a729a9a5-f0b1-4a6e-b285-871cfac03f76) Oscar (Lance Knight/Paladin)
 
 | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 26 | 6 | 1 | 6 | 7 | 5 | 8 | 0 | 10 | 33 | 8 |
-| Growth Rates | 55% | 45% | 20% | 50% | 45% | 30% | 35% | 30% |  |  | |
-| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Tanith |  |  |  |  |  |  | |
+| Promotion Gains | +3 | +2 | +2 | +2 | +2 | 0 | +2 | +1 | 0 | +1 |
+| Growth Rates | 55% | 45% | 20% | 50% | 45% | 30% | 35% | 30% |  |  |  |
+| Weapon | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | On Promotion | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E OR  ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) E OR ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E |  |  |  |  |  |  |  |
+| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Tanith |  |  |  |  |  |  |  |
 
 <Details><Summary>Review</Summary>
 
@@ -242,8 +248,10 @@ Ike is certainly a good option for support, and so is Tanith, both earth affinit
 | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 33 | 12 | 4 | 13 | 14 | 11 | 11 | 7 | 8 | 31 | 9 |
-| Growth Rates | 80% | 45% | 25% | 60% | 50% | 45% | 40% | 45% |  |  | |
-| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist |  |  |  |  |  |  | |
+| Promotion Gains | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Growth Rates | 80% | 45% | 25% | 60% | 50% | 45% | 40% | 45% |  |  |  |
+| Weapon | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) A |  |  |  |  |  |  |  |  |  |
+| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist |  |  |  |  |  |  |  |
 
 <Details><Summary>Review</Summary>
 
@@ -257,13 +265,15 @@ If you promote Mist, she can be a good support for Titania, by giving her attack
 
 ***
 
-### ![Small_portrait_rhys_fe09](https://github.com/user-attachments/assets/3dfb9d9d-e793-4224-a528-5d0f1a8fb3a4) Rhys (Priest)
+### ![Small_portrait_rhys_fe09](https://github.com/user-attachments/assets/3dfb9d9d-e793-4224-a528-5d0f1a8fb3a4) Rhys (Priest/Bishop)
 
 | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 22 | 0 | 10 | 8 | 5 | 8 | 0 | 14 | 8 | 8 | 5 |
-| Growth Rates | 40% | 5% | 60% | 50% | 40% | 50% | 25% | 55% |  |  | |
-| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki |  |  |  |  |  | |
+| Promotion Gains | +3 | +1 | +3 | +2 | +2 | 0 | +2 | +3 | +1 | 0 | +1 |
+| Growth Rates | 40% | 5% | 60% | 50% | 40% | 50% | 25% | 55% |  |  |  |
+| Weapon | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) D | On Promotion | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) C | ![Lumina](https://github.com/user-attachments/assets/3e355718-b332-4ee9-86c7-2d9f5a58935f) |  |  |  |  |  |  |  |
+| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki |  |  |  |  |  |  |
 
 <Details><Summary>Review</Summary>
 
@@ -277,13 +287,15 @@ None of the support options for Rhys are beneficial to him directly, since he is
 
 ***
 
-### ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/3dc20590-4190-438e-b4cf-9ba664dc7951) Shinon
+### ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/3dc20590-4190-438e-b4cf-9ba664dc7951) Shinon (Sniper)
 
 | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 32 | 9 | 6 | 15 | 13 | 9 | 9 | 6 | 9 | 10 | 7 |
-| Growth Rates | 75% | 65% | 20% | 70% | 65% | 35% | 50% | 40% |  |  | |
-| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff |  |  |  |  |  |  |  | |
+| Promotion Gains | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Growth Rates | 75% | 65% | 20% | 70% | 65% | 35% | 50% | 40% |  |  |  |
+| Weapon | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) A |  |  |  |  |  |  |  |  |  |  |
+| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff |  |  |  |  |  |  |  |  |
 
 <Details><Summary>Review</Summary>
 
@@ -297,33 +309,39 @@ The support options for Shinon aren't going to help him make more kills, but do 
 
 ***
 
-### ![Small_portrait_gatrie_fe09](https://github.com/user-attachments/assets/83e4c56b-881f-4b6e-966d-c0c2148f017d) Gatrie (Knight)
+### ![Small_portrait_gatrie_fe09](https://github.com/user-attachments/assets/83e4c56b-881f-4b6e-966d-c0c2148f017d) Gatrie (Knight/General)
 
 | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 31 | 12 | 0 | 6 | 5 | 5 | 14 | 0 | 12 | 16 | 5 |
-| Growth Rates | 80% | 55% | 5% | 55% | 25% | 25% | 60% | 30% |  |  | |
-| Support | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Astrid |  |  |  |  |  |  | |
+| Promotion Gains | +3 | +3 | +2 | +2 | +2 | 0 | +1 | +3 | +1 | 0 | +1 |
+| Growth Rates | 80% | 55% | 5% | 55% | 25% | 25% | 60% | 30% |  |  |  |
+| Weapon | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) D | On Promotion | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E |  |  |  |  |  |  |  |
+| Support | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Astrid |  |  |  |  |  |  |  |
 
 ***
 
-### ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/87c7cab1-ac6c-4544-9098-e62b7d3c6cb6) Soren (Mage)
+### ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/87c7cab1-ac6c-4544-9098-e62b7d3c6cb6) Soren (Mage/Sage)
 
 | ![Affinity Darkness](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 18 | 0 | 6 | 8 | 8 | 5 | 2 | 7 | 6 | 6 | 6 |
-| Growth Rates | 45% | 5% | 60% | 55% | 40% | 30% | 15% | 55% |  |  | |
-| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Stefan |  |  |  |  |  |  |  |  | |
+| Promotion Gains | +4 | +2 | +1 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
+| Growth Rates | 45% | 5% | 60% | 55% | 40% | 30% | 15% | 55% |  |  |  |
+| Weapon | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) E | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) E | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D | On Promotion |![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) D | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E OR ![Knife](https://github.com/user-attachments/assets/52a9f54f-8c9b-44d0-ad7d-43d394601d55) |  |  |  |
+| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Stefan |  |  |  |  |  |  |  |  |  |
 
 ***
 
-### ![Small_portrait_mia_fe09](https://github.com/user-attachments/assets/f1b9b169-8b7c-4de4-a4fb-7ecdb09d43c3) Mia (Myrmidon)
+### ![Small_portrait_mia_fe09](https://github.com/user-attachments/assets/f1b9b169-8b7c-4de4-a4fb-7ecdb09d43c3) Mia (Myrmidon/Swordmaster)
 
 | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 21 | 7 | 0 | 10 | 13 | 6 | 7 | 2 | 6 | 6 | 6 |
-| Growth Rates | 50% | 40% | 30% | 45% | 60% | 45% | 20% | 25% |  |  | |
-| Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Largo |  |  |  |  |  |  |  | |
+| Promotion Gains | +4 | +1 | +2 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
+| Growth Rates | 50% | 40% | 30% | 45% | 60% | 45% | 20% | 25% |  |  |  |
+| Weapon | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) D | On Promotion | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |  |  |  |  |  |  |  |  |
+| Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Largo |  |  |  |  |  |  |  |  |
 
 <Details><Summary>Review</Summary>
 
@@ -337,43 +355,73 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 
 ***
 
-### ![Small_portrait_ilyana_fe09](https://github.com/user-attachments/assets/2c3704f7-c656-4dac-b45b-ec0c4c877fd1) Ilyana (Mage)
+### ![Small_portrait_ilyana_fe09](https://github.com/user-attachments/assets/2c3704f7-c656-4dac-b45b-ec0c4c877fd1) Ilyana (Mage/Sage)
 
 | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 20 | 1 | 8 | 10 | 9 | 6 | 3 | 10 | 5 | 5 | 5 |
-| Growth Rates | 45% | 25% | 50% | 45% | 30% | 45% | 15% | 50% |  |  | |
-| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Lucia |  |  |  |  |  | |
+| Promotion Gains | +4 | +2 | +1 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
+| Growth Rates | 45% | 25% | 50% | 45% | 30% | 45% | 15% | 50% |  |  |  |
+| Weapon | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) E | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) E | On Promotion |![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) D | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E OR ![Knife](https://github.com/user-attachments/assets/52a9f54f-8c9b-44d0-ad7d-43d394601d55) |  |  |  |
+| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Lucia |  |  |  |  |  |  |
 
 ***
 
-### ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/30f618fe-f627-4123-9ba1-23ad515e6553) Mist (Cleric)
+### ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/30f618fe-f627-4123-9ba1-23ad515e6553) Mist (Cleric/Valkyrie)
 
 | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 16 | 1 | 4 | 4 | 7 | 6 | 2 | 7 | 5 | 5 | 5 |
-| Growth Rates | 50% | 35% | 50% | 25% | 40% | 60% | 15% | 40% |  |  | |
-| Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill |  |  |  |  |  | |
+| Promotion Gains | +3 | +2 | +4 | +1 | +3 | 0 | +3 | +2 | +1 | 0 | +3 |
+| Growth Rates | 50% | 35% | 50% | 25% | 40% | 60% | 15% | 40% |  |  |  |
+| Weapon | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E | On Promotion | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E |  |  |  |  |  |  |  |
+| Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill |  |  |  |  |  |  |
 
 <Details><Summary>Review</Summary>
 
-Mist covers the same role as Rhys, supporting allied units by using staves. The main difference between her and Rhys, is that she can promot into a Valkyrie, which gives her a Horse with an increase in movement (and the Canto ability), and the capability to use swords. However, she does not have an impressive STR stat nor growth rate, but she has a good MAG stat and groth rate, making her a primary user of magic swords, swords that will use her MAG stat instead of her STR stat. Though she would need to level up her sword level in order to use them to begin with, and she won't exactly be able to kill enemies safely. You could give her some Arms Scrolls, which let her level up the weapon level of the weapon she has equipped, so that she is able to skip through the whole hurdle and be ready to go. If you are not interested, you can always just let her weild Staves just as normal. Even simply this is not so bad for her, considering that Canto will still trigger even when she uses a Staff, so she can move out of danger after healing someone. Any statbooster is sort of a waste with her, but you could give her a Talisma to increase her MAG stat, even though she shouldn't have any issues leveling up MAG.
+Mist covers the same role as Rhys, supporting allied units by using Staves. The main difference between her and Rhys, is that she can promote into a Valkyrie, which gives her a Horse with an increase in movement and the Canto ability, and the capability to use swords. She does not have an impressive STR stat nor a good growth rate, but she does have a good MAG stat and growth rate, making her a good magic sword user, weapons that will use the MAG stat instead of the STR stat for damage. Though she would need to level up her sword level in order to use them to begin with, and she won't exactly be able to kill enemies safely. You could give her some Arms Scrolls, which let her level up the weapon level of the weapon she has equipped, so that she is able to skip through the whole hurdle and be ready to go. This doesn't make her a particularly strong unit, so if you are not interested, you can always just let her weild Staves just as normal. Even simply this is not so bad for her, considering that Canto will still trigger even when she uses a Staff, so she can move out of danger after healing someone. Any statbooster is sort of a waste with her, but you could give her a Talisman to increase her MAG stat, even though she shouldn't have any issues leveling up MAG.
 
-Her starting skill is Miracle, which prevent lethal damage by halving it. Its activation is based on LCK, and Mist definitely can get high LCK. Normally Miracle is not a skill that is worth it to learn, but she doesn't have many other options, so it can stay. You could give her Shade, although it has the same issue as Miracle with consistency, plus others might have better use of it. Her Occult Scroll, Sol, is not worth it on her, since she won't be used to fight mostly, and even then she wouldn't want to be counter attacked anyway.
+Her starting skill is Miracle, which prevent lethal damage by halving the damage. Its activation is based on LCK, and Mist definitely can get high LCK. Normally Miracle is not a skill that is worth it to learn, because of its unreliability, but she doesn't have many other options. You could give her Shade, although it has the same issue as Miracle with consistency, plus others might have better use of it. Her Occult Scroll, Sol, is not worth it on her, since she won't be in the front line most of the time.
 
-Among her support options, Jill is an important one to get the achievement X. Besides this, her thunder affinity will give herself defence and avoidance, which can be very useful to her to stay longer on the field, plus beins support by Mist, who can consistently reach her if promoted. Boyd also can work, to give him more attack and some defence.
+Among her support options, Jill is an important one to get the achievement [What Side Are You On?](https://retroachievements.org/achievement/406780). Besides this, her thunder affinity with Mist's water affinity will give her defence and avoidance, which can be very useful to her to stay longer on the field, plus being supported by Mist, who can consistently reach her if promoted. Boyd also can work, to give him more attack and some defence.
 
 </Details>
 
 ***
 
-### ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/7b695583-643f-4713-92fa-a8e7b3fbac9d) Rolf (Archer)
+### ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/7b695583-643f-4713-92fa-a8e7b3fbac9d) Rolf (Archer/Sniper)
 
 | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | Stats | 18 | 5 | 0 | 8 | 6 | 4 | 6 | 2 | 6 | 4 | 4 |
+| Promotion Gains | +3 | +3 | +2 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
 | Growth Rates | 60% | 40% | 20% | 45% | 50% | 40% | 30% | 25% |  |  | |
+| Weapon | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E | On Promotion | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) C |  |  |  |  |  |  |  |  |
 | Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Tauroneo |  |  |  |  |  | |
+
+***
+
+### ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/1c2cea57-25cc-4704-aafd-40ed73c6e405) Lethe (Cat)
+
+| ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
+| Stats | 34 | 12 | 4 | 10 | 12 | 15 | 9 | 7 | 6 | 21 | 7 |
+| Transformation Gains | 0 | +6 | 0 | +4 | +3 | 0 | +5 | +3 | +15 | 0 | +2 |
+| Growth Rates | 130% | 50% | 5% | 65% | 70% | 50% | 40% | 25% |  |  |  |
+| Starting Gauge | 16/20 |  |  |  |  |  |  |  |  |  |
+| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Muarim | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf |  |  |  |  |  |  | |
+
+***
+
+### ![Small_portrait_mordecai_fe09](https://github.com/user-attachments/assets/73bb2966-629d-4626-95a0-396a51cb72ed) Mordecai (Tiger)
+
+| ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
+| Stats | 41 | 15 | 2 | 8 | 8 | 10 | 13 | 4 | 18 | 33 | 7 |
+| Transformation Gains | 0 | +7 | 0 | +4 | +3 | 0 | +3 | +3 | +15 | 0 | +2 |
+| Growth Rates | 150% | 65% | 0% | 55% | 50% | 40% | 40% | 20% |  |  |  |
+| Starting Gauge | 0/20 |  |  |  |  |  |  |  |  |  |  |
+| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Stefan | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf |  |  |  |  |  |  |
 
 ***
 
@@ -492,17 +540,17 @@ Some units can have an extra support bonus, based on their relationship. These b
   <img src="https://github.com/user-attachments/assets/06675249-a262-4c99-8264-3468b7f688f7"/>
 </p>
 
-The Biorhythm is another factor that can randomly grant a unit an increase in accuracy and in evasion, but also decrease them. This can be determined based on where the highlighted point stands on the Biorhythm screen of the unit.
+The Biorhythm is another factor that can grant a unit an increase in accuracy and in evasion, but also decrease them. This can be determined based on where the highlighted point stands on the highlighted indicator screen of the unit. This indicator moves forward every turn, and also moves by a tiny bit every 10 battles that unit participates in. Every character's indicator also starts at a random placement on the chart, everyt time the game is boot up and everytime it is reset.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9339ba0c-cff1-4115-a355-2cbcf36b2345"/>
 </p>
 
-If the point is in the two highest spaces, that unit will get **+5 accuracy** and **+5 evasion** for that turn. If the point is in the two lowest points, that unit suffers **-5 accuracy** and **-5 evasion**. If it is instead in the middle two, than the stats stay neutral.
+If the point is in the two highest spaces, that unit will get **+5 accuracy** and **+5 evasion** for that turn. If the point is in the two lowest points, that unit suffers **-5 accuracy** and **-5 evasion**. If it is instead in the middle two, than the stats stay neutral. You can also quickly determine if a unit is in the positive or negativ by the green or red arrow in the unit's information screen, besides their portrait.
 
-Further more, skills like **Tempest** and **Serenity** can change the amount you get from the Biorhythm. **Tempest** doubles the amount of bonus, meaning an increase of **+10** if the Biorhythm is good, or **-10** if it becomes bad. **Serenity** halves the amount of bonus, making it into a +2 if it's good, or **-2** if it's bad.
+Further more, skills like **Tempest** and **Serenity** can change the amount you get from the Biorhythm. **Tempest** doubles the amount of bonus, meaning an increase of **+10** if the Biorhythm is good, or **-10** if it becomes bad. **Serenity** halves the amount of bonus, making it into a **+2** if it's good, or **-2** if it's bad.
 
-Tipically, this is not a really important mechanic to keep track of, except maybe against some bosses where being able to hit them might be important.
+Tipically, this is not a really important mechanic to keep track of, except maybe against some bosses, where being able to hit them might be important to defeat them.
 
 ## Weapons
 
