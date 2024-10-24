@@ -198,10 +198,6 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 11 | 8 | 12 | 9 | 8 | 2 | 1 |
 | **A** | 26 | 11 | 19 | 14 | 11 | 3 | 2 |
 
-| **Bond** | ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/fbb1e106-ab13-4fb5-8f3a-d5860516fcf8)  | ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/c6058530-9631-413f-824c-00714b367820) |
-|:-----:|:-----:|:-----:|
-| **Effect** | +10% Crit | Crit Protection |
-
 <Details><Summary>Review</Summary>
 
 Ike is the lord of the game, making him an obligation to bring him in every map of the map. He doesn't start with much in particular and can only use swords, but does have really good growth rates, especially on his poor RES stat. Making sure that he gets level ups will ensure that he becomes really powerful, especially in maps where you can only rely on him due to story reasons, like in Chapter 27 and Final Chapter.What he might just need to be more self-sufficient would be just a Seraph Robe to increase his HP more and Talisman to increase his RES. A Secret Book to increase his SKL is to be considered if you want to make it more probable to trigger his signature skill, Aether.
@@ -651,6 +647,8 @@ Further more, skills like **Tempest** and **Serenity** can change the amount you
 
 Tipically, this is not a really important mechanic to keep track of, except maybe against some bosses, where being able to hit them might be important to defeat them.
 
+## Laguz Gauge
+
 ## Weapons
 
 ### Weapon Triangle
@@ -783,21 +781,27 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 
 **Boss**
 
-|  ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/3d667abb-cea3-4fb5-8a47-6ea52ba577b7) Boyd | Lv 2 Fighter | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 6 | WT 10 | CON 10 | | | |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** | 18 | 6 | 0 | 5 | 6 | 3 | 3 | 0 |
-| **Equipment** | ![Practice Axe](https://github.com/user-attachments/assets/1bf6c2ad-c937-47e5-8558-c620a0a4b0f8) Practice Axe   | |  | | | | | |
-| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) D | | | | | | | |
-| **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline | | | | | | | |
+![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/3d667abb-cea3-4fb5-8a47-6ea52ba577b7) **Boyd**
 
-| ![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c) Greil | Lv 10 Hero | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 7 | WT 12 | CON 13 | | | |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** | 22 | 5 | 4 | 4 | 6 | 4 | 4 | 4 |
-| **Equipment** | ![Trainer](https://github.com/user-attachments/assets/26485e55-2d22-4246-95d5-71607afa08f9) Trainer | | | | | | | |
-| **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/ee3f4577-8d62-4097-9c8d-e19329ff42cc) A | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) S | | | | | | |
-| **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline | | | | | | | |
+| **Lv 2 Fighter** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  | |  |  |  |  |  |  |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+| **Hard Stats** | 18 | 6 | 0 | 5 | 6 | 3 | 3 | 0 | 10 | 10 | 6 |
+
+| **Equipment** | ![Practice Axe](https://github.com/user-attachments/assets/1bf6c2ad-c937-47e5-8558-c620a0a4b0f8) Practice Axe |
+|:-----:|:-----:|
+| **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline |
+
+![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c) **Greil**
+
+| **Lv 10 Hero** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+| **Hard Stats** | 22 | 5 | 4 | 4 | 6 | 4 | 4 | 4 | 12 | 13 | 7 |
+
+| **Equipment** | ![Trainer](https://github.com/user-attachments/assets/26485e55-2d22-4246-95d5-71607afa08f9) Trainer |
+|:-----:|:-----:|
+| **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline |
 
 ***
 
@@ -863,13 +867,17 @@ None
 
 **Boss**
 
-| ![Small_portrait_zawana_fe09](https://github.com/user-attachments/assets/46d79189-ccdb-4814-a60a-76f5ff8a7284) Zawana | Lv 5 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 11 | CON 10 | | | |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** | 29 | 6 | 0 | 5 | 6 | 0 | 5 | 0 |
-| **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe | | | | | | | |
-| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) D | | | | | | | |
-| **Skills** | | | | | | | | |
+![Small_portrait_zawana_fe09](https://github.com/user-attachments/assets/46d79189-ccdb-4814-a60a-76f5ff8a7284) Zawana
+
+| **Lv 5 Bandit** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+| **Hard Stats** | 29 | 6 | 0 | 5 | 6 | 0 | 5 | 0 | 10 | 11 | 5 |
+
+| **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe |
+|:-----|:-----|
+| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) D |
+| **Skills** | None |
 
 ***
 
@@ -926,13 +934,17 @@ None
 
 **Boss**
 
-| ![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b) Ikanau | Lv 7 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 14 | CON 13 | | | |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** | 31 | 8 | 0 | 3 | 6 | 1 | 4 | 0 |
-| **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe | ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing  | | | | | | |
-| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) D | | | | | | | |
-| **Skills** | | | | | | | | |
+![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b) Ikanau
+
+| **Lv 7 Bandit** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+| **Hard Stats** | 31 | 8 | 0 | 3 | 6 | 1 | 4 | 0 | 13 | 14 | 5 |
+
+| **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe | ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing |
+|:-----|:-----|:-----|
+| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) D |  |
+| **Skills** | None |  | 
 
 ***
 
@@ -992,13 +1004,19 @@ None
 
 **Boss**
 
-| ![Small_portrait_havetti_fe09](https://github.com/user-attachments/assets/5d5ab80a-30a4-4748-89e5-3e8391cb0d1f) Havetti | Lv 9 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | MOV 5 | WT 15 | CON 14 | | | |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
-| **Hard Difficulty** | 33 | 10 | 0 | 7 | 9 | 0 | 7 | 0 |
-| **Equipment** | ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe | ![Thief Band](https://github.com/user-attachments/assets/e9a5c922-3325-445b-ab1f-42821ad1384d) Thief Band | | | | | | |
-| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) D | | | | | | | |
-| **Skills** | | | | | | | | |
+![Small_portrait_havetti_fe09](https://github.com/user-attachments/assets/5d5ab80a-30a4-4748-89e5-3e8391cb0d1f) **Havetti**
+
+| Lv 9 Bandit | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |  |  |  |  |  |  |  |  |  |  |
+|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
+| **Stats** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+| **Hard Stats** | 33 | 10 | 0 | 7 | 9 | 0 | 7 | 0 | 14 | 15 | 5 |
+
+| **Equipment** | ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe | ![Thief Band](https://github.com/user-attachments/assets/e9a5c922-3325-445b-ab1f-42821ad1384d) Thief Band* |
+|:-----|:-----|:-----|
+| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/c99609cb-65ec-4926-9ffd-9be1ef29790d) D |  |
+| **Skills** | None |  |
+
+<sub>*Available only on a completed game file</sub>
 
 ***
 
