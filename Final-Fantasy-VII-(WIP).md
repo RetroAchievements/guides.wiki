@@ -238,7 +238,7 @@ _Obtain all the items in the Shinra Headquarters, the surrounding grounds, and t
 - HP Shout (Shinra HQ)
 - Glow Lance (Shinra HQ)
 - Mind Source/Speed Source (Shinra HQ - Vending Machine - must hit them on first visit and when returning to Midgar)
-- Exchange coupons on items on Floor 63 (Shinra HQ)
+- Exchange coupons for items on Floor 63 (Shinra HQ)
 - Elemental Materia (Shinra HQ - guess the password on the first try)
 - Poison Materia (Shinra HQ)
 - Enemy Skill Materia (Shinra HQ)
