@@ -9,7 +9,7 @@
 |:--|:--|
 | Set Difficulty | 7/10 |
 | Approximate time to master | 120-ish hours |
-| Minimum numbers of playthroughs needed | Two (one for everything except David & Goliath, which will require its own playthrough) |
+| Minimum numbers of playthroughs needed | 2-2.5 (one for everything except David & Goliath, which will require its own playthrough and maybe a partial playthrough or backup saves specifically for adjusting Tifa and Barret's affection) |
 | Number of missable achievements | 100 |
 | Does difficulty affect achievements? | Not applicable |
 | Hardest achievement of the set | Depends on who you ask, but the Speed Square and Snowboarding cheevos are full of hate |
