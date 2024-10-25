@@ -413,7 +413,7 @@ The support options for Shinon aren't going to help him make more kills, but do 
 | **Promotion Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) D | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E* |
 
 | **Skills** | ![Adept](https://github.com/user-attachments/assets/91c89e6e-d8df-4990-a8b2-5401ea7718ef) Adept | ![Knife](https://github.com/user-attachments/assets/52a9f54f-8c9b-44d0-ad7d-43d394601d55) Knife* |
-|:-----|:-----|:-----|
+|:-----|:-----:|:-----:|
 
 | **Support** | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Stefan |
 |:-----|:-----|:-----|
@@ -434,12 +434,12 @@ The support options for Shinon aren't going to help him make more kills, but do 
 | **Promotion Gains** | +4 | +1 | +2 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
 
 | **Weapon** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) D |
-|:-----|:-----|
+|:-----|:-----:|
 | **Promotion** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |
 
 
 | Skills | ![Vantage](https://github.com/user-attachments/assets/1fe1d80b-a6ea-405f-9645-45d04f0a9edb) Vantage |
-|:-----|:-----|
+|:-----|:-----:|
 
 | Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Largo |
 |:-----:|:-----:|:-----:|:-----:|
@@ -468,7 +468,7 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 | **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
 
 | **Weapon Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) E | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) E |  |
-|:-----|:-----|:-----|:-----|:-----|
+|:-----|:-----:|:-----:|:-----:|:-----:|
 | **Promotion Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) D | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E* |
 
 | Skills | ![Shade](https://github.com/user-attachments/assets/3262b2bd-10f8-404f-95f6-6885cc7948bf) Shade | ![Knife](https://github.com/user-attachments/assets/52a9f54f-8c9b-44d0-ad7d-43d394601d55) Knife* |
@@ -493,8 +493,11 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 | **Promotion Gains** | +3 | +2 | +4 | +1 | +3 | 0 | +3 | +2 | +1 | 0 | +3 |
 
 | **Weapon Level** | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E | |
-|:-----|:-----|:-----|
+|:-----|:-----:|:-----:|
 | **Promotion Level** | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E |
+
+| **Skills** | ![Miracle](https://github.com/user-attachments/assets/f772e53c-883a-4551-8e0b-aab0df93a68b) Miracle |
+|:-----|:-----:|
 
 | Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -523,8 +526,11 @@ Among her support options, Jill is an important one to get the achievement [What
 | **Promotion Gains** | +3 | +3 | +2 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
 
 | **Weapon Level** | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E |
-|:-----|:-----|
+|:-----|:-----:|
 | **Promotion Level** | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) C |
+
+| **Skills** | None |
+|:-----|:-----:|
 
 | **Support** | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Tauroneo |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -543,8 +549,11 @@ Among her support options, Jill is an important one to get the achievement [What
 | **Promotion Gains** | +4 | +2 | +2 | +2 | +1 | 0 | +2 | +3 | +1 | 0 | +1 |
 
 | **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) D |  |
-|:-----|:-----|:-----|
+|:-----|:-----:|:-----:|
 | **Promotion Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E |
+
+| **Skills** | None |
+|:-----|:-----:|
 
 | **Support** | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Tanith |
 |:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -554,28 +563,47 @@ Among her support options, Jill is an important one to get the achievement [What
 
 ***
 
-### ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/1c2cea57-25cc-4704-aafd-40ed73c6e405) Lethe (Cat)
+### ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/1c2cea57-25cc-4704-aafd-40ed73c6e405) ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) 
 
-| ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| Stats | 34 | 12 | 4 | 10 | 12 | 15 | 9 | 7 | 6 | 21 | 7 |
-| Transformation Gains | 0 | +6 | 0 | +4 | +3 | 0 | +5 | +3 | +15 | 0 | +2 |
-| Growth Rates | 130% | 50% | 5% | 65% | 70% | 50% | 40% | 25% |  |  |  |
-| Starting Gauge | 16/20 |  |  |  |  |  |  |  |  |  |
-| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Muarim | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf |  |  |  |  |  |  | |
+| **Beast Tribe (Cat) Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 34 | 12 | 4 | 10 | 12 | 15 | 9 | 7 | 6 | 21 | 7 |
+| **Growth Rates** | 130% | 50% | 5% | 65% | 70% | 50% | 40% | 25% |  |  |  |
+| **Transformation Gains** | 0 | +6 | 0 | +4 | +3 | 0 | +5 | +3 | +15 | 0 | +2 |
+
+| **Starting Gauge** | 16/20 |
+|:-----|:-----:|
+
+| **Skills** | None |
+|:-----|:-----:|
+
+| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Muarim | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf |
+|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **C** | 4 | 2 | 3 | 1 |
+| **B** | 9 | 4 | 6 | 2 |
+| **A** | 14 | 10 | 9 | 3 |
 
 ***
 
-### ![Small_portrait_mordecai_fe09](https://github.com/user-attachments/assets/73bb2966-629d-4626-95a0-396a51cb72ed) Mordecai (Tiger)
+### ![Small_portrait_mordecai_fe09](https://github.com/user-attachments/assets/73bb2966-629d-4626-95a0-396a51cb72ed) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai 
 
-| ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Affinity | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-| Stats | 41 | 15 | 2 | 8 | 8 | 10 | 13 | 4 | 18 | 33 | 7 |
-| Transformation Gains | 0 | +7 | 0 | +4 | +3 | 0 | +3 | +3 | +15 | 0 | +2 |
-| Growth Rates | 150% | 65% | 0% | 55% | 50% | 40% | 40% | 20% |  |  |  |
-| Starting Gauge | 0/20 |  |  |  |  |  |  |  |  |  |  |
-| Skills | Smite |  |  |  |  |  |  |  |  |  |
-| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Stefan | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf |  |  |  |  |  |  |
+| **Beast Tribe (Tiger) Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 41 | 15 | 2 | 8 | 8 | 10 | 13 | 4 | 18 | 33 | 7 |
+| **Growth Rates** | 150% | 65% | 0% | 55% | 50% | 40% | 40% | 20% |  |  |  |
+| **Transformation Gains** | 0 | +7 | 0 | +4 | +3 | 0 | +3 | +3 | +15 | 0 | +2 |
+
+| **Starting Gauge** | 0/20 |
+|:-----|:-----:|
+
+| **Skills** | ![Smite](https://github.com/user-attachments/assets/fbb39891-1ee9-4382-85ef-b1f0762f485b) Smite |
+|:-----|:-----:|
+
+| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Stefan | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf |
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **C** | 2 | 3 | 2 | 3 | 1 |
+| **B** | 5 | 6 | 4 | 5 | 2 |
+| **A** | 8 | 9 | 11 | 7 | 3 |
 
 ***
 
@@ -846,29 +874,29 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 |:-----|:-----:|
 
 | **Fighter Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Hard Difficulty** | 18 | 6 | 0 | 5 | 6 | 3 | 3 | 0 | 10 | 10 | 6 |
 
 | **Equipment** | ![Practice Axe](https://github.com/user-attachments/assets/1bf6c2ad-c937-47e5-8558-c620a0a4b0f8) Practice Axe |
 |:-----:|:-----:|
 
 | **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline |
-|:-----|:-----|
+|:-----|:-----:|
 
 ![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c) **Greil**
 
 | **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
-|:-----|:-----|
+|:-----|:-----:|
 
 | **Hero Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Hard Difficulty** | 22 | 5 | 4 | 4 | 6 | 4 | 4 | 4 | 12 | 13 | 7 |
 
 | **Equipment** | ![Trainer](https://github.com/user-attachments/assets/26485e55-2d22-4246-95d5-71607afa08f9) Trainer |
-|:-----:|:-----:|
+|:-----|:-----:|
 
 | **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline |
-|:-----|:-----|
+|:-----|:-----:|
 
 ***
 
