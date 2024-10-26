@@ -607,6 +607,20 @@ Among her support options, Jill is an important one to get the achievement [What
 
 ***
 
+### ![Small_portrait_volke_thief_fe09](https://github.com/user-attachments/assets/431d7745-3ce8-430e-86e9-c0413202630c) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Volke
+
+***
+
+### ![Small_portrait_brom_fe09](https://github.com/user-attachments/assets/1ad2e6a0-6881-4f06-b8d5-2503e401da09) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom
+
+***
+
+### ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/e8eb18bb-e09b-4677-b86d-f07e66b91749) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran
+
+***
+
+### ![Small_portrait_nephenee_fe09](https://github.com/user-attachments/assets/701b2f68-42df-4f82-868f-25ef774c27e7) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Nephenee
+
 ## Stats
 
 <p align="center">
