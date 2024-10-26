@@ -29,7 +29,7 @@ Each section of the 100% walkthrough will start with an item/materia alert using
 
 # 3) Walkthrough
 
-[**Step 1: Unmissable Progression**](#step-1-unmissable-progression--total-points-141)
+[**Achievements Overview**](#achievements-overview)
 
 ***
 
@@ -41,36 +41,6 @@ Each section of the 100% walkthrough will start with an item/materia alert using
 - [**Reactor No. 1**](#reactor-no-1)
 - [**Sector 7**](#sector-7)
 - [**Sector 5**]
-- [**Wall Market**]
-- [**Back in Sector 7**]
-- [**ShinRa Headquarters**]
-- [**Kalm**]
-- [**Chocobo Farm**]
-- [**Midgar Zolom**]
-- [**Mythril Mines**]
-- [**Yuffie**]
-- [**Fort Condor**]
-- [**Junon**]
-- [**Cargo Ship**]
-- [**Costa del Sol**]
-- [**Corel**]
-- [**Golden Saucer**]
-- [**Gongaga**]
-- [**Cosmo Canyon**]
-- [**Nibelheim**]
-- [**Mt. Nibel**]
-- [**Rocket Town**]
-- [**Sidequests Galore I**]
-- [**Wutai**]
-- [**Temple of the Ancients**]
-- [**City of the Ancients**]
-- [**Icicle Area**]
-- [**Escaping Junon**]
-- [**Derp Cloud Derp**]
-- [**The Huge Materia**]
-- [**Sidequests Galore II**]
-- [**Return to Midgar**]
-- [**The Northern Crater**]
 
 ***
 
@@ -85,9 +55,10 @@ Each section of the 100% walkthrough will start with an item/materia alert using
 
 ***
 
-## Step 1: Unmissable Progression | **Total Points: 141**
+## Achievements Overview
 
-As I fill in the guide, I will place these in the necessary sections until I can remove this step:
+<details>
+<summary>Progression <b>(025/198)(025/198)</b></summary>
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
@@ -117,6 +88,42 @@ As I fill in the guide, I will place these in the necessary sections until I can
 | ![](https://media.retroachievements.org/Badge/87597.png) | Chemical Mess | Defeat Hojo. | 10 |
 | ![](https://media.retroachievements.org/Badge/87424.png) | Duel of the Blades | Complete the game. | 25 |
 
+</details>
+
+<details>
+<summary>Limit Breaks <b>(009/198)(034/198)</b></summary>
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| ![](https://media.retroachievements.org/Badge/87468.png) | A Fine Frenzy | Learn Omnislash | X |
+| ![](https://media.retroachievements.org/Badge/87578.png) | Final Catastrophe | Learn Catastrophe | X |
+| ![](https://media.retroachievements.org/Badge/87579.png) | Journeys on a Piano | Learn Final Heaven | X |
+| ![](https://media.retroachievements.org/Badge/211250.png) | Prayer | Learn Great Gospel | X |
+| ![](https://media.retroachievements.org/Badge/87600.png) | Create Your Fantasy | Learn All Creation | X |
+| ![](https://media.retroachievements.org/Badge/87577.png) | Gambling | Learn Slots | X |
+| ![](https://media.retroachievements.org/Badge/87599.png) | Forbidden Memory (of a Forgotten Dream) | Learn Cosmo Memory | X |
+| ![](https://media.retroachievements.org/Badge/87581.png) | The Souls of Chaos | Learn Chaos | X |
+| ![](https://media.retroachievements.org/Badge/87580.png) | Captain of the Skies | Learn Highwind | X |
+
+</details>
+
+<details>
+<summary>Ultimate Weapons <b>(008/198)(042/198)</b></summary>
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| ![](https://media.retroachievements.org/Badge/87444.png) | Find Your Sword in This Land | Obtain Cloud's ultimate weapon. | X |
+| ![](https://media.retroachievements.org/Badge/211264.png) | Trigger Happy Havoc | Obtain Barret's ultimate weapon | X |
+| ![](https://media.retroachievements.org/Badge/87584.png) | Canzone of Heart | Obtain Tifa's ultimate weapon. | X |
+| ![](https://media.retroachievements.org/Badge/87431.png) | Ascension to Cosmo Canyon | Obtain Red XIII's ultimate weapon. | X |
+| ![](https://media.retroachievements.org/Badge/87589.png) | Lost in the Depths | Obtain Yuffie's ultimate weapon. | X |
+| ![](https://media.retroachievements.org/Badge/211263.png) | Shout to the Top | Obtain Cait Sith's ultimate weapon. | X |
+| ![](https://media.retroachievements.org/Badge/87590.png) | The Harbinger of Death | Obtain Vincent's ultimate weapon. | X |
+| ![](https://media.retroachievements.org/Badge/87587.png) | A Spaceman Came Travelling | Obtain Cid's ultimate weapon. | X |
+
+</details>
+
+
 ## Step 2: The Super Missables | **Total Points: 82**
 
 While the following achievements are still covered in the next section, they should be on your mind from the start of the game since there are several steps involved and a simple back-up save usually won't suffice:
@@ -134,7 +141,12 @@ While the following achievements are still covered in the next section, they sho
 ## Step 3: The 100% Playthrough Guide | **Total Points: xxx**
 
 ### Reactor No. 1
-- ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765): Potion x4, Phoenix Down
+| Missable Type | Name | Description | Note |
+| :-----------: | ---- | ----------- | :--: |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion x2 | Check the unconscious guards as soon as you gain control of Cloud| |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Phoenix Down | In a chest in the room to the right before the elevator | |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Near where Jessie stops before using the ladders to get to the boss | |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Near the fountain after escaping the reactor | |
 
 ![](https://media.retroachievements.org/Badge/526508.png) [On Guard (5)](https://retroachievements.org/achievement/462402)   
 _Defeat the Guard Scorpion without triggering its counterattack_
