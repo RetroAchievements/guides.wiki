@@ -1811,6 +1811,27 @@ Danomill, Knight (Boss)\
 
 ### Strategy
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460363.png">
+
+<big><pre>
+[A Classic Profession (1)](https://retroachievements.org/achievement/394831)
+_Hire Volke_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460424.png">
+
+<big><pre>
+[Pressured Shoulders (5)](https://retroachievements.org/achievement/394829)
+_Clear 'Prisoner Release'_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460425.png">
+
+<big><pre>
+[Solid Ike (10)](https://retroachievements.org/achievement/394830)
+_Clear 'Prisoner Release' without alarming the guards_
+</pre></big>
+
 ## Chapter 11: Blood Runs Red
 
 ## Chapter 12: A Strange Land
