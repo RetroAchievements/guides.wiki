@@ -123,6 +123,66 @@ Each section of the 100% walkthrough will start with an item/materia alert using
 
 </details>
 
+<details>
+<summary>Boss Challenges <b>(020/198)(062/198)</b></summary>
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| ![](https://media.retroacheivements.org/Badge/526508.png) | On Guard | Defeat the Guard Scorpion without triggering its counterattack | X |
+| ![](https://media.retroacheivements.org/Badge/526513.png) | Busted Up! | Defeat the Air Buster before it has a chance to have a turn | X |
+| ![](https://media.retroacheivements.org/Badge/526764.png) | Quite the Rapps-scallion | Defeat Rapps without using limit breaks on Disc 1 | X |
+| ![](https://media.retroacheivements.org/Badge/527319.png) | The Boss and His Best Friend | Defeat both Rufus and Dark Nation | X |
+| ![](https://media.retroachievements.org/Badge/88705.png) | The Ballad of Heisenberg | Use a grenade on Rufus | X |
+| ![](https://media.retroachievements.org/Badge/211241.png) | Ravaging Reptile | Beat Bottomswell using nothing but limit breaks. | X |
+| ![](https://media.retroacheivements.org/Badge/211244.png) | Double Kill! | Defeat both Turks in Gongaga. | X |
+| ![](https://media.retroacheivements.org/Badge/526657.png) | No One-Way Ticket | Defeat Gi Nattak without using a Phoenix Down, X-Potion, Elixir, or the Life spell | X |
+| ![](https://media.retroacheivements.org/Badge/526734.png) | True Workout | Defeat Lost Number in its physical form, without the use of any type of paralysis, on Disc 1 | X |
+| ![](https://media.retroacheivements.org/Badge/211245.png) | June Bug | Defeat the Materia Keeper without him healing himself using nothing but items. | X |
+| ![](https://media.retroacheivements.org/Badge/211246.png) | Poki no Tema | Beat Palmer using nothing but limit breaks (Game Over banned). | X |
+| ![](https://media.retroachievements.org/Badge/211254.png) | Hasty Death | Defeat Jenova DEATH before her 4th turn. | X |
+| ![](https://media.retroacheivements.org/Badge/211259.png) | Night of Seclusion | Solo Carry Armor with any character (other chars must be dead for the whole battle). | X |
+| ![](https://media.retroacheivements.org/Badge/211261.png) | War: The White Weapon | Defeat Diamond Weapon using nothing but limits. | X |
+| ![](https://media.retroacheivements.org/Badge/211265.png) | Sweet Vengeance | Solo Hojo while only using Vincent's Chaos limit break. | X |
+| ![](https://media.retroacheivements.org/Badge/211262.png) | Triple Kill! | Defeat all 3 Turks at Midgar | X |
+| ![](https://media.retroacheivements.org/Badge/87425.png) | Black Wing Metamorphosis | Defeat both forms of Sephiroth at full power without using Knights of the Round or Game Over. | X |
+| ![](https://media.retroacheivements.org/Badge/211267.png) | Cut to the Chase | Complete the first phase of the Ultimate Weapon fight in one battle. | X |
+| ![](https://media.retroacheivements.org/Badge/527016.png) | Ocean Power | Defeat Emerald Weapon without the use of Underwater, Knights of the Round, Absorbing, Final Attack, Countering & Mime materias (no Lucky 7s, Game Over, or ultimate weapons) | X |
+| ![](https://media.retroacheivements.org/Badge/527062.png) | Desert Storm | Defeat Ruby Weapon without the use of Knights of the Round, Absorbing, Hades, Final Attack, Countering & Mime materias or Dazers (no Lucky 7s, Cross Slash, or Game Over) | X |
+
+</details>
+
+<details>
+<summary>Morphin' 'n' Stealin' <b>(012/198)(074/198)</b></summary>
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| ![](https://media.retroacheivements.org/Badge/526519.png) | Horseriders' Pride | Encounter an Eligor and steal a Striking Staff | X |
+| ![](https://media.retroacheivements.org/Badge/526839.png) | Battle Tested Blade | Encounter a SOLDIER:3rd and steal a Hardedge | X |
+| ![](https://media.retroacheivements.org/Badge/526948.png) | Twin Victory | Steal from and defeat both Turks in the Gelnika | X |
+| ![](https://media.retroacheivements.org/Badge/527324.png) | Nuclear Cuttery | Encounter a Custom Sweeper and steal an Atomic Scissors | X |
+| ![](https://media.retroacheivements.org/Badge/527325.png) | A Tougher Grab | Encounter a Madouge and steal a Grand Glove | X |
+| ![](https://media.retroacheivements.org/Badge/527326.png) | Comes Right Back To You | Encounter a Formula and steal a Boomerang | X |
+| ![](https://media.retroacheivements.org/Badge/527327.png) | Carbonated Comb | Encounter a Bagnadrana and steal a Diamond Pin | X |
+| ![](https://media.retroacheivements.org/Badge/527329.png) | Treasure Hoard | Encounter a Dragon on Mt. Nibel and steal a Gold Armlet | X |
+| ![](https://media.retroacheivements.org/Badge/526924.png) | A Buffer From the Start | Steal a Protect Ring from Schizo | X |
+| ![](https://media.retroacheivements.org/Badge/211258.png) | Ultimate Curses! | Steal a Cursed Ring from Ultimate Weapon | X |
+| ![](https://media.retroacheivements.org/Badge/527347.png) | Elemental Eater | Morph a Cactuer and obtain a Tetra Elemental | X |
+| ![](https://media.retroacheivements.org/Badge/527348.png) | Worth A Yoink | Morph a Master Tonberry and obtain a Ribbon | X |
+
+</details>
+
+<details>
+<summary>Optional Battles <b>(005/198)(079/198)</b></summary>
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| ![](https://media.retroacheivements.org/Badge/527311.png) | Taking Out the Small Fry | Defeat Scotch and his goons at Don's Mansion | X |
+| ![](https://media.retroacheivements.org/Badge/526543.png) | Last Resort | Face the enemy at Fort Condor on the field of battle and win | X |
+| ![](https://media.retroacheivements.org/Badge/526735.png) | The Norse God of Many Faces | Defeat Lost Number and claim its reward | X |
+| ![](https://media.retroacheivements.org/Badge/87423.png) | Crimson Jazz | Defeat the Ruby Weapon. | X |
+| ![](https://media.retroacheivements.org/Badge/87426.png) | Emerald Blues | Defeat the Emerald Weapon. | X |
+
+</details>
 
 ## Step 2: The Super Missables | **Total Points: 82**
 
