@@ -1754,16 +1754,16 @@ Finish the Chapter: 50 BEXP
 
 ### Items
 
-![B-Red](https://github.com/user-attachments/assets/bea6535c-004b-41e2-ac42-3ed8db8c7f4c) (Danomill, Boss) - Master Seal\
-![A-White](https://github.com/user-attachments/assets/f38b4930-2559-4dd5-baff-e001e16a3651) (Soldier) - Door Key\
-![B-White](https://github.com/user-attachments/assets/8880fd4f-a578-4c43-be33-938534425915) (Soldier) - Door Key\
-![C-White](https://github.com/user-attachments/assets/9f5232d2-95c8-4131-8138-747aadfe6716) (Soldier) - Chest Key\
-![D - White](https://github.com/user-attachments/assets/be6735cc-b1c6-413e-8e11-15ad09d0bc70) (Archer) - Chest Key\
-![1-White](https://github.com/user-attachments/assets/58e87a21-9fb3-4e43-9907-31a080bf363a) (Chest) - Javelin\
-![2-White](https://github.com/user-attachments/assets/5081be59-980f-4100-bceb-893a564f6590) (Chest) - Short Axe\
-![3-White](https://github.com/user-attachments/assets/891e6a35-9be1-4113-a3c5-642035afe28d) (Chest) - Steel Lance\
-![4 - White](https://github.com/user-attachments/assets/0128dd9f-7be3-41ec-9ca3-acbb48e93ddf) (Chest) - Counter (Skill)\
-![5 - White](https://github.com/user-attachments/assets/f7b6cbcb-4fed-4f66-9122-75a0132305e6) Statue Fragment
+![B-Red](https://github.com/user-attachments/assets/bea6535c-004b-41e2-ac42-3ed8db8c7f4c) (Danomill, Boss) - ![Master Seal](https://github.com/user-attachments/assets/c2d10ea9-6487-4bb3-ba18-58b1a83c5723) Master Seal\
+![A-White](https://github.com/user-attachments/assets/f38b4930-2559-4dd5-baff-e001e16a3651) (Soldier) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
+![B-White](https://github.com/user-attachments/assets/8880fd4f-a578-4c43-be33-938534425915) (Soldier) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
+![C-White](https://github.com/user-attachments/assets/9f5232d2-95c8-4131-8138-747aadfe6716) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key\
+![D - White](https://github.com/user-attachments/assets/be6735cc-b1c6-413e-8e11-15ad09d0bc70) (Archer) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key\
+![1-White](https://github.com/user-attachments/assets/58e87a21-9fb3-4e43-9907-31a080bf363a) (Chest) - ![Javelin](https://github.com/user-attachments/assets/baefe8f9-a592-4e0f-8267-6586d73a462a) Javelin\
+![2-White](https://github.com/user-attachments/assets/5081be59-980f-4100-bceb-893a564f6590) (Chest) - ![Short Axe](https://github.com/user-attachments/assets/2d4d4aee-5d39-4c46-a508-ea83d27d499b) Short Axe\
+![3-White](https://github.com/user-attachments/assets/891e6a35-9be1-4113-a3c5-642035afe28d) (Chest) - ![Steel Lance](https://github.com/user-attachments/assets/09c58f5b-97ba-4951-9f56-98cc616ed76f) Steel Lance\
+![4 - White](https://github.com/user-attachments/assets/0128dd9f-7be3-41ec-9ca3-acbb48e93ddf) (Chest) - ![Counter (Scroll)](https://github.com/user-attachments/assets/4045810c-2298-4b71-9f16-62a2bb7169ba) Counter (Sroll)\
+![5 - White](https://github.com/user-attachments/assets/f7b6cbcb-4fed-4f66-9122-75a0132305e6) (Chest) - ![Statue Fragment](https://github.com/user-attachments/assets/19c25d19-7c47-4e41-b341-bd3d281f4123) Statue Fragment
 
 ### Enemies
 
@@ -1779,6 +1779,21 @@ Danomill, Knight (Boss)\
 2x Knights, 3 Soldiers North, near escape point.
 
 **Boss**
+
+![Small_portrait_danomill_fe09](https://github.com/user-attachments/assets/02710c2d-f1d4-4416-8b8e-4f69995c5a17) Danomill
+
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | ![Armor](https://github.com/user-attachments/assets/090298d5-0db5-4184-b3f7-bee63c21c057) Armor |
+|:-----|:-----|:-----|
+
+| **General Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Hard Difficulty** | 42 | 17 | 4 | 13 | 10 | 4 | 17 | 10 | 13 | 18 | 6 |
+
+| **Equipment** | ![Steel Blade](https://github.com/user-attachments/assets/2adebfd7-ec12-4589-97b7-ce19d318be98) Steel Blade | ![Steel Lance](https://github.com/user-attachments/assets/75942ca5-6777-49f4-bf37-69c0fc5358ef) Steel Lance | ![Master Seal](https://github.com/user-attachments/assets/04fb6c6c-bc66-4c7e-827c-1a8d5735f6c1) Master Seal |
+|:-----|:-----|:-----|:-----|
+
+| **Skills** | None |
+|:-----|:-----|
 
 ### Strategy
 
