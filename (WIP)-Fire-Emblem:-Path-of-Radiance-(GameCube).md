@@ -56,7 +56,7 @@ Among these missable achievements, there are some achievements that need an earl
 _Clear 'Prisoner Release' without alarming the guards_
 </pre></big>
 
-Not much is needed to prepare for here, really. At most, you'd want someone strong enough to kill the boss, like Soren, carried by another unit that will help killing him, like Oscar or Titania. As for the rest, you need the necessary units to move around the map, especially the recruitable Thief in this map, Volke, and lots of patience.
+**Chapter 10: Prisoner Release** - This achievement can be more difficult if you're also planning on recruiting the other units and getting all the chests. At most, you need Volke, the thief you'll recruit in this same chapter, Ike, to talk to 2 of the units you can recruit, all 3 of your mounted units for their high movement to carry everyone throughout the map (Marcia, Titania, Oscar). You'll also need Titania (or Oscar if he's stronger), and another unit who is capable of dealing as fast as possible with the boss of the map, who is an armored unit.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460508.png">
 
@@ -65,7 +65,7 @@ Not much is needed to prepare for here, really. At most, you'd want someone stro
 _Clear 'The Feral Frontier' while not killing any Laguz_
 </pre></big>
 
-This is one of the requirements to get BEXP in this chapter, Chapter 15: The Feral Frontier. You have to make sure that you kill only the boss, Muarim, while not killing any other Laguz in the map. This is possible by simply rushing to the boss with a flying unit, either Marcia or Jill that have more than 20 SPD and equipped with Laguz Lance, while carrying someone to deal damage to Muarim, like a promoted Soren with a forged Fire tome, or an Ike with a Killing Edge (hoping for a critical). You're better off saving some BEXP and forge usage for this chapter, as some preparation to do this may be necessary, especially if you also want all the treasure and the recruitable unit in this map.
+**Chapter 15: The Feral Frontier** - Just like the previous one, it can be difficult if you are also planning on finding all of the items burried in the sand, and recruiting the unit of this chapter. Lethe/Mordecai are obbligatory to recruit Stephan, and maybe a flying unit who can carry them to where he can appear (Marcia, Jill), while Volke and Sothe are necessary, as thieves can find immediately these hidden items when they reach the area where they might be. You'll also need units that can kill Muarim, the more suggested ones being Soren promoted to a Sage with a forged fire tome and also Marcia with a Laguz Spear, both having more than 22 SPD preferably.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460515.png">
 
@@ -74,7 +74,7 @@ This is one of the requirements to get BEXP in this chapter, Chapter 15: The Fer
 _Clear 'Entrusted' after defeating Naesala and having no Ravens die during the chapter_
 </pre></big>
 
-Available in Chapter 19: Entrusted. You need to have at your disposal at least a good Archer, a Mage that can use Wind tomes, and any unit that can use the Laguz weapons that you should have gotten up until this chapter
+**Chapter 19: Entrusted** - You need to have at your disposal anything that can be effective against Naesala. Tanith with her Sonic Sword, Wind tomes, Bows or Shinon's Brave Bow, any Laguz weapon user, anything that can help you defeat him faster. You of course will also need someone who will kill the boss of the chapter, Homasa, who's a Swordmaster, a very dangerous unit for anyone who's close range. Titania or Oscar with spears are as safe as it gets, but technically even a Sage will do, since his Sonic Sword deals magic damage, and Sages will have natural high RES.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460567.png">
 
@@ -83,7 +83,7 @@ Available in Chapter 19: Entrusted. You need to have at your disposal at least a
 _During 'Defending Talrega', witness the special conversation without skipping it between Shiharam and Jill without her leaving the army on hard difficulty_
 </pre></big>
 
-Available in Chapter 20: Defending Talrega. You need to have a support level A between Mist and Jill, and to also have deployed Jill and have her talk with Shiharam, the boss of the chapter. You're needed to do this on hard difficulty, but it is not required to have Mist deployed.
+**Chapter 20: Defending Talrega** - You need to have a support level A between Mist and Jill, and to also have deployed Jill and have her talk with Shiharam, the boss of the chapter. You're needed to do this on hard difficulty, but it is not required to have Mist deployed. Make sure to always deploy Jill and Mist always the moment you recruit Jill, including deploying Mist in the same map where you can recruit Jill, Chapter 12.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460403.png">
 
@@ -92,7 +92,7 @@ Available in Chapter 20: Defending Talrega. You need to have a support level A b
 _Have the Black Knight leave early during 'Battle Reunion', then clear the chapter_
 </pre></big>
 
-Available in Chapter 24: Battle Reunion. Ike needs to have enough DEF to resist the Black Knight's attack, as well as having enough SPD to not have him attack Ike twice. If Ike is lacking in any stat, consider using a stat booster to fix them.
+**Chapter 24: Battle Reunion** - Ike needs to have enough DEF to resist the Black Knight's attack, as well as having enough SPD to not have him attack Ike twice. Consider using Speedwings and Seraph Robes if he needs them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460409.png">
 
@@ -101,7 +101,7 @@ Available in Chapter 24: Battle Reunion. Ike needs to have enough DEF to resist 
 _Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
 </pre></big>
 
-Available in Chapter 27, Moment of Fate. You need to consistely survive each turn against the Black Knight, and to be able to kill him before you reach the maximum amount of turns. Ike should need a good amount of DEF and SPD to survive, while to defeat the Black Knight the only possible way would be to use the skill Aether.
+**Chapter 27, Moment of Fate** - You need to consistely survive each turn against the Black Knight, and to be able to kill him before you reach the maximum amount of turns. Besides a good amount of SPD and HP, Ike will also need to use Aether, learnable by using an Occult Scroll. It may take some luck, but it is the more feasible way to defeat the Black Knight.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460544.png">
 
@@ -110,7 +110,7 @@ Available in Chapter 27, Moment of Fate. You need to consistely survive each tur
 _Steal the Rexaura during 'Repatriation'_
 </pre></big>
 
-Available in Final Chapter: Repatriation. You're normally not capable of stealing the Rexaura in the final chapter, due to the Bishop having it equipped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL and the Silence staff. Naturally, you'll also need a Thief/Assassin, who has high enough SPD.
+**Final Chapter: Repatriation** - You're normally not capable of stealing the Rexaura from the Bishop in the final chapter, due to him having it equipped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL and the Silence staff. Naturally, you'll also need a Thief/Assassin to steal the Rexaura, but to also lower his HP to a single digit and force him to use an Elixir when silenced.
 
 ### Related Achievements
 
