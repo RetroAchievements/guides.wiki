@@ -1,7 +1,7 @@
 ![ffviibanner](https://github.com/user-attachments/assets/fce839b0-aec4-4647-8411-094f9cfcf2f9)
 
 - **RAGuide Author(s):** [televandalist](https://retroachievements.org/user/televandalist)
-- **Set Author(s):** [Ghal416](https://retroachievements.org/user/Ghal416), [FBernkastelKues](https://retroacheivements.org/user/FBernkastelKues), and [deividokop](https://retroachievements.org/user/deividokop)
+- **Set Author(s):** [Ghal416](https://retroachievements.org/user/Ghal416), [FBernkastelKues](https://retroachievements.org/user/FBernkastelKues), and [deividokop](https://retroachievements.org/user/deividokop)
 
 # 1) Synopsis
 
@@ -18,14 +18,27 @@
 
 This is a WIP guide that I will chip away at from time to time.
 
-Each section of the 100% walkthrough will start with an item/materia alert using the following icons:
-- ![ff7itemicon](https://github.com/user-attachments/assets/dcced3f6-b5ab-41b5-85a7-4ed73d1f4962): Missable items
-- ![ff7materia1icon](https://github.com/user-attachments/assets/3a23ef68-5ce5-4b62-87fa-2bacbf263c45): Missable Independent Materia
-- ![ff7materia2icon](https://github.com/user-attachments/assets/2e167c18-f3de-4d70-9454-df3dbd95a579): Missable Command Materia or Enemy Skills
-- ![ff7materia3icon](https://github.com/user-attachments/assets/91be44ad-fca4-469f-ae91-ba6c1d8e2271): Missable Magic Materia
-- ![ff7materia4icon](https://github.com/user-attachments/assets/ceb11ad9-b556-469c-97e8-2dbc059551de): Missable Support Materia
-- ![ff7materia5icon](https://github.com/user-attachments/assets/77c7833f-2df3-4fc6-96bc-2ec67a105c14): Missable Summon Materia
-
+Each section of the 100% walkthrough will start with a "Missables Alert" using the following icons:
+| Icon | Description |
+| :--: | ----------- |
+| ![ff7itemicon](https://github.com/user-attachments/assets/dcced3f6-b5ab-41b5-85a7-4ed73d1f4962) | Item |
+| ![ff7armor](https://github.com/user-attachments/assets/28a12271-2b2e-4c9a-a34e-f393846bfd56) | Armor |
+| ![ff7accessory](https://github.com/user-attachments/assets/ad00c511-742b-430c-8896-05d6dd45925e) | Accessory |
+| ![ff7weapon-cloud](https://github.com/user-attachments/assets/8f6cbdd0-0e1a-4772-8736-d7f2bcb7decd) | Cloud Weapon |
+| ![ff7weapon-barret](https://github.com/user-attachments/assets/757efff0-e4af-437a-b6f3-3ec338da95dc) | Barret Weapon |
+| ![ff7weapon-tifa](https://github.com/user-attachments/assets/e6cfd8ea-e593-4997-83d4-a1ee88633f76) | Tifa Weapon |
+| ![ff7weapon-aerith](https://github.com/user-attachments/assets/89cd8c7b-acc6-482c-92df-a9cdfef1e51a) | Aerith Weapon |
+| ![ff7weapon-red](https://github.com/user-attachments/assets/967ec303-255d-4a19-bb42-8fe537f93bcb) | Red XIII Weapon |
+| ![ff7weapon-yuffie](https://github.com/user-attachments/assets/9785c62a-2804-4051-8d0d-d8a5c89f62df) | Yuffie Weapon |
+| ![ff7weapon-caitsith](https://github.com/user-attachments/assets/84468718-031a-424e-ae67-284f75e729a0) | Cait Sith Weapon |
+| ![ff7weapon-vincent](https://github.com/user-attachments/assets/d61f5544-b8a5-4bc2-baca-93277a9f5960) | Vincent Weapon |
+| ![ff7weapon-cid](https://github.com/user-attachments/assets/3da8bf69-4ac1-4f8a-8734-61497e60281e) | Cid Weapon |
+| ![ff7materia1icon](https://github.com/user-attachments/assets/3a23ef68-5ce5-4b62-87fa-2bacbf263c45) | Independent Materia |
+| ![ff7materia2icon](https://github.com/user-attachments/assets/2e167c18-f3de-4d70-9454-df3dbd95a579) | Command Materia |
+| ![ff7materia3icon](https://github.com/user-attachments/assets/91be44ad-fca4-469f-ae91-ba6c1d8e2271) | Magic Materia |
+| ![ff7materia4icon](https://github.com/user-attachments/assets/ceb11ad9-b556-469c-97e8-2dbc059551de) | Support Materia |
+| ![ff7materia5icon](https://github.com/user-attachments/assets/77c7833f-2df3-4fc6-96bc-2ec67a105c14) | Summon Materia |
+| ![ff7enemyskill](https://github.com/user-attachments/assets/feba0cf2-153f-4c7b-9687-5219e9351f84) | Enemy Skill |
 
 # 3) Walkthrough
 
@@ -33,22 +46,22 @@ Each section of the 100% walkthrough will start with an item/materia alert using
 
 ***
 
-[**Step 2: The Super Missables**](#step-2-the-super-missables--total-points-82)
+[**The Super Missables**](#the-super-missables)
 
 ***
 
-[**Step 3: The 100% Playthrough Guide**](#step-3-the-100-playthrough-guide--total-points-xxx)
+[**100% Playthrough Guide**](#100-playthrough-guide)
 - [**Reactor No. 1**](#reactor-no-1)
 - [**Sector 7**](#sector-7)
 - [**Sector 5**]
 
 ***
 
-[**Step 4: Materia and Item Checklists**](#step-4-materia-and-item-checklists--total-points-xxx)
+[**Materia and Item Checklists**](#materia-and-item-checklists)
 
 ***
 
-# 4) Dummy Section (conclusion/tips and tricks)
+# 4) Dummy Section (tips and tricks)
 
 - Add info on the "Square" trick during Slots, Battle Arena, and Tifa's limit breaks.
 - Add info about the W-Item dupe trick.
@@ -58,7 +71,7 @@ Each section of the 100% walkthrough will start with an item/materia alert using
 ## Achievements Overview
 
 <details>
-<summary>Progression <b>(025/198)(025/198)</b></summary>
+<summary>Progression <b>(025/198)</b></summary>
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
@@ -91,7 +104,26 @@ Each section of the 100% walkthrough will start with an item/materia alert using
 </details>
 
 <details>
-<summary>Limit Breaks <b>(009/198)(034/198)</b></summary>
+<summary>Sidequests <b>(011/198)</b></summary>
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| ![](https://media.retroachievements.org/Badge/87437.png) | The Female Ninja Joins the Team | Have Yuffie join your party. | X |
+| ![](https://media.retroachievements.org/Badge/526735.png) | The Norse God of Many Faces | Defeat Lost Number and claim its reward | X |
+| ![](https://media.retroachievements.org/Badge/87696.png) | Of Transformants and Brevity | Have Vincent join your party. | X |
+| ![](https://media.retroachievements.org/Badge/211248.png) | Materia Junkie | Complete the Stolen Materia sidequest. | X |
+| ![](https://media.retroachievements.org/Badge/526795.png) | Shuriken Contest | Complete the Pagoda sidequest | X |
+| ![](https://media.retroachievements.org/Badge/526833.png) | Ninja of the Gods | Clear the Pagoda sidequest, in one session and without leaving the building, on Disc 1 | X |
+| ![](https://media.retroachievements.org/Badge/211257.png) | Tower Defence 101 | Complete every optional Fort Condor mission. | X |
+| ![](https://media.retroachievements.org/Badge/526543.png) | Last Resort | Face the enemy at Fort Condor on the field of battle and win | X |
+| ![](https://media.retroachievements.org/Badge/87423.png) | Crimson Jazz | Defeat the Ruby Weapon. | X |
+| ![](https://media.retroachievements.org/Badge/87426.png) | Emerald Blues | Defeat the Emerald Weapon. | X |
+| ![](https://media.retroachievements.org/Badge/87441.png) | Around the World | Complete the Kalm Traveler quest. | X |
+
+</details>
+
+<details>
+<summary>Limit Breaks and Ultimate Weapons <b>(017/198)</b></summary>
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
@@ -104,14 +136,6 @@ Each section of the 100% walkthrough will start with an item/materia alert using
 | ![](https://media.retroachievements.org/Badge/87599.png) | Forbidden Memory (of a Forgotten Dream) | Learn Cosmo Memory | X |
 | ![](https://media.retroachievements.org/Badge/87581.png) | The Souls of Chaos | Learn Chaos | X |
 | ![](https://media.retroachievements.org/Badge/87580.png) | Captain of the Skies | Learn Highwind | X |
-
-</details>
-
-<details>
-<summary>Ultimate Weapons <b>(008/198)(042/198)</b></summary>
-
-| Badge                               | Title | Description | Points |
-| ----------------------------------- | ----- | ----------- | :----: |
 | ![](https://media.retroachievements.org/Badge/87444.png) | Find Your Sword in This Land | Obtain Cloud's ultimate weapon. | X |
 | ![](https://media.retroachievements.org/Badge/211264.png) | Trigger Happy Havoc | Obtain Barret's ultimate weapon | X |
 | ![](https://media.retroachievements.org/Badge/87584.png) | Canzone of Heart | Obtain Tifa's ultimate weapon. | X |
@@ -124,67 +148,207 @@ Each section of the 100% walkthrough will start with an item/materia alert using
 </details>
 
 <details>
-<summary>Boss Challenges <b>(020/198)(062/198)</b></summary>
+<summary>Challenges <b>(024/198)</b></summary>
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
-| ![](https://media.retroacheivements.org/Badge/526508.png) | On Guard | Defeat the Guard Scorpion without triggering its counterattack | X |
-| ![](https://media.retroacheivements.org/Badge/526513.png) | Busted Up! | Defeat the Air Buster before it has a chance to have a turn | X |
-| ![](https://media.retroacheivements.org/Badge/526764.png) | Quite the Rapps-scallion | Defeat Rapps without using limit breaks on Disc 1 | X |
-| ![](https://media.retroacheivements.org/Badge/527319.png) | The Boss and His Best Friend | Defeat both Rufus and Dark Nation | X |
+| ![](https://media.retroachievements.org/Badge/526508.png) | On Guard | Defeat the Guard Scorpion without triggering its counterattack | X |
+| ![](https://media.retroachievements.org/Badge/211235.png) | The Great Escape | Escape from the Sector 1 Reactor with 7:45 or more remaining. | X |
+| ![](https://media.retroachievements.org/Badge/526940.png) | Crazy Train | Stop the train from crashing into North Corel with at least 4:00 minutes remaining | X |
+| ![](https://media.retroachievements.org/Badge/526513.png) | Busted Up! | Defeat the Air Buster before it has a chance to have a turn | X |
+| ![](https://media.retroachievements.org/Badge/526764.png) | Quite the Rapps-scallion | Defeat Rapps without using limit breaks on Disc 1 | X |
+| ![](https://media.retroachievements.org/Badge/527319.png) | The Boss and His Best Friend | Defeat both Rufus and Dark Nation | X |
 | ![](https://media.retroachievements.org/Badge/88705.png) | The Ballad of Heisenberg | Use a grenade on Rufus | X |
 | ![](https://media.retroachievements.org/Badge/211241.png) | Ravaging Reptile | Beat Bottomswell using nothing but limit breaks. | X |
-| ![](https://media.retroacheivements.org/Badge/211244.png) | Double Kill! | Defeat both Turks in Gongaga. | X |
-| ![](https://media.retroacheivements.org/Badge/526657.png) | No One-Way Ticket | Defeat Gi Nattak without using a Phoenix Down, X-Potion, Elixir, or the Life spell | X |
-| ![](https://media.retroacheivements.org/Badge/526734.png) | True Workout | Defeat Lost Number in its physical form, without the use of any type of paralysis, on Disc 1 | X |
-| ![](https://media.retroacheivements.org/Badge/211245.png) | June Bug | Defeat the Materia Keeper without him healing himself using nothing but items. | X |
-| ![](https://media.retroacheivements.org/Badge/211246.png) | Poki no Tema | Beat Palmer using nothing but limit breaks (Game Over banned). | X |
+| ![](https://media.retroachievements.org/Badge/211244.png) | Double Kill! | Defeat both Turks in Gongaga. | X |
+| ![](https://media.retroachievements.org/Badge/526657.png) | No One-Way Ticket | Defeat Gi Nattak without using a Phoenix Down, X-Potion, Elixir, or the Life spell | X |
+| ![](https://media.retroachievements.org/Badge/526734.png) | True Workout | Defeat Lost Number in its physical form, without the use of any type of paralysis, on Disc 1 | X |
+| ![](https://media.retroachievements.org/Badge/211245.png) | June Bug | Defeat the Materia Keeper without him healing himself using nothing but items. | X |
+| ![](https://media.retroachievements.org/Badge/211246.png) | Poki no Tema | Beat Palmer using nothing but limit breaks (Game Over banned). | X |
+| ![](https://media.retroachievements.org/Badge/211253.png) | Ancient Steps Retraced | Beat the Temple of the Ancients in one session using magic materia only and without escaping or restoring MP. | X |
 | ![](https://media.retroachievements.org/Badge/211254.png) | Hasty Death | Defeat Jenova DEATH before her 4th turn. | X |
-| ![](https://media.retroacheivements.org/Badge/211259.png) | Night of Seclusion | Solo Carry Armor with any character (other chars must be dead for the whole battle). | X |
-| ![](https://media.retroacheivements.org/Badge/211261.png) | War: The White Weapon | Defeat Diamond Weapon using nothing but limits. | X |
-| ![](https://media.retroacheivements.org/Badge/211265.png) | Sweet Vengeance | Solo Hojo while only using Vincent's Chaos limit break. | X |
-| ![](https://media.retroacheivements.org/Badge/211262.png) | Triple Kill! | Defeat all 3 Turks at Midgar | X |
-| ![](https://media.retroacheivements.org/Badge/87425.png) | Black Wing Metamorphosis | Defeat both forms of Sephiroth at full power without using Knights of the Round or Game Over. | X |
-| ![](https://media.retroacheivements.org/Badge/211267.png) | Cut to the Chase | Complete the first phase of the Ultimate Weapon fight in one battle. | X |
-| ![](https://media.retroacheivements.org/Badge/527016.png) | Ocean Power | Defeat Emerald Weapon without the use of Underwater, Knights of the Round, Absorbing, Final Attack, Countering & Mime materias (no Lucky 7s, Game Over, or ultimate weapons) | X |
-| ![](https://media.retroacheivements.org/Badge/527062.png) | Desert Storm | Defeat Ruby Weapon without the use of Knights of the Round, Absorbing, Hades, Final Attack, Countering & Mime materias or Dazers (no Lucky 7s, Cross Slash, or Game Over) | X |
+| ![](https://media.retroachievements.org/Badge/211259.png) | Night of Seclusion | Solo Carry Armor with any character (other chars must be dead for the whole battle). | X |
+| ![](https://media.retroachievements.org/Badge/211261.png) | War: The White Weapon | Defeat Diamond Weapon using nothing but limits. | X |
+| ![](https://media.retroachievements.org/Badge/211265.png) | Sweet Vengeance | Solo Hojo while only using Vincent's Chaos limit break. | X |
+| ![](https://media.retroachievements.org/Badge/211262.png) | Triple Kill! | Defeat all 3 Turks at Midgar | X |
+| ![](https://media.retroachievements.org/Badge/87425.png) | Black Wing Metamorphosis | Defeat both forms of Sephiroth at full power without using Knights of the Round or Game Over. | X |
+| ![](https://media.retroachievements.org/Badge/211267.png) | Cut to the Chase | Complete the first phase of the Ultimate Weapon fight in one battle. | X |
+| ![](https://media.retroachievements.org/Badge/527016.png) | Ocean Power | Defeat Emerald Weapon without the use of Underwater, Knights of the Round, Absorbing, Final Attack, Countering & Mime materias (no Lucky 7s, Game Over, or ultimate weapons) | X |
+| ![](https://media.retroachievements.org/Badge/527062.png) | Desert Storm | Defeat Ruby Weapon without the use of Knights of the Round, Absorbing, Hades, Final Attack, Countering & Mime materias or Dazers (no Lucky 7s, Cross Slash, or Game Over) | X |
+| ![](https://media.retroachievements.org/Badge/211268.png) | David and Goliath | Complete the game without anyone surpassing level 28. | X |
 
 </details>
 
 <details>
-<summary>Morphin' 'n' Stealin' <b>(012/198)(074/198)</b></summary>
+<summary>Morphin' 'n' Stealin' <b>(012/198)</b></summary>
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
-| ![](https://media.retroacheivements.org/Badge/526519.png) | Horseriders' Pride | Encounter an Eligor and steal a Striking Staff | X |
-| ![](https://media.retroacheivements.org/Badge/526839.png) | Battle Tested Blade | Encounter a SOLDIER:3rd and steal a Hardedge | X |
-| ![](https://media.retroacheivements.org/Badge/526948.png) | Twin Victory | Steal from and defeat both Turks in the Gelnika | X |
-| ![](https://media.retroacheivements.org/Badge/527324.png) | Nuclear Cuttery | Encounter a Custom Sweeper and steal an Atomic Scissors | X |
-| ![](https://media.retroacheivements.org/Badge/527325.png) | A Tougher Grab | Encounter a Madouge and steal a Grand Glove | X |
-| ![](https://media.retroacheivements.org/Badge/527326.png) | Comes Right Back To You | Encounter a Formula and steal a Boomerang | X |
-| ![](https://media.retroacheivements.org/Badge/527327.png) | Carbonated Comb | Encounter a Bagnadrana and steal a Diamond Pin | X |
-| ![](https://media.retroacheivements.org/Badge/527329.png) | Treasure Hoard | Encounter a Dragon on Mt. Nibel and steal a Gold Armlet | X |
-| ![](https://media.retroacheivements.org/Badge/526924.png) | A Buffer From the Start | Steal a Protect Ring from Schizo | X |
-| ![](https://media.retroacheivements.org/Badge/211258.png) | Ultimate Curses! | Steal a Cursed Ring from Ultimate Weapon | X |
-| ![](https://media.retroacheivements.org/Badge/527347.png) | Elemental Eater | Morph a Cactuer and obtain a Tetra Elemental | X |
-| ![](https://media.retroacheivements.org/Badge/527348.png) | Worth A Yoink | Morph a Master Tonberry and obtain a Ribbon | X |
+| ![](https://media.retroachievements.org/Badge/526519.png) | Horseriders' Pride | Encounter an Eligor and steal a Striking Staff | X |
+| ![](https://media.retroachievements.org/Badge/526839.png) | Battle Tested Blade | Encounter a SOLDIER:3rd and steal a Hardedge | X |
+| ![](https://media.retroachievements.org/Badge/526948.png) | Twin Victory | Steal from and defeat both Turks in the Gelnika | X |
+| ![](https://media.retroachievements.org/Badge/527324.png) | Nuclear Cuttery | Encounter a Custom Sweeper and steal an Atomic Scissors | X |
+| ![](https://media.retroachievements.org/Badge/527325.png) | A Tougher Grab | Encounter a Madouge and steal a Grand Glove | X |
+| ![](https://media.retroachievements.org/Badge/527326.png) | Comes Right Back To You | Encounter a Formula and steal a Boomerang | X |
+| ![](https://media.retroachievements.org/Badge/527327.png) | Carbonated Comb | Encounter a Bagnadrana and steal a Diamond Pin | X |
+| ![](https://media.retroachievements.org/Badge/527329.png) | Treasure Hoard | Encounter a Dragon on Mt. Nibel and steal a Gold Armlet | X |
+| ![](https://media.retroachievements.org/Badge/526924.png) | A Buffer From the Start | Steal a Protect Ring from Schizo | X |
+| ![](https://media.retroachievements.org/Badge/211258.png) | Ultimate Curses! | Steal a Cursed Ring from Ultimate Weapon | X |
+| ![](https://media.retroachievements.org/Badge/527347.png) | Elemental Eater | Morph a Cactuer and obtain a Tetra Elemental | X |
+| ![](https://media.retroachievements.org/Badge/527348.png) | Worth A Yoink | Morph a Master Tonberry and obtain a Ribbon | X |
 
 </details>
 
 <details>
-<summary>Optional Battles <b>(005/198)(079/198)</b></summary>
+<summary>Misc. Battle Cheevos <b>(008/198)</b></summary>
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
-| ![](https://media.retroacheivements.org/Badge/527311.png) | Taking Out the Small Fry | Defeat Scotch and his goons at Don's Mansion | X |
-| ![](https://media.retroacheivements.org/Badge/526543.png) | Last Resort | Face the enemy at Fort Condor on the field of battle and win | X |
-| ![](https://media.retroacheivements.org/Badge/526735.png) | The Norse God of Many Faces | Defeat Lost Number and claim its reward | X |
-| ![](https://media.retroacheivements.org/Badge/87423.png) | Crimson Jazz | Defeat the Ruby Weapon. | X |
-| ![](https://media.retroacheivements.org/Badge/87426.png) | Emerald Blues | Defeat the Emerald Weapon. | X |
+| ![](https://media.retroachievements.org/Badge/527311.png) | Taking Out the Small Fry | Defeat Scotch and his goons at Don's Mansion | X |
+| ![](https://media.retroachievements.org/Badge/88022.png) | DJ Chubby C. vs. Go Go Boco! | Get the fat chocobo instead of the normal chocobo when using the Choco/Mog summon. | X |
+| ![](https://media.retroachievements.org/Badge/211240.png) | Basilisk Run | Beat the Midgar Zolom before viewing the scene with the dead Zolom. | X |
+| ![](https://media.retroachievements.org/Badge/87573.png) | Now that Stinks! | Kill a Marlboro without any status resistances after it's used Bad Breath on you. | X |
+| ![](https://media.retroachievements.org/Badge/87585.png) | How Many Heavens Are There? | Get 7 "Yeah!"s on Tifa's limit break. | X |
+| ![](https://media.retroachievements.org/Badge/87467.png) | Last Moment | Finish a battle with Cait Sith's Game Over technique. | X |
+| ![](https://media.retroachievements.org/Badge/87427.png) | Lucky Number Slevin | Get any character to 7777 HP in battle. | X |
+| ![](https://media.retroachievements.org/Badge/87428.png) | The Needle and the Damage Done | Do 9999 points of damage to an enemy. | X |
 
 </details>
 
-## Step 2: The Super Missables | **Total Points: 82**
+<details>
+<summary>Gold Saucer, Mini-games, etc. <b>(034/198)</b></summary>
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| ![](https://media.retroachievements.org/Badge/211238.png) | Workout Plan | Do at least 20 squats at the gym. | X |
+| ![](https://media.retroachievements.org/Badge/211242.png) | The Imperial March | Get more than 50% ratings in the Shinra march. | X |
+| ![](https://media.retroachievements.org/Badge/211243.png) | Sea Breeze Concerto | Get Rufus' mood above 100 in the Junon sendoff. | X |
+| ![](https://media.retroachievements.org/Badge/211251.png) | Battle Symphony | Complete Battle Square with Aerith. | X |
+| ![](https://media.retroachievements.org/Badge/211255.png) | Slap Fight | Win the slap fight against Scarlet | X |
+| ![](https://media.retroachievements.org/Badge/87450.png) | Love Story | Complete the Mog's House minigame. | X |
+| ![](https://media.retroachievements.org/Badge/87448.png) | Wrestling with Double Bass | Win against The Wrestler in the Arm Wrestling minigame. | X |
+| ![](https://media.retroachievements.org/Badge/87436.png) | The Rules of the Road | Score 10,050 points or more in G-Bike at the Gold Saucer. | X |
+| ![](https://media.retroachievements.org/Badge/87447.png) | Space Jam | Double your GP prize in the Super Dunk minigame. | X |
+| ![](https://media.retroachievements.org/Badge/87453.png) | Holiday Frappe | Complete the Crazy Course in the Snowboarding minigame with 70 or more points. | X |
+| ![](https://media.retroachievements.org/Badge/87451.png) | Frosty Wilderness | Complete the Beginner Course in the Snowboarding minigame with 90 or more points. | X |
+| ![](https://media.retroachievements.org/Badge/87452.png) | Thy Everlasting Winter Wind Blows | Complete the Expert Course in the Snowboarding minigame with 90 or more points. | X |
+| ![](https://media.retroachievements.org/Badge/87454.png) | Crystalbound Chant | Complete the Crazy Course in the Snowboarding minigame with 90 or more points. | X |
+| ![](https://media.retroachievements.org/Badge/87455.png) | Sapphire Oceans | Complete the Undersea Mako Reactor Battle in Torpedo Attack. | X |
+| ![](https://media.retroachievements.org/Badge/87455.png) | Torpedo | Complete Level 1 of Torpedo Attack. | X |
+| ![](https://media.retroachievements.org/Badge/87455.png) | Ballad of the Sea | Complete Level 2 of Torpedo Attack. | X |
+| ![](https://media.retroachievements.org/Badge/87455.png) | Aphrodite Oceanus | Complete Level 3 of Torpedo Attack. | X |
+| ![](https://media.retroachievements.org/Badge/87455.png) | A Journey Through Grand Oceans | Complete Level 4 of Torpedo Attack. | X |
+| ![](https://media.retroachievements.org/Badge/87446.png) | Dragon's Run | Obtain 5000 or more points in the Speed Square. | X |
+| ![](https://media.retroachievements.org/Badge/87432.png) | The Gauntlet | Complete the special battle at Battle Square. | X |
+| ![](https://media.retroachievements.org/Badge/87429.png) | Black Hawk Down | Beat Joe's chocobo, Teioh in a race. | X |
+| ![](https://media.retroachievements.org/Badge/527331.png) | A Top Brawler | Entertain Dio by clearing the Battle Square gauntlet and claim your rewards | X |
+| ![](https://media.retroachievements.org/Badge/527337.png) | Backup Dive | Obtain the Red Submarine | X |
+| ![](https://media.retroachievements.org/Badge/526922.png) | D'oh You Missed | Dodge Elena's punch | X |
+| ![](https://media.retroachievements.org/Badge/527342.png) | Primer Grade | Race a Chocobo to Rank S | X |
+| ![](https://media.retroachievements.org/Badge/527321.png) | Bird Rider | Catch a Chocobo | X |
+| ![](https://media.retroachievements.org/Badge/527342.png) | Primer Grade | Race a Chocobo to Rank S | X |
+| ![](https://media.retroachievements.org/Badge/527343.png) | Tributary Pacer | Breed a Blue Chocobo | X |
+| ![](https://media.retroachievements.org/Badge/527344.png) | Rock Climber | Breed a Green Chocobo | X |
+| ![](https://media.retroachievements.org/Badge/527345.png) | Terrain Galavanter | Breed a Black Chocobo | X |
+| ![](https://media.retroachievements.org/Badge/527346.png) | Bird of All Trades | Breed a Gold Chocobo | X |
+| ![](https://media.retroachievements.org/Badge/527340.png) | Elite Jockey | Win 10 Chocobo races at the S rank level and receive the reward package for doing so | X |
+| ![](https://media.retroachievements.org/Badge/527341.png) | Scenic Chocobo Winner | Finish in 1st place on the Long Route of the Chocobo Race with full stamina | X |
+| ![](https://media.retroachievements.org/Badge/526836.png) | Battlehardened Perk | Obtain the Sprint Shoes from an impressed fan at the Battle Square | X |
+
+</details>
+
+<details>
+<summary>Item and Materia Collection <b>(041/198)</b></summary>
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| ![](https://media.retroachievements.org/Badge/211237.png) | Killing Hope | Steal a kid's life-savings. | X |
+| ![](https://media.retroachievements.org/Badge/527312.png) | Good Things Happen For Those Who Wait | Obtain a Turbo Ether from a kid with aspirations | X |
+| ![](https://media.retroachievements.org/Badge/88020.png) | Reverie of the Broken Phoenix | Loot the Cokatolis nest on Mt. Corel. | X |
+| ![](https://media.retroachievements.org/Badge/211247.png) | Moulin a Cafe | Obtain every Turtle's Paradise poster and obtain your reward. | X |
+| ![](https://media.retroachievements.org/Badge/211252.png) | Dragons of Paradise | Obtain the Bahamut Materia. | X |
+| ![](https://media.retroachievements.org/Badge/87571.png) | Frozen Landscape | Obtain everything in the Great Glacier. | X |
+| ![](https://media.retroachievements.org/Badge/211260.png) | WOW! They're HUGE! | Obtain all 4 Huge Materias.(Must have them all in inventory before dropping off at Cosmo Canyon) | X |
+| ![](https://media.retroachievements.org/Badge/87438.png) | Madd Forest | Obtain all the items and complete the Ancient Forest | X |
+| ![](https://media.retroachievements.org/Badge/87442.png) | Mi Casa Su Casa | Buy the house at Costa del Sol. | X |
+| ![](https://media.retroachievements.org/Badge/87440.png) | The Caves of Altamira | Complete the Materia Caves quest. | X |
+| ![](https://media.retroachievements.org/Badge/527641.png) | A Thorough First Mission | Obtain all the items in the #1 Reactor and the surrounding streets | X |
+| ![](https://media.retroachievements.org/Badge/526512.png) | Keeping Track | Successfully traverse and escape the Sector 5 train while collecting all items and not leaving anything behind | X |
+| ![](https://media.retroachievements.org/Badge/527642.png) | Above and Below the Plate | Obtain all the items of Sector 5 | X |
+| ![](https://media.retroachievements.org/Badge/527309.png) | Group Bath | Obtain the Bikini Briefs at the Honey Bee Inn | X |
+| ![](https://media.retroachievements.org/Badge/527310.png) | A &$#% Up Moment | Obtain the Lingerie at the Honey Bee Inn | X |
+| ![](https://media.retroachievements.org/Badge/527643.png) | The Wonders of the Base | Obtain all the items of the Sector 7 Slums and the Train Graveyard | X |
+| ![](https://media.retroachievements.org/Badge/537350.png) | Deep in the Decadent Backyard | Obtain all the items of Sector 6 | X |
+| ![](https://media.retroachievements.org/Badge/526531.png) | Top Quizzer | Correctly guess Mayor Domino's word on the first try without help, and obtain your reward (don't leave floor) | X |
+| ![](https://media.retroachievements.org/Badge/527317.png) | The Way of the Monster | Obtain the Enemy Skill Materia in Shinra Headquarters | X |
+| ![](https://media.retroachievements.org/Badge/527318.png) | Executive VIP | Obtain all the Keycards in the Shinra Headquarters | X |
+| ![](https://media.retroachievements.org/Badge/527320.png) | Just a Friendly Pantyraid | Obtain the Orthopedic Underwear | X |
+| ![](https://media.retroachievements.org/Badge/527330.png) | Nerdy Hobby | Share in an old man's hobby in Rocket Town and get a gift | X |
+| ![](https://media.retroachievements.org/Badge/527332.png) | Hotel Momento | Obtain the Elixir in your Ghost Hotel bedroom | X |
+| ![](https://media.retroachievements.org/Badge/527333.png) | The Possibility of Elemental Bliss | Obtain all non-mastered Elemental materia | X |
+| ![](https://media.retroachievements.org/Badge/527334.png) | The Possibility of Beastmastery | Obtain all Enemy Skill materia | X |
+| ![](https://media.retroachievements.org/Badge/527335.png) | The Possibility of Avian Power | Obtain all non-purchased Chocobo-dropped or related materia | X |
+| ![](https://media.retroachievements.org/Badge/527336.png) | A Gift From Another World? | Obtain a Curse Ring from the Mideel Weapon shopkeep | X |
+| ![](https://media.retroachievements.org/Badge/526946.png) | Expert Archaeologist | Obtain all the Good treasure of Bone Village | X |
+| ![](https://media.retroachievements.org/Badge/527339.png) | Ultimate Dragon | Obtain the Bahamut Zero materia in Cosmo Canyon | X |
+| ![](https://media.retroachievements.org/Badge/527328.png) | A Dark Invitation | Be invited to the Reunion, and left a parting gift | X |
+| ![](https://media.retroachievements.org/Badge/527005.png) | Hardly a Bargain | Purchase the Sneak Glove | X |
+| ![](https://media.retroachievements.org/Badge/527332.png) | Hotel Memento | Obtain the Elixir in your Ghost Hotel bedroom | X |
+| ![](https://media.retroachievements.org/Badge/527067.png) | On the Outskirts | Obtain all the items of Kalm, the Chocobo Farm, and the Mythril Mine | X |
+| ![](https://media.retroachievements.org/Badge/527644.png) | Shinra Inc | Obtain all the items in the Shinra Headquarters, the surrounding grounds, and the Midgar revisit | X |
+| ![](https://media.retroachievements.org/Badge/527645.png) | Of Shores And Sea | Obtain all the treasure of Junon, the Reactor, the Gelnika, and the Cargo Ship | X |
+| ![](https://media.retroachievements.org/Badge/527646.png) | Coal and Gold Miner | Obtain all the treasure of Costa Del Sol, Mt. Corel, North Corel, and the Gold Saucer | X |
+| ![](https://media.retroachievements.org/Badge/537351.png) | Forestry and Mountain Travel | Obtain all the treasure of Gongaga, Cosmo Canyon, and the Gi Cave | X |
+| ![](https://media.retroachievements.org/Badge/537349.png) | Nibel Visitors | Obtain all the treasure of Nibelheim, Shinra Mansion, Mt. Nibel, and Rocket Town | X |
+| ![](https://media.retroachievements.org/Badge/527647.png) | Ancient and Leviathan Goods | Obtain all the treasure of Wutai and its area, the Temple of the Ancients, and Mideel (includes enemy chests) | X |
+| ![](https://media.retroachievements.org/Badge/527648.png) | At the Heart of Gaea | Obtain all the treasure of the Corral Valley, the Forgotten City, the Icicle Inn, and the Gaea Cliffs | X |
+| ![](https://media.retroachievements.org/Badge/527649.png) | Deep Impact | Obtain all the treasure of the Whirlwind Maze and the Northern Crater | X |
+
+</details>
+
+<details>
+<summary>Huge Materia and Mastering Materia <b>(012/198)</b></summary>
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| ![](https://media.retroachievements.org/Badge/526941.png) | Corel Heroes | Save North Corel and obtain the Huge Materia | X |
+| ![](https://media.retroachievements.org/Badge/526942.png) | The Path of the Condor | Protect Fort Condor and obtain the Huge Materia | X |
+| ![](https://media.retroachievements.org/Badge/526945.png) | Under the Sea | Obtain the Huge Materia from the sunken red submarine | X |
+| ![](https://media.retroachievements.org/Badge/527338.png) | First in Space | Obtain the Huge Materia inside Shinra No. 26 | X |
+| ![](https://media.retroachievements.org/Badge/87611.png) | Echoes of Creation | Master your first materia. | X |
+| ![](https://media.retroachievements.org/Badge/527078.png) | Independent Master | Master every type of Independent materia (equip all on non-secret characters) | X |
+| ![](https://media.retroachievements.org/Badge/527079.png) | Command Master | Master every type of Command materia (equip all on non-secret characters) | X |
+| ![](https://media.retroachievements.org/Badge/527083.png) | Support Master | Master every type of Support materia (equip all on non-secret characters) | X |
+| ![](https://media.retroachievements.org/Badge/527081.png) | Magic Master | Master every type of Magic materia (equip all on non-secret characters) | X |
+| ![](https://media.retroachievements.org/Badge/527082.png) | Summon Master | Master every type of Summon materia (equip all on non-secret characters) | X |
+| ![](https://media.retroachievements.org/Badge/87445.png) | Nuclear Fusion | Obtain a Master Materia through materia fusion. | X |
+| ![](https://media.retroachievements.org/Badge/211269.png) | Strago's Tribute | Obtain every enemy skill on one materia. | X |
+
+</details>
+
+<details>
+<summary>Optional Scenes, Easter Eggs, etc.<b>(014/193)</b></summary>
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| ![](https://media.retroachievements.org/Badge/527308.png) | Seeing the Sights | See a local landmark in Sector 7 with a stranger | X |
+| ![](https://media.retroachievements.org/Badge/211239.png) | Dude (Looks Like a Lady) | Get Don Corneo to choose Cloud over the two females. | X |
+| ![](https://media.retroachievements.org/Badge/527313.png) | The Stairmaster | Sneak into the Shinra Headquarters without causing a ruckus | X |
+| ![](https://media.retroachievements.org/Badge/527315.png) | The Elevator Champion | Break into the Shinra Headquarters | X |
+| ![](https://media.retroachievements.org/Badge/527314.png) | Mako Motorworks | Watch an ad at the Shinra Headquarters | X |
+| ![](https://media.retroachievements.org/Badge/527323.png) | Research and a Tan | Happen upon Hojo at Costa Del Sol | X |
+| ![](https://media.retroachievements.org/Badge/527322.png) | Do I Detect Some Tension? | Happen upon a reunion between Tifa and Johnny at Costa Del Sol | X |
+| ![](https://media.retroachievements.org/Badge/211249.png) | Acoustic Fireworks | Go on a date with Barret in the Gold Saucer. | X |
+| ![](https://media.retroachievements.org/Badge/87569.png) | Reminiscence ~ Don't Forget the Child! | View a hidden scene with Ilfana and Professor Gast. | X |
+| ![](https://media.retroachievements.org/Badge/211256.png) | Broken Mirror Reflection | View the Xenogears reference. | X |
+| ![](https://media.retroachievements.org/Badge/87583.png) | Vivo Revenis | Visit the church on disc 2 to see a special someone. | X |
+| ![](https://media.retroachievements.org/Badge/87456.png) | The Price of Freedom | View the flashback that shows Cloud escaping Nibelheim. | X |
+| ![](https://media.retroachievements.org/Badge/211266.png) | Fluss der Liebe | View a hidden scene with Tifa at the end of disc 2. | X |
+| ![](https://media.retroachievements.org/Badge/337053.png) | A Pimp's Destiny | Learn what happened to Don Corneo. | X |
+
+</details>
+
+## The Super Missables
 
 While the following achievements are still covered in the next section, they should be on your mind from the start of the game since there are several steps involved and a simple back-up save usually won't suffice:
 | Badge                               | Title | Description | Points |
@@ -198,7 +362,7 @@ While the following achievements are still covered in the next section, they sho
 
 ***
 
-## Step 3: The 100% Playthrough Guide | **Total Points: xxx**
+## 100% Playthrough Guide
 
 ### Reactor No. 1
 | Missable Type | Name | Description | Note |
@@ -233,8 +397,10 @@ I have done this multiple times and my best times were 7:53 and 7:55 remaining.
 ***
 
 ### Sector 7
-- ![ff7itemicon](https://github.com/user-attachments/assets/cecb966d-3787-495a-b994-560d4085130c): Ether
-- ![ff7materia4icon](https://github.com/user-attachments/assets/21ba963e-abbd-4720-afe5-52562ac83750): All Materia
+| Missable Type | Name | Description | Note |
+| :-----------: | ---- | ----------- | :--: |
+| ![ff7itemicon](https://github.com/user-attachments/assets/cecb966d-3787-495a-b994-560d4085130c) | Ether | | |
+| ![ff7materia4icon](https://github.com/user-attachments/assets/21ba963e-abbd-4720-afe5-52562ac83750) | All | | |
 
 ![](https://media.retroachievements.org/Badge/527308.png) [Seeing the Sights (1)](https://retroachievements.org/achievement/439017)   
 _See a local landmark in Sector 7 with a stranger_
@@ -243,7 +409,7 @@ After arriving at Sector 7 via the train, go left one screen, then go north. Tal
 
 ***
 
-## Step 4: Materia and Item Checklists | Total Points: xxx
+## Step 4: Materia and Item Checklists
 
 ![](https://media.retroachievements.org/Badge/527641.png) [A Thorough First Mission (3)](https://retroachievements.org/achievement/435516)   
 _Obtain all the items in the #1 Reactor and the surrounding streets_
