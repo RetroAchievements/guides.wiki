@@ -843,7 +843,7 @@ Certain weapons can increase the damage by **x2** if it is used against a certai
 **Objective**: Defeat boss\
 **Game Over**: Ike dies
 
-**Extra EXP**\
+**Bonus EXP**\
 None
 
 **Max Units**: 1 (Ike, Obligatory)
@@ -865,7 +865,8 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Boyd (Fighter)
 
 **Reinforcements**\
-![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) After defeating Boyd: ![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil (Hero, boss) appears to the west
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) After defeating Boyd:\
+![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil (Hero, boss) appears to the west
 
 **Boss**
 
@@ -929,7 +930,7 @@ Simply open your inventory during your turn, select the Trainer and discard it. 
 **Victory**: Seize\
 **Defeat**: Ike dies
 
-**Extra EXP**\
+**Bonus EXP**\
 Clear the chapter in 3 turns or less: 200 BEXP (-10 EXP penalty for each extra turn taken)
 
 **Max Units**: 4 (Ike, Titania, Boyd, Oscar, Obligatory)
@@ -942,21 +943,21 @@ None
 ### Items
 
 **Items**\
-Beginning of chapter: ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword x4 (Ike will start with these if you skip the tutorial in this chapter, otherwise just 1)\
-![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (House): ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
-![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) (House): ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon): ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Boss, Zawana): ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe
+Beginning of chapter - 4x ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword (Ike will start with these if you skip the tutorial in this chapter, otherwise just 1)\
+![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (House) - ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
+![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) (House) - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Boss, Zawana) - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe
 
 ***
 
 ### Enemies
 
 **Units**\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana, Bandit (Boss)\
 Fighters x4\
 Myrmidons x2\
 Bandits x3\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana, Bandit (Boss)
 
 **Reinforcements**\
 None
@@ -1002,8 +1003,8 @@ _Clear 'The Battle Begins'_
 **Objective**: Rout Enemy\
 **Game Over**: Ike dies
 
-**Extra EXP**\
-Clear the chapter in 5 turns or less: B200 EXP (-10 penalty for each extra turn)
+**Bonus EXP**\
+Clear the chapter in 5 turns or less: 200 BEXP (-10 penalty for each extra turn)
 
 **Max Units**: 4 (Ike, Boyd, Oscar, Rhys, Obligatory) + 1 (Titania, Reinforcement)
 
@@ -1014,19 +1015,19 @@ None
 
 ### Items
 
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Ikanau, Boss): ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon): ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter): ![Steel Axe](https://github.com/user-attachments/assets/8961d63c-f098-4b89-8402-a254f6652d1c) Steel Axe
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Ikanau, Boss) - ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Steel Axe](https://github.com/user-attachments/assets/8961d63c-f098-4b89-8402-a254f6652d1c) Steel Axe
 
 ***
 
 ### Enemies
 
 **Units**\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau, Bandit (Boss)\
 Bandits x5\
 Myrmidons x2\
-Fighters x6\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau, Bandit (Boss)
+Fighters x6
 
 **Reinforcements**\
 None
@@ -1072,7 +1073,7 @@ _Clear 'Rescue'_
 **Objective**: Defeat Boss\
 **Game Over**: Ike dies
 
-**Extra EXP**\
+**Bonus EXP**\
 Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 
 **Max Units**: 4 (Ike, Titania, Shinon, Gatrie, Obligatory)
@@ -1084,22 +1085,22 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 
 ### Items
 
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Havetti, Boss): ![Thief Band](https://github.com/user-attachments/assets/3881d7f7-c228-4846-93d5-a16dd267a903) Thief's Band (Available only if you've beaten the game once)\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Bandit): ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter): ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
-![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Myrmidon): ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
-![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (House): ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Havetti, Boss) - ![Thief Band](https://github.com/user-attachments/assets/3881d7f7-c228-4846-93d5-a16dd267a903) Thief's Band (Available only if you've beaten the game once)\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Bandit) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
+![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
+![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (House) - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
 
 ***
 
 ### Enemies
 
 **Units**\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti, Bandit (Boss)\
 Myrmidons x3\
 Fighters x2\
 Archer x1\
-Bandits x8\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti, Bandit (Boss)
+Bandits x8
 
 **Reinforcements**\
 None
@@ -1149,7 +1150,7 @@ _Clear 'Pirates Aground'_
 **Objective**: Defeat Boss\
 **Game Over**: Ike dies
 
-**Extra EXP**\
+**Bonus EXP**\
 Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
 **Max Units**: 6 (Ike, Titania, Rhys, Shinon, Gatrie, Soren, Obligatory)
@@ -1170,11 +1171,11 @@ Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/
 ### Enemies
 
 **Units**\
-Soldiers x13\
-Myrmidons x2\
-Fighter x1\
-Archers x5\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Maijin, Knight (Boss)
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Maijin, Knight (Boss)\
+13x Soldiers\
+2x Myrmidons\
+1x Fighter\
+5x Archers
 
 **Reinforcements**\
 None
@@ -1224,7 +1225,7 @@ _Clear 'Roadside Battle'_
 **Objective**: Defend for 6 turns\
 **Game Over**: Ike dies, Enemy seizes location
 
-**Extra EXP**\
+**Bonus EXP**\
 None
 
 **Max Units**: 8 (Ike, Titania, Boyd, Oscar, Rhys, Shinon, Gatrie, Soren, Obligatory)
@@ -1236,29 +1237,29 @@ None
 
 ### Items
 
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier): ![Torch](https://github.com/user-attachments/assets/321ceb96-9d9f-4c96-82df-b96fb9ea6872) Torch\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter): ![Hammer](https://github.com/user-attachments/assets/c7cbd707-7fa6-42e3-98fb-14cdb0500758) Hammer\
-![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Sword Knight): ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary\
-![D - White](https://github.com/user-attachments/assets/7a50cb23-9621-4ccf-8426-80217e9f466a) (Myrmidon): ![Iron Blade](https://github.com/user-attachments/assets/958bb1fe-9675-4ac8-8ecc-76bb23c742cc) Iron Blade\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Dakova, Boss): ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Torch](https://github.com/user-attachments/assets/321ceb96-9d9f-4c96-82df-b96fb9ea6872) Torch\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hammer](https://github.com/user-attachments/assets/c7cbd707-7fa6-42e3-98fb-14cdb0500758) Hammer\
+![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Sword Knight) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary\
+![D - White](https://github.com/user-attachments/assets/7a50cb23-9621-4ccf-8426-80217e9f466a) (Myrmidon) - ![Iron Blade](https://github.com/user-attachments/assets/958bb1fe-9675-4ac8-8ecc-76bb23c742cc) Iron Blade\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Dakova, Boss) - ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon
 
 ***
 
 ### Enemies
 
 **Units**\
-Soldiers x7\
-Myrmidons x2\
-Fighters x2\
-Archers x3\
-Sword Knights x2\
-Lance Knights x2\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova, Knight (Boss)
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova, Knight (Boss)\
+7x Soldiers x7\
+2x Myrmidons x2\
+2x Fighters x2\
+3x Archers x3\
+2x Sword Knights x2\
+2x Lance Knights x2
 
 **Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) On turn 4 and 5:\
-\- 3x Soldiers to the south\
-\- 1x Soldier and 1x Archer to the west
+3x Soldiers to the south;\
+1x Soldier and 1x Archer to the west.
 
 **Boss**
 
@@ -1322,7 +1323,7 @@ _Clear 'Flight!'_
 **Objective**: Escape\
 **Game Over**: Ike dies
 
-**Extra EXP**\
+**Bonus EXP**\
 Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 Player units escape through the escape point: 10 BEXP per unit
 
@@ -1336,23 +1337,23 @@ None
 ### Items
 
 If Rhys survives this chapter - ![Mend](https://github.com/user-attachments/assets/795a6c5c-5f24-46e8-b272-e6463562670f) Mend (on Rhys' inventory)\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Emil, Boss): ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Lance Knight): ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Myrmidon): ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Emil, Boss) - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Lance Knight) - ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
 
 ***
 
 ### Enemies
 
 **Units**\
-Soldiers x9\
-Myrmidons x2\
-Archers x4\
-Knights x2\
-Axe Knights x2\
-Mage x2\
-Priests x2\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Emil, Knight (Boss)
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Emil, Knight (Boss)\
+9x Soldiers\
+2x Myrmidons\
+4x Archers\
+2x Knights\
+2x Axe Knights\
+2x Mage\
+2x Priests
 
 **Reinforcements**\
 None
@@ -1413,7 +1414,7 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 **Objective**: Rout Enemy\
 **Game Over**: Ike dies
 
-**Extra EXP**\
+**Bonus EXP**\
 Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
 **Max Units**: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, Reinforcement) + 1 (Mia, can be recruited by talking to her with Ike)
@@ -1425,30 +1426,29 @@ Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
 ### Items
 
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Baulmer, Boss): ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band (Available only if you've beaten the game once)\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier): ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Soldier): ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
-![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) (Mage): ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire\
-![1-White](https://github.com/user-attachments/assets/0bf2eb4f-615d-4354-b217-f0d46e5dce3f) (Chest): ![Armorslayer](https://github.com/user-attachments/assets/5539c3a3-5146-4bef-b147-deb7a137d76d) Armorslayer\
-![2-White](https://github.com/user-attachments/assets/57635474-afaa-4643-9f24-4c1a0c5bc8d7) (Chest): ![Ward](https://github.com/user-attachments/assets/d1295674-dff3-4663-ad08-12211e2241f3) Ward\
-![3-White](https://github.com/user-attachments/assets/86de8e7a-abad-41eb-aa25-8dbb9a903a89) (Chest): ![Miracle (Scroll)](https://github.com/user-attachments/assets/cfad76e5-b234-4073-9e52-a65434fd1496) Miracle
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Baulmer, Boss) - ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band (Available only if you've beaten the game once)\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
+![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) (Mage) - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire\
+![1-White](https://github.com/user-attachments/assets/0bf2eb4f-615d-4354-b217-f0d46e5dce3f) (Chest) - ![Armorslayer](https://github.com/user-attachments/assets/5539c3a3-5146-4bef-b147-deb7a137d76d) Armorslayer\
+![2-White](https://github.com/user-attachments/assets/57635474-afaa-4643-9f24-4c1a0c5bc8d7) (Chest) - ![Ward](https://github.com/user-attachments/assets/d1295674-dff3-4663-ad08-12211e2241f3) Ward\
+![3-White](https://github.com/user-attachments/assets/86de8e7a-abad-41eb-aa25-8dbb9a903a89) (Chest) - ![Miracle (Scroll)](https://github.com/user-attachments/assets/cfad76e5-b234-4073-9e52-a65434fd1496) Miracle
 
 ***
 
 ### Enemies
 
 **Units**\
-Soldiers x11\
-Knights x5\
-Fighter x2\
-Archer x3
+11x Soldiers\
+5x Knights\
+2x Fighter\
+3x Archer
 
 **Reinforcements**\
-![Reinforcement - Yellow](https://github.com/user-attachments/assets/df5e164f-eedc-4da5-932a-fe550364a55b) Turn 2: ![T-Red](https://github.com/user-attachments/assets/4d5b11e0-0d08-4151-9d0c-bb7eefc6616b) Thief, on the lower-left side of the map.\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/df5e164f-eedc-4da5-932a-fe550364a55b) Turn 2:\
+![T-Red](https://github.com/user-attachments/assets/4d5b11e0-0d08-4151-9d0c-bb7eefc6616b) Thief, on the lower-left side of the map.\
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/7ef8d136-7a2a-49f3-b93d-74bdae0d0829) When moving towards the top part of the map, designated by the orange line:\
-\- 1 Soldier and 1 Mage, both to the south and to the lower-left side of the map.\
-\- 2 Knights to the left side of the map.\
-\- ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer (Sage, Boss), 2 Myrmidons, 1 Knight, 1 Priest on the top part of the map.
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer (Sage, Boss), 2x Myrmidons, 1x Knight, 1x Priest on the north edge of the map; 1x Soldier and 1x Mage to the south and to the lower-left side of the map; 2x Knights to the left side of the map; 
 
 **Boss**
 
@@ -1508,8 +1508,8 @@ _Clear 'Shades of Evil'_
 **Objective**: Defend for 8 turns\
 **Game Over**: Ike dies, Enemy seizes location
 
-**Extra EXP**\
-For each unit not selected: 50 BEXP
+**Bonus EXP**\
+For each unit not deployed: 50 BEXP
 
 **Max Units**: 6 + 1 (Ilyana, can be recruited by talking to her with Ike)
 
@@ -1520,41 +1520,41 @@ None
 
 ### Items
 
-![B-Red](https://github.com/user-attachments/assets/01e499f3-424d-4ef7-846e-ba15eb358dc9) (Kamura, Boss): ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band\
-![A-White](https://github.com/user-attachments/assets/3ab9bbae-4119-4ee8-9c3f-60068f9d3559) (Archer): ![Longbow](https://github.com/user-attachments/assets/3967f55f-bcc0-499e-9701-a7de4aa826ce) Longbow\
-![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) (Priest): ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
-![C-White](https://github.com/user-attachments/assets/544ea9cd-b1ab-423d-b24e-4ad413945697) (Priest): ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
+![B-Red](https://github.com/user-attachments/assets/01e499f3-424d-4ef7-846e-ba15eb358dc9) (Kamura, Boss) - ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band\
+![A-White](https://github.com/user-attachments/assets/3ab9bbae-4119-4ee8-9c3f-60068f9d3559) (Archer) - ![Longbow](https://github.com/user-attachments/assets/3967f55f-bcc0-499e-9701-a7de4aa826ce) Longbow\
+![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) (Priest) - ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
+![C-White](https://github.com/user-attachments/assets/544ea9cd-b1ab-423d-b24e-4ad413945697) (Priest) - ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
 
 ***
 
 ### Enemies
 
 **Units**\
-1 Fighter\
-4 Myrmidons\
-3 Archers\
-3 Soldiers\
-6 Knights\
-2 Lance Knights\
-2 Sword Knights\
-2 Axe Knights\
-2 Priests\
+![B-Red](https://github.com/user-attachments/assets/1c055b35-abc3-4a47-b1b3-dfc3b661cb6b) Kamura, Knight (Boss)\
 ![I-Red](https://github.com/user-attachments/assets/451c9a70-08bc-41b9-b195-e5ea7de45fb1) Ilyana, Mage\
-![B-Red](https://github.com/user-attachments/assets/1c055b35-abc3-4a47-b1b3-dfc3b661cb6b) Kamura, Knight (Boss)
+1x Fighter\
+4x Myrmidons\
+3x Archers\
+3x Soldiers\
+6x Knights\
+2x Lance Knights\
+2x Sword Knights\
+2x Axe Knights\
+2x Priests
 
 **Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/1b3e8666-0436-4dfd-9907-2b4482bf464a) Turn 5:\
-\- 2 Knights North\
-\- 2 Soldiers South-East, near the boss\
+2x Knights North;\
+2x Soldiers South-East, near the boss.\
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/dd8e76e7-d385-44f6-8c68-e1bf17a770d0) Turn 6:\
-\- 2 Soldiers West\
-\- 1 Soldier East\
+2x Soldiers West;\
+1x Soldier East.\
 ![Reinforcement - Red](https://github.com/user-attachments/assets/3d50f2dd-5ac6-4d2e-a937-000c5d08132c) Turn 7:\
-\- 1 Mage and 1 Soldier West\
-\- 2 Soldiers South-West\
-\- 2 Lance Knights South-East, near the boss\
+1x Mage and 1x Soldier West;\
+2x Soldiers South-West;\
+2x Lance Knights South-East, near the boss.\
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/71941385-f83a-4837-8f98-5fcc11cc5ba7) Turn 8:\
-\- 1 Soldier and 1 Myrmidon East
+1x Soldier and 1x Myrmidon East.
 
 **Boss**
 
@@ -1639,27 +1639,31 @@ Mordecai (Yellow Unit, Can be controlled with Ike's Order command)
 
 ### Items
 
-![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff, Boss): ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll\
-![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) (House): ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore\
-![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) (House): ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
+![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff, Boss) - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll\
+![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) (House) - ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore\
+![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) (House) - ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
 
 ***
 
 ### Enemies
 
 **Units**\
-Bandit x1\
-Soldiers x2\
-Fighters x5\
-Myrmidons x3\
-Archers x2\
-Knights x3\
-Mages x6
+![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) Kotaff, Halberdier (Boss)\
+1x Bandit\
+2x Soldiers\
+5x Fighters\
+3x Myrmidons\
+2x Archers\
+3x Knights\
+6x Mages
 
 **Reinforcements**\
-![Reinforcement - Yellow](https://github.com/user-attachments/assets/55357b9b-0aea-46e8-8d45-a095f06e3acf) Turn 5: 2 Bandits to the north and ![N-Red](https://github.com/user-attachments/assets/f5e75b58-2b8c-41b3-9f16-a6e86b0512ad) Nedata (Bandit), near where the houses are.\
-![Reinforcement - Orange](https://github.com/user-attachments/assets/c24a2a9e-80e0-4e0b-8f17-266ed5aadd33) Turn 8: 2 Bandits in the same spot as the previous reinforcement.\
-![Reinforcement - Red](https://github.com/user-attachments/assets/65637681-8a42-4de9-8862-a1ab8b7e1abf) When crossing the red line: 4 Myrmidons besides the trees, and 2 Soldiers in front of the boss.
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/55357b9b-0aea-46e8-8d45-a095f06e3acf) Turn 5:\
+![N-Red](https://github.com/user-attachments/assets/f5e75b58-2b8c-41b3-9f16-a6e86b0512ad) Nedata (Bandit) and 2x Bandits to the north, near where the houses are.\
+![Reinforcement - Orange](https://github.com/user-attachments/assets/c24a2a9e-80e0-4e0b-8f17-266ed5aadd33) Turn 8:\
+2 Bandits in the same spot as the previous reinforcement.\
+![Reinforcement - Red](https://github.com/user-attachments/assets/65637681-8a42-4de9-8862-a1ab8b7e1abf) When crossing the red line, near the boss' location:\
+4 Myrmidons besides the trees, and 2 Soldiers in front of the boss.
 
 **Boss**
 
@@ -1683,7 +1687,7 @@ Mages x6
 | **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
 |:-----|:-----|
 
-| **Helberdier Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+| **Halberdier Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Hard Difficulty** | 37 | 14 | 3 | 13 | 13 | 7 | 12 | 6 | 10 | 14 | 7 |
 
@@ -1726,6 +1730,57 @@ _Clear 'Gallia'_
 </pre></big>
 
 ## Chapter 10: Prisoner Release
+
+### Map
+
+![Map 10](https://github.com/user-attachments/assets/004b9093-1c46-40e1-9760-3d6b759a32b9)
+
+**Objective**: Escape\
+**Game Over**: Ike Dies
+
+**Bonus EXP**\
+Complete the chapter in 12 turns or less: 300 BEXP (-30 for each extra turn)\
+Do not get detected by the Soldiers: 700 BEXP\
+For each unit that escapes the map before Ike: 10 BEXP\
+Finish the Chapter: 50 BEXP
+
+**Max Units**: 9 (Volke can be recruited if you accept to recruit him at the start of the chapter)
+
+**Allies**\
+![S - Green](https://github.com/user-attachments/assets/888c10ef-d6d3-4944-91d1-fce9b7ab036e) Sephiram\
+![B - Green](https://github.com/user-attachments/assets/9a60d21a-7015-46b6-ac10-4d92fb5835d1) Brom (Can be recruited by being talked with Ike, and becomes a yellow unit)\
+![K - Green](https://github.com/user-attachments/assets/3c62b883-4e9d-4606-b8c0-ceb2ef244abf) Kieran (Doesn't need to be talked to, and will be recruited at the end of chapter)\
+![N - Green](https://github.com/user-attachments/assets/3fe9e8a1-53e3-4e18-b2f0-6a16abef18a5) Nephnee (Can be recruited by being talked with Ike, and becomes a yellow unit)
+
+### Items
+
+![B-Red](https://github.com/user-attachments/assets/bea6535c-004b-41e2-ac42-3ed8db8c7f4c) (Danomill, Boss) - Master Seal\
+![A-White](https://github.com/user-attachments/assets/f38b4930-2559-4dd5-baff-e001e16a3651) (Soldier) - Door Key\
+![B-White](https://github.com/user-attachments/assets/8880fd4f-a578-4c43-be33-938534425915) (Soldier) - Door Key\
+![C-White](https://github.com/user-attachments/assets/9f5232d2-95c8-4131-8138-747aadfe6716) (Soldier) - Chest Key\
+![D - White](https://github.com/user-attachments/assets/be6735cc-b1c6-413e-8e11-15ad09d0bc70) (Archer) - Chest Key\
+![1-White](https://github.com/user-attachments/assets/58e87a21-9fb3-4e43-9907-31a080bf363a) (Chest) - Javelin\
+![2-White](https://github.com/user-attachments/assets/5081be59-980f-4100-bceb-893a564f6590) (Chest) - Short Axe\
+![3-White](https://github.com/user-attachments/assets/891e6a35-9be1-4113-a3c5-642035afe28d) (Chest) - Steel Lance\
+![4 - White](https://github.com/user-attachments/assets/0128dd9f-7be3-41ec-9ca3-acbb48e93ddf) (Chest) - Counter (Skill)\
+![5 - White](https://github.com/user-attachments/assets/f7b6cbcb-4fed-4f66-9122-75a0132305e6) Statue Fragment
+
+### Enemies
+
+**Units**\
+Danomill, Knight (Boss)\
+3x Soldiers\
+2x Archers
+
+**Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/d4a66e48-e770-4860-a114-489977411d2b) If one of the allied units are in the enemies' attack range at the end of player turn:\
+2x Soldiers, 1x Knight, 1x Archer, 2x Myrmidons South-West, near starting point;\
+2x Knights, 1x Soldier, 1x Mage East, near 2nd cage;\
+2x Knights, 3 Soldiers North, near escape point.
+
+**Boss**
+
+### Strategy
 
 ## Chapter 11: Blood Runs Red
 
