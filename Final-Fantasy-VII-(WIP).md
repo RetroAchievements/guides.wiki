@@ -16,7 +16,7 @@
 
 # 2) Introduction
 
-This is a WIP guide that I will chip away at from time to time.
+This guide is under heavy construction at the moment. It will be written in a way that assumes that you've played the game before and are somewhat familiar with it.
 
 Each section of the 100% walkthrough will start with a "Missables Alert" using the following icons:
 | Icon | Description |
@@ -56,7 +56,7 @@ Each section of the 100% walkthrough will start with a "Missables Alert" using t
 ***
 
 ## Achievements Overview
-
+(the organization of these is not final)
 <details>
 <summary>Progression <b>(025/198)</b></summary>
 
