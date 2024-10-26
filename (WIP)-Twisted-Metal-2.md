@@ -305,4 +305,4 @@ A few recommendations for Sweet Tooth
   - [Bigslick](https://retroachievements.org/user/Bigslick) and [Mr.
    BPD](https://www.youtube.com/@mr.bp-dcbg) for some of the strategies
    used. 
-- [ESOModelViewer](esomodelviewer.com/twisted-metal/vehicles) for the vehicle images
+- [ESOModelViewer](https://esomodelviewer.com/twisted-metal) for the vehicle images
