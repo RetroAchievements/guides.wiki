@@ -44,27 +44,14 @@ Each section of the 100% walkthrough will start with a "Missables Alert" using t
 
 [**Achievements Overview**](#achievements-overview)
 
-***
-
 [**The Super Missables**](#the-super-missables)
-
-***
 
 [**100% Playthrough Guide**](#100-playthrough-guide)
 - [**Reactor No. 1**](#reactor-no-1)
 - [**Sector 7**](#sector-7)
 - [**Sector 5**]
 
-***
-
 [**Materia and Item Checklists**](#materia-and-item-checklists)
-
-***
-
-# 4) Dummy Section (tips and tricks)
-
-- Add info on the "Square" trick during Slots, Battle Arena, and Tifa's limit breaks.
-- Add info about the W-Item dupe trick.
 
 ***
 
@@ -365,12 +352,12 @@ While the following achievements are still covered in the next section, they sho
 ## 100% Playthrough Guide
 
 ### Reactor No. 1
-| Missable Type | Name | Description | Note |
-| :-----------: | ---- | ----------- | :--: |
-| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion x2 | Check the unconscious guards as soon as you gain control of Cloud| |
-| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Phoenix Down | In a chest in the room to the right before the elevator | |
-| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Near where Jessie stops before using the ladders to get to the boss | |
-| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Near the fountain after escaping the reactor | |
+| Missable Type | Name | Location |
+| :-----------: | ---- | ----------- |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion x2 | Check the unconscious guards as soon as you gain control of Cloud|
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Phoenix Down | In a chest in the room to the right before the elevator |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Near where Jessie stops before using the ladders to get to the boss |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Near the fountain after escaping the reactor |
 
 ![](https://media.retroachievements.org/Badge/526508.png) [On Guard (5)](https://retroachievements.org/achievement/462402)   
 _Defeat the Guard Scorpion without triggering its counterattack_
@@ -397,10 +384,10 @@ I have done this multiple times and my best times were 7:53 and 7:55 remaining.
 ***
 
 ### Sector 7
-| Missable Type | Name | Description | Note |
-| :-----------: | ---- | ----------- | :--: |
-| ![ff7itemicon](https://github.com/user-attachments/assets/cecb966d-3787-495a-b994-560d4085130c) | Ether | | |
-| ![ff7materia4icon](https://github.com/user-attachments/assets/21ba963e-abbd-4720-afe5-52562ac83750) | All | | |
+| Missable Type | Name | Location |
+| :-----------: | ---- | ----------- |
+| ![ff7itemicon](https://github.com/user-attachments/assets/cecb966d-3787-495a-b994-560d4085130c) | Ether | Beginner's Hall in Sector 7 |
+| ![ff7materia4icon](https://github.com/user-attachments/assets/21ba963e-abbd-4720-afe5-52562ac83750) | All | Beginner's Hall in Sector 7 |
 
 ![](https://media.retroachievements.org/Badge/527308.png) [Seeing the Sights (1)](https://retroachievements.org/achievement/439017)   
 _See a local landmark in Sector 7 with a stranger_
@@ -409,7 +396,7 @@ After arriving at Sector 7 via the train, go left one screen, then go north. Tal
 
 ***
 
-## Step 4: Materia and Item Checklists
+## Materia and Item Checklists
 
 ![](https://media.retroachievements.org/Badge/527641.png) [A Thorough First Mission (3)](https://retroachievements.org/achievement/435516)   
 _Obtain all the items in the #1 Reactor and the surrounding streets_
