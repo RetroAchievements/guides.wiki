@@ -238,7 +238,7 @@ _Open all optional treasure chests in the Ice Pyramid._
 There world is now no longer covered in ice and snow. Returning to Aquaria you will meet with Spencer and be given the Venus Key.
 
 ### Focus Tower
-The River Coin you received in the Ice Pyramind will allow you to continue through the tower and into the next region of the game. You can also get both the Venus Shield and the Blizzard Spell during the visit. 
+The River Coin you received in the Ice Pyramid will allow you to continue through the tower and into the next region of the game. You can also get both the Venus Shield and the Blizzard Spell during the visit. 
 
 ## Part 3 - The Crystal of Fire
 Available Equipment:
@@ -251,7 +251,7 @@ Available Spells:
 * Life - Found in a chest in Lava Dome
 * Aero - Found in a chest in Doom Castle B2
 * Thunder - Found in Battlefield south of the Mine
-* White - Found in a chest in the Volcano\
+* White - Found in a chest in the Volcano
 
 ### Fireburg
 Here you'll get your last new ally, Reuben. Your goal is to get into the house in the center of town to get the final bomb upgrade, Mega Grenades. To do this you'll need a Multi-Key given by Tristam at the hotel. You can also get the Battle Axe by buying it in one of the houses here. If you listen to the band in hotel here you can also get another achievement. 
@@ -271,7 +271,7 @@ _Dance to a rockin' beat._
 </pre></big>
 
 ### Mine
-This area contains a lot of one way sections with the conveyors only moving one direction as do the elevators spread throughout. You can find the Charm Claw in a cave near the top of the area. Upon getting to the end and beating the boss, you are able to bomb the boulder trapping Rueben's father and allow access to the later areas. 
+This area contains a lot of one way sections with the conveyors only moving one direction as do the elevators spread throughout. You can find the Charm Claw in a cave near the top of the area. Upon getting to the end and beating the boss, you are able to bomb the boulder trapping Reuben's father and allow access to the later areas. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241448.png">
 
@@ -310,7 +310,7 @@ _Defeat Medusa._
 </pre></big>
 
 ### Lava Dome
-The Lava Dome is the last dungeon in the region and home to the Crystal of Fire. The missable achievement here requires you to beat the dungeon without using any magic except Reuben's Life Spell. Strongly recommended to enter the area after clearing all the Battlefields you can for experience (worth grinding beyond that) and a full stock of items. Additional seeds can be purchased in Fireburg if needed while the rest can be farmed throughout the world. You'll want to make liberal use of the defense command to keep Rueben alive and utilize Rueben as your main damage dealer/healer. Exiting and re-entering the area will reset this achievement. 
+The Lava Dome is the last dungeon in the region and home to the Crystal of Fire. The missable achievement here requires you to beat the dungeon without using any magic except Reuben's Life Spell. Strongly recommended to enter the area after clearing all the Battlefields you can for experience (worth grinding beyond that) and a full stock of items. Additional seeds can be purchased in Fireburg if needed while the rest can be farmed throughout the world. You'll want to make liberal use of the defense command to keep Reuben alive and utilize Reuben as your main damage dealer/healer. Exiting and re-entering the area will reset this achievement. 
 
 The dungeon is also home to both the Moon Helm as well as Life Magic (this is the final White magic available if your using a second save for that).
 
@@ -338,6 +338,106 @@ Like the other large dungeons there is also an achievement for opening all the c
 [Hot Take (10)](https://retroachievements.org/achievement/449396)
 _Open all optional treasure chests in the Lava Dome._
 </pre></big>
+
+### Focus Tower
+The Sun Coin you received in the Lava Dome will allow you to continue through the tower and into the next region of the game. You can also get the Aero Spell as you are passing through. 
+
+## Part 4 - The Crystal of Wind
+Available Equipment:
+* Excalibur - Found in a chest in Pazuzu's Tower 4F
+* Giant's Axe - Found in a chest in Alive Forest
+* Dragon Claw - Given by Tristam in Aquaria
+* Apollo Helm - Found in a chest in Mount Gale
+* Cupid Locket - Purchased in Windia
+
+Available Spells:
+* Meteor - Found in a chest in Giant Tree 2F
+* Flare - Found in a chest in Pazuzu's Tower 6F
+
+### Rope Bridge
+While crossing the bridge, Reuben will get attacked and fall. Tristam will then join you again.
+
+### Alive Forest
+Not much to here on your first visit. You attempt to talk to the big tree and are ignored prompting a return to Aquaria to find someone who can speak with the trees. 
+
+### Aquaria
+After speaking to a few characters, Kaeli will join you again. Tristam will also give you the Dragon Claw. The Dragon Claw is special in that it can both climb walls and grapple distant hooks to cross gaps. 
+
+### Alive Forest
+During this visit you can get the Giant's Axe from on of the chests in the forest. This time Kaeli can talk with the giant tree and he will grant to access to clear out the infestation inside of him. 
+
+### Giant Tree
+You will need to progress through this dungeon making liberal use of the Dragon Claw to grapple the branches to cross gaps. You can go back to a lower floor by dropping in holes and will need to do so for progress. Within the dungeon you can find the Meteor Spell within a chest. By beating the boss, Gidrah, the tree with assist you in getting through the rest of the forest to Windia. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241466.png">
+
+<big><pre>
+[Named for a Kaiju Villain (5)](https://retroachievements.org/achievement/9456)
+_Defeat Gidrah the chimera._
+</pre></big>
+
+### Windia
+Some more plot here needed to progress. You are asked to assist in rescuing Otto's daughter but in order to do so you must find the source of the wind in the area. During your visit you can buy the Cupid Locket from one of the residents. 
+
+### Mount Gale
+Another pretty straight forward dungeon. You can find the Apollo Helm in a chest near the top of the area. Your goal here is to defeat the boss, Dullahan, in order to stop the wind.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241430.png">
+
+<big><pre>
+[Celtic Faerie (5)](https://retroachievements.org/achievement/9494)
+_Defeat Dullahan._
+</pre></big>
+
+### Windia 
+With the wind stopped, Otto can now build a bridge for you to Pazuzu's Tower.
+
+### Pazuzu's Tower
+Pazuzu's Tower is home to the Crystal of Wind and the final coin, the Sky Coin. Upon entering you will find Norma and send her home. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241509.png">
+
+<big><pre>
+[You'd Better Have Done This First... (2)](https://retroachievements.org/achievement/9508)
+_Rescue Norma from Pazuzu's Tower._
+</pre></big>
+
+There is a missable achievement here as well for beating the boss without losing a single battle. The enemies in the tower utilize a lot of status effects that can quickly end a battle in their favor. It is worth collecting all the equipment you can up until this point as well as grinding to make fights easier. Getting to the boss requires trapping them using the switches in the dungeon. You can finish the dungeon up to this point and exit and re-enter to make clearing it without losing easier as the boss will remain stuck on the floor they were on. It is possible to get Pazuzu stuck on the first floor but probably isn't worth the effort so long as you grinding up and have a good supply of items.
+
+In the dungeon you can find Excalibur as well as the Flare Spell
+
+Trapping and defeating Pazuzu will grant you the last crystal and the Sky Coin.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241417.png">
+
+<big><pre>
+[What Goes Up Must Come Down (5)](https://retroachievements.org/achievement/9649)
+_Obtain the Sky Coin._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241491.png">
+
+<big><pre>
+[Death Unbecomes Us (10)](https://retroachievements.org/achievement/449393)
+_Traverse Pazuzu's Tower and defeat him without losing a battle._
+</pre></big>
+
+Like the other large dungeons there is also an achievement for opening all the chests in the area.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/508104.png">
+
+<big><pre>
+[Finders Keepers (10)](https://retroachievements.org/achievement/449397)
+_Open all optional treasure chests in Pazuzu's Tower._
+</pre></big>
+
+## Part 5 - Saving the World
+Available Equipment:
+* Gaia's Armor - Found in a chest in Mac's Ship B1
+* Aegis Shield - Found in a chest in Focus Tower B2
+
+Available Spells:
+* None
 
 # Collectable Achievements
 
