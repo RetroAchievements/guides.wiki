@@ -498,7 +498,7 @@ Erika has a level 29 Victreebell, a level 24 Tangela, and a Level 29 Vileplume. 
 * Kadabra will make short work of Victreebell and Vileplume due to their Poison typing. Kadabra learns Psybeam at level 27, and should outspeed to avoid Sleep Powder if your level is high enough.
 * You can use your Flash Pokemon to lower the accuracy of Sleep Powder even further if you'd like.
 
-After defeating Erika, you actually have a few options. For your next badge, you could challenge Sabrina in Saffron City or Koga in Fuchsia City. The level cap for both gyms is 43, so there's a lot of room to train Pokemon up. I'll be following the order in the Bulbapedia and Strategy Wiki guides, which both do Sabrina first. First of all, we'll have to go tackle the Rocket Hideout and the Pokemon Tower.
+After defeating Erika, we'll have to go tackle the Rocket Hideout and the Pokemon Tower.
 
 ### Marsh Badge
 
@@ -662,6 +662,179 @@ _Gift the forced Ghost encounter at the top of Lavender Tower a Poke Doll to cal
 
 If you encounter the Ghost at the top without a Silph Scope in your inventory, you can use the Poke Doll item to end the fight. Due to a programming oversight, this counts as defeating the Ghost, allowing you to progress!
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120653.png">
+
+<big><pre>
+[GHOST!? (5)](https://retroachievements.org/achievement/4418)
+_Save Mr. Fuji and obtain the Poke Flute._
+</pre></big>
+
+After getting to the top floor and rescuing Mr. Fuji, make sure you talk to him so he'll give you the Poke Flute. If you'd like, you can go back into the Pokemon Tower with the Silph Scope to catch Gastly and Cubone. 
+
+At this point, you actually have a few options. For your next badge, you could challenge Silph Co. and Sabrina in Saffron City or Koga in Fuchsia City. The level cap for both gyms is 43, so there's a lot of room to train Pokemon up. I'll be following the order in the Bulbapedia and Strategy Wiki guides, which both do Sabrina first.
+
+When you get to Saffron, there's not much you can do, as Team Rocket has taken control of the city. Our ultimate goal is Silph Co., but if you want, you can challenge the Fighting Dojo beforehand.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120631.png">
+
+<big><pre>
+[Enter the Dragon (5)](https://retroachievements.org/achievement/4416)
+_Claim your prize from the Saffron City Dojo._
+</pre></big>
+
+The Dojo is the building that says GYM right next to the regular gym. You'll face five Black Belts, who all have fighting-type Pokemon. A Psychic type like Kadabra will make short work of them. Once you defeat them, you can choose Hitmonchan or Hitmonlee. Hitmonlee is probably slightly better, as the elemental punches that Hitmonchan learns are Special attacks, and Hitmonchan's Special is an unimpressive 35.
+
+Next, we'll fight through Silph Co. **Make sure you save** before you enter, as there's a missable achievement that requires you to "sneak" your way through.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120634.png">
+
+<big><pre>
+[Ekans Dilos (5)](https://retroachievements.org/achievement/108069)
+_Reach the Rival in Silph Co. without defeating more than 1 trainer._
+</pre></big>
+
+Here are step-by-step instructions, adapted from MarvellousDazza's guide in the comments:
+
+* Enter the front door, and head straight to the elevator at the back. Head up to the 5th floor.
+* Walk left until you see two plant pots. Head south of them to avoid a Trainer to the west, and then follow the hallway south to the bottom.
+* There should be a Rocket Grunt standing next to a teleport pad. This is our one mandatory encounter - defeat him, then use the teleporter pad. Teleport back the way you came, and you should be able to folllow the hallway south and east to grab the Card Key.
+* Once you grab the Card Key, open the door to the northeast of the Rocket Grunt you just defeated. Inside that door, to the south of the boxes, is another teleporter. Take that one.
+* Follow the hallway east and turn north as soon as you're able to. There will be a door on the west side of the hallway - go through that door, and step on the teleporter, and the fight with Blue should start, giving you the achievement!
+
+Once you earn this achievement, do note that you'll have to go back and battle all the trainers you missed before you fight Giovanni in order to get the next achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120632.png">
+
+<big><pre>
+[Hostage Situation (25)](https://retroachievements.org/achievement/108051)
+_Find every Item, defeat every Trainer, and open all Doors in Silph Co._
+</pre></big>
+
+**MISSABLE**
+
+Note that the Trainers will disappear once you defeat Giovanni. As Grahamtams says in the comments, Giovanni will challenge you immediately when you walk through his door, so make sure that you've gotten everything before you do! The Blue fight, picking up Lapras, the Giovanni fight, and the Master Ball don't count towards this achievement, so it should pop as soon as you open the last door to Giovanni.
+
+- [ ] TRAINER BATTLE – Silph Co. 2F – [Missable] Team Rocket Grunt
+- [ ] TRAINER BATTLE – Silph Co. 2F – [Missable] Scientist (Jerry)
+- [ ] TRAINER BATTLE – Silph Co. 2F – [Missable] Team Rocket Grunt
+- [ ] TRAINER BATTLE – Silph Co. 2F – [Missable] Scientist (Connor)
+- [ ] ITEM GIFT – Silph Co. 2F – TM36 (Self-Destruct) from woman
+- [ ] DOOR - Silph Co. 2F
+- [ ] DOOR - Silph Co. 2F
+- [ ] TRAINER BATTLE – Silph Co. 3F – Team Rocket Grunt
+- [ ] TRAINER BATTLE – Silph Co. 3F – [Missable] Scientist (Jose)
+- [ ] FIELD ITEM – Silph Co. 3F – Hyper Potion
+- [ ] DOOR - Silph Co. 3F
+- [ ] DOOR - Silph Co. 3F
+- [ ] TRAINER BATTLE – Silph Co. 4F – [Missable] Team Rocket Grunt
+- [ ] TRAINER BATTLE – Silph Co. 4F – [Missable] Team Rocket Grunt
+- [ ] TRAINER BATTLE – Silph Co. 4F – [Missable] Scientist (Rodney)
+- [ ] FIELD ITEM – Silph Co. 4F – Full Heal
+- [ ] FIELD ITEM – Silph Co. 4F – Max Revive
+- [ ] FIELD ITEM – Silph Co. 4F – Escape Rope
+- [ ] DOOR - Silph Co. 4F
+- [ ] DOOR - Silph Co. 4F
+- [ ] TRAINER BATTLE – Silph Co. 5F – [Missable] Team Rocket Grunt
+- [ ] TRAINER BATTLE – Silph Co. 5F – [Missable] Juggler (Dalton)
+- [ ] HIDDEN ITEM – Silph Co. 5F – Elixer
+![](https://www.smogon.com/oi/rby_item_47.png)
+- [ ] TRAINER BATTLE – Silph Co. 5F – [Missable] Scientist (Beau)
+- [ ] FIELD ITEM – Silph Co. 5F – Protein
+- [ ] FIELD ITEM – Silph Co. 5F – TM09 (Take Down)
+- [ ] TRAINER BATTLE – Silph Co. 5F – [Missable] Team Rocket Grunt
+- [ ] FIELD ITEM – Silph Co. 5F – Card Key
+- [ ] DOOR - Silph Co. 5F
+- [ ] DOOR - Silph Co. 5F
+- [ ] DOOR - Silph Co. 5F
+- [ ] TRAINER BATTLE – Silph Co. 6F – [Missable] Team Rocket Grunt
+- [ ] TRAINER BATTLE – Silph Co. 6F – [Missable] Scientist (Taylor)
+- [ ] FIELD ITEM – Silph Co. 6F – HP Up
+- [ ] FIELD ITEM – Silph Co. 6F – X Accuracy
+- [ ] TRAINER BATTLE – Silph Co. 6F – [Missable] Team Rocket Grunt
+- [ ] DOOR - Silph Co. 6F
+- [ ] TRAINER BATTLE – Silph Co. 7F – [Missable] Team Rocket Grunt
+- [ ] FIELD ITEM – Silph Co. 7F – TM03 (Swords Dance)
+- [ ] TRAINER BATTLE – Silph Co. 7F – [Missable] Team Rocket Grunt
+- [ ] TRAINER BATTLE – Silph Co. 7F – [Missable] Team Rocket Grunt
+- [ ] TRAINER BATTLE – Silph Co. 7F – [Missable] Scientist (Joshua)
+- [ ] FIELD ITEM – Silph Co. 7F – Calcium
+- [ ] DOOR - Silph Co. 7F
+- [ ] DOOR - Silph Co. 7F
+- [ ] DOOR - Silph Co. 7F
+- [ ] TRAINER BATTLE – Silph Co. 8F – [Missable] Team Rocket Grunt
+- [ ] TRAINER BATTLE – Silph Co. 8F – [Missable] Team Rocket Grunt
+- [ ] TRAINER BATTLE – Silph Co. 8F – [Missable] Scientist (Parker)
+- [ ] DOOR - Silph Co. 8F
+- [ ] TRAINER BATTLE – Silph Co. 9F – [Missable] Scientist (Ed)
+- [ ] TRAINER BATTLE – Silph Co. 9F – [Missable] Team Rocket Grunt
+- [ ] HIDDEN ITEM – Silph Co. 9F – Max Potion
+![](https://www.smogon.com/oi/rby_item_48.png)
+- [ ] TRAINER BATTLE – Silph Co. 9F – [Missable] Team Rocket Grunt
+- [ ] DOOR - Silph Co. 9F
+- [ ] DOOR - Silph Co. 9F
+- [ ] DOOR - Silph Co. 9F
+- [ ] DOOR - Silph Co. 9F
+- [ ] TRAINER BATTLE – Silph Co. 10F – [Missable] Scientist (Travis)
+- [ ] TRAINER BATTLE – Silph Co. 10F – [Missable] Team Rocket Grunt
+- [ ] FIELD ITEM – Silph Co. 10F – Carbos
+- [ ] FIELD ITEM – Silph Co. 10F – Rare Candy
+- [ ] FIELD ITEM – Silph Co. 10F – TM26 (Earthquake)
+- [ ] DOOR - Silph Co. 10F
+- [ ] TRAINER BATTLE – Silph Co. 11F – [Missable] Team Rocket Grunt
+- [ ] TRAINER BATTLE – Silph Co. 11F – Team Rocket Grunt
+- [ ] DOOR - Silph Co. 11F
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120636.png">
+
+<big><pre>
+[Biggest Balls In Kanto (5)](https://retroachievements.org/achievement/108050)
+_Obtain the Master Ball from the President of Silph Co._
+</pre></big>
+
+After you're done, a few things open up - you can use a Poke Doll to get TM31 Mimic, and you can challenge Sabrina's gym.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120628.png">
+
+<big><pre>
+[Defeat Sabrina (10)](https://retroachievements.org/achievement/4406)
+_Earn the Marsh Badge in Saffron City._
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120627.png">
+
+<big><pre>
+[Brawn Over Brains (10)](https://retroachievements.org/achievement/108063)
+_Defeat Sabrina on Set Mode without using items in battle. (Level 43 Cap)_
+</pre></big>
+
+**MISSABLE**
+
+Sabrina can be tough, as Psychic has no good counter in this game. What's more, Kadabra and Alakazam often like to use Recover, wiping out any progress you may have made. Enemies don't have PP in this game, so they can use Recover indefinitely. Here's a few suggestions:
+
+* As NimbusSpark suggests, Snorlax is a good option. You can catch one using the Poke Flute (detailed in the next section). Snorlax comes knowing Amnesia, which boosts Special by two stages. After KOing Kadabra, Snorlax can buff up his defenses with Amnesia, and then take down the rest of the Pokemon using Body Slam, exploiting their relatively weak physical defense.
+* Raichu, Jolteon, or Electrode could use Thunder Wave to paralyze Alakazam, lessening the chance that it will successfully use Recover.
+* As rickyplays suggests, you can grab a Dugtrio from Diglett's Cave and use Dig.
+* Dragon Rage (from Gyarados or Charizard) is still a decent option for guaranteed damage.
+* If all else fails, you can use Double Team to cheese the fight. TM32 Double Team is buyable at the Department Store, and can be taught to almost every Pokemon in the game (metapod fans in shambles). Mr. Mime is a decent Pokemon to set up on.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120626.png">
+
+<big><pre>
+[Monkey's Tounge (5)](https://retroachievements.org/achievement/108064)
+_Navigate through the Saffron City Gym using the fewest amount of warps. (Start from Gym Entrance)_
+</pre></big>
+
+You don't need to do this on the first try - you can come back after you defeat Sabrina.
+
+As several users state, the solution is (after taking the first warp) to take the northwest portal, the southwest portal, and the southwest portal again.
+
+
+After you defeat Sabrina, get ready to head down to Fuchsia City.
+
+### Soul Badge
+
 
 
 
@@ -686,6 +859,7 @@ _Find all 50 not missable TMs and HMs on the overworld._
 </pre></big>
 
 [List of all TMs and HMs in Red and Blue](https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_in_Generation_I)
+
 
 This achievement includes all TMs and HMs on this list except for the two on the S.S. Anne (TM08 Body Slam and TM44 Rest), and the three bought from the Rocket Game Corner (TM15 Hyper Beam, TM23 Dragon Rage, and TM50 Substitute). Many of the comments have suggestions of easy-to-miss TMs, so check them out if you can't figure out which one you're missing!
 
