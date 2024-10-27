@@ -352,12 +352,11 @@ While the following achievements are still covered in the next section, they sho
 ## 100% Playthrough Guide
 
 ### Reactor No. 1
-| Missable Type | Name | Location |
+| Item Type | Name | Location |
 | :-----------: | ---- | ----------- |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion x2 | Check the unconscious guards as soon as you gain control of Cloud|
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Phoenix Down | In a chest in the room to the right before the elevator |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Near where Jessie stops before using the ladders to get to the boss |
-| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Near the fountain after escaping the reactor |
 
 ![](https://media.retroachievements.org/Badge/526508.png) [On Guard (5)](https://retroachievements.org/achievement/462402)   
 _Defeat the Guard Scorpion without triggering its counterattack_
@@ -383,8 +382,15 @@ I have done this multiple times and my best times were 7:53 and 7:55 remaining.
 
 ***
 
+### Sector 8
+| Item Type | Name | Location |
+| :-----------: | ---- | ----------- |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Near the fountain after escaping the reactor |
+
+***
+
 ### Sector 7
-| Missable Type | Name | Location |
+| Item Type | Name | Location |
 | :-----------: | ---- | ----------- |
 | ![ff7itemicon](https://github.com/user-attachments/assets/cecb966d-3787-495a-b994-560d4085130c) | Ether | Beginner's Hall in Sector 7 |
 | ![ff7materia4icon](https://github.com/user-attachments/assets/21ba963e-abbd-4720-afe5-52562ac83750) | All | Beginner's Hall in Sector 7 |
@@ -393,6 +399,51 @@ I have done this multiple times and my best times were 7:53 and 7:55 remaining.
 _See a local landmark in Sector 7 with a stranger_
 
 After arriving at Sector 7 via the train, go left one screen, then go north. Talk to the guy near the fence. After the camera shows the tower, the achievement will pop.
+
+***
+
+### Sector 5 Train
+| Item Type | Name | Location |
+| :-----------: | ---- | ----------- |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Phoenix Down | Talk to the guy at the back of the first train car |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Hi-Potion | Talk to the guy near the exit of the first train car and quickly choose "Yeah..." |
+
+![](https://media.retroachievements.org/Badge/526512.png) [On Guard (5)](https://retroachievements.org/achievement/436549)   
+_Successfully traverse and escape the Sector 5 train while collecting all items and not leaving anything behind_
+
+If you grabbed both items and got to each train car in time, you will unlock this achievement once you jump from the train.
+
+***
+
+### Sector 4 Plate
+| Item Type | Name | Location |
+| :-----------: | ---- | ----------- |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Ether | After climbing down the first ladder en route to the No. 5 Reactor |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Partially hidden to the left of Jessie |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Tent | Near the save point |
+
+***
+
+### No. 5 Reactor
+| Item Type | Name | Location |
+| :-----------: | ---- | ----------- |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Ether | In a chest before the sequence where Cloud, Tifa, and Barret must press a button at the same time |
+
+![](https://media.retroachievements.org/Badge/526513.png) [Busted Up! (5)](https://retroachievements.org/achievement/462403)   
+_Defeat the Air Buster before it has a chance to have a turn_
+
+The quickest way to do this is to start the battle with all characters ready to use their limit breaks. This boss only has 1,200 HP, so it will go down quickly.
+
+***
+
+### Sector 5
+| Item Type | Name | Location |
+| :-----------: | ---- | ----------- |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | 5 Gil or Turbo Ether | Upstairs in the house to the east - you can steal the 5 Gil or get the Turbo Ether when you return to the sector in a bit |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | In the upstairs bedroom at Aerith's house |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Phoenix Down | In the upstairs bedroom at Aerith's house |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Ether | In the garden outside of Aerith's house |
+| ![ff7materia1icon](https://github.com/user-attachments/assets/3a23ef68-5ce5-4b62-87fa-2bacbf263c45) | Cover | In the garden outside of Aerith's house |
 
 ***
 
