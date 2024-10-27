@@ -185,7 +185,7 @@ _Stand outside the Life Temple._
 ### Aquaria
 Here you will use the Wakewater on the tree in the center of town but it has little effect. 
 
-###Falls Basin
+### Falls Basin
 This dungeon consists of a small pillar moving puzzle. It is also home to the Heal Spell and where you will receive the Jumbo Bomb upgrade upon clearing the dungeon. (**Missable: If you haven't gotten the Steel Shield from the Bone Dungeon you will no longer be able to after getting the Jumbo Bombs**)
 
 Beating the boss of Falls Basin will net you the following
