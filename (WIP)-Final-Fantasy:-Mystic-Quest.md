@@ -439,6 +439,108 @@ Available Equipment:
 Available Spells:
 * None
 
+### Windia
+After some more plot, Reuben will rejoin you. You will now be traveling the world in order to get Mac's Ship which will give you access to Doom Castle.
+
+### Fireburg
+Receive the Thunder Rock from Reuben's father
+
+### Windia
+Giving the Thunder Rock to Otto will open a bridge back to Spencer's Place
+
+### Spencer's Place
+Travel through and grab the Mobius Crest from the chest.
+
+### Kaidge Temple
+With the Mobius Crest you can teleport to the Light Temple. Waling outside will give you another achievement. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241462.png">
+
+<big><pre>
+[Lonely Island (3)](https://retroachievements.org/achievement/9655)
+_Visit the Light Temple._
+</pre></big>
+
+### Windia 
+Kaeli will give you the Captain's Cap. There is a Mobius Crest tile in the basement of one of the buildings that will teleport you to the Dock and let you enter Mac's Ship
+
+### Mac's Ship
+Travel through the ship fighting more enemies. When you get to the front of the ship you will find the Gaia's Armor as well as Captain Mac himself. Talking to him will grant you access to sail his ship to Doom Castle. 
+
+### Windia
+Reuben will leave you and be replaced by Phoebe for the remainder of the game. Another good time to go back and clear out any dwelling battlefields and get to max level. You should also have all equipment except for the final shield by now. 
+
+### Focus Tower/Doom Castle
+The final dungeon of the game. The dungeon consists of 4 floors that are stylized like the crystal dungeons ending in a fight against a re-skinned (and more powerful) version of the same bosses you beat as you progressed through the game. The Aegis Shield can be found in the area resembling the Bone Dungeon and should be your final piece of equipment.
+
+Beating the bosses will grant you the following
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241424.png">
+
+<big><pre>
+[Bleached Bones (5)](https://retroachievements.org/achievement/9713)
+_Defeat Skullrus Rex._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241465.png">
+
+<big><pre>
+[Much Harder to Melt Stone (5)](https://retroachievements.org/achievement/9714)
+_Defeat the Stone Golem._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241458.png">
+
+<big><pre>
+[It Only Has Two Legs, So It's Not a Dragon (5)](https://retroachievements.org/achievement/9781)
+_Defeat the Twinhead Wyvern._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241510.png">
+
+<big><pre>
+[Zuh? (10)](https://retroachievements.org/achievement/9782)
+_Defeat Zuh._
+</pre></big>
+
+You will now find yourself on the top floor of the castle faced against the final boss of the game. In the room before you will find chests to max you on all items. Make sure you are in good health before progressing. Upon beating the final boss you will receive your achievement and the credits.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241505.png">
+
+<big><pre>
+[With Guidance from the Crystals (25)](https://retroachievements.org/achievement/9793)
+_Defeat the Dark King and restore peace to the world._
+</pre></big>
+
+Assuming you beat the game without collecting any magic of your own you will also unlock the following
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/508107.png">
+
+<big><pre>
+[Illiterate (25)](https://retroachievements.org/achievement/449400)
+_Defeat the Dark King without having learned any spells._
+</pre></big>
+
+Having Benjamin cast Cure on the final boss also grants an achievement
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/508106.png">
+
+<big><pre>
+[He Found Out (2)](https://retroachievements.org/achievement/449399)
+_Exploit the Dark King's weakness._
+</pre></big>
+
+The final dungeon also has one last achievement for getting all the chests. Make sure you have the Aero chest opened already as it is required and leaving to grab it will reset all the optional chests. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/508105.png">
+
+<big><pre>
+[The Black Hand (10)](https://retroachievements.org/achievement/449398)
+_Exploit the Dark King's weakness._
+</pre></big>
+
+Assuming you've done all of the above. **Congratulations on beating Final Fantasy: Mystic Quest!!!**
+
 # Collectable Achievements
 
 These achievements are all related to having each version of a specific type of equipment
