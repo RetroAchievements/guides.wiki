@@ -53,15 +53,15 @@ This set, developed by Blazekickn and dude1286, is quite comprehensive, covering
   * If Shift Mode is on, it will prevent you from earning the achievement. You can turn Shift Mode into Set Mode in the in-game Options menu.
   * While the gym music is playing (i.e. before the battle), if any Pokemon is above the level cap, if will prevent you from earning the achievement. Even if you don't use them in the battle, it will prevent you from earning it. However, if a Pokemon levels up beyond the cap during the battle, it won't prevent you from earning the achievement, despite what the forum post says.
   * During the fight, if you open the item menu and press A FOR ANY REASON (even to hit cancel), it will prevent you from earning the achievement.
-* Following these three restrictions, I was able to get the Brock achievement to unlock consistently on all the Retroarch cores I tested (Gambatte, SameBoy, Gearboy, and mGBA). I would recommend playing on the latest version of Retroarch (1.19.1 at time of writing) and using a fully-updated core (mGBA is what I use, typically).
+* Following these three restrictions, I was able to get the Brock achievement to unlock consistently on all the Retroarch cores I tested (Gambatte, SameBoy, Gearboy, and mGBA). I would recommend playing on the latest version of Retroarch (1.19.1 at time of writing) and using a fully-updated core. I had no problems with mGBA, but Gambatte may be the best for compatibility.
 
 ## Useful Resources
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Main_Page) is the most thorough source of Pokemon information out there. You can use it for Pokemon locations, learnsets, item locations, and more. Note that by default pages display information and movesets for the latest generation, which probably won't be accurate for Generation 1. Usually there will be a button to view different generations.
 * [The Serebii Generation 1 Pokedex](https://www.serebii.net/pokedex/) has thorough information on all Pokemon specific to Generation 1, and without extra information on things like the anime. If you want a more streamlined experience than Bulbapedia, this is likely your best bet.
 * [The Generation 1 Type Chart](https://bulbapedia.bulbagarden.net/wiki/Type/Type_chart#Generation_I) is worth keeping handy. There are several notable differences from later generations.
-* GitHub user Fabio Attard has created a [checklist](https://github.com/fattard/MissingEventFlagsCheckerPlugin/wiki/Gen1-%E2%80%90-Red-and-Blue) of all event flags in the game that is an absolute godsend for keeping track of items and trainers for this run. If you feel like it would be helpful, feel free to print it out or paste it into a document and check off as you go.
+* GitHub user Fabio Attard has created a [checklist](https://github.com/fattard/MissingEventFlagsCheckerPlugin/wiki/Gen1-%E2%80%90-Red-and-Blue) of all event flags in the game that is an absolute godsend for keeping track of all sorts of things for this run (Items, trainers, trades, gift Pokemon, etc.). If you feel like it would be helpful, feel free to print it out or paste it into a document and check off as you go. I'll be using sections of his checklist for the "collect all items in an area" achievements.
 * [Smogon](https://www.smogon.com/oi/rby_items) has a guide for all hidden items with pictures included. Very handy!
-* [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Appendix:Red_and_Blue_walkthrough) and [StrategyWiki](https://strategywiki.org/wiki/Pok%C3%A9mon_Red_and_Blue) both have an excellent beat-by-beat walkthrough if you'd like to follow them. Watch out for missable achievements, though!
+* [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Appendix:Red_and_Blue_walkthrough) and [StrategyWiki](https://strategywiki.org/wiki/Pok%C3%A9mon_Red_and_Blue) both have an excellent beat-by-beat walkthrough if you'd like to follow them. They also provide a list of items and trainers in each area to keep on top of those achievements. Watch out for missable achievements, though!
 
 
 
@@ -473,7 +473,197 @@ _Obtain HM05 Flash from the Aide on Route 2._
 
 Further south, there's another gate where an Aide will give you HM05 Flash if you've caught at least 10 types of Pokemon. Again, HMs can't be overwritten in this game, so be careful about who you teach it to.
 
-After getting Flash, head back up towards Cerulean City. You can use Cut to get the Old Amber from the Pewter Museum on the way.
+After getting Flash, there aren't any achievements until you reach Celadon City. You can use Cut to get TM42 (Dream Eater) in Viridian City and the Old Amber from the Pewter Museum on the way.
+
+Once you reach Celadon, you can pick up Eevee through the back door of the Pokemon Mansion, visit the Department Store (make sure to get an extra drink for the guard and at least 2 Poke Dolls), and challenge Erika at the Celadon Gym.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120656.png">
+
+<big><pre>
+[Defeat Erika (5)](https://retroachievements.org/achievement/4404)
+_Earn the Rainbow Badge in Celadon City._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120655.png">
+
+<big><pre>
+[Kicking Some Grass (10)](https://retroachievements.org/achievement/108061)
+_Defeat Erika on Set Mode without using items in battle. (Level 29 Cap)_
+</pre></big>
+
+Erika has a level 29 Victreebell, a level 24 Tangela, and a Level 29 Vileplume. Victreebell and Vileplume are probably the biggest threats - they can put you to sleep with Sleep Powder, which *really* sucks in Gen 1. Here's some suggestions:
+
+* Charmander users finally get their first W (and Bulbasaur boys their first L). Charmeleon should have no problem ripping through Erika's Pokemon.
+* You can also grab a Growlithe/Vulpix on Route 8 east of Saffron City or Route 7 east of Celadon.
+* Kadabra will make short work of Victreebell and Vileplume due to their Poison typing. Kadabra learns Psybeam at level 27, and should outspeed to avoid Sleep Powder if your level is high enough.
+* You can use your Flash Pokemon to lower the accuracy of Sleep Powder even further if you'd like.
+
+After defeating Erika, you actually have a few options. For your next badge, you could challenge Sabrina in Saffron City or Koga in Fuchsia City. The level cap for both gyms is 43, so there's a lot of room to train Pokemon up. I'll be following the order in the Bulbapedia and Strategy Wiki guides, which both do Sabrina first. First of all, we'll have to go tackle the Rocket Hideout and the Pokemon Tower.
+
+### Marsh Badge
+
+The Rocket Hideout is located within the Celadon Game Corner. You could try a few of the [Game Corner achievements](#game-corner-achievements), or you could wait until later when you have more funds.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120657.png">
+
+<big><pre>
+[Raiding the Vault (5)](https://retroachievements.org/achievement/108039)
+_Find every Item and defeat every Trainer in the Rocket Hideout._
+</pre></big>
+
+- [ ] TRAINER BATTLE – Rocket Hideout B1F – Team Rocket Grunt
+
+- [ ] FIELD ITEM – Rocket Hideout B1F – Escape Rope
+
+- [ ] TRAINER BATTLE – Rocket Hideout B1F – Team Rocket Grunt
+
+- [ ] HIDDEN ITEM – Rocket Hideout B1F – PP Up
+
+![](https://www.smogon.com/oi/rby_item_33.png)
+
+- [ ] TRAINER BATTLE – Rocket Hideout B1F – Team Rocket Grunt
+
+- [ ] TRAINER BATTLE – Rocket Hideout B1F – Team Rocket Grunt
+
+- [ ] FIELD ITEM – Rocket Hideout B1F – Hyper Potion
+
+- [ ] TRAINER BATTLE – Rocket Hideout B1F – Team Rocket Grunt
+
+- [ ] TRAINER BATTLE – Rocket Hideout B2F – Team Rocket Grunt
+
+- [ ] FIELD ITEM – Rocket Hideout B2F – Nugget
+
+- [ ] FIELD ITEM – Rocket Hideout B2F – Moon Stone
+
+- [ ] FIELD ITEM – Rocket Hideout B2F – TM07 (Horn Drill)
+
+- [ ] FIELD ITEM – Rocket Hideout B2F – Super Potion
+
+- [ ] TRAINER BATTLE – Rocket Hideout B3F – Team Rocket Grunt
+
+- [ ] FIELD ITEM – Rocket Hideout B3F – TM10 (Double-Edge)
+
+- [ ] HIDDEN ITEM – Rocket Hideout B3F – Nugget
+
+![](https://www.smogon.com/oi/rby_item_34.png)
+
+- [ ] FIELD ITEM – Rocket Hideout B3F – Rare Candy
+
+- [ ] TRAINER BATTLE – Rocket Hideout B3F – Team Rocket Grunt
+
+- [ ] FIELD ITEM – Rocket Hideout B4F – HP Up
+
+- [ ] FIELD ITEM – Rocket Hideout B4F – TM02 (Razor Wind)
+
+- [ ] TRAINER BATTLE – Rocket Hideout B4F – Team Rocket Grunt
+
+- [ ] FIELD ITEM – Rocket Hideout B4F – Lift Key
+
+- [ ] TRAINER BATTLE – Rocket Hideout B4F – Team Rocket Grunt
+
+- [ ] TRAINER BATTLE – Rocket Hideout B4F – Team Rocket Grunt
+
+- [ ] FIELD ITEM – Rocket Hideout B4F – Iron
+
+- [ ] TRAINER BATTLE – Rocket Hideout B4F – Boss Giovanni
+
+- [ ] FIELD ITEM – Rocket Hideout B4F – Silph Scope
+
+- [ ] HIDDEN ITEM – Rocket Hideout B4F – Super Potion
+
+![](https://www.smogon.com/oi/rby_item_35.png)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120658.png">
+
+<big><pre>
+[Ghost Buster (5)](https://retroachievements.org/achievement/108038)
+_Obtain the Silph Scope from the Rocket Hideout._
+</pre></big>
+
+Now that you've gone to all that effort to get the Silph Scope, go ahead and put it (and the Lift Key) into your PC so you can get an achievement in the Pokemon Tower. Before you head back to Lavender Town, take a short detour to the west, onto Route 16. This will allow you to grab Fly, which will be very useful.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120654.png">
+
+<big><pre>
+[Prepare For Liftoff (5)](https://retroachievements.org/achievement/108036)
+_Obtain HM02 Fly from the secret house on Route 16._
+</pre></big>
+
+Snorlax will be blocking the entrance to Route 16 proper, but you can Cut a tree to go through the northern path instead. Doing so, you'll find a house with a woman who will give you the Fly HM! If you brought an HM friend like Farfetch'd, you can teach it to them now, and Fly straight to Lavender Town. Otherwise, you can walk back to Celadon and go east, potentially unlocking the gates to Saffron City by giving the guards a drink item.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120651.png">
+
+<big><pre>
+[Grave Robbing (5)](https://retroachievements.org/achievement/108041)
+_Find every Item and defeat every Trainer in the Pokemon Tower._
+</pre></big>
+
+- [ ] TRAINER BATTLE – Pokémon Tower 2F – Rival
+
+- [ ] TRAINER BATTLE – Pokémon Tower 3F – Channeler (Hope)
+
+- [ ] FIELD ITEM – Pokémon Tower 3F – Escape Rope
+
+- [ ] TRAINER BATTLE – Pokémon Tower 3F – Channeler (Patricia)
+
+- [ ] TRAINER BATTLE – Pokémon Tower 3F – Channeler (Carly)
+
+- [ ] TRAINER BATTLE – Pokémon Tower 4F – Channeler (Laurel)
+
+- [ ] FIELD ITEM – Pokémon Tower 4F – Elixer
+
+- [ ] FIELD ITEM – Pokémon Tower 4F – Awakening
+
+- [ ] TRAINER BATTLE – Pokémon Tower 4F – Channeler (Jody)
+
+- [ ] FIELD ITEM – Pokémon Tower 4F – HP Up
+
+- [ ] TRAINER BATTLE – Pokémon Tower 4F – Channeler (Paula)
+
+- [ ] HIDDEN ITEM – Pokémon Tower 5F – Elixer
+
+![](https://www.smogon.com/oi/rby_item_66.png)
+
+- [ ] TRAINER BATTLE – Pokémon Tower 5F – Channeler (Ruth)
+
+- [ ] TRAINER BATTLE – Pokémon Tower 5F – Channeler (Tammy)
+
+- [ ] TRAINER BATTLE – Pokémon Tower 5F – Channeler (Karina)
+
+- [ ] FIELD ITEM – Pokémon Tower 5F – Nugget
+
+- [ ] TRAINER BATTLE – Pokémon Tower 5F – Channeler (Janae)
+
+- [ ] TRAINER BATTLE – Pokémon Tower 6F – Channeler (Angelica)
+
+- [ ] FIELD ITEM – Pokémon Tower 6F – X Accuracy
+
+- [ ] TRAINER BATTLE – Pokémon Tower 6F – Channeler (Jennifer)
+
+- [ ] TRAINER BATTLE – Pokémon Tower 6F – Channeler (Emilia)
+
+- [ ] FIELD ITEM – Pokémon Tower 6F – Rare Candy
+
+- [ ] TRAINER BATTLE – Pokémon Tower 7F – Team Rocket Grunt
+
+- [ ] TRAINER BATTLE – Pokémon Tower 7F – Team Rocket Grunt
+
+- [ ] TRAINER BATTLE – Pokémon Tower 7F – Team Rocket Grunt
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120652.png">
+
+<big><pre>
+[Dearly Beloved (5)](https://retroachievements.org/achievement/108040)
+_Gift the forced Ghost encounter at the top of Lavender Tower a Poke Doll to calm it without using the Silph Scope._
+</pre></big>
+
+**MISSABLE**
+
+If you encounter the Ghost at the top without a Silph Scope in your inventory, you can use the Poke Doll item to end the fight. Due to a programming oversight, this counts as defeating the Ghost, allowing you to progress!
+
+
+
 
 ## Step 2: Elite 4/Postgame| **Total points: 999**
 
@@ -557,7 +747,6 @@ You'll need to catch all the Pokemon possible on a single cartridge (without gli
 
 If you're counting, that's 27 Pokemon you don't have to get, giving us our final total of 124. Some people have reported difficulty in getting this to pop, so I took a look at the achievement logic to see the specific requirements. I'm not a developer, but from what I understand, if you catch any Pokemon you're not "supposed" to have (except for Mew), it will prevent you from getting the achievement **no matter how they were acquired**. For instance, if you have two different starters, two Eeveelutions, or any of the version exclusives from the opposite version, the achievement will permanently be unobtainable unless you start a new save file. This is true even if you encounter them via a glitch instead of trading for them - all the achievement cares about is the "caught" status in the Pokedex.
 
-The one exception seems to be Mew - the achievement only scans the first 150 Pokedex entries, presumably to give players a chance to catch Mew if they want to. A few players have reported being able to get the achievement with Mew. Do so at your own risk, however. If you want to be safe, you could wait until after you get this achievement.
 
 ### Game Corner Achievements
 
@@ -675,6 +864,10 @@ If you're playing Pokemon Red
 
 Note that you do need Porygon for the Pokedex, so don't reset afterwards to get your money back.
 
+### Safari Zone Achievements
+
+
+
 
 ### Battle Achievements
 
@@ -685,7 +878,7 @@ Note that you do need Porygon for the Pokedex, so don't reset afterwards to get 
 _Land a Critical Hit 5 turns in a row in a single battle._
 </pre></big>
 
-As stated in the Intro, critical hits in this game depend on a Pokemon's Speed. [Here's](https://bulbapedia.bulbagarden.net/wiki/Critical_hit#Probability) the nitty-gritty, but the short of it is that if a Pokemon using a move with a heightened critical chance (i.e. Slash, Razor Leaf, Karate Chop, or Crabhammer) that has 64 Speed or higher will always crit. Well, *almost* always (thanks, Gen 1). 64 Speed really isn't all that much, so you have a pretty decent chance of accidentally getting this if you use Slash a bunch of times back-to-back.
+As stated in the Intro, critical hits in this game depend on a Pokemon's Speed. [Here's](https://bulbapedia.bulbagarden.net/wiki/Critical_hit#Probability) the nitty-gritty, but the short of it is that a Pokemon using a move with a heightened critical chance (i.e. Slash, Razor Leaf, Karate Chop, or Crabhammer) that has 64 Speed or higher will always crit. Well, *almost* always (thanks, Gen 1). 64 Speed really isn't all that much, so you have a pretty decent chance of accidentally getting this if you use Slash a bunch of times back-to-back.
 
 Hilariously, using the move Focus Energy or the Dire Hit item will actually lower your chance to crit, due to a bug.
 
@@ -707,7 +900,7 @@ As Trufa (and others) mention in the comments, the secret is to use the X Accura
 _Survive 20 turns in a battle without switching out or having either Pokemon be harmed. (Must be at Max HP, status is fine)_
 </pre></big>
 
-The easiest way to do this is (as the icon suggests) to go to Viridian Forest and catch a Metapod/Kakuna that knows Harden, put it in front of your party, and fight another Metapod/Kakuna that only knows Harden. You could do it with a Splash Magikarp as well.
+The easiest way to do this is (as the icon suggests) to go to Viridian Forest and catch a Metapod/Kakuna that knows Harden, put it in the front of your party, and fight another Metapod/Kakuna that only knows Harden. You could do it with a Splash Magikarp as well.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/207843.png">
 
@@ -760,7 +953,7 @@ If you already tossed or overwrote the TM, you'll have to train up a Meowth if y
 
 The last option is to fight a Trainer with Meowth or Persian. Even if your opponent uses Pay Day, you'll still get the money at the end of the battle. What's more, enemies in this game don't actually have PP, so they can keep using Pay Day infinitely. So, if you pack a bunch of healing items and let them hit you with Pay Day over and over again, you should eventually get this achievement.
 
-Seven trainers have a Meowth:
+Eight trainers have a Meowth:
 
 * A Female Jr. Trainer on Route 9 East of Cerulean City
 * Two Female Jr. Trainers in Rock Tunnel
