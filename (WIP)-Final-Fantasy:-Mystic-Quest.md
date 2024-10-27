@@ -160,7 +160,7 @@ _Be joined by Phoebe._
 ### Aquaria
 The town here is completely frozen over since the disappearance of the Crystal of Water. Here you will be directed to the next dungeon of the game in order to find a crest. You can buy the Steel Helm while you are here.
 
-### Wintery Cave
+### Wintry Cave
 While progressing through the cave you will fall to the bottom floor and Phoebe will give you the Cat Claw. Claws can be used to climb the textured walls you see throughout dungeons going forward. Upon reaching the end of the dungeon you will find and fight the Squidite and receive the Libra Crest you came here for. These crests can be used to teleport by stepping on a tile with the same symbol. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241429.png">
@@ -234,10 +234,10 @@ _Obtain the Magic Mirror._
 _Open all optional treasure chests in the Ice Pyramid._
 </pre></big>
 
-###Aquaria
+### Aquaria
 There world is now no longer covered in ice and snow. Returning to Aquaria you will meet with Spencer and be given the Venus Key.
 
-###Focus Tower
+### Focus Tower
 The River Coin you received in the Ice Pyramind will allow you to continue through the tower and into the next region of the game. You can also get both the Venus Shield and the Blizzard Spell during the visit. 
 
 ## Part 3 - The Crystal of Fire
@@ -251,7 +251,93 @@ Available Spells:
 * Life - Found in a chest in Lava Dome
 * Aero - Found in a chest in Doom Castle B2
 * Thunder - Found in Battlefield south of the Mine
-* White - Found in a chest in the Volcano
+* White - Found in a chest in the Volcano\
+
+### Fireburg
+Here you'll get your last new ally, Reuben. Your goal is to get into the house in the center of town to get the final bomb upgrade, Mega Grenades. To do this you'll need a Multi-Key given by Tristam at the hotel. You can also get the Battle Axe by buying it in one of the houses here. If you listen to the band in hotel here you can also get another achievement. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241451.png">
+
+<big><pre>
+[Hold the Sauerkraut (5)](https://retroachievements.org/achievement/8607)
+_Be joined by Reuben._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241480.png">
+
+<big><pre>
+[Rock 'n' Roll (1)](https://retroachievements.org/achievement/8607)
+_Dance to a rockin' beat._
+</pre></big>
+
+### Mine
+This area contains a lot of one way sections with the conveyors only moving one direction as do the elevators spread throughout. You can find the Charm Claw in a cave near the top of the area. Upon getting to the end and beating the boss, you are able to bomb the boulder trapping Rueben's father and allow access to the later areas. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241448.png">
+
+<big><pre>
+[Got to Word Your Wish Just Right (5)](https://retroachievements.org/achievement/8793)
+_Defeat the Jinn._
+</pre></big>
+
+Fun fact: This area also uses the music track found in Falls Basin and is also prone to freezing on older revisions. 
+
+### Sealed Temple
+Assuming you've been clearing Battlefield as you go you should have gotten the Gemini Crest. Using this crest you can get the chests here and unlock another achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241426.png">
+
+<big><pre>
+[Breaking the Seal (1)](https://retroachievements.org/achievement/8795)
+_Pick up the treasure from the Wintry Temple._
+</pre></big>
+
+### Volcano
+Another dungeon with poor visibility and invisible enemies. This can be remedied by finding the Mask within the dungeon. The White Spell can also be found in a chest here near the entrance.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241483.png">
+
+<big><pre>
+[See Through the Smoke (2)](https://retroachievements.org/achievement/8840)
+_Obtain the Gas Mask._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241476.png">
+
+<big><pre>
+[Perseus (5)](https://retroachievements.org/achievement/8859)
+_Defeat Medusa._
+</pre></big>
+
+### Lava Dome
+The Lava Dome is the last dungeon in the region and home to the Crystal of Fire. The missable achievement here requires you to beat the dungeon without using any magic except Reuben's Life Spell. Strongly recommended to enter the area after clearing all the Battlefields you can for experience (worth grinding beyond that) and a full stock of items. Additional seeds can be purchased in Fireburg if needed while the rest can be farmed throughout the world. You'll want to make liberal use of the defense command to keep Rueben alive and utilize Rueben as your main damage dealer/healer. Exiting and re-entering the area will reset this achievement. 
+
+The dungeon is also home to both the Moon Helm as well as Life Magic (this is the final White magic available if your using a second save for that).
+
+The final boss of the area is the Dualhead Hydra. Defeating it will grant you both the Crystal of Fire as well as the Sun Coin needed to progress through the tower some more. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241425.png">
+
+<big><pre>
+[Praise the Sun (5)](https://retroachievements.org/achievement/9054)
+_Obtain the Sun Coin._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241482.png">
+
+<big><pre>
+[Speak No Evil (10)](https://retroachievements.org/achievement/449392)
+_Traverse the Lava Dome and defeat the Hydra without using any magic besides Reuben's Life spell. May not load a save file during attempt._
+</pre></big>
+
+Like the other large dungeons there is also an achievement for opening all the chests in the area.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/508103.png">
+
+<big><pre>
+[Hot Take (10)](https://retroachievements.org/achievement/449396)
+_Open all optional treasure chests in the Lava Dome._
+</pre></big>
 
 # Collectable Achievements
 
