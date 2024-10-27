@@ -147,6 +147,112 @@ Available Spells:
 
 Missable Achievements: [Never Saw It Coming (10)](https://retroachievements.org/achievement/449391), [The Bright Side (10)](https://retroachievements.org/achievement/449365)
 
+### Libra Temple
+Here you'll meet your next ally, Phoebe. She comes equipped with the Cat Claw and a larger variety of magic then your previous allies. There is a strange symbol on the floor but you can't currently do anything with it. This would be a good time to clear out the surrounding Battlefields and net yourself the Magic Ring. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241485.png">
+
+<big><pre>
+[She Predates 'Friends' by Two Years (4)](https://retroachievements.org/achievement/7547)
+_Be joined by Phoebe._
+</pre></big>
+
+### Aquaria
+The town here is completely frozen over since the disappearance of the Crystal of Water. Here you will be directed to the next dungeon of the game in order to find a crest. You can buy the Steel Helm while you are here.
+
+### Wintery Cave
+While progressing through the cave you will fall to the bottom floor and Phoebe will give you the Cat Claw. Claws can be used to climb the textured walls you see throughout dungeons going forward. Upon reaching the end of the dungeon you will find and fight the Squidite and receive the Libra Crest you came here for. These crests can be used to teleport by stepping on a tile with the same symbol. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241429.png">
+
+<big><pre>
+[Captain Nemo (5)](https://retroachievements.org/achievement/8512)
+_Defeat the Squidite._
+</pre></big>
+
+### Libra Temple/Life Temple
+Returning to the temple and stepping on the symbol here will now let you teleport to the Life Temple. Here you will some Wakewater to take back to Aquaria. 
+
+If you walk outside of the Life Temple you can get another achievement. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241452.png">
+
+<big><pre>
+[Hope You're Not Afraid of Heights! (1)](https://retroachievements.org/achievement/8514)
+_Stand outside the Life Temple._
+</pre></big>
+
+### Aquaria
+Here you will use the Wakewater on the tree in the center of town but it has little effect. 
+
+###Falls Basin
+This dungeon consists of a small pillar moving puzzle. It is also home to the Heal Spell and where you will receive the Jumbo Bomb upgrade upon clearing the dungeon. (**Missable: If you haven't gotten the Steel Shield from the Bone Dungeon you will no longer be able to after getting the Jumbo Bombs**)
+
+Beating the boss of Falls Basin will net you the following
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241418.png">
+
+<big><pre>
+[An Arctic Specialty (5)](https://retroachievements.org/achievement/8586)
+_Defeat the Snow Crab._
+</pre></big>
+
+Fun fact: This area crashes on earlier revisions of the game on certain hardware due to an issue with the music track. As a kid I had to beat this game by saving a resetting the console after every fight.
+
+### Ice Pyramid
+The Ice Pyramid serves as the home of the Crystal of Water. You can activate the switches within the statues by using your sword and stabbing them. You'll also note that the enemies in this dungeon are invisible. This is fixed by grabbing the Magic Mirror from a chest. If you are going for all the achievements you'll want to avoid grabbing the Magic Mirror until you've beaten the boss of the dungeon. Make sure you grab the two equipment upgrades on the way to make your time here easier. 
+
+Beating the boss here will grant you the Crystal of Water and the River Coin to continue progressing through the Focus Tower. If you beat the boss without having grabbed the Magic Mirror you will be granted another achievement. **(Missable: Beating the boss here will lock you out of Falls Basin and obtaining the Heal Spell. Make a backup here if you are trying to avoid a full 2nd playthough)**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241488.png">
+
+<big><pre>
+[Let It Flow (5)](https://retroachievements.org/achievement/8601)
+_Obtain the River Coin._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241493.png">
+
+<big><pre>
+[Never Saw It Coming (10)](https://retroachievements.org/achievement/449391)
+_Defeat the Ice Golem without the Magic Mirror._
+</pre></big>
+
+You are now free to collect all the treasures as you are leaving the dungeon as there are no spells obtainable here. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/241467.png">
+
+<big><pre>
+[Narcissus (3)](https://retroachievements.org/achievement/8591)
+_Obtain the Magic Mirror._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/508102.png">
+
+<big><pre>
+[Fridge Raider (10)](https://retroachievements.org/achievement/449395)
+_Open all optional treasure chests in the Ice Pyramid._
+</pre></big>
+
+###Aquaria
+There world is now no longer covered in ice and snow. Returning to Aquaria you will meet with Spencer and be given the Venus Key.
+
+###Focus Tower
+The River Coin you received in the Ice Pyramind will allow you to continue through the tower and into the next region of the game. You can also get both the Venus Shield and the Blizzard Spell during the visit. 
+
+## Part 3 - The Crystal of Fire
+Available Equipment:
+* Battle Axe - Bought in Fireburg
+* Charm Claw - Found in a chest in the Mine
+* Mega Grenade - Found in a house in Fireburg
+* Moon Helm - Found in  chest in Lava Dome
+
+Available Spells:
+* Life - Found in a chest in Lava Dome
+* Aero - Found in a chest in Doom Castle B2
+* Thunder - Found in Battlefield south of the Mine
+* White - Found in a chest in the Volcano
+
 # Collectable Achievements
 
 These achievements are all related to having each version of a specific type of equipment
