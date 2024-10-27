@@ -43,15 +43,26 @@ This set, developed by Blazekickn and dude1286, is quite comprehensive, covering
 * All that being said, none of these are a complete deal-breaker, so feel free to play whichever version you prefer.
 
 ## Glitches
-Pokemon Red and Blue are [absolutely riddled with glitches.](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Pok%C3%A9mon_Red,_Green,_Blue,_and_Yellow) Several of these can be used to the player's advantage, such as the [item duplication glitch](https://bulbapedia.bulbagarden.net/wiki/Item_duplication_glitch) which can let you obtain basically infinite money. Feel free to use these glitches if you'd like (it's [not against the RetroAchievements rules](https://docs.retroachievements.org/guidelines/users/global-leaderboard-and-achievement-hunting-rules.html#_3-making-use-of-in-game-glitches-in-game-exploits-and-cheesy-tactics-are-allowed)), but I'll be writing this guide assuming that you won't be using any glitches. Not intentionally, at least.
+* Pokemon Red and Blue are [absolutely riddled with glitches.](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Pok%C3%A9mon_Red,_Green,_Blue,_and_Yellow) Several of these can be used to the player's advantage, such as the [item duplication glitch](https://bulbapedia.bulbagarden.net/wiki/Item_duplication_glitch) which can let you obtain basically infinite money. Feel free to use these glitches if you'd like (it's [not against the RetroAchievements rules](https://docs.retroachievements.org/guidelines/users/global-leaderboard-and-achievement-hunting-rules.html#_3-making-use-of-in-game-glitches-in-game-exploits-and-cheesy-tactics-are-allowed)), but I'll be writing this guide assuming that you won't be using any glitches. Not intentionally, at least. I also can't guarantee that achievements will work properly if you use glitches, so use them at your own risk.
+* Be careful catching any Pokemon you're not "supposed" to have (i.e. other starters, other eeveelutions)! See the Gotta Catch 'em All guide in Section 4.3 for more details.
+
+## Achievement Set Tips
+* You're going to want to spread out your XP a little bit to stay under the level cap for the gym leader achievements. You'll need to keep up with obtaining and evolving Pokemon anyway for the Oak's Aide achievements, so try and level up different Pokemon as you go!
+* Once you jump down from Route 4 into Cerulean City, you won't be able to go back to Pewter or Viridian City until a little later in the game. Make sure you have everything you need for Misty's achievement beforehand.
+* In the comments of the Gym Leader challenge achievements, people seem to report having trouble unlocking them fairly often. To figure out why, I looked into the achievement code myself, and found (to the best of my knowledge) the three conditions that will prevent you from earning the achievements:
+  * If Shift Mode is on, it will prevent you from earning the achievement. You can turn Shift Mode into Set Mode in the in-game Options menu.
+  * While the gym music is playing (i.e. before the battle), if any Pokemon is above the level cap, if will prevent you from earning the achievement. Even if you don't use them in the battle, it will prevent you from earning it. However, if a Pokemon levels up beyond the cap during the battle, it won't prevent you from earning the achievement, despite what the forum post says.
+  * During the fight, if you open the item menu and press A FOR ANY REASON (even to hit cancel), it will prevent you from earning the achievement.
+* Following these three restrictions, I was able to get the Brock achievement to unlock consistently on all the Retroarch cores I tested (Gambatte, SameBoy, Gearboy, and mGBA). I would recommend playing on the latest version of Retroarch (1.19.1 at time of writing) and using a fully-updated core (mGBA is what I use, typically).
 
 ## Useful Resources
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Main_Page) is the most thorough source of Pokemon information out there. You can use it for Pokemon locations, learnsets, item locations, and more. Note that by default pages display information and movesets for the latest generation, which probably won't be accurate for Generation 1. Usually there will be a button to view different generations.
 * [The Serebii Generation 1 Pokedex](https://www.serebii.net/pokedex/) has thorough information on all Pokemon specific to Generation 1, and without extra information on things like the anime. If you want a more streamlined experience than Bulbapedia, this is likely your best bet.
 * [The Generation 1 Type Chart](https://bulbapedia.bulbagarden.net/wiki/Type/Type_chart#Generation_I) is worth keeping handy. There are several notable differences from later generations.
 * GitHub user Fabio Attard has created a [checklist](https://github.com/fattard/MissingEventFlagsCheckerPlugin/wiki/Gen1-%E2%80%90-Red-and-Blue) of all event flags in the game that is an absolute godsend for keeping track of items and trainers for this run. If you feel like it would be helpful, feel free to print it out or paste it into a document and check off as you go.
+* [Smogon](https://www.smogon.com/oi/rby_items) has a guide for all hidden items with pictures included. Very handy!
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Appendix:Red_and_Blue_walkthrough) and [StrategyWiki](https://strategywiki.org/wiki/Pok%C3%A9mon_Red_and_Blue) both have an excellent beat-by-beat walkthrough if you'd like to follow them. Watch out for missable achievements, though!
-* [Smogon](https://www.smogon.com/oi/rby_items) has a guide for all missable items with pictures included. Very handy!
+
 
 
 # 4) Walkthrough
@@ -60,7 +71,7 @@ Pokemon Red and Blue are [absolutely riddled with glitches.](https://bulbapedia.
 
 In this section, we'll be going over the story of the game and grabbing missable achievements along the way. I'll also try and point out locations to grab miscellaneous achievements, although not all of them will be listed in this section. 
 
-In terms of missable achievements, the most common ones are for defeating Gym Leaders on Set Mode without items within a certain level cap. Set Mode is activated in the Options menu. When activated, whenever you KO a trainer's Pokemon, the next Pokemon will come out immediately instead of asking you if you want to switch. For the level cap, the instructions in the forum post says the achievement won't trigger if you level up past the cap during the fight, but according to my testing that doesn't seem to be the case, at least for Brock. 
+In terms of missable achievements, the most common ones are for defeating Gym Leaders on Set Mode without items within a certain level cap. See the [Achievement Set Tips](#achievement-set-tips) for more specific details.
 
 N.B. I will be referring to the rival as Blue in this guide, as that's his canonical name. I may also refer to him as "your rival" interchangeably.
 
@@ -134,7 +145,7 @@ _Obtain 5 Poke Balls from Prof. Oak._
 
 In order to get Poke Balls from Oak, you'll have to defeat your rival on Route 22 west of Viridian City without buying Poke Balls and therefore without catching any additional Pokemon. Blue brings a level 9 Pidgey and a level 8 starter. Pidgey can be annoying to deal with, as it will use Sand-Attack and lower your accuracy, and you can't switch to a different Pokemon to restore your stats. If you're using Bulbasaur, Leech Seed can help give you an edge, as it will do passive damage even with lower accuracy. For Squirtle and Charmander, you can try and use STAB (same-type attack bonus) attacks like Bubble or Ember. For the starter, just use Tackle/Scratch (and Leech Seed with Bulbasaur) and hope for the best. I managed to get through at Level 10 with some luck, but you might need to go a bit higher. Just keep in mind that Brock has a Level 14 cap, and you also can't evolve your starter, as that would count as having captured another Pokemon.
 
-Once you defeat Blue, go ahead and return to Oak, who will give you a few Poke Balls and remind you what the point of the game actually is. After that, feel free to start catching Pokemon and filling up your team! Make sure you keep your starter at level 12 or 13 if you plan to use them during the Brock fight.
+Once you defeat Blue, go ahead and return to Oak, who will give you a few Poke Balls and remind you what the point of the game actually is. After that, feel free to start catching Pokemon and filling up your team! Make sure you keep your starter at level 12 or 13 if you plan to use them during the Brock fight. At this point, you may want to catch 2 extra NidoranMs and an extra Spearow for in game trades later on, but you can save that for later too if you'd like.
 
 (Thanks to MagicalChef1007, tinycyan, alcoatjez, lo9i, and others in the comments for their suggestions!)
 
@@ -192,9 +203,279 @@ _Earn the Boulder Badge in Pewter City._
 _Defeat Brock on Set Mode without using items in battle. (Level 14 Cap)_
 </pre></big>
 
+**MISSABLE**
+
 If you picked Squirtle or Bulbasaur, this battle is very easy. Brock has just two Pokemon: a level 12 Geodude, and a level 14 Onix. Both are 4x weak to Grass and Water. Bulbasaur learns Vine Whip at level 13, and Squirtle learns Bubble at level 8. If you picked Charmander, you might have a harder time. The best option is probably to evolve a Caterpie into a Butterfree and have it learn Confusion at Level 12. Geodude and Onix have pretty low Special, so any type of Special attack will take them out pretty easily.
 
-## Step 2: Elite 4 / Postgame | **Total points: 999**
+### Cascade Badge
+
+Make sure to buy the Magikarp in Mt. Moon Pokemon Center - it's considered to be a "gift" Pokemon
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120714.png">
+
+<big><pre>
+[Shoot for the Moon (5)](https://retroachievements.org/achievement/108025)
+_Find every Item and defeat every Trainer in Mt. Moon._
+</pre></big>
+
+- [ ] FIELD ITEM – Mt. Moon 1F – TM12 (Water Gun)
+
+- [ ] FIELD ITEM – Mt. Moon 1F – Potion
+
+- [ ] TRAINER BATTLE – Mt. Moon 1F – Bug Catcher (Kent)
+
+- [ ] TRAINER BATTLE – Mt. Moon 1F – Lass (Iris)
+
+- [ ] TRAINER BATTLE – Mt. Moon 1F – Super Nerd (Jovan)
+
+- [ ] FIELD ITEM – Mt. Moon 1F – Potion
+
+- [ ] TRAINER BATTLE – Mt. Moon 1F – Bug Catcher (Robby)
+
+- [ ] FIELD ITEM – Mt. Moon 1F – Rare Candy
+
+- [ ] FIELD ITEM – Mt. Moon 1F – Escape Rope
+
+- [ ] TRAINER BATTLE – Mt. Moon 1F – Lass (Miriam)
+
+- [ ] TRAINER BATTLE – Mt. Moon 1F – Youngster (Josh)
+
+- [ ] TRAINER BATTLE – Mt. Moon 1F – Hiker (Marcos)
+
+- [ ] FIELD ITEM – Mt. Moon 1F – Moon Stone
+
+- [ ] FIELD ITEM – Mt. Moon B2F – HP Up
+
+- [ ] TRAINER BATTLE – Mt. Moon B2F – Team Rocket Grunt
+
+- [ ] TRAINER BATTLE – Mt. Moon B2F – Team Rocket Grunt
+
+- [ ] FIELD ITEM – Mt. Moon B2F – TM01 (Mega Punch)
+
+- [ ] HIDDEN ITEM – Mt. Moon B2F – Ether
+
+![](https://www.smogon.com/oi/rby_item_4.png)
+
+- [ ] TRAINER BATTLE – Mt. Moon B2F – Team Rocket Grunt
+
+- [ ] TRAINER BATTLE – Mt. Moon B2F – Team Rocket Grunt
+
+- [ ] HIDDEN ITEM – Mt. Moon B2F – Moon Stone
+
+![](https://www.smogon.com/oi/rby_item_5.png)
+
+- [ ] TRAINER BATTLE – Mt. Moon B2F – Super Nerd (Miguel)
+
+
+Make sure you keep the Moon Stones you get in here. There are five in the game, and you'll need to use them on four different Pokemon to complete the Pokedex (Those being Nidorino, Nidorina, Jigglypuff, and Clefairy).
+
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120712.png">
+
+<big><pre>
+[Only Take One (5)](https://retroachievements.org/achievement/4414)
+_Choose a Fossil at the end of Mt. Moon._
+</pre></big>
+
+You can take whichever you want. You won't be able to revive them until much later in the story, so it probably doesn't matter too much, but I think Omastar is better, strictly speaking.
+
+Again, once you jump down into Cerulean City, you won't be able to return to Pewter or Viridian City (unless you death-warp to the last Pokemon Center you used), so make sure you're ready to take Misty down!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120711.png">
+
+<big><pre>
+[Defeat Misty (5)](https://retroachievements.org/achievement/4402)
+_Earn the Cascade Badge in Cerulean City._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120710.png">
+
+<big><pre>
+[Pool's Closed (5)](https://retroachievements.org/achievement/108059)
+_Defeat Misty on Set Mode without using items in battle. (Level 21 Cap)_
+</pre></big>
+
+**MISSABLE**
+
+Misty has a level 18 Staryu and a Level 21 Starmie. Starmie is probably the biggest threat we've faced so far, as it has quite high stats, especially Special and Speed. If you have an Ivysaur, Misty probably won't give you too much trouble. If not, here are some suggestions:
+
+* A Pikachu from Viridian Forest, (assuming you caught one) would probably be your best bet. As supersharpy64 and Vespidcrown note in the comments, you can try and land a Thunder Wave to paralyze Starmie to prevent it from outspeeding all of your Pokemon, allowing them to get the KO if Pikachu goes down.
+* You could also use one of the Moon Stones you picked up in Mt. Moon to get an early Nidoking evolution. 
+* Magikarp evolves at level 20, and Gyarados' massive 125 Attack stat will take down Starmie without too much trouble.
+* If all else fails, you can grab a Spearow and/or Rattata from Route 4 and evolve them at level 20. Raticate's Hyper Fang will put in work.
+* If you're playing Red version, you could even try and cheese with Ekans' wrap (assuming Starmie is paralyzed, so you outspeed it), which will slowly but surely get you the win. 
+* Another cheesy strategy would be to use Pidgeotto's (or Sandshrew's) Sand-attack to lower Starmie's accuracy, as Slackot suggests in the comments.
+
+### Thunder Badge
+
+After defeating Misty, head north to Route 24, defeating Blue and the trainers on the Nugget Bridge. On Route 24, you may want to catch an extra Abra if you can for an in-game trade later. Once you rescue Bill, return to Cerulean City and head south on Route 5 to get to Vermilion City. In the north gate of the Underground path, there's a girl offering a NidoranF for a NidoranM. Not the most exciting deal, but it's required for an achievement, so go ahead and do it if you have an extra NidoranM. 
+
+Once you get to Vermilion City, there's another trade available - Farfetch'd for Spearow. Go ahead and do it if you have a Spearow you're willing to part with. Farfetch'd is not very strong, but makes a decent HM friend, as it can use Cut and Fly. In any case, both the trade and Farfetch'd are required for achievements. If you want to catch an extra Spearow, the closest place is Route 4, west of Cerulean.
+
+You'll also want to grab the Old Rod and the Bike Voucher while you're here.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120682.png">
+
+<big><pre>
+[I Like To Ride It (5)](https://retroachievements.org/achievement/108049)
+_Obtain the Bicycle from the Bike Shop in Cerulean City._
+</pre></big>
+
+Once you get the Bike Voucher by listening to the old man in the Pokemon Fan Club north of the Vermilion Gym, you can head back to Cerulean City and obtain the Bike. There's no pressing need, though, so you can do it later if you'd like.
+
+Once you're ready, head to the S.S. Anne. Note that once you get the HM01 Cut from the Captain and then leave the ship, it will sail off, never to return. This makes a few achievements missable, so make sure you don't pick up Cut until you're ready! Before you pick up Cut, you can enter and exit the ship as many times as you'd like, though.
+
+Also keep in mind that Lt. Surge's level cap is only 24, so make sure you're spreading experience out (or be ready to leave some Pokemon in the PC).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120709.png">
+
+<big><pre>
+[Sleeping Giant (2)](https://retroachievements.org/achievement/108138)
+_Be told about a legendary Pokemon that sleeps a lot._
+</pre></big>
+
+**MISSABLE**
+
+The man who tells you about Snorlax is located on the second floor, in the leftmost cabin.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120707.png">
+
+<big><pre>
+[My Heart Will Go On (10)](https://retroachievements.org/achievement/108029)
+_Collect all optional Items and defeat all optional Trainers on the S.S. Anne._
+</pre></big>
+
+**MISSABLE**
+
+- [ ] TRAINER BATTLE – S.S. Anne B1F – [Missable] Fisherman (Barny)
+
+- [ ] TRAINER BATTLE – S.S. Anne B1F – [Missable] Sailor (Phillip)
+
+- [ ] HIDDEN ITEM – S.S. Anne B1F – [Missable] Hyper Potion
+
+![](https://www.smogon.com/oi/rby_item_14.png)
+
+- [ ] TRAINER BATTLE – S.S. Anne B1F – [Missable] Sailor (Huey)
+
+- [ ] FIELD ITEM – S.S. Anne B1F – [Missable] TM44 (Rest)
+
+- [ ] TRAINER BATTLE – S.S. Anne B1F – [Missable] Sailor (Dylan)
+
+- [ ] FIELD ITEM – S.S. Anne B1F – [Missable] Ether
+
+- [ ] TRAINER BATTLE – S.S. Anne B1F – [Missable] Sailor (Duncan)
+
+- [ ] TRAINER BATTLE – S.S. Anne B1F – [Missable] Sailor (Leonard)
+
+- [ ] FIELD ITEM – S.S. Anne B1F – [Missable] Max Potion
+
+- [ ] TRAINER BATTLE – S.S. Anne 1F – [Missable] Gentleman (Thomas)
+
+- [ ] TRAINER BATTLE – S.S. Anne 1F – [Missable] Gentleman (Arthur)
+
+- [ ] TRAINER BATTLE – S.S. Anne 1F – [Missable] Lass (Ann)
+
+- [ ] TRAINER BATTLE – S.S. Anne 1F – [Missable] Youngster (Tyler)
+
+- [ ] FIELD ITEM – S.S. Anne 1F – [Missable] TM08 (Body Slam)
+
+- [ ] HIDDEN ITEM – S.S. Anne Kitchen – [Missable] Great Ball
+
+![](https://www.smogon.com/oi/rby_item_15.png)
+
+- [ ] TRAINER BATTLE – S.S. Anne Deck – [Missable] Sailor (Trevor)
+
+- [ ] TRAINER BATTLE – S.S. Anne Deck – [Missable] Sailor (Edmond)
+
+- [ ] TRAINER BATTLE – S.S. Anne 2F – [Missable] Fisherman (Dale)
+
+- [ ] TRAINER BATTLE – S.S. Anne 2F – [Missable] Gentleman (Brooks)
+
+- [ ] FIELD ITEM – S.S. Anne 2F – [Missable] Max Ether
+
+- [ ] TRAINER BATTLE – S.S. Anne 2F – [Missable] Gentleman (Lamar)
+
+- [ ] TRAINER BATTLE – S.S. Anne 2F – [Missable] Lass (Dawn)
+
+- [ ] FIELD ITEM – S.S. Anne 2F – [Missable] Rare Candy
+
+Make sure you get all of them before you get HM01 Cut!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120708.png">
+
+<big><pre>
+[A Boatload of Fun (5)](https://retroachievements.org/achievement/108030)
+_Rub the Captain's Back on the S.S. Anne and obtain HM01 Cut._
+</pre></big>
+
+
+
+Once you get Cut, make sure that you have picked up all the items and battled all the trainers you need to. The S.S. Anne will depart as soon as you exit.
+
+Be careful about teaching Cut - in this game, HMs cannot be overwritten **by any means**, so it's probably best to designate 1 Pokemon as an HM friend (like Farfetch'd, or later on Krabby) so you don't have to put Cut on your stronger Pokemon.
+
+Cut opens up a lot for us, but since we're in Vermilion, let's go ahead and challenge Lt. Surge's gym first.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120704.png">
+
+<big><pre>
+[Defeat Lt. Surge (5)](https://retroachievements.org/achievement/4403)
+_Earn the Thunder Badge in Vermillion City._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120702.png">
+
+<big><pre>
+[One Man Army (5)](https://retroachievements.org/achievement/108060)
+_Defeat Lt. Surge on Set Mode without using items in battle. (Level 24 Cap)_
+</pre></big>
+
+**MISSABLE**
+
+Lt. Surge has a level 21 Voltorb, level 18 Pikachu, and level 24 Raichu. Raichu in particular is a threat with it's Thunderbolt and high Special. Here are a few strategies to get by.
+
+* As blood and Dragonskhan mention in the comments, Ground types will completely wall Raichu. If you need one, you can head east of Vermilion to Diglett's Cave to grab a Diglett. You can also find level ~30 Dugtrio, but they are above the level cap. Watch out for Screech from Voltorb and Quick Attack from Pikachu, though. If you have 2 Ground Pokemon, you should be in the clear.
+* Ivysaur (and other Grass types) resists Electric moves (Bulbasaur fans stay winning), allowing you to whittle down the first two Pokemon.
+
+
+### Rainbow Badge
+
+After defeating Surge, head east to Route 11.  
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120836.png">
+
+<big><pre>
+[Lawn Mower (2)](https://retroachievements.org/achievement/108035)
+_Cut the grass._
+</pre></big>
+
+Wherever there's tall grass, you can use Cut to clear a patch of it, allowing you to (very tediously) walk risk-free through a route. Probably not all that useful, to be honest. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120705.png">
+
+<big><pre>
+[Metal Detector (5)](https://retroachievements.org/achievement/108027)
+_Obtain the Itemfinder from the Aide on Route 11._
+</pre></big>
+
+The Aide is found on the second floor of the gate on the east side of route 11. If you have caught 30 types of Pokemon, he'll give you the Itemfinder. Next to him is a guy who will trade Nidorina for Nidorino. Again, it's required.
+
+You can't head East any more because Snorlax is blocking the way, so head through Diglett's Cave back to Route 2. South of the exit onto Route 2 is a house where a kid will offer his Mr. Mime for an Abra. This is the only way to get Mr. Mime, so trade an Abra if you have an extra one.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120706.png">
+
+<big><pre>
+[Flashing Lights Warning (5)](https://retroachievements.org/achievement/108028)
+_Obtain HM05 Flash from the Aide on Route 2._
+</pre></big>
+
+Further south, there's another gate where an Aide will give you HM05 Flash if you've caught at least 10 types of Pokemon. Again, HMs can't be overwritten in this game, so be careful about who you teach it to.
+
+After getting Flash, head back up towards Cerulean City. You can use Cut to get the Old Amber from the Pewter Museum on the way.
+
+## Step 2: Elite 4/Postgame| **Total points: 999**
 
 Empty Dummy Step, remove if unnecessary.
 
@@ -205,4 +486,295 @@ Empty Dummy Step, remove if unnecessary.
 
 ## Step 3: Catch 'em All/Miscellaneous | **Total points: 999**
 
-Empty Dummy Step, remove if unnecessary.
+### Adventure Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120913.png">
+
+<big><pre>
+[Disk Collector I (25)](https://retroachievements.org/achievement/108365)
+_Find all 50 not missable TMs and HMs on the overworld._
+</pre></big>
+
+[List of all TMs and HMs in Red and Blue](https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_in_Generation_I)
+
+This achievement includes all TMs and HMs on this list except for the two on the S.S. Anne (TM08 Body Slam and TM44 Rest), and the three bought from the Rocket Game Corner (TM15 Hyper Beam, TM23 Dragon Rage, and TM50 Substitute). Many of the comments have suggestions of easy-to-miss TMs, so check them out if you can't figure out which one you're missing!
+
+
+
+
+
+
+### Catch 'em All Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120898.png">
+
+<big><pre>
+[cOmPlEtElY dIfFeReNt GaMeS (5)](https://retroachievements.org/achievement/108141)
+_Catch all of your version's exclusive Pokemon._
+</pre></big>
+
+Here are the version exclusives for each game:
+
+| Red        | Blue        |
+|:-----------|:------------|
+| Ekans      | Sandshrew   |
+| Arbok      | Sandslash   |
+| Oddish     | Vulpix      |
+| Gloom      | Ninetales   |
+| Vileplume  | Meowth      |
+| Mankey     | Persian     |
+| Primeape   | Bellsprout  |
+| Growlithe  | Weepinbell  |
+| Arcanine   | Victreebell |
+| Scyther    | Magmar      |
+| Electabuzz | Pinsir      |
+
+
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120890.png">
+
+<big><pre>
+[Gotta Catch 'em All (50)](https://retroachievements.org/achievement/4425)
+_Catch all 124 Pokemon possible in either game without outside trading._
+</pre></big>
+
+You'll need to catch all the Pokemon possible on a single cartridge (without glitches). To be very specific, you'll need to catch all the Pokemon **EXCEPT:**
+
+* The two starters you didn't pick, and their evolutions
+  * e.g. if you picked Bulbasaur, you wouldn't need to get Squirtle, Wartortle, Blastoise, Charmander, Charmeleon, or Charizard.
+* The Mt. Moon Fossil Pokemon you didn't pick, and its evolution
+  * e.g. if you picked the Helix fossil, you wouldn't need to get Kabuto or Kabutops.
+* Two evolutions of Eevee (as you can get only one)
+  * e.g. if you evolve Eevee into Jolteon, you wouldn't need to get Flareon or Jolteon
+* The Pokemon from the Fighting Dojo that you didn't pick
+  * e.g. if you picked Hitmonlee, you wouldn't need to get Hitmonchan
+* Pokemon evolutions obtained through trading
+  * i.e. Gengar, Alakazam, Machamp, and Golem
+* The version exclusives of the game you're not playing
+  * e.g. if you are playing Blue Version, you wouldn't need to get Ekans, Arbok, Oddish, Gloom, Vileplume, Mankey, Primeape, Growlithe, Arcanine, Scyther, or Electabuzz
+* Mew
+
+If you're counting, that's 27 Pokemon you don't have to get, giving us our final total of 124. Some people have reported difficulty in getting this to pop, so I took a look at the achievement logic to see the specific requirements. I'm not a developer, but from what I understand, if you catch any Pokemon you're not "supposed" to have (except for Mew), it will prevent you from getting the achievement **no matter how they were acquired**. For instance, if you have two different starters, two Eeveelutions, or any of the version exclusives from the opposite version, the achievement will permanently be unobtainable unless you start a new save file. This is true even if you encounter them via a glitch instead of trading for them - all the achievement cares about is the "caught" status in the Pokedex.
+
+The one exception seems to be Mew - the achievement only scans the first 150 Pokedex entries, presumably to give players a chance to catch Mew if they want to. A few players have reported being able to get the achievement with Mew. Do so at your own risk, however. If you want to be safe, you could wait until after you get this achievement.
+
+### Game Corner Achievements
+
+To get all of the Game Corner achievements, you'll need 32,170 coins in Blue, and 36679 coins in Red. If you bought all those coins outright, it would cost you 644,000 Pokedollars in Blue, and 734,000 Pokedollars in Red. Thankfully, by playing the slots (and with some savvy saving), we can cut that cost down considerably.
+
+First of all, you're going to want to pick up all the free coins on the floor and from the patrons:
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120681.png">
+
+<big><pre>
+[Pleading Face (5)](https://retroachievements.org/achievement/108037)
+_Find all the free coins in the Celadon City Game Corner._
+</pre></big> 
+
+From Bulbapedia:
+
+![](https://archives.bulbagarden.net/media/upload/7/75/Game_corner_coins_gen1.png)
+
+
+- [ ] HIDDEN ITEM – Celadon City Game Corner – 10 coins
+
+- [ ] ITEM GIFT – Celadon City Game Corner – 20 coins from gentleman
+
+- [ ] ITEM GIFT – Celadon City Game Corner – 20 coins from scientist
+
+- [ ] HIDDEN ITEM – Celadon City Game Corner – 100 coins
+
+- [ ] HIDDEN ITEM – Celadon City Game Corner – 20 coins
+
+- [ ] HIDDEN ITEM – Celadon City Game Corner – 10 coins
+
+- [ ] HIDDEN ITEM – Celadon City Game Corner – 20 coins
+
+- [ ] HIDDEN ITEM – Celadon City Game Corner – 10 coins
+
+- [ ] HIDDEN ITEM – Celadon City Game Corner – 10 coins
+
+- [ ] HIDDEN ITEM – Celadon City Game Corner – 10 coins
+
+- [ ] ITEM GIFT – Celadon City Game Corner – 10 coins from fisherman
+
+- [ ] HIDDEN ITEM – Celadon City Game Corner – 20 coins
+
+- [ ] HIDDEN ITEM – Celadon City Game Corner – 10 coins
+
+- [ ] HIDDEN ITEM – Celadon City Game Corner – 10 coins
+
+
+After you pick up the free coins, save and start playing the slots. [This video explains the full mechanics](https://www.youtube.com/watch?v=u4fjbJnz7O4), but the gist of it is that the best strategy is to head to the bottom right machine and use speedup and turbo-A to play the machine as quickly as possible. If you're unlucky, you'll run out of coins, but otherwise you should see your stash slowly start to creep up.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120670.png">
+
+<big><pre>
+[Second Place Isn't Bad (5)](https://retroachievements.org/achievement/108179)
+_Win a Bar at the Celadon City Game Corner._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120667.png">
+
+<big><pre>
+[7 Grand (5)](https://retroachievements.org/achievement/108180)
+_Win a Jackpot at the Celadon City Game Corner._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120662.png">
+
+<big><pre>
+[Gambling Addict (10)](https://retroachievements.org/achievement/108181)
+_Win 3000 Credits from Slots without leaving the Game Corner._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120660.png">
+
+<big><pre>
+[So, rich... (5)](https://retroachievements.org/achievement/108182)
+_Have 9999 Coins at once._
+</pre></big>
+
+You'll likely get a Bar and a Jackpot on your way to earning 3000 coins. If not, just keep playing. Once you get 3000, you can either continue to play, or if you have the funds, you can switch to buying coins outright. Once you hit 9999, save and get ready to start buying TMs.
+
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120914.png">
+
+<big><pre>
+[Disk Collector II (10)](https://retroachievements.org/achievement/108366)
+_Buy 1 of every TM you can buy from the Department Store and the Game Corner in one emulator session without resetting._
+</pre></big>
+
+To do this, you'll need 16500 coins, and 20000 Pokedollars. If you're buying the coins outright, you'll need 330,000 additional Pokedollars. 
+
+If you're following from above, you should have enough coins to buy TM15 Hyper Beam and TM23 Dragon Rage, leaving you with 1100 coins. Gamble or buy your way back up to 7700, and buy TM50 Substitute. Then, buy all the TMs at the Celadon Department Store. **Once the achievement pops,** go ahead and reset your game to the earlier save, when you had 9999 coins, and get ready to buy the Pokemon.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120896.png">
+
+<big><pre>
+[This Is Illegal, You Know (10)](https://retroachievements.org/achievement/108183)
+_Buy all of the Game Corner Pokemon in one emulator session without resetting._
+</pre></big>
+
+
+If you're playing Pokemon Blue:
+
+* You should initially have enough to buy Porygon and Pinsir from the middle window, leaving you with 999 coins.
+* Gamble or buy back up to 6670 and buy Abra, Clefairy, and Nidorino from the left window and Dratini from the right window. Congratulations! You're done with the Game Corner!
+
+If you're playing Pokemon Red
+
+* You should have enough to intially buy Dratini and Scyther from the middle window, leaving you with 1700 coins. 
+* Gamble or buy up to around 3000 coins, then buy Abra, Clefairy, and Nidorina from the left window, leaving you with about 1000 coins
+* Finally, gamble or buy all the way back up to 9999 coins, at which point you can buy Porygon. Congratulations! You're done with the Game Corner!
+
+Note that you do need Porygon for the Pokedex, so don't reset afterwards to get your money back.
+
+
+### Battle Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120867.png">
+
+<big><pre>
+[Gone Critical! (5)](https://retroachievements.org/achievement/108033)
+_Land a Critical Hit 5 turns in a row in a single battle._
+</pre></big>
+
+As stated in the Intro, critical hits in this game depend on a Pokemon's Speed. [Here's](https://bulbapedia.bulbagarden.net/wiki/Critical_hit#Probability) the nitty-gritty, but the short of it is that if a Pokemon using a move with a heightened critical chance (i.e. Slash, Razor Leaf, Karate Chop, or Crabhammer) that has 64 Speed or higher will always crit. Well, *almost* always (thanks, Gen 1). 64 Speed really isn't all that much, so you have a pretty decent chance of accidentally getting this if you use Slash a bunch of times back-to-back.
+
+Hilariously, using the move Focus Energy or the Dire Hit item will actually lower your chance to crit, due to a bug.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120868.png">
+
+<big><pre>
+[Target Acquired (5)](https://retroachievements.org/achievement/108034)
+_Land 5 One-Hit KO moves in a row in a single battle._
+</pre></big>
+
+To get this, you'll have to land one of the OHKO moves (Fissure, Guillotine, or Horn Drill)
+
+As Trufa (and others) mention in the comments, the secret is to use the X Accuracy item, which will bypass accuracy checks for every move, making them always hit. Add in an X Speed or two, and you should be able to take down a member of the Elite 4 easily. If you don't have a Pokemon with an OHKO move, you can catch Rhydon in Cerulean Cave, as Mekevin255 suggests, or buy TM07 (Horn Drill) from the Department store and teach it to a compatible Pokemon.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120869.png">
+
+<big><pre>
+[Stalemate (2)](https://retroachievements.org/achievement/108042)
+_Survive 20 turns in a battle without switching out or having either Pokemon be harmed. (Must be at Max HP, status is fine)_
+</pre></big>
+
+The easiest way to do this is (as the icon suggests) to go to Viridian Forest and catch a Metapod/Kakuna that knows Harden, put it in front of your party, and fight another Metapod/Kakuna that only knows Harden. You could do it with a Splash Magikarp as well.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/207843.png">
+
+<big><pre>
+[Surprise Mechanics (3)](https://retroachievements.org/achievement/108172)
+_Use Metronome to go out with a bang._
+</pre></big>
+
+Clefairy (but not Clefable!) learns Metronome at level 31. Otherwise you'll have to use TM31 to teach it to a compatible Pokemon.
+
+To get this achievement, you'll have to use Metronome (a move that selects a random move) until it hits Selfdestruct or Explosion. Unfortunately, this is just up to random chance. You'll probably want to find a patch of grass relatively close to a Pokemon Center, and just keep trying until you get it.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120862.png">
+
+<big><pre>
+[I Found You, Faker! (2)](https://retroachievements.org/achievement/108173)
+_As Ditto, use Transform on an Enemy Ditto._
+</pre></big>
+
+You'll have to catch a Ditto, and then use Transform on an enemy Ditto. Ditto can be found on Routes 13, 14, and 15 east of Fuchsia City, Route 23 leading to the Pokemon League, and in Cerulean Cave.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120860.png">
+
+<big><pre>
+[I Was Frozen Today (5)](https://retroachievements.org/achievement/108364)
+_Be cured of being Frozen in battle without using an item in that battle._
+</pre></big>
+
+In Generation 1, the Freeze status lasts until cured by an item, or until the Frozen Pokemon is hit with a Fire-type move. For this achievement, you'll have to get a frozen Pokemon. There are a few ways to do this:
+
+* As Earthsouls and WKGames suggest, you can get frozen by an enemy's attack. Wild Articuno has Ice Beam, and Lorelei's Jynx and Lapras have Ice Punch and Blizzard, respectively. Each of these attacks have a 10% chance to freeze. Note that Aurora Beam, used by some of Lorelei's other Pokemon, cannot freeze the target. To get Lorelei to use Ice Beam, send in a sturdy Pokemon weak to Ice, as poisongirlss suggests.
+* As Vermilion suggests, you can freeze a wild Pokemon and then catch it. 
+
+Once you have your frozen Pokemon, you'll have to find a wild fire-type Pokemon. As the commenters note, the easiest place is in the Cinnabar Island Mansion, where you can find wild Ponyta who know Ember. Wait for them to hit you with Ember (wild Pokemon choose moves randomly), and the achievement should be yours!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120859.png">
+
+<big><pre>
+[Wario Would Be Proud (5)](https://retroachievements.org/achievement/108600)
+_Generate over $2000 in a single fight using Pay Day._
+</pre></big>
+
+**MISSABLE (in Red)**
+
+Whenever Pay Day is used, it scatters coins equivalent to twice the user's level. Therefore, in order to get more than 2000 Pokedollars in a single battle, you'll have to have a Level 50+ Pokemon use all 20 PP. If you want, you can decrease the level requirement by using Ethers or PP Ups to increase PP.
+
+In both versions, the easiest way to get this achievement is probably to use the Pay Day TM (TM16) to teach the move to a level 50+ Pokemon (many Pokemon found in Cerulean Cave can learn it) and go into an Elite 4 battle to use all 20 PP. As WKGames suggests, Lorelei's Dewgong may be a good choice, as it can use Rest to recover.
+
+If you already tossed or overwrote the TM, you'll have to train up a Meowth if you're playing Blue, possibly using Ethers as described above if you don't want to go all the way to 50.
+
+The last option is to fight a Trainer with Meowth or Persian. Even if your opponent uses Pay Day, you'll still get the money at the end of the battle. What's more, enemies in this game don't actually have PP, so they can keep using Pay Day infinitely. So, if you pack a bunch of healing items and let them hit you with Pay Day over and over again, you should eventually get this achievement.
+
+Seven trainers have a Meowth:
+
+* A Female Jr. Trainer on Route 9 East of Cerulean City
+* Two Female Jr. Trainers in Rock Tunnel
+* A Lass on Route 8 east of Saffron City (she has 3 Meowths)
+* Another Lass on Route 8, right next to the previous one
+* A Female Jr. Trainer on the west side of Route 13
+* A Beauty on the west side of Route 13
+* A Female Jr. Trainer on the east side of Route 13
+
+Two Trainers have a Persian:
+
+* A Female Cooltrainer on the first floor of Victory Road
+* A Tamer on the second floor of Victory Road.
+
+I'm not 100% sure (and I can't seem to find it online), but I think each of these Meowths/Persians should have Pay Day. If you're playing Red and you're desperate, try facing one of them!
+
+
