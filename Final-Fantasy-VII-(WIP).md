@@ -578,7 +578,7 @@ _Watch an ad at the Shinra Headquarters_
 ![](https://media.retroachievements.org/Badge/527316.png) [Without Arousing Suspicion (3)](https://retroachievements.org/achievement/438813)   
 _Clear the 60th floor of the Shinra Headquarters without entering a single battle (don't leave floor)_
 
-| ![](https://media.retroachievements.org/Badge/526531.png) [Top Quizzer (3)](https://retroachievements.org/achievement/438814)   
+![](https://media.retroachievements.org/Badge/526531.png) [Top Quizzer (3)](https://retroachievements.org/achievement/438814)   
 _Correctly guess Mayor Domino's word on the first try without help, and obtain your reward (don't leave floor)_
 
 ![](https://media.retroachievements.org/Badge/526839.png) [Battle Tested Blade (3)](https://retroachievements.org/achievement/437962)   
