@@ -18,7 +18,7 @@
 
 This guide is under heavy construction at the moment. It will be written in a way that assumes that you've played the game before and are somewhat familiar with it.
 
-Each section of the 100% walkthrough will start with a "Missables Alert" using the following icons:
+Each section of the 100% walkthrough will start with a table using the following icons:
 | Icon | Description |
 | :--: | ----------- |
 | ![ff7itemicon](https://github.com/user-attachments/assets/dcced3f6-b5ab-41b5-85a7-4ed73d1f4962) | Item |
@@ -39,6 +39,11 @@ Each section of the 100% walkthrough will start with a "Missables Alert" using t
 | ![ff7materia4icon](https://github.com/user-attachments/assets/ceb11ad9-b556-469c-97e8-2dbc059551de) | Support Materia |
 | ![ff7materia5icon](https://github.com/user-attachments/assets/77c7833f-2df3-4fc6-96bc-2ec67a105c14) | Summon Materia |
 | ![ff7enemyskill](https://github.com/user-attachments/assets/feba0cf2-153f-4c7b-9687-5219e9351f84) | Enemy Skill |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) | Barret Affection |
+| ![ffvii-tifa](https://github.com/user-attachments/assets/cb3a43d7-02b8-4098-ad65-f9aab3363156) | Tifa Affection |
+| ![ffvii-turtle](https://github.com/user-attachments/assets/77f15b79-872d-4ba0-835a-84eff2f816df) | Turtle's Paradise Poster |
+| ![ff7-condor](https://github.com/user-attachments/assets/e2de3837-abdb-466c-b157-da549541cb76) | Fort Condor Battle |
+
 
 # 3) Walkthrough
 
@@ -48,8 +53,17 @@ Each section of the 100% walkthrough will start with a "Missables Alert" using t
 
 [**100% Playthrough Guide**](#100-playthrough-guide)
 - [**Reactor No. 1**](#reactor-no-1)
+- [**Sector 8**](#sector-8)
 - [**Sector 7**](#sector-7)
-- [**Sector 5**]
+- [**Sector 5 Train**](#sector-5-train)
+- [**Sector 4 Plate**](#sector-4-plate)
+- [**Reactor No. 5**](#reactor-no-5)
+- [**Sector 5**](#sector-5)
+- [**Wall Market**](#wall-market)
+- [**Sector 6 Sewers**](#sector-6-sewers)
+- [**Train Graveyard**](#train-graveyard)
+- [**Sector 6 - Second Visit**](#sector-6---second-visit)
+- [**Shinra Headquarters**](#shinra-headquarters)
 
 [**Materia and Item Checklists**](#materia-and-item-checklists)
 
@@ -352,7 +366,7 @@ While the following achievements are still covered in the next section, they sho
 ## 100% Playthrough Guide
 
 ### Reactor No. 1
-| Item Type | Name | Location |
+| Type | Name | Location |
 | :-----------: | ---- | ----------- |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion x2 | Check the unconscious guards as soon as you gain control of Cloud|
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Phoenix Down | In a chest in the room to the right before the elevator |
@@ -383,15 +397,24 @@ I have done this multiple times and my best times were 7:53 and 7:55 remaining.
 ***
 
 ### Sector 8
-| Item Type | Name | Location |
+| Type | Name | Location |
 | :-----------: | ---- | ----------- |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) | Barret Affection | Buy a flower from Aerith to give to Marlene |
+| ![ffvii-tifa](https://github.com/user-attachments/assets/cb3a43d7-02b8-4098-ad65-f9aab3363156) | Tifa Affection | On the train, tell Jessie "Thanks anyway" |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) | Barret Affection | On the train, tell Jessie "Looking forward to it" |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Near the fountain after escaping the reactor |
 
 ***
 
 ### Sector 7
-| Item Type | Name | Location |
+| Type | Name | Location |
 | :-----------: | ---- | ----------- |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) | Barret Affection | Give the flower to Marlene |
+| ![ffvii-tifa](https://github.com/user-attachments/assets/cb3a43d7-02b8-4098-ad65-f9aab3363156) | Tifa Affection | Give the flower to Tifa |
+| ![ffvii-tifa](https://github.com/user-attachments/assets/cb3a43d7-02b8-4098-ad65-f9aab3363156) | Tifa Affection | Choose "Give me something hard" when Tifa is behind the bar |
+| ![ffvii-tifa](https://github.com/user-attachments/assets/cb3a43d7-02b8-4098-ad65-f9aab3363156) | Tifa Affection | When Tifa accuses Cloud of leaving her, choose "How can you say that!" |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) | Barret Affection | When Tifa accuses Cloud of leaving her, choose "...Sorry" |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) | Barret Affection | Choose "Barret's snoring kept me up..." when it comes up |
 | ![ff7itemicon](https://github.com/user-attachments/assets/cecb966d-3787-495a-b994-560d4085130c) | Ether | Beginner's Hall in Sector 7 |
 | ![ff7materia4icon](https://github.com/user-attachments/assets/21ba963e-abbd-4720-afe5-52562ac83750) | All | Beginner's Hall in Sector 7 |
 
@@ -403,8 +426,9 @@ After arriving at Sector 7 via the train, go left one screen, then go north. Tal
 ***
 
 ### Sector 5 Train
-| Item Type | Name | Location |
+| Type | Name | Location |
 | :-----------: | ---- | ----------- |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) ![ffvii-tifa](https://github.com/user-attachments/assets/cb3a43d7-02b8-4098-ad65-f9aab3363156) | Barret and Tifa Affection | Do not get caught by the train's security system |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Phoenix Down | Talk to the guy at the back of the first train car |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Hi-Potion | Talk to the guy near the exit of the first train car and quickly choose "Yeah..." |
 
@@ -416,7 +440,7 @@ If you grabbed both items and got to each train car in time, you will unlock thi
 ***
 
 ### Sector 4 Plate
-| Item Type | Name | Location |
+| Type | Name | Location |
 | :-----------: | ---- | ----------- |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Ether | After climbing down the first ladder en route to the No. 5 Reactor |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Partially hidden to the left of Jessie |
@@ -424,10 +448,12 @@ If you grabbed both items and got to each train car in time, you will unlock thi
 
 ***
 
-### No. 5 Reactor
-| Item Type | Name | Location |
+### Reactor No. 5
+| Type | Name | Location |
 | :-----------: | ---- | ----------- |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Ether | In a chest before the sequence where Cloud, Tifa, and Barret must press a button at the same time |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) | Barret Affection | When Cloud is about to fall after the explosion, choose "Be strong" |
+| ![ffvii-tifa](https://github.com/user-attachments/assets/cb3a43d7-02b8-4098-ad65-f9aab3363156) | Tifa Affection | When Cloud is about to fall after the explosion, choose "I don't know if I can hold on" |
 
 ![](https://media.retroachievements.org/Badge/526513.png) [Busted Up! (5)](https://retroachievements.org/achievement/462403)   
 _Defeat the Air Buster before it has a chance to have a turn_
@@ -437,13 +463,121 @@ The quickest way to do this is to start the battle with all characters ready to 
 ***
 
 ### Sector 5
-| Item Type | Name | Location |
+| Type | Name | Location |
 | :-----------: | ---- | ----------- |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) ![ffvii-tifa](https://github.com/user-attachments/assets/cb3a43d7-02b8-4098-ad65-f9aab3363156) | Barret and Tifa Affection | When Aerith is running from Reno and the Shinra soldiers, tell her to hold on and then push the wrong barrels |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) ![ffvii-tifa](https://github.com/user-attachments/assets/cb3a43d7-02b8-4098-ad65-f9aab3363156) | Barret and Tifa Affection | When Aerith asks if Tifa is Cloud's girlfriend, choose "Yeah, that's right" |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) ![ffvii-tifa](https://github.com/user-attachments/assets/cb3a43d7-02b8-4098-ad65-f9aab3363156) | Barret and Tifa Affection | When arriving at the Sector 6 playground with Aerith, choose "See her home" |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | 5 Gil or Turbo Ether | Upstairs in the house to the east - you can steal the 5 Gil or get the Turbo Ether when you return to the sector in a bit |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | In the upstairs bedroom at Aerith's house |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Phoenix Down | In the upstairs bedroom at Aerith's house |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Ether | In the garden outside of Aerith's house |
 | ![ff7materia1icon](https://github.com/user-attachments/assets/3a23ef68-5ce5-4b62-87fa-2bacbf263c45) | Cover | In the garden outside of Aerith's house |
+
+![](https://media.retroachievements.org/Badge/211237.png) [Killing Hope (2)](https://retroachievements.org/achievement/81590)   
+_Steal a kid's life-savings_
+
+### Wall Market
+| Type | Name | Location |
+| :-----------: | ---- | ----------- |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) | Barret Affection | When Don Corneo chooses Cloud and asks about a boyfriend, say "Yes, his name's Barret" |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Ether | Don's Mansion |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Hyper | Don's Mansion |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Phoenix Down | Don's Mansion |
+
+![](https://media.retroachievements.org/Badge/211238.png) [Workout Plan (5)](https://retroachievements.org/achievement/81592)   
+_Do at least 20 squats at the gym_
+
+![](https://media.retroachievements.org/Badge/527309.png) [Group Bath (2)](https://retroachievements.org/achievement/437353)   
+_Obtain the Bikini Briefs at the Honey Bee Inn_
+
+![](https://media.retroachievements.org/Badge/527310.png) [A &$#% Up Moment (2)](https://retroachievements.org/achievement/437354)   
+_Obtain the Lingerie at the Honey Bee Inn_
+
+![](https://media.retroachievements.org/Badge/527311.png) [Taking Out the Small Fry (3)](https://retroachievements.org/achievement/437355)   
+_Defeat Scotch and his goons at Don's Mansion_
+
+![](https://media.retroachievements.org/Badge/211239.png) [Dude (Looks Like a Lady) (5)](https://retroachievements.org/achievement/81593)   
+_Get Don Corneo to choose Cloud over the two females_
+
+
+### Sector 6 Sewers
+| Type | Name | Location |
+| :-----------: | ---- | ----------- |
+| ![ffvii-tifa](https://github.com/user-attachments/assets/cb3a43d7-02b8-4098-ad65-f9aab3363156) | Tifa Affection | After landing in the sewer, check on Tifa first |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | First screen, west corner |
+| ![ff7materia2icon](https://github.com/user-attachments/assets/2e167c18-f3de-4d70-9454-df3dbd95a579) | Steal | In plain sight |
+
+### Train Graveyard
+| Type | Name | Location |
+| :-----------: | ---- | ----------- |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Hi-Potion | Southern Train Graveyard - in a barrel |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Hi-Potion | Southern Train Graveyard - on top of a train car |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Echo Screen | Southern Train Graveyard - in a barrel |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Southern Train Graveyard - in a train car |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Southern Train Graveyard - near the top of the screen |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | Northern Train Graveyard - west area |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Ether | Northern Train Graveyard - in a barrel |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Hi-Potion | Northern Train Graveyard - on a train car |
+
+![](https://media.retroachievements.org/Badge/526519.png) [Horseriders' Pride (3)](https://retroachievements.org/achievement/437356)   
+_Encounter an Eligor and steal a Striking Staff_
+
+### Sector 6 - Second Visit
+| Type | Name | Location |
+| :-----------: | ---- | ----------- |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | 5 Gil or Turbo Ether | Upstairs in the house to the east - If you didn't steal the 5 Gil earlier, the kid will give you a Turbo Ether |
+| ![ffvii-tifa](https://github.com/user-attachments/assets/cb3a43d7-02b8-4098-ad65-f9aab3363156) | Tifa Affection | When Marlene asks if Cloud thinks Aerith is interested in him, choose "I don't know" |
+| ![ff7materia2icon](https://github.com/user-attachments/assets/2e167c18-f3de-4d70-9454-df3dbd95a579) | Sense | By the fence at the Sector 6 Playground |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Ether | When making your way to Shinra HQ, use a battery to reveal it |
+
+![](https://media.retroachievements.org/Badge/527312.png) [Good Things Happen For Those Who Wait (2)](https://retroachievements.org/achievement/437960)   
+_Obtain a Turbo Ether from a kid with aspirations_
+
+### Shinra Headquarters
+| Type | Name | Location |
+| :-----------: | ---- | ----------- |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) | Barret Affection | Choose to bust in through the front |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Elixir | Shinra HQ Stairs - Fifth screen |
+| ![ff7materia4icon](https://github.com/user-attachments/assets/ceb11ad9-b556-469c-97e8-2dbc059551de) | Elemental | Shinra HQ - 62nd Floor - When talking to the Mayor, correctly guess the password on the first try |
+| ![ff7accessory](https://github.com/user-attachments/assets/ad00c511-742b-430c-8896-05d6dd45925e) | Star Pendant | Shinra HQ - 63rd Floor - trade in a coupon for it |
+| ![ff7armor](https://github.com/user-attachments/assets/28a12271-2b2e-4c9a-a34e-f393846bfd56) | Four Slots | Shinra HQ - 63rd Floor - trade in a coupon for it |
+| ![ff7materia4icon](https://github.com/user-attachments/assets/ceb11ad9-b556-469c-97e8-2dbc059551de) | Elemental | Shinra HQ - 63rd Floor - trade in a coupon for it |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Phoenix Down | Shinra HQ - 64th Floor - in a locker |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Mind Source/Speed Source | Shinra HQ - 64th Floor - You can't get them now, but you have to hit the vending machine and get yelled at in order to get them later |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Ether | Shinra HQ - 64th Floor - in a locker |
+| ![ff7materia3icon](https://github.com/user-attachments/assets/91be44ad-fca4-469f-ae91-ba6c1d8e2271) | Poison | Shinra HQ - 67th Floor - in a chest next to the save point |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) | Barret Affection | After meeting Red XIII, choose "Barret, take care of her!" |
+| ![ff7materia2icon](https://github.com/user-attachments/assets/2e167c18-f3de-4d70-9454-df3dbd95a579) | Enemy Skill | Shinra HQ - 68th Floor - in the elevator after the fight with Sample: H0152 |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion x2 | Shinra HQ - 68th Floor - southern area of the screen in plain sight |
+| ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion x2 | Shinra HQ - 68th Floor - southern hallway |
+| ![ffvii-barret](https://github.com/user-attachments/assets/5d3257ef-cfe9-40db-8892-b53b659ca037) | Barret Affection | After getting caught and Cloud starts thinking of people in the cell, choose "I wonder how Barret is doing" first |
+| ![ffvii-tifa](https://github.com/user-attachments/assets/cb3a43d7-02b8-4098-ad65-f9aab3363156) | Tifa Affection | When Tifa asks Cloud if he can break out, choose "Leave it to me." |
+
+![](https://media.retroachievements.org/Badge/527313.png) [The Stairmaster (2)](https://retroachievements.org/achievement/437961)   
+_Sneak into the Shinra Headquarters without causing a ruckus_
+
+![](https://media.retroachievements.org/Badge/527315.png) [The Elevator Champion (2)](https://retroachievements.org/achievement/437963)   
+_Break into the Shinra Headquarters_
+
+![](https://media.retroachievements.org/Badge/527314.png) [Mako Motorworks (1)](https://retroachievements.org/achievement/442460)   
+_Watch an ad at the Shinra Headquarters_
+
+| ![](https://media.retroachievements.org/Badge/526531.png) | Top Quizzer | Correctly guess Mayor Domino's word on the first try without help, and obtain your reward (don't leave floor) | X |
+![](https://media.retroachievements.org/Badge/526839.png) [Battle Tested Blade (3)](https://retroachievements.org/achievement/437962)   
+_Encounter a SOLDIER:3rd and steal a Hardedge_
+
+![](https://media.retroachievements.org/Badge/527317.png) [The Way of the Monster (3)](https://retroachievements.org/achievement/438816)   
+_Obtain the Enemy Skill Materia in Shinra Headquarters_
+
+![](https://media.retroachievements.org/Badge/527318.png) [Executive VIP (3)](https://retroachievements.org/achievement/439018)   
+_Obtain all the Keycards in the Shinra Headquarters_
+
+![](https://media.retroachievements.org/Badge/527319.png) [The Boss and His Best Friend! (5)](https://retroachievements.org/achievement/439953)   
+_Defeat both Rufus and Dark Nation_
+
+![](https://media.retroachievements.org/Badge/88705.png) [The Ballad of Heisenberg (1)](https://retroachievements.org/achievement/81594)   
+_Use a grenade on Rufus_
 
 ***
 
