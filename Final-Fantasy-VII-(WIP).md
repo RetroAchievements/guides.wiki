@@ -432,7 +432,7 @@ After arriving at Sector 7 via the train, go left one screen, then go north. Tal
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Phoenix Down | Talk to the guy at the back of the first train car |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Hi-Potion | Talk to the guy near the exit of the first train car and quickly choose "Yeah..." |
 
-![](https://media.retroachievements.org/Badge/526512.png) [On Guard (5)](https://retroachievements.org/achievement/436549)   
+![](https://media.retroachievements.org/Badge/526512.png) [Keeping Track (5)](https://retroachievements.org/achievement/436549)   
 _Successfully traverse and escape the Sector 5 train while collecting all items and not leaving anything behind_
 
 If you grabbed both items and got to each train car in time, you will unlock this achievement once you jump from the train.
@@ -474,8 +474,13 @@ The quickest way to do this is to start the battle with all characters ready to 
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Ether | In the garden outside of Aerith's house |
 | ![ff7materia1icon](https://github.com/user-attachments/assets/3a23ef68-5ce5-4b62-87fa-2bacbf263c45) | Cover | In the garden outside of Aerith's house |
 
+![](https://media.retroachievements.org/Badge/211236.png) [A Flower Blooming in the Slums (3)](https://retroachievements.org/achievement/81591)   
+_Don't let Aerith fight at Sector 5 Church_
+
 ![](https://media.retroachievements.org/Badge/211237.png) [Killing Hope (2)](https://retroachievements.org/achievement/81590)   
 _Steal a kid's life-savings_
+
+***
 
 ### Wall Market
 | Type | Name | Location |
@@ -500,6 +505,7 @@ _Defeat Scotch and his goons at Don's Mansion_
 ![](https://media.retroachievements.org/Badge/211239.png) [Dude (Looks Like a Lady) (5)](https://retroachievements.org/achievement/81593)   
 _Get Don Corneo to choose Cloud over the two females_
 
+***
 
 ### Sector 6 Sewers
 | Type | Name | Location |
@@ -507,6 +513,8 @@ _Get Don Corneo to choose Cloud over the two females_
 | ![ffvii-tifa](https://github.com/user-attachments/assets/cb3a43d7-02b8-4098-ad65-f9aab3363156) | Tifa Affection | After landing in the sewer, check on Tifa first |
 | ![ff7itemicon](https://github.com/user-attachments/assets/62867a2e-9b9e-40f0-a1b8-aa359933e765) | Potion | First screen, west corner |
 | ![ff7materia2icon](https://github.com/user-attachments/assets/2e167c18-f3de-4d70-9454-df3dbd95a579) | Steal | In plain sight |
+
+***
 
 ### Train Graveyard
 | Type | Name | Location |
@@ -523,6 +531,8 @@ _Get Don Corneo to choose Cloud over the two females_
 ![](https://media.retroachievements.org/Badge/526519.png) [Horseriders' Pride (3)](https://retroachievements.org/achievement/437356)   
 _Encounter an Eligor and steal a Striking Staff_
 
+***
+
 ### Sector 6 - Second Visit
 | Type | Name | Location |
 | :-----------: | ---- | ----------- |
@@ -533,6 +543,8 @@ _Encounter an Eligor and steal a Striking Staff_
 
 ![](https://media.retroachievements.org/Badge/527312.png) [Good Things Happen For Those Who Wait (2)](https://retroachievements.org/achievement/437960)   
 _Obtain a Turbo Ether from a kid with aspirations_
+
+***
 
 ### Shinra Headquarters
 | Type | Name | Location |
@@ -563,7 +575,12 @@ _Break into the Shinra Headquarters_
 ![](https://media.retroachievements.org/Badge/527314.png) [Mako Motorworks (1)](https://retroachievements.org/achievement/442460)   
 _Watch an ad at the Shinra Headquarters_
 
-| ![](https://media.retroachievements.org/Badge/526531.png) | Top Quizzer | Correctly guess Mayor Domino's word on the first try without help, and obtain your reward (don't leave floor) | X |
+![](https://media.retroachievements.org/Badge/527316.png) [Without Arousing Suspicion (3)](https://retroachievements.org/achievement/438813)   
+_Clear the 60th floor of the Shinra Headquarters without entering a single battle (don't leave floor)_
+
+| ![](https://media.retroachievements.org/Badge/526531.png) [Top Quizzer (3)](https://retroachievements.org/achievement/438814)   
+_Correctly guess Mayor Domino's word on the first try without help, and obtain your reward (don't leave floor)_
+
 ![](https://media.retroachievements.org/Badge/526839.png) [Battle Tested Blade (3)](https://retroachievements.org/achievement/437962)   
 _Encounter a SOLDIER:3rd and steal a Hardedge_
 
