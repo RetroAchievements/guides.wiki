@@ -3,7 +3,7 @@
 
 | | |
 |:--|:--|
-|**Set Difficulty**|7/10
+|**Set Difficulty**|6/10
 |**Approximate time to master**|5-10 hours
 |**Minimum number of playthroughs needed** |1-2
 |**Number of missable achievements**|N/A
@@ -79,7 +79,7 @@ I call this little technique the dash-melee-brake, for very obvious reasons. Get
 On Hard mode, your allies will put up a decent fight but ultimately will get worked over by enemy units. They still serve as useful distractions, often sucking in enemy units so you can ambush them from behind with your sword. Just be careful to not let them get the coup de grace on any suits! In some missions, missing a single finishing blow will likely ruin your A rank hopes.
 ## How Ranking Works
 At the end of each stage, you'll tally up  points that will determine your mission rank, with A being the highest (and one needed for achievements). Your score will be displayed in three categories:
- - **Tactical Score**: This appears to be what your base score displayed in the in-mission HUD but increased by some sort of multiplier (seems to be based on your hit rate, but I can't tell to what degree and if any other factors affect it).
+ - **Tactical Score**: This appears to be what your base score displayed in the in-mission HUD **but increased by some sort of other factors** (seems to be based on your hit rate, but I can't tell to what degree and if any other factors affect it). The score in your HUD in-mission will be significantly lower than your actual tactical score.
  - **Hit Rate**: This baffled me for a while until I took a moment to test and pay attention to it. Contrary to what you may think, this is not your accuracy (which is not tracked and has zero impact) but rather the percentage of damage you took in the mission. The lower the percentage, the better your score.
  - **Overall Score**: This is what truly determines your final ranking. It appears to be your tactical score but again with additional factors added. I can't say for certain what these factors are, but at least some of them vary from mission to mission.
 
