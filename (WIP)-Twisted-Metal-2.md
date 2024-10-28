@@ -15,7 +15,7 @@ A word of warning though: this game is incredibly cheap and will do some absurd 
 
 This guide assumes you've played through the game a few times at least, so it won't cover things like control layout or map layouts.
 
-Also, if you want a video guide for this game, these two videos by [Mr. BPD](https://youtu.be/9n9x8556-yg) and [Dolphin-Chucks](https://www.youtube.com/watch?v=8nZ0Kfa8Mko) respectively are great.
+Also, if you want a video guide for this game, these two videos by [Dolphin-Chucks](https://www.youtube.com/watch?v=8nZ0Kfa8Mko) and [Mr. BPD](https://youtu.be/9n9x8556-yg) respectively are great.
 
 ## 2) Table of Contents
 This guide will be split into these sections:
@@ -32,26 +32,51 @@ This guide will be split into these sections:
  
 ## 3) Weapons
 **NOTE:** Every weapon has damage falloff, which means that if the enemy is too far away, the weapon will do no damage. The rule of thumb is that if an enemy is more than halfway away from you on the radar, damage falloff activates.
- - **Fire**
-	- Has poor damage and homing. Better than nothing, but you should prioritize other weapons over these.
- - **Homing**
-	 - Good damage and great homing capabilities. Can also knock enemies back. Definitely get these when you can.
- - **Power**
-	 - Great damage but no homing capabilities. Best used in conjunction with a freeze and ram. If your aim is good enough though, a freeze may not be necessary.
- - **Napalm**
-	 - Freeze + Shield + Ram + Napalm is a great damage-dealing combo
-	 - Freeze + Napalm on its own does decent damage as well
-	 - Useful for hitting enemies not directly in your line of sight
- - **Remote**
-	- Detonate them on slopes and around groups of enemies to maximize damage
- - **Ricochet**
-	- Useful for knocking enemies off cliffs and away from you in a sticky situation.
-	- Can also hit enemies not directly in your line of sight
- - **Lightning**
-	 - Has poor hit detection, it will very rarely damage enemies. Recommend avoiding this weapon
+
+<img align="left" width="72" height="72" src="https://i.imgur.com/JAZW9uP_d.webp?maxwidth=760&fidelity=grand"> 
+
+ **Fire**
+- Has poor damage and homing. Better than nothing, but you should prioritize other weapons over these.
+
+<img align="left" width="72" height="72" src="https://i.imgur.com/CnLO6vc_d.webp?maxwidth=760&fidelity=grand"> 
+
+**Homing** 
+	 
+- Good damage and great homing capabilities. Can also knock enemies back. Definitely get these when you can.
+
+<img align="left" width="72" height="72" src="https://i.imgur.com/fJFjSiT_d.webp?maxwidth=760&fidelity=grand">   
+
+**Power**
+
+- Great damage but no homing capabilities. Best used in conjunction with a freeze and ram. If your aim is good enough though, a freeze may not be necessary.
+
+<img align="left" width="72" height="72" src="https://i.imgur.com/2QNGwWM_d.webp?maxwidth=760&fidelity=grand">   
+
+**Napalm**
+- Freeze + Shield + Ram + Napalm is a great damage-dealing combo
+- Freeze + Napalm on its own does decent damage as well
+- Useful for hitting enemies not directly in your line of sight
+
+<img align="left" width="72" height="72" src="https://i.imgur.com/32Vl5TN_d.webp?maxwidth=760&fidelity=grand">   
+
+
+**Remote**
+- Detonate them on slopes and around groups of enemies to maximize damage
+
+<img align="left" width="72" height="72" src="https://i.imgur.com/FT63CwD_d.webp?maxwidth=760&fidelity=grand">   
+
+**Ricochet**
+	
+- Useful for knocking enemies off cliffs and away from you in a sticky situation.
+- Can also hit enemies not directly in your line of sight
+
+<img align="left" width="72" height="72" src="https://i.imgur.com/Hipm0bs_d.webp?maxwidth=760&fidelity=grand">   
+
+**Lightning**
+- Has poor hit detection, it will very rarely damage enemies. Recommend avoiding this weapon
 
 ## 4) Advanced Attacks
-**NOTE:** If you input these combos too quickly, they won't work. Delay your button presses slightly to make the combos more reliable. Also, if you see an enemy about to come out of a corner, you can start doing an advanced attack and end it when the enemy is in your line of sight to get it out as quickly as possible. 
+**NOTE:** If you input these combos too quickly, they won't work. Delay your button presses slightly to make the combos more reliable. Also, if you see an enemy coming around a corner, you can start doing an advanced attack and end it when the enemy is in your line of sight to get it out as quickly as possible. 
  
 
 The color of the energy bar indicates which moves you have enough energy to use. The colors are green, then yellow, then red. 
@@ -162,8 +187,7 @@ The color of the energy bar indicates which moves you have enough energy to use.
 **Twister:** 
 
  - Loves to trap you in her special. You can escape the special by
-   equipping a ricochet and spamming the fire button. Keep a ricochet on
-   you at all times to ensure you can do this. Is harmless besides.
+   equipping a ricochet and hitting the fire button right as you touch the ground. Keep a ricochet on you at all times to ensure you can do this. Is harmless besides.
 
  
  <img align="left" width="90" height="90"  src="https://lh3.googleusercontent.com/pw/AM-JKLWi5xHxamQP4fSWfBE2-VSLa93UHI8SYRuNfZJISvum6ipGUhEpk797CWThNnQmQjPGfQSt10hUh5mQ909-owltMPpTCheHzW4LTLlAUfXFcS-zC3I3nbi8zcTtvaV8Z9MfMFPtfgdWf-h-_HOKylSs=w800">  
@@ -194,18 +218,17 @@ The color of the energy bar indicates which moves you have enough energy to use.
    health as his special has good homing capabilities and travels far.
 <img align="left" width="90" height="90"  src="https://lh3.googleusercontent.com/pw/AM-JKLWqQPi6dqbJyAToIIAv86fk7p1bWJ02Ri6NYiSe4BhLwUXj76VliU_LTU9LJhlk5pRj5AfSFmEPbSYR9I7h3ia7q5uT1uU6e_gkGNLYC8JfZ1KowXVvzTZOe2eQTgUtK6zeccPfmG0werGIbRX2X1BN=w800"> 
 
-- **Thumper:** 
 
- - His special does a massive amount of damage, but as long as you avoid
+ **Thumper:** 
+- His special does a massive amount of damage, but as long as you avoid
    the front of his vehicle, the special is a non-issue. He likes to
    spam napalm and can hit some surprisingly accurate shots, so be ready
    to shield those. Other AIs take priority over him.
 
+
+<img align="left" width="90" height="90"  src="https://lh3.googleusercontent.com/pw/AL9nZEWA9RRnuvHlaj_WPILHDhIzK0AcyeMK-niL-8rmBQSMlBUHxC4kHStP5jlpn6p4yrv8QJ4GSEIZzWVfRa66xyqQOvSkgj23PIBEjk4_MUOD3MSqVpbE42ObfYFs1QcPMvb9mAXRHw4O94OiPepUlamv=w800"> 
   
-  <img align="left" width="90" height="90"  src="https://lh3.googleusercontent.com/pw/AL9nZEWA9RRnuvHlaj_WPILHDhIzK0AcyeMK-niL-8rmBQSMlBUHxC4kHStP5jlpn6p4yrv8QJ4GSEIZzWVfRa66xyqQOvSkgj23PIBEjk4_MUOD3MSqVpbE42ObfYFs1QcPMvb9mAXRHw4O94OiPepUlamv=w800"> 
-  
-  
-**Hammerhead:** 
+  **Hammerhead:** 
 
  - Likes fire missiles, napalm, ricochets, and front + rear freezes. Nothing too
    difficult to deal with, but be careful near cliffs to not get hit by
@@ -226,9 +249,10 @@ The color of the energy bar indicates which moves you have enough energy to use.
 
 
 ## 6) Sweet Tooth
-<img width="370" height="370" src="https://lh3.googleusercontent.com/pw/AM-JKLVqBIHeLIoR0hspTnoep9bt0u7mNfSDwcSeBFI18MbtYIvDYadiSrYBeVsacTsCpgeqqhB5DmP559giwlMfP5xk-KfLL3Aj1BE0tVhMzuO9ImDIr7RHypdzBZNPmuqlvbUiWfUWoVHRjajglffCd24A=w700">
 
-Sweet Tooth is a heavy character with low speed but decent armor and great ram damage. His special does decent damage, has decent homing, regenerates quickly, and locks enemies in place, making it easy to rack up ram damage on them.  
+<img align="left" width="370" height="370" src="https://lh3.googleusercontent.com/pw/AM-JKLVqBIHeLIoR0hspTnoep9bt0u7mNfSDwcSeBFI18MbtYIvDYadiSrYBeVsacTsCpgeqqhB5DmP559giwlMfP5xk-KfLL3Aj1BE0tVhMzuO9ImDIr7RHypdzBZNPmuqlvbUiWfUWoVHRjajglffCd24A=w700">
+
+Sweet Tooth is a heavy character with low speed but good armor and great ram damage. His special does decent damage, has decent homing, regenerates quickly, and locks enemies in place, making it easy to rack up ram damage on them.  
 
 A few recommendations for Sweet Tooth
 	
@@ -250,12 +274,13 @@ A few recommendations for Sweet Tooth
    - Gather remotes and turbo. Save at least one remote (preferably more)
    for Moscow
    - The most effective place to use a remote is a sloped area on the roads at the edge of the map.
-   	- The glass windows can be broken to reveal pickups above them
+- The glass windows can be broken to reveal pickups above them
 
   
-  <img align="left" width="120" height="120"  src="https://i.imgur.com/GJ6fFEv.png">  
+ <img align="left" width="120" height="120"  src="https://i.imgur.com/GJ6fFEv.png">  
   
   **Moscow**
+
 - Use a remote in the middle of the arena to destroy the ramps and reveal pickups
 	- If Slam is in the level, he will often drive into the center, so not detonating the remote immediately is a good way to damage him.
 - You can also use the remotes on the slopes to deal significant damage to enemies, especially if they're in a group. 
@@ -343,6 +368,6 @@ A few recommendations for Sweet Tooth
    creating this guide. Feel free to DM me if you have any questions or recommendations for the guide.
   
   - [Bigslick](https://retroachievements.org/user/Bigslick), [Mr.
-   BPD](https://www.youtube.com/@mr.bp-dcbg), and [Dolphin-Chunks](https://www.youtube.com/@dolphin-chucks4739) for some of the strategies
-   used. 
+   BPD](https://www.youtube.com/@mr.bp-dcbg), and [Dolphin-Chunks](https://www.youtube.com/@dolphin-chucks4739) for some of the strategies and information used. 
 - [ESOModelViewer](https://esomodelviewer.com/twisted-metal) for the vehicle images
+- This is where you can find the loading screens: [here](https://imgur.com/gallery/tm2-loading-screens-V8m5UCG), and where you can find the weapons images: [here](https://imgur.com/gallery/tm2-weapons-a5kYOsK)
