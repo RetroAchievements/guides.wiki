@@ -29,22 +29,29 @@ This set, developed by Blazekickn and dude1286, is quite comprehensive, covering
 * Item space is severely limited in this generation. In my opinion, this is the most annoying part about playing these games. Your Bag has space for 20 stacks of items (up to 99 items in each stack without glitches), and your PC has room for 50 more. This isn't enough room for every possible item, so you'll have to choose what to prioritize. For TMs, I would definitely recommend keeping TM03 (Swords Dance), TM13 (Ice Beam), TM24 (Thunderbolt), TM26 (Earthquake) and TM29 (Psychic) until the end of the game, as these are strong attacks that will be very useful for the Elite Four achievements. If you're playing Red version, **MAKE SURE** you keep TM16 (Pay Day), as the [Wario Would Be Proud](https://retroachievements.org/achievement/108600) achievement is otherwise very annoying to get (or missable, even). Otherwise, feel free to use or sell/toss TMs as you prefer.
 * If your Pokemon Box is full, you won't be able to catch additional Pokemon unless you head back to the PC and switch it yourself.
 * Some type interactions are different. Consult [The Generation 1 Type Chart](https://bulbapedia.bulbagarden.net/wiki/Type/Type_chart#Generation_I) for details. Most notable are probably Poison being super effective to Bug (and vice versa, for whatever reason), and Ghost being completely ineffective against Psychic.
-* The balance between types is infamously lopsided in these games. In general, Psychic and Normal are very good due to their type matchups, strong attacks, and Pokemon with excellent stats. Many types which seem good on paper, such as Bug, Fighting, Ghost, and Dragon, have few good damaging moves, making them basically useless offensively. Ultimately, the game is easy enough to which you can [make pretty much anything work](https://retroachievements.org/game/21533), though, so don't be too discouraged.
-* Critical hits are based on Speed, not a fixed ratio. They deal approximately twice as much damage as a normal hit. They also ignore all stat changes of both the defender *and the attacker*, meaning that if a Pokemon's attack is boosted enough, a non-critical hit can do more damage than a critical hit.
+* The balance between types is infamously lopsided in these games. In general, Psychic and Normal are very good due to their type matchups, strong attacks, and Pokemon with excellent stats. Many types which seem good on paper, such as Bug, Fighting, Ghost, and Dragon, have few good damaging moves, making them not very useful offensively. Ultimately, the game is easy enough to which you can [make pretty much anything work](https://retroachievements.org/game/21533), though, so don't be too discouraged.
+* Critical hits are based on Speed, not a fixed ratio. They deal approximately twice as much damage as a normal hit. They also ignore all stat changes of both the defender and the attacker, *positive and negative,* meaning that if a Pokemon's attack is boosted enough, a non-critical hit can do more damage than a critical hit.
 * There is no move reminder in this game, so if you overwrite a move, it's gone forever.
 * If you level up a Pokemon more than one level in one go, any moves learned on levels you skipped will not be learned.
+
+---
 
 
 ## Red or Blue?
 * Although this set is doable in either version, Blue has a few quirks that make it slightly better in my opinion. 
 * The Game Corner prizes are slightly different in each version, and for whatever reason, buying all Pokemon (required for an achievement) costs about 5000 coins less in Blue than in Red (15670 vs 20179, to be precise). 
 * The [Wario Would Be Proud](https://retroachievements.org/achievement/108600) achievement is missable in Red, as Meowth is only available in Blue, and you can discard/overwrite the Pay Day TM. If you're careful, this won't be a problem, but it's something to keep in mind.
+* Scyther is slightly harder to catch in the Safari Zone than Pinsir, making the [Have Fun](https://retroachievements.org/achievement/108177) achievement slightly harder.
 * I think the version-exclusive Pokemon in Blue are slightly better, strictly speaking.
 * All that being said, none of these are a complete deal-breaker, so feel free to play whichever version you prefer.
+
+---
 
 ## Glitches
 * Pokemon Red and Blue are [absolutely riddled with glitches.](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Pok%C3%A9mon_Red,_Green,_Blue,_and_Yellow) Several of these can be used to the player's advantage, such as the [item duplication glitch](https://bulbapedia.bulbagarden.net/wiki/Item_duplication_glitch) which can let you obtain basically infinite money. Feel free to use these glitches if you'd like (it's [not against the RetroAchievements rules](https://docs.retroachievements.org/guidelines/users/global-leaderboard-and-achievement-hunting-rules.html#_3-making-use-of-in-game-glitches-in-game-exploits-and-cheesy-tactics-are-allowed)), but I'll be writing this guide assuming that you won't be using any glitches. Not intentionally, at least. I also can't guarantee that achievements will work properly if you use glitches, so use them at your own risk.
 * Be careful catching any Pokemon you're not "supposed" to have (i.e. other starters, other eeveelutions)! See the Gotta Catch 'em All guide in Section 4.3 for more details.
+
+---
 
 ## Achievement Set Tips
 * You're going to want to spread out your XP a little bit to stay under the level cap for the gym leader achievements. You'll need to keep up with obtaining and evolving Pokemon anyway for the Oak's Aide achievements, so try and level up different Pokemon as you go!
@@ -53,7 +60,9 @@ This set, developed by Blazekickn and dude1286, is quite comprehensive, covering
   * If Shift Mode is on, it will prevent you from earning the achievement. You can turn Shift Mode into Set Mode in the in-game Options menu.
   * While the gym music is playing (i.e. before the battle), if any Pokemon is above the level cap, if will prevent you from earning the achievement. Even if you don't use them in the battle, it will prevent you from earning it. However, if a Pokemon levels up beyond the cap during the battle, it won't prevent you from earning the achievement, despite what the forum post says.
   * During the fight, if you open the item menu and press A FOR ANY REASON (even to hit cancel), it will prevent you from earning the achievement.
-* Following these three restrictions, I was able to get the Brock achievement to unlock consistently on all the Retroarch cores I tested (Gambatte, SameBoy, Gearboy, and mGBA). I would recommend playing on the latest version of Retroarch (1.19.1 at time of writing) and using a fully-updated core. I had no problems with mGBA, but Gambatte may be the best for compatibility.
+* Users byBoruja and MrMaverick88 have reported problems with achievements unlocking when using a combination of the Full Color Hack and the RAVBA emulator. The RAVBA emulator seems to work with other patches (at least the Fast Blue patch), and the Full Color patch seems to work with other emulators. If you're using RAVBA and encountering problems with achievements (especially the Gym Leader challenge achievements), try switching to a different patch. Save files should be compatible, as long as the ROMs have the same name.
+
+---
 
 ## Useful Resources
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Main_Page) is the most thorough source of Pokemon information out there. You can use it for Pokemon locations, learnsets, item locations, and more. Note that by default pages display information and movesets for the latest generation, which probably won't be accurate for Generation 1. Usually there will be a button to view different generations.
@@ -62,6 +71,7 @@ This set, developed by Blazekickn and dude1286, is quite comprehensive, covering
 * GitHub user Fabio Attard has created a [checklist](https://github.com/fattard/MissingEventFlagsCheckerPlugin/wiki/Gen1-%E2%80%90-Red-and-Blue) of all event flags in the game that is an absolute godsend for keeping track of all sorts of things for this run (Items, trainers, trades, gift Pokemon, etc.). If you feel like it would be helpful, feel free to print it out or paste it into a document and check off as you go. I'll be using sections of his checklist for the "collect all items in an area" achievements.
 * [Smogon](https://www.smogon.com/oi/rby_items) has a guide for all hidden items with pictures included. Very handy!
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Appendix:Red_and_Blue_walkthrough) and [StrategyWiki](https://strategywiki.org/wiki/Pok%C3%A9mon_Red_and_Blue) both have an excellent beat-by-beat walkthrough if you'd like to follow them. They also provide a list of items and trainers in each area to keep on top of those achievements. Watch out for missable achievements, though!
+* This [GameFAQs guide by zerokid](https://gamefaqs.gamespot.com/gameboy/367023-pokemon-red-version/faqs/64175/introduction) is also excellent, and provides in-depth explanations of Gen 1 mechanics and glitches.
 
 
 
@@ -101,6 +111,8 @@ This Section will have multiple subsections dedicated to catching specific Pokem
 
 
 ## Step 1: Story | **Total points: 999**
+
+---
 
 ### Boulder Badge
 
@@ -149,6 +161,8 @@ Once you defeat Blue, go ahead and return to Oak, who will give you a few Poke B
 
 (Thanks to MagicalChef1007, tinycyan, alcoatjez, lo9i, and others in the comments for their suggestions!)
 
+---
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120752.png">
 
 <big><pre>
@@ -189,6 +203,8 @@ You don't have to get this on the first try, so if you run into a Pokemon, exit 
 
 Basically, what you'll want to do is follow the white path all the way and then take as few steps through the grass as possible. You might want to start from the north side so you can reset quicker if you run into an encounter.
 
+---
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120716.png">
 
 <big><pre>
@@ -207,9 +223,11 @@ _Defeat Brock on Set Mode without using items in battle. (Level 14 Cap)_
 
 If you picked Squirtle or Bulbasaur, this battle is very easy. Brock has just two Pokemon: a level 12 Geodude, and a level 14 Onix. Both are 4x weak to Grass and Water. Bulbasaur learns Vine Whip at level 13, and Squirtle learns Bubble at level 8. If you picked Charmander, you might have a harder time. The best option is probably to evolve a Caterpie into a Butterfree and have it learn Confusion at Level 12. Geodude and Onix have pretty low Special, so any type of Special attack will take them out pretty easily.
 
+---
+
 ### Cascade Badge
 
-Make sure to buy the Magikarp in Mt. Moon Pokemon Center - it's considered to be a "gift" Pokemon
+Make sure to buy the Magikarp in Mt. Moon Pokemon Center - it's considered to be a "gift" Pokemon (and at only 500 Pokedollars, it practically is a gift!).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120714.png">
 
@@ -267,7 +285,7 @@ _Find every Item and defeat every Trainer in Mt. Moon._
 - [ ] TRAINER BATTLE – Mt. Moon B2F – Super Nerd (Miguel)
 
 
-Make sure you keep the Moon Stones you get in here. There are five in the game, and you'll need to use them on four different Pokemon to complete the Pokedex (Those being Nidorino, Nidorina, Jigglypuff, and Clefairy).
+Make sure you keep the Moon Stones you get in here. There are only five in the game, and you'll need to use them on four different Pokemon to complete the Pokedex (Those being Nidorino, Nidorina, Jigglypuff, and Clefairy).
 
 
 
@@ -280,7 +298,10 @@ _Choose a Fossil at the end of Mt. Moon._
 
 You can take whichever you want. You won't be able to revive them until much later in the story, so it probably doesn't matter too much, but I think Omastar is better, strictly speaking.
 
+---
+
 Again, once you jump down into Cerulean City, you won't be able to return to Pewter or Viridian City (unless you death-warp to the last Pokemon Center you used), so make sure you're ready to take Misty down!
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120711.png">
 
@@ -307,9 +328,11 @@ Misty has a level 18 Staryu and a Level 21 Starmie. Starmie is probably the bigg
 * If you're playing Red version, you could even try and cheese with Ekans' wrap (assuming Starmie is paralyzed, so you outspeed it), which will slowly but surely get you the win. 
 * Another cheesy strategy would be to use Pidgeotto's (or Sandshrew's) Sand-attack to lower Starmie's accuracy, as Slackot suggests in the comments.
 
+---
+
 ### Thunder Badge
 
-After defeating Misty, head north to Route 24, defeating Blue and the trainers on the Nugget Bridge. On Route 24, you may want to catch an extra Abra if you can for an in-game trade later. Once you rescue Bill, return to Cerulean City and head south on Route 5 to get to Vermilion City. In the north gate of the Underground path, there's a girl offering a NidoranF for a NidoranM. Not the most exciting deal, but it's required for an achievement, so go ahead and do it if you have an extra NidoranM. 
+After defeating Misty, there's not much else to do in Cerulean right now. There's a trainer wanting to trade Poliwhirl for Jynx, but we can't quite get a Poliwhirl yet, so that will have to wait. head north to Route 24, defeating Blue and the trainers on the Nugget Bridge. On Route 24, you may want to catch an extra Abra if you can for an in-game trade later. Once you rescue Bill, return to Cerulean City and head south on Route 5 to get to Vermilion City. In the north gate of the Underground path, there's a girl offering a NidoranF for a NidoranM. Not the most exciting deal, but it's required for an achievement, so go ahead and do it if you have an extra NidoranM. 
 
 Once you get to Vermilion City, there's another trade available - Farfetch'd for Spearow. Go ahead and do it if you have a Spearow you're willing to part with. Farfetch'd is not very strong, but makes a decent HM friend, as it can use Cut and Fly. In any case, both the trade and Farfetch'd are required for achievements. If you want to catch an extra Spearow, the closest place is Route 4, west of Cerulean.
 
@@ -323,6 +346,8 @@ _Obtain the Bicycle from the Bike Shop in Cerulean City._
 </pre></big>
 
 Once you get the Bike Voucher by listening to the old man in the Pokemon Fan Club north of the Vermilion Gym, you can head back to Cerulean City and obtain the Bike. There's no pressing need, though, so you can do it later if you'd like.
+
+---
 
 Once you're ready, head to the S.S. Anne. Note that once you get the HM01 Cut from the Captain and then leave the ship, it will sail off, never to return. This makes a few achievements missable, so make sure you don't pick up Cut until you're ready! Before you pick up Cut, you can enter and exit the ship as many times as you'd like, though.
 
@@ -413,7 +438,9 @@ _Rub the Captain's Back on the S.S. Anne and obtain HM01 Cut._
 
 Once you get Cut, make sure that you have picked up all the items and battled all the trainers you need to. The S.S. Anne will depart as soon as you exit.
 
-Be careful about teaching Cut - in this game, HMs cannot be overwritten **by any means**, so it's probably best to designate 1 Pokemon as an HM friend (like Farfetch'd, or later on Krabby) so you don't have to put Cut on your stronger Pokemon.
+Be careful about teaching Cut - in this game, HMs cannot be overwritten **by any means**, so it's probably best to designate 1 Pokemon as an HM friend (like Farfetch'd) so you don't have to put Cut on your stronger Pokemon.
+
+---
 
 Cut opens up a lot for us, but since we're in Vermilion, let's go ahead and challenge Lt. Surge's gym first.
 
@@ -439,6 +466,7 @@ Lt. Surge has a level 21 Voltorb, level 18 Pikachu, and level 24 Raichu. Raichu 
 * As blood and Dragonskhan mention in the comments, Ground types will completely wall Raichu. If you need one, you can head east of Vermilion to Diglett's Cave to grab a Diglett. You can also find level ~30 Dugtrio, but they are above the level cap. Watch out for Screech from Voltorb and Quick Attack from Pikachu, though. If you have 2 Ground Pokemon, you should be in the clear.
 * Ivysaur (and other Grass types) resists Electric moves (Bulbasaur fans stay winning), allowing you to whittle down the first two Pokemon.
 
+---
 
 ### Rainbow Badge
 
@@ -460,7 +488,9 @@ Wherever there's tall grass, you can use Cut to clear a patch of it, allowing yo
 _Obtain the Itemfinder from the Aide on Route 11._
 </pre></big>
 
-The Aide is found on the second floor of the gate on the east side of route 11. If you have caught 30 types of Pokemon, he'll give you the Itemfinder. Next to him is a guy who will trade Nidorina for Nidorino. Again, it's required.
+The Aide is found on the second floor of the gate on the east side of route 11. If you have caught 30 types of Pokemon, he'll give you the Itemfinder. Next to him is a guy who will trade Nidorina for Nidorino. Again, unimpressive, but it's required.
+
+---
 
 You can't head East any more because Snorlax is blocking the way, so head through Diglett's Cave back to Route 2. South of the exit onto Route 2 is a house where a kid will offer his Mr. Mime for an Abra. This is the only way to get Mr. Mime, so trade an Abra if you have an extra one.
 
@@ -499,6 +529,8 @@ Erika has a level 29 Victreebell, a level 24 Tangela, and a Level 29 Vileplume. 
 * You can use your Flash Pokemon to lower the accuracy of Sleep Powder even further if you'd like.
 
 After defeating Erika, we'll have to go tackle the Rocket Hideout and the Pokemon Tower.
+
+---
 
 ### Marsh Badge
 
@@ -581,6 +613,8 @@ _Obtain the Silph Scope from the Rocket Hideout._
 </pre></big>
 
 Now that you've gone to all that effort to get the Silph Scope, go ahead and put it (and the Lift Key) into your PC so you can get an achievement in the Pokemon Tower. Before you head back to Lavender Town, take a short detour to the west, onto Route 16. This will allow you to grab Fly, which will be very useful.
+
+---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120654.png">
 
@@ -671,6 +705,8 @@ _Save Mr. Fuji and obtain the Poke Flute._
 
 After getting to the top floor and rescuing Mr. Fuji, make sure you talk to him so he'll give you the Poke Flute. If you'd like, you can go back into the Pokemon Tower with the Silph Scope to catch Gastly and Cubone. 
 
+---
+
 At this point, you actually have a few options. For your next badge, you could challenge Silph Co. and Sabrina in Saffron City or Koga in Fuchsia City. The level cap for both gyms is 43, so there's a lot of room to train Pokemon up. I'll be following the order in the Bulbapedia and Strategy Wiki guides, which both do Sabrina first.
 
 When you get to Saffron, there's not much you can do, as Team Rocket has taken control of the city. Our ultimate goal is Silph Co., but if you want, you can challenge the Fighting Dojo beforehand.
@@ -683,6 +719,8 @@ _Claim your prize from the Saffron City Dojo._
 </pre></big>
 
 The Dojo is the building that says GYM right next to the regular gym. You'll face five Black Belts, who all have fighting-type Pokemon. A Psychic type like Kadabra will make short work of them. Once you defeat them, you can choose Hitmonchan or Hitmonlee. Hitmonlee is probably slightly better, as the elemental punches that Hitmonchan learns are Special attacks, and Hitmonchan's Special is an unimpressive 35.
+
+---
 
 Next, we'll fight through Silph Co. **Make sure you save** before you enter, as there's a missable achievement that requires you to "sneak" your way through.
 
@@ -737,7 +775,10 @@ Note that the Trainers will disappear once you defeat Giovanni. As Grahamtams sa
 - [ ] TRAINER BATTLE – Silph Co. 5F – [Missable] Team Rocket Grunt
 - [ ] TRAINER BATTLE – Silph Co. 5F – [Missable] Juggler (Dalton)
 - [ ] HIDDEN ITEM – Silph Co. 5F – Elixer
+
+
 ![](https://www.smogon.com/oi/rby_item_47.png)
+
 - [ ] TRAINER BATTLE – Silph Co. 5F – [Missable] Scientist (Beau)
 - [ ] FIELD ITEM – Silph Co. 5F – Protein
 - [ ] FIELD ITEM – Silph Co. 5F – TM09 (Take Down)
@@ -768,6 +809,8 @@ Note that the Trainers will disappear once you defeat Giovanni. As Grahamtams sa
 - [ ] TRAINER BATTLE – Silph Co. 9F – [Missable] Scientist (Ed)
 - [ ] TRAINER BATTLE – Silph Co. 9F – [Missable] Team Rocket Grunt
 - [ ] HIDDEN ITEM – Silph Co. 9F – Max Potion
+
+
 ![](https://www.smogon.com/oi/rby_item_48.png)
 - [ ] TRAINER BATTLE – Silph Co. 9F – [Missable] Team Rocket Grunt
 - [ ] DOOR - Silph Co. 9F
@@ -793,6 +836,8 @@ _Obtain the Master Ball from the President of Silph Co._
 
 After you're done, a few things open up - you can use a Poke Doll to get TM31 Mimic, and you can challenge Sabrina's gym.
 
+---
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120628.png">
 
 <big><pre>
@@ -812,7 +857,7 @@ _Defeat Sabrina on Set Mode without using items in battle. (Level 43 Cap)_
 
 Sabrina can be tough, as Psychic has no good counter in this game. What's more, Kadabra and Alakazam often like to use Recover, wiping out any progress you may have made. Enemies don't have PP in this game, so they can use Recover indefinitely. Here's a few suggestions:
 
-* As NimbusSpark suggests, Snorlax is a good option. You can catch one using the Poke Flute (detailed in the next section). Snorlax comes knowing Amnesia, which boosts Special by two stages. After KOing Kadabra, Snorlax can buff up his defenses with Amnesia, and then take down the rest of the Pokemon using Body Slam, exploiting their relatively weak physical defense.
+* As NimbusSpark suggests, Snorlax is a good option. You can catch one using the Poke Flute (detailed in the next section). Snorlax comes knowing Amnesia, which boosts Special by two stages. After KOing Kadabra, Snorlax can buff up his defenses with Amnesia, and then take down the rest of the Pokemon using Body Slam (learned at level 35), exploiting their relatively weak physical defense.
 * Raichu, Jolteon, or Electrode could use Thunder Wave to paralyze Alakazam, lessening the chance that it will successfully use Recover.
 * As rickyplays suggests, you can grab a Dugtrio from Diglett's Cave and use Dig.
 * Dragon Rage (from Gyarados or Charizard) is still a decent option for guaranteed damage.
@@ -833,7 +878,166 @@ As several users state, the solution is (after taking the first warp) to take th
 
 After you defeat Sabrina, get ready to head down to Fuchsia City.
 
+---
+
 ### Soul Badge
+
+There are a couple ways to get to Fuchsia City. West of Celadon City is Cycling Road, spanning Routes 16, 17, and 18. This Route is quick to travers, has a bunch of hidden items, and a trade (Slowbro for Lickitung) on Route 18. I don't think you could have a Slowbro yet, but you'll need to come back when you do.
+
+Meanwhile, south of Lavender Town are Routes 12, 13, 14, and 15. These routes have a long gauntlet of Trainers, which takes longer, but you can get a bunch of XP. Route 12 also contains a house with the Super Rod. Choose whichever way you prefer. Or choose both!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120793.png">
+
+<big><pre>
+[The Sleeper Awakens (5)](https://retroachievements.org/achievement/4419)
+_Use the Pokeflute to awaken and catch Snorlax._
+</pre></big>
+
+**MISSABLE**
+
+Whichever way you go, a sleeping Snorlax will be blocking the way. Use the Poke Flute to awaken them, and then battle and catch them.
+
+Note that if you KO Snorlax, it won't respawn, which is what makes this achievement missable. Thankfully, there are two Snorlaxes, so if you miss one, you can try and catch the other. I would still recommend saving beforehand though, just to be safe.
+
+Snorlax is a very good Pokemon in Gen 1. With his high Attack, he can use Normal-type STAB moves like Body Slam, Double-Edge, and Hyper Beam very effectively. His Special of 65 is just OK, but with access to Amnesia, which boosts Special by 2 stages, Snorlax can become very bulky, and even dish out some major Special damage of his own with moves like Surf.
+
+---
+
+In the gate from Route 15 east of Fuchsia City, you can grab two achievements:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120637.png">
+
+<big><pre>
+[Sharing is Caring (5)](https://retroachievements.org/achievement/108044)
+_Obtain an Exp. All from the Aide in Fuchsia City._
+</pre></big>
+
+Oak's Aide can be found on the second floor of the gate. If you've caught 50 species of Pokemon, you can get the EXP. All, an item that splits EXP evenly between different Pokemon in your party while it's in your bag. This can be useful for making sure your Pokemon stay under a level cap, or for leveling up multiple species of Pokemon to evolve them.
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120639.png">
+
+<big><pre>
+[Unidentified Flying Object (2)](https://retroachievements.org/achievement/108139)
+_Glance at a mysterious bird in the distance using the binoculars._
+</pre></big>
+
+Also on the second floor of the gate are two pairs of binoculars. One of them will show a bird flying in the distance, and will bring up a picture of Articuno.
+
+---
+
+Once you enter Fuchsia City proper, you can either head straight for the Gym or do some exploring first. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120650.png">
+
+<big><pre>
+[Froggy! (5)](https://retroachievements.org/achievement/108043)
+_Obtain all 3 Fishing Rods._
+</pre></big>
+
+If you got the Old Rod in Vermilion City and the Super Rod from the house on Route 12, then you can get this achievement by getting the Good Rod from the house directly to the east of the Warden's.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120643.png">
+
+<big><pre>
+[Defeat Koga (10)](https://retroachievements.org/achievement/4405)
+_Earn the Soul Badge in Fuchsia City._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120642.png">
+
+<big><pre>
+[Ninja Gaiden (10)](https://retroachievements.org/achievement/108062)
+_Defeat Koga on Set Mode without using items in battle. (Level 43 Cap)_
+</pre></big>
+
+After Sabrina, Koga's not so bad. All four of his Pokemon are pure Poison type, so a Psychic type Pokemon can rip him to shreds. The only potentially annoying things are his Muk using Minimize, or his Weezing using Selfdestruct (although at that point you've already won). Here are some tips:
+
+* Kadabra is perfect for this challenge, especially since it learns the incredibly powerful Psychic at level 38. It will likely be able to outspeed and one-shot all of Koga's Pokemon, avoiding the Minimize issue from Muk.
+* A Ground Pokemon can be good, using either Dig or Earthquake. Graveler learns Earthquake at level 36, and Diglett learns it at level 40 (if you delay the evolution). You can also use the Earthquake TM you got in Silph Co., but you may want to hang onto it until the Elite 4 instead (or be careful about who you give it to).
+* Snorlax learns the powerful move Body Slam at level 35, and is a decent option. If you get unlucky, Muk might stack more than one Minimize, though.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120641.png">
+
+<big><pre>
+[Ace of the Maze (5)](https://retroachievements.org/achievement/108057)
+_Navigate through the Fuchsia City Gym without bonking. (Start from Gym Entrance)_
+</pre></big>
+
+This one isn't missable - you can retry by exiting the Gym and entering again. If you look closely, you can see the pattern of the invisible walls on the floor, so it shouldn't be too hard to avoid. As Earthsouls and Sebta mention, hitting walls, trainers, and the edge of the map will void the achievement. Basically, if you hear the "bonk" sound, it voids the achievement. As Vespidcrown suggests, go slowly and tap the button to go one space at a time if you need to.
+
+---
+
+### Volcano Badge
+
+Before entering the Safari Zone, empty out your bag so that you have at least 12 open slots. There are ten optional items you'll need to collect in one run, and two quest items. You need Surf to get one of the items, so you may want to get Surf on the first trip and get the rest on a subsequent trip. If you have a good route, you can get all of them in one trip assuming you've beaten Koga and bring a Pokemon who can learn Surf.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120648.png">
+
+<big><pre>
+[Too Much Water (5)](https://retroachievements.org/achievement/108046)
+_Obtain HM03 Surf from the Safari Zone._
+</pre></big>
+
+Surf is found in a house in the western area. You'll have to loop around through the east and northern areas to get there, though. While you're there, you can also pick up the Gold Teeth if you'd like **but don't pick up any other items,** as you'll need to get the rest in one visit. If you want, with the rest of your time you can try fishing for Magikarp with the Old Rod for [Getting Your Money's Worth](https://retroachievements.org/achievement/108047) (see the [Safari Zone Achievements](#safari-zone-achievements)).
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120647.png">
+
+<big><pre>
+[No Item Left Behind (10)](https://retroachievements.org/achievement/108045)
+_Collect all optional Items in the Safari Zone in a single Safari Hunt. (No resetting)_
+</pre></big>
+
+There are ten optional items in the Safari Zone. Try to take them area by area. [zerokid's guide](https://gamefaqs.gamespot.com/gameboy/367023-pokemon-red-version/faqs/64175/safari-zone) has excellent maps of each area.
+
+
+- [ ] FIELD ITEM – Safari Zone Center – Nugget
+
+- [ ] FIELD ITEM – Safari Zone East – Carbos
+
+- [ ] FIELD ITEM – Safari Zone East – Max Potion
+
+- [ ] FIELD ITEM – Safari Zone East – TM37 (Egg Bomb)
+
+- [ ] FIELD ITEM – Safari Zone East – Full Restore
+
+- [ ] FIELD ITEM – Safari Zone North – TM40 (Skull Bash)
+
+- [ ] FIELD ITEM – Safari Zone North – Protein
+
+- [ ] FIELD ITEM – Safari Zone West – TM32 (Double Team)
+
+- [ ] HIDDEN ITEM – Safari Zone West – Revive
+
+!()[https://www.smogon.com/oi/rby_item_43.png]
+
+- [ ] FIELD ITEM – Safari Zone West – Max Potion
+
+- [ ] FIELD ITEM – Safari Zone West – Max Revive
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120646.png">
+
+<big><pre>
+[Performance Enhancement Disk (5)](https://retroachievements.org/achievement/108048)
+_Obtain HM04 Strength from the Safari Zone Warden in Fuchsia City._
+</pre></big>
+
+---
+
+After your adventure in the Safari Zone, give the Gold Teeth to the Warden in his house east of the Pokemon Center. He'll give you the HM04 Strength in return. Make sure you grab the item that's nearby!
+
+Slowpoke is a decent choice for a second HM Friend - it can learn Strength, Surf, and Flash. You can grab one in the Safari Zone (if you're not sick of it yet), or a higher-leveled one in the Seafoam Islands coming up.
+
+Now that you have Surf, you can either head on to the Seafoam Islands, or you can backtrack to the Power Plant on Route 10, north of Lavender Town. In both locations you can capture a legendary bird Pokemon - Articuno and Zapdos, respectively. [The easiest way to catch legendary Pokemon in this game](https://www.dragonflycave.com/mechanics/gen-i-capturing#english) is to inflict them with a status and chuck Ultra Balls. Sleep is ideal, but even Paralysis gives a ~10% catch chance at full HP. Make sure you save before you battle them - if you KO them, they won't come back! 
+
+If you do end up going to the Power Plant, make sure you battle and defeat (or catch) the Electrodes disguised as items - clearing them all is required for an achievement.
+
+---
+
+Cinnabar Island has a bunch of things to do. First of all, you can head to the Pokemon Lab, which contains a scientist who can revive your fossil Pokemon! If you've received every gift Pokemon so far, the [It's Present](https://retroachievements.org/achievement/108052) achievement should pop. The lab also contains our final three in-game trades for [No ~Multi~ Set Required](https://retroachievements.org/achievement/108053). The three trades are Venonat for Tangela, Raichu for Electrode, and Ponyta for Seel. Venonat can be caught in a lot of places, and Ponyta can be caught in the Pokemon Mansion here on Cinnabar Island. If you don't want to evolve your own Raichu, you can find wild Raichu in Cerulean Cave in the postgame, and in the Power Plant in Blue version (in place of Electabuzz). Details for these two achievements are located in [Adventure Achievements](#adventure-achievements).
+
 
 
 
@@ -851,6 +1055,46 @@ Empty Dummy Step, remove if unnecessary.
 
 ### Adventure Achievements
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120801.png">
+
+<big><pre>
+[It's Present (5)](https://retroachievements.org/achievement/108052)
+_Claim all 6 Gift Pokemon. (Including Revived Fossils and Magikarp)_
+</pre></big>
+
+As Jayzor notes, the 6 Gift Pokemon are:
+
+* [ ] The Magikarp from the Salesman in the Mt. Moon Pokecenter (stretching the definition of the word "gift").
+* [ ] Eevee from the Celadon Mansion (enter through the back).
+* [ ] Lapras from a Silph Co employee in the same room as the Rival Battle.
+* [ ] Hitmonchan or Hitmonlee, from the Saffron City Dojo.
+* [ ] Omanyte/Kabuto from the fossil you got at the end of Mt. Moon, revived in the lab on Cinnabar Island.
+* [ ] Aerodactyl, from the Old Amber you can get from the Pewter City Museum. Revived in the lab on Cinnabar Island.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120894.png">
+
+<big><pre>
+[No ~Multi~ Set Required (5)](https://retroachievements.org/achievement/108053)
+_Complete all 9 in-game trades._
+</pre></big>
+
+The [9 trades](https://bulbapedia.bulbagarden.net/wiki/In-game_trade#Pok%C3%A9mon_Red_and_Green_(Japan),_Pok%C3%A9mon_Red_and_Blue_(Western)) are:
+
+* [ ] Abra for MARCEL the Mr. Mime on the east side of Route 2 north of Viridian City.
+* [ ] NidoranM for SPOT the NidoranF in the Route 5 Underground Pass terminal south of Cerulean Cty
+* [ ] Nidorino for TERRY the Nidorina in the east gate on Route 11 east of Vermilion City
+* [ ] Slowbro for MARC the Lickitung in the gate on the west side of Route 18 west of Fuchsia City
+* [ ] Poliwhirl for LOLA the Jynx in the house west of the Pokemon Center in Cerulean City.
+* [ ] Spearow for DUX the Farfetch'd in a house southeast of the Pokemon Center in Vermilion City
+* [ ] Raichu for DORIS the Electrode in the Pokemon Lab on Cinnabar Island
+* [ ] Venonat for CRINKLES the Tangela in the Pokemon Lab on Cinnabar Island
+* [ ] Ponyta for SAILOR the Seel in the Pokemon Lab on Cinnabar Island
+
+
+
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120913.png">
 
 <big><pre>
@@ -865,7 +1109,7 @@ This achievement includes all TMs and HMs on this list except for the two on the
 
 
 
-
+---
 
 
 ### Catch 'em All Achievements
@@ -919,8 +1163,9 @@ You'll need to catch all the Pokemon possible on a single cartridge (without gli
   * e.g. if you are playing Blue Version, you wouldn't need to get Ekans, Arbok, Oddish, Gloom, Vileplume, Mankey, Primeape, Growlithe, Arcanine, Scyther, or Electabuzz
 * Mew
 
-If you're counting, that's 27 Pokemon you don't have to get, giving us our final total of 124. Some people have reported difficulty in getting this to pop, so I took a look at the achievement logic to see the specific requirements. I'm not a developer, but from what I understand, if you catch any Pokemon you're not "supposed" to have (except for Mew), it will prevent you from getting the achievement **no matter how they were acquired**. For instance, if you have two different starters, two Eeveelutions, or any of the version exclusives from the opposite version, the achievement will permanently be unobtainable unless you start a new save file. This is true even if you encounter them via a glitch instead of trading for them - all the achievement cares about is the "caught" status in the Pokedex.
+If you're counting, that's 27 Pokemon you don't have to get, giving us our final total of 124. Some people have reported difficulty in getting this to pop, so I took a look at the achievement logic to see the specific requirements. I'm not a developer, but from what I understand, if you catch any Pokemon you're not "supposed" to have, it will prevent you from getting the achievement **no matter how they were acquired**. For instance, if you have two different starters, two Eeveelutions, or any of the version exclusives from the opposite version, the achievement will permanently be unobtainable unless you start a new save file. This is true even if you encounter them via a glitch instead of trading for them - all the achievement cares about is the "caught" status in the Pokedex.
 
+---
 
 ### Game Corner Achievements
 
@@ -1040,8 +1285,65 @@ Note that you do need Porygon for the Pokedex, so don't reset afterwards to get 
 
 ### Safari Zone Achievements
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120645.png">
+
+<big><pre>
+[Getting Your Money's Worth (5)](https://retroachievements.org/achievement/108047)
+_Catch 10 Pokemon in a single Safari Hunt. (No resetting)_
+</pre></big>
+
+Before you head in, it's probably a good idea to switch to a new Pokemon Box so you don't run out of space halfway through.
+
+As several users note, pretty much the only feasible way to do this is to catch Magikarp. Each ball thrown has about a 30% chance to catch Magikarp, so it's unfortunately just a matter of RNG. Thankfully, getting 10 magikarp isn't too unlikely - there's about a 35-40% chance you'll be able to do it within 30 balls. Don't bother throwing rocks - as 14ausher notes, rocks don't boost Magikarp's catch rate because it's already maxed out.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120644.png">
+
+<big><pre>
+[Have Fun (25)](https://retroachievements.org/achievement/108177)
+_Catch Chansey, Scyther or Pinsir, Tauros and Kanghaskan in the Safari Zone in one emulator session. (Multiple Safari Hunts are fine)_
+</pre></big>
+
+First of all, let's clarify what it means by one emulator session. You can do a soft reset by pressing A+B+START+SELECT, but don't press the reset button on the emulator. You can use as many Safari Hunts as you want, or you can soft-reset after each one to save Pokedollars if you'd like.
 
 
+Four Pokemon doesn't seem that bad, but these are four of the rarest and hardest to catch Pokemon in the Safari Zone. Thankfully, there are a few things we can do to even the odds a little bit.
+
+* The first thing is the Repel Trick. When you use a Repel, you will only encounter wild Pokemon who are of a higher or equal level to the Pokemon in the first slot of your party. So, if you strategically place a Pokemon with a specific level in the front of your party, you can eliminate lower level encounters and give yourself a greater chance of finding the Pokemon you want. If you need a Pokemon with a specific level, you can probably find one in the Safari Zone itself. This trick does require a bit more effort
+* The second thing is to strategically choose which area you're looking in. Each Pokemon has one area with a 4% encounter rate and one area with a 1% encounter rate. Obviously, we're going to want to go to the area with the 4& encounter rate for the Pokemon we're trying to catch.
+* The third thing is to use the soft reset by pressing A+B+START+SELECT. If you save right when you get to the patch of grass you're hunting in, you can soft reset when your steps run out and get right back into the action instead of walking from the entrance again. This will save a ton of time, effort, and Pokedollars in the long run.
+* The final thing is not to bother with rocks or bait. To make [a long story short](https://www.dragonflycave.com/mechanics/gen-i-safari-zone), the best strategy in the Safari Zone is just to keep throwing balls. If you run low on Safari Balls it might actually be better to throw a rock or two for certain Pokemon, but because we'll be using a lot of steps to generate each encounter, it's unlikely that you'll get low enough for it to matter. You can use the calculator at the bottom of that page to see the odds for yourself, if you'd like.
+
+
+With these four tips in mind, here's tips for each individual Pokemon:
+
+**TAUROS**
+
+* Found in Area 3 (west) at level 26
+* 6.62% chance of catching per ball, 12.09% chance of catching before it runs away
+
+**CHANSEY**
+
+* Found in Area 2 (north) at level 26
+* 4.07% chance of catching per ball, 13.78% chance to catch before it runs away
+
+**SCYTHER/PINSIR**
+
+* Found in Central Area (entrance) at level 23
+* Pinsir in Blue, Scyther in Red
+* Pinsir: 6.62% chance of catching per ball, 16.18% chance of catching before it runs away
+* Scyther: 6.45% chance of catching per ball, 13.62% chance of catching before it runs away
+
+**KANGASKHAN**
+
+* Found in Area 1 (east, aka Central Area East) at level 25
+* 6.62% chance of catching per ball, 14.62% chance of catching before it runs away
+
+
+If you use speedup liberally and the soft reset trick mentioned above, it should make this grind a lot more manageable. If you need to pause, you can minimize the emulator, but **don't close it or close the game** or else you'll have to start all over again.
+
+Have fun!
+
+(Thanks to many users in the comments for sharing strategies, including but not limited to lordpsycho, mquay2, Lestatfrost, TindalosKeeper, Cavi3D, MarvellousDazza, Greatscoot, Eliaaa, and Loran)
 
 ### Battle Achievements
 
