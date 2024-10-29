@@ -1,4 +1,5 @@
 
+
 ## 1) Introduction
 This guide is only going to cover one achievement. That is because it is easily the hardest achievement in the set (and one of the hardest in any core set period imo). If you can complete it, you can complete the other achievements with ease.
     
@@ -24,7 +25,7 @@ This guide will be split into these sections:
  - **Weapons**: Covers each weapon and the most effective way to utilize them
  
  - **Advanced Attacks**: Covers each move that requires a d-pad combo and how to most effectively utilize them
- - **AI Behavior**: Covers the patterns of all AI opponents (besides bosses) and discusses which to focus on and which to ignore. 
+ - **AI Behavior**: Covers the patterns of all AI opponents (besides bosses) and discusses which to focus on. 
  - **Sweet Tooth**: Advice specific to using Sweet Tooth effectively
  - **Levels**: Covers strategies specific to each level and for both bosses.
  
@@ -43,6 +44,7 @@ This guide will be split into these sections:
 **Homing** 
 	 
 - Good damage and great homing capabilities. Can also knock enemies back. Definitely get these when you can.
+- These are the ideal weapon for Holland as they're decently damaging while not requiring that you focus on aiming while simultaneously dodging all of the enemies.
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/fJFjSiT_d.webp?maxwidth=760&fidelity=grand">   
 
@@ -61,7 +63,8 @@ This guide will be split into these sections:
 
 
 **Remote**
-- Detonate them on slopes and around groups of enemies to maximize damage
+- If detonated on slopes, their damage is tripled.
+- Also very effective against groups of enemies.
 
 <img align="left" width="72" height="72" src="https://i.imgur.com/FT63CwD_d.webp?maxwidth=760&fidelity=grand">   
 
@@ -86,13 +89,14 @@ The color of the energy bar indicates which moves you have enough energy to use.
 	- Use this to ram opponents and rack up massive damage.
 	- You can use multiple freezes in a row to keep opponents frozen for long periods
 -  **Napalm:** Right, Left, Up
-	- Can be used at Green bar
+	- Usable at Green bar
 	- Best combined with freeze to do a lot of damage
 	- Also useful for hitting enemies not directly in your line of sight
 -   **High Jump:** Up, Up, Left
-	- Usable with Green or Yellow bar
+	- Usable at Green or Yellow bar
 	- You can reach places you never thought possible with this move. I recommend going into challenge mode and experimenting to see where you can go using this move.
 -   **Energy Shield:** Up, Up, Right
+	- Usable at Green bar 
 	- Makes you invulnerable from enemy attacks for 3 seconds
 	- Useful when you're low on health
 	- Particularly useful against Spectre's special
@@ -110,7 +114,7 @@ The color of the energy bar indicates which moves you have enough energy to use.
 	- Useless, the AI sees right through it
 -   **Minion's Special:** Up, Down, Up, Up, R2. You can hold R2 while pressing Up, Down, Up, Up, also. 
 	- Does a large amount of damage but requires 90% of your meter. I would only recommend using this if there are no other enemies around as it leaves you without energy for a shield or freeze.
--   **Weapons for Health:** Down, Up, Right, Left, Up, Up, Down, Down  
+-   **Weapons for Health:** Down, Up, Right, Left, Up, Up, Down, Down
 	- Sacrifices all your weapons to refill health. The health gained is proportional to the amount of weapons you have.
 	- I generally find it better to just use your weapons to kill the enemy instead of using this code, but it is useful to know this code if you're low on health and all the pickups are gone.
 
@@ -151,9 +155,7 @@ The color of the energy bar indicates which moves you have enough energy to use.
 **Shadow:** 
 
  - Spams his special from his rear and front constantly. This special
-   can shred your health in an instant if you get too close. Kill Shadow
-   as quickly as possible by either ramming his sides or damaging him
-   from a distance to prevent this from happening.
+   can shred your health in an instant if you get too close; however, if you manage to ram him and lock him in place before he fires off a special, he likely won't be able to burst fire you. If his health is low, just pick him off at a distance to avoid this happening. Also, be very cautious around slopes, as his special damage is tripled when detonated on them.
 
   
   <img align="left" width="90" height="90"  src="https://lh3.googleusercontent.com/pw/AM-JKLVAIp7qKYojF4CP82unM-OXM2wfl2IL5xGpKsZQCHZmZTmtym7hHP-vTmhhz2oTkbEGk1kK_7K4aZx7-vOyyE9okVLG2Uta3pb9tpIbDgRLSMmyL6NYrFeHWZ1oVHEl0sKmKmsq-clUsYxvUSJae7g=w800"> 
@@ -214,17 +216,17 @@ The color of the energy bar indicates which moves you have enough energy to use.
   
   **Warthog:** 
 
- - Very tanky but has a low dmg special. Only dangerous if you're at low
+ - Very tanky but has a low dmg special. Recommend having a decently sized inventory or a full energy bar before fighting him if he's at full health. Only dangerous if you're at low
    health as his special has good homing capabilities and travels far.
+
 <img align="left" width="90" height="90"  src="https://lh3.googleusercontent.com/pw/AM-JKLWqQPi6dqbJyAToIIAv86fk7p1bWJ02Ri6NYiSe4BhLwUXj76VliU_LTU9LJhlk5pRj5AfSFmEPbSYR9I7h3ia7q5uT1uU6e_gkGNLYC8JfZ1KowXVvzTZOe2eQTgUtK6zeccPfmG0werGIbRX2X1BN=w800"> 
 
-
- **Thumper:** 
-- His special does a massive amount of damage, but as long as you avoid
+**Thumper:** 
+ 
+ - His special does a massive amount of damage, but as long as you avoid
    the front of his vehicle, the special is a non-issue. He likes to
    spam napalm and can hit some surprisingly accurate shots, so be ready
    to shield those. Other AIs take priority over him.
-
 
 <img align="left" width="90" height="90"  src="https://lh3.googleusercontent.com/pw/AL9nZEWA9RRnuvHlaj_WPILHDhIzK0AcyeMK-niL-8rmBQSMlBUHxC4kHStP5jlpn6p4yrv8QJ4GSEIZzWVfRa66xyqQOvSkgj23PIBEjk4_MUOD3MSqVpbE42ObfYFs1QcPMvb9mAXRHw4O94OiPepUlamv=w800"> 
   
@@ -232,7 +234,7 @@ The color of the energy bar indicates which moves you have enough energy to use.
 
  - Likes fire missiles, napalm, ricochets, and front + rear freezes. Nothing too
    difficult to deal with, but be careful near cliffs to not get hit by
-   those ricochets. Also, avoid his front so he doesn't trigger his special
+   those ricochets. Also, avoid his front so he doesn't trigger his special.
 
 
 <img align="left" width="90" height="90"  src="https://lh3.googleusercontent.com/pw/AM-JKLXOy5d9Gc8h6WT2HamNp6U5LH7J8RqgURg_qgTMYOMY_jtzw23OsVsYAPgN9yYUkCRIQ0CaJyE-IScGVAObE3qz5br-UGQXv8Bze-lN93_nMOvUdAM7sANFIIC-p9gXluLgFCn6Jqxr-v7mYXYIe0P7=w800">
@@ -250,7 +252,9 @@ The color of the energy bar indicates which moves you have enough energy to use.
 
 ## 6) Sweet Tooth
 
+
 <img align="left" width="370" height="370" src="https://lh3.googleusercontent.com/pw/AM-JKLVqBIHeLIoR0hspTnoep9bt0u7mNfSDwcSeBFI18MbtYIvDYadiSrYBeVsacTsCpgeqqhB5DmP559giwlMfP5xk-KfLL3Aj1BE0tVhMzuO9ImDIr7RHypdzBZNPmuqlvbUiWfUWoVHRjajglffCd24A=w700">
+
 
 Sweet Tooth is a heavy character with low speed but good armor and great ram damage. His special does decent damage, has decent homing, regenerates quickly, and locks enemies in place, making it easy to rack up ram damage on them.  
 
@@ -282,9 +286,10 @@ A few recommendations for Sweet Tooth
   **Moscow**
 
 - Use a remote in the middle of the arena to destroy the ramps and reveal pickups
-	- If Slam is in the level, he will often drive into the center, so not detonating the remote immediately is a good way to damage him.
+- If Slam is in the level, he will often drive into the center, so not detonating the remote immediately is a good way to damage him.
 - You can also use the remotes on the slopes to deal significant damage to enemies, especially if they're in a group. 
 - Don't be hesitant to grab the health pickups, chances are the AI will pick them up and regain health if you don't do it first.
+- If you pickup the lightning, make sure to use it before you exit the level. If you don't, it will be stuck in your inventory and the max amount of weapons you can carry will be lowered.
 		 
 <img align="left" width="120" height="120" src="https://i.imgur.com/fuWuDfe.png"> 
 
@@ -296,7 +301,9 @@ A few recommendations for Sweet Tooth
 	 
 - You can camp in the Eiffel Tower and ambush enemies once they teleport in. 
 	- Enemies can take forever to follow you sometimes, so this isn't always viable.
-- You can also access the rooftops by using Turbo on the top of the cathedral
+- The cathedral is also a good place to ambush enemies
+- You can access the rooftops by using Turbo on the top of the cathedral
+
 
  <img align="left" width="120" height="120" src="https://i.imgur.com/KAFGGa6.png "> 
  
@@ -311,9 +318,9 @@ A few recommendations for Sweet Tooth
 
  **Minion**
 - There are two methods I find to be most effective for dealing with Minion
-	- The safe way is to hide in one of the two secret rooms with either the 3 switches or a remote and shoot at him until he dies
-	- The quicker yet more risky way is to lay a series of mines ended with a remote on the bridge to shred his health
-		- Make sure that Minion starts firing at you before you leave the bridge. This indicates that Minion is close enough that damage falloff won't negate your damage.
+- The safe way is to hide in one of the two secret rooms with either the 3 switches or a remote and shoot at him until he dies
+- The quicker yet more risky way is to lay a series of mines ended with a remote on the bridge to shred his health
+- Make sure that Minion starts firing at you before you leave the bridge. This indicates that Minion is close enough that damage falloff won't negate your damage.
  
  <img align="left" width="120" height="120" src="https://i.imgur.com/LrnbugR.png"> 
 
@@ -330,7 +337,7 @@ A few recommendations for Sweet Tooth
   - Go into the teleporter and wait for enemies to follow you. Use the ricochets to knock the enemies off the stage
 - If you have less than six ricochets, destroy the red tower to get an additional two.
 - If you hear enemies crashing into each other, then you will have to go back into the teleporter and fight them so they get unstuck. You can either continue fighting them or use the teleporter again depending on how confident you are.
-- If you're low on turbo, pick some up in the ditch. Also pickup homing missiles and remotes. They are all essential for Holland.
+- If you're low on turbo, pick some up in the ditch. Also pickup a large amount homing missiles and some remotes. They are all essential for Holland.
 
 <img align="left" width="120" height="120" src="https://i.imgur.com/TrPcPZf.png"> 
 	 
@@ -347,9 +354,10 @@ A few recommendations for Sweet Tooth
  
  **Hong Kong**
 - The subways have a lot of turbo and a health pickup. As long as Spectre is dead, it is a great place to refill supplies and get your bearings (the AI will chase you in here eventually, so don't linger for too long)
-  - KILL SPECTRE ASAP. He will make it impossible to navigate the subways if you don't.
-  - The AI loves to team up on you in this level. Keep an eye on your radar for any enemy ambushes.
-  - If you had an easy run in Holland, get ready for some bullshit to happen on this map. That's just how this game works.
+- The harbor and temple areas are also great for getting good pickups 
+ - KILL SPECTRE ASAP. He will make it impossible to navigate the subways if you don't.
+ - The AI loves to team up on you in this level. Keep an eye on your radar for any enemy ambushes. 
+ - If you had an easy run in Holland, get ready for some bullshit to happen on this map. That's just how this game works.
 
 <img align="left" width="120" height="120" src="https://lh3.googleusercontent.com/pw/AM-JKLVcC9eitoIHTqIbHQJN4vIRL13Ni2JB65wuSd2fkNK_5Gp43Mu_L4bR3rEHRBLcsvgU0CnykCBXlPtnDMkm_GgIqxVMYfygw4VEdh8ctEQ_snnDrHvG2YwhMmQ0rjonF6RLRY6sSYD6VcBoOX85j6fp=w800"> 
 
@@ -370,4 +378,4 @@ A few recommendations for Sweet Tooth
   - [Bigslick](https://retroachievements.org/user/Bigslick), [Mr.
    BPD](https://www.youtube.com/@mr.bp-dcbg), and [Dolphin-Chunks](https://www.youtube.com/@dolphin-chucks4739) for some of the strategies and information used. 
 - [ESOModelViewer](https://esomodelviewer.com/twisted-metal) for the vehicle images
-- This is where you can find the loading screens: [here](https://imgur.com/gallery/tm2-loading-screens-V8m5UCG), and where you can find the weapons images: [here](https://imgur.com/gallery/tm2-weapons-a5kYOsK)
+-  You can find the loading screens: [here](https://imgur.com/gallery/tm2-loading-screens-V8m5UCG), and the weapons images: [here](https://imgur.com/gallery/tm2-weapons-a5kYOsK)
