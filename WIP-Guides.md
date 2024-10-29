@@ -17,6 +17,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |Open Season|[Almost Complete]((WIP)-Open-Season-(GBA))|[12833](https://retroachievements.org/game/12833)
+|\~Hack~ Pokémon Sword and Shield Ultimate Plus|[WIP](Pokemon-Sword-and-Shield-Ultimate-Plus)|[18985](https://retroachievements.org/game/18985)
 |\~Hack~ Pokémon Unbound|[WIP]((WIP)-Pokemon-Unbound-(Hack)-(Game-Boy-Advance))|[17530](https://retroachievements.org/game/17530)
 
 ### SNES/Super Famicom
