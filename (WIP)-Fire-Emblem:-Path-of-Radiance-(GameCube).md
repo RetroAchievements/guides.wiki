@@ -56,7 +56,7 @@ Among these missable achievements, there are some achievements that need an earl
 _Clear 'Prisoner Release' without alarming the guards_
 </pre></big>
 
-**Chapter 10: Prisoner Release** - This achievement can be more difficult if you're also planning on recruiting the other units and getting all the chests. At most, you need Volke, the thief you'll recruit in this same chapter, Ike, to talk to 2 of the units you can recruit, all 3 of your mounted units for their high movement to carry everyone throughout the map (Marcia, Titania, Oscar). You'll also need Titania (or Oscar if he's stronger), and another unit who is capable of dealing as fast as possible with the boss of the map, who is an armored unit.
+**Chapter 10: Prisoner Release** - This achievement can be more difficult if you're also planning on recruiting the other units and getting all the Chests. At most, you need Volke, the thief you'll recruit in this same chapter, Ike, to talk to 2 of the units you can recruit, all 3 of your mounted units for their high movement to carry everyone throughout the map (Marcia, Titania, Oscar). You'll also need Titania (or Oscar if he's stronger), and another unit who is capable of dealing as fast as possible with the boss of the map, who is an armored unit.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460508.png">
 
@@ -640,7 +640,7 @@ Each unit has different stats that can determine each one's strenght and weaknes
 
 ### Stat Boosters
 
-These items can increase a certain stat by some points after usage. These can be useful if you feel like a unit is lacking in a certain stat, or if they could use more points in a specific stat to be able to do something. There are only a certain amount of them throughout the game, and can be found either in chests or on enemies.
+These items can increase a certain stat by some points after usage. These can be useful if you feel like a unit is lacking in a certain stat, or if they could use more points in a specific stat to be able to do something. There are only a certain amount of them throughout the game, and can be found either in Chests or on enemies.
 
 | Item | Effect |
 |:--|:--|
@@ -958,8 +958,8 @@ None
 
 **Items**\
 Beginning of chapter - 4x ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword (Ike will start with these if you skip the tutorial in this chapter, otherwise just 1)\
-![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (House) - ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
-![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) (House) - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe\
+![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (Building) - ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
+![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) (Building) - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Boss, Zawana) - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe
 
@@ -997,7 +997,7 @@ None
 
 ### Strategy
 
-Top right house is impossible to save, so don't you bother trying to save it. For the top left house, especially on hard, it requires one of the Knights to reach it in time before the bandits do. Send Titania there, as she can easily kill any bandit there by herself, making it safe to grab the Seraphic Robe. This can also make sure that Titania won't steal kills to other units so they get more EXP, but do use her if you feel like you're in danger (though if you are, consider using a Vulnerary). It's best to put Oscar and Ike at the center, while Boyd stays behind to kill the Fighter that is south, and then send him to the center when possible.
+Top right Building is impossible to save, so don't you bother trying to save it. For the top left Building, especially on hard, it requires one of the Knights to reach it in time before the bandits do. Send Titania there, as she can easily kill any bandit there by herself, making it safe to grab the Seraphic Robe. This can also make sure that Titania won't steal kills to other units so they get more EXP, but do use her if you feel like you're in danger (though if you are, consider using a Vulnerary). It's best to put Oscar and Ike at the center, while Boyd stays behind to kill the Fighter that is south, and then send him to the center when possible.
 
 The boss can be easily defeated by Titania, but consider sending Ike instead, so that he gets some EXP out of it. Seize the mansion after defeating Zawana, and you've cleared your first chapter and earned [Fresh Member of the Greil Mercenaries](https://retroachievements.org/achievement/394770).
 
@@ -1103,7 +1103,7 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Bandit) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
 ![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
-![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (House) - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
+![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (Building) - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
 
 ***
 
@@ -1142,7 +1142,7 @@ None
 
 ### Strategy
 
-If you go past the green line on the map above, past the house on the right, Marcia will appear, near some enemy units. If you want to recruit her in a later chapter and earn the corresponding achievement, [On Wings](https://retroachievements.org/achievement/394828), you need to make sure that Ike talks with her in this chapter, so that she retreats from the map and survives. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shinon and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
+If you go past the green line on the map above, past the Building on the right, Marcia will appear, near some enemy units. If you want to recruit her in a later chapter and earn the corresponding achievement, [On Wings](https://retroachievements.org/achievement/394828), you need to make sure that Ike talks with her in this chapter, so that she retreats from the map and survives. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shinon and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
 
 Once you've made sure to talk with Marcia, simply defeat all of the enemies on the map to get the EXP to your units, and then defeat the boss, with either Ike or Titania. The boss this time has and Hand Axe, letting him attack from a distance of 2 spaces. Just be aware of that if Ike needs to heal.
 
@@ -1489,11 +1489,11 @@ Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
 This map will have many Soldiers and also a bunch of Knights on the map. They can get a bit overwhelming even for Titania, so you have to take it one step at a time to eliminate all of them. Soren will help you against the Knights, since they have low RES, so will Boyd if you give him an Hammer. Make sure to not cross the orange line drawn on the map, or even more units will appear, including Mages that can be dangerous to your units with low RES (Boyd, Ike).
 
-The first reinforcement happens after turn 1, which is a lone Thief to the lower-left side of the map. These units aren't exactly dangerous to you, but they can steal items contained in the chests on the map, to then run away from the map with the items. You need to make sure to eliminate this thief, and Oscar and Titania are the only ones with enough Movement to reach it fast, although you need to make sure that the others catch up to them as soon as possible for assistance. You can also retrieve the items they hold by killing the thief, but you can only get one stolen item on them, and if they have two or more, the other items are lost.
+The first reinforcement happens after turn 1, which is a lone Thief to the lower-left side of the map. These units aren't exactly dangerous to you, but they can steal items contained in the Chests on the map, to then run away from the map with the items. You need to make sure to eliminate this thief, and Oscar and Titania are the only ones with enough Movement to reach it fast, although you need to make sure that the others catch up to them as soon as possible for assistance. You can also retrieve the items they hold by killing the thief, but you can only get one stolen item on them, and if they have two or more, the other items are lost.
 
-This will be especially important in future maps that have Thieves, as some achievements will require you to open the chests before any enemy Thief does.
+This will be especially important in future maps that have Thieves, as some achievements will require you to open the Chests before any enemy Thief does.
 
-Before the thief appears, Mia, a Myrmidon, will appear on the right side of the map as a green unit. She will try to move in the current Ike's location by herself to talk with him and auto-recruit herself. For convenience sake, put Ike near to where she will appear, so that she'll be available right away on the next turn and not have you waste an action on Ike. This can also let you move Ike towards the room near there to kill the Fighter in there and then the Soldier to get the Key and grab the chest with an Armorslayer in it. Recruiting Mia will also get you the achievement [Heya, Boss!](https://retroachievements.org/achievement/394822).
+Before the thief appears, Mia, a Myrmidon, will appear on the right side of the map as a green unit. She will try to move in the current Ike's location by herself to talk with him and auto-recruit herself. For convenience sake, put Ike near to where she will appear, so that she'll be available right away on the next turn and not have you waste an action on Ike. This can also let you move Ike towards the room near there to kill the Fighter in there and then the Soldier to get the Key and grab the Chest with an Armorslayer in it. Recruiting Mia will also get you the achievement [Heya, Boss!](https://retroachievements.org/achievement/394822).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460418.png">
 
@@ -1502,7 +1502,7 @@ Before the thief appears, Mia, a Myrmidon, will appear on the right side of the 
 _Recruit Mia_
 </pre></big>
 
-The boss of this map, Baulmer, will appear only when you cross the orange line on the map. He won't move from where he is, but he is guarded by 2 Myrmidons, a Knights, and a Priest, on top of the 2 Knights in front and another 2 appearing to the left. However, Shinon and Gatrie will also appear on the map, outside of the room with the 2 chests. Gatrie especially will be very useful to block the entrance, while Shinon can kill the Soldier in the room, grab the key and open the chests, or go down and help the other units in killing the rest of the enemies.
+The boss of this map, Baulmer, will appear only when you cross the orange line on the map. He won't move from where he is, but he is guarded by 2 Myrmidons, a Knights, and a Priest, on top of the 2 Knights in front and another 2 appearing to the left. However, Shinon and Gatrie will also appear on the map, outside of the room with the 2 Chests. Gatrie especially will be very useful to block the entrance, while Shinon can kill the Soldier in the room, grab the key and open the Chests, or go down and help the other units in killing the rest of the enemies.
 
 After taking care of all the enemies carefully, you can go and kill the boss. Make sure that the units have enough HP to take another hit next turn, especially Ike with his low RES, and to remember to use ranged weapons anyway, like the Short Spear or the Hand Axe, or Shinon's Bows. After killing every enemy on the map, there will be some cutscenes, and then you'll earn the achievement, [Reunited](https://retroachievements.org/achievement/394821).
 
@@ -1654,8 +1654,8 @@ Complete the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 ### Items
 
 ![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff, Boss) - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll\
-![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) (House) - ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore\
-![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) (House) - ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
+![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) (Building) - ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore\
+![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) (Building) - ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
 
 ***
 
@@ -1673,7 +1673,7 @@ Complete the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 
 **Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/55357b9b-0aea-46e8-8d45-a095f06e3acf) Turn 5:\
-![N-Red](https://github.com/user-attachments/assets/f5e75b58-2b8c-41b3-9f16-a6e86b0512ad) Nedata (Bandit) and 2x Bandits to the north, near where the houses are.\
+![N-Red](https://github.com/user-attachments/assets/f5e75b58-2b8c-41b3-9f16-a6e86b0512ad) Nedata (Bandit) and 2x Bandits to the north, near where the Buildings are.\
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/c24a2a9e-80e0-4e0b-8f17-266ed5aadd33) Turn 8:\
 2 Bandits in the same spot as the previous reinforcement.\
 ![Reinforcement - Red](https://github.com/user-attachments/assets/65637681-8a42-4de9-8862-a1ab8b7e1abf) When crossing the red line, near the boss' location:\
@@ -1717,7 +1717,7 @@ Complete the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 
 Lethe and Mordecai will be yellow units for this chapter. You can't directly control them, but you can use the Order command to tell them where to go and what to do. If you don't give them any orders, they'll default to Roam, meaning they'll go around the map to kill any enemy unit. They may be strong units, but they can risk to be killed once their transformation runs out. Make sure to give them Orders and to keep an eye on them.
 
-You need to be fast to reach the two houses top-left, before the Bandits get to them. Anyone strong enough that is on foot will do well here (Boyd, Ike, Soren), since the terrain will lower the movement of your Knights. Also have a healer (Mist or Rhys) accompanying them, in case you'll get poisoned often. One other thing to do is to also command both Lethe and Mordecai to move right in front of the entrance of the house farther away. Doing this, they can help you eliminated some enemy units to the north, while also protectic the houses. You also wouldn't want them to randomly roam around the map, because they might accidentally trigger the reinforcement near the boss, and possiblt die due to their transformation running out, or Mordecai getting constant attacked twice by the Myrmidons.
+You need to be fast to reach the two Buildings top-left, before the Bandits get to them. Anyone strong enough that is on foot will do well here (Boyd, Ike, Soren), since the terrain will lower the movement of your Knights. Also have a healer (Mist or Rhys) accompanying them, in case you'll get poisoned often. One other thing to do is to also command both Lethe and Mordecai to move right in front of the entrance of the Building farther away. Doing this, they can help you eliminated some enemy units to the north, while also protectic the Buildings. You also wouldn't want them to randomly roam around the map, because they might accidentally trigger the reinforcement near the boss, and possiblt die due to their transformation running out, or Mordecai getting constant attacked twice by the Myrmidons.
 
 The "boss", Nedata, is very tanky and also kind of strong, so make sure to have eliminated all the other enemies and that your units are healthy enough to take some hits from him. You can use Soren or Ilyana to attack him from afar, since he won't be able to respond to ranged attacks. That would make it safer to kill him with your closed range units. Also, make use of the fact that his movements, and the Bandit's, is reduced when moving on sea, making it easier to block his way.
 
@@ -1840,16 +1840,16 @@ The following is a video example of one of the ways to complete the map with ste
 
 Requirements for this solution:
 * Ike, to recruit the 2 units that require speaking with him;
-* Volke, to open the cages and the chests;
+* Volke, to open the cages and the Chests;
 * One of your strongest unit, to kill the boss of the map. This can be Soren with high enough SPD, Boyd with an Hammer, Mia with an Armorslayer with enough STR. They'll be assisted by the mounted unit who will carry them to the boss, while also dealing damage to them, so it needs to be the strongest one (Titania or Oscar).
 * All of your mounted units for each of the unit to carry through the map (Titania, Oscar, Marcia).
 
 At the beginning, Marcia picks up Volke, Oscar picks up Ike, and Titania picks up Soren. Move towards the center while avoiding the soldier, then have Titania move up, while Oscar and Marcia move to the right.\
 Marcia will drop Volke, next turn have him open the cell, then pick him up again with Marcia and enter the cell. Have then Oscar enter the cell and drop Ike, then have him talk with Brom the next turn, and remember to order him to target the corner of the cell to make him stay out of enemie's range. Make sure Brom gets carried by Oscar for now, so that he is not in the enemy range. Next turn, drop Brom, then move your units in front of the cell and get ready to move up when possible.\
-Meanwhile, move Titania in the entrance to the boss room, equipe her with the Handaxe, and drop Soren outside of the room, then move Titania one space in front. Titania should kill the Archers with her Handaxe, and should also have taken some damage from the boss. Put Soren in between the two chests to the left, and based on the boss' position, have him attack the Boss, or have him stand there, while Titania blocks Soren. Heal Titania with a Vulnerary, equipe her with an Hammer, and take care of the boss in the next turn. After killing the boss, make Soren escape.\
-When Marcia and Oscar can finally reach Nephnee's cell, move Marcia to the left and drop Volke in front of the cell, and move Oscar to the right, out of enemie's attack range. Move Titania near them where possible, so that she can immediately carry Nephee when Volke opens the cell. Have Volke open the cell, then carry him with Marcia to the chest's room. Move Titania near Nephee and rescue her, and stay in the cell to avoid the enemy. Have also Oscar move to the left too, to the chest's room.\
-When you have finally moved Titania to the chest room, drop Nephee in a position where there are 2 free squares, so that there is space for Ike to recruit her, and also a space for Oscar to rescue her immediately, or she will move on her turn to where you pointed with the Target order.\
-Have Volke open all the chests in the room, and meanwhile have Oscar, Titania, Marcia escape. Once done with the room, move Volke to the right side of the map where the last chest is. Once that is open, you can either spend some turns to make Volke escape, or just escape with Ike and end the map.
+Meanwhile, move Titania in the entrance to the boss room, equipe her with the Handaxe, and drop Soren outside of the room, then move Titania one space in front. Titania should kill the Archers with her Handaxe, and should also have taken some damage from the boss. Put Soren in between the two Chests to the left, and based on the boss' position, have him attack the Boss, or have him stand there, while Titania blocks Soren. Heal Titania with a Vulnerary, equipe her with an Hammer, and take care of the boss in the next turn. After killing the boss, make Soren escape.\
+When Marcia and Oscar can finally reach Nephnee's cell, move Marcia to the left and drop Volke in front of the cell, and move Oscar to the right, out of enemie's attack range. Move Titania near them where possible, so that she can immediately carry Nephee when Volke opens the cell. Have Volke open the cell, then carry him with Marcia to the Chest's room. Move Titania near Nephee and rescue her, and stay in the cell to avoid the enemy. Have also Oscar move to the left too, to the Chest's room.\
+When you have finally moved Titania to the Chest room, drop Nephee in a position where there are 2 free squares, so that there is space for Ike to recruit her, and also a space for Oscar to rescue her immediately, or she will move on her turn to where you pointed with the Target order.\
+Have Volke open all the Chests in the room, and meanwhile have Oscar, Titania, Marcia escape. Once done with the room, move Volke to the right side of the map where the last Chest is. Once that is open, you can either spend some turns to make Volke escape, or just escape with Ike and end the map.
 
 When you've successfully completed this chapter in stealth, you'll get the achievement [Solid Ike](https://retroachievements.org/achievement/394830).
 
