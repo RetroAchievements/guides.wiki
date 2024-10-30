@@ -311,6 +311,7 @@ A few recommendations for Sweet Tooth
  **Amazonia**
 - Most of the level is sloped so remotes are highly effective.
 - Take care to not drive too quickly as it will be difficult to control your vehicle with all of the slopes
+- When on lava, use high jumps to prevent damage. You can also use a shield, but that takes significantly more energy.
 - The platform with 2 homings is great for chipping at enemies at a distance
 - The two secret rooms with either the 3 switches or a remote are great for hiding in and chipping away at enemies
 
