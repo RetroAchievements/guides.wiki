@@ -1634,7 +1634,7 @@ _Clear 'Despair and Hope'_
 
 ### Map
 
-![Map 9](https://github.com/user-attachments/assets/9383f907-31d4-498c-9291-f83c39fb1469)
+![Map 9](https://github.com/user-attachments/assets/c3f0a1f2-f5de-42ce-8b8b-c7e95f8d9219)
 
 **Objective**: Seize\
 **Game Over**: Ike Dies
@@ -1645,9 +1645,9 @@ Complete the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 **Max Units**: 8 + 2 (Mist and Rolf join on first turn) + 1 (Marcia, reinforcement on turn 3 if she talked with Ike on Chapter 3, can be recruited by talking to her with Ike)
 
 **Allies**\
-![M-Green](https://github.com/user-attachments/assets/8d924713-3993-42c6-80b1-bbdcbe24730d) Marcia (Reinforcement on turn 3 if she talked with Ike on Chapter 3, can be recruited by talking to her with Ike)\
-Lethe (Yellow Unit, Can be controlled with Ike's Order command)\
-Mordecai (Yellow Unit, Can be controlled with Ike's Order command)
+![M-Green](https://github.com/user-attachments/assets/8d924713-3993-42c6-80b1-bbdcbe24730d) Marcia (Reinforcement on turn 3 if she talked with Ike on Chapter 3; Can be recruited by talking to her with Ike)\
+![L-Yellow](https://github.com/user-attachments/assets/e3dd6c77-5c81-49d9-95ae-cf230d4cc4a5) Lethe (Recruited at the end of the chapter if she survives)\
+![M-Yellow](https://github.com/user-attachments/assets/9215f418-2e17-42a7-b26c-8e9d12168d83) Mordecai (Recruited at the end of the chapter if he survives)
 
 ***
 
@@ -1715,6 +1715,8 @@ Mordecai (Yellow Unit, Can be controlled with Ike's Order command)
 
 ### Strategy
 
+Lethe and Mordecai will be yellow units for this chapter. You can't directly control them, but you can use the Order command to tell them where to go and what to do. If you don't give them any orders, they'll default to Roam, meaning they'll go around the map to kill any enemy unit. They may be strong units, but they can risk to be killed once their transformation runs out. Make sure to give them Orders and to keep an eye on them.
+
 You need to be fast to reach the two houses top-left, before the Bandits get to them. Anyone strong enough that is on foot will do well here (Boyd, Ike, Soren), since the terrain will lower the movement of your Knights. Also have a healer (Mist or Rhys) accompanying them, in case you'll get poisoned often. One other thing to do is to also command both Lethe and Mordecai to move right in front of the entrance of the house farther away. Doing this, they can help you eliminated some enemy units to the north, while also protectic the houses. You also wouldn't want them to randomly roam around the map, because they might accidentally trigger the reinforcement near the boss, and possiblt die due to their transformation running out, or Mordecai getting constant attacked twice by the Myrmidons.
 
 The "boss", Nedata, is very tanky and also kind of strong, so make sure to have eliminated all the other enemies and that your units are healthy enough to take some hits from him. You can use Soren or Ilyana to attack him from afar, since he won't be able to respond to ranged attacks. That would make it safer to kill him with your closed range units. Also, make use of the fact that his movements, and the Bandit's, is reduced when moving on sea, making it easier to block his way.
@@ -1766,6 +1768,8 @@ Finish the Chapter: 50 BEXP
 ![K - Green](https://github.com/user-attachments/assets/3c62b883-4e9d-4606-b8c0-ceb2ef244abf) Kieran (Doesn't need to be talked to, and will be recruited at the end of chapter)\
 ![N - Green](https://github.com/user-attachments/assets/3fe9e8a1-53e3-4e18-b2f0-6a16abef18a5) Nephnee (Can be recruited by being talked with Ike, and becomes a yellow unit)
 
+***
+
 ### Items
 
 ![B-Red](https://github.com/user-attachments/assets/bea6535c-004b-41e2-ac42-3ed8db8c7f4c) (Danomill, Boss) - ![Master Seal](https://github.com/user-attachments/assets/c2d10ea9-6487-4bb3-ba18-58b1a83c5723) Master Seal\
@@ -1778,6 +1782,8 @@ Finish the Chapter: 50 BEXP
 ![3-White](https://github.com/user-attachments/assets/891e6a35-9be1-4113-a3c5-642035afe28d) (Chest) - ![Steel Lance](https://github.com/user-attachments/assets/09c58f5b-97ba-4951-9f56-98cc616ed76f) Steel Lance\
 ![4 - White](https://github.com/user-attachments/assets/0128dd9f-7be3-41ec-9ca3-acbb48e93ddf) (Chest) - ![Counter (Scroll)](https://github.com/user-attachments/assets/4045810c-2298-4b71-9f16-62a2bb7169ba) Counter (Sroll)\
 ![5 - White](https://github.com/user-attachments/assets/f7b6cbcb-4fed-4f66-9122-75a0132305e6) (Chest) - ![Statue Fragment](https://github.com/user-attachments/assets/19c25d19-7c47-4e41-b341-bd3d281f4123) Statue Fragment
+
+***
 
 ### Enemies
 
@@ -1808,6 +1814,8 @@ Danomill, Knight (Boss)\
 
 | **Skills** | None |
 |:-----|:-----|
+
+***
 
 ### Strategy
 
