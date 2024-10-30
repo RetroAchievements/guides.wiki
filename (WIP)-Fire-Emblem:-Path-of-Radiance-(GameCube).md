@@ -1811,6 +1811,8 @@ Danomill, Knight (Boss)\
 
 ### Strategy
 
+Before entering the actual map, you'll meet Volke. You'll get the choice to request his services or to refuse him. The option to discuss this with your allies is just an extra cutscene that doesn't contribute to anything. Accept the offer to make him join you. At the end of the chapter, you're also needed to confirm again if you want him in the group indefinitely, to you'll want to also aswer yes. You will get the achievement [A Classic Profession](https://retroachievements.org/achievement/394831).
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460363.png">
 
 <big><pre>
@@ -1818,18 +1820,45 @@ Danomill, Knight (Boss)\
 _Hire Volke_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460424.png">
+This chapter's Bonus EXP requirement consists on never ever being seen by any of the enemy Soldiers that are patrolling the map. To not be seen by the enemy, your units need to not be in the attack range of any of the Soldiers at the end of your turn, including also any allied unit on the map (green or yellow). 
 
-<big><pre>
-[Pressured Shoulders (5)](https://retroachievements.org/achievement/394829)
-_Clear 'Prisoner Release'_
-</pre></big>
+Technically speaking, you can just put Ike in the map, alongside a mounted unit, and transport him to the escape point, and that would qualify you for the Bonus EXP and also for the achievement. However, this strategy can change a lot if you also want the recruitable units and the items present on the map, also based on what characters you have available and how strong they are.
+
+As a side note, you only need to speak to Nephee and Brom with Ike to recruit them for the next chapter. Kieran will recruit himself no matter what, and Sephiram is not required to even open his cell to have him escape. You won't even need to have them escape to recruit them.
+
+The following is a video example of one of the ways to complete the map with stealth.
+
+[Video Guide (30+ Turns, Stealth BEXP, all units recruited)](https://www.youtube.com/watch?v=NkGHkA9MlQ4)
+
+Requirements for this solution:
+* Ike, to recruit the 2 units that require speaking with him;
+* Volke, to open the cages and the chests;
+* One of your strongest unit, to kill the boss of the map. This can be Soren with high enough SPD, Boyd with an Hammer, Mia with an Armorslayer with enough STR. They'll be assisted by the mounted unit who will carry them to the boss, while also dealing damage to them, so it needs to be the strongest one (Titania or Oscar).
+* All of your mounted units for each of the unit to carry through the map (Titania, Oscar, Marcia).
+
+At the beginning, Marcia picks up Volke, Oscar picks up Ike, and Titania picks up Soren. Move towards the center while avoiding the soldier, then have Titania move up, while Oscar and Marcia move to the right.\
+Marcia will drop Volke, next turn have him open the cell, then pick him up again with Marcia and enter the cell. Have then Oscar enter the cell and drop Ike, then have him talk with Brom the next turn, and remember to order him to target the corner of the cell to make him stay out of enemie's range. Make sure Brom gets carried by Oscar for now, so that he is not in the enemy range. Next turn, drop Brom, then move your units in front of the cell and get ready to move up when possible.\
+Meanwhile, move Titania in the entrance to the boss room, equipe her with the Handaxe, and drop Soren outside of the room, then move Titania one space in front. Titania should kill the Archers with her Handaxe, and should also have taken some damage from the boss. Put Soren in between the two chests to the left, and based on the boss' position, have him attack the Boss, or have him stand there, while Titania blocks Soren. Heal Titania with a Vulnerary, equipe her with an Hammer, and take care of the boss in the next turn. After killing the boss, make Soren escape.\
+When Marcia and Oscar can finally reach Nephnee's cell, move Marcia to the left and drop Volke in front of the cell, and move Oscar to the right, out of enemie's attack range. Move Titania near them where possible, so that she can immediately carry Nephee when Volke opens the cell. Have Volke open the cell, then carry him with Marcia to the chest's room. Move Titania near Nephee and rescue her, and stay in the cell to avoid the enemy. Have also Oscar move to the left too, to the chest's room.\
+When you have finally moved Titania to the chest room, drop Nephee in a position where there are 2 free squares, so that there is space for Ike to recruit her, and also a space for Oscar to rescue her immediately, or she will move on her turn to where you pointed with the Target order.\
+Have Volke open all the chests in the room, and meanwhile have Oscar, Titania, Marcia escape. Once done with the room, move Volke to the right side of the map where the last chest is. Once that is open, you can either spend some turns to make Volke escape, or just escape with Ike and end the map.
+
+When you've successfully completed this chapter in stealth, you'll get the achievement [Solid Ike](https://retroachievements.org/achievement/394830).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460425.png">
 
 <big><pre>
 [Solid Ike (10)](https://retroachievements.org/achievement/394830)
 _Clear 'Prisoner Release' without alarming the guards_
+</pre></big>
+
+While if you just have Ike escape, wether in stealth or not, you'll get [Pressured Shoulders](https://retroachievements.org/achievement/394829).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460424.png">
+
+<big><pre>
+[Pressured Shoulders (5)](https://retroachievements.org/achievement/394829)
+_Clear 'Prisoner Release'_
 </pre></big>
 
 ## Chapter 11: Blood Runs Red
