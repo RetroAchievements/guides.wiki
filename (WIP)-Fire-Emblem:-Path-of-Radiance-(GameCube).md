@@ -1423,7 +1423,7 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 
 ### Map
 
-![Map 7](https://github.com/user-attachments/assets/17790929-dc4c-4fcc-a5f5-34a151a5caf7)
+![Map 7](https://github.com/user-attachments/assets/e6ea00c6-eb03-4a04-a535-02c046a665cc)
 
 **Objective**: Rout Enemy\
 **Game Over**: Ike dies
@@ -1517,7 +1517,7 @@ _Clear 'Shades of Evil'_
 
 ### Map
 
-![Map 8](https://github.com/user-attachments/assets/fcb06589-f26b-4db2-9d56-8c66fbfda3a8)
+![Map 8](https://github.com/user-attachments/assets/673f6db2-13c3-4a96-a2f5-fbc8c5bb44d9)
 
 **Objective**: Defend for 8 turns\
 **Game Over**: Ike dies, Enemy seizes location
@@ -1634,7 +1634,7 @@ _Clear 'Despair and Hope'_
 
 ### Map
 
-![Map 9](https://github.com/user-attachments/assets/c3f0a1f2-f5de-42ce-8b8b-c7e95f8d9219)
+![Map 9](https://github.com/user-attachments/assets/5ac269d0-cd16-416b-b5d0-c29c9272cdb4)
 
 **Objective**: Seize\
 **Game Over**: Ike Dies
@@ -1749,7 +1749,7 @@ _Clear 'Gallia'_
 
 ### Map
 
-![Map 10](https://github.com/user-attachments/assets/004b9093-1c46-40e1-9760-3d6b759a32b9)
+![Map 10](https://github.com/user-attachments/assets/18621132-cee4-4da9-bf41-81ea21439f68)
 
 **Objective**: Escape\
 **Game Over**: Ike Dies
@@ -1870,6 +1870,16 @@ _Clear 'Prisoner Release'_
 </pre></big>
 
 ## Chapter 11: Blood Runs Red
+
+### Map
+
+![Map 11](https://github.com/user-attachments/assets/69c67fb0-72d7-4a48-94ca-ff8605db4439)
+
+### Items
+
+### Enemies
+
+### Strategy
 
 ## Chapter 12: A Strange Land
 
