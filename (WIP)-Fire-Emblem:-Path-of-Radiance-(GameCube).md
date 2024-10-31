@@ -621,6 +621,14 @@ Among her support options, Jill is an important one to get the achievement [What
 
 ### ![Small_portrait_nephenee_fe09](https://github.com/user-attachments/assets/701b2f68-42df-4f82-868f-25ef774c27e7) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Nephenee
 
+***
+
+### ![Small_portrait_zihark_fe09](https://github.com/user-attachments/assets/e3766dec-b6ad-4bed-a11f-e9ba039e99bb) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark
+
+***
+
+### ![Small_portrait_jill_fe09](https://github.com/user-attachments/assets/f4def41f-f98b-4c5e-9555-d9b19d98d567) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill
+
 ## Stats
 
 <p align="center">
@@ -833,7 +841,7 @@ Certain weapons can increase the damage by **x2** if it is used against a certai
 # Tips and Tricks
 
 1. Mounted units are the best units in the game, due to having high movement, good stats, and the Canto ability, where it lets them move again after any action, based on how much movement they have left from before attacking, if they have moved at all.
-2. Thieves are able to steal any item an enemy unit has that is not currently equipped, if they have at the least 1 SPD more than the enemy unit, and 1 STR more than the WT stat of the weapon they want to steal. Prioritize stealing items that are really useful and are hard to come by (Psychic, Elixir).
+2. Thieves are able to steal any item an enemy unit has that is not currently equipped, as long as they have higher STR then the WT of the weapon they want to steal, and also more attack speed than the enemy, even by just 1 point. Prioritize stealing items that are not often found in the game (Psychic, Elixir).
 3. You can highlight the enemy units' movement and attack range while it is your turn. This can greatly help you make decisions on where to move your units. Remember that some units won't move until at the least close to their attack range, or don't move at all.
 4. You don't need to level up all of your units, just a few are enough to beat the game, as long as they get all the resources to make them good. At most, you would need 10 or so units, with 1 of each type of unit in the game. Choose wisely who to assign BEXP, as it is a finite resource.
 5. Units can automatically promote when they reach lv 21, either by gaining EXP in battle or by using BEXP in the base. Only Ike and Volke can't promote until later in the game, while Sothe and the Laguz units are uncapable of promoting.
@@ -1983,7 +1991,7 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 
 **Reinforcement**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/12463d21-9e30-4bee-9431-5473d93a5a4f) Turn 5:\
-![J-Red](https://github.com/user-attachments/assets/63f89422-7b15-4803-af6a-77b4e1a29b16) Jill and 3x Wyvern Riders, in the down-right corner of the map, near where you begin\
+![J-Red](https://github.com/user-attachments/assets/63f89422-7b15-4803-af6a-77b4e1a29b16) Jill and 3x Wyvern Riders, in the down-right corner of the map, near where you begin (Jill needs to survive this chapter to make her appear again in the next Chapter)\
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/58d54fd6-d7df-4195-9876-1c748f4a1ef1) If any unit is in the Boss' attack range:\
 ![BK-Red](https://github.com/user-attachments/assets/8c4c5233-b941-4a0c-810c-c81722a57ba8) Black Knight, in front of the red house near the wooden bridge
 
@@ -2023,12 +2031,28 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 
 ### Strategy
 
+In this Arrive map, all you need to do to clear it is to reach the blue point. You can do this with any unit, Ike is not required for clearing the map.
+
+The enemies will be mostly concentrated in the middle path of the map, where one of the Buildings with a treasure in it. In this same path, there are also 2 Thieves, one of which will try to destroy the house and the Elwind with it. You have to quickly reach this house before the Thief does. Titania, Oscar, or Kieran are your better options, as they can resist any attack coming their way. You're also needed to move your units as soon as possible in aid of the mounted unit you sent to the Building, since they are most likely to have taken some damage and need help.
+
+On the other side of the right-most bridge of the map, there is Zihark, a Myrmidon who can be recruited if either Lethe or Mordecai talk to him. You could send at most 2 units here, Lethe/Mordecai and someone else who can deal with the Myrmidons and Lance Knights (Boyd, Nephnee if given a forged weapon). Unfortunately, you'll most likely have to kill the Vigilantes and lose some BEXP, but the most important thing of note here is that if you make Zihark talk with Lethe or Mordecai on enemy turn, he might get in danger with the other enemy units around him. Try to put Lethe/Mordecai outside of Zihark's attack range, recruit him on the next turn, then put him behind your units to protect him better.
+
+Once you recruit him, you'll earn the achievement [United We Stand](https://retroachievements.org/achievement/394840).
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460471.png">
 
 <big><pre>
 [United We Stand (5)](https://retroachievements.org/achievement/394840)
 _Recruit Zihark_
 </pre></big>
+
+As you approach the boss, beware of his attack range. The moment one of your units gets in his attack range, the Black Knight will appear. Needless to say to stay away from there the Black Knight appears. Make sure nobody is near when approaching the boss.
+
+There is also Jill and some Wyvern Riders that'll appear on turn 5. Jill needs to survive this chapter so that you can recruit her in the next one, so avoid confrontation with her as possible.
+
+Agains the boss, Mackoya, you need to bait his attack with the Bow with one of your most defensive units, then just kill him on your next turn, with something like a Poleaxe or anything really. If he attacks with either Bow or Sword, take in consideration which one he used, and respond with any attack he won't be able to respond, to safely kill him. Make sure that the Laguz units are not near him, because of his Laguzslayer potentially killing them. If he attacks with the Bow, you can technically steal his Laguzslayer, if Volke
+
+Your only obstacle will be a Knight guarding the Arrive point with a Javelin. Once you have taken care of him, reach the point with anybody, and you'll clear the chapter. This will also earn you the achievement [Ignorance Is Bliss](https://retroachievements.org/achievement/394839).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460426.png">
 
