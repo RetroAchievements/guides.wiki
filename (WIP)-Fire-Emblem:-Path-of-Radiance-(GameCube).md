@@ -1989,6 +1989,36 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 
 **Boss**
 
+![Small_portrait_mackoya_fe09](https://github.com/user-attachments/assets/522b0c58-d2f7-4dfe-993a-588073b74f0e) Mackoya
+
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
+|:-----|:-----|
+
+| **Paladin Lv 5** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Hard Difficulty** | 35 | 13 | 5 | 14 | 13 | 5 | 14 | 12 | 11 | 35 | 9 |
+
+| **Equipment** | ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer | ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Iron Bow | ![Master Seal](https://github.com/user-attachments/assets/04fb6c6c-bc66-4c7e-827c-1a8d5735f6c1) Master Seal |
+|:-----|:-----|:-----|:-----|
+
+| **Skills** | None |
+|:-----|:-----|
+
+![Small_portrait_black_knight_fe09](https://github.com/user-attachments/assets/a2a28c4e-a4e3-424d-9a14-29865d66f3eb) Black Knight
+
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | ![Armor](https://github.com/user-attachments/assets/090298d5-0db5-4184-b3f7-bee63c21c057) Armor |
+|:-----|:-----|:-----|
+
+| **General Lv 20** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Hard Difficulty** | 60 | 30 | 17 | 30 | 27 | 11 | 30+5 | 22 | 13 | 18 | 6 |
+
+| **Equipment** | ![Alondite](https://github.com/user-attachments/assets/a5181959-37c9-46b5-b26e-778794711389) Alondite |
+|:-----|:-----|
+
+| **Skills** | ![Renewal](https://github.com/user-attachments/assets/3eecab16-e8b5-4f24-a469-4300ea4e268b) Renewal | ![Luna](https://github.com/user-attachments/assets/a6799bbf-9109-4221-b238-5335773b52b4) Luna |
+|:-----|:-----|:-----|
+
 ***
 
 ### Strategy
