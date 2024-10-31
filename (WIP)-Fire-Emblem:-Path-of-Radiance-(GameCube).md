@@ -832,19 +832,17 @@ Certain weapons can increase the damage by **x2** if it is used against a certai
 
 # Tips and Tricks
 
-1. Horse Knights and Pegasus Knights are the best units in the game, due to having high movement and generally having good stats. Pegasus Knights can also move anywhere in the map, giving more map coverage. They also possess the innate Canto ability, where it lets them move again after any action, based on how much movement they have left from before attacking, if they have moved at all.
-2. Thieves are able to steal any item an enemy unit has that is not equipped if they have at the least 1 SPD more than the enemy unit, and also if they have 1 STR more than the WT stat of the weapon they want to steal. Prioritize stealing items that are really useful (Psychic, Elixir).
+1. Mounted units are the best units in the game, due to having high movement, good stats, and the Canto ability, where it lets them move again after any action, based on how much movement they have left from before attacking, if they have moved at all.
+2. Thieves are able to steal any item an enemy unit has that is not currently equipped, if they have at the least 1 SPD more than the enemy unit, and 1 STR more than the WT stat of the weapon they want to steal. Prioritize stealing items that are really useful and are hard to come by (Psychic, Elixir).
 3. You can highlight the enemy units' movement and attack range while it is your turn. This can greatly help you make decisions on where to move your units. Remember that some units won't move until at the least close to their attack range, or don't move at all.
-4. It is suggested to level up only a few of your units, to better proportionate the EXP with all of them. You will need at most 10 or so units, covering all of the classes in the game as possible.
+4. You don't need to level up all of your units, just a few are enough to beat the game, as long as they get all the resources to make them good. At most, you would need 10 or so units, with 1 of each type of unit in the game. Choose wisely who to assign BEXP, as it is a finite resource.
 5. Units can automatically promote when they reach lv 21, either by gaining EXP in battle or by using BEXP in the base. Only Ike and Volke can't promote until later in the game, while Sothe and the Laguz units are uncapable of promoting.
-6. BEXP is a finite resource, that can let you make a unit strong, or make a unit catch up with the other units. Choose carefully who to assign the BEXP to. You're also not always required to go for the maximum BEXP in each map, as sometimes it wouldn't be possible.
-7. Unlike other Fire Emblem games, Master Seals, items that lets you promote units as early as lv 10, are very few, just 3. Normally, early promotion would give a good boost to your unit and make them strong early, but in Path of Radiance it is not as necessary, due to the BEXP and the promotion at lv 21. Mist and Rhys do benefit from the Master Seal, because of their slow EXP gain with Staves, and them wanting the benefits from the promotion as soon as possible.
-8. Weapon Level is extremely important for making units use the highest level weapons, like the Silver Weapons. Make sure that units use that weapon type to level up, so that they can use stronger weapons.
-9. Stat Booster items can either be used to cover a unit's weakness or to fix a unit's bad stat due to a bad level up. Judge very carefully if a unit requires some help, as these items are very few.
-10. The contents of the shop will change in each chapter, and sometimes a certain weapon won't be available until some chapters later. Make sure to always store some extra weapons for safety, especially in the case of Handaxes and Javelins.
-11. Always check your inventory for the status of your weapons or items, and sell anything that you don't need. More importantly, sell any Gem that you get immediately when possible, since they're only useful to be sold for funds.
-12. Wether forging weapons for a strong character or a weak character, the more suggested weapons to forge are Lances and Axes, either Iron or Steel (if the money permits it). Handaxes, Javelins, and Tomes are also worth a consideration, based on what do you need for a specific character or chapter.
-13. When forging a weapon, you at most want to always maximize MT, to increase the strenght of the weapon. WT is worth decreasing only when you plan on giving it to a character that doesn't have high enough STR for the WT of the weapon. HIT is another stat considering only for some weapons that would want more accuracy (Handaxes, Steel Axes, Javelins), if money permits it.
+6. Early promotion through Master Seals would normally be a valid idea to have a strong unit early, but considering the BEXP system and the lv 21 promotion in Path of Radiance, you won't be in need of them, unless some strategy for certain map requires it. Most of the time, they are better off used on Rhys and Mist, who are very slow to level up, and would want an earlier boost from their promotion.
+7. Weapon Level is extremely important for making units use the highest level weapons, like the Silver Weapons. Make sure that units use that weapon type frequently to level up their weapon level. Also, some weapons can give varying weapon experience on use, but most of the time higher level ones yield more weapon experience.
+8. Stat Booster items are very valuable items, but there are also very few in the game. Try no to waste them, and give them to units who might really need them, wether to fix a bad important stat, or to just make them stronger.
+9. The contents of the shop will change in each chapter, and sometimes a certain weapon won't be available until some chapters later. Make sure to always store some extra weapons for safety, especially in the case of Handaxes and Javelins.
+10. The more suggested weapons to forge are Lances and Axes, either Iron or Steel (if the money permits it). Handaxes, Javelins, and Tomes are also worth a consideration, based on what do you need for a specific character or chapter.
+11. When forging a weapon, you mostly want to maximize MT, to increase the strenght of the weapon. WT is worth decreasing only when you plan on giving it to a character that doesn't have high enough STR for the WT of the weapon, and it needs a strong weapon to be put to work. HIT is another stat considering if you need more accuracy on certain weapons (Handaxes, Steel Axes, Javelins), if money permits it.
 
 # Walktrough
 
@@ -869,7 +867,14 @@ None
 
 ### Items
 
-After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary (given by Mist)
+**Treasures**\
+After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
+
+**Drops by Enemies**\
+None
+
+**Prominent Steals**\
+None
 
 ***
 
@@ -939,7 +944,7 @@ Simply open your inventory during your turn, select the Trainer and discard it. 
 
 ### Map
 
-![Map 1](https://github.com/user-attachments/assets/f6e809a4-8103-4a35-8ec2-442f6673fadd)
+![Map 1](https://github.com/user-attachments/assets/08dc1af7-e308-4872-9eb8-4fbd68ade5e4)
 
 **Victory**: Seize\
 **Defeat**: Ike dies
@@ -956,12 +961,17 @@ None
 
 ### Items
 
-**Items**\
-Beginning of chapter - 4x ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword (Ike will start with these if you skip the tutorial in this chapter, otherwise just 1)\
+**Treasures**\
+Beginning of chapter - 4x ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword (only if you skip the tutorial of this chapter)\
 ![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (Building) - ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
 ![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) (Building) - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Boss, Zawana) - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe
+
+**Drops by Enemies**\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Boss, Zawana) - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword
+
+**Prominent Steals**\
+None
 
 ***
 
@@ -1012,7 +1022,7 @@ _Clear 'The Battle Begins'_
 
 ### Map
 
-![Map 2](https://github.com/user-attachments/assets/0d1cc5e5-2555-4c04-8072-793772829867)
+![Map 2](https://github.com/user-attachments/assets/7e5ad335-9497-46ca-b1f2-6b062c362c78)
 
 **Objective**: Rout Enemy\
 **Game Over**: Ike dies
@@ -1029,9 +1039,16 @@ None
 
 ### Items
 
+**Treasures**\
+None
+
+**Drops by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Ikanau, Boss) - ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Steel Axe](https://github.com/user-attachments/assets/8961d63c-f098-4b89-8402-a254f6652d1c) Steel Axe
+
+**Prominent Steals**\
+None
 
 ***
 
@@ -1082,7 +1099,7 @@ _Clear 'Rescue'_
 
 ### Map
 
-![Map 3](https://github.com/user-attachments/assets/b75ff71c-8c4d-414a-89b0-6d310e9a3c27)
+![Map 3](https://github.com/user-attachments/assets/06382190-5dab-48dd-9474-21ee513eedd3)
 
 **Objective**: Defeat Boss\
 **Game Over**: Ike dies
@@ -1093,17 +1110,20 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 **Max Units**: 4 (Ike, Titania, Shinon, Gatrie, Obligatory)
 
 **Allies**\
-![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia (appears when crossing the green line on the map above)
+![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia (appears when crossing halwfay through the map, designated by the green line)
 
 ***
 
 ### Items
 
+**Treasures**\
+![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (Building) - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
+
+**Drops by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Havetti, Boss) - ![Thief Band](https://github.com/user-attachments/assets/3881d7f7-c228-4846-93d5-a16dd267a903) Thief's Band (Available only if you've beaten the game once)\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Bandit) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
-![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
-![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (Building) - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
+![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
 ***
 
@@ -1159,7 +1179,7 @@ _Clear 'Pirates Aground'_
 
 ### Map
 
-![Map 4](https://github.com/user-attachments/assets/472e6343-3a1e-4c92-8c5c-3ab4975bbfc1)
+![Map 4](https://github.com/user-attachments/assets/1848ad91-675a-4c3d-a7de-efd29607f184)
 
 **Objective**: Defeat Boss\
 **Game Over**: Ike dies
@@ -1176,9 +1196,15 @@ None
 
 ### Items
 
-Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword (Exclusive to Ike)\
+**Treasures**\
+Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword (on Ike's inventory)\
+
+**Drops by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Maijin, Boss): ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier): ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
+
+**Prominent Steals**\
+None
 
 ***
 
@@ -1234,7 +1260,7 @@ _Clear 'Roadside Battle'_
 
 ### Map
 
-![Map 5](https://github.com/user-attachments/assets/e6c1ca23-fcda-403a-beeb-e78f8acec064)
+![Map 5](https://github.com/user-attachments/assets/79db2d2f-0d35-4e1e-8840-7f6ef8829f88)
 
 **Objective**: Defend for 6 turns\
 **Game Over**: Ike dies, Enemy seizes location
@@ -1251,11 +1277,18 @@ None
 
 ### Items
 
+**Treasures**\
+None
+
+**Drops by Enemies**\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Dakova, Boss) - ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Torch](https://github.com/user-attachments/assets/321ceb96-9d9f-4c96-82df-b96fb9ea6872) Torch\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hammer](https://github.com/user-attachments/assets/c7cbd707-7fa6-42e3-98fb-14cdb0500758) Hammer\
 ![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Sword Knight) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary\
-![D - White](https://github.com/user-attachments/assets/7a50cb23-9621-4ccf-8426-80217e9f466a) (Myrmidon) - ![Iron Blade](https://github.com/user-attachments/assets/958bb1fe-9675-4ac8-8ecc-76bb23c742cc) Iron Blade\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Dakova, Boss) - ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon
+![D - White](https://github.com/user-attachments/assets/7a50cb23-9621-4ccf-8426-80217e9f466a) (Myrmidon) - ![Iron Blade](https://github.com/user-attachments/assets/958bb1fe-9675-4ac8-8ecc-76bb23c742cc) Iron Blade
+
+**Prominent Steals**\
+None
 
 ***
 
@@ -1332,7 +1365,7 @@ _Clear 'Flight!'_
 
 ### Map
 
-![Map 6](https://github.com/user-attachments/assets/d6febe00-33ab-43a6-890b-5f616fd8b51c)
+![Map 6](https://github.com/user-attachments/assets/57db2924-8111-4642-9686-b0385c32b655)
 
 **Objective**: Escape\
 **Game Over**: Ike dies
@@ -1350,7 +1383,10 @@ None
 
 ### Items
 
-If Rhys survives this chapter - ![Mend](https://github.com/user-attachments/assets/795a6c5c-5f24-46e8-b272-e6463562670f) Mend (on Rhys' inventory)\
+**Treasures**\
+Clear the chapter with Rhys alive - ![Mend](https://github.com/user-attachments/assets/795a6c5c-5f24-46e8-b272-e6463562670f) Mend (on Rhys' inventory)\
+
+**Drops by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Emil, Boss) - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Lance Knight) - ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
@@ -1423,7 +1459,7 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 
 ### Map
 
-![Map 7](https://github.com/user-attachments/assets/e6ea00c6-eb03-4a04-a535-02c046a665cc)
+![Map 7](https://github.com/user-attachments/assets/3e80627c-4b8c-4529-89ca-c3be444d6fad)
 
 **Objective**: Rout Enemy\
 **Game Over**: Ike dies
@@ -1431,22 +1467,28 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 **Bonus EXP**\
 Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
-**Max Units**: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, Reinforcement) + 1 (Mia, can be recruited by talking to her with Ike)
+**Max Units**: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, appearing alongside enemy reinforcement) + 1 (Mia, when recruited)
 
 **Allies**\
-![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Mia (Appears at end of turn 1, to the right side of the map)
+![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Mia (appears at end of turn 1, can be recruited by talking to her with Ike)
 
 ***
 
 ### Items
 
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Baulmer, Boss) - ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band (Available only if you've beaten the game once)\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
-![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) (Mage) - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire\
+**Treasures**\
 ![1-White](https://github.com/user-attachments/assets/0bf2eb4f-615d-4354-b217-f0d46e5dce3f) (Chest) - ![Armorslayer](https://github.com/user-attachments/assets/5539c3a3-5146-4bef-b147-deb7a137d76d) Armorslayer\
 ![2-White](https://github.com/user-attachments/assets/57635474-afaa-4643-9f24-4c1a0c5bc8d7) (Chest) - ![Ward](https://github.com/user-attachments/assets/d1295674-dff3-4663-ad08-12211e2241f3) Ward\
 ![3-White](https://github.com/user-attachments/assets/86de8e7a-abad-41eb-aa25-8dbb9a903a89) (Chest) - ![Miracle (Scroll)](https://github.com/user-attachments/assets/cfad76e5-b234-4073-9e52-a65434fd1496) Miracle
+
+**Drops by Enemies**\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Baulmer, Boss) - ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band (Available only if you've beaten the game once)\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
+![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) (Mage) - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire
+
+**Prominent Steals**\
+None
 
 ***
 
@@ -1517,7 +1559,7 @@ _Clear 'Shades of Evil'_
 
 ### Map
 
-![Map 8](https://github.com/user-attachments/assets/673f6db2-13c3-4a96-a2f5-fbc8c5bb44d9)
+![Map 8](https://github.com/user-attachments/assets/079a802d-cb91-43b0-bbc3-aee3846239a4)
 
 **Objective**: Defend for 8 turns\
 **Game Over**: Ike dies, Enemy seizes location
@@ -1525,7 +1567,7 @@ _Clear 'Shades of Evil'_
 **Bonus EXP**\
 For each unit not deployed: 50 BEXP
 
-**Max Units**: 6 + 1 (Ilyana, can be recruited by talking to her with Ike)
+**Max Units**: 6 + 1 (Ilyana, when recruited)
 
 **Allies**\
 None
@@ -1534,10 +1576,17 @@ None
 
 ### Items
 
+**Treasures**\
+None
+
+**Drops by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/01e499f3-424d-4ef7-846e-ba15eb358dc9) (Kamura, Boss) - ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band\
 ![A-White](https://github.com/user-attachments/assets/3ab9bbae-4119-4ee8-9c3f-60068f9d3559) (Archer) - ![Longbow](https://github.com/user-attachments/assets/3967f55f-bcc0-499e-9701-a7de4aa826ce) Longbow\
 ![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) (Priest) - ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
 ![C-White](https://github.com/user-attachments/assets/544ea9cd-b1ab-423d-b24e-4ad413945697) (Priest) - ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
+
+**Prominent Steals**
+None
 
 ***
 
@@ -1545,7 +1594,7 @@ None
 
 **Units**\
 ![B-Red](https://github.com/user-attachments/assets/1c055b35-abc3-4a47-b1b3-dfc3b661cb6b) Kamura, Knight (Boss)\
-![I-Red](https://github.com/user-attachments/assets/451c9a70-08bc-41b9-b195-e5ea7de45fb1) Ilyana, Mage\
+![I-Red](https://github.com/user-attachments/assets/451c9a70-08bc-41b9-b195-e5ea7de45fb1) Ilyana, Mage (Can be recruited by talking to her with Ike)\
 1x Fighter\
 4x Myrmidons\
 3x Archers\
@@ -1634,18 +1683,18 @@ _Clear 'Despair and Hope'_
 
 ### Map
 
-![Map 9](https://github.com/user-attachments/assets/5ac269d0-cd16-416b-b5d0-c29c9272cdb4)
+![Map 9](https://github.com/user-attachments/assets/3997d3a2-2c91-4d4a-b401-a5da0969ae13)
 
 **Objective**: Seize\
 **Game Over**: Ike Dies
 
 **Bonus EXP**\
-Complete the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
+Clear the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 
-**Max Units**: 8 + 2 (Mist and Rolf join on first turn) + 1 (Marcia, reinforcement on turn 3 if she talked with Ike on Chapter 3, can be recruited by talking to her with Ike)
+**Max Units**: 8 + 2 (Mist and Rolf, they'll join you on your first turn) + 1 (Marcia, when recruited; appears only if Ike talked to her on Chapter 3)
 
 **Allies**\
-![M-Green](https://github.com/user-attachments/assets/8d924713-3993-42c6-80b1-bbdcbe24730d) Marcia (Reinforcement on turn 3 if she talked with Ike on Chapter 3; Can be recruited by talking to her with Ike)\
+![M-Green](https://github.com/user-attachments/assets/8d924713-3993-42c6-80b1-bbdcbe24730d) Marcia (appears on turn 3 if she talked with Ike on Chapter 3; Can be recruited by talking to her with Ike)\
 ![L-Yellow](https://github.com/user-attachments/assets/e3dd6c77-5c81-49d9-95ae-cf230d4cc4a5) Lethe (Recruited at the end of the chapter if she survives)\
 ![M-Yellow](https://github.com/user-attachments/assets/9215f418-2e17-42a7-b26c-8e9d12168d83) Mordecai (Recruited at the end of the chapter if he survives)
 
@@ -1653,9 +1702,15 @@ Complete the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 
 ### Items
 
-![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff, Boss) - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll\
+**Treasures**\
 ![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) (Building) - ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore\
 ![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) (Building) - ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
+
+**Drops by Enemies**\
+![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff, Boss) - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll
+
+**Prominent Steals**
+None
 
 ***
 
@@ -1749,46 +1804,53 @@ _Clear 'Gallia'_
 
 ### Map
 
-![Map 10](https://github.com/user-attachments/assets/18621132-cee4-4da9-bf41-81ea21439f68)
+![Map 10](https://github.com/user-attachments/assets/0266603c-0a6b-4673-a702-f62bd046ad21)
 
 **Objective**: Escape\
 **Game Over**: Ike Dies
 
 **Bonus EXP**\
-Complete the chapter in 12 turns or less: 300 BEXP (-30 for each extra turn)\
+Clear the chapter in 12 turns or less: 300 BEXP (-30 for each extra turn)\
 Do not get detected by the Soldiers: 700 BEXP\
 For each unit that escapes the map before Ike: 10 BEXP\
-Finish the Chapter: 50 BEXP
+Clear the Chapter: 50 BEXP
 
-**Max Units**: 9 (Volke can be recruited if you accept to recruit him at the start of the chapter)
+**Max Units**: 9
 
 **Allies**\
 ![S - Green](https://github.com/user-attachments/assets/888c10ef-d6d3-4944-91d1-fce9b7ab036e) Sephiram\
-![B - Green](https://github.com/user-attachments/assets/9a60d21a-7015-46b6-ac10-4d92fb5835d1) Brom (Can be recruited by being talked with Ike, and becomes a yellow unit)\
+![B - Green](https://github.com/user-attachments/assets/9a60d21a-7015-46b6-ac10-4d92fb5835d1) Brom (Can be recruited by being talked with Ike, becomes a yellow unit)\
 ![K - Green](https://github.com/user-attachments/assets/3c62b883-4e9d-4606-b8c0-ceb2ef244abf) Kieran (Doesn't need to be talked to, and will be recruited at the end of chapter)\
-![N - Green](https://github.com/user-attachments/assets/3fe9e8a1-53e3-4e18-b2f0-6a16abef18a5) Nephnee (Can be recruited by being talked with Ike, and becomes a yellow unit)
+![N - Green](https://github.com/user-attachments/assets/3fe9e8a1-53e3-4e18-b2f0-6a16abef18a5) Nephnee (Can be recruited by being talked with Ike, becomes a yellow unit)
 
 ***
 
 ### Items
 
-![B-Red](https://github.com/user-attachments/assets/bea6535c-004b-41e2-ac42-3ed8db8c7f4c) (Danomill, Boss) - ![Master Seal](https://github.com/user-attachments/assets/c2d10ea9-6487-4bb3-ba18-58b1a83c5723) Master Seal\
-![A-White](https://github.com/user-attachments/assets/f38b4930-2559-4dd5-baff-e001e16a3651) (Soldier) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
-![B-White](https://github.com/user-attachments/assets/8880fd4f-a578-4c43-be33-938534425915) (Soldier) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
-![C-White](https://github.com/user-attachments/assets/9f5232d2-95c8-4131-8138-747aadfe6716) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key\
-![D - White](https://github.com/user-attachments/assets/be6735cc-b1c6-413e-8e11-15ad09d0bc70) (Archer) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key\
+**Treasures**\
+Beginning of Chapter: 20.000 Gold\
 ![1-White](https://github.com/user-attachments/assets/58e87a21-9fb3-4e43-9907-31a080bf363a) (Chest) - ![Javelin](https://github.com/user-attachments/assets/baefe8f9-a592-4e0f-8267-6586d73a462a) Javelin\
 ![2-White](https://github.com/user-attachments/assets/5081be59-980f-4100-bceb-893a564f6590) (Chest) - ![Short Axe](https://github.com/user-attachments/assets/2d4d4aee-5d39-4c46-a508-ea83d27d499b) Short Axe\
 ![3-White](https://github.com/user-attachments/assets/891e6a35-9be1-4113-a3c5-642035afe28d) (Chest) - ![Steel Lance](https://github.com/user-attachments/assets/09c58f5b-97ba-4951-9f56-98cc616ed76f) Steel Lance\
 ![4 - White](https://github.com/user-attachments/assets/0128dd9f-7be3-41ec-9ca3-acbb48e93ddf) (Chest) - ![Counter (Scroll)](https://github.com/user-attachments/assets/4045810c-2298-4b71-9f16-62a2bb7169ba) Counter (Sroll)\
 ![5 - White](https://github.com/user-attachments/assets/f7b6cbcb-4fed-4f66-9122-75a0132305e6) (Chest) - ![Statue Fragment](https://github.com/user-attachments/assets/19c25d19-7c47-4e41-b341-bd3d281f4123) Statue Fragment
 
+**Drops by Enemies**\
+![B-Red](https://github.com/user-attachments/assets/bea6535c-004b-41e2-ac42-3ed8db8c7f4c) (Danomill, Boss) - ![Master Seal](https://github.com/user-attachments/assets/c2d10ea9-6487-4bb3-ba18-58b1a83c5723) Master Seal\
+![A-White](https://github.com/user-attachments/assets/f38b4930-2559-4dd5-baff-e001e16a3651) (Soldier) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
+![B-White](https://github.com/user-attachments/assets/8880fd4f-a578-4c43-be33-938534425915) (Soldier) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
+![C-White](https://github.com/user-attachments/assets/9f5232d2-95c8-4131-8138-747aadfe6716) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key\
+![D - White](https://github.com/user-attachments/assets/be6735cc-b1c6-413e-8e11-15ad09d0bc70) (Archer) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key
+
+**Prominent Steals**
+None
+
 ***
 
 ### Enemies
 
 **Units**\
-Danomill, Knight (Boss)\
+![B-Red](https://github.com/user-attachments/assets/c8740420-47cb-4c13-97d4-07527d0f22ec) Danomill, Knight (Boss)\
 3x Soldiers\
 2x Archers
 
@@ -1870,11 +1932,64 @@ _Clear 'Prisoner Release'_
 
 ### Map
 
-![Map 11](https://github.com/user-attachments/assets/69c67fb0-72d7-4a48-94ca-ff8605db4439)
+![Map 11](https://github.com/user-attachments/assets/a2f4a598-7b18-477a-bfcf-568f185da9a6)
+
+**Objective**: Arrive\
+**Game Over**: Ike dies
+
+**Bonus EXP**:\
+Clear the chapter in 7 turns or less: 300 BEXP (-30 for each extra turn)\
+For each Vigilante that survives: 50 BEXP\
+Clear the chapter: 50 BEXP
+
+**Max Units**: 13 + 1 (Zihark, when recruited)
+
+**Allies**\
+None
+
+***
 
 ### Items
 
+**Treasures**\
+When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer\
+![1-White](https://github.com/user-attachments/assets/b8ff0b49-729f-4786-b3e0-01140f7edd96) (Building) - ![Dracoshield](https://github.com/user-attachments/assets/b1709ca7-bf3e-4164-a3f7-6ed5270f0c05) Dracoshield\
+![2-White](https://github.com/user-attachments/assets/86e29a1b-78c5-475e-9be1-7027555a6137) (Building) - ![Elwind](https://github.com/user-attachments/assets/b5189e28-08c3-4dbb-87d9-f099fd0cf6ef) Elwind\
+![3-White](https://github.com/user-attachments/assets/3054187b-5fd4-4d31-b52e-5bd9c91b17d4) (Building) - ![Killer Lance](https://github.com/user-attachments/assets/153fdd9a-2dc7-455e-9a4d-bf0d088deccf) Killer Lance
+
+**Drops by Enemies**\
+![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) (Mackoya, Boss) - ![Master Seal](https://github.com/user-attachments/assets/8b1e3817-d76d-450f-847a-3942e5ba0d28) Master Seal
+
+**Prominent Steals**\
+![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) (Mackoya, Boss) - ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer OR ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Iron Bow
+
+***
+
 ### Enemies
+
+**Units**\
+![B-Red](https://github.com/user-attachments/assets/364e79ef-1d6c-43c2-ad63-f4df862776e3) Mackoya, Paladin (Boss)\
+![Z-Red](https://github.com/user-attachments/assets/c104a114-1904-4753-b57d-4ffa817b7292) Zihark (Counts as a Vigilante; can be recruited by talking to him with Lethe or Mordecai)\
+![V-Red](https://github.com/user-attachments/assets/c7b763d9-ccba-45bd-bc7b-6fd9ac24871e) 5x Vigilante\
+3x Soldiers\
+2x Myrmidons\
+3x Knights\
+8x Lance Knights\
+3x Sword Knights\
+1x Bow Knight\
+2x Mages\
+2x Priest\
+2x Thieves
+
+**Reinforcement**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/12463d21-9e30-4bee-9431-5473d93a5a4f) Turn 5:\
+![J-Red](https://github.com/user-attachments/assets/63f89422-7b15-4803-af6a-77b4e1a29b16) Jill and 3x Wyvern Riders, in the down-right corner of the map, near where you begin\
+![Reinforcement - Orange](https://github.com/user-attachments/assets/58d54fd6-d7df-4195-9876-1c748f4a1ef1) If any unit is in the Boss' attack range:\
+![BK-Red](https://github.com/user-attachments/assets/8c4c5233-b941-4a0c-810c-c81722a57ba8) Black Knight, in front of the red house near the wooden bridge
+
+**Boss**
+
+***
 
 ### Strategy
 
