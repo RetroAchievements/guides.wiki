@@ -1,0 +1,470 @@
+# 1) Synopsis
+
+|   |   |
+|:--|:--|
+|Set Difficulty|TBD|
+|Approximate time to master|TBD|
+|Minimum numbers of playthroughs needed|1.|
+|Number of missable achievements|30.|
+|Does difficulty affect achievements?|NA.|
+|Hardest achievement of the set|Achievement name here|
+
+# 3) Walkthrough
+
+[**Step 1: Complete the game with the Love Lost ending & find every collectible**](#step-1-dummy-step--total-points-999)
+
+Shattered Memories is a unique game, in the sense that it will attempt to analyze a lot of minor actions you do. Zooming in on sexual posters, alcohol, women throughout the game, etc. During this step, we're going to try and aim for the Love Lost ending, which requires us to not stare at anything sexual or alcohol related and trying to be an all around family man. You can refer to Dwindling Old Flame for a full list of choices and options to choose to achieve this ending. During this step you should also try to collect every collectible to speed up future playthroughs. Practically all of these are missable, so I'll have a collectible guide at the bottom of the page.
+
+***
+
+[**Step 2: Dummy Step 2**](#step-2-dummy-step-2--total-points-999)
+
+Dummy step. Remove if unnecessary.
+
+***
+
+[**Step 3: Dummy Step 3**](#step-3-dummy-step-3--total-points-999)
+
+Dummy step. Remove if unnecessary.
+
+# 4) Dummy Section (conclusion/tips and tricks)
+
+Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
+
+***
+
+## Step 1: Dummy Step | **Total points: 999**
+
+Here is where you list the achievements and a guide for each. If multiple achievements are similar to each other and don't need a separate guide, feel free to put multiple achievement blocks below each other with a description after the final one.
+
+For achievement blocks, please copy the one you prefer from [this page](https://github.com/RetroAchievements/guides/wiki/Achievement-Code-Blocks), or use this [generator](https://raguides-template-generator.vercel.app/) to convert all achievements of a set.
+
+## Step 2: Dummy Step 2 | **Total points: 999**
+
+Empty Dummy Step, remove if unnecessary.
+
+## Step 3: Dummy Step 3 | **Total points: 999**
+
+Empty Dummy Step, remove if unnecessary.
+
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532132.png">
+
+<big><pre>
+[Psalm 104.2 (1)](https://retroachievements.org/achievement/469260)
+_Obtain "A Winter Beacon"_
+</pre></big>
+
+`MISSABLE` `COLLECTIBLE`
+
+This collectible has 2 spawns, depending on which building is accessible to you at the start of the game. If you enter the 52 Diner, after the cutscene with the female cop, go behind the counter and open the cabinet under the yellow sign that reads "HOT FOOD".
+
+<img src="https://i.imgur.com/uys6kWu.png" width="250">
+
+If you enter the Good Ol' Days Tavern, it open the dart board near the front door.
+INSERT IMAGE
+***
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532133.png">
+
+<big><pre>
+[Hemingway (1)](https://retroachievements.org/achievement/469261)
+_Obtain "A Hidden Fire"_
+</pre></big>
+
+`MISSABLE` `COLLECTIBLE`
+
+After the car ride with Cybil, she'll leave the car to check the area. Hop into the passenger's seat and open the glovebox to find the collectible.
+
+<img src="https://i.imgur.com/FYOGHBx.png" width="250">
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532134.png">
+
+<big><pre>
+[Psychological Breakdown (5)](https://retroachievements.org/achievement/469262)
+_Survive your first encounter with the Raw Shocks_
+</pre></big>
+
+`STORY RELATED`
+
+After exiting the electronics store at the start of the game, you'll receive a phone call from Cheryl. Answering this call will trigger Harry to enter the Otherworld. Once you do, you simply need to sprint through the following scenes, while avoiding/knocking off enemies until you escape.
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532135.png">
+
+<big><pre>
+[Frosty Marble (1)](https://retroachievements.org/achievement/469263)
+_Obtain "Frozen Waters"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532136.png">
+
+<big><pre>
+[All Stories End in Death (1)](https://retroachievements.org/achievement/469264)
+_Obtain "A Moveable Feast"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532137.png">
+
+<big><pre>
+[Safety Flashlight (1)](https://retroachievements.org/achievement/469265)
+_Obtain "A Broken Ward"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532138.png">
+
+<big><pre>
+[Camping Party (5)](https://retroachievements.org/achievement/469266)
+_Receive all non-exclusive Echo Messages found in the Shopping Center and the Woods_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532139.png">
+
+<big><pre>
+[Family Vacation (5)](https://retroachievements.org/achievement/469267)
+_Solve the "Toy Piano" puzzle_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532140.png">
+
+<big><pre>
+[Xerces Blue (2)](https://retroachievements.org/achievement/469268)
+_Obtain "Pinned Beauty"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532141.png">
+
+<big><pre>
+[Amber Prison (1)](https://retroachievements.org/achievement/469269)
+_Obtain "Suffocated Forever"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532142.png">
+
+<big><pre>
+[Doll (1)](https://retroachievements.org/achievement/469270)
+_Obtain "My Plastic, Perfect Girl"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532143.png">
+
+<big><pre>
+[Saint Christopher (1)](https://retroachievements.org/achievement/469271)
+_Obtain "Heavenly Protection"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532144.png">
+
+<big><pre>
+[Ice Gem (1)](https://retroachievements.org/achievement/469272)
+_Obtain "A Frigid Jewel"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532145.png">
+
+<big><pre>
+[Eternal Love (1)](https://retroachievements.org/achievement/469273)
+_Obtain "An Eternal Rose"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532146.png">
+
+<big><pre>
+[High School Drama (4)](https://retroachievements.org/achievement/469274)
+_Receive all non-exclusive Echo Messages found in and around Midwich High_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532147.png">
+
+<big><pre>
+[Bridge Keeper (5)](https://retroachievements.org/achievement/469275)
+_Solve the "Bridge Control" puzzle_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532148.png">
+
+<big><pre>
+[Music Box (1)](https://retroachievements.org/achievement/469276)
+_Obtain "Infinite Jest"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532149.png">
+
+<big><pre>
+[Chew Toy (1)](https://retroachievements.org/achievement/469277)
+_Obtain "Synthetic Femur"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532150.png">
+
+<big><pre>
+[Favorite Colors (5)](https://retroachievements.org/achievement/469278)
+_Solve the "Gumball Shakeup" puzzle_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532151.png">
+
+<big><pre>
+[Film Reel (1)](https://retroachievements.org/achievement/469279)
+_Obtain "Memories Undeveloped"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532152.png">
+
+<big><pre>
+[Dino Plush (1)](https://retroachievements.org/achievement/469280)
+_Obtain "My Flying Lizard"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532153.png">
+
+<big><pre>
+[The Toy Zone (1)](https://retroachievements.org/achievement/469281)
+_Obtain "The Modern Prometheus"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532154.png">
+
+<big><pre>
+[A Series of Unfortunate Events (3)](https://retroachievements.org/achievement/469282)
+_Receive all Echo Messages in Alchemilla Hospital and Toluca Mall_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532155.png">
+
+<big><pre>
+[Death and Rebirth (1)](https://retroachievements.org/achievement/469283)
+_Obtain "We, Ouroboros"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532156.png">
+
+<big><pre>
+[Stairway to Hell (10)](https://retroachievements.org/achievement/469284)
+_Escape the Frozen Labyrinth_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532157.png">
+
+<big><pre>
+[Everything One Invents Is True (1)](https://retroachievements.org/achievement/469285)
+_Obtain "Poetry as Precise as Geometry"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532158.png">
+
+<big><pre>
+[Sweetie (1)](https://retroachievements.org/achievement/469286)
+_Obtain "A Happy Bond"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532159.png">
+
+<big><pre>
+[Memories to Keep Forever (1)](https://retroachievements.org/achievement/469287)
+_Obtain "Memories Untaken"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532160.png">
+
+<big><pre>
+[Lighthouse Souvenir (1)](https://retroachievements.org/achievement/469288)
+_Obtain "A Beacon, A Key"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532161.png">
+
+<big><pre>
+[Lovers Ring (1)](https://retroachievements.org/achievement/469289)
+_Obtain "Your Diamond Heart"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532162.png">
+
+<big><pre>
+[Myths & Legends (1)](https://retroachievements.org/achievement/469290)
+_Obtain "The Dragon"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532163.png">
+
+<big><pre>
+[True Happiness (1)](https://retroachievements.org/achievement/469291)
+_Obtain "Eve"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532164.png">
+
+<big><pre>
+[Day Trippers (3)](https://retroachievements.org/achievement/469292)
+_Receive all Echo Messages at and around the Lakeside Amusement Park_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532165.png">
+
+<big><pre>
+[Never Forget (1)](https://retroachievements.org/achievement/469293)
+_Obtain "Adam"_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532166.png">
+
+<big><pre>
+[Never Get Between Dad and His Beer (10)](https://retroachievements.org/achievement/469294)
+_Complete the game with the Drunk Dad ending_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532167.png">
+
+<big><pre>
+[Dwindling Old Flame (10)](https://retroachievements.org/achievement/469295)
+_Complete the game with the Love Lost ending_
+</pre></big>
+
+* Do your best to never zoom in on anything alcoholic or sexual (IE. beer bottles, sexual posters, women's chests, etc.)
+* During the intro session, choose True for questions 1, 3, 6 & 7. False for questions 2 & 5.
+* During the second interview, choose No ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to spending time with friends over family.
+***
+   
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532168.png">
+
+<big><pre>
+[New Favorite Women (10)](https://retroachievements.org/achievement/469296)
+_Complete the game with the Sleaze and Sirens ending_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532169.png">
+
+<big><pre>
+[It's Always Aliens (25)](https://retroachievements.org/achievement/469297)
+_Complete the game with the UFO ending_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532170.png">
+
+<big><pre>
+[Harry the Loser (10)](https://retroachievements.org/achievement/469298)
+_Complete the game with the Wicked and Weak ending_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532271.png">
+
+<big><pre>
+[Ursa Minor (5)](https://retroachievements.org/achievement/469405)
+_Solve the "Planetarium" puzzle_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532272.png">
+
+<big><pre>
+[Shadow Puppets (5)](https://retroachievements.org/achievement/469406)
+_Solve the "Shadow" puzzle_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532275.png">
+
+<big><pre>
+[World's Greatest Game Company (2)](https://retroachievements.org/achievement/469409)
+_Make a phone call to Konami Customer Support_
+</pre></big>
+
+After receiving your first call near the start of the game, you'll be able to whip out your phone by pressing ![](https://github.com/RetroAchievements/guides/assets/133049176/4a4c94b1-1f6b-4d6b-9601-fcbf1dd0330b). Dial 220-8330 and hit the call button. Wait fore the dialogue to end.
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532281.png">
+
+<big><pre>
+[Press 'X' to Cheryl (0)](https://retroachievements.org/achievement/469411)
+_Call out for Cheryl 30 times during the intro_
+</pre></big>
+
+As soon as you take control of Harry after the car crash, simply spam ![](https://github.com/RetroAchievements/guides/assets/133049176/c3eff764-7441-4372-bce1-6a6e660e89e8) to call out for Cheryl 30 times.
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532944.png">
+
+<big><pre>
+[The “I Don’t Know What Time It Is” Challenge (2)](https://retroachievements.org/achievement/470191)
+_Make a phone call attempting to get the current time_
+</pre></big>
+
+After receiving your first call near the start of the game, you'll be able to whip out your phone by pressing ![](https://github.com/RetroAchievements/guides/assets/133049176/4a4c94b1-1f6b-4d6b-9601-fcbf1dd0330b). Dial 555-1212 and hit the call button. Wait fore the dialogue to end.
+***
+
+# Collectible Guide
+
+`#1 - A Winter Beacon (Memento)`
+
+This collectible has 2 spawns, depending on which building is accessible to you at the start of the game. If you enter the 52 Diner, after the cutscene with the female cop, go behind the counter and open the cabinet under the yellow sign that reads "HOT FOOD".
+
+<img src="https://i.imgur.com/uys6kWu.png" width="250">
+
+If you enter the Good Ol' Days Tavern, it open the dart board near the front door.
+INSERT IMAGE
+
+***
+
+`#2 - Playground (Echo Photo)`
+
+Once you make your way back to the playground, you'll receive a tool tip about something strange being in the area. Locate the swing and pull out your phone. Open the photo app and take a photo of the girl on the swing.
+
+<img src="https://i.imgur.com/mPfr6Zo.png" width="250">
+
+***
+
+`#3 - Happy Ever After (Echo Message)`
+
+Just past the playground, you'll re-enter the electronics store and receive another tool tip about objects that can contain strong emotions. Approach the TV near the top-left of the room and zoom in on the wedding card to its right.
+
+<img src="https://i.imgur.com/uAmuodH.png" width="250">
+
+***
+
+`#4 - A Hidden Fire (Memento)`
+
+After the car ride with Cybil, she'll leave the car to check the area. Hop into the passenger's seat and open the glovebox to find the collectible.
+
+<img src="https://i.imgur.com/FYOGHBx.png" width="250">
+
+***
