@@ -14,7 +14,7 @@
 
 **Note:** Finish the game **without buying any health upgrades** and at the end buy them all so you don't have to go through the game again.
 
-**Note:** Don't use any **cheats** or any in-game codes because then you won't get any of the achievements (Except the coins cheat code 3141 (put the code in the telephone in the living room), quit the game, then enter again to get the achievements).
+**Note:** Don't use any **cheats** or any in-game codes because then you won't get any of the achievements.
 # 2) Introduction
 
 In this game, there aren’t distinct difficulty levels, and all achievements accumulate over time. Typically, these achievements involve collecting or destroying various items. Just smash everything—enemies, boxes, you name it. But first, check if there are any extra lives waiting above those targets.
