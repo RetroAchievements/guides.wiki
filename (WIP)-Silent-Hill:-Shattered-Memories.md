@@ -122,6 +122,22 @@ From the previous collectible (A Moveable Feast), exit through the next door and
 _Receive all non-exclusive Echo Messages found in the Shopping Center and the Woods_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+For this achievement you need to collect and listen to/view all 9 Echo Messages in the Shopping Center and Woods zones. I'm not exactly sure which ones count as "non-exclusive, as there's 10 you can collect between these 2 areas, but only 9 count towards the achievement progress. To keep things clean and concise, I'll list the names of all of them here, but you can find their locations in the Collectibles Guide at the bottom of the page.
+
+* Playground - Daddy, I Need (The photo and message count as 1 entry)
+* Happy Ever After - I Promise to
+* Stranded - Dammit Mom
+* Babes in the Woods - It's so Cold, but
+* Babes in the Woods - Help! It's my
+* Stranded - We Thought It
+* Cycle of Death - Joel Jr's First
+* Cycle of Death - Come on Son
+* Family Vacation - I'm on the
+* Family Vacation - That's How I
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532139.png">
 
@@ -129,6 +145,17 @@ _Receive all non-exclusive Echo Messages found in the Shopping Center and the Wo
 [Family Vacation (5)](https://retroachievements.org/achievement/469267)
 _Solve the "Toy Piano" puzzle_
 </pre></big>
+
+`STORY RELATED`
+
+After fleeing during the Forest Otherworld section, you will eventually come to a room where the doors will ice over, blocking your progress. On the couch nearby will be a toy puzzle you need to interact with to unblock the doors. If you're struggling to figure out the solution, I'll leave it down below.
+
+<details>
+  <summary>Puzzle Solution</summary>
+Duck, Owl, Parrot x2, Chicken
+</details>
+
+***
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532140.png">
@@ -431,7 +458,7 @@ After receiving your first call near the start of the game, you'll be able to wh
 
 # Collectible Guide
 
-`#1/55 - A Winter Beacon (Memento)`
+`#1) A Winter Beacon (Memento)`
 
 This collectible has 2 spawns, depending on which building is accessible to you at the start of the game. If you enter the 52 Diner, after the cutscene with the female cop, go behind the counter and open the cabinet under the yellow sign that reads "HOT FOOD".
 
@@ -442,7 +469,7 @@ INSERT IMAGE
 
 ***
 
-`#2/55 - Playground (Echo Photo)`
+`#2) Playground (Echo Photo) + Playground - Daddy, I Need (Echo Message)`
 
 Once you make your way back to the playground, you'll receive a tool tip about something strange being in the area. Locate the swing and pull out your phone. Open the photo app and take a photo of the girl on the swing.
 
@@ -450,7 +477,7 @@ Once you make your way back to the playground, you'll receive a tool tip about s
 
 ***
 
-`#3/55 - Happy Ever After (Echo Message)`
+`#3) Happy Ever After - I Promise To (Echo Message)`
 
 Just past the playground, you'll re-enter the electronics store and receive another tool tip about objects that can contain strong emotions. Approach the TV near the top-left of the room and zoom in on the wedding card to its right.
 
@@ -458,7 +485,7 @@ Just past the playground, you'll re-enter the electronics store and receive anot
 
 ***
 
-`#4/55 - A Hidden Fire (Memento)`
+`#4) A Hidden Fire (Memento)`
 
 After the car ride with Cybil, she'll leave the car to check the area. Hop into the passenger's seat and open the glovebox to find the collectible.
 
@@ -466,7 +493,7 @@ After the car ride with Cybil, she'll leave the car to check the area. Hop into 
 
 ***
 
-`#5/55 - Stranded (Echo Message)`
+`#5) Stranded - Dammit Mom (Echo Message)`
 
 After exiting Cybil's car, hop over the nearby fence and you'll spot a cabin just a bit further ahead. To the left side of the cabin is a phone box you can approach to open.
 
@@ -474,7 +501,7 @@ After exiting Cybil's car, hop over the nearby fence and you'll spot a cabin jus
 
 ***
 
-`#6/55 - Frozen Waters (Memento)`
+`#6) Frozen Waters (Memento)`
 
 Enter the cabin and exit through the back door to spot a dirt road. If you follow the road for a few feet while keeping your eyes trained on the left, you'll spot a water tower you can head under. On the right side will be a vent you can open with the item inside.
 
@@ -482,15 +509,15 @@ Enter the cabin and exit through the back door to spot a dirt road. If you follo
 
 ***
 
-`#7/55 - Babes in the Woods (Echo Message)`
+`#7) Babes in the Woods - It's So Cold, But (Echo Message)`
 
-This one is extremely hard to describe, so please refer to the map image below. As soon as you collect the Frozen Waters, turn to your right and hop over the fence to the right of the metal support beam. Turn slightly to your left and walk straight, using the interference sound effect to pinpoint a reef hanging from a random tree in the woods.
+This one is extremely hard to describe, so please refer to the map image below. As soon as you collect the Frozen Waters, turn to your right and hop over the fence to the right of the metal support beam. Turn slightly to your left and walk straight, using the interference sound effect to pinpoint a wreath hanging from a random tree in the woods.
 
 <img src="https://i.imgur.com/iwZfj56.png" width="250"> <img src="https://i.imgur.com/mXyy2oN.png" width="250">
 
 ***
 
-`#8/55 - Babes in the Woods 2 (Echo Photo)`
+`#8) Babes in the Woods - Help! It's My (Echo Photo)`
 
 Facing the tree that held the previous collectible, turn around 180 degrees and you should spot a chain link fence a short distance away with a large "KEEP OUT" sign on it. Climb the fence and enter the building. Pass through the halls until you go through 2 doors. As soon as you open the 2nd door, turn right and climb over the pipes, then hook a left to spot a series of metal bars at the end of the hallway. Whip out your camera and take a photo.
 
@@ -498,7 +525,7 @@ Facing the tree that held the previous collectible, turn around 180 degrees and 
 
 ***
 
-`#9/55 - Stranded 2 (Echo Message)`
+`#9) Stranded - We Thought It (Echo Message)`
 
 From the previous collectible, head back over the pipes and locate a ladder in the same room. Climb it, then walk straight to spot a sleeping bag behind a tree to your right. Approach it.
 
@@ -506,7 +533,7 @@ From the previous collectible, head back over the pipes and locate a ladder in t
 
 ***
 
-`#10/55 - A Moveable Feast (Memento)`
+`#10) A Moveable Feast (Memento)`
 
 Head back to the pump station ladder as if you had just climbed out of it. Instead of going right to the sleeping bag, go left to find a cabin you can enter. Once inside, head through the next door and look to your right to spot a cabinet you can open. Grab the knife from inside.
 
@@ -514,7 +541,7 @@ Head back to the pump station ladder as if you had just climbed out of it. Inste
 
 ***
 
-`#11/55 - A Broken Ward (Memento)`
+`#11) A Broken Ward (Memento)`
 
 From the previous collectible, exit through the next door and look to your left to find another building you can enter. Once inside, go to the top-right of the room and open the drawer.
 
@@ -522,10 +549,32 @@ From the previous collectible, exit through the next door and look to your left 
 
 ***
 
-`#12/55 - Cycle of Death (Echo Photo)`
+`#12) Cycle of Death - Joel Jr's First (Echo Photo)`
 
 From the previous collectible, enter the door to your left, then immediately look right. Take a photo of the sink.
 
 <img src="https://i.imgur.com/ZygWpbJ.png" width="250">
+
+***
+
+`#13) Cycle of Death - Come on Son (Echo Message)`
+
+From the previous collectible, don't exit out of the nearby door. Instead, head back to the back yard of the cabin (the area between A Moveable Feast & A Broken Ward). Follow the dirt trail here until you get a call from Cybil. Before crossing the small wooden bridge ahead, look left to spot a deer skull hanging from a tree. Approach it.
+
+<img src="https://i.imgur.com/GKmpj2l.png" width="250">
+
+***
+
+`#14) Family Vacation - I'm on the (Echo Message)`
+
+After fleeing during the Forest Otherworld section, you will eventually come to a room where the doors will ice over, blocking your progress. On the far side of the room will be 2 frozen figures. Approach them.
+
+<img src="https://i.imgur.com/Aug0S1t.png" width="250">
+
+***
+
+`#15) Family Vacation - That's How I (Echo Message)`
+
+Automatically rewarded for completing the Toy Piano puzzle.
 
 ***
