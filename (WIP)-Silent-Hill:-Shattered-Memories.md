@@ -5,9 +5,14 @@
 |Set Difficulty|TBD|
 |Approximate time to master|TBD|
 |Minimum numbers of playthroughs needed|5. 4 possible, TBD|
-|Number of missable achievements|30.|
-|Does difficulty affect achievements?|NA.|
+|Number of missable achievements|30. The majority of achievements are collectibles and almost every collectible can be missed.|
+|Does difficulty affect achievements?|No difficulty options.|
 |Hardest achievement of the set|Achievement name here|
+
+> [!WARNING]  
+> * This game does not feature an auto-save option. in order to save, you need to pull up your phone and choose the save option.
+> * When reloading, the game will sometimes put you back at pre-selected areas not far from where you saved. Sometimes, this will remove certain collectibles from your inventory. Make sure to double check these!
+> * I had an instance where a collectible achievement didn't unlock after I grabbed it for the first time. Thankfully, I had a nearby save. If you want to be cautious, always save before grabbing a collectible.
 
 ***
 
@@ -15,7 +20,7 @@
 
 ## Step 1: Complete the game with the Love Lost ending & find every collectible
 
-Shattered Memories is a unique game, in the sense that it will attempt to analyze a lot of minor actions you do. Zooming in on sexual posters, alcohol, women throughout the game, etc. During this step, we're going to try and aim for the Love Lost ending, which requires us to not stare at anything sexual or alcohol related and trying to be an all around family man. You can refer to Dwindling Old Flame for a full list of choices and options to choose to achieve this ending. During this step you should also try to collect every collectible to speed up future playthroughs. Practically all of these are missable, so I'll have a collectible guide at the bottom of the page.
+Shattered Memories is a unique game, in the sense that it will attempt to analyze a lot of minor actions you do. Zooming in on sexual posters, alcohol, women throughout the game, etc. can will change certain point values towards endings and Harry's personality. During this step, we're going to try and aim for the Love Lost ending, which requires us to not stare at anything sexual or alcohol related and trying to be an all around family man. You can refer to Dwindling Old Flame for a full list of choices and options to choose to achieve this ending. During this step you should also try to collect every collectible to speed up future playthroughs. Practically all of these are missable, so I'll have a collectible guide at the bottom of the page.
 
 
 ## Step 2: Other endings + Clean up
@@ -165,6 +170,11 @@ Duck, Owl, Parrot x2, Chicken
 _Obtain "Pinned Beauty"_
 </pre></big>
 
+After fully escaping the Forest Otherworld, you'll find yourself at a bridge in the daytime. Go across and hook a left to Bryant Overlook, where you can spot a blue car parked on your immediate left. Open the trunk to find the item.
+
+<img src="https://i.imgur.com/xerzUMU.png" width="250">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532141.png">
 
@@ -213,6 +223,9 @@ _Obtain "An Eternal Rose"_
 _Receive all non-exclusive Echo Messages found in and around Midwich High_
 </pre></big>
 
+Bryant Overlook - Please. Stop It! (Echo Message)
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532147.png">
 
@@ -578,3 +591,15 @@ After fleeing during the Forest Otherworld section, you will eventually come to 
 Automatically rewarded for completing the Toy Piano puzzle.
 
 ***
+
+`#16 - Pinned Beauty (Memento)`
+
+After fully escaping the Forest Otherworld, you'll find yourself at a bridge in the daytime. Go across and hook a left to Bryant Overlook, where you can spot a blue car parked on your immediate left. Open the trunk to find the item.
+
+<img src="https://i.imgur.com/xerzUMU.png" width="250">
+
+***
+
+`#17 - Bryant Overlook (Echo Photo) + Bryant Overlook - Please. Stop It! (Echo Message)`
+
+From the previous collectible, take a photo of the open passenger side door.
