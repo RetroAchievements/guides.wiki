@@ -4,50 +4,26 @@
 |:--|:--|
 |Set Difficulty|TBD|
 |Approximate time to master|TBD|
-|Minimum numbers of playthroughs needed|1.|
+|Minimum numbers of playthroughs needed|5. 4 possible, TBD|
 |Number of missable achievements|30.|
 |Does difficulty affect achievements?|NA.|
 |Hardest achievement of the set|Achievement name here|
 
-# 3) Walkthrough
+***
 
-[**Step 1: Complete the game with the Love Lost ending & find every collectible**](#step-1-dummy-step--total-points-999)
+# 2) Roadmap
+
+## Step 1: Complete the game with the Love Lost ending & find every collectible
 
 Shattered Memories is a unique game, in the sense that it will attempt to analyze a lot of minor actions you do. Zooming in on sexual posters, alcohol, women throughout the game, etc. During this step, we're going to try and aim for the Love Lost ending, which requires us to not stare at anything sexual or alcohol related and trying to be an all around family man. You can refer to Dwindling Old Flame for a full list of choices and options to choose to achieve this ending. During this step you should also try to collect every collectible to speed up future playthroughs. Practically all of these are missable, so I'll have a collectible guide at the bottom of the page.
 
-***
 
-[**Step 2: Dummy Step 2**](#step-2-dummy-step-2--total-points-999)
-
-Dummy step. Remove if unnecessary.
+## Step 2: Other endings + Clean up
+WIP.
 
 ***
 
-[**Step 3: Dummy Step 3**](#step-3-dummy-step-3--total-points-999)
-
-Dummy step. Remove if unnecessary.
-
-# 4) Dummy Section (conclusion/tips and tricks)
-
-Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
-
-***
-
-## Step 1: Dummy Step | **Total points: 999**
-
-Here is where you list the achievements and a guide for each. If multiple achievements are similar to each other and don't need a separate guide, feel free to put multiple achievement blocks below each other with a description after the final one.
-
-For achievement blocks, please copy the one you prefer from [this page](https://github.com/RetroAchievements/guides/wiki/Achievement-Code-Blocks), or use this [generator](https://raguides-template-generator.vercel.app/) to convert all achievements of a set.
-
-## Step 2: Dummy Step 2 | **Total points: 999**
-
-Empty Dummy Step, remove if unnecessary.
-
-## Step 3: Dummy Step 3 | **Total points: 999**
-
-Empty Dummy Step, remove if unnecessary.
-
-
+# 3) Achievement Guide
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532132.png">
 
@@ -466,5 +442,13 @@ Just past the playground, you'll re-enter the electronics store and receive anot
 After the car ride with Cybil, she'll leave the car to check the area. Hop into the passenger's seat and open the glovebox to find the collectible.
 
 <img src="https://i.imgur.com/FYOGHBx.png" width="250">
+
+***
+
+`#5 - Stranded (Echo Message)`
+
+After exiting Cybil's car, hop over the nearby fence and you'll spot a cabin just a bit further ahead. To the left side of the cabin is a phone box you can approach to open.
+
+<img src="https://i.imgur.com/NjKIK0Q.png" width="250">
 
 ***
