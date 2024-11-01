@@ -77,7 +77,14 @@ After exiting the electronics store at the start of the game, you'll receive a p
 _Obtain "Frozen Waters"_
 </pre></big>
 
-    
+`MISSABLE` `COLLECTIBLE`
+
+After the car ride with Cybil, enter the nearby cabin and exit through the back door to spot a dirt road. If you follow the road for a few feet while keeping your eyes trained on the left, you'll spot a water tower you can head under. On the right side will be a vent you can open with the item inside.
+
+<img src="https://i.imgur.com/m5jaPCY.png" width="250"> <img src="https://i.imgur.com/FyP74Aj.png" width="250">
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532136.png">
 
 <big><pre>
@@ -85,6 +92,13 @@ _Obtain "Frozen Waters"_
 _Obtain "A Moveable Feast"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+After exiting the pump station in the woods, go left to find a cabin you can enter. Once inside, head through the next door and look to your right to spot a cabinet you can open. Grab the knife from inside.
+
+<img src="https://i.imgur.com/G1T6uyo.png" width="250">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532137.png">
 
@@ -93,6 +107,13 @@ _Obtain "A Moveable Feast"_
 _Obtain "A Broken Ward"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+From the previous collectible (A Moveable Feast), exit through the next door and look to your left to find another building you can enter. Once inside, go to the top-right of the room and open the drawer.
+
+<img src="https://i.imgur.com/L3ecSBm.png" width="250">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532138.png">
 
@@ -410,7 +431,7 @@ After receiving your first call near the start of the game, you'll be able to wh
 
 # Collectible Guide
 
-`#1 - A Winter Beacon (Memento)`
+`#1/55 - A Winter Beacon (Memento)`
 
 This collectible has 2 spawns, depending on which building is accessible to you at the start of the game. If you enter the 52 Diner, after the cutscene with the female cop, go behind the counter and open the cabinet under the yellow sign that reads "HOT FOOD".
 
@@ -421,7 +442,7 @@ INSERT IMAGE
 
 ***
 
-`#2 - Playground (Echo Photo)`
+`#2/55 - Playground (Echo Photo)`
 
 Once you make your way back to the playground, you'll receive a tool tip about something strange being in the area. Locate the swing and pull out your phone. Open the photo app and take a photo of the girl on the swing.
 
@@ -429,7 +450,7 @@ Once you make your way back to the playground, you'll receive a tool tip about s
 
 ***
 
-`#3 - Happy Ever After (Echo Message)`
+`#3/55 - Happy Ever After (Echo Message)`
 
 Just past the playground, you'll re-enter the electronics store and receive another tool tip about objects that can contain strong emotions. Approach the TV near the top-left of the room and zoom in on the wedding card to its right.
 
@@ -437,7 +458,7 @@ Just past the playground, you'll re-enter the electronics store and receive anot
 
 ***
 
-`#4 - A Hidden Fire (Memento)`
+`#4/55 - A Hidden Fire (Memento)`
 
 After the car ride with Cybil, she'll leave the car to check the area. Hop into the passenger's seat and open the glovebox to find the collectible.
 
@@ -445,10 +466,66 @@ After the car ride with Cybil, she'll leave the car to check the area. Hop into 
 
 ***
 
-`#5 - Stranded (Echo Message)`
+`#5/55 - Stranded (Echo Message)`
 
 After exiting Cybil's car, hop over the nearby fence and you'll spot a cabin just a bit further ahead. To the left side of the cabin is a phone box you can approach to open.
 
 <img src="https://i.imgur.com/NjKIK0Q.png" width="250">
+
+***
+
+`#6/55 - Frozen Waters (Memento)`
+
+Enter the cabin and exit through the back door to spot a dirt road. If you follow the road for a few feet while keeping your eyes trained on the left, you'll spot a water tower you can head under. On the right side will be a vent you can open with the item inside.
+
+<img src="https://i.imgur.com/m5jaPCY.png" width="250"> <img src="https://i.imgur.com/FyP74Aj.png" width="250">
+
+***
+
+`#7/55 - Babes in the Woods (Echo Message)`
+
+This one is extremely hard to describe, so please refer to the map image below. As soon as you collect the Frozen Waters, turn to your right and hop over the fence to the right of the metal support beam. Turn slightly to your left and walk straight, using the interference sound effect to pinpoint a reef hanging from a random tree in the woods.
+
+<img src="https://i.imgur.com/iwZfj56.png" width="250"> <img src="https://i.imgur.com/mXyy2oN.png" width="250">
+
+***
+
+`#8/55 - Babes in the Woods 2 (Echo Photo)`
+
+Facing the tree that held the previous collectible, turn around 180 degrees and you should spot a chain link fence a short distance away with a large "KEEP OUT" sign on it. Climb the fence and enter the building. Pass through the halls until you go through 2 doors. As soon as you open the 2nd door, turn right and climb over the pipes, then hook a left to spot a series of metal bars at the end of the hallway. Whip out your camera and take a photo.
+
+<img src="https://i.imgur.com/LqshHbE.png" width="250">
+
+***
+
+`#9/55 - Stranded 2 (Echo Message)`
+
+From the previous collectible, head back over the pipes and locate a ladder in the same room. Climb it, then walk straight to spot a sleeping bag behind a tree to your right. Approach it.
+
+<img src="https://i.imgur.com/fQJpwqc.png" width="250">
+
+***
+
+`#10/55 - A Moveable Feast (Memento)`
+
+Head back to the pump station ladder as if you had just climbed out of it. Instead of going right to the sleeping bag, go left to find a cabin you can enter. Once inside, head through the next door and look to your right to spot a cabinet you can open. Grab the knife from inside.
+
+<img src="https://i.imgur.com/G1T6uyo.png" width="250">
+
+***
+
+`#11/55 - A Broken Ward (Memento)`
+
+From the previous collectible, exit through the next door and look to your left to find another building you can enter. Once inside, go to the top-right of the room and open the drawer.
+
+<img src="https://i.imgur.com/L3ecSBm.png" width="250">
+
+***
+
+`#12/55 - Cycle of Death (Echo Photo)`
+
+From the previous collectible, enter the door to your left, then immediately look right. Take a photo of the sink.
+
+<img src="https://i.imgur.com/ZygWpbJ.png" width="250">
 
 ***
