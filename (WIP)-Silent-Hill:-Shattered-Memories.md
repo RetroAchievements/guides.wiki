@@ -203,11 +203,12 @@ _Obtain "My Plastic, Perfect Girl"_
 `MISSABLE` `COLLECTIBLE`
 
 After going through the 3rd therapy session, make your way through the small school section into town, where you'll spot a burger joint. Go inside and enter the kitchen, then hook an immediate right. Straight ahead will be a freezer you can open with a Barbie-like doll inside. Grab her.
-
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532143.png">
+<img src="https://i.imgur.com/Nn5szrF.png" width="250">
 
 ***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532143.png">
 
 <big><pre>
 [Saint Christopher (1)](https://retroachievements.org/achievement/469271)
@@ -229,6 +230,13 @@ From the previous collectible (My Plastic, Perfect Girl) go through the exit doo
 _Obtain "A Frigid Jewel"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+Facing the previous collectible (Heavenly Protection), go through the door to the right of the wall locker to find yourself in one of the school's hallways. Go right and through the double doors into the courtyard, then run straight ahead to the Biology Lab (look out for the large green sign to know you're in the right area). Once you're inside the classroom, head to the top-right table to find a frog you can interact with. Unzip his stomach and grab the ring from inside.
+
+<img src="https://i.imgur.com/phqdGDN.png" width="250">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532145.png">
 
@@ -237,6 +245,13 @@ _Obtain "A Frigid Jewel"_
 _Obtain "An Eternal Rose"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+This is found after solving the optional Planetarium puzzle. I highly recommend referring to the **Ursa Minor** section for a quick view guide on how to get there. After solving the puzzle, face the Planetarium podium and exit through the door to your left. Head downstairs and you'll receive a message telling you you're in the right area. From the base of the stairs where you received Dahlia's photo, look slightly to your left and open locker #1037. The item is inside.
+
+<img src="https://i.imgur.com/UnKWkZM.png" width="250">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532146.png">
 
@@ -247,6 +262,8 @@ _Receive all non-exclusive Echo Messages found in and around Midwich High_
 
 `MISSABLE` `COLLECTIBLE`
 
+Just like the previous Echo messages achievement, we need to collect all of the ones in the High School. This one requires 16 messages. I tried to keep track of this one, but as far as I'm aware, only the 15 listed below progressed/unlocked the achievement. 
+
 * Bryant Overlook - Please. Stop It!
 * Choking Game - All Students
 * Pigtails - Sorry I Hit You
@@ -254,6 +271,14 @@ _Receive all non-exclusive Echo Messages found in and around Midwich High_
 * Frigid - Why Can't You
 * Pigtails - You Got All
 * Choking Game - That's a Nice
+* Frigid - Sorry for Doing
+* Prom - Lovely Caitlan
+* Prom - Okay, Settle
+* Gossip - Dammit the
+* Gossip - Prime Paparazzi
+* Gossip - Who's That in
+* Gossip - Check This Out
+* Gossip - You've Got To
 
 ***
     
@@ -264,6 +289,24 @@ _Receive all non-exclusive Echo Messages found in and around Midwich High_
 _Solve the "Bridge Control" puzzle_
 </pre></big>
 
+`STORY RELATED`
+
+You'll reach the Bridge Control puzzle after taking a short drive with Dahlia. Complete the puzzle and the achievement will unlock. As always, the solution is below in case you get stuck.
+
+<details>
+  <summary>Bridge Controls</summary>
+* Push the red Bridge Control button and wait to see what light turns on.
+
+* If the light is blue, use the middle lever.
+
+* If the light is yellow, use the right lever.
+
+* If the light is red, use the left lever.
+
+* If the light is green, don't do anything. Just wait for the next light.
+</details>
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532148.png">
 
@@ -461,6 +504,21 @@ _Complete the game with the Wicked and Weak ending_
 _Solve the "Planetarium" puzzle_
 </pre></big>
 
+`MISSABLE`
+
+You can find the Planetarium puzzle inside the high school. I'll list a brief walkthrough to finding it below. As always, the solution will be in a spoiler tag if you get stuck.
+
+* After going through the 3rd therapy session, make your way through the small school section into town, where you'll spot a burger joint. Go inside and enter the kitchen, then hook an immediate right. Straight ahead will be a freezer and an exit door to its left. Go through the door.
+* Go across the street and open the window to the left of the blue pickup truck. Climb inside, open the door in front of you, then locate the next door which will lead you into one of the school's hallways.
+* Go right and through the double doors into the courtyard, then run straight ahead to the Biology Lab (look out for the large green sign to know you're in the right area. Make sure you do NOT enter the Chemistry Lab, as that will lock you out of the Planetarium). Once you're inside the classroom, head to the right and exit through the single door behind the teacher's desk.
+* Finally, go up the stairs and turn right. Follow the hallway into the Planetarium to find the puzzle.
+
+<details>
+  <summary>Puzzle Solution</summary>
+Call 555-2327.
+</details>
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532272.png">
 
@@ -506,7 +564,7 @@ _Make a phone call attempting to get the current time_
 After receiving your first call near the start of the game, you'll be able to whip out your phone by pressing ![](https://github.com/RetroAchievements/guides/assets/133049176/4a4c94b1-1f6b-4d6b-9601-fcbf1dd0330b). Dial 555-1212 and hit the call button. Wait fore the dialogue to end.
 ***
 
-# Collectible Guide
+# 4 Collectible Guide
 
 `#1) A Winter Beacon (Memento)`
 
@@ -683,7 +741,7 @@ From the previous collectible, turn left and go through the door to find yoursel
 
 ***
 
-#23) My Plastic Perfect Girl (Memento)
+#23) My Plastic, Perfect Girl (Memento)
 
 Re-enter the kitchen of the burger joint and hook an immediate right. Straight ahead will be a freezer you can open with a Barbie-like doll inside. Grab her.
 
@@ -712,3 +770,188 @@ Go past the blue pickup to the left of the minivan and enter the school through 
 On the opposite side of the same room will be a small wall locker you can open. The item is inside.
 
 <img src="https://i.imgur.com/6lytQ93.png" width="250">
+
+***
+
+`#27) Frigid - Sorry for Doing (Echo Message)`
+
+From the wall locker, enter the door to your right, then look right to spot a shadow kid sitting on a bench. Approach the area the child was sitting at for the message.
+
+<img src="https://i.imgur.com/pMFeAWh.png" width="250">
+
+***
+
+`#28) Prom - Lovely Caitlan (Echo Message)`
+
+From the previous collectible, go right and through the double doors into the courtyard. once outside, follow the left wall until you spot a bench with a snow covered toolbox(?) on it. Walk up to it for the message.
+
+<img src="https://i.imgur.com/3xKglFT.png" width="250">
+
+***
+
+`#29) A Frigid Jewel (Memento)`
+
+Facing the previous collectible, cut across the courtyard to your right, then head left into the Biology Lab (look out for the large green sign to know you're in the right area. Make sure you do NOT enter the Chemistry Lab, as that will lock you out of the Planetarium achievement and collectibles). Once you're inside the classroom, head to the top-right table to find a frog you can interact with. Unzip his stomach and grab the ring from inside.
+
+<img src="https://i.imgur.com/phqdGDN.png" width="250">
+
+***
+
+`#30) Big Bear - So Now as we (Echo message)`
+
+From the frog, go through the single door behind the teacher's desk and head up to the 2nd floor. At the top of the stairs, turn right to go to the Planetarium. Once inside, look to your right to spot a pink notebook on a chair. Walk up to it.
+
+<img src="https://i.imgur.com/arZE6Xa.png" width="250">
+
+***
+
+`#31) Dahlia - Like my New (Echo Message)`
+
+After solving the Planetarium puzzle (refer to **Ursa Minor** for help), face the Planetarium podium and exit through the door on your left. Head downstairs and a shadow child will run across the hall, prompting the message to unlock.
+
+***
+
+`#32) An Eternal Rose (Memento)`
+
+From the base of the stairs where you received Dahlia's photo, look slightly to your left and open locker #1037. The item is inside.
+
+<img src="https://i.imgur.com/UnKWkZM.png" width="250">
+
+***
+
+`#33) Prom - Okay, Settle (Echo Message)`
+
+From the previous collectible, turn to your left to immediately spot a blue poster hanging from a bulletin board. Walk up to it.
+
+<img src="https://i.imgur.com/yzge2nV.png" width="250">
+
+***
+
+`#34) Prom - Here's to Our`
+
+From the blue poster, turn around and head to the opposite end of the hall. Here is a set of double doors leading to the gym grounds, with a keypad on the right. Input the code to unlock them and head outside. Follow the path straight and approach the heart shaped balloon on your right. If you can't figure out the code to the door, I'll have it listed below the image.
+
+<img src="https://i.imgur.com/UsIJxdf.png" width="250">
+
+<details>
+  <summary>Puzzle Solution</summary>
+1031
+</details>
+
+***
+
+`#35) Gossip - Dammit the`
+
+After solving the Principle's Computer puzzle, you'll need to flee through the Highschool Otherworld until you come to a door blocked by multiple frozen bodies. Approach them for the message.
+
+<img src="https://i.imgur.com/IW1Xn1j.png" width="250">
+
+***
+
+`#36) Gossip - Prime Paparazzi`
+
+Immediately after the previous message, turn around and head back tot he door you came in from.
+
+***
+
+`#37-39) Gossip - Who's That in, Gossip - Check This Out, Gossip - You've Got to`
+
+These 3 are story related and will unlock for photographing 3 red-glowing areas around the Highschool Otherworld. I'll put the route to them in a spoiler block in case you want to complete this section on your own.
+
+<details>
+  <summary>Highschool Otherworld Route</summary>
+
+* Exit the door you came in from and look left to spot a red-glowing window. Take a photo of the frozen body inside.
+
+* From that window, go left and through the door. Head straight up the large cliff and into the gym, climb onto the stage and take the door to your right. At the bottom of the metal stairs are 2 different sets of doors. They both lead to the same area, but going through the right set is faster. As soon as you go through, go past the doors on your left to spot the next area you need to photograph.
+
+* Facing the previous photo spot, 180 and climb up the large cliff across the courtyard. Enter the next 2 doors straight ahead of you, then climb over the wall. Climb up the cliff and photograph the passenger side of the car.
+
+* To get back to the entrance, 180 from the car and drop off the ledge. Enter the door on your left, then hop over the low wall and go through the hole in the wall to your left. After going through the next door, turn left to spot the entrance doors.
+</details>
+
+***
+
+#40) Dahlia - BORED X.O.
+
+Story related. You'll receive this after entering the employee's only door in the Balkan.
+
+***
+
+
+
+# 5 Puzzle Solutions
+
+<details>
+  <summary>Toy Piano</summary>
+Duck, Owl, Parrot x2, Chicken
+</details>
+
+<details>
+  <summary>Planetarium</summary>
+Call 555-2327.
+</details>
+
+<details>
+  <summary>Gym Grounds Keypad</summary>
+1031
+</details>
+
+<details>
+  <summary>Principle's Computer</summary>
+<p>This puzzle is completely random. You'll need to start by clicking "forgot password" and answering 3 security questions based on items around the room. <br></p>
+
+* "I said goodbye to bachelorhood, freedom and happiness, where?" 
+`HAWAII`
+
+* "My star sign? Not that I believe that crap."
+`SCORPIO`
+
+* "My bitch of an ex-wife's name?"
+`VALERIE`
+
+* "What is the name of my wayward, waste-of-space son?"
+`OTTO`
+
+* "Probably the best Shakespeare comedy?"
+`TWELFTH NIGHT`
+
+* "Wasted three years in order to major in?"
+`GEOLOGY`
+
+* "The king of sports, a man's game of squash?"
+`RACQUETBALL`
+
+* "My only true (four-legged) friend?"
+`NICKY`
+
+* "The greatest baseball team, without question?"
+`SHINERS`
+
+Once you've answered all 3 questions, the password will be reset to `SUNDAY45`
+</details>
+
+<details>
+  <summary>Highschool Otherworld Route</summary>
+
+* Exit the door you came in from and look left to spot a red-glowing window. Take a photo of the frozen body inside.
+
+* From that window, go left and through the door. Head straight up the large cliff and into the gym, climb onto the stage and take the door to your right. At the bottom of the metal stairs are 2 different sets of doors. They both lead to the same area, but going through the right set is faster. As soon as you go through, go past the doors on your left to spot the next area you need to photograph.
+
+* Facing the previous photo spot, 180 and climb up the large cliff across the courtyard. Enter the next 2 doors straight ahead of you, then climb over the wall. Climb up the cliff and photograph the passenger side of the car.
+
+* To get back to the entrance, 180 from the car and drop off the ledge. Enter the door on your left, then hop over the low wall and go through the hole in the wall to your left. After going through the next door, turn left to spot the entrance doors.
+</details>
+
+<details>
+  <summary>Bridge Controls</summary>
+* Push the red Bridge Control button and wait to see what light turns on.
+
+* If the light is blue, use the middle lever.
+
+* If the light is yellow, use the right lever.
+
+* If the light is red, use the left lever.
+
+* If the light is green, don't do anything. Just wait for the next light.
+</details>
