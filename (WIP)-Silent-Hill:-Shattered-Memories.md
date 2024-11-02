@@ -135,16 +135,16 @@ _Receive all non-exclusive Echo Messages found in the Shopping Center and the Wo
 
 For this achievement you need to collect and listen to/view all 9 Echo Messages in the Shopping Center and Woods zones. I'm not exactly sure which ones count as "non-exclusive, as there's 10 you can collect between these 2 areas, but only 9 count towards the achievement progress. To keep things clean and concise, I'll list the names of all of them here, but you can find their locations in the Collectibles Guide at the bottom of the page.
 
-* Playground - Daddy, I Need
-* Happy Ever After - I Promise to
-* Stranded - Dammit Mom
-* Babes in the Woods - It's so Cold, but
-* Babes in the Woods - Help! It's my
-* Stranded - We Thought It
-* Cycle of Death - Joel Jr's First
-* Cycle of Death - Come on Son
-* Family Vacation - I'm on the
-* Family Vacation - That's How I
+* Playground
+* Happy Ever After
+* Stranded
+* Babes in the Woods
+* Babes in the Woods 2
+* Stranded 2
+* Cycle of Death
+* Cycle of Death 2
+* Family Vacation
+* Family Vacation 2
 
 ***
     
@@ -268,21 +268,21 @@ _Receive all non-exclusive Echo Messages found in and around Midwich High_
 
 Just like the previous Echo messages achievement, we need to collect all of the ones in the High School. This one requires 16 messages. I tried to keep track of this one, but as far as I'm aware, only the 15 listed below progressed/unlocked the achievement. 
 
-* Bryant Overlook - Please. Stop It!
-* Choking Game - All Students
-* Pigtails - Sorry I Hit You
-* Choking Game - I Can't Believe
-* Frigid - Why Can't You
-* Pigtails - You Got All
-* Choking Game - That's a Nice
-* Frigid - Sorry for Doing
-* Prom - Lovely Caitlan
-* Prom - Okay, Settle
-* Gossip - Dammit the
-* Gossip - Prime Paparazzi
-* Gossip - Who's That in
-* Gossip - Check This Out
-* Gossip - You've Got To
+* Bryant Overlook
+* Choking Game
+* Pigtails
+* Choking Game 2
+* Frigid
+* Pigtails 2
+* Choking Game 3
+* Frigid 2
+* Prom
+* Prom 2
+* Gossip
+* Gossip 2
+* Gossip 3
+* Gossip 4
+* Gossip 5
 
 ***
     
@@ -319,6 +319,13 @@ You'll reach the Bridge Control puzzle after taking a short drive with Dahlia. C
 _Obtain "Infinite Jest"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+After walking Lisa to her apartment, she'll ask you to grab some pills out of her bathroom. Head inside and locate the music box. Wind it up, then grab the ring from inside.
+
+<img src="https://i.imgur.com/1jbPlR3.png" width="250">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532149.png">
 
@@ -327,6 +334,13 @@ _Obtain "Infinite Jest"_
 _Obtain "Synthetic Femur"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+After leaving Lisa's apartment and exiting the building back into the outside world, immediately make two left turns to spot a set of double doors on the far right side of the street. Head inside and climb the escalator. Keep going straight and you'll spot a green sign pointing you towards the mall entrance. Take the double doors back outside and go across the pathway until you're facing the front doors of the mall. From here, turn right and enter the door straight ahead of you. Go down the staircase and into a receiving bay, then climb the staircase on the opposite side of the room. The door at the end of this path will lead into an office. As soon as you enter, look to your right and open the Xerox machine. The chew toy is on top.
+
+<img src="https://i.imgur.com/0zzsRMv.png" width="250">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532150.png">
 
@@ -335,6 +349,18 @@ _Obtain "Synthetic Femur"_
 _Solve the "Gumball Shakeup" puzzle_
 </pre></big>
 
+`STORY RELATED`
+
+After running through the Town Otherworld, you'll find yourself at the frozen entrance to the mall. Here, you need to interact with the gum machine and figure out the little girls favorite colors. As soon as you do, the achievement will unlock. The solution is below, if you get stuck.
+
+<details>
+  <summary>Gumball Shakeup</summary>
+
+* Red, pink, yellow & purple in any order.
+* You need to rattle the top of the gumball machine to change the colors to the ones you want.
+</details>
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532151.png">
 
@@ -343,6 +369,13 @@ _Solve the "Gumball Shakeup" puzzle_
 _Obtain "Memories Undeveloped"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+After solving the Gumball  puzzle and entering the mall, turn left and run as far as you can in the main atrium. You should spot a shop with a yellow sign labelled "The Family Pet". Head inside and check the far left shelf for a cage you can unlock. Once you do, grab the film reel to the right of the dead hamster.
+
+<img src="https://i.imgur.com/XlxN22F.png" width="250">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532152.png">
 
@@ -351,6 +384,18 @@ _Obtain "Memories Undeveloped"_
 _Obtain "My Flying Lizard"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+From the previous collectibles location (Memories Undeveloped), hop over the pet shop counter and go through the door. Head to the far end of this hallway and enter the door at the very end. Turn immediately to your right and you'll spot a safe. The collectible is inside. The solution is below, if you can't figure it out.
+
+<img src="https://i.imgur.com/bFVsFfN.png" width="250">
+
+<details>
+  <summary>Toy Store Safe</summary>
+<img src="https://i.imgur.com/FbTNOZx.png" width="250">
+</details>
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532153.png">
 
@@ -371,8 +416,16 @@ _Receive all Echo Messages in Alchemilla Hospital and Toluca Mall_
 
 14 messages
 
-* Hospital Visit - Yeah, They Say
-* Hospital Visit - Apparently
+* Hospital Visit
+* Hospital Visit 2
+* Gumballs
+* Gumballs 2
+* The Experience
+* Problem Child
+* Family Pet
+* The Experience 2
+* Family Pet 2
+* Celebration Time
 
 ***
 
@@ -583,8 +636,7 @@ After receiving your first call near the start of the game, you'll be able to wh
 > * Below is a complete list of every collectible in the game. Not all of them are required for achievements, but I decided to list them all for completionists, as a way to keep track of where you are progress-wise, and because I'm still working out if a few of them are actually required. It was just safer this way.
 > * Mementos are one time pick-ups. After you've unlocked their respective achievements, you never have to pick them up again.
 > * Both photos and messages technically count towards the "All Echo Messages" achievements, simply because every photo unlocks a message.
-> * There are multiple times in the game where the path you take or the collectible name will differ depending on some of your choices and actions. When the path can alter and the collectible's location, or the collectible itself changes, I'll list both locations. If it's just a simple name change, I'll denote it with an "OR". Hopefully that makes sense as you go through the guide.
-> * You need to read every message related to an "All Echo Messages" achievement in a single session. If you quite out for any reason, you just need to re-read the old messages.
+> * Depending on your choices and actions throughout the game, a collectibles name can be differ from playthrough to playthrough. To keep things simple, I just label them by their parent folder in your phone.
 
 
 `#1) A Winter Beacon (Memento)`
@@ -598,7 +650,7 @@ INSERT IMAGE
 
 ***
 
-`#2) Playground (Echo Photo) + Playground - Daddy, I Need (Echo Message)`
+`#2) Playground (Echo Photo) + Playground (Echo Message)`
 
 Once you make your way back to the playground, you'll receive a tool tip about something strange being in the area. Locate the swing and pull out your phone. Open the photo app and take a photo of the girl on the swing.
 
@@ -606,7 +658,7 @@ Once you make your way back to the playground, you'll receive a tool tip about s
 
 ***
 
-`#3) Happy Ever After - I Promise To (Echo Message)`
+`#3) Happy Ever After (Echo Message)`
 
 Just past the playground, you'll re-enter the electronics store and receive another tool tip about objects that can contain strong emotions. Approach the TV near the top-left of the room and zoom in on the wedding card to its right.
 
@@ -622,7 +674,7 @@ After the car ride with Cybil, she'll leave the car to check the area. Hop into 
 
 ***
 
-`#5) Stranded - Dammit Mom (Echo Message)`
+`#5) Stranded (Echo Message)`
 
 After exiting Cybil's car, hop over the nearby fence and you'll spot a cabin just a bit further ahead. To the left side of the cabin is a phone box you can approach to open.
 
@@ -638,7 +690,7 @@ Enter the cabin and exit through the back door to spot a dirt road. If you follo
 
 ***
 
-`#7) Babes in the Woods - It's So Cold, But (Echo Message)`
+`#7) Babes in the Woods (Echo Message)`
 
 This one is extremely hard to describe, so please refer to the map image below. As soon as you collect the Frozen Waters, turn to your right and hop over the fence to the right of the metal support beam. Turn slightly to your left and walk straight, using the interference sound effect to pinpoint a wreath hanging from a random tree in the woods.
 
@@ -646,7 +698,7 @@ This one is extremely hard to describe, so please refer to the map image below. 
 
 ***
 
-`#8) Babes in the Woods - Help! It's My (Echo Photo)`
+`#8) Babes in the Woods 2 (Echo Photo)`
 
 Facing the tree that held the previous collectible, turn around 180 degrees and you should spot a chain link fence a short distance away with a large "KEEP OUT" sign on it. Climb the fence and enter the building. Pass through the halls until you go through 2 doors. As soon as you open the 2nd door, turn right and climb over the pipes, then hook a left to spot a series of metal bars at the end of the hallway. Whip out your camera and take a photo.
 
@@ -654,7 +706,7 @@ Facing the tree that held the previous collectible, turn around 180 degrees and 
 
 ***
 
-`#9) Stranded - We Thought It (Echo Message)`
+`#9) Stranded 2 (Echo Message)`
 
 From the previous collectible, head back over the pipes and locate a ladder in the same room. Climb it, then walk straight to spot a sleeping bag behind a tree to your right. Approach it.
 
@@ -678,7 +730,7 @@ From the previous collectible, exit through the next door and look to your left 
 
 ***
 
-`#12) Cycle of Death - Joel Jr's First (Echo Photo)`
+`#12) Cycle of Death (Echo Photo)`
 
 From the previous collectible, enter the door to your left, then immediately look right. Take a photo of the sink.
 
@@ -686,7 +738,7 @@ From the previous collectible, enter the door to your left, then immediately loo
 
 ***
 
-`#13) Cycle of Death - Come on Son (Echo Message)`
+`#13) Cycle of Death 2 (Echo Message)`
 
 From the previous collectible, don't exit out of the nearby door. Instead, head back to the back yard of the cabin (the area between A Moveable Feast & A Broken Ward). Follow the dirt trail here until you get a call from Cybil. Before crossing the small wooden bridge ahead, look left to spot a deer skull hanging from a tree. Approach it.
 
@@ -694,7 +746,7 @@ From the previous collectible, don't exit out of the nearby door. Instead, head 
 
 ***
 
-`#14) Family Vacation - I'm on the (Echo Message)`
+`#14) Family Vacation (Echo Message)`
 
 After fleeing during the Forest Otherworld section, you will eventually come to a room where the doors will ice over, blocking your progress. On the far side of the room will be 2 frozen figures. Approach them.
 
@@ -702,7 +754,7 @@ After fleeing during the Forest Otherworld section, you will eventually come to 
 
 ***
 
-`#15) Family Vacation - That's How I (Echo Message)`
+`#15) Family Vacation 2 (Echo Message)`
 
 Automatically rewarded for completing the Toy Piano puzzle.
 
@@ -716,13 +768,13 @@ After fully escaping the Forest Otherworld, you'll find yourself at a bridge in 
 
 ***
 
-`#17) Bryant Overlook (Echo Photo) + Bryant Overlook - Please. Stop It! (Echo Message)`
+`#17) Bryant Overlook (Echo Photo) + Bryant Overlook (Echo Message)`
 
 From the previous collectible, take a photo of the open passenger side door.
 
 ***
 
-`#18) Choking Game - All Students (Echo Message)`
+`#18) Choking Game (Echo Message)`
 
 After using the key to enter the school, make your way through until you exit back outside through a set of double doors. Head to your left to find a large poster just past the bike racks that you can walk up to for the collectible.
 
@@ -730,7 +782,7 @@ After using the key to enter the school, make your way through until you exit ba
 
 ***
 
-`#19) Pigtails (Echo Photo) + Pigtails - Sorry I Hit You (Echo Message)`
+`#19) Pigtails (Echo Photo) + Pigtails (Echo Message)`
 
 From the previous collectible, head across the street and you should spot a burger joint on your right. Don't go inside. Instead, go down the alley on its left and climb over the wall. Go left and enter the Cat House/Oriental Lotus. Once inside, go past the bar and take a photo of the couch near the side of the stairs.
 
@@ -746,7 +798,7 @@ From the previous collectible, head upstairs and go left. To the right of the me
 
 ***
 
-`#21) Choking Game - I Can't Believe (Echo Message)`
+`#21) Choking Game 2 (Echo Message)`
 
 From the previous collectible, go through the metal door and jump across the rooftop towards the pharmacy. Once inside, go downstairs and look straight ahead to find a hat and apron hanging on the wall. Walk up to it.
 
@@ -754,7 +806,7 @@ From the previous collectible, go through the metal door and jump across the roo
 
 ***
 
-`#22) Frigid - Why Can't You (Echo Message)`
+`#22) Frigid (Echo Message)`
 
 From the previous collectible, turn left and go through the door to find yourself inside the burger joint. Facing the front entrance, check one of the tables to the far left that will have food on top of it. Approach this table for the collectible. It'll be where I'm looking in the photo, but I already collected this, so the food was knocked over.
 
@@ -770,7 +822,7 @@ Re-enter the kitchen of the burger joint and hook an immediate right. Straight a
 
 ***
 
-`#24) Pigtails - You Got All (Echo Message)`
+`#24) Pigtails 2 (Echo Message)`
 
 From the previous collectible, exit through the door to your left and hop over the low wall across the street. As soon as you do, look to your right to spot a blue minivan. Approach it for the message.
 
@@ -778,7 +830,7 @@ From the previous collectible, exit through the door to your left and hop over t
 
 ***
 
-`#25) Choking Game (Echo Photo) + Choking Game - That's a Nice (Echo Message)`
+`#25) Choking Game (Echo Photo) + Choking Game 3 (Echo Message)`
 
 Go past the blue pickup to the left of the minivan and enter the school through the window that's nailed shut. Open the door ahead of you, turn right, then take a photo of the shadow hanging from the wall.
 
@@ -794,7 +846,7 @@ On the opposite side of the same room will be a small wall locker you can open. 
 
 ***
 
-`#27) Frigid - Sorry for Doing (Echo Message)`
+`#27) Frigid 2 (Echo Message)`
 
 From the wall locker, enter the door to your right, then look right to spot a shadow kid sitting on a bench. Approach the area the child was sitting at for the message.
 
@@ -802,7 +854,7 @@ From the wall locker, enter the door to your right, then look right to spot a sh
 
 ***
 
-`#28) Prom - Lovely Caitlan (Echo Message)`
+`#28) Prom (Echo Message)`
 
 From the previous collectible, go right and through the double doors into the courtyard. once outside, follow the left wall until you spot a bench with a snow covered toolbox(?) on it. Walk up to it for the message.
 
@@ -818,7 +870,7 @@ Facing the previous collectible, cut across the courtyard to your right, then he
 
 ***
 
-`#30) Big Bear - So Now as we (Echo message)`
+`#30) Big Bear (Echo message)`
 
 From the frog, go through the single door behind the teacher's desk and head up to the 2nd floor. At the top of the stairs, turn right to go to the Planetarium. Once inside, look to your right to spot a pink notebook on a chair. Walk up to it.
 
@@ -826,7 +878,7 @@ From the frog, go through the single door behind the teacher's desk and head up 
 
 ***
 
-`#31) Dahlia - Like my New (Echo Message)`
+`#31) Dahlia (Echo Message)`
 
 After solving the Planetarium puzzle (refer to **Ursa Minor** for help), face the Planetarium podium and exit through the door on your left. Head downstairs and a shadow child will run across the hall, prompting the message to unlock.
 
@@ -840,7 +892,7 @@ From the base of the stairs where you received Dahlia's photo, look slightly to 
 
 ***
 
-`#33) Prom - Okay, Settle (Echo Message)`
+`#33) Prom 2 (Echo Message)`
 
 From the previous collectible, turn to your left to immediately spot a blue poster hanging from a bulletin board. Walk up to it.
 
@@ -848,7 +900,7 @@ From the previous collectible, turn to your left to immediately spot a blue post
 
 ***
 
-`#34) Prom - Here's to Our (Echo Message)`
+`#34) Prom 3 (Echo Message)`
 
 From the blue poster, turn around and head to the opposite end of the hall. Here is a set of double doors leading to the gym grounds, with a keypad on the right. Input the code to unlock them and head outside. Follow the path straight and approach the heart shaped balloon on your right. If you can't figure out the code to the door, I'll have it listed below the image.
 
@@ -861,7 +913,7 @@ From the blue poster, turn around and head to the opposite end of the hall. Here
 
 ***
 
-`#35) Gossip - Dammit the (Echo Message)`
+`#35) Gossip (Echo Message)`
 
 After solving the Principle's Computer puzzle, you'll need to flee through the Highschool Otherworld until you come to a door blocked by multiple frozen bodies. Approach them for the message.
 
@@ -869,13 +921,13 @@ After solving the Principle's Computer puzzle, you'll need to flee through the H
 
 ***
 
-`#36) Gossip - Prime Paparazzi (Echo Message)`
+`#36) Gossip 2 (Echo Message)`
 
 Immediately after the previous message, turn around and head back tot he door you came in from.
 
 ***
 
-`#37-39) Gossip - Who's That in (Echo Message), Gossip - Check This Out(Echo Message), Gossip - You've Got to (Echo Message)`
+`#37-39) Gossip 3 (Echo Message), Gossip 4 (Echo Message), Gossip 5 (Echo Message)`
 
 These 3 are story related and will unlock for photographing 3 red-glowing areas around the Highschool Otherworld. I'll put the route to them in a spoiler block in case you want to complete this section on your own.
 
@@ -893,13 +945,13 @@ These 3 are story related and will unlock for photographing 3 red-glowing areas 
 
 ***
 
-`#40) Dahlia - BORED X.O. (Echo Message)`
+`#40) Dahlia 2 (Echo Message)`
 
 Story related. You'll receive this after entering the employee's only door in the Balkan.
 
 ***
 
-`#41) Jimmy Capra - Mr. Mason? I (Echo Message)`
+`#41) Jimmy Capra (Echo Message)`
 
 Semi-story related. You can get this as part of the Bridge Control puzzle. I'll put how in the spoiler below, just in case.
 
@@ -910,13 +962,13 @@ Dial 555-3411.
 
 ***
 
-`#42) Dahlia - Oh Man, I Feel (Echo Message) OR Dahlia - What Was Up (Echo Message)`
+`#42) Dahlia 3 (Echo Message)`
 
 Story related. You'll receive this as you're running through the Hospital Otherworld.
 
 ***
 
-`#43) Hospital Visit - Yeah, They Say (Echo Message)`
+`#43) Hospital Visit (Echo Message)`
 
 Just like the rest of the Otherworld puzzles, you'll enter a room that blocks off your progress. Approach the little girl laying on the hospital bed to receive this.
 
@@ -924,7 +976,7 @@ Just like the rest of the Otherworld puzzles, you'll enter a room that blocks of
 
 ***
 
-`#44) Hospital Visit - Apparently (Echo Message)`
+`#44) Hospital Visit 2 (Echo Message)`
 
 You'll receive this automatically after completing the Radio puzzle. The solution is below, in case you get stuck.
 
@@ -932,6 +984,107 @@ You'll receive this automatically after completing the Radio puzzle. The solutio
   <summary>Hospital Radio</summary>
 Dial 555-8814.
 </details>
+
+***
+
+`#45) Infinite Jest (Memento)`
+
+After walking Lisa to her apartment, she'll ask you to grab some pills out of her bathroom. Head inside and locate the music box. Wind it up, then grab the ring from inside.
+
+<img src="https://i.imgur.com/1jbPlR3.png" width="250">
+
+***
+
+`#46) Michelle`
+
+After leaving Lisa's apartment and exiting the building back into the outside world, immediately make two left turns to spot a set of double doors on the far right side of the street. Head inside and climb the escalator to receive the text.
+
+***
+
+`#47) Synthetic Femur (Memento)`
+
+From the previous collectible, keep going straight and you'll spot a green sign pointing you towards the mall entrance. Take the double doors back outside and go across the pathway until you're facing the front doors of the mall. From here, turn right and enter the door straight ahead of you. Go down the staircase and into a receiving bay, then climb the staircase on the opposite side of the room. The door at the end of this path will lead into an office. As soon as you enter, look to your right and open the Xerox machine. The chew toy is on top.
+
+<img src="https://i.imgur.com/0zzsRMv.png" width="250">
+
+***
+
+`#48) Gumballs (Echo Message)`
+
+Another Otherworld escape, another message for a puzzle. As soon as you escape the Town Otherworld and reach the entrance to the mall, approach the frozen people.
+
+<img src="https://i.imgur.com/8gW6x9b.png" width="250">
+
+***
+
+`#49) Gumballs 2 (Echo Message)`
+
+Automatically received for completing the Gumball Shakeup puzzle.
+
+***
+
+`#50) The Experience (Echo Message)`
+
+After solving the Gumball puzzle, enter the mal and you'll automatically receive this.
+
+***
+
+`#51) Problem Child (Echo Message)`
+
+As soon as you enter the mall, cut directly across the room and you should spot a shop called "Pageturners". Approach the garbage can to its right.
+
+<img src="https://i.imgur.com/xqqAZL9.png" width="250">
+
+***
+
+`#52) Memories Undeveloped (Memento)`
+
+From the previous collectible, turn left and run as far as you can. You should spot a shop with a yellow sign labelled "The Family Pet". Head inside and check the far left shelf for a cage you can unlock. Once you do, grab the film reel to the right of the dead hamster.
+
+<img src="https://i.imgur.com/XlxN22F.png" width="250">
+
+***
+
+`#53) Family Pet (Echo Message)`
+
+In the same room as the last Memento. Go across to the other side of the room to spot some fish tanks. Facing them, look left at the dog kennels and approach the right-most cage.
+
+<img src="https://i.imgur.com/erHzh44.png" width="250">
+
+***
+
+`#54) The Experience 2 (Echo Message)`
+
+From the previous collectible, hop over the pet shop counter and go through the door. Run through this hallway until a shadow person pops out. The message will arrive right after.
+
+***
+
+`#55) My Flying Lizard (Memento)`
+
+Continue through the hallway and enter the door at the very end. Turn immediately to your right and you'll spot a safe. The collectible is inside. The solution is below, if you can't figure it out.
+
+<img src="https://i.imgur.com/bFVsFfN.png" width="250">
+
+<details>
+  <summary>Toy Store Safe</summary>
+<img src="https://i.imgur.com/FbTNOZx.png" width="250">
+</details>
+
+***
+
+`#56) Family Pet 2 (Echo Message)`
+
+Exit the toy store and go up the escalators. Go through the exit door on your left and continue on until you arrive in the 2nd floor atrium with the large toucan. Facing the toucan, go right and approach the bouncy ball on the bench.
+
+<img src="https://i.imgur.com/XqcnVER.png" width="250">
+
+***
+
+`#57) Celebration Time (Echo Message)`
+
+Enter the nearby store labelled "Celebration Time Gift Shop" and approach the keypad at the back of the store.
+
+<img src="https://i.imgur.com/AnPIyuq.png" width="250">
 
 ***
 
@@ -1014,4 +1167,21 @@ Once you've answered all 3 questions, the password will be reset to `SUNDAY45`
 <details>
   <summary>Hospital Radio</summary>
 Dial 555-8814.
+</details>
+
+<details>
+  <summary>Gumball Shakeup</summary>
+
+* Red, pink, yellow & purple in any order.
+* You need to rattle the top of the gumball machine to change the colors to the ones you want.
+</details>
+
+<details>
+  <summary>Toy Store Safe</summary>
+<img src="https://i.imgur.com/FbTNOZx.png" width="250">
+</details>
+
+<details>
+  <summary>Celebration Time Keypad</summary>
+2050
 </details>
