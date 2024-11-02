@@ -2099,4 +2099,66 @@ _Clear 'Blood Runs Red'_
 
 ## Chapter 12: A Strange Land
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460472.png">
+
+<big><pre>
+[Helping Hand (5)](https://retroachievements.org/achievement/394890)
+_Clear 'A Strange Land'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460473.png">
+
+<big><pre>
+[Stowaway (1)](https://retroachievements.org/achievement/394891)
+_Recruit Sothe_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460474.png">
+
+<big><pre>
+[Laguz Hunter (2)](https://retroachievements.org/achievement/394892)
+_Recruit Jill_
+</pre></big>
+
 ## Chapter 13: A Guiding Wind
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460369.png">
+
+<big><pre>
+[Begnion Beginnings (5)](https://retroachievements.org/achievement/394893)
+_Clear 'A Guiding Wind'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460431.png">
+
+<big><pre>
+[Pushed by the Storm (5)](https://retroachievements.org/achievement/394894)
+_Recruit Astrid & Gatrie on the first turn during 'A Guiding Wind'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460475.png">
+
+<big><pre>
+[The True Lord of Begnion (10)](https://retroachievements.org/achievement/394895)
+_Clear 'A Guiding Wind' selecting only Ike during the battle preperations_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460476.png">
+
+<big><pre>
+[Shiny! (10)](https://retroachievements.org/achievement/394898)
+_Obtain all treasures during 'A Guiding Wind' in one session and clear the chapter without having an enemy open any_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460477.png">
+
+<big><pre>
+[Halfway through a Hard Journey (25)](https://retroachievements.org/achievement/394899)
+_Clear 'A Guiding Wind' on Hard difficulty and make your way into Begnion_
+</pre></big>
