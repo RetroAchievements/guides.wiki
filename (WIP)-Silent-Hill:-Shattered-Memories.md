@@ -131,7 +131,7 @@ _Receive all non-exclusive Echo Messages found in the Shopping Center and the Wo
 
 For this achievement you need to collect and listen to/view all 9 Echo Messages in the Shopping Center and Woods zones. I'm not exactly sure which ones count as "non-exclusive, as there's 10 you can collect between these 2 areas, but only 9 count towards the achievement progress. To keep things clean and concise, I'll list the names of all of them here, but you can find their locations in the Collectibles Guide at the bottom of the page.
 
-* Playground - Daddy, I Need (The photo and message count as 1 entry)
+* Playground - Daddy, I Need
 * Happy Ever After - I Promise to
 * Stranded - Dammit Mom
 * Babes in the Woods - It's so Cold, but
@@ -170,6 +170,8 @@ Duck, Owl, Parrot x2, Chicken
 _Obtain "Pinned Beauty"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
 After fully escaping the Forest Otherworld, you'll find yourself at a bridge in the daytime. Go across and hook a left to Bryant Overlook, where you can spot a blue car parked on your immediate left. Open the trunk to find the item.
 
 <img src="https://i.imgur.com/xerzUMU.png" width="250">
@@ -183,6 +185,13 @@ After fully escaping the Forest Otherworld, you'll find yourself at a bridge in 
 _Obtain "Suffocated Forever"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+After going through the 3rd therapy session, make your way through the small school section into town, where you'll spot a burger joint. Instead of going inside, go down the alley on its left and climb over the wall. Hook a left and enter the Cat House/Oriental Lotus, then head upstairs. Turn left once more and open the heart shaped box to the right of the metal door. Grab the amber inside of it.
+
+<img src="https://i.imgur.com/VWyoNNf.png" width="250">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532142.png">
 
@@ -191,14 +200,27 @@ _Obtain "Suffocated Forever"_
 _Obtain "My Plastic, Perfect Girl"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+After going through the 3rd therapy session, make your way through the small school section into town, where you'll spot a burger joint. Go inside and enter the kitchen, then hook an immediate right. Straight ahead will be a freezer you can open with a Barbie-like doll inside. Grab her.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532143.png">
+
+***
 
 <big><pre>
 [Saint Christopher (1)](https://retroachievements.org/achievement/469271)
 _Obtain "Heavenly Protection"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+From the previous collectible (My Plastic, Perfect Girl) go through the exit door to the left of the freezer and cross the street. Open the window to the left of the blue pickup truck, open the door in front of you, and check the left side of this room for a wall locker you can open. The item is inside.
+
+<img src="https://i.imgur.com/6lytQ93.png" width="250">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532144.png">
 
@@ -223,7 +245,15 @@ _Obtain "An Eternal Rose"_
 _Receive all non-exclusive Echo Messages found in and around Midwich High_
 </pre></big>
 
-Bryant Overlook - Please. Stop It! (Echo Message)
+`MISSABLE` `COLLECTIBLE`
+
+* Bryant Overlook - Please. Stop It!
+* Choking Game - All Students
+* Pigtails - Sorry I Hit You
+* Choking Game - I Can't Believe
+* Frigid - Why Can't You
+* Pigtails - You Got All
+* Choking Game - That's a Nice
 
 ***
     
@@ -397,6 +427,7 @@ _Complete the game with the Love Lost ending_
 * Do your best to never zoom in on anything alcoholic or sexual (IE. beer bottles, sexual posters, women's chests, etc.)
 * During the intro session, choose True for questions 1, 3, 6 & 7. False for questions 2 & 5.
 * During the second interview, choose No ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to spending time with friends over family.
+* During the 3rd interview, choose No ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to everything except virgin. When you need to set up the time card, don't place Sex-Ed on the board.
 ***
    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532168.png">
@@ -446,6 +477,8 @@ _Solve the "Shadow" puzzle_
 _Make a phone call to Konami Customer Support_
 </pre></big>
 
+`MISC.`
+
 After receiving your first call near the start of the game, you'll be able to whip out your phone by pressing ![](https://github.com/RetroAchievements/guides/assets/133049176/4a4c94b1-1f6b-4d6b-9601-fcbf1dd0330b). Dial 220-8330 and hit the call button. Wait fore the dialogue to end.
 ***
     
@@ -456,6 +489,8 @@ After receiving your first call near the start of the game, you'll be able to wh
 _Call out for Cheryl 30 times during the intro_
 </pre></big>
 
+`MISSABLE` `MISC.`
+
 As soon as you take control of Harry after the car crash, simply spam ![](https://github.com/RetroAchievements/guides/assets/133049176/c3eff764-7441-4372-bce1-6a6e660e89e8) to call out for Cheryl 30 times.
 ***
     
@@ -465,6 +500,8 @@ As soon as you take control of Harry after the car crash, simply spam ![](https:
 [The “I Don’t Know What Time It Is” Challenge (2)](https://retroachievements.org/achievement/470191)
 _Make a phone call attempting to get the current time_
 </pre></big>
+
+`MISC.`
 
 After receiving your first call near the start of the game, you'll be able to whip out your phone by pressing ![](https://github.com/RetroAchievements/guides/assets/133049176/4a4c94b1-1f6b-4d6b-9601-fcbf1dd0330b). Dial 555-1212 and hit the call button. Wait fore the dialogue to end.
 ***
@@ -592,7 +629,7 @@ Automatically rewarded for completing the Toy Piano puzzle.
 
 ***
 
-`#16 - Pinned Beauty (Memento)`
+`#16) Pinned Beauty (Memento)`
 
 After fully escaping the Forest Otherworld, you'll find yourself at a bridge in the daytime. Go across and hook a left to Bryant Overlook, where you can spot a blue car parked on your immediate left. Open the trunk to find the item.
 
@@ -600,6 +637,78 @@ After fully escaping the Forest Otherworld, you'll find yourself at a bridge in 
 
 ***
 
-`#17 - Bryant Overlook (Echo Photo) + Bryant Overlook - Please. Stop It! (Echo Message)`
+`#17) Bryant Overlook (Echo Photo) + Bryant Overlook - Please. Stop It! (Echo Message)`
 
 From the previous collectible, take a photo of the open passenger side door.
+
+***
+
+`#18) Choking Game - All Students (Echo Message)`
+
+After using the key to enter the school, make your way through until you exit back outside through a set of double doors. Head to your left to find a large poster just past the bike racks that you can walk up to for the collectible.
+
+<img src="https://i.imgur.com/efj70R2.png" width="250">
+
+***
+
+`#19) Pigtails (Echo Photo) + Pigtails - Sorry I Hit You (Echo Message)`
+
+From the previous collectible, head across the street and you should spot a burger joint on your right. Don't go inside. Instead, go down the alley on its left and climb over the wall. Go left and enter the Cat House/Oriental Lotus. Once inside, go past the bar and take a photo of the couch near the side of the stairs.
+
+<img src="https://i.imgur.com/CrwxyMV.png" width="250">
+
+***
+
+`#20) Suffocated Forever (Memento)`
+
+From the previous collectible, head upstairs and go left. To the right of the metal door will be a heart shaped box you can open. Grab the amber inside of it.
+
+<img src="https://i.imgur.com/VWyoNNf.png" width="250">
+
+***
+
+`#21) Choking Game - I Can't Believe (Echo Message)`
+
+From the previous collectible, go through the metal door and jump across the rooftop towards the pharmacy. Once inside, go downstairs and look straight ahead to find a hat and apron hanging on the wall. Walk up to it.
+
+<img src="https://i.imgur.com/oLyCxYq.png" width="250">
+
+***
+
+`#22) Frigid - Why Can't You (Echo Message)`
+
+From the previous collectible, turn left and go through the door to find yourself inside the burger joint. Facing the front entrance, check one of the tables to the far left that will have food on top of it. Approach this table for the collectible. It'll be where I'm looking in the photo, but I already collected this, so the food was knocked over.
+
+<img src="https://i.imgur.com/JkxFEpM.png" width="250">
+
+***
+
+#23) My Plastic Perfect Girl (Memento)
+
+Re-enter the kitchen of the burger joint and hook an immediate right. Straight ahead will be a freezer you can open with a Barbie-like doll inside. Grab her.
+
+<img src="https://i.imgur.com/Nn5szrF.png" width="250">
+
+***
+
+`#24) Pigtails - You Got All (Echo Message)`
+
+From the previous collectible, exit through the door to your left and hop over the low wall across the street. As soon as you do, look to your right to spot a blue minivan. Approach it for the message.
+
+<img src="https://i.imgur.com/scupaOa.png" width="250">
+
+***
+
+`#25) Choking Game (Echo Photo) + Choking Game - That's a Nice (Echo Message)`
+
+Go past the blue pickup to the left of the minivan and enter the school through the window that's nailed shut. Open the door ahead of you, turn right, then take a photo of the shadow hanging from the wall.
+
+<img src="https://i.imgur.com/cTflq2Y.png" width="250">
+
+***
+
+`#26) Heavenly Protection (Memento)`
+
+On the opposite side of the same room will be a small wall locker you can open. The item is inside.
+
+<img src="https://i.imgur.com/6lytQ93.png" width="250">
