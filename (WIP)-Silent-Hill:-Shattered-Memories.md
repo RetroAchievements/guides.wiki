@@ -1,9 +1,13 @@
-# 1) Synopsis
+<p align="center">
+<img src="https://github.com/user-attachments/assets/cd04b49e-341c-4b83-9793-fcb1d493a6dd" width="720">
+</p>
+
+# Overview
 
 |   |   |
 |:--|:--|
-|Set Difficulty|TBD|
-|Approximate time to master|TBD|
+|Set Difficulty|TBD. Currently 2/10|
+|Approximate time to master|TBD. ~20-25 hours.|
 |Minimum numbers of playthroughs needed|5. 4 possible, TBD|
 |Number of missable achievements|30. The majority of achievements are collectibles and almost every collectible can be missed.|
 |Does difficulty affect achievements?|No difficulty options.|
@@ -16,7 +20,7 @@
 
 ***
 
-# 2) Roadmap
+# Roadmap
 
 ## Step 1: Complete the game with the Love Lost ending & find every collectible
 
@@ -28,7 +32,7 @@ WIP.
 
 ***
 
-# 3) Achievement Guide
+# Achievement Guide
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532132.png">
 
@@ -363,6 +367,15 @@ _Obtain "The Modern Prometheus"_
 _Receive all Echo Messages in Alchemilla Hospital and Toluca Mall_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+14 messages
+
+* Hospital Visit - Yeah, They Say
+* Hospital Visit - Apparently
+
+***
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532155.png">
 
@@ -564,7 +577,15 @@ _Make a phone call attempting to get the current time_
 After receiving your first call near the start of the game, you'll be able to whip out your phone by pressing ![](https://github.com/RetroAchievements/guides/assets/133049176/4a4c94b1-1f6b-4d6b-9601-fcbf1dd0330b). Dial 555-1212 and hit the call button. Wait fore the dialogue to end.
 ***
 
-# 4 Collectible Guide
+# Collectible Guide
+
+> [!NOTE]  
+> * Below is a complete list of every collectible in the game. Not all of them are required for achievements, but I decided to list them all for completionists, as a way to keep track of where you are progress-wise, and because I'm still working out if a few of them are actually required. It was just safer this way.
+> * Mementos are one time pick-ups. After you've unlocked their respective achievements, you never have to pick them up again.
+> * Both photos and messages technically count towards the "All Echo Messages" achievements, simply because every photo unlocks a message.
+> * There are multiple times in the game where the path you take or the collectible name will differ depending on some of your choices and actions. When the path can alter and the collectible's location, or the collectible itself changes, I'll list both locations. If it's just a simple name change, I'll denote it with an "OR". Hopefully that makes sense as you go through the guide.
+> * You need to read every message related to an "All Echo Messages" achievement in a single session. If you quite out for any reason, you just need to re-read the old messages.
+
 
 `#1) A Winter Beacon (Memento)`
 
@@ -827,7 +848,7 @@ From the previous collectible, turn to your left to immediately spot a blue post
 
 ***
 
-`#34) Prom - Here's to Our`
+`#34) Prom - Here's to Our (Echo Message)`
 
 From the blue poster, turn around and head to the opposite end of the hall. Here is a set of double doors leading to the gym grounds, with a keypad on the right. Input the code to unlock them and head outside. Follow the path straight and approach the heart shaped balloon on your right. If you can't figure out the code to the door, I'll have it listed below the image.
 
@@ -840,7 +861,7 @@ From the blue poster, turn around and head to the opposite end of the hall. Here
 
 ***
 
-`#35) Gossip - Dammit the`
+`#35) Gossip - Dammit the (Echo Message)`
 
 After solving the Principle's Computer puzzle, you'll need to flee through the Highschool Otherworld until you come to a door blocked by multiple frozen bodies. Approach them for the message.
 
@@ -848,13 +869,13 @@ After solving the Principle's Computer puzzle, you'll need to flee through the H
 
 ***
 
-`#36) Gossip - Prime Paparazzi`
+`#36) Gossip - Prime Paparazzi (Echo Message)`
 
 Immediately after the previous message, turn around and head back tot he door you came in from.
 
 ***
 
-`#37-39) Gossip - Who's That in, Gossip - Check This Out, Gossip - You've Got to`
+`#37-39) Gossip - Who's That in (Echo Message), Gossip - Check This Out(Echo Message), Gossip - You've Got to (Echo Message)`
 
 These 3 are story related and will unlock for photographing 3 red-glowing areas around the Highschool Otherworld. I'll put the route to them in a spoiler block in case you want to complete this section on your own.
 
@@ -872,15 +893,49 @@ These 3 are story related and will unlock for photographing 3 red-glowing areas 
 
 ***
 
-#40) Dahlia - BORED X.O.
+`#40) Dahlia - BORED X.O. (Echo Message)`
 
 Story related. You'll receive this after entering the employee's only door in the Balkan.
 
 ***
 
+`#41) Jimmy Capra - Mr. Mason? I (Echo Message)`
 
+Semi-story related. You can get this as part of the Bridge Control puzzle. I'll put how in the spoiler below, just in case.
 
-# 5 Puzzle Solutions
+<details>
+  <summary>Jimmy Capra Message</summary>
+Dial 555-3411.
+</details>
+
+***
+
+`#42) Dahlia - Oh Man, I Feel (Echo Message) OR Dahlia - What Was Up (Echo Message)`
+
+Story related. You'll receive this as you're running through the Hospital Otherworld.
+
+***
+
+`#43) Hospital Visit - Yeah, They Say (Echo Message)`
+
+Just like the rest of the Otherworld puzzles, you'll enter a room that blocks off your progress. Approach the little girl laying on the hospital bed to receive this.
+
+<img src="https://i.imgur.com/1IAuDJq.png" width="250">
+
+***
+
+`#44) Hospital Visit - Apparently (Echo Message)`
+
+You'll receive this automatically after completing the Radio puzzle. The solution is below, in case you get stuck.
+
+<details>
+  <summary>Hospital Radio</summary>
+Dial 555-8814.
+</details>
+
+***
+
+# Puzzle Solutions
 
 <details>
   <summary>Toy Piano</summary>
@@ -954,4 +1009,9 @@ Once you've answered all 3 questions, the password will be reset to `SUNDAY45`
 * If the light is red, use the left lever.
 
 * If the light is green, don't do anything. Just wait for the next light.
+</details>
+
+<details>
+  <summary>Hospital Radio</summary>
+Dial 555-8814.
 </details>
