@@ -22,7 +22,7 @@
 
 # Presentation
 
-Welcome to the RA Guide for Fire Emblem: Path of Radiance! Released for the Gamecube in 2005, it was the first title of the Fire Emblem series that got released for consoles, as such it features 3D modoles and enviroments, voice acting and cutscenes. It is considered among the best titles of the series, along with its sequel, Fire Emblem: Radiant Dawn
+Welcome to the RA Guide for Fire Emblem: Path of Radiance! Released for the Gamecube in 2005, it was the first title of the Fire Emblem series that got released for consoles, as such it features 3D modeles and enviroments, voice acting and cutscenes. It is considered among the best titles of the series, along with its sequel, Fire Emblem: Radiant Dawn. This title also features different new mechanics, such as Bonus EXP, Weapon Forging, a variation of the Skill System from Genealogy of the Holy War, and a change to how the support system works.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3364a9cb-a320-416a-91bd-b1ee930566a5"/>
@@ -698,7 +698,7 @@ The bonuses from the support will depend on the type of affinity between both un
 | ![Affinity Dark](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Dark | Attack +0.5, Avoidance +2.5 |
 | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Heaven | Accuracy +5 |
 
-### Bond Bonus
+### Bond Support
 Some units can have an extra bonus, the Bond Bonus, which is based on their relationships. These bonuses can grant these units an increase in their critical chance, or the ability of one unit to protect the other unit who they have a bond with from critical hits. These effects can only be in effect when these units are placed close together.
 
 <table>
@@ -787,11 +787,12 @@ The weapon triangle dictates wether a unit will be at an advantage or in a disad
 
 </td></tr> </table>
 
-Knifes are solely used by Thieves/Assassions and Sages, if they have choosen to learn to use Knives. While Light Tomes can only be used by Bishops, the promotion of Priestes, and their weapon level is determined by the weapon level with the Staves, to determine what Light Tome they can use.
+Knifes can only be used through the skill Knife, learned exclusively by Thieves or Assassins, and by Sages if they choose to learn it over Staves.\
+Light Tomes can only be used throught the skill Lumina, learned only by Bishops, the promotion of Priestes. The weapon level with light tomes is also determined by the weapon level with Staves of that unit.
 
 ### Weapon Effectiveness
 
-Certain weapons can increase the damage by **x2** if it is used against a certain type of enemy unit. In Path of Radiance there is also a new weapon type, the Laguz series weapons, that are effective against Laguz enemies of any type.
+Certain weapons can increase the damage by **x2** if it is used against a certain type of enemy unit. In Path of Radiance, there is also a new weapon type, the Laguz series weapons, weapons that are effective against the Laguz.
 
 | Unit Type | Weapon Effective |
 |:--|:--|
@@ -805,11 +806,47 @@ Certain weapons can increase the damage by **x2** if it is used against a certai
 | ![Bird](https://github.com/user-attachments/assets/afc19d9e-a8bd-42d8-8e25-94d5f0164952) **Laguz (Bird)** | ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword - ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Any Bow - ![Wind Tome](https://github.com/user-attachments/assets/822b960f-74d9-43a2-965e-eacf94db5cdd) Any Wind Tome|
 | ![Dragon](https://github.com/user-attachments/assets/f656d9cf-d307-4b20-bb18-ab19311ea89d) **Laguz (Dragon)** | ![Bolt Axe](https://github.com/user-attachments/assets/52905019-6886-4fdf-87eb-d1cc2d1e4636) Bolt Axe - ![Thunder Tome](https://github.com/user-attachments/assets/93f1fe57-30e3-427a-aae2-a0557bcd40f4) Any Thunder Tome |
 
-## Skills
+## Base Elements
+
+### Bonus Experience
+
+Most of the chapters in the game have different conditions to be met to be awarded EXP points that can be used through the base. These can be assigned to any unit, and function similiarly to the normal EXP that you get in a map through fighting or using staves or abilities, and can also be used to bring a unit to level 21 and promote them. There is no stat penalty by using the Bonus EXP to level up a unit, except possibily if playing on Fixed Mode, since stats level up is also determined by what enemy units your own units fight usually.
+
+The conditions may vary depending on the map itself, where it can ask to do specific tasks (don't kill a certain unit, finish a chapter under a set amount of turns, etc.). The awarded BEXP from these tasks can also vary depending on the difficulty selected, without modifying the requirement for the task itself. Generally, lower difficulty yields more BEXP, and higher difficulty yields lesser BEXP.
+
+When clearing a chapter, if you have the related setting activated, you can be notified about which task you have accomplished and how much BEXP you have gotten. Otherwise, from Chapter 8 onward, Soren will give you a run down of your performance and how much BEXP you currently have.
+
+### Skills
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/56718830-30bd-4ba7-a3e7-5449f5344c41"/>
 </p>
+
+Skills is a mechanic that was introduced in Genealogy of the Holy War and also used in Thracia 776, then brought back in Path of Radiance. These are abilities any unit can possess that can have effects while fighting or while doing other actions. Skills can be learned in different ways, either through promotion, through used of scrolls of specific skills or Occult Scrolls, or units may already come with certain skills learned.
+
+Units can use scrolls to learn skills whenever, meanwhile skills from Occult Scrolls can only be used if that unit is promoted. It is possible to learn as many Skills as their capacity can permit it. This capacity can be seen through the information window of the unit, and each skill can fill up a portion of this capacity, with the skills from Occult Scrolls requiring the most of it.
+
+Another important note is that, not only Skills require certain conditions, but can also have a probability on top of that that they can activate. Each Skill can have different formulas that determine what is the probability of their activation.
+
+| Skill | Description | Activation | Capacity |
+|:-----|:-----|:-----:|:-----:|
+| Counter | Inflicts back a part of the damage dealt by enemy | (Skill/2)% | 5 |
+| Tempest | Doubles the Biorythm effect |  | 5 |
+| Serenity | Havles the Biorythm effect |  | 5 |
+| Discipline | Reduces damage dealt |  |  |
+
+### Forge
+
+The Forge is a new addition in Path of Radiance that gives the ability for only once in each chapter to create a new weapon with enhancements. The Forge will become available from Chapter 8 and later, through the shop menu. With the forgery you are able to create any weapon with new modifications to it to make it stronger (or weaker, not suggested), each modification costing a certain sum of gold, depending on how many modifications are done and the weapon you're forging. There are 4 stats that you are capable of forging:
+
+* MT (Might): The strenght of the weapon, added up with the offensive stat of the unit to deal damage. It's generally the most suggested stat to increase with any weapon.
+* Hit (Accuracy): Probability to hit an enemy with the weapon. This can be useful to increase with weapons that have low hit or for units that have low accuracy.
+* Crit (Critical): The chance to inflict a critical hit. Mostly not a useful stat to increase, and only worth considering if you have too much gold.
+* WT (Weight): The heaviness of the weapon, determining the attack speed of the unit confronting it with its STR. This can be useful to decrease if you plan to give the weapon to any unit who suffers from low STR, so that their attack speed is intact.
+
+More weapons will become available for forgery once enough progress has been made in the game, but higher level weapons will require more gold to forge them.
+
+Generally, the weapons that are suggested to forge are Iron Lances and Iron Axes, or Javelins and Handaxes when you have no need for the normal weapons. Lances and Axes are the most used weapons in the game and most of the good units use them, while Swords and Bows are not as prevalent or even necessary. Tomes may be forged for specific needs, mainly for their effectiveness to certain units or for a certain strategy in any map. When available, you can switch with Steel weapons, of course if gold is available. Silver weapons have a very high cost, and are not suggested to be forged.
 
 ## Formulas
 
@@ -831,10 +868,10 @@ Certain weapons can increase the damage by **x2** if it is used against a certai
 ### Explanation of some bonuses
 
 **Triangle Bonus**: If a weapon is effective against enemy's weapon, **+10 Accuracy** and **+1 Damage**. Otherwise, **-10 Accuracy** and **-1 Damage**.\
-**Weapon Effectiveness**: If a weapon is effective against an enemy unit, **x2**. Otherwise, **x1**.\
+**Weapon Effectiveness**: If a weapon is effective against an enemy unit, the damage is multiplied by **x2**. Otherwise, it stays neutral, **x1**.\
 **Support Bonus**: If a unit is at least 3 spaces of distance near another a supported unit, they can get bonuses based on both unit's affinities and support level.\
-**Bond Bonus**: If a unit has a Bond with another unit, either **+5** or **+10** depending on the bond.
-**Biorhythm Bonus**: Random factor that can be consulted in the unit's stats page at any time. If good, **+5**, or **+10** with the skill **Tempest**, or **+2** with the skill **Serenity**. Otherwise, **-5**, or **-10** with the skill **Tempest**, or **-2** with the skill **Serenity**.\
+**Bond Bonus**: If a unit has a Bond with another unit, either **+5 Critical Chance** or **+10 Critical Chance** depending on the bond.
+**Biorhythm Bonus**: Random factor that can be consulted in the unit's stats page at any time. If good, **+5 Accuracy**, or **+10 Accuracy** with the skill **Tempest**, or **+2 Accuracy** with the skill **Serenity**. Otherwise, **-5 Accuracy**, or **-10 Accuracy** with the skill **Tempest**, or **-2 Accuracy** with the skill **Serenity**.\
 **Terrain Bonus**: Some terrain can either give **+10 Avoidance** or **+1 Defence** or both. Flying units cannot use these bonuses.\
 **Critical Bonus**: If the unit is a Swordmaster, a Berserker, or a Sniper,**+15**.
 
@@ -846,11 +883,10 @@ Certain weapons can increase the damage by **x2** if it is used against a certai
 4. You don't need to level up all of your units, just a few are enough to beat the game, as long as they get all the resources to make them good. At most, you would need 10 or so units, with 1 of each type of unit in the game. Choose wisely who to assign BEXP, as it is a finite resource.
 5. Units can automatically promote when they reach lv 21, either by gaining EXP in battle or by using BEXP in the base. Only Ike and Volke can't promote until later in the game, while Sothe and the Laguz units are uncapable of promoting.
 6. Early promotion through Master Seals would normally be a valid idea to have a strong unit early, but considering the BEXP system and the lv 21 promotion in Path of Radiance, you won't be in need of them, unless some strategy for certain map requires it. Most of the time, they are better off used on Rhys and Mist, who are very slow to level up, and would want an earlier boost from their promotion.
-7. Weapon Level is extremely important for making units use the highest level weapons, like the Silver Weapons. Make sure that units use that weapon type frequently to level up their weapon level. Also, some weapons can give varying weapon experience on use, but most of the time higher level ones yield more weapon experience.
-8. Stat Booster items are very valuable items, but there are also very few in the game. Try no to waste them, and give them to units who might really need them, wether to fix a bad important stat, or to just make them stronger.
-9. The contents of the shop will change in each chapter, and sometimes a certain weapon won't be available until some chapters later. Make sure to always store some extra weapons for safety, especially in the case of Handaxes and Javelins.
-10. The more suggested weapons to forge are Lances and Axes, either Iron or Steel (if the money permits it). Handaxes, Javelins, and Tomes are also worth a consideration, based on what do you need for a specific character or chapter.
-11. When forging a weapon, you mostly want to maximize MT, to increase the strenght of the weapon. WT is worth decreasing only when you plan on giving it to a character that doesn't have high enough STR for the WT of the weapon, and it needs a strong weapon to be put to work. HIT is another stat considering if you need more accuracy on certain weapons (Handaxes, Steel Axes, Javelins), if money permits it.
+7. Stat boosters should be used as soon as possible. If you have a unit in mind that may need them or you do not know who to give them to, you can hold them off until you are sure.
+8. Weapon Level is extremely important for making units use the highest level weapons, like the Silver Weapons. Make sure that units use that weapon type frequently to level up their weapon level. Also, some weapons can give varying weapon experience on use, but most of the time higher level ones yield more weapon experience.
+9. Stat Booster items are very valuable items, but there are also very few in the game. Try no to waste them, and give them to units who might really need them, wether to fix a bad important stat, or to just make them stronger.
+10. The contents of the shop will change in each chapter, and sometimes a certain weapon won't be available until some chapters later. Make sure to always store some extra weapons for safety, especially in the case of Handaxes and Javelins.
 
 # Walktrough
 
