@@ -791,9 +791,9 @@ There are items of exclusive use to the Laguz that alter this gauge.
 
 | Item | Effect |
 |:-----:|:-----|
-| ![Laguz Stone](https://github.com/user-attachments/assets/e38f02c4-0220-4cca-adef-b0686c6f5db2) Laguz Stone | On use, Laguz can immediately transform |
-| ![Demi Band](https://github.com/user-attachments/assets/4649a14a-e15e-44a7-9a4d-afda292e47d5) Demi Band | When equipped, Laguz can mantain their transformation, with reduced stats |
-| ![Laguz Band](https://github.com/user-attachments/assets/411c4c7b-7e97-4e6c-8743-0903e68673fc) Laguz Band | When equipped, Laguz can mantain their transformation with no stats reduction (Only used by Tibarn, Naesala, and Giffica)
+| ![Laguz Stone](https://github.com/user-attachments/assets/e38f02c4-0220-4cca-adef-b0686c6f5db2) Laguz Stone | Immediately transform on use |
+| ![Demi Band](https://github.com/user-attachments/assets/4649a14a-e15e-44a7-9a4d-afda292e47d5) Demi Band | Maintains transformation with stat penalty |
+| ![Laguz Band](https://github.com/user-attachments/assets/411c4c7b-7e97-4e6c-8743-0903e68673fc) Laguz Band | Maintains transformation with no stat penalty (Exclusive to Tibarn, Naesala, Giffica) |
 
 ## Weapons
 
