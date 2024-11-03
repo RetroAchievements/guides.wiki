@@ -767,7 +767,7 @@ The Transformation Gauge is a mechanic exclusive to the Laguz units. When this g
 
 Depending on the current status of the Laguz, they can increase or decrease the gauge at the beginning of the turn, or every time they enter in combat. When the gauge reaches 0, they go back to their untransformed form, and need to refill the gauge again from 0.
 
-| Laguz | Not Transformed - Each Turn | Not Transformed - Each Battle | Transformed - Each Turn | Transformed - Each Battle |
+| Laguz | Not Transformed (Turn) | Not Transformed (Battle) | Transformed (Turn) | Transformed (Battle) |
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 | Everyone | +4 | +3 | -3 | -1 |
 
@@ -843,15 +843,7 @@ Certain weapons can increase the damage by **x2** if it is used against a certai
 | ![Bird](https://github.com/user-attachments/assets/afc19d9e-a8bd-42d8-8e25-94d5f0164952) **Laguz (Bird)** | ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword - ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Any Bow - ![Wind Tome](https://github.com/user-attachments/assets/822b960f-74d9-43a2-965e-eacf94db5cdd) Any Wind Tome|
 | ![Dragon](https://github.com/user-attachments/assets/f656d9cf-d307-4b20-bb18-ab19311ea89d) **Laguz (Dragon)** | ![Bolt Axe](https://github.com/user-attachments/assets/52905019-6886-4fdf-87eb-d1cc2d1e4636) Bolt Axe - ![Thunder Tome](https://github.com/user-attachments/assets/93f1fe57-30e3-427a-aae2-a0557bcd40f4) Any Thunder Tome |
 
-### Bonus Experience
-
-Most of the chapters in the game have different conditions to be met to be awarded EXP points that can be used through the base. These can be assigned to any unit, and function similiarly to the normal EXP that you get in a map through fighting or using staves or abilities, and can also be used to bring a unit to level 21 and promote them. There is no stat penalty by using the Bonus EXP to level up a unit, except possibily if playing on Fixed Mode, since stats level up is also determined by what enemy units your own units fight usually.
-
-The conditions may vary depending on the map itself, where it can ask to do specific tasks (don't kill a certain unit, finish a chapter under a set amount of turns, etc.). The awarded BEXP from these tasks can also vary depending on the difficulty selected, without modifying the requirement for the task itself. Generally, lower difficulty yields more BEXP, and higher difficulty yields lesser BEXP.
-
-When clearing a chapter, if you have the related setting activated, you can be notified about which task you have accomplished and how much BEXP you have gotten. Otherwise, from Chapter 8 onward, Soren will give you a run down of your performance and how much BEXP you currently have.
-
-### Skills
+## Skills
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/56718830-30bd-4ba7-a3e7-5449f5344c41"/>
@@ -865,12 +857,12 @@ Another important note is that, not only Skills require certain conditions, but 
 
 | Skill | Description | Activation | Capacity |
 |:-----|:-----|:-----:|:-----:|
-| Counter | Inflicts back a part of the damage dealt by enemy | (Skill/2)% | 5 |
-| Tempest | Doubles the Biorythm effect |  | 5 |
-| Serenity | Havles the Biorythm effect |  | 5 |
-| Discipline | Reduces damage dealt |  |  |
+| ![Counter](https://github.com/user-attachments/assets/f8850598-3bd2-4fe6-800f-68bea55f02f6) Counter | Inflicts back a part of the damage dealt by enemy | (Skill/2)% | 5 |
+| ![Tempest](https://github.com/user-attachments/assets/f75be610-042a-4c30-a5f2-750388a711cc) Tempest | Doubles the Biorythm effect |  | 5 |
+| ![Serenity](https://github.com/user-attachments/assets/343430fc-78d4-4ad5-8681-2e19a1798ba3) Serenity | Halves the Biorythm effect |  | 5 |
+| ![Discipline](https://github.com/user-attachments/assets/270093ea-22c8-4cfc-b3c7-077cd90568e6) Discipline | Reduces damage dealt |  |  |
 
-### Forge
+## Forge
 
 The Forge is a new addition in Path of Radiance that gives the ability for only once in each chapter to create a new weapon with enhancements. The Forge will become available from Chapter 8 and later, through the shop menu. With the forgery you are able to create any weapon with new modifications to it to make it stronger (or weaker, not suggested), each modification costing a certain sum of gold, depending on how many modifications are done and the weapon you're forging. There are 4 stats that you are capable of forging:
 
@@ -882,6 +874,14 @@ The Forge is a new addition in Path of Radiance that gives the ability for only 
 More weapons will become available for forgery once enough progress has been made in the game, but higher level weapons will require more gold to forge them.
 
 Generally, the weapons that are suggested to forge are Iron Lances and Iron Axes, or Javelins and Handaxes when you have no need for the normal weapons. Lances and Axes are the most used weapons in the game and most of the good units use them, while Swords and Bows are not as prevalent or even necessary. Tomes may be forged for specific needs, mainly for their effectiveness to certain units or for a certain strategy in any map. When available, you can switch with Steel weapons, of course if gold is available. Silver weapons have a very high cost, and are not suggested to be forged.
+
+## Bonus Experience
+
+Most of the chapters in the game have different conditions to be met to be awarded EXP points that can be used through the base. These can be assigned to any unit, and function similiarly to the normal EXP that you get in a map through fighting or using staves or abilities, and can also be used to bring a unit to level 21 and promote them. There is no stat penalty by using the Bonus EXP to level up a unit, except possibily if playing on Fixed Mode, since stats level up is also determined by what enemy units your own units fight usually.
+
+The conditions may vary depending on the map itself, where it can ask to do specific tasks (don't kill a certain unit, finish a chapter under a set amount of turns, etc.). The awarded BEXP from these tasks can also vary depending on the difficulty selected, without modifying the requirement for the task itself. Generally, lower difficulty yields more BEXP, and higher difficulty yields lesser BEXP.
+
+When clearing a chapter, if you have the related setting activated, you can be notified about which task you have accomplished and how much BEXP you have gotten. Otherwise, from Chapter 8 onward, Soren will give you a run down of your performance and how much BEXP you currently have.
 
 ## Formulas
 
