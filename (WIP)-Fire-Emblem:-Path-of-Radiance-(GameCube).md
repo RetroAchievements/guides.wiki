@@ -208,7 +208,7 @@ The best support to get with Ike is with Oscar. Both are earth affinity, making 
 
 </Details>
 
-***
+#
 
 ### ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/22fd3673-2d4e-4ab5-9fa6-b04b6db9c8d3) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd
 
@@ -241,7 +241,7 @@ None of the support options for Boyd are particularly good for him. Titania coul
 
 </Details>
 
-***
+#
 
 ### ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a729a9a5-f0b1-4a6e-b285-871cfac03f76) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar
 
@@ -276,7 +276,7 @@ Ike is certainly a good option for support, and so is Tanith, both earth affinit
 
 </Details>
 
-***
+#
 
 ### ![Small_portrait_titania_fe09](https://github.com/user-attachments/assets/d8a9a353-1f68-4cd8-8b28-20c52063684f) ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania
 
@@ -308,7 +308,7 @@ If you promote Mist, she can be a good support for Titania, by giving her attack
 
 </Details>
 
-***
+#
 
 ### ![Small_portrait_rhys_fe09](https://github.com/user-attachments/assets/3dfb9d9d-e793-4224-a528-5d0f1a8fb3a4) Rhys ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9)
 
@@ -343,7 +343,7 @@ None of the support options for Rhys are beneficial to him directly, since he is
 
 </Details>
 
-***
+#
 
 ### ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/3dc20590-4190-438e-b4cf-9ba664dc7951) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon 
 
@@ -375,7 +375,7 @@ The support options for Shinon aren't going to help him make more kills, but do 
 
 </Details>
 
-***
+#
 
 ### ![Small_portrait_gatrie_fe09](https://github.com/user-attachments/assets/83e4c56b-881f-4b6e-966d-c0c2148f017d) ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie
 
@@ -398,7 +398,7 @@ The support options for Shinon aren't going to help him make more kills, but do 
 | **B** | 8 | 8 | 7 | 6 |
 | **A** | 10 | 12 | 10 | 11 |
 
-***
+#
 
 ### ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/75311684-f6f4-4c04-bb49-2ebca3551aea) ![Affinity Dark](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren 
 
@@ -423,7 +423,7 @@ The support options for Shinon aren't going to help him make more kills, but do 
 
 <sub>*Has to be chosen over the other option on promotion</sub>
 
-***
+#
 
 ### ![Small_portrait_mia_fe09](https://github.com/user-attachments/assets/f1b9b169-8b7c-4de4-a4fb-7ecdb09d43c3) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Affinity Mia 
 
@@ -457,7 +457,7 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 
 </Details>
 
-***
+#
 
 ### ![Small_portrait_ilyana_fe09](https://github.com/user-attachments/assets/2c3704f7-c656-4dac-b45b-ec0c4c877fd1) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Ilyana
 
@@ -482,7 +482,7 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 
 <sub>*Has to be chosen over the other option on promotion</sub>
 
-***
+#
 
 ### ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/30f618fe-f627-4123-9ba1-23ad515e6553) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist
 
@@ -515,7 +515,7 @@ Among her support options, Jill is an important one to get the achievement [What
 
 </Details>
 
-***
+#
 
 ### ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/7b695583-643f-4713-92fa-a8e7b3fbac9d) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf
 
@@ -538,7 +538,7 @@ Among her support options, Jill is an important one to get the achievement [What
 | **B** | 6 | 2 | 5 | 3 | 3 |
 | **A** | 9 | 4 | 8 | 7 | 5 |
 
-***
+#
 
 ### ![Small_portrait_marcia_fe09](https://github.com/user-attachments/assets/c32f218f-a490-4e25-91d2-7257adba44b5) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia
 
@@ -561,7 +561,7 @@ Among her support options, Jill is an important one to get the achievement [What
 | **B** | 7 | 5 | 7 | 5 |
 | **A** | 10 | 8 | 11 | 9 |
 
-***
+#
 
 ### ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/1c2cea57-25cc-4704-aafd-40ed73c6e405) ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) 
 
@@ -583,7 +583,7 @@ Among her support options, Jill is an important one to get the achievement [What
 | **B** | 9 | 4 | 6 | 2 |
 | **A** | 14 | 10 | 9 | 3 |
 
-***
+#
 
 ### ![Small_portrait_mordecai_fe09](https://github.com/user-attachments/assets/73bb2966-629d-4626-95a0-396a51cb72ed) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai 
 
@@ -605,27 +605,27 @@ Among her support options, Jill is an important one to get the achievement [What
 | **B** | 5 | 6 | 4 | 5 | 2 |
 | **A** | 8 | 9 | 11 | 7 | 3 |
 
-***
+#
 
 ### ![Small_portrait_volke_thief_fe09](https://github.com/user-attachments/assets/431d7745-3ce8-430e-86e9-c0413202630c) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Volke
 
-***
+#
 
 ### ![Small_portrait_brom_fe09](https://github.com/user-attachments/assets/1ad2e6a0-6881-4f06-b8d5-2503e401da09) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom
 
-***
+#
 
 ### ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/e8eb18bb-e09b-4677-b86d-f07e66b91749) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran
 
-***
+#
 
 ### ![Small_portrait_nephenee_fe09](https://github.com/user-attachments/assets/701b2f68-42df-4f82-868f-25ef774c27e7) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Nephenee
 
-***
+#
 
 ### ![Small_portrait_zihark_fe09](https://github.com/user-attachments/assets/e3766dec-b6ad-4bed-a11f-e9ba039e99bb) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark
 
-***
+#
 
 ### ![Small_portrait_jill_fe09](https://github.com/user-attachments/assets/f4def41f-f98b-4c5e-9555-d9b19d98d567) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill
 
@@ -651,7 +651,7 @@ Each unit has different stats that can determine each one's strenght and weaknes
 These items can increase a certain stat by some points after usage. These can be useful if you feel like a unit is lacking in a certain stat, or if they could use more points in a specific stat to be able to do something. There are only a certain amount of them throughout the game, and can be found either in Chests or on enemies.
 
 | Item | Effect |
-|:--|:--|
+|:-----|:-----|
 | ![Seraph Robe](https://github.com/user-attachments/assets/20e9e9c6-1a45-47b4-a3c0-c6a3045547d8) Seraph Robe | Increases HP by 7 points |
 | ![Energy Drop](https://github.com/user-attachments/assets/da1d433b-83ad-4c65-becb-5793be2a7749) Energy Drop | Increases STR by 2 points |
 | ![Spirit Dust](https://github.com/user-attachments/assets/1abe66f3-105a-41c2-8e56-242c36156c28) Spirit Dust | Increases MAG by 2 points |
@@ -665,10 +665,10 @@ These items can increase a certain stat by some points after usage. These can be
 
 ### Bands (Only after beating the game once)
 
-These items are only available on a completed save file, and can increase the equipped unit's growth rate of a stat. This can make it more probable to level up one stat, although the increase is not that much. They can be found on some allied units or on some enemy units.
+These items are only available on a completed save file, and can increase the equipped unit's growth rate of a specific stat. This can make it more probable to level up one stat, although the increase is not that much. They can be found either on some allied or recruitable units or on some bosses.
 
 | Item | Effect |
-|:--|:--|
+|:-----|:-----|
 | ![Paladin Band](https://github.com/user-attachments/assets/ff41108c-d016-4363-8cf2-552c7c27a353) Paladin Band | +5% HP, +5% SPD |
 | ![Fighter Band](https://github.com/user-attachments/assets/82ced3c3-65e3-4a1e-9b0b-685789b2fb13) Fighter Band | +5% HP, +5% STR |
 | ![Knight Band](https://github.com/user-attachments/assets/ea6f459d-ddc9-4e26-b93e-d4e3ff48c8f8) Knight Band | +5% STR, +5% DEF |
@@ -681,14 +681,15 @@ These items are only available on a completed save file, and can increase the eq
 | ![Pegasus Band](https://github.com/user-attachments/assets/287ce2d3-4e80-4576-af55-4c0c9ff13034) Pegasus Band | +5% LCK, +5% RES |
 | ![Wyvern Band](https://github.com/user-attachments/assets/ecda27d4-0af4-42b0-aae0-dc7c37bfcd8b) Wyvern Band | +5% STR, +5% DEF |
 
-## Support Bonus
+## Support
 
-The support system in this game is similiar to other games, but works a bit differenly in Path of Radiance. Units that have a support between eachother can simply increase it by being deployed on the same map for a certain amount of time, with no need to be close with each other all the time. They are also required to start a conversation when available to increase the level of support. Each unit can have at most 5 support levels in total with all units they can have support with.
+### Support Bonus
+The support system in this title works a bit differenly compared to other titles. Units that have a support between eachother can simply increase it by being deployed on the same map for a certain amount of time, with no need to be close with each other all the time. When they have been in enough maps together, they can then have a Support Conversation in the base to increase the level of support. Each unit can have at most 5 support levels in total with all units they can have support with.
 
-The bonuses from the support will depend on the type of affinity between both units. These bonuses can increase based on the level of support, meaning that if two units reach level A, the bonuses increases by 3 times.
+The bonuses from the support will depend on the type of affinity between both units. These bonuses can also increase based on the level of support, meaning that if two units reach support level A, the bonuses increase for 3 times.
 
 | Affinity | Effect |
-|:--|:--|
+|:-----|:-----|
 | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Fire | Attack +0.5, Accuracy +2.5 |
 | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Water | Attack +0.5, Defence +0.5 |
 | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Wind | Accuracy +2.5, Avoidance +2.5 |
@@ -699,14 +700,14 @@ The bonuses from the support will depend on the type of affinity between both un
 | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Heaven | Accuracy +5 |
 
 ### Bond Support
-Some units can have an extra bonus, the Bond Bonus, which is based on their relationships. These bonuses can grant these units an increase in their critical chance, or the ability of one unit to protect the other unit who they have a bond with from critical hits. These effects can only be in effect when these units are placed close together.
+Some units can have an extra bonus based on their relationships between eachother. These bonuses can grant these units an increase in their critical chance, or the ability of one unit to protect the other unit from critical hits. These effects can only be in effect when these units are placed close together.
 
 <table>
 <tr><th> Critical Chance </th><th> Critical Protection </th></tr>
 <tr><td>
 
 | Units | Critical Chance |
-|:--|:--|
+|:-----:|:-----:|
 | ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/f906dc62-0466-4a86-9917-d6fa574a31c0) ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/927eb8ed-aaab-4c23-9091-9ed5829af536) | +10% |
 | ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/fcd12f25-3341-4db6-a103-c09791a35081) ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a6e64788-49d6-40d0-a3e8-bd7d4945e861) ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/b9292fed-9a0c-4479-a8c4-2f74f8a438c2) | +10% |
 | ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/41dd07eb-d1fc-4820-bde0-1bdc964f47f8) ![Small_portrait_mordecai_fe09](https://github.com/user-attachments/assets/3813e960-4bfc-411f-a572-a709f514229e) | +5% |
@@ -725,7 +726,7 @@ Some units can have an extra bonus, the Bond Bonus, which is based on their rela
 </td><td>
 
 | Unit | Protects |
-|:--|:--|
+|:-----:|:-----:|
 | ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/f906dc62-0466-4a86-9917-d6fa574a31c0) | ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/b3046e24-f822-4067-94b0-af7a35d9d543) |
 | ![Small_portrait_tanith_fe09](https://github.com/user-attachments/assets/12b22ba6-bdfa-41da-8c3b-7c5b87132892) | ![Small_portrait_marcia_fe09](https://github.com/user-attachments/assets/36f0a2d2-fadc-40ae-8880-29cbb01489f8) |
 | ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) | ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/0df64942-bc1b-4625-8474-05514f0294e4) |
@@ -744,7 +745,7 @@ Some units can have an extra bonus, the Bond Bonus, which is based on their rela
   <img src="https://github.com/user-attachments/assets/06675249-a262-4c99-8264-3468b7f688f7"/>
 </p>
 
-The Biorhythm is another factor that can grant a unit an increase in accuracy and in evasion, but also decrease them. This can be determined based on where the highlighted point stands on the highlighted indicator screen of the unit. This indicator moves forward every turn, and also moves by a tiny bit every 10 battles that unit participates in. Every character's indicator also starts at a random placement on the chart, everyt time the game is boot up and everytime it is reset.
+The Biorhythm is another mechanic that can either increase or decrease the unit's Accuracy and Evasion based on the status of their Biorhythm, which can be seen in the unit's status screen. The indicator will tell you the current status of the Biorhythm of the unit, wether it's good, bad, or neutral. This indicator moves forward at the beginning of each turn, and can also move slightly every 10 battles the unit participates. The indicator also starts at different points for every unit everytime you boot up or restart the game.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9339ba0c-cff1-4115-a355-2cbcf36b2345"/>
@@ -752,13 +753,15 @@ The Biorhythm is another factor that can grant a unit an increase in accuracy an
 
 If the point is in the two highest spaces, that unit will get **+5 accuracy** and **+5 evasion** for that turn. If the point is in the two lowest points, that unit suffers **-5 accuracy** and **-5 evasion**. If it is instead in the middle two, than the stats stay neutral. You can also quickly determine if a unit is in the positive or negativ by the green or red arrow in the unit's information screen, besides their portrait.
 
-Further more, skills like **Tempest** and **Serenity** can change the amount you get from the Biorhythm. **Tempest** doubles the amount of bonus, meaning an increase of **+10** if the Biorhythm is good, or **-10** if it becomes bad. **Serenity** halves the amount of bonus, making it into a **+2** if it's good, or **-2** if it's bad.
+Further more, skills like **Tempest** and **Serenity** can change the bonus and the penalty of the Biorhythm. **Tempest** doubles the amount, meaning an increase of **+10** if it's good, or **-10** if it's bad. **Serenity** instead halves the amount, making it into a **+2** if it's good, or **-2** if it's bad.
 
-Tipically, this is not a really important mechanic to keep track of, except maybe against some bosses, where being able to hit them might be important to defeat them.
+Tipically, this is not a really important mechanic to keep track of constantly, except when fighting against some bosses, where it can be important to be able to hit them.
 
 ## Transformation Gauge
 
-![GFEE01_2024-10-25_22-31-07](https://github.com/user-attachments/assets/f1cdaa95-b709-46aa-a9f0-e0a45d606d66)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f1cdaa95-b709-46aa-a9f0-e0a45d606d66"/>
+</p>
 
 The Transformation Gauge is a mechanic exclusive to the Laguz units. When this gauge becomes full (20/20), they can transform, gaining the ability to attack and with it a substantial boost in their stats depending on the type of Laguz.
 
@@ -779,7 +782,7 @@ Different Laguz, independently of their type, can have different starting gauges
 | Nasir | 5/20 |
 | Giffica | 16/20 |
 
-There are items of exclusive use to the Laguz that can alter this gauge.
+There are items of exclusive use to the Laguz that alter this gauge.
 
 | Item | Effect |
 |:-----:|:-----|
@@ -835,8 +838,6 @@ Certain weapons can increase the damage by **x2** if it is used against a certai
 | ![Bird](https://github.com/user-attachments/assets/afc19d9e-a8bd-42d8-8e25-94d5f0164952) **Laguz (Bird)** | ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword - ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Any Bow - ![Wind Tome](https://github.com/user-attachments/assets/822b960f-74d9-43a2-965e-eacf94db5cdd) Any Wind Tome|
 | ![Dragon](https://github.com/user-attachments/assets/f656d9cf-d307-4b20-bb18-ab19311ea89d) **Laguz (Dragon)** | ![Bolt Axe](https://github.com/user-attachments/assets/52905019-6886-4fdf-87eb-d1cc2d1e4636) Bolt Axe - ![Thunder Tome](https://github.com/user-attachments/assets/93f1fe57-30e3-427a-aae2-a0557bcd40f4) Any Thunder Tome |
 
-## Base Elements
-
 ### Bonus Experience
 
 Most of the chapters in the game have different conditions to be met to be awarded EXP points that can be used through the base. These can be assigned to any unit, and function similiarly to the normal EXP that you get in a map through fighting or using staves or abilities, and can also be used to bring a unit to level 21 and promote them. There is no stat penalty by using the Bonus EXP to level up a unit, except possibily if playing on Fixed Mode, since stats level up is also determined by what enemy units your own units fight usually.
@@ -868,10 +869,10 @@ Another important note is that, not only Skills require certain conditions, but 
 
 The Forge is a new addition in Path of Radiance that gives the ability for only once in each chapter to create a new weapon with enhancements. The Forge will become available from Chapter 8 and later, through the shop menu. With the forgery you are able to create any weapon with new modifications to it to make it stronger (or weaker, not suggested), each modification costing a certain sum of gold, depending on how many modifications are done and the weapon you're forging. There are 4 stats that you are capable of forging:
 
-* MT (Might): The strenght of the weapon, added up with the offensive stat of the unit to deal damage. It's generally the most suggested stat to increase with any weapon.
-* Hit (Accuracy): Probability to hit an enemy with the weapon. This can be useful to increase with weapons that have low hit or for units that have low accuracy.
-* Crit (Critical): The chance to inflict a critical hit. Mostly not a useful stat to increase, and only worth considering if you have too much gold.
-* WT (Weight): The heaviness of the weapon, determining the attack speed of the unit confronting it with its STR. This can be useful to decrease if you plan to give the weapon to any unit who suffers from low STR, so that their attack speed is intact.
+* **MT (Might)**: The strenght of the weapon, added up with the offensive stat of the unit to deal damage. It's generally the most suggested stat to increase with any weapon.
+* **Hit (Accuracy)**: Probability to hit an enemy with the weapon. This can be useful to increase with weapons that have low hit or for units that have low accuracy.
+* **Crit (Critical)**: The chance to inflict a critical hit. Mostly not a useful stat to increase, and only worth considering if you have too much gold.
+* **WT (Weight)**: The heaviness of the weapon, determining the attack speed of the unit confronting it with its STR. This can be useful to decrease if you plan to give the weapon to any unit who suffers from low STR, so that their attack speed is intact.
 
 More weapons will become available for forgery once enough progress has been made in the game, but higher level weapons will require more gold to forge them.
 
@@ -936,7 +937,7 @@ None
 **Allies**\
 None
 
-***
+#
 
 ### Items
 
@@ -949,7 +950,7 @@ None
 **Prominent Steals**\
 None
 
-***
+#
 
 ### Enemies
 
@@ -992,7 +993,7 @@ None
 | **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline |
 |:-----|:-----:|
 
-***
+#
 
 ### Strategy
 
@@ -1030,7 +1031,7 @@ Clear the chapter in 3 turns or less: 200 BEXP (-10 EXP penalty for each extra t
 **Allies**\
 None
 
-***
+#
 
 ### Items
 
@@ -1046,7 +1047,7 @@ Beginning of chapter - 4x ![Iron Sword](https://github.com/user-attachments/asse
 **Prominent Steals**\
 None
 
-***
+#
 
 ### Enemies
 
@@ -1076,7 +1077,7 @@ None
 | **Skills** | None |
 |:-----|:-----|
 
-***
+#
 
 ### Strategy
 
@@ -1108,7 +1109,7 @@ Clear the chapter in 5 turns or less: 200 BEXP (-10 penalty for each extra turn)
 **Allies**\
 None
 
-***
+#
 
 ### Items
 
@@ -1123,7 +1124,7 @@ None
 **Prominent Steals**\
 None
 
-***
+#
 
 ### Enemies
 
@@ -1153,7 +1154,7 @@ None
 | **Skills** | None |
 |:-----|:-----| 
 
-***
+#
 
 ### Strategy
 
@@ -1185,7 +1186,7 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 **Allies**\
 ![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia (appears when crossing halwfay through the map, designated by the green line)
 
-***
+#
 
 ### Items
 
@@ -1198,7 +1199,7 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
 ![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
-***
+#
 
 ### Enemies
 
@@ -1231,7 +1232,7 @@ None
 
 <sub>*Available only on a completed game file</sub>
 
-***
+#
 
 ### Strategy
 
@@ -1265,7 +1266,7 @@ Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 **Allies**\
 None
 
-***
+#
 
 ### Items
 
@@ -1279,7 +1280,7 @@ Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/
 **Prominent Steals**\
 None
 
-***
+#
 
 ### Enemies
 
@@ -1310,7 +1311,7 @@ None
 | **Skills** | None |
 |:-----|:-----|
 
-***
+#
 
 ### Strategy
 
@@ -1346,7 +1347,7 @@ None
 **Allies**\
 None
 
-***
+#
 
 ### Items
 
@@ -1363,7 +1364,7 @@ None
 **Prominent Steals**\
 None
 
-***
+#
 
 ### Enemies
 
@@ -1398,7 +1399,7 @@ None
 | **Skills** | None |
 |:-----|:-----|
 
-***
+#
 
 ### Strategy
 
@@ -1452,7 +1453,7 @@ Player units escape through the escape point: 10 BEXP per unit
 **Allies**\
 None
 
-***
+#
 
 ### Items
 
@@ -1464,7 +1465,7 @@ Clear the chapter with Rhys alive - ![Mend](https://github.com/user-attachments/
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Lance Knight) - ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
 
-***
+#
 
 ### Enemies
 
@@ -1498,7 +1499,7 @@ None
 | **Skills** | ![Serenity](https://github.com/user-attachments/assets/019b4cb6-d00b-4f07-9e31-bdddc36c5ded) Serenity |
 |:-----|:-----|
 
-***
+#
 
 ### Strategy
 
@@ -1545,7 +1546,7 @@ Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 **Allies**\
 ![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Mia (appears at end of turn 1, can be recruited by talking to her with Ike)
 
-***
+#
 
 ### Items
 
@@ -1563,7 +1564,7 @@ Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 **Prominent Steals**\
 None
 
-***
+#
 
 ### Enemies
 
@@ -1598,7 +1599,7 @@ None
 
 <sub>*Available only on a completed game file</sub>
 
-***
+#
 
 ### Strategy
 
@@ -1645,7 +1646,7 @@ For each unit not deployed: 50 BEXP
 **Allies**\
 None
 
-***
+#
 
 ### Items
 
@@ -1658,10 +1659,10 @@ None
 ![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) (Priest) - ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
 ![C-White](https://github.com/user-attachments/assets/544ea9cd-b1ab-423d-b24e-4ad413945697) (Priest) - ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
 
-**Prominent Steals**
+**Prominent Steals**\
 None
 
-***
+#
 
 ### Enemies
 
@@ -1711,7 +1712,7 @@ None
 
 <sub>*Available only on a completed game file</sub>
 
-***
+#
 
 ### Strategy
 
@@ -1771,7 +1772,7 @@ Clear the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 ![L-Yellow](https://github.com/user-attachments/assets/e3dd6c77-5c81-49d9-95ae-cf230d4cc4a5) Lethe (Recruited at the end of the chapter if she survives)\
 ![M-Yellow](https://github.com/user-attachments/assets/9215f418-2e17-42a7-b26c-8e9d12168d83) Mordecai (Recruited at the end of the chapter if he survives)
 
-***
+#
 
 ### Items
 
@@ -1782,10 +1783,10 @@ Clear the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 **Drops by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff, Boss) - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll
 
-**Prominent Steals**
+**Prominent Steals**\
 None
 
-***
+#
 
 ### Enemies
 
@@ -1839,7 +1840,7 @@ None
 | **Skills** | ![Counter](https://github.com/user-attachments/assets/c2b42b89-7e03-46e8-ba76-ca892729425a) Counter |
 |:-----|:-----|
 
-***
+#
 
 ### Strategy
 
@@ -1896,7 +1897,7 @@ Clear the Chapter: 50 BEXP
 ![K - Green](https://github.com/user-attachments/assets/3c62b883-4e9d-4606-b8c0-ceb2ef244abf) Kieran (Doesn't need to be talked to, and will be recruited at the end of chapter)\
 ![N - Green](https://github.com/user-attachments/assets/3fe9e8a1-53e3-4e18-b2f0-6a16abef18a5) Nephnee (Can be recruited by being talked with Ike, becomes a yellow unit)
 
-***
+#
 
 ### Items
 
@@ -1915,10 +1916,10 @@ Beginning of Chapter: 20.000 Gold\
 ![C-White](https://github.com/user-attachments/assets/9f5232d2-95c8-4131-8138-747aadfe6716) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key\
 ![D - White](https://github.com/user-attachments/assets/be6735cc-b1c6-413e-8e11-15ad09d0bc70) (Archer) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key
 
-**Prominent Steals**
+**Prominent Steals**\
 None
 
-***
+#
 
 ### Enemies
 
@@ -1950,7 +1951,7 @@ None
 | **Skills** | None |
 |:-----|:-----|
 
-***
+#
 
 ### Strategy
 
@@ -2020,7 +2021,7 @@ Clear the chapter: 50 BEXP
 **Allies**\
 None
 
-***
+#
 
 ### Items
 
@@ -2036,7 +2037,7 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 **Prominent Steals**\
 ![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) (Mackoya, Boss) - ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer OR ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Iron Bow
 
-***
+#
 
 ### Enemies
 
@@ -2092,7 +2093,7 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 | **Skills** | ![Renewal](https://github.com/user-attachments/assets/3eecab16-e8b5-4f24-a469-4300ea4e268b) Renewal | ![Luna](https://github.com/user-attachments/assets/a6799bbf-9109-4221-b238-5335773b52b4) Luna |
 |:-----|:-----|:-----|
 
-***
+#
 
 ### Strategy
 
