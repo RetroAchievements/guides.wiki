@@ -763,11 +763,16 @@ Tipically, this is not a really important mechanic to keep track of constantly, 
   <img src="https://github.com/user-attachments/assets/f1cdaa95-b709-46aa-a9f0-e0a45d606d66"/>
 </p>
 
-The Transformation Gauge is a mechanic exclusive to the Laguz units. When this gauge becomes full (20/20), they can transform, gaining the ability to attack and with it a substantial boost in their stats depending on the type of Laguz.
+The Transformation Gauge is a mechanic exclusive to the Laguz units. When this gauge becomes full (20/20), they can transform, gaining the ability to attack and a substantial boost in their stats, depending on the type of Laguz they transform into.
 
-While in Human form, this gauge increases by 4 each turn, and increases by another 2 everytime they enter combat. Instead, while in Laguz form, the gauge decreases by 3 each turn, and by 1 everytime they are in combat.
+Depending on the current status of the Laguz, they can increase or decrease the gauge at the beginning of the turn, or every time they enter in combat. When the gauge reaches 0, they go back to their untransformed form, and need to refill the gauge again from 0.
 
-Different Laguz, independently of their type, can have different starting gauges. They can either have half a gauge filled (10/20), or almost full, making them transform immediately on your first turn (16/20).
+| Laguz | Not Transformed - Each Turn | Not Transformed - Each Battle | Transformed - Each Turn | Transformed - Each Battle |
+|:-----:|:-----:|:-----:|:-----:|:-----:|
+| Everyone | +4 | +3 | -3 | -1 |
+
+
+Different Laguz, independently of their type, can have a different amount of starting gauge. They can start with nothing (0/20), or with half a gauge filled (10/20), or close enough to full to make them transform immediately on your first turn (16/20).
 
 | Laguz | Starting Gauge |
 |:-----:|:-----:|
