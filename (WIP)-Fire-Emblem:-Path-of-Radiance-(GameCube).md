@@ -756,7 +756,36 @@ Further more, skills like **Tempest** and **Serenity** can change the amount you
 
 Tipically, this is not a really important mechanic to keep track of, except maybe against some bosses, where being able to hit them might be important to defeat them.
 
-## Laguz Gauge
+## Transformation Gauge
+
+![GFEE01_2024-10-25_22-31-07](https://github.com/user-attachments/assets/f1cdaa95-b709-46aa-a9f0-e0a45d606d66)
+
+The Transformation Gauge is a mechanic exclusive to the Laguz units. When this gauge becomes full (20/20), they can transform, gaining the ability to attack and with it a substantial boost in their stats depending on the type of Laguz.
+
+While in Human form, this gauge increases by 4 each turn, and increases by another 2 everytime they enter combat. Instead, while in Laguz form, the gauge decreases by 3 each turn, and by 1 everytime they are in combat.
+
+Different Laguz, independently of their type, can have different starting gauges. They can either have half a gauge filled (10/20), or almost full, making them transform immediately on your first turn (16/20).
+
+| Laguz | Starting Gauge |
+|:-----:|:-----:|
+| Lethe | 16/20 |
+| Mordecai | 0/20 |
+| Muarim | 5/20 |
+| Ulki | 5/20 |
+| Janaff | 16/20 |
+| Reyson | 0/20 |
+| Ranulf | 10/20 |
+| Ena | 5/20 |
+| Nasir | 5/20 |
+| Giffica | 16/20 |
+
+There are items of exclusive use to the Laguz that can alter this gauge.
+
+| Item | Effect |
+|:-----:|:-----|
+| Laguz Stone | On use, Laguz can immediately transform |
+| Demi Band | When equipped, Laguz can mantain their transformation, with reduced stats |
+| Laguz Band | When equipped, Laguz can mantain their transformation with no stats reduction (Only used by Tibarn, Naesala, and Giffica)
 
 ## Weapons
 
