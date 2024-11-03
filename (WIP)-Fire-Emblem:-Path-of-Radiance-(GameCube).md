@@ -563,7 +563,7 @@ Among her support options, Jill is an important one to get the achievement [What
 
 #
 
-### ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/1c2cea57-25cc-4704-aafd-40ed73c6e405) ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) 
+### ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/1c2cea57-25cc-4704-aafd-40ed73c6e405) ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Lethe
 
 | **Beast Tribe (Cat) Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -772,28 +772,28 @@ Depending on the current status of the Laguz, they can increase or decrease the 
 | Everyone | +4 | +3 | -3 | -1 |
 
 
-Different Laguz, independently of their type, can have a different amount of starting gauge. They can start with nothing (0/20), or with half a gauge filled (10/20), or close enough to full to make them transform immediately on your first turn (16/20).
+Laguz units can have different amount of starting gauge, independently of what type of Laguz unit they are. If their starting gauge is 16/20, it means that in your very first turn they'll immediately transform and be ready to act.
 
 | Laguz | Starting Gauge |
 |:-----:|:-----:|
-| Lethe | 16/20 |
-| Mordecai | 0/20 |
-| Muarim | 5/20 |
-| Ulki | 5/20 |
-| Janaff | 16/20 |
-| Reyson | 0/20 |
-| Ranulf | 10/20 |
-| Ena | 5/20 |
-| Nasir | 5/20 |
-| Giffica | 16/20 |
+| ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/bfe23dd6-c8d4-4c72-b538-53eadc6767ad) | 16/20 |
+| ![Small_portrait_mordecai_fe09](https://github.com/user-attachments/assets/32694f9f-b769-4bbd-9fb9-5310d99cbf06) | 0/20 |
+| ![Small_portrait_muarim_fe09](https://github.com/user-attachments/assets/559b281e-a586-4036-a5f3-001a7f1ff3ee) | 5/20 |
+| ![Small_portrait_ulki_fe09](https://github.com/user-attachments/assets/7495eab8-0553-4b6e-9a34-f3c90229a316) | 5/20 |
+| ![Small_portrait_janaff_fe09](https://github.com/user-attachments/assets/b8bdcf36-bf1e-44f0-b42b-17fd27870d16) | 16/20 |
+| ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/870f51ab-49ea-449a-ba85-cbf44fb9e518) | 0/20 |
+| ![Small_portrait_ranulf_fe09](https://github.com/user-attachments/assets/40732bfa-696a-4abe-9793-aadb0bfddfec) | 10/20 |
+| ![Small_portrait_ena_fe09](https://github.com/user-attachments/assets/246ddeb6-66bc-4bde-86c7-dcc9dea0e2b4) | 5/20 |
+| ![Small_portrait_nasir_fe09](https://github.com/user-attachments/assets/b632515b-1d02-42db-981d-55059fdff4a8) | 5/20 |
+| ![Small_portrait_giffca_fe10](https://github.com/user-attachments/assets/5ac9bb96-66c6-4e37-95c3-8a3c08b2a799) | 16/20 |
 
 There are items of exclusive use to the Laguz that alter this gauge.
 
 | Item | Effect |
 |:-----:|:-----|
-| Laguz Stone | On use, Laguz can immediately transform |
-| Demi Band | When equipped, Laguz can mantain their transformation, with reduced stats |
-| Laguz Band | When equipped, Laguz can mantain their transformation with no stats reduction (Only used by Tibarn, Naesala, and Giffica)
+| ![Laguz Stone](https://github.com/user-attachments/assets/e38f02c4-0220-4cca-adef-b0686c6f5db2) Laguz Stone | On use, Laguz can immediately transform |
+| ![Demi Band](https://github.com/user-attachments/assets/4649a14a-e15e-44a7-9a4d-afda292e47d5) Demi Band | When equipped, Laguz can mantain their transformation, with reduced stats |
+| ![Laguz Band](https://github.com/user-attachments/assets/411c4c7b-7e97-4e6c-8743-0903e68673fc) Laguz Band | When equipped, Laguz can mantain their transformation with no stats reduction (Only used by Tibarn, Naesala, and Giffica)
 
 ## Weapons
 
