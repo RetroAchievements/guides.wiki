@@ -721,6 +721,26 @@ Nephnee's best options for supports can give her a boost in attack, but differen
 
 ### ![Small_portrait_zihark_fe09](https://github.com/user-attachments/assets/e3766dec-b6ad-4bed-a11f-e9ba039e99bb) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark
 
+| **Myrmidon Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 25 | 10 | 1 | 13 | 15 | 6 | 7 | 0 | 9 | 10 | 6 |
+| **Growth Rates** | 55% | 45% | 15% | 50% | 60% | 40% | 30% | 20% |  |  |  |
+| **Promotion Gains** | +4 | +1 | +2 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
+
+| **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |
+|:-----|:-----:|
+| **Promotion Level** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |
+
+
+| Skills | ![Adept](https://github.com/user-attachments/assets/91c89e6e-d8df-4990-a8b2-5401ea7718ef) Adept |
+|:-----|:-----:|
+
+| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Muarim |
+|:-----:|:-----:|:-----:|:-----:|
+| **C** | 4 | 3 | 3 |
+| **B** | 9 | 6 | 6 |
+| **A** | 14 | 9 | 9 |
+
 #
 
 ### ![Small_portrait_jill_fe09](https://github.com/user-attachments/assets/f4def41f-f98b-4c5e-9555-d9b19d98d567) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill
