@@ -11,7 +11,6 @@
 |Minimum numbers of playthroughs needed|5. 4 possible, TBD|
 |Number of missable achievements|30. The majority of achievements are collectibles and almost every collectible can be missed.|
 |Does difficulty affect achievements?|No difficulty options.|
-|Hardest achievement of the set|Achievement name here|
 
 > [!WARNING]  
 > * This game does not feature an auto-save option. in order to save, you need to pull up your phone and choose the save option.
@@ -404,6 +403,13 @@ From the previous collectibles location (Memories Undeveloped), hop over the pet
 _Obtain "The Modern Prometheus"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+While travelling through the mall, you'll eventually enter CineReal on the 3rd floor. As soon as you do, look left to spot a claw machine you can play for the item.
+
+<img src="https://i.imgur.com/sINQnna.png" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532154.png">
 
@@ -414,7 +420,7 @@ _Receive all Echo Messages in Alchemilla Hospital and Toluca Mall_
 
 `MISSABLE` `COLLECTIBLE`
 
-14 messages
+For this achievement you'll need to collect 14 messages throughout the mall area. The final one will be collected just after you exit the mall back into the streets.
 
 * Hospital Visit
 * Hospital Visit 2
@@ -426,9 +432,12 @@ _Receive all Echo Messages in Alchemilla Hospital and Toluca Mall_
 * The Experience 2
 * Family Pet 2
 * Celebration Time
+* The Experience 3
+* Problem Child 2
+* Problem Child 3
+* Family Pet 3
 
 ***
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532155.png">
 
@@ -437,6 +446,13 @@ _Receive all Echo Messages in Alchemilla Hospital and Toluca Mall_
 _Obtain "We, Ouroboros"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+After going through the CineReal in the mall, you'll find yourself back out on the streets. Follow the street until you enter the Green Lion Pawn Shop. Retrieve the key to open the back door, go through, turn right and enter the next door to find yourself behind the register. Open the blue box to your side and grab the ring.
+
+<img src="https://i.imgur.com/cdSa4ua.png" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532156.png">
 
@@ -445,6 +461,11 @@ _Obtain "We, Ouroboros"_
 _Escape the Frozen Labyrinth_
 </pre></big>
 
+`STORY RELATED`
+
+This will unlock after escaping from the Apartments Otherworld section.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532157.png">
 
@@ -453,6 +474,13 @@ _Escape the Frozen Labyrinth_
 _Obtain "Poetry as Precise as Geometry"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+This can be collected after the awkward car ride with John and Michelle. It's in the glove box of John's car.
+
+<img src="https://i.imgur.com/zVz3hQZ.png" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532158.png">
 
@@ -461,6 +489,13 @@ _Obtain "Poetry as Precise as Geometry"_
 _Obtain "A Happy Bond"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+After climbing down the first ladder in the sewers, you'll receive a message from Dahlia. Walk forward a bit further and take the first left you can. To your right will be a sewer pipe with a fish in it. Pull on the fish hook and the fish will vomit the ring out.
+
+<img src="https://i.imgur.com/fwBQNjZ.png" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532159.png">
 
@@ -469,6 +504,13 @@ _Obtain "A Happy Bond"_
 _Obtain "Memories Untaken"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+After climbing out of the sewers, you'll be in a new part of town. Walk forward and climb the first staircase to your left. Just ahead will be a red statue holding a box. Open it up and grab the camera from inside.
+
+<img src="https://i.imgur.com/lF70ha7.png" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532160.png">
 
@@ -477,6 +519,13 @@ _Obtain "Memories Untaken"_
 _Obtain "A Beacon, A Key"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+From the previous collectible (Memories Untaken), follow the path to your right and enter the nearby red door to spot a glass case you can open. Grab the item from inside.
+
+<img src="https://i.imgur.com/dcfRgYy.png" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532161.png">
 
@@ -485,6 +534,13 @@ _Obtain "A Beacon, A Key"_
 _Obtain "Your Diamond Heart"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+From the previous collectible (A Beacon, A Key), exit through the back door of the shop and climb over the fence. Straight ahead will be a sign that reads "Annie's Bar". Don't enter this just yet. Instead, turn right and walk straight ahead to spot a binocular. Interact with it and drag the handle about three-quarters of the way to the right to pop open the compartment holding the ring.
+
+<img src="https://i.imgur.com/BEgXZob.png" width="480"> <img src="https://i.imgur.com/K7FKy9C.png" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532162.png">
 
@@ -493,6 +549,13 @@ _Obtain "Your Diamond Heart"_
 _Obtain "The Dragon"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+After the cutscene in Annie's bar, you'll back into the streets. Hop over the low wall and follow the road as far as you can. Open the box on the bench to your right.
+
+<img src="https://i.imgur.com/gjcc204.png" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532163.png">
 
@@ -501,6 +564,13 @@ _Obtain "The Dragon"_
 _Obtain "Eve"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+After using a key to unlock the amusement park door, head through the hallway and back outside. Go to the right side of this courtyard and you should notice a set of slot machines. Pull the lever 3 times, then grab the pendant that falls out.
+
+<img src="https://i.imgur.com/JZUBWPc.png" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532164.png">
 
@@ -509,6 +579,16 @@ _Obtain "Eve"_
 _Receive all Echo Messages at and around the Lakeside Amusement Park_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+This is the final Echo messages achievement and only requires 4 messages. You'll find the last one just after chasing the shadow child 3 times to escape the Tunnel of Love.
+
+* Day Trippers
+* Day Trippers 2
+* Day Trippers 3
+* Day Trippers 4
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532165.png">
 
@@ -517,6 +597,13 @@ _Receive all Echo Messages at and around the Lakeside Amusement Park_
 _Obtain "Adam"_
 </pre></big>
 
+`MISSABLE` `COLLECTIBLE`
+
+After the cutscene with Cybil outside of the lighthouse, go inside and look immediately to your right. Pop open the head on the table to find the final collectible of the game.
+
+<img src="https://i.imgur.com/PU5pwd7.png" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532166.png">
 
@@ -533,10 +620,12 @@ _Complete the game with the Drunk Dad ending_
 _Complete the game with the Love Lost ending_
 </pre></big>
 
-* Do your best to never zoom in on anything alcoholic or sexual (IE. beer bottles, sexual posters, women's chests, etc.)
+* Never zoom in on anything alcoholic or sexual (IE. beer bottles, sexual posters, women's chests, etc.)
 * During the intro session, choose True for questions 1, 3, 6 & 7. False for questions 2 & 5.
 * During the second interview, choose No ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to spending time with friends over family.
 * During the 3rd interview, choose No ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to everything except virgin. When you need to set up the time card, don't place Sex-Ed on the board.
+* During the 6th(?) interview, say yes ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/e917b976-2b52-4bd1-ad08-74b2562a4fbd) to thinking marriage can last. Say no ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to sex getting stale.
+
 ***
    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532168.png">
@@ -562,6 +651,11 @@ _Complete the game with the UFO ending_
 _Complete the game with the Wicked and Weak ending_
 </pre></big>
 
+This is one of the 5 endings of the game and requires the player to act like an unfriendly and unlikeable person. Do note that it's pretty easy to fall into this ending by accident.
+
+FILL IN
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532271.png">
 
@@ -634,16 +728,14 @@ After receiving your first call near the start of the game, you'll be able to wh
 
 > [!NOTE]  
 > * Below is a complete list of every collectible in the game. Not all of them are required for achievements, but I decided to list them all for completionists, as a way to keep track of where you are progress-wise, and because I'm still working out if a few of them are actually required. It was just safer this way.
-> * Mementos are one time pick-ups. After you've unlocked their respective achievements, you never have to pick them up again.
 > * Both photos and messages technically count towards the "All Echo Messages" achievements, simply because every photo unlocks a message.
 > * Depending on your choices and actions throughout the game, a collectibles name can be differ from playthrough to playthrough. To keep things simple, I just label them by their parent folder in your phone.
-
 
 `#1) A Winter Beacon (Memento)`
 
 This collectible has 2 spawns, depending on which building is accessible to you at the start of the game. If you enter the 52 Diner, after the cutscene with the female cop, go behind the counter and open the cabinet under the yellow sign that reads "HOT FOOD".
 
-<img src="https://i.imgur.com/uys6kWu.png" width="250">
+<img src="https://i.imgur.com/yy9bcdc.png" width="480">
 
 If you enter the Good Ol' Days Tavern, it open the dart board near the front door.
 INSERT IMAGE
@@ -1085,6 +1177,166 @@ Exit the toy store and go up the escalators. Go through the exit door on your le
 Enter the nearby store labelled "Celebration Time Gift Shop" and approach the keypad at the back of the store.
 
 <img src="https://i.imgur.com/AnPIyuq.png" width="250">
+
+***
+
+`#58) The Experience 3 (Echo message)`
+
+After solving the previous keypad puzzle, go through the now unlocked door and head all the way to the far end of this hallway. You'll spot a green trash can you can walk up to for the message.
+
+<img src="https://i.imgur.com/hp54bYh.png" width="480">
+
+***
+
+`#59) Problem Child 2 (Echo Message)`
+
+Facing the previous collectible, 180 and enter the first door on your left. Head upstairs and into the "Photographic Memory" store. Hop over the counter on your left, then turn right to spot a rack of items you can walk up to for the message.
+
+<img src="https://i.imgur.com/xwiCmZb.png" width="480">
+
+***
+
+`#60) Problem Child 3 (Echo Message)`
+
+Exit Photographic Memory and you'll spot CineReal directly across from you. Don't enter that just yet. Instead, look left to see a bunch of yellow cones at a crime scene. Photograph the bench.
+
+<img src="https://i.imgur.com/5v7gUQs.png" width="480">
+
+***
+
+`#61) A Modern Prometheus (Memento)`
+
+ As soon as you enter, look left to spot a claw machine you can play for the item.
+
+<img src="https://i.imgur.com/sINQnna.png" width="480">
+
+***
+
+`#62) Dahlia 4 (Echo Message)`
+
+You'll receive this after passing through the CineReal theater.
+
+***
+
+`#63) Family Pet 3 (Echo Message)`
+
+After exiting the mall back into the outside world, hop over the fence and turn right. Run down the street until you come to the next turn and you'll see a white car under a pile of snow. Photograph the back of the car.
+
+<img src="https://i.imgur.com/xGCBxWn.png" width="480">
+
+***
+
+`#64) We, Ouroboros (Memento)`
+
+Further down the street will be the Green Lion Pawn Shop. Head inside and retrieve the key to open the back door. Once you go through, turn right and enter the next door to find yourself behind the register. Open the blue box to your side and grab the ring.
+
+<img src="https://i.imgur.com/cdSa4ua.png" width="480">
+
+***
+
+`#65) Poetry as Precise as Geometry (Memento)`
+
+In the glove box of John's car.
+
+<img src="https://i.imgur.com/zVz3hQZ.png" width="480">
+
+***
+
+`#66) Dahlia 5 (Echo Message)`
+
+After climbing down the first ladder in the sewer, walk a few feet ahead to receive this message.
+
+***
+
+`#67) A Happy Bond (Memento)`
+
+From the previous message, walk forward a bit further and take the first left you can. To your right will be a sewer pipe with a fish in it. Pull on the fish hook and the fish will vomit the ring out.
+
+<img src="https://i.imgur.com/fwBQNjZ.png" width="480">
+
+***
+
+`#68) Memories Untaken (Memento)`
+
+After climbing out of the sewers, you'll be in a new part of town. Walk forward and climb the first staircase to your left. Just ahead will be a red statue holding a box. Open it up and grab the camera from inside.
+
+<img src="https://i.imgur.com/lF70ha7.png" width="480">
+
+***
+
+`#69) Day Trippers (Echo Message)`
+
+From the previous collectible, 180 and walk straight a few feet to spot a red car. Approach the front of it.
+
+<img src="https://i.imgur.com/uJNW2bn.png" width="480">
+
+***
+
+`#70) A Beacon, A Key (Memento)`
+
+Facing the previous red car, 180 again and climb the stairs just ahead of you and to the right. Enter the nearby red door and you'll spot a glass case you can open. Grab the item from inside.
+
+<img src="https://i.imgur.com/dcfRgYy.png" width="480">
+
+***
+
+`#71) Your Diamond Heart (Memento)`
+
+From the previous collectible, exit through the back door of the shop and climb over the fence. Straight ahead will be a sign that reads "Annie's Bar". Don't enter this just yet. Instead, turn right and walk straight ahead to spot a binocular. Interact with it and drag the handle about three-quarters of the way to the right to pop open the compartment holding the ring.
+
+<img src="https://i.imgur.com/BEgXZob.png" width="480"> <img src="https://i.imgur.com/K7FKy9C.png" width="480">
+
+***
+
+`#72) The Dragon (Memento)`
+
+After the cutscene in Annie's bar, you'll back into the streets. Hop over the low wall and follow the road as far as you can. Open the box on the bench to your right.
+
+<img src="https://i.imgur.com/gjcc204.png" width="480">
+
+***
+
+`#73) Day Trippers 2 (Echo Message)`
+
+After using a key to unlock the amusement park door, go through the hallway and back outside. Head to the left to spot a cutout stand. Photograph the shadow people standing behind it.
+
+<img src="https://i.imgur.com/nlESq7D.png" width="480">
+
+***
+
+`#74) Eve (Memento)`
+
+From the previous collectible, head to the opposite side of the courtyard and you should notice a set of slot machines. Pull the lever 3 times, then grab the pendant that falls out.
+
+<img src="https://i.imgur.com/JZUBWPc.png" width="480">
+
+***
+
+`#75) Day Trippers 3 (Echo Message)`
+
+Approach the frozen couple sitting in the swan in the Tunnel of Love.
+
+<img src="https://i.imgur.com/PfB5oxm.png" width="480">
+
+***
+
+`#76) Day Trippers 4`
+
+You'll automatically receive this after chasing the shadow kid 3 times to escape the Tunnel of Love.
+
+***
+
+`#77) Cybil (Echo Message)`
+
+After the boat scene with Dahlia, you'll be on a frozen lake. Run towards the light in the distance for a bit and you'll receive this message.
+
+***
+
+`#78) Adam (Memento)`
+
+After the cutscene with Cybil outside of the lighthouse, go inside and look immediately to your right. Pop open the head on the table to find the final collectible of the game.
+
+<img src="https://i.imgur.com/PU5pwd7.png" width="480">
 
 ***
 
