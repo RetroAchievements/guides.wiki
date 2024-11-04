@@ -609,6 +609,35 @@ Among her support options, Jill is an important one to get the achievement [What
 
 ### ![Small_portrait_volke_thief_fe09](https://github.com/user-attachments/assets/431d7745-3ce8-430e-86e9-c0413202630c) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Volke
 
+| **Thief Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 25 | 12 | 0 | 13 | 13 | 7 | 7 | 3 | 11 | 11 | 7 |
+| **Growth Rates** | 65% | 50% | 5% | 55% | 65% | 35% | 20% | 10% |  |  |  |
+| **Promotion Gains** | +2 | +2 | +1 | +3 | +2 | 0 | +2 | +2 | +1 | 0 | 0 |
+
+| **Weapon Level** | None |
+|:-----|:-----:|
+| **Promotion Level** | None |
+
+| **Skills** | ![Knife](https://github.com/user-attachments/assets/7d3dd5ad-386d-4c84-8c6d-8e80ffe49621) Knife | ![Steal](https://github.com/user-attachments/assets/9aa7d5a9-1cff-4fb0-b64f-d1b46fdeabd0) Steal | ![Shade](https://github.com/user-attachments/assets/e2de7168-8dea-42ce-ab97-2ebcc3aa305f) Shade |
+|:-----|:-----:|:-----:|:-----:|
+
+| **Support** | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Bastian |
+|:-----:|:-----:|
+| **C** | 0 |
+| **B** | 1 |
+| **A** | 2 |
+
+<Details><Summary>Review</Summary>
+
+Thieves are normally a class of unit that are always useful to have to open any chest, door, or to steal potential good items in any map. Its difficult to not suggest a Thief, but Volke does also come with great potential with his growth rates, basically giving him good damage, accuracy, and avoidability. His only real disadvantage is that he is kind of fragile and may be easily put at risk against the most dangerous enemy, though you shouldn't rely too much on him as a frontliner. He doesn't really need anything in particular, as he is fine as is, and the other stats are not worth it to consider. One important note is that he will automatically promote when finishing Chapter 19. Make sure that he gets to level 20 before that Chapter, if you plan on using him more actively than for just stealing.
+
+Volke comes with Shade, a not so bad skill for him so that he avoids cofrontation, although not highly reliable. He does gain another skill with the Occult Scroll, Lethality. If Volke scores a critical hit on a normal enemy unit, he has a 50% chance to instantly kill them. Volke does gain a good amount of LCK and SKL with his levels, and Knives do give a bit of critical chance on top of this, making this ability a bit more reliable to use. However, the Occult Scroll might be needed to someone else, especially to learn Sol or Aether to Ike. While you can find some usage with this, make sure that there is the possibility of doing so.
+
+His only support is with Bastian. Volke isn't in need of more Evasion, but Bastian, if you're using him, would like the extra evasion to survive better.
+
+</Details>
+
 #
 
 ### ![Small_portrait_brom_fe09](https://github.com/user-attachments/assets/1ad2e6a0-6881-4f06-b8d5-2503e401da09) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom
@@ -620,6 +649,35 @@ Among her support options, Jill is an important one to get the achievement [What
 #
 
 ### ![Small_portrait_nephenee_fe09](https://github.com/user-attachments/assets/701b2f68-42df-4f82-868f-25ef774c27e7) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Nephenee
+
+| **Soldier Lv 7** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 22 | 8 | 2 | 10 | 11 | 6 | 9 | 3 | 8 | 10 | 6 |
+| **Growth Rates** | 55% | 40% | 20% | 55% | 55% | 25% | 35% | 25% |  |  |  |
+| **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
+
+| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) E |
+|:-----|:-----:|
+| **Promotion Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C |
+
+| **Skills** | ![Wrath](https://github.com/user-attachments/assets/a77b651a-07a9-47cb-9b59-1cd942bfcbff) Wrath |
+|:-----|:-----:|
+
+| **Support** | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Devdan | ![Affinity Darkness](https://github.com/user-attachments/assets/69f0da71-a86b-4062-9818-ed58c5d1c693) Calil |
+|:-----:|:-----:|:-----:|:-----:|
+| **C** | 4 | 2 | 1 |
+| **B** | 8 | 5 | 3 |
+| **A** | 11 | 8 | 5 |
+
+<Details><Summary>Review</Summary>
+
+Nephnee is not really a remarkable unit on appearance, and starts out with nothing on her inventory except for a really nice skill, Wrath. She requires a good amount of EXP or BEXP, maybe a forged weapon with decreased WT too, to become a really reliable unit that can go against pretty much anything that does not deal magic damage to her, because of her low RES. You could give her an Energy Drop to increase her STR, and you might consider also a Seraph Robe and a Dracoshield to make her more tanky.
+
+Wrath is a really nice ability to have, and even more powerful if combined with Vantage, giving you the ability to immediately respond to any enemy attack with an high chanche of inflicting critical damage. Nephnee though does not have a very high HP stat to make it safer to use for her, also suffering from lack of damage early on. In this case, Seraph Robe becomes sort of important if you want to use her Wrath effectively and without too many risks. On the other hand, you could give her Luna with an Occult Scroll, since she has the capability of gaining high SKL to activate it more frequently, but it won't contribuite to damage as much as Wrath would.
+
+Nephnee's best options for supports can give her a boost in attack, but different ways of contributing to her survival. Brom's water attribute would give Nephnee an increase in her defence, while Calil's darkness affinity would give her an increase in her evasion. Of the two, Calil is the more usable unit, generally speaking.
+
+</Details>
 
 #
 
@@ -686,7 +744,7 @@ These items are only available on a completed save file, and can increase the eq
 ### Support Bonus
 The support system in this title works a bit differenly compared to other titles. Units that have a support between eachother can simply increase it by being deployed on the same map for a certain amount of time, with no need to be close with each other all the time. When they have been in enough maps together, they can then have a Support Conversation in the base to increase the level of support. Each unit can have at most 5 support levels in total with all units they can have support with.
 
-The bonuses from the support will depend on the type of affinity between both units. These bonuses can also increase based on the level of support, meaning that if two units reach support level A, the bonuses increase for 3 times.
+The bonuses from the support will depend on the type of affinity between both units. These will then get summed up together, and then get multiplied based on the support level between both units, up to x3 with A level support.
 
 | Affinity | Effect |
 |:-----|:-----|
@@ -863,6 +921,10 @@ Another important note is that, not only Skills require certain conditions, but 
 | ![Discipline](https://github.com/user-attachments/assets/270093ea-22c8-4cfc-b3c7-077cd90568e6) Discipline | Reduces damage dealt |  |  |
 
 ## Forge
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fbb3a135-01ec-45bd-aa9a-050186fa0e4d"/>
+</p>
 
 The Forge is a new addition in Path of Radiance that gives the ability for only once in each chapter to create a new weapon with enhancements. The Forge will become available from Chapter 8 and later, through the shop menu. With the forgery you are able to create any weapon with new modifications to it to make it stronger (or weaker, not suggested), each modification costing a certain sum of gold, depending on how many modifications are done and the weapon you're forging. There are 4 stats that you are capable of forging:
 
