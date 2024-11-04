@@ -642,9 +642,47 @@ His only support is with Bastian. Volke isn't in need of more Evasion, but Basti
 
 ### ![Small_portrait_brom_fe09](https://github.com/user-attachments/assets/1ad2e6a0-6881-4f06-b8d5-2503e401da09) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom
 
+| **Knight Lv 8** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 28 | 10 | 1 | 9 | 7 | 4 | 13 | 2 | 13 | 17 | 5 |
+| **Growth Rates** | 75% | 45% | 10% | 50% | 25% | 20% | 55% | 25% |  |  |  |
+| **Promotion Gains** | +3 | +3 | +2 | +2 | +1 | 0 | +3 | +1 | +1 | 0 | 0 |
+
+| **Weapon** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) D |  |
+|:-----|:-----|:-----|
+| **Promotion** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E |
+
+| **Skills** | None |
+|:-----|:-----:|
+
+| **Support** | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Nephnee | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark |
+|:-----:|:-----:|:-----:|:-----:|
+| **C** | 4 | 4 | 3 |
+| **B** | 8 | 8 | 6 |
+| **A** | 11 | 11 | 9 |
+
 #
 
 ### ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/e8eb18bb-e09b-4677-b86d-f07e66b91749) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran
+
+| **Axe Knight Lv 12** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 30 | 11 | 1 | 10 | 12 | 8 | 10 | 1 | 10 | 33 | 8 |
+| **Growth Rates** | 60% | 50% | 15% | 50% | 40% | 25% | 40% | 30% |  |  |  |
+| **Promotion Gains** | +3 | +2 | +2 | +2 | +2 | 0 | +2 | +3 | +1 | 0 | +1 |
+
+| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) C |  |  |  |
+|:-----|:-----|:-----|:-----|:-----|
+| **Promotion Level** | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E* | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) E* | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E* |
+
+| **Skills** | ![Gamble](https://github.com/user-attachments/assets/7d5d06b1-c41c-4d96-9b42-b00c078e0814) Gamble |
+|:-----|:-----:|
+
+| **Support** | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia |
+|:-----:|:-----:|:-----:|:-----:|
+| **C** | 2 | 3 | 3 |
+| **B** | 5 | 6 | 7 |
+| **A** | 8 | 9 | 11 |
 
 #
 
