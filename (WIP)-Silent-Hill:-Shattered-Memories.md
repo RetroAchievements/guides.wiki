@@ -6,16 +6,16 @@
 
 |   |   |
 |:--|:--|
-|Set Difficulty|TBD. Currently 2/10|
-|Approximate time to master|TBD. ~20-25 hours.|
-|Minimum numbers of playthroughs needed|5. 4 possible, TBD|
+|Set Difficulty|2/10|
+|Approximate time to master|10-20 hours.|
+|Minimum numbers of playthroughs needed|4 if you pair the UFO ending with another ending. 5 if you don't.|
 |Number of missable achievements|30. The majority of achievements are collectibles and almost every collectible can be missed.|
 |Does difficulty affect achievements?|No difficulty options.|
 
 > [!WARNING]  
 > * This game does not feature an auto-save option. in order to save, you need to pull up your phone and choose the save option.
 > * When reloading, the game will sometimes put you back at pre-selected areas not far from where you saved. Sometimes, this will remove certain collectibles from your inventory. Make sure to double check these!
-> * I had an instance where a collectible achievement didn't unlock after I grabbed it for the first time. Thankfully, I had a nearby save. If you want to be cautious, always save before grabbing a collectible.
+> * I had a single instance where a collectible achievement didn't unlock after I grabbed it for the first time (Frozen Waters). Thankfully, I had a nearby save. If you want to be cautious, always save before grabbing a collectible.
 
 ***
 
@@ -612,7 +612,17 @@ After the cutscene with Cybil outside of the lighthouse, go inside and look imme
 _Complete the game with the Drunk Dad ending_
 </pre></big>
 
-    
+This is one of the 5 endings of the game and requires the player to constantly stare at/talk about drugs and alcohol.
+
+* Zoom in and stare at anything alcohol/drug related as often as you can. This includes the alcohol during therapy sessions.
+* When walking with Michelle/Lisa, don't stare at them or walk too far away from them. This is just to prevent points from being added to other endings.
+* During the intro session, choose True for question 2.
+* During the 3rd interview, choose Yes ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/e917b976-2b52-4bd1-ad08-74b2562a4fbd) to being a drunk. Placing sports activities on the time card might help.
+
+If you're in a green letterman jacket during the hospital scene, you're on the right track. This doesn't mean you're locked into the ending, though. You can still change it based on your choices.
+
+***
+  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532167.png">
 
 <big><pre>
@@ -620,11 +630,19 @@ _Complete the game with the Drunk Dad ending_
 _Complete the game with the Love Lost ending_
 </pre></big>
 
-* Never zoom in on anything alcoholic or sexual (IE. beer bottles, sexual posters, women's chests, etc.)
+This is one of the 5 endings of the game and requires the player to act like friendly and like the perfect family man. This is probably the easiest one to mess up by accident.
+
+* Never zoom in on anything alcoholic or sexual (IE. beer bottles, sexual posters, women's chests, etc.) This includes the alcohol during therapy sessions!
+* When walking with Michelle/Lisa, don't stare at them or walk too far away from them.
 * During the intro session, choose True for questions 1, 3, 6 & 7. False for questions 2 & 5.
-* During the second interview, choose No ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to spending time with friends over family.
+* During the second interview, choose No ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to all 3 questions.
 * During the 3rd interview, choose No ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to everything except virgin. When you need to set up the time card, don't place Sex-Ed on the board.
+* Don't hang around in the Balkan for too long. When you go up to get Michelle's keys, check the cookie jar, the windowsill, and the purse at the table.
+* Don't watch Lisa change. When she asks for pills, get her the right color.
+* After receiving the text from Michelle, give her a call to make sure she's okay.
 * During the 6th(?) interview, say yes ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/e917b976-2b52-4bd1-ad08-74b2562a4fbd) to thinking marriage can last. Say no ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to sex getting stale.
+
+If you're in a brown jacket and pink sweater during the hospital scene, you're on the right track. This doesn't mean you're locked into the ending, though. You can still change it based on your choices.
 
 ***
    
@@ -643,6 +661,88 @@ _Complete the game with the Sleaze and Sirens ending_
 _Complete the game with the UFO ending_
 </pre></big>
 
+This is one of the 5 endings of the game and can only be completed on NG+. After completing the game for the first time, start over on the same profile.
+As soon as you can use your phone, dial 555-3825. Soon after you'll receive a message to start your UFO hunt. We now need to photograph 13 UFO spots throughout the game.
+
+1. After passing back through the playground, go through the next door and look for the UFO under a street light. If you went through Clear Vision, it'll be just after climbing over the chain-link fence (left photo). If you went through Theresa's, it'll be to the left of the ladder you climb (right photo).
+
+<img src="https://i.imgur.com/FIZCoyt.png" width="480"> <img src="https://github.com/user-attachments/assets/8cfdf11f-8236-4267-9db7-614389e8fb24" width="480">
+
+##
+
+2. Through a hole in the roof of a small cabin in the forest.
+
+<img src="https://i.imgur.com/YaOogQ3.png" width="480"> <img src="https://i.imgur.com/iz0dnXe.png" width="480">
+
+##
+
+3. On top of a barrel in the back yard of the Orion Lodge. (Between the doors that lead to "A Moveable Feast" and "A Broken Ward" Mementos).
+
+<img src="https://i.imgur.com/mnZRpan.png" width="480">
+
+##
+
+4. Immediately after the phone call from Cybil + therapy session at the school football field. Facing the bleachers, check between the field goal to your left.
+
+<img src="https://i.imgur.com/xSiWAQ9.png" width="480">
+
+##
+
+5. Once you reach the burger joint, don't go in it just yet. Instead, head down the alley to it's left and climb over the wall. Head left and enter the Cat House/Oriental Lotus. Head upstairs, turn right and go through the metal door. As soon as you do, look to your right.
+
+<img src="https://i.imgur.com/Z5pSgMi.png" width="480">
+
+##
+
+6. On the statue's head in the middle of the high school courtyard.
+
+<img src="https://github.com/user-attachments/assets/4f549182-2cfb-4dba-89c5-21c95dc51300" width="480">
+
+##
+
+7. After solving the keypad in the school, head out into the path leading into the gym. As soon as you step outside, look right to spot the UFO past a tree.
+
+<img src="https://github.com/user-attachments/assets/006c0b0e-22c3-4426-a69d-b8a41be85049" width="480">
+
+##
+
+8. Look over the left pathway leading up to the mall entrance.
+
+<img src="https://github.com/user-attachments/assets/38ea4369-53a0-4ffb-a0bc-7e8dd9a73924" width="480"> <img src="https://github.com/user-attachments/assets/18689da4-c058-4eab-844d-016349eb2ee1" width="480">
+
+9. After solving the Gumball Shakeup puzzle and entering the mall, immediately turn left and enter "The Family Pet". Inside, go right and look at the top-right aquarium.
+
+<img src="https://github.com/user-attachments/assets/066238d0-edfd-41d9-833a-6cdbec5386be" width="480">
+
+##
+
+10. After leaving the mall, follow the street into the Green Lion Pawn Shop. As soon as you enter, look on the wall to your left.
+
+<img src="https://github.com/user-attachments/assets/67a14d4c-8a35-4117-baf4-da365731ebb0" width="480">
+
+##
+
+11. Before taking the ladder out of the sewers, look through the bars to its right.
+
+<img src="https://github.com/user-attachments/assets/6cad05df-ad2b-4464-9dd9-bb79ab98f351" width="480">
+
+##
+
+12. After leaving the Tunnel of Love, climb over the fence and go on to the dock to your left (not the one with the boat). It'll be at the very end.
+
+<img src="https://github.com/user-attachments/assets/fb1ca07a-d6fa-4630-b022-17ca28ff9e51" width="480">
+
+##
+
+13. After the cutscene with Cybil in front of the lighthouse, follow the shoreline away from the building to find this sitting in the water.
+
+<img src="https://github.com/user-attachments/assets/e40202f2-b864-4924-b54d-f0595045deb9" width="480">
+
+##
+
+It's possible to earn this in the same playthrough as a different ending. Set up whatever ending you're going for and play through until the cutscene with Cybil in front of the lighthouse. By this point you should have the other 12 UFOs photographed. Save your game, photograph the final UFO and finish the game. After the credits roll, choose to NOT save your game or you'll wipe your progress. Now reload the game and finish without photographing the last UFO.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532170.png">
 
@@ -670,7 +770,7 @@ You can find the Planetarium puzzle inside the high school. I'll list a brief wa
 
 * After going through the 3rd therapy session, make your way through the small school section into town, where you'll spot a burger joint. Go inside and enter the kitchen, then hook an immediate right. Straight ahead will be a freezer and an exit door to its left. Go through the door.
 * Go across the street and open the window to the left of the blue pickup truck. Climb inside, open the door in front of you, then locate the next door which will lead you into one of the school's hallways.
-* Go right and through the double doors into the courtyard, then run straight ahead to the Biology Lab (look out for the large green sign to know you're in the right area. Make sure you do NOT enter the Chemistry Lab, as that will lock you out of the Planetarium). Once you're inside the classroom, head to the right and exit through the single door behind the teacher's desk.
+* Go right and through the double doors into the courtyard, then run straight ahead to the Biology Lab (look out for the large green sign to know you're in the right area. Once you're inside the classroom, head to the right and exit through the single door behind the teacher's desk.
 * Finally, go up the stairs and turn right. Follow the hallway into the Planetarium to find the puzzle.
 
 <details>
@@ -686,6 +786,20 @@ Call 555-2327.
 [Shadow Puppets (5)](https://retroachievements.org/achievement/469406)
 _Solve the "Shadow" puzzle_
 </pre></big>
+
+`MISSABLE`
+
+You can find the Shadow puzzle inside the high school. I'll list a brief walkthrough to finding it below. As always, the solution will be in a spoiler tag if you get stuck.
+
+* After going through the 3rd therapy session, make your way through the small school section into town, where you'll spot a burger joint. Go inside and enter the kitchen, then hook an immediate right. Straight ahead will be a freezer and an exit door to its left. Go through the door.
+* Go across the street and open the window to the left of the blue pickup truck. Climb inside, open the door in front of you, then locate the next door which will lead you into one of the school's hallways.
+* Go right and through the double doors into the courtyard, then run straight ahead to the Biology Lab (look out for the large green sign to know you're in the right area. Once you're inside the classroom, head to the right and exit through the single door behind the teacher's desk.
+* Finally, go up the stairs and turn left. Follow the hallway into the Art Studio to find the puzzle.
+
+<details>
+  <summary>Puzzle Solution</summary>
+Call 555-8465.
+</details>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532275.png">
@@ -746,15 +860,24 @@ INSERT IMAGE
 
 Once you make your way back to the playground, you'll receive a tool tip about something strange being in the area. Locate the swing and pull out your phone. Open the photo app and take a photo of the girl on the swing.
 
-<img src="https://i.imgur.com/mPfr6Zo.png" width="250">
+<img src="https://i.imgur.com/stZlSbq.png" width="480">
 
 ***
 
-`#3) Happy Ever After (Echo Message)`
+`#3A) Happy Ever After (Echo Message)`
 
-Just past the playground, you'll re-enter the electronics store and receive another tool tip about objects that can contain strong emotions. Approach the TV near the top-left of the room and zoom in on the wedding card to its right.
+Enter Clear Vision near the start of the game (building on the left, with the red "OPEN" sign). When you re-enter Clear Vision you'll receive another tool tip about objects that can contain strong emotions. Approach the TV near the top-left of the room and look at the wedding card to its right.
 
-<img src="https://i.imgur.com/uAmuodH.png" width="250">
+<img src="https://i.imgur.com/6R5EpWN.png" width="480">
+
+***
+
+`#3B) Prom 0 (Echo Message)`
+
+Enter Theresa's near the start of the game (dress shop on the right).When you re-enter Theresa's you'll receive another tool tip about objects that can contain strong emotion. Approach the mannequin with the red dress downstairs. 
+
+> [!NOTE]  
+> I'm labelling this as "Prom 0", because there are future Prom messages that are required for other achievements.
 
 ***
 
@@ -762,7 +885,7 @@ Just past the playground, you'll re-enter the electronics store and receive anot
 
 After the car ride with Cybil, she'll leave the car to check the area. Hop into the passenger's seat and open the glovebox to find the collectible.
 
-<img src="https://i.imgur.com/FYOGHBx.png" width="250">
+<img src="https://i.imgur.com/n02LYwm.png" width="480">
 
 ***
 
@@ -770,7 +893,7 @@ After the car ride with Cybil, she'll leave the car to check the area. Hop into 
 
 After exiting Cybil's car, hop over the nearby fence and you'll spot a cabin just a bit further ahead. To the left side of the cabin is a phone box you can approach to open.
 
-<img src="https://i.imgur.com/NjKIK0Q.png" width="250">
+<img src="https://i.imgur.com/L0xl1bP.png" width="480">
 
 ***
 
@@ -778,7 +901,7 @@ After exiting Cybil's car, hop over the nearby fence and you'll spot a cabin jus
 
 Enter the cabin and exit through the back door to spot a dirt road. If you follow the road for a few feet while keeping your eyes trained on the left, you'll spot a water tower you can head under. On the right side will be a vent you can open with the item inside.
 
-<img src="https://i.imgur.com/m5jaPCY.png" width="250"> <img src="https://i.imgur.com/FyP74Aj.png" width="250">
+<img src="https://i.imgur.com/04iNZyZ.png" width="480"> <img src="https://i.imgur.com/JFfTW9T.png" width="480">
 
 ***
 
@@ -786,7 +909,7 @@ Enter the cabin and exit through the back door to spot a dirt road. If you follo
 
 This one is extremely hard to describe, so please refer to the map image below. As soon as you collect the Frozen Waters, turn to your right and hop over the fence to the right of the metal support beam. Turn slightly to your left and walk straight, using the interference sound effect to pinpoint a wreath hanging from a random tree in the woods.
 
-<img src="https://i.imgur.com/iwZfj56.png" width="250"> <img src="https://i.imgur.com/mXyy2oN.png" width="250">
+<img src="https://i.imgur.com/472thHd.png" width="480"> <img src="https://i.imgur.com/3GqesdJ.png" width="480">
 
 ***
 
@@ -794,7 +917,7 @@ This one is extremely hard to describe, so please refer to the map image below. 
 
 Facing the tree that held the previous collectible, turn around 180 degrees and you should spot a chain link fence a short distance away with a large "KEEP OUT" sign on it. Climb the fence and enter the building. Pass through the halls until you go through 2 doors. As soon as you open the 2nd door, turn right and climb over the pipes, then hook a left to spot a series of metal bars at the end of the hallway. Whip out your camera and take a photo.
 
-<img src="https://i.imgur.com/LqshHbE.png" width="250">
+<img src="https://i.imgur.com/EiU2tpL.png" width="480">
 
 ***
 
@@ -802,15 +925,15 @@ Facing the tree that held the previous collectible, turn around 180 degrees and 
 
 From the previous collectible, head back over the pipes and locate a ladder in the same room. Climb it, then walk straight to spot a sleeping bag behind a tree to your right. Approach it.
 
-<img src="https://i.imgur.com/fQJpwqc.png" width="250">
+<img src="https://i.imgur.com/E4DkqJg.png" width="480">
 
 ***
 
 `#10) A Moveable Feast (Memento)`
 
-Head back to the pump station ladder as if you had just climbed out of it. Instead of going right to the sleeping bag, go left to find a cabin you can enter. Once inside, head through the next door and look to your right to spot a cabinet you can open. Grab the knife from inside.
+Head back to the pump station ladder as if you had just climbed out of it. Instead of going to the sleeping bag, go left to find a cabin you can enter. Once inside, head through the next door and look to your right to spot a cabinet you can open. Grab the knife from inside.
 
-<img src="https://i.imgur.com/G1T6uyo.png" width="250">
+<img src="https://i.imgur.com/ke2Prag.png" width="480">
 
 ***
 
@@ -818,7 +941,7 @@ Head back to the pump station ladder as if you had just climbed out of it. Inste
 
 From the previous collectible, exit through the next door and look to your left to find another building you can enter. Once inside, go to the top-right of the room and open the drawer.
 
-<img src="https://i.imgur.com/L3ecSBm.png" width="250">
+<img src="https://i.imgur.com/Bd15Axu.png" width="480">
 
 ***
 
@@ -826,7 +949,7 @@ From the previous collectible, exit through the next door and look to your left 
 
 From the previous collectible, enter the door to your left, then immediately look right. Take a photo of the sink.
 
-<img src="https://i.imgur.com/ZygWpbJ.png" width="250">
+<img src="https://i.imgur.com/2OIYKCW.png" width="480">
 
 ***
 
@@ -834,7 +957,7 @@ From the previous collectible, enter the door to your left, then immediately loo
 
 From the previous collectible, don't exit out of the nearby door. Instead, head back to the back yard of the cabin (the area between A Moveable Feast & A Broken Ward). Follow the dirt trail here until you get a call from Cybil. Before crossing the small wooden bridge ahead, look left to spot a deer skull hanging from a tree. Approach it.
 
-<img src="https://i.imgur.com/GKmpj2l.png" width="250">
+<img src="https://i.imgur.com/5PwSJJh.png" width="480">
 
 ***
 
@@ -842,7 +965,7 @@ From the previous collectible, don't exit out of the nearby door. Instead, head 
 
 After fleeing during the Forest Otherworld section, you will eventually come to a room where the doors will ice over, blocking your progress. On the far side of the room will be 2 frozen figures. Approach them.
 
-<img src="https://i.imgur.com/Aug0S1t.png" width="250">
+<img src="https://i.imgur.com/B2pS3dY.png" width="480">
 
 ***
 
@@ -856,13 +979,13 @@ Automatically rewarded for completing the Toy Piano puzzle.
 
 After fully escaping the Forest Otherworld, you'll find yourself at a bridge in the daytime. Go across and hook a left to Bryant Overlook, where you can spot a blue car parked on your immediate left. Open the trunk to find the item.
 
-<img src="https://i.imgur.com/xerzUMU.png" width="250">
+<img src="https://i.imgur.com/5NsW1PO.png" width="480">
 
 ***
 
 `#17) Bryant Overlook (Echo Photo) + Bryant Overlook (Echo Message)`
 
-From the previous collectible, take a photo of the open passenger side door.
+Same car, take a photo of the open passenger side door.
 
 ***
 
@@ -870,15 +993,15 @@ From the previous collectible, take a photo of the open passenger side door.
 
 After using the key to enter the school, make your way through until you exit back outside through a set of double doors. Head to your left to find a large poster just past the bike racks that you can walk up to for the collectible.
 
-<img src="https://i.imgur.com/efj70R2.png" width="250">
+<img src="https://i.imgur.com/kBEhhZX.png" width="480">
 
 ***
 
 `#19) Pigtails (Echo Photo) + Pigtails (Echo Message)`
 
-From the previous collectible, head across the street and you should spot a burger joint on your right. Don't go inside. Instead, go down the alley on its left and climb over the wall. Go left and enter the Cat House/Oriental Lotus. Once inside, go past the bar and take a photo of the couch near the side of the stairs.
+From the previous collectible, head across the street and you should spot a burger joint on your right called "Wonderland". Don't go inside. Instead, go down the alley on its left and climb over the wall. Go left and enter the Cat House/Oriental Lotus. Once inside, go past the bar and take a photo of the couch near the side of the stairs.
 
-<img src="https://i.imgur.com/CrwxyMV.png" width="250">
+<img src="https://i.imgur.com/6KCz939.png" width="480">
 
 ***
 
@@ -886,7 +1009,7 @@ From the previous collectible, head across the street and you should spot a burg
 
 From the previous collectible, head upstairs and go left. To the right of the metal door will be a heart shaped box you can open. Grab the amber inside of it.
 
-<img src="https://i.imgur.com/VWyoNNf.png" width="250">
+<img src="https://i.imgur.com/bXsk6bL.png" width="480">
 
 ***
 
@@ -894,15 +1017,15 @@ From the previous collectible, head upstairs and go left. To the right of the me
 
 From the previous collectible, go through the metal door and jump across the rooftop towards the pharmacy. Once inside, go downstairs and look straight ahead to find a hat and apron hanging on the wall. Walk up to it.
 
-<img src="https://i.imgur.com/oLyCxYq.png" width="250">
+<img src="https://i.imgur.com/4UiOERj.png" width="480">
 
 ***
 
 `#22) Frigid (Echo Message)`
 
-From the previous collectible, turn left and go through the door to find yourself inside the burger joint. Facing the front entrance, check one of the tables to the far left that will have food on top of it. Approach this table for the collectible. It'll be where I'm looking in the photo, but I already collected this, so the food was knocked over.
+From the previous collectible, turn left and go through the door to find yourself inside the burger joint. Facing the front entrance, check one of the tables to the far left that will have food on top of it. Approach this table for the collectible.
 
-<img src="https://i.imgur.com/JkxFEpM.png" width="250">
+<img src="https://i.imgur.com/ExRoGqt.png" width="480">
 
 ***
 
@@ -910,7 +1033,7 @@ From the previous collectible, turn left and go through the door to find yoursel
 
 Re-enter the kitchen of the burger joint and hook an immediate right. Straight ahead will be a freezer you can open with a Barbie-like doll inside. Grab her.
 
-<img src="https://i.imgur.com/Nn5szrF.png" width="250">
+<img src="https://i.imgur.com/PIvV2Ri.png" width="480">
 
 ***
 
@@ -918,7 +1041,7 @@ Re-enter the kitchen of the burger joint and hook an immediate right. Straight a
 
 From the previous collectible, exit through the door to your left and hop over the low wall across the street. As soon as you do, look to your right to spot a blue minivan. Approach it for the message.
 
-<img src="https://i.imgur.com/scupaOa.png" width="250">
+<img src="https://i.imgur.com/Ub1y9aC.png" width="480">
 
 ***
 
@@ -926,7 +1049,7 @@ From the previous collectible, exit through the door to your left and hop over t
 
 Go past the blue pickup to the left of the minivan and enter the school through the window that's nailed shut. Open the door ahead of you, turn right, then take a photo of the shadow hanging from the wall.
 
-<img src="https://i.imgur.com/cTflq2Y.png" width="250">
+<img src="https://i.imgur.com/OV2vaUH.png" width="480">
 
 ***
 
@@ -934,7 +1057,7 @@ Go past the blue pickup to the left of the minivan and enter the school through 
 
 On the opposite side of the same room will be a small wall locker you can open. The item is inside.
 
-<img src="https://i.imgur.com/6lytQ93.png" width="250">
+<img src="https://i.imgur.com/ufYcc8H.png" width="480">
 
 ***
 
@@ -942,7 +1065,7 @@ On the opposite side of the same room will be a small wall locker you can open. 
 
 From the wall locker, enter the door to your right, then look right to spot a shadow kid sitting on a bench. Approach the area the child was sitting at for the message.
 
-<img src="https://i.imgur.com/pMFeAWh.png" width="250">
+<img src="https://i.imgur.com/Snc1aXg.png" width="480">
 
 ***
 
@@ -950,7 +1073,7 @@ From the wall locker, enter the door to your right, then look right to spot a sh
 
 From the previous collectible, go right and through the double doors into the courtyard. once outside, follow the left wall until you spot a bench with a snow covered toolbox(?) on it. Walk up to it for the message.
 
-<img src="https://i.imgur.com/3xKglFT.png" width="250">
+<img src="https://github.com/user-attachments/assets/993f056f-9a9e-4646-bf25-1154d0400757" width="480">
 
 ***
 
@@ -958,7 +1081,7 @@ From the previous collectible, go right and through the double doors into the co
 
 Facing the previous collectible, cut across the courtyard to your right, then head left into the Biology Lab (look out for the large green sign to know you're in the right area. Make sure you do NOT enter the Chemistry Lab, as that will lock you out of the Planetarium achievement and collectibles). Once you're inside the classroom, head to the top-right table to find a frog you can interact with. Unzip his stomach and grab the ring from inside.
 
-<img src="https://i.imgur.com/phqdGDN.png" width="250">
+<img src="https://github.com/user-attachments/assets/da56e527-e5f8-4356-a921-738cbcec1702" width="480">
 
 ***
 
@@ -966,7 +1089,7 @@ Facing the previous collectible, cut across the courtyard to your right, then he
 
 From the frog, go through the single door behind the teacher's desk and head up to the 2nd floor. At the top of the stairs, turn right to go to the Planetarium. Once inside, look to your right to spot a pink notebook on a chair. Walk up to it.
 
-<img src="https://i.imgur.com/arZE6Xa.png" width="250">
+<img src="https://github.com/user-attachments/assets/adeac519-0da4-4993-8a83-52aa4f8b2c4d" width="480">
 
 ***
 
@@ -980,7 +1103,7 @@ After solving the Planetarium puzzle (refer to **Ursa Minor** for help), face th
 
 From the base of the stairs where you received Dahlia's photo, look slightly to your left and open locker #1037. The item is inside.
 
-<img src="https://i.imgur.com/UnKWkZM.png" width="250">
+<img src="https://github.com/user-attachments/assets/033b0fdf-4f0e-4d2d-b888-4fff19be411f" width="480">
 
 ***
 
@@ -988,7 +1111,7 @@ From the base of the stairs where you received Dahlia's photo, look slightly to 
 
 From the previous collectible, turn to your left to immediately spot a blue poster hanging from a bulletin board. Walk up to it.
 
-<img src="https://i.imgur.com/yzge2nV.png" width="250">
+<img src="https://github.com/user-attachments/assets/0dd5ce22-1b40-46c9-8377-a1d83d85a0c0" width="480">
 
 ***
 
@@ -996,7 +1119,7 @@ From the previous collectible, turn to your left to immediately spot a blue post
 
 From the blue poster, turn around and head to the opposite end of the hall. Here is a set of double doors leading to the gym grounds, with a keypad on the right. Input the code to unlock them and head outside. Follow the path straight and approach the heart shaped balloon on your right. If you can't figure out the code to the door, I'll have it listed below the image.
 
-<img src="https://i.imgur.com/UsIJxdf.png" width="250">
+<img src="https://github.com/user-attachments/assets/0779971f-1e79-4253-9a82-921ec1969ce4" width="480">
 
 <details>
   <summary>Puzzle Solution</summary>
@@ -1009,7 +1132,7 @@ From the blue poster, turn around and head to the opposite end of the hall. Here
 
 After solving the Principle's Computer puzzle, you'll need to flee through the Highschool Otherworld until you come to a door blocked by multiple frozen bodies. Approach them for the message.
 
-<img src="https://i.imgur.com/IW1Xn1j.png" width="250">
+<img src="https://github.com/user-attachments/assets/c780b187-dc70-4355-8107-69a23f10aa3b" width="480">
 
 ***
 
@@ -1064,7 +1187,7 @@ Story related. You'll receive this as you're running through the Hospital Otherw
 
 Just like the rest of the Otherworld puzzles, you'll enter a room that blocks off your progress. Approach the little girl laying on the hospital bed to receive this.
 
-<img src="https://i.imgur.com/1IAuDJq.png" width="250">
+<img src="https://github.com/user-attachments/assets/2623596e-d3e6-43a9-a864-3565c04f5b13" width="480">
 
 ***
 
@@ -1083,7 +1206,7 @@ Dial 555-8814.
 
 After walking Lisa to her apartment, she'll ask you to grab some pills out of her bathroom. Head inside and locate the music box. Wind it up, then grab the ring from inside.
 
-<img src="https://i.imgur.com/1jbPlR3.png" width="250">
+<img src="https://github.com/user-attachments/assets/89ff8e57-a93f-41e3-b894-5e68f74cb1fb" width="480">
 
 ***
 
@@ -1097,7 +1220,7 @@ After leaving Lisa's apartment and exiting the building back into the outside wo
 
 From the previous collectible, keep going straight and you'll spot a green sign pointing you towards the mall entrance. Take the double doors back outside and go across the pathway until you're facing the front doors of the mall. From here, turn right and enter the door straight ahead of you. Go down the staircase and into a receiving bay, then climb the staircase on the opposite side of the room. The door at the end of this path will lead into an office. As soon as you enter, look to your right and open the Xerox machine. The chew toy is on top.
 
-<img src="https://i.imgur.com/0zzsRMv.png" width="250">
+<img src="https://github.com/user-attachments/assets/c6d9cc8b-e5e0-427f-b8ea-e44cd27b127c" width="480">
 
 ***
 
@@ -1105,7 +1228,7 @@ From the previous collectible, keep going straight and you'll spot a green sign 
 
 Another Otherworld escape, another message for a puzzle. As soon as you escape the Town Otherworld and reach the entrance to the mall, approach the frozen people.
 
-<img src="https://i.imgur.com/8gW6x9b.png" width="250">
+<img src="https://github.com/user-attachments/assets/e62af137-2d23-42d9-976a-5ae945ef2a15" width="480">
 
 ***
 
@@ -1117,7 +1240,7 @@ Automatically received for completing the Gumball Shakeup puzzle.
 
 `#50) The Experience (Echo Message)`
 
-After solving the Gumball puzzle, enter the mal and you'll automatically receive this.
+After solving the Gumball puzzle, enter the mall and you'll automatically receive this.
 
 ***
 
@@ -1125,7 +1248,7 @@ After solving the Gumball puzzle, enter the mal and you'll automatically receive
 
 As soon as you enter the mall, cut directly across the room and you should spot a shop called "Pageturners". Approach the garbage can to its right.
 
-<img src="https://i.imgur.com/xqqAZL9.png" width="250">
+<img src="https://github.com/user-attachments/assets/00ab4c29-c75a-419b-a16c-d234b5b905c4" width="480">
 
 ***
 
@@ -1133,7 +1256,7 @@ As soon as you enter the mall, cut directly across the room and you should spot 
 
 From the previous collectible, turn left and run as far as you can. You should spot a shop with a yellow sign labelled "The Family Pet". Head inside and check the far left shelf for a cage you can unlock. Once you do, grab the film reel to the right of the dead hamster.
 
-<img src="https://i.imgur.com/XlxN22F.png" width="250">
+<img src="https://github.com/user-attachments/assets/524410da-6f5a-4f06-a3b2-ca56b8568081" width="480">
 
 ***
 
@@ -1141,7 +1264,7 @@ From the previous collectible, turn left and run as far as you can. You should s
 
 In the same room as the last Memento. Go across to the other side of the room to spot some fish tanks. Facing them, look left at the dog kennels and approach the right-most cage.
 
-<img src="https://i.imgur.com/erHzh44.png" width="250">
+<img src="https://github.com/user-attachments/assets/6e63c098-1678-4406-8f75-93765ed0a914" width="480">
 
 ***
 
@@ -1155,11 +1278,12 @@ From the previous collectible, hop over the pet shop counter and go through the 
 
 Continue through the hallway and enter the door at the very end. Turn immediately to your right and you'll spot a safe. The collectible is inside. The solution is below, if you can't figure it out.
 
-<img src="https://i.imgur.com/bFVsFfN.png" width="250">
+<img src="https://github.com/user-attachments/assets/280e50b1-734d-41dd-beda-f46d6b29d310" width="480">
 
 <details>
   <summary>Toy Store Safe</summary>
-<img src="https://i.imgur.com/FbTNOZx.png" width="250">
+<img src="https://github.com/user-attachments/assets/f7fdb69c-cbd8-41d0-93c8-1abee0c9b088" width="480">
+
 </details>
 
 ***
@@ -1168,7 +1292,7 @@ Continue through the hallway and enter the door at the very end. Turn immediatel
 
 Exit the toy store and go up the escalators. Go through the exit door on your left and continue on until you arrive in the 2nd floor atrium with the large toucan. Facing the toucan, go right and approach the bouncy ball on the bench.
 
-<img src="https://i.imgur.com/XqcnVER.png" width="250">
+<img src="https://github.com/user-attachments/assets/2ef71fc0-c5f1-45cb-be88-31bd4cf466fd" width="480">
 
 ***
 
@@ -1176,7 +1300,7 @@ Exit the toy store and go up the escalators. Go through the exit door on your le
 
 Enter the nearby store labelled "Celebration Time Gift Shop" and approach the keypad at the back of the store.
 
-<img src="https://i.imgur.com/AnPIyuq.png" width="250">
+<img src="https://github.com/user-attachments/assets/c1393eee-725d-4fd2-9447-6283ef0278d2" width="480">
 
 ***
 
@@ -1353,6 +1477,11 @@ Call 555-2327.
 </details>
 
 <details>
+  <summary>Art Studio</summary>
+Call 555-8465.
+</details>
+
+<details>
   <summary>Gym Grounds Keypad</summary>
 1031
 </details>
@@ -1392,18 +1521,6 @@ Once you've answered all 3 questions, the password will be reset to `SUNDAY45`
 </details>
 
 <details>
-  <summary>Highschool Otherworld Route</summary>
-
-* Exit the door you came in from and look left to spot a red-glowing window. Take a photo of the frozen body inside.
-
-* From that window, go left and through the door. Head straight up the large cliff and into the gym, climb onto the stage and take the door to your right. At the bottom of the metal stairs are 2 different sets of doors. They both lead to the same area, but going through the right set is faster. As soon as you go through, go past the doors on your left to spot the next area you need to photograph.
-
-* Facing the previous photo spot, 180 and climb up the large cliff across the courtyard. Enter the next 2 doors straight ahead of you, then climb over the wall. Climb up the cliff and photograph the passenger side of the car.
-
-* To get back to the entrance, 180 from the car and drop off the ledge. Enter the door on your left, then hop over the low wall and go through the hole in the wall to your left. After going through the next door, turn left to spot the entrance doors.
-</details>
-
-<details>
   <summary>Bridge Controls</summary>
 * Push the red Bridge Control button and wait to see what light turns on.
 
@@ -1418,7 +1535,9 @@ Once you've answered all 3 questions, the password will be reset to `SUNDAY45`
 
 <details>
   <summary>Hospital Radio</summary>
-Dial 555-8814.
+
+* Tune the radio to 102.0
+* Dial 555-8814.
 </details>
 
 <details>
@@ -1430,10 +1549,101 @@ Dial 555-8814.
 
 <details>
   <summary>Toy Store Safe</summary>
-<img src="https://i.imgur.com/FbTNOZx.png" width="250">
+<img src="https://github.com/user-attachments/assets/f7fdb69c-cbd8-41d0-93c8-1abee0c9b088" width="480">
 </details>
 
 <details>
   <summary>Celebration Time Keypad</summary>
 2050
+</details>
+
+<details>
+  <summary>New Looks Keypad</summary>
+1789
+</details>
+
+# Otherworld Routes
+
+<details>
+  <summary>Shopping Center Otherworld</summary>
+
+* Climb over the wall and enter the house door on your right.
+* Go straight until you're back outside. Climb over the left wall.
+* Climb over the next wall and enter the door on your left. Run straight until you hit a dead end.
+* Turn left. Go through the next door and run straight.
+</details>
+
+<details>
+  <summary>Forest Otherworld</summary>
+
+* Follow the path straight, through a cabin, and back outside.
+* Follow the lights, climb the wall at the end and enter the door on the right.
+* Follow the path straight until you're back outside.
+* Follow the lights.
+* After the Toy Piano puzzle, continue to follow the lights until you enter a cabin.
+* Go straight until you're back outside.
+* Follow the lights/path.
+
+</details>
+
+<details>
+  <summary>High School Otherworld I</summary>
+
+* Exit the principal's office and enter the door on your right.
+* Follow the path straight until you hit a large room with 3 doors.
+* Enter the 2nd door on your right, then follow the path straight until you climb up a wall.
+* Drop off the next ledge and enter the door on your left.
+* Vault over the low wall and enter the hole in the wall on your left.
+* Go straight until you're back outside.
+* Enter the door to the left and across the field.
+
+</details>
+
+<details>
+  <summary>Highschool Otherworld II</summary>
+
+* Exit the door you came in from and look left to spot a red-glowing window. Take a photo of the frozen body inside.
+* From that window, go left and through the door. 
+* Go straight Head straight until you climb onto the auditorium stage. Go through the door on the right. 
+* At the bottom of the metal stairs go through the door on the right. 
+* Walk past the doors on your left to spot the next area you need to photograph.
+* Facing the previous photo spot, 180 and climb up cliff. Go straight until you see a glowing red car.
+Photograph it, then 180 and drop off the ledge. Go through the door on your left.
+* Hop over the low wall and go through the hole in the wall to your left. 
+* Go straight until your back outside.
+* Go to the door on your left and across the field.
+</details>
+
+<details>
+  <summary>Hospital Otherworld</summary>
+
+* Wheel yourself through the hospital halls until Harry falls down a staircase.
+* Run straight until you exit into a train yard. Immediately turn left ands continue running straight.
+* Once you exit into the 2nd train yard, run straight until you spot the 2nd train cabin you can crawl under on your left. Go under.
+* Hop up onto the ledge and go through the door straight ahead of you.
+* Follow the only path until you climb over the 2nd chain-link fence.
+* Pass the door on your left and instead enter the door at the top of the stairs.
+</details>
+
+<details>
+  <summary>Mall Otherworld</summary>
+
+* Exit Lisa's apartment and run straight. Enter the door across the gap on your left.
+* Run straight until you climb up a ledge. You should see a large "Toluca Mall" sign on your left.
+* Go through the bottom door.
+* Follow the path until you emerge into the atrium with a large toucan in the center.
+* Enter the door on your right.
+* Follow the path until you emerge on the rooftop with all the vents and radio tower.
+* Either climb up then drop off, or run around to the left side and enter the door. It will read "Garage Access North".
+* Follow the path until you're back outside. Enter the door on your right under a large awning.
+</details>
+
+<details>
+  <summary>Labyrinth</summary>
+
+* From the staticky TV room, go straight (the TV will be on your left as you pass by).
+* Go down the stairs and into the mirror.
+* Go through the first door, then take the left path. Go through the door
+* Take the door straight ahead of you.
+* After the 2nd drop, choose every path that has ice surrounding the door.
 </details>
