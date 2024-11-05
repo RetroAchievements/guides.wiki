@@ -1,0 +1,880 @@
+<p align="center">
+<img src="https://github.com/user-attachments/assets/bb99f2dd-cb5e-4cb3-b61e-8d952fb1662b" width="720">
+</p>
+
+# Overview
+
+|   |   |
+|:--|:--|
+|Set Difficulty|TBD.|
+|Approximate time to master|TBD.|
+|Minimum numbers of playthroughs needed|3 minimum.|
+|Number of missable achievements|8.|
+|Does difficulty affect achievements?|Yes/No/Not applicable|
+|Hardest achievement of the set|Achievement name here|
+
+# Roadmap
+
+[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
+
+Here you can give a detailed explanation about every step, such as what the achievements are about, if there are any missables in this step, general tips to make sure every achievement is gotten in one run etc.
+
+To make this header link to the section with these achievements, go to where the step is and hover over the header. A link icon should be visible on the left of the header, which you can right-click + copy and then paste where #step-1-dummy-step--total-points-999 currently is. Remove everything of the link before "step".
+
+You can create as many steps as you desire. Recommended is to have one step dedicated to unmissable story achievements, while the others cover game-specific steps (like no-damage bosses, item collection etc.)
+
+If the step has missables, be sure to make a bulletpoint list like below to inform the reader right away.
+
+* [Missable achievement 1](Link to achievement)
+* [Missable achievement 2](Link to achievement)
+* [Missable achievement 3](Link to achievement)
+
+***
+
+[**Step 2: Dummy Step 2**](#step-2-dummy-step-2--total-points-999)
+
+Dummy step. Remove if unnecessary.
+
+***
+
+[**Step 3: Dummy Step 3**](#step-3-dummy-step-3--total-points-999)
+
+Dummy step. Remove if unnecessary.
+
+# Achievement Guide
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339481.png">
+
+<big><pre>
+[Let me burn (5)](https://retroachievements.org/achievement/306764)
+_Rescue Alessa from fire in less than 80 seconds._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339482.png">
+
+<big><pre>
+[The girl from the fire... (3)](https://retroachievements.org/achievement/306765)
+_Enter in the Otherworld for the first time._
+</pre></big>
+
+`STORY RELATED`
+
+This will unlock after interacting with the mirror in Alchemilla Hospital, room 205.
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339483.png">
+
+<big><pre>
+[The beauties (5)](https://retroachievements.org/achievement/306766)
+_Open the Medical Icebox in Alchemilla Hospital._
+</pre></big>
+
+`STORY RELATED`
+
+Unlocks after opening the icebox in the room 204 otherworld.
+
+<details>
+  <summary>Hospital Icebox</summary>
+312319
+</details>
+
+***
+ 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339484.png">
+
+<big><pre>
+[Open your eyes (5)](https://retroachievements.org/achievement/306767)
+_Solve the plastic anatomy doll puzzle._
+</pre></big>
+
+`STORY RELATED`
+
+Unlocks after solving the anatomy puzzle in the 1F Exam Room.
+
+<details>
+  <summary>Hospital Anatomy Puzzle</summary>
+Intestines, Stomach, Liver, Heart, Lungs
+</details>
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339485.png">
+
+<big><pre>
+[Straight-Jacket (5)](https://retroachievements.org/achievement/306768)
+_Kill the first Straight-Jacket without taking damage and without equipping an unlockable weapon in Alchemilla Hospital._
+</pre></big>
+
+`MISSABLE` `COMBAT`
+
+Make a save before entering the 1F Doctor's Office in the Hospital otherworld! 
+##
+This is an incredibly easy no damage achievement, as you can simply melee stunlock the Straight-Jacket to death. As soon as the fight starts, prep yourself to melee and attempt to start swinging. If it grabs on to you, don't mash! Just wait for the prompts to show up. If you hit both successfully the grab won't count as damage. Once it falls over, make sure to stomp it for a quick execution!
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339486.png">
+
+<big><pre>
+[Flauros I (10)](https://retroachievements.org/achievement/306769)
+_Take the Future Piece in Alchemilla Hospital._
+</pre></big>
+
+`STORY RELATED`
+
+This will be on the floor after defeating the Straight-Jacket boss.
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339487.png">
+
+<big><pre>
+[What the hell is that!? (5)](https://retroachievements.org/achievement/306770)
+_Find a mysterious enemy._
+</pre></big>
+
+`STORY RELATED`
+
+This will unlock after entering the door behind the counter in the butcher's.
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339488.png">
+
+<big><pre>
+[Target Pistol (5)](https://retroachievements.org/achievement/306771)
+_Take the Target Pistol._
+</pre></big>
+
+You can find this in Cedar Grove Sanitarium's West Solarium.
+
+<img src="https://github.com/user-attachments/assets/9999369c-03b2-41d7-b188-3b447a9390b3" width="480">
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339489.png">
+
+<big><pre>
+[Dahlia Gillespie (5)](https://retroachievements.org/achievement/306772)
+_Do not trust her, Travis. She does not know what she is doing..._
+</pre></big>
+
+`STORY RELATED`
+
+This will unlock after passing through the East Solarium at the sanitarium.
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339490.png">
+
+<big><pre>
+[Out of use (5)](https://retroachievements.org/achievement/306773)
+_Solve the Iron Lung Puzzle in Cedar Groove Sanitarium._
+</pre></big>
+
+`STORY RELATED`
+
+You can find this puzzle in the 2F TB Ward at Cedar Grove Sanitarium. Simply solve it for the achievement.
+
+<details>
+  <summary>Iron Lung Puzzle</summary>
+Push the buttons in this order: 1, 1, 3, 3, 5, 5.
+</details>
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339491.png">
+
+<big><pre>
+[Interview Archives key (5)](https://retroachievements.org/achievement/306774)
+_Take the Interview Archives key._
+</pre></big>
+
+`STORY RELATED`
+
+This will unlock after you grab the key from the Eastern Pipe Room in the Otherworld.
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339492.png">
+
+<big><pre>
+[Medications (5)](https://retroachievements.org/achievement/306775)
+_Solve the five miniature dolls puzzle in Cedar Groove Sanitarium._
+</pre></big>
+
+`STORY RELATED`
+
+You will unlock this after solving the puzzle in the 1F otherworld Infirmary at the Sanitarium.
+
+<details>
+  <summary>Miniature Dolls Puzzle</summary>
+Green, blue, blue, red, yellow.
+</details>
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339493.png">
+
+<big><pre>
+[Shotgun (5)](https://retroachievements.org/achievement/306776)
+_Take the Shotgun in Cedar Groove Sanitarium._
+</pre></big>
+
+`STORY RELATED`
+
+You have to grab this off the wall in the Patient Belongings otherworld to progress.
+
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339494.png">
+
+<big><pre>
+[Momma (10)](https://retroachievements.org/achievement/306777)
+_Kill Momma without taking damage and without equipping an unlockable weapon in Cedar Grove Sanitarium._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339495.png">
+
+<big><pre>
+[Flauros II (10)](https://retroachievements.org/achievement/306778)
+_Take the Past Piece in Sanitarium._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339496.png">
+
+<big><pre>
+[Lisa Garland (5)](https://retroachievements.org/achievement/306779)
+_Let's get the hell out of this crazy town... We could be so good together..._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339497.png">
+
+<big><pre>
+[Service Pistol (5)](https://retroachievements.org/achievement/306780)
+_Take the Service Pistol._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339498.png">
+
+<big><pre>
+[Sun Totem (5)](https://retroachievements.org/achievement/306781)
+_Unlock the door with two square holes without accessing the Balcony Corridor in Artaud Theater. (Starting on the first Ariel)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/345357.png">
+
+<big><pre>
+[Alien Technology (5)](https://retroachievements.org/achievement/306782)
+_Kill 50 enemies using the Tesla Rifle without returning to the main menu._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339500.png">
+
+<big><pre>
+[Theatre of Cruelty (5)](https://retroachievements.org/achievement/306783)
+_Solve the theater spotlight puzzle._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339501.png">
+
+<big><pre>
+[Caliban (10)](https://retroachievements.org/achievement/306784)
+_Kill Caliban without taking damage and without equipping an unlockable weapon in Artaud Theater._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339502.png">
+
+<big><pre>
+[Flauros III (10)](https://retroachievements.org/achievement/306785)
+_Take the Falsehood Piece in Artaud Theatre._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339503.png">
+
+<big><pre>
+[Hunting Rifle (5)](https://retroachievements.org/achievement/306786)
+_Take the Hunting Rifle._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339504.png">
+
+<big><pre>
+[Assault Rifle (5)](https://retroachievements.org/achievement/306787)
+_Take the Assault Rifle._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339505.png">
+
+<big><pre>
+[Redeemer (5)](https://retroachievements.org/achievement/306788)
+_Take the Redeemer._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339506.png">
+
+<big><pre>
+[A stalker!? (5)](https://retroachievements.org/achievement/306789)
+_Look through a specific peephole in Riverside Motel._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339507.png">
+
+<big><pre>
+[Dr. Michael Kaufmann (5)](https://retroachievements.org/achievement/306790)
+_You have a habit of popping up where you're not wanted, Mr. Grady. Isn't it time you left town?_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339508.png">
+
+<big><pre>
+[The Laundry (5)](https://retroachievements.org/achievement/306791)
+_Solve the Washing Machine Puzzle in Riverside Motel._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339509.png">
+
+<big><pre>
+[Richard and Helen (5)](https://retroachievements.org/achievement/306792)
+_Take the Wedding Ring._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339510.png">
+
+<big><pre>
+[Room 500 (5)](https://retroachievements.org/achievement/306793)
+_Solve the Rotary Calendar Puzzle and unlock the key._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339511.png">
+
+<big><pre>
+[Sad Daddy (10)](https://retroachievements.org/achievement/306794)
+_Kill Sad Daddy without taking damage and without equipping an unlockable weapon in Riverside Motel._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339512.png">
+
+<big><pre>
+[Flauros IV (10)](https://retroachievements.org/achievement/306795)
+_Take the Truth Piece in Riverside Motel._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339513.png">
+
+<big><pre>
+[Flauros V (10)](https://retroachievements.org/achievement/306796)
+_Take the Present Piece in Alchemilla Hospital and solve the puzzle._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339514.png">
+
+<big><pre>
+[Alessa Gillespie (3)](https://retroachievements.org/achievement/306797)
+_What have you done? You broke the spell! Now she is free._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339515.png">
+
+<big><pre>
+[Alessa's Dream (25)](https://retroachievements.org/achievement/306798)
+_Kill Alessa's Dream without taking damage and without equipping an unlockable weapon in Otherworld._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339516.png">
+
+<big><pre>
+[We'll call her Cheryl (50)](https://retroachievements.org/achievement/306799)
+_Get the Good Ending._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339517.png">
+
+<big><pre>
+[Serial Killer (25)](https://retroachievements.org/achievement/306800)
+_Get the Bad Ending._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339518.png">
+
+<big><pre>
+[The Crescent Moon (5)](https://retroachievements.org/achievement/306801)
+_Take the Room 502 key._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339519.png">
+
+<big><pre>
+[Ruff Ruff (25)](https://retroachievements.org/achievement/306802)
+_Get the UFO Ending._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339520.png">
+
+<big><pre>
+[The Butcher (10)](https://retroachievements.org/achievement/306803)
+_Kill the Butcher without taking damage and without equipping an unlockable weapon in Riverside Motel._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339521.png">
+
+<big><pre>
+[Nurse (5)](https://retroachievements.org/achievement/306804)
+_Kill 25 enemies. (No NG+)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339522.png">
+
+<big><pre>
+[Carrion (5)](https://retroachievements.org/achievement/306805)
+_Kill 50 enemies. (No NG+)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339523.png">
+
+<big><pre>
+[Remnant (10)](https://retroachievements.org/achievement/306806)
+_Kill 100 enemies. (No NG+)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339524.png">
+
+<big><pre>
+[Ariel (25)](https://retroachievements.org/achievement/306807)
+_Kill 175 enemies. (No NG+)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339525.png">
+
+<big><pre>
+[Twoback (25)](https://retroachievements.org/achievement/306808)
+_Kill 250 enemies. (No NG+)_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339526.png">
+
+<big><pre>
+[Health Drink (5)](https://retroachievements.org/achievement/306809)
+_Take 50 items._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339527.png">
+
+<big><pre>
+[Energy Drink (5)](https://retroachievements.org/achievement/306810)
+_Take 100 items._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339528.png">
+
+<big><pre>
+[First Aid Kit (10)](https://retroachievements.org/achievement/306811)
+_Take 175 items._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339529.png">
+
+<big><pre>
+[Ampoule (25)](https://retroachievements.org/achievement/306812)
+_Take 300 items._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339530.png">
+
+<big><pre>
+[Parking Ticket (5)](https://retroachievements.org/achievement/306813)
+_Take 10 notes._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339531.png">
+
+<big><pre>
+[Child's Drawing (10)](https://retroachievements.org/achievement/306814)
+_Take 25 notes._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339532.png">
+
+<big><pre>
+[Yellowed Page (25)](https://retroachievements.org/achievement/306815)
+_Take all 50 notes._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339533.png">
+
+<big><pre>
+[Codebreaker (5)](https://retroachievements.org/achievement/306816)
+_Do the Konami code anytime during a subsequent playthrough._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339534.png">
+
+<big><pre>
+[Stalker (10)](https://retroachievements.org/achievement/306817)
+_Finish the game using the flashlight for less than 3 hours._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339535.png">
+
+<big><pre>
+[Fireman (10)](https://retroachievements.org/achievement/306818)
+_Finish the game rescuing Alessa from fire in less than 80 seconds._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339536.png">
+
+<big><pre>
+[Explorer (10)](https://retroachievements.org/achievement/306819)
+_Finish the game travelling a distance greater than 22.5 km._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339537.png">
+
+<big><pre>
+[Collector (10)](https://retroachievements.org/achievement/306820)
+_Finish the game collecting more than 300 items._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339538.png">
+
+<big><pre>
+[Sprinter (25)](https://retroachievements.org/achievement/306821)
+_Finish the game in less than 2 hours._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339539.png">
+
+<big><pre>
+[Sharpshooter (10)](https://retroachievements.org/achievement/306822)
+_Finish the game killing at least 75% of enemies with firearms._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339540.png">
+
+<big><pre>
+[Weaponsmith (10)](https://retroachievements.org/achievement/306823)
+_Finish the game killing at least 75% of enemies with melee weapons._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339541.png">
+
+<big><pre>
+[Brawler (25)](https://retroachievements.org/achievement/306824)
+_Finish the game killing at least 75% of enemies with fists._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339542.png">
+
+<big><pre>
+[Cartographer (10)](https://retroachievements.org/achievement/306825)
+_Finish the game looking at map less than 25 times._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339543.png">
+
+<big><pre>
+[Daredevil (25)](https://retroachievements.org/achievement/306826)
+_Finish the game without saving._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339696.png">
+
+<big><pre>
+[The Lonely Moon (5)](https://retroachievements.org/achievement/306973)
+_Kill 25 enemies using the Moon Gauntlets without returning to the main menu._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339697.png">
+
+<big><pre>
+[911 Emergency (5)](https://retroachievements.org/achievement/306974)
+_Kill 25 enemies using the Fire Axe without returning to the main menu._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339698.png">
+
+<big><pre>
+[Killing Spree (5)](https://retroachievements.org/achievement/306975)
+_Kill 25 enemies using the Great Cleaver without returning to the main menu._
+</pre></big>
+
+# Collectible Guide
+
+##
+
+<details>
+  <summary>Alchemilla Hospital</summary>
+
+`#1) Public Notice - 1F Lobby`
+
+<img src="https://github.com/user-attachments/assets/8ceb6aba-030e-44a8-8124-889dffc2068c" width="480"> <img src="https://github.com/user-attachments/assets/0ad7aaa1-8836-407c-b9ce-ca8808524658" width="480">
+
+***
+
+`#2) Doctor's Diagnosis - Room 205 Otherworld`
+
+<img src="https://github.com/user-attachments/assets/f2096219-740e-45e7-836b-108a89fc1f5c" width="480"> <img src="https://github.com/user-attachments/assets/4d1b71e7-f2ee-4058-b37a-65f8bd49e687" width="480">
+
+***
+
+`#3) Hurried Note - Room 202 Otherworld`
+
+<img src="https://github.com/user-attachments/assets/7fec73c0-1982-4465-9e52-5c9adeee4f72" width="480"> <img src="https://github.com/user-attachments/assets/94b64b63-8cf0-4944-a131-bf1c2f6b2c3b" width="480">
+
+***
+
+`#4) Bloody Note - Room 204 Otherworld`
+
+<img src="https://github.com/user-attachments/assets/01ec400d-6c81-4788-840c-1f2c8a9cfcbe" width="480"> <img src="https://github.com/user-attachments/assets/536ca58e-0525-4f06-9315-c28aa176458d" width="480">
+
+***
+
+`#5) Student's Mnemonic - 1F Women's Bathroom Otherworld`
+
+<img src="https://github.com/user-attachments/assets/b5e14546-612f-499e-b095-c0e7a3c665ec" width="480"> <img src="https://github.com/user-attachments/assets/526906b3-934b-4f14-b76f-f8f571e40202" width="480">
+
+***
+
+`#6) Staff Notice - 1F Staff Lounge`
+
+<img src="https://github.com/user-attachments/assets/aa742108-632e-459d-a446-20ee7415c0a2" width="480"> <img src="https://github.com/user-attachments/assets/32750b3d-fd3b-4e38-aa31-729044d8073f" width="480">
+
+***
+
+`#7) Staff Memo - 1F Exam Room`
+
+<img src="https://github.com/user-attachments/assets/9fa3e1e2-8c02-41e3-a462-d2a092c29fd9" width="480"> <img src="https://github.com/user-attachments/assets/f90860a7-289e-451d-b602-0c578f6384d6" width="480">
+</details>
+
+<details>
+  <summary>Streets (Post-Hospital)</summary>
+
+`#8) Parking Ticket - Toluca Ave.`
+
+<img src="https://github.com/user-attachments/assets/6644da33-bbea-4a40-9743-8fd4d9f3ddda" width="480"> <img src="https://github.com/user-attachments/assets/b3c5c1af-6e45-48d4-92cb-6946700f3230" width="480">
+</details>
+
+<details>
+  <summary>Cedar Grove Sanitarium</summary>
+
+`#9) 'Magpie' Note - Dr's Office`
+
+<img src="https://github.com/user-attachments/assets/b08a0ffd-1d1c-4277-97e8-275713f63da5" width="480"> <img src="https://github.com/user-attachments/assets/e944d325-7877-4459-b075-bf4545823e3c" width="480">
+
+***
+
+`#10) Status Report, 3/12/1960 - East Solarium`
+
+<img src="https://github.com/user-attachments/assets/39cb6697-9fdc-4403-ac6e-fcecc6f16ae1" width="480"> <img src="https://github.com/user-attachments/assets/fa1b557b-4485-4e83-ab1f-c6835cc94014" width="480">
+
+***
+
+`#11) Iron Lung Warning - 2F TB Ward`
+
+<img src="https://github.com/user-attachments/assets/e05b0cef-8af3-4dd7-b6eb-fee700c1c872" width="480"> <img src="https://github.com/user-attachments/assets/f70b31ea-64b6-4792-a568-d699f380a29b" width="480">
+
+***
+
+`#12) Duty Log, Female Seclusion - Female Dorm 5`
+
+<img src="https://github.com/user-attachments/assets/3e2c4b81-0e42-4d86-afc8-f2297edffa94" width="480"> <img src="https://github.com/user-attachments/assets/0c9c08cd-5e40-4cea-a8e5-d299a4f4cb14" width="480">
+
+***
+
+`#13) Status Report, 2/7/1961 - Patient Belongings`
+
+<img src="https://github.com/user-attachments/assets/3398ffcd-a370-4e77-91d1-d6577fbccf79" width="480"> <img src="https://github.com/user-attachments/assets/05d1f2ad-1411-4eb5-97fd-8423d99b7991" width="480">
+
+***
+
+`#14) Police Report - East Laundry Room Otherworld`
+
+<img src="https://github.com/user-attachments/assets/fc5b9253-70c4-4c21-84ea-e763b1a3be27" width="480"> <img src="https://github.com/user-attachments/assets/ef362d3c-394b-4f69-85b4-6cdf8f8ab20c" width="480">
+
+***
+
+`#15) Clipboard - Male Seclusion Otherworld`
+
+<img src="https://github.com/user-attachments/assets/ea17ff15-4994-4406-87fb-f4f240d4c64b" width="480"> <img src="https://github.com/user-attachments/assets/35f415e5-23ca-41a8-81a3-2fc23543ad37" width="480">
+
+***
+
+</details>
+
+# Puzzle Solutions
+
+<details>
+  <summary>Hospital Icebox</summary>
+312319
+</details>
+
+<details>
+  <summary>Hospital Anatomy Puzzle</summary>
+Intestines, Stomach, Liver, Heart, Lungs
+</details>
+
+<details>
+  <summary>Iron Lung Puzzle</summary>
+Push the buttons in this order: 1, 1, 3, 3, 5, 5.
+</details>
+
+<details>
+  <summary>Miniature Dolls Puzzle</summary>
+Green, blue, blue, red, yellow.
+</details>
+
+# Item Locations
+
+<details>
+  <summary>Streets (Pre-Hospital)</summary>
+
+* Health Drink - In an alley across the street from the Alchemilla Hospital entrance.
+</details>
+
+<details>
+  <summary>Alchemilla Hospital</summary>
+
+* Hammer - 2F hallway outside of room 206.
+* Plastic Lungs - Room 205 otherworld.
+* Scalpel - Room 205 otherworld.
+* Health Drink - Room 205 otherworld.
+* Golden Egg - Room 202 otherworld.
+* Portable TV - 2F hallway, outside of room 204 otherworld.
+* Hammer - 2F western staircase otherworld.
+* Health Drink - 2F western staircase otherworld.
+* Alcohol Bottle - 1F hallway, outside of the Exam Room otherworld.
+* Plastic Liver - 1F women's bathroom otherworld.
+* Energy Drink - 1F women's bathroom.
+* Staff Lounge Key - 1F women's bathroom.
+* Toaster - Staff Lounge.
+* Exam Room Key - Staff Lounge.
+* Energy Drink - Staff Lounge.
+* Typewriter - Exam Room.
+* Plastic Intestine - Exam Room.
+* Plastic Stomach - Exam Room.
+* Alcohol Bottle - Exam Room.
+* Plastic Heart - Room 204 otherworld (lockbox).
+* Glass Eyes - Exam Room (anatomy dummy).
+* Portable TV - 1F Lobby otherworld.
+* Health Drink x2 - 1F Lobby otherworld.
+* Scalpel - 1F Exam Room otherworld.
+</details>
+
+<details>
+  <summary>Streets (Post-Hospital)</summary>
+
+* Health Drink - Alchemilla Hospital courtyard.
+* Energy Drink - Canyon St. in the boxes next to a police car.
+* Health Drink - Canyon St. on the previously mentioned police car.
+* Health Drink - Midway Ave. at the end of the alley to the left of the lumberyard.
+* Jagged Wood - In the alley to the left of Town Hall.
+* Energy Drink - In front of the house at the right corner of Cielo and Borden.
+* Jagged Wood - In front of a tree on the left corner of Cielo and Borden.
+* Meat Hook - In front of the building between the 'E' and 'L' in Cielo (map view).
+* Health Drink - On the counter, inside the butcher.
+* Meat Hook - Dug into a carcass across from the counter in the butcher.
+* First Aid Kit - Hanging on the wall after the cutscene in the butcher's.
+* Energy Drink - In a crate next to the First Aid.
+* Meat Cleaver - Dug into a carcass across from the First Aid.
+* Target Pistol Ammo + Energy Drink - In the alley above the 'C' in Toluca (map view).
+* Crate - On the right corner of Toluca and Borden.
+* Jagged Wood - Near the building on Toluca Ave that's directly below the word "ASH" on the map.
+* Wrench + Health Drink - Acadia Rd, across from the Sanitarium entrance.
+* Alcohol Bottle - On the left side of the sanitarium entrance.
+</details>
+
+<details>
+  <summary>Cedar Grove Sanitarium</summary>
+
+* Baton - Lobby. Couch near the door to the East Solarium.
+* Target Pistol - West Solarium.
+* Filing Cabinet - West Solarium.
+* Health Drink - West Solarium.
+* Health Drink - East Solarium.
+* Tire Iron, Screwdriver, Target Pistol Ammo x2, Health Drink - 1F East Storage.
+* Wrench, Target Pistol Ammo - Basement south-eastern staircase.
+* Alcohol Bottle x2, First Aid Kit x2, Shotgun Shells - 2F East Storage.
+* Wrench, Health Drink - 2F East hall, across from storage door.
+* Energy Drink - 2F TB Ward.
+* Basement Key - 2F TB Ward.
+* Razor, Health Drink - Basement north-eastern staircase.
+* Target Pistol Ammo - Female Treatment otherworld.
+* Alcohol Bottle - 2F East hall, outside of the Female Treatment otherworld.
+* Target Pistol Ammo - 2F north-eastern staircase.
+* Meat Hook, Shotgun Ammo, Target Pistol Ammo x2 - Basement north-east section otherworld.
+* Target Pistol Ammo, Ampoule - Female dorm 3 otherworld.
+* Kitchen Knife - 2F Women's bathroom otherworld.
+* Target Pistol Ammo, Table Lamp, Patient Belongings Key - Female dorm 5.
+* Target Pistol Ammo - Basement south-eastern storage.
+* Jagged Wood - Basement, outside Boiler Room.
+* Target Pistol Ammo, Health Drink - Basement outside door to south-western section.
+* Shotgun Ammo x2, Typewriter - Patient Belongings.
+* Shotgun Ammo, Shotgun - Patient Belongings otherworld.
+* Poker, Shotgun Ammo, First Aid Kit - Dayroom otherworld.
+* Filing Cabinet, Shotgun Ammo, Health Drink - East Solarium otherworld.
+* Shotgun Ammo - East Laundry otherworld.
+* Target Pistol Ammo - Basement south-eastern staircase otherworld.
+* Ampoule, Hammer - Basement south-east storage otherworld.
+* Ampoule - Basement path connecting eastern sections.
+* Interview Archives Key - Basement eastern pipe room otherworld.
+* Portable TV, Shotgun Ammo - 2F Archives.
+* Baton - Male Seclusion otherworld.
+* Razer - Male Seclusion 01 otherworld.
+* Scalpel - Infirmary otherworld.
+* Dr. Harris's Key - Infirmary otherworld.
+</details>
