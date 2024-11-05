@@ -42,7 +42,7 @@ _Obtain "A Winter Beacon"_
 
 `MISSABLE` `COLLECTIBLE`
 
-This collectible has 2 spawns, depending on which building is accessible to you at the start of the game. If you enter the 52 Diner, after the cutscene with Cybil, go behind the counter and open the cabinet under the yellow sign that reads "HOT FOOD" (left picture). If you enter the Good Ol' Days Tavern, open the dart board near the front door (right picture).
+This collectible has 2 spawns, depending on which building is accessible to you at the start of the game. If you enter the 52 Diner, after the cutscene with Cybil, go behind the counter and open the cabinet under the yellow sign that reads "HOT FOOD" (1st picture). If you enter the Good Ol' Days Tavern, open the dart board near the front door (2nd picture).
 
 <img src="https://i.imgur.com/yy9bcdc.png" width="480"> <img src="https://github.com/user-attachments/assets/19231381-3153-405d-90e3-cb436ddb5751" width="480">
 
@@ -687,7 +687,7 @@ As soon as you can use your phone, dial 555-3825. Soon after you'll receive a me
 
 ##
 
-1. After passing back through the playground, go through the next door and look for the UFO under a street light. If you went through Clear Vision, it'll be just after climbing over the chain-link fence (left photo). If you went through Theresa's, it'll be to the left of the ladder you climb (right photo).
+1. After passing back through the playground, go through the next door and look for the UFO under a street light. If you went through Clear Vision, it'll be just after climbing over the chain-link fence (1st photo). If you went through Theresa's, it'll be to the left of the ladder you climb (2nd photo).
 
 <img src="https://i.imgur.com/FIZCoyt.png" width="480"> <img src="https://github.com/user-attachments/assets/8cfdf11f-8236-4267-9db7-614389e8fb24" width="480">
 
@@ -897,7 +897,7 @@ After receiving your first call near the start of the game, you'll be able to wh
 
 `#1) A Winter Beacon (Memento)`
 
-This collectible has 2 spawns, depending on which building is accessible to you at the start of the game. If you enter the 52 Diner, after the cutscene with Cybil, go behind the counter and open the cabinet under the yellow sign that reads "HOT FOOD" (left picture). If you enter the Good Ol' Days Tavern, open the dart board near the front door (right picture).
+This collectible has 2 spawns, depending on which building is accessible to you at the start of the game. If you enter the 52 Diner, after the cutscene with Cybil, go behind the counter and open the cabinet under the yellow sign that reads "HOT FOOD" (1st picture). If you enter the Good Ol' Days Tavern, open the dart board near the front door (2nd picture).
 
 <img src="https://i.imgur.com/yy9bcdc.png" width="480"> <img src="https://github.com/user-attachments/assets/19231381-3153-405d-90e3-cb436ddb5751" width="480">
 
