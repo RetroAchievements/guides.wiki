@@ -1,6 +1,6 @@
 # 1) Introduction
 <details>
-  <summary>Introduction</summary>
+  <summary>Introduction</summary><br>
 
 Pokemon Sword and Shield Ultimate Plus is a revolutionary GBA demake for the respective Gen VIII Switch title/s. The hack was originally developed by **PCL.g** and **Jeanstars**; then later translated and updated by **Phantonomy**; keeping it as close to the original source material as possible.
 
@@ -20,19 +20,19 @@ Thanks, RyCuLe.
 
 # 2) Key
 <details>
-  <summary>Key</summary>
+  <summary>Key</summary><br>
 
-Exeggcute / Meowth (G) / Diglett (A)\
-(Galar and Alola Variants)
+* Exeggcute / Meowth (G) / Diglett (A) / Typhlosion (H)
+   > (Galar, Alola and Hisui Variants)
 
-Piplup {Trade} / Bidoof {Old Rod} / Pichu {Egg}\
-{Register Method}
+* Piplup {Trade} / Bidoof {Old Rod} / Pichu {Egg}
+   > {Register Method}
 
-Metapod [7] / Shiftry [Leaf] / Sylveon [Move: Charm]\
-[Evolution Requirement]
+* Metapod [7] / Shiftry [Leaf] / Sylveon [Move: FairyType]
+   > [Evolution Requirement]
 
-Combee -> Vespiquen [21 & Female] <>\
-< Can be acquired elsewhere in this section >
+* Combee -> Vespiquen [21 & Female] <>
+   > < Can be acquired elsewhere in this section >
 </details>
 
 ***
@@ -41,19 +41,19 @@ Combee -> Vespiquen [21 & Female] <>\
 <details>
   <summary>Tips</summary> 
 
-* Prior to the first badge, as with most POCs (if not all), is the most harrowing part of this hack. To make life a little easier, EXP Share is automatically enabled and furthermore, you can find a Lucky Egg relatively early within Wild Area 1 SE (refer to the included maps if the location naming conventions are a little on the confusing side).
+1. Prior to the first badge, as with most POCs (if not all), is the most harrowing part of this hack. To make life a little easier, EXP Share is automatically enabled and furthermore, you can find a Lucky Egg relatively early within Wild Area 1 SE (refer to the included maps if the location naming conventions are a little on the confusing side).
 
-* Pokemon found within the Wild Area scale to the lowest level Pokemon on your team. This can, to some degree, make the grind a little less tedious. There is also a Nurse, along with a Vendor, who can be found within Wild Area 1 SW.
+2. Pokemon found within the Wild Area scale to the lowest level Pokemon on your team. This can, to some degree, make the grind a little less tedious. There is also a Nurse, along with a Vendor, who can be found within Wild Area 1 SW.
 
-* Auto-run and Turbo Boost (for the Rotom Bike) are your best friends to ensure you minimise your time spent grinding through levels. You also receive the ability to Fly very early in this game; prior to the first badge. This will assist in getting around the map quickly.
+3. Auto-run and Turbo Boost (for the Rotom Bike) are your best friends to ensure you minimise your time spent grinding through levels. You also receive the ability to Fly very early in this game; prior to the first badge. This will assist in getting around the map quickly.
 
-* Pokemon may be more efficiently caught in other areas. This guide serves to list the Pokemon available in a near chronological fashion. Referring to the Dexnav is key to see how close you are to completing an area.
+4. Pokemon may be more efficiently caught in other areas. This guide serves to list the Pokemon available in a near chronological fashion. Referring to the Dexnav is key to see how close you are to completing an area.
 
-* The game features both day/night and a weather cycle. I'm not sure exactly which Pokemon appear at specific times, but I'm going to assume it stays fairly accurate to the original game. Feel free to use the RTC if you're struggling to find a specific 'mon at a certain time.
+5. The game features both day/night and a weather cycle. I'm not sure exactly which Pokemon appear at specific times, but I'm going to assume it stays fairly accurate to the original game. Feel free to use the RTC if you're struggling to find a specific 'mon at a certain time.
 
-* Raid Den strategies are key to efficiently completing this POC. Ensure you save before activating one as a certain Pokemon are only found within.
+6. Raid Den strategies are key to efficiently completing this POC. Ensure you save before activating one as a certain Pokemon are only found within.
 
-* In the early game, Zigzagoon/Linoone with Pickup are your best friends (Thievul can also be useful). The first two sections require some evolution stones which aren't available to buy until after you obtain your second badge. Keep a Zigzagoon/Linoone on your team (or multiple) to ensure you collect enough stones, Rare Candies and Nuggets whilst grinding out levels. Thievul learns Thief just after evolving, this will enable you to pickpocket Clefairy for their 5% hold Moon Stone, which *could* be a quicker alternative than Pickup.
+7. In the early game, Zigzagoon/Linoone with Pickup are your best friends (Thievul can also be useful). The first two sections require some evolution stones which aren't available to buy until after you obtain your second badge. Keep a Zigzagoon/Linoone on your team (or multiple) to ensure you collect enough stones, Rare Candies and Nuggets whilst grinding out levels. Thievul learns Thief just after evolving, this will enable you to pickpocket Clefairy for their 5% hold Moon Stone, which *could* be a quicker alternative than Pickup.
 </details>
 
 ***
