@@ -237,7 +237,12 @@ You have to grab this off the wall in the Patient Belongings otherworld to progr
 _Kill Momma without taking damage and without equipping an unlockable weapon in Cedar Grove Sanitarium._
 </pre></big>
 
-    
+`MISSABLE` `COMBAT`
+
+Another pretty easy no damage achievement. There's plenty of room in the cell to run around and keep Momma on the opposite side of the room from you, even when she's attacking. I used the shotgun and it took about 10 or so shots to kill her.
+
+***
+   
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339495.png">
 
 <big><pre>
@@ -245,6 +250,11 @@ _Kill Momma without taking damage and without equipping an unlockable weapon in 
 _Take the Past Piece in Sanitarium._
 </pre></big>
 
+`STORY RELATED`
+
+Just like the first piece, this will be on the floor after defeating the Momma boss. Pick it up and the achievement is yours.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339496.png">
 
@@ -253,6 +263,11 @@ _Take the Past Piece in Sanitarium._
 _Let's get the hell out of this crazy town... We could be so good together..._
 </pre></big>
 
+`STORY RELATED`
+
+This will unlock after chatting with Lisa inside the theater.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339497.png">
 
@@ -754,6 +769,62 @@ _Kill 25 enemies using the Great Cleaver without returning to the main menu._
 
 ***
 
+`#16) Amber Incident Report - Basement South-West Storage`
+
+<img src="https://github.com/user-attachments/assets/57472a56-3646-4e8c-a13a-34bd1f9bda42" width="480"> <img src="https://github.com/user-attachments/assets/4fd14135-a609-4add-8a52-f60079e98a1f" width="480">
+
+***
+
+`#17) Patient Notes - 1F Dr's Office`
+
+<img src="https://github.com/user-attachments/assets/97a4b915-4203-4de3-9070-b049afe26c75" width="480"> <img src="https://github.com/user-attachments/assets/087e901d-4446-45b7-bb4b-aded2e9d1df2" width="480">
+
+***
+
+`#18) Child's Drawing - Lobby`
+
+This appears after grabbing the key item alongside the previous note.
+
+<img src="https://github.com/user-attachments/assets/62061f12-5b50-47d9-943d-a4804705580b" width="480"> <img src="https://github.com/user-attachments/assets/763d255c-28db-4794-8a04-5e4ef5894213" width="480">
+</details>
+
+<details>
+  <summary>Streets (Post-Sanitarium)</summary>
+
+`#19) Bloody Cap -  Toluca Ave. Butcher's`
+
+<img src="https://github.com/user-attachments/assets/11b154a2-3b2d-4976-9c47-c5a14b82cef1" width="480">
+
+***
+
+`#20) Newspaper - Midway Ave. Lumberyard`
+
+<img src="https://github.com/user-attachments/assets/434a7498-d6f5-47af-ad8e-d8e93504eeae" width="480"> <img src="https://github.com/user-attachments/assets/884736ca-b642-4322-9377-489a39249553" width="480">
+
+***
+
+`#21) Napkin - Greenfield Apartments`
+
+As soon as you enter the apartment, make your way to the bedroom with the corpse on the bed. The note is on the bedside table.
+
+<img src="https://github.com/user-attachments/assets/77800f86-b33a-4e7e-9c0f-3ba4e3cb930f" width="480">
+</details>
+
+<details>
+  <summary>Artaud Theater</summary>
+
+`#22) Theater Program Page - Lobby`
+
+<img src="https://github.com/user-attachments/assets/bca17828-c32f-4760-b5e5-5c870f606072" width="480"> <img src="https://github.com/user-attachments/assets/9e21e681-fbb9-4bd1-9555-9319a081cb45" width="480">
+
+***
+
+`#23) Technician's Warning - Curtain Control`
+
+<img src="https://github.com/user-attachments/assets/0fb4902a-229d-484b-8e23-5cdce3d0bf73" width="480"> <img src="https://github.com/user-attachments/assets/abee9380-428f-4fa6-9088-8144b115f786" width="480">
+
+***
+
 </details>
 
 # Puzzle Solutions
@@ -776,105 +847,4 @@ Push the buttons in this order: 1, 1, 3, 3, 5, 5.
 <details>
   <summary>Miniature Dolls Puzzle</summary>
 Green, blue, blue, red, yellow.
-</details>
-
-# Item Locations
-
-<details>
-  <summary>Streets (Pre-Hospital)</summary>
-
-* Health Drink - In an alley across the street from the Alchemilla Hospital entrance.
-</details>
-
-<details>
-  <summary>Alchemilla Hospital</summary>
-
-* Hammer - 2F hallway outside of room 206.
-* Plastic Lungs - Room 205 otherworld.
-* Scalpel - Room 205 otherworld.
-* Health Drink - Room 205 otherworld.
-* Golden Egg - Room 202 otherworld.
-* Portable TV - 2F hallway, outside of room 204 otherworld.
-* Hammer - 2F western staircase otherworld.
-* Health Drink - 2F western staircase otherworld.
-* Alcohol Bottle - 1F hallway, outside of the Exam Room otherworld.
-* Plastic Liver - 1F women's bathroom otherworld.
-* Energy Drink - 1F women's bathroom.
-* Staff Lounge Key - 1F women's bathroom.
-* Toaster - Staff Lounge.
-* Exam Room Key - Staff Lounge.
-* Energy Drink - Staff Lounge.
-* Typewriter - Exam Room.
-* Plastic Intestine - Exam Room.
-* Plastic Stomach - Exam Room.
-* Alcohol Bottle - Exam Room.
-* Plastic Heart - Room 204 otherworld (lockbox).
-* Glass Eyes - Exam Room (anatomy dummy).
-* Portable TV - 1F Lobby otherworld.
-* Health Drink x2 - 1F Lobby otherworld.
-* Scalpel - 1F Exam Room otherworld.
-</details>
-
-<details>
-  <summary>Streets (Post-Hospital)</summary>
-
-* Health Drink - Alchemilla Hospital courtyard.
-* Energy Drink - Canyon St. in the boxes next to a police car.
-* Health Drink - Canyon St. on the previously mentioned police car.
-* Health Drink - Midway Ave. at the end of the alley to the left of the lumberyard.
-* Jagged Wood - In the alley to the left of Town Hall.
-* Energy Drink - In front of the house at the right corner of Cielo and Borden.
-* Jagged Wood - In front of a tree on the left corner of Cielo and Borden.
-* Meat Hook - In front of the building between the 'E' and 'L' in Cielo (map view).
-* Health Drink - On the counter, inside the butcher.
-* Meat Hook - Dug into a carcass across from the counter in the butcher.
-* First Aid Kit - Hanging on the wall after the cutscene in the butcher's.
-* Energy Drink - In a crate next to the First Aid.
-* Meat Cleaver - Dug into a carcass across from the First Aid.
-* Target Pistol Ammo + Energy Drink - In the alley above the 'C' in Toluca (map view).
-* Crate - On the right corner of Toluca and Borden.
-* Jagged Wood - Near the building on Toluca Ave that's directly below the word "ASH" on the map.
-* Wrench + Health Drink - Acadia Rd, across from the Sanitarium entrance.
-* Alcohol Bottle - On the left side of the sanitarium entrance.
-</details>
-
-<details>
-  <summary>Cedar Grove Sanitarium</summary>
-
-* Baton - Lobby. Couch near the door to the East Solarium.
-* Target Pistol - West Solarium.
-* Filing Cabinet - West Solarium.
-* Health Drink - West Solarium.
-* Health Drink - East Solarium.
-* Tire Iron, Screwdriver, Target Pistol Ammo x2, Health Drink - 1F East Storage.
-* Wrench, Target Pistol Ammo - Basement south-eastern staircase.
-* Alcohol Bottle x2, First Aid Kit x2, Shotgun Shells - 2F East Storage.
-* Wrench, Health Drink - 2F East hall, across from storage door.
-* Energy Drink - 2F TB Ward.
-* Basement Key - 2F TB Ward.
-* Razor, Health Drink - Basement north-eastern staircase.
-* Target Pistol Ammo - Female Treatment otherworld.
-* Alcohol Bottle - 2F East hall, outside of the Female Treatment otherworld.
-* Target Pistol Ammo - 2F north-eastern staircase.
-* Meat Hook, Shotgun Ammo, Target Pistol Ammo x2 - Basement north-east section otherworld.
-* Target Pistol Ammo, Ampoule - Female dorm 3 otherworld.
-* Kitchen Knife - 2F Women's bathroom otherworld.
-* Target Pistol Ammo, Table Lamp, Patient Belongings Key - Female dorm 5.
-* Target Pistol Ammo - Basement south-eastern storage.
-* Jagged Wood - Basement, outside Boiler Room.
-* Target Pistol Ammo, Health Drink - Basement outside door to south-western section.
-* Shotgun Ammo x2, Typewriter - Patient Belongings.
-* Shotgun Ammo, Shotgun - Patient Belongings otherworld.
-* Poker, Shotgun Ammo, First Aid Kit - Dayroom otherworld.
-* Filing Cabinet, Shotgun Ammo, Health Drink - East Solarium otherworld.
-* Shotgun Ammo - East Laundry otherworld.
-* Target Pistol Ammo - Basement south-eastern staircase otherworld.
-* Ampoule, Hammer - Basement south-east storage otherworld.
-* Ampoule - Basement path connecting eastern sections.
-* Interview Archives Key - Basement eastern pipe room otherworld.
-* Portable TV, Shotgun Ammo - 2F Archives.
-* Baton - Male Seclusion otherworld.
-* Razer - Male Seclusion 01 otherworld.
-* Scalpel - Infirmary otherworld.
-* Dr. Harris's Key - Infirmary otherworld.
 </details>
