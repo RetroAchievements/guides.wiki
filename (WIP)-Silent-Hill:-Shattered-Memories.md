@@ -13,7 +13,7 @@
 |Does difficulty affect achievements?|No difficulty options.|
 
 > [!WARNING]  
-> * This game does not feature an auto-save option. in order to save, you need to pull up your phone and choose the save option.
+> * This game does not feature an auto-save option. In order to save, you need to pull up your phone and choose the save option.
 > * When reloading, the game will sometimes put you back at pre-selected areas not far from where you saved. Sometimes, this will remove certain collectibles from your inventory. Make sure to double check these!
 > * I had a single instance where a collectible achievement didn't unlock after I grabbed it for the first time (Frozen Waters). Thankfully, I had a nearby save. If you want to be cautious, always save before grabbing a collectible.
 
@@ -23,11 +23,11 @@
 
 ## Step 1: Complete the game with the Love Lost ending & find every collectible
 
-Shattered Memories is a unique game, in the sense that it will attempt to analyze a lot of minor actions you do. Zooming in on sexual posters, alcohol, women throughout the game, etc. can will change certain point values towards endings and Harry's personality. During this step, we're going to try and aim for the Love Lost ending, which requires us to not stare at anything sexual or alcohol related and trying to be an all around family man. You can refer to Dwindling Old Flame for a full list of choices and options to choose to achieve this ending. During this step you should also try to collect every collectible to speed up future playthroughs. Practically all of these are missable, so I'll have a collectible guide at the bottom of the page.
+Shattered Memories is a unique game in the sense that it will attempt to analyze a lot of minor actions you do. Zooming in on sexual posters, alcohol, women throughout the game, etc. will change certain point values towards endings and Harry's personality. During this step, we're going to try and aim for the Love Lost ending, which requires us to not stare at anything sexual or alcohol related and being an all around family man. You can refer to Dwindling Old Flame for a full list of choices and options to choose to achieve this ending. During this step, you should also try to collect every collectible to speed up future playthroughs. Practically all of these are missable, so I'll have a collectible guide at the bottom of the page.
 
 
 ## Step 2: Other endings + Clean up
-WIP.
+All that should be left now is the other endings and the opposite puzzle at the high school. Refer to each individual section for more info. If you didn't finish the collectibles during your first playthrough, make sure to clean those up through these next ones.
 
 ***
 
@@ -42,14 +42,11 @@ _Obtain "A Winter Beacon"_
 
 `MISSABLE` `COLLECTIBLE`
 
-This collectible has 2 spawns, depending on which building is accessible to you at the start of the game. If you enter the 52 Diner, after the cutscene with the female cop, go behind the counter and open the cabinet under the yellow sign that reads "HOT FOOD".
+This collectible has 2 spawns, depending on which building is accessible to you at the start of the game. If you enter the 52 Diner, after the cutscene with Cybil, go behind the counter and open the cabinet under the yellow sign that reads "HOT FOOD" (left picture). If you enter the Good Ol' Days Tavern, open the dart board near the front door (right picture).
 
-<img src="https://i.imgur.com/uys6kWu.png" width="250">
+<img src="https://i.imgur.com/yy9bcdc.png" width="480"> <img src="https://github.com/user-attachments/assets/19231381-3153-405d-90e3-cb436ddb5751" width="480">
 
-If you enter the Good Ol' Days Tavern, it open the dart board near the front door.
-INSERT IMAGE
 ***
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532133.png">
 
@@ -62,7 +59,7 @@ _Obtain "A Hidden Fire"_
 
 After the car ride with Cybil, she'll leave the car to check the area. Hop into the passenger's seat and open the glovebox to find the collectible.
 
-<img src="https://i.imgur.com/FYOGHBx.png" width="250">
+<img src="https://i.imgur.com/n02LYwm.png" width="480">
 
 ***
     
@@ -75,7 +72,7 @@ _Survive your first encounter with the Raw Shocks_
 
 `STORY RELATED`
 
-After exiting the electronics store at the start of the game, you'll receive a phone call from Cheryl. Answering this call will trigger Harry to enter the Otherworld. Once you do, you simply need to sprint through the following scenes, while avoiding/knocking off enemies until you escape.
+After exiting Clear Vision/Theresa's, you'll receive a phone call from Cheryl. Answering this call will trigger Harry to enter the Otherworld. Once you do, you simply need to sprint through the following scenes, while avoiding/knocking off enemies until you escape.
 ***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532135.png">
@@ -89,7 +86,7 @@ _Obtain "Frozen Waters"_
 
 After the car ride with Cybil, enter the nearby cabin and exit through the back door to spot a dirt road. If you follow the road for a few feet while keeping your eyes trained on the left, you'll spot a water tower you can head under. On the right side will be a vent you can open with the item inside.
 
-<img src="https://i.imgur.com/m5jaPCY.png" width="250"> <img src="https://i.imgur.com/FyP74Aj.png" width="250">
+<img src="https://i.imgur.com/04iNZyZ.png" width="480"> <img src="https://i.imgur.com/JFfTW9T.png" width="480">
 
 ***
 
@@ -104,7 +101,7 @@ _Obtain "A Moveable Feast"_
 
 After exiting the pump station in the woods, go left to find a cabin you can enter. Once inside, head through the next door and look to your right to spot a cabinet you can open. Grab the knife from inside.
 
-<img src="https://i.imgur.com/G1T6uyo.png" width="250">
+<img src="https://i.imgur.com/ke2Prag.png" width="480">
 
 ***
     
@@ -119,7 +116,7 @@ _Obtain "A Broken Ward"_
 
 From the previous collectible (A Moveable Feast), exit through the next door and look to your left to find another building you can enter. Once inside, go to the top-right of the room and open the drawer.
 
-<img src="https://i.imgur.com/L3ecSBm.png" width="250">
+<img src="https://i.imgur.com/Bd15Axu.png" width="480">
 
 ***
     
@@ -177,7 +174,7 @@ _Obtain "Pinned Beauty"_
 
 After fully escaping the Forest Otherworld, you'll find yourself at a bridge in the daytime. Go across and hook a left to Bryant Overlook, where you can spot a blue car parked on your immediate left. Open the trunk to find the item.
 
-<img src="https://i.imgur.com/xerzUMU.png" width="250">
+<img src="https://i.imgur.com/5NsW1PO.png" width="480">
 
 ***
     
@@ -192,7 +189,7 @@ _Obtain "Suffocated Forever"_
 
 After going through the 3rd therapy session, make your way through the small school section into town, where you'll spot a burger joint. Instead of going inside, go down the alley on its left and climb over the wall. Hook a left and enter the Cat House/Oriental Lotus, then head upstairs. Turn left once more and open the heart shaped box to the right of the metal door. Grab the amber inside of it.
 
-<img src="https://i.imgur.com/VWyoNNf.png" width="250">
+<img src="https://i.imgur.com/bXsk6bL.png" width="480">
 
 ***
     
@@ -207,7 +204,7 @@ _Obtain "My Plastic, Perfect Girl"_
 
 After going through the 3rd therapy session, make your way through the small school section into town, where you'll spot a burger joint. Go inside and enter the kitchen, then hook an immediate right. Straight ahead will be a freezer you can open with a Barbie-like doll inside. Grab her.
     
-<img src="https://i.imgur.com/Nn5szrF.png" width="250">
+<img src="https://i.imgur.com/PIvV2Ri.png" width="480">
 
 ***
 
@@ -222,7 +219,7 @@ _Obtain "Heavenly Protection"_
 
 From the previous collectible (My Plastic, Perfect Girl) go through the exit door to the left of the freezer and cross the street. Open the window to the left of the blue pickup truck, open the door in front of you, and check the left side of this room for a wall locker you can open. The item is inside.
 
-<img src="https://i.imgur.com/6lytQ93.png" width="250">
+<img src="https://i.imgur.com/ufYcc8H.png" width="480">
 
 ***
     
@@ -237,7 +234,7 @@ _Obtain "A Frigid Jewel"_
 
 Facing the previous collectible (Heavenly Protection), go through the door to the right of the wall locker to find yourself in one of the school's hallways. Go right and through the double doors into the courtyard, then run straight ahead to the Biology Lab (look out for the large green sign to know you're in the right area). Once you're inside the classroom, head to the top-right table to find a frog you can interact with. Unzip his stomach and grab the ring from inside.
 
-<img src="https://i.imgur.com/phqdGDN.png" width="250">
+<img src="https://github.com/user-attachments/assets/da56e527-e5f8-4356-a921-738cbcec1702" width="480">
 
 ***
     
@@ -252,7 +249,7 @@ _Obtain "An Eternal Rose"_
 
 This is found after solving the optional Planetarium puzzle. I highly recommend referring to the **Ursa Minor** section for a quick view guide on how to get there. After solving the puzzle, face the Planetarium podium and exit through the door to your left. Head downstairs and you'll receive a message telling you you're in the right area. From the base of the stairs where you received Dahlia's photo, look slightly to your left and open locker #1037. The item is inside.
 
-<img src="https://i.imgur.com/UnKWkZM.png" width="250">
+<img src="https://github.com/user-attachments/assets/033b0fdf-4f0e-4d2d-b888-4fff19be411f" width="480">
 
 ***
     
@@ -322,7 +319,7 @@ _Obtain "Infinite Jest"_
 
 After walking Lisa to her apartment, she'll ask you to grab some pills out of her bathroom. Head inside and locate the music box. Wind it up, then grab the ring from inside.
 
-<img src="https://i.imgur.com/1jbPlR3.png" width="250">
+<img src="https://github.com/user-attachments/assets/89ff8e57-a93f-41e3-b894-5e68f74cb1fb" width="480">
 
 ***
     
@@ -337,7 +334,7 @@ _Obtain "Synthetic Femur"_
 
 After leaving Lisa's apartment and exiting the building back into the outside world, immediately make two left turns to spot a set of double doors on the far right side of the street. Head inside and climb the escalator. Keep going straight and you'll spot a green sign pointing you towards the mall entrance. Take the double doors back outside and go across the pathway until you're facing the front doors of the mall. From here, turn right and enter the door straight ahead of you. Go down the staircase and into a receiving bay, then climb the staircase on the opposite side of the room. The door at the end of this path will lead into an office. As soon as you enter, look to your right and open the Xerox machine. The chew toy is on top.
 
-<img src="https://i.imgur.com/0zzsRMv.png" width="250">
+<img src="https://github.com/user-attachments/assets/c6d9cc8b-e5e0-427f-b8ea-e44cd27b127c" width="480">
 
 ***
     
@@ -372,7 +369,7 @@ _Obtain "Memories Undeveloped"_
 
 After solving the Gumball  puzzle and entering the mall, turn left and run as far as you can in the main atrium. You should spot a shop with a yellow sign labelled "The Family Pet". Head inside and check the far left shelf for a cage you can unlock. Once you do, grab the film reel to the right of the dead hamster.
 
-<img src="https://i.imgur.com/XlxN22F.png" width="250">
+<img src="https://github.com/user-attachments/assets/524410da-6f5a-4f06-a3b2-ca56b8568081" width="480">
 
 ***
     
@@ -387,11 +384,11 @@ _Obtain "My Flying Lizard"_
 
 From the previous collectibles location (Memories Undeveloped), hop over the pet shop counter and go through the door. Head to the far end of this hallway and enter the door at the very end. Turn immediately to your right and you'll spot a safe. The collectible is inside. The solution is below, if you can't figure it out.
 
-<img src="https://i.imgur.com/bFVsFfN.png" width="250">
+<img src="https://github.com/user-attachments/assets/280e50b1-734d-41dd-beda-f46d6b29d310" width="480">
 
 <details>
   <summary>Toy Store Safe</summary>
-<img src="https://i.imgur.com/FbTNOZx.png" width="250">
+<img src="https://github.com/user-attachments/assets/f7fdb69c-cbd8-41d0-93c8-1abee0c9b088" width="480">
 </details>
 
 ***
@@ -614,10 +611,15 @@ _Complete the game with the Drunk Dad ending_
 
 This is one of the 5 endings of the game and requires the player to constantly stare at/talk about drugs and alcohol.
 
+##
+
 * Zoom in and stare at anything alcohol/drug related as often as you can. This includes the alcohol during therapy sessions.
+* Don't stare at anything sexual or use sexual responses. This is just to prevent points from being added to other endings.
 * When walking with Michelle/Lisa, don't stare at them or walk too far away from them. This is just to prevent points from being added to other endings.
 * During the intro session, choose True for question 2.
 * During the 3rd interview, choose Yes ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/e917b976-2b52-4bd1-ad08-74b2562a4fbd) to being a drunk. Placing sports activities on the time card might help.
+
+##
 
 If you're in a green letterman jacket during the hospital scene, you're on the right track. This doesn't mean you're locked into the ending, though. You can still change it based on your choices.
 
@@ -630,17 +632,21 @@ If you're in a green letterman jacket during the hospital scene, you're on the r
 _Complete the game with the Love Lost ending_
 </pre></big>
 
-This is one of the 5 endings of the game and requires the player to act like friendly and like the perfect family man. This is probably the easiest one to mess up by accident.
+This is one of the 5 endings of the game and requires the player to act friendly and like the perfect family man. This is one of the easiest ones to mess up by accident.
 
-* Never zoom in on anything alcoholic or sexual (IE. beer bottles, sexual posters, women's chests, etc.) This includes the alcohol during therapy sessions!
+##
+
+* Never zoom in on anything alcoholic or sexual (beer bottles, sexual posters, women's chests, etc.) This includes the alcohol during therapy sessions!
 * When walking with Michelle/Lisa, don't stare at them or walk too far away from them.
 * During the intro session, choose True for questions 1, 3, 6 & 7. False for questions 2 & 5.
 * During the second interview, choose No ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to all 3 questions.
 * During the 3rd interview, choose No ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to everything except virgin. When you need to set up the time card, don't place Sex-Ed on the board.
 * Don't hang around in the Balkan for too long. When you go up to get Michelle's keys, check the cookie jar, the windowsill, and the purse at the table.
 * Don't watch Lisa change. When she asks for pills, get her the right color.
-* After receiving the text from Michelle, give her a call to make sure she's okay.
-* During the 6th(?) interview, say yes ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/e917b976-2b52-4bd1-ad08-74b2562a4fbd) to thinking marriage can last. Say no ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to sex getting stale.
+* After receiving the text from Michelle near the mall parking lot, where she tells you she's still waiting on John, give her a call to make sure she's okay.
+* During the 6th interview, say yes ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/e917b976-2b52-4bd1-ad08-74b2562a4fbd) to thinking marriage can last. Say no ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to sex getting stale.
+
+##
 
 If you're in a brown jacket and pink sweater during the hospital scene, you're on the right track. This doesn't mean you're locked into the ending, though. You can still change it based on your choices.
 
@@ -653,6 +659,21 @@ If you're in a brown jacket and pink sweater during the hospital scene, you're o
 _Complete the game with the Sleaze and Sirens ending_
 </pre></big>
 
+* Zoom in and stare at anything sexual as often as you can.
+* Don't stare at anything alcohol/drug related or use responses that match. This is just to prevent points from being added to other endings.
+* Stare at women's chests/behinds as often as you can.
+* During the intro session, choose True for question 5. Choose False for 3 and 7.
+* During the 2nd interview, choose Yes ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/e917b976-2b52-4bd1-ad08-74b2562a4fbd) to spending time with friends over family.
+* During the 3rd interview, choose Yes ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/e917b976-2b52-4bd1-ad08-74b2562a4fbd) to being a slut and No ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to being a virgin. Place sex-ed on the time card.
+* At the Balkan, search Michelle's laundry basket.
+* During the 6th interview, say No ![](https://github.com/RetroAchievements/guides/assets/133049176/f876b8e2-61e2-4484-9e7d-94f697a3088a) to thinking marriage can last.
+* During the 7th interview, place all images as sexual. 
+
+##
+
+If you're in a black jacket and a blue button down with your chest exposed during the hospital scene, you're on the right track. This doesn't mean you're locked into the ending, though. You can still change it based on your choices.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532169.png">
 
@@ -663,6 +684,8 @@ _Complete the game with the UFO ending_
 
 This is one of the 5 endings of the game and can only be completed on NG+. After completing the game for the first time, start over on the same profile.
 As soon as you can use your phone, dial 555-3825. Soon after you'll receive a message to start your UFO hunt. We now need to photograph 13 UFO spots throughout the game.
+
+##
 
 1. After passing back through the playground, go through the next door and look for the UFO under a street light. If you went through Clear Vision, it'll be just after climbing over the chain-link fence (left photo). If you went through Theresa's, it'll be to the left of the ladder you climb (right photo).
 
@@ -710,6 +733,8 @@ As soon as you can use your phone, dial 555-3825. Soon after you'll receive a me
 
 <img src="https://github.com/user-attachments/assets/38ea4369-53a0-4ffb-a0bc-7e8dd9a73924" width="480"> <img src="https://github.com/user-attachments/assets/18689da4-c058-4eab-844d-016349eb2ee1" width="480">
 
+##
+
 9. After solving the Gumball Shakeup puzzle and entering the mall, immediately turn left and enter "The Family Pet". Inside, go right and look at the top-right aquarium.
 
 <img src="https://github.com/user-attachments/assets/066238d0-edfd-41d9-833a-6cdbec5386be" width="480">
@@ -751,9 +776,23 @@ It's possible to earn this in the same playthrough as a different ending. Set up
 _Complete the game with the Wicked and Weak ending_
 </pre></big>
 
-This is one of the 5 endings of the game and requires the player to act like an unfriendly and unlikeable person. Do note that it's pretty easy to fall into this ending by accident.
+This is one of the 5 endings of the game and requires the player to act like an unfriendly and unlikeable person. This is one of the easiest ones to mess up by accident.
 
-FILL IN
+##
+
+* Never zoom in on anything alcoholic or sexual (beer bottles, sexual posters, women's chests, etc.) This includes the alcohol during therapy sessions! This is mostly to not add points to other endings.
+* When walking with Michelle/Lisa, don't stare at them, but you should walk away often so they tell you to hurry up.
+* During the intro session, choose False for questions 1 & 3.
+* During the second interview, Yes ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/e917b976-2b52-4bd1-ad08-74b2562a4fbd) to being a private person and taking a while to be understood.
+* During the 3rd interview, choose Yes ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/e917b976-2b52-4bd1-ad08-74b2562a4fbd) to being a bully.
+* Watch Lisa change. When she asks for pills, get her the wrong color.
+* After receiving the text from Michelle near the mall parking lot, where she tells you she's still waiting on John, do NOT give her a call.
+* During the 5th interview, place Celestine as the most guilty.
+* During the 7th session, place all images as non-sexual.
+
+##
+
+If you're in a brown jacket and green polo during the hospital scene, you're on the right track. This doesn't mean you're locked into the ending, though. You can still change it based on your choices.
 
 ***
     
@@ -768,10 +807,14 @@ _Solve the "Planetarium" puzzle_
 
 You can find the Planetarium puzzle inside the high school. I'll list a brief walkthrough to finding it below. As always, the solution will be in a spoiler tag if you get stuck.
 
+##
+
 * After going through the 3rd therapy session, make your way through the small school section into town, where you'll spot a burger joint. Go inside and enter the kitchen, then hook an immediate right. Straight ahead will be a freezer and an exit door to its left. Go through the door.
 * Go across the street and open the window to the left of the blue pickup truck. Climb inside, open the door in front of you, then locate the next door which will lead you into one of the school's hallways.
 * Go right and through the double doors into the courtyard, then run straight ahead to the Biology Lab (look out for the large green sign to know you're in the right area. Once you're inside the classroom, head to the right and exit through the single door behind the teacher's desk.
 * Finally, go up the stairs and turn right. Follow the hallway into the Planetarium to find the puzzle.
+
+##
 
 <details>
   <summary>Puzzle Solution</summary>
@@ -791,16 +834,21 @@ _Solve the "Shadow" puzzle_
 
 You can find the Shadow puzzle inside the high school. I'll list a brief walkthrough to finding it below. As always, the solution will be in a spoiler tag if you get stuck.
 
+##
+
 * After going through the 3rd therapy session, make your way through the small school section into town, where you'll spot a burger joint. Go inside and enter the kitchen, then hook an immediate right. Straight ahead will be a freezer and an exit door to its left. Go through the door.
 * Go across the street and open the window to the left of the blue pickup truck. Climb inside, open the door in front of you, then locate the next door which will lead you into one of the school's hallways.
 * Go right and through the double doors into the courtyard, then run straight ahead to the Biology Lab (look out for the large green sign to know you're in the right area. Once you're inside the classroom, head to the right and exit through the single door behind the teacher's desk.
 * Finally, go up the stairs and turn left. Follow the hallway into the Art Studio to find the puzzle.
+
+##
 
 <details>
   <summary>Puzzle Solution</summary>
 Call 555-8465.
 </details>
 
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532275.png">
 
@@ -845,14 +893,13 @@ After receiving your first call near the start of the game, you'll be able to wh
 > * Both photos and messages technically count towards the "All Echo Messages" achievements, simply because every photo unlocks a message.
 > * Depending on your choices and actions throughout the game, a collectibles name can be differ from playthrough to playthrough. To keep things simple, I just label them by their parent folder in your phone.
 
+##
+
 `#1) A Winter Beacon (Memento)`
 
-This collectible has 2 spawns, depending on which building is accessible to you at the start of the game. If you enter the 52 Diner, after the cutscene with the female cop, go behind the counter and open the cabinet under the yellow sign that reads "HOT FOOD".
+This collectible has 2 spawns, depending on which building is accessible to you at the start of the game. If you enter the 52 Diner, after the cutscene with Cybil, go behind the counter and open the cabinet under the yellow sign that reads "HOT FOOD" (left picture). If you enter the Good Ol' Days Tavern, open the dart board near the front door (right picture).
 
-<img src="https://i.imgur.com/yy9bcdc.png" width="480">
-
-If you enter the Good Ol' Days Tavern, it open the dart board near the front door.
-INSERT IMAGE
+<img src="https://i.imgur.com/yy9bcdc.png" width="480"> <img src="https://github.com/user-attachments/assets/19231381-3153-405d-90e3-cb436ddb5751" width="480">
 
 ***
 
