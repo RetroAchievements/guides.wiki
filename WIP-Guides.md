@@ -59,7 +59,6 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Incredible Hulk, The: Ultimate Destruction|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-The-Incredible-Hulk:-Ultimate-Destruction)|[19198](https://retroachievements.org/game/19198)
 |Red Dead Revolver|[WIP]((WIP)-Red-Dead-Revolver-(PlayStation-2))|[11094](https://retroachievements.org/game/11094)
 |Resident Evil Outbreak|[WIP]((WIP)-Resident-Evil-Outbreak-(PS2))|[5761](https://retroachievements.org/game/5761)
-|Silent Hill: Shattered Memories|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Silent-Hill:-Shattered-Memories)|[19179](https://retroachievements.org/game/19179)
 
 ## Other
 
