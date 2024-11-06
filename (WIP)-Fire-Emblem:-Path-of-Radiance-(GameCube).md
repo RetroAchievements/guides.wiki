@@ -2254,14 +2254,69 @@ _Clear 'Blood Runs Red'_
 
 ## Chapter 12: A Strange Land
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460472.png">
+### Map
 
-<big><pre>
-[Helping Hand (5)](https://retroachievements.org/achievement/394890)
-_Clear 'A Strange Land'_
-</pre></big>
+![Map 12](https://github.com/user-attachments/assets/9660f79d-9170-4f6e-bc3f-36a6a17a97dc)
 
-    
+**Objective**: Rout Enemy\
+**Game Over**: Ike Dies
+
+**Bonus EXP**\
+Clear the chapter in 9 turns or less: 200 BEXP (-20 for each extra turn)
+
+**Max Units**: 10 + 1 (Jill, when recruited)
+
+**Allies**\
+![J-Green](https://github.com/user-attachments/assets/d3becf08-0088-406d-bae0-56fe4d1b0cd4) Jill (Appears on turn 3 if she was not killed in Chapter 11; Can be recruited by talking to her with Ike)
+
+#
+
+### Items
+
+**Treasures**\
+None
+
+**Drops by Enemeis**\
+![A-White](https://github.com/user-attachments/assets/daea7f03-9d76-4645-93f5-746a73d5de82) (Raven) - ![Arms Scroll](https://github.com/user-attachments/assets/dcc7abf4-edeb-46fc-b6a0-cf0dbf837600) Arms Scroll\
+![B-White](https://github.com/user-attachments/assets/3e704aaf-67ae-478e-bb21-9f13b5724f63) (Raven) - ![Laguz Stone](https://github.com/user-attachments/assets/a8ab0dea-b5ad-4ccf-88e1-f01a0fa5fe78) Laguz Stone\
+![C-White](https://github.com/user-attachments/assets/12458caf-cc96-4150-80ac-9f5e7768d7e1) (Raven) - ![Secret Book](https://github.com/user-attachments/assets/25a4a939-2e54-428a-9533-93e68a7f4aa2) Secret Book\
+![D-White](https://github.com/user-attachments/assets/15f385b8-0190-492a-88ac-ad7c65d6d62a) (Raven) - ![Seraph Robe](https://github.com/user-attachments/assets/c8cd6412-2b1e-42e3-9b6b-781164fda445) Seraph Robe\
+![E-White](https://github.com/user-attachments/assets/bf9b6717-8296-443b-b270-942ec0cad10b) (Raven) - ![Coin](https://github.com/user-attachments/assets/f538c9d8-b26b-416d-aa64-a4b70893eefc) Coin\
+![F-White](https://github.com/user-attachments/assets/29212838-69d0-4dad-8f17-5b4d9d45a286) (Raven) - ![Coin](https://github.com/user-attachments/assets/1591e586-9abb-4b19-a4e5-d5b58741e371) Coin\
+![G-White](https://github.com/user-attachments/assets/4c2f7bb8-39a2-47fc-9861-6dd0b794621a) (Raven) - ![Secret Book](https://github.com/user-attachments/assets/76098eb4-1868-467a-9068-20db839b2eb0) Secret Book\
+![H-White](https://github.com/user-attachments/assets/cad69094-c294-48ac-bdc1-04dd18ab956b) (Raven) - ![Seraph Robe](https://github.com/user-attachments/assets/b96419ee-6c2f-45ca-bc76-b36690a067d3) Seraph Robe
+
+**Prominent Steals**\
+![B-Red](https://github.com/user-attachments/assets/3ee03753-9c02-414b-81ce-523e50716e70) (Seeker, Boss) - ![Elixir](https://github.com/user-attachments/assets/a570ffe9-3bff-4b52-8b1d-2dc1e3b79bff) Elixir
+
+#
+
+### Enemies
+
+**Units**\
+![B-Red](https://github.com/user-attachments/assets/88fb7e08-fd47-4867-a0b4-803f370a1ac8) Seeker (Raven, Boss)\
+4x Ravens
+
+**Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/d7b0bee0-3d0f-4f02-8139-ea492c00b533) Turn 3, beginning of Enemy Phase:\
+1x Raven, near the boss' location.\
+![Reinforcement - Orange](https://github.com/user-attachments/assets/3bcf7ba8-d271-4a74-9848-21cbe389370c) Turn 5, beginning of Enemy Phase:\
+2x Ravens, one to the top right and one bottom left of the map.\
+![Reinforcement - Red](https://github.com/user-attachments/assets/add18a0a-8055-4a04-897d-39da73b28901) Turn 7, beginning of Enemy Phase:\
+1x Raven, to the left of the map.\
+![Reinforcement - Purple](https://github.com/user-attachments/assets/186cd731-d5a5-4950-9b31-47149f363c26) Turn 9, beginning of Enemy Phase:\
+1x Raven, to the right of the map.\
+![Reinforcement - Blue](https://github.com/user-attachments/assets/cb14d546-9343-45db-bacc-444b97e7dd09) Turn 11, beginning of Enemy Phase:\
+1x Raven, same location as the Yellow reinforcement\
+![Reinforcement - Teal](https://github.com/user-attachments/assets/4fb04955-f3dc-4da7-a622-9b7039842ca2) Turn 13, beginning of Enemy Phase:\
+2x Ravens, in the same location as the Orange reinforcement.
+
+**Boss**
+
+#
+
+### Strategy
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460473.png">
 
 <big><pre>
@@ -2269,7 +2324,6 @@ _Clear 'A Strange Land'_
 _Recruit Sothe_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460474.png">
 
 <big><pre>
@@ -2277,7 +2331,35 @@ _Recruit Sothe_
 _Recruit Jill_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460472.png">
+
+<big><pre>
+[Helping Hand (5)](https://retroachievements.org/achievement/394890)
+_Clear 'A Strange Land'_
+</pre></big>
+
 ## Chapter 13: A Guiding Wind
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460475.png">
+
+<big><pre>
+[The True Lord of Begnion (10)](https://retroachievements.org/achievement/394895)
+_Clear 'A Guiding Wind' selecting only Ike during the battle preperations_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460431.png">
+
+<big><pre>
+[Pushed by the Storm (5)](https://retroachievements.org/achievement/394894)
+_Recruit Astrid & Gatrie on the first turn during 'A Guiding Wind'_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460476.png">
+
+<big><pre>
+[Shiny! (10)](https://retroachievements.org/achievement/394898)
+_Obtain all treasures during 'A Guiding Wind' in one session and clear the chapter without having an enemy open any_
+</pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460369.png">
 
@@ -2286,31 +2368,6 @@ _Recruit Jill_
 _Clear 'A Guiding Wind'_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460431.png">
-
-<big><pre>
-[Pushed by the Storm (5)](https://retroachievements.org/achievement/394894)
-_Recruit Astrid & Gatrie on the first turn during 'A Guiding Wind'_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460475.png">
-
-<big><pre>
-[The True Lord of Begnion (10)](https://retroachievements.org/achievement/394895)
-_Clear 'A Guiding Wind' selecting only Ike during the battle preperations_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460476.png">
-
-<big><pre>
-[Shiny! (10)](https://retroachievements.org/achievement/394898)
-_Obtain all treasures during 'A Guiding Wind' in one session and clear the chapter without having an enemy open any_
-</pre></big>
-
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460477.png">
 
 <big><pre>
