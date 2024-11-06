@@ -6,40 +6,62 @@
 
 |   |   |
 |:--|:--|
-|Set Difficulty|TBD.|
+|Set Difficulty|TBD. ~3-4, currently.|
 |Approximate time to master|TBD.|
-|Minimum numbers of playthroughs needed|3 minimum.|
+|Minimum numbers of playthroughs needed|3 full, 1 partial.|
 |Number of missable achievements|8.|
-|Does difficulty affect achievements?|Yes/No/Not applicable|
-|Hardest achievement of the set|Achievement name here|
+|Does difficulty affect achievements?|No difficulty options.|
 
 # Roadmap
 
-[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
+## Step 1: Fist Run, Good Ending + Accolade Set Up
 
-Here you can give a detailed explanation about every step, such as what the achievements are about, if there are any missables in this step, general tips to make sure every achievement is gotten in one run etc.
+During your first playthrough of Origins, the only ending you're able to earn is the Good Ending, so feel free to play through and enjoy the game at your own pace. However, I do recommend making this playthrough your 75% Fist Kill playthrough, as basic melee weapons break very easily and the melee/ranged weapons we unlock for completing certain accolades will make the gun and melee playthroughs much easier. You're free to do these kill% playthroughs in any order you see fit, I just found this to be the easiest for myself.
 
-To make this header link to the section with these achievements, go to where the step is and hover over the header. A link icon should be visible on the left of the header, which you can right-click + copy and then paste where #step-1-dummy-step--total-points-999 currently is. Remove everything of the link before "step".
+In this playthrough, you want to make sure to aim for the following accolades to set up for your next run(s):
+|Accolade|Requirement|Reward|
+|:--|:--|:--|
+|Savior|See the Good Ending.|Moon Gauntlets melee weapon.|
+|Stalker|Beat the game using the flashlight for less than 3 hours.|Night Vision Goggles.|
+|Collector|Collect 300 items.|Collector Outfit.|
+|Brawler|Beat the game with 50% of your kills coming from your fists.|Brawler Outfit.|
+|Explorer|Travel a distance of 25.5km or more.|Explorer Outfit.|
+|Fireman|Rescue Alessa from the fire in 80 seconds or less.|Fire Axe melee weapon.|
 
-You can create as many steps as you desire. Recommended is to have one step dedicated to unmissable story achievements, while the others cover game-specific steps (like no-damage bosses, item collection etc.)
-
-If the step has missables, be sure to make a bulletpoint list like below to inform the reader right away.
-
-* [Missable achievement 1](Link to achievement)
-* [Missable achievement 2](Link to achievement)
-* [Missable achievement 3](Link to achievement)
-
-***
-
-[**Step 2: Dummy Step 2**](#step-2-dummy-step-2--total-points-999)
-
-Dummy step. Remove if unnecessary.
+The accolades you really want to aim for are Brawler and Fireman. Everything else (besides Savior) is optional, but will help in speeding up any future playthroughs, as you won't need to worry about their requirements. Also note that the Brawler accolade unlocks for 50% kills, but the achievement is for 75%. Refer to the Brawler achievement section for a trick to make things easier on yourself.
 
 ***
 
-[**Step 3: Dummy Step 3**](#step-3-dummy-step-3--total-points-999)
+## Step 2: Melee Run + UFO Ending
 
-Dummy step. Remove if unnecessary.
+Now that we've beaten the game once and have an unbreakable melee weapon, we can start going for secret endings and speeding up the process. For this playthrough, I suggest going for the UFO ending so you can unlock the infinite ammo Tesla Rifle, to make your 3rd playthrough as easy as possible. 
+
+The accolades you're aiming for this time around are:
+|Accolade|Requirement|Reward|
+|:--|:--|:--|
+|Ambassador|See the UFO Ending.|Tesla Rifle ranged weapon.|
+|Weaponsmith|Beat the game with 75% of your kills coming from melee weapons.|Weaponsmith Outfit.|
+|Codebreaker|Input the Konami Code during a subsequent playthrough.|Codebreaker Outfit.|
+
+***
+
+## Step 3: Ranged Run, Bad Ending + No Save/Map Speedrun
+
+Alright, your last full playthrough. Now that you have the infinite ammo Tesla Rifle, this playthrough should be a breeze. During this step, you want to use your new overpowered weapon to speedrun the game without saving or using the map too often.
+
+|Accolade|Requirement|Reward|
+|:--|:--|:--|
+|Butcher|See the Bad Ending.|Great Cleaver.|
+|Sprinter|Beat the game in 2 hours or less.|Sprinter Outfit.|
+|Sharpshooter|Beat the game with 75% of your kills coming from ranged weapons.|Sharpshooter Outfit.|
+|Cartographer|Beat the game having looked at the map less than 25 times.|Cartographer Outfit.|
+|Daredevil|Beat the game without saving.|Daredevil Outfit.|
+
+***
+
+## Step 4: Clean Up
+
+Now that you have the Great Cleaver unlocked, you'll need play until you get 25 kills with it. If you're missing any other achievements by this point, now is the time to clean them up, as well. By the end of this step, you should have a brand new Mastery for your collection!
 
 # Achievement Guide
 
