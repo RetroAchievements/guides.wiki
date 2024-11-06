@@ -2,6 +2,8 @@
 <img src="https://github.com/user-attachments/assets/bb99f2dd-cb5e-4cb3-b61e-8d952fb1662b" width="720">
 </p>
 
+Guide by [ImStef](https://retroachievements.org/user/ImStef)
+
 # Overview
 
 |   |   |
@@ -96,7 +98,7 @@ _Open the Medical Icebox in Alchemilla Hospital._
 
 `STORY RELATED`
 
-Unlocks after opening the icebox in the room 204 otherworld.
+Unlocks after opening the icebox in Room 204 of the Hospital Otherworld.
 
 <details>
   <summary>Hospital Icebox</summary>
@@ -132,8 +134,9 @@ _Kill the first Straight-Jacket without taking damage and without equipping an u
 
 `MISSABLE` `COMBAT`
 
-Make a save before entering the 1F Doctor's Office in the Hospital otherworld! 
-##
+> [!WARNING]  
+> Make a save before entering the 1F Doctor's Office in the Hospital otherworld!
+
 This is an incredibly easy no damage achievement, as you can simply melee stunlock the Straight-Jacket to death. As soon as the fight starts, prep yourself to melee and attempt to start swinging. If it grabs on to you, don't mash! Just wait for the prompts to show up. If you hit both successfully the grab won't count as damage. Once it falls over, make sure to stomp it for a quick execution!
 
 ***
@@ -217,7 +220,7 @@ _Take the Interview Archives key._
 
 `STORY RELATED`
 
-This will unlock after you grab the key from the Eastern Pipe Room in the Otherworld.
+This will unlock after you grab the key from the Eastern Pipe Room in the Sanitarium Otherworld.
 
 ***
     
@@ -230,7 +233,7 @@ _Solve the five miniature dolls puzzle in Cedar Groove Sanitarium._
 
 `STORY RELATED`
 
-You will unlock this after solving the puzzle in the 1F otherworld Infirmary at the Sanitarium.
+You will unlock this after solving the puzzle in the 1F Infirmary of the Sanitarium Otherworld.
 
 <details>
   <summary>Miniature Dolls Puzzle</summary>
@@ -248,7 +251,7 @@ _Take the Shotgun in Cedar Groove Sanitarium._
 
 `STORY RELATED`
 
-You have to grab this off the wall in the Patient Belongings otherworld to progress.
+This weapon can be found in Patient Belongings in the Sanitarium Otherworld. As far as I'm aware, you're forced to grab this off the wall to progress.
 
 ***
     
@@ -260,6 +263,9 @@ _Kill Momma without taking damage and without equipping an unlockable weapon in 
 </pre></big>
 
 `MISSABLE` `COMBAT`
+
+> [!WARNING]  
+> Make a save before entering the Female Seclusion in the Sanitarium Otherworld!
 
 Another pretty easy no damage achievement. There's plenty of room in the cell to run around and keep Momma on the opposite side of the room from you, even when she's attacking. I used the shotgun and it took about 10 or so shots to kill her.
 
@@ -311,7 +317,7 @@ This weapon can be found in the Director's Office of the Artaud Theater.
 _Take the Hunting Rifle._
 </pre></big>
 
-This weapon can be found in the hallway outside of the 2F Storage Otherworld in Artaud Theater.
+This weapon can be found in the hallway outside of the 2F Storage in Artaud Theater Otherworld.
 
 <img src="https://github.com/user-attachments/assets/e8cd1d52-f8dc-4616-9f51-880ebdd74c57" width="480">
 
@@ -372,6 +378,14 @@ Once you have all four properly set, head to the end of the catwalk and interact
 _Kill Caliban without taking damage and without equipping an unlockable weapon in Artaud Theater._
 </pre></big>
 
+`MISSABLE` `COMBAT`
+
+> [!WARNING]  
+>Make a save before entering the ice cave scene on the Stage in the Theater!
+
+Another boss, another easy no damage achievement. Unlike the previous bosses, we're going to have to bait Caliban to attack before we shoot him. The best way is to get some distance, adjust your camera towards him, then run at him and to the side so he charge past you. Once he does, run up to him and load 2 shotgun blasts into his body. It took ~12-14 shots to put him down for good.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339502.png">
 
@@ -380,6 +394,11 @@ _Kill Caliban without taking damage and without equipping an unlockable weapon i
 _Take the Falsehood Piece in Artaud Theatre._
 </pre></big>
 
+`STORY RELATED`
+
+After defeating Caliban, this will be on the floor in front of you. Scoop it up for the achievement.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339504.png">
 
