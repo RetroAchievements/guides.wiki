@@ -1,7 +1,4 @@
 # 1) Introduction
-<details>
-  <summary>Introduction</summary><br>
-
 Pokemon Sword and Shield Ultimate Plus is a revolutionary GBA demake for the respective Gen VIII Switch title/s. The hack was originally developed by **PCL.g** and **Jeanstars**; then later translated and updated by **Phantonomy**; keeping it as close to the original source material as possible.
 
 At the time of writing, no POC guide exists, hence the guide, so first and foremost, I apologise for any inaccuries you may come across. These findings are mostly from the wiki created by **Phantonomy** and from my own testing whilst creating the set and subset. For those looking for a less 'wordy' and more DIY guide, here's a link to the [wiki](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/).
@@ -14,7 +11,6 @@ You thought Unbound was a grind? Good luck to all you brave (and poor) souls who
 *Raid Dens: "Hold my beer".*
 
 Thanks, RyCuLe.
-</details>
 
 ***
 
@@ -37,9 +33,15 @@ Thanks, RyCuLe.
 
 ***
 
-# 3) Tips
+# 3) Maps
+
 <details>
-  <summary>Tips</summary> 
+  <summary>Maps</summary>
+</details>
+
+***
+
+# 4) Tips
 
 1. Prior to the first badge, as with most POCs (if not all), is the most harrowing part of this hack. To make life a little easier, EXP Share is automatically enabled and furthermore, you can find a Lucky Egg relatively early within Wild Area 1 SE (refer to the included maps if the location naming conventions are a little on the confusing side).
 
@@ -51,24 +53,241 @@ Thanks, RyCuLe.
 
 5. The game features both day/night and a weather cycle. I'm not sure exactly which Pokemon appear at specific times, but I'm going to assume it stays fairly accurate to the original game. Feel free to use the RTC if you're struggling to find a specific 'mon at a certain time.
 
-6. Raid Den strategies are key to efficiently completing this POC. Ensure you save before activating one as a certain Pokemon are only found within.
+6. Raid Den strategies are key to efficiently completing this POC. Save scumming is highly recommended to ensure you get the right Pokemon show up. Do NOT waste time catching a Raid Den mon that can be caught elsewhere. Instead, catch only the Pokemon that are exclusive to Dens as listed in the guide below. Again, feel free to abuse the RTC.
 
 7. In the early game, Zigzagoon/Linoone with Pickup are your best friends (Thievul can also be useful). The first two sections require some evolution stones which aren't available to buy until after you obtain your second badge. Keep a Zigzagoon/Linoone on your team (or multiple) to ensure you collect enough stones, Rare Candies and Nuggets whilst grinding out levels. Thievul learns Thief just after evolving, this will enable you to pickpocket Clefairy for their 5% hold Moon Stone, which *could* be a quicker alternative than Pickup.
-</details>
-
-***
-
-# 4) Maps
-
-<details>
-  <summary>Maps</summary>
-</details>
 
 ***
 
 # 5) Guide
 <details>
   <summary>Pre-Badge 1</summary>
+<br>
+<p>The moment you've all been dreading... and if you haven't thus far, you soon will be.</p>
+
+<p>There are 9 Starters to fully evolve, none of which make it into the top 5 highest levels for this section. Yikes. In addition to this, there's also some Pokemon which have evolution stone and happiness requirements. Daunting, I know. Here's some extra information regarding the aforementioned.
+</p>
+
+**<u>5 Highest Levels</u>**\
+● Salamence [50]\
+● Klinklang [49]\
+● Noivern [48]\
+● Hatterene [42]\
+● Mr. Rime [42]
+
+**<u>Trades</u>**\
+● Piplup for Eevee on Route 1\
+● Chikorita for Eldegoss in Wedgehurst\
+● Cyndaquil for Carkol on Route 2\
+● Totodile for Drednaw in Wild Area 1\
+● Treecko for Girafarig in Wild Area 1\
+● Torchic for Diglett in Motostoke\
+● Fennekin for Greedent in Motostoke\
+● Shinx for Yamper on Route 3
+
+**<u>Gift Pokemon</u>**\
+● Rockruff <>\
+● Porygon
+
+**<u>Item Evolutions</u>**\
+● Umbreon [Moon]\
+● Clefable [Moon]\
+● Nidoking [Moon]\
+● Nidoqueen [Moon]\
+● Espeon [Sun]\
+● Bellossom [Sun]\
+● Heliolisk [Sun]\
+● Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 1/4]
+
+**<u>Happiness Evolutions</u>**\
+● Snorlax\
+● Lopunny\
+● Roselia\
+● Togetic\
+● Sudowoodo
+
+**<u>Key/Helpful Items</u>**\
+● Leaf Stone\
+● Drake Fossil\
+● Fish Fossil\
+● Lucky Egg\
+● Fly Map
+
+**<u>Total Registered Pokemon</u>**\
+Pre Badge 1 = 258
+
+That's the formalities out of the way; let's get this started, shall we?
+
+### **<u>Postwick</u>**
+● Starter I -> Starter II [16] -> Starter III [35]
+
+### **<u>Route 1</u>**
+● Skwovet -> Greedent [24]\
+● Wooloo -> Dubwool [24]\
+● Caterpie -> Metapod [7] -> Butterfree [10]\
+● Hoothoot -> Noctowl [20]\
+● Blipbug -> Dottler [10] -> Orbeetle [30]\
+● Rookidee -> Corvisquire [18] -> Corviknight [38]\
+● Nickit -> Thievul [18]\
+● Piplup {Trade} -> Prinplup [16] -> Empoleon [36]
+
+### **<u>Wedgehurst</u>**
+● Chikorita {Trade} -> Bayleef [16] -> Meganium [32]
+
+### **<u>Route 2</u>**
+● Seedot -> Nuzleaf [14]\
+● Lotad -> Lombre [14]\
+● Yamper -> Boltund [25]\
+● Chewtle -> Drednaw [22]\
+● Purrloin -> Liepard [20]\
+● Zigzagoon (G) -> Linoone (G) [20] -> Obstagoon [35]\
+● Arrokuda {Old Rod} -> Barraskewda [26]\
+● Bidoof {Old Rod} -> Bibarel [15]\
+● Cyndaquil {Trade} -> Quilava [14] -> Typhlosion [36]
+
+### **<u>Wild Area 1 (Plains) SW</u>**
+● Doduo -> Dodrio [31]\
+● Gastly -> Haunter [25]\
+● Bunnelby -> Diggersby [20]\
+● Exeggcute\
+● Girafarig\
+● Eevee -> Sylveon [Move: FairyType]\
+--------------> Umbreon [Moon]\
+--------------> Espeon [Sun]\
+● Patrat -> Watchog [20]\
+● Lillipup -> Herdier [16] -> Stoutland [32]\
+● Flabebe -> Floette [19]\
+● Skiddo -> Gogoat [32]\
+● Taillow -> Swellow [22]\
+● Gossifleur -> Eldegoss [20]\
+● Trubbish -> Garbodor [36]\
+● Wooper {Old Rod} -> Quagsire [20]\
+● Shellder {Old Rod}\
+● Totodile {Trade} -> Croconaw [18] -> Feraligatr [30]
+
+### **<u>Wild Area 1 (Plains) NW</u>**
+● Pikachu\
+● Ekans -> Arbok [22]\
+● Gothita -> Gothorita [32] -> Gothitelle [41]\
+● Deerling -> Sawsbuck [34]\
+● Nincada -> Ninjask [20 & Random]\
+● Nidoran f -> Nidorina [16] -> Nidoqueen [Moon]\
+● Dedenne\
+● Ralts -> Kirlia [20] -> Gardevoir [30]\
+● Solosis -> Duosion [32] -> Reuniclus [41]\
+● Bounsweet -> Steenee [18] -> Tsreena [Move: Stomp]\
+● Grubbin -> Charjabug [20] -> Vikavolt [Thunder]\
+● Scraggy -> Scrafty [39]\
+● Tentacool {Old Rod} -> Tentacruel [30]
+
+### **<u>Wild Area 1 (Plains) NE</u>**
+● Nidoran m -> Nidorino [16] -> Nidoking [Moon]\
+● Clefairy -> Clefable [Moon]\
+● Oddish -> Gloom [21] -> Bellossom [Sun]\
+● Munchlax -> Snorlax [Happiness]\
+● Natu -> Xatu [25]\
+● Mareep -> Flaafy [15] -> Ampharos [30]\
+● Buneary -> Lopunny [Happiness]\
+● Combee -> Vespiquen [21 & Female] <>\
+● Croagrunk -> Toxicroak [37]\
+● Wingull -> Pelipper [25]\
+● Slakoth -> Vigaroth [18] -> Slaking [36]\
+● Budew -> Roselia [Happiness]\
+● Treecko {Trade} -> Grovyle [16] -> Sceptile [36]
+
+* Leaf Stone
+* Drake Fossil
+
+### **<u>Wild Area 1 (Plains) SE</u>**
+● Elekid -> Electabuzz [Happiness]\
+● Tauros\
+● Togepi -> Togetic [Happiness]\
+● Bonsly -> Sudowoodo [Happiness] <>\
+● Shuckle\
+● Meditite -> Medicham [37]\
+● Elektrike -> Manectric [26]\
+● Kecleon\
+● Inkay -> Malamar [30]\
+● Helioptile -> Heliolisk [Sun]\
+● Stufful -> Bewear [27]
+
+* Lucky Egg
+
+### **<u>Wild Area 2 (Flowers)</u>**
+● Koffing -> Weezing (G) [35]\
+● Growlithe\
+● Tyrogue -> Hitmonlee [20 & Attack > Defence]\
+‐-----------------> Hitmonchan [20 & Attack < Defence]\
+------------------> Hitmontop [20 & Attack = Defence]\
+● Tropius\
+● Fletchindr -> Talonflame [35]\
+● Timburr -> Gurdurr [25]\
+● Venipede -> Whirlipede [22] -> Scolipede [30]\
+● Beedrill\
+● Trumbeak -> Toucannon [28]
+
+* Fish Fossil
+
+### **<u>Motostoke</u>**
+● Torchic {Trade} -> Combusken [16] -> Blaziken [36]\
+● Fennekin {Trade} -> Braixen [16] -> Delphox [36]\
+● Rockruff {Gift} <> -> Lycanroc [25]
+
+### **<u>Route 3</u>**
+● Machop -> Machoke [28]\
+● Klink -> Klang [38] -> Klinklang [49]\
+● Sizzlipede -> Centiskorch [28]\
+● Cherubi -> Cherrim [25]\
+● Pancham -> Pangoro [32]\
+● Shinx {Trade} -> Luxio [15] -> Luxray [30]
+
+* Fly Map
+
+### **<u>Galar Mine W (R3 -> R4)</u>**
+● Rolycoly -> Carkol [18] <> -> Coalossal [34]\
+● Diglett -> Dugtrio [26]\
+● Hippopotas -> Hippowdon [34]\
+● Roggenrola -> Boldore [25]\
+● Noibat -> Noivern [48]\
+● Drilbur -> Excadrill [31]\
+● Clawitzer {Old Rod}
+
+### **<u>Route 4</u>**
+● Milcery\
+● Pumpkaboo\
+● Meowth (G) -> Perrserker [28]
+
+### **<u>Turffield</u>**
+● Porygon {Gift}
+
+### **<u>Raid Dens</u>**
+● Hatenna -> Hattrem [32] -> Hatterene [42]\
+● Shelmet\
+● Foongus -> Amoonguss [39]\
+● Meowth -> Persian [28]\
+● Pidove -> Tranquill [21] -> Unfezant [32]\
+● Sandile -> Krokorok [29] -> Krookodile [40]\
+●Joltik -> Galvantula [36]\
+● Toxel -> Toxtricity [30]\
+● Applin\
+● Wishiwashi\
+● Cutiefly -> Ribombee [25]\
+● Pichu\
+● Mime Jr. -> Mr. Mime (G) [Move: Mimic] -> Mr. Rime [42]\
+● Daramuka (G)\
+● Yamask (G) -> Runerigus [???]\
+● Ponyta (G) -> Rapidash (G) [40]\
+● Abra -> Kadabra [16]\
+● Castform\
+● Bagon -> Shelgon [30] -> Salamence [50]\
+● Riolu -> Lucario [Happiness]\
+● Sewaddle -> Swadloon [20] -> Leavanny [Happiness]
+
+### **<u>Player Choice</u>**
+● Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 1/4]
+
+### Turffield: Grass Badge
+You've made it this far, I'm impressed! Once you have all 258 Pokemon, go ahead and challenge Milo.
 </details>
 
 <details>
