@@ -2,6 +2,8 @@
 <img src="https://github.com/user-attachments/assets/cd04b49e-341c-4b83-9793-fcb1d493a6dd" width="720">
 </p>
 
+Guide by [ImStef](https://retroachievements.org/user/ImStef)
+
 # Overview
 
 |   |   |
@@ -16,10 +18,6 @@
 > * This game does not feature an auto-save option. In order to save, you need to pull up your phone and choose the save option.
 > * When reloading, the game will sometimes put you back at pre-selected areas not far from where you saved. Sometimes, this will remove certain collectibles from your inventory. Make sure to double check these!
 > * I had a single instance where a collectible achievement didn't unlock after I grabbed it for the first time (Frozen Waters). Thankfully, I had a nearby save. If you want to be cautious, always save before grabbing a collectible.
-
-##
-
-Guide by [ImStef](https://retroachievements.org/user/ImStef)
 
 ***
 
