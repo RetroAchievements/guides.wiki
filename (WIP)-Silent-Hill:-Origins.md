@@ -276,6 +276,11 @@ This will unlock after chatting with Lisa inside the theater.
 _Take the Service Pistol._
 </pre></big>
 
+This weapon can be found in the Director's Office of the Artaud Theater.
+
+<img src="https://github.com/user-attachments/assets/394370ef-8f14-49ef-8bd2-d871ad4c88b4" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339498.png">
 
@@ -284,6 +289,24 @@ _Take the Service Pistol._
 _Unlock the door with two square holes without accessing the Balcony Corridor in Artaud Theater. (Starting on the first Ariel)_
 </pre></big>
 
+`MISSABLE`
+
+This achievement requires you to perform a speedrun skip to get past the specified door with only the Sun Totem in your inventory. Thankfully, this skip is extremely easy to pull off and only takes a few minutes to earn this achievement.
+
+[Video Guide](https://youtu.be/_6oGnCshrA8)
+
+##
+
+* The path starts as soon as you step foot in the hallway outside of the dressing rooms, green room, etc. When you take a few steps in, the mannequin (Ariel) inside will come to life and attack you.
+* After dealing with it, make your way down to the Director's Office in the same hallway and grab the Sun Totem from inside.
+* Go back to where you dispatched the first Ariel and enter the Men's Dressing Room. Interact with the mirror inside to travel to the otherworld.
+* Exit the room and make your way to the south-east staircase (just right of the Cloak Room on the map).
+* Climb to the top and enter the next room where the door we're looking for is located.
+* Deal with the Ariel, then slot the Sun Totem into the right hole.
+* Now, to perform the skip, all you need to do is go back to the staircase and immediately re-enter the room with the door. That's it.
+* The door will unlock and you can walk right through for your achievement!
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/345357.png">
 
@@ -324,6 +347,11 @@ _Take the Falsehood Piece in Artaud Theatre._
 _Take the Hunting Rifle._
 </pre></big>
 
+This weapon can be found in the hallway outside of the 2F Storage Otherworld in Artaud Theater.
+
+<img src="https://github.com/user-attachments/assets/e8cd1d52-f8dc-4616-9f51-880ebdd74c57" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339504.png">
 
@@ -822,6 +850,30 @@ As soon as you enter the apartment, make your way to the bedroom with the corpse
 `#23) Technician's Warning - Curtain Control`
 
 <img src="https://github.com/user-attachments/assets/0fb4902a-229d-484b-8e23-5cdce3d0bf73" width="480"> <img src="https://github.com/user-attachments/assets/abee9380-428f-4fa6-9088-8144b115f786" width="480">
+
+***
+
+`#24) Handwritten Diary Page - Director's Office`
+
+<img src="https://github.com/user-attachments/assets/3d56297f-baf9-4df1-8a3b-094926556eb5" width="480"> <img src="https://github.com/user-attachments/assets/394370ef-8f14-49ef-8bd2-d871ad4c88b4" width="480">
+
+***
+
+`#25) Production Notes - Men's Dressing Room`
+
+<img src="https://github.com/user-attachments/assets/6f0c13c1-475c-4612-a79f-c77852473609" width="480"> <img src="https://github.com/user-attachments/assets/d6fca6a5-05b0-4b44-8d6b-5daf1e8429a6" width="480">
+
+***
+
+`#26) Wiring Notes - 2F Lighting Box`
+
+<img src="https://github.com/user-attachments/assets/7d76e0af-3c50-4f04-a4c2-45f7c0d44f50" width="480"> <img src="https://github.com/user-attachments/assets/ff7c135e-1fc9-431b-92aa-0bcfd821f6d3" width="480">
+
+***
+
+`#27) Sketches - 2F Costume Storage`
+
+<img src="https://github.com/user-attachments/assets/20575869-c2a1-4e16-bfcb-024d4ae5a824" width="480"> <img src="https://github.com/user-attachments/assets/2cf85e0c-dfa7-429e-b765-17f7336f9c5a" width="480">
 
 ***
 
