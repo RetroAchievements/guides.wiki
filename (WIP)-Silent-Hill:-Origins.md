@@ -303,6 +303,19 @@ This weapon can be found in the Director's Office of the Artaud Theater.
 <img src="https://github.com/user-attachments/assets/394370ef-8f14-49ef-8bd2-d871ad4c88b4" width="480">
 
 ***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339503.png">
+
+<big><pre>
+[Hunting Rifle (5)](https://retroachievements.org/achievement/306786)
+_Take the Hunting Rifle._
+</pre></big>
+
+This weapon can be found in the hallway outside of the 2F Storage Otherworld in Artaud Theater.
+
+<img src="https://github.com/user-attachments/assets/e8cd1d52-f8dc-4616-9f51-880ebdd74c57" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339498.png">
 
@@ -330,14 +343,6 @@ This achievement requires you to perform a speedrun skip to get past the specifi
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/345357.png">
-
-<big><pre>
-[Alien Technology (5)](https://retroachievements.org/achievement/306782)
-_Kill 50 enemies using the Tesla Rifle without returning to the main menu._
-</pre></big>
-
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339500.png">
 
 <big><pre>
@@ -345,6 +350,20 @@ _Kill 50 enemies using the Tesla Rifle without returning to the main menu._
 _Solve the theater spotlight puzzle._
 </pre></big>
 
+You'll find this puzzle once you have access to the catwalk in the Artaud Theater. Simply solve the puzzle to earn the achievement!
+
+<details>
+  <summary>Theater Spotlights</summary>
+
+* A = 500
+* B = 125
+* C = 750
+* D = 250
+
+Once you have all four properly set, head to the end of the catwalk and interact with the panel. Pull the lever on the right side all the way down.
+</details>
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339501.png">
 
@@ -361,19 +380,6 @@ _Kill Caliban without taking damage and without equipping an unlockable weapon i
 _Take the Falsehood Piece in Artaud Theatre._
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339503.png">
-
-<big><pre>
-[Hunting Rifle (5)](https://retroachievements.org/achievement/306786)
-_Take the Hunting Rifle._
-</pre></big>
-
-This weapon can be found in the hallway outside of the 2F Storage Otherworld in Artaud Theater.
-
-<img src="https://github.com/user-attachments/assets/e8cd1d52-f8dc-4616-9f51-880ebdd74c57" width="480">
-
-***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339504.png">
 
@@ -718,6 +724,14 @@ _Kill 25 enemies using the Fire Axe without returning to the main menu._
 _Kill 25 enemies using the Great Cleaver without returning to the main menu._
 </pre></big>
 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/345357.png">
+
+<big><pre>
+[Alien Technology (5)](https://retroachievements.org/achievement/306782)
+_Kill 50 enemies using the Tesla Rifle without returning to the main menu._
+</pre></big>
+
 # Collectible Guide
 
 ##
@@ -899,6 +913,20 @@ As soon as you enter the apartment, make your way to the bedroom with the corpse
 
 ***
 
+`#28-30) Repression and Coercion, Astral Projection: The Perfect Assassin? + An Id Torn in Two - Stage Otherworld (Library)`
+
+Once you've located the stage controls, set Scenery to the 3rd lever, and Props to the 1st. Enter the mirror to find all 3 on the table.
+
+<img src="https://github.com/user-attachments/assets/771defa2-ebe8-45c2-bcbc-86b5a848fb2e" width="480">
+
+***
+
+`#31) Manifestation of Delusions - Stage Otherworld (Library)`
+
+From the previous notes, head towards the balcony just past the table and turn to your right.
+
+<img src="https://github.com/user-attachments/assets/9d44a7d6-a3d3-40c0-afac-9af301ea122f" width="480">
+
 </details>
 
 # Puzzle Solutions
@@ -921,4 +949,15 @@ Push the buttons in this order: 1, 1, 3, 3, 5, 5.
 <details>
   <summary>Miniature Dolls Puzzle</summary>
 Green, blue, blue, red, yellow.
+</details>
+
+<details>
+  <summary>Theater Spotlights</summary>
+
+* A = 500
+* B = 125
+* C = 750
+* D = 250
+
+Once you have all four properly set, head to the end of the catwalk and interact with the panel. Pull the lever on the right side all the way down.
 </details>
