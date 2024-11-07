@@ -407,6 +407,11 @@ After defeating Caliban, this will be on the floor in front of you. Scoop it up 
 _Take the Assault Rifle._
 </pre></big>
 
+This weapon can be found on the cardboard cutout in Andy's Book Store.
+
+<img src="https://github.com/user-attachments/assets/d6116625-3cbd-4297-9ad8-b0a03f9e8dfa" width="480"> <img src="https://github.com/user-attachments/assets/0402d2ee-dad8-498c-a0d0-860ce31a1c5e" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339505.png">
 
@@ -945,8 +950,52 @@ Once you've located the stage controls, set Scenery to the 3rd lever, and Props 
 From the previous notes, head towards the balcony just past the table and turn to your right.
 
 <img src="https://github.com/user-attachments/assets/9d44a7d6-a3d3-40c0-afac-9af301ea122f" width="480">
+</details>
+
+<details>
+  <summary>Streets (Post-Theater)</summary>
+
+#32) Closed Case - Public Records
+
+Under 2 piles of Rifle Ammo.
+
+<img src="https://github.com/user-attachments/assets/ee3562d3-d4e6-4ae3-87a9-09a641144da1" width="480"> <img src="https://github.com/user-attachments/assets/cb200c8c-0812-4530-aee2-1cc677ec5d17" width="480">
+
+***
+
+`#33) Altered Police Report - Public Records`
+
+Under 2 piles of Service Pistol Ammo.
+
+<img src="https://github.com/user-attachments/assets/5796b8a7-ba38-4a5d-81f2-7c2f98004fc5" width="480"> <img src="https://github.com/user-attachments/assets/210301a7-e285-47cb-ba52-73e2311e64bb" width="480">
+
+***
+
+`#34) Shop Note - Andy's Book Store`
+
+<img src="https://github.com/user-attachments/assets/5efea8bd-6b1b-4b5b-9f86-17a5deba7133" width="480"> <img src="https://github.com/user-attachments/assets/a2b33929-602c-4553-80ee-32bcbf6d6945" width="480">
+
+***
+
+`#35) Till Receipt - General Store`
+
+On the counter, across from the save location.
+
+<img src="https://github.com/user-attachments/assets/0edad645-4c2a-4a06-931b-9ceac2b6f0bc" width="480"> <img src="https://github.com/user-attachments/assets/3bc52e6f-a52b-4bad-a249-fc70860a9523" width="480">
+</details>
+
+<details>
+  <summary>Riverside Motel</summary>
+
+`#36) Guest Register - Reception`
+
+<img src="https://github.com/user-attachments/assets/3648d2b7-2075-4723-9e16-065d7c9f73ea" width="480"> <img src="https://github.com/user-attachments/assets/3e8c84bb-ad31-46fa-8943-1fe2a9e78b37" width="480">
+
+***
 
 </details>
+
+***
 
 # Puzzle Solutions
 
@@ -979,4 +1028,9 @@ Green, blue, blue, red, yellow.
 * D = 250
 
 Once you have all four properly set, head to the end of the catwalk and interact with the panel. Pull the lever on the right side all the way down.
+</details>
+
+<details>
+  <summary>Book Store Cash Register</summary>
+213
 </details>
