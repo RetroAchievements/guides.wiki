@@ -1703,7 +1703,9 @@ None
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/df5e164f-eedc-4da5-932a-fe550364a55b) Turn 2:\
 ![T-Red](https://github.com/user-attachments/assets/4d5b11e0-0d08-4151-9d0c-bb7eefc6616b) Thief, on the lower-left side of the map.\
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/7ef8d136-7a2a-49f3-b93d-74bdae0d0829) When moving towards the top part of the map, designated by the orange line:\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer (Sage, Boss), 2x Myrmidons, 1x Knight, 1x Priest on the north edge of the map; 1x Soldier and 1x Mage to the south and to the lower-left side of the map; 2x Knights to the left side of the map; 
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer (Sage, Boss), 2x Myrmidons, 1x Knight, 1x Priest on the north edge of the map;\
+1x Soldier and 1x Mage, both to the south and to the lower-left side of the map;\
+2x Knights to the left side of the map; 
 
 **Boss**
 
@@ -2312,6 +2314,21 @@ None
 2x Ravens, in the same location as the Orange reinforcement.
 
 **Boss**
+
+![Small_portrait_seeker_fe09](https://github.com/user-attachments/assets/4d129171-118d-433c-af40-509f602f1653) Seeker
+
+| **Unit Type** | ![Laguz](https://github.com/user-attachments/assets/cde5168e-0597-486a-b654-0de78401f738) Laguz | ![Bird](https://github.com/user-attachments/assets/343989af-3a5d-450e-aed2-d29f731808b8) Bird |
+|:-----|:-----|:-----|
+
+| **Raven Lv 8** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Hard Difficulty** | 36 | 17 | 4 | 17 | 18 | 11 | 12 | 10 | 19 | 16 | 8 |
+
+| **Equipment** | ![Beak (Grey)](https://github.com/user-attachments/assets/9a1bf396-abe9-498c-b5ea-1d0784a29f8d) Beak | ![Blue Gem](https://github.com/user-attachments/assets/785110ea-4468-4c2c-ab93-ce439e68301d) Blue Gem | ![Demi Band](https://github.com/user-attachments/assets/7d19282c-0a13-43d4-bd3c-7886104b2446) Demi Band | ![Elixir](https://github.com/user-attachments/assets/d539ddf3-7c3f-4120-9df7-384a150cd210) Elixir |
+|:-----|:-----|:-----|:-----|:-----|
+
+| **Skills** | ![Miracle](https://github.com/user-attachments/assets/46ce18cd-c46a-4be3-afe0-08793f298fdd) Miracle | ![Corrosion](https://github.com/user-attachments/assets/b7f8ccc4-3ceb-4548-8646-bffcb8c92060) Corrosion |
+|:-----|:-----|:-----|
 
 #
 
