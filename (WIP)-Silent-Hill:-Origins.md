@@ -993,6 +993,13 @@ On the counter, across from the save location.
 
 ***
 
+`#37) To My Beloved Wife - Room 306 Otherworld`
+
+<img src="https://github.com/user-attachments/assets/4c28b13f-c521-4fc6-990a-d21489d02b44" width="480"> <img src="https://github.com/user-attachments/assets/8798c55d-0e87-49ea-aea6-644ec57ce824" width="480">
+
+***
+
+
 </details>
 
 ***
