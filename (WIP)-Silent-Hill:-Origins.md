@@ -420,7 +420,12 @@ This weapon can be found on the cardboard cutout in Andy's Book Store.
 _Take the Redeemer._
 </pre></big>
 
-    
+The final weapon of the game can be found in 1F Room 108 at the Riverside Motel.
+
+<img src="https://github.com/user-attachments/assets/757fa1a4-b800-406e-a363-6d8eefdb1d23" width="480"> <img src="https://github.com/user-attachments/assets/c77949f7-b4ef-42f0-82a9-b25f67f379af" width="480">
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339506.png">
 
 <big><pre>
@@ -428,6 +433,53 @@ _Take the Redeemer._
 _Look through a specific peephole in Riverside Motel._
 </pre></big>
 
+`MISSABLE`
+
+This is found at the very end of the Maintenance Tunnel in the Riverside Hotel, when the camera transitions to show you a note and a key lying on the table. On the left side of the screen will be a hard-to-see peephole you can interact with. I'm looking at it in the screenshot below.
+
+<img src="https://github.com/user-attachments/assets/340dafe0-f290-45af-be68-1710744324b1" width="480">
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339520.png">
+
+<big><pre>
+[The Butcher (10)](https://retroachievements.org/achievement/306803)
+_Kill the Butcher without taking damage and without equipping an unlockable weapon in Riverside Motel._
+</pre></big>
+
+`MISSABLE` `COMBAT`
+
+> [!WARNING]  
+>Make a save before entering the Kitchen in the Riverside Motel!
+
+Once again, a boss fight with a very easy no damage. All you need to do is loop the Butcher around the long table in the center of the screen and take shots at him when you have a direct line of fire. I used the Rifle and it took exactly 13 shots to put him down. Even when he got close to me, he didn't really attempt to attack.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339508.png">
+
+<big><pre>
+[The Laundry (5)](https://retroachievements.org/achievement/306791)
+_Solve the Washing Machine Puzzle in Riverside Motel._
+</pre></big>
+
+`STORY RELATED`
+
+This puzzle can be found in the Laundromat (who would have though?) at the Riverside Motel. After completing the proper reset cycle, the achievement will unlock.
+
+<details>
+  <summary>Washing Machine</summary>
+
+Going left to right counter-clockwise, press the symbols in this order:
+
+* 3rd symbol
+* 5th symbol
+* 1st symbol
+* Last symbol
+</details>
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339507.png">
 
@@ -436,14 +488,11 @@ _Look through a specific peephole in Riverside Motel._
 _You have a habit of popping up where you're not wanted, Mr. Grady. Isn't it time you left town?_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339508.png">
+`STORY RELATED`
 
-<big><pre>
-[The Laundry (5)](https://retroachievements.org/achievement/306791)
-_Solve the Washing Machine Puzzle in Riverside Motel._
-</pre></big>
+This will unlock after dropping down the hole in the 2F Cleopatra Room at the Riverside Motel.
 
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339509.png">
 
@@ -530,14 +579,6 @@ _Take the Room 502 key._
 <big><pre>
 [Ruff Ruff (25)](https://retroachievements.org/achievement/306802)
 _Get the UFO Ending._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339520.png">
-
-<big><pre>
-[The Butcher (10)](https://retroachievements.org/achievement/306803)
-_Kill the Butcher without taking damage and without equipping an unlockable weapon in Riverside Motel._
 </pre></big>
 
     
@@ -683,6 +724,9 @@ _Finish the game collecting more than 300 items._
 [Sprinter (25)](https://retroachievements.org/achievement/306821)
 _Finish the game in less than 2 hours._
 </pre></big>
+
+
+***
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339539.png">
@@ -993,13 +1037,67 @@ On the counter, across from the save location.
 
 ***
 
-`#37) To My Beloved Wife - Room 306 Otherworld`
+`#37) To My Beloved Wife - 1F Room 306 Otherworld`
 
 <img src="https://github.com/user-attachments/assets/4c28b13f-c521-4fc6-990a-d21489d02b44" width="480"> <img src="https://github.com/user-attachments/assets/8798c55d-0e87-49ea-aea6-644ec57ce824" width="480">
 
 ***
 
+`#38) Note on the Ritual - 1F Room 503`
 
+<img src="https://github.com/user-attachments/assets/2bda8a73-e740-47f5-a2e7-36a9001e3d3a" width="480"> <img src="https://github.com/user-attachments/assets/a7767549-a502-4274-99cd-020c122d2f9d" width="480">
+
+***
+
+`#39) Janitor's Note - Maintenance Room`
+
+<img src="https://github.com/user-attachments/assets/09f29351-f19c-4e84-a55d-68faeb329047" width="480"> <img src="https://github.com/user-attachments/assets/83795100-ba9e-40d5-adcc-079ad1d6111a" width="480">
+
+***
+
+`#40) Shotgun Photo - Maintenance Tunnel`
+
+<img src="https://github.com/user-attachments/assets/860b92e2-dac5-4be0-83da-17ce28b4d195" width="480"> <img src="https://github.com/user-attachments/assets/bef732ba-95de-4789-b6a8-870a824ea0ba" width="480">
+
+***
+
+`#41) Duty Log - Manager's Office`
+
+<img src="https://github.com/user-attachments/assets/85b527f6-2552-47f9-afda-e837ba8903bc" width="480"> <img src="https://github.com/user-attachments/assets/240eee1b-c28c-4e08-92d2-4e6f448afc07" width="480">
+
+***
+
+`#42) To My Absent Wife - Diner`
+
+<img src="https://github.com/user-attachments/assets/a2aa1437-0042-4755-a043-1f93eb05b0d1" width="480"> <img src="https://github.com/user-attachments/assets/21f6e59d-05f9-440f-a27b-d1303459d169" width="480">
+
+***
+
+`#43) Washing Machine Manual - Laundromat`
+
+On the ironing board across from the active washing machine. This one can be very hard to see in the dark.
+
+<img src="https://github.com/user-attachments/assets/9e96e097-23a6-4855-a2eb-d419e54f980a" width="480"> <img src="https://github.com/user-attachments/assets/c76e37b8-f3bd-48a4-b683-6fe164391f0d" width="480">
+
+***
+
+`#44) Snakebite Photo - 2F Cleopatra Room`
+
+<img src="https://github.com/user-attachments/assets/0528c03e-4079-4300-9346-c918a3ea47cd" width="480"> <img src="https://github.com/user-attachments/assets/2ddf077d-1017-459e-882e-1c1a4ba45f43" width="480">
+
+***
+
+`#45) Telegram - 1F Rose Suite`
+
+<img src="https://github.com/user-attachments/assets/cce316ca-f7d7-4b1a-8dae-19dcec90f5a5" width="480"> <img src="https://github.com/user-attachments/assets/1ffefb7c-14da-4c44-88b1-397607730fce" width="480">
+
+***
+
+`#46) Overdose Photo - Rose Suite Otherworld`
+
+<img src="https://github.com/user-attachments/assets/071eac16-a42a-4b6f-99d5-1dacbb480fc7" width="480"> <img src="https://github.com/user-attachments/assets/078158a4-c7e0-43e7-ac38-fa8ae7a99829" width="480">
+
+***
 </details>
 
 ***
@@ -1040,4 +1138,15 @@ Once you have all four properly set, head to the end of the catwalk and interact
 <details>
   <summary>Book Store Cash Register</summary>
 213
+</details>
+
+<details>
+  <summary>Washing Machine</summary>
+
+Going left to right counter-clockwise, press the symbols in this order:
+
+* 3rd symbol
+* 5th symbol
+* 1st symbol
+* Last symbol
 </details>
