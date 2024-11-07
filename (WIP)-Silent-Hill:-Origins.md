@@ -501,6 +501,11 @@ This will unlock after dropping down the hole in the 2F Cleopatra Room at the Ri
 _Take the Wedding Ring._
 </pre></big>
 
+`STORY RELATED`
+
+This will unlock after cracking open the Jewel Heart in the Maintenance Room of the Riverside Motel.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339510.png">
 
@@ -509,6 +514,16 @@ _Take the Wedding Ring._
 _Solve the Rotary Calendar Puzzle and unlock the key._
 </pre></big>
 
+`STORY RELATED`
+
+This will unlock after freeing the Room 500 key in the Riverside Motel Reception.
+
+<details>
+  <summary>Rotary Calendar</summary>
+06 12 1961
+</details>
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339511.png">
 
@@ -517,6 +532,20 @@ _Solve the Rotary Calendar Puzzle and unlock the key._
 _Kill Sad Daddy without taking damage and without equipping an unlockable weapon in Riverside Motel._
 </pre></big>
 
+`MISSABLE` `COMBAT`
+
+> [!WARNING]  
+>Make a save right after entering Room 500 in the Riverside Motel!
+
+Compared to every other boss in the game, this is by far the hardest to no damage. Not because it's a difficult boss by any means, but because it's extremely easy for the boss to spit on you, especially after getting grabbed by his tentacles. I HIGHLY recommend using your Redeemer on this boss, as the final boss is much easier to no damage. The method that ended up working for me went as follows:
+
+* As soon as the fight starts, run to the left corner, pray the tentacles don't come down, and lay 4 Redeemer shots into him. If you go for 5+ you're very likely to get hit.
+* Run side to side and bait out his spit attack, then reload the Redeemer from your inventory.
+* Run to the right corner and repeat the last few steps.
+* Run to the left corner and repeat. You should now be out of Redeemer ammo.
+* Quickly switch to your Assault Rifle and lay roughly half of the clip into him to kill him.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339512.png">
 
@@ -525,6 +554,11 @@ _Kill Sad Daddy without taking damage and without equipping an unlockable weapon
 _Take the Truth Piece in Riverside Motel._
 </pre></big>
 
+`STORY RELATED`
+
+Like all of the other pieces, this will be on the floor in front of you after killing Sad Daddy.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339513.png">
 
@@ -533,6 +567,23 @@ _Take the Truth Piece in Riverside Motel._
 _Take the Present Piece in Alchemilla Hospital and solve the puzzle._
 </pre></big>
 
+`STORY RELATED`
+
+Immediately after the previous achievement, you'll find the final piece of the puzzle. Put the item together and watch the cutscene.
+
+<details>
+  <summary>Flauros Puzzle</summary>
+
+* Take the 3rd piece, rotate it twice.
+* R1
+* Take the 1st piece, rotate it twice.
+* R1
+* Take the 2nd piece, rotate it twice.
+* R1
+* Take the 4th piece, rotate it once.
+</details>
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339514.png">
 
@@ -541,6 +592,11 @@ _Take the Present Piece in Alchemilla Hospital and solve the puzzle._
 _What have you done? You broke the spell! Now she is free._
 </pre></big>
 
+`STORY RELATED`
+
+Exit the hospital after solving the Flauros Puzzle and watch the cutscene.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339515.png">
 
@@ -589,6 +645,11 @@ _Get the UFO Ending._
 _Kill 25 enemies. (No NG+)_
 </pre></big>
 
+`COMBAT`
+
+See **Twoback** for more info.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339522.png">
 
@@ -597,6 +658,11 @@ _Kill 25 enemies. (No NG+)_
 _Kill 50 enemies. (No NG+)_
 </pre></big>
 
+`COMBAT`
+
+See **Twoback** for more info.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339523.png">
 
@@ -605,6 +671,11 @@ _Kill 50 enemies. (No NG+)_
 _Kill 100 enemies. (No NG+)_
 </pre></big>
 
+`COMBAT`
+
+See **Twoback** for more info.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339524.png">
 
@@ -613,6 +684,11 @@ _Kill 100 enemies. (No NG+)_
 _Kill 175 enemies. (No NG+)_
 </pre></big>
 
+`COMBAT`
+
+See **Twoback** for more info.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339525.png">
 
@@ -621,6 +697,11 @@ _Kill 175 enemies. (No NG+)_
 _Kill 250 enemies. (No NG+)_
 </pre></big>
 
+`COMBAT`
+
+Unlike the item achievements, you will have to seriously go out of your way for this one. I killed 99% of enemies I came across, as well as a bit of farming during the street sections when I was exploring for items to collect, and even with all of that I still needed ~50-60 kills by the time I reached the Otherworld Streets section of the game. I highly recommend farming up to ~200-220 kills before you enter the Riverside Motel. Doing that should net you the 250, or at least close to, if you kill everything in the Motel. If you end up like me and still need kills by the time you hit the Otherworld Streets, I recommend running up and down Simons and farming Twobacks, as they can easily be melee stunlocked.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339526.png">
 
@@ -1098,6 +1179,30 @@ On the ironing board across from the active washing machine. This one can be ver
 <img src="https://github.com/user-attachments/assets/071eac16-a42a-4b6f-99d5-1dacbb480fc7" width="480"> <img src="https://github.com/user-attachments/assets/078158a4-c7e0-43e7-ac38-fa8ae7a99829" width="480">
 
 ***
+
+`#47) Stabbing Photo - 2F Nero Room Otherworld`
+
+<img src="https://github.com/user-attachments/assets/38e6584a-bbdd-4055-92bc-d853b5e5a6f0" width="480"> <img src="https://github.com/user-attachments/assets/75053a25-f120-4c68-930b-8f955c6231e1" width="480">
+
+***
+
+`#48) Broken Heart Photo - Maintenance Tunnel Otherworld`
+
+<img src="https://github.com/user-attachments/assets/c6fa7572-bada-4140-bdaa-26dd5a81ce61" width="480"> <img src="https://github.com/user-attachments/assets/f31eaef0-9a1a-417e-8261-87a231d52695" width="480">
+
+***
+
+`#49) To a Ghost - Maintenance Room Otherworld`
+
+<img src="https://github.com/user-attachments/assets/e0926d7a-6a89-408c-8d1c-e0b7c45b72b5" width="480"> <img src="https://github.com/user-attachments/assets/b8fb151c-59e6-4003-804c-8ec5d7d1a7b0" width="480">
+</details>
+
+<details>
+  <summary>Otherworld Streets</summary>
+
+`#50) Yellowed Page - Green Lion`
+
+<img src="https://github.com/user-attachments/assets/569b4380-f481-483b-ae2c-2a66346e4b90" width="480"> <img src="https://github.com/user-attachments/assets/c64ef3de-1a4c-43b3-9eec-07823352f7b9" width="480">
 </details>
 
 ***
@@ -1149,4 +1254,21 @@ Going left to right counter-clockwise, press the symbols in this order:
 * 5th symbol
 * 1st symbol
 * Last symbol
+</details>
+
+<details>
+  <summary>Rotary Calendar</summary>
+06 12 1961
+</details>
+
+<details>
+  <summary>Flauros Puzzle</summary>
+
+* Take the 3rd piece, rotate it twice.
+* R1
+* Take the 1st piece, rotate it twice.
+* R1
+* Take the 2nd piece, rotate it twice.
+* R1
+* Take the 4th piece, rotate it once.
 </details>
