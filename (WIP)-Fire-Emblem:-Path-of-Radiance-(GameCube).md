@@ -1095,6 +1095,7 @@ It is possible to learn as many Skills as their **Capacity (CAP)** can permit it
 
 Another important note is that, not only Skills require certain conditions, but can also have a probability on top of that that they can activate. Each Skill can have different formulas that determine what is the probability of their activation.
 
+**Standard Skills**
 | Skill | Description | Activation | CAP |
 |:-----|:-----|:-----|:-----:|
 | ![Adept](https://github.com/user-attachments/assets/6f9abd18-4461-4b99-b1ed-625bbbb678a1) Adept | Unit can make an extra attack | (SKL)% | 10 |
@@ -1126,6 +1127,8 @@ Another important note is that, not only Skills require certain conditions, but 
 | ![Vantage](https://github.com/user-attachments/assets/7d078659-acd0-42cf-9760-a52428f8c4f2) Vantage | Unit will always attack first |  | 10 |
 | ![Vigilance](https://github.com/user-attachments/assets/5460452f-0d18-4e0b-8977-0c7dbbb17472) Vigilance | Avoidability increased by 20 |  | 0 |
 | ![Wrath](https://github.com/user-attachments/assets/585a4d84-c8ac-4dfd-83db-2bf6a4bbfd4c) Wrath | When unit's HP is half, critical hit rate increased by 50% |  | 10 |
+
+**Mastery Skills**
 
 ## Forge
 
