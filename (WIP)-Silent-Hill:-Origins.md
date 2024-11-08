@@ -8,7 +8,7 @@ Guide by [ImStef](https://retroachievements.org/user/ImStef)
 
 |   |   |
 |:--|:--|
-|Set Difficulty|TBD. ~3-4, currently.|
+|Set Difficulty|TBD. ~3.5, currently.|
 |Approximate time to master|TBD.|
 |Minimum numbers of playthroughs needed|3 full, 1 partial.|
 |Number of missable achievements|8.|
@@ -1271,4 +1271,14 @@ Going left to right counter-clockwise, press the symbols in this order:
 * Take the 2nd piece, rotate it twice.
 * R1
 * Take the 4th piece, rotate it once.
+</details>
+
+***
+
+# Maps
+
+<details>
+  <summary>Streets (Pre-Hospital)</summary>
+
+<img src="https://github.com/user-attachments/assets/0ffddde9-a077-4107-955b-7f38ccbd552b" width="480">
 </details>
