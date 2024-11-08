@@ -8,10 +8,10 @@ Guide by [ImStef](https://retroachievements.org/user/ImStef)
 
 |   |   |
 |:--|:--|
-|Set Difficulty|TBD. ~3.5, currently.|
-|Approximate time to master|TBD.|
+|Set Difficulty|3.5/10|
+|Approximate time to master|8-12 hours.|
 |Minimum numbers of playthroughs needed|3 full, 1 partial.|
-|Number of missable achievements|8.|
+|Number of missable achievements|13. None of the weapon achievements are listed as missable on the official list, but you can definitely miss them.|
 |Does difficulty affect achievements?|No difficulty options.|
 
 # Roadmap
@@ -65,6 +65,8 @@ Alright, your last full playthrough. Now that you have the infinite ammo Tesla R
 
 Now that you have the Great Cleaver unlocked, you'll need play until you get 25 kills with it. If you're missing any other achievements by this point, now is the time to clean them up, as well. By the end of this step, you should have a brand new Mastery for your collection!
 
+***
+
 # Achievement Guide
 
 
@@ -75,6 +77,22 @@ Now that you have the Great Cleaver unlocked, you'll need play until you get 25 
 _Rescue Alessa from fire in less than 80 seconds._
 </pre></big>
 
+`MISSABLE`
+
+A near perfect run-through of this section takes ~50 seconds, so 80 is very generous. I'll outline the route below in text, but I'll also have a video guide listed if that's easier for you to visualize.
+
+[Video Guide](https://youtu.be/0dwSzXZleiI)
+
+* As soon as you enter the house, run up the stairs on your right.
+* Go through the door straight ahead of you.
+* Zigzag through the following furniture in a serpentine pattern, then simply walk up to Alessa.
+* Zigzag back through the furniture in the opposite direction.
+* After the cutscenes, curve around the chair on your left.
+* Curve around the couch on your right.
+* Turn left and go through the doorway.
+* Run straight, then hook a left and run out of the front door.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339482.png">
 
@@ -137,6 +155,8 @@ _Kill the first Straight-Jacket without taking damage and without equipping an u
 > [!WARNING]  
 > Make a save before entering the 1F Doctor's Office in the Hospital otherworld!
 
+[Video Guide](https://youtu.be/vsPjLeecMtI)
+
 This is an incredibly easy no damage achievement, as you can simply melee stunlock the Straight-Jacket to death. As soon as the fight starts, prep yourself to melee and attempt to start swinging. If it grabs on to you, don't mash! Just wait for the prompts to show up. If you hit both successfully the grab won't count as damage. Once it falls over, make sure to stomp it for a quick execution!
 
 ***
@@ -173,6 +193,8 @@ This will unlock after entering the door behind the counter in the butcher's.
 [Target Pistol (5)](https://retroachievements.org/achievement/306771)
 _Take the Target Pistol._
 </pre></big>
+
+`MISSABLE`
 
 You can find this in Cedar Grove Sanitarium's West Solarium.
 
@@ -267,6 +289,8 @@ _Kill Momma without taking damage and without equipping an unlockable weapon in 
 > [!WARNING]  
 > Make a save before entering the Female Seclusion in the Sanitarium Otherworld!
 
+[Video Guide](https://youtu.be/vsPjLeecMtI)
+
 Another pretty easy no damage achievement. There's plenty of room in the cell to run around and keep Momma on the opposite side of the room from you, even when she's attacking. I used the shotgun and it took about 10 or so shots to kill her.
 
 ***
@@ -304,6 +328,8 @@ This will unlock after chatting with Lisa inside the theater.
 _Take the Service Pistol._
 </pre></big>
 
+`MISSABLE`
+
 This weapon can be found in the Director's Office of the Artaud Theater.
 
 <img src="https://github.com/user-attachments/assets/394370ef-8f14-49ef-8bd2-d871ad4c88b4" width="480">
@@ -316,6 +342,8 @@ This weapon can be found in the Director's Office of the Artaud Theater.
 [Hunting Rifle (5)](https://retroachievements.org/achievement/306786)
 _Take the Hunting Rifle._
 </pre></big>
+
+`MISSABLE`
 
 This weapon can be found in the hallway outside of the 2F Storage in Artaud Theater Otherworld.
 
@@ -356,6 +384,8 @@ This achievement requires you to perform a speedrun skip to get past the specifi
 _Solve the theater spotlight puzzle._
 </pre></big>
 
+`STORY RELATED`
+
 You'll find this puzzle once you have access to the catwalk in the Artaud Theater. Simply solve the puzzle to earn the achievement!
 
 <details>
@@ -383,6 +413,8 @@ _Kill Caliban without taking damage and without equipping an unlockable weapon i
 > [!WARNING]  
 >Make a save before entering the ice cave scene on the Stage in the Theater!
 
+[Video Guide](https://youtu.be/vsPjLeecMtI)
+
 Another boss, another easy no damage achievement. Unlike the previous bosses, we're going to have to bait Caliban to attack before we shoot him. The best way is to get some distance, adjust your camera towards him, then run at him and to the side so he charge past you. Once he does, run up to him and load 2 shotgun blasts into his body. It took ~12-14 shots to put him down for good.
 
 ***
@@ -407,6 +439,8 @@ After defeating Caliban, this will be on the floor in front of you. Scoop it up 
 _Take the Assault Rifle._
 </pre></big>
 
+`MISSABLE`
+
 This weapon can be found on the cardboard cutout in Andy's Book Store.
 
 <img src="https://github.com/user-attachments/assets/d6116625-3cbd-4297-9ad8-b0a03f9e8dfa" width="480"> <img src="https://github.com/user-attachments/assets/0402d2ee-dad8-498c-a0d0-860ce31a1c5e" width="480">
@@ -419,6 +453,8 @@ This weapon can be found on the cardboard cutout in Andy's Book Store.
 [Redeemer (5)](https://retroachievements.org/achievement/306788)
 _Take the Redeemer._
 </pre></big>
+
+`MISSABLE`
 
 The final weapon of the game can be found in 1F Room 108 at the Riverside Motel.
 
@@ -452,6 +488,8 @@ _Kill the Butcher without taking damage and without equipping an unlockable weap
 
 > [!WARNING]  
 >Make a save before entering the Kitchen in the Riverside Motel!
+
+[Video Guide](https://youtu.be/vsPjLeecMtI)
 
 Once again, a boss fight with a very easy no damage. All you need to do is loop the Butcher around the long table in the center of the screen and take shots at him when you have a direct line of fire. I used the Rifle and it took exactly 13 shots to put him down. Even when he got close to me, he didn't really attempt to attack.
 
@@ -537,7 +575,9 @@ _Kill Sad Daddy without taking damage and without equipping an unlockable weapon
 > [!WARNING]  
 >Make a save right after entering Room 500 in the Riverside Motel!
 
-Compared to every other boss in the game, this is by far the hardest to no damage. Not because it's a difficult boss by any means, but because it's extremely easy for the boss to spit on you, especially after getting grabbed by his tentacles. I HIGHLY recommend using your Redeemer on this boss, as the final boss is much easier to no damage. The method that ended up working for me went as follows:
+[Video Guide](https://youtu.be/vsPjLeecMtI)
+
+Compared to most other bosses in the game, this is by far the hardest to no damage. Not because it's a difficult boss by any means, but because it's extremely easy for the boss to spit on you, especially after getting grabbed by his tentacles. I HIGHLY recommend using your Redeemer and Assault Rifle. The method that ended up working for me went as follows:
 
 * As soon as the fight starts, run to the left corner, pray the tentacles don't come down, and lay 4 Redeemer shots into him. If you go for 5+ you're very likely to get hit.
 * Run side to side and bait out his spit attack, then reload the Redeemer from your inventory.
@@ -605,6 +645,16 @@ Exit the hospital after solving the Flauros Puzzle and watch the cutscene.
 _Kill Alessa's Dream without taking damage and without equipping an unlockable weapon in Otherworld._
 </pre></big>
 
+`MISSABLE` `COMBAT`
+
+> [!WARNING]  
+>Make a save right after crawling through the long tunnel in the Green Lion!
+
+[Video Guide](https://youtu.be/vsPjLeecMtI)
+
+This is another boss that can cost you a few attempts, simply because of its wacky fire rain attack. The hitboxes on that attack are a bit wider than the circles on the floor, and it's very easy to accidentally walk into one or get cornered. My best recommendation is as soon as you see it prep for that attack, run a few steps in one direction, then quickly run in a different one. More often than not, this would trick the orbs into spawning behind me, allowing me to safely run in a small circle. I recommend using the Assault Rifle for this fight. It will take roughly 6 full clips to kill the boss.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339516.png">
 
@@ -613,6 +663,11 @@ _Kill Alessa's Dream without taking damage and without equipping an unlockable w
 _Get the Good Ending._
 </pre></big>
 
+`STORY RELATED`
+
+This is the default ending of the game and will unlock simply for defeating the final boss. You're locked into this one on your first playthrough no matter what you do.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339517.png">
 
@@ -621,6 +676,9 @@ _Get the Good Ending._
 _Get the Bad Ending._
 </pre></big>
 
+This ending is only possible on an NG+ save file. In order to earn the bad ending, you simply need to kill 100+ enemies, then kill Alessa's Dream. That's it!
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339518.png">
 
@@ -629,6 +687,11 @@ _Get the Bad Ending._
 _Take the Room 502 key._
 </pre></big>
 
+This key is required for the UFO ending and only spawns on an NG+ save file. You can find it as soon as you wake up in town. Run over to the Post Office and you'll notice a fire escape you can run up. Head to the top to find the key on the floor, next to a moth covered door.
+
+<img src="https://github.com/user-attachments/assets/f61ac97c-8ea2-41ba-9a50-bf20a803177e" width="480"> <img src="https://github.com/user-attachments/assets/0c873cde-813c-4e74-a445-d12a95f04209" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339519.png">
 
@@ -637,6 +700,9 @@ _Take the Room 502 key._
 _Get the UFO Ending._
 </pre></big>
 
+This ending is only possible on an NG+ save file. After collecting the 502 Key, play through the game until you reach the Riverside Motel. Continue through this area until you use the mirror in room 503 to return to the normal world. As soon as you do, exit the room and interact with the door to room 502. Use the key and the ending will play!
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339521.png">
 
@@ -710,6 +776,11 @@ Unlike the item achievements, you will have to seriously go out of your way for 
 _Take 50 items._
 </pre></big>
 
+`COLLECTIBLE`
+
+See **Ampoule** for more info.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339527.png">
 
@@ -718,6 +789,11 @@ _Take 50 items._
 _Take 100 items._
 </pre></big>
 
+`COLLECTIBLE`
+
+See **Ampoule** for more info.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339528.png">
 
@@ -726,6 +802,11 @@ _Take 100 items._
 _Take 175 items._
 </pre></big>
 
+`COLLECTIBLE`
+
+See **Ampoule** for more info.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339529.png">
 
@@ -734,6 +815,11 @@ _Take 175 items._
 _Take 300 items._
 </pre></big>
 
+`COLLECTIBLE`
+
+300 items is actually a fairly generous amount to collect, assuming you're very thorough in searching all of the areas and rooms in the game. I recommend attempting this on the same playthrough you go for every collectible, as each note counts as an item, so that's just 50 free pick-ups. If you do it that way and ensure you collect every single item you come across, you'll have this unlocked early into the Riverside Motel section of the game.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339530.png">
 
@@ -742,6 +828,11 @@ _Take 300 items._
 _Take 10 notes._
 </pre></big>
 
+`COLLECTIBLE`
+
+Refer to the collectible guide below for a list of every note in the game.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339531.png">
 
@@ -750,6 +841,11 @@ _Take 10 notes._
 _Take 25 notes._
 </pre></big>
 
+`COLLECTIBLE`
+
+Refer to the collectible guide below for a list of every note in the game.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339532.png">
 
@@ -758,6 +854,11 @@ _Take 25 notes._
 _Take all 50 notes._
 </pre></big>
 
+`COLLECTIBLE`
+
+Refer to the collectible guide below for a list of every note in the game.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339533.png">
 
@@ -766,6 +867,9 @@ _Take all 50 notes._
 _Do the Konami code anytime during a subsequent playthrough._
 </pre></big>
 
+On any NG+ save file, simply enter ⇧⇧⇩⇩⇦⇨⇦⇨BA. I didn't need to hit Start at the end, but if for some reason that code doesn't work, try that.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339534.png">
 
@@ -774,6 +878,9 @@ _Do the Konami code anytime during a subsequent playthrough._
 _Finish the game using the flashlight for less than 3 hours._
 </pre></big>
 
+I recommend turning up the brightness a bit to make this easier. Thankfully, the flashlight really isn't all that necessary to see or progress through the game. At various points, usually after cutscenes, the flashlight will automatically turn on. Make sure to pay attention for this and turn it off as necessary. Alternatively, you can leave the flashlight on and simply earn this in an NG+ run as those shouldn't last more than 2 hours, if that.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339535.png">
 
@@ -782,6 +889,9 @@ _Finish the game using the flashlight for less than 3 hours._
 _Finish the game rescuing Alessa from fire in less than 80 seconds._
 </pre></big>
 
+Refer to **Let Me Burn** for more info. Simply finish the game in the same run to earn this.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339536.png">
 
@@ -790,6 +900,9 @@ _Finish the game rescuing Alessa from fire in less than 80 seconds._
 _Finish the game travelling a distance greater than 22.5 km._
 </pre></big>
 
+This will likely come naturally on your first playthrough, as you explore the game for items and collectibles. On my first run, I ended with just over 33km travelled.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339537.png">
 
@@ -798,6 +911,9 @@ _Finish the game travelling a distance greater than 22.5 km._
 _Finish the game collecting more than 300 items._
 </pre></big>
 
+Refer to **Ampoule** for more info. Simply finish the game in the same playthrough to earn this.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339538.png">
 
@@ -806,6 +922,9 @@ _Finish the game collecting more than 300 items._
 _Finish the game in less than 2 hours._
 </pre></big>
 
+[Video Guide](https://youtu.be/DZ5VCyK_j-0)
+
+2 hours is a very generous amount of time to finish the game. On my 2nd playthrough, I wasn't trying to speedrun and ended up finishing in 1 hour and 19 minutes, simply because I knew what I was doing the second time around. On a serious attempt, I ended in 57 minutes, and that was without using the Track Suit or map, and making quite a few mistakes. I highly recommend finishing the UFO ending before you attempt this, as the weapon you get from that has infinite ammo and melts pretty much everything in your path.
 
 ***
 
@@ -817,6 +936,9 @@ _Finish the game in less than 2 hours._
 _Finish the game killing at least 75% of enemies with firearms._
 </pre></big>
 
+I recommend completing the UFO ending before attempting this, as it unlocks a Tesla Rifle gun that has infinite ammo and kills almost every enemy in the game very fast. Simply go through blasting everything in your path and the achievement is yours!
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339540.png">
 
@@ -825,6 +947,9 @@ _Finish the game killing at least 75% of enemies with firearms._
 _Finish the game killing at least 75% of enemies with melee weapons._
 </pre></big>
 
+I recommend attempting this after completing the game once, as you'll unlock the Moon Gauntlets. These things can kill pretty much everything in the game in 2 swings. Just make sure you get the kill while punching and not by stomping on them! The Great Cleaver is also a great weapon choice, but you'd need to complete the Bad Ending o NG+ to unlock it.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339541.png">
 
@@ -833,6 +958,9 @@ _Finish the game killing at least 75% of enemies with melee weapons._
 _Finish the game killing at least 75% of enemies with fists._
 </pre></big>
 
+This achievement sounds harder than it is, thanks to the fact that we can abuse the stomp mechanic. I actually played my entire first playthrough fisting everything in my path (besides bosses and larger enemies), and had minor issues getting through. However, you can use melee weapons/guns to drop enemies on to the floor, go into your inventory and unequip the weapon, then stomp them to death. Stomping an enemy (as long as it's your foot) counts as a fist kill.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339542.png">
 
@@ -841,6 +969,9 @@ _Finish the game killing at least 75% of enemies with fists._
 _Finish the game looking at map less than 25 times._
 </pre></big>
 
+After beating the game once or twice, this really isn't as hard as it sounds. By that point you should know decently well where to go and what to grab to progress. To make life easier, I've listed maps of every area in the game at the bottom of the page for reference. You can also watch my video in the Sprinter section (or anyone else's speedrun) alongside your playthrough. Simply pause the game, watch where I/they go and copy the route.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339543.png">
 
@@ -849,6 +980,9 @@ _Finish the game looking at map less than 25 times._
 _Finish the game without saving._
 </pre></big>
 
+Much like a lot of the other accolade achievements, this one is incredibly easy after a playthrough or 2. I recommend pairing this with your 2 hour speedrun attempt, as you'll likely be skipping save points during that, anyways. Just make sure you have a full hour or two to commit to the run!
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339696.png">
 
@@ -857,6 +991,11 @@ _Finish the game without saving._
 _Kill 25 enemies using the Moon Gauntlets without returning to the main menu._
 </pre></big>
 
+`COMBAT`
+
+The Moon Gauntlets are unlocked after completing the default Good Ending. It will automatically be in your inventory when you start an NG+ run. Simply equip them and get 25 kills in a single session. A great place to farm kills if you need to is just after the hospital. Head over to Town Hall and run around it clockwise. A full loop will net you 3 Straight-Jacket kills and you can just keep running in a circle.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339697.png">
 
@@ -865,6 +1004,11 @@ _Kill 25 enemies using the Moon Gauntlets without returning to the main menu._
 _Kill 25 enemies using the Fire Axe without returning to the main menu._
 </pre></big>
 
+`COMBAT`
+
+The Fire Axe is unlocked after completing a run where you saved Alessa in 80 seconds or less. It will automatically be in your inventory when you start an NG+ run. Simply equip it and get 25 kills in a single session. A great place to farm kills if you need to is just after the hospital. Head over to Town Hall and run around it clockwise. A full loop will net you 3 Straight-Jacket kills and you can just keep running in a circle.
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/339698.png">
 
@@ -873,6 +1017,11 @@ _Kill 25 enemies using the Fire Axe without returning to the main menu._
 _Kill 25 enemies using the Great Cleaver without returning to the main menu._
 </pre></big>
 
+`COMBAT`
+
+The Great Cleaver is unlocked after completing the Bad Ending. It will automatically be in your inventory when you start an NG+ run. Simply equip it and get 25 kills in a single session. A great place to farm kills if you need to is just after the hospital. Head over to Town Hall and run around it clockwise. A full loop will net you 3 Straight-Jacket kills and you can just keep running in a circle.
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/345357.png">
 
@@ -881,7 +1030,15 @@ _Kill 25 enemies using the Great Cleaver without returning to the main menu._
 _Kill 50 enemies using the Tesla Rifle without returning to the main menu._
 </pre></big>
 
+`COMBAT`
+
+The Tesla Rifle is unlocked after completing the UFO Ending. It will automatically be in your inventory when you start an NG+ run. Simply equip it and get 50 kills in a single session. A great place to farm kills if you need to is just after the hospital. Head over to Town Hall and run around it clockwise. A full loop will net you 3 Straight-Jacket kills and you can just keep running in a circle.
+
+***
+
 # Collectible Guide
+
+You can right click any image and open it in a new tab to enlarge it.
 
 ##
 
@@ -1277,8 +1434,48 @@ Going left to right counter-clockwise, press the symbols in this order:
 
 # Maps
 
-<details>
-  <summary>Streets (Pre-Hospital)</summary>
+Credit to [Silent Hill: Memories](https://www.silenthillmemories.net/sh0/maps_en.htm) for the maps.
 
-<img src="https://github.com/user-attachments/assets/0ffddde9-a077-4107-955b-7f38ccbd552b" width="480">
+##
+
+<details>
+  <summary>Silent Hill Streets</summary>
+
+<img src="https://github.com/user-attachments/assets/05fed2b2-bae9-4e52-9822-46870c2edaca" width="480">
+</details>
+
+<details>
+  <summary>Alchemilla Hospital</summary>
+
+<img src="https://github.com/user-attachments/assets/72f95c84-fe0d-4a5b-a4c4-6f01d6d5678c" width="480">
+</details>
+
+<details>
+  <summary>Cedar Grove Sanitarium</summary>
+
+<img src="https://github.com/user-attachments/assets/cc3cd124-2b4f-487b-bd77-481ecf9e7f3e" width="480">
+
+<img src="https://github.com/user-attachments/assets/6af50e0a-7db3-4293-b78d-ec937c0fe54d" width="480">
+
+<img src="https://github.com/user-attachments/assets/fd59a717-0239-4a60-a83a-042ab761201e" width="480">
+</details>
+
+<details>
+  <summary>Artaud Theater</summary>
+
+<img src="https://github.com/user-attachments/assets/83a7dc06-827d-4e36-ba24-f7000b7c8873" width="480">
+</details>
+
+<details>
+  <summary>Riverside Motel</summary>
+
+<img src="https://github.com/user-attachments/assets/0d4674ee-ea20-446d-aea5-80fb72a45367" width="480">
+
+<img src="https://github.com/user-attachments/assets/05ca4ded-c7f4-4dd8-a6f3-06a932dad756" width="480">
+</details>
+
+<details>
+  <summary>Silent Hill Streets (Otherworld)</summary>
+
+<img src="https://github.com/user-attachments/assets/9e7b381f-76b8-4c2d-8523-982f7a0946c7" width="480">
 </details>
