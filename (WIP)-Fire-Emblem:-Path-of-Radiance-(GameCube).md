@@ -2334,6 +2334,8 @@ None
 
 ### Strategy
 
+Before starting the chapter, if you go to the base conversations and select "Boy", you'll encounter Sothe as a stowaway in your ship. Accept to take him with you to recruit him. This will also get you the achievement, [Stowaway](https://retroachievements.org/achievement/394891).
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460473.png">
 
 <big><pre>
@@ -2341,12 +2343,23 @@ None
 _Recruit Sothe_
 </pre></big>
 
+As for the map itself, you'll have only so much space to move your units around and to set up a defence against the waves of Ravens. Put in front anyone who has solid HP and DEF, preferably with enough SPD to not get attacked two times by the Ravens. Put in the back of these units anyone who is fragile or who can attack from distance (especially those who are effetive against flying units, depending on who you got).
+
+On turn 3, Jill will appear in the down-left corner of the map. You don't have to worry about her being in danger, since she has the Laguzguard, cutting the damage the Ravens by half. Jill will try to approach Ike to talk to him. Make sure to not put Ike right on the edge of the boat, or Jill may be unable to reach Ike, due to Jill being on a lower elevation than Ike. When Jill has spoken to Ike, or viceversa, you'll recruit her, and earn the achievement [Laguz Hunter](https://retroachievements.org/achievement/394892).
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460474.png">
 
 <big><pre>
 [Laguz Hunter (2)](https://retroachievements.org/achievement/394892)
 _Recruit Jill_
 </pre></big>
+
+> [!WARNING]
+> Remember that you need both Jill and Mist support up to level A before chapter 20, for the achievement [What Side Are You On](https://retroachievements.org/achievement/406780) (also requires to be playing on Hard Difficulty).
+
+The Ravens and the Boss can all be killed as early as turn 9, as long as you keep your units healthy and position them in defensively. However, there are other Ravens that can appear on later turns, most of them holding items that can be useful to you. If you are interested in getting these items, it is suggested to kill the boss (because of the Demiguard, he is not so bad to deal with), then keep at the least one Raven alive by not attacking it and unequipping any weapons, no to counterattack it on enemy phase. When the next wave of Ravens appears, kill that Raven (unless it detransformed, than leave it be), and kill the other Ravens. Do this until you've grabbed all the items.
+
+When no enemies are present, the map will be cleared. You'll also get the achievement [Helping Hand](https://retroachievements.org/achievement/394890).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460472.png">
 
