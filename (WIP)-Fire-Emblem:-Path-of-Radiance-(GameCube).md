@@ -1129,7 +1129,7 @@ Another important note is that, not only Skills require certain conditions, but 
 
 **Mastery Skills**
 | Skill | Description | CAP | Class |
-|:-----|:-----|:-----:|
+|:-----|:-----|:-----:|:-----|
 | ![Aether](https://github.com/user-attachments/assets/e923e724-3df1-424f-8203-7c80cb6029dd) Aether | (SKL)% Chance to activate Sol followed by Luna | 20 | Lord |
 | ![Blessing](https://github.com/user-attachments/assets/4fd479cc-1f06-4182-808a-fdf472f869d2) Blessing | Units adjacent restore HP (based on MAG) at beginning of turn | 20 | Heron |
 | ![Boon](https://github.com/user-attachments/assets/adf09787-d4bc-4ece-88ad-4fe7122e1692) Boon | Units adjacent recover from status effects | Dragon |
