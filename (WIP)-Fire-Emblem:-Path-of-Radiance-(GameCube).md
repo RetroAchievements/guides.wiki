@@ -1087,32 +1087,44 @@ Certain weapons can increase the damage by **x2** if it is used against a certai
   <img src="https://github.com/user-attachments/assets/56718830-30bd-4ba7-a3e7-5449f5344c41"/>
 </p>
 
-Skills is a mechanic that was introduced in Genealogy of the Holy War and also used in Thracia 776, then brought back in Path of Radiance. These are abilities any unit can possess that can have effects while fighting or while doing other actions. Skills can be learned in different ways, either through promotion, through used of scrolls of specific skills or Occult Scrolls, or units may already come with certain skills learned.
+Skills is a mechanic that was introduced in Genealogy of the Holy War and also used in Thracia 776, then brought back in Path of Radiance. These are abilities any unit can possess that can have effects while fighting or while doing other actions. Skills can be learned either through promotion, through usage of scrolls of specific skills or Occult Scrolls to learn Mastery Skills, or units may already come with certain skills learned.
 
-Units can use scrolls to learn skills whenever, meanwhile skills from Occult Scrolls can only be used if that unit is promoted. It is possible to learn as many Skills as their capacity can permit it. This capacity can be seen through the information window of the unit, and each skill can fill up a portion of this capacity, with the skills from Occult Scrolls requiring the most of it.
+Units can use scrolls to learn skills while in the base, and skills from Occult Scrolls also require units to be promoted to use them.
+
+It is possible to learn as many Skills as their **Capacity (CAP)** can permit it. This capacity can be seen through the information window of the unit, and each skill can fill up a portion of this capacity, with the skills from Occult Scrolls requiring the most of it. The amount of CAP may differ between each unit, and can only ever be increased by 5 points by promotion.
 
 Another important note is that, not only Skills require certain conditions, but can also have a probability on top of that that they can activate. Each Skill can have different formulas that determine what is the probability of their activation.
 
-| Skill | Description | Activation | Capacity |
+| Skill | Description | Activation | CAP |
 |:-----|:-----|:-----|:-----:|
 | ![Adept](https://github.com/user-attachments/assets/6f9abd18-4461-4b99-b1ed-625bbbb678a1) Adept | Unit can make an extra attack | (SKL)% | 10 |
+| ![Blossom](https://github.com/user-attachments/assets/316c806c-1e49-42eb-b218-c527e564b389) Blossom | Unit's EXP gain decreased by 2/3, but allows a second chance to increase a stat on level up |  | 15 |
+| ![Canto](https://github.com/user-attachments/assets/d2121111-908e-4a2c-9b44-102155253690) Canto | Allows unit to restore an allied unit's movement. If unit is an Heron, can restore up to 4 allied unit's movement |  | 20 |
 | ![Celerity](https://github.com/user-attachments/assets/741b7600-847d-4c0e-8015-57d472d40450) Celerity | Increase MOV by 2 |  | 15 |
 | ![Corrosion](https://github.com/user-attachments/assets/e5039729-cdc2-47eb-9458-9d73004600a5) Corrosion | Chance of lowering enemy unit's weapon usability by (Unit Lv / 4) | (SKL)% | 10 |
-| ![Counter](https://github.com/user-attachments/assets/f8850598-3bd2-4fe6-800f-68bea55f02f6) Counter | Inflicts back a part of the damage dealt by enemy | (SKL/2)% | 5 |
+| ![Counter](https://github.com/user-attachments/assets/f8850598-3bd2-4fe6-800f-68bea55f02f6) Counter | Inflicts back half damage received to enemy unit | (SKL/2)% | 5 |
+| ![Discipline](https://github.com/user-attachments/assets/1f7a4bd5-7556-44af-8045-92f5a9bfa78b) Discipline | Decreases damage dealt (only tutorial |  | 0 |
 | ![Gamble](https://github.com/user-attachments/assets/0adad698-af15-4932-bab3-be34f18457d0) Gamble | Halves accuracy, but doubles critical chance |  | 10 |
 | ![Guard](https://github.com/user-attachments/assets/3dfcc58c-59b5-4201-a2fa-dcd8209afaa5) Guard | After hitting an enemy unit, counterattack is negated | (SKL)% | 10 |
+| ![Insight](https://github.com/user-attachments/assets/ca2dd9b2-dcd0-457d-9849-b6e5db32d7f6) Insight | Accuracy increased by 20 |  | 0 |
+| ![Knife](https://github.com/user-attachments/assets/1e60c15b-0b5d-4ee2-93f5-47a01256fe62) Knife | Allows unit to equip Knives |  | 0 |
+| ![Lumina](https://github.com/user-attachments/assets/38d79b97-a0d5-4c1b-8d57-a6b0ce91ba3e) Lumina | Allows unit to equip Light Tomes |  | 0 |
 | ![Miracle](https://github.com/user-attachments/assets/3a7bb403-0ede-4e1f-bd47-6b3459529e61) Miracle | Lethal damage reduced to half of current unit's HP | (LCK)% | 5 |
+| ![Nihil](https://github.com/user-attachments/assets/1a9b79fb-734b-4459-b556-dd5b8fb56541) Nihil | Negates skills during battle |  | 15 |
 | ![Paragon](https://github.com/user-attachments/assets/6d61e7e5-f58d-44d2-9d94-d7b9e64099f6) Paragon | Doubles EXP earned |  | 15 |
 | ![Parity](https://github.com/user-attachments/assets/3c918c13-5ec8-4732-b7fd-41437ba1a7bc) Parity | During Battle, negates both this unit and enemy unit's terrain bonuses, support bonuses, and skills |  | 5 |
 | ![Provoke](https://github.com/user-attachments/assets/cfcf6990-753c-4dfd-91fe-c06cc7fc725a) Provoke | Increase probability of being attacked by enemy units |  | 5 |
+| ![Reinforce](https://github.com/user-attachments/assets/d9e7a1a0-762c-432d-bef9-f7760badc4c2) Reinforce | Unit can call 3 allied units (usable only twice per map) |  | 15 |
 | ![Renewal](https://github.com/user-attachments/assets/da537a1c-999c-4002-943f-b252efd57b72) Renewal | At the beginning of the turn, heals by 10% |  | 15 |
 | ![Resolve](https://github.com/user-attachments/assets/63347171-1997-48cf-8938-5a7f5b90e652) Resolve | When unit's HP is half, STR, SKL, and SPD increased by 50% |  | 10 |
 | ![Saviour](https://github.com/user-attachments/assets/c44702d1-5cbd-4f4f-955d-838cf7e01db5) Saviour | When rescuing a unit, SKL and SPD won't be penalized |  | 10 |
 | ![Serenity](https://github.com/user-attachments/assets/343430fc-78d4-4ad5-8681-2e19a1798ba3) Serenity | Halves the Biorythm effect |  | 5 |
 | ![Shade](https://github.com/user-attachments/assets/9b2464d6-525f-4b0a-af90-f1fa59eb3f40) Shade | Decreases the probability of being attacked by enemy units |  | 5 |
 | ![Smite](https://github.com/user-attachments/assets/16fe654f-67d1-4c0c-a5aa-c75a765e9685) Smite | Shove command pushes units by 2 tiles instead of 1 |  | 10 |
+| ![Steal](https://github.com/user-attachments/assets/24090235-cffb-45e2-96cc-e900c4d7a817) Steal | Allows unit to steal items from enemy units |  | 0 |
 | ![Tempest](https://github.com/user-attachments/assets/f75be610-042a-4c30-a5f2-750388a711cc) Tempest | Doubles the Biorythm effect |  | 5 |
 | ![Vantage](https://github.com/user-attachments/assets/7d078659-acd0-42cf-9760-a52428f8c4f2) Vantage | Unit will always attack first |  | 10 |
+| ![Vigilance](https://github.com/user-attachments/assets/5460452f-0d18-4e0b-8977-0c7dbbb17472) Vigilance | Avoidability increased by 20 |  | 0 |
 | ![Wrath](https://github.com/user-attachments/assets/585a4d84-c8ac-4dfd-83db-2bf6a4bbfd4c) Wrath | When unit's HP is half, critical hit rate increased by 50% |  | 10 |
 
 ## Forge
