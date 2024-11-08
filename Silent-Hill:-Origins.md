@@ -9,7 +9,7 @@ Guide by [ImStef](https://retroachievements.org/user/ImStef)
 |   |   |
 |:--|:--|
 |Set Difficulty|3.5/10|
-|Approximate time to master|8-12 hours.|
+|Approximate time to master|10-15 hours.|
 |Minimum numbers of playthroughs needed|3 full, 1 partial.|
 |Number of missable achievements|13. None of the weapon achievements are listed as missable on the official list, but you can definitely miss them.|
 |Does difficulty affect achievements?|No difficulty options.|
