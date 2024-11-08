@@ -7,4 +7,5 @@ List of Guides (Alphabetical)
 |Legend of Heroes III, The: Song of the Ocean|[Full](https://github.com/RetroAchievements/guides/wiki/Legend-of-Heroes-III,-The:-Song-of-the-Ocean-(PlayStation-Portable))|[3567](https://retroachievements.org/game/3567)|
 |Phantom Brave: The Hermuda Triangle|[Full](https://github.com/RetroAchievements/guides/wiki/Phantom-Brave:-The-Hermuda-Triangle-(PSP))|[18761](https://retroachievements.org/game/18761)|
 |Shadow of Destiny \| Shadow of Memories|[Full](Shadow-of-Destiny-%7C-Shadow-of-Memories-(PlayStation-Portable))|[3945](https://retroachievements.org/game/3945)|
+|Silent Hill: Origins|[Full](https://github.com/RetroAchievements/guides/wiki/Silent-Hill:-Origins)|[3927](https://retroachievements.org/game/3927)
 |SpongeBobs Truth or Square|[Full](SpongeBobs-Truth-or-Square-(PSP))|[18350](https://retroachievements.org/game/18350)|
