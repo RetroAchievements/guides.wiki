@@ -318,7 +318,7 @@ If you promote Mist, she can be a good support for Titania, by giving her attack
 
 #
 
-### ![Small_portrait_rhys_fe09](https://github.com/user-attachments/assets/3dfb9d9d-e793-4224-a528-5d0f1a8fb3a4) Rhys ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9)
+### ![Small_portrait_rhys_fe09](https://github.com/user-attachments/assets/3dfb9d9d-e793-4224-a528-5d0f1a8fb3a4) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys
 
 <Details>
 
@@ -451,7 +451,7 @@ The support options for Shinon aren't going to help him make more kills, but do 
 
 #
 
-### ![Small_portrait_mia_fe09](https://github.com/user-attachments/assets/f1b9b169-8b7c-4de4-a4fb-7ecdb09d43c3) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Affinity Mia 
+### ![Small_portrait_mia_fe09](https://github.com/user-attachments/assets/f1b9b169-8b7c-4de4-a4fb-7ecdb09d43c3) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia 
 
 <Details>
 
@@ -1096,39 +1096,52 @@ It is possible to learn as many Skills as their **Capacity (CAP)** can permit it
 Another important note is that, not only Skills require certain conditions, but can also have a probability on top of that that they can activate. Each Skill can have different formulas that determine what is the probability of their activation.
 
 **Standard Skills**
-| Skill | Description | Activation | CAP |
-|:-----|:-----|:-----|:-----:|
-| ![Adept](https://github.com/user-attachments/assets/6f9abd18-4461-4b99-b1ed-625bbbb678a1) Adept | Unit can make an extra attack | (SKL)% | 10 |
-| ![Blossom](https://github.com/user-attachments/assets/316c806c-1e49-42eb-b218-c527e564b389) Blossom | Unit's EXP gain decreased by 2/3, but allows a second chance to increase a stat on level up |  | 15 |
-| ![Canto](https://github.com/user-attachments/assets/d2121111-908e-4a2c-9b44-102155253690) Canto | Allows unit to restore an allied unit's movement. If unit is an Heron, can restore up to 4 allied unit's movement |  | 20 |
-| ![Celerity](https://github.com/user-attachments/assets/741b7600-847d-4c0e-8015-57d472d40450) Celerity | Increase MOV by 2 |  | 15 |
-| ![Corrosion](https://github.com/user-attachments/assets/e5039729-cdc2-47eb-9458-9d73004600a5) Corrosion | Chance of lowering enemy unit's weapon usability by (Unit Lv / 4) | (SKL)% | 10 |
-| ![Counter](https://github.com/user-attachments/assets/f8850598-3bd2-4fe6-800f-68bea55f02f6) Counter | Inflicts back half damage received to enemy unit | (SKL/2)% | 5 |
-| ![Discipline](https://github.com/user-attachments/assets/1f7a4bd5-7556-44af-8045-92f5a9bfa78b) Discipline | Decreases damage dealt (only tutorial |  | 0 |
-| ![Gamble](https://github.com/user-attachments/assets/0adad698-af15-4932-bab3-be34f18457d0) Gamble | Halves accuracy, but doubles critical chance |  | 10 |
-| ![Guard](https://github.com/user-attachments/assets/3dfcc58c-59b5-4201-a2fa-dcd8209afaa5) Guard | After hitting an enemy unit, counterattack is negated | (SKL)% | 10 |
-| ![Insight](https://github.com/user-attachments/assets/ca2dd9b2-dcd0-457d-9849-b6e5db32d7f6) Insight | Accuracy increased by 20 |  | 0 |
-| ![Knife](https://github.com/user-attachments/assets/1e60c15b-0b5d-4ee2-93f5-47a01256fe62) Knife | Allows unit to equip Knives |  | 0 |
-| ![Lumina](https://github.com/user-attachments/assets/38d79b97-a0d5-4c1b-8d57-a6b0ce91ba3e) Lumina | Allows unit to equip Light Tomes |  | 0 |
-| ![Miracle](https://github.com/user-attachments/assets/3a7bb403-0ede-4e1f-bd47-6b3459529e61) Miracle | Lethal damage reduced to half of current unit's HP | (LCK)% | 5 |
-| ![Nihil](https://github.com/user-attachments/assets/1a9b79fb-734b-4459-b556-dd5b8fb56541) Nihil | Negates skills during battle |  | 15 |
-| ![Paragon](https://github.com/user-attachments/assets/6d61e7e5-f58d-44d2-9d94-d7b9e64099f6) Paragon | Doubles EXP earned |  | 15 |
-| ![Parity](https://github.com/user-attachments/assets/3c918c13-5ec8-4732-b7fd-41437ba1a7bc) Parity | During Battle, negates both this unit and enemy unit's terrain bonuses, support bonuses, and skills |  | 5 |
-| ![Provoke](https://github.com/user-attachments/assets/cfcf6990-753c-4dfd-91fe-c06cc7fc725a) Provoke | Increase probability of being attacked by enemy units |  | 5 |
-| ![Reinforce](https://github.com/user-attachments/assets/d9e7a1a0-762c-432d-bef9-f7760badc4c2) Reinforce | Unit can call 3 allied units (usable only twice per map) |  | 15 |
-| ![Renewal](https://github.com/user-attachments/assets/da537a1c-999c-4002-943f-b252efd57b72) Renewal | At the beginning of the turn, heals by 10% |  | 15 |
-| ![Resolve](https://github.com/user-attachments/assets/63347171-1997-48cf-8938-5a7f5b90e652) Resolve | When unit's HP is half, STR, SKL, and SPD increased by 50% |  | 10 |
-| ![Saviour](https://github.com/user-attachments/assets/c44702d1-5cbd-4f4f-955d-838cf7e01db5) Saviour | When rescuing a unit, SKL and SPD won't be penalized |  | 10 |
-| ![Serenity](https://github.com/user-attachments/assets/343430fc-78d4-4ad5-8681-2e19a1798ba3) Serenity | Halves the Biorythm effect |  | 5 |
-| ![Shade](https://github.com/user-attachments/assets/9b2464d6-525f-4b0a-af90-f1fa59eb3f40) Shade | Decreases the probability of being attacked by enemy units |  | 5 |
-| ![Smite](https://github.com/user-attachments/assets/16fe654f-67d1-4c0c-a5aa-c75a765e9685) Smite | Shove command pushes units by 2 tiles instead of 1 |  | 10 |
-| ![Steal](https://github.com/user-attachments/assets/24090235-cffb-45e2-96cc-e900c4d7a817) Steal | Allows unit to steal items from enemy units |  | 0 |
-| ![Tempest](https://github.com/user-attachments/assets/f75be610-042a-4c30-a5f2-750388a711cc) Tempest | Doubles the Biorythm effect |  | 5 |
-| ![Vantage](https://github.com/user-attachments/assets/7d078659-acd0-42cf-9760-a52428f8c4f2) Vantage | Unit will always attack first |  | 10 |
-| ![Vigilance](https://github.com/user-attachments/assets/5460452f-0d18-4e0b-8977-0c7dbbb17472) Vigilance | Avoidability increased by 20 |  | 0 |
-| ![Wrath](https://github.com/user-attachments/assets/585a4d84-c8ac-4dfd-83db-2bf6a4bbfd4c) Wrath | When unit's HP is half, critical hit rate increased by 50% |  | 10 |
+| Skill | Description | CAP |
+|:-----|:-----|:-----:|
+| ![Adept](https://github.com/user-attachments/assets/6f9abd18-4461-4b99-b1ed-625bbbb678a1) Adept | (SKL)% Chane unit can make an extra attack | 10 |
+| ![Blossom](https://github.com/user-attachments/assets/316c806c-1e49-42eb-b218-c527e564b389) Blossom | Unit's EXP gain decreased by 2/3, but allows a second chance to increase a stat on level up | 15 |
+| ![Canto](https://github.com/user-attachments/assets/d2121111-908e-4a2c-9b44-102155253690) Canto | Allows unit to restore an allied unit's movement. If unit is an Heron, can restore up to 4 allied unit's movement | 20 |
+| ![Celerity](https://github.com/user-attachments/assets/741b7600-847d-4c0e-8015-57d472d40450) Celerity | Increase MOV by 2 | 15 |
+| ![Corrosion](https://github.com/user-attachments/assets/e5039729-cdc2-47eb-9458-9d73004600a5) Corrosion | (SKL)% Chance of lowering enemy unit's weapon usability by (Unit Lv / 4) | 10 |
+| ![Counter](https://github.com/user-attachments/assets/f8850598-3bd2-4fe6-800f-68bea55f02f6) Counter | (SKL/2)% Chance to Inflict back half of the damage received to enemy unit | 5 |
+| ![Gamble](https://github.com/user-attachments/assets/0adad698-af15-4932-bab3-be34f18457d0) Gamble | Halves accuracy, but doubles critical chance | 10 |
+| ![Guard](https://github.com/user-attachments/assets/3dfcc58c-59b5-4201-a2fa-dcd8209afaa5) Guard | (SKL)% Chance after hitting an enemy unit to negate counterattack | 10 |
+| ![Insight](https://github.com/user-attachments/assets/ca2dd9b2-dcd0-457d-9849-b6e5db32d7f6) Insight | Accuracy increased by 20 | 0 |
+| ![Knife](https://github.com/user-attachments/assets/1e60c15b-0b5d-4ee2-93f5-47a01256fe62) Knife | Allows unit to equip Knives | 0 |
+| ![Lumina](https://github.com/user-attachments/assets/38d79b97-a0d5-4c1b-8d57-a6b0ce91ba3e) Lumina | Allows unit to equip Light Tomes | 0 |
+| ![Miracle](https://github.com/user-attachments/assets/3a7bb403-0ede-4e1f-bd47-6b3459529e61) Miracle | (LCK)% Chance to reduce Lethal damage to half of current unit's HP | 5 |
+| ![Nihil](https://github.com/user-attachments/assets/1a9b79fb-734b-4459-b556-dd5b8fb56541) Nihil | Negates skills during battle | 15 |
+| ![Paragon](https://github.com/user-attachments/assets/6d61e7e5-f58d-44d2-9d94-d7b9e64099f6) Paragon | Doubles EXP earned | 15 |
+| ![Parity](https://github.com/user-attachments/assets/3c918c13-5ec8-4732-b7fd-41437ba1a7bc) Parity | During Battle, negates both this unit and enemy unit's terrain bonuses, support bonuses, and skills | 5 |
+| ![Provoke](https://github.com/user-attachments/assets/cfcf6990-753c-4dfd-91fe-c06cc7fc725a) Provoke | Increase probability of being attacked by enemy units | 5 |
+| ![Reinforce](https://github.com/user-attachments/assets/d9e7a1a0-762c-432d-bef9-f7760badc4c2) Reinforce | Unit can call 3 allied units (usable only twice per map) | 15 |
+| ![Renewal](https://github.com/user-attachments/assets/da537a1c-999c-4002-943f-b252efd57b72) Renewal | At the beginning of the turn, heals by 10% | 15 |
+| ![Resolve](https://github.com/user-attachments/assets/63347171-1997-48cf-8938-5a7f5b90e652) Resolve | When unit's HP is half, STR, SKL, and SPD increased by 50% | 10 |
+| ![Saviour](https://github.com/user-attachments/assets/c44702d1-5cbd-4f4f-955d-838cf7e01db5) Saviour | When rescuing a unit, SKL and SPD won't be penalized | 10 |
+| ![Serenity](https://github.com/user-attachments/assets/343430fc-78d4-4ad5-8681-2e19a1798ba3) Serenity | Halves the Biorythm effect | 5 |
+| ![Shade](https://github.com/user-attachments/assets/9b2464d6-525f-4b0a-af90-f1fa59eb3f40) Shade | Decreases the probability of being attacked by enemy units | 5 |
+| ![Smite](https://github.com/user-attachments/assets/16fe654f-67d1-4c0c-a5aa-c75a765e9685) Smite | Shove command pushes units by 2 tiles instead of 1 | 10 |
+| ![Steal](https://github.com/user-attachments/assets/24090235-cffb-45e2-96cc-e900c4d7a817) Steal | Allows unit to steal items from enemy units | 0 |
+| ![Tempest](https://github.com/user-attachments/assets/f75be610-042a-4c30-a5f2-750388a711cc) Tempest | Doubles the Biorythm effect | 5 |
+| ![Vantage](https://github.com/user-attachments/assets/7d078659-acd0-42cf-9760-a52428f8c4f2) Vantage | Unit will always attack first | 10 |
+| ![Vigilance](https://github.com/user-attachments/assets/5460452f-0d18-4e0b-8977-0c7dbbb17472) Vigilance | Avoidability increased by 20 | 0 |
+| ![Wrath](https://github.com/user-attachments/assets/585a4d84-c8ac-4dfd-83db-2bf6a4bbfd4c) Wrath | When unit's HP is half, critical hit rate increased by 50% | 10 |
 
 **Mastery Skills**
+| Skill | Description | CAP | Class |
+|:-----|:-----|:-----:|
+| ![Aether](https://github.com/user-attachments/assets/e923e724-3df1-424f-8203-7c80cb6029dd) Aether | (SKL)% Chance to activate Sol followed by Luna | 20 | Lord |
+| ![Blessing](https://github.com/user-attachments/assets/4fd479cc-1f06-4182-808a-fdf472f869d2) Blessing | Units adjacent restore HP (based on MAG) at beginning of turn | 20 | Heron |
+| ![Boon](https://github.com/user-attachments/assets/adf09787-d4bc-4ece-88ad-4fe7122e1692) Boon | Units adjacent recover from status effects | Dragon |
+| ![Cancel](https://github.com/user-attachments/assets/ebcac388-fb5b-47b8-bfad-d42783c553a9) Cancel | (SKL)% Chance to negate damage | 20 | Hawk |
+| ![Deadeye](https://github.com/user-attachments/assets/257016fe-e97b-4279-ad9a-2b096605459a) Deadeye | Doubled accuracy. (SKL/2)% Chance to put enemy unit to sleep | 20 | Sniper |
+| ![Flare](https://github.com/user-attachments/assets/593fed82-2792-477a-ae57-9aeb17acc0ab) Flare | (SKL)% Chance to halve enemy unit's RES | 20 | Sage, Bishop |
+| ![Lethality](https://github.com/user-attachments/assets/928c7e73-cc6c-44c1-96cc-49770af85df0) Lethality | 50% Chance when dealing a critical hit to kill the enemy unit (certain enemies not affected) | 20 | Assassin |
+| ![Luna](https://github.com/user-attachments/assets/63fcc155-916e-4d0c-9c0c-10d6cf8fa3f6) Luna | (SKL)% Chance to ignore enemy unit's defence | 20 | Halberdier, General |
+| ![Roar](https://github.com/user-attachments/assets/7b425f11-d4b9-4856-9abb-62bba20aae2a) Roar | When used, depletes enemy unit's movement (certain enemies not affected | 20 | Cat, Tiger |
+| ![Sol](https://github.com/user-attachments/assets/414a07e9-086a-4a45-b043-eda190b17ec5) Sol | (SKL)% Chance to restore HP for the amount of damage inflicted | 20 | Paladin, Valkyrie |
+| ![Stun](https://github.com/user-attachments/assets/7024af75-e113-475d-ad3f-144fe7f4439e) Stun | (SKL/2)% Chance to make enemy unit unable to move | 20 | Wyvern Lord, Falcon Knight, Princess Crimea |
+| ![Vortex](https://github.com/user-attachments/assets/173140ac-916c-4501-82e7-a86d5ed658e0) | Unit can a 1-2 range wind magic attack | 20 | Raven |
 
 ## Forge
 
@@ -2509,7 +2522,7 @@ _Recruit Jill_
 > [!WARNING]
 > Remember that you need both Jill and Mist support up to level A before chapter 20, for the achievement [What Side Are You On](https://retroachievements.org/achievement/406780) (also requires to be playing on Hard Difficulty).
 
-The Ravens and the Boss can all be killed as early as turn 9, as long as you keep your units healthy and position them in defensively. However, there are other Ravens that can appear on later turns, most of them holding items that can be useful to you. If you are interested in getting these items, it is suggested to kill the boss (because of the Demiguard, he is not so bad to deal with), then keep at the least one Raven alive by not attacking it and unequipping any weapons, no to counterattack it on enemy phase. When the next wave of Ravens appears, kill that Raven (unless it detransformed, than leave it be), and kill the other Ravens. Do this until you've grabbed all the items.
+The Ravens and the Boss can all be killed as early as turn 9, as long as you keep your units healthy and position them in defensively. However, there are other Ravens that can appear on later turns, most of them holding items that can be useful to you. If you are interested in getting these items, it is suggested to kill the boss (because of the Demiguard, he is not so bad to deal with), then keep at the least one Raven alive by not attacking it and unequipping any weapons, no to counterattack it on enemy phase. When the next wave of Ravens appears, kill that Raven (unless it detransformed, then leave it be), and kill the other Ravens. Do this until you've grabbed all the items.
 
 When no enemies are present, the map will be cleared. You'll also get the achievement [Helping Hand](https://retroachievements.org/achievement/394890).
 
