@@ -1132,7 +1132,7 @@ Another important note is that, not only Skills require certain conditions, but 
 |:-----|:-----|:-----:|:-----|
 | ![Aether](https://github.com/user-attachments/assets/e923e724-3df1-424f-8203-7c80cb6029dd) Aether | (SKL)% Chance to activate Sol followed by Luna | 20 | Lord |
 | ![Blessing](https://github.com/user-attachments/assets/4fd479cc-1f06-4182-808a-fdf472f869d2) Blessing | Units adjacent restore HP (based on MAG) at beginning of turn | 20 | Heron |
-| ![Boon](https://github.com/user-attachments/assets/adf09787-d4bc-4ece-88ad-4fe7122e1692) Boon | Units adjacent recover from status effects | Dragon |
+| ![Boon](https://github.com/user-attachments/assets/adf09787-d4bc-4ece-88ad-4fe7122e1692) Boon | Units adjacent recover from status effects | 20 | Dragon |
 | ![Cancel](https://github.com/user-attachments/assets/ebcac388-fb5b-47b8-bfad-d42783c553a9) Cancel | (SKL)% Chance to negate damage | 20 | Hawk |
 | ![Deadeye](https://github.com/user-attachments/assets/257016fe-e97b-4279-ad9a-2b096605459a) Deadeye | Doubled accuracy. (SKL/2)% Chance to put enemy unit to sleep | 20 | Sniper |
 | ![Flare](https://github.com/user-attachments/assets/593fed82-2792-477a-ae57-9aeb17acc0ab) Flare | (SKL)% Chance to halve enemy unit's RES | 20 | Sage, Bishop |
