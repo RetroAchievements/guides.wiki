@@ -169,16 +169,19 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 ### Related Achievements
 
-* [Upwards! (10)](https://retroachievements.org/achievement/400731)
-* [Stranded (10)](https://retroachievements.org/achievement/400732)
-* [Hostage (10)](https://retroachievements.org/achievement/400733)
+* [Upwards!](https://retroachievements.org/achievement/400731)
+* [Stranded](https://retroachievements.org/achievement/400732)
+* [Hostage](https://retroachievements.org/achievement/400733)
 
 # General
 
 ## Characters
 
-### ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike
+![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike
 
+<Details>
+
+**Data**
 | **Ranger Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 19 | 5 | 1 | 6 | 7 | 6 | 5 | 0 | 9 | 9 | 6 |
@@ -198,11 +201,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 11 | 8 | 12 | 9 | 8 | 2 | 1 |
 | **A** | 26 | 11 | 19 | 14 | 11 | 3 | 2 |
 
-<Details><Summary>Review</Summary>
+**Analysis**\
+Ike is the Lord of the game, making him an obbligatory unit to bring in every map of the game. He doesn't start out with noteworthy starts, but he does have really good growth rates that will make him very powerful late game, especially when he finally gets his personal weapon, Ragnell (although for only the 2 final maps of the game). He does however promote only when clearing Chapter 17, so you may want to get him to level 20 before then to gain more stats. You especially want him as strong as possible due to many achievements that can either require to choose only him for the map, or for both Black Knight's encounters. Most important of all, Ike is the only one, together with another late game unit, who can damage Ashnard, the final boss of the game, with his Ragnell. Ike may require a Seraph Robe and a Talisman to increase both his HP and his RES, to help him survive better. A Secret Book or a Dracoshield may be considered to increase his SKL and DEF for the same reason.
 
-Ike is the lord of the game, making him an obligation to bring him in every map of the map. He doesn't start with much in particular and can only use swords, but does have really good growth rates, especially on his poor RES stat. Making sure that he gets level ups will ensure that he becomes really powerful, especially in maps where you can only rely on him due to story reasons, like in Chapter 27 and Final Chapter.What he might just need to be more self-sufficient would be just a Seraph Robe to increase his HP more and Talisman to increase his RES. A Secret Book to increase his SKL is to be considered if you want to make it more probable to trigger his signature skill, Aether.
-
-He is the only unit that has a unique Occult Scroll skill, Aether, an attack composed of two hits, one that heals (Sol), and one that ignores defence (Luna), making it a really powerful skill to give him. Ike can also use a combination of Wrath and Resolve, due to his high HP and decente defence, letting him annihilate every unit in the game, especially when he gets his signature weapon, Ragnell, letting him attacking from distance. This combo is especially powerfull against Ashnard, and it will annihilate him if it triggers a critical hit. If you want, you can consider changing Aether with Wrath and Resolve, if you want an easier time against Ashnard.
+He is the only unit that has a unique Occult Scroll skill, Aether, an attack composed of two hits, one that heals (Sol), and one that ignores defence (Luna), making it a really powerful skill especially with high SKL. Ike can also use a combination of Wrath and Resolve, due to his high HP and decente defence, letting him annihilate every unit in the game, especially when he gets his signature weapon, Ragnell, letting him attacking from distance. This combo is especially powerfull against Ashnard, and it will annihilate him if it triggers a critical hit. If you want, you can consider changing Aether with Wrath and Resolve, if you want a possible easier time against Ashnard.
 
 The best support to get with Ike is with Oscar. Both are earth affinity, making the both of them get 30 Avoidance, a very substantial increase in dodge probability that can help both of them survive for longer. Soren is also another good choice, not only giving him a bit of Avoidance but also giving it to Soren so that he can survive better, and the Attack bonus is a fine amount.
 
@@ -212,6 +214,9 @@ The best support to get with Ike is with Oscar. Both are earth affinity, making 
 
 ### ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/22fd3673-2d4e-4ab5-9fa6-b04b6db9c8d3) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd
 
+<Details>
+
+**Data**
 | **Fighter Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 30 | 7 | 0 | 4 | 6 | 4 | 5 | 0 | 10 | 10 | 6 |
@@ -231,8 +236,7 @@ The best support to get with Ike is with Oscar. Both are earth affinity, making 
 | **B** | 15 | 10 | 8 | 5 |
 | **A** | 20 | 178 | 11 | 8 |
 
-<Details><Summary>Review</Summary>
-
+**Analysis**\
 Boyd is Fighter that has really good growths in HP, STR and SPD, meaning he is bound to be a very strong unit if given enough levels. When advancing to a Warrior, he can also use Bows, giving him an alternative for ranged attack that is also effective against flying units. He might still want a Speedwing to increase his SPD so that he can attack enemies twice more consistently, or a Dracoshield for his DEF so that he can take more hits.
 
 He starts with the skill Tempest, that you are better off dropping it at first opportunity. It's not worth it to have the risk of decreasing his accuracy, considering that Axes are also not as accurate as other weapons. You could instead give him Wrath and Resolve, since he has the HP to have better chance of survival and to not be at risk of dying when activating it. He can also use Vantage instead of Resolve, since he already should have enough attack to not need more stats. The Occult Scroll will give him the skill Colossus, which when triggered it adds more damage to the attack if the CON stat excels the CON of the enemy unit. Boyd does sport a good amount of CON, and you can use a Statue Fragment to increase this even further and getting a bigger bonus (he is basically the only one that could use them), but it most certanly can't be activated against mounted units or knights who always have higher CON than him, and incidentally the units more important to be able to kill more efficiently, and only really ever being able to be activated against units like Myrmidons/Swordmasters or Soldiers/Halberdiers. Take it if you like it.
@@ -245,6 +249,9 @@ None of the support options for Boyd are particularly good for him. Titania coul
 
 ### ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a729a9a5-f0b1-4a6e-b285-871cfac03f76) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar
 
+<Details>
+
+**Data**
 | **Lance Knight Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 26 | 6 | 1 | 6 | 7 | 5 | 8 | 0 | 10 | 33 | 8 |
@@ -266,13 +273,12 @@ None of the support options for Boyd are particularly good for him. Titania coul
 
 <sub>*Has to be chosen over the other options on promotion</sub>
 
-<Details><Summary>Review</Summary>
+**Analysis**\
+Oscar is well balanced all around, both in damage and defence, and his growth rates are also decently spread out, that can potentially make him a really good unit, on top of being a Knight and having access to high movement and Canto, letting him move again after attacking. He doesn't need much except maybe an Ashera Icon to increase his LCK, and make it less probable to take crits from enemies, or a Speedwing to increase his SPD, if he gets too behind in that stat. His promotion lets him choose any physical weapon of his choice. Axe is generally good on him, so that he has an advantage against lances. Bow can also be good, if you want another unit who is effective against flying units.
 
-Oscar is well balanced all around, both in damage and defence, and his growth rates are also evenly spread, which makes him a really good unit to bring with you. Early game he can have difficulties, but keep in mind that the other cavelier, Titania, is promoted, while he is not. He doesn't need much except for an Ashera Icon to increase his LCK, and make it less probable to take crits from enemies, or a Speedwing to increase his SPD, if he gets too behind in that stat. His promotion lets him choose any physical weapon of his choice. Axe is generally good on him, so that he has an advantage against lances. Bow can also be good, if you want another unit who can deal with flying units.
+Sol is a really good ability that he should learn when you get an Occult Scroll. It lets him attack an enemy and heal for the damage that he inflicts, giving him a boost to his survivability. He can have an high enough SKL stat to be able to trigger this often enough.
 
-Sol is a really good ability that he should learn when you get an Occult Scroll. It lets him attack an enemy and heal for the damage that he inflicts, giving him a boost to his survivability. His good LCK will make this skill more probable to trigger.
-
-Ike is certainly a good option for support, and so is Tanith, both earth affinities that gets them 30 evasion with Oscar's earth affinity. Kieran, wind affinity, is also another option, although that accuracy bonus will be more for him than for Oscar.
+Ike is certainly a good option for support, and so is Tanith, both earth affinities, and combine with Oscar's earth affinity can get them a very high evasion. Kieran, wind affinity, is also another option, on top of giving him some accuracy that can be useful.
 
 </Details>
 
@@ -280,6 +286,9 @@ Ike is certainly a good option for support, and so is Tanith, both earth affinit
 
 ### ![Small_portrait_titania_fe09](https://github.com/user-attachments/assets/d8a9a353-1f68-4cd8-8b28-20c52063684f) ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania
 
+<Details>
+
+**Data**
 | **Paladin Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 33 | 12 | 4 | 13 | 14 | 11 | 11 | 7 | 8 | 31 | 9 |
@@ -298,13 +307,12 @@ Ike is certainly a good option for support, and so is Tanith, both earth affinit
 | **B** | 11 | 15 | 8 | 6 |
 | **A** | 26 | 20 | 11 | 9 |
 
-<Details><Summary>Review</Summary>
-
+**Analysis**\
 Titania is your "Jagen", as in your pre-promoted starting unit. Her usage is to get you out of difficult situations and deal with any bosses that can pose some problems for you, with her higher than intended stats for the first chapters of the game. However, contrary to the Jagens of other games, she has good growth rates, meaning that she is still a good unit to use throughout the game, even dare say among the best ones. Worth consideration is to also have her level up her spear level, so that she can also use other powerful spears and Silver Lances. She can feel like a bit lacking in STR later in the game, so you could give her an Energy Drop to give her more STR, or a Draco Shield and a Talisman if you feel like she needs to be more tanky with either a boost in DEF or RES.
 
 She starts with the skill Counter. It is not an ability that will be noticeable at all, because of how rare it is to activate it and how low the damage pushed back to the enemy is. You could instead give her an Occult Scroll and have her learn Sol, giving her a better survival.
 
-If you promote Mist, she can be a good support for Titania, by giving her attack and defence, although you probably won't be able to bring the support to A level due to the achievement [What Side Are You On?](https://retroachievements.org/achievement/406780). You could also consider Boyd, though issues where he won't be able to be near Titania all the time might occur.
+If you promote Mist, she can be a good support for Titania, by giving her attack and defence, although you probably won't be able to bring the support to A level due to the achievement [What Side Are You On?](https://retroachievements.org/achievement/406780). You could also consider Boyd, since he can give her some attack, though issues where he won't be able to be near Titania all the time might occur.
 
 </Details>
 
@@ -312,6 +320,9 @@ If you promote Mist, she can be a good support for Titania, by giving her attack
 
 ### ![Small_portrait_rhys_fe09](https://github.com/user-attachments/assets/3dfb9d9d-e793-4224-a528-5d0f1a8fb3a4) Rhys ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9)
 
+<Details>
+
+**Data**
 | **Priest Lv 4** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
 | **Base Stats** | 22 | 0 | 10 | 8 | 5 | 8 | 0 | 14 | 8 | 8 | 5 |
@@ -333,8 +344,7 @@ If you promote Mist, she can be a good support for Titania, by giving her attack
 
 <sub>*Learned on promotion</sub>
 
-<Details><Summary>Review</Summary>
-
+**Analysis**\
 Rhys is your first Priest of the game. It's very difficult to not consider him useful, since having someone that uses the different staves of the game is always helpful. Compared to the other staff user of the game, Mist (and Soren if you give him the ability to use Staves on promotion), Rhys' promotion makes him a Bishop, and gaining access to the Light Tomes, which uses the Staff Level to determine what level of Light Tomes he can use. Sadly, these tomes don't have any afficiency like other tomes, and usually have low MT, amounting to nothing most of the time for damage. Usually he should not be in the front lines at all, but you may consider giving him a Seraph Robe to make him survive better against some attacks.
 
 Serenity is the opposite of Tempest, halving the amount of bonus or penalty Rhys gets from the Biorhythm. It is not particularly useful to him, but it is neither detrimental to him either. He can make use of the skill he can get from the Occult Scroll, Flare, but the skill itself is not that useful, since only so few units deal magic damage. You could also give him Shade, but other units would want that more than him.
@@ -347,6 +357,9 @@ None of the support options for Rhys are beneficial to him directly, since he is
 
 ### ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/3dc20590-4190-438e-b4cf-9ba664dc7951) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon 
 
+<Details>
+
+**Analysis**\
 | Sniper Lv 1 | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 32 | 9 | 6 | 15 | 13 | 9 | 9 | 6 | 9 | 10 | 7 |
@@ -365,8 +378,7 @@ None of the support options for Rhys are beneficial to him directly, since he is
 | **B** | 8 | 2 | 4 |
 | **A** | 10 | 4 | 8 |
 
-<Details><Summary>Review</Summary>
-
+**Analysis**\
 Shinon is another pre-promoted unit that joins you early on in the game. At first glance, he may seem like a powerful unit, and his growth rates are also really good that will make him powerful late game, kind of like Titania and Oscar. There is just one small issue, that is he, with Gatrie, disband from your group. Shinon won't be available again until Chapter 18: Crimea Marches, and by then his stats are going to look behind compared to other units, or even compared to Rolf and Astrid, although he does have level A with Bows, meaning he can use almost all the Bows in the game. We are also talking about a pre-promoted, meaning he won't have many levels to rely on either way. If you want to use him, you could give him a Speedwing to give him SPD so that he can attack twice more consistently, or maybe an Ashera Icon to increase his LCK and make him do a bit more criticals.
 
 He comes with the skill Provoke, which makes him more prone to be attacked by enemies. The skill can be used to make sure enemies that can attack from range will attack Shinon to make his job in killing them easier, as long as you don't put him in an unnecessary danger against other enemy units that can attack close range. The skill he gets from the Occult Scroll, Deadeye, is not that useful to him, he doesn't need more accuracy, and rather than putting enemies to sleep you'd rather kill them. It becomes a wast of Occult Scroll on him.
@@ -379,6 +391,9 @@ The support options for Shinon aren't going to help him make more kills, but do 
 
 ### ![Small_portrait_gatrie_fe09](https://github.com/user-attachments/assets/83e4c56b-881f-4b6e-966d-c0c2148f017d) ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie
 
+<Details>
+
+**Data**
 | **Knight Lv 9** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 31 | 12 | 0 | 6 | 5 | 5 | 14 | 0 | 12 | 16 | 5 |
@@ -398,10 +413,17 @@ The support options for Shinon aren't going to help him make more kills, but do 
 | **B** | 8 | 8 | 7 | 6 |
 | **A** | 10 | 12 | 10 | 11 |
 
+**Analysis**
+
+</Details>
+
 #
 
 ### ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/75311684-f6f4-4c04-bb49-2ebca3551aea) ![Affinity Dark](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren 
 
+<Details>
+
+**Data**
 | **Mage Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
 | **Base Stats** | 18 | 0 | 6 | 8 | 8 | 5 | 2 | 7 | 6 | 6 | 6 |
@@ -423,10 +445,17 @@ The support options for Shinon aren't going to help him make more kills, but do 
 
 <sub>*Has to be chosen over the other option on promotion</sub>
 
+**Analysis**
+
+</Details>
+
 #
 
 ### ![Small_portrait_mia_fe09](https://github.com/user-attachments/assets/f1b9b169-8b7c-4de4-a4fb-7ecdb09d43c3) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Affinity Mia 
 
+<Details>
+
+**Data**
 | **Myrmidon Lv 6** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 21 | 7 | 0 | 10 | 13 | 6 | 7 | 2 | 6 | 6 | 6 |
@@ -447,8 +476,7 @@ The support options for Shinon aren't going to help him make more kills, but do 
 | **B** | 8 | 8 | 2 |
 | **A** | 12 | 12 | 3 |
 
-<Details><Summary>Review</Summary>
-
+**Analysis**\
 Mia is a Myrmidon who is lacking in STR to do actual damage to the enemies, even with triangle advantage. Starting out, it can be very rough to try and give her some kills because of this, plus the fact that, even if promoted, she wll be only able to use Swords, putting her in a disadvantage against lance units, which are more prevalent in the game. You may need to give her some BEXP in hopes of her getting some STR. On the plus side, she does have very high SPD and growth rate, meaning she doesn't have to worry about attacking anybody twice, unless screwed by the weight of her weapon. If you want to use her anyway, you may need to give her a forged Iron Sword that has its weight decreased and maximum might to make her work. Also, one Energy Drop to increase her STR would be nice to increase her damage potential.
 
 She comes with the skill Vantage, which lets her attack first if an enemy unit engages. The skill is powerful by itself, but it requires Mia to fix her damage issue to fully utilize it. You could also utilize Wrath with it, combined with an high critical chance weapon like a Killing Edge means that she will often make a critical hit when an enemy attacks her. If it sounds like too dangerous for her, you could give her a Seraph Robe to increase her HP, letting you safely activate Wrath, but she is not exactly that defensive either way. The skill she gets with the occult scroll, Astra, while it may sound nice to have not 1 but 5 possible critical chances, it is still not that remarkable. The probability to activate this skill is very low (SKL/2), and when activated it actually reduces the usage of the weapon down to 5 (if you kill an enemy earlier, the rest of the hits won't lower the usage). It's more detrimental than actually good.
@@ -461,6 +489,9 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 
 ### ![Small_portrait_ilyana_fe09](https://github.com/user-attachments/assets/2c3704f7-c656-4dac-b45b-ec0c4c877fd1) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Ilyana
 
+<Details>
+
+**Data**
 | **Mage Lv 6** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Stats** | 20 | 1 | 8 | 10 | 9 | 6 | 3 | 10 | 5 | 5 | 5 |
@@ -482,10 +513,17 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 
 <sub>*Has to be chosen over the other option on promotion</sub>
 
+**Analysis**
+
+</Details>
+
 #
 
 ### ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/30f618fe-f627-4123-9ba1-23ad515e6553) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist
 
+<Details>
+
+**Data**
 | **Cleric Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 16 | 1 | 4 | 4 | 7 | 6 | 2 | 7 | 5 | 5 | 5 |
@@ -505,8 +543,7 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 | **B** | 10 | 6 | 3 | 6 | 3 |
 | **A** | 17 | 9 | 7 | 9 | 5 |
 
-<Details><Summary>Review</Summary>
-
+**Analysis**\
 Mist covers the same role as Rhys, supporting allied units by using Staves. The main difference between her and Rhys, is that she can promote into a Valkyrie, which gives her a Horse with an increase in movement and the Canto ability, and the capability to use swords. She does not have an impressive STR stat nor a good growth rate, but she does have a good MAG stat and growth rate, making her a good magic sword user, weapons that will use the MAG stat instead of the STR stat for damage. Though she would need to level up her sword level in order to use them to begin with, and she won't exactly be able to kill enemies safely. You could give her some Arms Scrolls, which let her level up the weapon level of the weapon she has equipped, so that she is able to skip through the whole hurdle and be ready to go. This doesn't make her a particularly strong unit, so if you are not interested, you can always just let her weild Staves just as normal. Even simply this is not so bad for her, considering that Canto will still trigger even when she uses a Staff, so she can move out of danger after healing someone. Any statbooster is sort of a waste with her, but you could give her a Talisman to increase her MAG stat, even though she shouldn't have any issues leveling up MAG.
 
 Her starting skill is Miracle, which prevent lethal damage by halving the damage. Its activation is based on LCK, and Mist definitely can get high LCK. Normally Miracle is not a skill that is worth it to learn, because of its unreliability, but she doesn't have many other options. You could give her Shade, although it has the same issue as Miracle with consistency, plus others might have better use of it. Her Occult Scroll, Sol, is not worth it on her, since she won't be in the front line most of the time.
@@ -519,6 +556,9 @@ Among her support options, Jill is an important one to get the achievement [What
 
 ### ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/7b695583-643f-4713-92fa-a8e7b3fbac9d) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf
 
+<Details>
+
+**Data**
 | **Archer Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 18 | 5 | 0 | 8 | 6 | 4 | 6 | 2 | 6 | 4 | 4 |
@@ -538,10 +578,17 @@ Among her support options, Jill is an important one to get the achievement [What
 | **B** | 6 | 2 | 5 | 3 | 3 |
 | **A** | 9 | 4 | 8 | 7 | 5 |
 
+**Analysis**
+
+</Details>
+
 #
 
 ### ![Small_portrait_marcia_fe09](https://github.com/user-attachments/assets/c32f218f-a490-4e25-91d2-7257adba44b5) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia
 
+<Details>
+
+**Data**
 | **Pegasus Knight Lv 5** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 20 | 8 | 0 | 7 | 11 | 4 | 8 | 6 | 6 | 22 | 8 |
@@ -561,10 +608,17 @@ Among her support options, Jill is an important one to get the achievement [What
 | **B** | 7 | 5 | 7 | 5 |
 | **A** | 10 | 8 | 11 | 9 |
 
+**Analysis**
+
+</Details>
+
 #
 
 ### ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/1c2cea57-25cc-4704-aafd-40ed73c6e405) ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Lethe
 
+<Details>
+
+**Data**
 | **Beast Tribe (Cat) Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 34 | 12 | 4 | 10 | 12 | 15 | 9 | 7 | 6 | 21 | 7 |
@@ -583,10 +637,17 @@ Among her support options, Jill is an important one to get the achievement [What
 | **B** | 9 | 4 | 6 | 2 |
 | **A** | 14 | 10 | 9 | 3 |
 
+**Analysis**
+
+</Details>
+
 #
 
 ### ![Small_portrait_mordecai_fe09](https://github.com/user-attachments/assets/73bb2966-629d-4626-95a0-396a51cb72ed) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai 
 
+<Details>
+
+**Data**
 | **Beast Tribe (Tiger) Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 41 | 15 | 2 | 8 | 8 | 10 | 13 | 4 | 18 | 33 | 7 |
@@ -605,10 +666,17 @@ Among her support options, Jill is an important one to get the achievement [What
 | **B** | 5 | 6 | 4 | 5 | 2 |
 | **A** | 8 | 9 | 11 | 7 | 3 |
 
+**Analysis**
+
+</Details>
+
 #
 
 ### ![Small_portrait_volke_thief_fe09](https://github.com/user-attachments/assets/431d7745-3ce8-430e-86e9-c0413202630c) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Volke
 
+<Details>
+
+**Data**
 | **Thief Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 25 | 12 | 0 | 13 | 13 | 7 | 7 | 3 | 11 | 11 | 7 |
@@ -628,8 +696,7 @@ Among her support options, Jill is an important one to get the achievement [What
 | **B** | 1 |
 | **A** | 2 |
 
-<Details><Summary>Review</Summary>
-
+**Analysis**\
 Thieves are normally a class of unit that are always useful to have to open any chest, door, or to steal potential good items in any map. Its difficult to not suggest a Thief, but Volke does also come with great potential with his growth rates, basically giving him good damage, accuracy, and avoidability. His only real disadvantage is that he is kind of fragile and may be easily put at risk against the most dangerous enemy, though you shouldn't rely too much on him as a frontliner. He doesn't really need anything in particular, as he is fine as is, and the other stats are not worth it to consider. One important note is that he will automatically promote when finishing Chapter 19. Make sure that he gets to level 20 before that Chapter, if you plan on using him more actively than for just stealing.
 
 Volke comes with Shade, a not so bad skill for him so that he avoids cofrontation, although not highly reliable. He does gain another skill with the Occult Scroll, Lethality. If Volke scores a critical hit on a normal enemy unit, he has a 50% chance to instantly kill them. Volke does gain a good amount of LCK and SKL with his levels, and Knives do give a bit of critical chance on top of this, making this ability a bit more reliable to use. However, the Occult Scroll might be needed to someone else, especially to learn Sol or Aether to Ike. While you can find some usage with this, make sure that there is the possibility of doing so.
@@ -642,6 +709,9 @@ His only support is with Bastian. Volke isn't in need of more Evasion, but Basti
 
 ### ![Small_portrait_brom_fe09](https://github.com/user-attachments/assets/1ad2e6a0-6881-4f06-b8d5-2503e401da09) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom
 
+<Details>
+
+**Data**
 | **Knight Lv 8** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 28 | 10 | 1 | 9 | 7 | 4 | 13 | 2 | 13 | 17 | 5 |
@@ -661,10 +731,17 @@ His only support is with Bastian. Volke isn't in need of more Evasion, but Basti
 | **B** | 8 | 8 | 6 |
 | **A** | 11 | 11 | 9 |
 
+**Analysis**
+
+</Details>
+
 #
 
 ### ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/e8eb18bb-e09b-4677-b86d-f07e66b91749) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran
 
+<Details>
+
+**Data**
 | **Axe Knight Lv 12** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 30 | 11 | 1 | 10 | 12 | 8 | 10 | 1 | 10 | 33 | 8 |
@@ -684,10 +761,17 @@ His only support is with Bastian. Volke isn't in need of more Evasion, but Basti
 | **B** | 5 | 6 | 7 |
 | **A** | 8 | 9 | 11 |
 
+**Analysis**
+
+</Details>
+
 #
 
 ### ![Small_portrait_nephenee_fe09](https://github.com/user-attachments/assets/701b2f68-42df-4f82-868f-25ef774c27e7) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Nephenee
 
+<Details>
+
+**Data**
 | **Soldier Lv 7** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 22 | 8 | 2 | 10 | 11 | 6 | 9 | 3 | 8 | 10 | 6 |
@@ -707,8 +791,7 @@ His only support is with Bastian. Volke isn't in need of more Evasion, but Basti
 | **B** | 8 | 5 | 3 |
 | **A** | 11 | 8 | 5 |
 
-<Details><Summary>Review</Summary>
-
+**Analysis**\
 Nephnee is not really a remarkable unit on appearance, and starts out with nothing on her inventory except for a really nice skill, Wrath. She requires a good amount of EXP or BEXP, maybe a forged weapon with decreased WT too, to become a really reliable unit that can go against pretty much anything that does not deal magic damage to her, because of her low RES. You could give her an Energy Drop to increase her STR, and you might consider also a Seraph Robe and a Dracoshield to make her more tanky.
 
 Wrath is a really nice ability to have, and even more powerful if combined with Vantage, giving you the ability to immediately respond to any enemy attack with an high chanche of inflicting critical damage. Nephnee though does not have a very high HP stat to make it safer to use for her, also suffering from lack of damage early on. In this case, Seraph Robe becomes sort of important if you want to use her Wrath effectively and without too many risks. On the other hand, you could give her Luna with an Occult Scroll, since she has the capability of gaining high SKL to activate it more frequently, but it won't contribuite to damage as much as Wrath would.
@@ -721,6 +804,9 @@ Nephnee's best options for supports can give her a boost in attack, but differen
 
 ### ![Small_portrait_zihark_fe09](https://github.com/user-attachments/assets/e3766dec-b6ad-4bed-a11f-e9ba039e99bb) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark
 
+<Details>
+
+**Data**
 | **Myrmidon Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 25 | 10 | 1 | 13 | 15 | 6 | 7 | 0 | 9 | 10 | 6 |
@@ -741,9 +827,45 @@ Nephnee's best options for supports can give her a boost in attack, but differen
 | **B** | 9 | 6 | 6 |
 | **A** | 14 | 9 | 9 |
 
+**Analysis**
+
+</Details>
+
 #
 
 ### ![Small_portrait_jill_fe09](https://github.com/user-attachments/assets/f4def41f-f98b-4c5e-9555-d9b19d98d567) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill
+
+<Details>
+
+**Data**
+| **Wyvern Rider Lv 8** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 24 | 11 | 0 | 10 | 9 | 6 | 11 | 2 | 7 | 35 | 8 |
+| **Growth Rates** | 60% | 40% | 30% | 45% | 45% | 25% | 35% | 30% |  |  |  |
+| **Promotion Gains** | +5 | +2 | +1 | +2 | +2 | 0 | +2 | +1 | +1 | 0 | +1 |
+
+| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) D |  |
+|:-----|:-----:|:-----:|
+| **Promotion Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) E |
+
+
+| Skills | None |
+|:-----|:-----:|
+
+| Support | ![Affinity Water](https://github.com/user-attachments/assets/49d811e5-8e00-4f67-b9ff-3ca5c9c53a17) Mist | ![Affinity Heaven](https://github.com/user-attachments/assets/3ce5ce99-29eb-4251-868d-16f8c3f57be2) Lethe | ![Affinity Wind](https://github.com/user-attachments/assets/a400fc22-232d-461f-b148-bb4fda7fb0aa) Haar |
+|:-----:|:-----:|:-----:|:-----:|
+| **C** | 1 | 2 | 1 |
+| **B** | 3 | 4 | 2 |
+| **A** | 5 | 10 | 4 |
+
+**Analysis**\
+Jill is your first Wyvern Rider, as such has the same advantages has Marcia: able to fly through terrain that can't be reached on foot, and Canto, letting her attack and then move again with any movement remaining. This makes her also a very good unit. She does come with good enough growth rates that can also help her become a very strong unit with enough support. She is also able to weild Lances and Axes, so she has access to a variety of 2-range weapons. She might be in need of at least one Speedwing to give her a better SPD, but shouldn't need much else.
+
+Jill doesn't come with any Skill, but you could consider giving her Saviour, if she carries units often, or Guard, because of her SKL stat making it more possible to activate it, negating a counterattack from the enemy. The Occult Scroll is not worth it for her. Stun may sound useful, but the enemy units won't even care about it that much.
+
+Jill can go by without any support, however both Lethe and Haar can give her more accuracy or avoidance to survive better, since she doesn't have an impressive difensive stat. Mist's support is also very important to build up, because of the achievement [What Side Are You On?](https://retroachievements.org/achievement/406780), so you may want to build that support to level A first and foremost, and then at the least have a B support with one of the other two.
+
+</Details>
 
 ## Stats
 
@@ -972,11 +1094,26 @@ Units can use scrolls to learn skills whenever, meanwhile skills from Occult Scr
 Another important note is that, not only Skills require certain conditions, but can also have a probability on top of that that they can activate. Each Skill can have different formulas that determine what is the probability of their activation.
 
 | Skill | Description | Activation | Capacity |
-|:-----|:-----|:-----:|:-----:|
-| ![Counter](https://github.com/user-attachments/assets/f8850598-3bd2-4fe6-800f-68bea55f02f6) Counter | Inflicts back a part of the damage dealt by enemy | (Skill/2)% | 5 |
-| ![Tempest](https://github.com/user-attachments/assets/f75be610-042a-4c30-a5f2-750388a711cc) Tempest | Doubles the Biorythm effect |  | 5 |
+|:-----|:-----|:-----|:-----:|
+| ![Adept](https://github.com/user-attachments/assets/6f9abd18-4461-4b99-b1ed-625bbbb678a1) Adept | Unit can make an extra attack | (SKL)% | 10 |
+| ![Celerity](https://github.com/user-attachments/assets/741b7600-847d-4c0e-8015-57d472d40450) Celerity | Increase MOV by 2 |  | 15 |
+| ![Corrosion](https://github.com/user-attachments/assets/e5039729-cdc2-47eb-9458-9d73004600a5) Corrosion | Chance of lowering enemy unit's weapon usability by (Unit Lv / 4) | (SKL)% | 10 |
+| ![Counter](https://github.com/user-attachments/assets/f8850598-3bd2-4fe6-800f-68bea55f02f6) Counter | Inflicts back a part of the damage dealt by enemy | (SKL/2)% | 5 |
+| ![Gamble](https://github.com/user-attachments/assets/0adad698-af15-4932-bab3-be34f18457d0) Gamble | Halves accuracy, but doubles critical chance |  | 10 |
+| ![Guard](https://github.com/user-attachments/assets/3dfcc58c-59b5-4201-a2fa-dcd8209afaa5) Guard | After hitting an enemy unit, counterattack is negated | (SKL)% | 10 |
+| ![Miracle](https://github.com/user-attachments/assets/3a7bb403-0ede-4e1f-bd47-6b3459529e61) Miracle | Lethal damage reduced to half of current unit's HP | (LCK)% | 5 |
+| ![Paragon](https://github.com/user-attachments/assets/6d61e7e5-f58d-44d2-9d94-d7b9e64099f6) Paragon | Doubles EXP earned |  | 15 |
+| ![Parity](https://github.com/user-attachments/assets/3c918c13-5ec8-4732-b7fd-41437ba1a7bc) Parity | During Battle, negates both this unit and enemy unit's terrain bonuses, support bonuses, and skills |  | 5 |
+| ![Provoke](https://github.com/user-attachments/assets/cfcf6990-753c-4dfd-91fe-c06cc7fc725a) Provoke | Increase probability of being attacked by enemy units |  | 5 |
+| ![Renewal](https://github.com/user-attachments/assets/da537a1c-999c-4002-943f-b252efd57b72) Renewal | At the beginning of the turn, heals by 10% |  | 15 |
+| ![Resolve](https://github.com/user-attachments/assets/63347171-1997-48cf-8938-5a7f5b90e652) Resolve | When unit's HP is half, STR, SKL, and SPD increased by 50% |  | 10 |
+| ![Saviour](https://github.com/user-attachments/assets/c44702d1-5cbd-4f4f-955d-838cf7e01db5) Saviour | When rescuing a unit, SKL and SPD won't be penalized |  | 10 |
 | ![Serenity](https://github.com/user-attachments/assets/343430fc-78d4-4ad5-8681-2e19a1798ba3) Serenity | Halves the Biorythm effect |  | 5 |
-| ![Discipline](https://github.com/user-attachments/assets/270093ea-22c8-4cfc-b3c7-077cd90568e6) Discipline | Reduces damage dealt |  |  |
+| ![Shade](https://github.com/user-attachments/assets/9b2464d6-525f-4b0a-af90-f1fa59eb3f40) Shade | Decreases the probability of being attacked by enemy units |  | 5 |
+| ![Smite](https://github.com/user-attachments/assets/16fe654f-67d1-4c0c-a5aa-c75a765e9685) Smite | Shove command pushes units by 2 tiles instead of 1 |  | 10 |
+| ![Tempest](https://github.com/user-attachments/assets/f75be610-042a-4c30-a5f2-750388a711cc) Tempest | Doubles the Biorythm effect |  | 5 |
+| ![Vantage](https://github.com/user-attachments/assets/7d078659-acd0-42cf-9760-a52428f8c4f2) Vantage | Unit will always attack first |  | 10 |
+| ![Wrath](https://github.com/user-attachments/assets/585a4d84-c8ac-4dfd-83db-2bf6a4bbfd4c) Wrath | When unit's HP is half, critical hit rate increased by 50% |  | 10 |
 
 ## Forge
 
