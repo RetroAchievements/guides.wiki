@@ -1526,7 +1526,10 @@ None
 
 ### Strategy
 
-If you go past the green line on the map above, past the Building on the right, Marcia will appear, near some enemy units. If you want to recruit her in a later chapter and earn the corresponding achievement, [On Wings](https://retroachievements.org/achievement/394828), you need to make sure that Ike talks with her in this chapter, so that she retreats from the map and survives. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shinon and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
+If you go past the green line on the map above, past the Building on the right, Marcia will appear, near some enemy units. To recruit her, you need to make sure that Ike talks with her in this chapter, so that she retreats from the map and survives, for then recruit her in a later chapter. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shinon and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
+
+> [!WARNING]
+> Not only is Marcia a really good unit to consider using, but you need to talk to her in order to earn an achievement in Chapter 8, [On Wings](https://retroachievements.org/achievement/394828).
 
 Once you've made sure to talk with Marcia, simply defeat all of the enemies on the map to get the EXP to your units, and then defeat the boss, with either Ike or Titania. The boss this time has and Hand Axe, letting him attack from a distance of 2 spaces. Just be aware of that if Ike needs to heal.
 
@@ -1703,6 +1706,14 @@ You should also take note that there are Archers, Spear Knights and Sword Knight
 
 The boss of this chapter, Dakova, is not really required to be killed to complete the chapter. But one achievement requires to kill him and finish the chapter, [Dakova the Slain](https://retroachievements.org/achievement/394775).
 
+The most difficult part is more to be able to approach him, rather than killing him. For killing him, you could try to kill the Fighter on the left with the Hammer, then give it to Titania and make her kill the boss with it, although not exactly necessary, and a Steel Axe is just as fine.
+
+The boss is to the south, where there are many enemies, plus most of the reinforcements will come through here too. The only units at your disposal that can push through this many lance units with minimal risk would be Oscar, Gatrie, and of course Titania. Even then, they might need to use some Vulneraries to survive, Titania too. Boyd, despite being an axe unit, is not really that resistant to put him against many enemies at once, and Ike is a sword unit, meaning he'll always be on a disadvantage and possibly die to a Soldier.
+
+First and foremost, kill all the enemies right outside the gate. When their numbers are low enough, you can send Titania outside with an Hand Axe or Javelin, so that she can take care of the Archers that are around the area while also taking care of some Soldiers. Only thing to worry about would be the Sword Knight and the two Myrmidons besides the boss, so make sure to take from Gatrie the Steel Lance and give it to Titania, so that she won't be at a disadvantage. If you're worried that she can die, you can also give her an Elixir that you should've gotten in Chapter 3: Pirates Aground. After Titania has killed the boss, send her back to safety with the other units.
+
+When you've defended the point until the last turn, if you've killed Dakova, you should get the achievement [Dakova the Slain](https://retroachievements.org/achievement/394775).
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460350.png">
 
 <big><pre>
@@ -1710,13 +1721,7 @@ The boss of this chapter, Dakova, is not really required to be killed to complet
 _Clear 'Flight!' after killing Dakova_
 </pre></big>
 
-The most difficult part is more to be able to approach him, rather than killing him. For killing him, you could try to kill the Fighter on the left with the Hammer, then give it to Titania and make her kill the boss with it, although not exactly necessary, and a Steel Axe is just as fine.
-
-The boss is to the south, where there are many enemies, plus most of the reinforcements will come through here too. The only units at your disposal that can push through this many lance units with minimal risk would be Oscar, Gatrie, and of course Titania. Even then, they might need to use some Vulneraries to survive, Titania too. Boyd, despite being an axe unit, is not really that resistant to put him against many enemies at once, and Ike is a sword unit, meaning he'll always be on a disadvantage and possibly die to a Soldier.
-
-First and foremost, kill all the enemies right outside the gate. When their numbers are low enough, you can send Titania outside with an Hand Axe or Javelin, so that she can take care of the Archers that are around the area while also taking care of some Soldiers. Only thing to worry about would be the Sword Knight and the two Myrmidons besides the boss, so make sure to take from Gatrie the Steel Lance and give it to Titania, so that she won't be at a disadvantage. If you're worried that she can die, you can also give her an Elixir that you should've gotten in Chapter 3: Pirates Aground.
-
-After Titania has killed the boss, send her back to the entrance of the base, and you should get the achievement at the end of turn 6 (or if you somehow kill all of the enemies on the map). Of course, you'll also get the achievement for finishing the chapter, [Into the Mist](https://retroachievements.org/achievement/394774).
+Of course, you'll also get the achievement for finishing the chapter, [Into the Mist](https://retroachievements.org/achievement/394774).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460349.png">
 
@@ -1793,15 +1798,15 @@ None
 
 ### Strategy
 
-This is an escape map. To complete it, Ike needs to reach the yellow square and escape. It doesn't matter if no enemy units are killed or if some are remaining.   However, you do get some BEXP if you also let your other units escape the map, as you should try to do, once you made sure to get everything or every enemy unit is killed to get the most EXP.
+This is an escape map. To complete it, Ike needs to reach the yellow square and escape. It doesn't matter if no enemy units are killed or if some are remaining. However, you do get some BEXP if you also let your other units escape the map, as you should try to do, once you made sure to get everything or every enemy unit is killed to get the most EXP.
 
 This chapter has the particularity where enemies won't be moving towards you until you move out of the thicket. You can take this opportunity to move to a better position based on what bridge you want to take. It doesn't really matter, but the left path has fewer enemies to kill, which can give you more breathing space for the rest and the ones around the boss (boss doesn't move even if you're near).
 
-If you still have the Hammer, that can be put to good use against the Knights, or even the Regal Sword of Ike can be used. Oscar can be very useful against the Mage on the right, though it should not that problematic for everyone except Boyd.
+If you still have the Hammer, that can be put to good use against the Knights, or even the Regal Sword of Ike can be used. Mages are introduced here and they might be dangerous for any unit with low res (Boyd). Use anyone with good enough RES to kill them.
 
-The boss this time around is an Halberdier, a promotion of the Soldier class, and it does have respectable defence and resistance, on top of a good speed. The Short Spear makes it so that Soren won't be able to safely attack him, so instead have Titania whittle him down, and preferably have someone else finish him off.
+The boss this time around is an Halberdier, a promotion of the Soldier class. It does have respectable stats, and weilds a Short Spear, a more advanced Javelin, so using Soren might be too risky. Use anyone with good DEF, or Titania too.
 
-Killing the boss will earn you the achievement [Escaping the Homeland](https://retroachievements.org/achievement/394776).
+When you've cleared this map by making Ike escape, you'll get [Escaping the Homeland](https://retroachievements.org/achievement/394776).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460351.png">
 
@@ -1823,7 +1828,7 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 
 ### Map
 
-![Map 7](https://github.com/user-attachments/assets/3e80627c-4b8c-4529-89ca-c3be444d6fad)
+![Map 7](https://github.com/user-attachments/assets/b0ee2f5c-f2f5-48e4-881f-e2fd9f91cc2f)
 
 **Objective**: Rout Enemy\
 **Game Over**: Ike dies
@@ -1866,7 +1871,7 @@ None
 
 **Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/df5e164f-eedc-4da5-932a-fe550364a55b) Turn 2:\
-![T-Red](https://github.com/user-attachments/assets/4d5b11e0-0d08-4151-9d0c-bb7eefc6616b) Thief, on the lower-left side of the map.\
+1x Thief, on the lower-left side of the map.\
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/7ef8d136-7a2a-49f3-b93d-74bdae0d0829) When moving towards the top part of the map, designated by the orange line:\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer (Sage, Boss), 2x Myrmidons, 1x Knight, 1x Priest on the north edge of the map;\
 1x Soldier and 1x Mage, both to the south and to the lower-left side of the map;\
@@ -2008,9 +2013,11 @@ None
 
 ### Strategy
 
-Before talking about the map, you'll now have access to the shop and the forge. Make sure to have bought a reserve of weapons, especially Hand Axes or Javelins, and to have used the forge before getting in the map. You mainly want to forge Iron Lances or Iron Axes, as they are the most used weapons, and when available to shift into Steel Lances and Axes, if gold will permit that. You mostly would want to just increase their MT, as other stats are not that noticeable, except for decresing the WT of the weapons if you're using units that don't have a STR stat that is higher or equal than that, to not have their attack speed penalized (Mia, Soren). Also, choose wisely who to give the BEXP. You can use it to bring a character too far behind on levels on par with the others, or to give them a higher level so that they would be strong enough to be reliable against specific threats (Boyd). You can even use it to promote someone early when they are close or are level 20, by giving them another level (you won't be able to use it on Ike, as his promotiong is connected to the story).
+Make a save for this chapter, so that we can get one achievement out of the way, [Hero Training](https://retroachievements.org/achievement/394825).
 
-First things first, make a save for this chapter, so that we can get one achievement out of the way, [Hero Training](https://retroachievements.org/achievement/394825).
+You want Ike as high level as possible, so that he survives all 8 turns. It doesn't really matter if he can't kill anyone, and you can even take off his weapons so that he doesn't waste their usage. To reliably resist for 8 turns, Ike would need to have at the least 10 or more points in DEF and SPD, which he should get at level 15 or so. If he has lower SPD, consider using a Speedwing on him, and also consider using a Seraph Robe to increase his HP to make him survive better. Naturally, do give him a multitude of Vulneraries (or the Elixir if you still have that) so he can heal himself. The defence point does heal him for 3 HP, which can be useful.
+
+As far as strategy goes, you just either skip your turn, or make him use a Vulnerary everytime he is missing 1/3 of HP. Like mentioned before, it doesn't matter if he kills anybody, and unequipping his weapon would also make sure nobody attacks him twice too, besides not using his weapons. At the end of turn 8, if Ike survies, you'll earn the achievement [Hero Training](https://retroachievements.org/achievement/394825).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460357.png">
 
@@ -2019,11 +2026,7 @@ First things first, make a save for this chapter, so that we can get one achieve
 _Clear 'Despair and Hope' using only Ike_
 </pre></big>
 
-It may sound scary, but actually not that much. You'd simply want Ike as high level as possible so that he survives all 8 turns. It doesn't really matter if he can't kill anyone, and you can even take off his weapons so that he doesn't waste their usage. To reliably resist for 8 turns, Ike would need to have at the least 10 or more points in DEF and SPD, which he should get at level 15 or so. If he has lower SPD, consider using a Speedwing on him, and also consider using a Seraph Robe to increase his HP to make him survive better. Naturally, do give him a multitude of Vulneraries (or the Elixir if you still have that) so he can heal himself. The defence point does heal him for 3 HP, which can be useful.
-
-As far as strategy goes, you just either skip your turn or make him use a Vulnerary everytime he is missing 10 HP. Like mentioned before, it doesn't matter if he kills anybody, and unequipping his weapon would also make sure nobody attacks him twice too, besides not using his weapons. At the end of turn 8, if Ike survies, you'll earn the achievement.
-
-After being done with this, reload the save. If you, somehow, managed to recruit Ilyana here, then you're technically done with this chapter. If you didn't, we'll have to go through it again in a "normal" way.
+After being done with this, you can reload your save to do the map the normal way and recruit Ilyana. If you have, somehow, recruited Ilyana with just Ike, then you're technically done here, but it is suggested to do it the normal way, because you'll get much more EXP to your units this way (plus Ike won't be able to promote until Chapter 18).
 
 Among the enemy units, there is Ilyana, to the north of the map. She will move towards Ike, but she won't attack him (or anybody else), even if she's an enemy unit, and if you talk to her, she will joing you. You need to decrease the number of enemies to the left side as fast as possible, so that she can reach Ike. Put Ike and Boyd in front of the left entrance, so that they are positioned safely enough to get heals by Rhys and letting them attack all the enemies together. Boyd should be given an Hand Axe to be able to attack from distance, while Ike should use his Regal Sword or Armorslayer to take care of the Knights. Once you see an opportunity to talk to Ilyana, do so, and on recruitment you'll get the achievement, [Merchant Mercenary (5)](https://retroachievements.org/achievement/394826). Also, make sure she moves to safety.
 
@@ -2142,7 +2145,7 @@ You need to be fast to reach the two Buildings top-left, before the Bandits get 
 
 The "boss", Nedata, is very tanky and also kind of strong, so make sure to have eliminated all the other enemies and that your units are healthy enough to take some hits from him. You can use Soren or Ilyana to attack him from afar, since he won't be able to respond to ranged attacks. That would make it safer to kill him with your closed range units. Also, make use of the fact that his movements, and the Bandit's, is reduced when moving on sea, making it easier to block his way.
 
-On turn 3, Marcia will appear again to the right side of the map. You don't really need to go after her, as she will just try to move to Ike and recruit herself by talking to him by herself. Let her do so, and you'll get the following achievement, [On Wings](https://retroachievements.org/achievement/394828). As a reminder, you need to have talked to her in chapter 3 to make her appear in this chapter.
+On turn 3, Marcia will appear again to the right side of the map (if you have talked to her in Chapter 3). You don't really need to go after her, as she will just try to move to Ike and recruit herself by talking to him by herself. Let her do so, and you'll get the following achievement, [On Wings](https://retroachievements.org/achievement/394828).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460423.png">
 
