@@ -49,29 +49,33 @@ This set, developed by Blazekickn and dude1286, is quite comprehensive, covering
 
 ## Glitches
 * Pokemon Red and Blue are [absolutely riddled with glitches.](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Pok%C3%A9mon_Red,_Green,_Blue,_and_Yellow) Several of these can be used to the player's advantage, such as the [item duplication glitch](https://bulbapedia.bulbagarden.net/wiki/Item_duplication_glitch) which can let you obtain basically infinite money. Feel free to use these glitches if you'd like (it's [not against the RetroAchievements rules](https://docs.retroachievements.org/guidelines/users/global-leaderboard-and-achievement-hunting-rules.html#_3-making-use-of-in-game-glitches-in-game-exploits-and-cheesy-tactics-are-allowed)), but I'll be writing this guide assuming that you won't be using any glitches. Not intentionally, at least. I also can't guarantee that achievements will work properly if you use glitches, so use them at your own risk.
-* Be careful catching any Pokemon you're not "supposed" to have (i.e. other starters, other eeveelutions)! See the Gotta Catch 'em All guide in Section 4.3 for more details.
+* Be careful catching any Pokemon you're not "supposed" to have (i.e. other starters, other eeveelutions)! See the Gotta Catch 'em All guide in [Catch 'em All Achievements](#catch-em-all-achievements) for more details.
 
 ---
 
 ## Achievement Set Tips
 * You're going to want to spread out your XP a little bit to stay under the level cap for the gym leader achievements. You'll need to keep up with obtaining and evolving Pokemon anyway for the Oak's Aide achievements, so try and level up different Pokemon as you go!
 * Once you jump down from Route 4 into Cerulean City, you won't be able to go back to Pewter or Viridian City until a little later in the game. Make sure you have everything you need for Misty's achievement beforehand.
+* You should pick a Pokemon in the early or midgame to be an "EV friend" for the [Where's My Ribbon?](https://retroachievements.org/achievement/108362) achievement. Full details on Stat EXP in the [Adventure Achievements](#adventure-achievements) section, but the short version is that if you use a Pokemon you go through the whole game with, you won't need to grind as much at the end. I would recommend either your starter, Nidoking/Nidoqueen, Snorlax, Eevee, or Lapras. 
+  * Whenever you get a Vitamin (HP Up, Protein, Iron, Calcium, Carbos), you should use them all on your EV Friend. Using the Vitamins will give you a good head start on maxing out a Pokemon's Stat Exp, but there's a maximum you can get to with Vitamins, so it's better to use them sooner rather than later. Plus, it saves bag space!
+  * Eventually, you're going to want a Pokemon who can solo the Elite 4, both for the [Elite Stomp](https://retroachievements.org/achievement/4422) achievement and for grinding levels to evolve Pokemon for the Pokedex. This will also award lots of Stat EXP as well, so it might as well be your EV Friend.
 * In the comments of the Gym Leader challenge achievements, people seem to report having trouble unlocking them fairly often. To figure out why, I looked into the achievement code myself, and found (to the best of my knowledge) the three conditions that will prevent you from earning the achievements:
   * If Shift Mode is on, it will prevent you from earning the achievement. You can turn Shift Mode into Set Mode in the in-game Options menu.
   * While the gym music is playing (i.e. before the battle), if any Pokemon is above the level cap, if will prevent you from earning the achievement. Even if you don't use them in the battle, it will prevent you from earning it. However, if a Pokemon levels up beyond the cap during the battle, it won't prevent you from earning the achievement, despite what the forum post says.
   * During the fight, if you open the item menu and press A FOR ANY REASON (even to hit cancel), it will prevent you from earning the achievement.
-* Users byBoruja and MrMaverick88 have reported problems with achievements unlocking when using a combination of the Full Color Hack and the RAVBA emulator. The RAVBA emulator seems to work with other patches (at least the Fast Blue patch), and the Full Color patch seems to work with other emulators. If you're using RAVBA and encountering problems with achievements (especially the Gym Leader challenge achievements), try switching to a different patch. Save files should be compatible, as long as the ROMs have the same name.
+
 
 ---
 
 ## Useful Resources
-* [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Main_Page) is the most thorough source of Pokemon information out there. You can use it for Pokemon locations, learnsets, item locations, and more. Note that by default pages display information and movesets for the latest generation, which probably won't be accurate for Generation 1. Usually there will be a button to view different generations.
-* [The Serebii Generation 1 Pokedex](https://www.serebii.net/pokedex/) has thorough information on all Pokemon specific to Generation 1, and without extra information on things like the anime. If you want a more streamlined experience than Bulbapedia, this is likely your best bet.
+* [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Main_Page) is the most thorough and accessible source of Pokemon information out there. You can use it for Pokemon locations, learnsets, item locations, and more. Note that by default pages display information and movesets for the latest generation, which definitely won't be accurate for Generation 1. Usually there will be a button to view different generations.
+* [The Serebii Generation 1 Pokedex](https://www.serebii.net/pokedex/) has thorough information on all Pokemon specific to Generation 1, and without extra information on things like the anime. If you want a more streamlined and Gen 1-specific experience than Bulbapedia, this is likely your best bet.
 * [The Generation 1 Type Chart](https://bulbapedia.bulbagarden.net/wiki/Type/Type_chart#Generation_I) is worth keeping handy. There are several notable differences from later generations.
-* GitHub user Fabio Attard has created a [checklist](https://github.com/fattard/MissingEventFlagsCheckerPlugin/wiki/Gen1-%E2%80%90-Red-and-Blue) of all event flags in the game that is an absolute godsend for keeping track of all sorts of things for this run (Items, trainers, trades, gift Pokemon, etc.). If you feel like it would be helpful, feel free to print it out or paste it into a document and check off as you go. I'll be using sections of his checklist for the "collect all items in an area" achievements.
+* GitHub user Fabio Attard has created a [checklist](https://github.com/fattard/MissingEventFlagsCheckerPlugin/wiki/Gen1-%E2%80%90-Red-and-Blue) of all event flags in the game that is an **absolute godsend** for keeping track of all sorts of things for this run (Items, trainers, trades, gift Pokemon, etc.). If you feel like it would be helpful, feel free to print it out or paste it into a document and check off as you go. I'll be using sections of his checklist for the "collect all items in an area" achievements.
 * [Smogon](https://www.smogon.com/oi/rby_items) has a guide for all hidden items with pictures included. Very handy!
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Appendix:Red_and_Blue_walkthrough) and [StrategyWiki](https://strategywiki.org/wiki/Pok%C3%A9mon_Red_and_Blue) both have an excellent beat-by-beat walkthrough if you'd like to follow them. They also provide a list of items and trainers in each area to keep on top of those achievements. Watch out for missable achievements, though!
-* This [GameFAQs guide by zerokid](https://gamefaqs.gamespot.com/gameboy/367023-pokemon-red-version/faqs/64175/introduction) is also excellent, and provides in-depth explanations of Gen 1 mechanics and glitches.
+* This [GameFAQs guide by zerokid](https://gamefaqs.gamespot.com/gameboy/367023-pokemon-red-version/faqs/64175/introduction) is also excellent, and also provides in-depth explanations of Gen 1 mechanics and glitches, and viability rankings for each Pokemon.
+* [The Cave of Dragonflies](https://www.dragonflycave.com/) is a treasure trove of really in-depth information on Gen 1 mechanics, as well as every other generation. Of particular interest are the [Gen 1 Catch Rate Calculator](https://www.dragonflycave.com/calculators/gen-i-catch-rate) and the [Gen 1 Safari Zone Calculator](https://www.dragonflycave.com/mechanics/gen-i-safari-zone).
 
 
 
@@ -332,7 +336,7 @@ Misty has a level 18 Staryu and a Level 21 Starmie. Starmie is probably the bigg
 
 ### Thunder Badge
 
-After defeating Misty, there's not much else to do in Cerulean right now. There's a trainer wanting to trade Poliwhirl for Jynx, but we can't quite get a Poliwhirl yet, so that will have to wait. head north to Route 24, defeating Blue and the trainers on the Nugget Bridge. On Route 24, you may want to catch an extra Abra if you can for an in-game trade later. Once you rescue Bill, return to Cerulean City and head south on Route 5 to get to Vermilion City. In the north gate of the Underground path, there's a girl offering a NidoranF for a NidoranM. Not the most exciting deal, but it's required for an achievement, so go ahead and do it if you have an extra NidoranM. 
+After defeating Misty, there's not much else to do in Cerulean right now. There's a trainer wanting to trade Poliwhirl for Jynx, but we can't quite get a Poliwhirl yet, so that will have to wait. Head north to Route 24, defeating Blue and the trainers on the Nugget Bridge. On Route 24, you may want to catch an extra Abra if you can for an in-game trade later. Once you rescue Bill, return to Cerulean City and head south on Route 5 to get to Vermilion City. In the north gate of the Underground path, there's a girl offering a NidoranF for a NidoranM. Not the most exciting deal, but it's required for an achievement, so go ahead and do it if you have an extra NidoranM. 
 
 Once you get to Vermilion City, there's another trade available - Farfetch'd for Spearow. Go ahead and do it if you have a Spearow you're willing to part with. Farfetch'd is not very strong, but makes a decent HM friend, as it can use Cut and Fly. In any case, both the trade and Farfetch'd are required for achievements. If you want to catch an extra Spearow, the closest place is Route 4, west of Cerulean.
 
@@ -1010,7 +1014,7 @@ There are ten optional items in the Safari Zone. Try to take them area by area. 
 
 - [ ] HIDDEN ITEM – Safari Zone West – Revive
 
-!()[https://www.smogon.com/oi/rby_item_43.png]
+![](https://www.smogon.com/oi/rby_item_43.png)
 
 - [ ] FIELD ITEM – Safari Zone West – Max Potion
 
@@ -1030,26 +1034,288 @@ After your adventure in the Safari Zone, give the Gold Teeth to the Warden in hi
 
 Slowpoke is a decent choice for a second HM Friend - it can learn Strength, Surf, and Flash. You can grab one in the Safari Zone (if you're not sick of it yet), or a higher-leveled one in the Seafoam Islands coming up.
 
-Now that you have Surf, you can either head on to the Seafoam Islands, or you can backtrack to the Power Plant on Route 10, north of Lavender Town. In both locations you can capture a legendary bird Pokemon - Articuno and Zapdos, respectively. [The easiest way to catch legendary Pokemon in this game](https://www.dragonflycave.com/mechanics/gen-i-capturing#english) is to inflict them with a status and chuck Ultra Balls. Sleep is ideal, but even Paralysis gives a ~10% catch chance at full HP. Make sure you save before you battle them - if you KO them, they won't come back! 
+Now that you have Surf, you can either head on to the Seafoam Islands, or you can backtrack to the Power Plant on Route 10, east of Cerulean City. In both locations you can capture a legendary bird Pokemon - Articuno and Zapdos, respectively. [The easiest way to catch legendary Pokemon in this game](https://www.dragonflycave.com/mechanics/gen-i-capturing#english) is to inflict them with a status and chuck Ultra Balls. Sleep is ideal, but even Paralysis gives a ~10% catch chance at full HP. Alternatively, you could use the Master Ball on one of them, as we won't be using it for Mewtwo. Whatever you do, make sure you save before you battle them - if you KO them, they won't come back! 
 
-If you do end up going to the Power Plant, make sure you battle and defeat (or catch) the Electrodes disguised as items - clearing them all is required for an achievement.
+If you do end up going to the Power Plant, make sure you battle and defeat (or catch) the Voltorbs and Electrodes disguised as items - clearing them all is required for an achievement.
+
+Finally, you may want to keep Articuno and Zapdos in the box for now. Not only are they above the level cap, but them coming at level 50 makes them ideal as a Plan B (or Plan A) for the [Smogon](https://retroachievements.org/achievement/108171) achievement (which also has a level cap of 50).
 
 ---
 
 Cinnabar Island has a bunch of things to do. First of all, you can head to the Pokemon Lab, which contains a scientist who can revive your fossil Pokemon! If you've received every gift Pokemon so far, the [It's Present](https://retroachievements.org/achievement/108052) achievement should pop. The lab also contains our final three in-game trades for [No ~Multi~ Set Required](https://retroachievements.org/achievement/108053). The three trades are Venonat for Tangela, Raichu for Electrode, and Ponyta for Seel. Venonat can be caught in a lot of places, and Ponyta can be caught in the Pokemon Mansion here on Cinnabar Island. If you don't want to evolve your own Raichu, you can find wild Raichu in Cerulean Cave in the postgame, and in the Power Plant in Blue version (in place of Electabuzz). Details for these two achievements are located in [Adventure Achievements](#adventure-achievements).
 
+Once you're ready, head into the Pokemon Mansion.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120624.png">
+
+<big><pre>
+[GB Bungaku Zenshuu (5)](https://retroachievements.org/achievement/108054)
+_Read all Journals in the Cinnabar Mansion without leaving. (No resetting)_
+</pre></big>
+
+There are two journals on the second floor, one on the third floor, and one in the basement.
+
+Once you finish the Pokemon Mansion, **make sure** you save before you enter the gym - unlike Sabrina and Koga, there is a **MISSABLE** gym achievement!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120765.png">
+
+<big><pre>
+[2000 IQ Super Quiz (5)](https://retroachievements.org/achievement/108056)
+_Complete all of the Quizzes in the Cinnabar Island Gym without leaving the building, fighting any trainers, or resetting._
+</pre></big>
+
+**MISSABLE**
+
+You'll need to get all of the quiz answers correct in one go. **Don't** save in between them - if you accidentally get one wrong, reload your save from before the Gym!
+
+MarvellousDazza shares the answers:
+
+1. Yes (as IanJ1988 notes, this is *debatably* incorrect, as Caterpie evolves into Metapod, not Butterfree)
+2. No
+3. No
+4. No
+5. Yes
+6. No
+
+Once you answer the sixth question, the achievement will pop. At this point, you can go back and talk to the trainers to challenge them if you'd like. They're not required for any achievements, though, so you can just go ahead and fight Blaine if you'd like.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120762.png">
+
+<big><pre>
+[Defeat Blaine (10)](https://retroachievements.org/achievement/4407)
+_Earn the Volcano Badge at Cinnabar Island._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120769.png">
+
+<big><pre>
+[Fire Fighter (10)](https://retroachievements.org/achievement/108065)
+_Defeat Blaine on Set Mode without using items in battle. (Level 47 Cap)_
+</pre></big>
+
+Blaine has four Pokemon: a level 42 Growlithe, a level 40 Ponyta, a level 42 Rapidash, and a level 47 Arcanine. All are pure Fire-types, so their weakness should be easy to exploit:
+
+* To be honest, basically any Water type with Surf can take Blaine down. I managed to do it with a level 38 Slowbro without setting up at all. You can easily catch a suitable Pokemon in Seafoam islands.
+* Surf is pretty widely teachable, so even Pokemon like Snorlax or Nidoking can get in on the action. Just remember that you can't overwrite it. 
+* Ground and Rock type Pokemon are also an option. Earthquake will easily take down Blaine's team.
 
 
+---
 
+### Earth Badge
+
+There's not much else to do at this point besides heading back to Viridian City to challenge the final Gym Leader. Either Surf north from Cinnabar to return to Pallet Town, or Fly straight to Viridian, and get ready for our final Gym Challenge.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120776.png">
+
+<big><pre>
+[Defeat Giovanni (10)](https://retroachievements.org/achievement/4408)
+_Earn the Earth Badge in Viridian City._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120775.png">
+
+<big><pre>
+[Blasting Off Again (10)](https://retroachievements.org/achievement/108068)
+_Defeat Giovanni on Set Mode without using items in battle. (Level 50 Cap)_
+</pre></big>
+
+Giovanni brings a level 45 Rhyhorn, a level 42 Dugtrio, a level 44 Nidoqueen, a level 45 Nidoking, and a level 50 Rhydon. Here are some tips:
+
+* Water Pokemon are again likely your best bet. Surf will wreck Giovanni's team, especially Rhyhorn and Rhydon who are 4x weak to it. 
+* Grass Pokemon like Venusaur aren't too bad either, although they may struggle against Nidoking and Nidoqueen due to their Poison typing.
+* As always, Kadabra is a great choice, especially for Nidoqueen and Nidoking who are weak to Psychic type attacks.
+
+
+![](https://cdn.wikimg.net/en/strategywiki/images/3/3b/Pokemon_RBY_Viridian_Gym.png?20070624011338)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120779.png">
+
+<big><pre>
+[One Of A Kind (2)](https://retroachievements.org/achievement/108066)
+_Grab the only Item Ball in the game that is inside of a Gym._
+</pre></big>
+
+There is a Revive tucked in a hallway to the right of the central area, as shown in the picture above.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120916.png">
+
+<big><pre>
+[Spin to Not Win (5)](https://retroachievements.org/achievement/108067)
+_Navigate through the Viridian City Gym without using the Spin Tiles. (Start from Gym Entrance)_
+</pre></big>
+
+To do this, you'll have to go through the central area, past Trainer 4 and Trainer 5. Note that Trainer 5 will block your path, so you'll need to exit the Gym and enter again to reset him.
+
+---
+### Victory Road
+
+We're in the home stretch! Head west of Viridian City to battle your Rival one more time and then head up to Victory Road.
+
+If you can, try and keep a few Pokemon below Level 50 for the [Smogon](https://retroachievements.org/achievement/108171) achievement. Conveniently, the legendary birds come at Level 50, so if you keep them in the Box for now, that serves as a decent backup plan for if one of your Pokemon goes over. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120780.png">
+
+<big><pre>
+[Victory Lap (10)](https://retroachievements.org/achievement/108140)
+_Find every Item and defeat every Trainer in Victory Road._
+</pre></big>
+
+Note that if you're playing Red and don't have TM16 Pay Day (because you overwrote/discarded it), the female Cooltrainer on 1F and the Tamer on 2F both have Persians that know Pay Day. If you've defeated all other trainers and haven't earned [Wario Would Be Proud](https://retroachievements.org/achievement/108600) yet, this is your **last chance** to earn it before you'll need to start a new save file.
+
+- [ ] FIELD ITEM – Victory Road 1F – TM43 (Sky Attack)
+- [ ] FIELD ITEM – Victory Road 1F – Rare Candy
+- [ ] TRAINER BATTLE – Victory Road 1F – Cooltrainer♀ (Naomi)
+- [x] TRAINER BATTLE – Victory Road 1F – Cooltrainer♂ (Rolando)
+- [ ] TRAINER BATTLE – Victory Road 2F – Black Belt (Daisuke)
+- [ ] FIELD ITEM – Victory Road 2F – TM05 (Mega Kick)
+- [ ] TRAINER BATTLE – Victory Road 2F – Juggler (Nelson)
+- [ ] TRAINER BATTLE – Victory Road 2F – Tamer (Vincent)
+- [ ] FIELD ITEM – Victory Road 2F – Full Heal
+- [ ] TRAINER BATTLE – Victory Road 2F – Juggler (Gregory)
+- [ ] FIELD ITEM – Victory Road 2F – TM17 (Submission)
+- [ ] TRAINER BATTLE – Victory Road 2F – PokéManiac (Dawson)
+- [ ] HIDDEN ITEM – Victory Road 2F – Ultra Ball
+
+![](https://www.smogon.com/oi/rby_item_59.png)
+
+- [ ] FIELD ITEM – Victory Road 2F – Guard Spec.
+- [ ] HIDDEN ITEM – Victory Road 2F – Full Restore
+
+![](https://www.smogon.com/oi/rby_item_60.png)
+
+- [ ] TRAINER BATTLE – Victory Road 3F – Cooltrainer♂ (George)
+- [ ] FIELD ITEM – Victory Road 3F – TM47 (Explosion)
+- [ ] TRAINER BATTLE – Victory Road 3F – Cooltrainer♀ (Caroline)
+- [ ] FIELD ITEM – Victory Road 3F – Max Revive
+- [ ] TRAINER BATTLE – Victory Road 3F – Cooltrainer♂ (Colby)
+- [ ] TRAINER BATTLE – Victory Road 3F – Cooltrainer♀ (Alexa)
+
+
+You can also find Moltres on 2F to complete the [Uno, Dos, Tres!](https://retroachievements.org/achievement/4420) achievement.
+
+Once you reach the Indigo Plateau, take a minute to take stock of your Pokemon and remaining TMs to build a team for the Elite 4 achievements.
 
 ## Step 2: Elite 4/Postgame| **Total points: 999**
 
-Empty Dummy Step, remove if unnecessary.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120782.png">
+
+<big><pre>
+[Pokemon Master! (25)](https://retroachievements.org/achievement/4410)
+_Beat the Elite Four and the Champion of the Pokemon League._
+</pre></big>
 
 
+There are five Elite Four achievements - one for just beating them, and four for beating them under specific conditions. The latter four you can overlap without too much trouble, or you can tackle them individually to make it easier. I'll go through each one individually.
+
+If you've been saving your TMs, now's the time to use them. Having a wide variety of moves on one Pokemon (like having Ice Beam/Thunderbolt/Psychic/Surf on a single Pokemon) will be incredibly helpful for coverage and versatility, especially for [Elite Stomp](https://retroachievements.org/achievement/4422).
+
+I'll also be theorizing a **worst-case scenario** for each achievement, which will attempt to build a team from scratch without using any non-infinite TMs, missable Pokemon, or non-buyable items like Ethers. Expect plenty of cheese. This is mostly for fun, but feel free to take some inspiration if you've run out of TMs or leveled your good Pokemon past the level cap.
+
+I would recommend you tackle [Smogon](https://retroachievements.org/achievement/108171) first due to the lower level cap.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120792.png">
+
+<big><pre>
+[Smogon (10)](https://retroachievements.org/achievement/108171)
+_Defeat the Pokemon League using Set Mode without using items in Battle. (Level 50 Cap, No resetting starting from entering door)_
+</pre></big>
+
+As the achievement description suggests, the level 50 requirement only applies when you enter the door. Once you're past, you're free to level up your Pokemon past 50 either through battling or, as Slumbo mentions, spamming Rare Candies (although you might want to save them for Elite Stomp) 
+
+Also, make sure you don't save in the middle - you need to do it all in one go, so you'll need to start from the beginning if you fail.
+
+You can (and should) use items in between the fights - bring Full Heals, healing items (I like Fresh Water), and Revives. You might want to save your Ethers and Elixers for later, if you can.
 
 
+There are many great recommendations in the achievement comments. You can either head in with a well-rounded team as AlveenKamfort suggests, or go in with one overwhelming Pokemon as Kiwiron or Merricid suggest. I myself managed to get through with a team of Slowbro, Jolteon, Snorlax, Kadabra, Nidoking, and Articuno, all at level 38-44 (except for Articuno). If you're looking for a Pokemon to add, sticking Double Team (buyable in the Department Store) on Articuno and/or Zapdos is a good choice - Articuno comes with Ice Beam and has a fantastic 125 Special. If you level Articuno to 51, it will learn Blizzard, too, which is busted in Gen 1 (90% accuracy?!). It might be tempting to use the Thunderbolt TM on Zapdos, but I think it's better suited for giving coverage to a Pokemon for the next achievement, [Elite Stomp](https://retroachievements.org/achievement/4422).
 
+
+**WORST CASE SCENARIO**
+
+* This is probably the hardest one to do under the worst case scenario. The game is very stingy with good moves (Not a single Pokemon learns Thunderbolt by level up? Seriously?), you can't cheese with items, and many Pokemon that may be good are either missable (Snorlax, Articuno, Nidoking) or dependent on TMs (Chansey, Tauros)
+* Double Team (TM32) is your best friend. It is buyable at the Celadon Department Store, and is compatible with almost every Pokemon in the game. If you manage to get 6 up, the opponent will only have a 33% chance to hit (using a 100% accurate move)
+* Water-type Pokemon are a good choice due to their compatibility with Surf, a free and very powerful Water-type move.
+  * Slowbro is a good answer for Bruno, as it can use Amnesia after setting up Double Teams to greatly boost Surf's damage
+  * Cloyster is probably your answer for Lance - it learns the excellent move Ice Beam at exactly Level 50, and can be evolved right away using a Water Stone.
+* Dugtrio learns Earthquake at level 47 and is very fast, providing an answer to Agatha's Poison type Pokemon.
+* Kadabra is a must-have - the powerful move Psychic can hit most Pokemon for neutral damage and Poison and Fighting type Pokemon for super-effective damage. With Double Team and Recover, it can also survive pretty well. You might even want two of them, to be honest.
+* Fearow is pretty good - 90 attack is respectable, Drill Peck is the strongest Flying move in the game (maybe good for Blue's Exeggutor), and STAB Take Down and Hyper Beam (via TM) are decent options.
+  * If Hyper Beam KOs a Pokemon in this game, it doesn't take a turn to recharge.
+  * Tauros is also a decent option for STAB Hyper Beam and Take Down (and Strength, I guess), but is less versatile and only slightly stronger and faster.
+* Lorelei might be tough to deal with. No Electric Pokemon learn Thunderbolt by level-up, leaving most with either the weak Thunder Shock or the inaccurate Thunder. Red players have Electabuzz, who learns Thunder Punch. Blue players can level up Pikachu to 43 before evolving for Thunder.
+  * Alternatively, there's a pretty infamous exploit you can use. If you send out a Pokemon weak to Psychic, Lorelei's first Dewgong will attempt to use Rest against it endlessly (as it thinks it's a super effective attack). You can use this time to setup your Pokemon. For instance, Machoke can set up with Double Team and then Use Low Kick or Karate Chop to take down Lorelei's Pokemon.
+  * Electrode learns no Electric moves via levelup, but does learn Explosion at level 47. Could be useful as a tactical nuke for a problematic Pokemon like Alakazam or Exeggutor. 
+
+If you create a balanced level 50 team, abuse Double Team, and get a little lucky, it should be possible to get through.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120784.png">
+
+<big><pre>
+[Elite Stomp (10)](https://retroachievements.org/achievement/4422)
+_Beat the Pokemon League with only one Pokemon in your party. (No resetting starting from entering door, No Mew or Mewtwo)_
+</pre></big>
+
+This one is decently easy to combine with [Prof. Perfect](https://retroachievements.org/achievement/108170) - if you do it with a Pokemon who's less than level 60, you'll unlock both at the same time.
+
+The ability to use items makes this significantly easier. You can buff your Pokemon up with X items, heal any damage they may have taken, and then unleash high-damage attacks to easily win. To make it easy, load up a single Pokemon with great TMs like Thunderbolt, Ice Beam, Psychic, Earthquake, Surf, or Flamethrower so you have a super-effective option against nearly every Pokemon. The Ice Beam/Thunderbolt combo alone hits everything for at least neutral damage, and hits many Pokemon for super-effective damage. If you have an EV friend you've been training for [Where's My Ribbon?](https://retroachievements.org/achievement/108362), you might want to choose them so that they can gain EVs while soloing the Elite 4 to level up other Pokemon.
+
+I myself got through with only a level 42 Starmie with Surf/Thunderbolt/Ice Beam/Psychic (similar to MisterJay in the comments). I tested it a few times, and while you need to use a lot of X Specials at lower levels, as you approach level 60, you don't need to use any at all.
+
+There is no level cap to this achievement, though. You'll likely be grinding the Elite 4 to level up Pokemon to evolve them for the Pokedex (and to max out Stat EXP), so you can come back after a bit of grinding too make it easier on yourself.
+
+**WORST-CASE SCENARIO**
+
+Being able to use items makes this one relatively easy. I think if you took a Level 60 Slowbro, taught it Surf, Strength, Psychic (Level 55) and Double Team, and loaded it up with X Attacks and X Specials, you could get through just fine.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120786.png">
+
+<big><pre>
+[Prof. Perfect (10)](https://retroachievements.org/achievement/108170)
+_Defeat the Pokemon League without having any Pokemon faint. (Level 60 Cap, No resetting starting from entering door)_
+</pre></big>
+
+As stated above, it's not too difficult to combine this with [Elite Stomp](https://retroachievements.org/achievement/4422). But if you want to do it separately, it's even easier. You can use Switch mode to swap out injured Pokemon and exploit the weakness of the incoming Pokemon (especially for Blue), and you can use healing items and X items to increase the survivability and destructive potential of any Pokemon.
+
+**WORST-CASE SCENARIO**
+
+Again, being able to use items makes this pretty easy. If you buff up a Pokemon with X items, you should be able to survive anything and hit back hard.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120785.png">
+
+<big><pre>
+[Brand Loyalty (10)](https://retroachievements.org/achievement/108169)
+_Defeat the Pokemon League using a full party of version exclusive Pokemon. (No resetting starting from entering door)_
+</pre></big>
+
+As the achievement says, you'll need to do this with a full party. You don't need to have 6 different Pokemon, though, so you can bring multiple Pokemon of a single species if you'd like. Items are fair game, and there's no level cap. Here's some notes on all the options:
+
+**RED**
+
+
+* Electabuzz might be your best option. If you have it learn Thunder Shock, Thunder Punch, and Thunder, you should be good to go if you use X items copiously. As cykette suggests, you can use an X accuracy to make Thunder always hit.
+* Arcanine isn't quite as good as Ninetales in this generation, as Fire-type moves are all Special. Still, it can put some work in. As WKGames notes, though, you'll have to level Growlithe up to level 50 before evolving if you want it to learn Flamethrower (which you probably do).
+* Vileplume has a good 100 Special, but is probably not incredibly useful in the Lorelei or Blue fights due to the Ice and Psychic-type Pokemon. Vileplume's Grass-type attacks will also be ineffective against most of Agatha and Lance's Pokemon. What's more, there aren't too many good Grass-type moves to begin with. You're probably going to want to level Gloom up to level 38 for Petal Dance (or 52 for SolarBeam).
+* Scyther is fast and hits hard, but learns absolutely zero STAB moves in R/B. Still, it makes a good backup. If you're going to use Slash, don't bother with X attacks, as attack boosts don't factor into critical hits in this generation. 
+* Primeape is a decent physical attacker, and may be useful as a backup. Submission is probably its best option for Fighting-type STAB, so don't make it your primary attacker.
+* Arbok is not great. although it can learn Fissure by TM to try and cheese fights using X Speeds and an X Accuracy.
+
+**BLUE**
+
+* Ninetales is pretty fantastic. Vulpix learns Flamethrower at level 35, and you can catch them at level 34 in the Pokemon Mansion. PP is somewhat limited, though, so you'll either have to bring Ethers, rely on different moves, or rely on different Pokemon.
+* Pinsir learns the OHKO move Guillotine at level 30, and as FrozenFirebird suggests, you can use X Accuracy and X Speed to cheese most of the fights. 
+* Sandslash can learn Fissure by TM to cheese fights as well. Otherwise, it can definitely get by using physical attacks like Slash, but when you factor in STAB, Persian might be the better choice for that. Remember, if you're using Slash, don't bother using X Attacks, as attack boosts don't affect critical hits in this gen! You can also teach it Earthquake by TM if you don't have a better use for it.
+* Persian's Normal typing makes it hit hard with STAB Normal moves like Slash, and its high Speed makes it quite likely to land critical hits. If you're using a lot of X Items, though, that might actually be a downside, as critical hits don't take stat boosts into account.
+* Magmar is not bad - its access to Fire Punch as well as Flamethrower lessens the PP concerns that Ninetales has, and its decent 95 Attack means it can put in work with moves like Strength.
+* Victreebell is in much the same boat as Vileplume - it has a respectable 100 Special, but its typing isn't well-suited for several fights. Victreebell does have the advantage of learning Razor Leaf (if you level Weepinbell up to 38), which is probably the best Grass move in the game.
+
+
+**WORST-CASE SCENARIO**
+
+With no level cap and items available for use, this isn't too bad. You could grind one Pokemon up to a high level to try and sweep (just make sure you remember to fill the rest of your party), or you can grind a few up to have more coverage. And remember, Double Team and X Item spam is always an option.
 
 ## Step 3: Catch 'em All/Miscellaneous | **Total points: 999**
 
@@ -1091,8 +1357,7 @@ The [9 trades](https://bulbapedia.bulbagarden.net/wiki/In-game_trade#Pok%C3%A9mo
 * [ ] Venonat for CRINKLES the Tangela in the Pokemon Lab on Cinnabar Island
 * [ ] Ponyta for SAILOR the Seel in the Pokemon Lab on Cinnabar Island
 
-
-
+Lickitung, Mr. Mime, Jynx, and Farfetch'd can only be acquired via trade in this game. Also, traded Pokemon will earn experience at a boosted rate (1.5x)! This may not be too useful for our purposes, as we're trying to stay *below* level caps.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120913.png">
@@ -1105,7 +1370,11 @@ _Find all 50 not missable TMs and HMs on the overworld._
 [List of all TMs and HMs in Red and Blue](https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_in_Generation_I)
 
 
-This achievement includes all TMs and HMs on this list except for the two on the S.S. Anne (TM08 Body Slam and TM44 Rest), and the three bought from the Rocket Game Corner (TM15 Hyper Beam, TM23 Dragon Rage, and TM50 Substitute). Many of the comments have suggestions of easy-to-miss TMs, so check them out if you can't figure out which one you're missing!
+This achievement includes all TMs and HMs on the above list except for the two on the S.S. Anne (TM08 Body Slam and TM44 Rest), and the three bought from the Rocket Game Corner (TM15 Hyper Beam, TM23 Dragon Rage, and TM50 Substitute). The TMs sold at the Department Store also have a spawn in the overworld - you must collect them, buying them won't count for this achievement! 
+
+Note that this achievement works by detecting if you've received them, not whether they're in your inventory. So feel free to use or sell/toss them once you've acquired them. It's probably impossible to keep them all, anyway.
+
+Many of the comments have suggestions of easy-to-miss TMs, so check them out if you can't figure out which one you're missing!
 
 
 
@@ -1113,6 +1382,20 @@ This achievement includes all TMs and HMs on this list except for the two on the
 
 
 ### Catch 'em All Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120795.png">
+
+<big><pre>
+[Uno, Dos, Tres! (25)](https://retroachievements.org/achievement/4420)
+_Catch the three legendary birds._
+</pre></big>
+
+**MISSABLE**
+
+Articuno is located on the lowest level of the Seafoam Islands, Zapdos is located in the Power Plant off of Route 10 east of Cerulean City, and Moltres is located in Victory Road. As stated earlier in the guide, [the easiest way to catch legendary Pokemon in this game](https://www.dragonflycave.com/mechanics/gen-i-capturing#english) is to inflict them with a status and chuck Ultra Balls. Sleep is ideal, but even Paralysis gives a ~10% catch chance at full HP. Alternatively, you can use the Master Ball on one of them, as we won't be using it to capture Mewtwo.
+
+Make sure you save before you battle them - if you KO them, they won't come back! 
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120898.png">
 
@@ -1164,6 +1447,7 @@ You'll need to catch all the Pokemon possible on a single cartridge (without gli
 * Mew
 
 If you're counting, that's 27 Pokemon you don't have to get, giving us our final total of 124. Some people have reported difficulty in getting this to pop, so I took a look at the achievement logic to see the specific requirements. I'm not a developer, but from what I understand, if you catch any Pokemon you're not "supposed" to have, it will prevent you from getting the achievement **no matter how they were acquired**. For instance, if you have two different starters, two Eeveelutions, or any of the version exclusives from the opposite version, the achievement will permanently be unobtainable unless you start a new save file. This is true even if you encounter them via a glitch instead of trading for them - all the achievement cares about is the "caught" status in the Pokedex.
+
 
 ---
 
@@ -1275,9 +1559,9 @@ If you're playing Pokemon Blue:
 * You should initially have enough to buy Porygon and Pinsir from the middle window, leaving you with 999 coins.
 * Gamble or buy back up to 6670 and buy Abra, Clefairy, and Nidorino from the left window and Dratini from the right window. Congratulations! You're done with the Game Corner!
 
-If you're playing Pokemon Red
+If you're playing Pokemon Red:
 
-* You should have enough to intially buy Dratini and Scyther from the middle window, leaving you with 1700 coins. 
+* You should have enough to initially buy Dratini and Scyther from the middle window, leaving you with 1700 coins. 
 * Gamble or buy up to around 3000 coins, then buy Abra, Clefairy, and Nidorina from the left window, leaving you with about 1000 coins
 * Finally, gamble or buy all the way back up to 9999 coins, at which point you can buy Porygon. Congratulations! You're done with the Game Corner!
 
@@ -1294,7 +1578,7 @@ _Catch 10 Pokemon in a single Safari Hunt. (No resetting)_
 
 Before you head in, it's probably a good idea to switch to a new Pokemon Box so you don't run out of space halfway through.
 
-As several users note, pretty much the only feasible way to do this is to catch Magikarp. Each ball thrown has about a 30% chance to catch Magikarp, so it's unfortunately just a matter of RNG. Thankfully, getting 10 magikarp isn't too unlikely - there's about a 35-40% chance you'll be able to do it within 30 balls. Don't bother throwing rocks - as 14ausher notes, rocks don't boost Magikarp's catch rate because it's already maxed out.
+As several users note, pretty much the only feasible way to do this is to catch Magikarp. Each ball thrown has about a 30% chance to catch Magikarp, so it's unfortunately just a matter of RNG. Thankfully, getting 10 Magikarp isn't too unlikely - there's about a 35-40% chance you'll be able to do it within 30 balls. Don't bother throwing rocks - as 14ausher notes, rocks don't boost Magikarp's catch rate because it's already maxed out.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120644.png">
 
@@ -1308,7 +1592,7 @@ First of all, let's clarify what it means by one emulator session. You can do a 
 
 Four Pokemon doesn't seem that bad, but these are four of the rarest and hardest to catch Pokemon in the Safari Zone. Thankfully, there are a few things we can do to even the odds a little bit.
 
-* The first thing is the Repel Trick. When you use a Repel, you will only encounter wild Pokemon who are of a higher or equal level to the Pokemon in the first slot of your party. So, if you strategically place a Pokemon with a specific level in the front of your party, you can eliminate lower level encounters and give yourself a greater chance of finding the Pokemon you want. If you need a Pokemon with a specific level, you can probably find one in the Safari Zone itself. This trick does require a bit more effort
+* The first thing is the Repel Trick. When you use a Repel, you will only encounter wild Pokemon who are of a higher or equal level to the Pokemon in the first slot of your party. So, if you strategically place a Pokemon with a specific level in the front of your party, you can eliminate lower level encounters and give yourself a greater chance of finding the Pokemon you want. If you need a Pokemon with a specific level, you can probably find one in the Safari Zone itself. This trick does require a bit more effort, so you might find it easier to just run away from the extra encounters, especially if you're using speedup.
 * The second thing is to strategically choose which area you're looking in. Each Pokemon has one area with a 4% encounter rate and one area with a 1% encounter rate. Obviously, we're going to want to go to the area with the 4& encounter rate for the Pokemon we're trying to catch.
 * The third thing is to use the soft reset by pressing A+B+START+SELECT. If you save right when you get to the patch of grass you're hunting in, you can soft reset when your steps run out and get right back into the action instead of walking from the entrance again. This will save a ton of time, effort, and Pokedollars in the long run.
 * The final thing is not to bother with rocks or bait. To make [a long story short](https://www.dragonflycave.com/mechanics/gen-i-safari-zone), the best strategy in the Safari Zone is just to keep throwing balls. If you run low on Safari Balls it might actually be better to throw a rock or two for certain Pokemon, but because we'll be using a lot of steps to generate each encounter, it's unlikely that you'll get low enough for it to matter. You can use the calculator at the bottom of that page to see the odds for yourself, if you'd like.
@@ -1444,6 +1728,6 @@ Two Trainers have a Persian:
 * A Female Cooltrainer on the first floor of Victory Road
 * A Tamer on the second floor of Victory Road.
 
-I'm not 100% sure (and I can't seem to find it online), but I think each of these Meowths/Persians should have Pay Day. If you're playing Red and you're desperate, try facing one of them!
+Each of these Meowths/Persians should have Pay Day. If you're playing Red and you're desperate, try facing one of them!
 
 
