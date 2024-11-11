@@ -34,13 +34,13 @@ If the explanation here doesn't suffice feel free to search up some guides, here
 + [Retro Achievements Game Page](https://retroachievements.org/game/11094 "Retro Achievements Game Page - Red Dead Revolver") 
 + [Guides and FAQs | Hosted by GameFAQS](https://gamefaqs.gamespot.com/ps2/560967-red-dead-revolver/faqs "Red Dead Revolver – Guides and FAQs | Hosted by GameFAQS")
 + [FAQs, Guides and Walkthroughs | Hosted by Neoseeker](https://www.neoseeker.com/red-dead-revolver/faqs/ "Red Dead Revolver – FAQs, Guides and Walkthroughs | Hosted by Neoseeker")
-+ [IGN Game Guide](https://www.ign.com/wikis/red-dead-revolver
- "IGN Game Guide")
++ [IGN Game Guide](https://www.ign.com/wikis/red-dead-revolver "IGN Game Guide")
 + [Red Dead Fandom Wiki](https://reddead.fandom.com/wiki/Red_Dead_Revolver "Red Dead Fandom Wiki")
 + [Longplay (PS2) | Hosted by Youtube](https://www.youtube.com/watch?v=lPr1dGHpsFQ "RDR - Longplay (PS2) | Hosted by Youtube")
 
 
-#### General information and tips for unlocking the achievements in this set
+#### General information and tips
++ Links to specific sections in this guide may only work if that specific section is opened (eg. link to an achievement in a specific category won't work, whilst that category is not open).
 + All achievements are single player focused, even the ones for the multiplayer mode, *Showdown*. A potential real multiplayer subset could easily be made if there's enough ask for it, or if another developer wants to create one (most of the necessary RAM has been code noted).
 + All achievements will be disabled when using cheats, unless stated otherwise. Make sure no cheat is active in the *Cheat Menu* prior to restarting or starting the required mission for the achievement. (The Cheat Menu is part of the Pause Menu and is accessible once a cheat has been unlocked via Bounty Hunter Mode.)
 
@@ -50,10 +50,11 @@ If the explanation here doesn't suffice feel free to search up some guides, here
     🏆 Story Mode <i><sub><sup>(20 achievements)</sup></sub></i>
 </h2>
 
-> [!NOTE]
-> - The achievements listed under this category will only unlock in Story Mode, not during Bounty Hunter Mode.
-> - Any difficulty can be used to unlock these.
-> - The last one under this category, [a_CompleteChapter27](#a_CompleteChapter27), is the *win condition* for beating the game.
+- These are the player's bread-and-butter achievements for progressing through the story. 
+- The last one under this category, [a_CompleteChapter27](#a_CompleteChapter27), is the *win condition* for beating the game.
+
+- The achievements listed under this category will only unlock in Story Mode, not during Bounty Hunter Mode.
+- Any difficulty can be used to unlock these.
 
 ### Story Mode Guide
 
@@ -87,18 +88,25 @@ If the explanation here doesn't suffice feel free to search up some guides, here
 
 🔗 [Back to Top of Achievement Category](#Progression)
 
-</details>
-
 ---
+
+</details>
 
 
 <h2 id=StoryChallenges>
     🏆 Story Challenges <i><sub><sup>(26 achievements)</sup></sub></i>
 </h2>
 
-> [!WARNING]
-> - All achievements under this category are cheat protected. The player is required to finish a mission from start to finish without using any cheats. Although a select few of these custom-made challenge achievements require certain cheats to be active for the [trigger indicator](#RA_Trigger) to show up. The best way to be eligible for unlocking the achievement, is to activate the cheat once the mission starts. Then restart the level through the pause menu. If everything is in order, a [trigger indicator](#RA_Trigger) should be displayed, telling the player he's eligible for unlocking the achievement.
-> - Cheats must first be unlocked through playing the Bounty Hunter Singleplayer Challenge mode, which is unlocked once the selected player profile has completed the game once. A full list explaining how to unlock all cheats can be found on [Red Dead Fandom Wiki - Cheats](https://reddead.fandom.com/wiki/Cheats_in_Revolver "Red Dead Fandom Wiki - Cheats")
+- These achievements are a set of custom-made challenge achievements for a few select story missions. 
+- The challenge achievements which are allowed on *any* difficulty can also be achieved in [Bounty Hunter Mode](#BountyHunterChallenges), any others are not allowed in that mode.
+
+- Most achievements in this category require specific difficulty levels. Achievements can always be unlocked on higher difficulties than the minimum required.
+    - *Hard* is unlocked by completing the game on *Normal*.
+    - *Very Hard* and *Red Wood Revolver* are both unlocked by completing the game on *Hard*.
+
+> [!NOTE]
+> - The player is required to finish a mission from start to finish without using any cheats. Although a select few of these custom-made challenge achievements require certain cheats to be active for the [trigger indicator](#RA_Trigger) to show up. The best way to be eligible for unlocking the achievement, is to activate the cheat once the mission starts. Then restart the level through the pause menu. If everything is in order, a [trigger indicator](#RA_Trigger) should be displayed, telling the player he's eligible for unlocking the achievement.
+> - Cheats must first be unlocked through playing the bounty hunter challenge mode, which is unlocked once the selected player profile has completed the game once. A full list explaining how to unlock all cheats can be found on [Red Dead Fandom Wiki - Cheats](https://reddead.fandom.com/wiki/Cheats_in_Revolver "Red Dead Fandom Wiki - Cheats")
 > - Don't forget to turn off the cheats if they're not required for certain achievements.
 > - As long as the [trigger indicator](#RA_Trigger) is active the player is eligible for unlocking the achievements under this category when the post-mission reward menu is displayed. Specific details on trigger and [measured indicators](#RA_Measure)  are documented per achievement. 
 > - If for some reason the achievement doesn't unlock, or the [trigger indicator](#RA_Trigger) is not displayed. Double check the difficulty, mission and cheat requirements of the achievement then restart the level when all requirements are set correctly.
@@ -107,10 +115,6 @@ If the explanation here doesn't suffice feel free to search up some guides, here
 
 <details>
     <summary><b><u>Click here</u> ◂</b> to open this overview</summary><br>
-
-Most achievements in this category require specific difficulty levels. Achievements can always be unlocked on higher difficulties than the minimum required.
-- *Hard* is unlocked by completing the game on *Normal*.
-- *Very Hard* and *Red Wood Revolver* are both unlocked by completing the game on *Hard*.
 
 | Difficulty | Achievements <sub><sub>Required Chapter + (achievement_link)</sub></sub> |
 |:---:|---|
@@ -135,7 +139,7 @@ Most achievements in this category require specific difficulty levels. Achieveme
 | <h3 id=a_BigMoney>**It Was Always About the Money**</h3><sub>*a_BigMoney*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/534833.png "Achievement badge icon") | - Finish a singleplayer story mission on any difficulty, where the player's bank balance at the post-mission reward menu is \$50,000 or higher. <br><br> - A [trigger indicator](#RA_Trigger) will be displayed during the mission, when the player's cash is at \$50,000 or higher. |
 | <h3 id=a_SaveCurly>**A Curly Deal for Carbine Zeal**</h3><sub>*a_SaveCurly*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/533243.png "Achievement badge icon") | - In Chapter 8, "Rogue Valley", you may encounter Curly Shaw, he's the merchant the player first meets in Chapter 2, "Bounty Hunter". <br> The player can encounter him, when following the upper path after the standoff duel against the 2 bandits, mid-way through the mission. Do not go through the tunnel! If the player does go through it without encountering Curly first, he won't spawn anymore. So the player has to follow the upper path first which is blocked by rocks. Getting close to these rocks will show Curly crawling out of some hole and offer his wares to you. The item he sells is a health upgrade, which may be useful for the achievement [a_MaxHealth](#a_MaxHealth). <br> - After he spawns, he'll tell you to go through the tunnel I previously mentioned. Now it's important that Curly will partially follow the player, It's advisable that the player goes in heads first and kills the bandits as fast as possible. Once the tunnel is cleared of enemies or if you go in too deep. Curly will start running through the tunnel. This is the part where the player will want to have some Deadeye meter still available as at the exit, you'll find a few bandits across the valley, possible killing Curly. Make sure rush to the exit and kill all bandits before Curly gets shot. If the player is able to kill all bandits inside the tunnel and at the exit, Curly will drop a bag of coins worth \$1,500. <br><br> - A [trigger indicator](#RA_Trigger) will be displayed once the bag of coins is picked up. Finish the rest of the mission to unlock the achievement. |
 | <h3 id=a_PerfectAccuracy>**Deadeye**</h3><sub>*a_PerfectAccuracy*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/534832.png "Achievement badge icon") | - Finish a singleplayer story mission on any difficulty, without using any Deadeye abilities, and the player's accuracy is 90% or higher at the post-mission reward menu. <br> - For math rounding reasons, the accuracy shown on the post-mission reward menu may be off by 1%. So this could potentially have the achievement not unlock when it shows 90% for example. |
-| <h3 id=a_PerfectShootingTutorial>**Rookie Sharpshooter**</h3><sub>*a_PerfectShootingTutorial*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/534834.png "Achievement badge icon") | - In Chapter 1 "Bull's Eye", during the shooting tutorial. Stay stationary once the tutorial starts and hit all 13 targets without missing a single shot. <br><br> <sub> Targets: Bull's Eye: 1 + Scarecrow: 4 + Bottles: 5 + Pans: 3</sub> <br><br> - A [trigger indicator](#RA_Trigger) will be displayed when the tutorial starts. It will be removed when more than 13 bullets have been used during the tutorial. <br><br> - When playing on Retroachievements Hardcore mode: Restarting the level is the fastest way to retry this challenge. |
+| <h3 id=a_PerfectShootingTutorial>**Rookie Sharpshooter**</h3><sub>*a_PerfectShootingTutorial*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/534834.png "Achievement badge icon") | - In Chapter 1 "Bull's Eye", during the shooting tutorial. Stay stationary once the tutorial starts and hit all 13 targets without missing a single shot. <br><br> - <b>  Targets:</b> <br> <sub>Bull's Eye (1) + Scarecrow (4) + Bottles (5) + Pans (3)</sub> <br><br> - A [trigger indicator](#RA_Trigger) will be displayed when the tutorial starts. It will be removed when more than 13 bullets have been used during the tutorial. <br> - A [measured indicator](#RA_Measure) will be displayed when the tutorial starts. It shows how many bullets are still allowed to be used, starting from 13. This indicator is purely informational. Thus it is not required be at max (13/13) for it to unlock the achievement. <br><br> - When playing on Retroachievements Hardcore mode: Restarting the level is the fastest way to retry this challenge. |
 | <h3 id=a_ChallengeChapter1>**Budding Prize**</h3><sub>*a_ChallengeChapter1*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/534755.png "Achievement badge icon") | - Finish Chapter 1 "Bull's Eye", on very hard difficulty by a acquiring \$1,000 bounty or higher. <br> - The best way to achieve this, is to keep the bounty/cash combo continuously going until mission end. The bounty reward of \$20 for completing the mission is not added to the sumation. The value which is of importance to this achievement is *bounty collected*, not *bank balance*. <br><br> - A [measured indicator](#RA_Measure) keeps track of the currently collected bounty. <br> - A [trigger indicator](#RA_Trigger) will be displayed once the player has collected enough cash. |
 | <h3 id=a_ChallengeChapter2>**Keenly Grubbed**</h3><sub>*a_ChallengeChapter2*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/534754.png "Achievement badge icon") | - Finish Chapter 2 "Bounty Hunter", on hard or very hard difficulty with the cheat "No HUD" enabled and taking less than 50% damage. <br> - As the HP requirement is in percentage, having health upgrades makes this achievement easier. <br><br> - A [trigger indicator](#RA_Trigger) will be displayed once the mission starts and the required cheat was active prior to starting the mission. The indicator will dissapear when damage taken hits 50% <br> - A [measured indicator](#RA_Measure) keeps track of how much damage is taken in percent. The indicator will dissapear when damage taken hits 50%. |
 | <h3 id=a_ChallengeChapter3>**Laudanum Skeptic**</h3><sub>*a_ChallengeChapter3*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/533241.png "Achievement badge icon") | - Finish Chapter 3 "Ugly Streetfight", on very hard difficulty without using any health items. One health item is spawned under one of the buildings, so make sure not to run into it. Health items may also be dropped by enemies, so take care. <br><br> - A [trigger indicator](#RA_Trigger) is displayed when the mission starts. It will be removed when picking up a health item. |
@@ -163,19 +167,19 @@ Most achievements in this category require specific difficulty levels. Achieveme
 
 🔗 [Back to Top of Achievement Category](#StoryChallenges)
 
+---
+
 </details>
 
----
 
 
 <h2 id=BountyHunterChallenges>
     🏆 Bounty Hunter Mode <i><sub><sup>(20 achievements)</sup></sub></i>
 </h2>
 
-> [!NOTE]
-> - The bounty hunter mode is unlocked when the selected player profile has completed the game once. 
-> - All achievements under this category are cheat protected. The player is required to finish a mission from start to finish without using any cheats. Although a select few of these custom-made challenge achievements require certain cheats to be active for the [trigger indicator](#RA_Trigger) to show up. The best way to be eligible for unlocking the achievement, is to activate the cheat once the mission starts. Then restart the level through the pause menu. If everything is in order, a [trigger indicator](#RA_Trigger) should be displayed, telling the player he's eligible for unlocking the achievement.
-> - Some of these bounty hunter mode challenges can be pretty hard. If you're having trouble please refer to [Walkthroughs & Resources](#WalkthroughsResources) or search any youtube video's. 
+- The bounty hunter mode is unlocked when the selected player profile has completed the game once. 
+- The player is required to finish a bounty hunter mission from start to finish without using any cheats. 
+- Some of these bounty hunter mode challenges can be pretty hard. If you're having trouble please refer to [Walkthroughs & Resources](#WalkthroughsResources) or search any youtube video's. 
 
 ### Bounty Hunter Mode Guide
 
@@ -209,19 +213,24 @@ Most achievements in this category require specific difficulty levels. Achieveme
 
 🔗 [Back to Top of Achievement Category](#BountyHunterChallenges)
 
+---
+
 </details>
 
----
+
 
 
 <h2 id=ShowdownChallenges>
     🏆 Showdown Challenges <i><sub><sup>(12 achievements)</sup></sub></i>
 </h2>
 
+- All of these challenge achievements revolve around the multiplayer mode called '*Showdown*'
+
 > [!IMPORTANT]
-> - All of these multiplayer/Showdown challenge achievements require solo play. Thus when using a second controller, the achievement will not trigger.
+> - All of these multiplayer/Showdown challenge achievements require solo play. Thus when using a multiple controllers, the achievements will not trigger. A proper multiplayer subset could possible be made.
+>
 > - A [trigger indicator](#RA_Trigger) will be shown on the showdown menu/at the main menu when all required settings for a showdown achievement are correct. This indicator will hide once the loading screen starts or when any settings are incorrect. Although this indicator is not necessary to have been displayed for the achievement to be unlocked. Only the [trigger indicator](#RA_Trigger) which is shown during the match is of importance.
-> - When a [trigger indicator](#RA_Trigger) is displayed on the post-match overview menu, the player has completed the Showdown challenge. On pressing OK to display the continue popup window, should unlock the correpsonding achievement.
+> - When a [trigger indicator](#RA_Trigger) is displayed on the post-match overview menu, the player has completed the Showdown challenge. On pressing OK, to display the continue popup window, the achievement should unlock.
 > - **GAME BUG**: The [trigger indicator](#RA_Trigger) shown when setting up the Showdown match at the main menu may not display properly when shifting through the showdown stages too fast <sub>(the ID which checks for the selected showdown stage may not update properly when shifting through the stages too fast...)</sub> To make the [trigger indicator](#RA_Trigger) appear properly, just don't shift through the showdown stages too quickly. Although as mentioned above as well. This indicator is not necessary to have been displayed.
 
 ### Showdown Challenges Guide
@@ -248,17 +257,21 @@ Most achievements in this category require specific difficulty levels. Achieveme
 
 🔗 [Back to Top of Achievement Category](#ShowdownChallenges)
 
+---
+
 </details>
 
----
+
 
 
 <h2 id=Unlocks>
     🏆 Unlocks <i><sub><sup>(9 achievements)</sup></sub></i>
 </h2>
 
+- The achievements under this category revolve around unlocking various gameplay mechanics and pages from the journal on the main menu.
+
 > [!WARNING]
-> - Using the 'Rstar' name cheat will disable the achievements under this category for that player profile 
+> A player profile with the name '*Rstar*' is not allowed to unlock any of these achievements. Creating a profile with this name unlocks a few items for free, which is pretty much cheating. 
 
 ### Unlocks Guide
 
@@ -275,15 +288,16 @@ Most achievements in this category require specific difficulty levels. Achieveme
 | <h3 id=a_UnlockCharactersHalf>**The Gunslingers' Ensemble**</h3><sub>*a_UnlockCharactersHalf*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/535382.png "Achievement badge icon") | - Refer to [a_UnlockCharactersAll](#a_UnlockCharactersAll) <br><br> - The achievement may only unlock on save (after a mission ends)|
 | <h3 id=a_UnlockCharactersAll>**The Gunslingers' Enchilada**</h3><sub>*a_UnlockCharactersAll*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/535383.png "Achievement badge icon") | - The game contains an extra multiplayer mode called "Showdown". Which is accessed via the main menu. By default 8 of 48 characters are unlocked and count toward this achievement. <br> - The remaining characters are unlocked via various ways, please refer to [Walkthroughs & Resources](#WalkthroughsResources) or [Red Dead Fandom Wiki - Showdown Mode](https://reddead.fandom.com/wiki/Showdown_Mode "Red Dead Fandom Wiki") <br><br> - The achievement may only unlock / [measured indicator](#RA_Measure) may only update on save (after a mission ends) |
 | <h3 id=a_CompleteJournalHalf>**Historical Account**</h3><sub>*a_CompleteJournalHalf*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/535384.png "Achievement badge icon") | - Refer to [a_CompleteJournalAll](#a_CompleteJournalAll) <br><br> - The achievement may only unlock on save (after a mission ends) |
-| <h3 id=a_CompleteJournalAll>**Chronicles of the Frontier**</h3><sub>*a_CompleteJournalAll*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/535385.png "Achievement badge icon") | - The Journal completion rate shown via Rich Presence is the correct journal completion rate and is the one used to unlock this achievement. The completion rate shown in-game via *"Journal -> Frontier Battles -> Profile: Other Information"* may be incorrect (OR it's just the fact that this achievement combines the completion rates of the journal with the rate of *"Secrets Found/Unlocked"* listed under *"Profile: Other Information"*) <br> - For full guides on how to unlock all journal pages, please refer to [Walkthroughs & Resources](#WalkthroughsResources) or [Red Dead Revolver Sheriff Bartlett's Journal Guide by B. Wood](https://www.neoseeker.com/red-dead-revolver/faqs/109797-journal.html "Journal Guide hosted by Neoseeker.com") or [Red Dead Fandom Wiki - Sheriff Bartlett's Journal](https://reddead.fandom.com/wiki/Sheriff_Bartlett%27s_Journal "Red Dead Fandom Wiki") <br><br> - The achievement may only unlock/[measured indicator](#RA_Measure) may only update on save (after a mission ends) <br><br> <h3>Journal Pages <i><sup><sub>(138 sections)</sub></sup></i></h3> <details><summary> <small><u><b>Click here</b></u> to show all journal pages</small> </summary> <h5> Heroes of the Frontier <i><sup>(5 sections)</sup></i> </h5> <sup>⁍ Red <br> ⁍ Jack Swift <br> ⁍ Annie <br> ⁍ Shadow Wolf <br> ⁍ Buffalo </sup> <br> <h5> Side Arms <i><sup>(8 sections)</sup></i> </h5> <sup>⁍ Old Pistol <br> ⁍ Revolver <br> ⁍ Twin Revolvers <br> ⁍ Widowmaker <br> ⁍ Scorpion <br> ⁍ Six Shooter <br> ⁍ Pacificador <br> ⁍ Inquisitor </sup> <br> <h5> Ranged Weapons <i><sup>(12 sections)</sup></i> </h5> <sup>⁍ Owl Rifle <br> ⁍ Repeater Rifle <br> ⁍ High Caliber <br> ⁍ Halcon Rifle <br> ⁍ Bayonet Rifle <br> ⁍ Oppressor <br> ⁍ Breech Loader <br> ⁍ The Lion <br> ⁍ Twelve Gauge <br> ⁍ Sawn Off <br> ⁍ Escopeta <br> ⁍ Zwei Fasser </sup> <br> <h5> Thrown Weapons <i><sup>(4 sections)</sup></i> </h5> <sup>⁍ Fire Bottle <br> ⁍ Snake Oil <br> ⁍ Dynamite <br> ⁍ Knife </sup> <br> <h5> Ugly Chris' Gang <i><sup>(5 sections)</sup></i> </h5> <sup>⁍ Ugly Chris <br> ⁍ Whiskey <br> ⁍ Hedgehog <br> ⁍ Gigolo <br> ⁍ Chicken </sup> <br> <h5> Prof. Perry's Peculiarities <i><sup>(7 sections)</sup></i> </h5> <sup>⁍ Asada <br> ⁍ Atlas Jones <br> ⁍ Clyde Slade <br> ⁍ Lightning Larouche <br> ⁍ Pig Josh <br> ⁍ Professor Perry <br> ⁍ The Clowns </sup> <br> <h5> Outlaws in Twelve States <i><sup>(16 sections)</sup></i> </h5> <sup>⁍ Bad Bob Larson <br> ⁍ Bandito <br> ⁍ Cooper <br> ⁍ Father Driscoll <br> ⁍ Gordon "Digs" Fowler <br> ⁍ Jacques <br> ⁍ Jethro Greensleves <br> ⁍ Juan "Loco" Sanchez <br> ⁍ Oscar Navarro <br> ⁍ Paul "Swig" Bennett <br> ⁍ Sidney "Sissy" Fess <br> ⁍ Smiley Fawler <br> ⁍ Smitty <br> ⁍ Standing Snake <br> ⁍ Twiggy Phelps <br> ⁍ Udo Kang </sup> <br> <h5> Wanted: Dead or Alive <i><sup>(13 sections)</sup></i> </h5> <sup>⁍ Bad Bessie <br> ⁍ Bloody Tom <br> ⁍ Dan <br> ⁍ Greg "Big Oaf" Whitney <br> ⁍ Harry "Hatchet" Schultz <br> ⁍ Holstein Hal <br> ⁍ Jesse Lynch <br> ⁍ Loaf Whitney <br> ⁍ Longhorn Luke <br> ⁍ Mr. Black <br> ⁍ Rico Pedrosa <br> ⁍ Roberto Pedrosa <br> ⁍ Sam </sup> <br> <h5> Renegade Army <i><sup>(8 sections)</sup></i> </h5> <sup>⁍ Captain Bufias <br> ⁍ Colonal Daren <br> ⁍ General Javier Diego <br> ⁍ Lieutenant Clue <br> ⁍ Pvt. "Ripper" Hernandez <br> ⁍ Private Hanson <br> ⁍ The Duellist <br> ⁍ "Pick-axe" Miller"<br> </sup> <h5> Memories of the Past <i><sup>(3 sections)</sup></i> </h5> <sup>⁍ Falling Star <br> ⁍ Nate Harlow <br> ⁍ Young Red Harlow </sup> <br> <h5> Citizens of the Wilderness <i><sup>(11 sections)</sup></i> </h5> <sup>⁍ Black Elk Tribe <br> ⁍ Blind Willy Wilson <br> ⁍ Running Moon <br> ⁍ Curly Shaw <br> ⁍ Fred Kenyon <br> ⁍ Gabby Brennan <br> ⁍ Grizzly <br> ⁍ Hank Pullman <br> ⁍ Katie O'Grady <br> ⁍ Red Wolf Tribe <br> ⁍ Sheriff O'Grade </sup> <br> <h5> Good People of Brimstone <i><sup>(11 sections)</sup></i> </h5> <sup>⁍ Abigail <br> ⁍ Cheryl-Lynn <br> ⁍ Christina <br> ⁍ Jebidah Cole <br> ⁍ Jody <br> ⁍ Lily Belle <br> ⁍ Mathias Lampry <br> ⁍ Natalie <br> ⁍ Sandy Dodge <br> ⁍ Tameri <br> ⁍ Verne Wiggins </sup> <br> <h5> Battle Royale Contestants <i><sup>(3 sections)</sup></i> </h5> <sup>⁍ Gabriel Navarro <br> ⁍ Kid Cougar <br> ⁍ Mr. Kelley </sup> <br> <h5> Merchants of Brimstone <i><sup>(8 sections)</sup></i> </h5> <sup>⁍ Carnaby Peabody <br> ⁍ Doc Weatherby <br> ⁍ Fitch <br> ⁍ Hanz Kenyon <br> ⁍ Manny Quinn <br> ⁍ Percy Merriweather <br> ⁍ Ralph Clover <br> ⁍ Woodrow Klein </sup> <br> <h5> Protectors of Brimstone <i><sup>(7 sections)</sup></i> </h5> <sup>⁍ Governor Griffon <br> ⁍ Jason Cornet <br> ⁍ Rat Chavez <br> ⁍ Mad Dog Jones <br> ⁍ Sergeant Marquez <br> ⁍ Sheriff Bartlett <br> ⁍ The Cornet Brothers </sup> <br> <h5> Frontier Places <i><sup>(17 sections)</sup></i> </h5> <sup>⁍ Broken Creek <br> ⁍ Twin Rocks <br> ⁍ Widow's Patch <br> ⁍ Pan-Atlantic Railroad <br> ⁍ Brimstone <br> ⁍ Tarnation <br> ⁍ Fairgrounds <br> ⁍ Widow's Patch, Night<br> ⁍ Annie's Ranch <br> ⁍ Brimstone Saloon <br> ⁍ Border Bridge <br> ⁍ Sunset Canyon <br> ⁍ Bear Mountain <br> ⁍ The Jail <br> ⁍ Fort Diego <br> ⁍ Diego's Railroad <br> ⁍ Mansion </sup> </details> <br> <sub> **Developer note ⁃** *The bitset which corresponds to the journal page unlocks consists of 137 bitflags, although there's 138 sections. Bit 6 of byte12 in the bitset unlocks 2 unique sections.* </sub> |
+| <h3 id=a_CompleteJournalAll>**Chronicles of the Frontier**</h3><sub>*a_CompleteJournalAll*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/535385.png "Achievement badge icon") | - The Journal completion rate shown via Rich Presence is the correct journal completion rate and is the one used to unlock this achievement. The completion rate shown in-game via *"Journal -> Frontier Battles -> Profile: Other Information"* may be incorrect (OR it's just the fact that this achievement combines the completion rates of the journal with the rate of *"Secrets Found/Unlocked"* listed under *"Profile: Other Information"*) <br> - For full guides on how to unlock all journal pages, please refer to [Walkthroughs & Resources](#WalkthroughsResources) or [Red Dead Revolver Sheriff Bartlett's Journal Guide by B. Wood](https://www.neoseeker.com/red-dead-revolver/faqs/109797-journal.html "Journal Guide hosted by Neoseeker.com") or [Red Dead Fandom Wiki - Sheriff Bartlett's Journal](https://reddead.fandom.com/wiki/Sheriff_Bartlett%27s_Journal "Red Dead Fandom Wiki") <br><br> - The achievement may only unlock/[measured indicator](#RA_Measure) may only update on save (after a mission ends) <br><br> - <b>Journal Pages</b> <i><sup><sub>(138 sections)</sub></sup></i> <details><summary> <small><u><b>Click here</b></u> to show all journal pages</small> </summary> <h5> Heroes of the Frontier <i><sup>(5 sections)</sup></i> </h5> <sup>⁍ Red <br> ⁍ Jack Swift <br> ⁍ Annie <br> ⁍ Shadow Wolf <br> ⁍ Buffalo </sup> <br> <h5> Side Arms <i><sup>(8 sections)</sup></i> </h5> <sup>⁍ Old Pistol <br> ⁍ Revolver <br> ⁍ Twin Revolvers <br> ⁍ Widowmaker <br> ⁍ Scorpion <br> ⁍ Six Shooter <br> ⁍ Pacificador <br> ⁍ Inquisitor </sup> <br> <h5> Ranged Weapons <i><sup>(12 sections)</sup></i> </h5> <sup>⁍ Owl Rifle <br> ⁍ Repeater Rifle <br> ⁍ High Caliber <br> ⁍ Halcon Rifle <br> ⁍ Bayonet Rifle <br> ⁍ Oppressor <br> ⁍ Breech Loader <br> ⁍ The Lion <br> ⁍ Twelve Gauge <br> ⁍ Sawn Off <br> ⁍ Escopeta <br> ⁍ Zwei Fasser </sup> <br> <h5> Thrown Weapons <i><sup>(4 sections)</sup></i> </h5> <sup>⁍ Fire Bottle <br> ⁍ Snake Oil <br> ⁍ Dynamite <br> ⁍ Knife </sup> <br> <h5> Ugly Chris' Gang <i><sup>(5 sections)</sup></i> </h5> <sup>⁍ Ugly Chris <br> ⁍ Whiskey <br> ⁍ Hedgehog <br> ⁍ Gigolo <br> ⁍ Chicken </sup> <br> <h5> Prof. Perry's Peculiarities <i><sup>(7 sections)</sup></i> </h5> <sup>⁍ Asada <br> ⁍ Atlas Jones <br> ⁍ Clyde Slade <br> ⁍ Lightning Larouche <br> ⁍ Pig Josh <br> ⁍ Professor Perry <br> ⁍ The Clowns </sup> <br> <h5> Outlaws in Twelve States <i><sup>(16 sections)</sup></i> </h5> <sup>⁍ Bad Bob Larson <br> ⁍ Bandito <br> ⁍ Cooper <br> ⁍ Father Driscoll <br> ⁍ Gordon "Digs" Fowler <br> ⁍ Jacques <br> ⁍ Jethro Greensleves <br> ⁍ Juan "Loco" Sanchez <br> ⁍ Oscar Navarro <br> ⁍ Paul "Swig" Bennett <br> ⁍ Sidney "Sissy" Fess <br> ⁍ Smiley Fawler <br> ⁍ Smitty <br> ⁍ Standing Snake <br> ⁍ Twiggy Phelps <br> ⁍ Udo Kang </sup> <br> <h5> Wanted: Dead or Alive <i><sup>(13 sections)</sup></i> </h5> <sup>⁍ Bad Bessie <br> ⁍ Bloody Tom <br> ⁍ Dan <br> ⁍ Greg "Big Oaf" Whitney <br> ⁍ Harry "Hatchet" Schultz <br> ⁍ Holstein Hal <br> ⁍ Jesse Lynch <br> ⁍ Loaf Whitney <br> ⁍ Longhorn Luke <br> ⁍ Mr. Black <br> ⁍ Rico Pedrosa <br> ⁍ Roberto Pedrosa <br> ⁍ Sam </sup> <br> <h5> Renegade Army <i><sup>(8 sections)</sup></i> </h5> <sup>⁍ Captain Bufias <br> ⁍ Colonal Daren <br> ⁍ General Javier Diego <br> ⁍ Lieutenant Clue <br> ⁍ Pvt. "Ripper" Hernandez <br> ⁍ Private Hanson <br> ⁍ The Duellist <br> ⁍ "Pick-axe" Miller"<br> </sup> <h5> Memories of the Past <i><sup>(3 sections)</sup></i> </h5> <sup>⁍ Falling Star <br> ⁍ Nate Harlow <br> ⁍ Young Red Harlow </sup> <br> <h5> Citizens of the Wilderness <i><sup>(11 sections)</sup></i> </h5> <sup>⁍ Black Elk Tribe <br> ⁍ Blind Willy Wilson <br> ⁍ Running Moon <br> ⁍ Curly Shaw <br> ⁍ Fred Kenyon <br> ⁍ Gabby Brennan <br> ⁍ Grizzly <br> ⁍ Hank Pullman <br> ⁍ Katie O'Grady <br> ⁍ Red Wolf Tribe <br> ⁍ Sheriff O'Grade </sup> <br> <h5> Good People of Brimstone <i><sup>(11 sections)</sup></i> </h5> <sup>⁍ Abigail <br> ⁍ Cheryl-Lynn <br> ⁍ Christina <br> ⁍ Jebidah Cole <br> ⁍ Jody <br> ⁍ Lily Belle <br> ⁍ Mathias Lampry <br> ⁍ Natalie <br> ⁍ Sandy Dodge <br> ⁍ Tameri <br> ⁍ Verne Wiggins </sup> <br> <h5> Battle Royale Contestants <i><sup>(3 sections)</sup></i> </h5> <sup>⁍ Gabriel Navarro <br> ⁍ Kid Cougar <br> ⁍ Mr. Kelley </sup> <br> <h5> Merchants of Brimstone <i><sup>(8 sections)</sup></i> </h5> <sup>⁍ Carnaby Peabody <br> ⁍ Doc Weatherby <br> ⁍ Fitch <br> ⁍ Hanz Kenyon <br> ⁍ Manny Quinn <br> ⁍ Percy Merriweather <br> ⁍ Ralph Clover <br> ⁍ Woodrow Klein </sup> <br> <h5> Protectors of Brimstone <i><sup>(7 sections)</sup></i> </h5> <sup>⁍ Governor Griffon <br> ⁍ Jason Cornet <br> ⁍ Rat Chavez <br> ⁍ Mad Dog Jones <br> ⁍ Sergeant Marquez <br> ⁍ Sheriff Bartlett <br> ⁍ The Cornet Brothers </sup> <br> <h5> Frontier Places <i><sup>(17 sections)</sup></i> </h5> <sup>⁍ Broken Creek <br> ⁍ Twin Rocks <br> ⁍ Widow's Patch <br> ⁍ Pan-Atlantic Railroad <br> ⁍ Brimstone <br> ⁍ Tarnation <br> ⁍ Fairgrounds <br> ⁍ Widow's Patch, Night<br> ⁍ Annie's Ranch <br> ⁍ Brimstone Saloon <br> ⁍ Border Bridge <br> ⁍ Sunset Canyon <br> ⁍ Bear Mountain <br> ⁍ The Jail <br> ⁍ Fort Diego <br> ⁍ Diego's Railroad <br> ⁍ Mansion </sup> </details> <br> <sub> **Developer note ⁃** *The bitset which corresponds to the journal page unlocks consists of 137 bitflags, although there's 138 sections. Bit 6 of byte12 in the bitset unlocks 2 unique sections.* </sub> |
 
 🔗 [Back to Table of Contents](#ToC)
 
 🔗 [Back to Top of Achievement Category](#Unlocks)
 
+---
+
 </details>
 
----
 
 
 <h1 id=LeaderboardGuide>
@@ -295,24 +309,36 @@ Most achievements in this category require specific difficulty levels. Achieveme
 
 | Title <sub><sup><i>(dev_id)</i></sup></sub> | Guidance & Insights |
 |:---:|---|
-| <h3 id=lb_Chapter...>**Bounty Boards**</h3><sub>*lb_Chapter...*</sub> <br><br> | - This is a series of leaderboards for completing different story chapters on different difficulties. <br> - There's about 20 story missions with a post-mission reward menu and about 4 difficulties to master. <br><br> <h4>Start Requirements</h4> - The corresponding chapter must have been started from the beginning. After 7-20 seconds (depends on cutscenes) the leaderboard will start. <br> - No cheat must be active prior to starting the mission. <br><br> <h4>Cancel Conditions</h4> - Leaderboard will be canceled when any cheat is active. <br> - When the player replays/restarts the level or quits. <br><br> <h4>Submit Conditions</h4> - The leaderboard will submit when pressing *OK* on the post-mission reward menu. <br><br> <h4>Measured Value</h4> - The score which is submitted/shown during gameplay is a custom score created with the following aspects: <br> <sub> ∙ Bounty/money collected during gameplay + the bounty reward for completing the mission. <br> ∙ Accuracy <br> ∙ Damage taken <br> ∙ Time spent in mission <br> ∙ Best Combo <br> ∙ Headshots <br> ∙ Death toll / Kills <br> ∙ Rating stars achieved (shown on the post-mission reward menu).</sub> <br><br> <h5>The Full Formula:</h5> <sub> (*BountyCollected* * ((*accuracy* * 5) + 12)) <br> - (*RawDamageTaken* * 5) <br> - (*TimeInSeconds* * 3) <br> + (*BestCombo* * *BestComboMultiplier*) <br> + (*BestCombo* * *BestComboMultiplier*)  <br> + (*Headshots* * 500) <br> + (*DeathToll*/*Killcount* * 200) <br> + (10,000 for each *stat star*) </sub> <br><br><sub>**Developer note ⁃** *The score shown during mission gameplay is not entirely accurate, especially when the player has spent money. The score shown in the post-mission reward menu is accurate and is the one which is submitted on the leaderboard.* </sub> |
+| <h3 id=lb_Chapter...>**Bounty Boards**</h3><sub>*lb_Chapter...*</sub> <br><br> | - This is a series of leaderboards for completing different story chapters on different difficulties. <br> - There's about 20 story missions (with a post-mission reward menu) and about 4 difficulties to master. <br><br> - This series of leaderboards is not functional in Bounty Hunter Challenge Mode. <br><br> <h4>Start Requirements</h4> - The corresponding chapter must have been started from the beginning. After 7-20 seconds (depends on cutscenes) the leaderboard will start. <br> - No cheat must be active prior to starting the mission. <br><br> <h4>Cancel Conditions</h4> - Leaderboard will be canceled when any cheat is active. <br> - When the player replays/restarts the level or quits. <br><br> <h4>Submit Conditions</h4> - The leaderboard will submit when pressing *OK* on the post-mission reward menu. <br><br> <h4>Measured Value</h4> - The score which is submitted/shown during gameplay is a custom score created with the following aspects: <br> <sub> ∙ Bounty/money collected during gameplay + the bounty reward for completing the mission. <br> ∙ Accuracy <br> ∙ Damage taken <br> ∙ Time spent in mission <br> ∙ Best Combo <br> ∙ Headshots <br> ∙ Death toll / Kills <br> ∙ Rating stars achieved (shown on the post-mission reward menu).</sub> <br><br> <h5>The Full Formula:</h5> <sub> (*BountyCollected* * ((*accuracy* * 5) + 12)) <br> - (*RawDamageTaken* * 5) <br> - (*TimeInSeconds* * 3) <br> + (*BestCombo* * *BestComboMultiplier*) <br> + (*BestCombo* * *BestComboMultiplier*) <sub>(yes... twice)</sub>  <br> + (*Headshots* * 500) <br> + (*DeathToll*/*Killcount* * 200) <br> + (10,000 for each *stat star*) </sub> <br><br><sub>**Developer note ⁃** *The score shown during mission gameplay is not entirely accurate, especially when the player has spent money. The score shown in the post-mission reward menu is accurate and is the one which is submitted on the leaderboard.* </sub> |
 | <h3 id=lb_ShowdownFastestBounty>**Bounty Rush**</h3><sub>*lb_ShowdownFastestBounty*</sub> <br><br> | - A leaderboard which showcases who can achieve a $15,000 bounty the fastest, in a Showdown/multiplayer match vs 3 CPUs. <br> - This leaderboard shows a timer when it's active. <br><br> <h4>Start Requirements</h4> - All 4 of the showdown player slots must be filled. Player slot 1 is filled by the human player and the others are filled by the CPU/AI. <br> - Any characters and any stage is allowed. <br> - The human player must not have any allies in their team. <br> - The game mode must be set to "Bounty Hunter" with a bounty limit of 15,000. <br> - No cheat must be active prior to starting the match. <br> - The leaderboard will start 3-5 seconds after the match begins. <br><br> <h4>Cancel Conditions</h4> - Leaderboard will be canceled when pressing quit on the pause menu. <br> - When pressing *Restart Level* on the pause menu or pressing *Replay* on the post-match menu, the leaderboard will also be reset. After a few seconds the leaderboard will restart if all start requirements are met (check above). <br> - The leaderboard will be canceled when activating a cheat. <br><br> <h4>Submit Conditions</h4> - The leaderboard will be submitted once the post-match menu is displayed. <br><br> <h4>Measured Value</h4> - The game keeps track of how long the match is running in seconds. This is the value/timer which is tracked in the RAoverlay and is lateron submitted. |
-| <h3 id=lb_ShowdownLargestBounty>**Most Wanted**</h3><sub>*lb_ShowdownLargestBounty*</sub> <br><br> | - A leaderboard which showcases who can achieve the largest sum of money in a 15 minute Sundown multiplayer match against 3 CPUs. <br> - This leaderboard will start/submit on the same frame as the match ends, because the game already shows how much money the player has gathered. <br><br> <h4>Start Requirements</h4> - The player must have started a Sundown match with a fight time of 10 minutes. <br> - All 4 player slots must have been filled, the human player in slot 1 and 3 CPU's in the other slots. <br> - The human player must not have any allies. <br> - Any characters and any stage is allowed. <br> - Activating a cheat will disable/lock the leaderboard. To reset this lock, you'll need to disable all cheat with the correct requirements listed here prior to starting the match. <br><br> <h4><s>Cancel Conditions</s></h4> <h4>Submit Conditions</h4> - Instant submit when the post-match overview menu is displayed. <br><br> <h4>Measured Value</h4> - The money/bounty collected during the match. |
-| <h3 id=lb_ShowdownBestCombo>**Unstoppable String**</h3><sub>*lb_ShowdownBestCombo*</sub> <br><br> | - A leaderboard which showcases who can achieve the highest combo in a Showdown/multiplayer match vs 3 CPU's. <br> - This leaderboard will start/submit on the same frame as the match ends, because the game already shows the combo above the money counter, the money which is shown when hitting + the multiplier when killing players, not the money which is awarded for getting a kill. <br><br> <h4>Start Requirements</h4> - The player must have started a Showdown/multiplayer match, any game mode is allowed. <br> - All 4 player slots must have been filled, the human player in slot 1 and 3 CPU's in the other slots. <br> - The human player must not have any allies. <br> - Any characters and any stage is allowed. <br> - Activating a cheat will disable/lock the leaderboard. To reset this lock, you'll need to disable all cheat with the correct requirements listed here prior to starting the match. <br><br> <h4><s>Cancel Conditions</s></h4> <h4>Submit Conditions</h4> - Instant submit when the post-match overview menu is displayed. This leaderboard will be submitted with a small delay (1 second) after the post-match menu is displayed. <br><br> <h4>Measured Value</h4> - The value which is submitted is the one shown under *Combo* on the post-match menu. This value is calculated from hitting other players and is multiplied by a killstreak counter. |
+| <h3 id=lb_ShowdownLargestBounty>**Most Wanted**</h3><sub>*lb_ShowdownLargestBounty*</sub> <br><br> | - A leaderboard which showcases who can achieve the largest sum of money in a 15 minute Sundown multiplayer match against 3 CPUs. <br> - This leaderboard will start/submit on the same frame as the match ends, because the game already shows how much money the player has gathered. <br><br> <h4>Start Requirements</h4> - The player must have started a Sundown match with a fight time of 10 minutes. <br> - All 4 player slots must have been filled, the human player in slot 1 and 3 CPU's in the other slots. <br> - The human player must not have any allies. <br> - Any characters and any stage is allowed. <br> - Activating a cheat will disable/lock the leaderboard. To reset this lock, you'll need to disable all cheat with the correct requirements listed here prior to starting the match. <br><br> <h4><s>Cancel Conditions</s></h4> <br> <h4>Submit Conditions</h4> - Instant submit when the post-match overview menu is displayed. <br><br> <h4>Measured Value</h4> - The money/bounty collected during the match. |
+| <h3 id=lb_ShowdownBestCombo>**Unstoppable String**</h3><sub>*lb_ShowdownBestCombo*</sub> <br><br> | - A leaderboard which showcases who can achieve the highest combo in a Showdown/multiplayer match vs 3 CPU's. <br> - This leaderboard will start/submit on the same frame as the match ends, because the game already shows the combo above the money counter, the money which is shown when hitting + the multiplier when killing players, not the money which is awarded for getting a kill. <br><br> <h4>Start Requirements</h4> - The player must have started a Showdown/multiplayer match, any game mode is allowed. <br> - All 4 player slots must have been filled, the human player in slot 1 and 3 CPU's in the other slots. <br> - The human player must not have any allies. <br> - Any characters and any stage is allowed. <br> - Activating a cheat will disable/lock the leaderboard. To reset this lock, you'll need to disable all cheat with the correct requirements listed here prior to starting the match. <br><br> <h4><s>Cancel Conditions</s></h4> <br> <h4>Submit Conditions</h4> - Instant submit when the post-match overview menu is displayed. This leaderboard will be submitted with a small delay (1 second) after the post-match menu is displayed. <br><br> <h4>Measured Value</h4> - The value which is submitted is the one shown under *Combo* on the post-match menu. This value is calculated from hitting other players and is multiplied by a killstreak counter. |
 
-[Back to Table of Contents](#ToC)
+🔗 [Back to Table of Contents](#ToC)
+
+🔗 [Back to Top of Leaderboard Guide](#LeaderboardGuide)
+
+---
 
 </details>
 
----
+
+
 
 <h2 id=Credits>
     Credits
 </h2>
 
-*Core Achievement Set Developer*, *Badge Design* & *RAguide writer*: [ASolidSnack](https://retroachievements.org/user/ASolidSnack)
+[ASolidSnack](https://retroachievements.org/user/ASolidSnack) - *Achievement Set Developer*, *Badge Design* & *RAguide Writer*
 
-*Testers* & *Contributors*: [TheWTFdude](https://retroachievements.org/user/TheWTFdude) + [Yoshimallow](https://retroachievements.org/user/Yoshimallow)
+[TheWTFdude](https://retroachievements.org/user/TheWTFdude) - *Contributor* & *Tester*
+- Did a whole playthrough, testing most story achievements.
+- Helped out a bit with badge art
+
+[Yoshimallow](https://retroachievements.org/user/Yoshimallow)  - *Contributor* & *Tester* 
+- Helped a lot with creating the concept of the showdown challenges.
+- Tested the initial challenge achievements for viability
+
 
 
 <h2 id=Footnotes>
