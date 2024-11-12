@@ -2592,7 +2592,7 @@ None
 # Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/b5ab5622-ad13-443f-93e5-2a6a996dc82f) Norris (Sniper)
+![B-Red](https://github.com/user-attachments/assets/b5ab5622-ad13-443f-93e5-2a6a996dc82f) Norris (Sniper)\
 7x Soldiers\
 3x Halberdiers\
 6x Myrmidons\
@@ -2622,7 +2622,7 @@ None
 | **Stats** | 35 | 13 | 4 | 18 | 14 | 4 | 13 | 5 | 10 | 11 | 7 |
 
 | **Equipment** | ![Longbow](https://github.com/user-attachments/assets/9b48ba84-0a0a-4e4a-834c-d8440065b309) Longbow | ![Steel Bow](https://github.com/user-attachments/assets/b5f3acb1-eff6-4f64-a06c-e9e6005833d4) Steel Bow |
-|:-----|:-----|:-----|:-----|:-----|
+|:-----|:-----|:-----|
 
 | **Skills** | ![Adept](https://github.com/user-attachments/assets/bd50b588-f875-4979-bcfd-cbe7dd456744) Adept |
 |:-----|:-----|
@@ -2631,7 +2631,15 @@ None
 
 ### Strategy
 
+I suggest to do [The True Lord of Begnion](https://retroachievements.org/achievement/394895) before anything else in this chapter, for the same reasons as the other achievement similiar to this one: the amount of BEXP you get in this chapter by deploying Ike only is vastly inferior to the EXP that you can get killing all the enemies on the map. Create a save before starting the map to reload later.
 
+At this point, Ike should be, or at the least close to, level 20. If he is not, you can give him some BEXP, just for the achievement. Other than this, give him 2 or more Vulneraries to heal, and optionally an Iron Sword, to diminish the number of enemies.
+
+As you start the chapter with just Ike, you may, or may not, get a game over on the very first turn... It happens, because the Soldier protecting the stairs to the Defence Point was killed, making any enemy unit, including the Halberdiers that normally won't move, seize the point. You can't do much about it, just reset and hope the Soldier doesn't die.
+
+If you are able to get Ike to the Defence Point, just let him stand there, and use the Vulneraries when you're low enough. Enemies will prioritize the green units first instead of Ike, so early on you shouldn't have many problems. The Ravens might pose a problem to you too, but if you survive until turn 5, they'll leave you alone and go for the treasures.
+
+When you've cleared the chapter, you'll be getting the achievement [The True Lord of Begnion](https://retroachievements.org/achievement/394895), together with the other clear the chapter achievements.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460475.png">
 
@@ -2640,12 +2648,38 @@ None
 _Clear 'A Guiding Wind' selecting only Ike during the battle preperations_
 </pre></big>
 
+One other achievement can be done before getting into the chapter, [Pushed by the Storm](https://retroachievements.org/achievement/394894).
+
+Ike by itself is not able to reach Astrid, so you'll need to push Ike closer to her with any unit that is capable of pushing him. All you need, is someone that pushes Ike to the right, in front of the bridge, and then either Mordecai with his Smite ability (pushes by 2 blocks), or 2 units that can push him constantly on the bridge.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5fa78dea-edcc-46dd-ac47-66c3dc014a2e"/>
+</p>
+
+With just these pushes, you should be able to move Ike to Astrid, recruiting her by talking to her, and then recruit Gatrie by talking to him with Astrid. I suggest using Mordecai, so that you don't have to rely on one extra unit to push Ike, and can possibly play the map still.
+
+If you think you need to play the map proprebly after this, then reload the save before starting the map. When you've recruited both Astrid and Gatrie, you'll earn [Pushed by the Storm](https://retroachievements.org/achievement/394894).
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460431.png">
 
 <big><pre>
 [Pushed by the Storm (5)](https://retroachievements.org/achievement/394894)
 _Recruit Astrid & Gatrie on the first turn during 'A Guiding Wind'_
 </pre></big>
+
+For the map itself, you're aiming to not make any enemy unit reach the defence point, especially the Ravens who can immediately reach it by turn 3 if you don't block their way and get rid of them. Your mounted units, especially the flying ones, can be very useful in this map, with their high movement, making it possible to reach the enemies as soon as possible.
+
+Important to note is also that Astrid can potentially die on the first turn, due to a Myrmidon to the right who can attack her twice. One suggestion to avoid this is to move a Knight in the block south of Astrid, so that she stays out of danger.
+
+Not all enemy units will move to the Defence Point, like the Mages near the Boss or the Halberdiers (except the middle one if the way to the Defence Point is clear). If you aim to kill all the units on the map, one enemy in particular to pay close attention is the one Myrmidon at the top of the map who has a Killing Edge. Even Lethe or Titania could be in potential danger if they get a critical hit by this enemy. Just to be safe, make sure to put any unit who is capable of attack from distance outside of its range, eliminating any other unit before doing this, then try to damage him from a distance, preferably using any unit on mount and using their Canto ability. Gatrie, with his high defence, could also be an option, but can also be used to defend the Defence Point.
+
+The boss can be killed very easily if you block him and make it impossible for him to move. Due to him having only bows, he won't be able to do anything, and you can safely kill him with 1-range attacks.
+
+There are a good number of treasures on the map, and the Ravens will start prioritizing them by turn 5. This time, you need to open them before they do for the achievement [Shiny!](https://retroachievements.org/achievement/394898). While clearing the map, have Volke or Sothe open the treasure chests near the Defence Point, then send them to the top of the map to open the other chests. The reason for this suggestion is because the Ravens will appear very close to the one chest at the top-left, and this is the safest method to not let them reach them. You could also deploy the other Thief if you want, and make them open the remaining chests at the bottom-right, taking care of them earlier.
+
+One thing that can be done here, after you've eliminated all the enemies, and if you're interested in more EXP, is to leave one of these chests alone (preferably blocked by your units), and let the Ravens try to approach them. They won't try to attack you, but they can try to steal items from you, if they have higher SPD than your unit. Take this moment to kill them and get some EXP from them. On the last turn, you may open the chest and end the Chapter.
+
+When clearing the Chapter, if you've opened all the chests before the Ravens, you'll earn [Shiny!](https://retroachievements.org/achievement/394898).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460476.png">
 
@@ -2654,12 +2688,16 @@ _Recruit Astrid & Gatrie on the first turn during 'A Guiding Wind'_
 _Obtain all treasures during 'A Guiding Wind' in one session and clear the chapter without having an enemy open any_
 </pre></big>
 
+Just clearing the chapter, you'll earn [Begnion Beginnings](https://retroachievements.org/achievement/394893)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460369.png">
 
 <big><pre>
 [Begnion Beginnings (5)](https://retroachievements.org/achievement/394893)
 _Clear 'A Guiding Wind'_
 </pre></big>
+
+If you clear the chapter on Hard Mode, you'll also earn [Halfway through a Hard Journey (25)](https://retroachievements.org/achievement/394899).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460477.png">
 
