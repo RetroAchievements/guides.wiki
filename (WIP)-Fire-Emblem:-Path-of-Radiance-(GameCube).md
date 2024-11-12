@@ -2697,7 +2697,7 @@ Just clearing the chapter, you'll earn [Begnion Beginnings](https://retroachieve
 _Clear 'A Guiding Wind'_
 </pre></big>
 
-If you clear the chapter on Hard Mode, you'll also earn [Halfway through a Hard Journey (25)](https://retroachievements.org/achievement/394899).
+If you clear the chapter on Hard Mode, you'll also earn [Halfway through a Hard Journey](https://retroachievements.org/achievement/394899).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460477.png">
 
