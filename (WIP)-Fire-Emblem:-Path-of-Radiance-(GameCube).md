@@ -2631,7 +2631,7 @@ None
 
 ### Strategy
 
-I suggest to do [The True Lord of Begnion](https://retroachievements.org/achievement/394895) before anything else in this chapter, for the same reasons as the other achievement similiar to this one: the amount of BEXP you get in this chapter by deploying Ike only is vastly inferior to the EXP that you can get killing all the enemies on the map. Create a save before starting the map to reload later.
+It is suggested to do [The True Lord of Begnion](https://retroachievements.org/achievement/394895) before anything else in this chapter, for the same reason as the other achievement similiar to this one: the amount of BEXP you get in this chapter by deploying Ike only is vastly inferior to the EXP that you can get killing all the enemies on the map. Create a save before starting the map to reload later.
 
 At this point, Ike should be, or at the least close to, level 20. If he is not, you can give him some BEXP, just for the achievement. Other than this, give him 2 or more Vulneraries to heal, and optionally an Iron Sword, to diminish the number of enemies.
 
