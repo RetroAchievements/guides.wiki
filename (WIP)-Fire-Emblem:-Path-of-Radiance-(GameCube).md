@@ -1220,7 +1220,8 @@ When clearing a chapter, if you have the related setting activated, you can be n
 **Bonus EXP**\
 None
 
-**Max Units**: 1 (Ike, Obligatory)
+**Max Units**\
+1 (Ike, Obligatory)
 
 **Allies**\
 None
@@ -1247,7 +1248,7 @@ None
 
 **Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) After defeating Boyd:\
-![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil (Hero, boss) appears to the west
+![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil (Hero) appears to the west
 
 **Boss**
 
@@ -1258,7 +1259,7 @@ None
 
 | **Fighter Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Hard Difficulty** | 18 | 6 | 0 | 5 | 6 | 3 | 3 | 0 | 10 | 10 | 6 |
+| **Stats** | 18 | 6 | 0 | 5 | 6 | 3 | 3 | 0 | 10 | 10 | 6 |
 
 | **Equipment** | ![Practice Axe](https://github.com/user-attachments/assets/1bf6c2ad-c937-47e5-8558-c620a0a4b0f8) Practice Axe |
 |:-----:|:-----:|
@@ -1273,7 +1274,7 @@ None
 
 | **Hero Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Hard Difficulty** | 22 | 5 | 4 | 4 | 6 | 4 | 4 | 4 | 12 | 13 | 7 |
+| **Stats** | 22 | 5 | 4 | 4 | 6 | 4 | 4 | 4 | 12 | 13 | 7 |
 
 | **Equipment** | ![Trainer](https://github.com/user-attachments/assets/26485e55-2d22-4246-95d5-71607afa08f9) Trainer |
 |:-----|:-----:|
@@ -1314,7 +1315,8 @@ Simply open your inventory during your turn, select the Trainer and discard it. 
 **Bonus EXP**\
 Clear the chapter in 3 turns or less: 200 BEXP (-10 EXP penalty for each extra turn taken)
 
-**Max Units**: 4 (Ike, Titania, Boyd, Oscar, Obligatory)
+**Max Units**\
+4 (Ike, Titania, Boyd, Oscar, Obligatory)
 
 **Allies**\
 None
@@ -1329,7 +1331,7 @@ Beginning of chapter - 4x ![Iron Sword](https://github.com/user-attachments/asse
 ![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) (Building) - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe\
 
 **Drops by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Boss, Zawana) - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Zawana) - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword
 
 **Prominent Steals**\
@@ -1340,7 +1342,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana, Bandit (Boss)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana (Bandit)\
 Fighters x4\
 Myrmidons x2\
 Bandits x3\
@@ -1357,7 +1359,7 @@ None
 
 | **Bandit Lv 5** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Hard Difficulty** | 29 | 6 | 0 | 5 | 6 | 0 | 5 | 0 | 10 | 11 | 5 |
+| **Stats** | 29 | 6 | 0 | 5 | 6 | 0 | 5 | 0 | 10 | 11 | 5 |
 
 | **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe |
 |:-----|:-----|
@@ -1392,7 +1394,8 @@ _Clear 'The Battle Begins'_
 **Bonus EXP**\
 Clear the chapter in 5 turns or less: 200 BEXP (-10 penalty for each extra turn)
 
-**Max Units**: 4 (Ike, Boyd, Oscar, Rhys, Obligatory) + 1 (Titania, Reinforcement)
+**Max Units**\
+4 (Ike, Boyd, Oscar, Rhys, Obligatory) + 1 (Titania, Reinforcement)
 
 **Allies**\
 None
@@ -1405,7 +1408,7 @@ None
 None
 
 **Drops by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Ikanau, Boss) - ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Ikanau) - ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Steel Axe](https://github.com/user-attachments/assets/8961d63c-f098-4b89-8402-a254f6652d1c) Steel Axe
 
@@ -1417,7 +1420,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau, Bandit (Boss)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau (Bandit)\
 Bandits x5\
 Myrmidons x2\
 Fighters x6
@@ -1434,7 +1437,7 @@ None
 
 | **Bandit Lv 7** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Hard Difficulty** | 31 | 8 | 0 | 3 | 6 | 1 | 4 | 0 | 13 | 14 | 5 |
+| **Stats** | 31 | 8 | 0 | 3 | 6 | 1 | 4 | 0 | 13 | 14 | 5 |
 
 | **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe | ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing |
 |:-----|:-----|:-----|
@@ -1469,7 +1472,8 @@ _Clear 'Rescue'_
 **Bonus EXP**\
 Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 
-**Max Units**: 4 (Ike, Titania, Shinon, Gatrie, Obligatory)
+**Max Units**\
+4 (Ike, Titania, Shinon, Gatrie, Obligatory)
 
 **Allies**\
 ![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia (appears when crossing halwfay through the map, designated by the green line)
@@ -1482,7 +1486,7 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 ![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (Building) - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
 
 **Drops by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Havetti, Boss) - ![Thief Band](https://github.com/user-attachments/assets/3881d7f7-c228-4846-93d5-a16dd267a903) Thief's Band (Available only if you've beaten the game once)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Havetti) - ![Thief Band](https://github.com/user-attachments/assets/3881d7f7-c228-4846-93d5-a16dd267a903) Thief's Band (Available only if you've beaten the game once)\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Bandit) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
 ![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
@@ -1492,7 +1496,7 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti, Bandit (Boss)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti (Bandit)\
 Myrmidons x3\
 Fighters x2\
 Archer x1\
@@ -1510,7 +1514,7 @@ None
 
 | **Bandit Lv 9** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
-| **Hard Difficulty** | 33 | 10 | 0 | 7 | 9 | 0 | 7 | 0 | 14 | 15 | 5 |
+| **Stats** | 33 | 10 | 0 | 7 | 9 | 0 | 7 | 0 | 14 | 15 | 5 |
 
 | **Equipment** | ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe | ![Thief Band](https://github.com/user-attachments/assets/e9a5c922-3325-445b-ab1f-42821ad1384d) Thief Band* |
 |:-----|:-----|:-----|
@@ -1552,7 +1556,8 @@ _Clear 'Pirates Aground'_
 **Bonus EXP**\
 Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
-**Max Units**: 6 (Ike, Titania, Rhys, Shinon, Gatrie, Soren, Obligatory)
+**Max Units**\
+6 (Ike, Titania, Rhys, Shinon, Gatrie, Soren, Obligatory)
 
 **Allies**\
 None
@@ -1565,7 +1570,7 @@ None
 Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword (on Ike's inventory)\
 
 **Drops by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Maijin, Boss): ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Maijin): ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier): ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
 **Prominent Steals**\
@@ -1576,7 +1581,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Maijin, Knight (Boss)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Maijin (Knight)\
 13x Soldiers\
 2x Myrmidons\
 1x Fighter\
@@ -1594,7 +1599,7 @@ None
 
 | **Knight Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Hard Difficulty** | 32 | 9 | 0 | 7 | 6 | 2 | 11 | 1 | 12 | 16 | 5 |
+| **Stats** | 32 | 9 | 0 | 7 | 6 | 2 | 11 | 1 | 12 | 16 | 5 |
 
 | **Equipment** | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary |
 |:-----|:-----|:-----|
@@ -1633,7 +1638,8 @@ _Clear 'Roadside Battle'_
 **Bonus EXP**\
 None
 
-**Max Units**: 8 (Ike, Titania, Boyd, Oscar, Rhys, Shinon, Gatrie, Soren, Obligatory)
+**Max Units**\
+8 (Ike, Titania, Boyd, Oscar, Rhys, Shinon, Gatrie, Soren, Obligatory)
 
 **Allies**\
 None
@@ -1646,7 +1652,7 @@ None
 None
 
 **Drops by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Dakova, Boss) - ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Dakova) - ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Torch](https://github.com/user-attachments/assets/321ceb96-9d9f-4c96-82df-b96fb9ea6872) Torch\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hammer](https://github.com/user-attachments/assets/c7cbd707-7fa6-42e3-98fb-14cdb0500758) Hammer\
 ![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Sword Knight) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary\
@@ -1660,7 +1666,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova, Knight (Boss)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova (Knight)\
 7x Soldiers x7\
 2x Myrmidons x2\
 2x Fighters x2\
@@ -1682,7 +1688,7 @@ None
 
 | **Knight Lv 13** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Hard Difficulty** | 30 | 10 | 0 | 8 | 5 | 0 | 9 | 0 | 13 | 12 | 7 |
+| **Stats** | 30 | 10 | 0 | 8 | 5 | 0 | 9 | 0 | 13 | 12 | 7 |
 
 | **Equipment** | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon |
 |:-----|:-----|:-----|:-----|
@@ -1741,7 +1747,8 @@ _Clear 'Flight!'_
 Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 Player units escape through the escape point: 10 BEXP per unit
 
-**Max Units**: 6 (Ike, Titania, Boyd, Oscar, Soren, Rhys, Obligatory)
+**Max Units**\
+6 (Ike, Titania, Boyd, Oscar, Soren, Rhys, Obligatory)
 
 **Allies**\
 None
@@ -1754,7 +1761,7 @@ None
 Clear the chapter with Rhys alive - ![Mend](https://github.com/user-attachments/assets/795a6c5c-5f24-46e8-b272-e6463562670f) Mend (on Rhys' inventory)\
 
 **Drops by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Emil, Boss) - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Emil) - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Lance Knight) - ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
 
@@ -1763,7 +1770,7 @@ Clear the chapter with Rhys alive - ![Mend](https://github.com/user-attachments/
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Emil, Knight (Boss)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Emil, (Knight)\
 9x Soldiers\
 2x Myrmidons\
 4x Archers\
@@ -1784,7 +1791,7 @@ None
 
 | **Halberdier Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
-| **Hard Difficulty** | 32 | 8 | 1 | 13 | 12 | 2 | 10 | 4 | 11 | 15 | 7 |
+| **Stats** | 32 | 8 | 1 | 13 | 12 | 2 | 10 | 4 | 11 | 15 | 7 |
 
 | **Equipment** | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear |
 |:-----|:-----|
@@ -1834,7 +1841,8 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 **Bonus EXP**\
 Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
-**Max Units**: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, appearing alongside enemy reinforcement) + 1 (Mia, when recruited)
+**Max Units**\
+6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, appearing alongside enemy reinforcement) + 1 (Mia, when recruited)
 
 **Allies**\
 ![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Mia (appears at end of turn 1, can be recruited by talking to her with Ike)
@@ -1849,7 +1857,7 @@ Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 ![3-White](https://github.com/user-attachments/assets/86de8e7a-abad-41eb-aa25-8dbb9a903a89) (Chest) - ![Miracle (Scroll)](https://github.com/user-attachments/assets/cfad76e5-b234-4073-9e52-a65434fd1496) Miracle
 
 **Drops by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Baulmer, Boss) - ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band (Available only if you've beaten the game once)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Baulmer) - ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band (Available only if you've beaten the game once)\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
 ![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) (Mage) - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire
@@ -1871,7 +1879,7 @@ None
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/df5e164f-eedc-4da5-932a-fe550364a55b) Turn 2:\
 1x Thief, on the lower-left side of the map.\
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/7ef8d136-7a2a-49f3-b93d-74bdae0d0829) When moving towards the top part of the map, designated by the orange line:\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer (Sage, Boss), 2x Myrmidons, 1x Knight, 1x Priest on the north edge of the map;\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer (Sage), 2x Myrmidons, 1x Knight, 1x Priest on the north edge of the map;\
 1x Soldier and 1x Mage, both to the south and to the lower-left side of the map;\
 2x Knights to the left side of the map; 
 
@@ -1884,7 +1892,7 @@ None
 
 | **Sage Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | CON | WT | MOV |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
-| **Hard Difficulty** | 27 | 1 | 8 | 10 | 11 | 5 | 6 | 14 | 9 | 9 | 6 |
+| **Stats** | 27 | 1 | 8 | 10 | 11 | 5 | 6 | 14 | 9 | 9 | 6 |
 
 | **Equipment** | ![Elfire Tome](https://github.com/user-attachments/assets/3ac5eff0-b816-46dc-a7fa-13f394fa41f3) Elfire | ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band* |
 |:-----|:-----|:-----|
@@ -1936,7 +1944,8 @@ _Clear 'Shades of Evil'_
 **Bonus EXP**\
 For each unit not deployed: 50 BEXP
 
-**Max Units**: 6 + 1 (Ilyana, when recruited)
+**Max Units**\
+6 + 1 (Ilyana, when recruited)
 
 **Allies**\
 None
@@ -1949,7 +1958,7 @@ None
 None
 
 **Drops by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/01e499f3-424d-4ef7-846e-ba15eb358dc9) (Kamura, Boss) - ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band\
+![B-Red](https://github.com/user-attachments/assets/01e499f3-424d-4ef7-846e-ba15eb358dc9) (Kamura) - ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band\
 ![A-White](https://github.com/user-attachments/assets/3ab9bbae-4119-4ee8-9c3f-60068f9d3559) (Archer) - ![Longbow](https://github.com/user-attachments/assets/3967f55f-bcc0-499e-9701-a7de4aa826ce) Longbow\
 ![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) (Priest) - ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
 ![C-White](https://github.com/user-attachments/assets/544ea9cd-b1ab-423d-b24e-4ad413945697) (Priest) - ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
@@ -1962,7 +1971,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/1c055b35-abc3-4a47-b1b3-dfc3b661cb6b) Kamura, Knight (Boss)\
+![B-Red](https://github.com/user-attachments/assets/1c055b35-abc3-4a47-b1b3-dfc3b661cb6b) Kamura (Knight)\
 ![I-Red](https://github.com/user-attachments/assets/451c9a70-08bc-41b9-b195-e5ea7de45fb1) Ilyana, Mage (Can be recruited by talking to her with Ike)\
 1x Fighter\
 4x Myrmidons\
@@ -1997,7 +2006,7 @@ None
 
 | **Knight Lv 18** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Hard Difficulty** | 35 | 13 | 2 | 8 | 6 | 8 | 13 | 8 | 12 | 16 | 5 |
+| **Stats** | 35 | 13 | 2 | 8 | 6 | 8 | 13 | 8 | 12 | 16 | 5 |
 
 | **Equipment** |  ![Steel Lance](https://github.com/user-attachments/assets/538adfd3-28bd-4c85-ab77-5be90ff213d1) Steel Lance | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear | ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band* |
 |:-----|:-----|:-----|:-----|
@@ -2058,7 +2067,8 @@ _Clear 'Despair and Hope'_
 **Bonus EXP**\
 Clear the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 
-**Max Units**: 8 + 2 (Mist and Rolf, they'll join you on your first turn) + 1 (Marcia, when recruited; appears only if Ike talked to her on Chapter 3)
+**Max Units**\
+8 + 2 (Mist and Rolf, they'll join you on your first turn) + 1 (Marcia, when recruited; appears only if Ike talked to her on Chapter 3)
 
 **Allies**\
 ![M-Green](https://github.com/user-attachments/assets/8d924713-3993-42c6-80b1-bbdcbe24730d) Marcia (appears on turn 3 if she talked with Ike on Chapter 3; Can be recruited by talking to her with Ike)\
@@ -2074,7 +2084,7 @@ Clear the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 ![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) (Building) - ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
 
 **Drops by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff, Boss) - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll
+![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff) - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll
 
 **Prominent Steals**\
 None
@@ -2084,7 +2094,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) Kotaff, Halberdier (Boss)\
+![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) Kotaff (Halberdier)\
 1x Bandit\
 2x Soldiers\
 5x Fighters\
@@ -2110,7 +2120,7 @@ None
 
 | **Bandit Lv 18** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Hard Difficulty** | 40 | 13 | 1 | 7 | 11 | 0 | 7 | 2 | 12 | 13 | 6 |
+| **Stats** | 40 | 13 | 1 | 7 | 11 | 0 | 7 | 2 | 12 | 13 | 6 |
 
 | **Equipment** | ![Venin Axe](https://github.com/user-attachments/assets/62ff87aa-3847-48da-8a23-062cbf8b9186) Venin Axe |
 |:-----|:-----|
@@ -2125,7 +2135,7 @@ None
 
 | **Halberdier Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Hard Difficulty** | 37 | 14 | 3 | 13 | 13 | 7 | 12 | 6 | 10 | 14 | 7 |
+| **Stats** | 37 | 14 | 3 | 13 | 13 | 7 | 12 | 6 | 10 | 14 | 7 |
 
 | **Equipment** | ![Knight Kiler](https://github.com/user-attachments/assets/7dcc32e6-ce84-487f-b0f8-33be2a845d09) Knight Killer | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll |
 |:-----|:-----|:-----|:-----|
@@ -2182,7 +2192,8 @@ Do not get detected by the Soldiers: 700 BEXP\
 For each unit that escapes the map before Ike: 10 BEXP\
 Clear the Chapter: 50 BEXP
 
-**Max Units**: 9
+**Max Units**\
+9
 
 **Allies**\
 ![S - Green](https://github.com/user-attachments/assets/888c10ef-d6d3-4944-91d1-fce9b7ab036e) Sephiram\
@@ -2203,7 +2214,7 @@ Beginning of Chapter: 20.000 Gold\
 ![5 - White](https://github.com/user-attachments/assets/f7b6cbcb-4fed-4f66-9122-75a0132305e6) (Chest) - ![Statue Fragment](https://github.com/user-attachments/assets/19c25d19-7c47-4e41-b341-bd3d281f4123) Statue Fragment
 
 **Drops by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/bea6535c-004b-41e2-ac42-3ed8db8c7f4c) (Danomill, Boss) - ![Master Seal](https://github.com/user-attachments/assets/c2d10ea9-6487-4bb3-ba18-58b1a83c5723) Master Seal\
+![B-Red](https://github.com/user-attachments/assets/bea6535c-004b-41e2-ac42-3ed8db8c7f4c) (Danomill) - ![Master Seal](https://github.com/user-attachments/assets/c2d10ea9-6487-4bb3-ba18-58b1a83c5723) Master Seal\
 ![A-White](https://github.com/user-attachments/assets/f38b4930-2559-4dd5-baff-e001e16a3651) (Soldier) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
 ![B-White](https://github.com/user-attachments/assets/8880fd4f-a578-4c43-be33-938534425915) (Soldier) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
 ![C-White](https://github.com/user-attachments/assets/9f5232d2-95c8-4131-8138-747aadfe6716) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key\
@@ -2217,7 +2228,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/c8740420-47cb-4c13-97d4-07527d0f22ec) Danomill, Knight (Boss)\
+![B-Red](https://github.com/user-attachments/assets/c8740420-47cb-4c13-97d4-07527d0f22ec) Danomill (Knight)\
 3x Soldiers\
 2x Archers
 
@@ -2236,7 +2247,7 @@ None
 
 | **General Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Hard Difficulty** | 42 | 17 | 4 | 13 | 10 | 4 | 17 | 10 | 13 | 18 | 6 |
+| **Stats** | 42 | 17 | 4 | 13 | 10 | 4 | 17 | 10 | 13 | 18 | 6 |
 
 | **Equipment** | ![Steel Blade](https://github.com/user-attachments/assets/2adebfd7-ec12-4589-97b7-ce19d318be98) Steel Blade | ![Steel Lance](https://github.com/user-attachments/assets/75942ca5-6777-49f4-bf37-69c0fc5358ef) Steel Lance | ![Master Seal](https://github.com/user-attachments/assets/04fb6c6c-bc66-4c7e-827c-1a8d5735f6c1) Master Seal |
 |:-----|:-----|:-----|:-----|
@@ -2309,7 +2320,8 @@ Clear the chapter in 7 turns or less: 300 BEXP (-30 for each extra turn)\
 For each Vigilante that survives: 50 BEXP\
 Clear the chapter: 50 BEXP
 
-**Max Units**: 13 + 1 (Zihark, when recruited)
+**Max Units**\
+13 + 1 (Zihark, when recruited)
 
 **Allies**\
 None
@@ -2325,17 +2337,17 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 ![3-White](https://github.com/user-attachments/assets/3054187b-5fd4-4d31-b52e-5bd9c91b17d4) (Building) - ![Killer Lance](https://github.com/user-attachments/assets/153fdd9a-2dc7-455e-9a4d-bf0d088deccf) Killer Lance
 
 **Drops by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) (Mackoya, Boss) - ![Master Seal](https://github.com/user-attachments/assets/8b1e3817-d76d-450f-847a-3942e5ba0d28) Master Seal
+![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) (Mackoya) - ![Master Seal](https://github.com/user-attachments/assets/8b1e3817-d76d-450f-847a-3942e5ba0d28) Master Seal
 
 **Prominent Steals**\
-![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) (Mackoya, Boss) - ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer OR ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Iron Bow
+![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) (Mackoya) - ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer OR ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Iron Bow
 
 #
 
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/364e79ef-1d6c-43c2-ad63-f4df862776e3) Mackoya, Paladin (Boss)\
+![B-Red](https://github.com/user-attachments/assets/364e79ef-1d6c-43c2-ad63-f4df862776e3) Mackoya (Paladin)\
 ![Z-Red](https://github.com/user-attachments/assets/c104a114-1904-4753-b57d-4ffa817b7292) Zihark (Counts as a Vigilante; can be recruited by talking to him with Lethe or Mordecai)\
 ![V-Red](https://github.com/user-attachments/assets/c7b763d9-ccba-45bd-bc7b-6fd9ac24871e) 5x Vigilante\
 3x Soldiers\
@@ -2363,7 +2375,7 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 
 | **Paladin Lv 5** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Hard Difficulty** | 35 | 13 | 5 | 14 | 13 | 5 | 14 | 12 | 11 | 35 | 9 |
+| **Stats** | 35 | 13 | 5 | 14 | 13 | 5 | 14 | 12 | 11 | 35 | 9 |
 
 | **Equipment** | ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer | ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Iron Bow | ![Master Seal](https://github.com/user-attachments/assets/04fb6c6c-bc66-4c7e-827c-1a8d5735f6c1) Master Seal |
 |:-----|:-----|:-----|:-----|
@@ -2378,7 +2390,7 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 
 | **General Lv 20** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Hard Difficulty** | 60 | 30 | 17 | 30 | 27 | 11 | 30+5 | 22 | 13 | 18 | 6 |
+| **Stats** | 60 | 30 | 17 | 30 | 27 | 11 | 30+5 | 22 | 13 | 18 | 6 |
 
 | **Equipment** | ![Alondite](https://github.com/user-attachments/assets/a5181959-37c9-46b5-b26e-778794711389) Alondite |
 |:-----|:-----|
@@ -2432,7 +2444,8 @@ _Clear 'Blood Runs Red'_
 **Bonus EXP**\
 Clear the chapter in 9 turns or less: 200 BEXP (-20 for each extra turn)
 
-**Max Units**: 10 + 1 (Jill, when recruited)
+**Max Units**\
+10 + 1 (Jill, when recruited)
 
 **Allies**\
 ![J-Green](https://github.com/user-attachments/assets/d3becf08-0088-406d-bae0-56fe4d1b0cd4) Jill (Appears on turn 3 if she was not killed in Chapter 11; Can be recruited by talking to her with Ike)
@@ -2455,20 +2468,20 @@ None
 ![H-White](https://github.com/user-attachments/assets/cad69094-c294-48ac-bdc1-04dd18ab956b) (Raven) - ![Seraph Robe](https://github.com/user-attachments/assets/b96419ee-6c2f-45ca-bc76-b36690a067d3) Seraph Robe
 
 **Prominent Steals**\
-![B-Red](https://github.com/user-attachments/assets/3ee03753-9c02-414b-81ce-523e50716e70) (Seeker, Boss) - ![Elixir](https://github.com/user-attachments/assets/a570ffe9-3bff-4b52-8b1d-2dc1e3b79bff) Elixir
+![B-Red](https://github.com/user-attachments/assets/3ee03753-9c02-414b-81ce-523e50716e70) (Seeker) - ![Elixir](https://github.com/user-attachments/assets/a570ffe9-3bff-4b52-8b1d-2dc1e3b79bff) Elixir
 
 #
 
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/88fb7e08-fd47-4867-a0b4-803f370a1ac8) Seeker (Raven, Boss)\
+![B-Red](https://github.com/user-attachments/assets/88fb7e08-fd47-4867-a0b4-803f370a1ac8) Seeker (Raven)\
 4x Ravens
 
 **Reinforcements**\
-![Reinforcement - Yellow](https://github.com/user-attachments/assets/d7b0bee0-3d0f-4f02-8139-ea492c00b533) Turn 3, beginning of Enemy Phase:\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/d7b0bee0-3d0f-4f02-8139-ea492c00b533) Turn 3, before of Enemy Phase:\
 1x Raven, near the boss' location.\
-![Reinforcement - Orange](https://github.com/user-attachments/assets/3bcf7ba8-d271-4a74-9848-21cbe389370c) Turn 5, beginning of Enemy Phase:\
+![Reinforcement - Orange](https://github.com/user-attachments/assets/3bcf7ba8-d271-4a74-9848-21cbe389370c) Turn 5, before of Enemy Phase:\
 2x Ravens, one to the top right and one bottom left of the map.\
 ![Reinforcement - Red](https://github.com/user-attachments/assets/add18a0a-8055-4a04-897d-39da73b28901) Turn 7, beginning of Enemy Phase:\
 1x Raven, to the left of the map.\
@@ -2488,7 +2501,7 @@ None
 
 | **Raven Lv 8** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Hard Difficulty** | 36 | 17 | 4 | 17 | 18 | 11 | 12 | 10 | 19 | 16 | 8 |
+| **Stats** | 36 | 17 | 4 | 17 | 18 | 11 | 12 | 10 | 19 | 16 | 8 |
 
 | **Equipment** | ![Beak (Grey)](https://github.com/user-attachments/assets/9a1bf396-abe9-498c-b5ea-1d0784a29f8d) Beak | ![Blue Gem](https://github.com/user-attachments/assets/785110ea-4468-4c2c-ab93-ce439e68301d) Blue Gem | ![Demi Band](https://github.com/user-attachments/assets/7d19282c-0a13-43d4-bd3c-7886104b2446) Demi Band | ![Elixir](https://github.com/user-attachments/assets/d539ddf3-7c3f-4120-9df7-384a150cd210) Elixir |
 |:-----|:-----|:-----|:-----|:-----|
@@ -2535,6 +2548,90 @@ _Clear 'A Strange Land'_
 </pre></big>
 
 ## Chapter 13: A Guiding Wind
+
+### Map
+
+![Map 13](https://github.com/user-attachments/assets/0ee6b7ea-68c6-4bfa-8fca-6ab9fe507b00)
+
+**Victory**: Defend for 10 Turns\
+**Defeat**: Ike Dies, Enemy seizes location
+
+**Bonus EXP**\
+For each unit not deployed: 50 BEXP\
+Clear the chapter: 100 BEXP
+
+**Max Units**\
+12 + 2 (Astride and Gatrie upon joining)
+
+**Allies**\
+![A-Green](https://github.com/user-attachments/assets/f404f8d4-0280-4061-9ed2-a408b3d62a98) Astrid (Can be recruited by talking to her with Ike)\
+![G-Green](https://github.com/user-attachments/assets/ea2656a4-44b3-4bf9-8eea-7d9ccddbb483) Gatrie (Can be recruited by talking to him with Astrid)\
+4x Soldiers
+
+#
+
+### Items
+
+**Treasures**\
+![1-White](https://github.com/user-attachments/assets/8f120863-df93-4722-9166-a523612c0145) (Chest) - ![Killer Bow](https://github.com/user-attachments/assets/76d1c95a-aeda-4ffc-aa4b-83dc44b65806) Killer Bow\
+![2-White](https://github.com/user-attachments/assets/b1930c2c-9e84-4c3a-bcfd-6260624d8e6b) (Chest) - ![Laguz Axe](https://github.com/user-attachments/assets/ebd11d31-4636-4d92-ae38-4e4ce74fa603) Laguz Axe\
+![3-White](https://github.com/user-attachments/assets/723d2d5b-c2be-4a1e-bcb3-4b9cf325d18a) (Chest) - ![Elfire Tome](https://github.com/user-attachments/assets/7e6394ea-fb8f-4449-b245-ad0b9e2c03b7) Elfire\
+![4 - White](https://github.com/user-attachments/assets/192b5249-7daa-426f-90c4-2f5b3158bfe9) (Chest) - ![Longsword](https://github.com/user-attachments/assets/d26cae20-7a15-4a29-8f0b-7056a648a06a) Longsword\
+![5 - White](https://github.com/user-attachments/assets/f9ce40b1-27df-4aff-a887-cd7ce2c8f701) (Chest) - Occult Scroll\
+![6-White](https://github.com/user-attachments/assets/3d5f69b1-4315-4e15-81ca-8070c6262ac4) (Chest) - ![Energy Drop](https://github.com/user-attachments/assets/422c4486-93a8-4b76-a771-a933639c658c) Energy Drop\
+![7-White](https://github.com/user-attachments/assets/05b286fa-582f-42bc-963e-8e490d9fdf32) (Chest) - ![Speedwing](https://github.com/user-attachments/assets/3d64d912-2f5a-4881-93b5-04559c02e1b3) Speedwing
+
+**Drops by Enemies**\
+![B-Red](https://github.com/user-attachments/assets/8e563b18-ff95-4e36-9c08-5e62d2a90acd) (Norris) - ![Longbow](https://github.com/user-attachments/assets/daeef958-7770-4987-8bc9-e60ff630d4bd) Longbow\
+![A-White](https://github.com/user-attachments/assets/4f28d1b2-b212-4629-9248-55f31fe350e7) (Raven) - ![Coin](https://github.com/user-attachments/assets/6d3fd5a5-5024-465d-80bd-6bde30fab43c) Coin\
+![B-White](https://github.com/user-attachments/assets/a15da5b1-f08f-487f-822e-8b3214ab4199) (Raven) - ![Coin](https://github.com/user-attachments/assets/13528951-04d3-4810-b557-18300da04877) Coin
+
+**Prominent Steals**\
+None
+
+# Enemies
+
+**Units**\
+![B-Red](https://github.com/user-attachments/assets/b5ab5622-ad13-443f-93e5-2a6a996dc82f) Norris (Sniper)
+7x Soldiers\
+3x Halberdiers\
+6x Myrmidons\
+2x Fighters\
+3x Archers\
+3x Mages
+
+**Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/86a46fbb-e10a-401a-a2f9-08ab1fe4a1ee) Turn 5:\
+2x Ravens\
+![Reinforcement - Orange](https://github.com/user-attachments/assets/ddc0deaf-75fd-47b6-aa8b-4f9dab853b57) Turn 5, before the enemy phase:\
+2x Ravens\
+![Reinforcement - Red](https://github.com/user-attachments/assets/90992607-a677-4fe7-885f-b3236b2a9386) Turn 7:\
+2x Ravens\
+![Reinforcement - Purple](https://github.com/user-attachments/assets/95045eaa-7736-47e6-8fcb-8475179d9057) Turn 9:\
+2x Ravens
+
+**Boss**
+
+![Small_portrait_norris_fe09](https://github.com/user-attachments/assets/004dca90-2716-4007-a718-f5fe1e29a819) Norris
+
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/7193626f-5807-4bdf-8347-8ca82e736c8e) |
+|:-----|:-----|
+
+| **Sniper Lv 5** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | 35 | 13 | 4 | 18 | 14 | 4 | 13 | 5 | 10 | 11 | 7 |
+
+| **Equipment** | ![Longbow](https://github.com/user-attachments/assets/9b48ba84-0a0a-4e4a-834c-d8440065b309) Longbow | ![Steel Bow](https://github.com/user-attachments/assets/b5f3acb1-eff6-4f64-a06c-e9e6005833d4) Steel Bow |
+|:-----|:-----|:-----|:-----|:-----|
+
+| **Skills** | ![Adept](https://github.com/user-attachments/assets/bd50b588-f875-4979-bcfd-cbe7dd456744) Adept |
+|:-----|:-----|
+
+#
+
+### Strategy
+
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460475.png">
 
