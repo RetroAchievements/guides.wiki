@@ -175,7 +175,7 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 # General
 
-## Characters
+## Playable Units
 
 ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike
 
@@ -1087,13 +1087,11 @@ Certain weapons can increase the damage by **x2** if it is used against a certai
   <img src="https://github.com/user-attachments/assets/56718830-30bd-4ba7-a3e7-5449f5344c41"/>
 </p>
 
-Skills is a mechanic that was introduced in Genealogy of the Holy War and also used in Thracia 776, then brought back in Path of Radiance. These are abilities any unit can possess that can have effects while fighting or while doing other actions. Skills can be learned either through promotion, through usage of scrolls of specific skills or Occult Scrolls to learn Mastery Skills, or units may already come with certain skills learned.
+These are abilities any unit can possess that can have effects during a fight or while doing other types of actions. Some Skills are already learned by certain units, while other skills can be learned by making a unit use a scroll. There are also another type of skills, the Mastery Skills, learnable only by using Occult Scrolls, but can only be used when a unit is promoted.
 
-Units can use scrolls to learn skills while in the base, and skills from Occult Scrolls also require units to be promoted to use them.
+It is possible to learn as many Skills as their **Capacity (CAP)** can permit it. This capacity can be seen through the information window of the unit, or in the Skills sections at the base, where you can use the scrolls to learn skills. The amount of CAP required by the skills may differ per each skill, as the amount of CAP that a unit can have may differ in each unit. Units that can promote do get **+5 CAP** upon promotion.
 
-It is possible to learn as many Skills as their **Capacity (CAP)** can permit it. This capacity can be seen through the information window of the unit, and each skill can fill up a portion of this capacity, with the skills from Occult Scrolls requiring the most of it. The amount of CAP may differ between each unit, and can only ever be increased by 5 points by promotion.
-
-Another important note is that, not only Skills require certain conditions, but can also have a probability on top of that that they can activate. Each Skill can have different formulas that determine what is the probability of their activation.
+Another important note about skills is that not only skills will be activated under certain conditions, but may also have a probability of activating, after meeting the condition, which can either use the SKL or the LCK stat of a unit to calculate the probability of activation.
 
 **Standard Skills**
 | Skill | Description | CAP |
