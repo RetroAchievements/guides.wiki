@@ -7,7 +7,7 @@
 * **Approximate Time for Mastery**: 50h+
 * **Minimum Playthroughs for Mastery**: 1
 * **Missable Achievements**: 40
-* **Difficulty Specific Achievements**: 6 (requires hard difficulty)
+* **Difficulty Specific Achievements**: 6 (Hard Mode)
 * **Most Difficult Achievements?**: [Child of Gawain](https://retroachievements.org/achievement/399734), [An End to the Terror](https://retroachievements.org/achievement/399737), [Challenger Route](https://retroachievements.org/achievement/394917)
 * **Free-roam/Level Select After Beating the Game?**: No
 * **Save System?**: Manual Save, with 5 save slots available
@@ -867,6 +867,37 @@ Jill can go by without any support, however both Lethe and Haar can give her mor
 
 </Details>
 
+#
+
+### ![Small_portrait_astrid_fe09](https://github.com/user-attachments/assets/995797fb-c472-4e47-8dde-bbd940813cb7) ![Affinity Wind](https://github.com/user-attachments/assets/7833e5d3-a449-4546-bdcb-35454ba2322a) Astrid
+
+<Details>
+
+**Data**
+| **Bow Knight Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 20 | 6 | 2 | 6 | 7 | 3 | 5 | 4 | 7 | 29 | 8 |
+| **Growth Rates** | 45% | 40% | 20% | 55% | 50% | 40% | 30% | 25% |  |  |  |
+| **Promotion Gains** | +5 | +2 | +2 | +2 | +1 | +0 | +3 | +2 | +1 | +0 | +1 |
+
+| **Weapon Level** | ![Bows](https://github.com/user-attachments/assets/5e330eac-6cdf-4d29-8f90-f2ad76820b30) D |  |  |  |
+|:-----|:-----:|:-----:|:-----:|:-----:|
+| **Promotion Level** | ![Bows](https://github.com/user-attachments/assets/26a429a9-9159-40c5-9790-313e62e586fa) C | ![Sword](https://github.com/user-attachments/assets/4e116b5c-c8cb-4b35-8331-261baa9d118e) | ![Spear](https://github.com/user-attachments/assets/4e5f40ab-4daf-4404-a752-d5bada932d6b) | ![Axe](https://github.com/user-attachments/assets/08618702-6b6e-4340-b8c6-c72744748a88) |
+
+
+| Skills | ![Paragon](https://github.com/user-attachments/assets/0a47d46f-b7aa-4de9-bc1f-c2c6b75d3bdf) Paragon |
+|:-----|:-----:|
+
+| Support | ![Affinity Light](https://github.com/user-attachments/assets/dde7e5ab-5ef2-46fe-bf4c-23fc1e3f2def) Gatrie | ![Affinity Wind](https://github.com/user-attachments/assets/251beb2d-b5a4-42c0-8756-3b0b0e714fdd) Sothe | ![Affinity Thunder](https://github.com/user-attachments/assets/30a187b4-90df-4e98-9d75-b6f328b985cc) Makalov |
+|:-----:|:-----:|:-----:|:-----:|
+| **C** | 3 | 3 | 3 |
+| **B** | 6 | 7 | 6 |
+| **A** | 11 | 11 | 10 |
+
+**Analysis**
+
+</Details>
+
 ## Stats
 
 <p align="center">
@@ -1195,8 +1226,8 @@ When clearing a chapter, if you have the related setting activated, you can be n
 
 # Tips and Tricks
 
-1. Mounted units are the best units in the game, due to having high movement, good stats, and the Canto ability, where it lets them move again after any action, based on how much movement they have left from before attacking, if they have moved at all.
-2. Thieves are able to steal any item an enemy unit has that is not currently equipped, as long as they have higher STR then the WT of the weapon they want to steal, and also more attack speed than the enemy, even by just 1 point. Prioritize stealing items that are not often found in the game (Psychic, Elixir).
+1. Mounted units are the best units in the game, due to having high movement, generally good stats, and the Canto ability, where it lets them move again after any action, based on how much movement they have left from before attacking, if they have moved at all.
+2. Thieves are able to steal any item an enemy unit has that is not currently equipped, as long as they have higher STR then the WT of the weapon they want to steal, and also more attack speed than the enemy, even by just 1 point. Prioritize stealing important items that are not often found in the game (Psychic, Elixir).
 3. You can highlight the enemy units' movement and attack range while it is your turn. This can greatly help you make decisions on where to move your units. Remember that some units won't move until at the least close to their attack range, or don't move at all.
 4. You don't need to level up all of your units, just a few are enough to beat the game, as long as they get all the resources to make them good. At most, you would need 10 or so units, with 1 of each type of unit in the game. Choose wisely who to assign BEXP, as it is a finite resource.
 5. Units can automatically promote when they reach lv 21, either by gaining EXP in battle or by using BEXP in the base. Only Ike and Volke can't promote until later in the game, while Sothe and the Laguz units are uncapable of promoting.
@@ -2704,4 +2735,196 @@ If you clear the chapter on Hard Mode, you'll also earn [Halfway through a Hard 
 <big><pre>
 [Halfway through a Hard Journey (25)](https://retroachievements.org/achievement/394899)
 _Clear 'A Guiding Wind' on Hard difficulty and make your way into Begnion_
+</pre></big>
+
+## Chapter 14: Training
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460478.png">
+
+<big><pre>
+[Sniffing the Truth (5)](https://retroachievements.org/achievement/394901)
+_Clear 'Training'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460375.png">
+
+<big><pre>
+[Stupid Brother (5)](https://retroachievements.org/achievement/394902)
+_Recruit Makalov_
+</pre></big>
+
+## Chapter 15: The Feral Frontier
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460479.png">
+
+<big><pre>
+[Desert Classic (10)](https://retroachievements.org/achievement/394904)
+_Clear 'The Feral Frontier'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460508.png">
+
+<big><pre>
+[Freedom and Peace (10)](https://retroachievements.org/achievement/394905)
+_Clear 'The Feral Frontier' while not killing any Laguz_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460438.png">
+
+<big><pre>
+[Is That an OSRS Reference? (10)](https://retroachievements.org/achievement/394906)
+_Clear 'The Feral Frontier' after obtaining all the desert treasures_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460509.png">
+
+<big><pre>
+[Hidden Swordsmaster (5)](https://retroachievements.org/achievement/394907)
+_Recruit Stefan_
+</pre></big>
+
+## Chapter 16: The Atonement
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460510.png">
+
+<big><pre>
+[Suspicious Bishop (5)](https://retroachievements.org/achievement/394908)
+_Clear 'The Atonement'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460381.png">
+
+<big><pre>
+[Polite and Well Mannered! (5)](https://retroachievements.org/achievement/394909)
+_Recruit Devdan_
+</pre></big>
+
+## Chapter 17: Day Breaks
+
+### Map 1
+
+### Map 2
+
+### Map 3
+
+### Map 4
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460511.png">
+
+<big><pre>
+[Champion of Beauty (10)](https://retroachievements.org/achievement/394911)
+_Fully clear 'Day Breaks'_
+</pre></big>
+
+## Chapter 18: Crimea Marches
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460512.png">
+
+<big><pre>
+[Counterattack! (5)](https://retroachievements.org/achievement/394912)
+_Clear 'Crimea Marches'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460513.png">
+
+<big><pre>
+[Birds of a Feather Flock Together (1)](https://retroachievements.org/achievement/394913)
+_Recruit Ulki, Janaff and Reyson_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460445.png">
+
+<big><pre>
+[Bullseye! (10)](https://retroachievements.org/achievement/394914)
+_Recruit Shinon_
+</pre></big>
+
+## Chapter 19: Entrusted
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460387.png">
+
+<big><pre>
+[Normal Route (10)](https://retroachievements.org/achievement/394915)
+_Clear 'Entrusted'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460514.png">
+
+<big><pre>
+[Pacifist Route (10)](https://retroachievements.org/achievement/394916)
+_Clear 'Entrusted' after having Reyson and Naesala make up while having no Ravens die during the chapter_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460515.png">
+
+<big><pre>
+[Challenger Route (25)](https://retroachievements.org/achievement/394917)
+_Clear 'Entrusted' after defeating Naesala and having no Ravens die during the chapter_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460489.png">
+
+<big><pre>
+[Dialogue Route (5)](https://retroachievements.org/achievement/394918)
+_Clear 'Entrusted' after having all swordsmen meet Homasa_
+</pre></big>
+
+## Chapter 20: Talrega
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460516.png">
+
+<big><pre>
+[Reminisce (10)](https://retroachievements.org/achievement/395176)
+_Clear 'Defending Talrega'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460531.png">
+
+<big><pre>
+[The First Lover (1)](https://retroachievements.org/achievement/395177)
+_Recruit Calill_
+</pre></big>
+
+## Chapter 21: Without a King
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460393.png">
+
+<big><pre>
+[The Truth Revealed (10)](https://retroachievements.org/achievement/395178)
+_Clear 'Without a King'_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460451.png">
+
+<big><pre>
+[Finders Keepers (10)](https://retroachievements.org/achievement/395179)
+_Obtain all treasures during 'Without a King' in one session and clear the chapter without having an enemy open any_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460532.png">
+
+<big><pre>
+[Honorable General (5)](https://retroachievements.org/achievement/395180)
+_Recruit Tauroneo_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460533.png">
+
+<big><pre>
+[Arrival (25)](https://retroachievements.org/achievement/395181)
+_Clear 'Without a King' on Hard difficulty and arrive in Nevassa_
 </pre></big>
