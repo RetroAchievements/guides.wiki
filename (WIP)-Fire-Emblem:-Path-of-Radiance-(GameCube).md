@@ -2896,6 +2896,13 @@ _Clear 'Defending Talrega'_
 _Recruit Calill_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460567.png">
+
+<big><pre>
+[What Side Are You On? (10)](https://retroachievements.org/achievement/406780)
+_During 'Defending Talrega', witness the special conversation without skipping it between Shiharam and Jill without her leaving the army on hard difficulty_
+</pre></big>
+
 ## Chapter 21: Without a King
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460393.png">
