@@ -65,7 +65,7 @@ _Clear 'Prisoner Release' without alarming the guards_
 _Clear 'The Feral Frontier' while not killing any Laguz_
 </pre></big>
 
-**Chapter 15: The Feral Frontier** - Just like the previous one, it can be difficult if you are also planning on finding all of the items burried in the sand, and recruiting the unit of this chapter, Stephan. No Laguz can be killed, except for the boss of the map, Muarim. Units that can be suggested for this achievement are either Marcia or Jill, because of high movement, flying to avoid the terrain that penalizes movement, and being able to weild the Laguz Lance you'll find in Chapter 14, though a forged Steel Lance can do if you are unable to deal enough damage to Muarim. Lethe/Mordecai are obbligatory to recruit Stephan, and so are Thieves to find the treasures, as they are guaranteed to find the items in the sand when they move in their spaces. 
+**Chapter 15: The Feral Frontier** - Just like the previous one, it can be very difficulty to get if you also want all of the items on the map and the recruitable unit, Stephan. You need either Lethe or Mordecai to recruit Stephan, and you also need Volke or Sothe (or both), since Thieves are guaranteed to find treasures hidden in the sand when moved in their location. For the boss, Muarim, you'll need whatever unit that can deal a significant amount of damage to them. Marcia or Jill with a Laguz Lance equipped can be very strong if they can double (if they are not able to equip it, a forged Steel Lance can do fine). Soren or Ilyana with a forged Fire tome or Elfire tome can also be strong enough, since fire is effective against beast type Laguz (especially if Soren activates his Adept).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460515.png">
 
@@ -177,7 +177,7 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 ## Playable Units
 
-![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike
+### ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike
 
 <Details>
 
