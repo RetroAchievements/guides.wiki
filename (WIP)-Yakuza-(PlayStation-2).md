@@ -88,7 +88,9 @@ There are also in-game character profiles that are usually a little more sparse,
 
 <details>
 <summary>
-  Name Here
+  
+  ### Name Here
+  
   </summary>
 
 ![]()
@@ -140,7 +142,7 @@ There are also in-game character profiles that are usually a little more sparse,
 ![](https://static.wikia.nocookie.net/yakuza/images/8/81/Y1_-_Character_Profile_-_Shinji_Tanaka.jpg/revision/latest/scale-to-width-down/1000?cb=20190619093053)
 * First Appears In: Chapter 1
 * 1995: Shinji Tanaka is an up-and coming member of the Dojima family, and much of that is thanks to what he learned from his mentor, Kazuma Kiryu. Shinji is inexperienced, but willing to learn and grow.
-* 2005: Now an influential soldier in the Nishiki Family, Shinji is one of the few people in the Tojo Clan still willing to call Kiryu a friend. But as the rift deepens between his patriarch and his old friend, whose side will Shinji decide to take?
+* 2005: Now an influential soldier in the Nishiki Family, Shinji is one of the few people in the Tojo Clan still willing to call Kiryu a friend. Shinji is concerned with how much Nishiki has changed, and is keeping an eye on him for Captain Fuma. But as the rift deepens between Nishiki and Kiryu, will Shinji be able to balance his loyalties?
 
 </details>
 
@@ -229,7 +231,7 @@ There are also in-game character profiles that are usually a little more sparse,
 * 1995: Many Yakuza command respect by being feared by their subordinates. That works well enough, but in order to become truly respected, you also have to be loved. Such is the case with Shintaro Fuma, the *de facto* head of the Dojima Family and one of the most respected yakuza in the Tojo Clan. In the 80s, Fuma made a name for himself as a legendary assassin for the Tojo Clan. But it was his brilliant tactical mind that propelled him to the top of the Dojima Family, and it was his level-headedness, competence, and compassion (in sharp contrast to Captain Sohei Dojima) that earned him deep respect among his allies and adversaries alike. Perhaps the most striking example of his compassion is his involvement with various charities and community organizations, especially his patronage of Sunflower Orphanage. Fuma became a surrogate father to many of the orphans, especially Kazuma Kiryu, Akira Nishiki, and Yumi Sawamura. To an outsider looking in, this may seem like a cynical ploy to buy goodwill among the public, or, even worse, a way to recruit troubled youths to join the yakuza. But anyone who really knows Fuma can tell you that the love he feels for his adopted children is absolutely genuine.
 * 2005: After the death of Sohei Dojima, Fuma absorbs the remainder of the Dojima family into the Fuma family. Because Fuma was pretty much already running the show, this is a smooth transition. Fuma is the one who decides to let Nishiki start his own family (in place of Kiryu) as a subsidiary of the Fuma family. As the Nishiki family grows, it starts to poach members from the Fuma family. By 2005, the Nishiki Family is large and powerful enough to break away completely and become a direct subsidiary of the Tojo Clan. Once Kiryu is released from prison, Fuma remains one of his only allies.
 * In 1995 Shintaro Fuma is the Lieutenant of the Dojima Family (and its *de facto* head), and in 2005, Fuma is the Captain of the Fuma family, a direct subsidiary.
-* This character is known as Shintaro Kazama in the original game and in later localizations (after *Yakuza 3*). Reportedly this change was made to avoid confusion with Kiryu's given name, Kazuma.
+* This character is known as Shintaro Kazama in the original game and in other localizations. Reportedly this change was made to avoid confusion with Kiryu's given name, Kazuma.
 
 </details>
 
@@ -240,13 +242,106 @@ There are also in-game character profiles that are usually a little more sparse,
 
   </summary>
 
-![]()
+![](https://static.wikia.nocookie.net/yakuza/images/9/9e/Y1_-_Character_Profile_-_Osamu_Kashiwagi.jpg/revision/latest/scale-to-width-down/1000?cb=20190717032114)
 * First Appears In: 
 * Osamu Kashiwagi is a Lieutenant of the Fuma Family. He serves as a mentor to Kiryu and Nishiki. Kashiwagi is a respected yakuza in his own right, and shares many traits with his boss and mentor, Shintaro Fuma. 
 
 </details>
 
+<details>
+<summary>
+  
+  ### Makoto Date
+  
+  </summary>
+
+![](https://static.wikia.nocookie.net/yakuza/images/7/79/Y1_-_Character_Profile_-_Makoto_Date.png/revision/latest/scale-to-width-down/1000?cb=20210616230227)
+* First Appears In: Chapter 1
+* 1995: Makoto Date is a gifted detective whose sense of right and wrong doesn't always overlap with that of his superiors. In 1995, he (correctly) deduces that Kiryu didn't kill Dojima and is covering for someone, but his superiors, seeing Kiryu's confession and wanting to rid themselves of the matter, overrule him and close the case.
+* 2005: Date, now a member of the less prestigious Organized Crime Division, joins forces with Kiryu to investigate the missing ten billion yen. After continuing to investigate the Dojima shooting, Date was demoted and shamed, causing his family to leave him. Nevertheless, Date is concerned with finding out the truth, and will bend or break a few rules if he needs to. 
+
+
+</details>
+
+<details>
+<summary>
+  
+  ### Masa Sera
+  
+  </summary>
+
+![](https://static.wikia.nocookie.net/yakuza/images/0/0c/Y1_-_Character_Profile_-_Masaru_Sera.png/revision/latest/scale-to-width-down/1000?cb=20230701193847)
+* First Appears In: Chapter 2
+* As the Third Chairman of the Tojo Clan, Masa Sera comes across as cool, collected, and in control. But when 10 billion yen goes missing from the Tojo Clan's account, he is ultimately unable to contain the fallout, and is killed by an unknown assailant. Having died without appointing a successor, Sera leaves the Tojo Clan on the brink of civil war.
+* In the original game and other localizations, this character is known as Masaru Sera.
+
+</details>
+
+<details>
+<summary>
+  
+  ### Futo Shimano
+  
+  </summary>
+
+![](https://static.wikia.nocookie.net/yakuza/images/2/21/Y1_-_Character_Profile_-_Futoshi_Shimano.png/revision/latest/scale-to-width-down/1000?cb=20210611025806)
+* First Appears In: Chapter 2
+* Bold, brash, and brutal, Futo Shimano comes across as an old-school brawn-over-brains yakuza. And maybe that's exactly what he wants you to think - one would do well to remember that you don't rise to the top of a yakuza family in the 21st century on brawn alone. Shimano's talents lie not only in tremendous violence, but also in diplomacy. His ability to secure unlikely allies and cement underhanded deals make him a formidable foe.
+* In the original game and other localizations, this character is known as Futoshi Shimano.
+
+</details>
+
+
+
+
 ## Combat Tips
+
+### Upgrades
+
+#### Shin
+
+
+---
+Level 2
+
+* Dragon Heart: When your HP gauge is blinking red, you will fill up Heat faster.
+  
+---
+Level 3
+
+* Ultimate Weapon: When holding a weapon in Heat Mode, you can press Triangle to do a Heat Attack.
+
+---
+
+#### Gi
+
+---
+Level 2
+
+* Charge Kick: Hold down Triangle to charge a powerful kick.
+
+---
+Level 3
+
+* Kick Combo: Adds a fourth hit to your Rush Combo. A very useful upgrade.
+* Escape Grade 2: It becomes easier to escape from grabs by mashing Cross.
+ 
+---
+
+#### Tai
+
+---
+Level 2
+* Heat Force: During Heat mode, your attack power increases.
+* Strength Reinforcement 1: The max capacity of your HP gauge increases.
+
+---
+Level 3
+
+* Strength Reinforcement 2: The max capacity of your HP gauge increases.
+
+---
+
 
 ## Achievement Set Tips
 
@@ -347,9 +442,131 @@ _[Normal+] Complete Chapter 1._
 
 ### Chapter 2: December 5th, 2005, 10 Years Later
 
-The chapter opens with an emergency meeting of the Tojo Clan's top brass, including Chairman [Masa Sera](#masa-sera) Fuma, [Futo Shimano](#futo-shimano), and Akira Nishiki, now Captain of his own Nishiki Family.
+The chapter opens with an emergency meeting of the Tojo Clan's top brass, including Chairman [Masa Sera](#masa-sera), Fuma, [Futo Shimano](#futo-shimano), and Akira Nishiki, now Captain of his own Nishiki Family. Nishiki reveals that 10 billion yen (around 100 million USD) is missing from the Tojo Clan's bank account, representing a significant portion of the Tojo Clan's savings. The meeting spirals into chaos, despite Chairman Sera's promise that he will handle it.
+
+Meanwhile, Kiryu is released from prison, asked to meet at a club called Stardust by Fuma. To figure out where it is, Kiryu decides to find Tamura, an information broker he knew back in the day. Once you gain control, head north on Tenkaichi Street, at which point you'll be interrupted by "Punk Ass Abe." You can grab a nearby bicycle to beat him down, if you'd like. He'll tell you to meet Aoki in Theater Square.
+
+By now you've likely gathered enough XP to rank up a few of your stats. I would recommend focusing on Shin (the blue one) for now, as it will grant you access to more Heat Actions. In this game, Heat Actions give XP of their own, so the more Heat Actions you do, the more XP you get. 
+
+When walking to Theater Square, you may see a woman dressed in pink walking back and forth east of the VOLCANO pachinko parlor. This is our first Mission, ["Suspected Molester"](#suspected-molester). There are 78 Missions to complete in this game, and some are missable, so it might be a good idea to do them as soon as they unlock.
+
+Aoki is standing in Theater Square, wearing an orange jacket. He will tell you that Tamura is dead after investigating the incident 10 years ago. He'll also tell you that Stardust is a host club on Tenkaichi St., so get ready to head over there. If you ask, he'll also tell you that Serena is still open and still run by Reina, and that a prominent Tojo Clan member was shot on Nakamichi St.
+
+Before you head to Stardust, make sure you save in preparation for the next missable achievement.
+
+As you approach Stardust, an agitated host named Yuya will come out and confront you. After a display of Kiryu's amazing communication skills, he'll start a fight.
+
+--- 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498641.png">
+
+<big><pre>
+[You Got Some Business With Our Bar or Something? (5)](https://retroachievements.org/achievement/441759)
+_[Normal+] Defeat Yuya without taking any damage or dodging._
+</pre></big>
+
+If you try and guard, Yuya will grab you and likely throw you, so the best strategy is to go on the offensive. If you do a light-light-heavy combo, you can break his guard, allowing you to grab him. He will break out quickly, so just spam Traingle to send him to the floor, stomp him while he's down, and hit him with the light-light-heavy again when he gets up. Rinse and repeat until he's KO'd. You can try and grab the weapons if you'd like, but they're slow to attack and may leave an opening for Yuya to hit you.
+
+---
+
+After defeating Yuya, Kazuki, the bar's owner, will invite Kiryu inside. Inside the bar, Kazuki relates that Chairman Sera has been assassinated, and that the Tojo Clan is on the brink of civil war as the various families scramble for territory and influence. Suddenly, a bunch of Shimano Family goons bust in. Take them down, using the Ultimate Weapon Heat Action (if you have it) to score some extra XP if you can. After the fight, Shinji will burst in and save Kiryu. Shinji will explain that he's high up in the Nishiki Family, but is concerned about how Nishiki has changed after betraying the Fuma Family. He'll tell you that Fuma can meet during Chairman Sera's funeral the following day. Talk to Shinji when you're ready to go.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498642.png">
+
+<big><pre>
+[Ten Years Later (3)](https://retroachievements.org/achievement/441760)
+_[Normal+] Complete Chapter 2._
+</pre></big>
+
+### Chapter 3: Funeral of Fists
+
+The Chapter opens with Shimano learning that Kiryu has returned and giving some feedback to his subordinates. Next, Shinji will fill you in on the plan to meet Fuma. Next, we have a stealth section.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498644.png">
+
+<big><pre>
+[Hiding Behind Sunglasses (2)](https://retroachievements.org/achievement/441762)
+_Meet up with Shinji at the Tojo Clan HQ without being caught by any lookouts._
+</pre></big>
+
+[Here](https://www.youtube.com/watch?v=J8pxWktXn1A) is a video I made to illustrate.
+
+First off, you'll have to get by the patrolling guards. It may be a little hard to tell who they are - they're the guys who are walking around in a straight line. Try and keep your distance, and keep out of their line of sight if you can. If you get too close to certain groups of mourners, they will start a conversation with you. This isn't the end of the world, though, and it can even let you stall for a second until you see an opening!
+
+Next, head to the reception desk on the right. Make sure you sign a fake name and tell the receptionist that you "used to be in the Dojima Family," or else he will recognize you and throw you out. The receptionist will reminisce on how that "piece of shit Kazuma" (rude) killed Dojima ten years ago, and will theorize that someone is pulling the strings behind all of this death.
+
+Anyways, if you try and heat to where Shinji said to meet, you'll be told you need a badge to enter. Head into the main hall itself, and talk to the guy on the right who conveniently lost a mourning badge. Head back outside, and you can find the badge in a little courtyard west of the reception desks.
+
+(If you have a crisis of conscience and decide to give the poor guy his badge back, he tells you that they're just going to fire him right after the funeral anyways, so Kiryu might as well keep it.)
+
+With your newly-found badge, head to the east of the reception desks and around the corner to meet with... some big guy from the Omi Family. The Omi Family (aka the Omi Alliance in later localizations) is the second largest yakuza organization in Japan, after the Tojo Clan. Based in Osaka, their relationship with the Tojo Clan wavers between begrudging acceptance and outright war. Nishiki recruiting their help is a pretty major betrayal.
+
+Anyways, this guy looks tough, but he's not great at blocking, so if you keep up the offense you should be able to take him down easily. The Achievement will pop after this battle, when you meet up with Shinji.
+
+---
+
+Follow Shinji inside. Before you head up the stairs, talk to the guy holding a briefcase. Buy some Brass Knuckles - they will boost the damage of right-handed attacks (useful with the gut punch), and don't even degrade unless you use the Circle attack! You can also buy a Cloth if you'd like. To equip your items and weapon, head to the Items screen. You might want to hold off for a minute, though, as we'll need to pick up an item in the next fight. Head into the room Shinji leads you to, where you can save if you need to. Then examine the portraits on the wall before you meet with Fuma.
+
+Fuma will explain how Nishiki changed after losing his best friend and sister at the same time, becoming obsessed with climbing the ranks of the Tojo Clan at any cost. Before he can tell you about Yumi, a sniper shoots him and Shimano busts in. Assuming Kiryu is responsible for shooting Fuma, Shimano orders a bunch of goons to attack. Grab the healing item in front of you, and then beat down the goons, using the furniture in the room if you'd like. Outnumbered, Kiryu will jump out of the window and battle his way through the Tojo HQ grounds.
+
+This will likely be the toughest fight yet. Use Heat Actions liberally. If you're next to the pond, you can grab someone and throw them in for an instant KO. You may need to use the HP supplement from the office - there's also another one northeast of the pond if you'd like.
+
+You can also explore for some weapons if you'd like. There are Forbidden Wood Swords and Decorative Spears around the area. If you pick them up and go to the Items screen, you can actually put them in your pockets for later, an ability that will soon come in handy for an achievement.
+
+There's another HP Supplement in the final hallway before the next area.
+
+Once you enter the building again, there will be more guys to fight. You can explore the hallways for more HP Supplements if you need them, otherwise just keep battling through. 
+
+Once you get to the main entrance hall (that has the door outside), you'll see a guy with a baseball bat. **Make sure** you grab it, and put it in your pocket in the items menu, as we'll use it to get an achievement during the Shimano fight.
+
+Make your way outside, and fight the last guys. You probably have a boatload of XP by now, so if you haven't already, I'd recommend getting at least Gi level 3 for Kick Combo and Shin Level 2 for Ultimate Weapon, as that will make the Shimano fight a lot easier.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498645.png">
+
+<big><pre>
+[Swing Batter Batter Swing! (3)](https://retroachievements.org/achievement/441763)
+_[Normal+] Defeat Futo Shimano by dealing the final hit with a Baseball Bat._
+</pre></big>
+
+As mrpizzaman and 1911 state, the bat we stored earlier will be the key to earning this achievement.
+
+If you're not upgraded, Shimano can be pretty tough. He guards a lot, and it can be hard to dodge and counterattack with Kiryu's basic dodge. However, if you have the Kick Combo (Gi level 3), you can just spam that against him. The Rush Combo kick will break his guard, and the heavy attack will damage him. Keep doing that until he's low health (10-15%), then pause and equip your bat. If you have Ultimate Weapon (Shin Level 2), go ahead and whack him with the Heat Action for a satisfying end to the fight. Otherwise, just look for an opening to swing at him.
+
+---
+
+After Shimano is defeated, Kiryu will run for it. Glancing back, he sees Nishiki, who gives him a smirk before turning away.
 
 
 ## Step 2: Missions
 
+
+<details>
+<summary>
+  
+  #### Name Here
+  
+  </summary>
+
+
+* First Available In: 
+* Requires:
+
+</details>
+
+
 ### Chapter 2 Missions
+
+<details>
+<summary>
+  
+  #### Suspected Molester
+  
+  </summary>
+
+
+* First Available In: Chapter 2
+* Requires: None
+
+East of the VOLCANO pachinko parlor on the southeast side of Theater Square, there's a lady dressed in pink walking around. If you bump into her, she will accuse Kiryu of molesting her, attracting her "boyfriend" who demands 10,000 yen to not report Kiryu to the police. Refuse to pay, and a fight will ensue. Defeat the yakuza, and you'll get 20,000 yen and 200 XP for your trouble.
+
+</details>
