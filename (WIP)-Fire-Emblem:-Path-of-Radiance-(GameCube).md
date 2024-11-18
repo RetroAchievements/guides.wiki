@@ -1315,6 +1315,17 @@ None
 
 #
 
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460545.png">
+
+<big><pre>
+[Tough Love (2)](https://retroachievements.org/achievement/400730)
+_Have Mist scold you for not handling your sword properly_
+</pre></big>
+
+#
+
 ### Guide
 
 We'll start the game with the introductory chapter and in control of our main lord, Ike. For this chapter, simply attack Boyd. Then you should defeat him during enemy turn.
@@ -1400,6 +1411,18 @@ None
 
 #
 
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460345.png">
+
+<big><pre>
+[Fresh Member of the Greil Mercenaries (2)](https://retroachievements.org/achievement/394770)
+_Clear 'The Battle Begins'_
+</pre></big>
+
+
+#
+
 ### Guide
 
 Top right Building is impossible to save, so don't you bother trying to save it. For the top left Building, especially on hard, it requires one of the Knights to reach it in time before the bandits do. Send Titania there, as she can easily kill any bandit there by herself, making it safe to grab the Seraphic Robe. This can also make sure that Titania won't steal kills to other units so they get more EXP, but do use her if you feel like you're in danger (though if you are, consider using a Vulnerary). It's best to put Oscar and Ike at the center, while Boyd stays behind to kill the Fighter that is south, and then send him to the center when possible.
@@ -1475,6 +1498,17 @@ None
 
 | **Skills** | None |
 |:-----|:-----| 
+
+#
+
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460346.png">
+
+<big><pre>
+[Kidnapped! (2)](https://retroachievements.org/achievement/394771)
+_Clear 'Rescue'_
+</pre></big>
 
 #
 
@@ -1557,6 +1591,15 @@ None
 
 #
 
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460347.png">
+
+<big><pre>
+[Sea Scum (3)](https://retroachievements.org/achievement/394772)
+_Clear 'Pirates Aground'_
+</pre></big>
+
 ### Guide
 
 If you go past the green line on the map above, past the Building on the right, Marcia will appear, near some enemy units. To recruit her, you need to make sure that Ike talks with her in this chapter, so that she retreats from the map and survives, for then recruit her in a later chapter. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shinon and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
@@ -1637,6 +1680,17 @@ None
 
 | **Skills** | None |
 |:-----|:-----|
+
+#
+
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460348.png">
+
+<big><pre>
+[The War Begins (5)](https://retroachievements.org/achievement/394773)
+_Clear 'Roadside Battle'_
+</pre></big>
 
 #
 
@@ -1726,6 +1780,25 @@ None
 
 | **Skills** | None |
 |:-----|:-----|
+
+#
+
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460349.png">
+
+<big><pre>
+[Into the Mist (5)](https://retroachievements.org/achievement/394774)
+_Clear 'Flight!'_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460350.png">
+
+<big><pre>
+[Dakova the Slain (5)](https://retroachievements.org/achievement/394775)
+_Clear 'Flight!' after killing Dakova_
+</pre></big>
 
 #
 
@@ -1832,6 +1905,24 @@ None
 
 #
 
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460351.png">
+
+<big><pre>
+[Escaping the Homeland (5)](https://retroachievements.org/achievement/394776)
+_Clear 'A Brief Diversion'_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460352.png">
+
+<big><pre>
+[A Hard March Towards the South (25)](https://retroachievements.org/achievement/394777)
+_Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your march towards Gallia_
+</pre></big>
+
+#
+
 ### Guide
 
 This is an escape map. To complete it, Ike needs to reach the yellow square and escape. It doesn't matter if no enemy units are killed or if some are remaining. However, you do get some BEXP if you also let your other units escape the map, as you should try to do, once you made sure to get everything or every enemy unit is killed to get the most EXP.
@@ -1932,6 +2023,24 @@ None
 |:-----|:-----|
 
 <sub>*Available only on a completed game file</sub>
+
+#
+
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460418.png">
+
+<big><pre>
+[Heya, Boss! (2)](https://retroachievements.org/achievement/394822)
+_Recruit Mia_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460353.png">
+
+<big><pre>
+[Reunited (5)](https://retroachievements.org/achievement/394821)
+_Clear 'Shades of Evil'_
+</pre></big>
 
 #
 
@@ -2046,6 +2155,32 @@ None
 |:-----|:-----|
 
 <sub>*Available only on a completed game file</sub>
+
+#
+
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460421.png">
+
+<big><pre>
+[Merchant Mercenary (5)](https://retroachievements.org/achievement/394826)
+_Recruit Ilyana_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460420.png">
+
+<big><pre>
+[Backed into a Corner (5)](https://retroachievements.org/achievement/394824)
+_Clear 'Despair and Hope'_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460357.png">
+
+<big><pre>
+[Hero Training (10)](https://retroachievements.org/achievement/394825)
+_Clear 'Despair and Hope' using only Ike_
+</pre></big>
 
 #
 
@@ -2176,6 +2311,24 @@ None
 
 #
 
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460423.png">
+
+<big><pre>
+[On Wings (5)](https://retroachievements.org/achievement/394828)
+_Recruit Marcia_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460422.png">
+
+<big><pre>
+[Pirates! (5)](https://retroachievements.org/achievement/394827)
+_Clear 'Gallia'_
+</pre></big>
+
+#
+
 ### Guide
 
 Lethe and Mordecai will be yellow units for this chapter. You can't directly control them, but you can use the Order command to tell them where to go and what to do. If you don't give them any orders, they'll default to Roam, meaning they'll go around the map to kill any enemy unit. They may be strong units, but they can risk to be killed once their transformation runs out. Make sure to give them Orders and to keep an eye on them.
@@ -2285,6 +2438,31 @@ None
 
 | **Skills** | None |
 |:-----|:-----|
+
+#
+
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460363.png">
+
+<big><pre>
+[A Classic Profession (1)](https://retroachievements.org/achievement/394831)
+_Hire Volke_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460424.png">
+
+<big><pre>
+[Pressured Shoulders (5)](https://retroachievements.org/achievement/394829)
+_Clear 'Prisoner Release'_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460425.png">
+
+<big><pre>
+[Solid Ike (10)](https://retroachievements.org/achievement/394830)
+_Clear 'Prisoner Release' without alarming the guards_
+</pre></big>
 
 #
 
@@ -2431,6 +2609,24 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 
 #
 
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460471.png">
+
+<big><pre>
+[United We Stand (5)](https://retroachievements.org/achievement/394840)
+_Recruit Zihark_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460426.png">
+
+<big><pre>
+[Ignorance Is Bliss (5)](https://retroachievements.org/achievement/394839)
+_Clear 'Blood Runs Red'_
+</pre></big>
+
+#
+
 ### Guide
 
 In this Arrive map, all you need to do to clear it is to reach the blue point. You can do this with any unit, Ike is not required for clearing the map.
@@ -2541,6 +2737,29 @@ None
 |:-----|:-----|:-----|
 
 #
+
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460473.png">
+
+<big><pre>
+[Stowaway (1)](https://retroachievements.org/achievement/394891)
+_Recruit Sothe_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460474.png">
+
+<big><pre>
+[Laguz Hunter (2)](https://retroachievements.org/achievement/394892)
+_Recruit Jill_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460472.png">
+
+<big><pre>
+[Helping Hand (5)](https://retroachievements.org/achievement/394890)
+_Clear 'A Strange Land'_
+</pre></big>
 
 ### Guide
 
@@ -2657,6 +2876,38 @@ None
 
 | **Skills** | ![Adept](https://github.com/user-attachments/assets/bd50b588-f875-4979-bcfd-cbe7dd456744) Adept |
 |:-----|:-----|
+
+#
+
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460431.png">
+
+<big><pre>
+[Pushed by the Storm (5)](https://retroachievements.org/achievement/394894)
+_Recruit Astrid & Gatrie on the first turn during 'A Guiding Wind'_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460475.png">
+
+<big><pre>
+[The True Lord of Begnion (10)](https://retroachievements.org/achievement/394895)
+_Clear 'A Guiding Wind' selecting only Ike during the battle preperations_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460369.png">
+
+<big><pre>
+[Begnion Beginnings (5)](https://retroachievements.org/achievement/394893)
+_Clear 'A Guiding Wind'_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460477.png">
+
+<big><pre>
+[Halfway through a Hard Journey (25)](https://retroachievements.org/achievement/394899)
+_Clear 'A Guiding Wind' on Hard difficulty and make your way into Begnion_
+</pre></big>
 
 #
 
@@ -2813,8 +3064,19 @@ None
 
 ### Achievements
 
-* [Stupid Brother](https://retroachievements.org/achievement/394902)
-* [Sniffing the Truth](https://retroachievements.org/achievement/394901)
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460375.png">
+
+<big><pre>
+[Stupid Brother (5)](https://retroachievements.org/achievement/394902)
+_Recruit Makalov_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460478.png">
+
+<big><pre>
+[Sniffing the Truth (5)](https://retroachievements.org/achievement/394901)
+_Clear 'Training'_
+</pre></big>
 
 #
 
