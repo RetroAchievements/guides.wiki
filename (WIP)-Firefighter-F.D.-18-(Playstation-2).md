@@ -41,7 +41,9 @@ Once you grab all of the lost items, you will unlock a new character: Dean Max M
 
 ***
 
-[**Step 4: Brave Firefighter and Super Play**](#step-4-brave-firefighter-and-super-play--total-points-100)
+[**Step 4: Brave Firefighter**](#step-4-brave-firefighter--total-points-100)
+
+The ultimate test of your abilities. You'll have to utilize the time trial routes you've created and continue to earn golds over the course of a Hard campaign, but now you'll also have to set aside some time to... fight fires! Gasp!
 
 # 4) The Achievements
 
@@ -275,6 +277,7 @@ _Achieve 1 million extinguish points._
 
 ## Step 2: Lost Items | **Total points: 50**
 
+Every stage (except Stage 4-5) has a number of lost items scattered across the map. These are typically found in spots that are out of the way of the survivors you're meant to rescue. If you're going to search for lost items, it's best to do it on Easy mode.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481224.png">
 
@@ -283,6 +286,11 @@ _Achieve 1 million extinguish points._
 _Collect all Lost Items in Stage 1._
 </pre></big>
 
+There are 3 items.
+* Mission 1: When going down the stairs into the smoke-filled emergency escape route, make a left and head to the end of the tunnel to find a cell phone.
+* Mission 2: Before rescuing the first survivor, head backwards into the tunnel. You'll find a wallet behind a car that's parked next to the walkway.
+* Mission 2: After rescuing the second survivor, there will be a stuffed animal up ahead next to a car. You'll have to race a trail of fire (you can't extinguish it) before it reaches the car and blows it up, making it unobtainable.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481225.png">
 
@@ -290,6 +298,11 @@ _Collect all Lost Items in Stage 1._
 [Lost Items - Lab. West Wing 2F (3)](https://retroachievements.org/achievement/405729)
 _Collect all Lost Items in Stage 2-1._
 </pre></big>
+
+There are 3 items.
+* Mission 2: In the room behind the first survivor, a shoulder bag can be found in the corner behind some breakable boxes.
+* Mission 3: In the room next to the third survivor, there is a cell phone.
+* Mission 4: In the boss room, after defeating Inferno, there is an attache case in the corner across from the final survivor's room.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481226.png">
@@ -397,7 +410,11 @@ Stupid template didn't even have the decency to put the achievements in the righ
 
 <big><pre>
 [Brave Firefighter (100)](https://retroachievements.org/achievement/405798)
-_Achieve the rank of Hero by, in one campaign playthrough and on the Hard difficulty or higher, obtaining 10 gold record times and no worse times, rescuing all survivors with 45% health or more, using no continues, and obtaining 500,000 extinguish points._
+_Achieve the rank of Hero by, in one campaign playthrough and on the Hard difficulty or higher,
+obtaining 10 gold record times and no worse times, rescuing all survivors with 45% health or more,
+using no continues, and obtaining 500,000 extinguish points._
 </pre></big>
 
-What makes this achievement so difficult is the need to balance completion speed with earning extinguish points. Extinguish Points, as you may guess, are points you earn for putting out fires. The more fires you put out, the more points you get. But putting out fires will slow you down. Therefore, the key to this challenge is to know how fast you CAN complete a stage so that you know how much time you can spend fighting fires you would otherwise ignore.
+What makes this achievement so difficult is the need to balance completion speed with earning extinguish points. Extinguish Points, as you may guess, are points you earn for putting out fires. The more fires you put out, the more points you get. But putting out fires naturally means you will slow down. Therefore, the key to this challenge is to know how fast you CAN complete a stage so that you know how much time you can spend fighting fires that you would otherwise ignore.
+
+Ten gold medals means you'll have to play the campaign all the way through the end of 4-1.
