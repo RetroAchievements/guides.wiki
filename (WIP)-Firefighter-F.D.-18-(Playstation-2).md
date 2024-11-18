@@ -15,9 +15,9 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 
 Welcome to Firefighter F.D. 18, a criminally underrated PS2 game developed and published by Konami in 2004.  A fire outbreak in a tunnel under Interstate 45 is just the start of a serial arson case that soon spreads across the city. You are Dean McGregor, a firefighter. You fight fires.
 
-Plot twist: The fires fight back. These fires are not content with just sitting there while you blast them with your fire hose. Some of them will actually attack you with scattered embers, spreading conflagrations, and sudden explosions. And then there are the bosses of each level. Yes, boss fights in a firefighting game, with health meters and all. Each one will try to snuff you out in their own unique ways while you do your best to survive and snuff them out first.
+Plot twist: The fires fight back. These fires are not content with just sitting there while you blast them with your fire hose. Some of them will actually attack you with scattered embers, spreading conflagrations, and sudden explosions. And then there are the bosses of each stage. Yes, boss fights in a firefighting game, with health meters and all. Each one will try to snuff you out in their own unique ways while you do your best to survive and snuff them out first.
 
-Your main goal, however, is not to put out every single fire in the area. Each level has a number of survivors who have been trapped by the flames, and it's your job to clear a path and rescue every single one of them before they succumb to the blaze. If even a single innocent civilian dies, it's game over.
+Your main goal, however, is not to put out every single fire in the area. Each mission has a number of survivors who have been trapped by the flames, and it's your job to clear a path and rescue every single one of them before they succumb to the blaze. If even a single innocent civilian dies, it's game over.
 
 Special thanks to Souzooka, both for developing this set and for being there as I worked my way towards mastery.
 
@@ -37,7 +37,7 @@ You could get all of these over the course of your first playthrough, but it's v
 
 [**Step 3: Time Trials**](#step-3-time-trials--total-points-999)
 
-Once you grab all of the lost items, you will unlock a new character: Dean Max McGregor. He is much more powerful than the default Dean - he deals twice as much damage to fire, comes with infinite fire extinguishers and Impulse, and has even more health, with the only drawback being a reduced health regen rate. In other words, he's perfect for trying to get through each level as fast as possible.
+Once you grab all of the lost items, you will unlock a new character: Dean Max McGregor. He is much more powerful than the default Dean - he deals twice as much damage to fire, comes with infinite fire extinguishers and Impulse, and has even more health, with the only drawback being a reduced health regen rate. In other words, he's perfect for trying to get through each stage as fast as possible.
 
 ***
 
@@ -411,6 +411,10 @@ There are 4 items.
 _Collect all Lost Items in Stage 4-1._
 </pre></big>
 
+There are 2 items.
+* Mission 1: After rescuing the second survivor, take the long way around and fight through the fires. In addition to a first aid kit, you'll find a Confidential Document tucked away in the corner.
+* Mission 2: After rescuing the fourth survivor, turn around and walk behind the large boxes to find a Laptop.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481234.png">
 
@@ -418,6 +422,10 @@ _Collect all Lost Items in Stage 4-1._
 [Lost Items - Plant Control Room (2)](https://retroachievements.org/achievement/405738)
 _Collect all Lost Items in Stage 4-2._
 </pre></big>
+
+There are 2 items.
+* Mission 1: Down the steps from the second survivor, there will be a small fire that cannot be put out. Walk through it to find a PDA on the other side.
+* Mission 1: After activating the button that extends a small platform, go down the stairs behind you. Put out the fires to find a Memory Device at the edge of a broken walkway.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481235.png">
@@ -427,6 +435,11 @@ _Collect all Lost Items in Stage 4-2._
 _Collect all Lost Items in Stage 4-3._
 </pre></big>
 
+There are 3 items.
+* Mission 1: From the starting room, head through the door on the left. At the end of the hallway past the robot is a Document.
+* Mission 1: After going through the security door, make your way to the other end of the large room to find some large breakable boxes. A Master DVD is behind them.
+* Mission 3: Immediately after rescuing the first survivor, turn around and proceed down the narrow corridor. A Confidential Document is at the end.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481236.png">
 
@@ -435,6 +448,11 @@ _Collect all Lost Items in Stage 4-3._
 _Collect all Lost Items in Stage 4-4._
 </pre></big>
 
+There are 3 items.
+* Mission 2: In the room after the starting room, head down the long corridor until you get to a part where you have to climb over some fallen equipment. Drop off the far-left side to land on a Motherboard.
+* Mission 2: In the room with the second (and last) survivor, there is a door leading to another room with a large robot. Defeat it to grab the Tin-sheet Toy it's guarding.
+* Mission 3: After rescuing the third survivor, crawl through the vents to the next room. Immediately turn left and head through the door straight ahead. Hiding in the corner near the first-aid kit is a Memory Device.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481237.png">
 
@@ -442,6 +460,13 @@ _Collect all Lost Items in Stage 4-4._
 [Lost Items - Plant Chemical Warehouse 2 (3)](https://retroachievements.org/achievement/405741)
 _Collect all Lost Items in Stage 4-6._
 </pre></big>
+
+There are 3 items.
+* Mission 1: At the burning intersection, walk through the invincible fire on the left to retrieve a Wallet.
+* Mission 1: In the room after the first two hallways with the fire chasing you, turn left and move into the corner to pick up an Attache Case.
+* Mission 1: In the next hallway, turn left at the intersection. You'll find Uchu HIKESHI at the end of the hall.
+
+Your reward for all of this is a picture! ...Okay, no. Collecting all of the lost items unlocks the character Dean Max McGregor, easily the most powerful character in the game.
 
 ## Step 3: Time Trials | **Total points: 999**
 
