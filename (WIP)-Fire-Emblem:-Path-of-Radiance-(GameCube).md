@@ -186,7 +186,7 @@ Trial Maps will let you use characters that you've used up until the final chapt
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 19 | 5 | 1 | 6 | 7 | 6 | 5 | 0 | 9 | 9 | 6 |
 | **Growth Rates** | 75% | 50% | 20% | 50% | 55% | 35% | 40% | 40% |  |  |  |
-| **Promotion Gains** | +4 | +3 | +2 | +2 | +2 | 0 | +3 | +2 | +1 | 0 | +1 |
+| **Promotion Gains** | +4 | +3 | +2 | +2 | +2 | +0 | +3 | +2 | +1 | +0 | +1 |
 
 | **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) D |
 |:-----|:-----|
@@ -201,12 +201,7 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 11 | 8 | 12 | 9 | 8 | 2 | 1 |
 | **A** | 26 | 11 | 19 | 14 | 11 | 3 | 2 |
 
-**Analysis**\
-Ike is the Lord of the game, making him an obbligatory unit to bring in every map of the game. He doesn't start out with noteworthy starts, but he does have really good growth rates that will make him very powerful late game, especially when he finally gets his personal weapon, Ragnell (although for only the 2 final maps of the game). He does however promote only when clearing Chapter 17, so you may want to get him to level 20 before then to gain more stats. You especially want him as strong as possible due to many achievements that can either require to choose only him for the map, or for both Black Knight's encounters. Most important of all, Ike is the only one, together with another late game unit, who can damage Ashnard, the final boss of the game, with his Ragnell.
-
-He is the only unit that has a unique Occult Scroll skill, Aether. This is an attack composed of basically two skills: first attack is Sol (heal), the second attack is Luna (Defence Ignored). This makes it a really powerful Skill, especially if Ike has high SKL to trigger it constantly, giving him not only a good kill potential but also good survivability. Ike can also use a combination of Wrath and Resolve, due to his high HP and decente defence, letting him annihilate every unit in the game, especially when he gets his signature weapon, Ragnell, letting him attacking from distance. This combo is especially powerfull against Ashnard, and it will annihilate him if it triggers a critical hit. It is worth considering if you wish a better time for the final map.
-
-The best support to get with Ike is with Oscar. Both are earth affinity, making the both of them get 30 Avoidance, a very substantial increase in dodge probability that can help both of them survive for longer. Soren is also another good choice, not only giving him a bit of Avoidance but also giving it to Soren so that he can survive better, and the Attack bonus is a fine amount.
+**Analysis**
 
 </Details>
 
@@ -221,7 +216,7 @@ The best support to get with Ike is with Oscar. Both are earth affinity, making 
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 30 | 7 | 0 | 4 | 6 | 4 | 5 | 0 | 10 | 10 | 6 |
 | **Growth Rates** | 75% | 60% | 5% | 50% | 45% | 35% | 25% | 25% |  |  |  |
-| **Promotion Gains** | +6 | +2 | +1 | +2 | +1 | 0 | +2 | +2 | +1 | 0 | +1 |
+| **Promotion Gains** | +6 | +2 | +1 | +2 | +1 | +0 | +2 | +2 | +1 | +0 | +1 |
 
 | **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) D |  |
 |:-----|:-----|:-----|
@@ -236,12 +231,7 @@ The best support to get with Ike is with Oscar. Both are earth affinity, making 
 | **B** | 15 | 10 | 8 | 5 |
 | **A** | 20 | 178 | 11 | 8 |
 
-**Analysis**\
-Boyd is Fighter that has really good growths in HP, STR and SPD, meaning he is bound to be a very strong unit if given enough levels. When advancing to a Warrior, he can also use Bows, giving him an alternative for ranged attack that is also effective against flying units. He might still want a Speedwing to increase his SPD so that he can attack enemies twice more consistently, or a Dracoshield for his DEF so that he can take more hits.
-
-He starts with the skill Tempest, that you are better off dropping it at first opportunity. It's not worth it to have the risk of decreasing his accuracy, considering that Axes are also not as accurate as other weapons. You could instead give him Wrath and Resolve, since he has the HP to have better chance of survival and to not be at risk of dying when activating it. He can also use Vantage instead of Resolve, since he already should have enough attack to not need more stats. The Occult Scroll will give him the skill Colossus, which when triggered it adds more damage to the attack if the CON stat excels the CON of the enemy unit. Boyd does sport a good amount of CON, and you can use a Statue Fragment to increase this even further and getting a bigger bonus (he is basically the only one that could use them), but it most certanly can't be activated against mounted units or knights who always have higher CON than him, and incidentally the units more important to be able to kill more efficiently, and only really ever being able to be activated against units like Myrmidons/Swordmasters or Soldiers/Halberdiers. Take it if you like it.
-
-None of the support options for Boyd are particularly good for him. Titania could give him Defence and Accuracy that can help him, while he himself can give that same bonus to Titania with his fire affinity, but Titania is a mounted unit, meaning she might not be always in range of Boyd, even ever. Mist can be a fine choice, though instead of accuracy she can give him Attack with her water affinity.
+**Analysis**
 
 </Details>
 
@@ -256,7 +246,7 @@ None of the support options for Boyd are particularly good for him. Titania coul
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 26 | 6 | 1 | 6 | 7 | 5 | 8 | 0 | 10 | 33 | 8 |
 | **Growth Rates** | 55% | 45% | 20% | 50% | 45% | 30% | 35% | 30% |  |  |  |
-| **Promotion Gains** | +3 | +2 | +2 | +2 | +2 | 0 | +2 | +3 | +1 | 0 | +1 |
+| **Promotion Gains** | +3 | +2 | +2 | +2 | +2 | +0 | +2 | +3 | +1 | +0 | +1 |
 
 | **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C |  |  |  |
 |:-----|:-----|:-----|:-----|:-----|
@@ -273,12 +263,7 @@ None of the support options for Boyd are particularly good for him. Titania coul
 
 <sub>*Has to be chosen over the other options on promotion</sub>
 
-**Analysis**\
-Oscar is well balanced all around, both in damage and defence, and his growth rates are also decently spread out, that can potentially make him a really good unit, on top of being a Knight and having access to high movement and Canto, letting him move again after attacking. He doesn't need much except maybe an Ashera Icon to increase his LCK, and make it less probable to take crits from enemies, or a Speedwing to increase his SPD, if he gets too behind in that stat. His promotion lets him choose any physical weapon of his choice. Axe is generally good on him, so that he has an advantage against lances. Bow can also be good, if you want another unit who is effective against flying units.
-
-Sol is a really good ability that he should learn when you get an Occult Scroll. It lets him attack an enemy and heal for the damage that he inflicts, giving him a boost to his survivability. He can have an high enough SKL stat to be able to trigger this often enough.
-
-Ike is certainly a good option for support, and so is Tanith, both earth affinities, and combine with Oscar's earth affinity can get them a very high evasion. Kieran, wind affinity, is also another option, on top of giving him some accuracy that can be useful.
+**Analysis**
 
 </Details>
 
@@ -293,7 +278,7 @@ Ike is certainly a good option for support, and so is Tanith, both earth affinit
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 33 | 12 | 4 | 13 | 14 | 11 | 11 | 7 | 8 | 31 | 9 |
 | **Growth Rates** | 80% | 45% | 25% | 60% | 50% | 45% | 40% | 45% |  |  |  |
-| **Promotion Gains** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Promotion Gains** | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 |
 
 | **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) A |
 |:-----:|:-----|:-----|
@@ -307,12 +292,7 @@ Ike is certainly a good option for support, and so is Tanith, both earth affinit
 | **B** | 11 | 15 | 8 | 6 |
 | **A** | 26 | 20 | 11 | 9 |
 
-**Analysis**\
-Titania is your "Jagen", as in your pre-promoted starting unit. Her usage is to get you out of difficult situations and deal with any bosses that can pose some problems for you, with her higher than intended stats for the first chapters of the game. However, contrary to the Jagens of other games, she has good growth rates, meaning that she is still a good unit to use throughout the game, even dare say among the best ones. Worth consideration is to also have her level up her spear level, so that she can also use other powerful spears and Silver Lances. She can feel like a bit lacking in STR later in the game, so you could give her an Energy Drop to give her more STR, or a Draco Shield and a Talisman if you feel like she needs to be more tanky with either a boost in DEF or RES.
-
-She starts with the skill Counter. It is not an ability that will be noticeable at all, because of how rare it is to activate it and how low the damage pushed back to the enemy is. You could instead give her an Occult Scroll and have her learn Sol, giving her a better survival.
-
-If you promote Mist, she can be a good support for Titania, by giving her attack and defence, although you probably won't be able to bring the support to A level due to the achievement [What Side Are You On?](https://retroachievements.org/achievement/406780). You could also consider Boyd, since he can give her some attack, though issues where he won't be able to be near Titania all the time might occur.
+**Analysis**
 
 </Details>
 
@@ -327,7 +307,7 @@ If you promote Mist, she can be a good support for Titania, by giving her attack
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
 | **Base Stats** | 22 | 0 | 10 | 8 | 5 | 8 | 0 | 14 | 8 | 8 | 5 |
 | **Growth Rates** | 40% | 5% | 60% | 50% | 40% | 50% | 25% | 55% |  |  |  |
-| **Promotion Gains** | +3 | +1 | +3 | +2 | +2 | 0 | +2 | +3 | +1 | 0 | +1 |
+| **Promotion Gains** | +3 | +1 | +3 | +2 | +2 | +0 | +2 | +3 | +1 | +0 | +1 |
 
 | **Weapon Level** | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) D |
 |:-----|:-----|
@@ -344,12 +324,7 @@ If you promote Mist, she can be a good support for Titania, by giving her attack
 
 <sub>*Learned on promotion</sub>
 
-**Analysis**\
-Rhys is your first Priest of the game. It's very difficult to not consider him useful, since having someone that uses the different staves of the game is always helpful. Compared to the other staff user of the game, Mist (and Soren if you give him the ability to use Staves on promotion), Rhys' promotion makes him a Bishop, and gaining access to the Light Tomes, which uses the Staff Level to determine what level of Light Tomes he can use. Sadly, these tomes don't have any afficiency like other tomes, and usually have low MT, amounting to nothing most of the time for damage. Usually he should not be in the front lines at all, but you may consider giving him a Seraph Robe to make him survive better against some attacks.
-
-Serenity is the opposite of Tempest, halving the amount of bonus or penalty Rhys gets from the Biorhythm. It is not particularly useful to him, but it is neither detrimental to him either. He can make use of the skill he can get from the Occult Scroll, Flare, but the skill itself is not that useful, since only so few units deal magic damage. You could also give him Shade, but other units would want that more than him.
-
-None of the support options for Rhys are beneficial to him directly, since he is better off either not attacking or being away from any confrontation, supporting his allies. You can however consider supporting Mia, since they are both fire affinity, meaning Mia gets 3 attack and 3 accuracy with Rhys, that is if you're using her of course.
+**Analysis**
 
 </Details>
 
@@ -364,7 +339,7 @@ None of the support options for Rhys are beneficial to him directly, since he is
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 32 | 9 | 6 | 15 | 13 | 9 | 9 | 6 | 9 | 10 | 7 |
 | **Growth Rates** | 75% | 65% | 20% | 70% | 65% | 35% | 50% | 40% |  |  |  |
-| **Promotion Gains** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Promotion Gains** | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 |
 
 | **Weapon Level** | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) A |
 |:-----|:-----|
@@ -378,12 +353,7 @@ None of the support options for Rhys are beneficial to him directly, since he is
 | **B** | 8 | 2 | 4 |
 | **A** | 10 | 4 | 8 |
 
-**Analysis**\
-Shinon is another pre-promoted unit that joins you early on in the game. At first glance, he may seem like a powerful unit, and his growth rates are also really good that will make him powerful late game, kind of like Titania and Oscar. There is just one small issue, that is he, with Gatrie, disband from your group. Shinon won't be available again until Chapter 18: Crimea Marches, and by then his stats are going to look behind compared to other units, or even compared to Rolf and Astrid, although he does have level A with Bows, meaning he can use almost all the Bows in the game. We are also talking about a pre-promoted, meaning he won't have many levels to rely on either way. If you want to use him, you could give him a Speedwing to give him SPD so that he can attack twice more consistently, or maybe an Ashera Icon to increase his LCK and make him do a bit more criticals.
-
-He comes with the skill Provoke, which makes him more prone to be attacked by enemies. The skill can be used to make sure enemies that can attack from range will attack Shinon to make his job in killing them easier, as long as you don't put him in an unnecessary danger against other enemy units that can attack close range. The skill he gets from the Occult Scroll, Deadeye, is not that useful to him, he doesn't need more accuracy, and rather than putting enemies to sleep you'd rather kill them. It becomes a wast of Occult Scroll on him.
-
-The support options for Shinon aren't going to help him make more kills, but do help him with his survival. One of note is with Gatrie, since he has thunder affinity and Gatrie is light affinity, Gatrie gains 3 defence, 7,5 avoidance, and 7,5 accuracy, which do help him a little with his job.
+**Analysis**
 
 </Details>
 
@@ -398,7 +368,7 @@ The support options for Shinon aren't going to help him make more kills, but do 
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 31 | 12 | 0 | 6 | 5 | 5 | 14 | 0 | 12 | 16 | 5 |
 | **Growth Rates** | 80% | 55% | 5% | 55% | 25% | 25% | 60% | 30% |  |  |  |
-| **Promotion Gains** | +3 | +3 | +2 | +2 | +2 | 0 | +1 | +3 | +1 | 0 | +1 |
+| **Promotion Gains** | +3 | +3 | +2 | +2 | +2 | +0 | +1 | +3 | +1 | +0 | +1 |
 
 | **Weapon** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) D |  |
 |:-----|:-----|:-----|
@@ -428,7 +398,7 @@ The support options for Shinon aren't going to help him make more kills, but do 
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
 | **Base Stats** | 18 | 0 | 6 | 8 | 8 | 5 | 2 | 7 | 6 | 6 | 6 |
 | **Growth Rates** | 45% | 5% | 60% | 55% | 40% | 30% | 15% | 55% |  |  |  |
-| **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
+| **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | +0 | +2 | +2 | +1 | +0 | +1 |
 
 | **Weapon Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) E | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) E | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D |  |
 |:-----|:-----|:-----|:-----|:-----|
@@ -460,7 +430,7 @@ The support options for Shinon aren't going to help him make more kills, but do 
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 21 | 7 | 0 | 10 | 13 | 6 | 7 | 2 | 6 | 6 | 6 |
 | **Growth Rates** | 50% | 40% | 30% | 45% | 60% | 45% | 20% | 25% |  |  |  |
-| **Promotion Gains** | +4 | +1 | +2 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
+| **Promotion Gains** | +4 | +1 | +2 | +2 | +2 | +0 | +2 | +2 | +1 | +0 | +1 |
 
 | **Weapon** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) D |
 |:-----|:-----:|
@@ -476,12 +446,7 @@ The support options for Shinon aren't going to help him make more kills, but do 
 | **B** | 8 | 8 | 2 |
 | **A** | 12 | 12 | 3 |
 
-**Analysis**\
-Mia is a Myrmidon who is lacking in STR to do actual damage to the enemies, even with triangle advantage. Starting out, it can be very rough to try and give her some kills because of this, plus the fact that, even if promoted, she wll be only able to use Swords, putting her in a disadvantage against lance units, which are more prevalent in the game. You may need to give her some BEXP in hopes of her getting some STR. On the plus side, she does have very high SPD and growth rate, meaning she doesn't have to worry about attacking anybody twice, unless screwed by the weight of her weapon. If you want to use her anyway, you may need to give her a forged Iron Sword that has its weight decreased and maximum might to make her work. Also, one Energy Drop to increase her STR would be nice to increase her damage potential.
-
-She comes with the skill Vantage, which lets her attack first if an enemy unit engages. The skill is powerful by itself, but it requires Mia to fix her damage issue to fully utilize it. You could also utilize Wrath with it, combined with an high critical chance weapon like a Killing Edge means that she will often make a critical hit when an enemy attacks her. If it sounds like too dangerous for her, you could give her a Seraph Robe to increase her HP, letting you safely activate Wrath, but she is not exactly that defensive either way. The skill she gets with the occult scroll, Astra, while it may sound nice to have not 1 but 5 possible critical chances, it is still not that remarkable. The probability to activate this skill is very low (SKL/2), and when activated it actually reduces the usage of the weapon down to 5 (if you kill an enemy earlier, the rest of the hits won't lower the usage). It's more detrimental than actually good.
-
-Rhys's support technically gives her basically what she needs, which is attack. Both possess fire affinity, which gives Mia 3 attack, and accuracy isn't exactly a bad thing to have. Also if you want to go with the Wrath + Vantage strategy, having Rhys around would be a wise choice.
+**Analysis**
 
 </Details>
 
@@ -496,7 +461,7 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Stats** | 20 | 1 | 8 | 10 | 9 | 6 | 3 | 10 | 5 | 5 | 5 |
 | **Growth Rates** | 45% | 25% | 50% | 45% | 30% | 45% | 15% | 50% |  |  |  |
-| **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
+| **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | +0 | +2 | +2 | +1 | +0 | +1 |
 
 | **Weapon Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) E | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) E |  |
 |:-----|:-----:|:-----:|:-----:|:-----:|
@@ -528,7 +493,7 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 16 | 1 | 4 | 4 | 7 | 6 | 2 | 7 | 5 | 5 | 5 |
 | **Growth Rates **| 50% | 35% | 50% | 25% | 40% | 60% | 15% | 40% |  |  |  |
-| **Promotion Gains** | +3 | +2 | +4 | +1 | +3 | 0 | +3 | +2 | +1 | 0 | +3 |
+| **Promotion Gains** | +3 | +2 | +4 | +1 | +3 | +0 | +3 | +2 | +1 | +0 | +3 |
 
 | **Weapon Level** | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E | |
 |:-----|:-----:|:-----:|
@@ -543,12 +508,7 @@ Rhys's support technically gives her basically what she needs, which is attack. 
 | **B** | 10 | 6 | 3 | 6 | 3 |
 | **A** | 17 | 9 | 7 | 9 | 5 |
 
-**Analysis**\
-Mist covers the same role as Rhys, supporting allied units by using Staves. The main difference between her and Rhys, is that she can promote into a Valkyrie, which gives her a Horse with an increase in movement and the Canto ability, and the capability to use swords. She does not have an impressive STR stat nor a good growth rate, but she does have a good MAG stat and growth rate, making her a good magic sword user, weapons that will use the MAG stat instead of the STR stat for damage. Though she would need to level up her sword level in order to use them to begin with, and she won't exactly be able to kill enemies safely. You could give her some Arms Scrolls, which let her level up the weapon level of the weapon she has equipped, so that she is able to skip through the whole hurdle and be ready to go. This doesn't make her a particularly strong unit, so if you are not interested, you can always just let her weild Staves just as normal. Even simply this is not so bad for her, considering that Canto will still trigger even when she uses a Staff, so she can move out of danger after healing someone. Any statbooster is sort of a waste with her, but you could give her a Talisman to increase her MAG stat, even though she shouldn't have any issues leveling up MAG.
-
-Her starting skill is Miracle, which prevent lethal damage by halving the damage. Its activation is based on LCK, and Mist definitely can get high LCK. Normally Miracle is not a skill that is worth it to learn, because of its unreliability, but she doesn't have many other options. You could give her Shade, although it has the same issue as Miracle with consistency, plus others might have better use of it. Her Occult Scroll, Sol, is not worth it on her, since she won't be in the front line most of the time.
-
-Among her support options, Jill is an important one to get the achievement [What Side Are You On?](https://retroachievements.org/achievement/406780). Besides this, her thunder affinity with Mist's water affinity will give her defence and avoidance, which can be very useful to her to stay longer on the field, plus being supported by Mist, who can consistently reach her if promoted. Boyd also can work, to give him more attack and some defence.
+**Analysis**
 
 </Details>
 
@@ -563,7 +523,7 @@ Among her support options, Jill is an important one to get the achievement [What
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 18 | 5 | 0 | 8 | 6 | 4 | 6 | 2 | 6 | 4 | 4 |
 | **Growth Rates** | 60% | 40% | 20% | 45% | 50% | 40% | 30% | 25% |  |  | |
-| **Promotion Gains** | +3 | +3 | +2 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
+| **Promotion Gains** | +3 | +3 | +2 | +2 | +2 | +0 | +2 | +2 | +1 | +0 | +1 |
 
 | **Weapon Level** | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E |
 |:-----|:-----:|
@@ -593,7 +553,7 @@ Among her support options, Jill is an important one to get the achievement [What
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 20 | 8 | 0 | 7 | 11 | 4 | 8 | 6 | 6 | 22 | 8 |
 | **Growth Rates** | 55% | 40% | 20% | 50% | 55% | 40% | 25% | 30% |  |  | |
-| **Promotion Gains** | +4 | +2 | +2 | +2 | +1 | 0 | +2 | +3 | +1 | 0 | +1 |
+| **Promotion Gains** | +4 | +2 | +2 | +2 | +1 | +0 | +2 | +3 | +1 | +0 | +1 |
 
 | **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) D |  |
 |:-----|:-----:|:-----:|
@@ -623,7 +583,7 @@ Among her support options, Jill is an important one to get the achievement [What
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 34 | 12 | 4 | 10 | 12 | 15 | 9 | 7 | 6 | 21 | 7 |
 | **Growth Rates** | 130% | 50% | 5% | 65% | 70% | 50% | 40% | 25% |  |  |  |
-| **Transformation Gains** | 0 | +6 | 0 | +4 | +3 | 0 | +5 | +3 | +15 | 0 | +2 |
+| **Transformation Gains** | +0 | +6 | +0 | +4 | +3 | +0 | +5 | +3 | +15 | +0 | +2 |
 
 | **Starting Gauge** | 16/20 |
 |:-----|:-----:|
@@ -652,7 +612,7 @@ Among her support options, Jill is an important one to get the achievement [What
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 41 | 15 | 2 | 8 | 8 | 10 | 13 | 4 | 18 | 33 | 7 |
 | **Growth Rates** | 150% | 65% | 0% | 55% | 50% | 40% | 40% | 20% |  |  |  |
-| **Transformation Gains** | 0 | +7 | 0 | +4 | +3 | 0 | +3 | +3 | +15 | 0 | +2 |
+| **Transformation Gains** | +0 | +7 | +0 | +4 | +3 | +0 | +3 | +3 | +15 | +0 | +2 |
 
 | **Starting Gauge** | 0/20 |
 |:-----|:-----:|
@@ -681,7 +641,7 @@ Among her support options, Jill is an important one to get the achievement [What
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 25 | 12 | 0 | 13 | 13 | 7 | 7 | 3 | 11 | 11 | 7 |
 | **Growth Rates** | 65% | 50% | 5% | 55% | 65% | 35% | 20% | 10% |  |  |  |
-| **Promotion Gains** | +2 | +2 | +1 | +3 | +2 | 0 | +2 | +2 | +1 | 0 | 0 |
+| **Promotion Gains** | +2 | +2 | +1 | +3 | +2 | 0 | +2 | +2 | +1 | +0 | +0 |
 
 | **Weapon Level** | None |
 |:-----|:-----:|
@@ -696,12 +656,7 @@ Among her support options, Jill is an important one to get the achievement [What
 | **B** | 1 |
 | **A** | 2 |
 
-**Analysis**\
-Thieves are normally a class of unit that are always useful to have to open any chest, door, or to steal potential good items in any map. Its difficult to not suggest a Thief, but Volke does also come with great potential with his growth rates, basically giving him good damage, accuracy, and avoidability. His only real disadvantage is that he is kind of fragile and may be easily put at risk against the most dangerous enemy, though you shouldn't rely too much on him as a frontliner. He doesn't really need anything in particular, as he is fine as is, and the other stats are not worth it to consider. One important note is that he will automatically promote when finishing Chapter 19. Make sure that he gets to level 20 before that Chapter, if you plan on using him more actively than for just stealing.
-
-Volke comes with Shade, a not so bad skill for him so that he avoids cofrontation, although not highly reliable. He does gain another skill with the Occult Scroll, Lethality. If Volke scores a critical hit on a normal enemy unit, he has a 50% chance to instantly kill them. Volke does gain a good amount of LCK and SKL with his levels, and Knives do give a bit of critical chance on top of this, making this ability a bit more reliable to use. However, the Occult Scroll might be needed to someone else, especially to learn Sol or Aether to Ike. While you can find some usage with this, make sure that there is the possibility of doing so.
-
-His only support is with Bastian. Volke isn't in need of more Evasion, but Bastian, if you're using him, would like the extra evasion to survive better.
+**Analysis**
 
 </Details>
 
@@ -716,7 +671,7 @@ His only support is with Bastian. Volke isn't in need of more Evasion, but Basti
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 28 | 10 | 1 | 9 | 7 | 4 | 13 | 2 | 13 | 17 | 5 |
 | **Growth Rates** | 75% | 45% | 10% | 50% | 25% | 20% | 55% | 25% |  |  |  |
-| **Promotion Gains** | +3 | +3 | +2 | +2 | +1 | 0 | +3 | +1 | +1 | 0 | 0 |
+| **Promotion Gains** | +3 | +3 | +2 | +2 | +1 | +0 | +3 | +1 | +1 | +0 | +0 |
 
 | **Weapon** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) D |  |
 |:-----|:-----|:-----|
@@ -746,7 +701,7 @@ His only support is with Bastian. Volke isn't in need of more Evasion, but Basti
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 30 | 11 | 1 | 10 | 12 | 8 | 10 | 1 | 10 | 33 | 8 |
 | **Growth Rates** | 60% | 50% | 15% | 50% | 40% | 25% | 40% | 30% |  |  |  |
-| **Promotion Gains** | +3 | +2 | +2 | +2 | +2 | 0 | +2 | +3 | +1 | 0 | +1 |
+| **Promotion Gains** | +3 | +2 | +2 | +2 | +2 | +0 | +2 | +3 | +1 | +0 | +1 |
 
 | **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) C |  |  |  |
 |:-----|:-----|:-----|:-----|:-----|
@@ -760,6 +715,8 @@ His only support is with Bastian. Volke isn't in need of more Evasion, but Basti
 | **C** | 2 | 3 | 3 |
 | **B** | 5 | 6 | 7 |
 | **A** | 8 | 9 | 11 |
+
+<sub>*Has to be chosen over the other option on promotion</sub>
 
 **Analysis**
 
@@ -776,7 +733,7 @@ His only support is with Bastian. Volke isn't in need of more Evasion, but Basti
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 22 | 8 | 2 | 10 | 11 | 6 | 9 | 3 | 8 | 10 | 6 |
 | **Growth Rates** | 55% | 40% | 20% | 55% | 55% | 25% | 35% | 25% |  |  |  |
-| **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
+| **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | +0 | +2 | +2 | +1 | +0 | +1 |
 
 | **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) E |
 |:-----|:-----:|
@@ -791,12 +748,7 @@ His only support is with Bastian. Volke isn't in need of more Evasion, but Basti
 | **B** | 8 | 5 | 3 |
 | **A** | 11 | 8 | 5 |
 
-**Analysis**\
-Nephnee is not really a remarkable unit on appearance, and starts out with nothing on her inventory except for a really nice skill, Wrath. She requires a good amount of EXP or BEXP, maybe a forged weapon with decreased WT too, to become a really reliable unit that can go against pretty much anything that does not deal magic damage to her, because of her low RES. You could give her an Energy Drop to increase her STR, and you might consider also a Seraph Robe and a Dracoshield to make her more tanky.
-
-Wrath is a really nice ability to have, and even more powerful if combined with Vantage, giving you the ability to immediately respond to any enemy attack with an high chanche of inflicting critical damage. Nephnee though does not have a very high HP stat to make it safer to use for her, also suffering from lack of damage early on. In this case, Seraph Robe becomes sort of important if you want to use her Wrath effectively and without too many risks. On the other hand, you could give her Luna with an Occult Scroll, since she has the capability of gaining high SKL to activate it more frequently, but it won't contribuite to damage as much as Wrath would.
-
-Nephnee's best options for supports can give her a boost in attack, but different ways of contributing to her survival. Brom's water attribute would give Nephnee an increase in her defence, while Calil's darkness affinity would give her an increase in her evasion. Of the two, Calil is the more usable unit, generally speaking.
+**Analysis**
 
 </Details>
 
@@ -811,7 +763,7 @@ Nephnee's best options for supports can give her a boost in attack, but differen
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 25 | 10 | 1 | 13 | 15 | 6 | 7 | 0 | 9 | 10 | 6 |
 | **Growth Rates** | 55% | 45% | 15% | 50% | 60% | 40% | 30% | 20% |  |  |  |
-| **Promotion Gains** | +4 | +1 | +2 | +2 | +2 | 0 | +2 | +2 | +1 | 0 | +1 |
+| **Promotion Gains** | +4 | +1 | +2 | +2 | +2 | +0 | +2 | +2 | +1 | +0 | +1 |
 
 | **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |
 |:-----|:-----:|
@@ -842,7 +794,7 @@ Nephnee's best options for supports can give her a boost in attack, but differen
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 24 | 11 | 0 | 10 | 9 | 6 | 11 | 2 | 7 | 35 | 8 |
 | **Growth Rates** | 60% | 40% | 30% | 45% | 45% | 25% | 35% | 30% |  |  |  |
-| **Promotion Gains** | +5 | +2 | +1 | +2 | +2 | 0 | +2 | +1 | +1 | 0 | +1 |
+| **Promotion Gains** | +5 | +2 | +1 | +2 | +2 | +0 | +2 | +1 | +1 | +0 | +1 |
 
 | **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) D |  |
 |:-----|:-----:|:-----:|
@@ -858,12 +810,7 @@ Nephnee's best options for supports can give her a boost in attack, but differen
 | **B** | 3 | 4 | 2 |
 | **A** | 5 | 10 | 4 |
 
-**Analysis**\
-Jill is your first Wyvern Rider, as such has the same advantages has Marcia: able to fly through terrain that can't be reached on foot, and Canto, letting her attack and then move again with any movement remaining. This makes her also a very good unit. She does come with good enough growth rates that can also help her become a very strong unit with enough support. She is also able to weild Lances and Axes, so she has access to a variety of 2-range weapons. She might be in need of at least one Speedwing to give her a better SPD, but shouldn't need much else.
-
-Jill doesn't come with any Skill, but you could consider giving her Saviour, if she carries units often, or Guard, because of her SKL stat making it more possible to activate it, negating a counterattack from the enemy. The Occult Scroll is not worth it for her. Stun may sound useful, but the enemy units won't even care about it that much.
-
-Jill can go by without any support, however both Lethe and Haar can give her more accuracy or avoidance to survive better, since she doesn't have an impressive difensive stat. Mist's support is also very important to build up, because of the achievement [What Side Are You On?](https://retroachievements.org/achievement/406780), so you may want to build that support to level A first and foremost, and then at the least have a B support with one of the other two.
+**Analysis**
 
 </Details>
 
@@ -882,7 +829,7 @@ Jill can go by without any support, however both Lethe and Haar can give her mor
 
 | **Weapon Level** | ![Bows](https://github.com/user-attachments/assets/5e330eac-6cdf-4d29-8f90-f2ad76820b30) D |  |  |  |
 |:-----|:-----:|:-----:|:-----:|:-----:|
-| **Promotion Level** | ![Bows](https://github.com/user-attachments/assets/26a429a9-9159-40c5-9790-313e62e586fa) C | ![Sword](https://github.com/user-attachments/assets/4e116b5c-c8cb-4b35-8331-261baa9d118e) | ![Spear](https://github.com/user-attachments/assets/4e5f40ab-4daf-4404-a752-d5bada932d6b) | ![Axe](https://github.com/user-attachments/assets/08618702-6b6e-4340-b8c6-c72744748a88) |
+| **Promotion Level** | ![Bows](https://github.com/user-attachments/assets/26a429a9-9159-40c5-9790-313e62e586fa) C | ![Sword](https://github.com/user-attachments/assets/4e116b5c-c8cb-4b35-8331-261baa9d118e) E* | ![Spear](https://github.com/user-attachments/assets/4e5f40ab-4daf-4404-a752-d5bada932d6b) E* | ![Axe](https://github.com/user-attachments/assets/08618702-6b6e-4340-b8c6-c72744748a88) E* |
 
 
 | Skills | ![Paragon](https://github.com/user-attachments/assets/0a47d46f-b7aa-4de9-bc1f-c2c6b75d3bdf) Paragon |
@@ -894,9 +841,132 @@ Jill can go by without any support, however both Lethe and Haar can give her mor
 | **B** | 6 | 7 | 6 |
 | **A** | 11 | 11 | 10 |
 
+<sub>*Has to be chosen over the other option on promotion</sub>
+
 **Analysis**
 
 </Details>
+
+#
+
+### ![Small_portrait_makalov_fe09](https://github.com/user-attachments/assets/21026684-623d-4cfb-a883-2ed9901c5f6a) ![Affinity Thunder](https://github.com/user-attachments/assets/30a187b4-90df-4e98-9d75-b6f328b985cc) Makalov
+
+<Details>
+
+**Data**
+| **Sword Knight Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 30 | 9 | 2 | 7 | 10 | 8 | 10 | 2 | 10 | 33 | 8 |
+| **Growth Rates** | 60% | 55% | 5% | 45% | 50% | 25% | 45% | 20% |  |  |  |
+| **Promotion Gains** | +3 | +2 | +2 | +2 | +2 | +0 | +2 | +3 | +1 | +0 | +1 |
+
+| **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/4e116b5c-c8cb-4b35-8331-261baa9d118e) C |  |  |  |
+|:-----|:-----:|:-----:|:-----:|:-----:|
+| **Promotion Level** | ![Sword](https://github.com/user-attachments/assets/4e116b5c-c8cb-4b35-8331-261baa9d118e) C | ![Spear](https://github.com/user-attachments/assets/4e5f40ab-4daf-4404-a752-d5bada932d6b) E* | ![Axe](https://github.com/user-attachments/assets/08618702-6b6e-4340-b8c6-c72744748a88) E* | ![Bows](https://github.com/user-attachments/assets/26a429a9-9159-40c5-9790-313e62e586fa) E* |
+
+
+| Skills | ![Tempest](https://github.com/user-attachments/assets/3f925bc3-7052-4335-a36d-7bad637dca45) Tempest |
+|:-----|:-----:|
+
+| Support | ![Affinity Wind](https://github.com/user-attachments/assets/96a37e9b-b1c6-4548-9b47-950379c9f33b) Astrid | ![Affinity Wind](https://github.com/user-attachments/assets/c0989186-4714-4fbf-a1ff-3c224fd7a478) Haar | ![Affinity Wind](https://github.com/user-attachments/assets/e56b868d-44aa-40a0-a1cb-e01afa31beab) Bastian |
+|:-----:|:-----:|:-----:|:-----:|
+| **C** | 3 | 1 | 1 |
+| **B** | 6 | 3 | 3 |
+| **A** | 10 | 5 | 4 |
+
+<sub>*Has to be chosen over the other option on promotion</sub>
+
+**Analysis**
+
+</Details>
+
+#
+
+### ![Small_portrait_tormod_fe09](https://github.com/user-attachments/assets/b3901f83-b45d-487d-af77-38ab3aa3e3a6) ![Affinity Fire](https://github.com/user-attachments/assets/5099a628-b46d-4bea-b144-403b12d79d41) Tormod
+
+#
+
+### ![Small_portrait_muarim_fe09](https://github.com/user-attachments/assets/df20f4b2-4cf4-4146-a95b-bec4e16aa82f) ![Affinity Thunder](https://github.com/user-attachments/assets/e4256358-4fea-4d2e-b8fc-4558f1295547) Muarim
+
+#
+
+### ![Small_portrait_stefan_fe09](https://github.com/user-attachments/assets/d13082fa-ef18-4a4f-a23c-caf5e1fc14d5) ![Affinity Heaven](https://github.com/user-attachments/assets/12b7e3d1-ee30-46f9-87e1-99c500d9c32d) Stefan
+
+#
+
+### ![Small_portrait_devdan_fe09](https://github.com/user-attachments/assets/5e31510f-c93a-4179-aa48-0f591a912858) ![Affinity Fire](https://github.com/user-attachments/assets/6d589bfb-f37b-4cab-9583-995b6d33b2d7) Devdan
+
+#
+
+### ![Small_portrait_tanith_fe09](https://github.com/user-attachments/assets/42db39d1-21c0-4f55-a65c-9f4e29fa672b) ![Affinity Earth](https://github.com/user-attachments/assets/e09dc57e-0f1d-4a8b-9268-66fccc10b454) Tanith
+
+#
+
+### ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/900a72ad-5faf-40a8-9e2c-c8c77e9fad51) ![Affinity Fire](https://github.com/user-attachments/assets/6d589bfb-f37b-4cab-9583-995b6d33b2d7) Reyson
+
+#
+
+### ![Small_portrait_janaff_fe09](https://github.com/user-attachments/assets/c1e076d0-c4ff-4958-aa3f-74a39c20541a) ![Affinity Thunder](https://github.com/user-attachments/assets/a5c54ea6-5670-4400-9ed2-a006c38b2e18) Janaff
+
+#
+
+### ![Small_portrait_ulki_fe09](https://github.com/user-attachments/assets/6a547682-db32-4e6f-a031-5171c3931ade) ![Affinity Water](https://github.com/user-attachments/assets/ad389966-3077-4c80-a6f9-bee8f25a4903) Ulki
+
+#
+
+### ![Small_portrait_calill_fe09](https://github.com/user-attachments/assets/a861e387-cce2-4b3f-8818-701d4c55500a) ![Affinity Darkness](https://github.com/user-attachments/assets/bdc62e75-4421-4342-b041-8539a952f120) Calill
+
+#
+
+### ![Small_portrait_tauroneo_fe09](https://github.com/user-attachments/assets/26851e2b-7334-43b4-aeb2-719f43d85894) ![Affinity Thunder](https://github.com/user-attachments/assets/c051c342-99e8-4104-82af-a56fe53013fe) Tauroneo
+
+#
+
+### ![Small_portrait_ranulf_fe09](https://github.com/user-attachments/assets/393ae37e-13e2-4232-8bad-caf95388fad1) ![Affinity Wind](https://github.com/user-attachments/assets/629adc1f-5303-43a1-b090-fbc3ad392004) Ranulf
+
+#
+
+### ![Small_portrait_haar_fe09](https://github.com/user-attachments/assets/ca504976-36fa-4552-ac29-31333c97e5da) ![Affinity Wind](https://github.com/user-attachments/assets/629adc1f-5303-43a1-b090-fbc3ad392004) Haar
+
+#
+
+### ![Small_portrait_bastian_fe09](https://github.com/user-attachments/assets/2f456acd-a796-455b-8500-d6972c8d4ef1) ![Affinity Wind](https://github.com/user-attachments/assets/629adc1f-5303-43a1-b090-fbc3ad392004) Bastian
+
+#
+
+### ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/4dd60c22-1fb8-472a-8309-e5f67f67917d) ![Affinity Earth](https://github.com/user-attachments/assets/567434a6-b616-466a-b26a-6a58e5680526) Lucia
+
+#
+
+### ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/e01fbb45-a51f-414a-846c-6d34482a5e4a) ![Affinity Fire](https://github.com/user-attachments/assets/6d589bfb-f37b-4cab-9583-995b6d33b2d7) Geoffrey
+
+#
+
+### ![Small_portrait_largo_fe09](https://github.com/user-attachments/assets/1549a5b9-7691-4bba-9943-b1ea441e1f52) ![Affinity Wind](https://github.com/user-attachments/assets/629adc1f-5303-43a1-b090-fbc3ad392004) Largo
+
+#
+
+### ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/68f38087-951c-46c6-8e3f-2cc3ef973ba5) ![Affinity Heaven](https://github.com/user-attachments/assets/d7306e53-8305-4aff-903e-86ea14a40a7a) Elincia
+
+#
+
+### ![Small_portrait_ena_fe09](https://github.com/user-attachments/assets/743f82c9-fd6f-4971-8e45-5b995a8fa9cf) ![Affinity Earth](https://github.com/user-attachments/assets/8531e576-42cf-400a-b33e-d0e43c645d7d) Ena
+
+#
+
+### ![Small_portrait_nasir_fe09](https://github.com/user-attachments/assets/bfcc3cf4-d90c-4b9a-8205-3552ba7c997d) ![Affinity Light](https://github.com/user-attachments/assets/6dd74e71-9e5b-4749-853f-2c3717f0441b) Nasir
+
+#
+
+### ![Small_portrait_tibarn_fe09](https://github.com/user-attachments/assets/bcf70e3d-7176-4f83-8807-25f5df72501c) ![Affinity Heaven](https://github.com/user-attachments/assets/0b0431dc-36fb-4b1a-8f73-325f094355ef) Tibarn
+
+#
+
+### ![Small_portrait_naesala_fe09](https://github.com/user-attachments/assets/b65228c7-6795-473c-8e16-9c4c5ba35c59) ![Affinity Darkness](https://github.com/user-attachments/assets/292b3392-57b0-446a-8e3c-8ec9699c23b5) Naesala
+
+#
+
+### ![Small_portrait_giffca_fe09](https://github.com/user-attachments/assets/5c9730a8-306b-45da-a7fc-9df6462ac60f) ![Affinity Darkness](https://github.com/user-attachments/assets/c0d4b951-3786-45d6-aeac-83109edcf70c) Giffca
 
 ## Stats
 
@@ -1285,9 +1355,6 @@ None
 
 ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/3d667abb-cea3-4fb5-8a47-6ea52ba577b7) **Boyd**
 
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
-|:-----|:-----:|
-
 | **Fighter Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Stats** | 18 | 6 | 0 | 5 | 6 | 3 | 3 | 0 | 10 | 10 | 6 |
@@ -1299,9 +1366,6 @@ None
 |:-----|:-----:|
 
 ![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c) **Greil**
-
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
-|:-----|:-----:|
 
 | **Hero Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -1396,9 +1460,6 @@ None
 
 ![Small_portrait_zawana_fe09](https://github.com/user-attachments/assets/46d79189-ccdb-4814-a60a-76f5ff8a7284) **Zawana**
 
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
-|:-----|:-----:|
-
 | **Bandit Lv 5** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Stats** | 29 | 6 | 0 | 5 | 6 | 0 | 5 | 0 | 10 | 11 | 5 |
@@ -1486,9 +1547,6 @@ None
 
 ![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b) **Ikanau**
 
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc|
-|:-----|:-----:|
-
 | **Bandit Lv 7** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Stats** | 31 | 8 | 0 | 3 | 6 | 1 | 4 | 0 | 13 | 14 | 5 |
@@ -1573,9 +1631,6 @@ None
 **Boss**
 
 ![Small_portrait_havetti_fe09](https://github.com/user-attachments/assets/5d5ab80a-30a4-4748-89e5-3e8391cb0d1f) **Havetti**
-
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
-|:-----|:-----|
 
 | **Bandit Lv 9** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
@@ -1667,9 +1722,6 @@ None
 **Boss**
 
 ![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7) **Maijin**
-
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor |
-|:-----|:-----:|:-----:|
 
 | **Knight Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -1767,9 +1819,6 @@ None
 **Boss**
 
 ![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) **Dakova**
-
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | ![Armor](https://github.com/user-attachments/assets/a29041eb-46d2-4f82-89c6-1a2b2d0ba49d) Armor |
-|:-----|:-----:|:-----:|
 
 | **Knight Lv 13** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -1890,9 +1939,6 @@ None
 
 ![Small_portrait_emil_fe09](https://github.com/user-attachments/assets/a76769c1-51f9-489a-b883-3c4e46188ae7) Emil
 
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
-|:-----|:-----|
-
 | **Halberdier Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
 | **Stats** | 32 | 8 | 1 | 13 | 12 | 2 | 10 | 4 | 11 | 15 | 7 |
@@ -2008,9 +2054,6 @@ None
 **Boss**
 
 ![Small_portrait_balmer_fe09](https://github.com/user-attachments/assets/ff2e876a-e9cb-4e28-bb27-6ce6df487281) **Baulmer**
-
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) |
-|:-----|:-----|
 
 | **Sage Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | CON | WT | MOV |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
@@ -2140,9 +2183,6 @@ None
 **Boss**
 
 ![Small_portrait_kamura_fe09](https://github.com/user-attachments/assets/14573915-9f5c-4810-944a-04685745957b) Kamura
-
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
-|:-----|:-----:|
 
 | **Knight Lv 18** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -2281,9 +2321,6 @@ None
 
 ![Small_portrait_nedata_fe09](https://github.com/user-attachments/assets/b4879463-534b-43c8-865d-f9c47a4ff2a1) Nedata
 
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
-|:-----|:-----:|
-
 | **Bandit Lv 18** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Stats** | 40 | 13 | 1 | 7 | 11 | 0 | 7 | 2 | 12 | 13 | 6 |
@@ -2295,9 +2332,6 @@ None
 |:-----|:-----|
 
 ![Small_portrait_kotaff_fe09](https://github.com/user-attachments/assets/e1b444c2-643c-4f91-8c77-c6f239b95825) Kotaff
-
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
-|:-----|:-----|
 
 | **Halberdier Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -2425,9 +2459,6 @@ None
 **Boss**
 
 ![Small_portrait_danomill_fe09](https://github.com/user-attachments/assets/02710c2d-f1d4-4416-8b8e-4f69995c5a17) Danomill
-
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | ![Armor](https://github.com/user-attachments/assets/090298d5-0db5-4184-b3f7-bee63c21c057) Armor |
-|:-----|:-----|:-----|
 
 | **General Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -2579,9 +2610,6 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 
 ![Small_portrait_mackoya_fe09](https://github.com/user-attachments/assets/522b0c58-d2f7-4dfe-993a-588073b74f0e) Mackoya
 
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc |
-|:-----|:-----|
-
 | **Paladin Lv 5** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Stats** | 35 | 13 | 5 | 14 | 13 | 5 | 14 | 12 | 11 | 35 | 9 |
@@ -2593,9 +2621,6 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 |:-----|:-----|
 
 ![Small_portrait_black_knight_fe09](https://github.com/user-attachments/assets/a2a28c4e-a4e3-424d-9a14-29865d66f3eb) Black Knight
-
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/b5497f37-94a3-4e30-a5f7-1a7f36120a30) Beorc | ![Armor](https://github.com/user-attachments/assets/090298d5-0db5-4184-b3f7-bee63c21c057) Armor |
-|:-----|:-----|:-----|
 
 | **General Lv 20** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -2723,9 +2748,6 @@ None
 
 ![Small_portrait_seeker_fe09](https://github.com/user-attachments/assets/4d129171-118d-433c-af40-509f602f1653) Seeker
 
-| **Unit Type** | ![Laguz](https://github.com/user-attachments/assets/cde5168e-0597-486a-b654-0de78401f738) Laguz | ![Bird](https://github.com/user-attachments/assets/343989af-3a5d-450e-aed2-d29f731808b8) Bird |
-|:-----|:-----|:-----|
-
 | **Raven Lv 8** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Stats** | 36 | 17 | 4 | 17 | 18 | 11 | 12 | 10 | 19 | 16 | 8 |
@@ -2839,6 +2861,8 @@ Clear the chapter: 100 BEXP
 **Prominent Steals**\
 None
 
+#
+
 ### Enemies
 
 **Units**\
@@ -2863,9 +2887,6 @@ None
 **Boss**
 
 ![Small_portrait_norris_fe09](https://github.com/user-attachments/assets/004dca90-2716-4007-a718-f5fe1e29a819) Norris
-
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/7193626f-5807-4bdf-8347-8ca82e736c8e) |
-|:-----|:-----|
 
 | **Sniper Lv 5** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -3018,19 +3039,20 @@ None
 
 **Drops by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/a69e2e62-dce1-4c3d-b01a-05d461375f91) (Gashilama) - ![Killer Axe](https://github.com/user-attachments/assets/e8d086b5-ad13-492c-a1bb-c1b61b254a33) Killer Axe\
-![M-Red](https://github.com/user-attachments/assets/4d301fd5-9c5c-4b64-aede-091120ad6aa8) (Makalov) - ![Red Gem](https://github.com/user-attachments/assets/dbe8675f-740c-40cc-92c1-8e924692f101) Red Gem (If you kill him)
-
-**Prominent Steals**\
+![M-Red](https://github.com/user-attachments/assets/4d301fd5-9c5c-4b64-aede-091120ad6aa8) (Makalov) - ![Red Gem](https://github.com/user-attachments/assets/dbe8675f-740c-40cc-92c1-8e924692f101) Red Gem (If you kill him)\
 ![A-White](https://github.com/user-attachments/assets/6dbac436-cc90-4c57-8893-b776f4e3687a) (Lance Knight) - ![Laguz Lance](https://github.com/user-attachments/assets/39748a97-bd3a-4d55-9bf3-f9591b965e53) Laguz Lance\
 ![B-White](https://github.com/user-attachments/assets/b89fe5bd-0cc2-445f-b747-1ff784c0d9f7) (Archer) - ![Laguz Bow](https://github.com/user-attachments/assets/74074d52-85ba-410b-a398-1a4f0e126f3d) Laguz Bow
+
+**Prominent Steals**\
+None
 
 #
 
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/a69e2e62-dce1-4c3d-b01a-05d461375f91) Gashilama
-![M-Red](https://github.com/user-attachments/assets/4d301fd5-9c5c-4b64-aede-091120ad6aa8) Makalov (Can be recruited by talking to him with Marcia)
+![B-Red](https://github.com/user-attachments/assets/a69e2e62-dce1-4c3d-b01a-05d461375f91) Gashilama\
+![M-Red](https://github.com/user-attachments/assets/4d301fd5-9c5c-4b64-aede-091120ad6aa8) Makalov (Can be recruited by talking to him with Marcia)\
 7x Bandits\
 6x Fighters\
 1x Myrmidon\
@@ -3046,9 +3068,6 @@ None
 **Boss**
 
 ![Small_portrait_gashilama_fe09](https://github.com/user-attachments/assets/97358042-3b2e-421e-83f5-dc1d2ed88d06) Gashilama
-
-| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/7193626f-5807-4bdf-8347-8ca82e736c8e) |
-|:-----|:-----|
 
 | **Berserker Lv 4** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -3082,19 +3101,28 @@ _Clear 'Training'_
 
 ### Guide
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460478.png">
+If you're playing on Hard Mode, this map will have Fog of War, and will again require you to be very cautious about where you're positioning your units. Just like it was said in Chapter 5, have your most resistant units in the front, and move forward while protecting your most fragile units, or they may be attacked by enemies hidden in the fog. Further more, there are two units who have equipped Laguz weapons and Mages weilding Fire tomes, making it risky to just blindly move in certain sposts on the map for your Laguz.
 
-<big><pre>
-[Sniffing the Truth (5)](https://retroachievements.org/achievement/394901)
-_Clear 'Training'_
-</pre></big>
+To the top-left side of the map is Makalov, who can be recruited with Marcia, but can also attack her when in range. Make sure that you are out of his range to not make him attack, and that anybody in his range won't accidentally kill him. Consider also killing some of the enemies near him, if you want to be safe. Once recruited with Marcia, you'll earn [Stupid Brother](https://retroachievements.org/achievement/394902).
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460375.png">
 
 <big><pre>
 [Stupid Brother (5)](https://retroachievements.org/achievement/394902)
 _Recruit Makalov_
+</pre></big>
+
+The boss is surrounded by some units, and will even call for reinforcement two Tigers. You don't have to worry about the Tigers, because they won't move even if attacked. The boss will also not move, so first take care of all the other units in his vicinity.
+
+The boss himself can be very dangerous due to his Killer Axe, and being a Berserker means that he has an increase in critical chance. You're better off using any unit that can attack from the distance to kill him. Mages will deal more damage to him, because of his low RES, but Bows can work too.
+
+Once the boss is killed, the chapter will end, and will earn you [Sniffing the Truth](https://retroachievements.org/achievement/394901).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460478.png">
+
+<big><pre>
+[Sniffing the Truth (5)](https://retroachievements.org/achievement/394901)
+_Clear 'Training'_
 </pre></big>
 
 ## Chapter 15: The Feral Frontier
