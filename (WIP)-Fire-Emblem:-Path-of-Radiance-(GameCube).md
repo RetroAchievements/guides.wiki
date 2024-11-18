@@ -2839,7 +2839,7 @@ Clear the chapter: 100 BEXP
 **Prominent Steals**\
 None
 
-# Enemies
+### Enemies
 
 **Units**\
 ![B-Red](https://github.com/user-attachments/assets/b5ab5622-ad13-443f-93e5-2a6a996dc82f) Norris\
