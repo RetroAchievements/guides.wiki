@@ -1275,11 +1275,11 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Boyd (Fighter)
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Boyd
 
 **Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) After defeating Boyd:\
-![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil (Hero) appears to the west
+![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil appears to the west
 
 **Boss**
 
@@ -1315,7 +1315,7 @@ None
 
 #
 
-### Strategy
+### Guide
 
 We'll start the game with the introductory chapter and in control of our main lord, Ike. For this chapter, simply attack Boyd. Then you should defeat him during enemy turn.
 
@@ -1373,7 +1373,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana (Bandit)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana\
 Fighters x4\
 Myrmidons x2\
 Bandits x3\
@@ -1400,7 +1400,7 @@ None
 
 #
 
-### Strategy
+### Guide
 
 Top right Building is impossible to save, so don't you bother trying to save it. For the top left Building, especially on hard, it requires one of the Knights to reach it in time before the bandits do. Send Titania there, as she can easily kill any bandit there by herself, making it safe to grab the Seraphic Robe. This can also make sure that Titania won't steal kills to other units so they get more EXP, but do use her if you feel like you're in danger (though if you are, consider using a Vulnerary). It's best to put Oscar and Ike at the center, while Boyd stays behind to kill the Fighter that is south, and then send him to the center when possible.
 
@@ -1451,7 +1451,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau (Bandit)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau\
 Bandits x5\
 Myrmidons x2\
 Fighters x6
@@ -1478,7 +1478,7 @@ None
 
 #
 
-### Strategy
+### Guide
 
 Many enemy units will move towards you at the beginning, and you now have one unit that is fragile and also important for your survival (Rhys, a Priest that can heal other units). Have the other units block the movement of the enemies to keep Rhys safe, and position them in a way so that Rhys can also heal them when needed (remember that he also gains EXP only when using staves). Titania will appear on turn 3 to the south of the map, near where you should be. Remember that you're better off making the others get EXP, and use her more to block other enemies, or in case someone is in danger of dying.
 
@@ -1507,7 +1507,7 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 4 (Ike, Titania, Shinon, Gatrie, Obligatory)
 
 **Allies**\
-![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia (appears when crossing halwfay through the map, designated by the green line)
+![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia (Appears when crossing halwfay through the map, designated by the green line)
 
 #
 
@@ -1527,7 +1527,7 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti (Bandit)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti\
 Myrmidons x3\
 Fighters x2\
 Archer x1\
@@ -1557,7 +1557,7 @@ None
 
 #
 
-### Strategy
+### Guide
 
 If you go past the green line on the map above, past the Building on the right, Marcia will appear, near some enemy units. To recruit her, you need to make sure that Ike talks with her in this chapter, so that she retreats from the map and survives, for then recruit her in a later chapter. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shinon and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
 
@@ -1612,7 +1612,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Maijin (Knight)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Maijin\
 13x Soldiers\
 2x Myrmidons\
 1x Fighter\
@@ -1640,7 +1640,7 @@ None
 
 #
 
-### Strategy
+### Guide
 
 Soren will be the first mage you'll recruit in the game. Due to his capability of gaining high MAG and the possibility of learning Staff by advancing to Sage, he can be one of the units to consider for a future achievement, [Shining Light](https://retroachievements.org/achievement/400729). More information about this on the corresponding chapter, Final Chapter: Repatriation.
 
@@ -1697,7 +1697,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova (Knight)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova\
 7x Soldiers x7\
 2x Myrmidons x2\
 2x Fighters x2\
@@ -1729,7 +1729,7 @@ None
 
 #
 
-### Strategy
+### Guide
 
 Because we are playing on hard difficulty, this map will have fog of war, meaning parts of the maps will be obscured to you, and enemies will be hidden. If you move a unit to where one of the hidden enemies are located, the unit will stop in front of them and end immediately their move. Units will let you see a bit of the map for a certain distance, with Thiefs giving you a wider vision of the map. Bear in mind that enemy units will still move inside the fog of war, so be careful who you're moving. Move units that can safely move forward (Knights for example), and don't put your most fragile units in danger.
 
@@ -1801,7 +1801,7 @@ Clear the chapter with Rhys alive - ![Mend](https://github.com/user-attachments/
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Emil, (Knight)\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Emil\
 9x Soldiers\
 2x Myrmidons\
 4x Archers\
@@ -1832,7 +1832,7 @@ None
 
 #
 
-### Strategy
+### Guide
 
 This is an escape map. To complete it, Ike needs to reach the yellow square and escape. It doesn't matter if no enemy units are killed or if some are remaining. However, you do get some BEXP if you also let your other units escape the map, as you should try to do, once you made sure to get everything or every enemy unit is killed to get the most EXP.
 
@@ -1910,7 +1910,7 @@ None
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/df5e164f-eedc-4da5-932a-fe550364a55b) Turn 2:\
 1x Thief, on the lower-left side of the map.\
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/7ef8d136-7a2a-49f3-b93d-74bdae0d0829) When moving towards the top part of the map, designated by the orange line:\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer (Sage), 2x Myrmidons, 1x Knight, 1x Priest on the north edge of the map;\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer, 2x Myrmidons, 1x Knight, 1x Priest on the north edge of the map;\
 1x Soldier and 1x Mage, both to the south and to the lower-left side of the map;\
 2x Knights to the left side of the map; 
 
@@ -1935,7 +1935,7 @@ None
 
 #
 
-### Strategy
+### Guide
 
 This map will have many Soldiers and also a bunch of Knights on the map. They can get a bit overwhelming even for Titania, so you have to take it one step at a time to eliminate all of them. Soren will help you against the Knights, since they have low RES, so will Boyd if you give him an Hammer. Make sure to not cross the orange line drawn on the map, or even more units will appear, including Mages that can be dangerous to your units with low RES (Boyd, Ike).
 
@@ -2002,8 +2002,8 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/1c055b35-abc3-4a47-b1b3-dfc3b661cb6b) Kamura (Knight)\
-![I-Red](https://github.com/user-attachments/assets/451c9a70-08bc-41b9-b195-e5ea7de45fb1) Ilyana, Mage (Can be recruited by talking to her with Ike)\
+![B-Red](https://github.com/user-attachments/assets/1c055b35-abc3-4a47-b1b3-dfc3b661cb6b) Kamura\
+![I-Red](https://github.com/user-attachments/assets/451c9a70-08bc-41b9-b195-e5ea7de45fb1) Ilyana (Can be recruited by talking to her with Ike)\
 1x Fighter\
 4x Myrmidons\
 3x Archers\
@@ -2049,7 +2049,7 @@ None
 
 #
 
-### Strategy
+### Guide
 
 Make a save for this chapter, so that we can get one achievement out of the way, [Hero Training](https://retroachievements.org/achievement/394825).
 
@@ -2125,7 +2125,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) Kotaff (Halberdier)\
+![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) Kotaff\
 1x Bandit\
 2x Soldiers\
 5x Fighters\
@@ -2176,7 +2176,7 @@ None
 
 #
 
-### Strategy
+### Guide
 
 Lethe and Mordecai will be yellow units for this chapter. You can't directly control them, but you can use the Order command to tell them where to go and what to do. If you don't give them any orders, they'll default to Roam, meaning they'll go around the map to kill any enemy unit. They may be strong units, but they can risk to be killed once their transformation runs out. Make sure to give them Orders and to keep an eye on them.
 
@@ -2227,10 +2227,10 @@ Clear the Chapter: 50 BEXP
 9
 
 **Allies**\
-![S - Green](https://github.com/user-attachments/assets/888c10ef-d6d3-4944-91d1-fce9b7ab036e) Sephiram\
-![B - Green](https://github.com/user-attachments/assets/9a60d21a-7015-46b6-ac10-4d92fb5835d1) Brom (Can be recruited by being talked with Ike, becomes a yellow unit)\
-![K - Green](https://github.com/user-attachments/assets/3c62b883-4e9d-4606-b8c0-ceb2ef244abf) Kieran (Doesn't need to be talked to, and will be recruited at the end of chapter)\
-![N - Green](https://github.com/user-attachments/assets/3fe9e8a1-53e3-4e18-b2f0-6a16abef18a5) Nephnee (Can be recruited by being talked with Ike, becomes a yellow unit)
+![S-Green](https://github.com/user-attachments/assets/888c10ef-d6d3-4944-91d1-fce9b7ab036e) Sephiram\
+![B-Green](https://github.com/user-attachments/assets/9a60d21a-7015-46b6-ac10-4d92fb5835d1) Brom (Can be recruited by being talked with Ike, becomes a yellow unit)\
+![K-Green](https://github.com/user-attachments/assets/3c62b883-4e9d-4606-b8c0-ceb2ef244abf) Kieran (Doesn't need to be talked to, and will be recruited at the end of chapter)\
+![N-Green](https://github.com/user-attachments/assets/3fe9e8a1-53e3-4e18-b2f0-6a16abef18a5) Nephnee (Can be recruited by being talked with Ike, becomes a yellow unit)
 
 #
 
@@ -2241,7 +2241,7 @@ Beginning of Chapter: 20.000 Gold\
 ![1-White](https://github.com/user-attachments/assets/58e87a21-9fb3-4e43-9907-31a080bf363a) (Chest) - ![Javelin](https://github.com/user-attachments/assets/baefe8f9-a592-4e0f-8267-6586d73a462a) Javelin\
 ![2-White](https://github.com/user-attachments/assets/5081be59-980f-4100-bceb-893a564f6590) (Chest) - ![Short Axe](https://github.com/user-attachments/assets/2d4d4aee-5d39-4c46-a508-ea83d27d499b) Short Axe\
 ![3-White](https://github.com/user-attachments/assets/891e6a35-9be1-4113-a3c5-642035afe28d) (Chest) - ![Steel Lance](https://github.com/user-attachments/assets/09c58f5b-97ba-4951-9f56-98cc616ed76f) Steel Lance\
-![4 - White](https://github.com/user-attachments/assets/0128dd9f-7be3-41ec-9ca3-acbb48e93ddf) (Chest) - ![Counter (Scroll)](https://github.com/user-attachments/assets/4045810c-2298-4b71-9f16-62a2bb7169ba) Counter (Sroll)\
+![4 - White](https://github.com/user-attachments/assets/0128dd9f-7be3-41ec-9ca3-acbb48e93ddf) (Chest) - ![Counter (Scroll)](https://github.com/user-attachments/assets/4045810c-2298-4b71-9f16-62a2bb7169ba) Counter\
 ![5 - White](https://github.com/user-attachments/assets/f7b6cbcb-4fed-4f66-9122-75a0132305e6) (Chest) - ![Statue Fragment](https://github.com/user-attachments/assets/19c25d19-7c47-4e41-b341-bd3d281f4123) Statue Fragment
 
 **Drops by Enemies**\
@@ -2259,7 +2259,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/c8740420-47cb-4c13-97d4-07527d0f22ec) Danomill (Knight)\
+![B-Red](https://github.com/user-attachments/assets/c8740420-47cb-4c13-97d4-07527d0f22ec) Danomill\
 3x Soldiers\
 2x Archers
 
@@ -2288,7 +2288,7 @@ None
 
 #
 
-### Strategy
+### Guide
 
 Before entering the actual map, you'll meet Volke. You'll get the choice to request his services or to refuse him. The option to discuss this with your allies is just an extra cutscene that doesn't contribute to anything. Accept the offer to make him join you. At the end of the chapter, you're also needed to confirm again if you want him in the group indefinitely, to you'll want to also aswer yes. You will get the achievement [A Classic Profession](https://retroachievements.org/achievement/394831).
 
@@ -2371,16 +2371,16 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 ![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) (Mackoya) - ![Master Seal](https://github.com/user-attachments/assets/8b1e3817-d76d-450f-847a-3942e5ba0d28) Master Seal
 
 **Prominent Steals**\
-![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) (Mackoya) - ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer OR ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Iron Bow
+![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) (Mackoya) - ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer
 
 #
 
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/364e79ef-1d6c-43c2-ad63-f4df862776e3) Mackoya (Paladin)\
-![Z-Red](https://github.com/user-attachments/assets/c104a114-1904-4753-b57d-4ffa817b7292) Zihark (Counts as a Vigilante; can be recruited by talking to him with Lethe or Mordecai)\
-![V-Red](https://github.com/user-attachments/assets/c7b763d9-ccba-45bd-bc7b-6fd9ac24871e) 5x Vigilante\
+![B-Red](https://github.com/user-attachments/assets/364e79ef-1d6c-43c2-ad63-f4df862776e3) Mackoya\
+![Z-Red](https://github.com/user-attachments/assets/c104a114-1904-4753-b57d-4ffa817b7292) Zihark (Can be recruited by talking to him with Lethe or Mordecai)\
+5x ![V-Red](https://github.com/user-attachments/assets/c7b763d9-ccba-45bd-bc7b-6fd9ac24871e) Vigilantes\
 3x Soldiers\
 2x Myrmidons\
 3x Knights\
@@ -2431,7 +2431,7 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 
 #
 
-### Strategy
+### Guide
 
 In this Arrive map, all you need to do to clear it is to reach the blue point. You can do this with any unit, Ike is not required for clearing the map.
 
@@ -2506,7 +2506,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/88fb7e08-fd47-4867-a0b4-803f370a1ac8) Seeker (Raven)\
+![B-Red](https://github.com/user-attachments/assets/88fb7e08-fd47-4867-a0b4-803f370a1ac8) Seeker\
 4x Ravens
 
 **Reinforcements**\
@@ -2542,7 +2542,7 @@ None
 
 #
 
-### Strategy
+### Guide
 
 Before starting the chapter, if you go to the base conversations and select "Boy", you'll encounter Sothe as a stowaway in your ship. Accept to take him with you to recruit him. This will also get you the achievement, [Stowaway](https://retroachievements.org/achievement/394891).
 
@@ -2623,7 +2623,7 @@ None
 # Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/b5ab5622-ad13-443f-93e5-2a6a996dc82f) Norris (Sniper)\
+![B-Red](https://github.com/user-attachments/assets/b5ab5622-ad13-443f-93e5-2a6a996dc82f) Norris\
 7x Soldiers\
 3x Halberdiers\
 6x Myrmidons\
@@ -2660,7 +2660,7 @@ None
 
 #
 
-### Strategy
+### Guide
 
 It is suggested to do [The True Lord of Begnion](https://retroachievements.org/achievement/394895) before anything else in this chapter, for the same reason as the other achievement similiar to this one: the amount of BEXP you get in this chapter by deploying Ike only is vastly inferior to the EXP that you can get killing all the enemies on the map. Create a save before starting the map to reload later.
 
@@ -2761,16 +2761,16 @@ None
 ### Items
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/e3ccd59c-b797-46f5-835f-1beed01c54f3) (Building) - ![Spirit Dust](https://github.com/user-attachments/assets/fa3b02fd-798c-4228-94f9-8d7958e0443f) Spirit Dust
-![2-White](https://github.com/user-attachments/assets/afafaec2-a934-4fac-b6d8-120bb79adcfd) (Building) - ![Vantage (Skill)](https://github.com/user-attachments/assets/e4c4cc45-99fa-4bed-acf0-a0f3452357b5) Vantage
+![1-White](https://github.com/user-attachments/assets/e3ccd59c-b797-46f5-835f-1beed01c54f3) (Building) - ![Spirit Dust](https://github.com/user-attachments/assets/fa3b02fd-798c-4228-94f9-8d7958e0443f) Spirit Dust\
+![2-White](https://github.com/user-attachments/assets/afafaec2-a934-4fac-b6d8-120bb79adcfd) (Building) - ![Vantage (Skill)](https://github.com/user-attachments/assets/e4c4cc45-99fa-4bed-acf0-a0f3452357b5) Vantage\
 ![3-White](https://github.com/user-attachments/assets/ab9af707-7714-4e02-bfcb-ed446287de8a) (Building) - ![Secret Book](https://github.com/user-attachments/assets/8024ff32-413d-43db-8380-c615cfae3c71) Secret Book
 
 **Drops by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/a69e2e62-dce1-4c3d-b01a-05d461375f91) (Gashilama) - ![Killer Axe](https://github.com/user-attachments/assets/e8d086b5-ad13-492c-a1bb-c1b61b254a33) Killer Axe
+![B-Red](https://github.com/user-attachments/assets/a69e2e62-dce1-4c3d-b01a-05d461375f91) (Gashilama) - ![Killer Axe](https://github.com/user-attachments/assets/e8d086b5-ad13-492c-a1bb-c1b61b254a33) Killer Axe\
 ![M-Red](https://github.com/user-attachments/assets/4d301fd5-9c5c-4b64-aede-091120ad6aa8) (Makalov) - ![Red Gem](https://github.com/user-attachments/assets/dbe8675f-740c-40cc-92c1-8e924692f101) Red Gem (If you kill him)
 
 **Prominent Steals**\
-![A-White](https://github.com/user-attachments/assets/6dbac436-cc90-4c57-8893-b776f4e3687a) (Lance Knight) - ![Laguz Lance](https://github.com/user-attachments/assets/39748a97-bd3a-4d55-9bf3-f9591b965e53) Laguz Lance
+![A-White](https://github.com/user-attachments/assets/6dbac436-cc90-4c57-8893-b776f4e3687a) (Lance Knight) - ![Laguz Lance](https://github.com/user-attachments/assets/39748a97-bd3a-4d55-9bf3-f9591b965e53) Laguz Lance\
 ![B-White](https://github.com/user-attachments/assets/b89fe5bd-0cc2-445f-b747-1ff784c0d9f7) (Archer) - ![Laguz Bow](https://github.com/user-attachments/assets/74074d52-85ba-410b-a398-1a4f0e126f3d) Laguz Bow
 
 #
@@ -2778,6 +2778,8 @@ None
 ### Enemies
 
 **Units**\
+![B-Red](https://github.com/user-attachments/assets/a69e2e62-dce1-4c3d-b01a-05d461375f91) Gashilama
+![M-Red](https://github.com/user-attachments/assets/4d301fd5-9c5c-4b64-aede-091120ad6aa8) Makalov (Can be recruited by talking to him with Marcia)
 7x Bandits\
 6x Fighters\
 1x Myrmidon\
@@ -2791,6 +2793,32 @@ None
 2x Tigers, next to the boss
 
 **Boss**
+
+![Small_portrait_gashilama_fe09](https://github.com/user-attachments/assets/97358042-3b2e-421e-83f5-dc1d2ed88d06) Gashilama
+
+| **Unit Type** | ![Beorc](https://github.com/user-attachments/assets/7193626f-5807-4bdf-8347-8ca82e736c8e) |
+|:-----|:-----|
+
+| **Berserker Lv 4** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | 39 | 16 | 1 | 10 | 14 | 7 | 11 | 5 | 14 | 16 | 7 |
+
+| **Equipment** | ![Killer Axe](https://github.com/user-attachments/assets/f3d4da93-134d-47d6-8444-abfb9e6a01f1) Killer Axe | ![Vulnerary](https://github.com/user-attachments/assets/b18a885b-d7d9-479e-90ad-9fa91f3cf6b7) Vulnerary |
+|:-----|:-----|:-----|
+
+| **Skills** | None |
+|:-----|:-----|
+
+#
+
+### Achievements
+
+* [Stupid Brother](https://retroachievements.org/achievement/394902)
+* [Sniffing the Truth](https://retroachievements.org/achievement/394901)
+
+#
+
+### Guide
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460478.png">
 
