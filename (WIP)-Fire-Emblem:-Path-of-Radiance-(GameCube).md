@@ -17,7 +17,7 @@
 # Credits
 * Retroachievement set developer: [voiceofautumn](https://retroachievements.org/user/voiceofautumn)
 * RAGuide Author: [PenguGG](https://retroachievements.org/user/PenguGG)
-* [Sprite Resources](https://www.spriters-resource.com/), for the different sprites of weapons, items, icons, and more.\
+* [Sprite Resources](https://www.spriters-resource.com/), for the different sprites of weapons, items, icons, and more.
 * [Fire Emblem Wiki](https://fireemblemwiki.org/), [Serenes Forest](https://serenesforest.net/), and [Fire Emblem Wars of Dragons](https://www.fireemblemwod.com/) for various informations about the game mechanics and the maps.
 
 # Presentation
@@ -65,7 +65,7 @@ _Clear 'Prisoner Release' without alarming the guards_
 _Clear 'The Feral Frontier' while not killing any Laguz_
 </pre></big>
 
-**Chapter 15: The Feral Frontier** - Just like the previous one, it can be difficult if you are also planning on finding all of the items burried in the sand, and recruiting the unit of this chapter. Lethe/Mordecai are obbligatory to recruit Stephan, and maybe a flying unit who can carry them to where he can appear (Marcia, Jill), while Volke and Sothe are necessary, as thieves can find immediately these hidden items when they reach the area where they might be. You'll also need units that can kill Muarim, the more suggested ones being Soren promoted to a Sage with a forged fire tome and also Marcia with a Laguz Spear, both having more than 22 SPD preferably.
+**Chapter 15: The Feral Frontier** - Just like the previous one, it can be difficult if you are also planning on finding all of the items burried in the sand, and recruiting the unit of this chapter, Stephan. No Laguz can be killed, except for the boss of the map, Muarim. Units that can be suggested for this achievement are either Marcia or Jill, because of high movement, flying to avoid the terrain that penalizes movement, and being able to weild the Laguz Lance you'll find in Chapter 14, though a forged Steel Lance can do if you are unable to deal enough damage to Muarim. Lethe/Mordecai are obbligatory to recruit Stephan, and so are Thieves to find the treasures, as they are guaranteed to find the items in the sand when they move in their spaces. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460515.png">
 
@@ -2738,6 +2738,59 @@ _Clear 'A Guiding Wind' on Hard difficulty and make your way into Begnion_
 </pre></big>
 
 ## Chapter 14: Training
+
+### Map
+
+![Map 14](https://github.com/user-attachments/assets/0404aed8-ce58-489b-b206-93da8b7ef194)
+
+**Objective**: Defeat Boss\
+**Defeat**: Ike Dies
+
+**Bonus EXP**\
+Clear the chapter in 5 turns or less: 300 BEXP (-30 for each extra turn)\
+Clear the chapter: 100 BEXP
+
+**Max Units**\
+13 + 1 (Makalov, when recruited)
+
+**Allies**\
+None
+
+#
+
+### Items
+
+**Treasures**\
+![1-White](https://github.com/user-attachments/assets/e3ccd59c-b797-46f5-835f-1beed01c54f3) (Building) - ![Spirit Dust](https://github.com/user-attachments/assets/fa3b02fd-798c-4228-94f9-8d7958e0443f) Spirit Dust
+![2-White](https://github.com/user-attachments/assets/afafaec2-a934-4fac-b6d8-120bb79adcfd) (Building) - ![Vantage (Skill)](https://github.com/user-attachments/assets/e4c4cc45-99fa-4bed-acf0-a0f3452357b5) Vantage
+![3-White](https://github.com/user-attachments/assets/ab9af707-7714-4e02-bfcb-ed446287de8a) (Building) - ![Secret Book](https://github.com/user-attachments/assets/8024ff32-413d-43db-8380-c615cfae3c71) Secret Book
+
+**Drops by Enemies**\
+![B-Red](https://github.com/user-attachments/assets/a69e2e62-dce1-4c3d-b01a-05d461375f91) (Gashilama) - ![Killer Axe](https://github.com/user-attachments/assets/e8d086b5-ad13-492c-a1bb-c1b61b254a33) Killer Axe
+![M-Red](https://github.com/user-attachments/assets/4d301fd5-9c5c-4b64-aede-091120ad6aa8) (Makalov) - ![Red Gem](https://github.com/user-attachments/assets/dbe8675f-740c-40cc-92c1-8e924692f101) Red Gem (If you kill him)
+
+**Prominent Steals**\
+![A-White](https://github.com/user-attachments/assets/6dbac436-cc90-4c57-8893-b776f4e3687a) (Lance Knight) - ![Laguz Lance](https://github.com/user-attachments/assets/39748a97-bd3a-4d55-9bf3-f9591b965e53) Laguz Lance
+![B-White](https://github.com/user-attachments/assets/b89fe5bd-0cc2-445f-b747-1ff784c0d9f7) (Archer) - ![Laguz Bow](https://github.com/user-attachments/assets/74074d52-85ba-410b-a398-1a4f0e126f3d) Laguz Bow
+
+#
+
+### Enemies
+
+**Units**\
+7x Bandits\
+6x Fighters\
+1x Myrmidon\
+2x Archers\
+1x Lance Knight\
+1x Sword Knight\
+2x Mage
+
+**Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/50aff8e6-77a9-41a7-9bfc-03e92c2167b8) When crossing the yellow line:\
+2x Tigers, next to the boss
+
+**Boss**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460478.png">
 
