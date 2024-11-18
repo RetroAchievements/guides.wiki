@@ -3112,9 +3112,9 @@ To the top-left side of the map is Makalov, who can be recruited with Marcia, bu
 _Recruit Makalov_
 </pre></big>
 
-The boss is surrounded by some units, and will even call for reinforcement two Tigers. You don't have to worry about the Tigers, because they won't move even if attacked. The boss will also not move, so first take care of all the other units in his vicinity.
+The boss is surrounded by some units, and will even call for reinforcement two Tigers. You don't have to worry about the Tigers, because they won't move even if attacked. The boss will also not move, so first take care of all the other units in his vicinity. If you want, you can kill the Tigers for some EXP, by either using anything effective against them (Laguz weapons, Fire), or by attacking them from a distance.
 
-The boss himself can be very dangerous due to his Killer Axe, and being a Berserker means that he has an increase in critical chance. You're better off using any unit that can attack from the distance to kill him. Mages will deal more damage to him, because of his low RES, but Bows can work too.
+The boss himself can be very dangerous due to having very high critical chance, both from his Killer Axe and his Berserker class. You're better off using any unit that can attack from the distance to kill him. Mages will deal more damage to him, because of his low RES, but Bows can work too.
 
 Once the boss is killed, the chapter will end, and will earn you [Sniffing the Truth](https://retroachievements.org/achievement/394901).
 
