@@ -287,9 +287,9 @@ _Collect all Lost Items in Stage 1._
 </pre></big>
 
 There are 3 items.
-* Mission 1: When going down the stairs into the smoke-filled emergency escape route, make a left and head to the end of the tunnel to find a cell phone.
-* Mission 2: Before rescuing the first survivor, head backwards into the tunnel. You'll find a wallet behind a car that's parked next to the walkway.
-* Mission 2: After rescuing the second survivor, there will be a stuffed animal up ahead next to a car. You'll have to race a trail of fire (you can't extinguish it) before it reaches the car and blows it up, making it unobtainable.
+* Mission 1: When going down the stairs into the smoke-filled emergency escape route, make a left and head to the end of the tunnel to find a Cell Phone.
+* Mission 2: Before rescuing the first survivor, head backwards into the tunnel. You'll find a Wallet behind a car that's parked next to the walkway.
+* Mission 2: After rescuing the second survivor, there will be a Stuffed Animal up ahead next to a car. You'll have to race a trail of fire (you can't extinguish it) before it reaches the car and blows it up, making it unobtainable.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481225.png">
@@ -300,9 +300,9 @@ _Collect all Lost Items in Stage 2-1._
 </pre></big>
 
 There are 3 items.
-* Mission 2: In the room behind the first survivor, a shoulder bag can be found in the corner behind some breakable boxes.
-* Mission 3: In the room next to the third survivor, there is a cell phone.
-* Mission 4: In the boss room, after defeating Inferno, there is an attache case in the corner across from the final survivor's room.
+* Mission 2: In the room behind the first survivor, a Shoulder Bag can be found in the corner behind some breakable boxes.
+* Mission 3: In the room next to the third survivor, there is a Cell Phone.
+* Mission 4: In the boss room, after defeating Inferno, there is an Attache Case in the corner across from the final survivor's room.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481226.png">
@@ -312,6 +312,11 @@ There are 3 items.
 _Collect all Lost Items in Stage 2-2._
 </pre></big>
 
+There are 3 items.
+* Mission 2: From the starting room, take the last door on the left. Then open the second door on your right, evade the backdraft, and go through the door. There's a document in the room.
+* Mission 2: After breaking through the glass door, you'll see a backdraft door immediately ahead. You'll find a briefcase inside.
+* Mission 3: On your way to the third survivor, you'll enter a large square room that quickly gets overrun by the fire within. Fight your way to the opposite corner, and climb up on the table there to find a PDA.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481227.png">
 
@@ -319,6 +324,12 @@ _Collect all Lost Items in Stage 2-2._
 [Lost Items - Lab. West Wing 5F (4)](https://retroachievements.org/achievement/405731)
 _Collect all Lost Items in Stage 2-3._
 </pre></big>
+
+There are 4 items.
+* Mission 2: In the room with the second survivor, search behind the desk on the opposite side of the room for a Family Snapshot.
+* Mission 2: In the room next to the third survivor, you'll find a Trophy. Mind the exploding lockers on the way out.
+* Mission 4: In the room with the first survivor, there is a Confidential Document in the aisle to the right of the entrance.
+* Mission 4: In the same room, you'll find a Handbag one more aisle to the right of the last item.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481228.png">
@@ -328,6 +339,11 @@ _Collect all Lost Items in Stage 2-3._
 _Collect all Lost Items in Stage 2-4._
 </pre></big>
 
+There are 3 items.
+* Mission 1: On your way through the room with the second survivor, you'll come across a backdraft room in the corner. You'll find a Document inside.
+* Mission 4: After turning on the sprinkler system and exiting the first room, head left. You'll find a DVD-ROM at the end of the hallway.
+* Mission 4: After saving the first survivor, head into the square room filled with gas. Hit the button to activate the ventilation system. There will be a Motherboard tucked into the cubicle immediately behind you.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481229.png">
 
@@ -335,6 +351,12 @@ _Collect all Lost Items in Stage 2-4._
 [Lost Items - Lab. Stairwell (4)](https://retroachievements.org/achievement/405733)
 _Collect all Lost Items in Stage 2-5._
 </pre></big>
+
+There are 4 items.
+* Mission 1: In the room with the first survivor, head up the stairs to find a Wallet.
+* Mission 1: On your way to the third survivor, you'll need to enter a backdraft room, then break through the wall with your axe to enter the next room. Here you'll find a medium robot trapped behind some boxes, guarding a Pendant.
+* Mission 1: After breaking through the second wall, immediately turn right. There is a Laptop straight ahead at the end of the room.
+* Mission 2: In the backdraft room next to Survivor A, you'll find an Attache Case.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481230.png">
@@ -344,6 +366,11 @@ _Collect all Lost Items in Stage 2-5._
 _Collect all Lost Items in Stage 3-1._
 </pre></big>
 
+There are 3 items.
+* Mission 2: As you start the mission, there is a downward ramp immediately ahead of you that will crumble away. Going down the other ramp and coming back up this one will bring you to a Shoulder Bag.
+* Mission 2: On your way from the third survivor to the fourth, you'll find a Suitcase along the railing near the corner.
+* Mission 3: After defeating the boss, turn around so that you're facing away from the stairwell. On your right, you'll find a group of large boxes blocking an entryway. Kick them until they break and head through the door on your left. You'll find your axe in here. Use it to break through the door leading to the reception desk. You'll find a Handbag next to a Juice.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481231.png">
 
@@ -352,6 +379,16 @@ _Collect all Lost Items in Stage 3-1._
 _Collect all Lost Items in Stage 3-2._
 </pre></big>
 
+There are 8 items. Yeesh.
+* Mission 1: Break through the wall on the left side of the U-shaped room, then turn left. You'll find a Mask behind a propane tank.
+* Mission 1: In the fourth cabin on the left side, you'll find a Family Snapshot hidden behind the bed.
+* Mission 2: In the second cabin on the left side, there will be a Pendant in the corner by the chairs.
+* Mission 2: In the narrow central room on the left side, through the breakable wall, you'll find a Music CD.
+* Mission 3: After rescuing the first survivor, turn around and walk along the walls to reach a Suitcase tucked behind some parked cars.
+* Mission 4: Heading through the door after the boss fight, run towards the second car on the right. Grab the Shoulder Bag before the car is thrown on top of it.
+* Mission 4: From the Shoulder Bag, immediately turn around and run to the third car on the left. Grab the Handbag before the car is thrown on top of it.
+* Mission 4: From the Handbag, run between the survivor and the last car on the right. Grab the Stuffed Toy before the car is... well, you get the idea by now.
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481232.png">
 
@@ -359,6 +396,12 @@ _Collect all Lost Items in Stage 3-2._
 [Lost Items - Cruiser Engine Room (4)](https://retroachievements.org/achievement/405736)
 _Collect all Lost Items in Stage 3-3._
 </pre></big>
+
+There are 4 items.
+* Mission 1: In the backdraft room next to the first survivor, you'll find a Briefcase.
+* Mission 1: After rescuing the first survivor, enter the 'h'-shaped room and go through the door straight ahead. A Laptop is hiding among the flames.
+* Mission 2: After leaving the first room, head through the second door on the right to find a Cell Phone.
+* Mission 2: On your way to the survivor, one room in a corner will be a backdraft room. Hidden in the far corner of this room is a Wallet.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481233.png">
