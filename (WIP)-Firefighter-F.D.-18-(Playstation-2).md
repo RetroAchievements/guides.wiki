@@ -23,21 +23,25 @@ Special thanks to Souzooka, both for developing this set and for being there as 
 
 # 3) Walkthrough
 
-[**Step 1: Story Mode**](#step-1-story-mode--total-points-98)
+[**Step 1: Story Mode**](#step-1-story-mode--total-points-189)
 
-Since you will eventually have to play through all four difficulties anyway, you should start your first playthrough on Easy mode.
+While you COULD get three of the four difficulty-based completion achievements simply by playing on Hard, you should start your first playthrough on Easy mode anyway. You'll want the map familiarity first.
 
 ***
 
-[**Step 2: Lost Items**](#step-2-lost-items--total-points-999)
+[**Step 2: Lost Items**](#step-2-lost-items--total-points-50)
 
-You could get all of these in the course of your first playthrough, but it's very unlikely without a walkthrough or manually sweeping every corner of every room. It's easier to do it now that you have unlocked Stage Select. Just remember that you have to complete the entire stage after picking up an item for it to count.
+You could get all of these over the course of your first playthrough, but it's very unlikely without a walkthrough or manually sweeping every corner of every room. It's easier to do it now that you have unlocked Stage Select. Just remember that you have to complete the entire stage after picking up an item for it to count.
 
 ***
 
 [**Step 3: Time Trials**](#step-3-time-trials--total-points-999)
 
-Once you grab all of the lost items, you will unlock a new character: Dean Max McGregor. He is much more powerful than the default Dean - he deals twice as much damage to fire, comes with infinite fire extinguishers and IFEX, and has even more health, with the only drawback being a reduced health regen rate. In other words, he's perfect for trying to get through each level as fast as possible.
+Once you grab all of the lost items, you will unlock a new character: Dean Max McGregor. He is much more powerful than the default Dean - he deals twice as much damage to fire, comes with infinite fire extinguishers and Impulse, and has even more health, with the only drawback being a reduced health regen rate. In other words, he's perfect for trying to get through each level as fast as possible.
+
+***
+
+[**Step 4: Brave Firefighter and Super Play**](#step-4-brave-firefighter-and-super-play--total-points-100)
 
 # 4) The Achievements
 
@@ -45,7 +49,7 @@ Here is a list of every single achievement in the game along with any special ti
 
 ***
 
-## Step 1: Story Mode | **Total points: 98**
+## Step 1: Story Mode | **Total points: 189**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481042.png">
 
@@ -196,6 +200,43 @@ Like Jason, the Bodyguard has two reliable ways to damage him. Also like Jason, 
 _Clear Easy Mode or a higher difficulty mode._
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481173.png">
+
+<big><pre>
+[No More Casualties! (10)](https://retroachievements.org/achievement/405791)
+_Clear Normal Mode or a higher difficulty mode._
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481218.png">
+
+<big><pre>
+[I'm Ending This Right Here, Right Now! (25)](https://retroachievements.org/achievement/405823)
+_Clear Hard Mode._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481172.png">
+
+<big><pre>
+[I Hate Fire! (50)](https://retroachievements.org/achievement/405792)
+_Clear Very Hard Mode._
+</pre></big>
+
+Very Hard mode can be unlocked by completing the story on Hard mode.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481166.png">
+
+<big><pre>
+[Can This Be Called a Multiple Perspective Story? (10)](https://retroachievements.org/achievement/405793)
+_Clear the game on any difficulty with Miss Crimson._
+</pre></big>
+
+Miss Crimson can be unlocked by getting a "Record Time! Gold!" medal for all missions on a single difficulty.
+
+
+***
+
+The following achievements can be earned either at the end of a stage or the end of a campaign, and are pretty self-explanatory.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459425.png">
 
 <big><pre>
@@ -209,7 +250,14 @@ _Complete a stage with rescuing all people unharmed._
 [You Only Firefight Once (2)](https://retroachievements.org/achievement/405796)
 _Complete a stage without using any continues._
 </pre></big>
-    
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459427.png">
+
+<big><pre>
+[A Super Great Friend to All (4)](https://retroachievements.org/achievement/405794)
+_Achieve "Super Play" by achieving a gold record time, not using any firefighter support, and not using any recovery items in a stage._
+</pre></big>
+        
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481045.png">
 
 <big><pre>
@@ -224,52 +272,8 @@ _Rescue 50 people._
 _Achieve 1 million extinguish points._
 </pre></big>
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481173.png">
 
-<big><pre>
-[No More Casualties! (10)](https://retroachievements.org/achievement/405791)
-_Clear Normal Mode or a higher difficulty mode._
-</pre></big>
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481218.png">
-
-<big><pre>
-[I'm Ending This Right Here, Right Now! (25)](https://retroachievements.org/achievement/405823)
-_Clear Hard Mode._
-</pre></big>
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481166.png">
-
-<big><pre>
-[Can This Be Called a Multiple Perspective Story? (10)](https://retroachievements.org/achievement/405793)
-_Clear the game on any difficulty with Miss Crimson._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459427.png">
-
-<big><pre>
-[A Super Great Friend to All (4)](https://retroachievements.org/achievement/405794)
-_Achieve "Super Play" by achieving a gold record time, not using any firefighter support, and not using any recovery items in a stage._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481239.png">
-
-<big><pre>
-[Brave Firefighter (100)](https://retroachievements.org/achievement/405798)
-_Achieve the rank of Hero by, in one campaign playthrough and on the Hard difficulty or higher, obtaining 10 gold record times and no worse times, rescuing all survivors with 45% health or more, using no continues, and obtaining 500,000 extinguish points._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481172.png">
-
-<big><pre>
-[I Hate Fire! (50)](https://retroachievements.org/achievement/405792)
-_Clear Very Hard Mode._
-</pre></big>
-
-## Step 2: Lost Items | **Total points: 999**
+## Step 2: Lost Items | **Total points: 50**
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481224.png">
@@ -385,482 +389,15 @@ _Collect all Lost Items in Stage 4-6._
 
 ## Step 3: Time Trials | **Total points: 999**
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459324.png">
+Stupid template didn't even have the decency to put the achievements in the right order. This will take some doing.
+
+## Step 4: Brave Firefighter | **Total points: 100**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481239.png">
 
 <big><pre>
-[Record Time - Easy - Tunnel (2)](https://retroachievements.org/achievement/405742)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 1._
+[Brave Firefighter (100)](https://retroachievements.org/achievement/405798)
+_Achieve the rank of Hero by, in one campaign playthrough and on the Hard difficulty or higher, obtaining 10 gold record times and no worse times, rescuing all survivors with 45% health or more, using no continues, and obtaining 500,000 extinguish points._
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459325.png">
-
-<big><pre>
-[Record Time - Easy - Lab. West Wing 2F (2)](https://retroachievements.org/achievement/405743)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 2-1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459326.png">
-
-<big><pre>
-[Record Time - Easy - Lab. West Wing 3F (3)](https://retroachievements.org/achievement/405744)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 2-2._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459327.png">
-
-<big><pre>
-[Record Time - Easy - Lab. West Wing 5F (3)](https://retroachievements.org/achievement/405745)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 2-3._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459328.png">
-
-<big><pre>
-[Record Time - Easy - Lab. East Wing 4F (4)](https://retroachievements.org/achievement/405746)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 2-4._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459329.png">
-
-<big><pre>
-[Record Time - Easy - Lab. Stairwell (3)](https://retroachievements.org/achievement/405747)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 2-5._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459330.png">
-
-<big><pre>
-[Record Time - Easy - Cruiser Ballroom (2)](https://retroachievements.org/achievement/405748)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 3-1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459332.png">
-
-<big><pre>
-[Record Time - Easy - Cruiser Engine Room (5)](https://retroachievements.org/achievement/405749)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 3-3._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459334.png">
-
-<big><pre>
-[Record Time - Easy - Plant Control Room (3)](https://retroachievements.org/achievement/405750)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 4-2._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459335.png">
-
-<big><pre>
-[Record Time - Easy - Plant Chemical Warehouse 1 (4)](https://retroachievements.org/achievement/405751)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 4-3._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459337.png">
-
-<big><pre>
-[Record Time - Easy - Plant Tank (4)](https://retroachievements.org/achievement/405752)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 4-5._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459339.png">
-
-<big><pre>
-[Record Time - Normal - Tunnel (3)](https://retroachievements.org/achievement/405753)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459384.png">
-
-<big><pre>
-[Record Time - Normal - Lab. West Wing 2F (3)](https://retroachievements.org/achievement/405754)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 2-1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459385.png">
-
-<big><pre>
-[Record Time - Normal - Lab. West Wing 5F (4)](https://retroachievements.org/achievement/405755)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 2-3._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459343.png">
-
-<big><pre>
-[Record Time - Normal - Lab. East Wing 4F (5)](https://retroachievements.org/achievement/405756)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 2-4._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459345.png">
-
-<big><pre>
-[Record Time - Normal - Cruiser Ballroom (3)](https://retroachievements.org/achievement/405757)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 3-1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459387.png">
-
-<big><pre>
-[Record Time - Normal - Cruiser Engine Room (10)](https://retroachievements.org/achievement/405758)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 3-3._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459348.png">
-
-<big><pre>
-[Record Time - Normal - Plant Storeroom (4)](https://retroachievements.org/achievement/405759)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 4-1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459350.png">
-
-<big><pre>
-[Record Time - Normal - Plant Chemical Warehouse 1 (5)](https://retroachievements.org/achievement/405760)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 4-3._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459389.png">
-
-<big><pre>
-[Record Time - Normal - Plant Production Line (10)](https://retroachievements.org/achievement/405761)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 4-4._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459390.png">
-
-<big><pre>
-[Record Time - Normal - Plant Chemical Warehouse 2 (3)](https://retroachievements.org/achievement/405762)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 4-6._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459354.png">
-
-<big><pre>
-[Record Time - Hard - Tunnel (4)](https://retroachievements.org/achievement/405763)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459356.png">
-
-<big><pre>
-[Record Time - Hard - Lab. West Wing 3F (5)](https://retroachievements.org/achievement/405764)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 2-2._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459392.png">
-
-<big><pre>
-[Record Time - Hard - Lab. West Wing 5F (5)](https://retroachievements.org/achievement/405765)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 2-3._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459393.png">
-
-<big><pre>
-[Record Time - Hard - Lab. Stairwell (5)](https://retroachievements.org/achievement/405766)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 2-5._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459394.png">
-
-<big><pre>
-[Record Time - Hard - Cruiser Cabin (10)](https://retroachievements.org/achievement/405767)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 3-2._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459362.png">
-
-<big><pre>
-[Record Time - Hard - Cruiser Engine Room (10)](https://retroachievements.org/achievement/405768)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 3-3._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459395.png">
-
-<big><pre>
-[Record Time - Hard - Plant Control Room (5)](https://retroachievements.org/achievement/405769)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 4-2._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459365.png">
-
-<big><pre>
-[Record Time - Hard - Plant Chemical Warehouse 1 (10)](https://retroachievements.org/achievement/405770)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 4-3._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459396.png">
-
-<big><pre>
-[Record Time - Hard - Plant Production Line (10)](https://retroachievements.org/achievement/405771)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 4-4._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459397.png">
-
-<big><pre>
-[Record Time - Hard - Plant Chemical Warehouse 2 (4)](https://retroachievements.org/achievement/405772)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 4-6._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459398.png">
-
-<big><pre>
-[Record Time - Very Hard - Lab. West Wing 2F (5)](https://retroachievements.org/achievement/405773)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 2-1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459399.png">
-
-<big><pre>
-[Record Time - Very Hard - Lab. West Wing 5F (10)](https://retroachievements.org/achievement/405774)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 2-3._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459373.png">
-
-<big><pre>
-[Record Time - Very Hard - Lab. East Wing 4F (10)](https://retroachievements.org/achievement/405775)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 2-4._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459375.png">
-
-<big><pre>
-[Record Time - Very Hard - Cruiser Ballroom (5)](https://retroachievements.org/achievement/405776)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 3-1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459377.png">
-
-<big><pre>
-[Record Time - Very Hard - Cruiser Engine Room (25)](https://retroachievements.org/achievement/405777)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 3-3._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459379.png">
-
-<big><pre>
-[Record Time - Very Hard - Plant Control Room (10)](https://retroachievements.org/achievement/405778)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 4-2._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459380.png">
-
-<big><pre>
-[Record Time - Very Hard - Plant Chemical Warehouse 1 (10)](https://retroachievements.org/achievement/405779)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 4-3._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459382.png">
-
-<big><pre>
-[Record Time - Very Hard - Plant Tank (10)](https://retroachievements.org/achievement/405780)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 4-5._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459404.png">
-
-<big><pre>
-[Record Time - Very Hard - Plant Chemical Warehouse 2 (5)](https://retroachievements.org/achievement/405781)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 4-6._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459331.png">
-
-<big><pre>
-[Record Time - Easy - Cruiser Cabin (5)](https://retroachievements.org/achievement/405799)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 3-2._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459333.png">
-
-<big><pre>
-[Record Time - Easy - Plant Storeroom (3)](https://retroachievements.org/achievement/405800)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 4-1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459336.png">
-
-<big><pre>
-[Record Time - Easy - Plant Production Line (5)](https://retroachievements.org/achievement/405801)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 4-4._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459338.png">
-
-<big><pre>
-[Record Time - Easy - Plant Chemical Warehouse 2 (2)](https://retroachievements.org/achievement/405802)
-_Obtain the "Record Time! Gold!" award on the Easy difficulty on Stage 4-6._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459341.png">
-
-<big><pre>
-[Record Time - Normal - Lab. West Wing 3F (4)](https://retroachievements.org/achievement/405803)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 2-2._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459386.png">
-
-<big><pre>
-[Record Time - Normal - Lab. Stairwell (4)](https://retroachievements.org/achievement/405804)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 2-5._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459346.png">
-
-<big><pre>
-[Record Time - Normal - Cruiser Cabin (10)](https://retroachievements.org/achievement/405805)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 3-2._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459388.png">
-
-<big><pre>
-[Record Time - Normal - Plant Control Room (4)](https://retroachievements.org/achievement/405806)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 4-2._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459352.png">
-
-<big><pre>
-[Record Time - Normal - Plant Tank (5)](https://retroachievements.org/achievement/405807)
-_Obtain the "Record Time! Gold!" award on the Normal difficulty on Stage 4-5._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459391.png">
-
-<big><pre>
-[Record Time - Hard - Lab. West Wing 2F (4)](https://retroachievements.org/achievement/405808)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 2-1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459358.png">
-
-<big><pre>
-[Record Time - Hard - Lab. East Wing 4F (10)](https://retroachievements.org/achievement/405809)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 2-4._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459360.png">
-
-<big><pre>
-[Record Time - Hard - Cruiser Ballroom (4)](https://retroachievements.org/achievement/405810)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 3-1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459363.png">
-
-<big><pre>
-[Record Time - Hard - Plant Storeroom (5)](https://retroachievements.org/achievement/405811)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 4-1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459367.png">
-
-<big><pre>
-[Record Time - Hard - Plant Tank (10)](https://retroachievements.org/achievement/405812)
-_Obtain the "Record Time! Gold!" award on the Hard difficulty on Stage 4-5._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459369.png">
-
-<big><pre>
-[Record Time - Very Hard - Tunnel (5)](https://retroachievements.org/achievement/405813)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459371.png">
-
-<big><pre>
-[Record Time - Very Hard - Lab. West Wing 3F (10)](https://retroachievements.org/achievement/405814)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 2-2._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459405.png">
-
-<big><pre>
-[Record Time - Very Hard - Lab. Stairwell (10)](https://retroachievements.org/achievement/405815)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 2-5._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459401.png">
-
-<big><pre>
-[Record Time - Very Hard - Cruiser Cabin (25)](https://retroachievements.org/achievement/405816)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 3-2._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459406.png">
-
-<big><pre>
-[Record Time - Very Hard - Plant Storeroom (10)](https://retroachievements.org/achievement/405817)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 4-1._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459403.png">
-
-<big><pre>
-[Record Time - Very Hard - Plant Production Line (25)](https://retroachievements.org/achievement/405818)
-_Obtain the "Record Time! Gold!" award on the Very Hard difficulty on Stage 4-4._
-</pre></big>
+What makes this achievement so difficult is the need to balance completion speed with earning extinguish points. Extinguish Points, as you may guess, are points you earn for putting out fires. The more fires you put out, the more points you get. But putting out fires will slow you down. Therefore, the key to this challenge is to know how fast you CAN complete a stage so that you know how much time you can spend fighting fires you would otherwise ignore.
