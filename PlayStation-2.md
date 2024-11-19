@@ -4,6 +4,7 @@ List of Guides (Alphabetical)
 |:--|:--|:--|
 |Dragon Quest VIII - Journey of the Cursed King|[Full](Dragon-Quest-VIII-%E2%80%90-Journey-of-the-Cursed-King)|[2721](https://retroachievements.org/game/2721)
 |Ed, Edd, 'n Eddy: The Mis-Edventures|[Full](https://github.com/RetroAchievements/guides/wiki/Ed,-Edd,-'n-Eddy:-The-Mis-Edventures-(PlayStation-2))|[19195](https://retroachievements.org/game/19195)
+|Firefighter F.D. 18|[Full](https://github.com/RetroAchievements/guides/wiki/Firefighter-F.D.-18-(Playstation-2))|[27515](https://retroachievements.org/game/27515)
 |Kao the Kangaroo: Round 2|[Full](https://github.com/RetroAchievements/guides/wiki/Kao-the-Kangaroo:-Round-2-(PS2))|[21016](https://retroachievements.org/game/21016)
 |Shadow Hearts|[[m]](Shadow-Hearts)|[2989](https://retroachievements.org/game/2989)
 |Silent Hill: Shattered Memories|[Full](https://github.com/RetroAchievements/guides/wiki/Silent-Hill:-Shattered-Memories)|[19179](https://retroachievements.org/game/19179)
