@@ -2512,19 +2512,21 @@ This chapter's Bonus EXP requirement consists on never ever being seen by any of
 
 Technically speaking, you can just put Ike in the map, alongside a mounted unit, and transport him to the escape point, and that would qualify you for the Bonus EXP and also for the achievement. However, this strategy can change a lot if you also want the recruitable units and the items present on the map, also based on what characters you have available and how strong they are.
 
-As a side note, you only need to speak to Nephee and Brom with Ike to recruit them for the next chapter. Kieran will recruit himself no matter what, and Sephiram is not required to even open his cell to have him escape, though making him escape by rescuing him would count for the BEXP.
+As a side note, you only need to speak to Nephee and Brom with Ike to recruit them for the next chapter. Kieran will recruit himself no matter what, as long as you open the cage, and Sephiram is not required to have him escape, though making him escape would count for the BEXP.
 
 Below is an example of clearing the map with stealth, while also recruiting all the units and finding all the treasures.
 
 [Video Guide](https://www.youtube.com/watch?v=NkGHkA9MlQ4)
 
-Requirements for this solution:
+Requirements:
 * Ike, to recruit the 2 units that require speaking with him;
-* Volke, to open the cages and the Chests;
-* One of your strongest unit, to kill the boss of the map. This can be Soren with high enough SPD, Boyd with an Hammer, Mia with an Armorslayer with enough STR. They'll be assisted by the mounted unit who will carry them to the boss, while also dealing damage to them, so it needs to be the strongest one (Titania or Oscar).
-* All of your mounted units for each of the unit to carry through the map (Titania, Oscar, Marcia).
+* Volke, to open the cages and the chests;
+* One of your strongest unit, to kill the boss of the map. This can be Soren with a forged Tome, Boyd with an Hammer, Mia with an Armorslayer (with enough STR). They'll be transported by a mounted unit who will also help them defeat the boss (Oscar, Titania).
+* All of your mounted units, for each of the unit that they will carry throughout the map (Titania, Oscar, Marcia).
 
-Following this guide will get you the BEXP for completing the level in stealth and all the items in the chapter. Always highlight the Soldiers' attack range, or count 7 spaces of distance from them, and be patient about where to move. You may also need to make some changes to your team, depending on what you have.
+Always highlight the Soldiers' attack range, or count 7 spaces of distance from them.\
+Have patience, and if you need to do anything, calculate the Soldiers' positioning and where they can move, and act accordingly.\
+
 
 When you've successfully completed this chapter in stealth, you'll get the achievement [Solid Ike](https://retroachievements.org/achievement/394830).
 
@@ -3234,7 +3236,7 @@ _Clear 'The Feral Frontier' after obtaining all the desert treasures_
 
 It is not suggested to do everything in one go here, as that would require units to have specific stats and promotion, and a precise plan to make it happen. To make things simpler, you may make a save before entering the map, find all of the treasures in the map, recruit Stefan, and clearing the map as usual; then reload the save, clearing the map again by defeating Muarim only, while also finding any items you're interested and recruiting Stefan. This way, you won't need much preparation for this, making this more possible based on the units' stats and equipment.
 
-To recruit Stefan, you need to move either Lethe or Mordecai to the green space to the top-right of the map, triggering an encounter with him. You can not drop either of them in the space, they need to move in that space for the scene to happen. After the scene, you'll recruit him, and earn the achievement [Hidden Swordsmaster](https://retroachievements.org/achievement/394907).
+To recruit Stefan, you need to move either Lethe or Mordecai to the green space to the top-right of the map, triggering an encounter with him. You can not drop either of them in the space, they need to move in that space for the scene to happen. If you were to move anyone else in that space, you will only get his weapon, the Vague Katti. After the scene, you'll recruit him, and earn the achievement [Hidden Swordsmaster](https://retroachievements.org/achievement/394907).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460509.png">
 
@@ -3243,7 +3245,9 @@ To recruit Stefan, you need to move either Lethe or Mordecai to the green space 
 _Recruit Stefan_
 </pre></big>
 
-The treasure in the map is all in the sand. In order to find them, a unit needs to move in that space where the item is located. It is not guaranteed to find them immediately, and may take different tries, unless using a Thief/Assassin, who are guaranteed to always find the treasure in the sand. It doesn't matter which one you use, however, Volke is the more resistant and can take or dodge any hits from the enemies, while Sothe can be risky if he has no levels on him. Unless you absolutely want to do everything in one go, you are better off killing all of the Laguz, locate the items (recruit Stefan meanwhile), and clear the map, so that you can get both [Is That an OSRS Reference?](https://retroachievements.org/achievement/394906) and [Hidden Swordsmaster](https://retroachievements.org/achievement/394907) safely, and only need to worry about [Freedom and Peace](https://retroachievements.org/achievement/394905) (while maybe grabbing the necessary in the map).
+The treasure in the map is all in the sand. In order to find them, a unit needs to move in that space where the item is located. It is not guaranteed to find them immediately, and may take different tries, unless using a Thief/Assassin, who are guaranteed to always find the treasure in the sand. It doesn't matter which one you use, however, Volke is the more resistant and can take or dodge any hits from the enemies, while Sothe can be risky if he has no levels on him. Unless you absolutely want to do everything in one go, you are better off killing all of the Laguz, locate the items (recruit Stefan meanwhile), and clear the map, so that you can get both [Is That an OSRS Reference?](https://retroachievements.org/achievement/394906) and [Hidden Swordsmaster](https://retroachievements.org/achievement/394907) safely.
+
+If you've got these achievements, reload the save. This time will be for [Freedom and Peace](https://retroachievements.org/achievement/394905). While doing this, you may also grab some items you're interested and also recruit Stefan. You at the least would want to get the Guard skill, the Boots, and the Physic.
 
 Below is an example of how to clear the map while going for all of the BEXP possible, while also getting Physic, Boots, Guard, and Stefan.
 
