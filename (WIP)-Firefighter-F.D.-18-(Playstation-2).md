@@ -99,7 +99,7 @@ The burning shirts should be defended against using your wide nozzle hose. Once 
 _Defeat Firestorm._
 </pre></big>
 
-Firestorm is comprised of three tornadoes that will gradually pull you towards them. You will not be able to escape their pull while you're spraying, so if you're getting too close to the center, stop shooting and back away.
+Firestorm is comprised of three fire tornadoes that will gradually pull you towards them. You will not be able to escape their pull while you're spraying, so if you're getting too close to the center, stop shooting and back away. Firestorm will also occasionally throw fireballs and flaming chairs in your direction.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481084.png">
 
@@ -108,7 +108,7 @@ Firestorm is comprised of three tornadoes that will gradually pull you towards t
 _Defeat Core/Tentacle._
 </pre></big>
 
-Both tentacles must be defeated before you can attack the core. Defeating one tentacle will change how the other tentacle attacks; just stay out of the gas it shoots and you'll be fine. The core itself will add lightning to the mix once it's vulnerable. If Dean is lit up with a purple glow, you're in the path of the attack.
+Both tentacles must be defeated before you can attack the core. Defeating one tentacle will change how the other tentacle attacks; just stay out of the gas it shoots and you'll be fine. The core itself will add lightning to the mix once it's vulnerable. If Dean is lit up with a purple glow, you're in the path of the attack. On harder difficulties, the walls of the room will also be constantly electrified, making an already narrow arena even smaller.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481085.png">
 
@@ -117,7 +117,7 @@ Both tentacles must be defeated before you can attack the core. Defeating one te
 _Defeat Hellfire._
 </pre></big>
 
-Don't bother to run around the place trying to catch up with Hellfire. Your hose has plenty of range to hit it from almost anywhere on the map. Instead, keep your eyes on your surroundings to dodge the attacks it throws at you from every angle.
+Don't bother to run around the place trying to catch up with Hellfire; it'll just retreat by the time you get into range. Instead, keep your eyes on your surroundings to dodge or defend against the attacks it throws at you from every angle. On harder difficulties, you'll be under near-constant attack no matter where Hellfire has popped up. Keep your hose spraying, and be ready to switch to the wide nozzle to protect yourself when you see the glowing lights near the railing.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481086.png">
 
@@ -135,7 +135,7 @@ The biggest threat Death Pyre poses is standing in the fires it leaves behind. J
 _Defeat Helldriver._
 </pre></big>
 
-Three cars exploding as they pinball around the arena. Keep your eyes on the ground near them; if you see a bright light forming, that's a sign that they're going to shoot a quick explosion in that zone and propel in the opposite direction. Use your Impulse to take them out from a safe distance and to do piercing damage multiple times.
+Helldriver takes the form of three burning cars constantly exploding as they pinball around the arena. Keep your eyes on the ground near them; if you see a bright light forming, that's a sign that they're going to shoot a quick explosion in that zone and propel in the opposite direction. If two cars roll to a stop next to each other, use your Impulse to do piercing damage to both of them at once.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481139.png">
 
@@ -174,7 +174,7 @@ Fatal Pulse has three different attacks.
 _Defeat Blister Flare._
 </pre></big>
 
-Blister Flare's main attack is to send explosive barrels down the lanes, which will explode soon after they stop rolling. You want to get at least two squares away before they blow up to be safe. Don't get too close to Blister Flare, or it will send a barrel from off to the side to chase you away. It can also attack with lightning, which comes in two different forms. If two or three targets are still alive, it will send a single bolt down on your position - you want to move out of the way. If only one target remains, it will send a circle of bolts to surround you - you do NOT want to move.
+This is basically Bomberman. Blister Flare's main attack is to send explosive barrels down the lanes, which will explode soon after they stop rolling. You want to get at least two squares away before they blow up to be safe. It can also attack with lightning, which comes in two different forms. If two or three targets are still alive, it will send a single bolt down on your position - you want to move out of the way. If only one target remains, it will send a circle of bolts to surround you - you do NOT want to move. Blister Flare is also extremely weak to the fire extinguisher.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481154.png">
 
@@ -204,7 +204,7 @@ _Defeat Bodyguard._
 </pre></big>
 
 Like Jason, the Bodyguard has two reliable ways to damage him. Also like Jason, charging your Impulse does not affect how much damage you do.
-1. **The Bullfighter:** Getting far enough away from the Bodyguard will prompt him to charge at you with a body tackle; dodge step out of the way at the last second to avoid getting hit. Then quick face him and blast him for a small chunk of damage.
+1. **The Bullfighter:** Getting far enough away from the Bodyguard will prompt him to charge at you with a body tackle; dodge step out of the way at the last second to avoid getting hit. Then quick face him and blast him for a small chunk of damage. I don't recommend this tactic, but it's there.
 2. **Bob and Weave:** Getting close enough to the Bodyguard will cause him to throw either one or two punches at you. Dodge-step away from him, then quickly turn and blast him. This has a high chance of doing a huge chunk of damage to him.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481219.png">
