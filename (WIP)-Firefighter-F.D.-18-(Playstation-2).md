@@ -16,7 +16,7 @@
 
 # 2) Introduction
 
-Welcome to Firefighter F.D. 18, a criminally underrated PS2 game developed and published by Konami in 2004.  A fire outbreak in a tunnel under Interstate 45 is just the start of a serial arson case that soon spreads across the city. You are Dean McGregor, a firefighter. You fight fires.
+Welcome to Firefighter F.D. 18, a criminally underrated PS2 game developed and published by Konami in 2004.  A fire outbreak in a tunnel under Interstate 42 is just the start of a serial arson case that soon spreads across the city. You are Dean McGregor, a firefighter. You fight fires.
 
 Plot twist: The fires fight back. These fires are not content with just sitting there while you blast them with your fire hose. Some of them will actually attack you with scattered embers, spreading conflagrations, and sudden explosions. And then there are the bosses of each stage. Yes, boss fights in a firefighting game, with health meters and all. Each one will try to end your career in their own unique ways while you do your best to survive and snuff them out first.
 
