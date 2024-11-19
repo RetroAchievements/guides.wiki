@@ -58,6 +58,7 @@ The ultimate test of your abilities. You'll have to utilize the time trial route
 * Survivors are always present on the map, not just when the game is telling you where they are. Keep this in mind when routing out your time trials.
 * Spamming your quickstep is NOT faster than running.
 * You can interrupt anything you're doing by quickstepping.
+* You don't need to activate the ventilation in every gas-filled room. In fact, you can get away with running for a step or two, then walking for a step or two, and repeating this until you reach your destination.
 * The large, blocky robots can be defeated instantly with explosives. Dean Max McGregor has three water-activated bombs. Otherwise, swing the axe twice, then back away until they stop spinning. Repeat three times. Their electric attack can be dodged by crouching.
 
 ***
@@ -582,4 +583,4 @@ using no continues, and obtaining 500,000 extinguish points._
 
 What makes this achievement so difficult is the need to balance completion speed with earning extinguish points. Extinguish Points, as you may guess, are points you earn for putting out fires. The more fires you put out, the more points you get. But putting out fires naturally means you will slow down. Therefore, the key to this challenge is to know how fast you CAN complete a stage so that you know how much time you can spend fighting fires that you would otherwise ignore.
 
-Ten gold medals means you'll have to play the campaign all the way through the end of 4-1.
+Ten gold medals means you'll have to play the campaign all the way through the end of 4-1. That doesn't mean you need to have your 500,000 points by the end of 4-1, but that's around the point where the difficulty starts to skyrocket. If you need to go even further to get your needed score, you'll still have to fulfill all the other criteria of reaching the rank of Hero - Gold times only, rescue survivors with 45% or more health left, and no continues.
