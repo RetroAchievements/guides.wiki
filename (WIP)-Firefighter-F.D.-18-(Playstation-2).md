@@ -52,7 +52,7 @@ The ultimate test of your abilities. You'll have to utilize the time trial route
 
 * Don't be afraid to just run through small fires. The damage you take will heal back over time (unless you're wearing a tuxedo).
 * Rescuing a survivor will pause the clock, but your health will continue to regen. Take advantage of this when you've taken too much fire damage.
-* You have about one second of invincibility after going through a door or rescuing a survivor.
+* You have about one second of invincibility after going through a door, rescuing a survivor, or using your Support attack.
 * The wide nozzle is a defensive weapon, mainly for stopping attacks from red fires. The narrow nozzle is for offense and range.
 * The extinguisher does more damage than your hose. Impulse is for clearing paths. Support attack is for emergencies, stopping time, and boss fights.
 * Survivors are always present on the map, not just when the game is telling you where they are. Keep this in mind when routing out your time trials.
@@ -524,6 +524,8 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 
 * Mission 1: In the starting room, just go through the door. There's no need to activate the fans.
 * Mission 1: After rescuing the second survivor, enter the next room through the door on the left to start closer to the ventilation system.
+* Mission 2: After rescuing the second survivor, go down the stairs to find another survivor.
+* Mission 3: On your way to the first survivor, go up the stairs to rescue a survivor.
 
 ### Stage 2-5 | Gold time - 6:20
 
@@ -531,11 +533,17 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 |---|---|---|---|
 |<p align=center>3</p>|<p align=center>4</p>|<p align=center>5</p>|<p align=center>10</p>|
 
+* Mission 1: After entering the second room, head along the path to the right to find a survivor in the back room.
+* Mission 1: In the backdraft room, look behind the lockers for a key. This will unlock the door in front of the jetfire, rather than needing to break it down with the axe.
+* Mission 2: At the fork past the propane tanks, go left first to rescue Survivor C. Then after opening the security doors, head into the room straight across to pick up another survivor early.
+
 ### Stage 3-1 | Gold time - 4:10
 
 |![](https://media.retroachievements.org/Badge/459330.png)|![](https://media.retroachievements.org/Badge/459345.png)|![](https://media.retroachievements.org/Badge/459360.png)|![](https://media.retroachievements.org/Badge/459375.png)|
 |---|---|---|---|
 |<p align=center>2</p>|<p align=center>3</p>|<p align=center>4</p>|<p align=center>5</p>|
+
+* If you're playing as the default Dean (for some reason), you won't have an axe for this stage. You can still break the large boxes by kicking them 9 times.
 
 ### Stage 3-2 | Gold time - 9:50
 
@@ -543,11 +551,18 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 |---|---|---|---|
 |<p align=center>5</p>|<p align=center>10</p>|<p align=center>10</p>|<p align=center>25</p>|
 
+* Mission 1: The other survivors are in the first room on the right, the third room on the right, and the first room on the left.
+* Mission 2: The other survivors are in the first room in the middle, the third room on the right, the fourth room on the right, and the fourth room on the left.
+* Mission 3: If you're hurting for health, there's a First Aid Kit SP hiding in the fires beyond the second survivor.
+
 ### Stage 3-3 | Gold time - 16:00
 
 |![](https://media.retroachievements.org/Badge/459332.png)|![](https://media.retroachievements.org/Badge/459387.png)|![](https://media.retroachievements.org/Badge/459362.png)|![](https://media.retroachievements.org/Badge/459377.png)|
 |---|---|---|---|
 |<p align=center>5</p>|<p align=center>10</p>|<p align=center>10</p>|<p align=center>25</p>|
+
+* You'll be forced to crouch under broken ceilings throughout this stage. Once you're under an object, let go of the crouch button and spam a d-pad button to try and equip something else. This will cause you to instantly stand up the moment you're clear of the obstruction, saving you half a second each time.
+* Mission 3: Start by heading through the door in the corner behind you. The other ways are dead ends for now.
 
 ### Stage 4-1 | Gold time - 4:10
 
@@ -555,11 +570,28 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 |---|---|---|---|
 |<p align=center>3</p>|<p align=center>4</p>|<p align=center>5</p>|<p align=center>10</p>|
 
+* Mission 1: If you think health might be an issue in the future, after rescuing the second survivor, go around the loop to find a first aid kit.
+* Mission 1: After rescuing the third survivor, use your hose or Impulse to knock down the wall next to the second fire vent to make it a safe floor.
+* Mission 2: After rescuing Survivor B, head straight down the corridor to the end to find an unmarked survivor.
+* Tri-Blade: After spinning around twice, Tri-Blade will start throwing fireballs everywhere and you'll have a hard time seeing. Your Support attack is perfect for surviving against this attack.
+
 ### Stage 4-2 | Gold time - 5:50
 
 |![](https://media.retroachievements.org/Badge/459334.png)|![](https://media.retroachievements.org/Badge/459388.png)|![](https://media.retroachievements.org/Badge/459395.png)|![](https://media.retroachievements.org/Badge/459379.png)|
 |---|---|---|---|
 |<p align=center>3</p>|<p align=center>4</p>|<p align=center>5</p>|<p align=center>10</p>|
+
+If any level needs a walkthrough, it's this one.
+1. Turn around and hug the left wall until you hit an elevator. Ride it up to find the first survivor.
+2. Continue forward onto the platform ahead of you. Hit the button on the front to cross to the other side where the second survivor is waiting.
+3. Turn left at the end of the stairs and move to the elevator. The third survivor is to your right after you ride it up.
+4. Turn around and carefully pass through the jetfire section to the next elevator. The fourth survivor is at the end.
+5. Hit the button on your left, then cross the beam to the other side. Head left and to the end to press the button to call the elevator. Ride it up.
+6. Go straight and hit the button on the pillar to call the platform. Hop on and press the button on the right side to cross to a different section. Ride the elevator down to the fifth survivor.
+7. Push the button at the end to move a small platform into place. Go back up the elevator, then back onto the platform, and hit the right button.
+8. Turn left off the platform and follow the walkway to the end, then fall down to reach the sixth survivor.
+9. Ride the elevator up, then onto the platform to cross the gap. Go through the left opening and hit the button to move another walkway into place.
+10. Go through the right opening on the platform this time to reach a new lift. Head left to reach the final survivor.
 
 ### Stage 4-3 | Gold time - 9:50
 
@@ -567,11 +599,20 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 |---|---|---|---|
 |<p align=center>4</p>|<p align=center>5</p>|<p align=center>10</p>|<p align=center>10</p>|
 
+* On harder difficulties, many rooms will become smoky, making it impossible to see anything. Crouching will let you see through the darkness.
+* Blister Flare: Don't be afraid to use your Support attack just to clear out some fires on the ground. This fight can get pretty crazy and you want nice, cool stone beneath your feet.
+
 ### Stage 4-4 | Gold time - 11:40
 
 |![](https://media.retroachievements.org/Badge/459336.png)|![](https://media.retroachievements.org/Badge/459389.png)|![](https://media.retroachievements.org/Badge/459396.png)|![](https://media.retroachievements.org/Badge/459403.png)|
 |---|---|---|---|
 |<p align=center>5</p>|<p align=center>10</p>|<p align=center>10</p>|<p align=center>25</p>|
+
+* Mission 2: The large robot guarding the door to the first survivor can be one-shot by activating a bomb near it.
+* Mission 2: There's a wall along the right side that can be chopped through for a quick shortcut to the security button. Your crew will let you know when you're near it. But if you take this shortcut, you'll need to clear the hallway leading to the second survivor before you rescue the first one - his health meter drops fast.
+* Mission 3: On the way to the second survivor, you'll find a backdraft room that has a security button inside. On harder difficulties, save this room for AFTER you rescue the second survivor. It spawns a red fire that, when put out, makes it impossible to see the upcoming gauntlet of falling objects.
+* Mission 3: In the room with the third survivor, just ignore the fire and run to him, then run to the escape vent. Your invincibility frames will protect you.
+* Cremator: If you have to choose between getting hit by a flame or a falling weight, take the falling weight. It deals little damage and has no knockback.
 
 ### Stage 4-5 | Gold time - 3:10
 
@@ -579,11 +620,16 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 |---|---|---|---|
 |<p align=center>4</p>|<p align=center>5</p>|<p align=center>10</p>|<p align=center>10</p>|
 
+* See my tips for the bosses in Step 1. The only thing that changes between difficulties is their health pool and damage.
+
 ### Stage 4-6 | Gold time - 3:20
 
 |![](https://media.retroachievements.org/Badge/459338.png)|![](https://media.retroachievements.org/Badge/459390.png)|![](https://media.retroachievements.org/Badge/459397.png)|![](https://media.retroachievements.org/Badge/459404.png)|
 |---|---|---|---|
 |<p align=center>2</p>|<p align=center>3</p>|<p align=center>4</p>|<p align=center>5</p>|
+
+* Go right at the burning intersection to progress.
+* Activate the bombs near the large boxes from a large distance to give them enough time to clear your path.
 
 ## Step 4: Brave Firefighter | **Total points: 100**
 
