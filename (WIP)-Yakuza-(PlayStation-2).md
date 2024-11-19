@@ -46,11 +46,12 @@ This is meant as just a quick primer on a few things to know before you play. I 
 * [Japanese names](https://en.wikipedia.org/wiki/Japanese_name) are typically written with the family name first and the given name second. The localizations typically write them in the English order - for example, the main character is known as Kazuma Kiryu.
   * That's why in games without dubs in the series, you will hear the voice actor say "Kiryu Kazuma," but the subtitles will say "Kazuma Kiryu."
 * When addressing someone in Japanese, you usually call them by their family name and add an [honorific](https://en.wikipedia.org/wiki/Japanese_honorifics) to the end. 
-  * In the dub, most characters call Kiryu by his given name, Kazuma.
-  * Which honorific you choose depends on the relationship between yourself and the person you're talking to. "San" is the most common one, used for adults of similar standing to yourself. 
+  * In the dub, most characters call Kiryu by his given name, Kazuma. In Japanese, this would be overly familiar, except perhaps for close friends like Yumi, or Kiryu's father figure Fuma.
+  * Which honorific you choose depends on the relationship between yourself and the person you're talking to. "San" is the most common one, used for adults of similar standing to yourself.
+  * "Kun" is used for men who are younger and/or of lower standing, or for young boys.
   * "Chan," used frequently by Majima, is typically used for young girls, close friends, or lovers. Basically, he's trying to get under Kiryu's skin by being disrespectful to him.
   * "Aniki" means something like "big brother." It can be used as an honorific or just by itself. In Yakuza, it typically means a mentor who's not too much older than you.
-  * "Oyabun" means something like "boss" or "godfather." It can also be used as an honorific or by itself. Later localizations would just translate this into "boss," so it seems a little out of place, especially with the English dub.
+  * "Oyabun" means something like "boss" or "godfather." It can also be used as an honorific or by itself. Later localizations would just translate this into "boss," so it seems very out of place in the English dub.
 
 ## Kamurocho
 
@@ -59,7 +60,36 @@ Kamurocho is a fictionalized version of the [Kabuki-cho](https://en.wikipedia.or
 
 ![](https://static.wikia.nocookie.net/yakuza/images/e/ea/Map.jpg/revision/latest?cb=20180209114511)
 
-This is a map of Kamurocho, courtesy of Yakuza Wiki. The S marks on the map denote phone booths, used for saving your game. The T marks denote taxis, and the C mark denotes the Coin Lockers. 
+This is a map of Kamurocho, courtesy of Yakuza Wiki. The S marks on the map denote phone booths, used for saving your game. The T marks denote taxis, and the C mark denotes the Coin Lockers.
+
+### Locker Keys
+
+Starting in chapter 4, there will be a set of 50 Locker Keys scattered around Kamurocho. Some are located within certain story segments, some are rewards from Missions, and **several are missable,** so be careful. I'll make sure to note missable locker keys in the story guide.
+
+Locker Keys by Chapter:
+
+<details>
+<summary>
+  
+  #### Chapter 4 Keys
+  
+  </summary>
+
+
+</details>
+
+<details>
+<summary>
+  
+  #### Locker Keys By Number
+  
+  </summary>
+
+
+
+
+</details>
+
 
 ## The Tojo Clan
 
@@ -298,6 +328,16 @@ There are also in-game character profiles that are usually a little more sparse,
 
 ### Upgrades
 
+Good upgrades to go for first:
+
+
+* Shin Level 3: Ultimate Weapon
+  * This will allow you to do a Heat Action with many weapons, which can be very powerful. Either grab a weapon off the battlefield or out of your inventory, and you have a powerful and consistent Heat Action at your Disposal.
+* Gi Level 3: Kick Combo
+  * This adds a fourth hit to your Rush Combo - a powerful kick. This kick does great damage and can even break guards, making it a very powerful combo tool.
+* Shin Level 6: Hunt and Kill
+  * This is the Heat Action where you hit someone on the ground. It's probably the easiest, most consistent, and safest Heat Action in the game, so it's a must-have for increasing your XP output.
+
 #### Shin
 
 
@@ -309,9 +349,25 @@ Level 2
 ---
 Level 3
 
-* Ultimate Weapon: When holding a weapon in Heat Mode, you can press Triangle to do a Heat Attack.
+* Ultimate Weapon: When holding a weapon in Heat Mode, you can press Triangle to do a Heat Action.
 
 ---
+Level 4
+
+* Rigid Knowledge: During Heat Mode, you become harder to knock down.
+
+---
+Level 5
+
+* Iron Mind: It takes longer to deplete the Heat gauge.
+
+---
+Level 6
+
+* Hunt and Kill: In Heat Mode, when your opponent is down on the ground, press Triangle to do a Heat Action. It changes when your HP is low.
+
+---
+Level 7
 
 #### Gi
 
@@ -327,20 +383,43 @@ Level 3
 * Escape Grade 2: It becomes easier to escape from grabs by mashing Cross.
  
 ---
+Level 4
+
+* Heat Hold Combo: During Heat Mode, you have a new, powerful Square combo when grabbing an enemy.
+
+---
+Level 5
+
+* Hold Grade 2: It becomes harder for enemies to break out of your grab.
+
+---
+Level 6
+
+* Escape Grade 3: It becomes easier to escape from grabs by mashing Cross.
 
 #### Tai
 
 ---
 Level 2
 * Heat Force: During Heat mode, your attack power increases.
-* Strength Reinforcement 1: The max capacity of your HP gauge increases.
+* Strength Reinforcement 1: Increases your Max HP.
 
 ---
 Level 3
 
-* Strength Reinforcement 2: The max capacity of your HP gauge increases.
+* Strength Reinforcement 2: Increases your Max HP
 
 ---
+Level 4
+
+* Dodge Grade 2: Increases your dodge distance.
+* Strength Reinforcement 3: Increases your Max HP.
+
+---
+Level 5
+
+* Strength Reinforcement 4: Increases Max HP
+* Quick Stand: You can get up more quickly by repeatedly pressing all 4 buttons and moving the analog stick.
 
 
 ## Achievement Set Tips
@@ -478,6 +557,8 @@ After defeating Yuya, Kazuki, the bar's owner, will invite Kiryu inside. Inside 
 _[Normal+] Complete Chapter 2._
 </pre></big>
 
+---
+
 ### Chapter 3: Funeral of Fists
 
 The Chapter opens with Shimano learning that Kiryu has returned and giving some feedback to his subordinates. Next, Shinji will fill you in on the plan to meet Fuma. Next, we have a stealth section.
@@ -536,6 +617,28 @@ If you're not upgraded, Shimano can be pretty tough. He guards a lot, and it can
 
 After Shimano is defeated, Kiryu will run for it. Glancing back, he sees Nishiki, who gives him a smirk before turning away.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498646.png">
+
+<big><pre>
+[A Funeral of Fists (5)](https://retroachievements.org/achievement/441764)
+_[Normal+] Complete Chapter 3._
+</pre></big>
+
+---
+
+### Chapter 4: Encounter
+
+Running out into the street, Kiryu is seemingly surrounded, until a car with a slightly familiar figure pulls up and Kiryu, having no other option, decides to get in.
+
+Meanwhile in Kamurocho, a young girl watches footage of the funeral brawl.
+
+The driver turns out to be Makoto Date, the same detective that interrogated Kiryu 10 years ago. Date and Kiryu head to a bar to talk. Date explains that after the Dojima case ten years ago, he was demoted to the less prestigious Organized Crime Unit, causing his family to leave him. Date and Kiryu decide to join forces to investigate the 10 billion missing yen and the disappearance of Yumi.
+
+Date even gives Kiryu a cell phone! Unfortunately, you can't use it for saving (that technology is still ~10 years away), but it will come in handy for when people want to give you a call. Kiryu decides to go talk to Reina at Serena.
+
+---
+
+Before we do that, however, the whole of Kamurocho has opened up. There's a boatload of [Missions](#chapter-4-missions) to do, and lots of [Locker Keys](#locker-keys) to find.
 
 ## Step 2: Missions
 
@@ -548,7 +651,7 @@ After Shimano is defeated, Kiryu will run for it. Glancing back, he sees Nishiki
   </summary>
 
 
-* First Available In: 
+* Location: 
 * Requires:
 
 </details>
@@ -564,9 +667,469 @@ After Shimano is defeated, Kiryu will run for it. Glancing back, he sees Nishiki
   </summary>
 
 
-* First Available In: Chapter 2
+* Location: Theater Square
 * Requires: None
 
 East of the VOLCANO pachinko parlor on the southeast side of Theater Square, there's a lady dressed in pink walking around. If you bump into her, she will accuse Kiryu of molesting her, attracting her "boyfriend" who demands 10,000 yen to not report Kiryu to the police. Refuse to pay, and a fight will ensue. Defeat the yakuza, and you'll get 20,000 yen and 200 XP for your trouble.
 
 </details>
+
+### Chapter 4 Missions
+
+There's a huge amount of missions in Chapter 4, most of which are available from the beginning.
+
+#### Available from the beginning:
+
+<details>
+<summary>
+  
+  #### The Accusation
+  
+  </summary>
+
+
+* Location: Theater North
+* Requires: Suspected Molester
+
+In Theater North, northeast of Theater Square, you'll see three guys swaggering around. They're wearing red, blue, and purple jackets, and are moving in sync. If you run into them, purple guy will take a fall and pretend to be injured. He will demand compensation, but go ahead and say "Why the hell would I pay you?" to start a fight. Defeat them and gain 500 XP for your trouble.
+
+</details>
+
+<details>
+<summary>
+  
+  #### Return of The Accusation
+  
+  </summary>
+
+
+* Location: Theater North
+* Requires: The Accusation
+
+Immediately after clearing The Accusation, you can exit Theater North and immediately come back to find the same guys swaggering about, this time with some weapons. Bump into them again, say "There's no way I'm gonna pay you." and get ready for another fight. Defeat them (using their own weapons, if you'd like) and you'll gain another 500 XP.
+
+</details>
+
+<details>
+<summary>
+  
+  #### Revenge of The Accusation
+  
+  </summary>
+
+
+* Location: Theater North
+* Requires: Return of The Accusation
+
+After clearing Return of the Accusation, you can reload the area. Our familiar group of swaggering dudes has gained a few big guys. Run into them again, and they will demand a million yen. Say "Go fuck yourself." and a fight will start again. The big guys aren't much tougher - dispatch all five and you'll receive 10,000 yen and 500 XP for your trouble.
+
+</details>
+
+<details>
+<summary>
+  
+  #### The Accusation - Afterwards
+  
+  </summary>
+
+
+* Location: Theater North
+* Requires: Revenge of The Accusation
+
+If you're not tired of these clowns by now, reload Theater North one last time. Bump into the purple guy, and he'll politely greet Kiryu before scurrying away, giving you 1000 XP.
+
+
+</details>
+
+<details>
+<summary>
+  
+  #### Yakuza Hater
+  
+  </summary>
+
+
+* Location: West Shichifuku St.
+* Requires: None
+
+Head to the Children's Park on West Shichifuku St., near the Taxi. A guy in a suit will run up to you, asking if you're a Yakuza. Whatever you say, he'll attack you. Defeat him, he'll say "this isn't over," and will run away. You'll gain 200 XP for your trouble.
+
+
+</details>
+
+<details>
+<summary>
+  
+  #### Chase the Pickpocket
+  
+  </summary>
+
+
+* Location: Shichifuku St.
+* Requires: None
+
+North of the Millennium Tower, there's a guy wearing a black jacket and green hat standing in the middle of the road. bump into him, and he will pickpocket you. Follow him east, and he will be standing on the corner of Shichifuku and Park Blvd. (east of the MEB, west of Jewel on the map). Talk to him, and he will run north to Park Blvd. Chase him to the next corner, and he will run east. You'll find him standing next to a telephone pole. Confront him, and he'll show you his "secret assassination arts." Overcome him if you can, and he'll give you your money back and 500 XP.
+
+</details>
+
+<details>
+<summary>
+  
+  #### The Tough Guy
+  
+  </summary>
+
+
+* Location: Park Alley
+* Requires: None
+
+In Park Alley north of the Champion District and south of the Taxi, there's a "Tough Guy" who demands a toll to get by. Say "Yes" to allempt to pass, but then say "Fuck you." when he asks you to pay. This guy has a large health bar, but if you bring a Weapon or two for Heat Actions, he should go down without too much trouble. Defeat him, and you'll gain 10,000 yen and 500 XP.
+
+</details>
+
+<details>
+<summary>
+  
+  #### Unworthy Son
+  
+  </summary>
+
+
+* Location: Park Alley
+* Requires: The Tough Guy
+
+Head to the section of Park Alley that's west of the parking lot. At the north end, there will be an old man who thinks you're his son Kenji. Say "Father?" and the man will tell you to meet him at Children's Park, on West Shichifuku St. Head over there, an you'll see a homelss man in a blue puffer vest. Talk to him, and he'll say the old man ("Gen-san") is being attacked by punks in the Champion District. Head over there and go to the southeast corner of the District to find Gen-san sprawled on the ground. Talk to him, then go find the punks that beat him up. They're located in Park Alley north of the Champion District, where the Tough Guy was. Ask "You the ones that beat up Gen-san?" to start a fight. Once you beat them, head back to the Champion District to find Gen-san's freind, who will give you Gen-san's Family Photo and [Coin Locker Key](#locker-key) #6. He'll explain that the real Kenji went missing as a medical volunteer and is likely dead, but thanks you for giving Gen-san some peace of mind.
+
+You can use the locker key to get the Bungo Shimizu Sword, which has 42 Attack.
+
+</details>
+
+<details>
+<summary>
+  
+  #### Search for the Manuscript
+  
+  </summary>
+
+
+* Location: Champion District
+* Requires: None
+
+At the east end of E Taihei Boulevard, there's a woman in a white jacket who says she dropped her manuscript somewhere in the Champion district. Agree to help her, and head to the southwest corner of the District. It's on the ground in an envelope - simply pick it up and bring it back to her, and she'll reward you with 500 XP.
+
+</details>
+
+<details>
+<summary>
+  
+  #### The Price for a Palm Reading
+  
+  </summary>
+
+
+* Location: S Senryo Ave.
+* Requires: None
+
+Walking down S Senryo Ave, you'll be approached by a "Suspicious Touter" who offers a palm reading. Let him do it, and he'll say that there are lines indicating trouble (my dude, you don't know the half of it). When he offers to tell you haw to avoid this trouble, say "Yeah, tell me." and he will take you to a cafe, where a man named Nakaya will try and sell you a miraculous pendant. Say "No, thanks." twice, and then say "I told you I don't need it." Nakaya's assistant Iwata will attack you, so dispatch him. Once you beat him, choose to "Threaten him" to reveal the location of Nakaya. He is standing about a block north, on the corner. Confront him and select "Don't fuck with me!" to fight him. He's pathetic, so take him down any way you'd like, and he'll give you 30,000 yen, the Lifestone (useless), and 500 XP.
+
+</details>
+
+<details>
+<summary>
+  
+  #### At Good Cafe
+  
+  </summary>
+
+
+* Location: Nakamichi St.
+* Requires: None
+
+If you go to Good Cafe (not Cafe ALps) on Nakamichi St., you'll see a tough guy blocking the door. Talk to the owner, then confront the yakuza. Say "I don't think so" when he tells you to get lost to start a fight. Beat them, and the grateful owner will give you 10,000 yen and 200 XP.
+
+</details>
+
+<details>
+<summary>
+  
+  #### The Handbag Snatcher
+  
+  </summary>
+
+
+* Location: Nakamichi St.
+* Requires: None
+
+While walking down Nakamichi St., you may see a woman get her handbag stolen. Agree to help her, then head to Public Park 3 in the alley between Nakamichi and Tenkaichi St., where you'll find the thief standing by the entrance. Talk to him to begin a fight. He's a bit slippery, so you might want to try a Heat Action with one of the weapons lying around if you're able to. Hand the handbag back to the woman (she's standing in front of Smile Burger, in case you forgot), and you'll receive 10,000 yen and 500 XP.
+
+</details>
+
+<details>
+<summary>
+  
+  #### Smile Burger Catastrophe
+  
+  </summary>
+
+
+* Location: Nakamichi St.
+* Requires: None
+
+In front of Smile Burger on Nakamichi St., you'll see a yakuza harassing an employee, claiming there was a cockroach in his burger. Talk to him again, and say "Stop bothering them!" to trigger a fight. Defeat him, and you'll gen 50,000 yen and 300 XP.
+
+
+</details>
+
+<details>
+<summary>
+  
+  #### UFO Catcher
+  
+  </summary>
+
+
+* Location: Club SEGA, Nakamichi St.
+* Requires: Chase the Pickpocket
+
+
+You're going to want a few free inventory slots (5+) for this Mission. If you need to store items, you can do so in the Item Box at Serena or Stardust.
+
+Head inside the Club SEGA on Nakamichi St. Inside, you'll find an older man struggling at the UFO Catcher. He wants a gold "Dora-yan," which is a dragon wrapped around an orb. Use the UFO Catcher machine next to him to try and grab it.
+
+The UFO Catcher is a little bit janky, but basically the strategy is to wither try and encircle a big part like the dragon's orb or a little part, like the dragon's neck. Hopefully it shouldn't be too hard. If you need to reset the toys' position, you can exit the arcade and re-enter.
+
+If you get a yellow Piyo-chan (the plump bird), keep it as you'll need it for the next step. You can also try and catch the black Dora-yan, but we'll need a specific one a little later, so don't sweat it if you don't.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498693.png">
+
+<big><pre>
+[Gold Dragon (1)](https://retroachievements.org/achievement/441813)
+_Obtain a Gold Dragon from a UFO Catcher machine. Must have one free slot in Inventory._
+</pre></big>
+
+Once you give him the Dora-yan, he'll give you 10,000 yen and 200 XP. Exit and re-enter, and now he's looking for all five varieties of Piyo-chan. You may already have the yellow one, but there are four others: a peach one, a blue one, a black one, and a large yellow one. My best advice is to try and aim for the bottom half / legs, as that seems to be where it can grip the best. Again, if you need to reset the pattern, leave the arcade and re-enter.
+
+Hand all five to him, and he'll give you 30,000 yen and 500 XP.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498684.png">
+
+<big><pre>
+[Piyo-chan (1)](https://retroachievements.org/achievement/441804)
+_Obtain Piyo-chan from a UFO Catcher machine. Must have one free slot in Inventory._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498685.png">
+
+<big><pre>
+[Ukoppiyo (1)](https://retroachievements.org/achievement/441805)
+_Obtain Ukoppiyo from a UFO Catcher machine. Must have one free slot in Inventory._
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498686.png">
+
+<big><pre>
+[Piyo-Sky (1)](https://retroachievements.org/achievement/441806)
+_Obtain Piyo-Sky from a UFO Catcher machine. Must have one free slot in Inventory._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498687.png">
+
+<big><pre>
+[Piyo-Peach (1)](https://retroachievements.org/achievement/441807)
+_Obtain Piyo-Peach from a UFO Catcher machine. Must have one free slot in Inventory._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498688.png">
+
+<big><pre>
+[Huge-Piyo (1)](https://retroachievements.org/achievement/441808)
+_Obtain Huge-Piyo from a UFO Catcher machine. Must have one free slot in Inventory._
+</pre></big>
+
+Finally, exit and re-enter, and a punk will offer you 200,000 yen for a black Dora-yan. You have to catch it now, though, one from earlier won't work. Catch it and give it to him, and as he leaves Kiryu will notice the 200,000 yen was counterfeit.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498692.png">
+
+<big><pre>
+[Black Dragon (1)](https://retroachievements.org/achievement/441812)
+_Obtain a Black Dragon from a UFO Catcher machine. Must have one free slot in Inventory._
+</pre></big>
+
+
+The punk will be standing right outside the arcade, so confront him to get into a fight. Defeat him, and you'll get [Coin Locker Key](#locker-keys) #16, and 1500 XP. You can open locker 16 to gain Musashi's Dagger, a dagger with 25 Attack.
+
+</details>
+
+<details>
+<summary>
+  
+  #### Eat and Run
+  
+  </summary>
+
+
+* Location: Tenkaichi St.
+* Requires: None
+
+Right outside the Akagyu restaurant at the north end of Tenkaichi St., you'll find a clerk arguing with a guy in a green jacket and red cap. The dine-and-dasher will take off east, so follow him. You'll find him standing on the corner of Nakamichi St. and Taihei Blvd. Follow him down Nakamichi St., where you'll find him on the east side of the street slightly north of Smile Burger. He'll run to Public Park 3 in Tenkaichi Alley - confront him there and he'll give up. You'll take him back to the restaurant, where the clerk will give you 30,000 yen and 500 XP.
+
+</details>
+
+<details>
+<summary>
+  
+  #### My Contact Lenses
+  
+  </summary>
+
+
+* Location: Nakamichi Alley
+* Requires: None
+
+East of Ebisu Pawn, there's a guy crouching. Walk past him, and he will get mad, saying you broke his contact lens. He'll demand 200,000 yen - say "I won't pay" to start a fight. Beat him, and he'll give you 20,000 yen and 500 XP.
+
+</details>
+
+<details>
+<summary>
+  
+  #### The Little Match Girl
+  
+  </summary>
+
+
+* Location: E Showa St.
+* Requires: My Contact Lenses
+
+On E Showa St., you'll fins a grl with a white jacket selling matches. Buy some for 100 yen, leave the area, and come back and she'll give you a Macho Cologne and 300 XP. Keep the cologne, as we'll need it for a Mission very soon. 
+
+</details>
+
+<details>
+<summary>
+  
+  #### No. 1 Host
+  
+  </summary>
+
+
+* Location: Pink St.
+* Requires: A cologne item
+
+
+Wearing Macho Cologne, or another cologne item, head north on Pink St. from Showa St. A host will stop you and get really mad for no reason. When he asks you to take off all your clothes, say "No," and he will fight you. Defeat him and you'll gain 300 XP.
+
+(If you say "Yes" when he asks you to take off your clothes, you just give him the equipment Kiryu is wearing. He'll then ask for 10,000 yen, and if you decline will start the fight as usual.)
+
+</details>
+
+<details>
+<summary>
+  
+  #### The Bouncer
+  
+  </summary>
+
+
+* Location: E Showa St.
+* Requires: None
+
+On E Showa St west of Pink St, there's a female club owner standing outside a club named Abunai Room (?). Speak to her, and she says she needs a bouncer. Stand in front of the club and do nothing until a punk walks up. He'll start a fight, so defeat him. Stay in front of the club, and the punk will bring his friend. Defeat them and stay in front of the club, and finally the two punks will return with a third. After defeating them, the owner will return, giving you 20,000 yen and 500 XP.
+
+</details>
+
+<details>
+<summary>
+  
+  #### Stalker
+  
+  </summary>
+
+
+* Location: Nakamichi Alley
+* Requires: None
+
+On the southeast side of Nakamichi Alley, near Pink St., there's a woman who will come up to Kiryu and ask for help with a guy who won't leave her alone. Agree to help her, and confront the man. Tell him "You better fuck off!" and he'll threaten to call some yakuza. Say "Go ahead!" and "I said do it!" to start a fight with 2 punks. Beat them and return to the woman for 30,000 yen and 200 XP.
+
+</details>
+
+<details>
+<summary>
+  
+  #### The Price of a D-Cup
+  
+  </summary>
+
+
+* Location: Alley between Millenium Tower and N Pink St., south of Bacchus/Bantam
+* Requires: None
+
+**MAKE SURE** you choose your options carefully, as there's a missable achievement for this Mission (and it will unlock later Missions)!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498694.png">
+
+<big><pre>
+[The Price of a D-Cup (3)](https://retroachievements.org/achievement/441814)
+_Get information about a Hidden Casino during The Price of a D-Cup Mission._
+</pre></big>
+
+South of Bacchus/Bantam, there is an alley. Head through to the other side, and a cutscene will show a woman being harassed by a drunk guy. Choose "You better watch your mouth," and the guy will leave. She'll invite you for a drink - say "I can't deny an invitation from such a cute lady." to accept the offer. You'll both head to a bar and make conversation. When she asks what you think about her, reply "If you fall for me, you'll only get burned." When the bartender gives you a drink, choose "I don't feel like drinking right now." She'll ask again, but repeat "I don't feel like drinking right now." The bartender will get mad, but still say "I told you I'm not gonna drink." Kiryu will figure the scam out, and the crew will attack him. When the bartender offers you money, **MAKE SURE** to say "Hell no." and then the bartender will tell you about a hidden casino under the ramen shop. This casino is required for a few extra missions, so make sure you learn about it!
+
+
+
+</details>
+
+<details>
+<summary>
+  
+  #### The Golden Lighter
+  
+  </summary>
+
+
+* Location: Champion District
+* Requires: The Little Match Girl
+
+Head to the southeast corner of the Champion district. A man will stop you, asking if you dropped a lighter. Say "I may have dropped it," and choose the plastic lighter. He'll give you [Coin Locker Key](#locker-keys) #28, which contains a Lucky Bracelet, an item that helps you on caberet club dates.
+
+This Mission doesn't seem to count for [Like a Diverted Dragon](https://retroachievements.org/achievement/441825), but the locker key it gives is required, so don't skip it!
+
+</details>
+
+<details>
+<summary>
+  
+  #### Art and Talent 1
+  
+  </summary>
+
+
+* Location: Park Blvd.
+* Requires: None
+
+
+On Park Blvd., you'll come across a man selling paintings. If you have the money, purchase all four of them for a total of 105,000 yen. We'll be able to make a tidy profit on these, so don't worry. After buying them all, you'll get 500 XP.
+
+</details>
+
+<details>
+<summary>
+  
+  #### Collection Call
+  
+  </summary>
+
+
+* Location: Park Blvd.
+* Requires: The Price for a Palm Reading
+
+While walking down Park Blvd., Kiryu may receive a call from a loan collection agency. It seems to happen at the intersection north of the parking lot on Shichifuku St. They will tell him his loan payment is overdue. Say "Is that so..." and then "I don't know about any loan." When they threaten to send someone to collect it, say "I told you I don't know about any loan." Finally, say "There's no way in hell I'll pay," and they will send some goons to find you. Head east on Park Blvd. to find the Debt Collector. Tell him "I don't have it." and he'll start a fight.  Beat him, and he'll give you 20,000 yen and 500 XP.
+
+</details>
+
+
+
+
