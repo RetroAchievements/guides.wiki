@@ -3256,16 +3256,17 @@ Below is an example of how to clear the map while going for all of the BEXP poss
 Requirements:
 
 * Marcia, promoted and equipped with Laguz Lance or a forged Steel Lance, and a Laguz Guard;
-* Soren, promoted and with a forged Fire tome (with one Spirit Dust used);
-* Jill, to transport Lethe/Mordecai, with some Vulneraries to resist the attacks from the Laguz;
+* Soren, promoted and with a forged Fire tome;
+* Jill, to transport Lethe/Mordecai, with some Vulneraries and high enough DEF to resist the Laguz attack;
 * Lethe/Mordecai, for recruiting Stefan;
 * Volke, to grab just the Physic and the Boots (can work as-is, but with more levels he'll survive better);
 * Sothe, optionally, to grab the Guard scroll on the left;
 * You may deploy anyone else to build up support.
 
-Unequip any weapon that anybody may have on them. Always use a Vulneraries while doing nothing, and mind the position anybody who is fragile at the starting point, to avoid gettig killed by a random Laguz.\
-It is better to move both Marcia, while transporting Soren, to the left side of the map, so that they are a little far away from the Cats who are close to transforming, and won't get blocked by them (although it may still happen).\
-The moment that both Volke and Sothe have found the interesed items, and Stefan is recruited, make both Soren and Marcia attack Muarim. Soren's Fire tome is effective against Beast Laguz, especially if forged or with high MAG stat, and Marcia can deal the last damage with the Laguz Lance, or with a forged Lance, if it deals enough damage but with higher accuracy.
+Unequip any weapon that anybody may have on them. Soren and Volke can keep their weapons, so that enemies may prefer attacking the other unit.\
+If your units are damaged, always use a Vulnerary.\
+It is better to move Marcia (while transporting Soren) to the left side of the map, so that it is less probable to be blocked by the enemies (though it may still happen).\
+When you've found all the items and recruited Stefan, send Marcia and Soren to defeat Muarim. You may need to use some BEXP to make them stronger, if need be. \
 
 Simply clearing the map will earn you [Desert Classic](https://retroachievements.org/achievement/394904).
 
