@@ -238,8 +238,6 @@ _Clear the game on any difficulty with Miss Crimson._
 Miss Crimson can be unlocked by getting a "Record Time! Gold!" medal for all missions on a single difficulty.
 
 
-***
-
 The following achievements can be earned either at the end of a stage or the end of a campaign, and are pretty self-explanatory.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/459425.png">
@@ -280,7 +278,7 @@ _Achieve 1 million extinguish points._
 
 ## Step 2: Lost Items | **Total points: 50**
 
-Every stage (except Stage 4-5) has a number of lost items scattered across the map. These are typically found in spots that are out of the way of the survivors you're meant to rescue. If you're going to search for lost items, it's best to do it on Easy mode.
+Every stage (except Stage 4-5) has a number of lost items scattered across the map. These are typically found in spots that are out of the way of the survivors you're meant to rescue. If you're going to search for lost items, it's best to do it on Easy mode. You don't have to collect all of the items in a stage in one run. Lost items already collected can be picked up again, but this has no effect.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481224.png">
 
