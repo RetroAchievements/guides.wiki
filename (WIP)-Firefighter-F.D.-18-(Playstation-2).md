@@ -486,11 +486,16 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 |---|---|---|---|
 |<p align=center>2</p>|<p align=center>3</p>|<p align=center>4</p>|<p align=center>5</p>|
 
+* Firefighting is detrimental in this stage. Is there a fire between you and a survivor? Just run through it.
+
 ### Stage 2-1 | Gold time - 4:50
 
 |![](https://media.retroachievements.org/Badge/459325.png)|![](https://media.retroachievements.org/Badge/459384.png)|![](https://media.retroachievements.org/Badge/459391.png)|![](https://media.retroachievements.org/Badge/459398.png)|
 |---|---|---|---|
 |<p align=center>2</p>|<p align=center>3</p>|<p align=center>4</p>|<p align=center>5</p>|
+
+* Mission 1: As soon as you enter the room with the first group of survivors, turn right and enter the room straight ahead to rescue another survivor early.
+* Inferno: The extinguisher can end this fight in ten seconds.
 
 ### Stage 2-2 | Gold time - 5:20
 
@@ -498,17 +503,27 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 |---|---|---|---|
 |<p align=center>3</p>|<p align=center>4</p>|<p align=center>5</p>|<p align=center>10</p>|
 
+* Mission 1: Head down the path on the right to get the keycard first.
+* Mission 2: Break the box blocking the door on your left and head inside to find a survivor early. Then take the vents to bypass an obstacle-ridden hallway.
+* Angel Flare: Get in close with the extinguisher for maximum damage. When the swarm of burning shirts gets too rowdy, using your support attack will take down a large portion of them even if they're behind you.
+
 ### Stage 2-3 | Gold time - 6:10
 
 |![](https://media.retroachievements.org/Badge/459327.png)|![](https://media.retroachievements.org/Badge/459385.png)|![](https://media.retroachievements.org/Badge/459392.png)|![](https://media.retroachievements.org/Badge/459399.png)|
 |---|---|---|---|
 |<p align=center>3</p>|<p align=center>4</p>|<p align=center>5</p>|<p align=center>10</p>|
 
+* Tiny robots can be kicked to death.
+* Mission 3: Upon reaching the room with the first survivor, make an immediate right towards the next room to rescue a survivor early.
+
 ### Stage 2-4 | Gold time - 9:50
 
 |![](https://media.retroachievements.org/Badge/459328.png)|![](https://media.retroachievements.org/Badge/459343.png)|![](https://media.retroachievements.org/Badge/459358.png)|![](https://media.retroachievements.org/Badge/459373.png)|
 |---|---|---|---|
 |<p align=center>4</p>|<p align=center>5</p>|<p align=center>10</p>|<p align=center>10</p>|
+
+* Mission 1: In the starting room, just go through the door. There's no need to activate the fans.
+* Mission 1: After rescuing the second survivor, enter the next room through the door on the left to start closer to the ventilation system.
 
 ### Stage 2-5 | Gold time - 6:20
 
@@ -604,7 +619,7 @@ Naturally, some stages are better for farming points than others. Below is a bre
 |   |   |   |
 |:--|:--|:--|
 |<p align=center>Stage</p>|<p align=center>Points</p>|<p align=center>Total Points</p>|
-|Stage 1-1|<p align=right>33970</p>|<p align=right>33970</p>|
+|Stage 1|<p align=right>33970</p>|<p align=right>33970</p>|
 |Stage 2-1|<p align=right>85910</p>|<p align=right>119880</p>|
 |Stage 2-2|<p align=right>47020</p>|<p align=right>166900</p>|
 |Stage 2-3|<p align=right>72450</p>|<p align=right>239350</p>|
