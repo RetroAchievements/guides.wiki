@@ -48,9 +48,17 @@ Once you grab all of the lost items, you will unlock a new character: Dean Max M
 
 The ultimate test of your abilities. You'll have to utilize the time trial routes you've created and continue to earn golds over the course of a Hard campaign, but now you'll also have to set aside some time to... fight fires! Gasp!
 
-# 4) The Achievements
+# 4) General Tips and Tricks
 
-Here is a list of every single achievement in the game along with any special tips and tricks to help you get them.
+* Don't be afraid to just run through small fires. The damage you take will heal back over time (unless you're wearing a tuxedo).
+* Rescuing a survivor will pause the clock, but your health will continue to regen. Take advantage of this when you've taken too much fire damage.
+* You have about one second of invincibility after going through a door or rescuing a survivor.
+* The wide nozzle is a defensive weapon, mainly for stopping attacks from red fires. The narrow nozzle is for offense and range.
+* The extinguisher does more damage than your hose. Impulse is for clearing paths. Support attack is for emergencies, stopping time, and boss fights.
+* Survivors are always present on the map, not just when the game is telling you where they are. Keep this in mind when routing out your time trials.
+* Spamming your quickstep is NOT faster than running.
+* You can interrupt anything you're doing by quickstepping.
+* The large, blocky robots can be defeated instantly with explosives. Dean Max McGregor has three water-activated bombs. Otherwise, swing the axe twice, then back away until they stop spinning. Repeat three times. Their electric attack can be dodged by crouching.
 
 ***
 
@@ -72,7 +80,7 @@ Blaze is just a big fire that thinks it deserves to be a boss. Simply spraying i
 _Defeat Inferno._
 </pre></big>
 
-Inferno spawns multiple fire pillars that slowly roam around the cleared paths of the room. Only the big flame at the far corner of the room counts towards damaging it. Keep an eye on your mini-map while you attack the main flame so you don't get hit by the wandering pillars (which you can extinguish).
+Inferno spawns multiple fire pillars that slowly roam around the cleared paths of the room. Only the big flame at the far corner of the room counts towards damaging it. Keep an eye on your mini-map while you attack the main flame so you don't get hit by the wandering pillars (which you can extinguish). If you have an extinguisher, it will turn this fight into a joke.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481044.png">
 
