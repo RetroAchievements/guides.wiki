@@ -1337,7 +1337,7 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 **Drops by Enemies**\
 None
 
-**Prominent Steals**\
+**Notable Steals**\
 None
 
 #
@@ -1440,7 +1440,7 @@ Beginning of chapter - 4x ![Iron Sword](https://github.com/user-attachments/asse
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Zawana) - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword
 
-**Prominent Steals**\
+**Notable Steals**\
 None
 
 #
@@ -1527,7 +1527,7 @@ None
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Steel Axe](https://github.com/user-attachments/assets/8961d63c-f098-4b89-8402-a254f6652d1c) Steel Axe
 
-**Prominent Steals**\
+**Notable Steals**\
 None
 
 #
@@ -1702,7 +1702,7 @@ Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Maijin): ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier): ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
-**Prominent Steals**\
+**Notable Steals**\
 None
 
 #
@@ -1795,7 +1795,7 @@ None
 ![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Sword Knight) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary\
 ![D - White](https://github.com/user-attachments/assets/7a50cb23-9621-4ccf-8426-80217e9f466a) (Myrmidon) - ![Iron Blade](https://github.com/user-attachments/assets/958bb1fe-9675-4ac8-8ecc-76bb23c742cc) Iron Blade
 
-**Prominent Steals**\
+**Notable Steals**\
 None
 
 #
@@ -2030,7 +2030,7 @@ Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
 ![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) (Mage) - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire
 
-**Prominent Steals**\
+**Notable Steals**\
 None
 
 #
@@ -2146,7 +2146,7 @@ None
 ![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) (Priest) - ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
 ![C-White](https://github.com/user-attachments/assets/544ea9cd-b1ab-423d-b24e-4ad413945697) (Priest) - ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
 
-**Prominent Steals**\
+**Notable Steals**\
 None
 
 #
@@ -2292,7 +2292,7 @@ Clear the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 **Drops by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff) - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll
 
-**Prominent Steals**\
+**Notable Steals**\
 None
 
 #
@@ -2438,7 +2438,7 @@ Beginning of Chapter: 20.000 Gold\
 ![C-White](https://github.com/user-attachments/assets/9f5232d2-95c8-4131-8138-747aadfe6716) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key\
 ![D - White](https://github.com/user-attachments/assets/be6735cc-b1c6-413e-8e11-15ad09d0bc70) (Archer) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key
 
-**Prominent Steals**\
+**Notable Steals**\
 None
 
 #
@@ -2557,7 +2557,7 @@ _Clear 'Prisoner Release'_
 
 **Bonus EXP**:\
 Clear the chapter in 7 turns or less: 300 BEXP (-30 for each extra turn)\
-For each Vigilante that survives: 50 BEXP\
+For each enemy Vigilante alive (Zihark counts as a Vigilante): 50 BEXP\
 Clear the chapter: 50 BEXP
 
 **Max Units**\
@@ -2579,7 +2579,7 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 **Drops by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) (Mackoya) - ![Master Seal](https://github.com/user-attachments/assets/8b1e3817-d76d-450f-847a-3942e5ba0d28) Master Seal
 
-**Prominent Steals**\
+**Notable Steals**\
 ![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) (Mackoya) - ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer
 
 #
@@ -2719,7 +2719,7 @@ None
 ![G-White](https://github.com/user-attachments/assets/4c2f7bb8-39a2-47fc-9861-6dd0b794621a) (Raven) - ![Secret Book](https://github.com/user-attachments/assets/76098eb4-1868-467a-9068-20db839b2eb0) Secret Book\
 ![H-White](https://github.com/user-attachments/assets/cad69094-c294-48ac-bdc1-04dd18ab956b) (Raven) - ![Seraph Robe](https://github.com/user-attachments/assets/b96419ee-6c2f-45ca-bc76-b36690a067d3) Seraph Robe
 
-**Prominent Steals**\
+**Notable Steals**\
 ![B-Red](https://github.com/user-attachments/assets/3ee03753-9c02-414b-81ce-523e50716e70) (Seeker) - ![Elixir](https://github.com/user-attachments/assets/a570ffe9-3bff-4b52-8b1d-2dc1e3b79bff) Elixir
 
 #
@@ -2858,7 +2858,7 @@ Clear the chapter: 100 BEXP
 ![A-White](https://github.com/user-attachments/assets/4f28d1b2-b212-4629-9248-55f31fe350e7) (Raven) - ![Coin](https://github.com/user-attachments/assets/6d3fd5a5-5024-465d-80bd-6bde30fab43c) Coin\
 ![B-White](https://github.com/user-attachments/assets/a15da5b1-f08f-487f-822e-8b3214ab4199) (Raven) - ![Coin](https://github.com/user-attachments/assets/13528951-04d3-4810-b557-18300da04877) Coin
 
-**Prominent Steals**\
+**Notable Steals**\
 None
 
 #
@@ -3043,7 +3043,7 @@ None
 ![A-White](https://github.com/user-attachments/assets/6dbac436-cc90-4c57-8893-b776f4e3687a) (Lance Knight) - ![Laguz Lance](https://github.com/user-attachments/assets/39748a97-bd3a-4d55-9bf3-f9591b965e53) Laguz Lance\
 ![B-White](https://github.com/user-attachments/assets/b89fe5bd-0cc2-445f-b747-1ff784c0d9f7) (Archer) - ![Laguz Bow](https://github.com/user-attachments/assets/74074d52-85ba-410b-a398-1a4f0e126f3d) Laguz Bow
 
-**Prominent Steals**\
+**Notable Steals**\
 None
 
 #
@@ -3127,6 +3127,86 @@ _Clear 'Training'_
 
 ## Chapter 15: The Feral Frontier
 
+### Map
+
+![Map 15](https://github.com/user-attachments/assets/64735193-029a-4c4d-884c-c100d2e5f538)
+
+**Objective**: Defeat boss\
+**Defeat**: Ike dies
+
+**Bonus EXP**\
+Clear the chapter in 7 turns or less: 300 BEXP (-30 for each extra turn)\
+For each enemy Laguz alive: 40 BEXP\
+If all the Laguz enemies are alive (except boss): 400 BEXP\
+Clear the chapter: 100 BEXP
+
+**Max Units**\
+14
+
+**Allies**\
+None
+
+#
+
+### Items
+
+**Treasures**\
+All Treasures requires any unit to step on the designated zone of the items for a chance to find them. Thieves/Assassins are guaranteed to find them.\
+![1-White](https://github.com/user-attachments/assets/256a2207-b3af-4016-9b4b-8a66afd94170) (Sand) - ![Coin](https://github.com/user-attachments/assets/5ad3dea9-f7e8-4739-9b8f-84d16e0aa017) Coin\
+![2-White](https://github.com/user-attachments/assets/a2716a52-f628-44e6-bbcd-096aa353e590) (Sand) - ![Guard (Scroll)](https://github.com/user-attachments/assets/d7994bc9-1791-436f-a61e-ff2ff77783af) Guard
+![3-White](https://github.com/user-attachments/assets/11b31090-eb8d-431a-bfe9-a2faa191779c) (Sand) - ![Silver Blade](https://github.com/user-attachments/assets/263efb7e-79db-4eb0-8f28-6c0e85089914) Silver Blade
+![4-White](https://github.com/user-attachments/assets/fb003a07-a2d9-4bb2-8a49-be0961355d57) (Sand) - ![Coin](https://github.com/user-attachments/assets/66b9649b-3d1c-4057-bffa-4a2ee0f312e0) Coin
+![5-White](https://github.com/user-attachments/assets/4c879630-5e25-4f85-91d8-e258c123b710) (Sand) - ![Shine](https://github.com/user-attachments/assets/6a2717a1-f892-469f-bac8-b71d22034ce5) Shine
+![6-White](https://github.com/user-attachments/assets/75499a2b-7237-4b4b-9d96-6d027be59020) (Sand) - ![Physic](https://github.com/user-attachments/assets/9bd3bc4f-30f1-483a-b17e-8ed58a890f7c) Physic
+![7-White](https://github.com/user-attachments/assets/468dac9f-b2f5-4149-9b8b-14115353e4c7) (Sand) - ![Boots](https://github.com/user-attachments/assets/2f8bcb33-0473-4070-88a8-207c0df51657) Boots
+![8-White](https://github.com/user-attachments/assets/636a9681-b8ac-447e-97c9-0b16e187d223) (Sand) - ![Statue Fragment](https://github.com/user-attachments/assets/fab0f634-0a13-4ea3-a3e0-4aca01df27fa) Statue Fragment
+![9-White](https://github.com/user-attachments/assets/a825824a-a9f3-488d-924d-65fc6ed39201) (Sand) - ![White Gem](https://github.com/user-attachments/assets/ab088880-018f-45bc-9b58-30e3442367c6) White Gem
+
+**Drops by Enemies**\
+None
+
+**Notable Steals\
+None
+
+#
+
+### Enemies
+
+**Units**\
+![B-Red](https://github.com/user-attachments/assets/69c35c5e-da2b-4213-9dde-7e40f9d40ee2) Muarim
+10x Cats\
+4x Tigers\
+2x Hawks\
+3x Ravens
+
+**Reinforcement**\
+None
+
+**Boss**
+
+![Small_portrait_muarim_fe09](https://github.com/user-attachments/assets/814ec12c-28bc-4d4a-9973-cb4f008970a2) Muarim
+
+| **Tiger Lv 9** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | 45 | 23 | 4 | 17 | 18 | 11 | 15 | 8 | 29 | 44 | 9 |
+
+| **Equipment** | ![Claw (Tiger)](https://github.com/user-attachments/assets/df461ba8-7685-4874-9d53-c737172fcf11) Claw | ![Demi Band](https://github.com/user-attachments/assets/95af8a22-3f95-4fa7-812b-dedcd7b3e2ba) Demi Band |
+|:-----|:-----|:-----|
+
+| **Skills** | None |
+|:-----|:-----|
+
+#
+
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460509.png">
+
+<big><pre>
+[Hidden Swordsmaster (5)](https://retroachievements.org/achievement/394907)
+_Recruit Stefan_
+</pre></big>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460479.png">
 
 <big><pre>
@@ -3134,7 +3214,6 @@ _Clear 'Training'_
 _Clear 'The Feral Frontier'_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460508.png">
 
 <big><pre>
@@ -3142,7 +3221,6 @@ _Clear 'The Feral Frontier'_
 _Clear 'The Feral Frontier' while not killing any Laguz_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460438.png">
 
 <big><pre>
@@ -3150,13 +3228,9 @@ _Clear 'The Feral Frontier' while not killing any Laguz_
 _Clear 'The Feral Frontier' after obtaining all the desert treasures_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460509.png">
+#
 
-<big><pre>
-[Hidden Swordsmaster (5)](https://retroachievements.org/achievement/394907)
-_Recruit Stefan_
-</pre></big>
+### Guide
 
 ## Chapter 16: The Atonement
 
