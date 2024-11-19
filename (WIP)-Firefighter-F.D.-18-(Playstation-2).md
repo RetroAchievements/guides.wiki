@@ -585,7 +585,7 @@ That's a lot of words. Let's break this down into pieces.
 
 ### Obtaining 10 gold record times
 
-Ten gold medals means you'll have to play the campaign all the way through the end of 4-1. That doesn't mean you need to have your 500,000 points by the end of 4-1, but that's around the point where the difficulty starts to skyrocket. If you need to go even further to get your needed score, you'll still have to fulfill all the other criteria of reaching the rank of Hero - Gold times only, rescue survivors with 45% or more health left, and no continues.
+Ten gold medals means you'll have to play the campaign all the way through the end of Stage 4-1. That doesn't mean you need to have your 500,000 points by the end of 4-1, but that's around the point where the difficulty starts to skyrocket. If you need to go even further to get your needed score, you'll have to continue fulfilling all the other criteria of reaching the rank of Hero - Gold times only, rescue survivors with 45% or more health left, and no continues.
 
 ### Rescue all survivors with 45% health or more
 
@@ -593,7 +593,7 @@ Survivor health drops rather quickly on Hard mode. It's not a failure if their h
 
 ### Using no continues
 
-This is pretty self-explanatory: if you get a game over, you press exit. But to be clear, you are allowed to save your game between stages and reload them as often as you need.
+This is pretty self-explanatory: if you get a game over, you press exit. But to be clear, you are allowed to save your game between stages and reload them as often as you need. I'd actually recommend using several saves, in case you feel like you could improve on your score in a level.
 
 ### Obtaining 500,000 extinguish points
 
@@ -620,4 +620,4 @@ Naturally, some stages are better for farming points than others. Below is a bre
 |Stage 4-5|<p align=right>0</p>|<p align=right>910900</p>|
 |Stage 4-6|<p align=right>13870</p>|<p align=right>924770</p>|
 
-As we can see, Stages 3-2 and 3-3 are the best places to rack up your score, since the levels are designed around showing off the power of your newly-acquired Impulse extinguisher. Indeed, I was able to secure the necessary point total by the end of Stage 3-2.
+As we can see, Stages 3-2 and 3-3 are the best places to rack up your score, since the levels are designed around showing off the power of your newly-acquired Impulse extinguisher. Indeed, it is possible to secure the necessary point total by the end of Stage 3-2. I also recommend farming the boss room of Stage 2-1, as there's a lot of fire just sitting around and Inferno likes to respawn the flames often. Just be mindful of your timer.
