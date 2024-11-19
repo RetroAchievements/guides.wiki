@@ -3251,7 +3251,7 @@ If you've got these achievements, reload the save. This time will be for [Freedo
 
 Below is an example of how to clear the map while going for all of the BEXP possible, while also getting Physic, Boots, Guard, and Stefan.
 
-Video Guide
+[Video Guide](https://youtu.be/Dora4entdoQ)
 
 Requirements:
 
