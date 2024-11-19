@@ -581,6 +581,20 @@ obtaining 10 gold record times and no worse times, rescuing all survivors with 4
 using no continues, and obtaining 500,000 extinguish points._
 </pre></big>
 
-What makes this achievement so difficult is the need to balance completion speed with earning extinguish points. Extinguish Points, as you may guess, are points you earn for putting out fires. The more fires you put out, the more points you get. But putting out fires naturally means you will slow down. Therefore, the key to this challenge is to know how fast you CAN complete a stage so that you know how much time you can spend fighting fires that you would otherwise ignore.
+That's a lot of words. Let's break this down into pieces.
+
+### Obtaining 10 gold record times
 
 Ten gold medals means you'll have to play the campaign all the way through the end of 4-1. That doesn't mean you need to have your 500,000 points by the end of 4-1, but that's around the point where the difficulty starts to skyrocket. If you need to go even further to get your needed score, you'll still have to fulfill all the other criteria of reaching the rank of Hero - Gold times only, rescue survivors with 45% or more health left, and no continues.
+
+### Rescue all survivors with 45% health or more
+
+Survivor health drops rather quickly on Hard mode. It's not a failure if their health bar turns yellow and starts beeping at you, but it's cutting it close. If you're not sure whether you made it to someone in time or not, a good rule of thumb is to listen to the line they say when you rescue them. If it's one of the lines you get so often where they're thankful for being saved or they complain about their throat, good news! But if their line seems strange or unfamiliar, or they sound angry, that's a failure and you'll have to start the stage again.
+
+### Using no continues
+
+This is pretty self-explanatory: if you get a game over, you press exit. But to be clear, you are allowed to save your game between stages and reload them as often as you need.
+
+### Obtaining 500,000 extinguish points
+
+Extinguish Points, as you may guess, are points you earn for putting out fires. The more fires you put out, the more points you get. But putting out fires naturally means you will slow down. Therefore, the key to this challenge is to know how fast you CAN complete a stage so that you know how much time you can spend fighting fires that you would otherwise ignore. But you also need to determine which fires are worth putting out. What you want to look for are long lines of fires that can be taken out quickly with your Impulse.
