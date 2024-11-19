@@ -65,7 +65,7 @@ _Clear 'Prisoner Release' without alarming the guards_
 _Clear 'The Feral Frontier' while not killing any Laguz_
 </pre></big>
 
-**Chapter 15: The Feral Frontier** - Just like the previous one, it can be very difficulty to get if you also want all of the items on the map and the recruitable unit, Stephan. You need either Lethe or Mordecai to recruit Stephan, and you also need Volke or Sothe (or both), since Thieves are guaranteed to find treasures hidden in the sand when moved in their location. For the boss, Muarim, you'll need whatever unit that can deal a significant amount of damage to them. Marcia or Jill with a Laguz Lance equipped can be very strong if they can double (if they are not able to equip it, a forged Steel Lance can do fine). Soren or Ilyana with a forged Fire tome or Elfire tome can also be strong enough, since fire is effective against beast type Laguz (especially if Soren activates his Adept).
+**Chapter 15: The Feral Frontier** - Just like the previous one, it can be very difficulty to get if you also want all of the items on the map and the recruitable unit, Stefan. For the achievement itself, you need Marcia/Jill, who are able to weild a Laguz Lance (can be found in the chapter prior to this one), and can double Muarim; if not able, you may also make them transport Soren/Ilyana with a forged Fire tome. To have better chances, both would need to be promoted, to get the increased movement speed and being able to reach Muarim easier, although not exactly a necessity. For the map itself, you need one or both of your thieves, Sothe and Volke, to find all the treasures in the sand (they can find them easily compared to other units), and Lethe/Mordecai to recruit Stefan, with the flier you are not using for Muarim to transport them to the space where you can recruit him.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460515.png">
 
@@ -2514,7 +2514,7 @@ Technically speaking, you can just put Ike in the map, alongside a mounted unit,
 
 As a side note, you only need to speak to Nephee and Brom with Ike to recruit them for the next chapter. Kieran will recruit himself no matter what, and Sephiram is not required to even open his cell to have him escape, though making him escape by rescuing him would count for the BEXP.
 
-The following is a video example of one of the ways to complete the map with stealth.
+Below is an example of clearing the map with stealth, while also recruiting all the units and finding all the treasures.
 
 [Video Guide](https://www.youtube.com/watch?v=NkGHkA9MlQ4)
 
@@ -3153,19 +3153,19 @@ None
 **Treasures**\
 All Treasures requires any unit to step on the designated zone of the items for a chance to find them. Thieves/Assassins are guaranteed to find them.\
 ![1-White](https://github.com/user-attachments/assets/256a2207-b3af-4016-9b4b-8a66afd94170) (Sand) - ![Coin](https://github.com/user-attachments/assets/5ad3dea9-f7e8-4739-9b8f-84d16e0aa017) Coin\
-![2-White](https://github.com/user-attachments/assets/a2716a52-f628-44e6-bbcd-096aa353e590) (Sand) - ![Guard (Scroll)](https://github.com/user-attachments/assets/d7994bc9-1791-436f-a61e-ff2ff77783af) Guard
-![3-White](https://github.com/user-attachments/assets/11b31090-eb8d-431a-bfe9-a2faa191779c) (Sand) - ![Silver Blade](https://github.com/user-attachments/assets/263efb7e-79db-4eb0-8f28-6c0e85089914) Silver Blade
-![4-White](https://github.com/user-attachments/assets/fb003a07-a2d9-4bb2-8a49-be0961355d57) (Sand) - ![Coin](https://github.com/user-attachments/assets/66b9649b-3d1c-4057-bffa-4a2ee0f312e0) Coin
-![5-White](https://github.com/user-attachments/assets/4c879630-5e25-4f85-91d8-e258c123b710) (Sand) - ![Shine](https://github.com/user-attachments/assets/6a2717a1-f892-469f-bac8-b71d22034ce5) Shine
-![6-White](https://github.com/user-attachments/assets/75499a2b-7237-4b4b-9d96-6d027be59020) (Sand) - ![Physic](https://github.com/user-attachments/assets/9bd3bc4f-30f1-483a-b17e-8ed58a890f7c) Physic
-![7-White](https://github.com/user-attachments/assets/468dac9f-b2f5-4149-9b8b-14115353e4c7) (Sand) - ![Boots](https://github.com/user-attachments/assets/2f8bcb33-0473-4070-88a8-207c0df51657) Boots
-![8-White](https://github.com/user-attachments/assets/636a9681-b8ac-447e-97c9-0b16e187d223) (Sand) - ![Statue Fragment](https://github.com/user-attachments/assets/fab0f634-0a13-4ea3-a3e0-4aca01df27fa) Statue Fragment
+![2-White](https://github.com/user-attachments/assets/a2716a52-f628-44e6-bbcd-096aa353e590) (Sand) - ![Guard (Scroll)](https://github.com/user-attachments/assets/d7994bc9-1791-436f-a61e-ff2ff77783af) Guard\
+![3-White](https://github.com/user-attachments/assets/11b31090-eb8d-431a-bfe9-a2faa191779c) (Sand) - ![Silver Blade](https://github.com/user-attachments/assets/263efb7e-79db-4eb0-8f28-6c0e85089914) Silver Blade\
+![4-White](https://github.com/user-attachments/assets/fb003a07-a2d9-4bb2-8a49-be0961355d57) (Sand) - ![Coin](https://github.com/user-attachments/assets/66b9649b-3d1c-4057-bffa-4a2ee0f312e0) Coin\
+![5-White](https://github.com/user-attachments/assets/4c879630-5e25-4f85-91d8-e258c123b710) (Sand) - ![Shine](https://github.com/user-attachments/assets/6a2717a1-f892-469f-bac8-b71d22034ce5) Shine\
+![6-White](https://github.com/user-attachments/assets/75499a2b-7237-4b4b-9d96-6d027be59020) (Sand) - ![Physic](https://github.com/user-attachments/assets/9bd3bc4f-30f1-483a-b17e-8ed58a890f7c) Physic\
+![7-White](https://github.com/user-attachments/assets/468dac9f-b2f5-4149-9b8b-14115353e4c7) (Sand) - ![Boots](https://github.com/user-attachments/assets/2f8bcb33-0473-4070-88a8-207c0df51657) Boots\
+![8-White](https://github.com/user-attachments/assets/636a9681-b8ac-447e-97c9-0b16e187d223) (Sand) - ![Statue Fragment](https://github.com/user-attachments/assets/fab0f634-0a13-4ea3-a3e0-4aca01df27fa) Statue Fragment\
 ![9-White](https://github.com/user-attachments/assets/a825824a-a9f3-488d-924d-65fc6ed39201) (Sand) - ![White Gem](https://github.com/user-attachments/assets/ab088880-018f-45bc-9b58-30e3442367c6) White Gem
 
 **Drops by Enemies**\
 None
 
-**Notable Steals\
+**Notable Steals**\
 None
 
 #
@@ -3231,6 +3231,64 @@ _Clear 'The Feral Frontier' after obtaining all the desert treasures_
 #
 
 ### Guide
+
+It is not suggested to do everything in one go here, as that would require units to have specific stats and promotion, and a precise plan to make it happen. To make things simpler, you may make a save before entering the map, find all of the treasures in the map, recruit Stefan, and clearing the map as usual; then reload the save, clearing the map again by defeating Muarim only, while also finding any items you're interested and recruiting Stefan. This way, you won't need much preparation for this, making this more possible based on the units' stats and equipment.
+
+To recruit Stefan, you need to move either Lethe or Mordecai to the green space to the top-right of the map, triggering an encounter with him. You can not drop either of them in the space, they need to move in that space for the scene to happen. After the scene, you'll recruit him, and earn the achievement [Hidden Swordsmaster](https://retroachievements.org/achievement/394907).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460509.png">
+
+<big><pre>
+[Hidden Swordsmaster (5)](https://retroachievements.org/achievement/394907)
+_Recruit Stefan_
+</pre></big>
+
+The treasure in the map is all in the sand. In order to find them, a unit needs to move in that space where the item is located. It is not guaranteed to find them immediately, and may take different tries, unless using a Thief/Assassin, who are guaranteed to always find the treasure in the sand. It doesn't matter which one you use, however, Volke is the more resistant and can take or dodge any hits from the enemies, while Sothe can be risky if he has no levels on him. Unless you absolutely want to do everything in one go, you are better off killing all of the Laguz, locate the items (recruit Stefan meanwhile), and clear the map, so that you can get both [Is That an OSRS Reference?](https://retroachievements.org/achievement/394906) and [Hidden Swordsmaster](https://retroachievements.org/achievement/394907) safely, and only need to worry about [Freedom and Peace](https://retroachievements.org/achievement/394905) (while maybe grabbing the necessary in the map).
+
+Below is an example of how to clear the map while going for all of the BEXP possible, while also getting Physic, Boots, Guard, and Stefan.
+
+Video Guide
+
+Requirements:
+
+* Marcia, promoted and equipped with Laguz Lance or a forged Steel Lance, and a Laguz Guard;
+* Soren, promoted and with a forged Fire tome (with one Spirit Dust used);
+* Jill, to transport Lethe/Mordecai, with some Vulneraries to resist the attacks from the Laguz;
+* Lethe/Mordecai, for recruiting Stefan;
+* Volke, to grab just the Physic and the Boots (can work as-is, but with more levels he'll survive better);
+* Sothe, optionally, to grab the Guard scroll on the left;
+* You may deploy anyone else to build up support.
+
+Unequip any weapon that anybody may have on them. Always use a Vulneraries while doing nothing, and mind the position anybody who is fragile at the starting point, to avoid gettig killed by a random Laguz.\
+It is better to move both Marcia, while transporting Soren, to the left side of the map, so that they are a little far away from the Cats who are close to transforming, and won't get blocked by them (although it may still happen).\
+The moment that both Volke and Sothe have found the interesed items, and Stefan is recruited, make both Soren and Marcia attack Muarim. Soren's Fire tome is effective against Beast Laguz, especially if forged or with high MAG stat, and Marcia can deal the last damage with the Laguz Lance, or with a forged Lance, if it deals enough damage but with higher accuracy.
+
+Simply clearing the map will earn you [Desert Classic](https://retroachievements.org/achievement/394904).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460479.png">
+
+<big><pre>
+[Desert Classic (10)](https://retroachievements.org/achievement/394904)
+_Clear 'The Feral Frontier'_
+</pre></big>
+
+If you are able to defeat Muarim, without killing any other Laguz on the map, you will earn [Freedom and Peace](https://retroachievements.org/achievement/394905).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460508.png">
+
+<big><pre>
+[Freedom and Peace (10)](https://retroachievements.org/achievement/394905)
+_Clear 'The Feral Frontier' while not killing any Laguz_
+</pre></big>
+
+If you are able to find all of the hidden treasures in the map, you will also earn [Is That an OSRS Reference?](https://retroachievements.org/achievement/394906).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460438.png">
+
+<big><pre>
+[Is That an OSRS Reference? (10)](https://retroachievements.org/achievement/394906)
+_Clear 'The Feral Frontier' after obtaining all the desert treasures_
+</pre></big>
 
 ## Chapter 16: The Atonement
 
