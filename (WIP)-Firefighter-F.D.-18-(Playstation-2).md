@@ -597,4 +597,27 @@ This is pretty self-explanatory: if you get a game over, you press exit. But to 
 
 ### Obtaining 500,000 extinguish points
 
-Extinguish Points, as you may guess, are points you earn for putting out fires. The more fires you put out, the more points you get. But putting out fires naturally means you will slow down. Therefore, the key to this challenge is to know how fast you CAN complete a stage so that you know how much time you can spend fighting fires that you would otherwise ignore. But you also need to determine which fires are worth putting out. What you want to look for are long lines of fires that can be taken out quickly with your Impulse.
+Extinguish Points, as you may guess, are points you earn for putting out fires. The more fires you put out, the more points you get. But putting out fires naturally means you will slow down. Therefore, the key to this challenge is to know how fast you CAN complete a stage so that you know how much time you can spend fighting fires that you would otherwise ignore. But you also need to determine which fires are worth putting out. What you want to look for are long lines of fire that can be taken out quickly with your Impulse.
+
+Naturally, some stages are better for farming points than others. Below is a breakdown of the scores I earned during my run to earn this achievement:
+
+|   |   |   |
+|:--|:--|:--|
+|<p align=center>Stage</p>|<p align=center>Points</p>|<p align=center>Total Points</p>|
+|Stage 1-1|<p align=right>33970</p>|<p align=right>33970</p>|
+|Stage 2-1|<p align=right>85910</p>|<p align=right>119880</p>|
+|Stage 2-2|<p align=right>47020</p>|<p align=right>166900</p>|
+|Stage 2-3|<p align=right>72450</p>|<p align=right>239350</p>|
+|Stage 2-4|<p align=right>97240</p>|<p align=right>336590</p>|
+|Stage 2-5|<p align=right>56120</p>|<p align=right>392710</p>|
+|Stage 3-1|<p align=right>32760</p>|<p align=right>425470</p>|
+|Stage 3-2|<p align=right>145650</p>|<p align=right>571120</p>|
+|Stage 3-3|<p align=right>163850</p>|<p align=right>734970</p>|
+|Stage 4-1|<p align=right>51570</p>|<p align=right>786540</p>|
+|Stage 4-2|<p align=right>18640</p>|<p align=right>805180</p>|
+|Stage 4-3|<p align=right>59270</p>|<p align=right>864450</p>|
+|Stage 4-4|<p align=right>46450</p>|<p align=right>910900</p>|
+|Stage 4-5|<p align=right>0</p>|<p align=right>910900</p>|
+|Stage 4-6|<p align=right>13870</p>|<p align=right>924770</p>|
+
+As we can see, Stages 3-2 and 3-3 are the best places to rack up your score, since the levels are designed around showing off the power of your newly-acquired Impulse extinguisher. Indeed, I was able to secure the necessary point total by the end of Stage 3-2.
