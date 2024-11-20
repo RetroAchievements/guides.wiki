@@ -882,7 +882,7 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 #
 
-### ![Small_portrait_tormod_fe09](https://github.com/user-attachments/assets/b3901f83-b45d-487d-af77-38ab3aa3e3a6) ![Affinity Fire](https://github.com/user-attachments/assets/5099a628-b46d-4bea-b144-403b12d79d41) Tormod
+### ![Small_portrait_stefan_fe09](https://github.com/user-attachments/assets/d13082fa-ef18-4a4f-a23c-caf5e1fc14d5) ![Affinity Heaven](https://github.com/user-attachments/assets/12b7e3d1-ee30-46f9-87e1-99c500d9c32d) Stefan
 
 #
 
@@ -890,7 +890,7 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 #
 
-### ![Small_portrait_stefan_fe09](https://github.com/user-attachments/assets/d13082fa-ef18-4a4f-a23c-caf5e1fc14d5) ![Affinity Heaven](https://github.com/user-attachments/assets/12b7e3d1-ee30-46f9-87e1-99c500d9c32d) Stefan
+### ![Small_portrait_tormod_fe09](https://github.com/user-attachments/assets/b3901f83-b45d-487d-af77-38ab3aa3e3a6) ![Affinity Fire](https://github.com/user-attachments/assets/5099a628-b46d-4bea-b144-403b12d79d41) Tormod
 
 #
 
@@ -1332,7 +1332,7 @@ None
 ### Items
 
 **Treasures**\
-After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
+After defeating Boyd - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
 **Drops by Enemies**\
 None
@@ -1432,7 +1432,7 @@ None
 ### Items
 
 **Treasures**\
-Beginning of chapter - 4x ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword (only if you skip the tutorial of this chapter)\
+Beginning of chapter - 4x ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword (only if you skip the tutorial)\
 ![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (Building) - ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
 ![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) (Building) - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe\
 
@@ -1449,9 +1449,9 @@ None
 
 **Units**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana\
-Fighters x4\
-Myrmidons x2\
-Bandits x3\
+4x Fighters\
+2x Myrmidons\
+3x Bandits\
 
 **Reinforcements**\
 None
@@ -1536,9 +1536,9 @@ None
 
 **Units**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau\
-Bandits x5\
-Myrmidons x2\
-Fighters x6
+5x Bandits\
+2x Myrmidons\
+6x Fighters
 
 **Reinforcements**\
 None
@@ -1620,10 +1620,10 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 
 **Units**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti\
-Myrmidons x3\
-Fighters x2\
-Archer x1\
-Bandits x8
+3x Myrmidons\
+2x Fighters\
+1x Archer\
+8x Bandits
 
 **Reinforcements**\
 None
@@ -1699,8 +1699,8 @@ None
 Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword (on Ike's inventory)\
 
 **Drops by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Maijin): ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier): ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Maijin) - ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
 **Notable Steals**\
 None
@@ -1804,12 +1804,12 @@ None
 
 **Units**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova\
-7x Soldiers x7\
-2x Myrmidons x2\
-2x Fighters x2\
-3x Archers x3\
-2x Sword Knights x2\
-2x Lance Knights x2
+7x Soldiers\
+2x Myrmidons\
+2x Fighters\
+3x Archers\
+2x Sword Knights\
+2x Lance Knights
 
 **Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) On turn 4 and 5:\
@@ -3175,7 +3175,7 @@ None
 ### Enemies
 
 **Units**\
-![B-Red](https://github.com/user-attachments/assets/69c35c5e-da2b-4213-9dde-7e40f9d40ee2) Muarim
+![B-Red](https://github.com/user-attachments/assets/69c35c5e-da2b-4213-9dde-7e40f9d40ee2) Muarim\
 10x Cats\
 4x Tigers\
 2x Hawks\
@@ -3338,7 +3338,6 @@ _Fully clear 'Day Breaks'_
 _Clear 'Crimea Marches'_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460513.png">
 
 <big><pre>
@@ -3346,7 +3345,6 @@ _Clear 'Crimea Marches'_
 _Recruit Ulki, Janaff and Reyson_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460445.png">
 
 <big><pre>
@@ -3363,7 +3361,6 @@ _Recruit Shinon_
 _Clear 'Entrusted'_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460514.png">
 
 <big><pre>
@@ -3371,7 +3368,6 @@ _Clear 'Entrusted'_
 _Clear 'Entrusted' after having Reyson and Naesala make up while having no Ravens die during the chapter_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460515.png">
 
 <big><pre>
@@ -3379,7 +3375,6 @@ _Clear 'Entrusted' after having Reyson and Naesala make up while having no Raven
 _Clear 'Entrusted' after defeating Naesala and having no Ravens die during the chapter_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460489.png">
 
 <big><pre>
@@ -3396,7 +3391,6 @@ _Clear 'Entrusted' after having all swordsmen meet Homasa_
 _Clear 'Defending Talrega'_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460531.png">
 
 <big><pre>
@@ -3420,7 +3414,6 @@ _During 'Defending Talrega', witness the special conversation without skipping i
 _Clear 'Without a King'_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460451.png">
 
 <big><pre>
@@ -3428,7 +3421,6 @@ _Clear 'Without a King'_
 _Obtain all treasures during 'Without a King' in one session and clear the chapter without having an enemy open any_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460532.png">
 
 <big><pre>
@@ -3436,7 +3428,6 @@ _Obtain all treasures during 'Without a King' in one session and clear the chapt
 _Recruit Tauroneo_
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460533.png">
 
 <big><pre>
