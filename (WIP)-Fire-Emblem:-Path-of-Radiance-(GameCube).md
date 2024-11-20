@@ -3340,7 +3340,7 @@ Selecting the conversation "Stefan" in the base, and also selecting "Yes" - ![Oc
 
 ### Enemies
 
-**Units**
+**Units**\
 ![B-Red](https://github.com/user-attachments/assets/fb95fa0f-ddeb-4a31-a383-238f448d37a3) Kimaarsi\
 ![D-Red](https://github.com/user-attachments/assets/134af54e-a07b-46bd-b964-77c07fb9bb59) Devdan (Can be recruited by talking to him with Soren, or Mist, or Rolf, or Sothe, or Tormod)\
 2x Fighters\
@@ -3352,7 +3352,7 @@ Selecting the conversation "Stefan" in the base, and also selecting "Yes" - ![Oc
 5x Mages\
 2x Priest
 
-**Reinforcements**
+**Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/4f54a101-6d88-46ca-be4c-472050775aaf) Turn 5:\
 1x Thief, near Devdan;\
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/ac554674-a935-4eb8-9189-5f726cbb376b) Turn 7:\
