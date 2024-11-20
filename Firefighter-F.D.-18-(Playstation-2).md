@@ -194,7 +194,7 @@ _Defeat Jason Hunt._
 
 There are two ways to safely attack Jason. Whichever way you choose to do it, know that charging up your Impulse has no effect on how much damage you do, so quick shots are the way to go.
 1. **Wide berth:** Run around him in a wide circle to avoid his flamethrower. Eventually he will stop attacking and shake his weapon as if it was jammed. Use this opportunity to blast him for a big chunk of damage.
-2. **Close the gap:** Run around him while slowly getting closer. Eventually Jason will run away to reposition himself before resuming his attack. Use this chance to blast him for a small chunk of damage. Be warned that you can only blast him once each time he repositions himself.
+2. **Close the gap:** Run around him while slowly getting closer. Eventually Jason will run away to reposition himself before resuming his attack. Use this chance to blast him - the amount of damage you do to him is based on how close you are when you hit him. At point-blank, you remove a massive chunk of his health and make him fall over! Be warned that you can only blast him once each time he repositions himself.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481221.png">
 
@@ -205,7 +205,7 @@ _Defeat Bodyguard._
 
 Like Jason, the Bodyguard has two reliable ways to damage him. Also like Jason, charging your Impulse does not affect how much damage you do.
 1. **The Bullfighter:** Getting far enough away from the Bodyguard will prompt him to charge at you with a body tackle; dodge step out of the way at the last second to avoid getting hit. Then quick face him and blast him for a small chunk of damage. I don't recommend this tactic, but it's there.
-2. **Bob and Weave:** Getting close enough to the Bodyguard will cause him to throw either one or two punches at you. Dodge-step away from him, then quickly turn and blast him. This has a high chance of doing a huge chunk of damage to him.
+2. **Bob and Weave:** Getting close enough to the Bodyguard will cause him to throw either one or two punches at you. Dodge-step away from him, then quickly turn and blast him. If he puts up his guard, then you'll have to bait out another attack before you can hit him again.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/481219.png">
 
@@ -488,7 +488,7 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 
 * Firefighting is detrimental in this stage. Is there a fire between you and a survivor? Just run through it.
 
-### Stage 2-1 | Gold time - 4:50
+### Stage 2-1 | Gold time - 4:50 | Very Hard - 5:14
 
 |![](https://media.retroachievements.org/Badge/459325.png)|![](https://media.retroachievements.org/Badge/459384.png)|![](https://media.retroachievements.org/Badge/459391.png)|![](https://media.retroachievements.org/Badge/459398.png)|
 |---|---|---|---|
@@ -497,7 +497,7 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 * Mission 1: As soon as you enter the room with the first group of survivors, turn right and enter the room straight ahead to rescue another survivor early.
 * Inferno: The extinguisher can end this fight in ten seconds.
 
-### Stage 2-2 | Gold time - 5:20
+### Stage 2-2 | Gold time - 5:20 | Very Hard - 5:59
 
 |![](https://media.retroachievements.org/Badge/459326.png)|![](https://media.retroachievements.org/Badge/459341.png)|![](https://media.retroachievements.org/Badge/459356.png)|![](https://media.retroachievements.org/Badge/459371.png)|
 |---|---|---|---|
@@ -507,7 +507,7 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 * Mission 2: Break the box blocking the door on your left and head inside to find a survivor early. Then take the vents to bypass an obstacle-ridden hallway.
 * Angel Flare: Get in close with the extinguisher for maximum damage. When the swarm of burning shirts gets too rowdy, using your support attack will take down a large portion of them even if they're behind you.
 
-### Stage 2-3 | Gold time - 6:10
+### Stage 2-3 | Gold time - 6:10 | Very Hard - 9:30
 
 |![](https://media.retroachievements.org/Badge/459327.png)|![](https://media.retroachievements.org/Badge/459385.png)|![](https://media.retroachievements.org/Badge/459392.png)|![](https://media.retroachievements.org/Badge/459399.png)|
 |---|---|---|---|
@@ -516,7 +516,7 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 * Tiny robots can be kicked to death.
 * Mission 3: Upon reaching the room with the first survivor, make an immediate right towards the next room to rescue a survivor early.
 
-### Stage 2-4 | Gold time - 9:50
+### Stage 2-4 | Gold time - 9:50 | Very Hard - 12:38
 
 |![](https://media.retroachievements.org/Badge/459328.png)|![](https://media.retroachievements.org/Badge/459343.png)|![](https://media.retroachievements.org/Badge/459358.png)|![](https://media.retroachievements.org/Badge/459373.png)|
 |---|---|---|---|
@@ -527,7 +527,7 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 * Mission 2: After rescuing the second survivor, go down the stairs to find another survivor.
 * Mission 3: On your way to the first survivor, go up the stairs to rescue a survivor.
 
-### Stage 2-5 | Gold time - 6:20
+### Stage 2-5 | Gold time - 6:20 | Very Hard - 10:19
 
 |![](https://media.retroachievements.org/Badge/459329.png)|![](https://media.retroachievements.org/Badge/459386.png)|![](https://media.retroachievements.org/Badge/459393.png)|![](https://media.retroachievements.org/Badge/459405.png)|
 |---|---|---|---|
@@ -537,7 +537,7 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 * Mission 1: In the backdraft room, look behind the lockers for a key. This will unlock the door in front of the jetfire, rather than needing to break it down with the axe.
 * Mission 2: At the fork past the propane tanks, go left first to rescue Survivor C. Then after opening the security doors, head into the room straight across to pick up another survivor early.
 
-### Stage 3-1 | Gold time - 4:10
+### Stage 3-1 | Gold time - 4:10 | Very Hard - 4:43
 
 |![](https://media.retroachievements.org/Badge/459330.png)|![](https://media.retroachievements.org/Badge/459345.png)|![](https://media.retroachievements.org/Badge/459360.png)|![](https://media.retroachievements.org/Badge/459375.png)|
 |---|---|---|---|
@@ -545,7 +545,7 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 
 * If you're playing as the default Dean (for some reason), you won't have an axe for this stage. You can still break the large boxes by kicking them 9 times.
 
-### Stage 3-2 | Gold time - 9:50
+### Stage 3-2 | Gold time - 9:50 | Very Hard - 16:14
 
 |![](https://media.retroachievements.org/Badge/459331.png)|![](https://media.retroachievements.org/Badge/459346.png)|![](https://media.retroachievements.org/Badge/459394.png)|![](https://media.retroachievements.org/Badge/459401.png)|
 |---|---|---|---|
@@ -555,7 +555,7 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 * Mission 2: The other survivors are in the first room in the middle, the third room on the right, the fourth room on the right, and the fourth room on the left.
 * Mission 3: If you're hurting for health, there's a First Aid Kit SP hiding in the fires beyond the second survivor.
 
-### Stage 3-3 | Gold time - 16:00
+### Stage 3-3 | Gold time - 16:00 | Very Hard - 16:53
 
 |![](https://media.retroachievements.org/Badge/459332.png)|![](https://media.retroachievements.org/Badge/459387.png)|![](https://media.retroachievements.org/Badge/459362.png)|![](https://media.retroachievements.org/Badge/459377.png)|
 |---|---|---|---|
@@ -564,7 +564,7 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 * You'll be forced to crouch under broken ceilings throughout this stage. Once you're under an object, let go of the crouch button and spam a d-pad button to try and equip something else. This will cause you to instantly stand up the moment you're clear of the obstruction, saving you half a second each time.
 * Mission 3: Start by heading through the door in the corner behind you. The other ways are dead ends for now.
 
-### Stage 4-1 | Gold time - 4:10
+### Stage 4-1 | Gold time - 4:10 | Very Hard - 6:38
 
 |![](https://media.retroachievements.org/Badge/459333.png)|![](https://media.retroachievements.org/Badge/459348.png)|![](https://media.retroachievements.org/Badge/459363.png)|![](https://media.retroachievements.org/Badge/459406.png)|
 |---|---|---|---|
@@ -593,7 +593,7 @@ If any level needs a walkthrough, it's this one.
 9. Ride the elevator up, then onto the platform to cross the gap. Go through the left opening and hit the button to move another walkway into place.
 10. Go through the right opening on the platform this time to reach a new lift. Head left to reach the final survivor.
 
-### Stage 4-3 | Gold time - 9:50
+### Stage 4-3 | Gold time - 9:50 | Very Hard - 10:17
 
 |![](https://media.retroachievements.org/Badge/459335.png)|![](https://media.retroachievements.org/Badge/459350.png)|![](https://media.retroachievements.org/Badge/459365.png)|![](https://media.retroachievements.org/Badge/459380.png)|
 |---|---|---|---|
@@ -602,7 +602,7 @@ If any level needs a walkthrough, it's this one.
 * On harder difficulties, many rooms will become smoky, making it impossible to see anything. Crouching will let you see through the darkness.
 * Blister Flare: Don't be afraid to use your Support attack just to clear out some fires on the ground. This fight can get pretty crazy and you want nice, cool stone beneath your feet.
 
-### Stage 4-4 | Gold time - 11:40
+### Stage 4-4 | Gold time - 11:40 | Very Hard - 14:57
 
 |![](https://media.retroachievements.org/Badge/459336.png)|![](https://media.retroachievements.org/Badge/459389.png)|![](https://media.retroachievements.org/Badge/459396.png)|![](https://media.retroachievements.org/Badge/459403.png)|
 |---|---|---|---|
@@ -614,7 +614,7 @@ If any level needs a walkthrough, it's this one.
 * Mission 3: In the room with the third survivor, just ignore the fire and run to him, then run to the escape vent. Your invincibility frames will protect you.
 * Cremator: If you have to choose between getting hit by a flame or a falling weight, take the falling weight. It deals little damage and has no knockback.
 
-### Stage 4-5 | Gold time - 3:10
+### Stage 4-5 | Gold time - 3:10 | Very Hard - 3:46
 
 |![](https://media.retroachievements.org/Badge/459337.png)|![](https://media.retroachievements.org/Badge/459352.png)|![](https://media.retroachievements.org/Badge/459367.png)|![](https://media.retroachievements.org/Badge/459382.png)|
 |---|---|---|---|
@@ -622,7 +622,7 @@ If any level needs a walkthrough, it's this one.
 
 * See my tips for the bosses in Step 1. The only thing that changes between difficulties is their health pool and damage.
 
-### Stage 4-6 | Gold time - 3:20
+### Stage 4-6 | Gold time - 3:20 | Very Hard - 5:10
 
 |![](https://media.retroachievements.org/Badge/459338.png)|![](https://media.retroachievements.org/Badge/459390.png)|![](https://media.retroachievements.org/Badge/459397.png)|![](https://media.retroachievements.org/Badge/459404.png)|
 |---|---|---|---|
