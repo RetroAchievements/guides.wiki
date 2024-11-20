@@ -3319,7 +3319,7 @@ None
 ### Items
 
 **Treasures**\
-When viewing the base conversation "Stefan", and selecting "Yes" - ![Occult Scroll](https://github.com/user-attachments/assets/2d8f48bf-a69c-43aa-8707-233c7b4fcaf6) Occult Scroll (Only available is Stefan was recruited in the previous chapter, and only available in Chapter 16)\
+When viewing the base conversation "Stefan", and selecting "Yes" - ![Occult Scroll](https://github.com/user-attachments/assets/2d8f48bf-a69c-43aa-8707-233c7b4fcaf6) Occult Scroll (Only available if Stefan was recruited in the previous chapter, and only available in Chapter 16)\
 ![1-White](https://github.com/user-attachments/assets/dff480fd-0e4b-49a5-9a38-abe52b449b8f) (Chest) - ![Silver Lance](https://github.com/user-attachments/assets/73bc5034-0074-4260-b198-73f940b142a3) Silver Lance\
 ![2-White](https://github.com/user-attachments/assets/ef21181f-cc91-4da7-a317-7f294c1844e9) (Chest) - ![Ashera Icon](https://github.com/user-attachments/assets/d90ba9df-0889-459e-a32e-5668f75a5408) Ashera Icon\
 ![3-White](https://github.com/user-attachments/assets/32d87efe-90bc-4393-b63a-907d3882b656) (Chest) - ![Full Guard](https://github.com/user-attachments/assets/2d061fd6-bf9b-48c5-b704-9bb3eabf416a) Full Guard\
