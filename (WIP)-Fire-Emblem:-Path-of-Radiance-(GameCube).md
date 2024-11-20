@@ -1451,7 +1451,7 @@ None
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana\
 4x Fighters\
 2x Myrmidons\
-3x Bandits\
+3x Bandits
 
 **Reinforcements**\
 None
@@ -3319,7 +3319,7 @@ None
 ### Items
 
 **Treasures**\
-Selecting the conversation "Stefan" in the base, and also selecting "Yes" - ![Occult Scroll](https://github.com/user-attachments/assets/2d8f48bf-a69c-43aa-8707-233c7b4fcaf6) Occult Scroll (Only available is Stefan was recruited in the previous chapter, and only available in Chapter 16)
+When viewing the base conversation "Stefan", and selecting "Yes" - ![Occult Scroll](https://github.com/user-attachments/assets/2d8f48bf-a69c-43aa-8707-233c7b4fcaf6) Occult Scroll (Only available is Stefan was recruited in the previous chapter, and only available in Chapter 16)\
 ![1-White](https://github.com/user-attachments/assets/dff480fd-0e4b-49a5-9a38-abe52b449b8f) (Chest) - ![Silver Lance](https://github.com/user-attachments/assets/73bc5034-0074-4260-b198-73f940b142a3) Silver Lance\
 ![2-White](https://github.com/user-attachments/assets/ef21181f-cc91-4da7-a317-7f294c1844e9) (Chest) - ![Ashera Icon](https://github.com/user-attachments/assets/d90ba9df-0889-459e-a32e-5668f75a5408) Ashera Icon\
 ![3-White](https://github.com/user-attachments/assets/32d87efe-90bc-4393-b63a-907d3882b656) (Chest) - ![Full Guard](https://github.com/user-attachments/assets/2d061fd6-bf9b-48c5-b704-9bb3eabf416a) Full Guard\
@@ -3363,6 +3363,18 @@ Selecting the conversation "Stefan" in the base, and also selecting "Yes" - ![Oc
 1x Archer, 1x Soldier, near Devdan.
 
 **Boss**
+
+![Small_portrait_kimaarsi_fe09](https://github.com/user-attachments/assets/cfc07a4f-3cd6-45b9-b47e-bc4f6573089e) Kimaarsi
+
+| **General Lv 6** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | 38 | 15 | 6 | 12 | 11 | 9 | 16 | 10 | 13 | 18 | 6 |
+
+| **Equipment** | ![Spear](https://github.com/user-attachments/assets/d727700a-0e02-42ae-a810-8581ae232782) Spear |
+|:-----|:-----|
+
+| **Skills** | None |
+|:-----|:-----|
 
 #
 
