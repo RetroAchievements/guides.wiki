@@ -67,3 +67,8 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |Battlezone|[Heavy WIP]((WIP)-Battlezone-(Arcade))|[15018](https://retroachievements.org/game/15018)
+
+### WonderSwan
+|Game|Guide/Status|RA Page|
+|:--|:--|:--|
+|Dicing Knight.|[Knight Mostly Complete]((WIP)-Dicing-Knight.-(WonderSwan))|[14599](https://retroachievements.org/game/14599)
