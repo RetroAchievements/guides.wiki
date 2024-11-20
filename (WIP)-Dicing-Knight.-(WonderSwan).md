@@ -98,6 +98,8 @@ B -> A - Blazing Edge - Will use one of your special gauge to do a small fire ao
 Coming soon
 
 # 5) Items
+Be careful about when you pick up items. If you pick something up the knight will hold it up link open a chest style, but the enemies around will still be able to attack you during this. Try to only pick stuff up if no one has seen you or everyone is dead.
+
 Common Items:
 |Picture|Name|Description|
 |--|--|--|
@@ -184,8 +186,8 @@ Search style refers to how enemies will notice you are in the room. Before they 
 |<img align="left" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e20.GIF?raw=true">|Karakuri Epson|Fire Mech|7||Vision (Narrow)|
 |<img align="left" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e21.GIF?raw=true">|Karakuri Xerox|Beam Mech|10||Vision (Narrow)|
 |<img align="left" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e22.GIF?raw=true">|Charlenite|Punching Mech|7||Vision (Wide)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e23.GIF?raw=true">|Hikaru Knight||7||Vision (Wide)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e24.GIF?raw=true">|Chiffron||3||Vision (Wide)|
+|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e23.GIF?raw=true">|Hikaru Knight|Swordman|7||Vision (Wide)|
+|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e24.GIF?raw=true">|Chiffron|Swordwoman|3||Vision (Wide)|
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e25.GIF?raw=true">|Nectar|Magic Circle|5||Vision (Narrow)|
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e26.GIF?raw=true">|Moonlay||3||Vision (Narrow)|
 
@@ -254,23 +256,29 @@ Block the projectiles and shine slash.
 Boss: Leocadia's Toys
 
 ### Potential enemies
-Floor 1:
+Floor 1: Mine, Cube, Missile Beamer, Flame Beamer, Gun Maid
 
-Floor 2:
+Floor 2: Gun Maid, Sword Maid
 
-Floor 3:
+Floor 3: Mine, Missile Beamer, Beam Mech, Flame Mech
 
-Floor 4:
+Floor 4: Gun Maid, Swordwoman, Imp
 
-Floor 5:
+Floor 5: Mine, Gun Maid, Beam Mech, Flame Mech, Punching Mech
 
 ### Boss Patterns:
 
-Phase 1:
+Phase 1: Will jump up and down trying to land on the player. On landing a circle of fire will burst out.
 
-Phase 2:
+Shine slash as they land and block the fire to build gauge.
 
-Phase 3:
+Phase 2: Will slide around in short but intense bursts, with each slide he emits a heavy wave of fire toward the character and another circle of fire outward.
+
+Wait until they finish sliding, then run up and shine slash. Block the big wave of fire for massive gauge building. Try to save gauge for phase 3.
+
+Phase 3: A bit of a combination of the first two phases. They'll slide around briefly before hopping. On landing they will fire a black hole projectile towards you. It's a large slow moving orb that will suck in fire around it, but won't suck in the character. They will also fire several circles of fire.
+
+Shine slash while they are landing, dodge the black hole and absorb as much fire into your shield as possible.
 
 ## QUETZALCOATL
 6 Floors
@@ -517,7 +525,7 @@ The main difficulty here is RNG, unlocking one of each of the required orbs, and
 _Defeat Leocadia's Toys in Jabberwock without being hit by any of his black holes (No warp glitch, New Map on load)_
 </pre></big>
 
-Leocadia's Toys will start using black holes on the third phase of the fight (the red health bar). They are massive slow moving projectiles. He will jump, land, then shoot at you. He will only fire a black hole every other time he jumps. So after he fires, run around the black hole and be prepared to shine slash when he lands. Remember to block the fire projectiles with your shield to build up your meter. Other than that basic boss strategy still applies.
+Leocadia's Toys will start using black holes on the third phase of the fight (the red health bar). They are massive slow moving projectiles. He will jump, land, then shoot at you. After he fires, run around the black hole and be prepared to shine slash when he lands. Remember to block the fire projectiles with your shield to build up your meter. Other than that basic boss strategy still applies.
 
 
     
