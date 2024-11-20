@@ -1334,7 +1334,7 @@ None
 **Treasures**\
 After defeating Boyd - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 None
 
 **Notable Steals**\
@@ -1415,7 +1415,7 @@ Simply open your inventory during your turn, select the Trainer and discard it. 
 
 ![Map 1](https://github.com/user-attachments/assets/08dc1af7-e308-4872-9eb8-4fbd68ade5e4)
 
-**Victory**: Seize\
+**Objective**: Seize\
 **Defeat**: Ike dies
 
 **Bonus EXP**\
@@ -1436,7 +1436,7 @@ Beginning of chapter - 4x ![Iron Sword](https://github.com/user-attachments/asse
 ![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (Building) - ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
 ![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) (Building) - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe\
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Zawana) - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword
 
@@ -1522,7 +1522,7 @@ None
 **Treasures**\
 None
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Ikanau) - ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Steel Axe](https://github.com/user-attachments/assets/8961d63c-f098-4b89-8402-a254f6652d1c) Steel Axe
@@ -1587,7 +1587,7 @@ _Clear 'Rescue'_
 
 ### Map
 
-![Map 3](https://github.com/user-attachments/assets/06382190-5dab-48dd-9474-21ee513eedd3)
+![Map 3](https://github.com/user-attachments/assets/37260bc6-284f-4d8e-848a-b263cebac9c4)
 
 **Objective**: Defeat Boss\
 **Game Over**: Ike dies
@@ -1608,7 +1608,7 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 **Treasures**\
 ![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (Building) - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Havetti) - ![Thief Band](https://github.com/user-attachments/assets/3881d7f7-c228-4846-93d5-a16dd267a903) Thief's Band (Available only if you've beaten the game once)\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Bandit) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
@@ -1698,7 +1698,7 @@ None
 **Treasures**\
 Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword (on Ike's inventory)\
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Maijin) - ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
@@ -1767,7 +1767,7 @@ _Clear 'Roadside Battle'_
 
 ### Map
 
-![Map 5](https://github.com/user-attachments/assets/79db2d2f-0d35-4e1e-8840-7f6ef8829f88)
+![Map 5](https://github.com/user-attachments/assets/85036083-a911-41a4-afac-e3ad7e34d3c5)
 
 **Objective**: Defend for 6 turns\
 **Game Over**: Ike dies, Enemy seizes location
@@ -1788,7 +1788,7 @@ None
 **Treasures**\
 None
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Dakova) - ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Torch](https://github.com/user-attachments/assets/321ceb96-9d9f-4c96-82df-b96fb9ea6872) Torch\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hammer](https://github.com/user-attachments/assets/c7cbd707-7fa6-42e3-98fb-14cdb0500758) Hammer\
@@ -1913,7 +1913,7 @@ None
 **Treasures**\
 Clear the chapter with Rhys alive - ![Mend](https://github.com/user-attachments/assets/795a6c5c-5f24-46e8-b272-e6463562670f) Mend (on Rhys' inventory)\
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Emil) - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Lance Knight) - ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
@@ -2010,7 +2010,7 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
 **Max Units**\
-6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, appearing alongside enemy reinforcement) + 1 (Mia, when recruited)
+6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, appearing alongside enemy reinforcement) + 1 (Mia, upon being recruited)
 
 **Allies**\
 ![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Mia (appears at end of turn 1, can be recruited by talking to her with Ike)
@@ -2024,7 +2024,7 @@ Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 ![2-White](https://github.com/user-attachments/assets/57635474-afaa-4643-9f24-4c1a0c5bc8d7) (Chest) - ![Ward](https://github.com/user-attachments/assets/d1295674-dff3-4663-ad08-12211e2241f3) Ward\
 ![3-White](https://github.com/user-attachments/assets/86de8e7a-abad-41eb-aa25-8dbb9a903a89) (Chest) - ![Miracle (Scroll)](https://github.com/user-attachments/assets/cfad76e5-b234-4073-9e52-a65434fd1496) Miracle
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Baulmer) - ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band (Available only if you've beaten the game once)\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
@@ -2119,7 +2119,7 @@ _Clear 'Shades of Evil'_
 
 ### Map
 
-![Map 8](https://github.com/user-attachments/assets/079a802d-cb91-43b0-bbc3-aee3846239a4)
+![Map 8](https://github.com/user-attachments/assets/894e0ac4-44f1-46c3-a96d-c28ba8d02d2e)
 
 **Objective**: Defend for 8 turns\
 **Game Over**: Ike dies, Enemy seizes location
@@ -2128,7 +2128,7 @@ _Clear 'Shades of Evil'_
 For each unit not deployed: 50 BEXP
 
 **Max Units**\
-6 + 1 (Ilyana, when recruited)
+6 + 1 (Ilyana, upon being recruited)
 
 **Allies**\
 None
@@ -2140,7 +2140,7 @@ None
 **Treasures**\
 None
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/01e499f3-424d-4ef7-846e-ba15eb358dc9) (Kamura) - ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band\
 ![A-White](https://github.com/user-attachments/assets/3ab9bbae-4119-4ee8-9c3f-60068f9d3559) (Archer) - ![Longbow](https://github.com/user-attachments/assets/3967f55f-bcc0-499e-9701-a7de4aa826ce) Longbow\
 ![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) (Priest) - ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
@@ -2265,7 +2265,7 @@ _Clear 'Despair and Hope'_
 
 ### Map
 
-![Map 9](https://github.com/user-attachments/assets/3997d3a2-2c91-4d4a-b401-a5da0969ae13)
+![Map 9](https://github.com/user-attachments/assets/32393b64-2b57-42f9-836e-837ceb14ad26)
 
 **Objective**: Seize\
 **Game Over**: Ike Dies
@@ -2274,10 +2274,10 @@ _Clear 'Despair and Hope'_
 Clear the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 
 **Max Units**\
-8 + 2 (Mist and Rolf, they'll join you on your first turn) + 1 (Marcia, when recruited; appears only if Ike talked to her on Chapter 3)
+8 + 2 (Mist and Rolf, recruited in the first turn) + 1 (Marcia, upon being recruited)
 
 **Allies**\
-![M-Green](https://github.com/user-attachments/assets/8d924713-3993-42c6-80b1-bbdcbe24730d) Marcia (appears on turn 3 if she talked with Ike on Chapter 3; Can be recruited by talking to her with Ike)\
+![M-Green](https://github.com/user-attachments/assets/8d924713-3993-42c6-80b1-bbdcbe24730d) Marcia (Appears on turn 3 if she talked with Ike on Chapter 3; Can be recruited by talking to her with Ike)\
 ![L-Yellow](https://github.com/user-attachments/assets/e3dd6c77-5c81-49d9-95ae-cf230d4cc4a5) Lethe (Recruited at the end of the chapter if she survives)\
 ![M-Yellow](https://github.com/user-attachments/assets/9215f418-2e17-42a7-b26c-8e9d12168d83) Mordecai (Recruited at the end of the chapter if he survives)
 
@@ -2289,7 +2289,7 @@ Clear the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 ![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) (Building) - ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore\
 ![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) (Building) - ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff) - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll
 
 **Notable Steals**\
@@ -2431,7 +2431,7 @@ Beginning of Chapter: 20.000 Gold\
 ![4 - White](https://github.com/user-attachments/assets/0128dd9f-7be3-41ec-9ca3-acbb48e93ddf) (Chest) - ![Counter (Scroll)](https://github.com/user-attachments/assets/4045810c-2298-4b71-9f16-62a2bb7169ba) Counter\
 ![5 - White](https://github.com/user-attachments/assets/f7b6cbcb-4fed-4f66-9122-75a0132305e6) (Chest) - ![Statue Fragment](https://github.com/user-attachments/assets/19c25d19-7c47-4e41-b341-bd3d281f4123) Statue Fragment
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/bea6535c-004b-41e2-ac42-3ed8db8c7f4c) (Danomill) - ![Master Seal](https://github.com/user-attachments/assets/c2d10ea9-6487-4bb3-ba18-58b1a83c5723) Master Seal\
 ![A-White](https://github.com/user-attachments/assets/f38b4930-2559-4dd5-baff-e001e16a3651) (Soldier) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
 ![B-White](https://github.com/user-attachments/assets/8880fd4f-a578-4c43-be33-938534425915) (Soldier) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
@@ -2552,7 +2552,7 @@ _Clear 'Prisoner Release'_
 
 ### Map
 
-![Map 11](https://github.com/user-attachments/assets/a2f4a598-7b18-477a-bfcf-568f185da9a6)
+![Map 11](https://github.com/user-attachments/assets/bf3d5537-77aa-4a7f-b5ab-453c1ffa5bfe)
 
 **Objective**: Arrive\
 **Game Over**: Ike dies
@@ -2563,7 +2563,7 @@ For each enemy Vigilante alive (Zihark counts as a Vigilante): 50 BEXP\
 Clear the chapter: 50 BEXP
 
 **Max Units**\
-13 + 1 (Zihark, when recruited)
+13 + 1 (Zihark, upon being recruited)
 
 **Allies**\
 None
@@ -2578,7 +2578,7 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 ![2-White](https://github.com/user-attachments/assets/86e29a1b-78c5-475e-9be1-7027555a6137) (Building) - ![Elwind](https://github.com/user-attachments/assets/b5189e28-08c3-4dbb-87d9-f099fd0cf6ef) Elwind\
 ![3-White](https://github.com/user-attachments/assets/3054187b-5fd4-4d31-b52e-5bd9c91b17d4) (Building) - ![Killer Lance](https://github.com/user-attachments/assets/153fdd9a-2dc7-455e-9a4d-bf0d088deccf) Killer Lance
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) (Mackoya) - ![Master Seal](https://github.com/user-attachments/assets/8b1e3817-d76d-450f-847a-3942e5ba0d28) Master Seal
 
 **Notable Steals**\
@@ -2699,7 +2699,7 @@ _Clear 'Blood Runs Red'_
 Clear the chapter in 9 turns or less: 200 BEXP (-20 for each extra turn)
 
 **Max Units**\
-10 + 1 (Jill, when recruited)
+10 + 1 (Jill, upon being recruited)
 
 **Allies**\
 ![J-Green](https://github.com/user-attachments/assets/d3becf08-0088-406d-bae0-56fe4d1b0cd4) Jill (Appears on turn 3 if she was not killed in Chapter 11; Can be recruited by talking to her with Ike)
@@ -2711,7 +2711,7 @@ Clear the chapter in 9 turns or less: 200 BEXP (-20 for each extra turn)
 **Treasures**\
 None
 
-**Drops by Enemeis**\
+**Dropped by Enemeis**\
 ![A-White](https://github.com/user-attachments/assets/daea7f03-9d76-4645-93f5-746a73d5de82) (Raven) - ![Arms Scroll](https://github.com/user-attachments/assets/dcc7abf4-edeb-46fc-b6a0-cf0dbf837600) Arms Scroll\
 ![B-White](https://github.com/user-attachments/assets/3e704aaf-67ae-478e-bb21-9f13b5724f63) (Raven) - ![Laguz Stone](https://github.com/user-attachments/assets/a8ab0dea-b5ad-4ccf-88e1-f01a0fa5fe78) Laguz Stone\
 ![C-White](https://github.com/user-attachments/assets/12458caf-cc96-4150-80ac-9f5e7768d7e1) (Raven) - ![Secret Book](https://github.com/user-attachments/assets/25a4a939-2e54-428a-9533-93e68a7f4aa2) Secret Book\
@@ -2827,7 +2827,7 @@ _Clear 'A Strange Land'_
 
 ![Map 13](https://github.com/user-attachments/assets/0ee6b7ea-68c6-4bfa-8fca-6ab9fe507b00)
 
-**Victory**: Defend for 10 Turns\
+**Objective**: Defend for 10 Turns\
 **Defeat**: Ike Dies, Enemy seizes location
 
 **Bonus EXP**\
@@ -2835,7 +2835,7 @@ For each unit not deployed: 50 BEXP\
 Clear the chapter: 100 BEXP
 
 **Max Units**\
-12 + 2 (Astride and Gatrie upon joining)
+12 + 2 (Astride and Gatrie, upon being recruited)
 
 **Allies**\
 ![A-Green](https://github.com/user-attachments/assets/f404f8d4-0280-4061-9ed2-a408b3d62a98) Astrid (Can be recruited by talking to her with Ike)\
@@ -2855,7 +2855,7 @@ Clear the chapter: 100 BEXP
 ![6-White](https://github.com/user-attachments/assets/3d5f69b1-4315-4e15-81ca-8070c6262ac4) (Chest) - ![Energy Drop](https://github.com/user-attachments/assets/422c4486-93a8-4b76-a771-a933639c658c) Energy Drop\
 ![7-White](https://github.com/user-attachments/assets/05b286fa-582f-42bc-963e-8e490d9fdf32) (Chest) - ![Speedwing](https://github.com/user-attachments/assets/3d64d912-2f5a-4881-93b5-04559c02e1b3) Speedwing
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/8e563b18-ff95-4e36-9c08-5e62d2a90acd) (Norris) - ![Longbow](https://github.com/user-attachments/assets/daeef958-7770-4987-8bc9-e60ff630d4bd) Longbow\
 ![A-White](https://github.com/user-attachments/assets/4f28d1b2-b212-4629-9248-55f31fe350e7) (Raven) - ![Coin](https://github.com/user-attachments/assets/6d3fd5a5-5024-465d-80bd-6bde30fab43c) Coin\
 ![B-White](https://github.com/user-attachments/assets/a15da5b1-f08f-487f-822e-8b3214ab4199) (Raven) - ![Coin](https://github.com/user-attachments/assets/13528951-04d3-4810-b557-18300da04877) Coin
@@ -3025,7 +3025,7 @@ Clear the chapter in 5 turns or less: 300 BEXP (-30 for each extra turn)\
 Clear the chapter: 100 BEXP
 
 **Max Units**\
-13 + 1 (Makalov, when recruited)
+13 + 1 (Makalov, upon being recruited)
 
 **Allies**\
 None
@@ -3039,7 +3039,7 @@ None
 ![2-White](https://github.com/user-attachments/assets/afafaec2-a934-4fac-b6d8-120bb79adcfd) (Building) - ![Vantage (Skill)](https://github.com/user-attachments/assets/e4c4cc45-99fa-4bed-acf0-a0f3452357b5) Vantage\
 ![3-White](https://github.com/user-attachments/assets/ab9af707-7714-4e02-bfcb-ed446287de8a) (Building) - ![Secret Book](https://github.com/user-attachments/assets/8024ff32-413d-43db-8380-c615cfae3c71) Secret Book
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/a69e2e62-dce1-4c3d-b01a-05d461375f91) (Gashilama) - ![Killer Axe](https://github.com/user-attachments/assets/e8d086b5-ad13-492c-a1bb-c1b61b254a33) Killer Axe\
 ![M-Red](https://github.com/user-attachments/assets/4d301fd5-9c5c-4b64-aede-091120ad6aa8) (Makalov) - ![Red Gem](https://github.com/user-attachments/assets/dbe8675f-740c-40cc-92c1-8e924692f101) Red Gem (If you kill him)\
 ![A-White](https://github.com/user-attachments/assets/6dbac436-cc90-4c57-8893-b776f4e3687a) (Lance Knight) - ![Laguz Lance](https://github.com/user-attachments/assets/39748a97-bd3a-4d55-9bf3-f9591b965e53) Laguz Lance\
@@ -3164,7 +3164,7 @@ All Treasures requires any unit to step on the designated zone of the items for 
 ![8-White](https://github.com/user-attachments/assets/636a9681-b8ac-447e-97c9-0b16e187d223) (Sand) - ![Statue Fragment](https://github.com/user-attachments/assets/fab0f634-0a13-4ea3-a3e0-4aca01df27fa) Statue Fragment\
 ![9-White](https://github.com/user-attachments/assets/a825824a-a9f3-488d-924d-65fc6ed39201) (Sand) - ![White Gem](https://github.com/user-attachments/assets/ab088880-018f-45bc-9b58-30e3442367c6) White Gem
 
-**Drops by Enemies**\
+**Dropped by Enemies**\
 None
 
 **Notable Steals**\
@@ -3297,6 +3297,84 @@ _Clear 'The Feral Frontier' after obtaining all the desert treasures_
 
 ## Chapter 16: The Atonement
 
+### Map
+
+![Map 16](https://github.com/user-attachments/assets/f922af72-bf3b-44f0-b174-d683aa215bb2)
+
+**Objective**: Seize objective\
+**Defeat**: Ike dies
+
+**Bonus EXP**\
+Clear the chapter in 8 turns or less: 400 BEXP (-30 for each extra turn)\
+Clear the chapter: 100 BEXP
+
+**Max Units**
+11 + 1 (Devdan, upon being recruited)
+
+**Allies**\
+None
+
+#
+
+### Items
+
+**Treasures**\
+Selecting the conversation "Stefan" in the base, and also selecting "Yes" - ![Occult Scroll](https://github.com/user-attachments/assets/2d8f48bf-a69c-43aa-8707-233c7b4fcaf6) Occult Scroll (Only available is Stefan was recruited in the previous chapter, and only available in Chapter 16)
+![1-White](https://github.com/user-attachments/assets/dff480fd-0e4b-49a5-9a38-abe52b449b8f) (Chest) - ![Silver Lance](https://github.com/user-attachments/assets/73bc5034-0074-4260-b198-73f940b142a3) Silver Lance\
+![2-White](https://github.com/user-attachments/assets/ef21181f-cc91-4da7-a317-7f294c1844e9) (Chest) - ![Ashera Icon](https://github.com/user-attachments/assets/d90ba9df-0889-459e-a32e-5668f75a5408) Ashera Icon\
+![3-White](https://github.com/user-attachments/assets/32d87efe-90bc-4393-b63a-907d3882b656) (Chest) - ![Full Guard](https://github.com/user-attachments/assets/2d061fd6-bf9b-48c5-b704-9bb3eabf416a) Full Guard\
+![4-White](https://github.com/user-attachments/assets/91e7f921-e999-486e-a6dd-86c6db465127) (Chest) - ![Dracoshield](https://github.com/user-attachments/assets/16d53bf1-045e-4c2f-b212-896bd0bbaec3) Dracoshield\
+![5-White](https://github.com/user-attachments/assets/2c5bd64c-581e-4b0e-a44c-78e131982e1e) (Chest) - ![Bolting](https://github.com/user-attachments/assets/be549692-d897-4b85-8f45-223b45f81d49) Bolting\
+![6-White](https://github.com/user-attachments/assets/d76c868d-48ab-40e8-bdca-4194f385140c) (Chest) - ![Physic](https://github.com/user-attachments/assets/8302b0f7-0542-455f-83d3-123cf05b0e7f) Physic
+
+**Dropped by Enemies**\
+![B-Red](https://github.com/user-attachments/assets/f5c3b78e-dbdc-4125-a987-41165b3174e7) (Kimaarsi) - ![Spear](https://github.com/user-attachments/assets/d727700a-0e02-42ae-a810-8581ae232782) Spear\
+![A-White](https://github.com/user-attachments/assets/f2d85723-033c-4b1a-81c3-2859dc698205) (Mage) - ![Gamble (Scroll)](https://github.com/user-attachments/assets/06e18a33-c892-419c-af30-822aa8887606) Gamble\
+![B-White](https://github.com/user-attachments/assets/1fb7e34a-058f-4151-b874-b2d9668abcfc) (Halemberdier) - ![Chest Key](https://github.com/user-attachments/assets/7ebedfb9-e2ef-412b-88d1-92312587bc16) Chest Key\
+![C-White](https://github.com/user-attachments/assets/98dc796c-dfc3-4c23-a1af-c2e949ae8c75) (Archer) - ![Chest Key](https://github.com/user-attachments/assets/8efc3bc6-f13e-45a1-b265-9119ee39c99b) Chest Key
+
+**Notable Steals**\
+![D-White](https://github.com/user-attachments/assets/169c12f9-0c2d-4ac2-8a9e-38ca726c330c) (Fighter) - ![Hand Axe](https://github.com/user-attachments/assets/34df2688-90a6-42d6-803f-e1ff1ca29cf8) Hand Axe
+
+#
+
+### Enemies
+
+**Units**
+![B-Red](https://github.com/user-attachments/assets/fb95fa0f-ddeb-4a31-a383-238f448d37a3) Kimaarsi\
+![D-Red](https://github.com/user-attachments/assets/134af54e-a07b-46bd-b964-77c07fb9bb59) Devdan (Can be recruited by talking to him with Soren, or Mist, or Rolf, or Sothe, or Tormod)\
+2x Fighters\
+11x Myrmidons\
+2x Archers\
+1x Sniper\
+2x Soldiers\
+3x Knights\
+5x Mages\
+2x Priest
+
+**Reinforcements**
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/4f54a101-6d88-46ca-be4c-472050775aaf) Turn 5:\
+1x Thief, near Devdan;\
+![Reinforcement - Orange](https://github.com/user-attachments/assets/ac554674-a935-4eb8-9189-5f726cbb376b) Turn 7:\
+2x Soldiers, at the starting point;\
+![Reinforcement - Red](https://github.com/user-attachments/assets/b3beac55-4b43-445c-8709-554d09e27339) Turn 8:\
+2x Soldiers, same as the previous one;\
+![Reinforcement - Purple](https://github.com/user-attachments/assets/87c3d417-fbb2-4ce3-9e03-22f4467bff87) Turn 9:\
+1x Archer, 1x Soldier, near Devdan.
+
+**Boss**
+
+#
+
+### Achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460381.png">
+
+<big><pre>
+[Polite and Well Mannered! (5)](https://retroachievements.org/achievement/394909)
+_Recruit Devdan_
+</pre></big>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460510.png">
 
 <big><pre>
@@ -3304,13 +3382,9 @@ _Clear 'The Feral Frontier' after obtaining all the desert treasures_
 _Clear 'The Atonement'_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460381.png">
+#
 
-<big><pre>
-[Polite and Well Mannered! (5)](https://retroachievements.org/achievement/394909)
-_Recruit Devdan_
-</pre></big>
+### Guide
 
 ## Chapter 17: Day Breaks
 
