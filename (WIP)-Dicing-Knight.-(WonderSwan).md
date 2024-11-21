@@ -163,34 +163,35 @@ Search style refers to how enemies will notice you are in the room. Before they 
  - Contact - will only attack if you touch, shield bash, or attack them
 
 | Image | Manual Name | Guide Name| HP | Attack Pattern | Search Style
-|--|--|--|--|--|--|
-| <img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e1.GIF?raw=true"> | Gerle Pepox · Gondar Nox |Blue Slime|1||Hearing|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e2.GIF?raw=true">|Bemmepapox · Gondar Nexus|Red Slime|6||Hearing|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e3.GIF?raw=true">|Armor Knight|Knight|10||Vision (Narrow)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e4.GIF?raw=true">|Sculgon|Skeleton|10||Vision (Narrow)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e5.GIF?raw=true">|Floating killer EX|Mine|1|These mines will explode into a fire circle when you get too close, have your shield at the ready. Note: These mines can be killed if time is frozen, or if you use shine slash from far enough away, and they CAN drop the exit key. If there are no enemies left, start hunting these down. Fortuner: they will also spin and send out spirals of fire to dodge.|Hearing|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e6.GIF?raw=true">|Missile Beamer|Beam Robot|7||Vision (Wide)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e7.GIF?raw=true">|Mario Dot Net|Fire Robot|6||Vision (Wide)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e8.GIF?raw=true">|Witch Witch|Witch|4||Vision (Narrow)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e9.GIF?raw=true">|Galapagos| Penguin|4||Vision (Narrow)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e10.GIF?raw=true">|Cube|Cube|1||Hearing|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e11.GIF?raw=true"> |Mad Potion|Potion|1||Contact|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e12.GIF?raw=true"> |Nukoko ★ Showtime|Imp|4||Vision (Narrow)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e13.GIF?raw=true">|Joker|Joker|7||Vision (Wide)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e14.GIF?raw=true"> |Heartbeat|Succubus|4||Vision (Wide)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e15.GIF?raw=true">|Kunochi|Kunochi|4||Hearing|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e16.GIF?raw=true">|Meidou|Gun Maid|6||Vision (Narrow)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e17.GIF?raw=true">|Spamaidu|Sword Maid|7||Vision (Narrow)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e18.GIF?raw=true">| Yang Yang|Fairy|6||Hearing|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e19.GIF?raw=true">|Karakuri Cannon||10||Vision (Narrow)|
-|<img align="left" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e20.GIF?raw=true">|Karakuri Epson|Fire Mech|7||Vision (Narrow)|
-|<img align="left" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e21.GIF?raw=true">|Karakuri Xerox|Beam Mech|10||Vision (Narrow)|
-|<img align="left" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e22.GIF?raw=true">|Charlenite|Punching Mech|7||Vision (Wide)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e23.GIF?raw=true">|Hikaru Knight|Swordman|7||Vision (Wide)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e24.GIF?raw=true">|Chiffron|Swordwoman|3||Vision (Wide)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e25.GIF?raw=true">|Nectar|Magic Circle|5||Vision (Narrow)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e26.GIF?raw=true">|Moonlay|Light Mage|3||Vision (Narrow)|
+|:--:|--|--|--|--|--|
+| <img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e1.GIF?raw=true"> | Gerle Pepox · Gondar Nox |Blue Slime|1||Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e2.GIF?raw=true">|Bemmepapox · Gondar Nexus|Red Slime|6||Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e3.GIF?raw=true">|Armor Knight|Knight|10||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e4.GIF?raw=true">|Sculgon|Skeleton|10||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e5.GIF?raw=true">|Floating killer EX|Mine|1|These mines will explode into a fire circle when you get too close, have your shield at the ready. Note: These mines can be killed if time is frozen, or if you use shine slash from far enough away, and they CAN drop the exit key. If there are no enemies left, start hunting these down. Fortuner: they will also spin and send out spirals of fire to dodge.|Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e6.GIF?raw=true">|Missile Beamer|Beam Robot|7||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e7.GIF?raw=true">|Mario Dot Net|Fire Robot|6||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e8.GIF?raw=true">|Witch Witch|Witch|4||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e9.GIF?raw=true">|Galapagos| Penguin|4||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e10.GIF?raw=true">|Cube|Cube|1||Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e11.GIF?raw=true"> |Mad Potion|Potion|1||Contact|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e12.GIF?raw=true"> |Nukoko ★ Showtime|Imp|4||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e13.GIF?raw=true">|Joker|Joker|7||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e14.GIF?raw=true"> |Heartbeat|Succubus|4||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e15.GIF?raw=true">|Kunochi|Kunochi|4||Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e16.GIF?raw=true">|Meidou|Gun Maid|6||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e17.GIF?raw=true">|Spamaidu|Sword Maid|7||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e18.GIF?raw=true">| Yang Yang|Fairy|6||Hearing|
+|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e20.GIF?raw=true">|Karakuri Cannon|Fire Mech|10||Vision (Narrow)|
+|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e21.GIF?raw=true">|Karakuri Epson|Beam Mech|7||Vision (Narrow)|
+|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e22.GIF?raw=true">|Karakuri Xerox|Punching Mech|10||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e23.GIF?raw=true">|Charlenite|Swordman|7||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e24.GIF?raw=true">|Hikaru Knight|Swordwoman|7||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e19.GIF?raw=true">|Chiffron|Librarian|3|Teleports<sup>1</sup>.|Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e25.GIF?raw=true">|Nectar|Magic Circle|5|Teleports<sup>1</sup>.|Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e26.GIF?raw=true">|Moonlay|Light Mage|3|Teleports<sup>1</sup>.|Vision (Narrow)|
 
+<sup>1</sup> Enemy will teleport after every hit from your weapon or shield, sometimes they can teleport directly on top of you or behind you and get a hit off before you can do anything. I recommend using special attacks on these enemies to kill them quickly because of this, especially the last two.
 
 
 # 8) Dungeon Guides
