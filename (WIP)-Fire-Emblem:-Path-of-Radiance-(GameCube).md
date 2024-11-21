@@ -32,22 +32,52 @@ Fire Emblem: Path of Radiance takes place in the continent of Tellius, divided i
 
 One of the continents, Daein, starts to invade Crimea, causing the princess of Crimea to escape. She later gets found by Ike and the Greil Mercenaries, and decide to help her by bringing her back to the throne of Crimea, and fending off the constant assault of the Daein army.
 
-> [!WARNING]
-> This guide will be based around the hard difficulty. Each difficulty not only changes the stats of the enemies, but also the number of enemies and their position in each map, and also the availability of certain items held by the enemies.
+> [!NOTE]
+> This guide will be based around Hard Mode. This is due to some achievements requiring this difficulty.\
+> It is suggested to first play on a lower difficulty, to gain some familiarity with the game.
 
 # Roadmap
 
 ## Beat the Game
 
-Beating the game will require to go through each chapter of the game, with one achievement related to beating them, and the final one about beating the Final Chapter: Repatriation.
+Beating the game will require to clear each chapter in the game and the last one, Final Chapter: Repatriation. These achievements can be done on any difficulty, but the enemy formation or their density, and the availability of some items may differ between each difficulty.
 
-We'll also be playing on hard difficulty to earn the missable achievements about beating specific chapter and the entire game in hard difficulty. You can play through the game on a lower difficulty if you need to familiarize a bit with the game, but some information on this guide may not be accurate on any difficulty other than hard difficulty.
+<details><summary>Related Achievements</summary>
+
+* [Fresh Member of the Greil Mercenaries](https://retroachievements.org/achievement/394770)
+* [Kidnapped!](https://retroachievements.org/achievement/394771)
+* [Sea Scum](https://retroachievements.org/achievement/394772)
+* [The War Begins](https://retroachievements.org/achievement/394773)
+* [Into the Mist](https://retroachievements.org/achievement/394774)
+* [Escaping the Homeland](https://retroachievements.org/achievement/394776)
+* [Reunited](https://retroachievements.org/achievement/394821)
+* [Backed into a Corner](https://retroachievements.org/achievement/394824)
+* [Pirates!](https://retroachievements.org/achievement/394827)
+* [Pressured Shoulders](https://retroachievements.org/achievement/394829)
+* [Ignorance Is Bliss](https://retroachievements.org/achievement/394839)
+* [Helping Hand](https://retroachievements.org/achievement/394890)
+* [Begnion Beginnings](https://retroachievements.org/achievement/394893)
+* [Sniffing the Truth](https://retroachievements.org/achievement/394901)
+* [Desert Classic](https://retroachievements.org/achievement/394904)
+* [Suspicious Bishop](https://retroachievements.org/achievement/394908)
+* [Champion of Beauty](https://retroachievements.org/achievement/394911)
+* [Counterattack!](https://retroachievements.org/achievement/394912)
+* [Normal Route](https://retroachievements.org/achievement/394915)
+* [Reminisce](https://retroachievements.org/achievement/395176)
+* [The Truth Revealed](https://retroachievements.org/achievement/395178)
+* [Holy Spirit Activate](https://retroachievements.org/achievement/395182)
+* [Riven Bridge](https://retroachievements.org/achievement/395185)
+* [The Elite Guard](https://retroachievements.org/achievement/395187)
+* [Uphill Battle](https://retroachievements.org/achievement/395257)
+* [A New Recruit](https://retroachievements.org/achievement/395258)
+* [Laguz Slayer](https://retroachievements.org/achievement/399735)
+* [It Is Truly Over](https://retroachievements.org/achievement/399736)
+
+</details>
 
 ## Missables
 
-Most of the chapters in the game contain missable achievements, some of them being related to recruiting units or triggering special events. Others instead are challenges, mostly related to the requirements to earn BEXP. Because of the lenght to reach these challenges, a heads up about them is required to better prepare for them.
-
-There are also achievements that require beating certain maps on Hard Mode, hence the entire guide is based solely on this difficulty.
+Most of the chapters in the game contain missable achievements, some of them being related to recruiting units, triggering special events, or clearing some chapters on Hard Mode. Others instead are challenges, mostly related to the requirements to earn BEXP. Because of the lenght to reach these challenges, a heads up about them is required to better prepare for them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460425.png">
 
@@ -124,7 +154,7 @@ _Steal the Rexaura during 'Repatriation'_
 You're normally not capable of stealing the Rexaura from the Bishop, due to him having it equipped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL, and being able to use the Silence Staff.\
 Naturally, you'll also need a Thief/Assassin to steal the Rexaura, whose SPD is high enough to make it possible to steal it. They may be needed to also lower his HP safely to the single digit, to force the Bishop to use his Elixir and unequip the Rexaura when silenced.
 
-### Related Achievements
+<details><summary>Related Achievements</summary>
 
 * [Dakova the Slain](https://retroachievements.org/achievement/394775)
 * [A Hard March Towards the South](https://retroachievements.org/achievement/394777)
@@ -167,23 +197,27 @@ Naturally, you'll also need a Thief/Assassin to steal the Rexaura, whose SPD is 
 * [An End to the Terror](https://retroachievements.org/achievement/399737)
 * [Shining Light](https://retroachievements.org/achievement/400729)
 
+</details>
+
 ## Trial Maps
 
-Trial Maps are extra content that can be unlocked either by finishing the game on a certain difficulty or connecting the gamecube with either of the Fire Emblem GBA games through link cable. Only maps that can be unlocked in-game have achievements about them, while the ones through link cable have been left out.
+Trial Maps are extra content that can be unlocked either by finishing the game on a certain difficulty, with Hard Mode letting you unlocking all three of them, or connecting the gamecube with each of the Fire Emblem games for the GBA through link cable. Only maps that can be unlocked in-game have achievements about them, while the ones through link cable have been left out.
 
-Trial Maps will let you use characters that you've used up until the final chapter, as well as your convoy and how you left it. You also have the possibility of using extra characters that can be unlocked by finishing the game a number of times, only usable in Trial Maps.
+Trial Maps will let you use characters that you've used up until the final chapter, as well as any item you've left in your convoy in that save. You also have the possibility of using extra characters that can be unlocked by finishing the game a number of times, only usable in Trial Maps.
 
-* ![Small_portrait_ashnard_01_fe09](https://github.com/user-attachments/assets/3321f68d-0f24-46e0-9aac-ea689bb62cdd) **Ashanard**: Beat the game fifteen times
-* ![Small_portrait_bryce_fe09](https://github.com/user-attachments/assets/653da72a-9d33-452c-9e9e-b5dab62a7c9e) **Bryce**: Beat the game ten times
-* ![Small_portrait_petrine_fe09](https://github.com/user-attachments/assets/71d93fe8-2c1e-4c66-afc3-c5b2fa8ba6a2) **Petrine**: Beat the game seven times
-* ![Small_portrait_shiharam_fe09](https://github.com/user-attachments/assets/d02e2273-0ca5-44e3-9b69-8186b4805bb1) **Shiharam**: Beat the game five times
 * ![Small_portrait_oliver_fe09](https://github.com/user-attachments/assets/59e7076a-4e80-4267-a1e7-3f2f56202ddf) **Oliver**: Beat the game three times
+* ![Small_portrait_shiharam_fe09](https://github.com/user-attachments/assets/d02e2273-0ca5-44e3-9b69-8186b4805bb1) **Shiharam**: Beat the game five times
+* ![Small_portrait_petrine_fe09](https://github.com/user-attachments/assets/71d93fe8-2c1e-4c66-afc3-c5b2fa8ba6a2) **Petrine**: Beat the game seven times
+* ![Small_portrait_bryce_fe09](https://github.com/user-attachments/assets/653da72a-9d33-452c-9e9e-b5dab62a7c9e) **Bryce**: Beat the game ten times
+* ![Small_portrait_ashnard_01_fe09](https://github.com/user-attachments/assets/3321f68d-0f24-46e0-9aac-ea689bb62cdd) **Ashanard**: Beat the game fifteen times
 
-### Related Achievements
+<details><summary>Related Achievements</summary>
 
 * [Upwards!](https://retroachievements.org/achievement/400731)
 * [Stranded](https://retroachievements.org/achievement/400732)
 * [Hostage](https://retroachievements.org/achievement/400733)
+
+</details>
 
 # General
 
@@ -191,9 +225,6 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 ### ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike
 
-<Details>
-
-**Data**
 | **Ranger Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 19 | 5 | 1 | 6 | 7 | 6 | 5 | 0 | 9 | 9 | 6 |
@@ -213,17 +244,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 11 | 8 | 12 | 9 | 8 | 2 | 1 |
 | **A** | 26 | 11 | 19 | 14 | 11 | 3 | 2 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/22fd3673-2d4e-4ab5-9fa6-b04b6db9c8d3) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd
 
-<Details>
-
-**Data**
 | **Fighter Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 30 | 7 | 0 | 4 | 6 | 4 | 5 | 0 | 10 | 10 | 6 |
@@ -243,17 +267,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 15 | 10 | 8 | 5 |
 | **A** | 20 | 178 | 11 | 8 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a729a9a5-f0b1-4a6e-b285-871cfac03f76) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar
 
-<Details>
-
-**Data**
 | **Lance Knight Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 26 | 6 | 1 | 6 | 7 | 5 | 8 | 0 | 10 | 33 | 8 |
@@ -275,17 +292,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 <sub>*Has to be chosen over the other options on promotion</sub>
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_titania_fe09](https://github.com/user-attachments/assets/d8a9a353-1f68-4cd8-8b28-20c52063684f) ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania
 
-<Details>
-
-**Data**
 | **Paladin Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 33 | 12 | 4 | 13 | 14 | 11 | 11 | 7 | 8 | 31 | 9 |
@@ -304,17 +314,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 11 | 15 | 8 | 6 |
 | **A** | 26 | 20 | 11 | 9 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_rhys_fe09](https://github.com/user-attachments/assets/3dfb9d9d-e793-4224-a528-5d0f1a8fb3a4) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys
 
-<Details>
-
-**Data**
 | **Priest Lv 4** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
 | **Base Stats** | 22 | 0 | 10 | 8 | 5 | 8 | 0 | 14 | 8 | 8 | 5 |
@@ -336,17 +339,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 <sub>*Learned on promotion</sub>
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/3dc20590-4190-438e-b4cf-9ba664dc7951) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon 
 
-<Details>
-
-**Analysis**\
 | Sniper Lv 1 | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 32 | 9 | 6 | 15 | 13 | 9 | 9 | 6 | 9 | 10 | 7 |
@@ -365,17 +361,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 8 | 2 | 4 |
 | **A** | 10 | 4 | 8 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_gatrie_fe09](https://github.com/user-attachments/assets/83e4c56b-881f-4b6e-966d-c0c2148f017d) ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie
 
-<Details>
-
-**Data**
 | **Knight Lv 9** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 31 | 12 | 0 | 6 | 5 | 5 | 14 | 0 | 12 | 16 | 5 |
@@ -395,17 +384,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 8 | 8 | 7 | 6 |
 | **A** | 10 | 12 | 10 | 11 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/75311684-f6f4-4c04-bb49-2ebca3551aea) ![Affinity Dark](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren 
 
-<Details>
-
-**Data**
 | **Mage Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
 | **Base Stats** | 18 | 0 | 6 | 8 | 8 | 5 | 2 | 7 | 6 | 6 | 6 |
@@ -427,17 +409,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 <sub>*Has to be chosen over the other option on promotion</sub>
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_mia_fe09](https://github.com/user-attachments/assets/f1b9b169-8b7c-4de4-a4fb-7ecdb09d43c3) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia 
 
-<Details>
-
-**Data**
 | **Myrmidon Lv 6** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 21 | 7 | 0 | 10 | 13 | 6 | 7 | 2 | 6 | 6 | 6 |
@@ -458,17 +433,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 8 | 8 | 2 |
 | **A** | 12 | 12 | 3 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_ilyana_fe09](https://github.com/user-attachments/assets/2c3704f7-c656-4dac-b45b-ec0c4c877fd1) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Ilyana
 
-<Details>
-
-**Data**
 | **Mage Lv 6** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Stats** | 20 | 1 | 8 | 10 | 9 | 6 | 3 | 10 | 5 | 5 | 5 |
@@ -490,17 +458,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 <sub>*Has to be chosen over the other option on promotion</sub>
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/30f618fe-f627-4123-9ba1-23ad515e6553) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist
 
-<Details>
-
-**Data**
 | **Cleric Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 16 | 1 | 4 | 4 | 7 | 6 | 2 | 7 | 5 | 5 | 5 |
@@ -520,17 +481,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 10 | 6 | 3 | 6 | 3 |
 | **A** | 17 | 9 | 7 | 9 | 5 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/7b695583-643f-4713-92fa-a8e7b3fbac9d) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf
 
-<Details>
-
-**Data**
 | **Archer Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 18 | 5 | 0 | 8 | 6 | 4 | 6 | 2 | 6 | 4 | 4 |
@@ -550,17 +504,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 6 | 2 | 5 | 3 | 3 |
 | **A** | 9 | 4 | 8 | 7 | 5 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_marcia_fe09](https://github.com/user-attachments/assets/c32f218f-a490-4e25-91d2-7257adba44b5) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia
 
-<Details>
-
-**Data**
 | **Pegasus Knight Lv 5** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 20 | 8 | 0 | 7 | 11 | 4 | 8 | 6 | 6 | 22 | 8 |
@@ -580,17 +527,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 7 | 5 | 7 | 5 |
 | **A** | 10 | 8 | 11 | 9 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/1c2cea57-25cc-4704-aafd-40ed73c6e405) ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Lethe
 
-<Details>
-
-**Data**
 | **Beast Tribe (Cat) Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 34 | 12 | 4 | 10 | 12 | 15 | 9 | 7 | 6 | 21 | 7 |
@@ -609,17 +549,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 9 | 4 | 6 | 2 |
 | **A** | 14 | 10 | 9 | 3 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_mordecai_fe09](https://github.com/user-attachments/assets/73bb2966-629d-4626-95a0-396a51cb72ed) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai 
 
-<Details>
-
-**Data**
 | **Beast Tribe (Tiger) Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 41 | 15 | 2 | 8 | 8 | 10 | 13 | 4 | 18 | 33 | 7 |
@@ -638,17 +571,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 5 | 6 | 4 | 5 | 2 |
 | **A** | 8 | 9 | 11 | 7 | 3 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_volke_thief_fe09](https://github.com/user-attachments/assets/431d7745-3ce8-430e-86e9-c0413202630c) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Volke
 
-<Details>
-
-**Data**
 | **Thief Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 25 | 12 | 0 | 13 | 13 | 7 | 7 | 3 | 11 | 11 | 7 |
@@ -668,17 +594,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 1 |
 | **A** | 2 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_brom_fe09](https://github.com/user-attachments/assets/1ad2e6a0-6881-4f06-b8d5-2503e401da09) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom
 
-<Details>
-
-**Data**
 | **Knight Lv 8** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 28 | 10 | 1 | 9 | 7 | 4 | 13 | 2 | 13 | 17 | 5 |
@@ -698,17 +617,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 8 | 8 | 6 |
 | **A** | 11 | 11 | 9 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/e8eb18bb-e09b-4677-b86d-f07e66b91749) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran
 
-<Details>
-
-**Data**
 | **Axe Knight Lv 12** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 30 | 11 | 1 | 10 | 12 | 8 | 10 | 1 | 10 | 33 | 8 |
@@ -730,17 +642,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 <sub>*Has to be chosen over the other option on promotion</sub>
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_nephenee_fe09](https://github.com/user-attachments/assets/701b2f68-42df-4f82-868f-25ef774c27e7) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Nephenee
 
-<Details>
-
-**Data**
 | **Soldier Lv 7** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 22 | 8 | 2 | 10 | 11 | 6 | 9 | 3 | 8 | 10 | 6 |
@@ -760,17 +665,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 8 | 5 | 3 |
 | **A** | 11 | 8 | 5 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_zihark_fe09](https://github.com/user-attachments/assets/e3766dec-b6ad-4bed-a11f-e9ba039e99bb) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark
 
-<Details>
-
-**Data**
 | **Myrmidon Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 25 | 10 | 1 | 13 | 15 | 6 | 7 | 0 | 9 | 10 | 6 |
@@ -791,17 +689,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 9 | 6 | 6 |
 | **A** | 14 | 9 | 9 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_jill_fe09](https://github.com/user-attachments/assets/f4def41f-f98b-4c5e-9555-d9b19d98d567) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill
 
-<Details>
-
-**Data**
 | **Wyvern Rider Lv 8** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 24 | 11 | 0 | 10 | 9 | 6 | 11 | 2 | 7 | 35 | 8 |
@@ -822,17 +713,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **B** | 3 | 4 | 2 |
 | **A** | 5 | 10 | 4 |
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_astrid_fe09](https://github.com/user-attachments/assets/995797fb-c472-4e47-8dde-bbd940813cb7) ![Affinity Wind](https://github.com/user-attachments/assets/7833e5d3-a449-4546-bdcb-35454ba2322a) Astrid
 
-<Details>
-
-**Data**
 | **Bow Knight Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 20 | 6 | 2 | 6 | 7 | 3 | 5 | 4 | 7 | 29 | 8 |
@@ -855,17 +739,10 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 <sub>*Has to be chosen over the other option on promotion</sub>
 
-**Analysis**
-
-</Details>
-
 #
 
 ### ![Small_portrait_makalov_fe09](https://github.com/user-attachments/assets/21026684-623d-4cfb-a883-2ed9901c5f6a) ![Affinity Thunder](https://github.com/user-attachments/assets/30a187b4-90df-4e98-9d75-b6f328b985cc) Makalov
 
-<Details>
-
-**Data**
 | **Sword Knight Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 30 | 9 | 2 | 7 | 10 | 8 | 10 | 2 | 10 | 33 | 8 |
@@ -887,10 +764,6 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **A** | 10 | 5 | 4 |
 
 <sub>*Has to be chosen over the other option on promotion</sub>
-
-**Analysis**
-
-</Details>
 
 #
 
@@ -1328,7 +1201,7 @@ When clearing a chapter, if you have the related setting activated, you can be n
 ![Prologue](https://github.com/user-attachments/assets/c0e335c4-bd17-4341-a5c4-294763d65677)
 
 **Objective**: Defeat boss\
-**Game Over**: Ike dies
+**Defeat**: Ike dies
 
 **Bonus EXP**\
 None
@@ -1516,7 +1389,7 @@ _Clear 'The Battle Begins'_
 ![Map 2](https://github.com/user-attachments/assets/7e5ad335-9497-46ca-b1f2-6b062c362c78)
 
 **Objective**: Rout Enemy\
-**Game Over**: Ike dies
+**Defeat**: Ike dies
 
 **Bonus EXP**\
 Clear the chapter in 5 turns or less: 200 BEXP (-10 penalty for each extra turn)
@@ -1602,7 +1475,7 @@ _Clear 'Rescue'_
 ![Map 3](https://github.com/user-attachments/assets/37260bc6-284f-4d8e-848a-b263cebac9c4)
 
 **Objective**: Defeat Boss\
-**Game Over**: Ike dies
+**Defeat**: Ike dies
 
 **Bonus EXP**\
 Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
@@ -1692,7 +1565,7 @@ _Clear 'Pirates Aground'_
 ![Map 4](https://github.com/user-attachments/assets/1848ad91-675a-4c3d-a7de-efd29607f184)
 
 **Objective**: Defeat Boss\
-**Game Over**: Ike dies
+**Defeat**: Ike dies
 
 **Bonus EXP**\
 Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
@@ -1782,7 +1655,7 @@ _Clear 'Roadside Battle'_
 ![Map 5](https://github.com/user-attachments/assets/85036083-a911-41a4-afac-e3ad7e34d3c5)
 
 **Objective**: Defend for 6 turns\
-**Game Over**: Ike dies, Enemy seizes location
+**Defeat**: Ike dies, Enemy seizes location
 
 **Bonus EXP**\
 None
@@ -1906,7 +1779,7 @@ _Clear 'Flight!'_
 ![Map 6](https://github.com/user-attachments/assets/57db2924-8111-4642-9686-b0385c32b655)
 
 **Objective**: Escape\
-**Game Over**: Ike dies
+**Defeat**: Ike dies
 
 **Bonus EXP**\
 Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
@@ -2016,7 +1889,7 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 ![Map 7](https://github.com/user-attachments/assets/b0ee2f5c-f2f5-48e4-881f-e2fd9f91cc2f)
 
 **Objective**: Rout Enemy\
-**Game Over**: Ike dies
+**Defeat**: Ike dies
 
 **Bonus EXP**\
 Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
@@ -2134,7 +2007,7 @@ _Clear 'Shades of Evil'_
 ![Map 8](https://github.com/user-attachments/assets/894e0ac4-44f1-46c3-a96d-c28ba8d02d2e)
 
 **Objective**: Defend for 8 turns\
-**Game Over**: Ike dies, Enemy seizes location
+**Defeat**: Ike dies, Enemy seizes location
 
 **Bonus EXP**\
 For each unit not deployed: 50 BEXP
@@ -2280,7 +2153,7 @@ _Clear 'Despair and Hope'_
 ![Map 9](https://github.com/user-attachments/assets/32393b64-2b57-42f9-836e-837ceb14ad26)
 
 **Objective**: Seize\
-**Game Over**: Ike Dies
+**Defeat**: Ike Dies
 
 **Bonus EXP**\
 Clear the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
@@ -2414,7 +2287,7 @@ _Clear 'Gallia'_
 ![Map 10](https://github.com/user-attachments/assets/0266603c-0a6b-4673-a702-f62bd046ad21)
 
 **Objective**: Escape\
-**Game Over**: Ike Dies
+**Defeat**: Ike Dies
 
 **Bonus EXP**\
 Clear the chapter in 12 turns or less: 300 BEXP (-30 for each extra turn)\
@@ -2567,7 +2440,7 @@ _Clear 'Prisoner Release'_
 ![Map 11](https://github.com/user-attachments/assets/bf3d5537-77aa-4a7f-b5ab-453c1ffa5bfe)
 
 **Objective**: Arrive\
-**Game Over**: Ike dies
+**Defeat**: Ike dies
 
 **Bonus EXP**:\
 Clear the chapter in 7 turns or less: 300 BEXP (-30 for each extra turn)\
@@ -2705,7 +2578,7 @@ _Clear 'Blood Runs Red'_
 ![Map 12](https://github.com/user-attachments/assets/9660f79d-9170-4f6e-bc3f-36a6a17a97dc)
 
 **Objective**: Rout Enemy\
-**Game Over**: Ike Dies
+**Defeat**: Ike Dies
 
 **Bonus EXP**\
 Clear the chapter in 9 turns or less: 200 BEXP (-20 for each extra turn)
