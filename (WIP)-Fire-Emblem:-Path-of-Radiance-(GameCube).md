@@ -45,9 +45,9 @@ We'll also be playing on hard difficulty to earn the missable achievements about
 
 ## Missables
 
-Most of the chapters have one or more extra achievements in them related to something you can do on them. They can either be recruiting one character in said chapter, triggering a special event or a challenge. There are some achievements that will require you to beat specific chapters or to finish the game on hard difficulty. For convenience, the whole guide will be written with hard difficulty in mind, besides making it so that you'll only need one playthrough to master the game.
+Most of the chapters in the game contain missable achievements, some of them being related to recruiting units or triggering special events. Others instead are challenges, mostly related to the requirements to earn BEXP. Because of the lenght to reach these challenges, a heads up about them is required to better prepare for them.
 
-Among these missable achievements, there are some achievements that need an early heads up to prepare you better.
+There are also achievements that require beating certain maps on Hard Mode, hence the entire guide is based solely on this difficulty.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460425.png">
 
@@ -56,7 +56,8 @@ Among these missable achievements, there are some achievements that need an earl
 _Clear 'Prisoner Release' without alarming the guards_
 </pre></big>
 
-**Chapter 10: Prisoner Release** - This achievement can be more difficult if you're also planning on recruiting the other units and getting all the Chests. At most, you need Volke, the thief you'll recruit in this same chapter, Ike, to talk to 2 of the units you can recruit, all 3 of your mounted units for their high movement to carry everyone throughout the map (Marcia, Titania, Oscar). You'll also need Titania (or Oscar if he's stronger), and another unit who is capable of dealing as fast as possible with the boss of the map, who is an armored unit.
+**Chapter 10: Prisoner Release**\
+It can be done as simply as deploying Ike, and have him reach the escape point. If you're also interested in getting all the treasures and recruiting all of the units here, you'll also need other units to do so. Volke, the Thief you'll recruit at the beginning, is necessary to open the gates as fast as possible. Ike is necessary to recruit 2 out of the 3 units in prison (one of them requires to just open the cage). You may also need another unit who is strong enough to kill the boss, and your mounted units, to transport everyone as fast as possible to different points on the map.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460508.png">
 
@@ -65,7 +66,10 @@ _Clear 'Prisoner Release' without alarming the guards_
 _Clear 'The Feral Frontier' while not killing any Laguz_
 </pre></big>
 
-**Chapter 15: The Feral Frontier** - Just like the previous one, it can be very difficulty to get if you also want all of the items on the map and the recruitable unit, Stefan. For the achievement itself, you need Marcia/Jill, who are able to weild a Laguz Lance (can be found in the chapter prior to this one), and can double Muarim; if not able, you may also make them transport Soren/Ilyana with a forged Fire tome. To have better chances, both would need to be promoted, to get the increased movement speed and being able to reach Muarim easier, although not exactly a necessity. For the map itself, you need one or both of your thieves, Sothe and Volke, to find all the treasures in the sand (they can find them easily compared to other units), and Lethe/Mordecai to recruit Stefan, with the flier you are not using for Muarim to transport them to the space where you can recruit him.
+**Chapter 15: The Feral Frontier**\
+For the achievement itself, you need Marcia or Jill, who are able to weild a Laguz Lance (can be found in the chapter prior to this one), and can double Muarim; if not able, you may also make them transport Soren or Ilyana with a forged Fire tome. To have better chances, have both units promoted, to get an increase in MOV, making it easier to reach Muarim.
+If you also want all the treasures on the map, you need at the least one Thief to find all the treasure in the sand, either Volke or Sothe (Volke is better because he is more resistant).\
+You'll also need Lethe or Mordecai to recruit Stefan, with the flier you are not using to transport them to the space where you can recruit him.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460515.png">
 
@@ -74,7 +78,9 @@ _Clear 'The Feral Frontier' while not killing any Laguz_
 _Clear 'Entrusted' after defeating Naesala and having no Ravens die during the chapter_
 </pre></big>
 
-**Chapter 19: Entrusted** - You need to have at your disposal anything that can be effective against Naesala. Tanith with her Sonic Sword, Wind tomes, Bows or Shinon's Brave Bow, any Laguz weapon user, anything that can help you defeat him faster. You of course will also need someone who will kill the boss of the chapter, Homasa, who's a Swordmaster, a very dangerous unit for anyone who's close range. Titania or Oscar with spears are as safe as it gets, but technically even a Sage will do, since his Sonic Sword deals magic damage, and Sages will have natural high RES.
+**Chapter 19: Entrusted**\
+You need to have at your disposal anything that can be effective against Naesala. Bows, Wind Tomes, Tanith's Sonic Sword, Shinon's Brave Bow, or any Laguz weapon. It is fine if some of your units die to him, as long as you just reload a save before this chapter when done.\
+You'll also need anybody who can defeat the boss, Homasa. Anyone that has a ranged attack is preferable, because he is dangerous in close combat. Even Mages/Sages can do fine, since Homasa' Sonic Sword deals magic damage, meaning they won't take much damage at all, and he will not move from his spot.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460567.png">
 
@@ -83,7 +89,8 @@ _Clear 'Entrusted' after defeating Naesala and having no Ravens die during the c
 _During 'Defending Talrega', witness the special conversation without skipping it between Shiharam and Jill without her leaving the army on hard difficulty_
 </pre></big>
 
-**Chapter 20: Defending Talrega** - You need to have a support level A between Mist and Jill, and to also have deployed Jill and have her talk with Shiharam, the boss of the chapter. You're needed to do this on hard difficulty, but it is not required to have Mist deployed. Make sure to always deploy Jill and Mist always the moment you recruit Jill, including deploying Mist in the same map where you can recruit Jill, Chapter 12.
+**Chapter 20: Defending Talrega**\
+You need to have a support level of A between Mist and Jill. You'll then have Jill talk with Shiharam, the boss of the chapter, and not skip the entire dialog. You're needed to do this on Hard Mode also. As a note, if Jill talks with Shiharam without a suppor level A with Mist, she will become an enemy unit, without any way to recruit her back.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460403.png">
 
@@ -92,7 +99,8 @@ _During 'Defending Talrega', witness the special conversation without skipping i
 _Have the Black Knight leave early during 'Battle Reunion', then clear the chapter_
 </pre></big>
 
-**Chapter 24: Battle Reunion** - Ike needs to have enough DEF to resist the Black Knight's attack, as well as having enough SPD to not have him attack Ike twice. Consider using Speedwings and Seraph Robes if he needs them.
+**Chapter 24: Battle Reunion**\
+Ike needs to have at the least 23 SPD, and as high DEF as possible to resist the Black Knight's attack, and to not make him attack twice. Either make Ike get to the maximum level, or give him stat boosters, like Dracoshield or Seraph Robe, to increase his survivability.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460409.png">
 
@@ -101,7 +109,9 @@ _Have the Black Knight leave early during 'Battle Reunion', then clear the chapt
 _Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
 </pre></big>
 
-**Chapter 27, Moment of Fate** - You need to consistely survive each turn against the Black Knight, and to be able to kill him before you reach the maximum amount of turns. Besides a good amount of SPD and HP, Ike will also need to use Aether, learnable by using an Occult Scroll. It may take some luck, but it is the more feasible way to defeat the Black Knight.
+**Chapter 27, Moment of Fate**\
+Not only you need Ike to resist the Black Knight's attacks, but you'll also need to be able to defeat him. Besides having as high DEF and SPD as possible, you'll also need Ike to learn Aether, and to have him activate it at least twice to defeat the Black Knight. A good amount of STR and SKL can help here to increase damage and make it more probable to activate Aether. At least consider using Dracoshield and Seraph Robe for him, or a Secret Book if he needs more SKL. Naturally, he needs to beat least close to level 20, to have better chances.\
+Mist will also be in this fight, and she needs to heal Ike whenever he takes damage. If she is a Valkyrie it would be even better, so that she can avoid the enemy units that'll appear after some time.\
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460544.png">
 
@@ -110,7 +120,9 @@ _Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
 _Steal the Rexaura during 'Repatriation'_
 </pre></big>
 
-**Final Chapter: Repatriation** - You're normally not capable of stealing the Rexaura from the Bishop in the final chapter, due to him having it equipped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL and the Silence staff. Naturally, you'll also need a Thief/Assassin to steal the Rexaura, but to also lower his HP to a single digit and force him to use an Elixir when silenced.
+**Final Chapter: Repatriation**\
+You're normally not capable of stealing the Rexaura from the Bishop, due to him having it equipped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL, and being able to use the Silence Staff.\
+Naturally, you'll also need a Thief/Assassin to steal the Rexaura, whose SPD is high enough to make it possible to steal it. They may be needed to also lower his HP safely to the single digit, to force the Bishop to use his Elixir and unequip the Rexaura when silenced.
 
 ### Related Achievements
 
