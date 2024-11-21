@@ -29,7 +29,7 @@ WIP Guide by Paradise1
 
 *Ten years later in 2005, Kiryu emerges from prison to an unfamiliar world, and is ostracized by both his former yakuza family and Nishiki, his oldest and best friend. When a conspiracy surrounding a young girl and 10 billion missing yen thrusts him back into the drama of the yakuza world, Kiryu must fight to figure out the truth, protect his friends, and find a new purpose in life...*
 
-*Yakuza* is an action-adventure game for the Playstation 2. Released as *Ryū ga Gotoku* ("Like a Dragon") in Japan in 2005, it was localized and brought to the West in 2006. The game combines 3D brawler combat with exploration of Kamurocho, a red-light district in Tokyo. Players will get in fights, play minigames like batting, blackjack, and talking to women, eat at various restaurants, and interact with the people of Kamurocho in 70+ side quests. Although the game was quite successful in Japan, sales in the West were slow in comparison. This may be in part due to the infamous English dub ([apparently well-received by critics on release](https://en.wikipedia.org/wiki/Yakuza_(video_game)#Reception)), which features decent to mediocre voice acting, bizarre localization choices, and an excessive amount of profanity that comes off as trying way too hard to be edgy. The series would struggle in the West until the smash success of 2015's *Yakuza 0*, and wouldn't try another English dub until 2018's *Judgment*.
+*Yakuza* is an action-adventure game for the Playstation 2. Released as *Ryū ga Gotoku* ("Like a Dragon") in Japan in 2005, it was localized and brought to the West in 2006. The game combines 3D brawler combat with exploration of Kamurocho, a red-light district in Tokyo. Players will get in fights, play minigames like batting, blackjack, and talking to women, eat at various restaurants, and interact with the people of Kamurocho in 70+ side quests. Although the game was quite successful in Japan, sales in the West were slow in comparison. This may be in part due to the infamous English dub ([apparently well-received by critics on release](https://en.wikipedia.org/wiki/Yakuza_(video_game)#Reception)), which features decent to mediocre voice acting, odd sound editing. bizarre localization choices, and an excessive amount of profanity that comes off as trying way too hard to be edgy. The series would struggle in the West until the smash success of 2015's *Yakuza 0*, and wouldn't try another English dub until 2018's *Judgment*.
 
 This set, made by blendedsea, contains 81 achievements.
 
@@ -109,7 +109,7 @@ Locker Keys by Chapter:
 * 41 - Inside the Deborah club in Theater Square, on the dance floor
 * 42 - **MISSABLE** On the lower floor of the Millennium Tower, near the escalators in the north
 * 44 - Inside the Deborah club in Theater Square, in the bar area
-* 46 **MISSABLE** On the second floor of the Millennium Tower, near the elevator on the east side
+* 46 - **MISSABLE** On the second floor of the Millennium Tower, near the elevator on the east side
 * 50 - In Theater Alley, southwest of Theater Square
 
 </details>
@@ -117,43 +117,178 @@ Locker Keys by Chapter:
 <details>
 <summary>
   
-  #### Locker Keys By Number
+  #### Chapter 5 Keys
   
   </summary>
 
+![](https://i.imgur.com/7rBVTTt.png)
+
+![](https://i.imgur.com/cvyPkjq.png)
+
+* 01 - Near the entrance of the Red Light District, on a bridge on the right side.
+* 13 - On the narrow path in the middle of Purgatory.
+* 14 - On the bridge leading to Kage's office.
+* 15 - In Purgatory, southeast of the fountain.
+
+</details>
+
+
+
+<details>
+<summary>
+  
+  #### Locker Keys/Items By Number
+  
+  </summary>
+
+* 01 - Near the entrance of the Red Light District, on a bridge on the right side.
+  * Handmade Pistol 
+    * Gun, 1 Attack, 1 Shot
+    * "A handmade old type automatic pistol. There's only one bullet in the chamber."
 * 02 - Slightly west of the Coin Lockers.
+  * Motomiya's Dagger
+    * Knife, 20 Attack, 3 Durability
+    * "The dagger that Motomiya is said to have used. Who is this Motomiya?"
 * 03 - In the north part of the Hotel District.
-* 05 - **MISSABLE** When carrying Haruka from Bacchus to Serena, talk to a guy near a truck west of the Coin Lockers.
+  * French Scarf
+    * Hostess gift item
+    * "A French-made scarf. Supposedly makes a pleasing gift."
+* 05 - **MISSABLE** When carrying Haruka from Bacchus to Serena in Chapter 4, talk to a guy near a truck west of the Coin Lockers.
+  * Staminan X
+    * Restores a small amount of HP and Heat
+    * "Recovers HP and increases spirit slightly"
 * 06 - Obtained from the Mission [Unworthy Son](#unworthy-son).
+  * Bungo Shimizu Sword
+    * Sword, 42 Attack, 12 Durability
+    * "The Bungo Shimizu Sword. Quite a good sword. It has a razor sharp edge."
 * 08 - In Children's Park off of Shichifuku St., near a bench
+  * Cat Food
+    * Useless?
+    * "Cat food. The package says nutritional balance is taken into account for the cat's health."
 * 12 - Obtained after giving Sake to a homeless man for the [Quid pro Quo](#quid-pro-quo) Mission.
+  * Shabby Coat
+    * Key item, required to continue the Quid pro Quo Mission.
+    * "A coat that was in a coin locker. It's shabby, but it's warm enough."
+* 13 - On the narrow path in the middle of Purgatory.
+  * BANKER Piece
+    * Cheat item for Baccarat
+    * "It's called BANKER Piece. I wonder what effect it has..."
+* 14 - On the bridge leading to Kage's office.
+  * PLAYER Piece
+    * Cheat item for Baccarat
+    * "It's called PLAYER Piece. I wonder what effect it has..."
+* 15 - In Purgatory, southeast of the fountain.
+  * Red Gem
+    * Cheat item for Roulette
+    * "It's a red gem. I wonder what effect it has..."
 * 16 - Obtained after completing the Mission [UFO Catcher](#ufo-catcher).
+  * Musashi's Dagger
+    * Knife, 25 Attack, 25 Durability
+    * "Musashi Miyamoto's dagger. It's robust. It's uncertain whether it's genuine or not."
 * 19 - In an offshoot of Park Alley
+  * Brass Knuckles
+    * Knuckles, 10 Attack, 5 Durability
+    * "Brass knuckles, a weapon you wear on your hands. Old school gangsters used these a lot."
 * 21 - In the lot behind Serena
+  * BANKER Piece
+    * Cheat item for Baccarat
+    * "It's called BANKER Piece. I wonder what effect it has..."
 * 22 - Inside Kyushu No. 1 Star, the ramen shop in Pink Alley
+  * PLAYER Piece
+    * Cheat item for Baccarat
+    * "It's called Player Piece. I wonder what effect it has..."
 * 23 - In Nakamichi Alley, around the center
+  * Red Gem
+    * Cheat item for Roulette
+    * "It's a red gem. I wonder what effect it has..."
 * 24 - In the Gelato Shop on W Taihei Blvd.
+  * Black Gem
+    * Cheat item for Baccarat
+    * "It's a black gem. I wonder what effect it has..."
 * 25 - In the northern part of the Champion District
+  * Blackjack Amulet
+    * Cheat item for Blackjack
+    * "It's called Blackjack Amulet. I wonder what effect it has..."
 * 26 - In the empty lot off of Taihei Blvd., near Kotobuki Pharmacy
+  * Chivalry Cloth
+    * Equipment, 8 Defense
+    * "Chivalry Cloth. Famous in the gangster world."
 * 27 - East of the Akagyu Tenkaichi St. restaurant.
+  * Softball
+    * Thrown weapon, 10 Attack, infinite durability.
+    * "A softball. Very easy to throw. You can't really expect it to be that effective."
 * 28 - **MISSABLE** Obtained from the Mission [Golden Lighter](#golden-lighter).
+  * Lucky Bracelet
+    * Wearing it helps in the Cabaret Club.
+    * "Lucky Bracelet. It's a bracelet that's said to give you luck with women."
 * 29 - **MISSABLE** In the lower floor of the Millennium Tower, slightly northeast of the Christmas tree.
+  * Gold Piece 100g
+    * Sells for 10,000 yen at Ebisu Pawn.
+    * "A 100g gold piece. Selling it would bring in a moderate amount of money.
 * 30 - Inside the MEB on Shichifuku St.
+  * Rubbish Stun Gun
+    * Knife, 10 Attack, 2 Durability
+    * A stun gun. A popular self-defence weapon. The battery is almost dead."
 * 31 - Inside Beam, the DVD store on Pink St.
+  * Staminan Royal
+    * Greatly restores HP and Heat
+    * "Staminan Royal. Recovers HP and increases spirit greatly."
 * 32 - Inside the Club SEGA arcade on Nakamichi St.
+  * Tauriner ++
+    * Greatly restores Heat
+    * "Tauriner ++. You can sustain HEAT mode for a long time."
 * 33 - Inside the Club SEGA arcade in Theater Square
+  * Turmeric Tablet
+    * Decreases your drunkenness level.
+    * "Turmeric Tablet. Effective in decreasing alcohol in the body."
 * 34 - On Senryo Ave., in the part that goes to the east.
+  * Italian Perfume
+    * Wearing it helps in the Cabaret Club.
+    * "As you'd expect of an Italian perfume, it has an alluring fragrance. It smells pretty good."
 * 35 - Right outside the Millennium Tower, on the right side near a vending machine.
+  * Expensive Umbrella
+    * Umbrella, 20 Attack, 12 Durability
+    * "A high quality umbrella. Can also be used as a weapon. It's pretty durable.
 * 36 - In the southern part of the Champion District
+  * Monogram Bag
+    * Hostess gift item.
+    * "Monogram Bag. Supposedly makes a pleasing gift."
 * 37 - In the empty lot across from Public Park 3 in Tenkaichi Alley
+  * Sledgehammer
+    * Hammer, 32 Attack, 12 Durability.
+    * "A large carpenter's hammer. The damage upon impact is pretty severe."
 * 38 - In the Shichifuku St. parking lot
+  * Goddess' Charm
+    * Equipping it prevents the enemies from surrounding you in battle (?)
+    * "Goddess' Charm. It's supposed to stop the enemy from surrounding you in battle."
 * 39 - Inside the central Taihei Blvd. Akagyu restaurant (not the Tenkaichi St. one)
+  * Portable Stove
+    * Weapon, 10 Attack, 6 Durability
+    * "A doctored portable stove. When you hit someone with this, they catch fire."
 * 40 - On Tenkaichi St., in front of Serena
+  * Flyer
+    * Useless
+    * "An advertising flyer. It has the opening details of some hostess bar."
 * 41 - Inside the Deborah club in Theater Square, on the dance floor
+  * Angel's Bells
+    * Equipment, reduces frequency (?) of enemy attacks.
+    * "Angel's Bells. Enemy attacks are somewhat reduced while equipping these."
 * 42 - **MISSABLE** On the lower floor of the Millennium Tower, near the escalators in the north
+  * Staminan Spark
+    * Fully restores HP and Heat
+    * "Staminan Spark. Recovers HP to its maximum capacity and can also maintain HEAT status.
 * 44 - Inside the Deborah club in Theater Square, in the bar area
-* 46 **MISSABLE** On the second floor of the Millennium Tower, near the elevator on the east side
+  * Lucky Beads
+    * Prevents enemy encounters
+    * "Lucky Beads. When you wear them, upsetting, unforeseen arguments don't arise."
+* 46 - **MISSABLE** On the second floor of the Millennium Tower, near the elevator on the east side
+  * 9mm Automatic
+    * Gun, 5 Attack, 8 Shots.
+    * "A 9mm automatic pistol. Widespread circulation in the Far East. Easy to handle and very accurate."
 * 50 - In Theater Alley, southwest of Theater Square
+  * Roundhouse Kick Reader  
+    * Unlocks the Toku ability Roundhouse Kick. Move the analog stick in the opposite direction you are facing, and press Triangle.
+    * "A book called "Roundhouse Kick Reader". It's 300 pages about roundhouse kick techniques."
 
 
 </details>
@@ -303,18 +438,6 @@ There are also in-game character profiles that are usually a little more sparse,
 
 </details>
 
-<details>
-<summary>
-
-### Tamura and Aoki
-
-  </summary>
-
-* First Appears In: Chapter 1
-* Tamura and Aoki are minor characters. Tamura is introduced in Chapter 1 as an information dealer, and Aoki is a reporter for a magazine. By 2005, Aoki has become a major information dealer in Kamurocho.
-
-
-</details>
 
 <details>
 <summary>
@@ -444,6 +567,29 @@ There are also in-game character profiles that are usually a little more sparse,
 <details>
 <summary>
   
+  ### Kage
+  
+  </summary>
+
+![]()
+* First Appears In: Chapter 5
+* 
+
+</details>
+
+<details>
+<summary>
+  
+  ### Sotaro Komaki
+  
+  </summary>
+
+![]()
+* First Appears In: Chapter 5
+* 
+
+</details>
+  
 ## Combat Tips
 
 ### Upgrades
@@ -546,20 +692,37 @@ Level 6
 
 * Strength Reinforcement 5: Increases your Max HP.
 
+---
+Level 7
+
+* Dodge Grade 3: Increases your dodge distance.
+* Strength Reinforcement 6: Increases your Max HP.
+
+
+### Komaki's Training
+
+After the Coliseum fight in Chapter 5, you can talk to Sotaro Komaki on the north side of Purgatory to start training with him. This training can give you some great abilities, so make sure to do it!
+
+#### Komaki School Battojutsu
+
+In the first mission, Komaki will give you a sword and tell you to chop down the logs placed around the area. It's pretty straightforward. Once you're done, you'll be able to attack with a sword more effectively.
+
 
 ## Achievement Set Tips
+
+* If you fail the boss challenges, you can let them kill you in order to try again. It's likely quicker than loading a save, especially if you use speedup.
 
 ## Useful Resources
 
 # 4) Walkthrough
 
-[**Step 1: Story**](#step-1-story--total-points-336)
+[**Step 1: Story**](#step-1-story)
 
 This 
 
 ***
 
-[**Step 2: Missions**](#step-2)
+[**Step 2: Missions**](#step-2-missions)
 
 This section will run through the 70+ Missions in the game (later known as Substories). They are organized by the Chapter they first become available in. **Note that some are missable, so it might be a good idea to get them done as soon as they open!**
 
@@ -569,10 +732,11 @@ This section will run through the 70+ Missions in the game (later known as Subst
 
 ***
 
-[**Step 4: Battle Review**](#step-3-catch-em-allmiscellaneous--total-points-354)
+[**Step 4: Coliseum**](#step-4)
 
 ***
 
+[**Step 5: Battle Review**](#step-5)
 
 ## Step 1: Story
 
@@ -765,6 +929,8 @@ Date even gives Kiryu a cell phone! Unfortunately, you can't use it for saving (
 
 Before we do that, however, the whole of Kamurocho has opened up. There's a boatload of [Missions](#chapter-4-missions) to do, and lots of [Locker Keys](#chapter-4-keys) to find. You don't have to do all of them now if you don't want to, but do know that one mission, [My Lover is a Showgirl,](#my-lover-is-a-showgirl) is missable if you don't do it in Chapter 4. Also, make sure you make the correct decisions in [The Price of a D-Cup](#the-price-of-a-d-cup) in order to prevent problems later on.
 
+You can also unlock the secret weapons shop, if you have 30,000 yen. On E Taihei Blvd., about a block west of the Champion's District, there's a guy in a green jacket. Talk to him, and agree to buy his information for 30,000 yen. He'll tell you about a secret weapon shop in the video store Beam on N. Pink St. This shop can be useful, so make sure to unlock it.
+
 ---
 
 Once you visit Serena, Reina will tell you that Yumi has been missing, but her long-lost sister [Mizuki](#mizuki-sawamura) had been working at Serena for years, and has just opened a bar of her own. She tells you to ask the bartender of Bacchus (the bar we were just at with Date) where Mizuki's bar Ares is located.
@@ -805,6 +971,51 @@ _[Normal+] Complete Chapter 4._
 ---
 
 ### Chapter 5: Purgatory
+
+Back at Serena, Shinji will call, saying he's on the run with Fuma. Out of leads, Date will suggest talking with the famous "informant," known as [Kage](#kage). Kage is located in Purgatory, which is in West Park on Park Blvd.. First of all, **make sure** you stop by a convenience store and buy a bento, such as the Makonouchi Bento available at the Tenkaichi St. Poppo. Near the entrance to West Park/Purgatory, there's a young boy. Talk to him and he'll say that he's hungry - give him the bento. We'll see him again in Chapter 7 for the rest of the [A Doctor's Duty](#a-doctors-duty) Mission. After that, you can go ahead and enter Purgatory (head into the bathroom), which will open up the rest of the [Chapter 5 Missions](#chapter-5-missions), as well as the Chapter 5 [Locker Keys](#chapter-5-keys). 
+
+---
+When you're ready to continue the story, head to the Red Light District under Purgatory and go all the way to the end. You'll meet Kage, an information dealer who uses a network of surveillance cameras and homeless informants to know everything that goes on in Kamurocho. He won't give up his info for free, though - you'll have to fight in an underground fighting ring. You have to win three matches in a row without weapons or equipment. You can't use healing items either. Go ahead and  use the nearby item box to deposit any weapons or equipment you have, save using the phone, and then talk to Kage to begin the fights.
+
+* Daniel Feldman: This guy doesn't seem to block at all, so just keep hitting him and he'll go down without too much trouble.
+* Kaewkwan Plumuk: If you attack him head on, he'll likely dodge. You can either dodge his attacks and counter-attack, or try and grab him and mash circle to throw him on the ground.
+* Gary Buster Holmes: Gary is probably the toughest fight we've had so far. He won't guard or dodge hits, but he can interrupt your combos with an attack of his own. The standard light-heavy combo is pretty safe to do, but anything longer runs the risk of being interrupted. If you dodge an attack, you can usually get a larger combo in. If you get into Heat Mode, you can go on the offensive (assuming you have Shin level 4), as he won't be able to knock you down with his attacks. You should be able to come out ahead damage-wise if you trade blows with him, and the hits you get should be enough to keep you in Heat Mode.
+
+---
+After defeating the three, Kage reveals that he suspects Nishiki killed Chairman Sera, that Mizuki has closed her bar and disappeared, and that a strange woman asked him for information about Haruka.
+
+Date will show up, and it turns out that Haruka's been kidnapped! Date will get harassed by some Purgatory residents, so go outside to save him.
+
+Before you do that, though, you can talk to the old man on the north side of Purgatory. His name is [Sotaro Komaki](#sotaro-komaki), and he's looking for a new apprentice. Accept his offer, and you'll go through his first [training](#komakis-training).
+
+Head back to save poor old Date, and you'll learn that the Majima family have taken Haruka to the batting cages. Before you head over there, get ready for a difficult boss challenge. You may want to grab a weapon or two, or even a gun from the coin lockers - locker #46 has a good one, assuming you got the key from the Millennium Tower in Chapter 4. You may also want to get drunk at a bar in the Champion District (note that Pares has disabled the P in their sign so it says "ares" - a neat little joke) to increase your Heat generation. Make sure you save before you challenge Majima! Thankfully, there's a phone booth right outside the Batting Center.
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498652.png">
+
+<big><pre>
+[Laugh, You Stupid Motherfucker! (10)](https://retroachievements.org/achievement/441770)
+_[Normal+] Defeat Goro Majima at the Batting Cage without blocking or ever being knocked down to the ground._
+</pre></big>
+
+
+This one is tough. First of all, take down all the goons so you can focus on Majima himself. Be careful about doing Heat Actions - being in Heat Mode prevents you from being knocked down from an errant blow.
+
+Once you're one-on-one with Majima, the real challenge starts. Majima is very slippery, and will dodge if you recklessly try to attack him. There are a couple of strategies you can use:
+
+What I did was to focus on Rush Combos without the heavy attack at the end. All the heavy attacks leave you pretty open, and Majima will probably dodge them anyways. If you keep spamming Rush Combos, you have a decent chance to hit him once or twice, especially if you get him into a corner like panzerdivision suggests in the comments. Sometimes Majima will dodge behind you, at which point you should dodge yourself and try and counterattack, or try the backwards Roundhouse Kick if you've unlocked it. You can also equip the Brass Knuckles for extra damage. If Majima gets you in a combo, start mashing Square - more often than not, you'll be able to interrupt him with an attack, assuming you're facing him. Finally, if Majima grabs you, make sure to mash Cross, or else he will send you to the ground, voiding the achievement. [Here](https://www.youtube.com/watch?v=xyKyggf5i6s) is a video of my fight using this strategy.
+
+Another strategy is what Timmay suggests in the comments. If you get your Health into the flashing red, it will let you generate Heat automatically, and let you use the pummeling version of the Hunt and Kill Heat Action. If you brought the 9mm Automatic from the Coin Lockers, you can shoot Majima to knock him down, quickly run over and do the pummeling Heat Action (use Turbo to maximize your damage), and wait for your Heat to go back up before you shoot him again. Majima will dodge the gunshots if you're not careful, but if you time your shots when he's attacking, he should have a good chance of going down. Sometimes he'll just do a flip and stay standing for whatever reason, though.
+
+The 9mm Automatic is hard to come by and might come in handy later for an achievement or two. If you end up using it, you may want to reset to your earlier save and beat Majima normally (without worrying about the achievement conditions) so you can hang on to it.
+
+---
+
+With Majima defeated, one of his goons will try and stab you. Majima will take the knife himself, and will be carried away. Haruka will emerge unscathed, and will return to Serena with Kiryu. Haruka will relate that she was rescued by a mysterious man, and that her pendant somehow holds the secret to the missing ten billion yen. With that, the chapter will end.
+
+---
+### Chapter 6: Fatherhood
 
 
 
@@ -1313,11 +1524,113 @@ There's one final Mission available in Chapter 4, available after you head to Se
 * Location: Club Asia on Pink St.
 * Requires: None
 
-On the way out of Serena in Chapter 4, you'll get a call from Yuya. He'll invite you to see his girlfriend perform at Club Asia on Pink St.. Unlike other Missions, this one will have a green marker on the map showing you exactly where you need to go. Head to Asia, and you'll see Yuya waiting outside. Say **Sounds like fun, for a change."** to enter. Head into the main hall using the door next to Yuya, and watch the show. Yuya will say another girl is coming out, so say **"Of course."** to stay and watch. This next dancer actually turns out to be a hitman from the Tojo Clan. His first shot misses Kiryu and Yuya (RIP to the guy behind them), and then a fight starts. This guy is actually a little tough - if you attack him head-on, he's got a sweep attack he does that can knock you down. What worked best for me was waiting for him to shoot, dodging, and then trying a full combo. If you can, try and get a few Heat Actions in for some decent XP.
+On the way out of Serena in Chapter 4, you'll get a call from Yuya. He'll invite you to see his girlfriend perform at Club Asia on Pink St.. Unlike other Missions, this one will have a green marker on the map showing you exactly where you need to go. Head to Asia, and you'll see Yuya waiting outside. Say **"Sounds like fun, for a change."** to enter. Head into the main hall using the door next to Yuya, and watch the show. Yuya will say another girl is coming out, so say **"Of course."** to stay and watch. This next dancer actually turns out to be a hitman from the Tojo Clan. His first shot misses Kiryu and Yuya (RIP to the guy behind them), and then a fight starts. This guy is actually a little tough - if you attack him head-on, he's got a sweep attack he does that can knock you down. What worked best for me was waiting for him to shoot, dodging, and then trying a full combo. If you can, try and get a few Heat Actions in for some decent XP.
 
 After the fight, Yuya's girlfriend Miyu will get grabbed by some guys, so head back out to the street. Yuya will call you and tell you he tracked them to a Go parlor on Park Blvd. Say **"Wait till I get there!"** (Yuya will rush in anyways), and head to the spot marked on your map. You can (and should) stop at the Kotobuki Pharmacy to get some healing items if you need. Head inside the building once you get there, and you'll find a bunch of ex-Dojima loyalists. They can be a bit tough - you might want to focus on the smaller guys first and then take down the big guy. Once you defeat them, Miyu will give you a Free Pass to Asia and 3000 XP.
 
 </details>
+
+### Chapter 5 Missions
+
+If you didn't already, make sure you give the boy at the West Park entrance a bento for a Mission in Chapter 7.
+
+<details>
+<summary>
+  
+  #### Art and Talent 2
+  
+  </summary>
+
+
+* Location: Purgatory
+* Requires: Art and Talent 1
+
+In the northeast part of Purgatory, there's a man lying on the ground, wishing he had something to inspire him. Give him the **"Painting of Lady with Onion"**, and he'll be inspired, giving you the "Book by a Struggling Writer" and 500 XP.
+
+
+</details>
+
+<details>
+<summary>
+  
+  #### Art and Talent 3
+  
+  </summary>
+
+
+* Location: Park Blvd.
+* Requires: Art and Talent 2
+
+As the writer suggested, take the **"Book by a Struggling Writer"** back to the guy who sold you the paintings on Park Blvd. He'll give you the "Painting of Cat on Carrot," and 1000 XP.
+
+</details>
+
+<details>
+<summary>
+  
+  #### Art and Talent 4
+  
+  </summary>
+
+
+* Location: Cafe Alps, on Nakamichi St.
+* Requires: Art and Talent 3
+
+Make sure you follow the directions carefully, as there's a missable achievement tied to this Mission. 
+
+With the **"Painting of Cat on Carrot,"** head to Cafe Alps on southern Nakamichi St. There will be a Manager standing there, who tells you he would like to have a painting for the wall. Give him the **"Painting of Cat on Carrot,"** and select **"No"** for his first two offers and **"Yes"** on his third one to sell the painting for 100,000 yen (and 100 XP) and earning an achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/498695.png">
+
+<big><pre>
+[The Final Painting of a Struggling Artist (5)](https://retroachievements.org/achievement/441815)
+_Sell a painting for 100,000 Yen at Café Alps._
+</pre></big>
+
+</details>
+
+<details>
+<summary>
+  
+  #### Art and Talent 5
+  
+  </summary>
+
+
+* Location: Park Blvd.
+* Requires: Art and Talent 4
+
+Head back to the spot on Park  Blvd. where the painter was, and you'll find an Art Dealer. He will ask if you know where the painter is - say **"Yes."** When he asks if you have any of his paintings, say **"Yes."**, and sell whichever one you would like for 130,000 yen and 500 XP.
+
+</details>
+
+<details>
+<summary>
+  
+  #### Quid Pro Quo
+  
+  </summary>
+
+
+* Location: Starts in Tenkaichi Alley
+* Requires: None
+
+**MAKE SURE** you don't throw away any of the intermediate items, or you won't be able to complete this Mission! The items are key items, so I don't know if you even *can* lose them, but shonenstony's guide mentions it.
+
+In Public Park 3 in Tenkaichi Alley, there's a man who wants some sake. Thankfully, you can buy some right next door at the Tenkaichi St. Poppo. Give it to him, and say **"Sure."** when he asks you to drink, and he'll give you Coin Locker Key #12.
+
+Unlock the locker on Taihei Blvd., and you'll find a Shabby Coat. It might not seem like a great prize, but there's a man in the alley off of N Pink St. (right south of Bantam) that is looking for a new coat. Give it to him, and you'll receive a pair of Glasses and 500 XP.
+
+Next, head over to S Pink St, and you'll see a man in a suit a little bit north of Shine. Give him the Glasses, and he'll give you some Super Strong Adhesive Tape and 500 XP.
+
+Our next stop is Purgatory - on the north side is a man struggling to reinforce his tent. Give him the Tape, and he'll give you a Silver Briefcase.
+
+Finally, head to the offshoot of Park Alley shaped like an L, to find the man who lost the briefcase. When you show it to him, he'll assume you stole it and fight you. Beat him and he'll give you a Tortoiseshell Plate (Worth 50,000 yen at Ebisu Pawn) and 500 XP.
+
+</details>
+
+### Hostess Missions
+
 
 
 
