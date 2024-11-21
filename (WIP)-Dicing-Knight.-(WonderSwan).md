@@ -103,47 +103,47 @@ Be careful about when you pick up items. If you pick something up the knight wil
 Common Items:
 |Picture|Name|Description|
 |--|--|--|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i1.png?raw=true">|Healing Potion|rolls dice to determine how much you heal, make sure not to leave the screen while the dice are still rolling, or your potion will be wasted|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i2.png?raw=true">|Invincibility Potion|will turn you invincible for a short while|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i3.png?raw=true">|Clock|will freeze time for a short while, you can still take damage during this by running into projectiles or enemies|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i4.png?raw=true">|Lucky Rabbit|for a short while all dice rolled with be 6's, best used right before a healing potion or a shine slash on a boss|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i5.png?raw=true">|Dice Foreseer|for a short while will let you know ahead of time what numbers will show up on a dice roll|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i6.png?raw=true">|Drill| a three use drill that can break walls in the dungeon, useful to get around locked doors or make massive shortcuts|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i7.png?raw=true">|Map|will reveal the floor's map, only available starting dungeon two|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i8.png?raw=true">|Onigiri|will replenish your food meter, note that these cannot be stored, you will eat it as soon as you pick it up|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i1.png?raw=true">|Healing Potion|Rolls dice to determine how much you heal, make sure not to leave the screen while the dice are still rolling, or your potion will be wasted.|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i2.png?raw=true">|Invincibility Potion|Turns you invincible for a short while. Will also give a tiny amount of food.|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i3.png?raw=true">|Clock|Freezes time for a short while, you can still take damage during this by running into projectiles or enemies.|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i4.png?raw=true">|Lucky Rabbit|For a short while all dice rolled with be 6's, best used right before a healing potion or a shine slash on a boss.|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i5.png?raw=true">|Dice Foreseer|Lets you know ahead of time what numbers will show up on a dice roll for a short while.|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i6.png?raw=true">|Drill| A three use drill that can break walls in the dungeon, useful to get around locked doors or make massive shortcuts.|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i7.png?raw=true">|Map|Reveals the floor's map, only available starting dungeon two.|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i8.png?raw=true">|Onigiri|Moderately replenishs your food meter, note that these cannot be stored, you will eat it as soon as you pick it up.|
 
 Rare Items:
 |Picture|Name|Description|
 |--|--|--|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i9.png?raw=true">|Healing Heart|will heal you one whole health bar|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i10.png?raw=true">|Super Drink|will greatly restore your food meter|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i11.png?raw=true">|Exit Wing|will teleport you to the next floor|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i12.png?raw=true">|Lottery Ticket|lucky find! You'll keep this even if you perish before the boss|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i9.png?raw=true">|Healing Heart|Will heal you one whole health bar, will activate automatically if your hp hits zero.|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i10.png?raw=true">|Super Drink|Greatly restores your food meter.|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i11.png?raw=true">|Exit Wing|Teleports you to the next floor.|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i12.png?raw=true">|Lottery Ticket|lucky find! You'll keep this even if you perish before the boss if you pick it up, will not take up an inventory slot.|
 
 
 Special Items:
 |Picture|Name|Description|
 |--|--|--|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i13.png?raw=true">|Door Key|can use to unlock a door blocking a hallway, one time use. Be careful, there's no way to discard this item unless you find a door to use it on. Doesn't drop from enemies, usually found sitting in dead end rooms.|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i14.png?raw=true">|Floor Key|unlocks the exit door, and lights up the room in dungeons 4+|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i13.png?raw=true">|Door Key|Unlocks a door blocking a hallway, one time use. Be careful, there's no way to discard this item unless you find a door to use it on. Doesn't drop from enemies, usually found sitting in dead end rooms. Will also increase your food bar, for some reason.|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i14.png?raw=true">|Floor Key|Unlocks the exit door, and lights up the room in dungeons four onward.|
 
 
 
 # 6) Orbs and Levels
 
 Every lottery ticket you earn can be traded at the lottery in the main menu for an orb. These orbs are what will make it actually possible to finish the later dungeons as well as make earlier dungeons easier for you. 
-<img align="right" width="150" height="250" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/orbtiers.png?raw=true">
+
  1. Bomb - not a real orb and cannot be equipped, if you receive a bomb it was a waste of a ticket. 
  2. Red - Special Attack Up - This orb will increase your special attack gauge maximum so you can use stronger shine slashes. You can equip up to 5 at one time for a max gauge of 6.
  3. Yellow - Defense Up - Reduces the number of damage dice rolled against you by one to a minimum of one. 
- 4. Green - Regenerate - Gives you regeneration power. If you stand still for a while, your hunger meter will start to drain and your hp will fill back up. The more equipped, the more hp you get per food. Has niche uses.
- 5. Blue - Item Rate Up - Increases item drop rates from enemies. 
- 6. Purple - Food Gauge Up - Affects your food gauge in some way, either making it bigger or having onigiri heal more? Needs more testing, but mostly seems unimportant. 
+ 4. Green - Regenerate - Gives you regeneration power. If you stand still for a while, your hunger meter will start to drain and your hp will fill back up. The more equipped, the more hp you get per food. I've found this better for longer dungeons.
+ 5. Blue - Item Rate Up - Increases item drop rates from enemies, seems to only affect drop rate, not drop rarity. 
+ 6. Purple - Food Gauge Up - Affects your food gauge in some way, either making it bigger or having onigiri heal more? Needs more testing, but according to the guidebook that "even the author thinks it's unnecessary." 
  7. Black - Experience Up - Increases exp earned in the dungeons. Great to rerun old dungeons to increase your level. Mostly for high score grinding.
  8. White - Hit Points Up - Each orb equipped will give you an additional health bar like the bosses and will increase the number of dice rolled per health potion. The first health bar is red, then yellow, and finally blue.
 
-Your level dictates how many orbs you can equip at once. For each level earned you gain an additional orb slot. Your experience gained is the sum of your high-scores on each of the dungeons. This means if you have a high-score of 1200 on Lindwurm and you do another run and only get 800, you will have gained 0 experience. However if you scored 1500, you will have gained 300 experience. 
-Here are the experience values required for each level,
+Your level dictates how many orbs you can equip at once. For each level earned you gain an additional orb slot. Your experience gained is the sum of your high-scores on each of the dungeons. This means if you have a high-score of 1200 on Lindwürm and you do another run and only get 800, you will have gained 0 experience. However if you scored 1500, you will have gained 300 experience. 
+Here are the experience values required for each level, level 9 will likely require you to have a run in the sixth dungeon after the final boss.
 
 |||||||||||
 |--|--|--|--|--|--|--|--|--|--|
@@ -168,16 +168,16 @@ Search style refers to how enemies will notice you are in the room. Before they 
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e2.GIF?raw=true">|Bemmepapox · Gondar Nexus|Red Slime|6||Hearing|
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e3.GIF?raw=true">|Armor Knight|Knight|10||Vision (Narrow)|
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e4.GIF?raw=true">|Sculgon|Skeleton|10||Vision (Narrow)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e5.GIF?raw=true">|Floating killer EX|Mine|1||Hearing|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e6.GIF?raw=true">|Missile Beamer|Missile Beamer|7||Vision (Wide)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e7.GIF?raw=true">|Mario Dot Net|Fire Beamer|6||Vision (Wide)|
+|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e5.GIF?raw=true">|Floating killer EX|Mine|1|These mines will explode into a fire circle when you get too close, have your shield at the ready. Note: These mines can be killed if time is frozen, or if you use shine slash from far enough away, and they CAN drop the exit key. If there are no enemies left, start hunting these down. Fortuner: they will also spin and send out spirals of fire to dodge.|Hearing|
+|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e6.GIF?raw=true">|Missile Beamer|Beam Robot|7||Vision (Wide)|
+|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e7.GIF?raw=true">|Mario Dot Net|Fire Robot|6||Vision (Wide)|
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e8.GIF?raw=true">|Witch Witch|Witch|4||Vision (Narrow)|
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e9.GIF?raw=true">|Galapagos| Penguin|4||Vision (Narrow)|
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e10.GIF?raw=true">|Cube|Cube|1||Hearing|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e11.GIF?raw=true"> |Mad Potion|Potion Mimic|1||Contact|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e12.GIF?raw=true"> |Nukoko ★ Showtime| Imp|4||Vision (Narrow)|
+|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e11.GIF?raw=true"> |Mad Potion|Potion|1||Contact|
+|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e12.GIF?raw=true"> |Nukoko ★ Showtime|Imp|4||Vision (Narrow)|
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e13.GIF?raw=true">|Joker|Joker|7||Vision (Wide)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e14.GIF?raw=true"> |Heartbeat||4||Vision (Wide)|
+|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e14.GIF?raw=true"> |Heartbeat|Succubus|4||Vision (Wide)|
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e15.GIF?raw=true">|Kunochi|Kunochi|4||Hearing|
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e16.GIF?raw=true">|Meidou|Gun Maid|6||Vision (Narrow)|
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e17.GIF?raw=true">|Spamaidu|Sword Maid|7||Vision (Narrow)|
@@ -189,7 +189,7 @@ Search style refers to how enemies will notice you are in the room. Before they 
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e23.GIF?raw=true">|Hikaru Knight|Swordman|7||Vision (Wide)|
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e24.GIF?raw=true">|Chiffron|Swordwoman|3||Vision (Wide)|
 |<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e25.GIF?raw=true">|Nectar|Magic Circle|5||Vision (Narrow)|
-|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e26.GIF?raw=true">|Moonlay||3||Vision (Narrow)|
+|<img align="left" width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e26.GIF?raw=true">|Moonlay|Light Mage|3||Vision (Narrow)|
 
 
 
@@ -232,9 +232,9 @@ This dungeon adds fog of war, you no longer have access to the full map unless y
 ### Potential enemies
 Floor 1: Blue Slime, Red Slime, Skeleton, Succubus, Cube
 
-Floor 2: Armor Knight, Flame Beamer, Joker, Kunoichi
+Floor 2: Armor Knight, Fire Robot, Joker, Kunoichi
 
-Floor 3: Mine, Red Slime, Armor Knight, Potion Mimic, Fairy, 
+Floor 3: Mine, Red Slime, Armor Knight, Potion, Fairy,
 
 Floor 4: Mine, Cube, Joker, Succubus, Magic Circle
 
@@ -256,11 +256,11 @@ Block the projectiles and shine slash.
 Boss: Leocadia's Toys
 
 ### Potential enemies
-Floor 1: Mine, Cube, Missile Beamer, Flame Beamer, Gun Maid
+Floor 1: Mine, Cube, Beam Robot, Fire Robot, Gun Maid
 
 Floor 2: Gun Maid, Sword Maid
 
-Floor 3: Mine, Missile Beamer, Beam Mech, Flame Mech
+Floor 3: Mine, Beam Robot, Beam Mech, Flame Mech
 
 Floor 4: Gun Maid, Swordwoman, Imp
 
@@ -310,10 +310,12 @@ Phase 3:
 12 Floors
 Boss: Ellis
 
+This dungeon is quite a lot longer than the previous. This is where I would start recommending use of at least one green orb while exploring.
+
 ### Potential enemies
 Floor 1: Mine, Skeleton, Blue Slime, Red Slime, Armor Knight
 
-Floor 2: Witch, Penguin, Fire Beamer, Missile Beamer, Cube
+Floor 2: Witch, Penguin, Fire Robot, Beam Robot, Cube
 
 Floor 3:
 
@@ -358,12 +360,14 @@ The achievements in this set can be split into 5 categories: missable, knight pl
 _Win your first ticket defeating Fafnir, "Blow" it on the Lottery, and win your second ticket defeating Samsara (No orbs, No warp glitch, New save only)_
 </pre></big>
 
-The only missable achievement asks you to complete the first two dungeons back to back without grinding out a good orb in the first dungeon on your first play-through. Instead of focusing on not missing this achievement, I recommend you skip over it, and earn it later on a fresh save after getting more used to the controls and dungeon crawling. When you decide to go for it make sure to not pick up any rare lottery ticket drops from non-boss enemies, as the second ticket you pick up must be from Samsara.
+The only missable achievement asks you to complete the first two dungeons back to back with the extra RNG needed to get a bomb from your first ticket. Instead of focusing on not missing this achievement, I recommend you skip over it, and earn it later on a fresh save after getting more used to the controls and dungeon crawling. When you decide to go for it make sure to not pick up any rare lottery ticket drops from non-boss enemies, as the second ticket you pick up must be from Samsara.
 
-If going for this on your first play through, note that the hardest enemies to deal with will be the magic circle enemies on floor 4 of Shootingstar. It might be best to avoid these and attempt to get the floor key from another enemy and sprint through to the exit. I would hope for a red orb from your first dungeon to help with the boss timers.
+When you decided to attempt this one, note that the hardest enemies to deal with will be the magic circle enemies on floor 4 of Shootingstar. It might be best to avoid these and attempt to get the floor key from another enemy and sprint through to the exit.
 
 ## 2.  Knight Play-through
-This section covers 6 achievements and acts as the progression for the set, the first five are simply beating each of the main five dungeons with the knight without using a continue. The last achievement is entering the secret sixth dungeon which unlocks after beating the game. 
+This section covers 6 achievements and acts as the progression for the set, the first five are simply beating each of the main five dungeons with the knight. Continuing through a dungeon after you've died is allowed, but if you shut the game down and reopen it you must select new map. The last achievement is entering the secret sixth dungeon which unlocks after beating the game. 
+
+If having trouble, as long as you kill one new enemy every entry into the dungeon, you are making progress. Feel free to die whenever you feel like to change orb load outs on the main screen as well, if you have a different set you'd like to use for a boss vs. exploring for instance.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137151.png">
 
@@ -412,7 +416,7 @@ _Enter Uroborus the first time_
 </pre></big>
 
 ## 3. Fortuner Play-through
-This section covers 5 achievements, finishing each of the 5 main dungeons with the Fortuner, the unlockable character after beating the game with the knight, without continues.
+This section covers 5 achievements, finishing each of the 5 main dungeons with the Fortuner, the unlockable character considered hard mode after beating the game with the knight. Beating these dungeons again will change your silver stars to gold on the main screen.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137126.png">
 
@@ -454,7 +458,7 @@ _Defeat Ellis of Jormungandr and retrieve their lottery ticket (Fortuner, No war
 </pre></big>
 
 ## 4. Creative Item Use
-This section is the for the four miscellaneous achievements, mostly to do with using items in dungeons. These can be done at any time, but will be easiest to unlock after having a small bank of blue orbs at your disposal.
+This section is the for the four miscellaneous achievements, mostly to do with using items in dungeons. These can be done at any time, but will be easiest to unlock after having a small bank of blue orbs at your disposal. Note that these achievements allow for the use of the warp glitch.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137114.png">
 
@@ -463,7 +467,7 @@ This section is the for the four miscellaneous achievements, mostly to do with u
 _Shield Bash any non-boss enemy after delivering a Killing Blow but before the dice has rolled._
 </pre></big>
 
-This is the easiest achievement which you will probably unlock on accident playing the game normally. The easiest way to unlock will be in the first dungeon, find an enemy with only 1 hit point (the Gerle Pepox, the blue circles, will do), slap one with your sword and then pull your shield out and run into them before the dice finishes rolling.
+This is the easiest achievement which you will probably unlock on accident playing the game normally. The easiest way to unlock will be in the first dungeon, find an enemy with only 1 hit point (the blue slimes will do), slap one with your sword and then pull your shield out and run into them before the dice finishes rolling.
 
 Useful orbs: N/A
 
@@ -501,7 +505,7 @@ Useful orbs: White for more health which will make potions roll more dice, Blue 
 _Kill 5 Mines in any dungeon before they explode_
 </pre></big>
 
-Mines start appearing in the second dungeon. While you can kill them, they tend to explode before you can get close enough to slash them. The easiest way to earn this one is to find several clock items, find a room with several mines, then freeze time and kill them all. Leave the room until they respawn or find a new room with several and repeat.
+Mines start appearing in the second dungeon. While you can kill them, they tend to explode before you can get close enough to slash them. The easiest way to earn this one is to find several clock items, find a room with several mines, then freeze time and kill them all. Leave the room until they respawn (if you've found the exit key) or find a new room with several and repeat.
 
 Useful orbs: Blue for higher item drop rates for clocks
 
@@ -561,8 +565,10 @@ The worst part of this achievement is needing to go through all 12 floors of the
 
  1. Block as many shots as possible to fill up your special gauge while not attacking.
  2. Equip as many red orbs as possible while still making it through the dungeon for extra shine slash damage rolls.
- 3. Bring in as many lucky rabbits to the boss room as possible for guaranteed high rolls on hard phases.
+ 3. Bring in as many lucky rabbits to the boss room as possible for guaranteed high rolls on the second two phases, the first phase has a cap on the amount of damage you can do per cube, so save them unless you have three.
  4. Practice the fight a few times using the warp glitch before doing full dungeon runs.
+
+Phase one will take you the longest due to the damage cap, aim for 20 seconds on that phase and 25 for the last two.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137116.png">
 
@@ -573,7 +579,7 @@ _Defeat Ellis of Jormungandr passing through no more than 75 rooms but no less t
 
 This dungeon has 12 floors, that means you'll have to clear each floor with an average of 6.25 rooms entered. Floors usually take quite a lot longer than that. Get lucky with exit placements, drill drops, and exit wings. 
 
-Useful orbs: Blue for more item drops
+I believe this achievement to be impossible on hardcore, I have reported it to the QA team.
 
 # 10: Known Glitches
 
@@ -590,10 +596,17 @@ Start on the top floor of any dungeon! This isn't valid for most achievements, b
 
 You should then be on the top floor!
 
+## No Exit Key
+One the final dungeon I've found that rarely sometimes after killing all the enemies (including killing, not exploding, the mines) that no key has dropped. I have not found a way to fix this other than resetting. 
+
 # Credits
 Guide by BiPolarScientist
-Information from [Translated Game Guide](https://sites.google.com/site/hackerb9/dicing-knight/dicing-knight-manual) roughly translated by hackerb9
-Watching the six speedruns of this game were very helpful in figuring out how the game worked, thank you to the players, with a special thanks to Trysdyn for writing out how to utilize the warp glitch in the speedrun forums
 
-Shoutouts to theanxietybuster for this great set and to Annonith for the being the first (and currently only) one to master it.
+Set by theanxietybuster
+
+Information from [Translated Game Guide](https://sites.google.com/site/hackerb9/dicing-knight/dicing-knight-manual) roughly translated by hackerb9
+
+Watching the current six speedruns of this game were very helpful in figuring out how the game worked, thank you to the players, with a special thanks to Trysdyn for writing out how to utilize the warp glitch in the speedrun forums
+
+Shoutouts to Annonith for the being the first (and currently only) one to master it.
 
