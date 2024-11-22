@@ -600,6 +600,9 @@ You should then be on the top floor!
 ## No Exit Key
 One the final dungeon I've found that rarely sometimes after killing all the enemies (including killing, not exploding, the mines) that no key has dropped. I have not found a way to fix this other than resetting. 
 
+## Exit Boss Room
+In certain bosses, I achieved this in dungeon three, if you get the bosses hit box to clip you into the bottom center wall, it will put you through a loading zone to the prior floor while the boss music still plays. The exit and entrance will be gone and there will be no items or enemies. Try to avoid sitting in the middle bottom of the fight arena if the boss is sliding around and might force you out of bounds.
+
 # Credits
 Guide by BiPolarScientist
 
