@@ -1,0 +1,1015 @@
+
+Replace this sentence by inserting a picture/banner of the game here for visual flair if you want to.
+
+Written by [Spook](https://retroachievements.org/user/spookerson). Achievement set by [FBernkastelKues](https://retroachievements.org/user/FBernkastelKues) and [siouxerskate](https://retroachievements.org/user/siouxerskate).
+
+# 1) Synopsis
+
+|   |   |
+|:--|:--|
+|Set Difficulty|8/10|
+|Approximate time to master|70+ hours|
+|Minimum numbers of playthroughs needed|1|
+|Number of missable achievements|Due to the nature of the game, most achievements are missable|
+|Does difficulty affect achievements?|Not applicable|
+|Hardest achievement of the set|Debatable, but [The Doll House is Empty](https://retroachievements.org/achievement/129108) is a good contestant due to the absurdness of the AI in the card minigame
+
+# 2) Introduction
+
+Squaresoft's 1998 game 'Xenogears' is widely considered one of the great PS1 RPGs, up there with titles such as Final Fantasy VII and Chrono Cross. You take control of protagonist Fei Fong Wong, a young dude that isn't afraid to rock out a pony-tail, living peacefully in a village, painting, training martial arts, hanging out with friends, until he gets sucked in a plot that is much bigger than himself.
+The game features similar gameplay mechanics as other RPGs of that time, such as fighting (some may say way too many) random encounters, joining forces with charismatic characters, getting experience and leveling up, playing ABSURDLY difficult minigames, enduring long (long... VERY LONG) exposition dialogues etc. But this one is different. You know why? **Because it has GIANT ROBOTS**.
+That's right, aside from playing on foot you also get to pilot, and fight as, and upgrade, giant robots to fight evildoers (and random dinosaurs on the way).
+This game is also known for having one of the most convoluted, complex and over the top stories of all RPGs... ever, so much so that the developers wrote an entire book, called [Perfect Works](https://xenosaga.fandom.com/wiki/Perfect_Works) to tell the complete story of that game's universe.
+As with any game from 26 years ago, some aspects do not hold up. A few quality of life improvements here and there would improve significantly the gameplay experience (I'm specifically looking at the laborious task of switching characters in your party and finding specific items in your inventory), and most of the second CD, sadly, is rushed in an unconventional way (you'll see it when you play it). Despite that, the game is still pretty much enjoyable, and if you like PS1 RPG's, you'll like this one.
+As for the achievement set, it gets a bad rep because of a few achievements that are a tad gimmicky, but, if you follow my instructions below, you will have a, while still challenging, a less frustrating experience.
+
+# 3) Initial remarks
+
+[**Missable and non missable achievements**]
+
+First of all, you might notice that in the game's Retroachievements page no achievements are marked as missable. That is because, due to the extremely linear nature of the game, **almost all achievements are missable**.
+
+Below I listed all the achievements that are NOT missable:
+
+ - Progression achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138900.png">
+
+<big><pre>
+[My Village is Number 1 (5)](https://retroachievements.org/achievement/129063)
+_Stop the invaders from destroying Lahan Village._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141954.png">
+
+<big><pre>
+[Ship of Fools (10)](https://retroachievements.org/achievement/129074)
+_Survive your encounter with the Demon of Elru._
+
+</pre></big>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142117.png">
+
+<big><pre>
+[Escape is Just the Beginning (5)](https://retroachievements.org/achievement/129075)
+_Win your freedom from the Kislev Prison._
+
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141956.png">
+
+<big><pre>
+[Bond of Sea and Flame (10)](https://retroachievements.org/achievement/129077)
+_Escape the continent of Kislev._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141958.png">
+
+<big><pre>
+[This Godless Endeavor (10)](https://retroachievements.org/achievement/129079)
+_Learn the secrets behind the Ethos religion._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140145.png">
+
+<big><pre>
+[Ready Chu Rumble (5)](https://retroachievements.org/achievement/119522)
+_Defeat Achtzehn in Shevat with Chu-Chu._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141942.png">
+
+<big><pre>
+[The Last Fatima (5)](https://retroachievements.org/achievement/129090)
+_Take back the throne from Shakhan._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142021.png">
+
+<big><pre>
+[Lost... Broken Shards (10)](https://retroachievements.org/achievement/129097)
+_Fight your first Omnigear._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142016.png">
+
+<big><pre>
+[It's Morphing Time (5)](https://retroachievements.org/achievement/129100)
+_Defeat the Elements._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141948.png">
+
+<big><pre>
+[The Beginning and the End (10)](https://retroachievements.org/achievement/129105)
+_Complete the events at Merkava._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141949.png">
+
+<big><pre>
+[Eternally Connected (10)](https://retroachievements.org/achievement/129106)
+_Complete the events at The Site of the Zohar._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141951.png">
+
+<big><pre>
+[Roar of the Earth and Heavens (25)](https://retroachievements.org/achievement/129125)
+_Beat the game._
+</pre></big>
+
+ - Deathblow achievements
+
+There are seven deathblow achievements, **of which one is missable**.   I won't actually list which one is missable because it is a **HUGE SPOILER**. I will address this topic properly later on in the guide.
+
+ - Extremely late game achievements
+
+These achievements are all available in the last chapter of the game. Since you can exit the final dungeon before taking on the final boss, none of them are *technically* missable. I will address all of them properly in the guide.
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142103.png">
+
+<big><pre>
+[Juke Box Hero (5)](https://retroachievements.org/achievement/129107)
+_Uncover the jukebox in the Snowfield Hideout._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142102.png">
+
+<big><pre>
+[The Doll House is Empty (5)](https://retroachievements.org/achievement/129108)
+_Win an Elly Jr. Doll from Kanna._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142091.png">
+
+<big><pre>
+[Buried in the Snow (5)](https://retroachievements.org/achievement/129109)
+_Obtain all items from the Snowfield Hideout._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142120.png">
+
+<big><pre>
+[One Sided Fist Fight (10)](https://retroachievements.org/achievement/129110)
+_Win a match on the Battling Contest on hard without taking damage._
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142090.png">
+
+<big><pre>
+[Repent, Regress (5)](https://retroachievements.org/achievement/129111)
+_Win a 3-round match in the Battling Contest on hard with El-Regrs._
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142118.png">
+
+<big><pre>
+[Silver Thunderbird (25)](https://retroachievements.org/achievement/129112)
+_Unlock Argento for use in the Battling Arena_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142089.png">
+
+<big><pre>
+[Genetic Emancipation (5)](https://retroachievements.org/achievement/129113)
+_Find out what lead to the fall of Zeboim._
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142093.png">
+
+<big><pre>
+[Silent Ruins (5)](https://retroachievements.org/achievement/129114)
+_Obtain all the items in the Lighthouse._
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142094.png">
+
+<big><pre>
+[October Mermaid (5)](https://retroachievements.org/achievement/129115)
+_View the scenes that led to Emeralda's birth._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142092.png">
+
+<big><pre>
+[The Sands' Secrets (5)](https://retroachievements.org/achievement/129118)
+_Obtain every item in the Duneman Isle_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142283.png">
+
+<big><pre>
+[The Dragon's Awakening (10)](https://retroachievements.org/achievement/129119)
+_Obtain a character's ultimate equipment from the Dragon._
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142122.png">
+
+<big><pre>
+[Demon of Lahan (10)](https://retroachievements.org/achievement/129120)
+_Take down a group of gear-sized enemies (2 or more) with Fei on foot by himself._
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142098.png">
+
+<big><pre>
+[Caution Drop (5)](https://retroachievements.org/achievement/129121)
+_Get through both falling segments in the final dungeon without getting hit._
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142101.png">
+
+<big><pre>
+[Speed of Life (10)](https://retroachievements.org/achievement/129122)
+_Get through the final dungeon in less than 3 minutes 30 seconds._
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142100.png">
+
+<big><pre>
+[Wretched Weaponry (5)](https://retroachievements.org/achievement/129123)
+_Obtain every item in the final dungeon._
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141950.png">
+
+<big><pre>
+[Beelzeboss (25)](https://retroachievements.org/achievement/129124)
+_Defeat every boss in the sphere room with restrictions (see comments)._
+</pre></big>
+
+[**Treasure Chests Achievements**](#step-1-dummy-step--total-points-999)
+
+There are 11 achievements of finding treasure chests in specific areas of the game. I could tell you the locations of all treasures, but there's no need, as this has already been done by Gamefaqs user Shotgunnova, in his excellent [Xenogears guide](https://gamefaqs.gamespot.com/ps/199365-xenogears/faqs/50268).
+Prior to each section of the game, he lists all items that can be found in this area, and he also makes ASCII maps of such areas, which makes finding all treasures a cake walk.
+I will refer to his guide extensively in this document.
+
+[**No Gear Upgrades challenge**](#no-gear-upgrades-challenge)
+
+The set features a No-Gear-Upgrade challenge until a little over half of the first CD, which will earn you four achievements, listed below.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138982.png">
+
+<big><pre>
+[The Tale of a Cruel World (5)](https://retroachievements.org/achievement/119507)
+_Defeat Calamity with your gears' initial equipment._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141952.png">
+
+<big><pre>
+[La Priere D'Une Vierge (10)](https://retroachievements.org/achievement/129072)
+_Defeat Vierge without upgrading your gear._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141955.png">
+
+<big><pre>
+[Tactical Nuke (25)](https://retroachievements.org/achievement/129076)
+_Defeat the Hecht convoy without upgrading your gear._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141935.png">
+
+<big><pre>
+[Blue Sky Mine (25)](https://retroachievements.org/achievement/129083)
+_Protect the Shevat generators without upgrading your gear._
+</pre></big>
+
+First, we should clarify what is meant by a "No-Gear-Upgrade" challenge.
+
+Basically, unlike your actual characters, **your gears do not level up**, so the only way to make them actually stronger is by tuning them up (or *upgrading* them) in gear shops throughout the game.
+
+When selecting the "Tune Up" option in gear shops, you get the following options:
+
+ - Fuel: replenish your fuel and HP. **This is the only "Tuning Up" you may do during the challenge**.
+ - Engine: upgrade your gear's attack power and fuel.
+ - Frame: upgrade your gear's HP.
+ - Armor: upgrade your gear's defenses.
+
+[Print_Gear_Screen.jpg]
+
+**IN A NO-GEAR-UPGRADE CHALLENGE, YOU MAY NOT UPGRADE YOUR GEAR'S *ENGINE*, *FRAME* OR *ARMOR***
+
+You CAN, however, buy normal equipment and weapons for your gears, under the "Buy" menu in gear shops, and equip them normally in the menu. It's important to note this because some people may read the description of the achievement "The Tale of a Cruel World" and get the impression that you may not use any equipment on your gears, when in reality this is NOT the case.
+
+[IMAGEM] 
+
+As mentioned before, in this game, you have the opportunity to control giant robots, and the only way to make your robots stronger is by upgrading them in gear shops.
+
+The no Upgrade Challenge:  Play through the entire game without ever upgrading
+your Gears. This means you may not purchase new frames, engines, or armor. 
+This means all gears must essentially keep their initial equipment. You may 
+however purchase and equip any gear accessories or weapons that you choose. 
+Optional:  You may or may not be allowed to refuel you Gears; this does not 
+greatly increase the challenge. You may do whatever you wish with your 
+characters. Even as I wrote this guide, however, I was not sure if this is 
+possible to do, but it proved possible.
+
+
+
+Gamefaqs user Matt Weinstock wrote a [Guide](https://gamefaqs.gamespot.com/ps/199365-xenogears/faqs/35016) specific to No-Gear-Upgrade challenge. Although I will reference this guide a lot in this document, I do have some deviations, which I will explain throughout.
+
+Below are some general tips on how to tackle a First, the guide is not adept to power leveling, which makes 
+
+
+[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
+
+Here you can give a detailed explanation about every step, such as what the achievements are about, if there are any missables in this step, general tips to make sure every achievement is gotten in one run etc.
+
+To make this header link to the section with these achievements, go to where the step is and hover over the header. A link icon should be visible on the left of the header, which you can right-click + copy and then paste where #step-1-dummy-step--total-points-999 currently is. Remove everything of the link before "step".
+
+You can create as many steps as you desire. Recommended is to have one step dedicated to unmissable story achievements, while the others cover game-specific steps (like no-damage bosses, item collection etc.)
+
+If the step has missables, be sure to make a bulletpoint list like below to inform the reader right away.
+
+* [Missable achievement 1](Link to achievement)
+* [Missable achievement 2](Link to achievement)
+* [Missable achievement 3](Link to achievement)
+
+***
+
+[**Step 2: Dummy Step 2**](#step-2-dummy-step-2--total-points-999)
+
+Dummy step. Remove if unnecessary.
+
+***
+
+[**Step 3: Dummy Step 3**](#step-3-dummy-step-3--total-points-999)
+
+Dummy step. Remove if unnecessary.
+
+# 4) Dummy Section (conclusion/tips and tricks)
+
+Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
+
+***
+
+## Step 1: Dummy Step | **Total points: 999**
+
+Here is where you list the achievements and a guide for each. If multiple achievements are similar to each other and don't need a separate guide, feel free to put multiple achievement blocks below each other with a description after the final one.
+
+For achievement blocks, please copy the one you prefer from [this page](https://github.com/RetroAchievements/guides/wiki/Achievement-Code-Blocks), or use this [generator](https://raguides-template-generator.vercel.app/) to convert all achievements of a set.
+
+## Step 2: Dummy Step 2 | **Total points: 999**
+
+Empty Dummy Step, remove if unnecessary.
+
+## Step 3: Dummy Step 3 | **Total points: 999**
+
+Empty Dummy Step, remove if unnecessary.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139153.png">
+
+<big><pre>
+[One Flower Grows Alone (3)](https://retroachievements.org/achievement/119506)
+_Find all items in the desert._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138982.png">
+
+<big><pre>
+[The Tale of a Cruel World (5)](https://retroachievements.org/achievement/119507)
+_Defeat Calamity with your gears' initial equipment._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139159.png">
+
+<big><pre>
+[Hide and Seek (5)](https://retroachievements.org/achievement/119508)
+_Receive the Hide and Seek badge._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139719.png">
+
+<big><pre>
+[Way Chu A Woman's Heart (3)](https://retroachievements.org/achievement/119509)
+_Receive a present from Chu-Chu for a giving her a spider._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140058.png">
+
+<big><pre>
+[It's Not Your Khakis (3)](https://retroachievements.org/achievement/119510)
+_Become A Rank in Nortune fight blocks_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138867.png">
+
+<big><pre>
+[De Natura Sonoris (5)](https://retroachievements.org/achievement/119511)
+_Defeat Redrum in the Sewers without using ether abilities or deathblow combos._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138855.png">
+
+<big><pre>
+[Rhythm Master (25)](https://retroachievements.org/achievement/119512)
+_Finish the Metronome minigame 40 times in a row._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140065.png">
+
+<big><pre>
+[Can't Stop The Music (3)](https://retroachievements.org/achievement/119513)
+_Find the M-Disk in Nortune District A._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140063.png">
+
+<big><pre>
+[Jailhouse Rock (5)](https://retroachievements.org/achievement/119514)
+_Obtain all items in Kislev._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138854.png">
+
+<big><pre>
+[Draw Upon More Power (5)](https://retroachievements.org/achievement/119515)
+_Defeat Grahf on Goliath without Weltall HP reaching 0._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140114.png">
+
+<big><pre>
+[Men Of The Sea (5)](https://retroachievements.org/achievement/119516)
+_Win all speed matches on the Thames._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140117.png">
+
+<big><pre>
+[Etone for Your Sins (5)](https://retroachievements.org/achievement/119517)
+_Find Billy's secret stash at the Orphanage._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140116.png">
+
+<big><pre>
+[Chicken Walk (5)](https://retroachievements.org/achievement/119518)
+_Recieve the Tag Badge._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140139.png">
+
+<big><pre>
+[Guns Don't Kill People, People Kill People (10)](https://retroachievements.org/achievement/119519)
+_Defeat Alkanshel without boosting or restoring health._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140142.png">
+
+<big><pre>
+[Nothing But Thieves (5)](https://retroachievements.org/achievement/119520)
+_Find all item boxes in Babel Tower._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140199.png">
+
+<big><pre>
+[The Secret Place (5)](https://retroachievements.org/achievement/119521)
+_Find the Secret Shevat Apartment._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140145.png">
+
+<big><pre>
+[Ready Chu Rumble (5)](https://retroachievements.org/achievement/119522)
+_Defeat Achtzehn in Shevat with Chu-Chu._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138899.png">
+
+<big><pre>
+[Rock the House (5)](https://retroachievements.org/achievement/129061)
+_Obtain the RPS Badge._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138911.png">
+
+<big><pre>
+[The Gravel Road (5)](https://retroachievements.org/achievement/129062)
+_Obtain all items in the Lahan Village area._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138900.png">
+
+<big><pre>
+[My Village is Number 1 (5)](https://retroachievements.org/achievement/129063)
+_Stop the invaders from destroying Lahan Village._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139152.png">
+
+<big><pre>
+[Quicksand (5)](https://retroachievements.org/achievement/129064)
+_Escape from the Sand Cruiser in less than 30 seconds without falling off the catwalk._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141993.png">
+
+<big><pre>
+[Bon Appetit (1)](https://retroachievements.org/achievement/129065)
+_Receive a free meal._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141997.png">
+
+<big><pre>
+[99 Luftballons (5)](https://retroachievements.org/achievement/129066)
+_Get 1000 points or more on Merry Go Pop (Hard)._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141999.png">
+
+<big><pre>
+[Balloon Ranger (5)](https://retroachievements.org/achievement/129067)
+_Get 30 points or more on Whose Balloons (Hard)._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142006.png">
+
+<big><pre>
+[Bride in a Torn up Wedding Dress (5)](https://retroachievements.org/achievement/129068)
+_Receive Alice's wedding dress._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142003.png">
+
+<big><pre>
+[Secret Agent Man (10)](https://retroachievements.org/achievement/129069)
+_Reach Margie in less than 5 minutes without being spotted by patrolling guards._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142005.png">
+
+<big><pre>
+[Sandstone Town (5)](https://retroachievements.org/achievement/129070)
+_Obtain every item in Bledavik._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139725.png">
+
+<big><pre>
+[That's What Friends Are For (5)](https://retroachievements.org/achievement/129071)
+_Change screens without moving the D-pad._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141952.png">
+
+<big><pre>
+[La Priere D'Une Vierge (10)](https://retroachievements.org/achievement/129072)
+_Defeat Vierge without upgrading your gear._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141953.png">
+
+<big><pre>
+[My Defenses Are Down (10)](https://retroachievements.org/achievement/129073)
+_Get through Vanderkaum's fleet without taking damage or getting into a battle._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141954.png">
+
+<big><pre>
+[Ship of Fools (10)](https://retroachievements.org/achievement/129074)
+_Survive your encounter with the Demon of Elru._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142117.png">
+
+<big><pre>
+[Escape is Just the Beginning (5)](https://retroachievements.org/achievement/129075)
+_Win your freedom from the Kislev Prison._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141955.png">
+
+<big><pre>
+[Tactical Nuke (25)](https://retroachievements.org/achievement/129076)
+_Defeat the Hecht convoy without upgrading your gear._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141956.png">
+
+<big><pre>
+[Bond of Sea and Flame (10)](https://retroachievements.org/achievement/129077)
+_Escape the continent of Kislev._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141957.png">
+
+<big><pre>
+[A Pocket Full of Holes (10)](https://retroachievements.org/achievement/129078)
+_Defeat Id on foot without missing an attack._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141958.png">
+
+<big><pre>
+[This Godless Endeavor (10)](https://retroachievements.org/achievement/129079)
+_Learn the secrets behind the Ethos religion._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142105.png">
+
+<big><pre>
+[One Jump Ahead (10)](https://retroachievements.org/achievement/129080)
+_Reach the top of the Babel Tower in less than 48 jumps._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142106.png">
+
+<big><pre>
+[Heavy Armored Soldier (10)](https://retroachievements.org/achievement/129081)
+_Defeat Seibzehn using nothing but physical attacks._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140234.png">
+
+<big><pre>
+[City in the Sky (5)](https://retroachievements.org/achievement/129082)
+_Obtain all items in Shevat._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141935.png">
+
+<big><pre>
+[Blue Sky Mine (25)](https://retroachievements.org/achievement/129083)
+_Protect the Shevat generators without upgrading your gear._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141936.png">
+
+<big><pre>
+[Inner Universe (25)](https://retroachievements.org/achievement/129084)
+_Obtain all of Fei's deathblows._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141937.png">
+
+<big><pre>
+[Samurai Dawn (10)](https://retroachievements.org/achievement/129085)
+_Obtain all of Citan's deathblows._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141938.png">
+
+<big><pre>
+[Crimson Blitz (10)](https://retroachievements.org/achievement/129086)
+_Obtain all of Elly's deathblows._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141939.png">
+
+<big><pre>
+[He's a Pirate (10)](https://retroachievements.org/achievement/129087)
+_Obtain all of Bart's deathblows._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141940.png">
+
+<big><pre>
+[The Thing That Should Not Be (10)](https://retroachievements.org/achievement/129088)
+_Obtain all of Rico's deathblows._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141941.png">
+
+<big><pre>
+[Billy's Got a Gun (10)](https://retroachievements.org/achievement/129089)
+_Obtain all of Billy's deathblows._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141942.png">
+
+<big><pre>
+[The Last Fatima (5)](https://retroachievements.org/achievement/129090)
+_Take back the throne from Shakhan._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141943.png">
+
+<big><pre>
+[Fight Fire With Fire (10)](https://retroachievements.org/achievement/129091)
+_Defeat Crescens using nothing but ether attacks._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141944.png">
+
+<big><pre>
+[Wavering Reflection (10)](https://retroachievements.org/achievement/129092)
+_Obtain all of Emeralda's deathblows._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141945.png">
+
+<big><pre>
+[Short Skirts (1)](https://retroachievements.org/achievement/129093)
+_View the Final Fantasy VII reference._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142022.png">
+
+<big><pre>
+[Creeping Through the Sewers (5)](https://retroachievements.org/achievement/129094)
+_Get through the sewers of Solaris only fighting 1 battle._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142116.png">
+
+<big><pre>
+[In a Prison of Peace and Regret (5)](https://retroachievements.org/achievement/129095)
+_Get the treasure in the large prison without fighting a single Wels._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142075.png">
+
+<big><pre>
+[Floating in Bliss (10)](https://retroachievements.org/achievement/129096)
+_Obtain all items in Solaris._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142021.png">
+
+<big><pre>
+[Lost... Broken Shards (10)](https://retroachievements.org/achievement/129097)
+_Fight your first Omnigear._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141946.png">
+
+<big><pre>
+[Suicidal Lunacy (10)](https://retroachievements.org/achievement/129098)
+_Beat Vendetta without taking damage._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142020.png">
+
+<big><pre>
+[Caught Somewhere in Time (5)](https://retroachievements.org/achievement/129099)
+_Obtain all items in Anima Relic 1._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142016.png">
+
+<big><pre>
+[It's Morphing Time (5)](https://retroachievements.org/achievement/129100)
+_Defeat the Elements._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142123.png">
+
+<big><pre>
+[It's a Long, Long, Crawlway (5)](https://retroachievements.org/achievement/129101)
+_Obtain all items in Anima Relic 2._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142087.png">
+
+<big><pre>
+[Six Days at the Bottom of the Ocean (5)](https://retroachievements.org/achievement/129102)
+_Obtain the Trader Card._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141947.png">
+
+<big><pre>
+[One Who Bares Fangs at God (10)](https://retroachievements.org/achievement/129103)
+_Win your first battle against Grahf's gear._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142088.png">
+
+<big><pre>
+[Out of My League (10)](https://retroachievements.org/achievement/129104)
+_Defeat Amphysvena and Opiomorph without restoring fuel, health or EP._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141948.png">
+
+<big><pre>
+[The Beginning and the End (10)](https://retroachievements.org/achievement/129105)
+_Complete the events at Merkava._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141949.png">
+
+<big><pre>
+[Eternally Connected (10)](https://retroachievements.org/achievement/129106)
+_Complete the events at The Site of the Zohar._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142103.png">
+
+<big><pre>
+[Juke Box Hero (5)](https://retroachievements.org/achievement/129107)
+_Uncover the jukebox in the Snowfield Hideout._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142102.png">
+
+<big><pre>
+[The Doll House is Empty (5)](https://retroachievements.org/achievement/129108)
+_Win an Elly Jr. Doll from Kanna._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142091.png">
+
+<big><pre>
+[Buried in the Snow (5)](https://retroachievements.org/achievement/129109)
+_Obtain all items from the Snowfield Hideout._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142120.png">
+
+<big><pre>
+[One Sided Fist Fight (10)](https://retroachievements.org/achievement/129110)
+_Win a match on the Battling Contest on hard without taking damage._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142090.png">
+
+<big><pre>
+[Repent, Regress (5)](https://retroachievements.org/achievement/129111)
+_Win a 3-round match in the Battling Contest on hard with El-Regrs._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142118.png">
+
+<big><pre>
+[Silver Thunderbird (25)](https://retroachievements.org/achievement/129112)
+_Unlock Argento for use in the Battling Arena_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142089.png">
+
+<big><pre>
+[Genetic Emancipation (5)](https://retroachievements.org/achievement/129113)
+_Find out what lead to the fall of Zeboim._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142093.png">
+
+<big><pre>
+[Silent Ruins (5)](https://retroachievements.org/achievement/129114)
+_Obtain all the items in the Lighthouse._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142094.png">
+
+<big><pre>
+[October Mermaid (5)](https://retroachievements.org/achievement/129115)
+_View the scenes that led to Emeralda's birth._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142096.png">
+
+<big><pre>
+[The Treasure Which Cannot be Stolen (5)](https://retroachievements.org/achievement/129116)
+_Obtain the Mermaid Ring._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142097.png">
+
+<big><pre>
+[We Will Embrace Your Move (1)](https://retroachievements.org/achievement/129117)
+_View a message left for Emeralda._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142092.png">
+
+<big><pre>
+[The Sands' Secrets (5)](https://retroachievements.org/achievement/129118)
+_Obtain every item in the Duneman Isle_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142283.png">
+
+<big><pre>
+[The Dragon's Awakening (10)](https://retroachievements.org/achievement/129119)
+_Obtain a character's ultimate equipment from the Dragon._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142122.png">
+
+<big><pre>
+[Demon of Lahan (10)](https://retroachievements.org/achievement/129120)
+_Take down a group of gear-sized enemies (2 or more) with Fei on foot by himself._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142098.png">
+
+<big><pre>
+[Caution Drop (5)](https://retroachievements.org/achievement/129121)
+_Get through both falling segments in the final dungeon without getting hit._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142101.png">
+
+<big><pre>
+[Speed of Life (10)](https://retroachievements.org/achievement/129122)
+_Get through the final dungeon in less than 3 minutes 30 seconds._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142100.png">
+
+<big><pre>
+[Wretched Weaponry (5)](https://retroachievements.org/achievement/129123)
+_Obtain every item in the final dungeon._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141950.png">
+
+<big><pre>
+[Beelzeboss (25)](https://retroachievements.org/achievement/129124)
+_Defeat every boss in the sphere room with restrictions (see comments)._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141951.png">
+
+<big><pre>
+[Roar of the Earth and Heavens (25)](https://retroachievements.org/achievement/129125)
+_Beat the game._
+</pre></big>
