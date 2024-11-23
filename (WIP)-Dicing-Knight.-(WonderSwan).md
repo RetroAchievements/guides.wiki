@@ -67,7 +67,7 @@ Here is the pause screen. The small grey square in the upper left corner is the 
 
 <img align="left" height="110" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/exitdoor.png?raw=true">This is what the exit door looks like in game while it's still locked. Use the floor key item on it to unlock it and proceed to the next floor. You'll be free to come back to this floor to pick up any items you've left behind.
 
-Once you enter the boss room, another element of the UI will appear at the lower right of the screen. This is the bosses health bar and a 30 second timer. You must completely drain the health bar in that time to start the next phase or the boss will run away and you'll be booted back to the main menu. 
+Once you enter the boss room, another element of the UI will appear at the lower right of the screen. This is the bosses health bar and a 30 second timer. If you do not kill the boss in that time, they'll skip to the next phase, and if you're unable to kill the boss in the last phase, you'll be booted out to the main menu and are able to continue from the top floor again.
 
 Your experience gained seems to be based on four categories: how many floors did you clear, how many enemies did you kill, how many items did you pick up, and how many dice did you roll.
 
@@ -179,36 +179,41 @@ Search style refers to how enemies will notice you are in the room. Before they 
  - Vision (Wide) - will only notice you if you are within a large cone in front of them
  - Contact - will only attack if you touch, shield bash, or attack them
 
-| Image | Manual Name | Guide Name| HP | Damage Dice | Attack Pattern | Search Style
-|:--:|--|--|--|--|--|--|
-| <img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e1.GIF?raw=true"> | Gerle Pepox · Gondar Nox |Blue Slime|1|1/1/||Hearing|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e2.GIF?raw=true">|Bemmepapox · Gondar Nexus|Red Slime|6|1/1/||Hearing|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e3.GIF?raw=true">|Armor Knight|Knight|10|1/1/||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e4.GIF?raw=true">|Sculgon|Skeleton|10|-/2/||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e5.GIF?raw=true">|Floating killer EX|Mine|1|-/2/|These mines will explode into a fire circle when you get too close, have your shield at the ready. Note: These mines can be killed if time is frozen, or if you use shine slash from far enough away, and they CAN drop the exit key. If there are no enemies left, start hunting these down. Fortuner: they will also spin and send out spirals of fire to dodge.|Hearing|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e6.GIF?raw=true">|Missile Beamer|Beam Robot|7|-/-/||Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e7.GIF?raw=true">|Mario Dot Net|Fire Robot|6|-/2/||Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e8.GIF?raw=true">|Witch Witch|Witch|4|1/-/||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e9.GIF?raw=true">|Galapagos| Penguin|4|1/-/||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e10.GIF?raw=true">|Cube|Cube|1|-/2/||Hearing|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e11.GIF?raw=true"> |Mad Potion|Potion|1|-/2/||Contact|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e12.GIF?raw=true"> |Nukoko ★ Showtime|Imp|4|-/-/||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e13.GIF?raw=true">|Joker|Joker|7|1/2/||Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e14.GIF?raw=true"> |Heartbeat|Succubus|4|2/2/||Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e15.GIF?raw=true">|Kunochi|Kunochi|4|-/2/||Hearing|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e16.GIF?raw=true">|Meidou|Gun Maid|6|-/-/||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e17.GIF?raw=true">|Spamaidu|Sword Maid|7|-/-/||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e18.GIF?raw=true">| Yang Yang|Fairy|6|-/2/||Hearing|
-|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e20.GIF?raw=true">|Karakuri Cannon|Fire Mech|10|-/-/||Vision (Narrow)|
-|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e21.GIF?raw=true">|Karakuri Epson|Beam Mech|7|-/-/||Vision (Narrow)|
-|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e22.GIF?raw=true">|Karakuri Xerox|Punching Mech|10|-/-/||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e23.GIF?raw=true">|Charlenite|Swordman|7|-/-/||Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e24.GIF?raw=true">|Hikaru Knight|Swordwoman|7|-/-/||Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e19.GIF?raw=true">|Chiffron|Librarian|3|-/-/|Teleports<sup>1</sup>.|Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e25.GIF?raw=true">|Nectar|Magic Circle|5|-/2/|Teleports<sup>1</sup>.|Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e26.GIF?raw=true">|Moonlay|Light Mage|3|-/-/|Teleports<sup>1</sup>.|Vision (Narrow)|
+| Image | Manual Name | Guide Name| HP | Attack Pattern | Search Style
+|:--:|--|--|:--:|--|--|
+| <img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e1.GIF?raw=true"> | Gerle Pepox · Gondar Nox |Blue Slime|1||Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e2.GIF?raw=true">|Bemmepapox · Gondar Nexus|Red Slime|6||Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e3.GIF?raw=true">|Armor Knight|Knight|10||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e4.GIF?raw=true">|Sculgon|Skeleton|10||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e5.GIF?raw=true">|Floating killer EX|Mine|1|These mines will explode into a fire circle when you get too close, have your shield at the ready. Note: These mines can be killed if time is frozen, or if you use shine slash from far enough away, and they CAN drop the exit key. If there are no enemies left, start hunting these down. Fortuner: they will also spin and send out spirals of fire to dodge.|Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e6.GIF?raw=true">|Missile Beamer|Beam Robot|7||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e7.GIF?raw=true">|Mario Dot Net|Fire Robot|6||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e8.GIF?raw=true">|Witch Witch|Witch|4||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e9.GIF?raw=true">|Galapagos| Penguin|4||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e10.GIF?raw=true">|Cube|Cube|1||Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e11.GIF?raw=true"> |Mad Potion|Potion|1||Contact|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e12.GIF?raw=true"> |Nukoko ★ Showtime|Imp|4||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e13.GIF?raw=true">|Joker|Joker|7||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e14.GIF?raw=true"> |Heartbeat|Succubus|4||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e15.GIF?raw=true">|Kunochi|Kunochi|4||Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e16.GIF?raw=true">|Meidou|Gun Maid|6||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e17.GIF?raw=true">|Spamaidu|Sword Maid|7||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e18.GIF?raw=true">| Yang Yang|Fairy|6||Hearing|
+|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e20.GIF?raw=true">|Karakuri Cannon|Fire Mech|10||Vision (Narrow)|
+|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e21.GIF?raw=true">|Karakuri Epson|Beam Mech|7||Vision (Narrow)|
+|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e22.GIF?raw=true">|Karakuri Xerox|Punching Mech|10||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e23.GIF?raw=true">|Charlenite|Swordman|7||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e24.GIF?raw=true">|Hikaru Knight|Swordwoman|7||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e19.GIF?raw=true">|Chiffron|Librarian|3|Teleports<sup>1</sup>.|Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e25.GIF?raw=true">|Nectar|Magic Circle|5|Teleports<sup>1</sup>.|Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e26.GIF?raw=true">|Moonlay|Light Mage|3|Teleports<sup>1</sup>.|Vision (Narrow)|
+|<img width="128" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b1.png?raw=true">|Fafnir the White||~65 per phase|||
+|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b2.png?raw=true">|Samsara Fire God|||||
+|<img width="64" height="80" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b3.png?raw=true">|Leocadia's Toys|||||
+|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b4.png?raw=true">|Forbidden Honehora|||||
+|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b5.png?raw=true">|Ellis|Lottery Attendant||||
 
-<sup>1</sup> Enemy will teleport after every hit from your weapon or shield, sometimes they can teleport directly on top of you or behind you and get a hit off before you can do anything. I recommend using special attacks on these enemies to kill them quickly because of this, especially the last two.
+<sup>1</sup> Enemy will teleport after every hit from your weapon or shield, sometimes they can teleport directly on top of you or behind you and get a hit off before you can do anything. I recommend using special attacks on these enemies to kill them quickly because of this, especially the last two. Damage on these enemies seem capped at 1 damage per dice, unless using a lucky rabbit.
 
 
 # 8) Dungeon Guides
@@ -217,18 +222,19 @@ Search style refers to how enemies will notice you are in the room. Before they 
 |--:|--|
 |Floors|3|
 |Boss|Fafnir the White|
-|Yellow Orb Max||
-|Blue Orb Max|
+|Yellow Orb Max|0|
+|Blue Orb Max||
 
 The introduction dungeon.
 
 ### Potential enemies
 
-Floor 1: Blue Slime, Red Slime, Armor Knight, Witch
+|Floor|Enemies|
+|--|--|
+|1|Blue Slime, Red Slime, Armor Knight, Witch|
+|2|Blue Slime, Red Slime, Armor Knight, Witch, Penguin|
+|3|Red Slime, Armor Knight, Witch, Joker|
 
-Floor 2: Blue Slime, Red Slime, Armor Knight, Witch
-
-Floor 3: Red Slime, Armor Knight, Witch, Joker
 
 ### Boss Patterns:
 
@@ -250,19 +256,19 @@ Shield the long stream to build gauge, shine slash during the other attack.
 |--:|--|
 |Floors|4|
 |Boss|Samsara Fire God|
-|Yellow Orb Max||
+|Yellow Orb Max|1|
 |Blue Orb Max||
 
 This dungeon adds fog of war, you no longer have access to the full map unless you find and use a map item. Locked doors and keys will also be added to the generation. Both of these will be true for every future dungeon as well.
 
 ### Potential enemies
-Floor 1: Blue Slime, Red Slime, Skeleton, Succubus, Cube
+|Floor|Enemies|
+|--|--|
+|1|Blue Slime, Red Slime, Skeleton, Succubus, Cube|
+|2|Armor Knight, Fire Robot, Joker, **Kunoichi**|
+|3|Mine, Red Slime, Armor Knight, Potion, Fairy|
+|4|Mine, Cube, Joker, Succubus, **Magic Circle**|
 
-Floor 2: Armor Knight, Fire Robot, Joker, Kunoichi
-
-Floor 3: Mine, Red Slime, Armor Knight, Potion, Fairy,
-
-Floor 4: Mine, Cube, Joker, Succubus, Magic Circle
 
 ### Boss Patterns:
 Phase 1: They will float above you for a while and then slam down while firing fire projectiles as normal and like the joker.
@@ -282,19 +288,17 @@ Block the projectiles and shine slash.
 |--:|--|
 |Floors|5|
 |Boss|Leocadia's Toys|
-|Yellow Orb Max||
+|Yellow Orb Max|2|
 |Blue Orb Max||
 
 ### Potential enemies
-Floor 1: Mine, Cube, Beam Robot, Fire Robot, Gun Maid
-
-Floor 2: Gun Maid, Sword Maid
-
-Floor 3: Mine, Beam Robot, Beam Mech, Flame Mech
-
-Floor 4: Gun Maid, Swordwoman, Imp
-
-Floor 5: Mine, Gun Maid, Beam Mech, Flame Mech, Punching Mech
+|Floor|Enemies|
+|--|--|
+|1|Mine, Cube, Beam Robot, Fire Robot, Gun Maid|
+|2|Gun Maid, Sword Maid|
+|3|Mine, Beam Robot, Beam Mech, **Flame Mech**|
+|4|Gun Maid, Swordwoman, Imp|
+|5|Mine, Gun Maid, Beam Mech, **Flame Mech**, Punching Mech|
 
 ### Boss Patterns:
 
@@ -315,23 +319,21 @@ Shine slash while they are landing, dodge the black hole and absorb as much fire
 |--:|--|
 |Floors|6|
 |Boss|Forbidden Honehora|
-|Yellow Orb Max||
+|Yellow Orb Max|3|
 |Blue Orb Max||
 
 This map increases the fog, you'll now only have a small circle to light to see, until you carry the floor key. This is true for later dungeons as well.
 
 ### Potential enemies
-Floor 1:
+|Floor|Enemies|
+|--|--|
+|1||
+|2||
+|3||
+|4||
+|5||
+|6||
 
-Floor 2:
-
-Floor 3:
-
-Floor 4:
-
-Floor 5:
-
-Floor 6:
 
 ### Boss Patterns:
 Phase 1:
@@ -345,35 +347,26 @@ Phase 3:
 |--:|--|
 |Floors|12|
 |Boss|Ellis|
-|Yellow Orb Max||
+|Yellow Orb Max|4|
 |Blue Orb Max||
 
 This dungeon is quite a lot longer than the previous. This is where I would start recommending use of at least one green orb while exploring.
 
 ### Potential enemies
-Floor 1: Mine, Skeleton, Blue Slime, Red Slime, Armor Knight
-
-Floor 2: Witch, Penguin, Fire Robot, Beam Robot, Cube
-
-Floor 3:
-
-Floor 4:
-
-Floor 5:
-
-Floor 6:
-
-Floor 7:
-
-Floor 8:
-
-Floor 9:
-
-Floor 10:
-
-Floor 11:
-
-Floor 12:
+|Floor|Enemies|
+|--|--|
+|1|Mine, Skeleton, Blue Slime, Red Slime, Armor Knight|
+|2|Witch, Penguin, Fire Robot, Beam Robot, Cube|
+|3||
+|4||
+|5||
+|6||
+|7||
+|8||
+|9||
+|10||
+|11||
+|12||
 
 ### Boss Patterns:
 Phase 1:
@@ -387,7 +380,7 @@ Phase 3:
 |--:|--|
 |Floors|$$\infty$$|
 |Boss|None|
-|Yellow Orb Max|???|
+|Yellow Orb Max|5|
 |Blue Orb Max|???|
 
 Unlocked at the end of the game, go for a high score!
@@ -645,6 +638,9 @@ One the final dungeon I've found that rarely sometimes after killing all the ene
 
 ## Exit Boss Room
 In certain bosses, I achieved this in dungeon three, if you get the bosses hit box to clip you into the bottom center wall, it will put you through a loading zone to the prior floor while the boss music still plays. The exit and entrance will be gone and there will be no items or enemies. Try to avoid sitting in the middle bottom of the fight arena if the boss is sliding around and might force you out of bounds.
+
+## New Dungeon Generation
+Sometime even after generating a new dungeon, one of the floors will be a floor you've already explored, with enemies killed, items on the floor, and the exit already open. 
 
 # Credits
 Guide by BiPolarScientist
