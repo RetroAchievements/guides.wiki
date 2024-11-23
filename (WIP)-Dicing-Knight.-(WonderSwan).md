@@ -7,11 +7,11 @@
 
 |   |   |
 |:--|:--|
-|Minimum numbers of playthroughs needed|11 (Expect many more than this)|
+|Minimum numbers of playthroughs needed|11 (Expect more than this)|
 |Missable achievement| [Fafnir's Revenge (10)](https://retroachievements.org/achievement/124874) (See section 9.1)|
 |Does difficulty affect achievements?|Not applicable|
 |Hardest RNG based achievement|[Endgame Hustler (25)](https://retroachievements.org/achievement/124880)|
-|Hardest skill based achievement|[Gunslinger (25)](https://retroachievements.org/achievement/124886) \ [A Race to the Finish (10)](https://retroachievements.org/achievement/124879)|
+|Hardest skill based achievement|[A Race to the Finish (10)](https://retroachievements.org/achievement/124879)|
 
 # 2) Introduction
 
@@ -20,14 +20,14 @@ A difficult to learn but incredibly fun and action packed rouge-like dungeon cra
 I recommend reading through sections 3-5 and about the only missable achievement before your first play through, then section 6 after you defeat your first boss. Then treat the rest of the guide as a resource as needed.
 
 ## Table of Contents
-3: Gameplay Loop
-4: Controls and Combat
-5: Items
-6: Orbs and Levels
-7: Bestiary
-8: Dungeon Guides
-9: Achievements
-10: Known Glitches
+3. [Gameplay Loop](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#3-gameplay-loop)
+4. [Controls and Combat](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#4-controls-and-combat)
+5. [Items](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#5-items)
+6. [Orbs and Levels](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#6-orbs-and-levels)
+7. [Bestiary](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#7-bestiary)
+8. [Dungeon Guides](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#8-dungeon-guides)
+9. [Achievements](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#9-achievements)
+10. [Known Glitches](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#10-known-glitches)
 
 
 # 3: Gameplay Loop
@@ -77,10 +77,6 @@ You can then equip the orb using the third option on the main menu making you mo
 
 # 4) Controls and Combat
 One of the things that makes this game special is the combat system. It's based on rolling dice for random number generation for your damage, damage done to you, and your healing. This means when you take an action, say hit an enemy with your sword or drink a healing potion, the effect doesn't take place right away. Upon the action dice will roll on the ground and then the damage or health will be applied. This means there's a small lag between actually hitting an enemy, and the damage being applied. This makes the best out of the box strategy to hit an enemy enough times that they will most likely die, then run away to safety while the damage calculations are being run. See bestiary section for more specific recommendations per enemy.
-## Knight
-A: Sword Swing Attack (If you hit an enemy with your slash then click A again, the knight will dash forward slightly and swing again)
-B: Shield (Can block both projectiles, and bounce physical enemies away from you)
-Both swinging your sword and holding your shield out will drain your food bar.
 
 Joypad: Movement
 Secondary Joypad (or shoulder buttons): Use Items
@@ -88,14 +84,35 @@ For the Beetle core on RALibretro, the bumpers will activate your left and right
 
 Start: Pause and access map (when no enemies on screen)
 
+
+## Knight
+A: Sword Swing Attack (If you hit an enemy with your slash then click A again, the knight will dash forward slightly and swing again)
+
+B: Shield (Can block both projectiles, and bounce physical enemies away from you)
+Both swinging your sword and holding your shield out will drain your food bar.
+
 Special moves:
+
 A -> B - Shine slash - Press A then B is quick succession to activate this ultimate move that will use all your special gauge to unleash a single massive strike. This is your bread and butter for the more difficult enemies and for boss fights. Special meter can build up very quickly, so don't be afraid to be liberal with these as you explore.
 
 B -> A - Blazing Edge - Will use one of your special gauge to do a small fire aoe around your character. Not very powerful or useful.
 
+The main strategy for knight is block or dodge an enemies initial attack, then run and and swing as much as you can before their next attack. Attack frequency varies monster to monster, some you'll only be able to get one hit on safely. Use shine slash as needed on more difficult enemies and bosses. Practice only bringing out your shield right before you get hit, food management can make or break a run.
 
 ## Fortuner
-Coming soon
+A: Shoot a fire projectile in the direction you are facing.
+
+B: Spends 1 special gauge to fire a projectile that blocks other projectiles and can hit enemies multiple times. 
+
+Special moves:
+
+A -> B - Absolute Field - Will pause time for less than a second, spends quite a lot of your food bar.
+
+B -> A - Rosen Kruez - Acts like shine slash.
+
+These are the special attacks as written in the guidebook, however, I've found that B -> A does nothing, and that A -> B freezes time, and very rarely activates Rosen Kruez.
+
+Fortuner is this game's hard mode. You no longer have a shield to block bullets, so the game turns into more of a bullet hell than a hack and slash. To make things even more difficult, melee enemies will now have access to a fire bullet shot and ranged enemies will now fire much more frequently, as well as a few other specific changes noted in the bestiary. Due to the special attacks seeming to not work very well, I recommend sticking to A and B attacks only. Food management is much more strenuous with this character as the food per shot drains much faster than the sword, so try to not overkill and waste shots by missing. Due to this food restriction I recommend treating the first two boss phases as pure bullet hells, and not even attempt to damage the boss to save your food meter to be able to spam shots in the third phase. You can also use her B attack to pin bosses against a wall for an easier target.
 
 # 5) Items
 Be careful about when you pick up items. If you pick something up the knight will hold it up link open a chest style, but the enemies around will still be able to attack you during this. Try to only pick stuff up if no one has seen you or everyone is dead.
@@ -162,42 +179,46 @@ Search style refers to how enemies will notice you are in the room. Before they 
  - Vision (Wide) - will only notice you if you are within a large cone in front of them
  - Contact - will only attack if you touch, shield bash, or attack them
 
-| Image | Manual Name | Guide Name| HP | Attack Pattern | Search Style
-|:--:|--|--|--|--|--|
-| <img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e1.GIF?raw=true"> | Gerle Pepox · Gondar Nox |Blue Slime|1||Hearing|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e2.GIF?raw=true">|Bemmepapox · Gondar Nexus|Red Slime|6||Hearing|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e3.GIF?raw=true">|Armor Knight|Knight|10||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e4.GIF?raw=true">|Sculgon|Skeleton|10||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e5.GIF?raw=true">|Floating killer EX|Mine|1|These mines will explode into a fire circle when you get too close, have your shield at the ready. Note: These mines can be killed if time is frozen, or if you use shine slash from far enough away, and they CAN drop the exit key. If there are no enemies left, start hunting these down. Fortuner: they will also spin and send out spirals of fire to dodge.|Hearing|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e6.GIF?raw=true">|Missile Beamer|Beam Robot|7||Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e7.GIF?raw=true">|Mario Dot Net|Fire Robot|6||Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e8.GIF?raw=true">|Witch Witch|Witch|4||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e9.GIF?raw=true">|Galapagos| Penguin|4||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e10.GIF?raw=true">|Cube|Cube|1||Hearing|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e11.GIF?raw=true"> |Mad Potion|Potion|1||Contact|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e12.GIF?raw=true"> |Nukoko ★ Showtime|Imp|4||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e13.GIF?raw=true">|Joker|Joker|7||Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e14.GIF?raw=true"> |Heartbeat|Succubus|4||Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e15.GIF?raw=true">|Kunochi|Kunochi|4||Hearing|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e16.GIF?raw=true">|Meidou|Gun Maid|6||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e17.GIF?raw=true">|Spamaidu|Sword Maid|7||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e18.GIF?raw=true">| Yang Yang|Fairy|6||Hearing|
-|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e20.GIF?raw=true">|Karakuri Cannon|Fire Mech|10||Vision (Narrow)|
-|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e21.GIF?raw=true">|Karakuri Epson|Beam Mech|7||Vision (Narrow)|
-|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e22.GIF?raw=true">|Karakuri Xerox|Punching Mech|10||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e23.GIF?raw=true">|Charlenite|Swordman|7||Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e24.GIF?raw=true">|Hikaru Knight|Swordwoman|7||Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e19.GIF?raw=true">|Chiffron|Librarian|3|Teleports<sup>1</sup>.|Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e25.GIF?raw=true">|Nectar|Magic Circle|5|Teleports<sup>1</sup>.|Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e26.GIF?raw=true">|Moonlay|Light Mage|3|Teleports<sup>1</sup>.|Vision (Narrow)|
+| Image | Manual Name | Guide Name| HP | Damage Dice | Attack Pattern | Search Style
+|:--:|--|--|--|--|--|--|
+| <img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e1.GIF?raw=true"> | Gerle Pepox · Gondar Nox |Blue Slime|1|1/1/||Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e2.GIF?raw=true">|Bemmepapox · Gondar Nexus|Red Slime|6|1/1/||Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e3.GIF?raw=true">|Armor Knight|Knight|10|1/1/||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e4.GIF?raw=true">|Sculgon|Skeleton|10|-/2/||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e5.GIF?raw=true">|Floating killer EX|Mine|1|-/2/|These mines will explode into a fire circle when you get too close, have your shield at the ready. Note: These mines can be killed if time is frozen, or if you use shine slash from far enough away, and they CAN drop the exit key. If there are no enemies left, start hunting these down. Fortuner: they will also spin and send out spirals of fire to dodge.|Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e6.GIF?raw=true">|Missile Beamer|Beam Robot|7|-/-/||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e7.GIF?raw=true">|Mario Dot Net|Fire Robot|6|-/2/||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e8.GIF?raw=true">|Witch Witch|Witch|4|1/-/||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e9.GIF?raw=true">|Galapagos| Penguin|4|1/-/||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e10.GIF?raw=true">|Cube|Cube|1|-/2/||Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e11.GIF?raw=true"> |Mad Potion|Potion|1|-/2/||Contact|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e12.GIF?raw=true"> |Nukoko ★ Showtime|Imp|4|-/-/||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e13.GIF?raw=true">|Joker|Joker|7|1/2/||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e14.GIF?raw=true"> |Heartbeat|Succubus|4|2/2/||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e15.GIF?raw=true">|Kunochi|Kunochi|4|-/2/||Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e16.GIF?raw=true">|Meidou|Gun Maid|6|-/-/||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e17.GIF?raw=true">|Spamaidu|Sword Maid|7|-/-/||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e18.GIF?raw=true">| Yang Yang|Fairy|6|-/2/||Hearing|
+|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e20.GIF?raw=true">|Karakuri Cannon|Fire Mech|10|-/-/||Vision (Narrow)|
+|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e21.GIF?raw=true">|Karakuri Epson|Beam Mech|7|-/-/||Vision (Narrow)|
+|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e22.GIF?raw=true">|Karakuri Xerox|Punching Mech|10|-/-/||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e23.GIF?raw=true">|Charlenite|Swordman|7|-/-/||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e24.GIF?raw=true">|Hikaru Knight|Swordwoman|7|-/-/||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e19.GIF?raw=true">|Chiffron|Librarian|3|-/-/|Teleports<sup>1</sup>.|Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e25.GIF?raw=true">|Nectar|Magic Circle|5|-/2/|Teleports<sup>1</sup>.|Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e26.GIF?raw=true">|Moonlay|Light Mage|3|-/-/|Teleports<sup>1</sup>.|Vision (Narrow)|
 
 <sup>1</sup> Enemy will teleport after every hit from your weapon or shield, sometimes they can teleport directly on top of you or behind you and get a hit off before you can do anything. I recommend using special attacks on these enemies to kill them quickly because of this, especially the last two.
 
 
 # 8) Dungeon Guides
 ##  LINDWÜRM
-3 Floors 
-Boss: Fafnir the White
+|||
+|--:|--|
+|Floors|3|
+|Boss|Fafnir the White|
+|Yellow Orb Max||
+|Blue Orb Max|
 
 The introduction dungeon.
 
@@ -225,8 +246,12 @@ Shield the long stream to build gauge, shine slash during the other attack.
 
 
 ## SHOOTINGSTAR
-4 Floors
-Boss: Samsara Fire God
+|||
+|--:|--|
+|Floors|4|
+|Boss|Samsara Fire God|
+|Yellow Orb Max||
+|Blue Orb Max||
 
 This dungeon adds fog of war, you no longer have access to the full map unless you find and use a map item. Locked doors and keys will also be added to the generation. Both of these will be true for every future dungeon as well.
 
@@ -253,8 +278,12 @@ Phase 3: They will transform into a snake, rapidly slithering around the room wh
 Block the projectiles and shine slash.
 
 ## JABBERWOCK
-5 Floors
-Boss: Leocadia's Toys
+|||
+|--:|--|
+|Floors|5|
+|Boss|Leocadia's Toys|
+|Yellow Orb Max||
+|Blue Orb Max||
 
 ### Potential enemies
 Floor 1: Mine, Cube, Beam Robot, Fire Robot, Gun Maid
@@ -282,8 +311,12 @@ Phase 3: A bit of a combination of the first two phases. They'll slide around br
 Shine slash while they are landing, dodge the black hole and absorb as much fire into your shield as possible.
 
 ## QUETZALCOATL
-6 Floors
-Boss: Forbidden Honehora
+|||
+|--:|--|
+|Floors|6|
+|Boss|Forbidden Honehora|
+|Yellow Orb Max||
+|Blue Orb Max||
 
 This map increases the fog, you'll now only have a small circle to light to see, until you carry the floor key. This is true for later dungeons as well.
 
@@ -308,8 +341,12 @@ Phase 2:
 Phase 3:
 
 ## JÖRMUNGANDR
-12 Floors
-Boss: Ellis
+|||
+|--:|--|
+|Floors|12|
+|Boss|Ellis|
+|Yellow Orb Max||
+|Blue Orb Max||
 
 This dungeon is quite a lot longer than the previous. This is where I would start recommending use of at least one green orb while exploring.
 
@@ -346,7 +383,13 @@ Phase 2:
 Phase 3:
 
 ## UROBOROS
-$$\infty \text{ floors}$$ 
+|||
+|--:|--|
+|Floors|$$\infty$$|
+|Boss|None|
+|Yellow Orb Max|???|
+|Blue Orb Max|???|
+
 Unlocked at the end of the game, go for a high score!
 
 # 9) Achievements
