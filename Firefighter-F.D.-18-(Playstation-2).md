@@ -244,7 +244,7 @@ Very Hard mode can be unlocked by completing the story on Hard mode.
 _Clear the game on any difficulty with Miss Crimson._
 </pre></big>
 
-Miss Crimson can be unlocked by getting a "Record Time! Gold!" medal for all missions on a single difficulty.
+Miss Crimson and her variants can be unlocked by getting a "Record Time! Gold!" medal for all missions on a single difficulty.
 
 
 The following achievements can be earned either at the end of a stage or the end of a campaign, and are pretty self-explanatory.
