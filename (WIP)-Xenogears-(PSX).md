@@ -279,9 +279,9 @@ _Protect the Shevat generators without upgrading your gear._
 
 First, we should clarify what is meant by a "No-Gear-Upgrade" challenge.
 
-Basically, unlike your actual characters, **your gears do not level up**, so the only way to make them actually stronger is by tuning them up (or *upgrading* them) in gear shops throughout the game.
+Basically, unlike your actual characters, **your gears do not level up**, so the only way to make them hit harder, have more HP, have more fuel and take less damage is by tuning them up (or *upgrading* them) in gear shops throughout the game.
 
-When selecting the "Tune Up" option in gear shops, you get the following options:
+When selecting "Tune Up" in gear shops, you get the following options:
 
  - Fuel: replenish your fuel and HP. **This is the only "Tuning Up" you may do during the challenge**.
  - Engine: upgrade your gear's attack power and fuel.
@@ -290,19 +290,133 @@ When selecting the "Tune Up" option in gear shops, you get the following options
 
 [Print_Gear_Screen.jpg]
 
-**IN A NO-GEAR-UPGRADE CHALLENGE, YOU MAY NOT UPGRADE YOUR GEAR'S *ENGINE*, *FRAME* OR *ARMOR***
+**IN A NO-GEAR-UPGRADE CHALLENGE, YOU MAY NOT UPGRADE YOUR GEAR'S *ENGINE*, *FRAME* OR *ARMOR***.
 
-You CAN, however, buy normal equipment and weapons for your gears, under the "Buy" menu in gear shops, and equip them normally in the menu. 
+You CAN, however, buy normal accessories and weapons for your gears, under the "Buy" menu in gear shops, and equip them normally in the menu (image below). It's important to note this because some people may read the description of the achievement "The Tale of a Cruel World" and get the impression that you may not use any accessories on your gears, when in reality this is NOT the case. Equipping accessories to your gears is pretty much the only reason this challenge is even possible.
 
 [IMAGEM] 
 
-It's important to note this because some people may read the description of the achievement "The Tale of a Cruel World" and get the impression that you may not use any equipment on your gears, when in reality this is NOT the case. Equipping equipments to your gears is pretty much the only reason this challenge is even possible.
+General Tips
 
-So... How do you even do this? In short, **ether attacks**.
+Throughout the entirety of the first CD (or at least until the end of the Shevat section, which is when the challenge ends in this achievement set), you'll be stuck with Fei's gear, Weltall, which is the weakest when unupgraded, and will barely do any damage to most enemies, let alone bosses. Although you will eventually recruit characters with stronger gears, there will be times when Fei will have to fight bosses alone.
 
-Through most of the game (or at least until the end of the Shevat section, which is when the challenge ends in this achievement set), you'll be stuck with Fei's gear, which is the weakest when unupgraded, and will barely do any damage to most enemies, let alone bosses. Although you will eventually recruit characters with stronger gears, there will be times when Fei will have to fight bosses alone. The only way to actually hurt enemies as Fei is by taking advantage of the fact that, while most of your character stats (e.g., HP, attack, defense), do not carry over to your gear, your **Ether Attack does, in fact, carry over**.
+So... How do you make Fei's gear not suck?
+
+Well, the short answer is **ETHER ATTACKS**. Your ether damage is one of the few character attributes that carries over to your gear. So, the higher your ether, the higher your gears' ether attacks will hit. This, coupled with ether increasing accessories will allow you to even One-Shot some bosses as Fei.
+
+Of course, using Ether Attacks consumes **EP**, and your characters' EP is the same as your gears' EP. So, the higher your EP, the more ether attacks you can use before needing to use items to recharge your ether.
+
+Another character stat that carries over to your gear that should be noted here is **Evade%**. Your Gears' Evade% stat is a sum of our characters' Evade% with 0,5 × another gear stat called **Response**, which in turn can be increased by equipping certain accessories, like Magnetic Coats (+25 Response each). This means that a high character Evade% (e.g., 25) and a high Gear Response (e.g., 75 by equipping 3 Magnetic Coats) will get you a Gear Evade% of 25 + 0,5 × 75 = 62,5. So enemy attacks will miss Fei more often than not.
+
+So, in short, keep Fei's Ether, EP and Evade% up and you will have an easier time doing this challenge. And how do you increase your character stats? By **leveling up**.
+
+Everytime you level up, there's a chance your character will have a particular stat increased. If you are adept to **save scumming**, you can fight enough battles until you are one fight away from leveling up, save the game and fight an enemy. If you get the particular stat up, great. If not, reload and try again.
+
+All of the character stats that carry over to your gear are listed below. Of these, we will focus on Ether and EP, for reasons stated above, and Evade%.
+
+|   |   |
+|:--|:--|
+|Character Attribute|Gear Attribute|
+|Hit%: a higher Hit% increases your odds of hitting the enemies successfully.|Response: Affects both Hit% and Evade% of the Gear.
+
+  Gear's Hit% = Character's Hit% + Response
+  Gear's Evade% = Character's Evade% + Response / 2
+
+That means that with three MagneticCoats and at least 13 in the character's 
+Evade%, the Gear will have an Evade% of 50%
+
+|70+ hours|
+|Minimum numbers of playthroughs needed|1|
+|Number of missable achievements|Due to the nature of the game, most achievements are missable|
+|Does difficulty affect achievements?|Not applicable|
+|Hardest achievement of the set|Debatable, but [The Doll House is Empty](https://retroachievements.org/achievement/129108) is a good contestant due to the absurdness of the AI in the card minigame
 
 
+
+
+
+Evade%:
+Evade% affects your chance to completely avoid a physical attack.
+(This stat also carries over into Gears)
+
+Ether:
+Affects anything Ether related that either deals damage or heals.
+(This stat also carries over into Gears)
+
+EthDef.:
+Reduces the damage you take from offensive Ethers but does not lessen the
+amount of healing.
+(This stat also carries over into Gears)
+
+Agility:
+Increasing this stat will decrease the time between the character's turns.
+The exact formula being:
+
+  Ticks = 165 - 9 * Agility + [-4..4]
+
+Ticks refers to the number of ticks it takes before the character's bar fills.
+
+As an example, Rico(7 Agility) needs about 1.7 seconds between turns while
+Citan(13 Agility) only needs ~0.8 seconds.
+Agility is also the only parameter that doesn't increase by leveling up.
+
+Weight:
+Has no impact on battles at all.
+
+----------------------
+3.1.2  Gear Parameters
+----------------------
+
+Attack:
+Analogous to characters, this increases the physical damage your Gear does.
+The stat itself is calculated by multiplying the Gear's Attack Multiplier 
+by the Engine's Output.
+  E.g. 
+  Xenogears is equipped with X70-8000, which has 70 Output. XG itself
+  has an Attack Multiplier of 12, so the Attack is 12 * 70 = 840
+If a character uses a weapon, simply add the weapon's Attack value.
+
+Defense:
+Lessens physical damage and solely depends on what Armor your Gear is carrying
+and what Accessories are equipped.
+
+EthDef.:
+Lessens Ether damage and is calculated by Armor's EthDef + Character's EthDef
+
+
+
+Agility:
+Same as the chracters':
+
+  Ticks = 165 - 9 * Agility + [-4..4]
+
+Ticks refers to the number of ticks it takes before the character's bar fills.
+
+EthAmp:
+Basically multiplies the character's Ether by EtherAmp / 4 when casting
+offensive Ethers or using Special Options.
+
+Weight:
+Weight has no direct impact on anything and is not changeable, but a higher
+weight usually means that you can equip heavier accessories without losing
+too much Agility.
+
+The only way to actually hurt enemies as Fei is by taking advantage of the fact that, while most of your character stats (e.g., HP, attack, defense), do not carry over to your gear, your **Ether Attack does, in fact, carry over**.
+
+
+
+
+
+
+
+
+EP- Used to fuel spell which (fail to) make the peoples fall downs. The first stat derived from the character stats.
+Pilot Ether- Base for Ether attacks. Not actually listed in gear stats in-game, but useful because several characters have accessories that boost their Ether stat, so having it listed here gives me a chance to comment on them without clutting things up with full character stats.  
+Ether Amp- Multiplier applied to ether score. The Ether Amp stat's mult is determined by dividing the actual stat by 4 (for some reason). All gears have a base of 10 Ether Amp, so a minimum mult of 2.5 is applied, although of course you can accessorize to boost this stat.
+Ether Defense- Reduces magical damage taken. Base stat is the pilot's Ether Defense stat plus whatever your armor grants (if anything) plus the effects of accessories. Given we're starting with a base of 300 from Armor, the casts natural Mdef curve of roughly 30 to 55 is fairly marginalized here.
+Pilot Accuracy- Base stat for accuracy. The gist here is that each attack in the game has a base accuracy, before which character accuracy is taken against enemy evade and any difference applied to the final accuracy check on the RNG. Or something like that, it was needlessly convoluted. Also of interest here is that some enemies can't evade; they have some special check against it, usually for reasons of logic (ie too fucking big to evade). Such enemies instead will block (for drastically reduced damage, rather than the usual half) if they would have evaded. Anyway, based entirely on character Hit stat.
+Pilot Evade- The flip side of all that junk up above.  
+Response- Well, not ENTIRELY. REsponse is a bonus applied to character hit. As well, Response/2 is applied to character evade. Base response in all gears is 0, however, so only relevant here if you're into starting accessories (and even then, it's just barely enough to mean you don't whiff half the time)
 
 Gamefaqs user Matt Weinstock wrote a [Guide](https://gamefaqs.gamespot.com/ps/199365-xenogears/faqs/35016) specific to No-Gear-Upgrade challenge. Although I will reference this guide a lot in this document, I do have some deviations, which I will explain throughout.
 
@@ -335,15 +449,28 @@ Dummy step. Remove if unnecessary.
 
 Dummy step. Remove if unnecessary.
 
-# 4) Dummy Section (conclusion/tips and tricks)
+# 4) Walkthrough
 
-Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
+## Part 1: Lahan Area | **Total points: 15**
 
-***
+Start the game off by finding all treasures in Lahan Village (refer to WK01 in Shotgunnova's guide). There are 14 items total, of which one is the dreaded RPS Badge. So grab all other items first, which will get you 400 g. Save your game in the house at SW Lahan Village and get ready to get...
 
-## Step 1: Dummy Step | **Total points: 999**
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138899.png">
 
-Here is where you list the achievements and a guide for each. If multiple achievements are similar to each other and don't need a separate guide, feel free to put multiple achievement blocks below each other with a description after the final one.
+<big><pre>
+[Rock the House (5)](https://retroachievements.org/achievement/129061)
+_Obtain the RPS Badge._
+</pre></big>
+
+The RPS dude can be found in the house at SE Lahan Village. Each attempt costs 50 g, which is why we found all other items first for that 400 g total.
+
+There is a long standing superstition on how 
+
+
+13 of these treasures can be found right from the getgo. The last treasure is the RPS.
+
+This will get you 400 g, which you will need 
+
 
 For achievement blocks, please copy the one you prefer from [this page](https://github.com/RetroAchievements/guides/wiki/Achievement-Code-Blocks), or use this [generator](https://raguides-template-generator.vercel.app/) to convert all achievements of a set.
 
