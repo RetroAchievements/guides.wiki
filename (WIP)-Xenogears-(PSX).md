@@ -1,4 +1,5 @@
 
+
 Replace this sentence by inserting a picture/banner of the game here for visual flair if you want to.
 
 Written by [Spook](https://retroachievements.org/user/spookerson). Achievement set by [FBernkastelKues](https://retroachievements.org/user/FBernkastelKues) and [siouxerskate](https://retroachievements.org/user/siouxerskate).
@@ -291,20 +292,15 @@ When selecting the "Tune Up" option in gear shops, you get the following options
 
 **IN A NO-GEAR-UPGRADE CHALLENGE, YOU MAY NOT UPGRADE YOUR GEAR'S *ENGINE*, *FRAME* OR *ARMOR***
 
-You CAN, however, buy normal equipment and weapons for your gears, under the "Buy" menu in gear shops, and equip them normally in the menu. It's important to note this because some people may read the description of the achievement "The Tale of a Cruel World" and get the impression that you may not use any equipment on your gears, when in reality this is NOT the case.
+You CAN, however, buy normal equipment and weapons for your gears, under the "Buy" menu in gear shops, and equip them normally in the menu. 
 
 [IMAGEM] 
 
-As mentioned before, in this game, you have the opportunity to control giant robots, and the only way to make your robots stronger is by upgrading them in gear shops.
+It's important to note this because some people may read the description of the achievement "The Tale of a Cruel World" and get the impression that you may not use any equipment on your gears, when in reality this is NOT the case. Equipping equipments to your gears is pretty much the only reason this challenge is even possible.
 
-The no Upgrade Challenge:  Play through the entire game without ever upgrading
-your Gears. This means you may not purchase new frames, engines, or armor. 
-This means all gears must essentially keep their initial equipment. You may 
-however purchase and equip any gear accessories or weapons that you choose. 
-Optional:  You may or may not be allowed to refuel you Gears; this does not 
-greatly increase the challenge. You may do whatever you wish with your 
-characters. Even as I wrote this guide, however, I was not sure if this is 
-possible to do, but it proved possible.
+So... How do you even do this? In short, **ether attacks**.
+
+Through most of the game (or at least until the end of the Shevat section, which is when the challenge ends in this achievement set), you'll be stuck with Fei's gear, which is the weakest when unupgraded, and will barely do any damage to most enemies, let alone bosses. Although you will eventually recruit characters with stronger gears, there will be times when Fei will have to fight bosses alone. The only way to actually hurt enemies as Fei is by taking advantage of the fact that, while most of your character stats (e.g., HP, attack, defense), do not carry over to your gear, your **Ether Attack does, in fact, carry over**.
 
 
 
