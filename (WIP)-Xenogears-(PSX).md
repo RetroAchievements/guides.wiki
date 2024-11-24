@@ -451,9 +451,11 @@ Dummy step. Remove if unnecessary.
 
 # 4) Walkthrough
 
+I will give some instrutions here and there but in case of any doubts on what to do refer to Shotgunnova's guide.
+
 ## Part 1: Lahan Area | **Total points: 15**
 
-Start the game off by finding all treasures in Lahan Village (refer to WK01 in Shotgunnova's guide). There are 14 items total, of which one is the dreaded RPS Badge. So grab all other items first, which will get you 400 g. Save your game in the house at SW Lahan Village and get ready to get...
+Start the game off by finding all treasures in Lahan Village (refer to WK01 in Shotgunnova's guide). There are 14 items total, of which one is the dreaded RPS Badge. So grab all other items first, which will get you 400 G. Save your game in the house at SW Lahan Village and get ready to get...
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138899.png">
 
@@ -462,19 +464,114 @@ Start the game off by finding all treasures in Lahan Village (refer to WK01 in S
 _Obtain the RPS Badge._
 </pre></big>
 
-The RPS dude can be found in the house at SE Lahan Village. Each attempt costs 50 g, which is why we found all other items first for that 400 g total.
+The RPS dude can be found in the house at SE Lahan Village. Talk to the man and accept his challenge. Each attempt costs 50 G, which is why we found all other items first for that 400 G total. You need to beat him 5 times in a row in Rock Papers Scissors. Tying does not reset your progress.
 
-There is a long standing superstition on how 
+**IMPORTANT**: even though you regain control of your character between each successful attempt, you **CANNOT** leave his house or go downstairs. That means you need to win all 5 times in a row without leaving the room.
+
+What's the strategy?
+
+There is a [very old guide](http://alexandria.rpgclassics.com/PSX/xenogears/27.txt) (2001), written by Ian Eddington, that details a strategy based on an alleged pattern that your opponent will always change his signs after he has been beaten. To put it simply:
+
+ - 1st round: random; 
+ - 2nd round: won't use what he lost in 1 
+ - 3rd round: won't use what he lost in 1 and 2
+ - 4th round: random again 
+ - 5th round: won't use what he lost in 4.
+ - Any tie: resets the pattern
+
+The guide states that there are several different patterns, and that the player may lose until the opponent starts using this specific pattern, in which case you can follow through with it.
+
+Along the years, different people have attested the effectiveness of this strategy (myself included), which is why this guide is still being recommended even to this day.
+
+**HOWEVER**, other people have looked into the game's code and found that the same algorithm is used every round, regardless of the result (see more about this [here](https://gamefaqs.gamespot.com/boards/199365-xenogears/53200686)), i.e., it's a simple 1/3 chance every round.
+
+So... WHO KNOWS? If you want to use a strategy, feel free to use Ian's. I used it in my playthrough and got the RPS badge in little over 10 minutes. See video below of my entire session getting this achievement:
+
+**IMPORTANT: AFTER YOU BEAT HIM THE FIFTH TIME, TALK TO HIM AGAIN TO GET YOUR REWARD**
+
+***
+The RPS Badge should be your 14th item in Lahan. Go to Alice's house to talk to her, then go to Mountain Path and grab the four items there: 2x Aquasols, 1x Bird Egg and **1x Spider** (very important!). (WK02 in Shotgunnova's guide).
+
+You can do a bit of grinding and deathblow learning here if you want, but I personally refrain to grind until I reach the Stalactite Cave later in the game, so I can maximize stat gain with Bart.
+
+Go to Citan's house and grab three items there: 1x Midori's Ring, 1x Aquasol, 1x 120 G.
+
+**IMPORTANT**: this is the point of no return for this section of the game. Make sure you got all of the items in Lahan Village, Mountain Path and Citan's House.
+
+In his house, talk to Midori, then go talk to Citan, then enter the music box room. After long cutscenes you'll fight your first gear battle, which will get you...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138900.png">
+
+<big><pre>
+[My Village is Number 1 (5)](https://retroachievements.org/achievement/129063)
+_Stop the invaders from destroying Lahan Village._
+</pre></big>
+
+This battle is super easy. Take this opportunity to learn the gear battle mechanics if you wish. If you want to speedrun this battle, turn on booster (→ X), then attack the Mushas with X attacks.
+
+***
+
+After some cutscenes you'll find yourself in the world map. There's nothing to do here other than entering Blackmoon Forest (WK05 in Shotgunnova's guide).
+
+In Blackmoon Forest, there's 1x Aquasol in the very first area. Proceed through the forest until you have to save Elly by fighting two forest elves. In the next area, now with Elly in your party, you'll find the final three items, getting you...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138911.png">
+
+<big><pre>
+[The Gravel Road (5)](https://retroachievements.org/achievement/129062)
+_Obtain all items in the Lahan Village area._
+</pre></big>
+
+___
+
+**IMPORTANT**: Elly will leave your party automatically as soon as you cross the small bridge after the save point and fight the mandatory battle there. Before she leaves, make sure to fight the Hobgobs you see on screen and use Elly's Ether Thermo Cube on them to turn them into Hob-Steaks, which heal for 500 HP and sell for 150 G. Also, before proceeding, save your game **STRIP ELLY OF ALL HER EQUIPMENT**. You are particularly interested in her Pilot Uniform, which will sell for 2500 G, and her EtherStone, which increases your Ether by 2 when equipped.
+
+Having stripped Elly of her equipment, proceed through the bridge, fight the mandatory battle, watch all the cutscenes. Elly will then leave your party. Advance through the area as Fei alone and fight the Rankar. Do whatever you want during the first phase, heal if needed. Once you get your Gear, turn on Boost and hit him with X then a Level 1 Deathblow if you know any.
+
+## Part 2: The Desert | **Total points: 13**
+
+After long cutscenes you'll be in the world map again. There's absolutely nothing to do here other than going to Dazil (WK08). If you want, you can level up Citan and learn his first Deathblow, which should be pretty easy.
+
+Once in Dazil, go to the Ethos HQ, then to the Buggy rental, go out into the desert and follow the directions: right, up-right, up-left. Fight the two Troopers (attack normally), then the Wyrm (boost, then Chi → Guided Shot until he's dead). After some cutscenes, you'll be in Aveh Military Transport Ship.
+
+[**Aveh Military Transport Ship**](#aveh-militry-transport-ship)
+
+Save your game. Then talk to Citan. 5 minutes of cutscenes later, the ship will be sinking, and you'll need to escape. There are two things to do here: grabbing the first 4 items of [One Flower Grows Alone](https://retroachievements.org/achievement/119506), and escaping in less than 30 seconds without falling off the catwalk, for the [Quicksand](https://retroachievements.org/achievement/129064) achievement. If you want to, you can do both in the same run without resetting the game, because, if you take long enough and the ship sinks, you'll get the option to try this stage again, while keeping all items you already got. So, you can just do the following:
+
+ 1. Play through the stage normally (WK09) and grab all 4 items there. You can use the remainder of the time left to practice the catwalk run.
+ 2. In the next try, go for the Quicksand achievement. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139152.png">
+
+<big><pre>
+[Quicksand (5)](https://retroachievements.org/achievement/129064)
+_Escape from the Sand Cruiser in less than 30 seconds without falling off the catwalk._
+</pre></big>
+
+For the Quicksand achievement, it should be noted that the 30 second timer stops during the mandatory battle on the way and during the cutscenes. Also, there is a way to skip that mandatory battle by jumping over the trigger. It's a speedrun technique. Here's a speedrun that did it: https://youtu.be/rV8dE5s5-WM?t=4675. To be honest, I didn't even bother learning how to do this, but if you want to, go for it.
+
+As for the route, as soon as you exit your cell, go right until the end of the corridor and climb the ladder. Then it's a straight line until the exit. Skip or fight the mandatory battle and climb up the ladder. As for how to not fall off the catwalk, speedrunners do this by simply walking on a straight line and jumping over the metal "fences", as can be seen here: https://youtu.be/sJh6pne1IOE?t=4764.
+
+Another approach is following the catwalk normally, crossing the beams through the small bridges as needed. The secret to crossing the bridges without falling is **jumping** instead of running, as Fei is easier to control when he is jumping (use Fei's shadow as a guide to where you'll land when he's jumping).
+
+**TIP**: if you fall down, take that opportunity to practice the catwalk run back and forth. You can do several runs until the ship sinks and you have to start again.
+
+***
+After getting all 4 items and successfully escaping the ship, you'll fight Brigandier. Simply booster and hit him with your Deathblows. After some cutscenes, you'll be in Stalactite Cave.
+
+***
+
+[**Stalactite Cave**](#stalactite-cave)
+
+Welcome to this place that'll be your house for the next 6 or so hours.
 
 
-13 of these treasures can be found right from the getgo. The last treasure is the RPS.
-
-This will get you 400 g, which you will need 
 
 
-For achievement blocks, please copy the one you prefer from [this page](https://github.com/RetroAchievements/guides/wiki/Achievement-Code-Blocks), or use this [generator](https://raguides-template-generator.vercel.app/) to convert all achievements of a set.
 
-## Step 2: Dummy Step 2 | **Total points: 999**
+
+## Part 1: Lahan Area | **Total points: 15**
+
 
 Empty Dummy Step, remove if unnecessary.
 
@@ -626,28 +723,9 @@ _Obtain the RPS Badge._
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138911.png">
-
-<big><pre>
-[The Gravel Road (5)](https://retroachievements.org/achievement/129062)
-_Obtain all items in the Lahan Village area._
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138900.png">
-
-<big><pre>
-[My Village is Number 1 (5)](https://retroachievements.org/achievement/129063)
-_Stop the invaders from destroying Lahan Village._
-</pre></big>
-
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139152.png">
-
-<big><pre>
-[Quicksand (5)](https://retroachievements.org/achievement/129064)
-_Escape from the Sand Cruiser in less than 30 seconds without falling off the catwalk._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141993.png">
