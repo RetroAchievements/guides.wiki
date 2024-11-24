@@ -552,7 +552,7 @@ Your reward for all of this is a picture! ...Okay, no. Collecting all of the los
 |<p align=center>5</p>|<p align=center>10</p>|<p align=center>10</p>|<p align=center>25</p>|
 
 * Mission 1: The other survivors are in the first room on the right, the third room on the right, and the first room on the left.
-* Mission 2: The other survivors are in the first room in the middle, the third room on the right, the fourth room on the right, and the fourth room on the left.
+* Mission 2: The other survivors are in the first room in the middle, the fourth room on the right, the fifth room on the right, and the fifth room on the left.
 * Mission 3: If you're hurting for health, there's a First Aid Kit SP hiding in the fires beyond the second survivor.
 
 ### Stage 3-3 | Gold time - 16:00 | Very Hard - 16:53
