@@ -238,17 +238,20 @@ The introduction dungeon.
 
 ### Boss Patterns:
 
-Phase 1: Three large boulders will drop from the sky above where your character currently is one at a time, and when they land they will explode into a circle of fire projectiles. Then the boss will hop down and shoot several fire projectiles at you before jumping away. Repeats.
+**Phase 1:** 
+> Three large boulders will drop from the sky above where your character currently is one at a time, and when they land they will explode into a circle of fire projectiles. Then the boss will hop down and shoot several fire projectiles at you before jumping away. Repeats.
 
-Run around the room to dodge the boulders and pull out your shield to block any projectiles in your way. Shine slash the boss when they land. Block more projectiles to build gauge.
+> Run around the room to dodge the boulders and pull out your shield to block any projectiles in your way. Shine slash the boss when they land. Block more projectiles to build gauge.
 
-Phase 2: They will land in the rooms and slowly move around shooting volleys of two fire projectiles at you.
+**Phase 2:** 
+> They will land in the rooms and slowly move around shooting volleys of two fire projectiles at you.
 
-Dodge and shine slash.
+> Dodge and shine slash.
 
-Phase 3: They'll stay more stationary and alternate between sending a long stream of fire at you, and a more demure fire attack. Repeats.
+**Phase 3:** 
+> They'll stay more stationary and alternate between sending a long stream of fire at you, and a more demure fire attack. Repeats.
 
-Shield the long stream to build gauge, shine slash during the other attack.
+> Shield the long stream to build gauge, shine slash during the other attack.
 
 
 ## SHOOTINGSTAR
@@ -265,23 +268,26 @@ This dungeon adds fog of war, you no longer have access to the full map unless y
 |Floor|Enemies|
 |--|--|
 |1|Blue Slime, Red Slime, Skeleton, Succubus, Cube|
-|2|Armor Knight, Fire Robot, Joker, **Kunoichi**|
+|2|Armor Knight, Fire Robot, Joker, _**Kunoichi**_|
 |3|Mine, Red Slime, Armor Knight, Potion, Fairy|
-|4|Mine, Cube, Joker, Succubus, **Magic Circle**|
+|4|Mine, Cube, Joker, Succubus, _**Magic Circle**_|
 
 
 ### Boss Patterns:
-Phase 1: They will float above you for a while and then slam down while firing fire projectiles as normal and like the joker.
+**Phase 1:** 
+> They will float above you for a while and then slam down while firing fire projectiles as normal and like the joker.
 
-Block the fire until they slam down, then shine slash.
+> Block the fire until they slam down, then shine slash.
 
-Phase 2: They will slide around the ground in short bursts while firing fire projectiles.
+**Phase 2:** 
+> They will slide around the ground in short bursts while firing fire projectiles.
 
-Block the fire, shine slash and normal attack.
+> Block the fire, shine slash and normal attack.
 
-Phase 3: They will transform into a snake, rapidly slithering around the room while firing more projectiles. 
+**Phase 3:** 
+> They will transform into a snake, rapidly slithering around the room while firing more projectiles. 
 
-Block the projectiles and shine slash.
+> Block the projectiles and shine slash.
 
 ## JABBERWOCK
 |||
@@ -296,23 +302,26 @@ Block the projectiles and shine slash.
 |--|--|
 |1|Mine, Cube, Beam Robot, Fire Robot, Gun Maid|
 |2|Gun Maid, Sword Maid|
-|3|Mine, Beam Robot, Beam Mech, **Flame Mech**|
-|4|Gun Maid, Swordwoman, Imp|
-|5|Mine, Gun Maid, Beam Mech, **Flame Mech**, Punching Mech|
+|3|Mine, Beam Robot, _**Fire Mech**_, Beam Mech|
+|4|Imp, Gun Maid, Swordwoman|
+|5|Mine, Gun Maid, Beam Mech, **Fire Mech**, Punching Mech|
 
 ### Boss Patterns:
 
-Phase 1: Will jump up and down trying to land on the player. On landing a circle of fire will burst out.
+**Phase 1:** 
+> Will jump up and down trying to land on the player. On landing a circle of fire will burst out.
 
-Shine slash as they land and block the fire to build gauge.
+> Shine slash as they land and block the fire to build gauge.
 
-Phase 2: Will slide around in short but intense bursts, with each slide he emits a heavy wave of fire toward the character and another circle of fire outward.
+**Phase 2:** 
+> Will slide around in short but intense bursts, with each slide he emits a heavy wave of fire toward the character and another circle of fire outward.
 
-Wait until they finish sliding, then run up and shine slash. Block the big wave of fire for massive gauge building. Try to save gauge for phase 3.
+> Wait until they finish sliding, then run up and shine slash. Block the big wave of fire for massive gauge building. Try to save gauge for phase 3.
 
-Phase 3: A bit of a combination of the first two phases. They'll slide around briefly before hopping. On landing they will fire a black hole projectile towards you. It's a large slow moving orb that will suck in fire around it, but won't suck in the character. They will also fire several circles of fire.
+**Phase 3:** 
+> A bit of a combination of the first two phases. They'll slide around briefly before hopping. On landing they will fire a black hole projectile towards you. It's a large slow moving orb that will suck in fire around it, but won't suck in the character. They will also fire several circles of fire.
 
-Shine slash while they are landing, dodge the black hole and absorb as much fire into your shield as possible.
+> Shine slash while they are landing, dodge the black hole and absorb as much fire into your shield as possible.
 
 ## QUETZALCOATL
 |||
@@ -336,11 +345,11 @@ This map increases the fog, you'll now only have a small circle to light to see,
 
 
 ### Boss Patterns:
-Phase 1:
+**Phase 1:**
 
-Phase 2:
+**Phase 2:**
 
-Phase 3:
+**Phase 3:**
 
 ## JÖRMUNGANDR
 |||
@@ -355,25 +364,25 @@ This dungeon is quite a lot longer than the previous. This is where I would star
 ### Potential enemies
 |Floor|Enemies|
 |--|--|
-|1|Mine, Skeleton, Blue Slime, Red Slime, Armor Knight|
-|2|Witch, Penguin, Fire Robot, Beam Robot, Cube|
-|3||
-|4||
-|5||
-|6||
-|7||
-|8||
-|9||
-|10||
-|11||
-|12||
+|1|Blue Slime, Red Slime, Armor Knight, Skeleton, Mine|
+|2|Beam Robot, Fire Robot, Witch, Penguin, Cube|
+|3|Imp, Joker, Succubus, Kunoichi, Librarian|
+|4|Potion, Gun Maid, Fairy, _**Fire Mech**_, Beam Mech|
+|5|Mine, Gun Maid, Fairy, Librarian, _**Light Mage**_|
+|6|Mine, _**Fire Mech**_, Beam Mech, Punching Mech|
+|7|Armor Knight, Swordswoman, Swordsman, Librarian|
+|8|Red Slime, Skeleton, Potion, Fairy, _**Magic Circle**_|
+|9|Red Slime, Imp, _**Fire Mech**_, Beam Mech, Punching Mech|
+|10|Skeleton, Joker, Fire Robot, Beam Robot, Librarian|
+|11|Armor Knight, Skeleton, Swordswoman, Swordsman, _**Light Mage**_|
+|12|Armor Knight, Swordswoman, _**Magic Circle**_, _**Light Mage**_|
 
 ### Boss Patterns:
-Phase 1:
+**Phase 1:**
 
-Phase 2:
+**Phase 2:**
 
-Phase 3:
+**Phase 3:**
 
 ## UROBOROS
 |||
@@ -542,7 +551,7 @@ Useful orbs: White for more health which will make potions roll more dice, Blue 
 _Kill 5 Mines in any dungeon before they explode_
 </pre></big>
 
-Mines start appearing in the second dungeon. While you can kill them, they tend to explode before you can get close enough to slash them. The easiest way to earn this one is to find several clock items, find a room with several mines, then freeze time and kill them all. Leave the room until they respawn (if you've found the exit key) or find a new room with several and repeat.
+Mines start appearing in the second dungeon. While you can kill them, they tend to explode before you can get close enough to slash them. Either shine slash them from far enough away, or find several clock items and freeze time to kill them. Leave the room until they respawn (if you've found the exit key) or find a new room with several and repeat.
 
 Useful orbs: Blue for higher item drop rates for clocks
 
