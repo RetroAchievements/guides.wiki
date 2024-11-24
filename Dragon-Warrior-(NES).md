@@ -23,7 +23,7 @@ Dragon Warrior's set was developer by SirVG, who made sure that all parts of the
 
 There are all the achievements necessary to defeat the final boss of the game and claim the game as beaten. This guide is setup in a way that you should at no point need another guide, with the map being shown in part 4 of the guide, and directions given with each achievement.
 
-**It is very important that you are aware of the in-game "copy save" function, as you will need to use this unless you plan to play through the full game twice. You also need to NOT rescue the Princess before you have made a copy of your save, as not rescuing the Princess is one of the missable achievements, as well as bringing her with you to the final dungeon.**
+**The only thing you need to keep in mind is to not rescue the princess when you get the chance to, as you need to beat the final boss once without having rescued her. Once you are ready to approach the final boss for the first time, save the game (optionally make a copy with the in-game feature if you want to be extra safe) and defeat him. After the credits roll and you reboot the game, you can then rescue the princess and go through the process again for the other missable achievements.**
 
 * [Thou Art a Jerk to Women](https://retroachievements.org/achievement/13419) - Beat the game without having rescued the Princess.
 * [Thine Princess By Thine Side](https://retroachievements.org/achievement/13418) - Go through the final dungeon with the Princess.
@@ -255,15 +255,7 @@ _Reach Level 15_
 _Reach Level 19_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/13185.png">
-
-<big><pre>
-[Thou Hast Acquired Master Grinder (10)](https://retroachievements.org/achievement/13387)
-_Reach Level 30_
-</pre></big>
-
-Over the course of the game, you will very likely end up at Level 19 at the very least before you attempt to beat the final boss, unless you are a speedrunner or someone who enjoys suffering through the final dungeon underpowered. Level 30 on the other hand is a serious grind, so it is highly recommended to get familiar with with emulator functions like fast forward and the turbo buttons. Turbo A will keep you going during battles, and Turbo B will ensure the menu won't be opened while fastforwarding on the overworld.
+Over the course of the game, you will very likely end up at Level 19 at the very least before you attempt to beat the final boss, unless you are a speedrunner or someone who enjoys suffering through the final dungeon underpowered. Anything beyond on the other hand is a serious grind, so it is highly recommended to get familiar with emulator functions like fast forward and the turbo buttons. Turbo A will keep you going during battles, and Turbo B will ensure the menu won't be opened while fastforwarding on the overworld.
 
 Here are the general recommendations for each milestone:
 
@@ -272,6 +264,9 @@ Here are the general recommendations for each milestone:
 - Level 12: For this one, you want to farm south of Rimuldar, which is to the south of Kol through a cave under water. To the south of Rimuldar are not only good enemies like the Wyvern, but also the Goldman who drops more gold than any other enemy. Unsurprisingly, it is recommended to farm this enemy for a while because the better you armour, the easier you can grind. Buy the best armour in Rimuldar during this grind and stock up on some additional money; the next upgrades in armour are fairly expensive.
 - Level 15: You can either decide to stay at the Goldmans for a bit longer, or instead do some more mandatory quests, like getting the Silver Harp and Cursed Belt. The Grave of Garin also is a pretty good grinding spot for around your level, so I would personally recommend it. If you are tired of grinding at the same spot, you can go to the south-west of the map, though do beware that enemies are significantly stronger here. If you want, you can try to push through to Cantlin, the fortress city, and see if you have enough money to upgrade you armour; 9,800 gold is needed for the sword, and 14,800 for the shield.
 - Level 19: If you haven't done any previous mandatory quests yet, do them now. If not, grind outside Cantlin or inside Hauksness if you are strong enough. Hauksness is also where you can get Erdrick's Armour, so getting this as soon as possible is recommended.
+
+(You no longer need to be level 30 for the achievement, as this has been demoted as Unwelcome Concept. However, I have left it here in case you do want to grind some more before facing the final boss.)
+
 - Level 30: The big grind. First of all, it is highly recommended to have done everything you can at this point, including getting all of Erdrick's gear (the sword is in Charlock Castle) and possibly also the Death Necklace as you will be going down the dungeon several times for it anyway. Once you got everything, your best grinding spot until the very end of the game will be Hauksness. Just run inside with the before-mentioned emulator functions, keep defeating enemies, and heal when necessary.
 	- Alternative 1: Once you are Level 24, you can one-shot Metal Slimes to the south-west of Hauksness. I generally don't recommend this as they are rare encounters and don't offer that much more exp, but if you are tired of the same environment you can at least mix it up.
 	- Alternative 2: The lower floors of Charlock Castle will provide you with more exp/h, but also features significantly stronger enemies so you are likely to need healing more often. If that is worth the trade-off for you, it's a good option.
@@ -295,7 +290,7 @@ The Fighter's Ring is located on the lowest floor in the Mountain Cave south of 
 _Find the Death Necklace_
 </pre></big>
 
-The Death Necklace is also located on the lowest floor in the Mountain Cave south of Garinham, but there is a catch: this one appears randomly in a chest. You will have to go down to the chest and then out of the dungeon again multiple times to get this item. Recommended is to wait with getting this item until you are a very high level, as well as having enough magic to teleport yourself out of the dungeon whenever you reach the bottom. Doing this during the grind to level 30 is ideal, as this item will not benefit you in any way.
+The Death Necklace is also located on the lowest floor in the Mountain Cave south of Garinham, but there is a catch: this one appears randomly in a chest. You will have to go down to the chest and then out of the dungeon again multiple times to get this item. Recommended is to wait with getting this item until you are a very high level, as well as having enough magic to teleport yourself out of the dungeon whenever you reach the bottom. This item will not benefit you in any way, so you can just do it whenever you want, ideally during a grind to save time.
 
 To get as quick as possible to this chest, you need to:
 
