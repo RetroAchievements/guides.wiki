@@ -300,7 +300,6 @@ Trial Maps will let you use characters that you've used up until the final chapt
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 33 | 12 | 4 | 13 | 14 | 11 | 11 | 7 | 8 | 31 | 9 |
 | **Growth Rates** | 80% | 45% | 25% | 60% | 50% | 45% | 40% | 45% |  |  |  |
-| **Promotion Gains** | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 |
 
 | **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) A |
 |:-----:|:-----|:-----|
@@ -347,7 +346,6 @@ Trial Maps will let you use characters that you've used up until the final chapt
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 32 | 9 | 6 | 15 | 13 | 9 | 9 | 6 | 9 | 10 | 7 |
 | **Growth Rates** | 75% | 65% | 20% | 70% | 65% | 35% | 50% | 40% |  |  |  |
-| **Promotion Gains** | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 | +0 |
 
 | **Weapon Level** | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) A |
 |:-----|:-----|
@@ -769,17 +767,88 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 ### ![Small_portrait_stefan_fe09](https://github.com/user-attachments/assets/d13082fa-ef18-4a4f-a23c-caf5e1fc14d5) ![Affinity Heaven](https://github.com/user-attachments/assets/12b7e3d1-ee30-46f9-87e1-99c500d9c32d) Stefan
 
+| **Swordmaster Lv 8** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 38 | 19 | 8 | 27 | 25 | 5 | 12 | 9 | 13 | 13 | 7 |
+| **Growth Rates** | 70% | 50% | 20% | 40% | 55% | 25% | 35% | 30% |  |  |  |
+
+| **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/4e116b5c-c8cb-4b35-8331-261baa9d118e) S |
+|:-----|:-----:|
+
+| Skills | ![Astra](https://github.com/user-attachments/assets/906c8438-2cd2-4b64-a22b-89ac87fc2b83) Astra |
+|:-----|:-----:|
+
+| Support | ![Affinity Darkness](https://github.com/user-attachments/assets/b4c6bdf7-5cfc-4ac2-b25e-6b4447f23008) Soren | ![Affinity Water](https://github.com/user-attachments/assets/64353133-2088-48ef-b81f-78f536916d3a) Mordecai |
+|:-----:|:-----:|:-----:|
+| **C** | 4 | 2 |
+| **B** | 9 | 4 |
+| **A** | 12 | 11 |
+
 #
 
 ### ![Small_portrait_muarim_fe09](https://github.com/user-attachments/assets/df20f4b2-4cf4-4146-a95b-bec4e16aa82f) ![Affinity Thunder](https://github.com/user-attachments/assets/e4256358-4fea-4d2e-b8fc-4558f1295547) Muarim
+
+| **Tiger Lv 9** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 45 | 16 | 4 | 13 | 15 | 11 | 12 | 5 | 14 | 29 | 7 |
+| **Growth Rates** | 145% | 70% | 5% | 70% | 55% | 35% | 60% | 45% |  |  |  |
+| **Transformation Gains** | +0 | +7 | +0 | +5 | +3 | +0 | +3 | +3 | +15 | +0 | +2 |
+
+| **Starting Gauge** | 5/20 |
+|:-----|:-----:|
+
+| **Skills** | None |
+|:-----|:-----:|
+
+| Support | ![Affinity Heaven](https://github.com/user-attachments/assets/318a29fa-e400-41b9-8939-a977df338f13) Lethe | ![Affinity Earth](https://github.com/user-attachments/assets/b4d0b390-f40c-4475-9227-eb2634030307) Zihark | ![Affinity Wind](https://github.com/user-attachments/assets/9c727aca-5cc7-4f97-9c4c-c0550262420e) Largo |
+|:-----:|:-----:|:-----:|:-----:|
+| **C** | 3 | 3 | 1 |
+| **B** | 6 | 6 | 2 |
+| **A** | 9 | 9 | 3 |
 
 #
 
 ### ![Small_portrait_tormod_fe09](https://github.com/user-attachments/assets/b3901f83-b45d-487d-af77-38ab3aa3e3a6) ![Affinity Fire](https://github.com/user-attachments/assets/5099a628-b46d-4bea-b144-403b12d79d41) Tormod
 
+| **Mage Lv 7** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 20 | 2 | 10 | 9 | 9 | 8 | 4 | 9 | 6 | 6 | 5 |
+| **Growth Rates** | 50% | 20% | 45% | 40% | 45% | 35% | 25% | 45% |  |  |  |
+| **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | +0 | +2 | +2 | +1 | +0 | +1 |
+
+| **Weapon Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) C | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) E | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D |  |
+|:-----|:-----|:-----|:-----|:-----|
+| **Promotion Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) D | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E* |
+
+| Skills | ![Celerity](https://github.com/user-attachments/assets/6db6db06-acea-48e1-9a80-21d3081cfd26) Celerity | ![Knife](https://github.com/user-attachments/assets/25df676f-4116-428f-ad89-3a021536062f) Knife* |
+|:-----|:-----:|:-----:|
+
+| Support | ![Affinity Wind](https://github.com/user-attachments/assets/56a49a6b-5303-473a-b0da-ad473331a90d) Sothe | ![Affinity Fire](https://github.com/user-attachments/assets/54a91ad5-e187-4edb-affb-fc2b161ef578) Devdan | ![Affinity Fire](https://github.com/user-attachments/assets/5dbdd83f-0661-4d63-90a9-a71f7b950fc5) Reyson | ![Affinity Darkness](https://github.com/user-attachments/assets/9a358563-c5f4-420a-8f1b-13ac7e3120de) Calill |
+|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **C** | 3 | 1 | 1 | 2 |
+| **B** | 6 | 4 | 3 | 4 |
+| **A** | 9 | 7 | 5 | 6 |
+
 #
 
 ### ![Small_portrait_devdan_fe09](https://github.com/user-attachments/assets/5e31510f-c93a-4179-aa48-0f591a912858) ![Affinity Fire](https://github.com/user-attachments/assets/6d589bfb-f37b-4cab-9583-995b6d33b2d7) Devdan
+
+| **Halberdier Lv 4** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Base Stats** | 36 | 14 | 7 | 15 | 13 | 16 | 11 | 10 | 7 | 12 | 16 |
+| **Growth Rates** | 75% | 60% | 30% | 40% | 35% | 40% | 45% | 25% |  |  |  |
+
+| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/02243c24-3be1-476d-af2a-fcd0c39b9fc6) B |
+|:-----|:-----:|
+
+| Skills | ![Serenity](https://github.com/user-attachments/assets/cb440ec9-b378-42d9-b773-2d2829fb45b8) Serenity |
+|:-----|:-----:|
+
+| Support | ![Wind (Weapon)](https://github.com/user-attachments/assets/347d5a74-8979-45ba-a553-ff87ec99207d) Nephnee | ![Affinity Fire](https://github.com/user-attachments/assets/e1a184ef-a39c-4355-bfd6-50a142bddf17) Tormod | ![Wind (Weapon)](https://github.com/user-attachments/assets/347d5a74-8979-45ba-a553-ff87ec99207d) Largo |
+|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **C** | 2 | 1 | 1 |
+| **B** | 5 | 4 | 2 |
+| **A** | 8 | 7 | 3 |
 
 #
 
