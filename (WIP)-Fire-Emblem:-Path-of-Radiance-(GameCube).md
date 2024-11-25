@@ -845,7 +845,7 @@ Trial Maps will let you use characters that you've used up until the final chapt
 |:-----|:-----:|
 
 | Support | ![Wind (Weapon)](https://github.com/user-attachments/assets/347d5a74-8979-45ba-a553-ff87ec99207d) Nephnee | ![Affinity Fire](https://github.com/user-attachments/assets/e1a184ef-a39c-4355-bfd6-50a142bddf17) Tormod | ![Wind (Weapon)](https://github.com/user-attachments/assets/347d5a74-8979-45ba-a553-ff87ec99207d) Largo |
-|:-----:|:-----:|:-----:|:-----:|:-----:|
+|:-----:|:-----:|:-----:|:-----:|
 | **C** | 2 | 1 | 1 |
 | **B** | 5 | 4 | 2 |
 | **A** | 8 | 7 | 3 |
@@ -1184,6 +1184,7 @@ Another important note about skills is that not only skills will be activated un
 | Skill | Description | CAP | Class |
 |:-----|:-----|:-----:|:-----|
 | ![Aether](https://github.com/user-attachments/assets/e923e724-3df1-424f-8203-7c80cb6029dd) Aether | (SKL)% Chance to activate Sol followed by Luna | 20 | Lord |
+| ![Astra](https://github.com/user-attachments/assets/29ba7d64-976c-47f7-8464-90f748e76908) | (SKL/2)% Chance to perform 5 hits for 50% damage | 20 | Swordmaster |
 | ![Blessing](https://github.com/user-attachments/assets/4fd479cc-1f06-4182-808a-fdf472f869d2) Blessing | Units adjacent restore HP (based on MAG) at beginning of turn | 20 | Heron |
 | ![Boon](https://github.com/user-attachments/assets/adf09787-d4bc-4ece-88ad-4fe7122e1692) Boon | Units adjacent recover from status effects | 20 | Dragon |
 | ![Cancel](https://github.com/user-attachments/assets/ebcac388-fb5b-47b8-bfad-d42783c553a9) Cancel | (SKL)% Chance to negate damage | 20 | Hawk |
@@ -1194,7 +1195,7 @@ Another important note about skills is that not only skills will be activated un
 | ![Roar](https://github.com/user-attachments/assets/7b425f11-d4b9-4856-9abb-62bba20aae2a) Roar | When used, depletes enemy unit's movement (certain enemies not affected | 20 | Cat, Tiger |
 | ![Sol](https://github.com/user-attachments/assets/414a07e9-086a-4a45-b043-eda190b17ec5) Sol | (SKL)% Chance to restore HP for the amount of damage inflicted | 20 | Paladin, Valkyrie |
 | ![Stun](https://github.com/user-attachments/assets/7024af75-e113-475d-ad3f-144fe7f4439e) Stun | (SKL/2)% Chance to make enemy unit unable to move | 20 | Wyvern Lord, Falcon Knight, Princess Crimea |
-| ![Vortex](https://github.com/user-attachments/assets/173140ac-916c-4501-82e7-a86d5ed658e0) | Unit can a 1-2 range wind magic attack | 20 | Raven |
+| ![Vortex](https://github.com/user-attachments/assets/173140ac-916c-4501-82e7-a86d5ed658e0) Vortex | Unit can a 1-2 range wind magic attack | 20 | Raven |
 
 ## Forge
 
@@ -3351,6 +3352,34 @@ _Clear 'The Atonement'_
 #
 
 ### Guide
+
+You need to get to the left side of the map as fast as possible, before the Thief appears and gets to the door to the tresure's room. Your mounted Knights will do the job, naturally, but you'll also need someone who can recruit Devdan who is near there. Many units can recruit him, so just remember to deploy them and to bring them with you with your mounted units.
+
+Recruiting him will also earn you the achievement [Polite and Well Mannered!](https://retroachievements.org/achievement/394909)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460381.png">
+
+<big><pre>
+[Polite and Well Mannered! (5)](https://retroachievements.org/achievement/394909)
+_Recruit Devdan_
+</pre></big>
+
+Before opening the doors with Volke, make sure to have some units near him who can still move, this way you can immediately deal with the enemies inside (and possibly don't risk Volke dying).
+
+The middle of the map can be tricky if you don't mind the enemy's attack range. Use your most defensive units to attract the Knight's attention on them, then when defeated send a cavelier to defeat the mage, making sure to not be too close to the enemy units near the boss.
+
+One important thing here: make sure to get the Full Guard item! This item will protect your flying units from any weapon that is effective against them. This can help them be more aggressive in maps where there are too many Archers, and even open up more strategies to consider.
+
+Kimaarsi's Spear can be dangerous for your Mages, so instead make someone with high defence attack.
+
+After killing the boss, have Ike seize the objective, once you've also opened all the chests in the map (especially the one with Full Guard). You'll finish the chapter, and also earn [Suspicious Bishop](https://retroachievements.org/achievement/394908)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460510.png">
+
+<big><pre>
+[Suspicious Bishop (5)](https://retroachievements.org/achievement/394908)
+_Clear 'The Atonement'_
+</pre></big>
 
 ## Chapter 17: Day Breaks
 
