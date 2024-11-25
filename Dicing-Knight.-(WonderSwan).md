@@ -10,24 +10,24 @@
 |Minimum numbers of playthroughs needed|11 (Expect more than this)|
 |Missable achievement| [Fafnir's Revenge (10)](https://retroachievements.org/achievement/124874) (See section 9.1)|
 |Does difficulty affect achievements?|Not applicable|
-|Hardest RNG based achievement|[Endgame Hustler (25)](https://retroachievements.org/achievement/124880)|
+|Hardest RNG based achievement|[Endgame Hustler (25)](https://retroachievements.org/achievement/124880) (Read notes on this one before starting)|
 |Hardest skill based achievement|[A Race to the Finish (10)](https://retroachievements.org/achievement/124879)|
 
 # 2) Introduction
 
-A difficult to learn but incredibly fun and action packed rouge-like dungeon crawler. When I picked this game up for Challenge League 2024 Knight node, it took me a while to figure out what I was doing. In order to make this game more accessible to start, I'm compiling all the information I could find about the game and my own strategies for easy access for people looking to try out the game.
+A difficult to learn due to the lack of hand holding but incredibly fun and action packed rouge-like dungeon crawler. When I picked this game up for Challenge League 2024 Knight node, it took me a while to figure out what I was doing. In order to make this game more accessible to start, I'm compiling all the information I could find about the game and some of my own strategies for easy access for people looking to try out the game.
 
 I recommend reading through sections 3-5 and about the only missable achievement before your first play through, then section 6 after you defeat your first boss. Then treat the rest of the guide as a resource as needed.
 
 ## Table of Contents
-3. [Gameplay Loop](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#3-gameplay-loop)
-4. [Controls and Combat](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#4-controls-and-combat)
-5. [Items](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#5-items)
-6. [Orbs and Levels](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#6-orbs-and-levels)
-7. [Bestiary](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#7-bestiary)
-8. [Dungeon Guides](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#8-dungeon-guides)
-9. [Achievements](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#9-achievements)
-10. [Known Glitches](https://github.com/RetroAchievements/guides/wiki/(WIP)-Dicing-Knight.-(WonderSwan)#10-known-glitches)
+3. [Gameplay Loop](https://github.com/RetroAchievements/guides/wiki/Dicing-Knight.-(WonderSwan)#3-gameplay-loop)
+4. [Controls and Combat](https://github.com/RetroAchievements/guides/wiki/Dicing-Knight.-(WonderSwan)#4-controls-and-combat)
+5. [Items](https://github.com/RetroAchievements/guides/wiki/Dicing-Knight.-(WonderSwan)#5-items)
+6. [Orbs and Levels](https://github.com/RetroAchievements/guides/wiki/Dicing-Knight.-(WonderSwan)#6-orbs-and-levels)
+7. [Bestiary](https://github.com/RetroAchievements/guides/wiki/Dicing-Knight.-(WonderSwan)#7-bestiary)
+8. [Dungeon Guides](https://github.com/RetroAchievements/guides/wiki/Dicing-Knight.-(WonderSwan)#8-dungeon-guides)
+9. [Achievements](https://github.com/RetroAchievements/guides/wiki/Dicing-Knight.-(WonderSwan)#9-achievements)
+10. [Known Glitches](https://github.com/RetroAchievements/guides/wiki/Dicing-Knight.-(WonderSwan)#10-known-glitches)
 
 
 # 3: Gameplay Loop
@@ -59,7 +59,9 @@ Here is what your screen will look like as your explore the dungeon.
  8. The floor counter
  9. The enemies
 
-As you traverse the dungeon, you must kill enemies to find the floor key to unlock the exit. The two limiters you have are your hp bar and food meter. If you run out of hp, you'll die and be sent back to the main menu. If you run out of food, your hp will start rapidly draining. Luckily, enemies also drop food and healing items to sustain you. 
+On each floor, there will be an enemy to kill that will drop the exit key which will unlock the exit door. The number of enemies needed to kill before the key will appear might increase as the dungeons progress in difficulty. Enemies will not respawn (except for immortal enemies and on rare occasions) unless you are holding the exit key. If you are holding the exit key every room will generate new enemies.
+
+The two limiters you have are your hp bar and food meter. If you run out of hp, you'll die and be sent back to the main menu. If you run out of food, your hp will start rapidly draining. Luckily, enemies also drop food and healing items to sustain you. If you die, you can restart in the dungeon on the floor you died on by selecting continue on the dungeon select screen.
 
 If there are no more enemies on screen, you can press start to pause the game and pull up the map. Note that you cannot pause on screens where there are enemies.
 <img align="center" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/mapscreen.png?raw=true"> 
@@ -69,8 +71,6 @@ Here is the pause screen. The small grey square in the upper left corner is the 
 
 Once you enter the boss room, another element of the UI will appear at the lower right of the screen. This is the bosses health bar and a 30 second timer. If you do not kill the boss in that time, they'll skip to the next phase, and if you're unable to kill the boss in the last phase, you'll be booted out to the main menu and are able to continue from the top floor again.
 
-Your experience gained seems to be based on four categories: how many floors did you clear, how many enemies did you kill, how many items did you pick up, and how many dice did you roll.
-
 Once you've killed your first boss (or perhaps got lucky with a rare drop from a normal enemy) and picked up their lottery ticket, use the second option on the main menu to enter to lottery room. Walk up to the attendant there to automatically hand over a ticket, and your character will spin the wheel and an orb will pop out to the left. Make sure to pick it up.
 
 You can then equip the orb using the third option on the main menu making you more powerful. Then enter a new dungeon and repeat until you're powerful enough to defeat all five bosses!
@@ -79,10 +79,14 @@ You can then equip the orb using the third option on the main menu making you mo
 One of the things that makes this game special is the combat system. It's based on rolling dice for random number generation for your damage, damage done to you, and your healing. This means when you take an action, say hit an enemy with your sword or drink a healing potion, the effect doesn't take place right away. Upon the action dice will roll on the ground and then the damage or health will be applied. This means there's a small lag between actually hitting an enemy, and the damage being applied. This makes the best out of the box strategy to hit an enemy enough times that they will most likely die, then run away to safety while the damage calculations are being run. See bestiary section for more specific recommendations per enemy.
 
 Joypad: Movement
+
 Secondary Joypad (or shoulder buttons): Use Items
+
 For the Beetle core on RALibretro, the bumpers will activate your left and right item slots, the right trigger is your top item, and the left trigger is your bottom item.
 
 Start: Pause and access map (when no enemies on screen)
+
+Select: Rotate Screen
 
 
 ## Knight
@@ -112,7 +116,7 @@ B -> A - Rosen Kruez - Acts like shine slash.
 
 These are the special attacks as written in the guidebook, however, I've found that B -> A does nothing, and that A -> B freezes time, and very rarely activates Rosen Kruez.
 
-Fortuner is this game's hard mode. You no longer have a shield to block bullets, so the game turns into more of a bullet hell than a hack and slash. To make things even more difficult, melee enemies will now have access to a fire bullet shot and ranged enemies will now fire much more frequently, as well as a few other specific changes noted in the bestiary. Due to the special attacks seeming to not work very well, I recommend sticking to A and B attacks only. Food management is much more strenuous with this character as the food per shot drains much faster than the sword, so try to not overkill and waste shots by missing. Due to this food restriction I recommend treating the first two boss phases as pure bullet hells, and not even attempt to damage the boss to save your food meter to be able to spam shots in the third phase. You can also use her B attack to pin bosses against a wall for an easier target.
+Fortuner is this game's hard mode. You no longer have a shield to block bullets, so the game turns into more of a bullet hell than a hack and slash. To make things even more difficult, melee enemies will now have access to a fire bullet shot and ranged enemies will now fire much more frequently, as well as a few other specific changes noted in the bestiary. In return, items with timers will last much longer. Due to the special attacks seeming to not work very well, I recommend sticking to A and B attacks only. Food management is much more strenuous with this character as the food per shot drains much faster than the sword, so try to not overkill and waste shots by missing. Due to this food restriction I recommend treating the first two boss phases as pure bullet hells, and not even attempt to damage the boss to save your food meter to be able to spam shots in the third phase. You can also use her B attack to pin bosses against a wall for an easier target.
 
 # 5) Items
 Be careful about when you pick up items. If you pick something up the knight will hold it up link open a chest style, but the enemies around will still be able to attack you during this. Try to only pick stuff up if no one has seen you or everyone is dead.
@@ -132,7 +136,7 @@ Common Items:
 Rare Items:
 |Picture|Name|Description|
 |--|--|--|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i9.png?raw=true">|Healing Heart|Will heal you one whole health bar, will activate automatically if your hp hits zero.|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i9.png?raw=true">|Ultra Life|Will heal you one whole health bar (40), will activate automatically if your hp hits zero.|
 |<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i10.png?raw=true">|Super Drink|Greatly restores your food meter.|
 |<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i11.png?raw=true">|Exit Wing|Teleports you to the next floor.|
 |<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i12.png?raw=true">|Lottery Ticket|lucky find! You'll keep this even if you perish before the boss if you pick it up, will not take up an inventory slot.|
@@ -141,7 +145,7 @@ Rare Items:
 Special Items:
 |Picture|Name|Description|
 |--|--|--|
-|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i13.png?raw=true">|Door Key|Unlocks a door blocking a hallway, one time use. Be careful, there's no way to discard this item unless you find a door to use it on. Doesn't drop from enemies, usually found sitting in dead end rooms. Will also increase your food bar, for some reason.|
+|<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i13.png?raw=true">|Gate Key|Unlocks a door blocking a hallway, one time use. Be careful, there's no way to discard this item unless you find a door to use it on. Doesn't drop from enemies, usually found sitting in dead end rooms. Will also increase your food bar, for some reason.|
 |<img align="center" width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_i14.png?raw=true">|Floor Key|Unlocks the exit door, and lights up the room in dungeons four onward.|
 
 
@@ -157,7 +161,7 @@ Every lottery ticket you earn can be traded at the lottery in the main menu for 
  5. Blue - Item Rate Up - Increases item drop rates from enemies, seems to only affect drop rate, not drop rarity. 
  6. Purple - Food Gauge Up - Affects your food gauge in some way, either making it bigger or having onigiri heal more? Needs more testing, but according to the guidebook that "even the author thinks it's unnecessary." 
  7. Black - Experience Up - Increases exp earned in the dungeons. Great to rerun old dungeons to increase your level. Mostly for high score grinding.
- 8. White - Hit Points Up - Each orb equipped will give you an additional health bar like the bosses and will increase the number of dice rolled per health potion. The first health bar is red, then yellow, and finally blue.
+ 8. White - Hit Points Up - Each orb equipped will give you an additional health bar like the bosses and will increase the number of dice rolled per health potion from 6 to 10 if you have at least one white orb. Further orbs have no affect on dice. The first health bar is red, then yellow, then blue, and then it will simply tell you your health stat, each bar is 40 hit points.
 
 Your level dictates how many orbs you can equip at once. For each level earned you gain an additional orb slot. Your experience gained is the sum of your high-scores on each of the dungeons. This means if you have a high-score of 1200 on Lindwürm and you do another run and only get 800, you will have gained 0 experience. However if you scored 1500, you will have gained 300 experience. 
 Here are the experience values required for each level, level 9 will likely require you to have a run in the sixth dungeon after the final boss.
@@ -166,6 +170,9 @@ Here are the experience values required for each level, level 9 will likely requ
 |--|--|--|--|--|--|--|--|--|--|
 |Level|1|2|3|4|5|6|7|8|9|
 |Exp|500|1000|2000|4000|8000|12000|16000|20000|30000|
+
+My best guess for how exp is given is you get 5 exp for every health point from a monster you've killed, 90+20g for the g<sup>th</sup> gate you've opened, and 240+20f for opening the door on the f<sup>th</sup> floor. This means if you haven't died the formula for your total exp is
+> $$5\sum \text{Health of enemies you've killed} + 10g^2+80g+20f^2+220f + \text{Boss bonuses per phase beaten}$$
 
 
 
@@ -179,41 +186,46 @@ Search style refers to how enemies will notice you are in the room. Before they 
  - Vision (Wide) - will only notice you if you are within a large cone in front of them
  - Contact - will only attack if you touch, shield bash, or attack them
 
-| Image | Manual Name | Guide Name| HP | Attack Pattern | Search Style
+| Image | Manual Name | Guide Name| HP | Notes | Search Style
 |:--:|--|--|:--:|--|--|
-| <img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e1.GIF?raw=true"> | Gerle Pepox · Gondar Nox |Blue Slime|1||Hearing|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e2.GIF?raw=true">|Bemmepapox · Gondar Nexus|Red Slime|6||Hearing|
+| <img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e1.GIF?raw=true"> | Gerle Pepox · Gondar Nox |Blue Slime|1|Weak. <sup>2</sup>|Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e2.GIF?raw=true">|Bemmepapox · Gondar Nexus|Red Slime|6|Weak. <sup>2</sup>|Hearing|
 |<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e3.GIF?raw=true">|Armor Knight|Knight|10||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e4.GIF?raw=true">|Sculgon|Skeleton|10||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e5.GIF?raw=true">|Floating killer EX|Mine|1|These mines will explode into a fire circle when you get too close, have your shield at the ready. Note: These mines can be killed if time is frozen, or if you use shine slash from far enough away, and they CAN drop the exit key. If there are no enemies left, start hunting these down. Fortuner: they will also spin and send out spirals of fire to dodge.|Hearing|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e4.GIF?raw=true">|Sculgon|Skeleton|10|Immortal, will not drop items and will respawn upon re-entry of room.|Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e5.GIF?raw=true">|Floating killer EX|Mine|1|These mines can be killed if time is frozen, or if you use shine slash from far enough away, and they CAN drop the exit key. If there are no enemies left, start hunting these down. Fortuner: they will also spin and send out spirals of fire to dodge.|Hearing|
 |<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e6.GIF?raw=true">|Missile Beamer|Beam Robot|7||Vision (Wide)|
 |<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e7.GIF?raw=true">|Mario Dot Net|Fire Robot|6||Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e8.GIF?raw=true">|Witch Witch|Witch|4||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e8.GIF?raw=true">|Witch Witch|Witch|4|After the first dungeon, the witches change attack styles to dropping exploding meteors.|Vision (Narrow)|
 |<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e9.GIF?raw=true">|Galapagos| Penguin|4||Vision (Narrow)|
 |<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e10.GIF?raw=true">|Cube|Cube|1||Hearing|
 |<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e11.GIF?raw=true"> |Mad Potion|Potion|1||Contact|
 |<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e12.GIF?raw=true"> |Nukoko ★ Showtime|Imp|4||Vision (Narrow)|
 |<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e13.GIF?raw=true">|Joker|Joker|7||Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e14.GIF?raw=true"> |Heartbeat|Succubus|4||Vision (Wide)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e14.GIF?raw=true"> |Heartbeat|Succubus|4|Dangerous.<sup>3</sup>|Vision (Wide)|
 |<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e15.GIF?raw=true">|Kunochi|Kunochi|4||Hearing|
 |<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e16.GIF?raw=true">|Meidou|Gun Maid|6||Vision (Narrow)|
 |<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e17.GIF?raw=true">|Spamaidu|Sword Maid|7||Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e18.GIF?raw=true">| Yang Yang|Fairy|6||Hearing|
-|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e20.GIF?raw=true">|Karakuri Cannon|Fire Mech|10||Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e18.GIF?raw=true">| Yang Yang|Fairy|6|Dangerous.<sup>3</sup>|Hearing|
+|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e20.GIF?raw=true">|Karakuri Cannon|Fire Mech|10|Dangerous.<sup>3</sup>|Vision (Narrow)|
 |<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e21.GIF?raw=true">|Karakuri Epson|Beam Mech|7||Vision (Narrow)|
-|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e22.GIF?raw=true">|Karakuri Xerox|Punching Mech|10||Vision (Narrow)|
+|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e22.GIF?raw=true">|Karakuri Xerox|Punching Mech|10|Weak. <sup>2</sup>|Vision (Narrow)|
 |<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e23.GIF?raw=true">|Charlenite|Swordman|7||Vision (Wide)|
 |<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e24.GIF?raw=true">|Hikaru Knight|Swordwoman|7||Vision (Wide)|
 |<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e19.GIF?raw=true">|Chiffron|Librarian|3|Teleports<sup>1</sup>.|Vision (Wide)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e25.GIF?raw=true">|Nectar|Magic Circle|5|Teleports<sup>1</sup>.|Vision (Narrow)|
-|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e26.GIF?raw=true">|Moonlay|Light Mage|3|Teleports<sup>1</sup>.|Vision (Narrow)|
-|<img width="128" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b1.png?raw=true">|Fafnir the White||~65 per phase|||
-|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b2.png?raw=true">|Samsara Fire God|||||
-|<img width="64" height="80" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b3.png?raw=true">|Leocadia's Toys|||||
-|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b4.png?raw=true">|Forbidden Honehora|||||
-|<img width="64" height="64" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b5.png?raw=true">|Ellis|Lottery Attendant||||
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e25.GIF?raw=true">|Nectar|Magic Circle|5|Teleports<sup>1</sup>. Dangerous.<sup>3</sup>|Vision (Narrow)|
+|<img width="32" height="32" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_e26.GIF?raw=true">|Moonlay|Light Mage|3|Teleports<sup>1</sup>. Dangerous.<sup>3</sup>|Vision (Narrow)|
+
+||||||
+|:--:|:--:|:--:|:--:|:--:|
+|Fafnir the White|Samsara Fire God|Leocadia's Toys|Forbidden Honehora|Ellis (Lottery Attendant)|
+|<img width="200" height="128" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b1.png?raw=true">|<img width="128" height="128" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b2.png?raw=true">|<img width="128" height="160" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b3.png?raw=true">|<img width="128" height="128" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b4.png?raw=true">|<img width="128" height="128" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/dkp_b5.png?raw=true">|
+
 
 <sup>1</sup> Enemy will teleport after every hit from your weapon or shield, sometimes they can teleport directly on top of you or behind you and get a hit off before you can do anything. I recommend using special attacks on these enemies to kill them quickly because of this, especially the last two. Damage on these enemies seem capped at 1 damage per dice, unless using a lucky rabbit.
+
+<sup>2</sup> Can only ever do one damage worth of dice via touch, has no special attack.
+
+<sup>3</sup> Personally, had done the most damage to me over my many runs, beware and special attack preemptively.
 
 
 # 8) Dungeon Guides
@@ -223,7 +235,7 @@ Search style refers to how enemies will notice you are in the room. Before they 
 |Floors|3|
 |Boss|Fafnir the White|
 |Yellow Orb Max|0|
-|Blue Orb Max||
+|Blue Orb Max|1|
 
 The introduction dungeon.
 
@@ -241,12 +253,9 @@ The introduction dungeon.
 **Phase 1:** 
 > Three large boulders will drop from the sky above where your character currently is one at a time, and when they land they will explode into a circle of fire projectiles. Then the boss will hop down and shoot several fire projectiles at you before jumping away. Repeats.
 
-> Run around the room to dodge the boulders and pull out your shield to block any projectiles in your way. Shine slash the boss when they land. Block more projectiles to build gauge.
 
 **Phase 2:** 
 > They will land in the rooms and slowly move around shooting volleys of two fire projectiles at you.
-
-> Dodge and shine slash.
 
 **Phase 3:** 
 > They'll stay more stationary and alternate between sending a long stream of fire at you, and a more demure fire attack. Repeats.
@@ -260,34 +269,30 @@ The introduction dungeon.
 |Floors|4|
 |Boss|Samsara Fire God|
 |Yellow Orb Max|1|
-|Blue Orb Max||
+|Blue Orb Max|2|
 
 This dungeon adds fog of war, you no longer have access to the full map unless you find and use a map item. Locked doors and keys will also be added to the generation. Both of these will be true for every future dungeon as well.
 
 ### Potential enemies
 |Floor|Enemies|
 |--|--|
-|1|Blue Slime, Red Slime, Skeleton, Succubus, Cube|
+|1|Blue Slime, Red Slime, Skeleton, Cube, _**Succubus**_|
 |2|Armor Knight, Fire Robot, Joker, _**Kunoichi**_|
-|3|Mine, Red Slime, Armor Knight, Potion, Fairy|
-|4|Mine, Cube, Joker, Succubus, _**Magic Circle**_|
+|3|Red Slime, Armor Knight, Mine, Potion, _**Fairy**_|
+|4|Mine, Cube, Joker, _**Succubus**_, _**Magic Circle**_|
 
 
 ### Boss Patterns:
 **Phase 1:** 
 > They will float above you for a while and then slam down while firing fire projectiles as normal and like the joker.
 
-> Block the fire until they slam down, then shine slash.
 
 **Phase 2:** 
 > They will slide around the ground in short bursts while firing fire projectiles.
 
-> Block the fire, shine slash and normal attack.
 
 **Phase 3:** 
 > They will transform into a snake, rapidly slithering around the room while firing more projectiles. 
-
-> Block the projectiles and shine slash.
 
 ## JABBERWOCK
 |||
@@ -295,28 +300,26 @@ This dungeon adds fog of war, you no longer have access to the full map unless y
 |Floors|5|
 |Boss|Leocadia's Toys|
 |Yellow Orb Max|2|
-|Blue Orb Max||
+|Blue Orb Max|3|
 
 ### Potential enemies
 |Floor|Enemies|
 |--|--|
-|1|Mine, Cube, Beam Robot, Fire Robot, Gun Maid|
+|1|Mine, Beam Robot, Fire Robot, Cube, Gun Maid|
 |2|Gun Maid, Sword Maid|
 |3|Mine, Beam Robot, _**Fire Mech**_, Beam Mech|
-|4|Imp, Gun Maid, Swordwoman|
-|5|Mine, Gun Maid, Beam Mech, **Fire Mech**, Punching Mech|
+|4|Imp, Gun Maid, Swordswoman|
+|5|Mine, Gun Maid, Beam Mech, _**Fire Mech**_, Punching Mech|
 
 ### Boss Patterns:
 
 **Phase 1:** 
 > Will jump up and down trying to land on the player. On landing a circle of fire will burst out.
 
-> Shine slash as they land and block the fire to build gauge.
 
 **Phase 2:** 
 > Will slide around in short but intense bursts, with each slide he emits a heavy wave of fire toward the character and another circle of fire outward.
 
-> Wait until they finish sliding, then run up and shine slash. Block the big wave of fire for massive gauge building. Try to save gauge for phase 3.
 
 **Phase 3:** 
 > A bit of a combination of the first two phases. They'll slide around briefly before hopping. On landing they will fire a black hole projectile towards you. It's a large slow moving orb that will suck in fire around it, but won't suck in the character. They will also fire several circles of fire.
@@ -329,27 +332,33 @@ This dungeon adds fog of war, you no longer have access to the full map unless y
 |Floors|6|
 |Boss|Forbidden Honehora|
 |Yellow Orb Max|3|
-|Blue Orb Max||
+|Blue Orb Max|4|
 
 This map increases the fog, you'll now only have a small circle to light to see, until you carry the floor key. This is true for later dungeons as well.
 
 ### Potential enemies
 |Floor|Enemies|
 |--|--|
-|1||
-|2||
-|3||
-|4||
-|5||
-|6||
+|1|Blue Slime, Red Slime, Skeleton, _**Kunoichi**_, _**Succubus**_|
+|2|Skeleton, Mine, _**Kunoichi**_, Librarian, _**Magic Circle**_|
+|3|Skeleton, Mine, Potion, _**Fairy**_, Swordsman|
+|4|Armor Knight, Skeleton, Joker, Swordswoman, _**Magic Circle**_|
+|5|Witch, Potion, _**Kunoichi**_, _**Succubus**_, Fire Robot|
+|6|Armor Knight, Gun Maid, Sword Maid, Swordswoman, _**Magic Circle**_|
 
 
 ### Boss Patterns:
 **Phase 1:**
 
+> The boss will stay stationary at the top of the screen and send out waves of bullets to dodge. This phase is the most classic version of a bullet hell.
+
 **Phase 2:**
 
+> The boss will transform into a snake and start slithering around, firing off circles of fire and using the joker's fire attack pattern.
+
 **Phase 3:**
+
+>The boss will still slither around but transition to a spinning pinwheel of fire and using the succubus' attack pattern.
 
 ## JÖRMUNGANDR
 |||
@@ -357,9 +366,9 @@ This map increases the fog, you'll now only have a small circle to light to see,
 |Floors|12|
 |Boss|Ellis|
 |Yellow Orb Max|4|
-|Blue Orb Max||
+|Blue Orb Max|5|
 
-This dungeon is quite a lot longer than the previous. This is where I would start recommending use of at least one green orb while exploring.
+This dungeon is quite a lot longer than the previous. This is where I would start recommending use of at least one green orb while exploring, preferably two if going for a no continue run.
 
 ### Potential enemies
 |Floor|Enemies|
@@ -380,9 +389,23 @@ This dungeon is quite a lot longer than the previous. This is where I would star
 ### Boss Patterns:
 **Phase 1:**
 
+>The first phase is an add phase. Cube enemies will spawn in a hydra pattern, kill one and several more will appear. Kill enough of them to move onto the next phase. Note that you will gain exp for each cube killed in this phase, leading to a very high exp count if you are able to make it through the dungeon without dying. Also, overkill on this phase is very weak, as overkill dice will not be applied to the bosses health bar, as each cube can only take so much damage.
+
+>Shine slash city, spam it as much as you can in cube dense areas and hold out your shield to block the ever increasing amount of beams coming your way. Or, if score and the speedrun achievement isn't your goal, just hang out with the two starting cubes until the 30 seconds are over.
+
 **Phase 2:**
 
+>Ellis will descend from the air with two cube henchmen and circle widely around the room, leaving behind a trail of fire attacks. 
+
+>Shine slash, then run around and gather up more gauge on the fire shots.
+
 **Phase 3:**
+
+>Ellis will send away her cube guards and attack you directly. She will mimic your shine slash and send a multitude of projectiles while the screen flashes and dims down. This phase is chaotic and difficult to follow.
+
+>In between the boss's shine slashes, utilize your own special attacks. While waiting for a chance to shine slash hold out your shield to block as much damage as you can.
+
+After you gather your lotto ticket, you will have to slash the newly revived Ellis with your sword to end the game.
 
 ## UROBOROS
 |||
@@ -390,9 +413,9 @@ This dungeon is quite a lot longer than the previous. This is where I would star
 |Floors|$$\infty$$|
 |Boss|None|
 |Yellow Orb Max|5|
-|Blue Orb Max|???|
+|Blue Orb Max|6|
 
-Unlocked at the end of the game, go for a high score!
+Unlocked at the end of the game, go for a high score! I believe the leaderboards will only submit after you die and continue back into the dungeon.
 
 # 9) Achievements
 The achievements in this set can be split into 5 categories: missable, knight play-through, fortuner play-through, creative item use, and challenge runs. Note that the only section that allows for the warp glitch is the creative item use section.
@@ -408,7 +431,7 @@ _Win your first ticket defeating Fafnir, "Blow" it on the Lottery, and win your 
 
 The only missable achievement asks you to complete the first two dungeons back to back with the extra RNG needed to get a bomb from your first ticket. Instead of focusing on not missing this achievement, I recommend you skip over it, and earn it later on a fresh save after getting more used to the controls and dungeon crawling. When you decide to go for it make sure to not pick up any rare lottery ticket drops from non-boss enemies, as the second ticket you pick up must be from Samsara.
 
-When you decided to attempt this one, note that the hardest enemies to deal with will be the magic circle enemies on floor 4 of Shootingstar. It might be best to avoid these and attempt to get the floor key from another enemy and sprint through to the exit.
+When you decided to attempt this one, note that the hardest enemies to deal with will be the magic circle enemies on floor 4 of Shootingstar. It might be best to avoid these and attempt to get the floor key from another enemy and sprint through to the exit. This may take you a lot of retries, however on each save restart you only need to complete the first dungeon, which can go relatively quick.
 
 ## 2.  Knight Play-through
 This section covers 6 achievements and acts as the progression for the set, the first five are simply beating each of the main five dungeons with the knight. Continuing through a dungeon after you've died is allowed, but if you shut the game down and reopen it you must select new map. The last achievement is entering the secret sixth dungeon which unlocks after beating the game. 
@@ -541,7 +564,7 @@ _Roll at least 50 Dice on a single floor of any dungeon without letting the Dice
 
 This is a test of how many dice can you roll in a short amount of time. The easiest way to build up a lot of dice quickly is to have the dice item, and as many health potions as you can. Pop the dice buff, then drink all your potions and spam as many shine slashes (A -> B special attack) on enemies as you can.
 
-Useful orbs: White for more health which will make potions roll more dice, Blue for higher item drop rates for potions and dice foreseers, Red for more special attack gauge
+Useful orbs: White for more dice rolls per potion, Blue for higher item drop rates for potions and dice foreseers, Red for more special attack gauge
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137124.png">
@@ -607,7 +630,7 @@ Even if you don't use maps, if you get close enough to the exit you will be able
 _Defeat Ellis of Jormungandr within 45 seconds from starting the fight (No warp glitch, New Map on load)_
 </pre></big>
 
-The worst part of this achievement is needing to go through all 12 floors of the dungeon just to get an attempt at this. You are only given 90 seconds total to beat any boss, so you'll have to be twice as efficient. Look up a video of this boss fight (you can find several by looking up game speedruns) and study the patterns. General strategy:
+The worst part of this achievement is needing to go through all 12 floors of the dungeon just to get an attempt at this. If you are in the boss and know you aren't going to make it, die and restart from the top floor. Hopefully you can find more rabbit items before a second attempt. You are only given 90 seconds total to beat any boss, so you'll have to be twice as efficient. Look up a video of this boss fight (you can find several by looking up game speedruns) and study the patterns. General strategy:
 
  1. Block as many shots as possible to fill up your special gauge while not attacking.
  2. Equip as many red orbs as possible while still making it through the dungeon for extra shine slash damage rolls.
