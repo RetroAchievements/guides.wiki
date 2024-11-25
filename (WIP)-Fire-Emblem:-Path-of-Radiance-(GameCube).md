@@ -1184,7 +1184,7 @@ Another important note about skills is that not only skills will be activated un
 | Skill | Description | CAP | Class |
 |:-----|:-----|:-----:|:-----|
 | ![Aether](https://github.com/user-attachments/assets/e923e724-3df1-424f-8203-7c80cb6029dd) Aether | (SKL)% Chance to activate Sol followed by Luna | 20 | Lord |
-| ![Astra](https://github.com/user-attachments/assets/29ba7d64-976c-47f7-8464-90f748e76908) | (SKL/2)% Chance to perform 5 hits for 50% damage | 20 | Swordmaster |
+| ![Astra](https://github.com/user-attachments/assets/29ba7d64-976c-47f7-8464-90f748e76908) Astra | (SKL/2)% Chance to perform 5 hits for 50% damage | 20 | Swordmaster |
 | ![Blessing](https://github.com/user-attachments/assets/4fd479cc-1f06-4182-808a-fdf472f869d2) Blessing | Units adjacent restore HP (based on MAG) at beginning of turn | 20 | Heron |
 | ![Boon](https://github.com/user-attachments/assets/adf09787-d4bc-4ece-88ad-4fe7122e1692) Boon | Units adjacent recover from status effects | 20 | Dragon |
 | ![Cancel](https://github.com/user-attachments/assets/ebcac388-fb5b-47b8-bfad-d42783c553a9) Cancel | (SKL)% Chance to negate damage | 20 | Hawk |
