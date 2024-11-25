@@ -67,5 +67,6 @@ List of platforms with guides:
 * [Arcade](Arcade)
 * [MSX](MSX)
 * [Watara Supervision](Watara-Supervision)
+* [WonderSwan](WonderSwan)
 * [Misc. Pages](Misc.-Pages)
 * [WIP Guides](WIP-Guides)
