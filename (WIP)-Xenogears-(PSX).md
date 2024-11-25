@@ -26,13 +26,13 @@ As for the achievement set, it gets a bad rep because of a few achievements that
 
 # 3) Initial remarks
 
-[**Missable and non missable achievements**]
+## 3.1) Missable and non missable achievements
 
 First of all, you might notice that in the game's Retroachievements page no achievements are marked as missable. That is because, due to the extremely linear nature of the game, **almost all achievements are missable**.
 
 Below I listed all the achievements that are NOT missable:
 
- - Progression achievements
+ ### 3.1.1) Progression achievements
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138900.png">
 
@@ -119,11 +119,11 @@ _Complete the events at The Site of the Zohar._
 _Beat the game._
 </pre></big>
 
- - Deathblow achievements
+### 3.1.2) Deathblow achievements
 
 There are seven deathblow achievements, **of which one is missable**.   I won't actually list which one is missable because it is a **HUGE SPOILER**. I will address this topic properly later on in the guide.
 
- - Extremely late game achievements
+### 3.1.3) Extremely late game achievements
 
 These achievements are all available in the last chapter of the game. Since you can exit the final dungeon before taking on the final boss, none of them are *technically* missable. I will address all of them properly in the guide.
     
@@ -239,13 +239,13 @@ _Obtain every item in the final dungeon._
 _Defeat every boss in the sphere room with restrictions (see comments)._
 </pre></big>
 
-[**Treasure Chests Achievements**](#step-1-dummy-step--total-points-999)
+## 3.2) Treasure Chests Achievements
 
 There are 11 achievements of finding treasure chests in specific areas of the game. I could tell you the locations of all treasures, but there's no need, as this has already been done by Gamefaqs user Shotgunnova, in his excellent [Xenogears guide](https://gamefaqs.gamespot.com/ps/199365-xenogears/faqs/50268).
 Prior to each section of the game, he lists all items that can be found in this area, and he also makes ASCII maps of such areas, which makes finding all treasures a cake walk.
 I will refer to his guide extensively in this document.
 
-[**No Gear Upgrades challenge**](#no-gear-upgrades-challenge)
+## 3.3) No-Gear-Upgrade challenge
 
 The set features a No-Gear-Upgrade challenge until a little over half of the first CD, which will earn you four achievements, listed below.
 
@@ -453,7 +453,7 @@ Dummy step. Remove if unnecessary.
 
 I will give some instrutions here and there but in case of any doubts on what to do refer to Shotgunnova's guide.
 
-## Part 1: Lahan Area | **Total points: 15**
+## 4.1) Lahan Area | **Total points: 15**
 
 Start the game off by finding all treasures in Lahan Village (refer to WK01 in Shotgunnova's guide). There are 14 items total, of which one is the dreaded RPS Badge. So grab all other items first, which will get you 400 G. Save your game in the house at SW Lahan Village and get ready to get...
 
@@ -528,13 +528,13 @@ ___
 
 Having stripped Elly of her equipment, proceed through the bridge, fight the mandatory battle, watch all the cutscenes. Elly will then leave your party. Advance through the area as Fei alone and fight the Rankar. Do whatever you want during the first phase, heal if needed. Once you get your Gear, turn on Boost and hit him with X then a Level 1 Deathblow if you know any.
 
-## Part 2: The Desert | **Total points: 13**
+## 4.2) The Desert | **Total points: 23**
 
 After long cutscenes you'll be in the world map again. There's absolutely nothing to do here other than going to Dazil (WK08). If you want, you can level up Citan and learn his first Deathblow, which should be pretty easy.
 
 Once in Dazil, go to the Ethos HQ, then to the Buggy rental, go out into the desert and follow the directions: right, up-right, up-left. Fight the two Troopers (attack normally), then the Wyrm (boost, then Chi → Guided Shot until he's dead). After some cutscenes, you'll be in Aveh Military Transport Ship.
 
-[**Aveh Military Transport Ship**](#aveh-militry-transport-ship)
+### [**Aveh Military Transport Ship**](#aveh-militry-transport-ship)
 
 Save your game. Then talk to Citan. 5 minutes of cutscenes later, the ship will be sinking, and you'll need to escape. There are two things to do here: grabbing the first 4 items of [One Flower Grows Alone](https://retroachievements.org/achievement/119506), and escaping in less than 30 seconds without falling off the catwalk, for the [Quicksand](https://retroachievements.org/achievement/129064) achievement. If you want to, you can do both in the same run without resetting the game, because, if you take long enough and the ship sinks, you'll get the option to try this stage again, while keeping all items you already got. So, you can just do the following:
 
@@ -561,10 +561,67 @@ After getting all 4 items and successfully escaping the ship, you'll fight Briga
 
 ***
 
-[**Stalactite Cave**](#stalactite-cave)
+### [**Stalactite Cave**](#stalactite-cave)
 
-Welcome to this place that'll be your house for the next 6 or so hours.
+Welcome to this place that'll be your house for the next 6 or so hours. There are only two items here, and they will count towards [One Flower Grows Alone](https://retroachievements.org/achievement/119506). Advance through the area until you reach Old Man Bal's house. 
 
+Before you do anything else in this dungeon, **read the following**.
+
+The boss battle at the end of the dungeon will be one of the hardest in a No-Gear-Upgrade challenge, since he hits REALLY HARD and your unupgraded gears do NOT. The ONLY way you'll be able to deal any damage to him at all is by two means: ETHER ATTACKS and DEATHBLOWS. Luckily, you are in the best possible spot to level up early game Fei and Bart, thus increasing their Ether, and the best possible spot to learn all their deathblows. So this is what you're going to want to do:
+
+* Have one character on foot and the other character on gear. Learn deathblows with the character on foot by attacking gear-sized enemies while the character on gear defends. The gear sized enemies will not target your character on foot, so feel free to just keep attacking and learning the deathblows. I recommend doing this until you learn all 6AP deathblows (level 22).
+* If one of your characters is one battle from leveling up, I recommend save scumming in order to get the best possible stat boost. As explained in section (XXXXXXXXXXXXXXXXXXXXXXXXXXXX), you want to prioritize Ether, EP and Evade% on level up. If you avoided leveling up up until now, you'll be able to maximize those stat gains. If you want to have a comfortable time beating the boss, aim for at least 22 Ether, as you'll deal around 100 damage per both Fei and Bart's offensive ethers (Guided Shot and Heaven Cent, respective). If you are insane and aim for 28 Ether, you'll deal around 180 damage, making the boss battle a breeze.
+
+I'll let you decide when you want to stop, but do learn TTTX deathblow (level 22), which will get you the SS gear deathblow, that deals good damage to the boss, and do try to reach at least 20 Ether, so your ether attacks deal 80 around 80 damage to the boss.
+
+As you're learning deathblows, you're almost guaranteed to take down a group of gear sized enemies with Fei on foot by himself. This will grant you...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142122.png">
+
+<big><pre>
+[Demon of Lahan (10)](https://retroachievements.org/achievement/129120)
+_Take down a group of gear-sized enemies (2 or more) with Fei on foot by himself._
+</pre></big>
+
+You can get this achievement at literally any point in the game where you can fight gears on foot, but doing it right now is the easiest way, since if you wait until the late game, the enemies will become increasingly strong, and they will also attack characters on foot, unlike the enemies of Stalactite Cave. So, I'm going to mark this achievement as completed here. Keep in mind that Bart may not attack the enemies. Just have him charge every round, while Fei attack every round. 
+
+If you somehow miss this one, I'll give you a warning later on at the last possible place where this achievement will still be easy.
+
+___
+
+Once you're done grinding, deactivate both sensors, go back to Bal, watch the cutscenes and save the game. Make sure to equip Iron GWhip on Brigandier. Accessories won't matter much, since we are not expecting to actually get hit by the boss. That said, equip whatever you want but at least keep the Old Circuit in Weltall, since you'll want that +10 Response for that small boost on Gear Evade%.
+
+**IMPORTANT**: before proceeding, did you remember to get the two treasure chests in here? If not, go grab them. This place will close forever as soon as you leave it.
+
+Proceed through the newly opened gates and on to the end of the dungeon. If you run into many random encounters on the way and you end up losing a lot of HP, just reset the game and try again. You'll want to have as much HP as possible at the start of the battle. It is time to fight...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138982.png">
+
+<big><pre>
+[The Tale of a Cruel World (5)](https://retroachievements.org/achievement/119507)
+_Defeat Calamity with your gears' initial equipment._
+</pre></big>
+
+
+
+
+### Test
+
+[**No Gear Upgrades challenge**](#no-gear-upgrades-challenge)
+
+Talk to him and you'll be tasked with deactivating two sensors.
+
+Before you do this, you should know that the upcoming boss battle, which you'll face at the end of this dungeon, will be one of the hardest in the game in a No-Gear-Upgrade challenge, since he hits really hard and your unupgraded characters do NOT. The ONLY way you'll be able to deal any damage to him at all is by two means: ETHER ATTACKS and 
+
+  Damage = (5 * AttackerEther * (EtherAmp / 4) - 4 * TargetEthDef ) * Power
+  
+
+The Stalactite Cave is the best possible place to learn all of Fei and Bart's learnable deathblows at that time. It's also an excellent place to get some levels for the both of them.
+
+
+
+
+[Demon of Lahan](https://retroachievements.org/achievement/129120)
 
 
 
@@ -587,12 +644,8 @@ _Find all items in the desert._
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138982.png">
 
-<big><pre>
-[The Tale of a Cruel World (5)](https://retroachievements.org/achievement/119507)
-_Defeat Calamity with your gears' initial equipment._
-</pre></big>
+
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139159.png">
@@ -1168,12 +1221,6 @@ _Obtain a character's ultimate equipment from the Dragon._
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142122.png">
-
-<big><pre>
-[Demon of Lahan (10)](https://retroachievements.org/achievement/129120)
-_Take down a group of gear-sized enemies (2 or more) with Fei on foot by himself._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142098.png">
