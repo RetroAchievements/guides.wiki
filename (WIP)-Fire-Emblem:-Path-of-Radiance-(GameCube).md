@@ -1956,7 +1956,7 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 
 ### Map
 
-![Map 7](https://github.com/user-attachments/assets/b0ee2f5c-f2f5-48e4-881f-e2fd9f91cc2f)
+![Map 7](https://github.com/user-attachments/assets/609775e2-91a5-443e-9195-d799c61cfee2)
 
 **Objective**: Rout Enemy\
 **Defeat**: Ike dies
@@ -2220,7 +2220,7 @@ _Clear 'Despair and Hope'_
 
 ### Map
 
-![Map 9](https://github.com/user-attachments/assets/32393b64-2b57-42f9-836e-837ceb14ad26)
+![Map 9](https://github.com/user-attachments/assets/eb356b8a-9cf9-4fda-8f3c-4ed2eae911a2)
 
 **Objective**: Seize\
 **Defeat**: Ike Dies
@@ -2266,11 +2266,12 @@ None
 
 **Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/55357b9b-0aea-46e8-8d45-a095f06e3acf) Turn 5:\
-![N-Red](https://github.com/user-attachments/assets/f5e75b58-2b8c-41b3-9f16-a6e86b0512ad) Nedata (Bandit) and 2x Bandits to the north, near where the Buildings are.\
-![Reinforcement - Orange](https://github.com/user-attachments/assets/c24a2a9e-80e0-4e0b-8f17-266ed5aadd33) Turn 8:\
-2 Bandits in the same spot as the previous reinforcement.\
+![N-Red](https://github.com/user-attachments/assets/f5e75b58-2b8c-41b3-9f16-a6e86b0512ad) Nedata (Bandit), 2x Bandits, to the north, near the Buildings.\
+![Reinforcement - Orange](https://github.com/user-attachments/assets/c24a2a9e-80e0-4e0b-8f17-266ed5aadd33) When crossing the orange line:\
+x2 Bandits, in the same spot as the previous reinforcement.\
 ![Reinforcement - Red](https://github.com/user-attachments/assets/65637681-8a42-4de9-8862-a1ab8b7e1abf) When crossing the red line, near the boss' location:\
-4 Myrmidons besides the trees, and 2 Soldiers in front of the boss.
+x4 Myrmidons, besides the trees;
+x2 Soldiers, in front of the boss.
 
 **Boss**
 
@@ -2559,8 +2560,8 @@ When viewing the base conversation "Man" - ![Laguzslayer](https://github.com/use
 
 **Reinforcement**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/12463d21-9e30-4bee-9431-5473d93a5a4f) Turn 5:\
-![J-Red](https://github.com/user-attachments/assets/63f89422-7b15-4803-af6a-77b4e1a29b16) Jill and 3x Wyvern Riders, in the down-right corner of the map, near where you begin (Jill needs to survive this chapter to make her appear again in the next Chapter)\
-![Reinforcement - Orange](https://github.com/user-attachments/assets/58d54fd6-d7df-4195-9876-1c748f4a1ef1) If any unit is in the Boss' attack range:\
+![J-Red](https://github.com/user-attachments/assets/63f89422-7b15-4803-af6a-77b4e1a29b16) Jill and 3x Wyvern Riders, in the down-right corner of the map, near where you begin (Jill needs to survive this chapter to being able to recruit her in the next chapter)\
+![Reinforcement - Orange](https://github.com/user-attachments/assets/58d54fd6-d7df-4195-9876-1c748f4a1ef1) The turn after any unit attacks or enters in the boss' attack range:\
 ![BK-Red](https://github.com/user-attachments/assets/8c4c5233-b941-4a0c-810c-c81722a57ba8) Black Knight, in front of the red house near the wooden bridge
 
 **Boss**
@@ -3385,9 +3386,15 @@ _Clear 'The Atonement'_
 
 ### Map 1
 
+![Map 17-1](https://github.com/user-attachments/assets/a60b6093-44bb-47f5-a95f-ffd828f281f3)
+
 ### Map 2
 
+![Map 17-2](https://github.com/user-attachments/assets/edef0c8c-5abc-404e-bf31-7a01d9caa969)
+
 ### Map 3
+
+![Map 17-3](https://github.com/user-attachments/assets/370a24db-e106-43c6-a16f-40bd81844d4c)
 
 ### Map 4
 
