@@ -2644,30 +2644,34 @@ _Clear 'Blood Runs Red'_
 
 ## Chapter 12: A Strange Land
 
-### Map
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/9660f79d-9170-4f6e-bc3f-36a6a17a97dc">
 
-![Map 12](https://github.com/user-attachments/assets/9660f79d-9170-4f6e-bc3f-36a6a17a97dc)
+#
 
-**Objective**: Rout Enemy\
-**Defeat**: Ike Dies
+**Conditions**\
+Objective: Rout enemy\
+Defeat: Ike dies
+
+#
+
+**Ally**\
+Mercenaries: 10 + 1 (Jill, upon being recruited)
+
+**Other**\
+![J-Green](https://github.com/user-attachments/assets/d3becf08-0088-406d-bae0-56fe4d1b0cd4) Jill (Appears on turn 3 if she was not killed in Chapter 11; can be recruited by talking to her with Ike)
+
+**Enemies**\
+![B-Red](https://github.com/user-attachments/assets/88fb7e08-fd47-4867-a0b4-803f370a1ac8) Seeker\
+4x Army
+
+#
 
 **Bonus EXP**\
 Clear the chapter in 9 turns or less: 200 BEXP (-20 for each extra turn)
 
-**Max Units**\
-10 + 1 (Jill, upon being recruited)
-
-**Ally**\
-![J-Green](https://github.com/user-attachments/assets/d3becf08-0088-406d-bae0-56fe4d1b0cd4) Jill (Appears on turn 3 if she was not killed in Chapter 11; Can be recruited by talking to her with Ike)
-
 #
 
-### Items
-
-**Treasures**\
-None
-
-**Dropped by Enemeis**\
+**Enemy Drops**\
 ![A-White](https://github.com/user-attachments/assets/daea7f03-9d76-4645-93f5-746a73d5de82) (Raven) - ![Arms Scroll](https://github.com/user-attachments/assets/dcc7abf4-edeb-46fc-b6a0-cf0dbf837600) Arms Scroll\
 ![B-White](https://github.com/user-attachments/assets/3e704aaf-67ae-478e-bb21-9f13b5724f63) (Raven) - ![Laguz Stone](https://github.com/user-attachments/assets/a8ab0dea-b5ad-4ccf-88e1-f01a0fa5fe78) Laguz Stone\
 ![C-White](https://github.com/user-attachments/assets/12458caf-cc96-4150-80ac-9f5e7768d7e1) (Raven) - ![Secret Book](https://github.com/user-attachments/assets/25a4a939-2e54-428a-9533-93e68a7f4aa2) Secret Book\
@@ -2682,12 +2686,6 @@ None
 
 #
 
-### Enemies
-
-**Units**\
-![B-Red](https://github.com/user-attachments/assets/88fb7e08-fd47-4867-a0b4-803f370a1ac8) Seeker\
-4x Ravens
-
 **Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/d7b0bee0-3d0f-4f02-8139-ea492c00b533) Turn 3, before of Enemy Phase:\
 1x Raven, near the boss' location.\
@@ -2701,6 +2699,8 @@ None
 1x Raven, same location as the Yellow reinforcement\
 ![Reinforcement - Teal](https://github.com/user-attachments/assets/4fb04955-f3dc-4da7-a622-9b7039842ca2) Turn 13, beginning of Enemy Phase:\
 2x Ravens, in the same location as the Orange reinforcement.
+
+#
 
 **Boss**
 
@@ -2718,7 +2718,7 @@ None
 
 #
 
-### Achievements
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460473.png">
 
@@ -2741,8 +2741,9 @@ _Recruit Jill_
 _Clear 'A Strange Land'_
 </pre></big>
 
-### Guide
+#
 
+**Guide**\
 Before starting the chapter, if you go to the base conversations and select "Boy", you'll encounter Sothe as a stowaway in your ship. Accept to take him with you to recruit him. This will also get you the achievement, [Stowaway](https://retroachievements.org/achievement/394891).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460473.png">
@@ -2779,13 +2780,15 @@ _Clear 'A Strange Land'_
 
 ## Chapter 13: A Guiding Wind
 
-![Map 13](https://github.com/user-attachments/assets/0ee6b7ea-68c6-4bfa-8fca-6ab9fe507b00)
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/0ee6b7ea-68c6-4bfa-8fca-6ab9fe507b00">
 
 #
 
 **Conditions**\
 Objective: Defend for 10 Turns\
-Defeat: Ike Dies, Enemy seizes location
+Defeat: Ike dies; enemy seizes location
+
+#
 
 **Ally**\
 Mercenaries: 12 + 2 (Astride and Gatrie, upon being recruited)
@@ -2795,7 +2798,7 @@ Mercenaries: 12 + 2 (Astride and Gatrie, upon being recruited)
 ![G-Green](https://github.com/user-attachments/assets/ea2656a4-44b3-4bf9-8eea-7d9ccddbb483) Gatrie (Can be recruited by talking to him with Astrid)\
 4x Soldiers
 
-**Enemies**\
+**Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/b5ab5622-ad13-443f-93e5-2a6a996dc82f) Norris\
 24x Army
 
@@ -2969,10 +2972,12 @@ _Clear 'A Guiding Wind' on Hard difficulty and make your way into Begnion_
 Victory: Defeat Boss\
 Defeat: Ike Dies
 
+#
+
 **Ally**\
 Mercenaries: 13 + 1 (Makalov, upon being recruited)
 
-**Enemies**\
+**Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/a69e2e62-dce1-4c3d-b01a-05d461375f91) Gashilama\
 ![M-Red](https://github.com/user-attachments/assets/4d301fd5-9c5c-4b64-aede-091120ad6aa8) Makalov (Can be recruited by talking to him with Marcia)\
 20x Peddler
@@ -3073,10 +3078,12 @@ _Clear 'Training'_
 Objective: Defeat boss\
 Defeat: Ike dies
 
+#
+
 **Ally**\
 Mercenaries: 14
 
-**Enemies**\
+**Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/69c35c5e-da2b-4213-9dde-7e40f9d40ee2) Muarim\
 19x Rebels
 
@@ -3227,7 +3234,7 @@ Defeat: Ike dies
 **Ally**\
 Mercenaries: 11 + 1 (Devdan, upon being recruited)
 
-**Enemies**\
+**Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/fb95fa0f-ddeb-4a31-a383-238f448d37a3) Kimaarsi\
 ![D-Red](https://github.com/user-attachments/assets/134af54e-a07b-46bd-b964-77c07fb9bb59) Devdan (Can be recruited by talking to him with Soren, or Mist, or Rolf, or Sothe, or Tormod)\
 28x Army
@@ -3339,15 +3346,15 @@ _Clear 'The Atonement'_
 
 ### Stage 1
 
-<img width="40%" height="40%" src="https://github.com/user-attachments/assets/a60b6093-44bb-47f5-a95f-ffd828f281f3">
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/a60b6093-44bb-47f5-a95f-ffd828f281f3">
 
 ### Stage 2
 
-<img width="40%" height="40%" src="https://github.com/user-attachments/assets/edef0c8c-5abc-404e-bf31-7a01d9caa969">
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/edef0c8c-5abc-404e-bf31-7a01d9caa969">
 
 ### Stage 3
 
-<img width="40%" height="40%" src="https://github.com/user-attachments/assets/78fd6300-fef8-41c8-b49e-1386fcd26523">
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/78fd6300-fef8-41c8-b49e-1386fcd26523">
 
 ### Stage 4
 
