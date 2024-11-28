@@ -3374,15 +3374,15 @@ _Clear 'The Atonement'_
 
 ### Stage 1
 
-<img width="60%" height="60%" src="https://github.com/user-attachments/assets/a60b6093-44bb-47f5-a95f-ffd828f281f3">
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/a60b6093-44bb-47f5-a95f-ffd828f281f3">
 
 ### Stage 2
 
-<img width="60%" height="60%" src="https://github.com/user-attachments/assets/edef0c8c-5abc-404e-bf31-7a01d9caa969">
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/edef0c8c-5abc-404e-bf31-7a01d9caa969">
 
 ### Stage 3
 
-<img width="60%" height="60%" src="https://github.com/user-attachments/assets/78fd6300-fef8-41c8-b49e-1386fcd26523">
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/78fd6300-fef8-41c8-b49e-1386fcd26523">
 
 ### Stage 4
 
