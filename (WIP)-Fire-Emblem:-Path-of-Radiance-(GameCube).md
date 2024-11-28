@@ -1266,45 +1266,34 @@ When clearing a chapter, if you have the related setting activated, you can be n
 
 ## Prologue: Mercenaries
 
-### Map
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/c0e335c4-bd17-4341-a5c4-294763d65677">
 
-![Prologue](https://github.com/user-attachments/assets/c0e335c4-bd17-4341-a5c4-294763d65677)
+#
 
-**Objective**: Defeat boss\
-**Defeat**: Ike dies
+**Conditions**\
+Victory: Defeat boss\
+Defeat: Ike dies
 
-**Bonus EXP**\
-None
-
-**Max Units**\
-1 (Ike, Obligatory)
+#
 
 **Ally**\
-None
+Mercenaries: 1
+
+**Enemy**\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Boyd
 
 #
-
-### Items
 
 **Treasures**\
-After defeating Boyd - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
-
-**Dropped by Enemies**\
-None
-
-**Notable Steals**\
-None
+After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
 #
-
-### Enemies
-
-**Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Boyd
 
 **Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) After defeating Boyd:\
 ![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil appears to the west
+
+#
 
 **Boss**
 
@@ -1334,7 +1323,7 @@ None
 
 #
 
-### Achievements
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460545.png">
 
@@ -1345,8 +1334,7 @@ _Have Mist scold you for not handling your sword properly_
 
 #
 
-### Guide
-
+**Guide**\
 We'll start the game with the introductory chapter and in control of our main lord, Ike. For this chapter, simply attack Boyd. Then you should defeat him during enemy turn.
 
 Greil will appear after you've defeated Boyd. Get close to him and heal with the vulnerary given to you by Mist, or you'll be defeated. After the first turn, check your HP and how much damage Greil does, and either attack or do nothing if you're at risk of being defeated during enemy turn. Next turn, attack him and you should be done with this chapter.
@@ -1366,50 +1354,40 @@ Simply open your inventory during your turn, select the Trainer and discard it. 
 
 ## Chapter 1: The Battle Begins
 
-### Map
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/08dc1af7-e308-4872-9eb8-4fbd68ade5e4">
 
-![Map 1](https://github.com/user-attachments/assets/08dc1af7-e308-4872-9eb8-4fbd68ade5e4)
+#
 
-**Objective**: Seize\
-**Defeat**: Ike dies
+**Conditions**\
+Victory: Seize\
+Defeat: Ike dies
+
+#
+
+**Ally**\
+Mercenaries 4
+
+**Enemy**\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana\
+9x Bandits
+
+#
 
 **Bonus EXP**\
 Clear the chapter in 3 turns or less: 200 BEXP (-10 EXP penalty for each extra turn taken)
 
-**Max Units**\
-4 (Ike, Titania, Boyd, Oscar, Obligatory)
-
-**Ally**\
-None
-
 #
 
-### Items
-
 **Treasures**\
-Beginning of chapter - 4x ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword (only if you skip the tutorial)\
+If the tutorial about villages is skipped: 4x ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword (on Ike's inventory)
 ![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (Building) - ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
 ![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) (Building) - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe\
 
-**Dropped by Enemies**\
+**Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Zawana) - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword
 
-**Notable Steals**\
-None
-
 #
-
-### Enemies
-
-**Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana\
-4x Fighters\
-2x Myrmidons\
-3x Bandits
-
-**Reinforcements**\
-None
 
 **Boss**
 
@@ -1427,7 +1405,7 @@ None
 
 #
 
-### Achievements
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460345.png">
 
@@ -1436,11 +1414,9 @@ None
 _Clear 'The Battle Begins'_
 </pre></big>
 
-
 #
 
-### Guide
-
+**Guide**\
 Top right Building is impossible to save, so don't you bother trying to save it. For the top left Building, especially on hard, it requires one of the Knights to reach it in time before the bandits do. Send Titania there, as she can easily kill any bandit there by herself, making it safe to grab the Seraphic Robe. This can also make sure that Titania won't steal kills to other units so they get more EXP, but do use her if you feel like you're in danger (though if you are, consider using a Vulnerary). It's best to put Oscar and Ike at the center, while Boyd stays behind to kill the Fighter that is south, and then send him to the center when possible.
 
 The boss can be easily defeated by Titania, but consider sending Ike instead, so that he gets some EXP out of it. Seize the mansion after defeating Zawana, and you've cleared your first chapter and earned [Fresh Member of the Greil Mercenaries](https://retroachievements.org/achievement/394770).
@@ -1454,49 +1430,36 @@ _Clear 'The Battle Begins'_
 
 ## Chapter 2: Rescue
 
-### Map
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/7e5ad335-9497-46ca-b1f2-6b062c362c78">
 
-![Map 2](https://github.com/user-attachments/assets/7e5ad335-9497-46ca-b1f2-6b062c362c78)
+#
 
-**Objective**: Rout Enemy\
-**Defeat**: Ike dies
+**Conditions**\
+Objective: Rout enemy\
+Defeat: Ike dies
+
+#
+
+**Ally**\
+Mercenaries: 4
+
+**Enemy**\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau\
+13x Bandits
+
+#
 
 **Bonus EXP**\
 Clear the chapter in 5 turns or less: 200 BEXP (-10 penalty for each extra turn)
 
-**Max Units**\
-4 (Ike, Boyd, Oscar, Rhys, Obligatory) + 1 (Titania, Reinforcement)
-
-**Ally**\
-None
-
 #
 
-### Items
-
-**Treasures**\
-None
-
-**Dropped by Enemies**\
+**Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Ikanau) - ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Steel Axe](https://github.com/user-attachments/assets/8961d63c-f098-4b89-8402-a254f6652d1c) Steel Axe
 
-**Notable Steals**\
-None
-
 #
-
-### Enemies
-
-**Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau\
-5x Bandits\
-2x Myrmidons\
-6x Fighters
-
-**Reinforcements**\
-None
 
 **Boss**
 
@@ -1514,7 +1477,7 @@ None
 
 #
 
-### Achievements
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460346.png">
 
@@ -1525,7 +1488,7 @@ _Clear 'Rescue'_
 
 #
 
-### Guide
+**Guide**
 
 Many enemy units will move towards you at the beginning, and you now have one unit that is fragile and also important for your survival (Rhys, a Priest that can heal other units). Have the other units block the movement of the enemies to keep Rhys safe, and position them in a way so that Rhys can also heal them when needed (remember that he also gains EXP only when using staves). Titania will appear on turn 3 to the south of the map, near where you should be. Remember that you're better off making the others get EXP, and use her more to block other enemies, or in case someone is in danger of dying.
 
@@ -1540,48 +1503,43 @@ _Clear 'Rescue'_
 
 ## Chapter 3: Pirates Aground
 
-### Map
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/37260bc6-284f-4d8e-848a-b263cebac9c4">
 
-![Map 3](https://github.com/user-attachments/assets/37260bc6-284f-4d8e-848a-b263cebac9c4)
+#
 
-**Objective**: Defeat Boss\
-**Defeat**: Ike dies
+**Conditions**\
+Victory: Defeat boss\
+Defeat: Ike dies
+
+#
+
+**Ally**\
+Mercenaries: 4
+
+**Other**\
+![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia (Appears when crossing the green line)
+
+**Enemy**\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti\
+14x Pirates
+
+#
 
 **Bonus EXP**\
 Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 
-**Max Units**\
-4 (Ike, Titania, Shinon, Gatrie, Obligatory)
-
-**Ally**\
-![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia (Appears when crossing halwfay through the map, designated by the green line)
-
 #
-
-### Items
 
 **Treasures**\
 ![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (Building) - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
 
-**Dropped by Enemies**\
+**Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Havetti) - ![Thief Band](https://github.com/user-attachments/assets/3881d7f7-c228-4846-93d5-a16dd267a903) Thief's Band (Available only if you've beaten the game once)\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Bandit) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
 ![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
 #
-
-### Enemies
-
-**Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti\
-3x Myrmidons\
-2x Fighters\
-1x Archer\
-8x Bandits
-
-**Reinforcements**\
-None
 
 **Boss**
 
@@ -1601,7 +1559,7 @@ None
 
 #
 
-### Achievements
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460347.png">
 
@@ -1610,8 +1568,9 @@ None
 _Clear 'Pirates Aground'_
 </pre></big>
 
-### Guide
+#
 
+**Guide**\
 If you go past the green line on the map above, past the Building on the right, Marcia will appear, near some enemy units. To recruit her, you need to make sure that Ike talks with her in this chapter, so that she retreats from the map and survives, for then recruit her in a later chapter. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shinon and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
 
 > [!WARNING]
@@ -1630,49 +1589,38 @@ _Clear 'Pirates Aground'_
 
 ## Chapter 4: Roadside Battle
 
-### Map
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/1848ad91-675a-4c3d-a7de-efd29607f184">
 
-![Map 4](https://github.com/user-attachments/assets/1848ad91-675a-4c3d-a7de-efd29607f184)
+#
 
-**Objective**: Defeat Boss\
-**Defeat**: Ike dies
+**Conditions**\
+Victory: Defeat boss\
+Defeat: Ike dies
+
+#
+
+**Ally**\
+Mercenaries: 6
+
+**Enemy**\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Maijin\
+21x Army
+
+#
 
 **Bonus EXP**\
 Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
-**Max Units**\
-6 (Ike, Titania, Rhys, Shinon, Gatrie, Soren, Obligatory)
-
-**Ally**\
-None
-
 #
-
-### Items
 
 **Treasures**\
 Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword (on Ike's inventory)\
 
-**Dropped by Enemies**\
+**Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Maijin) - ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
-**Notable Steals**\
-None
-
 #
-
-### Enemies
-
-**Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Maijin\
-13x Soldiers\
-2x Myrmidons\
-1x Fighter\
-5x Archers
-
-**Reinforcements**\
-None
 
 **Boss**
 
@@ -1690,7 +1638,7 @@ None
 
 #
 
-### Achievements
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460348.png">
 
@@ -1701,8 +1649,7 @@ _Clear 'Roadside Battle'_
 
 #
 
-### Guide
-
+**Guide**\
 Soren will be the first mage you'll recruit in the game. Due to his capability of gaining high MAG and the possibility of learning Staff by advancing to Sage, he can be one of the units to consider for a future achievement, [Shining Light](https://retroachievements.org/achievement/400729). More information about this on the corresponding chapter, Final Chapter: Repatriation.
 
 Because of the large number of enemies and you now having 2 units that are fragile (Rhys and Soren), you need to make sure they are out of harm's way by blocking all the enemies with your other units, and to also not be in range of Archers, that can attack from two spaces of distance. Even Shinon can be used for this, since he's "technically" overleveled for them to deal serious damage. Do try to make use of the Thickets or Healheadges if needed, to lower the amount of damage that the enemy units inflict on you.
