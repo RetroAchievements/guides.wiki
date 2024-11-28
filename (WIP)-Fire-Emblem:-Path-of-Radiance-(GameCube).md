@@ -1266,7 +1266,7 @@ When clearing a chapter, if you have the related setting activated, you can be n
 
 ## Prologue: Mercenaries
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/c0e335c4-bd17-4341-a5c4-294763d65677">
+![Prologue](https://github.com/user-attachments/assets/5e33f995-89a2-4291-a437-7323fc6568e6)
 
 #
 
@@ -1354,7 +1354,7 @@ Simply open your inventory during your turn, select the Trainer and discard it. 
 
 ## Chapter 1: The Battle Begins
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/08dc1af7-e308-4872-9eb8-4fbd68ade5e4">
+![Map 1](https://github.com/user-attachments/assets/5c3cd9a1-5953-4c74-86bf-4ec65044a77a)
 
 #
 
@@ -1430,7 +1430,7 @@ _Clear 'The Battle Begins'_
 
 ## Chapter 2: Rescue
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/7e5ad335-9497-46ca-b1f2-6b062c362c78">
+![Map 2](https://github.com/user-attachments/assets/190bb7eb-f0f4-4632-9d91-01aea80821ff)
 
 #
 
@@ -1503,7 +1503,7 @@ _Clear 'Rescue'_
 
 ## Chapter 3: Pirates Aground
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/37260bc6-284f-4d8e-848a-b263cebac9c4">
+![Map 3](https://github.com/user-attachments/assets/a5d4bb06-bb8f-4cb7-92cf-f60a10567cc3)
 
 #
 
@@ -1589,7 +1589,7 @@ _Clear 'Pirates Aground'_
 
 ## Chapter 4: Roadside Battle
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/1848ad91-675a-4c3d-a7de-efd29607f184">
+![Map 4](https://github.com/user-attachments/assets/3c225495-0b36-4043-8338-800db5910811)
 
 #
 
@@ -2591,7 +2591,7 @@ _Clear 'Blood Runs Red'_
 
 ## Chapter 12: A Strange Land
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/9660f79d-9170-4f6e-bc3f-36a6a17a97dc">
+![Map 12](https://github.com/user-attachments/assets/d9a5cf8a-2c9a-4908-ac5c-945869fa2340)
 
 #
 
@@ -2727,7 +2727,7 @@ _Clear 'A Strange Land'_
 
 ## Chapter 13: A Guiding Wind
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/0ee6b7ea-68c6-4bfa-8fca-6ab9fe507b00">
+![Map 13](https://github.com/user-attachments/assets/ab9bfc58-a87e-43bd-8c6c-daa1e6bb63ae)
 
 #
 
@@ -2911,7 +2911,7 @@ _Clear 'A Guiding Wind' on Hard difficulty and make your way into Begnion_
 
 ## Chapter 14: Training
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/0404aed8-ce58-489b-b206-93da8b7ef194">
+![Map 14](https://github.com/user-attachments/assets/bead09e3-a7d6-4e5a-912f-54992637819a)
 
 #
 
@@ -3017,7 +3017,7 @@ _Clear 'Training'_
 
 ## Chapter 15: The Feral Frontier
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/64735193-029a-4c4d-884c-c100d2e5f538">
+![Map 15](https://github.com/user-attachments/assets/6e6c120a-3ea0-40c6-9559-4b37af97515f)
 
 #
 
@@ -3170,7 +3170,7 @@ _Clear 'The Feral Frontier' after obtaining all the desert treasures_
 
 ## Chapter 16: The Atonement
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/f922af72-bf3b-44f0-b174-d683aa215bb2">
+![Map 16](https://github.com/user-attachments/assets/7eb97840-6de4-4ac0-bf6c-1e21cf340efe)
 
 #
 
@@ -3293,15 +3293,15 @@ _Clear 'The Atonement'_
 
 ### Stage 1
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/a60b6093-44bb-47f5-a95f-ffd828f281f3">
+![Map 17-1](https://github.com/user-attachments/assets/331fb4f0-184d-4f11-8f3e-349d920a2caf)
 
 ### Stage 2
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/edef0c8c-5abc-404e-bf31-7a01d9caa969">
+![Map 17-2](https://github.com/user-attachments/assets/f1dc5383-0381-49cf-a364-e747fa79d84b)
 
 ### Stage 3
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/78fd6300-fef8-41c8-b49e-1386fcd26523">
+![Map 17-3](https://github.com/user-attachments/assets/dc4f954c-d1cd-4833-ae68-7d9f8b5968f2)
 
 ### Stage 4
 
