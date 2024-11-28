@@ -2268,10 +2268,10 @@ None
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/55357b9b-0aea-46e8-8d45-a095f06e3acf) Turn 5:\
 ![N-Red](https://github.com/user-attachments/assets/f5e75b58-2b8c-41b3-9f16-a6e86b0512ad) Nedata (Bandit), 2x Bandits, to the north, near the Buildings.\
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/c24a2a9e-80e0-4e0b-8f17-266ed5aadd33) When crossing the orange line:\
-x2 Bandits, in the same spot as the previous reinforcement.\
+2x Bandits, in the same spot as the previous reinforcement.\
 ![Reinforcement - Red](https://github.com/user-attachments/assets/65637681-8a42-4de9-8862-a1ab8b7e1abf) When crossing the red line, near the boss' location:\
-x4 Myrmidons, besides the trees;
-x2 Soldiers, in front of the boss.
+4x Myrmidons, besides the trees;
+2x Soldiers, in front of the boss.
 
 **Boss**
 
@@ -3253,62 +3253,49 @@ _Clear 'The Feral Frontier' after obtaining all the desert treasures_
 
 ## Chapter 16: The Atonement
 
-### Map
+<img width="60%" height="60%" src="https://github.com/user-attachments/assets/f922af72-bf3b-44f0-b174-d683aa215bb2">
 
-![Map 16](https://github.com/user-attachments/assets/f922af72-bf3b-44f0-b174-d683aa215bb2)
+**Conditions**\
+Victory: Seize\
+Defeat: Ike dies
 
-**Objective**: Seize objective\
-**Defeat**: Ike dies
+**Allies**\
+Player units: 11 + 1 (Devdan, upon being recruited)
+
+**Enemies**\
+![B-Red](https://github.com/user-attachments/assets/fb95fa0f-ddeb-4a31-a383-238f448d37a3) Kimaarsi\
+![D-Red](https://github.com/user-attachments/assets/134af54e-a07b-46bd-b964-77c07fb9bb59) Devdan (Can be recruited by talking to him with Soren, or Mist, or Rolf, or Sothe, or Tormod)\
+28x Army
+
+#
 
 **Bonus EXP**\
 Clear the chapter in 8 turns or less: 400 BEXP (-30 for each extra turn)\
 Clear the chapter: 100 BEXP
 
-**Max Units**
-11 + 1 (Devdan, upon being recruited)
-
-**Allies**\
-None
-
 #
-
-### Items
 
 **Treasures**\
-When viewing the base conversation "Stefan", and selecting "Yes" - ![Occult Scroll](https://github.com/user-attachments/assets/2d8f48bf-a69c-43aa-8707-233c7b4fcaf6) Occult Scroll (Only available if Stefan was recruited in the previous chapter, and only available in Chapter 16)\
-![1-White](https://github.com/user-attachments/assets/dff480fd-0e4b-49a5-9a38-abe52b449b8f) (Chest) - ![Silver Lance](https://github.com/user-attachments/assets/73bc5034-0074-4260-b198-73f940b142a3) Silver Lance\
-![2-White](https://github.com/user-attachments/assets/ef21181f-cc91-4da7-a317-7f294c1844e9) (Chest) - ![Ashera Icon](https://github.com/user-attachments/assets/d90ba9df-0889-459e-a32e-5668f75a5408) Ashera Icon\
-![3-White](https://github.com/user-attachments/assets/32d87efe-90bc-4393-b63a-907d3882b656) (Chest) - ![Full Guard](https://github.com/user-attachments/assets/2d061fd6-bf9b-48c5-b704-9bb3eabf416a) Full Guard\
-![4-White](https://github.com/user-attachments/assets/91e7f921-e999-486e-a6dd-86c6db465127) (Chest) - ![Dracoshield](https://github.com/user-attachments/assets/16d53bf1-045e-4c2f-b212-896bd0bbaec3) Dracoshield\
-![5-White](https://github.com/user-attachments/assets/2c5bd64c-581e-4b0e-a44c-78e131982e1e) (Chest) - ![Bolting](https://github.com/user-attachments/assets/be549692-d897-4b85-8f45-223b45f81d49) Bolting\
-![6-White](https://github.com/user-attachments/assets/d76c868d-48ab-40e8-bdca-4194f385140c) (Chest) - ![Physic](https://github.com/user-attachments/assets/8302b0f7-0542-455f-83d3-123cf05b0e7f) Physic
+When viewing the base conversation "Stefan", and selecting "Yes" - ![Occult Scroll](https://github.com/user-attachments/assets/2d8f48bf-a69c-43aa-8707-233c7b4fcaf6) Occult Scroll (Only available if Stefan was recruited in the previous chapter)\
+![1-White](https://github.com/user-attachments/assets/dff480fd-0e4b-49a5-9a38-abe52b449b8f) (Chest): ![Silver Lance](https://github.com/user-attachments/assets/73bc5034-0074-4260-b198-73f940b142a3) Silver Lance\
+![2-White](https://github.com/user-attachments/assets/ef21181f-cc91-4da7-a317-7f294c1844e9) (Chest): ![Ashera Icon](https://github.com/user-attachments/assets/d90ba9df-0889-459e-a32e-5668f75a5408) Ashera Icon\
+![3-White](https://github.com/user-attachments/assets/32d87efe-90bc-4393-b63a-907d3882b656) (Chest): ![Full Guard](https://github.com/user-attachments/assets/2d061fd6-bf9b-48c5-b704-9bb3eabf416a) Full Guard\
+![4-White](https://github.com/user-attachments/assets/91e7f921-e999-486e-a6dd-86c6db465127) (Chest): ![Dracoshield](https://github.com/user-attachments/assets/16d53bf1-045e-4c2f-b212-896bd0bbaec3) Dracoshield\
+![5-White](https://github.com/user-attachments/assets/2c5bd64c-581e-4b0e-a44c-78e131982e1e) (Chest): ![Bolting](https://github.com/user-attachments/assets/be549692-d897-4b85-8f45-223b45f81d49) Bolting\
+![6-White](https://github.com/user-attachments/assets/d76c868d-48ab-40e8-bdca-4194f385140c) (Chest): ![Physic](https://github.com/user-attachments/assets/8302b0f7-0542-455f-83d3-123cf05b0e7f) Physic
 
 **Dropped by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/f5c3b78e-dbdc-4125-a987-41165b3174e7) (Kimaarsi) - ![Spear](https://github.com/user-attachments/assets/d727700a-0e02-42ae-a810-8581ae232782) Spear\
-![A-White](https://github.com/user-attachments/assets/f2d85723-033c-4b1a-81c3-2859dc698205) (Mage) - ![Gamble (Scroll)](https://github.com/user-attachments/assets/06e18a33-c892-419c-af30-822aa8887606) Gamble\
-![B-White](https://github.com/user-attachments/assets/1fb7e34a-058f-4151-b874-b2d9668abcfc) (Halemberdier) - ![Chest Key](https://github.com/user-attachments/assets/7ebedfb9-e2ef-412b-88d1-92312587bc16) Chest Key\
-![C-White](https://github.com/user-attachments/assets/98dc796c-dfc3-4c23-a1af-c2e949ae8c75) (Archer) - ![Chest Key](https://github.com/user-attachments/assets/8efc3bc6-f13e-45a1-b265-9119ee39c99b) Chest Key
+![B-Red](https://github.com/user-attachments/assets/f5c3b78e-dbdc-4125-a987-41165b3174e7) (Kimaarsi): ![Spear](https://github.com/user-attachments/assets/d727700a-0e02-42ae-a810-8581ae232782) Spear\
+![A-White](https://github.com/user-attachments/assets/f2d85723-033c-4b1a-81c3-2859dc698205) (Mage): ![Gamble (Scroll)](https://github.com/user-attachments/assets/06e18a33-c892-419c-af30-822aa8887606) Gamble\
+![B-White](https://github.com/user-attachments/assets/1fb7e34a-058f-4151-b874-b2d9668abcfc) (Halberdier): ![Chest Key](https://github.com/user-attachments/assets/7ebedfb9-e2ef-412b-88d1-92312587bc16) Chest Key\
+![C-White](https://github.com/user-attachments/assets/98dc796c-dfc3-4c23-a1af-c2e949ae8c75) (Archer): ![Chest Key](https://github.com/user-attachments/assets/8efc3bc6-f13e-45a1-b265-9119ee39c99b) Chest Key
 
 **Notable Steals**\
-![D-White](https://github.com/user-attachments/assets/169c12f9-0c2d-4ac2-8a9e-38ca726c330c) (Fighter) - ![Hand Axe](https://github.com/user-attachments/assets/34df2688-90a6-42d6-803f-e1ff1ca29cf8) Hand Axe
+![D-White](https://github.com/user-attachments/assets/169c12f9-0c2d-4ac2-8a9e-38ca726c330c) (Fighter): ![Hand Axe](https://github.com/user-attachments/assets/34df2688-90a6-42d6-803f-e1ff1ca29cf8) Hand Axe
 
 #
 
-### Enemies
-
-**Units**\
-![B-Red](https://github.com/user-attachments/assets/fb95fa0f-ddeb-4a31-a383-238f448d37a3) Kimaarsi\
-![D-Red](https://github.com/user-attachments/assets/134af54e-a07b-46bd-b964-77c07fb9bb59) Devdan (Can be recruited by talking to him with Soren, or Mist, or Rolf, or Sothe, or Tormod)\
-2x Fighters\
-11x Myrmidons\
-2x Archers\
-1x Sniper\
-2x Soldiers\
-3x Knights\
-5x Mages\
-2x Priest
-
-**Reinforcements**\
+**Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/4f54a101-6d88-46ca-be4c-472050775aaf) Turn 5:\
 1x Thief, near Devdan;\
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/ac554674-a935-4eb8-9189-5f726cbb376b) Turn 7:\
@@ -3317,6 +3304,8 @@ When viewing the base conversation "Stefan", and selecting "Yes" - ![Occult Scro
 2x Soldiers, same as the previous one;\
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/87c3d417-fbb2-4ce3-9e03-22f4467bff87) Turn 9:\
 1x Archer, 1x Soldier, near Devdan.
+
+#
 
 **Boss**
 
@@ -3334,7 +3323,7 @@ When viewing the base conversation "Stefan", and selecting "Yes" - ![Occult Scro
 
 #
 
-### Achievements
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460381.png">
 
@@ -3352,8 +3341,7 @@ _Clear 'The Atonement'_
 
 #
 
-### Guide
-
+**Guide**\
 You need to get to the left side of the map as fast as possible, before the Thief appears and gets to the door to the tresure's room. Your mounted Knights will do the job, naturally, but you'll also need someone who can recruit Devdan who is near there. Many units can recruit him, so just remember to deploy them and to bring them with you with your mounted units.
 
 Recruiting him will also earn you the achievement [Polite and Well Mannered!](https://retroachievements.org/achievement/394909)
@@ -3384,19 +3372,19 @@ _Clear 'The Atonement'_
 
 ## Chapter 17: Day Breaks
 
-### Map 1
+### Stage 1
 
-![Map 17-1](https://github.com/user-attachments/assets/a60b6093-44bb-47f5-a95f-ffd828f281f3)
+<img width="60%" height="60%" src="https://github.com/user-attachments/assets/a60b6093-44bb-47f5-a95f-ffd828f281f3">
 
-### Map 2
+### Stage 2
 
-![Map 17-2](https://github.com/user-attachments/assets/edef0c8c-5abc-404e-bf31-7a01d9caa969)
+<img width="60%" height="60%" src="https://github.com/user-attachments/assets/edef0c8c-5abc-404e-bf31-7a01d9caa969">
 
-### Map 3
+### Stage 3
 
-![Map 17-3](https://github.com/user-attachments/assets/370a24db-e106-43c6-a16f-40bd81844d4c)
+<img width="60%" height="60%" src="https://github.com/user-attachments/assets/78fd6300-fef8-41c8-b49e-1386fcd26523">
 
-### Map 4
+### Stage 4
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460511.png">
 
