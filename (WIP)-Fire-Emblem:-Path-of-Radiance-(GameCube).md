@@ -1279,7 +1279,7 @@ None
 **Max Units**\
 1 (Ike, Obligatory)
 
-**Allies**\
+**Ally**\
 None
 
 #
@@ -1379,7 +1379,7 @@ Clear the chapter in 3 turns or less: 200 BEXP (-10 EXP penalty for each extra t
 **Max Units**\
 4 (Ike, Titania, Boyd, Oscar, Obligatory)
 
-**Allies**\
+**Ally**\
 None
 
 #
@@ -1467,7 +1467,7 @@ Clear the chapter in 5 turns or less: 200 BEXP (-10 penalty for each extra turn)
 **Max Units**\
 4 (Ike, Boyd, Oscar, Rhys, Obligatory) + 1 (Titania, Reinforcement)
 
-**Allies**\
+**Ally**\
 None
 
 #
@@ -1553,7 +1553,7 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 **Max Units**\
 4 (Ike, Titania, Shinon, Gatrie, Obligatory)
 
-**Allies**\
+**Ally**\
 ![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia (Appears when crossing halwfay through the map, designated by the green line)
 
 #
@@ -1643,7 +1643,7 @@ Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 **Max Units**\
 6 (Ike, Titania, Rhys, Shinon, Gatrie, Soren, Obligatory)
 
-**Allies**\
+**Ally**\
 None
 
 #
@@ -1733,7 +1733,7 @@ None
 **Max Units**\
 8 (Ike, Titania, Boyd, Oscar, Rhys, Shinon, Gatrie, Soren, Obligatory)
 
-**Allies**\
+**Ally**\
 None
 
 #
@@ -1858,7 +1858,7 @@ Player units escape through the escape point: 10 BEXP per unit
 **Max Units**\
 6 (Ike, Titania, Boyd, Oscar, Soren, Rhys, Obligatory)
 
-**Allies**\
+**Ally*\
 None
 
 #
@@ -1967,7 +1967,7 @@ Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 **Max Units**\
 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, appearing alongside enemy reinforcement) + 1 (Mia, upon being recruited)
 
-**Allies**\
+**Ally**\
 ![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Mia (appears at end of turn 1, can be recruited by talking to her with Ike)
 
 #
@@ -2085,7 +2085,7 @@ For each unit not deployed: 50 BEXP
 **Max Units**\
 6 + 1 (Ilyana, upon being recruited)
 
-**Allies**\
+**Ally**\
 None
 
 #
@@ -2231,7 +2231,7 @@ Clear the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 **Max Units**\
 8 + 2 (Mist and Rolf, recruited in the first turn) + 1 (Marcia, upon being recruited)
 
-**Allies**\
+**Ally**\
 ![M-Green](https://github.com/user-attachments/assets/8d924713-3993-42c6-80b1-bbdcbe24730d) Marcia (Appears on turn 3 if she talked with Ike on Chapter 3; Can be recruited by talking to her with Ike)\
 ![L-Yellow](https://github.com/user-attachments/assets/e3dd6c77-5c81-49d9-95ae-cf230d4cc4a5) Lethe (Recruited at the end of the chapter if she survives)\
 ![M-Yellow](https://github.com/user-attachments/assets/9215f418-2e17-42a7-b26c-8e9d12168d83) Mordecai (Recruited at the end of the chapter if he survives)
@@ -2369,7 +2369,7 @@ Clear the Chapter: 50 BEXP
 **Max Units**\
 9
 
-**Allies**\
+**Ally**\
 ![S-Green](https://github.com/user-attachments/assets/888c10ef-d6d3-4944-91d1-fce9b7ab036e) Sephiram\
 ![B-Green](https://github.com/user-attachments/assets/9a60d21a-7015-46b6-ac10-4d92fb5835d1) Brom (Can be recruited by being talked with Ike, becomes a yellow unit)\
 ![K-Green](https://github.com/user-attachments/assets/3c62b883-4e9d-4606-b8c0-ceb2ef244abf) Kieran (Doesn't need to be talked to, and will be recruited at the end of chapter)\
@@ -2521,7 +2521,7 @@ Clear the chapter: 50 BEXP
 **Max Units**\
 13 + 1 (Zihark, upon being recruited)
 
-**Allies**\
+**Ally**\
 None
 
 #
@@ -2657,7 +2657,7 @@ Clear the chapter in 9 turns or less: 200 BEXP (-20 for each extra turn)
 **Max Units**\
 10 + 1 (Jill, upon being recruited)
 
-**Allies**\
+**Ally**\
 ![J-Green](https://github.com/user-attachments/assets/d3becf08-0088-406d-bae0-56fe4d1b0cd4) Jill (Appears on turn 3 if she was not killed in Chapter 11; Can be recruited by talking to her with Ike)
 
 #
@@ -2779,28 +2779,33 @@ _Clear 'A Strange Land'_
 
 ## Chapter 13: A Guiding Wind
 
-### Map
-
 ![Map 13](https://github.com/user-attachments/assets/0ee6b7ea-68c6-4bfa-8fca-6ab9fe507b00)
 
-**Objective**: Defend for 10 Turns\
-**Defeat**: Ike Dies, Enemy seizes location
+#
+
+**Conditions**\
+Objective: Defend for 10 Turns\
+Defeat: Ike Dies, Enemy seizes location
+
+**Ally**\
+Mercenaries: 12 + 2 (Astride and Gatrie, upon being recruited)
+
+**Other**\
+![A-Green](https://github.com/user-attachments/assets/f404f8d4-0280-4061-9ed2-a408b3d62a98) Astrid (Can be recruited by talking to her with Ike)\
+![G-Green](https://github.com/user-attachments/assets/ea2656a4-44b3-4bf9-8eea-7d9ccddbb483) Gatrie (Can be recruited by talking to him with Astrid)\
+4x Soldiers
+
+**Enemies**\
+![B-Red](https://github.com/user-attachments/assets/b5ab5622-ad13-443f-93e5-2a6a996dc82f) Norris\
+24x Army
+
+#
 
 **Bonus EXP**\
 For each unit not deployed: 50 BEXP\
 Clear the chapter: 100 BEXP
 
-**Max Units**\
-12 + 2 (Astride and Gatrie, upon being recruited)
-
-**Allies**\
-![A-Green](https://github.com/user-attachments/assets/f404f8d4-0280-4061-9ed2-a408b3d62a98) Astrid (Can be recruited by talking to her with Ike)\
-![G-Green](https://github.com/user-attachments/assets/ea2656a4-44b3-4bf9-8eea-7d9ccddbb483) Gatrie (Can be recruited by talking to him with Astrid)\
-4x Soldiers
-
 #
-
-### Items
 
 **Treasures**\
 ![1-White](https://github.com/user-attachments/assets/8f120863-df93-4722-9166-a523612c0145) (Chest) - ![Killer Bow](https://github.com/user-attachments/assets/76d1c95a-aeda-4ffc-aa4b-83dc44b65806) Killer Bow\
@@ -2811,28 +2816,14 @@ Clear the chapter: 100 BEXP
 ![6-White](https://github.com/user-attachments/assets/3d5f69b1-4315-4e15-81ca-8070c6262ac4) (Chest) - ![Energy Drop](https://github.com/user-attachments/assets/422c4486-93a8-4b76-a771-a933639c658c) Energy Drop\
 ![7-White](https://github.com/user-attachments/assets/05b286fa-582f-42bc-963e-8e490d9fdf32) (Chest) - ![Speedwing](https://github.com/user-attachments/assets/3d64d912-2f5a-4881-93b5-04559c02e1b3) Speedwing
 
-**Dropped by Enemies**\
+**Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/8e563b18-ff95-4e36-9c08-5e62d2a90acd) (Norris) - ![Longbow](https://github.com/user-attachments/assets/daeef958-7770-4987-8bc9-e60ff630d4bd) Longbow\
 ![A-White](https://github.com/user-attachments/assets/4f28d1b2-b212-4629-9248-55f31fe350e7) (Raven) - ![Coin](https://github.com/user-attachments/assets/6d3fd5a5-5024-465d-80bd-6bde30fab43c) Coin\
 ![B-White](https://github.com/user-attachments/assets/a15da5b1-f08f-487f-822e-8b3214ab4199) (Raven) - ![Coin](https://github.com/user-attachments/assets/13528951-04d3-4810-b557-18300da04877) Coin
 
-**Notable Steals**\
-None
-
 #
 
-### Enemies
-
-**Units**\
-![B-Red](https://github.com/user-attachments/assets/b5ab5622-ad13-443f-93e5-2a6a996dc82f) Norris\
-7x Soldiers\
-3x Halberdiers\
-6x Myrmidons\
-2x Fighters\
-3x Archers\
-3x Mages
-
-**Reinforcements**\
+**Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/86a46fbb-e10a-401a-a2f9-08ab1fe4a1ee) Turn 5:\
 2x Ravens\
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/ddc0deaf-75fd-47b6-aa8b-4f9dab853b57) Turn 5, before the enemy phase:\
@@ -2841,6 +2832,8 @@ None
 2x Ravens\
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/95045eaa-7736-47e6-8fcb-8475179d9057) Turn 9:\
 2x Ravens
+
+#
 
 **Boss**
 
@@ -2858,7 +2851,7 @@ None
 
 #
 
-### Achievements
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460431.png">
 
@@ -2890,8 +2883,7 @@ _Clear 'A Guiding Wind' on Hard difficulty and make your way into Begnion_
 
 #
 
-### Guide
-
+**Guide**\
 It is suggested to do [The True Lord of Begnion](https://retroachievements.org/achievement/394895) before anything else in this chapter, for the same reason as the other achievement similiar to this one: the amount of BEXP you get in this chapter by deploying Ike only is vastly inferior to the EXP that you can get killing all the enemies on the map. Create a save before starting the map to reload later.
 
 At this point, Ike should be, or at the least close to, level 20. If he is not, you can give him some BEXP, just for the achievement. Other than this, give him 2 or more Vulneraries to heal, and optionally an Iron Sword, to diminish the number of enemies.
@@ -2969,59 +2961,48 @@ _Clear 'A Guiding Wind' on Hard difficulty and make your way into Begnion_
 
 ## Chapter 14: Training
 
-### Map
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/0404aed8-ce58-489b-b206-93da8b7ef194">
 
-![Map 14](https://github.com/user-attachments/assets/0404aed8-ce58-489b-b206-93da8b7ef194)
+#
 
-**Objective**: Defeat Boss\
-**Defeat**: Ike Dies
+**Conditions**\
+Victory: Defeat Boss\
+Defeat: Ike Dies
+
+**Ally**\
+Mercenaries: 13 + 1 (Makalov, upon being recruited)
+
+**Enemies**\
+![B-Red](https://github.com/user-attachments/assets/a69e2e62-dce1-4c3d-b01a-05d461375f91) Gashilama\
+![M-Red](https://github.com/user-attachments/assets/4d301fd5-9c5c-4b64-aede-091120ad6aa8) Makalov (Can be recruited by talking to him with Marcia)\
+20x Peddler
+
+#
 
 **Bonus EXP**\
 Clear the chapter in 5 turns or less: 300 BEXP (-30 for each extra turn)\
 Clear the chapter: 100 BEXP
 
-**Max Units**\
-13 + 1 (Makalov, upon being recruited)
-
-**Allies**\
-None
-
 #
-
-### Items
 
 **Treasures**\
 ![1-White](https://github.com/user-attachments/assets/e3ccd59c-b797-46f5-835f-1beed01c54f3) (Building) - ![Spirit Dust](https://github.com/user-attachments/assets/fa3b02fd-798c-4228-94f9-8d7958e0443f) Spirit Dust\
 ![2-White](https://github.com/user-attachments/assets/afafaec2-a934-4fac-b6d8-120bb79adcfd) (Building) - ![Vantage (Skill)](https://github.com/user-attachments/assets/e4c4cc45-99fa-4bed-acf0-a0f3452357b5) Vantage\
 ![3-White](https://github.com/user-attachments/assets/ab9af707-7714-4e02-bfcb-ed446287de8a) (Building) - ![Secret Book](https://github.com/user-attachments/assets/8024ff32-413d-43db-8380-c615cfae3c71) Secret Book
 
-**Dropped by Enemies**\
+**Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/a69e2e62-dce1-4c3d-b01a-05d461375f91) (Gashilama) - ![Killer Axe](https://github.com/user-attachments/assets/e8d086b5-ad13-492c-a1bb-c1b61b254a33) Killer Axe\
 ![M-Red](https://github.com/user-attachments/assets/4d301fd5-9c5c-4b64-aede-091120ad6aa8) (Makalov) - ![Red Gem](https://github.com/user-attachments/assets/dbe8675f-740c-40cc-92c1-8e924692f101) Red Gem (If you kill him)\
 ![A-White](https://github.com/user-attachments/assets/6dbac436-cc90-4c57-8893-b776f4e3687a) (Lance Knight) - ![Laguz Lance](https://github.com/user-attachments/assets/39748a97-bd3a-4d55-9bf3-f9591b965e53) Laguz Lance\
 ![B-White](https://github.com/user-attachments/assets/b89fe5bd-0cc2-445f-b747-1ff784c0d9f7) (Archer) - ![Laguz Bow](https://github.com/user-attachments/assets/74074d52-85ba-410b-a398-1a4f0e126f3d) Laguz Bow
 
-**Notable Steals**\
-None
-
 #
 
-### Enemies
-
-**Units**\
-![B-Red](https://github.com/user-attachments/assets/a69e2e62-dce1-4c3d-b01a-05d461375f91) Gashilama\
-![M-Red](https://github.com/user-attachments/assets/4d301fd5-9c5c-4b64-aede-091120ad6aa8) Makalov (Can be recruited by talking to him with Marcia)\
-7x Bandits\
-6x Fighters\
-1x Myrmidon\
-2x Archers\
-1x Lance Knight\
-1x Sword Knight\
-2x Mage
-
-**Reinforcements**\
+**Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/50aff8e6-77a9-41a7-9bfc-03e92c2167b8) When crossing the yellow line:\
 2x Tigers, next to the boss
+
+#
 
 **Boss**
 
@@ -3039,7 +3020,7 @@ None
 
 #
 
-### Achievements
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460375.png">
 
@@ -3057,8 +3038,7 @@ _Clear 'Training'_
 
 #
 
-### Guide
-
+**Guide**\
 If you're playing on Hard Mode, this map will have Fog of War, and will again require you to be very cautious about where you're positioning your units. Just like it was said in Chapter 5, have your most resistant units in the front, and move forward while protecting your most fragile units, or they may be attacked by enemies hidden in the fog. Further more, there are two units who have equipped Laguz weapons and Mages weilding Fire tomes, making it risky to just blindly move in certain sposts on the map for your Laguz.
 
 To the top-left side of the map is Makalov, who can be recruited with Marcia, but can also attack her when in range. Make sure that you are out of his range to not make him attack, and that anybody in his range won't accidentally kill him. Consider also killing some of the enemies near him, if you want to be safe. Once recruited with Marcia, you'll earn [Stupid Brother](https://retroachievements.org/achievement/394902).
@@ -3085,12 +3065,22 @@ _Clear 'Training'_
 
 ## Chapter 15: The Feral Frontier
 
-### Map
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/64735193-029a-4c4d-884c-c100d2e5f538">
 
-![Map 15](https://github.com/user-attachments/assets/64735193-029a-4c4d-884c-c100d2e5f538)
+#
 
-**Objective**: Defeat boss\
-**Defeat**: Ike dies
+**Conditions**\
+Objective: Defeat boss\
+Defeat: Ike dies
+
+**Ally**\
+Mercenaries: 14
+
+**Enemies**\
+![B-Red](https://github.com/user-attachments/assets/69c35c5e-da2b-4213-9dde-7e40f9d40ee2) Muarim\
+19x Rebels
+
+#
 
 **Bonus EXP**\
 Clear the chapter in 7 turns or less: 300 BEXP (-30 for each extra turn)\
@@ -3098,15 +3088,7 @@ For each enemy Laguz alive: 40 BEXP\
 If all the Laguz enemies are alive (except boss): 400 BEXP\
 Clear the chapter: 100 BEXP
 
-**Max Units**\
-14
-
-**Allies**\
-None
-
 #
-
-### Items
 
 **Treasures**\
 All Treasures requires any unit to step on the designated zone of the items for a chance to find them. Thieves/Assassins are guaranteed to find them.\
@@ -3120,25 +3102,7 @@ All Treasures requires any unit to step on the designated zone of the items for 
 ![8-White](https://github.com/user-attachments/assets/636a9681-b8ac-447e-97c9-0b16e187d223) (Sand) - ![Statue Fragment](https://github.com/user-attachments/assets/fab0f634-0a13-4ea3-a3e0-4aca01df27fa) Statue Fragment\
 ![9-White](https://github.com/user-attachments/assets/a825824a-a9f3-488d-924d-65fc6ed39201) (Sand) - ![White Gem](https://github.com/user-attachments/assets/ab088880-018f-45bc-9b58-30e3442367c6) White Gem
 
-**Dropped by Enemies**\
-None
-
-**Notable Steals**\
-None
-
 #
-
-### Enemies
-
-**Units**\
-![B-Red](https://github.com/user-attachments/assets/69c35c5e-da2b-4213-9dde-7e40f9d40ee2) Muarim\
-10x Cats\
-4x Tigers\
-2x Hawks\
-3x Ravens
-
-**Reinforcement**\
-None
 
 **Boss**
 
@@ -3156,7 +3120,7 @@ None
 
 #
 
-### Achievements
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460509.png">
 
@@ -3188,8 +3152,7 @@ _Clear 'The Feral Frontier' after obtaining all the desert treasures_
 
 #
 
-### Guide
-
+**Guide**\
 It is not suggested to do everything in one go here, as that would require units to have specific stats and promotion, and a precise plan to make it happen. To make things simpler, you may make a save before entering the map, find all of the treasures in the map, recruit Stefan, and clearing the map as usual; then reload the save, clearing the map again by defeating Muarim only, while also finding any items you're interested and recruiting Stefan. This way, you won't need much preparation for this, making this more possible based on the units' stats and equipment.
 
 To recruit Stefan, you need to move either Lethe or Mordecai to the green space to the top-right of the map, triggering an encounter with him. You can not drop either of them in the space, they need to move in that space for the scene to happen. If you were to move anyone else in that space, you will only get his weapon, the Vague Katti. After the scene, you'll recruit him, and earn the achievement [Hidden Swordsmaster](https://retroachievements.org/achievement/394907).
@@ -3253,14 +3216,16 @@ _Clear 'The Feral Frontier' after obtaining all the desert treasures_
 
 ## Chapter 16: The Atonement
 
-<img width="60%" height="60%" src="https://github.com/user-attachments/assets/f922af72-bf3b-44f0-b174-d683aa215bb2">
+<img width="80%" height="80%" src="https://github.com/user-attachments/assets/f922af72-bf3b-44f0-b174-d683aa215bb2">
+
+#
 
 **Conditions**\
 Victory: Seize\
 Defeat: Ike dies
 
-**Allies**\
-Player units: 11 + 1 (Devdan, upon being recruited)
+**Ally**\
+Mercenaries: 11 + 1 (Devdan, upon being recruited)
 
 **Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/fb95fa0f-ddeb-4a31-a383-238f448d37a3) Kimaarsi\
@@ -3284,7 +3249,7 @@ When viewing the base conversation "Stefan", and selecting "Yes" - ![Occult Scro
 ![5-White](https://github.com/user-attachments/assets/2c5bd64c-581e-4b0e-a44c-78e131982e1e) (Chest): ![Bolting](https://github.com/user-attachments/assets/be549692-d897-4b85-8f45-223b45f81d49) Bolting\
 ![6-White](https://github.com/user-attachments/assets/d76c868d-48ab-40e8-bdca-4194f385140c) (Chest): ![Physic](https://github.com/user-attachments/assets/8302b0f7-0542-455f-83d3-123cf05b0e7f) Physic
 
-**Dropped by Enemies**\
+**Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/f5c3b78e-dbdc-4125-a987-41165b3174e7) (Kimaarsi): ![Spear](https://github.com/user-attachments/assets/d727700a-0e02-42ae-a810-8581ae232782) Spear\
 ![A-White](https://github.com/user-attachments/assets/f2d85723-033c-4b1a-81c3-2859dc698205) (Mage): ![Gamble (Scroll)](https://github.com/user-attachments/assets/06e18a33-c892-419c-af30-822aa8887606) Gamble\
 ![B-White](https://github.com/user-attachments/assets/1fb7e34a-058f-4151-b874-b2d9668abcfc) (Halberdier): ![Chest Key](https://github.com/user-attachments/assets/7ebedfb9-e2ef-412b-88d1-92312587bc16) Chest Key\
@@ -3374,15 +3339,15 @@ _Clear 'The Atonement'_
 
 ### Stage 1
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/a60b6093-44bb-47f5-a95f-ffd828f281f3">
+<img width="40%" height="40%" src="https://github.com/user-attachments/assets/a60b6093-44bb-47f5-a95f-ffd828f281f3">
 
 ### Stage 2
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/edef0c8c-5abc-404e-bf31-7a01d9caa969">
+<img width="40%" height="40%" src="https://github.com/user-attachments/assets/edef0c8c-5abc-404e-bf31-7a01d9caa969">
 
 ### Stage 3
 
-<img width="80%" height="80%" src="https://github.com/user-attachments/assets/78fd6300-fef8-41c8-b49e-1386fcd26523">
+<img width="40%" height="40%" src="https://github.com/user-attachments/assets/78fd6300-fef8-41c8-b49e-1386fcd26523">
 
 ### Stage 4
 
