@@ -1667,56 +1667,44 @@ _Clear 'Roadside Battle'_
 
 ## Chapter 5: Flight!
 
-### Map
-
 ![Map 5](https://github.com/user-attachments/assets/85036083-a911-41a4-afac-e3ad7e34d3c5)
 
-**Objective**: Defend for 6 turns\
-**Defeat**: Ike dies, Enemy seizes location
+#
 
-**Bonus EXP**\
-None
+**Conditions**\
+Victory: Defend for 6 turns\
+Defeat: Ike dies; enemy seizes location
 
-**Max Units**\
-8 (Ike, Titania, Boyd, Oscar, Rhys, Shinon, Gatrie, Soren, Obligatory)
+#
 
 **Ally**\
-None
+Mercenaries: 8 (Ike, Titania, Boyd, Oscar, Rhys, Shinon, Gatrie, Soren, Obligatory)
 
-#
-
-### Items
-
-**Treasures**\
-None
-
-**Dropped by Enemies**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Dakova) - ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Torch](https://github.com/user-attachments/assets/321ceb96-9d9f-4c96-82df-b96fb9ea6872) Torch\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hammer](https://github.com/user-attachments/assets/c7cbd707-7fa6-42e3-98fb-14cdb0500758) Hammer\
-![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Sword Knight) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary\
-![D - White](https://github.com/user-attachments/assets/7a50cb23-9621-4ccf-8426-80217e9f466a) (Myrmidon) - ![Iron Blade](https://github.com/user-attachments/assets/958bb1fe-9675-4ac8-8ecc-76bb23c742cc) Iron Blade
-
-**Notable Steals**\
-None
-
-#
-
-### Enemies
-
-**Units**\
+**Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova\
-7x Soldiers\
-2x Myrmidons\
-2x Fighters\
-3x Archers\
-2x Sword Knights\
-2x Lance Knights
+18x Army
 
-**Reinforcements**\
-![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) On turn 4 and 5:\
-3x Soldiers to the south;\
-1x Soldier and 1x Archer to the west.
+#
+
+**Enemy Drops**\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova: ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) Soldier: ![Torch](https://github.com/user-attachments/assets/321ceb96-9d9f-4c96-82df-b96fb9ea6872) Torch\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) Fighter: ![Hammer](https://github.com/user-attachments/assets/c7cbd707-7fa6-42e3-98fb-14cdb0500758) Hammer\
+![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) Sword Knight: ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary\
+![D - White](https://github.com/user-attachments/assets/7a50cb23-9621-4ccf-8426-80217e9f466a) Myrmidon: ![Iron Blade](https://github.com/user-attachments/assets/958bb1fe-9675-4ac8-8ecc-76bb23c742cc) Iron Blade
+
+#
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) Turn 4:\
+3x Soldiers, to the south;\
+1x Soldier, 1x Archer, to the west.
+![Reinforcement - Orange](https://github.com/user-attachments/assets/c685b102-543f-441c-bf84-eb785f9ce779) Turn 5:\
+3x Soldiers, to the south;\
+1x Soldier, 1x Archer, to the west.\
+Same reinforcement as the previous one.
+
+#
 
 **Boss**
 
@@ -1734,7 +1722,7 @@ None
 
 #
 
-### Achievements
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460349.png">
 
@@ -1753,8 +1741,7 @@ _Clear 'Flight!' after killing Dakova_
 
 #
 
-### Guide
-
+**Guide**\
 Because we are playing on hard difficulty, this map will have fog of war, meaning parts of the maps will be obscured to you, and enemies will be hidden. If you move a unit to where one of the hidden enemies are located, the unit will stop in front of them and end immediately their move. Units will let you see a bit of the map for a certain distance, with Thiefs giving you a wider vision of the map. Bear in mind that enemy units will still move inside the fog of war, so be careful who you're moving. Move units that can safely move forward (Knights for example), and don't put your most fragile units in danger.
 
 The objective of the map is to not let any enemy unit move towards the location for 6 turns. Almost all of the enemy units will move towards this location to try to capute it. You don't need to kill all of the enemies to finish the chapter, which typically in this type of map has many of them rushing in, with also reinforcements at different intervals. You need to just make sure nobody caputers the green point on the map under the allocated amount of turns.
@@ -1791,51 +1778,40 @@ _Clear 'Flight!'_
 
 ## Chapter 6: A Brief Diversion
 
-### Map
-
 ![Map 6](https://github.com/user-attachments/assets/57db2924-8111-4642-9686-b0385c32b655)
 
-**Objective**: Escape\
-**Defeat**: Ike dies
+#
+
+**Conditions**\
+Victory: Escape\
+Defeat: Ike dies
+
+#
 
 **Bonus EXP**\
 Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 Player units escape through the escape point: 10 BEXP per unit
 
-**Max Units**\
-6 (Ike, Titania, Boyd, Oscar, Soren, Rhys, Obligatory)
+#
 
-**Ally*\
-None
+**Ally**\
+Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Soren, Rhys, Obligatory)
+
+**Enemy**\
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Emil\
+23x Army
 
 #
 
-### Items
-
 **Treasures**\
-Clear the chapter with Rhys alive - ![Mend](https://github.com/user-attachments/assets/795a6c5c-5f24-46e8-b272-e6463562670f) Mend (on Rhys' inventory)\
+Clear the chapter with Rhys alive: ![Mend](https://github.com/user-attachments/assets/795a6c5c-5f24-46e8-b272-e6463562670f) Mend (on Rhys' inventory)\
 
-**Dropped by Enemies**\
+**Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Emil) - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Lance Knight) - ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
 
 #
-
-### Enemies
-
-**Units**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Emil\
-9x Soldiers\
-2x Myrmidons\
-4x Archers\
-2x Knights\
-2x Axe Knights\
-2x Mage\
-2x Priests
-
-**Reinforcements**\
-None
 
 **Boss**
 
@@ -1853,7 +1829,7 @@ None
 
 #
 
-### Achievements
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460351.png">
 
@@ -1871,8 +1847,7 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 
 #
 
-### Guide
-
+**Guide**\
 This is an escape map. To complete it, Ike needs to reach the yellow square and escape. It doesn't matter if no enemy units are killed or if some are remaining. However, you do get some BEXP if you also let your other units escape the map, as you should try to do, once you made sure to get everything or every enemy unit is killed to get the most EXP.
 
 This chapter has the particularity where enemies won't be moving towards you until you move out of the thicket. You can take this opportunity to move to a better position based on what bridge you want to take. It doesn't really matter, but the left path has fewer enemies to kill, which can give you more breathing space for the rest and the ones around the boss (boss doesn't move even if you're near).
@@ -1901,57 +1876,54 @@ _Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your 
 
 ## Chapter 7: Shades of Evil
 
-### Map
-
 ![Map 7](https://github.com/user-attachments/assets/609775e2-91a5-443e-9195-d799c61cfee2)
 
-**Objective**: Rout Enemy\
-**Defeat**: Ike dies
+#
+
+**Conditions**\
+Victory: Rout Enemy\
+Defeat: Ike dies
+
+#
 
 **Bonus EXP**\
 Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
-**Max Units**\
-6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, appearing alongside enemy reinforcement) + 1 (Mia, upon being recruited)
-
-**Ally**\
-![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Mia (appears at end of turn 1, can be recruited by talking to her with Ike)
-
 #
 
-### Items
+**Ally**\
+Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, appearing alongside enemy reinforcement) + 1 (Mia, upon being recruited)
+
+**Other**\
+![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Mia (Appears at end of turn 1; can be recruited by talking to her with Ike)
+
+**Enemy**\
+21x Army
+
+#
 
 **Treasures**\
 ![1-White](https://github.com/user-attachments/assets/0bf2eb4f-615d-4354-b217-f0d46e5dce3f) (Chest) - ![Armorslayer](https://github.com/user-attachments/assets/5539c3a3-5146-4bef-b147-deb7a137d76d) Armorslayer\
 ![2-White](https://github.com/user-attachments/assets/57635474-afaa-4643-9f24-4c1a0c5bc8d7) (Chest) - ![Ward](https://github.com/user-attachments/assets/d1295674-dff3-4663-ad08-12211e2241f3) Ward\
 ![3-White](https://github.com/user-attachments/assets/86de8e7a-abad-41eb-aa25-8dbb9a903a89) (Chest) - ![Miracle (Scroll)](https://github.com/user-attachments/assets/cfad76e5-b234-4073-9e52-a65434fd1496) Miracle
 
-**Dropped by Enemies**\
+**Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Baulmer) - ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band (Available only if you've beaten the game once)\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
 ![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) (Mage) - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire
 
-**Notable Steals**\
-None
-
 #
 
-### Enemies
-
-**Units**\
-11x Soldiers\
-5x Knights\
-2x Fighter\
-3x Archer
-
-**Reinforcements**\
+**Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/df5e164f-eedc-4da5-932a-fe550364a55b) Turn 2:\
 1x Thief, on the lower-left side of the map.\
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/7ef8d136-7a2a-49f3-b93d-74bdae0d0829) When moving towards the top part of the map, designated by the orange line:\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer, 2x Myrmidons, 1x Knight, 1x Priest on the north edge of the map;\
 1x Soldier and 1x Mage, both to the south and to the lower-left side of the map;\
 2x Knights to the left side of the map; 
+
+#
 
 **Boss**
 
@@ -1971,7 +1943,7 @@ None
 
 #
 
-### Achievements
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460418.png">
 
@@ -1989,8 +1961,7 @@ _Clear 'Shades of Evil'_
 
 #
 
-### Guide
-
+**Guide**\
 This map will have many Soldiers and also a bunch of Knights on the map. They can get a bit overwhelming even for Titania, so you have to take it one step at a time to eliminate all of them. Soren will help you against the Knights, since they have low RES, so will Boyd if you give him an Hammer. Make sure to not cross the orange line drawn on the map, or even more units will appear, including Mages that can be dangerous to your units with low RES (Boyd, Ike).
 
 The first reinforcement happens after turn 1, which is a lone Thief to the lower-left side of the map. These units aren't exactly dangerous to you, but they can steal items contained in the Chests on the map, to then run away from the map with the items. You need to make sure to eliminate this thief, and Oscar and Titania are the only ones with enough Movement to reach it fast, although you need to make sure that the others catch up to them as soon as possible for assistance. You can also retrieve the items they hold by killing the thief, but you can only get one stolen item on them, and if they have two or more, the other items are lost.
@@ -2019,56 +1990,40 @@ _Clear 'Shades of Evil'_
 
 ## Chapter 8: Despair and Hope
 
-### Map
-
 ![Map 8](https://github.com/user-attachments/assets/894e0ac4-44f1-46c3-a96d-c28ba8d02d2e)
 
-**Objective**: Defend for 8 turns\
-**Defeat**: Ike dies, Enemy seizes location
+#
+
+**Conditions**\
+Victory: Defend for 8 turns\
+Defeat: Ike dies, Enemy seizes location
+
+#
 
 **Bonus EXP**\
 For each unit not deployed: 50 BEXP
 
-**Max Units**\
-6 + 1 (Ilyana, upon being recruited)
+#
 
 **Ally**\
-None
+Mercenaries: 6 + 1 (Ilyana, upon being recruited)
+
+**Enemy**\
+![B-Red](https://github.com/user-attachments/assets/1c055b35-abc3-4a47-b1b3-dfc3b661cb6b) Kamura\
+![I-Red](https://github.com/user-attachments/assets/451c9a70-08bc-41b9-b195-e5ea7de45fb1) Ilyana (Can be recruited by talking to her with Ike)\
+25x Army
 
 #
 
-### Items
-
-**Treasures**\
-None
-
-**Dropped by Enemies**\
+**Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/01e499f3-424d-4ef7-846e-ba15eb358dc9) (Kamura) - ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band\
 ![A-White](https://github.com/user-attachments/assets/3ab9bbae-4119-4ee8-9c3f-60068f9d3559) (Archer) - ![Longbow](https://github.com/user-attachments/assets/3967f55f-bcc0-499e-9701-a7de4aa826ce) Longbow\
 ![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) (Priest) - ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
 ![C-White](https://github.com/user-attachments/assets/544ea9cd-b1ab-423d-b24e-4ad413945697) (Priest) - ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
 
-**Notable Steals**\
-None
-
 #
 
-### Enemies
-
-**Units**\
-![B-Red](https://github.com/user-attachments/assets/1c055b35-abc3-4a47-b1b3-dfc3b661cb6b) Kamura\
-![I-Red](https://github.com/user-attachments/assets/451c9a70-08bc-41b9-b195-e5ea7de45fb1) Ilyana (Can be recruited by talking to her with Ike)\
-1x Fighter\
-4x Myrmidons\
-3x Archers\
-3x Soldiers\
-6x Knights\
-2x Lance Knights\
-2x Sword Knights\
-2x Axe Knights\
-2x Priests
-
-**Reinforcements**\
+**Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/1b3e8666-0436-4dfd-9907-2b4482bf464a) Turn 5:\
 2x Knights North;\
 2x Soldiers South-East, near the boss.\
@@ -2081,6 +2036,8 @@ None
 2x Lance Knights South-East, near the boss.\
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/71941385-f83a-4837-8f98-5fcc11cc5ba7) Turn 8:\
 1x Soldier and 1x Myrmidon East.
+
+#
 
 **Boss**
 
@@ -2100,7 +2057,7 @@ None
 
 #
 
-### Achievements
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460421.png">
 
@@ -2126,8 +2083,7 @@ _Clear 'Despair and Hope' using only Ike_
 
 #
 
-### Guide
-
+**Guide**\
 Make a save for this chapter, so that we can get one achievement out of the way, [Hero Training](https://retroachievements.org/achievement/394825).
 
 You want Ike as high level as possible, so that he survives all 8 turns. It doesn't really matter if he can't kill anyone, and you can even take off his weapons so that he doesn't waste their usage. To reliably resist for 8 turns, Ike would need to have at the least 10 or more points in DEF and SPD, which he should get at level 15 or so. If he has lower SPD, consider using a Speedwing on him, and also consider using a Seraph Robe to increase his HP to make him survive better. Naturally, do give him a multitude of Vulneraries (or the Elixir if you still have that) so he can heal himself. The defence point does heal him for 3 HP, which can be useful.
@@ -2470,7 +2426,7 @@ Mercenaries: 13 + 1 (Zihark, upon being recruited)
 **Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/364e79ef-1d6c-43c2-ad63-f4df862776e3) Mackoya\
 ![Z-Red](https://github.com/user-attachments/assets/c104a114-1904-4753-b57d-4ffa817b7292) Zihark (Can be recruited by talking to him with Lethe or Mordecai)\
-5x ![V-Red](https://github.com/user-attachments/assets/c7b763d9-ccba-45bd-bc7b-6fd9ac24871e) Vigilantes\
+![V-Red](https://github.com/user-attachments/assets/c7b763d9-ccba-45bd-bc7b-6fd9ac24871e) 5x Vigilantes\
 28x Army
 
 #
