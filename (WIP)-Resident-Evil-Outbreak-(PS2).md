@@ -3,7 +3,8 @@
 ![outbreak](https://github.com/RetroAchievements/guides/assets/59191719/12ace613-4f25-47b7-90fb-58bd75904f5f)
 
 > [!IMPORTANT]  
-> This guide is not intended to be a walkthrough on how to beat each scenario or the game itself, as there are multiple strategies depending on the character and difficulty. However, it will provide tips and videos to help you progress toward mastering the set.
+> 1. This guide is not intended to be a walkthrough on how to beat each scenario or the game itself, as there are multiple strategies depending on the character and difficulty. However, it will provide tips and videos to help you progress toward mastering the set.
+> 2. It's highly recommended to install the game on an <mark>HDD</mark> to improve **loading** times.
 
 #### About SP Items
 
@@ -52,6 +53,8 @@ Obtain all "Outbreak" Events [Infinity Allowed]</pre>
 </figure>
 
 <details><summary>Checklist</summary>
+
+[Visual guide](https://www.youtube.com/watch?v=ARD1LW6knRA)
 
 - [ ] Built barricade out of barrels.
 - [ ] Used the staff room key.
@@ -189,7 +192,7 @@ Obtain all "Outbreak" Events [Infinity Allowed]</pre>
 
 - B6F Security Center:
   - B4F Passage Door (Shutter 17): `A194`, `B482` or `D580`
-  - B5F Computer Room: `A375`, `C582` or `J126`
+  - B5F Computer Room: `C582`, `A375` or `J126`
 - B7F Chemical Storage: `0634`, `4509` or `9741`
 
 </details>
@@ -216,6 +219,8 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]</pre>
 </figure>
 
 <details><summary>Checklist</summary>
+
+[Visual guide](https://www.youtube.com/watch?v=8XF78y5k2VM)
 
 - [ ] Unlocked locker with lockpick.
 - [ ] Thawed frozen wrench.
@@ -372,6 +377,8 @@ Obtain all "The Hive" Events [Infinity Allowed]</pre>
 
 <details><summary>Checklist</summary>
 
+[Visual guide](https://www.youtube.com/watch?v=gxXVMHsxHm0)
+
 - [ ] Used blood pack.
 - [ ] Used nurse call button.
 - [ ] Turn on power to shutter.
@@ -505,8 +512,8 @@ Obtain all "The Hive" Events [Infinity Allowed]</pre>
 
 - 2F:
   - Room 204 (Puzzle Map): `No. 1 (Room 102)`, `No. 2 (Room 103)`, `No. 3 (Room 104)`, `No. 4 (Room 202)`
-  - Security Office: `0721`, `2287`, `5128` or `6354`
-- 1F Room 101: `BAE`, `DCH`, `GGF` or `JIA`
+  - Security Office: `0721`, `2287`, `6354` or `5128`
+- 1F Room 101: `DCH`, `JIA`, `BAE` or `GGF`
 
 </details>
 
@@ -531,6 +538,8 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 </figure>
 
 <details><summary>Checklist</summary>
+
+[Visual Guide](https://www.youtube.com/watch?v=VGlH2LJnwQs)
 
 - [ ] Unlocked safe in room 101.
 - [ ] Provided emergency power.
@@ -720,6 +729,8 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 </figure>
 
 <details><summary>Checklist</summary>
+
+[Visual Guide](https://www.youtube.com/watch?v=2Ef_cKYiDZw)
 
 - [ ] Set red jewel in stuffed moose.
 - [ ] Set blue jewel in stuffed moose.
