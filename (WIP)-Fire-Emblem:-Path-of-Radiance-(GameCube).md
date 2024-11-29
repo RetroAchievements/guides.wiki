@@ -2427,7 +2427,8 @@ Mercenaries: 13 + 1 (Zihark, upon being recruited)
 ![B-Red](https://github.com/user-attachments/assets/364e79ef-1d6c-43c2-ad63-f4df862776e3) Mackoya\
 ![Z-Red](https://github.com/user-attachments/assets/c104a114-1904-4753-b57d-4ffa817b7292) Zihark (Can be recruited by talking to him with Lethe or Mordecai)\
 ![V-Red](https://github.com/user-attachments/assets/c7b763d9-ccba-45bd-bc7b-6fd9ac24871e) 5x Vigilantes\
-28x Army
+1x Thief
+27x Army
 
 #
 
@@ -2690,11 +2691,12 @@ Mercenaries: 12 + 2 (Astride and Gatrie, upon being recruited)
 **Other**\
 ![A-Green](https://github.com/user-attachments/assets/f404f8d4-0280-4061-9ed2-a408b3d62a98) Astrid (Can be recruited by talking to her with Ike)\
 ![G-Green](https://github.com/user-attachments/assets/ea2656a4-44b3-4bf9-8eea-7d9ccddbb483) Gatrie (Can be recruited by talking to him with Astrid)\
-4x Soldiers
+4x Army
 
 **Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/b5ab5622-ad13-443f-93e5-2a6a996dc82f) Norris\
-24x Army
+22x Unknown
+2x Army
 
 #
 
