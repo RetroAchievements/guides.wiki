@@ -67,5 +67,5 @@ All the achievements in this game, at time of writing, are progression achieveme
 - 5612
 - 85139
 - 824635
-- (Okay, I'll admit it, I didn't bother solving this level, I just used the bomb that we've had since stage 1. Do the same thing if you have one! Otherwise... good luck!)
+- 58947
 - 597148
