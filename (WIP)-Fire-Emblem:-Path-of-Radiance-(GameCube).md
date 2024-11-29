@@ -2303,7 +2303,7 @@ Beginning of Chapter: 20.000 Gold\
 #
 
 **Enemy Reinforcements**\
-![Reinforcement - Yellow](https://github.com/user-attachments/assets/d4a66e48-e770-4860-a114-489977411d2b) If one of the allied units are in the enemies' attack range at the end of player turn:\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/d4a66e48-e770-4860-a114-489977411d2b) If one of the allied units are in the Soldier's attack range at the end of player's turn:\
 2x Soldiers, 1x Knight, 1x Archer, 2x Myrmidons South-West, near starting point;\
 2x Knights, 1x Soldier, 1x Mage East, near 2nd cage;\
 2x Knights, 3 Soldiers North, near escape point.
