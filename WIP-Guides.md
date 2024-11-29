@@ -24,6 +24,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |\~Hack~ Final Fantasy IV: Ultima|[Heavy WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Final-Fantasy-IV:-Ultima-(SNES))|[1072](https://retroachievements.org/game/1072)
+|EarthBound|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-EarthBound)|[264](https://retroachievements.org/game/264)
 
 
 ### Nintendo DS
