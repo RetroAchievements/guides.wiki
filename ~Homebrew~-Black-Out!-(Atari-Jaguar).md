@@ -18,7 +18,7 @@ For this guide I'll be using numerical notation for the levels. Each level consi
 
 # Achievements
 
-All the achievements in this game, at time of writing, are progression achievements for doing the main storyline. So simply by following this guide, you'll get a nice fairly straightforward mastery.
+All the achievements in this game, at time of writing, are progression achievements for doing the main storyline. So simply by following this guide, you'll get a nice fairly straight-forward mastery. Also keep in mind that you only have 10 (9) seconds per level, so you gotta be quick!
 
 # Walkthrough
 
