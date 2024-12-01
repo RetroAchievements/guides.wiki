@@ -94,4 +94,45 @@ Running away rarely worked for me, but can be done. I'd rather savescum before p
 |25|60000|-----|
 
 
+***
 
+
+# 4) Bestiary (WIP)
+## First Floor:
+
+### Evil Soldier 
+![obrazek](https://github.com/user-attachments/assets/ccf9dc9d-b597-4169-847d-4d0f73bb0a0c) \
+Health: 20 \
+Experience: 5 \
+Gold: 10
+
+### Orc
+![obrazek](https://github.com/user-attachments/assets/f5e9c4c7-9a3d-4a03-9175-2b96c0a8b3d5) \
+Health: 14 \
+Experience: 8 \
+Gold: 14
+
+### Goblin
+![obrazek](https://github.com/user-attachments/assets/aee8d32a-5f16-4796-9d78-8e0835805ec9)
+Health: 12 \
+Experience: 6 \
+Gold: 6
+
+### Amber Baruch
+![obrazek](https://github.com/user-attachments/assets/593c4ad9-26b4-4e99-aa2f-26c8b1836b72)
+Health: 13 \
+Experience: 6 \
+Gold: 10
+
+### Gas Cloud
+![obrazek](https://github.com/user-attachments/assets/6753aef1-11ac-45ba-92d5-2e759ee631ea)
+Health: 14 \
+Experience: 7 \
+Gold: 5
+
+
+### Sample
+
+Health: xx \
+Experience: x \
+Gold: x
