@@ -29,7 +29,7 @@ Be aware that if your account has been made recently and you receive an error up
    * [Achievement Block Templates](https://github.com/RetroAchievements/guides/wiki/Achievement-Block-Templates), loose achievement block templates if you prefer to create your own.
 6. Save the page. Remember that you can also save it if it's not finished yet, but if you do, please put **(WIP)** before the title of the game to indicate so!
 7. When the achievement guide is complete, please go to the directory of the game and add it to the table in alphabetical order. In the "Guide" column, use either "**Full**", "**[m]**", or anything else that describes your guide in a few words.
-8. **This point is for non-developers only.** Reach out to Nepiki, or make a post in the #site-cleanup channel on Discord to get your guide linked to the game page, as well as in the [Has RAguide](https://retroachievements.org/game/4637) hub.
+8. **This point is for non-developers only.** Reach out to Nepiki, or make a post in the #site-cleanup channel on Discord to get your guide linked to the game page, as well as in the [Has RAGuide](https://retroachievements.org/game/4637) hub.
 
 ## Directory
 List of platforms with guides:
