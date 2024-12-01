@@ -5,7 +5,7 @@
 3) Translations of most important screens (main town menu and battle menu)
 4) Experience Table
 5) Bestiary
-6) Shop
+6) Town Facilities
 7) Walkthrough
 
 ***
@@ -97,7 +97,7 @@ Running away rarely worked for me, but can be done. I'd rather savescum before p
 ***
 
 
-# 4) Bestiary (WIP)
+# 5) Bestiary (WIP)
 ## First Floor:
 
 ### Evil Soldier 
@@ -113,26 +113,39 @@ Experience: 8 \
 Gold: 14
 
 ### Goblin
-![obrazek](https://github.com/user-attachments/assets/aee8d32a-5f16-4796-9d78-8e0835805ec9)
+![obrazek](https://github.com/user-attachments/assets/aee8d32a-5f16-4796-9d78-8e0835805ec9) \
 Health: 12 \
 Experience: 6 \
 Gold: 6
 
 ### Amber Baruch
-![obrazek](https://github.com/user-attachments/assets/593c4ad9-26b4-4e99-aa2f-26c8b1836b72)
+![obrazek](https://github.com/user-attachments/assets/593c4ad9-26b4-4e99-aa2f-26c8b1836b72) \
 Health: 13 \
 Experience: 6 \
 Gold: 10
 
 ### Gas Cloud
-![obrazek](https://github.com/user-attachments/assets/6753aef1-11ac-45ba-92d5-2e759ee631ea)
+![obrazek](https://github.com/user-attachments/assets/6753aef1-11ac-45ba-92d5-2e759ee631ea) \
 Health: 14 \
 Experience: 7 \
 Gold: 5
 
 
 ### Sample
-
+ \
 Health: xx \
 Experience: x \
 Gold: x
+
+
+***
+
+# 6) Town Facilities
+|Weapon shop|SWORD|G|Attack|HELM|G|Defense|ARMOR|G|Defense|SHIELD|G|Defense|
+| -------- | ------- | ------- | -------- | ------- | ------- | -------- | ------- | ------- | -------- | ------- | ------- | ------- |
+||GOLD KNIFE|20|5|CAP|60|5|LEATHER ARMOR|70|5|BACKLER|60|5|
+||SHORT SWORD|500|10|SALET|700|6|CHAINMAIL|800|6|TARGE|700|6|
+||LONG SWORD|4000|20|BARBAT|5000|15|BREAST PLATE|6000|16|SQUTOOM|5000|15|
+||BLOAD SWORD|8000|30|FULL HELM|8000|18|PREIT ARMOR|10000|18|PAVEESE|8000|18|
+
+Temple: Regenerates HP and MP (1G per point) and tells you how much experience you need for the next level.
