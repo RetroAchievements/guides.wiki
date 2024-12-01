@@ -21,10 +21,11 @@ Does Difficulty Affect Achievements?: N/A
 ***
 
 # 2) Introduction
-This is not a hard RPG title to understand, but considering the maps are kinda impossible to find, there is no minimap or item inventory (afaik) and the enemies kill you super easily.
-This guide will not have levels and equipment needed to progress, since I don't remember those. Just try progressing if you die, load your save, grind for new level/item and try again.
-There is no good grind spot, just go where you don't die, find long hallway and run backwards, forward.
-Also it's fully in Japanese, which can be a problem.
+This is not a hard RPG title to understand, but considering the maps are kinda impossible to find, there is no minimap or item inventory (afaik) and the enemies kill you super easily. \
+Also this guide is made for PC-8801 version, but it should apply to PCE as well. \
+This guide will not have levels and equipment needed to progress, since I don't remember those. Just try progressing if you die, load your save, grind for new level/item and try again. \
+There is no good grind spot, just go where you don't die, find long hallway and run backwards, forward. \
+Also it's fully in Japanese, which can be a problem. \
 
 I recommend using Google Lens for story purposes and such, but it's not needed, you can learn what every button is pretty easily.
 
@@ -53,6 +54,12 @@ Guide stolen from jp site: [https://攻略1.com/dragonknight-tengoku/](https://�
 Running away rarely worked for me, but can be done. I'd rather savescum before progressing.
 
 
+***
 
+# 3) Translations of most important screens (main town menu and battle menu)
+![obrazek](https://github.com/user-attachments/assets/ac590d76-fe9b-4fb7-9eb2-50c2bc5d0715)
+![obrazek](https://github.com/user-attachments/assets/66ed2b58-1c1c-4101-829b-22530656465a)
+![obrazek](https://github.com/user-attachments/assets/c48d489a-68a2-420a-9c1a-19fb69e05d65)
+![obrazek](https://github.com/user-attachments/assets/3fde6731-e261-46a6-932f-3ce649a1df3d)
 
 
