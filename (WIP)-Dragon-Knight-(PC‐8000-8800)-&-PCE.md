@@ -162,14 +162,15 @@ When you get into the game you have 100Gold to your name. \
 Take Gold Knife and Leather Armor from shop and save your game using UTL so you don't have to watch the long intro again. \
 Go into dungeon and search for around 4 Kobold enemies or Goblins to get to lvl 2, most enemies are way too strong for you there, so try to run from anyone else and if not, die and reload your save. \
 When you get to lvl 2, you are much stronger and can take almost anyone on this floor on, grind until lvl 3 until you try first quest (it's probably possible on lvl 2, but might not). 
+Also don't forget to buy equipment, I'm not gonna say when in the walkthrought.
 
 ![obrazek](https://github.com/user-attachments/assets/115ea9f5-38dd-4912-b6c6-3dc16cfff5b5) \
-Newcomer of the City [Newcomer of the City ](https://retroachievements.org/achievement/276631) \
+[Newcomer of the City ](https://retroachievements.org/achievement/276631) \
 Also you unlock your first achievement, yaaaay. \
 (Rest of level achievements will not be in this guide, just grind to lvl 25)
 
 ## First Floor
-![obrazek](https://github.com/user-attachments/assets/28621af5-b4eb-438d-9347-2856f2b31e38) \
+![obrazek](https://github.com/user-attachments/assets/3d103508-ec82-4a51-8cc9-1bb0a33ac506) \
 When you get to level 3 or when you think you're ready, go to spot **2** on map (16-00), Golem will just talk with you and that will be end of the conversation. \
 To be sure about your mission go in front of door holding Anne at **3** on map (16-06) and hear her voice. (might not be required) \
 Go back to town by getting back to location **1** (00-00). Talk with Prophet and she will give you sleep potion which you can give to the Golem. \
@@ -192,3 +193,28 @@ Don't try to attack the dragon or elevator. You don't know secret password to en
 When you're ready go to second floor to continue your quest.
 
 ## Second Floor
+![obrazek](https://github.com/user-attachments/assets/1f19d442-3716-48e3-b8d7-f4a4f2c899f8) \
+After Entering Second Floor, turn around, do one step forward and you will bump into Ogre taking Mel to Dragon Knight (IT'S THE TITLE OF THE GAME WOOO). \ 
+Kill 6 Ogre Lords and Rescue Mel for another sweet achievement.  \
+![306324](https://github.com/user-attachments/assets/bae336fc-535e-450a-960e-def4c84c8941) \
+[Rescue Mel ](https://retroachievements.org/achievement/276637)
+
+Mel will tell you password to access Dragon Knight's room on first floor, you know what that means. Grind a little bit and then go kill the first dragon on spot **4** on Map of First Floor. \
+![306339](https://github.com/user-attachments/assets/1a263cad-8f7a-4d46-9ddc-d0c39123ed6e) \
+[Knight of Red](https://retroachievements.org/achievement/276652)
+
+Don't forget to save often! \
+Go back into second floor and go to the map points 2 (16-11), 3 (16-16) and 4 (13-16) to read a note on floor, get an Earpiece and Gold leaf which will be useful later on. \
+After some more grinding go to spot 5 (05-05) on the map, kill 6 Lizardman and save another maiden. \
+![306326](https://github.com/user-attachments/assets/b0803b1e-5750-4c49-9ab5-816ab4381370) \
+[Rescue Shion ](https://retroachievements.org/achievement/276639)
+
+Now go to spot 9 (07-16) on map and with your Earpiece listen to 2 guards talking about password to enter Blue Dragon's den. \
+When you're ready go fight the Blue Dragon on spot 6 (16-01) on the map. \
+![306337](https://github.com/user-attachments/assets/3d5c4998-2286-4c50-a407-53fa3240243c) \
+[Knight of Blue](https://retroachievements.org/achievement/276650)
+
+Which ends Second floor of the game. \
+When you think you're ready just go to next floor on spot 10 (00-00)
+
+## Third Floor
