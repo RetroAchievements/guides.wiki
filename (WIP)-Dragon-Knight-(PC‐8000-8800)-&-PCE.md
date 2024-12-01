@@ -149,3 +149,46 @@ Gold: x
 ||BLOAD SWORD|8000|30|FULL HELM|8000|18|PREIT ARMOR|10000|18|PAVEESE|8000|18|
 
 Temple: Regenerates HP and MP (1G per point) and tells you how much experience you need for the next level.
+
+
+***
+
+# 7) Walkthrough
+
+The beggining is just for helping purpose, it's not right way to play the game. It's just what I did and how I started the game, which helped me to get into it.
+
+## Steps before first quest:
+When you get into the game you have 100Gold to your name. \
+Take Gold Knife and Leather Armor from shop and save your game using UTL so you don't have to watch the long intro again. \
+Go into dungeon and search for around 4 Kobold enemies or Goblins to get to lvl 2, most enemies are way too strong for you there, so try to run from anyone else and if not, die and reload your save. \
+When you get to lvl 2, you are much stronger and can take almost anyone on this floor on, grind until lvl 3 until you try first quest (it's probably possible on lvl 2, but might not). 
+
+![obrazek](https://github.com/user-attachments/assets/115ea9f5-38dd-4912-b6c6-3dc16cfff5b5) \
+Newcomer of the City [Newcomer of the City ](https://retroachievements.org/achievement/276631) \
+Also you unlock your first achievement, yaaaay. \
+(Rest of level achievements will not be in this guide, just grind to lvl 25)
+
+## First Floor
+![obrazek](https://github.com/user-attachments/assets/28621af5-b4eb-438d-9347-2856f2b31e38) \
+When you get to level 3 or when you think you're ready, go to spot **2** on map (16-00), Golem will just talk with you and that will be end of the conversation. \
+To be sure about your mission go in front of door holding Anne at **3** on map (16-06) and hear her voice. (might not be required) \
+Go back to town by getting back to location **1** (00-00). Talk with Prophet and she will give you sleep potion which you can give to the Golem. \
+So back to the dungeon with potion in hand talk with Golem and get a key. \
+![306321](https://github.com/user-attachments/assets/1b942c64-b869-439b-8a34-f061544a425f) \
+[Keyring: Kanoya](https://retroachievements.org/achievement/276634)
+
+ Then with the key open door holding Anne at spot **3** and defeat her captors. \
+![306322](https://github.com/user-attachments/assets/b7859b98-9f0d-43b4-8838-5213f97bfadb) \
+[Rescue Anne](https://retroachievements.org/achievement/276635)
+
+Anna will tell you secret password to enter Torture Chamber holding second girl on the first floor. \
+Now either save or go be a hero. Go to point **6** on map (13-17) defeat 6 ogres and save Niichi. \
+![306323](https://github.com/user-attachments/assets/126d0e59-396f-4ca2-b8d8-5e9cadc6d467) \
+[Rescue Niichi](https://retroachievements.org/achievement/276636)
+
+Niichi is gonna tell you about secret access to second floor hidden by fake wall. \
+I recommend grinding a little bit and before accessing second floor definitely save the game. \
+Don't try to attack the dragon or elevator. You don't know secret password to enter so you'll just get hit by strong trap. Elevator doesn't work until much later on. \
+When you're ready go to second floor to continue your quest.
+
+## Second Floor
