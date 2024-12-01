@@ -11,10 +11,14 @@
 ***
 
 # 1) Synopsis
-Set Difficulty: 1-2/10 \
-Time to Master: It's an RPG, so it definitely is longer than other titles, but it's one of shortest RPG's I played and most of my time was figuring what to do, so with this guide, it might be much less. \
-Minimum Number of Playthroughs Needed: 1 \
-Number of Missable Achievements: 0 \ 
+Set Difficulty: 1-2/10
+
+Time to Master: It's an RPG, so it definitely is longer than other titles, but it's one of shortest RPG's I played and most of my time was figuring what to do, so with this guide, it might be much less.
+
+Minimum Number of Playthroughs Needed: 1
+
+Number of Missable Achievements: 0
+
 Does Difficulty Affect Achievements?: N/A 
 
 
