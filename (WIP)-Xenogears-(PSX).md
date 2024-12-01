@@ -589,7 +589,7 @@ If you somehow miss this one, I'll give you a warning later on at the last possi
 
 ___
 
-Once you're done grinding, deactivate both sensors, go back to Bal, watch the cutscenes and save the game. Make sure to equip Iron GWhip on Brigandier. Accessories won't matter much, since we are not expecting to actually get hit by the boss. That said, equip whatever you want but at least keep the Old Circuit in Weltall, since you'll want that +10 Response for that small boost on Gear Evade%.
+Once you're done grinding, deactivate both sensors, go back to Bal, watch the cutscenes and save the game. Make sure to equip **[Iron GWhip]** on Brigandier. REMEMBER THAT I TOLD YOU TO STRIP ELLY OF ALL HER EQUIPMENTS BEFORE SHE LEFT? YOU DID THAT, RIGHT? WELL, GOOD. SO EQUIP **[Ether Stone]** on Fei or Bart so they can make use of the extra +2 Ether. Equip whatever else you want on both the characters and gears, but at least keep the **[Old Circuit]** in Weltall, since you'll want that +10 Response for that small boost on Gear Evade%.
 
 **IMPORTANT**: before proceeding, did you remember to get the two treasure chests in here? If not, go grab them. This place will close forever as soon as you leave it.
 
@@ -602,6 +602,128 @@ Proceed through the newly opened gates and on to the end of the dungeon. If you 
 _Defeat Calamity with your gears' initial equipment._
 </pre></big>
 
+Despite this being one of the hardest battles in a No-Gear-Upgrade challenge, the strategy is actually quite simple.
+
+**Bart**:
+ 1. Cast Wild Smile - this will diminish the enemy's Hit by 50%, which will help you greatly in evading his physical attacks (does not work on his missile attacks which hits for around 425 to 479 when it hits). Unlike what some guides say, you ONLY need to cast Wild Smile once, as the effect remain until the end of the battle (see item 7.4 of ForteGSOmega's [Battle Mechanics Guide](https://gamefaqs.gamespot.com/ps/199365-xenogears/faqs/58934)). 
+ 2. Booster
+ 3. Do you have at least 20 Ether? If not, build up to Attack Level 2 by doing single triangle attacks and hit him with Hit Storms (Square Square), which should hit for around 200 damage. If so, cast Heaven's Cent every round until you're out of EP, then hit him with Hit Storms.
+ 4. If low on fuel, built up to Attack Level 2 and charge until you have enough fuel to attack him again with deathblows. A charge with an Attack Level 2 restores 70 Fuel, whereas a charge with no attack level restores only 30.
+
+**Fei**:
+ 1. Booster
+ 2. Fei's Ryuten (Square Square) deathblow will only hit for a mere 126 HP, so, even if your Ether is as low as 17, it will be more worth it to simply hit him with a bunch of Guided Shots (45 HP per turn, totaling 135 HP every three turns, as opposed to Ryuten's 126).
+ 3. If low on fuel, do the same as Bart.
+
+Keep attacking him every round and you'll kill him in no time.
+
+***
+Lots of cutscenes will enfold. 
+
+**IMPORTANT**: once you regain control inside Yggdrasil, go to the Gear Hangar Shop and buy AT LEAST three **[Magnetic Coats]** and equip them to Weltall. Each Magnetic Coat costs 4000G, but it will be essential to acquire them here since they will help us in a boss fight shortly.
+
+To proceed the story, in essence, talk to Sigurd in Yggdrasil's bridge, then follow Bart around in Pirate's Lair, watch more cutscenes until you get to control Fei alone. When that happens, go to Bart's room and steal his Iron Whip, which, if you've been following this guide, will get you...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139153.png">
+
+<big><pre>
+[One Flower Grows Alone (3)](https://retroachievements.org/achievement/119506)
+_Find all items in the desert._
+</pre></big>
+
+    
+***
+
+In a very short time, there will be five gear bosses in a row, but these are actually very easy, even in a casual No-Gear-Upgrade challenge believe it or not.
+
+Once you're ready to proceed, go talk to Bart in the Yggdrasil, then talk to Weltall's mechanic in Yggdrasil's hangar, then go back up to the Pirate's Lair and save the game in the dormitory. Talk to the guy in brown to go to sleep.
+
+Watch some cutscenes then it's boss time.
+
+First Boss:  **Swordknight**
+ - Bart: cast Wild Smile immediately, then Booster and hit him with X and TT deathblows.
+ - Pirates: X.
+
+Second Boss: **AegisKnight**
+
+ - Citan: Booster, then hit him with X and TT deathblow if  you have it.
+
+Third Boss: **2x WandKnight**
+
+ - Bart and Citan: Booster if you want, then hit them with X repeatedly or X and TT deathblows.
+
+Fourth Boss: **Clawknight**
+
+- Fei: Booster, then hit him with Ryuten. I personally did not use Guided Shot against him, so I don't know how high his Ether Defense is. Either way, three Ryutens should make quick work of him. Since you have three Magnetic Coats equipped, the enemy should not actually land many attacks.
+
+Fifth Boss: **Schpariel**
+
+- Bart: wild smile, Booster, X and deathblows.
+- Citan: Booster, X and deathblows if you have them.
+- Fei: Booster, X and Ryuten (will hit for around 200 HP each).
+
+
+A few cutscenes later, you'll regain control inside the Yggdrasil. If you haven't already, I recommend buying at least three **[Magnetic Coats]** in Yggdrasil's gear shop. Equip them in Weltall.
+
+Take this opportunity to learn deathblows for Citan if you wish. Fighting gear sized enemies in the desert is the best way to do this here.
+
+Once you're ready to proceed, to go Bledavik.
+
+## 4.3) Bledavik | **Total points: 36**
+
+There will be 
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141997.png">
+
+<big><pre>
+[99 Luftballons (5)](https://retroachievements.org/achievement/129066)
+_Get 1000 points or more on Merry Go Pop (Hard)._
+</pre></big>
+
+Merry Go Pop is the minigame on the left.
+
+Rules:
+_"Different colored balloons will come out of the four holes. You must pop them. Each color is worth different points.
+Blue: 		10 points
+Green:		20 points
+Yellow:	40 points
+Red: 80 points
+White: -100 points
+The prize will depend on how many points you get within the time limit._"
+
+On hard difficulty, the screen will change colors, making it difficult to tell the white ball apart from the other, lighter colored ones.
+
+This one is simple, despite that. A few tries should be enough. If you're in doubt if a balloon is white or not, do not hit them. You'll have plenty of time, and the achievement will pop as soon as you hit 1000 points, even if ther's still time left.
+
+Here's a video of my successful run.
+
+XXXXXXXXXXXXXXX
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141999.png">
+
+<big><pre>
+[Balloon Ranger (5)](https://retroachievements.org/achievement/129067)
+_Get 30 points or more on Whose Balloons (Hard)._
+</pre></big>
+
+Xenogears' second hardest minigame in my opinion. It took me roughly two hours to reach 30 points.
+
+"_Children holding balloons will come floating down. Their balloons will fly away as they let go of them. You must catch the balloons and return them to the children. Return as many balloons as possible within the time limit._
+
+You have 1m45s to return 30 balloons to the kids in hard mode. As you'll see in your attempts, the situation will get overwhelming pretty quickly, with kids dropping off quickly, some of them being much faster than others.
+
+
+coupled with controllers being bad and each kid having a different speed. Here are a few tips:
+
+
+
+Next I'll explain the 'Bingo ' bonus. None of the 16 'Bingo' panels are lit now. Whenever you return a balloon to a child a panel will either light up or go out.
+When you get four lit panels in a row, it's a 'Bingo'! Each 'Bingo' returns 5 times the prizes!_"
+
+You have 1m45s.
 
 
 
@@ -636,14 +758,7 @@ Empty Dummy Step, remove if unnecessary.
 
 Empty Dummy Step, remove if unnecessary.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139153.png">
 
-<big><pre>
-[One Flower Grows Alone (3)](https://retroachievements.org/achievement/119506)
-_Find all items in the desert._
-</pre></big>
-
-    
 
 
 
@@ -789,20 +904,8 @@ _Receive a free meal._
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141997.png">
-
-<big><pre>
-[99 Luftballons (5)](https://retroachievements.org/achievement/129066)
-_Get 1000 points or more on Merry Go Pop (Hard)._
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141999.png">
-
-<big><pre>
-[Balloon Ranger (5)](https://retroachievements.org/achievement/129067)
-_Get 30 points or more on Whose Balloons (Hard)._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142006.png">
