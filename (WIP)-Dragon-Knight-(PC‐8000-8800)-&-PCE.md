@@ -200,6 +200,7 @@ Kill 6 Ogre Lords and Rescue Mel for another sweet achievement.  \
 [Rescue Mel ](https://retroachievements.org/achievement/276637)
 
 Mel will tell you password to access Dragon Knight's room on first floor, you know what that means. Grind a little bit and then go kill the first dragon on spot **4** on Map of First Floor. \
+Don't use attack spell on him, it doesn't do anything really just takes lot of your mana. Attack and heal (apply for all dragons). \
 ![306339](https://github.com/user-attachments/assets/1a263cad-8f7a-4d46-9ddc-d0c39123ed6e) \
 [Knight of Red](https://retroachievements.org/achievement/276652)
 
