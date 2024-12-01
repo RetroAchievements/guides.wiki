@@ -11,17 +11,48 @@
 ***
 
 # 1) Synopsis
-Set Difficulty: 1-2/10
-
-Time to Master: It's an RPG, so it definitely is longer than other titles, but it's one of shortest RPG's I played and most of my time was figuring what to do, so with this guide, it might be much less.
-
-Minimum Number of Playthroughs Needed: 1
-
-Number of Missable Achievements: 0
-
-Does Difficulty Affect Achievements?: N/A
+Set Difficulty: 1-2/10 \
+Time to Master: It's an RPG, so it definitely is longer than other titles, but it's one of shortest RPG's I played and most of my time was figuring what to do, so with this guide, it might be much less. \
+Minimum Number of Playthroughs Needed: 1 \
+Number of Missable Achievements: 0 \ 
+Does Difficulty Affect Achievements?: N/A 
 
 
 ***
 
 # 2) Introduction
+This is not a hard RPG title to understand, but considering the maps are kinda impossible to find, there is no minimap or item inventory (afaik) and the enemies kill you super easily.
+This guide will not have levels and equipment needed to progress, since I don't remember those. Just try progressing if you die, load your save, grind for new level/item and try again.
+There is no good grind spot, just go where you don't die, find long hallway and run backwards, forward.
+Also it's fully in Japanese, which can be a problem.
+
+I recommend using Google Lens for story purposes and such, but it's not needed, you can learn what every button is pretty easily.
+
+Only controls you need are: \
+&nbsp; 8\
+4 &nbsp; 6 \
+&nbsp; 2\
+for moving
+
+**ESC** for exiting out of menu you clicked on accident \
+**Enter/Num Enter** for accepting options you point at \
+**Space** for skipping thru the story at start of the game \
+
+When you open the RAQUASI88, you have to load (Disk A) [Alt 4] in Drive 1 and (Disk B) in Drive 2: \
+![obrazek](https://github.com/user-attachments/assets/b0610009-66ea-4261-ab07-7dd49ae22002)
+
+And when you decide to go on adventure or change floors by stairs you will get message looking like this: \
+![obrazek](https://github.com/user-attachments/assets/18b20bc9-715f-4893-9429-d92821a07c2d)
+Just use the number and letter as keywords: put Disk C in Drive 2 on picture for example. \
+After it loads, press enter.
+
+
+Maps are stolen from: [http://retrogeme.web.fc2.com/kouryaku/dragonnaito.html](http://retrogeme.web.fc2.com/kouryaku/dragonnaito.html) and then changed in graphic program to english and all but first were not marked, which I did myself.
+
+Guide stolen from jp site: [https://攻略1.com/dragonknight-tengoku/](https://攻略1.com/dragonknight-tengoku/) and then remade from scratch to format you can see in this guide. \
+Running away rarely worked for me, but can be done. I'd rather savescum before progressing.
+
+
+
+
+
