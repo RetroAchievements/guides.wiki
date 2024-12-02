@@ -2,57 +2,219 @@
   <img src="https://github.com/RetroAchievements/guides/assets/133049176/d934f4cc-9178-4420-9196-7d69885d3f35"/>
 </p>
 
-Set Author: [televandalist](https://retroachievements.org/user/televandalist), [wilhitewarrior](https://retroachievements.org/user/wilhitewarrior)\
-RAGuide Author: [PenguGG](https://retroachievements.org/user/PenguGG)
+# Summary
+* **Estimated Difficulty**: 5/10
+* **Approximate Time for Mastery**: 50h+
+* **Minimum Playthroughs for Mastery**: 2 (one will be a run with the lowest amount of saves)
+* **Missable Achievements**: 37
+* **Difficulty Specific Achievements**: No
+* **Most Difficult Achievements?**: [Sweet Smell of Success](https://retroachievements.org/achievement/96039), [The Neo Kobe Kid](https://retroachievements.org/achievement/96030)
+* **Free-roam/Level Select After Beating the Game?**: No
+* **Save System?**: Manual Save (3 save slot); can be saved either in the Internal Backup RAM, or in the CD Backup RAM;
+* **Stackable Achievements?**: No
+* **Anything that Disables Achievements?**: No
 
-Credits:\
-[televandalist](https://retroachievements.org/user/televandalist) and [wilhitewarrior](https://retroachievements.org/user/wilhitewarrior) for discovering the general rank and its requirements and mechanism
+# Credits
 
-# OVERVIEW
+* RA Set Author: [televandalist](https://retroachievements.org/user/televandalist), [wilhitewarrior](https://retroachievements.org/user/wilhitewarrior)
+* RAGuide Author: [PenguGG](https://retroachievements.org/user/PenguGG)
+* [televandalist](https://retroachievements.org/user/televandalist) and [wilhitewarrior](https://retroachievements.org/user/wilhitewarrior), for discovering the general rank and its requirements to attain it
 
-This guide will be about all the achievements for the game, and will also help you into achieving the General rank, the highest rank in the game. It is possible to go for all of the achievements in 1 playthrough (minus 1 achievement) by using saves, and it is suggested to do so, as many achievements are easily missable due to some places or options being no longer available when getting far enough through the story, or some achievements related to certain events that you wouldn't want to do them if pursuing the General rank.
+# Introduction
 
-![](https://media.retroachievements.org/Badge/105852.png) [Sweet Smell of Success (50)](https://retroachievements.org/achievement/96039)   
-Complete Act III with the General rank
+Welcome to the RAGuide for Snatcher!\
+The game was written and designed by Hideo Kojima, initially released for the MSX and PC-8801 in 1988. The game supposedly was supposed to be much bigger in scope, but due to the amount of time and resources needed by his company, Konami, Kojima was forced to cut half of the game to make it possible to ship it. Despite getting poor sales, the game was very well received, due to its setting, direction, and the amount of interactivity it offered to the players. It went on to get remade as an RPG for the MSX2 in 1990, and to also get a number of remakes for different consoles, including the Sega CD version in 1994, which was used as a kind of introduction to the western playerbase.
 
-Generally, to increase your rank the following is required:
-- Answer all the questions correctly and in the intended way by the game;
-- Finish all the shooting segments by taking the fewest amount of damage and missing the fewest amount of shots;
-- Do not die and select continue. Reloading a save circumvents this penalty;
-- Don't do any interactions that are considered bad, creepy, or that make you look incompetent. It is suggested to reload a prior save to these events if you do them;
-- Using too many options that lead to nowhere will cause your rank to drop all the way to Captain. Either Spamming the same option, moving to places not required, or even using every option once, unless they they are intended to progress. It is suggested to follow a route that has the minimum amount of options used to get through the game.
+A chemical weapon that was in the works in Russia, known as Lucifer-Alpha, was released in the atmosphere, resulting in the death of most of the population of Europe and Asia, effectively reducing the world population by half. The weapon made the area inhabitable, until years later it became suddenly non-lethal.\
+Many years later, at Neo Kobe City, Japan, unknown bioroids where discovered to kill humans and steal their indentity to replace them in society, appropriately called "Snatchers". Gillian Seed, an amnesiac with no memory of his past, except for his relationship with Jamie Seed, joins an anti-Snatcher task force, JUNKER (Japanese Undercover Neuro Kinetic Elimination Ranger), to discover more about his and Jamie's past, feeling that the Snatchers may have some connections with it.
 
-There are certain factors to keep in mind:
-- The amount of saves done does not matter;
-- Time spent in total to finish the game is not taken into account;
-- Score at the Shooting Range on any difficulty doesn't have any impact;
-- Most of the extra dialog or events that are not negative do not contribute for ranking.
+The guide will help you get the many achievements regarding specific events or missable interactions. More importantly, it will also guide you to attain the General rank, the highest rank in the game, and earn its corresponding achievement, [Sweet Smell of Success](https://retroachievements.org/achievement/96039).
 
-While doing the secondary events is not necessary, the game requires some events to be done to be able to get the General rank. Even just doing these events and nothing else can award you the rank, as long as the normal requirements for increasing the rank are followed.
+# Roadmap
 
-- [Act 1 - Calling Loveline three times](https://retroachievements.org/achievement/96001)    
-- [Act 1 - Visiting the Fortune Teller](https://retroachievements.org/achievement/95782)    
-- [Act 1 - Eating Neo Kobe Pizza](https://retroachievements.org/achievement/95983)    
-- [Act 2 - Eating Ramen](https://retroachievements.org/achievement/95783)   
-- [Act 2 - Visiting the Fortune Teller in Act 2](https://retroachievements.org/achievement/189424)    
+## Beat the game
 
-It is possible to go for all events, especially those with achievements, while going for the rank. However, some events will be bad enough to drop your rank, even getting just one of them. Those events will be marked to identify which is which. For achievements about these bad events, it is suggested to make a save before doing them, so to not jeopardize your run. Story related achievements won't have a need to be marked, as you'd have to do them anyway.
+As with any game, it is suggested to get some familiarity with them first, with a normal playthrough.\
+This is especially a strong suggestion in the case of Snatcher, with its great story, and many different dialogs that you can view through the different options or items that you can use.
 
-![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb) NEUTRAL - Nothing is affected
+<details><summary>Related Achievements</summary>
 
-![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72) NEGATIVE - Will drop your rank
+* [From Junkie to Junker](https://retroachievements.org/achievement/95764)
+* [Head of the Junkers](https://retroachievements.org/achievement/95765)
+* [Whistleblower](https://retroachievements.org/achievement/95979)
+* [Late Night Masquerade](https://retroachievements.org/achievement/95785)
+* [Operation Intrude N313](https://retroachievements.org/achievement/95771)
+* [A Sketchy Suspect](https://retroachievements.org/achievement/95980)
+* [Snatcher Don't Surf](https://retroachievements.org/achievement/95773)
+* [Some Random Guy](https://retroachievements.org/achievement/95981)
+* [Missing You Already](https://retroachievements.org/achievement/95770)
+* [I've Seen Things You People Wouldn't Believe...](https://retroachievements.org/achievement/95776)
+* [God Save the Queen](https://retroachievements.org/achievement/95926)
+* [Table This Discussion](https://retroachievements.org/achievement/95964)
+* [I Can't Drive 55](https://retroachievements.org/achievement/95966)
+* [Under Reconstruction](https://retroachievements.org/achievement/95982)
+* [Random Act of Kindness](https://retroachievements.org/achievement/95777)
+* [Seeds of Doubt](https://retroachievements.org/achievement/96028)
+* [This is a Raid](https://retroachievements.org/achievement/96002)
+* [Deeply Seeded Convictions](https://retroachievements.org/achievement/96041)
 
-![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c) IMPORTANT - Necessary for General rank
+</details>
 
-![](https://media.retroachievements.org/Badge/105858.png) [Saving the Day (25)](https://retroachievements.org/achievement/96037)   
-Complete the game with less than 3 saves
+## Other & Missable Achievements
 
-It is not suggested to go for this achievement on the first playthrough, as you'd have to work with just 2 saves throughout the game while trying to do everything.
+While playing the game, you may want to go after the other achievements. Most of these are about the different dialogs or interactions that you can discover in the game by selecting the appropriate option. Meanwhile other achievements will be about finishing a shooting segment without taking damage, not getting any questions wrong, or getting the highest score at the shooting range. For these ones, it is better to make a save before doing them, so you can retry how many times you may need.
 
-It is better to go for this when done with everything else, so to not having to be preoccupied about the rank. Most importantly, you'd have a better knowledged about the game and what is needed to do to beat it, making it easier, and maybe use this as an opportunity to get anything missed.
-The only suggestion to give is to save when the game prompts you to at the end of each chapter.
+<details><summary>Related Achievements</summary>
 
-# ACT 1: SNATCH
+* [Sowing the Seeds](https://retroachievements.org/achievement/95976)
+* [Snatcher Heart](https://retroachievements.org/achievement/95984)
+* [It's the Only Way to Be Sure!](https://retroachievements.org/achievement/158604)
+* [A Random Topic](https://retroachievements.org/achievement/95977)
+* [The Big Boss](https://retroachievements.org/achievement/96043)
+* [Does This Mean I'm Promoted?](https://retroachievements.org/achievement/95766)
+* [Debugging](https://retroachievements.org/achievement/95767)
+* [Sharpshooter](https://retroachievements.org/achievement/96019)
+* [Gunslinger](https://retroachievements.org/achievement/96029)
+* [The Neo Kobe Kid](https://retroachievements.org/achievement/96030)
+* [A Floppy What?](https://retroachievements.org/achievement/95768)
+* [Metal Gear Must Be Stopped](https://retroachievements.org/achievement/96040)
+* [Bugging the Girl of My Dreams](https://retroachievements.org/achievement/96006)
+* [She's as Green as They Come](https://retroachievements.org/achievement/96107)
+* [The Short Answer](https://retroachievements.org/achievement/95769)
+* [A Seed Without Soil](https://retroachievements.org/achievement/95781)
+* [This Town Ain't Big Enough](https://retroachievements.org/achievement/96001)
+* [Chief the Thief](https://retroachievements.org/achievement/96049)
+* [What a Hack...](https://retroachievements.org/achievement/95782)
+* [Trust Me, I'm a Junker](https://retroachievements.org/achievement/95978)
+* [If You've Seen One Shopping Plaza, You’ve Seen the Mall](https://retroachievements.org/achievement/189422)
+* [How Far Can Too Far Go?](https://retroachievements.org/achievement/95780)
+* [A Sinking Feeling](https://retroachievements.org/achievement/95983)
+* [Ancient Relic](https://retroachievements.org/achievement/96050)
+* [Gillian? What happened!? Gillian! GILLIAAAANN!!](https://retroachievements.org/achievement/95779)
+* [The Good Ol' Days](https://retroachievements.org/achievement/95784)
+* [Neo Kobe Decadence](https://retroachievements.org/achievement/95778)
+* [Food for Thought](https://retroachievements.org/achievement/189421)
+* [Father's Day](https://retroachievements.org/achievement/95987)
+* [I Gotta Hand it to You](https://retroachievements.org/achievement/95772)
+* [Damaged Goods](https://retroachievements.org/achievement/95774)
+* [Her Snatch](https://retroachievements.org/achievement/95775)
+* [My Chief Concern](https://retroachievements.org/achievement/189423)
+* [Two Hungry Four This](https://retroachievements.org/achievement/95783)
+* [This is No Trick. This is True Power!](https://retroachievements.org/achievement/189424)
+* [Privates Investigator](https://retroachievements.org/achievement/96069)
+* [Impressive!](https://retroachievements.org/achievement/95968)
+* [Pesticide](https://retroachievements.org/achievement/95985)
+* [A Taxing Ride](https://retroachievements.org/achievement/95986)
+* [Junkers' Honor](https://retroachievements.org/achievement/95992)
+* [A Trivial Pursuit](https://retroachievements.org/achievement/96005)
+* [Once Upon a Time in Neo Kobe](https://retroachievements.org/achievement/96003)
+* [Heat of the Moment](https://retroachievements.org/achievement/96004)
+
+</details>
+
+## General rank
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105852.png">
+
+<big><pre>
+[Sweet Smell of Success (50)](https://retroachievements.org/achievement/96039)
+_Complete Act III with the General rank_
+</pre></big>
+
+The General rank is the highest rank you can achieve at the end of the game. The ranking system itself is an evaluation of how efficient you were to go throughout the game, wether it is by solving questions, progressing through the story without wasting too much time, or shooting any enemies efficiently.\
+To increase your ranking, different actions are necessary to do so:
+* Answer all the questions correctly, and in the intended way by the game (don't call Napoleon before knowing his number, for example);
+* Finish all the shooting segments by taking the fewest amount of damage, and missing the fewest amount of shots;
+* When dying, do not select continue, or you'll be penalized. Reloading a prior save circumvents this penalty;
+* Do not do any interactions that are considered bad, creepy, or that make you look incompetent. Reload a prior save if it happens.
+* Using too many options that lead to nowhere will cause your rank to drop all the way to Captain. Either Spamming the same option, moving to places not required, or even using every option once, unless they they are intended to progress. It is suggested to follow a route that has the minimum amount of options used to get through the game.
+* Do no use options that lead nowhere too much. You can get some achievements while going for the General rank, but you're worried about it, you can make a save before doing them and reload that, to not waste too much time.
+
+There are some points to keep in mind while going for the General rank:
+* The amount of saves and time in a save time has no impact in the ranking;
+* The Shooting Range and the score you get, or the amount of tentatives with it, do not matter;
+* While negative interactions can be bad for the ranking, the rest have no impact whatsoever.
+
+However, doing all of this will only get you up to the Colonel rank when finishing the game. To increase it further to the General rank, you'll also need to do specific events that are missable if you go too far into the game. They are as follows:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105763.png">
+
+<big><pre>
+[This Town Ain't Big Enough (4)](https://retroachievements.org/achievement/96001)
+_Call the LoveLine until they go out of business._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105599.png">
+
+<big><pre>
+[What a Hack... (3)](https://retroachievements.org/achievement/95782)
+_Visit the Fortune Teller in Alton Plaza_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105602.png">
+
+<big><pre>
+[A Sinking Feeling (3)](https://retroachievements.org/achievement/95983)
+_Try the Neo Kobe Pizza outside of Plato's Cavern_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105614.png">
+
+<big><pre>
+[Two Hungry Four This (3)](https://retroachievements.org/achievement/95783)
+_Try the Ramen at Alton Plaza_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/210340.png">
+
+<big><pre>
+[This is No Trick. This is True Power! (5)](https://retroachievements.org/achievement/189424)
+_Visit the fortune teller again in Act 2_
+</pre></big>
+
+To make it easier to indicate which events are considered bad and which ones are not, achievements related to them will be marked with the following. It is suggested to always make a save before doing them, so you can reload it and not jeopardize your ranking possibly.
+
+| ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb) | **Will affect nothing** |
+|:-----:|:-----|
+| ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72) | **Will affect your rank** |
+| ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c) | **Important for General rank** |
+
+<details><summary>Related Achievements</summary>
+
+* [This Town Ain't Big Enough](https://retroachievements.org/achievement/96001)
+* [What a Hack...](https://retroachievements.org/achievement/95782)
+* [A Sinking Feeling](https://retroachievements.org/achievement/95983)
+* [Two Hungry Four This](https://retroachievements.org/achievement/95783)
+* [This is No Trick. This is True Power!](https://retroachievements.org/achievement/189424)
+* [Captain Obvious](https://retroachievements.org/achievement/96020)
+* [Major Malfunction](https://retroachievements.org/achievement/96035)
+* [Colonel of Truth](https://retroachievements.org/achievement/96021)
+* [Sweet Smell of Success](https://retroachievements.org/achievement/96039)
+
+</details>
+
+## Limited saves run
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105858.png">
+
+<big><pre>
+[Saving the Day (25)](https://retroachievements.org/achievement/96037)
+_Complete the game with less than 3 saves_
+</pre></big>
+
+Essentially, you have to go through the game with just the saves that the game lets you make at the end of each act.\
+Because of this, it is better to go for this once finished with anything else. You won't have to worry about anything extra, while also knowing very well where to go and what option to choose to progress.\
+Alternatively, this can also be good to catch-up with some achievements that you have skipped or missed, if any.
+
+<details><summary>Related Achievements</summary>
+
+* [Saving the Day](https://retroachievements.org/achievement/96037)
+
+</details>
+
+# Walktrough
+
+## ACT 1: SNATCH
 
 ![](https://media.retroachievements.org/Badge/105565.png) [Sowing the Seeds](https://retroachievements.org/achievement/95976)   
 Watch the entire intro
@@ -504,71 +666,131 @@ You'll get this at the end of the cutscene.
 
 # ACT 3: JUNK
 
-![](https://media.retroachievements.org/Badge/105768.png) [A Trivial Pursuit (10)](https://retroachievements.org/achievement/96005) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
-Do not get any of Metal's questions wrong at the beginning of Act III
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105768.png">
 
-Metal Gear will ask you questions to recapitulate about everything you've learned about the Snatchers.
-Answer all of them correctly.
-<details>
+<big><pre>
+[A Trivial Pursuit (5)](https://retroachievements.org/achievement/96005)
+_Do not get any of Metal's questions wrong at the beginning of Act III_
+</pre></big>
 
-The answers, in order, are:
+At the beginning of the Act, Metal Gear will ask you some questions to recapitulate about everything you've learned about the Snatchers.\
+Answer them all correctly.
 
- 1. `ULTRAVIOLET RAYS`
+<details><summary>Answers</summary>
 
- 2. `UNDERPASS`
+ 1. ULTRAVIOLET RAYS
 
- 3. `SNEEZE`
+ 2. UNDERPASS
 
- 4. `SNOW-9`
+ 3. SNEEZE
 
- 5. `MOSCOW`
+ 4. SNOW-9
+
+ 5. MOSCOW
 
 </details>
 
-![](https://media.retroachievements.org/Badge/105765.png) [This is a Raid (10)](https://retroachievements.org/achievement/96002) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
-Act III - Survive the Super Insector battle
+#
 
-Contrary to all the other fights, this one is the only exception to the rule about perfecting all the fights. Unlike the normal Insectoids, these ones will jump in one place to another, and they also shoot faster. It'll be very difficult to not get damaged, so just try to go through this fight without getting damaged too much or missing too many shots.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105765.png">
 
-![](https://media.retroachievements.org/Badge/105766.png) [Once Upon a Time in Neo Kobe (10)](https://retroachievements.org/achievement/96003) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
-Kill all the snatchers in the church without missing or taking damage
+<big><pre>
+[This is a Raid (10)](https://retroachievements.org/achievement/96002)
+_Act III - Survive the Super Insector battle_
+</pre></big>
 
-This is easier than the Super Insectoids just because the Snatchers appear one by one. Only shoot them in the head, as shooting anywhere else won't kill them.
 
-![](https://media.retroachievements.org/Badge/105767.png) [Heat of the Moment (5)](https://retroachievements.org/achievement/96004) ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)    
-Act III - Kill the... oh... shit...
+Unlike the normal Insectoid, these ones are faster, will jump all over the place to avoid being hit, and also shoot much faster. Getting damaged here or missing a shoot may be almost unavoidable, but as long as you did all the other shooting segments perfectly, it is fine to get damaged or miss some shots.
 
-After the Snatchers fight, shoot at the dark silhouette.
-Instead of being penalizing, this will just soft reset your game. Beware about this one especially when going for low saves run.
+#
 
-![](https://media.retroachievements.org/Badge/105843.png) [Deeply Seeded Convictions (5)](https://retroachievements.org/achievement/96041)    
-Complete Act III
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105766.png">
 
-You'll get this at the end of the last cutscene.
+<big><pre>
+[Once Upon a Time in Neo Kobe (10)](https://retroachievements.org/achievement/96003)
+_Kill all the snatchers in the church without missing or taking damage_
+</pre></big>
+
+
+Snatchers are more manageable than the Super Insectoids, but this time we are back with doing a perfect shooting. To destroy them, you need to aim for their heads, but you'll also need to be as fast as possible, to not get shot back.
+
+#
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105767.png">
+
+<big><pre>
+[Heat of the Moment (5)](https://retroachievements.org/achievement/96004)
+_Act III - Kill the... oh.... shit...._
+</pre></big>
+
+
+After the Snatchers fight, you'll enter in a room with a dark silhouette. When you're able to, immediately shoot at it.
+
+As it is not sure if this action may penalize you or not, it is suggested to do this after you've finished the game. Reload a save at the beginning of the chapter, and then go for this.
+
+#
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105843.png">
+
+<big><pre>
+[Deeply Seeded Convictions (25)](https://retroachievements.org/achievement/96041)
+_Complete Act III_
+</pre></big>
+
+You'll earn this achievement at the end of the last cutscene. This will appear after the rank assignment.
+
+#
 
 ![](https://media.retroachievements.org/Badge/105858.png) [Saving the Day (25)](https://retroachievements.org/achievement/96037)   
 Complete the game with less than 3 saves
 
-Work your way through the game with only 2 saves and you'll get this during the credits.
+As written at the beginning, you are basically required to go through the game with 2 saves. These can be either the saves the game lets you make at the end of each chapter, or otherwise saves made anywhere else you choose.
 
-![](https://media.retroachievements.org/Badge/105854.png) [Captain Obvious (10)](https://retroachievements.org/achievement/96020)   
-Complete Act III with the Captain rank or higher
+#
 
-See `Sweet Smell of Success` for details.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105854.png">
 
-![](https://media.retroachievements.org/Badge/105851.png) [Major Malfunction (25)](https://retroachievements.org/achievement/96035)   
-Complete Act III with the Major rank or higher
+<big><pre>
+[Captain Obvious (10)](https://retroachievements.org/achievement/96020)
+_Complete Act III with the Captain rank or higher_
+</pre></big>
 
-See `Sweet Smell of Success` for details.
+See `Sweet Smell of Success` for more details.
 
-![](https://media.retroachievements.org/Badge/105853.png) [Colonel of Truth (25)](https://retroachievements.org/achievement/96021)   
-Complete Act III with the Colonel rank or higher
+#
 
-See `Sweet Smell of Success` for details.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105851.png">
 
-![](https://media.retroachievements.org/Badge/105852.png) [Sweet Smell of Success (50)](https://retroachievements.org/achievement/96039)   
-Complete Act III with the General rank
+<big><pre>
+[Major Malfunction (25)](https://retroachievements.org/achievement/96035)
+_Complete Act III with the Major rank or higher_
+</pre></big>
 
-You should get this, and the other rank related achievements, when Mika salutes you.
+See `Sweet Smell of Success` for more details.
 
-In the end, what you need here is to have a complete route that has the fewest required actions to get through the game, and the events that are necessary to do. As long as you don't make too many interactions that don't contribute to progression, and avoid the negative events, you should be fine.
+#
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105853.png">
+
+<big><pre>
+[Colonel of Truth (25)](https://retroachievements.org/achievement/96021)
+_Complete Act III with the Colonel rank or higher_
+</pre></big>
+
+You will earn the rank of Colonel if you did not do any of the secondary events that are necessary for the General rank.
+
+See `Sweet Smell of Success` for more details.
+
+#
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105852.png">
+
+<big><pre>
+[Sweet Smell of Success (50)](https://retroachievements.org/achievement/96039)
+_Complete Act III with the General rank_
+</pre></big>
+
+At the end of the game, where Gillian talks with Jamie, Mika, Katrina, after some dialogs, Mika will salute you, while announcing your new rank.
+
+On top of anything written at the beginning of the guide, you may also want to use any guides that will tell you what options to use to progress the story. Naturally, don't forget about the secondary events that are important.\
+As a further reminder, you may also go for other achievements while doing the General rank, as long as those achievements don't potentially ruin your run. Remember to make some saves to avoid this possibility
