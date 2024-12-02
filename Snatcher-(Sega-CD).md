@@ -3,6 +3,7 @@
 </p>
 
 # Summary
+
 * **Estimated Difficulty**: 5/10
 * **Approximate Time for Mastery**: 50h+
 * **Minimum Playthroughs for Mastery**: 2 (one will be a run with the lowest amount of saves)
@@ -623,7 +624,7 @@ Complete Act I
 
 You'll get this automatically after the cutscene.
 
-# ACT 2: CURE
+## ACT 2: CURE
 
 ![](https://media.retroachievements.org/Badge/105814.png) [Gunslinger (10)](https://retroachievements.org/achievement/96029) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
 Get a perfect score without missing any shots at the shooting range on the intermediate difficulty
@@ -832,7 +833,7 @@ _Complete Act II_
 
 You'll earn this achievement after the last cutscene of the act.
 
-# ACT 3: JUNK
+## ACT 3: JUNK
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105768.png">
 
