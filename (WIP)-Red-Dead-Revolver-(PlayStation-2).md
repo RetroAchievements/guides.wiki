@@ -8,15 +8,15 @@ This guide provides comprehensive details on how to unlock each achievement with
 
 <h3 id=ToC> 📑 Table of Contents</h3>
 
-- **[Achievement Guide](#AchievementGuide)** <sup>(divided by category)</sup>
-    - *[Story Mode](#Progression)*
-    - *[Story Mission Challenges](#StoryChallenges)*
-    - *[Bounty Hunter Mode](#BountyHunterChallenges)*
-    - *[Showdown Challenges](#ShowdownChallenges)*
-    - *[Unlocks](#Unlocks)*
-- **[Leaderboard Guide](#LeaderboardGuide)**
-- **[Credits](#Credits)**
-- **[Footnotes](#Footnotes)**
+- 💎 **[Achievement Guide](#AchievementGuide)** <sup>(divided by category)</sup>
+    - 🏆 *[Story Mode](#Progression)*
+    - 🏆 *[Story Mission Challenges](#StoryChallenges)*
+    - 🏆 *[Bounty Hunter Mode](#BountyHunterChallenges)*
+    - 🏆 *[Showdown Challenges](#ShowdownChallenges)*
+    - 🏆 *[Unlocks](#Unlocks)*
+- 🥇 **[Leaderboard Guide](#LeaderboardGuide)**
+- 📜 **[Credits](#Credits)**
+- ✏️ **[Footnotes](#Footnotes)**
 
 <h1 id=AchievementGuide>
     💎 Achievement Guide
@@ -104,7 +104,7 @@ Most achievements in this category require specific difficulty levels. Achieveme
 > #### Additional Notes
 > - The player is required to finish a mission from start to finish without using any cheats. Although a select few of these custom-made challenge achievements require certain cheats to be active for the [trigger indicator](#RA_Trigger) to show up. The best way to be eligible for unlocking the achievement, is to activate the cheat once the mission starts. Then restart the level through the pause menu. If everything is in order, a [trigger indicator](#RA_Trigger) should be displayed, telling the player he's eligible for unlocking the achievement.
 >
-> - Cheats must first be unlocked through playing the Bounty Hunter Mode, which is unlocked once the selected player profile has completed the game once. A full list explaining how to unlock all cheats can be found on [Red Dead Fandom Wiki - Cheats](https://reddead.fandom.com/wiki/Cheats_in_Revolver "Red Dead Fandom Wiki - Cheats")
+> - To access cheats, players must first unlock them by completing missions in Bounty Hunter Mode, which becomes available after finishing the game once on the selected player profile. A detailed list of which cheats correspond to specific Bounty Hunter missions can be found on the [Red Dead Fandom Wiki - Cheats](https://reddead.fandom.com/wiki/Cheats_in_Revolver "Red Dead Fandom Wiki - Cheats"). Each unlockable cheat is tied to at least one achievement in this category.
 >
 > - Don't forget to turn off the cheats if they're not required for certain achievements.
 >
@@ -194,7 +194,7 @@ Some of these Bounty Hunter Mode challenges can be pretty hard. If you're having
 | <h3 id=a_BountyHuntChapter2>**Flawless Cut**</h3><sub>*a_BountyHuntChapter2*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/533234.png "Achievement badge icon") | - Chapter 2, "Bounty Hunter": Clear the level without being hit. |
 | <h3 id=a_BountyHuntChapter3>**Slick Streetfight**</h3><sub>*a_BountyHuntChapter3*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/535543.png "Achievement badge icon") | - Chapter 3, "Ugly Streetfight": Complete the level without hitting the Sheriff. |
 | <h3 id=a_BountyHuntChapter5>**Railrushed**</h3><sub>*a_BountyHuntChapter5*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/535542.png "Achievement badge icon") | - Chapter 5, "Railroaded": Defeat Hoss within 2 minutes. |
-| <h3 id=a_BountyHuntChapter6>**Roaring Carnival**</h3><sub>*a_BountyHuntChapter6*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/535541.png "Achievement badge icon") | - Chapter 6, "Carnival Life": Get a combo for over \$500 and defeat Pig Josh. <br><br> - A [measured indicator](#RA_Measure) keeps track of the current achieved highest combo. <br> - A [trigger indicator](#RA_Trigger) will be displayed during the mission once the required combo has been achieved. |
+| <h3 id=a_BountyHuntChapter6>**Bombastic Carnival**</h3><sub>*a_BountyHuntChapter6*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/535541.png "Achievement badge icon") | - Chapter 6, "Carnival Life": Get a combo for over \$500 and defeat Pig Josh. <br><br> - A [measured indicator](#RA_Measure) keeps track of the current achieved highest combo. <br> - A [trigger indicator](#RA_Trigger) will be displayed during the mission once the required combo has been achieved. |
 | <h3 id=a_BountyHuntChapter7>**Brawny Show**</h3><sub>*a_BountyHuntChapter7*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/535540.png "Achievement badge icon") | - Chapter 7, "Freak Show": Kill Atlas and get a combo for over \$300. <br><br> - A [measured indicator](#RA_Measure) keeps track of the current achieved highest combo. <br> - A [trigger indicator](#RA_Trigger) will be displayed during the mission once the required combo has been achieved. |
 | <h3 id=a_BountyHuntChapter8>**Treasure Valley**</h3><sub>*a_BountyHuntChapter8*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/535539.png "Achievement badge icon") | - Chapter 8, "Rogue Valley": Find the 3 treasures. <br><br> - A [measured indicator](#RA_Measure) keeps track of how many boxes are destroyed/found. |
 | <h3 id=a_BountyHuntChapter9>**Wraith of the West**</h3><sub>*a_BountyHuntChapter9*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/535538.png "Achievement badge icon") | - Chapter 9, "Ghost Town": Complete the level in 4 minutes. |
@@ -306,16 +306,27 @@ The achievements under this category revolve around unlocking various gameplay m
 
 
 <h1 id=LeaderboardGuide>
-    🏅 Leaderboard Guide 
+    🥇 Leaderboard Guide 
 </h1>
 
+This section provides a detailed breakdown of the various leaderboards featured in the game, helping players understand how to compete, measure progress, and achieve high scores. Each leaderboard is thoroughly explained, covering its purpose, requirements, and how scores are calculated.
+
+Inside, you’ll find:
+- **Leaderboard Overviews**: A description of what each leaderboard represents, such as chapter completion challenges or special gameplay modes.
+- **Start Requirements**: Information on how to activate the leaderboard, including prerequisites like starting conditions and restrictions on cheats.
+- **Cancel Conditions**: Clear explanations of what actions or circumstances will deactivate or invalidate your leaderboard attempt.
+- **Submit Conditions**: The steps necessary to successfully submit your score to the leaderboard.
+- **Score Calculation Details**: A breakdown of how your score is determined, with formulas and factors like accuracy, damage taken, time spent, and other gameplay metrics.
+
+With this guide, you'll not only understand the mechanics behind each leaderboard but also gain insights into how to optimize your performance and climb the ranks. Whether you're aiming to perfect a story chapter on higher difficulties or striving for the top spot in specific challenges, this section equips you with everything you need to know.
+
 <details>
-    <summary><b><u>Click here</u> ◂</b> to open this guide</summary><br>
+    <summary><b><u>Click here</u> ◂</b> to open the Leaderboard Guide</summary><br>
 
 | Title <sub><sup><i>(dev_id)</i></sup></sub> | Guidance & Insights |
 |:---:|---|
 | <h3 id=lb_Chapter...>**Bounty Boards**</h3><sub>*lb_Chapter...*</sub> <br><br> | - This is a series of leaderboards for completing different story chapters on different difficulties. <br> - There's about 20 story missions (with a post-mission reward menu) and about 4 difficulties to master. <br><br> - This series of leaderboards is not functional in Bounty Hunter Challenge Mode. <br><br> <h4>Start Requirements</h4> - The corresponding chapter must have been started from the beginning. After 7-20 seconds (depends on cutscenes) the leaderboard will start. <br> - No cheat must be active prior to starting the mission. <br><br> <h4>Cancel Conditions</h4> - Leaderboard will be canceled when any cheat is active. <br> - When the player replays/restarts the level or quits. <br><br> <h4>Submit Conditions</h4> - The leaderboard will submit when pressing *OK* on the post-mission reward menu. <br><br> <h4>Measured Value</h4> - The score which is submitted/shown during gameplay is a custom score created with the following aspects: <br> <sub> ∙ Bounty/money collected during gameplay + the bounty reward for completing the mission. <br> ∙ Accuracy <br> ∙ Damage taken <br> ∙ Time spent in mission <br> ∙ Best Combo <br> ∙ Headshots <br> ∙ Death toll / Kills <br> ∙ Rating stars achieved (shown on the post-mission reward menu).</sub> <br><br> <h5>The Full Formula:</h5> <sub> (*BountyCollected* * ((*accuracy* * 5) + 12)) <br> - (*RawDamageTaken* * 5) <br> - (*TimeInSeconds* * 3) <br> + (*BestCombo* * *BestComboMultiplier*) <br> + (*BestCombo* * *BestComboMultiplier*) <sub>(yes... twice)</sub>  <br> + (*Headshots* * 500) <br> + (*DeathToll*/*Killcount* * 200) <br> + (10,000 for each *stat star*) </sub> <br><br><sub>**Developer note ⁃** *The score shown during mission gameplay is not entirely accurate, especially when the player has spent money. The score shown in the post-mission reward menu is accurate and is the one which is submitted on the leaderboard.* </sub> |
-| <h3 id=lb_ShowdownFastestBounty>**Bounty Rush**</h3><sub>*lb_ShowdownFastestBounty*</sub> <br><br> | - A leaderboard which showcases who can achieve a $15,000 bounty the fastest, in a Showdown/Multiplayer match vs 3 CPUs. <br> - This leaderboard shows a timer when it's active. <br><br> <h4>Start Requirements</h4> - All 4 of the Showdown player slots must be filled. Player slot 1 is filled by the human player and the others are filled by the CPU/AI. <br> - Any characters and any stage is allowed. <br> - The human player must not have any allies in their team. <br> - The game mode must be set to "Bounty Hunter" with a bounty limit of 15,000. <br> - No cheat must be active prior to starting the match. <br> - The leaderboard will start 3-5 seconds after the match begins. <br><br> <h4>Cancel Conditions</h4> - Leaderboard will be canceled when pressing quit on the pause menu. <br> - When pressing *Restart Level* on the pause menu or pressing *Replay* on the post-match menu, the leaderboard will also be reset. After a few seconds the leaderboard will restart if all start requirements are met (check above). <br> - The leaderboard will be canceled when activating a cheat. <br><br> <h4>Submit Conditions</h4> - The leaderboard will be submitted once the post-match menu is displayed. <br><br> <h4>Measured Value</h4> - The game keeps track of how long the match is running in seconds. This is the value/timer which is tracked in the RAoverlay and is lateron submitted. |
+| <h3 id=lb_ShowdownFastestBounty>**Bounty Rush**</h3><sub>*lb_ShowdownFastestBounty*</sub> <br><br> | - A leaderboard which showcases who can achieve a $15,000 bounty the fastest, in a Showdown/Multiplayer match vs 3 CPUs. <br> - This leaderboard shows a timer when it's active. <br><br> <h4>Start Requirements</h4> - All 4 of the Showdown player slots must be filled. Player slot 1 is filled by the human player and the others are filled by the CPU/AI. <br> - Any characters and any stage is allowed. <br> - The human player must not have any allies in their team. <br> - The game mode must be set to "Bounty Hunter" with a bounty limit of 15,000. <br> - No cheat must be active prior to starting the match. <br> - The leaderboard will start 3-5 seconds after the match begins. <br><br> <h4>Cancel Conditions</h4> - Leaderboard will be canceled when pressing quit on the pause menu. <br> - When pressing *Restart Level* on the pause menu or pressing *Replay* on the post-match menu, the leaderboard will also be reset. After a few seconds the leaderboard will restart if all start requirements are met (check above). <br> - The leaderboard will be canceled when activating a cheat. <br> - The leaderboard will be canceled when a CPU player has won the match. <br><br> <h4>Submit Conditions</h4> - The leaderboard will be submitted once the post-match menu is displayed and the human player is the sole winner. <br><br> <h4>Measured Value</h4> - The game keeps track of how long the match is running in seconds. This is the value/timer which is tracked in the RAoverlay and is lateron submitted. |
 | <h3 id=lb_ShowdownLargestBounty>**Most Wanted**</h3><sub>*lb_ShowdownLargestBounty*</sub> <br><br> | - A leaderboard which showcases who can achieve the largest sum of money in a 15 minute Sundown Multiplayer match against 3 CPUs. <br> - This leaderboard will start/submit on the same frame as the match ends, because the game already shows how much money the player has gathered. <br><br> <h4>Start Requirements</h4> - The player must have started a Sundown match with a fight time of 10 minutes. <br> - All 4 player slots must have been filled, the human player in slot 1 and 3 CPU's in the other slots. <br> - The human player must not have any allies. <br> - Any characters and any stage is allowed. <br> - Activating a cheat will disable/lock the leaderboard. To reset this lock, you'll need to disable all cheat with the correct requirements listed here prior to starting the match. <br><br> <h4><s>Cancel Conditions</s></h4> <br> <h4>Submit Conditions</h4> - Instant submit when the post-match overview menu is displayed. <br><br> <h4>Measured Value</h4> - The money/bounty collected during the match. |
 | <h3 id=lb_ShowdownBestCombo>**Unstoppable String**</h3><sub>*lb_ShowdownBestCombo*</sub> <br><br> | - A leaderboard which showcases who can achieve the highest combo in a Showdown/Multiplayer match vs 3 CPU's. <br> - This leaderboard will start/submit on the same frame as the match ends, because the game already shows the combo above the money counter, the money which is shown when hitting + the multiplier when killing players, not the money which is awarded for getting a kill. <br><br> <h4>Start Requirements</h4> - The player must have started a Showdown/Multiplayer match, any game mode is allowed. <br> - All 4 player slots must have been filled, the human player in slot 1 and 3 CPU's in the other slots. <br> - The human player must not have any allies. <br> - Any characters and any stage is allowed. <br> - Activating a cheat will disable/lock the leaderboard. To reset this lock, you'll need to disable all cheat with the correct requirements listed here prior to starting the match. <br><br> <h4><s>Cancel Conditions</s></h4> <br> <h4>Submit Conditions</h4> - Instant submit when the post-match overview menu is displayed. This leaderboard will be submitted with a small delay (1 second) after the post-match menu is displayed. <br><br> <h4>Measured Value</h4> - The value which is submitted is the one shown under *Combo* on the post-match menu. This value is calculated from hitting other players and is multiplied by a killstreak counter. |
 
@@ -331,23 +342,18 @@ The achievements under this category revolve around unlocking various gameplay m
 
 
 <h1 id=Credits>
-    Credits
+    📜 Credits
 </h1>
 
-[ASolidSnack](https://retroachievements.org/user/ASolidSnack) - *Achievement Set Developer*, *Badge Design* & *RAguide Writer*
-
-[TheWTFdude](https://retroachievements.org/user/TheWTFdude) - *Contributor* & *Tester*
-> - Did a whole playthrough, testing most story achievements.
-> - Helped out a bit with badge art.
-
-[Yoshimallow](https://retroachievements.org/user/Yoshimallow)  - *Contributor* & *Tester* 
-> - Helped a lot with creating different concepts/scenarios for the Showdown challenge achievements.
-> - Tested the viability/difficulty of initial custom-made challenge achievements.
-
+| RA-User | Role |
+|:---:|---|
+| <h4>[ASolidSnack](https://retroachievements.org/user/ASolidSnack)</h4> <img src="https://media.retroachievements.org/UserPic/ASolidSnack.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Achievement Set Developer* \| *Badge Design* \| *RA-Guide Author* </b> <br><br> |
+| <h4>[TheWTFdude](https://retroachievements.org/user/TheWTFdude)</h4> <img src="https://media.retroachievements.org/UserPic/TheWTFdude.png" alt="RA-User Avatar Image" width="96" height="96"> | <b> 🟉 *Contributor* \| *Tester* </b> <br><br> - Contributed to badge art: primarily helped with creating the border for the badges as well as coming up with idea's/concepts for several achievement badges. <br> - Tested most story achievements by doing a full playthrough.  |
+| <h4>[Yoshimallow](https://retroachievements.org/user/Yoshimallow)</h4> <img src="https://media.retroachievements.org/UserPic/Yoshimallow.png" alt="RA-User Avatar Image" width="96" height="96"> |  <b> 🟉 *Contributor* \| *Tester* </b> <br><br> - Contributed by creating different scenarios/concepts for the Showdown challenge achievements. <br> - Tested the viability/difficulty of initial custom-made challenge achievements. |
 
 
 <h1 id=Footnotes>
-    Footnotes
+    ✏️ Footnotes
 </h1>
 
 <h4 id=RA_Measure> • Measured Indicator </h4>
