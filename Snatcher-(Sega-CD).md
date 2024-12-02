@@ -172,7 +172,7 @@ _Try the Ramen at Alton Plaza_
 _Visit the fortune teller again in Act 2_
 </pre></big>
 
-To make it easier to indicate which events are considered bad and which ones are not, achievements related to them will be marked with the following. It is suggested to always make a save before doing them, so you can reload it and not jeopardize your ranking possibly.
+To make it easier to indicate which events are considered bad and which ones are not, achievements related to them will be marked with the following icons. It is suggested to always make a save before doing them, so you can reload it and not jeopardize your ranking possibly. Also, progression achievements won't have any icons, as that would be redundant.
 
 | ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb) | **Won't affect ranking** |
 |:-----:|:-----|
@@ -204,7 +204,7 @@ _Complete the game with less than 3 saves_
 
 Essentially, you have to go through the game with just the saves that the game lets you make at the end of each act.\
 Because of this, it is better to go for this once finished with anything else. You won't have to worry about anything extra, while also knowing very well where to go and what option to choose to progress.\
-Alternatively, this can also be good to catch-up with some achievements that you have skipped or missed, if any.
+This can also be a good time to catch up with some achievements that you have skipped or missed, if there are any.
 
 <details><summary>Related Achievements</summary>
 
@@ -216,101 +216,174 @@ Alternatively, this can also be good to catch-up with some achievements that you
 
 ## ACT 1: SNATCH
 
-![](https://media.retroachievements.org/Badge/105565.png) [Sowing the Seeds](https://retroachievements.org/achievement/95976)   
-Watch the entire intro
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105565.png">
 
-Enjoy the intro in it's entirety.
+<big><pre>
+[Sowing the Seeds (0)](https://retroachievements.org/achievement/95976)
+_Watch the entire intro_
+</pre></big>
 
-***
+Enjoy the intro of the game in it's entirety, without skipping it.
 
-![](https://media.retroachievements.org/Badge/105581.png) [A Random Topic (3)](https://retroachievements.org/achievement/95977) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
-Find out about Random Hajile from the Chief
+#
 
-When meeting the Chief for the first time, you'll be able to `ASK` him about any topics. If you pick `ABOUT JUNKER AUTHORITY` 3 times, you'll get `ABOUT BOUNTY HUNTERS` as an option. Choosing this, the name Random Hajile will be mentioned in the dialog.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105581.png">
 
-***
+<big><pre>
+[A Random Topic (3)](https://retroachievements.org/achievement/95977)
+_Find out about Random Hajile from the Chief_
+</pre></big>
 
-![](https://media.retroachievements.org/Badge/105863.png) [The Big Boss (2)](https://retroachievements.org/achievement/96043) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
-Use Jordan to look up Snatcher's creator
+![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)  
+
+When meeting the Chief for the first time, you'll be able to `ASK` him about many topics. If you pick `ABOUT JUNKER AUTHORITY` 3 times, you'll get `ABOUT BOUNTY HUNTERS` as an option. Choosing this, the name Random Hajile will be mentioned.
+
+#
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105863.png">
+
+<big><pre>
+[The Big Boss (2)](https://retroachievements.org/achievement/96043)
+_Use Jordan to look up Snatcher's creator_
+</pre></big>
+
+![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)
 
 You can do this as early as asking Mika `HOW TO USE` in the Computer Room while she's showing you around.
 
-While in the Computer Room, pick `USE JORDAN`. Write the name `KOJIMA` in the I.D. file search to find his file.
+While in the Computer Room, pick `USE JORDAN`. Write `HIDEO` or `KOJIMA` in the I.D. file search to find his file.
 
-***
+#
 
-![](https://media.retroachievements.org/Badge/178337.png) [It's the Only Way to Be Sure! (5)](https://retroachievements.org/achievement/158604) ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)   
-Shoot only the civilians and no snatchers without missing any shots while Mika looks on in horror
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/178337.png">
+
+<big><pre>
+[It's the Only Way to Be Sure! (5)](https://retroachievements.org/achievement/158604)
+_Shoot only the civilians and no snatchers without missing any shots while Mika looks on in horror_
+</pre></big>
+
+![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)  
 
 While Mika is showing you around Junker after meeting the Chief, you can go into the shooting range and choose `PRACTICE`. Instead of shooting Snatchers as you should, shoot all of the civilians instead, without missing a shot.
 
-You won't be able to save just yet, so you have to reset your game, so to not continue with the penalty and for doing the other achievement.
+You won't be able to save just yet, so you have to reset your game, so to not continue the game with the penalty.
 
-***
+#
 
-![](https://media.retroachievements.org/Badge/105690.png) [Snatcher Heart (5)](https://retroachievements.org/achievement/95984) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
-Get a perfect score without missing any shots at the shooting range while Mika is showing you around
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105690.png">
 
-Same as `It's the Only Way to Be Sure!`, but instead do it as you are supposed to. Shoot all of the Snatchers without missing a shot. And don't shoot any civilians this time!
+<big><pre>
+[Snatcher Heart (5)](https://retroachievements.org/achievement/95984)
+_Get a perfect score without missing any shots at the shooting range while Mika is showing you around_
+</pre></big>
 
-***
+![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)
 
-![](https://media.retroachievements.org/Badge/105809.png) [Sharpshooter (5)](https://retroachievements.org/achievement/96019) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
-Get a perfect score without missing any shots at the shooting range on the introductory difficulty
+This time, you have to shoot all of the Snatchers, without missing a shot. Of course, avoid shooting any civilians.
 
-This can be earned at the same time as `Snatcher Heart`, due to having basically the same requirement.
+#
 
-Shoot all Snatchers, no civilians harmed, no shot missed.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105809.png">
+
+<big><pre>
+[Sharpshooter (5)](https://retroachievements.org/achievement/96019)
+_Get a perfect score without missing any shots at the shooting range on the introductory difficulty_
+</pre></big>
+
+![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)
+
+This can be earned together with Snatcher Heart, due to basically having the same requirement.
+
+The introductory difficulty is the very first difficulty that Mika makes you practice when you ask her to use the shooting range. Once she lets you use the shooting range, just as written above, shoot all the Snatchers, without missing a shot, and without shooting any civilians.
 
 For the rest of the achievements related to the shooting range, you'll have to wait for Act II.
 
-***
+#
 
-![](https://media.retroachievements.org/Badge/105566.png) [From Junkie to Junker (5)](https://retroachievements.org/achievement/95764)    
-Obtain your Junker ID and Blaster
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105566.png">
+
+<big><pre>
+[From Junkie to Junker (3)](https://retroachievements.org/achievement/95764)
+_Obtain your Junker ID and Blaster_
+</pre></big>
 
 After getting the Junker I.D. from the chief and the Blaster from Harry, you'll also get this achievement.
 
-***
+#
 
-![](https://media.retroachievements.org/Badge/105567.png) [Head of the Junkers (3)](https://retroachievements.org/achievement/95765)    
-Meet up with Gibson in the Abandoned Factory
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105567.png">
+
+<big><pre>
+[Head of the Junkers (3)](https://retroachievements.org/achievement/95765)
+_Meet up with Gibson in the Abandoned Factory_
+</pre></big>
 
 Proceeding through the Abandoned Factory, you'll inevitably find him.
 
-***
+#
 
-![](https://media.retroachievements.org/Badge/105569.png) [Does This Mean I'm Promoted? (4)](https://retroachievements.org/achievement/95766)    
-Abandoned Factory - Fully investigate the crime scene
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105569.png">
 
-`INVESTIGATE` and `LOOK` anything you can. Remember that you need to keep the clues found as evidence by using `LOOK` and `INVESTIGATE` on them.
+<big><pre>
+[Does This Mean I'm Promoted? (4)](https://retroachievements.org/achievement/95766)
+_Abandoned Factory - Fully investigate the crime scene_
+</pre></big>
 
-***
+![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
 
-![](https://media.retroachievements.org/Badge/105584.png) [Debugging (5)](https://retroachievements.org/achievement/95767) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
-Abandoned Factory - Kill all the insectors without missing or taking damage
+You can miss this achievement if you try too many options that lead to nowhere.
 
-Just like at the shooting range, but now you need to be fast enough so that they won't be able to shoot you.
+Use the `INVESTIGATE` and the `LOOK` option on the crime scene in the Abandoned Factory until you've found every evidence. You'll also need to use `LOOK` and `INVESTIGATE` on the items you've found in order to keep them as evidence.
 
-***
+#
 
-![](https://media.retroachievements.org/Badge/105847.png) [Metal Gear Must Be Stopped (4)](https://retroachievements.org/achievement/96040) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
-Exhaust all options in your new apartment
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105584.png">
 
-Whenever you get into Gillian's Apartment in Act 1, exhaust every single option in his apartment, bathroom included. The achievement should appear when you exhausted everything.
+<big><pre>
+[Debugging (5)](https://retroachievements.org/achievement/95767)
+_Abandoned Factory - Kill all the insectors without missing or taking damage_
+</pre></big>
 
-I wouldn't suggest doing this while going for General, since you'll be repeating options too many times here.
+![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)   
+ 
+After trying to run away from the bomb, you'll be blocked by the Insectoids. If you've tried out the shooting range, than you should be familiar enough with the shooting mechanics, and should not have too many problems here. If not, it's advised to get some familiarity with the shooting range, accessible after 
 
-***
+You can save before this, if you think you'll need to retry.
 
-![](https://media.retroachievements.org/Badge/105769.png) [Bugging the Girl of My Dreams (3)](https://retroachievements.org/achievement/96006) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)     
-Bug Jamie and learn about her dreams
+#
 
-You can find Jamie either ready to go out or in bed when calling for her in Act 1. If you find her in bed, you can `ASK` her about her `DREAMS` and `NEGLIGEE`.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105847.png">
 
-Saving and reloading to find her in bed is suggested, so to not call her too many times.
+<big><pre>
+[Metal Gear Must Be Stopped (4)](https://retroachievements.org/achievement/96040)
+_Exhaust all options in your new apartment_
+</pre></big>
 
-***
+![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)
+
+You can miss this achievement when you exit the apartments after finding Jamie's phone number.
+
+Whenever you come back from the Abandoned Factory, you'll have the option to move to Gillian's Apartment.\
+Normally you'll need to get here at least once in Act 1, to find Jamie's phone number by using the `INVESTIGATE` option on `PHOTO` and to give her a call. While here, exhaust every option you'll have in both rooms in Gillian's Apartment with `INVESTIGATE` and `LOOK` (3 times each should do it).
+
+For the purpose of obtaining the General rank, it is suggested to make a save before entering the apartment for earning this achievement. After doing so, reload the save and just find the phone number.
+
+#
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105769.png">
+
+<big><pre>
+[Bugging the Girl of My Dreams (3)](https://retroachievements.org/achievement/96006)
+_Bug Jamie and learn about her dreams_
+</pre></big>
+
+![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)   
+
+Whenever you call Jamie in Act 1, you can find her either ready to go out, or in bed. If you find her in bed, use the option `ASK`, followed by `DREAMS` and `NEGLIGEE`.
+
+Saving and reloading to find her in bed is suggested, so to not call her too many times, avoiding a penalty in the ranking.
+
+#
 
 ![](https://media.retroachievements.org/Badge/105962.png) [She's as Green as They Come (2)](https://retroachievements.org/achievement/96107) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
 Have Mika eavesdropon your phone call with Jamie
@@ -319,7 +392,7 @@ You can do this whenever you want in act 1. The earliest this can be done is rig
 
 You just need to call Jamie when you're in front of Mika.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105588.png) [The Short Answer (5)](https://retroachievements.org/achievement/95769) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
 Give the correct password to Napoleon, AFTER taking the steps to obtain it
@@ -348,7 +421,7 @@ If he's saying "The Revolution", the answer is `IS ENDED`.
 
 It's important to note that whenever you give him the password, he'll ask to meet him in Alton Plaza. You have only a certain amount of time to meet him before he leaves, requiring you to call him again. It's suggested to finish everything you may need to do before calling him to not waste time.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105608.png) [Late Night Masquerade (5)](https://retroachievements.org/achievement/95785)    
 Discover the locations of Outer Heaven and Plato's Cavern
@@ -364,7 +437,7 @@ The number is 69-1170
 
 You need to know about the ad from Napoleon before calling them.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105906.png) [Chief The Thief (3)](https://retroachievements.org/achievement/96049) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
 Spot the Chief in Alton Plaza
@@ -375,7 +448,7 @@ While in Alton Plaza, `LOOK` at the `AREA` until Jamie and the Chief are seen to
 
 Another achievement is related to this. If you don't do this, and also call Jamie and `TALK` to her about her being in Alton Plaza (you have until end of chapter to do so), you won't be able to do the other.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105597.png) [A Seed Without Soil (4)](https://retroachievements.org/achievement/95781) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
 Try to pick up women in Alton Plaza until options are exhausted  
@@ -385,21 +458,21 @@ A `PICK UP WOMEN` option will appear. Select this option 4 times to exhaust it.
 
 I also don't suggest going for this when going for General. Picking up women does not penalize you like you think it would, but it does take too many times using that one option to get this.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105763.png) [This Town Ain't Big Enough (4)](https://retroachievements.org/achievement/96001) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
 Call the LoveLine until they go out of business.
 
 If you `LOOK` at the `NEARBY PEOPLE`, you'll be handed a tissue with a videophone number for the Loveline. Call the given number 3 times until a discussion about censorship starts.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105599.png) [What a Hack (3)](https://retroachievements.org/achievement/95782) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
 Visit the Fortune Teller
 
 `LOOK` at the `NEARBY CROWD` until Metal Gear sees the Fortune Teller. `LOOK` and `INVESTIGATE` the `FORTUNE TELLER`, then `GET FORTUNE TOLD` to get a cutscene.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105590.png) [Trust Me, I'm A Junker (5)](https://retroachievements.org/achievement/95978) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
 Gain entry into Gibson's home without getting any questions wrong
@@ -415,7 +488,7 @@ About Katrina, the answers are `BIRTHMARK`, `HEART-SHAPED` (`HEART` is also acce
 
 </details>
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105598.png) [How Far Can Too Far Go? (4)](https://retroachievements.org/achievement/95780) ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)    
 Get forced to leave Gibson's house
@@ -423,14 +496,14 @@ Get forced to leave Gibson's house
 This can be done right when you gain access to the house.
 Use the option `DO SOMETHING` accompanied by `PERSUADE` for a few times and she'll kick you out of the house.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105594.png) [Whistleblower (4)](https://retroachievements.org/achievement/95979)     
 Find out the reason Gibson was killed
 
 This will be earned after looking at the computer in the study and using the disk to see its contents.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/210338.png) [If You've Seen One Shopping Plaza, You’ve Seen the Mall (5)](https://retroachievements.org/achievement/189422) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
 Promise to take Katrina shopping
@@ -439,27 +512,28 @@ Ask Katrina about herself. Then move into another place (like Alton Plaza), come
 
 I suggest to also save before doing this just in case, as the game can penalize you even when going to places repeatedly. Especially when not required.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105602.png) [A Sinking Feeling (3)](https://retroachievements.org/achievement/95983) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
 Try the Neo Kobe Pizza outside of Plato's Cavern
 
 Outside of Plato's Cavern, choose the `SMELL` option. `INVESTIGATE` the `FOOD STAND` 2 times and `SMELL` again until you get the `EAT NEO KOBE PIZZA` option.
 
-***
+#
+
 ![](https://media.retroachievements.org/Badge/105907.png) [Ancient Relic (2)](https://retroachievements.org/achievement/96050) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
 Find an old videotape
 
 While inside Plato's Cavern, pick `INVESTIGATE` and then `INSIDE STORE` for at least 6 times and you should find a VHS.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105601.png) [Operation Intrude N313 (5)](https://retroachievements.org/achievement/95771)    
 Obtain a mask and successfully infiltrate Outer Heaven
 
 When outside of Outer Heaven, use one of the masks that you bought at Plato's Cavern and get inside.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105603.png) [The Good Ol' Days (3)](https://retroachievements.org/achievement/95784) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
 Get more information on the group of Konami characters
@@ -468,14 +542,14 @@ Inside Outer Heaven, you'll notice some familiar faces by looking at the costume
 
 I hope you know your Konami characters!
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105605.png) [Gillian? What Happened!? Gillian! GILLIAAAANN!! (3)](https://retroachievements.org/achievement/95779) ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)    
 Get Kicked out of Outer Heaven
 
 `SHOW` your Junker I.D. while inside Outer Heaven.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105604.png) [Neo Kobe Decadence (5)](https://retroachievements.org/achievement/95778) ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)    
 Get Isabella's phone number then celebrate with all the food and drinks you can handle
@@ -484,14 +558,14 @@ During the dancer's interrogation, you can `ASK` for her videophone number. Afte
 
 After doing so, finish the questioning, and `ORDER FOOD` or `DRINKS` until the game doesn't let you order anymore.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/210337.png) [Food for Thought (5)](https://retroachievements.org/achievement/189421) ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)    
 Receive a stiff reprimand from the chief for spending too much money
 
 After doing what `Neo Koba Decadence` requires to do, returning to Junker HQ will sent you to the Chief's office to be reprimended for spending too much cash at Outer Heaven.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105607.png) [A Sketchy Suspect (5)](https://retroachievements.org/achievement/95980)    
 Complete the composite sketch and find two suspects
@@ -514,35 +588,35 @@ In case you can't figure out which options are correct (it is kind of difficult 
 
 </details>
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105764.png) [Father's Day (4)](https://retroachievements.org/achievement/95987) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
 Reunite a father and his son
 
 When outside of Ivan's Apartment, you can ask the freemen `ABOUT BACKGROUND`. Do this 4 times and they'll give you a videophone number of the son of an old man they're taking care of, asking you to call him for his sake.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105609.png) [I Gotta Hand it to You (10)](https://retroachievements.org/achievement/95772) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
 Shoot a gun out of someone's hand before they have a chance to shoot you
 
 Right when he opens the door, ready the gun when the life bar appears and immediately shoot the gun.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105610.png) [Snatcher Don't Surf (5)](https://retroachievements.org/achievement/95773)    
 Finish investigating Ivan's Apartment
 
 `INTERROGATE` him, then `LOOK` and `INVESTIGATE` his room and his bathroom, when moving there, until you find dirt on him.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105611.png) [Damaged Goods (5)](https://retroachievements.org/achievement/95773) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
 Take out your first Snatcher without missing or taking damage
 
 The Snatcher will appear at two different points rather fast, but it shouldn't be that difficult to take down.
 
-***
+#
 
 ![](https://media.retroachievements.org/Badge/105612.png) [Some Random Guy (10)](https://retroachievements.org/achievement/95981)    
 Complete Act I
@@ -558,6 +632,8 @@ Just at the start of Act II, you can go straight to the shooting range. Selectin
 
 It's a faster version of the introductory level, but it should take you just a few tries to do this.
 
+#
+
 ![](https://media.retroachievements.org/Badge/105815.png) [The Neo Kobe Kid (50)](https://retroachievements.org/achievement/96030) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
 Get a perfect score without missing any shots at the shooting range on the highest difficulty
 
@@ -567,15 +643,21 @@ On the highest difficulty, some civilians will be Snatchers disguised. They can 
 
 I highly suggest to save after you get this difficulty. This is because if you make a bad enough score, the game can actually decrease the difficulty, requiring doing perfect scores in intermediate again.
 
+#
+
 ![](https://media.retroachievements.org/Badge/105614.png) [Two Hungry Four This (3)](https://retroachievements.org/achievement/95783) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
 Try the Ramen at Alton Plaza
 
 While in Alton Plaza, just `LOOK` at `AREA` and a cutscene will start.
 
+#
+
 ![](https://media.retroachievements.org/Badge/105613.png) [Her Snatch (3)](https://retroachievements.org/achievement/95775)    
 View a Startling Voice Message
 
 You'll get this by calling Jamie.
+
+#
 
 ![](https://media.retroachievements.org/Badge/210339.png) [My Chief Concern (5)](https://retroachievements.org/achievement/189423) ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
 Find out what Jamie was doing with the Chief
@@ -584,10 +666,14 @@ Requires to find Jamie with the Chief in Alton Plaza and asking her about it in 
 
 Ask Jamie again in Act 2 about her being in Alton Plaza with the chief, then ask the Chief about this.
 
+#
+
 ![](https://media.retroachievements.org/Badge/105911.png) [Missing you Already (5)](https://retroachievements.org/achievement/95770)    
 Receive a distress call from Katrina and search the house
 
 After calling Jamie on the videophone number at her workplace, and after investigating the OLEEN Hospital, you should get a call from Mika urging you to go to Gibson's house.
+
+#
 
 ![](https://media.retroachievements.org/Badge/210340.png) [This is not a Trick. This is True Power! (5)](https://retroachievements.org/achievement/189424) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
 Visit the fortune teller again in Act 2
@@ -596,10 +682,14 @@ You won't find the Fortune Teller in Act 2 if you didn't find her in Act 1.
 
 While looking for Jamie in Alton Plaza, use the option `SEARCH FOR KATRINA` a few times until you find the Fortune Teller again. Then use `GET FORTUNE TOLD` to get a cutscene.
 
+#
+
 ![](https://media.retroachievements.org/Badge/105616.png) [I've Seen Things You People Wouldn't Believe... (5)](https://retroachievements.org/achievement/95776)    
 See what should not be seen
 
 This will be gotten while investigating your apartment when there's a suspected intrusion, after investigating Gibson's House.
+
+#
 
 ![](https://media.retroachievements.org/Badge/105692.png) [God Save the Queen (5)](https://retroachievements.org/achievement/95926)    
 Finish the investigation at Queens Hospital
