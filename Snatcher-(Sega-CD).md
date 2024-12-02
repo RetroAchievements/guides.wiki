@@ -73,9 +73,6 @@ While playing the game, you may want to go after the other achievements. Most of
 * [The Big Boss](https://retroachievements.org/achievement/96043)
 * [Does This Mean I'm Promoted?](https://retroachievements.org/achievement/95766)
 * [Debugging](https://retroachievements.org/achievement/95767)
-* [Sharpshooter](https://retroachievements.org/achievement/96019)
-* [Gunslinger](https://retroachievements.org/achievement/96029)
-* [The Neo Kobe Kid](https://retroachievements.org/achievement/96030)
 * [A Floppy What?](https://retroachievements.org/achievement/95768)
 * [Metal Gear Must Be Stopped](https://retroachievements.org/achievement/96040)
 * [Bugging the Girl of My Dreams](https://retroachievements.org/achievement/96006)
@@ -97,6 +94,9 @@ While playing the game, you may want to go after the other achievements. Most of
 * [Father's Day](https://retroachievements.org/achievement/95987)
 * [I Gotta Hand it to You](https://retroachievements.org/achievement/95772)
 * [Damaged Goods](https://retroachievements.org/achievement/95774)
+* [Sharpshooter](https://retroachievements.org/achievement/96019)
+* [Gunslinger](https://retroachievements.org/achievement/96029)
+* [The Neo Kobe Kid](https://retroachievements.org/achievement/96030)
 * [Her Snatch](https://retroachievements.org/achievement/95775)
 * [My Chief Concern](https://retroachievements.org/achievement/189423)
 * [Two Hungry Four This](https://retroachievements.org/achievement/95783)
@@ -128,7 +128,7 @@ To increase your ranking, different actions are necessary to do so:
 * When dying, do not select continue, or you'll be penalized. Reloading a prior save circumvents this penalty;
 * Do not do any interactions that are considered bad, creepy, or that make you look incompetent. Reload a prior save if it happens.
 * Using too many options that lead to nowhere will cause your rank to drop all the way to Captain. Either Spamming the same option, moving to places not required, or even using every option once, unless they they are intended to progress. It is suggested to follow a route that has the minimum amount of options used to get through the game.
-* Do no use options that lead nowhere too much. You can get some achievements while going for the General rank, but you're worried about it, you can make a save before doing them and reload that, to not waste too much time.
+* Do no use options that lead nowhere too much. You can get some achievements while going for the General rank, but if you're worried about it, you can make a save before doing them and reload that, to not waste too much time.
 
 There are some points to keep in mind while going for the General rank:
 * The amount of saves and time in a save time has no impact in the ranking;
@@ -174,9 +174,9 @@ _Visit the fortune teller again in Act 2_
 
 To make it easier to indicate which events are considered bad and which ones are not, achievements related to them will be marked with the following. It is suggested to always make a save before doing them, so you can reload it and not jeopardize your ranking possibly.
 
-| ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb) | **Will affect nothing** |
+| ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb) | **Won't affect ranking** |
 |:-----:|:-----|
-| ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72) | **Will affect your rank** |
+| ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72) | **Will affect ranking** |
 | ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c) | **Important for General rank** |
 
 <details><summary>Related Achievements</summary>
@@ -606,63 +606,141 @@ Finish the investigation at Queens Hospital
 
 You'll get this after finishing investigating the third room in the hospital.
 
-![](https://media.retroachievements.org/Badge/105730.png) [Table This Discussion (5)](https://retroachievements.org/achievement/95964)    
-Solve the patient record riddle
+#
 
-You need to look up a periodic table of chemical elements to find this solution. Take the initials of each element Napoleon will translate to you and put them together.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105730.png">
 
-<details>
+<big><pre>
+[Table This Discussion (5)](https://retroachievements.org/achievement/95964)
+_Solve the patient record riddle_
+</pre></big>
 
-The answer is `BENSON`.
+![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
+
+After finding out about the contents of the patient record, you'll have the option to `INFER` about who the patient is.\
+To find the solution, you'll need to look up a periodic table, and use the symbols of the elements you're given to find the name.
+
+<details><summary>Answer</summary>
+
+`BENSON`
 
 </details>
 
-![](https://media.retroachievements.org/Badge/105908.png) [Privates Investigator (5)](https://retroachievements.org/achievement/96069) ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)    
-Attempt to investigate Mika until she cracks
+#
 
-This achievement can be missed if you get in the turbocycle and try to go somewhere after doing everything at Junker HQ at this point in the game.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105908.png">
 
-After solving the patient record, `TALK` to Mika about the patient record. After the dialog, `INVESTIGATE` her a few times and she'll snap.
+<big><pre>
+[Privates Investigator (5)](https://retroachievements.org/achievement/96069)
+_Attempt to investigate Mika until she cracks_
+</pre></big>
 
-![](https://media.retroachievements.org/Badge/105731.png) [I can't Drive 55 (4)](https://retroachievements.org/achievement/95966)
-Experience some car trouble
+![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)
 
-Use up all the options at least once and you'll go through this sequence.
+You'll miss this achievement if you get into the Turbocycle.
 
-![](https://media.retroachievements.org/Badge/105734.png) [Impressive! (5)](https://retroachievements.org/achievement/95968) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
-Kill the snatcher in the hospital basement without missing or taking damage
+After solving the patient record, you'll move on to the JUNKER HQ. After arriving there, `TALK` to Mika about `CONTENTS OF PATIENT RECORD`. After the dialog, `INVESTIGATE` her a few times and she should snap.\
+This can be earned as soon as you talk to her about the patient record, but if you don't, you can try again after finding out about the hidden photo in the Chief's Office.
 
-This fight is in 2 parts. Shoot at the Snatcher's head in the first part, than just shoot at it on the second part.
+#
 
-![](https://media.retroachievements.org/Badge/105738.png) [Under Reconstruction (5)](https://retroachievements.org/achievement/95982)    
-Finish investigating the hospital basement
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105731.png">
 
-You'll get this after investigating the first two rooms and then the third room in the hospital basement.
+<big><pre>
+[I Can't Drive 55 (4)](https://retroachievements.org/achievement/95966)
+_Experience some car trouble_
+</pre></big>
 
-![](https://media.retroachievements.org/Badge/105617.png) [Random Act of Kindness (5)](https://retroachievements.org/achievement/95777)    
-Escape the hospital
+After investigating the HQ, you'll need to get inside the Turbocycle. You'll then get in a segment where you'll be unable to stop it. Select any option that'll appear at least once and then some other time to make other options appear, until you get to the final option, `HIT THE CONTROL PANEL`. You'll then be saved by Random Hajile.
 
-You'll get this after the cutscene.
+#
 
-![](https://media.retroachievements.org/Badge/105750.png) [Pesticide (10)](https://retroachievements.org/achievement/95985) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
-Survive the insector swarm in Act II without taking damage
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105734.png">
 
-This fight will have more Insectoids than the first one. Otherwise, it's really the same at that one.
+<big><pre>
+[Impressive! (5)](https://retroachievements.org/achievement/95968)
+_Kill the snatcher in the hospital basement without missing or taking damage_
+</pre></big>
 
-![](https://media.retroachievements.org/Badge/105752.png) [A Taxing Ride (5)](https://retroachievements.org/achievement/95986) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
-Kill the Snatcher on your way back to HQ without taking damage
+![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
 
-This is similiar to the Ivan situation. When the lifebar appears, immediately ready your weapon and shoot at the snatcher.
+While investigating the first room in the Hospital's basement, you'll find a Snatcher in there.\
+This shooting segment is actually in two parts. In the first part, shoot the Snatcher in its head. Then, during the cutscene, when Gillian moves out of the screen, immediately aim at the Snatcher and shoot it.
 
-![](https://media.retroachievements.org/Badge/105756.png) [Junker's Honour (10)](https://retroachievements.org/achievement/95992) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
-Kill the snatcher at the end of Act II without missing, wasting ammo, or harming the hostage
+#
 
-You're bound to get hit, as the snatcher will hide behind the hostage and shoot at you. All you can do is just making every shot count and not harm the hostage.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105738.png">
 
-![](https://media.retroachievements.org/Badge/105761.png) [Seeds of Doubt (10)](https://retroachievements.org/achievement/96028)    
-Complete Act II
+<big><pre>
+[Under Reconstruction (5)](https://retroachievements.org/achievement/95982)
+_Finish investigating the hospital basement_
+</pre></big>
 
-You'll get this at the end of the cutscene.
+Investigate the first two rooms at the Hospital's basement, by selecting any option in them once. Then, `INVESTIGATE` the `SWITCHES`. You'll get a new option in `USE SWITCHES`, `1 AND 2 AT THE SAME TIME`. Choose this option, and you'll also be able to investigate the third room.
+
+#
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105617.png">
+
+<big><pre>
+[Random Act of Kindness (5)](https://retroachievements.org/achievement/95777)
+_Escape the hospital_
+</pre></big>
+
+You'll earn this at the end of the cutscene, after finding out about the identity of the Snatchers.
+
+#
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105750.png">
+
+<big><pre>
+[Pesticide (10)](https://retroachievements.org/achievement/95985)
+_Survive the insector swarm in Act II without taking damage_
+</pre></big>
+
+![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
+
+After escaping the Hospital, you'll navigate an abandoned air duct, where you'll encounter some Insectoids.\
+Similiar to the achievement [Debugging](https://retroachievements.org/achievement/95767), only there will be more Insectoids this time around. 
+
+#
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105752.png">
+
+<big><pre>
+[A Taxing Ride (5)](https://retroachievements.org/achievement/95986)
+_Kill the Snatcher on your way back to HQ without taking damage_
+</pre></big>
+
+![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
+
+After finding your way out of the underground, you'll take a Taxi, only to find a Snatcher in there.\
+This is similiar to the achievement [I Gotta Hand it to You](https://retroachievements.org/achievement/95772). When the lifebar appears, immediately ready your weapon and shoot the head of the Snatcher.
+
+#
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105756.png">
+
+<big><pre>
+[Junkers' Honor (10)](https://retroachievements.org/achievement/95992)
+_Kill the snatcher at the end of Act II without missing, wasting ammo, or harming the hostage_
+</pre></big>
+
+![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
+
+After searching for every room in the HQ, you'll finally find the Snatcher in the Front room with the hostage.\
+The Snatcher will appear in different spots, but you'd want to shoot it only in those spots where you don't harm the hostage. If it appears behind the hostage, you should just hold your fire and let it damage you. For this shooting segment, you can't do much different than this.
+
+#
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105761.png">
+
+<big><pre>
+[Seeds of Doubt (10)](https://retroachievements.org/achievement/96028)
+_Complete Act II_
+</pre></big>
+
+You'll earn this achievement after the last cutscene of the act.
 
 # ACT 3: JUNK
 
@@ -672,6 +750,8 @@ You'll get this at the end of the cutscene.
 [A Trivial Pursuit (5)](https://retroachievements.org/achievement/96005)
 _Do not get any of Metal's questions wrong at the beginning of Act III_
 </pre></big>
+
+![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
 
 At the beginning of the Act, Metal Gear will ask you some questions to recapitulate about everything you've learned about the Snatchers.\
 Answer them all correctly.
@@ -699,7 +779,7 @@ Answer them all correctly.
 _Act III - Survive the Super Insector battle_
 </pre></big>
 
-
+After you sent Metal Gear away to get help, you'll move to a room full of Super Insectoids.\
 Unlike the normal Insectoid, these ones are faster, will jump all over the place to avoid being hit, and also shoot much faster. Getting damaged here or missing a shoot may be almost unavoidable, but as long as you did all the other shooting segments perfectly, it is fine to get damaged or miss some shots.
 
 #
@@ -711,7 +791,9 @@ Unlike the normal Insectoid, these ones are faster, will jump all over the place
 _Kill all the snatchers in the church without missing or taking damage_
 </pre></big>
 
+![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
 
+After the Super Insectoids, you can move to the next room, where you'll find Snatchers protecting the last room.\
 Snatchers are more manageable than the Super Insectoids, but this time we are back with doing a perfect shooting. To destroy them, you need to aim for their heads, but you'll also need to be as fast as possible, to not get shot back.
 
 #
@@ -723,6 +805,7 @@ Snatchers are more manageable than the Super Insectoids, but this time we are ba
 _Act III - Kill the... oh.... shit...._
 </pre></big>
 
+![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)
 
 After the Snatchers fight, you'll enter in a room with a dark silhouette. When you're able to, immediately shoot at it.
 
