@@ -519,11 +519,12 @@ _Gain entry into Gibson's home without getting any questions wrong_
 Show her your Junker I.D. when requested, then answer her questions. 
 The answers, just like with Napoleon, need to be found in the I.D. files on the Jordan of the corresponding characters.
 
-<details>
+<details><summary>Solution</summary>
 
-About Gibson's Age, the answer is `55`.
-
-About Katrina, the answers are `BIRTHMARK`, `HEART-SHAPED` (`HEART` is also accepted), `INNER THIGH` (`THIGH` is also accepted).
+About Gibson's Age, the answer is `55`;\
+About Katrina's Mark, the answer is `BIRTHMARK`;\
+About the birthmark's shape, the answer is `HEART-SHAPED` (`HEART` is also accepted);\
+About the birthmark's location, the answer is `INNER THIGH` (`THIGH` is also accepted).
 
 </details>
 
@@ -538,7 +539,7 @@ _Get forced to leave Gibson's house_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)
 
-This can be done right when you gain access to the house.
+This can be done right when you gain access to Gibson's House by answering all of Katrina's question correctly.\
 Use the option `DO SOMETHING` accompanied by `PERSUADE` for a few times and she'll kick you out of the house.
 
 #
@@ -550,7 +551,7 @@ Use the option `DO SOMETHING` accompanied by `PERSUADE` for a few times and she'
 _Find out the reason Gibson was killed_
 </pre></big>
 
-This will be earned after looking at the computer in the study and using the disk to see its contents.
+While investigating the Study at Gibson's House, first choose `LOOK` and `AROUND THE ROOM`. You'll notice an old computer there, and you'll be able to pick `LOOK` and then `COMPUTER` to have a better look. If you've got the Disk in your possession, the one you'll find at the Detective's Room at Junker H.Q., you'll be able to use it by choosing `POSSESSIONS`, `USE`, and then `DISK`, to discover its content.
 
 #
 
@@ -563,9 +564,9 @@ _Promise to take Katrina shopping_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)
 
-Ask Katrina about herself. Then move into another place (like Alton Plaza), come back and ask her again for a few times until she'll ask Gillian to go shopping.
+At Gibson's House in Act 1, when Katrina is still there, choose `ASK` followed by `ABOUT KATRINA`. Then, move into another place (like Alton Plaza, or Junker HQ), come back to Gibson's House and ask her again. Do this a few times until she asks Gillian to go shopping.
 
-I suggest to also save before doing this just in case, as the game can penalize you even when going to places repeatedly. Especially when not required.
+If you're going for the General rank, I suggest making a save before doing this.
 
 #
 
@@ -602,7 +603,7 @@ While inside Plato's Cavern, pick `INVESTIGATE` and then `INSIDE STORE` for at l
 _Obtain a mask and successfully infiltrate Outer Heaven_
 </pre></big>
 
-When outside of Outer Heaven, use one of the masks that you bought at Plato's Cavern and get inside.
+When outside of Outer Heaven, use one of the masks that you bought at Plato's Cavern by selecting `POSSESSIONS`, `USE`, and then `MASK`, to be allowed inside. When you've weared the mask you bought, you can select `GO INSIDE`.
 
 #
 
@@ -615,8 +616,7 @@ _Get more information on the group of Konami characters_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)
 
-Inside Outer Heaven, you'll notice some familiar faces by looking at the costumers. `LOOK` at each one of the `CUSTOMERS`, to identify each one of them.
-
+While inside Outer Heaven, you'll notice some familiar faces. You can select `LOOK`, then `CUSTOMERS`, and you'll be able to identify each one of them.\
 I hope you know your Konami characters!
 
 #
@@ -630,7 +630,7 @@ _Get kicked out of Outer Heaven_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)    
 
-`SHOW` your Junker I.D. while inside Outer Heaven.
+While inside Outer Heaven, use the option `SHOW` and `JUNKER I.D.`. You'll be immediately kicked out of the place, and might need to go somewhere else before going back in again.
 
 #
 
@@ -643,9 +643,8 @@ _Get Isabella's phone number then celebrate with all the food and drinks you can
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)
 
-During the dancer's interrogation, you can `ASK` for her videophone number. After 6 times she'll give it to you.
-
-After doing so, finish the questioning, and `ORDER FOOD` or `DRINKS` until the game doesn't let you order anymore.
+During the dancer's interrogation, you can `ASK` for her videophone number. After 6 times, she'll give it to you.\
+After doing so, finish the questioning, and use the options `ORDER FOOD` or `DRINKS` until the game doesn't let you order anymore.
 
 #
 
@@ -658,7 +657,7 @@ _Receive a stiff reprimand from the chief for spending too much money_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)    
 
-After doing what `Neo Koba Decadence` requires to do, returning to Junker HQ will sent you to the Chief's office to be reprimended for spending too much cash at Outer Heaven.
+After doing what `Neo Koba Decadence` requires you to do, if you return to Junker HQ, you'll be sent to the Chief's office, to be reprimended for spending too much cash at Outer Heaven.
 
 #
 
@@ -760,9 +759,9 @@ _Get a perfect score without missing any shots at the shooting range on the inte
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
 
-Just at the start of Act II, you can go straight to the shooting range. Selecting `PRACTICE` will immedaitely give you access to the intermediate difficulty.
+Just at the start of Act 2, you can go straight to the shooting range. If you've gotten a perfect score before on the Intruductory setting, Selecting `PRACTICE` will immedaitely give you access to the Intermediate difficulty. If not, you'll have to do a perfect score on Intruductory first.
 
-It's a faster version of the introductory level, but it should take you just a few tries to do this.
+Intermediate is a faster version of the introductory level, but it's still a manageable difficulty to beat.
 
 #
 
@@ -775,11 +774,12 @@ _Get a perfect score without missing any shots at the shooting range on the high
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
 
-You need to get at least 3 perfect score in intermediate to get to the highest difficulty. Next time you choose `PRACTICE`, a dialog will start confirming the change in difficulty.
+You need to get at least 3 perfect score with the Intermediate setting to get to the highest difficulty. Next time you choose `PRACTICE`, a dialog will start confirming the change in difficulty.
 
-On the highest difficulty, some civilians will be Snatchers disguised. They can be recognized only within a short time frame where they show their green eyes. The only tip that i can give here is to pay attention to the red bar on the left. It keeps track of how many Snatchers appeared. You can have an idea if there is a Snatcher among the civilians by watching if the bar increases.
+On the highest difficulty, some civilians will be Snatchers disguised. They can be recognized only within a short time frame where they show their green eyes. A good way to approach this is to pay attention to the red bar on the left. It keeps track of how many Snatchers appeared. You can have an idea if there is actually a Snatcher among the civilians, by watching if the bar increases as they appear.
 
-I highly suggest to save after you get this difficulty. This is because if you make a bad enough score, the game can actually decrease the difficulty, requiring doing perfect scores in intermediate again.
+> [!IMPORTANT]  
+> I highly suggest to save after you get this difficulty. This is because if you make a bad enough score, the game can actually decrease the difficulty, requiring you to do perfect scores in Intermediate again.
 
 #
 
@@ -792,7 +792,7 @@ _Try the Ramen at Alton Plaza_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
 
-While in Alton Plaza, just `LOOK` at `AREA` and a cutscene will start.
+While in Alton Plaza, just use `LOOK` followed by `AREA`, and a cutscene will start where Gillian finally eats something.
 
 #
 
@@ -803,7 +803,10 @@ While in Alton Plaza, just `LOOK` at `AREA` and a cutscene will start.
 _View a Startling Voice Message_
 </pre></big>
 
-You'll get this by calling Jamie.
+When trying to call Jamie at the number you find in Act 1, you'll get a registered video that'll give you her work place number.
+
+> [!CAUTION]
+> While you could just call Jamier at her work place, you're needed to call her with her personal number first, or that is seen as "cheating" by the game, and possibily penalizing your rank.
 
 #
 
@@ -816,9 +819,12 @@ _Find out what Jamie was doing with the Chief_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
 
-Requires to find Jamie with the Chief in Alton Plaza and asking her about it in Act I.
+Requires to find Jamie with the Chief in Alton Plaza, and then asking her about it in Act 1.
 
-Ask Jamie again in Act 2 about her being in Alton Plaza with the chief, then ask the Chief about this.
+When calling Jamie at her work place number, use the option `TALK` and then `JAMIE IN ALTON PLAZA`, to ask her again about why she was there. After that go to the chief in his office in Junker H.Q., you can use the option `ASK` and then `JAMIE IN ALTON PLAZA`, to get answers about this by him.
+
+> [!TIP]
+> You do have to option to apologize to Jamie by using the same options with her, but it is not required, neither by the achievement or by the game's ranking.
 
 #
 
@@ -829,8 +835,7 @@ Ask Jamie again in Act 2 about her being in Alton Plaza with the chief, then ask
 _Receive a distress call from Katrina and search the house_
 </pre></big>
 
-
-After calling Jamie on the videophone number at her workplace, and after investigating the OLEEN Hospital, you should get a call from Mika urging you to go to Gibson's house.
+After investigating the OLEEN Hospital, but only after you've given a call to Jamie's new number at the least once, you should get a call from Mika, urging you to go to Gibson's House to help Katrina.
 
 #
 
@@ -843,9 +848,10 @@ _Visit the fortune teller again in Act 2_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
 
-You won't find the Fortune Teller in Act 2 if you didn't find her in Act 1.
-
 While looking for Jamie in Alton Plaza, use the option `SEARCH FOR KATRINA` a few times until you find the Fortune Teller again. Then use `GET FORTUNE TOLD` to get a cutscene.
+
+> [!WARNING]  
+> You will not find the Fortune Teller in Act 2 if you didn't find her in Act 1.
 
 #
 
@@ -856,7 +862,7 @@ While looking for Jamie in Alton Plaza, use the option `SEARCH FOR KATRINA` a fe
 _See what should not be seen_
 </pre></big>
 
-This will be gotten while investigating your apartment when there's a suspected intrusion, after investigating Gibson's House.
+After investigating Gibson's House because of the distress call by Mika, you have to option to go look for her at either ALTON PLAZA or GILLIAN'S APARTMENT.
 
 #
 
@@ -880,12 +886,18 @@ _Solve the patient record riddle_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
 
-After finding out about the contents of the patient record, you'll have the option to `INFER` about who the patient is.\
+After finding out about the contents of the patient record, you'll have the option to `INFER` about the name of the patient.\
 To find the solution, you'll need to look up a periodic table, and use the symbols of the elements you're given to find the name.
 
 <details><summary>Solution</summary>
 
-`BENSON`
+The answer is `BENSON`.
+
+Be = Beryllium
+N = Nitrogen
+S = Sulfur
+O = Oxygen
+N = Nitrogen
 
 </details>
 
@@ -1021,15 +1033,11 @@ Answer them all correctly.
 
 <details><summary>Solution</summary>
 
- 1. ULTRAVIOLET RAYS
-
- 2. UNDERPASS
-
- 3. SNEEZE
-
- 4. SNOW-9
-
- 5. MOSCOW
+About Snatcher's weak point, the anwser is `ULTRAVIOLET RAYS`;
+About the method used by the Snatchers to avoid the ultraviolet rays and sunlight, the answer is `UNDERPASS`;
+About the phenomenom connected to the appearance of the Snatchers, the answer is `SNEEZE`;
+About the cause of said phenomenom, the answer is `SNOW-9`;
+About the city connected to all three of the hidden picturse you found in your investigations, the answer is `MOSCOW`.
 
 </details>
 
@@ -1072,7 +1080,8 @@ _Act III - Kill the... oh.... shit...._
 
 After the Snatchers fight, you'll enter in a room with a dark silhouette. When you're able to, immediately shoot at it.
 
-As it is not sure if this action may penalize you or not, it is suggested to do this after you've finished the game. Reload a save at the beginning of the chapter, and then go for this.
+> [!CAUTION]
+> As it is not sure if this action may penalize you or not, it is suggested to do this after you've finished the game. Reload a save at the beginning of the chapter, and then go for this.
 
 #
 
@@ -1083,7 +1092,7 @@ As it is not sure if this action may penalize you or not, it is suggested to do 
 _Complete Act III_
 </pre></big>
 
-You'll earn this achievement at the end of the last cutscene. This will appear after the rank assignment.
+You'll earn this achievement at the end of the last cutscene. This will appear after the rank assignment by Mika.
 
 #
 
