@@ -420,7 +420,7 @@ _Give the correct password to Napoleon, AFTER taking the steps to obtain it_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
 
-After investigating the Detective's Office, while talking to Mika about what you've found, she'll suggest to look for Napoleon. Technically, you can immediately call him if you know his number, but the game won't like that and even call you out for it. You need to call him as intended by the game, which can also be important for the ranking.
+After investigating the Detective's Office, while talking to Mika about what you've found, she'll suggest to look for Napoleon. You'll need to look up for his videophone number, and the answer to his passwords as it is intended by the game for you to find them.
 
 <details><summary>Solution</summary>
 
@@ -430,7 +430,8 @@ After investigating the Detective's Office, while talking to Mika about what you
 
 </details>
 
-It's important to also note that whenever you give him the password, he'll ask to meet him in Alton Plaza. You have only a certain amount of time to meet him before he leaves, requiring you to call him again. It's suggested to finish everything you may need to do before calling him to not waste time.
+> [!CAUTION]
+> If you either call him, or give him the right answers without finding them, Metal will comment about that, and call you suspicious. That would also mean a bad thing for the ranking.
 
 #
 
