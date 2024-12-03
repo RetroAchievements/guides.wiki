@@ -1033,10 +1033,10 @@ Answer them all correctly.
 
 <details><summary>Solution</summary>
 
-About Snatcher's weak point, the anwser is `ULTRAVIOLET RAYS`;
-About the method used by the Snatchers to avoid the ultraviolet rays and sunlight, the answer is `UNDERPASS`;
-About the phenomenom connected to the appearance of the Snatchers, the answer is `SNEEZE`;
-About the cause of said phenomenom, the answer is `SNOW-9`;
+About Snatcher's weak point, the anwser is `ULTRAVIOLET RAYS`;\
+About the method used by the Snatchers to avoid the ultraviolet rays and sunlight, the answer is `UNDERPASS`;\
+About the phenomenom connected to the appearance of the Snatchers, the answer is `SNEEZE`;\
+About the cause of said phenomenom, the answer is `SNOW-9`;\
 About the city connected to all three of the hidden picturse you found in your investigations, the answer is `MOSCOW`.
 
 </details>
@@ -1147,5 +1147,5 @@ _Complete Act III with the General rank_
 
 At the end of the game, where Gillian talks with Jamie, Mika, Katrina, after some dialogs, Mika will salute you, while announcing your new rank.
 
-On top of anything written at the beginning of the guide, you may also want to use any guides that will tell you what options to use to progress the story. Naturally, don't forget about the secondary events that are important.\
-As a further reminder, you may also go for other achievements while doing the General rank, as long as those achievements don't potentially ruin your run. Remember to make some saves to avoid this possibility
+On top of anything written at the beginning of the guide, you may also want to use any other guides that will tell you what options exactly to use to progress through the story. Naturally, don't forget about the secondary events that are important.\
+As a further reminder, you may also go for other achievements while going for the General rank, as long as those achievements don't potentially ruin your rank, and you make some saves before doing any of these to nullify the risk.
