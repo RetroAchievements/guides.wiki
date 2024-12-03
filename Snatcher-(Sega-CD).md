@@ -615,7 +615,11 @@ While inside Plato's Cavern, pick `INVESTIGATE` and then `INSIDE STORE` for at l
 _Obtain a mask and successfully infiltrate Outer Heaven_
 </pre></big>
 
-When outside of Outer Heaven, use one of the masks that you bought at Plato's Cavern by selecting `POSSESSIONS`, `USE`, and then `MASK`, to be allowed inside. When you've weared the mask you bought, you can select `GO INSIDE`.
+To get a mask, you need to locate Plato's Cavern, by calling to the videophone number you'll see on the big screen on Alton Plaza. Once you've reached the place, select `MOVE`, and `ENTER STORE` to get inside. Use then the option `LOOK` followed by `WALL`. After that, select `LOOK`, and `MASK` two times, so that by selecting `BUY`, you'll be able to choose `MASK`. Which mask you buy does not matter.\
+When outside of Outer Heaven, use one of the masks that you bought at Plato's Cavern by selecting `POSSESSIONS`, `USE`, and then `MASK`, to be allowed inside. When you've worn the mask you bought, you can select `GO INSIDE`.
+
+> [!CAUTION]
+> If you decide to wear the mask while in Plato's Cavern instead, when you leave the store, you'll scare the people outside. This can be a negative to the ranking, so avoid using the mask anywhere else besides outside of Outer Heaven.
 
 #
 
