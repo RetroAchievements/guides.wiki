@@ -122,7 +122,8 @@ While playing the game, you may want to go after the other achievements. Most of
 _Complete Act III with the General rank_
 </pre></big>
 
-The General rank is the highest rank you can achieve at the end of the game. The ranking system itself is an evaluation of how efficient you were to go throughout the game, wether it is by solving questions, progressing through the story without wasting too much time, or shooting any enemies efficiently.\
+The General rank is the highest rank you can achieve at the end of the game. The ranking system itself is an evaluation of how efficient you were to go throughout the game, wether it is by solving questions, progressing through the story without wasting too much time, or shooting any enemies efficiently.
+
 To increase your ranking, different actions are necessary to do so:
 * Answer all the questions correctly, and in the intended way by the game (don't call Napoleon before knowing his number, for example);
 * Finish all the shooting segments by taking the fewest amount of damage, and missing the fewest amount of shots;
