@@ -128,7 +128,6 @@ To increase your ranking, different actions are necessary to do so:
 * Finish all the shooting segments by taking the fewest amount of damage, and missing the fewest amount of shots;
 * When dying, do not select continue, or you'll be penalized. Reloading a prior save circumvents this penalty;
 * Do not do any interactions that are considered bad, creepy, or that make you look incompetent. Reload a prior save if it happens.
-* Using too many options that lead to nowhere will cause your rank to drop all the way to Captain. Either Spamming the same option, moving to places not required, or even using every option once, unless they they are intended to progress. It is suggested to follow a route that has the minimum amount of options used to get through the game.
 * Do no use options that lead nowhere too much. You can get some achievements while going for the General rank, but if you're worried about it, you can make a save before doing them and reload that, to not waste too much time.
 
 There are some points to keep in mind while going for the General rank:
