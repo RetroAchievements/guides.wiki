@@ -130,10 +130,11 @@ To increase your ranking, different actions are necessary to do so:
 * Do not do any interactions that are considered bad, creepy, or that make you look incompetent. Reload a prior save if it happens.
 * Do no use options that lead nowhere too much. You can get some achievements while going for the General rank, but if you're worried about it, you can make a save before doing them and reload that, to not waste too much time.
 
-There are some points to keep in mind while going for the General rank:
-* The amount of saves and time in a save time has no impact in the ranking;
-* The Shooting Range and the score you get, or the amount of tentatives with it, do not matter;
-* While negative interactions can be bad for the ranking, the rest have no impact whatsoever.
+Other points that are worth mentioning:
+* The amount of saves has no impact in the ranking, letting you make any amount of saves you need to do specific achievements;
+* Time also has no impact in the ranking;
+* The shooting range itself has no weight in the ranking;
+* Events outside of the negative ones do not have any effect on the ranking.
 
 However, doing all of this will only get you up to the Colonel rank when finishing the game. To increase it further to the General rank, you'll also need to do specific events that are missable if you go too far into the game. They are as follows:
 
@@ -249,7 +250,7 @@ _Use Jordan to look up Snatcher's creator_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)
 
-You can do this as early as asking Mika `HOW TO USE` in the Computer Room while she's showing you around.
+You can do this as early as asking Mika `HOW TO USE` in the Computer Room while she's showing you around H.Q..
 
 While in the Computer Room, pick `USE JORDAN`. Write `HIDEO` or `KOJIMA` in the I.D. file search to find his file.
 
@@ -307,7 +308,7 @@ For the rest of the achievements related to the shooting range, you'll have to w
 _Obtain your Junker ID and Blaster_
 </pre></big>
 
-After getting the Junker I.D. from the chief and the Blaster from Harry, you'll also get this achievement.
+You'll get the Junker I.D. while being introduced to the Chief. You'll be able to get the Blaster from Henry in the ENgineer Room, but he'll show up there only after you've seen any of the other room in Junker H.Q. once.
 
 #
 
@@ -318,7 +319,7 @@ After getting the Junker I.D. from the chief and the Blaster from Harry, you'll 
 _Meet up with Gibson in the Abandoned Factory_
 </pre></big>
 
-Proceeding through the Abandoned Factory, you'll inevitably find him.
+While proceeding through the Abandoned Factory, you'll inevitably find him.
 
 #
 
@@ -346,9 +347,7 @@ _Abandoned Factory - Kill all the insectors without missing or taking damage_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)   
  
-After trying to run away from the bomb, you'll be blocked by the Insectoids. If you've tried out the shooting range, than you should be familiar enough with the shooting mechanics, and should not have too many problems here. If not, it's advised to get some familiarity with the shooting range, accessible after 
-
-You can save before this, if you think you'll need to retry.
+After trying to run away from the bomb, you'll be blocked by the Insectors. If you've tried out the shooting range, than you should be familiar enough with the shooting mechanics, and should not have too many problems here. If not, it's advised to get some familiarity with the shooting range, accessible after 
 
 #
 
@@ -987,8 +986,8 @@ _Survive the insector swarm in Act II without taking damage_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
 
-After escaping the Hospital, you'll navigate an abandoned air duct, where you'll encounter some Insectoids.\
-Similiar to the achievement [Debugging](https://retroachievements.org/achievement/95767), only there will be more Insectoids this time around. 
+After escaping the Hospital, you'll navigate an abandoned air duct, where you'll encounter some Insectors.\
+Similiar to the achievement [Debugging](https://retroachievements.org/achievement/95767), only there will be more Insectors this time around. 
 
 #
 
@@ -1062,8 +1061,8 @@ About the city connected to all three of the hidden picturse you found in your i
 _Act III - Survive the Super Insector battle_
 </pre></big>
 
-After you sent Metal Gear away to get help, you'll move to a room full of Super Insectoids.\
-Unlike the normal Insectoid, these ones are faster, will jump all over the place to avoid being hit, and also shoot much faster. Getting damaged here or missing a shoot may be almost unavoidable, but as long as you did all the other shooting segments perfectly, it is fine to get damaged or miss some shots.
+After you sent Metal Gear away to get help, you'll move to a room full of Super Insectors.\
+Unlike the normal Insectors, these ones are faster, will jump all over the place to avoid being hit, and also shoot much faster. Getting damaged here or missing a shoot may be almost unavoidable, but as long as you did all the other shooting segments perfectly, it is fine to get damaged or miss some shots.
 
 #
 
@@ -1076,8 +1075,8 @@ _Kill all the snatchers in the church without missing or taking damage_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
 
-After the Super Insectoids, you can move to the next room, where you'll find Snatchers protecting the last room.\
-Snatchers are more manageable than the Super Insectoids, but this time we are back with doing a perfect shooting. To destroy them, you need to aim for their heads, but you'll also need to be as fast as possible, to not get shot back.
+After the Super Insectors, you can move to the next room, where you'll find Snatchers protecting the last room.\
+Snatchers are more manageable than the Super Insectors, but this time we are back with doing a perfect shooting. To destroy them, you need to aim for their heads, but you'll also need to be as fast as possible, to not get shot back.
 
 #
 
