@@ -442,7 +442,7 @@ It's important to also note that whenever you give him the password, he'll ask t
 _Discover the locations of Outer Heaven and Plato's Cavern_
 </pre></big>
 
-When meeting with Napoleon in Alton Plaza, by asking him questions and paying him you'll find out about Outer Heaven's location. While for Plato's Cavern location, as he hints at, you can find their number on the big screen that you can see in Alton Plaza. When you see their ad, you should also see their number.
+When meeting with Napoleon in Alton Plaza, by asking him questions and paying him, you'll find out about Outer Heaven's location. While for Plato's Cavern location, as he hints at, you can find their number on the big screen that you can see in Alton Plaza. When you see their ad, you should also see their number.
 
 <details><summary>Solution</summary>
 
@@ -450,7 +450,8 @@ The number is 69-1170
 
 </details>
 
-You need to know about the ad from Napoleon before calling them.
+> [!WARNING]  
+> You need to know about the ad of Plato's Cavern from Napoleon before calling them.
 
 #
 
@@ -480,17 +481,24 @@ _Try to pick up women in Alton Plaza until options are exhausted_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)    
 
-`LOOK` at the `AREA` in Alton Plaza until Gillian wants to pick up women. It can take you somewhere like 30 times to get this.
-A `PICK UP WOMEN` option will appear. Select this option 4 times to exhaust it.
+While in Alton Plaza, use the option `LOOK` followed by `AREA` until Gillian wants to pick up women. This can take a number of tries to get it, so pay attention to the dialog box while doing this.\
+Eventually, a `PICK UP WOMEN` option will appear. Select this option 4 times to fully exhaust it.
 
-I also don't suggest going for this when going for General. Picking up women does not penalize you like you think it would, but it does take too many times using that one option to get this.
+> [!WARNING]  
+> While it is not sure if the event itself is penalizing, the amount of tries to get this might be, so it is advised to reload an earlier save, after doing this.
 
 #
 
-![](https://media.retroachievements.org/Badge/105763.png) [This Town Ain't Big Enough (4)](https://retroachievements.org/achievement/96001) ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
-Call the LoveLine until they go out of business.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105763.png">
 
-If you `LOOK` at the `NEARBY PEOPLE`, you'll be handed a tissue with a videophone number for the Loveline. Call the given number 3 times until a discussion about censorship starts.
+<big><pre>
+[This Town Ain't Big Enough (4)](https://retroachievements.org/achievement/96001)
+_Call the LoveLine until they go out of business._
+</pre></big> 
+
+![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
+
+While in Alton Plaza, use `LOOK` and then `NEARBY PEOPLE`. You'll be handed a tissue with a videophone number for the Loveline, 55-6666. Call the given number 3 times to trigger a discussion about censorship.
 
 #
 
@@ -503,7 +511,7 @@ _Visit the Fortune Teller in Alton Plaza_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
 
-`LOOK` at the `NEARBY CROWD` until Metal Gear sees the Fortune Teller. `LOOK` and `INVESTIGATE` the `FORTUNE TELLER`, then `GET FORTUNE TOLD` to get a cutscene.
+While in Alton Plaza, use `LOOK` and `NEARBY CROWD` until Metal Gear sees the Fortune Teller. Then use both `LOOK` and `INVESTIGATE` on the option `FORTUNE TELLER`, to get the option `GET FORTUNE TOLD`, to start the cutscene with the Fortune Teller.
 
 #
 
@@ -516,8 +524,8 @@ _Gain entry into Gibson's home without getting any questions wrong_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
 
-Show her your Junker I.D. when requested, then answer her questions. 
-The answers, just like with Napoleon, need to be found in the I.D. files on the Jordan of the corresponding characters.
+When arriving at Gibson's House, use the `LOOK` and `INVESTIGATE` option with `HOUSE`. You'll then get the option to `KNOCK`, and after doing that you'll get the attention of Katrina. Use the option `TALK`, and she'll ask for an I.D. to confirm your identity. Do so by going through `POSSESSIONS`, `SHOW`, and then `JUNKER I.D.`.\
+After seeing the I.D., she'll ask you some questions to further confirm you're a Junker. The answer for all of these questions can be found on Jordan, so make sure to take a look at both Gibson and Katrina's profiles in there.
 
 <details><summary>Solution</summary>
 
@@ -527,6 +535,9 @@ About the birthmark's shape, the answer is `HEART-SHAPED` (`HEART` is also accep
 About the birthmark's location, the answer is `INNER THIGH` (`THIGH` is also accepted).
 
 </details>
+
+> [!CAUTION]
+> If you manage to respond to all of Katrina's questions, without ever looking at both Katrina and Gibson's profile on Jordan, the game will make a note of that. Needless to say that might be bad for your ranking.
 
 #
 
@@ -539,8 +550,9 @@ _Get forced to leave Gibson's house_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)
 
-This can be done right when you gain access to Gibson's House by answering all of Katrina's question correctly.\
-Use the option `DO SOMETHING` accompanied by `PERSUADE` for a few times and she'll kick you out of the house.
+This can be done right when you gain access to Gibson's House by answering all of Katrina's question correctly.
+
+Use the option `DO SOMETHING` accompanied by `PERSUADE` for a few times, until she'll kick you out of the house.
 
 #
 
