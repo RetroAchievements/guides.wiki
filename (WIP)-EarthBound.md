@@ -215,14 +215,14 @@ This will happen most of the time you fight Territorial Oaks, since they explode
 _Loot all gift boxes in Twoson and Peaceful Rest Valley_
 </pre></big>
 
-1. The Skip Sandwich in Southern Twoson.
-2. The Teddy Bear in Paula's room (she's in the Polestar Preschool).
-3. The Hard Hat in the northern part of Peaceful Rest Valley.
-4. The Luck Capsule in the central part of Peaceful Rest Valley.
-5. The Travel Charm in the central part of Peaceful Rest Valley.
-6. The Crossiant in the southern part of Peaceful Rest Valley.
-7. The Bomb in the southern part of Peaceful Rest Valley.
-8. The Cup of Lifenoodles below the entrance to Happy Happy Village.
+1. Skip Sandwich in Southern Twoson.
+2. Teddy Bear in Paula's room.
+3. Hard Hat in Peaceful Rest Valley.
+4. Luck Capsule in Peaceful Rest Valley.
+5. Travel Charm in Peaceful Rest Valley.
+6. Crossiant in Peaceful Rest Valley.
+7. Bomb in Peaceful Rest Valley.
+8. Cup of Lifenoodles in Peaceful Rest Valley.
 
 [Twoson](http://walkthrough.starmen.net/earthbound/image/maps/twoson.png)
 [Peaceful Rest Valley](http://walkthrough.starmen.net/earthbound/image/maps/peacefulrestvalley.png)
@@ -255,6 +255,228 @@ _Tame Mr. Carpainter without using any PP_
 </pre></big>
 
 Since you have the Franklin Badge, you can simply Defend until Carpainter does his Crashing Boom Bang attack. It takes at least 2 of these to kill him, so if luck is on your side, you'll kill him in a single turn! (Missable)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/423098.png">
+
+<big><pre>
+[Noteworthy Unwrapping (5)](https://retroachievements.org/achievement/376267)
+_Loot all gift boxes in Happy-Happy Village and Lilliput Steps_
+</pre></big>
+
+1. Crossiant in Carpainter's House
+2. Skip Sandwich in Carpainter's House
+3. Great Charm in Lilliput Steps
+4. PSI Caramel in Lilliput Steps
+5. Crossiant in Lilliput Steps
+
+[Carpainter's House](http://walkthrough.starmen.net/earthbound/image/maps/happyhappyhq.png) [Lilliput Steps](http://walkthrough.starmen.net/earthbound/image/maps/lilliputsteps.png)
+This one is missable because you can't go back into Carpainter's House after defeating him. (Missable)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213661.png">
+
+<big><pre>
+[Whac-a-Mole (5)](https://retroachievements.org/achievement/8408)
+_Tame Mondo Mole, and don't let Paula's HP reach zero_
+</pre></big>
+
+There are 2 ways to go about this achievement. If you want to take care of it immediately, Ness must be at least Level 14. You need to paralyze Mondo Mole on the first turn, rendering him unable to attack you at all. After this, victory is easy.
+
+You could also simply come back later in the game when you have a lot more levels, as this is one of the sanctuaries you can skip.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213671.png">
+
+<big><pre>
+[Your Sanctuary II (5)](https://retroachievements.org/achievement/8409)
+_Claim Lilliput Steps_
+</pre></big>
+
+You'll get this after getting the melody for Lilliput Steps. As mentioned, Paralysis makes Mondo Mole a complete joke of a fight.
+
+### Milky Well
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213682.png">
+
+**WARNING!!** There is an achievement for getting every present in Winters. You cannot go back into the Snow Wood Boarding School after leaving. Scroll down below to learn the locations of every present so you don't permanently miss them.
+
+<big><pre>
+[Now That's How you Make an Exit! (3)](https://retroachievements.org/achievement/8273)
+_Use an Exit Mouse_
+</pre></big>
+
+Bit late for this one, but this is when I got it. On the path to Onett, you can get an Exit Mouse from the house on the path. Use it in any cave to be transported back to the entrance. Can be very useful!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213621.png">
+
+<big><pre>
+[Four Fried Chickens and a Coke (4)](https://retroachievements.org/achievement/8510)
+_Watch your first 'Runaway Five' concert_
+</pre></big>
+
+You'll get this when you watch the Runaway Five concert.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213622.png">
+
+<big><pre>
+[Uki Uki Kukyuki (4)](https://retroachievements.org/achievement/8519)
+_(Thanks for the gum.)_
+</pre></big>
+
+You'll get this when giving the gum to Bubble Monkey.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213623.png">
+
+<big><pre>
+[Tales from the Cryptid (5)](https://retroachievements.org/achievement/8552)
+_Spot Tessie in the Loch_
+</pre></big>
+
+You'll get this when you ride Tessie.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213681.png">
+
+<big><pre>
+[Supreme Ruler (2)](https://retroachievements.org/achievement/8271)
+_Check and see how an enemy measures up_
+</pre></big>
+
+Jeff starts out with a Ruler in his inventory. I'd suggest using it in the Brick Road.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213648.png">
+
+<big><pre>
+[Brains vs. Brawn (5)](https://retroachievements.org/achievement/8576)
+_Solo a Cave Boy with Jeff_
+</pre></big>
+
+Jeff also starts with a Big bottle rocket. I think you know where this is going.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/423099.png">
+
+<big><pre>
+[Bundles of Bliss (5)](https://retroachievements.org/achievement/376268)
+_Loot all gift boxes in Snow Wood, Brick Road, Pond Cave, and the lab_
+</pre></big>
+
+1-7. Cookies in a dorm room in Snow Wood.
+8. Bread Roll in Brick Road
+9. Broken Iron in Brick Road
+10. Insecticide Spray in Brick Road
+11. Croissant in Brick Road
+12. Stun Gun in Brick Road
+13. Hamburger in Pond Cave
+14. Bottle rocket in Pond Cave
+15. Cheap Bracelet in Pond Cave
+16. Broken Pipe in Andonuts Lab
+
+[Snow Wood](http://walkthrough.starmen.net/earthbound/image/maps/snowwood.png) [Brick Road](http://walkthrough.starmen.net/earthbound/image/maps/brickroadmaze.png) [Pond Cave](http://walkthrough.starmen.net/earthbound/image/maps/rainycircle.png)
+This one is missable if you miss the cookies in Snow Wood. Make sure to get all the cookies before you leave Snow Wood, as you'll leave it for good. (Missable)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213624.png">
+
+<big><pre>
+[Take to the Sky (5)](https://retroachievements.org/achievement/8577)
+_Take flight with the Sky Runner!_
+</pre></big>
+
+You'll get this one after taking flight with the Sky Runner.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/423114.png">
+
+<big><pre>
+[Ghostly Photobomb (10)](https://retroachievements.org/achievement/376283)
+_Have your picture taken while at least one person in your party is possessed by a ghost_
+</pre></big>
+
+You'll need to get possessed to get this achievement. Save the photo op near the grave in Threed until you can fight Zombie Possessors (which you might be able to do earlier, but I can't remember.) When you are finally possessed, run or beat the enemy, and then dash to the grave to get this achievement. The grave is at the top of Threed.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/423111.png">
+
+<big><pre>
+[Picture Perfect (5)](https://retroachievements.org/achievement/376280)
+_Have your picture taken 8 times_
+</pre></big>
+
+You'll get this after getting your picture taken 8 times. Be sure to follow the photo guide to make sure you've gotten every photo op to this point.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213649.png">
+
+<big><pre>
+[BOING! (5)](https://retroachievements.org/achievement/8599)
+_Have Dr. Saturn operate on you_
+</pre></big>
+
+Free healthcare!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213684.png">
+
+<big><pre>
+[Fix it, Jeff! (5)](https://retroachievements.org/achievement/8579)
+_Repair a Broken Air Gun_
+</pre></big>
+
+The Broken Air Gun is an item in the Snow Wood Boarding House. If you were using the map, you should know where it is. Jeff needs 12 IQ to fix it. By the way, be sure to give any IQ Capsules you find to Jeff, so he has that extra IQ if needed. It's only a useful stat for him. (Missable)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213626.png">
+
+<big><pre>
+[A Meditation in Patience (5)](https://retroachievements.org/achievement/8770)
+_Successfully enter Belch's base_
+</pre></big>
+
+You need to wait 3 minutes in real time when asked for the password.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213627.png">
+
+<big><pre>
+[You've Come Far (5)](https://retroachievements.org/achievement/8784)
+_Chill out and enjoy a coffee break in Saturn Valley_
+</pre></big>
+
+When asked if you want coffee, say yes.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/423100.png">
+
+<big><pre>
+[Special Surprise Spectacle (5)](https://retroachievements.org/achievement/376269)
+_Loot all gift boxes in Grapefruit Falls, Saturn Valley, and Milk Well Cave_
+</pre></big>
+
+1. Bomb in Grapefruit Falls
+2. Protein Drink in Grapefruit Falls
+3. Bottle Rocket in Saturn Cave
+4. Rust Promoter in Saturn Valley
+5. Sudden Guts Pill in Saturn Valley
+6. Protractor in Saturn Valley
+7. Broken Spray Can in Saturn Valley
+8. Coin of Slumber in Milk Well Cave
+
+[Grapefruit Falls](http://walkthrough.starmen.net/earthbound/image/maps/grapefruitfalls.png) [Saturn Valley](http://walkthrough.starmen.net/earthbound/image/maps/saturnvalley.png) [Milk Well Cave](http://walkthrough.starmen.net/earthbound/image/maps/milkywell.png)
+I am unsure if the Bottle Rocket actually counts, but it's a useful item for Jeff anyways. So you should get it.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213672.png">
+
+<big><pre>
+[Your Sanctuary III (5)](https://retroachievements.org/achievement/8829)
+_Claim Milky Well_
+</pre></big>
+
+You'll get this after getting the melody for Milky Well. Beware of Trillionage Sprout's diamondization attack.
+
+### Rainy Circle
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213625.png">
+
+<big><pre>
+[Freed Threed (5)](https://retroachievements.org/achievement/8582)
+_Bring light back to Threed_
+</pre></big>
+
+You'll get this when you return to Threed.
+
+
+
+
+
 
 
 
