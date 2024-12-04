@@ -294,9 +294,9 @@ You'll get this after getting the melody for Lilliput Steps. As mentioned, Paral
 
 ### Milky Well
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213682.png">
-
 **WARNING!!** There is an achievement for getting every present in Winters. You cannot go back into the Snow Wood Boarding School after leaving. Scroll down below to learn the locations of every present so you don't permanently miss them.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213682.png">
 
 <big><pre>
 [Now That's How you Make an Exit! (3)](https://retroachievements.org/achievement/8273)
@@ -358,15 +358,24 @@ _Loot all gift boxes in Snow Wood, Brick Road, Pond Cave, and the lab_
 </pre></big>
 
 1-7. Cookies in a dorm room in Snow Wood.
-8. Bread Roll in Brick Road
-9. Broken Iron in Brick Road
-10. Insecticide Spray in Brick Road
-11. Croissant in Brick Road
-12. Stun Gun in Brick Road
-13. Hamburger in Pond Cave
-14. Bottle rocket in Pond Cave
-15. Cheap Bracelet in Pond Cave
-16. Broken Pipe in Andonuts Lab
+
+8. Bread Roll in Brick Road.
+
+9. Broken Iron in Brick Road.
+
+10. Insecticide Spray in Brick Road.
+
+11. Croissant in Brick Road.
+
+12. Stun Gun in Brick Road.
+
+13. Hamburger in Pond Cave.
+
+14. Bottle rocket in Pond Cave.
+
+15. Cheap Bracelet in Pond Cave.
+
+16. Broken Pipe in Andonuts Lab.
 
 [Snow Wood](http://walkthrough.starmen.net/earthbound/image/maps/snowwood.png) [Brick Road](http://walkthrough.starmen.net/earthbound/image/maps/brickroadmaze.png) [Pond Cave](http://walkthrough.starmen.net/earthbound/image/maps/rainycircle.png)
 This one is missable if you miss the cookies in Snow Wood. Make sure to get all the cookies before you leave Snow Wood, as you'll leave it for good. (Missable)
@@ -387,7 +396,7 @@ You'll get this one after taking flight with the Sky Runner.
 _Have your picture taken while at least one person in your party is possessed by a ghost_
 </pre></big>
 
-You'll need to get possessed to get this achievement. Save the photo op near the grave in Threed until you can fight Zombie Possessors (which you might be able to do earlier, but I can't remember.) When you are finally possessed, run or beat the enemy, and then dash to the grave to get this achievement. The grave is at the top of Threed.
+You'll need to get possessed to get this achievement. Save the photo op near the grave in Threed until you can fight Zombie Possessors (which you might be able to do earlier, but I can't remember.) When you are finally possessed, run or beat the enemy, and then dash to the grave to get this achievement. The grave is at the top of Threed. (Missable)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/423111.png">
 
