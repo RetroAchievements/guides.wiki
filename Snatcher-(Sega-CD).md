@@ -646,7 +646,10 @@ _Get kicked out of Outer Heaven_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)    
 
-While inside Outer Heaven, use the option `SHOW` and `JUNKER I.D.`. You'll be immediately kicked out of the place, and might need to go somewhere else before going back in again.
+While inside Outer Heaven, use the option `SHOW` followed by `JUNKER I.D.`. You'll be immediately kicked out of the place. You might need to go somewhere else before going back in again.
+
+> [!CAUTION]
+> Needless to say, this act might be detrimental to your ranking.
 
 #
 
@@ -660,7 +663,10 @@ _Get Isabella's phone number then celebrate with all the food and drinks you can
 ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)
 
 During the dancer's interrogation, you can `ASK` for her videophone number. After 6 times, she'll give it to you.\
-After doing so, finish the questioning, and use the options `ORDER FOOD` or `DRINKS` until the game doesn't let you order anymore.
+After getting the number, finish the questioning, and use the options `ORDER FOOD` or `DRINKS`, until the game doesn't let you order anymore.
+
+> [!CAUTION]
+> Asking the number and ordering food and drinks might be taken as unprofessional for the game.
 
 #
 
@@ -673,7 +679,10 @@ _Receive a stiff reprimand from the chief for spending too much money_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/a9e2e43b-d265-4dbf-9e32-cfec89acdf72)    
 
-After doing what `Neo Koba Decadence` requires you to do, if you return to Junker HQ, you'll be sent to the Chief's office, to be reprimended for spending too much cash at Outer Heaven.
+After doing what `Neo Koba Decadence` requires you to do, when you return to Junker H.Q., you'll be sent immediately to the Chief's office, to be reprimended for spending too much cash at Outer Heaven.
+
+> [!CAUTION]
+> On top of what you did at Outer Heaven, this also will put extra weight on your ranking.
 
 #
 
@@ -684,20 +693,14 @@ After doing what `Neo Koba Decadence` requires you to do, if you return to Junke
 _Complete the composite sketch and find two suspects_
 </pre></big>
 
-With the description of the suspect given by Isabella, you can go to Jordan and select each parts that correspond to the description, giving you the two suspects.
+With the description of the suspect given by the dancer, you can go to Jordan in Junker H.Q. and choose the `CREATE MONTAGE`. Select each parts that correspond to the description, to determine the potential suspects
 
-In case you can't figure out which options are correct (it is kind of difficult to make out the answers), here are the answers:
+<details><summary>Solution</summary>
 
-<details>
-
-`FACIAL SHAPE 3`
-
-`EYES 6`
-
-`NOSE 1`
-
-`MOUTH 3`
-
+`FACIAL SHAPE 3`\
+`EYES 6`\
+`NOSE 1`\
+`MOUTH 3`\
 `HAIR STYLE 2`
 
 </details>
@@ -714,7 +717,7 @@ _Reunite a father with his son_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8af2f203-6c6c-4a9f-98d3-27ba4f21befb)
 
-When outside of Ivan's Apartment, you can ask the freemen `ABOUT BACKGROUND`. Do this 4 times and they'll give you a videophone number of the son of an old man they're taking care of, asking you to call him for his sake.
+When outside of Ivan's Apartment, you can choose`ABOUT BACKGROUND` to talk to the freemen. Do this 4 times, you'll be given a videophone number, and to call it to help an old man among them.
 
 #
 
@@ -727,7 +730,7 @@ _Shoot a gun out of someone's hand before they have a chance to shoot you_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)    
 
-Right when he opens the door, ready the gun when the life bar appears and immediately shoot the gun.
+Right behind the door to Ivan's Apartment, the moment that it opens, ready immediately your gun and shoot in the middle.
 
 #
 
@@ -738,7 +741,7 @@ Right when he opens the door, ready the gun when the life bar appears and immedi
 _Finish investigating Ivan's Apartment_
 </pre></big>
 
-`INTERROGATE` him, then `LOOK` and `INVESTIGATE` his room and his bathroom, when moving there, until you find dirt on him.
+Once you've dealt with Ivan, choose any of the options with `INTERROGATE`, `LOOK`, and `INVESTIGATE` once. A cutscene will play, and you'll be in Ivan's Bathroom. Do the same here, selecting any options available once. This will conclude your investigation here.
 
 #
 
@@ -751,7 +754,7 @@ _Take out your first Snatcher without missing or taking damage_
 
 ![](https://github.com/RetroAchievements/guides/assets/133049176/8b81a53e-8652-4a6b-aeaa-75c9cdf0c57c)
 
-The Snatcher will appear at two different points rather fast, but it shouldn't be that difficult to take down.
+The Snatcher will appear at two different points, the middle and the top. Keep your crosshair in the middle, and shoot immediately when the Snatcher appears. A couple of shots will take it down.
 
 #
 
@@ -762,7 +765,7 @@ The Snatcher will appear at two different points rather fast, but it shouldn't b
 _Complete Act I_
 </pre></big>
 
-You'll get this automatically after the cutscene.
+You'll earn this achievement after the last cutscene of the act, after Gillian is saved by the second Snatcher.
 
 ## ACT 2: CURE
 
@@ -1031,7 +1034,7 @@ The Snatcher will appear in different spots, but you'd want to shoot it only in 
 _Complete Act II_
 </pre></big>
 
-You'll earn this achievement after the last cutscene of the act.
+You'll earn this achievement after the last cutscene of the act, after saving the hostage.
 
 ## ACT 3: JUNK
 
