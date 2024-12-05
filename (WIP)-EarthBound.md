@@ -482,6 +482,219 @@ _Bring light back to Threed_
 
 You'll get this when you return to Threed.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213650.png">
+
+<big><pre>
+[Significant! (10)](https://retroachievements.org/achievement/8830)
+_Discover the significance of the Insignificant Item_
+</pre></big>
+
+The Insignificant Item can be found in the second floor of the Threed hospital in a drawer. You have to return it to the man on the second floor of the Twoson hospital. In return, he will give you a Magic Truffle, which is another item ridiculously useful for the endgame (and also limited in quantity!). Use Escargo Express to store it until then.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213651.png">
+
+<big><pre>
+[Fighter Pilot Eyes (10)](https://retroachievements.org/achievement/8941)
+_Find both Sesame Seeds in the desert_
+</pre></big>
+
+[Dusty Dunes Desert](http://walkthrough.starmen.net/earthbound/image/maps/dustydunesdesert.png) This map has the black and white sesames labelled. You have to do this anyways, since it's required for a photo.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213685.png">
+
+<big><pre>
+[Fix it, Jeff II (5)](https://retroachievements.org/achievement/8785)
+_Repair a Broken Laser_
+</pre></big>
+
+The Broken Laser is an item in Belch's Base. There is not an achievement for Belch's Base, since the only thing in there is trash cans. You should still have explored it thoroughly, though, since you need it for the trash can achievement. The laser is in the bottom door, along with an IQ capsule. You need 24 IQ to repair it.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213628.png">
+
+<big><pre>
+[Dry White Toast (5)](https://retroachievements.org/achievement/9104)
+_Catch the 'Runaway Five' at the Topolla Theater_
+</pre></big>
+
+You need to watch the show upon first getting to Fourside. It's missable because you can give the Diamond to the manager without watching the show. (Missable)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213652.png">
+
+<big><pre>
+[Eagle Eyes (10)](https://retroachievements.org/achievement/9014)
+_Return the Contact Lens to its owner_
+</pre></big>
+
+The Contact Lens are in the [Dusty Dunes Desert](http://walkthrough.starmen.net/earthbound/image/maps/dustydunesdesert.png). They are the sparkling spot in the northeastern section. Once you get them, you can give them to Penetella Giovanni on the second floor of the Fourside Bakery. He'll give you dirty socks in return. Great?
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/423101.png">
+
+<big><pre>
+[Gift Extravaganza (5)](https://retroachievements.org/achievement/376270)
+_Loot all gift boxes in Dusty Dunes Desert and the Gold Mine_
+</pre></big>
+
+1. Double burger in Dusty Dunes Desert
+2. Cup of Lifenoodles in Dusty Dunes Desert
+3. Skip Sandwich DX in Dusty Dunes Desert
+4. Double Burger in Dusty Dunes Desert
+5. PSI Caramel in Dusty Dunes Desert
+6. Sudden Guts Pill in Dusty Dunes Desert
+7. Big Bottle Rocket in Dusty Dunes Desert
+8. $1000 in Dusty Dunes Desert
+9. Big Bottle Rocket in Gold Mine
+10. IQ Capsule in Gold Mine
+11. Coin of Defense in Gold Mine
+12. Calorie Stick in Gold Mine
+13. Teddy Bear in Gold Mine
+14. Guts Capsule in Gold Mine
+15. Secret Herb in Gold Mine
+16. Picnic Lunch in Gold Mine
+17. Croissant in Gold Mine
+18. PSI Caramel in Gold Mine
+19. Bomb in Gold Mine
+20. Super Bomb in Gold Mine
+21. Luck Capsule in Gold Mine
+22. Platinum Band in Gold Mine
+
+That's a giant wall of items to keep track of. [Dusty Dunes Desert](http://walkthrough.starmen.net/earthbound/image/maps/dustydunesdesert.png) [Gold Mine](http://walkthrough.starmen.net/earthbound/image/maps/goldmine.png) Remember, keep the Cup of Lifenoodles for later.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/423112.png">
+
+<big><pre>
+[Shutterbug Ness (5)](https://retroachievements.org/achievement/376281)
+_Have your picture taken 16 times_
+</pre></big>
+
+You'll get this after getting your picture taken 16 times. Again, use the photo guide to make sure you've gotten every photo op up to this point.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213629.png">
+
+<big><pre>
+[Roughly the Third Strongest, Give or Take (5)](https://retroachievements.org/achievement/9105)
+_Defeat all five Guardian Diggers_
+</pre></big>
+
+You'll get this after completing the Gold Mine.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213630.png">
+
+<big><pre>
+[Gettin' the Band Back Together (5)](https://retroachievements.org/achievement/9152)
+_One last performance from the Runaway Five!_
+</pre></big>
+
+You'll get this when you watch the performance after giving the Diamond to the Topolla theater manager.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213653.png">
+
+<big><pre>
+[Project DIVA (10)](https://retroachievements.org/achievement/9153)
+_Catch a solo Venus performance at the Topolla Theater_
+</pre></big>
+
+You can immediately go backstage and talk to Venus, allowing you to watch her performance as well. (Missable)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213662.png">
+
+<big><pre>
+[The Auto-Fight of Your Life (10)](https://retroachievements.org/achievement/9155)
+_Tame the Department Store Spook using only Auto-Battle_
+</pre></big>
+
+This achievement is pretty RNG-dependent. You can get Teddy Bears in the Department Store before the fight, and they can soak up a ton of damage from the Dept. Store Spook's PSI attacks. An important thing to note is you can mash A to make text go faster, allowing Ness to heal easier. Make sure you've been using Fast text mode as well for the best chance. (Missable)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213654.png">
+
+<big><pre>
+[Everdead (5)](https://retroachievements.org/achievement/9330)
+_Try Everdred's patience as he shares his last words_
+</pre></big>
+
+Simply keep asking Everdred to repeat his story. He'll eventually get sick of it and run off. (Missable)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213631.png">
+
+<big><pre>
+[This is Madness! (5)](https://retroachievements.org/achievement/9332)
+_Welcome to Mooooonsiiiide_
+</pre></big>
+
+Moonwel Ot Cosidme. Remember to get [all](http://walkthrough.starmen.net/earthbound/image/maps/moonside.png) of the presents here, as you can't come back here later.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/472832.png">
+
+<big><pre>
+[Chimps' Curious Chests (5)](https://retroachievements.org/achievement/376271)
+_Loot all chests in Monkey Cave_
+</pre></big>
+
+1. Pizza
+2. Pizza
+3. Wet Towel
+4. Hamburger
+5. Ruler
+6. Fire Pendant
+7. Protein Drink
+8. Hamburger
+9. Bag of Dragonite
+10. Hamburger
+11. Picnic Lunch
+12. Brain Food Lunch
+13. Cup of Lifenoodles
+
+Some great items in here. Save the Dragonite and Lifenoodles. You can get Brain Food Lunches later in the game, so keep it for if you're really in a bind.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213632.png">
+
+<big><pre>
+[The King Banana (5)](https://retroachievements.org/achievement/9334)
+_Meet his royal highness, the Talah Rama, inside the monkey caves._
+</pre></big>
+
+You'll get this upon finding Talah Rama in the depths of the monkey caves.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213702.png">
+
+<big><pre>
+[First-time Homeowner (10)](https://retroachievements.org/achievement/9013)
+_Purchase the seaside property_
+</pre></big>
+
+Since you get PSI Teleport after the Monkey Caves, and you should have over $7500 by now, you can easily get this achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213655.png">
+
+<big><pre>
+[Metal Gear Solid (25)](https://retroachievements.org/achievement/9336)
+_Skip past all the Robo Sentries on the 48th floor_
+</pre></big>
+
+https://www.youtube.com/watch?v=5ErnH2tF99c This video shows how to do it better than I can explain through text, really. You can get Skip Sandwich DXs in the Bakery. (Missable)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213663.png">
+
+<big><pre>
+[Trippy Wallpaper, Man (10)](https://retroachievements.org/achievement/9386)
+_Tame Shrooom! with at least one character Mushroomized_
+</pre></big>
+
+Shrooom! can scatter spores during the battle. Just hope he does this, and then wipe him out quickly. (Missable)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/213673.png">
+
+<big><pre>
+[Your Sanctuary IV (5)](https://retroachievements.org/achievement/9387)
+_Claim Rainy Circle_
+</pre></big>
+
+You'll get this after getting the melody for Rainy Circle.
+
+### Magnet Hill & Pink Cloud
+
+You can do each of these sanctuaries one after the other. There's a small amount of achievements I got in between the two, so I combined both sanctuaries in this section.
+
+
 
 
 
