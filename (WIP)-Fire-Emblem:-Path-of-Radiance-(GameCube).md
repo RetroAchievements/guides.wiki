@@ -2713,7 +2713,7 @@ Mercenaries: 12 + 2 (Astride and Gatrie, upon being recruited)
 
 **Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/b5ab5622-ad13-443f-93e5-2a6a996dc82f) Norris\
-22x Unknown
+22x Unknown\
 2x Army
 
 #
@@ -3322,8 +3322,14 @@ Defeat: Ike dies
 
 #
 
+**Bonus EXP**\
+Clear the chapter in 30 turns or less: 700 BEXP (-40 for each extra turn)\
+Clear the chapter: 150 BEXP
+
+#
+
 **Ally**\
-Mercenaries: 10 + 2 (reinforcement)
+Mercenaries: 10 + 2 (Reinforcement Stage 2)
 
 **Enemy**\
 x20 Army
@@ -3355,12 +3361,78 @@ x1 Lance Knight, x1 Sword Knight, near the Wyvern Rider at the top of the map;
 
 ### Stage 3
 
-![Map 17-3](https://github.com/user-attachments/assets/dc4f954c-d1cd-4833-ae68-7d9f8b5968f2)
+![Map 17-3](https://github.com/user-attachments/assets/eb625df0-822f-46bc-9669-0940aade8832)
+
+#
+
+**Conditions**\
+Victory: Survive for 10 turns\
+Defeat: Ike dies
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 30 turns or less: 700 BEXP (-40 for each extra turn)\
+Clear the chapter: 150 BEXP
+
+#
+
+**Ally**\
+Mercenaries: 10 + 2 (Reinforcement Stage 2) + 2 (Reinforcement Stage 3)
+
+**Enemy**\
+x25 Army
+
+#
+
+**Treasures**\
+![A-White](https://github.com/user-attachments/assets/bc17b821-4522-4af8-b912-a662c440a32f) Mage: ![Elfire Tome](https://github.com/user-attachments/assets/1b43ea49-aaf1-4608-bfdd-c2e11caf0a61) Elfire\
+![B-White](https://github.com/user-attachments/assets/ef1ff233-70af-4b7b-b3ca-010a7c304939) Priest: ![Mend](https://github.com/user-attachments/assets/59490c38-4f69-4955-a625-8850d1103d9e) Mend
+
+#
+
+**Ally Reinforcements**\
+![Reinforcement - Player](https://github.com/user-attachments/assets/b5bc8783-4cd7-4be8-88d7-7c58a752fc4b) Turn 3:\
+x2 Player Units (must be chosen at the beginning of the chapter, otherwise none will appear)
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/62ba25fa-2240-4d62-8e06-8f606c21ba1e) Turn 2:\
+x2 Mages, x1 Soldier;
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/2059689f-b161-4bce-9312-a3f34f3fde58) Turn 3:\
+x2 Myrmidon, x1 Soldier;
+
+![Reinforcement - Red](https://github.com/user-attachments/assets/60fa6e63-101d-4e5c-ad9a-73cf16281c5b) Turn 5:\
+x3 Lance Knights;
+
+![Reinforcement - Purple](https://github.com/user-attachments/assets/7768efd3-f306-45a5-8a6b-05377adfd377) Turn 7:\
+x1 Archer, x2 Soldiers;
+
+![Reinforcement - Blue](https://github.com/user-attachments/assets/649c6496-4fe0-4c6d-aecb-5c31ff348dcf) Turn 8:\
+x2 Soldiers;
+
+![Reinforcement - Teal](https://github.com/user-attachments/assets/a92cffca-75fb-4ee2-ab28-c35b0d068475) Turn 9:\
+x2 Soldiers;
+
+![Reinforcement - Mustard](https://github.com/user-attachments/assets/aa61d3c2-02b2-469c-bb93-9e94f272ff30) When crossing the mustard line:\
+1x Soldier, 1x Mage;
+
+![Reinforcement - Emerald](https://github.com/user-attachments/assets/7f02b19b-d57b-4fa2-9ed3-9fd7e77e8659) When crossing the emerald line:\
+1x Myrmidon;
+
+![Reinforcement - Pink](https://github.com/user-attachments/assets/100974b8-b5e0-4903-8cef-8f9007a7c8cf) When crossing the pink line:\
+x2 Fighters;
+
+![Reinforcement - Fuchsia](https://github.com/user-attachments/assets/05ae38ee-f191-4a5b-8afe-f83779a0c442) When crossing the fuchsia line:\
+x2 Mages;
+
+#
+
+**Guide**
 
 ### Stage 4
 
 ![Map 17-4](https://github.com/user-attachments/assets/0f083d65-9e9d-4c9c-8768-1a45e7ab82e8)
-
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460511.png">
 
