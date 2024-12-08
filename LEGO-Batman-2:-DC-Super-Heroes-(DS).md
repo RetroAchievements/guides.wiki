@@ -696,7 +696,7 @@ Red Bricks are a collectible that are present in every level. There is one red b
 
 | Badge                                                     | Title         | Description                      | Points |
 | --------------------------------------------------------- | ------------- | -------------------------------- | :----: |
-| ![](https://media.retroachievements.org/Badge/545521.png) | Hot New Album | Buy 100% of available soundbites |   10   |
+| ![](https://media.retroachievements.org/Badge/548439.png) | Hot New Album | Buy 100% of available soundbites |   10   |
 
 Soundbites, much like red bricks, appear once in every single level. You must collect them to unlock them, then buy them in the Batcomputer. this achievement is for buying them all. More information on the abilities necessary to get the soundbites in [**Step 2: Minikit Achievements**](#step-2-minikit-achievements).
 
