@@ -3385,7 +3385,7 @@ x25 Army
 
 #
 
-**Treasures**\
+**Enemy Drops**\
 ![A-White](https://github.com/user-attachments/assets/bc17b821-4522-4af8-b912-a662c440a32f) Mage: ![Elfire Tome](https://github.com/user-attachments/assets/1b43ea49-aaf1-4608-bfdd-c2e11caf0a61) Elfire\
 ![B-White](https://github.com/user-attachments/assets/ef1ff233-70af-4b7b-b3ca-010a7c304939) Priest: ![Mend](https://github.com/user-attachments/assets/59490c38-4f69-4955-a625-8850d1103d9e) Mend
 
