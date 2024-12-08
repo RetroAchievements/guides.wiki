@@ -2736,16 +2736,16 @@ Mercenaries: 12 + 2 (Astride and Gatrie, upon being recruited)
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/86a46fbb-e10a-401a-a2f9-08ab1fe4a1ee) Turn 5:\
-2x Ravens;\
+2x Ravens; to the top-left of the map;\
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/ddc0deaf-75fd-47b6-aa8b-4f9dab853b57) Turn 5, before the enemy phase:\
-2x Ravens;\
+2x Ravens; behind the previous reinforcement;\
 
 ![Reinforcement - Red](https://github.com/user-attachments/assets/90992607-a677-4fe7-885f-b3236b2a9386) Turn 7:\
-2x Ravens;\
+2x Ravens; same location as the first one;\
 
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/95045eaa-7736-47e6-8fcb-8475179d9057) Turn 9:\
-2x Ravens;
+2x Ravens; same one at the previous;
 
 #
 
@@ -3018,7 +3018,8 @@ All Treasures requires any unit to step on the designated zone of the items for 
 ![6-White](https://github.com/user-attachments/assets/75499a2b-7237-4b4b-9d96-6d027be59020) Sand: ![Physic](https://github.com/user-attachments/assets/9bd3bc4f-30f1-483a-b17e-8ed58a890f7c) Physic\
 ![7-White](https://github.com/user-attachments/assets/468dac9f-b2f5-4149-9b8b-14115353e4c7) Sand: ![Boots](https://github.com/user-attachments/assets/2f8bcb33-0473-4070-88a8-207c0df51657) Boots\
 ![8-White](https://github.com/user-attachments/assets/636a9681-b8ac-447e-97c9-0b16e187d223) Sand: ![Statue Fragment](https://github.com/user-attachments/assets/fab0f634-0a13-4ea3-a3e0-4aca01df27fa) Statue Fragment\
-![9-White](https://github.com/user-attachments/assets/a825824a-a9f3-488d-924d-65fc6ed39201) Sand: ![White Gem](https://github.com/user-attachments/assets/ab088880-018f-45bc-9b58-30e3442367c6) White Gem
+![9-White](https://github.com/user-attachments/assets/a825824a-a9f3-488d-924d-65fc6ed39201) Sand: ![White Gem](https://github.com/user-attachments/assets/ab088880-018f-45bc-9b58-30e3442367c6) White Gem\
+![S - Green](https://github.com/user-attachments/assets/ebe21971-f5bc-4201-aff1-939a5e28e767) Sand: ![Vague Katti](https://github.com/user-attachments/assets/29003714-b848-414f-a804-5b4ab3876d96) Vague Katti (if anyone besides Lethe or Mordecai walks on this tile)
 
 #
 
