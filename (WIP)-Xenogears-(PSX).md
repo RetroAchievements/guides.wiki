@@ -621,6 +621,7 @@ Keep attacking him every round and you'll kill him in no time.
 Lots of cutscenes will enfold. 
 
 **IMPORTANT**: once you regain control inside Yggdrasil, go to the Gear Hangar Shop and buy AT LEAST three **[Magnetic Coats]** and equip them to Weltall. Each Magnetic Coat costs 4000G, but it will be essential to acquire them here since they will help us in a boss fight shortly.
+NOT NECESSARILY
 
 To proceed the story, in essence, talk to Sigurd in Yggdrasil's bridge, then follow Bart around in Pirate's Lair, watch more cutscenes until you get to control Fei alone. When that happens, go to Bart's room and steal his Iron Whip, which, if you've been following this guide, will get you...
 
@@ -663,16 +664,142 @@ Fifth Boss: **Schpariel**
 - Fei: Booster, X and Ryuten (will hit for around 200 HP each).
 
 
-A few cutscenes later, you'll regain control inside the Yggdrasil. If you haven't already, I recommend buying at least three **[Magnetic Coats]** in Yggdrasil's gear shop. Equip them in Weltall.
+A few cutscenes later, you'll regain control inside the Yggdrasil. 
 
-Take this opportunity to learn deathblows for Citan if you wish. Fighting gear sized enemies in the desert is the best way to do this here.
+**IMPORTANT**: If you haven't already, I recommend buying at least three **[Magnetic Coats]** in Yggdrasil's gear shop. Equip them in Weltall. Then, go to Maison's shop still in Yggdrasil and buy enough Power Rings so you have 5 total (200 G each), and buy at least one Speed Ring (1200 G), as these will help greatly in an achievement we'll do shortly.
 
-Once you're ready to proceed, to go Bledavik.
+Take this opportunity to learn deathblows for Citan if you wish. Fighting gear sized enemies in the desert is the best way to do this here. If you're save scumming, focus on ETHER and EVADE on Fei, and ATTACK and HIT on Bart.
+
+Once you're ready to proceed, to go Bledavik. I highly recommend creating a backup save before you enter the city.
 
 ## 4.3) Bledavik | **Total points: 36**
 
-There will be 
+Bledavik is home to two of the hardest achievements of the set, [Secret Agent Man](https://retroachievements.org/achievement/129069) and [Balloon Ranger](https://retroachievements.org/achievement/129067). You'll only be able to do both achievements after you progress through the story a little bit, at which point **YOU WON'T BE ABLE TO LEAVE TOWN**, i.e., you won't be able to go out to level up or get more money. In order to do Secret Agent Man, you'll pretty much NEED to be pretty strong. I will give you the instructions for this section below, and I'll warn you when the point of no return arrives, and I'll also give you detailed instructions on how to get ready for Secret Agent Man.
 
+Enter Bledavik. If you want to open a save point inside the town, enter the hotel and talk to the nun. You'll be able to use the save point downstairs.
+
+You can do the achievement below as soon as you enter town.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139159.png">
+
+<big><pre>
+[Hide and Seek (5)](https://retroachievements.org/achievement/119508)
+_Receive the Hide and Seek badge._
+</pre></big>
+
+Go talk to the H&S kid (go up the hidden staircase between two tents on west main street, he's there). Agree to play his game. Use Shotgunnova's guide to find him easily each time.
+
+___
+
+**Save your game**. Then let's do...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141993.png">
+
+<big><pre>
+[Bon Appetit (1)](https://retroachievements.org/achievement/129065)
+_Receive a free meal._
+</pre></big>
+
+In order to get this achievement, you'll need to go to a restaurant and not have money to pay for the meals there. The most expensive meal costs 300 G for a party of three (100 G if you're alone). So go to the stores and buy 99 of everything until you have less than 300 G (or less than 100 G if you're doing this later and you're alone).
+
+Then go to the restaurant (west main street). Go upstairs, talk to the waitress next to the aquarium and tell her you'd like to eat (second option). Choose 'Something Delicious', eat the meal, and when she tells you you don't have any money, a kid will storm in and you'll follow them. The achievement will pop as soon as you exit the restaurant.
+
+Just for completion sake, here's how much each meal costs:
+* Something Delicious = 100 G per person, 300 G for party of 3
+* Something Cheap = 30 G per person, 90 G for party of 3
+* Somethins Fast = 70 G per person, 210 G for party of 3
+
+**IMPORTANT**: After getting this achievement, **RESET YOUR GAME**! You want to get all your money back, don't you?
+
+_____
+
+To do the remaining achievements, you'll have to progress through the story a little bit (enroll Fei in the martial arts tournament and get the WELL KEY), but before that, let's get you ready for Secret Agent Man. If you don't want to do this achievement now, **CREATE A BACKUP SAVE** and skip to XXXXX.
+
+### 4.3.1) Secret Agent Man - Introduction and Summary
+
+If you've been following the story, you'll know that your objective in Bledavik is rescuing Margie, who is being held captive in Fatima Castle. 
+
+The rescue mission will consist of Fei putting out a little show in the Martial Arts tournament to distract the castle guards, while Bart sneaks in to save her.
+
+Essentially, as Fei, you'll fight 5 enemies in the tournament. Between each fight, you'll control Bart as he navigates through the sewers of Bledavik and then Fatima Castle. The amount of time you'll get as Bart depends on how long Fei took to defeat each opponent (this will be thoroughly explained later). 
+
+In order to get the achievement, you'll need to reach Margie in less than 5 minutes (18000 frames) without being spotted by patrolling guards. That's easier said than done.
+
+#### 4.3.1.1) Secret Agent Man - How the achievement works
+
+I find it easier to explain you how to get this achievement if I first tell you how the achievement works.
+
+Before the rescuing sequence begins, you'll be controlling Bart alone in Bledavik. You'll have to open and go down a well to access the sewers of Bledavik, which is how you'll get to the castle in the first place.
+
+ 1. As soon as you go down the well, a cutscene will play. The set will check if you watched this cutscene, after which the achievement will be active.
+ 2. You'll fight your first battle as Fei. After the battle, you'll automatically go to the menu, where you can heal Fei if needed. Don't worry, the timer will not be active if Fei is your main character.
+ 3. When you close the menu as Fei, **Bart will become your main character**. As soon as the set recognizes Bart as your your main character, **THE TIMER WILL START**. (18000 frames, or 5 minutes).
+ 4. The timer will pause when the next Fei battle starts, and will continue once you close the menu again as Fei, after the battle.
+ 5. The timer will stop once you reach Margie's room as Bart, and the achievement will pop as soon as first textbox with her portrait appears.
+
+(SAM_Bart_Achievement_Popped.png)
+
+**Achievement will reset when:**
+* Timer reaches 18000 frames (5 minutes).
+* One of the patrolling guards spots you and his exclamation mark textbox pops out (it takes 15 frames between him seeing you and his exclamation mark popping out. You could use that to your advantage but it's not worthy or necessary).
+* If you enter the middle room in eastern upper courtyard, where a bunch of guards are having dinner.
+
+The main issue here is that, **since the timer is attached to Bart being the main character, the timer WILL COUNT during load times as you progress through the screens in the castle, and during the two mandatory battles you'll fight as Bart**.
+
+Therefore, you'll need to do two things:
+
+ 1. Make Bart strong enough so he can one shot the guards in the two mandatory battles.
+ 2. Increase your emulator's read speed to make loading times faster.
+
+https://www.youtube.com/watch?v=GCyBqz5Xd48
+https://www.youtube.com/watch?v=1jW9vi35BV8
+https://youtu.be/mwlKTyxGSI4?list=PLSSHRWTdvnzAYvl2IA2krNrEWwuFLKuw8&t=8202
+
+
+
+After you complete the two steps I list below, **DO NOT GO TO THE HOTEL AND TALK TO THE NUN**. You'll be stuck in Bledavik if you do so, and you'll want to get ready for Secret Agent Man before that happens.
+
+You may go to Fatima Castle and enroll Fei on the martial arts tournament, and you may also get the **[WELL KEY]** from the guy guarding the eastern well (talk to him, examine the well, talk to the H&S kid then talk to the guy again, chosing the second option 'Rescue Margie').
+
+
+
+Go to the weapons shop, buy a **[WhippaSnappa]** for Bart and equip it on him.
+
+
+
+
+If you are following my instructions, **DO NOT ENTER THE HOTEL** unless I tell you to. 
+
+Basically, as soon as you enter the hotel after getting the [WELL KEY] and enrolling in the martial arts tournament, 
+
+
+
+
+1. Buy a WhippaSnappa
+
+
+
+
+BART LV 31
+WhippaSnappa
+Accessories: Power Ring, Power Ring, Speed Ring
+Attack 48
+Hit% 21
+Defense 24
+Evade% 25
+Ether 18
+EthDef. 16
+Agility 11
+
+Fei 
+Power Ring, Power Ring, Power Ring
+Attack 47
+Hit% 21
+Defense 32
+Evade% 22
+Ether 22
+EthDef. 23
+Agility 11
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141997.png">
 
@@ -763,12 +890,7 @@ Empty Dummy Step, remove if unnecessary.
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139159.png">
 
-<big><pre>
-[Hide and Seek (5)](https://retroachievements.org/achievement/119508)
-_Receive the Hide and Seek badge._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139719.png">
@@ -896,12 +1018,6 @@ _Obtain the RPS Badge._
     
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141993.png">
-
-<big><pre>
-[Bon Appetit (1)](https://retroachievements.org/achievement/129065)
-_Receive a free meal._
-</pre></big>
 
     
 
