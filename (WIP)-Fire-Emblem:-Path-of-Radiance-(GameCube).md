@@ -3432,7 +3432,68 @@ x2 Mages;
 
 ### Stage 4
 
-![Map 17-4](https://github.com/user-attachments/assets/0f083d65-9e9d-4c9c-8768-1a45e7ab82e8)
+![Map 17-4](https://github.com/user-attachments/assets/bd3ba422-1a0c-4b7c-aea1-ae07a5172c8a)
+
+#
+
+**Conditions**\
+Victory: Defeat boss\
+Defeat: Ike dies
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 30 turns or less: 700 BEXP (-40 for each extra turn)\
+Clear the chapter: 150 BEXP
+
+#
+
+**Ally**\
+Mercenaries: 10 + 2 (Reinforcement Stage 2) + 2 (Reinforcement Stage 3) + 2 (Reinforcement Stage 4)
+
+**Enemy**\
+x27 Army
+
+#
+
+**Enemey Drops**\
+![B-Red](https://github.com/user-attachments/assets/bb3b2f6d-c5cd-4902-bc37-777685377e4e) Oliver: ![Nosferatu](https://github.com/user-attachments/assets/75aa975a-a496-4f7a-b2f1-4a29cbfbdfac) Nosferatu\
+![A-White](https://github.com/user-attachments/assets/0c337745-d069-4028-a6f2-4780791c0757) Sword Knight: ![Iron Blade](https://github.com/user-attachments/assets/7f4b6c49-9cee-494a-b551-c6b4cc3b700c) Iron Blade\
+![B-White](https://github.com/user-attachments/assets/404d4ad0-a456-4424-93bb-ce701e2a79a8) Halberdier: ![Adept (Scroll)](https://github.com/user-attachments/assets/9c0f1c34-3d8b-4ac1-a053-f6453704b98c) Adept\
+![C-White](https://github.com/user-attachments/assets/e4e36c30-9cf4-4804-a48d-1a6011dd06b6) Sword Knight: ![Armorslayer](https://github.com/user-attachments/assets/df30cdc4-e5cd-4a47-87aa-e578a66e5cd3) Armorslayer
+
+#
+
+**Other Reinforcements**\
+![Reinforcement - Other](https://github.com/user-attachments/assets/677f7e71-8f8f-4f2c-9d89-c38d21ff1f99) When crossing the green line:\
+![T-Green](https://github.com/user-attachments/assets/1b16bbec-4898-4a40-8fa8-75b3fc7f85d4) Tibarn, ![R-Green](https://github.com/user-attachments/assets/7479c477-fde5-4bc4-bd74-d7cb487f5d2b) Reyson, ![J-Green](https://github.com/user-attachments/assets/104d9beb-7204-4101-ae4d-bd950a56fbe3) Janaff, ![U-Green](https://github.com/user-attachments/assets/e3394b1a-136c-4e1d-9bc6-6f381627dfd5) Ulki, near the Knights at the bottom;
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/aa684d8d-9865-4593-9850-75cbfb587e4f) Turn 6:\
+x3 Bow Knights, x1 Paladin, where the Player Units begin;
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/95e10f84-8c5f-4b07-b9fb-da7c77f8dfc1) When crossing the green line:\
+x1 Lance Knight, x2 Sword Knights, x1 Paladin, close to the boss.
+
+#
+
+**Boss**
+
+![Small_portrait_oliver_fe09](https://github.com/user-attachments/assets/ac5bd6d1-8b72-498f-8de4-d52d62330392)
+
+| **Bishop Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | 32 | 6 | 9 | 14 | 12 | 25 | 10 | 20 | 10 | 10 | 6 |
+
+| **Equipment** | ![Nosferatu](https://github.com/user-attachments/assets/75aa975a-a496-4f7a-b2f1-4a29cbfbdfac) Nosferatu |
+|:-----|:-----|
+
+| **Skills** | ![Lumina](https://github.com/user-attachments/assets/ae7dd162-5ff6-4650-ade1-eeac37ae646d) Lumina |
+|:-----|:-----|
+
+#
+
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460511.png">
 
@@ -3440,6 +3501,10 @@ x2 Mages;
 [Champion of Beauty (10)](https://retroachievements.org/achievement/394911)
 _Fully clear 'Day Breaks'_
 </pre></big>
+
+#
+
+**Guide**
 
 ## Chapter 18: Crimea Marches
 
