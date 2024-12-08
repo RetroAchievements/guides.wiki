@@ -1516,9 +1516,6 @@ Defeat: Ike dies
 **Ally**\
 Mercenaries: 4
 
-**Other**\
-![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia (Appears when crossing the green line)
-
 **Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti\
 14x Pirates
@@ -1538,6 +1535,12 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Bandit) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
 ![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
+
+*
+
+**Other Reinforcements**\
+![Reinforcement - Other](https://github.com/user-attachments/assets/0e4d7efc-96b3-4693-b69b-1db32aea4e6e) When crossing the green line:\
+![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia, next to the bandits (can be talked with Ike, making her retreat from the map, and reapearing in Chapter 8)
 
 #
 
@@ -1699,6 +1702,7 @@ Mercenaries: 8 (Ike, Titania, Boyd, Oscar, Rhys, Shinon, Gatrie, Soren, Obligato
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) Turn 4:\
 3x Soldiers, to the south;\
 1x Soldier, 1x Archer, to the west.
+
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/c685b102-543f-441c-bf84-eb785f9ce779) Turn 5:\
 3x Soldiers, to the south;\
 1x Soldier, 1x Archer, to the west.\
@@ -1894,9 +1898,6 @@ Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 **Ally**\
 Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, appearing alongside enemy reinforcement) + 1 (Mia, upon being recruited)
 
-**Other**\
-![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Mia (Appears at end of turn 1; can be recruited by talking to her with Ike)
-
 **Enemy**\
 21x Army
 
@@ -1914,6 +1915,10 @@ Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, 
 ![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) (Mage) - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire
 
 #
+
+**Other Reinforcement**\
+![Reinforcement - Other](https://github.com/user-attachments/assets/a6843f64-c89b-4fac-b3b7-4b12552e1609) Turn 1:\
+![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Mia (Can be recruited by talking to her with Ike)
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/df5e164f-eedc-4da5-932a-fe550364a55b) Turn 2:\
@@ -2026,14 +2031,17 @@ Mercenaries: 6 + 1 (Ilyana, upon being recruited)
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/1b3e8666-0436-4dfd-9907-2b4482bf464a) Turn 5:\
 2x Knights North;\
-2x Soldiers South-East, near the boss.\
+2x Soldiers South-East, near the boss.
+
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/dd8e76e7-d385-44f6-8c68-e1bf17a770d0) Turn 6:\
 2x Soldiers West;\
-1x Soldier East.\
+1x Soldier East.
+
 ![Reinforcement - Red](https://github.com/user-attachments/assets/3d50f2dd-5ac6-4d2e-a937-000c5d08132c) Turn 7:\
 1x Mage and 1x Soldier West;\
 2x Soldiers South-West;\
-2x Lance Knights South-East, near the boss.\
+2x Lance Knights South-East, near the boss.
+
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/71941385-f83a-4837-8f98-5fcc11cc5ba7) Turn 8:\
 1x Soldier and 1x Myrmidon East.
 
@@ -2139,9 +2147,6 @@ Clear the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 **Ally**\
 Mercenaries: 8 + 2 (Mist and Rolf, recruited in the first turn) + 1 (Marcia, upon being recruited)
 
-**Other**\
-![M-Green](https://github.com/user-attachments/assets/8d924713-3993-42c6-80b1-bbdcbe24730d) Marcia (Appears on turn 3 if she talked with Ike on Chapter 3; Can be recruited by talking to her with Ike)\
-
 **Partner**\
 ![L-Yellow](https://github.com/user-attachments/assets/e3dd6c77-5c81-49d9-95ae-cf230d4cc4a5) Lethe (Recruited at the end of the chapter if she survives)\
 ![M-Yellow](https://github.com/user-attachments/assets/9215f418-2e17-42a7-b26c-8e9d12168d83) Mordecai (Recruited at the end of the chapter if he survives)
@@ -2162,13 +2167,19 @@ Mercenaries: 8 + 2 (Mist and Rolf, recruited in the first turn) + 1 (Marcia, upo
 
 #
 
+**Other Reinforcements**\
+![Reinforcement - Other](https://github.com/user-attachments/assets/0432f545-252f-44d9-944a-248ec7f8105b) Turn 3:\
+![M-Green](https://github.com/user-attachments/assets/8d924713-3993-42c6-80b1-bbdcbe24730d) Marcia (Will only appear if Ike talked to her in Chapter 3; can be recruited by talking to her with Ike)\
+
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/55357b9b-0aea-46e8-8d45-a095f06e3acf) Turn 5:\
-![N-Red](https://github.com/user-attachments/assets/f5e75b58-2b8c-41b3-9f16-a6e86b0512ad) Nedata (Bandit), 2x Bandits, to the north, near the Buildings.\
+![N-Red](https://github.com/user-attachments/assets/f5e75b58-2b8c-41b3-9f16-a6e86b0512ad) Nedata (Bandit), 2x Bandits, to the north, near the Buildings.
+
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/c24a2a9e-80e0-4e0b-8f17-266ed5aadd33) When crossing the orange line:\
-2x Bandits, in the same spot as the previous reinforcement.\
+2x Bandits, in the same spot as the previous reinforcement.
+
 ![Reinforcement - Red](https://github.com/user-attachments/assets/65637681-8a42-4de9-8862-a1ab8b7e1abf) When crossing the red line, near the boss' location:\
-4x Myrmidons, besides the trees;
+4x Myrmidons, besides the trees;\
 2x Soldiers, in front of the boss.
 
 #
@@ -2448,7 +2459,8 @@ When viewing the base conversation "Man": ![Laguzslayer](https://github.com/user
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/12463d21-9e30-4bee-9431-5473d93a5a4f) Turn 5:\
-![J-Red](https://github.com/user-attachments/assets/63f89422-7b15-4803-af6a-77b4e1a29b16) Jill and 3x Wyvern Riders, in the down-right corner of the map, near where you begin (Jill needs to survive this chapter to being able to recruit her in the next chapter)\
+![J-Red](https://github.com/user-attachments/assets/63f89422-7b15-4803-af6a-77b4e1a29b16) Jill and 3x Wyvern Riders, in the down-right corner of the map, near where you begin (Jill needs to survive this chapter to being able to recruit her in the next chapter);
+
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/58d54fd6-d7df-4195-9876-1c748f4a1ef1) The turn after any unit attacks or enters in the boss' attack range:\
 ![BK-Red](https://github.com/user-attachments/assets/8c4c5233-b941-4a0c-810c-c81722a57ba8) Black Knight, in front of the red house near the wooden bridge
 
@@ -2551,9 +2563,6 @@ Clear the chapter in 9 turns or less: 200 BEXP (-20 for each extra turn)
 **Ally**\
 Mercenaries: 10 + 1 (Jill, upon being recruited)
 
-**Other**\
-![J-Green](https://github.com/user-attachments/assets/d3becf08-0088-406d-bae0-56fe4d1b0cd4) Jill (Appears on turn 3 if she was not killed in Chapter 11; can be recruited by talking to her with Ike)
-
 **Enemies**\
 ![B-Red](https://github.com/user-attachments/assets/88fb7e08-fd47-4867-a0b4-803f370a1ac8) Seeker\
 4x Army
@@ -2575,17 +2584,26 @@ Mercenaries: 10 + 1 (Jill, upon being recruited)
 
 #
 
-**Reinforcements**\
+**Other Reinforcements**\
+![Reinforcement - Other](https://github.com/user-attachments/assets/76c02d9d-ccae-4a96-b6b3-8b562145615e) Turn 3:\
+![J-Green](https://github.com/user-attachments/assets/d3becf08-0088-406d-bae0-56fe4d1b0cd4) Jill, bottom-left of the map (appears if she was not killed in Chapter 11; can be recruited by talking to her with Ike)
+
+**Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/d7b0bee0-3d0f-4f02-8139-ea492c00b533) Turn 3, before of Enemy Phase:\
-1x Raven, near the boss' location.\
+1x Raven, near the boss' location.
+
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/3bcf7ba8-d271-4a74-9848-21cbe389370c) Turn 5, before of Enemy Phase:\
-2x Ravens, one to the top right and one bottom left of the map.\
+2x Ravens, one to the top right and one bottom left of the map.
+
 ![Reinforcement - Red](https://github.com/user-attachments/assets/add18a0a-8055-4a04-897d-39da73b28901) Turn 7, beginning of Enemy Phase:\
-1x Raven, to the left of the map.\
+1x Raven, to the left of the map.
+
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/186cd731-d5a5-4950-9b31-47149f363c26) Turn 9, beginning of Enemy Phase:\
-1x Raven, to the right of the map.\
+1x Raven, to the right of the map.
+
 ![Reinforcement - Blue](https://github.com/user-attachments/assets/cb14d546-9343-45db-bacc-444b97e7dd09) Turn 11, beginning of Enemy Phase:\
-1x Raven, same location as the Yellow reinforcement\
+1x Raven, same location as the Yellow reinforcement
+
 ![Reinforcement - Teal](https://github.com/user-attachments/assets/4fb04955-f3dc-4da7-a622-9b7039842ca2) Turn 13, beginning of Enemy Phase:\
 2x Ravens, in the same location as the Orange reinforcement.
 
@@ -2718,13 +2736,16 @@ Mercenaries: 12 + 2 (Astride and Gatrie, upon being recruited)
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/86a46fbb-e10a-401a-a2f9-08ab1fe4a1ee) Turn 5:\
-2x Ravens\
+2x Ravens;\
+
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/ddc0deaf-75fd-47b6-aa8b-4f9dab853b57) Turn 5, before the enemy phase:\
-2x Ravens\
+2x Ravens;\
+
 ![Reinforcement - Red](https://github.com/user-attachments/assets/90992607-a677-4fe7-885f-b3236b2a9386) Turn 7:\
-2x Ravens\
+2x Ravens;\
+
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/95045eaa-7736-47e6-8fcb-8475179d9057) Turn 9:\
-2x Ravens
+2x Ravens;
 
 #
 
@@ -3161,11 +3182,14 @@ When viewing the base conversation "Stefan", and selecting "Yes": ![Occult Scrol
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/4f54a101-6d88-46ca-be4c-472050775aaf) Turn 5:\
-1x Thief, near Devdan;\
+1x Thief, near Devdan;
+
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/ac554674-a935-4eb8-9189-5f726cbb376b) Turn 7:\
-2x Soldiers, at the starting point;\
+2x Soldiers, at the starting point;
+
 ![Reinforcement - Red](https://github.com/user-attachments/assets/b3beac55-4b43-445c-8709-554d09e27339) Turn 8:\
-2x Soldiers, same as the previous one;\
+2x Soldiers, same as the previous one;
+
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/87c3d417-fbb2-4ce3-9e03-22f4467bff87) Turn 9:\
 1x Archer, 1x Soldier, near Devdan.
 
@@ -3240,15 +3264,102 @@ _Clear 'The Atonement'_
 
 ![Map 17-1](https://github.com/user-attachments/assets/331fb4f0-184d-4f11-8f3e-349d920a2caf)
 
+#
+
+**Conditions**
+Victory: Rout Enemy\
+Defeat: Ike dies
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 30 turns or less: 700 BEXP (-40 for each extra turn)\
+Clear the chapter: 150 BEXP
+
+#
+
+**Ally**\
+Mercenaries: 10
+
+**Enemy**\
+x14 Army
+
+#
+
+**Enemy Drops**\
+![A-White](https://github.com/user-attachments/assets/34be077e-fedc-48f2-b94e-c8d952c3a544) Fighter: ![Antitoxin](https://github.com/user-attachments/assets/a4442568-197b-4eb6-985d-8925a52c2ce4) Antitoxin\
+![B-White](https://github.com/user-attachments/assets/41f9a391-9818-4667-aade-c9573ea74697) Halberdier: ![Killer Lance](https://github.com/user-attachments/assets/9a64727e-a424-4883-8d20-28dba67f48e1) Killer Lance\
+![C-White](https://github.com/user-attachments/assets/51d58cef-4647-4976-89bd-ec752b8f1d5c) Fighter: ![Hand Axe](https://github.com/user-attachments/assets/7f961494-a4e1-4427-9aaf-6d31b6b06ef5) Hand Axe
+
+#
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/4f686eb1-1a2d-463f-bd26-57d9ed5fcc5b) Turn 3:\
+x3 Myrmidons, where the player units are initially deployed.
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/574951ea-5265-459d-98af-7f7c2bd71580) Turn 4:\
+x1 Myrmidon, x1 Archer, to the left, next to the swamp;\
+x1 Fighter,  to the top of the map;\
+x1 Fighter, x1 Myrmidon, close to the player unit's starting point.
+
+![Reinforcement - Red](https://github.com/user-attachments/assets/531f5483-2f76-4592-902d-dd406227a855) Turn 6:\
+x2 Myrmidon, x1 Fighter, near the Halberdier.
+
+#
+
+**Guide**
+
 ### Stage 2
 
 ![Map 17-2](https://github.com/user-attachments/assets/f1dc5383-0381-49cf-a364-e747fa79d84b)
+
+#
+
+**Conditions**\
+Victory: Arrive\
+Defeat: Ike dies
+
+#
+
+**Ally**\
+Mercenaries: 10 + 2 (reinforcement)
+
+**Enemy**\
+x20 Army
+
+#
+
+**Enemy Drops**\
+![A-White](https://github.com/user-attachments/assets/0be4ddef-f20f-42a1-b6e2-84c6cde12aaf) Axe Knight: ![Poleaxe](https://github.com/user-attachments/assets/5cc6e87e-a152-4e2c-922f-c4bf602264f6) Poleaxe
+
+**Notable Steals**\
+![B-White](https://github.com/user-attachments/assets/f7fe2343-cd2e-4328-8866-8e50f15f086f) Priest: ![Physic](https://github.com/user-attachments/assets/22036169-2a99-47b5-bd21-ca944aac6591) Physic
+
+#
+
+**Ally Reinforcement**\
+![Reinforcement - Player](https://github.com/user-attachments/assets/737c8881-7454-4ccc-a855-6e43bce2e406) Turn 3:\
+x2 Player Units (must be chosen at the beginning of the chapter, otherwise none will appear)
+
+**Enemy Reinforcement**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/a9c25bcd-bc59-4a0e-9d3c-097edef3aad0) When crossing the yellow line:\
+x2 Soldiers, to the left;
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/b0cbf390-d946-4e4b-91da-bff7f880706b) When crossing the orange line:\
+x1 Lance Knight, x1 Sword Knight, near the Wyvern Rider at the top of the map;
+
+#
+
+**Guide**
 
 ### Stage 3
 
 ![Map 17-3](https://github.com/user-attachments/assets/dc4f954c-d1cd-4833-ae68-7d9f8b5968f2)
 
 ### Stage 4
+
+![Map 17-4](https://github.com/user-attachments/assets/0f083d65-9e9d-4c9c-8768-1a45e7ab82e8)
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460511.png">
 
