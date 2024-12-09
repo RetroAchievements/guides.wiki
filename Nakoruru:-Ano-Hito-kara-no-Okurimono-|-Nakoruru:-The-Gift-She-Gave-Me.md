@@ -448,6 +448,8 @@ This is a completionist/future content part of this guide, as none of these VMU 
 ### Nakoruru VMU
 Currently unknown...
 
+***
+
 ### Manari VMU
 To unlock Manari's VMU app, you need to make all (or at least most) options related to Manari. These are typically pretty clear, but a few choices may be a little unclear (ex. Chapter 2 "Go On Ahead"). You can refer this guide or the one from earlier to unlock.
 <details><summary>Manari VMU Unlock Full Guide</summary>
@@ -530,6 +532,8 @@ Chapter 8/Finale
 </ul>
 </details>
 
+***
+
 ### Rimururu VMU App
 This is similar to Manari, except you need to make the Rimururu choices throughout the game as well as avoiding some Manari options. If you followed the guide for what saves to make, you can get a head start and skip the first two chapters.
 <details><summary>Rimururu VMU Unlock Guide</summary>
@@ -580,6 +584,8 @@ Chapter 8/Finale
 <li>Final music minigames</li>
 </ul>
 </details>
+
+***
 
 ### Rera VMU
 
