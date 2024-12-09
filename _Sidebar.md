@@ -29,7 +29,7 @@
 - [Sega CD](Sega-CD)
 - [Sega 32X](32X) (Nothing yet!)
 - [Sega Saturn](Saturn)
-- [Sega Dreamcast](Dreamcast) (Nothing yet!)
+- [Sega Dreamcast](Dreamcast)
 ## NEC
 - [PC Engine/TurboGrafx-16](PC-Engine)
 - [PC Engine CD/TurboGrafx-CD](PC-Engine-CD) (Nothing yet!)
