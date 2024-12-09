@@ -4,7 +4,7 @@
 | | |
 |:--|:--|
 |**Set Difficulty**|2/10
-|**Approximate time to master**|2-6 hours (depends if and how quickly you read the story)
+|**Approximate time to master**|2-5 hours (depends if and how quickly you read the story)
 |**Minimum number of playthroughs needed** |1 full playthrough and two partial runs if you save properly, 3-4 if not (If VMU app get separate achievements, 4 playthroughs)
 |**Number of missable achievements**|Technically none, but multiple playthroughs and specific choices are needed for many achievements
 
@@ -181,7 +181,7 @@ Chapter 8/Finale
 This would be the step where you obtain Nakoruru's VMU app...but unfortunately, a legit way to unlock this app has not been discovered as of this guide's release. Fortunately, it is not featured in the set as of this guide's release either. If a way is discovered and the set is revised to include it, I'll update the guide appropriately.
 
 ## Step <s>5</s>4: Cleanup for artwork and misc. achievements
-If you follow the guides above, you may not need this step. If you're missing any achievements during your second full play. If you are, search out the achievements you're missing below to find what is missing and load the appropriate save to knock it out quick. After unlocking any achievement, be sure to save in a blank spot to keep it in the art gallery! 
+If you follow the guides above, you may not need this step. This is where you can find any remaining CG artworks and miscellaneous achievements. If you are, search out the achievements you're missing below to find what is missing and load the appropriate save to knock it out quick. After unlocking any achievement, be sure to save somewhere to keep it in the art gallery! 
 
 # 4) Achievement Walkthrough
 
