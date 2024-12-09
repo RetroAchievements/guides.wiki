@@ -5,7 +5,7 @@
 |:--|:--|
 |**Set Difficulty**|2/10
 |**Approximate time to master**|1-5 hours (depends if and how quickly you read the story)
-|**Minimum number of playthroughs needed** |1 full playthrough if you save properly, 3-4 if not (If VMU app get separate achievements, 4 playthroughs)
+|**Minimum number of playthroughs needed** |1 full playthrough and two partial runs if you save properly, 3-4 if not (If VMU app get separate achievements, 4 playthroughs)
 |**Number of missable achievements**|Technically none, but multiple playthroughs and specific choices are needed for many achievements
 
 # 2) Introduction
