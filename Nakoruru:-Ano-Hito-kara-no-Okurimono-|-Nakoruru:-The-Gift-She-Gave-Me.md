@@ -185,7 +185,7 @@ If you follow the guides above, you may not need this step. If you're missing an
 
 # 4) Achievement Walkthrough
 
-##Progression Achievements
+## Progression Achievements
 These will all be unlocked when you get to the first time you complete the story (not the shortened alternate Rera ending) and are impossible to miss. As such, I will not be covering them any further.
 
 ### Chapter 1
