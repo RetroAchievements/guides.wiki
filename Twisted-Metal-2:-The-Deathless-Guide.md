@@ -79,7 +79,7 @@ This guide will be split into these sections:
 - Has poor hit detection, it will very rarely damage enemies. Recommend avoiding this weapon
 
 ## 4) Advanced Attacks
-**NOTE:** If you input these combos too quickly, they won't work. Delay your button presses slightly to make the combos more reliable. Also, if you see an enemy coming around a corner, you can start doing an advanced attack and end it when the enemy is in your line of sight to get it out as quickly as possible. 
+**NOTE:** If you input these combos too quickly, they won't work. Delay your button presses slightly to make the combos more reliable. Don't slide your finger across the controller, lift it off the controller for each button press. Also, if you see an enemy coming around a corner, you can start doing an advanced attack and end it when the enemy is in your line of sight to get it out as quickly as possible. 
  
 
 The color of the energy bar indicates which moves you have enough energy to use. The colors are green, then yellow, then red. 
