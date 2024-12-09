@@ -2,7 +2,4 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
-|Title|Type of guide with link to it|RA Game ID with link to page
-
-**Currently nothing, but you can fix that.** \:\-\)  
-_Please replace the template line and remove all text below when you do. \<3_
+|Nakoruru: Ano Hito kara no Okurimono &#124; Nakoruru: The Gift She Gave Me|[Full](https://github.com/RetroAchievements/guides/wiki/Nakoruru:-Ano-Hito-kara-no-Okurimono-%7C-Nakoruru:-The-Gift-She-Gave-Me)|[25325](https://retroachievements.org/game/25325)
