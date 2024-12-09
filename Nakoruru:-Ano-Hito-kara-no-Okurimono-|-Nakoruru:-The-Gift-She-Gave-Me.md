@@ -699,6 +699,7 @@ _Learn the second verse of the tune Nakoruru hummed without any mistakes or havi
 [A Capable Guardian (1)](https://retroachievements.org/achievement/380297)
 _Learn the hard way how overprotective Mamahaha is._
 </pre></big>
+
 Choose "Mamahaha's Perch"
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/427804.png">
@@ -736,10 +737,10 @@ Choose "Take the Detour." This will also lead into the next achievement...
 _Share a warm moment with Nakoruru._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428411.png">
-
 After taking the detour, choose "Together."
 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428411.png">
 
 <big><pre>
 [Spirit Messenger (1)](https://retroachievements.org/achievement/380707)
@@ -786,9 +787,10 @@ _Learn the third verse of the tune Nakoruru hummed without any mistakes or havin
 
 The pattern is: 4 rightmost - right of middle - 2 top middle
 
+#### MINIGAME - Fishing (Save 6)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/439015.png">
 
-#### MINIGAME - Fishing (Save 6)
 <big><pre>
 [Not a Bad Haul (3)](https://retroachievements.org/achievement/388356)
 _Complete the fishing minigame with at least 1 fish caught._
