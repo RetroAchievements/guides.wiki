@@ -5,7 +5,7 @@
 # Summary
 * **Estimated Difficulty:** 6/10
 * **Approximate Time for Mastery:** 20h+
-* **Minimum Playthroughs for Mastery:** 2 (1 on Nightmare Mode to do everything, 1 for speedrun)
+* **Minimum Playthroughs for Mastery:** 2 (1 on Nightmare Mode for everything, 1 for the speedrun)
 * **Missable Achievements:** 0
 * **Difficulty Specific Achievements:** 16 (on Nightmare Mode)
 * **Most Difficult Achievements:** [You Faced My Rage](https://retroachievements.org/achievement/224635), [A Filthy Finale](https://retroachievements.org/achievement/224851), [The Seven Holidays King](https://retroachievements.org/achievement/224865)
@@ -22,92 +22,13 @@
 
 # Introduction
 
-Welcome to the RA guide for **Tim Burton's The Nightmare Before Christmas: Oogie's Revenge** on the PS2!
+Welcome to the RA guide for **Tim Burton's The Nightmare Before Christmas: Oogie's Revenge**, for the Playstation 2!
 
 The game released in 2005 for PS2 and Xbox, developed by Capcom and it proposes itself as a sequel to the 1993 movie **Tim Burton's The Nightmare Before Christmas**. The game strikes some similiarity to Devil May Cry, like the combat and its combo counter, the exploration with its secret areas that contain upgrades or collectibles, and the ranking system based on performance. All the while it keeps true to the artistic style of the film. It also features re-arranged music from the film that gets used especially during boss fights, transforming them more into a duet. The game was also released alongside another game, developed by TOSE, that features a story taking place before the events of the film, sort of an origin story, called **Tim Burton's The Nightmare Before Christmas: The Pumpkin King**.
 
 The game takes place some time after the events of the film. Jack Skellington, yet again, found the latest Halloween celebration boring. Seeking for ideas, he goes to Doctor Finkelstein for advice in how to make Halloween more scary and. The Doctor gives him his newest creation: SOUL ROBBER! A green slime that acts like a whip, even capable of grabbing stuff with ease. Jack decides to leave Halloween Town with the Doctor's gift in search for new ideas, and leaves the Doctor in charge of the town. But Lock, Shock, and Barrel took this opportunity to stitch back together Oogie Boogie. He then began to plot his revenge against Halloween Town, but not only that - he also plans to take over all the other holidays, to become the **Seven Holidays King**. When Jack comes back to his Town, he notices that something was off in his town, and that the new inhabitants are not exactly friendly towards him.
 
-# General Information
-
-## Controls
-
-**Normal Controls**
-
-![STICK L](https://github.com/RetroAchievements/guides/assets/133049176/b8ba627a-ceb8-4901-9c49-375d02691bd0): Move Jack\
-![UP](https://github.com/RetroAchievements/guides/assets/133049176/d6212521-ea50-4ecc-920a-76faf7e7760a)/![RIGHT](https://github.com/RetroAchievements/guides/assets/133049176/7788dcc2-c397-461c-837e-1ae2120af3d2)/![DOWN](https://github.com/RetroAchievements/guides/assets/133049176/7ea76aac-cd2a-4076-8437-f49e99dc0fae)/![LEFT](https://github.com/RetroAchievements/guides/assets/133049176/e181fdc7-e47f-45f9-b750-ae154fa7e95e): Taunt/Move cursor\
-![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/98f8ef87-9020-4138-af08-532a1461c244): Dodge\
-![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/98f8ef87-9020-4138-af08-532a1461c244) ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/98f8ef87-9020-4138-af08-532a1461c244) ![CIRCLE](https://github.com/RetroAchievements/guides/assets/133049176/98f8ef87-9020-4138-af08-532a1461c244): Jump\
-![CROSS](https://github.com/RetroAchievements/guides/assets/133049176/446552a0-77b6-4568-8abe-b8f34be63605): Interact/Confirm\
-![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/36ea787b-4b5e-4264-9d26-f3132f352e56): Cancel\
-![L1](https://github.com/RetroAchievements/guides/assets/133049176/1a49e409-5d18-42d8-ad96-de75ffa7fa26): Change into the Pumpkin King or revert back to Jack\
-![R1](https://github.com/RetroAchievements/guides/assets/133049176/79ec18d4-154e-47d8-b6a0-1f944cd27943): Change into Santa Jack or revert back to Jack\
-![SELECT](https://github.com/RetroAchievements/guides/assets/133049176/7076afcd-fd90-4938-8681-f026637e6185): Open map of the current area\
-![START](https://github.com/RetroAchievements/guides/assets/133049176/54e3b0c9-94f3-49dc-9ec6-246c3e4f1ab6): Open pause menu
-
-**Soul Robber**
-
-![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6): Normal attack (number of attacks based on Lvl of Soul Robber, up to 4)\
-![STICK L](https://github.com/RetroAchievements/guides/assets/133049176/8d28d822-a9b6-43fa-bd77-590e766aeb4e) (full circle motion) ![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6): Soul Spin\
-![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6) (hold): Empowered normal attack/Empowered Soul Spin\
-![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/80cfd600-6799-47eb-ac87-dbebd34ca355): Grab enemies\
-![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/80cfd600-6799-47eb-ac87-dbebd34ca355)![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6): Throw grabbed enemies\
-![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/80cfd600-6799-47eb-ac87-dbebd34ca355) (repeatedly): Soul Slam\
-![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/80cfd600-6799-47eb-ac87-dbebd34ca355) (hold): Soul Cycle\
-![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/80cfd600-6799-47eb-ac87-dbebd34ca355) (when pointing at a spiral): Soul Jump
-
-**Pumpkin King**
-
-![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6) (can hold): Flame Thrower (costs 0.1 Red Soul)\
-![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/80cfd600-6799-47eb-ac87-dbebd34ca355): Fire Bomb (costs 1 Red Soul)
-
-**Santa Jack**
-
-![SQUARE](https://github.com/RetroAchievements/guides/assets/133049176/712ebd3b-2aea-43ca-aea4-e1d7c8453bf6): Throw present (can be thrown further based on how long the button is held)\
-![TRIANGLE](https://github.com/RetroAchievements/guides/assets/133049176/80cfd600-6799-47eb-ac87-dbebd34ca355): Change type of present\
-![L2](https://github.com/RetroAchievements/guides/assets/133049176/39b478fc-1fb3-4c15-8335-5f143d142941): Activate thrown presents, one at a time
-
-## Dance Mode
-
-While fighting the bosses, **notes** can be dropped by hitting the bosses themselves or by other enemies or destructible hazards. These notes can be collected to fill up a meter. Completely filling up this meter will commence **Dance Mode**. Like a rhythm game, you have to press the buttons that'll appear while they are in between the two markers in the bottom part of the screen. Completing the Dance Mode in its entirety will dish out a big amount of damage to the boss. Missing a certain amount of notes will end the dance earlier and lower the damage dealt to the boss.
-
-Each difficulty will change the position of the markers. Higher difficulty level will make the markers move more closer to each other, requiring in turn more precision with the button presses.
-
-<p align="center">
-  <img src="https://github.com/RetroAchievements/guides/assets/133049176/865134df-fefe-49f1-b36b-1296ea46ffcc"/>
-</p>
-
-## Nightmare Rank
-
-This game features a **ranking system**. This system assings you ranks based on your performance in a chapter, leading to also an overall rank based on what you got. The game ranks you based on 4 factors:
-
-* **Time** - This is how much time you've spent to beat the chapter. This time ticks not only while you're playing, but also during cutscenes and while going through any menus too. 
-* **Combo** - This is highest amount of hits you dish out to the enemies. The combo counter is not broken by getting hit, but it can expire if not hits are dealt for some time.
-* **Damage** - This is the amount of hits taken, may it be from either enemies, traps or enviromental hazards. The lower this amount, the better ranking you'll get. The game assigns you 1 point each time you got hit from anything, while in Nightmare Mode you get 2 points.
-* **!-Count** - This is the amount of !-points you earned. These points can be mainly be gotten by taunting enemies or startling them with presents. They can also be earned with Soul Cycle or with Dance Mode, by hitting the inputs right in the middle of the two markers.
-
-After beating a chapter, you'll earn a rank based on which requirement has been reached: **D**, **C**, **B**, **A**, **S**. **D** being the lowest rank, **S** the highest, and most difficult to reach rank. The requirements change based on what difficulty has been selected, Nightmare Mode having naturally the hardest records to reach for the highest rank.
-
-The highest score achieved will be **saved** by the game and rewritten if a better score has been reached. The game uses these recorded records to assign the overall ranking to a chapter, without caring about what overall ranking has been earned at the end of the chapter. That doesn't mean that one has no value, as based on the highest overall rank reached at the end of the chapter will award you Souls, up to 1.000 Souls.
-
-<p align="center">
-  <img src="https://github.com/RetroAchievements/guides/assets/133049176/e84d483c-807d-4201-853c-579d5febabde"/>
-</p>
-
-## Tips
-
-* A successful Taunt empowers your next Soul Robber attack. This will let you either make a stronger normal combo, a stronger Soul Spin or start Soul Cycle.
-* You can use Taunt to replenish the enemies' health and also make them more durable to make more combos out of them.
-* Soul Slam and Soul Cycle have a duration for how long you can keep using them. If you use Blue Souls before the Soul Robber starts to become red, you'll replenish its durability, extending the duration of the move.
-* Pumpkin King has highly damaging attacks. Especially Fire Bomb can take out King Skeletons in a few hits. However the costume is needed in different points in certain chapters, like lighting up stuff or destroying wooden planks, in order to progress. It is suggested to save at least a few a them just in case.
-* Santa Jack's presents have different utilities, other than getting !-points: Re-possession to turn enemies in Oogie Mode back to normal and make fights more manageable; Scared Stiff is really good against hidden ghosts or to crowd control many enemies; Cold Front can block a problematic enemy if needed, and it's the only present that deals damage.
-* Enemies in Oogie Mode are more dangerous than the normal enemies. Make it a priority to defeat them or to turn them to normal with a Re-possession present. Defeated these enemies does award you with more Souls.
-* Hidden enemies will rapidly hit you and knock you down when you get near them. Trying to hit them while hidden will just make them attack anyway. Worst of all, they are always in Oogie Mode. Keep your distance from them, and use the presents to reveal them and defeat them.
-* Usually in chapters that have boss fights you can do both combo and !-count requirement by doing a perfect Dance Mode. Pressing the inputs right in the middle between the two markers increases combo count by 1 and also increase the !-count by 1.
-* You can extend the invicibility in your dodge by immediately changing to one of your costumes right after executing a dodge. This is because the costume change animation has invincibility, and dodging cancels that animation but not the invincibility from it.
-* Getting all the figurines in the game will reward you with Infinite Red Souls. Not only this makes some parts in the game much easier to go through, but this powerup won't lock you out of any achievements. You can choose to wait until getting this power-up to make things easy, but you can also do OK without it.
-
-# Overview
+# Roadmap
 
 ## Story
 
@@ -136,7 +57,49 @@ Dance Mode has instead both its markers at the bottom moved to be more closers t
 
 A section entirely dedicated to the speedrun achievement, <code>The Speedrun Before Christmas</code>. It may sound rather daunting but the time required is actually forgiving enough. No things like speedrun black magic is necessary, or ever needed, to reach this time. It is still best to having beaten the game once to be more capable to do this one.
 
-# Achievements
+# General
+
+## Dance Mode
+
+While fighting the bosses, **notes** can be dropped by hitting the bosses themselves or by other enemies or destructible hazards. These notes can be collected to fill up a meter. Completely filling up this meter will commence **Dance Mode**. Like a rhythm game, you have to press the buttons that'll appear while they are in between the two markers in the bottom part of the screen. Completing the Dance Mode in its entirety will dish out a big amount of damage to the boss. Missing a certain amount of notes will end the dance earlier and lower the damage dealt to the boss.
+
+Each difficulty will change the position of the markers. Higher difficulty level will make the markers move more closer to each other, requiring in turn more precision with the button presses.
+
+<p align="center">
+  <img src="https://github.com/RetroAchievements/guides/assets/133049176/865134df-fefe-49f1-b36b-1296ea46ffcc"/>
+</p>
+
+## Nightmare Rank
+
+This game features a **ranking system**. This system assings you ranks based on your performance in a chapter, leading to also an overall rank based on what you got. The game ranks you based on 4 factors:
+
+* **Time** - This is how much time you've spent to beat the chapter. This time ticks not only while you're playing, but also during cutscenes and while going through any menus too. 
+* **Combo** - This is highest amount of hits you dish out to the enemies. The combo counter is not broken by getting hit, but it can expire if not hits are dealt for some time.
+* **Damage** - This is the amount of hits taken, may it be from either enemies, traps or enviromental hazards. The lower this amount, the better ranking you'll get. The game assigns you 1 point each time you got hit from anything, while in Nightmare Mode you get 2 points.
+* **!-Count** - This is the amount of !-points you earned. These points can be mainly be gotten by taunting enemies or startling them with presents. They can also be earned with Soul Cycle or with Dance Mode, by hitting the inputs right in the middle of the two markers.
+
+After beating a chapter, you'll earn a rank based on which requirement has been reached: **D**, **C**, **B**, **A**, **S**. **D** being the lowest rank, **S** the highest, and most difficult to reach rank. The requirements change based on what difficulty has been selected, Nightmare Mode having naturally the hardest records to reach for the highest rank.
+
+The highest score achieved will be **saved** by the game and rewritten if a better score has been reached. The game uses these recorded records to assign the overall ranking to a chapter, without caring about what overall ranking has been earned at the end of the chapter. That doesn't mean that one has no value, as based on the highest overall rank reached at the end of the chapter will award you Souls, up to 1.000 Souls.
+
+<p align="center">
+  <img src="https://github.com/RetroAchievements/guides/assets/133049176/e84d483c-807d-4201-853c-579d5febabde"/>
+</p>
+
+## Tips and Tricks
+
+* A successful Taunt empowers your next Soul Robber attack. This will let you either make a stronger normal combo, a stronger Soul Spin or start Soul Cycle.
+* You can use Taunt to replenish the enemies' health and also make them more durable to make more combos out of them.
+* Soul Slam and Soul Cycle have a duration for how long you can keep using them. If you use Blue Souls before the Soul Robber starts to become red, you'll replenish its durability, extending the duration of the move.
+* Pumpkin King has highly damaging attacks. Especially Fire Bomb can take out King Skeletons in a few hits. However the costume is needed in different points in certain chapters, like lighting up stuff or destroying wooden planks, in order to progress. It is suggested to save at least a few a them just in case.
+* Santa Jack's presents have different utilities, other than getting !-points: Re-possession to turn enemies in Oogie Mode back to normal and make fights more manageable; Scared Stiff is really good against hidden ghosts or to crowd control many enemies; Cold Front can block a problematic enemy if needed, and it's the only present that deals damage.
+* Enemies in Oogie Mode are more dangerous than the normal enemies. Make it a priority to defeat them or to turn them to normal with a Re-possession present. Defeated these enemies does award you with more Souls.
+* Hidden enemies will rapidly hit you and knock you down when you get near them. Trying to hit them while hidden will just make them attack anyway. Worst of all, they are always in Oogie Mode. Keep your distance from them, and use the presents to reveal them and defeat them.
+* Usually in chapters that have boss fights you can do both combo and !-count requirement by doing a perfect Dance Mode. Pressing the inputs right in the middle between the two markers increases combo count by 1 and also increase the !-count by 1.
+* You can extend the invicibility in your dodge by immediately changing to one of your costumes right after executing a dodge. This is because the costume change animation has invincibility, and dodging cancels that animation but not the invincibility from it.
+* Getting all the figurines in the game will reward you with Infinite Red Souls. Not only this makes some parts in the game much easier to go through, but this powerup won't lock you out of any achievements. You can choose to wait until getting this power-up to make things easy, but you can also do OK without it.
+
+# Walktrough
 
 ## Story
 
@@ -1729,7 +1692,6 @@ This dance also has that same sequence as the earlier Oogie Boogie boss fight, b
 The Speedrun Before Christmas [50]
 Beat the game in 3 hours or less [New File, Save File Timer, Any Difficulty]
 ```
-`TIME LIMIT`
 
 This speedrun is not that scary at all. The time required is very generous if you know your way through the game, and no such things like usual speedrun black magics are ever involved to make it to that time.
 
