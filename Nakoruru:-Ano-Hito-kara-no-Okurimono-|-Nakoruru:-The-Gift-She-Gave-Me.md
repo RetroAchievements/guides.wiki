@@ -110,7 +110,7 @@ Chapter 8/Finale
 </details>
 
 ## Step 2: Unlock alternate ending (Rera)
-If you followed the previous guide, reload Save 10 and make the following choices to unlock Rera's VMU app and an alternate ending for the game. 
+If you followed the previous guide, reload Save 11 and make the following choices to unlock Rera's VMU app and an alternate ending for the game. 
 
 <details><summary>Rera Path</summary>
 SAVE 11 START
