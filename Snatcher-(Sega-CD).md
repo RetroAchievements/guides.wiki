@@ -23,13 +23,15 @@
 
 # Introduction
 
-Welcome to the RAGuide for Snatcher!\
+Welcome to the RAGuide for Snatcher, for the Sega CD!\
 The game was written and designed by Hideo Kojima, initially released for the MSX and PC-8801 in 1988. The game supposedly was supposed to be much bigger in scope, but due to the amount of time and resources needed by his company, Konami, Kojima was forced to cut half of the game to make it possible to ship it. Despite getting poor sales, the game was very well received, due to its setting, direction, and the amount of interactivity it offered to the players. It went on to get remade as an RPG for the MSX2 in 1990, and to also get a number of remakes for different consoles, including the Sega CD version in 1994, which was used as a kind of introduction to the western playerbase.
+
+<p align="center">
+  <img width=50% height=50% src="https://github.com/user-attachments/assets/36284dd1-c8b4-4ce7-8b52-6e6f7ffee63e"/>
+</p>
 
 A chemical weapon that was in the works in Russia, known as Lucifer-Alpha, was released in the atmosphere, resulting in the death of most of the population of Europe and Asia, effectively reducing the world population by half. The weapon made the area inhabitable, until years later it became suddenly non-lethal.\
 Many years later, at Neo Kobe City, Japan, unknown bioroids where discovered to kill humans and steal their indentity to replace them in society, appropriately called "Snatchers". Gillian Seed, an amnesiac with no memory of his past, except for his relationship with Jamie Seed, joins an anti-Snatcher task force, JUNKER (Japanese Undercover Neuro Kinetic Elimination Ranger), to discover more about his and Jamie's past, feeling that the Snatchers may have some connections with it.
-
-The guide will help you get the many achievements regarding specific events or missable interactions. More importantly, it will also guide you to attain the General rank, the highest rank in the game, and earn its corresponding achievement, [Sweet Smell of Success](https://retroachievements.org/achievement/96039).
 
 # Roadmap
 
@@ -113,7 +115,7 @@ While playing the game, you may want to go after the other achievements. Most of
 
 </details>
 
-## General rank
+## General Rank
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/105852.png">
 
