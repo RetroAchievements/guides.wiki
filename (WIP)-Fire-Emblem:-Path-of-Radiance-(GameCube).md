@@ -20,9 +20,10 @@
 * [Sprite Resources](https://www.spriters-resource.com/), for the different sprites of weapons, items, icons, and more.
 * [Fire Emblem Wiki](https://fireemblemwiki.org/), [Serenes Forest](https://serenesforest.net/), and [Fire Emblem Wars of Dragons](https://www.fireemblemwod.com/) for various informations about the game mechanics and the maps.
 
-# Presentation
+# Introduction
 
-Welcome to the RA Guide for Fire Emblem: Path of Radiance! Released for the Gamecube in 2005, it was the first title of the Fire Emblem series that got released for consoles, as such it features 3D modeles and enviroments, voice acting and cutscenes. It is considered among the best titles of the series, along with its sequel, Fire Emblem: Radiant Dawn. This title also features different new mechanics, such as Bonus EXP, Weapon Forging, a variation of the Skill System from Genealogy of the Holy War, and a change to how the support system works.
+Welcome to the RA Guide for Fire Emblem: Path of Radiance, for the GameCube!\
+Released for the Gamecube in 2005, it was the first title of the Fire Emblem series that got released for consoles, as such it features 3D modeles and enviroments, voice acting and cutscenes. It is considered among the best titles of the series, along with its sequel, Fire Emblem: Radiant Dawn. This title also features different new mechanics, such as Bonus EXP, Weapon Forging, a variation of the Skill System from Genealogy of the Holy War, and a change to how the support system works.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3364a9cb-a320-416a-91bd-b1ee930566a5"/>
@@ -463,7 +464,7 @@ Trial Maps will let you use characters that you've used up until the final chapt
 | **Cleric Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Base Stats** | 16 | 1 | 4 | 4 | 7 | 6 | 2 | 7 | 5 | 5 | 5 |
-| **Growth Rates **| 50% | 35% | 50% | 25% | 40% | 60% | 15% | 40% |  |  |  |
+| **Growth Rates**| 50% | 35% | 50% | 25% | 40% | 60% | 15% | 40% |  |  |  |
 | **Promotion Gains** | +3 | +2 | +4 | +1 | +3 | +0 | +3 | +2 | +1 | +0 | +3 |
 
 | **Weapon Level** | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E | |
