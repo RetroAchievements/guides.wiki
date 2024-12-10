@@ -22,7 +22,8 @@
 
 # Introduction
 
-Welcome to the RA Guide for Fire Emblem: Path of Radiance, for the GameCube!\
+Welcome to the RA Guide for Fire Emblem: Path of Radiance, for the GameCube!
+
 Released for the Gamecube in 2005, it was the first title of the Fire Emblem series that got released for consoles, as such it features 3D modeles and enviroments, voice acting and cutscenes. It is considered among the best titles of the series, along with its sequel, Fire Emblem: Radiant Dawn. This title also features different new mechanics, such as Bonus EXP, Weapon Forging, a variation of the Skill System from Genealogy of the Holy War, and a change to how the support system works.
 
 <p align="center">
@@ -34,14 +35,15 @@ Fire Emblem: Path of Radiance takes place in the continent of Tellius, divided i
 One of the continents, Daein, starts to invade Crimea, causing the princess of Crimea to escape. She later gets found by Ike and the Greil Mercenaries, and decide to help her by bringing her back to the throne of Crimea, and fending off the constant assault of the Daein army.
 
 > [!NOTE]
-> This guide will be based around Hard Mode. This is due to some achievements requiring this difficulty.\
-> It is suggested to first play on a lower difficulty, to gain some familiarity with the game.
+> This guide will be based around Hard Mode.
 
 # Roadmap
 
 ## Beat the Game
 
 Beating the game will require to clear each chapter in the game and the last one, Final Chapter: Repatriation. These achievements can be done on any difficulty, but the enemy formation or their density, and the availability of some items may differ between each difficulty.
+
+Since the guide will be based around Hard Mode, I suggest making an initial playthrough on an easier difficulty, to get a better understanding about how the game works. Though Path of Radiance, conversely, is easier compared to other titles, and even Hard Mode shouldn't bring too many issues for a first playthrough.
 
 <details><summary>Related Achievements</summary>
 
