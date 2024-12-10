@@ -5,7 +5,7 @@
 # Summary
 
 * **Estimated Difficulty**: 5/10
-* **Approximate Time for Mastery**: 50h+
+* **Approximate Time for Mastery**: 20h+
 * **Minimum Playthroughs for Mastery**: 2 (one will be a run with the lowest amount of saves)
 * **Missable Achievements**: 37
 * **Difficulty Specific Achievements**: No
