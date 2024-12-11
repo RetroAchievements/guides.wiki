@@ -43,7 +43,7 @@ If the explanation here doesn't suffice feel free to search up some guides, here
 + All achievements are single player focused, even the ones for the Multiplayer Mode, *Showdown*. A potential real Multiplayer subset could easily be made if there's enough ask for it, or if another developer wants to create one (most of the necessary RAM has been code noted).
 
 > [!IMPORTANT]
-> All achievements will be disabled when using cheats, unless stated otherwise. Make sure no cheat is active in the *Cheat Menu* prior to restarting or starting the required mission for the achievement. Usually a whole mission should be should be completed from start to finish without using cheats. The Cheat Menu is used to activate cheats. This menu can be opened via the Pause Menu and is accessible once at least 1 cheat has been unlocked via Bounty Hunter Mode.
+> All achievements will be disabled when using cheats, unless stated otherwise. Make sure no cheat is active in the *Cheat Menu* prior to restarting or starting the required mission for the achievement. Usually a whole mission should be completed from start to finish without using cheats. The Cheat Menu is used to activate cheats. This menu can be opened via the Pause Menu and is accessible once at least 1 cheat has been unlocked via Bounty Hunter Mode.
 
 <h1 id=Progression>
     🏆 Story Mode <i><sub><sup>(20 achievements)</sup></sub></i>
