@@ -107,19 +107,19 @@ This section is for Achievements you can get by simply playing levels and beatin
 
 ***
 
-### [**Step 2: Minikit Achievements**](#step-2-Minikit-Achievements--total-points-70)
+### [**Step 2: Minikit Achievements**](#step-2-Minikit-Achievements--total-points-100)
 
 This section is for the Minikit Achievements. Minikits are collectibles found in every single level of them game. There's five of them per level, and getting one unlocks a new character for you to play with in Freeplay mode. most of the minikits can only be attained in Freeplay mode, but some can be obtained in Story mode. This will follow the figure of giving you the necessary abilities to get the extra content in the level (the abilities listed are only the ones needed in addition to the level's normal abilities needed), the characters you'll obtain in the level, the red brick in the level and a notes section.
 
 ***
 
-### [**Step 3: Money Challenge Achievements**](#step-3-Money-Challenge-Achievements--Total-points-110)
+### [**Step 3: Money Challenge Achievements**](#step-3-Money-Challenge-Achievements--Total-points-105)
 
 These would be achievements you can obtain by collecting a certain number of studs in each level. Studs are the currency of this game, and they will fall out of objects when you break them, or just be generally placed around the level.
 
 ***
 
-### [**Step 4: Justice League Mode**](#step-4-Justice-League-Mode--total-points-40)
+### [**Step 4: Justice League Mode**](#step-4-Justice-League-Mode--total-points-66)
 
 These are achievements you can obtain in Justice League mode. we have discussed in more detail what justice league mode is right [here](#Justice-league-Mode). I would recommend giving it a read for better understanding of how the mode works.
 
