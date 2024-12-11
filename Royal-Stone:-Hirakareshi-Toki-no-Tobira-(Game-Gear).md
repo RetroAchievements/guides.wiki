@@ -405,7 +405,8 @@ _Learn all Wizard spells available to Papure_
 _Learn all Wizard spells available to Tor_
 </pre></big>
 
-Missed if you did not buy a "Grimoire" (20 C) in a mystery shop, if you did not use on the character, or if you start Round 15.
+Missed if you did not buy a "Grimoire" (20 C) in a mystery shop, if you did not use on the character, or if you start Round 15.   
+Also Missed if you used a "Contract" (and saved after)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/174629.png">
 
