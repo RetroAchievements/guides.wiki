@@ -672,5 +672,5 @@ Information from [Translated Game Guide](https://sites.google.com/site/hackerb9/
 
 Watching the current six speedruns of this game were very helpful in figuring out how the game worked, thank you to the players, with a special thanks to Trysdyn for writing out how to utilize the warp glitch in the speedrun forums
 
-Shoutouts to Annonith for the being the first (and currently only) one to master it.
+Shoutouts to Annonith for the being the first one to master it.
 
