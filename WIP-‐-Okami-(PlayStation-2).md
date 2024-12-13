@@ -40,16 +40,24 @@ First achievement that stumps new players who aren't used to the nuance of the c
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532133.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273527.png">
 
 <big><pre>
-[Hemingway (1)](https://retroachievements.org/achievement/469261)
-_Obtain "A Hidden Fire"_
+[Let Me Tell You About My Best Friend (2)](https://retroachievements.org/achievement/469261)
+_Show off Susano to every villager in Kamiki (Including both statues of Nagi) before he destroys the boulder_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`MISSABLE`
 
-After the car ride with Cybil, she'll leave the car to check the area. Hop into the passenger's seat and open the glovebox to find the collectible.
+To leave Kamiki village, you'll need the help of Susano. At some point, you will pick him up and put him on your back. When this happens, leave his house and speak to every member of Kamiki Village, other than the Merchant pushing the boulder. 
+The residents are
+Mr. Orange
+Mrs. Orange
+Mushi
+Mushi's Mama
+Kushi
+Komuso and Camille
+Then visit the Statue of Nagi and hear what Susano has to say.
 
 <img src="https://i.imgur.com/n02LYwm.png" width="480">
 
