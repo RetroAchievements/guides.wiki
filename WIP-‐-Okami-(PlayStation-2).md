@@ -133,7 +133,7 @@ The residents are
 
 <big><pre>
 [Waka Faces the Music (10)](https://retroachievements.org/achievement/246892)
-_Defeat Waka with a Cherry Tree-Rank_
+_Without using any items or artifacts, defeat Waka 1 and earn a Cherry Tree Rank_
 </pre></big>
 
 `MISSABLE` `BOSS FIGHT`
