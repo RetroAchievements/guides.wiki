@@ -15,15 +15,33 @@ Guide by [Gollawiz](https://retroachievements.org/user/gollawiz)
 
 ***
 
-# Roadmap
+# Small FAQ
 
-## This guide will provide a comprehensive overview, with a strong emphasis on obtaining all achievements during a single playthrough. The achievements are organized sequentially based on the order in which they can be earned. Full game collectable achievements such as the Bestiary, Bead collection, or Treasure Hoard, will be at the end of this guide.
+### What does Cherry Tree Rank mean?
 
+Cherry Tree Rank refers to the ranking you earn at the end of a boss fight, or the ranking you may earn at the end of the game. Cherry Tree is equivalent to an "S-Rank" in games like Devil May Cry. The worse you perform (Time taken, damage dealt to you) the worse your rank becomes.
+***
+
+### What is a Artifact / Holy Artifact?
+Artifacts are items you collect throughout your adventure that can be equipped in the Equipment section while playing. Some artifacts you are required to obtain throughout the story, while others are rewards for trading in Demon Fangs.
+
+***
+
+
+### What is the symbol in the bottom left of the screen? Why is it sometimes different colors?
+This is whats known as Godhood.Godhood is a protecting barrier that surrounds Amaterasu that negates damage dealt to her. There are 3 levels in total, each level negating only 1 attack. If you lose level 3 Godhood, you go to Level 2, and so on. There are two ways to increase your godhood level
+
+* Perform attack combos
+* Use Travelers or Godly Charms
+
+For any of the Boss challenges / Cherry Tree Rank Challenges, you may go into the fight with Max Godhood obtained.
+
+![](https://i.imgur.com/7uAH1vI.png)
 
 ***
 
 ***
-# End Game Missable Achievements
+# End Game Ranking Achievements
 At the conclusion of Okami, you are presented with a final results screen that assesses your overall performance. There are five achievements associated with this, some of which require you to monitor your progress throughout the entire playthrough.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273571.png">
@@ -118,9 +136,9 @@ The residents are
 _Defeat Waka with a Cherry Tree-Rank_
 </pre></big>
 
-`BOSS FIGHT` `MISSABLE`
+`MISSABLE` `BOSS FIGHT`
 
-This is the first Boss challenge achievement in the game. Every Cherry Tree Rank boss fight outlaws the usage of every usable item (Such as health restoring items) and the use of artifacts (Like infinite health or infinite Ink). **There are no limits to what weapons you can use, or if you use weapons upgraded with Gold Dust.** Waka is nice enough to telegraph all of his attacks at a reasonable speed. When Waka is standing still or when he is approaching you, go into Brush mode and drop a cherry bomb near him - once he touches it, it will detonate and deal a good amount of damage towards him. If he throws a sword, go into Brush mode and power slash it - it will return back to him and he will turn "grey". When this happens, he is open for a power slash. Do this a couple of times and he'll go down quickly.
+Waka is nice enough to telegraph all of his attacks at a reasonable speed. When Waka is standing still or when he is approaching you, go into Brush mode and drop a cherry bomb near him - once he touches it, it will detonate and deal a good amount of damage towards him. If he throws a sword, go into Brush mode and power slash it - it will return back to him and he will turn "grey". When this happens, he is open for a power slash. Do this a couple of times and he'll go down quickly.
 
 <img src="https://i.imgur.com/1HlJdiw.png" width="480">
 
@@ -128,166 +146,172 @@ This is the first Boss challenge achievement in the game. Every Cherry Tree Rank
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532135.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273493.png">
 
 <big><pre>
-[Frosty Marble (1)](https://retroachievements.org/achievement/469263)
-_Obtain "Frozen Waters"_
+[Dethroned! (10)](https://retroachievements.org/achievement/246897)
+_Without using any items or artifacts, defeat the Spider Queen and earn a Cherry Tree Rank"_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`MISSABLE` `BOSS FIGHT`
 
-After the car ride with Cybil, enter the nearby cabin and exit through the back door to spot a dirt road. If you follow the road for a few feet while keeping your eyes trained on the left, you'll spot a water tower you can head under. On the right side will be a vent you can open with the item inside.
+The Spider Queen seems a lot more intimidating than she looks. As soon as the fight starts, sprint and start running around her in a clockwise direction. Go into Brush mode and attach vines from the upside down blossoms to the circular canes on her back. Once you do, she will be stunned and the flower on her back will open up, revealing her eyeballs. Go into brush mode and line up a power slash on at least more than 1 eyeball that you can see. Rinse and repeat quickly until her eyeballs start to die and vanish. This will more than likely take more than 1 cycle, but you should have enough time to do it again without worrying about the timer rank. After about 2 cycles, she should be dead.
 
-<img src="https://i.imgur.com/04iNZyZ.png" width="480"> <img src="https://i.imgur.com/JFfTW9T.png" width="480">
+<img src="https://i.imgur.com/VmPNhYo.png" width="480">
 
 ***
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532136.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273495.png">
 
 <big><pre>
-[All Stories End in Death (1)](https://retroachievements.org/achievement/469264)
-_Obtain "A Moveable Feast"_
+[Ya Half-Baked Prophet! (10)](https://retroachievements.org/achievement/246897)
+_Without using any items or artifacts, defeat the Waka 2 and earn a Cherry Tree Rank"_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`MISSABLE` `BOSS FIGHT`
 
-After exiting the pump station in the woods, go left to find a cabin you can enter. Once inside, head through the next door and look to your right to spot a cabinet you can open. Grab the knife from inside.
+This is more or less the exact same fight as before, although Waka is a bit faster and deals more damage. The key is to keep your distance from him while reflecting his sword back to him. Keep dropping cherry bombs on his feet and he will stand no chance.
 
-<img src="https://i.imgur.com/ke2Prag.png" width="480">
-
-***
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532137.png">
-
-<big><pre>
-[Safety Flashlight (1)](https://retroachievements.org/achievement/469265)
-_Obtain "A Broken Ward"_
-</pre></big>
-
-`MISSABLE` `COLLECTIBLE`
-
-From the previous collectible (A Moveable Feast), exit through the next door and look to your left to find another building you can enter. Once inside, go to the top-right of the room and open the drawer.
-
-<img src="https://i.imgur.com/Bd15Axu.png" width="480">
+<img src="https://i.imgur.com/76dXkNI.png" width="480">
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532138.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273563.png">
 
 <big><pre>
-[Camping Party (5)](https://retroachievements.org/achievement/469266)
-_Receive all non-exclusive Echo Messages found in the Shopping Center and the Woods_
+[Sleepier Than the Average Bear (5)](https://retroachievements.org/achievement/246966)
+_Give Sleepy the Bear a Beehive to stand...or, sleep on_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`MISCELLANEOUS`
 
-For this achievement you need to collect and listen to/view all 9 Echo Messages in the Shopping Center and Woods zones. I'm not exactly sure which ones count as "non-exclusive, as there's 10 you can collect between these 2 areas, but only 9 count towards the achievement progress. To keep things clean and concise, I'll list the names of all of them here, but you can find their locations in the Collectibles Guide at the bottom of the page.
+On the connection path between Shinshu Field and Agata Forest, you'll find Sleepy the Bear. This sidequest involves bringing several round objects to him to see which he likes the most.
 
-* Playground
-* Happy Ever After
-* Stranded
-* Babes in the Woods
-* Babes in the Woods 2
-* Stranded 2
-* Cycle of Death
-* Cycle of Death 2
-* Family Vacation
-* Family Vacation 2
+1. A large cabbage at the bottom of the path leading up to Sleepy.
+2. A Walnut close to Karude, behind a rock.
+3. A beehive hanging on a branch beneath a floating Konohana Blossom. Use Power Slash to get it down.
+
+My advice would be to roll the items to the left side of the mountain wall when rolling up to Sleepy, as the mechanics are not the most friendly to rolling in a straight line. You may find that the objects you're rolling can just go off in the opposite direction, or even off the cliff entirely. Slow and steady wins this race; try not to dash as the faster you go the less control you have over the object you're pushing.
+
+<img src="https://i.imgur.com/OTro99O.png" width="480">
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532139.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273528.png">
 
 <big><pre>
-[Family Vacation (5)](https://retroachievements.org/achievement/469267)
-_Solve the "Toy Piano" puzzle_
+[Damsel in Distress (1)](https://retroachievements.org/achievement/246930)
+_Try to help Kushi with her Sake barrel in Shinshu Field_
 </pre></big>
 
-`STORY RELATED`
+`MISSABLE`
 
-After fleeing during the Forest Otherworld section, you will eventually come to a room where the doors will ice over, blocking your progress. On the couch nearby will be a toy puzzle you need to interact with to unblock the doors. If you're struggling to figure out the solution, I'll leave it down below.
+At this point in the story you should be exploring for the last remaining Canine Warriors. You will eventually be lead to Agata Forest, where you will end up freeing Ume from the legendary fish known as **WHOPPER**. After freeing Ume, you will then fight him for his canine warrior orb. After this fight concludes, go up to the top of Agata Forest near the connecting point between Shinshu Field - exit the forest and you will find Kushi struggling with her Sake Barrel; speak to her and earn the achievement. This must be done before heading into Kamiki village to find the last Canine Warrior.
 
-<details>
-  <summary>Puzzle Solution</summary>
-Duck, Owl, Parrot x2, Chicken
-</details>
+***
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273504.png">
+
+<big><pre>
+[Reduced to Ashes (10)](https://retroachievements.org/achievement/246906)
+_Without using any items or artifacts, defeat Crimson Helm and earn a Cherry Tree Rank_
+</pre></big>
+
+`MISSABLE` `BOSS FIGHT`
+
+Another boss fight. Crimson Helm is a raging bull enemy type, so expect him to come straight at you for his attacks. If he charges at you, double jump out of the way and drop a cherry bomb right in front of his face before he finishes his charge. His other attack is jumping and landing, causing a wave of fire to shoot out; simply double jump over them. Once he's taken enough damage he will become stunned, so you take revenge and rush him! He won't take any damage until his armor is knocked off and you've blown the fire surrounding his bones away. Once he's naked, lay a full assault of attack combos and power slashes and he will be vanquished.
+
+<img src="https://i.imgur.com/nLgnjlt.png" width="480">
 
 ***
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532140.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273505.png">
 
 <big><pre>
-[Xerces Blue (2)](https://retroachievements.org/achievement/469268)
-_Obtain "Pinned Beauty"_
+[Don't Stop the Music (3)](https://retroachievements.org/achievement/246907)
+_Take Kushi through Shinshu Field to the entrance of the Moon Cave without getting into any battles (Go back to Kamiki to reset)_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`MISSABLE` `MISCELLANEOUS`
 
-After fully escaping the Forest Otherworld, you'll find yourself at a bridge in the daytime. Go across and hook a left to Bryant Overlook, where you can spot a blue car parked on your immediate left. Open the trunk to find the item.
+At this point in the story, Orochi has sent a sacrificial arrow marking the top of Kushi's residence, and dooming her to a horrible fate. She asks Amaterasu to carry her through Shinshu field towards the Moon Cave so that she may offer herself to Orochi. Kushi will change her outfit and sit on Amaterasu's back, and when this happens the music will change to be a triumphant, yet somber song called "Kushi's Ride". 
 
-<img src="https://i.imgur.com/5NsW1PO.png" width="480">
+Take Kushi through Shinshu Field towards to Moon Cave without being stopped by any enemy scrolls along the way. If you get near a Demon Scroll, go into Brush Mode and slash it to stun it. If you run near the Blue Scrolls, you will not be able to stun them, so keep your distance. Feel free to leap off of ledges as well - there is no fall damage, so take as many escape routes as you can.
+
+<img src="https://i.imgur.com/Lp5kFtd.png" width="480">
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532141.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273509.png">
 
 <big><pre>
-[Amber Prison (1)](https://retroachievements.org/achievement/469269)
-_Obtain "Suffocated Forever"_
+[Celestial Cleaver (10)](https://retroachievements.org/achievement/246911)
+_Without using any items or artifacts, defeat Orochi and earn a Cherry Tree Rank_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`MISSABLE` `BOSS FIGHT`
 
-After going through the 3rd therapy session, make your way through the small school section into town, where you'll spot a burger joint. Instead of going inside, go down the alley on its left and climb over the wall. Hook a left and enter the Cat House/Oriental Lotus, then head upstairs. Turn left once more and open the heart shaped box to the right of the metal door. Grab the amber inside of it.
+Finally, you have reached the dreaded Orochi! Orochi's fight is a long puzzle, but not difficult. He has 8 heads, all with different attacks and weaknesses, but they all have the same attack "pattern". The head will attack you if you're too close with a physical attack, but if you stand near the platform further away then they will commence their elemental attack.
 
-<img src="https://i.imgur.com/bXsk6bL.png" width="480">
+* Fire - The Fire head will attack by blowing fire towards Ammy. Use Gale Force to blow it away
+* Dark - The Dark head will spit putrid plants out. Use Bloom on them before they burst open.
+* Wind - The Wind head will send a tornado that will follow Ammy's movements. Use Gale force to blow in the opposite direction to cancel it out.
+* Water - The Water head will fill the battlefield with water, where smaller Orochi snakes will swim and attack. Land on a lily pad and slash its head to make it stop flooding the arena.
+* Light - The Light head will shoot laser beams down towards Ammy. Jump to dodge them easily.
+* Earth - The Earth head will send tremors through the ground. Jump to avoid them.
+* Lightning - The Lightning head will send balls of electricity downward. Jump to avoid them.
+
+After making each head drink the 8 Purification Sake, Orochi will become drunk. Attack the bell on his back, and once its health has been reduced enough Phase 2 will start. You will repeat the same tactics, attacking each head. This time, the heads have more physical attacks (Such as a left and right swipe attack and a lunging bite attack) and the bell will be shooting fire downward in different directions intermittently. Stay to the back of the arena to bait the head into lunging towards you, while keeping your distance from the fireballs being dropped from above. Make each head drink the 8 Purification Sake again and unleash all your attacks and kill each one.
+
+<img src="https://i.imgur.com/2ZNIaXR.png" width="480">
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532142.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273510.png">
 
 <big><pre>
-[Doll (1)](https://retroachievements.org/achievement/469270)
-_Obtain "My Plastic, Perfect Girl"_
+[I Just Like to Watch You Guys (1)](https://retroachievements.org/achievement/469270)
+_Obtain "Annoy Susano and Kushi during their special moment"_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`MISSABLE` `MISCELLANEOUS`
 
-After going through the 3rd therapy session, make your way through the small school section into town, where you'll spot a burger joint. Go inside and enter the kitchen, then hook an immediate right. Straight ahead will be a freezer you can open with a Barbie-like doll inside. Grab her.
+Once you finish off Orochi, a festival will begin! You can spend the festival by visiting everyone who is celebrating to see what their thoughts are. Go through the spirit gate near Sakuya's tree, cross the River of the Heavens, and return to the large statue of Nagi. There you'll find Susano and Kushi expressing their feelings to one another. Be a freak and start talking to them over and over again until Issun tells you to leave. 
+
+Ammy, two is great, but three's a crowd. Ha ha ha.
     
-<img src="https://i.imgur.com/PIvV2Ri.png" width="480">
+<img src="https://i.imgur.com/sLMrxma.png" width="480">
 
 ***
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532143.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273511.png">
 
 <big><pre>
-[Saint Christopher (1)](https://retroachievements.org/achievement/469271)
-_Obtain "Heavenly Protection"_
+[The Wonders of Nature (1)](https://retroachievements.org/achievement/246913)
+_Use your head to discover a deep valley nestled between two lofty peaks_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`MISSABLE` `MISCELLANEOUS`
 
-From the previous collectible (My Plastic, Perfect Girl) go through the exit door to the left of the freezer and cross the street. Open the window to the left of the blue pickup truck, open the door in front of you, and check the left side of this room for a wall locker you can open. The item is inside.
+Should be fairly obvious. I will not explain why it is marked missable, but it is best to do this as soon as you meet Rao.
 
-<img src="https://i.imgur.com/ufYcc8H.png" width="480">
+<img src="https://i.imgur.com/oYjUazY.png" width="480">
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532144.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273516.png">
 
 <big><pre>
-[Ice Gem (1)](https://retroachievements.org/achievement/469272)
-_Obtain "A Frigid Jewel"_
+[Stomach Full of Samurai (1)](https://retroachievements.org/achievement/246918)
+_Without using any items or artifacts, defeat Blight and earn a Cherry Tree Rank_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`MISSABLE` `BOSS FIGHT`
 
-Facing the previous collectible (Heavenly Protection), go through the door to the right of the wall locker to find yourself in one of the school's hallways. Go right and through the double doors into the courtyard, then run straight ahead to the Biology Lab (look out for the large green sign to know you're in the right area). Once you're inside the classroom, head to the top-right table to find a frog you can interact with. Unzip his stomach and grab the ring from inside.
+Time to face Blight inside the stomach of the emperor. The key to this fight is that when blight summons a circle of swords, you power slash a good chunk of them in one slash. Try to get the blue one so it reflects back towards him, which leaves him open for attacks. When he teleports, use Veil Mist to catch him as he is traveling from one point to another - he is a sitting duck during this. I find that he is easiest to take down when using Glaives, especially if you use the charging attack on him while he is teleporting and you've stopped him with Veil Mist.
 
-<img src="https://github.com/user-attachments/assets/da56e527-e5f8-4356-a921-738cbcec1702" width="480">
+<img src="https://i.imgur.com/fMdIN3L.png" width="480">
 
 ***
     
