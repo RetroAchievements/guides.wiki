@@ -9,9 +9,10 @@ Guide by [Gollawiz](https://retroachievements.org/user/gollawiz)
 |:--|:--|
 |Set Difficulty|5.5/10|
 |Approximate time to master|40-60 hours.|
-|Minimum numbers of playthroughs needed|One. This game does have the option of NG+, and it is not blocked for the set so anything you miss can be re-earned.|
-|Number of missable achievements|30. 19 of them are for getting the "Cherry-Rank" on bosses which you cannot refight. The rest are timed events, collectables, or the bestiary.|
+|Minimum numbers of playthroughs needed|One.|
+|Number of missable achievements|29. 19 of them are for getting the "Cherry Tree Rank" on bosses which you cannot refight. The rest are timed events, collectables, or the bestiary.|
 |Does difficulty affect achievements?|No difficulty options.|
+|Can I earn achievements using NG+?|Yes, but it must be your own save file. To protect against this, the final results achievements will not trigger if  you already have the Karmic Transformers unlocked|
 
 ***
 
@@ -89,6 +90,20 @@ Accumulate 4,500 or more Praise throughout your journey. This task is more strai
 ***
 
 # Achievement Guide
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273473.png">
+
+<big><pre>
+[Hole-Digging King (3)](https://retroachievements.org/achievement/246874)
+_Break Hayabusa's Turnip digging record_
+</pre></big>
+
+`MINI-GAME`
+
+First achievement that stumps new players who aren't used to the nuance of the controls of Okami. You must get dig up 9 turnips in a row without being hit; a very simple trick for this is to dig at the furthest turnip away from Mushi's Mama. Once she starts coming towards you, lure her near and go into brush mode then go into brush mode and paint some ink over her. This will "stun" her by covering her in ink; while she is busy cleaning herself off, you have another couple of seconds to dig one or two more turnips. Repeat this and the achievement is yours.
+
+<img src="https://i.imgur.com/znykKuW.png" width="480">
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273473.png">
 
