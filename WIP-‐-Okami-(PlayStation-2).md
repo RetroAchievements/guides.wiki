@@ -412,13 +412,15 @@ Time to put your brush skills to the test. To start this sidequest, you must pur
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532149.png">
 
 <big><pre>
-[Chew Toy (1)](https://retroachievements.org/achievement/469277)
-_Obtain "Synthetic Femur"_
+[Seeing Is Believing (1)](https://retroachievements.org/achievement/469277)
+_Prove yourself to Camille and Camellia one last time_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`COLLECTIBLE`
 
-After leaving Lisa's apartment and exiting the building back into the outside world, immediately make two left turns to spot a set of double doors on the far right side of the street. Head inside and climb the escalator. Keep going straight and you'll spot a green sign pointing you towards the mall entrance. Take the double doors back outside and go across the pathway until you're facing the front doors of the mall. From here, turn right and enter the door straight ahead of you. Go down the staircase and into a receiving bay, then climb the staircase on the opposite side of the room. The door at the end of this path will lead into an office. As soon as you enter, look to your right and open the Xerox machine. The chew toy is on top.
+This achievement first requires you to speak to Camille and Camellia at the top of Kamiki Village. Camille does not believe in the gods, but Camellia can clearly see the markings on Amaterasu. Bloom flowers in front of them, then headbut Camille to make her believe that she is not in a dream. After this, both sisters will move to Sei'an City. Here you will have to prove your existence to them once more - this time however you need to make a tree sprout, then spray the tree with the secret technique Deluge after the tree has vanished.
+
+To make a tree appear, simply put a spot of ink on the ground. Once you have done this, you'll be rewarded with a stray bead
 
 <img src="https://github.com/user-attachments/assets/c6d9cc8b-e5e0-427f-b8ea-e44cd27b127c" width="480">
 
