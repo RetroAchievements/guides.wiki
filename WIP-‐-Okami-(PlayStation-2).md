@@ -91,19 +91,20 @@ Accumulate 4,500 or more Praise throughout your journey. This task is more strai
 
 # Achievement Guide
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273473.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273472.png">
 
 <big><pre>
-[Hole-Digging King (3)](https://retroachievements.org/achievement/246874)
-_Break Hayabusa's Turnip digging record_
+[I Love the Elderly (1)](https://retroachievements.org/achievement/246874)
+_Dry Mrs. Orange's Laundry_
 </pre></big>
 
-`MINI-GAME`
+`MISCELLANEOUS`
 
-First achievement that stumps new players who aren't used to the nuance of the controls of Okami. You must get dig up 9 turnips in a row without being hit; a very simple trick for this is to dig at the furthest turnip away from Mushi's Mama. Once she starts coming towards you, lure her near and go into brush mode then go into brush mode and paint some ink over her. This will "stun" her by covering her in ink; while she is busy cleaning herself off, you have another couple of seconds to dig one or two more turnips. Repeat this and the achievement is yours.
+Find Mrs. Orange by Susano's house. Use Rejuvenation and create a new clothes pole for her, then be a sweet doggie and make the sun come out to dry her laundry.
 
-<img src="https://i.imgur.com/znykKuW.png" width="480">
+<img src="https://i.imgur.com/IhIEdzo.png" width="480">
 
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273473.png">
 
@@ -114,7 +115,7 @@ _Break Hayabusa's Turnip digging record_
 
 `MINI-GAME`
 
-First achievement that stumps new players who aren't used to the nuance of the controls of Okami. You must get dig up 9 turnips in a row without being hit; a very simple trick for this is to dig at the furthest turnip away from Mushi's Mama. Once she starts coming towards you, lure her near and go into brush mode then go into brush mode and paint some ink over her. This will "stun" her by covering her in ink; while she is busy cleaning herself off, you have another couple of seconds to dig one or two more turnips. Repeat this and the achievement is yours.
+First achievement that stumps new players who aren't used to the nuance of the controls of Okami. You must get dig up 9 turnips in a row without being hit; a very simple trick for this is to dig at the furthest turnip away from Mushi's Mama. Once she starts coming towards you, lure her near and go into brush mode and paint some ink over her. This will "stun" her by covering her in ink; while she is busy cleaning herself off, you have another couple of seconds to dig one or two more turnips. Repeat this and the achievement is yours.
 
 <img src="https://i.imgur.com/znykKuW.png" width="480">
 
