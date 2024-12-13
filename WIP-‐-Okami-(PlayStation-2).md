@@ -22,9 +22,56 @@ Guide by [Gollawiz](https://retroachievements.org/user/gollawiz)
 
 ***
 
+***
+# End Game Missable Achievements
+At the conclusion of Okami, you are presented with a final results screen that assesses your overall performance. There are five achievements associated with this, some of which require you to monitor your progress throughout the entire playthrough.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273571.png">
+
+<big><pre>
+[Immortality, a God's Best Friend (25)](https://retroachievements.org/achievement/246974)
+_Earn a Cherry Tree Ranking on "Total Deaths" on the final results screen_
+
+To achieve this, you need to complete the game with no more than four Game Overs and Continues. If you die, reset the emulator and load your most recent save. Deaths will only be recorded if you choose to use a "Continue" after a game over.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273572.png">
+
+<big><pre>
+[Money Makes Nippon Go-Round (10)](https://retroachievements.org/achievement/246975)
+_Earn a Cherry Tree Ranking on "Total Yen Collected" on the final results screen_
+
+Achieve a total savings of 4 million yen or more. There are no restrictions on your spending; this reflects only the overall amount collected.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273573.png">
+
+<big><pre>
+[God of War (25)](https://retroachievements.org/achievement/246976)
+_Earn a Cherry Tree Ranking on "Total Enemies Defeated" on the final results screen_
+
+Defeat 550 or more enemies during your adventure. This achievement will be relatively easy to achieve if you are actively defeating enemies for Demon Fangs and/or working to complete the bestiary.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273574.png">
+
+<big><pre>
+[Mid-evil Dentistry (25)](https://retroachievements.org/achievement/246977)
+_Earn a Cherry Tree Ranking on "Total Demon Fangs" on the final results screen_
+
+Collect 300 or more Demon Fangs throughout your adventure. Easy to complete alongside [God of War (25)](https://retroachievements.org/achievement/246976). There are many methods to earning Demon Fangs, such as countering an enemy successfully with a Karmic Transformer, using the Golden Fury or Brown Rage Dojo moves, or the simplest; finishing a demon by cutting it in half with the Power Slash brush technique. Get into the habit of doing this as early as possible, by the time you reach the end of the game you should have many accumulated. This is also counting the total earned, so you may spend them on items.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273575.png">
+
+<big><pre>
+[Praise the Sun! (25)](https://retroachievements.org/achievement/246978)
+_Earn a Cherry Tree Ranking on "Total Praise" on the final results screen_
+
+Accumulate 4,500 or more Praise throughout your journey. This task is more straightforward than it may seem. Be sure to feed every animal you encounter, revitalize any dead trees using Bloom, and search for as many clovers as possible. Similar to Yen and Demon Fangs, you may use as much Praise as you wish, as the total amount accumulated is what counts.
+
+</pre></big>
+
+***
+
 # Achievement Guide
 
-## Chapter 1: 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273473.png">
 
 <big><pre>
@@ -34,9 +81,9 @@ _Break Hayabusa's Turnip digging record_
 
 `MINI-GAME`
 
-First achievement that stumps new players who aren't used to the nuance of the controls of Okami. You must get dig up 9 turnips in a row without being hit; a very simple trick for this is to dig at the furthest turnip away from Mushi's Mama. Once she starts coming towards you, lure her near and go into brush mode then tap one dot of ink over her. This will "stun" her by covering her in ink. While she is busy cleaning herself off, you have another couple of seconds to dig one or two more turnips. Repeat this and the achievement is yours. 
+First achievement that stumps new players who aren't used to the nuance of the controls of Okami. You must get dig up 9 turnips in a row without being hit; a very simple trick for this is to dig at the furthest turnip away from Mushi's Mama. Once she starts coming towards you, lure her near and go into brush mode then go into brush mode and paint some ink over her. This will "stun" her by covering her in ink; while she is busy cleaning herself off, you have another couple of seconds to dig one or two more turnips. Repeat this and the achievement is yours.
 
-<img src="https://i.imgur.com/yy9bcdc.png" width="480"> <img src="https://github.com/user-attachments/assets/19231381-3153-405d-90e3-cb436ddb5751" width="480">
+<img src="https://i.imgur.com/znykKuW.png" width="480">
 
 ***
     
@@ -47,32 +94,38 @@ First achievement that stumps new players who aren't used to the nuance of the c
 _Show off Susano to every villager in Kamiki (Including both statues of Nagi) before he destroys the boulder_
 </pre></big>
 
-`MISSABLE`
+`MISSABLE` `MISCELLANEOUS`
 
 To leave Kamiki village, you'll need the help of Susano. At some point, you will pick him up and put him on your back. When this happens, leave his house and speak to every member of Kamiki Village, other than the Merchant pushing the boulder. 
 The residents are
-Mr. Orange
-Mrs. Orange
-Mushi
-Mushi's Mama
-Kushi
-Komuso and Camille
-Then visit the Statue of Nagi and hear what Susano has to say.
+* Mr. Orange (On the large platform overlooking the village)
+* Mrs. Orange (Doing her laundry near the river by Susano's house)
+* Mushi (By the Turnip field)
+* Mushi's Mama (In the turnip field)
+* Kushi (At her house with the watermill)
+* Komuso (The monk playing the flute on the pathway to Sakuya's Tree)
+* Camille (Near Sakuya's Tree)
+* Then go through the spirit gate, cross the River of the Heavens, and return to the large statue of Nagi
 
-<img src="https://i.imgur.com/n02LYwm.png" width="480">
+<img src="https://i.imgur.com/Kmr52QG.png" width="480">
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532134.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273490.png">
 
 <big><pre>
-[Psychological Breakdown (5)](https://retroachievements.org/achievement/469262)
-_Survive your first encounter with the Raw Shocks_
+[Waka Faces the Music (10)](https://retroachievements.org/achievement/246892)
+_Defeat Waka with a Cherry Tree-Rank_
 </pre></big>
 
-`STORY RELATED`
+`BOSS FIGHT` `MISSABLE`
 
-After exiting Clear Vision/Theresa's, you'll receive a phone call from Cheryl. Answering this call will trigger Harry to enter the Otherworld. Once you do, you simply need to sprint through the following scenes, while avoiding/knocking off enemies until you escape.
+This is the first Boss challenge achievement in the game. Every Cherry Tree Rank boss fight outlaws the usage of every usable item (Such as health restoring items) and the use of artifacts (Like infinite health or infinite Ink). **There are no limits to what weapons you can use, or if you use weapons upgraded with Gold Dust.** Waka is nice enough to telegraph all of his attacks at a reasonable speed. When Waka is standing still or when he is approaching you, go into Brush mode and drop a cherry bomb near him - once he touches it, it will detonate and deal a good amount of damage towards him. If he throws a sword, go into Brush mode and power slash it - it will return back to him and he will turn "grey". When this happens, he is open for a power slash. Do this a couple of times and he'll go down quickly.
+
+<img src="https://i.imgur.com/1HlJdiw.png" width="480">
+
+[![Video by BossBattleChannel](https://img.youtube.com/vi/apDVib2uMfc/0.jpg)](https://youtu.be/apDVib2uMfc)
+
 ***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532135.png">
