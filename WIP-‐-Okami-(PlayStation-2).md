@@ -120,6 +120,21 @@ First achievement that stumps new players who aren't used to the nuance of the c
 <img src="https://i.imgur.com/znykKuW.png" width="480">
 
 ***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273498.png">
+
+<big><pre>
+[Shungoku-satsu ! ! ! (1)](https://retroachievements.org/achievement/246900)
+_Witness the Raging Demon cook up some delicious cakes_
+</pre></big>
+
+`MISCELLANEOUS`
+
+Go to Mr. and Mrs. Orange's house at night, then speak to Mrs. Orange
+
+<img src="https://i.imgur.com/2wCAdZN.png" width="480">
+
+***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273527.png">
 
@@ -316,6 +331,22 @@ Should be fairly obvious. I will not explain why it is marked missable, but it i
 
 ***
     
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273512.png">
+
+<big><pre>
+[Can't Torture Me Any Longer (3)](https://retroachievements.org/achievement/246914)
+_Kill the Seaweed demon in the Sunken Ship_
+</pre></big>
+
+`MISCELLANEOUS`
+
+Revenge is best served with Seaweed. When the water level drops inside of the Sunken Ship, the Seaweed Demon is stranded. You'll notice two spiked barrels near by. Jump on top of the barrel and just it to roll over the Seaweed Demon repeatedly until it dies.
+
+<img src="https://i.imgur.com/SBnrBQw.png" width="480">
+
+
+***
+    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273516.png">
 
 <big><pre>
@@ -331,88 +362,50 @@ Time to face Blight inside the stomach of the emperor. The key to this fight is 
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532145.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273524.png">
 
 <big><pre>
-[Eternal Love (1)](https://retroachievements.org/achievement/469273)
-_Obtain "An Eternal Rose"_
+[In Bloom (3)](https://retroachievements.org/achievement/246926)
+_Help Mr. Flower restore the Cherry Blossoms of Sei'an City_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`MISCELLANEOUS`
 
-This is found after solving the optional Planetarium puzzle. I highly recommend referring to the **Ursa Minor** section for a quick view guide on how to get there. After solving the puzzle, face the Planetarium podium and exit through the door to your left. Head downstairs and you'll receive a message telling you you're in the right area. From the base of the stairs where you received Dahlia's photo, look slightly to your left and open locker #1037. The item is inside.
+Now that Blight's curse has been lifted, Mr. Flower wishes to make Sei'an look beautiful once more. All that you need to do for this is stay focused on where he jumps from tree to tree. Using an Inkfinity stone helps greatly. If you have it, equip the Water Tablet so you don't have to constantly make lily pads for when he jumps over the river.
 
-<img src="https://github.com/user-attachments/assets/033b0fdf-4f0e-4d2d-b888-4fff19be411f" width="480">
+<img src="https://i.imgur.com/JN3kneH.png" width="480">
+
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532146.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273525.png">
 
 <big><pre>
-[High School Drama (4)](https://retroachievements.org/achievement/469274)
-_Receive all non-exclusive Echo Messages found in and around Midwich High_
+[Ay, I'm Floatin' Here! (2)](https://retroachievements.org/achievement/246927)
+_Help the Aspiring Carpenter across Sei'an city with your makeshift-ferry_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`MISCELLANEOUS`
 
-Just like the previous Echo messages achievement, we need to collect all of the ones in the High School. This one requires 16 messages. I tried to keep track of this one, but as far as I'm aware, only the 15 listed below progressed/unlocked the achievement. 
+Once the river has been fully restored in Sei'an City, you'll have the ability to take several NPC's over the water on lily pads. 3 of these NPC's can be repeatedly taken across the water, while one cannot be repeated. This is the Aspiring Carpenter. The lilypad minigame might not make a lot of sense at first, but all you need to think about is the direction of the wind you create with Gale Force. Gale Force usually goes to either the left or the right, but you can manipulate this by changing the camera while in Brush Mode
 
-* Bryant Overlook
-* Choking Game
-* Pigtails
-* Choking Game 2
-* Frigid
-* Pigtails 2
-* Choking Game 3
-* Frigid 2
-* Prom
-* Prom 2
-* Gossip
-* Gossip 2
-* Gossip 3
-* Gossip 4
-* Gossip 5
+<img src="https://i.imgur.com/f7a8vCs.png" width="480">
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532147.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273531.png">
 
 <big><pre>
-[Bridge Keeper (5)](https://retroachievements.org/achievement/469275)
-_Solve the "Bridge Control" puzzle_
+[Fashionista (3)](https://retroachievements.org/achievement/246933)
+_Complete the Fashion girl's requests and earn your reward_
 </pre></big>
 
-`STORY RELATED`
+`COLLECTIBLE`
 
-You'll reach the Bridge Control puzzle after taking a short drive with Dahlia. Complete the puzzle and the achievement will unlock. As always, the solution is below in case you get stuck.
+Time to put your brush skills to the test. To start this sidequest, you must purchase Charcoal from the Tool Dealer first. After that, you will see a little girl who is drawing on the ground in the Commonors Quarters of Sei'an. Speak to her, then make note of the design in her thought bubble. Go to Mr. Chic and recreate the same design on a Kimono. Mr Chic should say "That pattern almost seems as if it could make something happen". Go back to the little girl and see another design from her. Most of these are easy, except for the last one. Unless you know Kanji, it's going to take a couple of tries.
 
-<details>
-  <summary>Bridge Controls</summary>
-* Push the red Bridge Control button and wait to see what light turns on.
-
-* If the light is blue, use the middle lever.
-
-* If the light is yellow, use the right lever.
-
-* If the light is red, use the left lever.
-
-* If the light is green, don't do anything. Just wait for the next light.
-</details>
-
-***
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532148.png">
-
-<big><pre>
-[Music Box (1)](https://retroachievements.org/achievement/469276)
-_Obtain "Infinite Jest"_
-</pre></big>
-
-`MISSABLE` `COLLECTIBLE`
-
-After walking Lisa to her apartment, she'll ask you to grab some pills out of her bathroom. Head inside and locate the music box. Wind it up, then grab the ring from inside.
-
-<img src="https://github.com/user-attachments/assets/89ff8e57-a93f-41e3-b894-5e68f74cb1fb" width="480">
+<img src="https://i.imgur.com/DnuX2SF.png" width="480">
+<img src="https://i.imgur.com/fPnQuKa.png" width="480">
 
 ***
     
