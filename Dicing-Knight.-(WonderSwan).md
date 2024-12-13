@@ -10,8 +10,7 @@
 |Minimum numbers of playthroughs needed|11 (Expect more than this)|
 |Missable achievement| [Fafnir's Revenge (10)](https://retroachievements.org/achievement/124874) (See section 9.1)|
 |Does difficulty affect achievements?|Not applicable|
-|Hardest RNG based achievement|[Endgame Hustler (25)](https://retroachievements.org/achievement/124880) (Read notes on this one before starting)|
-|Hardest skill based achievement|[A Race to the Finish (10)](https://retroachievements.org/achievement/124879)|
+|Hardest achievement|[A Race to the Finish (10)](https://retroachievements.org/achievement/124879)|
 
 # 2) Introduction
 
@@ -579,7 +578,7 @@ Mines start appearing in the second dungeon. While you can kill them, they tend 
 Useful orbs: Blue for higher item drop rates for clocks
 
 ## 5. Challenge Runs
-Here is where the six more challenging achievements live. Each have to do with either running a dungeon or beating a boss with an extra disadvantage. They are in dungeon unlock order.
+Here is where the five more challenging achievements live. Each have to do with either running a dungeon or beating a boss with an extra disadvantage. They are in dungeon unlock order.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137119.png">
 
@@ -638,17 +637,7 @@ The worst part of this achievement is needing to go through all 12 floors of the
  4. Practice the fight a few times using the warp glitch before doing full dungeon runs.
 
 Phase one will take you the longest due to the damage cap, aim for 20 seconds on that phase and 25 for the last two.
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137116.png">
 
-<big><pre>
-[Endgame Hustler (25)](https://retroachievements.org/achievement/124880)
-_Defeat Ellis of Jormungandr passing through no more than 75 rooms but no less than 25 in one run (No warp glitch, New Map on load)_
-</pre></big>
-
-This dungeon has 12 floors, that means you'll have to clear each floor with an average of 6.25 rooms entered. Floors usually take quite a lot longer than that. Get lucky with exit placements, drill drops, and exit wings. 
-
-I believe this achievement to be impossible on hardcore, I have reported it to the QA team.
 
 # 10: Known Glitches
 
