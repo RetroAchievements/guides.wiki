@@ -426,7 +426,7 @@ _Prove yourself to Camille and Camellia one last time_
 
 `COLLECTIBLE`
 
-This achievement first requires you to speak to Camille and Camellia at the top of Kamiki Village. Camille does not believe in the gods, but Camellia can clearly see the markings on Amaterasu. Bloom flowers in front of them, then headbut Camille to make her believe that she is not in a dream. After this, both sisters will move to Sei'an City. Here you will have to prove your existence to them once more - this time however you need to make a tree sprout, then spray the tree with the secret technique Deluge after the tree has vanished.
+This achievement first requires you to speak to Camille and Camellia at the top of Kamiki Village. Camille does not believe in the gods, but Camellia can clearly see the markings on Amaterasu. Bloom flowers in front of them, then headbutt Camille to make her believe that she is not in a dream. After this, both sisters will move to Sei'an City. Here you will have to prove your existence to them once more - this time however you need to make a tree sprout, then spray the tree with the secret technique Deluge after the tree has vanished.
 
 To make a tree appear, simply put a spot of ink on the ground. Once you have done this, you'll be rewarded with a stray bead
 
@@ -462,74 +462,73 @@ These are timed arena challenges where must fight a particular amount of demons 
 _Clear the 3 Devil Gate Trials and claim their Stray Beads_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`COLLECTIBLE`
 
-After solving the Gumball  puzzle and entering the mall, turn left and run as far as you can in the main atrium. You should spot a shop with a yellow sign labelled "The Family Pet". Head inside and check the far left shelf for a cage you can unlock. Once you do, grab the film reel to the right of the dead hamster.
+Throughout the game, you will encounter Demon Gates, arenas where you will have to clear all enemies without being able to leave. There are three in particular which are unlike the other gates; these 3 are gauntlets. You will defeat wave after wave of enemy with an increase in difficulty for each wave. Before you can unlock each Trial, you must defeat a [Bandit Spider](https://static.wikia.nocookie.net/okami/images/7/7a/Bandit_spider_concept_art.png/revision/latest?cb=20200205232039)
+
+1. Ryoshima Coast - Small alcove near some cows near the first Guardian Sapling.
+2. North Ryoshima Coast - Located on an island near 3 other islands on the western side. Isn't available until after you clear Oni Island.
+3. Kamui - The hardest of all three. On top of a Frozen waterfall near the entrance to Wep'keer, hidden behind a bombable crater. Only available until after you've defeated Lechku and Nechku. 
+
+Taking a quote from Neoseeker's Okami guide...
+* Keep your godhood up by using Charms and doing combos
+* Use Veil of Mist to your advantage
+* Use Vengeance Slips to wipe out enemies who are lower on health
+* Use Steel Fist Sake to increase your attack
+This might be the hardest achievement in the set, but you are allowed to use any artifacts that you can find.
 
 <img src="https://i.imgur.com/0awoMII.png" width="480">
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532152.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273536.png">
 
 <big><pre>
-[Dino Plush (1)](https://retroachievements.org/achievement/469280)
-_Obtain "My Flying Lizard"_
+[Punishing the Pickpocket (5)](https://retroachievements.org/achievement/246938)
+_Return all of the stolen items in Sei'an City (Commoner's Quarter)_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`COLLECTIBLE`
 
-From the previous collectibles location (Memories Undeveloped), hop over the pet shop counter and go through the door. Head to the far end of this hallway and enter the door at the very end. Turn immediately to your right and you'll spot a safe. The collectible is inside. The solution is below, if you can't figure it out.
+Several items in Sei'an City's Commoner Quarter have gone missing! The culprit is of course, closer than you think. Light every torch around the City, and use Power Slash on the giant boulder standing beside a soldier keeping watch. Hayazo the thief will pop out and challenge you to a race. There are four races in all, each rewarding you a different item upon completion. Hayazo has 4 forms, all weak to various brush strokes
 
-<img src="https://github.com/user-attachments/assets/280e50b1-734d-41dd-beda-f46d6b29d310" width="480">
+[Inferno](https://okami.neoseeker.com/wiki/Inferno): Red
+[Thunderstorm](https://okami.neoseeker.com/wiki/Thunderstorm): Yellow
+[Power Slash](https://okami.neoseeker.com/wiki/Power_Slash): Black
+[Waterspout](https://okami.neoseeker.com/wiki/Waterspout): Blue
 
-<details>
-  <summary>Toy Store Safe</summary>
-<img src="https://github.com/user-attachments/assets/f7fdb69c-cbd8-41d0-93c8-1abee0c9b088" width="480">
-</details>
+The fourth race is only available once you have cleared Oni Island. I end up waiting to do this particular race until I have unlocked Thunder Edge, as it is a source of infinite electricity, which can only be found on top of the ghost known as Raiden. Your chances of success will increase dramatically once you have Thunder Edge, or the secret brush technique Thunderbolt.
+
+<img src="https://i.imgur.com/R5yVw35.png" width="480">
+
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532153.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273538.png">
 
 <big><pre>
-[The Toy Zone (1)](https://retroachievements.org/achievement/469281)
-_Obtain "The Modern Prometheus"_
+[No Coin? No Problem (3)](https://retroachievements.org/achievement/246940)
+_Learn the Fountain brush technique_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`COLLECTIBLE`
 
-While travelling through the mall, you'll eventually enter CineReal on the 3rd floor. As soon as you do, look left to spot a claw machine you can play for the item.
+Inside of the Dragon Palace, there is a small garden where dancers are dancing around in the middle. Speak to the large dancer and complete the digging minigame she asks of you. Once you have brought the spring back to life, draw a spiral Galestorm in the spring.
 
 <img src="https://i.imgur.com/sINQnna.png" width="480">
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532154.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273539.png">
 
 <big><pre>
-[A Series of Unfortunate Events (3)](https://retroachievements.org/achievement/469282)
-_Receive all Echo Messages in Alchemilla Hospital and Toluca Mall_
+[Pandora's Box (3)](https://retroachievements.org/achievement/246941)
+_Give the Treasure Box to Urashima_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`COLLECTIBLE`
 
-For this achievement you'll need to collect 14 messages throughout the mall area. The final one will be collected just after you exit the mall back into the streets.
-
-* Hospital Visit
-* Hospital Visit 2
-* Gumballs
-* Gumballs 2
-* The Experience
-* Problem Child
-* Family Pet
-* The Experience 2
-* Family Pet 2
-* Celebration Time
-* The Experience 3
-* Problem Child 2
-* Problem Child 3
-* Family Pet 3
+After Amaterasu obtains the Dragon Orb, the spot where the Water Dragon once was is now a small cursed zone. Use Bloom on the cursed zone and a box will appear. Bring this box to Urashima.
 
 ***
     
