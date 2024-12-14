@@ -41,6 +41,14 @@ For any of the Boss challenges / Cherry Tree Rank Challenges, you may go into th
 
 ***
 
+### What Divine Instrument should I use? Beads? Glaives? Reflectors?
+
+Okami is a wonderfully balanced game created by a team of people who really understand how to create a battle system: every weapon is viable and this is totally up to choice. My preference has always been Glaives, you can charge them up for devastating attacks which can make many fights trivial. Reflectors have the ability to, well, reflect - so you can combine sub weapons with your reflector to create a good offense and defense. Beads are an attempt at range attacks, some can be chained together like a whip while others can be shot out like a gun. Weapons can also be upgraded to be more powerful with gold dust, which can be purchased or found throughout the game.
+
+* Reflectors - A balance between offense and defense
+* Glaives - Heavy hits with an emphasis on offense
+* Beads - Ranged attacks that deal more combos per hit than other weapons.
+
 ***
 # End Game Ranking Achievements
 At the conclusion of Okami, you are presented with a final results screen that assesses your overall performance. There are five achievements associated with this, some of which require you to monitor your progress throughout the entire playthrough.
@@ -340,7 +348,7 @@ _Kill the Seaweed demon in the Sunken Ship_
 
 `MISCELLANEOUS`
 
-Revenge is best served with Seaweed. When the water level drops inside of the Sunken Ship, the Seaweed Demon is stranded. You'll notice two spiked barrels near by. Jump on top of the barrel and just it to roll over the Seaweed Demon repeatedly until it dies.
+Revenge is best served with Seaweed. In the Sunken Ship, you are repeatedly attacked by a giant Seaweed Demon. Eventually, you will have to lower the water level within the ship using the Sun and the Moon to your advantage. When the water lowers, the Seaweed Demon becomes vulnerable. Two spiked barrels will be near by once the water is lowered; make your way there, jump on a barrel, and roll it towards the demon. Keep rolling it over until the Demon dies.
 
 <img src="https://i.imgur.com/SBnrBQw.png" width="480">
 
@@ -409,10 +417,10 @@ Time to put your brush skills to the test. To start this sidequest, you must pur
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532149.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273532.png">
 
 <big><pre>
-[Seeing Is Believing (1)](https://retroachievements.org/achievement/469277)
+[Seeing Is Believing (1)](https://retroachievements.org/achievement/246934)
 _Prove yourself to Camille and Camellia one last time_
 </pre></big>
 
@@ -422,42 +430,43 @@ This achievement first requires you to speak to Camille and Camellia at the top 
 
 To make a tree appear, simply put a spot of ink on the ground. Once you have done this, you'll be rewarded with a stray bead
 
-<img src="https://github.com/user-attachments/assets/c6d9cc8b-e5e0-427f-b8ea-e44cd27b127c" width="480">
+<img src="https://i.imgur.com/Dsu8jvz.jpg" width="480">
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532150.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273533.png">
 
 <big><pre>
-[Favorite Colors (5)](https://retroachievements.org/achievement/469278)
-_Solve the "Gumball Shakeup" puzzle_
+[Good Karma (5)](https://retroachievements.org/achievement/246935)
+_Defeat the all of the monsters that plague Komuso on his travels and earn a stray bead_
 </pre></big>
 
-`STORY RELATED`
+`COLLECTABLES`
 
-After running through the Town Otherworld, you'll find yourself at the frozen entrance to the mall. Here, you need to interact with the gum machine and figure out the little girls favorite colors. As soon as you do, the achievement will unlock. The solution is below, if you get stuck.
+Komuso is a traveling monk who is plagued by demons throughout his travels. He will ask you to help him during several points of your story. None of these are missable, you just need to encounter them in order.
+1. Kamiki Village - Near the middle point between the peak of the village. You should hear his flute once you run up the stairs by Mr. Oranges house.
+2. Kusa Village - Komuso can be found in a small bamboo grove, underneath the wooden walkway to the Gale Shrine within Kusa Village.
+3. Sei'An City: Aristocratic Quarter - When going to the Emperor's Palace, look to the left side to see Komuso playing his flute underneath a tree. Talk to him one more time to initiate the last of his requests. 
 
-<details>
-  <summary>Gumball Shakeup</summary>
+These are timed arena challenges where must fight a particular amount of demons before time runs out. Most of these fights are trivial, and you may use whatever means at your disposal to win.
 
-* Red, pink, yellow & purple in any order.
-* You need to rattle the top of the gumball machine to change the colors to the ones you want.
-</details>
+<img src="https://i.imgur.com/vYV2YeJ.png" width="480">
+
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532151.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273535.png">
 
 <big><pre>
-[Film Reel (1)](https://retroachievements.org/achievement/469279)
-_Obtain "Memories Undeveloped"_
+[No More Gated Communities  (25)](https://retroachievements.org/achievement/246937)
+_Clear the 3 Devil Gate Trials and claim their Stray Beads_
 </pre></big>
 
 `MISSABLE` `COLLECTIBLE`
 
 After solving the Gumball  puzzle and entering the mall, turn left and run as far as you can in the main atrium. You should spot a shop with a yellow sign labelled "The Family Pet". Head inside and check the far left shelf for a cage you can unlock. Once you do, grab the film reel to the right of the dead hamster.
 
-<img src="https://github.com/user-attachments/assets/524410da-6f5a-4f06-a3b2-ca56b8568081" width="480">
+<img src="https://i.imgur.com/0awoMII.png" width="480">
 
 ***
     
