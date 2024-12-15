@@ -492,10 +492,10 @@ _Return all of the stolen items in Sei'an City (Commoner's Quarter)_
 
 Several items in Sei'an City's Commoner Quarter have gone missing! The culprit is of course, closer than you think. Light every torch around the City, and use Power Slash on the giant boulder standing beside a soldier keeping watch. Hayazo the thief will pop out and challenge you to a race. There are four races in all, each rewarding you a different item upon completion. Hayazo has 4 forms, all weak to various brush strokes
 
-[Inferno](https://okami.neoseeker.com/wiki/Inferno): Red
-[Thunderstorm](https://okami.neoseeker.com/wiki/Thunderstorm): Yellow
-[Power Slash](https://okami.neoseeker.com/wiki/Power_Slash): Black
-[Waterspout](https://okami.neoseeker.com/wiki/Waterspout): Blue
+* [Inferno](https://okami.neoseeker.com/wiki/Inferno): Red
+* [Thunderstorm](https://okami.neoseeker.com/wiki/Thunderstorm): Yellow
+* [Power Slash](https://okami.neoseeker.com/wiki/Power_Slash): Black
+* [Waterspout](https://okami.neoseeker.com/wiki/Waterspout): Blue
 
 The fourth race is only available once you have cleared Oni Island. I end up waiting to do this particular race until I have unlocked Thunder Edge, as it is a source of infinite electricity, which can only be found on top of the ghost known as Raiden. Your chances of success will increase dramatically once you have Thunder Edge, or the secret brush technique Thunderbolt.
 
