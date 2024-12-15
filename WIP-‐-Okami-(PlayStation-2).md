@@ -515,7 +515,7 @@ _Learn the Fountain brush technique_
 
 Inside of the Dragon Palace, there is a small garden where dancers are dancing around in the middle. Speak to the large dancer and complete the digging minigame she asks of you. Once you have brought the spring back to life, draw a spiral Galestorm in the spring.
 
-<img src="https://i.imgur.com/sINQnna.png" width="480">
+<img src="https://i.imgur.com/MSDa2GG.png" width="480">
 
 ***
     
