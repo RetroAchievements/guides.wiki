@@ -5,6 +5,18 @@
 
 
 
+# Synopsis
+|Set developed by Excessiveiser |Guide created by Cushionydragon3|
+|--|--|
+|Set Difficulty|4|
+|Approximate time to master|8 - 12 hours|
+|Minimum numbers of playthroughs needed|2|
+|Number of missable achievements|4 (The Thrill of the Heist, I Ain't Ever Gonna Bee-Have, Scoutmaster Grinch, and Wrapped Traps and Sappy Sentiments)|
+|Does difficulty affect achievements?|Only applicable to the Sup-a-Dow minigames|
+|Hardest achievement of the set|Wrapped Traps and Sappy Sentiments|
+|  |  |
+
+
 
 
 
