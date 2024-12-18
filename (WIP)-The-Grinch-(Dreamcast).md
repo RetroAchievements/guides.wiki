@@ -27,6 +27,80 @@
 
 # Introduction
 
+Welcome to the guide for Dreamcast version of The Grinch video game! I'll start this out by saying this game isn't particularly very good, but it's definitely not one of the worst games ever in my opinion (Trust me, I've played through the entirety of Bubsy 3D). One main issue that stems from it is that the game doesn't do a great job at telling or showing you what needs to be done in order to progress, and that's exactly what this guide was made for!
+
+Due to the way this game is designed, this guide will be formatted a little bit differently than some of the others. I will not only provide a standard walkthrough for how to obtain 100% and get all achievements, but I'll also explain the mechanics as well in their own sections. 
+
+ With that being said, let's jump right in and start learning the basics of being the Grinch!
+ 
+
+# Grinching for Dummies
+
+
+So, you absolutely despise Christmas; the entire season, no less? Well, fear not! This section will cover everything you need to know to master the art of Grinching!
+
+## Basic Controls
+*As the Grinch:*
+ - **Control Stick** - Move the Grinch around, obviously
+ - **A** - Jump
+ - **A in midair** - Ground Pound, referred to in-game as "Pancake"
+ - **Y** - Interact with objects when prompted or grab pushable objects
+ -  **Hold Y while moving** - Sneak
+ - **X** - Unleash your bad breath
+ - **D-pad Right** - Summon Max
+ - **D-pad Left** - Pull up gadget menu; use control stick to cycle through gadgets
+
+*As Max the Dog:*
+
+ - **Control Stick** - Move around
+ - **A** - Bark
+ - **D-pad Right** - Return to controlling the Grinch
+
+*Other*
+- **Tap L or R** - Reset camera behind your character
+- **Hold L or R** - Turn camera around
+- **L + R simultaneously** - Enter/Exit First person mode; Use control stick to move camera around
+- **Start** - Open pause menu
+
+## Important Items and Whatnot
+Here, you'll find a multitude of collectibles and other gimmicks that will be important to your quest to ruin Christmas.
+
+***Exhaust-O-Meter***
+
+ <img src="https://github.com/user-attachments/assets/e08e0483-010d-4512-b846-a3a186065cff" width="200">
+
+ This lovely little bar in the bottom right corner of your screen acts as your health. Taking damage or getting assaulted by jolly who-citizens will cause this bar to fill up, with the circles becoming green to indicate it. You can lower this bar by either smashing presents or completing tasks. If it fills up all the way, however, the Grinch will have a meltdown, and you'll be sent back to the beginning of the area from where you spawned in.
+
+> Tip: Don't fret! In the event that your bar fills up, any progress you've made in the level will remain perfectly intact! Plus, you can't get a game-over, which makes this system pretty forgiving
+
+***
+
+***Gifts***
+Ugh... Presents. A symbol of giving that's enough to make a Grinch vomit! Do yourself a favor and DESTROY THEM ALL! You'll find these scattered throughout all the levels, with some being in plain sight, and others being much more obscured. They also come in 4 different varieties.
+
+ - *RED - The most common of the colors, and can be smashed in a multitude of ways, including pancaking them, shooting at them, running into them as max, or just straight up jumping on them is enough to break them.*
+<img src="https://github.com/user-attachments/assets/a2ca148f-f457-4644-9c3c-f5b219304c8b" width="200">
+
+- *GREEN - Not a creative color, as it's functionally the same as the red ones... but now it's worth 3 gifts!*
+ <img src="https://github.com/user-attachments/assets/1a26bad8-70eb-44b3-bccf-4d0c58faed4a" width="200">
+
+- *PINK - A less common variant worth 5 gifts, but is tougher to crack open. Usually has to be pancaked, and in some cases, shot with the egg launcher.*
+ <img src="https://github.com/user-attachments/assets/b7a01952-ce50-464e-8f44-0f70308e827b" width="200">
+
+ - *YELLOW - The most valuable type of present, worth a whopping 10 gifts. However, they can only be destroyed by pancaking them or by using the Grinch Copter*
+ <img src="https://github.com/user-attachments/assets/3363078d-d954-49f9-bcdd-7f0a0342c717" width="200">
+ 
+***
+
+
+
+
+# Walkthrough
+
+
+
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428413.png">
 
 <big><pre>
@@ -429,4 +503,4 @@ _Complete the Bike Race in under 1 minute and 25 seconds. (See Comments)._
 <big><pre>
 [Wrapped Traps and Sappy Sentiments (25)](https://retroachievements.org/achievement/380715)
 _Complete the game without squashing any more than ten gifts._
-</pre></big>
+</pre></big>> 
