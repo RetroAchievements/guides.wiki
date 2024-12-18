@@ -65,7 +65,7 @@ So, you absolutely despise Christmas; the entire season, no less? Well, fear not
 ## Important Items and Whatnot
 Here, you'll find a multitude of collectibles and other gimmicks that will be important to your quest to ruin Christmas.
 
-***Exhaust-O-Meter***
+### Exhaust-O-Meter
 
  <img src="https://github.com/user-attachments/assets/e08e0483-010d-4512-b846-a3a186065cff" width="200">
 
@@ -75,7 +75,8 @@ Here, you'll find a multitude of collectibles and other gimmicks that will be im
 
 ***
 
-***Gifts***
+### Gifts
+
 Ugh... Presents. A symbol of giving that's enough to make a Grinch vomit! Do yourself a favor and DESTROY THEM ALL! You'll find these scattered throughout all the levels, with some being in plain sight, and others being much more obscured. They also come in 4 different varieties.
 
  - *RED - The most common of the colors, and can be smashed in a multitude of ways, including pancaking them, shooting at them, running into them as max, or just straight up jumping on them is enough to break them.*
@@ -90,8 +91,24 @@ Ugh... Presents. A symbol of giving that's enough to make a Grinch vomit! Do you
  - *YELLOW - The most valuable type of present, worth a whopping 10 gifts. However, they can only be destroyed by pancaking them or by using the Grinch Copter*
  <img src="https://github.com/user-attachments/assets/3363078d-d954-49f9-bcdd-7f0a0342c717" width="200">
  
-***
+### Rotten Eggs
+<img src="https://github.com/user-attachments/assets/b1163857-402a-4c52-aafc-cbb06881ccfc" width="200">
 
+Your main source of ammo in this game that can be acquired via these plants. You'll get varying amounts of eggs dependent on how many eggs are on the plant, with 1 egg giving you... well, 1, 2 eggs giving you 3, and 3 eggs giving you 5. Eggs are essential fuel to your gadgets, and a total of 200 eggs can be held at most.
+
+> Tip: The egg plants take quite a bit of time to fully grow, so you may want to have fast-forward on standby.
+
+***
+## Know Your Foes
+It's no big surprise that the Grinch just about hates everyone that evokes the slightest hint of happiness, or just straight up hates anything that breathes. The point is, the Grinch has MANY enemies. From innocent, curious children to even bigger, burlier beasts, here's how to deal with every enemy in the game!
+
+ 
+
+### Mosquitos
+
+![image](https://github.com/user-attachments/assets/e0958552-66e7-4c45-8f11-8f1046011d60)
+
+Annoying little buggers that fly around Downtown Whoville, looking to possibly sap some blood as a wintertime treat. They'll fly towards you if you get close, and they'll deal half a point of damage. Take 'em out with your bad breath!
 
 
 
