@@ -114,11 +114,46 @@ The poles are a bit confusing to work with, so here's a simple set of controls t
 - **Press A, when not spinning** - Drop down
 - **Press A, while spinning** - Jump from pole
 
-***
-
-
 
 >Tip: Although it may seem like the Poles work against you, whether it seemingly isn't registering your inputs or not sending you high or far enough, there IS in fact a way to time it so you can get more consistent jumps and fail less. First of all, you need to press A as the Grinch is swinging under the pole, using the "Whoosh" sound effect that plays when you swing as a guide. Jumping off earlier will give more horizontal momentum, while jumping off later while give you more vertical momentum. Use this to your advantage to maneuver between poles at various heights.
+
+***
+
+### Disguises
+<img src="https://github.com/user-attachments/assets/c2f5c67e-7b08-4d7c-9cf6-7415d56754ea" width="200">
+
+It's not easy bein' green, or a Grinch for that matter; because in public, you stick out like a sore, neon-colored thumb! Having a disguise on you will help you to blend into the crowd, whether it be in Downtown or by the lake! Bear in mind though, that wearing a disguise will prevent you from using gadgets and your bad breath, leaving your only method of defense as pancaking.
+
+>Tip: It's highly recommended that you don't press left on the D-pad while wearing a disguise, otherwise you won't be able to rotate the camera around with the shoulder buttons until you find a place to un-disguise yourself.
+
+***
+
+### Hearts of Stone
+<img src="https://github.com/user-attachments/assets/b8508201-54fa-4244-83ed-5de1c46ce5e1" width="200">
+
+Your heart may be 2 times too small, but that doesn't mean you can't get stronger! One of these rare items can be found in each level, and upon collecting them, they will increase the capacity of your Exhaust-O-Meter! Suffice to say that these will be very useful in your playthrough, and you should spend your time looking for them.
+
+***
+
+### Blueprints
+<img src="https://github.com/user-attachments/assets/16f5b74b-952f-4f79-af55-40b390475599" width="200">
+
+Scattered remains of the plans for all of you gadgets, strewn across various locations. Some are more out in the open, while others need some thinking to obtain.
+And speaking of gadgets...
+
+## Gadgets
+
+The Grinch has a wide arsenal that can be obtained by finding blueprints for Gadgets and taking them back to Mount Crumpit. Here, you can boot up your supercomputer and use its interface to repair the blueprints in the form of square-shaped jigsaw puzzles.
+
+***
+
+### Binoculars
+
+
+
+These spectacular doodads allow you a better view of things from far away! Using Y to zoom in and A to Zoom out, you can focus your sights on so much more! Gifts, scenery, characters, hazards, naked women\*, all with the click of L and R!
+
+>\*Game does not actually include any instances of naked women
 
 ## Know Your Foes
 It's no big surprise that the Grinch just about hates everyone that evokes the slightest hint of happiness, or just straight up hates anything that breathes. The point is, the Grinch has MANY enemies. From innocent, curious children to even bigger, burlier beasts, here's how to deal with every enemy in the game!
@@ -131,7 +166,37 @@ It's no big surprise that the Grinch just about hates everyone that evokes the s
 
 Annoying little buggers that fly around Downtown Whoville, looking to possibly sap some blood as a wintertime treat. They'll fly towards you if you get close, and they'll deal half a point of damage. Take 'em out with your bad breath!
 
+***
 
+### Who-Children
+![image](https://github.com/user-attachments/assets/27123fa3-1be0-4e5e-809b-9e4114f3ab93)
+
+These wretched crotch-goblins that dance to the music in Downtown are too curious for their own good! If you get too close to them, they'll get clingy and force you to mash left and right in order to get them off before they fill your Exhaust-O-Meter. Shooting eggs or slime at them ought to teach 'em a lesson!
+
+***
+
+### Snowballer Who-Children
+![image](https://github.com/user-attachments/assets/c825c522-ecf4-4098-9066-6d6de97f6fc7)
+
+Lousy brats that run around Downtown Whoville and the Ski Resort in Whoforest, peddling you with snowballs. Fire back at them with eggs or slime them like the vermin they are!
+
+***
+
+### Who-Citizen
+![image](https://github.com/user-attachments/assets/14be5924-dd73-41d2-bb50-8a024eab02b6)
+
+
+Harmless denizens of Whoville, who run away from you if they see you. To get some more entertainment value, shoot them with one of your gadgets or use your bad breath! Make sure to ruin their day even more by smashing the presents they drop!
+
+***
+
+### Whoville Guard
+![image](https://github.com/user-attachments/assets/25ca6224-e3cf-42ee-a4d1-d4745c99e56d)
+
+Hardheaded killjoys that have a vendetta against your kind! Get too close and they'll open fire on you! You can't scare them off, but you temporarily stun them with your Slime Shooter!
+>Tip: Sliming a Guard will also cause them to drop a yellow present. This is absolutely crucial information if you're going for all gifts.
+
+***
 
 # Walkthrough
 
@@ -151,6 +216,7 @@ Not really anything I can say here, this is a tutorial.
 
 Once you pull the lever down and make it to the central hub, enter the first and only available Vacuum tube to Downtown Whoville, which is where we'll begin our Grinchy antics!   
 
+## Whoville
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428415.png">
 
@@ -159,6 +225,18 @@ Once you pull the lever down and make it to the central hub, enter the first and
 _Shuffle all five racks of mail in 'The Whoville Post-Office'._
 </pre></big>
 
+With Christmas around the corner, there's bound to be all kinds of mail sent in and out, whether it be Christmas cards, gift cards, letters to relatives, letters to Santa, eviction notices- Whatever, you get the point! The post office is perfectly primed for you to screw up all the mail addresses!
+
+Unfortunately, there's a blasted guard standing outside the post office, and he's not going to let you in on short notice. If you want to get in, you'll need a disguise.
+
+1. Go into the Countdown-To-Christmas Tower (The big tall building with the giant number 030 on it). Make sure you sneak past the Guard who's sleeping on the job.
+2. Grab the Who-Cloak that's immediately to your left and exit the tower.
+3. Find and enter a Telephone Box and don your Whovillian disguise.
+4. Enter the post office, with the guard being none the wiser!
+
+Now that you're inside the post office, make your way past the security camera on either the left or right side. In order to unlock the doors, you'll need to send Max through the ventilation system and find the correct path that matches with color of the light emitting from the door you're standing in front of. Once you make it through, there will be a button that Max can press to temporarily open the door for the Grinch. Hurry up though! It only lasts 10 seconds. Walk up to the shelves and press Y to shuffle the mail!
+
+After shuffling 4 of the mail shelves, Cindy-Lou Who will call for her father, who foolishly leaves door number 5 open!
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428414.png">
@@ -393,6 +471,9 @@ _Disassemble ten tents throughout 'Wholake South Shore'._
 _Collect all four Heart-of-Stones in the game._
 </pre></big>
 
+Hopefully, if you've been exploring enough, you should have this achievement by now. But if not, here's a checklist of every Heart and their respective locations just in case:
+
+- Whoville - In the post office, right in front of the fifth door, literally impossible to miss
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428455.png">
 
