@@ -91,14 +91,35 @@ Ugh... Presents. A symbol of giving that's enough to make a Grinch vomit! Do you
  - *YELLOW - The most valuable type of present, worth a whopping 10 gifts. However, they can only be destroyed by pancaking them or by using the Grinch Copter*
  <img src="https://github.com/user-attachments/assets/3363078d-d954-49f9-bcdd-7f0a0342c717" width="200">
  
+***
+
 ### Rotten Eggs
 <img src="https://github.com/user-attachments/assets/b1163857-402a-4c52-aafc-cbb06881ccfc" width="200">
 
-Your main source of ammo in this game that can be acquired via these plants. You'll get varying amounts of eggs dependent on how many eggs are on the plant, with 1 egg giving you... well, 1, 2 eggs giving you 3, and 3 eggs giving you 5. Eggs are essential fuel to your gadgets, and a total of 200 eggs can be held at most.
+Your main source of ammo in this game that can be acquired via these plants. You'll get varying amounts of eggs dependent on how many eggs are on the plant, with 1 egg giving you... well, 1, 2 eggs giving you 3, and 3 eggs giving you 5. These glorious fruits of the noble hen are essential fuel to your gadgets, and a total of 200 eggs can be held at maximum.
 
 > Tip: The egg plants take quite a bit of time to fully grow, so you may want to have fast-forward on standby.
 
 ***
+
+### Poles
+<img src="https://github.com/user-attachments/assets/93598fbc-a59a-412d-a4ed-287bad5f0afb" width="300">
+
+Objects jutting out of walls that can be used to swing across gaps or to higher places. Grinches are much more acrobatic than you'd think! 
+The poles are a bit confusing to work with, so here's a simple set of controls to help you out:
+- **Press A below pole** - Grab onto pole
+- **Control stick left or right on pole** - Adjust position on pole
+- **Hold X** - Spin
+- **Press Y, while spinning and above pole** - Change the direction you're facing
+- **Press A, when not spinning** - Drop down
+- **Press A, while spinning** - Jump from pole
+
+***
+
+
+
+>Tip: Although it may seem like the Poles work against you, whether it seemingly isn't registering your inputs or not sending you high or far enough, there IS in fact a way to time it so you can get more consistent jumps and fail less. First of all, you need to press A as the Grinch is swinging under the pole, using the "Whoosh" sound effect that plays when you swing as a guide. Jumping off earlier will give more horizontal momentum, while jumping off later while give you more vertical momentum. Use this to your advantage to maneuver between poles at various heights.
+
 ## Know Your Foes
 It's no big surprise that the Grinch just about hates everyone that evokes the slightest hint of happiness, or just straight up hates anything that breathes. The point is, the Grinch has MANY enemies. From innocent, curious children to even bigger, burlier beasts, here's how to deal with every enemy in the game!
 
@@ -114,7 +135,7 @@ Annoying little buggers that fly around Downtown Whoville, looking to possibly s
 
 # Walkthrough
 
-
+And so, the game begins...
 
 
 
@@ -125,13 +146,19 @@ Annoying little buggers that fly around Downtown Whoville, looking to possibly s
 _Complete the Tutorial in 'Mount Crumpit'._
 </pre></big>
 
-  
+Not really anything I can say here, this is a tutorial.
+> Fact: 90% of game journalists quit right before they beat the tutorial level
+
+Once you pull the lever down and make it to the central hub, enter the first and only available Vacuum tube to Downtown Whoville, which is where we'll begin our Grinchy antics!   
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428415.png">
 
 <big><pre>
 [Christmas Card Conundrum (3)](https://retroachievements.org/achievement/380711)
 _Shuffle all five racks of mail in 'The Whoville Post-Office'._
 </pre></big>
+
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428414.png">
