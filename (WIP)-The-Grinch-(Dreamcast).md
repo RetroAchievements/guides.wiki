@@ -155,6 +155,13 @@ These spectacular doodads allow you a better view of things from far away! Using
 
 >\*Game does not actually include any instances of naked women
 
+***
+
+### Rotten Egg Launcher
+
+
+This device will give your attack range a sizeable upgrade, allowing you to shoot foes and other objects without the need to get up close and personal. You can use it by entering First Person mode and using the A button to shoot. It will consume one egg every time you fire, but don't worry, because the trajectory of the eggs is completely straight, which makes aiming really easy!
+
 ## Know Your Foes
 It's no big surprise that the Grinch just about hates everyone that evokes the slightest hint of happiness, or just straight up hates anything that breathes. The point is, the Grinch has MANY enemies. From innocent, curious children to even bigger, burlier beasts, here's how to deal with every enemy in the game!
 
