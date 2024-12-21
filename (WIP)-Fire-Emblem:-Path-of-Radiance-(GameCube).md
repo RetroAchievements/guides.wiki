@@ -3311,7 +3311,16 @@ x2 Myrmidon, x1 Fighter, near the Halberdier.
 
 #
 
-**Guide**
+**Guide**\
+This chapter will be devide into 4 stages, taking place in the same map but on different parts of it. Each stage is essentially a normal map, but you'll get to save in-between stages. You won't be able to access the shop after finishing Stage 1, but you'll be able to call in two allied units as a reinforcement, who can not only make it easier to clear the stages, but also carry items and weapons, in case your units need it.
+
+An important suggestion, however, is to take this opportunity to level up or promote your main units, as these maps can give a good amount of EXP. Just deploy the units you want to train, and ignore the reinforcements.
+
+For this stage, try to move to the center of the map while making sure to keep your frontline units healthy and your backrow units protected, especially by the reinforcements that will soon arrive in their direction. As you move, watchout for the swamp tile, as that can cause to reduce your movement.
+
+Enemies won't have much in particular, except for an Halemberdier who has a Killer Lance, making him a very dangerous unit to confront face to face. Attack it with ranged attacks, escpecially with Handaxes, or Tomes.
+
+Once you've defeated all of the enemies, you'll proceed to Stage 2.
 
 ### Stage 2
 
@@ -3360,7 +3369,14 @@ x1 Lance Knight, x1 Sword Knight, near the Wyvern Rider at the top of the map;
 
 #
 
-**Guide**
+**Guide**\
+Stage 2 has a great number of Knights, so have prepared any weapon that can be effective against them, especially for the Paladins (Poleaxe, Longsword, Regal Sword). Wether you have them or not, make sure to slowly approach them, to not get overwhelmed by all of them and to not risk any of them going for one of your weaker units.
+
+Some reinforcements will happen if you traverse a certain portion of the map, with any unit. Only try to activate these reinforcements when you're very sure that you can deal with them, otherwise wait until defeating all the other units.
+
+This stage is an arrive stage, so you could basically send either Marcia or Jill all the way to the arrive point to finish this chapter, but you'll be missing on some EXP, so it is not suggested doing so.
+
+Once any of your units has reached the point, you'll move on to Stage 3.
 
 ### Stage 3
 
