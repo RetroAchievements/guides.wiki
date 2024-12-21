@@ -368,7 +368,7 @@ Give two Warrior Crests to Jean to enhance her strength, while Lemina has the tw
 ***
 
 ![](https://media.retroachievements.org/Badge/232371.png) [Facing the Consequences (10)](https://retroachievements.org/achievement/209606) 
-Win the battle at the end of Mauri's Subconscious against Mauri's Id (Big Head) without using Magics l Skills or KOs.
+Win the battle at the end of Mauri's Subconscious against Mauri's Id (Big Head) without using Magics/Skills or KOs.
 
 Once the five heads are down, you now face the single big head. Since Magic/Skills are off the table and Ronfar is not available for healing, you have to rely on a good stash of Healing Nuts plus Lucia’s Healing Litany. Lemina’s Ice Staff comes into play here, since it’ll replace her spells. It actually doesn’t take long to take this thing down considering the huge damage you did to the other heads, but play it smart regardless - you don’t want to screw up after coming this far!
 
