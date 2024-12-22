@@ -3505,7 +3505,7 @@ x1 Lance Knight, x2 Sword Knights, x1 Paladin, close to the boss.
 
 **Boss**
 
-![Small_portrait_oliver_fe09](https://github.com/user-attachments/assets/ac5bd6d1-8b72-498f-8de4-d52d62330392)
+![Small_portrait_oliver_fe09](https://github.com/user-attachments/assets/ac5bd6d1-8b72-498f-8de4-d52d62330392) Oliver
 
 | **Bishop Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
