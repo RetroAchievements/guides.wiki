@@ -3312,9 +3312,9 @@ x2 Myrmidon, x1 Fighter, near the Halberdier.
 #
 
 **Guide**\
-This chapter will be devide into 4 stages, taking place in the same map but on different parts of it. Each stage is essentially a normal map, but you'll get to save in-between stages. You won't be able to access the shop after finishing Stage 1, but you'll be able to call in two allied units as a reinforcement, who can not only make it easier to clear the stages, but also carry items and weapons, in case your units need it.
+This chapter will be devided into 4 stages, taking place in the same map but on different parts of it. Each stage is essentially a normal map, but you'll get to save in-between stages. You won't be able to access the shop after finishing Stage 1, but you'll be able to call in two allied units as a reinforcement, who can not only make it easier to clear the stages, but also carry items and weapons, in case your units need it.
 
-An important suggestion, however, is to take this opportunity to level up or promote your main units, as these maps can give a good amount of EXP. Just deploy the units you want to train, and ignore the reinforcements.
+An important suggestion, however, is to take this opportunity to level up or promote your main units, as these maps can give a good amount of EXP. Also, buy one Pure Water to each of your units. This will become important in Stage 3.
 
 For this stage, try to move to the center of the map while making sure to keep your frontline units healthy and your backrow units protected, especially by the reinforcements that will soon arrive in their direction. As you move, watchout for the swamp tile, as that can cause to reduce your movement.
 
@@ -3443,11 +3443,18 @@ x2 Soldiers;
 x2 Fighters;
 
 ![Reinforcement - Fuchsia](https://github.com/user-attachments/assets/05ae38ee-f191-4a5b-8afe-f83779a0c442) When crossing the fuchsia line:\
-x2 Mages;
+x2 Mages.
 
 #
 
-**Guide**
+**Guide**\
+For this stage, Ike will be carrying Leanne, the Heron, and it won't be possible to put her down or give her to someone else. THat means that Ike will have a penalty in his SKL and SPD for the whole stage (and the next one), meaning the enemies will be able to hit him easily and also attack him twice. If your Ike is already level 20, then you won't be needing him anyway, but if not, you should give him the EXP in earlier Stages, due to the last two become more difficult for him to kill anyone.
+
+This map will have a great number of reinforcements, and some of these you may activate accidentally due to where your units are beginning. There is especially a good number of Mages that can be dangerous, especially for Ike. Which is where your Pure Water will come in handy. Just make sure to use them when Mages are in range of your units.
+
+You don't necessarily need to kill all of the enemies here, so the best strategy to take here is to move to the top-left of the map, kill all the units there, and watchout for any of the reinforcements that'll appear in that part of the map. If able, you may also slowly move towards the bottom of the map, where the Sage is located, though you'll need a good unit who has good RES or is under Pure Water effect (Marcia or Oscar can be really good here if equipped with Javelins).
+
+If you are able to survive for 10 turns, you'll move to the final Stage.
 
 ### Stage 4
 
@@ -3523,7 +3530,21 @@ _Fully clear 'Day Breaks'_
 
 #
 
-**Guide**
+**Guide**\
+The very first thing to watchout here is your very first enemy Mage who weilds a long-range tome, Meteor. The range of this weapon is very big, and can be deadly to your low RES units. When moving towards the bottom, make sure to highlight the attack range of this Mage, and avoid to position any units in there. Alternatively, you may put someone with high RES here (Soren), let them tank all Meteor's hits, and let the enemy waste it. If you're interested instead in stealing it with Volke, you'd need to make the Mage use its other Tome to attack, to unequip Meteor. Because of where it is positioned on the map, putting someone in front of it should make it use Fire (as long as there is nobody else who they could hit with Meteor), giving you the chance to steal Meteor with Volke. A flying unit might be the best choice to block them (Marcia). If you, instead, want the Mage dead, use your flying units to kill is as fast as possible.
+
+This Stage will have another wave of Caveliers, so weapons effective against them are welcome, once again. The terrain around them might be annoying to your units, but also for the enemies, so don't cross it just yet, and let them try to reach you.
+
+If you cross the green line, Tibarn with Reyson and his retainers, Janaff and Ulki, will appear at the end of your turn. Tibarn is a very strong unit, and can easily kill any unit in one shot. This is very good news to end the chapter quickly, but it is also bad news, as he can also steal the EXP for your allies, and even make you lose the Adept held by one of the enemies near Oliver. Before crossing this line, make sure that all of your units are near the line, and then move past it when ready. If you're interested in Adepts, have someone like Titania or Oscar get there as quickly as possible, to not lose it because of Tibarn.
+
+When Oliver is defeated, you'll finally clear this chapter and earn the achievement [Champion of Beauty](https://retroachievements.org/achievement/394911). Clearing this chapter will also finally change Ike's class into a Lord.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460511.png">
+
+<big><pre>
+[Champion of Beauty (10)](https://retroachievements.org/achievement/394911)
+_Fully clear 'Day Breaks'_
+</pre></big>
 
 ## Chapter 18: Crimea Marches
 
@@ -3629,4 +3650,162 @@ _Recruit Tauroneo_
 <big><pre>
 [Arrival (25)](https://retroachievements.org/achievement/395181)
 _Clear 'Without a King' on Hard difficulty and arrive in Nevassa_
+</pre></big>
+
+## Chapter 22: Solo
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460534.png">
+
+<big><pre>
+[Holy Spirit Activate (10)](https://retroachievements.org/achievement/395182)
+_Clear 'Solo'_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460398.png">
+
+<big><pre>
+[Pacifist (10)](https://retroachievements.org/achievement/395183)
+_Clear 'Solo' without killing any priests_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460521.png">
+
+<big><pre>
+[Peter's Pence (10)](https://retroachievements.org/achievement/395184)
+_Obtain all treasures during 'Solo' in one session and clear the chapter without having an enemy open any_
+</pre></big>
+
+## Chapter 23: The Great Bridge
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460456.png">
+
+<big><pre>
+[Riven Bridge (10)](https://retroachievements.org/achievement/395185)
+_Clear 'The Great Bridge'_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460496.png">
+
+<big><pre>
+[Taking a Nap (5)](https://retroachievements.org/achievement/395186)
+_Recruit Haar_
+</pre></big>
+
+## Chapter 24: Battle Reunion
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460535.png">
+
+<big><pre>
+[The Elite Guard (10)](https://retroachievements.org/achievement/395187)
+_Clear 'Battle Reunion'_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460403.png">
+
+<big><pre>
+[Early Exit (5)](https://retroachievements.org/achievement/395188)
+_Have the Black Knight leave early during 'Battle Reunion', then clear the chapter_
+</pre></big>
+
+## Chapter 25: Strange Lands
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460536.png">
+
+<big><pre>
+[Uphill Battle (10)](https://retroachievements.org/achievement/395257)
+_Clear 'Strange Lands'_
+</pre></big>
+
+## Chapter 26: Clash!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460537.png">
+
+<big><pre>
+[A New Recruit (10)](https://retroachievements.org/achievement/395258)
+_Clear 'Clash!'_
+</pre></big>
+
+## Chapter 27: Moment of Fate
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460538.png">
+
+<big><pre>
+[Bad Omen (10)](https://retroachievements.org/achievement/399731)
+_Clear 'Moment of Fate' and recruit Ena_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460539.png">
+
+<big><pre>
+[Growth (25)](https://retroachievements.org/achievement/399732)
+_Clear 'Moment of Fate' and recruit Nasir_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460463.png">
+
+<big><pre>
+[Last Call (10)](https://retroachievements.org/achievement/399733)
+_Obtain all treasures during 'Moment Of Fate' in one session and reach the Black Knight without having an enemy open any_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460409.png">
+
+<big><pre>
+[Child of Gawain (50)](https://retroachievements.org/achievement/399734)
+_Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
+</pre></big>
+
+## Chapter 28: Twisted Tower
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460502.png">
+
+<big><pre>
+[Laguz Slayer (10)](https://retroachievements.org/achievement/399735)
+_Clear 'Twisted Tower'_
+</pre></big>
+
+## Final Chapter: Repatriation
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460543.png">
+
+<big><pre>
+[It Is Truly Over (50)](https://retroachievements.org/achievement/399736)
+_Clear 'Repatriation'_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460528.png">
+
+<big><pre>
+[An End to the Terror (50)](https://retroachievements.org/achievement/399737)
+_Clear 'Repatriation' on Hard difficulty and end the Mad King's terror_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460544.png">
+
+<big><pre>
+[Shining Light (10)](https://retroachievements.org/achievement/400729)
+_Steal the Rexaura during 'Repatriation'_
+</pre></big>
+
+## Trial Maps
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460415.png">
+
+<big><pre>
+[Upwards! (10)](https://retroachievements.org/achievement/400731)
+_Clear the Trial Map 'Hillside Battle'_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460469.png">
+
+<big><pre>
+[Stranded (10)](https://retroachievements.org/achievement/400732)
+_Clear the Trial Map 'Lonely Isle'_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460507.png">
+
+<big><pre>
+[Hostage (10)](https://retroachievements.org/achievement/400733)
+_Clear the Trial Map 'Strange Turn'_
 </pre></big>
