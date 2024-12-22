@@ -42,8 +42,8 @@ So, you absolutely despise Christmas; the entire season, no less? Well, fear not
 ## Basic Controls
 *As the Grinch:*
  - **Control Stick** - Move the Grinch around, obviously
- - **A** - Jump
- - **A in midair** - Ground Pound, referred to in-game as "Pancake"
+ - **B** - Jump
+ - **B in midair** - Ground Pound, referred to in-game as "Pancake"
  - **Y** - Interact with objects when prompted or grab pushable objects
  -  **Hold Y while moving** - Sneak
  - **X** - Unleash your bad breath
@@ -53,7 +53,7 @@ So, you absolutely despise Christmas; the entire season, no less? Well, fear not
 *As Max the Dog:*
 
  - **Control Stick** - Move around
- - **A** - Bark
+ - **B** - Bark
  - **D-pad Right** - Return to controlling the Grinch
 
 *Other*
@@ -107,15 +107,15 @@ Your main source of ammo in this game that can be acquired via these plants. You
 
 Objects jutting out of walls that can be used to swing across gaps or to higher places. Grinches are much more acrobatic than you'd think! 
 The poles are a bit confusing to work with, so here's a simple set of controls to help you out:
-- **Press A below pole** - Grab onto pole
+- **Press B below pole** - Grab onto pole
 - **Control stick left or right on pole** - Adjust position on pole
 - **Hold X** - Spin
 - **Press Y, while spinning and above pole** - Change the direction you're facing
-- **Press A, when not spinning** - Drop down
-- **Press A, while spinning** - Jump from pole
+- **Press B, when not spinning** - Drop down
+- **Press B, while spinning** - Jump from pole
 
 
->Tip: Although it may seem like the Poles work against you, whether it seemingly isn't registering your inputs or not sending you high or far enough, there IS in fact a way to time it so you can get more consistent jumps and fail less. First of all, you need to press A as the Grinch is swinging under the pole, using the "Whoosh" sound effect that plays when you swing as a guide. Jumping off earlier will give more horizontal momentum, while jumping off later while give you more vertical momentum. Use this to your advantage to maneuver between poles at various heights.
+>Tip: Although it may seem like the Poles work against you, whether it seemingly isn't registering your inputs or not sending you high or far enough, there IS in fact a way to time it so you can get more consistent jumps and fail less. First of all, you need to press B as the Grinch is swinging under the pole, using the "Whoosh" sound effect that plays when you swing as a guide. Jumping off earlier will give more horizontal momentum, while jumping off later while give you more vertical momentum. Use this to your advantage to maneuver between poles at various heights.
 
 ***
 
@@ -143,7 +143,7 @@ And speaking of gadgets...
 
 ## Gadgets
 
-The Grinch has a wide arsenal that can be obtained by finding blueprints for Gadgets and taking them back to Mount Crumpit. Here, you can boot up your supercomputer and use its interface to repair the blueprints in the form of square-shaped jigsaw puzzles.
+The Grinch has a wide arsenal that can be obtained by finding blueprints and taking them back to Mount Crumpit. Here, you can boot up your supercomputer and use its interface to repair the blueprints in the form of square-shaped jigsaw puzzles.
 
 ***
 
@@ -158,9 +158,14 @@ These spectacular doodads allow you a better view of things from far away! Using
 ***
 
 ### Rotten Egg Launcher
+<img src="https://github.com/user-attachments/assets/9d3b0389-48d9-4ff0-a4b4-504c244a1093" width="200">
 
 
-This device will give your attack range a sizeable upgrade, allowing you to shoot foes and other objects without the need to get up close and personal. You can use it by entering First Person mode and using the A button to shoot. It will consume one egg every time you fire, but don't worry, because the trajectory of the eggs is completely straight, which makes aiming really easy!
+This device will give your attack range a sizeable upgrade, allowing you to shoot foes and other objects without the need to get up close and personal. You can use it by entering First Person mode and using the B button to shoot. It will consume one egg every time you fire, but don't worry, because the trajectory of the eggs is completely straight, which makes aiming really easy!
+
+***
+
+
 
 ## Know Your Foes
 It's no big surprise that the Grinch just about hates everyone that evokes the slightest hint of happiness, or just straight up hates anything that breathes. The point is, the Grinch has MANY enemies. From innocent, curious children to even bigger, burlier beasts, here's how to deal with every enemy in the game!
@@ -200,7 +205,7 @@ Harmless denizens of Whoville, who run away from you if they see you. To get som
 ### Whoville Guard
 ![image](https://github.com/user-attachments/assets/25ca6224-e3cf-42ee-a4d1-d4745c99e56d)
 
-Hardheaded killjoys that have a vendetta against your kind! Get too close and they'll open fire on you! You can't scare them off, but you temporarily stun them with your Slime Shooter!
+Hardheaded killjoys that have a vendetta against your kind! Get too close and they'll open fire on you! You can't scare them off, but you can temporarily stun them with your Slime Shooter!
 >Tip: Sliming a Guard will also cause them to drop a yellow present. This is absolutely crucial information if you're going for all gifts.
 
 ***
@@ -241,9 +246,11 @@ Unfortunately, there's a blasted guard standing outside the post office, and he'
 3. Find and enter a Telephone Box and don your Whovillian disguise.
 4. Enter the post office, with the guard being none the wiser!
 
-Now that you're inside the post office, make your way past the security camera on either the left or right side. In order to unlock the doors, you'll need to send Max through the ventilation system and find the correct path that matches with color of the light emitting from the door you're standing in front of. Once you make it through, there will be a button that Max can press to temporarily open the door for the Grinch. Hurry up though! It only lasts 10 seconds. Walk up to the shelves and press Y to shuffle the mail!
+Now that you're inside the post office, make your way past the security camera on either the left or right side. In order to unlock the doors, you'll need to send Max through the ventilation system and find the correct path that matches with color of the light emitting from the door you're standing in front of. Once you make it through, there will be a button that Max can press to temporarily open the door for the Grinch. Hurry up though! It only lasts 10 seconds. Walk up to the shelves and simply press Y to shuffle the mail.
 
-After shuffling 4 of the mail shelves, Cindy-Lou Who will call for her father, who foolishly leaves door number 5 open!
+After shuffling 4 of the mail shelves, Cindy-Lou Who will call for her father, who foolishly leaves door number 5 open. Go inside, collect everything, and then shuffle the last of the mail, and you'll have completed one of your first missions!
+
+Now, exit the post office and remove your disguise for your next missions.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428414.png">
@@ -253,12 +260,46 @@ After shuffling 4 of the mail shelves, Cindy-Lou Who will call for her father, w
 _Smash all ten Snowmen throughout 'Downtown Whoville'._
 </pre></big>
 
+Once you're out of that stuffy costume, you can finally return to some good ol' fashioned mayhem! If you really wanted to, you could've also done this mission before shuffling the mail. Regardless, you need to butt-bash all 10 of those stupid snowmen! 
+
+If you want locations for all of the snowmen, then look below:
+
+1. By the starting area, right in front of you when you enter the level
+2. In the area to the right of the post office
+3. Past the starting area, on the elevated blue platform next to the houses
+4. In the center of the area, right in front of the Christmas tree
+5. To the right of the Christmas Tree, near the snowball kid
+6. Another one, directly to the snowball kid's right
+7. Right by Christmas Countdown Tower, on the left
+8. In front of the building with the giant crown on it
+9. In the area to the right of the Town Hall, near a snowball kid
+10. In the area to the left of the Town Hall, in front of the snow wall
+
+And that's it! Snowmen are now an extinct species!
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428452.png">
 
 <big><pre>
 [Grinchsy (3)](https://retroachievements.org/achievement/380748)
 _Paint over ten posters throughout 'Downtown Whoville'._
 </pre></big>
+
+All these posters of Mayor August May-Who plastered throughout are really tipping you off! It's like their smug aura is mocking you! Perhaps you could give all these posters a bit of an artistic makeover? 
+
+But before you can begin bringing out your inner Van-Gogh, you'll need some paint, and that guy on the scaffolding by the post office seems to have what you're looking for! Swing on by with the poles, and pancake the platform he's on to send him flying! Now to begin your smear campaign!
+
+1. On a platform directly to the right of where you enter the level
+2. On house in the same area as snowman \#3
+3. On the other side of the iron fence from where you confronted the painter
+4. In the area to the right of the post office
+5. Near Poster \#3, near the underside of the bridge
+6. Near Christmas Countdown Tower, on a platform to the right
+7. Near Christmas Countdown Tower, on the platform to the left with the pole
+8. In the area to the right of Town Hall, next to the building with the giant crown
+9. To the left of Town Hall, on a wall parallel to the telephone box
+10. Directly by the previous poster, on an elevated platform
+
+And Voila! The Mayor's political image has been given a total facelift!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428417.png">
 
@@ -267,14 +308,31 @@ _Paint over ten posters throughout 'Downtown Whoville'._
 _Assemble the Rotten Egg Launcher._
 </pre></big>
     
-   <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428453.png">
+Hopefully, you should be able to find all 4 blueprints for the Egg launcher as you explore throughout Whoville, but just in case, here's a small guide with all the locations:
+
+1. In room 5 of the Post Office
+2. Inside the post office, right next to where you entered. (Only appears after shuffling all the mail)
+3. On a platform to the left of Town Hall
+4. Near Christmas Countdown Tower, on a platform on the left side that you need to pole jump to
+
+Once you've got all the blueprints, head back to Mount Crumpit and assemble the Rotten Egg Launcher!
+
+>Note: The only way to return to Mount Crumpit is via the Vacuum Tubes.
+
+Now, before you scurry off to Whoforest, return to Whoville, as there's one more thing we need to do.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428453.png">
 
 <big><pre>
 [All Eyes on the Grinch! (3)](https://retroachievements.org/achievement/380749)
 _Assemble the Binoculars._
 </pre></big>
     
-   <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428434.png">
+>Tip: While the Binoculars are not explicitly required to beat the game, they'll be incredibly useful as they WILL make aiming with the rotten egg launcher and the slime shooter several times easier.
+
+We're returning simply to collect the binocular blueprints and nothing else. First, make sure you've grabbed the blueprint on top of the post office, then head to the town hall to shoot the clock hands and open the doors, confusing everyone in the process
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428434.png">
 
 <big><pre>
 [Pungent, Putrid Perfection (3)](https://retroachievements.org/achievement/380730)
