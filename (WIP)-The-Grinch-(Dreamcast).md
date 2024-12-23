@@ -430,6 +430,7 @@ _Dump ten beehives into cabin chimneys throughout 'Whoforest'._
 
 ![](https://media1.tenor.com/m/nxeGX4XwFzQAAAAd/bees-bee.gif)
 
+Okay, in all seriousness though, all you gotta do is grab the Beehives by shooting at them, switching back to the rocket spring, pick 'em up off the ground and toss them into the chimneys. The locations of the houses should be obvious so i won't list them, but be careful, as you only have 15 seconds from the moment you pick up a beehive to drop it into a chimney. If you fail to do so... you might want to run.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428430.png">
 
@@ -438,6 +439,8 @@ _Dump ten beehives into cabin chimneys throughout 'Whoforest'._
 _Collect all nine Slime Shooter blueprints in 'Whoforest' in a single visit without getting stung by bees inside any cabin._
 </pre></big>
 
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428431.png">
 
 <big><pre>
@@ -445,12 +448,15 @@ _Collect all nine Slime Shooter blueprints in 'Whoforest' in a single visit with
 _Assemble the Slime Shooter._
 </pre></big>
 
-  <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428418.png">
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428418.png">
 
 <big><pre>
 [Rotten to the Core (3)](https://retroachievements.org/achievement/380714)
 _Shoot ten rotten eggs into windows throughout 'Downtown Whoville'._
 </pre></big>
+
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428420.png">
