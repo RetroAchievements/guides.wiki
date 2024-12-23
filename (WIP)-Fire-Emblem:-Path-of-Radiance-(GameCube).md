@@ -2455,7 +2455,7 @@ If you are able to survive for 10 turns, you'll move to the final Stage.
 
 ### Stage 4
 
-[<img src="https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674"  width="60%" height="60%">](https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674)
+[<img src="https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674"  width="auto" height="auto">](https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674)
 
 #
 
