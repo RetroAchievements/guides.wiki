@@ -2265,7 +2265,7 @@ After killing the boss, have Ike seize the objective, once you've also opened al
 
 ### Stage 1
 
-![Map 17-1](https://github.com/user-attachments/assets/331fb4f0-184d-4f11-8f3e-349d920a2caf)
+<img src="https://github.com/user-attachments/assets/331fb4f0-184d-4f11-8f3e-349d920a2caf"  width="auto" height="auto">
 
 #
 
@@ -2323,7 +2323,7 @@ Once you've defeated all of the enemies, you'll proceed to Stage 2.
 
 ### Stage 2
 
-![Map 17-2](https://github.com/user-attachments/assets/c7ba91cc-04f8-48ff-892e-1a2cf8ba463d)
+<img src="https://github.com/user-attachments/assets/c7ba91cc-04f8-48ff-892e-1a2cf8ba463d"  width="auto" height="auto">
 
 #
 
@@ -2376,7 +2376,7 @@ Once any of your units has reached the point, you'll move on to Stage 3.
 
 ### Stage 3
 
-![Map 17-3](https://github.com/user-attachments/assets/eb625df0-822f-46bc-9669-0940aade8832)
+<img src="https://github.com/user-attachments/assets/eb625df0-822f-46bc-9669-0940aade8832"  width="auto" height="auto">
 
 #
 
@@ -2454,7 +2454,7 @@ If you are able to survive for 10 turns, you'll move to the final Stage.
 
 ### Stage 4
 
-![Map 17-4](https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674)
+<img src="https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674"  width="auto" height="auto">
 
 #
 
