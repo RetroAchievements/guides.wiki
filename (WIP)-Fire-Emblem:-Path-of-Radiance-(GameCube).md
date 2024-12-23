@@ -568,7 +568,7 @@ When clearing a chapter, if you have the related setting activated, you can be n
 
 ## Prologue: Mercenaries
 
-![Prologue](https://github.com/user-attachments/assets/5e33f995-89a2-4291-a437-7323fc6568e6)
+[<img src="https://github.com/user-attachments/assets/5e33f995-89a2-4291-a437-7323fc6568e6"  width="60%" height="60%">](https://github.com/user-attachments/assets/5e33f995-89a2-4291-a437-7323fc6568e6)
 
 #
 
@@ -649,7 +649,7 @@ Simply open your inventory during your turn, select the Trainer and discard it. 
 
 ## Chapter 1: The Battle Begins
 
-![Map 1](https://github.com/user-attachments/assets/5c3cd9a1-5953-4c74-86bf-4ec65044a77a)
+[<img src="https://github.com/user-attachments/assets/5c3cd9a1-5953-4c74-86bf-4ec65044a77a"  width="60%" height="60%">](https://github.com/user-attachments/assets/5c3cd9a1-5953-4c74-86bf-4ec65044a77a)
 
 #
 
@@ -715,7 +715,7 @@ The boss can be easily defeated by Titania, but consider sending Ike instead, so
 
 ## Chapter 2: Rescue
 
-![Map 2](https://github.com/user-attachments/assets/190bb7eb-f0f4-4632-9d91-01aea80821ff)
+[<img src="https://github.com/user-attachments/assets/190bb7eb-f0f4-4632-9d91-01aea80821ff"  width="60%" height="60%">](https://github.com/user-attachments/assets/190bb7eb-f0f4-4632-9d91-01aea80821ff)
 
 #
 
@@ -778,7 +778,7 @@ As you move forward, make use of the thickest in the middle of the map to per ch
 
 ## Chapter 3: Pirates Aground
 
-![Map 3](https://github.com/user-attachments/assets/a5d4bb06-bb8f-4cb7-92cf-f60a10567cc3)
+[<img src="https://github.com/user-attachments/assets/a5d4bb06-bb8f-4cb7-92cf-f60a10567cc3"  width="60%" height="60%">](https://github.com/user-attachments/assets/a5d4bb06-bb8f-4cb7-92cf-f60a10567cc3)
 
 #
 
@@ -857,7 +857,7 @@ Killing the boss will end the chapter and get you the achievement [Sea Scum](htt
 
 ## Chapter 4: Roadside Battle
 
-![Map 4](https://github.com/user-attachments/assets/3c225495-0b36-4043-8338-800db5910811)
+[<img src="https://github.com/user-attachments/assets/3c225495-0b36-4043-8338-800db5910811"  width="60%" height="60%">](https://github.com/user-attachments/assets/3c225495-0b36-4043-8338-800db5910811)
 
 #
 
@@ -925,7 +925,7 @@ Killing the boss will finish the chapter and give you the achievement [The War B
 
 ## Chapter 5: Flight!
 
-![Map 5](https://github.com/user-attachments/assets/85036083-a911-41a4-afac-e3ad7e34d3c5)
+[<img src="https://github.com/user-attachments/assets/85036083-a911-41a4-afac-e3ad7e34d3c5"  width="60%" height="60%">](https://github.com/user-attachments/assets/85036083-a911-41a4-afac-e3ad7e34d3c5)
 
 #
 
@@ -1018,7 +1018,7 @@ When you've defended the point until the last turn, if you've killed Dakova, you
 
 ## Chapter 6: A Brief Diversion
 
-![Map 6](https://github.com/user-attachments/assets/57db2924-8111-4642-9686-b0385c32b655)
+[<img src="https://github.com/user-attachments/assets/57db2924-8111-4642-9686-b0385c32b655"  width="60%" height="60%">](https://github.com/user-attachments/assets/57db2924-8111-4642-9686-b0385c32b655)
 
 #
 
@@ -1102,7 +1102,7 @@ If you're playing on Hard difficulty, you'll also earn [A Hard March Towards the
 
 ## Chapter 7: Shades of Evil
 
-![Map 7](https://github.com/user-attachments/assets/609775e2-91a5-443e-9195-d799c61cfee2)
+[<img src="https://github.com/user-attachments/assets/609775e2-91a5-443e-9195-d799c61cfee2"  width="60%" height="60%">](https://github.com/user-attachments/assets/609775e2-91a5-443e-9195-d799c61cfee2)
 
 #
 
@@ -1200,7 +1200,7 @@ After taking care of all the enemies carefully, you can go and kill the boss. Ma
 
 ## Chapter 8: Despair and Hope
 
-![Map 8](https://github.com/user-attachments/assets/894e0ac4-44f1-46c3-a96d-c28ba8d02d2e)
+[<img src="https://github.com/user-attachments/assets/894e0ac4-44f1-46c3-a96d-c28ba8d02d2e"  width="60%" height="60%">](https://github.com/user-attachments/assets/894e0ac4-44f1-46c3-a96d-c28ba8d02d2e)
 
 #
 
@@ -1317,7 +1317,7 @@ _Clear 'Despair and Hope'_
 
 ## Chapter 9: Gallia
 
-![Map 9](https://github.com/user-attachments/assets/eb356b8a-9cf9-4fda-8f3c-4ed2eae911a2)
+[<img src="https://github.com/user-attachments/assets/eb356b8a-9cf9-4fda-8f3c-4ed2eae911a2"  width="60%" height="60%">](https://github.com/user-attachments/assets/eb356b8a-9cf9-4fda-8f3c-4ed2eae911a2)
 
 #
 
@@ -1434,7 +1434,7 @@ When defeated, have Ike seize the point to finish the map. You'll also earn [Pir
 
 ## Chapter 10: Prisoner Release
 
-![Map 10](https://github.com/user-attachments/assets/0266603c-0a6b-4673-a702-f62bd046ad21)
+[<img src="https://github.com/user-attachments/assets/0266603c-0a6b-4673-a702-f62bd046ad21"  width="60%" height="60%">](https://github.com/user-attachments/assets/0266603c-0a6b-4673-a702-f62bd046ad21)
 
 #
 
@@ -1567,7 +1567,7 @@ _Clear 'Prisoner Release'_
 
 ## Chapter 11: Blood Runs Red
 
-![Map 11](https://github.com/user-attachments/assets/bf3d5537-77aa-4a7f-b5ab-453c1ffa5bfe)
+[<img src="https://github.com/user-attachments/assets/bf3d5537-77aa-4a7f-b5ab-453c1ffa5bfe"  width="60%" height="60%">](https://github.com/user-attachments/assets/bf3d5537-77aa-4a7f-b5ab-453c1ffa5bfe)
 
 #
 
@@ -1678,7 +1678,7 @@ Your only obstacle will be a Knight guarding the Arrive point with a Javelin. On
 
 ## Chapter 12: A Strange Land
 
-![Map 12](https://github.com/user-attachments/assets/d9a5cf8a-2c9a-4908-ac5c-945869fa2340)
+[<img src="https://github.com/user-attachments/assets/d9a5cf8a-2c9a-4908-ac5c-945869fa2340"  width="60%" height="60%">](https://github.com/user-attachments/assets/d9a5cf8a-2c9a-4908-ac5c-945869fa2340)
 
 #
 
@@ -1796,7 +1796,7 @@ When all the enemies are defeated, the map will be cleared. You'll also get the 
 
 ## Chapter 13: A Guiding Wind
 
-![Map 13](https://github.com/user-attachments/assets/ab9bfc58-a87e-43bd-8c6c-daa1e6bb63ae)
+[<img src="https://github.com/user-attachments/assets/ab9bfc58-a87e-43bd-8c6c-daa1e6bb63ae"  width="60%" height="60%">](https://github.com/user-attachments/assets/ab9bfc58-a87e-43bd-8c6c-daa1e6bb63ae)
 
 #
 
@@ -1947,7 +1947,7 @@ If you clear the chapter on Hard Mode, you'll also earn [Halfway through a Hard 
 
 ## Chapter 14: Training
 
-![Map 14](https://github.com/user-attachments/assets/bead09e3-a7d6-4e5a-912f-54992637819a)
+[<img src="https://github.com/user-attachments/assets/bead09e3-a7d6-4e5a-912f-54992637819a"  width="60%" height="60%">](https://github.com/user-attachments/assets/bead09e3-a7d6-4e5a-912f-54992637819a)
 
 #
 
@@ -2036,7 +2036,8 @@ Once the boss is killed, the chapter will end, and will earn you [Sniffing the T
 
 ## Chapter 15: The Feral Frontier
 
-![Map 15](https://github.com/user-attachments/assets/6e6c120a-3ea0-40c6-9559-4b37af97515f)
+[<img src="https://github.com/user-attachments/assets/6e6c120a-3ea0-40c6-9559-4b37af97515f"  width="60%" height="60%">](https://github.com/user-attachments/assets/6e6c120a-3ea0-40c6-9559-4b37af97515f)
+
 
 #
 
@@ -2157,7 +2158,7 @@ Simply clearing the map will earn you [Desert Classic](https://retroachievements
 
 ## Chapter 16: The Atonement
 
-![Map 16](https://github.com/user-attachments/assets/3215b7a0-3a20-4c63-a1c6-0f69317c9846)
+[<img src="https://github.com/user-attachments/assets/3215b7a0-3a20-4c63-a1c6-0f69317c9846"  width="60%" height="60%">](https://github.com/user-attachments/assets/3215b7a0-3a20-4c63-a1c6-0f69317c9846)
 
 #
 
@@ -2265,7 +2266,7 @@ After killing the boss, have Ike seize the objective, once you've also opened al
 
 ### Stage 1
 
-[<img src="https://github.com/user-attachments/assets/331fb4f0-184d-4f11-8f3e-349d920a2caf"  width="auto" height="auto">](https://github.com/user-attachments/assets/331fb4f0-184d-4f11-8f3e-349d920a2caf)
+[<img src="https://github.com/user-attachments/assets/331fb4f0-184d-4f11-8f3e-349d920a2caf"  width="60%" height="60%">](https://github.com/user-attachments/assets/331fb4f0-184d-4f11-8f3e-349d920a2caf)
 
 #
 
@@ -2323,7 +2324,7 @@ Once you've defeated all of the enemies, you'll proceed to Stage 2.
 
 ### Stage 2
 
-[<img src="https://github.com/user-attachments/assets/c7ba91cc-04f8-48ff-892e-1a2cf8ba463d"  width="auto" height="auto">](https://github.com/user-attachments/assets/c7ba91cc-04f8-48ff-892e-1a2cf8ba463d)
+[<img src="https://github.com/user-attachments/assets/c7ba91cc-04f8-48ff-892e-1a2cf8ba463d"  width="60%" height="60%">](https://github.com/user-attachments/assets/c7ba91cc-04f8-48ff-892e-1a2cf8ba463d)
 
 #
 
@@ -2376,7 +2377,7 @@ Once any of your units has reached the point, you'll move on to Stage 3.
 
 ### Stage 3
 
-[<img src="https://github.com/user-attachments/assets/eb625df0-822f-46bc-9669-0940aade8832"  width="auto" height="auto">](https://github.com/user-attachments/assets/eb625df0-822f-46bc-9669-0940aade8832)
+[<img src="https://github.com/user-attachments/assets/eb625df0-822f-46bc-9669-0940aade8832"  width="60%" height="60%">](https://github.com/user-attachments/assets/eb625df0-822f-46bc-9669-0940aade8832)
 
 #
 
@@ -2454,7 +2455,7 @@ If you are able to survive for 10 turns, you'll move to the final Stage.
 
 ### Stage 4
 
-[<img src="https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674"  width="auto" height="auto">](https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674)
+[<img src="https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674"  width="60%" height="60%">](https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674)
 
 #
 
