@@ -165,6 +165,10 @@ This device will give your attack range a sizeable upgrade, allowing you to shoo
 
 ***
 
+### Rocket Spring
+<img src="https://github.com/user-attachments/assets/4f317209-72c8-44d3-ba6e-80a35d668bf2" width="200">
+
+Are your legs too weak? No worries! Legs are overrated! Who needs em when you have a fricking jetpack?? By charging up with B, you can get to higher places or cross larger gaps. Just don't screw up the jumps, as a fully charged blast costs 4 eggs!
 
 
 ## Know Your Foes
@@ -194,7 +198,7 @@ Lousy brats that run around Downtown Whoville and the Ski Resort in Whoforest, p
 
 ***
 
-### Who-Citizen
+### Who-Citizens
 ![image](https://github.com/user-attachments/assets/14be5924-dd73-41d2-bb50-8a024eab02b6)
 
 
@@ -202,11 +206,34 @@ Harmless denizens of Whoville, who run away from you if they see you. To get som
 
 ***
 
-### Whoville Guard
+### Whoville Guards
 ![image](https://github.com/user-attachments/assets/25ca6224-e3cf-42ee-a4d1-d4745c99e56d)
 
 Hardheaded killjoys that have a vendetta against your kind! Get too close and they'll open fire on you! You can't scare them off, but you can temporarily stun them with your Slime Shooter!
 >Tip: Sliming a Guard will also cause them to drop a yellow present. This is absolutely crucial information if you're going for all gifts.
+
+***
+
+### Who-migators
+![image](https://github.com/user-attachments/assets/91fcca93-85f3-4b3a-b277-ac3d9e176b7f)
+
+Uptight nobodies seen spraying and protecting the trees throughout Whoforest. Getting up close won't yield any good results, even if you try sneaking! Shoot them from afar and destroy their hard work while they're down!
+
+***
+
+### Who-Teenagers
+![image](https://github.com/user-attachments/assets/78fbccb1-235e-41cd-8091-91a115b1331c)
+
+Mischievous bullies who throw snowballs at you from afar, and sprinting away from you when getting too close. Rotten eggs do absolute zilch, so you'll have to try and chase 'em down or slime them, and give them a whiff of your bad breath! If you want to be extra disrespectful, pancake them while they're stuck in the snow!
+
+***
+
+### Winter Who-Beasts
+![image](https://github.com/user-attachments/assets/d78ca82b-061e-4545-93ae-840bfd14ce82)
+
+Beware! If you see a hole in the ground, then you've stumbled upon a Who-Beast den! These gnarly brutes have no regard for those who are smaller than him, and will claw at those who get too close! Shooting at them will bring no avail, but your bad breath should be strong enough to scare em off! Use it whenever they're vulnerable!
+
+>Tip: With good enough timing, you can scare off a Who-Beast right as he pops out of his hole.
 
 ***
 
@@ -330,7 +357,15 @@ _Assemble the Binoculars._
     
 >Tip: While the Binoculars are not explicitly required to beat the game, they'll be incredibly useful as they WILL make aiming with the rotten egg launcher and the slime shooter several times easier.
 
-We're returning simply to collect the binocular blueprints and nothing else. First, make sure you've grabbed the blueprint on top of the post office, then head to the town hall to shoot the clock hands and open the doors, confusing everyone in the process
+We're returning simply to collect the binocular blueprints and nothing else. First, make sure you've grabbed the blueprint on top of the post office, then head to the town hall to shoot the clock hands and open the doors, confusing everyone else in the process. Enter the City Hall and go to the door beneath the stairs that leads to the archive room. Once you're in, you might think there's nothing of interest, but look closely: Some of the lockers on the walls are slightly higher than the others. You need to pull these lockers out with the Y button and you'll get the 3 remaining blueprints for the binoculars!
+
+Once you have all the blueprints, exit the town hall and return to Mount Crumpit to assemble the gadget, concluding our visit to Whoville... for now, at least.
+
+## Whoforest
+
+Ah... Whoforest. A peaceful resort filled with lush, festive pine trees, an ever-present blanket of pillowy snow, and a fresh, breezy air that makes a perfect spot to fill one with holiday cheer...
+
+...And it's enough to make a Grinch vomit!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428434.png">
 
@@ -339,7 +374,20 @@ We're returning simply to collect the binocular blueprints and nothing else. Fir
 _Droop ten trees with your bad breath throughout 'Whoforest'._
 </pre></big>
 
-    
+First things first, get rid of those damn Christmas trees! The achievement description tells you exactly what you need to do, and here's where you need to do it (Mind the Who-migators!):
+
+1. Right where you spawn into the level, completely unguarded
+2. By the first yellow house
+3. Literally right after walking past the yellow house
+4. Right as you make it to the central area, to the left, by the ice wall
+5. Next to the giant tree
+6. Past the previous tree, under a cliff side
+7. Behind the white house near the ski lift
+8. Next to the green house near the ski lift
+9. In front of the green house on the higher ground
+10. Near the pink house on the higher ground
+
+Let's see the who-citizens try to hang ornaments on THOSE for a change!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428428.png">
 
@@ -348,6 +396,20 @@ _Droop ten trees with your bad breath throughout 'Whoforest'._
 _Assemble the Rocket Spring._
 </pre></big>
 
+This one needs to be done as you need the Rocket Spring to actually progress through the next two missions and certain areas in the rest of the game. You should hopefully be looking for all 9 of these while you're taking care of the trees, but in case you missed any...
+
+1. Right behind the Vacuum tube at the start of the level
+2. By the first yellow house
+3. Right in front of you as you enter the central area 
+4. In the little cave, right by the Who-Teenager
+5. Right behind the green house near the ski lift
+6. On a platform to the right, after the pole-swinging bit
+7. Next to the green house on the higher ground
+8. Near the pink house on the higher ground
+9. On the top of the tree, accessible by shooting the spinning target
+
+Once that's said and done, return to your home base and get buildin'!
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428429.png">
 
 <big><pre>
@@ -355,12 +417,19 @@ _Assemble the Rocket Spring._
 _Sabotage the Snow Cannon with Glue in 'Whoforest'._
 </pre></big>
 
+Return to Whoforest with the Rocket spring in tow. Head to the central area, then climb up the poles and beeline all the way to the left. There's a little alcove with a blocked off cave containing a bucket of... something? Break the wall with your rotten egg launcher, and it's revealed to be Glue! You should know what to do now.
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428427.png">
 
 <big><pre>
 [This Ain't Santa Coming Down the Chimney! (3)](https://retroachievements.org/achievement/380723)
 _Dump ten beehives into cabin chimneys throughout 'Whoforest'._
 </pre></big>
+
+
+![](https://media1.tenor.com/m/nxeGX4XwFzQAAAAd/bees-bee.gif)
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428430.png">
 
