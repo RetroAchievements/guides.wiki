@@ -224,707 +224,6 @@ Trial Maps will let you use characters that you've used up until the final chapt
 
 # General
 
-## Playable Units
-
-### ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/195b6aa1-e1dc-447b-9a23-f5d8167a8b1e) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike
-
-| **Ranger Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 19 | 5 | 1 | 6 | 7 | 6 | 5 | 0 | 9 | 9 | 6 |
-| **Growth Rates** | 75% | 50% | 20% | 50% | 55% | 35% | 40% | 40% |  |  |  |
-| **Promotion Gains** | +4 | +3 | +2 | +2 | +2 | +0 | +3 | +2 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) D |
-|:-----|:-----|
-| **Promotion Level** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |
-
-| **Skill** | None |
-|:-----|:-----|
-
-| **Support** | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar | ![Affinity Dark](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Lethe | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Elincia |
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **C** | 8 | 5 | 5 | 4 | 5 | 1 | 1 |
-| **B** | 11 | 8 | 12 | 9 | 8 | 2 | 1 |
-| **A** | 26 | 11 | 19 | 14 | 11 | 3 | 2 |
-
-#
-
-### ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/22fd3673-2d4e-4ab5-9fa6-b04b6db9c8d3) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd
-
-| **Fighter Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 30 | 7 | 0 | 4 | 6 | 4 | 5 | 0 | 10 | 10 | 6 |
-| **Growth Rates** | 75% | 60% | 5% | 50% | 45% | 35% | 25% | 25% |  |  |  |
-| **Promotion Gains** | +6 | +2 | +1 | +2 | +1 | +0 | +2 | +2 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) D |  |
-|:-----|:-----|:-----|
-| **Promotion Level** | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) C | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E |
-
-| **Skills** | ![Tempest](https://github.com/user-attachments/assets/bf5e361c-e23f-445a-b171-cd99b123d76b) Tempest |
-|:-----|:-----|
-
-| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **C** | 7 | 6 | 4 | 2 |
-| **B** | 15 | 10 | 8 | 5 |
-| **A** | 20 | 178 | 11 | 8 |
-
-#
-
-### ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a729a9a5-f0b1-4a6e-b285-871cfac03f76) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar
-
-| **Lance Knight Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 26 | 6 | 1 | 6 | 7 | 5 | 8 | 0 | 10 | 33 | 8 |
-| **Growth Rates** | 55% | 45% | 20% | 50% | 45% | 30% | 35% | 30% |  |  |  |
-| **Promotion Gains** | +3 | +2 | +2 | +2 | +2 | +0 | +2 | +3 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C |  |  |  |
-|:-----|:-----|:-----|:-----|:-----|
-| **Promotion Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E* | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) E* | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E* |
-
-| **Skills** | None |
-|:-----|:-----|
-
-| **Support** | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Tanith |
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **C** | 5 | 2 | 3 | 3 |
-| **B** | 8 | 5 | 6 | 6 |
-| **A** | 11 | 8 | 9 | 8 |
-
-<sub>*Has to be chosen over the other options on promotion</sub>
-
-#
-
-### ![Small_portrait_titania_fe09](https://github.com/user-attachments/assets/d8a9a353-1f68-4cd8-8b28-20c52063684f) ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania
-
-| **Paladin Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 33 | 12 | 4 | 13 | 14 | 11 | 11 | 7 | 8 | 31 | 9 |
-| **Growth Rates** | 80% | 45% | 25% | 60% | 50% | 45% | 40% | 45% |  |  |  |
-
-| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) A |
-|:-----:|:-----|:-----|
-
-| **Skills** | ![Counter](https://github.com/user-attachments/assets/af3f5ca4-2661-40db-80a1-3075c1445666) Counter |
-|:-----|:-----|
-
-| **Support** | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Reyson | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist |
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **C** | 8 | 7 | 5 | 3 |
-| **B** | 11 | 15 | 8 | 6 |
-| **A** | 26 | 20 | 11 | 9 |
-
-#
-
-### ![Small_portrait_rhys_fe09](https://github.com/user-attachments/assets/3dfb9d9d-e793-4224-a528-5d0f1a8fb3a4) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys
-
-| **Priest Lv 4** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
-| **Base Stats** | 22 | 0 | 10 | 8 | 5 | 8 | 0 | 14 | 8 | 8 | 5 |
-| **Growth Rates** | 40% | 5% | 60% | 50% | 40% | 50% | 25% | 55% |  |  |  |
-| **Promotion Gains** | +3 | +1 | +3 | +2 | +2 | +0 | +2 | +3 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) D |
-|:-----|:-----|
-| **Promotion Level** | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) C |
-
-| **Skills** | ![Serenity](https://github.com/user-attachments/assets/d3eb93fe-110e-4010-92fc-b17b9e8a00e5) Serenity | ![Lumina](https://github.com/user-attachments/assets/3e355718-b332-4ee9-86c7-2d9f5a58935f) Lumina* |
-|:-----|:-----|:-----|
-
-| **Support** | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki |
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **C** | 5 | 4 | 3 | 3 | 4 |
-| **B** | 8 | 8 | 6 | 6 | 7 |
-| **A** | 11 | 12 | 9 | 9 | 10 |
-
-<sub>*Learned on promotion</sub>
-
-#
-
-### ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/3dc20590-4190-438e-b4cf-9ba664dc7951) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon 
-
-| Sniper Lv 1 | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 32 | 9 | 6 | 15 | 13 | 9 | 9 | 6 | 9 | 10 | 7 |
-| **Growth Rates** | 75% | 65% | 20% | 70% | 65% | 35% | 50% | 40% |  |  |  |
-
-| **Weapon Level** | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) A |
-|:-----|:-----|
-
-| **Skill** | ![Provoke](https://github.com/user-attachments/assets/2e96ff28-7466-4569-b380-9d566cda0f38) Provoke |
-|:-----|:-----|
-
-| **Support** | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Janaff |
-|:-----|:-----:|:-----:|:-----:|
-| **C** | 3 | 0 | 1 |
-| **B** | 8 | 2 | 4 |
-| **A** | 10 | 4 | 8 |
-
-#
-
-### ![Small_portrait_gatrie_fe09](https://github.com/user-attachments/assets/83e4c56b-881f-4b6e-966d-c0c2148f017d) ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie
-
-| **Knight Lv 9** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 31 | 12 | 0 | 6 | 5 | 5 | 14 | 0 | 12 | 16 | 5 |
-| **Growth Rates** | 80% | 55% | 5% | 55% | 25% | 25% | 60% | 30% |  |  |  |
-| **Promotion Gains** | +3 | +3 | +2 | +2 | +2 | +0 | +1 | +3 | +1 | +0 | +1 |
-
-| **Weapon** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) D |  |
-|:-----|:-----|:-----|
-| **Promotion** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E |
-
-| **Skills** | None |
-|:-----|:-----|
-
-| **Support** | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Astrid |
-|:-----|:-----:|:-----:|:-----:|:-----:|
-| **C** | 3 | 4 | 3 | 3 |
-| **B** | 8 | 8 | 7 | 6 |
-| **A** | 10 | 12 | 10 | 11 |
-
-#
-
-### ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/75311684-f6f4-4c04-bb49-2ebca3551aea) ![Affinity Dark](https://github.com/user-attachments/assets/36423475-9d23-4eaf-9b8f-cbd38234b71c) Soren 
-
-| **Mage Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
-| **Base Stats** | 18 | 0 | 6 | 8 | 8 | 5 | 2 | 7 | 6 | 6 | 6 |
-| **Growth Rates** | 45% | 5% | 60% | 55% | 40% | 30% | 15% | 55% |  |  |  |
-| **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | +0 | +2 | +2 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) E | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) E | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D |  |
-|:-----|:-----|:-----|:-----|:-----|
-| **Promotion Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) D | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E* |
-
-| **Skills** | ![Adept](https://github.com/user-attachments/assets/91c89e6e-d8df-4990-a8b2-5401ea7718ef) Adept | ![Knife](https://github.com/user-attachments/assets/52a9f54f-8c9b-44d0-ad7d-43d394601d55) Knife* |
-|:-----|:-----:|:-----:|
-
-| **Support** | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Stefan |
-|:-----|:-----|:-----|
-| **C** | 5 | 4 |
-| **B** | 12 | 9 |
-| **A** | 19 | 12 |
-
-<sub>*Has to be chosen over the other option on promotion</sub>
-
-#
-
-### ![Small_portrait_mia_fe09](https://github.com/user-attachments/assets/f1b9b169-8b7c-4de4-a4fb-7ecdb09d43c3) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia 
-
-| **Myrmidon Lv 6** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 21 | 7 | 0 | 10 | 13 | 6 | 7 | 2 | 6 | 6 | 6 |
-| **Growth Rates** | 50% | 40% | 30% | 45% | 60% | 45% | 20% | 25% |  |  |  |
-| **Promotion Gains** | +4 | +1 | +2 | +2 | +2 | +0 | +2 | +2 | +1 | +0 | +1 |
-
-| **Weapon** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) D |
-|:-----|:-----:|
-| **Promotion** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |
-
-
-| Skills | ![Vantage](https://github.com/user-attachments/assets/1fe1d80b-a6ea-405f-9645-45d04f0a9edb) Vantage |
-|:-----|:-----:|
-
-| Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Largo |
-|:-----:|:-----:|:-----:|:-----:|
-| **C** | 4 | 4 | 1 |
-| **B** | 8 | 8 | 2 |
-| **A** | 12 | 12 | 3 |
-
-#
-
-### ![Small_portrait_ilyana_fe09](https://github.com/user-attachments/assets/2c3704f7-c656-4dac-b45b-ec0c4c877fd1) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Ilyana
-
-| **Mage Lv 6** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Stats** | 20 | 1 | 8 | 10 | 9 | 6 | 3 | 10 | 5 | 5 | 5 |
-| **Growth Rates** | 45% | 25% | 50% | 45% | 30% | 45% | 15% | 50% |  |  |  |
-| **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | +0 | +2 | +2 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) E | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) E |  |
-|:-----|:-----:|:-----:|:-----:|:-----:|
-| **Promotion Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) D | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E* |
-
-| Skills | ![Shade](https://github.com/user-attachments/assets/3262b2bd-10f8-404f-95f6-6885cc7948bf) Shade | ![Knife](https://github.com/user-attachments/assets/52a9f54f-8c9b-44d0-ad7d-43d394601d55) Knife* |
-|:-----|:-----:|:-----:|
-
-| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Mia | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Lucia |
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **C** | 4 | 4 | 2 | 4 | 1 |
-| **B** | 8 | 8 | 5 | 9 | 2 |
-| **A** | 12 | 12 | 8 | 14 | 3 |
-
-<sub>*Has to be chosen over the other option on promotion</sub>
-
-#
-
-### ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/30f618fe-f627-4123-9ba1-23ad515e6553) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist
-
-| **Cleric Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 16 | 1 | 4 | 4 | 7 | 6 | 2 | 7 | 5 | 5 | 5 |
-| **Growth Rates**| 50% | 35% | 50% | 25% | 40% | 60% | 15% | 40% |  |  |  |
-| **Promotion Gains** | +3 | +2 | +4 | +1 | +3 | +0 | +3 | +2 | +1 | +0 | +3 |
-
-| **Weapon Level** | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E | |
-|:-----|:-----:|:-----:|
-| **Promotion Level** | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E |
-
-| **Skills** | ![Miracle](https://github.com/user-attachments/assets/f772e53c-883a-4551-8e0b-aab0df93a68b) Miracle |
-|:-----|:-----:|
-
-| Support | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Titania | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill |
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **C** | 6 | 3 | 1 | 3 | 1 |
-| **B** | 10 | 6 | 3 | 6 | 3 |
-| **A** | 17 | 9 | 7 | 9 | 5 |
-
-#
-
-### ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/7b695583-643f-4713-92fa-a8e7b3fbac9d) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf
-
-| **Archer Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 18 | 5 | 0 | 8 | 6 | 4 | 6 | 2 | 6 | 4 | 4 |
-| **Growth Rates** | 60% | 40% | 20% | 45% | 50% | 40% | 30% | 25% |  |  | |
-| **Promotion Gains** | +3 | +3 | +2 | +2 | +2 | +0 | +2 | +2 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E |
-|:-----|:-----:|
-| **Promotion Level** | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) C |
-
-| **Skills** | None |
-|:-----|:-----:|
-
-| **Support** | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Shinon | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Tauroneo |
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **C** | 3 | 0 | 2 | 1 | 1 |
-| **B** | 6 | 2 | 5 | 3 | 3 |
-| **A** | 9 | 4 | 8 | 7 | 5 |
-
-#
-
-### ![Small_portrait_marcia_fe09](https://github.com/user-attachments/assets/c32f218f-a490-4e25-91d2-7257adba44b5) ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia
-
-| **Pegasus Knight Lv 5** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 20 | 8 | 0 | 7 | 11 | 4 | 8 | 6 | 6 | 22 | 8 |
-| **Growth Rates** | 55% | 40% | 20% | 50% | 55% | 40% | 25% | 30% |  |  | |
-| **Promotion Gains** | +4 | +2 | +2 | +2 | +1 | +0 | +2 | +3 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) D |  |
-|:-----|:-----:|:-----:|
-| **Promotion Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E |
-
-| **Skills** | None |
-|:-----|:-----:|
-
-| **Support** | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Gatrie | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Rolf | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Tanith |
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **C** | 3 | 2 | 3 | 1 |
-| **B** | 7 | 5 | 7 | 5 |
-| **A** | 10 | 8 | 11 | 9 |
-
-#
-
-### ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/1c2cea57-25cc-4704-aafd-40ed73c6e405) ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Lethe
-
-| **Beast Tribe (Cat) Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 34 | 12 | 4 | 10 | 12 | 15 | 9 | 7 | 6 | 21 | 7 |
-| **Growth Rates** | 130% | 50% | 5% | 65% | 70% | 50% | 40% | 25% |  |  |  |
-| **Transformation Gains** | +0 | +6 | +0 | +4 | +3 | +0 | +5 | +3 | +15 | +0 | +2 |
-
-| **Starting Gauge** | 16/20 |
-|:-----|:-----:|
-
-| **Skills** | None |
-|:-----|:-----:|
-
-| Support | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Ike | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Muarim | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf |
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **C** | 4 | 2 | 3 | 1 |
-| **B** | 9 | 4 | 6 | 2 |
-| **A** | 14 | 10 | 9 | 3 |
-
-#
-
-### ![Small_portrait_mordecai_fe09](https://github.com/user-attachments/assets/73bb2966-629d-4626-95a0-396a51cb72ed) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mordecai 
-
-| **Beast Tribe (Tiger) Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 41 | 15 | 2 | 8 | 8 | 10 | 13 | 4 | 18 | 33 | 7 |
-| **Growth Rates** | 150% | 65% | 0% | 55% | 50% | 40% | 40% | 20% |  |  |  |
-| **Transformation Gains** | +0 | +7 | +0 | +4 | +3 | +0 | +3 | +3 | +15 | +0 | +2 |
-
-| **Starting Gauge** | 0/20 |
-|:-----|:-----:|
-
-| **Skills** | ![Smite](https://github.com/user-attachments/assets/fbb39891-1ee9-4382-85ef-b1f0762f485b) Smite |
-|:-----|:-----:|
-
-| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Mist | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Stefan | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Ulki | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Ranulf |
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **C** | 2 | 3 | 2 | 3 | 1 |
-| **B** | 5 | 6 | 4 | 5 | 2 |
-| **A** | 8 | 9 | 11 | 7 | 3 |
-
-#
-
-### ![Small_portrait_volke_thief_fe09](https://github.com/user-attachments/assets/431d7745-3ce8-430e-86e9-c0413202630c) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Volke
-
-| **Thief Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 25 | 12 | 0 | 13 | 13 | 7 | 7 | 3 | 11 | 11 | 7 |
-| **Growth Rates** | 65% | 50% | 5% | 55% | 65% | 35% | 20% | 10% |  |  |  |
-| **Promotion Gains** | +2 | +2 | +1 | +3 | +2 | 0 | +2 | +2 | +1 | +0 | +0 |
-
-| **Weapon Level** | None |
-|:-----|:-----:|
-| **Promotion Level** | None |
-
-| **Skills** | ![Knife](https://github.com/user-attachments/assets/7d3dd5ad-386d-4c84-8c6d-8e80ffe49621) Knife | ![Steal](https://github.com/user-attachments/assets/9aa7d5a9-1cff-4fb0-b64f-d1b46fdeabd0) Steal | ![Shade](https://github.com/user-attachments/assets/e2de7168-8dea-42ce-ab97-2ebcc3aa305f) Shade |
-|:-----|:-----:|:-----:|:-----:|
-
-| **Support** | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Bastian |
-|:-----:|:-----:|
-| **C** | 0 |
-| **B** | 1 |
-| **A** | 2 |
-
-#
-
-### ![Small_portrait_brom_fe09](https://github.com/user-attachments/assets/1ad2e6a0-6881-4f06-b8d5-2503e401da09) ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom
-
-| **Knight Lv 8** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 28 | 10 | 1 | 9 | 7 | 4 | 13 | 2 | 13 | 17 | 5 |
-| **Growth Rates** | 75% | 45% | 10% | 50% | 25% | 20% | 55% | 25% |  |  |  |
-| **Promotion Gains** | +3 | +3 | +2 | +2 | +1 | +0 | +3 | +1 | +1 | +0 | +0 |
-
-| **Weapon** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) D |  |
-|:-----|:-----|:-----|
-| **Promotion** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E |
-
-| **Skills** | None |
-|:-----|:-----:|
-
-| **Support** | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Boyd | ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Nephnee | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark |
-|:-----:|:-----:|:-----:|:-----:|
-| **C** | 4 | 4 | 3 |
-| **B** | 8 | 8 | 6 |
-| **A** | 11 | 11 | 9 |
-
-#
-
-### ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/e8eb18bb-e09b-4677-b86d-f07e66b91749) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Kieran
-
-| **Axe Knight Lv 12** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 30 | 11 | 1 | 10 | 12 | 8 | 10 | 1 | 10 | 33 | 8 |
-| **Growth Rates** | 60% | 50% | 15% | 50% | 40% | 25% | 40% | 30% |  |  |  |
-| **Promotion Gains** | +3 | +2 | +2 | +2 | +2 | +0 | +2 | +3 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) C |  |  |  |
-|:-----|:-----|:-----|:-----|:-----|
-| **Promotion Level** | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) C | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) E* | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) E* | ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) E* |
-
-| **Skills** | ![Gamble](https://github.com/user-attachments/assets/7d5d06b1-c41c-4d96-9b42-b00c078e0814) Gamble |
-|:-----|:-----:|
-
-| **Support** | ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Oscar | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Rhys | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Marcia |
-|:-----:|:-----:|:-----:|:-----:|
-| **C** | 2 | 3 | 3 |
-| **B** | 5 | 6 | 7 |
-| **A** | 8 | 9 | 11 |
-
-<sub>*Has to be chosen over the other option on promotion</sub>
-
-#
-
-### ![Small_portrait_nephenee_fe09](https://github.com/user-attachments/assets/701b2f68-42df-4f82-868f-25ef774c27e7) ![Affinity Wind](https://github.com/user-attachments/assets/151e3287-ed72-4f86-8f8e-e31369d148b2) Nephenee
-
-| **Soldier Lv 7** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 22 | 8 | 2 | 10 | 11 | 6 | 9 | 3 | 8 | 10 | 6 |
-| **Growth Rates** | 55% | 40% | 20% | 55% | 55% | 25% | 35% | 25% |  |  |  |
-| **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | +0 | +2 | +2 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) E |
-|:-----|:-----:|
-| **Promotion Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C |
-
-| **Skills** | ![Wrath](https://github.com/user-attachments/assets/a77b651a-07a9-47cb-9b59-1cd942bfcbff) Wrath |
-|:-----|:-----:|
-
-| **Support** | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom | ![Affinity Fire](https://github.com/user-attachments/assets/95e6e425-d808-4d64-b0af-4db2ac1f6fa9) Devdan | ![Affinity Darkness](https://github.com/user-attachments/assets/69f0da71-a86b-4062-9818-ed58c5d1c693) Calil |
-|:-----:|:-----:|:-----:|:-----:|
-| **C** | 4 | 2 | 1 |
-| **B** | 8 | 5 | 3 |
-| **A** | 11 | 8 | 5 |
-
-#
-
-### ![Small_portrait_zihark_fe09](https://github.com/user-attachments/assets/e3766dec-b6ad-4bed-a11f-e9ba039e99bb) ![Affinity Earth](https://github.com/user-attachments/assets/96f52df2-0ec1-4195-9f31-5e3defae5180) Zihark
-
-| **Myrmidon Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 25 | 10 | 1 | 13 | 15 | 6 | 7 | 0 | 9 | 10 | 6 |
-| **Growth Rates** | 55% | 45% | 15% | 50% | 60% | 40% | 30% | 20% |  |  |  |
-| **Promotion Gains** | +4 | +1 | +2 | +2 | +2 | +0 | +2 | +2 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |
-|:-----|:-----:|
-| **Promotion Level** | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) C |
-
-
-| Skills | ![Adept](https://github.com/user-attachments/assets/91c89e6e-d8df-4990-a8b2-5401ea7718ef) Adept |
-|:-----|:-----:|
-
-| Support | ![Affinity Light](https://github.com/user-attachments/assets/20db1d83-fc5e-4b75-956c-6b2961d388cc) Ilyana | ![Affinity Water](https://github.com/user-attachments/assets/3fa740c2-1c18-41ef-af9f-caf43cd876d7) Brom | ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Muarim |
-|:-----:|:-----:|:-----:|:-----:|
-| **C** | 4 | 3 | 3 |
-| **B** | 9 | 6 | 6 |
-| **A** | 14 | 9 | 9 |
-
-#
-
-### ![Small_portrait_jill_fe09](https://github.com/user-attachments/assets/f4def41f-f98b-4c5e-9555-d9b19d98d567) ![Affinity Thunder](https://github.com/user-attachments/assets/14f14f25-7e04-4330-b0de-e53c0706292c) Jill
-
-| **Wyvern Rider Lv 8** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 24 | 11 | 0 | 10 | 9 | 6 | 11 | 2 | 7 | 35 | 8 |
-| **Growth Rates** | 60% | 40% | 30% | 45% | 45% | 25% | 35% | 30% |  |  |  |
-| **Promotion Gains** | +5 | +2 | +1 | +2 | +2 | +0 | +2 | +1 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) D |  |
-|:-----|:-----:|:-----:|
-| **Promotion Level** | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) C | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) E |
-
-
-| Skills | None |
-|:-----|:-----:|
-
-| Support | ![Affinity Water](https://github.com/user-attachments/assets/49d811e5-8e00-4f67-b9ff-3ca5c9c53a17) Mist | ![Affinity Heaven](https://github.com/user-attachments/assets/3ce5ce99-29eb-4251-868d-16f8c3f57be2) Lethe | ![Affinity Wind](https://github.com/user-attachments/assets/a400fc22-232d-461f-b148-bb4fda7fb0aa) Haar |
-|:-----:|:-----:|:-----:|:-----:|
-| **C** | 1 | 2 | 1 |
-| **B** | 3 | 4 | 2 |
-| **A** | 5 | 10 | 4 |
-
-#
-
-### ![Small_portrait_astrid_fe09](https://github.com/user-attachments/assets/995797fb-c472-4e47-8dde-bbd940813cb7) ![Affinity Wind](https://github.com/user-attachments/assets/7833e5d3-a449-4546-bdcb-35454ba2322a) Astrid
-
-| **Bow Knight Lv 1** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 20 | 6 | 2 | 6 | 7 | 3 | 5 | 4 | 7 | 29 | 8 |
-| **Growth Rates** | 45% | 40% | 20% | 55% | 50% | 40% | 30% | 25% |  |  |  |
-| **Promotion Gains** | +5 | +2 | +2 | +2 | +1 | +0 | +3 | +2 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Bows](https://github.com/user-attachments/assets/5e330eac-6cdf-4d29-8f90-f2ad76820b30) D |  |  |  |
-|:-----|:-----:|:-----:|:-----:|:-----:|
-| **Promotion Level** | ![Bows](https://github.com/user-attachments/assets/26a429a9-9159-40c5-9790-313e62e586fa) C | ![Sword](https://github.com/user-attachments/assets/4e116b5c-c8cb-4b35-8331-261baa9d118e) E* | ![Spear](https://github.com/user-attachments/assets/4e5f40ab-4daf-4404-a752-d5bada932d6b) E* | ![Axe](https://github.com/user-attachments/assets/08618702-6b6e-4340-b8c6-c72744748a88) E* |
-
-
-| Skills | ![Paragon](https://github.com/user-attachments/assets/0a47d46f-b7aa-4de9-bc1f-c2c6b75d3bdf) Paragon |
-|:-----|:-----:|
-
-| Support | ![Affinity Light](https://github.com/user-attachments/assets/dde7e5ab-5ef2-46fe-bf4c-23fc1e3f2def) Gatrie | ![Affinity Wind](https://github.com/user-attachments/assets/251beb2d-b5a4-42c0-8756-3b0b0e714fdd) Sothe | ![Affinity Thunder](https://github.com/user-attachments/assets/30a187b4-90df-4e98-9d75-b6f328b985cc) Makalov |
-|:-----:|:-----:|:-----:|:-----:|
-| **C** | 3 | 3 | 3 |
-| **B** | 6 | 7 | 6 |
-| **A** | 11 | 11 | 10 |
-
-<sub>*Has to be chosen over the other option on promotion</sub>
-
-#
-
-### ![Small_portrait_makalov_fe09](https://github.com/user-attachments/assets/21026684-623d-4cfb-a883-2ed9901c5f6a) ![Affinity Thunder](https://github.com/user-attachments/assets/30a187b4-90df-4e98-9d75-b6f328b985cc) Makalov
-
-| **Sword Knight Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 30 | 9 | 2 | 7 | 10 | 8 | 10 | 2 | 10 | 33 | 8 |
-| **Growth Rates** | 60% | 55% | 5% | 45% | 50% | 25% | 45% | 20% |  |  |  |
-| **Promotion Gains** | +3 | +2 | +2 | +2 | +2 | +0 | +2 | +3 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/4e116b5c-c8cb-4b35-8331-261baa9d118e) C |  |  |  |
-|:-----|:-----:|:-----:|:-----:|:-----:|
-| **Promotion Level** | ![Sword](https://github.com/user-attachments/assets/4e116b5c-c8cb-4b35-8331-261baa9d118e) C | ![Spear](https://github.com/user-attachments/assets/4e5f40ab-4daf-4404-a752-d5bada932d6b) E* | ![Axe](https://github.com/user-attachments/assets/08618702-6b6e-4340-b8c6-c72744748a88) E* | ![Bows](https://github.com/user-attachments/assets/26a429a9-9159-40c5-9790-313e62e586fa) E* |
-
-
-| Skills | ![Tempest](https://github.com/user-attachments/assets/3f925bc3-7052-4335-a36d-7bad637dca45) Tempest |
-|:-----|:-----:|
-
-| Support | ![Affinity Wind](https://github.com/user-attachments/assets/96a37e9b-b1c6-4548-9b47-950379c9f33b) Astrid | ![Affinity Wind](https://github.com/user-attachments/assets/c0989186-4714-4fbf-a1ff-3c224fd7a478) Haar | ![Affinity Wind](https://github.com/user-attachments/assets/e56b868d-44aa-40a0-a1cb-e01afa31beab) Bastian |
-|:-----:|:-----:|:-----:|:-----:|
-| **C** | 3 | 1 | 1 |
-| **B** | 6 | 3 | 3 |
-| **A** | 10 | 5 | 4 |
-
-<sub>*Has to be chosen over the other option on promotion</sub>
-
-#
-
-### ![Small_portrait_stefan_fe09](https://github.com/user-attachments/assets/d13082fa-ef18-4a4f-a23c-caf5e1fc14d5) ![Affinity Heaven](https://github.com/user-attachments/assets/12b7e3d1-ee30-46f9-87e1-99c500d9c32d) Stefan
-
-| **Swordmaster Lv 8** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 38 | 19 | 8 | 27 | 25 | 5 | 12 | 9 | 13 | 13 | 7 |
-| **Growth Rates** | 70% | 50% | 20% | 40% | 55% | 25% | 35% | 30% |  |  |  |
-
-| **Weapon Level** | ![Sword](https://github.com/user-attachments/assets/4e116b5c-c8cb-4b35-8331-261baa9d118e) S |
-|:-----|:-----:|
-
-| Skills | ![Astra](https://github.com/user-attachments/assets/906c8438-2cd2-4b64-a22b-89ac87fc2b83) Astra |
-|:-----|:-----:|
-
-| Support | ![Affinity Darkness](https://github.com/user-attachments/assets/b4c6bdf7-5cfc-4ac2-b25e-6b4447f23008) Soren | ![Affinity Water](https://github.com/user-attachments/assets/64353133-2088-48ef-b81f-78f536916d3a) Mordecai |
-|:-----:|:-----:|:-----:|
-| **C** | 4 | 2 |
-| **B** | 9 | 4 |
-| **A** | 12 | 11 |
-
-#
-
-### ![Small_portrait_muarim_fe09](https://github.com/user-attachments/assets/df20f4b2-4cf4-4146-a95b-bec4e16aa82f) ![Affinity Thunder](https://github.com/user-attachments/assets/e4256358-4fea-4d2e-b8fc-4558f1295547) Muarim
-
-| **Tiger Lv 9** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 45 | 16 | 4 | 13 | 15 | 11 | 12 | 5 | 14 | 29 | 7 |
-| **Growth Rates** | 145% | 70% | 5% | 70% | 55% | 35% | 60% | 45% |  |  |  |
-| **Transformation Gains** | +0 | +7 | +0 | +5 | +3 | +0 | +3 | +3 | +15 | +0 | +2 |
-
-| **Starting Gauge** | 5/20 |
-|:-----|:-----:|
-
-| **Skills** | None |
-|:-----|:-----:|
-
-| Support | ![Affinity Heaven](https://github.com/user-attachments/assets/318a29fa-e400-41b9-8939-a977df338f13) Lethe | ![Affinity Earth](https://github.com/user-attachments/assets/b4d0b390-f40c-4475-9227-eb2634030307) Zihark | ![Affinity Wind](https://github.com/user-attachments/assets/9c727aca-5cc7-4f97-9c4c-c0550262420e) Largo |
-|:-----:|:-----:|:-----:|:-----:|
-| **C** | 3 | 3 | 1 |
-| **B** | 6 | 6 | 2 |
-| **A** | 9 | 9 | 3 |
-
-#
-
-### ![Small_portrait_tormod_fe09](https://github.com/user-attachments/assets/b3901f83-b45d-487d-af77-38ab3aa3e3a6) ![Affinity Fire](https://github.com/user-attachments/assets/5099a628-b46d-4bea-b144-403b12d79d41) Tormod
-
-| **Mage Lv 7** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 20 | 2 | 10 | 9 | 9 | 8 | 4 | 9 | 6 | 6 | 5 |
-| **Growth Rates** | 50% | 20% | 45% | 40% | 45% | 35% | 25% | 45% |  |  |  |
-| **Promotion Gains** | +4 | +2 | +1 | +2 | +2 | +0 | +2 | +2 | +1 | +0 | +1 |
-
-| **Weapon Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) C | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) E | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D |  |
-|:-----|:-----|:-----|:-----|:-----|
-| **Promotion Level** | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) D | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) D | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) D | ![Staff (Weapon)](https://github.com/user-attachments/assets/f13bfcfa-2bc3-4184-b2c2-e475b076050e) E* |
-
-| Skills | ![Celerity](https://github.com/user-attachments/assets/6db6db06-acea-48e1-9a80-21d3081cfd26) Celerity | ![Knife](https://github.com/user-attachments/assets/25df676f-4116-428f-ad89-3a021536062f) Knife* |
-|:-----|:-----:|:-----:|
-
-| Support | ![Affinity Wind](https://github.com/user-attachments/assets/56a49a6b-5303-473a-b0da-ad473331a90d) Sothe | ![Affinity Fire](https://github.com/user-attachments/assets/54a91ad5-e187-4edb-affb-fc2b161ef578) Devdan | ![Affinity Fire](https://github.com/user-attachments/assets/5dbdd83f-0661-4d63-90a9-a71f7b950fc5) Reyson | ![Affinity Darkness](https://github.com/user-attachments/assets/9a358563-c5f4-420a-8f1b-13ac7e3120de) Calill |
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **C** | 3 | 1 | 1 | 2 |
-| **B** | 6 | 4 | 3 | 4 |
-| **A** | 9 | 7 | 5 | 6 |
-
-#
-
-### ![Small_portrait_devdan_fe09](https://github.com/user-attachments/assets/5e31510f-c93a-4179-aa48-0f591a912858) ![Affinity Fire](https://github.com/user-attachments/assets/6d589bfb-f37b-4cab-9583-995b6d33b2d7) Devdan
-
-| **Halberdier Lv 4** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Base Stats** | 36 | 14 | 7 | 15 | 13 | 16 | 11 | 10 | 7 | 12 | 16 |
-| **Growth Rates** | 75% | 60% | 30% | 40% | 35% | 40% | 45% | 25% |  |  |  |
-
-| **Weapon Level** | ![Spear](https://github.com/user-attachments/assets/02243c24-3be1-476d-af2a-fcd0c39b9fc6) B |
-|:-----|:-----:|
-
-| Skills | ![Serenity](https://github.com/user-attachments/assets/cb440ec9-b378-42d9-b773-2d2829fb45b8) Serenity |
-|:-----|:-----:|
-
-| Support | ![Wind (Weapon)](https://github.com/user-attachments/assets/347d5a74-8979-45ba-a553-ff87ec99207d) Nephnee | ![Affinity Fire](https://github.com/user-attachments/assets/e1a184ef-a39c-4355-bfd6-50a142bddf17) Tormod | ![Wind (Weapon)](https://github.com/user-attachments/assets/347d5a74-8979-45ba-a553-ff87ec99207d) Largo |
-|:-----:|:-----:|:-----:|:-----:|
-| **C** | 2 | 1 | 1 |
-| **B** | 5 | 4 | 2 |
-| **A** | 8 | 7 | 3 |
-
-#
-
-### ![Small_portrait_tanith_fe09](https://github.com/user-attachments/assets/42db39d1-21c0-4f55-a65c-9f4e29fa672b) ![Affinity Earth](https://github.com/user-attachments/assets/e09dc57e-0f1d-4a8b-9268-66fccc10b454) Tanith
-
-#
-
-### ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/900a72ad-5faf-40a8-9e2c-c8c77e9fad51) ![Affinity Fire](https://github.com/user-attachments/assets/6d589bfb-f37b-4cab-9583-995b6d33b2d7) Reyson
-
-#
-
-### ![Small_portrait_janaff_fe09](https://github.com/user-attachments/assets/c1e076d0-c4ff-4958-aa3f-74a39c20541a) ![Affinity Thunder](https://github.com/user-attachments/assets/a5c54ea6-5670-4400-9ed2-a006c38b2e18) Janaff
-
-#
-
-### ![Small_portrait_ulki_fe09](https://github.com/user-attachments/assets/6a547682-db32-4e6f-a031-5171c3931ade) ![Affinity Water](https://github.com/user-attachments/assets/ad389966-3077-4c80-a6f9-bee8f25a4903) Ulki
-
-#
-
-### ![Small_portrait_calill_fe09](https://github.com/user-attachments/assets/a861e387-cce2-4b3f-8818-701d4c55500a) ![Affinity Darkness](https://github.com/user-attachments/assets/bdc62e75-4421-4342-b041-8539a952f120) Calill
-
-#
-
-### ![Small_portrait_tauroneo_fe09](https://github.com/user-attachments/assets/26851e2b-7334-43b4-aeb2-719f43d85894) ![Affinity Thunder](https://github.com/user-attachments/assets/c051c342-99e8-4104-82af-a56fe53013fe) Tauroneo
-
-#
-
-### ![Small_portrait_ranulf_fe09](https://github.com/user-attachments/assets/393ae37e-13e2-4232-8bad-caf95388fad1) ![Affinity Wind](https://github.com/user-attachments/assets/629adc1f-5303-43a1-b090-fbc3ad392004) Ranulf
-
-#
-
-### ![Small_portrait_haar_fe09](https://github.com/user-attachments/assets/ca504976-36fa-4552-ac29-31333c97e5da) ![Affinity Wind](https://github.com/user-attachments/assets/629adc1f-5303-43a1-b090-fbc3ad392004) Haar
-
-#
-
-### ![Small_portrait_bastian_fe09](https://github.com/user-attachments/assets/2f456acd-a796-455b-8500-d6972c8d4ef1) ![Affinity Wind](https://github.com/user-attachments/assets/629adc1f-5303-43a1-b090-fbc3ad392004) Bastian
-
-#
-
-### ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/4dd60c22-1fb8-472a-8309-e5f67f67917d) ![Affinity Earth](https://github.com/user-attachments/assets/567434a6-b616-466a-b26a-6a58e5680526) Lucia
-
-#
-
-### ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/e01fbb45-a51f-414a-846c-6d34482a5e4a) ![Affinity Fire](https://github.com/user-attachments/assets/6d589bfb-f37b-4cab-9583-995b6d33b2d7) Geoffrey
-
-#
-
-### ![Small_portrait_largo_fe09](https://github.com/user-attachments/assets/1549a5b9-7691-4bba-9943-b1ea441e1f52) ![Affinity Wind](https://github.com/user-attachments/assets/629adc1f-5303-43a1-b090-fbc3ad392004) Largo
-
-#
-
-### ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/68f38087-951c-46c6-8e3f-2cc3ef973ba5) ![Affinity Heaven](https://github.com/user-attachments/assets/d7306e53-8305-4aff-903e-86ea14a40a7a) Elincia
-
-#
-
-### ![Small_portrait_ena_fe09](https://github.com/user-attachments/assets/743f82c9-fd6f-4971-8e45-5b995a8fa9cf) ![Affinity Earth](https://github.com/user-attachments/assets/8531e576-42cf-400a-b33e-d0e43c645d7d) Ena
-
-#
-
-### ![Small_portrait_nasir_fe09](https://github.com/user-attachments/assets/bfcc3cf4-d90c-4b9a-8205-3552ba7c997d) ![Affinity Light](https://github.com/user-attachments/assets/6dd74e71-9e5b-4749-853f-2c3717f0441b) Nasir
-
-#
-
-### ![Small_portrait_tibarn_fe09](https://github.com/user-attachments/assets/bcf70e3d-7176-4f83-8807-25f5df72501c) ![Affinity Heaven](https://github.com/user-attachments/assets/0b0431dc-36fb-4b1a-8f73-325f094355ef) Tibarn
-
-#
-
-### ![Small_portrait_naesala_fe09](https://github.com/user-attachments/assets/b65228c7-6795-473c-8e16-9c4c5ba35c59) ![Affinity Darkness](https://github.com/user-attachments/assets/292b3392-57b0-446a-8e3c-8ec9699c23b5) Naesala
-
-#
-
-### ![Small_portrait_giffca_fe09](https://github.com/user-attachments/assets/5c9730a8-306b-45da-a7fc-9df6462ac60f) ![Affinity Darkness](https://github.com/user-attachments/assets/c0d4b951-3786-45d6-aeac-83109edcf70c) Giffca
-
 ## Stats
 
 <p align="center">
@@ -1154,51 +453,51 @@ Another important note about skills is that not only skills will be activated un
 **Standard Skills**
 | Skill | Description | CAP |
 |:-----|:-----|:-----:|
-| ![Adept](https://github.com/user-attachments/assets/6f9abd18-4461-4b99-b1ed-625bbbb678a1) Adept | (SKL)% Chane unit can make an extra attack | 10 |
-| ![Blossom](https://github.com/user-attachments/assets/316c806c-1e49-42eb-b218-c527e564b389) Blossom | Unit's EXP gain decreased by 2/3, but allows a second chance to increase a stat on level up | 15 |
-| ![Canto](https://github.com/user-attachments/assets/d2121111-908e-4a2c-9b44-102155253690) Canto | Allows unit to restore an allied unit's movement. If unit is an Heron, can restore up to 4 allied unit's movement | 20 |
+| ![Adept](https://github.com/user-attachments/assets/6f9abd18-4461-4b99-b1ed-625bbbb678a1) Adept | (SKL)% Chance to make an extra attack | 10 |
+| ![Blossom](https://github.com/user-attachments/assets/316c806c-1e49-42eb-b218-c527e564b389) Blossom | Unit's EXP gain decreased by 2/3, but allows a second chance for a stat increase | 15 |
+| ![Canto](https://github.com/user-attachments/assets/d2121111-908e-4a2c-9b44-102155253690) Canto| Restores an allied unit's movement. If unit is a transformed Heron, can affect up to 4 allies | 20 |
 | ![Celerity](https://github.com/user-attachments/assets/741b7600-847d-4c0e-8015-57d472d40450) Celerity | Increase MOV by 2 | 15 |
 | ![Corrosion](https://github.com/user-attachments/assets/e5039729-cdc2-47eb-9458-9d73004600a5) Corrosion | (SKL)% Chance of lowering enemy unit's weapon usability by (Unit Lv / 4) | 10 |
-| ![Counter](https://github.com/user-attachments/assets/f8850598-3bd2-4fe6-800f-68bea55f02f6) Counter | (SKL/2)% Chance to Inflict back half of the damage received to enemy unit | 5 |
-| ![Gamble](https://github.com/user-attachments/assets/0adad698-af15-4932-bab3-be34f18457d0) Gamble | Halves accuracy, but doubles critical chance | 10 |
+| ![Counter](https://github.com/user-attachments/assets/f8850598-3bd2-4fe6-800f-68bea55f02f6) Counter | (SKL/2)% Chance to inflict half the damage received to enemy unit | 5 |
+| ![Gamble](https://github.com/user-attachments/assets/0adad698-af15-4932-bab3-be34f18457d0) Gamble | Accuracy halved, but critical chance doubled | 10 |
 | ![Guard](https://github.com/user-attachments/assets/3dfcc58c-59b5-4201-a2fa-dcd8209afaa5) Guard | (SKL)% Chance after hitting an enemy unit to negate counterattack | 10 |
 | ![Insight](https://github.com/user-attachments/assets/ca2dd9b2-dcd0-457d-9849-b6e5db32d7f6) Insight | Accuracy increased by 20 | 0 |
 | ![Knife](https://github.com/user-attachments/assets/1e60c15b-0b5d-4ee2-93f5-47a01256fe62) Knife | Allows unit to equip Knives | 0 |
 | ![Lumina](https://github.com/user-attachments/assets/38d79b97-a0d5-4c1b-8d57-a6b0ce91ba3e) Lumina | Allows unit to equip Light Tomes | 0 |
-| ![Miracle](https://github.com/user-attachments/assets/3a7bb403-0ede-4e1f-bd47-6b3459529e61) Miracle | (LCK)% Chance to reduce Lethal damage to half of current unit's HP | 5 |
-| ![Nihil](https://github.com/user-attachments/assets/1a9b79fb-734b-4459-b556-dd5b8fb56541) Nihil | Negates skills during battle | 15 |
+| ![Miracle](https://github.com/user-attachments/assets/3a7bb403-0ede-4e1f-bd47-6b3459529e61) Miracle | (LCK)% Chance to reduce damage by half if it would've killed unit | 5 |
+| ![Nihil](https://github.com/user-attachments/assets/1a9b79fb-734b-4459-b556-dd5b8fb56541) Nihil | During battle, skills are negated | 15 |
 | ![Paragon](https://github.com/user-attachments/assets/6d61e7e5-f58d-44d2-9d94-d7b9e64099f6) Paragon | Doubles EXP earned | 15 |
-| ![Parity](https://github.com/user-attachments/assets/3c918c13-5ec8-4732-b7fd-41437ba1a7bc) Parity | During Battle, negates both this unit and enemy unit's terrain bonuses, support bonuses, and skills | 5 |
+| ![Parity](https://github.com/user-attachments/assets/3c918c13-5ec8-4732-b7fd-41437ba1a7bc) Parity | During battle, negates both this unit and enemy unit's terrain bonuses, support bonuses, and skills | 5 |
 | ![Provoke](https://github.com/user-attachments/assets/cfcf6990-753c-4dfd-91fe-c06cc7fc725a) Provoke | Increase probability of being attacked by enemy units | 5 |
-| ![Reinforce](https://github.com/user-attachments/assets/d9e7a1a0-762c-432d-bef9-f7760badc4c2) Reinforce | Unit can call 3 allied units (usable only twice per map) | 15 |
+| ![Reinforce](https://github.com/user-attachments/assets/d9e7a1a0-762c-432d-bef9-f7760badc4c2) Reinforce | Up to two times, unit can call 3 allied units | 15 |
 | ![Renewal](https://github.com/user-attachments/assets/da537a1c-999c-4002-943f-b252efd57b72) Renewal | At the beginning of the turn, heals by 10% | 15 |
-| ![Resolve](https://github.com/user-attachments/assets/63347171-1997-48cf-8938-5a7f5b90e652) Resolve | When unit's HP is half, STR, SKL, and SPD increased by 50% | 10 |
-| ![Saviour](https://github.com/user-attachments/assets/c44702d1-5cbd-4f4f-955d-838cf7e01db5) Saviour | When rescuing a unit, SKL and SPD won't be penalized | 10 |
+| ![Resolve](https://github.com/user-attachments/assets/63347171-1997-48cf-8938-5a7f5b90e652) Resolve | STR, SKL, and SPD increase by 50% when Unit's HP is 50% or lower | 10 |
+| ![Saviour](https://github.com/user-attachments/assets/c44702d1-5cbd-4f4f-955d-838cf7e01db5) Saviour | SKL and SPD won't be penalized when rescuing a unit | 10 |
 | ![Serenity](https://github.com/user-attachments/assets/343430fc-78d4-4ad5-8681-2e19a1798ba3) Serenity | Halves the Biorythm effect | 5 |
 | ![Shade](https://github.com/user-attachments/assets/9b2464d6-525f-4b0a-af90-f1fa59eb3f40) Shade | Decreases the probability of being attacked by enemy units | 5 |
-| ![Smite](https://github.com/user-attachments/assets/16fe654f-67d1-4c0c-a5aa-c75a765e9685) Smite | Shove command pushes units by 2 tiles instead of 1 | 10 |
+| ![Smite](https://github.com/user-attachments/assets/16fe654f-67d1-4c0c-a5aa-c75a765e9685) Smite | Smite command will push units by 2 blocks instead of 1 | 10 |
 | ![Steal](https://github.com/user-attachments/assets/24090235-cffb-45e2-96cc-e900c4d7a817) Steal | Allows unit to steal items from enemy units | 0 |
 | ![Tempest](https://github.com/user-attachments/assets/f75be610-042a-4c30-a5f2-750388a711cc) Tempest | Doubles the Biorythm effect | 5 |
 | ![Vantage](https://github.com/user-attachments/assets/7d078659-acd0-42cf-9760-a52428f8c4f2) Vantage | Unit will always attack first | 10 |
 | ![Vigilance](https://github.com/user-attachments/assets/5460452f-0d18-4e0b-8977-0c7dbbb17472) Vigilance | Avoidability increased by 20 | 0 |
-| ![Wrath](https://github.com/user-attachments/assets/585a4d84-c8ac-4dfd-83db-2bf6a4bbfd4c) Wrath | When unit's HP is half, critical hit rate increased by 50% | 10 |
+| ![Wrath](https://github.com/user-attachments/assets/585a4d84-c8ac-4dfd-83db-2bf6a4bbfd4c) Wrath | Critical hit rate increased by 50% when Unit's HP is 50% or lower | 10 |
 
 **Mastery Skills**
-| Skill | Description | CAP | Class |
-|:-----|:-----|:-----:|:-----|
-| ![Aether](https://github.com/user-attachments/assets/e923e724-3df1-424f-8203-7c80cb6029dd) Aether | (SKL)% Chance to activate Sol followed by Luna | 20 | Lord |
-| ![Astra](https://github.com/user-attachments/assets/29ba7d64-976c-47f7-8464-90f748e76908) Astra | (SKL/2)% Chance to perform 5 hits for 50% damage | 20 | Swordmaster |
-| ![Blessing](https://github.com/user-attachments/assets/4fd479cc-1f06-4182-808a-fdf472f869d2) Blessing | Units adjacent restore HP (based on MAG) at beginning of turn | 20 | Heron |
-| ![Boon](https://github.com/user-attachments/assets/adf09787-d4bc-4ece-88ad-4fe7122e1692) Boon | Units adjacent recover from status effects | 20 | Dragon |
-| ![Cancel](https://github.com/user-attachments/assets/ebcac388-fb5b-47b8-bfad-d42783c553a9) Cancel | (SKL)% Chance to negate damage | 20 | Hawk |
-| ![Deadeye](https://github.com/user-attachments/assets/257016fe-e97b-4279-ad9a-2b096605459a) Deadeye | Doubled accuracy. (SKL/2)% Chance to put enemy unit to sleep | 20 | Sniper |
-| ![Flare](https://github.com/user-attachments/assets/593fed82-2792-477a-ae57-9aeb17acc0ab) Flare | (SKL)% Chance to halve enemy unit's RES | 20 | Sage, Bishop |
-| ![Lethality](https://github.com/user-attachments/assets/928c7e73-cc6c-44c1-96cc-49770af85df0) Lethality | 50% Chance when dealing a critical hit to kill the enemy unit (certain enemies not affected) | 20 | Assassin |
-| ![Luna](https://github.com/user-attachments/assets/63fcc155-916e-4d0c-9c0c-10d6cf8fa3f6) Luna | (SKL)% Chance to ignore enemy unit's defence | 20 | Halberdier, General |
-| ![Roar](https://github.com/user-attachments/assets/7b425f11-d4b9-4856-9abb-62bba20aae2a) Roar | When used, depletes enemy unit's movement (certain enemies not affected | 20 | Cat, Tiger |
-| ![Sol](https://github.com/user-attachments/assets/414a07e9-086a-4a45-b043-eda190b17ec5) Sol | (SKL)% Chance to restore HP for the amount of damage inflicted | 20 | Paladin, Valkyrie |
-| ![Stun](https://github.com/user-attachments/assets/7024af75-e113-475d-ad3f-144fe7f4439e) Stun | (SKL/2)% Chance to make enemy unit unable to move | 20 | Wyvern Lord, Falcon Knight, Princess Crimea |
-| ![Vortex](https://github.com/user-attachments/assets/173140ac-916c-4501-82e7-a86d5ed658e0) Vortex | Unit can a 1-2 range wind magic attack | 20 | Raven |
+| Skill | Description | CAP |
+|:-----|:-----|:-----:|
+| ![Aether](https://github.com/user-attachments/assets/e923e724-3df1-424f-8203-7c80cb6029dd) Aether | (SKL)% Chance to activate Sol followed by Luna | 20 |
+| ![Astra](https://github.com/user-attachments/assets/29ba7d64-976c-47f7-8464-90f748e76908) Astra | (SKL/2)% Chance to perform 5 hits for 50% damage | 20 |
+| ![Blessing](https://github.com/user-attachments/assets/4fd479cc-1f06-4182-808a-fdf472f869d2) Blessing | Restore HP to adjacent allied units at beginning of turn | 20 |
+| ![Boon](https://github.com/user-attachments/assets/adf09787-d4bc-4ece-88ad-4fe7122e1692) Boon | Heal adjacent allied units' status effects at beginning of turn | 20 |
+| ![Cancel](https://github.com/user-attachments/assets/ebcac388-fb5b-47b8-bfad-d42783c553a9) Cancel | (SKL)% Chance to negate damage | 20 |
+| ![Deadeye](https://github.com/user-attachments/assets/257016fe-e97b-4279-ad9a-2b096605459a) Deadeye | Doubles accuracy, and (SKL/2)% Chance to put enemy unit to sleep | 20 |
+| ![Flare](https://github.com/user-attachments/assets/593fed82-2792-477a-ae57-9aeb17acc0ab) Flare | (SKL)% Chance to halve enemy unit's RES | 20 |
+| ![Lethality](https://github.com/user-attachments/assets/928c7e73-cc6c-44c1-96cc-49770af85df0) Lethality | 50% Chance when dealing a critical hit to kill the enemy unit (certain enemies not affected) | 20 |
+| ![Luna](https://github.com/user-attachments/assets/63fcc155-916e-4d0c-9c0c-10d6cf8fa3f6) Luna | (SKL)% Chance to ignore enemy unit's defence | 20 |
+| ![Roar](https://github.com/user-attachments/assets/7b425f11-d4b9-4856-9abb-62bba20aae2a) Roar | When used, depletes enemy unit's movement (certain enemies not affected) | 20 |
+| ![Sol](https://github.com/user-attachments/assets/414a07e9-086a-4a45-b043-eda190b17ec5) Sol | (SKL)% Chance to restore HP for the amount of damage inflicted | 20 |
+| ![Stun](https://github.com/user-attachments/assets/7024af75-e113-475d-ad3f-144fe7f4439e) Stun | (SKL/2)% Chance to make enemy unit unable to move | 20 |
+| ![Vortex](https://github.com/user-attachments/assets/173140ac-916c-4501-82e7-a86d5ed658e0) Vortex | Unit can make a 2 range wind magic attack | 20 |
 
 ## Forge
 
@@ -1346,13 +645,6 @@ As a forewarning, Ike will always be Obligatory in all the chapters of the game,
 
 There is no achievement for completing the prologue, but there is one achievement here, [Tough Love](https://retroachievements.org/achievement/400730).
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460545.png">
-
-<big><pre>
-[Tough Love (2)](https://retroachievements.org/achievement/400730)
-_Have Mist scold you for not handling your sword properly_
-</pre></big>
-
 Simply open your inventory during your turn, select the Trainer and discard it. A cutscene will play, were Mist scolds you and gives back your sword. You'll get the achievement, and you'll also be an idiot.
 
 ## Chapter 1: The Battle Begins
@@ -1403,9 +695,6 @@ If the tutorial about villages is skipped: 4x ![Iron Sword](https://github.com/u
 | **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe |
 |:-----|:-----|
 
-| **Skills** | None |
-|:-----|:-----|
-
 #
 
 **Achievements**
@@ -1423,13 +712,6 @@ _Clear 'The Battle Begins'_
 Top right Building is impossible to save, so don't you bother trying to save it. For the top left Building, especially on hard, it requires one of the Knights to reach it in time before the bandits do. Send Titania there, as she can easily kill any bandit there by herself, making it safe to grab the Seraphic Robe. This can also make sure that Titania won't steal kills to other units so they get more EXP, but do use her if you feel like you're in danger (though if you are, consider using a Vulnerary). It's best to put Oscar and Ike at the center, while Boyd stays behind to kill the Fighter that is south, and then send him to the center when possible.
 
 The boss can be easily defeated by Titania, but consider sending Ike instead, so that he gets some EXP out of it. Seize the mansion after defeating Zawana, and you've cleared your first chapter and earned [Fresh Member of the Greil Mercenaries](https://retroachievements.org/achievement/394770).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460345.png">
-
-<big><pre>
-[Fresh Member of the Greil Mercenaries (2)](https://retroachievements.org/achievement/394770)
-_Clear 'The Battle Begins'_
-</pre></big>
 
 ## Chapter 2: Rescue
 
@@ -1475,9 +757,6 @@ Clear the chapter in 5 turns or less: 200 BEXP (-10 penalty for each extra turn)
 | **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe | ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing |
 |:-----|:-----|:-----|
 
-| **Skills** | None |
-|:-----|:-----| 
-
 #
 
 **Achievements**
@@ -1496,13 +775,6 @@ _Clear 'Rescue'_
 Many enemy units will move towards you at the beginning, and you now have one unit that is fragile and also important for your survival (Rhys, a Priest that can heal other units). Have the other units block the movement of the enemies to keep Rhys safe, and position them in a way so that Rhys can also heal them when needed (remember that he also gains EXP only when using staves). Titania will appear on turn 3 to the south of the map, near where you should be. Remember that you're better off making the others get EXP, and use her more to block other enemies, or in case someone is in danger of dying.
 
 As you move forward, make use of the thickest in the middle of the map to per chance avoid enemies attacks. Reaching the boss, have Ike killing him, but make sure to drag the boss away from the thicket. On hard difficulty, the boss moves if you're near his range, so use that to move him out of there. Killing all of the enemies will finish the chapter and earn you [Kidnapped!](https://retroachievements.org/achievement/394771).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460346.png">
-
-<big><pre>
-[Kidnapped! (2)](https://retroachievements.org/achievement/394771)
-_Clear 'Rescue'_
-</pre></big>
 
 ## Chapter 3: Pirates Aground
 
@@ -1558,9 +830,6 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 | **Equipment** | ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe | ![Thief Band](https://github.com/user-attachments/assets/e9a5c922-3325-445b-ab1f-42821ad1384d) Thief Band* |
 |:-----|:-----|:-----|
 
-| **Skills** | None |
-|:-----|:-----|
-
 <sub>*Available only on a completed game file</sub>
 
 #
@@ -1585,13 +854,6 @@ If you go past the green line on the map above, past the Building on the right, 
 Once you've made sure to talk with Marcia, simply defeat all of the enemies on the map to get the EXP to your units, and then defeat the boss, with either Ike or Titania. The boss this time has and Hand Axe, letting him attack from a distance of 2 spaces. Just be aware of that if Ike needs to heal.
 
 Killing the boss will end the chapter and get you the achievement [Sea Scum](https://media.retroachievements.org/Badge/460347.png).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460347.png">
-
-<big><pre>
-[Sea Scum (3)](https://retroachievements.org/achievement/394772)
-_Clear 'Pirates Aground'_
-</pre></big>
 
 ## Chapter 4: Roadside Battle
 
@@ -1639,9 +901,6 @@ Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/
 | **Equipment** | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary |
 |:-----|:-----|:-----|
 
-| **Skills** | None |
-|:-----|:-----|
-
 #
 
 **Achievements**
@@ -1663,13 +922,6 @@ Because of the large number of enemies and you now having 2 units that are fragi
 The boss this time around is an armored unit. They have higher defence but low resistance, which means they're vulnerable to magic. Ike can kill him by using the Regal Sword, which grants him effective damage against Knights and Armored units. You can also take him down with Titania (which is a waste), or by using Soren, though the boss has a Javelin, which can be a bit dangerous for him and his 2 defence.
 
 Killing the boss will finish the chapter and give you the achievement [The War Begins](https://media.retroachievements.org/Badge/460348.png), however you should try to kill all the enemies here with the units that you want to build up, as there is a good amount of EXP here.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460348.png">
-
-<big><pre>
-[The War Begins (5)](https://retroachievements.org/achievement/394773)
-_Clear 'Roadside Battle'_
-</pre></big>
 
 ## Chapter 5: Flight!
 
@@ -1724,9 +976,6 @@ Same reinforcement as the previous one.
 | **Equipment** | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon |
 |:-----|:-----|:-----|:-----|
 
-| **Skills** | None |
-|:-----|:-----|
-
 #
 
 **Achievements**
@@ -1765,23 +1014,7 @@ The boss is to the south, where there are many enemies, plus most of the reinfor
 
 First and foremost, kill all the enemies right outside the gate. When their numbers are low enough, you can send Titania outside with an Hand Axe or Javelin, so that she can take care of the Archers that are around the area while also taking care of some Soldiers. Only thing to worry about would be the Sword Knight and the two Myrmidons besides the boss, so make sure to take from Gatrie the Steel Lance and give it to Titania, so that she won't be at a disadvantage. If you're worried that she can die, you can also give her an Elixir that you should've gotten in Chapter 3: Pirates Aground. After Titania has killed the boss, send her back to safety with the other units.
 
-When you've defended the point until the last turn, if you've killed Dakova, you should get the achievement [Dakova the Slain](https://retroachievements.org/achievement/394775).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460350.png">
-
-<big><pre>
-[Dakova the Slain (5)](https://retroachievements.org/achievement/394775)
-_Clear 'Flight!' after killing Dakova_
-</pre></big>
-
-Of course, you'll also get the achievement for finishing the chapter, [Into the Mist](https://retroachievements.org/achievement/394774).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460349.png">
-
-<big><pre>
-[Into the Mist (5)](https://retroachievements.org/achievement/394774)
-_Clear 'Flight!'_
-</pre></big>
+When you've defended the point until the last turn, if you've killed Dakova, you should get the achievement [Dakova the Slain](https://retroachievements.org/achievement/394775). Of course, you'll also get the achievement for finishing the chapter, [Into the Mist](https://retroachievements.org/achievement/394774).
 
 ## Chapter 6: A Brief Diversion
 
@@ -1865,21 +1098,7 @@ The boss this time around is an Halberdier, a promotion of the Soldier class. It
 
 When you've cleared this map by making Ike escape, you'll get [Escaping the Homeland](https://retroachievements.org/achievement/394776).
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460351.png">
-
-<big><pre>
-[Escaping the Homeland (5)](https://retroachievements.org/achievement/394776)
-_Clear 'A Brief Diversion'_
-</pre></big>
-
-Also, if you're playing on Hard difficulty, you'll also earn [A Hard March Towards the South](https://retroachievements.org/achievement/394777).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460352.png">
-
-<big><pre>
-[A Hard March Towards the South (25)](https://retroachievements.org/achievement/394777)
-_Clear all chapters up to 'A Brief Diversion' on Hard difficulty and begin your march towards Gallia_
-</pre></big>
+If you're playing on Hard difficulty, you'll also earn [A Hard March Towards the South](https://retroachievements.org/achievement/394777).
 
 ## Chapter 7: Shades of Evil
 
@@ -1944,9 +1163,6 @@ Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, 
 | **Equipment** | ![Elfire Tome](https://github.com/user-attachments/assets/3ac5eff0-b816-46dc-a7fa-13f394fa41f3) Elfire | ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band* |
 |:-----|:-----|:-----|
 
-| **Skills** | None |
-|:-----|:-----|
-
 <sub>*Available only on a completed game file</sub>
 
 #
@@ -1978,23 +1194,9 @@ This will be especially important in future maps that have Thieves, as some achi
 
 Before the thief appears, Mia, a Myrmidon, will appear on the right side of the map as a green unit. She will try to move in the current Ike's location by herself to talk with him and auto-recruit herself. For convenience sake, put Ike near to where she will appear, so that she'll be available right away on the next turn and not have you waste an action on Ike. This can also let you move Ike towards the room near there to kill the Fighter in there and then the Soldier to get the Key and grab the Chest with an Armorslayer in it. Recruiting Mia will also get you the achievement [Heya, Boss!](https://retroachievements.org/achievement/394822).
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460418.png">
-
-<big><pre>
-[Heya, Boss! (2)](https://retroachievements.org/achievement/394822)
-_Recruit Mia_
-</pre></big>
-
 The boss of this map, Baulmer, will appear only when you cross the orange line on the map. He won't move from where he is, but he is guarded by 2 Myrmidons, a Knights, and a Priest, on top of the 2 Knights in front and another 2 appearing to the left. However, Shinon and Gatrie will also appear on the map, outside of the room with the 2 Chests. Gatrie especially will be very useful to block the entrance, while Shinon can kill the Soldier in the room, grab the key and open the Chests, or go down and help the other units in killing the rest of the enemies.
 
 After taking care of all the enemies carefully, you can go and kill the boss. Make sure that the units have enough HP to take another hit next turn, especially Ike with his low RES, and to remember to use ranged weapons anyway, like the Short Spear or the Hand Axe, or Shinon's Bows. After killing every enemy on the map, there will be some cutscenes, and then you'll earn the achievement, [Reunited](https://retroachievements.org/achievement/394821).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460353.png">
-
-<big><pre>
-[Reunited (5)](https://retroachievements.org/achievement/394821)
-_Clear 'Shades of Evil'_
-</pre></big>
 
 ## Chapter 8: Despair and Hope
 
@@ -2061,9 +1263,6 @@ Mercenaries: 6 + 1 (Ilyana, upon being recruited)
 | **Equipment** |  ![Steel Lance](https://github.com/user-attachments/assets/538adfd3-28bd-4c85-ab77-5be90ff213d1) Steel Lance | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear | ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band* |
 |:-----|:-----|:-----|:-----|
 
-| **Skills** | None |
-|:-----|:-----|
-
 <sub>*Available only on a completed game file</sub>
 
 #
@@ -2101,23 +1300,9 @@ You want Ike as high level as possible, so that he survives all 8 turns. It does
 
 As far as strategy goes, you just either skip your turn, or make him use a Vulnerary everytime he is missing 1/3 of HP. Like mentioned before, it doesn't matter if he kills anybody, and unequipping his weapon would also make sure nobody attacks him twice too, besides not using his weapons. At the end of turn 8, if Ike survies, you'll earn the achievement [Hero Training](https://retroachievements.org/achievement/394825).
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460357.png">
-
-<big><pre>
-[Hero Training (10)](https://retroachievements.org/achievement/394825)
-_Clear 'Despair and Hope' using only Ike_
-</pre></big>
-
 After being done with this, you can reload your save to do the map the normal way and recruit Ilyana. If you have, somehow, recruited Ilyana with just Ike, then you're technically done here, but it is suggested to do it the normal way, because you'll get much more EXP to your units this way (plus Ike won't be able to promote until Chapter 18).
 
-Among the enemy units, there is Ilyana, to the north of the map. She will move towards Ike, but she won't attack him (or anybody else), even if she's an enemy unit, and if you talk to her, she will joing you. You need to decrease the number of enemies to the left side as fast as possible, so that she can reach Ike. Put Ike and Boyd in front of the left entrance, so that they are positioned safely enough to get heals by Rhys and letting them attack all the enemies together. Boyd should be given an Hand Axe to be able to attack from distance, while Ike should use his Regal Sword or Armorslayer to take care of the Knights. Once you see an opportunity to talk to Ilyana, do so, and on recruitment you'll get the achievement, [Merchant Mercenary (5)](https://retroachievements.org/achievement/394826). Also, make sure she moves to safety.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460421.png">
-
-<big><pre>
-[Merchant Mercenary (5)](https://retroachievements.org/achievement/394826)
-_Recruit Ilyana_
-</pre></big>
+Among the enemy units, there is Ilyana, to the north of the map. She will move towards Ike, but she won't attack him (or anybody else), even if she's an enemy unit, and if you talk to her, she will joing you. You need to decrease the number of enemies to the left side as fast as possible, so that she can reach Ike. Put Ike and Boyd in front of the left entrance, so that they are positioned safely enough to get heals by Rhys and letting them attack all the enemies together. Boyd should be given an Hand Axe to be able to attack from distance, while Ike should use his Regal Sword or Armorslayer to take care of the Knights. Once you see an opportunity to talk to Ilyana, do so, and on recruitment you'll get the achievement, [Merchant Mercenary](https://retroachievements.org/achievement/394826). Also, make sure she moves to safety.
 
 As this is a defence chapter, you need to defend the other entrances so that enemies won't run you over. For the right side, Oscar would be best, even if he can't kill the Knights, if you put him right in front of the stairs he won't be attacked by two enemies at a time (excluding the one archer with a Longbow, but it won't do that much to him). For the lower path, you can put either Boyd or Titania. If you put Titania, you would also have a chance to defeat all the Knights down there, and even go after the Priest and the Boss with an Hammer to grab their items, though it is not necessary to do.
 
@@ -2198,9 +1383,6 @@ Mercenaries: 8 + 2 (Mist and Rolf, recruited in the first turn) + 1 (Marcia, upo
 | **Equipment** | ![Venin Axe](https://github.com/user-attachments/assets/62ff87aa-3847-48da-8a23-062cbf8b9186) Venin Axe |
 |:-----|:-----|
 
-| **Skills** | None |
-|:-----|:-----|
-
 ![Small_portrait_kotaff_fe09](https://github.com/user-attachments/assets/e1b444c2-643c-4f91-8c77-c6f239b95825) Kotaff
 
 | **Halberdier Lv 3** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
@@ -2242,13 +1424,6 @@ The "boss", Nedata, is very tanky and also kind of strong, so make sure to have 
 
 On turn 3, Marcia will appear again to the right side of the map (if you have talked to her in Chapter 3). You don't really need to go after her, as she will just try to move to Ike and recruit herself by talking to him by herself. Let her do so, and you'll get the following achievement, [On Wings](https://retroachievements.org/achievement/394828).
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460423.png">
-
-<big><pre>
-[On Wings (5)](https://retroachievements.org/achievement/394828)
-_Recruit Marcia_
-</pre></big>
-
 For the south part of the map, send there Titania and Oscar, since they both can't do much north due to the terrain, also Boyd if you did not bring him north, considering he can weild a Hammer if he levels up his Axe level and can help to kill the Knights and the Soldiers. Also have them be accompanied by a healer, so that they can survive better.
 
 Make sure to not go through the red line unless you're sure to be ready. Have both Titania and Oscar with spears blocking the way, near the tree, so that they can respond to the Myrmidons that will appear. If needed, when finished with the top part of the map, you can take your time to reposition everyone south, if needed.
@@ -2256,13 +1431,6 @@ Make sure to not go through the red line unless you're sure to be ready. Have bo
 The actual boss, Kotaff, has a Knight Killer, which he can easily kill Titania with it. The boss does not move, so you can just attack him from the distance to take less damage. Since he has the Knight Killer equipped, one thing you can do is have Titania and Oscar attack with Javelins or Hand Axes, and reposition them away from his Javelin's attack range. This way, he'll be stuck with the Knight Killer, with no possibility to counterattack. Because of this, Soren and Ilyana can safely attack him, as long as you do rescue or push them away from the boss.
 
 When defeated, have Ike seize the point to finish the map. You'll also earn [Pirates!](https://retroachievements.org/achievement/394827).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460422.png">
-
-<big><pre>
-[Pirates! (5)](https://retroachievements.org/achievement/394827)
-_Clear 'Gallia'_
-</pre></big>
 
 ## Chapter 10: Prisoner Release
 
@@ -2335,9 +1503,6 @@ Beginning of Chapter: 20.000 Gold\
 | **Equipment** | ![Steel Blade](https://github.com/user-attachments/assets/2adebfd7-ec12-4589-97b7-ce19d318be98) Steel Blade | ![Steel Lance](https://github.com/user-attachments/assets/75942ca5-6777-49f4-bf37-69c0fc5358ef) Steel Lance | ![Master Seal](https://github.com/user-attachments/assets/04fb6c6c-bc66-4c7e-827c-1a8d5735f6c1) Master Seal |
 |:-----|:-----|:-----|:-----|
 
-| **Skills** | None |
-|:-----|:-----|
-
 #
 
 **Achievements**
@@ -2368,13 +1533,6 @@ _Clear 'Prisoner Release' without alarming the guards_
 **Guide**\
 Before entering the actual map, you'll meet Volke. You'll get the choice to request his services or to refuse him. The option to discuss this with your allies is just an extra cutscene that doesn't contribute to anything. Accept the offer to make him join you. At the end of the chapter, you're also needed to confirm again if you want him in the group indefinitely, to you'll want to also aswer yes. You will get the achievement [A Classic Profession](https://retroachievements.org/achievement/394831).
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460363.png">
-
-<big><pre>
-[A Classic Profession (1)](https://retroachievements.org/achievement/394831)
-_Hire Volke_
-</pre></big>
-
 This chapter's Bonus EXP requirement consists on never ever being seen by any of the enemy Soldiers that are patrolling the map. To not be seen by the enemy, your units need to not be in the attack range of any of the Soldiers at the end of your turn, including also any allied unit on the map (green or yellow). 
 
 Technically speaking, you can just put Ike in the map, alongside a mounted unit, and transport him to the escape point, and that would qualify you for the Bonus EXP and also for the achievement. However, this strategy can change a lot if you also want the recruitable units and the items present on the map, also based on what characters you have available and how strong they are.
@@ -2394,19 +1552,11 @@ Requirements:
 Always highlight the Soldiers' attack range, or count 7 spaces of distance from them.\
 Have patience, and if you need to do anything, calculate the Soldiers' positioning and where they can move, and act accordingly.\
 
-
 When you've successfully completed this chapter in stealth, you'll get the achievement [Solid Ike](https://retroachievements.org/achievement/394830).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460425.png">
-
-<big><pre>
-[Solid Ike (10)](https://retroachievements.org/achievement/394830)
-_Clear 'Prisoner Release' without alarming the guards_
-</pre></big>
 
 As per the non-stealth option, it is not generally suggested, as the BEXP can be very useful to your units. When you get discovered, a good number of enemy units will appear in all the entrances of the map. The reinforcement behind you can put some units in danger, depending on their positioning at the beginning. Position them while keeping this in mind, and take care of the enemies behind you first. Then move up to the escape point, while taking care of the other enemies, recruiting and carrying the prisoners with your mounted units, and opening chests with Volke. With this option, you can get the maximum amount of BEXP for the shortest turns taken to complete the chapter, even if it'll be lesser than the stealth option.
 
-When Ike escapes through the escape point, wether in stealth or not, you'll get [Pressured Shoulders](https://retroachievements.org/achievement/394829).
+When Ike escapes through the escape point, whether in stealth or not, you'll get [Pressured Shoulders](https://retroachievements.org/achievement/394829).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460424.png">
 
@@ -2455,9 +1605,6 @@ When viewing the base conversation "Man": ![Laguzslayer](https://github.com/user
 **Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) Mackoya: ![Master Seal](https://github.com/user-attachments/assets/8b1e3817-d76d-450f-847a-3942e5ba0d28) Master Seal
 
-**Notable Steals**\
-![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) Mackoya: ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer
-
 #
 
 **Enemy Reinforcements**\
@@ -2479,9 +1626,6 @@ When viewing the base conversation "Man": ![Laguzslayer](https://github.com/user
 
 | **Equipment** | ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer | ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Iron Bow | ![Master Seal](https://github.com/user-attachments/assets/04fb6c6c-bc66-4c7e-827c-1a8d5735f6c1) Master Seal |
 |:-----|:-----|:-----|:-----|
-
-| **Skills** | None |
-|:-----|:-----|
 
 ![Small_portrait_black_knight_fe09](https://github.com/user-attachments/assets/a2a28c4e-a4e3-424d-9a14-29865d66f3eb) Black Knight
 
@@ -2524,13 +1668,6 @@ On the other side of the right-most bridge of the map, there is Zihark, a Myrmid
 
 Once you recruit him, you'll earn the achievement [United We Stand](https://retroachievements.org/achievement/394840).
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460471.png">
-
-<big><pre>
-[United We Stand (5)](https://retroachievements.org/achievement/394840)
-_Recruit Zihark_
-</pre></big>
-
 As you approach the boss, beware of his attack range. The moment one of your units gets in his attack range, the Black Knight will appear. Needless to say to stay away from there the Black Knight appears. Make sure nobody is near when approaching the boss.
 
 There is also Jill and some Wyvern Riders that'll appear on turn 5. Jill needs to survive this chapter so that you can recruit her in the next one, so avoid confrontation with her as possible.
@@ -2538,13 +1675,6 @@ There is also Jill and some Wyvern Riders that'll appear on turn 5. Jill needs t
 Agains the boss, Mackoya, you need to bait his attack with the Bow with one of your most defensive units, then just kill him on your next turn, with something like a Poleaxe or anything really. If he attacks with either Bow or Sword, take in consideration which one he used, and respond with any attack he won't be able to respond, to safely kill him. Make sure that the Laguz units are not near him, because of his Laguzslayer potentially killing them. If he attacks with the Bow, you can technically steal his Laguzslayer, if Volke
 
 Your only obstacle will be a Knight guarding the Arrive point with a Javelin. Once you have taken care of him, reach the point with anybody, and you'll clear the chapter. This will also earn you the achievement [Ignorance Is Bliss](https://retroachievements.org/achievement/394839).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460426.png">
-
-<big><pre>
-[Ignorance Is Bliss (5)](https://retroachievements.org/achievement/394839)
-_Clear 'Blood Runs Red'_
-</pre></big>
 
 ## Chapter 12: A Strange Land
 
@@ -2581,9 +1711,6 @@ Mercenaries: 10 + 1 (Jill, upon being recruited)
 ![F-White](https://github.com/user-attachments/assets/29212838-69d0-4dad-8f17-5b4d9d45a286) Raven: ![Coin](https://github.com/user-attachments/assets/1591e586-9abb-4b19-a4e5-d5b58741e371) Coin\
 ![G-White](https://github.com/user-attachments/assets/4c2f7bb8-39a2-47fc-9861-6dd0b794621a) Raven: ![Secret Book](https://github.com/user-attachments/assets/76098eb4-1868-467a-9068-20db839b2eb0) Secret Book\
 ![H-White](https://github.com/user-attachments/assets/cad69094-c294-48ac-bdc1-04dd18ab956b) Raven: ![Seraph Robe](https://github.com/user-attachments/assets/b96419ee-6c2f-45ca-bc76-b36690a067d3) Seraph Robe
-
-**Notable Steals**\
-![B-Red](https://github.com/user-attachments/assets/3ee03753-9c02-414b-81ce-523e50716e70) Seeker: ![Elixir](https://github.com/user-attachments/assets/a570ffe9-3bff-4b52-8b1d-2dc1e3b79bff) Elixir
 
 #
 
@@ -2656,37 +1783,16 @@ _Clear 'A Strange Land'_
 **Guide**\
 Before starting the chapter, if you go to the base conversations and select "Boy", you'll encounter Sothe as a stowaway in your ship. Accept to take him with you to recruit him. This will also get you the achievement, [Stowaway](https://retroachievements.org/achievement/394891).
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460473.png">
-
-<big><pre>
-[Stowaway (1)](https://retroachievements.org/achievement/394891)
-_Recruit Sothe_
-</pre></big>
-
 As for the map itself, you'll have only so much space to move your units around and to set up a defence against the waves of Ravens. Put in front anyone who has solid HP and DEF, preferably with enough SPD to not get attacked two times by the Ravens. Put in the back of these units anyone who is fragile or who can attack from distance (especially those who are effetive against flying units, depending on who you got).
 
 On turn 3, Jill will appear in the down-left corner of the map. You don't have to worry about her being in danger, since she has the Laguzguard, cutting the damage the Ravens by half. Jill will try to approach Ike to talk to him. Make sure to not put Ike right on the edge of the boat, or Jill may be unable to reach Ike, due to Jill being on a lower elevation than Ike. When Jill has spoken to Ike, or viceversa, you'll recruit her, and earn the achievement [Laguz Hunter](https://retroachievements.org/achievement/394892).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460474.png">
-
-<big><pre>
-[Laguz Hunter (2)](https://retroachievements.org/achievement/394892)
-_Recruit Jill_
-</pre></big>
 
 > [!WARNING]
 > Remember that you need both Jill and Mist support up to level A before chapter 20, for the achievement [What Side Are You On](https://retroachievements.org/achievement/406780) (also requires to be playing on Hard Difficulty).
 
 The Ravens and the Boss can all be killed as early as turn 9, as long as you keep your units healthy and position them in defensively. However, there are other Ravens that can appear on later turns, most of them holding items that can be useful to you. If you are interested in getting these items, it is suggested to kill the boss (because of the Demiguard, he is not so bad to deal with), then keep at the least one Raven alive by not attacking it and unequipping any weapons, no to counterattack it on enemy phase. When the next wave of Ravens appears, kill that Raven (unless it detransformed, then leave it be), and kill the other Ravens. Do this until you've grabbed all the items.
 
-When no enemies are present, the map will be cleared. You'll also get the achievement [Helping Hand](https://retroachievements.org/achievement/394890).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460472.png">
-
-<big><pre>
-[Helping Hand (5)](https://retroachievements.org/achievement/394890)
-_Clear 'A Strange Land'_
-</pre></big>
+When all the enemies are defeated, the map will be cleared. You'll also get the achievement [Helping Hand](https://retroachievements.org/achievement/394890).
 
 ## Chapter 13: A Guiding Wind
 
@@ -2811,13 +1917,6 @@ If you are able to get Ike to the Defence Point, just let him stand there, and u
 
 When you've cleared the chapter, you'll be getting the achievement [The True Lord of Begnion](https://retroachievements.org/achievement/394895), together with the other clear the chapter achievements.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460475.png">
-
-<big><pre>
-[The True Lord of Begnion (10)](https://retroachievements.org/achievement/394895)
-_Clear 'A Guiding Wind' selecting only Ike during the battle preperations_
-</pre></big>
-
 One other achievement can be done before getting into the chapter, [Pushed by the Storm](https://retroachievements.org/achievement/394894).
 
 Ike by itself is not able to reach Astrid, so you'll need to push Ike closer to her with any unit that is capable of pushing him. All you need, is someone that pushes Ike to the right, in front of the bridge, and then either Mordecai with his Smite ability (pushes by 2 blocks), or 2 units that can push him constantly on the bridge.
@@ -2829,13 +1928,6 @@ Ike by itself is not able to reach Astrid, so you'll need to push Ike closer to 
 With just these pushes, you should be able to move Ike to Astrid, recruiting her by talking to her, and then recruit Gatrie by talking to him with Astrid. I suggest using Mordecai, so that you don't have to rely on one extra unit to push Ike, and can possibly play the map still.
 
 If you think you need to play the map proprebly after this, then reload the save before starting the map. When you've recruited both Astrid and Gatrie, you'll earn [Pushed by the Storm](https://retroachievements.org/achievement/394894).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460431.png">
-
-<big><pre>
-[Pushed by the Storm (5)](https://retroachievements.org/achievement/394894)
-_Recruit Astrid & Gatrie on the first turn during 'A Guiding Wind'_
-</pre></big>
 
 For the map itself, you're aiming to not make any enemy unit reach the defence point, especially the Ravens who can immediately reach it by turn 3 if you don't block their way and get rid of them. Your mounted units, especially the flying ones, can be very useful in this map, with their high movement, making it possible to reach the enemies as soon as possible.
 
@@ -2849,32 +1941,9 @@ There are a good number of treasures on the map, and the Ravens will start prior
 
 One thing that can be done here, after you've eliminated all the enemies, and if you're interested in more EXP, is to leave one of these chests alone (preferably blocked by your units), and let the Ravens try to approach them. They won't try to attack you, but they can try to steal items from you, if they have higher SPD than your unit. Take this moment to kill them and get some EXP from them. On the last turn, you may open the chest and end the Chapter.
 
-When clearing the Chapter, if you've opened all the chests before the Ravens, you'll earn [Shiny!](https://retroachievements.org/achievement/394898).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460476.png">
-
-<big><pre>
-[Shiny! (10)](https://retroachievements.org/achievement/394898)
-_Obtain all treasures during 'A Guiding Wind' in one session and clear the chapter without having an enemy open any_
-</pre></big>
-
-Just clearing the chapter, you'll earn [Begnion Beginnings](https://retroachievements.org/achievement/394893)
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460369.png">
-
-<big><pre>
-[Begnion Beginnings (5)](https://retroachievements.org/achievement/394893)
-_Clear 'A Guiding Wind'_
-</pre></big>
+Just clearing the chapter, you'll earn [Begnion Beginnings](https://retroachievements.org/achievement/394893). If you've opened all the chests before the Ravens, you'll earn [Shiny!](https://retroachievements.org/achievement/394898).
 
 If you clear the chapter on Hard Mode, you'll also earn [Halfway through a Hard Journey](https://retroachievements.org/achievement/394899).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460477.png">
-
-<big><pre>
-[Halfway through a Hard Journey (25)](https://retroachievements.org/achievement/394899)
-_Clear 'A Guiding Wind' on Hard difficulty and make your way into Begnion_
-</pre></big>
 
 ## Chapter 14: Training
 
@@ -2934,9 +2003,6 @@ Mercenaries: 13 + 1 (Makalov, upon being recruited)
 | **Equipment** | ![Killer Axe](https://github.com/user-attachments/assets/f3d4da93-134d-47d6-8444-abfb9e6a01f1) Killer Axe | ![Vulnerary](https://github.com/user-attachments/assets/b18a885b-d7d9-479e-90ad-9fa91f3cf6b7) Vulnerary |
 |:-----|:-----|:-----|
 
-| **Skills** | None |
-|:-----|:-----|
-
 #
 
 **Achievements**
@@ -2962,25 +2028,11 @@ If you're playing on Hard Mode, this map will have Fog of War, and will again re
 
 To the top-left side of the map is Makalov, who can be recruited with Marcia, but can also attack her when in range. Make sure that you are out of his range to not make him attack, and that anybody in his range won't accidentally kill him. Consider also killing some of the enemies near him, if you want to be safe. Once recruited with Marcia, you'll earn [Stupid Brother](https://retroachievements.org/achievement/394902).
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460375.png">
-
-<big><pre>
-[Stupid Brother (5)](https://retroachievements.org/achievement/394902)
-_Recruit Makalov_
-</pre></big>
-
 The boss is surrounded by some units, and will even call for reinforcement two Tigers. You don't have to worry about the Tigers, because they won't move even if attacked. The boss will also not move, so first take care of all the other units in his vicinity. If you want, you can kill the Tigers for some EXP, by either using anything effective against them (Laguz weapons, Fire), or by attacking them from a distance.
 
 The boss himself can be very dangerous due to having very high critical chance, both from his Killer Axe and his Berserker class. You're better off using any unit that can attack from the distance to kill him. Mages will deal more damage to him, because of his low RES, but Bows can work too.
 
 Once the boss is killed, the chapter will end, and will earn you [Sniffing the Truth](https://retroachievements.org/achievement/394901).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460478.png">
-
-<big><pre>
-[Sniffing the Truth (5)](https://retroachievements.org/achievement/394901)
-_Clear 'Training'_
-</pre></big>
 
 ## Chapter 15: The Feral Frontier
 
@@ -3022,7 +2074,7 @@ All Treasures requires any unit to step on the designated zone of the items for 
 ![7-White](https://github.com/user-attachments/assets/468dac9f-b2f5-4149-9b8b-14115353e4c7) Sand: ![Boots](https://github.com/user-attachments/assets/2f8bcb33-0473-4070-88a8-207c0df51657) Boots\
 ![8-White](https://github.com/user-attachments/assets/636a9681-b8ac-447e-97c9-0b16e187d223) Sand: ![Statue Fragment](https://github.com/user-attachments/assets/fab0f634-0a13-4ea3-a3e0-4aca01df27fa) Statue Fragment\
 ![9-White](https://github.com/user-attachments/assets/a825824a-a9f3-488d-924d-65fc6ed39201) Sand: ![White Gem](https://github.com/user-attachments/assets/ab088880-018f-45bc-9b58-30e3442367c6) White Gem\
-![S - Green](https://github.com/user-attachments/assets/ebe21971-f5bc-4201-aff1-939a5e28e767) Sand: ![Vague Katti](https://github.com/user-attachments/assets/29003714-b848-414f-a804-5b4ab3876d96) Vague Katti (if anyone besides Lethe or Mordecai walks on this tile)
+![S-Green](https://github.com/user-attachments/assets/ebe21971-f5bc-4201-aff1-939a5e28e767) Sand: ![Vague Katti](https://github.com/user-attachments/assets/29003714-b848-414f-a804-5b4ab3876d96) Vague Katti (if anyone besides Lethe or Mordecai walks on this tile)
 
 #
 
@@ -3036,9 +2088,6 @@ All Treasures requires any unit to step on the designated zone of the items for 
 
 | **Equipment** | ![Claw (Tiger)](https://github.com/user-attachments/assets/df461ba8-7685-4874-9d53-c737172fcf11) Claw | ![Demi Band](https://github.com/user-attachments/assets/95af8a22-3f95-4fa7-812b-dedcd7b3e2ba) Demi Band |
 |:-----|:-----|:-----|
-
-| **Skills** | None |
-|:-----|:-----|
 
 #
 
@@ -3079,13 +2128,6 @@ It is not suggested to do everything in one go here, as that would require units
 
 To recruit Stefan, you need to move either Lethe or Mordecai to the green space to the top-right of the map, triggering an encounter with him. You can not drop either of them in the space, they need to move in that space for the scene to happen. If you were to move anyone else in that space, you will only get his weapon, the Vague Katti. After the scene, you'll recruit him, and earn the achievement [Hidden Swordsmaster](https://retroachievements.org/achievement/394907).
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460509.png">
-
-<big><pre>
-[Hidden Swordsmaster (5)](https://retroachievements.org/achievement/394907)
-_Recruit Stefan_
-</pre></big>
-
 The treasure in the map is all in the sand. In order to find them, a unit needs to move in that space where the item is located. It is not guaranteed to find them immediately, and may take different tries, unless using a Thief/Assassin, who are guaranteed to always find the treasure in the sand. It doesn't matter which one you use, however, Volke is the more resistant and can take or dodge any hits from the enemies, while Sothe can be risky if he has no levels on him. Unless you absolutely want to do everything in one go, you are better off killing all of the Laguz, locate the items (recruit Stefan meanwhile), and clear the map, so that you can get both [Is That an OSRS Reference?](https://retroachievements.org/achievement/394906) and [Hidden Swordsmaster](https://retroachievements.org/achievement/394907) safely.
 
 If you've got these achievements, reload the save. This time will be for [Freedom and Peace](https://retroachievements.org/achievement/394905). While doing this, you may also grab some items you're interested and also recruit Stefan. You at the least would want to get the Guard skill, the Boots, and the Physic.
@@ -3109,36 +2151,13 @@ If your units are damaged, always use a Vulnerary.\
 It is better to move Marcia (while transporting Soren) to the left side of the map, so that it is less probable to be blocked by the enemies (though it may still happen).\
 When you've found all the items and recruited Stefan, send Marcia and Soren to defeat Muarim. You may need to use some BEXP to make them stronger, if need be. \
 
-Simply clearing the map will earn you [Desert Classic](https://retroachievements.org/achievement/394904).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460479.png">
-
-<big><pre>
-[Desert Classic (10)](https://retroachievements.org/achievement/394904)
-_Clear 'The Feral Frontier'_
-</pre></big>
-
-If you are able to defeat Muarim, without killing any other Laguz on the map, you will earn [Freedom and Peace](https://retroachievements.org/achievement/394905).
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460508.png">
-
-<big><pre>
-[Freedom and Peace (10)](https://retroachievements.org/achievement/394905)
-_Clear 'The Feral Frontier' while not killing any Laguz_
-</pre></big>
-
 If you are able to find all of the hidden treasures in the map, you will also earn [Is That an OSRS Reference?](https://retroachievements.org/achievement/394906).
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460438.png">
-
-<big><pre>
-[Is That an OSRS Reference? (10)](https://retroachievements.org/achievement/394906)
-_Clear 'The Feral Frontier' after obtaining all the desert treasures_
-</pre></big>
+Simply clearing the map will earn you [Desert Classic](https://retroachievements.org/achievement/394904). If you are able to defeat Muarim, without killing any other Laguz on the map, you will earn [Freedom and Peace](https://retroachievements.org/achievement/394905).
 
 ## Chapter 16: The Atonement
 
-![Map 16](https://github.com/user-attachments/assets/7eb97840-6de4-4ac0-bf6c-1e21cf340efe)
+![Map 16](https://github.com/user-attachments/assets/3215b7a0-3a20-4c63-a1c6-0f69317c9846)
 
 #
 
@@ -3179,9 +2198,6 @@ When viewing the base conversation "Stefan", and selecting "Yes": ![Occult Scrol
 ![B-White](https://github.com/user-attachments/assets/1fb7e34a-058f-4151-b874-b2d9668abcfc) Halberdier: ![Chest Key](https://github.com/user-attachments/assets/7ebedfb9-e2ef-412b-88d1-92312587bc16) Chest Key\
 ![C-White](https://github.com/user-attachments/assets/98dc796c-dfc3-4c23-a1af-c2e949ae8c75) Archer: ![Chest Key](https://github.com/user-attachments/assets/8efc3bc6-f13e-45a1-b265-9119ee39c99b) Chest Key
 
-**Notable Steals**\
-![D-White](https://github.com/user-attachments/assets/169c12f9-0c2d-4ac2-8a9e-38ca726c330c) Fighter: ![Hand Axe](https://github.com/user-attachments/assets/34df2688-90a6-42d6-803f-e1ff1ca29cf8) Hand Axe
-
 #
 
 **Enemy Reinforcements**\
@@ -3210,9 +2226,6 @@ When viewing the base conversation "Stefan", and selecting "Yes": ![Occult Scrol
 | **Equipment** | ![Spear](https://github.com/user-attachments/assets/d727700a-0e02-42ae-a810-8581ae232782) Spear |
 |:-----|:-----|
 
-| **Skills** | None |
-|:-----|:-----|
-
 #
 
 **Achievements**
@@ -3238,13 +2251,6 @@ You need to get to the left side of the map as fast as possible, before the Thie
 
 Recruiting him will also earn you the achievement [Polite and Well Mannered!](https://retroachievements.org/achievement/394909)
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460381.png">
-
-<big><pre>
-[Polite and Well Mannered! (5)](https://retroachievements.org/achievement/394909)
-_Recruit Devdan_
-</pre></big>
-
 Before opening the doors with Volke, make sure to have some units near him who can still move, this way you can immediately deal with the enemies inside (and possibly don't risk Volke dying).
 
 The middle of the map can be tricky if you don't mind the enemy's attack range. Use your most defensive units to attract the Knight's attention on them, then when defeated send a cavelier to defeat the mage, making sure to not be too close to the enemy units near the boss.
@@ -3254,13 +2260,6 @@ One important thing here: make sure to get the Full Guard item! This item will p
 Kimaarsi's Spear can be dangerous for your Mages, so instead make someone with high defence attack.
 
 After killing the boss, have Ike seize the objective, once you've also opened all the chests in the map (especially the one with Full Guard). You'll finish the chapter, and also earn [Suspicious Bishop](https://retroachievements.org/achievement/394908)
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460510.png">
-
-<big><pre>
-[Suspicious Bishop (5)](https://retroachievements.org/achievement/394908)
-_Clear 'The Atonement'_
-</pre></big>
 
 ## Chapter 17: Day Breaks
 
@@ -3324,7 +2323,7 @@ Once you've defeated all of the enemies, you'll proceed to Stage 2.
 
 ### Stage 2
 
-![Map 17-2](https://github.com/user-attachments/assets/f1dc5383-0381-49cf-a364-e747fa79d84b)
+![Map 17-2](https://github.com/user-attachments/assets/c7ba91cc-04f8-48ff-892e-1a2cf8ba463d)
 
 #
 
@@ -3350,9 +2349,6 @@ x20 Army
 
 **Enemy Drops**\
 ![A-White](https://github.com/user-attachments/assets/0be4ddef-f20f-42a1-b6e2-84c6cde12aaf) Axe Knight: ![Poleaxe](https://github.com/user-attachments/assets/5cc6e87e-a152-4e2c-922f-c4bf602264f6) Poleaxe
-
-**Notable Steals**\
-![B-White](https://github.com/user-attachments/assets/f7fe2343-cd2e-4328-8866-8e50f15f086f) Priest: ![Physic](https://github.com/user-attachments/assets/22036169-2a99-47b5-bd21-ca944aac6591) Physic
 
 #
 
@@ -3458,7 +2454,7 @@ If you are able to survive for 10 turns, you'll move to the final Stage.
 
 ### Stage 4
 
-![Map 17-4](https://github.com/user-attachments/assets/bd3ba422-1a0c-4b7c-aea1-ae07a5172c8a)
+![Map 17-4](https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674)
 
 #
 
@@ -3538,13 +2534,6 @@ This Stage will have another wave of Caveliers, so weapons effective against the
 If you cross the green line, Tibarn with Reyson and his retainers, Janaff and Ulki, will appear at the end of your turn. Tibarn is a very strong unit, and can easily kill any unit in one shot. This is very good news to end the chapter quickly, but it is also bad news, as he can also steal the EXP for your allies, and even make you lose the Adept held by one of the enemies near Oliver. Before crossing this line, make sure that all of your units are near the line, and then move past it when ready. If you're interested in Adepts, have someone like Titania or Oscar get there as quickly as possible, to not lose it because of Tibarn.
 
 When Oliver is defeated, you'll finally clear this chapter and earn the achievement [Champion of Beauty](https://retroachievements.org/achievement/394911). Clearing this chapter will also finally change Ike's class into a Lord.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460511.png">
-
-<big><pre>
-[Champion of Beauty (10)](https://retroachievements.org/achievement/394911)
-_Fully clear 'Day Breaks'_
-</pre></big>
 
 ## Chapter 18: Crimea Marches
 
