@@ -144,7 +144,7 @@ _Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
 
 **Chapter 27, Moment of Fate**\
 Not only you need Ike to resist the Black Knight's attacks, but you'll also need to be able to defeat him. Besides having as high DEF and SPD as possible, you'll also need Ike to learn Aether, and to have him activate it at least twice to defeat the Black Knight. A good amount of STR and SKL can help here to increase damage and make it more probable to activate Aether. At least consider using Dracoshield and Seraph Robe for him, or a Secret Book if he needs more SKL. Naturally, he needs to beat least close to level 20, to have better chances.\
-Mist will also be in this fight, and she needs to heal Ike whenever he takes damage. If she is a Valkyrie it would be even better, so that she can avoid the enemy units that'll appear after some time.\
+Mist will also be in this fight, and she needs to heal Ike whenever he takes damage. If she is a Valkyrie it would be even better, so that she can avoid the enemy units that'll appear after some time.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460544.png">
 
@@ -660,7 +660,7 @@ Defeat: Ike dies
 #
 
 **Ally**\
-Mercenaries 4
+Mercenaries: 4
 
 **Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana\
@@ -676,7 +676,7 @@ Clear the chapter in 3 turns or less: 200 BEXP (-10 EXP penalty for each extra t
 **Treasures**\
 If the tutorial about villages is skipped: 4x ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword (on Ike's inventory)
 ![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (Building) - ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
-![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) (Building) - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe\
+![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) (Building) - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe
 
 **Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Zawana) - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe\
@@ -746,6 +746,12 @@ Clear the chapter in 5 turns or less: 200 BEXP (-10 penalty for each extra turn)
 
 #
 
+**Ally Reinforcements**\
+![Reinforcement - Player](https://github.com/user-attachments/assets/9ade6a0f-fb70-4243-a244-f549a74c3ed2) Turn 3:
+Titania, just a bit far from where player units begin.
+
+#
+
 **Boss**
 
 ![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b) **Ikanau**
@@ -811,7 +817,7 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
 ![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
-*
+#
 
 **Other Reinforcements**\
 ![Reinforcement - Other](https://github.com/user-attachments/assets/0e4d7efc-96b3-4693-b69b-1db32aea4e6e) When crossing the green line:\
@@ -882,7 +888,7 @@ Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 #
 
 **Treasures**\
-Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword (on Ike's inventory)\
+Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword (on Ike's inventory)
 
 **Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Maijin) - ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
@@ -1044,7 +1050,7 @@ Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Soren, Rhys, Obligatory)
 #
 
 **Treasures**\
-Clear the chapter with Rhys alive: ![Mend](https://github.com/user-attachments/assets/795a6c5c-5f24-46e8-b272-e6463562670f) Mend (on Rhys' inventory)\
+Clear the chapter with Rhys alive: ![Mend](https://github.com/user-attachments/assets/795a6c5c-5f24-46e8-b272-e6463562670f) Mend (on Rhys' inventory)
 
 **Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Emil) - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
@@ -1357,7 +1363,7 @@ Mercenaries: 8 + 2 (Mist and Rolf, recruited in the first turn) + 1 (Marcia, upo
 
 **Other Reinforcements**\
 ![Reinforcement - Other](https://github.com/user-attachments/assets/0432f545-252f-44d9-944a-248ec7f8105b) Turn 3:\
-![M-Green](https://github.com/user-attachments/assets/8d924713-3993-42c6-80b1-bbdcbe24730d) Marcia (Will only appear if Ike talked to her in Chapter 3; can be recruited by talking to her with Ike)\
+![M-Green](https://github.com/user-attachments/assets/8d924713-3993-42c6-80b1-bbdcbe24730d) Marcia (Will only appear if Ike talked to her in Chapter 3; can be recruited by talking to her with Ike)
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/55357b9b-0aea-46e8-8d45-a095f06e3acf) Turn 5:\
@@ -1550,7 +1556,7 @@ Requirements:
 * All of your mounted units, for each of the unit that they will carry throughout the map (Titania, Oscar, Marcia).
 
 Always highlight the Soldiers' attack range, or count 7 spaces of distance from them.\
-Have patience, and if you need to do anything, calculate the Soldiers' positioning and where they can move, and act accordingly.\
+Have patience, and if you need to do anything, calculate the Soldiers' positioning and where they can move, and act accordingly.
 
 When you've successfully completed this chapter in stealth, you'll get the achievement [Solid Ike](https://retroachievements.org/achievement/394830).
 
@@ -1845,13 +1851,13 @@ Mercenaries: 12 + 2 (Astride and Gatrie, upon being recruited)
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/86a46fbb-e10a-401a-a2f9-08ab1fe4a1ee) Turn 5:\
-2x Ravens; to the top-left of the map;\
+2x Ravens; to the top-left of the map;
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/ddc0deaf-75fd-47b6-aa8b-4f9dab853b57) Turn 5, before the enemy phase:\
-2x Ravens; behind the previous reinforcement;\
+2x Ravens; behind the previous reinforcement;
 
 ![Reinforcement - Red](https://github.com/user-attachments/assets/90992607-a677-4fe7-885f-b3236b2a9386) Turn 7:\
-2x Ravens; same location as the first one;\
+2x Ravens; same location as the first one;
 
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/95045eaa-7736-47e6-8fcb-8475179d9057) Turn 9:\
 2x Ravens; same one at the previous;
@@ -2150,7 +2156,7 @@ Requirements:
 Unequip any weapon that anybody may have on them. Soren and Volke can keep their weapons, so that enemies may prefer attacking the other unit.\
 If your units are damaged, always use a Vulnerary.\
 It is better to move Marcia (while transporting Soren) to the left side of the map, so that it is less probable to be blocked by the enemies (though it may still happen).\
-When you've found all the items and recruited Stefan, send Marcia and Soren to defeat Muarim. You may need to use some BEXP to make them stronger, if need be. \
+When you've found all the items and recruited Stefan, send Marcia and Soren to defeat Muarim. You may need to use some BEXP to make them stronger, if need be.
 
 If you are able to find all of the hidden treasures in the map, you will also earn [Is That an OSRS Reference?](https://retroachievements.org/achievement/394906).
 
