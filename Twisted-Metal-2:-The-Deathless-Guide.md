@@ -286,7 +286,7 @@ A few recommendations for Sweet Tooth
   **Moscow**
 
 - Use a remote in the middle of the arena to destroy the ramps and reveal pickups
-- If Slam is in the level, he will often drive into the center, so not detonating the remote immediately is a good way to damage him.
+- Opponents will often drive into the center of the arena, so not detonating the remote immediately is a good way to damage them.
 - You can also use the remotes on the slopes to deal significant damage to enemies, especially if they're in a group. 
 - Don't be hesitant to grab the health pickups, chances are the AI will pick them up and regain health if you don't do it first.
 - If you pickup the lightning, make sure to use it before you exit the level. If you don't, it will be stuck in your inventory and the max amount of weapons you can carry will be lowered.
