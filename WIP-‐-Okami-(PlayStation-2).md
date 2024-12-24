@@ -401,6 +401,19 @@ Once the river has been fully restored in Sei'an City, you'll have the ability t
 
 ***
     
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273529.png">
+
+<big><pre>
+['X' Marks the Spot (1)](https://retroachievements.org/achievement/246931)
+_Learn the Mist Warp brush technique_
+</pre></big>
+
+`COLLECTIBLE`
+
+Once Blight has been defeated, the Emperor will now be awake and well. You can revisit his quarters in Sei'an, there he will trade artifacts and treasures with you for Demon Fangs. Trade with him for the Fog Pot and you will learn this secret technique.
+
+***
+    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273531.png">
 
 <big><pre>
@@ -528,20 +541,20 @@ _Give the Treasure Box to Urashima_
 
 `COLLECTIBLE`
 
-After Amaterasu obtains the Dragon Orb, the spot where the Water Dragon once was is now a small cursed zone. Use Bloom on the cursed zone and a box will appear. Bring this box to Urashima.
+After Amaterasu obtains the Dragon Orb; the spot where the Water Dragon once was is now a small cursed zone. Use Bloom on the cursed zone and a box will appear. Bring this box to Urashima.
 
 ***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532155.png">
 
 <big><pre>
-[Death and Rebirth (1)](https://retroachievements.org/achievement/469283)
-_Obtain "We, Ouroboros"_
+[Foxy Lady (10)](https://retroachievements.org/achievement/469283)
+_Without using any items or artifacts, defeat Evil Rao and earn a Cherry Tree Rank_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`MISSABLE` `BOSS FIGHT`
 
-After going through the CineReal in the mall, you'll find yourself back out on the streets. Follow the street until you enter the Green Lion Pawn Shop. Retrieve the key to open the back door, go through, turn right and enter the next door to find yourself behind the register. Open the blue box to your side and grab the ring.
+This fight is plays out similarly to Waka, as in you should really be dropping cherry bombs on her whenever you can.
 
 <img src="https://i.imgur.com/cdSa4ua.png" width="480">
 
