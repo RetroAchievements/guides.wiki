@@ -30,7 +30,7 @@ Artifacts are items you collect throughout your adventure that can be equipped i
 
 
 ### What is the symbol in the bottom left of the screen? Why is it sometimes different colors?
-This is whats known as Godhood.Godhood is a protecting barrier that surrounds Amaterasu that negates damage dealt to her. There are 3 levels in total, each level negating only 1 attack. If you lose level 3 Godhood, you go to Level 2, and so on. There are two ways to increase your godhood level
+This is what's known as Godhood. Godhood is a protecting barrier that surrounds Amaterasu that negates damage dealt to her. There are 3 levels in total, each level negating only 1 attack. If you lose level 3 Godhood, you go to Level 2, and so on. There are two ways to increase your godhood level
 
 * Perform attack combos
 * Use Travelers or Godly Charms
@@ -511,7 +511,7 @@ The fourth race is only available once you have cleared Oni Island. I end up wai
 _Learn the Fountain brush technique_
 </pre></big>
 
-`COLLECTIBLE`
+`COLLECTIBLE` `MINI GAME`
 
 Inside of the Dragon Palace, there is a small garden where dancers are dancing around in the middle. Speak to the large dancer and complete the digging minigame she asks of you. Once you have brought the spring back to life, draw a spiral Galestorm in the spring.
 
