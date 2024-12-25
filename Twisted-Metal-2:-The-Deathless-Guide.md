@@ -285,7 +285,7 @@ A few recommendations for Sweet Tooth
   
   **Moscow**
 
-- Use a remote in the middle of the arena to destroy the ramps and reveal pickups
+- Use a remote in the middle of the arena to destroy the ramps and reveal weapons. This will make the AI's pathing much worse, making them easier to deal with.
 - Opponents will often drive into the center of the arena, so not detonating the remote immediately is a good way to damage them.
 - You can also use the remotes on the slopes to deal significant damage to enemies, especially if they're in a group. 
 - Don't be hesitant to grab the health pickups, chances are the AI will pick them up and regain health if you don't do it first.
