@@ -6,6 +6,10 @@ Let me be clear: I don't think this is a good game, and it's certainly not a goo
 
 You're welcome. Let's begin.
 
+_Initial guide by Mindez_
+
+_Updated by SuperGamer18_
+
 # Notation
 
 For this guide I'll be using numerical notation for the levels. Each level consists of a 3x3 grid. Press the buttons in the given order, with the grid numbered as a standard number pad, as shown below. Make sure that you enter it in the exact same order, as unlike in normal Lights Out the order in which you press the buttons DOES matter. I've also not taken any time to ensure these solutions are the most efficient ones, but I have verified that they work.
