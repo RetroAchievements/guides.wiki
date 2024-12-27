@@ -247,7 +247,7 @@ Beware! If you see a hole in the ground, then you've stumbled upon a Who-Beast d
 
 And so, the game begins...
 
-
+>IMPORTANT: This game does not have an auto save feature, so it's imperative that you save in the Pause menu as often as you can in case you softlock or crash.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428413.png">
 
