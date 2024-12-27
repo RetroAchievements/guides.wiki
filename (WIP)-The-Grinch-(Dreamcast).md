@@ -170,6 +170,12 @@ This device will give your attack range a sizeable upgrade, allowing you to shoo
 
 Are your legs too weak? No worries! Legs are overrated! Who needs em when you have a fricking jetpack?? By charging up with B, you can get to higher places or cross larger gaps. Just don't screw up the jumps, as a fully charged blast costs 4 eggs!
 
+***
+
+### Slime Shooter
+<img src="https://github.com/user-attachments/assets/bbd7a1b9-0f66-49fb-9cdb-df3d99afa918" width="200">
+
+For when eggs aren't rancid enough, use this contraption to immobilize your enemies! This takes a charged shot and 5 eggs to process it, and it also travels in an arch. Don't mess up your shots too many times, otherwise, you'll wind up consuming more eggs than Sam-I-Am! May have varying effects on enemies. Can also be used to interact with other certain objects.
 
 ## Know Your Foes
 It's no big surprise that the Grinch just about hates everyone that evokes the slightest hint of happiness, or just straight up hates anything that breathes. The point is, the Grinch has MANY enemies. From innocent, curious children to even bigger, burlier beasts, here's how to deal with every enemy in the game!
@@ -439,6 +445,11 @@ Okay, in all seriousness though, all you gotta do is grab the Beehives by shooti
 _Collect all nine Slime Shooter blueprints in 'Whoforest' in a single visit without getting stung by bees inside any cabin._
 </pre></big>
 
+>WARNING: This achievement is MISSABLE! It is recommended that you go to the pause menu and save your game before entering any of the houses, and if you mess up, quit to the main menu and reload from there.
+
+Once we've gotten done bee-ing a total menace, it's time we do some additional damage by trespassing into the who houses and stealing the blueprints for the slime shooter! If you want to do this without getting stung, make sure you run counterclockwise as you enter a house in order to prevent running directly into the bees, as they're still pretty upset over you dropping their homes into someone else's home! The orange and green houses by the ski lift, as well as the house on top of the tree, don't have any blueprints. 
+
+>Tip: Try not to go for the presents in the houses while you're doing this, as it might be a bit too risky. Do it after you get all the blueprints.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428431.png">
@@ -448,7 +459,11 @@ _Collect all nine Slime Shooter blueprints in 'Whoforest' in a single visit with
 _Assemble the Slime Shooter._
 </pre></big>
 
+Finally, once you've finished collecting your first missable achievement return to Mount Crumpit and assemble the Slime Shooter!
 
+## Whoville Re-visit
+
+Before we head to the dump, we have all the gadgets necessary for completing the rest of the tasks in whoville, so let's go over those, shall we?
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428418.png">
 
