@@ -100,6 +100,16 @@ Your main source of ammo in this game that can be acquired via these plants. You
 
 > Tip: The egg plants take quite a bit of time to fully grow, so you may want to have fast-forward on standby.
 
+
+***
+
+### Nitro Eggs
+<img src="https://github.com/user-attachments/assets/57a5262b-fa14-4646-9c0d-7d81fbe7ad4c" width="200">
+
+A special type of ammo, appearing only in the Dump. These extra spicy eggs carry enough power to destroy certain objects made out of metal, but due to their raw power, you can only carry 5 of these at a time. Make these shots count!
+
+> Tip: You can quickly respawn these after pickup them up by putting the spawn point for them out of the camera frame,  then back again
+
 ***
 
 ### Poles
@@ -177,6 +187,14 @@ Are your legs too weak? No worries! Legs are overrated! Who needs em when you ha
 
 For when eggs aren't rancid enough, use this contraption to immobilize your enemies! This takes a charged shot and 5 eggs to process it, and it also travels in an arch. Don't mess up your shots too many times, otherwise, you'll wind up consuming more eggs than Sam-I-Am! May have varying effects on enemies. Can also be used to interact with other certain objects.
 
+***
+
+### Octopus Climbing Device
+<img src="https://github.com/user-attachments/assets/b117d95b-b03a-4de1-ba05-0a470b9ecca0" width="200">
+
+Are you finding yourself stuck standing in front of a flat wall? Well, this gadget's got the answer to your, quite honestly, very peculiar problem! Simply jump up to a flat wall and you'll be able to climb up it like [SUPERHERO NAME WITHHELD DUE TO COPYRIGHT ISSUES]. Once you get to the top of a wall, press B to release yourself and climb up from hanging on the ledge.
+
+
 ## Know Your Foes
 It's no big surprise that the Grinch just about hates everyone that evokes the slightest hint of happiness, or just straight up hates anything that breathes. The point is, the Grinch has MANY enemies. From innocent, curious children to even bigger, burlier beasts, here's how to deal with every enemy in the game!
 
@@ -240,6 +258,36 @@ Mischievous bullies who throw snowballs at you from afar, and sprinting away fro
 Beware! If you see a hole in the ground, then you've stumbled upon a Who-Beast den! These gnarly brutes have no regard for those who are smaller than him, and will claw at those who get too close! Shooting at them will bring no avail, but your bad breath should be strong enough to scare em off! Use it whenever they're vulnerable!
 
 >Tip: With good enough timing, you can scare off a Who-Beast right as he pops out of his hole.
+
+***
+
+
+***
+
+
+***
+
+### Carrier Robots
+![image](https://github.com/user-attachments/assets/2494cbaf-6756-4119-9744-acd331817b9e)
+
+Worthless heaps of junk that seem to do nothing but carry around and place boxes throughout the dump. Getting up close will have some shocking results, so put 'em out of their nonexistent misery with a nitro egg!
+
+***
+
+### Orb-Bots
+![image](https://github.com/user-attachments/assets/78956193-f492-43d7-9169-e7f26e5614ae)
+
+Bothersome balls of metal that fly around back and forth, opening fire upon close contact and preventing you from accessing certain areas. Get rid of these robotic bastards with nitro eggs, too!
+
+***
+
+### Gerald
+![image](https://github.com/user-attachments/assets/cbb7d34d-8ab0-4f81-b301-ace1c1245a28)
+
+This big lug does nothing but stand around on top of a sewer pipe. Nothing seems to affect him, not even Nitro Eggs.... If only there was something around that was heavy enough that could knock him off, like a wrecking ball of sorts...
+
+***
+
 
 ***
 
@@ -459,11 +507,11 @@ Once we've gotten done bee-ing a total menace, it's time we do some additional d
 _Assemble the Slime Shooter._
 </pre></big>
 
-Finally, once you've finished collecting your first missable achievement return to Mount Crumpit and assemble the Slime Shooter!
+Finally, once you've finished collecting your first missable achievement, return to Mount Crumpit and assemble the Slime Shooter!
 
 ## Whoville Re-visit
 
-Before we head to the dump, we have all the gadgets necessary for completing the rest of the tasks in whoville, so let's go over those, shall we?
+Before we head to the dump, we have all the gadgets necessary for completing the rest of the tasks in whoville. So, how about we go back and cause some more mayhem?
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428418.png">
 
@@ -472,6 +520,27 @@ Before we head to the dump, we have all the gadgets necessary for completing the
 _Shoot ten rotten eggs into windows throughout 'Downtown Whoville'._
 </pre></big>
 
+Some who-citizens seem to prefer staying inside during this snowy weather, but that won't stop you from grinching them, too! Let's send all of them a gift of your own to help them... freshen up their places.
+
+Some Windows might be hard to spot, so here's a checklist to help you get things sorted:
+
+1. Directly to the east of where you enter the level, high up
+2. Above the post office
+3. In the area past the post office, on the brown building
+4. On the building you used to get to the painter, facing towards the Christmas tree
+5. Across the starting point, next to the breakable snow wall
+6. In the area to the right of the town hall, on the roundish building
+7. In the area to the right of the town hall, on the platform that can only be rocket jumped to
+8. On the top of the building with the giant crown
+9. On the right side of the area outside Christmas Countdown Tower
+10. On the brown building, across the bridge from the building where the painter used to be
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428421.png">
+
+<big><pre>
+[A Devious Facelift (3)](https://retroachievements.org/achievement/380717)
+_Give the Mayor Statue in 'The Whoville City Hall' a new makeover._
+</pre></big>
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428420.png">
@@ -481,20 +550,22 @@ _Shoot ten rotten eggs into windows throughout 'Downtown Whoville'._
 _Complete 'Modifying the Mayor's Statue' in 'The Whoville City Hall' without sneaking in the hall or using the Grinch Copter._
 </pre></big>
 
+>WARNING: This achievement is MISSABLE! The Slime Shooter is absolutely required to do this.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428421.png">
+Head to the city hall, and go inside to begin your next task. 
 
-<big><pre>
-[A Devious Facelift (3)](https://retroachievements.org/achievement/380717)
-_Give the Mayor Statue in 'The Whoville City Hall' a new makeover._
-</pre></big>
+Simply slime either of the guards to get past them easily, and head to the safe room. Push the cabinet to the left and pull out the safe, and then pancake on top of the safe to crack it open. This will give you the sculpting tools needed to modify the statue.
 
- <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428432.png">
+Exit the safe room and go to the door across to where the statue is. Be careful, as the statue is guarded by hidden lasers! Use your bad breath to reveal them, and jump across them to the button that deactivates them and simply walk up to the statue. 
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428432.png">
 
 <big><pre>
 [Rewriting the Calendar (3)](https://retroachievements.org/achievement/380728)
 _Advance the clock forward in 'Countdown-to-Christmas Tower'._
 </pre></big>
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428442.png">
 
@@ -503,6 +574,31 @@ _Advance the clock forward in 'Countdown-to-Christmas Tower'._
 _Complete every mission in 'Whoville'._
 </pre></big>
 
+
+Our last stop here is in Christmas Countdown Tower. The Who-citizens seem to not be very good at tracking time, so let's give em another surprise to stress 'em out some more!
+
+Go inside the tower, and use the Rocket Spring to grab the lever on the ceiling and pull the door down, then go up with the platform.
+
+The tower mostly consist of gear puzzles that you need solve in order to progress. The first one, you just need to simply pull all the levers once, then hit the button.
+
+For the second one, pull the first and third levers to lower the platform, then push the box onto the platform. Afterwards, pull the third lever again the reverse the gear direction
+ 
+The third one is the most complicated. First, push the box towards the red-tinted gear, then stand on top of the box and push said gear to put it in place. Pull the 1st lever to put the gears with the belts on them into the proper position, and press the button to have the gear on the bottom rod be inserted. Push the box onto the platform, then pull the 2nd and 3rd levers so the gears are lined up with the top rod, and then pull the pull directly next to platform you came in on. Press the button and you should be good!
+
+The final puzzle involves you having to hit the 5 colored bells in the correct order with the Rocket Spring. Using max, go into the guard's bedroom, and observe the painting with the bells to memorize what order they need to be hit in. Don't forget to grab the Hammer!
+
+> Note: The order the bells need to be hit in are randomized each playthrough, so you have to use the painting and do it the legitimate way. (...Or ya could just bruteforce it, but that'd be a waste of eggs!)
+
+Enter the control room, and give the Bell Man a good whack to end this mission!
+
+Return to Mount Crumpit so you can head to the next world.
+
+## The Dump
+
+Nothing says fine dining better than the Whoville Dump! While you're out here getting grub, perhaps you could pull off some more pranks, while you're at it?
+
+Do note that if you want get around this level, you need to deactivate the electric gates to the other areas by going in the sewer pipes and pressing the buttons. They're timed though, so be quick!
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428435.png">
 
 <big><pre>
@@ -510,6 +606,8 @@ _Complete every mission in 'Whoville'._
 _Steal ten pieces of Pizza from birds throughout 'Whoville City Dump'._
 </pre></big>
 
+Seems like some darned seagulls have beaten you to lunchtime! Don't worry though, there's still some leftovers you can snatch from them!
+This one should be easy. Just find a flocks of seagulls, run up to them, and shoot whichever one has the pizza with your egg launcher. (Ironic, isn't it?) Rinse and repeat 9 more times.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428436.png">
 
@@ -518,6 +616,7 @@ _Steal ten pieces of Pizza from birds throughout 'Whoville City Dump'._
 _Gather ten pieces of scrap throughout 'Whoville City Dump' and feed the computer._
 </pre></big>
 
+To acquire scraps, you just need to take out the carrier robots that roam around the dump. They should be easy to find as they make beeping noises and are easily distinguishable. Once you have all the parts, go to the area past the green-lit tunnel and find a funnel with a metal grate over it. Smash it open with a nitro egg and dump the parts in to give the computer his much-needed meal!
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428437.png">
 
@@ -526,6 +625,9 @@ _Gather ten pieces of scrap throughout 'Whoville City Dump' and feed the compute
 _Corral ten rats into the sewage container in 'Whoville City Dump'._
 </pre></big>
     
+Past the red-lit tunnel is an area full of rats, and a passage to the Mayor's sewage system. You know exactly what must be done.
+
+First, shoot the wooden planks above to give the rats platforms to walk across. They'll run away from the Grinch, but they'll loyally follow Max. Maybe they're mistaking Max for the giant rat that makes all of rules? It may take some time to corral them all, but be patient! Good things come to those who are patient... most of the time.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428439.png">
 
@@ -534,6 +636,23 @@ _Corral ten rats into the sewage container in 'Whoville City Dump'._
 _Rearrange and reconnect ten pipes throughout 'Whoville City Dump'._
 </pre></big>
 
+All these constant jets of steam are really starting to get on your nerves! You need to find a way to reconnect them, and maybe reroute them to someone else.
+
+These are a bit harder to notice than the other objectives, and can be rearranged by either Swinging on them, shooting them, or pushing them. Of course, here's a guide to help you find them all:
+
+1. On the left side of the starting area
+2. In the starting area, on the platform in-between the entrances to the tunnels
+3. Inside the sewer pipe in the starting area
+4. Right after exiting the blue-lit tunnel, requiring a rocket jump to reach
+5. Inside the sewer pipe, in the area accessed via blue-lit tunnel
+6. Behind the electric fence on the right, near the Power Plant entrance
+7. Right by Gerald
+8. Inside the sewer pipe that Gerald was standing atop of
+9. In the Rat area, where it needs to be pushed
+
+Once you found the 9 so far, it should shut off all the steam in the area, allowing you to finally go to the area where Who-Bris' shack is. Here, you have to solve a simple puzzle by aligning the pipes so they connect to the shack. Make sure you turn off the steam first by turning the valve!
+After this, pull the switch near the valve, then the one to the right, then the one behind. Finally, pull the switch next to the valve again, and turn on the valve to fire things up!
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428438.png">
 
 <big><pre>
@@ -541,15 +660,40 @@ _Rearrange and reconnect ten pipes throughout 'Whoville City Dump'._
 _Give the Dump Guardian a bad case of babyface in 'Mine Field'._
 </pre></big>
 
-   <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428440.png">
+One more thing before we leave: Shave the Dump Guardian's beard! He's probably been waiting months for it to grow out, and it'd be stupid to _not_ go and ruin all of his progress!
+
+However, if you go to the entrance to the area where his house is, which is by where you took care of Gerald, you'll quickly realize that his backyard is littered with landmines! All of this over a beard?
+
+First off, shoot the mattresses to give yourself some platforms to get across. After that, Slime the Orb-Bot so it doesn't shoot at you, but be careful! Once you slime it, you'll only have 60 seconds to get across. Quickly pull out your Rocket Spring and use it to jump across the gaps over to the Guard's house!
+
+Once you make it across, go into the garage and grab the scissors. You can't trim a beard without em!
+
+Now, go into the Guard's house, but make sure you're sneaking throughout the entire time, as the guard's lack of clutter in his house allows for sound to be amplified, alerting him of intruders. Carefully make your way up the stairs and to his bed to give him your signature "newborn baby" cut!
+
+> Note: Falling onto the landmines  or getting caught by the Guard will send you back to the start, so be cautious.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428440.png">
 
 <big><pre>
 [Nature's Very Own Grappling Hooks (3)](https://retroachievements.org/achievement/380736)
 _Assemble the Octopus Climbing Device._
 </pre></big>
+ 
+All 9 of the blueprints can be found all across the Dump, and it can be easy to lose track of where everything is. Use this list for help:
 
-    
-    
+1. Inside the sewer pipe in the starting area
+2. On a ledge, in front of the Power Plant entrance
+3. Inside the sewer pipe, in the area accessed via the blue-lit tunnel
+4. Inside the sewer pipe that Gerald was standing atop of
+5. In the area with the all the rats, in the tunnel to the Mayor's house behind a grate
+6. At the start of the path to Who-Bris' shack
+7. By the Guardian's house, near where the Heart of Stone is
+8. Right beside the Garage near the Guardian's house
+9. Inside the Guardian's house, under the staircase
+
+Once you've found all the blueprints and completed all but one of the tasks for the Dump, head back to Mount Crumpit to construct the Octopus Climbing Device. And instead of going straight to Wholake, we can go and take care of some unfinished business.
+
+## Whoforest Revisit
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428433.png">
 
@@ -558,21 +702,27 @@ _Assemble the Octopus Climbing Device._
 _Slime the Mayor's skis in 'White Mountain Ski Resort'._
 </pre></big>
 
-   <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428456.png">
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428456.png">
 
 <big><pre>
 [What An Explosive Party! (3)](https://retroachievements.org/achievement/380752)
 _Replace the birthday candles on the cake with fireworks in 'White Mountain Civic Center'._
 </pre></big>
 
-   <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428443.png">
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428443.png">
 
 <big><pre>
 [To Winter Wonderland We Go! (5)](https://retroachievements.org/achievement/380739)
 _Complete every mission in 'Whoforest'._
 </pre></big>
+
+
     
-   <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428441.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428441.png">
 
 <big><pre>
 [Lights Out for Whoville! (3)](https://retroachievements.org/achievement/380737)
@@ -587,12 +737,15 @@ _Cut off all the power to Whoville in 'Generator Building'._
 _Complete every mission in 'The Dump'._
 </pre></big>
     
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428449.png">
 
 <big><pre>
 [Scoutmaster Grinch (5)](https://retroachievements.org/achievement/380745)
 _Defeat the Lakemaster in 'Wholake South Shore' without taking damage._
 </pre></big>
+
 
         
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428448.png">
@@ -611,6 +764,8 @@ _Obtain the Scout Costume in the 'Lakemaster's Cabin'._
 _Shoot thistles into ten hanging scout shorts throughout 'Wholake South Shore'._
 </pre></big>
 
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428446.png">
 
 <big><pre>
@@ -618,8 +773,9 @@ _Shoot thistles into ten hanging scout shorts throughout 'Wholake South Shore'._
 _Disassemble ten tents throughout 'Wholake South Shore'._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428416.png">
 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428416.png">
 
 <big><pre>
 [Four Sizes Too Small (5)](https://retroachievements.org/achievement/380712)
@@ -629,7 +785,11 @@ _Collect all four Heart-of-Stones in the game._
 Hopefully, if you've been exploring enough, you should have this achievement by now. But if not, here's a checklist of every Heart and their respective locations just in case:
 
 - Whoville - In the post office, right in front of the fifth door, literally impossible to miss
-    
+- Whoforest -
+- The Dump - Sitting in a corner, on the left side of the Dump Guardian's house 
+- Wholake -    
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428455.png">
 
 <big><pre>
@@ -653,6 +813,32 @@ _Gather five parts for the Marine Mobile in 'Wholake Submarine World'._
 [Science in Ending Yuletide (3)](https://retroachievements.org/achievement/380754)
 _Assemble the Grinch Copter._
 </pre></big>
+
+The Grinch Copter Blueprints are unique, as there 4 scattered throughout each of the worlds. This makes them a bit trickier to track down, so here's a list of where they all can be found:
+
+* Whoville
+1. Inside the safe room in city hall
+2. Inside the room with the statue of the Mayor in city hall
+3. Inside the guard's bedroom in Christmas Countdown Tower
+4. Inside the control room in Christmas Countdown Tower
+
+* Whoforest
+5.
+6.
+7.
+8.
+
+* The Dump
+9.
+10.
+11.
+12.
+
+* Wholake
+13.
+14.
+15.
+16.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428422.png">
