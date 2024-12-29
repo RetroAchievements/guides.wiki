@@ -261,9 +261,19 @@ Beware! If you see a hole in the ground, then you've stumbled upon a Who-Beast d
 
 ***
 
+### Anti-Grinch Ops
+![image](https://github.com/user-attachments/assets/2c727067-bebc-4e37-8c05-cb887efa762e)
+
+One of your most dangerous foes, especially considering that they were most likely tasked with neutralizing you, and you alone! They patrol the ski resort, and will freeze you if you're spotted, which deals a whopping 4 points of damage! In order to take care of them safely, you must sneak behind them while their back is turned and give them a whiff of pure, unadulterated halitosis! You can also use the Slime Shooter to stun them, but be careful, as they'll break free real fast!
 
 ***
 
+### White Mountain Hooligans
+![image](https://github.com/user-attachments/assets/9157a602-311b-4069-8109-c5dd3c4f6790)
+
+These weirdos with a strange German heritage of sorts dance around on top of pillars, knocking off anyone that comes onto them. Strangely, their attire comes with a major design flaw with a painted target that's just begging to be shot at. Shoot em enough times and they should fall off!
+
+> Tip: Pancaking them might yield an extra reward...
 
 ***
 
@@ -288,6 +298,10 @@ This big lug does nothing but stand around on top of a sewer pipe. Nothing seems
 
 ***
 
+### Power Plant Guards
+![image](https://github.com/user-attachments/assets/dfff252a-1e7c-472c-944a-a50ace931f43)
+
+These losers roam around the power plant, with their long tasing rods and a massive itch to shock some trespassers! Unfortunately, their weapons are no match for your bad breath, so spray them once they're close enough to make 'em run of like the rest of the cowards you've faced!
 
 ***
 
@@ -520,7 +534,11 @@ Before we head to the dump, we have all the gadgets necessary for completing the
 _Shoot ten rotten eggs into windows throughout 'Downtown Whoville'._
 </pre></big>
 
-Some who-citizens seem to prefer staying inside during this snowy weather, but that won't stop you from grinching them, too! Let's send all of them a gift of your own to help them... freshen up their places.
+Some who-citizens seem to prefer staying inside during this snowy weather, but that won't stop you from grinching them, too! So, let's get cracking!
+
+Get it? It's an egg-oriented mission and I said cracking!
+
+....God, I'm lonely.
 
 Some Windows might be hard to spot, so here's a checklist to help you get things sorted:
 
@@ -695,6 +713,10 @@ Once you've found all the blueprints and completed all but one of the tasks for 
 
 ## Whoforest Revisit
 
+In order to complete the next mission, we need to get to the ski resort. Unfortunately, the cable car requires an access card, and we need to find it. If you've been paying attention while collecting the Slime Shooter blueprints, you might recall seeing a chest in the house with the 3 blueprints. Go back to that house and use the slime shooter on the bees guarding the chest so you can smash it open. Here, you'll successfully find the access card.
+
+Go to the lift area and get into the cable car to make your way to the ski resort.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428433.png">
 
 <big><pre>
@@ -702,7 +724,9 @@ Once you've found all the blueprints and completed all but one of the tasks for 
 _Slime the Mayor's skis in 'White Mountain Ski Resort'._
 </pre></big>
 
+Once you get to the resort, make your way up the mountain until you find a house. Here, you'll find a no-slime sign, which is where the mayor's skis are. However, there's a guard dog that's way too friendly for your liking, and you need to momentarily stun him in order to get to the skis. You'll notice that occasionally, the dog will walk under areas with snow above him. Shoot the snow piles with the egg launcher to bury him! Be hasty, as you only have 15 seconds before the mutt breaks himself free and potentially sends you back to the start of the area.
 
+After ruining the Mayor's skis, head back to the cable car.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428456.png">
 
@@ -712,7 +736,6 @@ _Replace the birthday candles on the cake with fireworks in 'White Mountain Civi
 </pre></big>
 
 
-
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428443.png">
 
 <big><pre>
@@ -720,7 +743,30 @@ _Replace the birthday candles on the cake with fireworks in 'White Mountain Civi
 _Complete every mission in 'Whoforest'._
 </pre></big>
 
+It's time to end off Whoforest with a bang! After getting off the cable car, head to the left and use the Octopus Climbing Device to climb up the ice wall into the next area, that being the White Mountain Civic Center.
 
+Before you climb up the wall, pull the lever so you can activate the bridge, then climb up before the timer runs out and run across the bridge.
+Here, you'll find the first spinning target you can shoot to obtain one of ten fireworks.
+
+The other targets are scattered, and should be fairly easy to spot due to how they stick out. But just in case, here's where you can find the rest:
+
+2. On a wall to the left by some trees, past the bridge
+3. Right next to an Anti-Grinch Op
+4. On the second pillar with the hooligan
+5. On the third pillar with the hooligan. Only max can run across the log
+6. On the balcony of the banquet chalet
+7. On the roof of the banquet chalet
+8. At the end of the area with the giant snowballs
+9. By the Entrance to the cave that you need to rocket jump to
+10. This last one is complicated. Sneak past the bats to enter the cave, then shoot the icicles to form platforms and rocket jump up them. Platform across and climb up the walls, then, once you get up, shoot the wall of snow and take care of the Anti-Grinch Op. Go to the right and swing across the poles carefully to get the final firework stick.
+
+Once you've found all the fireworks, go to the banquet chalet and shoot the ropes hanging up the sign to take care of the guard. Then simply go inside and interact with the cake to end the mission.
+
+Once again, return to Mount Crumpit.
+
+## The Dump Revisit
+
+Before going to wholake, we can go back to the Dump and complete the last mission, that being shutting down the power plant!
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428441.png">
 
@@ -737,6 +783,16 @@ _Cut off all the power to Whoville in 'Generator Building'._
 _Complete every mission in 'The Dump'._
 </pre></big>
     
+This mission won't be very simple, as you'll need to do quite a bit of traversing to accomplish this. So, you better put your running shoes on!
+
+First, head to the entrance of the plant by going through the  blue-lit tunnel. What you need to do is slime the cameras so you can deactivate the electric field on the ground. After this, you can climb up the door with the OCD. 
+
+Once you make it into the plant, go to the square blue platform on the ground, and breath multiple times into the fan to get the platform up and running. Make your way up, and find the button to shut off the electricity for the power line so you can make your way across them.
+
+> Tip: If you want to move faster when shimmy across the power lines, hold down the X button to start swinging, then keep moving left or right.
+
+Now, you'll notice the path is blocked by a wall of electricity, and that beyond that wall is a red button. Push this button using max, and the other buttons you see will turn from white to red. As max, you need to press all of these buttons within the allotted time, and then the gate will open for you.
+
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428449.png">
@@ -785,7 +841,7 @@ _Collect all four Heart-of-Stones in the game._
 Hopefully, if you've been exploring enough, you should have this achievement by now. But if not, here's a checklist of every Heart and their respective locations just in case:
 
 - Whoville - In the post office, right in front of the fifth door, literally impossible to miss
-- Whoforest -
+- Whoforest - In the Ski Resort, sitting atop a curved rock formation
 - The Dump - Sitting in a corner, on the left side of the Dump Guardian's house 
 - Wholake -    
 
@@ -823,13 +879,13 @@ The Grinch Copter Blueprints are unique, as there 4 scattered throughout each of
 4. Inside the control room in Christmas Countdown Tower
 
 * Whoforest
-5.
-6.
-7.
-8.
+5. In the Ski Resort, in a cave only accessible by max, with the entrance behind an ice cube with a present
+6. In the Ski Resort, by the fence in the area with the dog
+7. In the cave in White Mountain Civic Center, where you have to shimmy across a ledge in order to get to it
+8. In the cave in White Mountain Civic Center, trapped in an ice block that requires an icicle to be shot at to break
 
 * The Dump
-9.
+9. In the First section of the power plant, inside a small tunnel at the end
 10.
 11.
 12.
@@ -849,6 +905,7 @@ _Squash all 500 gifts throughout 'Whoville'._
 </pre></big>
 
     
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428423.png">
 
 <big><pre>
@@ -857,6 +914,7 @@ _Squash all 750 gifts throughout 'Whoforest'._
 </pre></big>
 
     
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428424.png">
 
 <big><pre>
@@ -872,6 +930,7 @@ _Squash all 750 gifts throughout 'The Dump'._
 _Using the Grinch Copter, make it to the end of the map in 'Whoville Power Plant' in under 20 seconds. (See Comments)._
 </pre></big>
 
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428450.png">
 
@@ -880,6 +939,8 @@ _Using the Grinch Copter, make it to the end of the map in 'Whoville Power Plant
 _Drill ten holes into canoes throughout 'Wholake North Shore'._
 </pre></big>
     
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428451.png">
 
 <big><pre>
@@ -887,6 +948,8 @@ _Drill ten holes into canoes throughout 'Wholake North Shore'._
 _Obtain the Hook from the Old Man in 'Mayor's Villa'._
 </pre></big>
     
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428459.png">
 
 <big><pre>
@@ -900,6 +963,8 @@ _Hook the Mayor's bed to the motorboat in 'Mayor's Villa'._
 [Why Settle for Merit? Settle for Demerit! (5)](https://retroachievements.org/achievement/380741)
 _Complete every mission in 'Wholake'._
 </pre></big>
+
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428425.png">
 
