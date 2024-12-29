@@ -352,43 +352,31 @@ Further more, skills like **Tempest** and **Serenity** can change the bonus and 
 
 Tipically, this is not a really important mechanic to keep track of constantly, except when fighting against some bosses, where it can be important to be able to hit them.
 
-## Transformation Gauge
+## Laguz Transformation
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f1cdaa95-b709-46aa-a9f0-e0a45d606d66"/>
 </p>
 
-The Transformation Gauge is a mechanic exclusive to the Laguz units. When this gauge becomes full (20/20), they can transform, gaining the ability to attack and a substantial boost in their stats, depending on the type of Laguz they transform into.
+Laguz are unique units that can transform in their animal form. The transformation is determined through the transformation gauge. When this gauge becomes full (20/20), they will transform, gaining a boost in their stats and the ability to attack. When the gauge reaches 0, they go back to their human form, and will need to refill their gauge again.
 
-Depending on the current status of the Laguz, they can increase or decrease the gauge at the beginning of the turn, or every time they enter in combat. When the gauge reaches 0, they go back to their untransformed form, and need to refill the gauge again from 0.
+Among the Laguz units, the Herons are the only ones who do not get the ability to attack on transformation. Instead they'll gain de ability to affect any surrounding units with either Galdrar or Blessing.
+
+Depending on the current status of the Laguz, they can increase or decrease the gauge at the beginning of the turn, or every time they enter in combat. 
 
 | Laguz | Not Transformed (Turn) | Not Transformed (Battle) | Transformed (Turn) | Transformed (Battle) |
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 | Everyone | +4 | +3 | -3 | -1 |
 
-
-Laguz units can have different amount of starting gauge, independently of what type of Laguz unit they are. If their starting gauge is 16/20, it means that in your very first turn they'll immediately transform and be ready to act.
-
-| Laguz | Starting Gauge |
-|:-----:|:-----:|
-| ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/bfe23dd6-c8d4-4c72-b538-53eadc6767ad) | 16/20 |
-| ![Small_portrait_mordecai_fe09](https://github.com/user-attachments/assets/32694f9f-b769-4bbd-9fb9-5310d99cbf06) | 0/20 |
-| ![Small_portrait_muarim_fe09](https://github.com/user-attachments/assets/559b281e-a586-4036-a5f3-001a7f1ff3ee) | 5/20 |
-| ![Small_portrait_ulki_fe09](https://github.com/user-attachments/assets/7495eab8-0553-4b6e-9a34-f3c90229a316) | 5/20 |
-| ![Small_portrait_janaff_fe09](https://github.com/user-attachments/assets/b8bdcf36-bf1e-44f0-b42b-17fd27870d16) | 16/20 |
-| ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/870f51ab-49ea-449a-ba85-cbf44fb9e518) | 0/20 |
-| ![Small_portrait_ranulf_fe09](https://github.com/user-attachments/assets/40732bfa-696a-4abe-9793-aadb0bfddfec) | 10/20 |
-| ![Small_portrait_ena_fe09](https://github.com/user-attachments/assets/246ddeb6-66bc-4bde-86c7-dcc9dea0e2b4) | 5/20 |
-| ![Small_portrait_nasir_fe09](https://github.com/user-attachments/assets/b632515b-1d02-42db-981d-55059fdff4a8) | 5/20 |
-| ![Small_portrait_giffca_fe10](https://github.com/user-attachments/assets/5ac9bb96-66c6-4e37-95c3-8a3c08b2a799) | 16/20 |
-
-There are items of exclusive use to the Laguz that alter this gauge.
+There are also items of exclusive use to the Laguz that can alter the gauge, letting the Laguz stay transformed for longer time.
 
 | Item | Effect |
 |:-----:|:-----|
 | ![Laguz Stone](https://github.com/user-attachments/assets/e38f02c4-0220-4cca-adef-b0686c6f5db2) Laguz Stone | Immediately transform on use |
 | ![Demi Band](https://github.com/user-attachments/assets/4649a14a-e15e-44a7-9a4d-afda292e47d5) Demi Band | Maintains transformation with stat penalty |
 | ![Laguz Band](https://github.com/user-attachments/assets/411c4c7b-7e97-4e6c-8743-0903e68673fc) Laguz Band | Maintains transformation with no stat penalty (Exclusive to Tibarn, Naesala, Giffica) |
+
+Laguz units can have different amount of starting gauge. If their starting gauge is 16/20, it means that in your very first turn they'll immediately transform and be ready to act.
 
 ## Weapons
 
