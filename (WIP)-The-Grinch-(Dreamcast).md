@@ -793,15 +793,31 @@ Once you make it into the plant, go to the square blue platform on the ground, a
 
 Now, you'll notice the path is blocked by a wall of electricity, and that beyond that wall is a red button. Push this button using max, and the other buttons you see will turn from white to red. As max, you need to press all of these buttons within the allotted time, and then the gate will open for you.
 
+Go to the pipes on the left side, and use the rocket spring to make your way up without having to worry about getting hit by the steam, then use it again to reach the platform. Turn off the electricity like you did earlier, but this time, make sure you shoot the conductors that are blocking your path. Do another button puzzle with max to move on.
 
+In this next section, you need to go down and use your bad breath on the fans to raise the platforms so you can make it across.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428449.png">
+> Tip: Right before you attempt to jump on the first spinning platform, the camera will switch to a locked angle. This can throw off your depth perception and cause you to fail the jump. An easier way to to do this is to go into third person mode so you can time when you need to jump a lot better.
 
-<big><pre>
-[Scoutmaster Grinch (5)](https://retroachievements.org/achievement/380745)
-_Defeat the Lakemaster in 'Wholake South Shore' without taking damage._
-</pre></big>
+In the final section before you enter the generator building, you need to open the doors at the other side of the power line, which is locked. Make your way across the line, and drop down into the area blocked off by electric force fields. Shoot the green button on the generator to open the door. You'll have 50 seconds to reach the door, which should be plenty of time.
 
+> Tip: You can climb back up the platforms without having to use the rocket spring by grabbing the ledges, which saves a lot of time. Don't forget to hold down to move across the power line faster!
+
+### The Generator Building
+
+You've made it to the core of the power plant, and now this is where the fun begins. In order to make your way up, you need to get to the platform that's being guarded. You can't just walk on over as the guard will electrify the ground, so what you need to do is slime him. He won't make it easy, as he'll jump around frantically to dodge your shots, but as long as you can slime him and give him your bad breath in time, you'll be good to go.
+
+> Tip: If you see any grates on the ground, then a guard is guaranteed to be on it, so stay aware.
+
+Once you've made it up, go to the right and use the Octopus Climbing device to climb up the steel walls. You'll need to slime the cameras so that you can get through the door. Shoot the green button in front of you shut down the first generator, then go back down and head to the left where the electric gate was, and go onto the moving platform.
+
+Shoot the green button next to the power line to shut it off. When you get to the electrified walls, you'll need to use the Slime shooter on them so they can safely be climbed up. Make sure have spare nitro eggs to take care of the Orb-bot. After going through the door, make sure you turn around so you can shoot the green button and deactivate the power line you'll use later. Go up the wall, then next to the active power line and enter third person mode, as there is another green button hiding behind the metallic structure. Go on the now deactivated line and shoot the green button by the guard to deactivate the second generator, and then continue across to deactivate the third.
+
+Go back down to where the door passageway is, and go across the power line nearby to get to the final button. Take care of both the guard and the orb-bot, then shoot the final button to shut down all of the power. Afterwards, you can enter the vacuum tube to the right at the start as a shortcut back to the central dump, and then return to Mount Crumpit from there.
+
+## Wholake
+
+And now for the final area! Despite not being all that related to Christmas, Wholake remains a location that who-citizens enjoy coming to. Let's change that, for the worst, of course!
 
         
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428448.png">
@@ -811,7 +827,16 @@ _Defeat the Lakemaster in 'Wholake South Shore' without taking damage._
 _Obtain the Scout Costume in the 'Lakemaster's Cabin'._
 </pre></big>
 
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428449.png">
+
+<big><pre>
+[Scoutmaster Grinch (5)](https://retroachievements.org/achievement/380745)
+_Defeat the Lakemaster in 'Wholake South Shore' without taking damage._
+</pre></big>
     
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428447.png">
 
@@ -885,10 +910,10 @@ The Grinch Copter Blueprints are unique, as there 4 scattered throughout each of
 8. In the cave in White Mountain Civic Center, trapped in an ice block that requires an icicle to be shot at to break
 
 * The Dump
-9. In the First section of the power plant, inside a small tunnel at the end
-10.
-11.
-12.
+9. In the first section of the power plant, inside a small tunnel at the end
+10. About halfway through the first section of the power plant, on the platform across a bridge
+11. In the Generator Building, right where you enter. Can only be obtained after shutting off the power
+12. In the Generator Building, in the spot where you deactivate the third generator
 
 * Wholake
 13.
