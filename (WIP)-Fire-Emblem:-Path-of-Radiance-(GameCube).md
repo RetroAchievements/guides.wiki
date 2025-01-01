@@ -1096,7 +1096,7 @@ If you're playing on Hard difficulty, you'll also earn [A Hard March Towards the
 
 ## Chapter 7: Shades of Evil
 
-[<img src="https://github.com/user-attachments/assets/609775e2-91a5-443e-9195-d799c61cfee2"  width="auto" height="auto">](https://github.com/user-attachments/assets/609775e2-91a5-443e-9195-d799c61cfee2)
+[<img src="https://github.com/user-attachments/assets/4743d97c-c06b-44f2-81a0-65b09c17b19f"  width="auto" height="auto">](https://github.com/user-attachments/assets/609775e2-91a5-443e-9195-d799c61cfee2)
 
 #
 
@@ -1428,7 +1428,7 @@ When defeated, have Ike seize the point to finish the map. You'll also earn [Pir
 
 ## Chapter 10: Prisoner Release
 
-[<img src="https://github.com/user-attachments/assets/0266603c-0a6b-4673-a702-f62bd046ad21"  width="auto" height="auto">](https://github.com/user-attachments/assets/0266603c-0a6b-4673-a702-f62bd046ad21)
+[<img src="https://github.com/user-attachments/assets/cc7af54e-c154-4cb9-a891-eb2ae9b6dbce"  width="auto" height="auto">](https://github.com/user-attachments/assets/0266603c-0a6b-4673-a702-f62bd046ad21)
 
 #
 
@@ -2264,7 +2264,7 @@ After killing the boss, have Ike seize the objective, once you've also opened al
 
 #
 
-**Conditions**
+**Conditions**\
 Victory: Rout Enemy\
 Defeat: Ike dies
 
@@ -2308,7 +2308,9 @@ x2 Myrmidon, x1 Fighter, near the Halberdier.
 **Guide**\
 This chapter will be devided into 4 stages, taking place in the same map but on different parts of it. Each stage is essentially a normal map, but you'll get to save in-between stages. You won't be able to access the shop after finishing Stage 1, but you'll be able to call in two allied units as a reinforcement, who can not only make it easier to clear the stages, but also carry items and weapons, in case your units need it.
 
-An important suggestion, however, is to take this opportunity to level up or promote your main units, as these maps can give a good amount of EXP. Also, buy one Pure Water to each of your units. This will become important in Stage 3.
+An important suggestion, however, is to take this opportunity to level up or promote your main units, as these maps can give a good amount of EXP. This is especially important for Ike, as he will promote at the end of this chapter. Make sure he gets to level 20 at the end of the chapter.
+
+Also, buy one Pure Water to each of your units. This will become important in Stage 3.
 
 For this stage, try to move to the center of the map while making sure to keep your frontline units healthy and your backrow units protected, especially by the reinforcements that will soon arrive in their direction. As you move, watchout for the swamp tile, as that can cause to reduce your movement.
 
@@ -2532,12 +2534,91 @@ When Oliver is defeated, you'll finally clear this chapter and earn the achievem
 
 ## Chapter 18: Crimea Marches
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460512.png">
+[<img src="https://github.com/user-attachments/assets/325b76b0-d43c-48c5-8855-87257b2c84e4"  width="auto" height="auto">](https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674)
 
-<big><pre>
-[Counterattack! (5)](https://retroachievements.org/achievement/394912)
-_Clear 'Crimea Marches'_
-</pre></big>
+#
+
+**Conditions**\
+Victory: Rout\
+Defeat: Ike Dies
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 10 turns or less: 300 BEXP (-30 for each extra turn)\
+Clear the chapter: 150 BEXP
+
+#
+
+**Ally**\
+Army: 13 (If you choose "Allow to Join", Reyson, Ulki, and Janaff will join you)
+
+**Enemy**\
+![B-Red](https://github.com/user-attachments/assets/3011f0f4-c9c9-4284-897b-b6ca3bed3c60) Kayachey\
+![S-Red](https://github.com/user-attachments/assets/88845777-2319-4431-89e1-74352a9beb51) Shinon (to recruit him, you need to have Rolf talk to him, then defeat him with Ike)\
+Army: 22
+
+#
+
+**Treasures**\
+![1-White](https://github.com/user-attachments/assets/adf668c1-c684-4f75-b9e1-517df308f926) Chest: ![Recover](https://github.com/user-attachments/assets/6f4af42f-24b5-4ce3-98a3-2570883cf336) Recover\
+![2-White](https://github.com/user-attachments/assets/7ea4391a-6780-4b14-aa1f-8cde9c92f9fa) Chest: ![Silence](https://github.com/user-attachments/assets/53098a6d-ae50-407c-a496-f5046935334a) Silence\
+![3-White](https://github.com/user-attachments/assets/0032e938-6cd1-4643-b356-1edfefc394da) Chest: ![Wrath (Scroll)](https://github.com/user-attachments/assets/b55c790d-dd58-48b1-a1ca-000bd9a7174e) Wrath
+
+**Enemy Drops**\
+![B-Red](https://github.com/user-attachments/assets/3011f0f4-c9c9-4284-897b-b6ca3bed3c60) Kayachey: ![Tornado](https://github.com/user-attachments/assets/3a9add6a-bf4f-4da4-a721-50dfe67836f9) Tornado\
+![S-Red](https://github.com/user-attachments/assets/88845777-2319-4431-89e1-74352a9beb51) Shinon: ![Brave Bow](https://github.com/user-attachments/assets/006a1363-17d8-43e3-839f-3f975a3dfc33) Brave Bow (you'll get this wether you fulfill the requirement to recruit him or not)\
+![A-White](https://github.com/user-attachments/assets/eb062c65-795d-4e6d-9fdd-240466ab61d7) Knight: ![Knight Kiler](https://github.com/user-attachments/assets/6c911fdf-2960-452c-8c01-cd2d4424394e) Knight Killer\
+![B-White](https://github.com/user-attachments/assets/62e46975-24ea-4547-a9f2-2abdc673bcd9) Sage: ![Shade (Scroll)](https://github.com/user-attachments/assets/86a67b07-42cb-4c0e-9cc4-7dc0eb48f993) Shade
+
+#
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/c734bf9d-690d-4524-9407-d8f126261667) Turn 4:\
+x2 Ravens (untransformed).
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/728c877b-6dad-429e-9646-e5b385a22814) Turn 6:\
+x3 Ravens (untransformed), near the precedent reinforcement.
+
+![Reinforcement - Red](https://github.com/user-attachments/assets/238f102f-f0af-4364-983e-5af4c79d59c8) Turn 7:\
+x2 Lance Knights, at the starting point.
+
+![Reinforcement - Purple](https://github.com/user-attachments/assets/6f80087e-1abd-4af7-9c6b-4e68afbaa91c) Turn 8:\
+x1 Axe Knight, x1 Lance Knight, x1 Paladin, in the same position as the precedent reinforcement.
+
+#
+
+Boss
+
+![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/3283f56d-a084-4101-b5ce-05de16828675) Shinon
+
+| **Sniper Lv ?** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | ? | ? | ? | ? | ? | ? | ? | ? | 9 | 10 | 7 |
+
+| **Equipment** | ![Brave Bow](https://github.com/user-attachments/assets/006a1363-17d8-43e3-839f-3f975a3dfc33) Brave Bow | ![Vulnerary](https://github.com/user-attachments/assets/c586698b-a461-45dc-9839-0756acf643e8) Vulnerary |
+|:-----|:-----|:-----|
+
+| **Skills** | ![Provoke](https://github.com/user-attachments/assets/99e761a3-99e7-4ddf-a039-bbecf70910df) Provoke |
+|:-----|:-----|
+
+<sub>Shinon's level and stats will depend on the level and stats that he had at the end of Chapter 7</sub>
+
+![Small_portrait_kayachey_fe09](https://github.com/user-attachments/assets/a7eff5c4-5510-40b4-8e83-6132ba3f4bcf) Kayachey
+
+| **Sage Lv 8** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | 32 | 6 | 18 | 15 | 15 | 17 | 10 | 16 | 10 | 10 | 6 |
+
+| **Equipment** | ![Tornado](https://github.com/user-attachments/assets/3a9add6a-bf4f-4da4-a721-50dfe67836f9) Tornado Tornado | ![Elixir](https://github.com/user-attachments/assets/899e5c4f-4051-4eb6-bd41-4cdaf6bea6db) Elixir |
+|:-----|:-----|:-----|
+
+| **Skills** | ![Nihil](https://github.com/user-attachments/assets/77ba0840-def1-4962-bb0b-f13d3d2d9079) Nihil |
+|:-----|:-----|
+
+#
+
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460513.png">
 
@@ -2552,6 +2633,28 @@ _Recruit Ulki, Janaff and Reyson_
 [Bullseye! (10)](https://retroachievements.org/achievement/394914)
 _Recruit Shinon_
 </pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460512.png">
+
+<big><pre>
+[Counterattack! (5)](https://retroachievements.org/achievement/394912)
+_Clear 'Crimea Marches'_
+</pre></big>
+
+#
+
+**Guide**\
+When beginning the chapter, after some dialog, you'll be asked if Reyson can join you. If you decline him, you'll be given a scroll for the skill Renewal. If you accept, Reyson will join, together with Ulki and Janaff. This will also get you the achievement [Birds of a Feather Flock Together](https://retroachievements.org/achievement/394913).
+
+Remember to use your Occult Scrolls to your promoted units, especially to Ike.
+
+As you move forward, be aware of the two sages with long range magic. Put in front anyone who can tank their hits, or use some Pure Water to increase the RES of your most vulnerable units. Make sure to also put some units in the back, to deal with the Wyvern Riders and the reinforcements that can surprise you from the back. If you are using Reyson, remember, from now on, that it's especially important that he is not put in any danger, as he is very fragile (at the least against physical weapons, while he can tank magical weapons just fine with enough stats).
+
+Shinon will be an enemy in this chapter, weilding a Brave Bow, which lets him attack twice in a row. His stats are dependent on how you left him at the end of chapter 7, the chapter where he leaves you. Even if you left him at level 1, he can still be somewhat a danger for your more fragile units. After you've dealt with any units around him, you need to have Rolf talk to him first (Shinon is programmed to not attack Rolf at all, the same with Mist or Rhys). Once you've talked to Shinon with Rolf, have Ike defeat him. Don't worry if he looks like he died, you'll recruit him once you complete the chapter. This will of course earn you the achievement [Bullseye!)](https://retroachievements.org/achievement/394914).
+
+The boss weilds a long range tome, so he can also be annoying while dealing with other enemies and while trying to get to him. Once you've catched up to him, he'll be a sitting duck, unable to do anything, since he has no other weapon. Kill him with any unit that may need the EXP.
+
+When all the enemies in the map have been defeated, you'll finish the chapter and earn [Counterattack!](https://retroachievements.org/achievement/394912).
 
 ## Chapter 19: Entrusted
 
