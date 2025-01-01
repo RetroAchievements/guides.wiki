@@ -305,6 +305,22 @@ These losers roam around the power plant, with their long tasing rods and a mass
 
 ***
 
+### Who-Scouts
+![image](https://github.com/user-attachments/assets/ea06118b-c53e-42b0-a67c-7485d48469f5)
+
+Great, more children. These wretched things behave just like the children over at whoville, but instead of snowballs, they have slingshots. Take em out the same way you did with the children all the way back in the town.
+
+***
+
+
+***
+
+
+***
+
+
+***
+
 # Walkthrough
 
 And so, the game begins...
@@ -507,7 +523,7 @@ Okay, in all seriousness though, all you gotta do is grab the Beehives by shooti
 _Collect all nine Slime Shooter blueprints in 'Whoforest' in a single visit without getting stung by bees inside any cabin._
 </pre></big>
 
->WARNING: This achievement is MISSABLE! It is recommended that you go to the pause menu and save your game before entering any of the houses, and if you mess up, quit to the main menu and reload from there.
+>**WARNING:** This achievement is **MISSABLE**! It is recommended that you go to the pause menu and save your game before entering any of the houses, and if you mess up, quit to the main menu and reload from there.
 
 Once we've gotten done bee-ing a total menace, it's time we do some additional damage by trespassing into the who houses and stealing the blueprints for the slime shooter! If you want to do this without getting stung, make sure you run counterclockwise as you enter a house in order to prevent running directly into the bees, as they're still pretty upset over you dropping their homes into someone else's home! The orange and green houses by the ski lift, as well as the house on top of the tree, don't have any blueprints. 
 
@@ -568,7 +584,7 @@ _Give the Mayor Statue in 'The Whoville City Hall' a new makeover._
 _Complete 'Modifying the Mayor's Statue' in 'The Whoville City Hall' without sneaking in the hall or using the Grinch Copter._
 </pre></big>
 
->WARNING: This achievement is MISSABLE! The Slime Shooter is absolutely required to do this.
+>**WARNING**: This achievement is **MISSABLE**! The Slime Shooter is absolutely required to do this.
 
 Head to the city hall, and go inside to begin your next task. 
 
@@ -819,6 +835,7 @@ Go back down to where the door passageway is, and go across the power line nearb
 
 And now for the final area! Despite not being all that related to Christmas, Wholake remains a location that who-citizens enjoy coming to. Let's change that, for the worst, of course!
 
+> Note: Unlike the previous areas, the game will automatically boot you back to Mount Crumpit once you complete at least 3 tasks in Wholake.
         
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428448.png">
 
@@ -826,7 +843,6 @@ And now for the final area! Despite not being all that related to Christmas, Who
 [You've Been Demoted! (3)](https://retroachievements.org/achievement/380744)
 _Obtain the Scout Costume in the 'Lakemaster's Cabin'._
 </pre></big>
-
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428449.png">
@@ -837,6 +853,9 @@ _Defeat the Lakemaster in 'Wholake South Shore' without taking damage._
 </pre></big>
     
 
+> **WARNING**: This achievement is **MISSABLE!** The Lakemaster can only be fought once in a playthrough. If you take damage, or if the icon for this disappears while you fight him, exit the cabin through the fireplace and re-enter it. For added protection, save your game before you fight him.
+
+Before you do any proper tasks, you should focus on getting yourself a scout disguise, as Grinches aren't allowed into the North Shore
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428447.png">
 
@@ -878,7 +897,30 @@ Hopefully, if you've been exploring enough, you should have this achievement by 
 _Assemble the Marine Mobile._
 </pre></big>
 
-    
+The blueprints for the Marine Mobile can all be found in Wholake, with 8 in each shore respectively. Wholake is pretty sizeable and open, so a guide for the locations would be greatly beneficial:
+
+* **South Shore**
+1. At the beginning of the bridge leading to the Lakemaster's cabin.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+
+
+* **North Shore**
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428457.png">
 
