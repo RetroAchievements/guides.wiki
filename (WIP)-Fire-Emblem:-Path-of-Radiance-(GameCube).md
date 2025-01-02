@@ -882,10 +882,7 @@ _Clear 'Pirates Aground'_
 #
 
 **Guide**\
-If you go past the green line on the map above, past the Building on the right, Marcia will appear, near some enemy units. To recruit her, you need to make sure that Ike talks with her in this chapter, so that she retreats from the map and survives, for then recruit her in a later chapter. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shinon and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
-
-> [!WARNING]
-> Not only is Marcia a really good unit to consider using, but you need to talk to her in order to earn an achievement in Chapter 8, [On Wings](https://retroachievements.org/achievement/394828).
+If you go past the green line on the map above, past the Building on the right, Marcia will appear, near some enemy units. You need to make sure that Ike talks with her in this chapter, so that you may be able to recruit her in a later chapter. Best way to do this is to, of course, getting rid of all the enemies as fast as possibile, so Titania is going to be needed here to ensure that. Put Ike right in front of the green line, and the next turn have Titania kill the Bandit in front of the bridge of the boat. Then push Ike with Shinon and Gatrie, so that he can get as far as possibile, or rather as near as possibile to the Fighter on the other end of the bridge. This way, when Marcia appears, you'll be near enough to her with Ike, and Titania on the back can reach Ike no problem, or even go on the boat if Ike is capable of defeating in two rounds the Fighter.
 
 Once you've made sure to talk with Marcia, simply defeat all of the enemies on the map to get the EXP to your units, and then defeat the boss, with either Ike or Titania. The boss this time has and Hand Axe, letting him attack from a distance of 2 spaces. Just be aware of that if Ike needs to heal.
 
@@ -1886,8 +1883,7 @@ As for the map itself, you'll have only so much space to move your units around 
 
 On turn 3, Jill will appear in the down-left corner of the map. You don't have to worry about her being in danger, since she has the Laguzguard, cutting the damage the Ravens by half. Jill will try to approach Ike to talk to him. Make sure to not put Ike right on the edge of the boat, or Jill may be unable to reach Ike, due to Jill being on a lower elevation than Ike. When Jill has spoken to Ike, or viceversa, you'll recruit her, and earn the achievement [Laguz Hunter](https://retroachievements.org/achievement/394892).
 
-> [!WARNING]
-> Remember that you need both Jill and Mist support up to level A before chapter 20, for the achievement [What Side Are You On](https://retroachievements.org/achievement/406780) (also requires to be playing on Hard Difficulty).
+From the moment you recruit Jill, you'll need to make sure that both Mist and Jill are deployed together (this map included), to built up their support level for the achievement [What Side Are You On](https://retroachievements.org/achievement/406780).
 
 The Ravens and the Boss can all be killed as early as turn 9, as long as you keep your units healthy and position them in defensively. However, there are other Ravens that can appear on later turns, most of them holding items that can be useful to you. If you are interested in getting these items, it is suggested to kill the boss (because of the Demiguard, he is not so bad to deal with), then keep at the least one Raven alive by not attacking it and unequipping any weapons, no to counterattack it on enemy phase. When the next wave of Ravens appears, kill that Raven (unless it detransformed, then leave it be), and kill the other Ravens. Do this until you've grabbed all the items.
 
@@ -2687,7 +2683,7 @@ When Oliver is defeated, you'll finally clear this chapter and earn the achievem
 <summary>Chapter 18: Crimea Marches</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/24710910-6a1e-4207-bef7-13c2e71040cb"  width="auto" height="auto">](https://github.com/user-attachments/assets/24710910-6a1e-4207-bef7-13c2e71040cb)
+[<img src="https://github.com/user-attachments/assets/3db5373b-a32b-46f8-bdf5-14030389f14a"  width="auto" height="auto">](https://github.com/user-attachments/assets/3db5373b-a32b-46f8-bdf5-14030389f14a)
 
 #
 
@@ -2797,6 +2793,8 @@ _Clear 'Crimea Marches'_
 #
 
 **Guide**\
+The Silence Staff you can find in this chapter is very important for the achievement [Shining Light](https://retroachievements.org/achievement/400729) on Final Chapter: Repatriation. Make sure to deploy Volke/Sothe and to get this staff before finishing the chapter.
+
 When beginning the chapter, after some dialog, you'll be asked if Reyson can join you. If you decline him, you'll be given a scroll for the skill Renewal. If you accept, Reyson will join, together with Ulki and Janaff. This will also get you the achievement [Birds of a Feather Flock Together](https://retroachievements.org/achievement/394913).
 
 Remember to use your Occult Scrolls to your promoted units, especially to Ike.
