@@ -1,4 +1,4 @@
-![image](<blockquote class="imgur-embed-pub" lang="en" data-id="a/tBWR1mK"  ><a href="//imgur.com/a/tBWR1mK">Zelda 2 Banner</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+![image](https://imgur.com/gIQo2Ku)
 
 # 1) Synopsis
 
