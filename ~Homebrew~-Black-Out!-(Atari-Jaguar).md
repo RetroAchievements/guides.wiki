@@ -8,7 +8,7 @@ You're welcome. Let's begin.
 
 _Initial guide by Mindez_
 
-_Updated by SuperGamer18_
+_Slighty updated by SuperGamer18_
 
 # Notation
 
