@@ -1,4 +1,4 @@
-![image](https://imgur.com/gIQo2Ku)
+![image](![image](https://github.com/user-attachments/assets/e0f35e3d-b265-4389-9c66-781113fedc3a))
 
 # 1) Synopsis
 
