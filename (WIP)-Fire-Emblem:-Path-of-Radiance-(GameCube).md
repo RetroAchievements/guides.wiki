@@ -230,8 +230,8 @@ Trial Maps will let you use characters that you've used up until the final chapt
   <img src="https://github.com/user-attachments/assets/c8044696-7692-485f-b46a-d5eb5c12d723"/>
 </p>
 
-Each unit has different stats that can determine each one's strenght and weakness.
-* **Strenght (STR)**: Determines the amount of damage dealt with physical weapons (Swords, Axes, Spears, Bows). It also determines if your attack speed is penalized if there is a difference between this stat and the Weight stat of the weapon used.
+Each unit can have a different set amount of stats on them. These can determine the strenght and the weakness of each unit:
+* **Strenght (STR)**: Determines the amount of damage dealt with physical weapons (Swords, Axes, Spears, Bows). It also determines if your attack speed is penalized if there is a negative difference between this stat and the Weight stat of the weapon used.
 * **Magic (MAG)**: Determines the amount of damage dealt with magical weapons (Fire, Wind, Thunder, Light, Elemental Weapons). It also determines the amount of healing done with Staves, and the range or the accuracy of certain Staves.
 * **Defence (DEF)**: Determines how much physical damage is lessened.
 * **Resistance (RES)**: Determines how much magical damage is lessened.
@@ -240,6 +240,19 @@ Each unit has different stats that can determine each one's strenght and weaknes
 * **Luck (LCK)**: Determines the accuracy of the unit's attacks, as well as the capability of dodging enemies's attacks. Most importantly decreases the possibility of being hit by a critical hit.
 * **Weight (WT)**: Determines the heaviness of the unit. If a unit has 2 points compared to another unit, they are capable of rescuing that unit, or to shove them one space in front (also possible against enemy units).
 * **Build/Constitution (CON)**: Determines the Weight of a unit. Compared to older Fire Emblem titles, CON is not used to determine the attack speed of a unit.
+
+The rest of the stats are related to the primary ones:
+* **Attack (ATK)**: Amount of damage dealt by the unit with the currently equipped weapon;
+* **Hit**: Value that determines the probability to hit enemy units;
+* **Avoidability (AVO)**: Value that determines how probable it is to avoid attacks from enemy units;
+* **Critical (CRIT)**: Value that determines the probability of dealing x3 the damage with a critical hit;
+* **Dodge (DDG)**: Value that determines the probability of avoiding critical hits, by decreasing the critical hit of the enemy;
+* **Range (RNG)**: The distance a unit is capable of attacking from, based on currently equipped weapon;
+* **Effect**: Unit's capability of dealing x2 the damage against specific enemy units, based on currently equipped weapon.
+
+Units can increase these stats primarily by leveling up. Each unit have different **Growth Rates** on each stat, determining how likely it is to increase said stat on level up. For example, Ike has a growth rate of **75%** on **HP**, meaning it is very likely that he'll increase his HP on each level up. However, he also has **20%** in **MAG**, meaning it won't be very likely that he gets MAG stats on level up.
+
+Units can also earn stats by changing class, wether they do so by using a **Master Seal** or by leveling up again upon reaching level 20. They can also earn stats by using **Stat Boosters**.
 
 ### Stat Boosters
 
@@ -258,7 +271,7 @@ These items can increase one stat of a unit by some points after usage, up to th
 | ![Boots](https://github.com/user-attachments/assets/3e87a11d-1f4d-4536-adb0-f673fd76b965) Boots | Increases MOV by 2 points |
 | ![Statue Fragment](https://github.com/user-attachments/assets/6ecfefd2-9dfe-44bc-9a9b-8607102928ce) Statue Frag | Increases CON by 2 points |
 
-### Bands (Only after beating the game once)
+### Bands (Only available after beating the game once)
 
 These items are only available on a completed save file, and can increase the equipped unit's growth rate of a specific stat. This can make it more probable to level up one stat, although the increase is not that much. They can be found either on some allied or recruitable units or on some bosses.
 
@@ -522,12 +535,12 @@ When clearing a chapter, if you have the related setting activated, you can be n
 * **Attack Speed**: SPD - (Weapon's Weight - Unit's Strenght)
 * **Double Attack**: Player Unit's Attack Speed > = 4 of enemy unit's Attack Speed
 * **Accuracy**: Weapon Hit + (SKL x 2) + LCK + Triangle Bonus + Biorhythm Bonus + Support Bonus
+* **Accuracy (while in combat)**: Player Unit's Accuracy - Enemy Unit's Avoidance
 * **Avoidance**: (Attack Speed x 2) + LCL + Biorhythm bonus + Support bonus + Terrain bonus
-* **Combat Accuracy**: Player Unit's Accuracy - Enemy Unit's Avoidance
 * **Staff's Accuracy**: {30 + [(MAG – Enemy Unit’s RES) x 5] + SKL} – (Distance between units x 2)
-* **Critical Chance**: Weapon's Critical + (SKL / 2) + Support Bonus + Bond Bonus + Critical Bonus
-* **Critical Avoidance**: LCK + Support Bonus (100% if Bond Bonus in effect)
-* **Combat Critical**: Player Unit's Critical Chance + Enemy Unit's Avoidance
+* **Critical**: Weapon's Critical + (SKL / 2) + Support Bonus + Bond Bonus + Critical Bonus
+* **Critical (while in combat)**: Player Unit's Critical Chance + Enemy Unit's Avoidance
+* **Dodge**: LCK + Support Bonus (100% if Bond Bonus in effect)
 
 ### Explanation of some bonuses
 
@@ -554,9 +567,14 @@ When clearing a chapter, if you have the related setting activated, you can be n
 
 # Walktrough
 
-## Prologue: Mercenaries
+<br>
+<details>
+
+<summary>Prologue: Mercenaries</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/5e33f995-89a2-4291-a437-7323fc6568e6"  width="auto" height="auto">](https://github.com/user-attachments/assets/5e33f995-89a2-4291-a437-7323fc6568e6)
+
 
 #
 
@@ -635,7 +653,15 @@ There is no achievement for completing the prologue, but there is one achievemen
 
 Simply open your inventory during your turn, select the Trainer and discard it. A cutscene will play, were Mist scolds you and gives back your sword. You'll get the achievement, and you'll also be an idiot.
 
-## Chapter 1: The Battle Begins
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 1: The Battle Begins</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/5c3cd9a1-5953-4c74-86bf-4ec65044a77a"  width="auto" height="auto">](https://github.com/user-attachments/assets/5c3cd9a1-5953-4c74-86bf-4ec65044a77a)
 
@@ -701,9 +727,17 @@ Top right Building is impossible to save, so don't you bother trying to save it.
 
 The boss can be easily defeated by Titania, but consider sending Ike instead, so that he gets some EXP out of it. Seize the mansion after defeating Zawana, and you've cleared your first chapter and earned [Fresh Member of the Greil Mercenaries](https://retroachievements.org/achievement/394770).
 
-## Chapter 2: Rescue
+</details>
 
-[<img src="https://github.com/user-attachments/assets/190bb7eb-f0f4-4632-9d91-01aea80821ff"  width="auto" height="auto">](https://github.com/user-attachments/assets/190bb7eb-f0f4-4632-9d91-01aea80821ff)
+#
+
+<br>
+<details>
+
+<summary>Chapter 2: Rescue</summary>
+<br>
+
+[<img src="https://github.com/user-attachments/assets/21084368-c692-4a60-8d7a-dc05ee698e39"  width="auto" height="auto">](https://github.com/user-attachments/assets/21084368-c692-4a60-8d7a-dc05ee698e39)
 
 #
 
@@ -770,7 +804,15 @@ Many enemy units will move towards you at the beginning, and you now have one un
 
 As you move forward, make use of the thickest in the middle of the map to per chance avoid enemies attacks. Reaching the boss, have Ike killing him, but make sure to drag the boss away from the thicket. On hard difficulty, the boss moves if you're near his range, so use that to move him out of there. Killing all of the enemies will finish the chapter and earn you [Kidnapped!](https://retroachievements.org/achievement/394771).
 
-## Chapter 3: Pirates Aground
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 3: Pirates Aground</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/a5d4bb06-bb8f-4cb7-92cf-f60a10567cc3"  width="auto" height="auto">](https://github.com/user-attachments/assets/a5d4bb06-bb8f-4cb7-92cf-f60a10567cc3)
 
@@ -849,7 +891,15 @@ Once you've made sure to talk with Marcia, simply defeat all of the enemies on t
 
 Killing the boss will end the chapter and get you the achievement [Sea Scum](https://media.retroachievements.org/Badge/460347.png).
 
-## Chapter 4: Roadside Battle
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 4: Roadside Battle</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/3c225495-0b36-4043-8338-800db5910811"  width="auto" height="auto">](https://github.com/user-attachments/assets/3c225495-0b36-4043-8338-800db5910811)
 
@@ -917,7 +967,15 @@ The boss this time around is an armored unit. They have higher defence but low r
 
 Killing the boss will finish the chapter and give you the achievement [The War Begins](https://media.retroachievements.org/Badge/460348.png), however you should try to kill all the enemies here with the units that you want to build up, as there is a good amount of EXP here.
 
-## Chapter 5: Flight!
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 5: Flight!</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/85036083-a911-41a4-afac-e3ad7e34d3c5"  width="auto" height="auto">](https://github.com/user-attachments/assets/85036083-a911-41a4-afac-e3ad7e34d3c5)
 
@@ -1010,7 +1068,15 @@ First and foremost, kill all the enemies right outside the gate. When their numb
 
 When you've defended the point until the last turn, if you've killed Dakova, you should get the achievement [Dakova the Slain](https://retroachievements.org/achievement/394775). Of course, you'll also get the achievement for finishing the chapter, [Into the Mist](https://retroachievements.org/achievement/394774).
 
-## Chapter 6: A Brief Diversion
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 6: A Brief Diversion</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/57db2924-8111-4642-9686-b0385c32b655"  width="auto" height="auto">](https://github.com/user-attachments/assets/57db2924-8111-4642-9686-b0385c32b655)
 
@@ -1090,11 +1156,17 @@ If you still have the Hammer, that can be put to good use against the Knights, o
 
 The boss this time around is an Halberdier, a promotion of the Soldier class. It does have respectable stats, and weilds a Short Spear, a more advanced Javelin, so using Soren might be too risky. Use anyone with good DEF, or Titania too.
 
-When you've cleared this map by making Ike escape, you'll get [Escaping the Homeland](https://retroachievements.org/achievement/394776).
+When you've cleared this map by making Ike escape, you'll get [Escaping the Homeland](https://retroachievements.org/achievement/394776). If you're playing on Hard difficulty, you'll also earn [A Hard March Towards the South](https://retroachievements.org/achievement/394777).
 
-If you're playing on Hard difficulty, you'll also earn [A Hard March Towards the South](https://retroachievements.org/achievement/394777).
+</details>
 
-## Chapter 7: Shades of Evil
+#
+
+<br>
+<details>
+
+<summary>Chapter 7: Shades of Evil</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/4743d97c-c06b-44f2-81a0-65b09c17b19f"  width="auto" height="auto">](https://github.com/user-attachments/assets/609775e2-91a5-443e-9195-d799c61cfee2)
 
@@ -1192,7 +1264,15 @@ The boss of this map, Baulmer, will appear only when you cross the orange line o
 
 After taking care of all the enemies carefully, you can go and kill the boss. Make sure that the units have enough HP to take another hit next turn, especially Ike with his low RES, and to remember to use ranged weapons anyway, like the Short Spear or the Hand Axe, or Shinon's Bows. After killing every enemy on the map, there will be some cutscenes, and then you'll earn the achievement, [Reunited](https://retroachievements.org/achievement/394821).
 
-## Chapter 8: Despair and Hope
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 8: Despair and Hope</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/894e0ac4-44f1-46c3-a96d-c28ba8d02d2e"  width="auto" height="auto">](https://github.com/user-attachments/assets/894e0ac4-44f1-46c3-a96d-c28ba8d02d2e)
 
@@ -1309,7 +1389,15 @@ Make sure that everyone has Vulneraries, and that Rhys is at no risk of being ta
 _Clear 'Despair and Hope'_
 </pre></big>
 
-## Chapter 9: Gallia
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 9: Gallia</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/eb356b8a-9cf9-4fda-8f3c-4ed2eae911a2"  width="auto" height="auto">](https://github.com/user-attachments/assets/eb356b8a-9cf9-4fda-8f3c-4ed2eae911a2)
 
@@ -1426,7 +1514,15 @@ The actual boss, Kotaff, has a Knight Killer, which he can easily kill Titania w
 
 When defeated, have Ike seize the point to finish the map. You'll also earn [Pirates!](https://retroachievements.org/achievement/394827).
 
-## Chapter 10: Prisoner Release
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 10: Prisoner Release</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/cc7af54e-c154-4cb9-a891-eb2ae9b6dbce"  width="auto" height="auto">](https://github.com/user-attachments/assets/0266603c-0a6b-4673-a702-f62bd046ad21)
 
@@ -1552,14 +1648,15 @@ As per the non-stealth option, it is not generally suggested, as the BEXP can be
 
 When Ike escapes through the escape point, whether in stealth or not, you'll get [Pressured Shoulders](https://retroachievements.org/achievement/394829).
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460424.png">
+</details>
 
-<big><pre>
-[Pressured Shoulders (5)](https://retroachievements.org/achievement/394829)
-_Clear 'Prisoner Release'_
-</pre></big>
+#
 
-## Chapter 11: Blood Runs Red
+<br>
+<details>
+
+<summary>Chapter 11: Blood Runs Red</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/bf3d5537-77aa-4a7f-b5ab-453c1ffa5bfe"  width="auto" height="auto">](https://github.com/user-attachments/assets/bf3d5537-77aa-4a7f-b5ab-453c1ffa5bfe)
 
@@ -1670,7 +1767,15 @@ Agains the boss, Mackoya, you need to bait his attack with the Bow with one of y
 
 Your only obstacle will be a Knight guarding the Arrive point with a Javelin. Once you have taken care of him, reach the point with anybody, and you'll clear the chapter. This will also earn you the achievement [Ignorance Is Bliss](https://retroachievements.org/achievement/394839).
 
-## Chapter 12: A Strange Land
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 12: A Strange Land</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/d9a5cf8a-2c9a-4908-ac5c-945869fa2340"  width="auto" height="auto">](https://github.com/user-attachments/assets/d9a5cf8a-2c9a-4908-ac5c-945869fa2340)
 
@@ -1788,7 +1893,15 @@ The Ravens and the Boss can all be killed as early as turn 9, as long as you kee
 
 When all the enemies are defeated, the map will be cleared. You'll also get the achievement [Helping Hand](https://retroachievements.org/achievement/394890).
 
-## Chapter 13: A Guiding Wind
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 13: A Guiding Wind</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/ab9bfc58-a87e-43bd-8c6c-daa1e6bb63ae"  width="auto" height="auto">](https://github.com/user-attachments/assets/ab9bfc58-a87e-43bd-8c6c-daa1e6bb63ae)
 
@@ -1939,7 +2052,15 @@ Just clearing the chapter, you'll earn [Begnion Beginnings](https://retroachieve
 
 If you clear the chapter on Hard Mode, you'll also earn [Halfway through a Hard Journey](https://retroachievements.org/achievement/394899).
 
-## Chapter 14: Training
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 14: Training</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/bead09e3-a7d6-4e5a-912f-54992637819a"  width="auto" height="auto">](https://github.com/user-attachments/assets/bead09e3-a7d6-4e5a-912f-54992637819a)
 
@@ -2028,7 +2149,15 @@ The boss himself can be very dangerous due to having very high critical chance, 
 
 Once the boss is killed, the chapter will end, and will earn you [Sniffing the Truth](https://retroachievements.org/achievement/394901).
 
-## Chapter 15: The Feral Frontier
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 15: The Feral Frontier</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/6e6c120a-3ea0-40c6-9559-4b37af97515f"  width="auto" height="auto">](https://github.com/user-attachments/assets/6e6c120a-3ea0-40c6-9559-4b37af97515f)
 
@@ -2150,7 +2279,15 @@ If you are able to find all of the hidden treasures in the map, you will also ea
 
 Simply clearing the map will earn you [Desert Classic](https://retroachievements.org/achievement/394904). If you are able to defeat Muarim, without killing any other Laguz on the map, you will earn [Freedom and Peace](https://retroachievements.org/achievement/394905).
 
-## Chapter 16: The Atonement
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 16: The Atonement</summary>
+<br>
 
 [<img src="https://github.com/user-attachments/assets/3215b7a0-3a20-4c63-a1c6-0f69317c9846"  width="auto" height="auto">](https://github.com/user-attachments/assets/3215b7a0-3a20-4c63-a1c6-0f69317c9846)
 
@@ -2256,9 +2393,17 @@ Kimaarsi's Spear can be dangerous for your Mages, so instead make someone with h
 
 After killing the boss, have Ike seize the objective, once you've also opened all the chests in the map (especially the one with Full Guard). You'll finish the chapter, and also earn [Suspicious Bishop](https://retroachievements.org/achievement/394908)
 
-## Chapter 17: Day Breaks
+</details>
 
-### Stage 1
+#
+
+<br>
+<details>
+
+<summary>Chapter 17: Day Breaks</summary>
+<br>
+
+## Stage 1
 
 [<img src="https://github.com/user-attachments/assets/331fb4f0-184d-4f11-8f3e-349d920a2caf"  width="auto" height="auto">](https://github.com/user-attachments/assets/331fb4f0-184d-4f11-8f3e-349d920a2caf)
 
@@ -2318,7 +2463,7 @@ Enemies won't have much in particular, except for an Halemberdier who has a Kill
 
 Once you've defeated all of the enemies, you'll proceed to Stage 2.
 
-### Stage 2
+## Stage 2
 
 [<img src="https://github.com/user-attachments/assets/c7ba91cc-04f8-48ff-892e-1a2cf8ba463d"  width="auto" height="auto">](https://github.com/user-attachments/assets/c7ba91cc-04f8-48ff-892e-1a2cf8ba463d)
 
@@ -2371,7 +2516,7 @@ This stage is an arrive stage, so you could basically send either Marcia or Jill
 
 Once any of your units has reached the point, you'll move on to Stage 3.
 
-### Stage 3
+## Stage 3
 
 [<img src="https://github.com/user-attachments/assets/eb625df0-822f-46bc-9669-0940aade8832"  width="auto" height="auto">](https://github.com/user-attachments/assets/eb625df0-822f-46bc-9669-0940aade8832)
 
@@ -2449,7 +2594,7 @@ You don't necessarily need to kill all of the enemies here, so the best strategy
 
 If you are able to survive for 10 turns, you'll move to the final Stage.
 
-### Stage 4
+## Stage 4
 
 [<img src="https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674"  width="auto" height="auto">](https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674)
 
@@ -2532,9 +2677,17 @@ If you cross the green line, Tibarn with Reyson and his retainers, Janaff and Ul
 
 When Oliver is defeated, you'll finally clear this chapter and earn the achievement [Champion of Beauty](https://retroachievements.org/achievement/394911). Clearing this chapter will also finally change Ike's class into a Lord.
 
-## Chapter 18: Crimea Marches
+</details>
 
-[<img src="https://github.com/user-attachments/assets/325b76b0-d43c-48c5-8855-87257b2c84e4"  width="auto" height="auto">](https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674)
+#
+
+<br>
+<details>
+
+<summary>Chapter 18: Crimea Marches</summary>
+<br>
+
+[<img src="https://github.com/user-attachments/assets/24710910-6a1e-4207-bef7-13c2e71040cb"  width="auto" height="auto">](https://github.com/user-attachments/assets/24710910-6a1e-4207-bef7-13c2e71040cb)
 
 #
 
@@ -2574,17 +2727,17 @@ Army: 22
 #
 
 **Enemy Reinforcements**\
-![Reinforcement - Yellow](https://github.com/user-attachments/assets/c734bf9d-690d-4524-9407-d8f126261667) Turn 4:\
-x2 Ravens (untransformed).
-
-![Reinforcement - Orange](https://github.com/user-attachments/assets/728c877b-6dad-429e-9646-e5b385a22814) Turn 6:\
-x3 Ravens (untransformed), near the precedent reinforcement.
-
-![Reinforcement - Red](https://github.com/user-attachments/assets/238f102f-f0af-4364-983e-5af4c79d59c8) Turn 7:\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/c734bf9d-690d-4524-9407-d8f126261667) Turn 7:\
 x2 Lance Knights, at the starting point.
 
-![Reinforcement - Purple](https://github.com/user-attachments/assets/6f80087e-1abd-4af7-9c6b-4e68afbaa91c) Turn 8:\
+![Reinforcement - Orange](https://github.com/user-attachments/assets/728c877b-6dad-429e-9646-e5b385a22814) Turn 8:\
 x1 Axe Knight, x1 Lance Knight, x1 Paladin, in the same position as the precedent reinforcement.
+
+![Reinforcement - Red](https://github.com/user-attachments/assets/238f102f-f0af-4364-983e-5af4c79d59c8) When crossing the red line:\
+x3 Ravens (untransformed).
+
+![Reinforcement - Purple](https://github.com/user-attachments/assets/6f80087e-1abd-4af7-9c6b-4e68afbaa91c) When crossing the purple line:\
+x4 Ravens (untransformed), in the same location as the precedent one.
 
 #
 
@@ -2648,13 +2801,17 @@ When beginning the chapter, after some dialog, you'll be asked if Reyson can joi
 
 Remember to use your Occult Scrolls to your promoted units, especially to Ike.
 
-As you move forward, be aware of the two sages with long range magic. Put in front anyone who can tank their hits, or use some Pure Water to increase the RES of your most vulnerable units. Make sure to also put some units in the back, to deal with the Wyvern Riders and the reinforcements that can surprise you from the back. If you are using Reyson, remember, from now on, that it's especially important that he is not put in any danger, as he is very fragile (at the least against physical weapons, while he can tank magical weapons just fine with enough stats).
+As you move forward, be aware of the two sages with long range magic. Put in front anyone who can tank their hits, or use some Pure Water to increase the RES of your most vulnerable units. Send any unit with high movement to the Sages to make it safer for your units to traverse. Make sure to also put some units in the back, to deal with the Wyvern Riders and the reinforcements that can surprise you from the back. If you are using Reyson, remember, from now on, that it's especially important that he is not put in any danger, as he is very fragile (at the least against physical weapons, while he can tank magical weapons just fine with enough stats). He can be really useful to make some units reach the Sages or any other important enemy.
 
-Shinon will be an enemy in this chapter, weilding a Brave Bow, which lets him attack twice in a row. His stats are dependent on how you left him at the end of chapter 7, the chapter where he leaves you. Even if you left him at level 1, he can still be somewhat a danger for your more fragile units. After you've dealt with any units around him, you need to have Rolf talk to him first (Shinon is programmed to not attack Rolf at all, the same with Mist or Rhys). Once you've talked to Shinon with Rolf, have Ike defeat him. Don't worry if he looks like he died, you'll recruit him once you complete the chapter. This will of course earn you the achievement [Bullseye!)](https://retroachievements.org/achievement/394914).
+Shinon will be an enemy in this chapter, weilding a Brave Bow, which lets him attack twice in a row. His stats are dependent on how you left him at the end of chapter 7, the chapter where he leaves you. Even if you left him at level 1, he can still be somewhat a danger for your more fragile units. After you've dealt with any units around him, you need to have Rolf talk to him first (Shinon is programmed to not attack Rolf at all, the same with Mist or Rhys). Once you've talked to Shinon with Rolf, have Ike defeat him. Don't worry if he looks like he died, you'll recruit him once you complete the chapter. This will of course earn you the achievement [Bullseye!](https://retroachievements.org/achievement/394914).
 
 The boss weilds a long range tome, so he can also be annoying while dealing with other enemies and while trying to get to him. Once you've catched up to him, he'll be a sitting duck, unable to do anything, since he has no other weapon. Kill him with any unit that may need the EXP.
 
 When all the enemies in the map have been defeated, you'll finish the chapter and earn [Counterattack!](https://retroachievements.org/achievement/394912).
+
+</details>
+
+#
 
 ## Chapter 19: Entrusted
 
