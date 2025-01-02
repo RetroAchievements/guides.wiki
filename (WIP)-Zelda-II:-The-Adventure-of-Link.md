@@ -1,4 +1,4 @@
-![](https://imgur.com/gIQo2Ku)
+![](https://imgur.com/gIQo2Ku.png)
 
 # 1) Synopsis
 
