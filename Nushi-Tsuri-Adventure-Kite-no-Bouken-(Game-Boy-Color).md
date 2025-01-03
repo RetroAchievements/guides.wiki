@@ -1,6 +1,8 @@
 Nushi Tsuri Adventure: Kite no Bouken - Gameboy Color
 
-Constellation Location Guide
+If you are looking to play this game with a guide, I would highly recommend using the [Nushi Tsuri Adventure Speedrun Guide](https://docs.google.com/document/d/19ZUxFigafqNQNHLOD3iN7BQgcvKiZNYu/edit). All credit goes to Yoffer in the River King Speedruns Discord for creating and maintaining the guide. One of the best parts about their guide is that they linked unlisted Youtube videos that show you how to complete each of the sailing portions in the game. The sailing in this game is very difficult without a guide, and incredibly tedious/unforgiving if you mess up. This will be an indispensable resource for you...
+
+**Constellation Location Guide**
 
 This guide is very simple and pulled directly from the Constellation Notes in your Gear menu. There is very little information online on how to find these constellations, and at what times of year, so I wanted to put out some semblance of a resource for players looking to find them. Hope you enjoy the game.
 
