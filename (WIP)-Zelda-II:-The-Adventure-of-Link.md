@@ -74,7 +74,9 @@ _Safely retrieve the P-Bag on the crumbling bridge in the Palace on the Sea with
 [Snazzy (1)](https://retroachievements.org/achievement/302736)
 _Pick up a sharply dressed 1-up._
 </pre></big>
+
 When you enter a screen with a one-up, cast the SHIELD spell to turn the one-up red, then pick it up to unlock this.
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/336448.png">
 
@@ -82,6 +84,7 @@ When you enter a screen with a one-up, cast the SHIELD spell to turn the one-up 
 [The Sky is Falling (10)](https://retroachievements.org/achievement/302735)
 _Traverse the valley beyond the river monster without being hurt or using Fairy, Fire or Spell._
 </pre></big>
+
 After moving the monster out of your way with the whistle on the overworld, you'll be at a spot with 3 side-scrolling sections that you have to go through damageless. Easiest way is to go through them one, killing the enemies you see on the ground, then go from the left of the first section or from the right of the third section to attempt this. It'll be a little simpler.
 
 ### Keys to this playthrough
@@ -130,6 +133,7 @@ The main reason for this playthrough. Just make sure you never learn Shield, Lif
 
 This also means you won't be getting the magic key this time around, so be sure to control your magic so you have enough to use Fairy to bypass doors or get every key in each dungeon, which probably won't be as bad as it sounds this time around.
 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/348753.png">
 
 <big><pre>
@@ -139,18 +143,20 @@ _Defeat any Rebonack without having learned Down Thrust._
 
 Don't learn Down Thrust until you beat Rebonack, either in dungeon 3, or dungeon 6. Check the achievement page for various tips
 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/336436.png">
 
 <big><pre>
 [Not Afraid of the Dark (25)](https://retroachievements.org/achievement/302723)
 _Reach the Great Palace without the Candle or Cross in the first quest._
 </pre></big>
-This one is worth mentioning again. DO NOT get the candle in dungeon 1 or the cross in Dungeon 6 until after you get to the the Great Palace. Special care will be neaded to the final section of the world map. Check the achievement page for tips and tricks.
+
+This one is worth mentioning again. DO NOT get the candle in dungeon 1 or the cross in Dungeon 6 until after you get to the Great Palace. Special attention will be needed on the final section of the world map. Check the achievement page for tips and tricks.
 Make sure you do not finish those dungeons until after unlocking this. GO BACK AND GET THE CANDLE AND CROSS after unlocking this.
 
 ### Keys to this playthrough
-* As mentioned above, be sure to check each achievement's page for tips and tricks for this playthrough. 
-* Make sure you have unlocked all possible achievements so far. We want to make sure we have a few distractions as possible for playthrough #3.
+* As mentioned above, be sure to check each achievement's page for tips and tricks. Different players have different play styles. 
+* Make sure you have unlocked all possible achievements so far. We want to have as few distractions as possible for playthrough #3.
 
 ***
 
@@ -165,29 +171,9 @@ _Obtain the Triforce of Courage and awaken the Princess without continuing._
 
 ### Keys to this playthrough
 * Use the completed 100% file for this one, as there is no real difference between First and Second Quest except you keep your spells, and your Attack/Magic/Life stays at 8.
-* If the section your on has hole in it, Fairy over it
-* If the enemy is blue, and is not a skeleton, Fairy over it
+* If the section you are on has hole in it, Fairy over it.
+* If the enemy is blue, and is not a skeleton, Jump/Down Thrust or Fairy over it.
 * Map your route through the dungeons so you know which keys to get, and which to skip so you can Fairy through them.
 * Finishing a dungeon completely (jewel in statue) grants you an extra life if all your stats are maxed out. 
 * Don't grab the one-ups (except dungeon 6, obviously) until you are ready to go to the Great Palace. This way you'll have extra padding for the final push.
-* Make sure you have roughly 3 hours open in your life's schedule for this, or plan to keep your device turned on and running while you nap/etc.
-
-# 4) Dummy Section (conclusion/tips and tricks)
-
-Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
-
-***
-
-## Step 1: Dummy Step | **Total points: 999**
-
-Here is where you list the achievements and a guide for each. If multiple achievements are similar to each other and don't need a separate guide, feel free to put multiple achievement blocks below each other with a description after the final one.
-
-For achievement blocks, please copy the one you prefer from [this page](https://github.com/RetroAchievements/guides/wiki/Achievement-Code-Blocks), or use this [generator](https://raguides-template-generator.vercel.app/) to convert all achievements of a set.
-
-## Step 2: Dummy Step 2 | **Total points: 999**
-
-Empty Dummy Step, remove if unnecessary.
-
-## Step 3: Dummy Step 3 | **Total points: 999**
-
-Empty Dummy Step, remove if unnecessary.
+* Make sure you have roughly 3 hours open in your life's schedule for this, or plan to keep your device turned on and running while you sleep/etc.
