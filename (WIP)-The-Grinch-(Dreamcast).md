@@ -194,6 +194,32 @@ For when eggs aren't rancid enough, use this contraption to immobilize your enem
 
 Are you finding yourself stuck standing in front of a flat wall? Well, this gadget's got the answer to your, quite honestly, very peculiar problem! Simply jump up to a flat wall and you'll be able to climb up it like [SUPERHERO NAME WITHHELD DUE TO COPYRIGHT ISSUES]. Once you get to the top of a wall, press B to release yourself and climb up from hanging on the ledge.
 
+***
+
+### Marine Mobile
+<img src="https://github.com/user-attachments/assets/33ab3235-6f58-474f-82ec-54bef846c68b" width="200">
+
+This bad boy will allow you to explore the depths of Wholake!
+
+......That's it, really. 
+
+Uh... Let's take a look at the controls!!!
+
+ - **Control Stick** - Turn your sub left or right, as well as up or down when moving through the water
+ - **A** - Propel yourself through the water
+ - **X** - Propel yourself through the water, but faster (Be careful, as bonking into walls will cause you to take damage)
+ - **L + R on the surface** - Dive back below
+ - **B on the surface** - Jump up out of the water
+
+***
+
+### Grinch Copter
+<img src="https://github.com/user-attachments/assets/a67cfbcc-20bf-4576-906f-91a50d5b6630" width="200">
+
+The pinnacle of your engineering ability, allowing you to fly to locations you could never access before, and shatter unreachable presents with your sharp, spinning rotors! Use B to take off, as well as to gain height, but be warned: As you hold down B, your rotten eggs will deplete! Use this gadget wisely!
+
+> Note: While the Grinch Copter isn't necessary to beat the game, it IS however necessary for 100%, as some presents and a mission absolutely require it. It will also make traversing across levels much easier.
+
 
 ## Know Your Foes
 It's no big surprise that the Grinch just about hates everyone that evokes the slightest hint of happiness, or just straight up hates anything that breathes. The point is, the Grinch has MANY enemies. From innocent, curious children to even bigger, burlier beasts, here's how to deal with every enemy in the game!
@@ -311,13 +337,28 @@ These losers roam around the power plant, with their long tasing rods and a mass
 Great, more children. These wretched things behave just like the children over at whoville, but instead of snowballs, they have slingshots. Take em out the same way you did with the children all the way back in the town.
 
 ***
+### Porc-Who-Pines
+![image](https://github.com/user-attachments/assets/6895b3bb-07a9-4e4c-ae86-0674a76c14ad)
 
+Prickly little critters, native to the south shore of Wholake. They'll roll towards you if you get too close, but shooting them with rotten eggs from a distance is enough to scare em off. Plus, you'll get some of their thistles, too! They could be useful...
 
 ***
+### Darned Birds
+![image](https://github.com/user-attachments/assets/0ddabc3e-1aa1-42fa-a642-71c442d9e7a0)
 
+These rare enemies only appear at the overhang structure as you enter the north shore of Wholake. They can't be defeated as your attack options are limited by your disguise, so run like the dickens!
 
 ***
+### Gnats
+![image](https://github.com/user-attachments/assets/f7fb0ca5-01b7-43ed-bfcb-d930261e9a48)
 
+Distant cousins of the Mosquitoes you encountered all the way back in Whoville. These lakeside pests are more annoying, as your disguise prevents you from using your bad breath! Luckily, there should be a bug zapper nearby if you encounter one, so luring it to there would be a good idea.
+
+***
+### Moose
+![image](https://github.com/user-attachments/assets/6b1c6ac4-7c79-4bdb-b3a6-18573ca0c16b)
+
+The biggest threat to national security. These hostiles creatures can be found in the north shore of Wholake, and will charge at you if you stand around for too long. Despite their intimidating size, they can be quickly taken care of with a simple pancake.
 
 ***
 
@@ -541,7 +582,7 @@ Finally, once you've finished collecting your first missable achievement, return
 
 ## Whoville Re-visit
 
-Before we head to the dump, we have all the gadgets necessary for completing the rest of the tasks in whoville. So, how about we go back and cause some more mayhem?
+Before we head to the dump, we have all the gadgets necessary for completing the rest of the tasks in Whoville. So, how about we go back and cause some more mayhem?
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428418.png">
 
@@ -855,7 +896,11 @@ _Defeat the Lakemaster in 'Wholake South Shore' without taking damage._
 
 > **WARNING**: This achievement is **MISSABLE!** The Lakemaster can only be fought once in a playthrough. If you take damage, or if the icon for this disappears while you fight him, exit the cabin through the fireplace and re-enter it. For added protection, save your game before you fight him.
 
-Before you do any proper tasks, you should focus on getting yourself a scout disguise, as Grinches aren't allowed into the North Shore
+Before you do any proper tasks, you should focus on getting yourself a scout disguise, as Grinches aren't allowed into the North Shore. Sneak past the bats and go the bridge that should be in front of you as you make your way out of the cave. Use the Rocket spring to reach the branch and swing on up, then use it again to get on the roof. Enter the house by going down the chimney,
+
+Once inside, you'll see the Lakemaster enjoying a nice meal, and seems to be indulging enough not to care about you. Breathing on him should change that, and initiate the first and only true boss battle in the entire game.
+
+The Lakemaster's fight is actually quite simple. Just run in either direction to avoid his projectiles, then breath on him to get his hat. Afterwards, repeat this, but pancake him when he falls over to get his shirt. Finally, he'll charge towards you in a last ditch effort to get rid of you. Note how there are moose heads next to the fireplace. Lure him into the walls beneath them to finally get his pants, and you'll have successfully obtained the scout costume! Now go through the chimney to exit house.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428447.png">
 
@@ -864,7 +909,12 @@ Before you do any proper tasks, you should focus on getting yourself a scout dis
 _Shoot thistles into ten hanging scout shorts throughout 'Wholake South Shore'._
 </pre></big>
 
+For this mission, you'll need some por-who-pine thistles. They can be used as ammo, and to 5 of them can be stored like the nitro eggs. There are four racks of these you'll find throughout the south shore:
 
+1. To the right, before the bridge to the lakemaster's cabin
+2. In the middle of the area, behind a kid
+3. Further away from the entrance to the north shore
+4. On the high ground, directly after climbing up the wooden wall
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428446.png">
 
@@ -873,7 +923,20 @@ _Shoot thistles into ten hanging scout shorts throughout 'Wholake South Shore'._
 _Disassemble ten tents throughout 'Wholake South Shore'._
 </pre></big>
 
+Another scattered item mission, in which you have to pancake the tents, so I'll just go ahead and put the list here:
 
+1. On the high ground, by the Summer Who-Beast. Shoot the beehive to make him go away
+2. Same as above
+3. On the high ground, on the other side of the rope, which you must rocket jump to grab
+4. Next to the first rack of shorts
+5. Directly to the left after you go under the rock overhang
+6. In the alcove with the roaming porc-who-pine
+7. In the neighboring alcove, without the porc-who-pine
+8. Under the second rocky overhang
+9. Next to the outhouse
+10. In the middle of the area, on the platform requiring both a rock that needs to be pushed and a rocket jump.
+
+After this, don your scout disguise and head to the north shore. We won't be here to do any tasks, but instead, explore the area items such as presents, blueprints, and the final heart of stone.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428416.png">
 
@@ -887,7 +950,7 @@ Hopefully, if you've been exploring enough, you should have this achievement by 
 - Whoville - In the post office, right in front of the fifth door, literally impossible to miss
 - Whoforest - In the Ski Resort, sitting atop a curved rock formation
 - The Dump - Sitting in a corner, on the left side of the Dump Guardian's house 
-- Wholake -    
+- Wholake - In the North Shore, inside the area with the blue house. Use Max to go inside the green house and cover him in black and white paint, then go outside, find the skunk and use Max to lure him to where the guard is so you can scare him off. Collect the heart as the Grinch, since Max is just a tad too short to collect the heart.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428455.png">
@@ -901,25 +964,28 @@ The blueprints for the Marine Mobile can all be found in Wholake, with 8 in each
 
 * **South Shore**
 1. At the beginning of the bridge leading to the Lakemaster's cabin.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
+2. On top of the Lakemaster's Cabin.
+3. In the middle of the area, in an alcove where the por-who-pine roams around
+4. In the middle of the area, on the platform you used a rock to climb up to
+5. Near a sad, pathetic-looking tree
+6. Near the 3rd rack of shorts, away from the entrance to the north shore
+7. Behind the Summer Who-Beast
+8. Across the rope on the high ground, right next to the tent on the other side
 
 
 * **North Shore**
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
+9. On a ledge, below to the left of the bridge you came in through
+10. In the garbage bin across from the guard standing outside the blue house. Requires you to push a stone block of the edge to access it
+11. In the garbage bin near the green house. Also requires a stone block to be pushed to break it
+12. Right behind the green house
+13. Inside the green house, where max gets covered in paint
+14. Right behind the blue house
+15. Inside the red house, hiding behind the cabinet
+16. Across the tree branches you can swing on from the red house. Requires the Sonic Scarecrow and quick timing as a giant bird blocks the last branch, and you only have 8 seconds to get across
+
+Once you've got everything in the North Shore collected, head back to Mount Crumpit to assemble the Marine Mobile
+
+> Note: I personally recommend you go to the Mayor's Villa area to get two of the Grinch Copter blueprints before heading back, that way you won't have to traverse as much ground after assembling the Marine Mobile
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428457.png">
@@ -929,7 +995,19 @@ The blueprints for the Marine Mobile can all be found in Wholake, with 8 in each
 _Gather five parts for the Marine Mobile in 'Wholake Submarine World'._
 </pre></big>
 
-        
+Heading back to the lake, immediately go to the Marine-Mobile to take yourself to the underwater world. Here, you'll need to find five parts so you can give the children a big scare! While you're at it searching for parts, explore this area for presents and blueprints, too! (Presents can be broken in the water by touching them while going at turbo speed)
+
+> Warning: For unknown reasons, the sound effects for when the Marine-Mobile moves around are bugged, which causes the volume of them to become **Very loud**, especially when going at turbo speed. It is highly recommended that you turn your volume down for this game when in this area to prevent total carnage on your eardrums.
+
+1. A fish swimming around the central area. Use turbo speed to catch it
+2. Same as above
+3. A squid in a patch of kelp. Push a sea cow into it with turbo speed to get rid of the kelp
+4. A sea anemone in a cage. Hit the target at the surface to get to it
+5. A cow skull hidden in the sunken ship. Hit the stalactite to access it.
+
+Once you've completed this mission, you'll return to Mount Crumpit, and hopefully with all blueprints for the final gadget!
+
+ 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428458.png">
 
 <big><pre>
@@ -958,11 +1036,14 @@ The Grinch Copter Blueprints are unique, as there 4 scattered throughout each of
 12. In the Generator Building, in the spot where you deactivate the third generator
 
 * Wholake
-13.
-14.
-15.
-16.
+13. In the Mayor's Villa area, at the edge of a tree branch after past the roof of the villa itself
+14. In the Mayor's Villa area, at the entrance of the cave where the Old Man resides
+15. In the Submarine World, under one of the overhangs
+16. In the Submarine World, above an arch
 
+## Taking care of unfinished business
+
+Before we can cover the final section of the game, we need to go back to each of the levels to get the remaining gifts, as well as doing a challenge achievement and finishing the rest of Wholake. For the gift achievements, I will be listing only the presents that can be considered hard to find or easy to miss.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428422.png">
 
@@ -971,7 +1052,8 @@ The Grinch Copter Blueprints are unique, as there 4 scattered throughout each of
 _Squash all 500 gifts throughout 'Whoville'._
 </pre></big>
 
-    
+* Don't forget to slime ALL of the guards, including the ones inside the town hall.
+* You can shoot the painter when he's on top of the Christmas Tree for a green present.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428423.png">
 
@@ -980,7 +1062,7 @@ _Squash all 500 gifts throughout 'Whoville'._
 _Squash all 750 gifts throughout 'Whoforest'._
 </pre></big>
 
-    
+* Remaining presents that require the Grinch Copter are found in the Ski Resort, up in the sky.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428424.png">
 
@@ -989,6 +1071,8 @@ _Squash all 750 gifts throughout 'Whoforest'._
 _Squash all 750 gifts throughout 'The Dump'._
 </pre></big>
 
+* Near the entrance to the power plant, there is a pink present hiding behind the pipe on the left.
+* There are 3 yellow presents on the roofs on Who-Bris' shack
         
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428460.png">
 
@@ -997,7 +1081,9 @@ _Squash all 750 gifts throughout 'The Dump'._
 _Using the Grinch Copter, make it to the end of the map in 'Whoville Power Plant' in under 20 seconds. (See Comments)._
 </pre></big>
 
+Before we head back to Wholake, go to the power plant for a time trial challenge. What you must do here is that you need to reach the other side of the map in just 20 seconds, from the start of where you enter to walking into the exit to either the Generator Building or outside the power plant. The timer will start once you activate the Grinch Copter, but in order to prevent you from getting an unfair headstart, the achievement won't activate if you go past Max's initial spawn point (If you start from the Dump), or if you go too far from the balcony (If you start from the Generator Building). This one is tricky, as not only do you have to navigate through the area almost perfectly, but you can also lose a crap ton of eggs. The best way to do this is to simply practice your runs and learn the optimal route.
 
+> PRO TIP: You might notice that when trying to turn the Grinch Copter with the control stick, you may wind up losing control or going slower, which is absolutely detrimental to your time trial. HOWEVER, I personally have found that using the camera to rotate the direction  your in while holding up to be a much more effective way of turning without compromising your time, so use that as a way to get around that pesky one turn after the second gate!
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428450.png">
 
@@ -1006,7 +1092,7 @@ _Using the Grinch Copter, make it to the end of the map in 'Whoville Power Plant
 _Drill ten holes into canoes throughout 'Wholake North Shore'._
 </pre></big>
     
-
+Going back to Wholake, we can finish up everything else there is to do here. Starting out with the Boats, which should be easy, since you most likely already found the drill in the red house and all you need to do is press Y on the boats and occasionally swing on cranks to pull boats out of the water. Heck, this mission is so easy I won't even need to post a list of locations!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428451.png">
 
@@ -1015,7 +1101,7 @@ _Drill ten holes into canoes throughout 'Wholake North Shore'._
 _Obtain the Hook from the Old Man in 'Mayor's Villa'._
 </pre></big>
     
-
+The final mission of Wholake is to find a rope and hook to turn the Mayor's bed into a makeshift jetski. Go to the cave and talk to the old man. He'll tell you that he'll gladly give you his hook if you can bring him 5 scarves from the who-scouts, which are all across the level and require different tactics to take out.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428459.png">
 
@@ -1023,6 +1109,7 @@ _Obtain the Hook from the Old Man in 'Mayor's Villa'._
 [A Wet Dream (3)](https://retroachievements.org/achievement/380755)
 _Hook the Mayor's bed to the motorboat in 'Mayor's Villa'._
 </pre></big>
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428445.png">
 
@@ -1041,6 +1128,7 @@ _Squash all 1,000 gifts throughout 'Wholake'._
 </pre></big>
 
     
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428426.png">
 
 <big><pre>
