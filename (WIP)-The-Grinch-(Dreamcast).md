@@ -1052,8 +1052,8 @@ Before we can cover the final section of the game, we need to go back to each of
 _Squash all 500 gifts throughout 'Whoville'._
 </pre></big>
 
-* Don't forget to slime ALL of the guards, including the ones inside the town hall.
-* You can shoot the painter when he's on top of the Christmas Tree for a green present.
+* Don't forget to slime ALL of the guards, including the ones inside the town hall
+* You can shoot the painter when he's on top of the Christmas Tree for a green present
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428423.png">
 
@@ -1062,7 +1062,9 @@ _Squash all 500 gifts throughout 'Whoville'._
 _Squash all 750 gifts throughout 'Whoforest'._
 </pre></big>
 
-* Remaining presents that require the Grinch Copter are found in the Ski Resort, up in the sky.
+* Remaining presents that require the Grinch Copter are found in the Ski Resort, up in the sky
+* Don't forget to pancake the Who-teenagers after breathing on them for another present
+* Same goes for the dancing hooligans on White Mountain after you knock them off the platform
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428424.png">
 
@@ -1071,7 +1073,7 @@ _Squash all 750 gifts throughout 'Whoforest'._
 _Squash all 750 gifts throughout 'The Dump'._
 </pre></big>
 
-* Near the entrance to the power plant, there is a pink present hiding behind the pipe on the left.
+* Near the entrance to the power plant, there is a pink present hiding behind the pipe on the left
 * There are 3 yellow presents on the roofs on Who-Bris' shack
         
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428460.png">
@@ -1103,6 +1105,14 @@ _Obtain the Hook from the Old Man in 'Mayor's Villa'._
     
 The final mission of Wholake is to find a rope and hook to turn the Mayor's bed into a makeshift jetski. Go to the cave and talk to the old man. He'll tell you that he'll gladly give you his hook if you can bring him 5 scarves from the who-scouts, which are all across the level and require different tactics to take out.
 
+1. Starting from the cave, go down to the lower area and take out the scout by the water. Run past his slingshot projectiles then use your bad breath on him while he's reaching for more ammo, and repeatedly do it until he falls into the water. Remember to pick up the scarves after dealing with scouts
+2. This next scout wearing the propeller hat is tricky, as you need to chase after him on the Grinch copter and use your bad breath on him. I'm honestly not too sure if there's a good strategy here so all I can say is good luck.
+3. Number 3 is on the small pier, and requires the same method as the first one to take out.
+4. This one can be found on the tree stump near the beginning of the area. First, pole swing on the crank to wind up the battering ram, and then shoot one of the beehives above the scout to obstruct his vision. Quickly press the grey button to send him for a dip.
+5. The last scout is found at the platform above the Mayor's Villa, which requires the Grinch copter to reach. This one is weird, as you need to breath on him to stun him, then use the rotten egg launcher to push him off the area that isn't fenced off. You definitely wouldn't know how to do this on a blind playthrough
+
+Once you've obtained all the scarves, go back to the Old Man to receive your reward.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428459.png">
 
 <big><pre>
@@ -1110,7 +1120,6 @@ The final mission of Wholake is to find a rope and hook to turn the Mayor's bed 
 _Hook the Mayor's bed to the motorboat in 'Mayor's Villa'._
 </pre></big>
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428445.png">
 
 <big><pre>
@@ -1118,7 +1127,7 @@ _Hook the Mayor's bed to the motorboat in 'Mayor's Villa'._
 _Complete every mission in 'Wholake'._
 </pre></big>
 
-
+Now that we have the hook, all we need is the rope, which can be found on the scale near the battering ram. Simply go onto the platform to lift up the boat, then use Max to grab the rope. The guard outside the Mayor's villa will only let scouts in, so break out your disguise and make sure you shot down the supports holding up the boulder, that way you can use it to seesaw your way up to the villa. Once you're in, make sure you sneak to the front end of the Mayor's bed, then press Y once the prompt shows up.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428425.png">
 
@@ -1127,7 +1136,8 @@ _Complete every mission in 'Wholake'._
 _Squash all 1,000 gifts throughout 'Wholake'._
 </pre></big>
 
-    
+* 2 red presents and a yellow one can be found at the top of the waterfall in the Mayor's Villa
+* Many yellow presents are hard to spot in the mayor's villa due to being so high up and because of the draw distance, so look around with the Grinch Copter as much as you can.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428426.png">
 
@@ -1136,7 +1146,12 @@ _Squash all 1,000 gifts throughout 'Wholake'._
 _Squash all 3,000 gifts in the game._
 </pre></big>
 
-   
+If you're reading this after the achievement popped up, then congratulations!!! You completed all of the standard missions, smashed all the presents, assembled all the gadgets, and collected all 4 Hearts of Stone!
+
+
+...But your work isn't quite over yet. Before you begin the final true mission, head back to Mount Crumpit, as we have all the presents necessary to unlock all the Sup-A-Dows.
+
+## The Sup-A-Dows
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428462.png">
 
@@ -1145,9 +1160,29 @@ _Squash all 3,000 gifts in the game._
 _Complete all Sup-a-Dow's on 'Real Tough' in a single session._
 </pre></big>
 
-  
+This section will cover the bonus minigames that can be accessed on the upper floor of Mount Crumpit. Each minigame must be played with the settings set to "Alone" and "Real Tough".
 
-    
+### Spin n' Win
+
+The first minigame acts as a test of your pole-swinging skills, in which you must get to the end in 30 seconds or less. This is a very tight time limit, and you cannot dilly-dally or make any mistakes or else you won't make it in time. Refer to the tip I bring up [here](https://github.com/RetroAchievements/guides/wiki/%28WIP%29-The-Grinch-%28Dreamcast%29/#poles) for more effective attempts. With enough practice, the order and timing you do for each pole should become muscle memory.
+
+
+### Pankamania
+
+The second minigame acts as a test of your pancake ability, and is generally the easiest of the 3. Here, you need to squash 12 pumpkins in 45 seconds. This one is simple, as you just need to run up to the pumpkins that spawn and squash them with your behind. Just don't squash the rotten pumpkins, as they can get you stuck. You can identify the rotten ones as they are more of a dull yellow color, rather than a vibrant orange.
+
+### Copter Race
+
+The final minigame, which serves as a test of your skills with the Grinch Copter. Here, you need to make it to end end while flying through all of the glowing rings. This one is the hardest of the bunch, as not only does it have the tight time limit of 30 seconds, but it also requires you to make tight maneuvers in the air. Like I said before, the camera helps out tremendously when turning, and make sure you keep a steady momentum while keeping yourself controlled.
+
+## The Final Mission
+
+You've messed up the mail system, you've vandalized the downtown district, you've made Whoforest uninhabitable, you've ruined the mayor's skis and his cake, you've starved all the seagulls and wrecked all the robots, you've made everyone feel down in the Dump, you've brought upon a blackout in the power plant, you've made all the campers unhappy in Wholake, and you've pulverized every last present you could possibly find...
+
+**...But everyone is still celebrating Christmas.**
+
+This has to stop. You need to pull off your biggest grinch yet; Becoming Santa, and stealing the entire holiday!
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428454.png">
 
 <big><pre>
@@ -1155,6 +1190,13 @@ _Complete all Sup-a-Dow's on 'Real Tough' in a single session._
 _Gather all five Sleigh Parts._
 </pre></big>
 
+Of course, you can't be Santa if you haven't got a sleigh, but you don't have enough parts to build one! You'll need 2 exhaust pipes, a pair of runners, a tire, and a navigation system. Luckilly, these parts should be able to be found in each of the areas you've visited.
+
+* Downtown Whoville: A truck can be seen moving around the central area, and you must shoot eggs into it when the doors on the back open up. Shoot it around 4 times and you'll receive the first pair of exhaust pipes. You can also cheese this by putting Max in front of the truck, stopping it dead in its tracks)
+* Whoforest: A Who-teenager at the beginning will challenge you, offering you his skis if your dog, Max, can beat him in a race to the cable car. Remember that max can't jump, so make sure you optimize your path well, and you'll obtain the skis to act as your sleigh runners in no time!
+* The Dump: Head to Who-Bris' shack. Here, you'll find an open window with a diagram of sorts. What you need to do is push the chess pieces on each board so they match the position on the diagram. Getting it right will open the garage door.
+* Wholake: A kid past the wooden wall will challenge you to see if you can shoot 10 crows within 15 seconds. Succeeding will award you with his GPS. (Make sure you have the rotten egg launcher pre-equipped!)
+* Submarine World: A strange seahorse creature will challenge you to collecting ten pearls in 45 seconds in exchange for his twin-end tuba, which would make for a great exhaust pipe! Not much to this one, just go fast and stay on the path. (RIP Headphone users)
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428461.png">
@@ -1164,7 +1206,20 @@ _Gather all five Sleigh Parts._
 _Neutralize Santa and discover the true meaning to Christmas._
 </pre></big>
 
+Return to Mount Crumpit and head to your sleigh to begin your last mission: TAKE DOWN SANTA.
 
+The first thing you need to do here is make sure that all those presents the fat old coot drops don't get delivered. Move your sleigh over to them to simply pick them up, but don't miss any, otherwise you'll have to start over.
+
+> Tip: Follow Santa's path to obtain the gifts more accurately
+
+Now for the second task, which is to shoot that bastard down! 
+
+> Tip: There's no crosshair for you to aim with, so your best strategy is the stay behind Santa and SPAM THE B BUTTON LIKE THERE'S NO TOMORROW!
+
+
+And that's it. Enjoy the final cutscene with minimum-wage voice acting and Max doing the Mannequin challenge!
+
+## The Bike Race
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428463.png">
 
@@ -1172,8 +1227,6 @@ _Neutralize Santa and discover the true meaning to Christmas._
 [You're a Blast Good Player! (5)](https://retroachievements.org/achievement/380759)
 _Come in first place in the secret Bike Race._
 </pre></big>
-
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428464.png">
 
@@ -1184,6 +1237,9 @@ _Complete the Bike Race in under 1 minute and 25 seconds. (See Comments)._
 
     
  
+
+## The Minimum Present Challenge
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/428419.png">
 
 <big><pre>
