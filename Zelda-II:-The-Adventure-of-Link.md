@@ -16,7 +16,7 @@
 
 Zelda II is often cited as the most difficult Zelda game ever made, and the black sheep of the Zelda franchise. However, with some trial-and-error, and a whole lot of patience initially, one will come to see the game as one of the most rewarding experiences the NES library, not to mention the Zelda franchise, has to offer.
 
-This guide will serve to help new players to the game easily keep tracking of what to do and where to do it in the game. Although it will not serve as a step-by-step guide (this writer recommends [StrategyWiki's Zelda II Walkthrough](https://strategywiki.org/wiki/Zelda_II:_The_Adventure_of_Link/Walkthrough), it will help players determine what might be the easiest method to get through the set, told by one who has traveled the path before them.
+This guide will serve to help new players to the game easily keep track of what to do and where to do it in the game. Although it will not serve as a step-by-step guide (this writer recommends [StrategyWiki's Zelda II Walkthrough](https://strategywiki.org/wiki/Zelda_II:_The_Adventure_of_Link/Walkthrough)), it will help players determine what might be the easiest method to get through the set, told by one who has traveled the path before them.
 
 One final note to mention here is that this guide will not mention every single achievement, but it will cover every special achievement worth pointing out.
 
@@ -85,18 +85,18 @@ When you enter a screen with a one-up, cast the SHIELD spell to turn the one-up 
 _Traverse the valley beyond the river monster without being hurt or using Fairy, Fire or Spell._
 </pre></big>
 
-After moving the monster out of your way with the whistle on the overworld, you'll be at a spot with 3 side-scrolling sections that you have to go through damageless. Easiest way is to go through them one, killing the enemies you see on the ground, then go from the left of the first section or from the right of the third section to attempt this. It'll be a little simpler.
+After moving the monster out of your way with the whistle on the overworld, you'll be at a spot with 3 side-scrolling sections that you have to go through damageless. Easiest way is to go through them one by one, killing the enemies you see on the ground, then go from the left of the first section or from the right of the third section to attempt this. It'll be a little simpler.
 
-### Keys to this playthrough
+### Key notes for this playthrough
 * Do NOT beat the bosses of each dungeon in the early game
 	* If you do, make sure you do NOT place the jewels in the statues afterwards initially.
 	
 * Focus on getting each item, p-bag, heart, spell, etc
 	* Use a map to doublecheck dungeons, making sure you got every key and p-bag in them. Once a dungeon is closed, it cannot be reopened.
 
-* Work your way through the levels until you reach 3000 exp needed. Then return to the dungeons and finish them, as each time you put a jewel in a statue, you automatically level up. This will make reaching your finish levels MUCH EASIER.
+* Work your way through the levels until you reach 3,000 exp needed. Then return to the dungeons and finish them, as each time you put a jewel in a statue, you automatically level up. This will make reaching your final levels MUCH EASIER.
 
-* Damageless boss cheevos, especially the ones in dungeons 2 and 3,  are going to be quicker when done on your return trip to finish the dungeons out.
+* Damageless boss achievements, especially the ones in dungeons 2 and 3, are going to be quicker when done on your return trip to finish the dungeons out.
 
 * Dungeons 1, 2, and 5 contain the missable P-bags, You can easily get them on other playthroughs, but its nice to get them out of the way early. Simply reset if you don't unlock them.
 
@@ -154,7 +154,7 @@ _Reach the Great Palace without the Candle or Cross in the first quest._
 This one is worth mentioning again. DO NOT get the candle in dungeon 1 or the cross in Dungeon 6 until after you get to the Great Palace. Special attention will be needed on the final section of the world map. Check the achievement page for tips and tricks.
 Make sure you do not finish those dungeons until after unlocking this. GO BACK AND GET THE CANDLE AND CROSS after unlocking this.
 
-### Keys to this playthrough
+### Key notes for this playthrough
 * As mentioned above, be sure to check each achievement's page for tips and tricks. Different players have different play styles. 
 * Make sure you have unlocked all possible achievements so far. We want to have as few distractions as possible for playthrough #3.
 
@@ -169,7 +169,7 @@ Make sure you do not finish those dungeons until after unlocking this. GO BACK A
 _Obtain the Triforce of Courage and awaken the Princess without continuing._
 </pre></big>
 
-### Keys to this playthrough
+### Key notes for this playthrough
 * Use the completed 100% file for this one, as there is no real difference between First and Second Quest except you keep your spells, and your Attack/Magic/Life stays at 8.
 * If the section you are on has hole in it, Fairy over it.
 * If the enemy is blue, and is not a skeleton, Jump/Down Thrust or Fairy over it.
