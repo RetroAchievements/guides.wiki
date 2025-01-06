@@ -2,4 +2,5 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
+|The Grinch|[Full](https://github.com/RetroAchievements/guides/wiki/The-Grinch-(Dreamcast))|[22055](https://retroachievements.org/game/22055)
 |Nakoruru: Ano Hito kara no Okurimono &#124; Nakoruru: The Gift She Gave Me|[Full](https://github.com/RetroAchievements/guides/wiki/Nakoruru:-Ano-Hito-kara-no-Okurimono-%7C-Nakoruru:-The-Gift-She-Gave-Me)|[25325](https://retroachievements.org/game/25325)
