@@ -1235,6 +1235,20 @@ _Come in first place in the secret Bike Race._
 _Complete the Bike Race in under 1 minute and 25 seconds. (See Comments)._
 </pre></big>
 
+When you've finished with the cutscene, you'll be taken back to Mount Crumpit, right by the area where you got into the sleigh. However, a motorbike will appear next to the bookcase. Get on the motorbike to enter the bonus bike race. Although the time trial for this might seem easy, **do not be fooled by the short time limit.** Completing the bike race in under a minute and 25 seconds is, in my personal opinion, the hardest achievement in the set due to how much effort you need to put into completing it and all the requirements for you to actually get it:
+
+* You CANNOT let go of the A button. If you let go of it or even so much as tap the X button for even a few milliseconds, that could be enough to jeopardize your run.
+* You also can't hit any of the obstacles even ONCE, as if you do, they will stop you dead in your tracks and require you to drive around them which is a massive waste of time. This is especially annoying with hazards like the falling trees which can easily mess you up, and the cars that come barreling towards you with little to no time to react.
+*The ramps can also be difficult as you initially don't know how to do a wheelie, but the input for that is L and R simultaneously.
+*Lastly, you also need to treat this minigame like you're racing against a time trial ghost in a Mario Kart game, where you have to optimize your path and cut as many corners as possible in order to get the best time.
+
+So yeah, this challenge is pretty friggin difficult. But the bottom line is that in order to win, you need to memorize where all the hazards are on each lap, know which corners to cut, and to never stop accelerating.
+
+Once you win the race, the credits for the game will play, and you'll be booted back to the title screen.
+
+But we're still not done, as we have one more achievement left.
+
+Start a new game, and this where we'll begin the final challenge.
     
  
 
@@ -1246,3 +1260,45 @@ _Complete the Bike Race in under 1 minute and 25 seconds. (See Comments)._
 [Wrapped Traps and Sappy Sentiments (25)](https://retroachievements.org/achievement/380715)
 _Complete the game without squashing any more than ten gifts._
 </pre></big>> 
+
+
+
+Now that you've played through the entirety of the game, it's time to do it again, but this time only doing the bare minimum!
+
+Although this achievement has more points than The Ride of Your Life, I consider easier. Why? Because this achievement allows the usage of save-scumming in case you mess up. You're gonna want to save as often as possible, especially around certain sections. Bear in mind you don't need to beat the game without collecting any presents, you just need to do it with 10 or less. And this doesn't mean the boxes themselves, but rather the point values, which means if you break a red present and then a yellow one, your run is over.
+
+The bare minimum requirements in order to beat the game consist of Completing 3 tasks in each level, Assembling the rotten egg launcher, rocket spring, Slime shooter, octopus climbing device, and marine mobile, as well as finding all sleigh parts and taking down Santa Claus.
+
+Aside from that, here are some general tips to ensure you succeed in this run:
+
+> Tip 1: **Avoid using Max as much as possible.** Remember, Max can break red and green presents by merely touching them, so only use him if absolutely necessary for a task. 
+
+> Tip 2: **Be mindful of your surroundings.** You don't want to accidentally break open a present that you either didn't notice or forgot was there, especially with Max. 
+
+> Tip 3: **Be especially careful with the pole swinging segments in Whoforest and before the lakemaster's cabin in Wholake.** These are the two riskiest segments to avoid presents on in the entire game, especially in Whoforest. 
+
+<img src="https://github.com/user-attachments/assets/61a9d603-03dd-4dde-8969-d71947650444" width="600">
+
+> You see that present marked with the yellow circle around it? That is what I have dubbed "The Impossible Present", as it is the only present in the game that's completely unavoidable in any minimum present run. Sorry Gamechamp, but i'm afraid the answer to "Can you beat the Grinch video game without smashing any presents?" is no.
+
+
+
+# The End
+
+If you're reading this, congratulations! You've hopefully mastered the Dreamcast version of the Grinch!
+![tenor](https://github.com/user-attachments/assets/3ee878a1-65f5-4ca8-ba24-6ef987d4134b)
+
+I played this game nearly 4 times lol
+
+
+## Credits
+
+Thank you Excessiveiser, for creating the set in the first place
+
+Special thanks to Paddyshade, ShadwSonic, and Labuff for helping out with this
+
+And thank you for reading this guide! 
+
+Now go play a better game.
+
+
