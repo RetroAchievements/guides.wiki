@@ -2956,7 +2956,7 @@ Further note, after some dialog, Volke will ask you if you would like to hire hi
 <summary>Chapter 20: Talrega</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/7e66388c-beb1-4f0a-80b6-15b21b8d479a"  width="auto" height="auto">](https://github.com/user-attachments/assets/7e66388c-beb1-4f0a-80b6-15b21b8d479a)
+[<img src="https://github.com/user-attachments/assets/2f8d34ee-4ca9-4a88-9c42-11d48ab66b08"  width="auto" height="auto">](https://github.com/user-attachments/assets/2f8d34ee-4ca9-4a88-9c42-11d48ab66b08)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460516.png">
 
