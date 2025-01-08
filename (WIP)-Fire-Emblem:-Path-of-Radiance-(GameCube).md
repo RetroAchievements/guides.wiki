@@ -2827,7 +2827,7 @@ When all the enemies in the map have been defeated, you'll finish the chapter an
 <summary>Chapter 19: Entrusted</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/66fa2337-3742-4dc6-972c-5a00709e5863"  width="auto" height="auto">](https://github.com/user-attachments/assets/3db5373b-a32b-46f8-bdf5-14030389f14a)
+[<img src="https://github.com/user-attachments/assets/66fa2337-3742-4dc6-972c-5a00709e5863"  width="auto" height="auto">](https://github.com/user-attachments/assets/66fa2337-3742-4dc6-972c-5a00709e5863)
 
 #
 
@@ -2950,7 +2950,13 @@ Further note, after some dialog, Volke will ask you if you would like to hire hi
 
 #
 
-## Chapter 20: Talrega
+<br>
+<details>
+
+<summary>Chapter 20: Talrega</summary>
+<br>
+
+[<img src="https://github.com/user-attachments/assets/7e66388c-beb1-4f0a-80b6-15b21b8d479a"  width="auto" height="auto">](https://github.com/user-attachments/assets/7e66388c-beb1-4f0a-80b6-15b21b8d479a)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460516.png">
 
@@ -2972,6 +2978,10 @@ _Recruit Calill_
 [What Side Are You On? (10)](https://retroachievements.org/achievement/406780)
 _During 'Defending Talrega', witness the special conversation without skipping it between Shiharam and Jill without her leaving the army on hard difficulty_
 </pre></big>
+
+</details>
+
+#
 
 ## Chapter 21: Without a King
 
