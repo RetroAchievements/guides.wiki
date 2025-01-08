@@ -114,8 +114,9 @@ _Clear 'Entrusted' after defeating Naesala and having no Ravens die during the c
 </pre></big>
 
 **Chapter 19: Entrusted**\
-You need to have at your disposal anything that can be effective against Naesala. Bows, Wind Tomes, Tanith's Sonic Sword, Shinon's Brave Bow, or any Laguz weapon. You don't have to do this without dying, and you may just reload a save before this chapter when you've done the achievement.\
-You'll also need to clear the chapter, so you'll need anyone who can defeat the boss. Homasa has a magic weapon, so preferably anyone who has decent RES, or equipped with a Pure Water. 
+You need at your disposal strong units to be able to defeat Naesala. While Bows and Wind Tomes can be effective against him, you should  rather forge them with max might and accuracy, so that they'll deal more damage and being more reliable to hit him. With that in mind, units like Soren, Astrid, Shinon. You could even use the triangle attack of Oscar, Boyd, and Rolf, although it requires positioning, and Oscar having Bows learned.\
+You'll also need to clear the chapter, so you'll need anyone who can defeat the boss. Homasa has a magic weapon, so preferably use anyone who has decent RES, or equipped with a Pure Water, if attacking from the distance.\
+You don't have to do this without dying, and you may just reload a save before this chapter when you're done with the achievement.\
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460567.png">
 
@@ -2011,6 +2012,8 @@ _Clear 'A Guiding Wind' on Hard difficulty and make your way into Begnion_
 #
 
 **Guide**\
+On the base, you should see a conversation between Oscar, Boyd, and Rolf, about making a new attack. If you watch this conversation, and another one on Chapter 19, they'll be able to perform the Triangle Attack, a guaranteed critical attack with all three attacking at the same time. This attack requires all three of them to be promoted and able to use Bows (Therefore Oscar would be required to learn Bows on promotion). To make this attack, all three need to be around an enemy on a triangle formation, with one space of distance from it. It can be powerful, but also kind of difficult to pull off, due to the requirement and the positioning. It can potentially be important for [Challenger Route](https://retroachievements.org/achievement/394917), although not required.
+
 It is suggested to do [The True Lord of Begnion](https://retroachievements.org/achievement/394895) before anything else in this chapter, for the same reason as the other achievement similiar to this one: the amount of BEXP you get in this chapter by deploying Ike only is vastly inferior to the EXP that you can get killing all the enemies on the map. Create a save before starting the map to reload later.
 
 At this point, Ike should be, or at the least close to, level 20. If he is not, you can give him some BEXP, just for the achievement. Other than this, give him 2 or more Vulneraries to heal, and optionally an Iron Sword, to diminish the number of enemies.
@@ -2920,7 +2923,28 @@ _Clear 'Entrusted' after having all swordsmen meet Homasa_
 
 #
 
-**Guide**
+**Guide**\
+Let's start by talking about the achievement [Challenger Route](https://retroachievements.org/achievement/394917).
+
+As the achievement requests, you need to defeat Naesala, while none of the Ravens die in this map. Ravens may die by one of your units, or by the enemy when they change as Other Units, when you either defeat Naesala or you have him make peace with Reyson, by first talking to him with Janaff or Ulki, and than let him talk with Reyson. One thing of particular note of this, is that if, say, Janaff talks with Naesala, he will stop going after any of your units, and will prioritize talking with Reyson. This can give you more time to attack him without any risk of dying, while also forcing him to move in a position where your other units can reach him while trying to reach Reyson.
+
+A good strategy, therefore, would be to position Janaff (because he transforms in the first turn) just on the edge of Naesala's attack range, while having a Full Guard equipped. You may not be able to do this in the first turn, so use Reyson's Chant to make sure he can be in position (also give Reyson Boots, so that he can reach anyone easily). However, sometimes the Wyvern Riders may try to attack Janaff, and while doing so may make it impossible for Naesala to reach Janaff. Not only that, but Balistas can also be dangerous, even if Janaff has a Full Guard equipped. Try to position your other fliers forward, but outside of the range of the Balistas, so that the next turn they can try to take them down. If you somehow have a long range Tome, use them on the one Balista on the hill, as that one covers a critical part of the map.
+
+If Naesala has tried to attack Janaff with Vortex, he'll be close enough to talk to. Do so, and then make sure that Reyson is not positioned close enough to be talked to, while also being south, near the trees, so that the other allies can reach him. Meanwhile, have your flying units attack the Balistas, or the other Wyvern Riders if not able. On the next turn, Naesala should have moved to get closer to Reyson.
+
+On the next turn, have your best units attack him, with Wind Tomes and Bows, preferably forged with maximum might and accuracy, so that they can more reliably hit him and also deal good damage. Best units for this can be Soren, Iliyana, Astrid, Shinon. Another option is a triangle attack, with Oscar, Boyd, Rolf, which inflicts a guaranteed critical attack. To do this, you need to have watched the base conversations on chapter 13 and chapter 19 involving the brothers, then have all three of them promoted and capable of using Bows (Rolf can naturally do so, Boyd needs to promote, and Oscar needs to choose to learn Bows on promotion). Then to trigger the triangle attack, have them positioned in a triangle formation, with a one space of distance from the enemy, and using their strongest Bow to attack.
+
+When defeated, make sure to kill any Balistas and Wyvern Rider that can be dangerous for the Ravens, and let them retreat. If done correctly, when defeating the boss, you'll earn [Challenger Route](https://retroachievements.org/achievement/394917).
+
+For the other achievement instead, [Pacifist Route](https://retroachievements.org/achievement/394916), it's essentially the same, except that you'll let Naesala talk with Reyson. In the mean time, instead of preparing to defeat him, you'll defeat the Balistas, Wyvern Riders, and any other enemy on the map. If done correctly, you'll earn the achievement when killing the boss.
+
+The final achievement, [Dialogue Route](https://retroachievements.org/achievement/394918), simply requires any sword weilding unit to attack the boss, Homasa. The units for this are Zihark, Stefan, Ike, while Mia is excluding from this. All they need to do is engage in combat Homasa. They are not required to survive, but they also should avoid killing Homasa. Have each one equipped with an Iron Sword, and take off their skills if necessary (as long as you'll reload a prior save after this, there's nothing to worry about). Also, have Ike attack last, in case Homasa is near death.
+
+For the map itself, you should definitely have Naesala talk to Reyson, since that'll get you the Knight Ring, and still get some BEXP out of it, if all the Ravens retreat from the map. Some enemies can be equipped with Longbows or Armorslayers, a Sniper in the middle of the map, and a Warrior weilding a Killer Axe, next to one of the Ballistas, so be cautious when moving. The boss, Homasa, will not move from his spot, but he does weild a Sonic Sword with a decent MAG stat, so he can still be dangerous even from distance. Use any unit who has a decent RES stat, or a Pure Water, and avoid attacking him close-range.
+
+Once you've killed Homasa, you'll end the chapter, and earn [Normal Route](https://retroachievements.org/achievement/394915).
+
+Further note, after some dialog, Volke will ask you if you would like to hire him indefinitely. If you choose the option "Hire", he'll change class to an Assassin, and will no longer take off 50 gold from you anything he steals or open chests/doors.
 
 </details>
 
