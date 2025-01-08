@@ -35,7 +35,7 @@ Fire Emblem: Path of Radiance takes place in the continent of Tellius, divided i
 One of the continents, Daein, starts to invade Crimea, causing the princess of Crimea to escape. She later gets found by Ike and the Greil Mercenaries, and decide to help her by bringing her back to the throne of Crimea, and fending off the constant assault of the Daein army.
 
 > [!NOTE]
-> This guide will be based around Hard Mode.
+> This guide will be based around Hard Mode. Please be advised that other difficulty settings may change enemies' stats, their density, and the availability of specific items on each map.
 
 # Roadmap
 
@@ -80,7 +80,9 @@ Since the guide will be based around Hard Mode, I suggest making an initial play
 
 ## Missables
 
-Most of the chapters in the game contain missable achievements, some of them being related to recruiting units, triggering special events, or clearing some chapters on Hard Mode. Others instead are challenges, mostly related to the requirements to earn BEXP. Because of the lenght to reach these challenges, a heads up about them is required to better prepare for them.
+Most of the chapters in the game contain missable achievements, some of them being related to recruiting units, triggering special events, or clearing some chapters on Hard Mode. Others instead are challenges, mostly related to the requirements to earn BEXP.
+
+Because of how some of these achievements are structured, a heads-up about them is necessary before starting the game. For more in-depht explanation about them, consult their chapter's portion of the guide.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460425.png">
 
@@ -90,7 +92,7 @@ _Clear 'Prisoner Release' without alarming the guards_
 </pre></big>
 
 **Chapter 10: Prisoner Release**\
-It can be done as simply as deploying Ike, and have him reach the escape point. If you're also interested in getting all the treasures and recruiting all of the units here, you'll also need other units to do so. Volke, the Thief you'll recruit at the beginning, is necessary to open the gates as fast as possible. Ike is necessary to recruit 2 out of the 3 units in prison (one of them requires to just open the cage). You may also need another unit who is strong enough to kill the boss, and your mounted units, to transport everyone as fast as possible to different points on the map.
+This can be easy to do, just by deploying Ike, and have him reach the escape point. If you're also interested in getting all the treasures and recruiting all of the units here, you'll also need other units to do so. Volke, the Thief you'll recruit at the beginning of this chapter, is necessary to open the gates as fast as possible. Ike is necessary to recruit 2 out of the 3 units in prison (one of them requires to just open the cage). You may also need another unit who is strong enough to kill the boss, to have access to the chests north-west, and 3 of your mounted units, to transport everyone as fast as possible to different points on the map.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460508.png">
 
@@ -100,9 +102,9 @@ _Clear 'The Feral Frontier' while not killing any Laguz_
 </pre></big>
 
 **Chapter 15: The Feral Frontier**\
-For the achievement itself, you need Marcia or Jill, who are able to weild a Laguz Lance (can be found in the chapter prior to this one), and can double Muarim; if not able, you may also make them transport Soren or Ilyana with a forged Fire tome. To have better chances, have both units promoted, to get an increase in MOV, making it easier to reach Muarim.
-If you also want all the treasures on the map, you need at the least one Thief to find all the treasure in the sand, either Volke or Sothe (Volke is better because he is more resistant).\
-You'll also need Lethe or Mordecai to recruit Stefan, with the flier you are not using to transport them to the space where you can recruit him.
+For the achievement itself, you are only required to defeat the boss, Muarim, and nobody else. The most simpler way to do it is by deploying a Marcia or a Jill who are very strong and capable of weilding the Laguz Lance (can be found in the prior chapter to this one). If they can't defeat Muarim by themselves, have them also carrying Soren or Ilyana with a forged fire tome. They would both need to be promoted, especially for the Mage, as becoming a Sage would give them +1 in MOV, making it much easier to strategize.\
+If you're also interested in getting all of the treasures in the map, to also earn the achievement [Is That an OSRS Reference?](https://retroachievements.org/achievement/394906), you'll also need to deploy either Volke or Sothe, or both if you want to be more efficient and faster in collecting the items (can be difficult, due to Sothe being weak). You'll also need to deploy Lethe or Mordecai, to recruit Stephan, and possibly your remaining flying unit to bring them to the tile north-east of the map for the recruitment.
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460515.png">
 
@@ -112,8 +114,8 @@ _Clear 'Entrusted' after defeating Naesala and having no Ravens die during the c
 </pre></big>
 
 **Chapter 19: Entrusted**\
-You need to have at your disposal anything that can be effective against Naesala. Bows, Wind Tomes, Tanith's Sonic Sword, Shinon's Brave Bow, or any Laguz weapon. It is fine if some of your units die to him, as long as you just reload a save before this chapter when done.\
-You'll also need anybody who can defeat the boss, Homasa. Anyone that has a ranged attack is preferable, because he is dangerous in close combat. Even Mages/Sages can do fine, since Homasa' Sonic Sword deals magic damage, meaning they won't take much damage at all, and he will not move from his spot.
+You need to have at your disposal anything that can be effective against Naesala. Bows, Wind Tomes, Tanith's Sonic Sword, Shinon's Brave Bow, or any Laguz weapon. You don't have to do this without dying, and you may just reload a save before this chapter when you've done the achievement.\
+You'll also need to clear the chapter, so you'll need anyone who can defeat the boss. Homasa has a magic weapon, so preferably anyone who has decent RES, or equipped with a Pure Water. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460567.png">
 
@@ -123,7 +125,8 @@ _During 'Defending Talrega', witness the special conversation without skipping i
 </pre></big>
 
 **Chapter 20: Defending Talrega**\
-You need to have a support level of A between Mist and Jill. You'll then have Jill talk with Shiharam, the boss of the chapter, and not skip the entire dialog. You're needed to do this on Hard Mode also. As a note, if Jill talks with Shiharam without a suppor level A with Mist, she will become an enemy unit, without any way to recruit her back.
+You need to have a support level of A between Mist and Jill. You'll then have to deploy Jill in this chapter (Mist is not necessary), and have her talk with Shiraham, without skipping the dialog.\
+Further note, if Jill speaks with Shiraham while not having A rank support with Mist, she will defect to the enemy, with no other option to recruit her back.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460403.png">
 
@@ -133,7 +136,7 @@ _Have the Black Knight leave early during 'Battle Reunion', then clear the chapt
 </pre></big>
 
 **Chapter 24: Battle Reunion**\
-Ike needs to have at the least 23 SPD, and as high DEF as possible to resist the Black Knight's attack, and to not make him attack twice. Either make Ike get to the maximum level, or give him stat boosters, like Dracoshield or Seraph Robe, to increase his survivability.
+Ike needs to have at the least 23 SPD, and as high DEF as possible to resist the Black Knight's attack, and to not make him attack twice. You can either get Ike to the maximum level, ensuring high stats, or use stat boosters like Speedwing, Seraph Robe, or Dracoshield if more stats are needed.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460409.png">
 
@@ -143,8 +146,8 @@ _Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
 </pre></big>
 
 **Chapter 27, Moment of Fate**\
-Not only you need Ike to resist the Black Knight's attacks, but you'll also need to be able to defeat him. Besides having as high DEF and SPD as possible, you'll also need Ike to learn Aether, and to have him activate it at least twice to defeat the Black Knight. A good amount of STR and SKL can help here to increase damage and make it more probable to activate Aether. At least consider using Dracoshield and Seraph Robe for him, or a Secret Book if he needs more SKL. Naturally, he needs to beat least close to level 20, to have better chances.\
-Mist will also be in this fight, and she needs to heal Ike whenever he takes damage. If she is a Valkyrie it would be even better, so that she can avoid the enemy units that'll appear after some time.
+Not only does Ike need to survive each attack of the Black Knight, but he'll also need to be able to defeat him. Besides any suggestions made previously to survive against the Black Knight, you're also needed to learn Aether, the most probable solution to deal damage. Consider to also give Ike some Secret Books, to increase his SKL stat, increasing the probability to activate Aether.\
+Mist will also be in this fight, and she needs to heal Ike whenever he takes damage. Have her equipped with Mend and Physic. Promoting her to a Valkyrie might help her to be safer against the enemies that'll spawn some turns later.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460544.png">
 
@@ -154,8 +157,8 @@ _Steal the Rexaura during 'Repatriation'_
 </pre></big>
 
 **Final Chapter: Repatriation**\
-You're normally not capable of stealing the Rexaura from the Bishop, due to him having it equipped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL, and being able to use the Silence Staff.\
-Naturally, you'll also need a Thief/Assassin to steal the Rexaura, whose SPD is high enough to make it possible to steal it. They may be needed to also lower his HP safely to the single digit, to force the Bishop to use his Elixir and unequip the Rexaura when silenced.
+You're normally not capable of stealing the Rexaura from the Bishop, due to him having it equipped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL, and being able to use the Silence Staff (can be found on Chapter 18). Once silenced, you need to lower his HP to a single digit, to force him to use the Elixir, making him unequip the Rexaura.\
+Naturally, you'll also need a Thief/Assassin to steal the Rexaura, whose SPD is high enough to make it possible to steal it (they can also possibly lower their HP themselves, but it might be dangerous if they make a critical hit or if Volke activates Lethality, if he has it).
 
 <details><summary>Related Achievements</summary>
 
@@ -371,25 +374,23 @@ Tipically, this is not a really important mechanic to keep track of constantly, 
   <img src="https://github.com/user-attachments/assets/f1cdaa95-b709-46aa-a9f0-e0a45d606d66"/>
 </p>
 
-Laguz are unique units that can transform in their animal form. The transformation is determined through the transformation gauge. When this gauge becomes full (20/20), they will transform, gaining a boost in their stats and the ability to attack. When the gauge reaches 0, they go back to their human form, and will need to refill their gauge again.
+Laguz are unique units that are capable of transforming in their animal form. In order to transform, their transformation gauge needs to be filled up, either passively each turn, or by getting into fights against the enemy. When full (20/20), they'll transform, gaining an increase in their stats, and the ability to attack, save for the Herons, who instead gain the ability to affect multiple surrounding allied units with Galdrar or Blessing.
 
-Among the Laguz units, the Herons are the only ones who do not get the ability to attack on transformation. Instead they'll gain de ability to affect any surrounding units with either Galdrar or Blessing.
+Once transformed, any action that would increase it instead decreases it. When it reaches 0/20, the Laguz will transform back in its Human form, and will require to fill the gauge again.
 
-Depending on the current status of the Laguz, they can increase or decrease the gauge at the beginning of the turn, or every time they enter in combat. 
+Laguz units can also have varying amount of starting transformation gauge, depending on the character. For example, Lethe has a starting gauge of 16/20. This would essentially mean that Lethe can transform right on the first turn, and immediately attack the enemy.
 
 | Laguz | Not Transformed (Turn) | Not Transformed (Battle) | Transformed (Turn) | Transformed (Battle) |
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 | Everyone | +4 | +3 | -3 | -1 |
 
-There are also items of exclusive use to the Laguz that can alter the gauge, letting the Laguz stay transformed for longer time.
+There are items of exclusive use to the Laguz that can alter the gauge, effectively making them stay transformed for longer.
 
 | Item | Effect |
 |:-----:|:-----|
-| ![Laguz Stone](https://github.com/user-attachments/assets/e38f02c4-0220-4cca-adef-b0686c6f5db2) Laguz Stone | Immediately transform on use |
-| ![Demi Band](https://github.com/user-attachments/assets/4649a14a-e15e-44a7-9a4d-afda292e47d5) Demi Band | Maintains transformation with stat penalty |
-| ![Laguz Band](https://github.com/user-attachments/assets/411c4c7b-7e97-4e6c-8743-0903e68673fc) Laguz Band | Maintains transformation with no stat penalty (Exclusive to Tibarn, Naesala, Giffica) |
-
-Laguz units can have different amount of starting gauge. If their starting gauge is 16/20, it means that in your very first turn they'll immediately transform and be ready to act.
+| ![Laguz Stone](https://github.com/user-attachments/assets/e38f02c4-0220-4cca-adef-b0686c6f5db2) Laguz Stone | Transforms the Laguz on use |
+| ![Demi Band](https://github.com/user-attachments/assets/4649a14a-e15e-44a7-9a4d-afda292e47d5) Demi Band | Maintains transformation, with stat penalty |
+| ![Laguz Band](https://github.com/user-attachments/assets/411c4c7b-7e97-4e6c-8743-0903e68673fc) Laguz Band | Maintains transformation, with no stat penalty (Exclusive to Tibarn, Naesala, Giffica) |
 
 ## Weapons
 
@@ -688,13 +689,13 @@ Clear the chapter in 3 turns or less: 200 BEXP (-10 EXP penalty for each extra t
 #
 
 **Treasures**\
-If the tutorial about villages is skipped: 4x ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword (on Ike's inventory)
-![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (Building) - ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
-![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) (Building) - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe
+If the tutorial is skipped: 4x ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword\
+![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) Building - ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
+![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) Building - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Zawana) - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) Myrmidon - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword
 
 #
 
@@ -762,9 +763,9 @@ Clear the chapter in 5 turns or less: 200 BEXP (-10 penalty for each extra turn)
 #
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Ikanau) - ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Steel Axe](https://github.com/user-attachments/assets/8961d63c-f098-4b89-8402-a254f6652d1c) Steel Axe
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau - ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) Myrmidon - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) Fighter - ![Steel Axe](https://github.com/user-attachments/assets/8961d63c-f098-4b89-8402-a254f6652d1c) Steel Axe
 
 #
 
@@ -839,13 +840,13 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 #
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) (Building) - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
+![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) Building - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Havetti) - ![Thief Band](https://github.com/user-attachments/assets/3881d7f7-c228-4846-93d5-a16dd267a903) Thief's Band (Available only if you've beaten the game once)\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Bandit) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Fighter) - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
-![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti - ![Thief Band](https://github.com/user-attachments/assets/3881d7f7-c228-4846-93d5-a16dd267a903) Thief's Band (Available only if you've beaten the game once)\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) Bandit - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) Fighter - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
+![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) Myrmidon - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
 #
 
@@ -923,7 +924,7 @@ Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 #
 
 **Treasures**\
-Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword (on Ike's inventory)
+Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword
 
 **Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Maijin) - ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
@@ -1101,12 +1102,12 @@ Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Soren, Rhys, Obligatory)
 #
 
 **Treasures**\
-Clear the chapter with Rhys alive: ![Mend](https://github.com/user-attachments/assets/795a6c5c-5f24-46e8-b272-e6463562670f) Mend (on Rhys' inventory)
+Clear the chapter with Rhys alive: ![Mend](https://github.com/user-attachments/assets/795a6c5c-5f24-46e8-b272-e6463562670f) Mend
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Emil) - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Lance Knight) - ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Myrmidon) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Emil - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) Lance Knight - ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) Myrmidon - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
 
 #
 
@@ -1189,15 +1190,15 @@ Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, 
 #
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/0bf2eb4f-615d-4354-b217-f0d46e5dce3f) (Chest) - ![Armorslayer](https://github.com/user-attachments/assets/5539c3a3-5146-4bef-b147-deb7a137d76d) Armorslayer\
-![2-White](https://github.com/user-attachments/assets/57635474-afaa-4643-9f24-4c1a0c5bc8d7) (Chest) - ![Ward](https://github.com/user-attachments/assets/d1295674-dff3-4663-ad08-12211e2241f3) Ward\
-![3-White](https://github.com/user-attachments/assets/86de8e7a-abad-41eb-aa25-8dbb9a903a89) (Chest) - ![Miracle (Scroll)](https://github.com/user-attachments/assets/cfad76e5-b234-4073-9e52-a65434fd1496) Miracle
+![1-White](https://github.com/user-attachments/assets/0bf2eb4f-615d-4354-b217-f0d46e5dce3f) Chest - ![Armorslayer](https://github.com/user-attachments/assets/5539c3a3-5146-4bef-b147-deb7a137d76d) Armorslayer\
+![2-White](https://github.com/user-attachments/assets/57635474-afaa-4643-9f24-4c1a0c5bc8d7) Chest - ![Ward](https://github.com/user-attachments/assets/d1295674-dff3-4663-ad08-12211e2241f3) Ward\
+![3-White](https://github.com/user-attachments/assets/86de8e7a-abad-41eb-aa25-8dbb9a903a89) Chest - ![Miracle (Scroll)](https://github.com/user-attachments/assets/cfad76e5-b234-4073-9e52-a65434fd1496) Miracle
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Baulmer) - ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band (Available only if you've beaten the game once)\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
-![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) (Mage) - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer - ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band (Available only if you've beaten the game once)\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) Soldier - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) Soldier - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
+![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) Mage - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire
 
 #
 
@@ -1297,10 +1298,10 @@ Mercenaries: 6 + 1 (Ilyana, upon being recruited)
 #
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/01e499f3-424d-4ef7-846e-ba15eb358dc9) (Kamura) - ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band\
-![A-White](https://github.com/user-attachments/assets/3ab9bbae-4119-4ee8-9c3f-60068f9d3559) (Archer) - ![Longbow](https://github.com/user-attachments/assets/3967f55f-bcc0-499e-9701-a7de4aa826ce) Longbow\
-![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) (Priest) - ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
-![C-White](https://github.com/user-attachments/assets/544ea9cd-b1ab-423d-b24e-4ad413945697) (Priest) - ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
+![B-Red](https://github.com/user-attachments/assets/01e499f3-424d-4ef7-846e-ba15eb358dc9) Kamura - ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band\
+![A-White](https://github.com/user-attachments/assets/3ab9bbae-4119-4ee8-9c3f-60068f9d3559) Archer - ![Longbow](https://github.com/user-attachments/assets/3967f55f-bcc0-499e-9701-a7de4aa826ce) Longbow\
+![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) Priest - ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
+![C-White](https://github.com/user-attachments/assets/544ea9cd-b1ab-423d-b24e-4ad413945697) Priest - ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
 
 #
 
@@ -1402,7 +1403,7 @@ _Clear 'Despair and Hope'_
 
 **Conditions**\
 Victory: Seize\
-Defeat: Ike Dies
+Defeat: Ike dies
 
 #
 
@@ -1426,11 +1427,11 @@ Mercenaries: 8 + 2 (Mist and Rolf, recruited in the first turn) + 1 (Marcia, upo
 #
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) (Building) - ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore\
-![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) (Building) - ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
+![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) Building - ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore\
+![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) Building - ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) (Kotaff) - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll
+![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) Kotaff - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll
 
 #
 
@@ -1440,7 +1441,7 @@ Mercenaries: 8 + 2 (Mist and Rolf, recruited in the first turn) + 1 (Marcia, upo
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/55357b9b-0aea-46e8-8d45-a095f06e3acf) Turn 5:\
-![N-Red](https://github.com/user-attachments/assets/f5e75b58-2b8c-41b3-9f16-a6e86b0512ad) Nedata (Bandit), 2x Bandits, to the north, near the Buildings.
+![N-Red](https://github.com/user-attachments/assets/f5e75b58-2b8c-41b3-9f16-a6e86b0512ad) Nedata, 2x Bandits, to the north, near the Buildings.
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/c24a2a9e-80e0-4e0b-8f17-266ed5aadd33) When crossing the orange line:\
 2x Bandits, in the same spot as the previous reinforcement.
@@ -1527,7 +1528,7 @@ When defeated, have Ike seize the point to finish the map. You'll also earn [Pir
 
 **Conditions**\
 Victory: Escape\
-Defeat: Ike Dies
+Defeat: Ike dies
 
 #
 
@@ -1556,18 +1557,18 @@ Mercenaries: 9
 
 **Treasures**\
 Beginning of Chapter: 20.000 Gold\
-![1-White](https://github.com/user-attachments/assets/58e87a21-9fb3-4e43-9907-31a080bf363a) (Chest) - ![Javelin](https://github.com/user-attachments/assets/baefe8f9-a592-4e0f-8267-6586d73a462a) Javelin\
-![2-White](https://github.com/user-attachments/assets/5081be59-980f-4100-bceb-893a564f6590) (Chest) - ![Short Axe](https://github.com/user-attachments/assets/2d4d4aee-5d39-4c46-a508-ea83d27d499b) Short Axe\
-![3-White](https://github.com/user-attachments/assets/891e6a35-9be1-4113-a3c5-642035afe28d) (Chest) - ![Steel Lance](https://github.com/user-attachments/assets/09c58f5b-97ba-4951-9f56-98cc616ed76f) Steel Lance\
-![4 - White](https://github.com/user-attachments/assets/0128dd9f-7be3-41ec-9ca3-acbb48e93ddf) (Chest) - ![Counter (Scroll)](https://github.com/user-attachments/assets/4045810c-2298-4b71-9f16-62a2bb7169ba) Counter\
-![5 - White](https://github.com/user-attachments/assets/f7b6cbcb-4fed-4f66-9122-75a0132305e6) (Chest) - ![Statue Fragment](https://github.com/user-attachments/assets/19c25d19-7c47-4e41-b341-bd3d281f4123) Statue Fragment
+![1-White](https://github.com/user-attachments/assets/58e87a21-9fb3-4e43-9907-31a080bf363a) Chest - ![Javelin](https://github.com/user-attachments/assets/baefe8f9-a592-4e0f-8267-6586d73a462a) Javelin\
+![2-White](https://github.com/user-attachments/assets/5081be59-980f-4100-bceb-893a564f6590) Chest - ![Short Axe](https://github.com/user-attachments/assets/2d4d4aee-5d39-4c46-a508-ea83d27d499b) Short Axe\
+![3-White](https://github.com/user-attachments/assets/891e6a35-9be1-4113-a3c5-642035afe28d) Chest - ![Steel Lance](https://github.com/user-attachments/assets/09c58f5b-97ba-4951-9f56-98cc616ed76f) Steel Lance\
+![4 - White](https://github.com/user-attachments/assets/0128dd9f-7be3-41ec-9ca3-acbb48e93ddf) Chest - ![Counter (Scroll)](https://github.com/user-attachments/assets/4045810c-2298-4b71-9f16-62a2bb7169ba) Counter\
+![5 - White](https://github.com/user-attachments/assets/f7b6cbcb-4fed-4f66-9122-75a0132305e6) Chest - ![Statue Fragment](https://github.com/user-attachments/assets/19c25d19-7c47-4e41-b341-bd3d281f4123) Statue Fragment
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/bea6535c-004b-41e2-ac42-3ed8db8c7f4c) (Danomill) - ![Master Seal](https://github.com/user-attachments/assets/c2d10ea9-6487-4bb3-ba18-58b1a83c5723) Master Seal\
-![A-White](https://github.com/user-attachments/assets/f38b4930-2559-4dd5-baff-e001e16a3651) (Soldier) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
-![B-White](https://github.com/user-attachments/assets/8880fd4f-a578-4c43-be33-938534425915) (Soldier) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
-![C-White](https://github.com/user-attachments/assets/9f5232d2-95c8-4131-8138-747aadfe6716) (Soldier) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key\
-![D - White](https://github.com/user-attachments/assets/be6735cc-b1c6-413e-8e11-15ad09d0bc70) (Archer) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key
+![B-Red](https://github.com/user-attachments/assets/bea6535c-004b-41e2-ac42-3ed8db8c7f4c) Danomill - ![Master Seal](https://github.com/user-attachments/assets/c2d10ea9-6487-4bb3-ba18-58b1a83c5723) Master Seal\
+![A-White](https://github.com/user-attachments/assets/f38b4930-2559-4dd5-baff-e001e16a3651) Soldier - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
+![B-White](https://github.com/user-attachments/assets/8880fd4f-a578-4c43-be33-938534425915) Soldier - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
+![C-White](https://github.com/user-attachments/assets/9f5232d2-95c8-4131-8138-747aadfe6716) Soldier - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key\
+![D - White](https://github.com/user-attachments/assets/be6735cc-b1c6-413e-8e11-15ad09d0bc70) Archer - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key
 
 #
 
@@ -1678,7 +1679,7 @@ Mercenaries: 13 + 1 (Zihark, upon being recruited)
 **Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/364e79ef-1d6c-43c2-ad63-f4df862776e3) Mackoya\
 ![Z-Red](https://github.com/user-attachments/assets/c104a114-1904-4753-b57d-4ffa817b7292) Zihark (Can be recruited by talking to him with Lethe or Mordecai)\
-![V-Red](https://github.com/user-attachments/assets/c7b763d9-ccba-45bd-bc7b-6fd9ac24871e) 5x Vigilantes\
+5x ![V-Red](https://github.com/user-attachments/assets/c7b763d9-ccba-45bd-bc7b-6fd9ac24871e) Vigilantes\
 1x Thief
 27x Army
 
@@ -2064,7 +2065,7 @@ If you clear the chapter on Hard Mode, you'll also earn [Halfway through a Hard 
 
 **Conditions**\
 Victory: Defeat Boss\
-Defeat: Ike Dies
+Defeat: Ike dies
 
 #
 
@@ -2399,7 +2400,7 @@ After killing the boss, have Ike seize the objective, once you've also opened al
 <summary>Chapter 17: Day Breaks</summary>
 <br>
 
-## Stage 1
+**Stage 1**
 
 [<img src="https://github.com/user-attachments/assets/331fb4f0-184d-4f11-8f3e-349d920a2caf"  width="auto" height="auto">](https://github.com/user-attachments/assets/331fb4f0-184d-4f11-8f3e-349d920a2caf)
 
@@ -2459,7 +2460,9 @@ Enemies won't have much in particular, except for an Halemberdier who has a Kill
 
 Once you've defeated all of the enemies, you'll proceed to Stage 2.
 
-## Stage 2
+#
+
+**Stage 2**
 
 [<img src="https://github.com/user-attachments/assets/c7ba91cc-04f8-48ff-892e-1a2cf8ba463d"  width="auto" height="auto">](https://github.com/user-attachments/assets/c7ba91cc-04f8-48ff-892e-1a2cf8ba463d)
 
@@ -2512,7 +2515,9 @@ This stage is an arrive stage, so you could basically send either Marcia or Jill
 
 Once any of your units has reached the point, you'll move on to Stage 3.
 
-## Stage 3
+#
+
+**Stage 3**
 
 [<img src="https://github.com/user-attachments/assets/eb625df0-822f-46bc-9669-0940aade8832"  width="auto" height="auto">](https://github.com/user-attachments/assets/eb625df0-822f-46bc-9669-0940aade8832)
 
@@ -2590,7 +2595,9 @@ You don't necessarily need to kill all of the enemies here, so the best strategy
 
 If you are able to survive for 10 turns, you'll move to the final Stage.
 
-## Stage 4
+#
+
+**Stage 4**
 
 [<img src="https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674"  width="auto" height="auto">](https://github.com/user-attachments/assets/0f88fa43-abda-40c9-a5d2-1716ab6d7674)
 
@@ -2689,7 +2696,7 @@ When Oliver is defeated, you'll finally clear this chapter and earn the achievem
 
 **Conditions**\
 Victory: Rout\
-Defeat: Ike Dies
+Defeat: Ike dies
 
 #
 
@@ -2737,7 +2744,7 @@ x4 Ravens (untransformed), in the same location as the precedent one.
 
 #
 
-Boss
+**Boss**
 
 ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/3283f56d-a084-4101-b5ce-05de16828675) Shinon
 
@@ -2811,7 +2818,77 @@ When all the enemies in the map have been defeated, you'll finish the chapter an
 
 #
 
-## Chapter 19: Entrusted
+<br>
+<details>
+
+<summary>Chapter 19: Entrusted</summary>
+<br>
+
+[<img src="https://github.com/user-attachments/assets/66fa2337-3742-4dc6-972c-5a00709e5863"  width="auto" height="auto">](https://github.com/user-attachments/assets/3db5373b-a32b-46f8-bdf5-14030389f14a)
+
+#
+
+**Conditions**\
+**Victory**: Defeat Boss\
+**Defeat**: Ike dies
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 9 turns or less: 300 BEXP (-30 for each extra turn)\
+For each enemy Laguz that escapes: 30 BEXP
+
+#
+
+**Ally**\
+Army: 13
+
+**Enemy**\
+x32 Army
+
+#
+
+**Treasures**\
+Talk to Naesala with Janaff or Ulki, then let Naesala talk with Reyson: ![Knight Ring](https://github.com/user-attachments/assets/372bda80-dea4-4acc-a487-ccbcdef79c46) Knight Ring
+
+**Enemy Drops**\
+![A-White](https://github.com/user-attachments/assets/c5c2bee0-57f7-43bb-a150-27b3f747a462) Raven: ![Coin](https://github.com/user-attachments/assets/9f806b34-ddda-484d-ab28-75578c15fb8d) Coin\
+![B-White](https://github.com/user-attachments/assets/937491b9-4327-429b-98dd-e8471500b682) Warrior: ![Killer Axe](https://github.com/user-attachments/assets/957fd966-afe4-49ca-b3da-a8837b4d9f89) Killer Axe\
+![C-White](https://github.com/user-attachments/assets/6fede97a-1814-4cdf-af7c-e8ca0afb246d) Sniper: ![Laguz Bow](https://github.com/user-attachments/assets/72bcb484-5a15-4aeb-9b9c-17279b7af30f) Laguz Bow\
+![D-White](https://github.com/user-attachments/assets/fd4c8aff-f7bd-4e84-8a29-15be8476171d) Raven: ![Coin](https://github.com/user-attachments/assets/6e0fd5c2-00c3-40da-8470-359579b13604) Coin\
+![E-White](https://github.com/user-attachments/assets/1fac1141-c35c-4de5-be27-e924e794a955) Myrmidon: ![Longsword](https://github.com/user-attachments/assets/6b6f09c9-dc9c-41f6-b405-944eff741b11) Longsword
+
+#
+
+**Boss**
+
+![Small_portrait_naesala_fe09](https://github.com/user-attachments/assets/73ea9f61-4d7a-47ca-b879-9fc80517bab3) Naesala
+
+| **Raven Lv 17** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | 57 | 31 | 17 | 30 | 34 | 19 | 24 | 19 | 20 | 17 | 8 |
+
+| **Equipment** | ![Beak (Grey)](https://github.com/user-attachments/assets/8d6fbec8-4c2b-4cf7-afd6-ee8a910f4ccf) Beak | ![Laguz Band](https://github.com/user-attachments/assets/b2361a1d-37b9-4686-b0d5-aa2c3abf46e0) Laguz Band | ![Coin](https://github.com/user-attachments/assets/98201e72-7ba6-4b95-acce-f4141bbd907f) Coin |
+|:-----|:-----|:-----|:-----|
+
+| **Skills** | ![Vantage](https://github.com/user-attachments/assets/4b938337-1836-40fc-b01e-abf6323c1e5b) Vantage | ![Vortex](https://github.com/user-attachments/assets/d2735b06-b034-46c5-9888-6f99854a8c8b) Vortex |
+|:-----|:-----|:-----|
+
+![Small_portrait_homasa_fe09](https://github.com/user-attachments/assets/c8a05e3c-68a2-45aa-bf4b-aeb811517c76) Homasa
+
+| **Swordmaster Lv 11** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | 37 | 13 | 12 | 16 | 20 | 12 | 11 | 12 | 11 | 11 | 7 |
+
+| **Equipment** | ![Sonic Sword](https://github.com/user-attachments/assets/650e258a-4648-4b67-8616-31f933b6ba21) Sonic Sword | ![Silver Sword](https://github.com/user-attachments/assets/cf83870b-45dc-4e75-ae14-6ff04957062e) Silver Sword | ![Elixir](https://github.com/user-attachments/assets/d85f270a-5085-4f57-9da1-243bc0fb3885) Elixir |
+|:-----|:-----|:-----|:-----|
+
+| **Skills** | ![Adept](https://github.com/user-attachments/assets/b335fe12-99c4-4ef1-8bbf-f76a36de1d3f) Adept |
+|:-----|:-----|
+
+#
+
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460387.png">
 
@@ -2840,6 +2917,14 @@ _Clear 'Entrusted' after defeating Naesala and having no Ravens die during the c
 [Dialogue Route (5)](https://retroachievements.org/achievement/394918)
 _Clear 'Entrusted' after having all swordsmen meet Homasa_
 </pre></big>
+
+#
+
+**Guide**
+
+</details>
+
+#
 
 ## Chapter 20: Talrega
 
