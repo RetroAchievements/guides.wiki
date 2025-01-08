@@ -546,13 +546,13 @@ When clearing a chapter, if you have the related setting activated, you can be n
 
 ### Explanation of some bonuses
 
-**Triangle Bonus**: If a weapon is effective against enemy's weapon, **+10 Accuracy** and **+1 Damage**. Otherwise, **-10 Accuracy** and **-1 Damage**.\
-**Weapon Effectiveness**: If a weapon is effective against an enemy unit, the damage is multiplied by **x2**. Otherwise, it stays neutral, **x1**.\
-**Support Bonus**: If a unit is at least 3 spaces of distance near another a supported unit, they can get bonuses based on both unit's affinities and support level.\
-**Bond Bonus**: If a unit has a Bond with another unit, either **+5 Critical Chance** or **+10 Critical Chance** depending on the bond.
-**Biorhythm Bonus**: Random factor that can be consulted in the unit's stats page at any time. If good, **+5 Accuracy**, or **+10 Accuracy** with the skill **Tempest**, or **+2 Accuracy** with the skill **Serenity**. Otherwise, **-5 Accuracy**, or **-10 Accuracy** with the skill **Tempest**, or **-2 Accuracy** with the skill **Serenity**.\
-**Terrain Bonus**: Some terrain can either give **+10 Avoidance** or **+1 Defence** or both. Flying units cannot use these bonuses.\
-**Critical Bonus**: If the unit is a Swordmaster, a Berserker, or a Sniper,**+15**.
+* **Triangle Bonus**: If a weapon is effective against enemy's weapon, **+10 Accuracy** and **+1 Damage**. Otherwise, **-10 Accuracy** and **-1 Damage**.\
+* **Weapon Effectiveness**: If a weapon is effective against an enemy unit, the damage is multiplied by **x2**. Otherwise, it stays neutral, **x1**.\
+* **Support Bonus**: If a unit is at least 3 spaces of distance near another a supported unit, they can get bonuses based on both unit's affinities and support level.\
+* **Bond Bonus**: If a unit has a Bond with another unit, either **+5 Critical Chance** or **+10 Critical Chance** depending on the bond.
+* **Biorhythm Bonus**: Random factor that can be consulted in the unit's stats page at any time. If good, **+5 Accuracy**, or **+10 Accuracy** with the skill **Tempest**, or **+2 Accuracy** with the skill **Serenity**. Otherwise, **-5 Accuracy**, or **-10 Accuracy** with the skill **Tempest**, or **-2 Accuracy** with the skill **Serenity**.\
+* **Terrain Bonus**: Some terrain can either give **+10 Avoidance** or **+1 Defence** or both. Flying units cannot use these bonuses.\
+* **Critical Bonus**: If the unit is a Swordmaster, a Berserker, or a Sniper,**+15**.
 
 # Tips and Tricks
 
@@ -2958,12 +2958,81 @@ Further note, after some dialog, Volke will ask you if you would like to hire hi
 
 [<img src="https://github.com/user-attachments/assets/2f8d34ee-4ca9-4a88-9c42-11d48ab66b08"  width="auto" height="auto">](https://github.com/user-attachments/assets/2f8d34ee-4ca9-4a88-9c42-11d48ab66b08)
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460516.png">
+#
 
-<big><pre>
-[Reminisce (10)](https://retroachievements.org/achievement/395176)
-_Clear 'Defending Talrega'_
-</pre></big>
+**Conditions**\
+**Victory**: Arrive 20 turns\
+**Defeat**: Ike dies, Exceed 20 Turns
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 10 turns or less: 400 BEXP (-30 for each extra turn)\
+Clear the chapter: 150 BEXP
+
+#
+
+**Ally**\
+Army: 11
+
+**Enemy**\
+x32 Army
+
+#
+
+**Treasures**\
+![1-White](https://github.com/user-attachments/assets/b5347b6d-fce2-4ace-b888-df3df27948be) Building: ![Smite (Scroll)](https://github.com/user-attachments/assets/4ea1def5-0945-4928-925d-aff8a9ea7f98) Smite\
+![2-White](https://github.com/user-attachments/assets/7ce4dd63-19bb-4dd4-b2f0-ebdcc682c948) Building: ![Rescue](https://github.com/user-attachments/assets/fedd9ee3-ca16-43bd-83d6-64043ecdef39) Rescue
+
+**Enemy Drops**\
+![B-Red](https://github.com/user-attachments/assets/b751f235-f145-4fdd-9177-b1ee72880b67) Shiraham: ![Tomahawk](https://github.com/user-attachments/assets/b7676200-0e4f-43e3-9010-e60ed11b55e2) Tomahawk\
+![A-White](https://github.com/user-attachments/assets/e9801b75-aca9-4315-9e90-7a717eb71eaa) Bishop: ![Shine](https://github.com/user-attachments/assets/301a4631-a95d-4935-95f1-6f6ddfd47b9b) Shine\
+![B-White](https://github.com/user-attachments/assets/634cea4f-3ad3-48fb-b516-48387029777d) Sniper: ![Provoke (Scroll)](https://github.com/user-attachments/assets/0313ce37-3809-4f3c-b0af-a0702d0f962b) Provoke
+
+#
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/aa9a16a3-7f0a-47eb-a2e4-7c9ac71bfe40) Turn 3:\
+x2 Wyvern Riders, bottom-right corner of the map.
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/8779f587-d2a4-48e8-b230-a378d93e160f) Turn 5:\
+x1 Knight, from the building bottom-right of the map.
+
+![Reinforcement - Red](https://github.com/user-attachments/assets/8df05dda-2fff-4453-99b6-4a490a6a07b7) Turn 8:\
+x3 Wyvern Riders, to the left of the houses at the top.
+
+![Reinforcement - Purple](https://github.com/user-attachments/assets/65e8bc2d-bae1-44c0-93bb-31813ef2b203) Turn 10:\
+x3 Wyvern Riders, same location as the previous one.
+
+![Reinforcement - Blue](https://github.com/user-attachments/assets/05d0de41-f0eb-4380-b94b-998eaac2c7eb) When crossing the blue line:\
+x1 Mage and x1 Sage, from the building to the top, next to the one with a treasure.
+
+![Reinforcement - Teal](https://github.com/user-attachments/assets/4df08f06-58a7-4568-8371-b7712775b541) When crossing the teal line:\
+x1 Myrmidon, from the building near the arrive point;
+x2 Wyvern Riders, near the fort.
+
+![Reinforcement - Mustard](https://github.com/user-attachments/assets/64a4e7f9-4ae6-4ec2-adac-f4c40fac23b4) When crossing the mustard line:\
+x1 Knight, from the same building as the orange reinforcement.
+
+#
+
+**Boss**
+
+![Small_portrait_shiharam_fe09](https://github.com/user-attachments/assets/d1453aea-f200-4498-87fd-0bb0ab5dce7e) Shiharam
+
+| **Wyvern Lord Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | 45 | 20 | 4 | 17 | 14 | 1 | 21 | 13 | 12 | 41 | 9 |
+
+| **Equipment** | ![Tomahawk](https://github.com/user-attachments/assets/b7676200-0e4f-43e3-9010-e60ed11b55e2) Tomahawk | ![Full Guard](https://github.com/user-attachments/assets/41f26bef-4fda-4bb0-b38c-42fc9dca3c8c) Full Guard | ![Elixir](https://github.com/user-attachments/assets/38c2424a-7d32-4b80-b428-74dcf9c18848) Elixir |
+|:-----|:-----|:-----|:-----|
+
+| **Skills** | ![Stun](https://github.com/user-attachments/assets/d273e290-c0d7-4614-a1da-086f3bda7fe2) Stun |
+|:-----|:-----|
+
+#
+
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460531.png">
 
@@ -2979,11 +3048,26 @@ _Recruit Calill_
 _During 'Defending Talrega', witness the special conversation without skipping it between Shiharam and Jill without her leaving the army on hard difficulty_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460516.png">
+
+<big><pre>
+[Reminisce (10)](https://retroachievements.org/achievement/395176)
+_Clear 'Defending Talrega'_
+</pre></big>
+
+#
+
+**Guide**
+
 </details>
 
 #
 
-## Chapter 21: Without a King
+<br>
+<details>
+
+<summary>Chapter 21: Without a King</summary>
+<br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460393.png">
 
@@ -3013,7 +3097,15 @@ _Recruit Tauroneo_
 _Clear 'Without a King' on Hard difficulty and arrive in Nevassa_
 </pre></big>
 
-## Chapter 22: Solo
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 22: Solo</summary>
+<br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460534.png">
 
@@ -3036,7 +3128,15 @@ _Clear 'Solo' without killing any priests_
 _Obtain all treasures during 'Solo' in one session and clear the chapter without having an enemy open any_
 </pre></big>
 
-## Chapter 23: The Great Bridge
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 23: The Great Bridge</summary>
+<br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460456.png">
 
@@ -3052,7 +3152,15 @@ _Clear 'The Great Bridge'_
 _Recruit Haar_
 </pre></big>
 
-## Chapter 24: Battle Reunion
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 24: Battle Reunion</summary>
+<br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460535.png">
 
@@ -3068,7 +3176,15 @@ _Clear 'Battle Reunion'_
 _Have the Black Knight leave early during 'Battle Reunion', then clear the chapter_
 </pre></big>
 
-## Chapter 25: Strange Lands
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 25: Strange Lands</summary>
+<br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460536.png">
 
@@ -3077,7 +3193,15 @@ _Have the Black Knight leave early during 'Battle Reunion', then clear the chapt
 _Clear 'Strange Lands'_
 </pre></big>
 
-## Chapter 26: Clash!
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 26: Clash!</summary>
+<br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460537.png">
 
@@ -3086,7 +3210,15 @@ _Clear 'Strange Lands'_
 _Clear 'Clash!'_
 </pre></big>
 
-## Chapter 27: Moment of Fate
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 27: Moment of Fate</summary>
+<br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460538.png">
 
@@ -3116,7 +3248,15 @@ _Obtain all treasures during 'Moment Of Fate' in one session and reach the Black
 _Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
 </pre></big>
 
-## Chapter 28: Twisted Tower
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Chapter 28: Twisted Tower</summary>
+<br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460502.png">
 
@@ -3125,7 +3265,15 @@ _Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
 _Clear 'Twisted Tower'_
 </pre></big>
 
-## Final Chapter: Repatriation
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Final Chapter: Repatriation</summary>
+<br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460543.png">
 
@@ -3148,7 +3296,15 @@ _Clear 'Repatriation' on Hard difficulty and end the Mad King's terror_
 _Steal the Rexaura during 'Repatriation'_
 </pre></big>
 
-## Trial Maps
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Trial Maps</summary>
+<br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460415.png">
 
@@ -3170,3 +3326,6 @@ _Clear the Trial Map 'Lonely Isle'_
 [Hostage (10)](https://retroachievements.org/achievement/400733)
 _Clear the Trial Map 'Strange Turn'_
 </pre></big>
+
+</details>
+<br>
