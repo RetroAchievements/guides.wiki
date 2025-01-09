@@ -224,7 +224,7 @@ _Give Sleepy the Bear a Beehive to stand...or, sleep on_
 
 `MISCELLANEOUS`
 
-On the connection path between Shinshu Field and Agata Forest, you'll find Sleepy the Bear. This sidequest involves bringing several round objects to him to see which he likes the most.
+On the connection path between Shinshu Field and Agata Forest, you'll find Sleepy the Bear. This side quest involves bringing several round objects to him to see which he likes the most.
 
 1. A large cabbage at the bottom of the path leading up to Sleepy.
 2. A Walnut close to Karude, behind a rock.
@@ -423,7 +423,7 @@ _Complete the Fashion girl's requests and earn your reward_
 
 `COLLECTIBLE`
 
-Time to put your brush skills to the test. To start this sidequest, you must purchase Charcoal from the Tool Dealer first. After that, you will see a little girl who is drawing on the ground in the Commonors Quarters of Sei'an. Speak to her, then make note of the design in her thought bubble. Go to Mr. Chic and recreate the same design on a Kimono. Mr Chic should say "That pattern almost seems as if it could make something happen". Go back to the little girl and see another design from her. Most of these are easy, except for the last one. Unless you know Kanji, it's going to take a couple of tries.
+Time to put your brush skills to the test. To start this sidequest, you must purchase Charcoal from the Tool Dealer first. After that, you will see a little girl who is drawing on the ground in the Commoner's Quarters of Sei'an. Speak to her, then make note of the design in her thought bubble. Go to Mr. Chic and recreate the same design on a Kimono. Mr Chic should say "That pattern almost seems as if it could make something happen". Go back to the little girl and see another design from her. Most of these are easy, except for the last one. Unless you know Kanji, it's going to take a couple of tries.
 
 <img src="https://i.imgur.com/DnuX2SF.png" width="480">
 <img src="https://i.imgur.com/fPnQuKa.png" width="480">
@@ -454,7 +454,7 @@ To make a tree appear, simply put a spot of ink on the ground. Once you have don
 _Defeat the all of the monsters that plague Komuso on his travels and earn a stray bead_
 </pre></big>
 
-`COLLECTABLES`
+`COLLECTABLE`
 
 Komuso is a traveling monk who is plagued by demons throughout his travels. He will ask you to help him during several points of your story. None of these are missable, you just need to encounter them in order.
 1. Kamiki Village - Near the middle point between the peak of the village. You should hear his flute once you run up the stairs by Mr. Oranges house.
@@ -560,16 +560,18 @@ This fight is plays out similarly to Waka, as in you should really be dropping c
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532156.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273543.png">
 
 <big><pre>
-[Stairway to Hell (10)](https://retroachievements.org/achievement/469284)
-_Escape the Frozen Labyrinth_
+[Coward! (5)](https://retroachievements.org/achievement/246945)
+_Skip the Blockhead Fight on Oni island and finish Tobi's final race_
 </pre></big>
 
-`STORY RELATED`
+`MISCELLANEOUS` `MISSABLE`
 
-This will unlock after escaping from the Apartments Otherworld section.
+All this achievement requires is good camera movement. Walk into the middle of the room before you meet the Blockhead, you  should see several lightning strikes inside. Right beside one of those indoor clouds is a breakable wall. Go into brush mode, pan the camera upwards, then draw a cherry bomb on the spot. After its exploded, jump with the camera facing the hole, go into brush mode at the peak of your jump, then find the Blossom and use vine to sling Amaterasu through the section.
+
+<img src="https://i.imgur.com/k58X5SB.png" width="480">
 
 ***
     
@@ -584,7 +586,7 @@ _Obtain "Poetry as Precise as Geometry"_
 
 This can be collected after the awkward car ride with John and Michelle. It's in the glove box of John's car.
 
-<img src="https://i.imgur.com/zVz3hQZ.png" width="480">
+<img src="https://i.imgur.com/k58X5SB.png" width="480">
 
 ***
     
