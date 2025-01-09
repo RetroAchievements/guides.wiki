@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://i.imgur.com/bH1pWgY.png" width="720">
+<img src="https://i.imgur.com/9VDj0Ji.png" width="720">
 
 Guide by [Gollawiz](https://retroachievements.org/user/gollawiz)
 
@@ -10,7 +10,7 @@ Guide by [Gollawiz](https://retroachievements.org/user/gollawiz)
 |Set Difficulty|5.5/10|
 |Approximate time to master|40-60 hours.|
 |Minimum numbers of playthroughs needed|One.|
-|Number of missable achievements|29. 19 of them are for getting the "Cherry Tree Rank" on bosses which you cannot refight. The rest are timed events, collectables, or the bestiary.|
+|Number of missable achievements|29. 19 of them are for getting the "Cherry Tree Rank" on bosses which you cannot refight. The rest are timed events, collectables, or the bestiary. **WARNING: There is a point of no return near the end of the game. Issun will warn you when this is about to happen, as it is right before the final boss. Make sure to clear up all loose ends before this.**|
 |Does difficulty affect achievements?|No difficulty options.|
 |Can I earn achievements using NG+?|Yes, but it must be your own save file. To protect against this, the final results achievements will not trigger if  you already have the Karmic Transformers unlocked|
 
@@ -545,18 +545,18 @@ After Amaterasu obtains the Dragon Orb; the spot where the Water Dragon once was
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532155.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273541.png">
 
 <big><pre>
-[Foxy Lady (10)](https://retroachievements.org/achievement/469283)
+[Foxy Lady (10)](https://retroachievements.org/achievement/246943)
 _Without using any items or artifacts, defeat Evil Rao and earn a Cherry Tree Rank_
 </pre></big>
 
 `MISSABLE` `BOSS FIGHT`
 
-This fight is plays out similarly to Waka, as in you should really be dropping cherry bombs on her whenever you can.
+This fight is plays out similarly to both forms of Waka, as in you should really be dropping cherry bombs on her whenever you can. Be careful of her downward thrusting attack.
 
-<img src="https://i.imgur.com/cdSa4ua.png" width="480">
+<img src="https://i.imgur.com/nzshvi1.png" width="480">
 
 ***
     
@@ -567,7 +567,7 @@ This fight is plays out similarly to Waka, as in you should really be dropping c
 _Skip the Blockhead Fight on Oni island and finish Tobi's final race_
 </pre></big>
 
-`MISCELLANEOUS` `MISSABLE`
+`MISSABLE` `MISCELLANEOUS`
 
 All this achievement requires is good camera movement. Walk into the middle of the room before you meet the Blockhead, you  should see several lightning strikes inside. Right beside one of those indoor clouds is a breakable wall. Go into brush mode, pan the camera upwards, then draw a cherry bomb on the spot. After its exploded, jump with the camera facing the hole, go into brush mode at the peak of your jump, then find the Blossom and use vine to sling Amaterasu through the section.
 
@@ -575,29 +575,29 @@ All this achievement requires is good camera movement. Walk into the middle of t
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532157.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273546.png">
 
 <big><pre>
-[Everything One Invents Is True (1)](https://retroachievements.org/achievement/469285)
-_Obtain "Poetry as Precise as Geometry"_
+[That Was For Rao (10)](https://retroachievements.org/achievement/246949)
+_Without using any items or artifacts, defeat Ninetails and earn a Cherry Tree Rank_
 </pre></big>
 
 `MISSABLE` `COLLECTIBLE`
 
-This can be collected after the awkward car ride with John and Michelle. It's in the glove box of John's car.
+Bit of a tricky fight to get down on your first attempt. Ninetails will hold his sword up as the fight starts, so make sure you make use of the lightning surrounding the area. Ninetails is invincible otherwise, but once he is hit by lightning he will split into multiple forms of Evil Rao. If you have the Fireburst technique already, this would be the time to use it as it attacks multiple enemies in an area. If you do not have it, the easiest way to start taking out the Evil Rao's is to line them up in Brush Mode and strike them with a power strike and, of course, dropping cherry bombs on multiple groups when possible. The time for this fight is a little more generous than it would seem, so don't stress if you miss one or two. Once all are defeated, Ninetails will turn into his true form and will be vulnerable to damage. He will try to charge you with a spinning strike - double jump out of the way enough times and he will get dizzy. Proceed to lay into him accordingly.
 
-<img src="https://i.imgur.com/k58X5SB.png" width="480">
+<img src="https://i.imgur.com/mIf4q33.png" width="480">
 
 ***
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/532158.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273552.png">
 
 <big><pre>
-[Sweetie (1)](https://retroachievements.org/achievement/469286)
-_Obtain "A Happy Bond"_
+[Howling Winds (3)](https://retroachievements.org/achievement/246955)
+_Learn the Whirlwind brush technique_
 </pre></big>
 
-`MISSABLE` `COLLECTIBLE`
+`MISCELLANEOUS`
 
 After climbing down the first ladder in the sewers, you'll receive a message from Dahlia. Walk forward a bit further and take the first left you can. To your right will be a sewer pipe with a fish in it. Pull on the fish hook and the fish will vomit the ring out.
 
