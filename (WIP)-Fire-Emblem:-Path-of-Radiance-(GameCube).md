@@ -256,7 +256,7 @@ The rest of the stats are related to the primary ones:
 
 Units can increase these stats primarily by leveling up. Each unit have different **Growth Rates** on each stat, determining how likely it is to increase said stat on level up. For example, Ike has a growth rate of **75%** on **HP**, meaning it is very likely that he'll increase his HP on each level up. However, he also has **20%** in **MAG**, meaning it won't be very likely that he gets MAG stats on level up.
 
-Units can also earn stats by changing class, wether they do so by using a **Master Seal** or by leveling up again upon reaching level 20. They can also earn stats by using **Stat Boosters**.
+Units can also earn stats by changing class, whether they do so by using a **Master Seal** or by leveling up again upon reaching level 20. They can also earn stats by using **Stat Boosters**.
 
 ### Stat Boosters
 
@@ -357,7 +357,7 @@ Some units can have an extra bonus based on their relationships between eachothe
   <img src="https://github.com/user-attachments/assets/06675249-a262-4c99-8264-3468b7f688f7"/>
 </p>
 
-The Biorhythm is another mechanic that can either increase or decrease the unit's Accuracy and Evasion based on the status of their Biorhythm, which can be seen in the unit's status screen. The indicator will tell you the current status of the Biorhythm of the unit, wether it's good, bad, or neutral. This indicator moves forward at the beginning of each turn, and can also move slightly every 10 battles the unit participates. The indicator also starts at different points for every unit everytime you boot up or restart the game.
+The Biorhythm is another mechanic that can either increase or decrease the unit's Accuracy and Evasion based on the status of their Biorhythm, which can be seen in the unit's status screen. The indicator will tell you the current status of the Biorhythm of the unit, whether it's good, bad, or neutral. This indicator moves forward at the beginning of each turn, and can also move slightly every 10 battles the unit participates. The indicator also starts at different points for every unit everytime you boot up or restart the game.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9339ba0c-cff1-4115-a355-2cbcf36b2345"/>
@@ -397,7 +397,7 @@ There are items of exclusive use to the Laguz that can alter the gauge, effectiv
 
 ### Weapon Triangle
 
-The weapon triangle dictates wether a unit will be at an advantage or in a disadvantage against the enemy unit based on the weapons they have equipped. A unit whose weapon is at an advantage gets **+1 damage** and **+10 accuracy**, but if at a disadvantage they instead suffer **-1 damage** and **-10 accuracy**. Bows, Knifes, and Light Tomes are not part of the triangle and don't get any positive or negative effects, thus considered neutral.
+The weapon triangle dictates whether a unit will be at an advantage or in a disadvantage against the enemy unit based on the weapons they have equipped. A unit whose weapon is at an advantage gets **+1 damage** and **+10 accuracy**, but if at a disadvantage they instead suffer **-1 damage** and **-10 accuracy**. Bows, Knifes, and Light Tomes are not part of the triangle and don't get any positive or negative effects, thus considered neutral.
 
 <table>
 <tr><th> Weapon Triangle </th><th> Magic Triangle </th></tr>
@@ -564,7 +564,7 @@ When clearing a chapter, if you have the related setting activated, you can be n
 6. Early promotion through Master Seals would normally be a valid idea to have a strong unit early, but considering the BEXP system and the lv 21 promotion in Path of Radiance, you won't be in need of them, unless some strategy for certain map requires it. Most of the time, they are better off used on Rhys and Mist, who are very slow to level up, and would want an earlier boost from their promotion.
 7. Stat boosters should be used as soon as possible. If you have a unit in mind that may need them or you do not know who to give them to, you can hold them off until you are sure.
 8. Weapon Level is extremely important for making units use the highest level weapons, like the Silver Weapons. Make sure that units use that weapon type frequently to level up their weapon level. Also, some weapons can give varying weapon experience on use, but most of the time higher level ones yield more weapon experience.
-9. Stat Booster items are very valuable items, but there are also very few in the game. Try no to waste them, and give them to units who might really need them, wether to fix a bad important stat, or to just make them stronger.
+9. Stat Booster items are very valuable items, but there are also very few in the game. Try no to waste them, and give them to units who might really need them, whether to fix a bad important stat, or to just make them stronger.
 10. The contents of the shop will change in each chapter, and sometimes a certain weapon won't be available until some chapters later. Make sure to always store some extra weapons for safety, especially in the case of Handaxes and Javelins.
 
 # Walktrough
@@ -2510,7 +2510,7 @@ x1 Lance Knight, x1 Sword Knight, near the Wyvern Rider at the top of the map;
 #
 
 **Guide**\
-Stage 2 has a great number of Knights, so have prepared any weapon that can be effective against them, especially for the Paladins (Poleaxe, Longsword, Regal Sword). Wether you have them or not, make sure to slowly approach them, to not get overwhelmed by all of them and to not risk any of them going for one of your weaker units.
+Stage 2 has a great number of Knights, so have prepared any weapon that can be effective against them, especially for the Paladins (Poleaxe, Longsword, Regal Sword). Whether you have them or not, make sure to slowly approach them, to not get overwhelmed by all of them and to not risk any of them going for one of your weaker units.
 
 Some reinforcements will happen if you traverse a certain portion of the map, with any unit. Only try to activate these reinforcements when you're very sure that you can deal with them, otherwise wait until defeating all the other units.
 
@@ -2726,7 +2726,7 @@ Army: 22
 
 **Enemy Drops**\
 ![B-Red](https://github.com/user-attachments/assets/3011f0f4-c9c9-4284-897b-b6ca3bed3c60) Kayachey: ![Tornado](https://github.com/user-attachments/assets/3a9add6a-bf4f-4da4-a721-50dfe67836f9) Tornado\
-![S-Red](https://github.com/user-attachments/assets/88845777-2319-4431-89e1-74352a9beb51) Shinon: ![Brave Bow](https://github.com/user-attachments/assets/006a1363-17d8-43e3-839f-3f975a3dfc33) Brave Bow (you'll get this wether you fulfill the requirement to recruit him or not)\
+![S-Red](https://github.com/user-attachments/assets/88845777-2319-4431-89e1-74352a9beb51) Shinon: ![Brave Bow](https://github.com/user-attachments/assets/006a1363-17d8-43e3-839f-3f975a3dfc33) Brave Bow (you'll get this whether you fulfill the requirement to recruit him or not)\
 ![A-White](https://github.com/user-attachments/assets/eb062c65-795d-4e6d-9fdd-240466ab61d7) Knight: ![Knight Kiler](https://github.com/user-attachments/assets/6c911fdf-2960-452c-8c01-cd2d4424394e) Knight Killer\
 ![B-White](https://github.com/user-attachments/assets/62e46975-24ea-4547-a9f2-2abdc673bcd9) Sage: ![Shade (Scroll)](https://github.com/user-attachments/assets/86a67b07-42cb-4c0e-9cc4-7dc0eb48f993) Shade
 
