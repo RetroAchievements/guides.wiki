@@ -17,7 +17,7 @@ I didn't want anyone to slog through these like I did, these are tall orders for
 
 Shoutouts to Encore Mode for keeping track of these things again so I didn't have to physically, and to REMLEZAR for the Critical Pain strategy that I wouldn't have though of because I never used that move casually. I took inspiration from "FOURTY & PLAYs" who made Comics & Hints video guides on youtube and showed the map after every collectable. The green arrow icon does cover up a lot of space on the map, so I tried to show a nearby landmark or sign for reference points whenever possible. Finally I also tried to make some pictures funny which may have obfuscated a few tokens and also took more time than necessary =]
 
-As evidenced by the timer in each City picture, you can enter a challenge mission that doesn't have a time limit and collect everything on the map without fear of enemies; this also had the nice side effect of not having a bunch of (!)s clutter up the map pictures. Once you complete a mission for the first time, you can access it from the main menu (or Church menu) without having to walk to its star location on the map. You'll need to abort the mission in order to save your game either way though. For the City I chose Kick the Can, and for the Badlands I chose Fast Mover 7; the only other safe type of mission there was the golf one and that would have had a big iron thing in the way of each picture. Please excuse the unsightly green circle in all of those~
+As evidenced by the timer in each City picture, you can enter a **challenge mission** that doesn't have a time limit and collect everything on the map without fear of enemies; this also had the nice bonus of not having a bunch of (!)s clutter up the map pictures. Once you complete a mission for the first time, you can access it from the main menu (or Church menu) without having to walk to its star location on the map. You'll need to abort the mission in order to save your game either way though. For the City I chose **Kick the Can**, and for the Badlands I chose **Fast Mover 7** (near the Cafe); the only other safe type of mission there was the golf one and that would have had a big iron thing in the way of each picture. Please excuse the unsightly green circle in all of those~
 
 Some tokens in both zones are bunched together in 2s or 3s and will be pictured & labeled as such. At press time, some of the tokens don't trigger the achievement progress pop-up, but they are still tracked internally so don't fret!
 
@@ -30,7 +30,7 @@ Makes two large gaps to tokens easier.... in theory. I overshot them a lot
 
 ### _**Air Dash**_
 
-The final upgrade isn't necessary, but will make everything easier of course
+The final upgrade isn't necessary (I didn't want to keep playing to re-unlock it on a new file), but will make everything easier of course
 
 ### _**Running Off the Side of a Building and Releasing a Fully Charged Jump While Holding the Low-Grav Gorilla**_
 
@@ -42,178 +42,180 @@ I separate the two sections of the City (Lower & Upper; Gunnery Island excluded)
 
 ## **Lower City (Northwest)**
 
-**1**![1-1-1006](https://github.com/user-attachments/assets/e03062b1-7280-4d41-856d-97004d8ea6d8)
+**1** <img src= "https://github.com/user-attachments/assets/e03062b1-7280-4d41-856d-97004d8ea6d8" width="900">
 ***
-**2**![1-2-1017](https://github.com/user-attachments/assets/986159e7-8664-4021-a30e-eef82ec52540)
+**2** <img src= "https://github.com/user-attachments/assets/986159e7-8664-4021-a30e-eef82ec52540" width="900">
 ***
-**3**![1-3-1018](https://github.com/user-attachments/assets/1c9a90ee-3f77-459d-a7a2-3bf64936fee6)
+**3** <img src= "https://github.com/user-attachments/assets/1c9a90ee-3f77-459d-a7a2-3bf64936fee6" width="900">
 ***
-**4**![1-4-1019](https://github.com/user-attachments/assets/19b9db03-8d6e-46e5-bb0f-7a3956591e28)
+**4** <img src= "https://github.com/user-attachments/assets/19b9db03-8d6e-46e5-bb0f-7a3956591e28" width="900">
 ***
-**5**![1-5-1020](https://github.com/user-attachments/assets/acaffa05-6bae-42af-9aac-e309da67d35a)
+**5** <img src= "https://github.com/user-attachments/assets/acaffa05-6bae-42af-9aac-e309da67d35a" width="900">
 ***
-**6**![1-6-1021](https://github.com/user-attachments/assets/0be11d38-48ec-4fc1-9250-fe29c26f0448)
+**6** <img src= "https://github.com/user-attachments/assets/0be11d38-48ec-4fc1-9250-fe29c26f0448" width="900">
 ***
-**7 & 8**![1-7-1022](https://github.com/user-attachments/assets/a596564d-9308-4c00-bff0-3c231ef1c62f)
+**7 & 8** <img src= "https://github.com/user-attachments/assets/a596564d-9308-4c00-bff0-3c231ef1c62f" width="900">
 ***
-**9**![1-8-1050](https://github.com/user-attachments/assets/754777af-a5b8-4781-8d19-6e989e579a15)
+**9** <img src= "https://github.com/user-attachments/assets/754777af-a5b8-4781-8d19-6e989e579a15" width="900">
 ***
-**10**![1-9-1051](https://github.com/user-attachments/assets/0d14e279-a7a9-4d9e-8afc-23dbf53a0e71)
+**10** <img src= "https://github.com/user-attachments/assets/0d14e279-a7a9-4d9e-8afc-23dbf53a0e71" width="900">
 ***
-**11**![1-10-1073](https://github.com/user-attachments/assets/3c1573fd-9fb5-4215-b310-599b8554787a)
+**11** <img src= "https://github.com/user-attachments/assets/3c1573fd-9fb5-4215-b310-599b8554787a" width="900">
 ***
-**12**![1-11-1118](https://github.com/user-attachments/assets/658330d2-2739-4556-b986-56fc331aa2e1)
+**12** <img src= "https://github.com/user-attachments/assets/658330d2-2739-4556-b986-56fc331aa2e1" width="900">
 ***
-**13**![1-12-1079](https://github.com/user-attachments/assets/3773742c-78ed-48a1-9b12-02892a468ba3)
+**13** <img src= "https://github.com/user-attachments/assets/3773742c-78ed-48a1-9b12-02892a468ba3" width="900">
 ***
-**14**![1-13-1109](https://github.com/user-attachments/assets/45daa9e6-cd55-423b-ac74-333949732b8d)
+**14** <img src= "https://github.com/user-attachments/assets/45daa9e6-cd55-423b-ac74-333949732b8d" width="900">
 ***
-**15**![1-14-1116](https://github.com/user-attachments/assets/a3fd756f-f2f9-4b61-baa8-788346aac684)
+**15** <img src= "https://github.com/user-attachments/assets/a3fd756f-f2f9-4b61-baa8-788346aac684" width="900">
 ***
-**16**![1-15-1117](https://github.com/user-attachments/assets/93f778dd-5b82-4793-962d-9b71461efb6a)
+**16** <img src= "https://github.com/user-attachments/assets/93f778dd-5b82-4793-962d-9b71461efb6a" width="900">
 ***
-**17**![1-16-1016](https://github.com/user-attachments/assets/7f0cb2ac-4cc1-44c8-933b-4f212866db79)
+**17** <img src= "https://github.com/user-attachments/assets/7f0cb2ac-4cc1-44c8-933b-4f212866db79" width="900">
 ***
 
 ## **Lower City (Northeast)**
-**18**![2-1-1053](https://github.com/user-attachments/assets/31524d02-d238-4da6-a5cf-b85a40708ae3)
+**18** <img src= "https://github.com/user-attachments/assets/31524d02-d238-4da6-a5cf-b85a40708ae3" width="900">
 ***
-**19**![2-2-1040](https://github.com/user-attachments/assets/860369d4-0665-451f-b003-fa6b33ab090f)
+**19** <img src= "https://github.com/user-attachments/assets/860369d4-0665-451f-b003-fa6b33ab090f" width="900">
 ***
-**20**![2-3-1054](https://github.com/user-attachments/assets/0c926c28-905b-4331-acc5-d219563cd666)
+**20** <img src= "https://github.com/user-attachments/assets/0c926c28-905b-4331-acc5-d219563cd666" width="900">
 ***
-**21**![2-4-1055](https://github.com/user-attachments/assets/e85ba5cc-3c2f-4b37-a034-73fb20d68c33)
+**21** <img src= "https://github.com/user-attachments/assets/e85ba5cc-3c2f-4b37-a034-73fb20d68c33" width="900">
 ***
-**22**![2-5-1097](https://github.com/user-attachments/assets/1285e525-ab54-4296-9b57-67b6da16fa3e)
+**22** <img src= "https://github.com/user-attachments/assets/1285e525-ab54-4296-9b57-67b6da16fa3e" width="900">
 ***
-**23**![2-6-1105](https://github.com/user-attachments/assets/5324bee9-76a7-49b1-abd8-c41701baca42)
+**23** <img src= "https://github.com/user-attachments/assets/5324bee9-76a7-49b1-abd8-c41701baca42" width="900">
 ***
-**24**![2-7-1107](https://github.com/user-attachments/assets/5681435a-1e76-4b72-8eeb-10c4a2b09039)
+**24** <img src= "https://github.com/user-attachments/assets/5681435a-1e76-4b72-8eeb-10c4a2b09039" width="900">
 ***
-**25**![2-8-1110](https://github.com/user-attachments/assets/d43b8f28-be6f-4909-8628-6ae79dd30655)
+**25** <img src= "https://github.com/user-attachments/assets/d43b8f28-be6f-4909-8628-6ae79dd30655" width="900">
 ***
-**26**![2-9-1129](https://github.com/user-attachments/assets/9a3578b9-b271-4112-ad43-26aab25c5886)
+**26** <img src= "https://github.com/user-attachments/assets/9a3578b9-b271-4112-ad43-26aab25c5886" width="900">
 ***
-**27**![2-10-1036](https://github.com/user-attachments/assets/20445f92-2078-4330-a267-8851fad4ede7)
+**27** <img src= "https://github.com/user-attachments/assets/20445f92-2078-4330-a267-8851fad4ede7" width="900">
 ***
-**28**![2-11-1052](https://github.com/user-attachments/assets/69752691-fdb6-4e81-b7a7-fe0689cb1af1)
+**28** <img src= "https://github.com/user-attachments/assets/69752691-fdb6-4e81-b7a7-fe0689cb1af1" width="900">
 ***
-**29**![2-12-1077](https://github.com/user-attachments/assets/07232db4-9ef2-441d-8627-d2c2d6d19cc2)
+**29** <img src= "https://github.com/user-attachments/assets/07232db4-9ef2-441d-8627-d2c2d6d19cc2" width="900">
 ***
-**30**![2-13-1078](https://github.com/user-attachments/assets/ebcc4947-d1e6-465d-945b-1da0ba5e3ed9)
+**30** <img src= "https://github.com/user-attachments/assets/ebcc4947-d1e6-465d-945b-1da0ba5e3ed9" width="900">
 ***
-**31**![2-14-1130](https://github.com/user-attachments/assets/349ab809-f728-481d-9b4b-8bdb54a82dba)
+**31** <img src= "https://github.com/user-attachments/assets/349ab809-f728-481d-9b4b-8bdb54a82dba" width="900">
 ***
 
 ## **Lower City (Southwest)**
-**32**![3-14-1032](https://github.com/user-attachments/assets/6641cc51-f00a-4d1c-99c0-e5d4dace20dd)
+**32** <img src= "https://github.com/user-attachments/assets/6641cc51-f00a-4d1c-99c0-e5d4dace20dd" width="900">
 ***
-**33**![3-15-1035](https://github.com/user-attachments/assets/0b2bdb16-d846-4048-9542-1310dc473f06)
+**33** <img src= "(https://github.com/user-attachments/assets/0b2bdb16-d846-4048-9542-1310dc473f06" width="900">
 ***
-**34**![3-16-1064](https://github.com/user-attachments/assets/b227fb1a-722c-4ac0-8503-daa7473ca67f)
+**34** <img src= "https://github.com/user-attachments/assets/b227fb1a-722c-4ac0-8503-daa7473ca67f" width="900">
 ***
-**35**![3-17-1065](https://github.com/user-attachments/assets/7ac2ef30-298a-4014-a15f-400d20a219c4)
+**35** <img src= "https://github.com/user-attachments/assets/7ac2ef30-298a-4014-a15f-400d20a219c4" width="900">
 ***
-**36**![3-18-1102](https://github.com/user-attachments/assets/be1e916c-f6c8-4214-ad15-9678e35700f0)
+**36** <img src= "https://github.com/user-attachments/assets/be1e916c-f6c8-4214-ad15-9678e35700f0" width="900">
 ***
-**37**![3-19-1103](https://github.com/user-attachments/assets/36ff7b3f-ded4-4479-b102-e8a12bedf13b)
+**37** <img src= "https://github.com/user-attachments/assets/36ff7b3f-ded4-4479-b102-e8a12bedf13b" width="900">
 ***
-**38**![3-20-1104](https://github.com/user-attachments/assets/743bc577-3a7c-4f50-af30-6be2173a453d)
+**38** <img src= "https://github.com/user-attachments/assets/743bc577-3a7c-4f50-af30-6be2173a453d" width="900">
 ***
-**39**![3-21-1113](https://github.com/user-attachments/assets/58b44a22-a4b1-4e33-a2fc-927656eb16fa)
+**39** <img src= "https://github.com/user-attachments/assets/58b44a22-a4b1-4e33-a2fc-927656eb16fa" width="900">
 ***
-**40**![3-22-1119](https://github.com/user-attachments/assets/8c78fb7f-fbb4-40e8-9936-9ba3a633cd53)
+**40** <img src= "https://github.com/user-attachments/assets/8c78fb7f-fbb4-40e8-9936-9ba3a633cd53" width="900">
 ***
-**41**![3-23-1124](https://github.com/user-attachments/assets/1cdb3957-9ce0-448a-8f7e-725183f909a0)
+**41** <img src= "https://github.com/user-attachments/assets/1cdb3957-9ce0-448a-8f7e-725183f909a0" width="900">
 ***
-**42**![3-24-1125](https://github.com/user-attachments/assets/e0c7dd43-02dd-4a31-80cb-1775d3069216)
+**42** <img src= "https://github.com/user-attachments/assets/e0c7dd43-02dd-4a31-80cb-1775d3069216" width="900">
 ***
-**43**![3-25-1126](https://github.com/user-attachments/assets/4bd1070a-850d-49d5-b690-e7fb705e8b43)
+**43** <img src= "https://github.com/user-attachments/assets/4bd1070a-850d-49d5-b690-e7fb705e8b43" width="900">
 ***
-**44**![3-26-1127](https://github.com/user-attachments/assets/1f7cd74e-57a5-460f-aaf7-07df50e1cb1d)
+**44** <img src= "https://github.com/user-attachments/assets/1f7cd74e-57a5-460f-aaf7-07df50e1cb1d" width="900">
 ***
-**45**![3-1-1010](https://github.com/user-attachments/assets/d1d38e4f-7d3a-4911-90e9-698e0434e67d)
+**45** <img src= "https://github.com/user-attachments/assets/d1d38e4f-7d3a-4911-90e9-698e0434e67d" width="900">
 ***
-**46**![3-2-1011](https://github.com/user-attachments/assets/3a5141bb-035b-42d9-90d6-0f28c74547a3)
+**46** <img src= "https://github.com/user-attachments/assets/3a5141bb-035b-42d9-90d6-0f28c74547a3" width="900">
 ***
-**47**![3-3-1012](https://github.com/user-attachments/assets/25549d6e-821c-45a1-913a-242ff59acdd0)
+**47** <img src= "https://github.com/user-attachments/assets/25549d6e-821c-45a1-913a-242ff59acdd0" width="900">
 ***
-**48**![3-4-1013](https://github.com/user-attachments/assets/38967e26-237e-42f6-993b-4275da0aac9e)
+**48** <img src= "https://github.com/user-attachments/assets/38967e26-237e-42f6-993b-4275da0aac9e" width="900">
 ***
-**49**![3-5-1014](https://github.com/user-attachments/assets/a0a9c735-1462-4931-a8d6-434fa4598c10)
+**49** <img src= "https://github.com/user-attachments/assets/a0a9c735-1462-4931-a8d6-434fa4598c10" width="900">
 ***
-**50**![3-6-1015](https://github.com/user-attachments/assets/ed1d8eaf-9b97-4f0b-ae88-480a9b1de6fe)
+**50** <img src= "https://github.com/user-attachments/assets/ed1d8eaf-9b97-4f0b-ae88-480a9b1de6fe" width="900">
 ***
-**51**![3-7-1074](https://github.com/user-attachments/assets/4be9b10e-4b72-4935-9581-ea8875be1254)
+**51** <img src= "https://github.com/user-attachments/assets/4be9b10e-4b72-4935-9581-ea8875be1254" width="900">
 ***
-**52**![3-8-1024](https://github.com/user-attachments/assets/1b3d7502-a165-4f51-904e-52b7bb3a32a3)
+**52** <img src= "https://github.com/user-attachments/assets/1b3d7502-a165-4f51-904e-52b7bb3a32a3" width="900">
 ***
-**53**![3-9-1025](https://github.com/user-attachments/assets/c4ccc7ec-c3d7-4781-ad39-c1a6b064daff)
+**53** <img src= "https://github.com/user-attachments/assets/c4ccc7ec-c3d7-4781-ad39-c1a6b064daff" width="900">
 ***
-**54**![3-10-1027](https://github.com/user-attachments/assets/6e691fc4-5acd-481a-b92a-92a36468cb74)
+**54** <img src= "https://github.com/user-attachments/assets/6e691fc4-5acd-481a-b92a-92a36468cb74" width="900">
 ***
-**55**![3-11-1028](https://github.com/user-attachments/assets/e503fc8b-26ed-4c87-938e-9f9aac309a20)
+**55** <img src= "https://github.com/user-attachments/assets/e503fc8b-26ed-4c87-938e-9f9aac309a20" width="900">
 ***
-**56**![3-12-1030](https://github.com/user-attachments/assets/a640bb05-8ff9-4438-b5b8-7ca634e4b73b)
+**56** <img src= "https://github.com/user-attachments/assets/a640bb05-8ff9-4438-b5b8-7ca634e4b73b" width="900">
 ***
-**57**![3-13-1031](https://github.com/user-attachments/assets/d13313bc-eaa1-445d-a4c8-520dd9745de0)
+**57** <img src= "https://github.com/user-attachments/assets/d13313bc-eaa1-445d-a4c8-520dd9745de0" width="900">
 ***
 
 ## **Lower City (Southeast)**
-**58**![4-1-1033](https://github.com/user-attachments/assets/bf235e97-51e6-4ac0-8b52-c3a878cdb1fc)
+**58** <img src= "https://github.com/user-attachments/assets/bf235e97-51e6-4ac0-8b52-c3a878cdb1fc" width="900">
 ***
-**59**![4-2-1034](https://github.com/user-attachments/assets/f19aed68-7194-4486-a6d6-346d30c7cad8)
+**59** <img src= "https://github.com/user-attachments/assets/f19aed68-7194-4486-a6d6-346d30c7cad8" width="900">
 ***
-**60**![4-3-1037](https://github.com/user-attachments/assets/d0588493-643e-443f-a551-3e5456402613)
+**60** <img src= "https://github.com/user-attachments/assets/d0588493-643e-443f-a551-3e5456402613" width="900">
 ***
-**61**![4-4-1038](https://github.com/user-attachments/assets/604e3371-3dd9-4086-9d9f-9db107d58329)
+**61** <img src= "https://github.com/user-attachments/assets/604e3371-3dd9-4086-9d9f-9db107d58329" width="900">
 ***
-**62**![4-5-1039](https://github.com/user-attachments/assets/f3a8d853-21bd-4246-bd3a-0f5315de94c1)
+**62** <img src= "(https://github.com/user-attachments/assets/f3a8d853-21bd-4246-bd3a-0f5315de94c1" width="900">
 ***
-**63**![4-6-1066](https://github.com/user-attachments/assets/91da8472-9cdd-4406-9994-e6fbc9c2f0fa)
+**63** <img src= "https://github.com/user-attachments/assets/91da8472-9cdd-4406-9994-e6fbc9c2f0fa" width="900">
 ***
-**64**![4-7-1067](https://github.com/user-attachments/assets/3aaa4440-f826-4e07-8008-a0be02bfabb0)
+**64** <img src= "https://github.com/user-attachments/assets/3aaa4440-f826-4e07-8008-a0be02bfabb0" width="900">
 ***
-**65**![4-8-1068](https://github.com/user-attachments/assets/842a91de-b69b-46b6-bc07-58fad85b229c)
+**65** <img src= "https://github.com/user-attachments/assets/842a91de-b69b-46b6-bc07-58fad85b229c" width="900">
 ***
-**66**![4-9-1069](https://github.com/user-attachments/assets/11784e11-15dd-43c2-87f1-37e78e139199)
+**66** <img src= "https://github.com/user-attachments/assets/11784e11-15dd-43c2-87f1-37e78e139199" width="900">
 ***
-**67**![4-10-1070](https://github.com/user-attachments/assets/c0dcedb2-b66a-4ef7-b4b4-40a883f00083)
+**67** <img src= "https://github.com/user-attachments/assets/c0dcedb2-b66a-4ef7-b4b4-40a883f00083" width="900">
 ***
-**68**![4-11-1071](https://github.com/user-attachments/assets/fb146d05-fbf7-4e1c-98f0-fa5b315c5e28)
+**68** <img src= "https://github.com/user-attachments/assets/fb146d05-fbf7-4e1c-98f0-fa5b315c5e28" width="900">
 ***
-**69**![4-12-1072](https://github.com/user-attachments/assets/d977a487-f070-4450-8403-fe1eabcdfd95)
+**69** <img src= "https://github.com/user-attachments/assets/d977a487-f070-4450-8403-fe1eabcdfd95" width="900">
 ***
-**70**![4-13-1081](https://github.com/user-attachments/assets/23856fca-b5f1-4f28-a777-f8b21076cfa8)
+**70** <img src= "https://github.com/user-attachments/assets/23856fca-b5f1-4f28-a777-f8b21076cfa8" width="900">
 ***
-**71**![4-14-1083](https://github.com/user-attachments/assets/f14bfac2-3359-4982-a53c-6dc648b2ab78)
+**71** <img src= "https://github.com/user-attachments/assets/f14bfac2-3359-4982-a53c-6dc648b2ab78" width="900">
 ***
-**72**![4-15-1084](https://github.com/user-attachments/assets/2d3889d8-c5c7-4f9d-a442-b58c81b69d28)
+**72** <img src= "https://github.com/user-attachments/assets/2d3889d8-c5c7-4f9d-a442-b58c81b69d28" width="900">
 ***
-**73**![4-16-1101](https://github.com/user-attachments/assets/458758cc-f0d0-47f6-9e38-afc2de91ea4a)
+**73** <img src= "https://github.com/user-attachments/assets/458758cc-f0d0-47f6-9e38-afc2de91ea4a" width="900">
 ***
-**74**![4-17-1111](https://github.com/user-attachments/assets/f90f9a7e-022c-455f-920d-ecc97662907e)
+**74** <img src= "https://github.com/user-attachments/assets/f90f9a7e-022c-455f-920d-ecc97662907e" width="900">
 ***
-**75**![4-18-1112](https://github.com/user-attachments/assets/b327afe9-968d-4965-a335-8688ad5d3a7c)
+**75** <img src= "https://github.com/user-attachments/assets/b327afe9-968d-4965-a335-8688ad5d3a7c" width="900">
 ***
-**76**![4-19-1120](https://github.com/user-attachments/assets/bac3b609-e428-48de-aa14-6ba0bbdc8dac)
+**76** <img src= "https://github.com/user-attachments/assets/bac3b609-e428-48de-aa14-6ba0bbdc8dac" width="900">
 ***
-**77**![4-20-1121](https://github.com/user-attachments/assets/6c7bf163-8732-435c-ac6a-7fef4e9ec569)
+**77** <img src= "https://github.com/user-attachments/assets/6c7bf163-8732-435c-ac6a-7fef4e9ec569" width="900">
 ***
-**78**![4-21-1122](https://github.com/user-attachments/assets/4d4375e3-4858-48e6-8a81-5f5616702bd5)
+**78** <img src= "https://github.com/user-attachments/assets/4d4375e3-4858-48e6-8a81-5f5616702bd5" width="900">
 ***
-**79**![4-22-1123](https://github.com/user-attachments/assets/3cbc097b-45eb-4989-bf51-3d8848f6df44)
+**79** <img src= "https://github.com/user-attachments/assets/3cbc097b-45eb-4989-bf51-3d8848f6df44" width="900">
 ***
-**80**![4-23-1128](https://github.com/user-attachments/assets/43e79e1d-9315-4877-9169-41e0b9f37ee0)
+**80** <img src= "https://github.com/user-attachments/assets/43e79e1d-9315-4877-9169-41e0b9f37ee0" width="900">
 ***
-**81**![4-24-1131](https://github.com/user-attachments/assets/5f8d097d-6dd6-4c35-9479-7ccd54d14385)
+**81** <img src= "https://github.com/user-attachments/assets/5f8d097d-6dd6-4c35-9479-7ccd54d14385" width="900">
 ***
-**82**![4-25-2000-parts](https://github.com/user-attachments/assets/43593ecc-c40c-4328-91f4-82680d7e67df)
+**82** <img src= "https://github.com/user-attachments/assets/43593ecc-c40c-4328-91f4-82680d7e67df" width="900">
 
 There's a token here, but it's shy. You can collect it as-is, but if you hit it with a Shockwave Smash you will uncover it from the ground, and you can do that for every token if you so wish. It was the last one I had to find after an amount of time that will remain undisclosed. If I could piledrive it I would.
 ***
 
 ## Gorilla
+
+
 
 GORILLA 1: The gorilla is optional - you can make this gap with the same moves listed here, but it's not as lenient. Before even getting here, grab enough health for a Critical Mass move. Fully charge a jump then run & jump with the gorilla; jumping straight up won't give you enough horizontal momentum. The gorilla will disintegrate for some reason after an invisible trigger, and you need to use your dash(es) before that point or you won't be able to once the gorilla's popped. Once the gorilla's popped, use Critical Pain (A + X) and hope you connect directly with the token; the camera is your enemy here and you might over- or undershoot the token a few times like myself. You may need to air stomp at the right moment.
 
