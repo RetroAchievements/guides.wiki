@@ -2956,7 +2956,7 @@ Further note, after some dialog, Volke will ask you if you would like to hire hi
 <summary>Chapter 20: Talrega</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/2f8d34ee-4ca9-4a88-9c42-11d48ab66b08"  width="auto" height="auto">](https://github.com/user-attachments/assets/2f8d34ee-4ca9-4a88-9c42-11d48ab66b08)
+[<img src="https://github.com/user-attachments/assets/7dca8e0d-2e60-4a27-b1b7-557bb05a6361"  width="auto" height="auto">](https://github.com/user-attachments/assets/7dca8e0d-2e60-4a27-b1b7-557bb05a6361)
 
 #
 
@@ -3057,7 +3057,20 @@ _Clear 'Defending Talrega'_
 
 #
 
-**Guide**
+**Guide**\
+Before moving to the map, in the base conversations, you'll find a three star option named "Woman". Watch the conversation, then select "Hire", to recruit Calill (and get Meteor, a long range tome). This will earn you the achievement [The First Lover](https://retroachievements.org/achievement/395177).
+
+Also, for the achievement [What Side Are You On?](https://retroachievements.org/achievement/406780), you need to make sure that both Jill and Mist have A rank support, and that you're playing on Hard difficulty (the conversation is the same on any difficulty). To get to this ranking, both need to be deployed in the same map just 5 times, including the same map were you recruit Jill. When you've achieved this rank, Jill just needs to talk with Shiharam, the boss of the chapter. Do not skip the conversation, watch it in its entirety (text speed doesn't matter here). If Jill did not reach A rank support with Mist, she will get converted as an enemy unit, with no way to get her back. Otherwise, if A rank was reached, even if Mist is not present on the map, the conversation will be resolve amicably, and Jill will stay an ally. You'll then earn the achievement.
+
+This time around, you'll need to arrive to the point in 20 turns or less. Failing to do so will result in a game over. This means that you need to be a little quicker with your strategy.
+
+This map will have an high prevalance of Wyvern Riders, so weapons that are effective against them will make the map more manageable. Only exception is the boss, Shiharam, due to him having a Full Guard equipped. Coupled with the Tomahawk, a strong 1-2 range handaxe, you're better off sending a tanky unit or your strongest sword unit.
+
+The map will also have some Sages, some of which are equipped with long range tomes, positioned on points on the map were there won't be much possible movement to avoid them. Prepare some Pure Waters, or send your strongest flying units to deal with them. If going for this route, watch for the reinforcements for crossing the hills, as that may complicate things.
+
+You should consider grabbing the Rescue staff in one of the buildings. The staff would allow to teleport any distant ally near the user. It may come useful in specific situations, mainly to put allies back to safety.
+
+Clearing this chapter, by making any allied unit arrive at the point, will earn you the achievement [Reminisce](https://retroachievements.org/achievement/395176).
 
 </details>
 
