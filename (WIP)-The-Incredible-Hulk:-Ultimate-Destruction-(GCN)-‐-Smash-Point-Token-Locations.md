@@ -1,0 +1,155 @@
+![](https://media.retroachievements.org/Badge/541481.png) [Smash-Spot Scavenger Hunt (25)](https://retroachievements.org/achievement/477557)   
+_Collect every overworld Smash Point bonus in the City._
+
+![](https://media.retroachievements.org/Badge/541482.png) [Every Smash Is a Stash (25)](https://retroachievements.org/achievement/477558)   
+_Collect every overworld Smash Point bonus in the Badlands._
+
+![](https://media.retroachievements.org/Badge/541502.png) [Divide and Conquer (10)](https://retroachievements.org/achievement/477578)   
+_Find and destroy every Division HQ Building._ 
+
+(side effect of collecting all tokens)
+
+# Prologue
+(No disrespect to Excessiveiser the set-maker is intended here. This is the game's fault for having these things) 
+
+I didn't want anyone to slog through these like I did, these are tall orders for mastery purposes, so I took it upon myself to make this guide. No one has ever bothered making a map or a video for these, as there is no confirmation that you've collected all of them; I think this achievement is the only full tally of these things in human existence, and I am confident yet not proud whatsoever that I'm the only person to collect all of them twice. You don't get any nice art for getting these like the Comics, and collecting all of them doesn't give you 50k smash points like the Hints. Well, you do break 50k after collecting 25 of them, but I digress. 
+
+Shoutouts to Encore Mode for keeping track of these things again so I didn't have to physically, and to REMLEZAR for the Critical Pain strategy that I wouldn't have though of because I never used that move casually. I took inspiration from "FOURTY & PLAYs" who made Comics & Hints video guides on youtube and showed the map after every collectable. The green arrow icon does cover up a lot of space on the map, so I tried to show a nearby landmark or sign for reference points whenever possible. Finally I also tried to make some pictures funny which may have obfuscated a few tokens and also took more time than necessary =]
+
+As evidenced by the timer in each City picture, you can enter a challenge mission that doesn't have a time limit and collect everything on the map without fear of enemies; this also had the nice side effect of not having a bunch of (!)s clutter up the map pictures. Once you complete a mission for the first time, you can access it from the main menu (or Church menu) without having to walk to its star location on the map. You'll need to abort the mission in order to save your game either way though. For the City I chose Kick the Can, and for the Badlands I chose Fast Mover 7; the only other safe type of mission there was the golf one and that would have had a big iron thing in the way of each picture. Please excuse the unsightly green circle in all of those~
+
+### _**Token Totals**_
+
+155 for the City, 53 for the Badlands
+
+The Badlands also have two sections, the Town (and its immediate surroundings) & whatever I call the lower chunk. I didn't bother being hyper-precise in the Town like I did in the City since it's a much smaller area.
+
+Some tokens in both zones are bunched together in 2s or 3s and will be pictured & labeled as such. At press time, some of the tokens don't trigger the achievement progress pop-up, but they are still tracked internally so don't fret!
+
+
+# Recommended Moves
+
+### _**Critical Pain**_
+
+Makes two large gaps to tokens easier.... in theory. I overshot them a lot
+
+### _**Air Dash**_
+
+The final upgrade isn't necessary, but will make everything easier of course
+
+### _**Running Off the Side of a Building and Releasing a Fully Charged Jump While Holding the Low-Grav Gorilla**_
+
+Was very helpful in seeing all these dumb tokens down below. Made me seasick & bothered my thumb from readjusting the camera every half-second
+
+
+GORILLA: The gorilla is optional - you can make this gap with the same moves listed here, but it's not as lenient. Before even getting here, grab enough health for a Critical Mass move. Fully charge a jump then run & jump with the gorilla; jumping straight up won't give you enough horizontal momentum. The gorilla will disintegrate for some reason after an invisible trigger, and you need to use your dash(es) before that point or you won't be able to once the gorilla's popped. Once the gorilla's popped, use Critical Pain (A + X) and hope you connect directly with the token; the camera is your enemy here and you might over- or undershoot the token a few times like myself. You may need to air stomp at the right moment.
+
+GORILLA 2: You can nudge an air conditioner over to the closest corner to the token and use it as a stepstool. Don't run though, just stand & jump.
+
+
+
+# City Locations
+
+I separate the two sections of the City (Lower & Upper; Gunnery Island excluded) by visualizing the street right under the northern-most point as a \ slash. Lower City is an ordeal so I tried to group them into little segments rather than the gradual west -> east sweep of Upper City. Imagine the Lower City quartered like a window to see what I mean. A dozen or so require the blue gorilla so they will be clumped up in their own part.
+
+## Lower City (Northwest)
+
+**1**![1-1-1006](https://github.com/user-attachments/assets/e03062b1-7280-4d41-856d-97004d8ea6d8)
+**2**![1-2-1017](https://github.com/user-attachments/assets/986159e7-8664-4021-a30e-eef82ec52540)
+**3**![1-3-1018](https://github.com/user-attachments/assets/1c9a90ee-3f77-459d-a7a2-3bf64936fee6)
+**4**![1-4-1019](https://github.com/user-attachments/assets/19b9db03-8d6e-46e5-bb0f-7a3956591e28)
+**5**![1-5-1020](https://github.com/user-attachments/assets/acaffa05-6bae-42af-9aac-e309da67d35a)
+**6**![1-6-1021](https://github.com/user-attachments/assets/0be11d38-48ec-4fc1-9250-fe29c26f0448)
+**7 & 8**![1-7-1022](https://github.com/user-attachments/assets/a596564d-9308-4c00-bff0-3c231ef1c62f)
+**9**![1-8-1050](https://github.com/user-attachments/assets/754777af-a5b8-4781-8d19-6e989e579a15)
+**10**![1-9-1051](https://github.com/user-attachments/assets/0d14e279-a7a9-4d9e-8afc-23dbf53a0e71)
+**11**![1-10-1073](https://github.com/user-attachments/assets/3c1573fd-9fb5-4215-b310-599b8554787a)
+**12**![1-11-1118](https://github.com/user-attachments/assets/658330d2-2739-4556-b986-56fc331aa2e1)
+**13**![1-12-1079](https://github.com/user-attachments/assets/3773742c-78ed-48a1-9b12-02892a468ba3)
+**14**![1-13-1109](https://github.com/user-attachments/assets/45daa9e6-cd55-423b-ac74-333949732b8d)
+**15**![1-14-1116](https://github.com/user-attachments/assets/a3fd756f-f2f9-4b61-baa8-788346aac684)
+**16**![1-15-1117](https://github.com/user-attachments/assets/93f778dd-5b82-4793-962d-9b71461efb6a)
+**17**![1-16-1016](https://github.com/user-attachments/assets/7f0cb2ac-4cc1-44c8-933b-4f212866db79)
+
+## Lower City (Northeast)
+**18**![2-1-1053](https://github.com/user-attachments/assets/31524d02-d238-4da6-a5cf-b85a40708ae3)
+**19**![2-2-1040](https://github.com/user-attachments/assets/860369d4-0665-451f-b003-fa6b33ab090f)
+**20**![2-3-1054](https://github.com/user-attachments/assets/0c926c28-905b-4331-acc5-d219563cd666)
+**21**![2-4-1055](https://github.com/user-attachments/assets/e85ba5cc-3c2f-4b37-a034-73fb20d68c33)
+**22**![2-5-1097](https://github.com/user-attachments/assets/1285e525-ab54-4296-9b57-67b6da16fa3e)
+**23**![2-6-1105](https://github.com/user-attachments/assets/5324bee9-76a7-49b1-abd8-c41701baca42)
+**24**![2-7-1107](https://github.com/user-attachments/assets/5681435a-1e76-4b72-8eeb-10c4a2b09039)
+**25**![2-8-1110](https://github.com/user-attachments/assets/d43b8f28-be6f-4909-8628-6ae79dd30655)
+**26**![2-9-1129](https://github.com/user-attachments/assets/9a3578b9-b271-4112-ad43-26aab25c5886)
+**27**![2-10-1036](https://github.com/user-attachments/assets/20445f92-2078-4330-a267-8851fad4ede7)
+**28**![2-11-1052](https://github.com/user-attachments/assets/69752691-fdb6-4e81-b7a7-fe0689cb1af1)
+**29**![2-12-1077](https://github.com/user-attachments/assets/07232db4-9ef2-441d-8627-d2c2d6d19cc2)
+**30**![2-13-1078](https://github.com/user-attachments/assets/ebcc4947-d1e6-465d-945b-1da0ba5e3ed9)
+**31**![2-14-1130](https://github.com/user-attachments/assets/349ab809-f728-481d-9b4b-8bdb54a82dba)
+
+## Lower City (Southwest)
+**32**![3-14-1032](https://github.com/user-attachments/assets/6641cc51-f00a-4d1c-99c0-e5d4dace20dd)
+**33**![3-15-1035](https://github.com/user-attachments/assets/0b2bdb16-d846-4048-9542-1310dc473f06)
+**34**![3-16-1064](https://github.com/user-attachments/assets/b227fb1a-722c-4ac0-8503-daa7473ca67f)
+**35**![3-17-1065](https://github.com/user-attachments/assets/7ac2ef30-298a-4014-a15f-400d20a219c4)
+**36**![3-18-1102](https://github.com/user-attachments/assets/be1e916c-f6c8-4214-ad15-9678e35700f0)
+**37**![3-19-1103](https://github.com/user-attachments/assets/36ff7b3f-ded4-4479-b102-e8a12bedf13b)
+**38**![3-20-1104](https://github.com/user-attachments/assets/743bc577-3a7c-4f50-af30-6be2173a453d)
+**39**![3-21-1113](https://github.com/user-attachments/assets/58b44a22-a4b1-4e33-a2fc-927656eb16fa)
+**40**![3-22-1119](https://github.com/user-attachments/assets/8c78fb7f-fbb4-40e8-9936-9ba3a633cd53)
+**41**![3-23-1124](https://github.com/user-attachments/assets/1cdb3957-9ce0-448a-8f7e-725183f909a0)
+**42**![3-24-1125](https://github.com/user-attachments/assets/e0c7dd43-02dd-4a31-80cb-1775d3069216)
+**43**![3-25-1126](https://github.com/user-attachments/assets/4bd1070a-850d-49d5-b690-e7fb705e8b43)
+**44**![3-26-1127](https://github.com/user-attachments/assets/1f7cd74e-57a5-460f-aaf7-07df50e1cb1d)
+**45**![3-1-1010](https://github.com/user-attachments/assets/d1d38e4f-7d3a-4911-90e9-698e0434e67d)
+**46**![3-2-1011](https://github.com/user-attachments/assets/3a5141bb-035b-42d9-90d6-0f28c74547a3)
+**47**![3-3-1012](https://github.com/user-attachments/assets/25549d6e-821c-45a1-913a-242ff59acdd0)
+**48**![3-4-1013](https://github.com/user-attachments/assets/38967e26-237e-42f6-993b-4275da0aac9e)
+**49**![3-5-1014](https://github.com/user-attachments/assets/a0a9c735-1462-4931-a8d6-434fa4598c10)
+**50**![3-6-1015](https://github.com/user-attachments/assets/ed1d8eaf-9b97-4f0b-ae88-480a9b1de6fe)
+**51**![3-7-1074](https://github.com/user-attachments/assets/4be9b10e-4b72-4935-9581-ea8875be1254)
+**52**![3-8-1024](https://github.com/user-attachments/assets/1b3d7502-a165-4f51-904e-52b7bb3a32a3)
+**53**![3-9-1025](https://github.com/user-attachments/assets/c4ccc7ec-c3d7-4781-ad39-c1a6b064daff)
+**54**![3-10-1027](https://github.com/user-attachments/assets/6e691fc4-5acd-481a-b92a-92a36468cb74)
+**55**![3-11-1028](https://github.com/user-attachments/assets/e503fc8b-26ed-4c87-938e-9f9aac309a20)
+**56**![3-12-1030](https://github.com/user-attachments/assets/a640bb05-8ff9-4438-b5b8-7ca634e4b73b)
+**57**![3-13-1031](https://github.com/user-attachments/assets/d13313bc-eaa1-445d-a4c8-520dd9745de0)
+
+## Lower City (Southeast)
+**58**![4-1-1033](https://github.com/user-attachments/assets/bf235e97-51e6-4ac0-8b52-c3a878cdb1fc)
+**59**![4-2-1034](https://github.com/user-attachments/assets/f19aed68-7194-4486-a6d6-346d30c7cad8)
+**60**![4-3-1037](https://github.com/user-attachments/assets/d0588493-643e-443f-a551-3e5456402613)
+**61**![4-4-1038](https://github.com/user-attachments/assets/604e3371-3dd9-4086-9d9f-9db107d58329)
+**62**![4-5-1039](https://github.com/user-attachments/assets/f3a8d853-21bd-4246-bd3a-0f5315de94c1)
+**63**![4-6-1066](https://github.com/user-attachments/assets/91da8472-9cdd-4406-9994-e6fbc9c2f0fa)
+**64**![4-7-1067](https://github.com/user-attachments/assets/3aaa4440-f826-4e07-8008-a0be02bfabb0)
+**65**![4-8-1068](https://github.com/user-attachments/assets/842a91de-b69b-46b6-bc07-58fad85b229c)
+**66**![4-9-1069](https://github.com/user-attachments/assets/11784e11-15dd-43c2-87f1-37e78e139199)
+**67**![4-10-1070](https://github.com/user-attachments/assets/c0dcedb2-b66a-4ef7-b4b4-40a883f00083)
+**68**![4-11-1071](https://github.com/user-attachments/assets/fb146d05-fbf7-4e1c-98f0-fa5b315c5e28)
+**69**![4-12-1072](https://github.com/user-attachments/assets/d977a487-f070-4450-8403-fe1eabcdfd95)
+**70**![4-13-1081](https://github.com/user-attachments/assets/23856fca-b5f1-4f28-a777-f8b21076cfa8)
+**71**![4-14-1083](https://github.com/user-attachments/assets/f14bfac2-3359-4982-a53c-6dc648b2ab78)
+**72**![4-15-1084](https://github.com/user-attachments/assets/2d3889d8-c5c7-4f9d-a442-b58c81b69d28)
+**73**![4-16-1101](https://github.com/user-attachments/assets/458758cc-f0d0-47f6-9e38-afc2de91ea4a)
+**74**![4-17-1111](https://github.com/user-attachments/assets/f90f9a7e-022c-455f-920d-ecc97662907e)
+**75**![4-18-1112](https://github.com/user-attachments/assets/b327afe9-968d-4965-a335-8688ad5d3a7c)
+**76**![4-19-1120](https://github.com/user-attachments/assets/bac3b609-e428-48de-aa14-6ba0bbdc8dac)
+**77**![4-20-1121](https://github.com/user-attachments/assets/6c7bf163-8732-435c-ac6a-7fef4e9ec569)
+**78**![4-21-1122](https://github.com/user-attachments/assets/4d4375e3-4858-48e6-8a81-5f5616702bd5)
+**79**![4-22-1123](https://github.com/user-attachments/assets/3cbc097b-45eb-4989-bf51-3d8848f6df44)
+**80**![4-23-1128](https://github.com/user-attachments/assets/43e79e1d-9315-4877-9169-41e0b9f37ee0)
+**81**![4-24-1131](https://github.com/user-attachments/assets/5f8d097d-6dd6-4c35-9479-7ccd54d14385)
+**82**![4-25-2000-parts](https://github.com/user-attachments/assets/43593ecc-c40c-4328-91f4-82680d7e67df)
+
+There's a token here, but it's shy. You can collect it as-is, but if you hit it with a Shockwave Smash you will uncover it from the ground, and you can do that for every token if you so wish. It was the last one I had to find after an amount of time that will remain undisclosed. If I could piledrive it I would.
+
+## Gorilla
+
+
+
+## Division Corps Buildings
+
+13 are scattered around the City, each with a token inside. You can lock onto them :o
+
+
