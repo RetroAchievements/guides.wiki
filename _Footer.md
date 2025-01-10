@@ -13,3 +13,6 @@ Catfish			Fly rod 5'     Caddis Wet		      Izumo west of shrine
 Snakehead		Fly rod 5'     Caddis Wet		      Izumo Southwest of shrine
 Black Perogy	        Reg.L.Rod      S.Sinker   M.Hook Shrimp	      Izumo East of Ozu House
 Spotty Knifejaw	        Reg.L.Rod      S.Sinker   M.Hook Shrimp	      Izumo Northeast of Ozu House
+Eel		        Lure Rod 6' 	Spinner			      Izumo SouthEast of Shrine
+Brown Trout		Lure Rod 6' 	Minnow			      West of Undine
+Bat Fish		Lure Rod 6'     Crank			      North of Newton in starting town
