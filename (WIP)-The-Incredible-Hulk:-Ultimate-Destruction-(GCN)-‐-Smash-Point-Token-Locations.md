@@ -1,12 +1,13 @@
 ![](https://media.retroachievements.org/Badge/541481.png) [Smash-Spot Scavenger Hunt (25)](https://retroachievements.org/achievement/477557)   
 _Collect every overworld Smash Point bonus in the City._
+(155 in total)
 
 ![](https://media.retroachievements.org/Badge/541482.png) [Every Smash Is a Stash (25)](https://retroachievements.org/achievement/477558)   
 _Collect every overworld Smash Point bonus in the Badlands._
+(53 in total)
 
 ![](https://media.retroachievements.org/Badge/541502.png) [Divide and Conquer (10)](https://retroachievements.org/achievement/477578)   
 _Find and destroy every Division HQ Building._ 
-
 (side effect of collecting all tokens)
 
 # Prologue
@@ -17,12 +18,6 @@ I didn't want anyone to slog through these like I did, these are tall orders for
 Shoutouts to Encore Mode for keeping track of these things again so I didn't have to physically, and to REMLEZAR for the Critical Pain strategy that I wouldn't have though of because I never used that move casually. I took inspiration from "FOURTY & PLAYs" who made Comics & Hints video guides on youtube and showed the map after every collectable. The green arrow icon does cover up a lot of space on the map, so I tried to show a nearby landmark or sign for reference points whenever possible. Finally I also tried to make some pictures funny which may have obfuscated a few tokens and also took more time than necessary =]
 
 As evidenced by the timer in each City picture, you can enter a challenge mission that doesn't have a time limit and collect everything on the map without fear of enemies; this also had the nice side effect of not having a bunch of (!)s clutter up the map pictures. Once you complete a mission for the first time, you can access it from the main menu (or Church menu) without having to walk to its star location on the map. You'll need to abort the mission in order to save your game either way though. For the City I chose Kick the Can, and for the Badlands I chose Fast Mover 7; the only other safe type of mission there was the golf one and that would have had a big iron thing in the way of each picture. Please excuse the unsightly green circle in all of those~
-
-### _**Token Totals**_
-
-155 for the City, 53 for the Badlands
-
-The Badlands also have two sections, the Town (and its immediate surroundings) & whatever I call the lower chunk. I didn't bother being hyper-precise in the Town like I did in the City since it's a much smaller area.
 
 Some tokens in both zones are bunched together in 2s or 3s and will be pictured & labeled as such. At press time, some of the tokens don't trigger the achievement progress pop-up, but they are still tracked internally so don't fret!
 
@@ -40,13 +35,6 @@ The final upgrade isn't necessary, but will make everything easier of course
 ### _**Running Off the Side of a Building and Releasing a Fully Charged Jump While Holding the Low-Grav Gorilla**_
 
 Was very helpful in seeing all these dumb tokens down below. Made me seasick & bothered my thumb from readjusting the camera every half-second
-
-
-GORILLA: The gorilla is optional - you can make this gap with the same moves listed here, but it's not as lenient. Before even getting here, grab enough health for a Critical Mass move. Fully charge a jump then run & jump with the gorilla; jumping straight up won't give you enough horizontal momentum. The gorilla will disintegrate for some reason after an invisible trigger, and you need to use your dash(es) before that point or you won't be able to once the gorilla's popped. Once the gorilla's popped, use Critical Pain (A + X) and hope you connect directly with the token; the camera is your enemy here and you might over- or undershoot the token a few times like myself. You may need to air stomp at the right moment.
-
-GORILLA 2: You can nudge an air conditioner over to the closest corner to the token and use it as a stepstool. Don't run though, just stand & jump.
-
-
 
 # City Locations
 
@@ -221,15 +209,30 @@ I separate the two sections of the City (Lower & Upper; Gunnery Island excluded)
 **81**![4-24-1131](https://github.com/user-attachments/assets/5f8d097d-6dd6-4c35-9479-7ccd54d14385)
 ***
 **82**![4-25-2000-parts](https://github.com/user-attachments/assets/43593ecc-c40c-4328-91f4-82680d7e67df)
-***
 
 There's a token here, but it's shy. You can collect it as-is, but if you hit it with a Shockwave Smash you will uncover it from the ground, and you can do that for every token if you so wish. It was the last one I had to find after an amount of time that will remain undisclosed. If I could piledrive it I would.
+***
 
 ## Gorilla
 
+GORILLA 1: The gorilla is optional - you can make this gap with the same moves listed here, but it's not as lenient. Before even getting here, grab enough health for a Critical Mass move. Fully charge a jump then run & jump with the gorilla; jumping straight up won't give you enough horizontal momentum. The gorilla will disintegrate for some reason after an invisible trigger, and you need to use your dash(es) before that point or you won't be able to once the gorilla's popped. Once the gorilla's popped, use Critical Pain (A + X) and hope you connect directly with the token; the camera is your enemy here and you might over- or undershoot the token a few times like myself. You may need to air stomp at the right moment.
+
+GORILLA 2: You can nudge an air conditioner over to the closest corner to the token and use it as a stepstool. Don't run though, just stand & jump.
 
 ## Division Corps Buildings
 
 13 are scattered around the City, each with a token inside. You can lock onto them :o
 
+## Upper City
 
+## Gunnery Island
+
+# Badlands Locations
+
+The Badlands also have two sections, the Town (and its immediate surroundings) & whatever you call the lower chunk. I didn't bother being hyper-precise in the Town like I did in the City since it's a much smaller area.
+
+## Town
+
+## Outskirts of Town
+
+## Non-Town
