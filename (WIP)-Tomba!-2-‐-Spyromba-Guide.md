@@ -220,3 +220,104 @@ Enter Gran's house at the northwest part of town, near the trolley tracks. There
 
 ## Kujara Ranch
 
+Walk right from the start of the area, passing the icy pole. Destroy the snow pile (with a hammer or a thrown enemy) to uncover a trampoline. Bounce on it to collect two gems.
+
+![56-57/310](https://github.com/user-attachments/assets/7df0f7ba-f9b4-492b-a162-e95f371951e0)
+
+
+Ignore the hanging icicle for now and climb the ladder. At the top, destroy the snow pile to your right, then enter the Chimney Shed and collect the Traveler's Diary. Exit the Chimney Shed, run all the way to the left, climb the ladder there, then return the Diary to traveler standing on the far left. He'll give you the Green Key, and the green chest stacked next to him contains the Squirrel Clothes. Wear these to explore this frozen area!
+
+With the Squirrel Clothes equipped, find a nearby fork and move into the foreground. Collect the Big Sack from under the snowpile (return it to the Chimney Shed later), then climb to the top of the icy pole. To the left is a floating red chest with a gem inside - if you don't catch it mid-air, it'll wait for you on the ground below.
+
+![58/310](https://github.com/user-attachments/assets/0b07b33e-a2b5-4fd0-94a2-56d5d851e48c)
+![58/310 cont'd](https://github.com/user-attachments/assets/86ab1334-99a9-461e-b202-39e7de9ffd9f)
+![58/310 cont'd](https://github.com/user-attachments/assets/9969812d-8acf-4ee0-8640-acf68eb70650)
+![58/310 cont'd](https://github.com/user-attachments/assets/40b1e18c-7eae-43a6-9ff0-72651fa94e1e)
+![58/310 cont'd](https://github.com/user-attachments/assets/9d69ce5d-ea93-4585-9533-d30ffce597b0)
+
+
+Return to the top of the icy pole and look to the right. You'll see a few floating gems here; if you jump off and flap your wings, you can collect four total.
+
+![59-62/310](https://github.com/user-attachments/assets/771857c0-c9b1-44e7-af6d-203da632b968)
+
+
+If you fly further to the right, you'll pass over an Ice Anemone and land on a mountaintop area. Clear out all the enemies here (you'll need the Fire Hammer to defeat the Ice Anemone for good, but you can just feed it an enemy and freeze it for now). Continue right up the side of the mountain to find a rope - pulling on it will drop a bunch of snow, turning Tomba into a snowball and rolling him down the mountain. As you roll down, hold right to reduce your speed (otherwise you'll bounce too early and break the snowball). Near the end, as you approach the Ice Anemone, hold left - this should throw you up into the air, land on the trampoline from earlier, and bounce high into the clouds. This will net you three gems (plus a full Pot of Life).
+
+> [!WARNING]
+> These are the missable gems for this achievement - they are not accessible after defeating the Evil Ice Pig as Kujara Ranch will thaw out. Be sure to collect them ASAP! (The Pot of Life is also missable, locking you out of the "Max Health" achievement for the same reason)
+
+![63-65/310](https://github.com/user-attachments/assets/05b14aae-53e8-43dd-96bb-06b3196934b2)
+![63-65/310 cont'd](https://github.com/user-attachments/assets/9a6e5c3d-b8d4-4531-bb1d-f5775e077a85)
+![63-65/310 cont'd](https://github.com/user-attachments/assets/8754e840-1517-44d0-b174-da6534aa3e65)
+![63-65/310 cont'd](https://github.com/user-attachments/assets/9690ba50-4fef-4b01-bc53-41586999c996)
+![63-65/310 cont'd](https://github.com/user-attachments/assets/d8a780eb-9776-466a-b0c0-667a9f6bc938)
+![63-65/310 cont'd](https://github.com/user-attachments/assets/5dc9f0c7-1a8d-4301-8c32-47b64299b452)
+
+
+You'll land near the icicle we ignored earlier - with the Squirrel Suit equipped, you won't slip off it. Jump on and grab the gem to the right.
+
+![66/310](https://github.com/user-attachments/assets/96fa0749-21d4-40b7-9386-c5b6bacc3c87)
+
+
+Fly over to the right. Grab the snowball and throw it at the icicle further to the right - they'll merge, lengthening the icicle. This will let you grab three more gems.
+
+![67-69/310](https://github.com/user-attachments/assets/7f689014-5faf-4426-8c91-767cdc066799)
+![67-69/310 cont'd](https://github.com/user-attachments/assets/7b51d264-0a9d-493f-b661-288d123d265b)
+![67-69/310 cont'd](https://github.com/user-attachments/assets/9fd61fe6-a0cd-45e0-b526-2aa41d88783f)
+
+
+Fly over to and climb up the next icicle. At the top, you'll see two gems, but you can only reach one of them for now. That's fine - you need to return with the Grapple later, anyway.
+
+![70/310](https://github.com/user-attachments/assets/a32d290b-94c0-46d0-8927-3a6dd64d27ae)
+
+
+Fly all the way back to the left and head back towards the Chimney Shed (grab the Fire Hammer if you haven't already). Climb up the ladder next to the Chimney Shed entrance. Before you reach the Giant Ice Pig, you can use some swing bars to reach two gems.
+
+![71-72/310](https://github.com/user-attachments/assets/934d0eed-381e-4ed2-aeb9-c3ce1d296740)
+![71-72/310 cont'd](https://github.com/user-attachments/assets/59745357-4d41-41c8-99c7-86ff48d6112c)
+
+
+Use the swing bars to jump up onto the elevated seesaws. Between the seesaws is a floating gem.
+
+![73/310](https://github.com/user-attachments/assets/bb7724c1-f638-48df-84a8-e012ee8199f9)
+
+
+There's another to the left of the leftmost seesaw, above the floating Mountain Peach.
+
+![74/310](https://github.com/user-attachments/assets/32a00ac3-a39c-4d42-9639-0a690a7ddcec)
+
+
+After defeating the second Giant Ice Pig, walk left to find a hidden slide. It will spit you out behind the icy pole - you'll collect one gem near the end of it.
+
+![75/310](https://github.com/user-attachments/assets/e1a9aaa3-baf8-43af-8f83-39853ca37ae0)
+![75/310 cont'd](https://github.com/user-attachments/assets/451449d9-0a30-4b9d-a4ce-f6243a18e00d)
+![75/310 cont'd](https://github.com/user-attachments/assets/e1fa78ce-aaf9-4bbb-bbae-6f35276d429d)
+
+
+**Gem Count: 75 / 310**
+
+***
+
+## Ranch Summit
+
+While exploring the area, you'll probably notice a long line of floating gems and chests in the foreground. You can attempt to fly to them by jumping near the Kujara Washing Shed, but right now you won't be able to jump high enough. **Ignore these for now** - come back later with different pants.
+
+![skip for now](https://github.com/user-attachments/assets/4f2d8e9d-6881-4c81-a323-67e67af253f5)
+
+
+Instead, climb up the ladder, return the Hexagon Gear, then climb up the next ladder to get into the background layer. Turn around at the top to see two gems you can reach.
+
+![76-77/310](https://github.com/user-attachments/assets/8755b93c-33b4-4ec8-8888-99bcde7247e7)
+![76-77/310 cont'd](https://github.com/user-attachments/assets/2f71cb88-849a-4aa2-8280-afb544680a32)
+
+
+Back at the top of the ladder, look left across the gap to see three more gems you can grab.
+
+![78-80/310](https://github.com/user-attachments/assets/47a47b6e-7438-4d4f-8944-1a92c9b77220)
+
+
+**Gem Count: 80 / 310**
+
+***
+
+## Donglin Forest
