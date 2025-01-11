@@ -40,7 +40,9 @@ Was very helpful in seeing all these dumb tokens down below. Made me seasick & b
 
 I separate the two sections of the City (Lower & Upper; Gunnery Island excluded) by visualizing the street right under the northern-most point as a \ slash. Lower City is an ordeal so I tried to group them into little segments rather than the gradual west -> east sweep of Upper City. Imagine the Lower City quartered like a window to see what I mean. A dozen or so require the blue gorilla so they will be clumped up in their own part.
 
-There are >200 pictures in total here so I've put them in dropdown menus for the 480k warning or whatever people used to say; click to expand each one. Thanks to Nepiki for the advice and not github itself for being more convoluted & vague than anything I've ever used
+There are >200 pictures in total here so I've put them in dropdown menus for the 480k warning or whatever people used to say; click to expand each one.
+
+Thanks to Nepiki for the advice; big flushing sound to github for having 1000000 different Actions and Gists and all that but an incredibly arcane editing system that didn't tell me this was an option!!
 
 <details>
 <summary>
@@ -557,7 +559,8 @@ You can nudge an air conditioner over to the closest corner to the token and use
 
 <img src= "https://github.com/user-attachments/assets/e94b032f-3f37-4ae2-b3c3-0b541b280993" width="900">
 
-The gorilla is optional for these - you can make these gaps with the same moves listed here, but they're not as lenient. Before even getting to either spot, grab enough health for a Critical Mass move. Fully charge a jump then run & jump with the gorilla; jumping straight up won't give you enough horizontal momentum. The gorilla will disintegrate for some reason after an invisible trigger, and you need to use your dash(es) before that point or you won't be able to once the gorilla's popped. Once the gorilla's popped, use Critical Pain (A + X) and hope you connect directly with the token; the camera is your enemy here and you might over- or undershoot the token a few times like myself. You may need to air stomp at the right moment. I didn't include the map for the second one but it's right next to the observatory(?) and hard to forget. I did include both nearby buildings to show they can be used to your running & jumping preference.
+The gorilla is optional for these - you can make these gaps with the same moves listed here, but they're not as lenient. Before even getting to either spot, grab enough health for a Critical Mass move. Fully charge a jump then run & jump with the gorilla; jumping straight up won't give you enough horizontal momentum. The gorilla will disintegrate for some reason after an invisible trigger, and you need to use your dash(es) before that point or you won't be able to once the gorilla's popped.
+Once the gorilla's popped, use Critical Pain (A + X) and hope you connect directly with the token; the camera is your enemy here and you might over- or undershoot the token a few times like myself. You may need to air stomp at the right moment. I didn't include the map for the second one but it's right next to the observatory(?) and hard to forget. I did include both nearby buildings to show they can be used to your running & jumping preference.
 
 ***
 **99** 
@@ -834,15 +837,17 @@ The gorilla is optional for these - you can make these gaps with the same moves 
 ***
 ***
 
-<details>
-<summary>
-
-# Badlands Locations </summary>
-<br>
+# Badlands Locations
 
 The Badlands also have two sections, the Town (and its immediate surroundings) & whatever you call the lower chunk. I didn't bother being hyper-precise in the Town like I did in the City since it's a much smaller area.
 
-## Town
+
+<details>
+<summary>
+
+## Town </summary>
+<br>
+
 **1**
 
 <img src= "https://github.com/user-attachments/assets/b7312405-66cc-42c5-afac-34d1b01fd329" width="900">
@@ -1121,5 +1126,3 @@ The Badlands also have two sections, the Town (and its immediate surroundings) &
 
 56???? Hulk Flip  (╯°□°）╯︵ ┻━┻
 </details>
-
-***
