@@ -40,7 +40,13 @@ Was very helpful in seeing all these dumb tokens down below. Made me seasick & b
 
 I separate the two sections of the City (Lower & Upper; Gunnery Island excluded) by visualizing the street right under the northern-most point as a \ slash. Lower City is an ordeal so I tried to group them into little segments rather than the gradual west -> east sweep of Upper City. Imagine the Lower City quartered like a window to see what I mean. A dozen or so require the blue gorilla so they will be clumped up in their own part.
 
-## **Lower City (Northwest)**
+There are >200 pictures in total here so I've put them in dropdown menus for the 480k warning or whatever people used to say; click to expand each one. Thanks to Nepiki for the advice and not github itself for being more convoluted & vague than anything I've ever used
+
+<details>
+<summary>
+
+## **Lower City (Northwest)**</summary>
+<br>
 
 **1** 
 
@@ -120,10 +126,17 @@ I separate the two sections of the City (Lower & Upper; Gunnery Island excluded)
 **17** 
 
 <img src= "https://github.com/user-attachments/assets/7f0cb2ac-4cc1-44c8-933b-4f212866db79" width="900">
+</details>
 
 ***
 ***
-## **Lower City (Northeast)**
+
+<details>
+<summary>
+
+## **Lower City (Northeast)**</summary>
+<br>
+
 **18** 
 
 <img src= "https://github.com/user-attachments/assets/31524d02-d238-4da6-a5cf-b85a40708ae3" width="900">
@@ -193,10 +206,17 @@ I separate the two sections of the City (Lower & Upper; Gunnery Island excluded)
 **31** 
 
 <img src= "https://github.com/user-attachments/assets/349ab809-f728-481d-9b4b-8bdb54a82dba" width="900">
+</details>
 
 ***
 ***
-## **Lower City (Southwest)**
+
+<details>
+<summary>
+
+## **Lower City (Southwest)**</summary>
+<br>
+
 **32**
 
  <img src= "https://github.com/user-attachments/assets/6641cc51-f00a-4d1c-99c0-e5d4dace20dd" width="900">
@@ -325,10 +345,17 @@ I separate the two sections of the City (Lower & Upper; Gunnery Island excluded)
 **57** 
 
 <img src= "https://github.com/user-attachments/assets/d13313bc-eaa1-445d-a4c8-520dd9745de0" width="900">
+</details>
 
 ***
 ***
-## **Lower City (Southeast)**
+
+<details>
+<summary>
+
+## **Lower City (Southeast)**</summary>
+<br>
+
 **58** 
 
 <img src= "https://github.com/user-attachments/assets/bf235e97-51e6-4ac0-8b52-c3a878cdb1fc" width="900">
@@ -454,9 +481,16 @@ I separate the two sections of the City (Lower & Upper; Gunnery Island excluded)
  <img src= "https://github.com/user-attachments/assets/43593ecc-c40c-4328-91f4-82680d7e67df" width="900">
 
 There's a token here, but it's shy. You can collect it as-is, but if you hit it with a Shockwave Smash you will uncover it from the ground, and you can do that for every token if you so wish. It was the last one I had to find after an amount of time that will remain undisclosed. Thanks Miyamoto
+</details>
+
 ***
 ***
-## Gorilla Gaps
+
+<details>
+<summary>
+
+## Gorilla Gaps </summary>
+<br>
 
 **83** 
 
@@ -554,10 +588,16 @@ The gorilla is optional for these - you can make these gaps with the same moves 
 **109 & 110, 111**
 
  <img src= "https://github.com/user-attachments/assets/70eb2719-c70b-4c82-b22e-3538f36cd0b3" width="900">
+</details>
 
 ***
 ***
-## Division Corps Buildings
+
+<details>
+<summary>
+
+## Division Corps Buildings </summary>
+<br>
 
 13 are scattered around the Lower City, each with a token inside. You can lock onto them :o
 
@@ -624,10 +664,16 @@ The gorilla is optional for these - you can make these gaps with the same moves 
 **124**
 
 <img src= "https://github.com/user-attachments/assets/c4fbeeaf-0ac2-41ed-97ec-bcbec623a937" width="900">
+</details>
 
 ***
 ***
-## Upper City
+
+<details>
+<summary>
+
+## Upper City </summary>
+<br>
 
 **125**
 
@@ -752,10 +798,17 @@ The gorilla is optional for these - you can make these gaps with the same moves 
 **150, 151 & 152**
 
 <img src= "https://github.com/user-attachments/assets/7b2375ea-f8dd-4af3-adbc-083ebb1462b2" width="900">
+</details>
 
 ***
 ***
-## Gunnery Island
+
+<details>
+<summary>
+
+## Gunnery Island </summary>
+<br>
+
 **153**
 
 <img src= "https://github.com/user-attachments/assets/c978b2ef-8fb9-41db-8020-5dfefb0beeb8" width="900">
@@ -776,9 +829,16 @@ The gorilla is optional for these - you can make these gaps with the same moves 
 <img src= "https://github.com/user-attachments/assets/fc0a6b53-01a3-4727-a723-39def2c8ee0a" width="900">
 
 156?? Hmm I'm positive I didn't repeat any. I must have found one that wasn't tracked at this moment. Find out which and I'll send you a Cookie through the Interwebs.... if I don't eat it first ROFL
+</details>
+
 ***
 ***
-# Badlands Locations
+
+<details>
+<summary>
+
+# Badlands Locations </summary>
+<br>
 
 The Badlands also have two sections, the Town (and its immediate surroundings) & whatever you call the lower chunk. I didn't bother being hyper-precise in the Town like I did in the City since it's a much smaller area.
 
@@ -921,10 +981,17 @@ The Badlands also have two sections, the Town (and its immediate surroundings) &
 **28 & 29**
 
 <img src= "https://github.com/user-attachments/assets/24910c25-f5d2-45bb-b314-0fcf3f8ccbfb" width="900">
+</details>
 
 ***
 ***
-## Outskirts of Town
+
+<details>
+<summary>
+
+## Outskirts of Town </summary>
+<br>
+
 **30**
 
 <img src= "https://github.com/user-attachments/assets/4a543a86-a131-4d16-a9ab-56a6cb6600bb" width="900">
@@ -962,10 +1029,17 @@ The Badlands also have two sections, the Town (and its immediate surroundings) &
 ***
 **38 39 & 40**
 <img src= "https://github.com/user-attachments/assets/1e5dea9f-1825-4ce7-b67b-bfaf7850c9fd" width="900">
+</details>
 
 ***
 ***
-## Non-Town
+
+<details>
+<summary>
+
+## Non-Town </summary>
+<br>
+
 **41**
 
 <img src= "https://github.com/user-attachments/assets/eeb458f8-5aac-4f64-be72-baaaa2906a14" width="900">
@@ -1046,4 +1120,6 @@ The Badlands also have two sections, the Town (and its immediate surroundings) &
 <img src= "https://github.com/user-attachments/assets/2872443a-31cc-476a-ae39-567bd356c16f" width="900">
 
 56???? Hulk Flip  (╯°□°）╯︵ ┻━┻
+</details>
+
 ***
