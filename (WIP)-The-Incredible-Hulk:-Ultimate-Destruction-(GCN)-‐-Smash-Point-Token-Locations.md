@@ -1,10 +1,10 @@
 ![](https://media.retroachievements.org/Badge/541481.png) [Smash-Spot Scavenger Hunt (25)](https://retroachievements.org/achievement/477557)   
 _Collect every overworld Smash Point bonus in the City._
-(155 in total)
+(155 tracked in total)
 
 ![](https://media.retroachievements.org/Badge/541482.png) [Every Smash Is a Stash (25)](https://retroachievements.org/achievement/477558)   
 _Collect every overworld Smash Point bonus in the Badlands._
-(53 in total)
+(53 tracked in total)
 
 ![](https://media.retroachievements.org/Badge/541502.png) [Divide and Conquer (10)](https://retroachievements.org/achievement/477578)   
 _Find and destroy every Division HQ Building._ 
@@ -13,13 +13,13 @@ _Find and destroy every Division HQ Building._
 # Prologue
 (No disrespect to Excessiveiser the set-maker is intended here. This is the game's fault for having these things) 
 
-I didn't want anyone to slog through these like I did, these are tall orders for mastery purposes, so I took it upon myself to make this guide. No one has ever bothered making a map or a video for these, as there is no confirmation that you've collected all of them; I think this achievement is the only full tally of these things in human existence, and I am confident yet not proud whatsoever that I'm the only person to collect all of them twice. You don't get any nice art for getting these like the Comics, and collecting all of them doesn't give you 50k smash points like the Hints. Well, you do break 50k after collecting 25 of them, but I digress. 
+I didn't want anyone to slog through these like I did, these are tall orders for mastery purposes, so I took it upon myself to make this guide. No one has ever bothered making a map or a video for these, as there is no confirmation that you've collected all of them; I think this achievement is the only _(late discovery edit: mostly)_ complete tally of these things in human existence, and I am confident yet not proud whatsoever that I'm the only person to collect all of them twice. You don't get any nice art for getting these like the Comics, and collecting all of them doesn't give you 50k smash points like the Hints. Well, you do break 50k after collecting 25 of them, but I digress. 
 
-Shoutouts to Encore Mode for keeping track of these things again so I didn't have to physically, and to REMLEZAR for the Critical Pain strategy that I wouldn't have though of because I never used that move casually. I took inspiration from "FOURTY & PLAYs" who made Comics & Hints video guides on youtube and showed the map after every collectable. The green arrow icon does cover up a lot of space on the map, so I tried to show a nearby landmark or sign for reference points whenever possible. Finally I also tried to make some pictures funny which may have obfuscated a few tokens and also took more time than necessary =]
+Shoutouts to Encore Mode for keeping track of these things again so I didn't have to physically, and to REMLEZAR for the Critical Pain strategy that I wouldn't have thought of because I never used that move casually. I took inspiration from "FOURTY & PLAYs" who made Comics & Hints video guides on youtube and showed the map after every collectable. The green arrow icon does cover up a lot of space on the map, so I tried to show a nearby landmark or sign for reference points whenever possible. I also tried to make some pictures funny which may have obfuscated a few tokens and also took more time than necessary =]
 
 As evidenced by the timer in each City picture, you can enter a **challenge mission** that doesn't have a time limit and collect everything on the map without fear of enemies; this also had the nice bonus of not having a bunch of (!)s clutter up the map pictures. Once you complete a mission for the first time, you can access it from the main menu (or Church menu) without having to walk to its star location on the map. You'll need to abort the mission in order to save your game either way though. For the City I chose **Kick the Can**, and for the Badlands I chose **Fast Mover 7** (near the Cafe); the only other safe type of mission there was the golf one and that would have had a big iron thing in the way of each picture. Please excuse the unsightly green circle in all of those~
 
-Some tokens in both zones are bunched together in 2s or 3s and will be pictured & labeled as such. At press time, some of the tokens don't trigger the achievement progress pop-up, but they are still tracked internally so don't fret!
+Some tokens in both zones are bunched together in 2s or 3s and will be pictured & labeled as such. At press time, some of the tokens don't trigger the achievement progress pop-up, which means they don't count towards the total? but they are still tracked internally, as in your total still increments....? so don't fret!
 
 
 # Recommended Moves
@@ -515,12 +515,11 @@ You can nudge an air conditioner over to the closest corner to the token and use
  <img src= "https://github.com/user-attachments/assets/5dea13ab-47c8-4dab-8e76-6bbcb88443b4" width="900">
 
 ***
-**97** 
+**97, 98** 
 
 <img src= "https://github.com/user-attachments/assets/58e0bccd-b65c-43e8-ac8c-21e6c4594e44" width="900">
 
 
-**98** 
 
 <img src= "https://github.com/user-attachments/assets/e94b032f-3f37-4ae2-b3c3-0b541b280993" width="900">
 
@@ -983,6 +982,7 @@ The Badlands also have two sections, the Town (and its immediate surroundings) &
 
 ***
 **44**
+
 <img src= "https://github.com/user-attachments/assets/75f0b71d-8199-4ed8-9a92-82a68dd3aefa" width="900">
 
 ***
@@ -1002,6 +1002,48 @@ The Badlands also have two sections, the Town (and its immediate surroundings) &
 
 ***
 **48**
+
 <img src= "https://github.com/user-attachments/assets/748264d5-864d-4d5d-8a32-5d54c5a815dc" width="900">
 
+***
+**49**
+
+<img src= "https://github.com/user-attachments/assets/de6c4f5b-1b59-43e1-b872-6b948f21ac70" width="900">
+
+***
+**50**
+
+<img src= "https://github.com/user-attachments/assets/ebb9902a-1c23-4f19-bda9-853f1a4d3eab" width="900">
+
+***
+**51**
+
+<img src= "https://github.com/user-attachments/assets/20c8d7ff-091f-4799-a312-4fa6cad50378" width="900">
+
+***
+**52**
+
+<img src= "https://github.com/user-attachments/assets/1cf6ea7b-2be2-40fb-8b6b-c00ad71dc45a" width="900">
+
+***
+**53**
+
+<img src= "https://github.com/user-attachments/assets/a6dba77c-f9c2-4e90-b913-fbda6dec6cd9" width="900">
+
+***
+**54**
+
+<img src= "https://github.com/user-attachments/assets/86683da6-93e5-4593-b032-f6cad4c42b1f" width="900">
+
+***
+**55**
+
+<img src= "https://github.com/user-attachments/assets/16b217db-4aae-475b-b40e-bee7eba96b40" width="900">
+
+***
+**56**
+
+<img src= "https://github.com/user-attachments/assets/2872443a-31cc-476a-ae39-567bd356c16f" width="900">
+
+56???? Hulk Flip  (╯°□°）╯︵ ┻━┻
 ***
