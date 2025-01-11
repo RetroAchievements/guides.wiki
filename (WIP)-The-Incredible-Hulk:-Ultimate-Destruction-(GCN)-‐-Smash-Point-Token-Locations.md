@@ -122,7 +122,7 @@ I separate the two sections of the City (Lower & Upper; Gunnery Island excluded)
 <img src= "https://github.com/user-attachments/assets/7f0cb2ac-4cc1-44c8-933b-4f212866db79" width="900">
 
 ***
-
+***
 ## **Lower City (Northeast)**
 **18** 
 
@@ -195,7 +195,7 @@ I separate the two sections of the City (Lower & Upper; Gunnery Island excluded)
 <img src= "https://github.com/user-attachments/assets/349ab809-f728-481d-9b4b-8bdb54a82dba" width="900">
 
 ***
-
+***
 ## **Lower City (Southwest)**
 **32**
 
@@ -327,7 +327,7 @@ I separate the two sections of the City (Lower & Upper; Gunnery Island excluded)
 <img src= "https://github.com/user-attachments/assets/d13313bc-eaa1-445d-a4c8-520dd9745de0" width="900">
 
 ***
-
+***
 ## **Lower City (Southeast)**
 **58** 
 
@@ -453,10 +453,10 @@ I separate the two sections of the City (Lower & Upper; Gunnery Island excluded)
 
  <img src= "https://github.com/user-attachments/assets/43593ecc-c40c-4328-91f4-82680d7e67df" width="900">
 
-There's a token here, but it's shy. You can collect it as-is, but if you hit it with a Shockwave Smash you will uncover it from the ground, and you can do that for every token if you so wish. It was the last one I had to find after an amount of time that will remain undisclosed. If I could piledrive it I would.
+There's a token here, but it's shy. You can collect it as-is, but if you hit it with a Shockwave Smash you will uncover it from the ground, and you can do that for every token if you so wish. It was the last one I had to find after an amount of time that will remain undisclosed. Thanks Miyamoto
 ***
-
-## Gorilla
+***
+## Gorilla Gaps
 
 **83** 
 
@@ -519,6 +519,7 @@ You can nudge an air conditioner over to the closest corner to the token and use
 
 <img src= "https://github.com/user-attachments/assets/58e0bccd-b65c-43e8-ac8c-21e6c4594e44" width="900">
 
+
 **98** 
 
 <img src= "https://github.com/user-attachments/assets/e94b032f-3f37-4ae2-b3c3-0b541b280993" width="900">
@@ -556,7 +557,7 @@ The gorilla is optional for these - you can make these gaps with the same moves 
  <img src= "https://github.com/user-attachments/assets/70eb2719-c70b-4c82-b22e-3538f36cd0b3" width="900">
 
 ***
-
+***
 ## Division Corps Buildings
 
 13 are scattered around the Lower City, each with a token inside. You can lock onto them :o
@@ -626,7 +627,7 @@ The gorilla is optional for these - you can make these gaps with the same moves 
 <img src= "https://github.com/user-attachments/assets/c4fbeeaf-0ac2-41ed-97ec-bcbec623a937" width="900">
 
 ***
-
+***
 ## Upper City
 
 **125**
@@ -754,7 +755,7 @@ The gorilla is optional for these - you can make these gaps with the same moves 
 <img src= "https://github.com/user-attachments/assets/7b2375ea-f8dd-4af3-adbc-083ebb1462b2" width="900">
 
 ***
-
+***
 ## Gunnery Island
 **153**
 
@@ -775,14 +776,232 @@ The gorilla is optional for these - you can make these gaps with the same moves 
 
 <img src= "https://github.com/user-attachments/assets/fc0a6b53-01a3-4727-a723-39def2c8ee0a" width="900">
 
+156?? Hmm I'm positive I didn't repeat any. I must have found one that wasn't tracked at this moment. Find out which and I'll send you a Cookie through the Interwebs.... if I don't eat it first ROFL
 ***
-
+***
 # Badlands Locations
 
 The Badlands also have two sections, the Town (and its immediate surroundings) & whatever you call the lower chunk. I didn't bother being hyper-precise in the Town like I did in the City since it's a much smaller area.
 
 ## Town
+**1**
 
+<img src= "https://github.com/user-attachments/assets/b7312405-66cc-42c5-afac-34d1b01fd329" width="900">
+
+***
+**2**
+
+<img src= "https://github.com/user-attachments/assets/2fcde0d8-f6cb-420e-85e9-9098d36270d5" width="900">
+
+***
+**3**
+
+<img src= "https://github.com/user-attachments/assets/575fe5fb-3a26-4999-bea4-97467d0f7851" width="900">
+
+***
+**4**
+
+<img src= "https://github.com/user-attachments/assets/c0b8c93e-bfab-423f-aa72-71543222a9c5" width="900">
+
+***
+**5**
+
+<img src= "https://github.com/user-attachments/assets/1d1beb87-7895-45d5-a0d1-9c17dd7fdaca" width="900">
+
+***
+**6**
+
+<img src= "https://github.com/user-attachments/assets/7e49e2be-99c5-4607-9085-5d1177514157" width="900">
+
+***
+**7**
+
+<img src= "https://github.com/user-attachments/assets/85475b88-ab71-4402-965e-2d3e3a72398a" width="900">
+
+***
+**8**
+
+<img src= "https://github.com/user-attachments/assets/3fcfc8cc-54aa-4ad6-95a5-c5f1812adfca" width="900">
+
+***
+**9**
+
+<img src= "https://github.com/user-attachments/assets/ac3d7107-69ef-4afb-ace3-426fa65bedae" width="900">
+
+***
+**10**
+
+<img src= "https://github.com/user-attachments/assets/d00c27b2-6ef6-4dcf-bfff-871783532c17" width="900">
+
+***
+**11**
+
+<img src= "https://github.com/user-attachments/assets/1b8ef18f-35fb-4f61-9f8c-3ef843e84c9b" width="900">
+
+***
+**12**
+
+<img src= "https://github.com/user-attachments/assets/788783cb-475a-41c6-a8ec-20de6176a0c8" width="900">
+
+***
+**13**
+
+<img src= "https://github.com/user-attachments/assets/8e51385f-31bf-4275-bfff-a6c724291390" width="900">
+
+***
+**14**
+
+<img src= "https://github.com/user-attachments/assets/0f5fd4b5-e5ee-4917-89c4-4a862fbc9941" width="900">
+
+***
+**15**
+
+<img src= "https://github.com/user-attachments/assets/2f24cbc5-fb58-40b9-b92f-67604ea3aa34" width="900">
+
+***
+**16**
+
+<img src= "https://github.com/user-attachments/assets/8f8c1643-7efd-4dd4-8b5f-bc25a5cdc49c" width="900">
+
+***
+**17**
+
+<img src= "https://github.com/user-attachments/assets/959fec39-911f-444a-ad5a-8d62fe7be18a" width="900">
+
+***
+**18**
+
+<img src= "https://github.com/user-attachments/assets/c9413011-7328-4ff5-a11d-4e2621b9c466" width="900">
+
+***
+**19**
+
+<img src= "https://github.com/user-attachments/assets/43fdba7a-3df4-4c48-a128-9aca290cb363" width="900">
+
+***
+**20**
+
+<img src= "https://github.com/user-attachments/assets/9fdeac2a-4410-4e54-ba5b-b84f452882dd" width="900">
+
+***
+**21**
+
+<img src= "https://github.com/user-attachments/assets/5515624c-6eac-4ece-baf8-aed6f15dbc10" width="900">
+
+***
+**22**
+
+<img src= "https://github.com/user-attachments/assets/34e41f7e-1a2b-406d-9d40-1b91dc93e4ce" width="900">
+
+***
+**23**
+
+<img src= "https://github.com/user-attachments/assets/9ae60848-850c-4fcc-a157-46e3f4eecccd" width="900">
+
+***
+**24**
+
+<img src= "https://github.com/user-attachments/assets/5fdeda51-2198-411c-bac9-bfe6f66e3249" width="900">
+
+***
+**25**
+
+<img src= "https://github.com/user-attachments/assets/36b1fa35-1140-4f53-9f24-238e10aeb93f" width="900">
+
+***
+**26**
+
+<img src= "https://github.com/user-attachments/assets/aef3a8b2-2e4b-4d48-992d-5d1e5433b07b" width="900">
+
+***
+**27**
+
+<img src= "https://github.com/user-attachments/assets/a52d9f28-1473-495f-83d3-ad2e35f8da23" width="900">
+
+***
+**28 & 29**
+
+<img src= "https://github.com/user-attachments/assets/24910c25-f5d2-45bb-b314-0fcf3f8ccbfb" width="900">
+
+***
+***
 ## Outskirts of Town
+**30**
 
+<img src= "https://github.com/user-attachments/assets/4a543a86-a131-4d16-a9ab-56a6cb6600bb" width="900">
+
+***
+**31**
+
+<img src= "https://github.com/user-attachments/assets/f892fabc-def0-4cd8-9c7b-898f686cfbf0" width="900">
+
+***
+**32**
+
+<img src= "https://github.com/user-attachments/assets/e402f44f-dbe5-40cf-ab65-f03e0821ce58" width="900">
+
+***
+**33**
+
+<img src= "https://github.com/user-attachments/assets/657cfbc6-4443-45c0-9222-4054756acda6" width="900">
+
+***
+**34**
+
+<img src= "https://github.com/user-attachments/assets/d50917b1-df75-4c1b-b46a-065d7c6499ca" width="900">
+
+***
+**35**
+
+<img src= "https://github.com/user-attachments/assets/30aadf46-8e89-4766-8930-e9a0680dd5b5" width="900">
+
+***
+**36**
+
+<img src= "https://github.com/user-attachments/assets/f95bec3f-dc9e-43ba-8423-1735d474aa67" width="900">
+
+***
+**37 38 & 39**
+<img src= "https://github.com/user-attachments/assets/1e5dea9f-1825-4ce7-b67b-bfaf7850c9fd" width="900">
+
+***
+***
 ## Non-Town
+**40**
+
+<img src= "https://github.com/user-attachments/assets/eeb458f8-5aac-4f64-be72-baaaa2906a14" width="900">
+
+***
+**41**
+
+<img src= "https://github.com/user-attachments/assets/51df3552-c57f-4f91-a709-23ff3ada0fa6" width="900">
+
+***
+**42**
+
+<img src= "https://github.com/user-attachments/assets/61ab8c7d-82df-4e4b-8cdf-d0a61594764e" width="900">
+
+***
+**43**
+<img src= "https://github.com/user-attachments/assets/75f0b71d-8199-4ed8-9a92-82a68dd3aefa" width="900">
+
+***
+**44**
+
+<img src= "https://github.com/user-attachments/assets/3e1fc2a4-4b44-4a44-8169-cacb765db360" width="900">
+
+***
+**45**
+
+<img src= "https://github.com/user-attachments/assets/c971a458-27eb-4668-9d8a-d7e4e5e8f1a0" width="900">
+
+***
+**46**
+
+<img src= "https://github.com/user-attachments/assets/5deb1338-0795-4455-8bf5-dca1ee9a659f" width="900">
+
+***
+**47**
+<img src= "https://github.com/user-attachments/assets/748264d5-864d-4d5d-8a32-5d54c5a815dc" width="900">
+
+***
