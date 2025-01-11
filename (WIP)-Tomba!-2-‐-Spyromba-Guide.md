@@ -320,4 +320,100 @@ Back at the top of the ladder, look left across the gap to see three more gems y
 
 ***
 
-## Donglin Forest
+## The Forest Entrance
+
+A few gems here won't be easy or safe to grab without the Grapple - we'll definitely return later.
+
+> [!NOTE]
+> If Tomba gets grabbed by a Ghost Pig and becomes invisible, you won't be able to collect gems. If grabbed, you can jump onto a Ghost Pig to go back to normal.
+
+There are two pendulum-like things swinging across the water to help you pass. One gem is reachable above the second pendulum.
+
+![81/310](https://github.com/user-attachments/assets/ec027eba-fc6e-4d90-b1b5-a7dcf4ce83b3)
+
+
+There's a crank you can grab just after the second pendulum. Swing around to the right to raise it up - you'll grab two gems along the way.
+
+![82-83/310](https://github.com/user-attachments/assets/ffdbc57f-91e2-49e3-ae25-3a5c815b2bd7)
+![82-83/310 cont'd](https://github.com/user-attachments/assets/836569ff-332a-41e5-8bdd-b1381f2fffbb)
+![82-83/310 cont'd](https://github.com/user-attachments/assets/27c700a9-b8b7-4c86-987b-7913f7fead37)
+
+
+You'll see the next one off to the right, past the hanging Blue Fruit. Grab the crank near to it to see another gem. You can collect both of these, then flap back to the swing bar attached to the pendulum and jump back up to the crank.
+
+![84-85/310](https://github.com/user-attachments/assets/298262a0-9cbe-49a0-ac07-684c5fda2f1e)
+
+
+Swing to the right to raise this crank towards the top. There are six gems to collect nearby: One you'll grab automatically as the crank rises, one floating to the left, one to the right, two floating above the white chest, and one more on the wooden platform suspended near the top.
+
+![86-91/310](https://github.com/user-attachments/assets/2db99280-ae2d-4a19-8eba-5b6f2df86e4b)
+![86-91/310 cont'd](https://github.com/user-attachments/assets/6c029180-01b0-475a-82f0-e627711e2d26)
+![86-91/310 cont'd](https://github.com/user-attachments/assets/c776ea83-5f2c-43d6-8944-7015073a9607)
+![86-91/310 cont'd](https://github.com/user-attachments/assets/c6e3c8bc-8e71-4069-a4fa-22f015d96104)
+
+
+Once you reach that wooden platform, you'll see three more off to the right.
+
+![92-94/310](https://github.com/user-attachments/assets/51a3e71a-b626-4626-b30c-c7b722dd7b9d)
+
+
+The platform to the right of those last gems contains the entrance to Mizuno's Hut. If you walk off the left and float down, you'll see a bouncy platform with a ladder leading to the Artist's Atrium. You'll see two gems, one close and one further down - you'll have to retrace your steps after grabbing the second.
+
+![95-96/310](https://github.com/user-attachments/assets/99d7184e-6223-4f0e-9ed9-55311025096d)
+
+
+After that, return to the Artist's Atrium ladder and jump off to the right to see three more floating gems. You can grab these and float down back to the starting point.
+
+![97-99/310](https://github.com/user-attachments/assets/20e4a434-b619-47ca-8bc0-3e172085ad05)
+![97-99/310 cont'd](https://github.com/user-attachments/assets/7bc28290-25f5-4ad1-b224-b82a01d773ce)
+
+
+If you gave the Blue Fruit to the artist at the Artist's Atrium, you'll have the Blue Key. There's a blue chest floating near the Artist's Atrium - open it to receive a gem. If you don't catch it midair, it will fall onto a white chest below.
+
+![100/310](https://github.com/user-attachments/assets/2da824d5-eee1-4904-95b0-2bfd2335efbe)
+![100/310 cont'd](https://github.com/user-attachments/assets/76e55fcb-edc1-4f4b-b0b4-c59f49b88e93)
+![100/310 cont'd](https://github.com/user-attachments/assets/488aa8cf-51cf-44cd-89f0-525fa060eeb2)
+
+
+**Gem Count: 100 / 310**
+
+***
+
+## Laughing Crying Forest
+
+Just left of the save point, you'll see a floating gem - jump off to the left and flap your wings to grab it, plus another that will come into view. (There are a couple more further on which you could grab by jumping off hanging fruits, but it's not worth it - we'll come back for them later).
+
+![101/310](https://github.com/user-attachments/assets/fcfbb6f3-1528-4311-ae8b-e9abd17b13f3)
+![102/310](https://github.com/user-attachments/assets/37087be4-f7e4-4764-8c89-c9e0cbf09400)
+
+
+To proceed, you need to hit three stakes with your hammer to clear a huge rock formation. Go to the middle stake, overlooking the "Switch with Donglin" cabin - you'll see a couple floating gems immediately, and you can grab a total of four if you leap off the stake and fly to the left. If you fall straight down from the fourth gem, you land next to the lowest stake (and on the platform above those couple gems we're skipping for now).
+
+![103-106/310](https://github.com/user-attachments/assets/8acb238a-79c7-471e-9b3b-292481f805c6)
+![103-106/310 cont'd](https://github.com/user-attachments/assets/c1abc225-5f41-4e81-862b-8d1cd0bee75f)
+
+
+Once you hit all three stakes and collect the Grapple, you can drop off the platform to your right and grab the two gems skipped previously. The green chest nearby also contains a gem - if you accidentally let it fall into the water, you'll have another chance if you save and reload your game, or warp to another area and back.
+
+![107-109/310](https://github.com/user-attachments/assets/84b0672d-9e74-45fd-8d32-32800d7877de)
+![107-109/310 cont'd](https://github.com/user-attachments/assets/092ea009-d050-44e9-918d-6ec64dbad500)
+![107-109/310 cont'd](https://github.com/user-attachments/assets/9af901c9-5f2c-4096-beb7-91fb584f8fac)
+![107-109/310 cont'd](https://github.com/user-attachments/assets/09b1a8ba-6402-449c-a3ce-fb9c24da2d23)
+
+
+If you return to the middle stake's platform and look right, you'll see a floating gem. When you jump off to grab it, you'll see another further to the right - you can reach it if you grapple onto the nearby white chest.
+
+![110/310](https://github.com/user-attachments/assets/237669a1-7099-4ed1-91f0-1500d362c270)
+![111/310](https://github.com/user-attachments/assets/7563209f-93e1-423a-95bc-eac1c9579eb9)
+
+
+**Gem Count: 111 / 310**
+
+***
+
+## The Deep Forest
+
+Right at the start, you'll see two gems floating above the spike patch...
+
+
+
