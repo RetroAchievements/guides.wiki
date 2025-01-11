@@ -6,7 +6,7 @@
 | Set Difficulty                         | 5: Moderate           |
 | Approximate time to master             | Around 6-8 hours      |
 | Minimum numbers of playthroughs needed | 3                     |
-| Number of missable achievements        | None                  |
+| Number of missable achievements        | 1                     |
 | Does difficulty affect achievements?   | Not applicable        |
 | Hardest achievement of the set         | Blow up the Reception |
 
