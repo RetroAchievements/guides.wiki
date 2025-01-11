@@ -931,77 +931,77 @@ The Badlands also have two sections, the Town (and its immediate surroundings) &
 <img src= "https://github.com/user-attachments/assets/4a543a86-a131-4d16-a9ab-56a6cb6600bb" width="900">
 
 ***
-**31**
+**31 & 32**
 
 <img src= "https://github.com/user-attachments/assets/f892fabc-def0-4cd8-9c7b-898f686cfbf0" width="900">
 
 ***
-**32**
+**33**
 
 <img src= "https://github.com/user-attachments/assets/e402f44f-dbe5-40cf-ab65-f03e0821ce58" width="900">
 
 ***
-**33**
+**34**
 
 <img src= "https://github.com/user-attachments/assets/657cfbc6-4443-45c0-9222-4054756acda6" width="900">
 
 ***
-**34**
+**35**
 
 <img src= "https://github.com/user-attachments/assets/d50917b1-df75-4c1b-b46a-065d7c6499ca" width="900">
 
 ***
-**35**
+**36**
 
 <img src= "https://github.com/user-attachments/assets/30aadf46-8e89-4766-8930-e9a0680dd5b5" width="900">
 
 ***
-**36**
+**37**
 
 <img src= "https://github.com/user-attachments/assets/f95bec3f-dc9e-43ba-8423-1735d474aa67" width="900">
 
 ***
-**37 38 & 39**
+**38 39 & 40**
 <img src= "https://github.com/user-attachments/assets/1e5dea9f-1825-4ce7-b67b-bfaf7850c9fd" width="900">
 
 ***
 ***
 ## Non-Town
-**40**
+**41**
 
 <img src= "https://github.com/user-attachments/assets/eeb458f8-5aac-4f64-be72-baaaa2906a14" width="900">
 
 ***
-**41**
+**42**
 
 <img src= "https://github.com/user-attachments/assets/51df3552-c57f-4f91-a709-23ff3ada0fa6" width="900">
 
 ***
-**42**
+**43**
 
 <img src= "https://github.com/user-attachments/assets/61ab8c7d-82df-4e4b-8cdf-d0a61594764e" width="900">
 
 ***
-**43**
-<img src= "https://github.com/user-attachments/assets/75f0b71d-8199-4ed8-9a92-82a68dd3aefa" width="900">
-
-***
 **44**
-
-<img src= "https://github.com/user-attachments/assets/3e1fc2a4-4b44-4a44-8169-cacb765db360" width="900">
+<img src= "https://github.com/user-attachments/assets/75f0b71d-8199-4ed8-9a92-82a68dd3aefa" width="900">
 
 ***
 **45**
 
-<img src= "https://github.com/user-attachments/assets/c971a458-27eb-4668-9d8a-d7e4e5e8f1a0" width="900">
+<img src= "https://github.com/user-attachments/assets/3e1fc2a4-4b44-4a44-8169-cacb765db360" width="900">
 
 ***
 **46**
 
-<img src= "https://github.com/user-attachments/assets/5deb1338-0795-4455-8bf5-dca1ee9a659f" width="900">
+<img src= "https://github.com/user-attachments/assets/c971a458-27eb-4668-9d8a-d7e4e5e8f1a0" width="900">
 
 ***
 **47**
+
+<img src= "https://github.com/user-attachments/assets/5deb1338-0795-4455-8bf5-dca1ee9a659f" width="900">
+
+***
+**48**
 <img src= "https://github.com/user-attachments/assets/748264d5-864d-4d5d-8a32-5d54c5a815dc" width="900">
 
 ***
