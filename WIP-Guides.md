@@ -36,7 +36,6 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |:--|:--|:--|
 |Beetle King|[WIP]((WIP)-Beetle-King)|[17858](https://retroachievements.org/game/17858)
 |Final Fantasy IV|[WIP]((WIP)-Final-Fantasy-IV-(NDS))|[9994](https://retroachievements.org/game/9994)
-|LEGO Batman 2: DC Super Heroes| [Full, waiting for review](https://github.com/RetroAchievements/guides/wiki/LEGO-Batman-2:-DC-Super-Heroes-(DS))|[15359](https://retroachievements.org/game/15359)
 
 ## Atari
 
