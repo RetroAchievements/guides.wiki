@@ -6,7 +6,7 @@
 | Set Difficulty                         | 5: Moderate           |
 | Approximate time to master             | Around 6-8 hours      |
 | Minimum numbers of playthroughs needed | 3                     |
-| Number of missable achievements        | 1                     |
+| Number of missable achievements        | None                  |
 | Does difficulty affect achievements?   | Not applicable        |
 | Hardest achievement of the set         | Blow up the Reception |
 
@@ -23,13 +23,15 @@
     - [**Step 2: Minikit Achievements**](#step-2-minikit-achievements)
     - [**Step 3: Money Challenge Achievements**](#step-3-money-challenge-achievements)
     - [**Step 4: Justice League Mode**](#step-4-justice-league-mode)
-    - [**Step 5: miscellaneous achievements**](#step-5-miscellaneous-achievements)
+    - [**Step 5: Missables**](#step-5-missables)
+    - [**Step 6: miscellaneous achievements**](#step-6-miscellaneous-achievements)
 - [5) Walkthrough](#5-walkthrough)
   - [Step 1: Progression Achievements | **Total points: 46**](#step-1-progression-achievements--total-points-46)
   - [Step 2: Minikit Achievements | **Total points: 100**](#step-2-minikit-achievements--total-points-100)
   - [Step 3: Money Challenge Achievements | **Total points: 105**](#step-3-money-challenge-achievements--total-points-105)
   - [Step 4: Justice League Mode | **Total points: 66**](#step-4-justice-league-mode--total-points-66)
-  - [Step 5: miscellaneous achievements | **Total points: 73**](#step-5-miscellaneous-achievements--total-points-73)
+  - [Step 5: Missables | **Total points: 5**](#step-5-missables--total-points-5)
+  - [Step 6: miscellaneous achievements | **Total points: 73**](#step-6-miscellaneous-achievements--total-points-73)
 
 
 # 2) Introduction
@@ -107,25 +109,31 @@ This section is for Achievements you can get by simply playing levels and beatin
 
 ***
 
-### [**Step 2: Minikit Achievements**](#step-2-Minikit-Achievements--total-points-100)
+### [**Step 2: Minikit Achievements**](#step-2-Minikit-Achievements--total-points-70)
 
 This section is for the Minikit Achievements. Minikits are collectibles found in every single level of them game. There's five of them per level, and getting one unlocks a new character for you to play with in Freeplay mode. most of the minikits can only be attained in Freeplay mode, but some can be obtained in Story mode. This will follow the figure of giving you the necessary abilities to get the extra content in the level (the abilities listed are only the ones needed in addition to the level's normal abilities needed), the characters you'll obtain in the level, the red brick in the level and a notes section.
 
 ***
 
-### [**Step 3: Money Challenge Achievements**](#step-3-Money-Challenge-Achievements--Total-points-105)
+### [**Step 3: Money Challenge Achievements**](#step-3-Money-Challenge-Achievements--Total-points-110)
 
 These would be achievements you can obtain by collecting a certain number of studs in each level. Studs are the currency of this game, and they will fall out of objects when you break them, or just be generally placed around the level.
 
 ***
 
-### [**Step 4: Justice League Mode**](#step-4-Justice-League-Mode--total-points-66)
+### [**Step 4: Justice League Mode**](#step-4-Justice-League-Mode--total-points-40)
 
 These are achievements you can obtain in Justice League mode. we have discussed in more detail what justice league mode is right [here](#Justice-league-Mode). I would recommend giving it a read for better understanding of how the mode works.
 
 ***
 
-### [**Step 5: miscellaneous achievements**](#step-5-miscellaneous-achievements--total-points-73)
+### [**Step 5: Missables**](#step-5-missables--total-points-5)
+
+These are achievements you can miss while playing through the game on your first save.
+
+***
+
+### [**Step 6: miscellaneous achievements**](#step-6-miscellaneous-achievements--total-points-73)
 
 These are extra, other achievements you will receive by doing a number of extra things.
 
@@ -675,7 +683,15 @@ After a few rounds of just straight up fights, you will go into Scarecrow's worl
 
 After a few waves with normal and flying enemies, you will switch to Hawkgirl and fight some enemies while a machine in the middle tries to attack you. Every time the machine opens up, immediately drop everything you're doing and fly until it closes. You will then switch over to Cyborg, and have to take down two helicopters with your laser eyes. after taking both helicopters down, you will switch over to green lantern, and have to deal with the machine in the middle again. This time, there are two of them and they will both fire lasers. jump in the opening they leave, and be very, very quick with your movements, while making sure not to get stuck too long on animations. You will then switch over to the flash, and have to take down LexBots with bazookas. Hold your "A" Button to move quickly and avoid being blown to pieces. Switch to Batman's Power Suit, then you will have to take down the receptionist. go from left to right, then when an opening appears, use your batarang on the receptionist's target, and then pull on the receptionist's arms, since they have super strength levers. repeat until you defeat it. It's not over yet, as you'll have one final celebratory wave with Superman, which will be very easy, as no kryptonite is present. then there's a cute cutscene of Superman and Batman fistbumping, to show you've truly done one of the hardest challenges of this game! 
 
-## Step 5: miscellaneous achievements | **Total points: 73**
+## Step 5: Missables | **Total points: 5**
+
+| Badge                                                     | Title                                                                                        | Description                                                                                                   | Points |
+| --------------------------------------------------------- | -------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | :----: |
+| ![](https://media.retroachievements.org/Badge/552895.png) | [This Looks Like a Job For... Not Aquaman](https://retroachievements.org/achievement/487305) | Get the Minikit that is below water and behind a super strength handle in Arkham Asylum before buying Aquaman |   5    |
+
+All you need to do is use Killer Croc to get the Minikit and unlock this achievement.
+
+## Step 6: miscellaneous achievements | **Total points: 73**
 
 
 | Badge                                                     | Title             | Description                      | Points |
@@ -696,7 +712,7 @@ Red Bricks are a collectible that are present in every level. There is one red b
 
 | Badge                                                     | Title         | Description                      | Points |
 | --------------------------------------------------------- | ------------- | -------------------------------- | :----: |
-| ![](https://media.retroachievements.org/Badge/548439.png) | Hot New Album | Buy 100% of available soundbites |   10   |
+| ![](https://media.retroachievements.org/Badge/545521.png) | Hot New Album | Buy 100% of available soundbites |   10   |
 
 Soundbites, much like red bricks, appear once in every single level. You must collect them to unlock them, then buy them in the Batcomputer. this achievement is for buying them all. More information on the abilities necessary to get the soundbites in [**Step 2: Minikit Achievements**](#step-2-minikit-achievements).
 
