@@ -360,6 +360,7 @@ Once you reach that wooden platform, you'll see three more off to the right.
 The platform to the right of those last gems contains the entrance to Mizuno's Hut. If you walk off the left and float down, you'll see a bouncy platform with a ladder leading to the Artist's Atrium. You'll see two gems, one close and one further down - you'll have to retrace your steps after grabbing the second.
 
 ![95-96/310](https://github.com/user-attachments/assets/99d7184e-6223-4f0e-9ed9-55311025096d)
+![95-96/310 cont'd](https://github.com/user-attachments/assets/2a4e0c5e-fd49-45f4-9aef-e31631c984da)
 
 
 After that, return to the Artist's Atrium ladder and jump off to the right to see three more floating gems. You can grab these and float down back to the starting point.
@@ -415,5 +416,112 @@ If you return to the middle stake's platform and look right, you'll see a floati
 
 Right at the start, you'll see two gems floating above the spike patch...
 
+![112-113/310](https://github.com/user-attachments/assets/e6b1df90-6ecc-4816-bcb8-a8ef321a117e)
 
 
+Then another as you swing by...
+
+![114/310](https://github.com/user-attachments/assets/7756926a-e1ea-40bf-852b-e08ef547c1cd)
+
+
+And three more when you land on the first platform.
+
+![115-117/310](https://github.com/user-attachments/assets/5c393488-632d-4f74-ab1d-7aa5706a8842)
+
+
+Collect two gems as you climb down the ladder.
+
+![118/310](https://github.com/user-attachments/assets/a5b2cfd9-3db5-4936-a23c-b8f249a4228e)
+![119/310](https://github.com/user-attachments/assets/e9be2e69-7505-4e15-ac17-a48d7ed922ef)
+
+
+There's one at the bottom on an Aquatic Plant.
+
+![120/310](https://github.com/user-attachments/assets/11d86fad-4bc7-4b7a-8f06-375764db6abe)
+
+
+From there, grapple to the point above and continue right. You can grab the next after swinging hard and jumping.
+
+![121/310](https://github.com/user-attachments/assets/12107e44-7d46-475f-b44b-8040e5fb1349)
+
+
+The next two are floating near the white chest. Grapple to the next point to grab the lower one safely (the middle one depicted in this screenshot is on a background layer - it'll come later).
+
+![122-123/310](https://github.com/user-attachments/assets/cca22d2e-ec6d-4239-be5d-1de1f8f24995)
+
+
+From this same point, swing and jump to the left for the next gem.
+
+![124/310](https://github.com/user-attachments/assets/a790d235-6bbb-4268-9695-ce6796ece2f2)
+
+
+The area opens up at this point, and the screenshots may be confusing since you can see gems on different layers. Stay in this foreground layer for now. There are two more gems near the next platform - grapple to its underside to reach them safely.
+
+![125-126/310](https://github.com/user-attachments/assets/9eab7b7c-1404-4bcb-a596-fa49e1181f2e)
+![125-126/310 cont'd](https://github.com/user-attachments/assets/a7f3bc7f-55df-4198-a069-b1508513c3b3)
+
+
+Keep going left to find another. It's easier to grab this if you first lower the seesaw end that's right above it.
+
+![127/310](https://github.com/user-attachments/assets/5b86759e-1817-4728-ab01-50e6d7cbfb91)
+
+
+Grapple to the next point and retrieve another gem to its left.
+
+![128/310](https://github.com/user-attachments/assets/5f423765-d35b-4b51-a18c-7940680c4ff3)
+
+
+Now return to the start of this open area. The rightmost seesaw end is near a blue chest and two gems.
+
+![129-130/310](https://github.com/user-attachments/assets/e00d3957-f406-4175-81aa-531155873212)
+
+
+You probably saw these before - there are two gems floating above the leftmost seesaw. These are easier to grab if you lock the end into its higher position.
+
+![131-132/310](https://github.com/user-attachments/assets/a5f49c53-5c4d-49dd-807f-9d3270f8e9f6)
+
+
+Now you can move into the next layer back. With this end of the seesaw locked into the lower position, you should be able to see five gems, plus a green chest (obscured here) which also contains a gem. Grab them all, using the Grapple to pull yourself back to the seesaw ends as needed.
+
+![133-138/310](https://github.com/user-attachments/assets/cbaac1b3-ce5a-4cac-9eb6-985eedb959a7)
+
+
+
+There's one more floating above the rightmost seesaw end, easiest to grab when it's in its highest position.
+
+![139/310](https://github.com/user-attachments/assets/25129005-797b-4051-a047-1f963450297b)
+
+
+Now leap off to the left and glide over to another floating gem and a red chest. The chest also contains a gem.
+
+![140-141/310](https://github.com/user-attachments/assets/24376db1-75f5-41a7-826d-1b6cba28cc23)
+
+
+Fly back to the rightmost seesaw end and use it to move back one more layer. You should be able to see two gems immediately.
+
+![142-143/310](https://github.com/user-attachments/assets/a4acd1a4-0818-460b-92cc-2ded03c2f9f8)
+
+
+The next seesaw (which would let you go back further into the back-most layer) can be lowered, letting you grapple down to another gem.
+
+![144/310](https://github.com/user-attachments/assets/5644e593-eefd-4fec-b033-090453c7e706)
+
+
+If you lock this same end of the seesaw into its highest position, you can jump left from it to another gem.
+
+![145/310](https://github.com/user-attachments/assets/c10e508e-529b-4024-9153-1c69538d211c)
+
+
+Put this end back to its lower position, then move back into the back-most layer (so now you'll be standing on the higher end of this seesaw). Looking right, there are three gems above you and one below.
+
+![146-149/310](https://github.com/user-attachments/assets/3fb30245-7cdb-4fc3-8044-a1837de4b9b5)
+
+
+Return to the seesaw end and jump left. There are two floating gems, plus a red chest below the grapple point with another gem (not shown in this screenshot).
+
+![150-152/310](https://github.com/user-attachments/assets/9bb1f1c9-88a0-447e-aa20-e56124424412)
+
+
+The last one is near the mouse door above the exit.
+
+![153/310](https://github.com/user-attachments/assets/55ec70c3-503d-49a6-ba5b-0ac21634e180)
