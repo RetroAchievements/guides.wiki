@@ -4,7 +4,7 @@ List of Guides (Alphabetical)
 |:--|:--|:--|
 |Baten Kaitos Origins Magnus Upgrade Checklist|[Checklist](https://github.com/RetroAchievements/guides/wiki/Baten-Kaitos-Origins-Magnus-Upgrade-Checklist)|[1362](https://retroachievements.org/game/1362)
 |Eternal Darkness|[Full](Eternal-Darkness-(GameCube))|[8492](https://retroachievements.org/game/8492)
-|The Incredible Hulk: Ultimate Destruction|[Collectables](https://github.com/RetroAchievements/guides/wiki/The-Incredible-Hulk:-Ultimate-Destruction-(GCN)-%E2%80%90-Smash-Point-Token-Locations)|[3794](https://retroachievements.org/game/3794)
+|Incredible Hulk, The: Ultimate Destruction|[Collectables](https://github.com/RetroAchievements/guides/wiki/The-Incredible-Hulk:-Ultimate-Destruction-(GCN)-%E2%80%90-Smash-Point-Token-Locations)|[3794](https://retroachievements.org/game/3794)
 |Legend of Zelda, The: Twilight Princess|[[m]](https://github.com/RetroAchievements/guides/wiki/The-Legend-of-Zelda:-Twilight-Princess-(Gamecube))|[3934](https://retroachievements.org/game/3934)
 |Legend of Zelda, The: Wind Waker|[Full](https://github.com/RetroAchievements/guides/wiki/The-Legend-of-Zelda:-Wind-Waker-(GameCube))|[9190](https://retroachievements.org/game/9190)
 |Metal Gear Solid: The Twin Snakes|[Full](https://github.com/RetroAchievements/guides/wiki/Metal-Gear-Solid:-The-Twin-Snakes-(GameCube))|[3535](https://retroachievements.org/game/3535)
