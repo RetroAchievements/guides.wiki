@@ -652,47 +652,55 @@ Climb onto the beam above for a floating gem.
 ![197/310](https://github.com/user-attachments/assets/84cba814-2e24-44db-889f-5356a53fec31)
 
 
-Climb up to the Holy Water fountain to the right, then use the green enemies to climb up further to the left. You'll see two gems before the small waterfall.
+Climb up to the Holy Water fountain to the right, then jump up above the fountain to see a floating gem near a white chest.
 
-![199/310](https://github.com/user-attachments/assets/27065f89-48f3-4e03-87c3-7b243545143f)
+![198/310](https://github.com/user-attachments/assets/10c1be5b-8670-431f-a844-f811aeec084f)
+![198/310 cont'd](https://github.com/user-attachments/assets/360c2855-fba6-4fd6-9c3e-9b6d1f5be3a0)
+
+
+
+Use the nearby green enemies to climb up further to the left. You'll see two gems before the small waterfall.
+
+![199-200/310](https://github.com/user-attachments/assets/27065f89-48f3-4e03-87c3-7b243545143f)
 
 
 Climb up further to the man asking you to bring him all the Cogs (this will bring up the Minitta Tunnel later). Above him are two green enemies and two more gems.
 
-![200-201/310](https://github.com/user-attachments/assets/b974c72e-e25d-44a0-9aa0-4119062752ac)
+![201-202/310](https://github.com/user-attachments/assets/b974c72e-e25d-44a0-9aa0-4119062752ac)
+
 
 There are two gems high above the nearby mouse door. You can grapple into the ceiling to collect them.
 
-![202-203/310](https://github.com/user-attachments/assets/959f3c4b-402b-4ea3-857c-7517c2864e91)
+![203-204/310](https://github.com/user-attachments/assets/959f3c4b-402b-4ea3-857c-7517c2864e91)
 
 
 Use those green enemies to climb up higher, to another support beam. You'll see three gems in a vertical line.
 
-![204-206/310](https://github.com/user-attachments/assets/1fa589a1-edb8-43ac-8aa9-17d68d87d0c6)
+![205-207/310](https://github.com/user-attachments/assets/1fa589a1-edb8-43ac-8aa9-17d68d87d0c6)
 
 
 Climb back up to the beam, then go even higher, reaching the platform with the door behind the waterfall. You can jump off to the left to get two more gems.
 
-![207-208/310](https://github.com/user-attachments/assets/e69bfb43-e79b-4029-b861-6bf5ba4958ea)
+![208-209/310](https://github.com/user-attachments/assets/e69bfb43-e79b-4029-b861-6bf5ba4958ea)
 
 
 Climb back to that platform and look right this time. Use the green enemy to collect two more gems floating high above it.
 
-![209-210/310](https://github.com/user-attachments/assets/f47524a0-153e-41a5-b614-04f2187d7c4a)
-![209-210/310 cont'd](https://github.com/user-attachments/assets/863fd64b-8e0d-4f23-8535-9396d1bd3ea7)
+![210-211/310](https://github.com/user-attachments/assets/f47524a0-153e-41a5-b614-04f2187d7c4a)
+![210-211/310 cont'd](https://github.com/user-attachments/assets/863fd64b-8e0d-4f23-8535-9396d1bd3ea7)
 
 
 Use that same enemy/platform to leap/glide as far to the right as you can. There's one more floating gem in the corner, and the white chest above it contains a huge gem. If you don't catch it in midair, just destroy the Aquatic Plant to grab it below).
 
-![211-212/310](https://github.com/user-attachments/assets/16115ea0-1779-4205-acaf-cd9b96149f6a)
-![211-212/310 cont'd](https://github.com/user-attachments/assets/fec2e138-0ee5-42b2-9510-00d4254a4b49)
+![212-213/310](https://github.com/user-attachments/assets/16115ea0-1779-4205-acaf-cd9b96149f6a)
+![212-213/310 cont'd](https://github.com/user-attachments/assets/fec2e138-0ee5-42b2-9510-00d4254a4b49)
 
 
 You should have grabbed the Harp's Right Side from a blue chest nearby; the Left side can now be found in the Water Pump Room and the two Pearls are near the sleeping fish. Revisit that area, wake the Big Fish, enter the temple, collect the Water Pig Bag, then continue through the door to return to the starting area (or close to it, at least)!
 
 Now that you have more weapons, equipment, keys, etc., you can revisit previous areas and collect everything you missed.
 
-**Gem Count: 212 / 310**
+**Gem Count: 213 / 310**
 
 ***
 
@@ -700,30 +708,30 @@ Now that you have more weapons, equipment, keys, etc., you can revisit previous 
 
 When you were first here, you jumped from the rightmost seesaw to a green chest and a red chest to grab some floating gems. You can now open that green chest for another gem.
 
-![213/310](https://github.com/user-attachments/assets/9dc6db3a-98d0-44ed-b522-7bc48f49cebf)
-![213/310 cont'd](https://github.com/user-attachments/assets/0f302bae-f17c-49d5-aa25-c220a2a7a5c9)
+![214/310](https://github.com/user-attachments/assets/9dc6db3a-98d0-44ed-b522-7bc48f49cebf)
+![214/310 cont'd](https://github.com/user-attachments/assets/0f302bae-f17c-49d5-aa25-c220a2a7a5c9)
 
 
 Head towards the Windmill at the end of the area. As you pass the mountainside with the barrels, there's a stalactite hanging down from a rocky outcrop. If you grapple into the outcrop and hold up, you'll flip into a small area containing a gem.
 
-![214/310](https://github.com/user-attachments/assets/3e90b645-01d7-4dc1-b32e-b4f859d13cf5)
-![214/310 cont'd](https://github.com/user-attachments/assets/a41bcf85-6b43-4eb2-a2c4-ea0d0288da97)
-![214/310 cont'd](https://github.com/user-attachments/assets/d9f6b413-3896-4cfe-9685-68dbc04c15c9)
-![214/310 cont'd](https://github.com/user-attachments/assets/c5d5eb67-54d9-44d6-b782-ed82f9b2ad12)
+![215/310](https://github.com/user-attachments/assets/3e90b645-01d7-4dc1-b32e-b4f859d13cf5)
+![215/310 cont'd](https://github.com/user-attachments/assets/a41bcf85-6b43-4eb2-a2c4-ea0d0288da97)
+![215/310 cont'd](https://github.com/user-attachments/assets/d9f6b413-3896-4cfe-9685-68dbc04c15c9)
+![215/310 cont'd](https://github.com/user-attachments/assets/c5d5eb67-54d9-44d6-b782-ed82f9b2ad12)
 
 
 Continue left to the stone structure. The red chest inside contains a gem.
 
-![215/310](https://github.com/user-attachments/assets/21549c1b-12ac-40e3-b1ab-865481b785a3)
-![215/310 cont'd](https://github.com/user-attachments/assets/72585022-70b6-4d3d-9d80-211cbb314560)
+![216/310](https://github.com/user-attachments/assets/21549c1b-12ac-40e3-b1ab-865481b785a3)
+![216/310 cont'd](https://github.com/user-attachments/assets/72585022-70b6-4d3d-9d80-211cbb314560)
 
 
 To the right of the Windmill in the background layer, you'll see a green chest. This contains a gem. You should be able to collect it easily (jumping straight up off of it lets you grab the crank right above), but if something goes wrong, just travel from the Windmill to the Pipes Area and back to respawn the chest.
 
-![216/310](https://github.com/user-attachments/assets/ba51d5cc-3bc7-4d37-93e2-30f3428a724a)
+![217/310](https://github.com/user-attachments/assets/ba51d5cc-3bc7-4d37-93e2-30f3428a724a)
 
 
-**Gem Count: 216 / 310**
+**Gem Count: 217 / 310**
 
 ***
 
@@ -731,26 +739,26 @@ To the right of the Windmill in the background layer, you'll see a green chest. 
 
 Head right towards the first chain, then climb it to the top. Leap off to the left and glide to a floating gem. The white chest above it contains a gem, too.
 
-![217-218/310](https://github.com/user-attachments/assets/cc425ba7-a528-4f65-a563-a889b8e4ece2)
-![217-218/310 cont'd](https://github.com/user-attachments/assets/5a4a5911-e2d9-4aa3-aadb-6ddb3c43fd7d)
-![217-218/310 cont'd](https://github.com/user-attachments/assets/c52868f6-b8bd-4ac1-8d44-abeee5d7f78b)
-![217-218/310 cont'd](https://github.com/user-attachments/assets/24787514-45d7-4787-9ca0-40d7648e4be2)
+![218-219/310](https://github.com/user-attachments/assets/cc425ba7-a528-4f65-a563-a889b8e4ece2)
+![218-219/310 cont'd](https://github.com/user-attachments/assets/5a4a5911-e2d9-4aa3-aadb-6ddb3c43fd7d)
+![218-219/310 cont'd](https://github.com/user-attachments/assets/c52868f6-b8bd-4ac1-8d44-abeee5d7f78b)
+![218-219/310 cont'd](https://github.com/user-attachments/assets/24787514-45d7-4787-9ca0-40d7648e4be2)
 
 
 Atop the pipes, follow the orange pipe until you can jump down onto the blue pipe. Go all the way to the right, climb down, and use the Grapple to get under the red pipe. Follow its underside for three gems, starting with these two in plain view, then one further on before the Pot of Life 1/2.
 
-![219-221/310](https://github.com/user-attachments/assets/497a06b6-3580-49ea-abe5-e295cc7ef2cb)
-![219-221/310 cont'd](https://github.com/user-attachments/assets/02ea4916-e852-4ef9-b70d-7c478bb3d9c6)
-![219-221/310 cont'd](https://github.com/user-attachments/assets/23b153af-03a4-4750-86c6-97db8a029608)
-![219-221/310 cont'd](https://github.com/user-attachments/assets/c3941a74-1223-4b5e-adfb-f1de787f2391)
+![220-222/310](https://github.com/user-attachments/assets/497a06b6-3580-49ea-abe5-e295cc7ef2cb)
+![220-222/310 cont'd](https://github.com/user-attachments/assets/02ea4916-e852-4ef9-b70d-7c478bb3d9c6)
+![220-222/310 cont'd](https://github.com/user-attachments/assets/23b153af-03a4-4750-86c6-97db8a029608)
+![220-222/310 cont'd](https://github.com/user-attachments/assets/c3941a74-1223-4b5e-adfb-f1de787f2391)
 
 
 Another set of three gems (plus a Pot of Life 1/2) are under the orange pipe - they're visible in the first screenshot in the previous step, actually. Head all the way to the end, near the Hot Spring. Use the chains and Mudball Surprise platform to grapple under the pipe, then make your way to the left.
 
-![222-224/310](https://github.com/user-attachments/assets/58e38ca4-9ade-4021-a541-4486c24896cc)
-![222-224/310 cont'd](https://github.com/user-attachments/assets/9cc12f96-05e3-4aaf-a488-45c16c73584e)
-![222-224/310 cont'd](https://github.com/user-attachments/assets/11201ab1-d340-4af3-b9ce-1e3823698c6e)
-![222-224/310 cont'd](https://github.com/user-attachments/assets/3c0e4f73-e7ad-4b08-a759-3eb907806125)
+![223-225/310](https://github.com/user-attachments/assets/58e38ca4-9ade-4021-a541-4486c24896cc)
+![223-225/310 cont'd](https://github.com/user-attachments/assets/9cc12f96-05e3-4aaf-a488-45c16c73584e)
+![223-225/310 cont'd](https://github.com/user-attachments/assets/11201ab1-d340-4af3-b9ce-1e3823698c6e)
+![223-225/310 cont'd](https://github.com/user-attachments/assets/3c0e4f73-e7ad-4b08-a759-3eb907806125)
 
 
 > [!CAUTION]
@@ -758,13 +766,117 @@ Another set of three gems (plus a Pot of Life 1/2) are under the orange pipe - t
 
 In Coal-Mining Town, visit Charles (if you didn't already complete his request) in the house on the second level on the west side. The green chest inside contains a gem.
 
-![225/310](https://github.com/user-attachments/assets/974ef3ba-e129-4394-8d0a-ef09613bf3bf)
-![225/310 cont'd](https://github.com/user-attachments/assets/843a0ed2-928b-4b62-a936-556f1076d695)
+![226/310](https://github.com/user-attachments/assets/974ef3ba-e129-4394-8d0a-ef09613bf3bf)
+![226/310 cont'd](https://github.com/user-attachments/assets/843a0ed2-928b-4b62-a936-556f1076d695)
 
 
-**Gem Count: 225 / 310**
-*224 / 310 if the green chest in Coal-Mining Town glitched for you*
+**Gem Count: 226 / 310**
+
+*225 / 310 if the green chest in Coal-Mining Town glitched for you*
 
 ***
 
-## Large Mine Underground - Revisited
+## Kujara Ranch - Revisited
+
+From the start of the Ranch Area, head all the way to the right, past the icy pole, underneath the cliff, to the final icicle. With the Grapple in hand, you can now grab this other gem.
+
+![227/310](https://github.com/user-attachments/assets/f578fcd3-99dc-497b-86eb-0c7b77eb0211)
+
+
+Near the end of the Ranch Area, jump up and grapple to a white chest for another gem.
+
+![228/310](https://github.com/user-attachments/assets/f28cb3a2-85fa-4e69-b659-3b84f25a5816)
+![228/310 cont'd](https://github.com/user-attachments/assets/4eddceea-c669-4734-9f75-3e4ce5cb2125)
+![228/310 cont'd](https://github.com/user-attachments/assets/2040787d-7a96-4a1a-8b9d-d996578a5cdc)
+
+
+Outside the Kujara Washing Shed, you should be able to leap and glide through the long line of floating gems (just make sure your Turbo Pants are equipped). There are seven gems to collect (plus green and white chests at the end).
+
+![229-235/310](https://github.com/user-attachments/assets/fd8de61a-61ab-4934-9026-16dc11507f3e)
+![229-235/310 cont'd](https://github.com/user-attachments/assets/e3bf879b-b4fc-423f-a319-a71414e4a992)
+
+
+**Gem Count: 235 / 310**
+
+*234 / 310 if the green chest in Coal-Mining Town glitched for you*
+
+***
+
+## Donglin Forest - Revisited
+
+On the left side of the first area, there are three gems near the water, leading into a cave. Since you can't swim in these waters until the Evil Ghost Pig is defeated, I've chosen to **skip these gems for now** (even though they can be grabbed with the Grapple or just by allowing yourself to drown).
+
+![skip for now](https://github.com/user-attachments/assets/d948644e-f9e1-4b42-a2f6-8a431aafd79c)
+
+
+Instead, climb up into the trees as before. There's a white chest high up, at about the same height as the Artist's Atrium door. One gem is inside.
+
+![236/310](https://github.com/user-attachments/assets/091c4e9b-4d11-4998-bf65-854ad58250f3)
+![236/310 cont'd](https://github.com/user-attachments/assets/5c56c117-a2b0-47d8-99e5-edaeb3d83aeb)
+
+
+Climb up higher, to the small suspended wooden platform, then to the bouncy platform above that. Look to the left (towards the Snow Firefly cage) to see two more gems that can now be easily collected with the Grapple.
+
+![237-238/310](https://github.com/user-attachments/assets/dde4f45f-5fbd-40f9-bb5e-0822c4923168)
+![237-238/310 cont'd](https://github.com/user-attachments/assets/4a997523-bf22-4350-bd78-c1959be493cb)
+
+
+There are more gems in the Laughing Crying Forest area, but they are tough/unsafe to grab until the Evil Ghost Pig is defeated. However, this is a good time to use some Magic Wings to open a couple of special doors. In the forest, eat a Laughing Fruit, then warp to Large Mine Underground - Trolley Entrance to collect the Normal Fruit behind the Laughing Door. Warp back to the Laughing Crying Forest for a Crying Fruit, then collect the Mystery Mushroom behind the Crying Door on the back-most layer of Kujara Ranch - Ranch Summit.
+
+![normal fruit](https://github.com/user-attachments/assets/d5357b5b-d529-4676-9291-13c6bbb7be77)
+![mystery mushroom](https://github.com/user-attachments/assets/ef2323a3-9c07-465d-a2f8-16b53c97016a)
+
+
+
+Continue to The Deep Forest's seesaw area. Use the seesaws to move two layers into the background (you'll be one layer in front of the exit). Off in the void is a white chest containing a huge gem.
+
+![239/310](https://github.com/user-attachments/assets/5ee51a60-2beb-47da-8777-677f58e5c750)
+
+
+**Gem Count: 239 / 310**
+
+*238 / 310 if the green chest in Coal-Mining Town glitched for you*
+
+***
+
+## Circus Village - Revisited
+
+There's a Laughing Door on the far side of Circus Village, near the Circus Warehouse. Open the blue chest inside for a gem.
+
+![240/310](https://github.com/user-attachments/assets/51c1a706-e90f-40e0-b4c3-d645485fd1dd)
+![240/310 cont'd](https://github.com/user-attachments/assets/f9dc2847-f18c-42b6-899d-4c9c257c7265)
+
+
+**Gem Count: 240 / 310**
+
+*239 / 310 if the green chest in Coal-Mining Town glitched for you*
+
+***
+
+## Water Temple - Revisited (and the Holy Tree flying course)
+
+From the entrance, get into the background layer (where the current pushes you down into a hole). There's a white chest up above with a gem inside.
+
+![241/310](https://github.com/user-attachments/assets/1b61b0f7-7ee9-405a-bf3b-dece0536a76d)
+![241/310 cont'd](https://github.com/user-attachments/assets/8867e722-cdd5-4a1a-acbc-4ab2012ca1b1)
+
+
+The major things you can do here are activate the Holy Water fountain and the Minitta Tunnel, opening up a few more quests. With a bucket of Holy Water, return to Kujara Ranch - Ranch Area and climb up the mountain towards the snow-dropping rope. After the first climb, turn around to spot the Holy Tree. If you douse it with Holy Water, it will un-petrify and grow, leading you to an area with 50 floating gems! The white chest also contains a huge gem - don't forget it!
+
+![242-293/310](https://github.com/user-attachments/assets/1426d32d-f5b5-4d5e-a55d-066c1760f267)
+![242-293/310 cont'd](https://github.com/user-attachments/assets/46d96924-3286-497e-966c-084f86c57a1e)
+![242-293/310 cont'd](https://github.com/user-attachments/assets/9ebd4c06-ee08-4f5d-910c-90c10e8e2ca0)
+![242-293/310 cont'd](https://github.com/user-attachments/assets/192652dc-a7c7-4adb-b46a-7fa905363464)
+![242-293/310 cont'd](https://github.com/user-attachments/assets/4676ab0e-3a89-4927-bb5b-67d7754ec61c)
+![242-293/310 cont'd](https://github.com/user-attachments/assets/9bb61765-28ca-4d79-a8fd-999bdad8e0f5)
+![242-293/310 cont'd](https://github.com/user-attachments/assets/26c37f9a-5c8e-4987-bced-9dbf7003fb73)
+![242-293/310 cont'd](https://github.com/user-attachments/assets/e5d482ea-882e-40cb-aaf3-e2fc1690bc2f)
+
+You will probably miss a few gems the first time through, but if you fall down before reaching the ladder at the end, you'll end up near the snow-dropping rope, so you can easily turn around and try again.
+
+At this point, you can clear out most of the sidequests, free Baron, maybe even open the hidden Towers. If you haven't done so already, defeat the five Evil Pigs. Their locations:
+- Evil Ice Pig: Water Temple (use the Minitta Bell), in the door behind the waterfall between the Mini Temple and Golden Tower.
+- Evil Water Pig: Starting Beach - Waterfall of the Heavens, above the rock formation with the stalactite beneath it.
+- Evil Ghost Pig: Large Mine Underground - Pipe Area, beneath the red pipe (use the Grapple)
+- Evil Earth Pig: Kujara Ranch - Ranch Area, above the seesaws
+- Evil Flame Pig: Donglin Forest - The Forest Entrance, in a cave that you can swim to on the left side of the area. Note that you must defeat the Evil Ghost Pig before this water is safe to swim in - this is also a good time to collect those three gems skipped previously.
