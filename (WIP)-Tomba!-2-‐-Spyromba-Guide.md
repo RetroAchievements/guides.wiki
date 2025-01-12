@@ -734,6 +734,7 @@ Head right towards the first chain, then climb it to the top. Leap off to the le
 ![217-218/310](https://github.com/user-attachments/assets/cc425ba7-a528-4f65-a563-a889b8e4ece2)
 ![217-218/310 cont'd](https://github.com/user-attachments/assets/5a4a5911-e2d9-4aa3-aadb-6ddb3c43fd7d)
 ![217-218/310 cont'd](https://github.com/user-attachments/assets/c52868f6-b8bd-4ac1-8d44-abeee5d7f78b)
+![217-218/310 cont'd](https://github.com/user-attachments/assets/24787514-45d7-4787-9ca0-40d7648e4be2)
 
 
 Atop the pipes, follow the orange pipe until you can jump down onto the blue pipe. Go all the way to the right, climb down, and use the Grapple to get under the red pipe. Follow its underside for three gems, starting with these two in plain view, then one further on before the Pot of Life 1/2.
@@ -753,9 +754,17 @@ Another set of three gems (plus a Pot of Life 1/2) are under the orange pipe - t
 
 
 > [!CAUTION]
-> Make a save when you enter Coal-Mining Town, before you get the next gem. I kept getting credit for opening/breaking the green chest, but not for collecting the gem inside. (Note to self: revisit this later)
+> Make a save when you enter Coal-Mining Town, before you get the next gem. I kept getting credit for opening/breaking the green chest, but not for collecting the gem inside. If the same happens to you, skip this for now and come back at the very end.
 
 In Coal-Mining Town, visit Charles (if you didn't already complete his request) in the house on the second level on the west side. The green chest inside contains a gem.
 
 ![225/310](https://github.com/user-attachments/assets/974ef3ba-e129-4394-8d0a-ef09613bf3bf)
 ![225/310 cont'd](https://github.com/user-attachments/assets/843a0ed2-928b-4b62-a936-556f1076d695)
+
+
+**Gem Count: 225 / 310**
+*224 / 310 if the green chest in Coal-Mining Town glitched for you*
+
+***
+
+## Large Mine Underground - Revisited
