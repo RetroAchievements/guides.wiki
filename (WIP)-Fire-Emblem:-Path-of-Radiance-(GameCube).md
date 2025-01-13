@@ -3204,7 +3204,7 @@ Right at the entrance to the room with the boss, is Tauroneo. This unit can be r
 
 Ena can be difficult to deal with, since she heals each turn. But she has also has a Demi Band equipped, causing a reduction to some of her stats, making her just a tad bit easier. A strong enough Ike with Aether and a staff user should suffice. Consider to also use any Laguz weapons or Thunder tomes.
 
-Seizing the point with Ike will clear the chapter, and earning you [The Truth Revealed (10)](https://retroachievements.org/achievement/395178). If you were also playing on Hard Mode, you'll also earn [Arrival](https://retroachievements.org/achievement/395181)
+Seizing the point with Ike will clear the chapter, and earning you [The Truth Revealed](https://retroachievements.org/achievement/395178). If you were also playing on Hard Mode, you'll also earn [Arrival](https://retroachievements.org/achievement/395181).
 
 If you cleared the chapter and managed to open all of the chests, and not let the Thief open any, you'll earn [Finders Keepers](https://retroachievements.org/achievement/395179).
 
