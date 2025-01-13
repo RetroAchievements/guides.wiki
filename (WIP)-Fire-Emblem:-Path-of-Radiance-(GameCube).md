@@ -607,18 +607,6 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 
 **Boss**
 
-![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/3d667abb-cea3-4fb5-8a47-6ea52ba577b7) **Boyd**
-
-| **Fighter Lv 2** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Stats** | 18 | 6 | 0 | 5 | 6 | 3 | 3 | 0 | 10 | 10 | 6 |
-
-| **Equipment** | ![Practice Axe](https://github.com/user-attachments/assets/1bf6c2ad-c937-47e5-8558-c620a0a4b0f8) Practice Axe |
-|:-----:|:-----:|
-
-| **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline |
-|:-----|:-----:|
-
 ![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c) **Greil**
 
 | **Hero Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
@@ -2684,6 +2672,7 @@ If you cross the green line, Tibarn with Reyson and his retainers, Janaff and Ul
 When Oliver is defeated, you'll finally clear this chapter and earn the achievement [Champion of Beauty](https://retroachievements.org/achievement/394911). Clearing this chapter will also finally change Ike's class into a Lord.
 
 </details>
+</details>
 
 #
 
@@ -2807,7 +2796,7 @@ The Silence Staff you can find in this chapter is very important for the achieve
 
 When beginning the chapter, after some dialog, you'll be asked if Reyson can join you. If you decline him, you'll be given a scroll for the skill Renewal. If you accept, Reyson will join, together with Ulki and Janaff. This will also get you the achievement [Birds of a Feather Flock Together](https://retroachievements.org/achievement/394913).
 
-Remember to use your Occult Scrolls to your promoted units, especially to Ike.
+Remember to use your Occult Scrolls to your promoted units, especially to Ike, who now should be able to use them.
 
 As you move forward, be aware of the two sages with long range magic. Put in front anyone who can tank their hits, or use some Pure Water to increase the RES of your most vulnerable units. Send any unit with high movement to the Sages to make it safer for your units to traverse. Make sure to also put some units in the back, to deal with the Wyvern Riders and the reinforcements that can surprise you from the back. If you are using Reyson, remember, from now on, that it's especially important that he is not put in any danger, as he is very fragile (at the least against physical weapons, while he can tank magical weapons just fine with enough stats). He can be really useful to make some units reach the Sages or any other important enemy.
 
@@ -2832,8 +2821,8 @@ When all the enemies in the map have been defeated, you'll finish the chapter an
 #
 
 **Conditions**\
-**Victory**: Defeat Boss\
-**Defeat**: Ike dies
+Victory: Defeat Boss\
+Defeat: Ike dies
 
 #
 
@@ -2961,8 +2950,8 @@ Further note, after some dialog, Volke will ask you if you would like to hire hi
 #
 
 **Conditions**\
-**Victory**: Arrive 20 turns\
-**Defeat**: Ike dies, Exceed 20 Turns
+Victory: Arrive 20 turns\
+Defeat: Ike dies, Exceed 20 Turns
 
 #
 
@@ -3066,7 +3055,7 @@ This time around, you'll need to arrive to the point in 20 turns or less. Failin
 
 This map will have an high prevalance of Wyvern Riders, so weapons that are effective against them will make the map more manageable. Only exception is the boss, Shiharam, due to him having a Full Guard equipped. Coupled with the Tomahawk, a strong 1-2 range handaxe, you're better off sending a tanky unit or your strongest sword unit.
 
-The map will also have some Sages, some of which are equipped with long range tomes, positioned on points on the map were there won't be much possible movement to avoid them. Prepare some Pure Waters, or send your strongest flying units to deal with them. If going for this route, watch for the reinforcements for crossing the hills, as that may complicate things.
+The map will also have some Sages, one of which is equipped with a long range tome, positioned on spot on the way to the boss were there won't be much possible movement to avoid it. Prepare some Pure Waters, or send your strongest flying units to deal with them. If going for this route, watch for the reinforcements for crossing the hills, as that may complicate things for your other units.
 
 You should consider grabbing the Rescue staff in one of the buildings. The staff would allow to teleport any distant ally near the user. It may come useful in specific situations, mainly to put allies back to safety.
 
@@ -3082,11 +3071,101 @@ Clearing this chapter, by making any allied unit arrive at the point, will earn 
 <summary>Chapter 21: Without a King</summary>
 <br>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460393.png">
+[<img src="https://github.com/user-attachments/assets/370b6f27-9cc2-47a4-94f6-1fb592a43de8"  width="auto" height="auto">](https://github.com/user-attachments/assets/370b6f27-9cc2-47a4-94f6-1fb592a43de8)
+
+#
+
+**Conditions**\
+Victory: Seize\
+Defeat: Ike dies
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 18 turns or less: 400 BEXP (-40 for each extra turn)
+Clear the chapter: 200 BEXP
+
+#
+
+**Ally**\
+Army: 13 + 1 (Teuroneo, upon being recruited)
+
+**Enemy**\
+![B-Red](https://github.com/user-attachments/assets/3bd6ca8c-f3ef-482f-be56-8f6a99537fb5) Ena
+![K-Red](https://github.com/user-attachments/assets/8959207e-f925-4310-9a95-88e15bb510c7) Kasatai
+![T-Red](https://github.com/user-attachments/assets/d86d13d3-d292-49ba-adef-0e8d8acc895f) Tauroneo (can be recruited by talking to him with Ike)
+x34 Army
+
+#
+
+**Treasures**\
+![1-White](https://github.com/user-attachments/assets/d8c4b1fe-73bf-4b0a-8641-4def3203084e) Chest: ![Stiletto](https://github.com/user-attachments/assets/547a0731-787d-4ca6-8c83-66a4608fe367) Stiletto\
+![2-White](https://github.com/user-attachments/assets/dd12bd94-8377-43c4-9509-687c84b3ae3f) Chest: ![Parity (Scroll)](https://github.com/user-attachments/assets/e9f5f35d-e8ca-4346-a9ee-eb1723cbf1de) Parity\
+![3-White](https://github.com/user-attachments/assets/2f821680-fb90-4cef-a267-13b3a95461cd) Chest: ![Energy Drop](https://github.com/user-attachments/assets/a95458c8-52cb-40ac-8f94-adfb958a8996) Energy Drop\
+![4-White](https://github.com/user-attachments/assets/a31376d1-b1fb-46f7-a5c3-e17a73bf63cd) Chest: ![Talisman](https://github.com/user-attachments/assets/fdb17e9c-0ddb-457e-8caa-b56be730e82c) Talisman\
+![5-White](https://github.com/user-attachments/assets/747232e0-eed0-4907-8c93-55b1ae087620) Chest: ![Corrosion](https://github.com/user-attachments/assets/8669a098-6fe0-4f14-96c0-18591c741a5f) Corrosion\
+![6-White](https://github.com/user-attachments/assets/8350f47d-62cb-481f-ad03-7aa89c1b881c) Chest: ![Thoron](https://github.com/user-attachments/assets/b292e929-a483-485c-9aa9-fafee9d9e340) Thoron\
+![7-White](https://github.com/user-attachments/assets/344f1513-e650-41f1-bd5c-b4f87155e491) Chest: ![Master Seal](https://github.com/user-attachments/assets/b2796895-d702-4904-9609-cf49d8a9974a) Master Seal\
+![8-White](https://github.com/user-attachments/assets/79f92c12-cf06-4f72-99ed-a60782d71ae7) Chest: ![Brave Sword](https://github.com/user-attachments/assets/01e90e43-8a07-403d-8b55-02f58afa2d35) Brave Sword
+
+**Enemy Drops**\
+![A-White](https://github.com/user-attachments/assets/ba6314af-91c1-432f-9906-e480d9f8ef49) Swordmaster: ![Killing Edge](https://github.com/user-attachments/assets/72be0650-9590-412a-9651-9fcdecd9427f) Killing Edge
+
+#
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/5b85db9a-b9d0-4cf6-9310-6002a3451864) Turn 6:\
+x1 Fighter, x1 Warrior, to the right of the starting point of your units;
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/c638a3d3-8a9e-4c5a-9c01-0a9da85a743a) Turn 19:\
+x1 Thief, all the way to the left;
+
+![Reinforcement - Red](https://github.com/user-attachments/assets/5c802882-e9a2-4b79-99a8-aa1cc31ea8cc) When crossing the red line:\
+x2 Fighters, x1 Warrior, top right of the map;
+
+![Reinforcement - Purple](https://github.com/user-attachments/assets/f4ca82ea-2ce5-446f-a097-33d9a837985e) When crossing the purple line:\
+x2 Halberdiers, x1 Sniper, near the room to the south with two chests:
+
+![Reinforcement - Teal](https://github.com/user-attachments/assets/d5dfae24-3326-4204-88bf-e2302767734e) When crossing the teal line:\
+x2 Myrmidons, x1 Swordmaster, just to the left of the entrance to the boss room.
+
+#
+
+**Boss**
+
+![Small_portrait_kasatai_fe09](https://github.com/user-attachments/assets/0b86c371-9774-49a1-b320-ebb408091f43) Kasatai
+
+| **General Lv 9** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | 36 | 15 | 15 | 15 | 15 | 13 | 14 | 16 | 13 | 18 | 6 |
+
+| **Equipment** | ![Brave Lance](https://github.com/user-attachments/assets/9b8a7c78-6a47-4835-b554-7774cee66919) Brave Lance |
+|:-----|:-----|
+
+| **Skills** | ![Wrath](https://github.com/user-attachments/assets/b66c3b21-562b-4b0d-82a2-36501314edaf) Wrath |
+|:-----|:-----|
+
+![Small_portrait_ena_fe09](https://github.com/user-attachments/assets/d2c51a7a-c6df-4154-afe7-9732418d48e8) Ena
+
+| **Red Dragon Lv 10** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Stats** | 52 | 25 | 9 | 20 | 18 | 14 | 25 | 25 | 18 | 44 | 6 |
+
+| **Equipment** | ![Breath](https://github.com/user-attachments/assets/4eee2e98-7621-4156-b649-cec2774d5014) Breath | ![Demi Band](https://github.com/user-attachments/assets/74145cc4-eadb-47b4-8c4b-ee05433103e3) Demi Band | ![Elixir](https://github.com/user-attachments/assets/1b1b3007-2de1-4dab-885c-535f719fb065) Elixir |
+|:-----|:-----|:-----|:-----|
+
+| **Skills** | ![Renewal](https://github.com/user-attachments/assets/499c736c-2698-461d-94ed-31dd02d1d682) Renewal |  ![Miracle](https://github.com/user-attachments/assets/51f4fbcc-f77f-459c-ac82-fac4f88eab70) Miracle | ![Boon](https://github.com/user-attachments/assets/88e55f4e-8620-4592-9b35-ece6b45f2420) Boon |
+|:-----|:-----|:-----|:-----|
+
+#
+
+**Achievements**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460532.png">
 
 <big><pre>
-[The Truth Revealed (10)](https://retroachievements.org/achievement/395178)
-_Clear 'Without a King'_
+[Honorable General (5)](https://retroachievements.org/achievement/395180)
+_Recruit Tauroneo_
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460451.png">
@@ -3096,11 +3175,12 @@ _Clear 'Without a King'_
 _Obtain all treasures during 'Without a King' in one session and clear the chapter without having an enemy open any_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460532.png">
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460393.png">
 
 <big><pre>
-[Honorable General (5)](https://retroachievements.org/achievement/395180)
-_Recruit Tauroneo_
+[The Truth Revealed (10)](https://retroachievements.org/achievement/395178)
+_Clear 'Without a King'_
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460533.png">
@@ -3109,6 +3189,10 @@ _Recruit Tauroneo_
 [Arrival (25)](https://retroachievements.org/achievement/395181)
 _Clear 'Without a King' on Hard difficulty and arrive in Nevassa_
 </pre></big>
+
+#
+
+**Guide**\
 
 </details>
 
@@ -3311,12 +3395,12 @@ _Steal the Rexaura during 'Repatriation'_
 
 </details>
 
-#
+## Trial Maps
 
 <br>
 <details>
 
-<summary>Trial Maps</summary>
+<summary>Hillside Battle (beat the game on Easy Mode)</summary>
 <br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460415.png">
@@ -3326,12 +3410,32 @@ _Steal the Rexaura during 'Repatriation'_
 _Clear the Trial Map 'Hillside Battle'_
 </pre></big>
 
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Lonely Island (beat the game on Normal Mode)</summary>
+<br>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460469.png">
 
 <big><pre>
 [Stranded (10)](https://retroachievements.org/achievement/400732)
 _Clear the Trial Map 'Lonely Isle'_
 </pre></big>
+
+</details>
+
+#
+
+<br>
+<details>
+
+<summary>Strange Turn (beat the game on Hard Mode)</summary>
+<br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460507.png">
 
