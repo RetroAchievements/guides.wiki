@@ -853,7 +853,7 @@ There's a Laughing Door on the far side of Circus Village, near the Circus Wareh
 
 ***
 
-## Water Temple - Revisited (and the Holy Tree flying course)
+## Water Temple - Revisited, Holy Tree Flying Course, and defeating the Evil Pigs
 
 From the entrance, get into the background layer (where the current pushes you down into a hole). There's a white chest up above with a gem inside.
 
@@ -861,22 +861,93 @@ From the entrance, get into the background layer (where the current pushes you d
 ![241/310 cont'd](https://github.com/user-attachments/assets/8867e722-cdd5-4a1a-acbc-4ab2012ca1b1)
 
 
-The major things you can do here are activate the Holy Water fountain and the Minitta Tunnel, opening up a few more quests. With a bucket of Holy Water, return to Kujara Ranch - Ranch Area and climb up the mountain towards the snow-dropping rope. After the first climb, turn around to spot the Holy Tree. If you douse it with Holy Water, it will un-petrify and grow, leading you to an area with 50 floating gems! The white chest also contains a huge gem - don't forget it!
+At the top of the Temple near the Big Fish, you've probably seen two floating gems in the foreground. It doesn't seem possible to jump up to them... but if you platformize the green enemy at its highest point, jump up with the Swimming Pig Suit and Turbo Pants (maybe even Taboo status if you're still having trouble), and throw the Grapple up against the right wall, you can latch onto a hidden white chest. From here, you can collect the two floating gems, plus the gem inside the chest.
 
-![242-293/310](https://github.com/user-attachments/assets/1426d32d-f5b5-4d5e-a55d-066c1760f267)
-![242-293/310 cont'd](https://github.com/user-attachments/assets/46d96924-3286-497e-966c-084f86c57a1e)
-![242-293/310 cont'd](https://github.com/user-attachments/assets/9ebd4c06-ee08-4f5d-910c-90c10e8e2ca0)
-![242-293/310 cont'd](https://github.com/user-attachments/assets/192652dc-a7c7-4adb-b46a-7fa905363464)
-![242-293/310 cont'd](https://github.com/user-attachments/assets/4676ab0e-3a89-4927-bb5b-67d7754ec61c)
-![242-293/310 cont'd](https://github.com/user-attachments/assets/9bb61765-28ca-4d79-a8fd-999bdad8e0f5)
-![242-293/310 cont'd](https://github.com/user-attachments/assets/26c37f9a-5c8e-4987-bced-9dbf7003fb73)
-![242-293/310 cont'd](https://github.com/user-attachments/assets/e5d482ea-882e-40cb-aaf3-e2fc1690bc2f)
+![242-244/310](https://github.com/user-attachments/assets/a96a351a-3f84-44a3-9a02-59eea2f89c97)
+![242-244/310 cont'd](https://github.com/user-attachments/assets/e5b6a9fc-dbfa-464f-93a7-a9cff147b401)
+![242-244/310 cont'd](https://github.com/user-attachments/assets/469a11e0-bac1-48f7-8eb9-e744a8334610)
+
+
+
+The major progress-related things you can do in this area are activate the Holy Water fountain and the Minitta Tunnel, opening up a few more quests. With a bucket of Holy Water, return to Kujara Ranch - Ranch Area and climb up the mountain towards the snow-dropping rope. After the first climb, turn around to spot the Holy Tree. If you douse it with Holy Water, it will un-petrify and grow, leading you to an area with 50 floating gems! The white chest also contains a huge gem - don't forget it!
+
+![244-295/310](https://github.com/user-attachments/assets/1426d32d-f5b5-4d5e-a55d-066c1760f267)
+![244-295/310 cont'd](https://github.com/user-attachments/assets/46d96924-3286-497e-966c-084f86c57a1e)
+![244-295/310 cont'd](https://github.com/user-attachments/assets/9ebd4c06-ee08-4f5d-910c-90c10e8e2ca0)
+![244-295/310 cont'd](https://github.com/user-attachments/assets/192652dc-a7c7-4adb-b46a-7fa905363464)
+![244-295/310 cont'd](https://github.com/user-attachments/assets/4676ab0e-3a89-4927-bb5b-67d7754ec61c)
+![244-295/310 cont'd](https://github.com/user-attachments/assets/9bb61765-28ca-4d79-a8fd-999bdad8e0f5)
+![244-295/310 cont'd](https://github.com/user-attachments/assets/26c37f9a-5c8e-4987-bced-9dbf7003fb73)
+![244-295/310 cont'd](https://github.com/user-attachments/assets/e5d482ea-882e-40cb-aaf3-e2fc1690bc2f)
 
 You will probably miss a few gems the first time through, but if you fall down before reaching the ladder at the end, you'll end up near the snow-dropping rope, so you can easily turn around and try again.
 
-At this point, you can clear out most of the sidequests, free Baron, maybe even open the hidden Towers. If you haven't done so already, defeat the five Evil Pigs. Their locations:
+At this point, you can clear out most of the sidequests, free Baron, maybe even open the hidden Towers. If you haven't done so already, defeat the five Evil Pigs (and do so without taking damage for extra achievements). Their locations:
 - Evil Ice Pig: Water Temple (use the Minitta Bell), in the door behind the waterfall between the Mini Temple and Golden Tower.
 - Evil Water Pig: Starting Beach - Waterfall of the Heavens, above the rock formation with the stalactite beneath it.
-- Evil Ghost Pig: Large Mine Underground - Pipe Area, beneath the red pipe (use the Grapple)
-- Evil Earth Pig: Kujara Ranch - Ranch Area, above the seesaws
+- Evil Ghost Pig: Large Mine Underground - Trolley Entrance, to the right beneath the red pipe.
+- Evil Earth Pig: Kujara Ranch - Ranch Area, above the seesaws.
 - Evil Flame Pig: Donglin Forest - The Forest Entrance, in a cave that you can swim to on the left side of the area. Note that you must defeat the Evil Ghost Pig before this water is safe to swim in - this is also a good time to collect those three gems skipped previously.
+
+![298/310](https://github.com/user-attachments/assets/17262f58-5a2f-4421-8e7c-d2a96d77bc8b)
+
+
+**Gem Count: 298 / 310**
+
+*297 / 310 if the green chest in Coal-Mining Town glitched for you*
+
+***
+
+## After the Evil Pigs
+
+If you finished with the Evil Flame Pig, walk left out of its cave to end up in the water under Laughing Crying Forest. Jump up to grab a gem above the cave entrance.
+
+![299/310](https://github.com/user-attachments/assets/ab8305b6-8397-4484-bc49-e9c88fabc462)
+
+
+There's a small mushroom on the ledge above that entrance - hitting it with a hammer will force multiple gems to jump up out of the water. They're much easier to collect now that you can swim here. I collected four total.
+
+![300-303/310](https://github.com/user-attachments/assets/c1b29a4b-610c-485a-aae1-dde79c7b7cd5)
+![300-303/310 cont'd](https://github.com/user-attachments/assets/61e814c0-dd92-4be7-bad1-32bb3ca5144a)
+
+
+Warp to Large Underground Mine - Pipe Area and go to the chains under the Hot Spring area. Jump from the rightmost chain and glide to the right - there's a floating gem along the far wall (it may be possible to grab this before defeating the Evil Flame Pig).
+
+![304/310](https://github.com/user-attachments/assets/5f5aa3bb-86a1-453a-b73a-468ba1b98a54)
+![304/310 cont'd](https://github.com/user-attachments/assets/0e9b52ac-f7d6-4d70-8b5b-21f4ac5d569e)
+![304/310 cont'd](https://github.com/user-attachments/assets/6782ffa3-10fa-45db-852b-001c5e83dff9)
+
+
+Fall into the secret area under the pipes to find the Small Mud Clump. Wash it off to obtain the Miner's Ring, then return it to the miner just northwest of the Coal-Mining Town's entrance for a gem reward.
+
+![305/310](https://github.com/user-attachments/assets/1c71841f-8d4f-42b7-a0f4-4193b0f0bbc1)
+![305/310 cont'd](https://github.com/user-attachments/assets/2112cb0b-09ae-43ee-80b6-fd4125947018)
+![305/310 cont'd](https://github.com/user-attachments/assets/bbc56aa9-77f4-4d19-9fd3-acf40e5ce70f)
+
+
+The Tower of Strength is hidden in Kujara Ranch - Ranch Area. Inside, you'll find the Torch Hammer, which can be used to break large stone blocks. Take it with you to Kujara Ranch - Ranch Summit. Start by destroying the block in front of the Operations Room.
+
+![306/310](https://github.com/user-attachments/assets/bd1646ba-9ae1-4ead-8c47-bfcc04226a29)
+
+
+Destroy another block next to the Collector's Room for a huge gem... though perhaps this one doesn't count towards the achievement?
+
+
+> [!CAUTION]
+> This may be another bug for me...
+
+![307/310?](https://github.com/user-attachments/assets/59872642-7b60-4a2c-b3ff-fcc301982ddf)
+
+
+Climb the highest ladder into the background layer, then glide across the gap. The stone block which had been blocking this white chest will reveal a gem when destroyed.
+
+![308/310?](https://github.com/user-attachments/assets/b4b9506f-4058-49d5-a431-c88b385020ff)
+
+
+In Circus Village, the vendor will ask you for 30 Ice Candies, then five Tiny Pigs. He'll reward you with a gem afterwards.
+
+![309/310?](https://github.com/user-attachments/assets/7dccd292-eefa-4ab8-bdd2-1238cf9d1419)
+![309/310? cont'd](https://github.com/user-attachments/assets/6ec58fc2-3c86-43bf-ab6e-9aef7148e3cd)
+![309/310? cont'd](https://github.com/user-attachments/assets/1dd3c6c1-4fbb-4307-a04a-37484ed8b293)
+
+
