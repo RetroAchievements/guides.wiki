@@ -3071,7 +3071,7 @@ Clearing this chapter, by making any allied unit arrive at the point, will earn 
 <summary>Chapter 21: Without a King</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/370b6f27-9cc2-47a4-94f6-1fb592a43de8"  width="auto" height="auto">](https://github.com/user-attachments/assets/370b6f27-9cc2-47a4-94f6-1fb592a43de8)
+[<img src="https://github.com/user-attachments/assets/9054c28d-8330-4a24-bfd0-4788f9123906"  width="auto" height="auto">](https://github.com/user-attachments/assets/9054c28d-8330-4a24-bfd0-4788f9123906)
 
 #
 
@@ -3107,9 +3107,6 @@ x34 Army
 ![6-White](https://github.com/user-attachments/assets/8350f47d-62cb-481f-ad03-7aa89c1b881c) Chest: ![Thoron](https://github.com/user-attachments/assets/b292e929-a483-485c-9aa9-fafee9d9e340) Thoron\
 ![7-White](https://github.com/user-attachments/assets/344f1513-e650-41f1-bd5c-b4f87155e491) Chest: ![Master Seal](https://github.com/user-attachments/assets/b2796895-d702-4904-9609-cf49d8a9974a) Master Seal\
 ![8-White](https://github.com/user-attachments/assets/79f92c12-cf06-4f72-99ed-a60782d71ae7) Chest: ![Brave Sword](https://github.com/user-attachments/assets/01e90e43-8a07-403d-8b55-02f58afa2d35) Brave Sword
-
-**Enemy Drops**\
-![A-White](https://github.com/user-attachments/assets/ba6314af-91c1-432f-9906-e480d9f8ef49) Swordmaster: ![Killing Edge](https://github.com/user-attachments/assets/72be0650-9590-412a-9651-9fcdecd9427f) Killing Edge
 
 #
 
