@@ -526,7 +526,6 @@ When clearing a chapter, if you have the related setting activated, you can be n
 
 [<img src="https://github.com/user-attachments/assets/5e33f995-89a2-4291-a437-7323fc6568e6"  width="auto" height="auto">](https://github.com/user-attachments/assets/5e33f995-89a2-4291-a437-7323fc6568e6)
 
-
 #
 
 **Conditions**\
@@ -556,17 +555,38 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 
 **Boss**
 
-![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c) **Greil**
+<table>
+<tr></tr>
+<tr><td>
 
-| **Hero** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 10** | 22 | 5 | 4 | 4 | 6 | 4 | 4 | 4 | 12 | 13 | 7 |
+<div align="center">
 
-| **Equipment** | ![Trainer](https://github.com/user-attachments/assets/26485e55-2d22-4246-95d5-71607afa08f9) Trainer |
-|:-----|:-----:|
+![Small_portrait_greil_fe09](https://github.com/user-attachments/assets/282cf9f0-6637-4143-b5da-468e0bb7640c)\
+**Greil**
 
-| **Skills** | ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline |
-|:-----|:-----:|
+| **Hero** | **Lv 10** | 
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 7 | 12 | 13 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 22 | 5 | 4 | 4 | 6 | 4 | 4 | 4 |
+
+| ![Trainer](https://github.com/user-attachments/assets/26485e55-2d22-4246-95d5-71607afa08f9) Trainer |
+|:-----|
+
+| ![Discipline](https://github.com/user-attachments/assets/94d7bdeb-1194-4caf-b0bf-8807a3eb63c7) Discipline |
+|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -639,14 +659,35 @@ If the tutorial is skipped: 4x ![Iron Sword](https://github.com/user-attachments
 
 **Boss**
 
-![Small_portrait_zawana_fe09](https://github.com/user-attachments/assets/46d79189-ccdb-4814-a60a-76f5ff8a7284) **Zawana**
+<table>
+<tr></tr>
+<tr><td>
 
-| **Bandit** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 5** | 29 | 6 | 0 | 5 | 6 | 0 | 5 | 0 | 10 | 11 | 5 |
+<div align="center">
 
-| **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe |
-|:-----|:-----|
+![Small_portrait_zawana_fe09](https://github.com/user-attachments/assets/46d79189-ccdb-4814-a60a-76f5ff8a7284)\
+**Zawana**
+
+| **Bandit** | **Lv 5** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 5 | 10 | 11 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 29 | 6 | 0 | 5 | 6 | 0 | 5 | 0 |
+
+| ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe |
+|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -715,14 +756,35 @@ Titania, just a bit far from where player units begin.
 
 **Boss**
 
-![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b) **Ikanau**
+<table>
+<tr></tr>
+<tr><td>
 
-| **Bandit** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 7** | 31 | 8 | 0 | 3 | 6 | 1 | 4 | 0 | 13 | 14 | 5 |
+<div align="center">
 
-| **Equipment** | ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe | ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing |
-|:-----|:-----|:-----|
+![Small_portrait_ikanau_fe09](https://github.com/user-attachments/assets/bdfffd4b-7af9-489e-9d79-4fd50a8d5d4b)\
+**Ikanau**
+
+| **Bandit** | **Lv 7** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 5 | 13 | 14 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 31 | 8 | 0 | 3 | 6 | 1 | 4 | 0 |
+
+| ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe | ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing |
+|:-----|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -796,16 +858,37 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 
 **Boss**
 
-![Small_portrait_havetti_fe09](https://github.com/user-attachments/assets/5d5ab80a-30a4-4748-89e5-3e8391cb0d1f) **Havetti**
+<table>
+<tr></tr>
+<tr><td>
 
-| **Bandit** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
-| **Lv 9** | 33 | 10 | 0 | 7 | 9 | 0 | 7 | 0 | 14 | 15 | 5 |
+<div align="center">
 
-| **Equipment** | ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe | ![Thief Band](https://github.com/user-attachments/assets/e9a5c922-3325-445b-ab1f-42821ad1384d) Thief Band* |
-|:-----|:-----|:-----|
+![Small_portrait_havetti_fe09](https://github.com/user-attachments/assets/5d5ab80a-30a4-4748-89e5-3e8391cb0d1f)\
+**Havetti**
+
+| **Bandit** | **Lv 9** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 5 | 14 | 15 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 33 | 10 | 0 | 7 | 9 | 0 | 7 | 0 |
+
+| ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe | ![Thief Band](https://github.com/user-attachments/assets/e9a5c922-3325-445b-ab1f-42821ad1384d) Thief Band* |
+|:-----|:-----|
 
 <sub>*Available only on a completed game file</sub>
+
+</td></tr>
+</table>
 
 #
 
@@ -872,14 +955,35 @@ Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/
 
 **Boss**
 
-![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7) **Maijin**
+<table>
+<tr></tr>
+<tr><td>
 
-| **Knight** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 10** | 32 | 9 | 0 | 7 | 6 | 2 | 11 | 1 | 12 | 16 | 5 |
+<div align="center">
 
-| **Equipment** | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary |
-|:-----|:-----|:-----|
+![Small_portrait_maijin_fe09](https://github.com/user-attachments/assets/24e9fa5d-7828-4374-a5d5-ca06984d11f7)\
+**Maijin**
+
+| **Knight** | **Lv 10** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 5 | 12 | 16 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 32 | 9 | 0 | 7 | 6 | 2 | 11 | 1 |
+
+| ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary |
+|:-----|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -955,14 +1059,35 @@ Same reinforcement as the previous one.
 
 **Boss**
 
-![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8) **Dakova**
+<table>
+<tr></tr>
+<tr><td>
 
-| **Knight** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 13** | 30 | 10 | 0 | 8 | 5 | 0 | 9 | 0 | 13 | 12 | 7 |
+<div align="center">
 
-| **Equipment** | ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon |
-|:-----|:-----|:-----|:-----|
+![Small_portrait_dakova_fe09](https://github.com/user-attachments/assets/ceeb742f-042d-40c0-bab4-740a9297c2d8)\
+**Dakova**
+
+| **Knight** | **Lv 13** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 7 | 13 | 12 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 30 | 10 | 0 | 8 | 5 | 0 | 9 | 0 |
+
+| ![Iron Lance](https://github.com/user-attachments/assets/65359b7e-54bc-4807-8563-a14290976e83) Iron Lance | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon |
+|:-----|:-----|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -1051,17 +1176,38 @@ Clear the chapter with Rhys alive: ![Mend](https://github.com/user-attachments/a
 
 **Boss**
 
-![Small_portrait_emil_fe09](https://github.com/user-attachments/assets/a76769c1-51f9-489a-b883-3c4e46188ae7) Emil
+<table>
+<tr></tr>
+<tr><td>
 
-| **Halberdier** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
-| **Lv 2** | 32 | 8 | 1 | 13 | 12 | 2 | 10 | 4 | 11 | 15 | 7 |
+<div align="center">
 
-| **Equipment** | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear |
-|:-----|:-----|
+![Small_portrait_emil_fe09](https://github.com/user-attachments/assets/a76769c1-51f9-489a-b883-3c4e46188ae7)\
+**Emil**
 
-| **Skills** | ![Serenity](https://github.com/user-attachments/assets/019b4cb6-d00b-4f07-9e31-bdddc36c5ded) Serenity |
-|:-----|:-----|
+| **Halberdier** | **Lv 2** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 7 | 11 | 15 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 32 | 8 | 1 | 13 | 12 | 2 | 10 | 4 |
+
+| ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear |
+|:-----|
+
+| ![Serenity](https://github.com/user-attachments/assets/019b4cb6-d00b-4f07-9e31-bdddc36c5ded) Serenity |
+|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -1156,16 +1302,37 @@ Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, 
 
 **Boss**
 
-![Small_portrait_balmer_fe09](https://github.com/user-attachments/assets/ff2e876a-e9cb-4e28-bb27-6ce6df487281) **Baulmer**
+<table>
+<tr></tr>
+<tr><td>
 
-| **Sage** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | CON | WT | MOV |
-|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
-| **Lv 1** | 27 | 1 | 8 | 10 | 11 | 5 | 6 | 14 | 9 | 9 | 6 |
+<div align="center">
 
-| **Equipment** | ![Elfire Tome](https://github.com/user-attachments/assets/3ac5eff0-b816-46dc-a7fa-13f394fa41f3) Elfire | ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band* |
-|:-----|:-----|:-----|
+![Small_portrait_balmer_fe09](https://github.com/user-attachments/assets/ff2e876a-e9cb-4e28-bb27-6ce6df487281)\
+**Baulmer**
+
+| **Sage** | **Lv 1** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 6 | 9 | 9 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 27 | 1 | 8 | 10 | 11 | 5 | 6 | 14 |
+
+| ![Elfire Tome](https://github.com/user-attachments/assets/3ac5eff0-b816-46dc-a7fa-13f394fa41f3) Elfire | ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band* |
+|:-----|:-----|
 
 <sub>*Available only on a completed game file</sub>
+
+</td></tr>
+</table>
 
 #
 
@@ -1264,16 +1431,37 @@ Mercenaries: 6 + 1 (Ilyana, upon being recruited)
 
 **Boss**
 
-![Small_portrait_kamura_fe09](https://github.com/user-attachments/assets/14573915-9f5c-4810-944a-04685745957b) Kamura
+<table>
+<tr></tr>
+<tr><td>
 
-| **Knight** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 18** | 35 | 13 | 2 | 8 | 6 | 8 | 13 | 8 | 12 | 16 | 5 |
+<div align="center">
 
-| **Equipment** |  ![Steel Lance](https://github.com/user-attachments/assets/538adfd3-28bd-4c85-ab77-5be90ff213d1) Steel Lance | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear | ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band* |
-|:-----|:-----|:-----|:-----|
+![Small_portrait_kamura_fe09](https://github.com/user-attachments/assets/14573915-9f5c-4810-944a-04685745957b)\
+**Kamura**
+
+| **Knight*** | **Lv 18** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 5 | 12 | 16 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 35 | 13 | 2 | 8 | 6 | 8 | 13 | 8 |
+
+| ![Steel Lance](https://github.com/user-attachments/assets/538adfd3-28bd-4c85-ab77-5be90ff213d1) Steel Lance | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear | ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band* |
+|:-----|:-----|:-----|
 
 <sub>*Available only on a completed game file</sub>
+
+</td></tr>
+</table>
 
 #
 
@@ -1392,26 +1580,68 @@ Mercenaries: 8 + 2 (Mist and Rolf, recruited in the first turn) + 1 (Marcia, upo
 
 **Boss**
 
-![Small_portrait_nedata_fe09](https://github.com/user-attachments/assets/b4879463-534b-43c8-865d-f9c47a4ff2a1) Nedata
+<table>
+<tr></tr>
+<tr><td>
 
-| **Bandit** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 18** | 40 | 13 | 1 | 7 | 11 | 0 | 7 | 2 | 12 | 13 | 6 |
+<div align="center">
 
-| **Equipment** | ![Venin Axe](https://github.com/user-attachments/assets/62ff87aa-3847-48da-8a23-062cbf8b9186) Venin Axe |
-|:-----|:-----|
+![Small_portrait_nedata_fe09](https://github.com/user-attachments/assets/b4879463-534b-43c8-865d-f9c47a4ff2a1)\
+**Nedata**
 
-![Small_portrait_kotaff_fe09](https://github.com/user-attachments/assets/e1b444c2-643c-4f91-8c77-c6f239b95825) Kotaff
+| **Bandit** | **Lv 18** |
+|:-----:|:-----:|
 
-| **Halberdier** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 3** | 37 | 14 | 3 | 13 | 13 | 7 | 12 | 6 | 10 | 14 | 7 |
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 6 | 12 | 13 |
 
-| **Equipment** | ![Knight Kiler](https://github.com/user-attachments/assets/7dcc32e6-ce84-487f-b0f8-33be2a845d09) Knight Killer | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll |
-|:-----|:-----|:-----|:-----|
+</div>
 
-| **Skills** | ![Counter](https://github.com/user-attachments/assets/c2b42b89-7e03-46e8-ba76-ca892729425a) Counter |
-|:-----|:-----|
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 40 | 13 | 1 | 7 | 11 | 0 | 7 | 2 |
+
+| ![Venin Axe](https://github.com/user-attachments/assets/62ff87aa-3847-48da-8a23-062cbf8b9186) Venin Axe |
+|:-----|
+
+</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_kotaff_fe09](https://github.com/user-attachments/assets/e1b444c2-643c-4f91-8c77-c6f239b95825)\
+**Kotaff**
+
+| **Halberdier** | **Lv 3** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 7 | 10 | 14 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 37 | 14 | 3 | 13 | 13 | 7 | 12 | 6 |
+
+| ![Knight Kiler](https://github.com/user-attachments/assets/7dcc32e6-ce84-487f-b0f8-33be2a845d09) Knight Killer | ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin | ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll |
+|:-----|:-----|:-----|
+
+| ![Counter](https://github.com/user-attachments/assets/c2b42b89-7e03-46e8-ba76-ca892729425a) Counter |
+|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -1520,14 +1750,35 @@ Beginning of Chapter: 20.000 Gold\
 
 **Boss**
 
-![Small_portrait_danomill_fe09](https://github.com/user-attachments/assets/02710c2d-f1d4-4416-8b8e-4f69995c5a17) Danomill
+<table>
+<tr></tr>
+<tr><td>
 
-| **General** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 3** | 42 | 17 | 4 | 13 | 10 | 4 | 17 | 10 | 13 | 18 | 6 |
+<div align="center">
 
-| **Equipment** | ![Steel Blade](https://github.com/user-attachments/assets/2adebfd7-ec12-4589-97b7-ce19d318be98) Steel Blade | ![Steel Lance](https://github.com/user-attachments/assets/75942ca5-6777-49f4-bf37-69c0fc5358ef) Steel Lance | ![Master Seal](https://github.com/user-attachments/assets/04fb6c6c-bc66-4c7e-827c-1a8d5735f6c1) Master Seal |
-|:-----|:-----|:-----|:-----|
+![Small_portrait_danomill_fe09](https://github.com/user-attachments/assets/02710c2d-f1d4-4416-8b8e-4f69995c5a17)\
+**Danomill**
+
+| **General** | **Lv 3** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 6 | 13 | 18 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 42 | 17 | 4 | 13 | 10 | 4 | 17 | 10 |
+
+| ![Steel Blade](https://github.com/user-attachments/assets/2adebfd7-ec12-4589-97b7-ce19d318be98) Steel Blade | ![Steel Lance](https://github.com/user-attachments/assets/75942ca5-6777-49f4-bf37-69c0fc5358ef) Steel Lance | ![Master Seal](https://github.com/user-attachments/assets/04fb6c6c-bc66-4c7e-827c-1a8d5735f6c1) Master Seal |
+|:-----|:-----|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -1617,9 +1868,9 @@ Mercenaries: 13 + 1 (Zihark, upon being recruited)
 **Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/364e79ef-1d6c-43c2-ad63-f4df862776e3) Mackoya\
 ![Z-Red](https://github.com/user-attachments/assets/c104a114-1904-4753-b57d-4ffa817b7292) Zihark (Can be recruited by talking to him with Lethe or Mordecai)\
-5x ![V-Red](https://github.com/user-attachments/assets/c7b763d9-ccba-45bd-bc7b-6fd9ac24871e) Vigilantes\
-1x Thief\
-27x Army
+![V-Red](https://github.com/user-attachments/assets/c7b763d9-ccba-45bd-bc7b-6fd9ac24871e) x5Vigilantes\
+x1 Thief\
+x27 Army
 
 #
 
@@ -1645,26 +1896,68 @@ When viewing the base conversation "Man": ![Laguzslayer](https://github.com/user
 
 **Boss**
 
-![Small_portrait_mackoya_fe09](https://github.com/user-attachments/assets/522b0c58-d2f7-4dfe-993a-588073b74f0e) Mackoya
+<table>
+<tr></tr>
+<tr><td>
 
-| **Paladin** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 5** | 35 | 13 | 5 | 14 | 13 | 5 | 14 | 12 | 11 | 35 | 9 |
+<div align="center">
 
-| **Equipment** | ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer | ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Iron Bow | ![Master Seal](https://github.com/user-attachments/assets/04fb6c6c-bc66-4c7e-827c-1a8d5735f6c1) Master Seal |
-|:-----|:-----|:-----|:-----|
+![Small_portrait_black_knight_fe09](https://github.com/user-attachments/assets/a2a28c4e-a4e3-424d-9a14-29865d66f3eb)\
+**Black Knight**
 
-![Small_portrait_black_knight_fe09](https://github.com/user-attachments/assets/a2a28c4e-a4e3-424d-9a14-29865d66f3eb) Black Knight
+| **General** | **Lv 20** |
+|:-----:|:-----:|
 
-| **General** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 20** | 60 | 30 | 17 | 30 | 27 | 11 | 30+5 | 22 | 13 | 18 | 6 |
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 6 | 13 | 18 |
 
-| **Equipment** | ![Alondite](https://github.com/user-attachments/assets/a5181959-37c9-46b5-b26e-778794711389) Alondite |
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 60 | 30 | 17 | 30 | 27 | 11 | 30 | 22 |
+
+| ![Alondite](https://github.com/user-attachments/assets/a5181959-37c9-46b5-b26e-778794711389) Alondite |
+|:-----|
+
+| ![Renewal](https://github.com/user-attachments/assets/3eecab16-e8b5-4f24-a469-4300ea4e268b) Renewal | ![Luna](https://github.com/user-attachments/assets/a6799bbf-9109-4221-b238-5335773b52b4) Luna |
 |:-----|:-----|
 
-| **Skills** | ![Renewal](https://github.com/user-attachments/assets/3eecab16-e8b5-4f24-a469-4300ea4e268b) Renewal | ![Luna](https://github.com/user-attachments/assets/a6799bbf-9109-4221-b238-5335773b52b4) Luna |
+</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_mackoya_fe09](https://github.com/user-attachments/assets/522b0c58-d2f7-4dfe-993a-588073b74f0e)\
+**Mackoya**
+
+| **Paladin** | **Lv 5** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 9 | 11 | 35 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 35 | 13 | 5 | 14 | 13 | 5 | 14 | 12 |
+
+| ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer | ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Iron Bow | ![Master Seal](https://github.com/user-attachments/assets/04fb6c6c-bc66-4c7e-827c-1a8d5735f6c1) Master Seal |
 |:-----|:-----|:-----|
+
+</td></tr>
+</table>
 
 #
 
