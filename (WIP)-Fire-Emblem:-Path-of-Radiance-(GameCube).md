@@ -547,7 +547,7 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 
 #
 
-**Reinforcements**\
+**Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) After defeating Boyd:\
 ![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil appears to the west
 
@@ -648,12 +648,12 @@ Clear the chapter in 3 turns or less: 200 BEXP (-10 EXP penalty for each extra t
 
 **Treasures**\
 If the tutorial is skipped: 4x ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword\
-![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) Building - ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
-![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) Building - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe
+![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) - ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
+![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) Myrmidon - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword
 
 #
 
@@ -742,14 +742,14 @@ Clear the chapter in 5 turns or less: 200 BEXP (-10 penalty for each extra turn)
 #
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau - ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) Myrmidon - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) Fighter - ![Steel Axe](https://github.com/user-attachments/assets/8961d63c-f098-4b89-8402-a254f6652d1c) Steel Axe
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) - ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) - ![Steel Axe](https://github.com/user-attachments/assets/8961d63c-f098-4b89-8402-a254f6652d1c) Steel Axe
 
 #
 
 **Ally Reinforcements**\
-![Reinforcement - Player](https://github.com/user-attachments/assets/9ade6a0f-fb70-4243-a244-f549a74c3ed2) Turn 3:
+![Reinforcement - Player](https://github.com/user-attachments/assets/9ade6a0f-fb70-4243-a244-f549a74c3ed2) Turn 3:\
 Titania, just a bit far from where player units begin.
 
 #
@@ -840,13 +840,13 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 #
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) Building - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
+![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti - ![Thief Band](https://github.com/user-attachments/assets/3881d7f7-c228-4846-93d5-a16dd267a903) Thief's Band (Available only if you've beaten the game once)\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) Bandit - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) Fighter - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
-![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) Myrmidon - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) - ![Thief Band](https://github.com/user-attachments/assets/3881d7f7-c228-4846-93d5-a16dd267a903) Thief's Band (Available only if you've beaten the game once)\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
+![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
 #
 
@@ -948,8 +948,8 @@ Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) (Maijin) - ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) (Soldier) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) - ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
 #
 
@@ -1037,11 +1037,11 @@ Mercenaries: 8 (Ike, Titania, Boyd, Oscar, Rhys, Shinon, Gatrie, Soren, Obligato
 #
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova: ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) Soldier: ![Torch](https://github.com/user-attachments/assets/321ceb96-9d9f-4c96-82df-b96fb9ea6872) Torch\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) Fighter: ![Hammer](https://github.com/user-attachments/assets/c7cbd707-7fa6-42e3-98fb-14cdb0500758) Hammer\
-![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) Sword Knight: ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary\
-![D - White](https://github.com/user-attachments/assets/7a50cb23-9621-4ccf-8426-80217e9f466a) Myrmidon: ![Iron Blade](https://github.com/user-attachments/assets/958bb1fe-9675-4ac8-8ecc-76bb23c742cc) Iron Blade
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) - ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Torch](https://github.com/user-attachments/assets/321ceb96-9d9f-4c96-82df-b96fb9ea6872) Torch\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) - ![Hammer](https://github.com/user-attachments/assets/c7cbd707-7fa6-42e3-98fb-14cdb0500758) Hammer\
+![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary\
+![D - White](https://github.com/user-attachments/assets/7a50cb23-9621-4ccf-8426-80217e9f466a) - ![Iron Blade](https://github.com/user-attachments/assets/958bb1fe-9675-4ac8-8ecc-76bb23c742cc) Iron Blade
 
 #
 
@@ -1168,9 +1168,9 @@ Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Soren, Rhys, Obligatory)
 Clear the chapter with Rhys alive: ![Mend](https://github.com/user-attachments/assets/795a6c5c-5f24-46e8-b272-e6463562670f) Mend
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Emil - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) Lance Knight - ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) Myrmidon - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
 
 #
 
@@ -1274,15 +1274,15 @@ Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, 
 #
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/0bf2eb4f-615d-4354-b217-f0d46e5dce3f) Chest - ![Armorslayer](https://github.com/user-attachments/assets/5539c3a3-5146-4bef-b147-deb7a137d76d) Armorslayer\
-![2-White](https://github.com/user-attachments/assets/57635474-afaa-4643-9f24-4c1a0c5bc8d7) Chest - ![Ward](https://github.com/user-attachments/assets/d1295674-dff3-4663-ad08-12211e2241f3) Ward\
-![3-White](https://github.com/user-attachments/assets/86de8e7a-abad-41eb-aa25-8dbb9a903a89) Chest - ![Miracle (Scroll)](https://github.com/user-attachments/assets/cfad76e5-b234-4073-9e52-a65434fd1496) Miracle
+![1-White](https://github.com/user-attachments/assets/0bf2eb4f-615d-4354-b217-f0d46e5dce3f) - ![Armorslayer](https://github.com/user-attachments/assets/5539c3a3-5146-4bef-b147-deb7a137d76d) Armorslayer\
+![2-White](https://github.com/user-attachments/assets/57635474-afaa-4643-9f24-4c1a0c5bc8d7) - ![Ward](https://github.com/user-attachments/assets/d1295674-dff3-4663-ad08-12211e2241f3) Ward\
+![3-White](https://github.com/user-attachments/assets/86de8e7a-abad-41eb-aa25-8dbb9a903a89) - ![Miracle (Scroll)](https://github.com/user-attachments/assets/cfad76e5-b234-4073-9e52-a65434fd1496) Miracle
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer - ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band (Available only if you've beaten the game once)\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) Soldier - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) Soldier - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
-![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) Mage - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire
+![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) - ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band (Available only if you've beaten the game once)\
+![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
+![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
+![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire
 
 #
 
@@ -1403,10 +1403,10 @@ Mercenaries: 6 + 1 (Ilyana, upon being recruited)
 #
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/01e499f3-424d-4ef7-846e-ba15eb358dc9) Kamura - ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band\
-![A-White](https://github.com/user-attachments/assets/3ab9bbae-4119-4ee8-9c3f-60068f9d3559) Archer - ![Longbow](https://github.com/user-attachments/assets/3967f55f-bcc0-499e-9701-a7de4aa826ce) Longbow\
-![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) Priest - ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
-![C-White](https://github.com/user-attachments/assets/544ea9cd-b1ab-423d-b24e-4ad413945697) Priest - ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
+![B-Red](https://github.com/user-attachments/assets/01e499f3-424d-4ef7-846e-ba15eb358dc9) - ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band\
+![A-White](https://github.com/user-attachments/assets/3ab9bbae-4119-4ee8-9c3f-60068f9d3559) - ![Longbow](https://github.com/user-attachments/assets/3967f55f-bcc0-499e-9701-a7de4aa826ce) Longbow\
+![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) - ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
+![C-White](https://github.com/user-attachments/assets/544ea9cd-b1ab-423d-b24e-4ad413945697) - ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
 
 #
 
@@ -1553,11 +1553,11 @@ Mercenaries: 8 + 2 (Mist and Rolf, recruited in the first turn) + 1 (Marcia, upo
 #
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) Building - ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore\
-![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) Building - ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
+![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) - ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore\
+![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) - ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) Kotaff - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll
+![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll
 
 #
 
@@ -1725,18 +1725,18 @@ Mercenaries: 9
 
 **Treasures**\
 Beginning of Chapter: 20.000 Gold\
-![1-White](https://github.com/user-attachments/assets/58e87a21-9fb3-4e43-9907-31a080bf363a) Chest - ![Javelin](https://github.com/user-attachments/assets/baefe8f9-a592-4e0f-8267-6586d73a462a) Javelin\
-![2-White](https://github.com/user-attachments/assets/5081be59-980f-4100-bceb-893a564f6590) Chest - ![Short Axe](https://github.com/user-attachments/assets/2d4d4aee-5d39-4c46-a508-ea83d27d499b) Short Axe\
-![3-White](https://github.com/user-attachments/assets/891e6a35-9be1-4113-a3c5-642035afe28d) Chest - ![Steel Lance](https://github.com/user-attachments/assets/09c58f5b-97ba-4951-9f56-98cc616ed76f) Steel Lance\
-![4 - White](https://github.com/user-attachments/assets/0128dd9f-7be3-41ec-9ca3-acbb48e93ddf) Chest - ![Counter (Scroll)](https://github.com/user-attachments/assets/4045810c-2298-4b71-9f16-62a2bb7169ba) Counter\
-![5 - White](https://github.com/user-attachments/assets/f7b6cbcb-4fed-4f66-9122-75a0132305e6) Chest - ![Statue Fragment](https://github.com/user-attachments/assets/19c25d19-7c47-4e41-b341-bd3d281f4123) Statue Fragment
+![1-White](https://github.com/user-attachments/assets/58e87a21-9fb3-4e43-9907-31a080bf363a) - ![Javelin](https://github.com/user-attachments/assets/baefe8f9-a592-4e0f-8267-6586d73a462a) Javelin\
+![2-White](https://github.com/user-attachments/assets/5081be59-980f-4100-bceb-893a564f6590) - ![Short Axe](https://github.com/user-attachments/assets/2d4d4aee-5d39-4c46-a508-ea83d27d499b) Short Axe\
+![3-White](https://github.com/user-attachments/assets/891e6a35-9be1-4113-a3c5-642035afe28d) - ![Steel Lance](https://github.com/user-attachments/assets/09c58f5b-97ba-4951-9f56-98cc616ed76f) Steel Lance\
+![4 - White](https://github.com/user-attachments/assets/0128dd9f-7be3-41ec-9ca3-acbb48e93ddf) - ![Counter (Scroll)](https://github.com/user-attachments/assets/4045810c-2298-4b71-9f16-62a2bb7169ba) Counter\
+![5 - White](https://github.com/user-attachments/assets/f7b6cbcb-4fed-4f66-9122-75a0132305e6) - ![Statue Fragment](https://github.com/user-attachments/assets/19c25d19-7c47-4e41-b341-bd3d281f4123) Statue Fragment
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/bea6535c-004b-41e2-ac42-3ed8db8c7f4c) Danomill - ![Master Seal](https://github.com/user-attachments/assets/c2d10ea9-6487-4bb3-ba18-58b1a83c5723) Master Seal\
-![A-White](https://github.com/user-attachments/assets/f38b4930-2559-4dd5-baff-e001e16a3651) Soldier - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
-![B-White](https://github.com/user-attachments/assets/8880fd4f-a578-4c43-be33-938534425915) Soldier - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
-![C-White](https://github.com/user-attachments/assets/9f5232d2-95c8-4131-8138-747aadfe6716) Soldier - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key\
-![D - White](https://github.com/user-attachments/assets/be6735cc-b1c6-413e-8e11-15ad09d0bc70) Archer - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key
+![B-Red](https://github.com/user-attachments/assets/bea6535c-004b-41e2-ac42-3ed8db8c7f4c) - ![Master Seal](https://github.com/user-attachments/assets/c2d10ea9-6487-4bb3-ba18-58b1a83c5723) Master Seal\
+![A-White](https://github.com/user-attachments/assets/f38b4930-2559-4dd5-baff-e001e16a3651) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
+![B-White](https://github.com/user-attachments/assets/8880fd4f-a578-4c43-be33-938534425915) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
+![C-White](https://github.com/user-attachments/assets/9f5232d2-95c8-4131-8138-747aadfe6716) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key\
+![D - White](https://github.com/user-attachments/assets/be6735cc-b1c6-413e-8e11-15ad09d0bc70) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key
 
 #
 
@@ -1744,7 +1744,7 @@ Beginning of Chapter: 20.000 Gold\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/d4a66e48-e770-4860-a114-489977411d2b) If one of the allied units are in the Soldier's attack range at the end of player's turn:\
 2x Soldiers, 1x Knight, 1x Archer, 2x Myrmidons South-West, near starting point;\
 2x Knights, 1x Soldier, 1x Mage East, near 2nd cage;\
-2x Knights, 3 Soldiers North, near escape point.
+2x Knights, 3x Soldiers North, near escape point.
 
 #
 
@@ -1868,20 +1868,20 @@ Mercenaries: 13 + 1 (Zihark, upon being recruited)
 **Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/364e79ef-1d6c-43c2-ad63-f4df862776e3) Mackoya\
 ![Z-Red](https://github.com/user-attachments/assets/c104a114-1904-4753-b57d-4ffa817b7292) Zihark (Can be recruited by talking to him with Lethe or Mordecai)\
-![V-Red](https://github.com/user-attachments/assets/c7b763d9-ccba-45bd-bc7b-6fd9ac24871e) x5Vigilantes\
-x1 Thief\
-x27 Army
+![V-Red](https://github.com/user-attachments/assets/c7b763d9-ccba-45bd-bc7b-6fd9ac24871e) 5x Vigilantes\
+1x Thief\
+27x Army
 
 #
 
 **Treasures**\
 When viewing the base conversation "Man": ![Laguzslayer](https://github.com/user-attachments/assets/75d3a7fa-8b32-416a-a518-a099beaf72c4) Laguzslayer\
-![1-White](https://github.com/user-attachments/assets/b8ff0b49-729f-4786-b3e0-01140f7edd96) Building: ![Dracoshield](https://github.com/user-attachments/assets/b1709ca7-bf3e-4164-a3f7-6ed5270f0c05) Dracoshield\
-![2-White](https://github.com/user-attachments/assets/86e29a1b-78c5-475e-9be1-7027555a6137) Building: ![Elwind](https://github.com/user-attachments/assets/b5189e28-08c3-4dbb-87d9-f099fd0cf6ef) Elwind\
-![3-White](https://github.com/user-attachments/assets/3054187b-5fd4-4d31-b52e-5bd9c91b17d4) Building: ![Killer Lance](https://github.com/user-attachments/assets/153fdd9a-2dc7-455e-9a4d-bf0d088deccf) Killer Lance
+![1-White](https://github.com/user-attachments/assets/b8ff0b49-729f-4786-b3e0-01140f7edd96) - ![Dracoshield](https://github.com/user-attachments/assets/b1709ca7-bf3e-4164-a3f7-6ed5270f0c05) Dracoshield\
+![2-White](https://github.com/user-attachments/assets/86e29a1b-78c5-475e-9be1-7027555a6137) - ![Elwind](https://github.com/user-attachments/assets/b5189e28-08c3-4dbb-87d9-f099fd0cf6ef) Elwind\
+![3-White](https://github.com/user-attachments/assets/3054187b-5fd4-4d31-b52e-5bd9c91b17d4) - ![Killer Lance](https://github.com/user-attachments/assets/153fdd9a-2dc7-455e-9a4d-bf0d088deccf) Killer Lance
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) Mackoya: ![Master Seal](https://github.com/user-attachments/assets/8b1e3817-d76d-450f-847a-3942e5ba0d28) Master Seal
+![B-Red](https://github.com/user-attachments/assets/5112b842-ecbe-4b82-b64a-676a7b9a49b0) - ![Master Seal](https://github.com/user-attachments/assets/8b1e3817-d76d-450f-847a-3942e5ba0d28) Master Seal
 
 #
 
@@ -2031,14 +2031,14 @@ Mercenaries: 10 + 1 (Jill, upon being recruited)
 #
 
 **Enemy Drops**\
-![A-White](https://github.com/user-attachments/assets/daea7f03-9d76-4645-93f5-746a73d5de82) Raven: ![Arms Scroll](https://github.com/user-attachments/assets/dcc7abf4-edeb-46fc-b6a0-cf0dbf837600) Arms Scroll\
-![B-White](https://github.com/user-attachments/assets/3e704aaf-67ae-478e-bb21-9f13b5724f63) Raven: ![Laguz Stone](https://github.com/user-attachments/assets/a8ab0dea-b5ad-4ccf-88e1-f01a0fa5fe78) Laguz Stone\
-![C-White](https://github.com/user-attachments/assets/12458caf-cc96-4150-80ac-9f5e7768d7e1) Raven: ![Secret Book](https://github.com/user-attachments/assets/25a4a939-2e54-428a-9533-93e68a7f4aa2) Secret Book\
-![D-White](https://github.com/user-attachments/assets/15f385b8-0190-492a-88ac-ad7c65d6d62a) Raven: ![Seraph Robe](https://github.com/user-attachments/assets/c8cd6412-2b1e-42e3-9b6b-781164fda445) Seraph Robe\
-![E-White](https://github.com/user-attachments/assets/bf9b6717-8296-443b-b270-942ec0cad10b) Raven: ![Coin](https://github.com/user-attachments/assets/f538c9d8-b26b-416d-aa64-a4b70893eefc) Coin\
-![F-White](https://github.com/user-attachments/assets/29212838-69d0-4dad-8f17-5b4d9d45a286) Raven: ![Coin](https://github.com/user-attachments/assets/1591e586-9abb-4b19-a4e5-d5b58741e371) Coin\
-![G-White](https://github.com/user-attachments/assets/4c2f7bb8-39a2-47fc-9861-6dd0b794621a) Raven: ![Secret Book](https://github.com/user-attachments/assets/76098eb4-1868-467a-9068-20db839b2eb0) Secret Book\
-![H-White](https://github.com/user-attachments/assets/cad69094-c294-48ac-bdc1-04dd18ab956b) Raven: ![Seraph Robe](https://github.com/user-attachments/assets/b96419ee-6c2f-45ca-bc76-b36690a067d3) Seraph Robe
+![A-White](https://github.com/user-attachments/assets/daea7f03-9d76-4645-93f5-746a73d5de82) - ![Arms Scroll](https://github.com/user-attachments/assets/dcc7abf4-edeb-46fc-b6a0-cf0dbf837600) Arms Scroll\
+![B-White](https://github.com/user-attachments/assets/3e704aaf-67ae-478e-bb21-9f13b5724f63) - ![Laguz Stone](https://github.com/user-attachments/assets/a8ab0dea-b5ad-4ccf-88e1-f01a0fa5fe78) Laguz Stone\
+![C-White](https://github.com/user-attachments/assets/12458caf-cc96-4150-80ac-9f5e7768d7e1) - ![Secret Book](https://github.com/user-attachments/assets/25a4a939-2e54-428a-9533-93e68a7f4aa2) Secret Book\
+![D-White](https://github.com/user-attachments/assets/15f385b8-0190-492a-88ac-ad7c65d6d62a) - ![Seraph Robe](https://github.com/user-attachments/assets/c8cd6412-2b1e-42e3-9b6b-781164fda445) Seraph Robe\
+![E-White](https://github.com/user-attachments/assets/bf9b6717-8296-443b-b270-942ec0cad10b) - ![Coin](https://github.com/user-attachments/assets/f538c9d8-b26b-416d-aa64-a4b70893eefc) Coin\
+![F-White](https://github.com/user-attachments/assets/29212838-69d0-4dad-8f17-5b4d9d45a286) - ![Coin](https://github.com/user-attachments/assets/1591e586-9abb-4b19-a4e5-d5b58741e371) Coin\
+![G-White](https://github.com/user-attachments/assets/4c2f7bb8-39a2-47fc-9861-6dd0b794621a) - ![Secret Book](https://github.com/user-attachments/assets/76098eb4-1868-467a-9068-20db839b2eb0) Secret Book\
+![H-White](https://github.com/user-attachments/assets/cad69094-c294-48ac-bdc1-04dd18ab956b) - ![Seraph Robe](https://github.com/user-attachments/assets/b96419ee-6c2f-45ca-bc76-b36690a067d3) Seraph Robe
 
 #
 
@@ -2163,18 +2163,18 @@ Mercenaries: 12 + 2 (Astride and Gatrie, upon being recruited)
 #
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/8f120863-df93-4722-9166-a523612c0145) Chest: ![Killer Bow](https://github.com/user-attachments/assets/76d1c95a-aeda-4ffc-aa4b-83dc44b65806) Killer Bow\
-![2-White](https://github.com/user-attachments/assets/b1930c2c-9e84-4c3a-bcfd-6260624d8e6b) Chest: ![Laguz Axe](https://github.com/user-attachments/assets/ebd11d31-4636-4d92-ae38-4e4ce74fa603) Laguz Axe\
-![3-White](https://github.com/user-attachments/assets/723d2d5b-c2be-4a1e-bcb3-4b9cf325d18a) Chest: ![Elfire Tome](https://github.com/user-attachments/assets/7e6394ea-fb8f-4449-b245-ad0b9e2c03b7) Elfire\
-![4-White](https://github.com/user-attachments/assets/192b5249-7daa-426f-90c4-2f5b3158bfe9) Chest: ![Longsword](https://github.com/user-attachments/assets/d26cae20-7a15-4a29-8f0b-7056a648a06a) Longsword\
-![5-White](https://github.com/user-attachments/assets/f9ce40b1-27df-4aff-a887-cd7ce2c8f701) Chest: ![Occult Scroll](https://github.com/user-attachments/assets/83757d49-87e2-40d1-9d78-7b9a14d4185f) Occult Scroll\
-![6-White](https://github.com/user-attachments/assets/3d5f69b1-4315-4e15-81ca-8070c6262ac4) Chest: ![Energy Drop](https://github.com/user-attachments/assets/422c4486-93a8-4b76-a771-a933639c658c) Energy Drop\
-![7-White](https://github.com/user-attachments/assets/05b286fa-582f-42bc-963e-8e490d9fdf32) Chest: ![Speedwing](https://github.com/user-attachments/assets/3d64d912-2f5a-4881-93b5-04559c02e1b3) Speedwing
+![1-White](https://github.com/user-attachments/assets/8f120863-df93-4722-9166-a523612c0145) - ![Killer Bow](https://github.com/user-attachments/assets/76d1c95a-aeda-4ffc-aa4b-83dc44b65806) Killer Bow\
+![2-White](https://github.com/user-attachments/assets/b1930c2c-9e84-4c3a-bcfd-6260624d8e6b) - ![Laguz Axe](https://github.com/user-attachments/assets/ebd11d31-4636-4d92-ae38-4e4ce74fa603) Laguz Axe\
+![3-White](https://github.com/user-attachments/assets/723d2d5b-c2be-4a1e-bcb3-4b9cf325d18a) - ![Elfire Tome](https://github.com/user-attachments/assets/7e6394ea-fb8f-4449-b245-ad0b9e2c03b7) Elfire\
+![4-White](https://github.com/user-attachments/assets/192b5249-7daa-426f-90c4-2f5b3158bfe9) - ![Longsword](https://github.com/user-attachments/assets/d26cae20-7a15-4a29-8f0b-7056a648a06a) Longsword\
+![5-White](https://github.com/user-attachments/assets/f9ce40b1-27df-4aff-a887-cd7ce2c8f701) - ![Occult Scroll](https://github.com/user-attachments/assets/83757d49-87e2-40d1-9d78-7b9a14d4185f) Occult Scroll\
+![6-White](https://github.com/user-attachments/assets/3d5f69b1-4315-4e15-81ca-8070c6262ac4) - ![Energy Drop](https://github.com/user-attachments/assets/422c4486-93a8-4b76-a771-a933639c658c) Energy Drop\
+![7-White](https://github.com/user-attachments/assets/05b286fa-582f-42bc-963e-8e490d9fdf32) - ![Speedwing](https://github.com/user-attachments/assets/3d64d912-2f5a-4881-93b5-04559c02e1b3) Speedwing
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/8e563b18-ff95-4e36-9c08-5e62d2a90acd) Norris: ![Longbow](https://github.com/user-attachments/assets/daeef958-7770-4987-8bc9-e60ff630d4bd) Longbow\
-![A-White](https://github.com/user-attachments/assets/4f28d1b2-b212-4629-9248-55f31fe350e7) Raven: ![Coin](https://github.com/user-attachments/assets/6d3fd5a5-5024-465d-80bd-6bde30fab43c) Coin\
-![B-White](https://github.com/user-attachments/assets/a15da5b1-f08f-487f-822e-8b3214ab4199) Raven: ![Coin](https://github.com/user-attachments/assets/13528951-04d3-4810-b557-18300da04877) Coin
+![B-Red](https://github.com/user-attachments/assets/8e563b18-ff95-4e36-9c08-5e62d2a90acd) - ![Longbow](https://github.com/user-attachments/assets/daeef958-7770-4987-8bc9-e60ff630d4bd) Longbow\
+![A-White](https://github.com/user-attachments/assets/4f28d1b2-b212-4629-9248-55f31fe350e7) - ![Coin](https://github.com/user-attachments/assets/6d3fd5a5-5024-465d-80bd-6bde30fab43c) Coin\
+![B-White](https://github.com/user-attachments/assets/a15da5b1-f08f-487f-822e-8b3214ab4199) - ![Coin](https://github.com/user-attachments/assets/13528951-04d3-4810-b557-18300da04877) Coin
 
 #
 
@@ -2319,15 +2319,15 @@ Mercenaries: 13 + 1 (Makalov, upon being recruited)
 #
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/e3ccd59c-b797-46f5-835f-1beed01c54f3) Building: ![Spirit Dust](https://github.com/user-attachments/assets/fa3b02fd-798c-4228-94f9-8d7958e0443f) Spirit Dust\
-![2-White](https://github.com/user-attachments/assets/afafaec2-a934-4fac-b6d8-120bb79adcfd) Building: ![Vantage (Skill)](https://github.com/user-attachments/assets/e4c4cc45-99fa-4bed-acf0-a0f3452357b5) Vantage\
-![3-White](https://github.com/user-attachments/assets/ab9af707-7714-4e02-bfcb-ed446287de8a) Building: ![Secret Book](https://github.com/user-attachments/assets/8024ff32-413d-43db-8380-c615cfae3c71) Secret Book
+![1-White](https://github.com/user-attachments/assets/e3ccd59c-b797-46f5-835f-1beed01c54f3) - ![Spirit Dust](https://github.com/user-attachments/assets/fa3b02fd-798c-4228-94f9-8d7958e0443f) Spirit Dust\
+![2-White](https://github.com/user-attachments/assets/afafaec2-a934-4fac-b6d8-120bb79adcfd) - ![Vantage (Skill)](https://github.com/user-attachments/assets/e4c4cc45-99fa-4bed-acf0-a0f3452357b5) Vantage\
+![3-White](https://github.com/user-attachments/assets/ab9af707-7714-4e02-bfcb-ed446287de8a) - ![Secret Book](https://github.com/user-attachments/assets/8024ff32-413d-43db-8380-c615cfae3c71) Secret Book
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/a69e2e62-dce1-4c3d-b01a-05d461375f91) Gashilama: ![Killer Axe](https://github.com/user-attachments/assets/e8d086b5-ad13-492c-a1bb-c1b61b254a33) Killer Axe\
-![M-Red](https://github.com/user-attachments/assets/4d301fd5-9c5c-4b64-aede-091120ad6aa8) Makalov: ![Red Gem](https://github.com/user-attachments/assets/dbe8675f-740c-40cc-92c1-8e924692f101) Red Gem (If you kill him)\
-![A-White](https://github.com/user-attachments/assets/6dbac436-cc90-4c57-8893-b776f4e3687a) Lance Knight: ![Laguz Lance](https://github.com/user-attachments/assets/39748a97-bd3a-4d55-9bf3-f9591b965e53) Laguz Lance\
-![B-White](https://github.com/user-attachments/assets/b89fe5bd-0cc2-445f-b747-1ff784c0d9f7) Archer: ![Laguz Bow](https://github.com/user-attachments/assets/74074d52-85ba-410b-a398-1a4f0e126f3d) Laguz Bow
+![B-Red](https://github.com/user-attachments/assets/a69e2e62-dce1-4c3d-b01a-05d461375f91) - ![Killer Axe](https://github.com/user-attachments/assets/e8d086b5-ad13-492c-a1bb-c1b61b254a33) Killer Axe\
+![M-Red](https://github.com/user-attachments/assets/4d301fd5-9c5c-4b64-aede-091120ad6aa8) - ![Red Gem](https://github.com/user-attachments/assets/dbe8675f-740c-40cc-92c1-8e924692f101) Red Gem (If you kill him)\
+![A-White](https://github.com/user-attachments/assets/6dbac436-cc90-4c57-8893-b776f4e3687a) - ![Laguz Lance](https://github.com/user-attachments/assets/39748a97-bd3a-4d55-9bf3-f9591b965e53) Laguz Lance\
+![B-White](https://github.com/user-attachments/assets/b89fe5bd-0cc2-445f-b747-1ff784c0d9f7) - ![Laguz Bow](https://github.com/user-attachments/assets/74074d52-85ba-410b-a398-1a4f0e126f3d) Laguz Bow
 
 #
 
@@ -2419,16 +2419,16 @@ Mercenaries: 14
 
 **Treasures**\
 All Treasures requires any unit to step on the designated zone of the items for a chance to find them. Thieves/Assassins are guaranteed to find them.\
-![1-White](https://github.com/user-attachments/assets/256a2207-b3af-4016-9b4b-8a66afd94170) Sand: ![Coin](https://github.com/user-attachments/assets/5ad3dea9-f7e8-4739-9b8f-84d16e0aa017) Coin\
-![2-White](https://github.com/user-attachments/assets/a2716a52-f628-44e6-bbcd-096aa353e590) Sand: ![Guard (Scroll)](https://github.com/user-attachments/assets/d7994bc9-1791-436f-a61e-ff2ff77783af) Guard\
-![3-White](https://github.com/user-attachments/assets/11b31090-eb8d-431a-bfe9-a2faa191779c) Sand: ![Silver Blade](https://github.com/user-attachments/assets/263efb7e-79db-4eb0-8f28-6c0e85089914) Silver Blade\
-![4-White](https://github.com/user-attachments/assets/fb003a07-a2d9-4bb2-8a49-be0961355d57) Sand: ![Coin](https://github.com/user-attachments/assets/66b9649b-3d1c-4057-bffa-4a2ee0f312e0) Coin\
-![5-White](https://github.com/user-attachments/assets/4c879630-5e25-4f85-91d8-e258c123b710) Sand: ![Shine](https://github.com/user-attachments/assets/6a2717a1-f892-469f-bac8-b71d22034ce5) Shine\
-![6-White](https://github.com/user-attachments/assets/75499a2b-7237-4b4b-9d96-6d027be59020) Sand: ![Physic](https://github.com/user-attachments/assets/9bd3bc4f-30f1-483a-b17e-8ed58a890f7c) Physic\
-![7-White](https://github.com/user-attachments/assets/468dac9f-b2f5-4149-9b8b-14115353e4c7) Sand: ![Boots](https://github.com/user-attachments/assets/2f8bcb33-0473-4070-88a8-207c0df51657) Boots\
-![8-White](https://github.com/user-attachments/assets/636a9681-b8ac-447e-97c9-0b16e187d223) Sand: ![Statue Fragment](https://github.com/user-attachments/assets/fab0f634-0a13-4ea3-a3e0-4aca01df27fa) Statue Fragment\
-![9-White](https://github.com/user-attachments/assets/a825824a-a9f3-488d-924d-65fc6ed39201) Sand: ![White Gem](https://github.com/user-attachments/assets/ab088880-018f-45bc-9b58-30e3442367c6) White Gem\
-![S-Green](https://github.com/user-attachments/assets/ebe21971-f5bc-4201-aff1-939a5e28e767) Sand: ![Vague Katti](https://github.com/user-attachments/assets/29003714-b848-414f-a804-5b4ab3876d96) Vague Katti (if anyone besides Lethe or Mordecai walks on this tile)
+![1-White](https://github.com/user-attachments/assets/256a2207-b3af-4016-9b4b-8a66afd94170) - ![Coin](https://github.com/user-attachments/assets/5ad3dea9-f7e8-4739-9b8f-84d16e0aa017) Coin\
+![2-White](https://github.com/user-attachments/assets/a2716a52-f628-44e6-bbcd-096aa353e590) - ![Guard (Scroll)](https://github.com/user-attachments/assets/d7994bc9-1791-436f-a61e-ff2ff77783af) Guard\
+![3-White](https://github.com/user-attachments/assets/11b31090-eb8d-431a-bfe9-a2faa191779c) - ![Silver Blade](https://github.com/user-attachments/assets/263efb7e-79db-4eb0-8f28-6c0e85089914) Silver Blade\
+![4-White](https://github.com/user-attachments/assets/fb003a07-a2d9-4bb2-8a49-be0961355d57) - ![Coin](https://github.com/user-attachments/assets/66b9649b-3d1c-4057-bffa-4a2ee0f312e0) Coin\
+![5-White](https://github.com/user-attachments/assets/4c879630-5e25-4f85-91d8-e258c123b710) - ![Shine](https://github.com/user-attachments/assets/6a2717a1-f892-469f-bac8-b71d22034ce5) Shine\
+![6-White](https://github.com/user-attachments/assets/75499a2b-7237-4b4b-9d96-6d027be59020) - ![Physic](https://github.com/user-attachments/assets/9bd3bc4f-30f1-483a-b17e-8ed58a890f7c) Physic\
+![7-White](https://github.com/user-attachments/assets/468dac9f-b2f5-4149-9b8b-14115353e4c7) - ![Boots](https://github.com/user-attachments/assets/2f8bcb33-0473-4070-88a8-207c0df51657) Boots\
+![8-White](https://github.com/user-attachments/assets/636a9681-b8ac-447e-97c9-0b16e187d223) - ![Statue Fragment](https://github.com/user-attachments/assets/fab0f634-0a13-4ea3-a3e0-4aca01df27fa) Statue Fragment\
+![9-White](https://github.com/user-attachments/assets/a825824a-a9f3-488d-924d-65fc6ed39201) - ![White Gem](https://github.com/user-attachments/assets/ab088880-018f-45bc-9b58-30e3442367c6) White Gem\
+![S-Green](https://github.com/user-attachments/assets/ebe21971-f5bc-4201-aff1-939a5e28e767) - ![Vague Katti](https://github.com/user-attachments/assets/29003714-b848-414f-a804-5b4ab3876d96) Vague Katti (if anyone besides Lethe or Mordecai walks on this tile)
 
 #
 
@@ -2547,18 +2547,18 @@ Mercenaries: 11 + 1 (Devdan, upon being recruited)
 
 **Treasures**\
 When viewing the base conversation "Stefan", and selecting "Yes": ![Occult Scroll](https://github.com/user-attachments/assets/2d8f48bf-a69c-43aa-8707-233c7b4fcaf6) Occult Scroll (Only available if Stefan was recruited in the previous chapter)\
-![1-White](https://github.com/user-attachments/assets/dff480fd-0e4b-49a5-9a38-abe52b449b8f) Chest: ![Silver Lance](https://github.com/user-attachments/assets/73bc5034-0074-4260-b198-73f940b142a3) Silver Lance\
-![2-White](https://github.com/user-attachments/assets/ef21181f-cc91-4da7-a317-7f294c1844e9) Chest: ![Ashera Icon](https://github.com/user-attachments/assets/d90ba9df-0889-459e-a32e-5668f75a5408) Ashera Icon\
-![3-White](https://github.com/user-attachments/assets/32d87efe-90bc-4393-b63a-907d3882b656) Chest: ![Full Guard](https://github.com/user-attachments/assets/2d061fd6-bf9b-48c5-b704-9bb3eabf416a) Full Guard\
-![4-White](https://github.com/user-attachments/assets/91e7f921-e999-486e-a6dd-86c6db465127) Chest: ![Dracoshield](https://github.com/user-attachments/assets/16d53bf1-045e-4c2f-b212-896bd0bbaec3) Dracoshield\
-![5-White](https://github.com/user-attachments/assets/2c5bd64c-581e-4b0e-a44c-78e131982e1e) Chest: ![Bolting](https://github.com/user-attachments/assets/be549692-d897-4b85-8f45-223b45f81d49) Bolting\
-![6-White](https://github.com/user-attachments/assets/d76c868d-48ab-40e8-bdca-4194f385140c) Chest: ![Physic](https://github.com/user-attachments/assets/8302b0f7-0542-455f-83d3-123cf05b0e7f) Physic
+![1-White](https://github.com/user-attachments/assets/dff480fd-0e4b-49a5-9a38-abe52b449b8f) - ![Silver Lance](https://github.com/user-attachments/assets/73bc5034-0074-4260-b198-73f940b142a3) Silver Lance\
+![2-White](https://github.com/user-attachments/assets/ef21181f-cc91-4da7-a317-7f294c1844e9) - ![Ashera Icon](https://github.com/user-attachments/assets/d90ba9df-0889-459e-a32e-5668f75a5408) Ashera Icon\
+![3-White](https://github.com/user-attachments/assets/32d87efe-90bc-4393-b63a-907d3882b656) - ![Full Guard](https://github.com/user-attachments/assets/2d061fd6-bf9b-48c5-b704-9bb3eabf416a) Full Guard\
+![4-White](https://github.com/user-attachments/assets/91e7f921-e999-486e-a6dd-86c6db465127) - ![Dracoshield](https://github.com/user-attachments/assets/16d53bf1-045e-4c2f-b212-896bd0bbaec3) Dracoshield\
+![5-White](https://github.com/user-attachments/assets/2c5bd64c-581e-4b0e-a44c-78e131982e1e) - ![Bolting](https://github.com/user-attachments/assets/be549692-d897-4b85-8f45-223b45f81d49) Bolting\
+![6-White](https://github.com/user-attachments/assets/d76c868d-48ab-40e8-bdca-4194f385140c) - ![Physic](https://github.com/user-attachments/assets/8302b0f7-0542-455f-83d3-123cf05b0e7f) Physic
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f5c3b78e-dbdc-4125-a987-41165b3174e7) Kimaarsi: ![Spear](https://github.com/user-attachments/assets/d727700a-0e02-42ae-a810-8581ae232782) Spear\
-![A-White](https://github.com/user-attachments/assets/f2d85723-033c-4b1a-81c3-2859dc698205) Mage: ![Gamble (Scroll)](https://github.com/user-attachments/assets/06e18a33-c892-419c-af30-822aa8887606) Gamble\
-![B-White](https://github.com/user-attachments/assets/1fb7e34a-058f-4151-b874-b2d9668abcfc) Halberdier: ![Chest Key](https://github.com/user-attachments/assets/7ebedfb9-e2ef-412b-88d1-92312587bc16) Chest Key\
-![C-White](https://github.com/user-attachments/assets/98dc796c-dfc3-4c23-a1af-c2e949ae8c75) Archer: ![Chest Key](https://github.com/user-attachments/assets/8efc3bc6-f13e-45a1-b265-9119ee39c99b) Chest Key
+![B-Red](https://github.com/user-attachments/assets/f5c3b78e-dbdc-4125-a987-41165b3174e7) - ![Spear](https://github.com/user-attachments/assets/d727700a-0e02-42ae-a810-8581ae232782) Spear\
+![A-White](https://github.com/user-attachments/assets/f2d85723-033c-4b1a-81c3-2859dc698205) - ![Gamble (Scroll)](https://github.com/user-attachments/assets/06e18a33-c892-419c-af30-822aa8887606) Gamble\
+![B-White](https://github.com/user-attachments/assets/1fb7e34a-058f-4151-b874-b2d9668abcfc) - ![Chest Key](https://github.com/user-attachments/assets/7ebedfb9-e2ef-412b-88d1-92312587bc16) Chest Key\
+![C-White](https://github.com/user-attachments/assets/98dc796c-dfc3-4c23-a1af-c2e949ae8c75) - ![Chest Key](https://github.com/user-attachments/assets/8efc3bc6-f13e-45a1-b265-9119ee39c99b) Chest Key
 
 #
 
@@ -2655,28 +2655,28 @@ Clear the chapter: 150 BEXP
 Mercenaries: 10
 
 **Enemy**\
-x14 Army
+14x Army
 
 #
 
 **Enemy Drops**\
-![A-White](https://github.com/user-attachments/assets/34be077e-fedc-48f2-b94e-c8d952c3a544) Fighter: ![Antitoxin](https://github.com/user-attachments/assets/a4442568-197b-4eb6-985d-8925a52c2ce4) Antitoxin\
-![B-White](https://github.com/user-attachments/assets/41f9a391-9818-4667-aade-c9573ea74697) Halberdier: ![Killer Lance](https://github.com/user-attachments/assets/9a64727e-a424-4883-8d20-28dba67f48e1) Killer Lance\
-![C-White](https://github.com/user-attachments/assets/51d58cef-4647-4976-89bd-ec752b8f1d5c) Fighter: ![Hand Axe](https://github.com/user-attachments/assets/7f961494-a4e1-4427-9aaf-6d31b6b06ef5) Hand Axe
+![A-White](https://github.com/user-attachments/assets/34be077e-fedc-48f2-b94e-c8d952c3a544) - ![Antitoxin](https://github.com/user-attachments/assets/a4442568-197b-4eb6-985d-8925a52c2ce4) Antitoxin\
+![B-White](https://github.com/user-attachments/assets/41f9a391-9818-4667-aade-c9573ea74697) - ![Killer Lance](https://github.com/user-attachments/assets/9a64727e-a424-4883-8d20-28dba67f48e1) Killer Lance\
+![C-White](https://github.com/user-attachments/assets/51d58cef-4647-4976-89bd-ec752b8f1d5c) - ![Hand Axe](https://github.com/user-attachments/assets/7f961494-a4e1-4427-9aaf-6d31b6b06ef5) Hand Axe
 
 #
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/4f686eb1-1a2d-463f-bd26-57d9ed5fcc5b) Turn 3:\
-x3 Myrmidons, where the player units are initially deployed.
+3x Myrmidons, where the player units are initially deployed.
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/574951ea-5265-459d-98af-7f7c2bd71580) Turn 4:\
-x1 Myrmidon, x1 Archer, to the left, next to the swamp;\
-x1 Fighter,  to the top of the map;\
-x1 Fighter, x1 Myrmidon, close to the player unit's starting point.
+1x Myrmidon, 1x Archer, to the left, next to the swamp;\
+1x Fighter,  to the top of the map;\
+1x Fighter, 1x Myrmidon, close to the player unit's starting point.
 
 ![Reinforcement - Red](https://github.com/user-attachments/assets/531f5483-2f76-4592-902d-dd406227a855) Turn 6:\
-x2 Myrmidon, x1 Fighter, near the Halberdier.
+2x Myrmidon, 1x Fighter, near the Halberdier.
 
 #
 
@@ -2717,25 +2717,25 @@ Clear the chapter: 150 BEXP
 Mercenaries: 10 + 2 (Reinforcement Stage 2)
 
 **Enemy**\
-x20 Army
+20x Army
 
 #
 
 **Enemy Drops**\
-![A-White](https://github.com/user-attachments/assets/0be4ddef-f20f-42a1-b6e2-84c6cde12aaf) Axe Knight: ![Poleaxe](https://github.com/user-attachments/assets/5cc6e87e-a152-4e2c-922f-c4bf602264f6) Poleaxe
+![A-White](https://github.com/user-attachments/assets/0be4ddef-f20f-42a1-b6e2-84c6cde12aaf) - ![Poleaxe](https://github.com/user-attachments/assets/5cc6e87e-a152-4e2c-922f-c4bf602264f6) Poleaxe
 
 #
 
 **Ally Reinforcement**\
 ![Reinforcement - Player](https://github.com/user-attachments/assets/737c8881-7454-4ccc-a855-6e43bce2e406) Turn 3:\
-x2 Player Units (must be chosen at the beginning of the chapter, otherwise none will appear)
+2x Player Units (must be chosen at the beginning of the chapter, otherwise none will appear)
 
 **Enemy Reinforcement**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/a9c25bcd-bc59-4a0e-9d3c-097edef3aad0) When crossing the yellow line:\
-x2 Soldiers, to the left;
+2x Soldiers, to the left;
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/b0cbf390-d946-4e4b-91da-bff7f880706b) When crossing the orange line:\
-x1 Lance Knight, x1 Sword Knight, near the Wyvern Rider at the top of the map;
+1x Lance Knight, 1x Sword Knight, near the Wyvern Rider at the top of the map;
 
 #
 
@@ -2772,38 +2772,38 @@ Clear the chapter: 150 BEXP
 Mercenaries: 10 + 2 (Reinforcement Stage 2) + 2 (Reinforcement Stage 3)
 
 **Enemy**\
-x25 Army
+25x Army
 
 #
 
 **Enemy Drops**\
-![A-White](https://github.com/user-attachments/assets/bc17b821-4522-4af8-b912-a662c440a32f) Mage: ![Elfire Tome](https://github.com/user-attachments/assets/1b43ea49-aaf1-4608-bfdd-c2e11caf0a61) Elfire\
-![B-White](https://github.com/user-attachments/assets/ef1ff233-70af-4b7b-b3ca-010a7c304939) Priest: ![Mend](https://github.com/user-attachments/assets/59490c38-4f69-4955-a625-8850d1103d9e) Mend
+![A-White](https://github.com/user-attachments/assets/bc17b821-4522-4af8-b912-a662c440a32f) - ![Elfire Tome](https://github.com/user-attachments/assets/1b43ea49-aaf1-4608-bfdd-c2e11caf0a61) Elfire\
+![B-White](https://github.com/user-attachments/assets/ef1ff233-70af-4b7b-b3ca-010a7c304939) - ![Mend](https://github.com/user-attachments/assets/59490c38-4f69-4955-a625-8850d1103d9e) Mend
 
 #
 
 **Ally Reinforcements**\
 ![Reinforcement - Player](https://github.com/user-attachments/assets/b5bc8783-4cd7-4be8-88d7-7c58a752fc4b) Turn 3:\
-x2 Player Units (must be chosen at the beginning of the chapter, otherwise none will appear)
+2x Player Units (must be chosen at the beginning of the chapter, otherwise none will appear)
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/62ba25fa-2240-4d62-8e06-8f606c21ba1e) Turn 2:\
-x2 Mages, x1 Soldier;
+2x Mages, 1x Soldier;
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/2059689f-b161-4bce-9312-a3f34f3fde58) Turn 3:\
-x2 Myrmidon, x1 Soldier;
+2x Myrmidon, 1x Soldier;
 
 ![Reinforcement - Red](https://github.com/user-attachments/assets/60fa6e63-101d-4e5c-ad9a-73cf16281c5b) Turn 5:\
-x3 Lance Knights;
+3x Lance Knights;
 
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/7768efd3-f306-45a5-8a6b-05377adfd377) Turn 7:\
-x1 Archer, x2 Soldiers;
+1x Archer, 2x Soldiers;
 
 ![Reinforcement - Blue](https://github.com/user-attachments/assets/649c6496-4fe0-4c6d-aecb-5c31ff348dcf) Turn 8:\
-x2 Soldiers;
+2x Soldiers;
 
 ![Reinforcement - Teal](https://github.com/user-attachments/assets/a92cffca-75fb-4ee2-ab28-c35b0d068475) Turn 9:\
-x2 Soldiers;
+2x Soldiers;
 
 ![Reinforcement - Mustard](https://github.com/user-attachments/assets/aa61d3c2-02b2-469c-bb93-9e94f272ff30) When crossing the mustard line:\
 1x Soldier, 1x Mage;
@@ -2812,10 +2812,10 @@ x2 Soldiers;
 1x Myrmidon;
 
 ![Reinforcement - Pink](https://github.com/user-attachments/assets/100974b8-b5e0-4903-8cef-8f9007a7c8cf) When crossing the pink line:\
-x2 Fighters;
+2x Fighters;
 
 ![Reinforcement - Fuchsia](https://github.com/user-attachments/assets/05ae38ee-f191-4a5b-8afe-f83779a0c442) When crossing the fuchsia line:\
-x2 Mages.
+2x Mages.
 
 #
 
@@ -2852,15 +2852,15 @@ Clear the chapter: 150 BEXP
 Mercenaries: 10 + 2 (Reinforcement Stage 2) + 2 (Reinforcement Stage 3) + 2 (Reinforcement Stage 4)
 
 **Enemy**\
-x27 Army
+27x Army
 
 #
 
 **Enemey Drops**\
-![B-Red](https://github.com/user-attachments/assets/bb3b2f6d-c5cd-4902-bc37-777685377e4e) Oliver: ![Nosferatu](https://github.com/user-attachments/assets/75aa975a-a496-4f7a-b2f1-4a29cbfbdfac) Nosferatu\
-![A-White](https://github.com/user-attachments/assets/0c337745-d069-4028-a6f2-4780791c0757) Sword Knight: ![Iron Blade](https://github.com/user-attachments/assets/7f4b6c49-9cee-494a-b551-c6b4cc3b700c) Iron Blade\
-![B-White](https://github.com/user-attachments/assets/404d4ad0-a456-4424-93bb-ce701e2a79a8) Halberdier: ![Adept (Scroll)](https://github.com/user-attachments/assets/9c0f1c34-3d8b-4ac1-a053-f6453704b98c) Adept\
-![C-White](https://github.com/user-attachments/assets/e4e36c30-9cf4-4804-a48d-1a6011dd06b6) Sword Knight: ![Armorslayer](https://github.com/user-attachments/assets/df30cdc4-e5cd-4a47-87aa-e578a66e5cd3) Armorslayer
+![B-Red](https://github.com/user-attachments/assets/bb3b2f6d-c5cd-4902-bc37-777685377e4e) - ![Nosferatu](https://github.com/user-attachments/assets/75aa975a-a496-4f7a-b2f1-4a29cbfbdfac) Nosferatu\
+![A-White](https://github.com/user-attachments/assets/0c337745-d069-4028-a6f2-4780791c0757) - ![Iron Blade](https://github.com/user-attachments/assets/7f4b6c49-9cee-494a-b551-c6b4cc3b700c) Iron Blade\
+![B-White](https://github.com/user-attachments/assets/404d4ad0-a456-4424-93bb-ce701e2a79a8) - ![Adept (Scroll)](https://github.com/user-attachments/assets/9c0f1c34-3d8b-4ac1-a053-f6453704b98c) Adept\
+![C-White](https://github.com/user-attachments/assets/e4e36c30-9cf4-4804-a48d-1a6011dd06b6) - ![Armorslayer](https://github.com/user-attachments/assets/df30cdc4-e5cd-4a47-87aa-e578a66e5cd3) Armorslayer
 
 #
 
@@ -2870,10 +2870,10 @@ x27 Army
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/aa684d8d-9865-4593-9850-75cbfb587e4f) Turn 6:\
-x3 Bow Knights, x1 Paladin, where the Player Units begin;
+3x Bow Knights, 1x Paladin, where the Player Units begin;
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/95e10f84-8c5f-4b07-b9fb-da7c77f8dfc1) When crossing the green line:\
-x1 Lance Knight, x2 Sword Knights, x1 Paladin, close to the boss.
+1x Lance Knight, 2x Sword Knights, 1x Paladin, close to the boss.
 
 #
 
@@ -2946,35 +2946,35 @@ Army: 13 (If you choose "Allow to Join", Reyson, Ulki, and Janaff will join you)
 **Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/3011f0f4-c9c9-4284-897b-b6ca3bed3c60) Kayachey\
 ![S-Red](https://github.com/user-attachments/assets/88845777-2319-4431-89e1-74352a9beb51) Shinon (to recruit him, you need to have Rolf talk to him, then defeat him with Ike)\
-Army: 22
+22x Army
 
 #
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/adf668c1-c684-4f75-b9e1-517df308f926) Chest: ![Recover](https://github.com/user-attachments/assets/6f4af42f-24b5-4ce3-98a3-2570883cf336) Recover\
-![2-White](https://github.com/user-attachments/assets/7ea4391a-6780-4b14-aa1f-8cde9c92f9fa) Chest: ![Silence](https://github.com/user-attachments/assets/53098a6d-ae50-407c-a496-f5046935334a) Silence\
-![3-White](https://github.com/user-attachments/assets/0032e938-6cd1-4643-b356-1edfefc394da) Chest: ![Wrath (Scroll)](https://github.com/user-attachments/assets/b55c790d-dd58-48b1-a1ca-000bd9a7174e) Wrath
+![1-White](https://github.com/user-attachments/assets/adf668c1-c684-4f75-b9e1-517df308f926) - ![Recover](https://github.com/user-attachments/assets/6f4af42f-24b5-4ce3-98a3-2570883cf336) Recover\
+![2-White](https://github.com/user-attachments/assets/7ea4391a-6780-4b14-aa1f-8cde9c92f9fa) - ![Silence](https://github.com/user-attachments/assets/53098a6d-ae50-407c-a496-f5046935334a) Silence\
+![3-White](https://github.com/user-attachments/assets/0032e938-6cd1-4643-b356-1edfefc394da) - ![Wrath (Scroll)](https://github.com/user-attachments/assets/b55c790d-dd58-48b1-a1ca-000bd9a7174e) Wrath
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/3011f0f4-c9c9-4284-897b-b6ca3bed3c60) Kayachey: ![Tornado](https://github.com/user-attachments/assets/3a9add6a-bf4f-4da4-a721-50dfe67836f9) Tornado\
-![S-Red](https://github.com/user-attachments/assets/88845777-2319-4431-89e1-74352a9beb51) Shinon: ![Brave Bow](https://github.com/user-attachments/assets/006a1363-17d8-43e3-839f-3f975a3dfc33) Brave Bow (you'll get this whether you fulfill the requirement to recruit him or not)\
-![A-White](https://github.com/user-attachments/assets/eb062c65-795d-4e6d-9fdd-240466ab61d7) Knight: ![Knight Kiler](https://github.com/user-attachments/assets/6c911fdf-2960-452c-8c01-cd2d4424394e) Knight Killer\
-![B-White](https://github.com/user-attachments/assets/62e46975-24ea-4547-a9f2-2abdc673bcd9) Sage: ![Shade (Scroll)](https://github.com/user-attachments/assets/86a67b07-42cb-4c0e-9cc4-7dc0eb48f993) Shade
+![B-Red](https://github.com/user-attachments/assets/3011f0f4-c9c9-4284-897b-b6ca3bed3c60) - ![Tornado](https://github.com/user-attachments/assets/3a9add6a-bf4f-4da4-a721-50dfe67836f9) Tornado\
+![S-Red](https://github.com/user-attachments/assets/88845777-2319-4431-89e1-74352a9beb51) - ![Brave Bow](https://github.com/user-attachments/assets/006a1363-17d8-43e3-839f-3f975a3dfc33) Brave Bow (you'll get this whether you fulfill the requirement to recruit him or not)\
+![A-White](https://github.com/user-attachments/assets/eb062c65-795d-4e6d-9fdd-240466ab61d7) - ![Knight Kiler](https://github.com/user-attachments/assets/6c911fdf-2960-452c-8c01-cd2d4424394e) Knight Killer\
+![B-White](https://github.com/user-attachments/assets/62e46975-24ea-4547-a9f2-2abdc673bcd9) - ![Shade (Scroll)](https://github.com/user-attachments/assets/86a67b07-42cb-4c0e-9cc4-7dc0eb48f993) Shade
 
 #
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/c734bf9d-690d-4524-9407-d8f126261667) Turn 7:\
-x2 Lance Knights, at the starting point.
+2x Lance Knights, at the starting point.
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/728c877b-6dad-429e-9646-e5b385a22814) Turn 8:\
-x1 Axe Knight, x1 Lance Knight, x1 Paladin, in the same position as the precedent reinforcement.
+1x Axe Knight, 1x Lance Knight, x1 Paladin, in the same position as the precedent reinforcement.
 
 ![Reinforcement - Red](https://github.com/user-attachments/assets/238f102f-f0af-4364-983e-5af4c79d59c8) When crossing the red line:\
-x3 Ravens (untransformed).
+3x Ravens (untransformed).
 
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/6f80087e-1abd-4af7-9c6b-4e68afbaa91c) When crossing the purple line:\
-x4 Ravens (untransformed), in the same location as the precedent one.
+4x Ravens (untransformed), in the same location as the precedent one.
 
 #
 
@@ -3078,7 +3078,7 @@ For each enemy Laguz that escapes: 30 BEXP
 Army: 13
 
 **Enemy**\
-x32 Army
+32x Army
 
 #
 
@@ -3086,11 +3086,11 @@ x32 Army
 Talk to Naesala with Janaff or Ulki, then let Naesala talk with Reyson: ![Knight Ring](https://github.com/user-attachments/assets/372bda80-dea4-4acc-a487-ccbcdef79c46) Knight Ring
 
 **Enemy Drops**\
-![A-White](https://github.com/user-attachments/assets/c5c2bee0-57f7-43bb-a150-27b3f747a462) Raven: ![Coin](https://github.com/user-attachments/assets/9f806b34-ddda-484d-ab28-75578c15fb8d) Coin\
-![B-White](https://github.com/user-attachments/assets/937491b9-4327-429b-98dd-e8471500b682) Warrior: ![Killer Axe](https://github.com/user-attachments/assets/957fd966-afe4-49ca-b3da-a8837b4d9f89) Killer Axe\
-![C-White](https://github.com/user-attachments/assets/6fede97a-1814-4cdf-af7c-e8ca0afb246d) Sniper: ![Laguz Bow](https://github.com/user-attachments/assets/72bcb484-5a15-4aeb-9b9c-17279b7af30f) Laguz Bow\
-![D-White](https://github.com/user-attachments/assets/fd4c8aff-f7bd-4e84-8a29-15be8476171d) Raven: ![Coin](https://github.com/user-attachments/assets/6e0fd5c2-00c3-40da-8470-359579b13604) Coin\
-![E-White](https://github.com/user-attachments/assets/1fac1141-c35c-4de5-be27-e924e794a955) Myrmidon: ![Longsword](https://github.com/user-attachments/assets/6b6f09c9-dc9c-41f6-b405-944eff741b11) Longsword
+![A-White](https://github.com/user-attachments/assets/c5c2bee0-57f7-43bb-a150-27b3f747a462) - ![Coin](https://github.com/user-attachments/assets/9f806b34-ddda-484d-ab28-75578c15fb8d) Coin\
+![B-White](https://github.com/user-attachments/assets/937491b9-4327-429b-98dd-e8471500b682) - ![Killer Axe](https://github.com/user-attachments/assets/957fd966-afe4-49ca-b3da-a8837b4d9f89) Killer Axe\
+![C-White](https://github.com/user-attachments/assets/6fede97a-1814-4cdf-af7c-e8ca0afb246d) - ![Laguz Bow](https://github.com/user-attachments/assets/72bcb484-5a15-4aeb-9b9c-17279b7af30f) Laguz Bow\
+![D-White](https://github.com/user-attachments/assets/fd4c8aff-f7bd-4e84-8a29-15be8476171d) - ![Coin](https://github.com/user-attachments/assets/6e0fd5c2-00c3-40da-8470-359579b13604) Coin\
+![E-White](https://github.com/user-attachments/assets/1fac1141-c35c-4de5-be27-e924e794a955) - ![Longsword](https://github.com/user-attachments/assets/6b6f09c9-dc9c-41f6-b405-944eff741b11) Longsword
 
 #
 
@@ -3207,43 +3207,43 @@ Clear the chapter: 150 BEXP
 Army: 11
 
 **Enemy**\
-x32 Army
+32x Army
 
 #
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/b5347b6d-fce2-4ace-b888-df3df27948be) Building: ![Smite (Scroll)](https://github.com/user-attachments/assets/4ea1def5-0945-4928-925d-aff8a9ea7f98) Smite\
-![2-White](https://github.com/user-attachments/assets/7ce4dd63-19bb-4dd4-b2f0-ebdcc682c948) Building: ![Rescue](https://github.com/user-attachments/assets/fedd9ee3-ca16-43bd-83d6-64043ecdef39) Rescue
+![1-White](https://github.com/user-attachments/assets/b5347b6d-fce2-4ace-b888-df3df27948be) - ![Smite (Scroll)](https://github.com/user-attachments/assets/4ea1def5-0945-4928-925d-aff8a9ea7f98) Smite\
+![2-White](https://github.com/user-attachments/assets/7ce4dd63-19bb-4dd4-b2f0-ebdcc682c948) - ![Rescue](https://github.com/user-attachments/assets/fedd9ee3-ca16-43bd-83d6-64043ecdef39) Rescue
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/b751f235-f145-4fdd-9177-b1ee72880b67) Shiraham: ![Tomahawk](https://github.com/user-attachments/assets/b7676200-0e4f-43e3-9010-e60ed11b55e2) Tomahawk\
-![A-White](https://github.com/user-attachments/assets/e9801b75-aca9-4315-9e90-7a717eb71eaa) Bishop: ![Shine](https://github.com/user-attachments/assets/301a4631-a95d-4935-95f1-6f6ddfd47b9b) Shine\
-![B-White](https://github.com/user-attachments/assets/634cea4f-3ad3-48fb-b516-48387029777d) Sniper: ![Provoke (Scroll)](https://github.com/user-attachments/assets/0313ce37-3809-4f3c-b0af-a0702d0f962b) Provoke
+![B-Red](https://github.com/user-attachments/assets/b751f235-f145-4fdd-9177-b1ee72880b67) - ![Tomahawk](https://github.com/user-attachments/assets/b7676200-0e4f-43e3-9010-e60ed11b55e2) Tomahawk\
+![A-White](https://github.com/user-attachments/assets/e9801b75-aca9-4315-9e90-7a717eb71eaa) - ![Shine](https://github.com/user-attachments/assets/301a4631-a95d-4935-95f1-6f6ddfd47b9b) Shine\
+![B-White](https://github.com/user-attachments/assets/634cea4f-3ad3-48fb-b516-48387029777d) - ![Provoke (Scroll)](https://github.com/user-attachments/assets/0313ce37-3809-4f3c-b0af-a0702d0f962b) Provoke
 
 #
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/aa9a16a3-7f0a-47eb-a2e4-7c9ac71bfe40) Turn 3:\
-x2 Wyvern Riders, bottom-right corner of the map.
+2x Wyvern Riders, bottom-right corner of the map.
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/8779f587-d2a4-48e8-b230-a378d93e160f) Turn 5:\
-x1 Knight, from the building bottom-right of the map.
+1x Knight, from the building bottom-right of the map.
 
 ![Reinforcement - Red](https://github.com/user-attachments/assets/8df05dda-2fff-4453-99b6-4a490a6a07b7) Turn 8:\
-x3 Wyvern Riders, to the left of the houses at the top.
+3x Wyvern Riders, to the left of the houses at the top.
 
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/65e8bc2d-bae1-44c0-93bb-31813ef2b203) Turn 10:\
-x3 Wyvern Riders, same location as the previous one.
+3x Wyvern Riders, same location as the previous one.
 
 ![Reinforcement - Blue](https://github.com/user-attachments/assets/05d0de41-f0eb-4380-b94b-998eaac2c7eb) When crossing the blue line:\
-x1 Mage and x1 Sage, from the building to the top, next to the one with a treasure.
+1x Mage and 1x Sage, from the building to the top, next to the one with a treasure.
 
 ![Reinforcement - Teal](https://github.com/user-attachments/assets/4df08f06-58a7-4568-8371-b7712775b541) When crossing the teal line:\
-x1 Myrmidon, from the building near the arrive point;
-x2 Wyvern Riders, near the fort.
+1x Myrmidon, from the building near the arrive point;
+2x Wyvern Riders, near the fort.
 
 ![Reinforcement - Mustard](https://github.com/user-attachments/assets/64a4e7f9-4ae6-4ec2-adac-f4c40fac23b4) When crossing the mustard line:\
-x1 Knight, from the same building as the orange reinforcement.
+1x Knight, from the same building as the orange reinforcement.
 
 #
 
@@ -3336,22 +3336,22 @@ Army: 13 + 1 (Teuroneo, upon being recruited)
 ![B-Red](https://github.com/user-attachments/assets/3bd6ca8c-f3ef-482f-be56-8f6a99537fb5) Ena\
 ![K-Red](https://github.com/user-attachments/assets/8959207e-f925-4310-9a95-88e15bb510c7) Kasatai\
 ![T-Red](https://github.com/user-attachments/assets/d86d13d3-d292-49ba-adef-0e8d8acc895f) Tauroneo (can be recruited by talking to him with Ike)\
-x34 Army
+34x Army
 
 #
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/d8c4b1fe-73bf-4b0a-8641-4def3203084e) Chest: ![Stiletto](https://github.com/user-attachments/assets/547a0731-787d-4ca6-8c83-66a4608fe367) Stiletto\
-![2-White](https://github.com/user-attachments/assets/dd12bd94-8377-43c4-9509-687c84b3ae3f) Chest: ![Parity (Scroll)](https://github.com/user-attachments/assets/e9f5f35d-e8ca-4346-a9ee-eb1723cbf1de) Parity\
-![3-White](https://github.com/user-attachments/assets/2f821680-fb90-4cef-a267-13b3a95461cd) Chest: ![Energy Drop](https://github.com/user-attachments/assets/a95458c8-52cb-40ac-8f94-adfb958a8996) Energy Drop\
-![4-White](https://github.com/user-attachments/assets/a31376d1-b1fb-46f7-a5c3-e17a73bf63cd) Chest: ![Talisman](https://github.com/user-attachments/assets/fdb17e9c-0ddb-457e-8caa-b56be730e82c) Talisman\
-![5-White](https://github.com/user-attachments/assets/747232e0-eed0-4907-8c93-55b1ae087620) Chest: ![Corrosion](https://github.com/user-attachments/assets/8669a098-6fe0-4f14-96c0-18591c741a5f) Corrosion\
-![6-White](https://github.com/user-attachments/assets/8350f47d-62cb-481f-ad03-7aa89c1b881c) Chest: ![Thoron](https://github.com/user-attachments/assets/b292e929-a483-485c-9aa9-fafee9d9e340) Thoron\
-![7-White](https://github.com/user-attachments/assets/344f1513-e650-41f1-bd5c-b4f87155e491) Chest: ![Master Seal](https://github.com/user-attachments/assets/b2796895-d702-4904-9609-cf49d8a9974a) Master Seal\
-![8-White](https://github.com/user-attachments/assets/79f92c12-cf06-4f72-99ed-a60782d71ae7) Chest: ![Brave Sword](https://github.com/user-attachments/assets/01e90e43-8a07-403d-8b55-02f58afa2d35) Brave Sword
+![1-White](https://github.com/user-attachments/assets/d8c4b1fe-73bf-4b0a-8641-4def3203084e) - ![Stiletto](https://github.com/user-attachments/assets/547a0731-787d-4ca6-8c83-66a4608fe367) Stiletto\
+![2-White](https://github.com/user-attachments/assets/dd12bd94-8377-43c4-9509-687c84b3ae3f) - ![Parity (Scroll)](https://github.com/user-attachments/assets/e9f5f35d-e8ca-4346-a9ee-eb1723cbf1de) Parity\
+![3-White](https://github.com/user-attachments/assets/2f821680-fb90-4cef-a267-13b3a95461cd) - ![Energy Drop](https://github.com/user-attachments/assets/a95458c8-52cb-40ac-8f94-adfb958a8996) Energy Drop\
+![4-White](https://github.com/user-attachments/assets/a31376d1-b1fb-46f7-a5c3-e17a73bf63cd) - ![Talisman](https://github.com/user-attachments/assets/fdb17e9c-0ddb-457e-8caa-b56be730e82c) Talisman\
+![5-White](https://github.com/user-attachments/assets/747232e0-eed0-4907-8c93-55b1ae087620) - ![Corrosion](https://github.com/user-attachments/assets/8669a098-6fe0-4f14-96c0-18591c741a5f) Corrosion\
+![6-White](https://github.com/user-attachments/assets/8350f47d-62cb-481f-ad03-7aa89c1b881c) - ![Thoron](https://github.com/user-attachments/assets/b292e929-a483-485c-9aa9-fafee9d9e340) Thoron\
+![7-White](https://github.com/user-attachments/assets/344f1513-e650-41f1-bd5c-b4f87155e491) - ![Master Seal](https://github.com/user-attachments/assets/b2796895-d702-4904-9609-cf49d8a9974a) Master Seal\
+![8-White](https://github.com/user-attachments/assets/79f92c12-cf06-4f72-99ed-a60782d71ae7) - ![Brave Sword](https://github.com/user-attachments/assets/01e90e43-8a07-403d-8b55-02f58afa2d35) Brave Sword
 
 **Enemy Drops**\
-![A-White](https://github.com/user-attachments/assets/4d349639-3760-4556-a578-5173edaa6c60) Swordmaster: ![Killing Edge](https://github.com/user-attachments/assets/cb7b111c-8d20-41cf-8e39-6c0b7f04b33f) Killing Edge
+![A-White](https://github.com/user-attachments/assets/4d349639-3760-4556-a578-5173edaa6c60) - ![Killing Edge](https://github.com/user-attachments/assets/cb7b111c-8d20-41cf-8e39-6c0b7f04b33f) Killing Edge
 
 #
 
@@ -3482,25 +3482,25 @@ Army: 11
 
 **Enemy**\
 ![B-Red](https://github.com/user-attachments/assets/b41eefd2-6dbf-4aab-8484-f7c28b199fa2) Schaeffer\
-![P-Red](https://github.com/user-attachments/assets/89cc43b9-30af-47c2-9938-71bad0de623b) x21 Priests\
-x25 Army\
-x1 Thief
+![P-Red](https://github.com/user-attachments/assets/89cc43b9-30af-47c2-9938-71bad0de623b) 21x Priests\
+25x Army\
+1x Thief
 
 #
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/8d3df0b3-ade6-4d9a-acbf-f6c242915cf8) Chest: ![Sleep](https://github.com/user-attachments/assets/f997acaa-1af4-4a18-af49-157eafcfd909) Sleep\
-![2-White](https://github.com/user-attachments/assets/c730a4ff-088d-4afe-88eb-4dff75e77165) Chest: ![Nosferatu](https://github.com/user-attachments/assets/e21890d1-3bba-430b-be82-ae1ff2891e5b) Nosferatu\
-![3-White](https://github.com/user-attachments/assets/e25d4238-5532-49f6-a324-8ddd9d889cb4) Chest: ![Spirit Dust](https://github.com/user-attachments/assets/b69b3586-b4b9-4e48-9e0c-2b72449789de) Spirit Dust\
-![4-White](https://github.com/user-attachments/assets/8517811d-073d-4d0a-bcf7-61212923b56d) Chest: ![Silver Bow](https://github.com/user-attachments/assets/d17b4c1e-8551-4634-a99e-e2132b416b04) Silver Bow\
-![5-White](https://github.com/user-attachments/assets/540f8b74-8f32-4372-8a2e-719125e41089) Chest: ![Tomahawk](https://github.com/user-attachments/assets/a15c6164-44a3-40c3-bfe4-b07ab25e81a3) Tomahawk\
-![6-White](https://github.com/user-attachments/assets/6a3d1b0b-2025-4d00-9016-b8cc0ed0e9ed) Chest: ![Bolgannone](https://github.com/user-attachments/assets/0fc950b3-d1e4-4bdd-9ab1-b07cf0c929c3) Bolgannone
+![1-White](https://github.com/user-attachments/assets/8d3df0b3-ade6-4d9a-acbf-f6c242915cf8) - ![Sleep](https://github.com/user-attachments/assets/f997acaa-1af4-4a18-af49-157eafcfd909) Sleep\
+![2-White](https://github.com/user-attachments/assets/c730a4ff-088d-4afe-88eb-4dff75e77165) - ![Nosferatu](https://github.com/user-attachments/assets/e21890d1-3bba-430b-be82-ae1ff2891e5b) Nosferatu\
+![3-White](https://github.com/user-attachments/assets/e25d4238-5532-49f6-a324-8ddd9d889cb4) - ![Spirit Dust](https://github.com/user-attachments/assets/b69b3586-b4b9-4e48-9e0c-2b72449789de) Spirit Dust\
+![4-White](https://github.com/user-attachments/assets/8517811d-073d-4d0a-bcf7-61212923b56d) - ![Silver Bow](https://github.com/user-attachments/assets/d17b4c1e-8551-4634-a99e-e2132b416b04) Silver Bow\
+![5-White](https://github.com/user-attachments/assets/540f8b74-8f32-4372-8a2e-719125e41089) - ![Tomahawk](https://github.com/user-attachments/assets/a15c6164-44a3-40c3-bfe4-b07ab25e81a3) Tomahawk\
+![6-White](https://github.com/user-attachments/assets/6a3d1b0b-2025-4d00-9016-b8cc0ed0e9ed) - ![Bolgannone](https://github.com/user-attachments/assets/0fc950b3-d1e4-4bdd-9ab1-b07cf0c929c3) Bolgannone
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/877691d1-dbda-44fe-95fd-9788475431f0) Schaeffer: ![Killer Bow](https://github.com/user-attachments/assets/65e52405-b0f4-49f6-825e-a1ce6bda239a) Killer Bow\
-![A-White](https://github.com/user-attachments/assets/7daff64a-7dcb-4f8e-9007-bc8a6059b5fe) Swordmaster: ![Chest Key](https://github.com/user-attachments/assets/3c491c0f-cb9c-48a4-968b-ea993c661dc8) Chest Key\
-![B-White](https://github.com/user-attachments/assets/0118e0e1-b377-401f-a80e-36bec54c5cb6) Warrior: ![Chest Key](https://github.com/user-attachments/assets/1fa52e02-2e26-49fb-9e2c-6d9af0af6c93) Chest Key\
-![C-White](https://github.com/user-attachments/assets/fb9aae3e-b6a1-4e42-936b-afaa5c9ff89c) Sage: ![Bolting](https://github.com/user-attachments/assets/c77cd9a2-fd8f-4921-89d5-886b170503c9) Bolting
+![B-Red](https://github.com/user-attachments/assets/877691d1-dbda-44fe-95fd-9788475431f0) - ![Killer Bow](https://github.com/user-attachments/assets/65e52405-b0f4-49f6-825e-a1ce6bda239a) Killer Bow\
+![A-White](https://github.com/user-attachments/assets/7daff64a-7dcb-4f8e-9007-bc8a6059b5fe) - ![Chest Key](https://github.com/user-attachments/assets/3c491c0f-cb9c-48a4-968b-ea993c661dc8) Chest Key\
+![B-White](https://github.com/user-attachments/assets/0118e0e1-b377-401f-a80e-36bec54c5cb6) - ![Chest Key](https://github.com/user-attachments/assets/1fa52e02-2e26-49fb-9e2c-6d9af0af6c93) Chest Key\
+![C-White](https://github.com/user-attachments/assets/fb9aae3e-b6a1-4e42-936b-afaa5c9ff89c) - ![Bolting](https://github.com/user-attachments/assets/c77cd9a2-fd8f-4921-89d5-886b170503c9) Bolting
 
 #
 
