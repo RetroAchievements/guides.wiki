@@ -2069,17 +2069,38 @@ Mercenaries: 10 + 1 (Jill, upon being recruited)
 
 **Boss**
 
-![Small_portrait_seeker_fe09](https://github.com/user-attachments/assets/4d129171-118d-433c-af40-509f602f1653) Seeker
+<table>
+<tr></tr>
+<tr><td>
 
-| **Raven** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 8** | 36 | 17 | 4 | 17 | 18 | 11 | 12 | 10 | 19 | 16 | 8 |
+<div align="center">
 
-| **Equipment** | ![Beak (Grey)](https://github.com/user-attachments/assets/9a1bf396-abe9-498c-b5ea-1d0784a29f8d) Beak | ![Blue Gem](https://github.com/user-attachments/assets/785110ea-4468-4c2c-ab93-ce439e68301d) Blue Gem | ![Demi Band](https://github.com/user-attachments/assets/7d19282c-0a13-43d4-bd3c-7886104b2446) Demi Band | ![Elixir](https://github.com/user-attachments/assets/d539ddf3-7c3f-4120-9df7-384a150cd210) Elixir |
-|:-----|:-----|:-----|:-----|:-----|
+![Small_portrait_seeker_fe09](https://github.com/user-attachments/assets/4d129171-118d-433c-af40-509f602f1653)\
+**Seeker**
 
-| **Skills** | ![Miracle](https://github.com/user-attachments/assets/46ce18cd-c46a-4be3-afe0-08793f298fdd) Miracle | ![Corrosion](https://github.com/user-attachments/assets/b7f8ccc4-3ceb-4548-8646-bffcb8c92060) Corrosion |
-|:-----|:-----|:-----|
+| **Raven** | **Lv 8** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 8 | 19 | 16 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 36 | 17 | 4 | 17 | 18 | 11 | 12 | 10 |
+
+| ![Beak (Grey)](https://github.com/user-attachments/assets/9a1bf396-abe9-498c-b5ea-1d0784a29f8d) Beak | ![Blue Gem](https://github.com/user-attachments/assets/785110ea-4468-4c2c-ab93-ce439e68301d) Blue Gem | ![Demi Band](https://github.com/user-attachments/assets/7d19282c-0a13-43d4-bd3c-7886104b2446) Demi Band | ![Elixir](https://github.com/user-attachments/assets/d539ddf3-7c3f-4120-9df7-384a150cd210) Elixir |
+|:-----|:-----|:-----|:-----|
+
+| ![Miracle](https://github.com/user-attachments/assets/46ce18cd-c46a-4be3-afe0-08793f298fdd) Miracle | ![Corrosion](https://github.com/user-attachments/assets/b7f8ccc4-3ceb-4548-8646-bffcb8c92060) Corrosion |
+|:-----|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -2195,17 +2216,38 @@ Mercenaries: 12 + 2 (Astride and Gatrie, upon being recruited)
 
 **Boss**
 
-![Small_portrait_norris_fe09](https://github.com/user-attachments/assets/004dca90-2716-4007-a718-f5fe1e29a819) Norris
+<table>
+<tr></tr>
+<tr><td>
 
-| **Sniper** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 5** | 35 | 13 | 4 | 18 | 14 | 4 | 13 | 5 | 10 | 11 | 7 |
+<div align="center">
 
-| **Equipment** | ![Longbow](https://github.com/user-attachments/assets/9b48ba84-0a0a-4e4a-834c-d8440065b309) Longbow | ![Steel Bow](https://github.com/user-attachments/assets/b5f3acb1-eff6-4f64-a06c-e9e6005833d4) Steel Bow |
-|:-----|:-----|:-----|
+![Small_portrait_norris_fe09](https://github.com/user-attachments/assets/004dca90-2716-4007-a718-f5fe1e29a819)\
+**Norris**
 
-| **Skills** | ![Adept](https://github.com/user-attachments/assets/bd50b588-f875-4979-bcfd-cbe7dd456744) Adept |
+| **Sniper** | **Lv 5** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 7 | 10 | 11 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 35 | 13 | 4 | 18 | 14 | 4 | 13 | 5 |
+
+| ![Longbow](https://github.com/user-attachments/assets/9b48ba84-0a0a-4e4a-834c-d8440065b309) Longbow | ![Steel Bow](https://github.com/user-attachments/assets/b5f3acb1-eff6-4f64-a06c-e9e6005833d4) Steel Bow |
 |:-----|:-----|
+
+| ![Adept](https://github.com/user-attachments/assets/bd50b588-f875-4979-bcfd-cbe7dd456744) Adept |
+|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -2339,14 +2381,35 @@ Mercenaries: 13 + 1 (Makalov, upon being recruited)
 
 **Boss**
 
-![Small_portrait_gashilama_fe09](https://github.com/user-attachments/assets/97358042-3b2e-421e-83f5-dc1d2ed88d06) Gashilama
+<table>
+<tr></tr>
+<tr><td>
 
-| **Berserker** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 4** | 39 | 16 | 1 | 10 | 14 | 7 | 11 | 5 | 14 | 16 | 7 |
+<div align="center">
 
-| **Equipment** | ![Killer Axe](https://github.com/user-attachments/assets/f3d4da93-134d-47d6-8444-abfb9e6a01f1) Killer Axe | ![Vulnerary](https://github.com/user-attachments/assets/b18a885b-d7d9-479e-90ad-9fa91f3cf6b7) Vulnerary |
-|:-----|:-----|:-----|
+![Small_portrait_gashilama_fe09](https://github.com/user-attachments/assets/97358042-3b2e-421e-83f5-dc1d2ed88d06)\
+**Gashilama**
+
+| **Berserker** | **Lv 4** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 7 | 14 | 16 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 39 | 16 | 1 | 10 | 14 | 7 | 11 | 5 |
+
+| ![Killer Axe](https://github.com/user-attachments/assets/f3d4da93-134d-47d6-8444-abfb9e6a01f1) Killer Axe | ![Vulnerary](https://github.com/user-attachments/assets/b18a885b-d7d9-479e-90ad-9fa91f3cf6b7) Vulnerary |
+|:-----|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -2434,14 +2497,35 @@ All Treasures requires any unit to step on the designated zone of the items for 
 
 **Boss**
 
-![Small_portrait_muarim_fe09](https://github.com/user-attachments/assets/814ec12c-28bc-4d4a-9973-cb4f008970a2) Muarim
+<table>
+<tr></tr>
+<tr><td>
 
-| **Tiger** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 9** | 45 | 23 | 4 | 17 | 18 | 11 | 15 | 8 | 29 | 44 | 9 |
+<div align="center">
 
-| **Equipment** | ![Claw (Tiger)](https://github.com/user-attachments/assets/df461ba8-7685-4874-9d53-c737172fcf11) Claw | ![Demi Band](https://github.com/user-attachments/assets/95af8a22-3f95-4fa7-812b-dedcd7b3e2ba) Demi Band |
-|:-----|:-----|:-----|
+![Small_portrait_muarim_fe09](https://github.com/user-attachments/assets/814ec12c-28bc-4d4a-9973-cb4f008970a2)\
+**Muarim**
+
+| **Tiger** | **Lv 9** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 9 | 29 | 44 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 45 | 23 | 4 | 17 | 18 | 11 | 15 | 8 |
+
+| ![Claw (Tiger)](https://github.com/user-attachments/assets/df461ba8-7685-4874-9d53-c737172fcf11) Claw | ![Demi Band](https://github.com/user-attachments/assets/95af8a22-3f95-4fa7-812b-dedcd7b3e2ba) Demi Band |
+|:-----|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -2579,14 +2663,36 @@ When viewing the base conversation "Stefan", and selecting "Yes": ![Occult Scrol
 
 **Boss**
 
-![Small_portrait_kimaarsi_fe09](https://github.com/user-attachments/assets/cfc07a4f-3cd6-45b9-b47e-bc4f6573089e) Kimaarsi
+<table>
+<tr></tr>
+<tr><td>
 
-| **General** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 6** | 38 | 15 | 6 | 12 | 11 | 9 | 16 | 10 | 13 | 18 | 6 |
+<div align="center">
 
-| **Equipment** | ![Spear](https://github.com/user-attachments/assets/d727700a-0e02-42ae-a810-8581ae232782) Spear |
-|:-----|:-----|
+![Small_portrait_kimaarsi_fe09](https://github.com/user-attachments/assets/cfc07a4f-3cd6-45b9-b47e-bc4f6573089e)\
+**Kimaarsi**
+
+| **General** | **Lv 6** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 6 | 13 | 18 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 38 | 15 | 6 | 12 | 11 | 9 | 16 | 10 |
+
+| ![Spear](https://github.com/user-attachments/assets/d727700a-0e02-42ae-a810-8581ae232782) Spear |
+|:-----|
+
+</td></tr>
+</table>
+
 
 #
 
@@ -2879,17 +2985,38 @@ Mercenaries: 10 + 2 (Reinforcement Stage 2) + 2 (Reinforcement Stage 3) + 2 (Rei
 
 **Boss**
 
-![Small_portrait_oliver_fe09](https://github.com/user-attachments/assets/ac5bd6d1-8b72-498f-8de4-d52d62330392) Oliver
+<table>
+<tr></tr>
+<tr><td>
 
-| **Bishop** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 2** | 32 | 6 | 9 | 14 | 12 | 25 | 10 | 20 | 10 | 10 | 6 |
+<div align="center">
 
-| **Equipment** | ![Nosferatu](https://github.com/user-attachments/assets/75aa975a-a496-4f7a-b2f1-4a29cbfbdfac) Nosferatu |
-|:-----|:-----|
+![Small_portrait_oliver_fe09](https://github.com/user-attachments/assets/ac5bd6d1-8b72-498f-8de4-d52d62330392)\
+**Oliver**
 
-| **Skills** | ![Lumina](https://github.com/user-attachments/assets/ae7dd162-5ff6-4650-ade1-eeac37ae646d) Lumina |
-|:-----|:-----|
+| **Bishop** | **Lv 2** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 6 | 10 | 10 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 32 | 6 | 9 | 14 | 12 | 25 | 10 | 20 |
+
+| ![Nosferatu](https://github.com/user-attachments/assets/75aa975a-a496-4f7a-b2f1-4a29cbfbdfac) Nosferatu |
+|:-----|
+
+| ![Lumina](https://github.com/user-attachments/assets/ae7dd162-5ff6-4650-ade1-eeac37ae646d) Lumina |
+|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -2980,31 +3107,73 @@ Army: 13 (If you choose "Allow to Join", Reyson, Ulki, and Janaff will join you)
 
 **Boss**
 
-![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/3283f56d-a084-4101-b5ce-05de16828675) Shinon
+<table>
+<tr></tr>
+<tr><td>
 
-| **Sniper** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv ?** | ? | ? | ? | ? | ? | ? | ? | ? | 9 | 10 | 7 |
+<div align="center">
 
-| **Equipment** | ![Brave Bow](https://github.com/user-attachments/assets/006a1363-17d8-43e3-839f-3f975a3dfc33) Brave Bow | ![Vulnerary](https://github.com/user-attachments/assets/c586698b-a461-45dc-9839-0756acf643e8) Vulnerary |
-|:-----|:-----|:-----|
+![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/3283f56d-a084-4101-b5ce-05de16828675)\
+**Shinon**
 
-| **Skills** | ![Provoke](https://github.com/user-attachments/assets/99e761a3-99e7-4ddf-a039-bbecf70910df) Provoke |
+| **Sniper** | **Lv ?** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 7 | 9 | 10 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| ? | ? | ? | ? | ? | ? | ? | ? |
+
+| ![Brave Bow](https://github.com/user-attachments/assets/006a1363-17d8-43e3-839f-3f975a3dfc33) Brave Bow | ![Vulnerary](https://github.com/user-attachments/assets/c586698b-a461-45dc-9839-0756acf643e8) Vulnerary |
 |:-----|:-----|
+
+| ![Provoke](https://github.com/user-attachments/assets/99e761a3-99e7-4ddf-a039-bbecf70910df) Provoke |
+|:-----|
 
 <sub>Shinon's level and stats will depend on the level and stats that he had at the end of Chapter 7</sub>
 
-![Small_portrait_kayachey_fe09](https://github.com/user-attachments/assets/a7eff5c4-5510-40b4-8e83-6132ba3f4bcf) Kayachey
+</td></tr>
+</table>
 
-| **Sage** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 8** | 32 | 6 | 18 | 15 | 15 | 17 | 10 | 16 | 10 | 10 | 6 |
+<table>
+<tr></tr>
+<tr><td>
 
-| **Equipment** | ![Tornado](https://github.com/user-attachments/assets/3a9add6a-bf4f-4da4-a721-50dfe67836f9) Tornado Tornado | ![Elixir](https://github.com/user-attachments/assets/899e5c4f-4051-4eb6-bd41-4cdaf6bea6db) Elixir |
-|:-----|:-----|:-----|
+<div align="center">
 
-| **Skills** | ![Nihil](https://github.com/user-attachments/assets/77ba0840-def1-4962-bb0b-f13d3d2d9079) Nihil |
+![Small_portrait_kayachey_fe09](https://github.com/user-attachments/assets/a7eff5c4-5510-40b4-8e83-6132ba3f4bcf)\
+**Kayachey**
+
+| **Sage** | **Lv 8** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 6 | 10 | 10 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 32 | 6 | 18 | 15 | 15 | 17 | 10 | 16 |
+
+| ![Tornado](https://github.com/user-attachments/assets/3a9add6a-bf4f-4da4-a721-50dfe67836f9) Tornado Tornado | ![Elixir](https://github.com/user-attachments/assets/899e5c4f-4051-4eb6-bd41-4cdaf6bea6db) Elixir |
 |:-----|:-----|
+
+| ![Nihil](https://github.com/user-attachments/assets/77ba0840-def1-4962-bb0b-f13d3d2d9079) Nihil |
+|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -3096,29 +3265,71 @@ Talk to Naesala with Janaff or Ulki, then let Naesala talk with Reyson: ![Knight
 
 **Boss**
 
-![Small_portrait_naesala_fe09](https://github.com/user-attachments/assets/73ea9f61-4d7a-47ca-b879-9fc80517bab3) Naesala
+<table>
+<tr></tr>
+<tr><td>
 
-| **Raven** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 17** | 57 | 31 | 17 | 30 | 34 | 19 | 24 | 19 | 20 | 17 | 8 |
+<div align="center">
 
-| **Equipment** | ![Beak (Grey)](https://github.com/user-attachments/assets/8d6fbec8-4c2b-4cf7-afd6-ee8a910f4ccf) Beak | ![Laguz Band](https://github.com/user-attachments/assets/b2361a1d-37b9-4686-b0d5-aa2c3abf46e0) Laguz Band | ![Coin](https://github.com/user-attachments/assets/98201e72-7ba6-4b95-acce-f4141bbd907f) Coin |
-|:-----|:-----|:-----|:-----|
+![Small_portrait_naesala_fe09](https://github.com/user-attachments/assets/73ea9f61-4d7a-47ca-b879-9fc80517bab3)\
+**Naesala**
 
-| **Skills** | ![Vantage](https://github.com/user-attachments/assets/4b938337-1836-40fc-b01e-abf6323c1e5b) Vantage | ![Vortex](https://github.com/user-attachments/assets/d2735b06-b034-46c5-9888-6f99854a8c8b) Vortex |
+| **Raven** | **Lv 17** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 8 | 20 | 17 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 57 | 31 | 17 | 30 | 34 | 19 | 24 | 19 |
+
+| ![Beak (Grey)](https://github.com/user-attachments/assets/8d6fbec8-4c2b-4cf7-afd6-ee8a910f4ccf) Beak | ![Laguz Band](https://github.com/user-attachments/assets/b2361a1d-37b9-4686-b0d5-aa2c3abf46e0) Laguz Band | ![Coin](https://github.com/user-attachments/assets/98201e72-7ba6-4b95-acce-f4141bbd907f) Coin |
 |:-----|:-----|:-----|
 
-![Small_portrait_homasa_fe09](https://github.com/user-attachments/assets/c8a05e3c-68a2-45aa-bf4b-aeb811517c76) Homasa
-
-| **Swordmaster** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 11** | 37 | 13 | 12 | 16 | 20 | 12 | 11 | 12 | 11 | 11 | 7 |
-
-| **Equipment** | ![Sonic Sword](https://github.com/user-attachments/assets/650e258a-4648-4b67-8616-31f933b6ba21) Sonic Sword | ![Silver Sword](https://github.com/user-attachments/assets/cf83870b-45dc-4e75-ae14-6ff04957062e) Silver Sword | ![Elixir](https://github.com/user-attachments/assets/d85f270a-5085-4f57-9da1-243bc0fb3885) Elixir |
-|:-----|:-----|:-----|:-----|
-
-| **Skills** | ![Adept](https://github.com/user-attachments/assets/b335fe12-99c4-4ef1-8bbf-f76a36de1d3f) Adept |
+| ![Vantage](https://github.com/user-attachments/assets/4b938337-1836-40fc-b01e-abf6323c1e5b) Vantage | ![Vortex](https://github.com/user-attachments/assets/d2735b06-b034-46c5-9888-6f99854a8c8b) Vortex |
 |:-----|:-----|
+
+</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_homasa_fe09](https://github.com/user-attachments/assets/c8a05e3c-68a2-45aa-bf4b-aeb811517c76)\
+**Homasa**
+
+| **Swordmaster** | **Lv 11** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 7 | 11 | 11 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 37 | 13 | 12 | 16 | 20 | 12 | 11 | 12 |
+
+| ![Sonic Sword](https://github.com/user-attachments/assets/650e258a-4648-4b67-8616-31f933b6ba21) Sonic Sword | ![Silver Sword](https://github.com/user-attachments/assets/cf83870b-45dc-4e75-ae14-6ff04957062e) Silver Sword | ![Elixir](https://github.com/user-attachments/assets/d85f270a-5085-4f57-9da1-243bc0fb3885) Elixir |
+|:-----|:-----|:-----|
+
+| ![Adept](https://github.com/user-attachments/assets/b335fe12-99c4-4ef1-8bbf-f76a36de1d3f) Adept |
+|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -3249,17 +3460,39 @@ Army: 11
 
 **Boss**
 
-![Small_portrait_shiharam_fe09](https://github.com/user-attachments/assets/d1453aea-f200-4498-87fd-0bb0ab5dce7e) Shiharam
+<table>
+<tr></tr>
+<tr><td>
 
-| **Wyvern Lord** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 10** | 45 | 20 | 4 | 17 | 14 | 1 | 21 | 13 | 12 | 41 | 9 |
+<div align="center">
 
-| **Equipment** | ![Tomahawk](https://github.com/user-attachments/assets/b7676200-0e4f-43e3-9010-e60ed11b55e2) Tomahawk | ![Full Guard](https://github.com/user-attachments/assets/41f26bef-4fda-4bb0-b38c-42fc9dca3c8c) Full Guard | ![Elixir](https://github.com/user-attachments/assets/38c2424a-7d32-4b80-b428-74dcf9c18848) Elixir |
-|:-----|:-----|:-----|:-----|
+![Small_portrait_shiharam_fe09](https://github.com/user-attachments/assets/d1453aea-f200-4498-87fd-0bb0ab5dce7e)\
+**Shiharam**
 
-| **Skills** | ![Stun](https://github.com/user-attachments/assets/d273e290-c0d7-4614-a1da-086f3bda7fe2) Stun |
-|:-----|:-----|
+| **Wyvern Lord** | **Lv 10** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 9 | 12 | 41 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 45 | 20 | 4 | 17 | 14 | 1 | 21 | 13 |
+
+| ![Tomahawk](https://github.com/user-attachments/assets/b7676200-0e4f-43e3-9010-e60ed11b55e2) Tomahawk | ![Full Guard](https://github.com/user-attachments/assets/41f26bef-4fda-4bb0-b38c-42fc9dca3c8c) Full Guard | ![Elixir](https://github.com/user-attachments/assets/38c2424a-7d32-4b80-b428-74dcf9c18848) Elixir |
+|:-----|:-----|:-----|
+
+| ![Stun](https://github.com/user-attachments/assets/d273e290-c0d7-4614-a1da-086f3bda7fe2) Stun |
+|:-----|
+
+</td></tr>
+</table>
+
 
 #
 
@@ -3375,29 +3608,71 @@ x2 Myrmidons, x1 Swordmaster, just to the left of the entrance to the boss room.
 
 **Boss**
 
-![Small_portrait_kasatai_fe09](https://github.com/user-attachments/assets/0b86c371-9774-49a1-b320-ebb408091f43) Kasatai
+<table>
+<tr></tr>
+<tr><td>
 
-| **General** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 9** | 36 | 15 | 15 | 15 | 15 | 13 | 14 | 16 | 13 | 18 | 6 |
+<div align="center">
 
-| **Equipment** | ![Brave Lance](https://github.com/user-attachments/assets/9b8a7c78-6a47-4835-b554-7774cee66919) Brave Lance |
-|:-----|:-----|
+![Small_portrait_kasatai_fe09](https://github.com/user-attachments/assets/0b86c371-9774-49a1-b320-ebb408091f43)\
+**Kasatai**
 
-| **Skills** | ![Wrath](https://github.com/user-attachments/assets/b66c3b21-562b-4b0d-82a2-36501314edaf) Wrath |
-|:-----|:-----|
+| **General** | **Lv 9** |
+|:-----:|:-----:|
 
-![Small_portrait_ena_fe09](https://github.com/user-attachments/assets/d2c51a7a-c6df-4154-afe7-9732418d48e8) Ena
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 6 | 13 | 18 |
 
-| **Red Dragon** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 10** | 52 | 25 | 9 | 20 | 18 | 14 | 25 | 25 | 18 | 44 | 6 |
+</div>
 
-| **Equipment** | ![Breath](https://github.com/user-attachments/assets/4eee2e98-7621-4156-b649-cec2774d5014) Breath | ![Demi Band](https://github.com/user-attachments/assets/74145cc4-eadb-47b4-8c4b-ee05433103e3) Demi Band | ![Elixir](https://github.com/user-attachments/assets/1b1b3007-2de1-4dab-885c-535f719fb065) Elixir |
-|:-----|:-----|:-----|:-----|
+</td><td>
 
-| **Skills** | ![Renewal](https://github.com/user-attachments/assets/499c736c-2698-461d-94ed-31dd02d1d682) Renewal |  ![Miracle](https://github.com/user-attachments/assets/51f4fbcc-f77f-459c-ac82-fac4f88eab70) Miracle | ![Boon](https://github.com/user-attachments/assets/88e55f4e-8620-4592-9b35-ece6b45f2420) Boon |
-|:-----|:-----|:-----|:-----|
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 36 | 15 | 15 | 15 | 15 | 13 | 14 | 16 |
+
+| ![Brave Lance](https://github.com/user-attachments/assets/9b8a7c78-6a47-4835-b554-7774cee66919) Brave Lance |
+|:-----|
+
+| ![Wrath](https://github.com/user-attachments/assets/b66c3b21-562b-4b0d-82a2-36501314edaf) Wrath |
+|:-----|
+
+</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_ena_fe09](https://github.com/user-attachments/assets/d2c51a7a-c6df-4154-afe7-9732418d48e8)\
+**Ena**
+
+| **Red Dragon** | **Lv 10** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 6 | 18 | 44 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 52 | 27 | 9 | 22 | 20 | 14 | 27 | 27 |
+
+| ![Breath](https://github.com/user-attachments/assets/4eee2e98-7621-4156-b649-cec2774d5014) Breath | ![Demi Band](https://github.com/user-attachments/assets/74145cc4-eadb-47b4-8c4b-ee05433103e3) Demi Band | ![Elixir](https://github.com/user-attachments/assets/1b1b3007-2de1-4dab-885c-535f719fb065) Elixir |
+|:-----|:-----|:-----|
+
+| ![Renewal](https://github.com/user-attachments/assets/499c736c-2698-461d-94ed-31dd02d1d682) Renewal |  ![Miracle](https://github.com/user-attachments/assets/51f4fbcc-f77f-459c-ac82-fac4f88eab70) Miracle | ![Boon](https://github.com/user-attachments/assets/88e55f4e-8620-4592-9b35-ece6b45f2420) Boon |
+|:-----|:-----|:-----|
+
+</td></tr>
+</table>
 
 #
 
@@ -3506,17 +3781,38 @@ Army: 11
 
 **Boss**
 
-![Small_portrait_schaeffer_fe09](https://github.com/user-attachments/assets/4ed1bd11-1ff9-4f16-bae2-b39122db6eca) Schaeffer
+<table>
+<tr></tr>
+<tr><td>
 
-| **Warrior** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| **Lv 12** | 51 | 21 | 4 | 16 | 18 | 8 | 19 | 9 | 13 | 14 | 7 |
+<div align="center">
 
-| **Equipment** | ![Killer Axe](https://github.com/user-attachments/assets/540b139f-43da-4ad1-ba85-104a021aefeb) Killer Axe | ![Killer Bow](https://github.com/user-attachments/assets/8090d0f8-90a8-4137-b99a-a613b1676e4f) Killer Bow |
-|:-----|:-----|:-----|
+![Small_portrait_schaeffer_fe09](https://github.com/user-attachments/assets/4ed1bd11-1ff9-4f16-bae2-b39122db6eca)\
+**Schaeffer**
 
-| **Skills** | ![Colossus](https://github.com/user-attachments/assets/eba12e96-1c4e-43e5-b6ab-06d50751ba20) Colossus |
+| **Warrior** | **Lv 12** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 7 | 13 | 14 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 51 | 21 | 4 | 16 | 18 | 8 | 19 | 9 |
+
+| ![Killer Axe](https://github.com/user-attachments/assets/540b139f-43da-4ad1-ba85-104a021aefeb) Killer Axe | ![Killer Bow](https://github.com/user-attachments/assets/8090d0f8-90a8-4137-b99a-a613b1676e4f) Killer Bow |
 |:-----|:-----|
+
+| ![Colossus](https://github.com/user-attachments/assets/eba12e96-1c4e-43e5-b6ab-06d50751ba20) Colossus |
+|:-----|
+
+</td></tr>
+</table>
 
 #
 
