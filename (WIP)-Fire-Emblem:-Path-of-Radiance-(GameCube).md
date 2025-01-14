@@ -1618,7 +1618,7 @@ Mercenaries: 13 + 1 (Zihark, upon being recruited)
 ![B-Red](https://github.com/user-attachments/assets/364e79ef-1d6c-43c2-ad63-f4df862776e3) Mackoya\
 ![Z-Red](https://github.com/user-attachments/assets/c104a114-1904-4753-b57d-4ffa817b7292) Zihark (Can be recruited by talking to him with Lethe or Mordecai)\
 5x ![V-Red](https://github.com/user-attachments/assets/c7b763d9-ccba-45bd-bc7b-6fd9ac24871e) Vigilantes\
-1x Thief
+1x Thief\
 27x Army
 
 #
@@ -2996,7 +2996,7 @@ _Clear 'Defending Talrega'_
 #
 
 **Guide**\
-Before moving to the map, in the base conversations, you'll find a three star option named "Woman". Watch the conversation, then select "Hire", to recruit Calill (and get Meteor, a long range tome). This will earn you the achievement [The First Lover](https://retroachievements.org/achievement/395177).
+Before moving to the map, in the base conversations, you'll find a three star option named "Woman". Watch the conversation, then select "Hire", to recruit Calill (and get Meteor, a long range tome). This will earn you the achievement [The First Lover](https://retroachievements.org/achievement/395177). She might become important with her capability of using Meteor and other long range tomes in Chapter 22: Solo. Make sure to save these Tomes for that chapter.
 
 Also, for the achievement [What Side Are You On?](https://retroachievements.org/achievement/406780), you need to make sure that both Jill and Mist have A rank support, and that you're playing on Hard difficulty (the conversation is the same on any difficulty). To get to this ranking, both need to be deployed in the same map just 5 times, including the same map were you recruit Jill. When you've achieved this rank, Jill just needs to talk with Shiharam, the boss of the chapter. Do not skip the conversation, watch it in its entirety (text speed doesn't matter here). If Jill did not reach A rank support with Mist, she will get converted as an enemy unit, with no way to get her back. Otherwise, if A rank was reached, even if Mist is not present on the map, the conversation will be resolve amicably, and Jill will stay an ally. You'll then earn the achievement.
 
@@ -3167,6 +3167,68 @@ If you cleared the chapter and managed to open all of the chests, and not let th
 <summary>Chapter 22: Solo</summary>
 <br>
 
+[<img src="https://github.com/user-attachments/assets/0fd3dbcf-4242-4fd3-9556-776696251002"  width="auto" height="auto">](https://github.com/user-attachments/assets/0fd3dbcf-4242-4fd3-9556-776696251002)
+
+#
+
+**Conditions**\
+Victory: Defeat boss\
+Defeat: Ike dies
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 12 turns or less: 300 BEXP (-20 for each extra turn)\
+For each Priest alive: 20 BEXP\
+Clear the chapter: 200 BEXP
+
+#
+
+**Ally**\
+Army: 11
+
+**Enemy**\
+![B-Red](https://github.com/user-attachments/assets/b41eefd2-6dbf-4aab-8484-f7c28b199fa2) Schaeffer\
+![P-Red](https://github.com/user-attachments/assets/89cc43b9-30af-47c2-9938-71bad0de623b) x21 Priests\
+x25 Army\
+x1 Thief
+
+#
+
+**Treasures**\
+![1-White](https://github.com/user-attachments/assets/8d3df0b3-ade6-4d9a-acbf-f6c242915cf8) Chest: ![Sleep](https://github.com/user-attachments/assets/f997acaa-1af4-4a18-af49-157eafcfd909) Sleep\
+![2-White](https://github.com/user-attachments/assets/c730a4ff-088d-4afe-88eb-4dff75e77165) Chest: ![Nosferatu](https://github.com/user-attachments/assets/e21890d1-3bba-430b-be82-ae1ff2891e5b) Nosferatu\
+![3-White](https://github.com/user-attachments/assets/e25d4238-5532-49f6-a324-8ddd9d889cb4) Chest: ![Spirit Dust](https://github.com/user-attachments/assets/b69b3586-b4b9-4e48-9e0c-2b72449789de) Spirit Dust\
+![4-White](https://github.com/user-attachments/assets/8517811d-073d-4d0a-bcf7-61212923b56d) Chest: ![Silver Bow](https://github.com/user-attachments/assets/d17b4c1e-8551-4634-a99e-e2132b416b04) Silver Bow\
+![5-White](https://github.com/user-attachments/assets/540f8b74-8f32-4372-8a2e-719125e41089) Chest: ![Tomahawk](https://github.com/user-attachments/assets/a15c6164-44a3-40c3-bfe4-b07ab25e81a3) Tomahawk\
+![6-White](https://github.com/user-attachments/assets/6a3d1b0b-2025-4d00-9016-b8cc0ed0e9ed) Chest: ![Bolgannone](https://github.com/user-attachments/assets/0fc950b3-d1e4-4bdd-9ab1-b07cf0c929c3) Bolgannone
+
+**Enemy Drops**\
+![B-Red](https://github.com/user-attachments/assets/877691d1-dbda-44fe-95fd-9788475431f0) Schaeffer: ![Killer Bow](https://github.com/user-attachments/assets/65e52405-b0f4-49f6-825e-a1ce6bda239a) Killer Bow\
+![A-White](https://github.com/user-attachments/assets/7daff64a-7dcb-4f8e-9007-bc8a6059b5fe) Swordmaster: ![Chest Key](https://github.com/user-attachments/assets/3c491c0f-cb9c-48a4-968b-ea993c661dc8) Chest Key\
+![B-White](https://github.com/user-attachments/assets/0118e0e1-b377-401f-a80e-36bec54c5cb6) Warrior: ![Chest Key](https://github.com/user-attachments/assets/1fa52e02-2e26-49fb-9e2c-6d9af0af6c93) Chest Key\
+![C-White](https://github.com/user-attachments/assets/fb9aae3e-b6a1-4e42-936b-afaa5c9ff89c) Sage: ![Bolting](https://github.com/user-attachments/assets/c77cd9a2-fd8f-4921-89d5-886b170503c9) Bolting
+
+#
+
+**Boss**
+
+![Small_portrait_schaeffer_fe09](https://github.com/user-attachments/assets/4ed1bd11-1ff9-4f16-bae2-b39122db6eca) Schaeffer
+
+| **Warrior** | **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** | **CON** | **WT** | **MOV** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| **Lv 12** | 51 | 21 | 4 | 16 | 18 | 8 | 19 | 9 | 13 | 14 | 7 |
+
+| **Equipment** | ![Killer Axe](https://github.com/user-attachments/assets/540b139f-43da-4ad1-ba85-104a021aefeb) Killer Axe | ![Killer Bow](https://github.com/user-attachments/assets/8090d0f8-90a8-4137-b99a-a613b1676e4f) Killer Bow |
+|:-----|:-----|:-----|
+
+| **Skills** | ![Colossus](https://github.com/user-attachments/assets/eba12e96-1c4e-43e5-b6ab-06d50751ba20) Colossus |
+|:-----|:-----|
+
+#
+
+**Achievements**
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460534.png">
 
 <big><pre>
@@ -3187,6 +3249,10 @@ _Clear 'Solo' without killing any priests_
 [Peter's Pence (10)](https://retroachievements.org/achievement/395184)
 _Obtain all treasures during 'Solo' in one session and clear the chapter without having an enemy open any_
 </pre></big>
+
+#
+
+**Guide**
 
 </details>
 
