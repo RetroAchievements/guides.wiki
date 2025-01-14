@@ -399,12 +399,14 @@ There are items of exclusive use to the Laguz that can alter the gauge, effectiv
 
 The weapon triangle dictates whether a unit will be at an advantage or in a disadvantage against the enemy unit based on the weapons they have equipped. A unit whose weapon is at an advantage gets **+1 damage** and **+10 accuracy**, but if at a disadvantage they instead suffer **-1 damage** and **-10 accuracy**. Bows, Knifes, and Light Tomes are not part of the triangle and don't get any positive or negative effects, thus considered neutral.
 
+In Path of Radiance, there's also a variant of the triangle for the Tomes, functioning basically the same fashion. However, compared to the other titles that feature this triangle, the Dark Tomes are missing, and the Light Tomes act neutrally, similiarly to Bows and Knifes.
+
 <table>
 <tr><th> Weapon Triangle </th><th> Magic Triangle </th></tr>
 <tr><td>
 
 | Weapon | Advantage | Disadvantage |
-|:--|:--|:--|
+|:-----|:-----|:-----|
 | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears |
 | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords |
 | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes |
@@ -414,7 +416,7 @@ The weapon triangle dictates whether a unit will be at an advantage or in a disa
 </td><td>
 
 | Weapon | Advantage | Disadvantage |
-|:--|:--|:--|
+|:-----|:------|:-----|
 | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder |
 | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire |
 | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind |
@@ -423,14 +425,14 @@ The weapon triangle dictates whether a unit will be at an advantage or in a disa
 </td></tr> </table>
 
 Knifes can only be used through the skill Knife, learned exclusively by Thieves or Assassins, and by Sages if they choose to learn it over Staves.\
-Light Tomes can only be used throught the skill Lumina, learned only by Bishops, the promotion of Priestes. The weapon level with light tomes is also determined by the weapon level with Staves of that unit.
+Light Tomes can only be used through the skill Lumina, learned only by Bishops, the promotion of Priestes. The weapon level with light tomes is also determined by the weapon level with Staves of that unit.
 
 ### Weapon Effectiveness
 
 Certain weapons can increase the damage by **x2** if it is used against a certain type of enemy unit. In Path of Radiance, there is also a new weapon type, the Laguz series weapons, weapons that are effective against the Laguz.
 
 | Unit Type | Weapon Effective |
-|:--|:--|
+|:-----|:-----|
 | ![Beorc](https://github.com/user-attachments/assets/094b40b6-80d3-428e-9027-d45645f4967b) **Beorc (General)** | None |
 | ![Armor](https://github.com/user-attachments/assets/1ddc7bbc-0d67-45d6-9977-0456e3db2761) **Armor** | ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword - ![Armorslayer](https://github.com/user-attachments/assets/0495783f-6c9c-4488-b4b4-536752947e5f) Armorslayer - ![Hammer](https://github.com/user-attachments/assets/4ccadb4e-6383-403d-a120-bf50273a4f6f) Hammer - ![Heavy Spear](https://github.com/user-attachments/assets/ef1c6f7b-b14c-4076-a069-b268fdb02872) Heavy Spear - ![Stiletto](https://github.com/user-attachments/assets/d805d058-80bf-48da-82bd-6bc1fb446c14) Stiletto |
 | ![Horse](https://github.com/user-attachments/assets/ec70f98f-1799-498b-87ac-9ab7a8186ac5) **Horse** | ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword - ![Longsword](https://github.com/user-attachments/assets/44bf3b0c-2765-4bc2-8395-239dfdef56da) Long Sword - ![Poleaxe](https://github.com/user-attachments/assets/f55160e5-7ca5-4130-92ba-4cb7814a59a2) Poleaxe - ![Knight Killer](https://github.com/user-attachments/assets/c7d11678-191c-490e-a5bc-2b5de6d76739) Knight Killer |
@@ -451,56 +453,7 @@ These are abilities any unit can possess that can have effects during a fight or
 
 It is possible to learn as many Skills as their **Capacity (CAP)** can permit it. This capacity can be seen through the information window of the unit, or in the Skills sections at the base, where you can use the scrolls to learn skills. The amount of CAP required by the skills may differ per each skill, as the amount of CAP that a unit can have may differ in each unit. Units that can promote do get **+5 CAP** upon promotion.
 
-Another important note about skills is that not only skills will be activated under certain conditions, but may also have a probability of activating, after meeting the condition, which can either use the SKL or the LCK stat of a unit to calculate the probability of activation.
-
-**Standard Skills**
-| Skill | Description | CAP |
-|:-----|:-----|:-----:|
-| ![Adept](https://github.com/user-attachments/assets/6f9abd18-4461-4b99-b1ed-625bbbb678a1) Adept | (SKL)% Chance to make an extra attack | 10 |
-| ![Blossom](https://github.com/user-attachments/assets/316c806c-1e49-42eb-b218-c527e564b389) Blossom | Unit's EXP gain decreased by 2/3, but allows a second chance for a stat increase | 15 |
-| ![Canto](https://github.com/user-attachments/assets/d2121111-908e-4a2c-9b44-102155253690) Canto| Restores an allied unit's movement. If unit is a transformed Heron, can affect up to 4 allies | 20 |
-| ![Celerity](https://github.com/user-attachments/assets/741b7600-847d-4c0e-8015-57d472d40450) Celerity | Increase MOV by 2 | 15 |
-| ![Corrosion](https://github.com/user-attachments/assets/e5039729-cdc2-47eb-9458-9d73004600a5) Corrosion | (SKL)% Chance of lowering enemy unit's weapon usability by (Unit Lv / 4) | 10 |
-| ![Counter](https://github.com/user-attachments/assets/f8850598-3bd2-4fe6-800f-68bea55f02f6) Counter | (SKL/2)% Chance to inflict half the damage received to enemy unit | 5 |
-| ![Gamble](https://github.com/user-attachments/assets/0adad698-af15-4932-bab3-be34f18457d0) Gamble | Accuracy halved, but critical chance doubled | 10 |
-| ![Guard](https://github.com/user-attachments/assets/3dfcc58c-59b5-4201-a2fa-dcd8209afaa5) Guard | (SKL)% Chance after hitting an enemy unit to negate counterattack | 10 |
-| ![Insight](https://github.com/user-attachments/assets/ca2dd9b2-dcd0-457d-9849-b6e5db32d7f6) Insight | Accuracy increased by 20 | 0 |
-| ![Knife](https://github.com/user-attachments/assets/1e60c15b-0b5d-4ee2-93f5-47a01256fe62) Knife | Allows unit to equip Knives | 0 |
-| ![Lumina](https://github.com/user-attachments/assets/38d79b97-a0d5-4c1b-8d57-a6b0ce91ba3e) Lumina | Allows unit to equip Light Tomes | 0 |
-| ![Miracle](https://github.com/user-attachments/assets/3a7bb403-0ede-4e1f-bd47-6b3459529e61) Miracle | (LCK)% Chance to reduce damage by half if it would've killed unit | 5 |
-| ![Nihil](https://github.com/user-attachments/assets/1a9b79fb-734b-4459-b556-dd5b8fb56541) Nihil | During battle, skills are negated | 15 |
-| ![Paragon](https://github.com/user-attachments/assets/6d61e7e5-f58d-44d2-9d94-d7b9e64099f6) Paragon | Doubles EXP earned | 15 |
-| ![Parity](https://github.com/user-attachments/assets/3c918c13-5ec8-4732-b7fd-41437ba1a7bc) Parity | During battle, negates both this unit and enemy unit's terrain bonuses, support bonuses, and skills | 5 |
-| ![Provoke](https://github.com/user-attachments/assets/cfcf6990-753c-4dfd-91fe-c06cc7fc725a) Provoke | Increase probability of being attacked by enemy units | 5 |
-| ![Reinforce](https://github.com/user-attachments/assets/d9e7a1a0-762c-432d-bef9-f7760badc4c2) Reinforce | Up to two times, unit can call 3 allied units | 15 |
-| ![Renewal](https://github.com/user-attachments/assets/da537a1c-999c-4002-943f-b252efd57b72) Renewal | At the beginning of the turn, heals by 10% | 15 |
-| ![Resolve](https://github.com/user-attachments/assets/63347171-1997-48cf-8938-5a7f5b90e652) Resolve | STR, SKL, and SPD increase by 50% when Unit's HP is 50% or lower | 10 |
-| ![Saviour](https://github.com/user-attachments/assets/c44702d1-5cbd-4f4f-955d-838cf7e01db5) Saviour | SKL and SPD won't be penalized when rescuing a unit | 10 |
-| ![Serenity](https://github.com/user-attachments/assets/343430fc-78d4-4ad5-8681-2e19a1798ba3) Serenity | Halves the Biorythm effect | 5 |
-| ![Shade](https://github.com/user-attachments/assets/9b2464d6-525f-4b0a-af90-f1fa59eb3f40) Shade | Decreases the probability of being attacked by enemy units | 5 |
-| ![Smite](https://github.com/user-attachments/assets/16fe654f-67d1-4c0c-a5aa-c75a765e9685) Smite | Smite command will push units by 2 blocks instead of 1 | 10 |
-| ![Steal](https://github.com/user-attachments/assets/24090235-cffb-45e2-96cc-e900c4d7a817) Steal | Allows unit to steal items from enemy units | 0 |
-| ![Tempest](https://github.com/user-attachments/assets/f75be610-042a-4c30-a5f2-750388a711cc) Tempest | Doubles the Biorythm effect | 5 |
-| ![Vantage](https://github.com/user-attachments/assets/7d078659-acd0-42cf-9760-a52428f8c4f2) Vantage | Unit will always attack first | 10 |
-| ![Vigilance](https://github.com/user-attachments/assets/5460452f-0d18-4e0b-8977-0c7dbbb17472) Vigilance | Avoidability increased by 20 | 0 |
-| ![Wrath](https://github.com/user-attachments/assets/585a4d84-c8ac-4dfd-83db-2bf6a4bbfd4c) Wrath | Critical hit rate increased by 50% when Unit's HP is 50% or lower | 10 |
-
-**Mastery Skills**
-| Skill | Description | CAP |
-|:-----|:-----|:-----:|
-| ![Aether](https://github.com/user-attachments/assets/e923e724-3df1-424f-8203-7c80cb6029dd) Aether | (SKL)% Chance to activate Sol followed by Luna | 20 |
-| ![Astra](https://github.com/user-attachments/assets/29ba7d64-976c-47f7-8464-90f748e76908) Astra | (SKL/2)% Chance to perform 5 hits for 50% damage | 20 |
-| ![Blessing](https://github.com/user-attachments/assets/4fd479cc-1f06-4182-808a-fdf472f869d2) Blessing | Restore HP to adjacent allied units at beginning of turn | 20 |
-| ![Boon](https://github.com/user-attachments/assets/adf09787-d4bc-4ece-88ad-4fe7122e1692) Boon | Heal adjacent allied units' status effects at beginning of turn | 20 |
-| ![Cancel](https://github.com/user-attachments/assets/ebcac388-fb5b-47b8-bfad-d42783c553a9) Cancel | (SKL)% Chance to negate damage | 20 |
-| ![Deadeye](https://github.com/user-attachments/assets/257016fe-e97b-4279-ad9a-2b096605459a) Deadeye | Doubles accuracy, and (SKL/2)% Chance to put enemy unit to sleep | 20 |
-| ![Flare](https://github.com/user-attachments/assets/593fed82-2792-477a-ae57-9aeb17acc0ab) Flare | (SKL)% Chance to halve enemy unit's RES | 20 |
-| ![Lethality](https://github.com/user-attachments/assets/928c7e73-cc6c-44c1-96cc-49770af85df0) Lethality | 50% Chance when dealing a critical hit to kill the enemy unit (certain enemies not affected) | 20 |
-| ![Luna](https://github.com/user-attachments/assets/63fcc155-916e-4d0c-9c0c-10d6cf8fa3f6) Luna | (SKL)% Chance to ignore enemy unit's defence | 20 |
-| ![Roar](https://github.com/user-attachments/assets/7b425f11-d4b9-4856-9abb-62bba20aae2a) Roar | When used, depletes enemy unit's movement (certain enemies not affected) | 20 |
-| ![Sol](https://github.com/user-attachments/assets/414a07e9-086a-4a45-b043-eda190b17ec5) Sol | (SKL)% Chance to restore HP for the amount of damage inflicted | 20 |
-| ![Stun](https://github.com/user-attachments/assets/7024af75-e113-475d-ad3f-144fe7f4439e) Stun | (SKL/2)% Chance to make enemy unit unable to move | 20 |
-| ![Vortex](https://github.com/user-attachments/assets/173140ac-916c-4501-82e7-a86d5ed658e0) Vortex | Unit can make a 2 range wind magic attack | 20 |
+Another important note about skills is that not only skills will be activated under certain conditions, but may also have a probability of activating, after meeting the condition. The probability of activation is determined by the amount of SKL the unit has, the more equating to a higher probability of activation. Only one skill in the game instead requires the LCK stat of a unit, Miracle.
 
 ## Forge
 
@@ -529,8 +482,6 @@ When clearing a chapter, if you have the related setting activated, you can be n
 
 ## Formulas
 
-### Important formulas used during combat
-
 * **Attack (Physical/Magical)**: STR/MAG + [(Weapon's Might + Triangle Bonus) + Weapon Effectiveness] + Support Bonus
 * **Damage Dealt**: (Attack (Physical/Magical) - Enemy's DEF/RES) + x3 if Critical
 * **Damage Taken**: DEF/RES + Support Bonus + Terrain Bonus
@@ -542,17 +493,15 @@ When clearing a chapter, if you have the related setting activated, you can be n
 * **Staff's Accuracy**: {30 + [(MAG – Enemy Unit’s RES) x 5] + SKL} – (Distance between units x 2)
 * **Critical**: Weapon's Critical + (SKL / 2) + Support Bonus + Bond Bonus + Critical Bonus
 * **Critical (while in combat)**: Player Unit's Critical Chance + Enemy Unit's Avoidance
-* **Dodge**: LCK + Support Bonus (100% if Bond Bonus in effect)
+* **Dodge**: LCK + Support Bonus (100% if Bond Bonus< in effect)
 
-### Explanation of some bonuses
-
-* **Triangle Bonus**: If a weapon is effective against enemy's weapon, **+10 Accuracy** and **+1 Damage**. Otherwise, **-10 Accuracy** and **-1 Damage**.\
-* **Weapon Effectiveness**: If a weapon is effective against an enemy unit, the damage is multiplied by **x2**. Otherwise, it stays neutral, **x1**.\
-* **Support Bonus**: If a unit is at least 3 spaces of distance near another a supported unit, they can get bonuses based on both unit's affinities and support level.\
-* **Bond Bonus**: If a unit has a Bond with another unit, either **+5 Critical Chance** or **+10 Critical Chance** depending on the bond.
-* **Biorhythm Bonus**: Random factor that can be consulted in the unit's stats page at any time. If good, **+5 Accuracy**, or **+10 Accuracy** with the skill **Tempest**, or **+2 Accuracy** with the skill **Serenity**. Otherwise, **-5 Accuracy**, or **-10 Accuracy** with the skill **Tempest**, or **-2 Accuracy** with the skill **Serenity**.\
-* **Terrain Bonus**: Some terrain can either give **+10 Avoidance** or **+1 Defence** or both. Flying units cannot use these bonuses.\
-* **Critical Bonus**: If the unit is a Swordmaster, a Berserker, or a Sniper,**+15**.
+**Triangle Bonus**: If a weapon is effective against enemy's weapon, **+10 Accuracy** and **+1 Damage**. Otherwise, **-10 Accuracy** and **-1 Damage**.\
+**Weapon Effectiveness**: If a weapon is effective against an enemy unit, the damage is multiplied by **x2**. Otherwise, it stays neutral, **x1**.\
+**Support Bonus**: If a unit is at least 3 spaces of distance near another a supported unit, they can get bonuses based on both unit's affinities and support level.\
+**Bond Bonus**: If a unit has a Bond with another unit, either **+5 Critical Chance** or **+10 Critical Chance** depending on the bond.
+**Biorhythm Bonus**: Random factor that can be consulted in the unit's stats page at any time. If good, **+5 Accuracy**, or **+10 Accuracy** with the skill **Tempest**, or **+2 Accuracy** with the skill **Serenity**. Otherwise, **-5 Accuracy**, or **-10 Accuracy** with the skill **Tempest**, or **-2 Accuracy** with the skill **Serenity**.\
+**Terrain Bonus**: Some terrain can either give **+10 Avoidance** or **+1 Defence** or both. Flying units cannot use these bonuses.\
+**Critical Bonus**: If the unit is a Swordmaster, a Berserker, or a Sniper,**+15**.
 
 # Tips and Tricks
 
