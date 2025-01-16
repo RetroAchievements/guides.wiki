@@ -68,7 +68,7 @@ Constellation name - Season when it can be found - Location on the world map whe
 57. Vela - South Sky - South
 58. Reticulum - South Sky - Southeast
 
-Fish Catch list (WIP)
+Fish Catch list (WIP) Certainly not definitive but it works for me  
 
 Freshwater Prawn:       Regular Rod L. Ball Float S.Hook Earthworm    Izumo. by NPC above house
 Flathead:               Regular Rod L. S.Sinker   M.Hook Horsemackrel Izumo. by Boats a little way into the water
@@ -86,3 +86,10 @@ Spotty Knifejaw	        Reg.L.Rod      S.Sinker   M.Hook Shrimp	      Izumo Nort
 Eel		        Lure Rod 6' 	Spinner			      Izumo SouthEast of Shrine
 Brown Trout		Lure Rod 6' 	Minnow			      West of Undine
 Bat Fish		Lure Rod 6'     Crank			      North of Newton in starting town
+
+Pike			Lure Rod 10'	Crank					East Island "demon" south of Inn
+Electric Eel		Lure Rod 10'	Spinner					East Island "demon" southwest of Inn
+Discus			Lure Rod 10'	Spinner					East Island "demon" southwest of Inn
+Leaf Fish		Lure Rod 10'	Worm					East Island "demon" after you leave your boat
+Guppy			Regular rod L	S.Sinker Small hook	FishFeed	East Island "demon" after you leave your boat
+Coelacanth		Lure Rod 10'    Minnow					East Island Northern half "holy"; west side
