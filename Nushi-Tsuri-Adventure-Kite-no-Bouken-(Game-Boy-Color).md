@@ -93,3 +93,8 @@ Discus			Lure Rod 10'	Spinner					East Island "demon" southwest of Inn
 Leaf Fish		Lure Rod 10'	Worm					East Island "demon" after you leave your boat
 Guppy			Regular rod L	S.Sinker Small hook	FishFeed	East Island "demon" after you leave your boat
 Coelacanth		Lure Rod 10'    Minnow					East Island Northern half "holy"; west side
+Badned SeasSneak	Lure Rod 10'    Minnow					East Island Northern half "holy"; west side
+Coelacanth		Lure Rod 10'    Minnow					East Island Northern half "holy"; west side
+Lungfish		Lure Rod 10'    Worm					East Island Northern half "holy"; south of wishing star npc
+Killfish		Lure Rod 10'    Worm					East Island Northern half "holy"; south of wishing star npc
+Buterfly fish		Lure Rod 10'    Popper					East Island Northern half "holy"; south of wishing star npc
