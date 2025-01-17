@@ -1053,7 +1053,6 @@ Mercenaries: 8 (Ike, Titania, Boyd, Oscar, Rhys, Shinon, Gatrie, Soren, Obligato
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/c685b102-543f-441c-bf84-eb785f9ce779) Turn 5:\
 3x Soldiers, to the south;\
 1x Soldier, 1x Archer, to the west.\
-Same reinforcement as the previous one.
 
 #
 
@@ -1293,10 +1292,11 @@ Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/df5e164f-eedc-4da5-932a-fe550364a55b) Turn 2:\
 1x Thief, on the lower-left side of the map.\
+
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/7ef8d136-7a2a-49f3-b93d-74bdae0d0829) When moving towards the top part of the map, designated by the orange line:\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer, 2x Myrmidons, 1x Knight, 1x Priest on the north edge of the map;\
 1x Soldier and 1x Mage, both to the south and to the lower-left side of the map;\
-2x Knights to the left side of the map; 
+2x Knights to the left side of the map.
 
 #
 
@@ -1713,8 +1713,8 @@ Mercenaries: 9
 
 **Other**\
 ![S-Green](https://github.com/user-attachments/assets/888c10ef-d6d3-4944-91d1-fce9b7ab036e) Sephiram\
-![B-Green](https://github.com/user-attachments/assets/9a60d21a-7015-46b6-ac10-4d92fb5835d1) Brom (Can become a Partner by talking to him with Ike; will be recruited in the next chapter when talked to with Ike)\
-![K-Green](https://github.com/user-attachments/assets/3c62b883-4e9d-4606-b8c0-ceb2ef244abf) Kieran (Will be recruited in the next chapter as long as the door of his cell is opened)\
+![B-Green](https://github.com/user-attachments/assets/9a60d21a-7015-46b6-ac10-4d92fb5835d1) Brom (Can become a Partner by talking to him with Ike; will be recruited in the next chapter when talked to with Ike);\
+![K-Green](https://github.com/user-attachments/assets/3c62b883-4e9d-4606-b8c0-ceb2ef244abf) Kieran (Will be recruited in the next chapter as long as the door of his cell is opened);\
 ![N-Green](https://github.com/user-attachments/assets/3fe9e8a1-53e3-4e18-b2f0-6a16abef18a5) Nephnee (Can become a Partner by talking to her with Ike; will be recruited in the next chapter when talked to with Ike)
 
 **Enemy**\
@@ -1823,7 +1823,7 @@ Below is an example of clearing the map with stealth, while also recruiting all 
 Requirements:
 * Ike, to recruit the 2 units that require speaking with him;
 * Volke, to open the cages and the chests;
-* One of your strongest unit, to kill the boss of the map. This can be Soren with a forged Tome, Boyd with an Hammer, Mia with an Armorslayer (with enough STR). They'll be transported by a mounted unit who will also help them defeat the boss (Oscar, Titania).
+* One of your strongest unit, to kill the boss of the map. This can be Soren with a forged Tome, Boyd with an Hammer, Mia with an Armorslayer (with enough STR). They'll be transported by a mounted unit who will also help them defeat the boss (Oscar, Titania);
 * All of your mounted units, for each of the unit that they will carry throughout the map (Titania, Oscar, Marcia).
 
 Always highlight the Soldiers' attack range, or count 7 spaces of distance from them.\
@@ -1887,7 +1887,7 @@ When viewing the base conversation "Man": ![Laguzslayer](https://github.com/user
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/12463d21-9e30-4bee-9431-5473d93a5a4f) Turn 5:\
-![J-Red](https://github.com/user-attachments/assets/63f89422-7b15-4803-af6a-77b4e1a29b16) Jill and 3x Wyvern Riders, in the down-right corner of the map, near where you begin (Jill needs to survive this chapter to being able to recruit her in the next chapter);
+![J-Red](https://github.com/user-attachments/assets/63f89422-7b15-4803-af6a-77b4e1a29b16) Jill and 3x Wyvern Riders, in the down-right corner of the map, near where you begin (Jill needs to survive this chapter to being able to recruit her in the next chapter).
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/58d54fd6-d7df-4195-9876-1c748f4a1ef1) The turn after any unit attacks or enters in the boss' attack range:\
 ![BK-Red](https://github.com/user-attachments/assets/8c4c5233-b941-4a0c-810c-c81722a57ba8) Black Knight, in front of the red house near the wooden bridge
@@ -2158,7 +2158,7 @@ When all the enemies are defeated, the map will be cleared. You'll also get the 
 
 **Conditions**\
 Objective: Defend for 10 Turns\
-Defeat: Ike dies; enemy seizes location
+Defeat: Ike dies, enemy seizes location
 
 #
 
@@ -2201,16 +2201,16 @@ Mercenaries: 12 + 2 (Astride and Gatrie, upon being recruited)
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/86a46fbb-e10a-401a-a2f9-08ab1fe4a1ee) Turn 5:\
-2x Ravens; to the top-left of the map;
+2x Ravens, to the top-left of the map.
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/ddc0deaf-75fd-47b6-aa8b-4f9dab853b57) Turn 5, before the enemy phase:\
-2x Ravens; behind the previous reinforcement;
+2x Ravens, behind the previous reinforcement.
 
 ![Reinforcement - Red](https://github.com/user-attachments/assets/90992607-a677-4fe7-885f-b3236b2a9386) Turn 7:\
-2x Ravens; same location as the first one;
+2x Ravens, same location as the first one.
 
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/95045eaa-7736-47e6-8fcb-8475179d9057) Turn 9:\
-2x Ravens; same one at the previous;
+2x Ravens, same one at the previous.
 
 #
 
@@ -2648,13 +2648,13 @@ When viewing the base conversation "Stefan", and selecting "Yes": ![Occult Scrol
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/4f54a101-6d88-46ca-be4c-472050775aaf) Turn 5:\
-1x Thief, near Devdan;
+1x Thief, near Devdan.
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/ac554674-a935-4eb8-9189-5f726cbb376b) Turn 7:\
-2x Soldiers, at the starting point;
+2x Soldiers, at the starting point.
 
 ![Reinforcement - Red](https://github.com/user-attachments/assets/b3beac55-4b43-445c-8709-554d09e27339) Turn 8:\
-2x Soldiers, same as the previous one;
+2x Soldiers, same as the previous one.
 
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/87c3d417-fbb2-4ce3-9e03-22f4467bff87) Turn 9:\
 1x Archer, 1x Soldier, near Devdan.
@@ -2838,10 +2838,10 @@ Mercenaries: 10 + 2 (Reinforcement Stage 2)
 
 **Enemy Reinforcement**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/a9c25bcd-bc59-4a0e-9d3c-097edef3aad0) When crossing the yellow line:\
-2x Soldiers, to the left;
+2x Soldiers, to the left.
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/b0cbf390-d946-4e4b-91da-bff7f880706b) When crossing the orange line:\
-1x Lance Knight, 1x Sword Knight, near the Wyvern Rider at the top of the map;
+1x Lance Knight, 1x Sword Knight, near the Wyvern Rider at the top of the map.
 
 #
 
@@ -2894,31 +2894,31 @@ Mercenaries: 10 + 2 (Reinforcement Stage 2) + 2 (Reinforcement Stage 3)
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/62ba25fa-2240-4d62-8e06-8f606c21ba1e) Turn 2:\
-2x Mages, 1x Soldier;
+2x Mages, 1x Soldier.
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/2059689f-b161-4bce-9312-a3f34f3fde58) Turn 3:\
-2x Myrmidon, 1x Soldier;
+2x Myrmidon, 1x Soldier.
 
 ![Reinforcement - Red](https://github.com/user-attachments/assets/60fa6e63-101d-4e5c-ad9a-73cf16281c5b) Turn 5:\
-3x Lance Knights;
+3x Lance Knights.
 
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/7768efd3-f306-45a5-8a6b-05377adfd377) Turn 7:\
-1x Archer, 2x Soldiers;
+1x Archer, 2x Soldiers.
 
 ![Reinforcement - Blue](https://github.com/user-attachments/assets/649c6496-4fe0-4c6d-aecb-5c31ff348dcf) Turn 8:\
-2x Soldiers;
+2x Soldiers.
 
 ![Reinforcement - Teal](https://github.com/user-attachments/assets/a92cffca-75fb-4ee2-ab28-c35b0d068475) Turn 9:\
-2x Soldiers;
+2x Soldiers.
 
 ![Reinforcement - Mustard](https://github.com/user-attachments/assets/aa61d3c2-02b2-469c-bb93-9e94f272ff30) When crossing the mustard line:\
-1x Soldier, 1x Mage;
+1x Soldier, 1x Mage.
 
 ![Reinforcement - Emerald](https://github.com/user-attachments/assets/7f02b19b-d57b-4fa2-9ed3-9fd7e77e8659) When crossing the emerald line:\
-1x Myrmidon;
+1x Myrmidon.
 
 ![Reinforcement - Pink](https://github.com/user-attachments/assets/100974b8-b5e0-4903-8cef-8f9007a7c8cf) When crossing the pink line:\
-2x Fighters;
+2x Fighters.
 
 ![Reinforcement - Fuchsia](https://github.com/user-attachments/assets/05ae38ee-f191-4a5b-8afe-f83779a0c442) When crossing the fuchsia line:\
 2x Mages.
@@ -2972,11 +2972,11 @@ Mercenaries: 10 + 2 (Reinforcement Stage 2) + 2 (Reinforcement Stage 3) + 2 (Rei
 
 **Other Reinforcements**\
 ![Reinforcement - Other](https://github.com/user-attachments/assets/677f7e71-8f8f-4f2c-9d89-c38d21ff1f99) When crossing the green line:\
-![T-Green](https://github.com/user-attachments/assets/1b16bbec-4898-4a40-8fa8-75b3fc7f85d4) Tibarn, ![R-Green](https://github.com/user-attachments/assets/7479c477-fde5-4bc4-bd74-d7cb487f5d2b) Reyson, ![J-Green](https://github.com/user-attachments/assets/104d9beb-7204-4101-ae4d-bd950a56fbe3) Janaff, ![U-Green](https://github.com/user-attachments/assets/e3394b1a-136c-4e1d-9bc6-6f381627dfd5) Ulki, near the Knights at the bottom;
+![T-Green](https://github.com/user-attachments/assets/1b16bbec-4898-4a40-8fa8-75b3fc7f85d4) Tibarn, ![R-Green](https://github.com/user-attachments/assets/7479c477-fde5-4bc4-bd74-d7cb487f5d2b) Reyson, ![J-Green](https://github.com/user-attachments/assets/104d9beb-7204-4101-ae4d-bd950a56fbe3) Janaff, ![U-Green](https://github.com/user-attachments/assets/e3394b1a-136c-4e1d-9bc6-6f381627dfd5) Ulki, near the Knights at the bottom.
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/aa684d8d-9865-4593-9850-75cbfb587e4f) Turn 6:\
-3x Bow Knights, 1x Paladin, where the Player Units begin;
+3x Bow Knights, 1x Paladin, where the Player Units begin.
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/95e10f84-8c5f-4b07-b9fb-da7c77f8dfc1) When crossing the green line:\
 1x Lance Knight, 2x Sword Knights, 1x Paladin, close to the boss.
@@ -3590,13 +3590,13 @@ Army: 13 + 1 (Teuroneo, upon being recruited)
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/5b85db9a-b9d0-4cf6-9310-6002a3451864) Turn 6:\
-x1 Fighter, x1 Warrior, to the right of the starting point of your units;
+x1 Fighter, x1 Warrior, to the right of the starting point of your units.
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/c638a3d3-8a9e-4c5a-9c01-0a9da85a743a) Turn 19:\
-x1 Thief, all the way to the left;
+x1 Thief, all the way to the left.
 
 ![Reinforcement - Red](https://github.com/user-attachments/assets/5c802882-e9a2-4b79-99a8-aa1cc31ea8cc) When crossing the red line:\
-x2 Fighters, x1 Warrior, top right of the map;
+x2 Fighters, x1 Warrior, top right of the map.
 
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/f4ca82ea-2ce5-446f-a097-33d9a837985e) When crossing the purple line:\
 x2 Halberdiers, x1 Sniper, near the room to the south with two chests:
@@ -3735,7 +3735,7 @@ If you cleared the chapter and managed to open all of the chests, and not let th
 <summary>Chapter 22: Solo</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/0fd3dbcf-4242-4fd3-9556-776696251002"  width="auto" height="auto">](https://github.com/user-attachments/assets/0fd3dbcf-4242-4fd3-9556-776696251002)
+[<img src="https://github.com/user-attachments/assets/f8d17295-6fce-4cf1-ab8a-15b948cdf05a"  width="auto" height="auto">](https://github.com/user-attachments/assets/f8d17295-6fce-4cf1-ab8a-15b948cdf05a)
 
 #
 
@@ -3776,6 +3776,23 @@ Army: 11
 ![A-White](https://github.com/user-attachments/assets/7daff64a-7dcb-4f8e-9007-bc8a6059b5fe) - ![Chest Key](https://github.com/user-attachments/assets/3c491c0f-cb9c-48a4-968b-ea993c661dc8) Chest Key\
 ![B-White](https://github.com/user-attachments/assets/0118e0e1-b377-401f-a80e-36bec54c5cb6) - ![Chest Key](https://github.com/user-attachments/assets/1fa52e02-2e26-49fb-9e2c-6d9af0af6c93) Chest Key\
 ![C-White](https://github.com/user-attachments/assets/fb9aae3e-b6a1-4e42-936b-afaa5c9ff89c) - ![Bolting](https://github.com/user-attachments/assets/c77cd9a2-fd8f-4921-89d5-886b170503c9) Bolting
+
+#
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/9e7a66ab-a528-4587-a76d-19e2fed1c0c7) Turn 5:\
+1x Thief, on the enclosed room to the right.
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/47624d48-c988-43d7-acf9-052acb277c83) Turn 6:\
+1x Cat, 1x Fighter, to the left of the starting location.
+
+![Reinforcement - Red](https://github.com/user-attachments/assets/78869c1e-e04f-4cbb-875d-429d517a95f3) Turn 10:\
+2x Tigers, 2x Sages, to the right of the starting location.
+
+![Reinforcement - Purple](https://github.com/user-attachments/assets/87a76036-5831-4ec9-af81-391085b65b00) When entering either of the enclosed rooms:\
+1x Tiger, 1x Swordmaster, on the room to the left;
+1x Cat, 1x Sniper, on the room to the right.
+
 
 #
 
@@ -3841,7 +3858,28 @@ _Obtain all treasures during 'Solo' in one session and clear the chapter without
 
 #
 
-**Guide**
+**Guide**\
+This map has many unarmed enemy priestes, placed in parts of the map to make traversing it difficult. It is possible to attack and kill them, it is discouraged to do so. Completing the map while keeping all of them alive, can award you a good amount of BEXP, and an Ashera Staff, an S rank staff that can heal all allies on the map and recover them from any negative status. While you should not attack them, you can still shove them to let yourself pass through certain parts of the map. Mounted units can't Shove other units, so you may need to deploy more on foot units for this map. However, be careful were you're pushing these units, as it may instead block your path, and may need to restart the map if it happens.
+
+There is one Thief on the map that is placed near one of the chests, in the room to the left. This Thief will immediately go for this chest if left alive, making you fail the achievement [Peter's Pence](https://retroachievements.org/achievement/395184). To kill this Thief in time, you may need to kill the units block the way as fast as possible, and to also push the Priest blocking the entrance, which is not realistically possible without using all of your units to do so. A very easy solution, however, is to use a long range tome to kill the Thief. Calill is capable of using these Tomes, and even comes with one already, but if any other unit is capable of using these Tomes, that require at the least a B rank on its element, you may use them too. Killing the Thief like this will let you take care of the other enemy units in that area as you please. For the other Thief that appears on turn 5 in the other room, just make sure to clean up that room with your other units before it appears.
+
+Some enemies can also drop Chest Keys. If you use them, your Volke/Sothe can open just one chest in either of the room, and then immediately go to the other room to open another one. This can save you time in opening them.
+
+For the enemies in the rooms, the room to the left has Swordmasters, while the room to the right has Warriors. Both of them also have Snipers, putting any flying unit in possible danger, unless they have Full Guard equipped. Send lance users on the room to the left, and sword or axe users on the room to the right. Consider also Laguz weapons or other effective weapons against the Laguz that'll appear in either side of the map (they can be a bit tanky).
+
+After taking care of the rooms and any other enemy in the bottom part of the map, there's just the Boss to take care of. He will be behind many unarmed Priestes, and one Bishop among them who doesn't move, but can attack you if you're in his attack range. There are also enemies behind them that will move if you're in their attack range, and a Sage with a Bolting in the middle of them. If you can, kill the Sage first with a long range Tome, then have any high DEF unit force these enemies to attack them by standing in their attack range. If you can't kill the Sage first, then first take care of the other enemies, then push the Priestes away to reach this Sage with any of your units.
+
+The priestes need to be pushed with cautioness, to not block the path instead. Plus, the Bishop can attack, so make sure to unequip any weapons first if you're near this unit. Assuming you've eliminated the enemy units first, the way to creat a path with pushing should look like this:
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ae78d42f-ed52-4102-a058-dc2b20270aec"/>
+</p>
+
+When done so, you can reach the boss and the rest of the enemy units on the top of the map.
+
+The boss of the map can be extremeley dangerous. He wields an Axe Killer and a Killer Bow, so he has a good chance of dealing a critical hit and possibly killing any of your units. He starts off with the Axe equipped, so attacking from range will be safe (if you can retreat that unit right after from his attack range). What complicates the situation even more, is that he has two Priestes around him, one with Mend, and one with Physic, so they can heal him almost fully on the next turn. So you'll also need to be able to kill him from the distance. Incidentally, he has low RES, so he can be easily killed by using Calill, or any other Mage/Sage unit that can use a long range Tome. If they can't attack the boss twice, use Reyson to give them another attack. If they can't kill him in one turn, they should be able to in the next one, since he won't heal fully. Plus, the Sage in the middle of the map drops a Bolting that can be used against him.
+
+Once you've killed the boss, you'll clear the chapter and earn the achievement [Holy Spirit Activate](https://retroachievements.org/achievement/395182). You'll also earn [Pacifist](https://retroachievements.org/achievement/395183) and the Ashera Staff if you left all the Priestes alive, and also [Peter's Pence](https://retroachievements.org/achievement/395184) if you opened all the chests in the level.
 
 </details>
 
