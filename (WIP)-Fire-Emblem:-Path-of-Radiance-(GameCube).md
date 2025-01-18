@@ -3923,7 +3923,7 @@ Army: 13 + 1 (Haar, upon being recruited)
 ![Iron Ballista](https://github.com/user-attachments/assets/0b7f2180-eeee-41ea-b23f-9ff3c0479978) Iron Ballista\
 ![Killer Ballista](https://github.com/user-attachments/assets/0e3d952b-0968-4c8c-8580-10411f5b2d6e) Killer Ballista (10% Crit)\
 ![Stone Thrower](https://github.com/user-attachments/assets/5491be28-7bd0-4c85-bf53-768de4f545e6) Stone Thrower (damages units surrounding target)\
-![Trap](https://github.com/user-attachments/assets/890e53c1-c500-463b-bbbf-50286043d090) Trap (if a unit moves in this tile, ends its movement; can still counterattack enemies)
+![Trap](https://github.com/user-attachments/assets/890e53c1-c500-463b-bbbf-50286043d090) Trap (if a unit moves in this tile, they won't be able to move, even if refreshed with Canto; can still counterattack enemies)
 
 #
 
@@ -3937,7 +3937,7 @@ Army: 13 + 1 (Haar, upon being recruited)
 #
 
 **Other Reinforcements**\
-![Reinforcement - Other](https://github.com/user-attachments/assets/2a3517a0-74f1-4da0-8411-4c71a136437a) When crossing the green line:\
+![Reinforcement - Other](https://github.com/user-attachments/assets/2a3517a0-74f1-4da0-8411-4c71a136437a) When crossing the green line, the turn after:\
 5x Paladins, near the boss.
 
 **Enemy Reinforcements**\
