@@ -84,28 +84,6 @@ Most of the chapters in the game contain missable achievements, some of them bei
 
 Because of how some of these achievements are structured, a heads-up about them is necessary before starting the game. For more in-depht explanation about them, consult their chapter's portion of the guide.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460425.png">
-
-<big><pre>
-[Solid Ike (10)](https://retroachievements.org/achievement/394830)
-_Clear 'Prisoner Release' without alarming the guards_
-</pre></big>
-
-**Chapter 10: Prisoner Release**\
-This can be easy to do, just by deploying Ike, and have him reach the escape point. If you're also interested in getting all the treasures and recruiting all of the units here, you'll also need other units to do so. Volke, the Thief you'll recruit at the beginning of this chapter, is necessary to open the gates as fast as possible. Ike is necessary to recruit 2 out of the 3 units in prison (one of them requires to just open the cage). You may also need another unit who is strong enough to kill the boss, to have access to the chests north-west, and 3 of your mounted units, to transport everyone as fast as possible to different points on the map.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460508.png">
-
-<big><pre>
-[Freedom and Peace (10)](https://retroachievements.org/achievement/394905)
-_Clear 'The Feral Frontier' while not killing any Laguz_
-</pre></big>
-
-**Chapter 15: The Feral Frontier**\
-For the achievement itself, you are only required to defeat the boss, Muarim, and nobody else. The most simpler way to do it is by deploying a Marcia or a Jill who are very strong and capable of wielding the Laguz Lance (can be found in the prior chapter to this one). If they can't defeat Muarim by themselves, have them also carrying Soren or Ilyana with a forged fire tome. They would both need to be promoted, especially for the Mage, as becoming a Sage would give them +1 in MOV, making it much easier to strategize.\
-If you're also interested in getting all of the treasures in the map, to also earn the achievement [Is That an OSRS Reference?](https://retroachievements.org/achievement/394906), you'll also need to deploy either Volke or Sothe, or both if you want to be more efficient and faster in collecting the items (can be difficult, due to Sothe being weak). You'll also need to deploy Lethe or Mordecai, to recruit Stephan, and possibly your remaining flying unit to bring them to the tile north-east of the map for the recruitment.
-
-
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460515.png">
 
 <big><pre>
@@ -390,7 +368,7 @@ There are items of exclusive use to the Laguz that can alter the gauge, effectiv
 
 The weapon triangle dictates whether a unit will be at an advantage or in a disadvantage against the enemy unit based on the weapons they have equipped. A unit whose weapon is at an advantage gets **+1 damage** and **+10 accuracy**, but if at a disadvantage they instead suffer **-1 damage** and **-10 accuracy**. Bows, Knifes, and Light Tomes are not part of the triangle and don't get any positive or negative effects, thus considered neutral.
 
-In Path of Radiance, the variant of the triangle for the tomes functions differently, due to the game not having any dark tomes.
+In Path of Radiance, the variant of the triangle for the tomes functions differently to the other games that have it, due to there being no dark tomes in the game.
 
 <table>
 <tr><th> Weapon Triangle </th><th> Magic Triangle </th></tr>
