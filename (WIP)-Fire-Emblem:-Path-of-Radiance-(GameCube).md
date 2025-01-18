@@ -3912,10 +3912,10 @@ Clear the chapter: 200 BEXP
 
 #
 
-![Ballista](https://github.com/user-attachments/assets/deb2686e-8973-4509-8e2a-55c5d27f4ef8) Ballista (18 MT, 3-15 Range)\
-![Iron Ballista](https://github.com/user-attachments/assets/0b7f2180-eeee-41ea-b23f-9ff3c0479978) Iron Ballista (22 MT, 3-15 Range)\
-![Killer Ballista](https://github.com/user-attachments/assets/0e3d952b-0968-4c8c-8580-10411f5b2d6e) Killer Ballista (20 MT, 10 Crit, 3-10 Range)\
-![Stone Thrower](https://github.com/user-attachments/assets/5491be28-7bd0-4c85-bf53-768de4f545e6) Stone Thrower (20 MT, 100% ACC, damages units surrounding target, 3-10 Range)\
+![Ballista](https://github.com/user-attachments/assets/deb2686e-8973-4509-8e2a-55c5d27f4ef8) Ballista\
+![Iron Ballista](https://github.com/user-attachments/assets/0b7f2180-eeee-41ea-b23f-9ff3c0479978) Iron Ballista\
+![Killer Ballista](https://github.com/user-attachments/assets/0e3d952b-0968-4c8c-8580-10411f5b2d6e) Killer Ballista (10% Crit)\
+![Stone Thrower](https://github.com/user-attachments/assets/5491be28-7bd0-4c85-bf53-768de4f545e6) Stone Thrower (damages units surrounding target)\
 ![Trap](https://github.com/user-attachments/assets/890e53c1-c500-463b-bbbf-50286043d090) Trap (if a unit moves in this tile, ends its movement; can still counterattack enemies)
 
 </td></tr>
