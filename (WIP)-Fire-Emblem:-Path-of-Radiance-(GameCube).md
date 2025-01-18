@@ -3932,7 +3932,7 @@ Army: 13 + 1 (Haar, upon being recruited)
 ![A-White](https://github.com/user-attachments/assets/6523fe0d-139d-40f2-b048-091807454f4b) - ![Longbow](https://github.com/user-attachments/assets/dde51ef5-b19b-4c5d-b678-ac619029425e) Long Bow\
 ![B-White](https://github.com/user-attachments/assets/f919615d-4cbc-4201-bf13-6e2a0dc1d05a) - ![Blizzard](https://github.com/user-attachments/assets/f9172fd9-2548-4fc1-96bf-aebf97e4b4e1) Blizzard\
 ![C-White](https://github.com/user-attachments/assets/1286e5b9-9c34-4e8f-87fd-5df2902e2f7e) - ![Killer Bow](https://github.com/user-attachments/assets/99055c1c-3477-4bbc-841a-ef0b5035b901) Killer Bow\
-![D-White](https://github.com/user-attachments/assets/37d1fefe-42df-4e1a-b235-a36458d04c49) - ![Heavy Spear](https://github.com/user-attachments/assets/2e5e3128-b6cb-4998-9f4b-31b2fb636021) Heavy Lance\
+![D-White](https://github.com/user-attachments/assets/37d1fefe-42df-4e1a-b235-a36458d04c49) - ![Heavy Spear](https://github.com/user-attachments/assets/2e5e3128-b6cb-4998-9f4b-31b2fb636021) Heavy Lance
 
 #
 
@@ -4010,7 +4010,20 @@ _Clear 'The Great Bridge'_
 
 #
 
-**Guide**
+**Guide**\
+Before the start of the Chapter, among the base conversations you can get an Hammerne staff. This staff can restore all the usability of any weapon/staff equipped by another unit. This can either restore a Silence Staff, the Ashera Staff, or any long range tome. It is highly suggested to grab it.
+
+Two obstacles presents themselves in this map: the first ones, are the hidden traps. If any unit moves in these tiles, they immediately end their turn. This doesn't take effect just by a unit moving in that tile, but also if they have to move there to reach another tile (just like bumping against an enemy unit in fog of war). All of the traps are already tracked in the map, and you should avoid them as much as possible. Flying units can't be affected by these traps, of course.
+
+The second obstacle is the presence of Ballistas. This can put any flying unit that does not have a Full Guard equipped in danger (even the Stone Thrower is effective against them), or also any unit who has low DEF. Certain traps are also set up in a way to not make it easy to reach the Archers/Snipers operating the Ballistas. If you have any available, you could use a long range tome to immediately kill the units operating them, or Long Bows to reach the Ballistas easily. Sending first your high DEF units is mandatory, and even better if there are any staff user that can use Physic, to keep themselves out of their range. There are also some Mages/Sages on the bridge, including one with Blizzard, a wind long range tome, so consider bringing a Pure Water too if magic is a concern.
+
+Haar is initially in the middle of the map, but before your first turn will disappear. When reaching the middle point of the map, he appears again behind you, all the way to the right. To recruit him, just talk to him with Jill. This will earn you [Taking a Nap](https://retroachievements.org/achievement/395186).
+
+Some green units will appear by reaching half-way through the bridge. It doesn't matter if they die or not, and they may attract the attention of other enemy units or even do some damage to Petrine.
+
+The boss, Petrine, comes with a Lance that deals fire damage. For damage calculation, it uses the MAG stat of the unit, rather then their STR. Even so, Petrine does have a good amount of MAG to still deal some damage, or even more depending on your unit's RES. Use any unit with high enough RES, or use magic users to deal the most damage while avoiding counterattack.
+
+Ending the map and the chapter will get you the achievement [Riven Bridge](https://retroachievements.org/achievement/395185).
 
 </details>
 
