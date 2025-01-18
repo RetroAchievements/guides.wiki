@@ -3894,7 +3894,7 @@ Once you've killed the boss, you'll clear the chapter and earn the achievement [
 <summary>Chapter 23: The Great Bridge</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/1ae1d1d7-2d89-443b-9ad6-a2d3a90c2f0c"  width="auto" height="auto">](https://github.com/user-attachments/assets/1ae1d1d7-2d89-443b-9ad6-a2d3a90c2f0c)
+[<img src="https://github.com/user-attachments/assets/85f7e6a4-58fb-465c-9ee3-0a728bc16b67"  width="auto" height="auto">](https://github.com/user-attachments/assets/85f7e6a4-58fb-465c-9ee3-0a728bc16b67)
 
 #
 
