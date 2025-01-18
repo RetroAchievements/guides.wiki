@@ -528,7 +528,7 @@ When clearing a chapter, if you have the related setting activated, you can be n
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Defeat boss\
 Defeat: Ike dies
 
@@ -626,7 +626,7 @@ Simply open your inventory during your turn, select the Trainer and discard it. 
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Seize\
 Defeat: Ike dies
 
@@ -721,7 +721,7 @@ The boss can be easily defeated by Titania, but consider sending Ike instead, so
 
 #
 
-**Conditions**\
+**Objective**\
 Objective: Rout enemy\
 Defeat: Ike dies
 
@@ -819,7 +819,7 @@ As you move forward, make use of the thickest in the middle of the map to per ch
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Defeat boss\
 Defeat: Ike dies
 
@@ -924,7 +924,7 @@ Killing the boss will end the chapter and get you the achievement [Sea Scum](htt
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Defeat boss\
 Defeat: Ike dies
 
@@ -1021,7 +1021,7 @@ Killing the boss will finish the chapter and give you the achievement [The War B
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Defend for 6 turns\
 Defeat: Ike dies; enemy seizes location
 
@@ -1142,7 +1142,7 @@ When you've defended the point until the last turn, if you've killed Dakova, you
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Escape\
 Defeat: Ike dies
 
@@ -1253,7 +1253,7 @@ When you've cleared this map by making Ike escape, you'll get [Escaping the Home
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Rout Enemy\
 Defeat: Ike dies
 
@@ -1381,7 +1381,7 @@ After taking care of all the enemies carefully, you can go and kill the boss. Ma
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Defend for 8 turns\
 Defeat: Ike dies, Enemy seizes location
 
@@ -1527,7 +1527,7 @@ _Clear 'Despair and Hope'_
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Seize\
 Defeat: Ike dies
 
@@ -1694,7 +1694,7 @@ When defeated, have Ike seize the point to finish the map. You'll also earn [Pir
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Escape\
 Defeat: Ike dies
 
@@ -1849,7 +1849,7 @@ When Ike escapes through the escape point, whether in stealth or not, you'll get
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Arrive\
 Defeat: Ike dies
 
@@ -2010,7 +2010,7 @@ Your only obstacle will be a Knight guarding the Arrive point with a Javelin. On
 
 #
 
-**Conditions**\
+**Objective**\
 Objective: Rout enemy\
 Defeat: Ike dies
 
@@ -2156,7 +2156,7 @@ When all the enemies are defeated, the map will be cleared. You'll also get the 
 
 #
 
-**Conditions**\
+**Objective**\
 Objective: Defend for 10 Turns\
 Defeat: Ike dies, enemy seizes location
 
@@ -2338,7 +2338,7 @@ If you clear the chapter on Hard Mode, you'll also earn [Halfway through a Hard 
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Defeat Boss\
 Defeat: Ike dies
 
@@ -2457,7 +2457,7 @@ Once the boss is killed, the chapter will end, and will earn you [Sniffing the T
 
 #
 
-**Conditions**\
+**Objective**\
 Objective: Defeat boss\
 Defeat: Ike dies
 
@@ -2607,7 +2607,7 @@ Simply clearing the map will earn you [Desert Classic](https://retroachievements
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Seize\
 Defeat: Ike dies
 
@@ -2745,7 +2745,7 @@ After killing the boss, have Ike seize the objective, once you've also opened al
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Rout Enemy\
 Defeat: Ike dies
 
@@ -2807,7 +2807,7 @@ Once you've defeated all of the enemies, you'll proceed to Stage 2.
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Arrive\
 Defeat: Ike dies
 
@@ -2862,7 +2862,7 @@ Once any of your units has reached the point, you'll move on to Stage 3.
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Survive for 10 turns\
 Defeat: Ike dies
 
@@ -2942,7 +2942,7 @@ If you are able to survive for 10 turns, you'll move to the final Stage.
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Defeat boss\
 Defeat: Ike dies
 
@@ -3055,7 +3055,7 @@ When Oliver is defeated, you'll finally clear this chapter and earn the achievem
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Rout\
 Defeat: Ike dies
 
@@ -3231,7 +3231,7 @@ When all the enemies in the map have been defeated, you'll finish the chapter an
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Defeat Boss\
 Defeat: Ike dies
 
@@ -3248,6 +3248,9 @@ Army: 13
 
 **Enemy**\
 32x Army
+
+**Objects**\
+![Ballista](https://github.com/user-attachments/assets/deb2686e-8973-4509-8e2a-55c5d27f4ef8) Ballista
 
 #
 
@@ -3402,7 +3405,7 @@ Further note, after some dialog, Volke will ask you if you would like to hire hi
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Arrive 20 turns\
 Defeat: Ike dies, Exceed 20 Turns
 
@@ -3550,7 +3553,7 @@ Clearing this chapter, by making any allied unit arrive at the point, will earn 
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Seize\
 Defeat: Ike dies
 
@@ -3739,7 +3742,7 @@ If you cleared the chapter and managed to open all of the chests, and not let th
 
 #
 
-**Conditions**\
+**Objective**\
 Victory: Defeat boss\
 Defeat: Ike dies
 
@@ -3891,16 +3894,11 @@ Once you've killed the boss, you'll clear the chapter and earn the achievement [
 <summary>Chapter 23: The Great Bridge</summary>
 <br>
 
-<table>
-<tr></tr>
-<tr><td>
+[<img src="https://github.com/user-attachments/assets/1ae1d1d7-2d89-443b-9ad6-a2d3a90c2f0c"  width="auto" height="auto">](https://github.com/user-attachments/assets/1ae1d1d7-2d89-443b-9ad6-a2d3a90c2f0c)
 
-[<img src="https://github.com/user-attachments/assets/1789173f-1dc3-4557-8ac8-697d8f5f732a"  width="auto" height="auto">](https://github.com/user-attachments/assets/1789173f-1dc3-4557-8ac8-697d8f5f732a)
-<div align="center"><sub>Click on image to zoom in</sub></div>
+#
 
-</td><td>
-
-**Conditions**\
+**Objective**\
 Victory: Seize\
 Defeat: Ike dies
 
@@ -3912,15 +3910,96 @@ Clear the chapter: 200 BEXP
 
 #
 
+**Ally**\
+Army: 13 + 1 (Haar, upon being recruited)
+
+**Enemy**\
+![B-Red](https://github.com/user-attachments/assets/ae5a48be-91f0-4aed-98a7-b0b5b64cc554) Petrine\
+![H-Red](https://github.com/user-attachments/assets/7512cbb8-302f-414d-b976-6822e5120d38) Haar (can be recruited by talking to him with Jill)\
+40x Army
+
+**Objects**\
 ![Ballista](https://github.com/user-attachments/assets/deb2686e-8973-4509-8e2a-55c5d27f4ef8) Ballista\
 ![Iron Ballista](https://github.com/user-attachments/assets/0b7f2180-eeee-41ea-b23f-9ff3c0479978) Iron Ballista\
 ![Killer Ballista](https://github.com/user-attachments/assets/0e3d952b-0968-4c8c-8580-10411f5b2d6e) Killer Ballista (10% Crit)\
 ![Stone Thrower](https://github.com/user-attachments/assets/5491be28-7bd0-4c85-bf53-768de4f545e6) Stone Thrower (damages units surrounding target)\
 ![Trap](https://github.com/user-attachments/assets/890e53c1-c500-463b-bbbf-50286043d090) Trap (if a unit moves in this tile, ends its movement; can still counterattack enemies)
 
+#
+
+**Enemy Drops**\
+![B-Red](https://github.com/user-attachments/assets/0f331814-3872-4057-b5a3-c3d62f01c60b) - ![Flame Lance](https://github.com/user-attachments/assets/a3178c31-542f-44a2-9672-136d1e5631b5) Flame Lance\
+![A-White](https://github.com/user-attachments/assets/6523fe0d-139d-40f2-b048-091807454f4b) - ![Longbow](https://github.com/user-attachments/assets/dde51ef5-b19b-4c5d-b678-ac619029425e) Long Bow\
+![B-White](https://github.com/user-attachments/assets/f919615d-4cbc-4201-bf13-6e2a0dc1d05a) - ![Blizzard](https://github.com/user-attachments/assets/f9172fd9-2548-4fc1-96bf-aebf97e4b4e1) Blizzard\
+![C-White](https://github.com/user-attachments/assets/1286e5b9-9c34-4e8f-87fd-5df2902e2f7e) - ![Killer Bow](https://github.com/user-attachments/assets/99055c1c-3477-4bbc-841a-ef0b5035b901) Killer Bow\
+![D-White](https://github.com/user-attachments/assets/37d1fefe-42df-4e1a-b235-a36458d04c49) - ![Heavy Spear](https://github.com/user-attachments/assets/2e5e3128-b6cb-4998-9f4b-31b2fb636021) Heavy Lance\
+
+#
+
+**Other Reinforcements**\
+![Reinforcement - Other](https://github.com/user-attachments/assets/2a3517a0-74f1-4da0-8411-4c71a136437a) When crossing the green line:\
+5x Paladins, near the boss.
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/1b67f3f1-07f9-4c84-96c2-66abeb2dcd4a) When crossing the yellow line:\
+1x Swordmaster, 2x Myrmidons, near the starting point.
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/4c9ee85d-9030-42c2-a59b-fa1ed7740130) When crossing the orange line:\
+1x Paladin, 2x Sword Knights, on the top-right corner, near the starting point.
+
+![Reinforcement - Red](https://github.com/user-attachments/assets/65bd2ef9-90db-4076-9a33-d6ffbb32a170) When crossing the red line:\
+![H-Red](https://github.com/user-attachments/assets/acf5864f-9f96-4a3e-b534-b548d20a5604) Haar, 3x Wyvern Riders, all the way to the right.
+
+![Reinforcement - Purple](https://github.com/user-attachments/assets/50fb5a39-a13e-467a-bac6-6c0e9045511a) When crossing the purple line:\
+1x Wyvern Lord, 2x Wyvern Riders, all the way to the left, close to where the green units appear.
+
+#
+
+**Boss**
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_petrine_fe09](https://github.com/user-attachments/assets/b3256e1e-eb05-4a9b-b0f7-f341841234bb)\
+**Petrine**
+
+| **Paladin** | **Lv 18** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 9 | 9 | 32 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 43 | 20 | 18 | 22 | 23 | 10 | 23 | 19 |
+
+| ![Flame Lance](https://github.com/user-attachments/assets/a3178c31-542f-44a2-9672-136d1e5631b5) Flame Lance | ![Elixir](https://github.com/user-attachments/assets/c1447ad6-6a6a-42df-a0bc-1171397bf834) Elixir |
+|:-----|:-----|
+
+| ![Daunt](https://github.com/user-attachments/assets/a4f9c4e2-833c-49f7-bd4d-26a677150a7f) Daunt |
+|:-----|
+
 </td></tr>
 </table>
 
+#
+
+**Achievements**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460496.png">
+
+<big><pre>
+[Taking a Nap (5)](https://retroachievements.org/achievement/395186)
+_Recruit Haar_
+</pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460456.png">
 
@@ -3929,12 +4008,9 @@ Clear the chapter: 200 BEXP
 _Clear 'The Great Bridge'_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460496.png">
+#
 
-<big><pre>
-[Taking a Nap (5)](https://retroachievements.org/achievement/395186)
-_Recruit Haar_
-</pre></big>
+**Guide**
 
 </details>
 
