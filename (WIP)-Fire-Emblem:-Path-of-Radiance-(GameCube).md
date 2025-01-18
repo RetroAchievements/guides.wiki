@@ -210,13 +210,7 @@ Naturally, you'll also need a Thief/Assassin to steal the Rexaura, whose SPD is 
 
 Trial Maps are extra content that can be unlocked either by finishing the game on a certain difficulty, with Hard Mode letting you unlocking all three of them, or connecting the gamecube with each of the Fire Emblem games for the GBA through link cable. Only maps that can be unlocked in-game have achievements about them, while the ones through link cable have been left out.
 
-Trial Maps will let you use characters that you've used up until the final chapter, as well as any item you've left in your convoy in that save. You also have the possibility of using extra characters that can be unlocked by finishing the game a number of times, only usable in Trial Maps.
-
-* ![Small_portrait_oliver_fe09](https://github.com/user-attachments/assets/59e7076a-4e80-4267-a1e7-3f2f56202ddf) **Oliver**: Beat the game three times
-* ![Small_portrait_shiharam_fe09](https://github.com/user-attachments/assets/d02e2273-0ca5-44e3-9b69-8186b4805bb1) **Shiharam**: Beat the game five times
-* ![Small_portrait_petrine_fe09](https://github.com/user-attachments/assets/71d93fe8-2c1e-4c66-afc3-c5b2fa8ba6a2) **Petrine**: Beat the game seven times
-* ![Small_portrait_bryce_fe09](https://github.com/user-attachments/assets/653da72a-9d33-452c-9e9e-b5dab62a7c9e) **Bryce**: Beat the game ten times
-* ![Small_portrait_ashnard_01_fe09](https://github.com/user-attachments/assets/3321f68d-0f24-46e0-9aac-ea689bb62cdd) **Ashanard**: Beat the game fifteen times
+The Trial Maps will let you use your finished game save, with any units or items that you have.
 
 <details><summary>Related Achievements</summary>
 
@@ -296,6 +290,7 @@ These items are only available on a completed save file, and can increase the eq
 ## Support
 
 ### Support Bonus
+
 The support system in this title works a bit differenly compared to other titles. Units that have a support between eachother can simply increase it by being deployed on the same map for a certain amount of time, with no need to be close with each other all the time. When they have been in enough maps together, they can then have a Support Conversation in the base to increase the level of support. Each unit can have at most 5 support levels in total with all units they can have support with.
 
 The bonuses from the support will depend on the type of affinity between both units. These will then get summed up together, and then get multiplied based on the support level between both units, up to x3 with A level support.
@@ -320,42 +315,38 @@ Some units can have an extra bonus based on their relationships between eachothe
 
 | Units | Critical Chance |
 |:-----:|:-----:|
-| ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/f906dc62-0466-4a86-9917-d6fa574a31c0) ![Small_portrait_mist_fe09](https://github.com/user-attachments/assets/927eb8ed-aaab-4c23-9091-9ed5829af536) | +10% |
-| ![Small_portrait_boyd_fe09](https://github.com/user-attachments/assets/fcd12f25-3341-4db6-a103-c09791a35081) ![Small_portrait_oscar_fe09](https://github.com/user-attachments/assets/a6e64788-49d6-40d0-a3e8-bd7d4945e861) ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/b9292fed-9a0c-4479-a8c4-2f74f8a438c2) | +10% |
-| ![Small_portrait_lethe_fe09](https://github.com/user-attachments/assets/41dd07eb-d1fc-4820-bde0-1bdc964f47f8) ![Small_portrait_mordecai_fe09](https://github.com/user-attachments/assets/3813e960-4bfc-411f-a572-a709f514229e) | +5% |
-| ![Small_portrait_marcia_fe09](https://github.com/user-attachments/assets/36f0a2d2-fadc-40ae-8880-29cbb01489f8) ![Small_portrait_makalov_fe09](https://github.com/user-attachments/assets/5625afdd-772c-4381-a21e-fee419242c16) | +5% |
-| ![Small_portrait_tormod_fe09](https://github.com/user-attachments/assets/f5bb727e-ad77-488c-8f92-e68f59bd5506) ![Small_portrait_muarim_fe09](https://github.com/user-attachments/assets/c1d70b98-f939-46cf-bc12-99dde307854e) | +10% |
-| ![Small_portrait_ulki_fe09](https://github.com/user-attachments/assets/a7998e55-5323-4cc9-ad5c-6d2fd8a03157) ![Small_portrait_janaff_fe09](https://github.com/user-attachments/assets/19ab9dc3-223e-439c-99e0-10ea58650c46) ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/571dc551-3d4c-4e6f-b64f-93ff1c8bf0a6) | +5% |
-| ![Small_portrait_rolf_fe09](https://github.com/user-attachments/assets/b9292fed-9a0c-4479-a8c4-2f74f8a438c2) ![Small_portrait_shinon_fe09](https://github.com/user-attachments/assets/c8ffb59d-ed23-40e8-a317-ce5683f83fd7) | +5% |
-| ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/e3c4d35a-9c8e-447b-a1f7-9b0d1403642d) | +5% |
-| ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) ![Small_portrait_bastian_fe09](https://github.com/user-attachments/assets/f0219207-a363-48ae-9c2b-bb7f03b7082b) | +10% |
-| ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3)  ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/0df64942-bc1b-4625-8474-05514f0294e4) | +5% |
-| ![Small_portrait_calill_fe09](https://github.com/user-attachments/assets/8a94da0c-89cb-4413-83b9-ce93a5a4c924) ![Small_portrait_largo_fe09](https://github.com/user-attachments/assets/7568d951-f303-4d43-bea2-91395808cdd1) | +10% |
-| ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/e3c4d35a-9c8e-447b-a1f7-9b0d1403642d) | +10% |
-| ![Small_portrait_tibarn_fe09](https://github.com/user-attachments/assets/8f0c9321-daa1-49ae-a75c-07242a49e96f) ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/27ced0ec-c8b6-4890-be50-a77e75260479) | +10% |
-| ![Small_portrait_naesala_fe09](https://github.com/user-attachments/assets/f6022a4a-c352-4d63-b700-0381548aa109) ![Small_portrait_reyson_fe09](https://github.com/user-attachments/assets/571dc551-3d4c-4e6f-b64f-93ff1c8bf0a6) | +5% |
+| Ike, Mist | +10% |
+| Boyd, Oscar, Rolf | +10% |
+| Lethe, Mordecai | +5% |
+| Marcia, Makalov | +5% |
+| Tormod, Muarim | +10% |
+| Reyson, Ulki, Janaff | +5% |
+| Rolf, Shinon | +5% |
+| Geoffrey, Lucia | +5% |
+| Geoffrey, Bastian | +10% |
+| Geoffrey, Kieran | +5% |
+| Calill, Largo | +10% |
+| Elincia, Lucia | +10% |
+| Tibarn, Reyson | +10% |
+| Naesala, Reyson | +5% |
 
 </td><td>
 
 | Unit | Protects |
 |:-----:|:-----:|
-| ![Small_portrait_ike_ranger_01_fe09](https://github.com/user-attachments/assets/f906dc62-0466-4a86-9917-d6fa574a31c0) | ![Small_portrait_soren_fe09](https://github.com/user-attachments/assets/b3046e24-f822-4067-94b0-af7a35d9d543) |
-| ![Small_portrait_tanith_fe09](https://github.com/user-attachments/assets/12b22ba6-bdfa-41da-8c3b-7c5b87132892) | ![Small_portrait_marcia_fe09](https://github.com/user-attachments/assets/36f0a2d2-fadc-40ae-8880-29cbb01489f8) |
-| ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) | ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/0df64942-bc1b-4625-8474-05514f0294e4) |
-| ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) | ![Small_portrait_geoffrey_fe09](https://github.com/user-attachments/assets/72ce0209-71be-47b2-b152-72081643e8b3) |
-| ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) | ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/e3c4d35a-9c8e-447b-a1f7-9b0d1403642d) |
-| ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) | ![Small_portrait_bastian_fe09](https://github.com/user-attachments/assets/f0219207-a363-48ae-9c2b-bb7f03b7082b) | ![Small_portrait_lucia_fe09](https://github.com/user-attachments/assets/e3c4d35a-9c8e-447b-a1f7-9b0d1403642d) |
-| ![Small_portrait_elincia_fe09](https://github.com/user-attachments/assets/ebe46645-fa4c-4d97-9395-a37285d0900d) | ![Small_portrait_kieran_fe09](https://github.com/user-attachments/assets/0df64942-bc1b-4625-8474-05514f0294e4) |
-| ![Small_portrait_tibarn_fe09](https://github.com/user-attachments/assets/8f0c9321-daa1-49ae-a75c-07242a49e96f) | ![Small_portrait_ulki_fe09](https://github.com/user-attachments/assets/a7998e55-5323-4cc9-ad5c-6d2fd8a03157) |
-| ![Small_portrait_tibarn_fe09](https://github.com/user-attachments/assets/8f0c9321-daa1-49ae-a75c-07242a49e96f) | ![Small_portrait_janaff_fe09](https://github.com/user-attachments/assets/19ab9dc3-223e-439c-99e0-10ea58650c46) |
+| Ike | Soren |
+| Tenith | Marcia |
+| Geoffrey | Kieran |
+| Elincia | Geoffrey |
+| Elincia | Lucia |
+| Elincia | Bastian |
+| Elincia | Kieran |
+| Tibarn | Ulki |
+| Tibarn | Janaff |
 
 </td></tr> </table>
 
 ## Biorhythm Bonus
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/06675249-a262-4c99-8264-3468b7f688f7"/>
-</p>
 
 The Biorhythm is another mechanic that can either increase or decrease the unit's Accuracy and Evasion based on the status of their Biorhythm, which can be seen in the unit's status screen. The indicator will tell you the current status of the Biorhythm of the unit, whether it's good, bad, or neutral. This indicator moves forward at the beginning of each turn, and can also move slightly every 10 battles the unit participates. The indicator also starts at different points for every unit everytime you boot up or restart the game.
 
@@ -382,13 +373,13 @@ Once transformed, any action that would increase it instead decreases it. When i
 Laguz units can also have varying amount of starting transformation gauge, depending on the character. For example, Lethe has a starting gauge of 16/20. This would essentially mean that Lethe can transform right on the first turn, and immediately attack the enemy.
 
 | Laguz | Not Transformed (Turn) | Not Transformed (Battle) | Transformed (Turn) | Transformed (Battle) |
-|:-----:|:-----:|:-----:|:-----:|:-----:|
+|:-----|:-----:|:-----:|:-----:|:-----:|
 | Everyone | +4 | +3 | -3 | -1 |
 
 There are items of exclusive use to the Laguz that can alter the gauge, effectively making them stay transformed for longer.
 
 | Item | Effect |
-|:-----:|:-----|
+|:-----|:-----|
 | ![Laguz Stone](https://github.com/user-attachments/assets/e38f02c4-0220-4cca-adef-b0686c6f5db2) Laguz Stone | Transforms the Laguz on use |
 | ![Demi Band](https://github.com/user-attachments/assets/4649a14a-e15e-44a7-9a4d-afda292e47d5) Demi Band | Maintains transformation, with stat penalty |
 | ![Laguz Band](https://github.com/user-attachments/assets/411c4c7b-7e97-4e6c-8743-0903e68673fc) Laguz Band | Maintains transformation, with no stat penalty (Exclusive to Tibarn, Naesala, Giffica) |
@@ -399,7 +390,7 @@ There are items of exclusive use to the Laguz that can alter the gauge, effectiv
 
 The weapon triangle dictates whether a unit will be at an advantage or in a disadvantage against the enemy unit based on the weapons they have equipped. A unit whose weapon is at an advantage gets **+1 damage** and **+10 accuracy**, but if at a disadvantage they instead suffer **-1 damage** and **-10 accuracy**. Bows, Knifes, and Light Tomes are not part of the triangle and don't get any positive or negative effects, thus considered neutral.
 
-In Path of Radiance, there's also a variant of the triangle for the Tomes, functioning basically the same fashion. However, compared to the other titles that feature this triangle, the Dark Tomes are missing, and the Light Tomes act neutrally, similiarly to Bows and Knifes.
+In Path of Radiance, the variant of the triangle for the tomes functions differently, due to the game not having any dark tomes.
 
 <table>
 <tr><th> Weapon Triangle </th><th> Magic Triangle </th></tr>
@@ -407,20 +398,20 @@ In Path of Radiance, there's also a variant of the triangle for the Tomes, funct
 
 | Weapon | Advantage | Disadvantage |
 |:-----|:-----|:-----|
-| ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears |
-| ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes | ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords |
-| ![Spear](https://github.com/user-attachments/assets/daf23e5f-3c5b-4859-bbd4-9fe744f9d541) Spears | ![Sword](https://github.com/user-attachments/assets/5e74f40e-7e10-48d1-ab6b-537488fd32ec) Swords | ![Axe](https://github.com/user-attachments/assets/8d67835b-f7de-4547-8950-8b9e3128ab56) Axes |
-| ![Bows](https://github.com/user-attachments/assets/644df47d-0c01-4324-8894-0dd6fb65050c) Bows | Neutral | Neutral |
-| ![Knife](https://github.com/user-attachments/assets/52a9f54f-8c9b-44d0-ad7d-43d394601d55) Knife | Neutral | Neutral |
+| Swords | Axes | Spears |
+| Axes | Spears | Swords |
+| Spears | Swords | Axes |
+| Bows | Neutral | Neutral |
+| Knife | Neutral | Neutral |
 
 </td><td>
 
 | Weapon | Advantage | Disadvantage |
 |:-----|:------|:-----|
-| ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder |
-| ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind | ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire |
-| ![Thunder (Weapon)](https://github.com/user-attachments/assets/ea9af8a0-7765-4fd7-a289-9b90816780f0) Thunder | ![Fire (Weapon)](https://github.com/user-attachments/assets/c91f77a0-cab3-4848-8e23-52e7fbe525ba) Fire | ![Wind (Weapon)](https://github.com/user-attachments/assets/bc22c452-8130-4323-b845-9d27c0a8069d) Wind |
-| ![Lumina](https://github.com/user-attachments/assets/3e355718-b332-4ee9-86c7-2d9f5a58935f) Light | Neutral | Neutral |
+| Fire | Wind | Thunder |
+| Wind | Thunder | Fire |
+| Thunder | Fire | Wind |
+| Light | Neutral | Neutral |
 
 </td></tr> </table>
 
@@ -429,19 +420,18 @@ Light Tomes can only be used through the skill Lumina, learned only by Bishops, 
 
 ### Weapon Effectiveness
 
-Certain weapons can increase the damage by **x2** if it is used against a certain type of enemy unit. In Path of Radiance, there is also a new weapon type, the Laguz series weapons, weapons that are effective against the Laguz.
+Certain weapons can increase their might **x2** when used against specific enemies which they are effective against. FOr example, the Armorslayer is effective against armored knight, and the fire tome is effective against Cats and Tigers.
 
 | Unit Type | Weapon Effective |
 |:-----|:-----|
-| ![Beorc](https://github.com/user-attachments/assets/094b40b6-80d3-428e-9027-d45645f4967b) **Beorc (General)** | None |
-| ![Armor](https://github.com/user-attachments/assets/1ddc7bbc-0d67-45d6-9977-0456e3db2761) **Armor** | ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword - ![Armorslayer](https://github.com/user-attachments/assets/0495783f-6c9c-4488-b4b4-536752947e5f) Armorslayer - ![Hammer](https://github.com/user-attachments/assets/4ccadb4e-6383-403d-a120-bf50273a4f6f) Hammer - ![Heavy Spear](https://github.com/user-attachments/assets/ef1c6f7b-b14c-4076-a069-b268fdb02872) Heavy Spear - ![Stiletto](https://github.com/user-attachments/assets/d805d058-80bf-48da-82bd-6bc1fb446c14) Stiletto |
-| ![Horse](https://github.com/user-attachments/assets/ec70f98f-1799-498b-87ac-9ab7a8186ac5) **Horse** | ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword - ![Longsword](https://github.com/user-attachments/assets/44bf3b0c-2765-4bc2-8395-239dfdef56da) Long Sword - ![Poleaxe](https://github.com/user-attachments/assets/f55160e5-7ca5-4130-92ba-4cb7814a59a2) Poleaxe - ![Knight Killer](https://github.com/user-attachments/assets/c7d11678-191c-490e-a5bc-2b5de6d76739) Knight Killer |
-| ![Pegasus Knight](https://github.com/user-attachments/assets/8ac5f958-eae5-494f-a7eb-210f8c426a03) **Pegasus** | ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword - ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Any Bow - ![Wind Tome](https://github.com/user-attachments/assets/822b960f-74d9-43a2-965e-eacf94db5cdd) Any Wind Tome |
-| ![Wyvern](https://github.com/user-attachments/assets/cd1f7844-b15d-42f4-b79f-fb1fe834ec70) **Wyvern** | ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Any Bow - ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword - ![Wind Tome](https://github.com/user-attachments/assets/822b960f-74d9-43a2-965e-eacf94db5cdd) Any Wind Tome |
-| ![Laguz](https://github.com/user-attachments/assets/7b7f7d55-cecd-4de7-9fa5-36df6b262bbe) **Laguz (General)** | ![Laguzslayer](https://github.com/user-attachments/assets/da416a88-5fc3-4401-8f98-1c7400a3949c) Laguzslayer - ![Laguz Axe](https://github.com/user-attachments/assets/546b08c0-03f3-457f-90f7-3eea902d054d) Laguz Axe - ![Laguz Lance](https://github.com/user-attachments/assets/e5d7a54a-bd0b-4bea-9ae5-04a25656941f) Laguz Lance - ![Laguz Bow](https://github.com/user-attachments/assets/cc4f00c6-8847-42db-b698-68e5b5676f70) Laguz Bow |
-| ![Beast](https://github.com/user-attachments/assets/b108949c-c021-4b80-a25b-37a1cc55b774) **Laguz (Beast)** | ![Flame Lance](https://github.com/user-attachments/assets/608f3bd5-1497-46a2-ba64-31ffb9ab996b) Flame Lance - ![Fire Tome](https://github.com/user-attachments/assets/125f5743-059b-4140-8d78-e496aecb3326) Any Fire Tome |
-| ![Bird](https://github.com/user-attachments/assets/afc19d9e-a8bd-42d8-8e25-94d5f0164952) **Laguz (Bird)** | ![Sonic Sword](https://github.com/user-attachments/assets/73539abd-04ad-46c5-9076-9d980f57a568) Sonic Sword - ![Iron Bow](https://github.com/user-attachments/assets/5a5a4285-7107-49b1-845c-3c2dbee7cbac) Any Bow - ![Wind Tome](https://github.com/user-attachments/assets/822b960f-74d9-43a2-965e-eacf94db5cdd) Any Wind Tome|
-| ![Dragon](https://github.com/user-attachments/assets/f656d9cf-d307-4b20-bb18-ab19311ea89d) **Laguz (Dragon)** | ![Bolt Axe](https://github.com/user-attachments/assets/52905019-6886-4fdf-87eb-d1cc2d1e4636) Bolt Axe - ![Thunder Tome](https://github.com/user-attachments/assets/93f1fe57-30e3-427a-aae2-a0557bcd40f4) Any Thunder Tome |
+| ![Beorc](https://github.com/user-attachments/assets/efa044b6-efc1-4a23-94e6-6d825fb2cd48) **Beorc** | None |
+| ![Armor](https://github.com/user-attachments/assets/4e9a8568-76c4-4956-976a-56c9f7b2d00c) **Armor** | Regal Sword - Armorslayer - Hammer - Heavy Spear - Stiletto |
+| ![Horse](https://github.com/user-attachments/assets/de822624-99a6-439a-9ecb-32d6c1f93cd4) **Horse** | Regal Sword - Long Sword - Poleaxe - Knight Killer |
+| ![Pegasus Knight](https://github.com/user-attachments/assets/7e441955-67fe-4d57-a6d6-04e5921fdce0) **Flying** | Sonic Sword - Any Bow - Any Wind Tome |
+| ![Laguz](https://github.com/user-attachments/assets/7b7f7d55-cecd-4de7-9fa5-36df6b262bbe) **Laguz** | Laguzslayer - Laguz Axe - Laguz Lance - Laguz Bow |
+| ![Beast](https://github.com/user-attachments/assets/b108949c-c021-4b80-a25b-37a1cc55b774) **Beast** | Flame Lance - Any Fire Tome |
+| ![Bird](https://github.com/user-attachments/assets/afc19d9e-a8bd-42d8-8e25-94d5f0164952) **Bird** | Sonic Sword -  Any Bow - Any Wind Tome|
+| ![Dragon](https://github.com/user-attachments/assets/f656d9cf-d307-4b20-bb18-ab19311ea89d) **Dragon** | Bolt Axe - Any Thunder Tome |
 
 ## Skills
 
