@@ -3891,6 +3891,37 @@ Once you've killed the boss, you'll clear the chapter and earn the achievement [
 <summary>Chapter 23: The Great Bridge</summary>
 <br>
 
+<table>
+<tr></tr>
+<tr><td>
+
+[<img src="https://github.com/user-attachments/assets/1789173f-1dc3-4557-8ac8-697d8f5f732a"  width="auto" height="auto">](https://github.com/user-attachments/assets/1789173f-1dc3-4557-8ac8-697d8f5f732a)
+<div align="center"><sub>Click on image to zoom in</sub></div>
+
+</td><td>
+
+**Conditions**\
+Victory: Seize\
+Defeat: Ike dies
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 12 turns or less: 400 BEXP (-30 for each extra turn)\
+Clear the chapter: 200 BEXP
+
+#
+
+![Ballista](https://github.com/user-attachments/assets/deb2686e-8973-4509-8e2a-55c5d27f4ef8) Ballista (18 MT, 3-15 Range)\
+![Iron Ballista](https://github.com/user-attachments/assets/0b7f2180-eeee-41ea-b23f-9ff3c0479978) Iron Ballista (22 MT, 3-15 Range)\
+![Killer Ballista](https://github.com/user-attachments/assets/0e3d952b-0968-4c8c-8580-10411f5b2d6e) Killer Ballista (20 MT, 10 Crit, 3-10 Range)\
+![Stone Thrower](https://github.com/user-attachments/assets/5491be28-7bd0-4c85-bf53-768de4f545e6) Stone Thrower (20 MT, 100% ACC, damages units surrounding target, 3-10 Range)\
+![Trap](https://github.com/user-attachments/assets/890e53c1-c500-463b-bbbf-50286043d090) Trap (if a unit moves in this tile, ends its movement; can still counterattack enemies)
+
+</td></tr>
+</table>
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460456.png">
 
 <big><pre>
