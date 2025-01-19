@@ -1249,7 +1249,7 @@ Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, 
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/df5e164f-eedc-4da5-932a-fe550364a55b) Turn 2:\
-1x Thief, on the lower-left side of the map.\
+1x Thief, on the lower-left side of the map.
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/7ef8d136-7a2a-49f3-b93d-74bdae0d0829) When moving towards the top part of the map, designated by the orange line:\
 ![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer, 2x Myrmidons, 1x Knight, 1x Priest on the north edge of the map;\
