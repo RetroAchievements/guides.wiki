@@ -186,7 +186,7 @@ Naturally, you'll also need a Thief/Assassin to steal the Rexaura, whose SPD is 
 
 ## Trial Maps
 
-Trial Maps are extra content that can be unlocked either by finishing the game on a certain difficulty, with Hard Mode letting you unlocking all three of them, or connecting the gamecube with each of the Fire Emblem games for the GBA through link cable. Only maps that can be unlocked in-game have achievements about them, while the ones through link cable have been left out.
+Trial Maps are extra content that can be unlocked either by finishing the game on a certain difficulty, with Hard Mode letting you unlocking all three of them, or connecting the Gamecube with each of the Fire Emblem games for the GBA through link cable. Only maps that can be unlocked in-game have achievements about them, while the ones through link cable have been left out.
 
 The Trial Maps will let you use your finished game save, with any units or items that you have.
 
@@ -203,53 +203,54 @@ The Trial Maps will let you use your finished game save, with any units or items
 ## Stats
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c8044696-7692-485f-b46a-d5eb5c12d723"/>
+  <img src="https://github.com/user-attachments/assets/5dad781d-443b-4d20-bfa8-df9ef6c4ac5d"/>
 </p>
 
 Each unit can have a different set amount of stats on them. These can determine the strenght and the weakness of each unit:
-* **Strenght (STR)**: Determines the amount of damage dealt with physical weapons (Swords, Axes, Spears, Bows). It also determines if your attack speed is penalized if there is a negative difference between this stat and the Weight stat of the weapon used.
+* **Strenght (STR)**: Determines the amount of damage dealt with physical weapons (Swords, Axes, Spears, Bows). It is also used to determine the attack speed of the unit.
 * **Magic (MAG)**: Determines the amount of damage dealt with magical weapons (Fire, Wind, Thunder, Light, Elemental Weapons). It also determines the amount of healing done with Staves, and the range or the accuracy of certain Staves.
 * **Defence (DEF)**: Determines how much physical damage is lessened.
 * **Resistance (RES)**: Determines how much magical damage is lessened.
-* **Skill (SKL)**: Determines the accuracy of the unit's attack and the probability of doing critical hits. Also determines the probability of a skill's activation and the probability of landing staves' effects.
-* **Speed (SPD)**: Determines the possibility of performing an extra attack against enemy units, and the capability of dodging attacks.
-* **Luck (LCK)**: Determines the accuracy of the unit's attacks, as well as the capability of dodging enemies's attacks. Most importantly decreases the possibility of being hit by a critical hit.
-* **Weight (WT)**: Determines the heaviness of the unit. If a unit has 2 points compared to another unit, they are capable of rescuing that unit, or to shove them one space in front (also possible against enemy units).
-* **Build/Constitution (CON)**: Determines the Weight of a unit. Compared to older Fire Emblem titles, CON is not used to determine the attack speed of a unit.
+* **Skill (SKL)**: Determines the accuracy of the unit's attack and the probability of doing critical hits. It also determines the probability of a skill's activation and the probability of landing staves' effects.
+* **Speed (SPD)**: Determines the possibility of performing an extra attack against an enemy unit, and the capability of dodging attacks.
+* **Luck (LCK)**: Determines the accuracy of the unit's attacks, capability of dodging enemies's attacks, and the possibility of being hit by a critical hit.
+* **Weight (WT)**: Determines the heaviness of the unit. If a unit has 2 points compared to another unit, they are capable of rescuing that unit, or to shove them one space in front.
+* **Build/Constitution (CON)**: Determines the Weight of a unit.
 
 The rest of the stats are related to the primary ones:
 * **Attack (ATK)**: Amount of damage dealt by the unit with the currently equipped weapon;
-* **Hit**: Value that determines the probability to hit enemy units;
+* **Hit (ACC)**: Value that determines the probability to hit enemy units;
 * **Avoidability (AVO)**: Value that determines how probable it is to avoid attacks from enemy units;
 * **Critical (CRIT)**: Value that determines the probability of dealing x3 the damage with a critical hit;
 * **Dodge (DDG)**: Value that determines the probability of avoiding critical hits, by decreasing the critical hit of the enemy;
 * **Range (RNG)**: The distance a unit is capable of attacking from, based on currently equipped weapon;
-* **Effect**: Unit's capability of dealing x2 the damage against specific enemy units, based on currently equipped weapon.
+* **Effect**: 
+Unit's capability of dealing x2 the damage against specific enemy units, based on currently equipped weapon.
 
-Units can increase these stats primarily by leveling up. Each unit have different **Growth Rates** on each stat, determining how likely it is to increase said stat on level up. For example, Ike has a growth rate of **75%** on **HP**, meaning it is very likely that he'll increase his HP on each level up. However, he also has **20%** in **MAG**, meaning it won't be very likely that he gets MAG stats on level up.
+Units can increase these stats primarily by leveling up. Each unit have different **Growth Rates** on each stat, determining how likely it is to increase said stat on level up. For example, Ike has a growth rate of **75%** on **HP**, meaning it is very likely that he'll increase his HP on each level up, while **20%** in **MAG** means that he'll rarely increase this stat.
 
-Units can also earn stats by changing class, whether they do so by using a **Master Seal** or by leveling up again upon reaching level 20. They can also earn stats by using **Stat Boosters**.
+Units may also increase these stats through class change (either by using a Master Seal, or by leveling up after reaching level 20), or by using **Stat Boosters**.
 
 ### Stat Boosters
 
-These items can increase one stat of a unit by some points after usage, up to the maximum amount that the unit can have by itself. These items are generally used in situations where a unit is lacking a bit in a particular stat, like if it is dealing barely enough damage to kill a unit, or if they could use some more survivability if they are in the frontlines. They can also be used if a unit ended with a lower stat than expected, and needs a way to fix it.
+Stat Boosters are items that on usage by a unit will increase one of their stats. They can be in a very limited amount on certain maps, making them very precious. Units may use them to increase their stats, up until their maximum possible amount for them.
 
 | Item | Effect |
 |:-----|:-----|
-| ![Seraph Robe](https://github.com/user-attachments/assets/20e9e9c6-1a45-47b4-a3c0-c6a3045547d8) Seraph Robe | Increases HP by 7 points |
-| ![Energy Drop](https://github.com/user-attachments/assets/da1d433b-83ad-4c65-becb-5793be2a7749) Energy Drop | Increases STR by 2 points |
-| ![Spirit Dust](https://github.com/user-attachments/assets/1abe66f3-105a-41c2-8e56-242c36156c28) Spirit Dust | Increases MAG by 2 points |
-| ![Secret Book](https://github.com/user-attachments/assets/42878aca-bd8e-4258-a06a-ae3439103bf7)Secret Book | Increases SKL by 2 points |
-| ![Speedwing](https://github.com/user-attachments/assets/394635dc-e2d6-40e4-a49a-9a775ee40d33) Speedwing | Increases SPD by 2 points |
-| ![Ashera Icon](https://github.com/user-attachments/assets/76417c6b-926c-4570-841a-978ec69ad2d2) Ashera Icon | Increases LCK by 2 points |
-| ![Dracoshield](https://github.com/user-attachments/assets/8f40fd42-2bbf-44d4-abfb-623e6942100d) Draco Shield | Increases DEF by 2 points |
-| ![Talisman](https://github.com/user-attachments/assets/857de727-3f43-4c78-8873-5c90bf9e59a6) Talisman | Increases RES by 2 points |
-| ![Boots](https://github.com/user-attachments/assets/3e87a11d-1f4d-4536-adb0-f673fd76b965) Boots | Increases MOV by 2 points |
-| ![Statue Fragment](https://github.com/user-attachments/assets/6ecfefd2-9dfe-44bc-9a9b-8607102928ce) Statue Frag | Increases CON by 2 points |
+| ![Seraph Robe](https://github.com/user-attachments/assets/20e9e9c6-1a45-47b4-a3c0-c6a3045547d8) Seraph Robe | +7 HP |
+| ![Energy Drop](https://github.com/user-attachments/assets/da1d433b-83ad-4c65-becb-5793be2a7749) Energy Drop | +2 STR |
+| ![Spirit Dust](https://github.com/user-attachments/assets/1abe66f3-105a-41c2-8e56-242c36156c28) Spirit Dust | +2 MAG |
+| ![Secret Book](https://github.com/user-attachments/assets/42878aca-bd8e-4258-a06a-ae3439103bf7)Secret Book | +2 SKL |
+| ![Speedwing](https://github.com/user-attachments/assets/394635dc-e2d6-40e4-a49a-9a775ee40d33) Speedwing | +2 SPD |
+| ![Ashera Icon](https://github.com/user-attachments/assets/76417c6b-926c-4570-841a-978ec69ad2d2) Ashera Icon | +2 LCK |
+| ![Dracoshield](https://github.com/user-attachments/assets/8f40fd42-2bbf-44d4-abfb-623e6942100d) Draco Shield | +2 DEF |
+| ![Talisman](https://github.com/user-attachments/assets/857de727-3f43-4c78-8873-5c90bf9e59a6) Talisman | +2 RES |
+| ![Boots](https://github.com/user-attachments/assets/3e87a11d-1f4d-4536-adb0-f673fd76b965) Boots | +2 MOV |
+| ![Statue Fragment](https://github.com/user-attachments/assets/6ecfefd2-9dfe-44bc-9a9b-8607102928ce) Statue Frag | +2 CON |
 
 ### Bands (Only available after beating the game once)
 
-These items are only available on a completed save file, and can increase the equipped unit's growth rate of a specific stat. This can make it more probable to level up one stat, although the increase is not that much. They can be found either on some allied or recruitable units or on some bosses.
+These items can increase the equipped unit's growth rate of a specific stat, making it more probable to increase it. They can be found only on a complete save file, either equipped on certain allied units, or equipped by some enemy units early on in the game.
 
 | Item | Effect |
 |:-----|:-----|
@@ -269,9 +270,11 @@ These items are only available on a completed save file, and can increase the eq
 
 ### Support Bonus
 
-The support system in this title works a bit differenly compared to other titles. Units that have a support between eachother can simply increase it by being deployed on the same map for a certain amount of time, with no need to be close with each other all the time. When they have been in enough maps together, they can then have a Support Conversation in the base to increase the level of support. Each unit can have at most 5 support levels in total with all units they can have support with.
+The Support System is a bonus that two units may get when deployed in the same maps together enough times. Compared to other titles, units only need to be deployed in the same map for a certain amount of time, with no need to stick together for a certain amount of turns. After enough deployments, both units can rank up their support through a conversation in the base, up to rank A, the highest rank.
 
-The bonuses from the support will depend on the type of affinity between both units. These will then get summed up together, and then get multiplied based on the support level between both units, up to x3 with A level support.
+In order to activate this bonus, units with a support rank need to be 3 spaces close to each other. This effect is then applied to both units.
+
+The bonus itself is determined by the type of affinity of both units, and their amount is determined by their current rank support, with A rank support increasing these bonus by **x3** times.
 
 | Affinity | Effect |
 |:-----|:-----|
@@ -285,7 +288,7 @@ The bonuses from the support will depend on the type of affinity between both un
 | ![Affinity Heaven](https://github.com/user-attachments/assets/502f7432-e9d8-4338-920f-1eed0e525381) Heaven | Accuracy +5 |
 
 ### Bond Support
-Some units can have an extra bonus based on their relationships between eachother. These bonuses can grant these units an increase in their critical chance, or the ability of one unit to protect the other unit from critical hits. These effects can only be in effect when these units are placed close together.
+Some units can have an extra bonus based on their relationships between eachother. These bonuses can grant these units either an increase in their critical chance, or the ability of one unit to protect the other unit from critical hits. These effects can only be in effect when these units are placed close together.
 
 <table>
 <tr><th> Critical Chance </th><th> Critical Protection </th></tr>
@@ -326,49 +329,47 @@ Some units can have an extra bonus based on their relationships between eachothe
 
 ## Biorhythm Bonus
 
-The Biorhythm is another mechanic that can either increase or decrease the unit's Accuracy and Evasion based on the status of their Biorhythm, which can be seen in the unit's status screen. The indicator will tell you the current status of the Biorhythm of the unit, whether it's good, bad, or neutral. This indicator moves forward at the beginning of each turn, and can also move slightly every 10 battles the unit participates. The indicator also starts at different points for every unit everytime you boot up or restart the game.
+The Biorhythm is a mechanic that can either increase or decrease the unit's Accuracy and Evasion based on the status of their Biorhythm, which can be seen in the unit's status screen. The current status of the Biorhythm can changed in each turn, or after partecipating in enough battles.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9339ba0c-cff1-4115-a355-2cbcf36b2345"/>
+  <img src="https://github.com/user-attachments/assets/a32adac1-b9d2-4db7-8bf9-d618c88796a8"/>
 </p>
 
-If the point is in the two highest spaces, that unit will get **+5 accuracy** and **+5 evasion** for that turn. If the point is in the two lowest points, that unit suffers **-5 accuracy** and **-5 evasion**. If it is instead in the middle two, than the stats stay neutral. You can also quickly determine if a unit is in the positive or negativ by the green or red arrow in the unit's information screen, besides their portrait.
+If the indicator is in the two highest spaces, that unit receives **+5 Accuracy** and **+5 Evasion** for that turn. Otherwise, if it is instead in the two lowest spaces, that unit suffers **-5 Accuracy** and **-5 Evasion** for that turn. The two middle spaces yield no bonus or penalty to the unit.
 
-Further more, skills like **Tempest** and **Serenity** can change the bonus and the penalty of the Biorhythm. **Tempest** doubles the amount, meaning an increase of **+10** if it's good, or **-10** if it's bad. **Serenity** instead halves the amount, making it into a **+2** if it's good, or **-2** if it's bad.
-
-Tipically, this is not a really important mechanic to keep track of constantly, except when fighting against some bosses, where it can be important to be able to hit them.
+Tipically, this is not a really important mechanic to keep track of constantly, but it may matter in certain occasions or while fighting bosses.
 
 ## Laguz Transformation
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f1cdaa95-b709-46aa-a9f0-e0a45d606d66"/>
+  <img src="https://github.com/user-attachments/assets/f71db93a-f2c3-42ff-a9ab-53949bf5a308"/>
 </p>
 
-Laguz are unique units that are capable of transforming in their animal form. In order to transform, their transformation gauge needs to be filled up, either passively each turn, or by getting into fights against the enemy. When full (20/20), they'll transform, gaining an increase in their stats, and the ability to attack, save for the Herons, who instead gain the ability to affect multiple surrounding allied units with Galdrar or Blessing.
-
-Once transformed, any action that would increase it instead decreases it. When it reaches 0/20, the Laguz will transform back in its Human form, and will require to fill the gauge again.
-
-Laguz units can also have varying amount of starting transformation gauge, depending on the character. For example, Lethe has a starting gauge of 16/20. This would essentially mean that Lethe can transform right on the first turn, and immediately attack the enemy.
+Laguz are unique units that are capable of transforming in their animal form. In order to transform, their transformation gauge needs to be filled up, through differnt actions. When it reaches 20/20, they'll transform, gaining an increase in their stats, and the ability to attack. Reyson, the only Heron in the game, will instead gain the ability to affect multiple allies surrounding him with his abilities.
 
 | Laguz | Not Transformed (Turn) | Not Transformed (Battle) | Transformed (Turn) | Transformed (Battle) |
 |:-----|:-----:|:-----:|:-----:|:-----:|
 | Everyone | +4 | +3 | -3 | -1 |
 
-There are items of exclusive use to the Laguz that can alter the gauge, effectively making them stay transformed for longer.
+Once transformed, any action that would increase it will instead decreases it. When the gauge reaches 0/20, the Laguz will transform back in its Human form, and will require to fill the gauge again.
+
+Laguz units can also have varying amount of starting transformation gauge. For example, Lethe has a starting gauge of 16/20, meaning that in the very first turn she'll transform and be ready to attack.
+
+Items of exclusive usage by the Laguz units can alter the Transformation Gauge.
 
 | Item | Effect |
 |:-----|:-----|
 | ![Laguz Stone](https://github.com/user-attachments/assets/e38f02c4-0220-4cca-adef-b0686c6f5db2) Laguz Stone | Transforms the Laguz on use |
-| ![Demi Band](https://github.com/user-attachments/assets/4649a14a-e15e-44a7-9a4d-afda292e47d5) Demi Band | Maintains transformation, with stat penalty |
-| ![Laguz Band](https://github.com/user-attachments/assets/411c4c7b-7e97-4e6c-8743-0903e68673fc) Laguz Band | Maintains transformation, with no stat penalty (Exclusive to Tibarn, Naesala, Giffica) |
+| ![Demi Band](https://github.com/user-attachments/assets/4649a14a-e15e-44a7-9a4d-afda292e47d5) Demi Band | Maintains transformation, with penalty |
+| ![Laguz Band](https://github.com/user-attachments/assets/411c4c7b-7e97-4e6c-8743-0903e68673fc) Laguz Band | Maintains transformation, with no penalty (exclusive to Tibarn, Naesala, Giffica) |
 
 ## Weapons
 
 ### Weapon Triangle
 
-The weapon triangle dictates whether a unit will be at an advantage or in a disadvantage against the enemy unit based on the weapons they have equipped. A unit whose weapon is at an advantage gets **+1 damage** and **+10 accuracy**, but if at a disadvantage they instead suffer **-1 damage** and **-10 accuracy**. Bows, Knifes, and Light Tomes are not part of the triangle and don't get any positive or negative effects, thus considered neutral.
+The weapon triangle dictates whether a unit's weapon is advantageous against the enemy's weapon. A unit whose weapon is at an advantage gets a bonus of **+1 damage** and **+10 accuracy**, viceversa, if in a disadvantage, they suffer a penalty of **-1 damage** and **-10 accuracy**. Bow, Knifes, and Light Tomes are considered neutral, and do not get any bonus or penalty.
 
-In Path of Radiance, the variant of the triangle for the tomes functions differently to the other games that have it, due to there being no dark tomes in the game.
+In Path of Radiance, the variant of the triangle for the tomes functions differently to the other games that possess this system, due to there being no dark tomes in the game.
 
 <table>
 <tr><th> Weapon Triangle </th><th> Magic Triangle </th></tr>
@@ -393,9 +394,6 @@ In Path of Radiance, the variant of the triangle for the tomes functions differe
 
 </td></tr> </table>
 
-Knifes can only be used through the skill Knife, learned exclusively by Thieves or Assassins, and by Sages if they choose to learn it over Staves.\
-Light Tomes can only be used through the skill Lumina, learned only by Bishops, the promotion of Priestes. The weapon level with light tomes is also determined by the weapon level with Staves of that unit.
-
 ### Weapon Effectiveness
 
 Certain weapons can increase their might **x2** when used against specific enemies which they are effective against. FOr example, the Armorslayer is effective against armored knight, and the fire tome is effective against Cats and Tigers.
@@ -413,32 +411,24 @@ Certain weapons can increase their might **x2** when used against specific enemi
 
 ## Skills
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/56718830-30bd-4ba7-a3e7-5449f5344c41"/>
-</p>
+Skills are abilities that any unit can possess that can be activated under certain conditions. Some skills' activation are also dependant on the amount of **SKL** of the unit, with only one skill being dependant on the **LCK** stat, **Miracle**. Some units may already come with certain skills already learned, or with none at all.
 
-These are abilities any unit can possess that can have effects during a fight or while doing other types of actions. Some Skills are already learned by certain units, while other skills can be learned by making a unit use a scroll. There are also another type of skills, the Mastery Skills, learnable only by using Occult Scrolls, but can only be used when a unit is promoted.
+There are two types of skills: the first are the normal ones, that can be learned by anyone. The second are called Mastery Skills, and and can only be learned by specific units when promoted, through the usage of Occult Scrolls.
 
-It is possible to learn as many Skills as their **Capacity (CAP)** can permit it. This capacity can be seen through the information window of the unit, or in the Skills sections at the base, where you can use the scrolls to learn skills. The amount of CAP required by the skills may differ per each skill, as the amount of CAP that a unit can have may differ in each unit. Units that can promote do get **+5 CAP** upon promotion.
-
-Another important note about skills is that not only skills will be activated under certain conditions, but may also have a probability of activating, after meeting the condition. The probability of activation is determined by the amount of SKL the unit has, the more equating to a higher probability of activation. Only one skill in the game instead requires the LCK stat of a unit, Miracle.
+Each skill requires a unit to have enough **Capacity (CAP)** to learn it. Units can have varying amount of it, and can only be expanded by **5** points through promotion. This capacity can be seen through the unit's personal information.
 
 ## Forge
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/fbb3a135-01ec-45bd-aa9a-050186fa0e4d"/>
-</p>
-
-The Forge is a new addition in Path of Radiance that gives the ability for only once in each chapter to create a new weapon with enhancements. The Forge will become available from Chapter 8 and later, through the shop menu. With the forgery you are able to create any weapon with new modifications to it to make it stronger (or weaker, not suggested), each modification costing a certain sum of gold, depending on how many modifications are done and the weapon you're forging. There are 4 stats that you are capable of forging:
+The Forge gives the ability for only once in each chapter to create a new weapon with enhancements. It becomes available from Chapter 8, through the shop menu. With the forge you are able to create basic weapons with a modification to their stats, to make them stronger (it is also possible to make them weaker, although not suggested). The following can be modified:
 
 * **MT (Might)**: The strenght of the weapon, added up with the offensive stat of the unit to deal damage. It's generally the most suggested stat to increase with any weapon.
 * **Hit (Accuracy)**: Probability to hit an enemy with the weapon. This can be useful to increase with weapons that have low hit or for units that have low accuracy.
 * **Crit (Critical)**: The chance to inflict a critical hit. Mostly not a useful stat to increase, and only worth considering if you have too much gold.
 * **WT (Weight)**: The heaviness of the weapon, determining the attack speed of the unit confronting it with its STR. This can be useful to decrease if you plan to give the weapon to any unit who suffers from low STR, so that their attack speed is intact.
 
-More weapons will become available for forgery once enough progress has been made in the game, but higher level weapons will require more gold to forge them.
+More weapons will become available for forgery once enough progress has been made in the game, but higher level weapons will require more gold to forge them with the desired stats.
 
-Generally, the weapons that are suggested to forge are Iron Lances and Iron Axes, or Javelins and Handaxes when you have no need for the normal weapons. Lances and Axes are the most used weapons in the game and most of the good units use them, while Swords and Bows are not as prevalent or even necessary. Tomes may be forged for specific needs, mainly for their effectiveness to certain units or for a certain strategy in any map. When available, you can switch with Steel weapons, of course if gold is available. Silver weapons have a very high cost, and are not suggested to be forged.
+The most suggested weapon to forge are mostly Lances and Axes (especially the Steel ones when they become available) as most of the units use them. Anything else will depend on certain needs for specific maps. For example, if you need a forged fire tome or wind tome to defeat enemy Laguz more easily, or a forged Sword or Bow to give a better performance to certain units, like Mia or Rolf.
 
 ## Bonus Experience
 
