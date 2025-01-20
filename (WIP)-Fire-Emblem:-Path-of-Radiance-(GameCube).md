@@ -248,24 +248,6 @@ Stat Boosters are items that on usage by a unit will increase one of their stats
 | ![Boots](https://github.com/user-attachments/assets/3e87a11d-1f4d-4536-adb0-f673fd76b965) Boots | +2 MOV |
 | ![Statue Fragment](https://github.com/user-attachments/assets/6ecfefd2-9dfe-44bc-9a9b-8607102928ce) Statue Frag | +2 CON |
 
-### Bands (Only available after beating the game once)
-
-These items can increase the equipped unit's growth rate of a specific stat, making it more probable to increase it. They can be found only on a complete save file, either equipped on certain allied units, or equipped by some enemy units early on in the game.
-
-| Item | Effect |
-|:-----|:-----|
-| ![Paladin Band](https://github.com/user-attachments/assets/ff41108c-d016-4363-8cf2-552c7c27a353) Paladin Band | +5% HP, +5% SPD |
-| ![Fighter Band](https://github.com/user-attachments/assets/82ced3c3-65e3-4a1e-9b0b-685789b2fb13) Fighter Band | +5% HP, +5% STR |
-| ![Knight Band](https://github.com/user-attachments/assets/ea6f459d-ddc9-4e26-b93e-d4e3ff48c8f8) Knight Band | +5% STR, +5% DEF |
-| ![Priest Band](https://github.com/user-attachments/assets/0e3dbc56-9d65-4fec-bea1-5daebdc74288) Priest Band | +5% LCK, +5% RES |
-| ![Archer Band](https://github.com/user-attachments/assets/00a8e594-0938-4b33-a69e-eb845d9c11e6) Archer Band | +5% SKIL, +5% SPD |
-| ![Thief Band](https://github.com/user-attachments/assets/c7f3d8fe-dd10-461b-b9bf-ecfb5de5a57b) Thief Band | +5% SKL, +5% SPD |
-| ![Sword Band](https://github.com/user-attachments/assets/d89d56de-e59c-4853-a3b6-5b0ff0245b26) Sword Band | +5% SKL, +5% SKL |
-| ![Mage Band](https://github.com/user-attachments/assets/3e355ed2-2aec-4b84-a099-2ffcb9ee9110) Mage Band | +10% MAG |
-| ![Soldier Band](https://github.com/user-attachments/assets/0496282b-d226-4383-a98b-f4029d45110c) Soldier Band | +5% HP, +5% DEF |
-| ![Pegasus Band](https://github.com/user-attachments/assets/287ce2d3-4e80-4576-af55-4c0c9ff13034) Pegasus Band | +5% LCK, +5% RES |
-| ![Wyvern Band](https://github.com/user-attachments/assets/ecda27d4-0af4-42b0-aae0-dc7c37bfcd8b) Wyvern Band | +5% STR, +5% DEF |
-
 ## Support
 
 ### Support Bonus
@@ -801,7 +783,6 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 ![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) - ![Thief Band](https://github.com/user-attachments/assets/3881d7f7-c228-4846-93d5-a16dd267a903) Thief's Band (Available only if you've beaten the game once)\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
 ![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
@@ -840,8 +821,8 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | 33 | 10 | 0 | 7 | 9 | 0 | 7 | 0 |
 
-| ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe | ![Thief Band](https://github.com/user-attachments/assets/e9a5c922-3325-445b-ab1f-42821ad1384d) Thief Band* |
-|:-----|:-----|
+| ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe |
+|:-----|
 
 <sub>*Available only on a completed game file</sub>
 
@@ -1236,7 +1217,6 @@ Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, 
 ![3-White](https://github.com/user-attachments/assets/86de8e7a-abad-41eb-aa25-8dbb9a903a89) - ![Miracle (Scroll)](https://github.com/user-attachments/assets/cfad76e5-b234-4073-9e52-a65434fd1496) Miracle
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) - ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band (Available only if you've beaten the game once)\
 ![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
 ![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
 ![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire
@@ -1284,8 +1264,8 @@ Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, 
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | 27 | 1 | 8 | 10 | 11 | 5 | 6 | 14 |
 
-| ![Elfire Tome](https://github.com/user-attachments/assets/3ac5eff0-b816-46dc-a7fa-13f394fa41f3) Elfire | ![Mage Band](https://github.com/user-attachments/assets/8a052dc4-9923-4eb9-bfb6-f110638965ce) Mage Band* |
-|:-----|:-----|
+| ![Elfire Tome](https://github.com/user-attachments/assets/3ac5eff0-b816-46dc-a7fa-13f394fa41f3) Elfire |
+|:-----|
 
 <sub>*Available only on a completed game file</sub>
 
@@ -1361,7 +1341,6 @@ Mercenaries: 6 + 1 (Ilyana, upon being recruited)
 #
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/01e499f3-424d-4ef7-846e-ba15eb358dc9) - ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band\
 ![A-White](https://github.com/user-attachments/assets/3ab9bbae-4119-4ee8-9c3f-60068f9d3559) - ![Longbow](https://github.com/user-attachments/assets/3967f55f-bcc0-499e-9701-a7de4aa826ce) Longbow\
 ![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) - ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
 ![C-White](https://github.com/user-attachments/assets/544ea9cd-b1ab-423d-b24e-4ad413945697) - ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
@@ -1413,8 +1392,8 @@ Mercenaries: 6 + 1 (Ilyana, upon being recruited)
 |:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | 35 | 13 | 2 | 8 | 6 | 8 | 13 | 8 |
 
-| ![Steel Lance](https://github.com/user-attachments/assets/538adfd3-28bd-4c85-ab77-5be90ff213d1) Steel Lance | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear | ![Soldier Band](https://github.com/user-attachments/assets/508c0e84-663b-4dd9-8c93-fccab38be50e) Soldier Band* |
-|:-----|:-----|:-----|
+| ![Steel Lance](https://github.com/user-attachments/assets/538adfd3-28bd-4c85-ab77-5be90ff213d1) Steel Lance | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear |
+|:-----|:-----|
 
 <sub>*Available only on a completed game file</sub>
 
