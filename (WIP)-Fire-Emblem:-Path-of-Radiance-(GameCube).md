@@ -464,7 +464,7 @@ When clearing a chapter, if you have the related setting activated, you can be n
 <summary>Prologue: Mercenaries</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/5e33f995-89a2-4291-a437-7323fc6568e6"  width="auto" height="auto">](https://github.com/user-attachments/assets/5e33f995-89a2-4291-a437-7323fc6568e6)
+[<img src="https://github.com/user-attachments/assets/0d5b8076-f0b3-49e7-b061-59d352f2b1b2"  width="auto" height="auto">](https://github.com/user-attachments/assets/0d5b8076-f0b3-49e7-b061-59d352f2b1b2)
 
 #
 
@@ -478,7 +478,7 @@ Defeat: Ike dies
 Mercenaries: 1
 
 **Enemy**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Boyd
+Boyd (BO)
 
 #
 
@@ -489,7 +489,7 @@ After defeating Boyd: ![Vulnerary](https://github.com/user-attachments/assets/37
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/fb6f4149-603c-4d75-82b1-6922fbac7ecf) After defeating Boyd:\
-![G-Red](https://github.com/user-attachments/assets/59a76d41-ce6a-4fa7-af0a-2d955794b0a7) Greil appears to the west
+Greil (B), to the left side of the map.
 
 #
 
@@ -562,7 +562,7 @@ Simply open your inventory during your turn, select the Trainer and discard it. 
 <summary>Chapter 1: The Battle Begins</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/5c3cd9a1-5953-4c74-86bf-4ec65044a77a"  width="auto" height="auto">](https://github.com/user-attachments/assets/5c3cd9a1-5953-4c74-86bf-4ec65044a77a)
+[<img src="https://github.com/user-attachments/assets/2f9be0af-56b2-4226-9629-a0c0afd8ac74"  width="auto" height="auto">](https://github.com/user-attachments/assets/2f9be0af-56b2-4226-9629-a0c0afd8ac74)
 
 #
 
@@ -572,28 +572,28 @@ Defeat: Ike dies
 
 #
 
-**Ally**\
-Mercenaries: 4
-
-**Enemy**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Zawana\
-9x Bandits
-
-#
-
 **Bonus EXP**\
 Clear the chapter in 3 turns or less: 200 BEXP (-10 EXP penalty for each extra turn taken)
 
 #
 
+**Ally**\
+Mercenaries: 4
+
+**Enemy**\
+Zawana (B)\
+9x Bandits
+
+#
+
 **Treasures**\
 If the tutorial is skipped: 4x ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword\
-![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) - ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
-![2-White](https://github.com/user-attachments/assets/c7410f05-7817-45cd-a358-e1b6c9abe99f) - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe
+1 - ![Steel Sword](https://github.com/user-attachments/assets/7d773577-7b6d-4b36-b34d-34883c5dde7d) Steel Sword\
+2 - ![Seraph Robe](https://github.com/user-attachments/assets/99e3e158-63a0-4b4b-960a-2d9cce19f47d) Seraph Robe
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword
+B - ![Iron Axe](https://github.com/user-attachments/assets/8a6166fe-8428-4532-b144-12ce9634e00a) Iron Axe\
+a - ![Iron Sword](https://github.com/user-attachments/assets/22b181c7-88fc-4949-a010-ed83ef15be1d) Iron Sword
 
 #
 
@@ -657,22 +657,13 @@ The boss can be easily defeated by Titania, but consider sending Ike instead, so
 <summary>Chapter 2: Rescue</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/21084368-c692-4a60-8d7a-dc05ee698e39"  width="auto" height="auto">](https://github.com/user-attachments/assets/21084368-c692-4a60-8d7a-dc05ee698e39)
+[<img src="https://github.com/user-attachments/assets/78a3ef3f-bf17-424f-a508-d0561b92a818"  width="auto" height="auto">](https://github.com/user-attachments/assets/78a3ef3f-bf17-424f-a508-d0561b92a818)
 
 #
 
 **Objective**\
-Objective: Rout enemy\
+Objective: Rout\
 Defeat: Ike dies
-
-#
-
-**Ally**\
-Mercenaries: 4
-
-**Enemy**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Ikanau\
-13x Bandits
 
 #
 
@@ -681,16 +672,25 @@ Clear the chapter in 5 turns or less: 200 BEXP (-10 penalty for each extra turn)
 
 #
 
+**Ally**\
+Mercenaries: 4
+
+**Enemy**\
+Ikanau (B)\
+13x Bandits
+
+#
+
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) - ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) - ![Steel Axe](https://github.com/user-attachments/assets/8961d63c-f098-4b89-8402-a254f6652d1c) Steel Axe
+B - ![Speedwing](https://github.com/user-attachments/assets/0315490a-9799-467c-9653-01f57f424c15) Speedwing\
+a - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
+b - ![Steel Axe](https://github.com/user-attachments/assets/8961d63c-f098-4b89-8402-a254f6652d1c) Steel Axe
 
 #
 
 **Ally Reinforcements**\
 ![Reinforcement - Player](https://github.com/user-attachments/assets/9ade6a0f-fb70-4243-a244-f549a74c3ed2) Turn 3:\
-Titania, just a bit far from where player units begin.
+Titania (T), just a bit far from the starting area.
 
 #
 
@@ -755,7 +755,7 @@ As you move forward, make use of the thickest in the middle of the map to per ch
 <summary>Chapter 3: Pirates Aground</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/a5d4bb06-bb8f-4cb7-92cf-f60a10567cc3"  width="auto" height="auto">](https://github.com/user-attachments/assets/a5d4bb06-bb8f-4cb7-92cf-f60a10567cc3)
+[<img src="https://github.com/user-attachments/assets/5501a16c-69a6-4d61-8b82-969b04ec5ec5"  width="auto" height="auto">](https://github.com/user-attachments/assets/5501a16c-69a6-4d61-8b82-969b04ec5ec5)
 
 #
 
@@ -765,33 +765,33 @@ Defeat: Ike dies
 
 #
 
-**Ally**\
-Mercenaries: 4
-
-**Enemy**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Havetti\
-14x Pirates
-
-#
-
 **Bonus EXP**\
 Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 
 #
 
+**Ally**\
+Mercenaries: 4
+
+**Enemy**\
+Havetti (B)\
+14x Pirates
+
+#
+
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/e6549bdc-e072-49e8-bfef-c01f1f17b05d) - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
+1 - ![Elixir](https://github.com/user-attachments/assets/ebbb6c92-8be1-4e48-8509-e3a1f3daad7a) Elixir
 
 **Enemy Drops**\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
-![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
+a - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary\
+b - ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe\
+c - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
 #
 
 **Other Reinforcements**\
 ![Reinforcement - Other](https://github.com/user-attachments/assets/0e4d7efc-96b3-4693-b69b-1db32aea4e6e) When crossing the green line:\
-![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Marcia, next to the bandits (can be talked with Ike, making her retreat from the map, and reapearing in Chapter 8)
+Marcia (M), next to the bandits (can be talked with Ike, making her retreat from the map, and reapearing in Chapter 8)
 
 #
 
@@ -859,7 +859,7 @@ Killing the boss will end the chapter and get you the achievement [Sea Scum](htt
 <summary>Chapter 4: Roadside Battle</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/3c225495-0b36-4043-8338-800db5910811"  width="auto" height="auto">](https://github.com/user-attachments/assets/3c225495-0b36-4043-8338-800db5910811)
+[<img src="https://github.com/user-attachments/assets/b3515936-00f2-4dac-8b8d-02c7e5b43dfd"  width="auto" height="auto">](https://github.com/user-attachments/assets/b3515936-00f2-4dac-8b8d-02c7e5b43dfd)
 
 #
 
@@ -869,17 +869,17 @@ Defeat: Ike dies
 
 #
 
+**Bonus EXP**\
+Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
+
+#
+
 **Ally**\
 Mercenaries: 6
 
 **Enemy**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Maijin\
+Maijin (B)\
 21x Army
-
-#
-
-**Bonus EXP**\
-Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 
 #
 
@@ -887,8 +887,8 @@ Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 Beginning of Chapter: ![Regal Sword](https://github.com/user-attachments/assets/79456da8-5fc7-47ab-a80b-ad2f5a1defcb) Regal Sword
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) - ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
+B - ![Javelin](https://github.com/user-attachments/assets/f8273b55-fb15-4c5d-b8c4-f4dfb475457f) Javelin\
+a - ![Vulnerary](https://github.com/user-attachments/assets/370a289e-c8f6-43d9-8862-47d347f0c74c) Vulnerary
 
 #
 
@@ -956,7 +956,7 @@ Killing the boss will finish the chapter and give you the achievement [The War B
 <summary>Chapter 5: Flight!</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/85036083-a911-41a4-afac-e3ad7e34d3c5"  width="auto" height="auto">](https://github.com/user-attachments/assets/85036083-a911-41a4-afac-e3ad7e34d3c5)
+[<img src="https://github.com/user-attachments/assets/b1cdbb19-3df3-4828-92aa-94b7cf361c13"  width="auto" height="auto">](https://github.com/user-attachments/assets/b1cdbb19-3df3-4828-92aa-94b7cf361c13)
 
 #
 
@@ -970,17 +970,17 @@ Defeat: Ike dies; enemy seizes location
 Mercenaries: 8 (Ike, Titania, Boyd, Oscar, Rhys, Shinon, Gatrie, Soren, Obligatory)
 
 **Enemy**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Dakova\
+Dakova (B)\
 18x Army
 
 #
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) - ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Torch](https://github.com/user-attachments/assets/321ceb96-9d9f-4c96-82df-b96fb9ea6872) Torch\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) - ![Hammer](https://github.com/user-attachments/assets/c7cbd707-7fa6-42e3-98fb-14cdb0500758) Hammer\
-![C-White](https://github.com/user-attachments/assets/c143c401-cbcc-4c23-bf74-ffcab144c9a6) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary\
-![D - White](https://github.com/user-attachments/assets/7a50cb23-9621-4ccf-8426-80217e9f466a) - ![Iron Blade](https://github.com/user-attachments/assets/958bb1fe-9675-4ac8-8ecc-76bb23c742cc) Iron Blade
+!B - ![Ashera Icon](https://github.com/user-attachments/assets/3a8246dd-6a9e-486c-991e-bf0f16cb7a5c) Ashera Icon\
+a - ![Torch](https://github.com/user-attachments/assets/321ceb96-9d9f-4c96-82df-b96fb9ea6872) Torch\
+b - ![Hammer](https://github.com/user-attachments/assets/c7cbd707-7fa6-42e3-98fb-14cdb0500758) Hammer\
+c - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary\
+d - ![Iron Blade](https://github.com/user-attachments/assets/958bb1fe-9675-4ac8-8ecc-76bb23c742cc) Iron Blade
 
 #
 
@@ -1077,7 +1077,7 @@ When you've defended the point until the last turn, if you've killed Dakova, you
 <summary>Chapter 6: A Brief Diversion</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/57db2924-8111-4642-9686-b0385c32b655"  width="auto" height="auto">](https://github.com/user-attachments/assets/57db2924-8111-4642-9686-b0385c32b655)
+[<img src="https://github.com/user-attachments/assets/e341089e-ed63-42a7-ae91-037febe1e781"  width="auto" height="auto">](https://github.com/user-attachments/assets/e341089e-ed63-42a7-ae91-037febe1e781)
 
 #
 
@@ -1097,7 +1097,7 @@ Player units escape through the escape point: 10 BEXP per unit
 Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Soren, Rhys, Obligatory)
 
 **Enemy**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Emil\
+Emil (B)\
 23x Army
 
 #
@@ -1106,9 +1106,9 @@ Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Soren, Rhys, Obligatory)
 Clear the chapter with Rhys alive: ![Mend](https://github.com/user-attachments/assets/795a6c5c-5f24-46e8-b272-e6463562670f) Mend
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
+B - ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear\
+a - ![Poleaxe](https://github.com/user-attachments/assets/b9e77eb8-c4cd-40d9-aa27-c03a9de7b79a) Poleaxe\
+b - ![Vulnerary](https://github.com/user-attachments/assets/5eac5bc1-37e0-406d-b0fb-0894a31814b0) Vulnerary
 
 #
 
@@ -1188,12 +1188,12 @@ When you've cleared this map by making Ike escape, you'll get [Escaping the Home
 <summary>Chapter 7: Shades of Evil</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/4743d97c-c06b-44f2-81a0-65b09c17b19f"  width="auto" height="auto">](https://github.com/user-attachments/assets/609775e2-91a5-443e-9195-d799c61cfee2)
+[<img src="https://github.com/user-attachments/assets/af8f2b2e-e7b9-4273-b6c0-3bdd845c5fbb"  width="auto" height="auto">](https://github.com/user-attachments/assets/af8f2b2e-e7b9-4273-b6c0-3bdd845c5fbb)
 
 #
 
 **Objective**\
-Victory: Rout Enemy\
+Victory: Rout\
 Defeat: Ike dies
 
 #
@@ -1212,27 +1212,27 @@ Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, 
 #
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/0bf2eb4f-615d-4354-b217-f0d46e5dce3f) - ![Armorslayer](https://github.com/user-attachments/assets/5539c3a3-5146-4bef-b147-deb7a137d76d) Armorslayer\
-![2-White](https://github.com/user-attachments/assets/57635474-afaa-4643-9f24-4c1a0c5bc8d7) - ![Ward](https://github.com/user-attachments/assets/d1295674-dff3-4663-ad08-12211e2241f3) Ward\
-![3-White](https://github.com/user-attachments/assets/86de8e7a-abad-41eb-aa25-8dbb9a903a89) - ![Miracle (Scroll)](https://github.com/user-attachments/assets/cfad76e5-b234-4073-9e52-a65434fd1496) Miracle
+1 - ![Armorslayer](https://github.com/user-attachments/assets/5539c3a3-5146-4bef-b147-deb7a137d76d) Armorslayer\
+2 - ![Ward](https://github.com/user-attachments/assets/d1295674-dff3-4663-ad08-12211e2241f3) Ward\
+3 - ![Miracle (Scroll)](https://github.com/user-attachments/assets/cfad76e5-b234-4073-9e52-a65434fd1496) Miracle
 
 **Enemy Drops**\
-![A-White](https://github.com/user-attachments/assets/cd660a7b-c6fb-4833-adfb-c37f533ffcd4) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
-![B-White](https://github.com/user-attachments/assets/7f35ebcd-a713-41d7-9404-f8032f1a7daf) - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
-![C-White](https://github.com/user-attachments/assets/89354b44-3f2d-48ac-96b4-519f2609bde1) - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire
+a - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
+b - ![Chest Key](https://github.com/user-attachments/assets/0fe3f48c-a7fc-4dd0-92ff-f19ef48601ce) Chest Key\
+c - ![Fire Tome](https://github.com/user-attachments/assets/958f0015-15f5-470e-b41f-2f6da386b311) Fire
 
 #
 
 **Other Reinforcement**\
 ![Reinforcement - Other](https://github.com/user-attachments/assets/a6843f64-c89b-4fac-b3b7-4b12552e1609) Turn 1:\
-![M-Green](https://github.com/user-attachments/assets/51355255-4690-4339-8d74-a163c9086838) Mia (Can be recruited by talking to her with Ike)
+Mia (M; Can be recruited by talking to her with Ike)
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/df5e164f-eedc-4da5-932a-fe550364a55b) Turn 2:\
 1x Thief, on the lower-left side of the map.
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/7ef8d136-7a2a-49f3-b93d-74bdae0d0829) When moving towards the top part of the map, designated by the orange line:\
-![B-Red](https://github.com/user-attachments/assets/f8883c0e-92ad-44cc-b639-a6aa3b03105d) Baulmer, 2x Myrmidons, 1x Knight, 1x Priest on the north edge of the map;\
+Baulmer (B), 2x Myrmidons, 1x Knight, 1x Priest on the north edge of the map;\
 1x Soldier and 1x Mage, both to the south and to the lower-left side of the map;\
 2x Knights to the left side of the map.
 
@@ -1315,7 +1315,7 @@ After taking care of all the enemies carefully, you can go and kill the boss. Ma
 <summary>Chapter 8: Despair and Hope</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/894e0ac4-44f1-46c3-a96d-c28ba8d02d2e"  width="auto" height="auto">](https://github.com/user-attachments/assets/894e0ac4-44f1-46c3-a96d-c28ba8d02d2e)
+[<img src="https://github.com/user-attachments/assets/583ba444-97e2-4d29-ae23-599b5f753ad3"  width="auto" height="auto">](https://github.com/user-attachments/assets/583ba444-97e2-4d29-ae23-599b5f753ad3)
 
 #
 
@@ -1334,16 +1334,16 @@ For each unit not deployed: 50 BEXP
 Mercenaries: 6 + 1 (Ilyana, upon being recruited)
 
 **Enemy**\
-![B-Red](https://github.com/user-attachments/assets/1c055b35-abc3-4a47-b1b3-dfc3b661cb6b) Kamura\
-![I-Red](https://github.com/user-attachments/assets/451c9a70-08bc-41b9-b195-e5ea7de45fb1) Ilyana (Can be recruited by talking to her with Ike)\
+Kamura (B)\
+Ilyana (I; can be recruited by talking to her with Ike)\
 25x Army
 
 #
 
 **Enemy Drops**\
-![A-White](https://github.com/user-attachments/assets/3ab9bbae-4119-4ee8-9c3f-60068f9d3559) - ![Longbow](https://github.com/user-attachments/assets/3967f55f-bcc0-499e-9701-a7de4aa826ce) Longbow\
-![B-White](https://github.com/user-attachments/assets/553121d3-6b62-4bc7-b659-6ac0a33f0ae3) - ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
-![C-White](https://github.com/user-attachments/assets/544ea9cd-b1ab-423d-b24e-4ad413945697) - ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
+a - ![Longbow](https://github.com/user-attachments/assets/3967f55f-bcc0-499e-9701-a7de4aa826ce) Longbow\
+b - ![Red Gem](https://github.com/user-attachments/assets/1c265b22-1dc1-4661-9daf-4e4f1358a7b3) Red Gem\
+c - ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-bda9-97a1d5d97e7e) Pure Water
 
 #
 
@@ -1460,7 +1460,7 @@ _Clear 'Despair and Hope'_
 <summary>Chapter 9: Gallia</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/eb356b8a-9cf9-4fda-8f3c-4ed2eae911a2"  width="auto" height="auto">](https://github.com/user-attachments/assets/eb356b8a-9cf9-4fda-8f3c-4ed2eae911a2)
+[<img src="https://github.com/user-attachments/assets/9234d421-4ce6-412b-b07c-aeffe7801596"  width="auto" height="auto">](https://github.com/user-attachments/assets/9234d421-4ce6-412b-b07c-aeffe7801596)
 
 #
 
@@ -1479,32 +1479,32 @@ Clear the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 Mercenaries: 8 + 2 (Mist and Rolf, recruited in the first turn) + 1 (Marcia, upon being recruited)
 
 **Partner**\
-![L-Yellow](https://github.com/user-attachments/assets/e3dd6c77-5c81-49d9-95ae-cf230d4cc4a5) Lethe (Recruited at the end of the chapter if she survives)\
-![M-Yellow](https://github.com/user-attachments/assets/9215f418-2e17-42a7-b26c-8e9d12168d83) Mordecai (Recruited at the end of the chapter if he survives)
+Lethe (L; recruited at the end of the chapter if she survives)\
+Mordecai (O; Recruited at the end of the chapter if he survives)
 
 **Enemy**\
-![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) Kotaff\
+Kotaff (B)\
 1x Pirates
 21x Army
 
 #
 
 **Treasures**\
-![1-White](https://github.com/user-attachments/assets/86b40c54-1aab-4f92-a0f3-07b3535ca660) - ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore\
-![2-White](https://github.com/user-attachments/assets/bae7012c-932a-4c59-bbd6-d5113dab2979) - ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
+1 - ![Restore](https://github.com/user-attachments/assets/9bb5ceac-2380-4490-a0eb-89a4734fe7b2) Restore\
+2 - ![Talisman](https://github.com/user-attachments/assets/c2b843c3-f987-4ea9-a514-3b4c5d94d2f5) Talisman
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/5bbe7a70-8134-496b-87aa-0e4cdede6258) - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll
+B - ![Arms Scroll](https://github.com/user-attachments/assets/d4a976e0-3653-4b89-962d-96dd9d0d384c) Arms Scroll
 
 #
 
 **Other Reinforcements**\
 ![Reinforcement - Other](https://github.com/user-attachments/assets/0432f545-252f-44d9-944a-248ec7f8105b) Turn 3:\
-![M-Green](https://github.com/user-attachments/assets/8d924713-3993-42c6-80b1-bbdcbe24730d) Marcia (Will only appear if Ike talked to her in Chapter 3; can be recruited by talking to her with Ike)
+Marcia (M; will only appear if Ike talked to her in Chapter 3; can be recruited by talking to her with Ike)
 
 **Enemy Reinforcements**\
 ![Reinforcement - Yellow](https://github.com/user-attachments/assets/55357b9b-0aea-46e8-8d45-a095f06e3acf) Turn 5:\
-![N-Red](https://github.com/user-attachments/assets/f5e75b58-2b8c-41b3-9f16-a6e86b0512ad) Nedata, 2x Bandits, to the north, near the Buildings.
+Nedata (N), 2x Bandits, to the north, near the Buildings.
 
 ![Reinforcement - Orange](https://github.com/user-attachments/assets/c24a2a9e-80e0-4e0b-8f17-266ed5aadd33) When crossing the orange line:\
 2x Bandits, in the same spot as the previous reinforcement.
@@ -1627,7 +1627,7 @@ When defeated, have Ike seize the point to finish the map. You'll also earn [Pir
 <summary>Chapter 10: Prisoner Release</summary>
 <br>
 
-[<img src="https://github.com/user-attachments/assets/cc7af54e-c154-4cb9-a891-eb2ae9b6dbce"  width="auto" height="auto">](https://github.com/user-attachments/assets/0266603c-0a6b-4673-a702-f62bd046ad21)
+[<img src="https://github.com/user-attachments/assets/af547ca9-39ca-4250-aaaa-3c1541ac0e08"  width="auto" height="auto">](https://github.com/user-attachments/assets/af547ca9-39ca-4250-aaaa-3c1541ac0e08)
 
 #
 
@@ -1649,31 +1649,31 @@ Clear the Chapter: 50 BEXP
 Mercenaries: 9
 
 **Other**\
-![S-Green](https://github.com/user-attachments/assets/888c10ef-d6d3-4944-91d1-fce9b7ab036e) Sephiram\
-![B-Green](https://github.com/user-attachments/assets/9a60d21a-7015-46b6-ac10-4d92fb5835d1) Brom (Can become a Partner by talking to him with Ike; will be recruited in the next chapter when talked to with Ike);\
-![K-Green](https://github.com/user-attachments/assets/3c62b883-4e9d-4606-b8c0-ceb2ef244abf) Kieran (Will be recruited in the next chapter as long as the door of his cell is opened);\
-![N-Green](https://github.com/user-attachments/assets/3fe9e8a1-53e3-4e18-b2f0-6a16abef18a5) Nephnee (Can become a Partner by talking to her with Ike; will be recruited in the next chapter when talked to with Ike)
+Sephiram (S)\
+Brom (B; can become a Partner by talking to him with Ike; will be recruited in the next chapter when talked to with Ike);\
+Kieran (K; will be recruited in the next chapter as long as the door of his cell is opened);\
+Nephnee (N; can become a Partner by talking to her with Ike; will be recruited in the next chapter when talked to with Ike)
 
 **Enemy**\
-![B-Red](https://github.com/user-attachments/assets/c8740420-47cb-4c13-97d4-07527d0f22ec) Danomill\
+Danomill (B)\
 5x Army
 
 #
 
 **Treasures**\
 Beginning of Chapter: 20.000 Gold\
-![1-White](https://github.com/user-attachments/assets/58e87a21-9fb3-4e43-9907-31a080bf363a) - ![Javelin](https://github.com/user-attachments/assets/baefe8f9-a592-4e0f-8267-6586d73a462a) Javelin\
-![2-White](https://github.com/user-attachments/assets/5081be59-980f-4100-bceb-893a564f6590) - ![Short Axe](https://github.com/user-attachments/assets/2d4d4aee-5d39-4c46-a508-ea83d27d499b) Short Axe\
-![3-White](https://github.com/user-attachments/assets/891e6a35-9be1-4113-a3c5-642035afe28d) - ![Steel Lance](https://github.com/user-attachments/assets/09c58f5b-97ba-4951-9f56-98cc616ed76f) Steel Lance\
-![4 - White](https://github.com/user-attachments/assets/0128dd9f-7be3-41ec-9ca3-acbb48e93ddf) - ![Counter (Scroll)](https://github.com/user-attachments/assets/4045810c-2298-4b71-9f16-62a2bb7169ba) Counter\
-![5 - White](https://github.com/user-attachments/assets/f7b6cbcb-4fed-4f66-9122-75a0132305e6) - ![Statue Fragment](https://github.com/user-attachments/assets/19c25d19-7c47-4e41-b341-bd3d281f4123) Statue Fragment
+1 - ![Javelin](https://github.com/user-attachments/assets/baefe8f9-a592-4e0f-8267-6586d73a462a) Javelin\
+2 - ![Short Axe](https://github.com/user-attachments/assets/2d4d4aee-5d39-4c46-a508-ea83d27d499b) Short Axe\
+3 - ![Steel Lance](https://github.com/user-attachments/assets/09c58f5b-97ba-4951-9f56-98cc616ed76f) Steel Lance\
+4 - ![Counter (Scroll)](https://github.com/user-attachments/assets/4045810c-2298-4b71-9f16-62a2bb7169ba) Counter\
+5 - ![Statue Fragment](https://github.com/user-attachments/assets/19c25d19-7c47-4e41-b341-bd3d281f4123) Statue Fragment
 
 **Enemy Drops**\
-![B-Red](https://github.com/user-attachments/assets/bea6535c-004b-41e2-ac42-3ed8db8c7f4c) - ![Master Seal](https://github.com/user-attachments/assets/c2d10ea9-6487-4bb3-ba18-58b1a83c5723) Master Seal\
-![A-White](https://github.com/user-attachments/assets/f38b4930-2559-4dd5-baff-e001e16a3651) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
-![B-White](https://github.com/user-attachments/assets/8880fd4f-a578-4c43-be33-938534425915) - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
-![C-White](https://github.com/user-attachments/assets/9f5232d2-95c8-4131-8138-747aadfe6716) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key\
-![D - White](https://github.com/user-attachments/assets/be6735cc-b1c6-413e-8e11-15ad09d0bc70) - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key
+B - ![Master Seal](https://github.com/user-attachments/assets/c2d10ea9-6487-4bb3-ba18-58b1a83c5723) Master Seal\
+a - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
+b - ![Door Key](https://github.com/user-attachments/assets/3d459021-796a-471f-a13a-61c632d6e9d8) Door Key\
+c - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key\
+d - ![Chest Key](https://github.com/user-attachments/assets/aa195ada-a294-4ea7-acf5-395a29efb2f6) Chest Key
 
 #
 
@@ -1948,7 +1948,7 @@ Your only obstacle will be a Knight guarding the Arrive point with a Javelin. On
 #
 
 **Objective**\
-Objective: Rout enemy\
+Objective: Rout\
 Defeat: Ike dies
 
 #
@@ -2683,7 +2683,7 @@ After killing the boss, have Ike seize the objective, once you've also opened al
 #
 
 **Objective**\
-Victory: Rout Enemy\
+Victory: Rout\
 Defeat: Ike dies
 
 #
