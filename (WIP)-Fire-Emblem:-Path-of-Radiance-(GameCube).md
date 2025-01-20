@@ -824,8 +824,6 @@ Marcia (M), next to the bandits (can be talked with Ike, making her retreat from
 | ![Hand Axe](https://github.com/user-attachments/assets/d64fee6e-0a5a-44fc-8000-1b2aaee38eb6) Hand Axe |
 |:-----|
 
-<sub>*Available only on a completed game file</sub>
-
 </td></tr>
 </table>
 
@@ -1267,8 +1265,6 @@ Baulmer (B), 2x Myrmidons, 1x Knight, 1x Priest on the north edge of the map;\
 | ![Elfire Tome](https://github.com/user-attachments/assets/3ac5eff0-b816-46dc-a7fa-13f394fa41f3) Elfire |
 |:-----|
 
-<sub>*Available only on a completed game file</sub>
-
 </td></tr>
 </table>
 
@@ -1394,8 +1390,6 @@ c - ![Pure Water](https://github.com/user-attachments/assets/23036cdc-97c3-44a8-
 
 | ![Steel Lance](https://github.com/user-attachments/assets/538adfd3-28bd-4c85-ab77-5be90ff213d1) Steel Lance | ![Short Spear](https://github.com/user-attachments/assets/c346ba0e-cc2a-4dd1-96c1-e650f1bafbfd) Short Spear |
 |:-----|:-----|
-
-<sub>*Available only on a completed game file</sub>
 
 </td></tr>
 </table>
