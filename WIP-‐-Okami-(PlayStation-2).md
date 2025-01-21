@@ -727,30 +727,6 @@ New boss fight; this is more of an RNG puzzle than the other fights. Both owls h
 <img src="https://i.imgur.com/df3xbf8.png" width="480">
 
 ***
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273553.png">
-
-<big><pre>
-[Itadakimasu (50)](https://retroachievements.org/achievement/246963)
-_Feed 100% of every animal in your Animal Tome (see achievement comments)_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273558.png">
-
-<big><pre>
-[Giving Thanks (50)](https://retroachievements.org/achievement/246961)
-_Dig up and bloom every Clover (See achievement comments)_
-</pre></big>
-
-`MISSABLE` `MISCELLANIOUS`
-
-Follow this guide to see what animals need to be fed and what clovers need to be bloomed in each area.
-
-https://steamcommunity.com/sharedfiles/filedetails/?id=1230948257
-
-<img src="https://i.imgur.com/lqbjOFV.png" width="480">
-
-***
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273570.png">
 
