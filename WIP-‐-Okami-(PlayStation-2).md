@@ -23,7 +23,7 @@ Cherry Tree Rank refers to the ranking you earn at the end of a boss fight, or t
 ***
 
 ### What is a Artifact / Holy Artifact?
-Artifacts are items you collect throughout your adventure that can be equipped in the Equipment section while playing. Some artifacts you are required to obtain throughout the story, while others are rewards for trading in Demon Fangs.
+Artifacts are items you collect throughout your adventure that can be equipped in the Equipment section while playing. These usually change aspects of Amaterasu, such as having a longer range on item pickups, infinite health, or infinite ink. Some artifacts you are required to obtain throughout the story, while others are rewards for trading in Demon Fangs. These will be blocked for the challenge achievements as some of them do break the battle system.
 
 ***
 
