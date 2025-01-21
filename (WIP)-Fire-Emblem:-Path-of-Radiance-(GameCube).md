@@ -3864,7 +3864,7 @@ d - ![Heavy Spear](https://github.com/user-attachments/assets/2e5e3128-b6cb-4998
 #
 
 **Other Reinforcements**\
-![Reinforcement - Other](https://github.com/user-attachments/assets/7e667774-376c-4b61-a6ea-e996e6979942) When crossing the green line, the turn after:\
+![Reinforcement - Other](https://github.com/user-attachments/assets/00297910-7567-4326-83a3-362fc1b5ad21) When crossing the green line, the turn after:\
 5x Paladins, near the boss.
 
 **Enemy Reinforcements**\
