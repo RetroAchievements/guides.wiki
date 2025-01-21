@@ -3875,7 +3875,7 @@ d - ![Heavy Spear](https://github.com/user-attachments/assets/2e5e3128-b6cb-4998
 1x Paladin, 2x Sword Knights, on the top-right corner, near the starting point.
 
 ![Reinforcement - Red](https://github.com/user-attachments/assets/65bd2ef9-90db-4076-9a33-d6ffbb32a170) When crossing the red line:\
-![H-Red](https://github.com/user-attachments/assets/acf5864f-9f96-4a3e-b534-b548d20a5604) Haar, 3x Wyvern Riders, all the way to the right.
+Haar (H; can be recruited by talking to him with Jill), 3x Wyvern Riders, all the way to the right.
 
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/50fb5a39-a13e-467a-bac6-6c0e9045511a) When crossing the purple line:\
 1x Wyvern Lord, 2x Wyvern Riders, all the way to the left, close to where the green units appear.
