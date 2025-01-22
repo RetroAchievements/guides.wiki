@@ -3802,7 +3802,7 @@ The Boss will be behind many unarmed Priestes, and one Bishop among them, who do
 The priests need to be pushed with cautioness, to not block the path instead. Plus, the Bishop can attack, so make sure to unequip any weapons first if you're near this unit. Assuming you've eliminated the enemy units first, the way to creat a path with pushing should look like this:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ae78d42f-ed52-4102-a058-dc2b20270aec"/>
+  <img src="https://github.com/user-attachments/assets/bfc95d90-5d5a-448f-8b97-41761b05b9e7"/>
 </p>
 
 When done so, you can reach the boss and the rest of the enemy units on the top of the map.
