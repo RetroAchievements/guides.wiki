@@ -3960,12 +3960,139 @@ Ending the map and the chapter will get you the achievement [Riven Bridge](https
 <summary>Chapter 24: Battle Reunion</summary>
 <br>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460535.png">
+[<img src="https://github.com/user-attachments/assets/6a2adcf5-9aa4-4ce4-a43f-c46bec66d083"  width="auto" height="auto">](https://github.com/user-attachments/assets/6a2adcf5-9aa4-4ce4-a43f-c46bec66d083)
 
-<big><pre>
-[The Elite Guard (10)](https://retroachievements.org/achievement/395187)
-_Clear 'Battle Reunion'_
-</pre></big>
+#
+
+**Objective**\
+Victory: Arrive\
+Defeat: Ike dies
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 7 turns or less: 400 BEXP (-40 for each extra turn)\
+Clear the chapter: 250 BEXP
+
+#
+
+**Ally**\
+Army: 11 + 2 (Bastian and Lucia, appearing on turn 2)
+
+**Other**\
+Geoffrey (G; recruited at the end of the chapter if he survives)\
+6x Army
+
+**Enemy**\
+Rikard (B)
+43x Army
+
+#
+
+**Treasures**\
+If Bastian, Lucia, and Geoffrey survive until Chapter 26 - Amity\
+1 - ![Savior (Scroll)](https://github.com/user-attachments/assets/ed453070-27ac-4aaf-9b8e-03bfb0ed85dc) Savior\
+2 - ![Nihil (Scroll)](https://github.com/user-attachments/assets/fc30d0c9-5db3-45ee-9a3e-1b0128bf5ef6) Nihil
+
+#
+
+**Ally Reinforcements**\
+![Reinforcement - Player](https://github.com/user-attachments/assets/8f40fe80-9856-4b0a-b167-7a62d5143c67) Turn 2:\
+Bastian (A), Lucia (L), next to your starting point.
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/b028adba-c6b3-432b-8008-384c3684c354) Turn 3:\
+1x Berserker, 2x Bandits, close to the building on top.
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/ffddc74a-2dc6-4f6e-b1d5-152259579217) Turn 4:\
+2x Lance Knights, between the Ballista and the building to the top.
+
+![Reinforcement - Red](https://github.com/user-attachments/assets/efe01ec4-a4a3-491f-be56-2bbeec2a0277) Turn 6:\
+Black Knight (K), close to the starting point.
+
+![Reinforcement - Purple](https://github.com/user-attachments/assets/3bd6c9ca-c1ed-43ed-90b4-b80fcec56580) Turn 7:\
+1x Halberdier, 2x Soldiers, 1x Bishop, near the building south-west.
+
+![Reinforcement - Blue](https://github.com/user-attachments/assets/0b10bbf8-0017-47c5-afe8-709bcfda3d4c) Turn 8:\
+1x Berserker, 2x Bandits, near the building south-west.
+
+![Reinforcement - Teal](https://github.com/user-attachments/assets/e7947f84-0c3a-491c-8510-75d130c6cd24) When crossing the teal line:\
+1x Wyvern Lord, 2x Wyvern Riders, top-right corner of the map;
+2x Wyvern Riders, close to the starting point.
+
+#
+
+**Boss**
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_black_knight_fe09](https://github.com/user-attachments/assets/a2a28c4e-a4e3-424d-9a14-29865d66f3eb)\
+**Black Knight**
+
+| **General** | **Lv 20** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 6 | 13 | 18 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 60 | 30 | 17 | 30 | 27 | 11 | 30 | 22 |
+
+| ![Alondite](https://github.com/user-attachments/assets/a5181959-37c9-46b5-b26e-778794711389) Alondite |
+|:-----|
+
+| ![Renewal](https://github.com/user-attachments/assets/3eecab16-e8b5-4f24-a469-4300ea4e268b) Renewal | ![Luna](https://github.com/user-attachments/assets/a6799bbf-9109-4221-b238-5335773b52b4) Luna |
+|:-----|:-----|
+
+</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_rikard_fe09](https://github.com/user-attachments/assets/4ce32054-0e85-4b5d-a0a5-8cd409cf5937)\
+**Rikard**
+
+| **Paladin** | **Lv 15** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 9 | 11 | 35 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 48 | 18 | 3 | 17 | 18 | 7 | 19 | 16 |
+
+| ![Silver Blade](https://github.com/user-attachments/assets/2a3bb0da-93bd-4098-a237-f0dabaea8073) Silver Blade | ![Short Axe](https://github.com/user-attachments/assets/f4694906-6518-422a-8359-16a955941130) Short Axe |![Elixir](https://github.com/user-attachments/assets/c1447ad6-6a6a-42df-a0bc-1171397bf834) Elixir |
+|:-----|:-----|:-----|
+
+| ![Parity](https://github.com/user-attachments/assets/bdda5810-77c6-484d-825f-7e690e166ce9) Parity |
+|:-----|
+
+</td></tr>
+</table>
+
+#
+
+**Achievements**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460403.png">
 
@@ -3973,6 +4100,28 @@ _Clear 'Battle Reunion'_
 [Early Exit (5)](https://retroachievements.org/achievement/395188)
 _Have the Black Knight leave early during 'Battle Reunion', then clear the chapter_
 </pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460535.png">
+
+<big><pre>
+[The Elite Guard (10)](https://retroachievements.org/achievement/395187)
+_Clear 'Battle Reunion'_
+</pre></big>
+
+#
+
+**Guide**\
+Same suggestion as the previous map applies here: have your units with high DEF move forward, take on the enemy units, and tank some of the Ballistas hits. Lance users are better to the left, to take care of the Myrmidons and the Swordmasters, but they should have a Pure Water of the Sage near the Ballista; For the Ballista to the top, Axe or Sword users should be sent there. Bring anyone who can use weapons effective against the Wyvern Riders. If you have a really strong flying unit with a Full Guard, send it to dispatch the Ballistas (give them an Elixir, for emergency).
+
+Both buildings will be at risk of being destroyed by Bandits, and require to make it quick. Moreso, among the Bandits, are Berserkers, who have an higher probability of dealing critical hits. Sword units, or anyone that can attack from distance, are important to deal with them.
+
+You're also required to both make sure Lucia and Bastian survive, and to also reach and help Geoffrey before he dies to the enemy reinforcements. If they survive up to Chapter 26, Elincia will joing you with her personal weapon, Amiti. The green units can put up a fight against the enemy units, but can potentially die to the boss and the Knights, when they start moving in around 6 turns or so.
+
+The boss himself is quite resistant to attacks of any type, and uses the Parity skill, which disables any bonuses a unit may have. Beware of what weapon he has equipped, and use the strongest weapon effective against it.
+
+On turn 6, the Black Knight will appear, but he won't move from his spot this time. For the achievement [Early Exit](https://retroachievements.org/achievement/395188), you need to engage in combat against him with Ike and survive. A level 10 Ike should have the SPD to make sure he doesn't get attacked twice (23 SPD or so), and also enough DEF and HP to survive better. If your Ike is not there yet, consider using Seraph Robs, Speedwings, Dracoshields, or even Ashera Icon, to increase his LCK, and make it less probable for the Black Knight to activate his Luna. If you have BEXPs, consider also giving them to Ike, and even reloading your game if he didn't get any desidered stat.
+
+After you've earned [Early Exit](https://retroachievements.org/achievement/395188), just make any of your units reach the arrive point, to clear the chapter and earn [The Elite Guard](https://retroachievements.org/achievement/395187).
 
 </details>
 
