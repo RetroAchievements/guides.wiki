@@ -4133,12 +4133,111 @@ After you've earned [Early Exit](https://retroachievements.org/achievement/39518
 <summary>Chapter 25: Strange Lands</summary>
 <br>
 
+[<img src="https://github.com/user-attachments/assets/06b7decd-7710-43d0-9f69-9be679150f67"  width="auto" height="auto">](https://github.com/user-attachments/assets/06b7decd-7710-43d0-9f69-9be679150f67)
+
+#
+
+**Objective**\
+Victory: Rout\
+Defeat: Ike dies
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 7 turns or less: 300 BEXP (-30 for each extra turn)\
+Clear the chapter: 300 BEXP
+
+#
+
+**Ally**\
+Army: 12
+
+**Enemy**\
+Gromell (B)\
+28x Army
+
+**Objects**\
+Ballista (BS)
+Stones (S; will roll down the hill, dealing 10 damage to any unit in its path)\
+Stone Throwers (ST; damages units surrounding target)
+
+#
+
+**Enemy Drops**\
+B - ![Bolt Axe](https://github.com/user-attachments/assets/5488c123-1e04-49ab-8907-a82e99fe40b4) Bolt Axe\
+a - ![Laguzslayer](https://github.com/user-attachments/assets/bd9a3570-18bb-40a4-b4d8-7d63796f6a85) Laguzslayer\
+b - ![Purge](https://github.com/user-attachments/assets/1d2406ce-7b14-4b3f-a50f-82b010a32e6d) Purge
+
+#
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/426ba855-951d-46ca-9c6e-8a4924efbbf4) When crossing the yellow line:\
+1x Wyvern Lord, 2x Wyvern Riders, on the top left side of the map.
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/6932c67f-dd2c-470d-a0d1-e37fd244bec2) When crossing the orange line:\
+2x Cats, on top-left side of the map;\
+1x Raven, to the top-right side of the map.
+
+#
+
+**Boss**
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_gromell_fe09](https://github.com/user-attachments/assets/1bff7585-af01-4021-af02-de42cc07e1a8)\
+**Gromell**
+
+| **Wyvern Lord** | **Lv 14** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 9 | 12 | 41 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 47 | 18 | 16 | 16 | 11 | 13 | 20 | 12 |
+
+| ![Bolt Axe](https://github.com/user-attachments/assets/89362b80-df2e-44f5-bd29-b09b3674f5dd) Bolt Axe | ![Elixir](https://github.com/user-attachments/assets/f55f2e2b-c253-40df-980c-3f8f53800dc7) Elixir |
+|:-----|:-----|
+
+| ![Resolve](https://github.com/user-attachments/assets/cd9752a0-7b08-408e-ae71-d75ac120b5fb) Resolve |
+|:-----|
+
+</td></tr>
+</table>
+
+#
+
+**Achievements**
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460536.png">
 
 <big><pre>
 [Uphill Battle (10)](https://retroachievements.org/achievement/395257)
 _Clear 'Strange Lands'_
 </pre></big>
+
+#
+
+**Guide**\
+Although there is no achievement about this recruitment, if you view the base conversation "Man", and select "Hire", you'll recruit Largo, the only playable Berserker of the game.
+
+Consult the map carefully to see where the boulders can come from. Each boulder deals 10 damage, and are capable of killing any unit. One possible way that can also create less of a headache is to trigger all the boulders with your tankiest units, or by making just one unit getting hit by them, while the other units stand in a safer place.
+
+Map's terrain penalizes movement to your mounted units, so deploy units on foot or flying units for this map. While you can kill any enemy that is operating the boulders or the stone throwers, one Ballista is sitting on top of the mountain, that can be mortal to your flying units. You can either make it waste all of its ammunition by putting a high DEF unit in its attack range, or sending a flying unit with Full Guard. Long range tomes should also be used here, especially if they are capable of killing any units operating the Stone Throwers.
+
+The boss is waiting at the top, and will move towards anyone that gets in his attack range. He wields a Bolt Axe, but doesn't really have high stats, unless he gets to 50% of his HP, were his stats will get multiplied x2 with his Resolve skill. Still, best way to deal with him is to send a flying unit to attract his attention (better with Full Guard, as his attack range overlaps with the Ballista's), and then using your flying units to kill him, being careful of the Ballista. Tanith's Sonic Sword will be very effective agains the boss, especially if Resolve is activated.
+
+When you've defeat all of the enemies, you'll clear the map and earn [Uphill Battle](https://retroachievements.org/achievement/395257).
 
 </details>
 
