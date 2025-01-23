@@ -3030,7 +3030,7 @@ b - ![Shade (Scroll)](https://github.com/user-attachments/assets/86a67b07-42cb-4
 1x Axe Knight, 1x Lance Knight, x1 Paladin, in the same position as the precedent reinforcement.
 
 ![Reinforcement - Red](https://github.com/user-attachments/assets/238f102f-f0af-4364-983e-5af4c79d59c8) When crossing the red line:\
-3x Ravens (untransformed).
+3x Ravens (untransformed), on the other side of the map.
 
 ![Reinforcement - Purple](https://github.com/user-attachments/assets/6f80087e-1abd-4af7-9c6b-4e68afbaa91c) When crossing the purple line:\
 4x Ravens (untransformed), in the same location as the precedent one.
@@ -4249,12 +4249,120 @@ When you've defeat all of the enemies, you'll clear the map and earn [Uphill Bat
 <summary>Chapter 26: Clash!</summary>
 <br>
 
+[<img src="https://github.com/user-attachments/assets/9b85b3b2-09d0-4861-b3a1-86ee102c4d94"  width="auto" height="auto">](https://github.com/user-attachments/assets/9b85b3b2-09d0-4861-b3a1-86ee102c4d94)
+
+#
+
+**Objective**\
+Victory: Seize\
+Defeat: Ike dies, Elincia dies
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 13 turns or less: 500 BEXP (-40 for each extra turn)\
+Clear the chapter: 400 BEXP
+
+#
+
+**Ally**\
+Army: 19
+
+**Enemy**\
+Bertram (B)\
+43x Army
+
+#
+
+**Enemy Drops**\
+B - ![Runesword](https://github.com/user-attachments/assets/241b14d5-18ed-46df-99cf-fa4380017c99) Runesword\
+a - ![Silver Sword](https://github.com/user-attachments/assets/394191d6-464a-492f-a4ef-92c039838505) Silver Sword
+
+#
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/64e4e27c-f661-4a05-a435-b988d7ec48ba) Turn 4:\
+3x Wyvern Lords, near the Knights, north of the starting point.
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/7d447bc8-4613-411d-b13d-6646121d2c10) Turn 5:\
+3x Paladins, near the fort.
+
+![Reinforcement - Red](https://github.com/user-attachments/assets/19da876e-7159-4ac5-88fd-f97a52a03632) Turn 7:\
+3x Sages, x1 Swordmaster, in front of the fort's entrance.
+
+![Reinforcement - Purple](https://github.com/user-attachments/assets/7eb901b6-aa0e-4d76-9fda-909cb76d96de) Turn 9:\
+3x Paladins, same placement as the orange reinforcement.
+
+![Reinforcement - Blue](https://github.com/user-attachments/assets/f38c6142-6a4c-415e-ba48-f4fcbb32f783) Turn 10:\
+4x Paladins, same as the previous reinforcement with an extra Paladin.
+
+![Reinforcement - Teal](https://github.com/user-attachments/assets/60b36843-815b-4f78-b805-8d9c5f8f28ee) Turn 13:\
+6x Paladins, final reinforcement in the same location, with an extra Paladin.
+
+![Reinforcement - Mustard](https://github.com/user-attachments/assets/2a46445c-3681-48ee-9336-0d7123791395) Turn 16:\
+6x Wyvern Lords, on top of the rocks to the right of the fort.
+
+#
+
+**Boss**
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_bertram_fe09](https://github.com/user-attachments/assets/b69e73a5-9865-4d20-93a8-ed7817cf5c02)\
+**Bertram**
+
+| **Paladin** | **Lv 19** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 9 | 11 | 35 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 48 | 22 | 17 | 25 | 20 | 8 | 23 | 19 |
+
+| ![Runesword](https://github.com/user-attachments/assets/4ddc9035-4efb-4655-bcfa-9113ee526912) Runesword | ![Spear](https://github.com/user-attachments/assets/8334eaea-ccfe-48fb-a88b-a24138ac6b0c) Spear | ![Vulnerary](https://github.com/user-attachments/assets/c6848506-10e5-4eb1-a9be-28ee4f0ceb04) Vulnerary |
+|:-----|:-----|:-----|
+
+| ![Daunt](https://github.com/user-attachments/assets/c5fe4f7a-bf7a-47e6-ba5a-8a212ab7d33e) Daunt |
+|:-----|
+
+</td></tr>
+</table>
+
+
+#
+
+**Achievements**
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460537.png">
 
 <big><pre>
 [A New Recruit (10)](https://retroachievements.org/achievement/395258)
 _Clear 'Clash!'_
 </pre></big>
+
+#
+
+**Guide**\
+This map can easily overwhelm you if you do not take care of the enemies coming at you as fast as possible. Elincia will also be playable for now on, but on this map, if she dies, it'll result in a game over. Keep all of your units close together, while also moving them just outside of their attack range.
+
+Start with the Paladins to the north and work it out through the Knights and Laguz to the left. Use your best units with high DEF for the Paladins and the Wyvern Lords, and prioritize any enemy with magic or bows, since they can deal heavy damage to flying units or units with low RES. For the Blizzard user at the start to the north, have someone with high movement to kill him, but not before dealing with the Paladins (or the Wyver Lords if you were slow).
+
+Be aware the near the fort there will be a constant reinforcement of Paladins. They can potentially surprise you, if you don't mind your unit's positioning when reaching that spot.
+
+Bertram uses the Runesword, a 1-2 range light magic sword that recovers his HP for the damage he deals. Use a unit with high RES, or Pure Water or the Ward Staff, if he is using this Sword. Of course a magic user will deal the most damage to him, just be aware that he may change into his spear if he can deal more damage with it. You could also use Ike, if he needs the EXP for the next chapter.
+
+When Ike seizes the objective, the chapter will end, and you'll earn [A New Recruit](https://retroachievements.org/achievement/395258).
 
 </details>
 
