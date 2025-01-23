@@ -4374,6 +4374,167 @@ When Ike seizes the objective, the chapter will end, and you'll earn [A New Recr
 <summary>Chapter 27: Moment of Fate</summary>
 <br>
 
+**Part 1**
+
+[<img src="https://github.com/user-attachments/assets/09cb44fb-93f2-4d86-a70a-37e544f54880"  width="auto" height="auto">](https://github.com/user-attachments/assets/09cb44fb-93f2-4d86-a70a-37e544f54880)
+
+#
+
+**Objective**\
+Victory: Arrive\
+Defeat: Ike dies
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 19 turns or less: 400 BEXP (-30 for each extra turn)\
+Clear the chapter: 500 BEXP
+
+#
+
+**Ally**\
+Army: 11
+
+**Enemy**\
+Hafedd (B)
+50x Army
+3x Thief
+
+#
+
+**Tresures**\
+1 - ![Bolganone](https://github.com/user-attachments/assets/b9c5c332-aaee-4f62-b851-11e48d8ca577) Bolganone\
+2 - ![Resolve (Scroll)](https://github.com/user-attachments/assets/776b0001-7cd0-449a-9b98-031824f887fc) Resolve\
+3 - ![Laguz Axe](https://github.com/user-attachments/assets/5ddada08-b432-4222-a1f1-820947826d00) Laguz Axe\
+4 - ![Fortify](https://github.com/user-attachments/assets/46ea73bf-da63-451a-a98d-e305ab1b473d) Fortify\
+5 - ![Spear](https://github.com/user-attachments/assets/cabedec3-5210-4c7c-bb19-801249e9fc86) Spear\
+6 - ![Silver Lance](https://github.com/user-attachments/assets/da50f257-f3af-4d17-9cfd-e33545ebd402) Silver Lance\
+7 - ![Physic](https://github.com/user-attachments/assets/e3ee530d-56a2-4533-9863-1ba417ab24b7) Physic
+
+**Enemy Drops**\
+B - ![Occult Scroll](https://github.com/user-attachments/assets/d580c22a-6e36-4093-8408-fc74cd591c0d) Occult Scroll\
+a - ![Antitoxin](https://github.com/user-attachments/assets/de50f1fa-0a15-4582-b76a-e6d5545b3e08) Antitoxin\
+b - ![Double Bow](https://github.com/user-attachments/assets/a645bc3e-10e7-4e4e-a3fc-9a8b1b95cc93) Double Bow\
+c - ![Silver Lance](https://github.com/user-attachments/assets/da50f257-f3af-4d17-9cfd-e33545ebd402) Silver Lance\
+d - ![Door Key](https://github.com/user-attachments/assets/109de013-9a21-4f43-9c20-ed269f7ff0f8) Door Key\
+e - ![Door Key](https://github.com/user-attachments/assets/109de013-9a21-4f43-9c20-ed269f7ff0f8) Door Key\
+f - ![Chest Key](https://github.com/user-attachments/assets/cee5225f-d0e8-48d5-98f1-2cf218b36599) Chest Key\
+g - ![Chest Key](https://github.com/user-attachments/assets/cee5225f-d0e8-48d5-98f1-2cf218b36599) Chest Key
+
+#
+
+**Boss**
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_hafedd_fe09](https://github.com/user-attachments/assets/8e23c05e-9c3a-4dff-a4a9-a04760efead5)\
+**Hafedd**
+
+| **Halberdier** | **Lv 17** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 7 | 11 | 15 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 46 | 20 | 9 | 26 | 20 | 19 | 22 | 18 |
+
+| ![Brave Lance](https://github.com/user-attachments/assets/9f314c6a-5a8a-449c-ad80-60c576259c36) Brave Lance | ![Spear](https://github.com/user-attachments/assets/8334eaea-ccfe-48fb-a88b-a24138ac6b0c) Spear | ![Knight Ward](https://github.com/user-attachments/assets/922c110a-d3b6-46ba-b9df-62591e28b823) Knight Ward | ![Occult Scroll](https://github.com/user-attachments/assets/c92c3611-2477-4634-9b0b-479a9fdcfc13) Occult |
+|:-----|:-----|:-----|:-----|
+
+| ![Miracle](https://github.com/user-attachments/assets/fab17fcc-3561-412a-a014-8909d7880afc) Miracle |
+|:-----|
+
+</td></tr>
+</table>
+
+#
+
+**Guide**
+
+#
+
+**Part 2**
+
+[<img src="https://github.com/user-attachments/assets/dc13d728-c077-48c2-8fa7-6a02e4b9631a"  width="auto" height="auto">](https://github.com/user-attachments/assets/dc13d728-c077-48c2-8fa7-6a02e4b9631a)
+
+#
+
+**Objective**\
+Victory: ???\
+Defeat: Ike dies
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 19 turns or less: 400 BEXP (-30 for each extra turn)\
+Clear the chapter: 500 BEXP
+
+#
+
+**Ally**\
+Army: 2
+
+**Enemy**\
+Black Knight (B)
+
+#
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/7e583105-dcaf-408d-b23c-9b24d5839a86) Turn 3:\
+2x Halberdiers, 1x Bishop; both Halberdiers will be in both sides of the map, while the Bishop will be in the right.
+
+#
+
+**Boss**
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_black_knight_fe09](https://github.com/user-attachments/assets/a2a28c4e-a4e3-424d-9a14-29865d66f3eb)\
+**Black Knight**
+
+| **General** | **Lv 20** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 6 | 13 | 18 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 60 | 30 | 17 | 30 | 27 | 11 | 30 | 22 |
+
+| ![Alondite](https://github.com/user-attachments/assets/a5181959-37c9-46b5-b26e-778794711389) Alondite |
+|:-----|
+
+| ![Renewal](https://github.com/user-attachments/assets/3eecab16-e8b5-4f24-a469-4300ea4e268b) Renewal | ![Luna](https://github.com/user-attachments/assets/a6799bbf-9109-4221-b238-5335773b52b4) Luna |
+|:-----|:-----|
+
+</td></tr>
+</table>
+
+#
+
+**Achievements**
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460538.png">
 
 <big><pre>
@@ -4401,6 +4562,10 @@ _Obtain all treasures during 'Moment Of Fate' in one session and reach the Black
 [Child of Gawain (50)](https://retroachievements.org/achievement/399734)
 _Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
 </pre></big>
+
+#
+
+**Guide**
 
 </details>
 
