@@ -136,7 +136,7 @@ _Steal the Rexaura during 'Repatriation'_
 </pre></big>
 
 **Final Chapter: Repatriation**\
-You're normally not capable of stealing the Rexaura from the Bishop, due to him having it equipped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL, and being able to use the Silence Staff (can be found on Chapter 18). Once silenced, you need to lower his HP to a single digit, to force him to use the Elixir, making him unequip the Rexaura.\
+You're normally not capable of stealing the Rexaura from the Bishop, due to him having it equipped. There is one way to be able to steal it, which requirers a staff user that has a high amount of MAG and SKL, and being able to use the Silence Staff (can be found on Chapter 18, or can be stolen from a Bishop on Chapter 27). Once silenced, you need to lower his HP to a single digit, to force him to use the Elixir, making him unequip the Rexaura.\
 Naturally, you'll also need a Thief/Assassin to steal the Rexaura, whose SPD is high enough to make it possible to steal it (they can also possibly lower their HP themselves, but it might be dangerous if they make a critical hit or if Volke activates Lethality, if he has it).
 
 <details><summary>Related Achievements</summary>
@@ -3135,7 +3135,7 @@ _Clear 'Crimea Marches'_
 #
 
 **Guide**\
-The Silence Staff you can find in this chapter is very important for the achievement [Shining Light](https://retroachievements.org/achievement/400729) on Final Chapter: Repatriation. Make sure to deploy Volke/Sothe and to get this staff before finishing the chapter.
+The Silence Staff you can find in this chapter is very important for the achievement [Shining Light](https://retroachievements.org/achievement/400729) on Final Chapter: Repatriation. Make sure to deploy Volke/Sothe and to get this staff before finishing the chapter. If you're unable to get it, In chapter 27 there's a Bishop with a Silence staff you can steal. You could also get it anyway to have another chance at landing the debuff, if inclined.
 
 When beginning the chapter, after some dialog, you'll be asked if Reyson can join you. If you decline him, you'll be given a scroll for the skill Renewal. If you accept, Reyson will join, together with Ulki and Janaff. This will also get you the achievement [Birds of a Feather Flock Together](https://retroachievements.org/achievement/394913).
 
