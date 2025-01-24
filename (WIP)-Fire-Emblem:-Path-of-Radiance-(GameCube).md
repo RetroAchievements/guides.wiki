@@ -458,6 +458,8 @@ When clearing a chapter, if you have the related setting activated, you can be n
 
 # Walktrough
 
+## Chapters
+
 <br>
 <details>
 
@@ -4687,6 +4689,145 @@ _Clear 'Twisted Tower'_
 <summary>Final Chapter: Repatriation</summary>
 <br>
 
+[<img src="https://github.com/user-attachments/assets/0929756d-e073-4965-922d-28d0bf290ceb"  width="auto" height="auto">](https://github.com/user-attachments/assets/0929756d-e073-4965-922d-28d0bf290ceb)
+
+#
+
+**Objective**\
+Victory: Kill boss\
+Defeat: Ike dies, Elincia dies (if she's deployed)
+
+#
+
+**Enemy Drops**\
+R - Speedwing
+
+#
+
+**Player Reinforcements**\
+![Reinforcement - Player](https://github.com/user-attachments/assets/3a5ad920-f810-44b0-8660-c3ec7ce39bc2) After defeating Ashnard the first time:\
+You can choose between calling Tibarn, Naesala, or Giffica for reinforcement, but will appear the turn after the call.
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/05a941fb-bdc4-460f-a31c-48c3ead1f593) Turn 9:\
+4x Paladins, 1x Bishop, all next to Ashnard.
+
+#
+
+**Boss**
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_bryce_fe09](https://github.com/user-attachments/assets/2865cf45-6daa-4df2-a49e-9e3999221f35)\
+**Bryce**
+
+| **General** | **Lv 20** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 6 | 13 | 18 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 50 | 23 | 12 | 21 | 18 | 17 | 25 | 16 |
+
+| ![Wishblade](https://github.com/user-attachments/assets/2e0e0bf5-1099-41d0-9fa3-22791211b22e) Wishblade | ![Speedwing](https://github.com/user-attachments/assets/867273dd-245e-4da4-90e6-fd575930c33a) Speedwing |
+|:-----|:-----|
+
+| ![Guard](https://github.com/user-attachments/assets/87bf1340-275f-4d7c-acb1-8b72dfbb14c3) Guard | ![Daunt](https://github.com/user-attachments/assets/eff8e5e6-1d3c-47ce-9a3d-d8c1474e69bf) Daunt |
+|:-----|:-----|
+
+</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_ashnard_01_fe09](https://github.com/user-attachments/assets/40238873-9081-4364-8072-ba1373531c04)\
+**Ashnard**
+
+| **King Daein** | **Lv 20** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 10 | 14 | 49 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 60 | 35 | 16 | 27 | 27 | 0 | 35 | 26 |
+
+| ![Gurgurant](https://github.com/user-attachments/assets/d59edef3-83bb-4da0-9638-5248e5e20fee) Gurgurant |
+|:-----|
+
+| ![Renewal](https://github.com/user-attachments/assets/9b9bb1bc-a893-4fea-b573-954690b35845) Renewal | ![Daunt](https://github.com/user-attachments/assets/eff8e5e6-1d3c-47ce-9a3d-d8c1474e69bf) Daunt |
+|:-----|:-----|
+
+</td></tr>
+</table>
+
+After being defeated the first time:
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_ashnard_02_fe09](https://github.com/user-attachments/assets/8fa09a31-f099-4eaf-89d5-ad036afa3dc9)\
+**Ashnard**
+
+| **King Daein** | **Lv 20** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 10 | 14 | 49 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 80 | 40 | 25 | 30 | 28 | 10 | 35 | 30 |
+
+| ![Gurgurant](https://github.com/user-attachments/assets/d59edef3-83bb-4da0-9638-5248e5e20fee) Gurgurant |
+|:-----|
+
+| ![Renewal](https://github.com/user-attachments/assets/9b9bb1bc-a893-4fea-b573-954690b35845) Renewal | ![Daunt](https://github.com/user-attachments/assets/eff8e5e6-1d3c-47ce-9a3d-d8c1474e69bf) Daunt |
+|:-----|:-----|
+
+</td></tr>
+</table>
+
+#
+
+**Achievements**
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460544.png">
+
+<big><pre>
+[Shining Light (10)](https://retroachievements.org/achievement/400729)
+_Steal the Rexaura during 'Repatriation'_
+</pre></big>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460543.png">
 
 <big><pre>
@@ -4701,12 +4842,9 @@ _Clear 'Repatriation'_
 _Clear 'Repatriation' on Hard difficulty and end the Mad King's terror_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460544.png">
+#
 
-<big><pre>
-[Shining Light (10)](https://retroachievements.org/achievement/400729)
-_Steal the Rexaura during 'Repatriation'_
-</pre></big>
+**Guide**
 
 </details>
 
