@@ -98,3 +98,7 @@ Coelacanth		Lure Rod 10'    Minnow					East Island Northern half "holy"; west si
 Lungfish		Lure Rod 10'    Worm					East Island Northern half "holy"; south of wishing star npc
 Killfish		Lure Rod 10'    Worm					East Island Northern half "holy"; south of wishing star npc
 Buterfly fish		Lure Rod 10'    Popper					East Island Northern half "holy"; south of wishing star npc
+
+Glass Catfish 		Lure rod 14'	Vibrator				West Island south port
+Archerfish 		Lure rod 14'	Popper					West Island south port. South of waterfall
+Featherback		Lure rod 14'	Popper					West Island south port. South of waterfall
