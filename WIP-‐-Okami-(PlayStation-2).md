@@ -39,6 +39,10 @@ For any of the Boss challenges / Cherry Tree Rank Challenges, you may go into th
 ![](https://i.imgur.com/7uAH1vI.png)
 
 ***
+### The cutscenes are so long. Can I skip them?
+Yes, but only once you've beaten the game once, and not every cutscene can be skipped sadly. This is a shortcoming of the game, so if it bothers you then you may always wait until NG+ to try some of theese 
+
+***
 
 ### What Divine Instrument should I use? Beads? Glaives? Reflectors?
 
@@ -47,6 +51,14 @@ Okami is a wonderfully balanced game created by a team of people who really unde
 * Reflectors - A balance between offense and defense
 * Glaives - Heavy hits with an emphasis on offense
 * Beads - Ranged attacks that deal more combos per hit than other weapons.
+
+***
+
+### What are Stray Beads? How do I get them?
+There is a much more comprehensive guide with pictures on where / how to obtain every stray bead. I have outlined some of them within the set, but not all of them have their own individual achievements.
+[Click here for a Stray Bead road map!](https://gamefaqs.gamespot.com/ps4/221040-okami-hd/faqs/79107/stray-beads)
+
+There are 100 Stray Beads in total. Each are numbered, so they should be easy to track to find which one you're missing.
 
 ***
 # End Game Achievements
@@ -204,7 +216,7 @@ _Without using any items or artifacts, defeat Waka 1 and earn a Cherry Tree Rank
 
 `MISSABLE` `BOSS FIGHT`
 
-Waka is nice enough to telegraph all of his attacks at a reasonable speed. When Waka is standing still or when he is approaching you, go into Brush mode and drop a cherry bomb near him - once he touches it, it will detonate and deal a good amount of damage towards him. If he throws a sword, go into Brush mode and power slash it - it will return back to him and he will turn "grey". When this happens, he is open for a power slash. Do this a couple of times and he'll go down quickly.
+Waka is nice enough to telegraph all of his attacks at a reasonable speed. When Waka is standing still or when he is approaching you, go into Brush mode and drop a cherry bomb near him - once he touches it, it will detonate and deal a good amount of damage towards him. If he throws a sword, go into Brush mode and Power Slash it - it will return back to him and he will turn "grey". When this happens, he is open for a Power Slash. Do this a couple of times and he'll go down quickly.
 
 <img src="https://i.imgur.com/1HlJdiw.png" width="480">
 
@@ -221,7 +233,7 @@ _Without using any items or artifacts, defeat the Spider Queen and earn a Cherry
 
 `MISSABLE` `BOSS FIGHT`
 
-The Spider Queen seems a lot more intimidating than she looks. As soon as the fight starts, sprint and start running around her in a clockwise direction. Go into Brush mode and attach vines from the upside down blossoms to the circular canes on her back. Once you do, she will be stunned and the flower on her back will open up, revealing her eyeballs. Go into brush mode and line up a power slash on at least more than 1 eyeball that you can see. Rinse and repeat quickly until her eyeballs start to die and vanish. This will more than likely take more than 1 cycle, but you should have enough time to do it again without worrying about the timer rank. After about 2 cycles, she should be dead.
+The Spider Queen seems a lot more intimidating than she looks. As soon as the fight starts, sprint and start running around her in a clockwise direction. Go into Brush mode and attach vines from the upside down blossoms to the circular canes on her back. Once you do, she will be stunned and the flower on her back will open up, revealing her eyeballs. Go into brush mode and line up a Power Slash on at least more than 1 eyeball that you can see. Rinse and repeat quickly until her eyeballs start to die and vanish. This will more than likely take more than 1 cycle, but you should have enough time to do it again without worrying about the timer rank. After about 2 cycles, she should be dead.
 
 <img src="https://i.imgur.com/VmPNhYo.png" width="480">
 
@@ -285,7 +297,7 @@ _Without using any items or artifacts, defeat Crimson Helm and earn a Cherry Tre
 
 `MISSABLE` `BOSS FIGHT`
 
-Another boss fight. Crimson Helm is a raging bull enemy type, so expect him to come straight at you for his attacks. If he charges at you, double jump out of the way and drop a cherry bomb right in front of his face before he finishes his charge. His other attack is jumping and landing, causing a wave of fire to shoot out; simply double jump over them. Once he's taken enough damage he will become stunned, so you take revenge and rush him! He won't take any damage until his armor is knocked off and you've blown the fire surrounding his bones away. Once he's naked, lay a full assault of attack combos and power slashes and he will be vanquished.
+Another boss fight. Crimson Helm is a raging bull enemy type, so expect him to come straight at you for his attacks. If he charges at you, double jump out of the way and drop a cherry bomb right in front of his face before he finishes his charge. His other attack is jumping and landing, causing a wave of fire to shoot out; simply double jump over them. Once he's taken enough damage he will become stunned, so you take revenge and rush him! He won't take any damage until his armor is knocked off and you've blown the fire surrounding his bones away. Once he's naked, lay a full assault of attack combos and Power Slashes and he will be vanquished.
 
 <img src="https://i.imgur.com/nLgnjlt.png" width="480">
 
@@ -396,7 +408,7 @@ _Without using any items or artifacts, defeat Blight and earn a Cherry Tree Rank
 
 `MISSABLE` `BOSS FIGHT`
 
-Time to face Blight inside the stomach of the emperor. The key to this fight is that when blight summons a circle of swords, you power slash a good chunk of them in one slash. Try to get the blue one so it reflects back towards him, which leaves him open for attacks. When he teleports, use Veil Mist to catch him as he is traveling from one point to another - he is a sitting duck during this. I find that he is easiest to take down when using Glaives, especially if you use the charging attack on him while he is teleporting and you've stopped him with Veil Mist.
+Time to face Blight inside the stomach of the emperor. The key to this fight is that when blight summons a circle of swords, you Power Slash a good chunk of them in one slash. Try to get the blue one so it reflects back towards him, which leaves him open for attacks. When he teleports, use Veil Mist to catch him as he is traveling from one point to another - he is a sitting duck during this. I find that he is easiest to take down when using Glaives, especially if you use the charging attack on him while he is teleporting and you've stopped him with Veil Mist.
 
 <img src="https://i.imgur.com/fMdIN3L.png" width="480">
 
@@ -652,7 +664,7 @@ _Without using any items or artifacts, defeat Oki and earn a Cherry Tree Rank_
 `MISSABLE` `BOSS FIGHT` 
 
 This is the first real challenging boss now that we are reaching the end of the adventure; Oki has two forms
-- Human form, which attacks like Evil Rao and Waka, summoning swords that can be slashed away with a power slash and has easier attacks to predict
+- Human form, which attacks like Evil Rao and Waka, summoning swords that can be slashed away with a Power Slash and has easier attacks to predict
 - Wolf form, a fight incredibly similar to the other Dog fights in the game, and is the hardest one of all.
 
 Oki's wolf form can become invincible once he howls or gets a blue aura around him, where he will end up charging at you. Like other bosses, plan where he will end his charge and drop a cherry bomb on top of him to deal massive damage. Keep your distance and focus on using brush attacks for a safe play, but charged up glaive attacks can deal large amounts of damage as well. If you want to be riskier, perform a double jump and charge your glaive, then release for a downward strike on top of him. You can also use veil mist to slow him down.
@@ -722,7 +734,7 @@ _Without using any items or artifacts, defeat Lechku & Nechku and earn a Cherry 
 
 `MISSABLE` `BOSS FIGHT`
 
-New boss fight; this is more of an RNG puzzle than the other fights. Both owls have attacks that can be fired back at them, focus on doing that and countering all of their attacks with power slash (all but ice). Lechku (Gold) will hold up his sword occasionally, make sure to strike him down with lightning, here's a tip; now that you have Thunder Edge you can use it to cast Thunderbolt from Amaterasu to whatever you wish to strike with lightning, this way you don't have to worry about your position in proximity to the nearest cloud. Nechku (Silver) loves throwing bombs your way, make sure you steer clear or them or explode them on your own with fireburst. You'll be prompted eventually to shoot Oki out like a crossbolt, knocking one of them down. Feel free to go crazy and deal as much damage as you possibly can. Be weary of their dive attacks, the worst part is how it can change the camera. Try to double jump over or strafe/dodge out of the way in time. If you're worried about the timing, keep a bit of ink left to do veil of mist. Rinse and repeat until both are vanquished.
+New boss fight; this is more of an RNG puzzle than the other fights. Both owls have attacks that can be fired back at them, focus on doing that and countering all of their attacks with Power Slash (all but ice). Lechku (Gold) will hold up his sword occasionally, make sure to strike him down with lightning, here's a tip; now that you have Thunder Edge you can use it to cast Thunderbolt from Amaterasu to whatever you wish to strike with lightning, this way you don't have to worry about your position in proximity to the nearest cloud. Nechku (Silver) loves throwing bombs your way, make sure you steer clear or them or explode them on your own with fireburst. You'll be prompted eventually to shoot Oki out like a cross-bolt, knocking one of them down. Feel free to go crazy and deal as much damage as you possibly can. Be weary of their dive attacks, the worst part is how it can change the camera. Try to double jump over or strafe/dodge out of the way in time. If you're worried about the timing, keep a bit of ink left to do veil of mist. Rinse and repeat until both are vanquished.
 
 <img src="https://i.imgur.com/df3xbf8.png" width="480">
 
@@ -738,5 +750,34 @@ _Without using any items or artifacts, defeat Yami and earn a Cherry Tree Rank_
 `MISSABLE` `BOSS FIGHT`
 
 Phase 1: 
+<img src="https://static.wikia.nocookie.net/okami/images/0/09/Yami_concept_art_2.png/revision/latest?cb=20200205233958" width="240">
 
-<img src="https://i.imgur.com/uGlhFG8.png" width="480">
+
+The end is finally here; all of your brush skills have been stripped, so this first fight relies on your ability to platform and sneak in a hit or two while defending yourself. Yami will jump up and slam down onto the arena as well as slam a hammer onto certain section to smash holes in the floor. Steer clear of them as if you fall it takes more and more time and damage off of your ranking. Run towards him and slam him with an attack from your divine instrument, he should get weak and drop Power Slash. One of Yami's defensive moves is to launch rockets in the air, then towards Ammy. If you dont have Power Slash, go for a full sprint and carefully watch Ammy's positioning before a rocket sweeps into her. Destroy his rockets with Power Slash. Deal enough damage and prepare for phase 2.
+
+Phase 2:
+<img src="https://static.wikia.nocookie.net/okami/images/3/32/Yami_concept_art_5.png/revision/latest?cb=20200205232139" width="240">
+
+This phase is slightly more annoying. He should start off by covering himself in flames and steering himself towards Ammy. Make sure you keep running and watch for his patterns, he seems to prefer a star shape. Once he's done being ablaze, strike him and take back the power of Cherry Bomb! You know what to do by know - Start dropping bombs and he should pop open like a matryoshka doll. Jump up onto his platforms and start striking the little fish, thats Yami's Heart and true form! Defend yourself with waterspout and keep striking until he's had enough.
+
+Phase 3:
+<img src="https://static.wikia.nocookie.net/okami/images/2/23/Yami_concept_art_4.png/revision/latest?cb=20200205232137" width="240">
+
+This phase tests patience more than any of the others. In this mode, Yami becomes a slot machine. Go into brush mode to stop his reels. There doesn't seem to be a pattern on what you get for drops, but if you roll three of the light blue orbs with a hand coming from the bottom right, Yami will open up and expose his weak point. Try to aim for those. What you roll like fire and lightning is self explanatory, but the small one eyed monster symbol launches explosive balls towards Ammy. Launch them back with Power Slash. The fire that he sprays here is what kills a lot of runs, so be careful in your movements. This is a very RNG heavy phase, so be prepared for this to take up more of your time then the previous and the next.
+
+Phase 4:
+<img src="https://static.wikia.nocookie.net/okami/images/e/ea/Yami_concept_art_3.png/revision/latest?cb=20200205234001" width="240">
+
+This phase has Yami turn into a sumo-esc mech. Occasionally, the front panel will open and expose Yami - Be sure to Power Slash it or damage it with your instrument for some easy damage. In this phase, Yami will fire a gigantic beam of energy from his face, but you can easily double jump over it; right after, he usually fires a beam going from downward to upward, then a beam sweeping at his feet. He will sweep with his tentacle arms and launch missiles above which you can deflect back. Once you get enough small shots on him he will start dropping more of your brush techniques. Once you get thunderstorm, you can shock him by either using the storms or Thunder Edge; once he's shocked, he will fall onto his face with his rear end exposing his true form.
+
+Phase 5:
+<img src="https://static.wikia.nocookie.net/okami/images/b/be/Yami_concept_art_1.png/revision/latest?cb=20200205232136" width="240">
+
+After a heartfelt (and very long) cutscene, Amaterasu is finally facing the ultimate form of Yami. Once the fight starts, immediately draw a sun in the sky to brighten up the battlefield. Yami should throw down his true form, leaving it obviously exposed. Lay into it with everything you've got, Power Slashes, bombs, and combos. His attacks are quick, so keep enough of a distance from him so you're not locked in the center when he sweeps or tries to grab you. Occasionally, he will throw his true form above him and fire a laser - before he gets the chance, use Power Slash to stun him once more. If he sends a tornado your way, counter it with one of your own. As a fully powered god, he should stand no chance against your arsenal.
+
+***
+### The game is over! I still have achievements I need to earn, what do I do?
+Great news, Okami's NG+ feature is ready for you to use. Simply save your game after defeating Yami, accept your end game rewards, and load your save from the main menu! You will begin a new journey, keeping all of your items from your previous one. This includes equipment and Stray Beads collected. This may also be repeated as many times as you'd like, so you can keep playing at your own pace since NG+ is not blocked by the set.
+
+
+<img src="https://i.imgur.com/GVhlAYC.png" width="480">
