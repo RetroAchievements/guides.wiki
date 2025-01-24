@@ -7,7 +7,7 @@ Guide by [Gollawiz](https://retroachievements.org/user/gollawiz)
 
 |   |   |
 |:--|:--|
-|Set Difficulty|5.5/10|
+|Set Difficulty|6/10|
 |Approximate time to master|40-60 hours.|
 |Minimum numbers of playthroughs needed|One.|
 |Number of missable achievements|29. 19 of them are for getting the "Cherry Tree Rank" on bosses which you cannot refight. The rest are timed events, collectables, or the bestiary. **WARNING: There is a point of no return near the end of the game. Issun will warn you when this is about to happen, as it is right before the final boss. Make sure to clear up all loose ends before this.**|
