@@ -779,5 +779,5 @@ After a heartfelt (and very long) cutscene, Amaterasu is finally facing the ulti
 ### The game is over! I still have achievements I need to earn, what do I do?
 Great news, Okami's NG+ feature is ready for you to use. Simply save your game after defeating Yami, accept your end game rewards, and load your save from the main menu! You will begin a new journey, keeping all of your items from your previous one. This includes equipment and Stray Beads collected. This may also be repeated as many times as you'd like, so you can keep playing at your own pace since NG+ is not blocked by the set.
 
-
+<p align="center">
 <img src="https://i.imgur.com/GVhlAYC.png" width="480">
