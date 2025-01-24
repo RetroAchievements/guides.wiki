@@ -4577,12 +4577,105 @@ _Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
 <summary>Chapter 28: Twisted Tower</summary>
 <br>
 
+[<img src="https://github.com/user-attachments/assets/c82f2bb6-d6b0-4c7f-acca-2a929c30c6ce"  width="auto" height="auto">](https://github.com/user-attachments/assets/c82f2bb6-d6b0-4c7f-acca-2a929c30c6ce)
+
+#
+
+**Objective**\
+Victory: Seize\
+Defeat: Ike dies
+
+#
+
+**Bonus EXP**\
+Clear the chapter in 10 turns or less: 400 BEXP (-30 for each extra turn)\
+Clear the chapter: 700 BEXP
+
+#
+
+**Ally**\
+Army: 11
+
+**Partner**\
+Tibarn (T)
+
+**Enemy**\
+Heddwyn (B)\
+40x Army
+
+#
+
+**Enemy Drops**\
+B - ![Rexbolt](https://github.com/user-attachments/assets/f6759b7f-c7f9-4103-a664-1faa7cfc23bf) Rexbolt
+
+#
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/2163567a-2938-489a-912e-7bd8dc49313a) Turn 5:\
+2x Cats, at the entrance of the tower.
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/4a24f9e3-1c52-4686-be37-865ead11f394) Turn 6:\
+1x Hawk, to the left of the entrance to the tower;\
+1x Hawk, 1x Raven, to the right of the entrance.
+
+![Reinforcement - Red](https://github.com/user-attachments/assets/8a580657-bf64-411a-b07e-90921e2105bb) Turn 8:\
+2x Tigers, on opposite sides of the tower.
+
+![Reinforcement - Purple](https://github.com/user-attachments/assets/6f785ef0-2dbe-46a9-b83f-5ec1e8311289) Turn 9:\
+1x Hawk, to the left of the entrance to the tower;\
+1x Hawk, 1x Raven, to the right of the entrance.
+
+![Reinforcement - Blue](https://github.com/user-attachments/assets/0d6d0ee5-d32f-4d61-b21d-b41098e9f81c) When crossing the blue line:\
+3x Tigers, at the entrance of the tower.
+
+#
+
+**Boss**
+
+<table>
+<tr></tr>
+<tr><td>
+
+<div align="center">
+
+![Small_portrait_heddwyn_fe09](https://github.com/user-attachments/assets/799f95cc-3464-4ab0-b059-8c99e2736bc6)\
+**Heddwyn**
+
+| **Sage** | **Lv 18** |
+|:-----:|:-----:|
+
+| **MOV** | **CON** | **WT** |
+|:-----:|:-----:|:-----:|
+| 6 | 10 | 10 |
+
+</div>
+
+</td><td>
+
+| **HP** | **STR** | **MAG** | **SKL** | **SPD** | **LCK** | **DEF** | **RES** |
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| 40 | 10 | 18 | 17 | 19 | 15 | 12 | 24 |
+
+| ![Rexbolt](https://github.com/user-attachments/assets/13f92e68-91ae-479a-b748-3070d092a58e) Rexbolt | ![Bolting](https://github.com/user-attachments/assets/07723656-cb7f-45f5-926c-22cc4c9dfb19) Bolting | ![Elixir](https://github.com/user-attachments/assets/b2ed6c34-4d57-434f-94c1-80ac60f31176) Elixir |
+|:-----|:-----|:-----|
+
+</td></tr>
+</table>
+
+#
+
+**Achievements**
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460502.png">
 
 <big><pre>
 [Laguz Slayer (10)](https://retroachievements.org/achievement/399735)
 _Clear 'Twisted Tower'_
 </pre></big>
+
+#
+
+**Guide**
 
 </details>
 
