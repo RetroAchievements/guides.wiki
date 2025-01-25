@@ -17,7 +17,7 @@ After beating the game once the game becomes a bit more open making missions app
 ***
 
 # Achievements
-The set includes several achievements that can be missed while playing which are marked in this guide for visibility. While most of the achievements are only missable within the chapter it can be unlocked and can be retried when replaying the chapter, there are achievements in $Romance Dawn$ and $Female Pirate Alvida$ which are permanently missable since those can't be replayed.
+The set includes several achievements that can be missed while playing which are marked in this guide for visibility. While most of the achievements are only missable within the chapter it can be unlocked and can be retried when replaying the chapter, there are achievements in [Romance Dawn](#Romance-Dawn) and [Female Pirate Alvida](#Female-Pirate-Alvida) which are permanently missable since those can't be replayed.
 
 ***
 
@@ -27,7 +27,8 @@ The following list contains all chapters in the game in the order they are liste
 ***
 
 ### Romance Dawn
-This is the first chapter of any New Game and has no further requirements. Beating the game once will not allow to replay this chapter making the missable achievements permanently missable.
+This chapter is the first chapter of a New Game.<br>
+Beating this chapter once will not allow to replay it making the missable achievements permanently missable.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/544992.png">
 
@@ -69,12 +70,12 @@ Set sail and leave Foosha Village.
 That's Not A Toothpick
 Receive the Strawhat from the Lord of the Coast.
 ```
-> After beating the chapter and leaving Foosha Village go straight back to it and head you ship to the north. You will find a suspicious looking rock formation. Interact with the rocks and the Lord of the Coast will appear. After defeating him you will get the a strawhat.
+> After beating the chapter and leaving the area go straight back to it and head you ship to the north. You will find a suspicious looking rock formation. Interact with the rocks and the Lord of the Coast will appear. After defeating him you will get the a strawhat.
 
 ***
 
 ### Back to Village
-This is the first chapter of any New Game+ and has no further requirements.
+This chapter is the first chapter of any New Game+.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/544996.png">
 
@@ -87,7 +88,8 @@ Defeat the Lord of the Coast and leave Foosha Island once again.
 ***
 
 ### Female Pirate Alvida
-This chapter is only available if the chapter [Romance Dawn](#Romance_Dawn) was played in the current run. Beating the game once will not allow to replay this chapter making the missable achievements permanently missable.
+This chapter is only available if Alvida was never encountered before.<br>
+Beating this chapter once will not allow to replay it making the missable achievements permanently missable.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/544997.png">
 
@@ -97,7 +99,7 @@ Let Coby do the final hit on Alvida while he is not an official Straw Hat Pirate
 ```
 > This achievement is _permanently_ missable since **Female Pirate Alvida** can't be replayed after beating the game once.
 >
-> At the end of the chapter is a battle against Alvida in which Coby will join as non-controllable character. Simply let Coby do the final hit on Alvida to get the achievement. Alvida does not need to be the last enemy to defeat.
+> During the chapter is a battle against Alvida in which Coby will join as non-controllable character. Simply let Coby do the final hit on Alvida to get the achievement. Alvida does not need to be the last enemy to defeat.
 
 ***
 
@@ -136,11 +138,352 @@ Defeat Alvida and rescue Coby.
 ***
 
 ### Alvida's Invitation
-This chapter becomes available when $Female Pirate Alvida was beaten and Alvida is not recruited.
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/544999.png">
+This chapter becomes available when [Female Pirate Alvida](#Female-Pirate-Alvida) was completed and Alvida is not recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545000.png">
 
 ```
 Maybe This Time 
 Get invited by Alvida twice and defeat her.
 ```
 > This is automatically obtained after beating the chapter.
+
+***
+
+### Tough Soldier
+This chapter becomes available when [Female Pirate Alvida](#Female-Pirate-Alvida) was completed and Alvida is recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/558182.png">
+
+```
+Faithful Reliables 
+Rescue one of Alvida's henchman.
+```
+> This is automatically obtained after beating the chapter.
+
+***
+
+### Swordman Zoro
+This chapter becomes available when Zoro is not recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545001.png">
+
+```
+Leave It to Me, Captain!
+Let Zoro do the final hit on Morgan while he is not an official Straw Hat Pirate.
+```
+> This is a missable achievement.
+> 
+> During the chapter is a battle against Morgan in which Zoro will join as non-controllable character. Simply let Zoro do the final hit on Morgan to get the achievement. Morgan does not need to be the last enemy to defeat.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545002.png">
+
+```
+Born Seagull 
+Let Coby join the Marine and leave Shell Town.
+```
+> After defeating Morgan and going back to Rika's house there will be a choice to let Coby join the Marine if he is currently recruited. Selecting to let him join will trigger the achievement at the end of the chapter.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545003.png">
+
+```
+Outlaw Alliance
+Set sail and leave Shell Town.
+```
+> This is a progression achievement and is automatically obtained after beating the chapter.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/558123.png">
+
+```
+Last Nail In the Coffin
+Defeat Hammer and leave Shells Town.
+```
+> Starting the chapter having Morgan recruited will replace him with an altered version called Hammer. Simply complete the chapter while Hammer is the enemy.
+
+***
+
+***
+
+### Morgan Again!
+This chapter becomes available when Zoro is recruited and Morgan is not recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545004.png">
+
+```
+Kindness Cutlass 
+Defeat Morgan and rescue Rika and her mother.
+```
+> This is automatically obtained after beating the chapter.
+
+***
+
+### 20 Years Later
+This chapter becomes available when Zoro is recruited and Morgan is recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557228.png">
+
+```
+Family Twists 
+Let Big Brother do the final hit on Otto.
+```
+> This is a missable achievement.
+> 
+> During the chapter is a battle against Otto in which Big Brother will join as non-controllable character. Simply let Big Brother do the final hit on Otto to get the achievement. Otto does not need to be the last enemy to defeat.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557229.png">
+
+```
+Protecting Family and Friends 
+Let Otto do the final hit on the Captain.
+```
+> This is a missable achievement.
+> 
+> During the chapter is a battle against a Captain in which Otto will join as non-controllable character. Simply let Otto do the final hit on the Captain to get the achievement. The Captain does not need to be the last enemy to defeat.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557230.png">
+
+```
+Tale of Two Brothers 
+Witness the events of a family on Shells Town.
+```
+> This is automatically obtained after beating the chapter.
+
+***
+
+### Ghost Ship's Demon
+This chapter becomes available when Zoro is recruited and Morgan is not recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545156.png">
+
+```
+Unveiling the Phantom
+Discover the truth behind the ghost ship.
+```
+> This is automatically obtained after beating the chapter.
+
+***
+
+### Ghost Wish
+This chapter becomes available when Zoro is recruited and Morgan is recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557238.png">
+
+```
+One Last Time 
+Help a pirate fulfilling his final wish.
+```
+> This is automatically obtained after beating the chapter.
+
+***
+
+### Squid Dead End
+This chapter has no special requirements.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545162.png">
+
+```
+Inkredible Showdown 
+Defeat the three Squid Brothers.
+```
+> This is automatically obtained after beating the chapter.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545157.png">
+
+```
+Takoyaki Supplies 
+Defeat one of the Squid Brothers again.
+```
+> After beating the chapter and leaving the area go straight back to it and go to the spot where you fought the squids before. It lets you choose one of the squids to battle again, defeating it will trigger the achievement.
+
+***
+
+### Nami and Pirates
+This chapter becomes available when Nami is not recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545006.png">
+
+```
+I'm Telling You This Treasure Is Mine! 
+Let Nami do the final hit on Buggy while she is not an official Straw Hat Pirate.
+```
+> This is a missable achievement.
+> 
+> During the chapter is a battle against Buggy in which Nami will join as non-controllable character. Simply let Nami do the final hit on Buggy to get the achievement. Buggy does not need to be the last enemy to defeat.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545007.png">
+
+```
+Closed Circus
+Rescue Orange Town from the Buggy Pirates.
+```
+> This is a progression achievement and is automatically obtained after beating the chapter.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/559529.png">
+
+```
+Making A Fool of You
+Rescue Orange Town from Captain Bagoon.
+```
+> Starting the chapter having Buggy recruited will replace him with an altered version called Bagoon. Simply complete the chapter while Bagoon is the enemy.
+
+***
+
+### Port Reunion
+This chapter becomes available when Nami is recruited and Chouchou is not recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557244.png">
+
+```
+Buggy Miniature Catapult
+Rescue Orange Town from the Buggy Pirates once again.
+```
+> This achievement is automatically obtained after beating the chapter.
+
+***
+
+### Chouchou Tactics
+This chapter becomes available when Nami is recruited and Chouchou is recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557834.png">
+
+```
+Bark of Freedom
+Rescue Chouchou from getting kidnapped.
+```
+> This achievement is automatically obtained after beating the chapter.
+
+***
+
+### Stray Pirate
+This chapter becomes available when Nami is recruited and Buggy is not recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557319.png">
+
+```
+Hunter and Pray
+Meet Buggy and his crew on Kumate Island.
+```
+> This achievement is automatically obtained after beating the chapter.
+
+***
+
+### Eerie Island
+This chapter becomes available when Nami is recruited, Buggy is recruited, Cabaji is not recruited, Mohji is not recruited and Richie is not recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/558191.png">
+
+```
+Treasure from Mirrorball Island
+Find the treasure on Kumata Island.
+```
+> This achievement is automatically obtained after beating the chapter.
+
+***
+
+### From the Sea!?
+This chapter has no special requirement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545008.png">
+
+```
+Crab! They Beat Us!
+Defeat Crab Job the Champion.
+```
+> This achievement is automatically obtained after finishing the chapter for the first time.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/558120.png">
+
+```
+Don't I Know You?
+Defeat the blue Lord of the Sea.
+```
+> This achievement is automatically obtained after finishing the chapter for the second time.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/558121.png">
+
+```
+Still Just the Second Place
+Defeat Joe the Champion once again.
+```
+> This achievement is automatically obtained after finishing the chapter for the third time.
+
+***
+
+### Captain Usopp
+This chapter becomes available when Usopp is not recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545009.png">
+
+```
+Take This, Hypnotist!
+Let Usopp do the final hit on Jango while he is not an official Straw Hat Pirate.
+```
+> This is a missable achievement.
+> 
+> During the chapter are battles against Jango in which Usopp will join as non-controllable character. Simply let Usopp do the final hit on Jango to get the achievement. Jango does not need to be the last enemy to defeat.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545010.png">
+
+```
+Unlucky Cat
+Save Syrup Village from a pirate attack.
+```
+> This is a progression achievement and is automatically obtained after beating the chapter.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/558131.png">
+
+```
+Are They All Called Klahadore?!
+Save Syrup Village from Captain Score
+```
+> Starting the chapter having Captain Kuro recruited will replace him with an altered version called Captain Score. Simply complete the chapter while Captain Score is the enemy.
+
+***
+
+### Left-Behind Guy
+This chapter becomes available when Usopp is recruited and Jango is not recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545163.png">
+
+```
+All For Some Mushrooms
+Defeat Jango once again and leave Syrup Village.
+```
+> This achievement is automatically obtained after beating the chapter.
+
+***
+
+### Doctor Story
+This chapter becomes available when Usopp is recruited and Jango is recruited.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557237.png">
+
+```
+Wild, Wild Sea
+Rescue Kaya and Taurine from stray dogs.
+```
+> This achievement is automatically obtained after beating the chapter.
