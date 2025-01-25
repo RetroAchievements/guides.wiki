@@ -10,6 +10,7 @@ List of Guides (Alphabetical)
 |Legend of Zelda, The: Oracle of Ages and Oracle of Seasons|[Full](Legend-of-Zelda,-The-‐-Oracle-of-Ages-and-Oracle-of-Seasons-(GBC))|[710](https://retroachievements.org/game/710) & [676](https://retroachievements.org/game/676)
 |Magi Nation|[Partial](Magi-Nation-(Game-Boy-Color))|[4731](https://retroachievements.org/game/4731)
 |Nushi Tsuri Adventure: Kite no Bouken|[Partial](Nushi-Tsuri-Adventure-Kite-no-Bouken-(Game-Boy-Color))|[5334](https://retroachievements.org/game/5334)
+|One Piece: Yume no Luffy Kaizokudan Tanjou!|[Full](One-Piece-Yume-no-Luffy-Kaizokudan-Tanjou-(Game-Boy-Color))|[15449](https://retroachievements.org/game/15449)|
 |Pokémon Crystal|[Full](Pokemon-Crystal-(Game-Boy-Color))|[810](https://retroachievements.org/game/810)
 |Pokémon Pinball|[Full](Pokemon-Pinball-(Game-Boy-Color))|[725](https://retroachievements.org/game/725)
 |Pokémon Trading Card Game 2: The Invasion of Team GR!|[Full](Pokémon-Trading-Card-Game-2,-The-Invasion-of-Team-GR!)|[3692](https://retroachievements.org/game/3692)
