@@ -102,3 +102,18 @@ Buterfly fish		Lure Rod 10'    Popper					East Island Northern half "holy"; sout
 Glass Catfish 		Lure rod 14'	Vibrator				West Island south port
 Archerfish 		Lure rod 14'	Popper					West Island south port. South of waterfall
 Featherback		Lure rod 14'	Popper					West Island south port. South of waterfall
+NurseryFish		Lure rod 14'	Worm					West Island North port. North of Restaurant
+Stripped Beakfish	Lure rod 14'	Spinner					West Island North port. North of Fish Shop		
+yellow Perch 		Lure rod 14' 	Spinner					West Island North port. South of waterfall, west-side river
+Rainbow fish		Lure rod 14' 	Spinner					West Island North port. South of waterfall, west-side river
+Queensland Lungfish 	Lure rod 14' 	Spinner					West Island North port. South of waterfall, west-side river
+Red tail Shark		Lure rod 14' 	Spinner					West Island South port. SouthWest of Map slightly North.
+Paradice Fish		Lure rod 14' 	Spinner					West Island South port. West of Bridge
+Betta			Lure rod 14' 	Spinner					West Island South port. Far West of Bridge
+Paddlefish		Lure rod 14' 	Spinner					West Island South port. SouthWest of Map slightly North.
+Bullhead Shark		Regular Rod (L) L.Sinker, Medium Hook, Mussel		Leaving Orion from the ship.
+Dogtooth Tuna		Lure rod 14, 	Spinner					South Hemisphere Sea. large current going east, north of Izumo Island.
+Yellowfin Tuna		Lure rod 14, 	Spinner					North Hemisphere Sea. large current going west, north of Izumo Island.
+Shipjack Tuna		Lure rod 14 	Spinner					South Hemisphere Sea. Southwestern corner going east.
+Gourami			Lure rod 14' 	Spinner					West Island South port. East of Wooden bridge.
+Japanese Parrotfish	Lure rod 14' 	Spinner					Izumo After leaving boat.
