@@ -4868,12 +4868,43 @@ _Clear 'Repatriation' on Hard difficulty and end the Mad King's terror_
 
 ![Trial Map 1](https://github.com/user-attachments/assets/3f4350b5-f63e-49fb-8e8f-b3e33a691a04)
 
+#
+
+**Objective**\
+Victory: Rout\
+Defeat: Ike dies
+
+#
+
+**Ally**\
+Army: 8 (Ike obligatory)
+
+**Enemy**\
+31x Army
+
+#
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/e276f594-bdfc-469f-83f1-72e5e1cbacaa) On turns ?, ?, and ?:\
+2x Halberdiers, 1x Sage, at the top of the hill.
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/b9eaf67e-aa33-4d13-9f8e-20175c8a9fff) On turns ?, ?, and ?:\
+1x General, 1x Sniper, 1x Sage, at the bottom of the hill, were units are deployed.
+
+#
+
+**Achievements**
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460415.png">
 
 <big><pre>
 [Upwards! (10)](https://retroachievements.org/achievement/400731)
 _Clear the Trial Map 'Hillside Battle'_
 </pre></big>
+
+#
+
+**Guide**
 
 </details>
 
@@ -4887,12 +4918,53 @@ _Clear the Trial Map 'Hillside Battle'_
 
 ![Trial Map 2](https://github.com/user-attachments/assets/703d1d8c-1a1a-4cb8-a8a2-496a2e824e98)
 
+#
+
+**Objective**\
+Victory: Defend for 8 turns\
+Defeat: Ike dies
+
+#
+
+**Ally**\
+Army: 11 (Ike obligatory)
+
+**Enemy**\
+22x Army
+
+#
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/d66281fd-14fa-485a-a1f3-29a7b7ad31a2) Turn 3:\
+6x Wyvern Lords, bottom-left of the map;
+6x Ravens, top-right of the map.
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/a439493c-7281-4b9f-9238-6825a9b16497) Turn 5:\
+6x Wyvern Lords, bottom-right of the map;
+6x Ravens, top-left of the map.
+
+![Reinforcement - Red](https://github.com/user-attachments/assets/4e22b67e-b397-4b8f-9439-afe5c31db9fd) Turn 7:\
+4x Wyvern Lords, to the left of the map;
+4x Wyvern Lords, to the right of the map.
+
+![Reinforcement - Purple](https://github.com/user-attachments/assets/855be30d-74ae-4ba3-88f2-56dfff85a617) Turn 8:\
+6x Ravens, to the left of the map;
+6x Ravens, to the right of the map.
+
+#
+
+**Achievements**
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460469.png">
 
 <big><pre>
 [Stranded (10)](https://retroachievements.org/achievement/400732)
 _Clear the Trial Map 'Lonely Isle'_
 </pre></big>
+
+#
+
+**Guide**
 
 </details>
 
@@ -4906,12 +4978,61 @@ _Clear the Trial Map 'Lonely Isle'_
 
 ![Trial map 3](https://github.com/user-attachments/assets/7e3589f3-a696-4ff5-bcf4-fe3ea8c57d57)
 
+#
+
+**Objective**\
+Victory: Rout enemy\
+Defeat: Ike dies
+
+#
+
+**Ally**\
+Army: 6 (Ike obligatory)
+
+**Enemy**\
+17x Army
+
+#
+
+**Enemy Reinforcements**\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/d0ff0031-a6bf-43bb-8ee2-fa48e2fc67de) On turns 2, 4, 6, 7, 9, 10, 12:\
+2x Swordmasters.
+
+![Reinforcement - Orange](https://github.com/user-attachments/assets/5d60aec4-3c10-4201-916e-ff4c4bc7e1b9) On turns 2, 5, 7, 8, 9, 10, 12:\
+2x Halberdiers.
+
+![Reinforcement - Red](https://github.com/user-attachments/assets/e4515ea7-da2d-4381-af93-39a959ea68cb) On turns 3, 4, 6, 8, 9, 10, 12:\
+2x Snipers.
+
+![Reinforcement - Purple](https://github.com/user-attachments/assets/4ee45875-25c3-4157-94c7-c5f1294a09da) On turns 3, 5, 6, 7, 8, 10:\
+2x Warriors.
+
+![Reinforcement - Blue](https://github.com/user-attachments/assets/7037d549-bd91-47cc-a4ca-20ed02067e45) On turns 11 and 13:\
+2x Paladins.
+
+![Reinforcement - Teal](https://github.com/user-attachments/assets/87457c5e-fe92-425b-8824-75fa1e4f083f) On turns 11 and 13:\
+2x Paladins.
+
+![Reinforcement - Mustard](https://github.com/user-attachments/assets/ecd9e37a-99da-44c2-b593-495e89856eda) On turns 11 and 13:\
+2x Generals.
+
+![Reinforcement - Emerald](https://github.com/user-attachments/assets/4b758b04-ee58-42fb-b503-5f618745ba4e) On turns 11 and 13:\
+2x Sages.
+
+#
+
+**Achievements**
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460507.png">
 
 <big><pre>
 [Hostage (10)](https://retroachievements.org/achievement/400733)
 _Clear the Trial Map 'Strange Turn'_
 </pre></big>
+
+#
+
+**Guide**
 
 </details>
 <br>
