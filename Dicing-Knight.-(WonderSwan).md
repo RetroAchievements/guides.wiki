@@ -14,7 +14,7 @@
 
 # 2) Introduction
 
-A difficult to learn due to the lack of hand holding but incredibly fun and action packed rouge-like dungeon crawler. When I picked this game up for Challenge League 2024 Knight node, it took me a while to figure out what I was doing. In order to make this game more accessible to start, I'm compiling all the information I could find about the game and some of my own strategies for easy access for people looking to try out the game.
+A difficult to learn due to the lack of hand holding but incredibly fun and action packed rogue-like dungeon crawler. When I picked this game up for Challenge League 2024 Knight node, it took me a while to figure out what I was doing. In order to make this game more accessible to start, I'm compiling all the information I could find about the game and some of my own strategies for easy access for people looking to try out the game.
 
 I recommend reading through sections 3-5 and about the only missable achievement before your first play through, then section 6 after you defeat your first boss. Then treat the rest of the guide as a resource as needed.
 
