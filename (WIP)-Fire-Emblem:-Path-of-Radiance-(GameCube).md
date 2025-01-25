@@ -477,7 +477,7 @@ Defeat: Ike dies
 #
 
 **Ally**\
-Mercenaries: 1
+Mercenaries: 1 (Ike obligatory)
 
 **Enemy**\
 Boyd (O)
@@ -580,7 +580,7 @@ Clear the chapter in 3 turns or less: 200 BEXP (-10 EXP penalty for each extra t
 #
 
 **Ally**\
-Mercenaries: 4
+Mercenaries: 4 (Ike, Boyd, Oscar, Titania obligatory)
 
 **Enemy**\
 Zawana (B)\
@@ -675,7 +675,7 @@ Clear the chapter in 5 turns or less: 200 BEXP (-10 penalty for each extra turn)
 #
 
 **Ally**\
-Mercenaries: 4
+Mercenaries: 4 (Ike, Boyd, Oscar, Rhys obligatory)
 
 **Enemy**\
 Ikanau (B)\
@@ -773,7 +773,7 @@ Clear the chapter in 6 turns or less: 200 BEXP (-10 EXP for each extra turn)
 #
 
 **Ally**\
-Mercenaries: 4
+Mercenaries: 4 (Ike, Titania, Shinon, Gatrie obligatory)
 
 **Enemy**\
 Havetti (B)\
@@ -876,7 +876,7 @@ Clear the chapter in 4 turns or less: 300 BEXP (-10 EXP for each extra turn)
 #
 
 **Ally**\
-Mercenaries: 6
+Mercenaries: 6 (Ike, Titania, Rhys, Shinon, Gatrie, Soren obligatory)
 
 **Enemy**\
 Maijin (B)\
@@ -1205,7 +1205,7 @@ Clear the chapter in 10 turns or less: 300 BEXP (-10 EXP for each extra turn)
 #
 
 **Ally**\
-Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Rhys, Sore, Obligatory) + 2 (Shinon, Gatrie, appearing alongside enemy reinforcement) + 1 (Mia, upon being recruited)
+Mercenaries: 6 (Ike, Titania, Boyd, Oscar, Rhys, Soren obligatory) + 2 (Shinon, Gatrie, appearing alongside enemy reinforcement) + 1 (Mia, upon being recruited)
 
 **Enemy**\
 21x Army
@@ -1330,7 +1330,7 @@ For each unit not deployed: 50 BEXP
 #
 
 **Ally**\
-Mercenaries: 6 + 1 (Ilyana, upon being recruited)
+Mercenaries: 6 (Ike obligatory) + 1 (Ilyana, upon being recruited)
 
 **Enemy**\
 Kamura (B)\
@@ -1473,7 +1473,7 @@ Clear the chapter in 8 turns or less: 300 BEXP (-20 for each extra turn)
 #
 
 **Ally**\
-Mercenaries: 8 + 2 (Mist and Rolf, recruited in the first turn) + 1 (Marcia, upon being recruited)
+Mercenaries: 8 (Ike obligatory) + 2 (Mist and Rolf, recruited in the first turn) + 1 (Marcia, upon being recruited)
 
 **Partner**\
 Lethe (L; recruited at the end of the chapter if she survives)\
@@ -1643,7 +1643,7 @@ Clear the Chapter: 50 BEXP
 #
 
 **Ally**\
-Mercenaries: 9
+Mercenaries: 9 (Ike obligatory)
 
 **Other**\
 Sephiram (S)\
@@ -1797,7 +1797,7 @@ Clear the chapter: 50 BEXP
 #
 
 **Ally**\
-Mercenaries: 13 + 1 (Zihark, upon being recruited)
+Mercenaries: 13 (Ike obligatory) + 1 (Zihark, upon being recruited)
 
 **Enemy**\
 Mackoya (B)\
@@ -1956,7 +1956,7 @@ Clear the chapter in 9 turns or less: 200 BEXP (-20 for each extra turn)
 #
 
 **Ally**\
-Mercenaries: 10 + 1 (Jill, upon being recruited)
+Mercenaries: 10 (Ike obligatory) + 1 (Jill, upon being recruited)
 
 **Enemies**\
 Seeker (B)\
@@ -2103,7 +2103,7 @@ Clear the chapter: 100 BEXP
 #
 
 **Ally**\
-Mercenaries: 12 + 2 (Astride and Gatrie, upon being recruited)
+Mercenaries: 12 (Ike obligatory) + 2 (Astride and Gatrie, upon being recruited)
 
 **Other**\
 Astrid (A; Can be recruited by talking to her with Ike)\
@@ -2285,7 +2285,7 @@ Clear the chapter: 100 BEXP
 #
 
 **Ally**\
-Mercenaries: 13 + 1 (Makalov, upon being recruited)
+Mercenaries: 13 (Ike obligatory) + 1 (Makalov, upon being recruited)
 
 **Enemy**\
 Gashilama (B)\
@@ -2405,7 +2405,7 @@ Clear the chapter: 100 BEXP
 #
 
 **Ally**\
-Mercenaries: 14
+Mercenaries: 14 (Ike obligatory)
 
 **Enemy**\
 Muarim (B)\
@@ -2553,7 +2553,7 @@ Clear the chapter: 100 BEXP
 #
 
 **Ally**\
-Mercenaries: 11 + 1 (Devdan, upon being recruited)
+Mercenaries: 11 (Ike obligatory) + 1 (Devdan, upon being recruited)
 
 **Enemy**\
 Kimaarsi (B)\
@@ -2691,7 +2691,7 @@ Clear the chapter: 150 BEXP
 #
 
 **Ally**\
-Mercenaries: 10
+Mercenaries: 10 (Ike obligatory)
 
 **Enemy**\
 14x Army
@@ -2753,7 +2753,7 @@ Clear the chapter: 150 BEXP
 #
 
 **Ally**\
-Mercenaries: 10 + 2 (Reinforcement Stage 2)
+Mercenaries: 10 (Ike obligatory) + 2 (Reinforcement Stage 2)
 
 **Enemy**\
 20x Army
@@ -2808,7 +2808,7 @@ Clear the chapter: 150 BEXP
 #
 
 **Ally**\
-Mercenaries: 10 + 2 (Reinforcement Stage 2) + 2 (Reinforcement Stage 3)
+Mercenaries: 10 (Ike obligatory) + 2 (Reinforcement Stage 2) + 2 (Reinforcement Stage 3)
 
 **Enemy**\
 25x Army
@@ -2888,7 +2888,7 @@ Clear the chapter: 150 BEXP
 #
 
 **Ally**\
-Mercenaries: 10 + 2 (Reinforcement Stage 2) + 2 (Reinforcement Stage 3) + 2 (Reinforcement Stage 4)
+Mercenaries: 10 (Ike obligatory) + 2 (Reinforcement Stage 2) + 2 (Reinforcement Stage 3) + 2 (Reinforcement Stage 4)
 
 **Enemy**\
 Oliver (B)
@@ -3002,7 +3002,7 @@ Clear the chapter: 150 BEXP
 #
 
 **Ally**\
-Army: 13 (If you choose "Allow to Join", Reyson, Ulki, and Janaff will join you)
+Army: 13 (Ike obligatory)
 
 **Enemy**\
 Kayachey (B)\
@@ -3178,7 +3178,7 @@ For each enemy Laguz that escapes: 30 BEXP
 #
 
 **Ally**\
-Army: 13
+Army: 13 (Ike obligatory)
 
 **Enemy**\
 32x Army
@@ -3352,7 +3352,7 @@ Clear the chapter: 150 BEXP
 #
 
 **Ally**\
-Army: 11
+Army: 11 (Ike obligatory)
 
 **Enemy**\
 32x Army
@@ -3500,7 +3500,7 @@ Clear the chapter: 200 BEXP
 #
 
 **Ally**\
-Army: 13 + 1 (Teuroneo, upon being recruited)
+Army: 13 (Ike obligatory) + 1 (Teuroneo, upon being recruited)
 
 **Enemy**\
 Ena (B)\
@@ -3687,7 +3687,7 @@ Clear the chapter: 200 BEXP
 #
 
 **Ally**\
-Army: 11
+Army: 11 (Ike obligatory)
 
 **Enemy**\
 Schaeffer (B)\
@@ -3840,7 +3840,7 @@ Clear the chapter: 200 BEXP
 #
 
 **Ally**\
-Army: 13 + 1 (Haar, upon being recruited)
+Army: 13 (Ike obligatory) + 1 (Haar, upon being recruited)
 
 **Enemy**\
 Petrine (B)\
@@ -3979,7 +3979,7 @@ Clear the chapter: 250 BEXP
 #
 
 **Ally**\
-Army: 11 + 2 (Bastian and Lucia, appearing on turn 2)
+Army: 11 (Ike obligatory) + 2 (Bastian and Lucia, appearing on turn 2)
 
 **Other**\
 Geoffrey (G; recruited at the end of the chapter if he survives)\
@@ -4152,7 +4152,7 @@ Clear the chapter: 300 BEXP
 #
 
 **Ally**\
-Army: 12
+Army: 12 (Ike obligatory)
 
 **Enemy**\
 Gromell (B)\
@@ -4268,7 +4268,7 @@ Clear the chapter: 400 BEXP
 #
 
 **Ally**\
-Army: 19
+Army: 19 (Ike, Elincia obligatory) 
 
 **Enemy**\
 Bertram (B)\
@@ -4395,7 +4395,7 @@ Clear the chapter: 500 BEXP
 #
 
 **Ally**\
-Army: 11
+Army: 11 (Ike obligatory)
 
 **Enemy**\
 Hafedd (B)
@@ -4485,7 +4485,7 @@ Clear the chapter: 500 BEXP
 #
 
 **Ally**\
-Army: 2
+Army: 2 (Ike, Mist obligatory)
 
 **Enemy**\
 Black Knight (B)
@@ -4596,7 +4596,7 @@ Clear the chapter: 700 BEXP
 #
 
 **Ally**\
-Army: 11
+Army: 11 (Ike obligatory)
 
 **Partner**\
 Tibarn (T)
@@ -4696,6 +4696,16 @@ _Clear 'Twisted Tower'_
 **Objective**\
 Victory: Kill boss\
 Defeat: Ike dies, Elincia dies (if she's deployed)
+
+#
+
+**Ally**\
+Army: 13 (Ike, Nasir/Ena obligatory)
+
+**Enemy**\
+Ashnard (B)\
+Bryce (R)\
+38x Army
 
 #
 
@@ -4856,6 +4866,8 @@ _Clear 'Repatriation' on Hard difficulty and end the Mad King's terror_
 <summary>Hillside Battle (beat the game on Easy Mode)</summary>
 <br>
 
+![Trial Map 1](https://github.com/user-attachments/assets/3f4350b5-f63e-49fb-8e8f-b3e33a691a04)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460415.png">
 
 <big><pre>
@@ -4873,6 +4885,8 @@ _Clear the Trial Map 'Hillside Battle'_
 <summary>Lonely Island (beat the game on Normal Mode)</summary>
 <br>
 
+![Trial Map 2](https://github.com/user-attachments/assets/703d1d8c-1a1a-4cb8-a8a2-496a2e824e98)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460469.png">
 
 <big><pre>
@@ -4889,6 +4903,8 @@ _Clear the Trial Map 'Lonely Isle'_
 
 <summary>Strange Turn (beat the game on Hard Mode)</summary>
 <br>
+
+![Trial map 3](https://github.com/user-attachments/assets/7e3589f3-a696-4ff5-bcf4-fe3ea8c57d57)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/460507.png">
 
