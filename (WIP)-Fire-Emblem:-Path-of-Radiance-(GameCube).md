@@ -4885,10 +4885,10 @@ Army: 8 (Ike obligatory)
 #
 
 **Enemy Reinforcements**\
-![Reinforcement - Yellow](https://github.com/user-attachments/assets/e276f594-bdfc-469f-83f1-72e5e1cbacaa) On turns ?, ?, and ?:\
+![Reinforcement - Yellow](https://github.com/user-attachments/assets/e276f594-bdfc-469f-83f1-72e5e1cbacaa) On turns 3, 6, and 9:\
 2x Halberdiers, 1x Sage, at the top of the hill.
 
-![Reinforcement - Orange](https://github.com/user-attachments/assets/b9eaf67e-aa33-4d13-9f8e-20175c8a9fff) On turns ?, ?, and ?:\
+![Reinforcement - Orange](https://github.com/user-attachments/assets/b9eaf67e-aa33-4d13-9f8e-20175c8a9fff) On turns 5, 8, and 12:\
 1x General, 1x Sniper, 1x Sage, at the bottom of the hill, were units are deployed.
 
 #
