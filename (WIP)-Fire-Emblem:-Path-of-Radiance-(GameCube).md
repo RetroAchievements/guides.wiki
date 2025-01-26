@@ -4462,7 +4462,14 @@ g - ![Chest Key](https://github.com/user-attachments/assets/cee5225f-d0e8-48d5-9
 
 #
 
-**Guide**
+**Guide**\
+This map will be divided in two parts. The first part starts with two paths that you need to take, to reach the doors with the chests and the boss. You'll have to deploy two units that can use staves, as you'll need to divide your army for both paths. At the beginning, you'll need sword users or axe users for the warriors to the left, and lance users or axe users for the Knights to the right. When reaching the doors, there will be Knights awaiting you to the left, and some Laguz enemies to the right, so it would be better to have axe users to the left, while the right side should be accompanied by a Sage with a Fire and a Wind tome, and they can also be useful against the Knights at the beginning. For the middle, you could put Ike there (he should be strong enough for this, if you've trained him well for [Child of Gawain](https://retroachievements.org/achievement/399734)), or you can just leave it be for the time being. There is a Sage with a long range tome, so have someone that can tank the hits of this Sage and make them waste it, so that you'll be free to move as you please.
+
+There are also three thieves, all of them at the beginning of the map with you, but behind the enemies there. If you are using mounted units and manage to kill the enemies fast enough, next turn it shouldn't be a problem to reach them. Another option is to also use a long range tome, kill the one on the left, so that you'll have to worry about the two on the right. As long as you kill them, you are safe for [Last Call](https://retroachievements.org/achievement/399733). However, while this map does give you Chest Keys, they can only 6 out of the 7 chests on the map. Remember to deploy a Thief/Assassin, so you do not get stuck here.
+
+The boss will occupy the arrive point and wields a Brave Lance, giving him a guaranteed follow-up attack. He also has the Knight Ward, increasing his DEF and RES, but Mages/Sages should still be the best option to kill him. He also comes with Miracle, and if it activates, it can let him survive the final hit, so make sure to have another unit ready to kill him if it happens.
+
+When the boss is killed, and you've opened all of the chests on the map, move any unit on the blue square to finish this part of the map.
 
 #
 
@@ -4567,7 +4574,8 @@ _Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
 
 #
 
-**Guide**
+**Guide**\
+If you managed to earn [Early Exit](https://retroachievements.org/achievement/395188), Ike should be able to survive at least one attack from the Black Knight, and even have enough HP to survive his Luna. Ike will also need to be able to kill the Black Knight [Child of Gawain](https://retroachievements.org/achievement/399734), but before doing this one, you may want
 
 </details>
 
