@@ -4863,10 +4863,10 @@ _Clear 'Repatriation' on Hard difficulty and end the Mad King's terror_
 <br>
 <details>
 
-<summary>Hillside Battle (beat the game on Easy Mode)</summary>
+<summary>Trial Map 1: Hillside Battle (beat the game on Easy Mode)</summary>
 <br>
 
-![Trial Map 1](https://github.com/user-attachments/assets/3f4350b5-f63e-49fb-8e8f-b3e33a691a04)
+[<img src="https://github.com/user-attachments/assets/3f4350b5-f63e-49fb-8e8f-b3e33a691a04"  width="auto" height="auto">](https://github.com/user-attachments/assets/3f4350b5-f63e-49fb-8e8f-b3e33a691a04)
 
 #
 
@@ -4904,7 +4904,12 @@ _Clear the Trial Map 'Hillside Battle'_
 
 #
 
-**Guide**
+**Guide**\
+This map is essentially Chapter 25's map, but with stronger enemies. There are also reinforcements that can appear behind you, and any Sages that appears on this map will have long range tomes. The Stones are at the least avoidable, minus the two in the top-right, as you're forced to kind of move in their range.
+
+Mounted units will have their movement penalized, so try to bring any on-foot units or flying units, the best that you can bring. A very strong Ike can take on the map by himself, but will still take some damage from the stones, so give him some Vulneraries and Elixirs. Your flying units (or Tibarn if you've recruited him) could immediately go to the top of the hill to kill some of the units there, and to move immediately to the reinforcements that will happen at the end of the map. For the reinforcements that instead will appear at the beginning of the map, you could leave someone behind to kill the Sages, and preferably with as high DEF as possible, to resist the Snipers and the Generals. As for the rest of the enemies, lance users or axe users with high DEF would be more indicated for this, accompanied by Ike, to take care of the Swordmasters and the Warriors there.
+
+When you've managed to kill all of the enemies, you'll complete the trial map and earn [Upwards!](https://retroachievements.org/achievement/400731).
 
 </details>
 
@@ -4913,10 +4918,10 @@ _Clear the Trial Map 'Hillside Battle'_
 <br>
 <details>
 
-<summary>Lonely Island (beat the game on Normal Mode)</summary>
+<summary>Trial Map 2: Lonely Island (beat the game on Normal Mode)</summary>
 <br>
 
-![Trial Map 2](https://github.com/user-attachments/assets/703d1d8c-1a1a-4cb8-a8a2-496a2e824e98)
+[<img src="https://github.com/user-attachments/assets/8747bc18-86d9-477a-a25a-0f851def5bd2"  width="auto" height="auto">](https://github.com/user-attachments/assets/8747bc18-86d9-477a-a25a-0f851def5bd2)
 
 #
 
@@ -4964,7 +4969,14 @@ _Clear the Trial Map 'Lonely Isle'_
 
 #
 
-**Guide**
+**Guide**\
+All of the enemy units in this map will be Wyvern Lords and Ravens. They usually will come from the edges of the map, meaning that they have to spend one turn to be close enough to the middle island. The same applies to also the ones at the beginning, as they are far enough to need a turn to get closer.
+
+Use any unit that uses Bows, or Wind tomes, or has high enough speed to contest against the Ravens (Someone like Marcia will suffice against them). You could bring a Sniper to use the Ballistas, but usually your own equipment will be far better then them, and you would only use them if they are far enough from you.
+
+Disposition wise, have your tankiest unit surrounding the entrance of the castle, and Ike standing in the green square. That is, if you bringed any units here. If ike is at max level, and comes with Wrath and Resolve combo, he can be deployed alone on the green square and can complete the map by himself. Otherwise, Aether is also good enough, and can give him more resiliance. Give him also Elixirs and Vulneraries for emergencies and he'll be fine. If you did bring other units, besides giving them the best equipment and some healing, they'll do a fine job, as long as they slow the enemy down, up to 8 turns.
+
+After turn 8, you'll complete the trial map, and earn [Stranded](https://retroachievements.org/achievement/400732).
 
 </details>
 
@@ -4973,10 +4985,10 @@ _Clear the Trial Map 'Lonely Isle'_
 <br>
 <details>
 
-<summary>Strange Turn (beat the game on Hard Mode)</summary>
+<summary>Trial Map 3: Strange Turn (beat the game on Hard Mode)</summary>
 <br>
 
-![Trial map 3](https://github.com/user-attachments/assets/7e3589f3-a696-4ff5-bcf4-fe3ea8c57d57)
+[<img src="https://github.com/user-attachments/assets/7e3589f3-a696-4ff5-bcf4-fe3ea8c57d57"  width="auto" height="auto">](https://github.com/user-attachments/assets/7e3589f3-a696-4ff5-bcf4-fe3ea8c57d57)
 
 #
 
@@ -5032,7 +5044,14 @@ _Clear the Trial Map 'Strange Turn'_
 
 #
 
-**Guide**
+**Guide**\
+This trial map will have a big number of reinforcement units that will appear in each of the entrances. Specific units are guaranteed to appear on any of these exits. For example, Snipers always appear at the top exit, and Warriors will always appear at the bottom one. After some turns, these units will be equipped with killer weapons (high critical chance), and past turn 10, Sages with long range tomes, Paladins with bows, and Generals will appear, in the same fashion as the previous units.
+
+With this in mind, the safest spot to stand on would be the bottom-right. Standing there means that you'll have to deal with the Halberdiers and the Warriors, while staying out of range of the Swordmasters, Snipers, and the Sages' long range tomes. At the beginning, make your units kill any enemey that is in the bottom-right corner (usually being at the last one Bishop), and make position them in a way to close on the healer, so that they are safe from any direct attack, although they can still be attacked by ranged attacks. You at most would need two units for this, 
+
+Use a healer and your strongest units with high DEF (Oscar, Kieran, Jill with Full Guard...), equip them with the best equipment they can use, including Handaxes or Javelins. If you have Tibarn/Naesala/Giffica, bring them with you, as they can just roam the map for a bit and kill Bishops or other targets (Naesala will be a bit worse, but the other two will be strong enough). Ike, if he is max level, can just stand on the other side of the map with Ragnell and kill any unit by himself. Especially if he has Resolve and Wrath, will make him very difficult to die. Equip him with an Elixir anyway, just for emergency.
+
+Reinforcements should stop by turn 14, in which you can just have all of your units attack any remaining enemies on the map. And after doing so, you'll finish the trial map and earn [Hostage](https://retroachievements.org/achievement/400733).
 
 </details>
 <br>
