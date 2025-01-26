@@ -4881,7 +4881,22 @@ _Clear 'Repatriation' on Hard difficulty and end the Mad King's terror_
 
 #
 
-**Guide**
+**Guide**\
+Some of the enemy units in this map possess skills such as Adept (low chance of performing a follow-up attack), Vantage (will always attack first), or Deadeye (100% accuracy, and chance of putting units to sleep). These skill can be devastating and potentially put your units in danger. Check which of these units possess skills and be careful around them.
+
+Ike by himself can be put at the center of the fountain with a Laguzguard equipped, and will be able to defeat any Tigers or Dragons that are there, and even defeat Bryce, as long as you do not position Ike in Ashnard's attack range. Bryce can still deal some damage to Ike due to his Wishblade, therefore some Vulneraries can become important for Ike. If he's running Wrath and Resolve, give him an Elixir, for later on against Ashnard.
+
+With the rest of your units, you can go in this map with two strategies in mind: divide your army in two and make them move to either side of the map, and kill the enemy units slowly there, while assisted by at the least one staff user on each. Spear users are better to the left, while to the right Axe users are better. A magic user might be necessary to kill the Tiger and the Cat to the right, while the Cat to the left can be killed by any of your other units. You should also try to make them stand on the bushes, to gain defence and avoidability, and make them survive better.
+
+You can also just move all of your units to the center of the map, and take on any enemey unit one by one, by blocking the pathways with your most resistant unit. If you block the passage correctly, only one enemy units will be able to attack, and maybe some other unit that can attack from distance, while you can change positioning between the units and attack any enemey close enough to you. It is more suggested the first approach, as that would let you move close to the Bishop with the Rexaura next to Ashnard, while also avoiding him.
+
+For the achievement [Shining Light](https://retroachievements.org/achievement/400729), you need to steal this tome. Normally it is not possible, since the Bishop has it equipped, and they won't unequip it when using staves. The only method to make it possible to steal the Rexaura is to Silence him with the Silence Staff (can be found in Chapter 18, or possible to steal from a Bishop in Chapter 27), and then force him to use his Elixir by dropping his HP to the single digit, making him unequip his Rexaura. The chance of landing Silence depends on the distance between the staff user and the target, and the amount of MAG the staff user possesses. A Soren with MAG 30 and just in front of the Bishop gains somewhere like a 30% chance to land silence (due to the Bishop having high RES). Once they've used their Elixir, you're then capable of stealing the Rexaura, and earn the achievement.
+
+Ashnard will begin to move towards Ike on turn 10 if no one moved in his attack range. Ike and Nasir are the only units that can deal any damage to him. Even so, Nasir is not really a great unit and uncapable of doing much, so you'll have to rely mostly on Ike. An Ike with the Wrath and Resolve combo just needs to be hit by Ashnard one time, and will be able to one-shot Ashnard with one critical hit. But when Ike makes a counterattack against Ashnard while activating both skills, it is best to make him use an Elixir, in case Ashnard is capable of killing him, especially if he gets in his second phase. If your Ike possesses Aether instead, you'll need to have a staff user accompany him, with a Physic staff, so they stay out of Ashnard's attack range.
+
+When you've defeated Ashnard, he'll transition to phase two. On Hard Mode, you'll be able to call a Laguz royal only during phase two. Among the three choices, Naesala is not suitable for this fight, so the only more relevant ones are Tibarn and Giffica. Tibarn has a skill that nullifies damage and has great reach, while Giffica is very resistant. Either of them can assist you to deal damage against Ashnard.
+
+Once you've defeated Ashnard for the final time, you'll finally beat the chapter and finish the game, earning you [It Is Truly Over](https://retroachievements.org/achievement/399736), and [An End to the Terror](https://retroachievements.org/achievement/399737) on Hard Mode.
 
 </details>
 
