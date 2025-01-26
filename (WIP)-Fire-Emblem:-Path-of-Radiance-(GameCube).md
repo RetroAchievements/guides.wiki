@@ -4463,7 +4463,7 @@ g - ![Chest Key](https://github.com/user-attachments/assets/cee5225f-d0e8-48d5-9
 #
 
 **Guide**\
-This map will be divided in two parts. The first part starts with two paths that you need to take, to reach the doors with the chests and the boss. You'll have to deploy two units that can use staves, as you'll need to divide your army for both paths. At the beginning, you'll need sword users or axe users for the warriors to the left, and lance users or axe users for the Knights to the right. When reaching the doors, there will be Knights awaiting you to the left, and some Laguz enemies to the right, so it would be better to have axe users to the left, while the right side should be accompanied by a Sage with a Fire and a Wind tome, and they can also be useful against the Knights at the beginning. For the middle, you could put Ike there (he should be strong enough for this, if you've trained him well for [Child of Gawain](https://retroachievements.org/achievement/399734)), or you can just leave it be for the time being. There is a Sage with a long range tome, so have someone that can tank the hits of this Sage and make them waste it, so that you'll be free to move as you please.
+This chapter will be divided in two parts. The first part's map starts with two paths that you need to take, to reach the doors with the chests and the boss. You'll have to deploy two units that can use staves, as you'll need to divide your army for both paths. At the beginning, you'll need sword users or axe users for the warriors to the left, and lance users or axe users for the Knights to the right. When reaching the doors, there will be Knights awaiting you to the left, and some Laguz enemies to the right, so it would be better to have axe users to the left, while the right side should be accompanied by a Sage with a Fire and a Wind tome, and they can also be useful against the Knights at the beginning. For the middle, you could put Ike there (he should be strong enough for this, if you've trained him well for [Child of Gawain](https://retroachievements.org/achievement/399734)), or you can just leave it be for the time being. There is a Sage with a long range tome, so have someone that can tank the hits of this Sage and make them waste it, so that you'll be free to move as you please.
 
 There are also three thieves, all of them at the beginning of the map with you, but behind the enemies there. If you are using mounted units and manage to kill the enemies fast enough, next turn it shouldn't be a problem to reach them. Another option is to also use a long range tome, kill the one on the left, so that you'll have to worry about the two on the right. As long as you kill them, you are safe for [Last Call](https://retroachievements.org/achievement/399733). However, while this map does give you Chest Keys, they can only 6 out of the 7 chests on the map. Remember to deploy a Thief/Assassin, so you do not get stuck here.
 
@@ -4693,7 +4693,8 @@ _Clear 'Twisted Tower'_
 
 #
 
-**Guide**
+**Guide**\
+Not only will there be a great density of Laguz units, but there will also be Dragons. These Laguz are far worse and Tigers, boasting high DEF and high magical damage. Ike, especially when strong enough to take on [Child of Gawain](https://retroachievements.org/achievement/399734), can deal with the Dragons with Ragnell, and even attack them from the distance, to not get counterattacked. If you have both Wrath and Resolve, you could give them to Ike and replace them with his Aether. Both those skills make an absurd combination, were Ike gets high critical chance, while also having high avoidance.
 
 </details>
 
