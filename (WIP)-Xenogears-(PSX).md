@@ -620,10 +620,9 @@ Keep attacking him every round and you'll kill him in no time.
 ***
 Lots of cutscenes will enfold. 
 
-**IMPORTANT**: once you regain control inside Yggdrasil, go to the Gear Hangar Shop and buy AT LEAST three **[Magnetic Coats]** and equip them to Weltall. Each Magnetic Coat costs 4000G, but it will be essential to acquire them here since they will help us in a boss fight shortly.
-NOT NECESSARILY
+**IMPORTANT**: once you regain control inside Yggdrasil, you might want to go to the Gear Hangar Shop and buy AT LEAST three **[Magnetic Coats]** and equip them to Weltall. Each Magnetic Coat costs 4000G, so be ready to spend 12000G. You CAN wait to do this later, as I myself did not do this here, but if you do it right now you'll have an easier time fighting the next boss battles.
 
-To proceed the story, in essence, talk to Sigurd in Yggdrasil's bridge, then follow Bart around in Pirate's Lair, watch more cutscenes until you get to control Fei alone. When that happens, go to Bart's room and steal his Iron Whip, which, if you've been following this guide, will get you...
+To proceed the story, in essence, talk to Sigurd in Yggdrasil's bridge, then follow Bart around in Pirate's Lair, watch more cutscenes until you get to control Fei alone. When that happens, go to Bart's room and steal his **[Iron Whip]**, which, if you've been following this guide, will get you...
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139153.png">
 
@@ -647,7 +646,7 @@ First Boss:  **Swordknight**
 
 Second Boss: **AegisKnight**
 
- - Citan: Booster, then hit him with X and TT deathblow if  you have it.
+ - Citan: Booster, then hit him with X and TT deathblow if you have it.
 
 Third Boss: **2x WandKnight**
 
@@ -655,7 +654,7 @@ Third Boss: **2x WandKnight**
 
 Fourth Boss: **Clawknight**
 
-- Fei: Booster, then hit him with Ryuten. I personally did not use Guided Shot against him, so I don't know how high his Ether Defense is. Either way, three Ryutens should make quick work of him. Since you have three Magnetic Coats equipped, the enemy should not actually land many attacks.
+- Fei: Booster, then hit him with Ryuten. I personally did not use Guided Shot against him, so I don't know how high his Ether Defense is. Either way, three Ryutens should make quick work of him. If you have three Magnetic Coats equippedn, the enemy will barely hit you.
 
 Fifth Boss: **Schpariel**
 
@@ -666,15 +665,15 @@ Fifth Boss: **Schpariel**
 
 A few cutscenes later, you'll regain control inside the Yggdrasil. 
 
-**IMPORTANT**: If you haven't already, I recommend buying at least three **[Magnetic Coats]** in Yggdrasil's gear shop. Equip them in Weltall. Then, go to Maison's shop still in Yggdrasil and buy enough Power Rings so you have 5 total (200 G each), and buy at least one Speed Ring (1200 G), as these will help greatly in an achievement we'll do shortly.
+**IMPORTANT**: If you haven't already, I recommend buying at least three **[Magnetic Coats]** in Yggdrasil's gear shop. Equip them in Weltall. Then, go to Maison's shop still in Yggdrasil and buy enough **[Power Rings]** so you have 5 total (200 G each), and buy at least one **[Speed Ring]** (1200 G), as these will help greatly in an achievement we'll do in the next city we'll visit.
 
-Take this opportunity to learn deathblows for Citan if you wish. Fighting gear sized enemies in the desert is the best way to do this here. If you're save scumming, focus on ETHER and EVADE on Fei, and ATTACK and HIT on Bart.
+Refrain from fighting many battles and power leveling right now, or at least until you read my comments regarding the [Secret Agent Man](https://retroachievements.org/achievement/129069) achievement.
 
-Once you're ready to proceed, to go Bledavik. I highly recommend creating a backup save before you enter the city.
+Once you're ready to proceed, to go Bledavik. I **HIGHLY** recommend creating a backup save before you enter the city.
 
 ## 4.3) Bledavik | **Total points: 36**
 
-Bledavik is home to two of the hardest achievements of the set, [Secret Agent Man](https://retroachievements.org/achievement/129069) and [Balloon Ranger](https://retroachievements.org/achievement/129067). You'll only be able to do both achievements after you progress through the story a little bit, at which point **YOU WON'T BE ABLE TO LEAVE TOWN**, i.e., you won't be able to go out to level up or get more money. In order to do Secret Agent Man, you'll pretty much NEED to be pretty strong. I will give you the instructions for this section below, and I'll warn you when the point of no return arrives, and I'll also give you detailed instructions on how to get ready for Secret Agent Man.
+Bledavik is home to two of the hardest achievements of the set, [Secret Agent Man](https://retroachievements.org/achievement/129069) and [Balloon Ranger](https://retroachievements.org/achievement/129067). You'll only be able to do both achievements after you progress through the story a little bit, at which point **YOU WON'T BE ABLE TO LEAVE TOWN**, i.e., you won't be able to go out to level up or get more money. In order to do Secret Agent Man, you'll NEED to be pretty strong. I will give you the instructions for this section below, and I'll warn you when the point of no return arrives, and I'll also give you detailed instructions on how to get ready for Secret Agent Man.
 
 Enter Bledavik. If you want to open a save point inside the town, enter the hotel and talk to the nun. You'll be able to use the save point downstairs.
 
@@ -717,11 +716,11 @@ To do the remaining achievements, you'll have to progress through the story a li
 
 ### 4.3.1) Secret Agent Man - Introduction and Summary
 
-If you've been following the story, you'll know that your objective in Bledavik is rescuing Margie, who is being held captive in Fatima Castle. 
+If you've been paying attention to the story, you'll know that your objective in Bledavik is rescuing Margie, who is being held captive in Fatima Castle. If you haven't, well... that's what you have to do.
 
 The rescue mission will consist of Fei putting out a little show in the Martial Arts tournament to distract the castle guards, while Bart sneaks in to save her.
 
-Essentially, as Fei, you'll fight 5 enemies in the tournament. Between each fight, you'll control Bart as he navigates through the sewers of Bledavik and then Fatima Castle. The amount of time you'll get as Bart depends on how long Fei took to defeat each opponent (this will be thoroughly explained later). 
+Essentially, as Fei, you'll fight 5 enemies in the tournament. Between each fight, you'll control Bart as he navigates through the sewers of Bledavik and then Fatima Castle. The amount of time you'll get as Bart depends on how long Fei took to defeat each opponent (this will be thoroughly explained later).
 
 In order to get the achievement, you'll need to reach Margie in less than 5 minutes (18000 frames) without being spotted by patrolling guards. That's easier said than done.
 
@@ -733,7 +732,7 @@ Before the rescuing sequence begins, you'll be controlling Bart alone in Bledavi
 
  1. As soon as you go down the well, a cutscene will play. The set will check if you watched this cutscene, after which the achievement will be active.
  2. You'll fight your first battle as Fei. After the battle, you'll automatically go to the menu, where you can heal Fei if needed. Don't worry, the timer will not be active if Fei is your main character.
- 3. When you close the menu as Fei, **Bart will become your main character**. As soon as the set recognizes Bart as your your main character, **THE TIMER WILL START**. (18000 frames, or 5 minutes).
+ 3. When you close the menu as Fei, after a small loading time, **Bart will become your main character**. As soon as the set recognizes Bart as your your main character, **THE TIMER WILL START**. (18000 frames, or 5 minutes).
  4. The timer will pause when the next Fei battle starts, and will continue once you close the menu again as Fei, after the battle.
  5. The timer will stop once you reach Margie's room as Bart, and the achievement will pop as soon as first textbox with her portrait appears.
 
@@ -744,12 +743,29 @@ Before the rescuing sequence begins, you'll be controlling Bart alone in Bledavi
 * One of the patrolling guards spots you and his exclamation mark textbox pops out (it takes 15 frames between him seeing you and his exclamation mark popping out. You could use that to your advantage but it's not worthy or necessary).
 * If you enter the middle room in eastern upper courtyard, where a bunch of guards are having dinner.
 
-The main issue here is that, **since the timer is attached to Bart being the main character, the timer WILL COUNT during load times as you progress through the screens in the castle, and during the two mandatory battles you'll fight as Bart**.
+The main issue here is that, **since the timer is attached only to Bart being the main character, the timer WILL COUNT during load times as you progress through the screens in the castle, and during the two mandatory battles you'll fight as Bart**.
 
 Therefore, you'll need to do two things:
 
- 1. Make Bart strong enough so he can one shot the guards in the two mandatory battles.
+ 1. Make Bart strong enough so he can one shot the guards in his two mandatory battles.
  2. Increase your emulator's read speed to make loading times faster.
+
+#### 4.3.1.2) Secret Agent Man - How switching between Fei and Bart works
+
+The time you get to control Bart is directly correlated to how many rounds you take as Fei to defeat your opponents in the tournament, without counting rounds where Fei uses the Defend command. That is, the rounds counted are rounds where Fei uses the Attack, Chi or Item options. The correlation between rounds and Bart's time is given below.
+
+|Rounds as Fei|Time as Bart|
+|:--|:--|
+|1 to 3 rounds|3724 frames, approximately 62 seconds|
+|4 to 5 rounds|7444 frames, approximately 124 seconds|
+|6 to 7 rounds|11164 frames, approximately 186 seconds|
+|8 rounds (this is where my testing stopped)|14884 frames, approximately 248 seconds|
+* number of frames as Bart may vary a little bit depending on where you are, but the numbers provided are a good average.
+
+Other than that, there are fixed spots where the game will always switch back to Fei even if there is still time with Bart, which are the following:
+
+
+
 
 https://www.youtube.com/watch?v=GCyBqz5Xd48
 https://www.youtube.com/watch?v=1jW9vi35BV8
