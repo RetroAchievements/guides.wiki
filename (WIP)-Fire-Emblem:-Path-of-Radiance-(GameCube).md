@@ -4575,7 +4575,15 @@ _Clear 'Moment of Fate' and recruit Nasir on Hard difficulty_
 #
 
 **Guide**\
-If you managed to earn [Early Exit](https://retroachievements.org/achievement/395188), Ike should be able to survive at least one attack from the Black Knight, and even have enough HP to survive his Luna. Ike will also need to be able to kill the Black Knight [Child of Gawain](https://retroachievements.org/achievement/399734), but before doing this one, you may want
+If you managed to do [Early Exit](https://retroachievements.org/achievement/395188), then Ike should be able to survive at least one attack from the Black Knight, and even have enough HP to survive his Luna. Ike this time around will also need to be able to kill the Black Knight with the assistance of Mist, and earn [Child of Gawain](https://retroachievements.org/achievement/399734).
+
+But before doing this, you may want to first do [Bad Omen](https://retroachievements.org/achievement/399731). You simply need to move both Ike and Mist to the escape point, and make them escape. Doing this, they'll both retreat, finish the Chapter, earn both this achievement and Ena. After doing this, you'll unfortunately need to reload a prior save and re-do the chapter again.
+
+Ike's most reliable way to kill the Black Knight is to activate Aether at the least two times. At max level, he should have enough SKL to make it probable enough to activate. This however will mean that this may require trial and error to get it right. It sadly can't be helped.
+
+Mist will also be present on the map, and her job is to heal Ike and help him survive against the Black Knight. Have her equipped with Mends and Physics. On turn 3, some units will appear, but they won't target Ike, instead will target Mist. It's a waste of time to make Ike kill them, so just make sure that Mist is out of danger as much as possible. If she is promoted as a Valkyrie, she'll have the Canto ability, were she can use any unused movement after taking action, to reposition to safety. It is suggested for her to have it, but not really a necessity either.
+
+When Ike manages to kill the Black Knight, the chapter will be properly completed. This will earn you both [Growth (25)](https://retroachievements.org/achievement/399732) and [Child of Gawain](https://retroachievements.org/achievement/399734), if playing on Hard Mode. If you've also managed to open all of the chests in the first part, without any enemy Thieves opening them, you'll also earn [Last Call](https://retroachievements.org/achievement/399733).
 
 </details>
 
