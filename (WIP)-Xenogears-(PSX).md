@@ -548,6 +548,8 @@ Save your game. Then talk to Citan. 5 minutes of cutscenes later, the ship will 
 _Escape from the Sand Cruiser in less than 30 seconds without falling off the catwalk._
 </pre></big>
 
+2024-01-27_15-40-22
+
 For the Quicksand achievement, it should be noted that the 30 second timer stops during the mandatory battle on the way and during the cutscenes. Also, there is a way to skip that mandatory battle by jumping over the trigger. It's a speedrun technique. Here's a speedrun that did it: https://youtu.be/rV8dE5s5-WM?t=4675. To be honest, I didn't even bother learning how to do this, but if you want to, go for it.
 
 As for the route, as soon as you exit your cell, go right until the end of the corridor and climb the ladder. Then it's a straight line until the exit. Skip or fight the mandatory battle and climb up the ladder. As for how to not fall off the catwalk, speedrunners do this by simply walking on a straight line and jumping over the metal "fences", as can be seen here: https://youtu.be/sJh6pne1IOE?t=4764.
@@ -764,12 +766,70 @@ The time you get to control Bart is directly correlated to how many rounds you t
 
 Other than that, there are fixed spots where the game will always switch back to Fei even if there is still time with Bart, which are the following:
 
+|||
+|:--|:--|
+|The second battle (against Big Joe) will start here|![2025-01-26T16-02-43Z](https://github.com/user-attachments/assets/e235b1b5-47d0-4ea4-81e3-781a6cf7841a)|
+|The third battle (against Scud) will start here|![2025-01-26T16-08-30Z](https://github.com/user-attachments/assets/eeb3559a-dbdf-4c6f-b1ce-3d568e17f31b)|
+|The fourth battle (against Dan) will start here|![2025-01-26T16-11-00Z](https://github.com/user-attachments/assets/f34db97e-460b-47c8-a34b-6d205a175483)|
+|The fifth battle (against Wiseman) will start here|![2025-01-26T16-16-39Z](https://github.com/user-attachments/assets/6ac0fbd0-ea2c-4d8e-aeba-1f5208039ec9)|
+
+The more opponents Fei defeats, the less guards there will be patrolling the castle.
+
+#### 4.3.1.3) Secret Agent Man - Known Routes
+
+So far, two routes have been documented, one of which I find particularly way easier than the other, although it requires a slightly stronger Fei. Credits go to [Dragoonseal](https://retroachievements.org/user/Dragoonseal). He wasn't the first to get this achievement, but documented the two routes in the game's [forum page](https://retroachievements.org/viewtopic.php?t=5590&o=60). I'm unaware of other routes even being possible, but if you know them, let me know.
+
+Route A: easier route. Video reference: https://www.youtube.com/watch?v=GCyBqz5Xd48. It requires beating every battle as Fei within 3 rounds.
+In essence:
 
 
+|||
+|:--|:--|
+|Beat the first battle as Fei within 3 rounds|![2025-01-26T16-02-43Z](https://github.com/user-attachments/assets/e235b1b5-47d0-4ea4-81e3-781a6cf7841a)|
+|The third battle (against Scud) will start here|![2025-01-26T16-08-30Z](https://github.com/user-attachments/assets/eeb3559a-dbdf-4c6f-b1ce-3d568e17f31b)|
+|The fourth battle (against Dan) will start here|![2025-01-26T16-11-00Z](https://github.com/user-attachments/assets/f34db97e-460b-47c8-a34b-6d205a175483)|
+|The fifth battle (against Wiseman) will start here|![2025-01-26T16-16-39Z](https://github.com/user-attachments/assets/6ac0fbd0-ea2c-4d8e-aeba-1f5208039ec9)|
 
-https://www.youtube.com/watch?v=GCyBqz5Xd48
-https://www.youtube.com/watch?v=1jW9vi35BV8
-https://youtu.be/mwlKTyxGSI4?list=PLSSHRWTdvnzAYvl2IA2krNrEWwuFLKuw8&t=8202
+
+- Beat the first battle as Fei within 3 rounds.
+- Proceed through the sewers as Bart normally until you are forced to switch back to Fei.
+- Beat the second battle as Fei within 3 rounds.
+- Continue through the sewers as Bart normally until you are forced again to switch back to Fei.
+- Beat the third battle as Fei within 3 rounds.
+- Exit the sewers and wait in the ladder until the next Fei battle begins.
+- Beat the fourth battle as Fei. Doesn't matter how many rounds it takes, as we will get the final battle in a fixed location.
+- Climb up the stairs and enter the Southern door in the Courtyard.
+- Go up the stairs and exit North.
+- Go west and wait around the corner for the guard to come.
+- As he turns, trail him and enter the second door West as soon as you can.
+- In this room, quickly take the next exit East (we did this because this will reset the patrolling guard outside).
+- Outside, go North and enter the door East.
+- Here, take the second stair up.
+- Upstairs, climb the first set of stairs and jump right in front of the enemy guarding the Northeastern door and beat them.
+- Fei's next battle will begin. It's basically a cutscene. Just attack him 4 times and they will start talking.
+- As Bart, you'll be in the next room, quickly go Northeast and fight the enemy guarding the door.
+- After the fight, quickly enter the door.
+That's it.
+
+Route B: most difficult route. Video references: https://www.youtube.com/watch?v=1jW9vi35BV8 and https://youtu.be/mwlKTyxGSI4?list=PLSSHRWTdvnzAYvl2IA2krNrEWwuFLKuw8&t=7525. It requires beating the first battle as Fei in 6 or 7 rounds, then beat the next battles in within 3 rounds.
+- Beat the first battle as Fei in 6 or 7 rounds.
+- Proceed through the sewers as Bart normally in one go. As you climb the ladder that leads to the Courtyard, you'll fight a battle as Fei.
+- Beat the second battle as Fei. Doesn't matter how many rounds it takes, as the next battle will be in a fixed location.
+- As Bart, in the Courtyard, go Climb up the stairs and enter the Southern door in the Courtyard.
+- Go up the stairs and exit North.
+- Go west and wait around the corner for the guard to come.
+- As he turns, trail him and enter the second door West as soon as you can.
+- In this room, quickly take the next exit East (we did this because this will reset the patrolling guard outside).
+- Outside, go North and enter the door East.
+- Here, take the second stair up.
+- Upstairs, climb the first set of stairs and jump right in front of the enemy guarding the Northeastern door and beat them.
+- Fei's next battle will begin. It's basically a cutscene. Just attack him 4 times and they will start talking.
+- As Bart, you'll be in the next room, quickly go Northeast and fight the enemy guarding the door.
+- After the fight, quickly enter the door.
+
+#### 4.3.1.3) Secret Agent Man - Stats of the enemies you will fight
+
+
 
 
 
@@ -837,11 +897,11 @@ The prize will depend on how many points you get within the time limit._"
 
 On hard difficulty, the screen will change colors, making it difficult to tell the white ball apart from the other, lighter colored ones.
 
-This one is simple, despite that. A few tries should be enough. If you're in doubt if a balloon is white or not, do not hit them. You'll have plenty of time, and the achievement will pop as soon as you hit 1000 points, even if ther's still time left.
+This one is simple, despite that. A few tries should be enough. If you're in doubt if a balloon is white or not, do not hit them. You'll have plenty of time, and the achievement will pop as soon as you hit 1000 points, even if there's still time left.
 
 Here's a video of my successful run.
 
-XXXXXXXXXXXXXXX
+2024-01-27_20-51-06
 
 ***
 
@@ -904,10 +964,11 @@ Empty Dummy Step, remove if unnecessary.
 
 
 
+## 4.4) Nisan | **Total points: 8**
 
-    
+Welp, last chapter was something, huh? This one will be extremely short and extremely easy. Don't get your hopes up, though, the difficult amps back up a lot next chapter.
 
-
+After the cutscenes, you'll be on top of Yggdrasil. Climb the ladder down and talk to the pink stuffed animal that's blocking your way. Go to Margie's room (last room to the East before the Hangar) and name Chu-Chu whatever you want. Talk to Chu-Chu and give her the spider that I told you to get at Mountain Path. You got that, right? Great. This will grant you...
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139719.png">
 
@@ -916,10 +977,63 @@ Empty Dummy Step, remove if unnecessary.
 _Receive a present from Chu-Chu for a giving her a spider._
 </pre></big>
 
+______
+
+Go to Nisan. Go to the Accessory Shop and buy an **[EtherDoubler]** for 38000G. Buy 3x **[MagneticCoat]** if you haven't already and equip them to Weltall.
+
+**IMPORTANT: You ABSOLUTELY NEED to buy the [EtherDoubler] here. It doubles the effect of ethers at the cost of doubling their EP. This will be primordial for the No Gear Upgrade challenge. If you don't buy it right here, you might as well just restart the challenge.**
+
+Equip Fei with the following:
+
+Ether Doubler - for the 2x Ether effect.
+
+Ether Stone - for the +2 Ether stat increase.
+
+WeddingDress - for the +5 Ether Defense.
+
+Equip Weltall with 3x [MagneticCoat].
+
+If you need money, sell Elly's Pilot Uniform that I told you to steal from her, if you haven't already, or fight outside until you have enough money. Remember to save scum to get Fei's Ether and EP up as much as you can when you level up, if that's your thing.
+
+Last, if you have absolutely NO **[Rosesol S]**, I recommend buying some. 10 should be enough for now (3000G). This is needed because, since we'll be using 2x the EP per Ether, we're gonna need items to replenish our EP during battles. DO NOT use Rosesols outside battle, though. For that, use Omegasols, which will fully replenish your HP and EP and are super cheap (50G each). If you want, you can safely buy 99x Omegasol for 4950G and have 0 worries about healing outside battles for the next several sections of the game.
+
+That's about it for preparation for the next part.
+
+Before we proceed, stand in front of the bridge at upper Nisan until you see an elderly woman wearing beige clothes and a white veil. Once you do, cross the bridge and wait for the woman to cross it as well. Once she does, jump on top of her head and wait for her to "take" you outside.
+
+![2025-01-26T23-25-43Z](https://github.com/user-attachments/assets/72ef433c-258f-4172-94d1-e789bc74782c)
+
+This will give you...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139725.png">
+
+<big><pre>
+[That's What Friends Are For (5)](https://retroachievements.org/achievement/129071)
+_Change screens without moving the D-pad._
+</pre></big>
+
+______
+
+Now proceed through the story. This part is very linear. Go to the other end of town, where Margie's at, follow her around and watch some LONG cutscenes there. Next, go to the first house to the East of Nisan, watch long cutscenes there. Next, you're supposed to go to the City Hall and go over the plan, but I must warn you that, if you do, **Bart will leave your party for now**. This is a good spot to create a backup save, as it's the last part Fei, Citan and Bart will be together for a while. 
+
+Once you're ready to proceed, be sure to strip Bart's accessories.
+
+After the cutscenes, it'll be just Fei and Citan. Strip Citan's accessories if he's wearing anything useful, and once you're ready, talk to Bart again and tell him you're ready.
+
+## 4.5) Assault on Aveh | **Total points: 30**
+
+
+
+
+
+
+
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140058.png">
 
 <big><pre>
+
 [It's Not Your Khakis (3)](https://retroachievements.org/achievement/119510)
 _Become A Rank in Nortune fight blocks_
 </pre></big>
@@ -1064,12 +1178,7 @@ _Obtain every item in Bledavik._
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/139725.png">
 
-<big><pre>
-[That's What Friends Are For (5)](https://retroachievements.org/achievement/129071)
-_Change screens without moving the D-pad._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141952.png">
