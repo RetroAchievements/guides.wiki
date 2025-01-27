@@ -4,6 +4,7 @@ List of Guides (Alphabetical)
 |:--|:--|:--|
 |Baten Kaitos Origins Magnus Upgrade Checklist|[Checklist](https://github.com/RetroAchievements/guides/wiki/Baten-Kaitos-Origins-Magnus-Upgrade-Checklist)|[1362](https://retroachievements.org/game/1362)
 |Eternal Darkness|[Full](Eternal-Darkness-(GameCube))|[8492](https://retroachievements.org/game/8492)
+|Fire Emblem: Path of Radiance|[Full](https://github.com/RetroAchievements/guides/wiki/Fire-Emblem:-Path-of-Radiance-(GameCube))|[8231](https://retroachievements.org/game/8231)
 |Incredible Hulk, The: Ultimate Destruction|[Collectables](https://github.com/RetroAchievements/guides/wiki/The-Incredible-Hulk:-Ultimate-Destruction-(GCN)-%E2%80%90-Smash-Point-Token-Locations)|[3794](https://retroachievements.org/game/3794)
 |Legend of Zelda, The: Twilight Princess|[[m]](https://github.com/RetroAchievements/guides/wiki/The-Legend-of-Zelda:-Twilight-Princess-(Gamecube))|[3934](https://retroachievements.org/game/3934)
 |Legend of Zelda, The: Wind Waker|[Full](https://github.com/RetroAchievements/guides/wiki/The-Legend-of-Zelda:-Wind-Waker-(GameCube))|[9190](https://retroachievements.org/game/9190)
