@@ -1,6 +1,9 @@
 ![](https://media.retroachievements.org/Images/100605.png)
 
+# Contribution
 Guide created by [SporyTike](https://retroachievements.org/user/SporyTike)
+
+The [Recruitments](#Recruitments) section is incomplete due to exact good and recruitment locations being unknown. If you stumble at an item or potential recruitment location not listed in that section, feel free to let [SporyTike](https://retroachievements.org/user/SporyTike) know.
 
 # Introduction
 **One Piece: Yume no Luffy Kaizokudan Tanjou!** is a Tactial Role Play Game for the Game Boy Color which released in the year 2001 in Japan only. While being unplayable for a large potion of the world for over a decade, it got an English fan translation in the year 2024. The game covers the story of the East Blue saga from the manga but also covers anime exclusive episodes and some never before seen adventures. Throughout the story some characters can be recruited as crew members like Zoro and Sanji, but also enemies like Captain Kuro or side characters like Chouchou and Pandaman. The main character of the game is Luffy which always needs to be in the party and leads to game over on defeat but beside that the player can freely choose four other party members. The difficulty of the fights are also based on the strength and size of the current party.
@@ -816,8 +819,9 @@ There are several goods that can be found in special locations or by talking to 
 You Have A Friend In Me
 Give Coby his glasses and recrute him.
 ```
-> Give Coby the good 'CobyGlss'.<br>
-> Automatically recruiting Coby in [Female Pirate Alvida](#Female-Pirate-Alvida) does not count towards this achievement.
+> Give Coby the good 'CobyGlss'.
+> 
+> Info: Automatically recruiting Coby in [Female Pirate Alvida](#Female-Pirate-Alvida) does not count towards this achievement.
 
 ***
 
@@ -828,6 +832,9 @@ From Spoon to Sabre
 Give Helmeppo the hair set and recrute him.
 ```
 > Give Helmeppo the good 'Hair Set'.
+> 
+> Item Location:
+> - In [Alvida's Invitation](#Alvidas-Invitation) at the tree on the north-west island after clearing the chapter.
 
 ***
 
@@ -1008,6 +1015,9 @@ Rise and Shine
 Give Pearl the jungle compilation and recruit him.
 ```
 > Give Pearl the good 'JungComp'.
+> 
+> Item Location:
+> - In [Phantom Animal](#Phantom-Animal) in the south dirt spot of the south-east island after clearing the chapter.
 
 ***
 
@@ -1018,7 +1028,12 @@ New Challenger Appeared
 Give Pandaman the panda dango and recruit him.
 ```
 > Give Pandaman the good 'PanDango'.<br>
-> Pandaman appears as a rare encounter on the panda-shaped island right of the Baratie in [Baratie's Crack](#Baraties-Crack).
+> 
+> Item Location:
+> - In [Dolphin and Man](#Dolphin-and-Man) at the big rock near the south-west island after clearing the chapter.
+> 
+> Recruitment Location:
+> - In [Baratie's Crack](#Baraties-Crack) as a rare encounter on the panda-shaped island in the east.
 
 ***
 
