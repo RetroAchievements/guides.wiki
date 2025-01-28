@@ -703,7 +703,7 @@ Defeat Nagur and save the Baratie.
 ***
 
 ### Fullbody Revenge
-This chapter becomes available when Sanji is recruited and Creek is not recruited.
+This chapter becomes available when Sanji is recruited and Krieg is not recruited.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/558193.png">
 
@@ -716,7 +716,7 @@ Rescue Zeff after he gets taken away by Fullbody.
 ***
 
 ### Baratie's Crack
-This chapter becomes available when Sanji is recruited and Creek is recruited.
+This chapter becomes available when Sanji is recruited and Krieg is recruited.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545019.png">
 
@@ -729,7 +729,7 @@ Create the legendary meal and find out who stole it.
 ***
 
 ### Emerald Treasure
-This chapter becomes available when Sanji is recruited and Creek is not recruited.
+This chapter becomes available when Sanji is recruited and Krieg is not recruited.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545020.png">
 
@@ -742,7 +742,7 @@ Defeat the Guardian Beast and obtain the treasure of Emerald Island.
 ***
 
 ### 3 Ghost Warriors
-This chapter becomes available when Sanji is recruited and Creek is recruited.
+This chapter becomes available when Sanji is recruited and Krieg is recruited.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557239.png">
 
