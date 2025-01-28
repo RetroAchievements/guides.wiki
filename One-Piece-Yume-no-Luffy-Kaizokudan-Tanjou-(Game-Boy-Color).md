@@ -306,7 +306,7 @@ Help a pirate fulfilling his final wish.
 ***
 
 ### Squid Dead End
-This chapter has no special requirements.
+This chapter becomes available when Zoro is not recruited.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545162.png">
 
@@ -416,7 +416,7 @@ Find the treasure on Kumata Island.
 ***
 
 ### From the Sea!?
-This chapter has no special requirement.
+This chapter becomes available when Zoro is recruited.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/545008.png">
 
