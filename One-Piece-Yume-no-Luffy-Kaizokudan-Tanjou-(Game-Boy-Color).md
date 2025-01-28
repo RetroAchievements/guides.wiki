@@ -1,9 +1,12 @@
 ![](https://media.retroachievements.org/Images/100605.png)
 
 # Contribution
-Guide created by [SporyTike](https://retroachievements.org/user/SporyTike)
+Guide created by [SporyTike](https://retroachievements.org/user/SporyTike).
 
 The [Recruitments](#Recruitments) section is incomplete due to exact good and recruitment locations being unknown. If you stumble at an item or potential recruitment location not listed in that section, feel free to let [SporyTike](https://retroachievements.org/user/SporyTike) know.
+
+Helpers:
+- [sandro4912](https://retroachievements.org/user/sandro4912)
 
 # Introduction
 **One Piece: Yume no Luffy Kaizokudan Tanjou!** is a Tactial Role Play Game for the Game Boy Color which released in the year 2001 in Japan only. While being unplayable for a large potion of the world for over a decade, it got an English fan translation in the year 2024. The game covers the story of the East Blue saga from the manga but also covers anime exclusive episodes and some never before seen adventures. Throughout the story some characters can be recruited as crew members like Zoro and Sanji, but also enemies like Captain Kuro or side characters like Chouchou and Pandaman. The main character of the game is Luffy which always needs to be in the party and leads to game over on defeat but beside that the player can freely choose four other party members. The difficulty of the fights are also based on the strength and size of the current party.
@@ -915,6 +918,12 @@ Boxed and Ready for Shipping
 Give Gaimon his wanted poster and recruit him.
 ```
 > Give Gaimon the good 'WantedPt'.
+> 
+> Item Location:
+> - In [20 Years Later](#20-Years-Later) at the wall spot at the marine base after clearing the chapter.
+> 
+> Recruitment Location:
+> - In [Phantom Animal](#Phantom-Animal) after rescuing Gaimon.
 
 ***
 
