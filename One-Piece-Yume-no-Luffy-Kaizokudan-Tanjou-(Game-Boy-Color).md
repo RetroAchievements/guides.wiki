@@ -1048,6 +1048,7 @@ Give Pandaman the panda dango and recruit him.
 > - In [Dolphin and Man](#Dolphin-and-Man) at the big rock near the south-west island after clearing the chapter.
 > 
 > Recruitment Location:
+> - In [Fullbody Revenge](#Fullbody-Revenge) as a rare encounter on the panda-shaped island in the east.
 > - In [Baratie's Crack](#Baraties-Crack) as a rare encounter on the panda-shaped island in the east.
 
 ***
