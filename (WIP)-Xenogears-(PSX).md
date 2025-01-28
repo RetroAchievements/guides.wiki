@@ -1014,7 +1014,7 @@ _Change screens without moving the D-pad._
 
 ______
 
-Now proceed through the story. This part is very linear. Go to the other end of town, where Margie's at, follow her around and watch some LONG cutscenes there. Next, go to the first house to the East of Nisan, watch long cutscenes there. Next, you're supposed to go to the City Hall and go over the plan, but I must warn you that, if you do, **Bart will leave your party for now**. This is a good spot to create a backup save, as it's the last part Fei, Citan and Bart will be together for a while. 
+Now proceed through the story. This part is very linear. Go to the other end of town, where Margie's at, follow her around and watch some LONG cutscenes there. Next, go to the first house to the East of Nisan, watch long cutscenes there. Next, you're supposed to go to the City Hall and go over the plan, but I must warn you that, if you do, **Bart will leave your party for now**. This is a good spot to create a backup save, as it's the last part Fei, Citan and Bart will be together for a while.
 
 Once you're ready to proceed, be sure to strip Bart's accessories.
 
@@ -1022,11 +1022,90 @@ After the cutscenes, it'll be just Fei and Citan. Strip Citan's accessories if h
 
 ## 4.5) Assault on Aveh | **Total points: 30**
 
+Some hard achievements are included in this section.
+
+After some cutscenes, you'll take control of Fei in the Mountains. The items in this region are not tracked for achievement purposes but be sure to take at least the **[MagneticCoat]**, the **[GoldNugget]** and the **[Rosesol S]**. This is also an excellent spot to level up Fei a bit if you wish to, since you'll be fighting weak enemies as Fei alone (they will all fall in 1 or 2 Guided Shots with EtherDoubler):
+
+- May Fly - 555 HP (1410 Exp) (690 G) - use Guided Shot;
+- 2x Medusoid - 65 HP (1396 Exp) (0 G) - use 1 Square or X attack;
+- Edelweiss - 815 HP (880 Exp) (0 G) - use Guided Shots or Deathblows;
+- Repair Bot - 110 HP (420 Exp) (200 G) - use 1 X attack.
+
+Once you're done climbing, you'll see a Repair Bot and a Save Point. Save your game, obviously.
+
+The Repair Bot sells useful items, such as Omegasols. This means you can power level here for as long as you wish, since the money you'll gain from battles far outweights the money you'll spend on Omegasols. Also, this is your last chance to buy **[MagneticCoat]**, since the Repair Bot sells them for some reason. You'll NEED at least 3 of them equipped to Weltall for the next few bosses you'll fight, and for a few other bosses you'll also fight in a near future, where you'll be unable to buy MagneticCoats. That said, do be sure to leave this place with at least 3x MagneticCoats.
+
+Outside, you'll fight a sequence of three Gear bosses, without being able to heal between battles. Your only means of dealing damage to them will be using Guided Shot **with EtherDoubler**. I recommend having at least 26 Ether here, but with 28 Ether you are GUARANTEED to one-shot the first two bosses with one Guided Shot each, and one of the second wave of bosses. See table below for reference of the absolute minimum damage you will deal with Guided Shots with EtherDoubler from 20 Ether to 30 Ether.
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/user/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/user/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Ether | Wandknight (620 HP) | Clawknight (600 HP) | Swordknight (700 HP) | Aegisknight (700 HP) | Vierge (2400 HP)
+-- | -- | -- | -- | -- | --
+20 | 420 | 420 | 420 | 460 | 260
+21 | 445 | 445 | 445 | 485 | 285
+22 | 470 | 470 | 470 | 510 | 310
+23 | 495 | 495 | 495 | 535 | 335
+24 | 520 | 520 | 520 | 560 | 360
+25 | 545 | 545 | 545 | 585 | 385
+26 | 570 | 570 | 570 | 610 | 410
+27 | 595 | 595 | 595 | 635 | 435
+28 | 620 | 620 | 620 | 660 | 460
+29 | 645 | 645 | 645 | 685 | 485
+30 | 670 | 670 | 670 | 710 | 510
+
+</body>
+
+</html>
+
+As you can see from the table above, you'll mostly have to 2-shot all bosses until Vierge, which means you are expected to be attacked during the fights. That's where the 3x MagneticCoats will do their magic, and enemies will mostly miss their attacks or Fei will defend them. The No-Gear-Upgrade guide tells you to use a Beam Coat, but I generally just stick with the 3x MagneticCoats.
+
+First Boss:  **2x Wandknight**
+ - Just unload Guided Shots from the start. I don't even bother using booster here. They should go down in 2 hits each.
+
+Second Boss: **Clawknight (center), Swordknight (left) and Aegisknight (right)**
+
+- If your Ether is high enough to one-shot Clawknight (600 HP - highly likely to happen even with 27 Ether), go for it, and then booster + kill Swordknight then Aegisknight. Otherwise, booster from the start and kill Swordknight, then Clawknight, then Aegisknight.
+- Important, once Aegisknight is one Guided Shot from dying, use Rosesols S to recover your EP, so we can start the next battle with as much EP as we can.
+
+Third Boss: **Vierge**
+- I once made it to this part with only 300 HP and beat it just fine.
+- Booster immediately, then Guided Shots until she's dead. It'll take 5 to 7 rounds depending on how much EP you have (see table above for reference).
+
+Here's a video of me beating all three bosses with no Ether Defense equipment and with only 3x MagneticCoats: XXXXXXXXXXXXXXXXXXXXX.
+
+Once you beat Vierge, a cutscene will play, after which you'll receive...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141952.png">
+
+<big><pre>
+[La Priere D'Une Vierge (10)](https://retroachievements.org/achievement/129072)
+_Defeat Vierge without upgrading your gear._
+</pre></big>
+
+____
 
 
 
 
 
+
+## 4.5) Assault on Aveh | **Total points: 30**
 
 
     
@@ -1181,13 +1260,6 @@ _Obtain every item in Bledavik._
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141952.png">
-
-<big><pre>
-[La Priere D'Une Vierge (10)](https://retroachievements.org/achievement/129072)
-_Defeat Vierge without upgrading your gear._
-</pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141953.png">
 
