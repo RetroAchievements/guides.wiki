@@ -1004,6 +1004,9 @@ Starting the Cold War
 Give Krieg the armor drawing and recruit him.
 ```
 > Give Krieg the good 'ArmDrwng'.
+>
+> Item Location:
+> - In [Emerald Treasure](#Emerald-Treasure) after defeating Krieg.
 
 ***
 
@@ -1027,6 +1030,9 @@ Give Pearl the jungle compilation and recruit him.
 > 
 > Item Location:
 > - In [Phantom Animal](#Phantom-Animal) in the south dirt spot of the south-east island after clearing the chapter.
+>
+> Recruitment Location:
+> - In [Emerald Treasure](#Emerald-Treasure) after defeating Krieg.
 
 ***
 
