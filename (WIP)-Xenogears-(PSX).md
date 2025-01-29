@@ -1073,19 +1073,18 @@ Ether | Wandknight (620 HP) | Clawknight (600 HP) | Swordknight (700 HP) | Aegis
 
 </html>
 
-As you can see from the table above, you'll mostly have to 2-shot all bosses until Vierge, which means you are expected to be attacked during the fights. That's where the 3x MagneticCoats will do their magic, and enemies will mostly miss their attacks or Fei will defend them. The No-Gear-Upgrade guide tells you to use a Beam Coat, but I generally just stick with the 3x MagneticCoats.
+As you can see from the table above, you'll mostly have to 2-shot all bosses until Vierge, which means you are expected to be attacked during the fights. That's where the 3x MagneticCoats will do their magic, and enemies will mostly miss their attacks or Fei will defend them. The No-Gear-Upgrade guide tells you to use a Beam Coat, but I generally just stick with the 3x MagneticCoats. As for Fei's acessories, just the EtherDoubler is absolutely mandatory here. If you have an EtherStone, great, wear it. You can also wear a WeddingDress or an Ether Veiler for the elemental defense, but these are not mandatory. Here's footage of me beating all three bosses with nothing but an EtherStone and 3x MagneticCoats with 26 Ether.
 
 First Boss:  **2x Wandknight**
- - Just unload Guided Shots from the start. I don't even bother using booster here. They should go down in 2 hits each.
+ - Just unload Guided Shots from the start. I don't even bother using booster here. They will go down in 1 or 2 hits each, depending on your Ether.
 
 Second Boss: **Clawknight (center), Swordknight (left) and Aegisknight (right)**
 
 - If your Ether is high enough to one-shot Clawknight (600 HP - highly likely to happen even with 27 Ether), go for it, and then booster + kill Swordknight then Aegisknight. Otherwise, booster from the start and kill Swordknight, then Clawknight, then Aegisknight.
-- Important, once Aegisknight is one Guided Shot from dying, use Rosesols S to recover your EP, so we can start the next battle with as much EP as we can.
+- **Important**: once Aegisknight is one Guided Shot from dying, use Rosesols S to recover your EP, so we can start the next battle with as much EP as we can.
 
 Third Boss: **Vierge**
-- I once made it to this part with only 300 HP and beat it just fine.
-- Booster immediately, then Guided Shots until she's dead. It'll take 5 to 7 rounds depending on how much EP you have (see table above for reference).
+- Booster immediately, then Guided Shots until she's dead. It'll take 5 to 7 rounds depending on how much Ether you have (see table above for reference).
 
 Here's a video of me beating all three bosses with no Ether Defense equipment and with only 3x MagneticCoats: XXXXXXXXXXXXXXXXXXXXX.
 
@@ -1100,12 +1099,142 @@ _Defeat Vierge without upgrading your gear._
 
 ____
 
+Back inside, repair your gear, recover your EP, buy items if you need to (LAST CHANCE TO BUY MAGNETIC COATS for now) save your game and climb up.
+
+5 minutes of cutscenes later, you'll take control of Bart and Citan in the Yggdrasil.
+
+**IMPORTANT**: REMOVE ALL EQUIPMENT FROM BART AND CITAN AND SAVE YOUR GAME. You'll be returning to this save quite a lot in a few moments.
+
+Once you're ready to proceed, exit the save room in the Yggdrasil. More cutscenes later, you'll take control of Fei on his way to destroy the Flagship Kefeinzel. Now it's time to get...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141953.png">
+
+<big><pre>
+[My Defenses Are Down (10)](https://retroachievements.org/achievement/129073)
+_Get through Vanderkaum's fleet without taking damage or getting into a battle._
+</pre></big>
+
+This one's tough. The Vanderkaum's fleet sequence has two parts. The first one is easier to pass without taking damage, despite being more crowded, and the second one is harder, because sometimes the game will decide to hit you with the bullets even if you do everything perfect.
+
+Let's break down both parts.
+
+- Part 1
+
+1. Go all the way to the left until you cannot anymore.
+2. Start going up, making sure to stop if the enemy that is going in circles gets close to you.
+
+That's it, surprisingly.
+
+- Part 2
+
+1. Go all the way to the right until you cannot anymore.
+2. Slowly start going up and stop once the enemy starts shooting the ground to the left of you. Don't worry, he will never actually hit you here.
+3. To proceed, you'll have two obstacles: dodging the enemy that is going back and forth in front of you, and dodging the bullets the ship will shoot once you start proceeding.
+3.1. To avoid the enemy, wait until he's going left and then go up. This way the next time he comes on screen he'll not hit you.
+3.2. To avoid the bullets, this part is trickier. As you stand still, you may notice that the Flagship oscillates back and forth (left and right). What you want to do is to go up as soon as it starts going left. This way the bullets will not hit you as you go up.
+
+You may have to wait a few cycles until 3.1 and 3.2 happen at the same time, but I managed to do it consistently.
 
 
 
 
 
-## 4.5) Assault on Aveh | **Total points: 30**
+
+
+
+
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/user/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/user/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Ether | Main Gun (1800 HP) | Dora (3000 HP)
+-- | -- | --
+20 | 460 | 300
+21 | 485 | 325
+22 | 510 | 350
+23 | 535 | 375
+24 | 560 | 400
+25 | 585 | 425
+26 | 610 | 450
+27 | 635 | 475
+28 | 660 | 500
+29 | 685 | 525
+30 | 710 | 550
+
+
+
+</body>
+
+</html>
+
+
+20 minutes of cutscenes later you'll get...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141954.png">
+
+<big><pre>
+[Ship of Fools (10)](https://retroachievements.org/achievement/129074)
+_Survive your encounter with the Demon of Elru._
+</pre></big>
+
+After that, you'll be prompted to save the game. For some reason the game has Bart and Citan as your characters now, so take this last chance to remove all of Bart's equipment.
+
+## 4.6) Kislev | **Total points: 86**
 
 
     
@@ -1261,20 +1390,9 @@ _Obtain every item in Bledavik._
 
     
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141953.png">
 
-<big><pre>
-[My Defenses Are Down (10)](https://retroachievements.org/achievement/129073)
-_Get through Vanderkaum's fleet without taking damage or getting into a battle._
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141954.png">
-
-<big><pre>
-[Ship of Fools (10)](https://retroachievements.org/achievement/129074)
-_Survive your encounter with the Demon of Elru._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142117.png">
