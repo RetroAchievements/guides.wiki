@@ -6,14 +6,14 @@ Guide by Paradise1
 
 |                                        |                                                                                      |
 |:---------------------------------------|:-------------------------------------------------------------------------------------|
-| Set Difficulty                         | 3/10 to beat, 8/10 to master                                                         |
+| Set Difficulty                         | 3/10 to beat, 7/10 to master                                                         |
 | Approximate time to master             | 30 hours                                                                             |
 | Minimum numbers of playthroughs needed | 5-6 (1 for each difficulty, 1 Big Boss run)                                          |
 | Number of missable achievements        | 74                                                                                   |
 | Does difficulty affect achievements?   | Yes                                                                                  |
 | Hardest achievement of the set         | [You Are Above Even the Boss (50)](https://retroachievements.org/achievement/400434) |
 
-This guide is quite sprawling, so here's a table of contents:
+
 
 * [1) Synopsis / Table of Contents](#1-synopsis--table-of-contents)
 * [2) Introduction](#2-introduction)
@@ -46,11 +46,13 @@ This guide is quite sprawling, so here's a table of contents:
 
 *Six years after his retirement, legendary soldier Solid Snake is living a quiet, solitary life in the Alaskan wilderness. When his former unit, the special operations group FOXHOUND, goes rogue and threatens a nuclear strike, Snake is thrown back into action. Armed with nothing but his ingenuity and whatever he can find on-site, Snake must defeat the terrorists and rescue the hostages they've taken. But as his mission progresses, unexplained occurrences and ulterior motives lead to more questions than answers...*
 
-Metal Gear Solid: The Twin Snakes is a remake of the 1998 stealth action classic Metal Gear Solid. Co-developed by Silicon Knights and Konami, Twin Snakes was released for the GameCube in 2004. The game runs on an engine very similar to 2001's Metal Gear Solid 2: Sons of Liberty, and as such integrates the graphical and gameplay improvements that that game introduced, such as first-person aiming (Integral did it first, technically, but we don't talk about that), new stealth techniques like hanging from ledges or holding guards at gunpoint, more advanced guard AI, and being able to interact with the environment in interesting ways (Nothing quite as interesting as [watching individual ice cubes melt](https://retroachievements.org/achievement/238322), though). Twin Snakes was received quite favorably by critics and the general public upon its release, but is polarizing among Metal Gear fans. The game is perhaps most infamous for its [incredibly over-the-top cutscenes (spoilers!)](https://www.youtube.com/watch?v=B8PrtD8aOTc) that some argue ruins the more grounded (well, *relatively* more grounded) tone of the original game. Twin Snakes also features rerecorded dialogue and a more directly-translated script (that some find inferior to the original game's), and a replacement of the iconic soundtrack. Finally, although many praised the inclusion of Metal Gear Solid 2's gameplay improvements, fans of the original game felt that the level design of the original game (mostly intact in Twin Snakes) didn't account for first-person aiming, making many parts of the game less challenging than they were in the original, especially the boss fight against Revolver Ocelot. All that being said, Twin Snakes is by no means a bad game, and really only looks bad in comparison to the rest of the series (which, let's be clear, includes some of the best games of all time!). If you've never played a Metal Gear Solid game before, this is definitely a very accessible one. And if you're a seasoned Metal Gear fan who missed this entry, it's definitely worth checking out, especially if you're a fan of MGS2. Just don't take the cutscenes too seriously.
+Metal Gear Solid: The Twin Snakes is a remake of the 1998 stealth action classic Metal Gear Solid. Co-developed by Silicon Knights and Konami, Twin Snakes was released for the GameCube in 2004. The game runs on an engine very similar to 2001's Metal Gear Solid 2: Sons of Liberty, and as such integrates the graphical and gameplay improvements that that game introduced, such as first-person aiming (Integral did it first, technically, but we don't talk about that), new stealth techniques like hanging from ledges or holding guards at gunpoint, more advanced guard AI, and being able to interact with the environment in interesting ways (Nothing quite as interesting as [watching individual ice cubes melt](https://retroachievements.org/achievement/238322), though). Twin Snakes was received quite favorably by critics and the general public upon its release, but is polarizing among Metal Gear fans. The game is perhaps most infamous for its [incredibly over-the-top cutscenes **(spoilers!)**](https://www.youtube.com/watch?v=B8PrtD8aOTc) that some argue ruins the more grounded (well, *relatively* more grounded) tone of the original game. Twin Snakes also features rerecorded dialogue and a more directly-translated script and a replacement of the iconic soundtrack, which some fans find inferior to the original game's. Finally, although many praised the inclusion of Metal Gear Solid 2's gameplay improvements, fans of the original Metal Gear Solid felt that the level design of the previous game (mostly intact in Twin Snakes) didn't account for first-person aiming, making many parts of the game less challenging than they were in the original. This is especially apparent in many stealth sections and the boss fight against Revolver Ocelot. All that being said, Twin Snakes is by no means a bad game, and really only looks bad in comparison to the rest of the series (which, let's be clear, includes *some of the best games of all time!*). If you've never played a Metal Gear Solid game before, this is definitely a very accessible one. And if you're a seasoned Metal Gear fan who missed this entry, it's definitely worth checking out, especially if you're a fan of MGS2. Just don't take the cutscenes too seriously.
 
-This set, developed by WilHiteWarrior (the developer of many Metal Gear sets on the site), contains 123 achievements and is worth 1200 points. The set is very comprehensive, covering all of the collectible dog tags (another MGS2 addition), the additional Boss Rush mode, the camera ghosts, good old Kojima weirdness, challenges for boss encounters, and many cool showcases of new mechanics imported from MGS2. Of course, because the set is so comprehensive, it's also quite long. You'll need to do at least 5 playthroughs (and probably 6) to master the set. This isn't quite as bad as it seems, though - you can play through the game pretty quickly after your first time if you skip cutscenes and codec conversations.
+This set, developed by WilHiteWarrior (the author of many Metal Gear sets on the site), contains 123 achievements and is worth 1200 points. The set is very comprehensive, covering all of the collectible dog tags (another MGS2 addition), the additional Boss Rush mode, the camera ghosts, good old Kojima weirdness, challenges for boss encounters, and many cool showcases of new mechanics imported from MGS2. Of course, because the set is so comprehensive, it's also quite long. You'll need to do at least 5 playthroughs (and probably 6) to master the set. This isn't quite as bad as it seems, though - you can play through the game pretty quickly after your first time if you skip cutscenes and codec conversations.
 
-I've written this guide to be pretty comprehensive. Each playthrough contains achievements in chronological order, as well as tips for certain areas or encounters. Each area also includes a count of Dog Tags. Note that this is the *maximum* amount of Dog Tags you could have by this point, so feel free to leave some for later if you'd prefer. I've structured the guide with six playthroughs. You'll need to do one on each difficulty anyways to get all of the Dog Tags, so I've placed the playthroughs in ascending difficulty, with different optional objectives during each playthrough. If you only want to do one playthrough to beat the game, or just don't want to start on Very Easy, feel free to start with whatever difficulty you'd like! Most of the optional objectives can be completed on a first run anyways (except the Ghost Photos) if you'd like to. This set is very enjoyable to beat, and is probably one of the easier Metal Gear sets to master. That's not to say it's easy to master - you'll definitely need to put some effort in for the Big Boss and Boss Survival achievements. Speaking of Boss Survival, it's definitely the hardest part of the game (harder than Big Boss, even). I've put it at the end of my guide, but you can either save it for the end, or do it before your Hard/Extreme playthroughs to get some practice on the bosses.
+I've written this guide to be pretty comprehensive. Each playthrough contains achievements in chronological order, as well as tips for certain areas or encounters. Each area also includes a count of Dog Tags. Note that this is the *maximum* amount of Dog Tags you could have by this point, so feel free to leave some for later if you'd prefer. I've structured the guide with six playthroughs. You'll need to do one on each difficulty anyways to get all of the Dog Tags, so I've placed the playthroughs in ascending difficulty, with different optional objectives during each playthrough. If you only want to beat the game, or just don't want to start on Very Easy, feel free to start with whatever difficulty you'd like! Most of the optional objectives can be completed on a first run, with the exception of the Ghost Photos. This set is very enjoyable to beat, and is probably one of the easier Metal Gear sets to master. That's not to say it's easy to master - you'll definitely need to put some effort in for the Big Boss and Boss Survival achievements. Speaking of Boss Survival, it's definitely the hardest part of the game (harder than Big Boss, even). I've put it at the end of my guide, but you can either save it for the end, or do it before your Hard/Extreme playthroughs to get some practice on the bosses.
+
+If you'd like to master the game, I would recommend reading through the [General Tips / Strategy](#3-general-tips--strategy) section, as it has plenty of gameplay tips that will make it much easier. If you're just looking to beat the game, you can check out the [Very Easy](#step-1-very-easy--misc-achievements--total-points-325) and [Normal](#step-3-normal--challenges--total-points-360) playthroughs if you want to pick up some extra achievements on the way.
 
 As always, feel free to message me with any corrections or suggestions!
 
@@ -97,12 +99,12 @@ If you're not playing with a GameCube controller, the default control scheme mig
 ## Gameplay Tips
 * **STEALTH CAMO AND BANDANNA WILL DISABLE ALL ACHIEVEMENTS IF EQUIPPED. WHAT'S  MORE, YOUR ENTIRE PLAYTHROUGH WILL BE FLAGGED AS HAVING USED SPECIAL ITEMS AND YOU WILL BE UNABLE TO EARN ACHIEVEMENTS.** So, if you accidentally use a special item, make sure that you quit the game **without saving.** If you do save, then the whole Save File isn't lost, thankfully - just finish your current playthrough to reset it.
 * **Playthroughs:** You'll need to do at least 5 playthroughs to master this set (and probably 6, unless you're pretty good). You'll need to do one playthrough on every difficulty to collect all of the dog tags, one playthrough where you take all or the ghost pictures, one playthrough where you destroy all of the cameras (Normal+), one playthrough where you never save before the torture sequence, one Big Boss playthrough, and one playthrough on Normal or higher with a couple of requirements that aren't required for Big Boss (0 rations, <400 shots, <5 life bars of damage, <5 saves). Thankfully, you can overlap most of these requirements! I'm going to structure my guide with six playthroughs, which will overlap as much as we can. See the Walkthrough section for more details, Feel free to customize playthroughs to your liking, or do more if you think it makes it easier! **Make sure,** however, that you do your Dog Tag runs on the same save file.
-* **Dog Tags:** Most guards in the game will have a Dog Tag. In order to get it from them, you'll have to hold them up with a gun while you're close (Snake will say "Freeze!"), maneuver around to their front, and point the gun at their head (or groin). The easiest way to maneuver while holding the gun at them is to hold A+B to move around. After a few seconds, they will start shaking and their dog tag will pop out. Thankfully, unlike MGS2 there aren't any "tough guys" who need extra persuasion. For most Dog Tags, you can go back and get the ones you missed. **Be advised, though, that there are seven MISSABLE Dog Tags.** Here's the list:
+* **Dog Tags:** Most guards in the game will have a Dog Tag. In order to get it from them, you'll have to hold them up with a gun while you're close (Snake will say "Freeze!"), maneuver around to their front, and point the gun at their head (or groin). The easiest way to maneuver while holding the gun at them is to hold A+B to move around. After a few seconds, they will start shaking and their dog tag will pop out. Thankfully, unlike MGS2 there aren't any "tough guys" who need extra persuasion. If you miss a Dog Tag in an area, you can typically return to that area and get it later. This applies even if you kill a guard - just wait a little while and they will respawn. **Be advised, though, that there are seven MISSABLE Dog Tags.** Here's the list **(mild spoilers)**:
 	* Johnny Sasaki, obtained from Meryl while she is disguised as a Genome Soldier. If you hold her up, she'll just run away, so you have to tranq her and shake her body (press A with no weapon equipped) to get it.
 	* Meryl Silverburgh, obtained from Meryl when she is undisguised. Again, you'll need to tranq her and shake her to get it.
 	* Psycho Mantis, obtained after his boss fight. Shake his corpse to get it.
-	* At one point in the game, you'll need to find a sniper rifle. On Easy difficulty and above, this will spawn a guard in the Armory who guards the PSG-1. If you grab the PSG-1 and leave the area, he will despawn, never to be seen again. He will stay as long as the PGS-1 is left there, though, so you don't need to hurry to grab it.
-	* Sniper Wolf, after her second boss fight Shake her corpse (by the legs, specifically) to get it. 
+	* At one point in the game, you'll need to find a sniper rifle. On Easy difficulty and above, this will spawn a guard in the Armory who guards the PSG-1. If you grab the PSG-1 and leave the area, he will despawn, never to be seen again. He will stay as long as the PGS-1 is left there, though, so you don't need to grab it when it first becomes available if you don't want to.
+	* Sniper Wolf, after her second boss fight. Shake her corpse (by the legs, specifically) to get it. 
 	* Vulcan Raven, after his boss fight. It will be on the floor by his gun.
 	* Liquid Snake, **during** his fistfight atop Metal Gear REX. You'll need to knock him off to get it.
 * The only other tricky Dog Tags are the ones in the Warehouse where you fight Raven. The guards won't be there until you are trying to activate the PAL key. Everyone else should be relatively easy to find. I've made a (pretty barebones) [checklist to keep track](https://docs.google.com/spreadsheets/d/1JXt-qxGhho8j3HOhDonv3Eddxz0GQuUdpwymO0Ozzbg/edit?usp=sharing).
@@ -121,6 +123,7 @@ If you're not playing with a GameCube controller, the default control scheme mig
 	* When Snake's health gets low, he'll start bleeding and his health will turn orange. You can stop the bleeding (and recover health, too!) by crouching or going prone and staying still. If you do something like move or aim a weapon, though, Snake will continue bleeding. Snake won't die just from bleeding - once you hit 1 HP, you'll stay there.
 	* Ocelot says he'll know if you use turbo during the torture sequence, but reports are mixed as to if it works or not. From what I can gather, there's some threshold of presses per second that causes the game to assume you're using a turbo controller (some speedrunners can mash so fast they set it off, actually!), at which point Ocelot will just electrocute you to death. But some turbo controllers (including my 8BitDo Pro 2) don't seem to mash fast enough to register. I would still tread with caution, especially if you're going for the achievement where you get through 3 torture sessions without saving.
 		* You could maybe combine turbo with speedup to make it easier than mashing without going over the threshold.
+	* If you equip a Box and sit in the back of a truck, the truck will transport you to another part of the base. There are three trucks: Box 1 goes to the Heliport, Box 2 goes to Nuke Building 1F, and Box 3 goes to the Snowfield. This provides a convenient way to backtrack if you missed a Dog Tag or otherwise need to go back to an earlier part of the base.. Plus, you'll get an [achievement](https://retroachievements.org/achievement/429696)!
 
 ## Useful Resources
 
@@ -304,6 +307,10 @@ Once you've watched all the files, exit the menu and the last file should play, 
 _Find the Anti-Personnel Sensor before leaving the Cargo Dock_
 </pre></big>
 
+**MISSABLE**
+
+*You won't be able to return to the Dock after leaving, so if you miss the AP sensor here, you will miss the achievement.*
+
 Now that Snake has made the long swim into Shadow Moses, grab the M9 tranquilizer pistol to the right and then head right back into the water. Underwater you can find a ration (mmm, soggy!) and, if you head to the right, the AP sensor will be at the foot of the stairs. This item will make your controller vibrate when an enemy approaches. 
 
 ---
@@ -348,6 +355,10 @@ You can shoot the searchlights with either the M9 or the SOCOM. Afterwards, go a
 _Spy on the guards in both ventilation ducts without ever having been spotted_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you're spotted, or if you advance the story without spying on both conversations.*
+
 Getting past these guards isn't too bad. Just watch out for the cameras. 
 
  If you're looking to grab the Dog Tags, you can get them from the two walking around pretty easily. Hold them up with your M9, and hold A+B to move while aiming to go around to the front. Aim the gun at their head, and once they drop them, go ahead and tranq them. The sleepy guy near the first floor vent is a little trickier, though, because of the camera. You can hold him up fine, but getting in front of him while staying outside of the camera's view is harder.  Remember, you can always come back to get it once you have the suppressed SOCOM to deal with the camera.
@@ -361,6 +372,10 @@ Getting past these guards isn't too bad. Just watch out for the cameras.
 _Infiltrate the 1F ventilation duct and spy on the guards talking about the intruder_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you're not spotted, or if you advance the story without hearing this conversation.*
+
 You'll need to have at least 1 alert for this one. If all the guards are sleeping already, you can still trigger an alert by walking in front of the cameras. To view the conversation, you'll have to go the wrong way in the vent, i.e. away from the mice. Once you view the conversation, you can go back out and get the 2F one too if you need.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484991.png">
@@ -369,6 +384,11 @@ You'll need to have at least 1 alert for this one. If all the guards are sleepin
 [I'm Not Being Stealthy At All! (2)](https://retroachievements.org/achievement/429669)
 _Infiltrate the 2F ventilation duct and spy on the guards talking about the intruder_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you're not spotted, or if you advance the story without hearing this conversation.*
+
 You'll need to have at least 1 alert for this one. After viewing the conversation, you can go back out and get the 1F one too if you need.
 
 ---
@@ -387,6 +407,10 @@ One Dog Tag is inaccessible for now (the guy in the Level 1 Room).
 _Find the Thermal Goggles before meeting the DARPA Chief_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you didn't pick up the SOCOM in the Heliport, or if you meet the DARPA Chief without picking up the Thermal Goggles.*
+
 If you grabbed the SOCOM from the truck outside, the Thermal Goggles will be in the room on the SE side of the second floor. Watch out for the cameras. If you didn't grab the SOCOM, it will be in there instead.
 
 ---
@@ -402,6 +426,10 @@ If you grabbed the SOCOM from the truck outside, the Thermal Goggles will be in 
 _Spy on a soldier taking a leak_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you don't obtain it before meeting the DARPA Chief.*
+
 After entering the vent, take the first left to view this scene.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484995.png">
@@ -410,6 +438,10 @@ After entering the vent, take the first left to view this scene.
 [I Swear, I Did It for the Achievement! (5)](https://retroachievements.org/achievement/429673)
 _Watch the woman in the cell perform five different workout routines without those pesky pants in the way_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you don't obtain it before meeting the DARPA Chief.*
 
 As fngreg7, WilHiteWarrior, and Dysfuncional10 state in the comments, once you find Meryl in the vent, you'll have to leave the vent entirely and then come back to see that she's taken her pants off. Once she has, simply go around the corner and come back until you've seen all the exercises. To look down and see her, hold Z when you're right above the vent.
 
@@ -428,6 +460,10 @@ Story-related, cannot be missed.
 [Rookie Rookie! My Super Rookie Rookie! (5)](https://retroachievements.org/achievement/429674)
 _Standoff with the soldier in the prison without the SOCOM_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you picked up the SOCOM in the Heliport or the Tank Hangar.*
 
 If you skipped the SOCOM in the truck and in the Tank Hangar, you'll get this achievement! A SOCOM will spawn for you in the battle - go ahead and pick it up now.
 
@@ -455,6 +491,9 @@ You can find grenades behind an L1 door in the Armory. Once you do, use First Pe
 _Defeat Revolver Ocelot using lethal means_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you defeat Ocelot non-lethally.*
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484935.png">
 
@@ -462,6 +501,10 @@ _Defeat Revolver Ocelot using lethal means_
 [You Don’t Have What It Takes to Kill Me (5)](https://retroachievements.org/achievement/429641)
 _Defeat Revolver Ocelot using non-lethal means_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you defeat Ocelot lethally.*
 
 The first-person aiming makes Ocelot a total pushover. A few headshots from the M9 or SOCOM will be enough to put him down.
 
@@ -471,7 +514,7 @@ The first-person aiming makes Ocelot a total pushover. A few headshots from the 
 | Dog Tags              | 7/27 |
 | Missables             | 1    |
 
-Now that you've defeated Ocelot, there will be 2 guards patrolling the Armory. You'll also be able to open L2 doors - there are a few in here.
+Now that you've defeated Ocelot, there will be 2 guards patrolling the Armory. Pick up their Dog Tags. You'll also be able to open L2 doors - there are a few in here.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484999.png">
 
@@ -479,6 +522,10 @@ Now that you've defeated Ocelot, there will be 2 guards patrolling the Armory. Y
 [Uno Mas (3)](https://retroachievements.org/achievement/429677)
 _Get the FAMAS in the Armory without triggering an alert_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you collect the FAMAS after triggering an alert.*
 
 The FAMAS is found behind a L2 door in the southeast corner of the Armory. **BE CAREFUL,** there are lasers that will set off an alarm if they are tripped. Use the Thermal Goggles or Snake's Cigarettes to see them.
 
@@ -506,6 +553,10 @@ The SOCOM Suppressor is located behind a L1 door in the first floor of the Tank 
 _Get through the laser corridor in the Tank Hangar without using the cigarettes or thermal goggles_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you don't do it before the lasers turn off later in the story*
+
 There are two ways to do this. On the far side of the corridor is a fire extinguisher - you can shoot it with either the M9 or SOCOM to have it spray everywhere and reveal the lasers. Alternatively, on the bottom left corner past each laser is a control unit (like the SEMTEX control units from MGS2) that will disable the laser if you shoot it with the SOCOM (but not the M9!). Good thing we found a SOCOM suppressor a few moments ago, right?
 
 ---
@@ -525,6 +576,10 @@ There are some soldiers who have Dog Tags in the Canyon, but they don't show up 
 _Take out both gunners in the M1 Tank using lethal means_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you defeat the gunners non-lethally.*
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484937.png">
 
@@ -532,6 +587,10 @@ _Take out both gunners in the M1 Tank using lethal means_
 [You're the Shit! (5)](https://retroachievements.org/achievement/429643)
 _Take out both gunners in the M1 Tank using non-lethal means_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you defeat the gunners lethally.*
 
 There are a few ways to take out the tank. You can either chuck grenades or stun grenades into the gunner's seat (Snake will automatically throw them in if you get the angle close enough), or you can try to hit the gunner with rounds from the SOCOM or M9. Chaff grenades will prevent the tank from using its main gun, allowing you to close the distance at the start.
 
@@ -577,6 +636,10 @@ When exploring B2, you can have Snake hold his breath by mashing Y. When combine
 [Maggie Q (10)](https://retroachievements.org/achievement/400398)
 _Destroy the high-voltage panel in one shot from the Nikita launcher_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you miss the panel and don't reset by going to another floor.*
 
 On Very Easy, it's not too bad. The Nikita will speed up after a second if you don't turn it, so if you have a straight section, let it fly fast to make sure you don't run out of fuel. 
 
@@ -645,6 +708,10 @@ Also, while you're here, make sure you grab the Box 2 for the [Uh-Oh! The Truck 
 _Follow Meryl into the bathroom and catch her before she can finish preparing for your arrival_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you take too long to enter the bathroom.*
+
 For this achievement, you'll have to follow Meryl into the bathroom very quickly, so she'll show up without her pants on in the following cutscene. The easiest way to do this is to have her spot you while she's facing North so you get a small head start and just beeline for the women's bathroom. It's the one on the right.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485004.png">
@@ -653,6 +720,10 @@ For this achievement, you'll have to follow Meryl into the bathroom very quickly
 [Stop and Stare (3)](https://retroachievements.org/achievement/429681)
 _Stare at Meryl for a while_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you enter the Underground Passage without doing it.*
 
 Simply go into first-person view and stare at Meryl for a little bit. Unlike the original, she won't turn the color of a tomato, but you'll get the achievement once she starts repeating her lines. Also, make sure you tranq her and shake her body to get the Meryl Silverburgh Dog Tag. Note that you have to shoot her in the head to knock her out. She also will be (understandably) pretty mad once she wakes up, and will try and punch you, so make sure you're not on low health for whatever reason. Or do be on low health to see what happens.
 
@@ -670,6 +741,10 @@ And here we have the iconic Psycho Mantis boss fight. If you somehow didn't know
 [It's Etched Into My Memory (5)](https://retroachievements.org/achievement/429645)
 _Do not doubt Mantis' power! He knows all about you!_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you defeat Mantis without required the save files.*
 
 Before the fight, Mantis will give a few comments about your playstyle, and will read your memory card for a few select games. Don't skip the cutscene, or else it won't trigger. To get this achievement, you'll need save files for four games:
 
@@ -689,6 +764,10 @@ Mantis only checks for the presence of these save files, so you don't need to ac
 _Defeat Psycho Mantis using an alternate method_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you defeat Mantis using the controller port change method.*
+
 To earn this achievement, you'll have to call the Colonel until he tells you to use a different controller socket. Don't do that, though - instead just let Psycho Mantis kill you (try placing some C4 and see what happens!) and then continue. You'll have to do this three times - on the 4th time, call the Colonel again and he'll tell you you can destroy the busts on either side of the room. Do this, and you should be able to fight Mantis normally.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484940.png">
@@ -698,6 +777,9 @@ To earn this achievement, you'll have to call the Colonel until he tells you to 
 _Defeat Psycho Mantis using lethal means_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you defeat Mantis non-lethally.*
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484941.png">
 
@@ -705,6 +787,10 @@ _Defeat Psycho Mantis using lethal means_
 [No Past. No Future. We Live In the Moment (5)](https://retroachievements.org/achievement/429647)
 _Defeat Psycho Mantis using non-lethal means_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you defeat Mantis lethally.*
 
 Psycho Mantis has a few tricks, but he shouldn't be that hard to take down on this difficulty. Note that if you use first-person view to aim, your view will switch to Mantis' POV after a few seconds. Mantis will attack by shooting psychic orbs at you and by attacking with the furniture in the room. Dodge his attacks and shoot him with the SOCOM or M9 to take him down. When he's attacking with the furniture, you can lie prone on the ground to avoid all of it. When he controls Meryl, shoot her in the head with the M9 (not the SOCOM, obviously) to put her to sleep. Again, **MAKE SURE** you shake his body for the Dog Tag once you're done.
 
@@ -723,6 +809,10 @@ Note that this is the last chance you have to get the Meryl Silverburgh Dog Tag,
 _Lose ownership of your box to a puppy_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you enter the Underground Passage without doing it.*
+
 To get this achievement, you'll have to punch Meryl and then **very quickly** open the item menu to equip a box. Open it after the punch connects, but before the animation finishes, if you can. If you did it right, a cutscene will play where Meryl instructs a wolf puppy to pee on Snake's box. This isn't actually all that bad, however, as the box will now make the wolves unaggressive towards Snake, similar to Sniper Wolf's Handkerchief.
 
 ---
@@ -740,7 +830,11 @@ I would save upon entering this area - it's easy to accidentally trigger the sto
 _Collect or destroy all the claymore mines in the Underground Passage_
 </pre></big>
 
-There are 14 mines on Very Easy. If you have the Thermal Goggles, you can see them easily. Otherwise, just crawl back and forth, bottom to top of the screen to collect them all. If you emptied your inventory of claymores, you should be able to pick them all up. If not, you might need to blow up a few of them (which counts for the achievement too). Either walk in front of them or shoot them (with Thermal Goggles). 
+**MISSABLE**
+
+*This achievement is missable if you leave the Underground Passage after Meryl is shot.*
+
+There are 14 mines. If you have the Thermal Goggles, you can see them easily. Otherwise, just crawl back and forth, bottom to top of the screen to collect them all. If you emptied your inventory of claymores, you should be able to pick them all up. If not, you might need to blow up a few of them (which counts for the achievement too). Either walk in front of them or shoot them (with Thermal Goggles). 
 
 It is pretty easy to trigger the Sniper Wolf cutscene at the top of the screen, so be careful. 
 
@@ -748,13 +842,13 @@ It is pretty easy to trigger the Sniper Wolf cutscene at the top of the screen, 
 
 At this point, you have two options for the Sniper Wolf fight. You can grab the PSG1-T from the B1 level of the Nuke Building, or you can head back to the Armory to grab the PSG1 proper. The PSG1-T is quicker, but there is an achievement for grabbing the PSG1 and you'll be able to grab a few Dog Tags from the Canyon along the way. You can grab all of those after the torture sequence anyways, though, so it's really up to you. I'm going to write this guide assuming you go back to the Armory, and grab the three Dog Tags from the Canyon. To get to the Armory, you can either walk back through the Canyon or take the truck to the Heliport using Box 1.
 
----
+---defeat Ocelot lethally
 | Canyon    |       |
 |-----------|-------|
 | Dog Tags  | 16/27 |
 | Missables | 0     |
 
-The Canyon will feature three new guards and a few security cameras, so go ahead and grab their Dog Tags and shoot the Cameras out with the SOCOM to make things easier. Once you reach the Tank Hangar, grab the Thermal Goggles from the SE room of the 2nd floor if you didn't have them already.
+The Canyon will feature three new guards and a few security cameras, so go ahead and grab their Dog Tags and shoot the Cameras out with the SOCOM to make things easier. Once you reach the Tank Hangar, grab the Thermal Goggles from the SE room of the upper floor if you didn't have them already.
 
 ---
 | Armory    | B2    |
@@ -768,6 +862,10 @@ The Canyon will feature three new guards and a few security cameras, so go ahead
 [I Am the Type Who is Liable to Snipe You (4)](https://retroachievements.org/achievement/429684)
 _Collect the PSG-1 in the armory without triggering an alert_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you collect the PSG-1 after triggering an alert.*
 
 The PSG-1 is located behind an L5 door in the northwest of the Armory. There are lasers in this room, so make sure to equip your Thermal Goggles to avoid them. After you grab the PSG-1, backtrack to the Underground Passage to face off against Sniper Wolf. If you want, you can grab the PSG1-T from B1 of the Nuke Building, as well as some Pentazemin in the same room. You won't need the Pentazemin if you're playing on Very Easy, though. You can also find some extra ammo for both rifles in the Caves.
 
@@ -783,6 +881,10 @@ The PSG-1 is located behind an L5 door in the northwest of the Armory. There are
 [I Always Kill What I Aim At (5)](https://retroachievements.org/achievement/429648)
 _Defeat Sniper Wolf in the Underground Passage using lethal means_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you defeat Wolf non-lethally.*
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484943.png">
 
@@ -790,6 +892,10 @@ _Defeat Sniper Wolf in the Underground Passage using lethal means_
 [Kept You Waiting, Huh? (5)](https://retroachievements.org/achievement/429649)
 _Defeat Sniper Wolf in the Underground Passage using non-lethal means_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you defeat Wolf lethally.*
 
 If you're playing on Very Easy, Snake's aim will be steady without the help of Pentazemin. With that in mind, it's just a matter of following where Sniper Wolf is and landing shots on her.  Note that when she crouches she will be able to line up a shot very quickly, so try and hit her before she can. When she's standing, she takes a while to fire, so try and go for a headshot. When she's hiding behind the pillar, you can see the condensation from her breath coming out - aim around there, and when she pops out your crosshair should be about at head level. After you beat Sniper Wolf, make sure you save (Mei Ling will tell you she has a bad feeling).
 
@@ -817,6 +923,10 @@ During the Torture sequence, there are several mutually exclusive achievements, 
 _Escape the cell using Otacon's plan that he didn't bother to tell you, then kick the crap out of the guard to vent your frustrations_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you escape the cell by another method, or if you don't KO Johnny.*
+
 After the second torture session (or the first if you surrender),  Johnny will run to the bathroom and Otacon will bring you a ration and a bottle of ketchup. Before Johnny comes back, while Snake is lying down, use the Ketchup by pressing A and it will look like he's lying in a pool of blood. When Johnny returns, he will investigate, at which point you should immediately get up and leave the cell, so he doesn't lock you in again. Make sure you don't exit the next door, though, as you'll have to KO Johnny in order to get the achievement!
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485009.png">
@@ -825,6 +935,10 @@ After the second torture session (or the first if you surrender),  Johnny will r
 [Chickenshit (5)](https://retroachievements.org/achievement/429686)
 _Escape the cell using your own ingenuity and escape without knocking the guard out_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you escape the cell using another method, or if you KO Johnny.*
 
 After the second torture sequence (or the first if you surrender), Johnny will run to the bathroom. Ignore Otacon's meager offerings and hide yourself under the bed. When Johnny returns, he will open the cell door to check things out. Once he does, run straight out the door as fast as you can, and run out the other door too. Johnny will run to the bathroom again and the achievement will pop.
 
@@ -835,6 +949,10 @@ After the second torture sequence (or the first if you surrender), Johnny will r
 _Successfully resist 5 torture sessions and finally receive some help from an unexpected source_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you escape from the cell using another method, or if you submit to the torture..*
+
 If you resist 5 torture sessions, Gray Fox will come and slice the lock open for you. What a nice guy! For this one, you can either KO Johnny or run away, whatever you prefer.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484944.png">
@@ -843,6 +961,10 @@ If you resist 5 torture sessions, Gray Fox will come and slice the lock open for
 [Pain Is Inevitable. Suffering Is Optional (5)](https://retroachievements.org/achievement/429650)
 _Successfully resist the torture and escape your cell_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you submit to the torture.*
 
 If you resisted the torture, this achievement will pop when you retrieve your gear. If you surrendered to the torture, you'll miss it, but you can get it again on subsequent playthroughs. 
 
@@ -863,6 +985,10 @@ After escaping the prison, our first stop will actually be the Armory South on B
 _Answer both of Deepthroat's optional calls_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you missed the Canyon call, submitted to the torture, or threw away the time bomb too early.*
+
 Once the time bomb in your items reaches about 30 seconds, you'll get an optional Codec call. Make sure you answer it! If you also answered the call about the mines way back in the Canyon, this achievement will pop. Once you answer it, you can throw away the bomb - just note that this will likely cause an alert if there are awake guards, and is entirely impossible if you're on 1F of the Nuke Building.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485012.png">
@@ -871,6 +997,10 @@ Once the time bomb in your items reaches about 30 seconds, you'll get an optiona
 [I Repeat: Do Not Engage the Enemy (3)](https://retroachievements.org/achievement/429689)
 _Find the camera on a new game file_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you don't get the Camera on your first playthrough.*
 
 Now that we have the L6 Card, head to the hallway in Armory South right before the room where you fought Ocelot. On the rightmost wall, there will be a spot you can blow open using C4, which leads to another hallway. In this hallway, there's an L4 and L6 room, both filled with gun cameras. Toss a chaff grenade and snipe them with your SOCOM, and you should be able to grab the Camera from the L6 room. You'll need to squeeze into a hole in the fence.
 
@@ -892,6 +1022,10 @@ At this point, you might also be wondering about the Medicine in B1 of the Nuke 
 [Not a Real Man (3)](https://retroachievements.org/achievement/429690)
 _Find the Body Armor before reaching the Communications Tower_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you enter the COmmunications Tower before grabbing the Body Armor.*
 
 The Body Armor is located behind an L6 door in B2 of the Nuke Building. It's the southernmost door in the western room. The Body Armor is a very useful item - when equipped, it reduces the damage taken by half!
 
@@ -957,6 +1091,9 @@ Remember to shake Sniper Wolf's body **by the legs** to get her Dog Tag after yo
 _Defeat Sniper Wolf in the Snow Field using lethal means_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you defeat Wolf non-lethally.*
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484947.png">
 
@@ -964,6 +1101,10 @@ _Defeat Sniper Wolf in the Snow Field using lethal means_
 [What Are You Fighting For? (5)](https://retroachievements.org/achievement/429653)
 _Defeat Sniper Wolf in the Snow Field using non-lethal means_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you defeat Wolf lethally.*
 
 To find Sniper Wolf, you can either use the Thermal Goggles or the Stinger (which will show her as a target). Wolf will take cover behind trees on the far side of the field, and you won't be able to see her until she pops out. It's a good idea to try to keep track of her while she moves between them, so you don't have to find her again. When she's behind a tree, if you look closely you can see the condensation from her breath. Aim around that area, and your crosshair should be at around head level when she pops out, so go for a headshot. While moving between trees, she may crouch and fire a shot fairly quickly, so try and hit her before she does so you don't lose her. Once she goes down, **make sure** you shake her body for the Dog Tag before you leave. If it doesn't work, make sure you're grabbing her by the legs.
 
@@ -1019,6 +1160,10 @@ You can do this earlier, but the set puts it around here. If you call Nastasha e
 _Listen to a gloomy poem from Master Miller_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if Miller calls you first.*
+
 On the second elevator, when ravens start swirling overhead, call Master Miller. He'll recite a poem by 16th-century English poet Kit Marlowe, which Snake will describe as "gloomy." It's possible to call him too early, so if he just has his usual things to say, try exiting the Codec and calling him a few seconds later. Miller will awkwardly segue into his normal dialogue afterward.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485028.png">
@@ -1027,6 +1172,10 @@ On the second elevator, when ravens start swirling overhead, call Master Miller.
 [A Murder of Crows (4)](https://retroachievements.org/achievement/429704)
 _Kill at least 3 crows, then encounter Vulcan Raven in the Warehouse_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you don't kill 3 crows before the Raven fight.*
 
 To get this, you'll have to kill 3 of the ravens circling overhead as you ride the elevator down. You can pick them off with the SOCOM, spray with the FAMAS, or shoot them with the Stinger if you really want. After you shoot 3, the Colonel and Naomi will call you, disappointed. Once you enter the room with Raven, he will scold you for killing them before the battle.
 
@@ -1045,6 +1194,9 @@ There are Dog Tags from soldiers in the Warehouse, but they won't show up until 
 _Defeat Vulcan Raven using lethal means_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you defeat Raven non-Lethally.*
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484949.png">
 
@@ -1052,6 +1204,10 @@ _Defeat Vulcan Raven using lethal means_
 [A World I Do Not Wish to Know (5)](https://retroachievements.org/achievement/429655)
 _Defeat Vulcan Raven using non-lethal means_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you defeat Raven lethally.*
 
 Raven will run around the Warehouse looking for Snake and shooting with his minigun when he finds him. The classic way to defeat Raven is to play cat-and-mouse, hitting him with traps like C4, claymores, and Nikita missiles while avoiding direct confrontation.
 
@@ -1082,6 +1238,10 @@ There are two guards with Dog Tags in this room. The floor is very noisy, so be 
 _Find the PAL key in the drainage ditch as one would expect_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you have fewer than 30 alerts.*
+
 If you have more than 30 alerts, the PAL key will fall into the ditch. You can use the Mine Detector to find it easily, although do note that there are some cheeky Time Bombs hidden in the ditch as well. It's pretty hard to get 30 alerts without specifically trying, so you might need to grind some if you want this achievement. What worked for me was going to Warehouse North, getting spotted, waiting for the alert to activate, then falling into one of the pits (make sure you continue) and repeating until I got to 30. I'm not sure if it's greater than or greater than or equal to 30, so I'd go to 31 just in case.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484951.png">
@@ -1090,6 +1250,10 @@ If you have more than 30 alerts, the PAL key will fall into the ditch. You can u
 [Covert Critter (5)](https://retroachievements.org/achievement/429695)
 _Get the PAL key back from the thieving rat!_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you have more than 30 alerts.*
 
 Unless you're specifically trying to get 30 alerts, this is probably what's going to happen. The rat is located on the ground level near the southern ditch. You can use the mine detector to find him easily. There are a couple ways to deal with him: you can shoot him with the SOCOM or PSG-1, blow him up with a grenade, or set a claymore where he pops out and wait for him to trigger it.
 
@@ -1117,6 +1281,10 @@ Note that entering all the PAL keys is the point of no return, so make sure that
 [Thanks, PAL! (5)](https://retroachievements.org/achievement/400412)
 _Input all 3 PAL keys without leaving the Underground Base in one session_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you leave the Underground Base or save and quit the game.*
 
 This is one of the more universally-beloved additions in Twin Snakes. In the original game, you'd have to backtrack all the way to the Warehouse and Blast Furnace to cool and heat the PAL key, but in Twin Snakes you don't even have to leave the Underground Base! Well, we did have to backtrack to the Warehouse anyway to get the Dog Tags, but at least we didn't have to ride the slowest elevator known to man.
 
@@ -1191,6 +1359,12 @@ Note that in order to get Liquid's Dog Tag, you'll need to knock him off Metal G
 [I Hope You Can Furgive Me (5)](https://retroachievements.org/achievement/400427)
 _Collect all dog tags on Very Easy difficulty_
 </pre></big>
+
+**MISSABLE**
+
+*Several Dog Tags are missable.*
+
+
 
 Assuming you got all the earlier Dog Tags, this should pop when you get Liquid's.
 
@@ -1444,6 +1618,10 @@ The second is a picture of the platform Sniper Wolf was on, taken from the groun
 _Successfully resist at least 3 torture scenes and escape the cell without ever saving_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you save or if you submit to the torture.*
+
 If you've made it here without saving, make sure you resist the torture for three sessions before escaping however you wish (Also, make sure you don't save in between sessions).
 
 After retrieving your gear, we can grab a few photos. The first is of the DARPA Chief's body. If you're following the FAQ I linked above, you're going to want to stand farther away from his body than the guide makes it seem. Stand closer to the middle of the room.
@@ -1591,6 +1769,9 @@ The final photo of the run is taken during the Metal Gear REX fight. Without mov
 _Collect all dog tags on Easy difficulty_
 </pre></big>
 
+**MISSABLE**
+
+
 During the Liquid fight, remember to knock him off of REX to get his Dog Tag. Once you pick it up, the achievement should pop!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485044.png">
@@ -1606,6 +1787,10 @@ _Complete the game on Easy or higher difficulty_
 [Who Ya Gonna Call? Luigi! (25)](https://retroachievements.org/achievement/400421)
 _Exorcise all 40 ghosts in one session_
 </pre></big>
+
+**MISSABLE**
+
+*Several Ghost Photos are missable, but you can get them on subsequent playthroughs if necessary.*
 
 Once you beat the game, head to the photo gallery (under Special). When you open each photo, the menu should be colored red, and there should be a button that says "exorcise" that will remove the ghosts. Make sure you're ready to do all of them - it takes a while, and you have to do them all in one session for it to count. TO save some time, you can select "no" when it asks you if you want to keep your changes. This won't actually put the ghosts back, but it will prevent a few seconds of saving for every picture.
 
@@ -1714,15 +1899,17 @@ Make sure you have a good amount of M9 ammo before you rescue the DARPA chief, a
 _Defeat the soldiers in the holding cells without taking damage or killing anyone on Normal or higher difficulty_
 </pre></big>
 
+**MISSABLE**
+
 I wouldn't recommend trying this on anything besides Normal. On Hard, the M9 isn't available until after this fight, so you'll have a much harder time. You do get the M9 on Extreme, but the guard AI is much more aggressive, so it is *a lot* more difficult to get through without damage.
 
 Anyways, right as the fight starts, head back into Meryl's cell. If you got the stun grenades from the Heliport, now's a good time to throw one. Otherwise, the guards should line up one-by-one; just headshot them with the M9 before they can get a shot off, and you should be good. Occasionally the guards will do a little roll, and will give you a second to shoot them before they start firing. After you tranq the first three, Snake will exit the cell automatically and tell Meryl to shoot. Any guards that Meryl kills won't count against you, so retreat back into the cell and let her do her thing. Some guards will probably still come try and get you, so headshot them before they have a chance.
 
 ---
-|Tank Hangar|1F|
-|--|--|
-|Dog Tags|6/29|
-|Cameras|6/57|
+| Tank Hangar | 1F   |
+|-------------|------|
+| Dog Tags    | 6/29 |
+| Cameras     | 6/57 |
 
 After the guard encounter, go back up to the first floor to grab the Dog Tag from the guy we couldn't get before, and the all-important SOCOM suppressor. Now we're in business! Take out the three cameras in this room - one in the NW second floor near the stairs, one in the NE second floor near the vent, and one in the SE room on the second floor containing the Thermal Goggles. If you haven't grabbed the Thermal Goggles yet, do it now. If you don't come back right after the DARPA chief, the door will be closed and you'll have to wait until later in the game.
 
@@ -1741,6 +1928,9 @@ Head to the area leading to the Ocelot fight, and blow up the wall on the right 
 _Defeat Revolver Ocelot without letting him reload his gun on Normal or higher difficulty_
 </pre></big>
 
+**MISSABLE**
+
+
 This one is pitifully easy, and you can probably get it without even trying. Ocelot will go down in three headshots from either the M9 or the SOCOM. If you lean and crouch  **in first-person view** at the same time, Ocelot will be much less likely to hit you, and you can very easily line up shots on him.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484960.png">
@@ -1749,6 +1939,9 @@ This one is pitifully easy, and you can probably get it without even trying. Oce
 [Are You Getting Steamed? (10)](https://retroachievements.org/achievement/400395)
 _Defeat Revolver Ocelot without attacking him directly on Normal or higher difficulty_
 </pre></big>
+
+**MISSABLE**
+
 
 To get this one, you'll have to hit Ocelot with the steam that comes out of the large pipe on the sides of the arena. You can shoot the pipe with either the SOCOM or the M9. After getting steamed, he'll have an invincibility to it for a while, but keep hitting the pipe and he will go down eventually. You'll have to steam him about 10 times before he goes down. Make sure you don't actually hit him with your gun, or you'll have to start again.
 
@@ -1772,6 +1965,8 @@ Two more Dog Tags to get. For some reason, the cameras on Tank Hangar 1F respawn
 [I Owe You My Tanks (10)](https://retroachievements.org/achievement/400397)
 _Destroy the tank using only Chaff Grenades, Socom, M9 and Magazines and without using rations on Normal or higher difficulty_
 </pre></big>
+
+**MISSABLE**
 
 Use a chaff grenade at the start to close the distance. With the SOCOM or M9, if you hold B+A in first-person view, then Snake will lock on to the gunner. If you flick upward just a little bit, you should be able to land a headshot. 3 headshots from the SOCOM should bring each gunner down. You can try to run in circles around the tank so that the gunner isn't pointing at you to avoid damage. If you start bleeding, you can hide in the trench to heal (crawl under the floor), but make sure you're careful coming out so you don't get hit again. 
 
@@ -1808,6 +2003,9 @@ There are a whopping 7 cameras in this room. 1 in the southernmost room of the c
 _Defeat the Ninja without taking damage or using weapons of any kind on Normal or higher difficulty_
 </pre></big>
 
+**MISSABLE**
+
+
 This one is probably a little tougher than the other challenges so far. It was for me, at least. Thankfully, there are a couple things we can do to even the odds a little bit.
 
 First of all, even though the achievement prohibits "using" weapons of any kind, you can actually equip them, so long as you don't fire them. You might be wondering what the point of that may be. As it turns out, equipping certain weapons will increase your melee damage. Equipping the SOCOM doubles your punch damage, and equipping the Nikita will give massive power to your rolls and kicks. You can also do a really slow melee whack with the Nikita, but I don't recommend that. The easiest way to take advantage of this is to equip the SOCOM and do a PPK (punch-punch-kick) combo. It does the same amount of damage as a Nikita roll, and is easier to use. If you're really good, you can do the punches with the SOCOM and switch to the Nikita for the kick, but if you can do that reliably you probably don't need my help anyways.
@@ -1842,6 +2040,8 @@ Again, remember to grab the Johnny and Meryl Dog Tags, then get ready to fight M
 [Damn Right I'm Gonna Hit That! (25)](https://retroachievements.org/achievement/400400)
 _Defeat Psycho Mantis without Snake or Meryl taking damage or going prone on Normal or higher difficulty_
 </pre></big>
+
+**MISSABLE**
 
 Note that this achievement doesn't start until the fight proper starts (when Mantis shouts "Blackout!"), so you can punch Meryl to subdue her in the first part if you'd like to avoid taking damage from her shots.
 
@@ -1885,6 +2085,8 @@ Remember to grab the Dog Tag from the guy guarding the PSG-1. Also, before you f
 _Defeat Sniper Wolf in the Underground Passage without missing a shot on Normal or higher difficulty_
 </pre></big>
 
+**MISSABLE**
+
 This one's not bad if you aim deliberately You can take as much damage as you need to from Wolf's shots (assuming you have Rations), so take your time and make sure you have it lined up before you shoot.
 
 Pentazemin last for 30 seconds each, and if you take multiple in a row, it will stack. So, feel free to take a whole bunch as you begin the fight so it doesn't wear off right as you're about to shoot.
@@ -1912,6 +2114,10 @@ Ocelot won't put the time bomb in your gear if you submit to the torture, so we 
 _Reach the Communications Tower A Roof with the time bomb still in your inventory on Normal or higher difficulty_
 </pre></big>
 
+**MISSABLE**
+
+*This achievement is missable if you throw the bomb away early, or if you submit to the torture.*
+
 The timing is a little tight on this one, so I would **highly** recommend making a save before you pick up Snake's gear. Once you pick up Snake's gear, you'll have four minutes to get to the top of Communication Tower A. Thankfully, this timer is paused when you're in the item menu, Codec menu, etc.
 
 We'll ignore all of the cameras and other objectives for now, and just beeline straight for the Communications Tower. After we get this achievement, you can reload an earlier save and submit to the torture if you want, or just go through and get all the cameras and such that we missed.
@@ -1932,6 +2138,10 @@ Once you reach the top floor, go through the zigzag path, and make sure you're f
 [Plop Plop, Fizz Fizz, Oh What a Relief It Is (5)](https://retroachievements.org/achievement/429697)
 _Catch a common cold, then take the cure_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you resist the torture.*
 
 If you submit to the torture on Normal or higher difficulty, Snake will catch a cold from our old friend Johnny. To check if you have a cold, you can call Otacon (141.12), and Snake will sound congested. While he has a cold, Snake will sneeze occasionally, potentially alerting the guards. Snake seems to sneeze more often when pressed against a wall or looking in first-person view, and doesn't seem to sneeze at all when inside a box.
 
@@ -1978,6 +2188,8 @@ After this, head to the Nuke Building and grab the Body Armor (and Medicine, if 
 _Climb Communication Tower A without killing anyone or using rations on Normal or higher difficulty_
 </pre></big>
 
+**MISSABLE**
+
 This one is even simpler if you have the Body Armor equipped. As stated above, your best bet is to throw stun grenades liberally. Throw one, then start cooking another, and release either after a few seconds or when you encounter some enemies. If someone gets in your way, you can quickly punch him and continue. You'll probably take quite a few hits, but with the Body Armor you should have plenty of life to spare.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484969.png">
@@ -1986,6 +2198,8 @@ This one is even simpler if you have the Body Armor equipped. As stated above, y
 [You Rappel Me (10)](https://retroachievements.org/achievement/400404)
 _Rappel down the wall of Communication Tower A without taking damage on Normal or higher difficulty_
 </pre></big>
+
+**MISSABLE**
 
 This one might take a few tries. Basically, what you want to do is jump down as quickly as you can while dodging Liquid's bullets. The most consistent strategy I found was to (as you're rappelling down) veer towards the right do dodge the first round, towards the left to dodge the second round, and then you should be clear to rappel the rest of the way down. Make sure you avoid the steam, though. If you're unlucky, Liquid's third round can hit you while the screen is fading out, so make sure that you've got the achievement before continuing.
 
@@ -2001,7 +2215,10 @@ This one might take a few tries. Basically, what you want to do is jump down as 
 _On the Communication Tower Connecting Bridge, take out the soldiers firing only 3 shots from either the M9 or SOCOM on Normal or higher difficulty_
 </pre></big>
 
-The easiest way to do this is to hang off the side of the bridge and shimmy to get close to the guards, then melee them to take them down in 0 shots. You'll probably need to flip up a few times (taking some damage, likely) along the way. If you do want to try and shoot them, the Thermal Goggles will be very helpful.
+**MISSABLE**
+
+
+The easiest way to do this is to hang off the side of the bridge and shimmy to get close to the guards, then melee them to take them down in 0 shots. You'll probably need to flip up a few times along the way, likely taking some damage. If you do want to try and shoot them, the Thermal Goggles will be very helpful, and the M9 is probably a better option, as it will eventually KO an enemy with only 1 shot.
 
 ---
 |Communication Tower B||
@@ -2020,6 +2237,8 @@ Before you challenge the Hind, make sure that you are full on ammo for the PSG-1
 _Destroy the Hind D without using the Stinger on Normal or higher difficulty_
 </pre></big>
 
+**MISSABLE**
+
 I don't know if I'm missing something, but I found this one to be much harder than the other challenges, including the 25-point ones. I really wouldn't recommend trying it on any difficulty besides Normal.
 
 For this achievement, we'll have to take the Hind down with our bullet weapons. In the first phase, Liquid will fly around the perimeter, frequently taking shots at Snake. For this phase, I recommend you use the PSG-1, as it will be much less useful during the second phase. You should also equip the Thermal Goggles; it will help a lot in aiming for the Hind. Try to lead the Hind a little bit, and then fire shots when it crosses your crosshair. The Hind will have an invincibility period after you damage it enough, so don't just spray wildly, either. A good rule of thumb is to stop shooting whenever Liquid screams or says something. After you do enough damage, Liquid will say "Nice shot!" This is your cue that he's about to launch his first missile attack, which will hit the platform on the south side of the screen. He'll always go east to launch it, so look that way with your rifle and you should hopefully be able to get some shots in.
@@ -2034,6 +2253,9 @@ After the missiles impact, the second phase will start. Liquid will fly below th
 [Before We Get Started, Does Anybody Wanna Get Out? (10)](https://retroachievements.org/achievement/400407)
 _Defeat the invisible men in the elevator without using any weapons on Normal or higher difficulty_
 </pre></big>
+
+**MISSABLE**
+
 
 This one's not bad. You can use the throw/roll to try and knock them into each other, or just use the PPK combo. If you equip the Body Armor, you won't take much damage at all.
 
@@ -2058,6 +2280,9 @@ There are four cameras on this floor. As you exit the room with the elevator, th
 _Defeat Sniper Wolf in the Snow Field with only headshots and without missing a shot on Normal or higher difficulty_
 </pre></big>
 
+**MISSABLE**
+
+
 Again, this one isn't too bad if you take your time. When Wolf is hiding behind a tree, you can estimate where her head will be by looking at her breath in the air. If you lose her, you can use the Stinger to find her - she'll show up as a target. You can open the item window before each shot to make sure it's on target, or see what adjustments you need to make. I wouldn't recommend trying to shoot her while she's running, or even while she's crouching, as it's likely that she might get a shot on you and ruin your aim. Just go for her when she's standing from behind a tree. You'll need to get six headshots to take her down.
 
 This time, the fight can drag on a lot longer, so you might need to space your Pentazemin use so you don't run out. You can use only one or two at a time, when you're ready to line up the shot.
@@ -2068,6 +2293,8 @@ This time, the fight can drag on a lot longer, so you might need to space your P
 [La Femme Nikita (10)](https://retroachievements.org/achievement/400409)
 _Defeat Sniper Wolf in the Snow Field using only the Nikita missile launcher on Normal or higher difficulty_
 </pre></big>
+
+**MISSABLE**
 
 This one is more tedious than difficult. You should launch the missiles crouching from behind the hill on the right side. Keep in mind that the missiles can only go up shallow inclines, so you'll have to go up the hill on the left or right side of the screen to get the missile over to Wolf's side. Finding Wolf can be a little difficult. Usually she will be somewhere on the opposite side (the northwest), but you can use the "ENEMY"  indication on the Nikita to narrow it down. The Nikita has no splash damage to speak of (at least in this case), so you'll have to score a direct hit on Wolf for it to count. Also note that each missile has only a certain amount of fuel, so you're probably going to want to go fast across the battlefield and try to only turn when you need to target Wolf.
 
@@ -2094,6 +2321,8 @@ The Blast Furnace has two Dog Tags and two cameras. The cameras are located on t
 _Defeat the enemies on the cargo elevator in 20 seconds on Normal or higher difficulty_
 </pre></big>
 
+**MISSABLE**
+
 The easiest way to do this is to pull out the FAMAS and start blasting. You can press A+B to run and auto-aim, so it shouldn't be a problem taking these guys down.
 
 Note that the time will continue to tick on the weapon/item menu and the Codec screen, so be careful.
@@ -2113,6 +2342,8 @@ There's a camera in the room between the first and second elevator.
 _Defeat Vulcan Raven without letting him spot you on Normal or higher difficulty_
 </pre></big>
 
+**MISSABLE**
+
 This one requires some patience. Using claymores is going to be your best bet. Start the fight by setting a claymore immediately, and then going south. What Raven does next depends somewhat on what you do, so I wasn't able to find a 100% reliable route to place the claymores, but what worked well for me was placing claymores in the four central intersections. When placing a claymore, try to get it on the edge of the intersection facing in, so it hopefully will blow up if Raven approaches it from any direction. See the image below:
 
 ![](https://i.imgur.com/UxM3ed5.png)
@@ -2127,6 +2358,8 @@ If you need to figure out where Raven is and he's not on the radar, you can pull
 [Becawse I Can (10)](https://retroachievements.org/achievement/400411)
 _Defeat Vulcan Raven using only guns and without using rations on Normal or higher difficulty_
 </pre></big>
+
+**MISSABLE**
 
 Thankfully, this one's very easy due to a [speedrun strategy](https://youtu.be/VB9Rh7gSivY?t=2690) that lets you kill Raven with minimal risk. Note that Raven behaves differently on different difficulties. The easiest way to set this up on Normal is to go to the right end of the second row to the bottom. Raven should be almost at the end of this row, so shoot to draw his attention (if he didn't see you already), and then headshot him down as best as you can.
 
@@ -2170,6 +2403,8 @@ Make sure you go back to the Warehouse to grab the three Dog Tags found there. A
 _Destroy Metal Gear REX without taking damage on Normal or higher difficulty_
 </pre></big>
 
+**MISSABLE**
+
 This one is not as bad as it may seem, especially if you have chaff grenades. See the [Boss Survival section](#metal-gear-rex) for a more detailed strategy, but the gist of it is to keep moving to dodge the missiles, and keep your distance so REX doesn't use any other attacks. If you have chaff grenades, feel free to spam them - they will stop the missiles from locking on to you, letting you shoot your Stingers in peace.
 
 Do note that upon the second phase starting, Liquid will immediately use the machine guns or laser, so head north to dodge those as soon as the cutscene ends.
@@ -2181,12 +2416,16 @@ Do note that upon the second phase starting, Liquid will immediately use the mac
 _Defeat Liquid Snake without taking damage with at least 1:00 remaining on Normal or higher difficulty_
 </pre></big>
 
+**MISSABLE**
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485036.png">
 
 <big><pre>
 [The Pug Life (10)](https://retroachievements.org/achievement/429706)
 _Collect all dog tags on Normal difficulty_
 </pre></big>
+
+**MISSABLE**
 
 This one's a little tougher. First of all, make sure that you grab the Dog Tag by knocking Liquid off at least once during the fight.
 
@@ -2215,6 +2454,8 @@ The final camera in the game is the one that spots Meryl/Otacon in the garage wi
 [Beep Beep, I'm a Jeep (10)](https://retroachievements.org/achievement/400415)
 _Escape from Liquid Snake in the jeep battle, taking damage no more than three times on Normal or higher difficulty_
 </pre></big>
+
+**MISSABLE**
 
 I would highly recommend doing this on Normal - Liquid seems to be a little bit less aggressive with his shots, and you'll get two Rations to heal with (preventing the bleed damage from messing you up).
 
@@ -2523,6 +2764,8 @@ After you reach the codename screen, **make sure you say NO** when the game asks
 _Collect all dog tags on Hard difficulty_
 </pre></big>
 
+**MISSABLE**
+
 
 ## Step 5: Extreme + Rations/Damage | **Total points: 255**
 
@@ -2584,6 +2827,8 @@ Speaking of radar, you can actually turn it on and off at will in the Settings o
 [I Can't Say Goodbye To Yesterday (25)](https://retroachievements.org/achievement/400422)
 _Infiltrate the cargo dock, then find the DARPA Chief without any alerts, weapons or radar on Extreme difficulty_
 </pre></big>
+
+**MISSABLE**
 
 Before you start the game, make sure radar is turned off and Game Over If Discovered is turned on! Make sure that the achievement icon is in the corner at all times. If at any point a guard sees you, just go ahead and continue - the achievement should still be active. 
 
@@ -2664,6 +2909,8 @@ Once you've defeated the Tank, save *immediately* upon entering the Nuke Buildin
 _After reaching the Nuclear Warhead Storage Building, rescue Otacon and meet with Meryl without alerts, weapons (except Nikita) or radar on Extreme difficulty_
 </pre></big>
 
+**MISSABLE**
+
 This achievement poses a few problems for our run as a whole. First, it's more difficult to do the Ninja without damage if you don't have access to the SOCOM and chaff grenades. Second, it's harder to get the Johnny Sasaki Dog Tag (remember, it's missable!) without access to the M9. To solve these problems, you could either use the ninja's jump-baiting strategy from the Normal run (or loop him with the Nikita, lol), and KO disguised Meryl with punches. Alternatively, you could just reload your original Nuke Building save and use the easier strategies. I'll leave it up to you.
 
 Nuke Building 1F is a tough stealth section. What worked best for me was crawling up to the big door and waiting for the close guard to go by. Make sure you're not too close to the entrance, as he *can* see you through the opening. Once he passes, head to the shadowy corner south of the lockers on the west wall. Stand in there, facing the elevator. You should be able to see the guy on the second floor. He'll head to the top of the staircase and look in your direction (but hopefully won't see you). Another guard will also come close to you, but won't look in your direction. Once those two have turned, it should be a straight shot to the elevator.
@@ -2730,6 +2977,8 @@ Grab as many of the claymores off the ground as you can (use the Thermal Goggles
 [The Best Is Yet to Come (25)](https://retroachievements.org/achievement/400424)
 _After encountering Sniper Wolf in the Underground Passage, collect the PSG-1 in the Armory and return to the Underground Passage without alerts, weapons or radar on Extreme difficulty_
 </pre></big>
+
+**MISSABLE**
 
 After the cutscene where Sniper Wolf shoots Meryl, before you do anything else, **save before you leave the Underground Passage.** This is our reset point in case something goes wrong. What's more, unless you get the PSG-1 guard's Dog Tag (a little risky), you won't be able to get it after this achievement, so you might want to reset to this point anyway.
 
@@ -2882,7 +3131,9 @@ Our next Extreme achievement begins after entering the Underground Base (specifi
 _Find Metal Gear REX and input all three PAL codes without alerts or radar or using weapons except during rat hunt on Extreme difficulty_
 </pre></big>
 
-This is our final Extreme achievement, and it's probably the hardest of all. First of all, a warning: unlike every other security camera in the game, the two cameras in the control room don't end the game upon discovering you. What this means for us is that getting spotted by the cameras will void the achievement and you'll have to start all over again. Thankfully, there's a pretty easy strategy I found for getting by them.
+**MISSABLE**
+
+This is our final Extreme achievement, and it's probably the hardest of all. First of all, a warning: unlike every other security camera in the game, the two cameras in the control room don't end the game upon discovering you. What this means for us is that getting spotted by the cameras will count as an alert, voiding the achievement. You'll have to start all over again, all the way back from entering the Underground Base for the first time. Thankfully, there's a pretty easy strategy I found for getting by them.
 
 Before we get to that, though, we'll have to get up to the control room. You can kill the four guards in this room to make things quite a bit easier in the long run. Make good use of the noisy floor to lure guards to a specific spot, and then hold them up and choke them out.
 
@@ -2890,9 +3141,9 @@ Once you finish the cutscene with Liquid and Ocelot, head down to kill the rat. 
 
 Once you get back up to the control room, take [this path](https://www.youtube.com/watch?v=49aEk5VVsyY) to avoid the cameras. Basically, get under the camera next to the door, wait for it to point as far north as it can, and then take the bottom path right, then the middle path up to the desks containing the computers. The only spot that either of the cameras can see Snake is right east of the door camera (around the darker line on the floor), and that's only if the camera is pointing east. On the way back, use first-person view to make sure the camera is pointing north before you run back underneath it and then out the door.
 
-After that, it's just a matter of changing the card! We can't use any shots, so the pipes are out - we'll just have to do it the old-fashioned way. In Warehouse North, you can sneak behind the top guy pretty easily to kill him, and then knock on the southern wall of that area to lure the other guy and kill him. After that, head to the Warehouse. In the Warehouse, you can just put the box on immediately after loading in and park yourself halfway into the loading zone. Nobody will bother you, and once the card changes, you can just head straight north a little bit to go back to Warehouse North. After the card changes (you can hold L1 to check without leaving the box), head back to enter it (watch out for the camera!), and then make the long trip to the Blast Furnace.
+After that, it's just a matter of changing the card! We can't use any shots, so the pipes are out - we'll just have to do it the old-fashioned way. In Warehouse North, you can sneak behind the top guy pretty easily to kill him, and then knock on the southern wall of that area to lure the other guy and kill him. After that, head to the Warehouse. In the Warehouse, you can just put the box on immediately after loading in and park yourself halfway into the loading zone. Nobody will bother you, and once the card changes, you can just head straight north a little bit to go back to Warehouse North. After the card changes (you can hold L to check without leaving the box), head back to enter it (watch out for the camera!), and then make the long trip to the Blast Furnace.
 
-In the Blast Furnace, you can hide in the box in the corner to the east of the door and head back through it when the coast is clear. Our friends in Warehouse North and the Underground base have likely respawned by now - to get through the Warehouse North, press up against the wall to see the guy on the bottom floor, and when his back is turned, somersault into him and make a break for the door. The top guy will see you, but probably won't be able to get you if you're quick enough. In the Underground Base, either avoid the guards or kill them again, and input the final card (make sure you watch out for the cameras!). Unless you collected all the Dog Tags along the way, reload your initial Underground Base save and get ready to go back and get them.
+In the Blast Furnace, you can hide in the box in the corner to the east of the door and head back through it when the coast is clear. Our friends in Warehouse North and the Underground Base have likely respawned by now. To get through Warehouse North, press up against the wall to see the guy on the bottom floor, and when his back is turned, somersault into him and make a break for the door. The top guy will see you, but probably won't be able to get you if you're quick enough. In the Underground Base, either avoid the guards or kill them again, and input the final card (make sure you watch out for the cameras!). Unless you collected all the Dog Tags along the way, reload your initial Underground Base save and get ready to go back and get them.
 
 ---
 | Underground Base |       |
@@ -2922,7 +3173,7 @@ If you're at 350 or less (~50 for Liquid, ~100 for Jeep Escape), you should be h
 |--------------|-------|
 | Dog Tags     | 37/37 |
 
-Liquid is a bit harder to do damageless, so take a look at how much damage you have left before you hit 500. You're likely going to want 100 (or close to it, anyways) for the Jeep escape, so as long as you're below 400 after Liquid, you should be fine.
+Liquid is a bit harder to do damageless, so take a look at how much damage you have left before you hit 500. You're likely going to want 100 (or close to it, anyways) for the Jeep Escape, so as long as you're below 400 after Liquid, you should be fine.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485038.png">
 
@@ -2930,6 +3181,8 @@ Liquid is a bit harder to do damageless, so take a look at how much damage you h
 [One Ruff Day (25)](https://retroachievements.org/achievement/400430)
 _Collect all dog tags on Extreme difficulty_
 </pre></big>
+
+**MISSABLE**
 
 Make sure you knock Liquid off once during the fight. Once you pick up Liquid's Dog Tag, this should pop! You can save after picking it up and safely reset if you need to save on damage.
     
@@ -2940,6 +3193,8 @@ Make sure you knock Liquid off once during the fight. Once you pick up Liquid's 
 _Collect all dog tags in the game_
 </pre></big>
 
+**MISSABLE**
+
 If you've picked up all the Dog Tags on the other difficulties, this one should pop too. Congratulations!
 
 ---
@@ -2947,7 +3202,7 @@ If you've picked up all the Dog Tags on the other difficulties, this one should 
 |--------------|-------|
 | Dog Tags     | 37/37 |
 
-The Jeep Escape is a little tough, and you're likely going to want to budget close to a whole health bar for it. Make sure to save right as you enter the parking lot, so you can reset if you die. The instructions in [this video](https://youtu.be/VB9Rh7gSivY?t=3329) provide a strategy for getting through the garage with minimal damage. Head to the left of the barrels and lie on the ground so your feet are about in line with the vertical girder. The guards should stay in the corner they start from, and you should be able to get through with minimal damage.
+The Jeep Escape is a little tough, and you're likely going to want to budget close to a whole health bar for it. Make sure to save right as you enter the parking lot, so you can reset if you die. The instructions in [this video](https://youtu.be/VB9Rh7gSivY?t=3329) provide a strategy for getting through the garage with minimal damage. Head to the left of the barrels and lie on the ground so your feet are about in line with the vertical girder. The guards should stay in the corner they start from, and you should be able to get through this first part with minimal damage.
 
 Before the checkpoints, have Snake aim the gun at around 2 o' clock. This will make it so you're aiming around the guards. You may want to consider just shooting the guards directly instead of shooting the barrels.  Shooting the guards will stun them and prevent them from taking a shot at you, possibly avoiding some damage.
 
@@ -3012,18 +3267,18 @@ The final run of the game will be to get the iconic Big Boss rank. This is the h
 * Radar: Off
 	* Not a requirement for Big Boss, but it is required for the achievement.
 
-If you've made it through all the previous runs, this run should really be no problem for you. I won't give a full, detailed guide on every room, but I'll write down a few notes as I go. If you're having trouble with a specific part, take a look at Wallguy's commentated [Big Boss speedrun](https://youtu.be/VB9Rh7gSivY) to get an idea of a good strategy.
+If you've made it through all the previous runs, this run should really be no problem for you. I won't give a full, detailed guide on every room, but I'll write down a few notes as I go. If you're having trouble with a specific part, take a look at Wallguy's commentated [Big Boss speedrun](https://youtu.be/VB9Rh7gSivY). Some tricks might be too hard to pull off, but you should get an idea of a decent strategy.
 
 ---
 **Beginning-Ocelot**
 
-* Save after you go through the Docks so you don't have to go through that whole thing again.
-* M9 ammo is a little tight. If you need some more after the Guard Rush, there's some in the southeast corner of the Tank Hangar, in the hidden room to the west of the elevator in the Armory, and in Ocelot's boss room.
+* Use the strategy detailed in the Extreme run for the Docks. Save after you go through so you don't have to wait through all that again.
+* M9 ammo is a little tight. If you need some more after the Guard Rush, there's some in the southeast corner of the Tank Hangar, in the hidden room to the west of the elevator in the Armory (use C4), and in Ocelot's boss room.
 * Ocelot might not count as a kill if you take him down lethally, but he's easy enough to take out with the M9 that it probably doesn't matter anyway.
 
 **Tank-Mantis**
 
-* The tank is a little bit of a pain to take out non-lethally on Extreme. Your best bet is to spam claymores on the treads, run circles around the tank and aim an M9 shot when you're able. There's some more M9 ammo in the left side of the trench.
+* The tank is a little bit of a pain to take out non-lethally on Extreme. Your best bet is to spam claymores on the treads, run circles around the tank and aim an M9 shot when the gunner isn't facing you. There's some more M9 ammo in the left side of the trench, if you need it.
 * Feel free to use the trick from [Boss Survival](#ninja) for the Ninja - it won't count as a kill even if you shoot him with the SOCOM.
 * After the Ninja fight, grab some stun grenades from the middle door in the center hallway in Nuke Building B2. You can also find some in Nuke Building B1 in the northeast corner - you can easily grab them once you meet up with Meryl.
 * There's some M9 ammo in the second locker from the bottom on the east side of B1 Nuke Building if you need it for Mantis.
@@ -3034,7 +3289,7 @@ If you've made it through all the previous runs, this run should really be no pr
 * Don't bother going back for the PSG-1 - just grab the PSG1-T from Nuke Building B1.
 	* You can grab some more ammo in the same room as the rifle, in the Caves, and in the Underground Passage.
 * After the torture sequence, grab the Thermal Goggles if you haven't already, and stop by Nuke Building B2 to grab the Body Armor - it will come in handy for the tower climb and the Hind D fight.
-* Unless you've been going out of your way to collect stun grenades, you probably won't have that many for the tower climb. Throw one before you trip the lasers, preferably so it explodes right when the guards walk over it, and then use them as sparingly as you can. If you run out, you can run and gun with the M9 - Snake is decent at aiming up stairs, apparently. If they don't go down, you can either roll or PPK to knock them down, at which point they're neutralized anyways. [You can try and imitate this video](https://youtu.be/oQVRk7vYqIk) if you'd like a strategy for the whole run.
+* Unless you've been going out of your way to collect stun grenades, you probably won't have that many for the tower climb. Throw one before you trip the lasers, preferably so it explodes right when the guards walk over it, and then use them as sparingly as you can. If you run out, you can run and gun with the M9 - Snake is decent at aiming up stairs, apparently. If they don't go down, you can either roll or PPK to knock them down, at which point they're neutralized anyways. [You can try and imitate this video](https://youtu.be/oQVRk7vYqIk) if you'd like a specific strategy for the whole run.
 * Try and save as much health on the rappel and the bridge as you can - we'll need all the health we can get for the Hind D fight.
 * The Hind D without radar is no joke. If you're going to use a Ration, you're probably going to want to use it here. You can try and use the stereo sound to figure out where it is, but the sounds are so loud and back-to-back that I found it to be really confusing. What worked best for me was using the Thermal Goggles during the second phase to try and keep track of it. If you press up against the structure in the middle, you can tilt the C-stick to angle the camera around and get a pretty good view of most of the arena (on the other side, at least). Once the Hind starts exploding, it's a little easier to keep track of it - you can swap the Thermal Goggles out for the Body Armor if you want.
 * For the elevator fight, you can shoot a guard with the M9 and roll into him to neutralize him. Alternatively, you can tank the damage (use the Body Armor) and just aim for headshots. You can refill your M9 ammo on the ground floor.
@@ -3045,7 +3300,7 @@ If you've made it through all the previous runs, this run should really be no pr
 
 * Make sure you have enough PSG1-T ammo before you challenge Raven. Use the [Boss Survival](#vulcan-raven) strategy, and you should be fine.
 * If you're doing the pipe trick for the PAL key, be aware that the guards will wake up sooner than you think. I would save after every PAL key entry just to avoid frustration.
-* The Jeep Escape is much the same as last time. However, **make sure** you explode the barrels instead of shooting the guards to kill them. You can shoot the guards once or twice to prevent them from shooting you if you need to, but make sure you kill them by blowing up the barrels, as it won't count as a kill. On the second checkpoint, you may have to wait for the guy on the right to walk a little bit towards the barrel before you blow it up.
+* The Jeep Escape is much the same as the Extreme run. However, **make sure** you explode the barrels instead of shooting the guards to kill them. You can shoot the guards once or twice to prevent them from shooting you if you need to, but make sure you kill them by blowing up the barrels, as it won't count as a kill. On the second checkpoint, you may have to wait for the guy on the right to walk a little bit towards the barrel before you blow it up.
 * Make sure you get to the results screen and actually get the Big Boss rank before you overwrite your save, just in case you accidentally killed a guard during the Jeep Escape.
 
 
@@ -3101,13 +3356,13 @@ _Complete Boss Survival in 30 minutes on Hard difficulty_
 
 Get ready for a hard one. In Boss Survival mode, you'll face all the major bosses (specifically Ocelot, M1 Tank, Ninja, Mantis, Wolf 1, Hind D, Wolf 2, Raven, Metal Gear REX, and Liquid). What's more, on Hard mode, the bosses will be on Extreme difficulty. WHAT'S MORE, you'll have to do them all in a row with limited resources. Ammo will be somewhat scarce, and you'll have to do them all on 1 health bar with no healing besides a measly Ration you get halfway through (and Mario). ***WHAT'S MORE,*** for some *ungodly* reason the developers decided to **BOOST** the damage done by many boss attacks, so even one single mistake can shred up to half your health bar. This is probably the toughest challenge in the game (at least as far as the combat mechanics go), but with enough practice and the right strategy, you'll be able to get through it.
 
-The first thing I would recommend is trying to go for this on Softcore mode before you try it on Hardcore. Not only does this mean you'll be able to continue instead of losing your progress, you'll also be able to make save states on each boss so you can practice them individually instead of spending hours resetting and listening to how the power of a gun isn't in its "muzzle velocity" or "caliber" (I still don't know what he means by this). Trust me, you're going to want to practice the Liquid fight a few times before you get to it at the end of a 25-minute run when your nerves are high.
+The first thing I would recommend is trying to go for this on Softcore mode before you try it on Hardcore. Not only does this mean you'll be able to continue (from a save state) instead of losing your progress, you'll also be able to make save states on each boss so you can practice them individually instead of spending hours resetting and listening to how the power of a gun isn't in its "muzzle velocity" or "caliber" (I still don't know what he means by this). Trust me, you're going to want to practice the Liquid fight a few times before you get to it at the end of a 25-minute run when your nerves are high.
 
 The second thing I would recommend is not worrying too much about the time limit. As Bumegg94 and Hdot12 note in the comments, the time limit isn't too strict as long as you do the bosses reasonably fast. The fights that can drag on the most if you let them are probably the Sniper Wolf fights and the Raven fight, but there are some strategies that let you finish these fights a lot quicker (especially Raven's). 
 
 The final thing I would recommend is to use a simple trick I call **Menu Aiming**. I don't think I've ever seen anyone do this or talk about it (although I'm sure *someone* definitely has), but I found it to be very helpful, especially during the Sniper Wolf and Raven fights. When aiming with the PSG-1, open your item menu to pause the action and see where your crosshair is relative to your target. Once you close the menu, you can adjust your aim, open the menu again if you need to, and if your crosshair is on your target, close the menu and fire! I found this to be insanely valuable in lining up headshots on Sniper Wolf and Vulcan Raven, and you could maybe use it for the Stinger as well during the Hind D fight, although it's probably not quite as valuable there. There is one caveat, however - while the item/weapon menus are open, the timer **does not stop.** If you use this trick effectively, you shouldn't be losing that much time, but just keep that in mind. Also, if you have an item equipped (like a Ration), it can be easy to accidentally use it, so be careful with your menuing.
 
-One last reminder: you can't pause during this mode unless you use Dolphin's pause, so make sure that's accessible if you want to prepare yourself before fights. Also, make sure you duplicate your control scheme in Controller 1 AND Controller 4 (for the Mantis fight) before you start so you don't have to do it in the middle of the run. It will say USE CONTROLLER IN CONTROLLER SOCKET 1 on a few of the boss fights, but everything will still work perfectly.
+One last reminder: you can't pause during this mode unless you use Dolphin's pause, so make sure that's accessible if you want to prepare yourself before fights. Also, make sure you duplicate your control scheme (use the exact same bindings, or load a preset if you made one) in Controller 1 AND Controller 4 (for the Mantis fight) before you start so you don't have to do it in the middle of the run. It will say USE CONTROLLER IN CONTROLLER SOCKET 1 on a few of the boss fights, but everything will still work perfectly.
 
 [Here is a video](https://www.youtube.com/watch?v=-Kf9z44Aiuo) of my run if you want to see the strategies. To be fair, I don't follow my strategies super well in some parts of that run (specifically Wolf 1 and REX), so take it with a grain of salt. If anything, hopefully it proves that this is achievable even without being perfect at the game!
 
@@ -3115,10 +3370,10 @@ Here are my individual boss strategies:
 
 ### Revolver Ocelot
 * Ocelot is the easiest boss in the game. 3 headshots from the M9 will take him down. I would recommend using the M9 to save your SOCOM ammo for the Ninja fight. You'll have to wait for his invincibility frames anyways, so the slower rate of fire of the M9 doesn't matter too much.
-* When the fight starts, head to the right side of the beam closest to you, and use the L and R buttons to lean and aim a shot on his head while he's lecturing you about how hiding won't help (we'll see about that). There should be a sliver of head visible that you can just barely shoot (or press L+R to stand on your tiptoes and try a different angle).
+* When the fight starts, head to the right side of the beam closest to you, and use the L and R buttons to lean and aim a shot on his head while he's lecturing you about how hiding won't help (we'll see about that). There should be a sliver of head visible that you can just barely shoot, or press L+R to stand on your tiptoes and try a different angle.
 	* If you're quick, you can hit him once before he says "Draw!" but that's probably not necessary.
 * After the first shot, lean out and land another shot on his head. You could also shoot the pipe behind him to distract him with the steam. If you crouch while in first-person view, Ocelot will have a harder time hitting you, letting you line up the second shot.
-* Once you've hit him twice, retreat into the bottom right corner and wait for him to waste the rest of his shots. Try and stand specifically in the bottom right corner of the square on the ground, as it seems that this is the spot he has the most trouble hitting. When he reloads, head north to grab the SOCOM ammo, then line up your third headshot while he's reloading (he should be standing still, making it easy for you. If all goes well, you'll be done in less than 30 seconds.
+* Once you've hit him twice, retreat into the bottom right corner and wait for him to waste the rest of his shots. Try and stand specifically in the bottom right corner of the square on the ground, as it seems that this is the spot he has the most trouble hitting. When he reloads, head north to grab the SOCOM ammo, then line up your third headshot while he's reloading. He should be standing still, making it easy for you. If all goes well, you'll be done in less than 30 seconds.
 	* Make sure you don't skip the SOCOM ammo, as we can use it to get a lot of health back in the Ninja fight. It's definitely worth taking the extra ~10 seconds for Ocelot to shoot the rest of his bullets. There's a second box of SOCOM ammo in the northwest of the room, too, but I don't know that that one is worth the extra trouble.
 * If Ocelot manages to hit you, I would suggest you just reset immediately by running into the C4 in the middle. We're going to need all the health we can get, and it's super easy and quick to reset this fight.
 
@@ -3193,8 +3448,8 @@ Here are my individual boss strategies:
 	* As WilHiteWarrior notes in the comments, in this game you can lock on through walls and then shoot the Stinger around a corner. This will be absolutely essential to defeating the Hind, so make sure to practice this skill. You can also fire the Stinger and then lock on, although this is a little bit less useful.
 	* The Hind will always be north to start with, so grab the Stinger and face north to get your first shot. 
 	* On the right side, there's a box of Stinger ammo and the mode's one and only Ration (on the bottom right, tucked in between the platform and a vent thing). Grab them when you have a chance, but be careful you don't expose yourself to attack.
-* Once Liquid shouts "Nice shot!" for the first time, this is your cue that he's going to the east to fire the first missile volley. Note that he sometimes fires a few bullets after saying "nice shot," so be careful. Eventually, he'll meander to the east side and prepare to launch his missiles. If you're quick you can hit him once before he launches and then twice after he launches. You can launch the second shot a little before the target box appears (count to 5) and then lock on while the missile is in the air.
-	* If Snake is bleeding, you can crouch before the cutscene and the healing will continue to tick during it.
+* Once Liquid shouts "Nice shot!" for the first time, this is your cue that he's going to the east to fire the first missile volley. Note that he sometimes fires a few bullets after saying "nice shot," so be careful. Eventually, he'll meander to the east side and prepare to launch his missiles. If you're quick you can hit him once before he launches and then twice after he launches. You can fire the second shot a little before the target box appears (count to 5) and then lock on while the missile is in the air.
+	* If Snake is bleeding, you can crouch before the "Eat this!" cutscene and the healing will continue to tick during it.
 * Phase 2 is much harder, and is probably the hardest part of the whole mode. Liquid will hide under the edge of the building, then will pop up and start shooting while flying over the top of the building. Once the Hind stats shooting, it's hard to dodge, as it can fly right over top of you, rendering your cover useless. So, we'll have to come up with a different strategy.
 * I cannot emphasize this enough: in this phase, **the best defense is a good offense.** If you hit the Hind with a Stinger, Liquid will back off (sometimes he gets a few shots in first) and go back below the rim of the building. If you can get a good tempo going, you can attack the Hind as soon as it comes up, minimizing your exposure to the Hind's attacks and limiting the damage you take. Conversely, if you play defensively and lose track of the Hind, it can be very hard to determine where it is, and whether it's up or down. What's more, you won't have the jump on the Hind, so if you try and launch a missile, you'll likely take a hit. 
 	* With that in mind, I would just go ahead and equip the Ration, and don't freak out if you take a hit. Try not to, of course, but if you do take a hit just stay calm and stick to the strategy. If you end up using the Ration, it is what it is. If Snake is bleeding, just let him bleed  - don't try to crouch and heal it, as this will give up the tempo and cause more problems. You'll have an opportunity to crouch at the end of the fight anyways.
@@ -3205,7 +3460,7 @@ Here are my individual boss strategies:
 	* You could also track the Hind by looking at the Stinger lock-on boxes, but this makes it a little bit harder to get a shot off quickly.
 * Step 2: After unequipping the Stinger, immediately run and put some cover between you and the Hind. This will probably be the structure in the middle of the roof. This lets you avoid the gunfire from the Hind.
 	* Usually the Hind will back off and go back down when you hit it with the Stinger (it might shoot a few rounds first), but sometimes it does something weird, like flying across the roof, in which case you might take a hit.
-* Step 3: Once you're in cover, equip the Stinger again and start tracking the Hind all over again.
+* Step 3: Once you're in cover, equip the Stinger again and start tracking the Hind.
 	* You could wait to hear the Hind going back down (the audio cue is slightly different) before equipping the Stinger, just in case the Hind does something weird like I described above. The problem with this is that the Hind will sometimes go down and then pretty much immediately come back up, at which point you don't have the jump on it anymore. What's more, for some reason the ascending/zooming noise will often play over and over again, making it really confusing to figure out what's happening. In any case, I think keeping the tempo going is more valuable, so I usually equip the Stinger right away when I'm in cover. That being said, if you lose your tempo and need to know when to pull the Stinger out, listening for the descending audio cue is probably your best bet
 * Rinse and repeat these three steps, and hopefully you should take the Hind down without too much damage. Unfortunately, there's no cheesing your way out of this one, so make sure you practice this fight a lot before you attempt your full run.
 * The last thing I would recommend is keeping an eye on your Stinger ammo count. It's very easy to run out and not realize until you try to fire and nothing comes out. The Stinger ammo on the right side will respawn for you, so grab it when you can.
@@ -3237,7 +3492,7 @@ Here are my individual boss strategies:
 	* Don't even pick up the Nikita. It's useless even if you're trying to do this fight legit, and it just makes switching to the Stinger more annoying for the REX fight.
 * Once you get to the corner, you'll have 10-15 seconds before Raven comes into your sights. Equip your PSG-1 (or PSG1-T), pop a Pentazemin (assuming you have one), and aim at the poster on the opposite wall, a little above and to the right of the small line's corner. See [this part](https://youtu.be/-Kf9z44Aiuo?t=1068) of my video for the precise location.
 	* Note that I have a texture pack installed, so your poster may look slightly different. The area should be about the same, though.
-* When Raven turns the corner, use Menu Aiming to zero in on his head, then fire. Now we're going to have to start timing our shots. If you don't time them, Raven will likely get close enough to damage you, which will also throw your aim off if he doesn't kill you outright. We can prevent this by firing at him while he's lurching forward to stop him dead in his tracks. I do this by using Menu Aiming to sort of slow things down. Open the menu several times in succession, and if you catch him while he's moving forward, take the shot to stop him. If you do this just a few times, you should be able to take him down without receiving any damage! There's quite a bit of leeway, even - see [this separate video](https://youtu.be/v7epL4tgrb8) in which I don't do a very good job at stopping him from advancing and still make it through without damage.
+* When Raven turns the corner, use Menu Aiming to zero in on his head, then fire. Now we're going to have to start timing our shots. If you don't time them, Raven will likely get close enough to damage you, which will also throw your aim off if he doesn't kill you outright. We can prevent this by firing at him while he's lurching forward to stop him dead in his tracks. I do this by using Menu Aiming to sort of slow things down. Open the menu several times in succession, and if you catch him while he's moving forward, take the shot to stop him. If you interrupt him just a few times, you should be able to take him down without receiving any damage! There's quite a bit of leeway, even - see [this separate video](https://youtu.be/v7epL4tgrb8) in which I don't do a very good job at stopping him from advancing and still make it through without damage.
 * You might notice that I don't equip the Ration I have in my inventory in either of those clips. [Here's](https://youtu.be/DdrE68y9f4k?t=10) a video that I believe explains my rationale.
 	* In all seriousness, if you still have the Ration you should probably equip it just in case. Just make sure you take your time with your menuing so you don't accidentally eat it. 
 * If you really want to do Raven the old-fashioned way (or you somehow completely ran out of sniper ammo), your best bet is probably to follow [this route](https://i.imgur.com/JeurNCG.png) courtesy of [GameFAQs user TLeHn](https://gamefaqs.gamespot.com/boards/589712-metal-gear-solid-the-twin-snakes/70539867). Note that this route assumes you grabbed the extra 4 claymores from the Tank fight. If you didn't, I guess you'll have to improvise.
