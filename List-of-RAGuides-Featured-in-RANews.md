@@ -77,3 +77,9 @@ You can also find an on-site hub containing all games [here.](https://retroachie
 |[September (146)](https://news.retroachievements.org/issues/2024-09/)|[Swingerz Golf](https://retroachievements.org/game/25477)|[RANews](https://news.retroachievements.org/issues/2024-09/raguide.html)|[RAGuide](Swingerz-Golf)
 |[October (147)](https://news.retroachievements.org/issues/2024-10/)|[Paper Mario: The Thousand-Year Door](https://retroachievements.org/game/4000)|[RANews](https://news.retroachievements.org/issues/2024-10/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Paper-Mario:-The-Thousand%E2%80%90Year-Door-(GameCube))
 |[November (148)](https://news.retroachievements.org/issues/2024-11/)|[Eternal Darkness: Sanity's Requiem](https://retroachievements.org/game/8492)|[RANews](https://news.retroachievements.org/issues/2024-11/raguide.html)|[RAGuide](Eternal-Darkness-(GameCube))
+|[December (149)](https://news.retroachievements.org/issues/2024-12/)|[The Legend of Zelda: The Wind Waker](https://retroachievements.org/game/9190)|[RANews](https://news.retroachievements.org/issues/2024-12/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/The-Legend-of-Zelda:-Wind-Waker-(GameCube))
+
+# 2025
+|Month (Issue)|Game|News Article|Current Guide|
+|:---|:---|:---|:---|
+|[January](https://news.retroachievements.org/issues/2025-01/)|[Red Dead Revolver](https://retroachievements.org/game/11094)|[RANews](https://news.retroachievements.org/issues/2025-01/raguide.html)|[RAGuide](https://github.com/RetroAchievements/guides/wiki/Red-Dead-Revolver-(PlayStation-2))
