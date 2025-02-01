@@ -1207,18 +1207,82 @@ After that, you'll be prompted to save the game. For some reason the game has Ba
 
 ## 4.6) Kislev | **Total points: 86**
 
-Lot's of things to do here.
+Lot's of things to do here. Ten minutes of cutscenes later, Fei will be in the joint, ready to receive his "baptism". Take this opportunity to remove Fei's EtherDoubler, as you won't need it here, and equip your strongest defensive equipment. Mine was an **[Iron Mail]**. Equip whatever else you wish. I had 2x Speed Rings.
 
+The Baptismal Ceremony consists of 5 bosses, one of which you cannot win, so there's really only 4 bosses. There isn't much of a strategy when fighting them, just hit them with your strongest Deathblows, and heal if needed. For completion sake, here's how much HP they each have:
 
-    
+- Boss 1 - Leonardo: 500 HP
+- Boss 2 - Heinrich: 500 HP
+- Boss 3 - Vargas: 500 HP
+- Boss 4 - Suzarn: 800 HP
+- Boss 5 - Rico: 9999 HP (cannot be killed) - just keep defending until he kills you.
+
+After Rico punches you into a coma, you'll get...
+   
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140058.png">
 
 <big><pre>
-
 [It's Not Your Khakis (3)](https://retroachievements.org/achievement/119510)
 _Become A Rank in Nortune fight blocks_
 </pre></big>
 
+_____
+
+After a while you'll regain control of Fei. [Jailhouse Rock (5)](https://retroachievements.org/achievement/119514) tracks 22 items in this section, which extends for quite a while, but there are more items in total than that. Just stick to Shotgunnova's guide and you'll be fine.
+
+**IMPORTANT**: in the rooftop of your prison quarters, in the other side of the train tracks, there will be a dog barking and a prison guard walking around. Talk to the guard and he'll offer you to buy **[Dog Food]** that you can feed the dog with. Buy it (it's 5 G) but **DO NOT FEED THE DOG WITH IT**. The Dog Food is tracked for the Jailhouse Rock achievement, and if you feed the dog with it, you'll lose the item. Don't worry if you already fed the dog, though, as you can always buy more from the guard. Just make sure you proceed with the story with the Dog Food in your inventory.
+
+![2025-02-01T15-10-02Z](https://github.com/user-attachments/assets/a0c1d96d-d56d-4641-9c29-6edf86474af2)
+
+To proceed with the story, go to the bar and talk to Hammer. He sells good equipment. Buy 2x Metal Helmets and 2x Metal Vests. Also buy a few **Mentsols** (IMPORTANT). Ten should be fine. 
+
+Attempt to leave the city then go back to the bar. Watch the cutscenes there, then go back to your prison chambers, where you'll reunite with Citan, who is a prison doctor now. He will attempt to remove your bomb collar. You can save before he attempts it. It doesn't matter if he succeeds or not, as this isn't tracked by any achievement, but if he succeeds, Hammer will buy it for up to 5000 G (if you're rank A in the Prison Baptismal). So do whatever you want.
+
+More cutscenes will unfold and you'll be in your prison chamber. Go upstairs and Hammer will tell you that he's enrolled you in the gear battle championship. You can now leave the prison block and go to the gear battle arena (Imperial Capital C Block. Recreation & Battle Arena). Save your game, talk to Rue and tell her that you're ready. If that's your first time playing the Gear Battle minigame, play through the tutorial first.
+
+Once you're ready, you may start your first battle against Ganador. Just keep your distance, don't get greedy and don't overuse Ether Attacks, or else your gear will overheat and you'll lose health. After a while, a cutscene will unfold, and Weltall will explode.
+
+After you regain control of Fei, go back to the Battle Arena, win your 2 fights for the day, return to your chambers and sleep. Do the same in the next day, and win another 2 fights and go to sleep. In the next morning, Rico will come to talk to you about the mysterious murders that have been happening in the sewers, so you, Citan and Rico will have to go down there to investigate.
+
+### 4.6.1) The Sewers of Kislev
+
+Everyone's favorite part! Not really. This place is horrible, and it has enemies that hit really hard. Take this opportunity to gain a few levels (remember to try to get as much Ether and EP as possible with Fei as you level up) and to learn Rico's deathblows (and even Citan, if you haven't learned any of his yet).
+
+**PRO TIP**: in the first area of the Sewers, you'll run into a bug-like creature called 'Armor Wasp'. This fella has a move that lowers your ATK so that you'll hit for only 1 HP. This is the PERFECT opportunity to learn deathblows, as you'll be able to attack as much as you want without killing the enemy. So if you're trying to learn all of Rico's deathblows, run into a battle with them, and let them use this attack on Rico. You'll know your Atk is down when the message Atk DOWN" appears on screen (you don't say).
+
+![2025-02-01T17-11-39Z](https://github.com/user-attachments/assets/575a5fd6-1dcf-4df9-9f44-ff56d5144229)
+
+Then just keep defending with Fei and Citan and getting move experience with Rico. According to Fidormula's deathblow learning guide, a base Rico will need 37 TTSTT, 30 XX and 13 TSTTT to learn all of his level 6 deathblows. Maybe equip 2x Speed Shoes on Rico to speed this process a little bit. After a while, voilá:
+
+![2025-02-01T17-17-30Z](https://github.com/user-attachments/assets/2e278d05-f4c8-4887-b4c4-9a78676fd731)
+
+Remember you can always simply leave the sewers and save and go to sleep to recover all your HP.
+
+____
+
+This place can be quite the maze, so I'll refer you to Shotgunnova's excellent map, which has all 13 item locations (marked from A to M) and places you need to check (marked with X in the max): https://img.photobucket.com/albums/v242/Shotgunnova/xenogears_nortune.png
+
+I'll also leave here all enemy formations I could find in the sewers (EXP given considers a party of three characters). Some enemies start the battle not in full HP, and some of them can heal themselves to full HP.
+
+First Area:
+- 4x Hobgob = 60 HP each (653 EXP per character)
+- 2x Armor Wasp = 77 HP each (586 EXP per character)
+- 1x Armor Wasp = 77 HP (586 EXP per character) - for some reason a single Armor Wasp gives the same EXP as 2x Armor Wasp.
+- 2x Acid Frog = 120 HP/150 HP each (590 EXP per character) - they may call more Acid Frogs if you don't kill them quick.
+
+Second Area:
+- 1x Rotten Sod = 650 HP (1827 EXP per character) - counters deathblows by absorbing HP. Can put your characters to sleep.
+- 4x Acid Frog = 120 HP/150 HP each; 1x Mullet = 416 HP (2156 EXP per character)
+- 2x Mullet = 416 HP each (1952 EXP per character)
+- 2x Acid Frog = 120 HP/150 HP each (590 EXP per character) - they may call more Acid Frogs if you don't kill them quick.
+
+Second Area after door:
+- 3x Batrat = 150 HP (1799 EXP per character) - can cause confusion on your characters.
+- 1x Rotten Sod = 650 HP (1827 EXP per character) - counters deathblows by absorbing HP. Can put your characters to sleep.
+- 4x Acid Frog = 120 HP (total health 150); 1x Mullet = 416 HP (2156 EXP per character)
+- 2x Mullet = 416 HP (1952 EXP per character)
+
+Save your game before you fight the boss. **Equip one of your characters, but preferably Citan or Fei, with a Cool Shade (IMPORTANT)**. Also, make sure you have some Mentsols on your inventory. If not, go back to your dormitory and buy a few from Hammer. The reason we need the Cool Shade and the Mentsols is because they heal Confusion status. When characters are confused, they may use Ether attacks randomly, which will block...
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138867.png">
 
@@ -1226,6 +1290,42 @@ _Become A Rank in Nortune fight blocks_
 [De Natura Sonoris (5)](https://retroachievements.org/achievement/119511)
 _Defeat Redrum in the Sewers without using ether abilities or deathblow combos._
 </pre></big>
+
+At the start of the battle, Redrum will use Gel/Confusion, which causes confusion on 1 or 2 characters. Confused characters may use eventually use Ether Attacks, which will lock this achievement. That's why we equipped the Cool Shade, which blocks Confusion effect, and why we stocked up on Mentsols, which cure confusion effect.
+
+So, here's the strategy:
+
+Redrum = 4242 HP (17475 EXP per character).
+- Round 1: use Mentsols on whoever is confused.
+- Rounds 2 on: simply ravish him with your most powerful deathblows. Here's how much damage I was dealing per deathblow with my party:
+
+Fei (lvl 38, 46 attack): minimum 333 per Ryujin (STX) - without counting the S and T damage, averaging 400+ per round.
+
+Citan (lvl 35, 46 attack): minimum 296 per Renken (TSX) - without counting the T and S damage, averaging 380 per round.
+
+Rico (lvl 33, 50 attack): minimum 330 per Fire Bomb (TSX) - without counting the T and S damage, averaging 400+ per round.
+
+After a while he may start using 'Murder' on your characters, which will kill one of your characters and steal all their HP. You may revive them with items but I don't even bother. I just keep piling deathblows after deathblows until he's gone. It is helpful to have a calculator nearby to check how close he is to dying and maybe define if you want to revive a dead character or just go all in. This isn't a hard battle.
+
+____
+
+After a few cutscenes you'll be outside the sewer entrance. Go back to your dormitory and talk to Rico. Then you'll be back to your normal routine of going to the battle arena and fighting enemies there. If you want to, now that Fei's alone, you can go back to the sewers and demolish enemies there to receive massive amounts of EXP.
+
+### 4.6.2) Earning your freedom
+
+Save your game once you're ready to proceed. Go to the battle arena and beat 3 opponents. Then Hammer will congratulate you and ask you to save the game (maybe a boss is incoming?). After you exit the battle arena, some cutscenes will unfold and you'll end up fighting Wiseman. Doesn't matter if you kill him or not (it's one of _those_ battles).
+
+You'll regain control of Fei in your dormitory. Go to the battle arena and fight your last opponent, which is Rico. Beating him will award you...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142117.png">
+
+<big><pre>
+[Escape is Just the Beginning (5)](https://retroachievements.org/achievement/129075)
+_Win your freedom from the Kislev Prison._
+</pre></big>
+
+
+
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138855.png">
@@ -1368,12 +1468,6 @@ _Obtain every item in Bledavik._
     
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142117.png">
-
-<big><pre>
-[Escape is Just the Beginning (5)](https://retroachievements.org/achievement/129075)
-_Win your freedom from the Kislev Prison._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141955.png">
