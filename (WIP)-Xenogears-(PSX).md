@@ -1120,8 +1120,16 @@ Let's break down both parts.
 
 - Part 1
 
-1. Go all the way to the left until you cannot anymore.
-2. Start going up, making sure to stop if the enemy that is going in circles gets close to you.
+1. Go all the way to the left until you cannot anymore. As long as you stay in the left edge of the area, the bullets won't hit you. Therefore, your only concern are the enemies that roam around.
+2. Start going up, making sure to stop if the enemy that is going in circles gets close to you. Below are two safe spots you can stay on without being hit:
+
+Spot | Image |
+-- | -- |
+Slightly below the first enemy that goes left and right | ![2025-02-01T01-35-18Z](https://github.com/user-attachments/assets/2c0175ff-8456-44fb-96dd-6462e4b2e66a) |
+Between the two enemies that go left and right |  |
+![Uploading 2025-02-01T01-36-54Z.png…]()
+
+
 
 That's it, surprisingly.
 
@@ -1130,7 +1138,9 @@ That's it, surprisingly.
 1. Go all the way to the right until you cannot anymore.
 2. Slowly start going up and stop once the enemy starts shooting the ground to the left of you. Don't worry, he will never actually hit you here.
 3. To proceed, you'll have two obstacles: dodging the enemy that is going back and forth in front of you, and dodging the bullets the ship will shoot once you start proceeding.
-3.1. To avoid the enemy, wait until he's going left and then go up. This way the next time he comes on screen he'll not hit you.
+3.1. To avoid the enemy, wait unt
+
+il he's going left and then go up. This way the next time he comes on screen he'll not hit you.
 3.2. To avoid the bullets, this part is trickier. As you stand still, you may notice that the Flagship oscillates back and forth (left and right). What you want to do is to go up as soon as it starts going left. This way the bullets will not hit you as you go up.
 
 You may have to wait a few cycles until 3.1 and 3.2 happen at the same time, but I managed to do it consistently.
