@@ -1121,98 +1121,46 @@ Let's break down both parts.
 - Part 1
 
 1. Go all the way to the left until you cannot anymore. As long as you stay in the left edge of the area, the bullets won't hit you. Therefore, your only concern are the enemies that roam around.
-2. Start going up, making sure to stop if the enemy that is going in circles gets close to you. Below are two safe spots you can stay on without being hit:
+2. Start going up, making sure to stop if the enemy that is going in circles gets close to you. Below are two safe spots you can stay on without engaging any of the enemies:
 
 Spot | Image |
 -- | -- |
 Slightly below the first enemy that goes left and right | ![2025-02-01T01-35-18Z](https://github.com/user-attachments/assets/2c0175ff-8456-44fb-96dd-6462e4b2e66a) |
-Between the two enemies that go left and right |  |
-![Uploading 2025-02-01T01-36-54Z.png…]()
+Between the two enemies that go left and right | ![2025-02-01T01-36-52Z](https://github.com/user-attachments/assets/4e3c422c-5ba7-4249-8d45-37c2d9faba25) |
 
+Once you're past the third enemy, just keep heading up until the next cutscene starts.
 
+Here's footage of me practicing this part with ease. The only two times (out of eleven) I got caught happened for lack of attention, rather than a problem with the strategy.
 
-That's it, surprisingly.
+https://youtu.be/XrpMUmhtxvM
 
 - Part 2
 
-1. Go all the way to the right until you cannot anymore.
-2. Slowly start going up and stop once the enemy starts shooting the ground to the left of you. Don't worry, he will never actually hit you here.
-3. To proceed, you'll have two obstacles: dodging the enemy that is going back and forth in front of you, and dodging the bullets the ship will shoot once you start proceeding.
-3.1. To avoid the enemy, wait unt
+I tried for hours coming up with a strategy that is easily and reliable for this part, but that's tough. Sometimes the Flagship will simply shoot a superfast bullet and hit you with it.
 
-il he's going left and then go up. This way the next time he comes on screen he'll not hit you.
-3.2. To avoid the bullets, this part is trickier. As you stand still, you may notice that the Flagship oscillates back and forth (left and right). What you want to do is to go up as soon as it starts going left. This way the bullets will not hit you as you go up.
+Despite that, best I came up with is the following strategy, that gave me a 6/7 success rate.
 
-You may have to wait a few cycles until 3.1 and 3.2 happen at the same time, but I managed to do it consistently.
+Instructions | Image |
+-- | -- |
+1.Go right until you are betweeen the two last landmines that are up ahead (highlighted in the image). The last landmine is barely visible here | ![2025-02-01T01-55-40Z_highlight](https://github.com/user-attachments/assets/25dd18d8-3971-405a-a12c-5ea038a8aca8) |
+2.Slowly start going up until the Flagship starts shooting the ground to the left of you. Don't worry, he will never actually hit you here. | ![2025-02-01T00-50-46Z](https://github.com/user-attachments/assets/4a822d43-f6e4-41a4-9936-f8feab7d0b20) |
+3.Wait until the enemy that is patrolling the area in circles is entering the screen (from left to right) then go up. This is necessary so that you don't bump him as you proceed | ![2025-02-01T00-50-51Z_arrows](https://github.com/user-attachments/assets/2229727a-a1cb-4361-9eb6-d22c0506cd90) |
+4.As soon as you reach the height of the first landmine to the left, switch directions to ↗ (NW) and just keep going. You can keep pressing ↗ until the end of this section | ![2025-02-01T02-20-08Z_arrows](https://github.com/user-attachments/assets/ab49d50f-8ec6-48ad-b2a2-9df4a02d4d83) |
 
+**IMPORTANT**: once you're past the Kefeinzel a textbox will appear. Be sure to mash X as fast as you can, as the ship can, AND WILL, still shoot you while you're reading the text if you take too long.
 
+![2025-01-29T02-02-04Z](https://github.com/user-attachments/assets/bb0f8858-a3d9-41dd-a93f-6da914a4533b)
 
+Here's footage of me practicing this part with 6/7 success rate using this strategy: https://youtu.be/d77sC1sEwFw
 
+Practice both parts with save states until you're comfortable before trying it hardcore. Before you know it, you'll get it.
 
+**IMPORTANT 2**: make sure to have full EP before you finish this part. You'll need it for the next two bosses.
+_____
 
+After this part you'll fight two bosses, the first of which is Main Gun (1800 HP) + 2 Small Guns (590 HP each), and the second of which is Dora (3000 HP). Below you'll find the absolute minimum damage a Fei with an EtherDoubler will deal per Guided Shot, considering the no-upgrade-challenge.
 
-
-
-
-
-
-
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/user/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/user/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
-<!--table
-	{mso-displayed-decimal-separator:"\,";
-	mso-displayed-thousand-separator:"\.";}
-@page
-	{margin:.79in .51in .79in .51in;
-	mso-header-margin:.31in;
-	mso-footer-margin:.31in;}
-tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
-	mso-ignore:padding;
-	color:black;
-	font-size:11.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:Calibri, sans-serif;
-	mso-font-charset:0;
-	mso-number-format:General;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	mso-protection:locked visible;
-	white-space:nowrap;
-	mso-rotate:0;}
--->
-</style>
-</head>
-
-<body link="#0563C1" vlink="#954F72">
-
-
-Ether | Main Gun (1800 HP) | Dora (3000 HP)
+Ether | Main Gun (1800 HP) / Small Gun (590 HP) | Dora (3000 HP)
 -- | -- | --
 20 | 460 | 300
 21 | 485 | 325
@@ -1226,12 +1174,25 @@ Ether | Main Gun (1800 HP) | Dora (3000 HP)
 29 | 685 | 525
 30 | 710 | 550
 
+Weltall should have 3x MagneticCoats and Fei should have an EtherDoubler and whatever else you want.
 
+First Boss:  **Main Gun, 2x Small Guns**
+The only one you need to kill is Main Gun, which, luckily, will take 6 turns until he can attack, at which point he will hit Fei for 400 HP.
+However, the Small Guns will attack every round, dealing over 200 damage, and they rarely miss their attacks, even if you have 3x MagneticCoats.
+At the same time, a 26 Ether Fei (and even a 25 one, if you're lucky) will kill Main Gun in 3 Guided Shots, and the Small Guns in 1 Guided Shot each. This means you can:
+ - Booster + 3x Guided Shots on Main Gun, ignoring the Small Guns.
+ - Booster + Kill the first Small Gun + Kill the second Small Gun + 2 Guided Shots on Main Gun + 1 Rosesol S (you'll want to reach the next boss with as much EP as possible) + 1 Guided Shot on Main Gun.
 
-</body>
+A Boostered up Fei is much faster than the Main Gun, which means you can attack several times during the 6 turns the Main Gun takes to attack.
 
-</html>
+If your Ether is low enough so that you'll kill Main Gun in 4 rounds, and the Small Guns in 2 rounds each, the same strategies above will also work, but with extra turns. You'll take quite a bit more damage, though.
 
+Second Boss:  **Dora**
+This time you'll have 2 Pirates to help you. Normally, this boss has a gimmick, where you'll have to attack him 9 times before you're able to do physical damage to him (a message will appear: Head cover broken, Def DOWN). However, in a no-gear-upgrade challenge, you'll start damaging him immediately with Guided Shots. So here's the strategy:
+ - Fei: Booster + Guided Shots + Rosesol S if you need.
+ - Pirate 1: until Dora's guard is broken, attack with Triangle. Then use X.
+ - Pirate 2: same as above.
+At some point Dora will pick up one or two Pirates and hit you with them. They'll hit for quite a lot (over 500 HP), but the MagneticCoats will work wonders here, and he'll miss a lot. In the unlikely event that Fei dies, you can still continue the battle with the Pirates, which will deal around 140 damage per X attack.
 
 20 minutes of cutscenes later you'll get...
 
@@ -1242,9 +1203,11 @@ Ether | Main Gun (1800 HP) | Dora (3000 HP)
 _Survive your encounter with the Demon of Elru._
 </pre></big>
 
-After that, you'll be prompted to save the game. For some reason the game has Bart and Citan as your characters now, so take this last chance to remove all of Bart's equipment.
+After that, you'll be prompted to save the game. For some reason the game has Bart and Citan as your characters now, so take this last chance to remove all of Bart's and Citan's equipment.
 
 ## 4.6) Kislev | **Total points: 86**
+
+Lot's of things to do here.
 
 
     
