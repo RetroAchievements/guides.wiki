@@ -1324,16 +1324,144 @@ You'll regain control of Fei in your dormitory. Go to the battle arena and fight
 _Win your freedom from the Kislev Prison._
 </pre></big>
 
+After the cutscenes, go to Central District - Kislev's Kaiser Govt. building. Follow Shotgunnova's guide for item locations. You should get items 13 to 16 here.
 
+**IMPORTANT**: once you get to control Fei, Citan and Rico inside the Kaiser's Wife's chambers, equip 3x MagneticCoats to Stier, and equip Stier however you like. This will be your only chance to prepare him for a boss battle we'll fight in a few hours. Be sure to pick up the Momento Locket here. It's your one and only chance. Also, by equipping the MagneticCoats to Stier, we'll be stealing the Frame HP50 he comes equipped with, which we may make good use in a few hours...
 
+Outside, Rico will be taken by the police and you'll regain control of Fei and Citan. Go upstairs to the room where the Kaiser was playing organ and inspect his Metronome. It's time for us to get the dreaded...
 
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138855.png">
 
 <big><pre>
 [Rhythm Master (25)](https://retroachievements.org/achievement/119512)
 _Finish the Metronome minigame 40 times in a row._
 </pre></big>
+
+Basically the metronome will swing from left to right and your job is to make it stop right in the middle. THere are no shortcuts or easy way out, the only way to do it is to get good. After a while playing it you'll find what works best for you as far as timing goes. For me I listen to 2 Clicks then press X. So it's:
+
+- Click ... Click . X
+- Click ... Click . X
+- Click ... Click . X
+
+And so on. This might take a while.
+
+Revisiting this achievement one year later to write this guide, I was able to get 25 in a row after a few minutes of practice with the Click... Click. X approach. So be strong and keep going.
+
+_____
+
+You'll automatically go to Imperial Capital A Block and Hammer will approach you. After you regain control, drop down by the chimney so you can open a save point here. Outside, go to eastern end of the town and talk to Big Joe. Let him scam you for 5000 G. Yeah, you heard it right. You NEED to get scammed by him in order to get [Can't Stop The Music](https://retroachievements.org/achievement/119513).
+
+**IMPORTANT**: to proceed with the story, you need to go to D Block, where you'll be approached by three of Rico's goons shortly after entering the town. However, once you do this, **you'll never be able to return to Central District again!** So if you did not complete the Metronome minigame yet and if you did not pick the items in Central District yet (except the Momento Locket, which you already cannot get anymore if you lost your chance, as explained above), **refrain from entering D Block!**
+
+Anyway, once you're ready, go to D Block, talk to Rico's goons and learn about your new mission. We need to prison break Rico (and rescue Weltall)!
+
+To proceed with the story, you need to sleep in your room. But you can take your time and go level up in the sewers if you want to.
+
+By the way, I just made a test here and gave the dog food to the dog and the item tracker of Jailhouse Rock did not go down at this stage. So maybe after a while the game recognizes that you definitely got the dog food and stops tracking it? Anyway, just make sure you have 16/22 items here and you'll be fine.
+
+Go to sleep, wake up, go outside and climb up the ladder just outside the prison dormitory. Jump up the boxes and talk to the Amazoness up the watchtower. Jump on top of the train and then jump over the train cars as they detach. You'll soon be in the Battle Arena Ventilation Shaft.
+
+There are six items here, **but none of them are tracked for Jailhouse Break, so don't freak out if the counter does not update after you pick them.** Be sure to pick them all, though, especially the Beam Coat and the Frame HP 30.
+
+Jump up and go to the West ventilation duct. Then go South til the end of the corridor, East and enter the door North. Enter the ventilation duct West. Continue West down the slope and go South on the bifurcation, then enter the door East. Then it's pretty much linear from here.
+
+Below are the battle formations I found (EXP based on a 2 character party).
+
+- 2x Batrat = 150 HP (1799 EXP per character) - can cause confusion on your characters.
+- 2x Mechanic = 333 HP (850 EXP per character)
+- 4x Hobgob = 60 HP each (980 EXP per character)
+- 2x Swordsman = 140 HP each (1692 EXP per character)
+- 3x Swordsman = 140 HP each (2538 EXP per character)
+- 4x Swordsman = three of them will have 140 HP each, one will have 190 HP (2538 EXP per character) - same EXP as 3x Swordsman for some reason. Possibly only fought when you pick up the 'Minigear' item.
+
+At the end of this area, you will find yourself in a gear hangar, where you'll reunite with Weltall. It's time to prepare for the next 5 boss battles, the first 4 of which you'll fight as Fei alone.
+
+As per usual, your only means of damaging foes will be your Guided Shot. Now that you have the Power Magic, your damage will almost double. Unless you are MASSIVELY overleveled, like I was the first time I played this section (level 50, 43 Ether), you won't be able to one-shot, but that's not a big deal, as the first 4 battles will be one-on-one and you can comfortably kill all bosses in two Guided Shots.
+
+Now that I revisited the challenge to write this guide, I'm at level 38 with 27 Ether, and I beat this part first try with no trouble.
+
+Equip Fei with the EtherDoubler, Ether Stone (if you have it) and Step Shoes (for the boost in Evade).
+As for equipping Weltall, there are two approaches:
+1. Power Magic, Frame HP50 (which you stole from Stier, remember?), Resp Circuit (can be bought in the automated Gear Shop in the dock) - this setup is recommended by XenoManx in his guide.
+2. Power Magic, MagneticCoat, Resp Circuit - what I used.
+
+Approach 1 makes up for the lack of Gear Response by having the Frame HP50, which will heal 900 HP when used.
+Approach 2 makes up for the lack of healing by having a MagneticCoat, which will help you evade getting hit by the bosses.
+
+I personally prefer Approach 2, as I find that Swordknight R is very likely to kill you without a MagneticCoat, as he hits really hard, enough to surpass how much you're able to heal. Also, I've had much more success with Approach 2 than with 1. I had to try dozens of times until I was successful with Approach 1. Anyway, pick whichever you prefer.
+
+Below you'll find our trusty Ether to Guided Shot table, assuming Fei is wearing an EtherDoubler and Weltall has a Power Magic.
+
+Ether | Rankar (800 HP) | Aegisknight R (1600 HP) | Swordknight R (1800 HP) | Clawknight R (1500 HP) | Wandknight R (1800 HP) | Hecht (7500 HP)
+-- | -- | -- | -- | -- | -- | --
+20 | 780 | 820 | 820 | 820 | 820 | 660
+21 | 825 | 865 | 865 | 865 | 865 | 705
+22 | 870 | 910 | 910 | 910 | 910 | 750
+23 | 915 | 955 | 955 | 955 | 955 | 795
+24 | 960 | 1000 | 1000 | 1000 | 1000 | 840
+25 | 1005 | 1045 | 1045 | 1045 | 1045 | 885
+26 | 1050 | 1090 | 1090 | 1090 | 1090 | 930
+27 | 1095 | 1135 | 1135 | 1135 | 1135 | 975
+28 | 1140 | 1180 | 1180 | 1180 | 1180 | 1020
+29 | 1185 | 1225 | 1225 | 1225 | 1225 | 1065
+30 | 1230 | 1270 | 1270 | 1270 | 1270 | 1110
+31 | 1275 | 1315 | 1315 | 1315 | 1315 | 1155
+32 | 1320 | 1360 | 1360 | 1360 | 1360 | 1200
+33 | 1365 | 1405 | 1405 | 1405 | 1405 | 1245
+34 | 1410 | 1450 | 1450 | 1450 | 1450 | 1290
+35 | 1455 | 1495 | 1495 | 1495 | 1495 | 1335
+36 | 1500 | 1540 | 1540 | 1540 | 1540 | 1380
+37 | 1545 | 1585 | 1585 | 1585 | 1585 | 1425
+38 | 1590 | 1630 | 1630 | 1630 | 1630 | 1470
+39 | 1635 | 1675 | 1675 | 1675 | 1675 | 1515
+40 | 1680 | 1720 | 1720 | 1720 | 1720 | 1560
+
+Boss: **Rankar** | 800 HP
+- (Both approaches) simply use Guided Shot once and he's dead.
+
+Boss: **Aegisknight R** | 1600 HP
+- (Both approaches) use Guided Shot twice. Don't even bother boosting. His first attack will not damage you.
+
+Boss: **Swordknight R** | 1800 HP
+
+- (Approach 1) boost then Guided Shot or Heal as necessary. If you're low on HP on your turn as the boss is one Guided Shot from dying, just kill him already and hope for a first turn in the next battle.
+- (Approach 2) use Guided Shot twice. Don't even bother boosting. Pray that his first attack does not hit you hard. He can hit you up to 4 times in a single round. If he nails all attacks, you're a goner. I had him miss the first 3 and hit the 4th for over 500 HP. 
+
+This is the hardest of the 5 bosses, as it's entirely luck dependent.
+
+Boss: **Clawknight R** | 1800 HP
+- (Approach 1) if you're low on health from previous battle, start by healing, then boost and Guided Shot or Heal as necessary. If you have less than 800 HP before your first Guided Shot, then heal. If you're low on HP on your turn as the boss is one Guided Shot from dying, just kill him already.
+- (Approach 2) use Guided Shot twice. Don't even bother boosting. He may hit you twice in this battle, one before your first turn and another between your first and second turn. Pray that he misses. I had Fei enter this battle with 1270 HP and leave with 41 HP because the boss attacked me twice.
+
+If you beat this guy, you can celebrate as the hard part is over!
+
+Boss: **2x Wandknight R** | 1800 HP each
+- Rico will join you in this battle, so even if Fei is dying, you'll have Rico at full health, who can comfortably take both of them down.
+- (Both approaches) Fei boosts then uses Guided Shots.
+- Rico attacks with X and uses deathblows. A TT deathblow will hit for around 700 to 800 HP.
+
+Cutscenes will unfold and you'll be granted the opportunity to SAVE! Do so, obviously, but save in a different slot, though, in case you forgot something.
+
+For some reason, Weltall will be fully healed... Equip him with 2x Beam Coats and a Power Magic. Equip Stier with a Beam Coat and whatever. The next boss will literally only use Ether attacks, so Weltall with 2x Beam Coats will take 0 damage, and even Stier, with just one Beam Coat will barely take damage. Before proceeding, use an Omegasol on Fei, as he'll need it.
+
+Boss: **Hecht** | 7500 HP
+- Fei boosts then uses Guided Shots.
+- Rico boosts and attacks with X and uses deathblows. 
+
+After some turns, she will call in a cannon that has 2100 HP. Simply ignore it and continue ravaging her with your Guided Shots. She won't have any chance to use the canon. Just so you know, if you take long enough, she will use 'Super Aerod/Beam Atk', which will hit for over 1000 HP even with 2x Beam Coats. Luckily, this won't kill you, and for her to even use this attack it took a lot of me just charging and doing nothing. That's why I can confidently say it's IMPOSSIBLE to lose here.
+
+After you beat her, you'll get...
+   
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141955.png">
+
+<big><pre>
+[Tactical Nuke (25)](https://retroachievements.org/achievement/129076)
+_Defeat the Hecht convoy without upgrading your gear._
+</pre></big>
+
+____
+
+7 minutes of cutscenes later, you'll take control of Fei, Citan and Elly inside the doctor's house in Kislev A Block. Outside, go to the alley where Big Joe scammed you for 5000 G and you'll find...
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140065.png">
@@ -1343,7 +1471,71 @@ _Finish the Metronome minigame 40 times in a row._
 _Find the M-Disk in Nortune District A._
 </pre></big>
 
-    
+This will be item 17/22. If you're not at 17/22 at this time, you messed up. Go back a few saves and try to find the item you missed.
+
+_____
+
+Attempt to leave town by fighting the guards and Rico will show up and join your party.
+
+Your next stop will be a Gear dungeon, so you definitely want to bring Rico with you. To switch party members, you need to go to the Wildcat pub, in eastern Kislev A Block, right next to the alley where you just got the M-Disk:
+
+![2025-02-02T01-39-09Z](https://github.com/user-attachments/assets/f9013063-af67-4d1f-9b60-3ac74b1e92c3)
+
+There, speak to the waitress right at the entrance and tell her you want to switch characters. Make sure to strip Citan and his gear for all of their equipment before you switch him for Rico, obviously.
+
+Equip Weltall and Stier with 3x MagneticCoats each. Remove Fei's EtherDoubler, as Elly will now take the reins as your main damage dealer.
+Equip Elly with an EtherDoubler, EtherStone and whatever else you wish. Equip Vierge with a Power Magic, Beam Coat and a Def Circuit.
+
+**PRO TIP**: in the world map, there will be a perfect opportunity to learn all of Elly's available deathblows at this time. First, have Elly get off of her gear, while Fei and Rico remain on their gears. Run around until you run into a formation of 4x Rain Frogs. Leave one or two alive. After every turn, they will cast 'Rain Call/Water Atk on All', which will heal themselves for more than you can hit with Elly, and at the same time deal very little damage to your characters:
+
+![2025-02-02T01-49-37Z](https://github.com/user-attachments/assets/3e4df290-cd33-45af-a017-1b743c8ea283)
+
+This means you can just pretty much just complete all of Elly's move experience in a single battle. According to Fidormula's deathblow learning guide, a base Elly will need 37 TTSTT, 30 XX and 13 TSTTT to learn all of her available deathblows at this time.
+
+![2025-02-02T02-06-11Z](https://github.com/user-attachments/assets/deda47b4-485c-4304-9694-58f3309d538a)
+
+Formation | Total Exp | Comments
+-- | -- | --
+4x Rain Frog (150 HP) | 3540 |
+4x Hobgob (90 HP) | 1959 |
+2x Pecking Duck (200 HP) | 1224 |
+1x Rhino (500 HP) | 3360 |
+2x Dwarf (500 HP) | 1350 | Forest only
+4x Forest Elf (180 HP) | 1152 | Forest only
+
+### 4.6.XX) Goliath Factory
+
+This is a very linear dungeon. Refer to Shotgunnova's guide for item locations. Items 18 to 22 are here.
+
+You'll start with some fixed encounters:
+
+Formation | Total Exp | Comments
+-- | -- | --
+3x HarquebusMK10 (400 HP) | 9600 | Use any of Elly's 2 EP Ethers to take them down. Rico can also take them down in one X attack.
+3x NeoMushaMK100 (360 HP) | 8964 | Same as above.
+2x HarquebusMK10 (400 HP) | 6399 | Same as above.
+
+After you beat those, you'll start to run into random encounters again. When fighting packs of Mechanics, opt for Elly's 6 EP Ethers, as they hit multiple targets. If you're ever low on health, equip a Frame HP50 and use it. You can also run into a Mechanic formation and leave one alive, and they may start to heal you.
+
+Below are all the enemy formations I found in random encounters:
+
+Formation | Total Exp | Comments
+-- | -- | --
+2x Hatamoto Mk3 (640 HP) | 10398 | Use Elly's 2 EP Ethers and X attack with Rico.
+2x HarquebusMK10 (400 HP/550 HP), 4x Mechanics (333 HP) | 8598 | Mechanics may heal HarquebusMK10 to their full health, 550 HP. Use Elly's area Ethers to deal with them.
+1x Hatamoto MK3 (640 HP/800 HP), 4x Mechanics (333 HP) | 8598 | Mechanics may heal Hatamoto MK3 to their full health, 800 HP. Use Elly's area Ethers to deal with them.
+3x NeoMushaMK100 (360 HP) | 8964 | 2 EP Ethers with Elly, X attacks with Rico.
+1x Shinobi MK0 (960 HP) | 12000 | Dangerous. Can kill Fei or Elly if they're low on health. Use 2 EP Ethers with Elly, X attacks with Rico.
+
+As you proceed, you'll run into another 2 fixed encounters. You should already know how to deal with them by now.
+
+Formation | Total Exp | Comments
+-- | -- | --
+2x HarquebusMK10 (400 HP) | 6399 |
+2x Hatamoto MK3 (640 HP/800 HP), 4x Mechanics (333 HP) | 13800 | Mechanics may heal Hatamoto MK3 to their full health, 800 HP.
+
+Once you reach the last Save Point area, you'll find items 21 and 22 of Kislev, which will finally grant you...
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140063.png">
 
 <big><pre>
@@ -1351,13 +1543,112 @@ _Find the M-Disk in Nortune District A._
 _Obtain all items in Kislev._
 </pre></big>
 
-    
+_____
+
+Now equip EtherDoubler on Elly, save your game and let's go fight the boss.
+
+Boss: **Fis-6** | 6800 HP/10000 HP (22428 EXP per character)
+
+This fight is a joke.
+
+- Elly: booster and use any of her 2 EP (4 EP with the EtherDoubler) Ethers.
+- Rico: hit him with X attacks and deathblows.
+- Fei: nothing.
+
+Elly's 6 EP (12 EP with EtherDoubler) will hit for slightly more than her 2 EP (4 EP) Ethers, but Elly has a chance to fail to cast the Ether successfully, which will only hit for 1/3 of its total damage. So opt for the 2 EP (4 EP) instead.
+
+For reference, here's the base damage Elly will deal per her 2 EP (4 EP) Ethers, considering she has an EtherDoubler and a Power Magic:
+
+Ether | Fis-6 (6800 HP)
+-- | --
+30 | 1030
+31 | 1075
+32 | 1120
+33 | 1165
+34 | 1210
+35 | 1255
+36 | 1300
+37 | 1345
+38 | 1390
+39 | 1435
+40 | 1480
+41 | 1525
+42 | 1570
+43 | 1615
+44 | 1660
+45 | 1705
+46 | 1750
+47 | 1795
+48 | 1840
+49 | 1885
+50 | 1930
+
+____
+
+We're not done yet. There's one more achievement we need to get to end this session.
+
+Inside the Goliath, equip a Frame HP50 on Weltall and save your game. Talk to everyone. After a while, you'll end up fighting Grahf.
+
+Boss: **Grahf** | 5000 HP (0 EXP)
+
+Normally, this is one of _those_ fights where it doesn't matter if you win or lose. However, you need to beat him for an achievement, and you need to beat him without Fei dying.
+
+In the battle, Grahf will not lay his hands on Elly (I wonder why...), so Fei and Rico will be his victims. Super Guided Shot will hit for half of your Gear's HP, and his physical combo will hit for over 1000 HP. That's why we have Frame HP50 on Fei, which will recover 900 HP. So, your strategy here is, simply:
+- Elly: boost then 2 EP (4 EP) Ethers.
+- Rico: boost and try to attack if you can.
+- Fei: heal immediately, then boost and keep healing when needed.
+
+Below is the base damage Elly will deal per her 2 EP (4 EP) Ethers, considering she has an EtherDoubler and a Power Magic:
+
+Ether | Grahf (5000 HP)
+-- | --
+30 | 1310
+31 | 1355
+32 | 1400
+33 | 1445
+34 | 1490
+35 | 1535
+36 | 1580
+37 | 1625
+38 | 1670
+39 | 1715
+40 | 1760
+41 | 1805
+42 | 1850
+43 | 1895
+44 | 1940
+45 | 1985
+46 | 2030
+47 | 2075
+48 | 2120
+49 | 2165
+50 | 2210
+
+You'll probably kill him in 3 to 4 Ethers.
+
+If Fei survived, you'll get...
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138854.png">
 
 <big><pre>
 [Draw Upon More Power (5)](https://retroachievements.org/achievement/119515)
 _Defeat Grahf on Goliath without Weltall HP reaching 0._
 </pre></big>
+
+_____
+
+And finally, after some cutscenes, you'll finally get the final achievement of this part...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141956.png">
+
+<big><pre>
+[Bond of Sea and Flame (10)](https://retroachievements.org/achievement/129077)
+_Escape the continent of Kislev._
+</pre></big>
+
+## 4.7) Men of the Sea | **Total points: 40**
+
+
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140114.png">
@@ -1466,24 +1757,6 @@ _Obtain every item in Bledavik._
 
 
     
-
-    
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141955.png">
-
-<big><pre>
-[Tactical Nuke (25)](https://retroachievements.org/achievement/129076)
-_Defeat the Hecht convoy without upgrading your gear._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141956.png">
-
-<big><pre>
-[Bond of Sea and Flame (10)](https://retroachievements.org/achievement/129077)
-_Escape the continent of Kislev._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141957.png">
