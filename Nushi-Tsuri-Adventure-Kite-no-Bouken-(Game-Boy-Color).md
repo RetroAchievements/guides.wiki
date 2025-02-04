@@ -90,18 +90,30 @@ Grass Puffer		Regular rod (L), S. Sinker, Small Hook, Shrimp		Izomo. Right side 
 
 Brown Trout		Lure Rod 6' 	Minnow			                West of Undine
 Bat Fish		Lure Rod 6'     Crank			                North of Newton in starting town
+Moorish Idol		Lure rod 14'	Spinner					Starting Town  South-West corner.
 
 Pike			Lure Rod 10'	Crank					East Island "demon" south of Inn
 Electric Eel		Lure Rod 10'	Spinner					East Island "demon" southwest of Inn
 Discus			Lure Rod 10'	Spinner					East Island "demon" southwest of Inn
 Leaf Fish		Lure Rod 10'	Worm					East Island "demon" after you leave your boat
 Guppy			Regular rod L	S.Sinker Small hook	FishFeed	East Island "demon" after you leave your boat
+
 Coelacanth		Lure Rod 10'    Minnow					East Island Northern half "holy"; west side
 Badned SeasSneak	Lure Rod 10'    Minnow					East Island Northern half "holy"; west side
 Coelacanth		Lure Rod 10'    Minnow					East Island Northern half "holy"; west side
 Lungfish		Lure Rod 10'    Worm					East Island Northern half "holy"; south of wishing star npc
 Killfish		Lure Rod 10'    Worm					East Island Northern half "holy"; south of wishing star npc
 Buterfly fish		Lure Rod 10'    Popper					East Island Northern half "holy"; south of wishing star npc
+
+Neon Tetra		Lure rod 14' 	Spinner					East Island South Port. North-east corner.
+Piranha			Lure rod 14'	Minnow 					East Island South Port. North where the currents clash.
+Arowana			Lure rod 14'	Minnow 					East Island South Port. South where the currents clash.
+Whiting			Lure rod 14'	Worm 					East Island South Port. North-West corner of the map.
+Mackerel		Lure rod 14' 	Spinner					East Island South Port. South-West corner of the map.
+SailFish		Lure rod 14'	Minnow or Popper			East Island South Port. Set Sail. Immediately drop anchor.
+Tilapia 		Lure rod 14' 	Spinner					East Island North Port. South of Church.
+Aba			Lure rod 14'	Minnow					East Island North Port. South of wishing star NPC
+Elephant-nose		Lure rod 14'	Spinner					East Island North Port. South-Eastern most part.
 
 Glass Catfish 		Lure rod 14'	Vibrator				West Island south port
 Archerfish 		Lure rod 14'	Popper					West Island south port. South of waterfall
@@ -115,27 +127,19 @@ Red tail Shark		Lure rod 14' 	Spinner					West Island South port. SouthWest of M
 Paradice Fish		Lure rod 14' 	Spinner					West Island South port. West of Bridge
 Betta			Lure rod 14' 	Spinner					West Island South port. Far West of Bridge
 Paddlefish		Lure rod 14' 	Spinner					West Island South port. SouthWest of Map slightly North.
-Bullhead Shark		Regular Rod (L) L.Sinker, Medium Hook, Mussel		Leaving Orion from the ship.
+
+Bullhead Shark		Regular Rod (L) L.Sinker, Medium Hook, Mussel		Immediately after leaving Orion drop anchor.
 Dogtooth Tuna		Lure rod 14, 	Spinner					South Hemisphere Sea. large current going east, north of Izumo Island.
 Yellowfin Tuna		Lure rod 14, 	Spinner					North Hemisphere Sea. large current going west, north of Izumo Island.
 Shipjack Tuna		Lure rod 14 	Spinner					South Hemisphere Sea. Southwestern corner going east.
 Gourami			Lure rod 14' 	Spinner					West Island South port. East of Wooden bridge.
-
 Bluefin Tuna		Lure rod 14'	Popper					South Hemisphere Sea. South of East island current going east.
-Neon Tetra		Lure rod 14' 	Spinner					East Island South Port. North-east corner.
-Piranha			Lure rod 14'	Minnow 					East Island South Port. North where the currents clash.
-Arowana			Lure rod 14'	Minnow 					East Island South Port. South where the currents clash.
-Whiting			Lure rod 14'	Worm 					East Island South Port. North-West corner of the map.
-Mackerel		Lure rod 14' 	Spinner					East Island South Port. South-West corner of the map.
-SailFish		Lure rod 14'	Minnow or Popper			East Island South Port. Set Sail. Immediately drop anchor.
-Tilapia 		Lure rod 14' 	Spinner					East Island North Port. South of Church.
-Aba			Lure rod 14'	Minnow					East Island North Port. South of wishing star NPC
-Elephant-nose		Lure rod 14'	Spinner					East Island North Port. South-Eastern most part.
+
 Great Amberjack		Casting rod (L) L. Sinker, Medium Hook, Any mackerel	Immediately after leaving Cepheus drop anchor.
 Greater Amberjack	Lure rod 14'	Spinner					Large Current going East from the west side of map
 Japanese Amberjack	Casting rod (L) L. Sinker, Large Hook, Any mackerel	Immediately  after leaving Starting town drop anchor.
-Moorish Idol		Lure rod 14'	Spinner					Starting Town  South-West corner.
+
 Sea Angel		Lure rod 14'	Star					Another-Gate
 Sturgeon		Lure rod 14'	Spinner					Another-Gate South edge of map.
 King Salmon		Lure rod 14'	Spinner					Another-Gate. Middle south edge of map.
-Dolphinfish		Casting rod (L) L. Sinker, Medium Hook, mackerel	Immediately  after leaving Another-Gate drop anchor.
+Dolphinfish		Casting rod (L) L. Sinker, Medium Hook, mackerel	Immediately after leaving Another-Gate drop anchor.
