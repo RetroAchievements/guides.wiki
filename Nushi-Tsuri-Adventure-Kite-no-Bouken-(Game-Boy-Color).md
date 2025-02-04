@@ -70,22 +70,26 @@ Constellation name - Season when it can be found - Location on the world map whe
 
 Fish Catch list (WIP) Certainly not definitive but it works for me  
 
-Freshwater Prawn:       Regular Rod L. Ball Float S.Hook Earthworm    Izumo. by NPC above house
-Flathead:               Regular Rod L. S.Sinker   M.Hook Horsemackrel Izumo. by Boats a little way into the water
-Flounder:               Regular Rod L. S.Sinker   M.Hook Horsemackrel Izumo. by Boats a little way into the water
-Goldfish:               Regular Rod L. S.Sinker   M.Hook Earthworm    Izumo. by what looks like a shrine in the middle of a pond
-Barbel:                 Regular Rod L. S.Sinker   M.Hook Earthworm    Izumo. behind what looks like a shrine
-Loach:                  Regular Rod L. S.Sinker   S.Hook Bloodworm    Izumo. by NPC above house
-False kelpsish	        Regular Rod L. S.Sinker   M.Hook Horsemackrel Izumo. Near boats
-Japanese Crucian Carp:	Fly rod 5'     Caddis Wet		      Izumo Southeast shrine
-Carp			Fly rod 5'     Caddis Wet		      Izumo east of shrine
-Catfish			Fly rod 5'     Caddis Wet		      Izumo west of shrine
-Snakehead		Fly rod 5'     Caddis Wet		      Izumo Southwest of shrine
-Black Perogy	        Reg.L.Rod      S.Sinker   M.Hook Shrimp	      Izumo East of Ozu House
-Spotty Knifejaw	        Reg.L.Rod      S.Sinker   M.Hook Shrimp	      Izumo Northeast of Ozu House
-Eel		        Lure Rod 6' 	Spinner			      Izumo SouthEast of Shrine
-Brown Trout		Lure Rod 6' 	Minnow			      West of Undine
-Bat Fish		Lure Rod 6'     Crank			      North of Newton in starting town
+Freshwater Prawn:       Regular Rod L. Ball Float S.Hook Earthworm              Izumo. by NPC above house
+Flathead:               Regular Rod L. S.Sinker   M.Hook Horsemackrel           Izumo. by Boats a little way into the water
+Flounder:               Regular Rod L. S.Sinker   M.Hook Horsemackrel           Izumo. by Boats a little way into the water
+Goldfish:               Regular Rod L. S.Sinker   M.Hook Earthworm              Izumo. by what looks like a shrine in the middle of a pond
+Barbel:                 Regular Rod L. S.Sinker   M.Hook Earthworm              Izumo. behind what looks like a shrine
+Loach:                  Regular Rod L. S.Sinker   S.Hook Bloodworm              Izumo. by NPC above house
+False kelpsish	        Regular Rod L. S.Sinker   M.Hook Horsemackrel           Izumo. Near boats
+Japanese Crucian Carp:	Fly rod 5'     Caddis Wet		                Izumo Southeast shrine
+Carp			Fly rod 5'     Caddis Wet		                Izumo east of shrine
+Catfish			Fly rod 5'     Caddis Wet		                Izumo west of shrine
+Snakehead		Fly rod 5'     Caddis Wet		                Izumo Southwest of shrine
+Black Perogy	        Regular Rod L. S.Sinker   M.Hook Shrimp	                Izumo East of Ozu House
+Spotty Knifejaw	        Regular Rod L. S.Sinker   M.Hook Shrimp	                Izumo Northeast of Ozu House
+Eel		        Lure Rod 6' 	Spinner			                Izumo SouthEast of Shrine
+Japanese Parrotfish	Lure rod 14' 	Spinner					Izumo After leaving boat.
+L.S. Blackfish		Lure rod 14' 	Spinner					Izumo After leaving boat.
+Grass Puffer		Regular rod (L), S. Sinker, Small Hook, Shrimp		Izomo. Right side beach with boats.
+
+Brown Trout		Lure Rod 6' 	Minnow			                West of Undine
+Bat Fish		Lure Rod 6'     Crank			                North of Newton in starting town
 
 Pike			Lure Rod 10'	Crank					East Island "demon" south of Inn
 Electric Eel		Lure Rod 10'	Spinner					East Island "demon" southwest of Inn
@@ -116,4 +120,22 @@ Dogtooth Tuna		Lure rod 14, 	Spinner					South Hemisphere Sea. large current goi
 Yellowfin Tuna		Lure rod 14, 	Spinner					North Hemisphere Sea. large current going west, north of Izumo Island.
 Shipjack Tuna		Lure rod 14 	Spinner					South Hemisphere Sea. Southwestern corner going east.
 Gourami			Lure rod 14' 	Spinner					West Island South port. East of Wooden bridge.
-Japanese Parrotfish	Lure rod 14' 	Spinner					Izumo After leaving boat.
+
+Bluefin Tuna		Lure rod 14'	Popper					South Hemisphere Sea. South of East island current going east.
+Neon Tetra		Lure rod 14' 	Spinner					East Island South Port. North-east corner.
+Piranha			Lure rod 14'	Minnow 					East Island South Port. North where the currents clash.
+Arowana			Lure rod 14'	Minnow 					East Island South Port. South where the currents clash.
+Whiting			Lure rod 14'	Worm 					East Island South Port. North-West corner of the map.
+Mackerel		Lure rod 14' 	Spinner					East Island South Port. South-West corner of the map.
+SailFish		Lure rod 14'	Minnow or Popper			East Island South Port. Set Sail. Immediately drop anchor.
+Tilapia 		Lure rod 14' 	Spinner					East Island North Port. South of Church.
+Aba			Lure rod 14'	Minnow					East Island North Port. South of wishing star NPC
+Elephant-nose		Lure rod 14'	Spinner					East Island North Port. South-Eastern most part.
+Great Amberjack		Casting rod (L) L. Sinker, Medium Hook, Any mackerel	Immediately after leaving Cepheus drop anchor.
+Greater Amberjack	Lure rod 14'	Spinner					Large Current going East from the west side of map
+Japanese Amberjack	Casting rod (L) L. Sinker, Large Hook, Any mackerel	Immediately  after leaving Starting town drop anchor.
+Moorish Idol		Lure rod 14'	Spinner					Starting Town  South-West corner.
+Sea Angel		Lure rod 14'	Star					Another-Gate
+Sturgeon		Lure rod 14'	Spinner					Another-Gate South edge of map.
+King Salmon		Lure rod 14'	Spinner					Another-Gate. Middle south edge of map.
+Dolphinfish		Casting rod (L) L. Sinker, Medium Hook, mackerel	Immediately  after leaving Another-Gate drop anchor.
