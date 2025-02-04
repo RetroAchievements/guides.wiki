@@ -1648,9 +1648,75 @@ _Escape the continent of Kislev._
 
 ## 4.7) Men of the Sea | **Total points: 40**
 
+8 Minutes of cutscenes later you'll get to control Citan and Rico in the Yggdrasil. XenoManx's guide will tell you to buy a few D Circuits and 5 E Circuits (250 G each). The first improves agility in water, which is where we'll fight the next boss, and the second increases your EthDef. by 10 and your EthAmp by 4. This will make Elly much more powerful than she already is.
 
+Go talk to Bart in the Bridge, then when you regain control of Bart, equip the 3x D Circuits to Brigandier, as this will be your only chance to prepare for a boss battle we'll fight in a while. Go talk to Rico in the Dock, near Stier, and finally talk to Citan in the Gear Shop.
 
-    
+More cutscenes and you'll control Fei and Elly in the Thames.
+
+## 4.7.1) Thames
+
+There are many items here, but none of them are tracked for achievement purposes. Be sure to take them all, though.
+
+As far as achievements go, the only one we can get here is [Men Of The Sea](https://retroachievements.org/achievement/119516), which involves beating all 4 'Speed' combatants in the Thames. 'Speed' is a card minigame that involves both speed and luck. I won't bother teaching you how the game works, as the game itself does a pretty good job at it, but I will give you the most important hint you can receive: **YOU CAN PAUSE SPAM DURING THE GAME**. This way you can take your time to analyze your options.
+
+The first two combatants an be found in the Supply Entrance (small kid at SW corner):
+
+![2025-02-02T13-56-45Z](https://github.com/user-attachments/assets/57f7b1a0-fdce-483a-993b-cc2876486181)
+
+and in the Beer Hall (lone dude looking out the window):
+
+![2025-02-02T13-57-19Z](https://github.com/user-attachments/assets/30e58a3c-f4d2-4213-8e26-c5fe9cf3145f)
+
+The third combatant (Queenie) is at the Armor Ground, on top of a box:
+
+![2025-02-02T14-02-27Z](https://github.com/user-attachments/assets/04fc1115-d0ea-48aa-9a04-f575ac1ba4d4)
+
+Unlike the other two, this one is actually hard, and it can take several attempts until you defeat her. Luckily, you have infinite tries. Just be thankful that the game doesn't require something crazy, like beating her 5 times in a row, because that would be insane.
+
+Once you're ready to proceed, go to the 4F-Deck and talk to the captain. Then go to the 3F-Beer Hall and talk to him again. Go back to the Bridge and watch the cutscenes. You'll fight a boss soon. **Make sure Elly is equipped with an EtherDoubler and an EtherStone, and Vierge has 3x E Circuits**. If you don't have E Circuits you can still buy them at the gear shop in the Supply Entrance. Just do not talk to your gears at the Deck, or else the battle will start automatically before you have a chance to equip them. Save your game before proceeding, obviously.
+
+Boss: **Haishao** | 2800 HP
+
+Elly will kill her in two 2 EP (4 EP) Ether attacks even if her Ether is as low as 30.
+
+- Elly: 2 EP (4 EP) Ether attacks.
+- Bart: Wild Smile then charge.
+
+For completion sake, here's how much damage Elly will deal per 2 EP Ether considering she has an EtherDoubler and 3x E Circuits:
+
+Ether | Haishao (2800 HP)
+-- | --
+30 | 1490
+31 | 1545
+32 | 1600
+33 | 1655
+34 | 1710
+35 | 1765
+36 | 1820
+37 | 1875
+38 | 1930
+39 | 1985
+40 | 2040
+41 | 2095
+42 | 2150
+43 | 2205
+44 | 2260
+45 | 2315
+46 | 2370
+47 | 2425
+48 | 2480
+49 | 2535
+50 | 2590
+
+____
+
+More cutscenes and you'll control Fei at Yggrasil. At this time, you can defeat the fourth 'Speed' opponent at the Thames, Big Joe, who is talking to a woman at the top of Yggdrasil.
+
+![2025-02-02T14-48-19Z](https://github.com/user-attachments/assets/52395cbc-6b92-40b8-ac7d-f7efa4fb4315)
+
+He is much easier than Queenie. Just keep your eyes open and pay attntion. After you defeat him, you'll get LongDarkCoat, a very good equipment that gives you +10 Attack and +10 EthDef., and, most importantly...
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140114.png">
 
 <big><pre>
@@ -1658,15 +1724,56 @@ _Escape the continent of Kislev._
 _Win all speed matches on the Thames._
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140117.png">
+_____
 
-<big><pre>
-[Etone for Your Sins (5)](https://retroachievements.org/achievement/119517)
-_Find Billy's secret stash at the Orphanage._
-</pre></big>
+Go talk to Bart at the Beer Hall of the Thames then go to the Yggdrasil's engine room and watch the cutscenes there. Once you regain control of Fei and Bart, save your game.
 
-    
+**IMPORTANT**: go to Yggdrasil's gear shop and repair Weltall, Vierge and Brigandier, they are probably still weak from last battle with Haishao, and the game for some reason did not recover them automatically.
+
+Go to the Infirmary room of the Yggdrasil. Soon enough the game will automatically go to the menu. 
+
+**IMPORTANT**: remove all of Fei's and Weltall's equipment, as Fei will be out of commission after the following bosses, and Weltall is just a dead weight at this point, so sending him completely naked to the battle won't matter at all. Also, give Elly an Omegasol to recover her EP.
+
+Make sure Vierge has 3x E Circuits and Elly has an EtherDoubler and an EtherStone. Brigandier should have 3x D Circuits. Fei and Weltall should have nothing.
+
+Boss: **Bladegash** | 3000 HP
+
+- Elly: two 2 EP (4 EP) Ether attacks.
+- Bart: cast Wild Smile.
+
+Boss: **Haishao** | 4500 HP (can be healed by Myang for a total of 5000 HP
+
+Miang's gear cannot be targeted, so just focus on ravaging Haishao with Elly's Ethers.
+
+- Elly: 2 EP (4 EP) Ether attacks.
+- Bart: cast Wild Smile and recast if Miang uses 'Remove status'. Use 'Ygg D. Charge' if you want to check out how that looks. It will deal enough damage so you can finish Haishao off with 2 of Elly's Ethers.
+
+_____
+
+Fei is now in a coma, so Elly will be your main character (I wish that was the case for the rest of the game, to be honest). Go to the Armor Ground and watch a cutscene (my favorite soundtrack of this game will play here). Your next destination will be the Ethos Headquarters, but we need to take a little detour first. You can switch characters by talking to Margie in her room, by the way, but I just stick to Citan and Bart for now.
+
+**PRO-TIP**: if you maintained Elly's and Vierge's equipment from last boss, you can demolish every single random encounter using Vierge's special attack 'Aerods'. If you're ever low on Fuel, simply go back inside the Yggdrasil and all your Gears' HP and Fuel will be automatically be restored.
+
+**PRO-TIP**: in the Aquvy continent, go to where the land is brownish and try to get into a fight with the 2x Mammoth formation:
+
+![2025-02-02T17-09-45Z](https://github.com/user-attachments/assets/9a77989d-321f-42cf-9678-2eb9bf2e904c)
+![2025-02-02T17-28-37Z](https://github.com/user-attachments/assets/4e7e6557-28f8-4b6a-98c5-ea7d60dd8e35)
+![2025-02-02T17-07-33Z](https://github.com/user-attachments/assets/c3418240-e640-4dfd-9a6e-052981379afa)
+
+**These enemies drop EtherStones!** And you can easily dispatch them using Elly's Aerods! Be sure to grab a few. Any additional Ether is welcome in a no-gear-upgrade challenge. I got 4 here.
+
+Go back to Nisan and buy more EtherDoublers (38000 G each). Two should be enough.
+
+Go to the Ethos H.Q. Follow Billy into the infirmary. When you regain control of Citan and Bart, go upstairs and go to the last room to the North in this corridor. There, talk to the monk next to the door 11 times and exit the door (this is a little speedrunning trick. Otherwise you would have to visit all rooms of the HQ in order to progress the story). Elly will come talk to you, then you three will need to return to the Infirmary.
+
+More cutscenes later, the three of you will need to go to Billy's Orphanage. **Put Rico in your party, as you'll need it to get an item there.**
+
+## 4.7.X) Billy's Orphanage
+
+Two achievements to get here, [Etone for Your Sins](https://retroachievements.org/achievement/119517) and [Chicken Walk](https://retroachievements.org/achievement/119518), but you can only do the Chicken one at this time.
+
+As soon as you enter, talk to the mutant kid inside the fenced area at the West end of the orphanage and agree to help him catch all chickens. There are three chickens roaming around the yard, and you need to talk to each of them to get to follow you back to the fenced area. They have short attention span, so after a few steps you'll need to talk to them again. Do this to all three chickens and talk to the mutant kid again. He'll give you...
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140116.png">
 
 <big><pre>
@@ -1674,13 +1781,165 @@ _Find Billy's secret stash at the Orphanage._
 _Recieve the Tag Badge._
 </pre></big>
 
-    
+______
+
+You need to get three Books at the Orphanage in order to get the other achievement.
+- Book 1: talk to the kid in the rafters of the kitchen (where Billy's at).
+- Book 2: receive it from the kid in the bathroom (second Eastern door of the bedroom). Keep knocking on the door, leaving the room and walking in again. Repeat until he exits the bathroom and hands you the Book.
+- Book 3: go to the first Eastern door of the bedroom (Primera's room) and talk to the kid on the bed. Rico must be in your party for this. The kid will give you the third book.
+
+Talk to Billy in the kitchen and then go to his Study, where he'll emerge from behind the bookshelf. Small cutscenes later, exit the orphanage and you'll be back at the Yggdrasil. Go to the Gun Room and talk to Sigurd. Another small cutscene will play. On the next day, go to the Gun Room again and talk to Billy. He'll be at the Western end of the room.
+
+After some dramatic cutscenes, Billy will join your party for the next dungeon. 
+
+**PRO-TIP**: for some reason, Billy's Square attacks are treated in the game as Ether Attacks, which means they are affected by Billy's Ether stat and, most importantly, by EtherDoublers! This is also applicable to his Gear. With this, you can deal massive amounts of damage by using the square button only. Only downside is, when Billy is not on his gear, his Square attacks are fixed as Wind (first Square attack) and Fire (second Square attack). So, if the enemies are strong against these attributes, his Square attacks won't be worth it very much. This is not the case for his gear, mind you, which is not elemental.
+
+Take Billy, Elly and whoever else you want. This is a character dungeon with a gear boss battle, but the gear battle is extremely easy if you have Elly and Billy. As for the third character, I usually take Citan, but Rico should work fine as well.
+
+Stock up on Omegasols with Maison if you're low on them. Also, if you don't have ANY Zetasols, make sure to buy a few from Maison.
+
+## 4.7.XX) Ethos Transport Ship
+
+This is an extremely linear dungeon. The items here don't count towards any achievement, but pick them all up, as always. Save before fighting the bosses. Equip all your characters with high Def equipment, as the next boss will hit hard. Elly and Billy should have EtherDoublers.
+
+Boss: **Bloody** | 4242 HP
+- Elly: hit him with Aqua Ice.
+- Rico / Citan: build your combo and hit him with your strongest deathblows. As Rico, you can use 'Steel Fist' to increase your Atk.
+- Billy: support by healing, resurrecting.
+
+Boss: **Giant Wels** | 7000 HP
+- Elly: Aerods.
+- Billy: Square attack.
+- Rico: probably won't even get a chance to attack.
+- Citan: charge.
+
+For reference, here's the base Aerods damage considering Elly has an EtherDoubler and 3x E Circuits:
+
+Ether | Giant Wels
+-- | --
+30 | 4125
+31 | 4262
+32 | 4400
+33 | 4537
+34 | 4675
+35 | 4812
+36 | 4950
+37 | 5087
+38 | 5225
+39 | 5362
+40 | 5500
+41 | 5637
+42 | 5775
+43 | 5912
+44 | 6050
+45 | 6187
+46 | 6325
+47 | 6462
+48 | 6600
+49 | 6737
+50 | 6875
+
+____
+
+After defeating the Wels, go back to Billy's Orphanage and put all three Books in the Bookcase in his Study. Open the treasure chest containing B&J M686 Gun, which will get you...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140117.png">
+
+<big><pre>
+[Etone for Your Sins (5)](https://retroachievements.org/achievement/119517)
+_Find Billy's secret stash at the Orphanage._
+</pre></big>
+
+**PRO-TIP**: as pointed by user phiefer3 over at [Gamefaqs Xenogears forum](https://gamefaqs.gamespot.com/boards/199365-xenogears/52597611), "you can get infinite M686A ammo by simply equipping another handgun and then the M686 again, if you don't have ammo for the M686 it'll give you a free clip of M686A ammo (so hand onto his M10 handgun so you can do this trick)."
+
+Now let's go to the Ethos H.Q.
+
+## 4.7.XXX) Ethos H.Q.
+
+No items are tracked. But pick all 3.
+
+Computer Room. 5 minutes of cutscenes. Go outside.
+5 more minutes of cutscenes. Fight a 3x Assassin (Type 1) formation. Proceed through the door, and... you guessed it, another 5 minute cutscene. You'll be prompted to choose your party with Citan as the leader.  The next dungeon is a character dungeon, but in order to get [A Pocket Full of Holes](https://retroachievements.org/achievement/129078), taking Elly is almost mandatory. Billy should tag along as well, as he's your main healer at this point.
+
+## 4.7.XXXX) Ethos Dig Site
+
+Boss: **Tolone and Seraphita**
+- Elly: Aqua Ice on Seraphita (the red haired one), Terra Lance on Tolone (the silver haired one).
+- Citan: use your strongest deathblows.
+- Billy: support.
+
+____
+
+Go all the way back until the first save point and save your game. We're gonna do [A Pocket Full of Holes](https://retroachievements.org/achievement/129078) next. Before you proceed, make sure you have equipped the best possible defensive equipment, as the next boss hits really hard. Here's my setup:
+- Citan: Penguin Coat, Metal Helmet, StaminaRingS = 96 Defense.
+- Billy: Holy Habit, Knight Helm, EtherDoubler = 92 Defense.
+- Elly: Silver Beret, Metal Jacket, EtherDoubler = 86 Defense.
+
+Make sure everyone is at full EP before proceeding.
+
+Boss: **Id** | 3000 HP
+
+The easiest way to defeat him without missing a single attack is by using Ethers exclusively. Therefore, Elly will be your sole damage dealer, while Billy and Citan act as support.
+
+- Elly: use your 2 EP (4 EP) Ethers.
+- Billy: Goddess Call on Elly and heal when needed. A Holy Light with an EtherDoubler will heal everyone to 100% of their health at this point.
+- Citan: support / damage sponge.
+
+This battle is not that hard as long as you keep your HP up.
+
+If you manage to kill him with this setup, you'll get...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141957.png">
+
+<big><pre>
+[A Pocket Full of Holes (10)](https://retroachievements.org/achievement/129078)
+_Defeat Id on foot without missing an attack._
+</pre></big>
+
+____
+
+After short cutscenes, you'll be back at Yggdrasil.
+
+**IMPORTANT**: SAVE YOUR GAME! If you go talk to Fei at the Hangar, you'll automatically get sucked into the next boss battle, which has the achievement [Guns Don't Kill People, People Kill People](https://retroachievements.org/achievement/119519) tied into it. You wouldn't want to do the fight with Id all over again, would you?
+
+The next boss battle will be in Gears, and Citan will not participate. So strip all of his equipment, and equip Elly and Billy with EtherDoubler and 2x EtherStones each (if you only have 1x EtherStone, equip it to Elly). Renmazuo should have a Power Magic and 2x E Circuits and Vierge should have 3x E Circuits.
+
+The Guns Don't Kill People achievement involve defeating the next boss without boosting or restoring health. Luckily, with the above mentioned setup, the fight is so easy he'll be lucky to last 2 rounds.
+
+Boss: **Alkanshel** | 6000 HP
+
+This boss fight has two phases. At first you won't be able to deal damage to him, so just Charge until a cutscene plays.
+
+Once the battle restarts, violate him with Aerods and Billy's Square attack, without boosting, of course. It's incredibly easy. Once he dies, you'll get...
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140139.png">
 
 <big><pre>
 [Guns Don't Kill People, People Kill People (10)](https://retroachievements.org/achievement/119519)
 _Defeat Alkanshel without boosting or restoring health._
 </pre></big>
+_____
+
+After the battle, more cutscenes will play, and you'll get...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141958.png">
+
+<big><pre>
+[This Godless Endeavor (10)](https://retroachievements.org/achievement/129079)
+_Learn the secrets behind the Ethos religion._
+</pre></big>
+
+## 4.8) Babel Tower | **Total points: 25**
+
+It's everyone favorite dungeon time!
+
+Your next destination is the Babel Tower, located in the center of the Aquvy region. Finishing this dungeon is the point of no return for buying 
+
+
+
+Don't need to use EtherDoubler when fighting normal enemies as Elly because that's overkill. But equip EtherDoubler before activating the train (Ramsus fight).
+
+You will kill Seibzehn in 2 hits.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140142.png">
@@ -1757,22 +2016,6 @@ _Obtain every item in Bledavik._
 
 
     
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141957.png">
-
-<big><pre>
-[A Pocket Full of Holes (10)](https://retroachievements.org/achievement/129078)
-_Defeat Id on foot without missing an attack._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/141958.png">
-
-<big><pre>
-[This Godless Endeavor (10)](https://retroachievements.org/achievement/129079)
-_Learn the secrets behind the Ethos religion._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142105.png">
