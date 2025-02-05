@@ -64,13 +64,9 @@ Bakery - Croissant
 
 Factory - Small Key
 
+### Do I Yahoo?
 
-
-
-
-## New Game Options
-
-IQ Level is text speed, "Do you yahoo" is Stereo/Mono
+In the New Game menu, IQ Level is text speed, "Do you yahoo?" is Stereo/Mono
 
 # Mastery Walkthrough
 
