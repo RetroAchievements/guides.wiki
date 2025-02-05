@@ -1,0 +1,324 @@
+
+# Quest of Hat
+
+Guide written by <a href="https://retroachievements.org/user/bugmeat">bugmeat</a>
+
+## Version History
+
+- v.1.0 (03.02.2025): Initial Release
+
+## About
+
+A mini-sequel to EarthBound, starring Mr. Saturn and Jeff. Short but sweet, Hat Quest is one of the most advanced hacks released to date. It’s also the first finalized hack to make liberal use of map editing, advanced event-based changes, and a bevy of other recent discoveries. This game was made with classic puzzle adventure games in mind, so expect a lot of old-school LucasArts-style action. Released by Mr. Tenda in 2005.
+
+## Known Softlocks
+
+Quest of Hat features a few game breaking bugs, here are most of the ones players have encountered. The solution for all of these is either reload or start from the beginning.
+
+- Dropping the following key items: Envelope, ATM Card, Small Key, Paino Spray, ID Card, Whiskey, Tomato Juice, Glasses, Car Keys, Fork, Titanium Key, Bad Key Machine, Cheese, Red Sword, Dusty Key
+- Walking behind Everdred in his house.
+- The mouse outside Everdred's house doesn't move to the nearby tree.
+- Inventory full upon recieving a key item.
+- Dying to the final boss.
+
+## New Game Options
+
+IQ Level is text speed, "Do you yahoo" is Stereo/Mono
+
+# Mastery Walkthrough
+
+
+### Ness's House 
+
+Interact with hat on the table.
+
+-
+
+### Mr. S's House
+
+Exit the house and get the number for the Saturn Save Foundation and your first photo. Talk to the Mr. Saturn beside the hot spring sign to get a cup of **Coffee**. 
+Head left and through the cave, **talk to the Mr. Saturn at the foot of the ladder** who tell's you the password for a door behind a waterfall. Exit the cave on the left. Exit Saturn Valley from the entrance south, walk through the cave to the left until you reach Grapefruit Falls.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/244803.png">
+
+<big><pre>
+[Café Saturn (1)](https://retroachievements.org/achievement/221512)
+
+
+
+
+
+### Grapefruit Falls
+
+Walk behind the waterfall to the north, when prompted to say the password, wait for 3 minutes. Inside, talk to the Hint Guy to get Dr. Andonuts's number. Walk back to your house and give Jeff a call.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/244806.png">
+
+<big><pre>
+[Patient Password (1)](https://retroachievements.org/achievement/221515)
+
+</pre></big>
+
+
+
+### Ness's House 
+
+Exit the house and go south.
+
+-
+
+### Mr. S's House
+
+Head to the centre of town to get your second photo and talk to Dr. Andonuts, who will bring you to Onett. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/244804.png">
+
+<big><pre>
+[What a Ride! (3)](https://retroachievements.org/achievement/221513)
+
+</pre></big>
+
+
+
+
+### Onett
+
+Head up towards the police barricade and defeat the guard. Talk to the mayor to receive the envelope. Head down the path to Twoson, picking up a **Hamburger** from a present on your way.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248299.png">
+
+<big><pre>
+[Exterminator for Hire (3)](https://retroachievements.org/achievement/224764)
+
+</pre></big>
+
+
+### Twoson 
+
+Buy an ATM card for $5. After a scene, talk to Jeff and have him open the lock on the door.
+
+-
+
+### Factory
+
+Enter the door right beside the one you came through, and again to reach the save room. **Take the key from the bin**. Exit the save room and go back through the door directly beside you. Once through, head to the door on the right. Enter the next door. Enter the door on the right. Enter the next door. Use the small key on the next door.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/244805.png">
+
+<big><pre>
+[Happy Birthday Louie!! (3)](https://retroachievements.org/achievement/221514)
+
+</pre></big>
+
+
+### Twoson
+
+**Exit the house and talk to the kids**. Leave Burglin Park and head up to the northmost house in the city. Head to the first room on the second floor and speak to the robot. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248300.png">
+
+<big><pre>
+[Mayah (3)](https://retroachievements.org/achievement/224765)
+
+</pre></big>Exit the house and head to the department store. Go up 2 floors and buy a bottle of Windex from the clerk. **Talk to the kid at the arcade machine closest to the window for a photo**. Head outside and downtown to Apple Kid's house. Trade the windex for Paino Spray.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/244808.png">
+
+<big><pre>
+[Paindex (3)](https://retroachievements.org/achievement/221517)
+
+</pre></big>
+
+
+
+### Twoson Sidequests
+
+Head to Golden Day and use the Paino Spray on the piano player. Examine the spray in your inventory if you're having trouble getting it to work. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495335.png">
+
+<big><pre>
+[Piano Spray (1)](https://retroachievements.org/achievement/439390)
+
+</pre></big>
+
+Speak with the cellist. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495336.png">
+
+<big><pre>
+[Runaway (1)](https://retroachievements.org/achievement/224917)
+
+</pre></big>
+
+Talk to the grey-haired man and then head to the hospital to the north, talk to the identical grey haired man on the second floor.
+ 
+ <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248663.png">
+
+<big><pre>
+[Mugsy (1)](https://retroachievements.org/achievement/224918)
+
+</pre></big>Head to Polestar across the road from the park for a missable photo. The other 3 photo ops you need here are;
+
+1.) Examine the sign outside apple kid's house
+
+2.) Outside the theatre
+
+3.) Talk to the boy on the top floor of the dept. store.
+
+There's an item box south of Twoson far down the road that contains a **Skip Sandwich**. Lastly, check in on **Orange Kid**.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/244807.png">
+
+<big><pre>
+[Bestseller Incoming (1)](https://retroachievements.org/achievement/221516)
+
+</pre></big>
+
+
+
+### Twoson
+
+Back at Golden Day, use the paino spray on the man across the table from the grey haired man. Mug him and head to the pizzeria south of the bar. Talk to the prisoner then go back to the bar and use your ID card to get whiskey. Bring it back to the prisoner. Leave the pizzeria and return to the house you entered Twoson from. Give Everdred your small key and exit Burglin Park.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/244809.png">
+
+<big><pre>
+[Identity Theft (3)](https://retroachievements.org/achievement/221511)
+</pre></big>
+
+Head for the hotel and use the Paino Spray on the hotel receptionist to rest. Pick up the **Tomato Juice** from the hotel room and return to Everdred's house. Buy and eat a **Banana** from the banana vendor in the park for an optional achievement. Pick up a **Big Battery** and a **Jar of Hot Sauce** from the vendors too while you're here. Try not to talk to the vendor second from the left, he will give you a For Sale Sign that you can't drop. It's not softlock-inducing, but it could be a bit of a headache if you're struggling with inventory management. Talk to Everdred and use the key he gives you to open the door to the factory.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248301.png">
+
+<big><pre>
+[Infinite Potassium (1)](https://retroachievements.org/achievement/224766)
+
+</pre></big>
+
+
+
+
+### Factory Tunnel
+
+Head down the ladder and head right. Head up the ladder.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248287.png">
+
+<big><pre>
+[Underground (3)](https://retroachievements.org/achievement/223156)
+
+</pre></big>
+
+
+### Onett
+
+Exit the house and head south to Onett Town. Head to the Hotel in the southeast and check the sign for what should be your last photo op. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248297.png">
+
+<big><pre>
+[Photogenic (5)](https://retroachievements.org/achievement/224762)
+
+</pre></big>
+
+Head to the bakery below you. Give the jar of hot sauce to the cashier and open the presents, specifically the Glasses and the Fork in the boxes to the left. **DO NOT DROP THE FORK, IT IS A KEY ITEM**. Head to the cliff to the west of town and use the fork on the first box.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/246691.png">
+
+<big><pre>
+[Too Hot to Handle (3)](https://retroachievements.org/achievement/223157)
+
+</pre></big>
+
+Inspect the **bin beside the pizzeria** for an **item**. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248288.png">
+
+<big><pre>
+[Present Pilferer (5)](https://retroachievements.org/achievement/224753)
+</pre></big>
+
+Go back up to Chet Hanks by the car in the north part of town and give him the Glasses. Talk to him. Check the car for a ticket and keys, **DO NOT DROP THESE KEYS, THEY ARE A KEY ITEM**. Head to the cliff to the west of town to use they Keys on the second box. Head back to Twoson using the Titanium Key.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248289.png">
+
+<big><pre>
+[Just Like the Movie (3)](https://retroachievements.org/achievement/224754)
+</pre></big>
+
+
+### Twoson
+
+Enter the movie threatre and show the lady your ticket. See both movies before exiting the back door. Head back to Onett.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248290.png">
+
+<big><pre>
+[StarTropic (1)](https://retroachievements.org/achievement/224755)
+</pre></big>
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248291.png">
+
+<big><pre>
+[Agent Mr. Tenda (1)](https://retroachievements.org/achievement/224756)
+
+</pre></big>
+
+
+
+### Onett
+
+A man outside a house on the west side of town will ask you some questions before letting you past. Answers are as follows: McMurphy, 1164, Mr. A, Open it, Bat, Baskerville, Carla. Give the **Big Battery** to the kid inside, leave and return to open the present for a **Bad Key Machine**. Enter **10135** into the Improbability Drive to gain access to the Pizzeria. Head to the cliff west of town and use the bad key machine on the rightmost box.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248292.png">
+
+<big><pre>
+[Worthy Cause (3)](https://retroachievements.org/achievement/224757)
+
+</pre></big>Head to the pizzeria to the south-east of the kid's house and pick up the cheese outside. **DO NOT DROP THIS CHEESE OR YOU ARE TOAST**. Enter and buy the **Red Sword**. In the southwest corner of town, use the following items on the three usable boxes if you haven't already: Fork, Keys, Bad Key Machine. Approach the remaining obstacle, the red rabbit, and use the red sword on it. Head back to Twoson.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248293.png">
+
+<big><pre>
+[Keys to Success (5)](https://retroachievements.org/achievement/224758)
+</pre></big>
+
+
+### Twoson
+
+Give the cheese to the mouse by the tree in Burglin Park to recruit him, return to the house on the cliff in Onett.
+
+-
+
+### Onett
+
+Check the rock by the door for a key and use it to enter the house. Check the mousehole to receive the **Dusty Key. Be sure you have a free inventory space before entering this house.** 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248294.png">
+
+<big><pre>
+[Piece of Cheese (3)](https://retroachievements.org/achievement/224759)
+
+</pre></big>
+Enter the basement. Check the box and use the dusty key on the door in the save room 4 times to open it. Fight the Chimneysweep normally, during the pokey battle use **Tomato Juice** and then **Red Sword** to defeat him.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248295.png">
+
+<big><pre>
+[Swept Away (1)](https://retroachievements.org/achievement/224760)
+
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248298.png">
+
+<big><pre>
+[Poked Out (5)](https://retroachievements.org/achievement/224763)
+
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248321.png">
+
+<big><pre>
+[Cut of Pork (5)](https://retroachievements.org/achievement/224761)
+
+</pre></big>
