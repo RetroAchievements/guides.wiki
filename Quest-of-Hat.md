@@ -5,7 +5,7 @@ Guide written by <a href="https://retroachievements.org/user/bugmeat">bugmeat</a
 
 ## Version History
 
-- v.1.0 (03.02.2025): Initial Release
+- v.1.0 (05.02.2025): Initial Release
 
 ## About
 
