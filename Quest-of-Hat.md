@@ -11,7 +11,9 @@ Guide written by <a href="https://retroachievements.org/user/bugmeat">bugmeat</a
 
 A mini-sequel to EarthBound, starring Mr. Saturn and Jeff. Short but sweet, Hat Quest is one of the most advanced hacks released to date. It’s also the first finalized hack to make liberal use of map editing, advanced event-based changes, and a bevy of other recent discoveries. This game was made with classic puzzle adventure games in mind, so expect a lot of old-school LucasArts-style action. Released by Mr. Tenda in 2005.
 
-## Known Softlocks
+## FAQ
+
+### Known Softlocks
 
 Quest of Hat features a few game breaking bugs, here are most of the ones players have encountered. The solution for all of these is either reload or start from the beginning.
 
@@ -21,6 +23,50 @@ Quest of Hat features a few game breaking bugs, here are most of the ones player
 - The mouse outside Everdred's house doesn't move to the nearby tree.
 - Inventory full upon recieving a key item.
 - Dying to the final boss.
+
+### My Inventory Is Full, What's Safe To Drop?
+
+Peanut Cheese Bar
+
+Hamburger
+
+Coffee
+
+Cookie
+
+Banana
+
+Skip Sandwich
+
+### What Item Box Am I Missing?
+
+A checklist of the item boxes in the game (big thanks to <a href="https://retroachievements.org/user/orangepeelbeef">orangepeelbeef</a> for compiling)
+
+Onett - Hamburger (Entrance to Twoson)
+
+Onett - Can of Fruit Juice (Arcade)
+
+Onett - Bread Roll (Hospital)
+
+Onett - Bad Key Machine (Inventor Kid's House)
+
+Twoson - Skip Sandwich (South Road)
+
+Twoson - Cookie
+
+Twoson - Tomato Juice
+
+Bakery - Fork
+
+Bakery - Glasses
+
+Bakery - Croissant
+
+Factory - Small Key
+
+
+
+
 
 ## New Game Options
 
