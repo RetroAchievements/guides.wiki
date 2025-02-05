@@ -16,6 +16,7 @@ A mini-sequel to EarthBound, starring Mr. Saturn and Jeff. Short but sweet, Hat 
 Quest of Hat features a few game breaking bugs, here are most of the ones players have encountered. The solution for all of these is either reload or start from the beginning.
 
 - Dropping the following key items: Envelope, ATM Card, Small Key, Paino Spray, ID Card, Whiskey, Tomato Juice, Glasses, Car Keys, Fork, Titanium Key, Bad Key Machine, Cheese, Red Sword, Dusty Key
+- Exiting the room behind the waterfall without talking to Hint Guy
 - Walking behind Everdred in his house.
 - The mouse outside Everdred's house doesn't move to the nearby tree.
 - Inventory full upon recieving a key item.
@@ -231,15 +232,7 @@ Head to the bakery below you. Give the jar of hot sauce to the cashier and open 
 
 </pre></big>
 
-Inspect the **bin beside the pizzeria** for an **item**. 
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248288.png">
-
-<big><pre>
-[Present Pilferer (5)](https://retroachievements.org/achievement/224753)
-</pre></big>
-
-Go back up to Chet Hanks by the car in the north part of town and give him the Glasses. Talk to him. Check the car for a ticket and keys, **DO NOT DROP THESE KEYS, THEY ARE A KEY ITEM**. Head to the cliff to the west of town to use they Keys on the second box. Head back to Twoson using the Titanium Key.
+Inspect the **bin beside the pizzeria** for an **item**. Go back up to Chet Hanks by the car in the north part of town and give him the Glasses. Talk to him. Check the car for a ticket and keys, **DO NOT DROP THESE KEYS, THEY ARE A KEY ITEM**. Head to the cliff to the west of town to use they Keys on the second box. Head back to Twoson using the Titanium Key.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248289.png">
 
@@ -275,7 +268,16 @@ A man outside a house on the west side of town will ask you some questions befor
 <big><pre>
 [Worthy Cause (3)](https://retroachievements.org/achievement/224757)
 
-</pre></big>Head to the pizzeria to the south-east of the kid's house and pick up the cheese outside. **DO NOT DROP THIS CHEESE OR YOU ARE TOAST**. Enter and buy the **Red Sword**. In the southwest corner of town, use the following items on the three usable boxes if you haven't already: Fork, Keys, Bad Key Machine. Approach the remaining obstacle, the red rabbit, and use the red sword on it. Head back to Twoson.
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248288.png">
+
+<big><pre>
+[Present Pilferer (5)](https://retroachievements.org/achievement/224753)
+</pre></big>
+
+Head to the pizzeria to the south-east of the kid's house and pick up the cheese outside. **DO NOT DROP THIS CHEESE OR YOU ARE TOAST**. Enter and buy the **Red Sword**. In the southwest corner of town, use the following items on the three usable boxes if you haven't already: Fork, Keys, Bad Key Machine. Approach the remaining obstacle, the red rabbit, and use the red sword on it. Head back to Twoson.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248293.png">
 
