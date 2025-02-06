@@ -82,10 +82,22 @@ Interact with hat on the table.
 Exit the house and get the number for the Saturn Save Foundation and your first photo. Talk to the Mr. Saturn beside the hot spring sign to get a cup of **Coffee**. 
 Head left and through the cave, **talk to the Mr. Saturn at the foot of the ladder** who tell's you the password for a door behind a waterfall. Exit the cave on the left. Exit Saturn Valley from the entrance south, walk through the cave to the left until you reach Grapefruit Falls.
 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/244803.png">
 
 <big><pre>
 [Café Saturn (1)](https://retroachievements.org/achievement/221512)
+
+Picture #1 | Coffee Time
+
+<img src="https://i.imgur.com/gGdlZze.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/oxqPwkV.png" alt="picture 1" width="256" height="224">
+
+You need to talk to this Mr. Saturn to gain access to the next area
+
+<img src="https://i.imgur.com/CsFT1lB.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/uwdgKWq.png" alt="picture 1" width="256" height="224">
+
 
 
 
@@ -102,6 +114,9 @@ Walk behind the waterfall to the north, when prompted to say the password, wait 
 
 </pre></big>
 
+Once you get this prompt, relax for 3 minutes. If you don't get it, go back and talk to Mr. Saturn
+
+<img src="https://i.imgur.com/CPWrTm2.png" alt="picture 1" width="256" height="224">
 
 
 ### Ness's House 
@@ -114,6 +129,8 @@ Exit the house and go south.
 
 Head to the centre of town to get your second photo and talk to Dr. Andonuts, who will bring you to Onett. 
 
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/244804.png">
 
 <big><pre>
@@ -121,6 +138,9 @@ Head to the centre of town to get your second photo and talk to Dr. Andonuts, wh
 
 </pre></big>
 
+Picture 2
+
+<img src="https://i.imgur.com/yEsZygf.png" alt="picture 1" width="256" height="224">
 
 
 
@@ -135,6 +155,9 @@ Head up towards the police barricade and defeat the guard. Talk to the mayor to 
 
 </pre></big>
 
+Present 1
+
+<img src="https://i.imgur.com/guP7eo1.png" alt="picture 1" width="256" height="224">
 
 ### Twoson 
 
@@ -144,7 +167,7 @@ Buy an ATM card for $5. After a scene, talk to Jeff and have him open the lock o
 
 ### Factory
 
-Enter the door right beside the one you came through, and again to reach the save room. **Take the key from the bin**. Exit the save room and go back through the door directly beside you. Once through, head to the door on the right. Enter the next door. Enter the door on the right. Enter the next door. Use the small key on the next door.
+Make your way to Door C. **Take the key from the bin**. Exit Room C and head through the doors to Door H. Use the key on the door.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/244805.png">
 
@@ -152,6 +175,17 @@ Enter the door right beside the one you came through, and again to reach the sav
 [Happy Birthday Louie!! (3)](https://retroachievements.org/achievement/221514)
 
 </pre></big>
+
+Factory Guide, Get the key from behind door C to unlock door H
+
+<img src="https://i.imgur.com/jpNkbRN.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/ouWk1F3.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/CJIJ9hH.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/cM8qIlL.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/rPEl7ej.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/eibMGyT.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/mLiGKdp.png" alt="picture 1" width="256" height="224">
+
 
 
 ### Twoson
@@ -163,7 +197,14 @@ Enter the door right beside the one you came through, and again to reach the sav
 <big><pre>
 [Mayah (3)](https://retroachievements.org/achievement/224765)
 
-</pre></big>Exit the house and head to the department store. Go up 2 floors and buy a bottle of Windex from the clerk. **Talk to the kid at the arcade machine closest to the window for a photo**. Head outside and downtown to Apple Kid's house. Trade the windex for Paino Spray.
+</pre></big>
+
+You need to talk to the kid on the right to enter the Mayor's House.
+
+<img src="https://i.imgur.com/YS1iGD8.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/ZUBLjUh.png" alt="picture 1" width="256" height="224">
+
+Exit the house and head to the department store. Go up 2 floors and buy a bottle of Windex from the clerk. **Talk to the kid at the arcade machine closest to the window for a photo**. Head outside and downtown to Apple Kid's house. Trade the windex for Paino Spray.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/244808.png">
 
@@ -176,7 +217,9 @@ Enter the door right beside the one you came through, and again to reach the sav
 
 ### Twoson Sidequests
 
-Head to Golden Day and use the Paino Spray on the piano player. Examine the spray in your inventory if you're having trouble getting it to work. 
+Head to Golden Day and examine the Paino Spray in your inventory. You'll notice the label is mispelled and says "Piano Spray". After learning this, spray it on the pianist. 
+
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/495335.png">
 
@@ -184,6 +227,9 @@ Head to Golden Day and use the Paino Spray on the piano player. Examine the spra
 [Piano Spray (1)](https://retroachievements.org/achievement/439390)
 
 </pre></big>
+
+<img src="https://i.imgur.com/3xkP8XO.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/qGlAprV.png" alt="picture 1" width="256" height="224">
 
 Speak with the cellist. 
 
@@ -201,13 +247,23 @@ Talk to the grey-haired man and then head to the hospital to the north, talk to 
 <big><pre>
 [Mugsy (1)](https://retroachievements.org/achievement/224918)
 
-</pre></big>Head to Polestar across the road from the park for a missable photo. The other 3 photo ops you need here are;
+</pre></big>
+
+<img src="https://i.imgur.com/qGuwSBL.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/WRQv2jJ.png" alt="picture 1" width="256" height="224">
+
+Head to Polestar across the road from the park for a missable photo. The other 3 photo ops you need here are;
 
 1.) Examine the sign outside apple kid's house
 
 2.) Outside the theatre
 
 3.) Talk to the boy on the top floor of the dept. store.
+
+<img src="https://i.imgur.com/wMu1Oet.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/SdmuIxA.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/Agx96EW.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/X6eEiYi.png" alt="picture 1" width="256" height="224">
 
 There's an item box south of Twoson far down the road that contains a **Skip Sandwich**. Lastly, check in on **Orange Kid**.
 
@@ -217,6 +273,11 @@ There's an item box south of Twoson far down the road that contains a **Skip San
 [Bestseller Incoming (1)](https://retroachievements.org/achievement/221516)
 
 </pre></big>
+
+Present #2 | Orange Kid
+
+<img src="https://i.imgur.com/kit8bqu.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/4kHEn0L.png" alt="picture 1" width="256" height="224">
 
 
 
