@@ -6,6 +6,7 @@ Guide written by <a href="https://retroachievements.org/user/bugmeat">bugmeat</a
 ## Version History
 
 - v.1.0 (05.02.2025): Initial Release
+- v.2.0 (06.02.2025): Added Images + General Revision
 
 ## About
 
@@ -54,7 +55,7 @@ Twoson - Skip Sandwich (South Road)
 
 Twoson - Cookie (Pizzeria)
 
-Twoson - Tomato Juice
+Twoson - Tomato Juice (Hotel Room)
 
 Bakery - Fork
 
@@ -381,6 +382,11 @@ Presents 8 & 9
 <img src="https://i.imgur.com/fU6odDv.png" alt="picture 1" width="256" height="224">
 <img src="https://i.imgur.com/ONNmVnL.png" alt="picture 1" width="256" height="224">
 
+Returning to Twoson using the Titanium Key
+
+<img src="https://i.imgur.com/dqL0ITo.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/c5AIRGN.png" alt="picture 1" width="256" height="224">
+
 ### Twoson
 
 Enter the movie threatre and show the lady your ticket. See both movies before exiting the back door. Head back to Onett.
@@ -397,7 +403,11 @@ Enter the movie threatre and show the lady your ticket. See both movies before e
 
 </pre></big>
 
+Double Feature
 
+<img src="https://i.imgur.com/xlTTlRG.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/l6MSE2B.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/km5p4I1.png" alt="picture 1" width="256" height="224">
 
 ### Onett
 
@@ -417,6 +427,12 @@ A man outside a house on the west side of town will ask you some questions befor
 [Present Pilferer (5)](https://retroachievements.org/achievement/224753)
 </pre></big>
 
+Inventor Kid's House | Present #10
+
+<img src="https://i.imgur.com/q3VN89h.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/ejBjBrh.png" alt="picture 1" width="256" height="224">
+
+
 Head to the pizzeria to the south-east of the kid's house and pick up the cheese outside. **DO NOT DROP THIS CHEESE OR YOU ARE TOAST**. Enter and buy the **Red Sword**. In the southwest corner of town, use the following items on the three usable boxes if you haven't already: Fork, Keys, Bad Key Machine. Approach the remaining obstacle, the red rabbit, and use the red sword on it. Head back to Twoson.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248293.png">
@@ -425,6 +441,10 @@ Head to the pizzeria to the south-east of the kid's house and pick up the cheese
 [Keys to Success (5)](https://retroachievements.org/achievement/224758)
 </pre></big>
 
+<img src="https://i.imgur.com/1wElHB3.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/vbPvQt4.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/W2D3AjA.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/u4aGBDp.png" alt="picture 1" width="256" height="224">
 
 ### Twoson
 
