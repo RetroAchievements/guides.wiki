@@ -52,7 +52,7 @@ Onett - Bad Key Machine (Inventor Kid's House)
 
 Twoson - Skip Sandwich (South Road)
 
-Twoson - Cookie
+Twoson - Cookie (Pizzeria)
 
 Twoson - Tomato Juice
 
@@ -283,7 +283,7 @@ Present #2 | Orange Kid
 
 ### Twoson
 
-Back at Golden Day, use the paino spray on the man across the table from the grey haired man. Mug him and head to the pizzeria south of the bar. Talk to the prisoner then go back to the bar and use your ID card to get whiskey. Bring it back to the prisoner. Leave the pizzeria and return to the house you entered Twoson from. Give Everdred your small key and exit Burglin Park.
+Back at Golden Day, use the paino spray on the man across the table from the grey haired man. Mug him and head to the pizzeria south of the bar. Open the present for a cookie, then go through the left door. Talk to the prisoner then go back to the bar and use your ID card to get whiskey. Bring it back to the prisoner. Leave the pizzeria and return to the house you entered Twoson from. Give Everdred your small key and exit Burglin Park.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/244809.png">
 
@@ -291,7 +291,15 @@ Back at Golden Day, use the paino spray on the man across the table from the gre
 [Identity Theft (3)](https://retroachievements.org/achievement/221511)
 </pre></big>
 
-Head for the hotel and use the Paino Spray on the hotel receptionist to rest. Pick up the **Tomato Juice** from the hotel room and return to Everdred's house. Buy and eat a **Banana** from the banana vendor in the park for an optional achievement. Pick up a **Big Battery** and a **Jar of Hot Sauce** from the vendors too while you're here. Try not to talk to the vendor second from the left, he will give you a For Sale Sign that you can't drop. It's not softlock-inducing, but it could be a bit of a headache if you're struggling with inventory management. Talk to Everdred and use the key he gives you to open the door to the factory.
+
+Spraying Man for ID | Pizzeria Entry | Present #3 | Give Small Key to Everdred
+
+<img src="https://i.imgur.com/yelhK29.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/H28Dnol.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/4m1d9JA.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/gdQVY5J.png" alt="picture 1" width="256" height="224">
+
+Head for the hotel and use the Paino Spray on the hotel receptionist to rest. Pick up the **Tomato Juice** from the hotel room and return to Everdred's house. Buy and eat a **Banana** from the banana vendor in the park for an optional achievement. Pick up a **Big Battery** and a **Jar of Hot Sauce** from the vendors too while you're here. Try not to talk to the vendor second from the left, he will give you a For Sale Sign that you can't drop. It's not softlock-inducing, but it could be a bit of a headache if you're struggling with inventory management. Talk to Everdred and use the key he gives you to open the door to the factory. If you're having trouble opening the door using the key, keep trying - the hit detection on the door is a bit off but you can definitely open it.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248301.png">
 
@@ -299,6 +307,24 @@ Head for the hotel and use the Paino Spray on the hotel receptionist to rest. Pi
 [Infinite Potassium (1)](https://retroachievements.org/achievement/224766)
 
 </pre></big>
+
+Paino Spray The Receptionist | Present #4
+
+<img src="https://i.imgur.com/U6Akd3n.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/1Od00UL.png" alt="picture 1" width="256" height="224">
+
+These are the vendors you need to talk to
+
+<img src="https://i.imgur.com/mIYFhgV.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/ZxXXovj.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/XcGr9Fl.png" alt="picture 1" width="256" height="224">
+
+Use the Titanium Key on the door
+
+<img src="https://i.imgur.com/XGoit3o.png" alt="picture 1" width="256" height="224">
+
+
+
 
 
 
@@ -317,7 +343,7 @@ Head down the ladder and head right. Head up the ladder.
 
 ### Onett
 
-Exit the house and head south to Onett Town. Head to the Hotel in the southeast and check the sign for what should be your last photo op. 
+Exit the house and head south to Onett Town. Head south down the road from the man and the car towards the hotel for what should be your last photo op. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248297.png">
 
@@ -325,6 +351,8 @@ Exit the house and head south to Onett Town. Head to the Hotel in the southeast 
 [Photogenic (5)](https://retroachievements.org/achievement/224762)
 
 </pre></big>
+
+<img src="https://i.imgur.com/iLuzcAl.png" alt="picture 1" width="256" height="224">
 
 Head to the bakery below you. Give the jar of hot sauce to the cashier and open the presents, specifically the Glasses and the Fork in the boxes to the left. **DO NOT DROP THE FORK, IT IS A KEY ITEM**. Head to the cliff to the west of town and use the fork on the first box.
 
@@ -335,7 +363,12 @@ Head to the bakery below you. Give the jar of hot sauce to the cashier and open 
 
 </pre></big>
 
-Inspect the **bin beside the pizzeria** for an **item**. Go back up to Chet Hanks by the car in the north part of town and give him the Glasses. Talk to him. Check the car for a ticket and keys, **DO NOT DROP THESE KEYS, THEY ARE A KEY ITEM**. Head to the cliff to the west of town to use they Keys on the second box. Head back to Twoson using the Titanium Key.
+Feeding Bread Man Your Special Sauce | Presents 5, 6 and 7
+
+<img src="https://i.imgur.com/mXJpqXJ.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/aE8SmQb.png" alt="picture 1" width="256" height="224">
+
+Inspect the **bin beside the pizzeria** for an **item**. Go left for another. Go back up to Chet Hanks by the car in the north part of town and give him the Glasses. Talk to him. Check the car for a ticket and keys, **DO NOT DROP THESE KEYS, THEY ARE A KEY ITEM**. Head to the cliff to the west of town to use they Keys on the second box. Head back to Twoson using the Titanium Key.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248289.png">
 
@@ -343,6 +376,10 @@ Inspect the **bin beside the pizzeria** for an **item**. Go back up to Chet Hank
 [Just Like the Movie (3)](https://retroachievements.org/achievement/224754)
 </pre></big>
 
+Presents 8 & 9
+
+<img src="https://i.imgur.com/fU6odDv.png" alt="picture 1" width="256" height="224">
+<img src="https://i.imgur.com/ONNmVnL.png" alt="picture 1" width="256" height="224">
 
 ### Twoson
 
