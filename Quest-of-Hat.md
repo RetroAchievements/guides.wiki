@@ -39,6 +39,10 @@ Banana
 
 Skip Sandwich
 
+Bread Roll
+
+Can of Fruit Juice
+
 ### What Item Box Am I Missing?
 
 A checklist of the item boxes in the game (big thanks to <a href="https://retroachievements.org/user/orangepeelbeef">orangepeelbeef</a> for compiling)
@@ -68,6 +72,10 @@ Factory - Small Key
 ### Do I Yahoo?
 
 In the New Game menu, IQ Level is text speed, "Do you yahoo?" is Stereo/Mono
+
+### I have no money!
+
+Once you have an ATM Card, ring the Saturn Save Foundation and they will transfer infinite money into your account. Thanks guys!
 
 # Mastery Walkthrough
 
