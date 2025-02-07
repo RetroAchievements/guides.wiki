@@ -352,7 +352,7 @@ Head down the ladder and head right. Head up the ladder.
 
 ### Onett
 
-Exit the house and head south to Onett Town. Head south down the road from the man and the car towards the hotel for what should be your last photo op. 
+Exit the house and head south to Onett Town. Head south down the road from the man and the car towards the hotel for what should be your last photo op. If its not triggering for you, examine the sign outside the hotel. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248297.png">
 
