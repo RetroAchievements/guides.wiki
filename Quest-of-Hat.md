@@ -75,7 +75,7 @@ In the New Game menu, IQ Level is text speed, "Do you yahoo?" is Stereo/Mono
 
 ### I have no money!
 
-Once you have an ATM Card, ring the Saturn Save Foundation and they will transfer infinite money into your account. Thanks guys!
+Buying the Peanut Cheese Bar from the Mr. Saturn at the start of the game glitches the game into haivng you keep your cash post-mugging. Alternatively, once you have an ATM Card, ring the Saturn Save Foundation after acquiring the paino spray and they will transfer infinite money into your account. Thanks guys!
 
 # Mastery Walkthrough
 
@@ -89,7 +89,7 @@ Interact with hat on the table.
 ### Mr. S's House
 
 Exit the house and get the number for the Saturn Save Foundation and your first photo. Talk to the Mr. Saturn beside the hot spring sign to get a cup of **Coffee**. 
-Head left and through the cave, **talk to the Mr. Saturn at the foot of the ladder** who tell's you the password for a door behind a waterfall. Exit the cave on the left. Exit Saturn Valley from the entrance south, walk through the cave to the left until you reach Grapefruit Falls.
+Head left and through the cave, **talk to the Mr. Saturn at the foot of the ladder** who tell's you the password for a door behind a waterfall. Talk to the Mr. Saturn by the left exit and buy a *Peanut Cheese Bar*. Buying this now could be essential to holding onto your cash later. It's taking up valuable inventory space, however, so eat it and continue. Exit the cave on the left. Exit Saturn Valley from the entrance south, walk through the cave to the left until you reach Grapefruit Falls.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/244803.png">
