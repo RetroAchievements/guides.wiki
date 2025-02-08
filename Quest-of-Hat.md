@@ -470,7 +470,7 @@ Check the rock by the door for a key and use it to enter the house. Check the mo
 [Piece of Cheese (3)](https://retroachievements.org/achievement/224759)
 
 </pre></big>
-Enter the basement. Check the box and use the dusty key on the door in the save room 4 times to open it. Fight the Chimneysweep normally, during the pokey battle use **Tomato Juice** and then **Red Sword** to defeat him.
+Enter the basement. **SAVE YOUR GAME, THERE ARE ACHIEVEMENTS FOR THE FINAL BOSS THAT CAN BE MISSED** Check the box and use the dusty key on the door in the save room 4 times to open it. Fight the Chimneysweep normally, during the pokey battle use **Tomato Juice** and then **Red Sword** to defeat him.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/248295.png">
 
