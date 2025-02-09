@@ -530,7 +530,8 @@ _Leon: Kill all the crows in the R.P.D. Station_
 - 4F Helipad (7, spawn as soon as you leave from the start)
 - 2F Corridor (3)
 - 1F Outdoor Back (7, spawn after after saving Ada, three can only be reached throught the Communications Room vent into the Outdoor)
- 
+</details>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/185730.png">
 
 <big><pre>
