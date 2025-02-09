@@ -672,7 +672,12 @@ Oki's wolf form can become invincible once he howls or gets a blue aura around h
 <img src="https://i.imgur.com/VtWE76K.png" width="480">
 
 ***
-    
+
+## WARNING
+Once you go through the Spirit Gate once, you may not return - and there are several missable things in this area! Animals and Clovers can be found on the guides I linked above. 
+
+***
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273555.png">
 
 <big><pre>
@@ -687,7 +692,7 @@ This is one of the missable things to do in Kamiki Village 100 years ago, alongs
 <img src="https://i.imgur.com/d7tDsje.png" width="480">
 
 ***
-    
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273557.png">
 
 <big><pre>
