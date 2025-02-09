@@ -527,9 +527,9 @@ _Leon: Kill all the crows in the R.P.D. Station_
  
 <details><summary>Spoilers</summary>There's a total of 17 crows in the R.P.D. Station which are:
 
-- Seven in the Helipad, that spawn whn you come back to it
-- Seven in the Outdoor Back, which will spawn when coming back after saving Ada, three can only be reached if you exit throught the Communications Room vent into the Outdoor
-- Three in 2F Corridor.</details>
+- 4F Helipad (7, spawn as soon as you leave from the start)
+- 2F Corridor (3)
+- 1F Outdoor Back (7, spawn after after saving Ada, three can only be reached throught the Communications Room vent into the Outdoor)
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/185730.png">
 
