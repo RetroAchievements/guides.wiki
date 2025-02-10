@@ -1929,25 +1929,84 @@ After the battle, more cutscenes will play, and you'll get...
 _Learn the secrets behind the Ethos religion._
 </pre></big>
 
-## 4.8) Babel Tower | **Total points: 25**
+## 4.8) Up, up and away | **Total points: 65**
 
-It's everyone favorite dungeon time!
+Your next objective is to scale the Babel Tower and talk to the folks at Shevat. There will be some very difficult achievements there and on the way there, so let's get ready for them first.
 
-Your next destination is the Babel Tower, located in the center of the Aquvy region. Finishing this dungeon is the point of no return for buying 
+Your party should consist of Billy, Elly and Fei.
 
+1. Buy 3x E Circuits and equip them to Weltall (remember that Guided Shots are Weltall's only means to deal damage in a no-gear-upgrade challenge, so having more EthAmp will massively improve his damage).
+2. Go get some EtherStones fighting Mammoths in the Barren areas of larger Aquvy Continent. You'll be able to buy EtherStones in Shevat, but having a few extra ones now will help you on your way up there. I had 5. They also drop EtherStoneLg, which gives you +5 Ether. Sadly, it's only a 5% chance drop. If you got any, consider yourself lucky.
+3. If you don't have at least 3x EtherDoublers, go get the remaining ones in Nisan (YOUR LAST CHANCE TO GET THOSE).
+4. If you need money, go fight Quadrafoots in the small patch of desert near Kislev, which have high encounter chance and will give 1000 G per battle, as well as drop MagneticCoats. Elly with 2 EP Ethers and Billy with his EtherDoubler square attack will one-shot them.
+5. Stock up on Omegasols (99) and have a few Zetasols and Rosesols just in case (but you should have enough of them if you're playing the game normally). You can buy those with Maison in the Yggdrasil.
 
+It's worth noting that, once you complete the first part of Babel Tower, you won't be able to go back to the open world for a while, and once you do, you won't be able to get items in Nisan anymore. Also, you won't be able to get [That's What Friends Are For](https://retroachievements.org/achievement/129071) anymore, if, for some reason, you didn't get it when I told you to.
 
-Don't need to use EtherDoubler when fighting normal enemies as Elly because that's overkill. But equip EtherDoubler before activating the train (Ramsus fight).
+### 4.8.1) Babel Tower
 
-You will kill Seibzehn in 2 hits.
+These are the ruins of the spaceship that exploded at the beginning of the game, by the way.
+
+There are two achievements you'll get on your way up, and one more achievement at the top. I suggest you first play through the level normally, finding all 22 treasure chests (refer to Shotgunnova's guide for precise treasure locations). There'll be quite a lot of forced encounters here. See the tip below for instructions on how to deal with them effortlessly.
+
+**PRO-TIP**: how to ANNIHILATE every single enemy in this area. Equip your characters as follows:
+- Fei: EtherStones (if you have extras). Don't worry about EtherDoubler for now, as it's overkill. Weltall: 3x E Circuits.
+- Elly: 3x EtherStones (if you have extras). Don't worry about EtherDoubler for now, as it's overkill. Vierge: 3x E Circuits.
+- Billy: 1x EtherDoubler, 2x EtherStones. Renmazuo: 1x Power Magic, 2x E Circuit.
+
+Your strategy will be the following in all battles:
+- Elly (will likely get the first turn): 2x EP Ethers.
+- Billy: Square attack.
+- Fei: Guided Shots.
+
+No enemy will ever hit you if you follow this simple strategy.
+
+It should be noted that Elly can also one-shot all enemies at once with her Aerods, but that's just a waste of 400 Fuel. Stick to the strategy above and you'll be fine.
+
+So, back to the walkthrough. Get all 4 treasure chests in the flooded room. **Get used to this area. Practice your jumps here. You'll need it.**
+
+Once you go up the rope, you'll need to get off of your gears and enter the human sized door nearby. Grab the item there and examine the computer in front of the chair that's on the "wall" here. A transport shuttle will appear. Save your game.
+
+**IMPORTANT**: this is the actual point of no return to get the Nisan items and for leaving to the world map in a long while. Once you go down to the transport shuttle, that's it. You can't go back anymore.
+
+Enter the transport shuttle and grab the 4 items there. **Equip Elly with an EtherDoubler before you turn the transport shuttle on, as you'll get sucked into a boss battle with Ramsus**.
+
+**Boss**: Wyvern | 5000 HP
+
+This battle is so pathetic Ramsus might very well go home and press charges. One Aerods (with an EtherDoubler) and he's gone. If you forgot your EtherDoubler, then 1x Aerod and 1x Square attack with Billy should do the trick. If you're somehow weak enough that even that didn't kill him, and Fei's Guided Shot will do it.
+
+Save your game if you want, and enter the only passage that's open. There are no fixed encounters here, so we're back to random encounters. Despite that, stick to the strategy I recommended and you'll have 0 problem dealing with them. Feel free to remove Elly's EtherDoubler, as that's overkill. Make sure to grab all 8 treasure chests here.
+
+**PRO-TIP**: once you get to the room with the big computers where you unlock the door to the next section, practice exiting out of there in only 4 jumps for a while. It'll be helpful for the next achievement we'll do.
+
+![2025-02-09T17-10-47Z](https://github.com/user-attachments/assets/b79e24e2-2db2-4594-90fe-7eeaf71b6914)
+![2025-02-09T17-10-51Z](https://github.com/user-attachments/assets/2be763e2-7eca-4938-90ff-e967bf45cb68)
+![2025-02-09T17-10-53Z](https://github.com/user-attachments/assets/4a12762f-7284-479c-969b-d6651046e84c)
+![2025-02-09T17-32-04Z](https://github.com/user-attachments/assets/68654db5-b0bf-46df-a594-70f546e48397)
+![2025-02-09T17-32-12Z](https://github.com/user-attachments/assets/23795481-bebf-44f2-afdc-b5a58a9d961d)
+
+Next, when you get back outside, hop on your gears again and practice getting out of the well in 2 jumps.
 
     
+![2025-02-09T17-37-01Z](https://github.com/user-attachments/assets/c86c5408-e757-4a8e-b195-e817980a7c99)
+![2025-02-09T17-37-10Z](https://github.com/user-attachments/assets/2caaf2f5-7b1c-4a0a-af01-1e489faeda73)
+![2025-02-09T17-37-24Z](https://github.com/user-attachments/assets/00a6f38e-26cc-4f66-a343-78bc47373a5f)
+
+Keep on going until you reach the place with a suspended circular bridge, and 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140142.png">
+
+
+![output22](https://github.com/user-attachments/assets/dce66d87-006c-4c9c-9fdf-429bfc52ae0c)
+
+
 
 <big><pre>
 [Nothing But Thieves (5)](https://retroachievements.org/achievement/119520)
 _Find all item boxes in Babel Tower._
 </pre></big>
+
+
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140199.png">
