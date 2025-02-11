@@ -1994,13 +1994,29 @@ Next, when you get back outside, hop on your gears again and practice getting ou
 
 Keep on going until you reach the place with a suspended circular bridge, and 
 
+
+
+![Skip_Circular_Stutter-ezgif com-optimize(2)](https://github.com/user-attachments/assets/39fd5516-e0b1-44f9-9833-2f45522dd791)
+![4_Jumps_Control_room_bigger-ezgif com-optimize](https://github.com/user-attachments/assets/7dee18e8-7964-41a7-b91a-7cfffd5dc5c6)
+
+
+![2_Jump_Well-ezgif com-optimize](https://github.com/user-attachments/assets/7538aed2-ebd1-4920-961e-8ed84320b718)
+
+![Stutter_Step_Final_Easy-ezgif com-optimize](https://github.com/user-attachments/assets/a82de9c6-1dcb-46f0-89df-1c7f2976f74f)
+
+![Last_Stutter_Step_HARD-ezgif com-speed](https://github.com/user-attachments/assets/6a3b25e7-9f6a-4aa8-bbea-5fd38f94a70e)
+
+![Rope_Swing-ezgif com-optimize](https://github.com/user-attachments/assets/44943db3-5a4a-4999-815e-62e0fc57ed63)
+
+![Last_Stutter_Step_Fail-ezgif com-optimize](https://github.com/user-attachments/assets/01b9b946-840f-4832-aa09-68039e5bc4a8)
+
+![Exit_Claw_Walking-ezgif com-optimize](https://github.com/user-attachments/assets/51989873-556f-4c38-962b-18936484fa32)
+
+
+
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140142.png">
-
-
-![output22](https://github.com/user-attachments/assets/dce66d87-006c-4c9c-9fdf-429bfc52ae0c)
-
-
-
 <big><pre>
 [Nothing But Thieves (5)](https://retroachievements.org/achievement/119520)
 _Find all item boxes in Babel Tower._
