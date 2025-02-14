@@ -39,7 +39,7 @@
 - [Neo Geo CD](Neo-Geo-CD) (Nothing yet!)
 - [Neo Geo Pocket](Neo-Geo-Pocket) (Nothing yet!)
 ## Other
-- [3DO](3DO-Interactive-Multiplayer) (Nothing yet!)
+- [3DO](3DO-Interactive-Multiplayer)
 - [Amstrad CPC](Amstrad-CPC) (Nothing yet!)
 - [Apple II](Apple-II)
 - [Arcade](Arcade)
