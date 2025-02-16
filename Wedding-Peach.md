@@ -96,7 +96,7 @@ This is the Crane Game. Hold the Confirm button down to move the crane arm back 
 
 This is the Window Shell Game. There will be three images, each one’s border colored by each girl’s theme color. The images will then shift around about 20 or so times, and your task is to select the picture that is assigned to your character, NOT any of the others! You also need to select your image as quickly as possible. Selecting your image first is 50 points, selecting it second is 40 points, and selecting it last is 30 points. A miss or an incorrect image selection is worth nothing. The minigame is done in three rounds.
 
-A suggestion I’ve seen is to just keep your eyes focused on the center of the screen rather than trying to follow your image around since it eventually shuffles around too fast to keep track of.
+A suggestion I’ve seen is to just keep your eyes focused on the center of the screen rather than trying to follow your image around since it eventually shuffles around too fast to keep track of. I also highly recommend focusing on the color of your image's background, rather than on Jama-P himself.
 
 ***
 
