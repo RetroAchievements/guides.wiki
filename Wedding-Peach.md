@@ -108,7 +108,7 @@ In order to get the **A Devil’s Kiss Isn’t Sweet** cheevo, you need to avoid
 
 Luckily, the fire barriers are not random. Pay attention to Igneous’ sprite – if his back is turned to the player, he’s activating one. This is made more obnoxious because even if your attacks hit him as he’s activating a barrier, they will bounce off him. The girls need to hit him when he’s flying around facing the player. When he’s hit, he’ll appear stunned, giving you a moment to breathe from jumping over barriers. This isn’t easy though, with how slow the girls move around compared to him, tripping over the barriers, as well as his bat familiar blocking attacks.
 
-To get the three Story Mode achievements, you want your character to have the highest score after completing all of the minigames. I’m not positive if you have to hit Igneous during the final minigame, so I err on the side of caution and try to do so to get some score. You actually don’t have to beat him however – I lost on my 8 minigame days run and still got *The Third Story Mode Cheevo* no problem.
+To get the three Story Mode achievements, you want your character to have the highest score after completing all of the minigames. I’m not positive if you have to hit Igneous during the final minigame, so I err on the side of caution and try to do so to get some score. You actually don’t have to beat him however – I lost on my 8 minigame days run and still got **The Third Story Mode Cheevo** no problem.
 
 ***
 
