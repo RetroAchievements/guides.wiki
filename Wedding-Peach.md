@@ -14,7 +14,7 @@ Now you have another set of three options:
 
 _Ohanashi (“Story”)_ | _Minigame_ | _Omake (“Extras”)_
 
-Minigame Mode allows you to practice each game until you get proficient enough to tackle them in Story Mode. Extras just has music and sound, along with an option to turn the transformation sequences on or off. The annoying thing about this game is that each time you back out of one of these options, you have to go through the whole process of choosing the number of players and the character you want to use.
+Minigame Mode allows you to practice each game until you get proficient enough to tackle them in Story Mode. Extras just has music and sound, along with an option to turn the transformation sequences on or off. The annoying thing about this game is that each time you back out of one of these options, you have to go through the whole process of choosing the number of players and the character you want to use all over again.
 
 For Story Mode, you have three more options, which are basically 4 minigames, 6 minigames, or 8 minigames in a given day. The girls will spend three days playing these minigames, so this choice means you’ll either be playing 12, 18, or 24 minigames in a row before doing the Final Minigame. Don’t worry about playing perfectly for every minigame, especially since there is RNG to worry about. Simply do your best in each one and maintain a decent point lead over your opponents.
 
