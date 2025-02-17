@@ -20,7 +20,7 @@ This is a surprisingly good pocket version of Tetris that I personally would've 
 
 [**Step 1: Beating the three game modes**](#step-1-Beating-the-three-game-modes--total-points-999)
 
-You'll
+You can get all the progression achievements by beating the 3 available game modes. Marathon, 3 Minute, and 40 lines mode. Marathon is the classic, last as long as possible until your stack hits the top of the screen mode and 
 
 Here you can give a detailed explanation about every step, such as what the achievements are about, if there are any missables in this step, general tips to make sure every achievement is gotten in one run etc.
 
