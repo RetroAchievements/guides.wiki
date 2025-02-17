@@ -13,9 +13,44 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 
 # 2) Introduction
 
-This is a surprisingly good pocket version of Tetris that I personally would've never known about if I didn't about it on the website. Includes modern features like hard drops, rotations in both directions, piece holds, and t-spins. This set is the easiest to try to beat and master for Tetris series, where I was able to master it and beat it within a few hours, but had to look for additional tips and strategies to get there. The guide will take you through what I found so you can get a new slick badge on your profile.
+This is a surprisingly good pocket version of Tetris that I personally would've never known about if I didn't hear about it on the website. The game includes modern features like hard drops, rotations in both directions, piece holds, and t-spins. This set, hands down, is the easiest to try to beat and master within the Tetris series, where I was able to master it and beat it within a few hours of playing. For a few of the harder achievements I had to look for additional tips and strategies to get them. This guide will take you through what I found so you can get a slick new Tetris badge on your profile.
 
 
+# 3) Walkthrough
+
+[**Step 1: Beating the three game modes**](#step-1-Beating-the-three-game-modes--total-points-999)
+
+You'll
+
+Here you can give a detailed explanation about every step, such as what the achievements are about, if there are any missables in this step, general tips to make sure every achievement is gotten in one run etc.
+
+To make this header link to the section with these achievements, go to where the step is and hover over the header. A link icon should be visible on the left of the header, which you can right-click + copy and then paste where #step-1-dummy-step--total-points-999 currently is. Remove everything of the link before "step".
+
+You can create as many steps as you desire. Recommended is to have one step dedicated to unmissable story achievements, while the others cover game-specific steps (like no-damage bosses, item collection etc.)
+
+***
+
+[**Step 2: Dummy Step 2**](#step-2-dummy-step-2--total-points-999)
+
+Dummy step. Remove if unnecessary.
+
+***
+
+[**Step 3: Dummy Step 3**](#step-3-dummy-step-3--total-points-999)
+
+Dummy step. Remove if unnecessary.
+
+# 4) Dummy Section (conclusion/tips and tricks)
+
+Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
+
+***
+
+## Step 1: Dummy Step | **Total points: 999**
+
+Here is where you list the achievements and a guide for each. If multiple achievements are similar to each other and don't need a separate guide, feel free to put multiple achievement blocks below each other with a description after the final one.
+
+For achievement blocks, please copy the one you prefer from [this page](https://github.com/RetroAchievements/guides/wiki/Achievement-Code-Blocks), or use this [generator](https://raguides-template-generator.vercel.app/) to convert all achievements of a set.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/243225.png">
 
 <big><pre>
@@ -143,15 +178,7 @@ _Clear 40 Lines Mode starting at Level 6_
 _Clear 40 Lines Mode starting at Level 9_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/243225.png">
-
-<big><pre>
-[On Schedule (5)](https://retroachievements.org/achievement/219643)
-_Clear 3 Minute Mode for the first time._
-</pre></big>
-
-    
+ 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/243225.png">
 
 <big><pre>
@@ -191,6 +218,13 @@ _Clear 100 lines in under 6 minutes in Marathon Mode._
 _Clear 40 Lines Mode in under two minutes._
 </pre></big>
 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/243225.png">
+
+<big><pre>
+[On Schedule (5)](https://retroachievements.org/achievement/219643)
+_Clear 3 Minute Mode for the first time._
+</pre></big>
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/243225.png">
 
@@ -239,45 +273,6 @@ _Place on the high score tables of all three games in one session._
 _Achieve a Perfect Clear._
 </pre></big>
 
-# 3) Walkthrough
-
-[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
-
-Here you can give a detailed explanation about every step, such as what the achievements are about, if there are any missables in this step, general tips to make sure every achievement is gotten in one run etc.
-
-To make this header link to the section with these achievements, go to where the step is and hover over the header. A link icon should be visible on the left of the header, which you can right-click + copy and then paste where #step-1-dummy-step--total-points-999 currently is. Remove everything of the link before "step".
-
-You can create as many steps as you desire. Recommended is to have one step dedicated to unmissable story achievements, while the others cover game-specific steps (like no-damage bosses, item collection etc.)
-
-If the step has missables, be sure to make a bulletpoint list like below to inform the reader right away.
-
-* [Missable achievement 1](Link to achievement)
-* [Missable achievement 2](Link to achievement)
-* [Missable achievement 3](Link to achievement)
-
-***
-
-[**Step 2: Dummy Step 2**](#step-2-dummy-step-2--total-points-999)
-
-Dummy step. Remove if unnecessary.
-
-***
-
-[**Step 3: Dummy Step 3**](#step-3-dummy-step-3--total-points-999)
-
-Dummy step. Remove if unnecessary.
-
-# 4) Dummy Section (conclusion/tips and tricks)
-
-Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
-
-***
-
-## Step 1: Dummy Step | **Total points: 999**
-
-Here is where you list the achievements and a guide for each. If multiple achievements are similar to each other and don't need a separate guide, feel free to put multiple achievement blocks below each other with a description after the final one.
-
-For achievement blocks, please copy the one you prefer from [this page](https://github.com/RetroAchievements/guides/wiki/Achievement-Code-Blocks), or use this [generator](https://raguides-template-generator.vercel.app/) to convert all achievements of a set.
 
 ## Step 2: Dummy Step 2 | **Total points: 999**
 
