@@ -22,7 +22,7 @@ Ice Cold Blood (Kyle Sharpe) did a fantastic job with this game, which took the 
 
 * You may notice that I've written this in a different order than the set list. The guide is purely chronological. Choosing to do these in a different order *may* (and probably will) softlock your attempt of completing the set in a single playthrough.
 
-* [Shadow Banisher](https://retroachievements.org/achievement/387002) requires you to kill all non-boss enemies in a single life and session. You can complete this achievement around halfway through the game; until then refrain from quitting and be cautious with your health. After you've earned the achievement, you can quit as die as often as you like without much worry, just remember to save!
+* [Shadow Banisher](https://retroachievements.org/achievement/387002) requires you to kill all non-boss enemies in a single life and session. You can complete this achievement around halfway through the game; until then refrain from quitting and be cautious with your health. After you've earned the achievement, you can quit and die as often as you like without much worry, just remember to save!
 
 * There are two save points in the game; both of which are beds. One is in your bedroom and the other is within the dungeon. When saving, you also replenish your health.
 
