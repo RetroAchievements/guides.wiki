@@ -1,4 +1,3 @@
-
 ![SpongeBob's Truth or Square Banner](https://cdn2.steamgriddb.com/grid/34e2358d7d6bdf0919d64502ffe1354b.png)
 ![PSP Logo](https://allvectorlogo.com/img/2016/05/playstation-portable-psp-logo.png)
 # 1) Synopsis
@@ -483,4 +482,4 @@ Score 80 or more points in a game of Collide & Conch-Er
 This was a fun game for me and brought back a lot of memories because of the references to SpongeBob's show.
 I hope you guys enjoy the game and find this guide helpful in **mastering** the game.
 
-![spongebob thank you](https://media.makeameme.org/created/thank-you-thank-a134605dc3.jpg)
+![SpongeBob says thank you!](https://media.makeameme.org/created/thank-you-thank-a134605dc3.jpg)
