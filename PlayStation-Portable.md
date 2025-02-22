@@ -8,4 +8,4 @@ List of Guides (Alphabetical)
 |Phantom Brave: The Hermuda Triangle|[Full](https://github.com/RetroAchievements/guides/wiki/Phantom-Brave:-The-Hermuda-Triangle-(PSP))|[18761](https://retroachievements.org/game/18761)|
 |Shadow of Destiny \| Shadow of Memories|[Full](Shadow-of-Destiny-%7C-Shadow-of-Memories-(PlayStation-Portable))|[3945](https://retroachievements.org/game/3945)|
 |Silent Hill: Origins|[Full](https://github.com/RetroAchievements/guides/wiki/Silent-Hill:-Origins)|[3927](https://retroachievements.org/game/3927)
-|SpongeBob's Truth or Square|[Full](SpongeBobs-Truth-or-Square-(PSP))|[18350](https://retroachievements.org/game/18350)|
+|SpongeBob's Truth or Square|[Full](SpongeBob's-Truth-or-Square-(PSP))|[18350](https://retroachievements.org/game/18350)|
