@@ -299,43 +299,43 @@ You start in front of 32 boxes, with one of the boxes being a TNT. Don't go spin
 
 ![Image](https://media.retroachievements.org/Badge/94110.png) **[In the Time of my Ruin](https://retroachievements.org/achievement/86133)** _~Get to the end of Ruination in less than 2:00._
 
-<details>
+<details>The tiki heads with the fire will be your biggest enemy here. Patience and learning the level is really all the advice I can give you for this.</details>
 
 ![Image](https://media.retroachievements.org/Badge/92195.png) **[Purple Heart](https://retroachievements.org/achievement/86134)** _~Obtain the Amethyst in Bee-Having._
 
-<details>
+<details>When you come to a stack of six nitro crates, you may notice that they don't ominously bounce up and down. This is another entrance to a secret level, and if you jump on to the top of the crates, you'll be warped into a secret route. The funny thing is, however, you can get the Amethyst gem within about 20 seconds at most, as it's so close to the start of the route. There is no need to actually finish the route, as soon as you get the gem if you just fall through the floor you will be warped back to whatever checkpoint box you hit. Personally, I suggest hitting the checkpoint before the flower spitting bullets and then going back to the nitro crates, but this does require learning the level and involves a risky backwards journey past a beehive which will definitely kill you if you aren't quick enough. Even then, being warped back to a previous checkpoint box will still be faster and easier than finishing the secret route in this level. The purple gem is now yours!</details>
 
 ![Image](https://media.retroachievements.org/Badge/94064.png) **[Bee in Your Bonnet](https://retroachievements.org/achievement/86135)** _~Break every box in Bee-Having without dying.
 
-<details>
+<details>Not a whole lot to this one, just stick to ducking underground if you're not confident you can outrun the bees. It's nitro central in this level. There is an extra life crate tucked behind some nitros early on in the level, make sure you don't miss that. Don't risk spinning anywhere near it, you have to carefully jump on it, land, then jump back over. Nitros be sensitive. The bonus level can sometimes be a bit weird with the end portion where the nitros are in a line underneath a bunch of boxes, as the bounce can sometimes screw up and push boxes above your head leading to you walking into death. But if it happens, just retry, as bonuses don't cost anything to fail. When you reach the end, make sure to hit the nitro detonation box, and you should have 92 boxes smashed, getting you this level's gem.</details>
 
 ![Image](https://media.retroachievements.org/Badge/94062.png) **[Bumble Bee (Sting Me)](https://retroachievements.org/achievement/86136)** _~Get to the end of Bee-Having in less than 2:24._
 
-<details>
+<details>The key to getting this easily is to outrun the bees, but this is no easy feat. If you can get yourself through the first couple of sections where the bees chase you, you'll have this one in the bag. I don't recommend trying to outrun the ones at the end, as it is a very tight squeeze. However, if you reach the end portion of the level with a mask, and want to take damage and just run past to the end of the level, this would certainly save you a lot of time.</details>
 
 ![Image](https://media.retroachievements.org/Badge/92210.png) **[Rocky Top](https://retroachievements.org/achievement/86137)** _~Obtain every clear gem in the Mountain Warp Room._
 
-<details>
+<details>Warp 4 is pretty brutal, but it actually involves no backtracking at the very least. You shouldn't have to come back to this warp room.</details>
 
 ![Image](https://media.retroachievements.org/Badge/92219.png) **[Master Exploder](https://retroachievements.org/achievement/86138)** _~Defeat N. Gin._
 
-<details>
+<details>Mash the circle or square button to throw fruit. N Gin will open his arms several times as he floats back and forth, fire wumpa fruit into his arms enough times and you'll break one off. After about ten seconds or so he will head to the side of the screen: this is the cue that he is about to start blasting his lazer at you, so be ready to evade. I don't recommend jumping, as he aims the lazer up and down, so I suggest just waiting til he goes upwards and then running under it in the opposite direction to him. Once you hit both of his arms enough times that they fall off, he'll wave his stubs at you and start floating back and forth a bit faster, opening his shoulder pads. You must hit each of these with five fruit for them to blow up. It is possible to take them both out at once if you learn the timing, and I do suggest doing this, as if he is left with one shoulder pad he will do a different attack involving a missile coming from off screen that you have to jump over. Either way, both are viable, and eventually you will knock both of his shoulders off so that he disappears. Be ready, because his last move is quite cheeky: he'll quite quickly rise back up and fire bright green energy at you. I suggest standing on either the left or the right panel, as you will want space to run. If you learn the timing, you can get a couple of hits in before running off, but don't take too long, as he fires rather quickly. Five more wumpa will send him.. presumably into space to die? I'm not too sure, but either way he survives til the next game, so maybe he's an alien or something. One final warp room remains!</details>
 
 ![Image](https://media.retroachievements.org/Badge/94118.png) **[Super Sharp Shooter](https://retroachievements.org/achievement/86139)** _~Defeat N. Gin using no more than 75 wumpa fruit._
 
-<details>
+<details>This is quite easily doable if you don't spam too much and make every hit count. Learning his patterns will be key for this, like much of this game. Don't panic, and remember that it doesn't actually take much fruit to kill him. If you miss, just wait his cycle out.</details>
 
 ![Image](https://media.retroachievements.org/Badge/94091.png) **The Piston Cup](https://retroachievements.org/achievement/86140)** _~Break every box in Piston It Away without dying._
 
-<details>
+<details>Piston It Away is one of the most obtuse levels in the game. The devs chose to put the nitro detonation box at the end of a death route. The only way to get the box gem in this level involves backtracking and a death route, which means you will NEED to learn the level in order to avoid damage or death. The level features pistons, robots that you can only kill by sliding, and weird little tentacle robot dudes. These guys you can actually kill with a spin if they are facing upwards, but I still slide kill them out of habit personally. The key here is to reach the point, after killing two scientist guys, where a piston takes you upwards. You will see a row of two nitros with a life nestled in the middle. Completely ignore this, what you want is the box here, because this is the last box in the rest of the normal level. Once you have this box, you have to head back the way you came, all the way back to the death platform. Make your way through the death route. It has a checkpoint box after you get through the first tube section. There's not much to say other than it IS pretty difficult, so again, practice makes perfect with this. Luckily, the way the level is designed means you will get everything in Piston It Away in one go, as the clear gem is hidden inside the death route and impossible to miss.</details>
 
 ![Image](https://media.retroachievements.org/Badge/94111.png) **[Mechanical Dance](https://retroachievements.org/achievement/86141)** _~Get to the end of Piston It Away in less than 2:30._
 
-<details>
+<details>Depending on your experience and how much you died while learning Piston It Away, you can either choose to rush through the death route, or continue the normal path. The normal path involves having to wait for the scientists and pistons, making it a bit slower, but either is achievable. Memorize the level, and don't be frightened to rush past the pistons before they clamp down; they have a cycle that you'll start to intuit after playing the level for a while, and you'll get a feel for when they're going to do it. Most of the time, anyway. Sometimes they are just BS.</details>
 
 ![Image](https://media.retroachievements.org/Badge/94093.png) **[Rocket Man](https://retroachievements.org/achievement/86142)** _~Break every box in Rock It without dying._
 
-<details>
+<details>This level isn't too taxing, but be wary of the hazards, particularly the electrical wires that emit sparks; these have a pretty wide range. Take it slowly; there are not tons of boxes, but there are quite a few hazards. Approach each opening door warily, as some of them have hazards placed right in front of you when you pass through them. I recommend waiting for the fire to form a cross before heading through one of the corners, but it is your call. The explosive wumpa fruits, I personally like to let them get close together and go around them, but you can also pass through the centre while they're apart: just make sure to do so before they start getting closer, as in my experience they can hit you pretty easily. The scientists can actually be spun immediately upon seeing them, but to be on the safe side I would suggest letting them do their electricity first before you hit them. Make sure to wait out their second animation of electricity, too, as I have found occasionally they'll do it for a fraction longer than usual and if you rush it it can kill you. You'll find the crystal past one last set of electrical wires, opening up to some wumpa and a scientist. Wait for the scientist to be in his idle animation and for the wumpa to be open and push through, spin him once, wait him out, and spin him again, and you will be in the clear. Whack the nitro detonator and the gem should be yours.</details>
 
 ![Image](https://media.retroachievements.org/Badge/94112.png) **[Short Bursts](https://retroachievements.org/achievement/86143)** _~Get to the end of Rock It in less than 1:41._
 
