@@ -1973,48 +1973,25 @@ Enter the transport shuttle and grab the 4 items there. **Equip Elly with an Eth
 
 **Boss**: Wyvern | 5000 HP
 
-This battle is so pathetic Ramsus might very well go home and press charges. One Aerods (with an EtherDoubler) and he's gone. If you forgot your EtherDoubler, then 1x Aerod and 1x Square attack with Billy should do the trick. If you're somehow weak enough that even that didn't kill him, and Fei's Guided Shot will do it.
+This battle is so pathetic Ramsus might very well go home and press charges. One Aerods (with an EtherDoubler) and he's gone. If you forgot your EtherDoubler, then 1x Aerod and 1x Square attack with Billy should do the trick. If you're somehow weak enough that even that didn't kill him, Fei's Guided Shot will do it.
 
 Save your game if you want, and enter the only passage that's open. There are no fixed encounters here, so we're back to random encounters. Despite that, stick to the strategy I recommended and you'll have 0 problem dealing with them. Feel free to remove Elly's EtherDoubler, as that's overkill. Make sure to grab all 8 treasure chests here.
 
 **PRO-TIP**: once you get to the room with the big computers where you unlock the door to the next section, practice exiting out of there in only 4 jumps for a while. It'll be helpful for the next achievement we'll do.
 
-![2025-02-09T17-10-47Z](https://github.com/user-attachments/assets/b79e24e2-2db2-4594-90fe-7eeaf71b6914)
-![2025-02-09T17-10-51Z](https://github.com/user-attachments/assets/2be763e2-7eca-4938-90ff-e967bf45cb68)
-![2025-02-09T17-10-53Z](https://github.com/user-attachments/assets/4a12762f-7284-479c-969b-d6651046e84c)
-![2025-02-09T17-32-04Z](https://github.com/user-attachments/assets/68654db5-b0bf-46df-a594-70f546e48397)
-![2025-02-09T17-32-12Z](https://github.com/user-attachments/assets/23795481-bebf-44f2-afdc-b5a58a9d961d)
+![4_Jumps_Control_room_bigger-ezgif com-optimize](https://github.com/user-attachments/assets/7dee18e8-7964-41a7-b91a-7cfffd5dc5c6)
 
 Next, when you get back outside, hop on your gears again and practice getting out of the well in 2 jumps.
 
-    
-![2025-02-09T17-37-01Z](https://github.com/user-attachments/assets/c86c5408-e757-4a8e-b195-e817980a7c99)
-![2025-02-09T17-37-10Z](https://github.com/user-attachments/assets/2caaf2f5-7b1c-4a0a-af01-1e489faeda73)
-![2025-02-09T17-37-24Z](https://github.com/user-attachments/assets/00a6f38e-26cc-4f66-a343-78bc47373a5f)
-
-Keep on going until you reach the place with a suspended circular bridge, and 
-
-
-
-![Skip_Circular_Stutter-ezgif com-optimize(2)](https://github.com/user-attachments/assets/39fd5516-e0b1-44f9-9833-2f45522dd791)
-![4_Jumps_Control_room_bigger-ezgif com-optimize](https://github.com/user-attachments/assets/7dee18e8-7964-41a7-b91a-7cfffd5dc5c6)
-
-
 ![2_Jump_Well-ezgif com-optimize](https://github.com/user-attachments/assets/7538aed2-ebd1-4920-961e-8ed84320b718)
 
-![Stutter_Step_Final_Easy-ezgif com-optimize](https://github.com/user-attachments/assets/a82de9c6-1dcb-46f0-89df-1c7f2976f74f)
+Keep on going until you exit the corridors and get outside.
 
-![Last_Stutter_Step_HARD-ezgif com-speed](https://github.com/user-attachments/assets/6a3b25e7-9f6a-4aa8-bbea-5fd38f94a70e)
+There are no random encounters here, but there are quite a lot of fixed encounters, consisting of traffic jams and other enemies. Again, stick to the above mentioned method and you'll be fine. You can restock on fuel and HP by talking to the Repairbot at the start of the area.
 
-![Rope_Swing-ezgif com-optimize](https://github.com/user-attachments/assets/44943db3-5a4a-4999-815e-62e0fc57ed63)
+This segment is linear, but it's also basically a platformer, so you have to be careful not to miss a jump. Get used to these jumps, by the way.
 
-![Last_Stutter_Step_Fail-ezgif com-optimize](https://github.com/user-attachments/assets/01b9b946-840f-4832-aa09-68039e5bc4a8)
-
-![Exit_Claw_Walking-ezgif com-optimize](https://github.com/user-attachments/assets/51989873-556f-4c38-962b-18936484fa32)
-
-
-
-
+Grab the 6 items here. They're kind of hidden, so use Shotgunnova's guide for reference. Once you grab the final item, you'll get...
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140142.png">
 <big><pre>
@@ -2022,9 +1999,129 @@ Keep on going until you reach the place with a suspended circular bridge, and
 _Find all item boxes in Babel Tower._
 </pre></big>
 
+____
 
+Once you get to the top, save your game **IN A DIFFERENT SLOT**. We're going to fight Seibzehn using nothing but physical attacke next, which will grant us...
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142106.png">
+
+<big><pre>
+[Heavy Armored Soldier (10)](https://retroachievements.org/achievement/129081)
+_Defeat Seibzehn using nothing but physical attacks._
+</pre></big>
+
+Another joke of a fight. Since we can't use anything but physical attacks, have Billy use his Square attack 2 or 3 times and you're done.
+
+____
+
+After a few quick scenes you'll be in Shevat. Lots of things to do here, but we still need to do one last achievement in Babel Tower. So save your game in Aphel Aura (take the very first elevator in the city, there'll be a save point there) and load a save from just before entering Babel Tower. We are going to do...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142105.png">
+
+<big><pre>
+[One Jump Ahead (10)](https://retroachievements.org/achievement/129080)
+_Reach the top of the Babel Tower in less than 48 jumps._
+</pre></big>
+
+Another infamous achievement of this achievement set! Luckily, this one isn't as hard as Secret Agent Man, though, but it will take a bit of practice.
+
+The achievement involves reaching the top of the Babel Tower in a maximum of 47 jumps in a single segment (can't use the save point after fighting Ramsus to retry the challnge).
+
+Now, I could make a step by step guide on how to tackle this one, but, luckily for you (and for me), Retroachievements user [Plabu](https://retroachievements.org/user/Plabu) already made an excellent video guide with details and hints to each jump, available here: https://youtu.be/5lk-r7sR6t4. I do have one small correction to make on this video. I looked into the code for this achievement and found out that, at 02:12 of the video, when you jump off the swing, this jump does NOT count towards the total jump count. This means that, if you follow Plabu's guide, you'll reach the end with an extra jump to spare if you mess up.
+
+I also recorded my own footage playing a modified version of this achievement where the number of jumps shows up on screen, available here: https://youtu.be/knUObdL5-e8 (the achievement sets as a maximum number of jumps 49 instead of 48, to account for an automatic jump that Fei jumps as he enters the transport shute). As you'll see, I made it to the end with 3 jumps to spare.
+
+Last, just for convenience sake, below you'll see a list of skips in .gif format so you can check them quickly if needed.
+
+Instructions | <div style="width:290px">Video</div>
+-- | --
+**Hard** - align your gear with the rope and, as soon as it's swinging towards you, run for it. I don't even bother doing this one to be honest. | ![Rope_Swing-ezgif com-optimize](https://github.com/user-attachments/assets/44943db3-5a4a-4999-815e-62e0fc57ed63)
+**Easy** - first, jump on the claw and wait for it to go down. Once it starts raising up again, run across it and, as soon as it's at the maximum height again, run towards the platform. Definitely do this | ![Exit_Claw_Walking-ezgif com-optimize](https://github.com/user-attachments/assets/51989873-556f-4c38-962b-18936484fa32)
+**Normal** - position yourself near the support on west and stutter walk across the gap. It costs you nothing for trying, as the "normal" way of doing this part involves jumping | ![Skip_Circular_Stutter-ezgif com-optimize(2)](https://github.com/user-attachments/assets/39fd5516-e0b1-44f9-9833-2f45522dd791)
+**Hard** - stutter walk across the gap. You can keep trying over and over again without jumping, as seen on Plabu's video | ![Stutter_penultimate_room-ezgif com-optimize](https://github.com/user-attachments/assets/63ad8b26-432d-4eab-bd14-bed49dfb7ac3)
+**Normal** - stutter walk across the gap. Definitely go for this. | ![Stutter_Step_Final_Easy-ezgif com-optimize](https://github.com/user-attachments/assets/a82de9c6-1dcb-46f0-89df-1c7f2976f74f)
+As a bonus, here's how you can safely "fail" this part costing only one jump. Simply aim for the middle of the gap and you'll fall right on the elevator | ![Last_Stutter_Step_Fail-ezgif com-optimize](https://github.com/user-attachments/assets/01b9b946-840f-4832-aa09-68039e5bc4a8)
+**Hardest** - stutter walk across **both** gaps. Do this only as a last resource. | ![Last_Stutter_Step_HARD-ezgif com-speed](https://github.com/user-attachments/assets/6a3b25e7-9f6a-4aa8-bbea-5fd38f94a70e)
+
+You'll notice some of these skips involve stutter jumping. To do that, you'll need to run out a ledge and, as soon as you start falling, mash the D-pad in the intended direction repeatedly and consistently.
+
+**PRO-TIP**: before making an important jump in the areas with random encounters (all areas except the flooded room and the elevator rooms), run into a random encounter, as, when a random encounters is about to start, you won't be able to jump, which might make you fall down if you're moving.
+
+The achievement will pop as soon as you reach the area where you fight Seibzehn.
     
+____
+
+### 4.8.2) Aerial City Shevat
+
+Back to the save we made at Shevat, you'll be in 
+
+
+Items: 15
+
+Find the Secret Shevat Apartment
+
+Trade badges with old chuchu - 
+
+Not necessarily - conta como 1 item
+Dawn rock - 2
+Dusk rock - 3
+Spider thread - 4
+Dark rock - 5
+
+Power Crisis - 6
+
+Panalphasol
+Hob-Steak
+Physimentsol
+Samson's Hair
+Yamato Belt
+Hard Star
+Speed Star
+ETH Drive
+VIT Drive
+STR Drive
+ETHDEF Drive
+HP Drive
+EP Drive
+
+Chu-chu idol - 7
+
+Shevat Map - 8
+Queen's Rod - 9
+Battle Apron - 10
+Ruby Helmet - 11
+Rosesol DX - 12
+Aquasol DX - 13
+Whip-Lasher - 14
+Economether - 15
+
+When citan first tells you to choose your party, don't freak out. You can still go back and get ready and choose your party all over again. You can also go back to the Shevat Emergency Shaft and train if you wish to.
+
+'"Are you ready now?"
+Need a little longer
+I'm ready, let's go!
+Change the assignments'
+
+"Are these assignments OK?"
+Yes, so let's go!
+No, I wanna change'em!"
+
+Now, is this alright?"
+Let me get ready
+Yes, let's go!
+
+Gen 1 - Elly + Eth Doub + 3x E Circuit + Aerods
+Gen 2 - Fei + Step Shoes + Premier Shoes + Speed Ring + 3x MagneticCoats. Don't bother boosting
+Gen 3 - Billy. Jessie Cannon immediately big boss. Square attack white knights.
+Gen 4 - Bart + 3x Speed Rings + 3x MagneticCoats. Kill 2x White Knight with Heaven Cent. Cast Wild Smile on big boss. boost + heaven cent forever.
+
+Chu-chu vs Achtzen - 3x X attacks
+Seibzehn vs Acthzen - 3x MissilePod
+
+
+
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140199.png">
 
 <big><pre>
@@ -2083,30 +2180,8 @@ _Reach Margie in less than 5 minutes without being spotted by patrolling guards.
 _Obtain every item in Bledavik._
 </pre></big>
 
-    
-
 
     
-    
-
-
-    
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142105.png">
-
-<big><pre>
-[One Jump Ahead (10)](https://retroachievements.org/achievement/129080)
-_Reach the top of the Babel Tower in less than 48 jumps._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/142106.png">
-
-<big><pre>
-[Heavy Armored Soldier (10)](https://retroachievements.org/achievement/129081)
-_Defeat Seibzehn using nothing but physical attacks._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140234.png">
