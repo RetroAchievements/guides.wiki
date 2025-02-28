@@ -8,7 +8,7 @@ The most unintuitive aspect of this game is that you need to use the Look comman
 
 There are two very important items to keep for specific events before losing them in other events. These are the Dog and the Coin. If you give the Dog to the hermit before visiting the ogre, you will be unable to progress since you need the Dog to frighten the ogre. Likewise, if you give the Coin to the troll to pass the bridge, you will be unable to resolve the jackalopes’ quarrel with a coin toss, allowing you access to the castle. All other items you obtain only have a single use.
 
-I’ve written these steps in a very basic format, with no context for the story so you can enjoy it yourself. With that, enjoy your easy mastery.
+I’ve written these steps in a very basic format, with no context for the story so you can experience it yourself. With that, enjoy your easy mastery.
 
 1. North -> Look -> Take (Tiny Fish)
 2. East -> South -> Look -> Take (Bread)
