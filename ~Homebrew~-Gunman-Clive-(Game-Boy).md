@@ -185,4 +185,4 @@ Here's some behind the scenes! :3
 - Unlike with Just Blob, I took all these screenshots at native resolution as I didn't have to focus on as much stuff as that game. Sorry if the pics from that guide look stretched or something like that.
 - I had to replay the game both in softcore AND hardcore for taking screenshots and calculating the time of the speedrun respectively. A similar approach was utilized in the previously mentioned game, but only softcore was used.
 
-I know it's been a while since I did a guide, but I hope you enjoyed it and see you at [RetroAchievements!](https://retroachievements.org/user/SuperGamer18) :3
+I know it's been a while since I did a guide, but I hope you enjoyed it and see you at [RetroAchievements!](https://retroachievements.org/user/SuperRAGamer18) :3
