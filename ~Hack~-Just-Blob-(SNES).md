@@ -373,4 +373,4 @@ Here are some tips to make your life easier:
 - Sometimes slowing down (especially on the 3rd and 6th levels) will help you get through the levels easier.
 - Do not use your balls too much in the credits level. You may kill too many blue blobs, BUT it is highly recommended to hold down the Y/X buttons to go faster, including in mid-air.
 
-I hope you have enjoyed my first RAGuide and see you at [RetroAchievements!](https://retroachievements.org/user/SuperGamer18) More of these will come soon! :3
+I hope you have enjoyed my first RAGuide and see you at [RetroAchievements!](https://retroachievements.org/user/SuperRAGamer18) More of these will come soon! :3
