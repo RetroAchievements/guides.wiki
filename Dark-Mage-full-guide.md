@@ -21,3 +21,4 @@ I’ve written these steps in a very basic format, with no context for the story
 9. East -> East -> South -> Look -> Take (Black Paint)
 10. North -> West -> West -> West -> South -> South -> East -> East -> South -> South -> West -> West -> Look -> Give -> Black Paint -> Look -> Take (Black Rose?)
 11. West -> North -> North -> North -> Look -> Give -> Black Rose?
+12. North -> Look
