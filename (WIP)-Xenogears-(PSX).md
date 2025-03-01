@@ -30,6 +30,9 @@ As for the achievement set, it gets a bad rep because of a few achievements that
 
 First of all, you might notice that in the game's Retroachievements page no achievements are marked as missable. That is because, due to the extremely linear nature of the game, **almost all achievements are missable**.
 
+> [!WARNING]
+> AAAAAA
+
 Below I listed all the achievements that are NOT missable:
 
  ### 3.1.1) Progression achievements
@@ -2053,49 +2056,88 @@ ____
 
 ### 4.8.2) Aerial City Shevat
 
-Back to the save we made at Shevat, you'll be in 
+Treasures: 15
 
+Back to the save we made at Shevat, you'll be in Aphel Aura. If you did not make a save at Shevat, just go up the elevator as soon as you enter Shevat, go to Aphel Aura and go down the first elevator to find a savepoint.
 
-Items: 15
+Items | Locations
+-- | --
+1 | Chu-chu room. Talk to the Chu-chu under the balcony and tell him "Not necessarily..." **SECOND OPTION**. If you accidentally choose the first option "Everyone's nice.", simply exit and reenter the room and try again. You'll receive 2x Aquasol S and 1x Aquasol DX.
+2 | Spider Thread. Buy it from the lady at W exit of the fountain room below the Chu-chu room.
+3 | Dark Rock. Use the Spider Thread to catch a fish on top of the fountain of the fountain room.
+4 | Dusk Rock. House near the gear shop vendor. Examine the doll on top of the table.
+5 | Dawn Rock. Shevat world map, SW of the giant statue, at the end of the bridge.
+6 | Power Crisis. Shevat Secret room (accessible after all 3 rocks are caught).
+7 | Chu-chu idol. Shevat Secret room.
+8 to 15 | Shevat emergency shaft.
 
-Find the Secret Shevat Apartment
+In Aphel Aura, go to the center building and enter the lower door, you'll be in a room full of Chu-chus.
 
-Trade badges with old chuchu - 
+Talk to the Chu-chu under the balcony and tell him "Not necessarily..." **SECOND OPTION**. If you accidentally choose the first option "Everyone's nice.", simply exit and reenter the room and try again. You'll receive 2x Aquasol S and 1x Aquasol DX, which will count as item **1/15**.
 
-Not necessarily - conta como 1 item
-Dawn rock - 2
-Dusk rock - 3
-Spider thread - 4
-Dark rock - 5
+![2025-03-01T01-18-50Z](https://github.com/user-attachments/assets/21ff154b-081d-49ec-a3b9-3992f8535173)
 
-Power Crisis - 6
+Talk to the sleeping Chu-chu up the balcony and buy as many EtherStones as you wish! I also recommend buying 2x War Mails and 2x War Helms, which will give you pretty good defense for now. Jump on top of his head and jump over to the pink Chu-chu on top of a lamp. Mash the talk button to activate the pink Chu-chu's dialogue. You'll need this to do a sidequest.
 
-Panalphasol
-Hob-Steak
-Physimentsol
-Samson's Hair
-Yamato Belt
-Hard Star
-Speed Star
-ETH Drive
-VIT Drive
-STR Drive
-ETHDEF Drive
-HP Drive
-EP Drive
+You can change your 3 Badges (RPS, Hide and Seek and Tag) with the old green Chu-chu in the center of the room to get a [Charger A] and a [Power Ring S]. These are *NOT* counted towards the item completion in this section, though.
 
-Chu-chu idol - 7
+Stock up on Omegasols if you want, with the orange Chu-chu over the counter, and buy some Rosesols if you for some reason have 0 now (you shouldn't).
+
+Go down the little elevator here under the balcony and exit W in the next room. Talk to the lady there and buy a Spider thread from her, which will count as item **2/15**. Enter the fountain room again and climb the fountain. Examine it and Fei will try to catch a fish. Once prompted, select "Reel it in". It might take you a couple of tries. If you fail, you'll need to buy more Spider thread from the lady again. When you succeed, you'll get the **Dark Rock**, which counts as item **3/15**.
+
+Go back up and exit the Chu-chu room. Go to the NW end of town and go down the elevator that is in front of a house, and enter the other house at the end of the bridge. Here, examine the doll on top of the table to find a Dusk Rock, which counts as item **4/15**. Go upstairs and enter the E door. Then examine the wooden horse toy. Maria will walk in and a little scene will play. **This advances the story and opens up the access to Shevat Palace**, but we still need to get a few more items here.
+
+Exit the house and go up the elevator. I need to tell you that the house next to the elevator has a Gear shop, but you don't really need to buy anything right now, and you'll have the opportunity to access another Gear shop before the next gear bosses. Exit Aphel Aura and go SW from the giant angel statue. At the end of the bridge, pres X and you should find the Dawn Rock (item **5/15**).
+
+Reenter Aphel Aura and go to the save point room. There, take the stairs down and then exit W. Outside, activate the elevator to be taken to Shevat's secret apartment, which will get you...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140199.png">
+
+<big><pre>
+[The Secret Place (5)](https://retroachievements.org/achievement/119521)
+_Find the Secret Shevat Apartment._
+</pre></big>
+
+You'll also get a bunch of items, but only 2 will count towards item completion: Power Crisis (**6/15**) and Chu-chu Idol (**7/15**). Other items are: Panalphasol, Hob-Steak, Physimentsol, Samson's Hair, Yamato Belt, Hard Star, Speed Star, ETH Drive, VIT Drive, STR Drive, ETHDEF Drive, HP Drive, EP Drive.
+
+____
+
+That's it for Aphel Aura for now. Since we already talked to Maria in the house where we took the Dusk Rock, we can go talk to Queen Zephyr. Exit Aphel Aura and enter Shevat Palace (the giant angel statue). There, simply go straight ahead and talk to the Queen. After a while, you'll be told you need to rest. Simply exit and reenter the room and talk to the Queen again. Tell her your heart is set.
+
+Oh no, Solaris is attacking, who would've thought? You'll be prompted to leave a character behind, choose Billy, as he won't be of much help in the next dungeon. Maria will tag along. She has no deathblows and her normal attacks suck. But she can call Seibzehn for help, which will help dealing with some of the enemies we'll fight soon.
+
+In the main hall, an orange Chu-chu will approach you. He sells all the items and equipments that were available in Aphel Aura. If you haven't already, buy 2x War Mails and 1x War Helm. You can also buy a Dynamite Rod for Elly. Equip your characters with the highest possible defensive equipment. Example:
+
+- Fei: War Mail, War Helm, LongDarkCoat.
+- Elly: War Mail, Silver Beret (switch for a Ruby Helmet after you find it in the dungeon), Stamina Ring S (switch for a Battle Apron after you find it in the dungeon). As a weapon, equip a Dynamite Rod.
+- Maria: initial equipment.
+
+You can save your game and rest in the room to the East of the Queen's chambers.
+
+Once you're ready to proceed, go down the elevator and head to the docks. You'll end up in the Emergency Shaft.
+
+### 4.8.2.1) Emergency Shaft
+
+Formation | Total Exp | Strategy
+-- | -- | --
+3x Gimmicks (6 HP) | 23042 | Simply press triangle 6 times. You can also use Guided Shots with Fei, which is slightly faster than hitting all 6 triangle attacks.
+2x Tears (600 HP) | 27570 | Fei and Elly: use your strongest deathblows. Maria: Robo Kick (watch out for your EP).
+2x Forbidden (500 HP) | 25824 | Same as above.
 
 Shevat Map - 8
 Queen's Rod - 9
-Battle Apron - 10
-Ruby Helmet - 11
+Battle Apron - 10 - equip this to Elly.
+Ruby Helmet - 11 - equip this to Elly.
 Rosesol DX - 12
 Aquasol DX - 13
 Whip-Lasher - 14
 Economether - 15
 
-When citan first tells you to choose your party, don't freak out. You can still go back and get ready and choose your party all over again. You can also go back to the Shevat Emergency Shaft and train if you wish to.
+When citan first tells you to choose your party, don't freak out. You can still go back and get ready and choose your party all over again. Just pick 4 characters, then tell Citan "Yes, so let's go!" and "Let me get ready".
+
+
+
+You can also go back to the Shevat Emergency Shaft and train if you wish to.
 
 '"Are you ready now?"
 Need a little longer
@@ -2122,12 +2164,7 @@ Seibzehn vs Acthzen - 3x MissilePod
 
 
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140199.png">
 
-<big><pre>
-[The Secret Place (5)](https://retroachievements.org/achievement/119521)
-_Find the Secret Shevat Apartment._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/140145.png">
