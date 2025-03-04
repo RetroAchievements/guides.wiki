@@ -138,6 +138,7 @@ This is heavily based on the explanation available [here](https://alttp-wiki.net
 _**Warning:** This glitch can softlock your game if done wrong, make absolutely sure to save and quit before attempting._
 
 ![Our intrepid hero becomes one with the hills.](https://i.imgur.com/Y41GIoT.png)
+
 Starting from Sanctuary, head one screen transition left on the overworld, then position yourself in the way shown in the first image. From here you'll have to do eight frame perfect inputs in a row: While holding your sword out press Right and A at the same time, then release Right and A. After the eight time you successfully do this you should be in the position shown in the second image. If you're having trouble with the inputs, while its important you initially press both A and Right at the same time, you can release the direction first and it won't pop you out.
 
 Once you're in the proper position, release B to cause Link to do a spin attack, then start holding down and right, if done properly this should cause Link to appear near the bottom of the screen, if not it'll just pop you out of the cliff and you can try again. Once you do get it properly, move Link into the cliff face as shown in the third image, then move to the right to cause a screen transition, which earns you the achievement.
@@ -149,6 +150,7 @@ _**Warning:** If not done properly the following section can cause a softlock._
 Since you'll want to continue navigating Death Mountain you can fix the camera by moving up and down repeatedly, once the camera stays centered on Link you'll note it's still in a glitched state. There is a cave you can enter and then leave to fix the camera here:
 
 ![Having played with forces beyond comprehension, our intrepid hero is distracted by the strange sights as a boulder rolls towards him](https://i.imgur.com/3qy3BIe.png)
+
 You may recognize this cave as the one where you can rescue the Old Man, do not do so, getting the Mirror will lock you out of the next achievement you'll be getting. He is however conveniently present in his home a little to the right, since you'll probably need a heal from the boulders that hit you while you were realigning the camera.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346996.png">
@@ -161,6 +163,7 @@ _Make your way into the Tower of Hera, without Hookshot or Mirror_
 _**Warning:** This glitch can softlock your game if executed improperly, and you will not have the Death Mountain restart point available as you have not saved the Old Man yet._
 
 ![With the world returned to normal, our hero contemplates when enough down instead becomes up.](https://i.imgur.com/m9UhhQh.png)
+
 Make your way to the location shown in the image, it's just to the right of the Old Man's home. Once you're here, activate the spinspeed state, have Link face downward, then hold down and right until Link stops moving, partially stuck in the cliff's edge. Typically Link will jump at this point but if he gets stuck, stop moving and tap right once, stop holding directions as Link is jumping. After Link lands, press Up once, this will cause him to pop out of the wall he's stuck in. Any other direction will get you stuck and force you to save and quit.
 
 While the camera is still at the bottom of the mountain, you are now just outside of the Tower of Hera. The actual entrance to the tower is just to the left of tip of the ^ shape the cliff makes.
@@ -243,6 +246,7 @@ This is a continuation from the previous achievement, make your way left to the 
 _From Dark Death Mountain, Get to where the Sanctuary would be in Light World_
 </pre></big>
 ![Looking down upon the Dark World, our hero contemplates different methods of climbing down the rock face.](https://i.imgur.com/794VO7g.png)
+
 _**Warning:** If performed wrong this glitch can potentially cause a softlock._
 
 After making your way to the spot in this image in the southwest of Dark Death Mountain, enter the spinspeed state, then hold down and left until Link jumps down the cliff. The moment Link jumps, stop holding directions, then when he lands start charging up a dash, press up while the dash is charging and it should cause Link to bonk upwards a little. From there press down once, and you'll start doing a funny autowalk thing and earn the achievement.
@@ -261,6 +265,7 @@ If you head right from here you'll end up at the Dark Graveyard, from which you 
 This section is heavily based on deathFouton's OWG document which is available [here](https://docs.google.com/document/d/1cFi2RaReUrUXiPzILBZbZVGbAj3MbRaIH_lt4cOP9IE/edit?tab=t.0).
 
 ![Ignoring the ruins above him, our hero once again seeks to become one with the hills.](https://i.imgur.com/16MHVcY.png)
+
 _**Warning:** Before starting this make sure you have at least as many bombs as you have hearts, you will be using them to take a death later._
 
 Similarly to what you did for the Death Mountain Ascent achievement, you'll be partially clipping into the cliff face to achieve a teleport. From the position shown in the first image you will then need to do a series of frame perfect inputs again. In this case five times A and Left, and one time A and Right; you can do these in any order so long as the total amount of inputs is the same. If done correctly Link should end up in the position in the second image. From there release your sword spin, and hold down and left at the same time, this should cause Link to teleport downwards into the cliff face.
@@ -268,6 +273,7 @@ Similarly to what you did for the Death Mountain Ascent achievement, you'll be p
 From there keep jumping left. If you got a downward jump by accident after your teleport that's okay, just only jump left afterwards. Eventually you'll be out of the cliff face and be able to move up. Be careful to not cause the screen to transition to the left, you can cause a screen transition down safely, though you'll need to come back up to this cliff for the achievement.
 
 ![Rather than becoming one with the hill, our hero has this time ascended above it.](https://i.imgur.com/gf35RMC.png)
+
 There are more image references available [here](https://imgur.com/a/TVVV7qA).
 
 Move Link to the position shown in the above image. There needs to be a one pixel gap between his shadow and the brown dots, and the left and right side of the lowest part of his shadow needs to align exactly with the two dots. From that specific position dash towards the right. If done correctly Link should wrap across to the top of the screen, appearing to be northeast of the ruined hut, on top of the two pebbles next to some flowers.
@@ -307,7 +313,9 @@ This is heavily based on deathFouton's guide available [here](https://imgur.com/
 Start from the Old Man's House, and proceed like you did before for [How'd Ya Get Here?](https://retroachievements.org/achievement/313445), however after pressing up to get nudged out of the Tower's walls, instead of going into the Tower move down and jump down a ledge. Then make your way down and right to the Dark World portal there, with your currently glitched camera it is in the brown cliff wall the bottom cliff's ^ is pointing at, if you end up jumping off another ledge you went too far down. After you've taken the portal and you're in the Dark World, keep jumping down and eventually Link's position and your camera should appear to be lined up again.
 
 From there walk left until you walk past a ladder and there's a patch of differently colored dirt, position yourself like this:
+
 ![Oddly reminiscent of Space Invaders.](https://i.imgur.com/NSJWDih.png)
+
 If you're unsure about having the positioning right, note that it can still be made to work if your portal ends up slightly too low, while if it's too high it can become unusable. When in position use your Mirror, then use your Flute to travel to Link's House, which will also fix your overworld positioning. Make your way into Hyrule Castle's courtyard, press yourself up against the yellow bushes so you're below but directly in line with your portal, and if it's placed exactly right you should walk into the Pyramid Fairy Fountain if you walk up into it. If it instead sends you back, try walking up a pixel before letting it warp you again.
 
 While you're here you should just pick up the Gold Sword and Silver Arrows, while you will not be using the arrows for Ganon they will make some other things you'll be doing easier.
