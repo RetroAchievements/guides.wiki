@@ -165,11 +165,11 @@ If you don't find Pram, don't visit any villages and try to run out of HP. You'l
 _Avenge the fallen fairy._
 </pre></big>
 
-Location: After sixth town, downward branching path
+Location: Starts in the fifth town
 
-Arguably the most involved sidequest. After the sixth town (be sure to visit it!), you'll roll the die to see what path you'll take. If you go downward, you'll have the chance to find a dying fairy. Shortly after, you'll run into an event to avenge the fairy, which will lead you to the nearby tower and a miniboss fight. Win and the achievement is yours!
+Arguably the most involved sidequest. Visit the fifth town but don't accept the pirate sidequest. You will head north and eventually go past the gate. If you land on the space adjacent to the first north space, you'll encounter a dying fairy (the space is next to the leftmost tree surrounded by small rocks, for reference). Shortly after, you'll run into an event to avenge the fairy, which will lead you to the nearby tower and a miniboss fight. Win and the achievement is yours!
 
-Again, if you miss any part of this event, keep moving and try to lose a fight without visiting any other towns. You'll be able to respawn back at the sixth town and can try to find the fairy event again.
+Again, if you miss any part of this event, keep moving and try to lose a fight without visiting any other towns. You'll be able to respawn back at the fifth town and can try to find the fairy event again.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/512637.png">
 
