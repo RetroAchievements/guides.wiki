@@ -1,4 +1,5 @@
-![One of many exciting sights that potentially await you.](https://i.imgur.com/mP8ZZwY.png)
+
+![One of many exciting sights that potentially await you.](https://github.com/user-attachments/assets/9dfe106e-90e8-4ff7-8a03-9d783e9782e3)
 
 # 1) Synopsis
 
@@ -137,7 +138,7 @@ This is heavily based on the explanation available [here](https://alttp-wiki.net
 
 _**Warning:** This glitch can softlock your game if done wrong, make absolutely sure to save and quit before attempting._
 
-![Our intrepid hero becomes one with the hills.](https://i.imgur.com/Y41GIoT.png)
+![Our intrepid hero becomes one with the hills.](https://github.com/user-attachments/assets/d41eb8f5-ffaf-4a04-8e8e-703e5e5400f4)
 
 Starting from Sanctuary, head one screen transition left on the overworld, then position yourself in the way shown in the first image. From here you'll have to do eight frame perfect inputs in a row: While holding your sword out press Right and A at the same time, then release Right and A. After the eight time you successfully do this you should be in the position shown in the second image. If you're having trouble with the inputs, while its important you initially press both A and Right at the same time, you can release the direction first and it won't pop you out.
 
@@ -149,7 +150,8 @@ _**Warning:** If not done properly the following section can cause a softlock._
 
 Since you'll want to continue navigating Death Mountain you can fix the camera by moving up and down repeatedly, once the camera stays centered on Link you'll note it's still in a glitched state. There is a cave you can enter and then leave to fix the camera here:
 
-![Having played with forces beyond comprehension, our intrepid hero is distracted by the strange sights as a boulder rolls towards him](https://i.imgur.com/3qy3BIe.png)
+![Having played with forces beyond comprehension, our intrepid hero is distracted by the strange sights as a boulder rolls towards him](https://github.com/user-attachments/assets/eacdab40-5aff-4711-9e3d-f6de27356e5f)
+
 
 You may recognize this cave as the one where you can rescue the Old Man, do not do so, getting the Mirror will lock you out of the next achievement you'll be getting. He is however conveniently present in his home a little to the right, since you'll probably need a heal from the boulders that hit you while you were realigning the camera.
 
@@ -162,7 +164,7 @@ _Make your way into the Tower of Hera, without Hookshot or Mirror_
 
 _**Warning:** This glitch can softlock your game if executed improperly, and you will not have the Death Mountain restart point available as you have not saved the Old Man yet._
 
-![With the world returned to normal, our hero contemplates when enough down instead becomes up.](https://i.imgur.com/m9UhhQh.png)
+![With the world returned to normal, our hero contemplates when enough down instead becomes up.](https://github.com/user-attachments/assets/e7e1f506-9fe7-43fc-84b3-813feda95cfe)
 
 Make your way to the location shown in the image, it's just to the right of the Old Man's home. Once you're here, activate the spinspeed state, have Link face downward, then hold down and right until Link stops moving, partially stuck in the cliff's edge. Typically Link will jump at this point but if he gets stuck, stop moving and tap right once, stop holding directions as Link is jumping. After Link lands, press Up once, this will cause him to pop out of the wall he's stuck in. Any other direction will get you stuck and force you to save and quit.
 
@@ -212,6 +214,8 @@ For the second achievement, only Moldorm's head is really solid for purposes of 
 [This Dam Chest (5)](https://retroachievements.org/achievement/313456)
 _In the Dam, Open the Chest and Pull the Switch in the Same Visit_
 </pre></big>
+
+
 This achievement requires the Mirror or Hookshot, I will be describing the Mirror method here. Have the Mirror as your active item, and attempt to use it while one of the pushable blocks is moving. This should delete the block you just pushed. Using this create a path that allows you to both open the chest and pull the switch in the Dam in a single visit.
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346993.png">
@@ -245,7 +249,8 @@ This is a continuation from the previous achievement, make your way left to the 
 [Dark Death Mountain Descent [AKA Funny Autowalk Thing] (5)](https://retroachievements.org/achievement/313450)
 _From Dark Death Mountain, Get to where the Sanctuary would be in Light World_
 </pre></big>
-![Looking down upon the Dark World, our hero contemplates different methods of climbing down the rock face.](https://i.imgur.com/794VO7g.png)
+![Looking down upon the Dark World, our hero contemplates different methods of climbing down the rock face.](https://github.com/user-attachments/assets/51658c23-788a-467b-b94d-c3cef1ecb817)
+
 
 _**Warning:** If performed wrong this glitch can potentially cause a softlock._
 
@@ -264,7 +269,8 @@ If you head right from here you'll end up at the Dark Graveyard, from which you 
 
 This section is heavily based on deathFouton's OWG document which is available [here](https://docs.google.com/document/d/1cFi2RaReUrUXiPzILBZbZVGbAj3MbRaIH_lt4cOP9IE/edit?tab=t.0).
 
-![Ignoring the ruins above him, our hero once again seeks to become one with the hills.](https://i.imgur.com/16MHVcY.png)
+![Ignoring the ruins above him, our hero once again seeks to become one with the hills.](https://github.com/user-attachments/assets/b8357b5d-4d3b-4328-85ba-eff074ac7733)
+
 
 _**Warning:** Before starting this make sure you have at least as many bombs as you have hearts, you will be using them to take a death later._
 
@@ -272,7 +278,8 @@ Similarly to what you did for the Death Mountain Ascent achievement, you'll be p
 
 From there keep jumping left. If you got a downward jump by accident after your teleport that's okay, just only jump left afterwards. Eventually you'll be out of the cliff face and be able to move up. Be careful to not cause the screen to transition to the left, you can cause a screen transition down safely, though you'll need to come back up to this cliff for the achievement.
 
-![Rather than becoming one with the hill, our hero has this time ascended above it.](https://i.imgur.com/gf35RMC.png)
+![Rather than becoming one with the hill, our hero has this time ascended above it.](https://github.com/user-attachments/assets/6f4e1bbf-fe00-4322-ae09-1d00aa9a93c8)
+
 
 There are more image references available [here](https://imgur.com/a/TVVV7qA).
 
@@ -314,7 +321,8 @@ Start from the Old Man's House, and proceed like you did before for [How'd Ya Ge
 
 From there walk left until you walk past a ladder and there's a patch of differently colored dirt, position yourself like this:
 
-![Oddly reminiscent of Space Invaders.](https://i.imgur.com/NSJWDih.png)
+![Oddly reminiscent of Space Invaders.](https://github.com/user-attachments/assets/a2da5787-18b5-4d74-b743-3020fae63a7b)
+
 
 If you're unsure about having the positioning right, note that it can still be made to work if your portal ends up slightly too low, while if it's too high it can become unusable. When in position use your Mirror, then use your Flute to travel to Link's House, which will also fix your overworld positioning. Make your way into Hyrule Castle's courtyard, press yourself up against the yellow bushes so you're below but directly in line with your portal, and if it's placed exactly right you should walk into the Pyramid Fairy Fountain if you walk up into it. If it instead sends you back, try walking up a pixel before letting it warp you again.
 
@@ -468,7 +476,9 @@ If you got the torch glitch and are using the Lamp to relight the torch you'll b
 The following websites were referenced for making this guide:
 
 The ALttP Speedrunning Wiki: https://alttp-wiki.net/index.php/Main_Page
+
 The ALttP Randomizer Wiki: http://alttp.mymm1.com/wiki/Main_Page
+
 deathFouton's Overworld Major Glitches Guide: https://docs.google.com/document/d/1cFi2RaReUrUXiPzILBZbZVGbAj3MbRaIH_lt4cOP9IE/edit?tab=t.0
 
 More detailed explanations of some of the glitches, as well as alternate uses or ways of earning the set's achievements can be found in these.
