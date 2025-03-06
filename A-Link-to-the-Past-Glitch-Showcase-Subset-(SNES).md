@@ -308,7 +308,7 @@ _Bring up the Flute Warp Menu, without actually playing the Flute_
 
 Purchase some blue potion. You can now bring up the fake flute by consuming your potion at the same time you take a screen transition in the overworld, other effects can be achieved with different types of potions. This is most easily lined up by bonking against something so Link gets knocked towards the edge of the screen, a convenient tree for this is available in the same screen as the witches hut.
 
-If you want examples of effects other potions and different types of screen transitions can have check [here](https://alttp-wiki.net/index.php/Yuzuhara%27s_Bottle_Adventure).
+If you want examples of effects other potions and different types of screen transitions can have check [here](http://alttp.mymm1.com/wiki/Yuzuhara%27s_Bottle_Adventure).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347020.png">
 
