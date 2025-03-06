@@ -35,7 +35,7 @@ _Obtain the Triforce with Zelda following you [No Items aside from Starting Swor
 
 Start the game as normal, but avoid opening any treasure chests. Any keys you need are dropped by guards. You are allowed to pick up the Big Key from the ball and chain guard. After you've spoken with Zelda and she's following you, proceed as normal until you reach a room where there are ledges you can jump off.
 
-Next you'll want to jump down a ledge, in the middle of your jump Save and Quit the game. Immediately load your save, and get hit by the ball and chain guard. This will cause Link to disappear underneath the floor. You're now in a state called Exploration Glitch (EG). You are out of bounds, though some rooms may force you back in bounds, and some walls will also allow you to get back in bounds. For this achievement we explicitly want to avoid doing so.
+Next you'll want to jump down a ledge, in the middle of your jump Save and Quit the game. Immediately load your save, and get hit by the ball and chain guard. This should cause Link to disappear underneath the floor, if it's not working you probably did not save and quit quickly enough, it has to be done fairly quickly after Link starts the jump. You're now in a state called Exploration Glitch (EG). You are out of bounds, though some rooms may force you back in bounds, and some walls will also allow you to get back in bounds. For this achievement we explicitly want to avoid doing so.
 
 _**Warning:** You can get softlocked while in EG, though you should be able to save and quit to return to Zelda's Cell safely._
 
