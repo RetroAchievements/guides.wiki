@@ -281,7 +281,9 @@ _**Warning:** Before starting this make sure you have at least as many bombs as 
 
 Make your way to the southwest of the Village of Outcasts.
 
-Similarly to what you did for the Death Mountain Ascent achievement, you'll be partially clipping into the cliff face to achieve a teleport. From the position shown in the first image you will then need to do a series of frame perfect inputs again. In this case five times A and Left, and one time A and Right; you can do these in any order so long as the total amount of inputs is the same. If done correctly Link should end up in the position in the second image. From there release your sword spin, and hold down and left at the same time, this should cause Link to teleport downwards into the cliff face.
+You'll once again be doing a Teleport, for a more generalized explanation of the glitch check [here](https://alttp-wiki.net/index.php/Teleport).
+
+Similarly to what you did for the Death Mountain Ascent achievement, you'll be partially clipping into the cliff face to achieve a teleport, though the inputs are a little different because you're moving left. From the position shown in the first image you will then need to do a series of frame perfect inputs again. In this case five times A and Left, and one time A and Right; you can do these in any order so long as the total amount of inputs is the same. If done correctly Link should end up in the position in the second image. From there release your sword spin, and hold down and left at the same time, this should cause Link to teleport downwards into the cliff face.
 
 From there keep jumping left. If you got a downward jump by accident after your teleport that's okay, just only jump left afterwards. Eventually you'll be out of the cliff face and be able to move up. Be careful to not cause the screen to transition to the left, you can cause a screen transition down safely, though you'll need to come back up to this cliff for the achievement.
 
