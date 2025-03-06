@@ -39,6 +39,8 @@ Next you'll want to jump down a ledge, in the middle of your jump Save and Quit 
 
 _**Warning:** You can get softlocked while in EG, though you should be able to save and quit to return to Zelda's Cell safely._
 
+While I will be providing directions, an EG map is available for reference [here](https://alttp-wiki.net/index.php/EG_Map).
+
 Walk right until the screen transitions once, then keep walking upwards until you're one screen transition past the room with the three treasure chests, from there walk left until the screen transitions, you'll hear the music change, then keep walking upwards. You'll pass by Ganon (don't worry he can't hurt you), and when you leave the screen to the north of him you'll get the achievement. Make sure to stick around and watch the rainy credits, that's important for the next achievement.
 
     
@@ -136,6 +138,8 @@ _Get from the bottom of the mountain, to the top, without using the cave [Only i
 
 This is heavily based on the explanation available [here](https://alttp-wiki.net/index.php/Death_Mountain_Ascent). Note that only the standard method listed there will work for triggering the achievement. The new method and squirrelless setups will not grant the achievement.
 
+If you want a more generalized explanation of the glitch, that's available [here](https://alttp-wiki.net/index.php/Teleport).
+
 _**Warning:** This glitch can softlock your game if done wrong, make absolutely sure to save and quit before attempting._
 
 ![Our intrepid hero becomes one with the hills.](https://github.com/user-attachments/assets/d41eb8f5-ffaf-4a04-8e8e-703e5e5400f4)
@@ -146,12 +150,11 @@ Once you're in the proper position, release B to cause Link to do a spin attack,
 
 ***
 
-_**Warning:** If not done properly the following section can cause a softlock._
-
 Since you'll want to continue navigating Death Mountain you can fix the camera by moving up and down repeatedly, once the camera stays centered on Link you'll note it's still in a glitched state. There is a cave you can enter and then leave to fix the camera here:
 
 ![Having played with forces beyond comprehension, our intrepid hero is distracted by the strange sights as a boulder rolls towards him](https://github.com/user-attachments/assets/eacdab40-5aff-4711-9e3d-f6de27356e5f)
 
+_**Warning:** Entering the cave without having scrolled the camera enough can cause the game to load very slowly, you might be able to fast forward through it, but in the most severe cases it'll lock up the game entirely forcing a reset._
 
 You may recognize this cave as the one where you can rescue the Old Man, do not do so, getting the Mirror will lock you out of the next achievement you'll be getting. He is however conveniently present in his home a little to the right, since you'll probably need a heal from the boulders that hit you while you were realigning the camera.
 
@@ -168,11 +171,11 @@ _**Warning:** This glitch can softlock your game if executed improperly, and you
 
 Make your way to the location shown in the image, it's just to the right of the Old Man's home. Once you're here, activate the spinspeed state, have Link face downward, then hold down and right until Link stops moving, partially stuck in the cliff's edge. Typically Link will jump at this point but if he gets stuck, stop moving and tap right once, stop holding directions as Link is jumping. After Link lands, press Up once, this will cause him to pop out of the wall he's stuck in. Any other direction will get you stuck and force you to save and quit.
 
-While the camera is still at the bottom of the mountain, you are now just outside of the Tower of Hera. The actual entrance to the tower is just to the left of tip of the ^ shape the cliff makes.
+While the camera is still at the bottom of the mountain, you are now just outside of the Tower of Hera. The actual entrance to the tower is just to the left of tip of the ^ shape the lowest cliff makes.
 
 ***
 
-After getting this achievement you can rescue the Old Man and pick up the Mirror, you'll want it for some achievements later and it's helpful (but not required) for one in the Tower of Hera. It'll also allow you to save and quit and keep your current progress, as it unlocks the Old Man's Cave as a starting location.
+After getting this achievement you can rescue the Old Man and pick up the Mirror, you'll want it for some achievements later. It'll also allow you to save and quit and keep your current progress, as it unlocks the Old Man's Cave as a starting location.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346997.png">
 
@@ -181,9 +184,9 @@ After getting this achievement you can rescue the Old Man and pick up the Mirror
 _Use a 3rd floor pit in Tower of Hera to easily get Out of Bounds_
 </pre></big>
 
-_**Warning:** If you did not yet pick up the Mirror you might want to wait to do this achievement until after you've completed the other ones in the Tower of Hera._
+After acquiring the Big Key, from the entrance of the Tower go up a single floor. Then proceed as normal, making sure the crystal switch is set to red. Once you get to the upper room of this floor, make your way to the right, you'll note there's a pit in the bottom right corner, walk along its bottom edge, then fall into its bottom right corner. Link will land on the floor below stuck in the wall, hold right and Link will jump and you'll get the achievement, and you'll have activated EG in a different way than before. If you want to get back inbounds, simply hold left and Link will jump back into the Tower of Hera.
 
-After acquiring the Big Key, from the entrance of the Tower go up a single floor. Then proceed as normal, making sure the crystal switch is set to red. Once you get to the upper room of this floor, make your way to the right, you'll note there's a pit in the bottom right corner, walk along its bottom edge, then fall into its bottom right corner. Link will land on the floor below stuck in the wall, hold right and Link will jump and you'll get the achievement, and you'll have activated EG in a different way than before.
+If instead you want to explore a bit, you might want to consult the EG map [here](https://alttp-wiki.net/index.php/EG_Map). So long as you picked up the Mirror you should always be able to go back to the Tower of Hera by using it if you get stuck.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346998.png">
@@ -197,16 +200,16 @@ Make sure the star tile has been pressed so the pit is as close to the Big Chest
 
 A helpful trick for getting in position is having a spin attack ready to go, walk towards the pit so Link starts being pulled into the pit, release B and press down. Link will then perform a spin attack on the first possible pixel where he's no longer being pulled into the pit, which is the perfect position for this bomb jump.
 
-An alternative setup instead involves placing the bomb while facing downward, and then dashing into one of the walls on your side, so Link gets bonked into the explosion as it happens.
+An alternative setup instead involves placing the bomb while facing downward, and then dashing into one of the walls on your side after a short delay, so Link gets bonked into the explosion as it happens.
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346999.png">|[There's a Reason You're Called "Troll-dorm"](https://retroachievements.org/achievement/313448)|_In Tower of Hera, jump down and get knocked back onto the platform again_|2
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347000.png">|[A Dashing Victory](https://retroachievements.org/achievement/313449)|_Kill Moldorm in Tower of Hera only by dashing (No Y or B Buttons) and obtain Heart Container [Leave Room to try Again]_|5
 
-Both of these are pretty similar, for the first one you'll want to jump off the ledge with a dash, then end up jumping into Moldorm's head. Because Link has his sword out when you do so, he should get bounced back to the platform you were on instead if you time it right. It can be a little annoying to get Moldorm into position for this, since he stops moving if he's too far off screen.
+Both of these are pretty similar, for the first one you'll want to jump off the ledge with your sword held out, then end up jumping into Moldorm's head. Because Link has his sword out when you do so, he should get bounced back to the platform you were on instead if you time it right. It can be a little annoying to get Moldorm into position for this, since he stops moving if he's too far off screen.
 
-For the second achievement, only Moldorm's head is really solid for purposes of dashing through it. Its tail is largely non-solid and can be dashed through. Moldorm's movement pattern is a few seconds of random movement, followed by a few seconds of moving directly towards Link, keeping track of its current movement pattern can be very helpful. If you're having a hard time doing this with the starting sword you can come back here with the Tempered or Golden Sword, which will reduce the amount of successful dash hits you need.
+For the second achievement, Link can partially pass through Moldorm while dashing. Moldorm's movement pattern is a few seconds of random movement, followed by a few seconds of moving directly towards Link, keeping track of its current movement pattern can be very helpful. If you're having a hard time doing this with the starting sword you can come back here with the Tempered or Golden Sword, which will reduce the amount of successful dash hits you need to 3 or 2 respectively.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347007.png">
 
@@ -226,7 +229,7 @@ _Go Swimming without Zora's Flippers [Only in the Light World Overworld]_
 </pre></big>
 This can be done at any point where a ledge leading to the water is on an overworld screen transition, but the most useful place to do it is from the south edge of Lake Hylia, which is also required for the next achievement.
 
-One screen transition left of the southeastern edge of the Lake, take note of the bush closest to the screen transition. Press yourself up against the cliff to the left of it so you're directly in line with the bush, walk up to this bush, pick it up and while the lifting animation plays hold up and right. This should cause Link to jump into the water and drop the bush, and if you keep holding up and right you'll notice Link is a weird state where he's jumping into water without moving. Release your direction buttons and instead jump straight up at this point, then as Link is jumping start holding right. This should trigger the Fake Flipper state.
+One screen transition left of the southeastern edge of the Lake, take note of the bush closest to the screen transition. Press yourself up against the cliff to the left of it so you're directly in line with the bush, walk up to this bush, slash it with your sword, and while Link is slashing hold B, up and right. This should cause Link to jump into the water, while the jump is happening release all buttons except right. This should trigger the Fake Flipper state. If you missed it and Link appears back on land, try holding just up until Link jumps and then right as he's jumping.
 
 _**Warning:** Getting hit while in the Fake Flipper state will cause a softlock._
     
@@ -240,6 +243,8 @@ _Using the Fairy Fountain near Zora's Domain as setup, perform the Water Walking
 This glitch requires you to have the Moon Pearl to work.
 
 This is a continuation from the previous achievement, make your way left to the whirlpool south of the Great Fairy's island. Enter the whirlpool, then swim straight up into the waterfall. You'll now be in the Fairy Fountain but swimming, exit again and if you have the Moon Pearl you'll trigger the specific Water Walking glitch this achievement asks for.
+
+While you're in the area you'll want to pick up the Flippers if you can afford to.
 
 ## Welcome to the Dark World
 
@@ -343,16 +348,6 @@ Get to the top of Hyrule Castle use the Cape and walk through the barrier.
 
 You will want to get back into the Dark World at this point, if you came here from the Pyramid you should have a Mirror Portal nearby, but if not you could just go up and kill Agahnim instead, you don't have an easy way into the northeastern section of the Dark World otherwise. You want to go into the Palace of Darkness and get the Hammer.
 
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347014.png">
-
-<big><pre>
-[Downgraded (5)](https://retroachievements.org/achievement/313463)
-_While owning either Tempered or Golden Sword, pull the Master Sword from its Pedestal_
-</pre></big>
-
-Get the final pendant(s) you're missing, you'll want to pick up the Power Glove while in Desert Palace for easier access to the Dark World, then head to Tower of Hera if you did not get [A Dashing Victory](https://retroachievements.org/achievement/313449) earlier. After getting your final pendant, save and quit the game, then load your save and pull the Master Sword out of its pedestal to get this achievement. Afterwards reset the game and reload your save so you get your Gold Sword back.
-
 ## Dungeon Delving
 
 | Badge                               | Title | Description | Points |
@@ -366,6 +361,15 @@ Go to the cave underneath the blacksmith's shop in Kakariko Village, in here jum
 _**Warning:** Avoid picking up small keys while in this state, that will cause your key count to overflow and go back to 0, preventing you from opening doors. You should also avoid killing bosses while in this state, while the heart container will drop you will be softlocked after picking it up._
 
 Now you're in EG, move left until the screen transition, then take two screen transition upwards. This should have taken you to the central room in Misery Mire, and you can jump off a ledge to get back in bounds here. After doing so open any locked door, grab the big chest, and walk out of the dungeon through its normal exit and you'll earn these three achievements. You'll also get the Cane of Somaria which you'll need for the next achievements.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347014.png">
+
+<big><pre>
+[Downgraded (5)](https://retroachievements.org/achievement/313463)
+_While owning either Tempered or Golden Sword, pull the Master Sword from its Pedestal_
+</pre></big>
+
+Get the final pendant(s) you're missing, if you're still outside of Misery Mire from the previous achievement, you should be able to use your Mirror to get in there. You'll want to pick up the Power Glove while in Desert Palace for easier access to the Dark World, then head to Tower of Hera if you did not get [A Dashing Victory](https://retroachievements.org/achievement/313449) earlier. After getting your final pendant, save and quit the game, then load your save and pull the Master Sword out of its pedestal to get this achievement. Afterwards reset the game and reload your save so you get your Gold Sword back, you still need it for an achievement later.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347005.png">
 
@@ -463,15 +467,13 @@ Example gifs and more detailed explanations can be found [here](http://alttp.mym
 _Defeat Gannon without using any Arrows_
 </pre></big>
 
-You'll need to get to the Ganon fight while in-bounds to get this achievement, the easiest way to do so is beating Ganon's Tower. While I won't be covering it in this guide a setup for getting in there without getting all the crystals can be found [here](https://alttp-wiki.net/index.php/Ganon%27s_Tower_Clip).
+You'll need to get to the Ganon fight while in-bounds to get this achievement, the easiest way to do so is beating Ganon's Tower. While I won't be covering it in this guide a setup for getting in there without getting all the crystals can be found [here](https://alttp-wiki.net/index.php/Ganon%27s_Tower_Clip). You'll also need to pick up the Hookshot to beat Ganon's Tower (without hovering anyway).
 
 Fight Ganon as you normally would for the first few phases, when his second dialogue box plays (which is after he's started making the edges of the room collapse) you'll want to be ready to light the left torch. If you can light it before the right torch goes out it'll glitch out and prevent the right torch from ever going out, making the fight easier.
 
 For doing damage to Ganon you'll want to charge a spin attack, dodge the fire bat he shoots out, then release your spin attack right as he starts to teleport across the room. If done correctly you'll hear him take damage, he won't turn blue and freeze in place, and Link will be knocked away from him. If he does turn blue you're using your spin attack too early, while if you don't hit him you're using it too late.
 
-If you got the torch glitch and are using the Lamp to relight the torch you'll be able to get at most 2 hits in before the torch goes out, if you're using the Fire Rod you can get 3 hits in if you position yourself well. After landing 12 successful hits (or 24 if you did not reset after downgrading your sword) Ganon will die and you'll get your achievement.
-
-
+If you got the torch glitch and are using the Lamp to relight the torch you'll be able to get at most 2 hits in before the torch goes out, if you're using the Fire Rod you can get 3 hits in if you position yourself well. After landing 12 successful hits Ganon will die and you'll get your achievement.
 
 # 4) References
 
