@@ -434,7 +434,7 @@ _Kill both Stalfos Knights with a single bomb in Ice Palace [Room before Conveyo
 
 This is in the room you fall into after the first floor hole you bomb open.
 
-Get rid of the pot above you and cause the upper Stalfos Knight to become active, just ignore it though. Instead lift up a pot in the lower part of the room and trigger the lower Stalfos Knight, throw your pot at it or just hit it with your sword, then place a bomb just below where it collapsed. When the bomb blows up it should take out both of them, even though only one of them has collapsed.
+Get rid of the pot above you and cause the upper Stalfos Knight to become active, just ignore it though. Instead lift up a pot in the lower part of the room and trigger the lower Stalfos Knight, throw your pot at it or just hit it with your sword from below so that it gets knocked upwards into the central part of the room, then place a bomb just below where it collapsed. When the bomb blows up it should take out both of them, even though only one of them has collapsed.
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347022.png">
