@@ -12,7 +12,7 @@
 ## Set presentation
 The game follows a very linear path with no side quests; every single quest present in the game is part of the main story and mandatory for progression.\
 As Technomage is a chill and easy little RPG, the set doesn't contain hardcore achievements. Some may represent a challenge, but nothing too daunting. The entire set can be completed in a single playthrough, but players need to pay attention to many missable cheevos. \
-I hope you enjoy the game!
+I hope you will enjoy this hidden gem !
 
 # GAME GUIDE
 This guide is just about the set and presents a way to get all the achievements in one playthrough.\
