@@ -7,7 +7,7 @@
 
 |   |   |
 |:--|:--|
-|Set Difficulty|7|
+|Set Difficulty|6|
 |Approximate time to master|20 to 30 hours|
 |Minimum numbers of playthroughs needed|4 (Once for each difficulty)|
 |Number of missable achievements|None|
