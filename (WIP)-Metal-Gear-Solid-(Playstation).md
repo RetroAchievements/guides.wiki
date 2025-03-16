@@ -1,6 +1,6 @@
 ![MGSGuidePic](https://github.com/user-attachments/assets/b98e8100-701e-4c7b-80fd-a31c6404670d)
 
-[Bitofu](https://retroachievements.org/user/Bitofu)
+Guide by [Bitofu](https://retroachievements.org/user/Bitofu)
 
 # 1) Synopsis
 
@@ -65,9 +65,11 @@ Empty Dummy Step, remove if unnecessary.
 
 Empty Dummy Step, remove if unnecessary.
 
+---
+
 ## Progression
 
-All of these achivements will are unmissable and will  naturally attained during a normal playthrough, except for the diffilculty achievements.
+All of these achievements are unmissable and will naturally obtained during a normal playthrough, except for the difficulty achievements. You don't need to worry about those, since you'll get all of them when you do run on Extreme later on.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87939.png">
 
@@ -202,22 +204,17 @@ _Complete the game on Hard or higher difficulty_
 _Complete the game on Extreme difficulty_
 </pre></big>
 
+---
+
 ## Achievements by location
 
-When you start a new game, make sure you don't get spotted even once during the Docks section. It's a condition necessary for [Missing Something (3)](https://retroachievements.org/achievement/81341), which we'll do in the following section.
+When you start a new game, make sure you don't get spotted even once during the Cargo dock section. It's a condition necessary for [Missing Something (3)](https://retroachievements.org/achievement/81341), which we'll do in the following section.
 
 ### Heliport
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87940.png">
+*Make a new save as soon as you can*
 
-<big><pre>
-[Can You Shoot Me, Rookie? (5)](https://retroachievements.org/achievement/81343)
-_Reach the prison battle without obtaining the SOCOM_
-</pre></big>
-
-**Missable**
-
-You need to skip picking up the SOCOM located in -. Don't worry, it will appear in -.
+To achieve [Can You Shoot Me, Rookie? (5)](https://retroachievements.org/achievement/81343), be sure to skip picking up the SOCOM located in the truck. We'll be picking it up someplace else shortly after.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87993.png">
 
@@ -226,7 +223,12 @@ You need to skip picking up the SOCOM located in -. Don't worry, it will appear 
 _Run across the heliport and collect the chaff grenades without being seen by the searchlights_
 </pre></big>
 
-**Missable**
+**MISSABLE**
+
+In the middle of the helipad, you should see a pickup box containing chaff grenades. You need to pick it up while running from west to east or vice-versa.
+You can't pick up the box and retrace your steps back, otherwise the achievement won't trigger.
+
+Wait for the searlights to move to the sides and make a run for it as soon as the path is clear.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87994.png">
 
@@ -235,7 +237,9 @@ _Run across the heliport and collect the chaff grenades without being seen by th
 _Collect the stun grenades in the heliport without using chaff grenades or being spotted by the security camera_
 </pre></big>
 
-**Missable**
+**MISSABLE**
+
+The stun grenades are located to the left of the helipad, in a small room with a camera. Go directly under the camera, in its blind spot, and start crawling around the boxes when it moves to the left. Do the same thing in reverse after you get the box. Exit the room to get the achivement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87900.png">
 
@@ -244,12 +248,21 @@ _Collect the stun grenades in the heliport without using chaff grenades or being
 _Knock on the door and ask them to let you in_
 </pre></big>
 
+Simply run up to the big hangar door north of the helipad and make Snake hug the wall. Press the action button to knock against the door to get the achievement.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87969.png">
 
 <big><pre>
 [I've Got Your Stealth Right Here! (10)](https://retroachievements.org/achievement/81116)
 _Survive for five consecutive minutes in alert status [Docks and scripted scenes do not count]_
 </pre></big>
+
+This is achievable at other points in the game, but it's probably easier to get it here. Just to be on the safe side, pick up the extra rations if you need them. There's one to the left of the elevator you rode up on and one to the right of the helipad. Make sure you have the rations equipped so you don't die by mistake.
+
+Go to the middle of the helipad and get spotted by the searchlights. Stay here for 5 minutes, making sure not to leave the searchlights' area so you stay in the alert state.
+
+A single guard while continuously appear. The simplest way to deal with them is to put them in a chokehold as soon as they appear. Periodically give them a squeeze by them pressing the weapon button so they don't escape your grip. When the guard dies, be ready to deal with the new guard that spawns. You'll get the achievement when the timer is reached.
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87936.png">
 
@@ -258,7 +271,16 @@ _Survive for five consecutive minutes in alert status [Docks and scripted scenes
 _Infiltrate the 1F ventilation duct and listen in on the guards talking about the intruder_
 </pre></big>
 
-**Missable**
+**MISSABLE**
+
+To get this conversation to trigger, you need to:
+
+	- Skip picking up the SOCOM
+	- Trigger one alert during the Helipad section
+	
+You shouldn't pick up the SOCOM if you're following this guide. Trigger at least one alert and then enter the vent to the left of the hangar door on the ground floor. Take a left at the first oppurtunity and follow the vent until you reach a ration. Squeeze into the small alcove with a vent to the right to trigger the conversation.
+
+You'll want to reload the save you made earlier to get the other ventilation ducts achievements.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87937.png">
 
@@ -267,7 +289,11 @@ _Infiltrate the 1F ventilation duct and listen in on the guards talking about th
 _Infiltrate the 2F ventilation duct and listen in on the guards talking about the intruder_
 </pre></big>
 
-**Missable**
+**MISSABLE**
+
+You need to trigger an alert during the Helipad section for this achievement to trigger. Enter the hangar using the duct accessible by climbing up the stairs to the right of the hangar door. Follow the single path through the vents and you should get the achivement.
+
+Reload your save for the final ventilation duct achivement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87938.png">
 
@@ -276,9 +302,15 @@ _Infiltrate the 2F ventilation duct and listen in on the guards talking about th
 _Infiltrate either ventilation duct and listen in on the guards without ever having been spotted_
 </pre></big>
 
-**Missable**
+**MISSABLE**
+
+As mentionned earlier, this is only obtainable is you *didn't* trigger any alert during either the Cargo dock or the Helipad section. If you correctly saved when you first entered the Helipad area, this should be the case if you load the save. Enter the hangar by using the 2F ventilation duct. You should get the achievement after the conversation plays out.
+
+---
 
 ### Tank hangar
+
+*Save your game*
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/88003.png">
 
@@ -287,7 +319,13 @@ _Infiltrate either ventilation duct and listen in on the guards without ever hav
 _Collect the thermal goggles before locating the DARPA Chief_
 </pre></big>
 
-**Missable**
+**MISSABLE**
+
+This achievement is in conflict with [Can You Shoot Me, Rookie? (5)](https://retroachievements.org/achievement/81343), but there's a way around that if you save your game beforehands.
+
+Assuming you came into the hangar using the 2F duct, go into the only open room to the right. There, you'll find the SOCOM, guarded by a camera. Pick it up and make your way back into the ducts by climbing the ladder with the action button. Then, do the same thing again. You'll find the SOCOM has been replaced with the thermal goggles. Pick them up to get the achivement. Then, load the save you made and skip the SOCOM if you still want to get the aforementioned achievement.
+
+---
 
 ### Cell
 
@@ -298,7 +336,9 @@ _Collect the thermal goggles before locating the DARPA Chief_
 _Watch the woman in the cell working out without her pants_
 </pre></big>
 
-**Missable**
+**MISSABLE**
+
+When you enter the ducts in this area, take the second left. The first grate is over the woman's cell. Look down into it with the first-person view button so you can see her. Exit the ducts and repeat this 3 other times to unlock the achievement. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87992.png">
 
@@ -307,6 +347,19 @@ _Watch the woman in the cell working out without her pants_
 _Find the SOCOM_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87940.png">
+
+<big><pre>
+[Can You Shoot Me, Rookie? (5)](https://retroachievements.org/achievement/81343)
+_Reach the prison battle without obtaining the SOCOM_
+</pre></big>
+
+**MISSABLE**
+
+If you've been following this guide, you'll automatically obtain the SOCOM during the prison battle section. 
+
+As  mentionned before, you need to skip every other SOCOM pickup available before this fight. This includes the SOCOM in the truck in Helipad and the one found in the 2F room to the right in the hangar.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87941.png">
 
 <big><pre>
@@ -314,12 +367,17 @@ _Find the SOCOM_
 _Kill only one enemy during the prison battle (No Bandana)_
 </pre></big>
 
-**Missable**
+**MISSABLE**
+
+You need to deal with the first wave of guards before the female soldier starts shooting. To do this, put any of the guards in a chokehold, using the weapon button,  and try to make it so the guard is directly oriented between you and his fellow guards. They should shoot at you, hurting the guard in the process. If you get hit, you might need to repeat the process, until the guard dies. Repeat this for the second soldier. Finally, you can kill the third guard as you please.
+
+Afterwards, the female soldier will start shooting back. You need to move to the back of the room, as far away to the guards as possible, and run back and forth when they shoot at you. You might get shot a bit, so make sure your rations are equipped. When the guards stop pouring in, you should get the achievement.
+
+---
 
 ### Tank Hangar 2nd visit
 
-Be sure to also collect the first of three boxes, necessary for : [You Should Come Inside the Box. Then You'll Know (3)](https://retroachievements.org/achievement/81004)
-
+This is the first opportunity to collect the first of three boxes, necessary for : [You Should Come Inside the Box. Then You'll Know (3)](https://retroachievements.org/achievement/81004)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/88002.png">
 
@@ -327,6 +385,8 @@ Be sure to also collect the first of three boxes, necessary for : [You Should Co
 [Suppressing My Feelings (1)](https://retroachievements.org/achievement/81402)
 _Collect the suppressor_
 </pre></big>
+
+---
 
 ### Armory B2
 
@@ -366,7 +426,7 @@ _Blow up a guard with a C4 explosive when he lifts your box_
 _Defeat Ocelot before he can reload his gun (No Bandana)_
 </pre></big>
 
-**Missable**
+**MISSABLE**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87943.png">
 
@@ -375,7 +435,7 @@ _Defeat Ocelot before he can reload his gun (No Bandana)_
 _Defeat Revolver Ocelot using only the SOCOM, firing no more than 12 bullets (No Bandana)_
 </pre></big>
 
-**Missable**
+**MISSABLE**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87997.png">
 
@@ -384,8 +444,9 @@ _Defeat Revolver Ocelot using only the SOCOM, firing no more than 12 bullets (No
 _Collect the FAMAS and ammo in the armory without tripping the sensors_
 </pre></big>
 
-**Missable**
+**MISSABLE**
 
+---
 
 ### Canyon
 
@@ -396,7 +457,7 @@ _Collect the FAMAS and ammo in the armory without tripping the sensors_
 _Collect every claymore in the Canyon before the tank battle without using the mine detector_
 </pre></big>
 
-**Missable**
+**MISSABLE**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87923.png">
 
@@ -412,7 +473,9 @@ _Lure a guard into your claymore with the box without hurting yourself in the ex
 _Destroy the tank with only two grenades (No Bandana)_
 </pre></big>
 
-**Missable**
+**MISSABLE**
+
+---
 
 ### Armory B2 2nd visit
 
@@ -423,6 +486,8 @@ _Destroy the tank with only two grenades (No Bandana)_
 _Collect the Nikita launcher_
 </pre></big>
 
+---
+
 ### Nuke Building B1
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87909.png">
@@ -432,8 +497,9 @@ _Collect the Nikita launcher_
 _Plant a C4 on a soldier's back while he's urinating and blow him up_
 </pre></big>
 
-### Nuke Building B2
+---
 
+### Nuke Building B2
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87903.png">
 
@@ -449,7 +515,7 @@ _Found a Moai_
 _Take out the electric panel in one shot (No Bandana)_
 </pre></big>
 
-**Missable**
+**MISSABLE**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/88005.png">
 
@@ -457,6 +523,8 @@ _Take out the electric panel in one shot (No Bandana)_
 [This Stinks (1)](https://retroachievements.org/achievement/81405)
 _Collect the gas mask_
 </pre></big>
+
+---
 
 ### Lab
 
@@ -467,7 +535,9 @@ _Collect the gas mask_
 _Defeat the ninja without taking damage (No Bandana)_
 </pre></big>
 
-**Missable**
+**MISSABLE**
+
+---
 
 ### Nuke Building B2 2nd visit
 
@@ -478,7 +548,9 @@ _Defeat the ninja without taking damage (No Bandana)_
 _Collect the night-vision goggles at your earliest opportunity_
 </pre></big>
 
-**Missable**
+**MISSABLE**
+
+---
 
 ### Armory B2 3rd visit
 
@@ -489,7 +561,9 @@ _Collect the night-vision goggles at your earliest opportunity_
 _Locate the camera on a new game file_
 </pre></big>
 
-**Missable**
+**MISSABLE**
+
+---
 
 ### Lab 2nd visit
 
@@ -500,9 +574,11 @@ _Locate the camera on a new game file_
 _Capture a photo of the ghost of Hideo Kojima_
 </pre></big>
 
+---
+
 ### Nuke Building B1 2nd visit
 
-Collect the second of three boxes, necessary for : [You Should Come Inside the Box. Then You'll Know (3)](https://retroachievements.org/achievement/81004)
+This is the first opportunity to collect the second of three boxes, necessary for [You Should Come Inside the Box. Then You'll Know (3)](https://retroachievements.org/achievement/81004)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87905.png">
 
@@ -511,7 +587,7 @@ Collect the second of three boxes, necessary for : [You Should Come Inside the B
 _Follow Meryl into the bathroom before she can finish... preparing_
 </pre></big>
 
-**Missable**
+**MISSABLE**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87906.png">
 
@@ -520,7 +596,9 @@ _Follow Meryl into the bathroom before she can finish... preparing_
 _Make Meryl blush until she's about the color of a tomato before encountering Psycho Mantis_
 </pre></big>
 
-**Missable**
+**MISSABLE**
+
+---
 
 ### Commander Room
 
@@ -531,7 +609,7 @@ _Make Meryl blush until she's about the color of a tomato before encountering Ps
 _Defeat Psycho Mantis using the other method_
 </pre></big>
 
-**Missable**
+**MISSABLE**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87953.png">
 
@@ -540,7 +618,7 @@ _Defeat Psycho Mantis using the other method_
 _Defeat Psycho Mantis without taking damage (No Bandana)_
 </pre></big>
 
-**Missable**
+**MISSABLE**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87954.png">
 
@@ -549,7 +627,7 @@ _Defeat Psycho Mantis without taking damage (No Bandana)_
 _Mantis knows what games you enjoy_
 </pre></big>
 
-**Missable**
+**MISSABLE**
 
 ## Others
 
