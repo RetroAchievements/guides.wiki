@@ -2,7 +2,7 @@
 
 Guide by [Bitofu](https://retroachievements.org/user/Bitofu)
 
-# 1) Synopsis
+# 1) Synopsis & table of contents
 
 |   |   |
 |:--|:--|
@@ -12,6 +12,42 @@ Guide by [Bitofu](https://retroachievements.org/user/Bitofu)
 |Number of missable achievements|63|
 |Does difficulty affect achievements?|Yes, there are achievements for the extreme difficulty|
 |Hardest achievement of the set|[The Greatest Soldier of the 21st Century (100)](https://retroachievements.org/achievement/81444)|
+
+- [Synopsis](#1-synopsis)
+- [Introduction](#2-introduction)
+- [Walkthrough](#3-walkthrough)
+- [Step 1: Progression](#step-1-progression--total-points-165)
+- [Step 2: First Playthrough](#step-2-first-playthrough--total-points-999)
+  - [Heliport](#heliport)
+  - [Cell](#cell)
+  - [Tank Hangar](#tank-hangar)
+  - [Tank Hangar 2nd Visit](#tank-hangar-2nd-visit)
+  - [Armory B2](#armory-b2)
+  - [Canyon](#canyon)
+  - [Armory B2 2nd Visit](#armory-b2-2nd-visit)
+  - [Nuke Building B1](#nuke-building-b1)
+  - [Nuke Building B2](#nuke-building-b2)
+  - [Nuke Building B2 2nd Visit](#nuke-building-b2-2nd-visit)
+  - [Armory B2 3rd Visit](#armory-b2-3rd-visit)
+  - [Lab 2nd Visit](#lab-2nd-visit)
+  - [Nuke Building B1 2nd Visit](#nuke-building-b1-2nd-visit)
+  - [Commander Room](#commander-room)
+  - [Cave](#cave)
+  - [Underground Passage](#underground-passage)
+  - [Underground Passage 2nd Visit](#underground-passage-2nd-visit)
+  - [Medi Room](#medi-room)
+  - [Comm Tower A](#comm-tower-a)
+  - [Tower Walkway](#tower-walkway)
+  - [Comm Tower B](#comm-tower-b)
+  - [Snowfield](#snowfield)
+  - [Blast Furnace](#blast-furnace)
+  - [Cargo Elevator](#cargo-elevator)
+  - [Warehouse](#warehouse)
+  - [Underground Base](#underground-base)
+  - [Supply Route](#supply-rte)
+- [Step 3: Second Playthrough](#step-3-second-playthrough--total-points-999)
+- [Set up, Tips, and Controls](#4-set-up-tips-and-controls)
+- [Memory Cards and Saves](#important---memory-cards-and-saves)
 
 # 2) Introduction
 
