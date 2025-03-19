@@ -20,7 +20,7 @@ In this section, you can give a short synopsis about the game, your feelings abo
 
 # 3) Walkthrough
 
-[**Step 1: progression**](#step-1-progression-total-points-165)
+[**Step 1: progression**](#step-1-progression--total-points-165)
 
 All of these achievements are unmissable and will naturally obtained during a normal playthrough, except for the difficulty achievements. You don't need to worry about those, since you'll get all of them if you do the Big Boss run later on.
 
