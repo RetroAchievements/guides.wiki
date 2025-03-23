@@ -2,7 +2,7 @@
 
 |   |   |
 |:--|:--|
-|Set Difficulty|4|
+|Set Difficulty|4/10|
 |Approximate time to master|8~12 hours|
 |Minimum numbers of playthroughs needed|1 (with savescumming, so technically a little less than two)|
 |Number of missable achievements|41 (Championship Gold Trophy achievements)|
