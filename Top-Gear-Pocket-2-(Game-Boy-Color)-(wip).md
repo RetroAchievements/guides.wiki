@@ -102,7 +102,7 @@ You don't need to be first, as we will reset, so just try to get third. Sometime
 
 Note that we will run these four courses again with the TYPE-LE. If you are not confident in your ability, you could skip Deal'em And Wheel'em II, _**SAVE ON A NEW SLOT!**_ (I recommend second slot), load up the first save you made, and then do Deal'em And Wheel'em II while striving for first place. The downside of doing it in this order is that:
 1. You will have to load back up your second save after finishing the fourth course, instead of simply continuing the game, which is a slight time loss.
-2. We will have less money in the end if we don't get every gold with the TYPE-LE. We need 1200 points before Season 4 (which we will have even if we get Bronze on all the courses), and then 1800 Points by Season 6. To get that amount, we can only afford 11 courses to be silver, or seven being bronze, with every other courses being gold. The more leftover points the better though, so we can use some money to Tune Up the last car in Season 6.
+2. We will have less money in the end if we don't get every gold with the TYPE-LE. We need 1200 points before Season 4 (which we will have even if we get Bronze on all the courses), and then 1800 Points by Season 6. To get that amount, we can only afford 11 courses to be silver, or seven being bronze, with every other courses being gold. **I highly recommend trying to get at least 3100 points by Season 6.** This means getting all gold, with one possible silver. 3200 is even better. If you don't, you will need to reload Season 6 and redo both Season 6 and 7 to get enough points for 8.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270827.png">
@@ -440,15 +440,51 @@ _Clear Season 7 in Championship Mode._
     
 Save! Or don't. We won't come back to that save, unless you want to close the game. Saving is always good practice though, in case the emulator crash or something ;)
 
+The Forest course is another icy slide, which you might want to get a handling upgrade for it.    
+I did not, and got first place relatively easily, but now you are warned.
+
 Go get those last gold trophy, I believe in you!
 
-The Forest course is another icy slide, which you might want to get a handling upgrade for it. I did not, and got first place relatively easily, but now you are warned.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270863.png">
+
+<big><pre>
+[Mountain Champion V (5)](https://retroachievements.org/achievement/243909)
+_In Championship Mode, complete Mountain-Mirror-NORMAL in 1st Place._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270864.png">
+
+<big><pre>
+[City Champion V (5)](https://retroachievements.org/achievement/243910)
+_In Championship Mode, complete City-Mirror-NORMAL in 1st Place._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270865.png">
+
+<big><pre>
+[Forest Champion VI (10)](https://retroachievements.org/achievement/243911)
+_In Championship Mode, complete Forest-Mirror-HARD in 1st Place._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270866.png">
+
+<big><pre>
+[Glass Champion VI (10)](https://retroachievements.org/achievement/243912)
+_In Championship Mode, complete Glassland-Mirror-HARD in 1st Place._
+</pre></big>
 
 
+With the game beaten, and credit roll has passed, it is time to clean up for the mastery.
 
+Reload the Season 6 save. Hopefully you got some points to spare. In the best scenario you should have 3200 points. I personally got 3100 due to that one silver I got earlier.    
+Sweep up the season with the TYPE-MG. You need at least third place as usual. However, do keep in mind that we will need 2200 points for Season 7, and 2500 for Season 8. So we'll need to make some math to see how much points we need to get to 4700 points. In my case, I need 1600 points. That means that I have to get first on every course. If you got all gold up until now, you could only make the one silver mistake.
 
-
-
+That brings us to another possible predicament. What if you were not able to get at least 3100 points?    
+That just means that you will have to reload a bit more.
 
 
 
@@ -496,36 +532,6 @@ _Obtain or upgrade a car to boost-start a race in Championship Mode at 40mph(62k
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270863.png">
-
-<big><pre>
-[Mountain Champion V (5)](https://retroachievements.org/achievement/243909)
-_In Championship Mode, complete Mountain-Mirror-NORMAL in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270864.png">
-
-<big><pre>
-[City Champion V (5)](https://retroachievements.org/achievement/243910)
-_In Championship Mode, complete City-Mirror-NORMAL in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270865.png">
-
-<big><pre>
-[Forest Champion VI (10)](https://retroachievements.org/achievement/243911)
-_In Championship Mode, complete Forest-Mirror-HARD in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270866.png">
-
-<big><pre>
-[Glass Champion VI (10)](https://retroachievements.org/achievement/243912)
-_In Championship Mode, complete Glassland-Mirror-HARD in 1st Place._
-</pre></big>
 
     
 
