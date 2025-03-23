@@ -275,34 +275,48 @@ _During Season 4, immediately buy a newly-released car and finish the season wit
 As always, **_SAVE!_** This time overwrite your first save.    
 I won't tell you which slot to save in anymore. Just save over the earliest save after being sure that you didn't miss any achievement there.
 
-From now on, until Season 8, it will be the same pattern. Buy the car specified, Tune Up that car (Seven Topspeed (Cars won't go over 255 Km/H, so it's useless to put more) -> Max Acceleration -> Max Handling -> Max Braking), reload save, get gold with TYPE-MG, **_SAVE!_**    
+From now on, until Season 8, it will be the same pattern. Buy the car specified, Tune Up that car (Six Topspeed (Cars won't go over 255 Km/H, so it's useless to put more) -> Max Acceleration -> Max Handling -> Max Braking), reload save, get gold with TYPE-MG, **_SAVE!_**    
 For this next batch of achievement we will buy TYPE-CE. 
 
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270872.png">
+
+<big><pre>
+[Deal'em And Wheel'em V (10)](https://retroachievements.org/achievement/243918)
+_During Season 5, immediately buy a newly-released car and finish the season with it._
+</pre></big>
 
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270851.png">
 
+<big><pre>
+[Mountain Champion III (5)](https://retroachievements.org/achievement/243897)
+_In Championship Mode, complete Mountain-HARD in 1st Place._
+</pre></big>
 
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270852.png">
 
+<big><pre>
+[City Champion III (5)](https://retroachievements.org/achievement/243898)
+_In Championship Mode, complete City-HARD in 1st Place._
+</pre></big>
 
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270853.png">
 
+<big><pre>
+[Glass Champion IV (5)](https://retroachievements.org/achievement/243899)
+_In Championship Mode, complete Glassland-Mirror-EASY in 1st Place._
+</pre></big>
 
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270854.png">
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<big><pre>
+[Lakeside Champion IV (5)](https://retroachievements.org/achievement/243900)
+_In Championship Mode, complete Lakeside-Mirror-EASY in 1st Place._
+</pre></big>
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270830.png">
@@ -313,12 +327,97 @@ _Clear Season 5 in Championship Mode._
 </pre></big>
 
     
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270867.png">
+
+<big><pre>
+[All Ahead Gold (10)](https://retroachievements.org/achievement/243913)
+_After Season 4 is finished, clear any Season with all 4 Gold Trophies._
+</pre></big>
+
+
+TYPE-LD will be the car used for Deal'em And Wheel'em VI.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270873.png">
+
+<big><pre>
+[Deal'em And Wheel'em VI (10)](https://retroachievements.org/achievement/243919)
+_During Season 6, immediately buy a newly-released car and finish the season with it._
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270855.png">
+
+<big><pre>
+[Forest Champion IV (5)](https://retroachievements.org/achievement/243901)
+_In Championship Mode, complete Forest-Mirror-EASY in 1st Place._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270856.png">
+
+<big><pre>
+[Savannah Champion IV (5)](https://retroachievements.org/achievement/243902)
+_In Championship Mode, complete Savannah-Mirror-EASY in 1st Place._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270857.png">
+
+<big><pre>
+[Mountain Champion IV (5)](https://retroachievements.org/achievement/243903)
+_In Championship Mode, complete Mountain-Mirror-EASY in 1st Place._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270858.png">
+
+<big><pre>
+[City Champion IV (5)](https://retroachievements.org/achievement/243904)
+_In Championship Mode, complete City-Mirror-EASY in 1st Place._
+</pre></big>
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270831.png">
 
 <big><pre>
 [Season Pass VI (5)](https://retroachievements.org/achievement/243877)
 _Clear Season 6 in Championship Mode._
 </pre></big>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270832.png">
@@ -357,68 +456,10 @@ _Obtain or upgrade a car to boost-start a race in Championship Mode at 40mph(62k
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270851.png">
 
-<big><pre>
-[Mountain Champion III (5)](https://retroachievements.org/achievement/243897)
-_In Championship Mode, complete Mountain-HARD in 1st Place._
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270852.png">
 
-<big><pre>
-[City Champion III (5)](https://retroachievements.org/achievement/243898)
-_In Championship Mode, complete City-HARD in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270853.png">
-
-<big><pre>
-[Glass Champion IV (5)](https://retroachievements.org/achievement/243899)
-_In Championship Mode, complete Glassland-Mirror-EASY in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270854.png">
-
-<big><pre>
-[Lakeside Champion IV (5)](https://retroachievements.org/achievement/243900)
-_In Championship Mode, complete Lakeside-Mirror-EASY in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270855.png">
-
-<big><pre>
-[Forest Champion IV (5)](https://retroachievements.org/achievement/243901)
-_In Championship Mode, complete Forest-Mirror-EASY in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270856.png">
-
-<big><pre>
-[Savannah Champion IV (5)](https://retroachievements.org/achievement/243902)
-_In Championship Mode, complete Savannah-Mirror-EASY in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270857.png">
-
-<big><pre>
-[Mountain Champion IV (5)](https://retroachievements.org/achievement/243903)
-_In Championship Mode, complete Mountain-Mirror-EASY in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270858.png">
-
-<big><pre>
-[City Champion IV (5)](https://retroachievements.org/achievement/243904)
-_In Championship Mode, complete City-Mirror-EASY in 1st Place._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270859.png">
@@ -485,14 +526,6 @@ _In Championship Mode, complete Glassland-Mirror-HARD in 1st Place._
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270867.png">
-
-<big><pre>
-[All Ahead Gold (10)](https://retroachievements.org/achievement/243913)
-_After Season 4 is finished, clear any Season with all 4 Gold Trophies._
-</pre></big>
-
-    
 
 
     
@@ -505,20 +538,13 @@ _After Season 4 is finished, clear any Season with all 4 Gold Trophies._
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270872.png">
 
-<big><pre>
-[Deal'em And Wheel'em V (10)](https://retroachievements.org/achievement/243918)
-_During Season 5, immediately buy a newly-released car and finish the season with it._
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270873.png">
 
-<big><pre>
-[Deal'em And Wheel'em VI (10)](https://retroachievements.org/achievement/243919)
-_During Season 6, immediately buy a newly-released car and finish the season with it._
-</pre></big>
+
+    
+
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270874.png">
