@@ -102,7 +102,7 @@ You don't need to be first, as we will reset, so just try to get third. Sometime
 
 Note that we will run these four courses again with the TYPE-LE. If you are not confident in your ability, you could skip Deal'em And Wheel'em II, _**SAVE ON A NEW SLOT!**_ (I recommend second slot), load up the first save you made, and then do Deal'em And Wheel'em II while striving for first place. The downside of doing it in this order is that:
 1. You will have to load back up your second save after finishing the fourth course, instead of simply continuing the game, which is a slight time loss.
-2. We will have less money in the end if we don't get every gold with the TYPE-LE. We need 1200 points before Season 4 (which we will have even if we get Bronze on all the courses), and then 2500 Points by Season 8. To get that amount, we can only afford twenty courses to be silver (there's 24 courses left before Season 8), or ten being bronze, with every other courses being gold. The more leftover points the better though, so we can use some money to Tune Up the last car in Season 8.
+2. We will have less money in the end if we don't get every gold with the TYPE-LE. We need 1200 points before Season 4 (which we will have even if we get Bronze on all the courses), and then 1800 Points by Season 6. To get that amount, we can only afford 11 courses to be silver, or seven being bronze, with every other courses being gold. The more leftover points the better though, so we can use some money to Tune Up the last car in Season 6.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270827.png">
@@ -218,7 +218,7 @@ _In Championship Mode, complete City-NORMAL in 1st Place._
 
 _**DON'T FORGET TO SAVE ON A NEW SLOT!**_
 
-We will now buy the TYPE-MG, which we'll use until Season 8.    
+We will now buy the TYPE-MG, which we'll use until Season 6.    
 Simply go for Gold in the next four courses. This will be a piece of cake.
 
 Be sure that you haven't missed any achievement in Season 2, as we will have to overwrite that save.
@@ -272,11 +272,9 @@ _During Season 4, immediately buy a newly-released car and finish the season wit
 </pre></big>
 
 
-As always, **_SAVE!_** This time overwrite your first save.    
-I won't tell you which slot to save in anymore. Just save over the earliest save after being sure that you didn't miss any achievement there.
+As always, **_SAVE!_** This time overwrite your first save.
 
-From now on, until Season 8, it will be the same pattern. Buy the car specified, Tune Up that car (Six Topspeed (Cars won't go over 255 Km/H, so it's useless to put more) -> Max Acceleration -> Max Handling -> Max Braking), reload save, get gold with TYPE-MG, **_SAVE!_**    
-For this next batch of achievement we will buy TYPE-CE. 
+Buy TYPE-CE, and apply the same pattern as before. Tune Up that car (Six Topspeed (Cars won't go over 255 Km/H, so it's useless to put more) -> Max Acceleration -> Max Handling -> Max Braking), reload save, and get gold with TYPE-MG.    
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270872.png">
@@ -335,7 +333,11 @@ _After Season 4 is finished, clear any Season with all 4 Gold Trophies._
 </pre></big>
 
 
-TYPE-LD will be the car used for Deal'em And Wheel'em VI.
+Buy TYPE-LD. This is it, the final car we need.    
+Now you might be thinking "But wait, isn't TYPE-MN the most broken car in the game?". Well, yes, but actually no.    
+Don't forget that we can Tune Up our car in Championship mode, and TYPE-LD already has the max topspeed that the game actually care for.    
+The _real_ kicker that makes TYPE-LD superior to the TYPE-MN is its drivetrain. It is a 4WD, which means that it has much better grip when steering, with the downside of having more inertia (meaning braking is not as efficient). Since we never brake, we don't really care about that downside.    
+TYPE-MN, on the other hand, has an FF drivetrain, which has good grip in wet/icy environment, though not as good as 4WD, but its downside is that it has difficulty in regular steering. All in all, a straight downgrade.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270873.png">
@@ -386,38 +388,46 @@ _Clear Season 6 in Championship Mode._
 </pre></big>
 
 
+**_SAVE_** over your second save!
+
+Now you will notice that we are in a predicament. We do not have enough money to buy the TYPE-AP car. We'll just have to load up our Season 6 save later to do Season 7 and 8 with enough money.    
+With this, no other choice than continue onward, and get those gold trophies!
+
+I highly recommend to do Lakeside last, upgrading Handling by one at the start, and upgrading it again before Lakeside.    
+That course is an icy slide, and you will often get off-course. You _could_ shift gear back to 5 in difficult turns. Yup, this is the moment where Manual gear shifting truly shine. However, it doesn't really matter for this course, but you can train yourself for when it will matter.    
+What you want to do is shift to Speed 5 just before the curve, then increase to Speed 6 as you are taking the curve. This will plummet you speed to the maximum Speed 5 allows, making the curve easier to take, and then you will gain speed for when the curve end as you turn.
 
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270859.png">
 
+<big><pre>
+[Glass Champion V (5)](https://retroachievements.org/achievement/243905)
+_In Championship Mode, complete Glassland-Mirror-NORMAL in 1st Place._
+</pre></big>
 
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/271082.png">
 
+<big><pre>
+[Lakeside Champion V (5)](https://retroachievements.org/achievement/243906)
+_In Championship Mode, complete Lakeside-Mirror-HARD in 1st Place._
+</pre></big>
 
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270861.png">
 
+<big><pre>
+[Forest Champion V (5)](https://retroachievements.org/achievement/243907)
+_In Championship Mode, complete Forest-Mirror-NORMAL in 1st Place._
+</pre></big>
 
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/271083.png">
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<big><pre>
+[Savannah Champion V (5)](https://retroachievements.org/achievement/243908)
+_In Championship Mode, complete Savannah-Mirror-HARD in 1st Place._
+</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270832.png">
@@ -428,6 +438,27 @@ _Clear Season 7 in Championship Mode._
 </pre></big>
 
     
+Save! Or don't. We won't come back to that save, unless you want to close the game. Saving is always good practice though, in case the emulator crash or something ;)
+
+Go get those last gold trophy, I believe in you!
+
+The Forest course is another icy slide, which you might want to get a handling upgrade for it. I did not, and got first place relatively easily, but now you are warned.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270833.png">
 
 <big><pre>
@@ -462,36 +493,7 @@ _Obtain or upgrade a car to boost-start a race in Championship Mode at 40mph(62k
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270859.png">
 
-<big><pre>
-[Glass Champion V (5)](https://retroachievements.org/achievement/243905)
-_In Championship Mode, complete Glassland-Mirror-NORMAL in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/271082.png">
-
-<big><pre>
-[Lakeside Champion V (5)](https://retroachievements.org/achievement/243906)
-_In Championship Mode, complete Lakeside-Mirror-HARD in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270861.png">
-
-<big><pre>
-[Forest Champion V (5)](https://retroachievements.org/achievement/243907)
-_In Championship Mode, complete Forest-Mirror-NORMAL in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/271083.png">
-
-<big><pre>
-[Savannah Champion V (5)](https://retroachievements.org/achievement/243908)
-_In Championship Mode, complete Savannah-Mirror-HARD in 1st Place._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270863.png">
