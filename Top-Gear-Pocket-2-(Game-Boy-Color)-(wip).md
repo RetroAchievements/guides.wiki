@@ -102,7 +102,7 @@ You don't need to be first, as we will reset, so just try to get third. Sometime
 
 Note that we will run these four courses again with the TYPE-LE. If you are not confident in your ability, you could skip Deal'em And Wheel'em II, _**SAVE ON A NEW SLOT!**_ (I recommend second slot), load up the first save you made, and then do Deal'em And Wheel'em II while striving for first place. The downside of doing it in this order is that:
 1. You will have to load back up your second save after finishing the fourth course, instead of simply continuing the game, which is a slight time loss.
-2. We will have less money in the end if we don't get every gold with the TYPE-LE. We need 1200 points before Season 4 (which we will have even if we get Bronze on all the courses), and then 1800 Points by Season 6. To get that amount, we can only afford 11 courses to be silver, or seven being bronze, with every other courses being gold. **I highly recommend trying to get at least 3100 points by Season 6.** This means getting all gold, with one possible silver. 3200 is even better. If you don't, you will need to reload Season 7 to get enough points for Season 8.
+2. We will have less money in the end if we don't get every gold with the TYPE-LE. We need 1200 points before Season 4 (which we will have even if we get Bronze on all the courses), and then 1800 Points by Season 6. To get that amount, we can only afford 11 courses to be silver, or seven being bronze, with every other courses being gold. **I highly recommend trying to get at least 2500 points by Season 6.** More is better, since you will be able to make a little bit more mistake thereafter. If you don't, you will need to reload Season 7, with a lower class car, to get enough points for Season 8. This might be hard to do if you were not able to get the 2500 points in the first place, but you won't need to get high rank in every race.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270827.png">
@@ -478,29 +478,42 @@ _In Championship Mode, complete Glassland-Mirror-HARD in 1st Place._
 </pre></big>
 
 
-With the game beaten, and credit roll has passed, it is time to clean up for the mastery.
-
-Reload the Season 6 save. Hopefully you got some points to spare. In the best scenario you should have 3200 points. I personally got 3100 due to that one silver I got earlier.    
-Sweep up the season with the TYPE-MG. You need at least third place as usual. However, do keep in mind that we will need 2200 points for Season 7, and 2500 for Season 8. So we'll need to make some math to see how much points we need to get to 4700 points. In my case, I need 1600 points. That means that I have to get first on every course. If you got all gold up until now, you could only make the one silver mistake.
-
-That brings us to another possible predicament. What if you were not able to get at least 3100 points?    
-That would means that you need to redo Season.
-
-
-
-
-
-
-
-
-
-
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270833.png">
 
 <big><pre>
 [Season Pass VIII (5)](https://retroachievements.org/achievement/243879)
 _Clear Season 8 in Championship Mode._
 </pre></big>
+
+
+With the game beaten, and credit roll has passed, it is time to clean up for the mastery.
+
+Reload the Season 6 save. Hopefully you got some points to spare. In the best scenario you should have 3200 points. I personally got 3100 due to that one silver I got earlier.    
+Sweep up the season with the TYPE-MG. You need at least third place as usual. However, do keep in mind that we will need 2200 points for Season 7, and 2500 for Season 8. So we'll need to make some math to see how much points we need to get to 4700 points. In my case, I need 1000 points, since TYPE-MG is worth 600 points when buying a new car.
+
+That brings us to another possible predicament. What if you were not able to get at least 2500 points?    
+That would means that you need to redo Season 7 with TYPE-MG after completing it with TYPE-AP. (I am unsure if it is possible to buy a new car if you have less current money than the price, but the current car value would let you buy the car. Please try to buy the TYPE-MN before redoing Season 7.)
+
+I will warn you, forest is hard to do with TYPE-MG. I got silver on my first couple attempts. You absolutely need to get pass every single car as clean as possible. If they slow you down for more than a second, you are finished.    
+City can be pretty rough also. I got it at gold the first time, but had trouble the couple further attempts.
+The other two courses are very easy in comparison, so start with Forest, then city and once you got the gold, you are set.
+
+_**SAVE!**_    
+If we mess up something in this season, you can still go for the achievement and redo the season. We wouldn't even need to buy TYPE-AP, so we could buy TYPE-LD and have enough for the next season!
+
+But first thing first, buy TYPE-AP and get that achievement.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270874.png">
+
+<big><pre>
+[Deal'em And Wheel'em VII (10)](https://retroachievements.org/achievement/243920)
+_During Season 7, immediately buy the Type-AP and finish the season with it._
+</pre></big>
+
+
+Finally, buy TYPE-MN, and reduce this championship to ashes. (You could also tune it up. I went with two Acceleration upgrades.)
+
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270834.png">
@@ -555,12 +568,7 @@ _Obtain or upgrade a car to boost-start a race in Championship Mode at 40mph(62k
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270874.png">
 
-<big><pre>
-[Deal'em And Wheel'em VII (10)](https://retroachievements.org/achievement/243920)
-_During Season 7, immediately buy the Type-AP and finish the season with it._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270875.png">
