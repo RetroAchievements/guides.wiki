@@ -21,7 +21,7 @@ This set has a total of 86 achievements worth 436 points, and was created by [MG
 
 All of these achievements are missable, except the Season Pass line of achievement. We will savescum through this to avoid doing a whole other playthrough for the Deal'em And Wheel'em line of achievement.
 
-[**Step 1.5: Speed Break!!**](#step-3-miscellaneous-achievement--total-points-3)
+[**Step 1.5: Speed Break!!**](#step-15-speed-break--total-points-3)
 
 [Speed Break!!](https://retroachievements.org/achievement/243880) get its own section, as it does not fit anywhere else. We will probably unlock it as we upgrade our car, or otherwise as soon as we begin the Time Trials, but it's good to keep it in mind.
 
@@ -514,63 +514,7 @@ _During Season 7, immediately buy the Type-AP and finish the season with it._
 
 Finally, buy TYPE-MN, and reduce this championship to ashes. (You could also tune it up. I went with two Acceleration upgrades.)
 
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270834.png">
-
-<big><pre>
-[Speed Break!! (3)](https://retroachievements.org/achievement/243880)
-_Obtain or upgrade a car to boost-start a race in Championship Mode at 40mph(62kmh) or higher._
-</pre></big>
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
-
-
-    
+ 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270875.png">
 
 <big><pre>
@@ -578,7 +522,27 @@ _Obtain or upgrade a car to boost-start a race in Championship Mode at 40mph(62k
 _During Season 8, immediately buy the Type-MN and finish the season with it._
 </pre></big>
 
-    
+
+## Step 1.5: Speed Break!! | **Total points: 3**
+You probably got this one as you played the championship. If not, you'll have to get it in the Time Trials.    
+It's pretty straightforward, simply get your speed gauge as close to the red threshold as possible without going past it when the race countdown reach 0.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270834.png">
+
+<big><pre>
+[Speed Break!! (3)](https://retroachievements.org/achievement/243880)
+_Obtain or upgrade a car to boost-start a race in Championship Mode at 40mph(62kmh) or higher._
+</pre></big>
+
+
+## Step 2: Time Trials | **Total points: 180**
+For the Time Trials, you will have to use the following Cheat Code on the Title Screen: Up, Down, Up, Down, Right, Left, A+B, Select.
+
+Then go to Quick Arcade -> Time Attack, and select the track that you want to tackle.    
+I recommend going for Fine weather, as there's no reason not to, and select TYPE-MN on MT mode. (There's no tuning up available, so no TYPE-LD advantages. Very unfortunate.)
+
+  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270835.png">
 
 <big><pre>
@@ -865,3 +829,9 @@ _In Time Trial, clear Mountain-Mirror-HARD with a time of 2:55.00 or less._
 [City Trial VI (5)](https://retroachievements.org/achievement/248017)
 _In Time Trial, clear City-Mirror-HARD with a time of 2:12.00 or less._
 </pre></big>
+
+
+And that is it!    
+We mastered Top Gear Pocket 2!
+
+![You Are Greatest Driver!!](https://i.imgur.com/lSrKmhH.png)
