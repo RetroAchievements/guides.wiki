@@ -274,7 +274,7 @@ _During Season 4, immediately buy a newly-released car and finish the season wit
 
 As always, **_SAVE!_** This time overwrite your first save.
 
-Buy TYPE-CE, and apply the same pattern as before. Tune Up that car (Six Topspeed (Cars won't go over 255 Km/H, so it's useless to put more) -> Max Acceleration -> Max Handling -> Max Braking), reload save, and get gold with TYPE-MG.    
+Buy TYPE-CE, and do the same pattern as before. Tune Up that car (Six Topspeed (Cars won't go over 255 Km/H, so it's useless to put more) -> Max Acceleration -> Max Handling -> Max Braking), reload save, and get gold with TYPE-MG.    
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270872.png">
