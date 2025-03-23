@@ -12,6 +12,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |:--|:--|:--|
 |\~Homebrew~ Hime's Quest|[Almost Complete]((WIP)-~Homebrew~-Hime's-Quest)|[22353](https://retroachievements.org/game/22353)
 |Super Robot Pinball|[WIP](Super-Robot-Pinball-(Game-Boy-Color))|[15635](https://retroachievements.org/game/15635)
+|Top Gear Pocket 2|[WIP](Top-Gear-Pocket-2-(Game-Boy-Color)-(wip))|[13182](https://retroachievements.org/game/13182)
 
 ### Game Boy Advance
 |Game|Guide/Status|RA Page|
