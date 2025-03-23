@@ -102,7 +102,7 @@ You don't need to be first, as we will reset, so just try to get third. Sometime
 
 Note that we will run these four courses again with the TYPE-LE. If you are not confident in your ability, you could skip Deal'em And Wheel'em II, _**SAVE ON A NEW SLOT!**_ (I recommend second slot), load up the first save you made, and then do Deal'em And Wheel'em II while striving for first place. The downside of doing it in this order is that:
 1. You will have to load back up your second save after finishing the fourth course, instead of simply continuing the game, which is a slight time loss.
-2. We will have less money in the end if we don't get every gold with the TYPE-LE. We need 1200 points before Season 4 (which we will have even if we get Bronze on all the courses), and then 1800 Points by Season 6. To get that amount, we can only afford 11 courses to be silver, or seven being bronze, with every other courses being gold. **I highly recommend trying to get at least 3100 points by Season 6.** This means getting all gold, with one possible silver. 3200 is even better. If you don't, you will need to reload Season 6 and redo both Season 6 and 7 to get enough points for 8.
+2. We will have less money in the end if we don't get every gold with the TYPE-LE. We need 1200 points before Season 4 (which we will have even if we get Bronze on all the courses), and then 1800 Points by Season 6. To get that amount, we can only afford 11 courses to be silver, or seven being bronze, with every other courses being gold. **I highly recommend trying to get at least 3100 points by Season 6.** This means getting all gold, with one possible silver. 3200 is even better. If you don't, you will need to reload Season 7 to get enough points for Season 8.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270827.png">
@@ -484,7 +484,7 @@ Reload the Season 6 save. Hopefully you got some points to spare. In the best sc
 Sweep up the season with the TYPE-MG. You need at least third place as usual. However, do keep in mind that we will need 2200 points for Season 7, and 2500 for Season 8. So we'll need to make some math to see how much points we need to get to 4700 points. In my case, I need 1600 points. That means that I have to get first on every course. If you got all gold up until now, you could only make the one silver mistake.
 
 That brings us to another possible predicament. What if you were not able to get at least 3100 points?    
-That just means that you will have to reload a bit more.
+That would means that you need to redo Season.
 
 
 
