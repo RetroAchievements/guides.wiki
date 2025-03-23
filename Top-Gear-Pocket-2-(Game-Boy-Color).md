@@ -2,12 +2,12 @@
 
 |   |   |
 |:--|:--|
-|Set Difficulty|Number between 1 to 10|
-|Approximate time to master|Time needed in hours|
+|Set Difficulty|4|
+|Approximate time to master|8~12|
 |Minimum numbers of playthroughs needed|1 (with savescumming, so technically a little less than two)|
-|Number of missable achievements|41 (Optional Championship achievements)|
+|Number of missable achievements|41 (Championship Gold Trophy achievements)|
 |Does difficulty affect achievements?|N/A|
-|Hardest achievement of the set|Achievement name here|
+|Hardest achievement of the set|Every Time Trials, but especially [City Trial II](https://retroachievements.org/achievement/248011)|
 
 # 2) Introduction
 
