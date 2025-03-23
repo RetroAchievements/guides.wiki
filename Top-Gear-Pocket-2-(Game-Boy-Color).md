@@ -221,7 +221,7 @@ _**DON'T FORGET TO SAVE ON A NEW SLOT!**_
 We will now buy the TYPE-MG, which we'll use until Season 6.    
 Simply go for Gold in the next four courses. This will be a piece of cake.
 
-Be sure that you haven't missed any achievement in Season 2, as we will have to overwrite that save.
+Be sure that you haven't missed any achievement in Season 2, as we will need to overwrite that save.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270847.png">
