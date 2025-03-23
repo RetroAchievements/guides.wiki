@@ -35,8 +35,8 @@ First thing first, we need to create a new Championship save. Once that's done, 
 
 MT mode is Manual driving. I know Manual cars seems daunting, but it's really not that bad here, and it is necessary for the mastery, as it increase our max Top Speed and we get better control over our car in specific situations.
 
-As a rule of thumb, once you select to start a race, keep holding the A button from that selection menu. Once you see '2' appearing on the race countdown, release the A button. Don't try to pre-emptively release as soon as you see the '2'. The timing is not that strict, and it's actually more reliable to release half a second after the '2' appears (so double the average human reflex time). The engine gauge should get under the red threshold just as you get control over the car. Press Down to go into second speed and then A to accelerate. Now try to shift gear just before the gauge goes into the red threshold, until you are at Speed 6. Once you are at Speed 6, you shouldn't have to bother with shifting gear for the rest of the race, unless you really mess up. If that happens and you get to a stop, shift gear back down to Speed 1 (press Up a couple time), and redo your gear shifting back to Speed 6.   
-There are moments where you might want to shift gear back down to 5, but that won't be necessary for a while, so I will explain those cases when they come up.
+As a rule of thumb, once you select to start a race, keep holding the A button from that selection menu. Once you see '2' appearing on the race countdown, release the A button. Don't try to pre-emptively release as soon as you see the '2'. The timing is not that strict, and it's actually more reliable to release half a second after the '2' appears (so double the average human reflex time). The engine gauge should get under the red threshold just as you get control over the car. Press Down multiple time to get to Speed 6, and A to accelerate. Once you are at Speed 6, you shouldn't have to bother with shifting gear for the rest of the race, unless you really mess up. If that happens and you get to a stop, shift gear back down to Speed 1 (press Up a couple time), and redo your gear shifting back to Speed 6.   
+There are moments where you might want to shift gear back down to 5, but that won't be necessary for a while, if at all really, so I will explain those cases when they come up.
 
 Another tip: We can reset the race we're in freely. So if you don't think that you will be able to get the gold this time, reset before crossing the final lap finish line. We cannot redo a race after finishing it, so be careful.
 
@@ -542,6 +542,8 @@ For the Time Trials, you will have to use the following Cheat Code on the Title 
 Then go to Quick Arcade -> Time Attack, and select the track that you want to tackle.    
 I recommend going for Fine weather, as there's no reason not to, and select TYPE-MN on MT mode. (There's no tuning up available, so no TYPE-LD advantages. Very unfortunate.)
 
+I don't have much to say about this one. If I have comment about any particular track, I will do so near the appropriate achievement.
+
   
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270835.png">
 
@@ -639,6 +641,10 @@ _In Time Trial, clear Lakeside-Mirror-HARD with a time of 2:45.00 or less._
 </pre></big>
 
     
+Forest Trial I time goal is very narrow. I got it by 8 centiseconds.    
+No special trick needed however, just go full speed while avoiding getting off-track.
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270837.png">
 
 <big><pre>
@@ -775,6 +781,9 @@ _In Time Trial, clear City-EASY with a time of 1:59.00 or less._
 </pre></big>
 
     
+City Trial II is ruthless. You **_need_** to go directly to Speed 6 when you start the race. It is impossible otherwise.
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270846.png">
 
 <big><pre>
