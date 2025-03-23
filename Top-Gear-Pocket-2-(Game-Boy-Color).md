@@ -1,6 +1,5 @@
 # 1) Synopsis
 
-|   |   |
 |:--|:--|
 |Set Difficulty|4|
 |Approximate time to master|8~12|
