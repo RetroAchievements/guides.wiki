@@ -180,7 +180,8 @@ _During Season 3, immediately buy a newly-released car and finish the season wit
 _Clear Season 3 in Championship Mode._
 </pre></big>
 
-Then it's TYPE-LE time.
+
+Reload the save, and it's TYPE-LE time.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270843.png">
@@ -215,25 +216,44 @@ _In Championship Mode, complete City-NORMAL in 1st Place._
 </pre></big>
 
 
-aaaaaa
+_**DON'T FORGET TO SAVE ON A NEW SLOT!**_
+
+We will now buy the TYPE-MG, which we'll use until Season 8.    
+Simply go for Gold in the next four courses. This will be a piece of cake.
+
+Be sure that you haven't missed any achievement in Season 2, as we will have to overwrite that save.
 
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270847.png">
 
+<big><pre>
+[Glass Champion III (5)](https://retroachievements.org/achievement/243893)
+_In Championship Mode, complete Glassland-HARD in 1st Place._
+</pre></big>
 
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270848.png">
 
+<big><pre>
+[Lakeside Champion III (5)](https://retroachievements.org/achievement/243894)
+_In Championship Mode, complete Lakeside-HARD in 1st Place._
+</pre></big>
 
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270849.png">
 
+<big><pre>
+[Forest Champion III (5)](https://retroachievements.org/achievement/243895)
+_In Championship Mode, complete Forest-HARD in 1st Place._
+</pre></big>
 
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270850.png">
 
-
-
-
-
-
-
-
-
-
+<big><pre>
+[Savannah Champion III (5)](https://retroachievements.org/achievement/243896)
+_In Championship Mode, complete Savannah-HARD in 1st Place._
+</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270829.png">
@@ -244,6 +264,47 @@ _Clear Season 4 in Championship Mode._
 </pre></big>
 
     
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270871.png">
+
+<big><pre>
+[Deal'em And Wheel'em IV (5)](https://retroachievements.org/achievement/243917)
+_During Season 4, immediately buy a newly-released car and finish the season with it._
+</pre></big>
+
+
+As always, **_SAVE!_** This time overwrite your first save.    
+I won't tell you which slot to save in anymore. Just save over the earliest save after being sure that you didn't miss any achievement there.
+
+From now on, until Season 8, it will be the same pattern. Buy the car specified, Tune Up that car (Seven Topspeed (Cars won't go over 255 Km/H, so it's useless to put more) -> Max Acceleration -> Max Handling -> Max Braking), reload save, get gold with TYPE-MG, **_SAVE!_**    
+For this next batch of achievement we will buy TYPE-CE. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270830.png">
 
 <big><pre>
@@ -293,36 +354,7 @@ _Obtain or upgrade a car to boost-start a race in Championship Mode at 40mph(62k
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270847.png">
 
-<big><pre>
-[Glass Champion III (5)](https://retroachievements.org/achievement/243893)
-_In Championship Mode, complete Glassland-HARD in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270848.png">
-
-<big><pre>
-[Lakeside Champion III (5)](https://retroachievements.org/achievement/243894)
-_In Championship Mode, complete Lakeside-HARD in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270849.png">
-
-<big><pre>
-[Forest Champion III (5)](https://retroachievements.org/achievement/243895)
-_In Championship Mode, complete Forest-HARD in 1st Place._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270850.png">
-
-<big><pre>
-[Savannah Champion III (5)](https://retroachievements.org/achievement/243896)
-_In Championship Mode, complete Savannah-HARD in 1st Place._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270851.png">
@@ -470,12 +502,7 @@ _After Season 4 is finished, clear any Season with all 4 Gold Trophies._
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270871.png">
 
-<big><pre>
-[Deal'em And Wheel'em IV (5)](https://retroachievements.org/achievement/243917)
-_During Season 4, immediately buy a newly-released car and finish the season with it._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270872.png">
