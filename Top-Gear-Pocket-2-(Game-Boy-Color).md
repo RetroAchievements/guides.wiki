@@ -441,7 +441,7 @@ _Clear Season 7 in Championship Mode._
 Save! Or don't. We won't come back to that save, unless you want to close the game. Saving is always good practice though, in case the emulator crash or something ;)
 
 The Forest course is another icy slide, which you might want to get a handling upgrade for it.    
-I did not, and got first place relatively easily, but now you are warned.
+I did not, and got first place relatively easily, but consider yourself warned.
 
 Go get those last gold trophy, I believe in you!
 
