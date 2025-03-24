@@ -395,7 +395,7 @@ With this, no other choice than continue onward, and get those gold trophies!
 
 I highly recommend to do Lakeside last, upgrading Handling by one at the start, and upgrading it again before Lakeside.    
 That course is an icy slide, and you will often get off-course. You _could_ shift gear back to 5 in difficult turns. Yup, this is the moment where Manual gear shifting truly shine. However, it doesn't really matter for this course, but you can train yourself for when it will matter.    
-What you want to do is shift to Speed 5 just before the curve, then increase to Speed 6 as you are taking the curve. This will plummet you speed to the maximum Speed 5 allows, making the curve easier to take, and then you will gain speed for when the curve end as you turn.
+What you want to do is shift to Speed 5 just before the curve, then increase to Speed 6 as you are taking the curve. This will plummet your speed to the maximum Speed 5 allows, making the curve easier to take, and then you will gain speed for when the curve end as you turn.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270859.png">
