@@ -39,7 +39,7 @@ Before even starting, there are some gameplay and quality of life changes that a
 
 **NEW GAME PLUS:** After beating the main storyline’s final boss and going through the credits, you have the option to transfer all of your data into New Game Plus. Follow the in-game instructions to make a new save file with a star. You get to keep your characters' levels and any items in your inventory and storage. Make sure to unequip everyone you’re not using in the Lunar Whale, and whomever you are using for the final boss in this special save point before proceeding. The characters’ maximum level is increased to 149, their maximum statuses are increased from 99 to 255, and their Hit Points (HP) are increased from 9999 to 14,999. Maximum MP is never increased beyond 999. This is especially useful if you’re having trouble with some of the tougher superbosses and want an additional edge for your party. Be warned that if you’re trying to get 100% of all treasures, your progress will _not_ be transferred.
 
-That should cover the basics of this comprehensive guide, so let’s proceed with the story route. I’ve broken it down into Early Game, Mid Game, and Late Game chunks to make things easier to follow. The End-Game chunk is particularly involved since it entails finding and defeating a specific superboss in the final dungeon to unlock even more superbosses, so be prepared for it.
+That should cover the basics of this comprehensive guide, so let’s proceed with the story route. I’ve broken it down into Early Game, Mid Game, and Late Game chunks to make things easier to follow. The Late Game chunk is particularly involved since it entails finding and defeating a specific superboss in the final dungeon to unlock even more superbosses, so be prepared for it.
 
 ***
 
