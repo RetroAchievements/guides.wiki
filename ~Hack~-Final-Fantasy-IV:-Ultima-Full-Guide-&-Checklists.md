@@ -4,15 +4,15 @@ _**This guide was designed for the hack’s ver. 2022 Rev25c. If you’re playin
 
 Hello, and welcome to my comprehensive guide for Final Fantasy IV Ultima, a hack of the SNES version of Final Fantasy IV. I’ve played through the game and detailed as much as I could find concerning the new additions while skimming over vanilla FF4’s content. This guide assumes you’re familiar with the original Final Fantasy IV’s story route. If not, I suggest you play any one of the sets for the vanilla version. The hack adds a lot of difficult superbosses and brand new locations that may overwhelm you if you’re not familiar with how the vanilla version is designed.
 
-If you’re interested in the hack developer’s content, please see [their official website]( http://www.8bitfan.info/). I want to extend my thanks to them for creating this hack, as well as [SnowPin](https://retroachievements.org/user/SnowPin) for developing the achievement set, and [NIREXENE](https://retroachievements.org/user/NIREXINE) for giving me some guidance and providing the developer's website, which were instrumental in helping me finish the treasure chest achievements myself. I also want to thank the YouTubers who uploaded playthroughs of the hack that I used as visual references.
+If you’re interested in the hack developer’s content, please see [their official website]( http://www.8bitfan.info/). I want to extend my thanks to them for creating this hack, as well as [SnowPin](https://retroachievements.org/user/SnowPin) for developing the achievement set, and [NIREXENE](https://retroachievements.org/user/NIREXINE) for giving me some guidance and providing the developer's website, which were instrumental in helping me finish the treasure chest achievements myself. I also want to thank the YouTubers who uploaded playthroughs of the hack that I used as visual references, and the [ROM Hacking Wiki]( http://www.8bitfan.info/RomHackingWiki/index.php?title=Final_Fantasy_IV_-_Ultima) for their suggestions with the superbosses.
 
-I mainly wrote this to actually keep things straight for myself, as I got easily lost with all of the new content combined with the lack of resources beyond YouTube videos to help me out. As I wrote this guide, it became so large that I needed to break it down into five sections:
+I initially wrote this to keep things straight for myself, as I got easily lost with all of the new content combined with the lack of resources beyond YouTube videos to help me out. As I wrote this guide, it became so large that I needed to break it down into five sections:
 
 * Basics & Story Walkthrough
-* Treasure Locations
-* Monster Scan Locations
-* Bestiary Entries
-* Superboss & Boss Rush Guide
+* [Treasure Locations](https://github.com/RetroAchievements/guides/wiki/~Hack~-FInal-Fantasy-IV:-Ultima-Treasure-Locations-guide)
+* [Monster Scan Locations](https://github.com/RetroAchievements/guides/wiki/~Hack~-FInal-Fantasy-IV:-Ultima-Monster-Scan-Locations)
+* [Bestiary Entries](https://github.com/RetroAchievements/guides/wiki/~Hack~-Final-Fantasy-IV:-Ultima-Bestiary-Entries-Checklist)
+* [Superboss & Boss Rush Guide](https://github.com/RetroAchievements/guides/wiki/~Hack~-Final-Fantasy-IV:-Ultima-Superboss-&-Boss-Rush-guide)
 
 The Basics & Story Walkthrough is where you are currently. The Treasure Locations guide is a checklist of all the treasures that count toward their respective achievements. The Monster Scan Locations is a resource for finding all of the 216 monsters and casting Scan on them to add their entry to the in-game Bestiary. The Bestiary Entries guide is simply a numerical list of all the entries so you can cross-reference to figure out which monsters you’re missing. The Superboss & Boss Rush Guide lists the locations of all the new powerful enemies sprinkled throughout the game and the strategies needed to defeat them. It also details all of the encounters in a given boss rush so you can plan accordingly, along with strategies I devised for the hardest fights.
 
