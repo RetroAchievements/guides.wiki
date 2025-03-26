@@ -9,7 +9,7 @@ If you’re interested in the hack developer’s content, please see [their offi
 I initially wrote this to keep things straight for myself, as I got easily lost with all of the new content combined with the lack of resources beyond YouTube videos to help me out. As I wrote this guide, it became so large that I needed to break it down into five sections:
 
 * Basics & Story Walkthrough
-* [Achievement Guide](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Final-Fantasy-IV:-Ultima-(SNES))
+* [Achievement Guide](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Final-Fantasy-IV:-Ultima-Achievement-Guide(SNES))
 * [Treasure Locations](https://github.com/RetroAchievements/guides/wiki/~Hack~-FInal-Fantasy-IV:-Ultima-Treasure-Locations-guide)
 * [Monster Scan Locations](https://github.com/RetroAchievements/guides/wiki/~Hack~-FInal-Fantasy-IV:-Ultima-Monster-Scan-Locations)
 * [Bestiary Entries](https://github.com/RetroAchievements/guides/wiki/~Hack~-Final-Fantasy-IV:-Ultima-Bestiary-Entries-Checklist)
