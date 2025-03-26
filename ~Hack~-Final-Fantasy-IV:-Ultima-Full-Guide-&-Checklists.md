@@ -4,7 +4,7 @@ _**This guide was designed for the hack’s ver. 2022 Rev25c. If you’re playin
 
 Hello, and welcome to my comprehensive guide for Final Fantasy IV Ultima, a hack of the SNES version of Final Fantasy IV. I’ve played through the game and detailed as much as I could find concerning the new additions while skimming over vanilla FF4’s content. This guide assumes you’re familiar with the original Final Fantasy IV’s story route. If not, I suggest you play any one of the sets for the vanilla version. The hack adds a lot of difficult superbosses and brand new locations that may overwhelm you if you’re not familiar with how the vanilla version is designed.
 
-If you’re interested in the hack developer’s content, please see [their official website]( http://www.8bitfan.info/).
+If you’re interested in the hack developer’s content, please see [their official website]( http://www.8bitfan.info/). I want to extend my thanks to them for creating this hack, as well as [SnowPin](https://retroachievements.org/user/SnowPin) for developing the achievement set, and [NIREXENE](https://retroachievements.org/user/NIREXINE) for giving me some guidance and providing the developer's website, which were instrumental in helping me finish the treasure chest achievements myself. I also want to thank the YouTubers who uploaded playthroughs of the hack that I used as visual references.
 
 I mainly wrote this to actually keep things straight for myself, as I got easily lost with all of the new content combined with the lack of resources beyond YouTube videos to help me out. As I wrote this guide, it became so large that I needed to break it down into five sections:
 
