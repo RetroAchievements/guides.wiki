@@ -9,12 +9,13 @@ If you’re interested in the hack developer’s content, please see [their offi
 I initially wrote this to keep things straight for myself, as I got easily lost with all of the new content combined with the lack of resources beyond YouTube videos to help me out. As I wrote this guide, it became so large that I needed to break it down into five sections:
 
 * Basics & Story Walkthrough
+* [Achievement Guide](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Hack~-Final-Fantasy-IV:-Ultima-(SNES))
 * [Treasure Locations](https://github.com/RetroAchievements/guides/wiki/~Hack~-FInal-Fantasy-IV:-Ultima-Treasure-Locations-guide)
 * [Monster Scan Locations](https://github.com/RetroAchievements/guides/wiki/~Hack~-FInal-Fantasy-IV:-Ultima-Monster-Scan-Locations)
 * [Bestiary Entries](https://github.com/RetroAchievements/guides/wiki/~Hack~-Final-Fantasy-IV:-Ultima-Bestiary-Entries-Checklist)
 * [Superboss & Boss Rush Guide](https://github.com/RetroAchievements/guides/wiki/~Hack~-Final-Fantasy-IV:-Ultima-Superboss-&-Boss-Rush-guide)
 
-The Basics & Story Walkthrough is where you are currently. The Treasure Locations guide is a checklist of all the treasures that count toward their respective achievements. The Monster Scan Locations is a resource for finding all of the 216 monsters and casting Scan on them to add their entry to the in-game Bestiary. The Bestiary Entries guide is simply a numerical list of all the entries so you can cross-reference to figure out which monsters you’re missing. The Superboss & Boss Rush Guide lists the locations of all the new powerful enemies sprinkled throughout the game and the strategies needed to defeat them. It also details all of the encounters in a given boss rush so you can plan accordingly, along with strategies I devised for the hardest fights.
+The Basics & Story Walkthrough is where you are currently. The Achievement Guide is what [solidification](https://retroachievements.org/user/solidification) originally wrote in the WIP section of RAGuides, which I'll keep here for posterity's sake. The Treasure Locations guide is a checklist of all the treasures that count toward their respective achievements. The Monster Scan Locations is a resource for finding all of the 216 monsters and casting Scan on them to add their entry to the in-game Bestiary. The Bestiary Entries guide is simply a numerical list of all the entries so you can cross-reference to figure out which monsters you’re missing. The Superboss & Boss Rush Guide lists the locations of all the new powerful enemies sprinkled throughout the game and the strategies needed to defeat them. It also details all of the encounters in a given boss rush so you can plan accordingly, along with strategies I devised for the hardest fights.
 
 ***
 
