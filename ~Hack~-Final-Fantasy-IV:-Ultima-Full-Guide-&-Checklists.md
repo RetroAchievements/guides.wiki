@@ -6,7 +6,7 @@ Hello, and welcome to my comprehensive guide for Final Fantasy IV Ultima, a hack
 
 If you’re interested in the hack developer’s content, please see [their official website]( http://www.8bitfan.info/). I want to extend my thanks to them for creating this hack, as well as [SnowPin](https://retroachievements.org/user/SnowPin) for developing the achievement set, and [NIREXENE](https://retroachievements.org/user/NIREXINE) for giving me some guidance and providing the developer's website, which were instrumental in helping me finish the treasure chest achievements myself. I also want to thank the YouTubers who uploaded playthroughs of the hack that I used as visual references, and the [ROM Hacking Wiki]( http://www.8bitfan.info/RomHackingWiki/index.php?title=Final_Fantasy_IV_-_Ultima) for their suggestions with the superbosses.
 
-I initially wrote this to keep things straight for myself, as I got easily lost with all of the new content combined with the lack of resources beyond YouTube videos to help me out. As I wrote this guide, it became so large that I needed to break it down into five sections:
+I initially wrote this to keep things straight for myself, as I got easily lost with all of the new content combined with the lack of resources beyond YouTube videos to help me out. As I wrote this guide, it became so large that I needed to break it down into several sections:
 
 * Basics & Story Walkthrough
 * [Achievement Guide](https://github.com/RetroAchievements/guides/wiki/~Hack~-Final-Fantasy-IV:-Ultima-Achievement-Guide)
