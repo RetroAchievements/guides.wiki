@@ -68,18 +68,18 @@ Once you just have one Defender and you attack AI, it’ll counter with Gamma Ra
 
 Somehow I got lucky by slapping a Wall on Cecil, which reflected the Holy that Goddess used on him which wound up defeating her. My intention was to put Walls on everyone and heal with items to counteract the Holy casts. Well, whatever works. The reward is the Ultima Sword, which has the property of increasing attack the HP the character has (a la Final Fantasy VII’s Ultima Weapon). She also unlocks several superbosses scattered throughout the game that you may have found but could not do anything with yet. These are the locations you want to revisit, and their bosses in brackets:
 
-Ice Cave (Yeti)
-Ancient Grotto (Marilith)
-Mt. Heavensward (Shinryu)
-Mystery Forest (Magissa, Tonberry)
-Damcyan Castle (Melusine)
-Mt. Ordeals (Storm Dragon)
-Magma Cavern/Ruins (Magma Golem)
-Volcano (Fire Dragon)
-Tower of Babil (Omega Weapon)
-Crater Cave (Crystal Dragon)
-Crystal Spire (Selene, Four Crystals)
-Further into Lunar Core (The AI, Ultima Buster, Neo Bahamut)
+* Ice Cave (Yeti)
+* Ancient Grotto (Marilith)
+* Mt. Heavensward (Shinryu)
+* Mystery Forest (Magissa, Tonberry)
+* Damcyan Castle (Melusine)
+* Mt. Ordeals (Storm Dragon)
+* Magma Cavern/Ruins (Magma Golem)
+* Volcano (Fire Dragon)
+* Tower of Babil (Omega Weapon)
+* Crater Cave (Crystal Dragon)
+* Crystal Spire (Selene, Four Crystals)
+* Further into Lunar Core (The AI, Ultima Buster, Neo Bahamut)
 
 **Marilith (Ancient Grotto):** I strongly recommend you fight Marilith as your first post-Goddess battle for a reason I’ll explain in a second. She is accompanied by two Lamia Queens and two Gorgons. They will try to inflict a variety of status effects, but the Adamant Armors will protect from them. The biggest thing to watch out for is Marilith’s Bio spell, which can do upwards of 3000 damage to everyone. The reward is the Slaying Tail for Rydia, as well as the three Black Mages learning Bio, a much more powerful version of Virus. Meteo may be powerful and can bypass Wall, but it takes a long time to cast which could screw you over in certain fights. Bio is a potent single target alternative if you want something with a quicker cast time and don’t need to worry about Wall. Rydia and Palom still have Nuke, but Golbez does not, so this is his hard-hitting single target spell.
 
@@ -105,7 +105,7 @@ An alternate strategy is available after defeating Crystal Dragon, where Dark Kn
 
 The rewards are the Valhalla Sword, Omega Ring, and Rydia learning the Black Hole spell. At last, you have the ability to remove bosses’ buffs and Walls.
 
-**Shinryu (Mt. Heavensward):** First of all, never use Wall on yourself. Shinryu will get mad and slaughter you. He always starts the fight with Supernova, then Vitalize himself (what’s the point if you haven’t done any damage to him yet?). He then asks “Are you wasting my time?” and use LitFlash on up to three characters. As if that’s not enough, he can use Atomic Ray to deal massive damage to the party, even after you healed up after Supernova. He also does Thunder multiple times to everyone. Don’t be surprised if this fight takes you several tries due to how brutal and unfair he can be with all of these AoE attacks going off rapid-fire.
+**Shinryu (Mt. Heavensward):** First of all, never use Wall on yourself. Shinryu will get mad and slaughter you. He always starts the fight with Supernova, then Vitalize himself (what’s the point if you haven’t done any damage to him yet?). He then asks “Are you wasting my time?” and use LitFlash on up to three characters. As if that’s not enough, he can use Atomic Ray to deal massive damage to the party, even after you healed up from Supernova. He also does Thunder multiple times to everyone. Don’t be surprised if this fight takes you several tries due to how brutal and unfair he can be with all of these AoE attacks going off rapid-fire.
 
 This is where I changed my party to have Paladin Cecil, Rosa, Rydia, Porom and Edward. In hindsight, I probably should’ve used Edge instead of Rydia, but it didn’t matter. This is so I had as many characters as possible putting up Shells to mitigate the Atomic Rays and lighting spells. They still won’t do anything against Supernova’s piercing damage, so heal up frequently as well. After Shinryu does Supernova as his opening move, heal, heal, heal! Get everyone up to max HP ASAP before he starts using LitFlash and Atomic Ray, of which there is no discernible pattern of him using. Don’t even screw around with Scan and Shell yet until you’re 100% healthy! Sometimes he did Atomic Flash for a party wipe, other times he did LitFlash that is much more manageable. You’ll know when Shell stops being applied when the animation does not play anymore. You’ll eventually get enough Shells up that Atomic Ray will only be doing 1 damage.
 
