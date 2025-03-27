@@ -33,6 +33,8 @@ Before even starting, there are some gameplay and quality of life changes that a
 
 **SYSTEM OPTIONS:** The Custom menu is mainly the same as in vanilla FF4, except for a new option to turn encounters on or off. Sometimes the encounter rate in this hack can get a bit excessive, so this is an excellent workaround if you want to just go through the game quickly. If you’re using Sirens to grind though, turn this option back on or else no battle will occur.
 
+**SKIPPING TURNS:** You have the option to skip a character's turn by pressing the X button when their menu comes up during battle.
+
 **YELLOW CHOCOBOS:** On the Overworld, Yellow Chocobos have gained the ability to run along reefs and cross rivers and shallow coasts. This will be important for reaching certain areas that are otherwise inaccessible with any other means of transportation.
 
 **CHARACTER ACQUISITION:** The only characters you will permanently lose are Tellah and Fusoya. Furthermore, you will gain a brand new character at the end of the story, whom I won’t spoil at this time (it might be spoiled in the other sections though). There is a method available to allow Cecil to swap between his Paladin and Dark Knight classes, which involves defeating an optional boss. Rydia also gets to keep her White magic, although Scan is the only one you really want to use if you wish to complete the bestiary.
