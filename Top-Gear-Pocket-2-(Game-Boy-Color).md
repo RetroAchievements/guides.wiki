@@ -333,11 +333,9 @@ _After Season 4 is finished, clear any Season with all 4 Gold Trophies._
 </pre></big>
 
 
-Buy TYPE-LD. This is it, the final car we need.    
-Now you might be thinking "But wait, isn't TYPE-MN the most broken car in the game?". Well, yes, but actually no.    
-Don't forget that we can Tune Up our car in Championship mode, and TYPE-LD already has the max topspeed that the game actually care for.    
-The _real_ kicker that makes TYPE-LD superior to the TYPE-MN is its drivetrain. It is a 4WD, which means that it has much better grip when steering, with the downside of having more inertia (meaning braking is not as efficient). Since we never brake, we don't really care about that downside.    
-TYPE-MN, on the other hand, has an FF drivetrain, which has good grip in wet/icy environment, though not as good as 4WD, but its downside is that it has difficulty in regular steering. All in all, a straight downgrade.
+**_SAVE!_**
+
+Buy TYPE-LD, and beat up the season as usual.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270873.png">
@@ -346,6 +344,9 @@ TYPE-MN, on the other hand, has an FF drivetrain, which has good grip in wet/icy
 [Deal'em And Wheel'em VI (10)](https://retroachievements.org/achievement/243919)
 _During Season 6, immediately buy a newly-released car and finish the season with it._
 </pre></big>
+
+
+Reload your Season 6 save and get those golds.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270855.png">
@@ -390,12 +391,13 @@ _Clear Season 6 in Championship Mode._
 
 **_SAVE_** over your second save!
 
-Now you will notice that we are in a predicament. We do not have enough money to buy the TYPE-AP car. We'll just have to load up our Season 6 save later to do Season 7 and 8 with enough money.    
-With this, no other choice than continue onward, and get those gold trophies!
+Buy TYPE-AP, and go for all gold! If you don't have enough points, you can try to buy a 500 points car to get some more points through the trade-in value of the TYPE-LD. If you still don't have enough points, you will have to go for gold with the TYPE-LD, and to the Deal'em And Wheel'em achievements later. (I made a section just before Part 1.5 for this scenario.)
 
-I highly recommend to do Lakeside last, upgrading Handling by one at the start, and upgrading it again before Lakeside.    
+If you are not using TYPE-AP, I highly recommend to do Lakeside last, upgrading Handling by one at the start, and upgrading it again before Lakeside.    
 That course is an icy slide, and you will often get off-course. You _could_ shift gear back to 5 in difficult turns. Yup, this is the moment where Manual gear shifting truly shine. However, it doesn't really matter for this course, but you can train yourself for when it will matter.    
 What you want to do is shift to Speed 5 just before the curve, then increase to Speed 6 as you are taking the curve. This will plummet your speed to the maximum Speed 5 allows, making the curve easier to take, and then you will gain speed for when the curve end as you turn.
+
+If you are using TYPE-AP, don't buy tune up unless you are certain that you can afford TYPE-MN after.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270859.png">
@@ -437,13 +439,24 @@ _In Championship Mode, complete Savannah-Mirror-HARD in 1st Place._
 _Clear Season 7 in Championship Mode._
 </pre></big>
 
+
+(If you were able to afford the TYPE-AP.)
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270874.png">
+
+<big><pre>
+[Deal'em And Wheel'em VII (10)](https://retroachievements.org/achievement/243920)
+_During Season 7, immediately buy the Type-AP and finish the season with it._
+</pre></big>
+
     
 Save! Or don't. We won't come back to that save, unless you want to close the game. Saving is always good practice though, in case the emulator crash or something ;)
 
 The Forest course is another icy slide, which you might want to get a handling upgrade for it.    
 I did not, and got first place relatively easily, but consider yourself warned.
 
-Go get those last gold trophy, I believe in you!
+Buy the TYPE-MN if you are able to (you can sell TYPE-AP by buying a 500 points car), and go get those last gold trophy, I believe in you!
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270863.png">
@@ -486,13 +499,26 @@ _Clear Season 8 in Championship Mode._
 </pre></big>
 
 
+(If you were able to afford TYPE-MN.)
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/270875.png">
+
+<big><pre>
+[Deal'em And Wheel'em VIII (25)](https://retroachievements.org/achievement/243921)
+_During Season 8, immediately buy the Type-MN and finish the season with it._
+</pre></big>
+
+
 With the game beaten, and credit roll has passed, it is time to clean up for the mastery.
 
-Reload the Season 6 save. Hopefully you got some points to spare. In the best scenario you should have 3200 points. I personally got 3100 due to that one silver I got earlier.    
-Sweep up the season with the TYPE-MG. You need at least third place as usual. However, do keep in mind that we will need 2200 points for Season 7, and 2500 for Season 8. So we'll need to make some math to see how much points we need to get to 4700 points. In my case, I need 1000 points, since TYPE-MG is worth 600 points when buying a new car.
+If you got 2500 points by Season 6, you can skip to [**Step 1.5: Speed Break!!**](#step-15-speed-break--total-points-3).
 
-That brings us to another possible predicament. What if you were not able to get at least 2500 points?    
-That would means that you need to redo Season 7 with TYPE-MG after completing it with TYPE-AP. (I am unsure if it is possible to buy a new car if you have less current money than the price, but the current car value would let you buy the car. Please try to buy the TYPE-MN before redoing Season 7.)
+Reload the Season 6 save.     
+Sweep up the season with the TYPE-MG. You need at least third place as usual. However, do keep in mind that we will need 2200 points for Season 7, and 2500 for Season 8. So we'll need to make some math to see how much points we need to get to 4700 points. Don't forget to add the 600 you get by trading in the TYPE-MG.
+
+That brings us to another possible predicament. What if you were not able to get at least 2500 points for Season 8, even after your best effort?    
+You can try to sell TYPE-AP by buying a 500 points car and see if that gets you enough points. If not, that would means that you need to redo Season 7 with TYPE-MG after completing it with TYPE-AP. 
 
 I will warn you, forest is hard to do with TYPE-MG. I got silver on my first couple attempts. You absolutely need to get pass every single car as clean as possible. If they slow you down for more than a second, you are finished.    
 City can be pretty rough also. I got it at gold the first time, but had trouble the couple further attempts.
