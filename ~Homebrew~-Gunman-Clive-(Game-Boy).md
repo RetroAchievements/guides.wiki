@@ -23,7 +23,7 @@ Changelog:
 
 ![Game Badge](https://media.retroachievements.org/Images/054923.png)
 
-Gunman Clive is a short run 'n gun homebrew game for the Game Boy made by the creator of the series Bertil Hörberg as a demo of the game of the same name released for iPhone/iPad (aka iOS), Windows, Mac, Android and 3DS. It features smooth scrolling, detailed sprites and lots of pew-pews! This set was developed by [ventuz](https://retroachievements.org/user/ventuz) and the game can be downloaded directly from RetroArch using the online updatee or [here.](http://www.gunmanclive.com/gameboy)
+Gunman Clive is a short run 'n gun homebrew game for the Game Boy made by the creator of the series Bertil Hörberg as a demo of the game of the same name released for iPhone/iPad (aka iOS), Windows, Mac, Android and 3DS. It features smooth scrolling, detailed sprites and lots of pew-pews! This set was developed by [ventuz](https://retroachievements.org/user/ventuz) and the game can be downloaded directly from RetroArch using the online updater or [here.](http://www.gunmanclive.com/gameboy)
 
 ![Title Screen](https://media.retroachievements.org/Images/054921.png)
 ![In-game Screenshot](https://media.retroachievements.org/Images/054922.png)
