@@ -1552,18 +1552,6 @@ _Witness Relm's dream_
 
 Relm's dream requires Shadow to die on the Floating Continent.  Since other WoR achievements require Shadow, make a separate save on the Floating Continent to do this achievement later.  When the party reaches the airship during the escape sequence, immediately jump instead of waiting for Shadow.  The introduction to the WoR will play out the same.  After retrieving the Falcon, travel to the Cave on the Vedlt.  At the end of the cave, Relm will be found instead of Shadow.  Defeat the King Behemoth and witness the scenes in Thamasa.  This achievement will unlock once Relm's finishes her dream.
 
-**![image](https://user-images.githubusercontent.com/120497130/223579029-4becc292-26f8-4d93-871a-5481df0afc26.png)
-[Power Level I (5)](https://retroachievements.org/achievement/7295)**  
-_At least one character has reached level 40_
-
-See [Power Level II (10)](https://retroachievements.org/achievement/7297)
-
-**![image](https://user-images.githubusercontent.com/120497130/223579048-3735ce0f-aa84-4487-a552-9085b5d63591.png)
-[Power Level II (10)](https://retroachievements.org/achievement/7297)**  
-_At least one character has reached level 99_
-
-The best place to earn exp is Dinosaur Forest.  By the time the party is fully equipped, these fights will become quite easy.  Have the entire party cast Ultima and equip any Economizers to speed things up.  Since only one characters needs to reach 99, equip an Exp Egg on one of them to double their exp.
-
 **![image](https://user-images.githubusercontent.com/120497130/223579183-b94b3c8e-236f-465e-8335-a79057b95282.png)
 [Godhand (10)](https://retroachievements.org/achievement/6799)**  
 _Deal 9,999 base damage in a single attack (Final value may be reduced)_
