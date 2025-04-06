@@ -35,7 +35,7 @@
       <tr><td>4.2 <a href="#area-2-floor-2-outside">Area 2 (Floor 2, Outside)</a></td></tr>
       <tr><td>4.3 <a href="#area-3-playset">Area 3 (Playset)</a></td></tr>
       <tr><td>4.4 <a href="#area-4-floor-3">Area 4 (Floor 3)</a></td></tr>
-      <tr><td>4.4 <a href="#area-4-basement">Area 4 (Basement)</a></td></tr>
+      <tr><td>4.5 <a href="#area-4-basement">Area 4 (Basement)</a></td></tr>
     </table></details></td></tr>
   <tr><td><img width="15px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/_nothing.png?raw=true">5 <a href="#list-of-all-journals-in-the-monstrous-manor">List of all journals in the Monstrous Manor</a></td></tr>
   <tr><td><img width="15px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/_nothing.png?raw=true">6 <a href="#list-of-boos">List of Boos</a></td></tr>
@@ -51,7 +51,7 @@
       <tr><td>8.2 <a href="#the-terrarium">The Terrarium</a></td></tr>
       <tr><td>8.3 <a href="#the-cave">The Cave</a></td></tr>
       <tr><td>8.4 <a href="#snowglobe">Snowglobe</a></td></tr>
-      <tr><td>8.4 <a href="#the-city-past-the-bridge">The City (Past the Bridge)</a></td></tr>
+      <tr><td>8.5 <a href="#the-city-past-the-bridge">The City (Past the Bridge)</a></td></tr>
     </table></details></td></tr>
   <tr><td><details><summary>9 <a href="#monstrous-manor-collectables">Monstrous Manor Collectables</a></summary><br>
     <table>
