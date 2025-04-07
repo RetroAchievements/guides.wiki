@@ -14,7 +14,7 @@
     <td>1</td>
 </tr><tr>
     <td>Number of missable achievements</td>
-    <td>all non-progression cheevos, technically - otherwise 18</td>
+    <td>all non-progression cheevos, technically - otherwise 20</td>
 </tr><tr>
     <td>Hardest achievement of the set</td>
     <td><a href="https://retroachievements.org/achievement/504578"><img height="25px" align="left" src="https://media.retroachievements.org/Badge/576600.png">Harmles Haunting</a> (25)</td>
