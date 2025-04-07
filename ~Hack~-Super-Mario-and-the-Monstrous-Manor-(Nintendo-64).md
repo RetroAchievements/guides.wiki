@@ -340,7 +340,7 @@ Most of green coins in The Terrarium are on one of the three paths (the two clif
 
 <big><pre>
 [Snowy Coin Collection (2)](https://retroachievements.org/achievement/504600)
-_Collect all 60 green coins in The Terrarium of the Playset._
+_Collect all 60 green coins in the Snowglobe of the Playset._
 </pre></big>
 
 The Snowglobe green coins are scattered around the poison lake, on the slide and on the path towards the Ice Castle. A couple easily missable ones are on the path to the slide, there's a couple in a small alcove above the small cave and right behind that is another set. Another set can be found next to the Ice Castle entrance between the Castle and the wall.
