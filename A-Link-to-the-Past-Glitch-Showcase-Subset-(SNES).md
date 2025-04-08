@@ -388,13 +388,13 @@ As Link goes flying, hold up and you should be able to walk through the barrier 
 | <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347010.png"> | [Locked Doors are No Issue](https://retroachievements.org/achievement/313459)  | _Use a Key while in a Cave State, to effectively have infinite small keys_ | 5  |
 | <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347008.png"> | [This is the Dark World ... Right?](https://retroachievements.org/achievement/313457)  | _Find a way into the Fake Dark World_ | 5  |
 
-Go to the cave underneath the blacksmith's shop in Kakariko Village, in here jump off the ledge and Save and Quit to arm EG. Now get back to cave, just be careful to not dash into the wall or take damage while you do so. Once you're in the cave, dash into a wall, this will cause Link to bonk and should cause him to disappear underneath the terrain.
+Go to the cave underneath the blacksmith's shop in Kakariko Village, in here jump off the ledge and Save and Quit to arm EG. Now get back to cave, just be careful to not dash into the wall or take damage while you do so. Once you're in the cave, dash into one of the walls on the upper part of the cave, this will cause Link to bonk and should cause him to disappear underneath the terrain.
 
 _**Warning:** Avoid picking up small keys while in this state, that will cause your key count to overflow and go back to 0, preventing you from opening doors. You should also avoid killing bosses while in this state, while the heart container will drop you will be softlocked after picking it up._
 
 As a reminder an EG map is available [here](https://alttp-wiki.net/index.php/EG_Map), though you should be fine just following my directions.
 
-Now you're in EG, move left until the screen transition, then take two screen transition upwards. This should have taken you to the central room in Misery Mire, and you can jump off a ledge to get back in bounds here. After doing so open any locked door, grab the big chest, and walk out of the dungeon through its normal exit and you'll earn these three achievements. You'll also get the Cane of Somaria which you'll need for the next achievements.
+Now you're in EG, move left until the screen transition, then take two screen transitions upwards. This should have taken you to the central room in Misery Mire, and you can jump off a ledge to get back in bounds here. After doing so open any locked door, grab the big chest, and walk out of the dungeon through its normal exit and you'll earn these three achievements. You'll also get the Cane of Somaria which you'll need for the next achievements.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347014.png">
 
