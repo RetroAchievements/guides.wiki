@@ -346,6 +346,8 @@ _Enter Agahnim's Tower without destroying the Barrier that normally blocks the w
 
 Get to the top of Hyrule Castle use the Cape and walk through the barrier.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/578755.png">
+
 <big><pre>
 [Dinosaur Jump (5)](https://retroachievements.org/achievement/511477)
 _Perform a bomb jump in Palace of Darkness in the Hardhat Beetle room [Hovering Allowed]_
@@ -359,6 +361,9 @@ Proceed through the Palace of Darkness as you normally would (including picking 
 
 
 From there, just place a bomb, wait for it explode and send you flying upwards, and as Link is flying hold right to get onto the ledge and get the achievement.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/578756.png">
 
 <big><pre>
 [Hammeryump (5)](https://retroachievements.org/achievement/511478)
