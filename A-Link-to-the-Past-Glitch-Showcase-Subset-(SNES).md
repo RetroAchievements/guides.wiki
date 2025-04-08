@@ -346,9 +346,34 @@ _Enter Agahnim's Tower without destroying the Barrier that normally blocks the w
 
 Get to the top of Hyrule Castle use the Cape and walk through the barrier.
 
-***
+<big><pre>
+[Dinosaur Jump (5)](https://retroachievements.org/achievement/511477)
+_Perform a bomb jump in Palace of Darkness in the Hardhat Beetle room [Hovering Allowed]_
+</pre></big>
 
-You will want to get back into the Dark World at this point, if you came here from the Pyramid you should have a Mirror Portal nearby, but if not you could just go up and kill Agahnim instead, you don't have an easy way into the northeastern section of the Dark World otherwise. You want to go into the Palace of Darkness and get the Hammer.
+You will want to get back into the Dark World at this point, if you completed the previous achievement by using the Mirror from the Pyramid you should have a Mirror Portal nearby, but if not you could just go up and defeat Agahnim instead, you don't have an easy way into the northeastern section of the Dark World otherwise.
+
+Proceed through the Palace of Darkness as you normally would (including picking up the Big Key), until you arrive at the room with all the Hardhat Beetles and a bouncer in the middle. Go along the left side of the room until you reach an arrow on the floor, get yourself as close to the pit above you as possible without falling in while facing downward, then move until Link's Sword covers everything except the leftmost pixels of the arrow, like in this image:
+
+![Our hero never fond of following the rules contemplates how to disrespect this arrow.](https://github.com/user-attachments/assets/c0416809-3766-498e-bf42-65543c8dd3e4)
+
+
+From there, just place a bomb, wait for it explode and send you flying upwards, and as Link is flying hold right to get onto the ledge and get the achievement.
+
+<big><pre>
+[Hammeryump (5)](https://retroachievements.org/achievement/511478)
+_Obtain the Magic Hammer in Palace of Darkness without blowing up the wall next to the big chest_
+</pre></big>
+
+Head up through the door directly above you from the previous achievement, and you'll be in the right room for this. This entire setup is pretty time sensitive, though you can give yourself some more time by crossing the crumbling bridge first, heading to the room to the right and going down the stairs and back up to make it respawn. Since it only starts crumbling once the very bottom of the bridge is on screen, this will give you more time to get into position.
+
+For this particular bomb jump your horizontal position doesn't have to be very precise, but your vertical position matters a lot. For the horizontal position most anything on the left half of the bridge will work. For your vertical position, you'll want to look for the first segment where the floor tiles have two four pixel high vertical lines below the platform the big chest is on. With your sword held out, make sure it fits exactly over those lines when Link is standing still, then place a bomb. Now move upward with your sword still held out until your sword is directly above the line of four black pixels in the middle of the bomb sprite. See this image for reference:
+
+![Sorry I don't have a weird alt text for this one, it's a hammeryump setup.](https://github.com/user-attachments/assets/34c95918-54c3-4c0d-a691-02824a75c29a)
+
+
+As Link goes flying, hold up and you should be able to walk through the barrier around the big chest, and you can grab the hammer and your achievement. If you're having trouble getting your exact positions confirmed in time, remember that you can pause buffer as well, either by using the built into the game methods, or by having your emulator's pause bound to a convenient button.
+
 
 ## Dungeon Delving
 
