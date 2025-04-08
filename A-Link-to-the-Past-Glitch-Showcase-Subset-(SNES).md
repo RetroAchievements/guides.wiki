@@ -355,7 +355,7 @@ _Perform a bomb jump in Palace of Darkness in the Hardhat Beetle room [Hovering 
 
 You will want to get back into the Dark World at this point, if you completed the previous achievement by using the Mirror from the Pyramid you should have a Mirror Portal nearby, but if not you could just go up and defeat Agahnim instead, you don't have an easy way into the northeastern section of the Dark World otherwise.
 
-Proceed through the Palace of Darkness as you normally would (including picking up the Big Key), until you arrive at the room with all the Hardhat Beetles and a bouncer in the middle. Go along the left side of the room until you reach an arrow on the floor, get yourself as close to the pit above you as possible without falling in while facing downward, then move until Link's Sword covers everything except the leftmost pixels of the arrow, like in this image:
+Proceed through the Palace of Darkness as you normally would (including picking up the Big Key), until you arrive at the room with all the Hardhat Beetles and a bouncer in the middle. Go along the left side of the room until you reach an arrow on the floor, get yourself as close to the pit above you as possible without falling in while facing downward, then move until Link's Sword just barely doesn't cover the leftmost column of pixels of the arrow, like in this image:
 
 ![Our hero never fond of following the rules contemplates how to disrespect this arrow.](https://github.com/user-attachments/assets/c0416809-3766-498e-bf42-65543c8dd3e4)
 
