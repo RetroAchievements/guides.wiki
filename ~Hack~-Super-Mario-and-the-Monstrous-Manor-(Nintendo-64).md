@@ -194,7 +194,7 @@ Another useful tip that the game didn't give yet is camera control! This hack al
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576574.png">
 
 <big><pre>
-[Wicked Aim (25)](https://retroachievements.org/achievement/504573) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Wicked Aim (25)](https://retroachievements.org/achievement/504573) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Defeat Dry Bones in the Library without missing a single throw._
 </pre></big>
 
@@ -251,7 +251,7 @@ _Defeat the cute guardian Poochy and collect a piece of the green key._
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576576.png">
 
 <big><pre>
-[Deceivingly Useless (5)](https://retroachievements.org/achievement/504574) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Deceivingly Useless (5)](https://retroachievements.org/achievement/504574) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Defeat Poochy without pressing A and without letting him catch you._
 </pre></big>
 
@@ -269,7 +269,7 @@ Walk through all 3 flowers in the garden to unlock the door to the Conservatory.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576578.png">
 
 <big><pre>
-[Careful Cultivator (10)](https://retroachievements.org/achievement/504603) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Careful Cultivator (10)](https://retroachievements.org/achievement/504603) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Defeat all enemies in the Conservatory on floor 1 without dropping the Sunstone once you pick it up._
 </pre></big>
 
@@ -287,7 +287,7 @@ _Defeat the bouncing mad Shadow Ball and collect a piece of the green key._
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576581.png">
 
 <big><pre>
-[Sprinting in the Shadows (10)](https://retroachievements.org/achievement/504575) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Sprinting in the Shadows (10)](https://retroachievements.org/achievement/504575) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Defeat the Shadow Ball in the Master Bedroom on floor 2 in under 1:30 minutes._
 </pre></big>
 
@@ -357,7 +357,7 @@ Can be found in the Ice Castle, more info can be found in the [Red Coin Challeng
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577870.png">
 
 <big><pre>
-[Sharp Shooter (5)](https://retroachievements.org/achievement/509581) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Sharp Shooter (5)](https://retroachievements.org/achievement/509581) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Hit at least 70 enemies in The Gallery in the Playset past the bridge. NOTE: Can only be done once._
 </pre></big>
 
@@ -376,7 +376,7 @@ _Defeat the city-destroying Evil Giant Shyguy and collect a piece of the green k
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576759.png">
 
 <big><pre>
-[Threatening Fall (5)](https://retroachievements.org/achievement/504576) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Threatening Fall (5)](https://retroachievements.org/achievement/504576) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Defeat the Evil Giant Shyguy in the Playset without falling down, touching spikes or dying._
 </pre></big>
 
@@ -442,7 +442,7 @@ _Defeat the furious Big Bully to gain access to the basement._
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577016.png">
 
 <big><pre>
-[Burned Buttons (5)](https://retroachievements.org/achievement/504577) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Burned Buttons (5)](https://retroachievements.org/achievement/504577) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Defeat the Big Bully without pressing either A, B or Z and without getting hit._
 </pre></big>
 
@@ -474,7 +474,7 @@ More info can be found in the [Red Coin Challenge #3 section](#red-coin-challeng
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576590.png">
 
 <big><pre>
-[Golden Password (1)](https://retroachievements.org/achievement/505362) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Golden Password (1)](https://retroachievements.org/achievement/505362) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Enter the correct secret password in the basement to find a golden goomba._
 </pre></big>
 
@@ -502,7 +502,7 @@ _Survive the haunted elevator in the basement. - POINT OF NO RETURN UP AHEAD, ev
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576600.png">
 
 <big><pre>
-[Harmless Haunting (25)](https://retroachievements.org/achievement/504578) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Harmless Haunting (25)](https://retroachievements.org/achievement/504578) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Survive the haunted elevator in the basement without taking damage._
 </pre></big>
 
@@ -1009,7 +1009,7 @@ Missable: **!!MISSABLE!! Not required for any achievements.**
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576802.png">
 
 <big><pre>
-[Avoid Box Stay Dizzy (5)](https://retroachievements.org/achievement/504610) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Avoid Box Stay Dizzy (5)](https://retroachievements.org/achievement/504610) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Defeat all enemies in The Laboratory of the Monstrous Mind without picking up a box._
 </pre></big>
 
@@ -1018,7 +1018,7 @@ Note that you can get die as often as you'd like here, so in some ways this is j
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576603.png">
 
 <big><pre>
-[Golden Mind (1)](https://retroachievements.org/achievement/504598) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Golden Mind (1)](https://retroachievements.org/achievement/504598) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Find the Golden Goomba in the Observatory of the Monstrous Mind._
 </pre></big>
 
@@ -1096,7 +1096,7 @@ _Defeat the final boss to save the mansion._
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576606.png">
 
 <big><pre>
-[Controlled Cage Usage (10)](https://retroachievements.org/achievement/504579) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Controlled Cage Usage (10)](https://retroachievements.org/achievement/504579) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Defeat the final boss while using no more than 4 cages._
 </pre></big>
 
@@ -1138,7 +1138,7 @@ Two small hallways that do not connect to eachother have been added! On one side
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577020.png">
 
 <big><pre>
-[Poor Reader (1)](https://retroachievements.org/achievement/505363) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Poor Reader (1)](https://retroachievements.org/achievement/505363) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Reach at least rank E (5000 coins or more) and write something down in Mario's Journal in the Living Room._
 </pre></big>
 
@@ -1151,7 +1151,7 @@ The professor is proud, you've done it! He could've done more with more coins bu
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577021.png">
 
 <big><pre>
-[Broke Puzzle (2)](https://retroachievements.org/achievement/505364) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Broke Puzzle (2)](https://retroachievements.org/achievement/505364) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Reach at least rank D (7'500 coins or more) and clear the kitchen puzzle in Mario's Manor._
 </pre></big>
 
@@ -1160,7 +1160,7 @@ Not too hard, just push all 3 cubes to the end and the fridge will open! What's 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577022.png">
 
 <big><pre>
-[Broke TV (5)](https://retroachievements.org/achievement/505365) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Broke TV (5)](https://retroachievements.org/achievement/505365) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Reach at least rank D (7'500 coins or more) and get at least 10 points in the TV-Peepa minigame found in the Living Room._
 </pre></big>
 
@@ -1172,7 +1172,7 @@ A full Lounge got built! It includes a full Sound Test and a giant Gold Mario st
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577023.png">
 
 <big><pre>
-[Fine Statue (1)](https://retroachievements.org/achievement/505366) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Fine Statue (1)](https://retroachievements.org/achievement/505366) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Reach at least rank C (10'000 coins or more) and stand atop the big statue in the Living Room._
 </pre></big>
 
@@ -1185,7 +1185,7 @@ A new minigame can be found in the newly added Entertainment Room.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577024.png">
 
 <big><pre>
-[Comfortable Shooting (5)](https://retroachievements.org/achievement/505367) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Comfortable Shooting (5)](https://retroachievements.org/achievement/505367) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Reach at least rank B (12'000 coins or more) and get at least 250 points in the Shooting Gallery minigame found in the Entertainment Room._
 </pre></big>
 
@@ -1197,7 +1197,7 @@ A brand new basement with another new minigame and wait, is that a gravity switc
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577025.png">
 
 <big><pre>
-[Successful Chase (5)](https://retroachievements.org/achievement/505368) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Successful Chase (5)](https://retroachievements.org/achievement/505368) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Reach at least rank A (13'500 coins or more) and get at least 30 points in the Chase minigame found in the Basement._
 </pre></big>
 
@@ -1209,7 +1209,7 @@ The professor is proud and pulled all the stops this time! And with it you final
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577026.png">
 
 <big><pre>
-[Loaded Closet (5)](https://retroachievements.org/achievement/505369) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Loaded Closet (5)](https://retroachievements.org/achievement/505369) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Reach at least Rank S (15'000 coins or more) and change your costume in the bedroom._
 </pre></big>
 
@@ -1221,7 +1221,7 @@ The final rank! Unfortunately there's nothing different here aside from it just 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577027.png">
 
 <big><pre>
-[Loaded Closet (10)](https://retroachievements.org/achievement/505370) <img align="right" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
+[Loaded Closet (10)](https://retroachievements.org/achievement/505370) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
 _Get all 5 golden stars on your savefile by reaching rank S+ (17'500 coins or more), catching all boos, collecting all Star Pieces and clearing all 3 Red Coin Challenges._
 </pre></big>
 
