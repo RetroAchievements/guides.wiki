@@ -388,7 +388,9 @@ As Link goes flying, hold up and you should be able to walk through the barrier 
 | <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347010.png"> | [Locked Doors are No Issue](https://retroachievements.org/achievement/313459)  | _Use a Key while in a Cave State, to effectively have infinite small keys_ | 5  |
 | <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347008.png"> | [This is the Dark World ... Right?](https://retroachievements.org/achievement/313457)  | _Find a way into the Fake Dark World_ | 5  |
 
-Go to the cave underneath the blacksmith's shop in Kakariko Village, in here jump off the ledge and Save and Quit to arm EG. Now get back to cave, just be careful to not dash into the wall or take damage while you do so. Once you're in the cave, dash into one of the walls on the upper part of the cave, this will cause Link to bonk and should cause him to disappear underneath the terrain.
+Go to the cave underneath the blacksmith's shop in Kakariko Village, in here jump off the ledge and Save and Quit to arm EG. Now get back to cave, just be careful to not dash into the wall or take damage while you do so. Once you're in the cave, dash into one of the walls on the upper part of the cave (i.e the part right when you enter), this will cause Link to bonk and should cause him to disappear underneath the terrain.
+
+If you are having issues with the setup, 6:15 in this video will show you a video of the setup and execution: https://youtu.be/5GXm63LRtUg
 
 _**Warning:** Avoid picking up small keys while in this state, that will cause your key count to overflow and go back to 0, preventing you from opening doors. You should also avoid killing bosses while in this state, while the heart container will drop you will be softlocked after picking it up._
 
