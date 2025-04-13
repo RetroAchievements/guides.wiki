@@ -17,10 +17,10 @@ Guide by [Bitofu](https://retroachievements.org/user/Bitofu)
 2. [Introduction](#2-introduction)
 3. [Walkthrough](#3-walkthrough)
 4. [Set-Up, Tips & Controls](#4-set-up-tips-and-controls)
-   - [Memory Cards and Saves](#important---memory-cards-and-saves)
+   - [Important - Memory Cards and Saves](#important---memory-cards-and-saves)
    - [Controls](#controls)
    - [Tips](#tips)
-5. [Steps](#steps)
+5. [Steps](#5-steps)
    - [Step 1: Progression](#step-1-progression--total-points-165)
    - [Step 2: First Playthrough](#step-2-first-playthrough--total-points-364)
    - [Step 3: Second Playthrough](#step-3-second-playthrough--total-points-81)
@@ -28,7 +28,6 @@ Guide by [Bitofu](https://retroachievements.org/user/Bitofu)
    - [Step 5: Big Boss Playthrough](#step-5-big-boss-playthrough--total-points-255)
 
 # 2) Introduction
-
 
 >Alaska - Bering Sea.
 >
