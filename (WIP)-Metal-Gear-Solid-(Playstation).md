@@ -42,7 +42,7 @@ and stop them if they do.
 
 Even decades after its release, Metal Gear Solid is still a sight to behold. It took the gaming world by storm in 1998 with its grandiose story and never-seen- before presentation. Even though it technically wasn't the first game in the Metal Gear series, this is the entry that popularized the name and built the foundations of what was to come next. If this is your first foray into the Metal Gear universe, you're in for a trip!
 
-This set, primarily designed by [WilHiteWarrior](https://retroachievements.org/user/WilHiteWarrior) with support from [Edel](https://retroachievements.org/user/Edel) and [Tele](https://retroachievements.org/user/tele), covers the vast majority of what the game has to offer. Currently containing 111 achievements for a total of 1000 points, you'll have to be *pretty good* to master this game. I'll do my best to guide.
+This set, primarily designed by [WilHiteWarrior](https://retroachievements.org/user/WilHiteWarrior) with support from [Edel](https://retroachievements.org/user/Edel) and [Tele](https://retroachievements.org/user/tele), covers the vast majority of what the game has to offer. Currently containing 111 achievements for a total of 1000 points, you'll have to be *pretty good* to master this game. I'll do my best to guide you.
 
 This guide is split into different sections:
 - First, the Walkthrough section will describe every steps necessary to obtain every achievements in an efficient manner. This will be your guideline for every playthrough you'll have to do.
@@ -1662,8 +1662,7 @@ You'll get this if you complete the game while having *surrendered* to the tortu
 
 > [!IMPORTANT]
 >
-> Again, you want to save your game after the credits when the game asks you to. With this save, you'll now be able to achieve [The Name's Snake. SOLID Snake (25)](https://retroachievements.org/achievement/81391).
-
+> Again, you want to save your game after the credits when the game asks you to. With this save, you'll now be able to achieve [The Name's Snake. SOLID Snake (25)](https://retroachievements.org/achievement/81391), which is described in the following section.
 
 ---
 ## Step 4: Miscellaneous | **Total points: 135**
@@ -1791,7 +1790,7 @@ _Earn the Big Boss rank on a new game file (No stealth camo or bandana)_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-All of these are pretty self-explanatory. See the walkthrough section for tips on how to complete a successful Big Boss run. If you've done everything correctly, you should achieve all of these at the end of the game, during the results screen.
+All of these are pretty self-explanatory. See the [walkthrough](#3-walkthrough) section for tips on how to complete a successful Big Boss run. If you've done everything correctly, you should achieve all of these at the end of the game, during the results screen.
 
 ### Metal Gear Hangar
 
