@@ -363,7 +363,7 @@ Note that will the joystick is better in most situations, the d-pad can be usefu
 
 - If you press R1 twice, Snake will unequip and re-equip the weapon you had, but it will be fully reloaded. This can be very useful in many scenarios.
 
-- You continuously press R1 to unequip and re-equip a weapon in quick succession, Snake won't make noise when running on noisy floors. 
+- If you continuously press R1 to unequip and re-equip a weapon in quick succession, Snake won't make noise when running on noisy floors. 
 
 ---
 	
