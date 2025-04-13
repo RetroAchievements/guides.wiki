@@ -41,17 +41,17 @@ Guide by [Bitofu](https://retroachievements.org/user/Bitofu)
 >Secondly, you're to investigate wether or not the terrorists have the ability to make a nuclear strike...
 and stop them if they do.
 
-Metal Gear Solid is still a sight to behold, even decades after its release. It took the gaming world by storm in 1998 with its grandiose story and never-seen- before presentation. Even though it technically wasn't the first game in the Metal Gear series, this is the entry that popularized the name and built the foundations of what was to come next. If this is your first foray into the Metal Gear universe, you're in for a trip!
+Even decades after its release, Metal Gear Solid is still a sight to behold. It took the gaming world by storm in 1998 with its grandiose story and never-seen- before presentation. Even though it technically wasn't the first game in the Metal Gear series, this is the entry that popularized the name and built the foundations of what was to come next. If this is your first foray into the Metal Gear universe, you're in for a trip!
 
-This set, primarily designed by [WilHiteWarrior](https://retroachievements.org/user/WilHiteWarrior) with support from [Edel](https://retroachievements.org/user/Edel) and [Tele](https://retroachievements.org/user/tele), covers the vast majority of content the game has to offer. Currently containing 111 achievements for a total of 1000 points, you'll have to be *pretty good* to master this game, but I'll do my best to guide you.
+This set, primarily designed by [WilHiteWarrior](https://retroachievements.org/user/WilHiteWarrior) with support from [Edel](https://retroachievements.org/user/Edel) and [Tele](https://retroachievements.org/user/tele), covers the vast majority of what the game has to offer. Currently containing 111 achievements for a total of 1000 points, you'll have to be *pretty good* to master this game. I'll do my best to guide.
 
 This guide is split into different sections:
-- First, the Walkthrough section will describe every steps necessary to obtain every achievements in an efficient timeframe.
+- First, the Walkthrough section will describe every steps necessary to obtain every achievements in an efficient manner. This will be your guideline for every playthrough you'll have to do.
 - The Set Up section describes the game's controls and some more obscure functionnalities. Be sure to read the section about memory cards, as there's an achievement tied to this.
-- Finally, the individual steps will list every achievements by playthrough. I've organised the achievements chronologically, so you can simply check which achievements you need when you arrive at a new section of the game.
+- Finally, the individual steps will list every achievements by playthrough. I've organised the achievements chronologically, so you can simply check which achievements you need when you arrive at a new area of the game.
 
 
-Finally, I'd  like to thank everyone 
+Finally, I'd like to thank everyone involved in discussing and posting strategies for the game and its achievements. I couldn't have made it without your help.
 
 # 3) Walkthrough
 
@@ -60,20 +60,21 @@ Finally, I'd  like to thank everyone
 All of these achievements are unmissable and will naturally obtained during a normal playthrough, except for the difficulty achievements. You don't need to worry about those, since you'll get all of them if you do the Big Boss run later on.
 
 
-[**Step 2: First playthrough**](#step-1-dummy-step--total-points-999)
+[**Step 2: First playthrough**](#step-2-first-playthrough--total-points-364)
 
 In your first playthrough, you'll be completing the game casually, achieving a majority of the missable achievements that the set proproses. You'll be saving and reloading to get some conflicting achievements throughout the run.
 
-Note that while you can do some of these in the second playthrough, the main focus will be to complete the game without taking one ration. This might some achievements much harder to obtain on that playthrough. 
+Note that while you can do some of these in the second playthrough, the main focus of that playthrough will be to complete the game without taking one ration and as little damage as possible. This might some achievements much harder to obtain. 
 
-I recommend playing the game on easy or normal for your first two playthroughs. Note that you *cannot* change the difficulty after you start. You'll be doing two playthroughs on that difficulty, as you'll start the second playthrough from the save file of the first one. 
+I recommend playing the game on easy or normal for your first two playthroughs. Note that you *cannot* change the difficulty after you start. You'll be doing two playthroughs on that difficulty, as you'll start the second playthrough from the completed save file of the first one. 
 
-If you want an easier time, choose the easy difficulty. The boss patterns are a bit more lenient on easy, which makes some achievements easier. Moreover, your health completely replenishes itself after a boss, which greatly helps with the second playthrough. I did my two first playthrough on normal, so it's definitely doable on that difficulty, only slightly harder. I really wouldn't recommend going higher than that.
+If you want an easier time, choose the easy difficulty. The boss patterns are a bit more lenient on easy, which makes some achievements easier. Moreover, your health completely replenishes itself after a boss, which greatly helps with the second playthrough. I did my first two playthroughs on normal, so it's definitely doable on that difficulty, only slightly harder. I really wouldn't recommend going higher than that.
+
+I would highly encourage you to save whenever you enter a new area. Use multiple save slots. This will ensure you don't miss an achievement. Moreover, you'll often have to load a save to get multiple achievements, when an achievement is in contradiction with another one.
 
 I'll be reminding you of this later on, but you'll need to save your progress at the end of the game when it asks you to. You'll continue your second playthrough from that save.
 
-
-**Missable achievements**
+:alarm_clock:Missable achievements:alarm_clock:
 
 - [Wasn't There Just Something There? (2)](https://retroachievements.org/achievement/81393)
 - [You Look Stunning (2)](https://retroachievements.org/achievement/81394)
@@ -117,13 +118,13 @@ I'll be reminding you of this later on, but you'll need to save your progress at
 
 ---
 
-[**Step 3: Second playthrough**](#step-2-dummy-step-2--total-points-999)
+[**Step 3: Second playthrough**](#step-3-second-playthrough--total-points-81)
 
-The centerpiece of this playthrough will be to achieve [Not THAT Hungry (25)](https://retroachievements.org/achievement/81439). Added to this will be an array of no-damage boss achievements. This will good preparation for your final run later on.
+The centerpiece of this playthrough will be to achieve [Not THAT Hungry (25)](https://retroachievements.org/achievement/81439). Added to this will be an array of no-damage boss achievements. This will good preparation for your Big Boss run later on.
 
-You'll be getting the second ending of the game, enabling you to get [The Name's Snake. SOLID Snake (25)](https://retroachievements.org/achievement/81391)  later on. Again, you'll want to save your game at the end when it asks you to.
+You'll be getting the second ending of the game, enabling you to get [The Name's Snake. SOLID Snake (25)](https://retroachievements.org/achievement/81391) in a very short run after this one. Again, you'll want to save your game at the end when it asks you to.
 
-Missable achievements
+:alarm_clock:Missable achievements:alarm_clock:
 
 - [Not THAT Hungry (25)](https://retroachievements.org/achievement/81439)
 - [Hurt Me More! (10)](https://retroachievements.org/achievement/81353)
@@ -135,31 +136,30 @@ Missable achievements
 
 ---
 
-[**Step 4: Miscellaneous**](#step-2-dummy-step-2--total-points-999)
+[**Step 4: Miscellaneous**](#step-4-miscellaneous--total-points-135)
 
 All of these achievement are things that don't really fit in a standard playthrough. You can do all of these, except one, whenever you want, as they have no bearing on the other runs. 
 
 It might be easier to do the VR missions when you get a bit of experience with the game.
 
-
-Missable achievements
+:alarm_clock:Missable achievements:alarm_clock:
 
 - [Eat Nails and Ask For Seconds (25)](https://retroachievements.org/achievement/81362)
 - [On the Road Again (10)](https://retroachievements.org/achievement/81361)
 	
 ---
 
-[**Step 5: Big Boss playthrough**](#step-3-dummy-step-3--total-points-999)
+[**Step 5: Big Boss playthrough**](#step-5-big-boss-playthrough--total-points-255)
 
 The Big Boss run will be your ultimate challenge. You'll be starting a new game from a fresh save file for this one.
 
-Here are the requirements to get a Big Boss rank at the end of the game.
+Here are the requirements to get a Big Boss rank at the end of the game. Most of these can be tracked using the rich presence that's displayed on your RetroAchievements profile.
 
 - Difficulty: extreme
 
 The extreme difficulty can be somewhat punishing. First, you'll have no radar at your disposal, meaning that you'll have to use first-person view a lot more. Enemies will also see and hear you from further away.
 
-Link photo
+![rangevision](https://github.com/user-attachments/assets/f139c75c-03c4-4c1c-b5c8-1fa7fb0693e1)
 
 As expected, you'll take more damage and deal less damage overall.
 
@@ -175,7 +175,7 @@ You'll need to keep a brisk pace and know where you're going, but it shouldn't b
 
 - Continues: None
 
-This means that you **_cannot_** use the continue button if you die. Make sure you use the exit button to go back to the main menu and load back a save to continue playing. You can also restart the emulator.
+This means that you **_cannot_** use the continue button if you die. Make sure you use the exit button to go back to the main menu and load back a save to continue playing. Instead, you can also restart the emulator.
 
 - Saves: less than 80
 
@@ -203,16 +203,16 @@ This effectively means you must avoid all other alerts in the game. Note that gu
 
 There's a total of 11 absolutely required kills in the game. These are:
 
-	- 1 guard during the cell fight
-	- 2 guards in the tank
+	- 1 guard during the cell fight with Meryl
+	- 2 guards in the Vulcan Raven tank
 	- 1 guard in the elevator fight
 	- 1 guard in the cargo elevator
 	- 6 guards during the escape
 	
-As this would require using the chokehold method to make enemies kill their fellow guards, a simpler list would be:
+As this would require using the chokehold method to make enemies kill their friends, a simpler list would be:
 
 	- 3 guard during the cell fight
-	- 2 guards in the tank
+	- 2 guards in the Vulcan Raven tank
 	- 4 guard in the elevator fight
 	- 3 guards in the tower walkway
 	- 3 guard in the cargo elevator
@@ -220,9 +220,9 @@ As this would require using the chokehold method to make enemies kill their fell
 	
 	Total: 21
 
-I added the 3 guards during on the tower walkway, after you rappel down, as these are pretty annoying to deal with, especially if you're low on health.
+I added the 3 guards during on the tower walkway, after you rappel down, as these are pretty annoying to deal with, especially if you're low on health. However, you can technically get past them with stun grenades and good dodging skills.
 
-You could also add Johnny to this list, but it is fairly simple to make him uncounscious instead of killing him. You might have to forgo that one freebie alert, though.
+You could also add Johnny to this list, but it is fairly simple to make him uncounscious or to run away from him instead of killing him. You might have to forgo that one freebie alert, but it's not too much of a sacrifice.
 
 I would highly suggest not killing any more than this. You're most likely going to kill additional guards during the escape sequence, especially when you blow up the barrels to get out of the garage, rounding up the total close to 25. For reference, I finished my run with 22 guards killed. 
 
@@ -242,10 +242,11 @@ Thankfully, your health gets replenished after  certain sections of the game. Th
  
 The biggest threats are the guard fights. You want to take the least damage during the cell fight, the tower climb and the two elevator fights. You should also try to minimize the damage you take during the rappel section.
 
+Some of the early bosses are pretty tough, especially Revolver Ocelot and Sniper Wolf. Try to minimize damage as much as possible, before it gets replenished after the torture sequence.
 
 I recommend watching this very handy [playthrough](https://youtu.be/QLAULKeyO1g) for tips on how to handle every section. It was a massive help during my run.
 
-Missable achievements
+:alarm_clock:Missable achievements:alarm_clock:
 
 - [Age Hasn't Slowed You Down One Bit (25)](https://retroachievements.org/achievement/81435)
 - [Never Be Game Over (25)](https://retroachievements.org/achievement/81436)
@@ -262,68 +263,67 @@ Missable achievements
 
 ## Important - Memory cards and saves
 
-For [True Power (10)](https://retroachievements.org/achievement/81357), there are a couple prerequesites you need to take care of to get this particular achievement. It's easier to set these up before you start a playthrough, so I'd highly encourage you to follow these steps. 
-
-You'll need to use a shared memory card and have a save from another Konami game.
+For [True Power (10)](https://retroachievements.org/achievement/81357), there are a couple prerequesites you need to take care of before starting the game. In particular, you need to set up your emulator's memory card in a specific way. Additionally, you'll need a save file from another Konami game, which are listed below. I'd highly encourage you to follow these steps. 
 
  - Shared Memory Card
  
-	This will be different on each emulator, but for Retroarch using Beetle PSX HW, you need to go to:
-	> Quick menu > Core options > Memory Cards
+This will be different on each emulator, but for Retroarch using Beetle PSX HW, you need to go to:
 	
-	There, you need to set the `Memory Card 0 Method` to `Mednafen` and to turn on the `Shared Memory Cards` option.
+`Quick menu > Core options > Memory Cards`
 	
-	With these options enabled, the emulator should switch to using a shared memory card.
+There, you need to set the `Memory Card 0 Method` to `Mednafen` and to turn on the `Shared Memory Cards` option.
+	
+With these options enabled, the emulator should switch to using a shared memory card.
 
 If you played the game beforehands and need to convert your saves, you'll need to use [MemcardRex](https://gbatemp.net/download/memcardrex.36485/). With this tool, you'll be able to extract your save from your Metal Gear Solid memory card file and then import that save into a shared memory card file.
 
  - Save from another Konami game
  
-	 The save needs to be from a game with the **same region** as your Metal Gear Solid version. If you're playing on the USA release, you'll need a save from another USA game.
+The save needs to be from a game with the **same region** as your Metal Gear Solid version. If you're playing on the USA release, you'll need a save from another USA game.
  
  Here's a list of compatible games by region.
  
- - USA
-	- Broken Helix
-	- Castlevania Symphony of the Night
-	- Contra Legacy of War
-	- Kensei Sacred Fist 
-	- Azure Dreams 
-	- Poy Poy
-	- Project Overkill
-	- Silent Hill
-	- Suikoden
-	- Vandal Hearts
+ 	- USA
+		- Broken Helix
+		- Castlevania Symphony of the Night
+		- Contra Legacy of War
+		- Kensei Sacred Fist 
+		- Azure Dreams 
+		- Poy Poy
+		- Project Overkill
+		- Silent Hill
+		- Suikoden
+		- Vandal Hearts
 	
-- UK/PAL
+	- UK/PAL
 
-	- Broken Helix
-	- Castlevania Symphony of the Night
-	- Contra Legacy of War
-	- Dolphin's Dream
-	- Azure Dreams
-	- Poy Poy
-	- Project Overkill
-	- Suikoden
-	- Vandal Hearts
+		- Broken Helix
+		- Castlevania Symphony of the Night
+		- Contra Legacy of War
+		- Dolphin's Dream
+		- Azure Dreams
+		- Poy Poy
+		- Project Overkill
+		- Suikoden
+		- Vandal Hearts
 
-- Japan
+	- Japan
 
-	- Castlevania Symphony of the Night
-	- Ganbare Goemon Uchukaizoku Akogingu
-	- Gokujo Parodiusda Deluxe Pack
-	- Gradius Deluxe Pack
-	- Policenauts
-	- Suikoden
-	- Snatcher
-	- Tokimeki Memorial Drama Series Vol.1 Nijiiro no Seishun
-	- Tokimeki Memorial Forever With You
-	- Tokimeki Memorial Private Collection
-	- Vandal Hearts
+		- Castlevania Symphony of the Night
+		- Ganbare Goemon Uchukaizoku Akogingu
+		- Gokujo Parodiusda Deluxe Pack
+		- Gradius Deluxe Pack
+		- Policenauts
+		- Suikoden
+		- Snatcher
+		- Tokimeki Memorial Drama Series Vol.1 Nijiiro no Seishun
+		- Tokimeki Memorial Forever With You
+		- Tokimeki Memorial Private Collection
+		- Vandal Hearts
 
 For all three regions, I'd recommend Castlevania. You can reach reach the first save point in under ten minutes. Use a walkthrough if necessary.
 
-With both of the prerequesites, you should be able to automatically trigger the achievement when you reach a certain point in the game.
+With both of these prerequesites, you should be able to automatically trigger the achievement when you reach a certain point in the game.
 
 ## Controls
 
@@ -342,6 +342,8 @@ Note that will the joystick is better in most situations, the d-pad can be usefu
 
 ## Tips
 
+- Many people have made video guides for achievements on the site. If you're struggling with a particular achievement, be sure to check out that partcilar achievement's page.
+
 - When you're near an ennemy, you can use the square button to put them in a chokehold or throw them down. If you're moving while you press square, you'll do the throw. If you stop before pressing square, you'll put them in a chokehold.
 
 - After putting an ennemy in a chokehold and holding the square button, you can press the square button again to suppress the ennemy's attempt to get away. If you do this 9 times and release the soldier, they'll drop down uncounscious. If you do it 10 times, you'll break their neck and kill them.
@@ -350,19 +352,25 @@ Note that will the joystick is better in most situations, the d-pad can be usefu
 
 - If you press an elevator's button twice to call it, it will come to you instantly.
 
-- During a certain torture sequence, you'll be advised that using a turbo button is prohibited. The concensus seems to be that the game doesn't care unless your turbo speed is set very high, so you're free to turbo away.
+- If you have the rations equipped, Snake will automatically consume one if an attack does more damage than his current remaining health.
 
-- You should try calling your crew whenever you enter a new area or when you're having difficulty with something, they'll often have something interesting to say.
+- During a certain torture sequence, you'll be advised that using a turbo button is prohibited. The concensus seems to be that the game doesn't care unless your turbo speed is set very high, so feel free to turbo away.
 
-- When using the Socom or the Famas, if you hold Square and then X, you'll be ablet to move while having your weapon drawn, ready to shoot. You can quickly tap Square to shoot.
+- You should try calling your crew whenever you enter a new area or when you're having difficulty with something, as they'll often have something interesting to say.
+
+- When using the Socom or the Famas, if you hold Square and then X, you'll be ablet to move while having your weapon drawn. You can quickly tap Square to shoot.
 
 - If you hold the Square button, Snake will aim at the nearest enemy in his field of view. This can be very useful for certain bosses and the VR missions.
 
 - If you press R1 twice, Snake will unequip and re-equip the weapon you had, but it will be fully reloaded. This can be very useful in many scenarios.
 
+- You continuously press R1 to unequip and re-equip a weapon in quick succession, Snake won't make noise when running on noisy floors. 
+
 ---
 	
 # 5) Steps	
+
+Each step will list all the achievements associated with a particular section. Read the [walkthrough](#3-walkthrough) section for more information on a particular step.
 	
 ## Step 1: Progression | **Total points: 165**
 
@@ -502,7 +510,7 @@ _Complete the game on Extreme difficulty_
 ---
 ## Step 2: First playthrough | **Total points: 364**
 
-When you boot the game, try going for the achievement below. Afterwards, when you start a new game, make sure you don't get spotted even once during the Cargo dock section. It's a condition necessary for [Missing Something (3)](https://retroachievements.org/achievement/81341), which we'll do in the following section.
+When you boot the game, try going for the achievement below immediately after. Then, when you start a new game, make sure you don't get spotted even once during the Cargo dock section. It's a condition necessary for [Missing Something (3)](https://retroachievements.org/achievement/81341), which you'll do in the following area.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87896.png">
 
@@ -513,14 +521,14 @@ _Listen to all briefing files (including the secret ones)_
 
 This can only be done right after you boot the game and before you load a save. You can reset the emulator otherwise.
 
-If you choose the 'Briefing' option in the main menu, a video will automatically start playing. After you watch it and reach the sub-menu, try to exit back to the main menu. The first secret video will start playing. You'll go back to the main menu afterwards.
+If you choose the 'Briefing' option in the main menu, a video will automatically start playing. After you watch it and reach the sub-menu, exit back to the main menu. The first secret video will start playing. You'll be sent back to the main menu afterwards.
 
-Go back into the 'Briefing' section and watch all the other unwatched videos. A video entry should be grey after you've watched it. After you've watched them all and try to exit to the main menu, the second secret video will start playing. Watch it to get the achievement.
+Go back into the 'Briefing' section and watch all the other unwatched videos. A video entry should be greyed out after you've watched it. After you've watched them all and try to exit to the main menu, the second secret video will start playing. Watch it to get the achievement.
 
 
 ### Heliport
 
-*Make a new save as soon as you gain control of Snake*
+*Remember to make a new save as soon as you gain control of Snake*
 
 To achieve [Can You Shoot Me, Rookie? (5)](https://retroachievements.org/achievement/81343), be sure to skip picking up the SOCOM located in the truck. You'll be picking it up someplace else shortly after.
 
@@ -531,7 +539,7 @@ To achieve [Can You Shoot Me, Rookie? (5)](https://retroachievements.org/achieve
 _Tease Mei Ling until she's had enough of you_
 </pre></big>
 
-You need to call Mei Ling and pick the 'Do not save' option. Repeat this 6 times to get the achievement.
+You need to call Mei Ling using the codec and pick the 'Do not save' option 6 times in succession to get the achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87993.png">
 
@@ -565,7 +573,7 @@ The stun grenades are located to the left of the helipad, in a small room with a
 _Knock on the door and ask them to let you in_
 </pre></big>
 
-Simply run up to the big hangar door north of the helipad and make Snake hug the wall. Press the action button to knock against the door to get the achievement.
+Simply run up to the big hangar door north of the helipad and knock against the door to get the achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87969.png">
 
@@ -578,8 +586,7 @@ This is achievable at other points in the game, but it's probably easier to get 
 
 Go to the middle of the helipad and get spotted by the searchlights. Stay here for 5 minutes, making sure not to leave the searchlights' area so you stay in the alert state.
 
-A single guard will continuously appear. The simplest way to deal with them is to put them in a chokehold as soon as they appear. Periodically give them a squeeze by pressing square so they don't escape your grip. When the guard dies, be ready to deal with the new guard that spawns. You'll get the achievement when the timer is reached.
-
+A single guard will continuously appear. The simplest way to deal with them is to put them in a chokehold as soon as they appear. Periodically give them a squeeze by pressing square so they don't escape your grip. As mentionned in the tips section, if you squeeze the guard 9 times and release them, they'll go uncounscious. You can then repeat the process. If the guard dies, be ready to deal with the new guard that spawns. You'll get the achievement when the timer is reached.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87936.png">
 
@@ -621,13 +628,11 @@ _Infiltrate either ventilation duct and listen in on the guards without ever hav
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-As mentionned earlier, this is only obtainable is you *didn't* trigger any alert during either the Cargo dock or the Helipad section. If you correctly saved when you first entered the Helipad area and load that save, this should be the case. Enter the hangar by using the 2F ventilation duct. You should get the achievement after the conversation plays out.
+As mentionned earlier, this is only obtainable is you *didn't* trigger any alert during either the Cargo dock or the Helipad section. If you correctly saved when you first entered the Helipad area and load that save, this should be the case. Enter the hangar by using the second floor ventilation duct. You should get the achievement after the conversation plays out.
 
 ---
 
 ### Tank hangar
-
-*Save your game*
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/88003.png">
 
@@ -640,7 +645,7 @@ _Collect the thermal goggles before locating the DARPA Chief_
 
 This achievement is in conflict with [Can You Shoot Me, Rookie? (5)](https://retroachievements.org/achievement/81343), but there's a way around that if you save your game beforehand.
 
-Assuming you came into the hangar using the 2F duct, go into the only open room to the right. There, you'll find the SOCOM, guarded by a camera. Pick it up and make your way back into the ducts by climbing the ladder with the action button. Then, do the same thing again. You'll find the SOCOM has been replaced with the thermal goggles. Pick them up to get the achievement. Then, load the save you made and skip the SOCOM if you still want to get the aforementioned achievement.
+Assuming you came into the hangar using the 2F duct, go into the only open room to the right. There, you'll find the SOCOM, guarded by a camera. Pick it up and make your way back into the ducts. Then, do the same thing again. You'll find the SOCOM has been replaced with the thermal goggles. Pick them up to get the achievement. Then, load the save you made and skip the SOCOM if you still want to get the aforementioned achievement.
 
 ---
 
@@ -655,7 +660,7 @@ _Watch the woman in the cell working out without her pants_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-When you enter the ducts in this area, take the second left. The first grate is over the woman's cell. Look down into it with the first-person view button so you can see her. Exit the ducts the way you came in and repeat this process three other times to unlock the achievement. 
+When you enter the ducts in this area, take the second left. The first grate is over the woman's cell. Look down into it with triangle so you can see her. Exit the ducts the way you came in and repeat this process three other times to unlock the achievement. 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87992.png">
 
@@ -673,7 +678,7 @@ _Reach the prison battle without obtaining the SOCOM_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-If you've been following this guide, you'll automatically obtain the SOCOM during the prison battle section. 
+If you've been following this guide, you'll obtain the SOCOM during the prison battle section. 
 
 As  mentionned before, you need to skip every other SOCOM pickup available before this fight. This includes the SOCOM in the truck in Helipad and the one found to the right of the upper floor in the hangar.
 
@@ -686,9 +691,9 @@ _Kill only one enemy during the prison battle (No Bandana)_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-You need to deal with the first wave of guards before the female soldier starts shooting. To do this, put any of the guards in a chokehold, using square,  and try to make it so the guard is directly oriented between you and his fellow guards. They should shoot at you, hurting the guard in the process. If you get hit, you'll need to repeat the process, until the guard dies. Repeat this for the second soldier. Finally, you can kill the third guard as you please.
+You need to deal with the first wave of guards before the female soldier starts shooting. To do this, put any of the guards in a chokehold, using square, and try to make it so the guard is directly oriented between you and his fellow guards. They should shoot at you, hurting the guard in the process. If you get hit, you'll need to repeat the process, until the guard dies. Repeat this for the second soldier. Finally, you can kill the third guard as you please.
 
-Afterwards, the female soldier will start shooting back. You need to move to the back of the room, as far away to the guards as possible, and run back and forth when they shoot at you. You might get shot a bit, so make sure your rations are equipped. When the guards stop pouring in, you should get the achievement.
+Afterwards, the female soldier will start shooting back. You need to move to the back of the room and run back and forth when they shoot at you. You might get shot a bit, so make sure your rations are equipped. You can tell when a guard is about to shoot when he stops moving his aim. When the guards stop pouring in, you should get the achievement.
 
 ---
 
@@ -718,7 +723,7 @@ The suppressor is in a room with a Lvl. 1 door on the ground floor of the hangar
 _Collect the C4 in the armory and blow open all hidden entrances_
 </pre></big>
 
-The C4 is in the top middle room on that floor. There are 6 walls to blow up with it. You can spot them by their blue discoloration compared to the surrounding walls. If you hug the wall and knock on it, they'll also make a different sound than usual.
+The C4 is in the top middle room on that floor. There are 6 walls to blow up with it. You can spot them by their blue discoloration compared to the surrounding walls. If you knock on them, they'll also make a different sound than usual.
 
 Two of them are in on the northen wall, on each side of the elevator. The last four are on the way to Ocelot's boss room. The one you might miss is on the right wall just before Ocelot's room.
 
@@ -731,13 +736,11 @@ _Defeat Ocelot before he can reload his gun (No Bandana)_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-This achievement and the one below are somewhat tricky. Ocelot will run around and shoot at you before reloading his gun when it's empty. He's very quick and there's no real way to catch up to him if he gets away from you. Because of this, you'll need to get close to him and they close as you shoot at him. Otherwise, he'll get away from you and quickly reload his gun.
+This achievement and the one below are pretty tricky. Ocelot will run around and shoot at you before reloading his gun when it's empty. He's very quick and it's pretty hard to catch up to him if he gets away from you. Because of this, you'll need to get close to him and they close as you shoot at him. Otherwise, he'll get away from you and quickly reload his gun.
 
-You should get acquainted with the run and gun mechanic before this fight. If you hold up your gun with the weapon button and press the crawl button simultaneously, you'll be able to shoot while you run. Aiming is very hard while in this state, so you'll want to line up to Ocelot in a straight line before shooting at him. Pay close attention to your reticle, it should show the red dot on him when he's directly in your sights.
+You should get acquainted with the run and gun mechanic before this fight, which is mentionned in the tips section. Aiming is very hard while in this state, so you'll want to line up to Ocelot in a straight line before shooting at him. Pay close attention to your laser pointer, it should show the red dot on him when he's directly in your sights.
 
-Here's a video walkthrough that shows one way of doing this.
-
-[Walkthrough](https://youtu.be/4aRZpKZgj9E)
+Here's a [video walkthrough](https://youtu.be/4aRZpKZgj9E) that shows one way of doing this.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87943.png">
 
@@ -759,7 +762,7 @@ _Collect the FAMAS and ammo in the armory without tripping the sensors_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-The FAMAS is located in the lower right room of the armory. Equip your thermal goggle or your cigarettes to be able to see the sensors. You simply need to crawl over the red sensor lines, pick up the box and go back again to get the achievement.
+The FAMAS is located in the lower right room of the armory. Equip your thermal goggles or your cigarettes to be able to see the sensors. You simply need to crawl under the sensor lines, pick up the box and go back again to get the achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/88009.png">
 
@@ -768,7 +771,7 @@ The FAMAS is located in the lower right room of the armory. Equip your thermal g
 _Plant a C4 on the wall and lure a guard to it by knocking on the wall_
 </pre></big>
 
-You can do this anywhere. Simply knock on a wall when a guard is nearby, quickly plant a charge and move away before blowing it up.
+You can do this anywhere. Simply knock on a wall when a guard is nearby, quickly plant a charge and move away before blowing it up when the guard is near.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87902.png">
 
@@ -777,9 +780,9 @@ You can do this anywhere. Simply knock on a wall when a guard is nearby, quickly
 _Blow up a guard with a C4 explosive when he lifts your box_
 </pre></big>
 
-It can be somewhat random whether a guard tries to lift your box or moves away after saying "Huh, it's just a box". You get more success when you're *directly* in a guards path. Set down a C4 charge directly below you, get in the box and  blow the charge when the guard lifts your box and you can use the detonator. 
+It can be somewhat random whether a guard tries to lift your box or moves away after saying "Huh, it's just a box". You get more success when you're *directly* in a guard's path. Set down a C4 charge directly below you, get in the box and  blow the charge when the guard lifts your box, when you can use the detonator. 
 
-Otherwise, you can also do this when you're in an evasion state. If a guard spots you in a box, they'll always try to lift the box.
+Otherwise, you can also do this when you're in an evasion state. In that sate, if a guard spots you in a box, they'll always try to lift the box.
 
 ---
 
@@ -794,16 +797,9 @@ _Collect every claymore in the Canyon before the tank battle without using the m
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-There are five mines in total. Four of them are in front of you, across the marks in the snow. You need to crawl over the mines to safely acquire them. Start by crawling over the right side, directly in line with the marks. You should acquire two of them. Do the same thing for the left side to acquire the next two. One of them is a bit more left than the other, so you might need to pass over again. The final mine is on the left side of the area. From the south, run until you reach the ration. Then, start crawling a bit further north. You should pick up the final ration around there.
+There are five mines in total. If you have the thermal goggles, you can spot them. Four of them are in front of you, three of which are in line with the marks in the snow. You need to crawl over the mines to safely acquire them. Start by crawling over the right side, directly in line with the marks. You should acquire two of them. Do the same thing for the left side to acquire the next two. The southern one is a bit more left than the other, so you might need to pass over again. The final mine is on the left side of the area. From the south, run until you reach the ration. Then, start crawling a bit further north. You should pick up the final mine around there.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87923.png">
-
-<big><pre>
-[Boom Box (4)](https://retroachievements.org/achievement/80924)
-_Lure a guard into your claymore with the box without hurting yourself in the explosion_
-</pre></big>
-
-This can be achieved anywhere. Pick out a guard and watch the path they walk. When they walk away, put a claymore there. Move about two running steps away from the mine and get into the box, so that you'll be visible to the guard and out of the claymore's range. The guard should get curious about the box and walk into the mine, granting you the achievement.
+![Mines](https://github.com/user-attachments/assets/a09e9192-8002-4389-8678-dce751683f08)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87946.png">
 
@@ -814,27 +810,11 @@ _Destroy the tank with only two grenades (No Bandana)_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-This can be a bit tricky. The grenades' throw distance is controled by two things: your movement speed and the amount of time you 'cook' the grenade by holding the weapon button. You want the top of the tank with the gunner to be the closest to you before you attempt to throw a grenade.
+This can be a bit tricky. The grenades' throw distance is controlled by two things: your movement speed and the amount of time you 'cook' the grenade by holding the weapon button. You want the top of the tank with the gunner to be the closest to you before you attempt to throw a grenade.
 
 You can use other explosives to help you. The chaff grenade will help you get close to the tank and the C4 or the claymore can be used to destroy the tank's tracks, making it move much slower.
 
-If you're having trouble, there a method to quickly destroy the tank in the video available on the achievement page.
-
----
-
-### Armory B2 2nd visit
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87999.png">
-
-<big><pre>
-[Maggie Q (1)](https://retroachievements.org/achievement/81399)
-_Collect the Nikita launcher_
-</pre></big>
-
-With the Level 3 keycard in hand, the Nikita can be acquired in the top right room.You don't have to get it right now, since there's other stuff you can get later on with a higher level key card.
-
-
-** Also in B1 of Nuclear storage?
+If you're having trouble, there is a method to quickly destroy the tank in the video available on the achievement's page.
 
 ---
 
@@ -848,6 +828,24 @@ _Plant a C4 on a soldier's back while he's urinating and blow him up_
 </pre></big>
 
 As soon as you get to this floor, go left and enter the bathroom at the end of the hallway. A guard will be urinating. Step right behind him with your C4 equipped and you should be able to plant a charge on his back. Step away and blow them up to get the achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87999.png">
+
+<big><pre>
+[Maggie Q (1)](https://retroachievements.org/achievement/81399)
+_Collect the Nikita launcher_
+</pre></big>
+
+With the Level 3 keycard in hand, the Nikita can be acquired in one of the rooms to the right of the main section.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87923.png">
+
+<big><pre>
+[Boom Box (4)](https://retroachievements.org/achievement/80924)
+_Lure a guard into your claymore with the box without hurting yourself in the explosion_
+</pre></big>
+
+This can be achieved anywhere with guards. Pick out a guard and watch the path they walk around. When they walk away, put a claymore there. Move about two running steps away from the mine and get into the box, so that you'll be visible to the guard and out of the claymore's range. The guard should get curious about the box and walk into the mine, granting you the achievement.
 
 ---
 
@@ -864,7 +862,7 @@ _Take out the electric panel in one shot (No Bandana)_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-This one isn't too difficult, but you might want to look at the video on the achievement page if you don't kknow the route. You can press the first-person view button after you shoot the missile to change the view, which might make it easier. If you don't move your joystick, the missile will accelerate. On the other hand, if you continously move it, the missile will move slowly, which helps in tight areas. 
+This one isn't too difficult, but you might want to look at the video on the achievement's page if you don't know the route. You can press triangle after you shoot the missile to change the view, which might make it easier. If you don't move your joystick, the missile will accelerate. On the other hand, if you continously move it, the missile will move slowly, which helps in tight areas. 
 
 Go straight down, then left and then up, hugging the right wall. You should speed up when you're in front of gun cameras so you don't get shot down. When you get close to the north wall, you need to veer left into the door before making a right into the rooms. When you close in on the panel, wiggle your joystick left and right so you don't accidentally accelerate into a wall.
 
@@ -875,7 +873,7 @@ Go straight down, then left and then up, hugging the right wall. You should spee
 _Found a Moai_
 </pre></big>
 
-The Moai can be seen in the first locked room with a Level 3 door to the right in the hallway where you first encounter the gas. Stand in front of it to get the achievement.
+The Moai can be seen in the first locked room with a level 3 door in the hallway where you first encounter the gas. Stand in front of it to get the achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/88005.png">
 
@@ -884,7 +882,7 @@ The Moai can be seen in the first locked room with a Level 3 door to the right i
 _Collect the gas mask_
 </pre></big>
 
-It can be acquired in the third locked room with a Level 3 door in the same hallway. There's a camera watching over it.
+It can be acquired in the third locked room with a level 3 door in the same hallway. There's a camera watching over it.
 
 ---
 
@@ -915,7 +913,7 @@ _Locate the camera on a new game file_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-The camera is behind a Level 4 door in a hallway right next to Ocelot's boss room. You should have blown up the part of the wall to access it earlier. Throw a chaff to avoid all the gun cameras.
+The camera is behind a Level 4 door in a hallway right next to Ocelot's boss room. You should have blown up the part of the wall to access it earlier. Throw a chaff to avoid the gun cameras.
 
 ---
 
@@ -928,7 +926,7 @@ The camera is behind a Level 4 door in a hallway right next to Ocelot's boss roo
 _Capture a photo of the ghost of Hideo Kojima_
 </pre></big>
 
-You need to take a photo of the north wall with the picture of the three mechas. You can't actually see Kojima when you take the picture in-game, it only appears when you view it in the Special menu. The achievement should unlock anyway.
+You need to take a photo of the north wall with the picture of the three mechas. You can't actually see Kojima when you take the picture in-game, it only appears when you view the photo in the Special menu. The achievement should unlock anyway.
 
 ---
 
@@ -967,11 +965,22 @@ _Make Meryl blush until she's about the color of a tomato before encountering Ps
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-After the cutscene in the bathroom, stand close to Meryl and look at her in first-person view. She should start commenting at you looking at her. She'll turn redder each time. You'll get the achievement after a few minutes.
+After the cutscene in the bathroom, stand close to Meryl and look at her in first-person view. She should start commenting about you looking at her. She'll turn redder each time. You'll get the achievement after a few minutes.
 
 ---
 
 ### Commander Room
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87954.png">
+
+<big><pre>
+[True Power (10)](https://retroachievements.org/achievement/81357)
+_Mantis knows what games you enjoy_
+</pre></big>
+
+:alarm_clock:MISSABLE:alarm_clock:
+
+If you followed the steps in [this earlier step](#important--memory-cards) about setting up your memory card and having a save from another Konami game, this should unlock after the cutscene before the fight. Be sure not to skip the cutscene, otherwise the achievement won't unlock.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87952.png">
 
@@ -986,17 +995,6 @@ For this method, you need to exhaust the dialog with Colonel Campbell during the
 
 Shoot down both marble statues at each end of the room. This will allow to hurt Psycho Mantis. Win the fight and the achievement will unlock.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87954.png">
-
-<big><pre>
-[True Power (10)](https://retroachievements.org/achievement/81357)
-_Mantis knows what games you enjoy_
-</pre></big>
-
-:alarm_clock:MISSABLE:alarm_clock:
-
-If you followed the steps in [this earlier step](#important--memory-cards) about setting up your memory card and having a save from another Konami game, this should unlock after the cutscene before the fight. Be sure not to skip the cutscene, otherwise the achievement won't unlock.
-
 ---
 
 ### Cave
@@ -1008,7 +1006,7 @@ If you followed the steps in [this earlier step](#important--memory-cards) about
 _Collect the Diazepam in the cave_
 </pre></big>
 
-The diazepam is in a small cave. It's entrance is on the south wall of the small passage past the wolves. It's right next to the passage that leads you to Meryl and the next section.
+The diazepam is in a small cave that requires crawling to access. Its entrance is on the south wall of the small passage with the wolves. It's right next to the passage that leads you to Meryl and the next section.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87907.png">
 
@@ -1034,7 +1032,7 @@ _Reunite with Meryl across the minefield in two seconds flat_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-After the cutscene where Meryl travels through the small minefield, run straight up as soon as get control of Snake. You'll get the achievement then.
+After the cutscene where Meryl travels through the small minefield, run straight up as soon as get control of Snake.
 
 ---
 
@@ -1053,7 +1051,7 @@ _Collect the PSG-1 and both boxes of ammo without tripping the sensors_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-The PSG-1 is in the top-left room behind the level 5 door. Equip the thermal goggles start crawling from the bottom towards the top. Try to follow the line made by the fallen barrel before slowly making your way to the top. Make sure not to forget the ammo box hidden to the left behind the barrels.
+The PSG-1 is in the top-left room behind the level 5 door. Equip the thermal goggles and start crawling from the bottom towards the top. Try to follow the line made by the fallen barrel before slowly making your way to the top. Make sure not to forget the ammo box hidden to the left behind the barrels.
 
 ---
 
@@ -1071,6 +1069,8 @@ _Defeat Sniper Wolf without using Diazepam or rations (No Bandana)_
 As soon as you get into the room, run to the left wall. Make sure the PSG-1 is your quick equip slot. Hug the wall that's toward Sniper Wolf to see what's she's doing. You only want to come out when she's hiding behind the vertical beam, right before she stops aiming at you. 
 
 Come out, make sure Snake is looking dead ahead and quickly equip the PSG-1. Adjust your aim upward and wait for her to come out. Your aim should shake a bit but it should hopefully subside before she decides to take aim. You might find that using the D-Pad instead of the joystick is better to make smaller adjustments to your aim.
+
+There's also a trick to have a few seconds of normal aim. If you quickly unequip and re-equip the PSG-1, you'll have about 3 seconds of steady aim. You can repeat this until Sniper Wolf comes out of hiding.
 
 If your hear her take aim before your ready, quickly retreat behind the wall. Do the same thing if she decides to move from the beam while you're getting ready.
 
@@ -1105,7 +1105,7 @@ This is only obtainable if you *resist* the torture.
 
 Here are the ways you can escape:
 
- - Call Otacon when you reach your cell. He should get to you after your second round of torture. He'll come give you a pack of ketchup. While the guard is still in the bathroom, use the ketchup while crawling. It'll make the guard think you died and he'll open the door.
+ - Call Otacon when you reach your cell. He should get to you after your second round of torture. He'll come give you a pack of ketchup. When the guard goes to the bathroom, use the ketchup while crawling. It'll make the guard think you died and he'll open the door.
  - While the guard is in the bathroom, you can hide under the bed. When he comes back, he'll think you escaped and he'll unlock the door.
  - You can keep on enduring the rounds of torture and eventually a friend will come to spring you out.
  
@@ -1118,7 +1118,7 @@ _Kill Johnny Sasaki_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-Johnny Sasaki is the cell guard. Kill him while escaping the cell by breaking his neck to get this achievement. If you make him lose counsciousness, he becomes invulnerable, so don't bother punching him or throwing him around.
+Johnny is the cell guard. Kill him while escaping the cell by breaking his neck to get this achievement. If you make him lose counsciousness, he becomes invulnerable, so don't bother punching him or throwing him around.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87910.png">
 
@@ -1176,7 +1176,7 @@ _Climb the communications tower without killing anyone (No Bandana)_
 
 When the chase sequence starts, be sure to grab the two items in front of you, you'll need them later. Equip your rations and stun grenades and start running up the stairs. 
 
-If the guards pursuing you get too close, throw down a stun grenade. You'll encounter a few guards ahead of you; it's easier to unequip your grenades and throw them down before continuing on your way.
+You'll want to throw stun grenades liberally while you run up. You'll encounter a few guards ahead of you; it's sometimes easier to unequip your grenades and throw them down before continuing on your way.
 
 ---
 
@@ -1189,7 +1189,7 @@ If the guards pursuing you get too close, throw down a stun grenade. You'll enco
 _Open the lower walkway door at the communications tower_
 </pre></big>
 
-Right behind the area you rappel down is a stuck door. You can hear it beep if you have your keycard equipped. Pull out some C4 and blow up the door and you'll get the achievement.
+Right behind where you land after you rappel down is a stuck door. You can hear it beep if you have your keycard equipped. Pull out some C4 and blow up the door and you'll get the achievement.
 
 ---
 
@@ -1230,7 +1230,7 @@ _Learn about Nastasha's past_
 
 After the Hind-D fight, call Nastasha twice. Your first call should be how you fought the Hind-D. The second conversation starts with "As long as the strategy of nuclear detterence continues, nuclear weapons may be reduced, but they will never be eliminated". Listen to the whole conversation to get the achievement.
 
-This is obtainable after the Hind D fight, but other people after reported getting it at other points, especially after boss fights. If you can't get it here, try calling her again at other points in the game.
+This is obtainable after the Hind D fight, but other people have reported getting it at other points, especially after boss fights. If you can't get it here, try calling her again at other points in the game.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87967.png">
 
@@ -1280,7 +1280,7 @@ _Defeat Sniper Wolf in the snowfield using only the Nikita Launcher using no mor
 
 Move to the bottom right of the map, where there's a small cliff protecting you. Get out your Nikita Launcher and shoot towards the left. Right after you do, press triangle to go into first-person with the missile. You'll see Sniper Wolf highlighted in your HUD, as well as your fuel reserve in the top left.
 
-You should spend as much time as possible at full-speed, only moving to readjust your orientation. You need to move the missile to one of the slopes to the right or the left of the map so your missile can lift up a bit. When you reach her, you aren't obliged to crash into her. If you crash into a tree, the area of effect of the explosion can hurt her too.
+You should spend as much time as possible at full-speed, only moving to readjust your orientation. You need to move the missile to one of the slopes to the right or to the left of the map so your missile can climb up a bit. When you reach her, you aren't obliged to crash into her. If you crash into a tree, the area of effect of the explosion can hurt her too.
 
 If you feel like you're going to spend more than 50% of your fuel, simply press R1 to make your missile explode before reaching her and try again.
 
@@ -1293,7 +1293,7 @@ _Discover the parachute_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-The parachute is located to the bottom right of the snowfield, stuck in a tree right next to one of the buildings. You'll get a call from Campbell when you spot it in first-person view.
+The parachute is located to the bottom right of the snowfield, stuck in a tree outside the fence, right next to one of the buildings. You'll get a call from Campbell when you spot it in first-person view.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87935.png">
 
@@ -1345,7 +1345,7 @@ _Defeat the enemies on the freight elevator without using any weapons or snappin
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-Yet again, you'll need to throw the enemies over the railing. Same tips as before: stand as close to the railing as possible with your back to it, with the enemy in front of you.
+Yet again, you'll need to throw the enemies over the railing. Same tips as before: stand as close to the railing as possible with your back to it, with the enemy in front of you. Equip your body armor to minimize damage.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87894.png">
 
@@ -1356,7 +1356,7 @@ _Listen to a poem from Master Miller_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-As you activate the second elevator down, wait for about three seconds after you regain control of Snake before calling Master. You need to call him before he calls you, otherwise you won't get the achievement. 
+As you activate the second elevator down, wait for about three seconds after you regain control of Snake before calling Miller. You need to call him before he calls you, otherwise you won't get the achievement. 
 
 If you call too early, he'll only give you generic advice. You can try calling him again afterwards.
 
@@ -1382,7 +1382,9 @@ _Defeat Vulcan Raven using only traps without alerting him (No Bandana)_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-Vulcan Raven follows a set path, depending on the difficulty, but you don't need to memorize it. I found that using claymores was the simplest method. Try to put down the claymores towards the center of the room, where the paths intersect. Use the mine detector so you don't step on them yourself. It's only a matter of time until he steps on them, so be patient. Watch out so you don't box yourself in with your own mines. In case of emergency, you can crawl over them to get them back.
+Vulcan Raven follows a set path, depending on the difficulty, but you don't need to memorize it. I found that using claymores was the simplest method. Try to put down the claymores towards the center of the room, where the paths intersect. Make sure you always keep track of where Vulcan is heading towards, so you don't get spotted. If he's at the back of the room, you can press against a wall to get a view down the room.
+
+Use the mine detector so you don't step on the mines yourself. It's only a matter of time until he steps on them, so be patient. Watch out so you don't box yourself in with your own mines. In case of emergency, you can crawl over them to get them back.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87977.png">
@@ -1394,9 +1396,7 @@ _Defeat Vulcan Raven using only missiles without taking damage (No Bandana)_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-There's an easy strategy to stun-lock Vulcan Raven with the Nikita Missiles. I'll let the video speak for itself. Raven's position changes with the difficulty, so be sure to apply the strategy relevant to you.
-
-[Video walkthrough](https://youtu.be/-E7dIGL-eyo)
+There's an easy strategy to stun-lock Vulcan Raven with the Nikita Missiles. I'll let [this video](https://youtu.be/-E7dIGL-eyo) speak for itself. Raven's position changes with the difficulty, so be sure to apply the strategy relevant to you.
 
 ---
 
@@ -1432,7 +1432,7 @@ Right after the second phase of the fight starts, when the cockpit is open, you'
 
 You want to go to the opposite side of the arena from where Rex is standing. When you're there, take a diazepam and aim for the cockpit. It might take a while for Rex to turn around and expose the cockpit.
 
-If you can't aim high enough, reposition yourself so you aren't discovered when Rex turns around and go to another end of the arena.
+If you can't aim high enough, reposition yourself so you aren't discovered when Rex turns around and go to another end of the arena. Try to get as much distance as possible between you and Rex.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87983.png">
 
@@ -1445,9 +1445,9 @@ _Destroy Metal Gear REX without taking damage (No Bandana)_
 
 Both phases of the fight follow the same pattern. If you're too far from Rex, it will shoot at you with some missile. If you get closer, it will switch to its machine gun or the laser. Closer still and he'll try to stump you.
 
-The trick to this fight is to prepare the stinger in your quick-equip slot and to shoot at the radiome as soon as you can lock on to it.
+At the start, prepare the stinger in your quick-equip slot and shoot at the radiome as soon as you can lock on to it.
 
-For the whole fight, what you want to do is to continously run closer and farther from Rex, crossing an invisible line that extends away it. You can estimate this line as being the area the missile explode at if you're close enough to Rex.
+For the whole fight, what you want to do is to continously run closer and farther from Rex, crossing an invisible line that extends away from Rex. You can estimate this line as being the area the missile explode at if you're close enough to Rex.
 
 If you're across that line, Rex will always fire missiles. When he does, you run back towards him to avoid the missiles, quickly shoot the radome and run back towards the line. If done correctly, Rex will shoot its machine gun and follow up with the missiles. You can repeat this for the whole fight.
 
@@ -1462,11 +1462,11 @@ _Defeat Liquid Snake in 1:45 or less_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-You'll need to master the infinite punch method to be able to reach the time limit. For this, you'll need to throw two punches in quick succession, followed by a short pause. Repeat until you Liquid only has a sliver of health left. He needs a kick to be thrown off the edge at that point to end the fight.
+You'll need to master the infinite punch method to be able to reach the time limit. For this, you'll need to constinously throw two punches in quick succession, followed by a short pause. Repeat until you Liquid only has a sliver of health left. He needs a kick to be thrown off the edge at that point to end the fight.
 
-You might need a lot of practice to get this down, as the rythm is pretty tricky. Look at this set up video for a bit of help. You don't need the exact position shown in the video to do the combo. Even if Liquid runs away, you can try setting up the combo again, if you have enough time left.
+You might need a lot of practice to get this down, as the rythm is pretty tricky. Look at this [set up](https://youtu.be/xAS4Rdh9yH4) for a bit of help. You don't need the exact position shown in the video to do the combo. Even if Liquid runs away, you can try setting up the combo again, if you have enough time left.
 
-[Video walkthrough](https://youtu.be/xAS4Rdh9yH4)
+If you're having trouble with the punching timing, a metronome set to 160 BPM can help keep up with the rythmn.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87988.png">
 
@@ -1477,13 +1477,13 @@ _Shoot Liquid Snake 10 times in a row without allowing him hit you once_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-Liquid's hitbox during this scene is pretty small, so it can be easy to miss him even tough it seems like you're firing directly at him. Always keep shooting and go into first-person view during this sequence.Try to wiggle your aim to the left and right so your shots cover a larger area of his body.
+Liquid's hitbox during this section is pretty small, so it can be easy to miss him even tough it seems like you're firing directly at him. Always keep shooting and go into first-person view during this sequence. Try to wiggle your aim to the left and right so your shots cover a larger area of his body.
 
 During the first phase, he'll continuously dodge your shots from left to right. You have to keep up with him, quickly adjusting your aim to where he's moving to. Try to shoot a tiny bit ahead of where he's moving towards, leading your shots in his direction.
 
-In the second phase, he'll pull up behind you. When he bumps you, you need to quickly recenter your aim on him. Again, try to wiggle a bit from left to right.
+In the second phase, he'll pull up behind you. When he bumps you, you need to quickly recenter your aim on him. Again, it might help to wiggle a bit from left to right.
 
-When he moves to your side, it's more of the same. You need to find the exact spot he needs to be shot at.
+When he moves to your side, it's more of the same. You need to be pretty precise about where you aim.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87990.png">
 
@@ -1527,17 +1527,17 @@ _Defeat the ninja without taking damage (No Bandana)_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-This fight isn't too hard once you understand how the ninja fights, but it might take you a few tries. He has 5 stages.
+This fight isn't too hard once you understand how the ninja fights, but it might take you a few tries. The ninja has 5 stages.
 
 1. Simply rush him once the fight starts and hit him with the punch-punch-kick combo. Do this again when he jumps back.
 
-2. This is the hardest phase. At first, the ninja will rush at you. You need to hit him with a combo very fast, otherwise he'll lunge a you with a kick. After an attack, he'll often jump around two or three times. The second jump will be towards you. If you run in a wide circle around him, it isn't too hard to avoid. If you're quick enough, you can punch him after this lunge. Otherwise, he'll do a backflip away from you if you're close to him, giving you an oppurtunity to hit him when he lands. If you're too far away from him, he'll start running at you. Be sure to stay at a safe distance after you hit him, as he'll be lunging around. Circle around him and repeat.
+2. This is the hardest phase. At first, the ninja will rush at you. You need to hit him with a combo very fast, otherwise he'll lunge a you with a kick. After an attack, he'll often jump around two or three times. The second jump will be towards you. If you run in a wide circle around him, it might be possible to avoid him. If you're quick enough, you can punch him after this lunge, which is often the safest option.
 
 3. He'll start playing hide-and-seek with you. He has 4 hiding spots.
 
 	- Up left, beside a locker.
 	- Up right, beside a locker.
-	- In the middle, in the small passage between the two workstations.
+	- In the middle, in the small passage between the two upper consoles.
 	- In the bottom right, near the wall. This one might be hard to reach quickly.
 	
 	If you're fast enough, run to him and hit him with a combo. Otherwise, he'll come rushing at you. Be prepared to quickly hit him or try to avoid his lunge with a wide circle.
@@ -1559,14 +1559,14 @@ _Defeat Psycho Mantis without taking damage (No Bandana)_
 
 This achievement only starts counting after Psycho Mantis reads your mind. 
 
-At first, Mantis will fly around the room while cloaked. You can see where he will appear by pressing the first-person view button. It's possible to shoot him when he appears, but it can be risky if you miss your shot. If you want to be safe, simply move out of the way of the ball he throws at you.
+At first, Mantis will fly around the room while cloaked. You can see where he will appear by pressing the first-person view button or simply using your thermal goggles. You can shoot him when he appears, but it can be risky if you miss your shot. If you want to be safe, simply move out of the way of the ball he throws at you.
 
-Then, he will start throwing furniture at you. You need to understand each attack and *where* it starts from, because the furniture can hit you when mantis summons it and when it returns to its original position. You might be able to shoot at Mantis during the attacks, but it can be risky. Shooting at him during the transitions between attacks is safer.
+Then, he will start throwing furniture at you. You need to understand each attack and *where* it starts from, because the furniture can hit you when mantis summons it and when it returns to its original position. These attacks always follow the same order.
 
 	- The chairs are from the bottom right. Mantis will spin them around him in small to large circles. Stay to the sides to avoid getting hit.
-	- The two little egg are from a table to the upper right. They'll each move one at a time towards you. Make a large circle around them.
-	- The two marble statues will each swing in an arc if you stay in front of the desk. They're pretty hard to predict and avoid, so you shouldn't hang around this area.
-	- The three sets of antlers are from the upper left. Mantis will launch them towards you. Move a bit to the side of the center piece to avoid getting it.
+	- The two marble statues will each swing in an arc in front of the desk. They're pretty hard to avoid, so you shouldn't hang around this area.
+	- The two little egg are from a table to the upper right. They'll each move towards you one at a time. Make a large circle around them.
+	- The three sets of antlers are from the upper left. Mantis will launch them towards you. Move a bit to the side of the center piece to avoid getting it or simply crawl to avoid them.
 	- The paintings on the north wall will come down and sweep a majority of the room vertically. Hang to the side of the room to avoid getting it.
 	
 	
@@ -1609,11 +1609,9 @@ _Complete the rappel section without taking damage more than twice_
 
 This can be pretty hard. The rappeling controls leave a lot to be desired. It's very easy to lose control of Snake and get damaged. 
 
-You should use the D-Pad for this section. Always do big jumps with a down-right or down-left direction and focus on landing on the beams, which provide a safe landing zone. Momentum by continuously jumping from left to right can help you clear dangerous areas. You can also walk down the beams, but that's of limited use.
+You should use the D-Pad for this section. Always do big jumps with a down-right or down-left direction and focus on landing on the beams, which provide a safe landing zone. Momentum from continuously jumping from left to right can help you clear dangerous areas. You can also walk down the beams, but that's of limited use.
 
-I'll leave you to watch this video walkthrough, as I'm not sure I can't give more advice than this.
-
-[Walkthrough](https://youtu.be/2uQKFs0erlc)
+I'll leave you to watch this [video walkthrough](https://youtu.be/2uQKFs0erlc), as I'm not sure I can't give more advice than this.
 
 ---
 ### Tower Walkway
@@ -1641,7 +1639,7 @@ _Shoot down the Hind without taking damage (No Bandana)_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-For this fight, you always want to stay close to the rectangular block at the top of the area. When the Hind is shooting at  you, stay close to the opposite wall and you should avoid any damage. The Hind moves around a bit sometimes, so be sure to adjust your position accordingly.
+For this fight, you always want to stay close to the rectangular block at the top of the area. When the Hind is shooting at you, stay close to the opposite wall and you should avoid any damage. The Hind moves around a bit, so be sure to adjust your position accordingly.
 
 In the first phase, the Hind will fly around in the sky and do an occasional shooting run at you. When it's flying around, take out your Stinger and shoot a missile at it. Run back behind the block to avoid its conterattack. Sometimes, you might have to get a bit closer to the edge of the building since the stinger's ranger is limited.
 
@@ -1688,7 +1686,7 @@ _Rank #1 in all VR Missions_
 
 Getting first place in certain stages can be a bit tricky. Survival mode is by far the hardest VR mission.
 
-During the training and time attack mode, it's sometimes faster to throw down a guard than to sneak past them. During the gun shooting and survival stages, if you hold the weapon button, Snake will aim at the nearest guard and follow their movement. Three quick shots will kill any guard.
+During the training and time attack mode, it's sometimes faster to throw down a guard than to sneak past them. During the gun shooting and survival stages, be sure to use the quick aim mechanic to kill guards
 
 Look at the following videos if you are having trouble with a stage.
 
@@ -1722,9 +1720,9 @@ You'll get both of the above achievements in a mini-playthrough, which I think i
 
 Create a new safe file and select the extreme difficulty. Make sure you don't make any save during this run. Go through the inital portion of the game until you enter the hangar and reach floor B1. There, you'll do a [simple glitch](https://youtu.be/yQ2NIUw_mgA) to skip all the way to the torture section of the game.
 
-It should be fairly simple to do. Since you don't have a radar, it might take a minute to reach the loading zone, since you're effectively blind, but you should make it without too much hassle.
+It should be fairly simple to do. Since you don't have a radar, it might take a minute to reach the loading zone, as you're effectively blind, but you should make it without too much hassle.
 
-When you arrive to the torture room, you'll have to endure a bunch of torture. I highly recommend you use some sort of turbo function, since your health bar doesn't leave you with much room to play. After you resists the final torture sequence, Gray Fox will come spring you out.
+When you arrive to the torture room, you'll have to endure a bunch of torture. I highly recommend you use some sort of turbo function, since your health bar doesn't leave you with much room to play. After you resists the final torture sequence, a friend will come spring you out.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87991.png">
 
@@ -1735,7 +1733,7 @@ _Infiltrate Shadow Moses in style_
 
 This is only achievable once you've reached both game endings on the same save file.
 
-After you've finished the two other playthroughs, load the save you made at the end of the second one. The 'Docks' file should be colored red. Go through the docks section and enter the elevator. Don't skip the cutscene. As Snake removes his suit to reveal his sweet Tuxedo, you'll get this achievement.
+After you've finished the two other playthroughs, load the save you made at the end of the second one. The 'Docks' file should be colored red. Go through the docks section and enter the elevator. Don't skip the cutscene. As Snake removes his suit to reveal his sweet attire, you'll get this achievement.
 
 ---
 ## Step 5: Big Boss playthrough | **Total points: 255**
@@ -1807,7 +1805,7 @@ _Take the PAL key back from the rat_
 
 :alarm_clock:MISSABLE:alarm_clock:
 
-This is only obtainable if you've gotten 10 alerts or less until this point. It should be the case if you're going for the Big Boss rank.
+This is only obtainable if you've gotten 10 alerts or less at this point. It should be the case if you're going for the Big Boss rank.
 
 The rat can be a bit hard to find. It's hiding somewhere on the ground floor. If you take your stinger out, you should see a square showing if the rat is in your field of view. Scan around with it to help you find this little fellow. In my experience, it's either around the camera to the left, around the ladder to the right or down the short stairs to the waterway. 
 
