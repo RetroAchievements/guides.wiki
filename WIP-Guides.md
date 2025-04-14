@@ -58,6 +58,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
 |Darkwatch|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Darkwatch-(PlayStation-2))|[19111](https://retroachievements.org/game/19111)
+|Darkwatch — Multiplayer Cooperative Subset|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Darkwatch-%E2%80%94-Multiplayer-Cooperative-Subset-(PlayStation-2))|[24401](https://retroachievements.org/game/24401)
 |Final Fantasy XII: International Zodiac Job System|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Final-Fantasy-XII:-International-Zodiac-Job-System-(PS2))|[5803](https://retroachievements.org/game/5803)
 |Grand Theft Auto: San Andreas|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Grand-Theft-Auto:-San-Andreas)|[2772](https://retroachievements.org/game/2772)
 |Gregory Horror Show|[Heavy WIP]((WIP)-Gregory-Horror-Show-(PlayStation-2))|[19128](https://retroachievements.org/game/19128)
