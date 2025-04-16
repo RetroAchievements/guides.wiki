@@ -21,6 +21,7 @@ Defeat the General before any of the Baron Soldiers
 This occurs in Kaipo when Cecil brings Rydia to the inn. The story sequence happens automatically when you step into Kaipo for the first time, so be sure Cecil is leveled enough before entering. I didn’t do any powerleveling, but it is recommended to have some Potions on hand since this is a one vs. four fight. The General is the different-colored soldier in the back, so you need to select him each time you attack. He is pretty beefy compared to the minions, so this will take a few turns. Never use the Dark command since that is an AoE attack that can potentially kill the minions. Once the General is down, you’re free to use it.
 
 ![](https://media.retroachievements.org/Badge/193087.png) [The Snack That Snaps Back (10)]( https://retroachievements.org/achievement/171973)
+
 Defeat the Antlion without triggering it's counter attack
 
 The Antlion will counterattack any time you use the Attack command, so you don’t want this to happen. Cecil can only use Darkness, and Edward is a worthless attacker anyway so he’s on item duty either with regular items or the Salve command. Rydia has some options available – either using the Ice Rod as an item, casting Blizzard/Thunder, or summoning Chocobo. I personally used Chocobo since its damage output is the highest, but the MP cost is also more expensive. You could use up her MP for Chocobo, then switch to the Ice Rod.
