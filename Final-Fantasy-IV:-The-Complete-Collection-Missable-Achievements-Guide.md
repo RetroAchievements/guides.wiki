@@ -103,6 +103,8 @@ Obtain the Kitchen Knife
 
 First off, you need to go to Sylph’s Cave and find Yang resting in the Sylphs’ house. You actually do need to talk to him to activate a flag involving his wife Sheila. Once Kain leaves the party and Cid attaches the drill to the Falcon to let you return to the Overworld, immediately go to Fabul and speak to Sheila, who will give you a Frying Pan. Go back to Yang and use it on him. Rydia will gain the Sylphs as a summon thanks to this. Now go back to Fabul and return the Frying Pan to Sheila, and she will reward you with the Kitchen Knife. This has a very narrow timeframe because the cutoff is recruiting Fusoya on the Moon, which forces you into the Giant of Babil segment when you return to Earth. Fusoya’s recruitment happens very shortly after acquiring the Lunar Whale in Mysidia, so it’s easy to forget to do this sidequest.
 
+I experimented with going to the Moon and defeating Bahamut without recruiting Fusoya (yes, I gained a ton of levels while grinding for the Bomb summon drop in Tower of Babil). You are allowed to do this, which also activates the flag for Kokkol giving Cecil the Excalibur from the Rat Tail sidequest as well. You just can't recruit Fusoya until you get the Kitchen Knife. I know that in other versions of FF4, the Knife/Spoon can still be missed even if you get the Sylph summon but neglect returning the Frying Pan to Sheila before recruiting Fusoya. I'm not positive if that exists in this version, so get this done ASAP to be on the safe side.
+
 ![](https://media.retroachievements.org/Badge/193124.png) [Legendary Pink Tail (10)](https://retroachievements.org/achievement/172010)
 
 Obtain the Adamant Armor
