@@ -161,7 +161,7 @@ _Catch your first golden goomba. How many others can you find?_
 _Clear a room with the maximum multiplier while having collected at least 1 coin._
 </pre></big>
 
-"Boo Bonus" can also be gotten in boss fights with a multiplier as those have a default coin count of 100 (don't get hit, that's a *huge* bonus right there!).
+"Boo Bonus" can also be gotten in boss fights with a multiplier as those have a default coin count of 100 (don't get hit on those because that's a *huge* bonus right there!).
 
 # Monstrous Manor Achievements
 
@@ -189,7 +189,7 @@ Reach the end while only hopping on the same colored books. Meaning, if you firs
 
 Another useful tip that the game didn't give yet is camera control! This hack allows you to fine-tune the camera, hold R while using the C-Sticks to slightly move the camera, use D-Pad Down to reset it to one of the 8 initial camera directions.
 
-[YouTube video will be linked later]
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video](https://www.youtube.com/watch?v=SacCzmutRVU)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576574.png">
 
@@ -206,6 +206,8 @@ _Defeat the wicked Dry Bones in the Library to gain access to floor 2._
 </pre></big>
 
 The first boss! Here you gotta dodge the fire & books until a bigger, sparkling book is thrown; use that and throw it back. Ideally you hit the center target first and then the two outer ones as the center one is the hardest. Once the Dry Bone's cap is gone you gotta hit 'em two more times, try to do a straight shot when he's on the side. Diagonal shots are really hard to aim and Dry Bones stays the longest in one spot on the two sides so that's the ideal way to do it. If you're struggling, don't panic because the achievement doesn't invalidate when you drop your book or when it despawns, it will only fail when you threw it and missed so take your time and aim carefully!
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (1:43)](https://youtu.be/JIQWJyMqWmk?t=103)
 
 ## Area 2 (Floor 2, Outside)
 **List of rooms**
@@ -241,6 +243,8 @@ Watch out! The floor in front of the entrance will cave in and you'll fall down!
 Defeat the three goombas in the starting area, if one falls down the hole then you can ignore that one and just defeat the others, the achievement takes that into account. Afterwards head to the shower area and walljump or triple-jump towards the back left of it to reach the higher-up platforms to defeat the starfishes.  
 Finally, head towards the entrance and look up, you'll see the toilet; the final starfish is up there. To reach it, triple-jump and walljump to barely reach the platform. It requires a precise triple-jump so if you fail it, pay attention to where you start the third jump and try to be a bit closer or further away from the wall. Once on the toilet, long jump towards the platform to reach it, just don't long jump to the one with a silver coin on it!
 
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (3:53)](https://youtu.be/JIQWJyMqWmk?t=233)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576577.png">
 
 <big><pre>
@@ -256,6 +260,8 @@ _Defeat Poochy without pressing A and without letting him catch you._
 </pre></big>
 
 Don't get hit by Poochy while he's chasing you! The trick here is to get a good timing on your B presses, if you rollout at the right time you can get away with room to spare. While Poochy's jumping towards you, run to the side, not away from him to get away more easily. Once he's stuck in the ground you don't have to worry about getting hit as he's no longer chasing you.
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (5:02)](https://youtu.be/JIQWJyMqWmk?t=302)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576804.png">
 
@@ -277,6 +283,8 @@ Better go back to the Dog House and save! Otherwise the backtracking could get a
 
 Once inside you are free to do as you please *until you pick up the Sunstone*. You can go to the higher platform to defeat the goombas first (use a side-flip to a walljump while holding back to get there) if you want to. However, once you pick up the Sunstone, you can *not* drop it and that includes getting hit as Mario will immediately drop it! The only big tip is to not care about the Piranha Plant behind the pillar as you can just drop down from above to get it easily.
 
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (5:57)](https://youtu.be/JIQWJyMqWmk?t=357)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576578.png">
 
 <big><pre>
@@ -292,6 +300,8 @@ _Defeat the Shadow Ball in the Master Bedroom on floor 2 in under 1:30 minutes._
 </pre></big>
 
 The white dots are always in the same spot, remember where they are to get there faster. Also, you can get hit immediately after jumping on the Shadow Ball if an enemies in the way, defeating some of the Snifits might be worthwhile.
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (6:58)](https://youtu.be/JIQWJyMqWmk?t=418)
 
 ## Area 3 (Playset)
 **List of rooms**
@@ -318,6 +328,8 @@ First, hit the ! Switch that opens the back side of the Stores, as you would nor
 
 You can still get this achievement even after the Star Coin was gotten, just reach the same place the Star Coin was at, which is the empty store with some garbage in it.
 
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (8:29)](https://youtu.be/JIQWJyMqWmk?t=509)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576583.png">
 
 <big><pre>
@@ -326,6 +338,8 @@ _In The City, reach the platform with a swing and a star on it without using the
 </pre></big>
 
 The Star Coin in question can is far away from the city with a swing and a Star Coin on it. To reach it without using the self-building brick block path leading to it, walk on the other brick path that leads to the sling shot. Wall jump up the brick blocks and follow the path, once you're behind the green building you can long jump over there.
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (11:22)](https://youtu.be/JIQWJyMqWmk?t=682)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576585.png">
 
@@ -336,6 +350,8 @@ _Collect all 60 green coins in The Terrarium of the Playset._
 
 Most of green coins in The Terrarium are on one of the three paths (the two cliff paths and the cave). A couple more can be found below the boulders (use the Bomb Chuckyas to demolish them!).
 
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (22:58)](https://youtu.be/JIQWJyMqWmk?t=718)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576586.png">
 
 <big><pre>
@@ -344,6 +360,8 @@ _Collect all 60 green coins in the Snowglobe of the Playset._
 </pre></big>
 
 The Snowglobe green coins are scattered around the poison lake, on the slide and on the path towards the Ice Castle. A couple easily missable ones are on the path to the slide, there's a couple in a small alcove above the small cave and right behind that is another set. Another set can be found next to the Ice Castle entrance between the Castle and the wall.
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (15:03)](https://youtu.be/JIQWJyMqWmk?t=903)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576594.png">
 
@@ -358,13 +376,15 @@ Can be found in the Ice Castle, more info can be found in the [Red Coin Challeng
 
 <big><pre>
 [Sharp Shooter (5)](https://retroachievements.org/achievement/509581) <img align="left" width="44" height="44" title="Missable" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/missable.png?raw=true">
-_Hit at least 70 enemies in The Gallery in the Playset past the bridge. NOTE: Can only be done once._
+_Hit at least 70 enemies in The Gallery, found in the Playset (Past the Bridge). NOTE: Can only be done once._
 </pre></big>
 
 Save before going inside the building! **This can only be done once!!**  
 
 Aiming is the hardest part here as the cannonballs are always shot away from the center. If you're aiming on the left side of the screen then the cannonballs will shoot further left than the cursor, opposite on the right side.  
 Every enemy is worth one coin and you can't lose coins. Well, the multiplier goes down but that isn't relevant for the achievement. Goombas dissappear the fastest so those should usually be the priority, followed by the black Shy Guys and Snifits are last as they don't dissappear (though they can block new ones from appearing).
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (17:12)](https://youtu.be/JIQWJyMqWmk?t=1032)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576760.png">
 
@@ -380,7 +400,9 @@ _Defeat the city-destroying Evil Giant Shyguy and collect a piece of the green k
 _Defeat the Evil Giant Shyguy in the Playset without falling down, touching spikes or dying._
 </pre></big>
 
-Jump carefully and this shouldn't be too big an issue. The hardest parts are the smaller pillars in the second section which can be cleared with fast jumps and the beginning of the third section. Don't try and skip a platform at the beginning of the third section, the bullet bills *will* get you for that!
+Jump carefully and this shouldn't be too big an issue. The hardest parts are the smaller pillars in the second section which can be cleared with fast jumps and the beginning of the third section. Be careful at the start of the third section, two well done long jumps can do the trick but you can also *easily* get sniped by a bullet bill appearing right in front of you!
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (19:26)](https://youtu.be/JIQWJyMqWmk?t=1166)
 
 ## Area 4 (Floor 3)
 **List of rooms**
@@ -421,7 +443,9 @@ Find the hidden switch in the Morning Room to find the Treehouse.
 _Reach the high-up platform with a bronze coin on it in the Treehouse on floor 3 without crossing the gap in the middle. Stand on the entrance platform to reset._
 </pre></big>
 
-When entering the room, walk to the right and wall jump up that wooden tower. Use D-Pad Down to align the camera, then use a sideflip towards the wooden beam to get the best angle. Once at the top, long jump on the long wooden branch and jump to the small platform with a bronze coin on it. Warning, the wooden branch is slippery and you'll start sliding!
+When entering the room, walk to the right and wall jump up that wooden tower. Use D-Pad Down to align the camera, then use a side-flip towards the wooden beam to get the best angle. Once at the top, long jump on the long wooden branch and jump to the small platform with a bronze coin on it. Warning, the wooden branch is slippery and you'll start sliding!
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (21:15)](https://youtu.be/JIQWJyMqWmk?t=1275)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576589.png">
 
@@ -431,6 +455,8 @@ _Reach the end of the Sauna on floor 3 within 40 seconds without falling into th
 </pre></big>
 
 Kick off the bullies in the first area first before attempting this, not required but it will be less annoying without them. Once in the second area, use kicks in the air and double jumps to cross the platforms and the lava easily while still being fast. Once higher up, use a couple long jumps to get closer to the end faster. Finally, a couple double jumps and kicks to reach the door and you should be good.
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (21:35)](https://youtu.be/JIQWJyMqWmk?t=1295)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576761.png">
 
@@ -447,6 +473,8 @@ _Defeat the Big Bully without pressing either A, B or Z and without getting hit.
 </pre></big>
 
 Walk to a lava geyser to make the Big Bully walk into it. When the Big Bully is jumping around the platforms will sink wherever they land, meaning from here on out you always have to look forwards to avoid running into a dead-end!
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (22:08)](https://youtu.be/JIQWJyMqWmk?t=1328)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577018.png">
 
@@ -478,8 +506,12 @@ More info can be found in the [Red Coin Challenge #3 section](#red-coin-challeng
 _Enter the correct secret password in the basement to find a golden goomba._
 </pre></big>
 
-Be careful! Once you get the chance to enter a password, you gotta find the correct one first! There are multiple solutions as it's more of a puzzle than a password (to be precise, each line requires a total of 5, that's all). The password can be found in the Root Cellar.  
-If you missed this, there is a glitch to skip right to the basement, [VIDEO WILL BE PASTED INTO THE GUIDE LATER].
+Be careful! Once you get the chance to enter a password, you gotta find the correct one first! There are multiple solutions as it's more of a puzzle than a password (to be precise, each line requires a total of 5, that's all). The password can be found in the Root Cellar.
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (25:10)](https://youtu.be/JIQWJyMqWmk?t=1510)
+
+If you missed this, no worries! There is a glitch to get back to the basement quickly ([<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (2:15)](https://youtu.be/gu8zQaydE8o?t=135)), first head towards the Dining Room and destroy the boxes. Now, carefully walk along the wall and the moment you end up inside the Dining Room, wait a split-second and *immediately* press A+B to kick while holding left to get out of there. The key is being in the room for *juuuust* the right amount of time so Prof. T. has time to call you without the game locking you in the cutscene.  
+Afterwards you can also BLJ into the elevator using the manhole to skip the basement as well. There's another trick, similar to the Dining Room one, to skip the elevator but I found that one to be near impossible so I dunno, just gotta do the elevator normally I guess lmao.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576762.png">
 
@@ -491,6 +523,8 @@ _Fill all tumble dryers in the basement's Laundry Room without wasting a single 
 There are two hard spots here, first is the second Tumble Dryer: Stand on the middle platform with the orange ! Switch and use the last two clothes to do a triple jump and land on the glass platform. This way you avoid the first piece of laundry immediately breaking.  
 Second is the last Tumble Dryer. Run away from its piece of laundry until you reach the orange Toad bottle, wait for it to catch up and continue towards the pillar. Run around it with the laundry following you closely, then do a long jump towards the corner platform and immediately jump towards the last tumble dryer.  
 You can wait inside the Tumble Dryer and the laundry will end up inside it without breaking.
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (23:25)](https://youtu.be/JIQWJyMqWmk?t=1405)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576601.png">
 
@@ -522,6 +556,8 @@ Pay attention to where the Ghost Bully is, typically running in a circle will au
 Goombas and the pixel enemies are low priority and should usually be done by the end once the Snifits are gone.  
 Good luck!
 
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video](https://www.youtube.com/watch?v=KMSpgI8YFMQ)
+
 **POINT OF NO RETURN UP AHEAD**
 This is the time to backtrack all Monstrous Manor collectables achievements. They're all listed below.
 
@@ -543,6 +579,8 @@ They can be read in any order.
 - #06 [F2 Lounge] On a table in a corner.
 - #07 [F1 Parlor] On the table.
 - #08 [BA The Lab] In front of the portal.
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (27:51)](https://youtu.be/JIQWJyMqWmk?t=1671)
 
 # List of Boos
 
@@ -732,6 +770,8 @@ _Hit all 8 blue coin switches in the Monstrous Manor._
 _Find all 8 non-missable Golden Goombas in the Monstrous Manor._
 </pre></big>
 
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video](https://www.youtube.com/watch?v=Nt61mHb_rQI)
+
 ## Area 1 (Floor 1)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576757.png">
@@ -740,6 +780,8 @@ _Find all 8 non-missable Golden Goombas in the Monstrous Manor._
 [Tellow Routine (5)](https://retroachievements.org/achievement/504582)
 _Collect all 5 yellow Star Pieces on floor 1._
 </pre></big>
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video](https://www.youtube.com/watch?v=Nt61mHb_rQI)
 
 ### Mudroom
 <img height="25px" title="Bronze Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze_padRight.png?raw=true"> Inside a box in a corner of the room, break it to collect it!<br>
@@ -755,11 +797,18 @@ _Collect all 5 yellow Star Pieces on floor 1._
 <img height="25px" title="Blue Coin Switch" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Blue_padRight.png?raw=true"> In the middle of the room. It creates 5 blue coins.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/02%20-%20F1%20Entrance%20Hall%20-%20Blue%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/02%20-%20F1%20Entrance%20Hall%20-%20Blue%201.png?raw=true"></a>
 
+<img height="25px" title="Yellow Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Yellow_padRight.png?raw=true"> Behind the painting with, you guessed it, a yellow star piece on it.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/01%20-%20F1%20Entrance%20Hall%20-%20Yellow%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/01%20-%20F1%20Entrance%20Hall%20-%20Yellow%20SP%201.png?raw=true"></a>
+
 <img height="25px" title="Bronze Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze_padRight.png?raw=true">Stand near the red door and look back, it should be visible on the second last platform, slightly off to the side.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/02%20-%20F1%20Entrance%20Hall%20-%20Bronze%202.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/02%20-%20F1%20Entrance%20Hall%20-%20Bronze%202.png?raw=true"></a>
 
 <img height="25px" title="Golden Goomba" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Goomba_padRight.png?raw=true">**Can only be found once floor 1 has been cleared.** When entering the room from the Library's side, groundpound the second white platform immediately to the right. There's a blurry, yellow spot on it, once ground-pounded a golden goomba will appear.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/02%20-%20F1%20Entrance%20Hall%20-%20Goomba%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/02%20-%20F1%20Entrance%20Hall%20-%20Goomba%201.png?raw=true"></a>
+
+### Parlor
+<img height="25px" title="Yellow Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Yellow_padRight.png?raw=true">**Only available after catching the Garage boo.** Found in the shell that is a bit emptier now.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/03%20-%20F1%20Parlor%20-%20Yellow%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/03%20-%20F1%20Parlor%20-%20Yellow%20SP%201.png?raw=true"></a>
 
 ### Garage
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">*The painting with a red border on the wall points at a spot, ground pound it and a silver coin will appear.* Hint: It's on the shelf, towards the entrance.<br>
@@ -770,6 +819,9 @@ _Collect all 5 yellow Star Pieces on floor 1._
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/05%20-%20F1%20Hallway%20-%20Goomba%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/05%20-%20F1%20Hallway%20-%20Goomba%201.png?raw=true"></a>
 
 ### Kitchen
+<img height="25px" title="Yellow Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Yellow_padRight.png?raw=true">Punch the barrel near the entrance to open up the glass cage, jump into it to get the star piece.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/06%20-%20F1%20Kitchen%20-%20Yellow%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/06%20-%20F1%20Kitchen%20-%20Yellow%20SP%201.png?raw=true"></a>
+
 <img height="25px" title="Bronze Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze_padRight.png?raw=true">In one of the bottom kitchen cabinets. Stand next to the door and it will open on its own.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/06%20-%20F1%20Kitchen%20-%20Bronze%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/06%20-%20F1%20Kitchen%20-%20Bronze%201.png?raw=true"></a>
 
@@ -777,9 +829,16 @@ _Collect all 5 yellow Star Pieces on floor 1._
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">At the very top of the Pantry. The Pantry can be found behind a door in the kitchen.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/07%20-%20F1%20Pantry%20-%20Silver%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/07%20-%20F1%20Pantry%20-%20Silver%201.png?raw=true"></a>
 
+### (F1) Hallway
+<img height="25px" title="Yellow Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Yellow_padRight.png?raw=true">Behind some iron bars, go through the Living Room to reach the star piece.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/08%20-%20F1%20Hallway%20-%20Yellow%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/08%20-%20F1%20Hallway%20-%20Yellow%20SP%201.png?raw=true"></a>
+
 ### Study
 <img height="25px" title="Blue Coin Switch" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Blue_padRight.png?raw=true">In front of the fireplace. It creates 5 blue coins.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/10%20-%20F1%20Study%20-%20Blue%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/10%20-%20F1%20Study%20-%20Blue%201.png"></a>
+
+<img height="25px" title="Yellow Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Yellow_padRight.png?raw=true">Get the water bucket from the top at the end of the room and throw it into the fire to safely receive the well deserved star piece.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/10%20-%20F1%20Study%20-%20Yellow%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/10%20-%20F1%20Study%20-%20Yellow%20SP%201.png?raw=true"></a>
 
 ## Area 2 (Floor 2, Outside)
 
@@ -790,12 +849,17 @@ _Collect all 5 yellow Star Pieces on floor 1._
 _Collect all 5 red Star Pieces on Floor 2._
 </pre></big>
 
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (3:03)](https://youtu.be/Nt61mHb_rQI?t=183)
+
 ### Lounge
 <img height="25px" title="Golden Goomba" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Goomba_padRight.png?raw=true">On one of the tables, ground pound the golden crate and a golden goomba shall appear.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/14%20-%20F2%20Lounge%20-%20Goomba%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/14%20-%20F2%20Lounge%20-%20Goomba%201.png?raw=true"></a>
 
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">*The painting with a red border on the wall points at a spot, ground pound it and a silver coin will appear.* Hint: Look at the shelves.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/14%20-%20F2%20Lounge%20-%20Silver%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/14%20-%20F2%20Lounge%20-%20Silver%201.png?raw=true"></a>
+
+<img height="25px" title="Red Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Red_padRight.png?raw=true">**Requires a second stone thingy that's only gotten after clearing the Balcony.** Open the yellow and red gates to acces the red star piece right next to the colored switches.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/14%20-%20F2%20Lounge%20-%20Red%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/14%20-%20F2%20Lounge%20-%20Red%20SP%201.png?raw=true"></a>
 
 ### Bar
 <img height="25px" title="Bronze Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze_padRight.png?raw=true">On a set of three barstools near the start of the room. Use a double jump from a lemon slice to reach them safely.<br>
@@ -814,6 +878,10 @@ _Collect all 5 red Star Pieces on Floor 2._
 <img height="25px" title="Gold Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Gold_padRight.png?raw=true">When on the tree branch with the previous bronze coin, jump up another set of two small tree branches to reach the gold coin.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/16%20-%20F2%20Balcony%20-%20Gold%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/16%20-%20F2%20Balcony%20-%20Gold%201.png?raw=true"></a>
 
+<img height="25px" title="Red Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Red_padRight.png?raw=true">Groundpound the mud-pile on the outside of the mansion on floor 1 (there's an elevator near the entrance of the balcony to get there faster). Once the plant has risen to the cloudy platforms you can jump across it to reach the red star piece.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/16%20-%20F2%20Balcony%20-%20Red%20SP%201-1.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/16%20-%20F2%20Balcony%20-%20Red%20SP%201-1.png?raw=true"></a>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/16%20-%20F2%20Balcony%20-%20Red%20SP%201-2.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/16%20-%20F2%20Balcony%20-%20Red%20SP%201-2.png?raw=true"></a>
+
 ### Bathroom
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">On a high-up platform in a corner. Fall down to pick up a pipe connector and use it to fix the pipe connection below the platform. Finally, jump into the pipe to get back up to the toilet and jump across the raised platform to reach the silver coin.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/17%20-%20F2%20Bathroom%20-%20Silver%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/17%20-%20F2%20Bathroom%20-%20Silver%201.png?raw=true"></a>
@@ -821,6 +889,10 @@ _Collect all 5 red Star Pieces on Floor 2._
 ### Den
 <img height="25px" title="Bronze Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze_padRight.png?raw=true">Found on a small platform above the door to the Mirror Room.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/18%20-%20F2%20Den%20-%20Bronze%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/18%20-%20F2%20Den%20-%20Bronze%201.png?raw=true"></a>
+
+### Mirror Room
+<img height="25px" title="Red Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Red_padRight.png?raw=true">Use the light to hit the second light receptor, when done the red star piece in the mirror will now appear outside the mirror as well, ready to be collected!<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/19%20-%20F2%20Mirror%20Room%20-%20Red%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/19%20-%20F2%20Mirror%20Room%20-%20Red%20SP%201.png?raw=true"></a>
 
 ### Outside
 <img height="25px" title="Blue Coin Switch" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Blue_padRight.png?raw=true">Gets automatically activated when gliding down from the Den to the garden. Yes, the hack regards this as a blue coin switch. It creates 10 blue coins. Good luck getting them all!<br>
@@ -837,7 +909,14 @@ _Collect all 5 red Star Pieces on Floor 2._
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">In an alcove behind a set of sun-stone blocks. Best reached by jumping down from the highest platform without a sun-stone in hand.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/23%20-%20OU%20Conservatory%20-%20Silver%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/23%20-%20OU%20Conservatory%20-%20Silver%201.png?raw=true"></a>
 
+### Wardrobe
+<img height="25px" title="Red Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Red_padRight.png?raw=true">In the pink bedroom, walk through the regurarly colored part of the wall.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/25%20-%20F2%20Wardrobe%20-%20Red%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/25%20-%20F2%20Wardrobe%20-%20Red%20SP%201.png?raw=true"></a>
+
 ### Servant's Quarters
+<img height="25px" title="Red Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Red_padRight.png?raw=true">Around a corner between the first and second light switch.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/26%20-%20F2%20Servants%20Quarters%20-%20Red%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/26%20-%20F2%20Servants%20Quarters%20-%20Red%20SP%201.png?raw=true"></a>
+
 <img height="25px" title="Blue Coin Switch" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Blue_padRight.png?raw=true">In the middle of the room. It creates 6 blue coins.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/26%20-%20F2%20Servants%20Quarters%20-%20Blue%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/26%20-%20F2%20Servants%20Quarters%20-%20Blue%201.png?raw=true"></a>
 
@@ -856,6 +935,8 @@ _Collect all 5 red Star Pieces on Floor 2._
 [Green Playfulness (10)](https://retroachievements.org/achievement/504584)
 _Collect all 5 green Star Pieces in the Playset._
 </pre></big>
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (7:46)](https://youtu.be/Nt61mHb_rQI?t=466)
 
 ### The City
 <img height="25px" title="Gold Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Gold_padRight.png?raw=true">Inside the "Koopa Troopa's Pizza Palooza" building. To enter it, activate the switch to open the back of the buildings (required for the Star Coin "Shopping Spree"). Once inside the "Boots. By Goomba" store, jump into the shelf and walk through the wall to enter the Pizza Palooza building, the gold coin can be found on one of the two tables.<br>
@@ -890,12 +971,15 @@ _Collect all 5 green Star Pieces in the Playset._
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/36%20-%20PL%20Ice%20Castle%20-%20Bronze%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/36%20-%20PL%20Ice%20Castle%20-%20Bronze%201.png?raw=true"></a>
 
 ### The City (Past the Bridge)
-
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">*The painting with a red border on the wall points at a spot, ground pound it and a silver coin will appear.* Hint: Look out for the Toy Toads, you never know what they're doing...<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/37%20-%20PL%20The%20City%20Past%20The%20Bridge%20-%20Silver%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/37%20-%20PL%20The%20City%20Past%20The%20Bridge%20-%20Silver%201.png?raw=true"></a>
 
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">Slide down an orange slide between two buildings. Once in the 2D section, jump over the top on the right side and a silver coin shall await you there.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/37%20-%20PL%20The%20City%20Past%20The%20Bridge%20-%20Silver%202.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/37%20-%20PL%20The%20City%20Past%20The%20Bridge%20-%20Silver%202.png?raw=true"></a>
+
+### House
+<img height="25px" title="Green Star Pieces" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Green_padRight.png?raw=true">Accessed on the opposite side of The Gallery in The City (Past the Bridge). Each of the 5 green star pieces can be bought for two Star Coins each, a total of 10. A list of Star Coins can be found in the [Playset Star Coin section](#list-of-playset-star-coins).<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/38%20-%20PL%20House%20-%20Green%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/38%20-%20PL%20House%20-%20Green%20SP%201.png?raw=true"></a>
 
 ## Area 4 (Floor 3, Basement)
 
@@ -906,9 +990,14 @@ _Collect all 5 green Star Pieces in the Playset._
 _Collect all 5 orange Star Pieces on floor 3 & the basement._
 </pre></big>
 
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (9:56)](https://youtu.be/Nt61mHb_rQI?t=596)
+
 ### Trophy Room
 <img height="25px" title="Gold Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Gold_padRight.png?raw=true">At the start of the room, walljump up to reach a gold coin at the very top. The lowest platform is above the painting around the corner.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/39%20-%20F3%20Trophy%20Room%20-%20Gold%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/39%20-%20F3%20Trophy%20Room%20-%20Gold%201.png?raw=true"></a>
+
+<img height="25px" title="Orange Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Orange_padRight.png?raw=true">Across a set of narrow platforms, the star piece can be seen through a window from the entrance.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/39%20-%20F3%20Trophy%20Room%20-%20Orange%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/39%20-%20F3%20Trophy%20Room%20-%20Orange%20SP%201.png?raw=true"></a>
 
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">Near the door that leads to the Morning Room, the silver coin can easily be seen but no worries my friend, an invisible floor below it shall protect you from falling into the void!<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/39%20-%20F3%20Trophy%20Room%20-%20Silver%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/39%20-%20F3%20Trophy%20Room%20-%20Silver%201.png?raw=true"></a>
@@ -916,17 +1005,30 @@ _Collect all 5 orange Star Pieces on floor 3 & the basement._
 <img height="25px" title="Gold Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Gold_padRight.png?raw=true">**Requires floor 3 to be done.** In the first section of the room next to a new statue that wasn't there before.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/39%20-%20F3%20Trophy%20Room%20-%20Gold%202.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/39%20-%20F3%20Trophy%20Room%20-%20Gold%202.png?raw=true"></a>
 
+### Game Room
+<img height="25px" title="Orange Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Orange_padRight.png?raw=true">Grab the key at the very top of the room, then open the cage. Inside awaits a Whack-a-Mole, or Ground pound-a-Mole, I suppose. Hit it a couple times and you'll receive a star piece in no time!<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/42%20-%20F3%20Game%20Room%20-%20Orange%20SP%201-1.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/42%20-%20F3%20Game%20Room%20-%20Orange%20SP%201-1.png?raw=true"></a>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/42%20-%20F3%20Game%20Room%20-%20Orange%20SP%201-2.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/42%20-%20F3%20Game%20Room%20-%20Orange%20SP%201-2.png?raw=true"></a>
+
 ### Outside
 <img height="25px" title="Golden Goomba" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Goomba_padRight.png?raw=true">In a corner of the small hut on the path to the big treehouse.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/47%20-%20F3%20Outside%20-%20Goomba%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/47%20-%20F3%20Outside%20-%20Goomba%201.png?raw=true"></a>
 
 ### Treehouse
+<img height="25px" title="Orange Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Orange_padRight.png?raw=true">Outside the window, long jump from one of the smaller wooden towers to reach it.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/48%20-%20F3%20Treehouse%20-%20Orange%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/48%20-%20F3%20Treehouse%20-%20Orange%20SP%201.png?raw=true"></a>
+
 <img height="25px" title="Bronze Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze_padRight.png?raw=true">On a small, lone, hanging platform high up above the entrance. From the highest platform with a spike on it, long jump onto the wooden branch near it to start sliding and jump at the right moment to reach the platform with a bronze coin on it.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/48%20-%20F3%20Treehouse%20-%20Bronze%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/48%20-%20F3%20Treehouse%20-%20Bronze%201.png?raw=true"></a>
 
 ### Theater
-<img height="25px" title="Bronze Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze_padRight.png?raw=true">**!!MISSABLE!! Not required for any achievements.** In the second 2D section, use a double or triple jump from the left side to reach it (or use a sick sideflip to walljump and grab the platform, up to you if you wanna shmoove up there or not).<br>
+<img height="25px" title="Bronze Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze_padRight.png?raw=true">**!!MISSABLE!! Not required for any achievements.** In the second 2D section, use a double or triple jump from the left side to reach it (or use a sick side-flip to walljump and grab the platform, up to you if you wanna shmoove up there or not).<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/49%20-%20F3%20Theater%20-%20Bronze%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/49%20-%20F3%20Theater%20-%20Bronze%201.png?raw=true"></a>
+
+### (F3) Hallway
+<img height="25px" title="Orange Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Orange_padRight.png?raw=true">In the long hallway. After the maze section with the sparkly sounds, head straight and to the left. There's a gap in the wall with invisible platforms behind it, the star piece can be found in there.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/50%20-%20F3%20Hallway%20-%20Orange%20SP%201-1.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/50%20-%20F3%20Hallway%20-%20Orange%20SP%201-1.png?raw=true"></a>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/50%20-%20F3%20Hallway%20-%20Orange%20SP%201-2.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/50%20-%20F3%20Hallway%20-%20Orange%20SP%201-2.png?raw=true"></a>
 
 ### Sauna
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">Defeat all bullies within the first section to open the gate on a wall, behind it sits a silver coin ready to be collected.<br>
@@ -943,6 +1045,9 @@ _Collect all 5 orange Star Pieces on floor 3 & the basement._
 ### Meat Locker
 <img height="25px" title="Gold Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Gold_padRight.png?raw=true">*The painting with a red border on the wall points at a spot, ground pound it and a silver coin will appear.* Hint: Don't the boxes seem a bit suspicious?<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/57%20-%20BA%20Meat%20Locker%20-%20Gold%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/57%20-%20BA%20Meat%20Locker%20-%20Gold%201.png?raw=true"></a>
+
+<img height="25px" title="Orange Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Orange_padRight.png?raw=true">Collect all boo tokens and the cage will explode, allowing you to collect the orange star piece inside.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/57%20-%20BA%20Meat%20Locker%20-%20Orange%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/57%20-%20BA%20Meat%20Locker%20-%20Orange%20SP%201.png?raw=true"></a>
 
 ### Laundry Room
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">Inside the "Toad" laundry detergent bottle at the start of the room.<br>
@@ -1013,7 +1118,10 @@ Missable: **!!MISSABLE!! Not required for any achievements.**
 _Defeat all enemies in The Laboratory of the Monstrous Mind without picking up a box._
 </pre></big>
 
-Note that you can get die as often as you'd like here, so in some ways this is just an endurance match. Depending on the emulator you might have luck remapping the controls if you're *really* struggling hard on this, or just rotate the controller itself in your hand. Both can work, I suppose.
+Note that you can get die as often as you'd like here, so in some ways this is just an endurance match. A useful trick for the Mr. I's is to run in a square, it's a lot easier on your brain instead of doing a circle (and probably failing twenty times).  
+Depending on the emulator you might have luck remapping the controls if you're *really* struggling hard on this, or just rotate the controller itself in your hand. Both can work, I suppose.
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (29:20)](https://youtu.be/JIQWJyMqWmk?t=1760)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576603.png">
 
@@ -1024,6 +1132,10 @@ _Find the Golden Goomba in the Observatory of the Monstrous Mind._
 
 Can be found on one of the wooden planks in the Observatory, it is the only wooden plank that stays until the end. NOTE: This can no longer be gotten once the Observatory is left.
 
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (34:22)](https://youtu.be/JIQWJyMqWmk?t=2062)
+
+If you missed this, there's an easy way to skip into the basement at the very start of the game, [see the Golden Password achievement](#area-4-basement).
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577019.png">
 
 <big><pre>
@@ -1032,6 +1144,8 @@ _Starting at The Mind Palace; reach The Laboratory, the Observatory and the carp
 </pre></big>
 
 Don't forget about the advanced camera controls! Hold R while using the C-Buttons to move the camera just slightly and use D-Pad Down to center the camera to one of the initial 8 positions. D-Pad Down should be used a good amount of time as most platforms are aligned to one of 8 initial directions.
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (31:17)](https://youtu.be/JIQWJyMqWmk?t=1877)
 
 **POINT OF NO RETURN UP AHEAD**
 This is the time to backtrack all Monstrous Manor collectables achievements. They're all listed below.
@@ -1053,6 +1167,12 @@ _Collect all 6 bronze/silver/gold coins and activate the blue coin switch in the
 _Collect all 5 purple Star Pieces in the Monstrous Mind._
 </pre></big>
 
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (14:56)](https://youtu.be/Nt61mHb_rQI?t=896)
+
+### Outside
+<img height="25px" title="Purple Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Purple_padRight.png?raw=true">**Requires the Art Gallery to be cleared.** On the starting platform inside some red goop.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/65%20-%20MI%20Outside%20-%20Purple%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/65%20-%20MI%20Outside%20-%20Purple%20SP%201.png?raw=true"></a>
+
 ### Art Gallery
 <img height="25px" title="Bronze Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze_padRight.png?raw=true">In the middle of the room, requires the room to be cleared and the red goop to be gone.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/66%20-%20MI%20Art%20Gallery%20-%20Bronze%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/66%20-%20MI%20Art%20Gallery%20-%20Bronze%201.png?raw=true"></a>
@@ -1062,6 +1182,10 @@ _Collect all 5 purple Star Pieces in the Monstrous Mind._
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/67%20-%20MI%20Outside%20-%20Silver%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/67%20-%20MI%20Outside%20-%20Silver%201.png?raw=true"></a>
 
 ### The Mind Palace
+<img height="25px" title="Purple Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Purple_padRight.png?raw=true">**Requires the Pixel Goomba Puzzle to be cleared.** Push down the big block from the narrow pathway above (can be reached through the door on the Dream Room's side). Once down, push the block around and ground pound the bricks in the ground. In order for the bricks to fully dissappear the block needs to be next to them, repeat until a red rabbit shows up. Get a key by catching the rabbit and open the cage nearby to receive the star piece inside.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/68%20-%20MI%20The%20Mind%20Palace%20-%20Purple%20SP%201-1.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/68%20-%20MI%20The%20Mind%20Palace%20-%20Purple%20SP%201-1.png?raw=true"></a>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/68%20-%20MI%20The%20Mind%20Palace%20-%20Purple%20SP%201-2.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/68%20-%20MI%20The%20Mind%20Palace%20-%20Purple%20SP%201-2.png?raw=true"></a>
+
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">Inside a platform near The Memory Hole entrance. Can easily be seen when standing at the exit of the palace and looking back.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/68%20-%20MI%20The%20Mind%20Palace%20-%20Silver%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/68%20-%20MI%20The%20Mind%20Palace%20-%20Silver%201.png?raw=true"></a>
 
@@ -1073,16 +1197,27 @@ _Collect all 5 purple Star Pieces in the Monstrous Mind._
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">**!!MISSABLE!! Not required for any achievements.** In the second dream scenario, on a narrow, snowy path besides the house.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/72%20-%20MI%20Dream%20Room%20-%20Silver%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/72%20-%20MI%20Dream%20Room%20-%20Silver%201.png?raw=true"></a>
 
-<img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">**Requires the Dream Room to be cleared.** Inside the house, jump into a Bowser painting and then jump up onto the next floor, walk through the wall and a silver coin will be there.<br>
+<img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">**Requires the Dream Room to be cleared.** Inside the house, jump into a Bowser painting and then wall jump up onto the next floor, walk through the wall and a silver coin will be there.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/72%20-%20MI%20Dream%20Room%20-%20Silver%202.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/72%20-%20MI%20Dream%20Room%20-%20Silver%202.png?raw=true"></a>
+
+<img height="25px" title="Purple Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Purple_padRight.png?raw=true">**Requires the Dream Room to be cleared.** Right after the previous silver coin, pass through another wall and the star piece will be there.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/72%20-%20MI%20Dream%20Room%20-%20Purple%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/72%20-%20MI%20Dream%20Room%20-%20Purple%20SP%201.png?raw=true"></a>
 
 ### Observatory
 <img height="25px" title="Golden Goomba" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Goomba_padRight.png?raw=true">**!!MISSABLE!!** A golden box can be seen on one of the wooden planks while the elevator goes up. It should still be there when the top is reached, it is however permanently gone once the room is cleared.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/74%20-%20MI%20Observatory%20-%20Goomba%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/74%20-%20MI%20Observatory%20-%20Goomba%201.png?raw=true"></a>
 
 ### The Memory Hole
+<img height="25px" title="Purple Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Purple_padRight.png?raw=true">Do another ice puzzle, woo!! Don't be shy, I know you're excited to do another one, no way you wouldn't be!<br>[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (1:59:43)](https://youtu.be/7Ym7vCCEi4Y?t=7069) (not by me, you won't catch me doing this willingly again anytime soon lmao<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/75%20-%20MI%20The%20Memory%20Hole%20-%20Purple%20SP%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/75%20-%20MI%20The%20Memory%20Hole%20-%20Purple%20SP%201.png?raw=true"></a>
+
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">On the ceiling fan in the memory of the Morning Room.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/75%20-%20MI%20The%20Memory%20Hole%20-%20Silver%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/75%20-%20MI%20The%20Memory%20Hole%20-%20Silver%201.png?raw=true"></a>
+
+### Outside
+<img height="25px" title="Purple Star Piece" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/StarPiece_Purple_padRight.png?raw=true">In the final outside section. During the carpet ride, jump off to grab a key. If you're fast enough you can catch the carpet again without having to jump down and wait for it to respawn! The cage with a purple star piece in it awaits at the end of the carpet ride, use the key to open it.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/76%20-%20MI%20Outside%20-%20Purple%20SP%201-1.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/76%20-%20MI%20Outside%20-%20Purple%20SP%201-1.png?raw=true"></a>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/76%20-%20MI%20Outside%20-%20Purple%20SP%201-2.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/76%20-%20MI%20Outside%20-%20Purple%20SP%201-2.png?raw=true"></a>
 
 # Finale
 
@@ -1101,6 +1236,10 @@ _Defeat the final boss while using no more than 4 cages._
 </pre></big>
 
 When you got a cage in your hand, jump around as much as possible while staying away from the boss. The cages have a bigger range than the boss' attack. Additionally, the cages *don't* have a time limit, they stay depending on how much damage they did so take your time and don't rush it.
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (34:29)](https://youtu.be/JIQWJyMqWmk?t=2069)
+
+If you missed this, there's an easy way to skip into the basement at the very start of the game, [see the Golden Password achievement](#area-4-basement).
 
 # Mario's Manor
 Once you beat the game Professor T. builds a new manor with all the money Mario has collected throughout the adventure. You will also be ranked based on the very same merit. More interesting than that though, depending on which rank you get you'll get more or less features in the manor you receive. Want a Sound Test? Better reach rank C then because you won't get it below that!
@@ -1144,6 +1283,8 @@ _Reach at least rank E (5000 coins or more) and write something down in Mario's 
 
 Read the diary in the Living Room and write something down. Wanna know what Mario wrote down? Who knows, probably thinking about what Luigi's up to, as usual.
 
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (40:40)](https://youtu.be/JIQWJyMqWmk?t=2440)
+
 ### Rank D (7'500 coins or more)
 The professor is proud, you've done it! He could've done more with more coins but it is officially a manor now! The Hallway now goes all the way around (no staircases just yet though) and both rooms from before have been expanded! The kitchen now includes a puzzle and the Living Room has a new minigame! The well-worn "How to be a good person" book is also finally here, not that you needed that though. Seriously, you didn't collect more coins just for that, right?
 
@@ -1157,6 +1298,8 @@ _Reach at least rank D (7'500 coins or more) and clear the kitchen puzzle in Mar
 
 Not too hard, just push all 3 cubes to the end and the fridge will open! What's inside the fridge you ask? Finish the puzzle and you'll see! Or the camera clipped through and you already saw it, ah well.
 
+[YouTube (40:55)](https://youtu.be/JIQWJyMqWmk?t=2455)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577022.png">
 
 <big><pre>
@@ -1165,6 +1308,8 @@ _Reach at least rank D (7'500 coins or more) and get at least 10 points in the T
 </pre></big>
 
 This ones tricky! Either do a screenshot or, and this is more fun, write down the numbers in order on a notepad. Pay attention to at least two numbers at the end and, ideally, write those down too so you can figure out where each number is. Once you got that it's just patience and not screwing up, just like everything else in live.
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (43:06)](https://youtu.be/JIQWJyMqWmk?t=2586)
 
 ### Rank C (10'000 coins or more)
 A full Lounge got built! It includes a full Sound Test and a giant Gold Mario statue, have fun climbing it!
@@ -1179,6 +1324,8 @@ _Reach at least rank C (10'000 coins or more) and stand atop the big statue in t
 Climb the statue all the way to the top. On the swings it's best to hold back a little to not overshoot it. Once on the final set of books, double jumps with a kick are the safest by far.  
 If you reached Rank A as well, try going to the basement and hitting the switch. Maybe it'll make it easier, or maybe it's more difficult for you but it's worth a shot!
 
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (55:55)](https://youtu.be/JIQWJyMqWmk?t=3355)
+
 ### Rank B (12'000 coins or more)
 A new minigame can be found in the newly added Entertainment Room.
 
@@ -1189,7 +1336,13 @@ A new minigame can be found in the newly added Entertainment Room.
 _Reach at least rank B (12'000 coins or more) and get at least 250 points in the Shooting Gallery minigame found in the Entertainment Room._
 </pre></big>
 
-Once again, the aim isn't too accurate but you'll get used to it after a couple tries. Just watch out as this time points will be removed for each hit taken! So don't ignore any Snifits when you see them!
+Once again, the aim isn't too accurate but you'll get used to it after a couple tries. Just watch out as this time 10 points will be removed for each hit taken! So don't ignore any Snifits when you see them!  
+Also of note is that each enemy gives a different amount of points:
+- Goomba: 1 point
+- Snifit: 3 points
+- Shy Guy: 5 points
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (56:30)](https://youtu.be/JIQWJyMqWmk?t=3390)
 
 ### Rank A (13'500 coins or more)
 A brand new basement with another new minigame and wait, is that a gravity switch over there?!
@@ -1203,6 +1356,8 @@ _Reach at least rank A (13'500 coins or more) and get at least 30 points in the 
 
 Make careful jumps while running away as any ledge-grab can be your last.
 
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (58:44)](https://youtu.be/JIQWJyMqWmk?t=3524)
+
 ### Rank S (15'000 coins or more)
 The professor is proud and pulled all the stops this time! And with it you finally get a place to sleep with the upstairs bedroom, it's got a light switch and even a closet to hide in when Bowser's here! Wait, you're not Toad, you don't need to do that...
 
@@ -1214,6 +1369,8 @@ _Reach at least Rank S (15'000 coins or more) and change your costume in the bed
 </pre></big>
 
 Use the door in the upstairs bedroom to change your costume. Wonder what kinda closet that is to get you *that*.
+
+[<img width="20px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/YT_padTopRight.png?raw=true" />YouTube Video (59:26)](https://youtu.be/JIQWJyMqWmk?t=3566)
 
 ### Rank S+ (17'500 coins or more)
 The final rank! Unfortunately there's nothing different here aside from it just *feeling* better. Maybe the professor's smile is a bit bigger than before, or maybe I just imagined that.
