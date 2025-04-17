@@ -21,3 +21,5 @@ Poison Area (14)
 ***
 
 White Wall (12)
+
+![White Wall](https://github.com/user-attachments/assets/fef1fdcd-d14d-42ec-9c78-fbd4a5580132)
