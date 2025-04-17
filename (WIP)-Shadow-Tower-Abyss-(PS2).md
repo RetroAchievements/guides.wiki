@@ -11,3 +11,5 @@ Shrine Below the Forest (11)
 Insect Area (10)
 
 ![Insect Area](https://github.com/user-attachments/assets/d42fffcd-4805-4fb7-a9e7-6f36775ba1fb)
+
+Poison Area (14)
