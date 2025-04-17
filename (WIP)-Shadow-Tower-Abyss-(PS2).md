@@ -1,0 +1,11 @@
+![cover](https://github.com/user-attachments/assets/502f8622-d60c-443e-bd19-5f6b276574f7)
+
+### Cune (クーン) farming
+
+Shrine Below the Forest (11)
+
+![Shrine under the forest](https://github.com/user-attachments/assets/3435bd7a-d055-4ae4-a59d-dd57606a15bd)
+
+***
+
+Insect Area (10)
