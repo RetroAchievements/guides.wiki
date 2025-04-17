@@ -34,7 +34,7 @@ I've written this guide to be thorough (maybe a little too thorough in some part
 * Ms. Mowz is often considered the worst partner in the game. Combat-wise, that might well be true, but her overworld ability is incredibly valuable for completing the "collect all items' achievements. I would recommend getting her as early as possible, and using her ability as often as you can to save a lot of backtracking in the long run.
 * Make sure to save before bosses. Most bosses in this set have an extra challenge as a missable achievement
 * [Mario Wiki](https://www.mariowiki.com/) is a very useful resource for this run. They have detailed enemy data, badge data and, most importantly, detailed data on items and hidden items in each area.
-* [This checklist](https://docs.google.com/spreadsheets/d/1xIBSqebqr8FeI9BdnVj_nQkNBOCFC09ivJfd06O4a8A/edit?gid=436387290#gid=436387290) is very useful for keeping track of recipes and what you need to make them. The other tabs may be useful too. When making a copy, make sure you change the folder to your own drive, otherwise it will say you don't have permission.
+* [This checklist](https://docs.google.com/spreadsheets/d/1_5Ll4TNy8cRysFINZpK6aMZFW4gFe-Nwsu-0yNGExUA/edit?usp=sharing) by Rytsuko is very useful for keeping track of recipes and what you need to make them. The other tabs may be useful too. When making a copy, make sure you change the folder to your own drive, otherwise it will say you don't have permission.
 * If you haven't played this game before, I think a lot of the fun comes from trying different things and coming up with strategies yourself, but I can give a few pointers if you're completely lost. A good basic strategy is to buff attack through badges or moves like Power Lift (after Chapter 3) and then use Power Bounce and/or Goombella's Multibonk to inflict massive damage. This will get you through most, if not all, boss encounters in the game.
 * As for badges, the beauty of the system is that it is so customizable and you can change things on the fly, so you can tailor your build for specific fights, or go with a general set that does well against everything. I personally like to go with a jump build, including Jumpman, Power Bounce, Multibounce, Power Jump, Spike Shield, and various attack-boosting badges. For jumps, any attack bonus is applied to each individual hit of the jump, meaning you typically get twice the bang for your BP (and meaning that Power Bounce is absolutely bonkers). I'm also partial to the Flower Saver badge, available from Dazzle. -1 FP for each move doesn't sound like much, but there are many moves that cost 2 FP (Power Smash, Multibounce) and many that cost 3 FP (Power Bounce), and effectively cutting their cost in half or by a third is a godsend. Finally, the Quick Change badge, also available from Dazzle, has a steep 7 BP cost, but it is (in my opinion) absolutely worth it. Being able to switch partners without using a turn opens up so many options, like being able to put away an injured partner or bringing out a partner who does well against specific enemies. Of course, this is all my personal opinion - there are infinite viable builds, so feel free to experiment and figure out what works for you.
 * The missable boss challenges may have different ideal (or required) badge setups or strategies. In that case, I will comment on it in the achievement guide.
@@ -904,13 +904,13 @@ In the second half of the fight, as 14ausher recommends in the comments, you're 
 * Goombella's Rally Wink is a great option if your partner doesn't need to do anything else and you want to have Mario attack again.
 * Occasionally, the Shadow Queen will Charge, doubling the power of her next attack. You may want to use Vivian's Veil to avoid it, but honestly that causes more problems that it solves. It will likely waste a Power Lift tick if you have it up, the hands might spawn again after, meaning possibly more damage than if you just decided to tank it, and because the move takes up 1 Mario turn and 1 partner turn, it robs you of some attack tempo that is crucial to finishing the fight fast. And because the Shadow Queen is spending a turn adding 7 to her attack anyways, it's effectively the same as her choosing to attack 2 turns in a row. What I might recommend instead is (assuming Mario has more than 28 Hp to tank it) having Flurrie use Dodgy Fog, which will grant a 50% chance to dodge the attack anyway, and will last for 4 turns, meaning you will likely dodge at least 1 more attack.
 * You might want to consider using Dodgy Fog in general - 4 turns of 50% chance to dodge is a decent investment for 1 partner turn. Even better, if you put away a partner with a Power Lift boost, they will still have the boost when you swap them back in, so you don't have to worry about an opportunity cost.
-* Occasionally, the Shadow Queen will use a breath attack. If it's green, it has a chance to Poison, which isn't too bad, all things considered. If it's pink, if has a chance to Confuse, which can be pretty bad, at it can cause Mario to attack hsi partner, or vice versa. If it's blue, it has a chance to inflict the Allergic status effect, which outside of giving you an [achievement](https://retroachievements.org/achievement/430309) is pretty bad for our purposes (You can also get this achievement from eating Space Food, so don't feel like you need to get it here). If Mario is Allergic, he will be immune to all status changes, good or bad. This means that Power Lift and Dodgy Fog (among other moves and items) will be useless, so don't waste a turn on them. Fortunately, it won't cancel out existing status effects. You'll know that Allergic has been inflicted if you see the confusing message "Status hasn't changed!" or if you see the red NO sign flashing next to Mario. Sweet Treat/Feast will cure all status effects, so use one of those, especially if you get Confused.
+* Occasionally, the Shadow Queen will use a breath attack. If it's green, it has a chance to Poison, which isn't too bad, all things considered. If it's pink, if has a chance to Confuse, which can be pretty bad, at it can cause Mario to attack his partner, or vice versa. If it's blue, it has a chance to inflict the Allergic status effect, which outside of giving you an [achievement](https://retroachievements.org/achievement/430309) is pretty bad for our purposes (You can also get this achievement from eating Space Food, so don't feel like you need to get it here). If Mario is Allergic, he will be immune to all status changes, good or bad. This means that Power Lift and Dodgy Fog (among other moves and items) will be useless, so don't waste a turn on them. Fortunately, it won't cancel out existing status effects. You'll know that Allergic has been inflicted if you see the confusing message "Status hasn't changed!" or if you see the red NO sign flashing next to Mario. Sweet Treat/Feast will cure all status effects, so use one of those, especially if you get Confused.
 * You'll probably want to bring along a few Life Shrooms. Do note that they will leave Mario with 10 HP when resurrecting him, so if he's hit by multiple attacks in one turn he might burn through them all. If you're good about keeping your health up, hopefully you won't get into that situation.
 * If you're having trouble, do note that despite the threatening music, you can make the long trip back to Rogueport if you need to resupply (or buy Double Pain if you forgot). Grodus will patiently wait for you to return before he realizes his life's goal of summoning the Shadow Queen. What a considerate guy!
 * Chet Rippo in the Rogueport Underground can respec your stats if you feel like that's necessary.
 * If all else fails, the Peril Strat is always an option. You can buy unlimited Power Rush Ps from the Pianta Parlor (if you have the Gold Card), meaning for 1 BP you can raise your partner's attack by 2. If you stack enough of them and use Peril Yoshi's Stampede, the Shadow Queen won't stand a chance. Getting into Peril after the full heal halfway through is the tricky part, though. The easiest way is to use a Trial Stew. Note that his will also decrease your FP to 0, so you should probably Double Dip an FP-restoring item too. Also, right after using it, you should use Yoshi's turn to swap out instead of attacking, so he isn't vulnerable to attack.
 * If you've completed the Pit of 100 Trials, you could potentially use the Return Postage badge. It's still probably not worth the 7 BP, but it could be funny.
-* Hilariously, because the Poison Mushroom Bingo takes away half of your health, getting one with Double Pain equipped will kill Mario instantly. If you're going to get one, try your best to time **not** getting it (which is theoretically easer than getting it, I guess), unless you want to burn a Life Shroom and leave Mario in a bad position.
+* Hilariously, because the Poison Mushroom Bingo takes away half of your health, getting one with Double Pain equipped will kill Mario instantly. If you're going to get one, try your best to time **not** getting it (which is theoretically easier than getting it, I guess), unless you want to burn a Life Shroom and leave Mario in a bad position.
 
 
 ## Step 2: Pit of 100 Trials | **Total points: 125**
@@ -1016,7 +1016,7 @@ Bonetail is probably the hardest single fight in the game (Unless you fight the 
 
 As I said earlier, you'll probably want to change your badge setup before you fight Bonetail. Here are my notes:
 
-* **WHHATEVER YOU DO, DO NOT EQUIP ANY DANGER BADGES. DO NOT EQUIP CLOSE CALL. DO NOT EQUIP LAST STAND. DON'T EVEN THINK ABOUT MEGA RUSH P. IN FACT, GO TO YOUR BADGE SCREEN RIGHT NOW, PRESS Z, AND SORT BY BP USED. THIS WILL GROUP ALL OF YOUR DANGER BADGES TOGETHER. AVOID THIS AREA. ERASE THIS AREA FROM YOUR MIND. THIS AREA DOES NOT EXIST TO YOU.**
+* **WHATEVER YOU DO, DO NOT EQUIP ANY DANGER BADGES. DO NOT EQUIP CLOSE CALL. DO NOT EQUIP LAST STAND. DON'T EVEN THINK ABOUT MEGA RUSH P. IN FACT, GO TO YOUR BADGE SCREEN RIGHT NOW, PRESS Z, AND SORT BY BP USED. THIS WILL GROUP ALL OF YOUR DANGER BADGES TOGETHER. AVOID THIS AREA. ERASE THIS AREA FROM YOUR MIND. THIS AREA DOES NOT EXIST TO YOU.**
 * You can now unequip Heart Finder and Flower Finder to free up some BP. You can also unequip Spike Shield and Ice Power if you still have them on. Multibounce can also come off, although I would definitely keep Power Bounce. Bonetail is completely immune to all status effects except Burn, so if you have any status attacks, those should come off. Zap Tap can come off too, since Bonetail will not be making contact with Mario with the strategy below.
 * Use your newly-found BP to equip power-boosting badges. Defense badges won't be too useful - the strategy below means that Mario will only be hit by Bonetail's fire breath, which pierces Defense anyways. 
 * Feeling Fine might also be a good option (despite the description, it makes you immune to almost every status - the notable exceptions being burn and freeze), although Guarding produces the same effect.
@@ -1303,65 +1303,498 @@ To earn this, you'll need to obtain at least 1 copy of every badge in the game. 
 _Cook every recipe in the game._
 </pre></big>
 
-This one's going to be a grind. I recommend speedup, and having the Bump Attack badge (Floor 80 of the Pit) before you run around to collect ingredients. Note that you need to actually cook the dishes, finding them some other way doesn't count. I can highly recommend [this Completionist Checklist](https://docs.google.com/spreadsheets/d/1xIBSqebqr8FeI9BdnVj_nQkNBOCFC09ivJfd06O4a8A/edit?gid=910108171#gid=910108171) to keep track of what you've cooked and what ingredients you need to get still. When you make a copy, make sure that you change the folder to your own Drive, otherwise it will say you don't have permission. Also, when you're filling it out for the first time, you can sort the in-game Journal alphabetically to make it easier.
+This one's going to be a grind. I recommend speedup, and having the Bump Attack badge (Floor 80 of the Pit) before you run around to collect ingredients. Note that you need to actually cook the dishes, finding them some other way doesn't count. I can highly recommend [this Completionist Checklist](https://docs.google.com/spreadsheets/d/1_5Ll4TNy8cRysFINZpK6aMZFW4gFe-Nwsu-0yNGExUA/edit?usp=sharing) to keep track of what you've cooked and what ingredients you need to get still. When you make a copy, make sure that you change the folder to your own Drive, otherwise it will say you don't have permission. Also, when you're filling it out for the first time, you can sort the in-game Journal alphabetically to make it easier.
 
-Here's a list of all the ingredients you need, where to get them, and approximately how many you'll need, depending on what recipes you use. Make sure you look at the spreadsheet to see what you specifically need.
+User blueYOSHMIN has created [an excellent guide](https://gist.githubusercontent.com/blueYOSHI9000/5a54b45c4c9271a9a1b7732001d20fb2/raw/321346e173b58eb905dc8e2cf534ee63c1e6e97d/PMTTYD_Cooking_Guide.txt) for cooking all the recipes in the most efficient manner possible. I've also reproduced in in Markdown below, if you'd prefer.
 
-Things you can buy in Rogueport:
+<details>
+  <summary>
+    blueYOSHMIN's Recipe Guide
+  </summary>
+  
+  
 
-* 14 Cake Mix, from the Pianta Parlor (including 1 for a Trouble)
-* 2 Dried Shroom, from the West Rogueport shop.
-* 4 Fire Flower, from the Rogueport Square Shop
-* 7 Honey Syrup, from the Rogueport Square shop
-* 4 Jammin' Jelly, from the Rogueport Underground shop. They're kinda steep, though, so hopefully you have some left over. The Pianta Parlor also sells them.
-* 2 Life Shroom, from the West Rogueport shop (including 1 for a Trouble)
-* 8 Mushroom, from Rogueport Square shop, including 1 to cook Space Food (you can use any healing item).
-* 3 Slow Shroom, from the Rogueport Underground Shop.
-* 3 Super Shroom, from the West Rogueport shop.
-* 4 Ultra Shroom, from the Rogueport Underground shop. They're kinda steep, though, so hopefully you have some left over. The Pianta Parlor also sells them.
-* 1 Volt Shroom (not listed under Electro Pop in the spreadsheet), from the West Rogueport shop
+#### Prerequisites 
+
+This guide expects you to have:
+* 4 Ultra Shrooms stored
+* 4 Jammin Jellies stored
+* 2 Whacka Bumps (either stored or still possible to get as you can only get 8 on the GCN version)
+* either 8 free slots for storing items OR the Strange Sack for an inventory space of 20 (which otherwise isn't required for the guide)
+* 66 Pianta Tokens
+* ~200 coins, I think?
+* ~2h worth of time
 
 
-Things you can buy at other Shops:
+#### Q&A
+Q: What's the point of the guide? / What do I gain from following this?
 
-* 6 Courage Shells (including 5 for a Trouble), sold in Petalburg
-* 3 Hot Sauce, bought in Glitzville after the "Securty code..." Trouble post-Chapter 6. You'll need to make 2 Inky Sauces.
-* 3 Ice Storm, bought in the Great Tree, Keelhaul Key, or Fahr Outpost.
-* 5 Fresh Pasta, bought for 50 coins in Poshley Heights. If you wanted to save some money, you could cook Spaghetti and Koopasta, then add the Inky Sauce to the Spaghetti and the Hot Sauce to the Koopasta, saving you from having to buy 2 Fresh Pasta.
-* 5 Maple Syrup, bought in Twilight Town, the Excess Express, or Fahr Outpost.
-* 1 Point Swap, bought in Glitzville.
-* 1 Ruin Powder, bought in Fahr Outpost.
-* 1 Shooting Star, bought in Fahr Outpost.
+A: Mostly to reduce backtracking as much as possible, because of this no area is ever visited more than once and Fahr Outpost is completely skipped!
 
-Ingredients you have to find elsewhere:
+Q: Can I do this before getting the Strange Sack?
 
-* 2 Coconut, found on Keelhaul Key.
-* 1 Dried Bouquet, from Bub-ulber in Petalburg after the "The Food I want." Trouble post-Chapter 3.
-* 4-6 Golden Leaf (including 1 for a Trouble), found in Creepy Steeple.
-* 1-2 Horsetail, found in Petal Meadows.
-* 3-4 Keel Mango (including 1 for a Trouble), found on Keelhaul Key after Chapter 5.
-* 5 Mystic Egg (including 1 for a Trouble), found by talking to Petuni in the Great Tree. You'll need to leave the area and come back to reset her.
-* 1-3 Peachy Peach, found by staying at the Inn in Twilight Town.
-* 6-7 Turtley Leaf, found outside Mayor Kroop's house in Petalburg.
-* 1 Whacka Bump, found by whacking Whacka on Keelhaul Key. If you don't have any left, you'll have to use another recipe for the Zess Deluxe.
- 
-Zess T recipes:
+A: Yes, the entire guide is made for an inventory space of 10.
 
-* 1 Coconut Bomb (Coconut + Fire Flower)
-* 1 Couple's Cake (Snow Bunny + Spicy Soup)
-* 1 Egg Bomb (Mystic Egg + Fire FLower)
-* 2 Inky Sauce (Hot Sauce + Turtley Leaf)
-* 1 Mango Delight (Keel Mango + Cake Mix)
-* 1 Mousse Cake, for a Trouble (Cake Mix)
-* 1 Poison Shroom (Slow Shroom + Point Swap)
-* 1 Shroom Fry (Mushroom), or a Shroom Roast or Shroom Steak, if you prefer.
-* 1 Snow Bunny (Ice Storm + Golden Leaf)
-* 1 Spicy Soup (Fire Flower)
-* 1 Zess Dinner (Mushroom + Horsetail), or Zess Deluxe or Zess Special if you prefer.
 
-And finally, you'll need to make a Mistake using anything that doesn't count as a valid Recipe. 
+Q: I don't have enough Ultra Shrooms/Jammin Jellies, what do?
 
-Make sure you hang onto something you cook if it's in the Zess T recipes section above, otherwise it can be sold or used. Note that this list assumes you use the recipes linked in the spreadsheet, and that you don't need/want to make extra of anything except for the Inky Sauce (you'll need 2).
+A: Ultra Shrooms & Jammin Jellies can be gotten for 120 coins each from Charlieton, for 200 each in the Deepdown Depot or for 67 Piantas (80 in remake) in the Pianta Parlor.
+   Up to you how you get them, but they're only required late into the guide so if you're missing some you can check in with Charlieton every now and then throughout the guide.
+
+Q: I don't have 2 Whacka Bumps, what do?
+
+A: If you don't have them, here's the alternative recipes:
+* Zess Special:  Fresh Pasta + Mushroom
+* Zess Deluxe: Ultra Shroom + Fresh Pasta
+
+The guide doesn't mention the alternatives so either do them now or afterwards.
+
+
+
+
+#### List of recipes
+
+This only lists the (imo) ideal recipe, you can check Mariowiki for the rest: https://www.mariowiki.com/List_of_recipes_in_Paper_Mario:_The_Thousand-Year_Door
+
+Note that the switch remake shifts all entries after the remake-exclusive Hottest Dog (#20), the list here uses the GameCube numbers so beware when playing on the remake.
+
+The $ column does NOT include the price for Ultra Shrooms, Jammin Jellies & Zess T. creations since the guide expects you to have those already.
+It also doesn't count the Piantas required for the Casino.
+
+Most places listed are for the store in that area. Rogueport stores are directly mentioned (Bazaar (found on the square), Westside, Deepdown, Casino & Charlie (also on the square)).
+
+
+| N° | Recipe Name     | $  | Places to visit     | Recipe                       |
+|----|-----------------|----|---------------------|------------------------------|
+| 1  | Mushroom Fry    | 5  | Bazaar              | Mushroom                     |
+| 2  | Mushroom Roast  | 15 | Deepdown            | Slow Mushroom                |
+| 3  | Mushroom Steak  | 52 | Westside            | Life Shroom + Dried Shroom   |
+| 4  | Honey Mushroom  | 10 | Bazaar              | Mushroom + Honey Syrup       |
+| 5  | Maple Mushroom  | 25 | Bazaar & Twilight   | Mushroom + Maple Syrup       |
+| 6  | Jelly Mushroom  | 5  | Bazaar              | Mushroom + Jammin Jelly      |
+| 7  | Honey Super     |    | Westside & Bazaar   | Super Shroom + Honey Syrup   |
+| 8  | Maple Super     |    | Westside & Twilight | Super Shroom + Maple Syrup   |
+| 9  | Jelly Super     |    | Westside            | Super Shroom + Jammin Jelly  |
+| 10 | Honey Ultra     |    | Bazaar              | Ultra Shroom + Honey Syrup   |
+| 11 | Maple Ultra     |    | Twilight            | Ultra Shroom + Maple Syrup   |
+| 12 | Jelly Ultra     |    |                     | Ultra Shroom + Jammin Jelly  |
+| 13 | Zess Dinner     | 30 | Westside & Bazaar   | Super Shroom + Fire Flower   |
+| 14 | Zess Special    |    | Keelhaul            | Whacka Bump                  |
+| 15 | Zess Deluxe     |    | Keelhaul & Twilight | Whacka Bump + Golden Leaf    |
+| 16 | Spaghetti       | 50 | Poshley             | Fresh Pasta                  |
+| 17 | Koopasta        |    | Meadows             | Spaghetti + Turtley Leaf     |
+| 18 | Spicy Pasta     | 10 | Glitz               | Koopasta + Hot Sauce         |
+| 19 | Ink Pasta       |    |                     | Spicy Pasta + Inky Sauce     |
+| 20 | Spicy Soup      | 10 | Bazaar              | Fire Flower                  |
+| 21 | Fried Egg       |    | Big Tree            | Mystic Egg                   |
+| 22 | Omelette Meal   |    | Big Tree & Bazaar   | Mystic Egg + Mushroom        |
+| 23 | Koopa Bun       |    | Keelhaul & Meadows  | Keel Mango + Turtley Leaf    |
+| 24 | Healthy Salad   |    | Meadows             | Turtley Leaf + Horsetail     |
+| 25 | Meteor Meal     | 36 | Charlie             | Mushroom Fry + Shooting Star |
+| 26 | Couples Cake    |    |                     | Snow Bunny + Spicy Soup      |
+| 27 | Mousse Cake     |    | Casino              | Cake Mix                     |
+| 28 | Mushroom Cake   | 5  | Bazaar              | Mushroom + Cake Mix          |
+| 29 | Choco Cake      |    |                     | Mousse Cake + Inky Sauce     |
+| 30 | Heartful Cake   | 5  | Twi. Inn&Northwinds | Peachy Peach + Ruin Powder   |
+| 31 | Fruit Parfait   | 10 | Twi. Inn & Bazaar   | Peachy Peach + Honey Syrup   |
+| 32 | Mango Delight   |    | Keelhaul & Casino   | Keel Mango + Cake Mix        |
+| 33 | Love Pudding    |    | Big Tree            | Mystic Egg + Mango Delight   |
+| 34 | Zess Cookie     | 15 | Casino & Deepdown   | Cake Mix + Gradual Syrup     |
+| 35 | Mushroom Crepe  |    | Casino              | Ultra Shroom + Cake Mix      |
+| 36 | Peach Tart      |    | Twi. Inn & Casino   | Peachy Peach + Cake Mix      |
+| 37 | Koopa Tea       |    | Meadows             | Turtley Leaf                 |
+| 38 | Zess Tea        |    | Twilight            | Golden Leaf                  |
+| 39 | Mushroom Broth  | 15 | Meadows & Deepdown  | Turtley Leaf + Slow Mushroom |
+| 40 | Fresh Juice     | 5  | Bazaar              | Honey Syrup                  |
+| 41 | Inky Sauce      | 3  | Glitz & Bazaar      | Hot Sauce + Tasty Tonic      |
+| 42 | Icicle Pop      | 18 | Bazaar & Keelhaul   | Honey Syrup + Ice Storm      |
+| 43 | Zess Frappe     | 35 | Keelhaul & Twilight | Ice Storm + Maple Syrup      |
+| 44 | Snow Bunny      | 15 | Keelhaul & Twilight | Ice Storm + Golden Leaf      |
+| 45 | Coco Candy      |    | Casino & Keelhaul   | Cake Mix + Coconut           |
+| 46 | Honey Candy     | 5  | Casino & Bazaar     | Cake Mix + Honey Syrup       |
+| 47 | Jelly Candy     |    | Casino              | Cake Mix + Jammin Jelly      |
+| 48 | Electro Pop     | 10 | Casino & Westside   | Cake Mix + Volt Shroom       |
+| 49 | Fire Pop        | 10 | Casino & Bazaar     | Cake Mix + Fire Flower       |
+| 50 | Space Food      | 10 | Glitz -> Bub-Ulber  | Dried Bouquet + Mushroom     |
+| 51 | Poison Mushroom | 20 | Glitz & Deepdown    | Point Swap + Slow Mushroom   |
+| 52 | Trial Stew      |    |                     | Poison Shroom + Couples Cake |
+| 53 | Courage Meal    | 5  | Meadows             | Courage Shell + Zess Dinner  |
+| 54 | Coconut Bomb    | 10 | Keelhaul & Bazaar   | Coconut + Fire Flower        |
+| 55 | Egg Bomb        | 10 | Big Tree & Bazaar   | Mystic Egg + Fire Flower     |
+| 56 | Zess Dynamite   |    |                     | Coconut Bomb + Egg Bomb      |
+| 57 | Mistake         | 3  | Bazaar              | Tasty Tonic                  |
+
+
+
+
+
+#### Guide 
+
+
+##### How to read
+* Place is mentioned first, then a list of things to do is listed.
+* Lines starting with :moneybag: / :gift: are things to get (:moneybag: for items to buy, :gift: for items found on the field).
+* Lines starting with :heavy_dollar_sign: are things to sell. Note: you can keep items intead of selling of course.
+* Lines starting with :outbox_tray: are things to store, and lines starting with :inbox_tray: are things to retrieve from storage.
+* Lines starting with :fork_and_knife: are things to cook.
+* Lines starting with :information_source: are infos to tell you what you should have right now, just to double check when unsure.
+
+**IMPORTANT: When the guide says to sell all previous Zess T. results, make sure NOT to sell ingredients. This is only about already cooked stuff.**
+
+
+
+##### Keelhaul Trip 
+
+Keelhaul Key:
+* :gift: Whacka Bump x2
+* :gift: Keel Mango x2
+* :gift: Coconut x2
+<br>
+
+* :outbox_tray: store Keel Mango
+<br>
+
+* :moneybag: Honey Syrup
+* :moneybag: Fire Flower
+* :moneybag: Ice Storm x3
+<br>
+
+* :outbox_tray: store Ice Storm x2
+<br>
+
+Casino:
+* :moneybag: Cake Mix x2
+<br>
+
+Zess T.:
+* :fork_and_knife: Zess Special: Whacka Bump
+* :fork_and_knife: Mango Delight: Keel Mango + Cake Mix
+* :fork_and_knife: Icicle Pop: Honey Syrup + Ice Storm
+* :fork_and_knife: Coco Candy: Cake Mix + Coconut
+* :fork_and_knife: Coconut Bomb: Coconut + Fire Flower
+<br>
+
+##### Twilight Trip 
+
+Twilight Town:
+* :outbox_tray: store Coconut Bomb
+* :outbox_tray: store Mango Delight
+* :heavy_dollar_sign: sell all other previous Zess T. results
+<br>
+
+* :information_source: Inventory: 1, Whacka Bump
+* :information_source: Stored: 5, Keel Mango & Ice Storm x2 & Coconut Bomb & Mango Delight
+<br>
+
+* :gift: Golden Leaf x4 (Creepy Steeple)
+<br>
+
+* :moneybag: Spite Pouch
+* :moneybag: Maple Syrup
+<br>
+
+* :inbox_tray: take out Ice Storm x2
+* :outbox_tray: store Golden Leaf
+* :outbox_tray: store Spite Pouch
+<br>
+
+* :gift: Peachy Peach x3 (Twilight Inn)
+<br>
+
+Zess T.:
+* :fork_and_knife: Zess Tea: Golden Leaf
+* :fork_and_knife: Zess Deluxe: Whacka Bump + Golden Leaf
+* :fork_and_knife: Zess Frappe: Ice Storm + Maple Syrup
+* :fork_and_knife: Snow Bunny: Ice Storm + Golden Leaf
+<br>
+
+Bazaar:
+* :outbox_tray: store Snow Bunny
+* :heavy_dollar_sign: sell all other previous Zess T. results
+* :moneybag: Honey Syrup
+<br>
+
+Casino:
+* :moneybag: Cake Mix
+<br>
+
+Zess T.:
+* :fork_and_knife: Fruit Parfait: Peachy Peach + Honey Syrup
+* :fork_and_knife: Peach Tart: Peachy Peach + Cake Mix
+<br>
+
+
+##### Glitzville Trip 
+
+Glitzville:
+* :moneybag: Hot Sauce x3
+* :moneybag: Hot Dog
+<br>
+
+* :heavy_dollar_sign: sell all previous Zess T. results
+* :outbox_tray: store Hot Sauce
+* :outbox_tray: store Hot Dog
+* :inbox_tray: take out Spite Pouch
+<br>
+
+* :moneybag: Point Swap x2
+<br>
+
+* :information_source: Inventory: 6 , Peachy Peach & Hot Sauce x2 & Spite Pouch & Point Swap x2 
+* :information_source: Stored: 7, Keel Mango & Coconut Bomb & Mango Delight & Golden Leaf & Snow Bunny & Hot Sauce & Hot Dog
+<br>
+
+Bazaar:
+* :moneybag: Tasty Tonic x2
+
+
+Zess T.:
+* :fork_and_knife: Ruin Powder: Spite Pouch + Point Swap
+* :fork_and_knife: Heartful Cake: Peachy Peach + Ruin Powder
+* :fork_and_knife: Inky Sauce: Hot Sauce + Tasty Tonic
+* :fork_and_knife: Inky Sauce: Hot Sauce + Tasty Tonic
+
+
+
+##### Deepdown Trip
+
+Deepdown Store:
+* :heavy_dollar_sign: sell Heartful Cake
+* :outbox_tray: store Inky Sauce
+<br>
+
+* :moneybag: Slow Mushroom x3
+* :moneybag: Gradual Syrup
+<br>
+
+* :information_source: Inventory: 6, Point Swap & Inky Sauce & Slow Mushroom x3 & Gradual Syrup
+* :information_source: Stored: 8, Keel Mango & Coconut Bomb & Mango Delight & Golden Leaf & Snow Bunny & Hot Sauce & Hot Dog & Inky Sauce
+<br>
+
+Casino:
+* :moneybag: Cake Mix x2
+
+
+Bazaar
+* :moneybag: Fire Flower
+* :inbox_tray: take out Snow Bunny
+
+
+Zess T.:
+* :fork_and_knife: Spicy Soup: Fire Flower
+* :fork_and_knife: Mousse Cake: Cake Mix
+* :fork_and_knife: Mushroom Roast: Slow Mushroom
+* :fork_and_knife: Choco Cake: Mousse Cake + Inky Sauce
+* :fork_and_knife: Couples Cake: Snow Bunny + Spicy Soup
+* :fork_and_knife: Zess Cookie: Cake Mix + Gradual Syrup
+* :fork_and_knife: Poison Mushroom: Point Swap + Slow Mushroom
+* :fork_and_knife: Trial Stew: Poison Shroom + Couples Cake
+
+
+
+##### Petalburg Trip 
+
+Petalburg Store:
+* :heavy_dollar_sign: sell all previous Zess T. results
+<br>
+
+* :moneybag: Courage Shell
+<br>
+
+* :inbox_tray: take out Hot Dog
+* :inbox_tray: take out Keel Mango
+* :inbox_tray: take out Golden Leaf
+<br>
+
+
+* :information_source: Inventory: 5, Slow Mushroom & Courage Shell & Hot Dog & Golden Leaf & Keel Mango
+* :information_source: Stored: 4, Coconut Bomb & Mango Delight & Hot Sauce & Inky Sauce
+<br>
+
+Bub-Ulber:
+* :gift: trade Hot Dog for Dried Bouquet
+
+
+Mayor's Garden:
+* :gift: Turtley Leaf x5
+
+
+Zess T.:
+* :fork_and_knife: Koopa Tea: Turtley Leaf
+* :fork_and_knife: Mushroom Broth: Turtley Leaf + Slow Mushroom
+* :fork_and_knife: Koopa Bun: Keel Mango + Turtley Leaf
+* :fork_and_knife: Healthy Salad: Turtley Leaf + Golden Leaf
+
+
+Westside:
+* :heavy_dollar_sign: sell all previous Zess T. results
+<br>
+
+* :moneybag: Super Shroom
+
+
+Bazaar:
+* :moneybag: Mushroom
+* :moneybag: Fire Flower
+
+
+Zess T.:
+* :fork_and_knife: Space Food: Dried Bouquet + Mushroom
+* :fork_and_knife: Zess Dinner: Super Shroom + Fire Flower
+* :fork_and_knife: Courage Meal: Courage Shell + Zess Dinner
+
+
+
+##### Poshley Heights & Excess Express Trip 
+
+Spaghetti Stand (Poshley Heights):
+* :moneybag: Fresh Pasta
+
+
+Excess Express Shop:
+* :heavy_dollar_sign: sell all previous Zess T. results
+<br>
+
+* :outbox_tray: store Turtley Leaf
+* :outbox_tray: store Fresh Pasta
+<br>
+
+* :moneybag: Super Shroom x3
+* :moneybag: Maple Syrup x3
+<br>
+
+* :information_source: Inventory: 6, Super Shroom x3 & Maple Syrup x3
+* :information_source: Stored: 6, Coconut Bomb & Mango Delight & Hot Sauce & Inky Sauce & Turtley Leaf & Fresh Pasta
+
+
+Bazaar:
+* :moneybag: Mushroom x2
+* :moneybag: Honey Syrup x2
+
+
+Zess T.:
+* :fork_and_knife: Honey Mushroom: Mushroom + Honey Syrup
+* :fork_and_knife: Maple Mushroom: Mushroom + Maple Syrup
+* :fork_and_knife: Honey Super: Super Shroom + Honey Syrup
+* :fork_and_knife: Maple Super: Super Shroom + Maple Syrup
+
+
+Bazaar:
+* :heavy_dollar_sign: sell all previous Zess T. results
+<br>
+
+* :inbox_tray: take out Ultra Mushroom x3
+* :inbox_tray: take out Jammin Jelly x3
+* :moneybag: Mushroom
+* :moneybag: Honey Syrup
+
+
+Zess T.:
+* :fork_and_knife: Jelly Mushroom: Mushroom + Jammin Jelly
+* :fork_and_knife: Jelly Super: Super Shroom + Jammin Jelly
+* :fork_and_knife: Honey Ultra: Ultra Shroom + Honey Syrup
+* :fork_and_knife: Maple Ultra: Ultra Shroom + Maple Syrup
+* :fork_and_knife: Jelly Ultra: Ultra Shroom + Jammin Jelly
+
+
+
+##### Great Tree Trip & Final Westside Visits 
+
+Petunia (oh no):
+* :gift: Mystic Egg x4
+
+
+Bazaar:
+* :heavy_dollar_sign: sell all previous Zess T. results
+<br>
+
+* :inbox_tray: take out Coconut Bomb
+* :inbox_tray: take out Mango Delight
+<br>
+
+* :moneybag: Fire Flower
+* :moneybag: Honey Syrup
+* :moneybag: Mushroom x2
+
+
+Zess T.:
+* :fork_and_knife: Fresh Juice:  Honey Syrup
+* :fork_and_knife: Fried Egg:   Mystic Egg
+* :fork_and_knife: Omelette Meal:   Mystic Egg + Mushroom
+* :fork_and_knife: Love Pudding:   Mystic Egg + Mango Delight
+* :fork_and_knife: Egg Bomb:   Mystic Egg + Fire Flower
+* :fork_and_knife: Zess Dynamite: Coconut Bomb + Egg Bomb
+
+
+
+Charlieton:
+* :moneybag: Shooting Star (alternative is going to Northwinds, lmao)
+
+
+Westside:
+* :heavy_dollar_sign: sell all previous Zess T. results
+<br>
+
+* :inbox_tray: take out Fresh Pasta
+* :inbox_tray: take out Turtley Leaf
+* :inbox_tray: take out Hot Sauce
+* :inbox_tray: take out Inky Sauce
+<br>
+
+* :moneybag: Life Shroom
+* :moneybag: Dried Shroom
+* :moneybag: Volt Shroom
+
+
+Zess T.:
+* :fork_and_knife: Spaghetti: Fresh Pasta
+* :fork_and_knife: Koopasta: Spaghetti + Turtley Leaf
+* :fork_and_knife: Spicy Pasta: Koopasta + Hot Sauce
+* :fork_and_knife: Ink Pasta: Spicy Pasta + Inky Sauce
+* :fork_and_knife: Shroom Fry: Mushroom
+* :fork_and_knife: Meteor Meal: Shroom Fry + Shooting Star
+* :fork_and_knife: Mushroom Steak: Life Shroom + Dried Shroom
+
+
+Casino:
+* :moneybag: Cake Mix x6
+
+
+Bazaar:
+* :heavy_dollar_sign: sell all previous Zess T. results
+<br>
+
+* :inbox_tray: take out Ultra Shroom
+* :inbox_tray: take out Jammin Jelly
+
+
+Zess T.:
+* :fork_and_knife: Mushroom Crepe: Ultra Shroom + Cake Mix
+* :fork_and_knife: Jelly Candy: Cake Mix + Jammin Jelly
+* :fork_and_knife: Electro Pop: Cake Mix + Volt Shroom
+
+
+Bazaar:
+* :moneybag: Mushroom
+* :moneybag: Honey Syrup
+* :moneybag: Tasty Tonic
+* :moneybag: Fire Flower
+
+
+Zess T.:
+* :fork_and_knife: Mushroom Cake: Mushroom + Cake Mix
+* :fork_and_knife: Honey Candy: Cake Mix + Honey Syrup
+* :fork_and_knife: Fire Pop: Cake Mix + Fire Flower
+
+
+##### Final Challenge
+
+Zess T.:
+* :fork_and_knife: Mistake : Tasty Tonic
+* lmao
+
+
+</details>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/505968.png">
 
