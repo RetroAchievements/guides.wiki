@@ -12,4 +12,12 @@ Insect Area (10)
 
 ![Insect Area](https://github.com/user-attachments/assets/d42fffcd-4805-4fb7-a9e7-6f36775ba1fb)
 
+***
+
 Poison Area (14)
+
+![poison](https://github.com/user-attachments/assets/7e29207b-430a-459a-b7aa-561634b3216c)
+
+***
+
+White Wall (12)
