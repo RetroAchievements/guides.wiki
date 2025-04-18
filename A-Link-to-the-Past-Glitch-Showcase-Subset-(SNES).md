@@ -372,6 +372,8 @@ _Obtain the Magic Hammer in Palace of Darkness without blowing up the wall next 
 
 Head up through the door directly above you from the previous achievement, and you'll be in the right room for this. This entire setup is pretty time sensitive, though you can give yourself some more time by crossing the crumbling bridge first, heading to the room to the right and going down the stairs and back up to make it respawn. Since it only starts crumbling once the very bottom of the bridge is on screen, this will give you more time to get into position.
 
+_**Warning:** While you can also reset the bridge by using the locked door at the top left of the room, opening that door will make you miss the achievement._
+
 For this particular bomb jump your horizontal position doesn't have to be very precise, but your vertical position matters a lot. For the horizontal position most anything on the left half of the bridge will work. For your vertical position, you'll want to look for the first segment where the floor tiles have two four pixel high vertical lines below the platform the big chest is on. With your sword held out, make sure it fits exactly over those lines when Link is standing still, then place a bomb. Now move upward with your sword still held out until your sword is directly above the line of four black pixels in the middle of the bomb sprite. See this image for reference:
 
 ![Sorry I don't have a weird alt text for this one, it's a hammeryump setup.](https://github.com/user-attachments/assets/34c95918-54c3-4c0d-a691-02824a75c29a)
