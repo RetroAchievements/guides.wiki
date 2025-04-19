@@ -1,5 +1,6 @@
 # 1) Introduction
-This is a guide for obtaining all the achievements of the subset. It will cover what players are needed for each achievement.
+Werlcome to the Player Recruitment Subset guide, here you will encounter a list of all players needed for each achievement.
+![](https://imgur.com/C51JqOK.png)
 
 # 2) Achievements
 ## 2.1) Teams
@@ -1015,6 +1016,7 @@ _Recruit all the scout Go Home Club members._
 | Dick Turbin           | Turbin     |
 
     
+## 2.3) Wi-Fi
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/575613.png">
 
 <big><pre>
@@ -1077,6 +1079,7 @@ _Recruit all the Wi-Fi players._
 | Bobby Yellow        | Yeller          |
 
     
+## 2.4) All
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/575596.png">
 
 <big><pre>
