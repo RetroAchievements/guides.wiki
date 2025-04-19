@@ -1,5 +1,6 @@
 # 1) Introduction
 Welcome to the recruitment guide for Inazuma Eleven Origins, here you will encounter a list of all players needed for each achievement.
+
 ![](https://media.retroachievements.org/Images/076679.png)
 
 # 2) Achievements
