@@ -345,6 +345,8 @@ _Recruit all Selecion Nacional members, except Katsu, Janez and Rock._
 | Octav Jone          | Jone        ||
 
 ## 2.2) Others    
+This are the locations of the players you need to recruit on the connection map:
+![MapaOriginsXAL](https://github.com/user-attachments/assets/d18b3c2f-fe4e-4169-bd55-a05f5e3969fa)
 ### 2.2.1) Extra Competition Routes Teams
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577942.png">
 
@@ -352,17 +354,17 @@ _Recruit all Selecion Nacional members, except Katsu, Janez and Rock._
 [Fortune Finders (10)](https://retroachievements.org/achievement/510731)
 _Recruit all Luckyhill members._
 </pre></big>
-| Full Name         | Short Name |
-|-------------------|------------|
-| Tyke Bathers      | Bathers   |
-| Kiana Aruna       | Aruna     |
-| Leonard Fabian    | Fabian    |
-| Zhong Euanthe     | Euanthe   |
-| Valerius Nuray    | Nuray     |
-| Lex Solving       | Solving   |
-| Signe Johan       | Johan     |
-| Ott Ramiel        | Ramiel    |
-| Honza Sarit       | Sarit     |
+| Full Name         | Short Name | Recruitment |
+|-------------------|------------|------------|
+| Tyke Bathers      | Bathers   ||
+| Kiana Aruna       | Aruna     ||
+| Leonard Fabian    | Fabian    ||
+| Zhong Euanthe     | Euanthe   ||
+| Valerius Nuray    | Nuray     ||
+| Lex Solving       | Solving   | (Connection Map)|
+| Signe Johan       | Johan     ||
+| Ott Ramiel        | Ramiel    ||
+| Honza Sarit       | Sarit     ||
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577943.png">
@@ -496,8 +498,6 @@ _Recruit all Origins Team members._
 | AtsuyaFroste | AtsuyaFroste   |
 
 ### 2.2.2) Battle Teams   
-This are the locations of the players you need to recruit on the connection map:
-![image](https://github.com/user-attachments/assets/383e9773-7dfd-43df-939e-af786bf980ec)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/578146.png">
 
@@ -567,12 +567,12 @@ _Recruit all "Amas Gemelas" members._
 [Sinister Shadows (5)](https://retroachievements.org/achievement/510742)
 _Recruit all "Sombras Siniestras" members._
 </pre></big>
-| Full Name              | Short Name    |
-|------------------------|---------------|
-| Tochu Kaso             | Kaso          |
-| Sumileo Bloodkill      | Bloodkill     |
-| Jack Sintrer           | Sintrer       |
-| Draven Cimmerian       | Draven        |
+| Full Name              | Short Name    | Recruitment      |
+|------------------------|---------------|------------------|
+| Tochu Kaso             | Kaso          | (Connection Map) |
+| Sumileo Bloodkill      | Bloodkill     ||
+| Jack Sintrer           | Sintrer       ||
+| Draven Cimmerian       | Draven        ||
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/578151.png">
