@@ -457,6 +457,8 @@ _Recruit all Raimon GO members._
 [Olimpus Battlers (10)](https://retroachievements.org/achievement/510736)
 _Recruit all Zeus members._
 </pre></big>
+_There's a bug when searching for the player "Athena", you must search for "Athenea" instead._
+
 | Full Name    | Short Name  |
 |--------------|-------------|
 | Zeus         | Zeus        |
@@ -470,7 +472,6 @@ _Recruit all Zeus members._
 | Demeter      | Demeter     |
 | Hestia       | Hestia      |
 | Poseidon     | Poseidon    |
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577948.png">
 
@@ -478,6 +479,10 @@ _Recruit all Zeus members._
 [The Creators (10)](https://retroachievements.org/achievement/510737)
 _Recruit all Origins Team members._
 </pre></big>
+_AtsuyaFroste is not searchable by name since the name doesn't fit, instead you have to search by "Características", with all or some of these requirements:_
+![AtsuyaFroste](https://github.com/user-attachments/assets/4c39f1a4-4074-4d40-8ba2-ca7c9e75a3ac)
+
+
 | Full Name    | Short Name     |
 |--------------|----------------|
 | AdriSylver   | AdriSylver     |
