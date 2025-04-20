@@ -480,6 +480,7 @@ _There's a bug when searching for the player "Athena", you must search for "Athe
 _Recruit all Origins Team members._
 </pre></big>
 _AtsuyaFroste is not searchable by name since the name doesn't fit, instead you have to search by "Características", with all or some of these requirements:_
+
 ![AtsuyaFroste](https://github.com/user-attachments/assets/4c39f1a4-4074-4d40-8ba2-ca7c9e75a3ac)
 
 
