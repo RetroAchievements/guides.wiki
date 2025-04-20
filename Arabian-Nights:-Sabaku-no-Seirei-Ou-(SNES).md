@@ -4,7 +4,7 @@
 
 |  |  |
 |--|--|
-|Set Difficulty  | 5/10 |
+|Set Difficulty  | 6/10 |
 |Approximate time to master | 13-16 hours|
 |Minimum numbers of playthroughs needed | 1, but the final boss needs to be defeated twice to see both endings|
 |Number of missable achievements | 30/66|
