@@ -68,7 +68,7 @@ Just so you know, there is a little bit of a graphical bug that occurs sometimes
 
 [](https://github.com/RetroAchievements/guides/wiki/Arabian-Nights:-Sabaku-no-Seirei-Ou-(SNES)#3-walkthrough)
 
-[**Step 1: Beginning through Ancient Temple Achievements**](https://github.com/RetroAchievements/guides/wiki/Arabian-Nights:-Spirit-of-the-Desert-King-(SNES)#step-1-beginning-through-ancient-temple-achievements---total-points-99)
+[**Step 1: Beginning through Ancient Temple Achievements**](https://github.com/RetroAchievements/guides/wiki/Arabian-Nights:-Sabaku-no-Seirei-Ou-(SNES)#step-1-beginning-through-ancient-temple-achievements---total-points-99)
 
 I have chosen to list the Progression, boss, challenge, treasure, and sidequest achievements for this guide in the order that they would be encountered for ease of use and to ensure everything will be earned in an optimal manner.
 
