@@ -2,6 +2,7 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
+|Arabian Nights: Sabaku no Seirei Ou|[Full](https://github.com/RetroAchievements/guides/wiki/Arabian-Nights:-Sabaku-no-Seirei-Ou-(SNES))|[2651](https://retroachievements.org/game/2651)
 |Final Fantasy IV (J)|[Full](Final-Fantasy-IV-(J)-(SNES))|[3528](https://retroachievements.org/game/3528)
 |Final Fantasy: Mystic Quest|[Full](https://github.com/RetroAchievements/guides/wiki/Final-Fantasy:-Mystic-Quest)|[909](https://retroachievements.org/game/909)
 |Final Fantasy VI|[Full](Final-Fantasy-VI-(SNES))|[341](https://retroachievements.org/game/341)
