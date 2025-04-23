@@ -307,7 +307,7 @@ _Recruit all Beauties members, except Aniss._
 | Hermione Crabble    | Crabble     ||
 | Theresa Watanna     | Watanna     ||
 | Danya Haven         | Haven       ||
-| Lora Queent         | Queent      ||
+| Lora Queent         | Queent      | (Unrecruitable)|
 | Amalie Caroline     | Caroline    ||
 | Aniss Kumai         | Aniss       | (Unrecruitable)|
 | Vonda Rosabelle     | Rosabelle   ||
