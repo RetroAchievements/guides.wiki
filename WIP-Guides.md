@@ -19,6 +19,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Open Season|[Almost Complete]((WIP)-Open-Season-(GBA))|[12833](https://retroachievements.org/game/12833)
 |\~Hack~ Pokémon Sword and Shield Ultimate Plus|[WIP](~Hack~-Pokemon-Sword-and-Shield-Ultimate-Plus)|[18985](https://retroachievements.org/game/18985)
 |\~Hack~ Pokémon Unbound|[WIP]((WIP)-Pokemon-Unbound-(Hack)-(Game-Boy-Advance))|[17530](https://retroachievements.org/game/17530)
+|Mahjong Keiji|[WIP](Mahjong-Keiji)|[9949](https://retroachievements.org/game/9949)|
 
 ### SNES/Super Famicom
 |Game|Guide/Status|RA Page|
