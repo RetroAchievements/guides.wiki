@@ -221,24 +221,24 @@ _Recruit all the Kirkwood members._
 [The Z Revolution (10)](https://retroachievements.org/achievement/508642)
 _Recruit all the Z-Team members_
 </pre></big>
-| Full Name           | Short Name  |
-|---------------------|-------------|
-| Z-Gregory           | Z-Gregory   |
-| Z-Erudito           | Z-Erudito   |
-| Z-Krystal           | Z-Krystal   |
-| Z-Richard           | Z-Richard   |
-| Z-Ryukata           | Z-Ryukata   |
-| Z-Ciara             | Z-Ciara     |
-| Z-Luka              | Z-Luka      |
-| Z-Yooko             | Z-Yooko     |
-| Z-Tom               | Z-Tom       |
-| Z-David             | Z-David     |
-| Z-Cyrus             | Z-Cyrus     |
-| Z-Panther           | Z-Panther   |
-| Z-Josh              | Z-Josh      |
-| Z-Belze             | Z-Belze     |
-| Z-Barukh            | Z-Barukh    |
-| Z-Lawrence          | Z-Lawrence  |
+| Full Name           | Short Name  | Recruitment    |
+|---------------------|-------------|----------------|
+| Z-Gregory           | Z-Gregory   ||
+| Z-Erudito           | Z-Erudito   ||
+| Z-Krystal           | Z-Krystal   ||
+| Z-Richard           | Z-Richard   ||
+| Z-Ryukata           | Z-Ryukata   ||
+| Z-Ciara             | Z-Ciara     ||
+| Z-Luka              | Z-Luka      ||
+| Z-Yooko             | Z-Yooko     ||
+| Z-Tom               | Z-Tom       ||
+| Z-David             | Z-David     ||
+| Z-Cyrus             | Z-Cyrus     ||
+| Z-Panther           | Z-Panther   | (Unrecruitable)|
+| Z-Josh              | Z-Josh      ||
+| Z-Belze             | Z-Belze     ||
+| Z-Barukh            | Z-Barukh    ||
+| Z-Lawrence          | Z-Lawrence  ||
 
 ### 2.1.3) Friendly Matches    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576277.png">
