@@ -59,14 +59,14 @@ Before starting a game of mahjong, the screen will display a two column list of 
 | 半荘 | Game length [3]|最低点 | Points needed for a winner |
 | 表ドラ | Dora |裏ドラ | Ura Dora|
 | 槓ドラ | Kan Dora |槓裏 |Kan Ura Dora |
-| 一発 | Ippatsu [4] | 二翻縛り| |
-|ウマ  | End game bonus/penalty (Uma) | 満貫切り上げ| |
+| 一発 | Ippatsu [4] | 二飜縛り| 5 bonus sticks now requires 2 han hands to win |
+|ウマ  | End game bonus/penalty (Uma) | 満貫切り上げ| Rounded mangan [5] |
 |振聴ロン  | Furiten Ron | ダブル役満| Double Yakuman |
 |ダブルロン  | Double Ron | トリプルロン| Triple Ron |
-| アガリやめ | Agari Yame [5] | 十三不塔| Thirteen Unconnected Tiles [6] |
-| 三連刻・四連刻 | Chained Triplets [7] |大車輪 | Chariot [8] |
+| アガリやめ | Agari Yame [6] | 十三不塔| Thirteen Unconnected Tiles [7] |
+| 三連刻・四連刻 | Chained Triplets [8] |大車輪 | Chariot [9] |
 | 親2倍 | Dealer pays twice as much for tsumos? (Need to double check) |一発2倍 | Ippatsu worth double [3] |
-| 東場 | Renchan options [9] |南北場 | Renchan options [9] |
+| 東場 | Renchan options [10] |南北場 | Renchan options [10] |
 | 七対子 | Seven pairs value |聴牌賞 | Tenpai award |
 |立直棒  |  Riichi stick value|積み棒 | Bonus stick value|
 | ドボン | Bankrupt threshold |焼き鳥 |Yakitori penalty |
@@ -89,15 +89,17 @@ Before starting a game of mahjong, the screen will display a two column list of 
 
 [4]: Ippatsu is an additional yaku worth 1 han for winning within a turn of calling riichi, this is interrupted if someone makes a call between you calling riichi and winning.
 
-[5]: Agari yame is if you are in the last hand of the game and the dealer wins and is in first, the game will end instead of repeating the hand.
+[5]: Since they are incredibly close in points to mangan, this rule rounds up 3 han 60 fu and 4 han 30 fu hands to mangan for simplicity of scoring.
 
-[6]: Rare yaku, only counts if you have this on your first draw, consists of 13 tiles that has no groups, no pairs(except one), and no tiles closer than three apart from another. For example 26m148s269p11257z. Yakuman.
+[6]: Agari yame is if you are in the last hand of the game and the dealer wins and is in first, the game will end instead of repeating the hand.
 
-[7]: Rare yaku, consists of either 3 or 4 triplets in the same suit that are each one number apart. For example the hand 222333444m234s33z. Three is worth 2 han and 4 is a yakuman.
+[7]: Rare yaku, only counts if you have this on your first draw, consists of 13 tiles that has no groups, no pairs(except one), and no tiles closer than three apart from another. For example 26m148s269p11257z. Yakuman.
 
-[8]: Rare yaku, consists of the hand 22334455667788 in one suit. Yakuman.
+[8]: Rare yaku, consists of either 3 or 4 triplets in the same suit that are each one number apart. For example the hand 222333444m234s33z. Three is worth 2 han and 4 is a yakuman.
 
-[9]:
+[9]: Rare yaku, consists of the hand 22334455667788 in one suit. Yakuman.
+
+[10]:
 
 
 
