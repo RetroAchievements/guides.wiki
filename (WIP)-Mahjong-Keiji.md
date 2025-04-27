@@ -8,13 +8,13 @@
 You are a new detective working for the Japanese police, on your first day you are given a code-name by your boss and told to spread the tale of your legend throughout Japan. You do so by completing an investigation into a criminal once a week, in order to gather clues once a day you play mahjong with various rule sets against coworkers, informants, and even lab techs. Once you have enough clues to narrow down the suspect list from six to one, or if you reach day 7 of the week, you accuse the culprit. If it is the correct guy and you are able to stop them from placing first in a game of mahjong, you take them to jail and your legend spreads to the area surrounding the city where the crime was committed.
 
 ## Table of Contents
-2: Main Menu and Options
-3: Rulesets
-4: Playing Mahjong
-5: Story Mode
-6: Survival Mode
-7: Story Mode Conditions
-8: Story Mode Clues
+2. Main Menu and Options
+3. Rulesets
+4. Playing Mahjong
+5. Story Mode
+6. Survival Mode
+7. Story Mode Conditions
+8. Story Mode Clues
 
 
 # 2: Main Menu and Options
@@ -33,8 +33,7 @@ Entering in one of the main three game modes if you have a game already started 
 	 i. Yes erase my old data
 	 ii. Nevermind, cancel
  2. Continue Game
-	 i. Yes erase my old data
-	 ii. Nevermind, cancel
+
 
 The options menu has the following options
 
@@ -54,24 +53,24 @@ Before starting a game of mahjong, the screen will display a two column list of 
 |--:|:--|--:|:--|
 | 設定終了 | Finished |リセット | Reset |
 |食い断弘|Kuitan (open tanyao)|自摸平和|Tsumo pinfu|
-|ドボン|Bankrupt|焼き鳥|Yakitori[1]|
-|ワレメ  | Wareme[2] | 赤五牌| Red fives |
+|ドボン|Bankrupt|焼き鳥|Yakitori [1]|
+|ワレメ  | Wareme [2] | 赤五牌| Red fives |
 | 持ち点 | Match points |返し点 | Buy in points|
-| 半荘 | Game length |最低点 | Points needed for a winner |
+| 半荘 | Game length [3]|最低点 | Points needed for a winner |
 | 表ドラ | Dora |裏ドラ | Ura Dora|
 | 槓ドラ | Kan Dora |槓裏 |Kan Ura Dora |
-| 一発 | Ippatsu[3] | 二翻縛り| |
+| 一発 | Ippatsu [4] | 二翻縛り| |
 |ウマ  | End game bonus/penalty (Uma) | 満貫切り上げ| |
 |振聴ロン  | Furiten Ron | ダブル役満| Double Yakuman |
 |ダブルロン  | Double Ron | トリプルロン| Triple Ron |
-| アガリやめ | Agari Yame[4] | 十三不塔| |
-| 三連刻・四連刻 |  |大車輪 | |
-| 親2倍 |  |一発2倍 | |
-| 東場 |  |南北場 | |
+| アガリやめ | Agari Yame [5] | 十三不塔| Thirteen Unconnected Tiles [6] |
+| 三連刻・四連刻 | Chained Triplets [7] |大車輪 | Chariot [8] |
+| 親2倍 | Dealer pays twice as much for tsumos? (Need to double check) |一発2倍 | Ippatsu worth double [3] |
+| 東場 | Renchan options [9] |南北場 | Renchan options [9] |
 | 七対子 | Seven pairs value |聴牌賞 | Tenpai award |
 |立直棒  |  Riichi stick value|積み棒 | Bonus stick value|
 | ドボン | Bankrupt threshold |焼き鳥 |Yakitori penalty |
-|ドラ  | Dora amount active |(empty) | |
+|ドラ  | Dora amount active | | |
 
 |||||||
 |--|--|--|--|--|--|
@@ -86,9 +85,19 @@ Before starting a game of mahjong, the screen will display a two column list of 
 
 [2]: Wareme marks a player every hand decided by dice roll who will be able to earn double the points from winning that round. They will also lose twice as many points if someone else tsumo's or they get called ron on. This will be shown with a small red oval with ワレメ written in it in front of the player.
 
-[3]: Ippatsu is an additional yaku worth 1 han for winning within a turn of calling riichi, this is interrupted if someone makes a call between you calling riichi and winning.
+[5]: Options are 東風 (East only), 東南 (East into South), or 東北 (East into North). If no one has won by the end of the last round, then East games will move onto South, and South/North games will move into West. If no one still has beaten the threshold needed for a win, then the game will end.
 
-[4]: Agari yame is if you are in the last hand of the game and the dealer wins and is in first, the game will end instead of repeating the hand.
+[4]: Ippatsu is an additional yaku worth 1 han for winning within a turn of calling riichi, this is interrupted if someone makes a call between you calling riichi and winning.
+
+[5]: Agari yame is if you are in the last hand of the game and the dealer wins and is in first, the game will end instead of repeating the hand.
+
+[6]: Rare yaku, only counts if you have this on your first draw, consists of 13 tiles that has no groups, no pairs(except one), and no tiles closer than three apart from another. For example 26m148s269p11257z. Yakuman.
+
+[7]: Rare yaku, consists of either 3 or 4 triplets in the same suit that are each one number apart. For example the hand 222333444m234s33z. Three is worth 2 han and 4 is a yakuman.
+
+[8]: Rare yaku, consists of the hand 22334455667788 in one suit. Yakuman.
+
+[9]:
 
 
 
@@ -224,7 +233,38 @@ Here is a list of current story clues I’ve seen (and remembered to note down),
 ||AB型|Type AB Blood|
 ||O型|Type O Blood|
 |目|タレ目|Droopy eyes|
+||ツリ目|Slanted eyes|
+||細目|Thin eyes|
+||左目にホクロ|Mole on left eye|
+||右目にホクロ|Mole on right eye|
+|口|への字口|Mouth shaped like the character へ|
+||小さな口|Small mouth|
+||ニヤケ口|Smirking mouth|
+||厚い唇|Thick lips|
+|鼻|上向きの鼻|Upturned nose|
+||小さな鼻|Small nose|
+||とがった鼻|Pointy nose|
+||赤い鼻|Red nose|
+||鼻にホクロ|Mole near mouth|
+||横に広い鼻|Wide nose|
+||丸い鼻|Round nose|
+||細長い鼻|Long nose|
+|分|中分け|Middle hair part|
+||七三分け|7:3 hair part|
+|服|赤い服|Red clothes|
+||黒い服|Black clothes|
+||黄色い服|Yellow clothes|
+|Hard to categorize|あごヒゲ|Beard|
+||細い眉毛|Thin eyebrows|
+||するどいあご|Sharp jaw|
+||エラ張った顔|Wide jaw|
+||割れたアゴ|Butt chin|
+||セーター|Sweater|
+||スーツ|Suit|
+||ワイシャツ|Dress shirt|
+||ジャンバー|Jumper|
 
+If one of your clues isn't on the list, they might be referencing a job or hobby of a suspect. Check the list next to their images in the black notebook menu for any matches. If it shows up on row three for suspect two, then check row three on all the suspects for matches.
 
 
 # Credits
