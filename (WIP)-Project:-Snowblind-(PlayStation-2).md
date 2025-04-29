@@ -76,7 +76,7 @@ The progression achievements are designed to highlight key story moments. Each o
 | <h3 id=Too_Late>**I Was Just... Too Late**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583891.png "Achievement badge icon") | - Awarded when you infiltrate the enemy-held base to locate Kanazawa. This achievement captures a moment of failure and regret, where your timing and decisions lead to unforeseen consequences. |
 | <h3 id=Snowblind_Directive>**The Snowblind Directive**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583892.png "Achievement badge icon") | - Awarded when you uncover the hidden truth behind Project: Snowblind. This achievement marks a major revelation in the story, where the secrets you've been chasing throughout the game are finally brought to light, significantly altering your understanding of the mission and your role in it. |
 | <h3 id=Who_Follow>**For the Ones Who Follow**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583893.png "Achievement badge icon") | - Awarded when you disable the enemy SAM turrets and deliver your final words to your squad, reminding them of why they fight and who they follow. |
-| <h3 id=Augs_Died>**The Day the Augs Died**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583894.png "Achievement badge icon") | - Awarded after surviving the catastrophic EMP blast and completing your final mission. |
+| <h3 id=Augs_Died>**The Day the Augs Died**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583894.png "Achievement badge icon") | - Awarded after surviving the catastrophic EMP blast and completing your final mission. <br><br> - This achievement counts as the *win condition* for beating the game. |
 
 🔗 [Back to Table of Contents](#ToC)
 
@@ -84,51 +84,30 @@ The progression achievements are designed to highlight key story moments. Each o
 
 ---
 
-
 <h1 id=Challenges>
     🏆 Challenges <i><sub><sup>(10 achievements - 49 points)</sup></sub></i>
 </h1>
 
-_GENERAL_INFO_ABOUT_ACHIEVEMENT_CATEGORY_
+The challenge achievements in Project: Snowblind are designed as focused, skill-based tasks tied to specific missions. They often require creative use of weapons, smart use of stealth, or efficient combat under pressure. Many of these challenges have a moderate difficulty requirement. Each one encourages deeper engagement with the game's systems, rewarding precision, planning, and mastery.
 
-_GENERAL_INFO_ABOUT_ACHIEVEMENT_CATEGORY_
-- _GENERAL_INFO_ABOUT_ACHIEVEMENT_CATEGORY_
-- _GENERAL_INFO_ABOUT_ACHIEVEMENT_CATEGORY_
-
-> #### Additional Notes
-> - _ADDITIONAL_NOTES_
->
-> - _ADDITIONAL_NOTES_
->
-> **SubTitle**: _ADDITIONAL_NOTES_
-
-### Challenge Achievements Grouped by DifficultyMode
-
-<details>
-    <summary><b><u>Click here</u> ◂</b> to toggle open this summary</summary><br>
-
-| Difficulty | Achievements <sub><sub>Required Chapter + (achievement_link)</sub></sub> |
-|:---:|---|
-| **Easy** <sub>(_ACHIEVEMENT_COUNT_)</sub> | - **achievement_title_placeholder** <sub> Chapter "xxxx" ⇒ *([a_placeholderID](#a_placeholderID))* </sub> <br> - **achievement_title_placeholder** <sub> any Chapter ⇒ *([a_placeholderID](#a_placeholderID))* </sub> <br> - **achievement_title_placeholder** <sub> Chapter "xxxx" ⇒ *([a_placeholderID](#a_placeholderID))* </sub> |
-| **Hard** <sub>(_ACHIEVEMENT_COUNT_)</sub> | - **achievement_title_placeholder** <sub> Chapter "xxxx" ⇒ *([a_placeholderID](#a_placeholderID))* </sub> <br> - **achievement_title_placeholder** <sub> any Chapter ⇒ *([a_placeholderID](#a_placeholderID))* </sub> <br> - **achievement_title_placeholder** <sub> Chapter "xxxx" ⇒ *([a_placeholderID](#a_placeholderID))* </sub> |
-
-</details>
+> [!WARNING]
+> The achievement "Stealth Mode: Enabled" requires you to eliminate 19 enemies using only a Sniper Rifle and/or a Pistol without being detected. However, sniper ammo is extremely limited in this mission and must be preserved from the previous mission to have enough for all required kills. If you use or waste sniper rounds earlier, you may not have enough to complete the challenge.
 
 ### Challenge Achievement List
 
-| Title <sub><sup><i>(dev_id)</i></sup></sub> | Guidance & Insights |
+| Title | Guidance & Insights |
 |:---:|---|
-| <h3 id=a_placeholderID>**title_placeholder**</h3><br><sub>*a_placeholderID*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | _GENERAL_EXPLANATION_HERE_ <br><br> <h4>Fail Conditions</h4> - _fail_condition_info_ <br> <sub>If any fail condition is met, the player can easily retry the achievement by ... </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when ... <br> - A [Measured Indicator](#RA_Measured) tracks ... up to ... <br><br> <sub> **Misc note ⁃** *_MISC_NOTE_HERE_* </sub> <br> <sub>**Developer note ⁃** *_DEVELOPER_NOTE_HERE_* </sub> |
+| <h3 id=One_Gun>**One Gun, One Chopper**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583895.png "Achievement badge icon") | In Mission 01, after completing the final courtyard objective and entering the next area, you'll find a stationary turret near a statue. When the Republic helicopter arrives, approach the turret and press the Square button to take control. Use it to shoot down the helicopter. Once it's destroyed, a cutscene will play and the achievement will unlock. <h4>~~Fail Conditions~~</h4> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the turret is active or being operated. |
+| <h3 id=Reckless>**Reckless Beginnings**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583896.png "Achievement badge icon") | In Mission 03, just a few blocks from the mission start, there's a Phoenix car parked inside a garage. Clear the area of enemies and approach the garage, the door will open automatically. Walk up to the car and press the Square button to enter, then drive the car to the next objective marker without taking any damage. <br> [▶️ Watch Video Walkthrough](https://www.dropbox.com/scl/fi/dbto9evtcz9pndyalby8z/Reckless-Beginnings.mp4?rlkey=zf4mnbl1ccmbdjuarapdix42b&st=egvzspoi&dl=0) <h4>Fail Conditions</h4> - If the car takes any damage, the indicator disappears. <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when you enter the car. |
+| <h3 id=Snowpiercer>**Snowpiercer**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583897.png "Achievement badge icon") | In Mission 03, two Republic tanks will appear in different parts of the mission. Use either the Rocket Launcher or Frag Grenades to destroy them. <h4>~~Fail Conditions~~</h4> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the first Republic tank appears and the Rocket Launcher weapon is equipped. <br> - A [Measured Indicator](#RA_Measured) tracks how many tanks are destroyed up to two. <br><br> <sub> **Misc note ⁃** *The trigger indicator will disappear if you switch to a weapon other than the Rocket Launcher—don’t worry, it will reappear once you equip the Rocket Launcher again.*|
+| <h3 id=Stealth_Mode>**Stealth Mode: Enabled**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583898.png "Achievement badge icon") | In Mission 05, while infiltrating deeper into the enemy base, you must eliminate 19 enemies without being detected before reaching the third level. From the start of the mission, use only a pistol or sniper rifle to take them out silently. <h4>Fail Conditions</h4> - Once you are detected by enemy, the indicator disappears. <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when starting the mission. <br> - A [Measured Indicator](#RA_Measured) tracks how many enemies are killed up to 19 enemies. |
+| <h3 id=Whos_Watching>**Who's Watching Now?**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583899.png "Achievement badge icon") | In Mission 06, there are 7 surveillance cameras fixed in different areas of the map. If any of them spot you within a short period of time, they will trigger the alarm. You must shoot and destroy all of them without being detected. After destroying all 7 cameras, proceed to destroy the final Rail Cannon. <h4>Fail Conditions</h4> - If any surveillance camera spots you or an enemy trigger the alarm, the indicator will disappear. <br> - If you destroy the last Rail Cannon before destroying all 7 cameras, you must restart the mission. <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when starting the mission. <br> - A [Measured Indicator](#RA_Measured) tracks how many cameras are destroyed up to 7 cameras. |
+
 🔗 [Back to Table of Contents](#ToC)
 
 🔗 [Back to Top of Achievement Category](#Challenges)
 
 ---
-
-
-
-
-
 
 <h1 id=Unlocks>
     🏆 Unlocks <i><sub><sup>(_COUNT_ achievements - _XX_ points)</sup></sub></i>
@@ -159,10 +138,6 @@ _GENERAL_INFO_ABOUT_ACHIEVEMENT_CATEGORY_
 ---
 
 
-
-
-
-
 <h1 id=Misc_AchievementCategory>
     🏆 Misc_AchievementCategory <i><sub><sup>(_COUNT_ achievements - _XX_ points)</sup></sub></i>
 </h1>
@@ -190,10 +165,6 @@ General_info_about_achievement_category
 🔗 [Back to Top of Achievement Category](#Misc_AchievementCategory)
 
 ---
-
-
-
-
 
 <h1 id=LeaderboardGuide>
     🥇 Leaderboard Guide 
