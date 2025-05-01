@@ -218,7 +218,7 @@ Due to events that occur late in the story, Lix will be permanently cut off from
 1. Power Song: learned on Crescent Island in World 3 after playing seven pianos, then playing the piano in the bard’s house before speaking to the bard himself
 2. Vital Song: learned from a bard in the lower right house of Crescent Town in World 1
 3. Hero Song: After playing all eight pianos, go back to the bard in Crescent Town in World 3 and play the piano in his house before speaking to him
-4. Love Song: In the town of Istory/Easterly in World 1, poke the sheep near the fence so that he kicks you over, then speak to the bard
+4. Love Song: In the town of Istory/Easterly in World 1, poke the sheep near the fence so that he kicks you over, then speak to the bard _[missable!]_
 5. Speed Song: In Surgate Castle in World 2, go to the king’s bedroom and read a book
 6. Magic Song: Top of the Ancient Library in World 3, learned from a scholar burning books _[highly missable!]_
 7. Requiem: Learned from the dancing wolves in Kelb in World 2
