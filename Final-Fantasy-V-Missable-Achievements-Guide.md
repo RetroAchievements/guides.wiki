@@ -171,7 +171,8 @@ Since it’s way too easy to miss even just one thing, I’ll list the steps for
 3. World 1: Get the airship, go to Lix, listen to the music box in Butz’s old house, then speak to the bard in said house to obtain Charm Song (Lix disappears in World 3)
 4. World 1: Go to Istory, get kicked over the fence by the sheep, and speak to the bard to obtain Love Song (Istory disappears in World 3)
 5. World 2: Get the submarine, go to the northwestern dot on the undersea map, pass through a short cave to emerge in a forest, then look for Shoat in a random battle. Defeat it to obtain it as a summon (Shoat no longer appears in World 3)
-6. World 3: After burning the book at the Library of Ancients and doing everything up to acquiring the Sealed Book from Ghido, speak to the scholar at the top to learn Magic Song before clearing the Pyramid of Moore (the Library disappears right after clearing the Pyramid and defeating Melusine – _**this has an incredibly narrow timeframe to learn, so watch out!**_)
+6. World 2: Find Carbunkle in Exdeath's Castle and defeat him (Exdeath's Castle vanishes in World 3)
+7. World 3: After burning the book at the Library of Ancients and doing everything up to acquiring the Sealed Book from Ghido, speak to the scholar at the top to learn Magic Song before clearing the Pyramid of Moore (the Library disappears right after clearing the Pyramid and defeating Melusine – _**this has an incredibly narrow timeframe to learn, so watch out!**_)
 
 ![](https://media.retroachievements.org/Badge/144417.png) [Shiva (5)]( https://retroachievements.org/achievement/17015)
 
