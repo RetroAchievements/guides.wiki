@@ -125,7 +125,7 @@ The challenge achievements in *Project: Snowblind* are designed as focused, skil
 ---
 
 <h1 id=Secondary_Objective>
-    🏆 Secondary Objective <i><sub><sup>(10 achievements - 49 points)</sup></sub></i>
+    🏆 Secondary Objective <i><sub><sup>(12 achievements - 80 points)</sup></sub></i>
 </h1>
 
 Secondary Objective Challenges are tied to optional side objectives found throughout various missions. While not required to complete the story, they reward players who take the time to explore, strategize, and engage more deeply with the game’s systems. Each achievement in this category is earned by completing a specific secondary mission in a unique or skillful way.
@@ -143,6 +143,13 @@ This category bridges progression and challenge; it’s about **how** you play, 
 | <h3 id=516065>**Sniper? Sniped.**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583914.png "Achievement badge icon") | In Mission 04, after disabling the first jamming computer, Pitney will alert you about a sniper positioned on a rooftop ahead. As you make your way from the floor where you disabled the jammer, you'll encounter a few Republic enemies—eliminate them. One of the soldiers will drop a sniper rifle; pick it up and use it to take out the rooftop sniper. <br> [▶️ Watch Video Walkthrough](https://www.dropbox.com/scl/fi/qqqbhoiwv0okemj1eth1d/Sniper_-Sniped..mp4) <h4>Fail Conditions</h4> - If you continue to the next primary objectives without completing this achievement, the indicator will disappear. <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed once the sniper weapon is equipped. |
 | <h3 id=516066>**I Never Asked for This... Boom!**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583915.png "Achievement badge icon") | In Mission 05, on your way to the third level, Pitney will inform you that you can gather intel by overhearing on certain enemies. When you reach the third level, hug the wall and look for a small vent that leads into a garage. Once inside, press the Circle button to crouch—enemies may still hear your footsteps despite the ambient noise in the area. After you've gathered the intel, a notification will appear on-screen saying “Acquired Keycode.” At this point, sneak toward the garage door; it will open automatically. Then, stand up, equip the Rocket Launcher, and press and hold R2 to aim—wait for it to lock onto two enemies, then release the button to fire. Once both enemies are eliminated, the achievement will unlock. <br> [▶️ Watch Video Walkthrough](https://www.dropbox.com/scl/fi/4b9cw6pdqa46exnan4oj9/I-Never-Asked-for-This...-Boom.mp4) <h4>Fail Conditions</h4> - If an enemy raises the alarm, the indicator will disappear. <br> - If you miss the shot and the rockets hit a wall instead of the targets, the achievement will fail to unlock, as the enemies will be alerted and trigger the alarm. <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed once Pitney informs you about gathering intel. |
 | <h3 id=516067>**Prison Break: Stealth Edition**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583916.png "Achievement badge icon") | In Mission 07, at the start of the mission, ensure you have at least three bullets loaded in your sniper rifle. Begin by approaching and opening the nearby door—there will be a surveillance camera directly ahead; destroy it. As you move a few steps further, you'll hear an enemy say, “Keep moving, scumbag.” This is your cue—the enemy is escorting hostile prisoners and will soon move them out of sight. You must act quickly and eliminate the enemies silently before they relocate the prisoners, all without being detected. <br> [▶️ Watch Video Walkthrough](https://www.dropbox.com/scl/fi/ukhsyb8oldwjvhtd1b3xs/Prison-Break_-Stealth-Edition.mp4) <h4>Fail Conditions</h4> - If an enemy spots you, the indicator will disappear. <br> - If you take out the enemy farther away first, the closer one will see the kill and set off the alarm. <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the mission starts. |
+| <h3 id=516068>**Flawless Extraction**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583917.png "Achievement badge icon") | In Mission 08, at the beginning, Sgt. Stillwell will provide a briefing about Dr. Liaw. When the bar doors open, head down the hallway toward a door at the far end. Open it to find a Republic soldier about to execute a prisoner—take him out before he can harm you. Inside the room, there's a supply closet, and if you look carefully, you'll spot a vent above. Enter the vent and crawl through until you reach the exit. Wait there until it's safe to come out. As you exit the vent, eliminate the enemies positioned on the distant containers, making sure to avoid taking damage. You'll drop down onto a container with a hole in its ceiling—use it for cover. Once your squad clears the remaining enemies, follow them a short distance until you find a container with a locked door. Unlock it and approach the political prisoner inside. Press the square button to interact and complete the objective. <br> [▶️ Watch Video Walkthrough](https://www.dropbox.com/scl/fi/hgyl9cmclbc8z6qzxr6b0/Flawless-Extraction.mp4) <h4>Fail Conditions</h4> - If you take any damage on your way to extract the prisoner, the indicator will disappear. <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the mission starts. |
+| <h3 id=516069>**Like Rikimaru in the Night**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583918.png "Achievement badge icon") | In Mission 09, your goal is to complete the entire mission without killing any enemies or being detected. You’re allowed to use your Bio-Energy abilities—especially the Cloak—to slip past Republic soldiers unnoticed. <h4>Fail Conditions</h4> - If any enemy spots you, the indicator will disappear. <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the mission starts. |
+| <h3 id=516070>**Full Throttle Extermination**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583919.png "Achievement badge icon") | In Mission 11, after clearing a group of enemies and heading toward the next main objective, a Secondary Objective will activate. To complete it, go in the opposite direction of the primary objective and make your way to the armory—the same one you first encountered in Mission 02: Rebirth—within 4 minutes. A timer-based leaderboard indicator will appear when the Secondary Objective begins. <h4>Fail Conditions</h4> - If you exceed the time limit, the indicator will disappear. <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the mission starts. |
+| <h3 id=516071>**The Empty, Accusing Stare**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583920.png "Achievement badge icon") | In Mission 13, at the start of the mission, head into the sewers where you'll spot a Republic soldier using the Cloak augmentation, running toward an exit door. Follow him closely. Once he exits, he'll perform a large jump to the left that you won't be able to replicate. Instead, continue along the bridge path, but be careful—it will collapse. Just before it does, jump and continue forward until you reach the door the soldier entered. Go through it and climb the ladder to find another door. After opening it, look to your right—there will be metal bars separating you from Sgt. Stillwell. Watch the scene unfold, and the achievement will unlock. <br> [▶️ Watch Video Walkthrough](https://www.dropbox.com/scl/fi/e75pj7dfoo0xdef94w2fr/The-Empty-Accusing-Stare.mp4) <h4>~~Fail Conditions~~</h4> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the mission starts. |
+| <h3 id=516072>**It's Mine. I Found It.**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583921.png "Achievement badge icon") | In Mission 14, as you progress toward the first primary objective, Dr. Liaw will mention an experimental weapon hidden somewhere nearby. From the beginning of the mission, avoid detection by either using the Cloak augmentation or silently eliminating the initial Republic soldiers. After bypassing them, use the ladder to descend into the sewers, which lead to a hallway. This hallway is guarded and rigged with tripwires—navigate through it carefully. At the end, you'll find a ladder leading up to the primary objective and a door to the left. Go through that door and climb another ladder to reach a ceiling-level railing path. Stay hidden and continue along the railing until you reach the end, then drop down directly onto the experimental weapon. You must remain undetected from the start of the mission for the achievement to unlock. <br> [▶️ Watch Video Walkthrough](https://www.dropbox.com/scl/fi/z4zamalplcuwk72cbn98c/It-s-Mine.-I-Found-It..mp4) <h4>Fail Conditions</h4> - If an enemy spots you, the indicator will disappear. <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the mission starts. |
+| <h3 id=516073>**I Am the One Who Knocks**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583922.png "Achievement badge icon") | In Mission 16, when the mission begins, Pitney will instruct you to destroy the Mortars. Although they can technically be shut off via a switch, the panel is located too far away to reach without exposure, making the Rocket Launcher your only viable method. Head toward the arena area, where you’ll find a tower with a ladder—climb it. Once at the top, activate your Vision augmentation to spot the Mortars in the distance, then use the Rocket Launcher to destroy them from afar. <br> You must avoid all damage to unlock the achievement. Enemies will attempt to shoot you, and falling from the tower will also cause damage and void the achievement. To stay safe, use either the Cloak or Ballistic Shield augmentation while aiming and firing. Just be aware: enemies may throw EMP grenades that disable your augmentations, so act quickly and stay cautious. <br> [▶️ Watch Video Walkthrough](https://www.dropbox.com/scl/fi/irymo01jjvfpk37dkv4no/I-Am-the-One-Who-Knocks.mp4) <h4>Fail Conditions</h4> - If an enemy spots you, they may shoot or throw an EMP grenade, disabling your augmentations and causing you to take damage—this will result in failing to unlock the achievement. <br> - If you fall off the ladder and take damage, the indicator will disappear. <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the mission starts. |
+| <h3 id=516074>**Save & Secure**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583923.png "Achievement badge icon") | In Mission 16, after destroying the Mortars, carefully climb down the tower. Don’t worry—at this point, the Republic enemies will mysteriously disappear. Once on the ground, head toward the gate that will soon blow open. Enter the next area and go right; around the corner, you'll find a vent. Go through it and continue until you reach a basement-like area. There, you'll find two captured squadmates in a locked cell. Approach the cell door and press the Square button to unlock it—this will unlock the achievement. <br> [▶️ Watch Video Walkthrough](https://www.dropbox.com/scl/fi/9pwxt5btu8jn69edousrh/Save-Secure.mp4) <h4>Fail Conditions</h4> - If an enemy spots you, they may shoot or throw an EMP grenade, disabling your augmentations and causing you to take damage—this will result in failing to unlock the achievement. <br> - If you fall off the ladder and take damage, the indicator will disappear. <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the mission starts. <br> <sub> **Misc note ⁃** *You must complete all of this without taking any damage.* </sub>|
 
 🔗 [Back to Table of Contents](#ToC)
 
@@ -150,28 +157,71 @@ This category bridges progression and challenge; it’s about **how** you play, 
 
 ---
 
-
-<h1 id=Misc_AchievementCategory>
-    🏆 Misc_AchievementCategory <i><sub><sup>(_COUNT_ achievements - _XX_ points)</sup></sub></i>
+<h1 id=Weapon-specific>
+    🏆 Weapon-specific <i><sub><sup>(17 achievements - 202 points)</sup></sub></i>
 </h1>
 
-General_info_about_achievement_category
+This category is all about combat mastery; specifically, how well you can handle each weapon or lethal tool in your arsenal under mission-specific conditions. These achievements are designed to push you beyond just “using” a weapon. Instead, they focus on precision, efficiency, timing, and creativity in applying firepower across various scenarios.
+Each challenge in this category is tied to a particular mission and usually involves strict conditions; like hitting accuracy targets, killing multiple enemies with a single action, or using alternate fire modes effectively. Some achievements reward aggression, while others reward control and tactical restraint.
 
-> [!NOTE]
-> Note_info
+> [!WARNING]
+> The following achievements are highly missable due to strict resource requirements and limited in-mission supplies. If you're aiming to complete them, preparation is critical. Starting the mission without the necessary gear may make these achievements impossible to unlock on that run.
+> 1. **You Shouldn't Have Been Standing There (Mission 12)** <br> This achievement requires the **H.R.E.F. It is a **missable weapon**, and skipping it during the previous missions will make this achievement **impossible to unlock**.
+> 2. **Area 51's Best-Kept Secret (Mission 12)** <br> This achievement requires the **Rail Laser** weapon. It is a **one-time pickup** — if you miss it, you cannot backtrack or reattempt within the same run. Be sure to retrieve it before moving forward.  
+> 3. **Wallhacks: Enabled (Mission 15)** <br> Requires eliminating enemies through Riot Walls. This mission may not offer pickups of Riot Walls. If you begin the mission with none in your inventory, you will likely not have enough opportunities to meet the requirement.
+> 4. **Not So Combat-Ready Now, Huh? (Mission 15)** <br> Requires eliminating Combat Bots using the Rocket Launcher or Frag Grenades. While rocket ammo may be found later in the mission, you must destroy early Combat Bots before reaching those supplies. Starting the mission with 0 rockets can make this one impossible to complete.
+> 5. **Icarus Protocol: Engaged (Mission 17)** <br> One of the most important and strict achievements in the set. You must inject 5 enemies with the Sniper’s neural virus alt-fire, which consumes 5 rounds per use. This means you need at least 25 rounds total (5 in the mag, 20 in reserve). There is only one known crate that provides 5 rounds during the mission. If you don’t bring enough with you, you won’t have the ammo to complete this.
+> 6. **Mini Gear Solid (Mission 17)** <br> Requires deploying 3 Spiderbots simultaneously and hacking one to eliminate 3 enemies without losing a unit. While the mission contains some Spiderbot pickups, starting with fewer than 3 makes this achievement much more difficult, especially due to limited safe deployment areas as the mission progresses.
 
-> #### Additional Notes
-> - additional_notes
->
-> - additional_notes
->
-> **Sub_Title**: additional_notes
 
-### Misc_AchievementCategory Achievement List
+## Additional Notes  
+Understanding each weapon's **ammo reserve** and practical **combat role** is crucial for success in *Project: Snowblind*. Below is a breakdown of the max carry limits for each item, along with key notes on their usage:
 
-| Title <sub><sup><i>(dev_id)</i></sup></sub> | Guidance & Insights |
+> ### 🧠 Tactical & Hacking Tools  
+> **Ice-Pick** — *Max Carry: 5*  
+> Used for quick hacks or silent takedowns. Essential for stealth and hacking security panels.
+> **Spiderbots** — *Max Carry: 5*  
+> Deployable bots that can be hacked to assist in combat. Vital for achievements like *Mini Gear Solid*. Start missions with at least 3 for flexibility.  
+> 
+> ### 🔫 Primary Firearms  
+> **Pistol** — *Max Reserve: 240*  
+> Basic but reliable. Especially important in achievements requiring limited firepower (*e.g.,* *No Time to Reload*).  
+> **Carbine** — *Max Reserve: 240*  
+> Your go-to all-rounder. Balanced for damage, accuracy, and availability. Common choice for kill count challenges.  
+> **Shotgun** — *Max Reserve: 56*  
+> High damage in close range. Excellent for tight encounters or crowd control. Used in *Knee-Deep in Buckshot*.  
+> **Sniper Rifle** — *Max Reserve: 20*  
+> Precision long-range weapon with a special alt-fire (Neural Virus). Key for stealth or virus-injection challenges like *Icarus Protocol: Engaged*.  
+> 
+> ### 🧪 Experimental & Heavy Weapons  
+> **Rail Laser** — *Max Reserve: 250*  
+> Fires through walls. Crucial for achievements like *Wallhacks: Enabled*. Scarce ammo—enter mission stocked up.  
+> **H.R.E.F.** — *Max Reserve: 250*  
+> Powerful energy weapon, effective on enemy tech units. Excellent for explosive takedowns (*e.g.,* *You Shouldn’t Have Been Standing There*).  
+> **Flechette** — *Max Reserve: 240*  
+> Fast-firing needle rounds. Works extremely well with augmentations like Reflex Boost. Key for *Like Tears in Rain* and *The Quick and the Dead*.  
+> 
+> ### 💣 Grenades & Deployables  
+> **Frag Grenade** — *Max Carry: 8*  
+> General explosive used for group kills. Check supply before challenges requiring multi-kills.  
+> **Flash Bang** — *Max Carry: 8*  
+> Used to blind enemies. Pairs well with precision weapons for stunned eliminations.  
+> **EMP Grenade** — *Max Carry: 8*  
+> Shuts down electronics and cloaked enemies. Required for *Kept You Waiting, Huh?* and bot-related missions.  
+> **Gas Grenade** — *Max Carry: 8*  
+> Effective for crowd control and disorientation. Works well with weapons like the Carbine.  
+> **Riot Walls** — *Max Carry: 8*  
+> Deployable cover. Absolutely essential for *Wallhacks: Enabled*. Make sure to stock up before the mission—resupply is rare.  
+> 
+
+🛠 **Pro Tip:**  
+Many achievements are tightly tied to specific weapons or tools. Running out of ammo or entering a mission unequipped can make them impossible. Always double-check your inventory before critical missions, and bring extra supplies whenever possible.
+
+### Weapon-specific Achievement List
+
+| Title | Guidance & Insights |
 |:---:|---|
-| <h3 id=a_placeholderID>**title_placeholder**</h3><br><sub>*a_placeholderID*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | _GENERAL_EXPLANATION_HERE_ <br><br> <h4>Fail Conditions</h4> - _fail_condition_info_ <br> <sub>If any fail condition is met, the player can easily retry the achievement by ... </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when ... <br> - A [Measured Indicator](#RA_Measured) tracks ... up to ... <br><br> <sub> **Misc note ⁃** *_MISC_NOTE_HERE_* </sub> <br> <sub>**Developer note ⁃** *_DEVELOPER_NOTE_HERE_* </sub> |
+| <h3 id=516046>**One Gun, One Chopper**</h3> ![Achievement badge icon](https://i.retroachievements.org/Badge/583895.png "Achievement badge icon") | In Mission 01, after completing the final courtyard objective and entering the next area, you'll find a stationary turret near a statue. When the Republic helicopter arrives, approach the turret and press the Square button to take control. Use it to shoot down the helicopter. Once it's destroyed, a cutscene will play and the achievement will unlock. <h4>~~Fail Conditions~~</h4> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the turret is active or being operated. |
 
 🔗 [Back to Table of Contents](#ToC)
 
