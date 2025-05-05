@@ -24,7 +24,7 @@ An important thing to note is about an imprisoned werewolf in Walse Castle. Don�
 18.	Pirate’s Cave (2nd visit) – operate the switch next to the pirate flag, then enter the left room – Tent
 19.	Pirate’s Cave (2nd visit) – same as #18 – Ether
 20.	Pirate’s Cave (2nd visit) – same as #18 – 300 gil
-21.	Ship Graveyard – **this dungeon is permanently gone in World 3** - from the starting boat, go down a long plant and hop on a stone, where you’ll jump along more stones that appear to a small plank with a chest - Flail
+21.	Ship Graveyard – **this dungeon is permanently gone in World 3** - from the starting boat, go down a long plank and hop on a stone, where you’ll jump along more stones that appear to a small plank with a chest - Flail
 22.	Ship Graveyard – small room in second boat, with rotted flooring – Tent
 23.	Ship Graveyard – box with skull and crossbones symbol submerged in water - 990 gil
 24.	Ship Graveyard – from #23, go into upper door, go down stairs, and go beneath upper floor -Phoenix Down
