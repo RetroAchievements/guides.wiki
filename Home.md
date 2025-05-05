@@ -59,11 +59,14 @@ List of platforms with guides:
 * [Genesis/Mega Drive](Mega-Drive)
 * [Sega CD](Sega-CD)
 * [Saturn](Saturn)
+* [Dreamcast](Dreamcast)
 
 ### NEC
 * [PC Engine/TurboGrafx-16](PC-Engine)
 
 ### Other
+* [3DO Interactive Multiplayer](3DO)
+* [Apple II](Apple-II)
 * [Arcade](Arcade)
 * [MSX](MSX)
 * [Watara Supervision](Watara-Supervision)
