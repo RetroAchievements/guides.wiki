@@ -65,7 +65,7 @@ List of platforms with guides:
 * [PC Engine/TurboGrafx-16](PC-Engine)
 
 ### Other
-* [3DO Interactive Multiplayer](3DO)
+* [3DO Interactive Multiplayer](3DO-Interactive-Multiplayer)
 * [Apple II](Apple-II)
 * [Arcade](Arcade)
 * [MSX](MSX)
