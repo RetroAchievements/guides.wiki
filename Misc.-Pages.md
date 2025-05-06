@@ -9,4 +9,5 @@ This is for miscellaneous pages that are not necessarily a guide for a game but 
 * [Ogre Battle: March of the Black Queen Routing](https://github.com/RetroAchievements/guides/wiki/Ogre-Battle:-March-of-the-Black-Queen-Routing)
 * [Retreon Setup Guide](Retreon-Setup-Guide)
 * [Template (RAGuides)](Template-(RAGuides))
+* [ASolidSnack’s RA Guide Template](https://github.com/RetroAchievements/guides/wiki/ASolidSnack%E2%80%99s-RA-Guide-Template-(Intermediate%E2%80%90Level-Use))
 * [WIP Guides](WIP-Guides)
