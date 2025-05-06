@@ -1,15 +1,15 @@
-## Template Introduction
+# Template Introduction
 - This template uses markdown tables and some basic HTML in order to create a somewhat full RAguide. So if you haven't heard of any of that before, you might have a harder time using this template.
-- The template posted here may be out-of-date. I sometimes keep adding or changing stuff to my template and upload changes to my [github](https://github.com/QuentinBultinck/RetroAchievements/blob/main/Misc/Templates/Discord_Templates/Achievement-NewsAnnouncement_Template.txt), so refer there if you want the most up-to-date version.
+- The template posted here may be out-of-date. I sometimes keep adding or changing stuff to my template and upload changes to my [GitHub - RetroAchievements Repository](https://github.com/QuentinBultinck/RetroAchievements), so refer there if you want the most up-to-date version.
 
 **Template Examples In-action**
 - [Shadow of Destiny | Shadow of Memories (PlayStation Portable)](https://github.com/RetroAchievements/guides/wiki/Shadow-of-Destiny-%7C-Shadow-of-Memories-(PlayStation-Portable)) _(uses an older version)_
 - [Red Dead Revolver (PlayStation 2)](https://github.com/RetroAchievements/guides/wiki/Red-Dead-Revolver-(PlayStation-2)) 
 - [\~Prototype\~ Red Dead Revolver (PlayStation 2)](https://github.com/RetroAchievements/guides/wiki/~Prototype~-Red-Dead-Revolver-(PlayStation-2)) _(most recent)_
 
-### The guide template starts below the underlying line.
+In order to use the template, I'd advise copy-pasting the markdown code from my [GitHub - ASolidSnack’s RA Guide Template](https://github.com/QuentinBultinck/RetroAchievements/blob/main/Misc/Templates/AchievementGuide_Template.md)
 
----
+### ⏬ **THE GUIDE TEMPLATE STARTS HERE** ⏬
 
 
 # **Retro Achievements Guide** <br> 🔶 ***_GAME_TITLE_HERE_*** <sub><sup> (_PLATFORM_HERE_) </sup></sub>
