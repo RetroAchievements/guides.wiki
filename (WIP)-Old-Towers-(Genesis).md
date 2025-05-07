@@ -98,7 +98,7 @@ _Beat Tower 2 (Levels 11-20) without dying_
 _Beat Tower 3 (Levels 21-25) without dying_
 </pre></big>
 
-> [!NOTE]
+> [!IMPORTANT]
 > _**First Try!** and **Victory Lap** require you to start a run from the title screen because the game remembers how many times you've died even on successive runs._
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579243.png">
@@ -119,7 +119,7 @@ _Beat the game with 0 total deads twice in a row_
 
 You've planned your routes, but now how quickly can you execute? Earn these achievements by completing each tower as fast as possible.
 
-> [!IMPORTANT]
+> [!NOTE]
 > _These time limits might feel tight at first, but they're generally tuned to allow you about 1 accidental death each. See the [Leaderboards](#-leaderboards) section for details on how the timer works._
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579245.png">
