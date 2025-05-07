@@ -4,7 +4,7 @@
   <img width="320" height="240" src="https://media.retroachievements.org/Images/110171.png" alt="Old Towers - Key Art">
 </p>
 
-## 📜 Set Information
+## 📜Set Information
 
 ```
 🏆 Achievement Count: 17
@@ -20,7 +20,7 @@
 + You can restart the current level at any time by pressing the 'C' button.
 + There is no penalty for dying. Even if you run out of lives and have to continue, you will restart on the same level you left off at.
 
-## 🏆 Achievements
+## 🏆Achievements
 
 ### Progression <sub><sup>(6 achievements, 25 points)</sup></sub>
 
@@ -189,7 +189,7 @@ _Break all the bricks on Level 23_
 > ⬅️ ⬆️ ⬇️ ⬆️ ⬅️ ➡️ ⬆️ ➡️ ⬆️ ⬇️ ⬅️ ➡️ ⬇️ ➡️ ⬇️ ⬅️ ➡️ ⬅️ ⬆️ ⬇️ ⬅️ ⬇️ ⬆️ ⬅️ ⬆️ ⬅️ ➡️ ⬅️ ➡️ ⬆️ ➡️ ⬆️ ⬇️ ➡️ ⬆️ ⬇️ ⬆️ ➡️ ⬅️ ⬆️ ⬅️ ⬇️ ⬆️ ⬅️ ⬇️ ⬅️ ⬇️ ➡️ ⬅️ ⬆️ ➡️ ⬆️ ➡️ ⬇️ ➡️ ⬇️ ⬅️ ➡️ ⬆️ ⬅️ ⬆️
 > </details>
 
-## 🥇 Leaderboards
+## 🥇Leaderboards
 
 Race through the towers to become the champion!
 
@@ -202,7 +202,7 @@ Race through the towers to become the champion!
 | [Tower 2 Speedrun](https://retroachievements.org/leaderboardinfo.php?i=128376) | Beat Tower 2 (Levels 11-20) in the quickest time | Begin playing on Level 11 | Beat Level 20 | Return to Title Screen |
 | [Tower 3 Speedrun](https://retroachievements.org/leaderboardinfo.php?i=128377) | Beat Tower 3 (Levels 21-25) in the quickest time | Begin playing on Level 21 | Beat Level 25 | Return to Title Screen |
 
-## 👨‍👩‍👧‍👦 Credits
+## 👨‍👩‍👧‍👦Credits
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/UserPic/Drakmyth.png">
 
@@ -210,3 +210,11 @@ Race through the towers to become the champion!
 [Drakmyth](https://retroachievements.org/user/Drakmyth)
 _Set Developer | Badge Designer | RA-Guide Author_
 </pre></big>
+
+## 🔗Related Links
+
++ [Game Page](https://retroachievements.org/game/33403)
++ [Official Forum Topic](https://retroachievements.org/forums/topic/30424)
++ [Old Towers on itch.io](https://retroachievements.org/redirect?url=https%3A%2F%2Fretrosouls.itch.io%2Fold-towers)
++ [More games by Retrosouls](https://retroachievements.org/redirect?url=https%3A%2F%2Fwww.retrosouls.net%2F)
++ [Old Towers on GameFAQs](https://gamefaqs.gamespot.com/genesis/357550-old-towers)
