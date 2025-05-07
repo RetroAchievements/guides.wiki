@@ -211,6 +211,13 @@ Race through the towers to become the champion!
 _Set Developer | Badge Designer | RA-Guide Author_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/UserPic/1stPrize.png">
+
+<big><pre>
+[1stPrize](https://retroachievements.org/user/1stPrize)
+_Playtester_
+</pre></big>
+
 ## 🔗Related Links
 
 + [Game Page](https://retroachievements.org/game/33403)
