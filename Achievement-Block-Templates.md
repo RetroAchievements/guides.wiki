@@ -21,25 +21,6 @@ The following page has achievement code blocks templates that you can use in you
 
 ## Achievement Block #1
 
-### Code Block
-
-```Markdown
-
-![](Unlocked achievement icon link) [Achievement name (Points)](Achievement page link)   
-_Achievement description_
-
-Here you can put the guide (text, GIFs, and videos) for the achievement.
-```
-
-### Preview
-
-![](https://media.retroachievements.org/Badge/250336.png) [That Was Easy (3)]( https://retroachievements.org/achievement/9)   
-_Complete the first act in Green Hill Zone_
-
-Beat the first act in Green Hill Zone. To do this, you have to hold right and jump whenever you see an enemy.
-
-## Achievement Block #2
-
 > [!NOTE]
 > This block does not require a link to the achievement.
 
@@ -67,14 +48,14 @@ Complete the first act in Green Hill Zone
 
 Beat the first act in Green Hill Zone. To do this, you have to hold right and jump whenever you see an enemy.
 
-## Achievement Block #3
+## Achievement Block #2
 
 > [!NOTE]
 > Useful when you need to describe multiple achievements that can be unlocked in the same area, scenario, etc.
 
 ### Code Block
 
-```Markdown
+```md
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
