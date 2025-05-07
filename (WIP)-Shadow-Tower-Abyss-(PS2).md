@@ -28,6 +28,6 @@ White Wall (12)
 
 Scouring Rush (17)
 
-***
-
 ![Scouring Rush](https://github.com/user-attachments/assets/78c07400-6e5f-4fb8-9698-ed626ccd3d85)
+
+***
