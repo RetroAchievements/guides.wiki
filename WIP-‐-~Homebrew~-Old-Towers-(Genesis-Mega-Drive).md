@@ -1,4 +1,4 @@
-# **Achievement Guide** - **Old Towers** <sub><sup> (Genesis/Mega Drive) </sup></sub>
+# Achievement Guide • Old Towers ![Static Badge](https://img.shields.io/badge/Homebrew-blue)
 
 <p align="center">
   <img width="320" height="240" src="https://media.retroachievements.org/Images/110171.png" alt="Old Towers - Key Art">
