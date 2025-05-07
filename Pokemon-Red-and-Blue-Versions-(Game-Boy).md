@@ -239,13 +239,13 @@ This Section will have multiple subsections. The first, [Adventure Achievements]
 
 ### Boulder Badge
 
-As you begin the game, pick your starter. Bulbasaur is probably the easiest, as it makes the first two gyms easier, but pick whoever you choose. After you fight Blue for the first time, go ahead and head north to Viridian City. Whatever you do, **DO NOT** catch any Pokemon, as that will lock you out of our first missable achievement. Don't even bother buying any Poke Balls. If you do, you can throw them away.
+As you begin the game, pick your starter. Bulbasaur is probably the easiest, as it makes the first two gyms easier, but pick whoever you prefer! After you fight Blue for the first time, go ahead and head north to Viridian City. Whatever you do, **DO NOT** catch any Pokemon, as that will lock you out of our first missable achievement. Don't even bother buying any Poke Balls. If you do, you can throw them away.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120732.png">
 
 <big><pre>
 [Free Points (1)](https://retroachievements.org/achievement/108020)
-*Obtain a free sample courtesy of the Viridian City Pokemon Mart.*
+_Get a free sample courtesy of the Viridian City Pokémon Mart._
 </pre></big>
 
 As you head north to Viridian City, talk to the first person on your left to grab a free Potion.
@@ -254,7 +254,7 @@ As you head north to Viridian City, talk to the first person on your left to gra
 
 <big><pre>
 [Journey Has Started (5)](https://retroachievements.org/achievement/108022)
-*Obtain the Pokedex.*
+_Obtain the Pokédex._
 </pre></big>
 
 Grab Oak's Parcel from the Poke Mart in Viridian and bring it back, and Oak will give you the Pokedex.
@@ -263,7 +263,7 @@ Grab Oak's Parcel from the Poke Mart in Viridian and bring it back, and Oak will
 
 <big><pre>
 [The United Cities of Kanto (2)](https://retroachievements.org/achievement/108021)
-*Obtain a map of the region.*
+_Obtain a map of the Kanto region._
 </pre></big>
 
 After getting the Pokedex, head to Blue's house north of the lab and his sister will give you the Town Map. After that, start training for the next rival fight, but remember - don't catch any Pokemon or buy any Poke Balls!
@@ -272,7 +272,7 @@ After getting the Pokedex, head to Blue's house north of the lab and his sister 
 
 <big><pre>
 [Parting Gift (5)](https://retroachievements.org/achievement/108023)
-*Obtain 5 Poke Balls from Prof. Oak.*
+_Obtain 5 Poké Balls from Prof. Oak._
 </pre></big>
 
 **MISSABLE**
@@ -291,7 +291,7 @@ Once you defeat Blue, go ahead and return to Professor Oak, who will give you a 
 
 <big><pre>
 [Setting the Forest Ablaze (5)](https://retroachievements.org/achievement/108024)
-*Find every Item and defeat every Trainer in Viridian Forest.*
+_Find every item and defeat every trainer in Viridian Forest._
 </pre></big>
 
 <details>
@@ -326,7 +326,7 @@ Once you defeat Blue, go ahead and return to Professor Oak, who will give you a 
 
 <big><pre>
 [Anybody Home? (5)](https://retroachievements.org/achievement/108026)
-*Go from one entrance of Viridian Forest to the other without initiating any wild encounters. (No resetting, no Repel or Cut)*
+_Without resetting, and without using Repels or Cut, get from one entrance of Viridian Forest to the other without initiating any wild encounters._
 </pre></big>
 
 You don't have to get this on the first try, so if you run into a Pokemon, exit the forest and try again.
@@ -342,15 +342,15 @@ Basically, what you'll want to do, coming from the north side, is to walk throug
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120716.png">
 
 <big><pre>
-[Defeat Brock (5)](https://retroachievements.org/achievement/4401)
-*Earn the Boulder Badge in Pewter City.*
+[Rock-Solid Boulder Badge (5)](https://retroachievements.org/achievement/4401)
+_Defeat Brock and earn the Boulder Badge in Pewter City._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120715.png">
 
 <big><pre>
 [Rock Smash (5)](https://retroachievements.org/achievement/108058)
-*Defeat Brock on Set Mode without using items in battle. (Level 14 Cap)*
+_Defeat Brock on Set Mode without using items in battle and without using Pokémon above level 14._
 </pre></big>
 
 **MISSABLE**
@@ -369,7 +369,7 @@ Make sure to buy the Magikarp in Mt. Moon Pokemon Center - it's considered to be
 
 <big><pre>
 [Shoot for the Moon (5)](https://retroachievements.org/achievement/108025)
-*Find every Item and defeat every Trainer in Mt. Moon.*
+_Find every item and defeat every trainer in Mt. Moon._
 </pre></big>
 
 <details>
@@ -433,7 +433,7 @@ Make sure you keep the Moon Stones you get in here. There are only five in the g
 
 <big><pre>
 [Only Take One (5)](https://retroachievements.org/achievement/4414)
-*Choose a Fossil at the end of Mt. Moon.*
+_Choose the Helix Fossil or the Dome Fossil at the end of Mt. Moon._
 </pre></big>
 
 You can take whichever you want. You won't be able to revive them until much later in the story, so it probably doesn't matter too much, but I think Omastar is better, strictly speaking.
@@ -445,15 +445,16 @@ Again, once you jump down into Cerulean City, you won't be able to return to Pew
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120711.png">
 
 <big><pre>
-[Defeat Misty (5)](https://retroachievements.org/achievement/4402)
-*Earn the Cascade Badge in Cerulean City.*
+[Raindrop Cascade Badge (5)](https://retroachievements.org/achievement/4402)
+_Defeat Misty and earn the Cascade Badge in Cerulean City._
 </pre></big>
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120710.png">
 
 <big><pre>
 [Pool's Closed (5)](https://retroachievements.org/achievement/108059)
-*Defeat Misty on Set Mode without using items in battle. (Level 21 Cap)*
+_Defeat Misty on Set Mode without using items in battle and without using Pokémon above level 21._
 </pre></big>
 
 **MISSABLE**
@@ -482,8 +483,8 @@ You'll also want to grab the Old Rod and the Bike Voucher while you're here.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120682.png">
 
 <big><pre>
-[I Like To Ride It (5)](https://retroachievements.org/achievement/108049)
-*Obtain the Bicycle from the Bike Shop in Cerulean City.*
+[I Like to Ride It (5)](https://retroachievements.org/achievement/108049)
+_Obtain the Bicycle from the Bike Shop in Cerulean City._
 </pre></big>
 
 Once you get the Bike Voucher by listening to the old man in the Pokemon Fan Club north of the Vermilion Gym, you can head back to Cerulean City and obtain the Bike. There's no pressing need, though, so you can do it later if you'd like.
@@ -498,7 +499,7 @@ Also keep in mind that Lt. Surge's level cap is only 24, so make sure you're spr
 
 <big><pre>
 [Sleeping Giant (2)](https://retroachievements.org/achievement/108138)
-*Be told about a legendary Pokemon that sleeps a lot.*
+_Be told about a legendary Pokémon that sleeps a lot._
 </pre></big>
 
 **MISSABLE**
@@ -511,7 +512,7 @@ The man who tells you about Snorlax is located on the second floor, in the leftm
 
 <big><pre>
 [My Heart Will Go On (10)](https://retroachievements.org/achievement/108029)
-*Collect all optional Items and defeat all optional Trainers on the S.S. Anne.*
+_Collect every optional item and defeat every optional trainer on the S.S. Anne._
 </pre></big>
 
 **MISSABLE**
@@ -583,7 +584,7 @@ Make sure you get all of them before you get HM01 Cut!
 
 <big><pre>
 [A Boatload of Fun (5)](https://retroachievements.org/achievement/108030)
-*Rub the Captain's Back on the S.S. Anne and obtain HM01 Cut.*
+_Rub the Captain's back on the S.S. Anne and obtain HM01 Cut._
 </pre></big>
 
 Once you get Cut, make sure that you have picked up all the items and battled all the trainers you need to. The S.S. Anne will depart as soon as you exit.
@@ -597,15 +598,15 @@ Cut opens up a lot for us, but since we're in Vermilion, let's go ahead and chal
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120704.png">
 
 <big><pre>
-[Defeat Lt. Surge (5)](https://retroachievements.org/achievement/4403)
-*Earn the Thunder Badge in Vermillion City.*
+[Sunny Thunder Badge (5)](https://retroachievements.org/achievement/4403)
+_Defeat Lt. Surge and earn the Thunder Badge in Vermillion City._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120702.png">
 
 <big><pre>
 [One Man Army (5)](https://retroachievements.org/achievement/108060)
-*Defeat Lt. Surge on Set Mode without using items in battle. (Level 24 Cap)*
+_Defeat Lt. Surge on Set Mode without using items in battle and without using Pokémon above level 24._
 </pre></big>
 
 **MISSABLE**
@@ -627,7 +628,7 @@ After defeating Surge, head east to Route 11.
 
 <big><pre>
 [Lawn Mower (2)](https://retroachievements.org/achievement/108035)
-*Cut the grass.*
+_Cut the grass._
 </pre></big>
 
 When you're next to tall grass, you can use Cut to clear a patch of it, allowing you to (very tediously) walk risk-free through a route. Probably not all that useful, but it's a neat feature!
@@ -636,7 +637,7 @@ When you're next to tall grass, you can use Cut to clear a patch of it, allowing
 
 <big><pre>
 [Metal Detector (5)](https://retroachievements.org/achievement/108027)
-*Obtain the Itemfinder from the Aide on Route 11.*
+_Obtain the Itemfinder from Prof. Oak's aide on Route 11._
 </pre></big>
 
 The Aide is found on the second floor of the gate on the east side of route 11. If you have caught 30 types of Pokemon, he'll give you the Itemfinder. Next to him is a guy who will trade Nidorina for Nidorino. Again, unimpressive, but it's required.
@@ -649,7 +650,7 @@ You can't head east any more because Snorlax is blocking the way, so head throug
 
 <big><pre>
 [Flashing Lights Warning (5)](https://retroachievements.org/achievement/108028)
-*Obtain HM05 Flash from the Aide on Route 2.*
+_Obtain HM05 Flash from Prof. Oak's aide on Route 2._
 </pre></big>
 
 Further south, there's another gate where an Aide will give you HM05 Flash if you've caught at least 10 types of Pokemon. Again, HMs can't be overwritten in this game, so be careful about who you teach it to.
@@ -661,15 +662,15 @@ Once you reach Celadon, you can pick up Eevee through the back door of the Pokem
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120656.png">
 
 <big><pre>
-[Defeat Erika (5)](https://retroachievements.org/achievement/4404)
-*Earn the Rainbow Badge in Celadon City.*
+[Floral Rainbow Badge (5)](https://retroachievements.org/achievement/4404)
+_Defeat Erika and earn the Rainbow Badge in Celadon City._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120655.png">
 
 <big><pre>
 [Kicking Some Grass (10)](https://retroachievements.org/achievement/108061)
-*Defeat Erika on Set Mode without using items in battle. (Level 29 Cap)*
+_Defeat Erika on Set Mode without using items in battle and without using Pokémon above level 29._
 </pre></big>
 
 **MISSABLE**
@@ -695,7 +696,7 @@ The Rocket Hideout is located within the Celadon Game Corner. You could try a fe
 
 <big><pre>
 [Raiding the Vault (5)](https://retroachievements.org/achievement/108039)
-*Find every Item and defeat every Trainer in the Rocket Hideout.*
+_Find every item and defeat every trainer in the Rocket Hideout._
 </pre></big>
 
 <details>
@@ -771,10 +772,10 @@ The Rocket Hideout is located within the Celadon Game Corner. You could try a fe
 
 <big><pre>
 [Ghost Buster (5)](https://retroachievements.org/achievement/108038)
-*Obtain the Silph Scope from the Rocket Hideout.*
+_Obtain the Silph Scope from the Rocket Hideout._
 </pre></big>
 
-Now that you've gone to all that effort to get the Silph Scope, go ahead and put it (and the Lift Key) into your PC so you can get an achievement in the Pokemon Tower. Before you head back to Lavender Town, take a short detour to the west, onto Route 16. This will allow you to grab Fly, which will be very useful.
+Now that you've gone to all that effort to get the Silph Scope, go ahead and put it (and the Lift Key) into your PC, as an achievement in the Pokemon Tower requires you to pass the ghost *without* using the Silph Scope. Before you head back to Lavender Town, take a short detour to the west, onto Route 16. This will allow you to grab Fly, which will be very useful.
 
 ---
 
@@ -782,7 +783,7 @@ Now that you've gone to all that effort to get the Silph Scope, go ahead and put
 
 <big><pre>
 [Prepare For Liftoff (5)](https://retroachievements.org/achievement/108036)
-*Obtain HM02 Fly from the secret house on Route 16.*
+_Obtain HM02 Fly from the secret house on Route 16._
 </pre></big>
 
 Snorlax will be blocking the entrance to Route 16 proper, but you can Cut a tree to go through the northern path instead. Doing so, you'll find a house with a woman who will give you the Fly HM! If you brought an HM friend like Farfetch'd, you can teach it to them now, and Fly straight to Lavender Town. Otherwise, you can walk back to Celadon and go east, potentially unlocking the gates to Saffron City by giving the guards a drink item.
@@ -791,7 +792,7 @@ Snorlax will be blocking the entrance to Route 16 proper, but you can Cut a tree
 
 <big><pre>
 [Grave Robbing (5)](https://retroachievements.org/achievement/108041)
-*Find every Item and defeat every Trainer in the Pokemon Tower.*
+_Find every item and defeat every trainer in the Pokémon Tower._
 </pre></big>
 
 <details>
@@ -857,7 +858,7 @@ Snorlax will be blocking the entrance to Route 16 proper, but you can Cut a tree
 
 <big><pre>
 [Dearly Beloved (5)](https://retroachievements.org/achievement/108040)
-*Gift the forced Ghost encounter at the top of Lavender Tower a Poke Doll to calm it without using the Silph Scope.*
+_Gift the Ghost at the top of Lavender Tower a Poké Doll to calm it without using the Silph Scope._
 </pre></big>
 
 **MISSABLE**
@@ -870,7 +871,7 @@ If you encounter the Ghost at the top without a Silph Scope in your inventory, y
 
 <big><pre>
 [GHOST!? (5)](https://retroachievements.org/achievement/4418)
-*Save Mr. Fuji and obtain the Poke Flute.*
+_Save Mr. Fuji and obtain the Poké Flute._
 </pre></big>
 
 After getting to the top floor and rescuing Mr. Fuji, make sure you talk to him so he'll give you the Poke Flute. If you'd like, you can go back into the Pokemon Tower with the Silph Scope to catch Gastly and Cubone.
@@ -898,7 +899,7 @@ Next, we'll fight through Silph Co. **Make sure you save** before you enter, as 
 
 <big><pre>
 [Ekans Dilos (5)](https://retroachievements.org/achievement/108069)
-*Reach the Rival in Silph Co. without defeating more than 1 trainer.*
+_Reach the Rival in Silph Co. without defeating more than 1 trainer._
 </pre></big>
 
 **MISSABLE**
@@ -919,7 +920,7 @@ Once you earn this achievement, do note that you'll have to go back and battle a
 
 <big><pre>
 [Hostage Situation (25)](https://retroachievements.org/achievement/108051)
-*Find every Item, defeat every Trainer, and open all Doors in Silph Co.*
+_Find every item, defeat every trainer, and open every door in Silph Co._
 </pre></big>
 
 **MISSABLE**
@@ -1014,8 +1015,9 @@ Note that the Trainers will disappear once you defeat Giovanni. As Grahamtams sa
 
 <big><pre>
 [Biggest Balls In Kanto (5)](https://retroachievements.org/achievement/108050)
-*Obtain the Master Ball from the President of Silph Co.*
+_Obtain the Master Ball from the President of Silph Co._
 </pre></big>
+
 
 You'll receive the Master Ball after defeating Giovanni. Once you're done, a few things open up - you can use a Poke Doll to get TM31 Mimic, and you can challenge Sabrina's gym.
 
@@ -1024,15 +1026,15 @@ You'll receive the Master Ball after defeating Giovanni. Once you're done, a few
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120628.png">
 
 <big><pre>
-[Defeat Sabrina (10)](https://retroachievements.org/achievement/4406)
-*Earn the Marsh Badge in Saffron City.*
+[Golden Marsh Badge (10)](https://retroachievements.org/achievement/4406)
+_Defeat Sabrina and earn the Marsh Badge in Saffron City._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120627.png">
 
 <big><pre>
 [Brawn Over Brains (10)](https://retroachievements.org/achievement/108063)
-*Defeat Sabrina on Set Mode without using items in battle. (Level 43 Cap)*
+_Defeat Sabrina on Set Mode without using items in battle and without using Pokémon above level 43._
 </pre></big>
 
 **MISSABLE**
@@ -1051,7 +1053,7 @@ Sabrina can be tough, as Psychic has no good counter in this game. What's more, 
 
 <big><pre>
 [Monkey's Tounge (5)](https://retroachievements.org/achievement/108064)
-*Navigate through the Saffron City Gym using the fewest amount of warps. (Start from Gym Entrance)*
+_Starting from the gym entrance, navigate through the Saffron City Gym using only 4 warps._
 </pre></big>
 
 You don't need to do this on the first try - you can come back after you defeat Sabrina.
@@ -1072,7 +1074,7 @@ Meanwhile, south of Lavender Town are Routes 12, 13, 14, and 15. These routes ha
 
 <big><pre>
 [The Sleeper Awakens (5)](https://retroachievements.org/achievement/4419)
-*Use the Pokeflute to awaken and catch Snorlax.*
+_Use the Poké Flute to awaken and catch a Snorlax._
 </pre></big>
 
 **MISSABLE**
@@ -1092,8 +1094,8 @@ In the gate from Route 15 east of Fuchsia City, you can grab two achievements:
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120637.png">
 
 <big><pre>
-[Sharing is Caring (5)](https://retroachievements.org/achievement/108044)
-*Obtain an Exp. All from the Aide in Fuchsia City.*
+[Sharing Is Caring (5)](https://retroachievements.org/achievement/108044)
+_Obtain an Exp. All from Prof. Oak's aide in Fuchsia City._
 </pre></big>
 
 Oak's Aide can be found on the second floor of the gate. If you've caught 50 species of Pokemon, you can get the EXP. All, an item that splits EXP evenly between different Pokemon in your party while it's in your bag. This can be useful for making sure your Pokemon stay under a level cap, or for leveling up multiple species of Pokemon to evolve them.
@@ -1102,7 +1104,7 @@ Oak's Aide can be found on the second floor of the gate. If you've caught 50 spe
 
 <big><pre>
 [Unidentified Flying Object (2)](https://retroachievements.org/achievement/108139)
-*Glance at a mysterious bird in the distance using the binoculars.*
+_Glance at a mysterious bird in the distance using the binoculars._
 </pre></big>
 
 Also on the second floor of the gate are two pairs of binoculars. One of them will show a bird flying in the distance, and will bring up a picture of Articuno.
@@ -1117,7 +1119,7 @@ Once you enter Fuchsia City proper, you can either head straight for the Gym or 
 
 <big><pre>
 [Froggy! (5)](https://retroachievements.org/achievement/108043)
-*Obtain all 3 Fishing Rods.*
+_Obtain all 3 Fishing Rods._
 </pre></big>
 
 If you got the Old Rod in Vermilion City and the Super Rod from the house on Route 12, then you can get this achievement by getting the Good Rod from the house directly to the east of the Warden's.
@@ -1125,15 +1127,15 @@ If you got the Old Rod in Vermilion City and the Super Rod from the house on Rou
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120643.png">
 
 <big><pre>
-[Defeat Koga (10)](https://retroachievements.org/achievement/4405)
-*Earn the Soul Badge in Fuchsia City.*
+[Heart and Soul Badge (10)](https://retroachievements.org/achievement/4405)
+_Defeat Koga and earn the Soul Badge in Fuchsia City._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120642.png">
 
 <big><pre>
 [Ninja Gaiden (10)](https://retroachievements.org/achievement/108062)
-*Defeat Koga on Set Mode without using items in battle. (Level 43 Cap)*
+_Defeat Koga on Set Mode without using items in battle and without using Pokémon above level 43._
 </pre></big>
 
 **MISSABLE**
@@ -1150,10 +1152,12 @@ After Sabrina, Koga's not so bad. All four of his Pokemon are pure Poison type, 
 
 <big><pre>
 [Ace of the Maze (5)](https://retroachievements.org/achievement/108057)
-*Navigate through the Fuchsia City Gym without bonking. (Start from Gym Entrance)*
+_Starting from the gym entrance, navigate through the Fuchsia City Gym without stopping or hitting any walls._
 </pre></big>
 
 This one isn't missable - you can retry by exiting the Gym and entering again. If you look closely, you can see the pattern of the invisible walls on the floor, so it shouldn't be too hard to avoid. As Earthsouls and Sebta mention, hitting walls, trainers, and the edge of the map will void the achievement. Basically, if you hear the "bonk" sound, it voids the achievement. As Vespidcrown suggests, go slowly and tap the button to go one space at a time if you need to.
+
+The description was updated to say you need to do it without stopping. As far as I can remember, that isn't the case. If I'm remembering wrong, feel free to reach out and let me know!
 
 ---
 
@@ -1165,7 +1169,7 @@ Before entering the Safari Zone, empty out your bag so that you have at least 12
 
 <big><pre>
 [Too Much Water (5)](https://retroachievements.org/achievement/108046)
-*Obtain HM03 Surf from the Safari Zone.*
+_Obtain HM03 Surf from the Safari Zone._
 </pre></big>
 
 Surf is found in a house in the western area. You'll have to loop around through the east and northern areas to get there, though. While you're there, you can also pick up the Gold Teeth if you'd like **but don't pick up any other items,** as you'll need to get the rest in one visit. If you want, with the rest of your time you can try fishing for Magikarp with the Old Rod for [Getting Your Money's Worth](https://retroachievements.org/achievement/108047) (see the [Safari Zone Achievements](#safari-zone-achievements)).
@@ -1174,7 +1178,7 @@ Surf is found in a house in the western area. You'll have to loop around through
 
 <big><pre>
 [No Item Left Behind (10)](https://retroachievements.org/achievement/108045)
-*Collect all optional Items in the Safari Zone in a single Safari Hunt. (No resetting)*
+_Without resetting, collect all optional items in the Safari Zone within a single Safari Hunt._
 </pre></big>
 
 **MISSABLE**
@@ -1213,7 +1217,7 @@ There are ten optional items in the Safari Zone. Try to take them area by area. 
 
 <big><pre>
 [Performance Enhancement Disk (5)](https://retroachievements.org/achievement/108048)
-*Obtain HM04 Strength from the Safari Zone Warden in Fuchsia City.*
+_Obtain HM04 Strength from the Safari Zone Warden in Fuchsia City._
 </pre></big>
 
 After your adventure in the Safari Zone, give the Gold Teeth to the Warden in his house east of the Pokemon Center. He'll give you the HM04 Strength in return. Make sure you grab the item that's nearby!
@@ -1238,7 +1242,7 @@ Once you're ready, head into the Pokemon Mansion.
 
 <big><pre>
 [GB Bungaku Zenshuu (5)](https://retroachievements.org/achievement/108054)
-*Read all Journals in the Cinnabar Mansion without leaving. (No resetting)*
+_Without resetting and without leaving the building, read every journal in the Cinnabar Mansion._
 </pre></big>
 
 There are two journals on the second floor, one on the third floor, and one in the basement.
@@ -1249,12 +1253,13 @@ Once you finish the Pokemon Mansion, **make sure** you save before you enter the
 
 <big><pre>
 [2000 IQ Super Quiz (5)](https://retroachievements.org/achievement/108056)
-*Complete all of the Quizzes in the Cinnabar Island Gym without leaving the building, fighting any trainers, or resetting.*
+_Without resetting and without leaving the building, complete all of the quizzes in the Cinnabar Island Gym without fighting any trainers._
 </pre></big>
 
 **MISSABLE**
 
 *This achievement is missable if you answer any questions incorrectly, fight any of the trainers, or leave the gym after answering any questions.*
+
 
 You'll need to get all of the quiz answers correct in one go. **Don't** save in between them - if you accidentally get one wrong, reload your save from before the Gym!
 
@@ -1272,15 +1277,15 @@ Once you answer the sixth question, the achievement will pop. At this point, you
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120762.png">
 
 <big><pre>
-[Defeat Blaine (10)](https://retroachievements.org/achievement/4407)
-*Earn the Volcano Badge at Cinnabar Island.*
+[Fiery Volcano Badge (10)](https://retroachievements.org/achievement/4407)
+_Defeat Blaine and earn the Volcano Badge at Cinnabar Island._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120769.png">
 
 <big><pre>
 [Fire Fighter (10)](https://retroachievements.org/achievement/108065)
-*Defeat Blaine on Set Mode without using items in battle. (Level 47 Cap)*
+_Defeat Blaine on Set Mode without using items in battle and without using Pokémon above level 47._
 </pre></big>
 
 **MISSABLE**
@@ -1302,15 +1307,15 @@ There's not much else to do at this point besides heading back to Viridian City 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120776.png">
 
 <big><pre>
-[Defeat Giovanni (10)](https://retroachievements.org/achievement/4408)
-*Earn the Earth Badge in Viridian City.*
+[Feathered Earth Badge (10)](https://retroachievements.org/achievement/4408)
+_Defeat Giovanni and earn the Earth Badge in Viridian City._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120775.png">
 
 <big><pre>
-[Blasting Off Again (10)](https://retroachievements.org/achievement/108068)
-*Defeat Giovanni on Set Mode without using items in battle. (Level 50 Cap)*
+[Blasting off Again (10)](https://retroachievements.org/achievement/108068)
+_Defeat Giovanni in the Viridian Gym on Set Mode without using items in battle and without using Pokémon above level 50._
 </pre></big>
 
 **MISSABLE**
@@ -1331,8 +1336,8 @@ From StrategyWiki:
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120779.png">
 
 <big><pre>
-[One Of A Kind (2)](https://retroachievements.org/achievement/108066)
-*Grab the only Item Ball in the game that is inside of a Gym.*
+[One of a Kind (2)](https://retroachievements.org/achievement/108066)
+_Grab the only item in the game that is inside of a Gym._
 </pre></big>
 
 There is a Revive tucked in a hallway to the right of the central area, as shown in the picture above.
@@ -1340,8 +1345,8 @@ There is a Revive tucked in a hallway to the right of the central area, as shown
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120916.png">
 
 <big><pre>
-[Spin to Not Win (5)](https://retroachievements.org/achievement/108067)
-*Navigate through the Viridian City Gym without using the Spin Tiles. (Start from Gym Entrance)*
+[Spin to Lose (5)](https://retroachievements.org/achievement/108067)
+_Starting from the gym entrance, navigate through the Viridian City Gym without using any spin tiles._
 </pre></big>
 
 To do this, you'll have to go through the central area, past Trainer 4 and Trainer 5. Note that Trainer 5 will block your path, so you'll need to exit the Gym and enter again to reset him. This achievement isn't missable - you can get it after defeating the gym.
@@ -1358,7 +1363,7 @@ If you can, try and keep a few Pokemon below Level 50 for the [Smogon](https://r
 
 <big><pre>
 [Victory Lap (10)](https://retroachievements.org/achievement/108140)
-*Find every Item and defeat every Trainer in Victory Road.*
+_Find every item and defeat every trainer in Victory Road._
 </pre></big>
 
 Note that if you're playing Red and don't have TM16 Pay Day (because you overwrote/discarded it), the female Cooltrainer on 1F and the Tamer on 2F both have Persians that know Pay Day. If you've defeated all other trainers and haven't earned [Wario Would Be Proud](https://retroachievements.org/achievement/108600) yet, this is your **last chance** to earn it before you'll need to start a new save file.
@@ -1409,8 +1414,8 @@ Once you reach the Indigo Plateau, take a minute to take stock of your Pokemon a
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120782.png">
 
 <big><pre>
-[Pokemon Master! (25)](https://retroachievements.org/achievement/4410)
-*Beat the Elite Four and the Champion of the Pokemon League.*
+[Pokémon Master! (25)](https://retroachievements.org/achievement/4410)
+_Beat the Elite Four and the Champion of the Pokémon League._
 </pre></big>
 
 There are five Elite Four achievements - one for just beating them, and four for beating them under specific conditions. The latter four you can overlap without too much trouble, or you can tackle them individually to make it easier. I'll go through each one individually.
@@ -1425,7 +1430,7 @@ I would recommend you tackle [Smogon](https://retroachievements.org/achievement/
 
 <big><pre>
 [Smogon (10)](https://retroachievements.org/achievement/108171)
-*Defeat the Pokemon League using Set Mode without using items in Battle. (Level 50 Cap, No resetting starting from entering door)*
+_Without resetting, beat the Pokémon League on Set Mode without using items in battle and without using Pokémon above level 50._
 </pre></big>
 
 You should save before you enter the door in case you fal and need to try again.
@@ -1461,7 +1466,7 @@ If you create a balanced level 50 team, abuse Double Team, and get a little luck
 
 <big><pre>
 [Elite Stomp (10)](https://retroachievements.org/achievement/4422)
-*Beat the Pokemon League with only one Pokemon in your party. (No resetting starting from entering door, No Mew or Mewtwo)*
+_Without resetting, beat the Pokémon League with only one Pokémon in your party; it cannot be Mew or Mewtwo. _
 </pre></big>
 
 This one is decently easy to combine with [Prof. Perfect](https://retroachievements.org/achievement/108170) - if you do it with a Pokemon who's less than level 60, you'll unlock both at the same time.
@@ -1480,7 +1485,7 @@ Being able to use items makes this one relatively easy. I think if you took a Le
 
 <big><pre>
 [Prof. Perfect (10)](https://retroachievements.org/achievement/108170)
-*Defeat the Pokemon League without having any Pokemon faint. (Level 60 Cap, No resetting starting from entering door)*
+_Without resetting, beat the Pokémon League without having any Pokémon faint and without using Pokémon above level 60._
 </pre></big>
 
 As stated above, it's not too difficult to combine this with [Elite Stomp](https://retroachievements.org/achievement/4422). But if you want to do it separately, it's even easier. You can use Switch mode to swap out injured Pokemon and exploit the weakness of the incoming Pokemon (especially for Blue), and you can use healing items and X items to increase the survivability and destructive potential of any Pokemon.
@@ -1493,7 +1498,7 @@ Again, being able to use items makes this pretty easy. If you buff up a Pokemon 
 
 <big><pre>
 [Brand Loyalty (10)](https://retroachievements.org/achievement/108169)
-*Defeat the Pokemon League using a full party of version exclusive Pokemon. (No resetting starting from entering door)*
+_Without resetting, beat the Pokémon League with only version exclusive Pokémon. _
 </pre></big>
 
 As the achievement says, you'll need to do this with a full party. You don't need to have 6 different Pokemon, though, so you can bring multiple Pokemon of a single species if you'd like. Items are fair game, and there's no level cap. Here's some notes on all the options:
@@ -1530,7 +1535,7 @@ After defeating the Elite 4, get ready to head to Cerulean Cave. You're going to
 
 <big><pre>
 [Area Unknown (10)](https://retroachievements.org/achievement/108175)
-_Catch every Normal Wild Encounter Pokemon in Cerulean Cave without leaving the area. (No Reseting, No Master Ball)_
+_Without resetting and without leaving the cave, catch one of every Pokémon available in Cerulean Cave besides Mewtwo and fishing Pokémon without using the Master Ball._
 </pre></big>
 
 For this achievement, you'll have to catch all 15 of the cave encounters (i.e. not surfing or fishing) in Cerulean Cave without leaving the cave. This also doesn't include Mewtwo. User tomojin has created an excellent checklist, reproduced here (slightly altered to include Sandslash, as Jonny8567 notes):
@@ -1583,7 +1588,7 @@ As JungleCrew states, you can use Repels to easily encounter Ditto on 2F (the ma
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120797.png">
 
 <big><pre>
-[The Strongest Pokemon Ever! (10)](https://retroachievements.org/achievement/4421)
+[The Strongest Pokémon Ever! (10)](https://retroachievements.org/achievement/4421)
 _Catch the fabled Mewtwo._
 </pre></big>
 
@@ -1620,8 +1625,8 @@ Now that you've finished all the story content in the game, it's time to finish 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120801.png">
 
 <big><pre>
-[It's Present (5)](https://retroachievements.org/achievement/108052)
-*Claim all 6 Gift Pokemon. (Including Revived Fossils and Magikarp)*
+[No Balls Necessary (5)](https://retroachievements.org/achievement/108052)
+_Receive 6 Pokémon as gifts._
 </pre></big>
 
 As Jayzor notes, the 6 Gift Pokemon are:
@@ -1637,7 +1642,7 @@ As Jayzor notes, the 6 Gift Pokemon are:
 
 <big><pre>
 [No \~Multi~ Set Required (5)](https://retroachievements.org/achievement/108053)
-*Complete all 9 in-game trades.*
+_Complete all 9 in-game trades._
 </pre></big>
 
 The [9 trades](https://bulbapedia.bulbagarden.net/wiki/In-game_trade#Pok%C3%A9mon_Red_and_Green_(Japan),_Pok%C3%A9mon_Red_and_Blue_(Western)) are:
@@ -1658,7 +1663,7 @@ Lickitung, Mr. Mime, Jynx, and Farfetch'd can only be acquired via trade in this
 
 <big><pre>
 [Now It Is 100 Percent Safe (10)](https://retroachievements.org/achievement/108174)
-_Find and clear all of the stationary Pokemon in Kanto._
+_Defeat or catch every stationary Pokémon._
 </pre></big>
 
 As rhas777 notes, you don't necessarily have to capture all of the Pokemon, just defeat them. The 15 Pokemon are:
@@ -1674,8 +1679,8 @@ As rhas777 notes, you don't necessarily have to capture all of the Pokemon, just
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120913.png">
 
 <big><pre>
-[Disk Collector I (25)](https://retroachievements.org/achievement/108365)
-*Find all 50 not missable TMs and HMs on the overworld.*
+[Disk Collector (25)](https://retroachievements.org/achievement/108365)
+_Find all 50 unmissable TMs and HMs._
 </pre></big>
 
 [List of all TMs and HMs in Red and Blue](https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_in_Generation_I)
@@ -1690,7 +1695,7 @@ Many of the comments have suggestions of easy-to-miss TMs, so check them out if 
 
 <big><pre>
 [Living Itemfinder (25)](https://retroachievements.org/achievement/108367)
-*Find all not missable items (including hidden items) on the overworld.*
+_Find all unmissable items, including hidden items, on the overworld._
 </pre></big>
 
 If you've been keeping up on getting items by following a guide, this shouldn't be too much trouble. But it can be tough if you're missing one or two items and have no idea where they might be. If you're in that situation, the first thing I might recommend is to take a look and make sure you have the achievements for collecting all items in [Viridian Forest](https://retroachievements.org/achievement/108024), [Mt. Moon](https://retroachievements.org/achievement/108025), the [Game Corner](https://retroachievements.org/achievement/108037), the [Rocket Hideout](https://retroachievements.org/achievement/108039), the [Pokemon Tower](https://retroachievements.org/achievement/108041), [Silph Co.](https://retroachievements.org/achievement/108051), the [Viridian City Gym](https://retroachievements.org/achievement/108066)
@@ -1710,7 +1715,7 @@ You can use this [checklist](https://github.com/fattard/MissingEventFlagsChecker
 
 <big><pre>
 [Genocide Route (50)](https://retroachievements.org/achievement/108368)
-*Defeat all not missable Trainers in the Kanto region.*
+_Defeat all unmissable trainers in the Kanto region._
 </pre></big>
 
 Again, if you've been keeping up by following a guide, this shouldn't be too much trouble. This achievement doesn't include missable trainers, including:
@@ -1734,8 +1739,8 @@ You can use this [checklist](https://github.com/fattard/MissingEventFlagsChecker
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120905.png">
 
 <big><pre>
-[Preparing To Be The Very Best (5)](https://retroachievements.org/achievement/4409)
-*Assemble a full team of Pokemon.*
+[Preparing to Be the Very Best (5)](https://retroachievements.org/achievement/4409)
+_Assemble a full team of Pokémon._
 </pre></big>
 
 All you need to do is have six Pokemon in your party. You'll likely get this one without even trying.
@@ -1744,7 +1749,7 @@ All you need to do is have six Pokemon in your party. You'll likely get this one
 
 <big><pre>
 [Anti-Darwinism (2)](https://retroachievements.org/achievement/108370)
-*Prevent your Pokemon from evolving.*
+_Prevent your Pokémon from evolving._
 </pre></big>
 
 If you press the B button when a Pokemon is evolving, it will stop the evolution. Note that this may prevent it from learning a move, so it's probably best to do it on a Pokemon you don't care too much about.
@@ -1753,7 +1758,7 @@ If you press the B button when a Pokemon is evolving, it will stop the evolution
 
 <big><pre>
 [Halfway (Solo) (5)](https://retroachievements.org/achievement/4411)
-*Get the Pokemon in Slot 1 from Level 49 to Level 50.*
+_Get the Pokémon in Slot 1 from Level 49 to Level 50._
 </pre></big>
 
 You'll likely do this naturally when facing the Elite Four, or while grinding Pokemon for the Pokedex. Just make sure the Pokemon is at the front of your party.
@@ -1762,7 +1767,7 @@ You'll likely do this naturally when facing the Elite Four, or while grinding Po
 
 <big><pre>
 [Halfway (Party) (10)](https://retroachievements.org/achievement/4412)
-*Level a Pokemon from Lvl 49 to Lvl 50 in a party of Lvl 50+ Pokemon.*
+_In a party of five Pokémon of level 50 or greater, get your final Pokémon to level 50._
 </pre></big>
 
 If you didn't get this naturally, you can catch a bunch of level 50+ Pokemon in Cerulean Cave and then level up a single Pokemon from 49 to 50.
@@ -1771,7 +1776,7 @@ If you didn't get this naturally, you can catch a bunch of level 50+ Pokemon in 
 
 <big><pre>
 [Where's My Ribbon? (25)](https://retroachievements.org/achievement/108362)
-_Max out a Pokemon's Stat Experience. (Hint: Try Cerulean Cave!)_
+_Max out a Pokémon's Stat Experience._
 </pre></big>
 
 You're likely going to want to save this for last. You'll naturally grind Stat EXP while doing other things like leveling up Pokemon for Pokedex completion, so you might as well do all of that first so you can spend as little time grinding as possible. 
@@ -1790,7 +1795,7 @@ Vitamins will give a Pokemon 2560 experience in a stat. However, you can't use t
 
 Unlike later generations, there's no picking and choosing which stats you want to prioritize - you can (and will) max out every stat!
 
-In order to grind effectively, you'll have to face Pokemon with high base stats, which means we're mostly looking for fully-evolved Pokemon. The two best places are the Pokemon League and Cerulean Cave. As the description suggests, Cerulean Cave is probably slightly more efficient, as you don't have to waste as much time with text boxes and flying back to the Indigo Plateau. In either case, speedup and turbo can be very helpful.
+In order to grind effectively, you'll have to face Pokemon with high base stats, which means we're mostly looking for fully-evolved Pokemon. The two best places are the Pokemon League and Cerulean Cave. Cerulean Cave is probably slightly more efficient, as you don't have to waste as much time with text boxes and flying back to the Indigo Plateau. However, if you still need money for the Game Corner or experience to evolve Pokemon, the Pokemon League may be a good choice. Note that if you use the Exp. All, it will also divide the Stat EXP, so don't use it unless you need to! In either case, speedup and turbo can be very helpful.
 
 If you have an EV friend you've been preparing throughout the game, you shouldn't have to grind for too long. If not, you can buy 10 of each vitamin to get a head start and then start grinding.
 
@@ -1819,8 +1824,9 @@ Make sure you save before you battle them - if you KO them, they won't come back
 
 <big><pre>
 [cOmPlEtElY dIfFeReNt GaMeS (5)](https://retroachievements.org/achievement/108141)
-*Catch all of your version's exclusive Pokemon.*
+_Catch all of the Pokémon exclusive to your version of the game._
 </pre></big>
+
 
 Here are the version exclusives for each game:
 
@@ -1842,7 +1848,7 @@ Here are the version exclusives for each game:
 
 <big><pre>
 [Gotta Catch 'em All (50)](https://retroachievements.org/achievement/4425)
-*Catch all 124 Pokemon possible in either game without outside trading.*
+_Catch all 124 Pokémon possible in either game without outside trading._
 </pre></big>
 
 **MISSABLE**
@@ -1881,7 +1887,7 @@ Here is a list of all the Pokemon that you strictly must evolve by leveling inst
 | Pidgeot          | 36             | Route 21 (Level 30/32)                                                        |
 | Persian (Blue)   | 28             | Route 8 (Level 20)                                                            |
 | Primeape (Red)   | 28             | Route 8 (Level 20)                                                            |
-| Tentacruel       | 30             | Route 19/20/21 (Level (30-40)                                                 |
+| Tentacruel       | 30             | Route 19/20/21 (Level 30-40)                                                  |
 | Rapidash         | 40             | Pokemon Mansion (Level 36)                                                    |
 | Gyarados         | 20             | Route 12/13/17/18, Fuchsia City (Level 15) (use Super Rod)                    |
 | Omastar/Kabutops | 40             | Cinnabar Lab (Level 30)                                                       |
@@ -1893,7 +1899,7 @@ All other Pokemon either evolve through stones, don't evolve, or are able to be 
 
 ### Game Corner Achievements
 
-To get all of the Game Corner achievements, you'll need 32,170 coins in Blue, and 36679 coins in Red. If you bought all those coins outright, it would cost you 644,000 Pokedollars in Blue, and 734,000 Pokedollars in Red. Thankfully, by playing the slots (and with some savvy saving), we can cut that cost down considerably.
+To get all of the Game Corner achievements, you'll need 32,170 coins in Blue, and 36,679 coins in Red. If you bought all those coins outright, it would cost you 644,000 Pokedollars in Blue, and 734,000 Pokedollars in Red. Thankfully, by playing the slots (and with some savvy saving), we can cut that cost down considerably.
 
 First of all, you're going to want to pick up all the free coins on the floor and from the patrons:
 
@@ -1901,7 +1907,7 @@ First of all, you're going to want to pick up all the free coins on the floor an
 
 <big><pre>
 [Pleading Face (5)](https://retroachievements.org/achievement/108037)
-*Find all the free coins in the Celadon City Game Corner.*
+_Find all the free coins in the Celadon City Game Corner._
 </pre></big>
 
 From Bulbapedia:
@@ -1942,28 +1948,28 @@ After you pick up the free coins, save and start playing the slots. [This video 
 
 <big><pre>
 [Second Place Isn't Bad (5)](https://retroachievements.org/achievement/108179)
-*Win a Bar at the Celadon City Game Corner.*
+_Win a bar at the Celadon City Game Corner._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120667.png">
 
 <big><pre>
 [7 Grand (5)](https://retroachievements.org/achievement/108180)
-*Win a Jackpot at the Celadon City Game Corner.*
+_Win a jackpot at the Celadon City Game Corner._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120662.png">
 
 <big><pre>
 [Gambling Addict (10)](https://retroachievements.org/achievement/108181)
-*Win 3000 Credits from Slots without leaving the Game Corner.*
+_Without resetting and without leaving the building, win 3,000 coins from slots at the Celadon City Game Corner._
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120660.png">
 
 <big><pre>
-[So, rich... (5)](https://retroachievements.org/achievement/108182)
-*Have 9999 Coins at once.*
+[So Rich... (5)](https://retroachievements.org/achievement/108182)
+_Have 9,999 coins at once._
 </pre></big>
 
 You'll likely get a Bar and a Jackpot on your way to earning 3000 coins. If not, just keep playing. Once you get 3000, you can either continue to play, or if you have the funds, you can switch to buying coins outright. Once you hit 9999, save and get ready to start buying TMs.
@@ -1971,19 +1977,19 @@ You'll likely get a Bar and a Jackpot on your way to earning 3000 coins. If not,
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120914.png">
 
 <big><pre>
-[Disk Collector II (10)](https://retroachievements.org/achievement/108366)
-*Buy 1 of every TM you can buy from the Department Store and the Game Corner in one emulator session without resetting.*
+[Disk Buyer (10)](https://retroachievements.org/achievement/108366)
+_In a single session, buy 1 of every TM possible from the Department Store and Game Corner._
 </pre></big>
 
-To do this, you'll need 16500 coins, and 20000 Pokedollars. If you're buying the coins outright, you'll need 330,000 additional Pokedollars.
+You'll need 16,500 coins to buy all the Game Corner TMs, and 20,000 **additional** Pokedollars to buy all the Department Store TMs. If you're buying the coins outright, you'll need 330,000 Pokedollars.
 
-If you're following from above, you should have enough coins to buy TM15 Hyper Beam and TM23 Dragon Rage, leaving you with 1100 coins. Gamble or buy your way back up to 7700, and buy TM50 Substitute. Then, buy all the TMs at the Celadon Department Store. **Once the achievement pops,** go ahead and reset your game to the earlier save, when you had 9999 coins, and get ready to buy the Pokemon.
+If you're following from above, you should have enough coins to buy TM15 Hyper Beam and TM23 Dragon Rage, leaving you with 1100 coins. Gamble or buy your way back up to 7700, and buy TM50 Substitute. Then, buy all the TMs at the Celadon Department Store. **Once the achievement pops,** go ahead and reset your game to the earlier save, when you had 9999 coins, and get ready to buy the Pokemon. Alternatively, if you'd like to keep the TMs, you can simply gamble or buy your way back up to 9999 coins.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120896.png">
 
 <big><pre>
 [This Is Illegal, You Know (10)](https://retroachievements.org/achievement/108183)
-*Buy all of the Game Corner Pokemon in one emulator session without resetting.*
+_In a single session, buy all of the Game Corner Pokémon._
 </pre></big>
 
 If you're playing Pokemon Blue:
@@ -2007,28 +2013,32 @@ Note that you do need Porygon for the Pokedex, so don't reset afterwards to get 
 
 <big><pre>
 [Getting Your Money's Worth (5)](https://retroachievements.org/achievement/108047)
-*Catch 10 Pokemon in a single Safari Hunt. (No resetting)*
+_Without resetting, catch 10 Pokémon in a single Safari Hunt._
 </pre></big>
 
 Before you head in, it's probably a good idea to switch to a new Pokemon Box so you don't run out of space halfway through.
 
-As several users note, pretty much the only feasible way to do this is to catch Magikarp. Each ball thrown has about a 30% chance to catch Magikarp, so it's unfortunately just a matter of RNG. Thankfully, getting 10 Magikarp isn't too unlikely - there's about a 35-40% chance you'll be able to do it within 30 balls. Don't bother throwing rocks - as 14ausher notes, rocks don't boost Magikarp's catch rate because it's already maxed out.
+As several users note, the best way to do this is to catch Magikarp. Each ball thrown has about a 29-30% chance to catch Magikarp, so it's unfortunately just a matter of RNG. Thankfully, getting 10 Magikarp isn't too unlikely - there's about a 35-40% chance you'll be able to do it within 30 balls. Don't bother throwing rocks - as 14ausher notes, rocks don't boost Magikarp's catch rate because it's already maxed out.
+
+As users Flopsy and JonesTheMoblin suggest, you can also try catching other species in the grass. Strictly speaking, these species have a lower catch rate than Magikarp, although Nidoran M and F, Paras, Venonat, and Doduo are pretty close (27-28%). You can also throw rocks at other species to make them easier to catch, although the catch rate still maxes out at around 29-30%. Feel free to do it if you want a change of pace, but it's not a more efficient strategy, really.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120644.png">
 
 <big><pre>
 [Have Fun (25)](https://retroachievements.org/achievement/108177)
-*Catch Chansey, Scyther or Pinsir, Tauros and Kanghaskan in the Safari Zone in one emulator session. (Multiple Safari Hunts are fine)*
+_In a single session, catch Chansey, Tauros, Kanghaskan, and either Scyther or Pinsir in the Safari Zone._
 </pre></big>
 
-First of all, let's clarify what it means by one emulator session. You can do a soft reset by pressing A+B+START+SELECT, but don't press the reset button on the emulator. You can use as many Safari Hunts as you want, or you can soft-reset after each one to save Pokedollars if you'd like.
+This is perhaps the most infamous achievement of the set, and may take anywhere from 30 minutes to 4 hours (or even more if you don't use speedup). Make sure you have a decent block of time to attempt this, or are able leave the emulator running.
+
+First of all, let's clarify what it means by one emulator session. You can do a soft reset by pressing A+B+START+SELECT, but don't press the reset button on the emulator. You can use as many Safari Hunts as you want, or you can soft-reset after each one if you'd like.
 
 Four Pokemon doesn't seem that bad, but these are four of the rarest and hardest to catch Pokemon in the Safari Zone. Thankfully, there are a few things we can do to even the odds a little bit.
 
 * The first thing is the Repel Trick. When you use a Repel, you will only encounter wild Pokemon who are of a higher or equal level to the Pokemon in the first slot of your party. So, if you strategically place a Pokemon with a specific level in the front of your party, you can eliminate lower level encounters and give yourself a greater chance of finding the Pokemon you want. If you need a Pokemon with a specific level, you can probably find one in the Safari Zone itself. This trick does require a bit more effort, so you might find it easier to just run away from the extra encounters, especially if you're using speedup.
-* The second thing is to strategically choose which area you're looking in. Each Pokemon has one area with a 4% encounter rate and one area with a 1% encounter rate. Obviously, we're going to want to go to the area with the 4& encounter rate for the Pokemon we're trying to catch.
-* The third thing is to use the soft reset by pressing A+B+START+SELECT. If you save right when you get to the patch of grass you're hunting in, you can soft reset when your steps run out and get right back into the action instead of walking from the entrance again. This will save a ton of time, effort, and Pokedollars in the long run.
-* The final thing is not to bother with rocks or bait. To make [a long story short](https://www.dragonflycave.com/mechanics/gen-i-safari-zone), the best strategy in the Safari Zone is just to keep throwing balls. If you run low on Safari Balls it might actually be better to throw a rock or two for certain Pokemon, but because we'll likely be using a lot of steps to generate each encounter, it's unlikely that you'll get low enough for it to matter. You can use the calculator at the bottom of that page to see the odds for yourself, if you'd like.
+* The second thing is to strategically choose which area you're looking in. Each Pokemon has one area with a 4% encounter rate and one area with a 1% encounter rate. Obviously, you're going to want to go to the area with the 4& encounter rate for the Pokemon you're trying to catch.
+* The third thing is to use the soft reset by pressing A+B+START+SELECT. If you save right when you get to the patch of grass you're hunting in, you can soft reset when your steps run out and get right back into the action instead of walking from the entrance again. **This will save a ton of time, effort, and Pokedollars in the long run!**
+* The final thing is not to bother with rocks or bait. To make [a long story short](https://www.dragonflycave.com/mechanics/gen-i-safari-zone), the best strategy in the Safari Zone is just to keep throwing balls. If you run low on Safari Balls it might actually be better to throw a rock or two for certain Pokemon, but because you'll likely be using a lot of steps to generate each encounter, it's unlikely that you'll get low enough for it to matter. You can use the calculator at the bottom of that page to see the odds for yourself, if you'd like.
 
 With these four tips in mind, here's tips for each individual Pokemon:
 
@@ -2068,7 +2078,7 @@ Have fun!
 
 <big><pre>
 [Gone Critical! (5)](https://retroachievements.org/achievement/108033)
-*Land a Critical Hit 5 turns in a row in a single battle.*
+_In a single battle, land five critical hits in a row._
 </pre></big>
 
 As stated in the Intro, critical hits in this game depend on a Pokemon's Speed. [Here's](https://bulbapedia.bulbagarden.net/wiki/Critical_hit#Probability) the nitty-gritty, but the short of it is that a Pokemon using a move with a heightened critical chance (i.e. Slash, Razor Leaf, Karate Chop, or Crabhammer) that has 64 Speed or higher will always crit. Well, *almost* always (thanks, Gen 1). 64 Speed really isn't all that much, so you have a pretty decent chance of accidentally getting this if you use Slash a bunch of times back-to-back.
@@ -2079,7 +2089,7 @@ Hilariously, using the move Focus Energy or the Dire Hit item will actually lowe
 
 <big><pre>
 [Target Acquired (5)](https://retroachievements.org/achievement/108034)
-*Land 5 One-Hit KO moves in a row in a single battle.*
+_In a single battle, land five one-hit KO moves in a row._
 </pre></big>
 
 To get this, you'll have to land one of the OHKO moves (Fissure, Guillotine, or Horn Drill)
@@ -2090,7 +2100,7 @@ As Trufa (and others) mention in the comments, the secret is to use the X Accura
 
 <big><pre>
 [Stalemate (2)](https://retroachievements.org/achievement/108042)
-*Survive 20 turns in a battle without switching out or having either Pokemon be harmed. (Must be at Max HP, status is fine)*
+_Enter a battle with full HP and survive 20 turns without switching out or having either Pokémon take damage._
 </pre></big>
 
 The easiest way to do this is (as the icon suggests) to go to Viridian Forest and catch a Metapod/Kakuna that knows Harden, put it in the front of your party (make sure it's at full HP), and fight another Metapod/Kakuna that only knows Harden. You could do it with a Splash Magikarp as well.
@@ -2099,7 +2109,7 @@ The easiest way to do this is (as the icon suggests) to go to Viridian Forest an
 
 <big><pre>
 [Surprise Mechanics (3)](https://retroachievements.org/achievement/108172)
-*Use Metronome to go out with a bang.*
+_Use Metronome and go out with a bang!_
 </pre></big>
 
 Clefairy (but not Clefable!) learns Metronome at level 31. Otherwise you'll have to use TM31 to teach it to [a compatible Pokemon.](https://bulbapedia.bulbagarden.net/wiki/Metronome_(move)#By_TM/TR/Move_Tutor)
@@ -2110,16 +2120,17 @@ To get this achievement, you'll have to use Metronome (a move that selects a ran
 
 <big><pre>
 [I Found You, Faker! (2)](https://retroachievements.org/achievement/108173)
-*As Ditto, use Transform on an Enemy Ditto.*
+_As Ditto, use Transform on another Ditto._
 </pre></big>
 
-You'll have to catch a Ditto, and then use Transform on an enemy Ditto. Ditto can be found on Routes 13, 14, and 15 east of Fuchsia City, Route 23 leading to the Pokemon League, and in Cerulean Cave.
+
+You'll have to catch a Ditto, and then use Transform on an enemy Ditto. Wild Ditto can be found on Routes 13, 14, and 15 east of Fuchsia City, Route 23 leading to the Pokemon League, and in Cerulean Cave.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120860.png">
 
 <big><pre>
 [I Was Frozen Today (5)](https://retroachievements.org/achievement/108364)
-*Be cured of being Frozen in battle without using an item in that battle.*
+_Be cured of being Frozen in battle without using an item in that battle._
 </pre></big>
 
 In Generation 1, the Freeze status lasts until cured by an item, or until the Frozen Pokemon is hit with a Fire-type move. For this achievement, you'll have to get a frozen Pokemon. There are a few ways to do this:
@@ -2133,7 +2144,7 @@ Once you have your frozen Pokemon, you'll have to find a wild fire-type Pokemon.
 
 <big><pre>
 [Wario Would Be Proud (5)](https://retroachievements.org/achievement/108600)
-*Generate over $2000 in a single fight using Pay Day.*
+_Earn over $2,000 in a single battle using Pay Day._
 </pre></big>
 
 **MISSABLE (in Red)**
