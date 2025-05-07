@@ -881,8 +881,7 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 | Lion Bracelet                 | University yard 1 - Unloading passage                   |  `David`  |   ❌   |   ✅   |
 </details>
 
-## Master
-
+## Final steps
 
 ### Scenarios
 
@@ -899,6 +898,8 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 | ![](https://media.retroachievements.org/Badge/477274.png) | Cindy - Scenarios  | Complete 3 different Scenarios as Cindy [Infinity Allowed]    |
 | ![](https://media.retroachievements.org/Badge/477222.png) | All - Scenarios    | Complete all Scenarios as all 8 Characters [Infinity Allowed] |
 
+***
+
 ### SP Items
 
 | Badge                                                     | Title             | Description                                     |
@@ -912,8 +913,9 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 | ![](https://media.retroachievements.org/Badge/477322.png) | Yoko - SP Items   | Obtain all "Yoko" SP Items [Infinity Allowed]   |
 | ![](https://media.retroachievements.org/Badge/477329.png) | Cindy - SP Items  | Obtain all "Cindy" SP Items [Infinity Allowed]  |
 
-### Final steps
+***
 
+### Master the Set
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/477313.png">
 
