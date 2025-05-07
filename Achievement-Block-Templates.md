@@ -14,9 +14,6 @@ The following page has achievement code blocks templates that you can use in you
 - [Achievement Block #2](#achievement-block-2)
    * [Code Block](#code-block-1)
    * [Preview](#preview-1)
-- [Achievement Block #3](#achievement-block-3)
-   * [Code Block](#code-block-2)
-   * [Preview](#preview-2) 
 </details>
 
 ## Achievement Block #1
