@@ -13,6 +13,7 @@
 > - Easy / Normal: You can only start with one path, either A or B.
 > - Hard / Very Hard: You can only start with one path, either C or D.
 > - You can only pick up 8 SP Items per playthrough.
+> - Once you've obtained an SP item, you can quit at any time, but be sure to save your progress.
 
 
 ```mermaid
@@ -881,3 +882,56 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 </details>
 
 ## Master
+
+
+### Scenarios
+
+| Badge                                                     | Title              | Description                                                   |
+| --------------------------------------------------------- | ------------------ | ------------------------------------------------------------- |
+| ![](https://media.retroachievements.org/Badge/477205.png) | 3000 Points        | Complete any Scenario with at least 3000 points               |
+| ![](https://media.retroachievements.org/Badge/477315.png) | Kevin - Scenarios  | Complete 3 different Scenarios as Kevin [Infinity Allowed]    |
+| ![](https://media.retroachievements.org/Badge/477264.png) | Mark - Scenarios   | Complete 3 different Scenarios as Mark [Infinity Allowed]     |
+| ![](https://media.retroachievements.org/Badge/477317.png) | Jim - Scenarios    | Complete 3 different Scenarios as Jim [Infinity Allowed]      |
+| ![](https://media.retroachievements.org/Badge/477318.png) | George - Scenarios | Complete 3 different Scenarios as George [Infinity Allowed]   |
+| ![](https://media.retroachievements.org/Badge/477269.png) | David - Scenarios  | Complete 3 different Scenarios as David [Infinity Allowed]    |
+| ![](https://media.retroachievements.org/Badge/477216.png) | Alyssa - Scenarios | Complete 3 different Scenarios as Alyssa [Infinity Allowed]   |
+| ![](https://media.retroachievements.org/Badge/477321.png) | Yoko - Scenarios   | Complete 3 different Scenarios as Yoko [Infinity Allowed]     |
+| ![](https://media.retroachievements.org/Badge/477274.png) | Cindy - Scenarios  | Complete 3 different Scenarios as Cindy [Infinity Allowed]    |
+| ![](https://media.retroachievements.org/Badge/477222.png) | All - Scenarios    | Complete all Scenarios as all 8 Characters [Infinity Allowed] |
+
+### SP Items
+
+| Badge                                                     | Title             | Description                                     |
+| --------------------------------------------------------- | ----------------- | ----------------------------------------------- |
+| ![](https://media.retroachievements.org/Badge/477297.png) | Kevin - SP Items  | Obtain all "Kevin" SP Items [Infinity Allowed]  |
+| ![](https://media.retroachievements.org/Badge/477316.png) | Mark - SP Items   | Obtain all "Mark" SP Items [Infinity Allowed]   |
+| ![](https://media.retroachievements.org/Badge/477211.png) | Jim - SP Items    | Obtain all "Jim" SP Items [Infinity Allowed]    |
+| ![](https://media.retroachievements.org/Badge/477319.png) | George - SP Items | Obtain all "George" SP Items [Infinity Allowed] |
+| ![](https://media.retroachievements.org/Badge/477320.png) | David - SP Items  | Obtain all "David" SP Items [Infinity Allowed]  |
+| ![](https://media.retroachievements.org/Badge/477303.png) | Alyssa - SP Items | Obtain all "Alyssa" SP Items [Infinity Allowed] |
+| ![](https://media.retroachievements.org/Badge/477322.png) | Yoko - SP Items   | Obtain all "Yoko" SP Items [Infinity Allowed]   |
+| ![](https://media.retroachievements.org/Badge/477329.png) | Cindy - SP Items  | Obtain all "Cindy" SP Items [Infinity Allowed]  |
+
+### Final steps
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/477313.png">
+
+```
+File #3 When?
+Complete any Scenario as any File #3 character [Forum Provided Save] 
+```
+
+Download the save file from [forum](https://retroachievements.org/forums/topic/18276) and beat any scenario.
+
+***
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/477330.png">
+
+```
+100% Collection
+Unlock all items in the Collection [Infinity Allowed | No Data Conversion]
+```
+
+You'll typically unlock it automatically after completing all other achievements in this set. However, be sure to also obtain the bad ending from the "Decisions, Decisions" scenario.
+
