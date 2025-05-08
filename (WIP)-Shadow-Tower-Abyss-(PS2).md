@@ -32,3 +32,11 @@ Scouring Rush (17)
 ![Scouring Rush 2](https://github.com/user-attachments/assets/3f3e19df-ae12-43a4-8f6c-f7e573500be8)
 
 ***
+
+Waterfall (10)
+
+![Waterfall ](https://github.com/user-attachments/assets/7f370910-5670-475e-9896-f0704d3b8bab)
+
+***
+
+Cliff (7)
