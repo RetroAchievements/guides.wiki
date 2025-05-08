@@ -1,5 +1,27 @@
 ![cover](https://github.com/user-attachments/assets/502f8622-d60c-443e-bd19-5f6b276574f7)
 
+
+<figure>
+  <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/577936.png">
+  <pre><b><a href="https://retroachievements.org/achievement/510730">Survival Is Not Enough</a></b>
+Record 100% of all Creature Data</pre>
+</figure>
+
+<details><summary>Shrine Below the Forest</summary>
+
+
+![1-rEBJd4J](https://github.com/user-attachments/assets/9b543b92-0764-4786-ac9c-ece7774f3455)
+![2-U0HPm4L](https://github.com/user-attachments/assets/860dadde-94f0-4e07-bef8-9d1c89a35617)
+![3-wc7w0HZ](https://github.com/user-attachments/assets/a5f128be-c795-496b-9e05-7d4a35272fad)
+![4-w2x8nr7](https://github.com/user-attachments/assets/62783e6c-1033-4977-a0b4-04eff4f5c7aa)
+
+
+</details>
+
+
+
+---
+
 ### Cune (クーン) farming
 
 Shrine Below the Forest (11)
@@ -40,3 +62,8 @@ Waterfall (10)
 ***
 
 Cliff (8)
+
+
+## Credits
+
+- [Let's Play Archive](https://lparchive.org/Shadow-Tower-Abyss/) for Creature data captures.
