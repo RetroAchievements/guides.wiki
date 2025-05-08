@@ -14,7 +14,8 @@
 > - Hard / Very Hard: You start with one seed, either C or D.
 > - You can only pick up 8 SP Items per playthrough.
 > - Once you've obtained an SP item, you can quit at any time, but be sure to save your progress.
-
+> - For visual guide you can use this [video](https://www.youtube.com/watch?v=5zWv0xSeX_g) by [SairentoZ7](https://www.youtube.com/@SairentoZ7)
+> - If the list from the **Walkthrough** and the **video** aren't enough, you can use this [list](https://docs.google.com/spreadsheets/d/1tckd7kk5we9V6ke60vhZJHDUyvbucAi5P4Pl1uL2Lec/edit?usp=sharing) by [VSilverwings](https://retroachievements.org/user/VSilverwings)
 
 ```mermaid
 flowchart TD
