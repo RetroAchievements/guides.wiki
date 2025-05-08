@@ -39,4 +39,4 @@ Waterfall (10)
 
 ***
 
-Cliff (7)
+Cliff (8)
