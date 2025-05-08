@@ -9,17 +9,17 @@
 #### About SP Items
 
 > [!NOTE]
-> SP Items can appear depending on the difficulty (<mark>Easy / Normal</mark> or <mark>Hard / Very Hard</mark>)
-> - Easy / Normal: You can only start with one path, either A or B.
-> - Hard / Very Hard: You can only start with one path, either C or D.
+> SP Items can appear depending on the difficulty (<mark>Easy / Normal</mark> and <mark>Hard / Very Hard</mark>)
+> - Easy / Normal: You start with one seed, either A or B.
+> - Hard / Very Hard: You start with one seed, either C or D.
 > - You can only pick up 8 SP Items per playthrough.
 > - Once you've obtained an SP item, you can quit at any time, but be sure to save your progress.
 
 
 ```mermaid
 flowchart TD
-   id1[Easy / Normal]--> id2[Path A] & id3[Path B]
-   id4[Hard / Very Hard]--> id5[Path C] & id6[Path D]
+   id1[Easy / Normal]--> id2[Seed A] & id3[Seed B]
+   id4[Hard / Very Hard]--> id5[Seed C] & id6[Seed D]
 ```
 
 
@@ -101,7 +101,7 @@ Obtain all "Outbreak" Events [Infinity Allowed]</pre>
 
 <details><summary>Easy / Normal</summary>
 
-| SP Item                  | Room                                 | Character | Path A | Path B |
+| SP Item                  | Room                                 | Character | Seed A | Seed B |
 | ------------------------ | ------------------------------------ | :-------: | :----: | :----: |
 | Bean soup recipe         | 1F - J's Bar                         |    Any    |   ✅   |   ✅   |
 | Credit slip              | 1F - J's Bar                         |    Any    |   ✅   |   ✅   |
@@ -141,7 +141,7 @@ Obtain all "Outbreak" Events [Infinity Allowed]</pre>
 
 <details><summary>Hard / Very Hard</summary>
 
-| SP Item               | Room                                 | Character | Path C | Path D |
+| SP Item               | Room                                 | Character | Seed C | Seed D |
 | --------------------- | ------------------------------------ | :-------: | :----: | :----: |
 | Black list memo       | 1F - J's Bar                         |    Any    |   ✅   |   ✅   |
 | S.T.A.R.S. Guide      | 1F - J's Bar                         |  `Kevin`  |   ❌   |   ✅   |
@@ -263,7 +263,7 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]</pre>
 
 <details><summary>Easy / Normal</summary>
 
-| SP Item           | Room                             | Character | Path A | Path B |
+| SP Item           | Room                             | Character | Seed A | Seed B |
 | ----------------- | -------------------------------- | :-------: | :----: | :----: |
 | "Evolution"       | B7F - chemical storage room      |  `Yoko`   |   ✅   |   ✅   |
 | DNA Model         | B7F - laboratory                 |    Any    |   ❌   |   ✅   |
@@ -303,7 +303,7 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]</pre>
 
 <details><summary>Hard / Very Hard</summary>
 
-| SP Item                   | Room                             | Character | Path C | Path D |
+| SP Item                   | Room                             | Character | Seed C | Seed D |
 | ------------------------- | -------------------------------- | :-------: | :----: | :----: |
 | Cute Sneakers             | B8F - platform                   |  `Yoko`   |   ✅   |   ✅   |
 | Different color shoes     | B8F - elevator                   |    Any    |   ✅   |   ✅   |
@@ -417,7 +417,7 @@ Obtain all "The Hive" Events [Infinity Allowed]</pre>
 
 <details><summary>Easy / Normal</summary>
 
-| SP Item               | Room                             | Character | Path A | Path B |
+| SP Item               | Room                             | Character | Seed A | Seed B |
 | --------------------- | -------------------------------- | :-------: | :----: | :----: |
 | Sit-up Machine        | Rooftop                          | `Alyssa`  |   ❌   |   ✅   |
 | Nuts & Bolts          | Rooftop                          |  `David`  |   ✅   |   ❌   |
@@ -458,7 +458,7 @@ Obtain all "The Hive" Events [Infinity Allowed]</pre>
 
 <details><summary>Hard / Very Hard</summary>
 
-| SP Item               | Room                             | Character | Path C | Path D |
+| SP Item               | Room                             | Character | Seed C | Seed D |
 | --------------------- | -------------------------------- | :-------: | :----: | :----: |
 | Sit-up Machine        | Rooftop                          | `Alyssa`  |   ✅   |   ❌   |
 | Nuts & Bolts          | Rooftop                          |  `David`  |   ❌   |   ✅   |
@@ -585,7 +585,7 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 
 <details><summary>Easy / Normal</summary>
 
-| SP Item                | Room                          | Character | Path A | Path B |
+| SP Item                | Room                          | Character | Seed A | Seed B |
 | ---------------------- | ----------------------------- | :-------: | :----: | :----: |
 | Mr. Raccoon's postcard | 1F - Boiler room              |    Any    |   ✅   |   ✅   |
 | Umbrella noodles       | 1F - Room 101                 |    Any    |   ✅   |   ✅   |
@@ -626,7 +626,7 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 
 <details><summary>Hard / Very Hard</summary>
 
-| SP Item                | Room                          | Character | Path C | Path D |
+| SP Item                | Room                          | Character | Seed C | Seed D |
 | ---------------------- | ----------------------------- | :-------: | :----: | :----: |
 | Mr. Raccoon's postcard | 1F - Boiler room              |    Any    |   ✅   |   ✅   |
 | Diet Meal              | 1F - Room 101                 | `Alyssa`  |   ✅   |   ✅   |
@@ -790,7 +790,7 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 
 <details><summary>Easy / Normal</summary>
 
-| SP Item                       | Room                                                    | Character | Path A | Path B |
+| SP Item                       | Room                                                    | Character | Seed A | Seed B |
 | ----------------------------- | ------------------------------------------------------- | :-------: | :----: | :----: |
 | White Umbrella                | 3F - Experiment preparation room                        |    Any    |   ✅   |   ✅   |
 | Bed restraints                | 3F - Laboratory                                         |    Any    |   ✅   |   ❌   |
@@ -837,7 +837,7 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 
 <details><summary>Hard / Very Hard</summary>
 
-| SP Item                       | Room                                                    | Character | Path C | Path D |
+| SP Item                       | Room                                                    | Character | Seed C | Seed D |
 | ----------------------------- | ------------------------------------------------------- | :-------: | :----: | :----: |
 | Autographed bat               | 3F - Experiment preparation room                        |  `Kevin`  |   ✅   |   ✅   |
 | Bed restraints                | 3F - Laboratory                                         |    Any    |   ✅   |   ✅   |
