@@ -9,16 +9,19 @@ Record 100% of all Creature Data</pre>
 
 <details><summary>Shrine Below the Forest</summary>
 
-
 ![1-rEBJd4J](https://github.com/user-attachments/assets/9b543b92-0764-4786-ac9c-ece7774f3455)
 ![2-U0HPm4L](https://github.com/user-attachments/assets/860dadde-94f0-4e07-bef8-9d1c89a35617)
 ![3-wc7w0HZ](https://github.com/user-attachments/assets/a5f128be-c795-496b-9e05-7d4a35272fad)
 ![4-w2x8nr7](https://github.com/user-attachments/assets/62783e6c-1033-4977-a0b4-04eff4f5c7aa)
+</details>
 
+<details><summary>Quiet Shore</summary>
 
 </details>
 
+<details><summary>Blue Light Area</summary>
 
+</details>
 
 ---
 
