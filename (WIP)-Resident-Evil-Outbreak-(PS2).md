@@ -53,9 +53,9 @@ flowchart TD
 Obtain all "Outbreak" Events [Infinity Allowed]</pre>
 </figure>
 
-<details><summary>Checklist</summary>
+<details><summary>Checklist with Visual Guide</summary>
 
-[Visual guide](https://www.youtube.com/watch?v=ARD1LW6knRA)
+> [Video](https://www.youtube.com/watch?v=ARD1LW6knRA)
 
 - [ ] Built barricade out of barrels.
 - [ ] Used the staff room key.
@@ -219,9 +219,9 @@ Obtain all "Outbreak" Events [Infinity Allowed]</pre>
 Obtain all "Below Freezing Point" Events [Infinity Allowed]</pre>
 </figure>
 
-<details><summary>Checklist</summary>
+<details><summary>Checklist with Visual Guide</summary>
 
-[Visual guide](https://www.youtube.com/watch?v=8XF78y5k2VM)
+[Video](https://www.youtube.com/watch?v=8XF78y5k2VM)
 
 - [ ] Unlocked locker with lockpick.
 - [ ] Thawed frozen wrench.
@@ -917,23 +917,20 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 
 ### Master the Set
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/477313.png">
+<figure>
+  <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477313.png">
+  <pre><b>File #3 When?</b>
+Complete any Scenario as any File #3 character [Forum Provided Save] </pre>
+</figure>
 
-```
-File #3 When?
-Complete any Scenario as any File #3 character [Forum Provided Save] 
-```
-
-Download the save file from [forum](https://retroachievements.org/forums/topic/18276) and beat any scenario.
+Download the save file from [forum](https://retroachievements.org/forums/topic/18276).
 
 ***
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/477330.png">
+<figure>
+  <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477330.png">
+  <pre><b>100% Collection</b>
+Unlock all items in the Collection [Infinity Allowed | No Data Conversion]</pre>
+</figure>
 
-```
-100% Collection
-Unlock all items in the Collection [Infinity Allowed | No Data Conversion]
-```
-
-You'll typically unlock it automatically after completing all other achievements in this set. However, be sure to also obtain the bad ending from the "Decisions, Decisions" scenario.
-
+You'll typically unlock it automatically after completing all other achievements in this set. This counts: SP Items, Events, etc..
