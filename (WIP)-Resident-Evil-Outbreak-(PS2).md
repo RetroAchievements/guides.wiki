@@ -516,6 +516,22 @@ Obtain all "The Hive" Events [Infinity Allowed]</pre>
   - Room 204 (Puzzle Map): `No. 1 (Room 102)`, `No. 2 (Room 103)`, `No. 3 (Room 104)`, `No. 4 (Room 202)`
   - Security Office: `0721`, `2287`, `6354` or `5128`
 - 1F Room 101: `DCH`, `JIA`, `BAE` or `GGF`
+- Power Console ([Power supply room - Apple Inn Hotel 1F](https://www.evilresource.com/resident-evil-outbreak/maps/hellfire#!apple-inn-hotel-1f/power-supply-room))
+
+  |  |   |   |  |
+  | ----- | ----- | ----- | ----- |
+  | 1     | 2     | 3     | 4     |
+  | 5     | 6     | 7     | 8     |
+  | 9     | 10    | 11    | 12    |
+  | 13    | 14    | 15    | 16    |
+
+   - Easy - No lights are lit. Press: 2, 9, 15, 8
+   - Normal 01 - Corner lights are lit. Press: 6, 11, 10, 7
+   - Normal 02 - The lights form a square with corners missing. Press: 1, 4, 13, 16, 6, 11, 7, 10
+   - Hard 01 - Four lights are lit. Press: 11, 6, 4, 13
+   - Hard 02 - Top four & bottom lights are lit. Press: 2, 15, 10, 7, 1, 16
+   - Very Hard 01 - Four edge lights are unlit. Press: 1, 6, 14, 15, 7, 4
+   - Very Hard 02 - Four lights in the middle are unlit. Press: 1, 2, 6, 7, 3, 4
 
 </details>
 
@@ -706,7 +722,6 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
   - Very Hard 01 - No lights are lit. Press: 2, 6, 7, 11, 10, 14, 9, 5
   - Very Hard 02 - Two lights lit. Press: 1, 13, 14, 15, 16, 8, 7
 
-   [source](https://wiki.goblin6.com/index.php?title=Resident_Evil_Outbreak_-_Puzzles)
 </details>
 
 #### Complete Stage
@@ -934,3 +949,8 @@ Unlock all items in the Collection [Infinity Allowed | No Data Conversion]</pre>
 </figure>
 
 You'll typically unlock it automatically after completing all other achievements in this set. This counts: SP Items, Events, etc..
+
+## Credits
+
+- [GOBLIN6](https://wiki.goblin6.com/index.php?title=Resident_Evil_Outbreak_-_Puzzles) for some puzzles (Power Console).
+- TODO: add more later
