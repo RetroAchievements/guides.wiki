@@ -55,7 +55,7 @@ Obtain all "Outbreak" Events [Infinity Allowed]</pre>
 
 <details><summary>Checklist with Visual Guide</summary>
 
-> [Video](https://www.youtube.com/watch?v=ARD1LW6knRA)
+[Video](https://www.youtube.com/watch?v=ARD1LW6knRA)
 
 - [ ] Built barricade out of barrels.
 - [ ] Used the staff room key.
@@ -376,9 +376,9 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]</pre>
 Obtain all "The Hive" Events [Infinity Allowed]</pre>
 </figure>
 
-<details><summary>Checklist</summary>
+<details><summary>Checklist with Visual Guide</summary>
 
-[Visual guide](https://www.youtube.com/watch?v=gxXVMHsxHm0)
+[Video](https://www.youtube.com/watch?v=gxXVMHsxHm0)
 
 - [ ] Used blood pack.
 - [ ] Used nurse call button.
@@ -538,9 +538,9 @@ Obtain all "The Hive" Events [Infinity Allowed]</pre>
 Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 </figure>
 
-<details><summary>Checklist</summary>
+<details><summary>Checklist with Visual Guide</summary>
 
-[Visual Guide](https://www.youtube.com/watch?v=VGlH2LJnwQs)
+[Video](https://www.youtube.com/watch?v=VGlH2LJnwQs)
 
 - [ ] Unlocked safe in room 101.
 - [ ] Provided emergency power.
@@ -729,9 +729,9 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 </figure>
 
-<details><summary>Checklist</summary>
+<details><summary>Checklist with Visual Guide</summary>
 
-[Visual Guide](https://www.youtube.com/watch?v=2Ef_cKYiDZw)
+[Video](https://www.youtube.com/watch?v=2Ef_cKYiDZw)
 
 - [ ] Set red jewel in stuffed moose.
 - [ ] Set blue jewel in stuffed moose.
@@ -925,7 +925,6 @@ Complete any Scenario as any File #3 character [Forum Provided Save] </pre>
 
 Download the save file from [forum](https://retroachievements.org/forums/topic/18276).
 
-***
 
 <figure>
   <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477330.png">
