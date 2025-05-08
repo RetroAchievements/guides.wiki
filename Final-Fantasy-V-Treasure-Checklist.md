@@ -214,7 +214,7 @@ Make sure you get Magic Song in the Library of Ancients before clearing Pyramid 
 38.	Island Shrine – monster encounter with Pantera – Rising Sun
 39.	Island Shrine – Ether
 40.	Island Shrine – monster encounter with Prototype – Guard Ring
-41.	Island Shrine – from #34, go through a secret passage in the right wall – Crystal Helm
+41.	Island Shrine – from #40, go through a secret passage in the right wall – Crystal Helm
 42.	Island Shrine - Beastkiller
 43.	Island Shrine – Ether
 44.	Island Shrine – Dragon Fang
