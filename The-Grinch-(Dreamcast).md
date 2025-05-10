@@ -6,7 +6,9 @@
 
 
 
+_In Memory of George Lowe, voice of the narrator who was unfortunately never credited_
 
+_1957 - 2025_
 
 # Synopsis
 
