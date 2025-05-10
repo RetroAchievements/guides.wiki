@@ -132,7 +132,7 @@ The poles are a bit confusing to work with, so here's a simple set of controls t
 ### Disguises
 <img src="https://github.com/user-attachments/assets/c2f5c67e-7b08-4d7c-9cf6-7415d56754ea" width="200">
 
-It's not easy bein' green, or a Grinch for that matter; because in public, you stick out like a sore, neon-colored thumb! Having a disguise on you will help you to blend into the crowd, whether it be in Downtown or by the lake! Bear in mind though, that wearing a disguise will prevent you from using gadgets and your bad breath, leaving your only method of defense as pancaking.
+It's not easy bein' green, or a Grinch for that matter; because in public, you stick out like a sore, neon-colored thumb! Having a disguise will help you blend into the crowd, whether it be in Downtown or by the lake! Bear in mind though, that wearing a disguise will prevent you from using gadgets and your bad breath, leaving your only method of defense as pancaking.
 
 >Tip: It's highly recommended that you don't press left on the D-pad while wearing a disguise, otherwise you won't be able to rotate the camera around with the shoulder buttons until you find a place to un-disguise yourself.
 
@@ -148,7 +148,7 @@ Your heart may be 2 times too small, but that doesn't mean you can't get stronge
 ### Blueprints
 <img src="https://github.com/user-attachments/assets/16f5b74b-952f-4f79-af55-40b390475599" width="200">
 
-Scattered remains of the plans for all of you gadgets, strewn across various locations. Some are more out in the open, while others need some thinking to obtain.
+Scattered remains of the plans for all of your gadgets, strewn across various locations. Some are more out in the open, while others need some thinking to obtain.
 And speaking of gadgets...
 
 ## Gadgets
