@@ -102,6 +102,35 @@ Collect all Items in "Egineering Deck" [One Session]</pre>
 
 ---
 
+### Clone Research
+
+
+<figure>
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384262.png">
+<pre><b><a href="https://retroachievements.org/achievement/339735">Clone Research Collector</a></b>
+Collect all Items in "Clone Research" [One Session]</pre>
+</figure>
+
+| Items           | Total Items |
+| --------------- | ----------- |
+| Small Medikit   |     |
+| Medium Medikit  |    |
+| Large Medikit   |    |
+| Shotgun         | |
+| Shotgun Sheells |     |
+| Laser           |    |
+| Laser Energy Clip |     |
+
+<details><summary>Visual Guide</summary>
+
+| # | Screenshot |
+| --- | --- | 
+| #1, #2 -  | - |
+
+</details>
+
+---
+
 # **Achievement List**
 
 - Difficulty: 3 (Easy), 5 (Normal), 8 (Hard)
