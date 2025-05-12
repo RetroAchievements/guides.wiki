@@ -82,13 +82,13 @@ Collect all Items in "Egineering Deck" [One Session]</pre>
 | #16 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-00-21-17](https://github.com/user-attachments/assets/392428f6-92a6-4187-b0af-83f39a2f5849) |
 | #17 Laser | ![Alien Resurrection (USA) 2025-05-12-00-22-18](https://github.com/user-attachments/assets/8f4f6813-377f-4f07-9e17-45b557df7502) |
 | #18, #19 Shotgun Sheells (x2) | ![Alien Resurrection (USA) 2025-05-12-14-56-27](https://github.com/user-attachments/assets/5c6f00b8-1204-4ae7-8444-e0bc9abb52ab) |
-| #20 Laser Energy Clip | - |
+| #20 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-15-01-09](https://github.com/user-attachments/assets/754690f6-aca8-4e83-964a-8b82a6ccca64) |
 | #21 Large Medikit | ![Alien Resurrection (USA) 2025-05-12-00-25-10](https://github.com/user-attachments/assets/4f4cc440-a72a-465e-b871-062b5815aff4) |
 | #22 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-26-42](https://github.com/user-attachments/assets/ff380d3a-46e7-4cea-afb5-02987dff60bc) |
 | #23 Laser | ![Alien Resurrection (USA) 2025-05-12-00-28-08](https://github.com/user-attachments/assets/57fa6e72-0b65-43fb-a717-d5cdab61c452) |
 | #24 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-35-55](https://github.com/user-attachments/assets/86f0049f-c282-4e32-aa69-d6edfa26bb87) |
 | #25 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-36-56](https://github.com/user-attachments/assets/4af622f5-f4df-4efb-a33b-4377dfcf302c) |
-| #26 Small Medikit | - |
+| #26 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-15-08-11](https://github.com/user-attachments/assets/c8a8a5ef-1cb4-4676-ba05-42d058dbc070) |
 | #27 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-45-06](https://github.com/user-attachments/assets/074099fa-3aed-4047-bf8a-07c9336d3745) |
 | #28 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-53-26](https://github.com/user-attachments/assets/6f6c1104-e4f2-4d3a-929d-93a86d5a272c) |
 | #29 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-00-52-50](https://github.com/user-attachments/assets/7fffd877-98c4-4460-9915-82e0b04f5d5a) |
@@ -99,11 +99,6 @@ Collect all Items in "Egineering Deck" [One Session]</pre>
 </details>
 
 ---
-
-
-
-
-
 
 # **Achievement List**
 
