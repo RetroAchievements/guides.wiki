@@ -55,12 +55,13 @@ Collect all Items in "Egineering Deck" [One Session]</pre>
 
 | Items           | Total Items |
 | --------------- | ----------- |
-| Small Medikit   |            |
-| Medium Medikit  |            |
-| Pistol          |            |
+| Small Medikit   |     6       |
+| Medium Medikit  |    3       |
+| Large Medikit   |    1      |
 | Shotgun         | 1          |
-| Shotgun Sheells |            |
-| Laser Energy Clip |            |
+| Shotgun Sheells |     11      |
+| Laser           |    2        |
+| Laser Energy Clip |     11     |
 
 <details><summary>Visual Guide</summary>
 
