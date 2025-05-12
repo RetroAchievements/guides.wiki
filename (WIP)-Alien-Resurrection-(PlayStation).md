@@ -64,17 +64,39 @@ Collect all Items in "Egineering Deck" [One Session]</pre>
 
 <details><summary>Visual Guide</summary>
 
-| #         | Screenshot |
-| ------------------------------------ | ---------------------------------------------- | 
+| # | Screenshot |
+| --- | --- | 
 | #1, #2 Medium Medikit, Shotgun Sheells  | ![Alien Resurrection (USA) 2025-05-12-01-10-35](https://github.com/user-attachments/assets/84d8fa0d-f2ff-459f-a0ac-7f2bcb4f6b28) |
 | #3 Shotgun | ![Alien Resurrection (USA) 2025-05-12-01-11-14](https://github.com/user-attachments/assets/8ec359d8-9c97-415c-89cf-342b41f335cf) |
 | #4 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-01-11-50](https://github.com/user-attachments/assets/c1301c81-51bf-4e44-b444-bc309e955c33) |
+| #5 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-00-07-33](https://github.com/user-attachments/assets/768f4d22-c316-4117-932f-5a5af35a3499) |
+| #6 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-08-03](https://github.com/user-attachments/assets/489d20c4-b601-4102-ab01-b501235b82fe) |
+| #7 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-11-36](https://github.com/user-attachments/assets/096ecb7b-12fd-4c91-b4b3-7c220d96ba7f) |
+| #8 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-12-07](https://github.com/user-attachments/assets/5fb7c46f-9689-49fc-84ad-319024e65668) |
+| #9 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-13-38](https://github.com/user-attachments/assets/14b7c756-b2ba-456a-94b9-09425e4b477a) |
+| #10 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-14-49](https://github.com/user-attachments/assets/0873648f-b1a9-400d-8fd3-79ca95ffac65) |
+| #11 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-00-15-54](https://github.com/user-attachments/assets/9ce8c1f7-f318-4380-a87f-ad6c039f2856) |
+| #12 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-18-49](https://github.com/user-attachments/assets/e53e7dc9-bbd7-48a4-b43f-4d1eed27d104) |
+| #13 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-19-33](https://github.com/user-attachments/assets/84972c60-bbb3-4664-945f-54a298e3f784) |
+| #14, #15 Small Medikit, Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-20-24](https://github.com/user-attachments/assets/981538c9-5f57-4e99-af42-d9b40183b6b1) |
+| #16 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-00-21-17](https://github.com/user-attachments/assets/392428f6-92a6-4187-b0af-83f39a2f5849) |
+| #17 Laser | ![Alien Resurrection (USA) 2025-05-12-00-22-18](https://github.com/user-attachments/assets/8f4f6813-377f-4f07-9e17-45b557df7502) |
+| #18 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-22-48](https://github.com/user-attachments/assets/c46af8d4-a2fc-4a42-ba07-3d700d0ed56a) |
+| #19 Laser Energy Clip | - |
+| #20 Large Medikit | ![Alien Resurrection (USA) 2025-05-12-00-25-10](https://github.com/user-attachments/assets/4f4cc440-a72a-465e-b871-062b5815aff4) |
+| #21 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-26-42](https://github.com/user-attachments/assets/ff380d3a-46e7-4cea-afb5-02987dff60bc) |
+| #22 Laser | ![Alien Resurrection (USA) 2025-05-12-00-28-08](https://github.com/user-attachments/assets/57fa6e72-0b65-43fb-a717-d5cdab61c452) |
+| #23 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-35-55](https://github.com/user-attachments/assets/86f0049f-c282-4e32-aa69-d6edfa26bb87) |
+| #24 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-36-56](https://github.com/user-attachments/assets/4af622f5-f4df-4efb-a33b-4377dfcf302c) |
+| #25 Small Medikit | - |
+| #26 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-45-06](https://github.com/user-attachments/assets/074099fa-3aed-4047-bf8a-07c9336d3745) |
+| #27 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-53-26](https://github.com/user-attachments/assets/6f6c1104-e4f2-4d3a-929d-93a86d5a272c) |
+| #28 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-00-52-50](https://github.com/user-attachments/assets/7fffd877-98c4-4460-9915-82e0b04f5d5a) |
+| #29 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-47-42](https://github.com/user-attachments/assets/2c7323a0-ce78-4ffe-83b4-e8d9fa0d75f2) |
+| #30 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-56-50](https://github.com/user-attachments/assets/062be10b-b564-4b16-80fe-bdb74dabcfda) |
+| #31, #32 Medium Medikit, Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-49-03](https://github.com/user-attachments/assets/b88f1a4d-90c1-4b9d-ae1f-0d5c00761d09) |
+| #33 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-49-06](https://github.com/user-attachments/assets/80cf06f9-6422-4ed0-abf5-d70c2025ed19) |
 </details>
-
-
-
-
-
 
 ---
 
