@@ -20,7 +20,7 @@ Collect all Items in "Detention Block Alpha" [One Session]</pre>
 | Medium Medikit  | 2           |
 | Pistol          | 2           |
 | Shotgun         | 1           |
-| Shotgun Sheells | 3           |
+| Shotgun Shells | 3           |
 
 <details><summary>Visual Guide</summary>
 
@@ -59,7 +59,7 @@ Collect all Items in "Egineering Deck" [One Session]</pre>
 | Medium Medikit  |    3       |
 | Large Medikit   |    1      |
 | Shotgun         | 1          |
-| Shotgun Sheells |     11      |
+| Shotgun Shells |     11      |
 | Laser           |    2        |
 | Laser Energy Clip |     11     |
 
@@ -67,36 +67,36 @@ Collect all Items in "Egineering Deck" [One Session]</pre>
 
 | # | Screenshot |
 | --- | --- | 
-| #1, #2 Medium Medikit, Shotgun Sheells  | ![Alien Resurrection (USA) 2025-05-12-01-10-35](https://github.com/user-attachments/assets/84d8fa0d-f2ff-459f-a0ac-7f2bcb4f6b28) |
+| #1, #2 Medium Medikit, Shotgun Shells | ![Alien Resurrection (USA) 2025-05-12-01-10-35](https://github.com/user-attachments/assets/84d8fa0d-f2ff-459f-a0ac-7f2bcb4f6b28) |
 | #3 Shotgun | ![Alien Resurrection (USA) 2025-05-12-01-11-14](https://github.com/user-attachments/assets/8ec359d8-9c97-415c-89cf-342b41f335cf) |
 | #4 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-01-11-50](https://github.com/user-attachments/assets/c1301c81-51bf-4e44-b444-bc309e955c33) |
 | #5 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-00-07-33](https://github.com/user-attachments/assets/768f4d22-c316-4117-932f-5a5af35a3499) |
-| #6 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-08-03](https://github.com/user-attachments/assets/489d20c4-b601-4102-ab01-b501235b82fe) |
+| #6 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-12-00-08-03](https://github.com/user-attachments/assets/489d20c4-b601-4102-ab01-b501235b82fe) |
 | #7 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-11-36](https://github.com/user-attachments/assets/096ecb7b-12fd-4c91-b4b3-7c220d96ba7f) |
 | #8 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-12-07](https://github.com/user-attachments/assets/5fb7c46f-9689-49fc-84ad-319024e65668) |
 | #9 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-13-38](https://github.com/user-attachments/assets/14b7c756-b2ba-456a-94b9-09425e4b477a) |
 | #10 Medium Medikit | ![Alien Resurrection (USA) 2025-05-12-16-58-45](https://github.com/user-attachments/assets/83855ce4-6e47-4abe-8325-6414f70803cd) |
-| #11 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-14-49](https://github.com/user-attachments/assets/0873648f-b1a9-400d-8fd3-79ca95ffac65) |
+| #11 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-12-00-14-49](https://github.com/user-attachments/assets/0873648f-b1a9-400d-8fd3-79ca95ffac65) |
 | #12 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-00-15-54](https://github.com/user-attachments/assets/9ce8c1f7-f318-4380-a87f-ad6c039f2856) |
 | #13 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-18-49](https://github.com/user-attachments/assets/e53e7dc9-bbd7-48a4-b43f-4d1eed27d104) |
-| #14 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-19-33](https://github.com/user-attachments/assets/84972c60-bbb3-4664-945f-54a298e3f784) |
-| #15, #16 Small Medikit, Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-20-24](https://github.com/user-attachments/assets/981538c9-5f57-4e99-af42-d9b40183b6b1) |
+| #14 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-12-00-19-33](https://github.com/user-attachments/assets/84972c60-bbb3-4664-945f-54a298e3f784) |
+| #15, #16 Small Medikit, Shotgun Shells | ![Alien Resurrection (USA) 2025-05-12-00-20-24](https://github.com/user-attachments/assets/981538c9-5f57-4e99-af42-d9b40183b6b1) |
 | #17 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-00-21-17](https://github.com/user-attachments/assets/392428f6-92a6-4187-b0af-83f39a2f5849) |
 | #18 Laser | ![Alien Resurrection (USA) 2025-05-12-00-22-18](https://github.com/user-attachments/assets/8f4f6813-377f-4f07-9e17-45b557df7502) |
-| #19, #20 Shotgun Sheells (x2) | ![Alien Resurrection (USA) 2025-05-12-14-56-27](https://github.com/user-attachments/assets/5c6f00b8-1204-4ae7-8444-e0bc9abb52ab) |
+| #19, #20 Shotgun Shells (x2) | ![Alien Resurrection (USA) 2025-05-12-14-56-27](https://github.com/user-attachments/assets/5c6f00b8-1204-4ae7-8444-e0bc9abb52ab) |
 | #21 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-15-01-09](https://github.com/user-attachments/assets/754690f6-aca8-4e83-964a-8b82a6ccca64) |
 | #22 Large Medikit | ![Alien Resurrection (USA) 2025-05-12-00-25-10](https://github.com/user-attachments/assets/4f4cc440-a72a-465e-b871-062b5815aff4) |
 | #23 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-26-42](https://github.com/user-attachments/assets/ff380d3a-46e7-4cea-afb5-02987dff60bc) |
 | #24 Laser | ![Alien Resurrection (USA) 2025-05-12-00-28-08](https://github.com/user-attachments/assets/57fa6e72-0b65-43fb-a717-d5cdab61c452) |
-| #25 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-35-55](https://github.com/user-attachments/assets/86f0049f-c282-4e32-aa69-d6edfa26bb87) |
+| #25 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-12-00-35-55](https://github.com/user-attachments/assets/86f0049f-c282-4e32-aa69-d6edfa26bb87) |
 | #26 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-36-56](https://github.com/user-attachments/assets/4af622f5-f4df-4efb-a33b-4377dfcf302c) |
 | #27 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-15-08-11](https://github.com/user-attachments/assets/c8a8a5ef-1cb4-4676-ba05-42d058dbc070) |
 | #28 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-45-06](https://github.com/user-attachments/assets/074099fa-3aed-4047-bf8a-07c9336d3745) |
-| #29 Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-53-26](https://github.com/user-attachments/assets/6f6c1104-e4f2-4d3a-929d-93a86d5a272c) |
+| #29 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-12-00-53-26](https://github.com/user-attachments/assets/6f6c1104-e4f2-4d3a-929d-93a86d5a272c) |
 | #30 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-00-52-50](https://github.com/user-attachments/assets/7fffd877-98c4-4460-9915-82e0b04f5d5a) |
 | #31 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-47-42](https://github.com/user-attachments/assets/2c7323a0-ce78-4ffe-83b4-e8d9fa0d75f2) |
 | #32 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-56-50](https://github.com/user-attachments/assets/062be10b-b564-4b16-80fe-bdb74dabcfda) |
-| #33, #34 Medium Medikit, Shotgun Sheells | ![Alien Resurrection (USA) 2025-05-12-00-49-03](https://github.com/user-attachments/assets/b88f1a4d-90c1-4b9d-ae1f-0d5c00761d09) |
+| #33, #34 Medium Medikit, Shotgun Shells | ![Alien Resurrection (USA) 2025-05-12-00-49-03](https://github.com/user-attachments/assets/b88f1a4d-90c1-4b9d-ae1f-0d5c00761d09) |
 | #35 Laser Energy Clip | ![Alien Resurrection (USA) 2025-05-12-00-49-06](https://github.com/user-attachments/assets/80cf06f9-6422-4ed0-abf5-d70c2025ed19) |
 </details>
 
@@ -117,7 +117,7 @@ Collect all Items in "Clone Research" [One Session]</pre>
 | Medium Medikit  |    |
 | Large Medikit   |    |
 | Shotgun         | |
-| Shotgun Sheells |     |
+| Shotgun Shells |     |
 | Laser           |    |
 | Laser Energy Clip |     |
 
@@ -125,7 +125,20 @@ Collect all Items in "Clone Research" [One Session]</pre>
 
 | # | Screenshot |
 | --- | --- | 
-| #1, #2 -  | - |
+| #1 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-12-20-29-00](https://github.com/user-attachments/assets/2890eaa2-398d-4d47-9f76-bb53eedf0fb0) |
+| #2, #3 Shotgun Shells (x2) | ![Alien Resurrection (USA) 2025-05-12-20-29-50](https://github.com/user-attachments/assets/2662f077-7846-4bd7-a7bc-5e48dd466f07) |
+| #4 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-12-20-30-37](https://github.com/user-attachments/assets/5977f6b4-12c6-4ea2-8352-8ad82dd55dd4) |
+| #5 Shotgun | ![Alien Resurrection (USA) 2025-05-12-20-30-38](https://github.com/user-attachments/assets/cf0ff4b9-7312-4123-9f96-beef2935a2bd) |
+| #6 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-12-20-31-18](https://github.com/user-attachments/assets/94628c68-d868-4673-8833-bd093e4e654a) |
+| #7, #8 Shotgun Shells, Medium Medikit | ![Alien Resurrection (USA) 2025-05-12-20-31-25](https://github.com/user-attachments/assets/f3179f7b-0d32-414f-88ba-743a65894289) |
+| #9 Small Medikit  | ![Alien Resurrection (USA) 2025-05-12-20-32-48](https://github.com/user-attachments/assets/99c84d95-54a6-4507-8939-3dee4c793f0e) |
+| #10 Shotgun Shells| - |
+| #11 Medium Medikit | ![Alien Resurrection (USA) 2025-05-12-20-36-46](https://github.com/user-attachments/assets/7218340f-a359-4781-878d-b0f2a10094fc) |
+| #12 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-12-20-38-21](https://github.com/user-attachments/assets/b236c003-4ac7-4cf6-bbae-458229944cab) |
+| #13, #14 Shotgun Shells (x2) | ![Alien Resurrection (USA) 2025-05-12-20-38-42](https://github.com/user-attachments/assets/8fcf6a88-af7a-4faf-92db-8f1ab4817036) |
+| #15 Large Medikit| ![Alien Resurrection (USA) 2025-05-12-20-39-42](https://github.com/user-attachments/assets/159d81a7-2a67-44a5-be27-5e33d2d5c18e) |
+| #16 Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-12-20-37-36](https://github.com/user-attachments/assets/4e12c18f-8552-4667-abb1-1588e76c6017) |
+
 
 </details>
 
