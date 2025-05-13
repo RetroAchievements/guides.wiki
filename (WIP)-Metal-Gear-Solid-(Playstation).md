@@ -40,7 +40,7 @@ Guide by [Bitofu](https://retroachievements.org/user/Bitofu)
 >Secondly, you're to investigate whether or not the terrorists have the ability to make a nuclear strike...
 and stop them if they do.
 
-Even decades after its release, Metal Gear Solid is still a sight to behold. It took the gaming world by storm in 1998 with its grandiose story and never-seen- before presentation. Even though it technically wasn't the first game in the Metal Gear series, this is the entry that popularized the name and built the foundations of what was to come next. If this is your first foray into the Metal Gear universe, you're in for a trip!
+Even decades after its release, Metal Gear Solid is still a sight to behold. It took the gaming world by storm in 1998 with its grandiose story and never-seen-before presentation. Even though it technically wasn't the first game in the Metal Gear series, this is the entry that popularized the name and built the foundations of what was to come next. If this is your first foray into the Metal Gear universe, you're in for a trip!
 
 This set, primarily designed by [WilHiteWarrior](https://retroachievements.org/user/WilHiteWarrior) with support from [Edel](https://retroachievements.org/user/Edel) and [Tele](https://retroachievements.org/user/tele), covers the vast majority of what the game has to offer. Currently containing 111 achievements for a total of 1000 points, you'll have to be *pretty good* to master this game. I'll do my best to guide you.
 
@@ -198,7 +198,7 @@ To do so, crawl under the bed and go out when Johnny is right in front of the be
 
 Otherwise, if you take that alert, you can't afford any more.
 
-This effectively means you must avoid all other alerts in the game. Note that gun cameras and wolves don't count as alerts. Only the alert state that appears in the upper right of the screen counts.
+This effectively means you must avoid all other alerts in the game. Note that gun cameras and wolves don't count as alerts. Only the alert state that appears in the upper right corner of the screen counts.
 
 - Kills: 25 or less
 
@@ -266,7 +266,7 @@ I recommend watching this very handy [playthrough](https://youtu.be/QLAULKeyO1g)
 
 For [True Power (10)](https://retroachievements.org/achievement/81357), there are a couple prerequisites you need to take care of before starting the game. In particular, you need to set up your emulator's memory card in a specific way. Additionally, you'll need a save file from another Konami game, which are listed below. I'd highly encourage you to follow these steps. 
 
- - Shared Memory Card
+ - A shared Memory Card
  
 This will be different on each emulator, but for Retroarch using Beetle PSX HW, you need to go to:
 	
@@ -278,7 +278,7 @@ With these options enabled, the emulator should switch to using a shared memory 
 
 If you played the game beforehand and need to convert your saves, you'll need to use [MemcardRex](https://gbatemp.net/download/memcardrex.36485/). With this tool, you'll be able to extract your save from your Metal Gear Solid memory card file and then import that save into a shared memory card file.
 
- - Save from another Konami game
+ - A save from another Konami game
  
 The save needs to be from a game with the **same region** as your Metal Gear Solid version. If you're playing on the USA release, you'll need a save from another USA game.
  
@@ -339,7 +339,7 @@ With both of these prerequisites, you should be able to automatically trigger th
 - Start: pause
 - Select: codec menu
 
-Note that will the joystick is better in most situations, the d-pad can be useful for more precise movements and aiming, especially with the nikita missiles.
+Note that while the joystick is better in most situations, the D-pad can be useful for more precise movements and aiming, especially with the nikita missiles.
 
 ## Tips
 
@@ -347,7 +347,7 @@ Note that will the joystick is better in most situations, the d-pad can be usefu
 
 - When you're near an enemy, you can use the square button to put them in a chokehold or throw them down. If you're moving while you press square, you'll do the throw. If you stop before pressing square, you'll put them in a chokehold.
 
-- After putting an enemy in a chokehold and holding the square button, you can press the square button again to suppress the ennemy's attempt to get away. If you do this 9 times and release the soldier, they'll drop down unconscious. If you do it 10 times, you'll break their neck and kill them.
+- After putting an enemy in a chokehold and holding the square button, you can tap the square button again to suppress the ennemy's attempt to get away. If you do this 9 times and release the soldier, they'll drop down unconscious. If you do it 10 times, you'll break their neck and kill them.
 
 - You can press against walls and press the circle button to knock against it, which will attract enemies to your location.
 
@@ -361,7 +361,7 @@ Note that will the joystick is better in most situations, the d-pad can be usefu
 
 - When using the Socom or the Famas, if you hold Square and then X, you'll be able to move while having your weapon drawn. You can quickly tap Square to shoot.
 
-- If you hold the Square button, Snake will aim at the nearest enemy in his field of view. This can be very useful for certain bosses and the VR missions.
+- If you hold the Square button with a weapon selected, Snake will aim at the nearest enemy in his field of view. This can be very useful for certain bosses and the VR missions.
 
 - If you press R1 twice, Snake will unequip and re-equip the weapon you had, but it will be fully reloaded. This can be very useful in many scenarios.
 
@@ -511,7 +511,8 @@ _Complete the game on Extreme difficulty_
 ---
 ## Step 2: First playthrough | **Total points: 364**
 
-When you boot the game, try going for the achievement below immediately after. Then, when you start a new game, make sure you don't get spotted even once during the Cargo dock section. It's a condition necessary for [Missing Something (3)](https://retroachievements.org/achievement/81341), which you'll do in the following area.
+> [!NOTE]
+> Before you start a new game, you can go for the achievement right below. Afterwards, when you start a new game, you need to complete the introductory section, the cargo docks, without getting spotted once before going on the elevator. It's a condition necessary for [Missing Something (3)](https://retroachievements.org/achievement/81341), which you'll do in the following area.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87896.png">
 
@@ -529,9 +530,12 @@ Go back into the 'Briefing' section and watch all the other unwatched videos. A 
 
 ### Heliport
 
-*Remember to make a new save as soon as you gain control of Snake*
+> [!NOTE]
+> Remember to make a new save as soon as you gain control of Snake after the elevator ride.
+>
+> To achieve [Can You Shoot Me, Rookie? (5)](https://retroachievements.org/achievement/81343), be sure to skip picking up the SOCOM located in the truck. You'll be picking it up someplace else shortly after.
 
-To achieve [Can You Shoot Me, Rookie? (5)](https://retroachievements.org/achievement/81343), be sure to skip picking up the SOCOM located in the truck. You'll be picking it up someplace else shortly after.
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/87971.png">
 
