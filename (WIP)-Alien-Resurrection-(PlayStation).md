@@ -147,8 +147,14 @@ Collect all Items in "Clone Research" [One Session]</pre>
 | #24, #25 Shotgun Shells, Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-12-20-48-44](https://github.com/user-attachments/assets/549b9de3-0467-49d7-9fc7-4910415bb543) |
 | #26 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-20-49-45](https://github.com/user-attachments/assets/53ca0cba-3f06-491c-afd6-128065362d4d) |
 | #27, #28 Pulse Rifle Clip, Shotgun Shells | ![Alien Resurrection (USA) 2025-05-12-20-50-21](https://github.com/user-attachments/assets/811d5df7-4e03-44ea-b37b-35f96ebbb5d0) |
-| #30 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-20-50-27](https://github.com/user-attachments/assets/e1c19da7-7a0f-419a-8572-46ecaffa9f71) |
-
+| #29 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-20-50-27](https://github.com/user-attachments/assets/e1c19da7-7a0f-419a-8572-46ecaffa9f71) |
+| #30 Pulse Rifle | ![Alien Resurrection (USA) 2025-05-12-20-51-18](https://github.com/user-attachments/assets/64946bcb-8cef-4ab9-b03f-599e34af8431) |
+| #31 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-20-52-00](https://github.com/user-attachments/assets/ae9b3e44-668e-4d96-b371-a3874ebd4845) |
+| #32, #33 Pulse Rifle Clip, Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-12-20-53-18](https://github.com/user-attachments/assets/c2455eb7-03f5-45f0-93fb-e134dfbca6f4) |
+| #34 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-12-20-55-19](https://github.com/user-attachments/assets/20f7a15f-b8e8-4933-9388-716e69bc15b1) |
+| #35 Shotgun Shells| ![Alien Resurrection (USA) 2025-05-12-20-57-03](https://github.com/user-attachments/assets/b4781a2d-839f-4ccb-b7b3-a8643cf9dcd7) |
+| #36 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-12-20-57-31](https://github.com/user-attachments/assets/a0a44d3c-96ff-4585-bc82-db0ba610f27d) |
+| #37 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-20-58-01](https://github.com/user-attachments/assets/4e46e9dd-18fb-4357-9402-04e4ffc77c6f) |
 
 
 
