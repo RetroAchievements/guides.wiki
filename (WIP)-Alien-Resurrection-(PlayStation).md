@@ -113,13 +113,14 @@ Collect all Items in "Clone Research" [One Session]</pre>
 
 | Items           | Total Items |
 | --------------- | ----------- |
-| Small Medikit   |     |
-| Medium Medikit  |    |
-| Large Medikit   |    |
-| Shotgun         | |
-| Shotgun Shells |     |
-| Laser           |    |
-| Laser Energy Clip |     |
+| Small Medikit   |  11   |
+| Medium Medikit  |  6  |
+| Large Medikit   |  2  |
+| Portable Autodoc Unit  | 11 |
+| Shotgun         | 1 |
+| Shotgun Shells |  27   |
+| Pulse Rifle | 2   |
+| Pulse Rifle Clip |  17   |
 
 <details><summary>Visual Guide</summary>
 
@@ -184,6 +185,35 @@ Collect all Items in "Clone Research" [One Session]</pre>
 | #77 Large Medikit | ![Alien Resurrection (USA) 2025-05-13-02-44-14](https://github.com/user-attachments/assets/6f3dd8ac-8b79-4164-b36d-3e40e6c39987) |
 
 </details>
+
+---
+
+### Quarantine and R&D
+
+
+<figure>
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384263.png">
+<pre><b><a href="https://retroachievements.org/achievement/339736">Clone Research Collector</a></b>
+Collect all Items in "Quarantine and R&D" [One Session]</pre>
+</figure>
+
+| Items           | Total Items |
+| --------------- | ----------- |
+| Small Medikit   |     |
+| Medium Medikit  |    |
+| Large Medikit   |    |
+| Shotgun         | |
+| Shotgun Shells |     |
+
+<details><summary>Visual Guide</summary>
+
+| # | Screenshot |
+| --- | --- | 
+| #1, #2 Shotgun Shells (x2) | ![Alien Resurrection (USA) 2025-05-13-02-49-13](https://github.com/user-attachments/assets/95124091-b7f2-4683-b7d4-405e4761bb23) |
+| #3 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-13-02-50-32](https://github.com/user-attachments/assets/b17dd624-2e4f-45df-aacb-278d6d961ce4) |
+</details>
+
+
 
 ---
 
