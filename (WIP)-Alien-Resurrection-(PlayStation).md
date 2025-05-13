@@ -132,12 +132,18 @@ Collect all Items in "Clone Research" [One Session]</pre>
 | #6 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-12-20-31-18](https://github.com/user-attachments/assets/94628c68-d868-4673-8833-bd093e4e654a) |
 | #7, #8 Shotgun Shells, Medium Medikit | ![Alien Resurrection (USA) 2025-05-12-20-31-25](https://github.com/user-attachments/assets/f3179f7b-0d32-414f-88ba-743a65894289) |
 | #9 Small Medikit  | ![Alien Resurrection (USA) 2025-05-12-20-32-48](https://github.com/user-attachments/assets/99c84d95-54a6-4507-8939-3dee4c793f0e) |
-| #10 Shotgun Shells| - |
+| #10 Shotgun Shells| ![Alien Resurrection (USA) 2025-05-13-00-42-44](https://github.com/user-attachments/assets/3ebb533a-aef2-46ef-8a83-c286229d77a2) |
 | #11 Medium Medikit | ![Alien Resurrection (USA) 2025-05-12-20-36-46](https://github.com/user-attachments/assets/7218340f-a359-4781-878d-b0f2a10094fc) |
 | #12 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-12-20-38-21](https://github.com/user-attachments/assets/b236c003-4ac7-4cf6-bbae-458229944cab) |
 | #13, #14 Shotgun Shells (x2) | ![Alien Resurrection (USA) 2025-05-12-20-38-42](https://github.com/user-attachments/assets/8fcf6a88-af7a-4faf-92db-8f1ab4817036) |
 | #15 Large Medikit| ![Alien Resurrection (USA) 2025-05-12-20-39-42](https://github.com/user-attachments/assets/159d81a7-2a67-44a5-be27-5e33d2d5c18e) |
 | #16 Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-12-20-37-36](https://github.com/user-attachments/assets/4e12c18f-8552-4667-abb1-1588e76c6017) |
+| #17 Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-12-20-41-57](https://github.com/user-attachments/assets/fc1a85a2-d4d2-460f-99fc-bbe105c55bea) |
+| #18 Small Medikit | ![Alien Resurrection (USA) 2025-05-12-20-43-04](https://github.com/user-attachments/assets/cfb5fc72-a8db-4845-9ce0-be75f21ba788) |
+| #19 Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-12-20-43-26](https://github.com/user-attachments/assets/284e0fb4-b94c-485d-ba9e-c62a4c54e0b6) |
+| #20, #21 Pulse Rifle Clip, Pulse Rifle | ![Alien Resurrection (USA) 2025-05-12-20-44-19](https://github.com/user-attachments/assets/7462e5fa-f109-48e6-b13c-49e3315702be) |
+
+
 
 
 </details>
