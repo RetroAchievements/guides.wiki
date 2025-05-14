@@ -3,6 +3,7 @@ List of Guides (Alphabetical)
 |Game|Guide|RA Page|
 |:--|:--|:--|
 |Beetle King|[Partially](https://github.com/RetroAchievements/guides/wiki/Beetle-King-(Nintendo-DS))|[17858](https://retroachievements.org/game/17858)
+|Dream Chronicles|[Full](Dream-Chronicles-(Nintendo-DS))|[20288](https://retroachievements.org/game/20288)
 |Golden Sun: Dark Dawn|[[m]](https://github.com/RetroAchievements/guides/wiki/Golden-Sun:-Dark-Dawn-(Nintendo-DS))|[11788](https://retroachievements.org/game/11788)
 |Harvest Moon DS Cute|[Full](Harvest-Moon-DS-Cute-Retroachievements)|[12198](https://retroachievements.org/game/12198)
 |LEGO Batman 2: DC Super Heroes| [Full](https://github.com/RetroAchievements/guides/wiki/LEGO-Batman-2:-DC-Super-Heroes-(DS))|[15359](https://retroachievements.org/game/15359)
