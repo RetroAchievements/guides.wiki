@@ -237,7 +237,7 @@ Collect all Items in "Quarantine and R&D" [One Session]</pre>
 | #30 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-13-23-00-13](https://github.com/user-attachments/assets/eb6e5681-e371-444b-a8be-270410b8684f) |
 | #31, #32 Shotgun Shells (x2) | ![Alien Resurrection (USA) 2025-05-13-23-02-45](https://github.com/user-attachments/assets/a5311b09-e082-4f11-9061-4329245a46eb) |
 | #33 Small Medikit | ![Alien Resurrection (USA) 2025-05-13-23-02-51](https://github.com/user-attachments/assets/daca88b6-c8d8-4b7d-80e1-19f98140a2b0) |
-| #34, #35 Medium Medikit, Pulse Rifle Clip | - |
+| #34, #35 Medium Medikit, Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-14-01-02-17](https://github.com/user-attachments/assets/1e3827a8-1451-4118-b33a-bbded88e9023) |
 | #36, #37 Pulse Rifle Clip, Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-13-23-07-59](https://github.com/user-attachments/assets/e29d1b3d-b767-40eb-92e3-5cbac2898659) |
 | #38 Small Medikit | ![Alien Resurrection (USA) 2025-05-13-23-11-35](https://github.com/user-attachments/assets/d182ecd5-48e7-41c5-a6ef-825c8e3a37b0) |
 | #39 Large Medikit | ![Alien Resurrection (USA) 2025-05-13-23-15-06](https://github.com/user-attachments/assets/14c93cf4-bd56-4b19-a95c-5b0f232f9395) |
@@ -247,14 +247,22 @@ Collect all Items in "Quarantine and R&D" [One Session]</pre>
 | #44 Medium Medikit | ![Alien Resurrection (USA) 2025-05-13-23-23-15](https://github.com/user-attachments/assets/f9bfb273-b811-483f-acc1-bb3204e0b205) |
 | #45 Medium Medikit | ![Alien Resurrection (USA) 2025-05-13-23-23-50](https://github.com/user-attachments/assets/ffa1b2fb-9f26-4b29-b78d-40a41025e74f) |
 | #46 Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-13-23-23-59](https://github.com/user-attachments/assets/b1019937-662d-405c-8645-8f03b8d88019) |
-| #47 Portable Autodoc Unit | - |
+| #47 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-14-01-10-52 (1)](https://github.com/user-attachments/assets/6eb77d59-3f4a-4ec7-921b-c1034eac9b5e) |
 | #48 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-14-00-30-37](https://github.com/user-attachments/assets/14d1e082-47bb-41b1-a407-e96606cdd9e8) |
+| #49 Flamethrower Canister | ![Alien Resurrection (USA) 2025-05-14-00-33-02](https://github.com/user-attachments/assets/b1ba3fd4-c1e2-4d4d-b10a-88e1984bfe07) |
+| #50, #51 Portable Autodoc Unit, Large Medikit | ![Alien Resurrection (USA) 2025-05-14-00-36-17](https://github.com/user-attachments/assets/952bd90d-da17-4aa4-bd3a-9540f209843d) |
+| #52, #53, #54 Small Medikit (x2), Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-14-00-41-23](https://github.com/user-attachments/assets/69376501-db5b-4faa-b93f-49bb8d13ea92) |
+| #55 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-14-01-23-52](https://github.com/user-attachments/assets/9b10f346-a5af-4556-800a-840e3a8666b7) |
+| #56 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-14-01-25-09 (1)](https://github.com/user-attachments/assets/766e4242-25d5-480c-9005-afe7c2dcb780) |
+| #57 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-14-01-27-41](https://github.com/user-attachments/assets/ed997af8-89b4-45e9-97dd-dbc1f311c720) |
+| #58 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-14-01-27-59](https://github.com/user-attachments/assets/b546dd6f-288b-4357-849a-4ab945119f90) |
+| #59, #60, #61, #62 Flamethrower, Flamethrower Canister (x2), Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-14-01-30-29](https://github.com/user-attachments/assets/4310d62e-5ea6-4f3a-a866-7e02a4b19cc7) |
 
 </details> 
 
-
-
 ---
+
+
 
 # **Achievement List**
 
