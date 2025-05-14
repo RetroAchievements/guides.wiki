@@ -199,11 +199,14 @@ Collect all Items in "Quarantine and R&D" [One Session]</pre>
 
 | Items           | Total Items |
 | --------------- | ----------- |
-| Small Medikit   |     |
-| Medium Medikit  |    |
-| Large Medikit   |    |
-| Shotgun         | |
-| Shotgun Shells |     |
+| Small Medikit   |  |
+| Medium Medikit  |  |
+| Large Medikit   |  |
+| Portable Autodoc Unit  | |
+| Shotgun         |  |
+| Shotgun Shells |  |
+| Pulse Rifle | |
+| Pulse Rifle Clip |  |
 
 <details><summary>Visual Guide</summary>
 
@@ -211,6 +214,21 @@ Collect all Items in "Quarantine and R&D" [One Session]</pre>
 | --- | --- | 
 | #1, #2 Shotgun Shells (x2) | ![Alien Resurrection (USA) 2025-05-13-02-49-13](https://github.com/user-attachments/assets/95124091-b7f2-4683-b7d4-405e4761bb23) |
 | #3 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-13-02-50-32](https://github.com/user-attachments/assets/b17dd624-2e4f-45df-aacb-278d6d961ce4) |
+| #4, #5, #6 Small Medikit, Pulse Rifle Clip (x2)| ![Alien Resurrection (USA) 2025-05-13-21-54-04](https://github.com/user-attachments/assets/f24f4b7b-b2e3-4a01-a245-f205dc3a3f60) |
+| #7, #8 Pulse Rifle Clip (x2) | ![Alien Resurrection (USA) 2025-05-13-21-54-26](https://github.com/user-attachments/assets/3bc95ae6-67aa-47f1-add7-9deeba4c24b6) |
+| #9 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-13-21-54-43](https://github.com/user-attachments/assets/b27cd6a7-39e1-446a-8dd9-bce93c40dede) |
+| #10 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-13-21-54-57](https://github.com/user-attachments/assets/a14fa884-52f4-4471-a763-1469f54a25f0) |
+| #11 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-13-21-55-06](https://github.com/user-attachments/assets/d0ded095-5177-490f-941a-4f937e2d42fe) |
+| #12 Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-13-21-56-35](https://github.com/user-attachments/assets/077612b2-5913-4cc3-8e13-f464dac7de1d) |
+| #13 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-13-22-06-43](https://github.com/user-attachments/assets/a3bfcb8e-1502-4dce-ac3d-fbc88638b078) |
+| #14 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-13-21-59-47](https://github.com/user-attachments/assets/05220f48-51a5-409e-b48f-4925541f92cf) |
+| #15 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-13-22-24-39](https://github.com/user-attachments/assets/42e4b7ad-f64d-479f-9c36-2e71280ea569) |
+| #16 Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-13-22-24-45](https://github.com/user-attachments/assets/899e4160-9996-4ea1-9a2f-5d236f8ee3f0) |
+| #17 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-13-22-25-28](https://github.com/user-attachments/assets/1ba7796c-61fe-4a9c-91e3-ac9b45328898) |
+| #18 Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-13-22-26-45](https://github.com/user-attachments/assets/54460e42-dd1d-4bb7-a988-d28b34c3366d) |
+| #19, 20 Shotgun Shells, Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-13-22-32-46](https://github.com/user-attachments/assets/c99717bf-2dc0-483b-9e2f-03692d952216) |
+
+
 </details>
 
 
