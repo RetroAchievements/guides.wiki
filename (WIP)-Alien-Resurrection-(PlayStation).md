@@ -247,8 +247,12 @@ Collect all Items in "Quarantine and R&D" [One Session]</pre>
 | #44 Medium Medikit | ![Alien Resurrection (USA) 2025-05-13-23-23-15](https://github.com/user-attachments/assets/f9bfb273-b811-483f-acc1-bb3204e0b205) |
 | #45 Medium Medikit | ![Alien Resurrection (USA) 2025-05-13-23-23-50](https://github.com/user-attachments/assets/ffa1b2fb-9f26-4b29-b78d-40a41025e74f) |
 | #46 Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-13-23-23-59](https://github.com/user-attachments/assets/b1019937-662d-405c-8645-8f03b8d88019) |
+| #47 Portable Autodoc Unit | - |
+| #48 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-14-00-30-37](https://github.com/user-attachments/assets/14d1e082-47bb-41b1-a407-e96606cdd9e8) |
 
 </details> 
+
+
 
 ---
 
