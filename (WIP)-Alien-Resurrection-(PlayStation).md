@@ -190,7 +190,6 @@ Collect all Items in "Clone Research" [One Session]</pre>
 
 ### Quarantine and R&D
 
-
 <figure>
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384263.png">
 <pre><b><a href="https://retroachievements.org/achievement/339736">Clone Research Collector</a></b>
@@ -257,8 +256,20 @@ Collect all Items in "Quarantine and R&D" [One Session]</pre>
 | #57 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-14-01-27-41](https://github.com/user-attachments/assets/ed997af8-89b4-45e9-97dd-dbc1f311c720) |
 | #58 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-14-01-27-59](https://github.com/user-attachments/assets/b546dd6f-288b-4357-849a-4ab945119f90) |
 | #59, #60, #61, #62 Flamethrower, Flamethrower Canister (x2), Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-14-01-30-29](https://github.com/user-attachments/assets/4310d62e-5ea6-4f3a-a866-7e02a4b19cc7) |
+| #63 Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-14-17-59-13](https://github.com/user-attachments/assets/b7b3424b-42c7-4b56-9d55-baa1ab672606) |
+| #64 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-14-17-59-22](https://github.com/user-attachments/assets/9e9f87e1-ab20-4ae9-b358-59faea7c47b7) |
+| #65, #66, #67 Shotgun Shells, Flamethrower Canister (x2) | ![Alien Resurrection (USA) 2025-05-14-18-06-41](https://github.com/user-attachments/assets/906719a3-b592-4534-8718-607d33cb7c75) |
+| #68 Flamethrower | ![Alien Resurrection (USA) 2025-05-14-18-07-24](https://github.com/user-attachments/assets/8a1ac296-a9b1-4a25-9c06-9b0e5d59e905) |
+| #69 Flamethrower Canister | ![Alien Resurrection (USA) 2025-05-14-18-09-19](https://github.com/user-attachments/assets/a98dd7d3-0de7-4557-91c5-c57ca4928ded) |
+| #70 Small Medikit |![Alien Resurrection (USA) 2025-05-14-18-09-26](https://github.com/user-attachments/assets/6f528449-e520-41d7-b73d-6584eb9dce6a) |
+| #71, #72 Pulse Rifle Clip (x2) |![Alien Resurrection (USA) 2025-05-14-18-09-58](https://github.com/user-attachments/assets/d4b492c5-4387-4399-9ea8-4e82cc65ccd6) |
+| #73 Small Medikit | ![Alien Resurrection (USA) 2025-05-14-18-11-15](https://github.com/user-attachments/assets/56d4a8fa-c206-448c-8b6f-91e80541bfd3) |
+| #74 Pulse Rifle | ![Alien Resurrection (USA) 2025-05-14-18-11-27](https://github.com/user-attachments/assets/5ff7210e-8d94-47c8-8fbb-e97d06b2caac) |
+| #75 Large Medikit | ![GET BETTER IMAGE](https://github.com/user-attachments/assets/b0bcdad5-d09c-4c69-b54b-bd3bfa543b83) |
+| #76 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-14-18-14-48](https://github.com/user-attachments/assets/93f9a80c-a8ad-4dd7-a31a-521a521fa3e3) |
 
 </details> 
+
 
 ---
 
