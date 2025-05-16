@@ -2,11 +2,43 @@
 
 ![outbreak](https://github.com/RetroAchievements/guides/assets/59191719/12ace613-4f25-47b7-90fb-58bd75904f5f)
 
+<details><summary>Table of Contents</summary>
+
+- [Introduction](#introduction)
+    + [About SP Items](#about-sp-items)
+- [Walkthrough](#walkthrough)
+  * [Outbreak](#outbreak)
+    + [Complete Stage](#complete-stage)
+    + [Events](#events)
+    + [SP Items](#sp-items)
+  * [Below Freezing Point](#below-freezing-point)
+    + [Complete Stage](#complete-stage-1)
+    + [Events](#events-1)
+    + [SP Items](#sp-items-1)
+  * [The Hive](#the-hive)
+    + [Complete Stage](#complete-stage-2)
+    + [Events](#events-2)
+    + [SP Items](#sp-items-2)
+  * [Hellfire](#hellfire)
+    + [Complete Stage](#complete-stage-3)
+    + [Events](#events-3)
+    + [SP Items](#sp-items-3)
+  * [Decisions, Decisions](#decisions--decisions)
+    + [Complete Stage](#complete-stage-4)
+    + [Events](#events-4)
+    + [SP Items](#sp-items-4)
+- [Final steps](#final-steps)
+  * [Scenarios](#scenarios)
+  * [SP Items](#sp-items-5)
+  * [Master the Set](#master-the-set)
+- [Credits](#credits)
+</details>
+
 > [!IMPORTANT]  
 > 1. This guide is not intended to be a walkthrough on how to beat each scenario or the game itself, as there are multiple strategies depending on the character and difficulty. However, it will provide tips and videos to help you progress toward mastering the set.
 > 2. It's highly recommended to install the game on an <mark>HDD</mark> to improve **loading** times.
 
-#### About SP Items
+### About SP Items
 
 > [!NOTE]
 > SP Items can appear depending on the difficulty (<mark>Easy / Normal</mark> and <mark>Hard / Very Hard</mark>)
@@ -23,10 +55,9 @@ flowchart TD
    id4[Hard / Very Hard]--> id5[Seed C] & id6[Seed D]
 ```
 
+# Walkthrough
 
-## Walkthrough
-
-### Outbreak
+## Outbreak
 
 > [!TIP]
 > | Maps                                                                      | S Rank         | No Damage                                                 | No Weapon                                            |
@@ -34,7 +65,7 @@ flowchart TD
 > | [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/outbreak) | Below 10 mins. | [Video](https://youtu.be/e1GvjmJOqjQ?si=jo6dwZrdFLVzk9Jn) | [Video](https://www.youtube.com/watch?v=tNgi_-cN1Rk) |
 
 
-#### Complete Stage
+### Complete Stage
 
 | Badge                                                     | Title                      | Description                                                                          |
 | --------------------------------------------------------- | -------------------------- | ------------------------------------------------------------------------------------ |
@@ -46,7 +77,7 @@ flowchart TD
 | ![](https://media.retroachievements.org/Badge/477165.png) | Outbreak - No Weapon Clear | Complete "Outbreak" with a No Weapon Clear (Normal+ - No NPC Characters/Typewriters) |
 | ![](https://media.retroachievements.org/Badge/477163.png) | Outbreak - Rank S          | Complete "Outbreak" with Rank S (Normal+ - No NPC Characters/Typewriters)            |
 
-#### Events
+### Events
 
 <figure>
   <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477166.png">
@@ -91,7 +122,7 @@ Obtain all "Outbreak" Events [Infinity Allowed]</pre>
 - [ ] Watched "Block Staff Door."
 </details>
 
-#### SP Items
+### SP Items
 
 <!--- TODO: LINK AT TOP SP ITEMS INFO -->
 
@@ -183,7 +214,7 @@ Obtain all "Outbreak" Events [Infinity Allowed]</pre>
 
 ---
 
-### Below Freezing Point
+## Below Freezing Point
 
 > [!TIP]
 > | Maps                                                                      | S Rank         | No Damage                                                 | No Weapon                                            |
@@ -199,7 +230,7 @@ Obtain all "Outbreak" Events [Infinity Allowed]</pre>
 
 </details>
 
-#### Complete Stage
+### Complete Stage
 
 | Badge                                                     | Title                                            | Description                                                                                               |
 | --------------------------------------------------------- | ------------------------------------------------ | --------------------------------------------------------------------------------------------------------- |
@@ -212,7 +243,7 @@ Obtain all "Outbreak" Events [Infinity Allowed]</pre>
 | ![](https://media.retroachievements.org/Badge/477308.png) | Below Freezing Point - No Weapon Clear           | Complete "Below Freezing Point" with a No Weapon Clear (Normal+ - No NPC Characters/Typewriters)          |
 | ![](https://media.retroachievements.org/Badge/477236.png) | Below Freezing Point - Rank S                    | Complete "Below Freezing Point" with Rank S (Normal+ - No NPC Characters/Typewriters)                     |
 
-#### Events
+### Events
 
 <figure>
   <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477237.png">
@@ -253,7 +284,7 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]</pre>
 - [ ] Obtained "Custodian's Diary."
 </details>
 
-#### SP Items
+### SP Items
 
 <!--- TODO: LINK AT TOP SP ITEMS INFO -->
 
@@ -342,7 +373,7 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]</pre>
 
 ---
 
-### The Hive
+## The Hive
 
 > [!TIP]
 > | Maps | S Rank | No Damage | No Weapon |
@@ -357,7 +388,7 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]</pre>
 
 </details>
 
-#### Complete Stage
+### Complete Stage
 
 | Badge                                                     | Title                      | Description                                                                          |
 | --------------------------------------------------------- | -------------------------- | ------------------------------------------------------------------------------------ |
@@ -369,7 +400,7 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]</pre>
 | ![](https://media.retroachievements.org/Badge/477331.png) | The Hive - No Weapon Clear | Complete "The Hive" with a No Weapon Clear (Normal+ - No NPC Characters/Typewriters) |
 | ![](https://media.retroachievements.org/Badge/477286.png) | The Hive - Rank S          | Complete "The Hive" with Rank S (Normal+ \| No NPC Characters/Typewriters)           |
 
-#### Events
+### Events
 
 <figure>
   <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477184.png">
@@ -407,7 +438,7 @@ Obtain all "The Hive" Events [Infinity Allowed]</pre>
 </details>
 
 
-#### SP Items
+### SP Items
 
 <!--- TODO: LINK AT TOP SP ITEMS INFO -->
 
@@ -503,7 +534,7 @@ Obtain all "The Hive" Events [Infinity Allowed]</pre>
 
 ---
 
-### Hellfire
+## Hellfire
 
 > [!TIP]
 > | Maps | S Rank | No Damage  | No Weapon |
@@ -535,7 +566,7 @@ Obtain all "The Hive" Events [Infinity Allowed]</pre>
 
 </details>
 
-#### Complete Stage
+### Complete Stage
 
 | Badge                                                     | Title                      | Description                                                                                     |
 | --------------------------------------------------------- | -------------------------- | ----------------------------------------------------------------------------------------------- |
@@ -547,7 +578,7 @@ Obtain all "The Hive" Events [Infinity Allowed]</pre>
 | ![](https://media.retroachievements.org/Badge/477332.png) | Hellfire - No Weapon       | Reach the finale of "Hellfire" without using Weapons (Normal+ \| No NPC Characters/Typewriters) |
 | ![](https://media.retroachievements.org/Badge/477250.png) | Hellfire - Rank S          | Complete "Hellfire" with Rank S (Normal+ - No NPC Characters/Typewriters)                       |
 
-#### Events
+### Events
 
 <figure>
   <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477293.png">
@@ -590,7 +621,7 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 - [ ] Watched "Regis Licker Appears."
 </details>
 
-#### SP Items
+### SP Items
 
 <!--- TODO: LINK AT TOP SP ITEMS INFO -->
 
@@ -687,7 +718,7 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 
 ---
 
-### Decisions, Decisions
+## Decisions, Decisions
 
 > [!TIP]
 > | Maps | S Rank | No Damage | No Weapon |
@@ -724,7 +755,7 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 
 </details>
 
-#### Complete Stage
+### Complete Stage
 
 | Badge                                                     | Title                                      | Description                                                                                                    |
 | --------------------------------------------------------- | ------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
@@ -737,7 +768,7 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 | ![](https://media.retroachievements.org/Badge/477227.png) | Decisions, Decisions - No Weapon           | Reach the finale of "Decisions, Decisions" without using Weapons (Normal+ \| No NPC Characters/Typewriters)    |
 | ![](https://media.retroachievements.org/Badge/477257.png) | Decisions, Decisions - Rank S              | Complete "Decisions, Decisions" with Rank S (Normal+ - No NPC Characters/Typewriters)                          |
 
-#### Events
+### Events
 
 <figure>
   <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477259.png">
@@ -795,7 +826,7 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 - [ ] Watched "ED: Remain Hopeful."
 </details>
 
-#### SP Items
+### SP Items
 
 <!--- TODO: LINK AT TOP SP ITEMS INFO -->
 
@@ -897,9 +928,9 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 | Lion Bracelet                 | University yard 1 - Unloading passage                   |  `David`  |   ❌   |   ✅   |
 </details>
 
-## Final steps
+# Final steps
 
-### Scenarios
+## Scenarios
 
 | Badge                                                     | Title              | Description                                                   |
 | --------------------------------------------------------- | ------------------ | ------------------------------------------------------------- |
@@ -916,7 +947,7 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 
 ***
 
-### SP Items
+## SP Items
 
 | Badge                                                     | Title             | Description                                     |
 | --------------------------------------------------------- | ----------------- | ----------------------------------------------- |
@@ -931,7 +962,7 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 
 ***
 
-### Master the Set
+## Master the Set
 
 <figure>
   <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/477313.png">
@@ -950,7 +981,7 @@ Unlock all items in the Collection [Infinity Allowed | No Data Conversion]</pre>
 
 You'll typically unlock it automatically after completing all other achievements in this set. This counts: SP Items, Events, etc..
 
-## Credits
+# Credits
 
 - [GOBLIN6](https://wiki.goblin6.com/index.php?title=Resident_Evil_Outbreak_-_Puzzles) for some puzzles (Power Console).
 - TODO: add more later
