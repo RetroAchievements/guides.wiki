@@ -233,8 +233,8 @@ Make sure you get Magic Song in the Library of Ancients before clearing Pyramid 
 57.	Istory Falls – Phoenix Down
 58.	Istory Falls – Reflect Ring
 59.	Istory Falls – fall down a trap floor tile – Fuma Shuriken
-60.	Istory Falls – same as #56 – Aegis Shield
-61.	Istory Falls – same as #56, activate some switches nearby to lower the spikes – Titan’s Axe
+60.	Istory Falls – same as #59 – Aegis Shield
+61.	Istory Falls – same as #59, activate some switches nearby to lower the spikes – Titan’s Axe
 62.	Istory Falls – have a Geomancer in the party to detect the trap floor tiles - Artemis Bow
 63.	Istory Falls – 12,000 gil
 64.	Istory Falls – Enhancer
