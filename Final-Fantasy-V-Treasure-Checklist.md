@@ -208,7 +208,7 @@ Make sure you get Magic Song in the Library of Ancients before clearing Pyramid 
 32.	Phantom Village – in the pub, examine the second-to-last barrel from the bottom behind the bar - Thief Knife
 33.	Island Shrine – in the second room, there is a hidden passage to the right leading to a small room with a chest – 12,000 gil
 34.	Island Shrine – in the room with the two switches, investigate the bottom-left wall (the wall itself is what contains the item) – Hi-Potion
-35.	Island Shrine – same as #30, but check the bottom right wall – Iron Draft (there is absolutely no indication in-game that these two treasures exist or where to find them)
+35.	Island Shrine – same as #34, but check the bottom right wall – Iron Draft (there is absolutely no indication in-game that these two treasures exist or where to find them)
 36.	Island Shrine – Elixir
 37.	Island Shrine – 9000 gil
 38.	Island Shrine – monster encounter with Pantera – Rising Sun
