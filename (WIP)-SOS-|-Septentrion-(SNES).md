@@ -105,7 +105,7 @@ While SOS has some fairly precise platforming, you're actually pretty well-equip
 
 ### Jump Types
 
-![[an image of a neutral jump, a jump that goes straight upwards](https://github.com/user-attachments/assets/d530aac3-86d0-41d2-9bf5-53711e377503)
+![an image of a neutral jump, a jump that goes straight upwards](https://github.com/user-attachments/assets/d530aac3-86d0-41d2-9bf5-53711e377503)
 
 The **neutral jump** is a jump that goes straight upwards, and is performed by pushing the B button without pressing left/right on the d-pad. This jump provides more height, making it useful for reaching higher places. You can still control your character in midair with left and right after neutral jumping, but your horizontal movement is slow.
 
