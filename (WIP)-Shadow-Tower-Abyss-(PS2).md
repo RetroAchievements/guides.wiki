@@ -27,6 +27,10 @@ Record 100% of all Creature Data</pre>
 
 ## Cune (クーン) farming
 
+> [!NOTE]
+> - There are 111 cunes in total.
+> - For a visual guide, check out the [video](https://youtu.be/1WdQqJus4rI) by [Cassievania](https://retroachievements.org/user/Cassievania) (some cunes are missing)
+
 <details><summary>Shrine Below the Forest (11)</summary>
 
 ![Shrine under the forest](https://github.com/user-attachments/assets/3435bd7a-d055-4ae4-a59d-dd57606a15bd)
