@@ -1,4 +1,4 @@
-# **Retro Achievements Guide** <br> ⛨ ***Darkwatch*** <sub><sup> (PlayStation 2) </sup></sub>
+# **Retro Achievements Guide** <br> ♰ ***Darkwatch*** <sub><sup> (PlayStation 2) </sup></sub>
 
 <p align="center">
   <img width="xxx" height="xxx" src="https://cdn2.steamgriddb.com/thumb/2e542ce3e2a430b78b6aa33edad63b36.jpg" alt="Darkwatch - Key Art">
@@ -12,12 +12,17 @@ This guide provides comprehensive details on how to unlock each achievement with
 
 <h3 id=ToC> 📑 Table of Contents</h3>
 
-- 💎 **[Achievement Guide](#AchievementGuide)** <sup>(divided by category)</sup>
+- 💎 **[Achievement Guide](#AchievementGuide)** 
+
+    <sub> - General Info - </sub>
+    - 📜 [Walkthroughs & Resources](WalkthroughsResources)
+
+    <sub> - Achievements - </sub>
     - 🏆 *[Story Progression](#c_SPstory)*
     - 🏆 *[Story Ending](#c_SPend)*
-    - 🏆 *[Singleplayer/Gunslinger Challenges](#c_Gunslinger)*
+    - 🏆 *[Challenges](#c_Gunslinger)*
     - 🏆 *[Gunslinger Concept Art Unlocks](#c_Unlocks)*
-    - 🏆 *[Secrets/Easter Eggs](#c_Bonus)*
+    - 🏆 *[Bonus](#c_Bonus)*
 - 🥇 **[Leaderboard Guide](#LeaderboardGuide)**
 - 📜 **[Credits](#Credits)**
 - ✏️ **[Footnotes](#Footnotes)**
@@ -26,13 +31,16 @@ This guide provides comprehensive details on how to unlock each achievement with
     💎 Achievement Guide
 </h1>
 
-<img align="left" width="96" height="96" src="https://i.retroachievements.org/Images/061650.png" alt="Darkwatch - RetroAchievements Mastery Icon">
+<img align="left" width="96" height="96" src="https://i.retroachievements.org/Images/110883.png" alt="Darkwatch - RetroAchievements Mastery Icon">
 
 ```
 Set consists of xxxx achievements worth xxx points
 
 Set released on DD MMMM YYYY
 ```
+
+## 📜 _SOME_GENERAL_INFO_HEADER_
+### _SOME_GENERAL_INFO_SUB_HEADER_
 
 _SOME_GENERAL_INFO_HERE_
 
@@ -67,12 +75,14 @@ If the explanation here doesn't suffice feel free to search up some guides, here
 
 These achievements are tied to the completion of the Single Player Story Chapters. These can also be unlocked in Gunslinger Mode.
 
-> #### Developer Note
-> All achievements in this category only require players to start and complete the final ChapterSection of a specific chapter. This is due to how the continue system works in Single Player Mode.
->
-> *Restarting* via the in-game PauseMenu, always respawns the player at the start of the current ChapterSection, regardless of Single Player or Gunslinger Mode.
->
-> A ChapterSection is a distinct part of a Chapter, separated by a loading screen. For example, Chapter 3, *"Boneyard"*, consists of three sections. If a player quits during the second section (within the Church Catacombs), they can resume from the start of that section when continuing the Single Player Story Mode later.
+> #### INFO: Story Chapter Sections
+> All achievements in this category only require the player to start and complete the final section of a specific chapter. This behavior is due to how the continue system works in Single Player Mode.
+> 
+> A **ChapterSection** is a distinct part of a chapter, separated by a loading screen. For example, Chapter 3, **"Boneyard"**, consists of three sections. If a player quits during the second section (within the Church Catacombs), they can resume from the beginning of that section when continuing Story Mode later.
+> 
+> As a result, progression or win-condition achievements only trigger if the player has started the final ChapterSection from the beginning and completed it.
+> 
+> **Note**: Using *Restart* from the in-game PauseMenu always places the player at the start of the current ChapterSection, regardless of whether they're playing in Single Player or Gunslinger Mode.
 
 ### Story Progression Achievement List
 
@@ -97,7 +107,7 @@ These achievements are tied to the completion of the Single Player Story Chapter
 
 🔗 [Back to Table of Contents](#ToC)
 
-🔗 [Back to Top of Achievement Category](#Progression)
+🔗 [Back to Top of Achievement Category](#c_SPstory)
 
 ---
 
@@ -107,13 +117,13 @@ These achievements are tied to the completion of the Single Player Story Chapter
     🏆 Story Ending <i><sub><sup>(2 achievements - _XX_ points)</sup></sub></i>
 </h1>
 
-These achievements are tied to the two different Single Player Story Endings.
+These achievements are tied to the two different endings in Single Player Story Mode. They are restricted to Single Player Mode because using Gunslinger Mode to replay the final Chapter would bypass a few key story moments.
 
-> [!NOTE]
-> The moral choice at end of Chapter 14, **"Showdown"**, after the boss fight, is the choice which decides what ending the player will receive at the end of the game.
+#### Tip
+If you’ve already completed the story once, the best/fastest way to unlock the other ending is to restart from Chapter 14, **"Showdown"**, and make the opposite moral choice at the end. This decision, made after the boss fight in **"Showdown"**, determines which ending you’ll receive at the conclusion of the game.
 
 > [!WARNING]
-> These two Single Player achievements can **NOT** be unlocked in Gunslinger Mode, unlike the [Story Progression achievements](#c_SPstory), which can be earned in Gunslinger Mode.
+> These two Single Player achievements can **NOT** be unlocked in Gunslinger Mode, unlike the [Story Progression achievements](#c_SPstory), which can also be earned in Gunslinger Mode. The reason for this is mentioned above.
 
 ### Story Ending Achievement List
 
@@ -124,54 +134,60 @@ These achievements are tied to the two different Single Player Story Endings.
 
 🔗 [Back to Table of Contents](#ToC)
 
-🔗 [Back to Top of Achievement Category](#Progression)
+🔗 [Back to Top of Achievement Category](#c_SPend)
 
 ---
 
 
 <h1 id=c_Gunslinger>
-    🏆 Singleplayer/Gunslinger Challenges <i><sub><sup>(_COUNT_ achievements - _XX_ points)</sup></sub></i>
+    🏆 Gunslinger Challenges <i><sub><sup>(_COUNT_ achievements - _XX_ points)</sup></sub></i>
 </h1>
 
-This category features custom challenge achievements that can be earned in both Singleplayer and Gunslinger Mode.
+This category features custom-made challenge achievements that can only be earned in Gunslinger Mode.
+All of these achievements require the player to play through a specific Chapter from start to finish (in a single session) on Deadeye difficulty, whilst adhering to the rules of the challenge. Mastering this category is only for the true FPS/Survival Horror fan. 
 
-_GENERAL_INFO_ABOUT_ACHIEVEMENT_CATEGORY_
-- _GENERAL_INFO_ABOUT_ACHIEVEMENT_CATEGORY_
-- _GENERAL_INFO_ABOUT_ACHIEVEMENT_CATEGORY_
-
-> [!WARNING]
-> For these achievements, the player must complete a specific chapter from start to finish in a single session—without quitting. In SinglePlayer Mode (non-Gunslinger Mode), exiting the game midway through a chapter and resuming later will invalidate the challenge.
+> [!INFO]
+> ### Requirements for all Gunslinger Challenge Achievements:
+> - Only allowed in Gunslinger Mode; Single Player Mode is disallowed
+> - Play on **Deadeye** difficulty
+> - Complete the Chapter **without dying**
 > 
-> However, in Gunslinger Mode, this restriction doesn’t apply, as the player always starts from the beginning of a chapter. In regular SinglePlayer Mode, progress carries over between sessions, allowing players to continue from their last checkpoint, which is why quitting midway is not allowed for these achievements.
-
-> #### Additional Notes
-> - _ADDITIONAL_NOTES_
+> ### Retrying the challenge achievement
+> - Restarting via the **PauseMenu** is not advised, unless the player stil within the first ChapterSection. Restarting whilst in the first ChapterSection is a viable method to retry the corresponding achievement.
+> - Otherwise the best way to retry the challenge achievement is to quit to **MainMenu** and then restart the Chapter via the Gunslinger Menu. Unless playing on RAsoftcore mode, which in that case the player could just use savestates to simply retry quickly.
+> 
+> A **ChapterSection** is a distinct part of a chapter, separated by a loading screen. For example, Chapter 3, **"Boneyard"**, consists of three sections. If a player quits during the second section (within the Church Catacombs), they can resume from the beginning of that section when continuing Story Mode later. 
 >
-> - _ADDITIONAL_NOTES_
->
-> **SubTitle**: _ADDITIONAL_NOTES_
-
-### Challenge Achievements Grouped by DifficultyMode
-
-<details>
-    <summary><b><u>Click here</u> ◂</b> to toggle open this summary</summary><br>
-
-| Difficulty | Achievements <sub><sub>Required Chapter + (achievement_link)</sub></sub> |
-|:---:|---|
-| **Easy** <sub>(_ACHIEVEMENT_COUNT_)</sub> | - **achievement_title_placeholder** <sub> Chapter "xxxx" ⇒ *([a_placeholderID](#a_placeholderID))* </sub> <br> - **achievement_title_placeholder** <sub> any Chapter ⇒ *([a_placeholderID](#a_placeholderID))* </sub> <br> - **achievement_title_placeholder** <sub> Chapter "xxxx" ⇒ *([a_placeholderID](#a_placeholderID))* </sub> |
-| **Hard** <sub>(_ACHIEVEMENT_COUNT_)</sub> | - **achievement_title_placeholder** <sub> Chapter "xxxx" ⇒ *([a_placeholderID](#a_placeholderID))* </sub> <br> - **achievement_title_placeholder** <sub> any Chapter ⇒ *([a_placeholderID](#a_placeholderID))* </sub> <br> - **achievement_title_placeholder** <sub> Chapter "xxxx" ⇒ *([a_placeholderID](#a_placeholderID))* </sub> |
+> ### When do the challenge achievements trigger?
+> If the challenge was completed without any fail conditions being hit, a [Trigger Indicator](#RA_Trigger) will be displayed during the *Post-Chapter Gunslinger Stats Menu*. Then once the player presses the **X** button, to continue, the active challenge achievement should unlock.
 
 </details>
 
-### Challenge Achievement List
+### Gunslinger Challenge Achievement List
 
 | Title <sub><sup><i>(dev_id)</i></sup></sub> | Guidance & Insights |
 |:---:|---|
-| <h3 id=a_placeholderID>**title_placeholder**</h3><br><sub>*a_placeholderID*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | _GENERAL_EXPLANATION_HERE_ <br><br> <h4>Fail Conditions</h4> - _fail_condition_info_ <br> <sub>If any fail condition is met, the player can easily retry the achievement by ... </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when ... <br> - A [Measured Indicator](#RA_Measured) tracks ... up to ... <br><br> <sub> **Misc note ⁃** *_MISC_NOTE_HERE_* </sub> <br> <sub>**Developer note ⁃** *_DEVELOPER_NOTE_HERE_* </sub> |
+| <h3 id=a_GunWrongTrain>**Four Minutes to Midnight**</h3><br><sub>*a_GunWrongTrain*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 1, **"The Wrong Train"**, in Gunslinger Mode on Deadeye difficulty, within 4 minutes, no deaths, and without dropping below 40% HP <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player falls below 40% HP (vampire shield is excluded from this) <br> - Mission time exceeds 4 minutes <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when once the Chapter starts. It is removed when any fail conditions is met. <br> - A [Measured Indicator](#RA_Measured) tracks seconds left till mission time hits 4 minutes (= 240 seconds). |
+| <h3 id=a_GunRideDevil>**A Devil's Ride with Angel's Precision**</h3><br><sub>*a_GunRideDevil*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 2, **"Ride Like the Devil"**, in Gunslinger Mode on Deadeye difficulty, with no deaths, at least 70% accuracy, and without falling below 40% HP <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player falls below 40% HP. <br> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when once the Chapter starts. It is removed when any fail condition is met. <br> - A [Measured Indicator](#RA_Measured) tracks the player's accuracy in percent. This must be equal or higher than 70% when the Chapter completes in order to unlock the achievement. |
+| <h3 id=a_GunBoneyard>**Waking the Reckoning**</h3><br><sub>*a_GunBoneyard*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 3, **"Boneyard"**, in Gunslinger Mode on Deadeye difficulty, with no deaths, achieving at least 80 kills using the Carbine or Crossbow, and without throwing any explosives <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player uses a throwable explosive <br>  <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the player has the Carbine or Crossbow equipped. It will also be displayed once 80 kills have been achieved with the required weapons. It will be removed when any fail condition is met. <br> - A [Measured Indicator](#RA_Measured) tracks kills with the Carbine or Crossbow up to 80. |
+| <h3 id=a_GunDevilMine>**Six Shooters' Tirade**</h3><br><sub>*a_GunDevilMine*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 4, **"Devil's Belly Mine"**, in Gunslinger Mode on Deadeye difficulty, with no deaths, using only the Redeemer or Dual Pistols, and without using any powers <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player earns a kill whilst not having any of the required weapons equipped. <br> - Player uses a (vampire) power <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the player has any of the required weapons equipped. It will be removed when any fail condition is met. |
+| <h3 id=a_GunDWOutpost>**The Hunger Within**</h3><br><sub>*a_GunDWOutpost*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") |  Complete Chapter 5, **"Darkwatch Outpost"**, in Gunslinger Mode on Deadeye difficulty, with no deaths, and without being below max HP for more than 20 consecutive seconds <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player is below max HP for longer than 20 consecutive seconds <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the Chapter starts. It is removed why any fail condition is met. <br> - A [Measured Indicator](#RA_Measured) tracks consecutive seconds left below max HP until the challenge fails. Countdown resets when player is back at full hp. |
+| <h3 id=a_GunWarTrain>**Unburned by the Boiler**</h3><br><sub>*a_GunWarTrain*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 6, **"War Train"**, in Gunslinger Mode on Deadeye difficulty, within 5 minutes, no deaths, and without losing any HP <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Mission time exceeds 5 minutes <br> - Player takes HP damage (vampire shield excluded) <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the Chapter starts. It is removed once any fail condition is met. <br> - A [Measured Indicator](#RA_Measured) tracks seconds left till mission time hits 5 minutes (= 300 seconds). |
+| <h3 id=a_GunTortureMaze>**The Butcher's Gospel**</h3><br><sub>*a_GunTortureMaze*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 7, **"Torture Maze"**, in Gunslinger Mode on Deadeye difficulty, with no deaths, only killing with the Scepter or Shotgun, and with at least 60% melee kills <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player earns a kill with a disallowed weapon. <br>  <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed once the Chapter starts. It is removed when any fail condition is met. <br> - A [Measured Indicator](#RA_Measured) tracks the ratio of melee kills to total kills in percent. The player is required to finish the Chapter with this at 60% or above in order to unlock the achievement. |
+| <h3 id=a_GunBaptismFire>**Clean Shots, Dirty Work**</h3><br><sub>*a_GunBaptismFire*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 8, **"Baptism of Fire"**, in Gunslinger Mode on Deadeye difficulty, with no deaths, using only the Redeemer or Rail Rocket, and without scoring 5 body-shot kills in a row—mix it up with headshot or melee kills <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player earns a kill using a disallowed weapon. <br> - Player uses a throwable explosive. <br> - Player scores 5 body-shot kills in a row. <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed once the Chapter starts. It is removed when any fail condition is met. <br> - A [Measured Indicator](#RA_Measured) tracks consecutive body-shot kills up to 5, once this hits 5/5 the challenge fails, it resets when scoring a melee or headshot kill. |
+| <h3 id=a_GunRescue>**No Blood of Mine**</h3><br><sub>*a_GunRescue*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 9, **"Rescue"**, in Gunslinger Mode on Deadeye difficulty, with no deaths, and without losing any HP <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player takes HP damage (vampire shield excluded) <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed once the Chapter starts. It is removed once any fail condition is met. |
+| <h3 id=a_GunPrism>**Sunburst Rush**</h3><br><sub>*a_GunPrism*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 10, **"The Deadlight Prism"**, in Gunslinger Mode on Deadeye difficulty within 15 minutes, no deaths, and killing only with the Dual Pistols or Shotgun equipped <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player earns a kill with a disallowed weapon. <br> - Mission time exceeds 15 minutes. <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the Chapter starts. It is removed once any fail condition is met. <br> - A [Measured Indicator](#RA_Measured) tracks seconds left till mission time hits 15 minutes (= 900 seconds). |
+| <h3 id=a_GunInvasion>**Disciplined Wrath**</h3><br><sub>*a_GunInvasion*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 11, **"Invasion"**, in Gunslinger Mode on Deadeye difficulty, with no deaths, using only one distinct power, and with only 5 allowed power activations <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player activates more than 1 distinct power <br> - Player used/activated 6 powers in total <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the Chapter starts. It is removed when any fail condition is met. <br> - A [Measured Indicator](#RA_Measured) tracks the amount of power activations left till the challenge fails. Start counting at 5/5, when the player activates a power when this is at 0/5, the challenge fails. |
+| <h3 id=a_GunHangtown>**No Loose Lead"**</h3><br><sub>*a_GunHangtown*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 12, **"Hangtown"**, in Gunslinger Mode on Deadeye difficulty, with no deaths, and achieving at least 75% accuracy, only shooting with the Range Rifle or Redeemer <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player shoots with a disallowed weapon <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the Chapter starts. It is removed when any fail condition is met. <br> - A [Measured Indicator](#RA_Measured) tracks the player's accuracy in percent. This should be equal to or above 75% when the Chapter finishes in order for the achievement to unlock. |
+| <h3 id=a_GunMorningAfter>**Brutal Grace**</h3><br><sub>*a_GunMorningAfter*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 13, **"The Morning After"**, in Gunslinger Mode on Deadeye difficulty, with no deaths, using only tier 2 or 3 powers, and with at least 45% melee kills <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player uses a disallowed power (tier 1 or 4 powers are disallowed) <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the Chapter starts. It is removed when any fail condition is met. <br> - A [Measured Indicator](#RA_Measured) tracks the ratio of melee kills to total kills in percent. This is supposed to be at or above 45% when the Chapter finishes in order to unlock the achievement. |
+| <h3 id=a_GunShowdown>**Bare-Fanged Brawl**</h3><br><sub>*a_GunShowdown*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 14, **"Showdown"**, in Gunslinger Mode on Deadeye difficulty, with no deaths, using only tier 1 powers, and with at least 65% accuracy <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player uses a disallowed power (tier 2, 3 and 4 powers are disallowed) <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the Chapter starts. It is removed when any fail condition is met. <br> - A [Measured Indicator](#RA_Measured) tracks the player's accuracy in percent. This should be equal to or above 65% when the Chapter finishes in order for the achievement to unlock. |
+| <h3 id=a_GunRightTrain>**Irons on the Rails**</h3><br><sub>*a_GunRightTrain*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 15, **"The Right Train"**, in Gunslinger Mode on Deadeye difficulty within 7 minutes, no deaths, and without dropping below 70% HP <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player's HP falls below 70% <br> - Mission time exceeds 7 minutes <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the Chapter starts. It is removed when any fail condition is met. <br> - A [Measured Indicator](#RA_Measured) tracks seconds left till mission time hits 7 minutes (= 420 seconds). |
+| <h3 id=a_GunDeadfall>**Deadshot Descent**</h3><br><sub>*a_GunDeadfall*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 16, **"Deadfall"**, in Gunslinger Mode on Deadeye difficulty, with no deaths, achieving at least 30% headshot kills using only the Range Rifle or Carbine <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player kills an enemy with a disallowed weapon <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the Chapter starts. It is removed when any fail condition is met. <br> - A [Measured Indicator](#RA_Measured) tracks the ratio of headshot kills to total kills in percent. This is supposed to be at or above 30% when the Chapter finishes in order to unlock the achievement. |
+| <h3 id=a_GunCurseWest>**Balance of Blood**</h3><br><sub>*a_GunCurseWest*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Complete Chapter 17, **"Curse of the West"**, in Gunslinger Mode on Deadeye difficulty, with no deaths, never dropping below 40% HP, and with only 7 allowed power activations <br><br> <h4>Fail Conditions</h4> - Player dies <br> - Player used/activated 8 powers in total <br> - Player's HP falls below 40% <br> <sub> If any fail condition is met, the player can easily retry the challenge by following the methods documented [above](#retrying-the-challenge-achievement) </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the Chapter starts. It is removed when any fail condition is met. <br> - A [Measured Indicator](#RA_Measured) tracks the amount of power activations left till the challenge fails. Starts at 7/7; when the player activates a power when this is at 0/7, the challenge fails. |
 
 🔗 [Back to Table of Contents](#ToC)
 
-🔗 [Back to Top of Achievement Category](#Challenges)
+🔗 [Back to Top of Achievement Category](#c_Gunslinger)
 
 ---
 
@@ -188,19 +204,12 @@ This achievement category focuses on unlocking all *concept art* available in th
 
 Additionally, these achievements can still be unlocked even if the corresponding *concept art* has already been obtained on the active Player Profile. Simply replay and complete the required Chapter while meeting the necessary objectives to earn them.
 
-> ### Accuracy Statistic
-> If an achievement/unlock requires a minimum accuracy target, the RetroAchievements overlay will always display a Measured Indicator showing the player's current accuracy.
-> 
-> #### How does the game measure *accuracy*?
-> - Every shot fired from any weapon counts as *"one shot"*, this includes a shot from a shotgun for, melee attacks are excluded from this.
-> - Special weapons like the Rail Rocket, Crossbow, and throwable explosives also count as *"one shot"*, but only when their explosive effect triggers. If an enemy is hit within the explosion radius, it counts as one successful hit, increasing the accuracy stat accordingly.
+### Accuracy Statistic
+If an achievement/unlock requires a minimum accuracy target, the RetroAchievements overlay will always display a Measured Indicator showing the player's current accuracy.
 
-> #### Developer Note
-> Gunslinger Mode always starts from the beginning of a Chapter, unlike Single Player Mode, where the player can resume a Chapter from their last Checkpoint/ChapterSection in a previous session. Therefor most of the achievements in this category always check if the the first ChapterSection is started from the beginning AND the last ChapterSection is started from the beginning AND the Chapter ends.
->
-> *Restarting* via the in-game PauseMenu, always respawns the player at the start of the current ChapterSection, regardless of Single Player or Gunslinger Mode.
->
-> A ChapterSection is a distinct part of a Chapter, separated by a loading screen. For example, Chapter 3, *"Boneyard"*, consists of three sections. If a player quits during the second section (within the Church Catacombs), they can resume from the start of that section when continuing the Single Player Story Mode later.
+#### How does the game measure *accuracy*?
+- Every shot fired from any weapon counts as *"one shot"*, this includes a shot from a shotgun for example, melee attacks are excluded from this.
+- Special weapons like the Rail Rocket, Crossbow, and throwable explosives also count as *"one shot"*, but only when their explosive effect triggers. If an enemy is hit within the explosion radius, it counts as *"one successful hit"*, increasing the accuracy stat accordingly.
 
 ### All Concept Art Unlockables
 
@@ -210,20 +219,20 @@ Additionally, these achievements can still be unlocked even if the corresponding
 | Unlockable <sup><sub>(achievement link)</sub></sup> | Unlock Method |
 |:---:|---|
 | <h3> Evolution of Jericho </h3> <sup>[Story Ending Achievements](#c_SPend)</sup> | Complete the Single Player Campaign on any difficulty |
-| <h3> Bosses Art </h3> <sup>[a_Boss](#a_Boss)</sup> | Chapter 17, "Curse of the West", on Shootist or Deadeye difficulty |
-| <h3> Enemies 1 </h3> <sup>[a_Enemy1](#a_Enemy1)</sup> | Chapter 3, "Boneyard", with 65% or more accuracy |
-| <h3> Enemies 2 </h3> <sup>[a_Enemy2](#a_Enemy2)</sup> | Chapter 14, "Showdown", with 20 or more melee kills |
-| <h3> Wrong Train Animatic </h3> <sup>[a_Train](#a_Train)</sup> | Chapter 1, "The Wrong Train", with 65% or more accuracy |
-| <h3> Weapons </h3> <sup>[a_Guns](#a_Guns)</sup> | Chapter 13, "The Morning After", with 70% or more accuracy |
-| <h3> Vehicles </h3> <sup>[a_Drivers](#a_Drivers)</sup> | Chapter 16, "Deadfall", with 20 or more headshots |
-| <h3> Environments 1 </h3> <sup>[a_Sights1](#a_Sights1)</sup> | Chapter 5, "Darkwatch Outpost", with no deaths |
-| <h3> Environments 2 </h3> <sup>[a_Sights2](#a_Sights2)</sup> | Chapter 11, "Invasion", on Deadeye difficulty |
-| <h3> Environments 3 </h3> <sup>[a_Sights3](#a_Sights3)</sup> | Chapter 17, "Curse of the West", in 10 minutes or less |
-| <h3> Attract Mode Movie </h3> <sup>[a_Attract](#a_Attract)</sup> | Chapter 10, "The Deadlight Prism", with 80 or more kills |
-| <h3> Cowboy Animatic </h3> <sup>[a_Cowboy](#a_Cowboy)</sup> | Chapter 7, "Torture Maze", with 30 or more Melee kills |
-| <h3> Showdown Animatic </h3> <sup>[a_Shower](#a_Shower)</sup> | Chapter 15, "The Right Train", on Shootist or Deadeye difficulty |
-| <h3> Rescue Intro Movie </h3> <sup>[a_Saver](#a_Saver)</sup> | Chapter 12, "Hangtown", with 20 or more headshots |
-| <h3> Highmoon Trailer </h3> <sup>[a_Moon](#a_Moon)</sup> | Chapter 9, "Rescue", in 15 minutes or less |
+| <h3> Bosses Art </h3> <sup>[a_Boss](#a_Boss)</sup> | Complete Chapter 17, "Curse of the West", on Shootist or Deadeye difficulty in Gunslinger Mode |
+| <h3> Enemies 1 </h3> <sup>[a_Enemy1](#a_Enemy1)</sup> | Complete Chapter 3, "Boneyard", with 65% or more accuracy in Gunslinger Mode |
+| <h3> Enemies 2 </h3> <sup>[a_Enemy2](#a_Enemy2)</sup> | Complete Chapter 14, "Showdown", with 20 or more melee kills in Gunslinger Mode |
+| <h3> Wrong Train Animatic </h3> <sup>[a_Train](#a_Train)</sup> | Complete Chapter 1, "The Wrong Train", with 65% or more accuracy in Gunslinger Mode |
+| <h3> Weapons </h3> <sup>[a_Guns](#a_Guns)</sup> | Complete Chapter 13, "The Morning After", with 70% or more accuracy in Gunslinger Mode |
+| <h3> Vehicles </h3> <sup>[a_Drivers](#a_Drivers)</sup> | Complete Chapter 16, "Deadfall", with 20 or more headshots in Gunslinger Mode |
+| <h3> Environments 1 </h3> <sup>[a_Sights1](#a_Sights1)</sup> | Complete Chapter 5, "Darkwatch Outpost", with no deaths in Gunslinger Mode |
+| <h3> Environments 2 </h3> <sup>[a_Sights2](#a_Sights2)</sup> | Complete Chapter 11, "Invasion", on Deadeye difficulty in Gunslinger Mode |
+| <h3> Environments 3 </h3> <sup>[a_Sights3](#a_Sights3)</sup> | Complete Chapter 17, "Curse of the West", in 10 minutes or less in Gunslinger Mode |
+| <h3> Attract Mode Movie </h3> <sup>[a_Attract](#a_Attract)</sup> | Complete Chapter 10, "The Deadlight Prism", with 80 or more kills in Gunslinger Mode |
+| <h3> Cowboy Animatic </h3> <sup>[a_Cowboy](#a_Cowboy)</sup> | Complete Chapter 7, "Torture Maze", with 30 or more Melee kills in Gunslinger Mode |
+| <h3> Showdown Animatic </h3> <sup>[a_Shower](#a_Shower)</sup> | Complete Chapter 15, "The Right Train", on Shootist or Deadeye difficulty in Gunslinger Mode |
+| <h3> Rescue Intro Movie </h3> <sup>[a_Saver](#a_Saver)</sup> | Complete Chapter 12, "Hangtown", with 20 or more headshots in Gunslinger Mode |
+| <h3> Highmoon Trailer </h3> <sup>[a_Moon](#a_Moon)</sup> | Complete Chapter 9, "Rescue", in 15 minutes or less in Gunslinger Mode |
 | <h3> Darkwatch Archives </h3> <sup>[a_Archive](#a_Archive)</sup> | Complete all Gunslinger Chapters on Deadeye difficulty |
 
 </details>
@@ -239,7 +248,7 @@ Additionally, these achievements can still be unlocked even if the corresponding
 | <h3 id=a_Moon>**The Devil's Hour**</h3><br><sub>*a_Moon*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | In **Gunslinger Mode** complete Chapter 9, **"Rescue"**, in 15 minutes or less. <br><br> <h4>Fail Conditions</h4> - The player quits to *MainMenu* before finishing the Chapter. <br> - The mission time exceeds 15 minutes. <br> <sub>If any fail condition is met, the player can retry the achievement by *quiting* via the *PauseMenu* and then restarting the Gunslinger Chapter from *MainMenu*. </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed after finishing the Chapter within the time limit. The achievement will unlock when the player presses *"continue"* at the *PostChapterGunslingerStatsMenu* (the statistics menu shown when the player completes a Gunslinger Chapter). <br> - A [Measured Indicator](#RA_Measured) tracks the number of seconds left until time runs out. |
 | <h3 id=a_Attract>**Death's Calling Card**</h3><br><sub>*a_Attract*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | In **Gunslinger Mode** complete Chapter 10, **"The Deadlight Prism"**, with 80 or more kills. <br><br> <h4>Fail Conditions</h4> - The player quits to *MainMenu* before finishing the Chapter. <br> <sub>If any fail condition is met, the player can retry the achievement by *quiting* via the *PauseMenu* and then restarting the Gunslinger Chapter from *MainMenu*. </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed after finishing the Chapter and the minimum required number of kills have been achieved. The achievement will unlock when the player presses *"continue"* at the *PostChapterGunslingerStatsMenu* (the statistics menu shown when the player completes a Gunslinger Chapter). <br> - A [Measured Indicator](#RA_Measured) tracks the number of kills achieved, up to 80. |
 | <h3 id=a_Sights2>**Blood on Sacred Ground**</h3><br><sub>*a_Sights2*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | In **Gunslinger Mode** complete Chapter 11, **"Invasion"**, on Deadeye difficulty. <br><br> <h4>Fail Conditions</h4> - The player quits to *MainMenu* before finishing the Chapter. <br> <sub>If any fail condition is met, the player can retry the achievement by *quiting* via the *PauseMenu* and then restarting the Gunslinger Chapter from *MainMenu*. </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed after finishing the Chapter. The achievement will unlock when the player presses *"continue"* at the *PostChapterGunslingerStatsMenu* (the statistics menu shown when the player completes a Gunslinger Chapter). |
-| <h3 id=a_Saver>**One Shot, One Salvation**</h3><br><sub>*a_Saver*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | In **Gunslinger Mode** complete Chapter 12, **"Hangtown"**, with 20 or more headshot kills. <br><br> <br><br> <h4>Fail Conditions</h4> - The player quits to *MainMenu* before finishing the Chapter. <br> <sub>If any fail condition is met, the player can retry the achievement by *quiting* via the *PauseMenu* and then restarting the Gunslinger Chapter from *MainMenu*. </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed after finishing the Chapter and the minimum required number of headshot kills have been achieved. The achievement will unlock when the player presses *"continue"* at the *PostChapterGunslingerStatsMenu* (the statistics menu shown when the player completes a Gunslinger Chapter). <br> - A [Measured Indicator](#RA_Measured) tracks the number of headshot kills achieved, up to 20. |
+| <h3 id=a_Saver>**One Shot, One Salvation**</h3><br><sub>*a_Saver*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | In **Gunslinger Mode** complete Chapter 12, **"Hangtown"**, with 20 or more headshot kills. <br><br> <h4>Fail Conditions</h4> - The player quits to *MainMenu* before finishing the Chapter. <br> <sub>If any fail condition is met, the player can retry the achievement by *quiting* via the *PauseMenu* and then restarting the Gunslinger Chapter from *MainMenu*. </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed after finishing the Chapter and the minimum required number of headshot kills have been achieved. The achievement will unlock when the player presses *"continue"* at the *PostChapterGunslingerStatsMenu* (the statistics menu shown when the player completes a Gunslinger Chapter). <br> - A [Measured Indicator](#RA_Measured) tracks the number of headshot kills achieved, up to 20. |
 | <h3 id=a_Guns>**The Gunslinger's Craft**</h3><br><sub>*a_Guns*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | In **Gunslinger Mode** complete Chapter 13, **"The Morning After"**, with 70% or more accuracy. <br><br> <h4>Fail Conditions</h4> - The player quits to *MainMenu* before finishing the Chapter. <br> <sub>If any fail condition is met, the player can retry the achievement by *quiting* via the *PauseMenu* and then restarting the Gunslinger Chapter from *MainMenu*. </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed after finishing the Chapter and the required accuracy is achieved. The achievement will unlock when the player presses *"continue"* at the *PostChapterGunslingerStatsMenu* (the statistics menu shown when the player completes a Gunslinger Chapter). <br> - A [Measured Indicator](#RA_Measured) tracks the player's current accuracy in percent, this is otherwise not shown in-game, only at the statistics menu after the Chapter ends. |
 | <h3 id=a_Enemy2>**Graveyard Brawl**</h3><br><sub>*a_Enemy2*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | In **Gunslinger Mode** complete Chapter 14, **"Showdown"**, with 20 or more melee kills. <br><br> <h4>Fail Conditions</h4> - The player quits to *MainMenu* before finishing the Chapter. <br> <sub>If any fail condition is met, the player can retry the achievement by *quiting* via the *PauseMenu* and then restarting the Gunslinger Chapter from *MainMenu*. </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed after finishing the Chapter and the minimum required number of melee kills have been achieved. The achievement will unlock when the player presses *"continue"* at the *PostChapterGunslingerStatsMenu* (the statistics menu shown when the player completes a Gunslinger Chapter). <br> - A [Measured Indicator](#RA_Measured) tracks the number of melee kills, up to 20. |
 | <h3 id=a_Shower>**Hell on the Rails**</h3><br><sub>*a_Shower*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | In **Gunslinger Mode** complete Chapter 15, **"The Right Train"**, on Shootist or Deadeye difficulty. <br><br> <h4>Fail Conditions</h4> - The player quits to *MainMenu* before finishing the Chapter. <br> <sub>If any fail condition is met, the player can retry the achievement by *quiting* via the *PauseMenu* and then restarting the Gunslinger Chapter from *MainMenu*. </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed briefly after finishing the Chapter. The achievement will unlock when the player presses *"continue"* at the *PostChapterGunslingerStatsMenu* (the statistics menu shown when the player completes a Gunslinger Chapter). |
@@ -250,7 +259,7 @@ Additionally, these achievements can still be unlocked even if the corresponding
 
 🔗 [Back to Table of Contents](#ToC)
 
-🔗 [Back to Top of Achievement Category](#Unlocks)
+🔗 [Back to Top of Achievement Category](#c_Unlocks)
 
 ---
 
@@ -260,30 +269,25 @@ Additionally, these achievements can still be unlocked even if the corresponding
 
 
 <h1 id=c_Bonus>
-    🏆 Secrets/Easter Eggs <i><sub><sup>(_COUNT_ achievements - _XX_ points)</sup></sub></i>
+    🏆 Bonus <i><sub><sup>(6 achievements - _XX_ points)</sup></sub></i>
 </h1>
 
-This category of achievements focuses on discovering various small secrets and hidden easter eggs throughout the game.
+This is a collection of smaller achievements for various aspects of the game.
 
-> [!NOTE]
-> Note_info
-
-> #### Additional Notes
-> - additional_notes
->
-> - additional_notes
->
-> **Sub_Title**: additional_notes
-
-### Misc_AchievementCategory Achievement List
+### Bonus Achievement List
 
 | Title <sub><sup><i>(dev_id)</i></sup></sub> | Guidance & Insights |
 |:---:|---|
-| <h3 id=a_placeholderID>**title_placeholder**</h3><br><sub>*a_placeholderID*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | _GENERAL_EXPLANATION_HERE_ <br><br> <h4>Fail Conditions</h4> - _fail_condition_info_ <br> <sub>If any fail condition is met, the player can easily retry the achievement by ... </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when ... <br> - A [Measured Indicator](#RA_Measured) tracks ... up to ... <br><br> <sub> **Misc note ⁃** *_MISC_NOTE_HERE_* </sub> <br> <sub>**Developer note ⁃** *_DEVELOPER_NOTE_HERE_* </sub> |
+| <h3 id=a_GatlingPrism>**Circle of Suppression**</h3><br><sub>*a_GatlingPrism*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | In Chapter 10, **"The Deadlight Prism"**, kill 15 undead in a row with the gatling gun without dismounting or going below 50% vampire shield, on Shootist difficulty or higher. Enemies killed by exploding barrels are not counted. <br> Can be achieved in either Single Player or Gunslinger Modes. <br> The gatling gun is situated near the end of the chapter, when moving through the traincars. <br> There should be around 25+ enemies that spawn during the section on the gatling gun. Be wary as some *"keggers"* enemies are thrown into the mix, skeletons with explosive barrels, kills by explosives are not counted. <br><br> <h4>Fail Conditions</h4> - Dismounting the gun. <br> - Going below 50% vampire shield. <br> <sub>If any fail condition is met, the fastest method to ret. </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the player is mounted on the gatling gun and the player's vampire shield is above 50%. The achievement will unlock once the player acquires 15 kills. <br> - A [Measured Indicator](#RA_Measured) tracks the player's killstreak with the gatling gun up to 15. This is reset when dismounting the gun or when the player's vampire shield drops below 50%. <br><br> <sub>**Developer note ⁃** *Due to how the game is coded, it would be too hard to account for kills made by explosive barrels.* </sub> |
+| <h3 id=a_GatlingRightTrain>**Rotary of Damnation**</h3><br><sub>*a_GatlingRightTrain*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | In Chapter 15, **"The Right Train"**, kill 15 undead in a row with the gatling gun without dismounting or going below 50% vampire shield, on Shootist difficulty or higher. Enemies killed by exploding barrels are not counted. <br> Can be achieved in either Single Player or Gunslinger Modes. <br> The gatling gun is situated near the end of the chapter, when moving through the traincars. <br> There should be around 25+ enemies that spawn during the section on the gatling gun. Be wary as some *"keggers"* enemies are thrown into the mix, skeletons with explosive barrels, kills by explosives are not counted. <br><br> <h4>Fail Conditions</h4> - Dismounting the gun. <br> - Going below 50% vampire shield. <br> <sub>If any fail condition is met, the fastest method to ret. </sub> <br><br> <h4>Achievement Tracking</h4> - A [Trigger Indicator](#RA_Trigger) is displayed when the player is mounted on the gatling gun and the player's vampire shield is above 50%. The achievement will unlock once the player acquires 15 kills. <br> - A [Measured Indicator](#RA_Measured) tracks the player's killstreak with the gatling gun up to 15. This is reset when dismounting the gun or when the player's vampire shield drops below 50%. <br><br> <sub>**Developer note ⁃** *Due to how the game is coded, it would be too hard to account for kills made by explosive barrels.* </sub> |
+| <h3 id=a_SunPower>**Sun-Kissed Suicide**</h3><br><sub>*a_SunPower*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Whilst standing in sunlight, activate the **"vampire vision"** repeatedly by pressing the zoom/sight button. <br> Can be achieved in either Single Player or Gunslinger Modes. <br> The achievement internally tracks if the player activated **"vampire vision"** 3 times in a row within quick succession in order to unlock the achievement. <br><br> <h4>Fail Conditions</h4> - Player did not activate the ability for 200 in-game frames. <br> <sub>If any fail condition is met, the player can easily retry the achievement by simply reactivating **"vampire vision"**. </sub> <br><br> <h4>~~Achievement Tracking~~</h4> <br><br> <sub>**Developer note ⁃** *I decided to only make this achievement pop when using vampire vision as using this ability in sunlight, makes Jericho grunt. Other abilities usually don't.* </sub> |
+| <h3 id=a_Multikill>**Hell's Choir**</h3><br><sub>*a_Multikill*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Kill at least 4 enemies at the same time. <br> Can be achieved in either Single Player or Gunslinger Modes. <br> Recommended to use throwable explosives, the crossbow, rail rocket or even some abilities. <br> Simply group up a bunch of enemies and start blasting. <br><br> <h4>~~Fail Conditions~~</h4> <br> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=a_AllPowersEvil>**Grim Phantom**</h3><br><sub>*a_AllPowersEvil*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Unlock all Evil vampire powers. <br> Can only be achieved in Single Player Mode. <br> Technically the achievement unlocks when the player unlocks the last Evil power, *"Soul Stealer"*. <br><br> <h4>~~Fail Conditions~~</h4> <br> <h4>~~Achievement Tracking~~</h4> |
+| <h3 id=a_AllPowersGood>**Righteous Revenant**</h3><br><sub>*a_AllPowersGood*</sub> <br><br> ![Achievement badge icon](https://i.retroachievements.org/Badge/00000.png "Achievement badge icon") | Unlock all Good vampire powers. <br> Can only be achieved in Single Player Mode. <br> Technically the achievement unlocks when the player unlocks the last Good power, *"Vindicator"*. <br><br> <h4>~~Fail Conditions~~</h4> <br> <h4>~~Achievement Tracking~~</h4> |
 
 🔗 [Back to Table of Contents](#ToC)
 
-🔗 [Back to Top of Achievement Category](#Misc_AchievementCategory)
+🔗 [Back to Top of Achievement Category](#c_Bonus)
 
 ---
 
@@ -310,9 +314,10 @@ With this guide, the player will not only understand the mechanics behind each l
 
 | Title <sub><sup><i>(dev_id)</i></sup></sub> | Guidance & Insights |
 |:---:|---|
-| <h3 id=lb_placeholderID>**title_placeholder**</h3><br><sub>*lb_placeholderID*</sub> <br><br> | _SOME_GENERAL_INFO_ <br><br> <h4>Start Requirements</h4> - INFO_ABOUT_START_REQUIREMENTS <br><br> <h4>Cancel Conditions</h4> - INFO_ABOUT_CANCEL_CONDITIONS <br><br> <h4>Submit Conditions</h4> - _INFO_ABOUT_SUBMIT_CONDITIONS_ <br><br> <h4>Measured Value</h4> - _INFO_ABOUT_MEASUREDVALUE_ <br><br> <sub>**Developer note ⁃** *_NOTE_HERE_* </sub> |
-| <h3 id=lb_Watchers...>**Elite Regulators Watchlist**</h3><br><sub>*lb_Watchers...*</sub> <br><br> | A set of leaderboards covering **all Chapters** except the final one. Compete against other players and aim for the highest score possible in each Chapter. <br> These leaderboards are available in both **Single Player** and **Gunslinger Mode**. To qualify, a Chapter must be completed from start to finish in a single session, without quitting to the *MainMenu*. <br><br> <h4>Start Requirements</h4> - The leaderboard starts when the specified Chapter starts from the beginning. <br> - In Single Player Mode, the leaderboard will not start if the player continues from a checkpoint midway through the Chapter. <br> - In Gunslinger Mode, the Chapter always starts from the beginning. <br><br> <h4>Cancel Conditions</h4> - The leaderboard is canceled when quiting to *MainMenu* <br> - The leaderboard is canceled when the mission time exceeds seven hours. This should plenty of time to complete each chapter. <sup> (This limitation is implemented because the mission time is used as a basis for the score system, more info below.) </sup> <br><br> <h4>Submit Conditions</h4> - In Single Player Mode, the leaderboard submits when the Chapter is completed AND the loading screen starts. <br> - In Gunslinger Mode, the leaderboard submits when the Chapter is completed AND the player presses *continue* at the *StatisticsMenu*. <br><br> <h4>Measured Value</h4> - This group of leaderboards use a custom scoring system. <h5> Score System Explained </h5> *BaseScore* = (1 - (*TimeSpentInMission*(in milliseconds) / 7_hours)) * 25.000 <br> *BaseScore* + (*Kills* * 70) <br> *BaseScore* + (*HeadshotKills* * 30) <sup> (scoring a *HeadshotKill* also increments *Kills* by 1) </sup> <br> *BaseScore* + (MeleeKills * 10) <sup> (scoring a *MeleeKill* also increments *Kills* by 1) </sup> <br> *BaseScore* + (*ShotsHit* * 12) <br> *BaseScore* - (*ShotsFired* * 5) <br> *BaseScore* - (*PlayerDeaths* * 5.000) <br> *BaseScore* * *DifficultyModifier* <sup> (Greenhorn: 1 - Cowboy: 2 - Shootist: 3 - Deadeye: 4) </sup> <br><br> <sub>**Developer note ⁃** *If I had access to multiple R/R instances (devTools), I could better balance the scoring system based on the most relevant stats. However, this is the best I could create with the available tools.* </sub> |
-| <h3 id=lb_WatchersCurseWest>**The Undying List**</h3><br><sub>*lb_WatchersCurseWest*</sub> <br><br> | A leaderboard for the final Chapter, **"Curse of the West"**, available in both **Single Player** and **Gunslinger Mode**. Compete against other players to see who can defeat the final boss with the greatest precision and speed. <br> This leaderboard is essentially a modified version of *"Elite Regulators Watchlist"*, with adjusted scoring values to account for the fact that this Chapter features only one enemy. <br><br> <h4>Start Requirements</h4> - The leaderboard starts when the specified Chapter starts from the beginning. <br> - In Single Player Mode, the leaderboard will not start if the player continues from a checkpoint midway through the Chapter. <br> - In Gunslinger Mode, the Chapter always starts from the beginning. <br><br> <h4>Cancel Conditions</h4> - The leaderboard is canceled when quiting to *MainMenu* <br> - The leaderboard is canceled when the mission time exceeds seven hours. This should plenty of time to complete each chapter. <sup> (This limitation is implemented because the mission time is used as a basis for the score system, more info below.) </sup> <br><br> <h4>Submit Conditions</h4> - In Single Player Mode, the leaderboard submits when the Chapter is completed AND the loading screen starts. <br> - In Gunslinger Mode, the leaderboard submits when the Chapter is completed AND the player presses *continue* at the *StatisticsMenu*. <br><br> <h4>Measured Value</h4> - This group of leaderboards use a custom scoring system. <h5> Score System Explained </h5> *BaseScore* = (1 - (*TimeSpentInMission*(in milliseconds) / 2_hours)) * 25.000 <br> *BaseScore* + (*Kills* * 10.000) <br> *BaseScore* + (*HeadshotKills* * 1.500) <sup> (scoring a *HeadshotKill* also increments *Kills* by 1) </sup> <br> *BaseScore* + (MeleeKills * 1.000) <sup> (scoring a *MeleeKill* also increments *Kills* by 1) </sup> <br> *BaseScore* + (*ShotsHit* * 17) <br> *BaseScore* - (*ShotsFired* * 12) <br> *BaseScore* - (*PlayerDeaths* * 5.000) <br> *BaseScore* * *DifficultyModifier* <sup> (Greenhorn: 1 - Cowboy: 2 - Shootist: 3 - Deadeye: 4) </sup> <br><br> <sub>**Developer note ⁃** *If I had access to multiple R/R instances (devTools), I could better balance the scoring system based on the most relevant stats. However, this is the best I could create with the available tools.* </sub> |
+| <h3 id=lb_Watchers...>**Elite Regulators Watchlist**</h3><br><sub>*lb_Watchers...*</sub> <br><br> | A set of leaderboards covering **all Chapters** except the final one. Compete against other players and aim for the highest score possible in each Chapter. <br> These leaderboards are available in both **Single Player** and **Gunslinger Mode**. To qualify, a Chapter must be completed from start to finish in a single session, without quitting to the *MainMenu*. <br><br> <h4>Start Requirements</h4> - The leaderboard starts when the specified Chapter starts from the beginning. <br> - In Single Player Mode, the leaderboard will not start if the player continues from a checkpoint midway through the Chapter. <br> - In Gunslinger Mode, the Chapter always starts from the beginning. <br><br> <h4>Cancel Conditions</h4> - The leaderboard is canceled when quiting to *MainMenu* <br> - The leaderboard is canceled when the mission time exceeds **seven** hours. This should be plenty of time to complete each chapter. <sup> (This limitation is implemented because the mission time is used as a basis for the score system, more info below.) </sup> <br><br> <h4>Submit Conditions</h4> - In Single Player Mode, the leaderboard submits when the Chapter is completed AND the loading screen starts. <br> - In Gunslinger Mode, the leaderboard submits when the Chapter is completed AND the player presses *continue* at the *StatisticsMenu*. <br><br> <h4>Measured Value</h4> - This group of leaderboards use a custom scoring system. <h5> Score System Details </h5> *BaseScore* = (1 - (*TimeSpentInMission*(in milliseconds) / 7_hours)) * 25.000 <br> *BaseScore* + (*Kills* * 70) <br> *BaseScore* + (*HeadshotKills* * 30) <sup> (scoring a *HeadshotKill* also increments *Kills* by 1) </sup> <br> *BaseScore* + (MeleeKills * 10) <sup> (scoring a *MeleeKill* also increments *Kills* by 1) </sup> <br> *BaseScore* + (*ShotsHit* * 12) <br> *BaseScore* - (*ShotsFired* * 5) <br> *BaseScore* - (*PlayerDeaths* * 5.000) <br> *BaseScore* * *DifficultyModifier* <sup> (Greenhorn: 1 - Cowboy: 2 - Shootist: 3 - Deadeye: 4) </sup> <br><br> <sub>**Developer note ⁃** *If I had access to multiple R/R instances (devTools), I could better balance the scoring system based on the most relevant stats. However, this is the best I could create with the available tools.* </sub> |
+| <h3 id=lb_WatchersCurseWest>**The Undying List**</h3><br><sub>*lb_WatchersCurseWest*</sub> <br><br> | A leaderboard for the final Chapter, **"Curse of the West"**, available in both **Single Player** and **Gunslinger Mode**. Compete against other players to see who can defeat the final boss with the greatest precision and speed. <br> This leaderboard is essentially a modified version of *"Elite Regulators Watchlist"*, with adjusted scoring values to account for the fact that this Chapter features only one enemy. <br><br> <h4>Start Requirements</h4> - The leaderboard starts when the specified Chapter starts from the beginning. <br> - In Single Player Mode, the leaderboard will not start if the player continues from a checkpoint midway through the Chapter. <br> - In Gunslinger Mode, the Chapter always starts from the beginning. <br><br> <h4>Cancel Conditions</h4> - The leaderboard is canceled when quiting to *MainMenu* <br> - The leaderboard is canceled when the mission time exceeds **two** hours. This should be plenty of time to complete the final Chapter. <sup> (This limitation is implemented because the mission time is used as a basis for the score system, more info below.) </sup> <br><br> <h4>Submit Conditions</h4> - In Single Player Mode, the leaderboard submits when the Chapter is completed AND the loading screen starts. <br> - In Gunslinger Mode, the leaderboard submits when the Chapter is completed AND the player presses *continue* at the *StatisticsMenu*. <br><br> <h4>Measured Value</h4> - This group of leaderboards use a custom scoring system. <h5> Score System Details </h5> *BaseScore* = (1 - (*TimeSpentInMission*(in milliseconds) / 2_hours)) * 25.000 <br> *BaseScore* + (*Kills* * 10.000) <br> *BaseScore* + (*HeadshotKills* * 1.500) <sup> (scoring a *HeadshotKill* also increments *Kills* by 1) </sup> <br> *BaseScore* + (MeleeKills * 1.000) <sup> (scoring a *MeleeKill* also increments *Kills* by 1) </sup> <br> *BaseScore* + (*ShotsHit* * 17) <br> *BaseScore* - (*ShotsFired* * 12) <br> *BaseScore* - (*PlayerDeaths* * 5.000) <br> *BaseScore* * *DifficultyModifier* <sup> (Greenhorn: 1 - Cowboy: 2 - Shootist: 3 - Deadeye: 4) </sup> <br><br> <sub>**Developer note ⁃** *If I had access to multiple R/R instances (devTools), I could better balance the scoring system based on the most relevant stats. However, this is the best I could create with the available tools.* </sub> |
+| <h3 id=lb_StoryTimeSoft>**Darkwatch Dispatches — [Difficulty] Logs**</h3><br><sub>*lb_StoryTimeSoft...*</sub> <br><br> | Four leaderboards, one for each difficulty, which submits the player's total story playtime at the end of the last Chapter. <br><br> Since Chapters can be completed on varying difficulties, the leaderboard with the lowest difficulty is submitted when Chapters were completed with varying difficulty. Eg. If one Chapter was completed on the easiest difficulty and all others on hardest, the leaderboard for the easiest difficulty will be submitted. <br><br> <h4>Start Requirements</h4> - Must be playing in Single Player Mode. <br> - All Chapters need to have been completed (as this is an instant submission leaderboard). <br> - The last Chapter was started from the beginning. <br> - The leaderboard starts/submits when the credits video ends/is skipped. <br> - Total story playtime must be within a min and max range. The maximum allowed submitted time is 50 hours. (This prevents false/cluttering entries) <br><br> <h4>~~Cancel Conditions~~</h4> <br> <h4>Submit Conditions</h4> - This is an instant submission leaderboard, submits when it starts. <br><br> <h4>Measured Value</h4> - Total story playtime, this is acquired by summing up all mission/Chapter completion times. <br><br> <sub>**Developer note ⁃** *This is the "softcore" version of the total story playtime leaderboard, meaning that it doesn't need to be completed within one session, for softcore speedrunngers. Not to be confused with RA's definition of Hardcore/Softcore.* </sub> |
+| <h3 id=lb_StoryTimeHard>**Hardcore Vanguards — [Difficulty] Records**</h3><br><sub>*lb_StoryTimeHard...*</sub> <br><br> | Four leaderboards, one for each difficulty, which submits the player's total story completion time. <br><br> This leaderboard can be activated with an optional RA timer overlay, tracking the in-game total story playtime. This can be activated by simply holding down the SELECT button whilst selecting/confirming the difficulty. The difficulty selection menu is the last menu which is displayed prior to starting the Chapter. <br><br> That said, the player can also decide to run this same leaderboard without the RA timer overlay, and it should function exactly the same, just without the overlay. <br><br> <h4>Start Requirements</h4> - Player must start Single Player Mode from a fresh Player Profile OR restart Single Player Mode from Chapter 1. <br> - Must be playing in Single Player Mode. <br> - The last Chapter was started from the beginning. <br> - Total story playtime must be within a min and max range. The maximum allowed submitted time is 10 hours. (This prevents false/cluttering entries) <br><br> <h4>Cancel Conditions</h4> - Leaderboard cancels when total story playtime exceeds 10 hours. <br> - Also cancels when quiting to *MainMenu*. <br><br> <h4>Submit Conditions</h4> - Leaderboard checks if all Chapters have been completed. <br> - Leaderboard submits one of the ending videos starts playing (good or evil endings). <br><br> <h4>Measured Value</h4> - Total story playtime, this is acquired by summing up all mission/Chapter completion times. <br><br> <sub>**Developer note ⁃** *This is the "hardcore" version of the total story playtime leaderboard, meaning that it needs to be completed within one session, for the true speedrunners. Not to be confused with RA's definition of Hardcore/Softcore.* </sub> |
 
 🔗 [Back to Table of Contents](#ToC)
 
