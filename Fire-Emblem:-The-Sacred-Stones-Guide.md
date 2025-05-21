@@ -1,6 +1,6 @@
 # **Fire Emblem: The Sacred Stones Achievement Guide**
 
-Fire Emblem: The Sacred Stones is the 8th instalment in the series, and has a total of 114 achievements on RetroAchievements. I will be going through all of the achievements and offering a guide to complete each one in what will hopefully be a timely manner. Let’s get started. If you’re looking for information on a specific achievement, use ctrl+f and search for the name of the achievement, it should send you straight to it!
+Fire Emblem: The Sacred Stones is the 8th instalment in the series, and has a total of 114 achievements on RetroAchievements. I will be going through all of the achievements and offering a guide to complete each one in what will hopefully be a timely manner. Let’s get started. If you’re looking for information on a specific achievement, use ctrl+f and search for the name of the achievement, it should send you straight to it! Alternatively, you can look at the headings!
 
 ## General Achievement information
 
@@ -114,7 +114,7 @@ In chapter 3, the thief Colm will appear on turn 2 from the stairs by the northe
 ### The Monk Watcher
 At the sound end of chapter 4 there is a lone village. By bringing any unit to this village and visiting it, the mage Lute will appear and will join your party. An easy way to recruit her quickly is by having Vanessa fly down to the village, which can typically be done by the end of turn 3.
 
-## The Wandering Swordsman
+### The Wandering Swordsman
 In chapter 5, the Myrmidon Joshua will appear as an enemy unit. Be careful, he has a killing edge sword that allows him to land critical hits much more often. To recruit him, Natasha, the cleric that joins you automatically in this chapter, needs to talk to him. There are two strategies for this. Option A is to bait out the enemies around him and then bring Natasha over to him. Joshua will never attack Natasha on his turn, making her safe to enter his attack range. Option B is to unequip all of Seth's weapons, either via putting them in the convoy (which can be done by standing him next to Eirika and pressing the supply button) or via trading them to other units, and using him to bring Joshua closer. Seth is one of the only units at the stage in the game who can take a critical hit from Joshua, and he can be quickly healed after with Moulder or Natasha.
 
 ### The Orphan of Grado I & II
@@ -208,17 +208,19 @@ Classes and who can promote into them
 
 I will now provide a list of each class, their respective item, and all of the characters who can become that class via promotion.
 
-### Knight Crest
+### Promotions
+
+**Knight Crest**
 Paladin: Franz, Kyle, Forde and Amelia
 Great Knight: Franz, Kyle, Forde, Gilliam and Amelia
 General: Gilliam and Amelia
 
-### Elysian Whip
+**Elysian Whip**
 FalcoKnight: Tana and Vanessa
 Wyvern Knight: Tana, Vanessa and Cormag
 Wyvern Lord: Cormag
 
-### Guiding Ring
+**Guiding Ring**
 Sage: Moulder, Lute, Artur and Ewan
 Bishop: Artur, Natasha and Moulder
 Mage Knight: Lute and L’arachel
@@ -226,38 +228,40 @@ Summoner: Knoll and Ewan
 Druid: Knoll and Ewan
 Valkyrie: L’arachel and Natasha
 
-### Hero Crest
+**Hero Crest**
 Hero: Gerik, Ross and Garcia
 Warrior: Ross and Garcia
 Swordmaster: Joshua and Marisa
 Assassin: Joshua and Marisa
 
-### Ocean Seal
+**Ocean Seal**
 Rogue: Colm
 Assassin: Colm
 Warrior: Ross
 Berserker: Ross
 
-### Orion’s Bolt
+**Orion’s Bolt**
 Sniper: Neimi
 Ranger: Neimi
 
-### Solar/Lunar Brace
+**Solar/Lunar Brace**
 Great Lord: Eirika and Ephraim
 
 Alongside these promotion items, there is also the Master Seal, which allows any unit at level 10 or above to promote into one of their promotion options. Now I will present a list of an optimal routing for your first run, that allows all but 1 of these achievements to be collected. This list assumes that Ross is promoted from Journeyman to Pirate, and Ewan is promoted from Pupil to Dark Mage. 
 
-### Knight Crest
+### Optimal Promotions
+
+**Knight Crest**
 Paladin: Franz (Other Cavalry or Amelia promoted to Cavalry work too)
 Great Knight: Forde (Other Cavalry or Amelia promoted to Cavalry work too)
 General: Gilliam (Amelia promoted to Knight works too)
 
-### Elysian Whip
+**Elysian Whip**
 FalcoKnight: Tana 
 Wyvern Knight: Vanessa
 Wyvern Lord: Cormag
 
-### Guiding Ring
+**Guiding Ring**
 Sage: Artur
 Bishop: Moulder
 Mage Knight: Lute
@@ -265,31 +269,33 @@ Summoner: Knoll or Ewan
 Druid: Knoll or Ewan
 Valkyrie: L’arachel
 
-### Hero Crest
+**Hero Crest**
 Hero: Garcia
 Ranger: Gerik
 Swordmaster: Joshua (Marisa works too)
 Assassin: Marisa (Joshua works too)
 
-### Ocean Seal
+**Ocean Seal**
 Rogue: Colm
 Berserker: Ross (first run)
 Warrior: Ross (second run)
 
-### Orion’s Bolt
+**Orion’s Bolt**
 Sniper: Neimi
 
 This way, every single class is covered at least once. Due to how the hero crest promotions work in combination with Neimi being the only character capable of becoming a sniper, Ross is forced to become a warrior or Berserker on your first playthrough, and then the other one on your second. Once again, this guide is only for people who want to get as many of these achievements as possible on their first run, and use their second run as a “victory lap.” play how you want to!
 
 Finally, I’ll cover each promotion item individually and where to find each one in order of chapter availability.
 
-### Elysian Whip - 3 required
+### Promotion Item Locations
+
+**Elysian Whip - 3 required**
 Chapter 8 (chest)
 Cormag starting inventory (13A and 10B)
 Secret Shops
 Skirmish drops (Elder Bael, Cyclops, Deathgoyle)
 
-### Guiding Ring - 6 required
+**Guiding Ring - 6 required**
 Chapter 5 (End of chapter, if all villages were visited)
 Chapter 10A (Dropped by Pablo)
 Chapter 12B (Dropped by enemy Shaman)
@@ -299,7 +305,7 @@ Chapter 17 (Dropped by enemy Mage)
 Secret Shops
 Skirmish drops (Elder Bael, Cyclops, Arch Mogall, Gorgon)
 
-### Hero Crest - 4 required
+**Hero Crest - 4 required**
 Gerik Starting Inventory
 Chapter 10B (Village)
 Chapter 14A (Dropped by enemy Myrmidon)
@@ -307,7 +313,7 @@ Chapter 16 (Dropped by enemy Hero on Eirika Route, dropped by enemy Warrior on E
 Secret Shops
 Skirmish drops (Elder Bael, Cyclops, Wight)
 
-### Knight Crest - 3 required
+**Knight Crest - 3 required**
 Chapter 7 (Dropped by Murray)
 Chapter 10B (End of chapter, if all npcs survive)
 Chapter 13A (Dropped by Aias)
@@ -316,20 +322,20 @@ Chapter 16 (Chest)
 Secret Shops
 Skirmish drops (Elder Bael, Cyclops, Maelduin)
 
-### Ocean Seal - 2 required
+**Ocean Seal - 2 required**
 Chapter 9A (Dropped by Enemy Pirate)
 Chapter 9B (Chest)
 Secret Shops
 Skirmish drops (Cyclops)
 
-### Master Seal - 2 required (1 Elysian Whip replacement, 1 guiding ring replacement)
+**Master Seal - 2 required (1 Elysian Whip replacement, 1 guiding ring replacement)**
 Chapter 15 (Village)
 Final part 1 (Chest)
 Fado starting inventory
 Ismaire starting inventory
 Skirmish drops ( Elder Bael, Cyclops, Wight)
 
-## Solar/Lunar Brace - 1 of each required
+**Solar/Lunar Brace - 1 of each required**
 Reward for completing chapter 16
 
 As stated previously in the general tips section, levelling up every single unit is a bad idea, however we can use the tower of Valni to quickly bring the units we are not using to level 10 and promote them, allowing these achievements to be obtained somewhat quickly! Moving on, we'll next cover item based achievements!
