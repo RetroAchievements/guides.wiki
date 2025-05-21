@@ -8,7 +8,7 @@ To start, many of the achievements in this game are based on story progression. 
 
 We will name chapters 9-14 on Eirika route route A, and Ephraim's route route B.
 
-The next easy achievements to pick up are the recruitment achievements, as they are also tied to story progression. Throughout the game, there will be many opportunities to recruit new characters. Some join you immediately, some are found in villages, and others may appear as green (ally) or red (enemy) units that need to be spoken to with certain characters. More on this in the recruitment achievements tab.
+The next easy achievements to pick up are the recruitment achievements, as they are also tied to story progression. Throughout the game, there will be many opportunities to recruit new characters. Some join you immediately, some are found in villages, and others may appear as green (ally) or red (enemy) units that need to be spoken to with certain characters. More on this in the recruitment achievements section.
 
 The next achievements require you to beat certain chapters on difficult mode. These are chapter 8, 9A-14A, 9B-14B, and the final chapter. These ones can be picked up passively by starting the game on difficult mode, which acts as the games hard mode option. Don’t worry, the game isn’t actually all that difficult on this mode, especially by fire emblem standards. People who have played the series before may compare Sacred Stones' difficult mode to the normal mode of Binding Blade, the 6th game in the series.
 
@@ -27,7 +27,7 @@ Additionally, Seth starts with two powerful weapons, a Silver Lance and Steel Sw
 
 ### Tip 2 - Promotion
 
-Once a unit reaches level 10, they can be promoted with a special item. This will be covered in the promotion achievements tab, where I will go over the promotion based achievements. It might be tempting to promote a character right away, and in some instances it can be worth it, such as with Gerik, Cormag and Knoll. But in most scenarios, it is better to wait until the character has gained a few more levels, typically between 13-15. There are a few reasons behind this.
+Once a unit reaches level 10, they can be promoted with a special item. This will be covered in the promotion achievements section, where I will go over the promotion based achievements. It might be tempting to promote a character right away, and in some instances it can be worth it, such as with Gerik, Cormag and Knoll. But in most scenarios, it is better to wait until the character has gained a few more levels, typically between 13-15. There are a few reasons behind this.
 
 Reason 1: Promoted units generally gain less exp when fighting and killing enemies. This means level ups become much slower, especially if you promote a unit during the early game, where very few enemies are promoted.
 
@@ -60,7 +60,7 @@ Upon reaching level 10 in these classes, at the start of the next chapter you wi
 
 The exception to this Ross. Due to him joining as early as chapter 2, and with how quickly he gains experience from killing enemies, you can easily bring him up to level 10 in the journeyman class by the end of chapter 3 if you’re careful. This allows you to easily promote him into the fighter class like his father Garcia, or the Pirate class. At this point, due to still being level 1, he will continue to gain experience very quickly.
 
-If you want to get most of the promotion achievements in one playthrough, I recommend you invest some time into both Ross and Ewan, as there are some classes that only they can reach. More on that in the promotion achievements tab.
+If you want to get most of the promotion achievements in one playthrough, I recommend you invest some time into both Ross and Ewan, as there are some classes that only they can reach. More on that in the promotion achievements section.
 
 ### Tip 6 - Be attentive
 By pressing the A button on an enemy, you can see their effective movement and attack range at any given time, allowing you to position your units accordingly and avoid mistakes that could kill your units during the enemy turn.
@@ -332,7 +332,7 @@ Skirmish drops ( Elder Bael, Cyclops, Wight)
 ## Solar/Lunar Brace - 1 of each required
 Reward for completing chapter 16
 
-As stated previously in the general tab, levelling up every single unit is a bad idea, however we can use the tower of Valni to quickly bring the units we are not using to level 10 and promote them, allowing these achievements to be obtained somewhat quickly! Moving on, we'll next cover item based achievements!
+As stated previously in the general tips section, levelling up every single unit is a bad idea, however we can use the tower of Valni to quickly bring the units we are not using to level 10 and promote them, allowing these achievements to be obtained somewhat quickly! Moving on, we'll next cover item based achievements!
 
 ## Item Achievements
 
