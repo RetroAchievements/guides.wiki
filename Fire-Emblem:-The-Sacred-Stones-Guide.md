@@ -1,6 +1,6 @@
 # **Fire Emblem: The Sacred Stones Achievement Guide**
 
-Fire Emblem: The Sacred Stones is the 8th instalment in the series, and has a total of 114 achievements on RetroAchievements. I will be going through all of the achievements and offering a guide to complete each one in what will hopefully be a timely manner. Let’s get started. If you’re looking for information on a specific achievement, head over to the appropriate tab on the left.
+Fire Emblem: The Sacred Stones is the 8th instalment in the series, and has a total of 114 achievements on RetroAchievements. I will be going through all of the achievements and offering a guide to complete each one in what will hopefully be a timely manner. Let’s get started. If you’re looking for information on a specific achievement, use ctrl+f and search for the name of the achievement, it should send you straight to it!
 
 ## General Achievement information
 
