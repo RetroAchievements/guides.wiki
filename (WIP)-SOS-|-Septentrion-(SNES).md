@@ -37,7 +37,7 @@
 |**Minimum numbers of playthroughs needed**|5|
 |**Number of missable achievements**|none|
 |**Does difficulty affect achievements?**|N/A|
-|**Hardest achievement of the set**||
+|**Hardest achievement of the set**|[Jeffrey Best Ending (25)](#jeffrey-howell)|
 |**Set Developers**|[TheMysticalOne](https://retroachievements.org/user/TheMysticalOne)|
 |**Guide Author**|[Ajogamer](https://retroachievements.org/user/Ajogamer), [authorblues](https://retroachievements.org/user/authorblues)|
 
@@ -228,35 +228,35 @@ One benefit to this skip is that even if you climb too slowly and the fireballs 
 
 |Name|Joins|Location|Pts|
 |:--|:--|:--|:-:|
-|Luke Heinz|any 🕞|via B5|5|
-|Jeffrey Howell|L|via I3|5|
-|Ismay Carl Townsend|L|via E6|2|
-|Amy Markarson|C|via D1|4|
-|Stella Adams|R|B4|4|
-|Harry Adams|R|B4|4|
-|Adela Howell|any|via I3|4|
-|Kelly Nelson|J|H4|3|
-|John Rattler|C|via E3/G3|2|
-|Jimmy Akers|any|J5|2|
-|Kleiver Mathews|any 🕞|via I3|3|
-|Barbara Sinclair|any 🕞|via I3|5|
-|Cooper Smith|any|via I2|2|
-|Pamela Smith|any|via I2|4|
-|Stacy Smith|any|via I2|4|
-|Mary Maxwell|any|J3|8|
-|Francoise Maxwell|any|via E5|4|
-|Alan Gebres|any|via E5|3|
-|Richard Cunningham|any|via I4|3|
-|Miller Strisers|R J|via E3|3|
-|Tender Johnston|R J|via L2/I2|3|
-|Katherine Meibrus|any|via L4|6|
-|Michael Burnings|any|via G6/H6|3|
-|Anna Tomaro|any|via C4|6|
-|Frank Morton Coney|any|via C4|3|
-|Henry Abrahams|R J|via L1|2|
-|Jack Hamilton|any 🕞|via I2|5|
-|Katherine Clayton|any|via J3|6|
-|Angelica Snow|any|via J3|4|
+|[Luke Heinz](#survivor-luke)|any 🕞|via B5|5|
+|[Jeffrey Howell](#survivor-jeffrey)|L|via I3|5|
+|[Ismay Carl Townsend](#survivor-ismay)|L|via E6|2|
+|[Amy Markarson](#survivor-amy)|C|via D1|4|
+|[Stella Adams](#survivor-stella)|R|B4|4|
+|[Harry Adams](#survivor-harry)|R|B4|4|
+|[Adela Howell](#survivor-adela)|any|via I3|4|
+|[Kelly Nelson](#survivor-kelly)|J|H4|3|
+|[John Rattler](#survivor-john-rattler)|C|via E3/G3|2|
+|[Jimmy Akers](#survivor-jimmy)|any|J5|2|
+|[Kleiver Mathews](#survivor-kleiver)|any 🕞|via I3|3|
+|[Barbara Sinclair](#survivor-barbara)|any 🕞|via I3|5|
+|[Cooper Smith](#survivor-cooper)|any|via I2|2|
+|[Pamela Smith](#survivor-pamela)|any|via I2|4|
+|[Stacy Smith](#survivor-stacy)|any|via I2|4|
+|[Mary Maxwell](#survivor-mary)|any|J3|8|
+|[Francoise Maxwell](#survivor-francoise)|any|via E5|4|
+|[Alan Gebres](#survivor-alan)|any|via E5|3|
+|[Richard Cunningham](#survivor-richard)|any|via I4|3|
+|[Miller Strisers](#survivor-miller)|R J|via E3|3|
+|[Tender Johnston](#survivor-tender)|R J|via L2/I2|3|
+|[Katherine Meibrus](#survivor-meibrus)|any|via L4|6|
+|[Michael Burnings](#survivor-michael)|any|via G6/H6|3|
+|[Anna Tomaro](#survivor-anna)|any|via C4|6|
+|[Frank Morton Coney](#survivor-frank)|any|via C4|3|
+|[Henry Abrahams](#survivor-henry)|R J|via L1|2|
+|[Jack Hamilton](#survivor-jack)|any 🕞|via I2|5|
+|[Katherine Clayton](#survivor-clayton)|any|via J3|6|
+|[Angelica Snow](#survivor-angelica)|any|via J3|4|
 
 🕞 = only available to rescue after 33:00
 
