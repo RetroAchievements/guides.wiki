@@ -226,6 +226,9 @@ One benefit to this skip is that even if you climb too slowly and the fireballs 
 **Capsized** (click for full-size version)
 [![map of the Lady Crithania capsized](https://github.com/user-attachments/assets/73a4b870-64f3-477f-8b8c-2adcbd1ea27a)](https://github.com/user-attachments/assets/73a4b870-64f3-477f-8b8c-2adcbd1ea27a)
 
+> [!NOTE]
+> If you want to see a marked map of the entire ship, including all of the ship's backrooms, [this one is available from VGMaps](https://www.vgmaps.com/Atlas/SuperNES/SOS-LadyCrithania(Capsized).png).
+
 |Name|Joins|Location|Pts|
 |:--|:--|:--|:-:|
 |[Luke Heinz](#survivor-luke)|any 🕞|via B5|5|
