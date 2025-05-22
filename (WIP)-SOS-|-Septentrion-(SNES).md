@@ -231,12 +231,12 @@ One benefit to this skip is that even if you climb too slowly and the fireballs 
 |Luke Heinz|any 🕞|via B5|5|
 |Jeffrey Howell|L|via I3|5|
 |Ismay Carl Townsend|L|via E6|2|
-|Amy Markarson|C|D1|4|
+|Amy Markarson|C|via D1|4|
 |Stella Adams|R|B4|4|
 |Harry Adams|R|B4|4|
 |Adela Howell|any|via I3|4|
 |Kelly Nelson|J|H4|3|
-|John Rattler|C|E3/G3|2|
+|John Rattler|C|via E3/G3|2|
 |Jimmy Akers|any|J5|2|
 |Kleiver Mathews|any 🕞|via I3|3|
 |Barbara Sinclair|any 🕞|via I3|5|
@@ -246,17 +246,17 @@ One benefit to this skip is that even if you climb too slowly and the fireballs 
 |Mary Maxwell|any|J3|8|
 |Francoise Maxwell|any|via E5|4|
 |Alan Gebres|any|via E5|3|
-|Richard Cunningham|any|I4|3|
+|Richard Cunningham|any|via I4|3|
 |Miller Strisers|R J|via E3|3|
 |Tender Johnston|R J|via L2/I2|3|
-|Katherine Meibrus|any|L4|6|
+|Katherine Meibrus|any|via L4|6|
 |Michael Burnings|any|via G6/H6|3|
-|Anna Tomaro|any|C4|6|
-|Frank Morton Coney|any|C4|3|
+|Anna Tomaro|any|via C4|6|
+|Frank Morton Coney|any|via C4|3|
 |Henry Abrahams|R J|via L1|2|
 |Jack Hamilton|any 🕞|via I2|5|
-|Katherine Clayton|any|J3|6|
-|Angelica Snow|any|J3|4|
+|Katherine Clayton|any|via J3|6|
+|Angelica Snow|any|via J3|4|
 
 🕞 = only available to rescue after 33:00
 
