@@ -129,7 +129,7 @@ Your led survivors can also grab onto ledge edges and climb angled platforms. Th
 
 #### Above Francoise Maxwell's Room
 
-Right by the room where Francoise Maxwell is found (room 28, coordinates ?? on the map) is an upward jump to reach a higher part of the ship. This is an essential jump on many routes. To learn more about how to make this jump consistently, click to expand the section below.
+Right by the room where Francoise Maxwell is found (top right room at E5 on the map) is an upward jump to reach a higher part of the ship. This is an essential jump on many routes. To learn more about how to make this jump consistently, click to expand the section below.
 
 <details>
 <summary><em>[Click to expand]</em></summary>
@@ -149,7 +149,7 @@ Alternatively, you might be able to grab the spot by simply moving left or right
 
 #### The Top of Miller Strisers' Room 
 
-Inside the room where Miller Strisers is found (room 17, coordinates ?? on the map), there's a jump that may seem impossible at first glance, but it's actually pretty easy when you know how to handle it. To learn more about how to make this jump consistently, click to expand the section below.
+Inside the room where Miller Strisers is found (E3 on the map), there's a jump that may seem impossible at first glance, but it's actually pretty easy when you know how to handle it. To learn more about how to make this jump consistently, click to expand the section below.
 
 <details>
 <summary><em>[Click to expand]</em></summary>
@@ -441,7 +441,7 @@ _Rescue Ismay Carl Townsend_
 |||
 |:--|:--|
 |Name|Ismay Carl Townsend|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[E6](#game-map)|
 |Who can rescue them|Luke only|
 |Survivor points|2 🔑|
 |Stamina|mid-high (144)|
@@ -461,7 +461,7 @@ _Rescue Amy Markarson_
 |||
 |:--|:--|
 |Name|Amy Markarson|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[D1](#game-map)|
 |Who can rescue them|Capris only|
 |Survivor points|4 🔑|
 |Stamina|mid-low (101)|
@@ -479,7 +479,7 @@ _Rescue Harry Adams_
 |||
 |:--|:--|
 |Name|Harry Adams|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[B4](#game-map)|
 |Who can rescue them|Redwin only|
 |Survivor points|4 🔑|
 |Stamina|mid (112)|
@@ -497,7 +497,7 @@ _Rescue Stella Adams_
 |||
 |:--|:--|
 |Name|Stella Adams|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[B4](#game-map)|
 |Who can rescue them|Redwin only|
 |Survivor points|4 🔑|
 |Stamina|mid-low (104)|
@@ -515,7 +515,7 @@ _Rescue Jack Hamilton_
 |||
 |:--|:--|
 |Name|Jack Hamilton|
-|Where to find them|[A1](#game-map)|
+|Where to find them|Ship's backside (can reach from [I2](#game-map)'s right door)|
 |Who can rescue them|Anyone (after 33:00)|
 |Survivor points|5 🔑|
 |Stamina|mid (128)|
@@ -536,7 +536,7 @@ _Rescue Adela Howell_
 |||
 |:--|:--|
 |Name|Adela Howell|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[I3](#game-map) (bottom right door)|
 |Who can rescue them|Anyone|
 |Survivor points|4 🔑|
 |Stamina|mid (117)|
@@ -554,7 +554,7 @@ _Rescue Jeffrey Howell_
 |||
 |:--|:--|
 |Name|Jeffrey Howell|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[I3](#game-map) (bottom right door)|
 |Who can rescue them|Luke only|
 |Survivor points|5|
 |Stamina|mid (128)|
@@ -572,7 +572,7 @@ _Rescue Luke Heinz_
 |||
 |:--|:--|
 |Name|Luke Heinz|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[B5](#game-map)|
 |Who can rescue them|Anyone after 33:00|
 |Survivor points|5|
 |Stamina|very high (176)|
@@ -588,7 +588,7 @@ _Rescue John Rattler_
 |||
 |:--|:--|
 |Name|John Rattler|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[E3/G3](#game-map)|
 |Who can rescue them|Capris only|
 |Survivor points|2|
 |Stamina|mid-high (149)|
@@ -604,7 +604,7 @@ _Rescue Kelly Nelson_
 |||
 |:--|:--|
 |Name|Kelly Nelson|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[H4](#game-map)|
 |Who can rescue them|Jeffrey only|
 |Survivor points|3|
 |Stamina|high (160)|
@@ -622,7 +622,7 @@ _Rescue Cooper Smith_
 |||
 |:--|:--|
 |Name|Cooper Smith|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[I2](#game-map) (right door)|
 |Who can rescue them|Anyone|
 |Survivor points|2|
 |Stamina|mid-high (149)|
@@ -644,7 +644,7 @@ _Rescue Pamela Smith_
 |||
 |:--|:--|
 |Name|Pamela Smith|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[I2](#game-map) (right door)|
 |Who can rescue them|Anyone|
 |Survivor points|4|
 |Stamina|low (85)|
@@ -662,7 +662,7 @@ _Rescue Stacy Smith_
 |||
 |:--|:--|
 |Name|Stacy Smith|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[I2](#game-map) (right door)|
 |Who can rescue them|Anyone|
 |Survivor points|4|
 |Stamina|mid (128)|
@@ -680,7 +680,7 @@ _Rescue Jimmy Akers_
 |||
 |:--|:--|
 |Name|Jimmy Akers|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[J5](#game-map)|
 |Who can rescue them|Anyone|
 |Survivor points|2|
 |Stamina|high (165)|
@@ -696,7 +696,7 @@ _Rescue Miller Strisers_
 |||
 |:--|:--|
 |Name|Miller Strisers|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[E3](#game-map)|
 |Who can rescue them|Redwin or Jeffrey only|
 |Survivor points|3|
 |Stamina|high (160)|
@@ -712,7 +712,7 @@ _Rescue Tender Johnston_
 |||
 |:--|:--|
 |Name|Tender Johnston|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[L2](#game-map) or [I2](#game-map) (left door)|
 |Who can rescue them|Redwin or Jeffrey only|
 |Survivor points|3|
 |Stamina|high (160)|
@@ -728,7 +728,7 @@ _Rescue Michael Burnings_
 |||
 |:--|:--|
 |Name|Michael Burnings|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[F6/G6](#game-map)|
 |Who can rescue them|Anyone|
 |Survivor points|3|
 |Stamina|high (160)|
@@ -746,7 +746,7 @@ _Rescue Barbara Sinclair_
 |||
 |:--|:--|
 |Name|Barbara Sinclair|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[I3](#game-map) (top door)|
 |Who can rescue them|Anyone after 33:00|
 |Survivor points|5|
 |Stamina|mid (117)|
@@ -764,7 +764,7 @@ _Rescue Kleiver Mathews_
 |||
 |:--|:--|
 |Name|Kleiver Mathews|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[I3](#game-map) (top door)|
 |Who can rescue them|Anyone after 33:00|
 |Survivor points|3|
 |Stamina|high (165)|
@@ -782,7 +782,7 @@ _Rescue Alan Gebres_
 |||
 |:--|:--|
 |Name|Alan Gebres|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[E5](#game-map) (middle door at bottom)|
 |Who can rescue them|Anyone|
 |Survivor points|3|
 |Stamina|low (88)|
@@ -800,7 +800,7 @@ _Rescue Richard Cunningham_
 |||
 |:--|:--|
 |Name|Richard Cunningham|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[I4](#game-map)|
 |Who can rescue them|Anyone|
 |Survivor points|3|
 |Stamina|high (165)|
@@ -816,7 +816,7 @@ _Rescue Anna Tamaro_
 |||
 |:--|:--|
 |Name|Anna Tamaro|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[C4](#game-map)|
 |Who can rescue them|Anyone|
 |Survivor points|6|
 |Stamina|mid (133)|
@@ -836,7 +836,7 @@ _Rescue Frank Coney_
 |||
 |:--|:--|
 |Name|Frank Morton Coney|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[C4](#game-map)|
 |Who can rescue them|Anyone|
 |Survivor points|3|
 |Stamina|mid-low (96)|
@@ -856,7 +856,7 @@ _Rescue Angelica Snow_
 |||
 |:--|:--|
 |Name|Angelica Snow|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[J3](#game-map) (top door)|
 |Who can rescue them|Anyone|
 |Survivor points|4|
 |Stamina|mid (117)|
@@ -876,7 +876,7 @@ _Rescue Katherine Clayton_
 |||
 |:--|:--|
 |Name|Katherine Clayton|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[J3](#game-map) (top door)|
 |Who can rescue them|Anyone|
 |Survivor points|6|
 |Stamina|mid (128)|
@@ -912,7 +912,7 @@ _Rescue Katherine Meibrus_
 |||
 |:--|:--|
 |Name|Katherine Meibrus|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[L4](#game-map)|
 |Who can rescue them|Anyone|
 |Survivor points|6|
 |Stamina|mid (117)|
@@ -930,7 +930,7 @@ _Rescue Francoise Maxwell_
 |||
 |:--|:--|
 |Name|Francoise Maxwell|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[E5](#game-map) (top right door)|
 |Who can rescue them|Anyone|
 |Survivor points|4|
 |Stamina|mid (120)|
@@ -948,7 +948,7 @@ _Rescue Mary Maxwell_
 |||
 |:--|:--|
 |Name|Mary Maxwell|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[J3](#game-map)|
 |Who can rescue them|Anyone|
 |Survivor points|8|
 |Stamina|very low (68)|
@@ -966,7 +966,7 @@ _Rescue Henry Abrahams_
 |||
 |:--|:--|
 |Name|Henry Abrahams|
-|Where to find them|[A1](#game-map)|
+|Where to find them|[L1](#game-map)|
 |Who can rescue them|Redwin or Jeffrey only|
 |Survivor points|2|
 |Stamina|high (160)|
@@ -1096,7 +1096,7 @@ Once you've earned this achievement, you can avoid this interaction when doing a
 _Find the map of the ship (not with Luke)_
 </pre></big>
 
-The map is found by interacting with a lady in room #18 (coordinates ##) on the map. This room is next to Capris' starting location, so you can grab this achievement within seconds with him. You can search her body after the capsize with any character to get a map if you haven't gotten it before.
+The map is found by interacting with a lady in a room located at G3 on the map (the top door there). This room is next to Capris' starting location, so you can grab this achievement within seconds with him. You can search her body after the capsize with any character to get a map if you haven't gotten it before.
 
 > [!NOTE]
 > The reason you can't get this achievement with Luke is because he starts with a map.
@@ -1128,7 +1128,7 @@ You should get this achievement upon grabbing any survivor's hand with the Y but
 _Listen to Michael play his violin to help a widow continue on._
 </pre></big>
 
-This requires bringing Michael Burnings to Katherine Meibrus for a unique interaction between them both. Michael is found in the ship's chapel (#63/64/65 on the map), which is right where Jeffrey starts, so this is quickest to do with him. Just rescue Michael, then bring him to Katherine.
+This requires bringing Michael Burnings to Katherine Meibrus for a unique interaction between them both. Michael is found in the ship's chapel (G6/H6 on the map), which is right where Jeffrey starts, so this is quickest to do with him. Just rescue Michael, then bring him to Katherine.
 
 # Credits
 
