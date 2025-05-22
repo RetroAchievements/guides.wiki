@@ -728,7 +728,7 @@ _Rescue Michael Burnings_
 |||
 |:--|:--|
 |Name|Michael Burnings|
-|Where to find them|[F6/G6](#game-map)|
+|Where to find them|[G6/H6](#game-map)|
 |Who can rescue them|Anyone|
 |Survivor points|3|
 |Stamina|high (160)|
