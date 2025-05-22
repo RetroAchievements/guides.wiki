@@ -216,39 +216,47 @@ Once you regain consciousness, your survivors will be standing nearby, allowing 
 One benefit to this skip is that even if you climb too slowly and the fireballs fall before you reach the top, you can still get hit by them to have the survivors teleport part of the way up (they'll generally be near wherever you got knocked out), at which point you can resume the climb the normal way from that point forward.
 
 ## Game Map
-![map of the Lady Crithania capsized](https://github.com/user-attachments/assets/73a4b870-64f3-477f-8b8c-2adcbd1ea27a)
+
+> [!TIP]
+> All maps in this guide can be clicked to open a full size version. Try it!
+
+**Pre-Capsize / Upright** (click for full-size version)
+[![map of the Lady Crithania upright](https://github.com/user-attachments/assets/63f86608-297e-431c-856a-d1b5ff82dd03)](https://github.com/user-attachments/assets/63f86608-297e-431c-856a-d1b5ff82dd03)
+
+**Capsized** (click for full-size version)
+[![map of the Lady Crithania capsized](https://github.com/user-attachments/assets/73a4b870-64f3-477f-8b8c-2adcbd1ea27a)](https://github.com/user-attachments/assets/73a4b870-64f3-477f-8b8c-2adcbd1ea27a)
 
 |Name|Joins|Location|Pts|
 |:--|:--|:--|:-:|
-|Luke Heinz|any 🕞||5|
-|Jeffrey Howell|L||5|
-|Ismay Carl Townsend|L||2|
-|Amy Markarson|C||4|
-|Stella Adams|R||4|
-|Harry Adams|R||4|
-|Adela Howell|any||4|
-|Kelly Nelson|J||3|
-|John Rattler|C||2|
-|Jimmy Akers|any||2|
-|Kleiver Mathews|any 🕞||3|
-|Barbara Sinclair|any 🕞||5|
-|Cooper Smith|any||2|
-|Pamela Smith|any||4|
-|Stacy Smith|any||4|
-|Mary Maxwell|any||8|
-|Francoise Maxwell|any||4|
-|Alan Gebres|any||3|
-|Richard Cunningham|any||3|
-|Miller Strisers|R J||3|
-|Tender Johnston|R J||3|
-|Katherine Meibrus|any||6|
-|Michael Burnings|any||3|
-|Anna Tomaro|any||6|
-|Frank Morton Coney|any||3|
-|Henry Abrahams|R J||2|
-|Jack Hamilton|any 🕞||5|
-|Katherine Clayton|any||6|
-|Angelica Snow|any||4|
+|Luke Heinz|any 🕞|via B5|5|
+|Jeffrey Howell|L|via I3|5|
+|Ismay Carl Townsend|L|via E6|2|
+|Amy Markarson|C|D1|4|
+|Stella Adams|R|B4|4|
+|Harry Adams|R|B4|4|
+|Adela Howell|any|via I3|4|
+|Kelly Nelson|J|H4|3|
+|John Rattler|C|E3/G3|2|
+|Jimmy Akers|any|J5|2|
+|Kleiver Mathews|any 🕞|via I3|3|
+|Barbara Sinclair|any 🕞|via I3|5|
+|Cooper Smith|any|via I2|2|
+|Pamela Smith|any|via I2|4|
+|Stacy Smith|any|via I2|4|
+|Mary Maxwell|any|J3|8|
+|Francoise Maxwell|any|via E5|4|
+|Alan Gebres|any|via E5|3|
+|Richard Cunningham|any|I4|3|
+|Miller Strisers|R J|via E3|3|
+|Tender Johnston|R J|via L2/I2|3|
+|Katherine Meibrus|any|L4|6|
+|Michael Burnings|any|via G6/H6|3|
+|Anna Tomaro|any|C4|6|
+|Frank Morton Coney|any|C4|3|
+|Henry Abrahams|R J|via L1|2|
+|Jack Hamilton|any 🕞|via I2|5|
+|Katherine Clayton|any|J3|6|
+|Angelica Snow|any|J3|4|
 
 🕞 = only available to rescue after 33:00
 
@@ -285,7 +293,8 @@ Capris Wisher starts at a location that lets him quickly reach his key survivor,
 - [ ] [Stacy Smith](#survivor-stacy) (4) + [Pamela Smith](#survivor-pamela) (4) + [Cooper Smith](#survivor-cooper) (2)
 - [ ] [Jack Hamilton](#survivor-jack) (5)
 
-![a map of the ship with a highlighted route for Capris' best ending](https://github.com/user-attachments/assets/6a4dee96-74b4-4557-83a9-a5e55ef3bd83)
+[![a map of the ship with a highlighted route for Capris' best ending](https://github.com/user-attachments/assets/6a4dee96-74b4-4557-83a9-a5e55ef3bd83)](https://github.com/user-attachments/assets/6a4dee96-74b4-4557-83a9-a5e55ef3bd83)
+<sub>(click for full-size version)</sub>
 
 **Step-by-Step Guide:**
 
@@ -312,7 +321,8 @@ Redwin has possibly the easiest route, since all the survivors he needs are dire
 - [ ] 🔑 [Jack Hamilton](#survivor-jack) (5)
 - [ ] [Henry Abrahams](#survivor-henry) (2)
 
-![a map of the ship with a highlighted route for Redwin's best ending](https://github.com/user-attachments/assets/55dbc86c-834d-4554-83d5-2df15717f3a0)
+[![a map of the ship with a highlighted route for Redwin's best ending](https://github.com/user-attachments/assets/55dbc86c-834d-4554-83d5-2df15717f3a0)](https://github.com/user-attachments/assets/55dbc86c-834d-4554-83d5-2df15717f3a0)
+<sub>(click for full-size version)</sub>
 
 **Step-by-Step Guide:**
 
@@ -344,7 +354,8 @@ Since Luke's key survivor starts where he does, his routing's more flexible. Whi
 - [ ] [Katherine Meibrus](#survivor-meibrus) (6)
 - [ ] [Jack Hamilton](#survivor-jack) (5)
 
-![a map of the ship with a highlighted route for Luke's best ending](https://github.com/user-attachments/assets/6df2069c-a5f9-4c15-b2a7-a6ba7bd61ecb)
+[![a map of the ship with a highlighted route for Luke's best ending](https://github.com/user-attachments/assets/6df2069c-a5f9-4c15-b2a7-a6ba7bd61ecb)](https://github.com/user-attachments/assets/6df2069c-a5f9-4c15-b2a7-a6ba7bd61ecb)
+<sub>(click for full-size version)</sub>
 
 **Step-by-Step Guide:**
 
@@ -383,7 +394,8 @@ Jeffrey has a slightly trickier route, since he begins at a location that is som
 - [ ] [Jack Hamilton](#survivor-jack) (5)
 - [ ] [Henry Abrahams](#survivor-henry) (2)
 
-![a map of the ship with a highlighted route for Jeffrey's best ending](https://github.com/user-attachments/assets/1dfe67cc-e195-49d3-a51f-ef52801db9e2)
+[![a map of the ship with a highlighted route for Jeffrey's best ending](https://github.com/user-attachments/assets/1dfe67cc-e195-49d3-a51f-ef52801db9e2)](https://github.com/user-attachments/assets/1dfe67cc-e195-49d3-a51f-ef52801db9e2)
+<sub>(click for full-size version)</sub>
 
 **Step-by-Step Guide:**
 
