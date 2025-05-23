@@ -73,7 +73,7 @@ When viewing the map, the following controls apply:
 
 ### Calling and Leading Survivors
 
-Press L or R (shoulder buttons) to call your survivors to the location you are standing at, with the position you called them to being indicated by a yellow arrow. This arrow will not follow your position, but rather acts a gathering point. While moving survivors with this method can be tedious over longer distances, it also tends to be the most reliable and precise way to lead them, so it is often best for getting them past tricker platforms and more dangerous locations.
+Press L or R (shoulder buttons) to call your survivors to the location you are standing at, with the position you called them to being indicated by a yellow arrow. This arrow will not follow your position, but rather acts a gathering point. While moving survivors with this method can be tedious over longer distances, it also tends to be the most reliable and precise way to lead them, so it is often best for getting them past trickier platforms and more dangerous locations.
 
 > [!TIP]
 > You can call survivors from a neighboring room as well, though expect to wait longer if they were farther away from the entrance.
@@ -1091,16 +1091,17 @@ _Give me my survivors back !!!_
 Chief Engineer Ussar will block your path to the boiler room if you have between three and six survivors in your party. You will still be at liberty to leave, but he will take control of your group of passengers if you don't navigate this conversation correctly. This achievement asks you to lose your passengers to Ussar. This is generally easy to fail:
 
 - As **Capris**, don't respond to any of his prompts. He will leave on his own with your survivors.
+- As **Redwin**, respond to every prompt until he explains the danger of the boiler room and asks "Are you satisfied now?", then don't respond further.
 - As **Luke**, respond to every prompt and Ussar will take your passengers.
 - As **Jeffrey**, respond to the first "Answer?" prompt and ignore the rest.
-- As **Redwin**, respond to every prompt until he explains the danger of the boiler room and asks "Are you satisfied now?", then don't respond further.
+
 
 If you wish to keep your survivors, instead:
 
 - As **Capris**, keep talking to Ussar until he tells Capris that he should check the boiler room alone, then ignore the "Answer?" prompt and don't respond. After a few seconds, Ussar will ask why Capris isn't saying anything, at which point you should answer. Ussar and Henry should then leave on their own shortly after.
+- As **Redwin**, keep talking to Ussar without missing any prompts until Redwin says it's a waste of time, then keep talking to Henry. Henry will end up joining your group of survivors and Ussar will leave on his own.
 - As **Luke**, keep talking until the part where Luke insults Ussar, starting with "I never liked you from the start," and Ussar responds by telling Luke he should to go to the boiler room by himself, and begins to leave with Henry. At this point, ignore the "Answer?" prompt until Ussar leaves. Henry will stay behind and talk a bit; it doesn't matter if you respond to Henry's "Answer?" prompt at this point, since either way, Henry will leave while your survivors will remain.
 - As **Jeffrey**, keep talking to Ussar, and he'll eventually leave without Henry. Then speak to Henry and he'll join your group of survivors.
-- As **Redwin**, keep talking to Ussar without missing any prompts until Redwin says it's a waste of time, then keep talking to Henry. Henry will end up joining your group of survivors and Ussar will leave on his own.
 
 Once you've earned this achievement, you can avoid this interaction when doing attempts at getting the best endings by making sure you have 7 survivors in your party, the maximum party size.
     
