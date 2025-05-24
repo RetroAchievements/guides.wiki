@@ -56,7 +56,12 @@ Generation 1, as it's known, is beloved by fans for its relatively simple mechan
 
 This set, developed by Blazekickn and dude1286, is quite comprehensive, covering story progression, picking up items, defeating trainers, and, of course, catching 'em all! There are a few frustrating and grindy achievements, but with fast-forward (which I highly recommend) it's honestly not too bad. This was the first set I ever mastered, and I feel like it strikes a good balance difficulty-wise.
 
-This guide doesn't have a beat-by-beat walkthrough, but I've linked a few excellent ones in the [Useful Resources](#useful-resources) section if you'd like. I would also recommend checking out the [Achievement Set Tips](#achievement-set-tips) section for some pointers on the set as a whole. As always, feel free to message me with any suggestions or corrections!
+This guide doesn't have a beat-by-beat walkthrough, but I've linked a few excellent ones in the [Useful Resources](#useful-resources) section if you'd like. I would also recommend checking out the [Achievement Set Tips](#achievement-set-tips) section for some pointers on the set as a whole. After that, feel free to either read through the [General Information](#3-general-information) section for some in-depth tips, or head straight to the [Walkthrough](#4-walkthrough) to begin the game. As always, feel free to message me with any suggestions or corrections!
+
+## Style Notes
+
+* I use the [North American](https://en.wikipedia.org/wiki/Storey#Consecutive_number_floor_designations) scheme for floor names. That is to say, the floor above the ground floor is the second floor, the floor above that is third, and so on.
+* I'll typically be spelling Pokemon without the accented e, just to make things easier for me (and to prevent weirdness with hyperlinks in some cases).
 
 # 3) General Information
 
@@ -221,7 +226,7 @@ The only truly missable achievements in this section are for capturing Mewtwo wi
 
 [**Step 3: Catch 'em All/Miscellaneous**](#step-3-catch-em-allmiscellaneous--total-points-354)
 
-This Section will have multiple subsections. The first, [Adventure Achievements](#adventure-achievements), will detail achievements for collecting items, defeating Trainers, leveling Pokemon, and other miscellaneous things you may do while exploring the Kanto region. [Catch 'em All Achievements](#catch-em-all-achievements) will naturally have to do with completing your Pokedex. [Game Corner Achievements](#game-corner-achievements) cover winning and buying prizes at the Celadon Game Corner. [Safari Zone Achievements](#safari-zone-achievements) cover the two achievements for catching Pokemon in the Safari Zone. Finally, [Battle Achievements](#battle-achievements) cover the achievements earned from fulfilling certain conditions in battle.
+This section will have multiple subsections. The first, [Adventure Achievements](#adventure-achievements), will detail achievements for collecting items, defeating Trainers, leveling Pokemon, and other miscellaneous things you may do while exploring the Kanto region. [Catch 'em All Achievements](#catch-em-all-achievements) will naturally have to do with completing your Pokedex. [Game Corner Achievements](#game-corner-achievements) cover winning and buying prizes at the Celadon Game Corner. [Safari Zone Achievements](#safari-zone-achievements) cover the two achievements for catching Pokemon in the Safari Zone. Finally, [Battle Achievements](#battle-achievements) cover the achievements earned from fulfilling certain conditions in battle.
 
 
 
@@ -350,7 +355,7 @@ _Defeat Brock and earn the Boulder Badge in Pewter City._
 
 <big><pre>
 [Rock Smash (5)](https://retroachievements.org/achievement/108058)
-_Defeat Brock on Set Mode without using items in battle and without using Pokémon above level 14._
+_Defeat Brock on Set Mode without using items in battle and without using Pokémon above level 14at the beginning of the battle._
 </pre></big>
 
 **MISSABLE**
@@ -454,7 +459,7 @@ _Defeat Misty and earn the Cascade Badge in Cerulean City._
 
 <big><pre>
 [Pool's Closed (5)](https://retroachievements.org/achievement/108059)
-_Defeat Misty on Set Mode without using items in battle and without using Pokémon above level 21._
+_Defeat Misty on Set Mode without using items in battle and without using Pokémon above level 21 at the beginning of the battle._
 </pre></big>
 
 **MISSABLE**
@@ -474,7 +479,7 @@ Misty has a level 18 Staryu and a Level 21 Starmie. Starmie is probably the bigg
 
 ### Thunder Badge
 
-After defeating Misty, there's not much else to do in Cerulean right now. There's a trainer wanting to trade Poliwhirl for Jynx, but we can't quite get a Poliwhirl yet, so that will have to wait. Head north to Route 24, defeating Blue and the trainers on the Nugget Bridge. On Route 24, you may want to catch an extra Abra if you can for an in-game trade later. Once you rescue Bill, return to Cerulean City and head south on Route 5 to get to Vermilion City. In the north gate of the Underground path, there's a girl offering a NidoranF for a NidoranM. Not the most exciting deal, but it's required for an achievement, so go ahead and do it if you have an extra NidoranM.
+After defeating Misty, there's not much else to do in Cerulean right now. There's a trainer wanting to trade Poliwhirl for Jynx, but you probably don't have a Poliwhirl yet, so that will have to wait. Head north to Route 24, defeating Blue and the trainers on the Nugget Bridge. On Route 24, you may want to catch an extra Abra if you can for an in-game trade later. Once you rescue Bill, return to Cerulean City and head south on Route 5 to get to Vermilion City. In the north gate of the Underground path, there's a girl offering a NidoranF for a NidoranM. Not the most exciting deal, but it's required for an achievement, so go ahead and do it if you have an extra NidoranM.
 
 Once you get to Vermilion City, there's another trade available - Farfetch'd for Spearow. Go ahead and do it if you have a Spearow you're willing to part with. Farfetch'd is not very strong, but makes a decent HM friend, as it can use Cut and Fly. In any case, both the trade and Farfetch'd are required for achievements. If you want to catch an extra Spearow, the closest place is Route 4, west of Cerulean.
 
@@ -606,7 +611,7 @@ _Defeat Lt. Surge and earn the Thunder Badge in Vermillion City._
 
 <big><pre>
 [One Man Army (5)](https://retroachievements.org/achievement/108060)
-_Defeat Lt. Surge on Set Mode without using items in battle and without using Pokémon above level 24._
+_Defeat Lt. Surge on Set Mode without using items in battle and without using Pokémon above level 24 at the beginning of the battle._
 </pre></big>
 
 **MISSABLE**
@@ -670,7 +675,7 @@ _Defeat Erika and earn the Rainbow Badge in Celadon City._
 
 <big><pre>
 [Kicking Some Grass (10)](https://retroachievements.org/achievement/108061)
-_Defeat Erika on Set Mode without using items in battle and without using Pokémon above level 29._
+_Defeat Erika on Set Mode without using items in battle and without using Pokémon above level 29 at the beginning of the battle._
 </pre></big>
 
 **MISSABLE**
@@ -787,6 +792,10 @@ _Obtain HM02 Fly from the secret house on Route 16._
 </pre></big>
 
 Snorlax will be blocking the entrance to Route 16 proper, but you can Cut a tree to go through the northern path instead. Doing so, you'll find a house with a woman who will give you the Fly HM! If you brought an HM friend like Farfetch'd, you can teach it to them now, and Fly straight to Lavender Town. Otherwise, you can walk back to Celadon and go east, potentially unlocking the gates to Saffron City by giving the guards a drink item.
+
+---
+
+Before you head into the Pokemon Tower, make sure you bring a Poke Doll, and leave the Silph Scope in the PC. If you don't have a Poke Doll, you can buy one on the 4th floor of the Celadon Department Store.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120651.png">
 
@@ -1034,7 +1043,7 @@ _Defeat Sabrina and earn the Marsh Badge in Saffron City._
 
 <big><pre>
 [Brawn Over Brains (10)](https://retroachievements.org/achievement/108063)
-_Defeat Sabrina on Set Mode without using items in battle and without using Pokémon above level 43._
+_Defeat Sabrina on Set Mode without using items in battle and without using Pokémon above level 43 at the beginning of the battle._
 </pre></big>
 
 **MISSABLE**
@@ -1066,7 +1075,7 @@ After you defeat Sabrina, get ready to head down to Fuchsia City.
 
 ### Soul Badge
 
-There are a couple ways to get to Fuchsia City. West of Celadon City is Cycling Road, spanning Routes 16, 17, and 18. This Route is quick to travers, has a bunch of hidden items, and a trade (Slowbro for Lickitung) on Route 18. I don't think you could have a Slowbro yet, but you'll need to come back when you do.
+There are a couple ways to get to Fuchsia City. West of Celadon City is Cycling Road, spanning Routes 16, 17, and 18. This Route is quick to traverse, has a bunch of hidden items, and a trade (Slowbro for Lickitung) on Route 18. You probably don't have a Slowbro yet, but you'll need to come back when you do.
 
 Meanwhile, south of Lavender Town are Routes 12, 13, 14, and 15. These routes have a long gauntlet of Trainers, which takes longer, but you can get a bunch of XP. Route 12 also contains a house with the Super Rod. Choose whichever way you prefer. Or choose both!
 
@@ -1135,7 +1144,7 @@ _Defeat Koga and earn the Soul Badge in Fuchsia City._
 
 <big><pre>
 [Ninja Gaiden (10)](https://retroachievements.org/achievement/108062)
-_Defeat Koga on Set Mode without using items in battle and without using Pokémon above level 43._
+_Defeat Koga on Set Mode without using items in battle and without using Pokémon above level 43 at the beginning of the battle._
 </pre></big>
 
 **MISSABLE**
@@ -1152,12 +1161,11 @@ After Sabrina, Koga's not so bad. All four of his Pokemon are pure Poison type, 
 
 <big><pre>
 [Ace of the Maze (5)](https://retroachievements.org/achievement/108057)
-_Starting from the gym entrance, navigate through the Fuchsia City Gym without stopping or hitting any walls._
+_Starting from the gym entrance, navigate through the Fuchsia City Gym without hitting any walls._
 </pre></big>
 
 This one isn't missable - you can retry by exiting the Gym and entering again. If you look closely, you can see the pattern of the invisible walls on the floor, so it shouldn't be too hard to avoid. As Earthsouls and Sebta mention, hitting walls, trainers, and the edge of the map will void the achievement. Basically, if you hear the "bonk" sound, it voids the achievement. As Vespidcrown suggests, go slowly and tap the button to go one space at a time if you need to.
 
-The description was updated to say you need to do it without stopping. As far as I can remember, that isn't the case. If I'm remembering wrong, feel free to reach out and let me know!
 
 ---
 
@@ -1285,7 +1293,7 @@ _Defeat Blaine and earn the Volcano Badge at Cinnabar Island._
 
 <big><pre>
 [Fire Fighter (10)](https://retroachievements.org/achievement/108065)
-_Defeat Blaine on Set Mode without using items in battle and without using Pokémon above level 47._
+_Defeat Blaine on Set Mode without using items in battle and without using Pokémon above level 47 at the beginning of the battle._
 </pre></big>
 
 **MISSABLE**
@@ -1315,7 +1323,7 @@ _Defeat Giovanni and earn the Earth Badge in Viridian City._
 
 <big><pre>
 [Blasting off Again (10)](https://retroachievements.org/achievement/108068)
-_Defeat Giovanni in the Viridian Gym on Set Mode without using items in battle and without using Pokémon above level 50._
+_Defeat Giovanni in the Viridian Gym on Set Mode without using items in battle and without using Pokémon above level 50 at the beginning of the battle._
 </pre></big>
 
 **MISSABLE**
@@ -1430,7 +1438,7 @@ I would recommend you tackle [Smogon](https://retroachievements.org/achievement/
 
 <big><pre>
 [Smogon (10)](https://retroachievements.org/achievement/108171)
-_Without resetting, beat the Pokémon League on Set Mode without using items in battle and without using Pokémon above level 50._
+_Without resetting, beat the Pokémon League on Set Mode without using items in battle and without using Pokémon above level 50 at the beginning of the League._
 </pre></big>
 
 You should save before you enter the door in case you fal and need to try again.
@@ -1485,7 +1493,7 @@ Being able to use items makes this one relatively easy. I think if you took a Le
 
 <big><pre>
 [Prof. Perfect (10)](https://retroachievements.org/achievement/108170)
-_Without resetting, beat the Pokémon League without having any Pokémon faint and without using Pokémon above level 60._
+_Without resetting, beat the Pokémon League without having any Pokémon faint and without using Pokémon above level 60 at the beginning of the League._
 </pre></big>
 
 As stated above, it's not too difficult to combine this with [Elite Stomp](https://retroachievements.org/achievement/4422). But if you want to do it separately, it's even easier. You can use Switch mode to swap out injured Pokemon and exploit the weakness of the incoming Pokemon (especially for Blue), and you can use healing items and X items to increase the survivability and destructive potential of any Pokemon.
@@ -1680,7 +1688,7 @@ As rhas777 notes, you don't necessarily have to capture all of the Pokemon, just
 
 <big><pre>
 [Disk Collector (25)](https://retroachievements.org/achievement/108365)
-_Find all 50 unmissable TMs and HMs._
+_Find all 50 unmissable TMs and HMs on the overworld._
 </pre></big>
 
 [List of all TMs and HMs in Red and Blue](https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_in_Generation_I)
@@ -1703,7 +1711,7 @@ If you've been keeping up on getting items by following a guide, this shouldn't 
 
 Note that you don't need to worry about items on the S.S. Anne, as those are considered missable.
 
-The second thing I would recommend is to go through the list of [hidden items](https://www.smogon.com/oi/rby_items). Hidden items are easy to miss, so you might want to go through each one methodically to make sure you have them all. You might want to try using the Itemfinder while doing this, as for some items it's easy to check a slightly wrong spot and check it off your list without actually getting it.
+The second thing I would recommend is to go through the list of [hidden items](https://www.smogon.com/oi/rby_items). Hidden items are easy to miss, so you might want to go through each one methodically to make sure you have them all. You might want to try using the Itemfinder while doing this, as for some items it's easy to check a slightly wrong spot and check it off your list without actually getting it. This is especially true for the hidden items on Cycling Road.
 
 The final thing I recommend is to read through the achievement comments for frequently-missed items. They include the Rare Candy in the Warden's house in Fuchsia City, the hidden Nugget in the Copycat's house in Saffron City, and the hidden items on Cycling Road. As Farzeer suggests, using the Itemfinder on Cycling Road is very helpful, as it can be a little difficult to figure out precisely where the hidden items are. Also, a lot of people seem to miss items in Viridian Forest, apparently due to resetting after getting the achievement. It might be worth checking out just to be sure.
 
@@ -1848,7 +1856,7 @@ Here are the version exclusives for each game:
 
 <big><pre>
 [Gotta Catch 'em All (50)](https://retroachievements.org/achievement/4425)
-_Catch all 124 Pokémon possible in either game without outside trading._
+_Catch all 124 Pokémon that are available in either game without outside trading and without acquiring any other Pokémon through any method._
 </pre></big>
 
 **MISSABLE**
@@ -2144,7 +2152,7 @@ Once you have your frozen Pokemon, you'll have to find a wild fire-type Pokemon.
 
 <big><pre>
 [Wario Would Be Proud (5)](https://retroachievements.org/achievement/108600)
-_Earn over $2,000 in a single battle using Pay Day._
+_Generate over $2,000 in a single battle using Pay Day._
 </pre></big>
 
 **MISSABLE (in Red)**
