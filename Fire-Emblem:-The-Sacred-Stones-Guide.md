@@ -354,9 +354,9 @@ There are a total of 6 items that can be obtained throughout the game by meeting
 
 **Chapter 9A** - Visit Every village to be given an Angelic Robe. Another simpler one, just make sure to visit the villages before they are destroyed!
 
-**Chapter 10B** - Ensure all of the green unit cavalry to survive to be given a Knights Crest. I find this one rather hard to fail, the cavalry all have vulnerabilities that they will use to heal themselves, and you can defend them quite easily thanks to their positioning in the map. Beating the map in 5 turns for that achievement also makes this quite simple!
+**Chapter 10B** - Ensure all of the green unit cavalry survive to be given a Knights Crest. I find this one rather hard to fail, the cavalry all have vulneraries that they will use to heal themselves, and you can defend them quite easily thanks to their positioning in the map. Beating the map in 5 turns for that achievement also makes this quite simple!
 
-**Chapter 17** - Ensure all green units survive to be given a rescue staff. The Green units on this map all appear in the center of the map, making them easy to get to from the starting location and quite far away from all of the enemies at the start! Just send units to the enemies and you’ll rarely run into problems here.
+**Chapter 17** - Ensure all green units survive to be given a rescue staff. The Green units on this map all appear in the centre of the map, making them easy to get to from the starting location and quite far away from all of the enemies at the start! Just send units to the enemies and you’ll rarely run into problems here.
 
 **Chapter 19** - Ensure at least 4 green units survive to be given a Light Brand. This does not include Mansel, but does include the General next to him. Easily done if you beat the map in 5 turns for that achievement. If you’re not going for the 5 turn achievement, this one is significantly harder. If you can, rely on the chokepoints set up around the palace to rescue drop the green units into safe locations.
 
@@ -367,7 +367,7 @@ The RNG Superstar asks you to find all 9 of the items hidden in the desert in on
 
 ![](https://file.garden/aC2c1Ge1phD2E6Va/image_2025-05-21_102910439.png)
 
-When one of your units stands on one of these tiles there is a chance that the item will be found. The chance is equal to the characters (luck stat+1)% Thieves and Rogues have a 100% chance of finding these items. As a general strategy for this, clear out the map of most or all enemies, then have a flier carry Colm or Rennac across the map using rescue to the appropriate locations. Then, have them end their turn in the locations to find the items and keep moving.
+When one of your units stands on one of these tiles there is a chance that the item will be found. The chance is equal to the characters (luck stat+1)% Thieves and Rogues have a 100% chance of finding these items. As a general strategy for this, clear out the map of most or all enemies, then have a flier carry Colm or Rennac across the map using rescue to the appropriate locations. Then, have them end their turn in the locations to find the items and keep moving. Make sure to grab them all during chapter 15 to get the achievement, getting them after in a skirmish won't work!
 
 These items are all very useful, and there are even more reasons to bring a thief/rogue to this map, such as stealing the Hoplon guard from Caellach, which prevents the enemy from critical hitting the holder, and the Fili shield from Valter, which protects a flying unit holding it from taking effective damage from bows. Taking these items from Caellach and Valter makes killing them much easier after you have grabbed all of the items across the map, and you can get your thief/rogue to safety after by using rescue!
 
