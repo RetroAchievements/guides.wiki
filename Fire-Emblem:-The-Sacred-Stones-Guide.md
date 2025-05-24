@@ -134,6 +134,8 @@ In chapter 11A, the two appear on the south side of the building the player begi
 
 In chapter 11b, the two will appear on a boat in chapter 11b on the right side of the map. This chapter is notorious for being difficult, and the same time sensitive nature from chapter 11A makes another appearance. Play slowly and carefully while trying to get Ephraim over to the boat to recruit them, and then be careful not to let L’arachel get caught off guard by a monster in the fog. In general for this map, I recommend using Seth and Duessel heavily, their amazing stats help greatly for fending off the waves of monsters that will come your way, and make getting to the two new characters much easier. Flying units such as Cormag are also vital here, capable of taking down some of the flying enemies that will appear.
 
+A general point to note about fog of war maps is that they can be tricky, but can be made far easier via a couple of things. First of all, make sure you bring Colm! Colm, as a thief, has a much further vision range in fog of war than others, and can allow you to see enemies from first away. The other is to bring the torch item or torch staff. The torch items illuminates the area around the person who used it, allowing you to see further into the fog, and the torch staff lets you choose an area to illuminate, the range of which being dependant on your magic staff. If you've trained up your staff users to a high enough level, this range can be quite far, and will let you illuminate a large amount of the map early on!
+
 ### The Crimson Flash I & II
 In chapter 10A and 12B, the Myrmidon Marisa will appear as an enemy unit. She can be recruited by talking to her with Gerik in chapter 10A, or Ewan in chapter 12B.
 
