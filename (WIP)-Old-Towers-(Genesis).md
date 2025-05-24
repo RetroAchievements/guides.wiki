@@ -7,8 +7,8 @@
 ## 📜Set Information
 
 ```
-🏆 Achievement Count: 17
-🔢 Points: 170
+🏆 Achievement Count: 16
+🔢 Points: 125
 📅 Set Release Date: ***In Review***
 🎮 Game Release Date: February 28, 2019
 ```
@@ -70,7 +70,7 @@ _Complete Level 20_
 _Complete Level 25_
 </pre></big>
 
-### Deathless <sub><sup>(5 achievements, 80 points)</sup></sub>
+### Deathless <sub><sup>(4 achievements, 55 points)</sup></sub>
 
 These next achievements reward you for completing sets of levels without dying.
 
@@ -99,20 +99,13 @@ _Beat Tower 3 (Levels 21-25) without dying_
 </pre></big>
 
 > [!IMPORTANT]
-> _**First Try!** and **Victory Lap** require you to start a run from the title screen because the game remembers how many times you've died even on successive runs._
+> _**First Try!** requires you to start a run from the title screen because the game remembers how many times you've died even on successive runs._
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579243.png">
 
 <big><pre>
 [First Try! (25)](https://retroachievements.org/achievement/512069)
 _Beat the game with 0 total deads and without restarting any levels_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579244.png">
-
-<big><pre>
-[Victory Lap (25)](https://retroachievements.org/achievement/512070)
-_Beat the game with 0 total deads twice in a row_
 </pre></big>
 
 ### Time Trials <sub><sup>(3 achievements, 30 points)</sup></sub>
@@ -143,7 +136,7 @@ _Beat Tower 2 (Levels 11-20) in less than 3 minutes_
 _Beat Tower 3 (Levels 21-25) in less than 3 minutes and 30 seconds_
 </pre></big>
 
-### Challenges <sub><sup>(3 achievements, 35 points)</sup></sub>
+### Challenges <sub><sup>(3 achievements, 15 points)</sup></sub>
 
 Time to get creative! Each tower contains a special challenge achievement.
 
@@ -156,14 +149,14 @@ Time to get creative! Each tower contains a special challenge achievement.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579248.png">
 
 <big><pre>
-[Move It or Lose It (5)](https://retroachievements.org/achievement/512074)
+[Move It or Lose It (2)](https://retroachievements.org/achievement/512074)
 _Once you start moving on level 05, don't stop until you beat it_
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579249.png">
 
 <big><pre>
-[Watch Your Step (5)](https://retroachievements.org/achievement/512075)
+[Watch Your Step (3)](https://retroachievements.org/achievement/512075)
 _Complete Level 13 using fewer than 28 moves_
 </pre></big>
 
@@ -179,7 +172,7 @@ _Complete Level 13 using fewer than 28 moves_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579250.png">
 
 <big><pre>
-[Unbreakable (25)](https://retroachievements.org/achievement/512076)
+[Unbreakable (10)](https://retroachievements.org/achievement/512076)
 _Break all the bricks on Level 23_
 </pre></big>
 
@@ -198,9 +191,10 @@ Race through the towers to become the champion!
 
 | Title | Description | Start Condition | Submit Condition | Cancel Condition |
 |:---:|---|---|---|---|
-| [Tower 1 Speedrun](https://retroachievements.org/leaderboardinfo.php?i=128375) | Beat Tower 1 (Levels 01-10) in the quickest time | Begin playing on Level 01 | Beat Level 10 | Return to Title Screen |
-| [Tower 2 Speedrun](https://retroachievements.org/leaderboardinfo.php?i=128376) | Beat Tower 2 (Levels 11-20) in the quickest time | Begin playing on Level 11 | Beat Level 20 | Return to Title Screen |
-| [Tower 3 Speedrun](https://retroachievements.org/leaderboardinfo.php?i=128377) | Beat Tower 3 (Levels 21-25) in the quickest time | Begin playing on Level 21 | Beat Level 25 | Return to Title Screen |
+| [Tower 1 Speedrun](https://retroachievements.org/leaderboardinfo.php?i=128375) | Beat Tower 1 (Levels 01-10) in the quickest time | Begin playing on Level 01 | Beat Level 10 | Enter a level outside of Tower 1 |
+| [Tower 2 Speedrun](https://retroachievements.org/leaderboardinfo.php?i=128376) | Beat Tower 2 (Levels 11-20) in the quickest time | Begin playing on Level 11 | Beat Level 20 | Enter a level outside of Tower 2 |
+| [Tower 3 Speedrun](https://retroachievements.org/leaderboardinfo.php?i=128377) | Beat Tower 3 (Levels 21-25) in the quickest time | Begin playing on Level 21 | Beat Level 25 | Enter a level outside of Tower 3 |
+| [First Try! Marathon]() | Beat consecutive levels without dying or restarting | Beat 2 levels without dying or restarting | Die or restart a level | Return to Title Screen |
 
 ## 👨‍👩‍👧‍👦Credits
 
