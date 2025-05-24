@@ -127,7 +127,7 @@ To recruit her in chapter 9B, there are no time constraints. Following the metho
 ### The Gang of Frelia
 In chapter 10A, three green units will be present on the left side of the map. These units are Innes the Sniper, Gerik the Mercenary, and Tethys the Dancer. To recruit these three units, the best strategy is to have Tana or Eirika make their way down to them. Talk to Innes first with either character, and then allow Innes to talk to Gerik or Tethys, and then recruit the final of the three by talking to them with the one you talked to with Innes.
 
-The Princess and Axe of Rausten I & II
+### The Princess and Axe of Rausten I & II
 In chapter 11A and 11B two characters will appear that can be recruited, the troubadour L’arachel, and her loyal Berserker Dozla. They appear as green units. L’arachel can be recruited by talking to her with Eirika or Ephraim, and Dozla can be recruited by talking to him with L’arachel.
 
 In chapter 11A, the two appear on the south side of the building the player begins outside of, and will be attacked by monsters. Dozla is typically capable of fending off these monsters, but L’arachel has no combat capabilities. If you wait too long, one, or both of them will inevitably die. Don’t worry too much, just progress the map at a reasonably swift pace until Eirika can reach L’arachel. The left side of the map is a trap. It is much safer to send Eirika through the right side of the map with the majority of your army, and leave a strong unit or two behind such as Seth to deal with the enemies that come from the left.
