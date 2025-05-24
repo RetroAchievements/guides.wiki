@@ -1,4 +1,5 @@
 ![MGSGuidePic](https://github.com/user-attachments/assets/b98e8100-701e-4c7b-80fd-a31c6404670d)
+_Original image by J4M13yes_
 
 Guide by [Bitofu](https://retroachievements.org/user/Bitofu)
 
@@ -161,6 +162,7 @@ Here are the requirements to get a Big Boss rank at the end of the game. Most of
 The extreme difficulty can be somewhat punishing. First, you'll have no radar at your disposal, meaning that you'll have to use first-person view a lot more. Enemies will also see and hear you from further away.
 
 ![rangevision](https://github.com/user-attachments/assets/f139c75c-03c4-4c1c-b5c8-1fa7fb0693e1)
+_Image by the Metal Gear Speedrunners Wiki_
 
 As expected, you'll take more damage and deal less damage overall.
 
