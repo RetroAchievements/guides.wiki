@@ -23,7 +23,7 @@
     + [Complete Stage](#complete-stage-3)
     + [Events](#events-3)
     + [SP Items](#sp-items-3)
-  * [Decisions, Decisions](#decisions--decisions)
+  * [Decisions, Decisions](#decisions-decisions)
     + [Complete Stage](#complete-stage-4)
     + [Events](#events-4)
     + [SP Items](#sp-items-4)
@@ -123,8 +123,6 @@ Obtain all "Outbreak" Events [Infinity Allowed]</pre>
 </details>
 
 ### SP Items
-
-<!--- TODO: LINK AT TOP SP ITEMS INFO -->
 
 | Badge                                                     | Title                 | Description                                       |
 | --------------------------------------------------------- | --------------------- | ------------------------------------------------- |
@@ -286,8 +284,6 @@ Obtain all "Below Freezing Point" Events [Infinity Allowed]</pre>
 
 ### SP Items
 
-<!--- TODO: LINK AT TOP SP ITEMS INFO -->
-
 | Badge                                                     | Title                             | Description                                                   |
 | --------------------------------------------------------- | --------------------------------- | ------------------------------------------------------------- |
 | ![](https://media.retroachievements.org/Badge/477238.png) | Below Freezing Point - 8 SP Items | Complete "Below Freezing Point" with 8 SP Items               |
@@ -439,8 +435,6 @@ Obtain all "The Hive" Events [Infinity Allowed]</pre>
 
 
 ### SP Items
-
-<!--- TODO: LINK AT TOP SP ITEMS INFO -->
 
 | Badge                                                     | Title                 | Description                                       |
 | --------------------------------------------------------- | --------------------- | ------------------------------------------------- |
@@ -623,8 +617,6 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 
 ### SP Items
 
-<!--- TODO: LINK AT TOP SP ITEMS INFO -->
-
 | Badge                                                     | Title                 | Description                                       |
 | --------------------------------------------------------- | --------------------- | ------------------------------------------------- |
 | ![](https://media.retroachievements.org/Badge/477194.png) | Hellfire - 8 SP Items | Complete "Hellfire" with 8 SP Items               |
@@ -723,7 +715,7 @@ Obtain all "Hellfire" Events [Infinity Allowed]</pre>
 > [!TIP]
 > | Maps | S Rank | No Damage | No Weapon |
 > | --- | --- | ---  | --- |
-> | [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/decisons-decisions) | Below 28 mins. | DC | DC |
+> | [Maps](https://www.evilresource.com/resident-evil-outbreak/maps/decisons-decisions) | Below 28 mins. | [Video](https://youtu.be/hhqeVcguFno?t=5808&si=0hyiCaHXXMTvnEWT) | - |
 
 <details><summary>Puzzles 🧩</summary>
 
@@ -828,8 +820,6 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 
 ### SP Items
 
-<!--- TODO: LINK AT TOP SP ITEMS INFO -->
-
 | Badge                                                     | Title                             | Description                                                   |
 | --------------------------------------------------------- | --------------------------------- | ------------------------------------------------------------- |
 | ![](https://media.retroachievements.org/Badge/477260.png) | Decisions, Decisions - 8 SP Items | Complete "Decisions, Decisions" with 8 SP Items               |
@@ -932,6 +922,8 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 
 ## Scenarios
 
+If you struggle with a specific character, remember that infinity it's allowed. For effective strategies on how to approach each scenario with any character, check out this list from SairentoZ7: [youtube list](https://www.youtube.com/watch?v=Mx-HUvP0BRA&list=PL3dwOhJOzn-fBsuNh9ORnOKy5ttGXOzcd). It details how to beat every scenario with all characters.
+
 | Badge                                                     | Title              | Description                                                   |
 | --------------------------------------------------------- | ------------------ | ------------------------------------------------------------- |
 | ![](https://media.retroachievements.org/Badge/477205.png) | 3000 Points        | Complete any Scenario with at least 3000 points               |
@@ -948,6 +940,8 @@ Obtain all "Decisions, Decisions" Events [Infinity Allowed]</pre>
 ***
 
 ## SP Items
+
+For important notes and tips, check the first section of this [guide](#about-sp-items) and the [walkthrough](#walkthrough) section.
 
 | Badge                                                     | Title             | Description                                     |
 | --------------------------------------------------------- | ----------------- | ----------------------------------------------- |
@@ -984,4 +978,5 @@ You'll typically unlock it automatically after completing all other achievements
 # Credits
 
 - [GOBLIN6](https://wiki.goblin6.com/index.php?title=Resident_Evil_Outbreak_-_Puzzles) for some puzzles (Power Console).
-- TODO: add more later
+- [evilresource](https://www.evilresource.com) for maps.
+- [popsky](https://retroachievements.org/user/popsky) author of this "guide".
