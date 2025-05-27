@@ -2,7 +2,7 @@
 
 ![outbreak](https://github.com/RetroAchievements/guides/assets/59191719/12ace613-4f25-47b7-90fb-58bd75904f5f)
 
-<details><summary>Table of Contents</summary>
+<details><summary>📑 Table of Contents</summary>
 
 - [Introduction](#introduction)
     + [About SP Items](#about-sp-items)
