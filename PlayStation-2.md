@@ -2,15 +2,16 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
-|Dragon Quest VIII - Journey of the Cursed King|[Full](Dragon-Quest-VIII-%E2%80%90-Journey-of-the-Cursed-King)|[2721](https://retroachievements.org/game/2721)
-|Ed, Edd, 'n Eddy: The Mis-Edventures|[Full](https://github.com/RetroAchievements/guides/wiki/Ed,-Edd,-'n-Eddy:-The-Mis-Edventures-(PlayStation-2))|[19195](https://retroachievements.org/game/19195)
-|Firefighter F.D. 18|[Full](https://github.com/RetroAchievements/guides/wiki/Firefighter-F.D.-18-(Playstation-2))|[27515](https://retroachievements.org/game/27515)
-|Ghost Rider|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Ghost-Rider)|[20857](https://retroachievements.org/game/20857)
-|Kao the Kangaroo: Round 2|[Full](https://github.com/RetroAchievements/guides/wiki/Kao-the-Kangaroo:-Round-2-(PS2))|[21016](https://retroachievements.org/game/21016)
-|Okami|[Full](https://github.com/RetroAchievements/guides/wiki/Okami-(PlayStation-2))|[3001](https://github.com/RetroAchievements/guides/wiki/Okami-(PlayStation-2))
-|Red Dead Revolver|[Full](https://github.com/RetroAchievements/guides/wiki/Red-Dead-Revolver-(PlayStation-2))|[11094](https://retroachievements.org/game/11094)
-|Shadow Hearts|[[m]](Shadow-Hearts)|[2989](https://retroachievements.org/game/2989)
-|Silent Hill: Shattered Memories|[Full](https://github.com/RetroAchievements/guides/wiki/Silent-Hill:-Shattered-Memories)|[19179](https://retroachievements.org/game/19179)
-|Tim Burton's The Nightmare Before Christmas: Oogie's Revenge|[Full](https://github.com/RetroAchievements/guides/wiki/Tim-Burtons-The-Nightmare-Before-Christmas:-Oogies-Revenge-(PS2))|[19840](https://retroachievements.org/game/19840)
-|Project: Snowblind|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Project:-Snowblind-(PlayStation-2))|[21058](https://retroachievements.org/game/21058)
-|\~Prototype\~ Red Dead Revolver|[Full](https://github.com/RetroAchievements/guides/wiki/~Prototype~-Red-Dead-Revolver-(PlayStation-2))|[32806](https://retroachievements.org/game/32806)
+|Dragon Quest VIII - Journey of the Cursed King|[Full](Dragon-Quest-VIII-%E2%80%90-Journey-of-the-Cursed-King)|[2721](https://retroachievements.org/game/2721)|
+|Ed, Edd, 'n Eddy: The Mis-Edventures|[Full](https://github.com/RetroAchievements/guides/wiki/Ed,-Edd,-'n-Eddy:-The-Mis-Edventures-(PlayStation-2))|[19195](https://retroachievements.org/game/19195)|
+|Firefighter F.D. 18|[Full](https://github.com/RetroAchievements/guides/wiki/Firefighter-F.D.-18-(Playstation-2))|[27515](https://retroachievements.org/game/27515)|
+|Ghost Rider|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Ghost-Rider)|[20857](https://retroachievements.org/game/20857)|
+|Kao the Kangaroo: Round 2|[Full](https://github.com/RetroAchievements/guides/wiki/Kao-the-Kangaroo:-Round-2-(PS2))|[21016](https://retroachievements.org/game/21016)|
+|Okami|[Full](https://github.com/RetroAchievements/guides/wiki/Okami-(PlayStation-2))|[3001](https://github.com/RetroAchievements/guides/wiki/Okami-(PlayStation-2))|
+|Red Dead Revolver|[Full](https://github.com/RetroAchievements/guides/wiki/Red-Dead-Revolver-(PlayStation-2))|[11094](https://retroachievements.org/game/11094)|
+|Shadow Hearts|[[m]](Shadow-Hearts)|[2989](https://retroachievements.org/game/2989)|
+|Silent Hill: Shattered Memories|[Full](https://github.com/RetroAchievements/guides/wiki/Silent-Hill:-Shattered-Memories)|[19179](https://retroachievements.org/game/19179)|
+|Tim Burton's The Nightmare Before Christmas: Oogie's Revenge|[Full](https://github.com/RetroAchievements/guides/wiki/Tim-Burtons-The-Nightmare-Before-Christmas:-Oogies-Revenge-(PS2))|[19840](https://retroachievements.org/game/19840)|
+|Project: Snowblind|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Project:-Snowblind-(PlayStation-2))|[21058](https://retroachievements.org/game/21058)|
+|\~Prototype\~ Red Dead Revolver|[Full](https://github.com/RetroAchievements/guides/wiki/~Prototype~-Red-Dead-Revolver-(PlayStation-2))|[32806](https://retroachievements.org/game/32806)|
+|Resident Evil Outbreak|[Full](https://github.com/RetroAchievements/guides/wiki/Resident-Evil-Outbreak-(PS2))|[5761](https://retroachievements.org/game/5761)|
