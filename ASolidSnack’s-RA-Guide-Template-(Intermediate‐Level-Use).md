@@ -5,7 +5,9 @@
 **Template Examples In-action**
 - [Shadow of Destiny | Shadow of Memories (PlayStation Portable)](https://github.com/RetroAchievements/guides/wiki/Shadow-of-Destiny-%7C-Shadow-of-Memories-(PlayStation-Portable)) _(uses an older version)_
 - [Red Dead Revolver (PlayStation 2)](https://github.com/RetroAchievements/guides/wiki/Red-Dead-Revolver-(PlayStation-2)) 
-- [\~Prototype\~ Red Dead Revolver (PlayStation 2)](https://github.com/RetroAchievements/guides/wiki/~Prototype~-Red-Dead-Revolver-(PlayStation-2)) _(most recent)_
+- [\~Prototype\~ Red Dead Revolver (PlayStation 2)](https://github.com/RetroAchievements/guides/wiki/~Prototype~-Red-Dead-Revolver-(PlayStation-2)) 
+- [Darkwatch (WIP Guide) (PlayStation 2)](https://github.com/RetroAchievements/guides/wiki/(WIP)-Darkwatch-(PlayStation-2)) _(WIP, most recent)_
+- [Darkwatch - Subset: Multiplayer Cooperative (PlayStation 2)](https://github.com/RetroAchievements/guides/wiki/(WIP)-Darkwatch-%E2%80%94-Multiplayer-Cooperative-Subset-(PlayStation-2)) _(WIP, most recent)_
 
 In order to use the template, I'd advise copy-pasting the markdown code from my [GitHub - ASolidSnack’s RA Guide Template](https://github.com/QuentinBultinck/RetroAchievements/blob/main/Misc/Templates/AchievementGuide_Template.md)
 
