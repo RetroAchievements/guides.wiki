@@ -10,13 +10,12 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### Game Boy Color
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|\~Homebrew~ Hime's Quest|[Almost Complete]((WIP)-~Homebrew~-Hime's-Quest)|[22353](https://retroachievements.org/game/22353)
-|Super Robot Pinball|[WIP](Super-Robot-Pinball-(Game-Boy-Color))|[15635](https://retroachievements.org/game/15635)
+|\~Homebrew~ Hime's Quest|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-~Homebrew~-Hime's-Quest)|[22353](https://retroachievements.org/game/22353)|
 
 ### Game Boy Advance
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|Open Season|[Almost Complete]((WIP)-Open-Season-(GBA))|[12833](https://retroachievements.org/game/12833)
+|Open Season|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Open-Season-(GBA))|[12833](https://retroachievements.org/game/12833)
 |\~Hack~ Pokémon Sword and Shield Ultimate Plus|[WIP](~Hack~-Pokemon-Sword-and-Shield-Ultimate-Plus)|[18985](https://retroachievements.org/game/18985)
 |\~Hack~ Pokémon Unbound|[WIP]((WIP)-Pokemon-Unbound-(Hack)-(Game-Boy-Advance))|[17530](https://retroachievements.org/game/17530)
 |Mahjong Keiji|[WIP]((WIP)-Mahjong-Keiji)|[9949](https://retroachievements.org/game/9949)|
@@ -24,18 +23,12 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 ### SNES/Super Famicom
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|EarthBound|[WIP]((WIP)-EarthBound)|[264](https://retroachievements.org/game/264)
-
-### GameCube
-|Game|Guide/Status|RA Page|
-|:--|:--|:--|
-|Fire Emblem: Path of Radiance|[Almost Complete](https://github.com/RetroAchievements/guides/wiki/(WIP)-Fire-Emblem:-Path-of-Radiance-(GameCube))|[8231](https://retroachievements.org/game/8231)
+|EarthBound|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-EarthBound)|[264](https://retroachievements.org/game/264)|
 
 ### Nintendo DS
 |Game|Guide/Status|RA Page|
 |:--|:--|:--|
-|Beetle King|[WIP]((WIP)-Beetle-King)|[17858](https://retroachievements.org/game/17858)
-|Final Fantasy IV|[WIP]((WIP)-Final-Fantasy-IV-(NDS))|[9994](https://retroachievements.org/game/9994)
+|Final Fantasy IV|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Final-Fantasy-IV-(NDS))|[9994](https://retroachievements.org/game/9994)|
 
 ## Atari
 
