@@ -1198,7 +1198,6 @@ Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a 
 |-----------------|-------------|
 |Big Octo/Rupees|Defeat the 8 eyed Big Octo.|
 |Sea Platform (x2)|One chest is freely available, but a second requires destroying the cannons.|
-|Treasure Chart 27|The optional chest within the Oasis basement.|
 |200 Rupees|Salvage when you view Treasure Chart 37.|
 
 ## Star Belt Archipelago
@@ -1228,7 +1227,19 @@ Use Bombs to access this Great Fairy. If you are out, Power Bracelets work in a 
 
 _Be rewarded by a traveling merchant for trading him a valuable item._
 
-Do enough trades with the Goron merchants until you have your hands on the Shop Guru Statue. Bring it to the Goron Trader here and you will receive the Piece of Heart.
+After you obtain the town flower on Windfall Island, you can trade for a piece of heart by following this trading sequence. You need a total of 560 Rupees for this method.
+
+|Item Offered|Merchant Location|Item Received|
+|-----------------|-------------|-------------|
+|Town Flower|Greatfish Isle|Sea Flower|
+|Sea Flower|Greatfish Isle|Exotic Flower|
+|Exotic Flower|Bomb Island|Sickle Moon Flag|
+|Sickle Moon Flag|Bomb Island|Fountain Idol|
+|Fountain Idol|Mother and Child Isles|Big Sale Flag|
+|Big Sale Flag|Greatfish Isle|Hero's Flag|
+|Hero's Flag|Greatfish Isle|Postman Statue|
+|Postman Statue|Mother and Chile Isles|Shop Guru Statue|
+|Shop Guru Statue|Greatfish Isle|Piece of Heart|
 
 ### General Things
 
