@@ -16,7 +16,7 @@ This was a gameplay mechanic that I had not figured out until the final boss gau
 
 You’ll notice that there are a bunch of missable achievements related to equipping an item called a Crest. They are marked as missable because you are able to sell them, with some only found in dungeons and nowhere else, meaning you can potentially screw yourself over. The function of Crests is not explained whatsoever in the game, but you basically equip a combination of two in order to receive an additional benefit or access to some unique spells. If you wish to know more details about the Crests themselves, [please refer to this GameFAQs guide](https://gamefaqs.gamespot.com/ps/197807-lunar-2-eternal-blue/faqs/28885).
 
-Don’t worry about getting most of these combinations until you find one called the Goddess Crest, which greatly enhances the effects of many Crests. This is found very, very late in the game, in Disc 2’s final dungeon right before you need to switch to Disc 3. Otherwise, some are found in item shops. From my experience, I accidentally bypassed Charm Crest which available in the Zen Zone’s shop, so keep your eyes peeled for that one. Another important crest you will get during the epilogue is Gale Crest, which is the final treasure found in Dragon’s Nest.
+Don’t worry about getting most of these combinations until you find one called the Goddess Crest, which greatly enhances the effects of many Crests. This is found very, very late in the game, in Disc 2’s final dungeon right before you need to switch to Disc 3. Otherwise, some are found in item shops. From my experience, I accidentally bypassed Charm Crest which is available in the Zen Zone’s shop, so keep your eyes peeled for that one. Another important crest you will get during the epilogue is Gale Crest, which is the final treasure found in Dragon’s Nest.
 
 More items related to this subset of missables are the Rusty Dagger, Yellow Pajamas, Gorgon Doll, and Rubber Boots. You need to equip Rusty Dagger + Magic Eye Crest to enable the usage of Gwyn’s debuff spells Shattered Sword and Fractured Armor. For the other three items, have them all equipped and hold down the dash button while in a dungeon field to run around longer than usual. As useful as this may sound, the character with these items equipped will always start a battle with the sleep status due to the Yellow Pajamas, so this really isn’t worth it in the long run.
 
@@ -72,8 +72,7 @@ When Hiro and Gwyn witness the strange light at the Blue Spire, Gwyn will tell H
 
 ***
 
-![](https://media.retroachievements.org/Badge/232302.png) [The Answer to Everything Is In the Books (10)](https://retroachievements.org/achievement/209536) 
-Learn all of Gwyn's magics.
+![](https://media.retroachievements.org/Badge/232302.png) [The Answer to Everything Is In the Books (10)](https://retroachievements.org/achievement/209536) Learn all of Gwyn's magics.
 
 Get Gwyn up to level 12 to learn his final spell, Shattered Sword. You should be able to get this through natural gameplay, but be quick about it since Gwyn permanently leaves after clearing Blue Spire.
 
