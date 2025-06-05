@@ -143,7 +143,7 @@ There are also six specific boss fights that increase FP of same sex characters 
 * Berle in Armlock
 * Final Boss
 
-After finishing the final boss, you will be able to make a save that preserves the FP and RP you gain from it, setting you back to that save point. This means the final boss is grindable for some relationship values. I don’t believe this will be necessary for getting the achievement as long as you use the Publishing method to get everyone’s Affinity values to 8.
+Make sure not to be deceived by information from _Second Story R_. The remake allows you to make a save file after beating the final boss so you can access Virtual Reality Expel, and likewise farm Affinity points. _Second Story_ does not let you do this. To unlock VR Expel, simply interact with the final save point before the final boss (you'll go up three sets of stairs afterward, so you know you've reached it). This sets a flag indicating you've gone through the rest of the story, allowing you to speak to the old man in Fun City's coliseum.
 
 If you want to lower relationship values instead of raise them, the best ways are through Pickpocketing and the Super Specialty skill Reverse Side (known as Contraband in other versions). The former is helpful for lowering values between the hero and their allies, though be careful since you only get one chance to steal from any given NPC. The latter affects any and all party members. These fluctuations are unfortunately invisible and thus next to impossible to keep track of yourself unless you have access to the game’s memory.
 
