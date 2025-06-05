@@ -149,6 +149,30 @@ If you want to lower relationship values instead of raise them, the best ways ar
 
 ***
 
+**VOICE COLLECTION**
+
+Now that you understand Affinity, I can dive into how the Voice Collection works. This is needed to unlock Universe Mode for the set, which requires you to discover 50% of the game's voice tracks from the playable characters plus a small handful of bosses. It is impossible to actually get 100% of the entire collection due to some characters calling out names of characters they can never be partnered with, or someone casting a spell they don't have access to. You also can't get every clip in a single save file due to the character recruitment restrictions. Vary your party compositions so you can access as many of the clips as you can. Also, never EVER save over any given save file. The game reads the data from every save and compiles it in the Voice Collection. [RPG Shrines](https://shrines.rpgclassics.com/psx/so2/voice.shtml) has a list of all the voice clips so you can check what you have unlocked. The voices are divided into smaller categories that you can work on.
+
+1. Regular attacks
+2. Getting injured
+3. Leveling up
+4. Beginning a battle
+5. Finishing a battle
+6. Fleeing a battle
+7. Near death
+8. Death
+9. Ally death
+10. Aided by an ally
+11. Taunting an enemy
+12. Using a Killer Move
+13. Casting a spell
+
+Of these, an ally death and casting spells are the hardest of them all to obtain. Affinity is needed for certain voice clips that involve one character dying, with another getting mad and calling out the fallen character's name. A method I use to get some of these is to buy a bunch of Mandrakes and/or Wolfsbanes to inflict poison on an ally, then get into an easy battle just outside Arlia, use a Mandrake/Wolfsbane on three allies, and let them die from the poison ticks repeatedly while either Rena or Noel cast Raise Dead to resurrect them. The poison status persists even after reviving, so you can farm deaths this way.
+
+Killer Moves only ever have one voice clip attached to them, but the vast majority of spells actually have two. One is a common clip, while the other is extraordinarily rare. I will implore you right here and now - don't waste your time trying to get the rare clips. They are so difficult to get that it would be a massive time sink when you could be spending your time doing more productive things. Hell, I did about 500+ casts of Heal with Rena, and I still didn't unlock the rare clip. That is one of the fastest spells to cast, so imagine trying to do it for spells with long animation times. Just let the rare clips unlock through natural gameplay, and focus on other categories to complete your voice collection.
+
+***
+
 **SKILLS, TALENTS, AND SPECIALTIES**
 
 This is a pretty big section to cover, and it may be intimidating at first. Don’t worry too much about it at first. Discovering all of this was what hooked me to the game in the first place. There’s enough here to keep you plenty busy with pure gameplay, rather than just sitting through some long drawn-out narrative that you wished would end. You don’t have to understand all of the nitty gritty details right from the get-go. Just farm SP, dump them into skills, and watch your characters improve. If you’re stuck on something, come back here for a review.
