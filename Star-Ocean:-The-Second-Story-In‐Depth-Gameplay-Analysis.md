@@ -158,7 +158,7 @@ Now that you understand Affinity, I can dive into how the Voice Collection works
 3. Leveling up
 4. Beginning a battle
 5. Finishing a battle
-6. Fleeing a battle
+6. Fleeing a battle (only unlocks for the party members in the first two slots of your active battle party. Swap around characters frequently if you're farming flees)
 7. Near death
 8. Death
 9. Ally death
