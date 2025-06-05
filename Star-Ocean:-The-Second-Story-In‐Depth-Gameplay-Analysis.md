@@ -177,16 +177,16 @@ One thing I want to mention for this particular Specialty is that some food item
 
 There are two ways to earn SP: leveling up in battle, and unlocking Talents. Battle levels are intuitive enough, but Talents are not. For a character to be able to make anything, they need to have the natural ability for it first. Otherwise your characters are going to be making junk or failing at skills like music and calling a bird all the time, which is a waste of items and money. For music, the song will sound off-key and the effect will not work properly. You can check a character’s unlocked Talents by going into the Skills menu and hitting Triangle two times. These are the list of Talents available in the game, and which Specialty skills are tied to a given Talent to unlock them:
 
-•	Originality: Customize and Metalwork
-•	Dexterity: discover through Metalwork, Compounding, or Machinery. It is also be used through Pickpocketing, but the Talent cannot be discovered this way
-•	Writing Ability: Authoring
-•	Pitch: Musical Talent
-•	Sixth Sense: Scout (Rena and Opera can never learn this Talent)
-•	Sense of Taste: Cooking
-•	Sense of Design: Art and Machinery (Ashton can never learn this Talent)
-•	Sense of Rhythm: Musical Talent
-•	Love of Animals: Familiar (Opera can never learn this Talent; Celine must start with this, or she will never learn it)
-•	The Blessing of Manna: tied to Alchemy, but is the only Talent that cannot be unlocked. Only the magic users Rena, Celine, Leon and Noel have this Talent by default
+* Originality: Customize and Metalwork
+* Dexterity: discover through Metalwork, Compounding, or Machinery. It is also be used through Pickpocketing, but the Talent cannot be discovered this way
+* Writing Ability: Authoring
+* Pitch: Musical Talent
+* Sixth Sense: Scout (Rena and Opera can never learn this Talent)
+* Sense of Taste: Cooking
+* Sense of Design: Art and Machinery (Ashton can never learn this Talent)
+* Sense of Rhythm: Musical Talent
+* Love of Animals: Familiar (Opera can never learn this Talent; Celine must start with this, or she will never learn it)
+* The Blessing of Manna: tied to Alchemy, but is the only Talent that cannot be unlocked. Only the magic users Rena, Celine, Leon and Noel have this Talent by default
 
 Not everyone can make everything – some characters are more talented in certain fields while horrible in others. This can usually be discerned by a character’s personality and mannerisms throughout the story. For instance, Claude’s default Talents allow him to be good at Metalwork and Machinery, but bad at Cooking and Scout. Rena can be considered an antithesis to Claude, being good at Cooking but not at Art or Machinery. However, if you have Claude making an item in Cooking and he unlocks the Sense of Taste Talent, that’s 100 free SP for you right there. You might’ve also noticed that Opera cannot learn two Talents whatsoever, making her Talents pool the worst of the cast.
 
