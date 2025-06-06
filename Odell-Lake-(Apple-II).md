@@ -12,6 +12,16 @@ Any additional info or correction can be sent to me in a DM to my [RA account](h
 |**SHALLOW ESCAPE**|S|Your fish flees to shallow water.
 |**DEEP ESCAPE**|D|Your fish flees to deeper water.
 ***
+# Fish Index
+[Blueback Salmon](#blueback-salmon)<br>
+[Chub](#chub)<br>
+[Dolly Varden](#dolly-varden)<br>
+[Mackinaw Trout](#mackinaw-trout)<br>
+[Rainbow Trout](#rainbow-trout)<br>
+[Whitefish](#whitefish)<br>
+
+***
+# Blueback Salmon
 ![Blueback Salmon](https://github.com/RetroAchievements/guides/assets/75223986/8311981d-49e3-413a-8039-ce4e454117ff)
 |Animal/Algae|Best Action|Note|
 |:--|:--|:--|
@@ -27,6 +37,7 @@ Any additional info or correction can be sent to me in a DM to my [RA account](h
 |![Rainbow Trout](https://github.com/RetroAchievements/guides/assets/75223986/6c28fd8e-d1d3-4232-b764-c076302388b0)|I
 |![Whitefish](https://github.com/RetroAchievements/guides/assets/75223986/3ed6cb26-5ff9-4ecf-8469-414edda6e713)|I
 ***
+# Chub
 ![Chub](https://github.com/RetroAchievements/guides/assets/75223986/4072b331-3a23-4806-a049-223d86fe8c78)
 |Animal/Algae|Best Action|Note|
 |:--|:--|:--|
@@ -42,6 +53,7 @@ Any additional info or correction can be sent to me in a DM to my [RA account](h
 |![Rainbow Trout](https://github.com/RetroAchievements/guides/assets/75223986/6c28fd8e-d1d3-4232-b764-c076302388b0)|I
 |![Whitefish](https://github.com/RetroAchievements/guides/assets/75223986/3ed6cb26-5ff9-4ecf-8469-414edda6e713)|I
 ***
+# Dolly Varden
 ![Dolly Varden](https://github.com/RetroAchievements/guides/assets/75223986/807e2ec7-f0df-4bcf-ba5a-6a420f03071a)
 |Animal/Algae|Best Action|Note|
 |:--|:--|:--|
@@ -57,6 +69,7 @@ Any additional info or correction can be sent to me in a DM to my [RA account](h
 |![Rainbow Trout](https://github.com/RetroAchievements/guides/assets/75223986/6c28fd8e-d1d3-4232-b764-c076302388b0)|E
 |![Whitefish](https://github.com/RetroAchievements/guides/assets/75223986/3ed6cb26-5ff9-4ecf-8469-414edda6e713)|E
 ***
+# Mackinaw Trout
 ![Mackinaw Trout](https://github.com/RetroAchievements/guides/assets/75223986/611ab1dc-1bcb-4b82-bb49-54dcca46e37e)
 |Animal/Algae|Best Action|Note|
 |:--|:--|:--|
@@ -72,6 +85,7 @@ Any additional info or correction can be sent to me in a DM to my [RA account](h
 |![Rainbow Trout](https://github.com/RetroAchievements/guides/assets/75223986/6c28fd8e-d1d3-4232-b764-c076302388b0)|E
 |![Whitefish](https://github.com/RetroAchievements/guides/assets/75223986/3ed6cb26-5ff9-4ecf-8469-414edda6e713)|E
 ***
+# Rainbow Trout
 ![Rainbow Trout](https://github.com/RetroAchievements/guides/assets/75223986/6c28fd8e-d1d3-4232-b764-c076302388b0)
 |Animal/Algae|Best Action|Note|
 |:--|:--|:--|
@@ -87,6 +101,7 @@ Any additional info or correction can be sent to me in a DM to my [RA account](h
 |![Otter](https://github.com/RetroAchievements/guides/assets/75223986/37cac1df-60e7-4fcb-b8e5-a5a7db5eea7b)|D
 |![Whitefish](https://github.com/RetroAchievements/guides/assets/75223986/3ed6cb26-5ff9-4ecf-8469-414edda6e713)|C
 ***
+# Whitefish
 ![Whitefish](https://github.com/RetroAchievements/guides/assets/75223986/3ed6cb26-5ff9-4ecf-8469-414edda6e713)
 |Animal/Algae|Best Action|Note|
 |:--|:--|:--|
