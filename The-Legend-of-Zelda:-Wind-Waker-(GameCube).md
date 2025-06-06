@@ -98,7 +98,7 @@ _Set sail from Outset Island with new friends._
 
 After rescuing Tetra, get the wooden shield from your house and then speak to the pirates to get on board.
 
- ![](https://media.retroachievements.org/Badge/500804.png) [Ninja Warrior I (10)](https://retroachievements.org/achievement/402935) (**Missable**)
+ ![](https://media.retroachievements.org/Badge/500804.png) [Ninja Warrior I (10)](https://retroachievements.org/achievement/402395) (**Missable**)
 
 _Complete Niko's obstacle course within 20 seconds._
 
