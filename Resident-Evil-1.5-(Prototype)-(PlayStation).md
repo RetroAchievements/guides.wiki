@@ -669,13 +669,13 @@ _Leon: Kill all the creatures in the Sewers_
  
 <details><summary>Spoilers</summary>There's a total of 17 creatures you must kill in the sewers. This includes:
 
--Two Zombies in the L Tunnel
--Four zombies in the Zombie Tunnel
--Four zombies in the L Tunnel 2
--Two Spiders in the Spider Tunnel
--Two Spiders in Spider Tunnel 2
--Two Spiders in the Alligator Pool
--One Spider in Spider Tunnel 2</details>
+- Two Zombies in the L Tunnel
+- Four zombies in the Zombie Tunnel
+- Four zombies in the L Tunnel 2
+- Two Spiders in the Spider Tunnel
+- Two Spiders in Spider Tunnel 2
+- Two Spiders in the Alligator Pool
+- One Spider in Spider Tunnel 2</details>
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/189132.png">
 
@@ -700,10 +700,10 @@ _Leon: Kill all the creatures in the Umbrella Laboratory_
  
 <details><summary>Spoilers</summary>There's a total of 5 creatures you must kill in the Umbrella Laboratory.
 
--Two gorillas in the Cell Cultivation Room after registering yourself in the computer in the Underground Sublevels's Server Room 
--One gorrila in the Left Corridor
--One gorrila in the Right Corridor
--One gorilla in the Laboratory Entrance</details>
+- Two gorillas in the Cell Cultivation Room after registering yourself in the computer in the Underground Sublevels's Server Room 
+- One gorrila in the Left Corridor
+- One gorrila in the Right Corridor
+- One gorilla in the Laboratory Entrance</details>
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/189130.png">
 
@@ -716,14 +716,14 @@ _Leon: Kill all the creatures in the Underground Sublevels_
 
 - One Man-Spider in B-2 Corridor
 - Two Man-Spiders in D-2 Corridor
-- Two Man-Spiders in F Monitor Room
+- Two Man-Spiders in F Monitor Room (flame)
 - One Gorilla in A-2 Entrance
 - Two Gorillas in B-3 Corridor
 - Two Gorillas in C-2 Corridor
 - Two Gorillas in C-2 Hangar
 - Five zombies in P4 Laboratory
-- Two zombies in flames in F B-2 Corridor
-- Four zombies in flames in F C-2 Corridor
+- Two zombies in B-2 Corridor (flame)
+- Four zombies in C-2 Corridor (flame)
 - G-Birkin</details>
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/189125.png">
@@ -780,7 +780,7 @@ _Elza: Kill all the creatures in the Factory_
 _Elza: Kill all the creatures in the Umbrella Laboratory_
 </pre></big>
  
-<details><summary>Spoilers</summary>There's a total of 5 creatures you must kill in the Factory.
+<details><summary>Spoilers</summary>There's a total of 5 creatures you must kill in the Umbrella Laboratory.
 
 - Two gorillas in the Cell Cultivation Room after registering yourself in the computer in the Underground Sublevels's Server Room 
 - One gorrila in the Left Corridor
@@ -798,13 +798,13 @@ _Elza: Kill all the creatures in the Underground Sublevels_
 
 - One Man-Spider in B-2 Corridor
 - Two Man-Spiders in D-2 Corridor
-- Two Man-Spiders in F Monitor Room
+- Two Man-Spiders in F Monitor Room (flame)
 - One Gorilla in A-2 Entrance
 - Two Gorillas in B-3 Corridor
 - Two Gorillas in C-2 Corridor
 - Five zombies in P4 Laboratory
-- Two zombies in flames in F B-2 Corridor
-- Four zombies in flames in F C-2 Corridor
+- Two zombies in F B-2 Corridor (flame)
+- Four zombies in F C-2 Corridor (flame)
 - G-Birkin</details>
 
 ### Challenges
