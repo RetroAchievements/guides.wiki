@@ -201,7 +201,7 @@ As this cheevo requires the Tingle Tuner, Wii U users will not be able to replic
 
 _Obtain the Grappling Hook._
 
-Weave through more of the caverns and you'll be outside once again. Climb up the collapsing walkway to locate Melia...trapped by the local enemies. Take them out (along with the special guest Moblin) and she'll give you the Grappling Hook she used to get up here.
+Weave through more of the caverns and you'll be outside once again. Climb up the collapsing walkway to locate Medli...trapped by the local enemies. Take them out (along with the special guest Moblin) and she'll give you the Grappling Hook she used to get up here.
 
  ![](https://media.retroachievements.org/Badge/500811.png) [Dragon's Hoard (5)](https://retroachievements.org/achievement/430465) 
 
