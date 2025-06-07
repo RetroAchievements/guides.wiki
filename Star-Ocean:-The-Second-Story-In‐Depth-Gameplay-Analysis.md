@@ -260,7 +260,7 @@ This is a Super Specialty that lets you produce 10 different items which let you
 * Forged Bills: sell for 5000 Fol each
 * Forged Checks: sell for 20,000 Fol each
 * Forged Documents: sell for 50,000 Fol each
-* Forged Medals: dramatically boosts a character’s EXP bar
+* Forged Medals: dramatically boosts a character’s EXP bar. Only works up to level 100
 * Lien: same as Fill-Up, but only produces one item
 * Life Insurance: receive 1000 Fol when used to resurrect a KO’ed party member
 * Second Ledger: 5% discount when making purchases
