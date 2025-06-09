@@ -26,7 +26,7 @@ This particular guide will also serve as a walkthrough to the entire set. Altern
 
 ## Hyrule Castle and Eastern Palace
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346989.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591831.png">
 
 <big><pre>
 [I'm Taking Zelda With Me (5)](https://retroachievements.org/achievement/313438)
@@ -44,7 +44,7 @@ While I will be providing directions, an EG map is available for reference [here
 Walk right until the screen transitions once, then keep walking upwards until you're one screen transition past the room with the three treasure chests, from there walk left until the screen transitions, you'll hear the music change, then keep walking upwards. You'll pass by Ganon (don't worry he can't hurt you), and when you leave the screen to the north of him you'll get the achievement. Make sure to stick around and watch the rainy credits, that's important for the next achievement.
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346990.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591832.png">
 
 <big><pre>
 [In the Rainy Dark World with Zelda (1)](https://retroachievements.org/achievement/313439)
@@ -54,7 +54,7 @@ _As Bunny Link, be joined by Zelda in the Dark World (Continuation of taking Zel
 If you've fully watched the credits, you can now soft reset. Load your existing save, which should now have a counter equal to the amount of times you used save and quit getting to the credits. The moment you load your save you should immediately get this achievement. Saving and quitting will make it so next time you load your save you'll be back to Zelda's cell, though feel free to explore the rainy Dark World a little first.
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346991.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591833.png">
 
 <big><pre>
 [No Light Source Needed (5)](https://retroachievements.org/achievement/313440)
@@ -67,7 +67,7 @@ Set up EG again like you did for the first achievement, and follow the same dire
 
 Before heading to Eastern Palace you'll need to pick up the Boomerang. You can also pick up the Lamp which will make navigating some of the rooms in there easier, there are no achievements you can lock yourself out of by getting more hearts so feel free to grab any pieces of heart or heart containers you want. 
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347002.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591847.png">
 
 <big><pre>
 [Eastern Palace Stalfos Spawning Room (5)](https://retroachievements.org/achievement/313451)
@@ -78,7 +78,7 @@ Walk around the edge of the room until you're directly above the pot in the midd
 
 If you do spawn more than two Stalfos after killing them you can head back to the room with the Big Chest in it, this will reset the room and allow you to try again.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347003.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591848.png">
 
 <big><pre>
 [Eastern Palace Big Key Skip (5)](https://retroachievements.org/achievement/313452)
@@ -90,7 +90,7 @@ Line yourself up so you're directly above the pot with anti-fairies circling aro
 The two pots slightly farther down in the room contain some hearts in case you're having trouble and need a health refill.
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347004.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591849.png">
 
 <big><pre>
 [Armos Knights go Boom(erang) (10)](https://retroachievements.org/achievement/313453)
@@ -103,7 +103,7 @@ When only a single Armos Knight is left, maneuver around it so you end up below 
 
 
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346992.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591834.png">
 
 <big><pre>
 [Spin Speed or Hook Speed (5)](https://retroachievements.org/achievement/313441)
@@ -116,7 +116,7 @@ The initial state where you can no longer swing your sword will be referred to a
 
 After you acquire the Hookshot you can also activate the spinspeed state by having the Hookshot equipped and pressing Y and A at the same time. Unlike the other spinspeed setup this allows you to keep your sword held out if you were holding B when you did it, which can be relevant for some glitches.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347016.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591861.png">
 
 <big><pre>
 [Speeding Through Locked Doors (5)](https://retroachievements.org/achievement/313465)
@@ -129,7 +129,7 @@ There's not really a specific time to do this achievement, you just need the Peg
 
 ## Death Mountain and the Tower of Hera
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346995.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591837.png">
 
 <big><pre>
 [Death Mountain Ascent (5)](https://retroachievements.org/achievement/313444)
@@ -158,7 +158,7 @@ _**Warning:** Entering the cave without having scrolled the camera enough can ca
 
 You may recognize this cave as the one where you can rescue the Old Man, do not do so, getting the Mirror will lock you out of the next achievement you'll be getting. He is however conveniently present in his home a little to the right, since you'll probably need a heal from the boulders that hit you while you were realigning the camera.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346996.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591838.png">
 
 <big><pre>
 [How'd Ya Get Here? (5)](https://retroachievements.org/achievement/313445)
@@ -177,7 +177,7 @@ While the camera is still at the bottom of the mountain, you are now just outsid
 
 After getting this achievement you can rescue the Old Man and pick up the Mirror, you'll want it for some achievements later. It'll also allow you to save and quit and keep your current progress, as it unlocks the Old Man's Cave as a starting location.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346997.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591839.png">
 
 <big><pre>
 [Goin' Out of Bounds (2)](https://retroachievements.org/achievement/313446)
@@ -189,7 +189,7 @@ After acquiring the Big Key, from the entrance of the Tower go up a single floor
 If instead you want to explore a bit, you might want to consult the EG map [here](https://alttp-wiki.net/index.php/EG_Map). So long as you picked up the Mirror you should always be able to go back to the Tower of Hera by using it if you get stuck.
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346998.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591840.png">
 
 <big><pre>
 [Tower of Hera Bomb Jump (5)](https://retroachievements.org/achievement/313447)
@@ -204,14 +204,14 @@ An alternative setup instead involves placing the bomb while facing downward, an
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346999.png">|[There's a Reason You're Called "Troll-dorm"](https://retroachievements.org/achievement/313448)|_In Tower of Hera, jump down and get knocked back onto the platform again_|2
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347000.png">|[A Dashing Victory](https://retroachievements.org/achievement/313449)|_Kill Moldorm in Tower of Hera only by dashing (No Y or B Buttons) and obtain Heart Container [Leave Room to try Again]_|5
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591841.png">|[There's a Reason You're Called "Troll-dorm"](https://retroachievements.org/achievement/313448)|_In Tower of Hera, jump down and get knocked back onto the platform again_|2
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591842.png">|[A Dashing Victory](https://retroachievements.org/achievement/313449)|_Kill Moldorm in Tower of Hera only by dashing (No Y or B Buttons) and obtain Heart Container [Leave Room to try Again]_|5
 
 Both of these are pretty similar, for the first one you'll want to jump off the ledge with your sword held out, then end up jumping into Moldorm's head. Because Link has his sword out when you do so, he should get bounced back to the platform you were on instead if you time it right. It can be a little annoying to get Moldorm into position for this, since he stops moving if he's too far off screen.
 
 For the second achievement, Link can partially pass through Moldorm while dashing. Moldorm's movement pattern is a few seconds of random movement, followed by a few seconds of moving directly towards Link, keeping track of its current movement pattern can be very helpful. If you're having a hard time doing this with the starting sword you can come back here with the Tempered or Golden Sword, which will reduce the amount of successful dash hits you need to 3 or 2 respectively.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347007.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591852.png">
 
 <big><pre>
 [This Dam Chest (5)](https://retroachievements.org/achievement/313456)
@@ -221,7 +221,7 @@ _In the Dam, Open the Chest and Pull the Switch in the Same Visit_
 
 This achievement requires the Mirror or Hookshot, I will be describing the Mirror method here. Have the Mirror as your active item, and attempt to use it while one of the pushable blocks is moving. This should delete the block you just pushed. Using this create a path that allows you to both open the chest and pull the switch in the Dam in a single visit.
  
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346993.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591835.png">
 
 <big><pre>
 [Fake Flippers (5)](https://retroachievements.org/achievement/313442)
@@ -233,7 +233,7 @@ One screen transition left of the southeastern edge of the Lake, take note of th
 
 _**Warning:** Getting hit while in the Fake Flipper state will cause a softlock._
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/346994.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591836.png">
 
 <big><pre>
 [Water Walking (5)](https://retroachievements.org/achievement/313443)
@@ -248,7 +248,7 @@ While you're in the area you'll want to pick up the Flippers if you can afford t
 
 ## Welcome to the Dark World
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347001.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591846.png">
 
 <big><pre>
 [Dark Death Mountain Descent [AKA Funny Autowalk Thing] (5)](https://retroachievements.org/achievement/313450)
@@ -267,8 +267,8 @@ If you head right from here you'll end up at the Dark Graveyard, from which you 
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
-|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347006.png">|[No Gloves Needed](https://retroachievements.org/achievement/313455)|_Have the Froggy Blacksmith Follow you, without having the Titan's Mitts_|10
-|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347015.png">|[The Out of Order Sword(er)](https://retroachievements.org/achievement/313464)|_Obtain the Tempered Sword without pulling the Master Sword from its Pedestal_|5
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591851.png">|[No Gloves Needed](https://retroachievements.org/achievement/313455)|_Have the Froggy Blacksmith Follow you, without having the Titan's Mitts_|10
+|<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591860.png">|[The Out of Order Sword(er)](https://retroachievements.org/achievement/313464)|_Obtain the Tempered Sword without pulling the Master Sword from its Pedestal_|5
 
 
 
@@ -306,7 +306,7 @@ Another glitch that can be used to do this is described [here](https://alttp-wik
 
 You will want to make a quick detour to pick up the Flute and free the bird to enable fast travel and so you can perform a similar glitch without needing to take a death.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347018.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591863.png">
 
 <big><pre>
 [Fake Flute (5)](https://retroachievements.org/achievement/313467)
@@ -317,7 +317,7 @@ Purchase some blue potion. You can now bring up the fake flute by consuming your
 
 If you want examples of effects other potions and different types of screen transitions can have check [here](http://alttp.mymm1.com/wiki/Yuzuhara%27s_Bottle_Adventure).
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347020.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591865.png">
 
 <big><pre>
 [But ... the Door Was Still Sealed! (10)](https://retroachievements.org/achievement/313469)
@@ -337,7 +337,7 @@ If you're unsure about having the positioning right, note that it can still be m
 
 While you're here you should just pick up the Gold Sword and Silver Arrows, while you will not be using the arrows for Ganon they will make some other things you'll be doing easier.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347017.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591862.png">
 
 <big><pre>
 [Sneaking in to Agahnim's Tower (5)](https://retroachievements.org/achievement/313466)
@@ -346,7 +346,7 @@ _Enter Agahnim's Tower without destroying the Barrier that normally blocks the w
 
 Get to the top of Hyrule Castle use the Cape and walk through the barrier.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/578755.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591869.png">
 
 <big><pre>
 [Dinosaur Jump (5)](https://retroachievements.org/achievement/511477)
@@ -363,7 +363,7 @@ Proceed through the Palace of Darkness as you normally would (including picking 
 From there, just place a bomb, wait for it explode and send you flying upwards, and as Link is flying hold right to get onto the ledge and get the achievement.
 
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/578756.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591870.png">
 
 <big><pre>
 [Hammeryump (5)](https://retroachievements.org/achievement/511478)
@@ -386,9 +386,9 @@ As Link goes flying, hold up and you should be able to walk through the barrier 
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
-| <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347009.png"> | [What a Sequence Break](https://retroachievements.org/achievement/313458)  | _Obtain a Dungeon Item while still in a different dungeon_ | 5  |
-| <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347010.png"> | [Locked Doors are No Issue](https://retroachievements.org/achievement/313459)  | _Use a Key while in a Cave State, to effectively have infinite small keys_ | 5  |
-| <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347008.png"> | [This is the Dark World ... Right?](https://retroachievements.org/achievement/313457)  | _Find a way into the Fake Dark World_ | 5  |
+| <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591854.png"> | [What a Sequence Break](https://retroachievements.org/achievement/313458)  | _Obtain a Dungeon Item while still in a different dungeon_ | 5  |
+| <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591855.png"> | [Locked Doors are No Issue](https://retroachievements.org/achievement/313459)  | _Use a Key while in a Cave State, to effectively have infinite small keys_ | 5  |
+| <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591853.png"> | [This is the Dark World ... Right?](https://retroachievements.org/achievement/313457)  | _Find a way into the Fake Dark World_ | 5  |
 
 Go to the cave underneath the blacksmith's shop in Kakariko Village, in here jump off the ledge and Save and Quit to arm EG. Now get back to cave, just be careful to not dash into the wall or take damage while you do so. Once you're in the cave, dash into one of the walls on the upper part of the cave (i.e the part right when you enter), this will cause Link to bonk and should cause him to disappear underneath the terrain.
 
@@ -400,7 +400,7 @@ As a reminder an EG map is available [here](https://alttp-wiki.net/index.php/EG_
 
 Now you're in EG, move left until the screen transition, then take two screen transitions upwards. This should have taken you to the central room in Misery Mire, and you can jump off a ledge to get back in bounds here. After doing so open any locked door, grab the big chest, and walk out of the dungeon through its normal exit and you'll earn these three achievements. You'll also get the Cane of Somaria which you'll need for the next achievements.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347014.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591859.png">
 
 <big><pre>
 [Downgraded (5)](https://retroachievements.org/achievement/313463)
@@ -409,7 +409,7 @@ _While owning either Tempered or Golden Sword, pull the Master Sword from its Pe
 
 Get the final pendant(s) you're missing, if you're still outside of Misery Mire from the previous achievement, you should be able to use your Mirror to get in there. You'll want to pick up the Power Glove while in Desert Palace for easier access to the Dark World, then head to Tower of Hera if you did not get [A Dashing Victory](https://retroachievements.org/achievement/313449) earlier. After getting your final pendant, save and quit the game, then load your save and pull the Master Sword out of its pedestal to get this achievement. Afterwards reset the game and reload your save so you get your Gold Sword back, you still need it for an achievement later.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347005.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591850.png">
 
 <big><pre>
 [Fake Powder (5)](https://retroachievements.org/achievement/313454)
@@ -420,7 +420,7 @@ You'll need the Mushroom, the Cane of Somaria and a completely empty magic bar b
 
 Move up to the Magic Bat's pedestal with the Cane of Somaria equipped, attempt to use it, and immediately after dismissing the message box that says you don't have enough magic, open the menu and switch to your mushroom. If done correctly this will cause Link to use magic powder and will trigger the magic bat.
 
- <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347011.png">    
+ <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591856.png">    
 
 <big><pre>
 [Big Key in Skull Woods (5)](https://retroachievements.org/achievement/313460)
@@ -435,7 +435,7 @@ Tap up again, pick up your Somaria block, then tap down again and Link should no
 
 Note that if you did not get the Big Key you'll need to reset the game to try again.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347012.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591857.png">
 
 <big><pre>
 [Skull Woods Bomb Jump (5)](https://retroachievements.org/achievement/313461)
@@ -444,7 +444,7 @@ _Open the Big Chest in Skull Woods without pulling the switch that opens the wal
 
 This is basically the same setup as it was in Tower of Hera, and all the same tricks apply here. As a reminder you can either use a saved up spin to help position yourself as close to the edge as possible, or get yourself bonked into the explosion to create a little more leeway. I'd recommend learning the spin setup because it will be helpful for the Ice Palace Bomb Jump later.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347013.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591858.png">
 
 <big><pre>
 [Poke the Big Moth (5)](https://retroachievements.org/achievement/313462)
@@ -459,7 +459,7 @@ Also tempting as it may be to use your Cape, using any of your items will invali
 
 While you're in the area you should head down to Thieves Town and pick up the Titan's Mitts, you'll need them to get into Ice Palace.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347021.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591866.png">
 
 <big><pre>
 [Two For One (5)](https://retroachievements.org/achievement/313470)
@@ -471,7 +471,7 @@ This is in the room you fall into after the first floor hole you bomb open.
 Get rid of the pot above you and cause the upper Stalfos Knight to become active, just ignore it though. Instead lift up a pot in the lower part of the room and trigger the lower Stalfos Knight, throw your pot at it or just hit it with your sword from below so that it gets knocked upwards into the central part of the room, then place a bomb just below where it collapsed. When the bomb blows up it should take out both of them, even though only one of them has collapsed.
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347022.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591867.png">
 
 <big><pre>
 [Ice Palace Bomb Jump [IPBJ] (10)](https://retroachievements.org/achievement/313471)
@@ -483,7 +483,7 @@ This is two rooms after the previous achievement.
 Line yourself up against the north wall, face right then use the spin attack setup to get as close to the edge of the pit as possible without Link being pulled into it. Pull out your sword again, place a bomb, then move downward until there's a one pixel gap between Link's sword and the bomb. The achievement badge has the correct setup pictured. If done correctly the bomb should knock you diagonally across the pit and earn you the achievement.
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347023.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591868.png">
 
 <big><pre>
 [Break the Ice (10)](https://retroachievements.org/achievement/313472)
@@ -498,7 +498,7 @@ I personally find the Cane of Somaria method easiest to perform, but experiment 
 
 Example gifs and more detailed explanations can be found [here](http://alttp.mymm1.com/wiki/Fire_Rod_double).
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/347019.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/591864.png">
 
 <big><pre>
 [Silver Arrows Can't Save You Now! (10)](https://retroachievements.org/achievement/313468)
