@@ -27,7 +27,7 @@
 Starting off, you will earn one achievement for each set of 5 levels completed.
 
 <div style="background-color: #f0f0f0; padding: 10px;">
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579234.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/595462.png">
 
 <big><pre>
 [The Journey Begins (1)](https://retroachievements.org/achievement/512060)
@@ -35,35 +35,35 @@ _Complete Level 01_
 </pre></big>
 </div>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579235.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/595463.png">
 
 <big><pre>
 [Bouncing Off the Walls (4)](https://retroachievements.org/achievement/512061)
 _Complete Level 05_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579236.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/595464.png">
 
 <big><pre>
 [Need Some Help? (5)](https://retroachievements.org/achievement/512062)
 _Complete Level 10_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579237.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/595465.png">
 
 <big><pre>
 [It's Chilly In Here (5)](https://retroachievements.org/achievement/512063)
 _Complete Level 15_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579238.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/595466.png">
 
 <big><pre>
 [Lots of Moving Parts (5)](https://retroachievements.org/achievement/512064)
 _Complete Level 20_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579239.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/595467.png">
 
 <big><pre>
 [Let's Go Home (5)](https://retroachievements.org/achievement/512065)
@@ -101,7 +101,7 @@ _Beat Tower 3 (Levels 21-25) without dying_
 > [!IMPORTANT]
 > _**First Try!** requires you to start a run from the title screen because the game remembers how many times you've died even on successive runs._
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579243.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/595468.png">
 
 <big><pre>
 [First Try! (25)](https://retroachievements.org/achievement/512069)
