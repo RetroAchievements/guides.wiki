@@ -2,6 +2,8 @@
 
 Guide by Paradise1
 
+**NOTE: This set is likely to be unmerged in the not-too-distant future.**
+
 # 1) Synopsis / Table of Contents
 
 |                                        |                                                                       |
@@ -50,13 +52,16 @@ Guide by Paradise1
 
 # 2) Introduction
 
-Pokemon Red and Blue Version are the Western releases of the first entries in the long-running Pokemon series. Originally released as Pokemon Red and Green in Japan in 1996, an updated version named [Pokemon Blue](https://retroachievements.org/game/16371) was localized and released in the West in 1998 as the Red and Blue Versions we all know. Despite releasing very late into the Game Boy's lifespan, the games were a smash success, selling over 31 million copies worldwide (to this day, still the best-selling Pokemon games)! They were followed with an anime, a trading card game, and an unbelievable amount of merchandise, launching a multimedia empire that would grow to be the [highest-grossing of all time](https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises).
+[Pokemon Red and Blue Version](https://retroachievements.org/game/724) are the Western releases of the first entries in the long-running Pokemon series. Originally released as Pokemon Red and Green in Japan in 1996, an updated version named [Pokemon Blue](https://retroachievements.org/game/16371) was localized and released in the West in 1998 as the Red and Blue Versions we all know. Despite releasing very late into the Game Boy's lifespan, the games were a smash success, selling over 31 million copies worldwide (to this day, still the best-selling Pokemon games)! They were followed with an anime, a trading card game, and an unbelievable amount of merchandise, launching a multimedia empire that would grow to be the [highest-grossing of all time](https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises).
 
 Generation 1, as it's known, is beloved by fans for its relatively simple mechanics and classic Pokemon designs. The games hold up decently well today, although various QoL and balance changes made over the years mean that [FireRed](https://retroachievements.org/game/515) and [LeafGreen](https://retroachievements.org/game/788) may be a better experience if you've never played a Pokemon game before. Still, the games are by no means unplayable, and some even find that the *unique* mechanics of Generation 1 actually enhance the experience. In fact, this generation has a thriving competitive scene filled with players who love exploring the idiosyncrasies of the Generation 1 battle system.
 
 This set, developed by Blazekickn and dude1286, is quite comprehensive, covering story progression, picking up items, defeating trainers, and, of course, catching 'em all! There are a few frustrating and grindy achievements, but with fast-forward (which I highly recommend) it's honestly not too bad. This was the first set I ever mastered, and I feel like it strikes a good balance difficulty-wise.
 
 This guide doesn't have a beat-by-beat walkthrough, but I've linked a few excellent ones in the [Useful Resources](#useful-resources) section if you'd like. I would also recommend checking out the [Achievement Set Tips](#achievement-set-tips) section for some pointers on the set as a whole. After that, feel free to either read through the [General Information](#3-general-information) section for some in-depth tips, or head straight to the [Walkthrough](#4-walkthrough) to begin the game. As always, feel free to message me with any suggestions or corrections!
+
+
+**NOTE: This set is likely to be unmerged in the not-too-distant future. Specific details on the unmerge process will probably be given as we get closer. Hopefully they'll be able to unmerge the sets without players losing progress, but if you're worried about that, it may be prudent to wait until after the unmerge process is complete to tackle this set.**
 
 ## Style Notes
 
@@ -137,6 +142,9 @@ This section will pick up where that video left off and explain some intermediat
 ---
 
 ## Red or Blue?
+
+
+**NOTE: This set is likely to be unmerged in the not-too-distant future. As the unmerge approaches, it's probably a good idea to go with whatever version the current set is keeping (as of writing, that's still up in the air).**
 
 * Although this set is doable in either version, Blue has a few quirks that make it slightly better in my opinion.
 * The Game Corner prizes are slightly different in each version, and for whatever reason, buying all Pokemon (required for an achievement) costs about 5000 coins less in Blue than in Red (15670 vs 20179, to be precise).
