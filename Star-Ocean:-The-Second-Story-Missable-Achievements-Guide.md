@@ -153,6 +153,10 @@ This is an incredibly powerful sword for Claude that you can craft on Disc 1 to 
 
 To acquire Mithril, level up the Radar skill one at a time and check your inventory for a new item. Mithril is part of the skill’s item pool, which is very broken if you have the patience to manipulate it. If you don’t get one, reset and try again. I suggest using one level of Radar for multiple characters rather than trying to do it one at a time. As long as you have the Sharp Edge, you can save getting Mithril and forging the weapon for later in Disc 2. I still recommend doing all of this in Disc 1 however – you can see how the game’s item creation system can get utterly busted like this.
 
+The item pool for Radar is as follows:
+
+Aquaberry x5, Blackberry x5, Blueberry x5, Cook From The Heart, Cure Stone, Feet Symbol, Frog, Healing Ring, Mental Ring, Mithril, Moonite, Orichalcum, Peep Half, Spectacles, Stardust Ring
+
 Here are the requisite skills you’ll need - three for unlocking Customize, one for getting the Mithril, and one for reducing the overall SP cost.
 
 * Perseverance: Sensibility 2 in Herlie and Hilton, 1600 Fol
