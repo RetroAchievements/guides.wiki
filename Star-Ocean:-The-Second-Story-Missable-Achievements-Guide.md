@@ -303,7 +303,7 @@ AND
 
 **Cause a disastrous event in Field of Power but fail to escape from it**
 
-These two are oddities in the set because they’re missable, but not marked as so. There are certain battles in Field of Power involving large apes slowly making their way from the left side of the arena to a lever on the right side. Allow them to reach the lever in each battle to cause some permanent changes to the dungeon's layout. The best way to do this is to set everyone to "Do nothing!" in the Strategy menu.
+These two are oddities in the set because they’re missable, but not marked as so. They're mutually exclusive to each other, so if you do one, you need to reset to do the other. After reaching the Field of Power's summit, fighting the boss and doing the story sequence there, go back down three screens until you're at the area with the four entrances and a ladder. There is a platform nearby indicated by the red circle in [this screenshot](https://drive.google.com/file/d/1iHVSIrk5okpnBYHrd5QejzPGoJit7Z6G) where you can initiate a cutscene of your protagonist being able to yell, which causes an avalanche. For **Action and Fast Reaction**, quickly run to the cavern on the right to escape the avalanche. For **When Enjoyment Turns to Disaster**, just let the avalanche sweep you away to the mountain's entrance. This was implemented as a workaround in case you got stuck due to failing to prevent the apes from pulling the levers in those special battles, which changes the dungeon's layout and could softlock you otherwise.
 
 ***
 
