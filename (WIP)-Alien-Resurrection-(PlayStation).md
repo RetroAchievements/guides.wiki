@@ -233,7 +233,7 @@ Collect all Items in "Quarantine and R&D" [One Session]</pre>
 | #25 Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-13-22-49-37](https://github.com/user-attachments/assets/89e68bea-85d6-4a67-8343-ac7d067d6626) |
 | #26 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-13-22-51-15](https://github.com/user-attachments/assets/f14f9f90-7726-44e7-bc33-83171c5243af) |
 | #27, #28, #29 Pulse Rifle Clip, Shotgun Shells, Small Medikit | ![Alien Resurrection (USA) 2025-05-13-22-57-09](https://github.com/user-attachments/assets/ae3f75a9-25e9-435f-93c9-f86513e5b89e) |
-| #30 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-13-23-00-13](https://github.com/user-attachments/assets/eb6e5681-e371-444b-a8be-270410b8684f) |
+| #30 Portable Autodoc Unit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/eb6e5681-e371-444b-a8be-270410b8684f) |
 | #31, #32 Shotgun Shells (x2) | ![Alien Resurrection (USA) 2025-05-13-23-02-45](https://github.com/user-attachments/assets/a5311b09-e082-4f11-9061-4329245a46eb) |
 | #33 Small Medikit | ![Alien Resurrection (USA) 2025-05-13-23-02-51](https://github.com/user-attachments/assets/daca88b6-c8d8-4b7d-80e1-19f98140a2b0) |
 | #34, #35 Medium Medikit, Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-14-01-02-17](https://github.com/user-attachments/assets/1e3827a8-1451-4118-b33a-bbded88e9023) |
@@ -257,23 +257,75 @@ Collect all Items in "Quarantine and R&D" [One Session]</pre>
 | #58 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-14-01-27-59](https://github.com/user-attachments/assets/b546dd6f-288b-4357-849a-4ab945119f90) |
 | #59, #60, #61, #62 Flamethrower, Flamethrower Canister (x2), Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-14-01-30-29](https://github.com/user-attachments/assets/4310d62e-5ea6-4f3a-a866-7e02a4b19cc7) |
 | #63 Pulse Rifle Clip | ![Alien Resurrection (USA) 2025-05-14-17-59-13](https://github.com/user-attachments/assets/b7b3424b-42c7-4b56-9d55-baa1ab672606) |
-| #64 Shotgun Shells | ![Alien Resurrection (USA) 2025-05-14-17-59-22](https://github.com/user-attachments/assets/9e9f87e1-ab20-4ae9-b358-59faea7c47b7) |
-| #65, #66, #67 Shotgun Shells, Flamethrower Canister (x2) | ![Alien Resurrection (USA) 2025-05-14-18-06-41](https://github.com/user-attachments/assets/906719a3-b592-4534-8718-607d33cb7c75) |
-| #68 Flamethrower | ![Alien Resurrection (USA) 2025-05-14-18-07-24](https://github.com/user-attachments/assets/8a1ac296-a9b1-4a25-9c06-9b0e5d59e905) |
-| #69 Flamethrower Canister | ![Alien Resurrection (USA) 2025-05-14-18-09-19](https://github.com/user-attachments/assets/a98dd7d3-0de7-4557-91c5-c57ca4928ded) |
+| #64 Shotgun Shells | ![Alien Resurrection](https://github.com/user-attachments/assets/9e9f87e1-ab20-4ae9-b358-59faea7c47b7) |
+| #65, #66, #67 Shotgun Shells, Flamethrower Canister (x2) | ![Alien Resurrection](https://github.com/user-attachments/assets/906719a3-b592-4534-8718-607d33cb7c75) |
+| #68 Flamethrower | ![Alien Resurrection](https://github.com/user-attachments/assets/8a1ac296-a9b1-4a25-9c06-9b0e5d59e905) |
+| #69 Flamethrower Canister | ![Alien Resurrection](https://github.com/user-attachments/assets/a98dd7d3-0de7-4557-91c5-c57ca4928ded) |
 | #70 Small Medikit |![Alien Resurrection (USA) 2025-05-14-18-09-26](https://github.com/user-attachments/assets/6f528449-e520-41d7-b73d-6584eb9dce6a) |
 | #71, #72 Pulse Rifle Clip (x2) |![Alien Resurrection (USA) 2025-05-14-18-09-58](https://github.com/user-attachments/assets/d4b492c5-4387-4399-9ea8-4e82cc65ccd6) |
-| #73 Small Medikit | ![Alien Resurrection (USA) 2025-05-14-18-11-15](https://github.com/user-attachments/assets/56d4a8fa-c206-448c-8b6f-91e80541bfd3) |
-| #74 Pulse Rifle | ![Alien Resurrection (USA) 2025-05-14-18-11-27](https://github.com/user-attachments/assets/5ff7210e-8d94-47c8-8fbb-e97d06b2caac) |
+| #73 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/56d4a8fa-c206-448c-8b6f-91e80541bfd3) |
+| #74 Pulse Rifle | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/5ff7210e-8d94-47c8-8fbb-e97d06b2caac) |
 | #75 Large Medikit | ![GET BETTER IMAGE](https://github.com/user-attachments/assets/b0bcdad5-d09c-4c69-b54b-bd3bfa543b83) |
-| #76 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-05-14-18-14-48](https://github.com/user-attachments/assets/93f9a80c-a8ad-4dd7-a31a-521a521fa3e3) |
+| #76 Portable Autodoc Unit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/93f9a80c-a8ad-4dd7-a31a-521a521fa3e3) |
 
-</details> 
-
+</details>
 
 ---
 
+### Military Systems Complex
 
+<figure>
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384263.png">
+<pre><b><a href="https://retroachievements.org/achievement/339737">Military Systems Complex Collector</a></b>
+Collect all Items in "Military System Complex" [One Session]</pre>
+</figure>
+
+| Items           | Total Items |
+| --------------- | ----------- |
+| Small Medikit   |  |
+
+<details><summary>Visual Guide</summary>
+
+| # | Screenshot |
+| --- | --- | 
+| #1 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f1735aa3-8154-41cc-9cbb-22ef8294aee2) |
+| #2 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f557d4e9-bfd1-410d-8ce4-60ff6613258e) |
+| #3 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/c56726c6-f2b3-4e2e-b997-a8d7ba76f449) |
+| #4 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/6acb771e-dbff-4926-ba14-3194f105feea) |
+| #5 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f84ba845-025a-468b-8ebb-390bf8553639) |
+| #6, #7 Pulse Rifle Clip (x2) | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/9d00b26d-ca16-4569-9c57-1f1e85ee542a) |
+| #8 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a0a19639-ec46-4bbf-8133-3db014dbd2a8) |
+| #9, #10 Shotgun, Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/5422b13c-6a49-4351-99ea-5e202a47a353) |
+| #11 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/d5cf06f7-dccb-4cf0-9f4b-8ab5f4b0c1e3) |
+| #12 Portable Autodoc Unit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/6005cd20-dc04-4959-bcec-6de4b5e9dcb4) |
+| #13 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a6f13136-28ff-4d78-9b4c-e7215e8f3943) |
+| #14, #15 Pulse Rifle Clip, Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/86210f37-cfdc-4b62-b707-4cd654b58d34) |
+| #16 Portable Autodoc Unit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/851fc062-7e23-4b4f-8a3b-3fba97692de1) |
+| #17, #18, #19 Pulse Rifle Clip (x2), Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/cc039386-be89-4e48-896f-f51865b67da4) |
+| #21 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/634aff05-dc96-49db-a375-b9dc396ca281) |
+| #22 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/fc597c6d-226e-4d3e-95e6-a5e9d7eadee3) |
+| #23 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/1ef06276-117f-4aab-b221-2c0ff29fa6c7) |
+| #24 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/6f0422cd-2241-4417-bfd4-5d7c369b6a0c) |
+| #25 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ea999a96-65a2-410d-b641-e575fff44b88) |
+| #26 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ada54984-9163-40d7-a1b3-5a02663f0f81) |
+| #27 Medium Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/db2779dd-351b-4d77-bc0c-2d8ad68ccd12) |
+| #28 Grenade Launcher | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/04aaabf3-c050-421b-adb2-ab935c2a43bc) |
+| #29, #30 Portable Autodoc Unit, Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ddc475f9-2b47-411b-831a-ee105426496c) |
+| #31 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/380a8982-c9e3-4055-87fc-e387c750dc27) |
+
+
+
+
+</details>
+
+
+
+
+
+
+
+
+---
 
 # **Achievement List**
 
