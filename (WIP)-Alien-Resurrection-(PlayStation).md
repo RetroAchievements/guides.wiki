@@ -282,6 +282,10 @@ Collect all Items in "Military System Complex" [One Session]</pre>
 | #27 Grenade Launcher | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/04aaabf3-c050-421b-adb2-ab935c2a43bc) |
 | #28, #29 Portable Autodoc Unit, Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ddc475f9-2b47-411b-831a-ee105426496c) |
 | #30 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/380a8982-c9e3-4055-87fc-e387c750dc27) |
+| #31 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/bb39e8e8-d3d8-4480-8c83-20c94ba1e94f) |
+| #32 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/b41163e4-3139-4516-a458-a89ef80e0676) |
+| #33 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/40e72081-3c4a-4b00-8ec4-2c64cd04ba8f) |
+| #34, #35, #36, #37, #38 Pulse Rifle Clip (x2), Portable Autodoc Unit, Shotgun Shells, Large Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f686c8ee-7b07-4a9e-ac70-396e677435ff) |
 
 </details> 
 
