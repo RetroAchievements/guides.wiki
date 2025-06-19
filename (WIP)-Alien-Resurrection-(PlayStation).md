@@ -286,6 +286,25 @@ Collect all Items in "Military System Complex" [One Session]</pre>
 | #32 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/b41163e4-3139-4516-a458-a89ef80e0676) |
 | #33 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/40e72081-3c4a-4b00-8ec4-2c64cd04ba8f) |
 | #34, #35, #36, #37, #38 Pulse Rifle Clip (x2), Portable Autodoc Unit, Shotgun Shells, Large Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/f686c8ee-7b07-4a9e-ac70-396e677435ff) |
+| #39 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/2331656c-dfbf-4728-b135-836b4aa227fb) |
+| #40 Shotgun Shells | ![Alien Resurrection](https://github.com/user-attachments/assets/820c3ba1-5f8f-4838-9a12-acf1b5f87528) |
+| #41 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/e8ad3d47-8a9a-4693-a950-150dc60410c8) |
+| #42 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/a02f0b65-2e79-406a-9473-73a3c5ea23d9) |
+| #43 Medium Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/5ec553a0-746f-45e4-bcdb-9bc3920dfd10) |
+| #44, #45 Pulse Rifle Clip (x2) | ![Alien Resurrection](https://github.com/user-attachments/assets/64b3bd33-6107-484e-93e8-219a8352790d) |
+| #46 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/4bd677f5-4a2b-4202-95f3-80b9b510eeb5) |
+| #47, #48 Grenade Shells (x2) | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/5e7667d7-e641-430b-afbc-c3fad4a01d22) |
+| #49 Shotgun Shells | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/bf9bff03-50ea-4988-bda5-0ce1f44f4ada) |
+| #50 Medium Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/6df26087-13f2-4259-a9e4-357b8e5094b6) |
+| #52, #53, #54 Shotgun Shells, Pulse Rifle Clip (x2) | ![Alien Resurrection](https://github.com/user-attachments/assets/050327d6-5b88-4582-928f-2f354328ce08) |
+| #55 Medium Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/eae26736-f74f-42dc-8c8e-fa420d25242a) |
+| #56 Shotgun Shells| ![Alien Resurrection](https://github.com/user-attachments/assets/610a4f80-f508-46df-bba4-06cd7ff1e402) |
+| #57 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/3d452474-bc20-43bf-bf44-3b74e038e7bc) |
+| #58 Pulse Rifle Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/03a259b6-6779-4735-bfa4-fd9fc1b54649) |
+| #59, #60 Pulse Rifle Clip, Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/ae93cdf6-02e8-455b-ab85-b5a0fca3f63e) |
+| #61 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/68bd0424-49c3-4848-bb0b-226176e9786a) |
+| #62 Large Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/902ffdac-b531-4fd6-a0d0-fcc9d41d79db) |
+| #63 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/d3aeeab6-8966-4e82-959a-a8c2a05559c9) |
 
 </details> 
 
