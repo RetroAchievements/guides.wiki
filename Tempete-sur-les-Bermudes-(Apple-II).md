@@ -25,7 +25,7 @@ This map shows all 29 screens of the island and their connections. Straight arro
 
 ![Map of the Island](https://i.imgur.com/f82CH0H.png)
 
-# 3) Walkthrough
+# 4) Walkthrough
 
 [**Step 1: Starting the Game**](#step-1-starting-the-game)
 
@@ -226,7 +226,7 @@ And finally, this one is for dying near some plants. I'm not sure if there's a f
 _Get a game over by the plants_
 </pre></big>
 
-# 4) Bonus
+# 5) Bonus
 
 And that's it! For the sake of completeness I thought I'd include the original version of the map - this is what I made in my notes while going for the all screens achievement, and is what led to this guide existing in the first place.
 
