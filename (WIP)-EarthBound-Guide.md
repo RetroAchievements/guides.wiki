@@ -1,3 +1,4 @@
+
 # 1) Synopsis
 
 |   |   |
@@ -102,4 +103,62 @@ I don't really have many tips for this boss fight, it's pretty simple. If you ha
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
-| <img align="left" src="https://media.retroachievements.org/Badge/213620.png"> | Is This Legal?  | Claim Giant Step |5||
+| <img align="left" src="https://media.retroachievements.org/Badge/213620.png"> | Is This Legal?  | Face-off against the Onett Police Force and win |4||
+
+You'll get this automatically while progressing with the story. 
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423096.png"> | Nifty Presents for Ness  | Loot all gift boxes in Onett and Giant Step |5||
+
+[Onett Map](https://starmen.net/mother2/maps/onettday.png)
+[Giant Step Map](https://starmen.net/mother2/maps/giantstep.png)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213696.png"> | Ding-Ding! | Ring the Bell while riding your bike |1||
+
+In Twoson, there's a Bike Shop. Get a Bike, and while riding it press R.
+(You should return the Bike after this, it'll become useless very soon and will only use inventory space.)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213645.png"> | Caught Blue-handed | Get caught stealing from the Happy Happy Village food stand |5||
+
+Once you reach Happy-Happy Village, on the east side, there'll be a stand with bananas and eggs. Just get one and decide not to pay. After this, talk with the guy near the stand, you'll enter a battle, win and you'll get the achievement.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213646.png"> | Insane Killing Spree | Defeat at least eight Insane Cultists in a single battle |5||
+
+Insane Cultists sometimes will call for help. Try always having only one in combat with you, when another cultist joins the battle, kill one. Once the Insane Cultist H joins the battle, kill everyone and you'll get the achievement.
+
+
+
+---
+---
+
+### RARE DROP # 2
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209342.png"> | Insane Cultist's PSI Caramel  | Get a PSI Caramel from an Insane Cultist. |10||
+
+This Rare Drop is MISSABLE! Once you defeat the boss in Happy-Happy HQ, Isane Cultists will stop spawning!
+
+ Isane Cultists have a 1/128 chance of dropping a PSI Caramel. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+
+[Isane Cultist Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/InsaneCultist.png)
+
+---
+---
+
+BEFORE YOU CONTINUE! 
+There's 2 Gift Boxes inside Happy-Happy HQ, which are MISSABLE! Make sure to get them now!
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213660.png"> | Happiness is a Blue Gun | Tame Mr. Carpainter without using any PP |5||
+
+Buy the Sand Lot Bat from the Happy-Happy Village Store and equip it. If you need, buy some food to heal. As long as you have the Franklin Badge that Paula gave you, you should be good, as it will deflect all thunder-based attacks that Mr. Carpainter uses.
