@@ -2,6 +2,8 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
+|Darkwatch|[Full](https://github.com/RetroAchievements/guides/wiki/Darkwatch-(PlayStation-2))|[19111](https://retroachievements.org/game/19111)|
+|Darkwatch [Subset - Multiplayer Cooperative]|[Full](https://github.com/RetroAchievements/guides/wiki/Darkwatch-%5BSubset-%E2%80%90-Multiplayer-Cooperative%5D-(PlayStation-2))|[24401](https://retroachievements.org/game/24401)|
 |Dragon Quest VIII - Journey of the Cursed King|[Full](Dragon-Quest-VIII-%E2%80%90-Journey-of-the-Cursed-King)|[2721](https://retroachievements.org/game/2721)|
 |Ed, Edd, 'n Eddy: The Mis-Edventures|[Full](https://github.com/RetroAchievements/guides/wiki/Ed,-Edd,-'n-Eddy:-The-Mis-Edventures-(PlayStation-2))|[19195](https://retroachievements.org/game/19195)|
 |Firefighter F.D. 18|[Full](https://github.com/RetroAchievements/guides/wiki/Firefighter-F.D.-18-(Playstation-2))|[27515](https://retroachievements.org/game/27515)|
