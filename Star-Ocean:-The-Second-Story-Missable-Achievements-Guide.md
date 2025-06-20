@@ -381,7 +381,7 @@ AND
 
 **Defeat Indalecio without his limiter on Universe mode (without equipping the Algol, Chaos Mail or Bloody Armor)**
 
-These two have the same premise, with only the difficulty mode being the difference. You had to have seen the PA involving Filia way back in Clik during the story events in Disc 1. Next, you need to defeat Indalecio as intended and see the ending to be able to make a post-game save. Now backtrack to Central City and do a PA in the main building’s lobby involving Filia. After she vanishes, you will receive the Israfil’s Tear accessory, and will remove Indalecio’s limiter to make him much harder than his normal version. If you’re not getting this PA despite reaching the final save point, it’s because you didn’t defeat Indalecio normally.
+These two have the same premise, with only the difficulty mode being the difference. You had to have seen the PA involving Filia way back in Clik during the story events in Disc 1. Next, you need to reach the final save point in Fienal to activate a flag in the game's memory. Now backtrack to Central City and do a PA in the main building’s lobby involving Filia. After she vanishes, you will receive the Israfil’s Tear accessory for Rena and Celine, and will remove Indalecio’s limiter to make him much harder than his normal version.
 
 Even with fulfilling those requirements, you must avoid equipping the specified gear as well. The Algol is an overpowered shield for Precis and Chisato, capable of instantly killing any enemy who attacks the wearer. Chaos Mail has strong defense, while Bloody Armor makes you invincible at the cost of constantly draining the wearer’s HP. The Algol shield must not also be equipped when taking on Iseria Queen, although Bloody Armor is acceptable.
 
