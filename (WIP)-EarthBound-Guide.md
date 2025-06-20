@@ -20,7 +20,7 @@ But many years after its release, more people started discovering EarthBound thr
 
 Personally, I've played EarthBound for the first time when I was 6 or 7, and I've been a fan of it ever since! I remember being alone at home playing EarthBound on the CRT TV that I had, and having to turn it off when I reached the last part of the game cause it was very spooky!
 
-There's a couple of achievements for getting all gift boxes in specific areas, I'll link a guide for a checkllist I made, and I'll point out which gift boxes are missable in the guide, so if you follow the guide without skipping anything, you shouldn't miss anything.
+There's a couple of achievements for getting all gift boxes in specific areas, I'll link a guide for a checklist I made, and I'll point out which gift boxes are missable in the guide, so if you follow the guide without skipping anything, you shouldn't miss anything.
 
 ## What will this guide cover?
 
@@ -47,6 +47,8 @@ MISSABLE! This is an easy one. In EarthBound, you can easily Talk to/Check stuff
 | <img align="left" src="https://media.retroachievements.org/Badge/213618.png"> | Buzzkill  | Mourn the loss of a friend |1||
 
 You'll get this automatically while progressing with the story.
+
+Make sure to return home after this and you'll get ***Picture #1!***
 
 ## Early Game
 
@@ -112,6 +114,7 @@ You'll get this automatically while progressing with the story.
 | <img align="left" src="https://media.retroachievements.org/Badge/423096.png"> | Nifty Presents for Ness  | Loot all gift boxes in Onett and Giant Step |5||
 
 [Onett Map](https://starmen.net/mother2/maps/onettday.png)
+
 [Giant Step Map](https://starmen.net/mother2/maps/giantstep.png)
 
 | Badge                               | Title | Description | Points |
@@ -120,6 +123,18 @@ You'll get this automatically while progressing with the story.
 
 In Twoson, there's a Bike Shop. Get a Bike, and while riding it press R.
 (You should return the Bike after this, it'll become useless very soon and will only use inventory space.)
+
+When entering the Cycle Shop, you should get ***Picture #2!***
+
+In Peaceful Rest Valley, after you've erased the pencil statue, continue going north and ignore the bridge to get ***Picture #3!***
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423097.png"> | Gift-Gathering Gala | Loot all gift boxes in Twoson and Peaceful Rest Valley |5||
+
+[Twoson Map](https://starmen.net/mother2/maps/twoson.png)
+
+[Peaceful Rest Valley Map](https://starmen.net/mother2/maps/peacefulrestvalley.png)
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
@@ -149,12 +164,12 @@ This Rare Drop is MISSABLE! Once you defeat the boss in Happy-Happy HQ, Isane Cu
  Isane Cultists have a 1/128 chance of dropping a PSI Caramel. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
 
 
-[Isane Cultist Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/InsaneCultist.png)
+[Insane Cultist Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/InsaneCultist.png)
 
 ---
 ---
 
-BEFORE YOU CONTINUE! 
+***BEFORE YOU CONTINUE!*** 
 There's 2 Gift Boxes inside Happy-Happy HQ, which are MISSABLE! Make sure to get them now!
 
 | Badge                               | Title | Description | Points |
@@ -162,3 +177,99 @@ There's 2 Gift Boxes inside Happy-Happy HQ, which are MISSABLE! Make sure to get
 | <img align="left" src="https://media.retroachievements.org/Badge/213660.png"> | Happiness is a Blue Gun | Tame Mr. Carpainter without using any PP |5||
 
 Buy the Sand Lot Bat from the Happy-Happy Village Store and equip it. If you need, buy some food to heal. As long as you have the Franklin Badge that Paula gave you, you should be good, as it will deflect all thunder-based attacks that Mr. Carpainter uses.
+
+After rescuing Paula, leave the cabin and walk straight down, you'll get ***Picture #4!***
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213697.png"> | Let's End This!!! | Win a battle while suffering mortal damage |5||
+
+You'll probably get this if you fight a Territorial Oak. It will burst into flames and do mortal damage to Paula, and sometimes to Ness too, be VERY careful! Mashing A _might_ help to make the battle end faster.
+
+
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423098.png"> | Noteworthy Unwrapping | Loot all gift boxes in Happy-Happy Village and Lilliput Steps |5||
+
+Don't forget to loot the Happy Happy HQ Gift Boxes, those are MISSABLE!!!
+
+[Happy Happy HQ Map](https://starmen.net/mother2/maps/happyhappyhq.png)
+
+[Lilliput Steps Map](https://starmen.net/mother2/maps/lilliputsteps.png)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213661.png"> | Whac-a-Mole | Tame Mondo Mole, and don't let Paula's HP reach zero |5||
+
+Use PSI Paralysis on that bastard to make this achievement much easier. Use PSI Thunder with Paula, it'll fail many times, but once it hits it will deal a good amount of damage.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213671.png"> | Your Sanctuary II | Claim Lilliput Steps |5||
+
+You'll get this automatically while progressing with the story. 
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213621.png"> | Four Fried Chickens and a Coke | Watch your first 'Runaway Five' concert |4||
+
+You'll get this automatically while progressing with the story. 
+After getting the Backstage Pass, walk into the Chaos Theater to get ***Picture #5!***
+
+---
+***BEFORE YOU CONTINUE!*** 
+Once you're in control of Jeff, the third party member, make sure to get all 7 Cookies inside a room in Snow Wood Boarding House. There's also a Pop Gun, a Broken Air Gun and a Hard Hat in the Locker Room. Make sure to get all this, everything in the Boarding House is **MISSABLE!**
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213622.png"> | Uki Uki Kukyuki | (Thanks for the gum.) |4||
+
+You'll get this automatically while progressing with the story. 
+
+If you walk below one of the tents next to the lake, you'll get ***Picture #6!***
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213623.png"> | Tales from the Cryptid | Spot Tessie in the Loch |5||
+
+You'll get this automatically while progressing with the story. 
+
+Inside Brick Road's Maze, read the sign in the middle of the maze to get ***Picture #7!***
+
+---
+---
+### RARE DROP # 3
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209340.png"> | Attack Slug's Bomb  | Get a Bomb from an Attack Slug. |10||
+
+ Attack Slugs have a 1/128 chance of dropping a Bomb. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+This is not missable, but I'd recommend doing it now that you only have Jeff. The XP will come in handy, so he'll be in par with the others once he joins the main party.
+
+[Attack Slug Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/AttackSlug.png)
+
+---
+---
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213648.png"> | Brains vs. Brawn | Solo a Cave Boy with Jeff |5||
+
+Make sure to have the Hard Hat, the Cheap Bracelet and the Stun Gun equipped. Heal yourself with food if needed. Shouldn't be too hard. DON'T use Jeff's Bottle Rocket, you'll need that very soon.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423099.png"> | Bundles of Bliss | Loot all gift boxes in Snow Wood, Brick Road, Pond Cave, and the lab |5||
+
+MAKE SURE TO GRAB EVERYTHING IN SNOW WOOD, THOSE GIFT BOXES ARE MISSABLE!
+
+[Snow Wood Map](https://starmen.net/mother2/maps/snowwood.png)
+
+[Brick Road Maze Map](https://starmen.net/mother2/maps/brickroadmaze.png)
+
+[Rainy Circle / Pond Cave Map](https://starmen.net/mother2/maps/rainycircle.png)
+
+There's a single gift box on the second floor of the lab.
