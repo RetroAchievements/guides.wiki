@@ -7,7 +7,7 @@
 - [Red Dead Revolver (PlayStation 2)](https://github.com/RetroAchievements/guides/wiki/Red-Dead-Revolver-(PlayStation-2)) 
 - [\~Prototype\~ Red Dead Revolver (PlayStation 2)](https://github.com/RetroAchievements/guides/wiki/~Prototype~-Red-Dead-Revolver-(PlayStation-2)) 
 - [Darkwatch (PlayStation 2)](https://github.com/RetroAchievements/guides/wiki/Darkwatch-(PlayStation-2)) _(most recent)_
-- [Darkwatch - Subset: Multiplayer Cooperative (PlayStation 2)](https://github.com/RetroAchievements/guides/wiki/Darkwatch-%E2%80%90-Subset:-Multiplayer-Cooperative-(PlayStation-2)) _(most recent)_
+- [Darkwatch [Subset - Multiplayer Cooperative] (PlayStation 2)](https://github.com/RetroAchievements/guides/wiki/Darkwatch-%5BSubset-%E2%80%90-Multiplayer-Cooperative%5D-(PlayStation-2)) _(most recent)_
 
 In order to use the template, I'd advise copy-pasting the markdown code from my [GitHub - ASolidSnack’s RA Guide Template](https://github.com/QuentinBultinck/RetroAchievements/blob/main/Misc/Templates/AchievementGuide_Template.md)
 
