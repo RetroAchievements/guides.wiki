@@ -1,4 +1,3 @@
-
 # 1) Synopsis
 
 |   |   |
@@ -126,6 +125,39 @@ In Twoson, there's a Bike Shop. Get a Bike, and while riding it press R.
 
 When entering the Cycle Shop, you should get ***Picture #2!***
 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213643.png"> | If I Give You This, Will You Go Away?!? |Bother the man at the Twoson Hotel |5||
+
+Talk to the man on the left room at the Twoson Hotel many times until he gets fed up and gives you an item.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213647.png"> | Retro Achievement | Tame a New-Age Retro Hippie |5||
+
+They spawn around Twoson.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213680.png"> | Harvest Moon | Buy a Fresh Egg and sell it for 110 dollars with the 'For Sale' sign |5||
+
+In Burglin Park, buy the "For Sale" Sign. After this, buy a Fresh Egg for 12 dollars and Fast Forward until the Fresh Egg has turned into a Chicken. You can now sell it with the For Sale sign for 110 bucks. (You can farm more money if you need/want.)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213678.png"> | Insatiable Sweet Tooth | Sprinkle Sugar onto a Cookie |2||
+
+In Burglin Park, you can also buy Sugar Packets. If you have a Sugar Packet and a Cookie in your inventory, eat the Cookie and Ness will sprinkle sugar onto it and eat it.
+
+
+
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213644.png"> | Oh, Come Now, He's Not All That Bad... | Invest in Orange Kid |5||
+
+Go to Orange Kid's house on southern Twoson and give him 200 bucks. Thou shalt not use the suporma.
+
 In Peaceful Rest Valley, after you've erased the pencil statue, continue going north and ignore the bridge to get ***Picture #3!***
 
 | Badge                               | Title | Description | Points |
@@ -219,7 +251,13 @@ After getting the Backstage Pass, walk into the Chaos Theater to get ***Picture 
 
 ---
 ***BEFORE YOU CONTINUE!*** 
+
+Make sure to not get the picture on the north of the Threed Graveyard, we'll get it later.
+Also, DO NOT open any Trash Can in Threed! We'll use one later.
+
 Once you're in control of Jeff, the third party member, make sure to get all 7 Cookies inside a room in Snow Wood Boarding House. There's also a Pop Gun, a Broken Air Gun and a Hard Hat in the Locker Room. Make sure to get all this, everything in the Boarding House is **MISSABLE!**
+
+DO NOT Throw away the Broken Air Gun!!
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
@@ -228,6 +266,12 @@ Once you're in control of Jeff, the third party member, make sure to get all 7 C
 You'll get this automatically while progressing with the story. 
 
 If you walk below one of the tents next to the lake, you'll get ***Picture #6!***
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213681.png"> | Supreme Ruler | Check and see how an enemy measures up |2||
+
+Use the Ruler in battle.
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
@@ -273,3 +317,124 @@ MAKE SURE TO GRAB EVERYTHING IN SNOW WOOD, THOSE GIFT BOXES ARE MISSABLE!
 [Rainy Circle / Pond Cave Map](https://starmen.net/mother2/maps/rainycircle.png)
 
 There's a single gift box on the second floor of the lab.
+
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213624.png"> | Take to the Sky | Take flight with the Sky Runner! |5||
+
+You'll get this automatically while progressing with the story. 
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423114.png"> | Ghostly Photobomb | Have your picture taken while at least one person in your party is possessed by a ghost |10||
+
+Make sure to not have the picture on the north of the Threed Graveyard. 
+Get into a fight with a Zombie Possessor, get one of your characters possessed, and then walk up to the gravestone that's all by itself between the two main graveyards. You'll get ***Picture #8!***
+
+By doing this, if you're following the guide, you should also get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423111.png"> | Picture Perfect | Have your picture taken 8 times |5||
+
+---
+
+You can use Jeff's Bottle Rocket on the Fight against the Mini Barf to defeat it easily.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213649.png"> | BOING! | Have Dr. Saturn operate on you |5||
+
+If one of your characters has a Status Ailment, including being dead, go to the house in the southeast of Saturn Valley and talk to Dr. Saturn, you'll get healed! It's free, so it's a great spot for healing. (The Hotel on the southwest is also free if you need to heal your HP/PP!)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213626.png"> | A Meditation in Patience | Successfully enter Belch's base |5||
+
+You'll get this automatically while progressing with the story.
+
+Also, in Grapefruit Falls, you'll get ***Picture #9!***
+
+There's some enemies in Belch's Base called Foppies! They're a great way to farm XP, so just fast forward and auto fight them! I usually level up to around level 30 in Belch's Base, but if you feel that your characters are too weak, you can also farm to level 40!
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213627.png"> | You've Come Far | Chill out and enjoy a coffee break in Saturn Valley |5||
+
+Talk to the Mr. Saturn next to the entrance of Milky Well and enjoy your No Woman, No cry-flavored coffee.
+
+Its a nice scene, enjoy it!
+
+After this medicinal herb break, go into Milky Well to get ***Picture #10!***
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423100.png"> | Special Surprise Spectacle | Loot all gift boxes in Grapefruit Falls, Saturn Valley, and Milk Well Cave |5||
+
+[Grapefruit Falls Map](https://starmen.net/mother2/maps/grapefruitfalls.png)
+
+[Saturn Valley Map](https://starmen.net/mother2/maps/saturnvalley.png)
+
+[Milky Well Map](https://starmen.net/mother2/maps/milkywell.png)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213672.png"> | Your Sanctuary III | Claim Milky Well |5||
+
+You'll get this automatically while progressing with the story.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213684.png"> | Fix it, Jeff! | Repair a Broken Air Gun |5|| |
+| <img align="left" src="https://media.retroachievements.org/Badge/213685.png"> | Fix it, Jeff II | Repair a Broken Laser |5||
+
+If Jeff's IQ is high enough, he'll work through the night when sleeping at a hotel and fix broken items. You can sleep over and over on Saturn Valley's Hotel until you get it.
+You need 12 IQ to repair the Broken Air Gun to turn it into a Magnum Air Gun. (Found in Snow Wood)
+You need 24 IQ to repair the Broken Laser to turn it into a Laser Gun. (Found in Belch's Factory)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213625.png"> | Freed Threed | Bring light back to Threed |5||
+
+You'll get this automatically while progressing with the story.
+
+Walk in front of the Circus Tent to get ***Picture #11!***
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423113.png"> | Pre-Teen Crisis | Get food out of the trash while Ness is broke and homesick |10||
+
+When Ness is between levels 16-75, he has a ~1% chance of getting Homesick after every battle. Homesickness will cause Ness to have a chance of missing turns while in combat. By this point in the game you've probably gotten Homesick. 
+There're two ways of curing Homesickness, either going back home and talking to your mom, or calling her. 
+
+To do this achievement, you'll need to be Homesick. You might get Homesick while farming Foppies. Once Ness is Homesick, return to Threed, deposit ALL of your money into the bank so you have $0 cash. Then, check the Trash Cans in Threed, one of them has a Skip Sandwich. Once you get it, this achievement will pop up. 
+
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213651.png"> | Fighter Pilot Eyes | Find both Sesame Seeds in the desert |10||
+
+Talk to the two Sesame Seeds in Dusty Dunes Desert, the locations are on this map:
+
+[Dusty Dunes Desert Map](https://starmen.net/mother2/maps/dustydunesdesert.png)
+
+By talking to the Black Sesame Seed, you'll also get ***Picture #12!***
+
+Make sure to also grab the Contact Lens in the desert!
+
+When approaching Fourside, walk near the top of the bridge to get ***Picture #13!***
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213628.png"> | Dry White Toast | Catch the 'Runaway Five' at the Topolla Theater |5||
+
+Once you arrive at Fourside, enter Topolla Theater and buy a ticket, then watch the Runaway Five's performance.
+
+Walk between the Fourside Dept. Store and Monotoli Building, to get ***Picture #14!***
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213652.png"> | Eagle Eyes | Return the Contact Lens to its owner |10||
+
+If you grabbed the Contact Lens on the Desert, go to the 2nd Floor of the Bakery in Fourside and give the Lens to the man in there. As a reward, he'll give you... (·•᷄‎ࡇ•᷅)
