@@ -48,7 +48,7 @@ This is where I will explain in bullet point format for what to do through the s
 
 * OPTIONAL: Noel’s recruitment option occurs during the story. Chisato’s recruitment requires viewing some missable short scenes with her, then returning her ID to her after clearing Cave of Red Crystal and getting the Synard
 * There are a bunch of non-missable achievements you can get during this time
-* When you're in Field of Power, allow the apes to use the levers in those unique battles for **When Enjoyment Turns to Disaster** and **Action and Fast Reaction**
+* When you're in Field of Power, trigger the avalanche cutscene and either succeed or fail to escape it for **When Enjoyment Turns to Disaster** and **Action and Fast Reaction**
 * Progress the story until Berle attacks Mirage in Armlock. This fight occurs after you defeat Marsilio and Shigeo in Fun City. Fulfill the requirements for **Lock and Load**
 * Carry on for a while until you reach the game’s final story dungeon, Fienal Tower, and fight Vesper and Decus. Fulfill the requirements to get **No More Second Chances**
 * Remember that PA you watched in Clik involving Filia way back in Disc 1? The payoff occurs here. Reach Fienal Tower’s final save point (this sets a flag in the game's memory), then backtrack all the way to Central City and watch a PA there involving Filia in the lobby of the main building. You get an accessory, but more importantly, the final boss’ limiter is turned off, making him exceptionally more powerful. You need to do this process once in Earth Mode and again in Universe Mode, then fight him for both **Unlimited** and **Galaxy of Terror**. You could get them both in Universe Mode if you so desire
