@@ -125,6 +125,8 @@ In Twoson, there's a Bike Shop. Get a Bike, and while riding it press R.
 
 When entering the Cycle Shop, you should get ***Picture #2!***
 
+Make sure to go into Mach Pizza in Twoson to get the phone number, you'll need it later.
+
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213643.png"> | If I Give You This, Will You Go Away?!? |Bother the man at the Twoson Hotel |5||
@@ -149,6 +151,12 @@ In Burglin Park, buy the "For Sale" Sign. After this, buy a Fresh Egg for 12 dol
 
 In Burglin Park, you can also buy Sugar Packets. If you have a Sugar Packet and a Cookie in your inventory, eat the Cookie and Ness will sprinkle sugar onto it and eat it.
 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213679.png"> | These Are Free, Right? | Eat a condiment all by itself |1||
+
+You can buy condiments in Burglin Park. Eating ketchup by itself isn't that bad imo. Mayonnaise is a whole different story, though.
+
 
 
 
@@ -167,6 +175,8 @@ In Peaceful Rest Valley, after you've erased the pencil statue, continue going n
 [Twoson Map](https://starmen.net/mother2/maps/twoson.png)
 
 [Peaceful Rest Valley Map](https://starmen.net/mother2/maps/peacefulrestvalley.png)
+
+There's one gift box with a Teddy Bear in Polestar, too.
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
@@ -384,6 +394,8 @@ After this medicinal herb break, go into Milky Well to get ***Picture #10!***
 
 You'll get this automatically while progressing with the story.
 
+This can be a tough boss fight if you're not prepared. PSI Rockin' and Fire work very well in this fight. Once the Mobile Sprouts are defeated, use PSI Freeze instead. If you're mushroomized, DON'T use PSI Rockin' or PSI Fire. If you're diamondized, you can heal yourself in the Hot Springs outside the cave. 
+
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213684.png"> | Fix it, Jeff! | Repair a Broken Air Gun |5|| |
@@ -438,3 +450,226 @@ Walk between the Fourside Dept. Store and Monotoli Building, to get ***Picture #
 | <img align="left" src="https://media.retroachievements.org/Badge/213652.png"> | Eagle Eyes | Return the Contact Lens to its owner |10||
 
 If you grabbed the Contact Lens on the Desert, go to the 2nd Floor of the Bakery in Fourside and give the Lens to the man in there. As a reward, he'll give you... (·•᷄‎ࡇ•᷅)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213629.png"> | Roughly the Third Strongest, Give or Take | Defeat all five Guardian Diggers |5||
+
+You'll get this automatically while progressing with the story.
+
+If you're leveled up enough, a PSI Freeze Gamma should kill a Guardian Digger easily.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213682.png"> | Now That's How you Make an Exit! | Use an Exit Mouse |3||
+
+Talk to the mouse without a sign inside the Gold Mine, then use the Exit Mouse.
+
+When coming out of the Gold Mine, you should get ***Picture #15!***
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423101.png"> | Gift Extravaganza | Loot all gift boxes in Dusty Dunes Desert and the Gold Mine |5||
+
+[Dusty Dunes Desert Map](https://starmen.net/mother2/maps/dustydunesdesert.png)
+
+[Gold Mine Map](https://starmen.net/mother2/maps/goldmine.png)
+
+
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213630.png"> | Gettin' the Band Back Together | One last performance from the Runaway Five! |5||
+
+You'll get this automatically while progressing with the story.
+
+In the top floor of the Fourside Dept. Store, walk near the toys to get ***Picture #16!***
+Halfway there!
+
+By doing this, if you're following the guide, you should also get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423112.png"> | Shutterbug Ness | Have your picture taken 16 times |5||
+
+---
+---
+### RARE DROP # 4
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209347.png"> | Musica's Sudden Guts Pill  | Get a Sudden Guts Pill from a Musica while the Fourside Department Store is under alien control. |10||
+
+Musicas have a 1/128 chance of dropping a Sudden Guts Pill. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+This is MISSABLE! Once you defeat the boss fight at the top of the Fourside Dept. Store, Musicas will stop spawning!
+
+[Musica Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/Musica.png)
+
+---
+---
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213662.png"> | The Auto-Fight of Your Life | Tame the Department Store Spook using only Auto-Battle |10||
+
+Pray to RN-Jegus. If you want to increase your odds, buy a Teddy Bear...  
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213654.png"> | Everdead | Try Everdred's patience as he shares his last words |5||
+
+Just keep asking him to repeat his story until he gets fed up. Pretty funny scene :)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213631.png"> | This is Madness! | Welcome to Mooooonsiiiide |5||
+
+You'll get this automatically while progressing with the story.
+
+Make sure to get ALL 5 Gifts in Moonside, these are **MISSABLE!**
+
+
+---
+---
+### RARE DROP # 5
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209348.png"> | Enraged Fire Plug's Sudden Guts Pill  | Get a Sudden Guts Pill from a Musica while the Fourside Department Store is under alien control. |10||
+
+Enraged Fire Plugs have a 1/128 chance of dropping a Sudden Guts Pill. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+This isn't missable, but it's easier to farm them in Moonside.
+
+[Enraged Fire Plug Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/EnragedFirePlug.png)
+
+---
+---
+### RARE DROP # 6
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209349.png"> | Dali's Clock's PSI Caramel  | Get a PSI Caramel from a Dali's Clock. |10||
+
+Dali's Clocks have a 1/128 chance of dropping a PSI Caramel. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+This isn't missable, but it's easier to farm them in Moonside.
+
+Keep going in and out of the Café to reload the map and enemy spawns.
+
+[Dali's Clock Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/DalisClock.png)
+
+---
+---
+
+***BEFORE YOU CONTINUE!*** 
+
+Make sure to have grabbed all 5 Gift Boxes in Moonside, these are MISSABLE! Once you beat the boss in Moonside, you won't be able to come back!
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213632.png"> | The King Banana  | Meet his royal highness, the Talah Rama, inside the monkey caves. |5||
+
+[Monkey Caves Map](https://starmen.net/mother2/maps/monkeycaves.png)
+
+You'll get this automatically while progressing with the story.
+
+God, I hate the Monkey Caves. 
+The only items you need to get to the Talah Rama are:
+- The Pencil Eraser (Make sure to have it on your inventory)
+- One Pizza (Call Mach Pizza and order a Small Pizza)
+- One Protein Drink (Fourside Dept. Store)
+- One Ruler (Jeff starts with one. Alternatively, Fourside Dept. Store)
+- One Skip Sandwich (Fourside Bakery)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/472832.png"> | Chimps' Curious Chests  | Loot all chests in Monkey Cave |5||
+
+[Monkey Caves Map](https://starmen.net/mother2/maps/monkeycaves.png)
+
+Take your time to do this. It can get kind of obnoxious. 
+You can get a Fire Pendant, the Neutralizer and a Bag of Dragonite. Neat!
+
+### Achievement Cleanup #1
+
+If you talk to the Monkey next to the Talah Rama and follow him, you'll learn PSI Teleport α.
+
+Now that you have this, you can easily travel to previously visited locations. 
+
+First, Travel to Onett and buy the Seaside Property on the Southwest for $7500.
+By doing this, you should get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213702.png"> | First-time Homeowner  | Purchase the seaside property |10||
+
+Also, inside the property, in front of the couch, you should get ***Picture #17!***
+
+Teleport to Threed. 
+In the leftmost room on the second floor of the Threed Hospital, check the drawers to find the Insignificant Item. 
+
+Now teleport to Twoson.
+In the leftmost room on the second floor of the Twoson Hospital, give the man the Insignificant Item and he'll give you a Magic Truffle!
+
+By doing this, you should get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213650.png"> | Significant!  | Discover the significance of the Insignificant Item |10||
+
+That's all folks. Let's get back to the Main Story.
+
+## Early Game - Part II
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213655.png"> | Metal Gear Solid  | Skip past all the Robo Sentries on the 48th floor |25||
+
+Might take a few tries. Buy 2 Skip Sandwiches DX and save on the First Floor of the Monotoli Building so you can just reload your game if you fail.
+
+[Recommended Route](https://youtu.be/5ErnH2tF99c?si=g-bSwvmoVRQJdgZY)
+
+It might also be a little RNG dependent.
+
+Fly to Winters on the Sky Runner after Paula rejoins your party!
+
+---
+---
+### RARE DROP # 7
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209350.png"> | Mighty Bear Seven's Super Plush Bear  | Get a Super Plush Bear from a Mighty Bear Seven. |10||
+
+Mighty Bear Sevens have a 1/128 chance of dropping a Super Plush Bear. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+This isn't missable, but I think this is a good moment to farm for this. You'll get some levels, and you just landed next to Stonehenge, where they spawn.
+
+[Mighty Bear Seven Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/MightyBearSeven.png)
+
+---
+---
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213663.png"> | Trippy Wallpaper, Man | Tame Shrooom! with at least one character Mushroomized |10||
+
+Use PSI Fire with Paula and any Bottle Rockets you might have with Jeff. You can also try using PSI Flash β with Ness. It might Insta-kill it.
+If Ness is mushroomized, don't use PSI Rockin'. If Paula is mushroomized, don't use PSI Fire. 
+You can also just defend with your mushroomized character if you want, it's safer.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213673.png"> | Your Sanctuary IV | Claim Rainy Circle |5||
+
+You'll get this automatically while progressing with the story.
+
+Follow the tips on the previous achievement. 
+
+After getting the fourth melody, return to Dr. Andonuts Lab and get on the Sky Runner to fly to Summers! This is in my opinion when the next section of the game starts!
+
+## Mid Game
+
+
