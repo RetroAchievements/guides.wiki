@@ -529,6 +529,8 @@ You'll get this automatically while progressing with the story.
 
 Make sure to get ALL 5 Gifts in Moonside, these are **MISSABLE!**
 
+[Moonside Map](https://starmen.net/mother2/maps/moonside.png)
+
 
 ---
 ---
@@ -672,4 +674,362 @@ After getting the fourth melody, return to Dr. Andonuts Lab and get on the Sky R
 
 ## Mid Game
 
+Welcome to Summers! Mid-Late game is the most fun part of the game imo, so I hope you enjoy!
+
+Go to Toto (East of Summers) and talk with one of the sailors. He'll talk to you about his wife. Then, go inside one of the houses in Toto, an NPC will give you the Stoic Club's phone number. Call the Stoic Club to make a reservation and inside, talk with everyone, the sailor's wife will offer you "magic" cake.
+
+Yeah... We're doing that again.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213633.png"> | A Message from Eternity | Help Poo suffer through his Mu training |5||
+
+You'll get this automatically while progressing with the story.
+
+After Poo joins your party, head into the Summers museum and defeat both Shattered Men. This will give a good amount of XP so Poo can level up a little. Get the Hieroglyph Copy.
+
+Walk into the Summers Hotel to get ***Picture #18!***
+
+Walk into the center of the Summers Restaurant to get ***Picture #19!***
+
+Walk around the beach umbrellas near the gelato vendor in Summers to get ***Picture #20!***
+
+Now you can do two things, either sail to Scaraba, or get the fifth and sixth melody. 
+We'll do the latter.
+
+Teleport to Fourside.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213653.png"> | Project DIVA | Catch a solo Venus performance at the Topolla Theater |10||
+
+You'll get this automatically while progressing with the story.
+
+Inside the Fourside Museum, walk up to the sign by the dinosaur bones and you should get ***Picture #21!***
+
+Once you're in the Fourside Sewers, make sure to get the Broken Bazooka from one of the trash cans.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213686.png"> | Fix it, Jeff III | Repair a Broken Bazooka |10||
+
+You need 45 IQ to repair the Broken Bazooka to turn it into a Heavy Bazooka.
+This is an amazing item. You can't equip it, but you can USE it in battle an unlimited amount of times. It does a lot of damage and sometimes it hits multiple enemies.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213674.png"> | Your Sanctuary V | Claim Magnet Hill |5||
+
+You'll get this automatically while progressing with the story.
+
+This is a pretty straight-forward boss fight. Use PSI Freeze with Paula and Poo, heal when needed with Ness or just bash. If you have bottle rockets use them with Jeff.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423103.png"> | Surprise Unveiling | Loot all gift boxes and chests in Fourside and Moonside |5||
+
+If you grabbed all 5 gifts in Moonside and the 2 gifts on Monotoli Building, the last gift you need should be in Magnet Hill. It contains the Carrot Key.
+
+[Moonside Map](https://starmen.net/mother2/maps/moonside.png)
+
+[Monotoli Building Map](https://starmen.net/mother2/maps/monotolibuilding.png)
+
+When coming out of the Fourside Museum, you should get ***Picture #22!***
+10 More to go!
+
+Teleport to Dalaam/Ramma.
+
+Walk up to the palace in Dalaam to get ***Picture #23!***
+
+Walk up to the throne in Dalaam Palace to get ***Picture #24!***
+
+Use the Carrot Key on the rabbit statues in southern Dalaam. This will give you access to the next dungeon, Pink Cloud.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213690.png"> | Kingly Regalia III | Obtain the Bracer of Kings |5||
+
+Fall through the hole next to the Sanctuary Guardian to find a lonely gift box that contains the Bracer of Kings. 
+
+Poo can only equip 4 items in the game, the Sword of Kings as a weapon, the Cloak of Kings in his body armor slot, the Bracer of Kings in his arms and the Diadem of Kings as an accessory. If you follow this guide, you'll get all 4 of them. 
+
+If you got all gift boxes in Dalaam and Pink Cloud, you should also get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423104.png"> | Gifts from the East | Loot all gift boxes and chests in Dalaam and Pink Cloud Cave |5||
+
+[Dalaam Map](https://starmen.net/mother2/maps/dalaam.png)
+
+[Pink Cloud Map](https://starmen.net/mother2/maps/pinkcloud.png)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213664.png"> | Feel the Thunder | Tame Thunder and Storm without the Franklin Badge |10||
+
+Call Escargo Express to deposit the Franklin Badge. Apparently PSI Flash isn't allowed for this achievement, so don't use that. 
+PSI Freeze with Paula and Poo, Bottle Rockets with Jeff, Ness should heal the party when necessary.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213675.png"> | Your Sanctuary VI | Claim Pink Cloud |5||
+
+You'll get this automatically while progressing with the story.
+
+If you deposited it, pick-up your Franklin Badge again and give it to Paula.
+
+There's not much else to do here in Dalaam so, fly to Summers again!
+
+Walking near the Ship Captain in Toto will give you ***Picture #25!***
+
+If you talk with the Sailor on Toto now that Poo is in your party, he'll offer to take you to Scaraba! 
+Make sure you're prepared, you're gonna be fighting a boss-fight before arriving at your destination.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213634.png"> | Release the Kraken! | Tame the monstrous Kraken |5||
+
+You'll get this automatically while progressing with the story.
+
+You can use PSI Paralysis on the Kraken, use PSI Freeze with Paula and Poo, Bottle Rockets or the Heavy Bazooka with Jeff and heal with Ness when needed.
+
+After this Boss fight, you should get to Scaraba!
+
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213656.png"> | What a Turd | Find Pokey's 'gift' in Scaraba |2||
+
+What a turd indeed. Check northeast Scaraba and you'll find something in the ground that has the characteristic Pokey aroma.
+
+Walk around the Bazaar Area to get ***Picture #26!***
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213657.png"> | Smooshed Criminal | Engage the Master Criminal Worm in battle in Scaraba and win (No Auto-Win) |10||
+
+The Criminal Worms are like EarthBound's Metal Slimes, while the Master Criminal Worms are like EarthBound's Metal Babbles. They give a big chunk of XP if you kill them.
+
+Just keep walking around the desert south of Scaraba until you find one. To catch it easily, use teleport α and try teleporting anywhere. The enemies will freeze and you can just run to it. Just make sure not to actually teleport lol.
+
+Walk up to the Pyramid Entrance once you solve the Puzzle to get ***Picture #27!***
+
+If you opened the caskets in Threed, and all the sarcophagi in the Pyramid, you should get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423110.png"> | Tomb Treasures | Steal the contents of all the caskets in the game |5||
+
+[Threed Underground Map](https://starmen.net/mother2/maps/beneathgraveyard.png)
+
+[Pyramid Map](https://starmen.net/mother2/maps/pyramid.png)
+
+Walk around the desert south of Dungeon Man to get ***Picture #28!***
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213635.png"> | Tearful Goodbye | After a long journey, a comrade departs |5||
+
+You'll get this automatically while progressing with the story.
+
+***BEFORE YOU CONTINUE!*** 
+
+When you enter Dungeon Man for the second time to look for the submarine, make sure to open the gift box that contains the Talisman Ribbon. This gift box is **MISSABLE!**
+
+[Dungeon Man Map](https://starmen.net/mother2/maps/dungeonman.png)
+
+Buy a Multi Bottle Rocket from the Military Guy in Deep Darkness. You'll need it soon.
+
+In Deep Darkness, use the Hawk's Eye to reveal the dark parts of the map.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213683.png"> | Truffle Uppagus | Find a Magic Truffle in Deep Darkness. |5||
+
+[Deep Darkness Map](https://starmen.net/mother2/maps/deepdarkness.png)
+
+There's 5 total. You only need 1, though.
+
+Walk near the myna bird in the central area of Deep Darkness to get ***Picture #29!***
+
+If you grabbed all gifts in Dungeon Man and Deep Darkness, you should also unlock:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423105.png"> | Deep Dive Surprise | Loot all gift boxes in Dungeon Man and Deep Darkness |5||
+
+[Dungeon Man Map](https://starmen.net/mother2/maps/dungeonman.png)
+
+[Deep Darkness Map](https://starmen.net/mother2/maps/deepdarkness.png)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213665.png"> | OHKO | Tame the Deep Darkness boss in only one move |10||
+
+Defend with Ness and Paula, Multi Bottle Rocket with Jeff.
+
+After defeating Master Barf, you'll reach Tenda Village, a village full of shy little green people.
+You won't be able to talk to them as they're very shy. Talk with the Elder and he'll tell you about a book that can help them overcome their shyness. 
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423109.png"> | The Trash Whisperer | Dig through every trash can in the game |10||
+
+There's 25 (26) Trash Cans in the game. 
+
+- 3 in Onett
+- 1 at Apple Kid's House
+- 4 (5) at Threed (I don't know if the one with the Jar of Fly Honey counts toward this achievement)
+- 3 in Saturn Valley
+- 6 in Belch's Factory
+- 2 in the Monkey Caves
+- 5 in Fourside's Sewers
+- 1 in Tenda Village
+
+You should be able to get this achievement now.
+
+Leave Tenda Village to receive two calls.
+
+Walk to the Stonehenge base entrance from below to get ***Picture #30!***
+
+Farming session incoming!
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213688.png"> | Kingly Regalia I | Obtain the Sword of Kings |10||
+
+Even if you're not using the Rare Drops subset, there's five 1/128 items you'll need to farm in order to master the main EarthBound set. The first one of those five is the Sword of Kings.
+Please read the next Rare Drop section, even if you're only using the main set.
+
+---
+---
+### RARE DROP # 8
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209354.png"> | Starman Super's Sword of Kings  | Get the Sword of Kings from a Starman Super. |10||
+
+Starman Supers have a 1/128 chance of dropping the Sword of Kings. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+**THIS IS MISSABLE!** Once you defeat the Boss at the end of the Stonehenge Base, Starman Supers will stop spawning!
+
+[Starman Super Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/StarmanSuper.png)
+
+---
+---
+
+If you're only using the Main Set, you can proceed with the story once you get the Sword of Kings. If you're using the Rare Drops Subset, there's still 2 more things to farm before you can continue.
+
+---
+---
+### RARE DROP # 9
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209353.png"> | Starman's Brain Food Lunch  | Get a Brain Food Lunch from a Starman. |10||
+
+Normal Starmen have a 1/128 chance of dropping a Brain Food Lunch. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+**THIS IS MISSABLE!** Once you defeat the Boss at the end of the Stonehenge Base, Starmen will stop spawning!
+
+[Starman Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/Starman.png)
+
+---
+---
+### RARE DROP # 10
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209355.png"> | Military Octobot's Meteotite  | Get a Meteotite from a Military Octobot. |10||
+
+Military Octobots have a 1/128 chance of dropping a Meteotite. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+**THIS IS MISSABLE!** Once you defeat the Boss at the end of the Stonehenge Base, Military Octobots will stop spawning!
+
+[Military Octobot Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/MilitaryOctobot.png)
+
+---
+---
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213666.png"> | Because I Know Something You Don't Know | Defeat Starman Deluxe ... using only your left hand. |10||
+
+Win the fight by only using the D-Pad and L to confirm. Bash with everyone and use Multi Bottle Rockets with Jeff. 
+
+After defeating Starman DX, talk with the Mr. Saturn on the room to the left to receive the Saturn Ribbon. Also talk to Apple Kid, he'll tell you where to find Overcoming Shyness. Teleport to Onett and look for the book in the library. (First Room on the leftmost bookshelf)
+
+## Late Game
+
+We're in the Endgame now.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213636.png"> | Overcoming Shyness | Help the Tenda overcome their inadequacy |5||
+
+You'll get this automatically while progressing with the story.
+
+After you cure the Tenda's shyness, you'll automatically get ***Picture #31!***
+
+That's all the pictures! the last picture will be added to your album automatically once you finish the game.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213637.png"> | You've Come Farther | Chill out and reminisce again, you've earned it! |5||
+
+Same thing as in Saturn Valley. After curing everyone's shyness, talk to the Tenda next to the chief and enjoy...
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213658.png"> | Tendamart | Barter at the Tenda Village item shop for the Hall of fame bat |10||
+
+Leave Tenda Village and Teleport β to Saturn Valley. Buy 7 Horns of Life at the Saturn Valley shop and return to Tenda Village. Trade the 7 Horns of Life until you get the Hall of Fame Bat.
+
+Once you reach the next dungeon, Lumine Hall/Hole, there's a gift box that contains the next Kingly Regalia, the Diadem of Kings!
+
+[Lumine Hall Map](https://starmen.net/mother2/maps/luminehall.png)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213691.png"> | Kingly Regalia IV | Obtain the Diadem of Kings |5||
+
+In Lumine Hall you'll find an enemy that's very similar to the previously mentioned Foppies called Fobbies! These are also a good way to farm XP quick. I wouldn't recommend farming much though, you're gonna wanna be below level 80-90 before the last sanctuary.
+
+After completing all 8 sanctuaries and an additional boss fight, you'll get a HUGE bonus to all of Ness' stats. If Ness is level 99 by that time, he won't benefit from this boost, so be mindful of that!
+
+Also, if you opened all the gift boxes in Stonehenge Base and Lumine Hall, you should get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423106.png"> | Boxes of Delight | Loot all gift boxes in Stonehenge Base and Lumine Hall |5||
+
+[Stonehenge Base Map](https://starmen.net/mother2/maps/stonehenge.png)
+
+[Lumine Hall Map](https://starmen.net/mother2/maps/luminehall.png)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213676.png"> | Your Sanctuary VII | Claim Lumine Hall |5||
+
+You'll get this automatically while progressing with the story.
+
+Use the Shield Killer or the Neutralizer to remove the boss' shield. You can also just bash him 3 times to remove it, but be careful. After that just use Multi Bottle Rockets with Jeff, PSI Rockin' γ with Ness, and PSI Freeze with Paula and Poo. The Franklin Badge will also help in this battle.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213689.png"> | Kingly Regalia II | Obtain the Cloak of Kings |5|
+
+You can find the Cloak of Kings in a gift box at the Lost Underworld. You should now have Poo fully equipped!
+
+[Lost Underworld Map](https://starmen.net/mother2/maps/lostunderworld.png)
+
+Make sure to also get the Sea Pendant and equip it on Ness! This Pendant gives 100% immunity to PSI Flash, so Ness won't be able to get Insta-Killed.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423107.png"> | Joyous Gift Journey | Loot all gift boxes in Lost Underworld and Fire Spring |5|
+
+[Lost Underworld Map](https://starmen.net/mother2/maps/lostunderworld.png)
+
+[Fire Spring Map](https://starmen.net/mother2/maps/firespring.png)
 
