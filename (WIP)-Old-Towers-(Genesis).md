@@ -30,7 +30,7 @@ Starting off, you will earn one achievement for each set of 5 levels completed.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/595462.png">
 
 <big><pre>
-[The Journey Begins (1)](https://retroachievements.org/achievement/512060)
+[Starting the Climb (1)](https://retroachievements.org/achievement/512060)
 _Complete Level 01_
 </pre></big>
 </div>
@@ -66,7 +66,7 @@ _Complete Level 20_
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/595467.png">
 
 <big><pre>
-[Let's Go Home (5)](https://retroachievements.org/achievement/512065)
+[Kudos Gamemaster! (5)](https://retroachievements.org/achievement/512065)
 _Complete Level 25_
 </pre></big>
 
