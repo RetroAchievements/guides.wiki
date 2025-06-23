@@ -2,6 +2,7 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
+|Old Towers|[Full](https://github.com/RetroAchievements/guides/wiki/Old-Towers-(Genesis))|[33403](https://retroachievements.org/game/33403)|
 |Shadowrun|[Full](Shadowrun-(Mega-Drive))|[4748](https://retroachievements.org/game/4748)
 |Starflight|[Full](Starflight)|[4456](https://retroachievements.org/game/4456)
 |Warsong &#124; Langrisser: The Descendants of Light|[Full](Warsong)|[2157](https://retroachievements.org/game/2157)
