@@ -9,7 +9,7 @@
 ```
 🏆 Achievement Count: 16
 🔢 Points: 125
-📅 Set Release Date: ***In Review***
+📅 Set Release Date: June 23, 2025
 🎮 Game Release Date: February 28, 2019
 ```
 
@@ -150,7 +150,7 @@ Time to get creative! Each tower contains a special challenge achievement.
 
 <big><pre>
 [Move It or Lose It (2)](https://retroachievements.org/achievement/512074)
-_Once you start moving on level 05, don't stop until you beat it_
+_Beat Level 05 without stopping_
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/579249.png">
@@ -211,6 +211,15 @@ _Set Developer | Badge Designer | RA-Guide Author_
 [1stPrize](https://retroachievements.org/user/1stPrize)
 _Playtester_
 </pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/UserPic/Layton.png">
+
+<big><pre>
+[Layton](https://retroachievements.org/user/Layton)
+_Code Reviewer_
+</pre></big>
+
+And a huge shoutout to everyone on the RA Discord who helped to make this set a reality!
 
 ## 🔗Related Links
 
