@@ -751,7 +751,7 @@ Use the Carrot Key on the rabbit statues in southern Dalaam. This will give you 
 
 Fall through the hole next to the Sanctuary Guardian to find a lonely gift box that contains the Bracer of Kings. 
 
-Poo can only equip 4 items in the game, the Sword of Kings as a weapon, the Cloak of Kings in his body armor slot, the Bracer of Kings in his arms and the Diadem of Kings as an accessory. If you follow this guide, you'll get all 4 of them. 
+Poo can only equip 4 items in the game, the Sword of Kings as a weapon, the Cloak of Kings in his body armor slot, the Bracer of Kings in his arms and the Diadem of Kings as an accessory. If you follow this guide, you'll get all 4 of them. (Any other item that Poo equips will decrease his stats instead of increasing them.)
 
 If you got all gift boxes in Dalaam and Pink Cloud, you should also get:
 
@@ -1071,6 +1071,13 @@ The best way to get them killed is fighting Loaded Dice in hopes that they'll su
 
 This might take some time, but you'll eventually get it if you keep fighting the Loaded Dice.
 
+***BEFORE YOU CONTINUE!***
+
+Make sure to get all 5 Gift Boxes in Magicant. These are **MISSABLE!**
+
+[Magicant Map](https://starmen.net/mother2/maps/magicant.png)
+
+
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213668.png"> | Ness' Nightmare | Tame the Sea of Eden boss after it runs out of PP |10|
@@ -1093,10 +1100,387 @@ After defeating Ness' Nightmare you'll get a HUGE bonus on all stats and a whopp
 Now it's time to farm for three more 1/128 items!
 I waited until this point in the game because of the bonus that Ness' Nightmare gives you. If you farmed for these items you might've gotten to level 99 and you wouldn't have been able to benefit Ness with this huge bonus.
 
-Please read the next Rare Drop section, even if you're only using the main set.
 Now that Ness is an ABSOLUTE UNIT, it's time to farm for:
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213687.png"> | Fix it, Jeff IV | Repair a Broken Parabolic Antenna |10|
+
+You'll need to farm for the Broken Antenna, which is a rare 1/128 drop.
+Jeff needs 65 IQ to repair it and turn it into the Gaia Beam, Jeff's ultimate weapon.
+
+Please read the next Rare Drop section, even if you're only using the main set.
+
+---
+---
+### RARE DROP # 11
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209356.png"> | Uncontrollable Sphere's Broken Antenna  | Get a Broken Antenna from an Uncontrollable Sphere. |10||
+
+Uncontrollable Spheres in Lumine Hall have a 1/128 chance of dropping the Broken Antenna. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+[Uncontrollable Sphere Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/UncontrollableSphere.png)
+
+---
+---
+
+Next up, the Star Pendant. You can farm these in Fire Spring. 
+
+The Star Pendant adds 30 defense, provides high defense against PSI Fire and Freeze, and also provides an immunity towards Paralysis and Flash attacks. It's the best body armor for Ness, Paula and Jeff. But you only need to get one for the achievement.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213693.png"> | Fallen Star | Obtain a Star Pendant |10|
+
+Please read the next Rare Drop section, even if you're only using the main set.
+
+---
+---
+### RARE DROP # 12
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209360.png"> | Major Psychic Psycho's Star Pendant | Get a Star Pendant from a Major Psychic Psycho. |10||
+
+Major Psychic Psychos in Fire Spring have a 1/128 chance of dropping the Star Pendant. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+[Major Psychic Psycho Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/MajorPsychicPsycho.png)
+
+---
+---
+
+Next up, the Goddess Ribbon, Paula's best accessory.
+
+Once Onett gets invaded by aliens, you'll be able to find Ghosts of Starmen there.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213692.png"> | The Cutest Ribbon of All | Obtain the Goddess Ribbon |10|
+
+Please read the next Rare Drop section, even if you're only using the main set.
+
+---
+---
+### RARE DROP # 13
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209361.png"> | Ghost of Starman's Goddess Ribbon | Get a Goddess Ribbon from a battle containing a Ghost of Starman. |10||
+
+Ghost of Starmen in Onett (Invaded) have a 1/128 chance of dropping the Goddess Ribbon. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+[Ghost of Starmen Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/GhostOfStarman.png)
+
+---
+---
+
+Alright, that's everything we can get for now. All the remaining achievements will be unlocked later. 
+
+This next section includes 11 more rare drops you should farm now if you're using the Rare Drops Subset. If you're only using the main set, feel free to skip it.
+
+## Rare Drops Farming
+
+---
+---
+### RARE DROP # 14
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209341.png"> | Territorial Oak's PSI Caramel | Get a PSI Caramel from a Territorial Oak. |10||
+
+Territorial Oaks in Peaceful Rest Valley have a 1/128 chance of dropping a PSI Caramel. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+[Territorial Oak Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/TerritorialOak.png)
+
+---
+---
+### RARE DROP # 15
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209344.png"> | Plain Crocodile's Meteornium | Get a Meteornium from a Plain Crocodile. |10||
+
+Plain Crocodiles in Grapefruit Falls have a 1/128 chance of dropping a Meteornium. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+[Plain Crocodile Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/PlainCrocodile.png)
+
+---
+---
+### RARE DROP # 16
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209343.png"> | Violent Roach's Secret Herb | Get a Secret Herb from a Violent Roach. |10||
+
+Violent Roaches in Saturn Valley Caves have a 1/128 chance of dropping a Secret Herb. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+[Violent Roach Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/ViolentRoach.png)
+
+---
+---
+### RARE DROP # 17
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209345.png"> | Smilin' Sphere's Meteornium | Get a Meteornium from a Smilin' Sphere. |10||
+
+Smilin' Spheres in Dusty Dunes Desert have a 1/128 chance of dropping a Meteornium. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+[Smilin' Sphere Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/SmilinSphere.png)
+
+---
+---
+### RARE DROP # 18
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209346.png"> | Mad Taxi's Xterminator Spray | Get the Xterminator Spray from a Mad Taxi. |10||
+
+Mad Taxis in Fourside have a 1/128 chance of dropping a Xterminator Spray. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+[Mad Taxi Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/MadTaxi.png)
+
+---
+---
+### RARE DROP # 19
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209351.png"> | Whirling Robo's Meteotite | Get a Meteotite from a Whirling Robo. |10||
+
+Whirling Robos in Winters have a 1/128 chance of dropping a Meteotite. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+[Whirling Robo Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/WhirlingRobo.png)
+
+---
+---
+### RARE DROP # 20
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209357.png"> | Conducting Spirit's Brain Food Lunch | Get a Brain Food Lunch from a Conducting Spirit. |10||
+
+Conducting Spirits in Lumine Hall have a 1/128 chance of dropping a Brain Food Lunch. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+[Conducting Spirit Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/ConductingSpirit.png)
+
+---
+---
+### RARE DROP # 21
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209358.png"> | Hyper Spinning Robo's Meteotite | Get a Meteotite from a Hyper Spinning Robo. |10||
+
+Hyper Spinning Robos in Lumine Hall have a 1/128 chance of dropping a Meteotite. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+[Hyper Spinning Robo Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/HyperSpinningRobo.png)
+
+---
+---
+### RARE DROP # 22
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209359.png"> | Chomposaur's Magic Fry Pan | Get a Magic Fry Pan from a Chomposaur. |10||
+
+Chomposaurs in the Lost Underworld have a 1/128 chance of dropping the Magic Fry Pan. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+[Chomposaur Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/Chomposaur.png)
+
+---
+---
+### RARE DROP # 23
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/552579.png"> | Mechanical Octobot's Meteotite | Get a Meteotite from a Mechanical Octobot. |10||
+
+Mechanical Octobots in Onett (Invaded) have a 1/128 chance of dropping a Meteotite. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+Evil Eyes have a 1/16 chance of dropping a Meteotite too, so make sure to keep adding the meteotites to your inventory until this achievement pops; That means that the Mechanical Octobot is the one that dropped it.
+
+[Chomposaur Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/Chomposaur.png)
+
+---
+---
+### RARE DROP # 24
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209352.png"> | Manly Fish's Brother's Horn of Life | Get a Horn of Life from a Manly Fish's Brother. |25||
+
+Manly Fish's Brothers have a 1/128 chance of dropping a Horn of Life. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+Oh god, this is a painful one. It might take a looooong time, so if you're getting frustrated, take a break! You need to be perseverant, you'll eventually get it!
+
+[Manly Fish's Brother Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/ManlyFishsBrother.png)
+
+[Manly Fish's Brother Suggested Farming Area II](https://files.catbox.moe/5g3zwi.png)
+
+If you're bored, keep alternating between these two areas.
+
+---
+---
+
+## The Final Dungeon
+
+***BEFORE YOU CONTINUE!***
+
+After you give the Zexonyte to Dr. Andonuts, **DO NOT GO INTO THE PHASE DISTORTER AGAIN!**
+
+This is the point of no return of the game, once you enter the phase distorter, **there's no way of coming back.** 
+
+Make sure you have:
+
+- 96 Achievements unlocked. Only ones you should be missing are:
+ -- Present Parade
+ -- Bionic Slugger
+ -- In the Bowels of Hell
+ -- Fuzzy Pickles!
+ -- On a Mission from God
+ -- Kidnap Success!
+ -- Polestar Reunion
+ -- Better Late than Never
+ -- Smiles and Tears
+ - 31 Pictures
+ - The Sea Pendant, Franklin Badge and Star Pendant in your inventory.
+
+Also, buy a lot of PP-recovering items and fill Jeff's remaining inventory with Multi Bottle Rockets. 3 is enough. (These will be used for the final battle)
+
+Make a copy of your save as a backup.
+
+Once you're ready, get into the Phase Distorter and prepare to reach the Spooky, Scary Final Dungeon!
+
+
+Once you're in the cave of the past, the Phase Distorter will only let you do two things, Healing and Saving.
+
+There's only 1 present in the Cave of the Past. If you opened all presents in Magicant, you should get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/423108.png"> | Present Parade | Loot all gift boxes in Magicant and Cave of the Past |5||
+
+Now prepare for the most tedious achievement in the EarthBound set... Getting the Gutsy Bat.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213694.png"> | Bionic Slugger | Obtain the Gutsy Bat |50||
+
+Please read the next Rare Drop section, even if you're only using the main set.
+
+---
+---
+### RARE DROP # 25
+If you're using the Rare Drops Subset, there's a rare drop you can get now. 
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/209362.png"> | Bionic Kraken's Gutsy Bat | Get a Gutsy Bat from a Bionic Kraken. |50||
+
+Bionic Krakens have a 1/128 chance of dropping the Gutsy Bat, the best weapon for Ness. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+
+[Bionic Kraken Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/BionicKraken.png)
+(I'd also recommend just going in and out of Giygas' Lair)
+
+Only fight when a single diamond is left in the upper pathway of the recommended spot. Occasionally you'll also find a single Starman Super.
+
+This is such a painful achievement to get... This is a very rare spawn and on top of that they have a 1/128 drop. 
+Take many breaks, this will take a while. Listen to some podcasts, watch a show or some YouTube videos to keep yourself distracted/entertained. It took me 185 Bio-Krakens to finally get the drop. Using fast-forward, I spent around 10 hours farming for the Gutsy Bat.
+
+May god be with you, and good luck. 
+
+---
+---
+
+Once you've gotten the Gutsy Bat, **SAVE**, heal and head into Giygas' Lair.
+
+Equip the Sea Pendant on Ness, the Star Pendant on Paula, and give the Franklin Badge to Paula.
+
+Paula is going to be the most important party member in the final battle, so keep her alive at all costs!
+
+Once you're prepared, start the final battle.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213669.png"> | In the Bowels of Hell | Defeat Giygas' servant without letting anyone's HP drop to zero |10||
+
+On the first phase of the battle, bash Giygas' servant with Ness, PSI Shield Σ with Paula to make Giygas' PSI Rockin' disappear, Multi Bottle Rocket (Or Heavy Bazooka) with Jeff to Giygas' Servant and PSI Freeze γ to Giygas' Servant with Poo. 
+On the next turn, do the same but instead of PSI Shield Σ with Paula, use PSI Freeze Ω on Giygas' Servant. 
+
+You should easily beat this first phase and get the achievement. 
+
+Once the second phase starts, Heal with Ness, PSI Freeze Ω with Paula, Heavy Bazooka with Jeff (MBRs don't work from now on), Poo should use PSI Brainshock α and then PSI Freeze γ.
+
+Giygas' Servant will appear again, and you'll start the third phase of the boss fight. 
+
+All of your characters should either defend or heal now, except for Paula. **PRAY** with Paula on **EVERY TURN**. You need to keep her alive so she can pray 9 times. Once she prays 9 times, you'll defeat Giygas for good!
+
+The war against Giygas is over...
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213638.png"> | On a Mission from God | Clear the game |25||
+
+*Congratulations, you've beaten EarthBound!*  
+
+ ദ്ദി/ᐠ - ⩊ -マ.ᐟ
+ Great job, Super Player!
+
+After beating Giygas, you'll automatically get ***Picture #32!***
+
+If you've gotten all 32 pictures, you'll also unlock:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213703.png"> | Fuzzy Pickles! | Get all event photos and clear the game |25||
+
+
+## Ending
+
+Jeff and Poo will leave the party, and you'll be able to visit all previous locations from the game with Paula.
+Take all the time you need, and visit the people that you've met throughout your long journey.
+Don't go back to Polestar yet.
+
+The game will end once you go back home and talk to your *Mother*. 
+
+Before you do that, make sure to visit Tenda Village and talk with the elder. He'll give you back the "Overcoming Shyness" book.
+Take it back to the Onett library to get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213700.png"> | Better Late Than Never... | Ending - Return a book to the Onett Library |10||
+
+Once you're ready, go home in Onett with Paula.
+You'll unlock:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213701.png"> | Kidnap Success! | Ending - Make sure Paula never goes home |10||
+
+Once you get this achievement, reset the game and load your save file. 
+You'll need to defeat Giygas again!
+
+After defeating Giygas for a second time... This time, take Paula to Polestar.
+
+Goodbye, Paula! You'll unlock:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213699.png"> | Polestar Reunion | Ending - Escort Paula back home |10||
+
+And now, go back home and talk to your mom to roll the credits!
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213698.png"> | Smiles and Tears | Ending - Return home |10||
+
+I really hope you enjoyed EarthBound! It's a beautiful game. 
+If you're using the Camera Shy Subset, go to the next section of the guide!
+
+Also, if you enjoyed the guide or you found it helpful, it'd mean the world if you could wishlist my game, Sea of Souls, on Steam! 
+If you liked EarthBound, I'm sure you'll like Sea of Souls a whole lot! :)
+
+## Camera Shy Subset
 
