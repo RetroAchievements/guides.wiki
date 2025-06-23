@@ -623,7 +623,7 @@ By doing this, you should get:
 
 That's all folks. Let's get back to the Main Story.
 
-## Early Game - Part II
+---
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
