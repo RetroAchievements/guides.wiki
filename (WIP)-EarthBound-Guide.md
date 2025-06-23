@@ -594,7 +594,7 @@ The only items you need to get to the Talah Rama are:
 Take your time to do this. It can get kind of obnoxious. 
 You can get a Fire Pendant, the Neutralizer and a Bag of Dragonite. Neat!
 
-### Achievement Cleanup #1
+### Achievement Cleanup
 
 If you talk to the Monkey next to the Talah Rama and follow him, you'll learn PSI Teleport α.
 
@@ -868,6 +868,9 @@ If you grabbed all gifts in Dungeon Man and Deep Darkness, you should also unloc
 
 Defend with Ness and Paula, Multi Bottle Rocket with Jeff.
 
+Master Barf drops the Casey Bat. **DON'T EQUIP IT!** 
+It might look like a great weapon, but it **MISSES 75% OF THE TIME!**
+
 After defeating Master Barf, you'll reach Tenda Village, a village full of shy little green people.
 You won't be able to talk to them as they're very shy. Talk with the Elder and he'll tell you about a book that can help them overcome their shyness. 
 
@@ -1032,4 +1035,68 @@ Make sure to also get the Sea Pendant and equip it on Ness! This Pendant gives 1
 [Lost Underworld Map](https://starmen.net/mother2/maps/lostunderworld.png)
 
 [Fire Spring Map](https://starmen.net/mother2/maps/firespring.png)
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213667.png"> | Diamond Dogs | Tame Diamond Dog with at least one character Diamondized |25|
+
+This might be a little tricky.
+Make sure that Ness has the Sea Pendant, and equip Paula with the Night Pendant.
+Use PSI Freeze on the first phase of the fight, and use Jeff's Heavy Bazooka.
+Once the second phase starts, wait until Diamond Dog diamondizes either Jeff or Poo.
+
+If Jeff gets diamondized, heal with Ness, PSI Freeze with Paula and Poo until the Diamond Dog becomes tame.
+If Poo gets diamondized, heal with ness, PSI Freeze with Paula, Neutralizer with Jeff to removes the Diamond Dog's psychic shield and then use Multi Bottle Rockets.
+
+As an alternative, you can fly to Winters and fight a Mook, wait until it diamondizes Jeff or Poo and then return to Fire Spring. 
+
+***BEFORE YOU CONTINUE!***
+
+Before heading into the sanctuary...
+Make sure Ness has the Sea Pendant equipped, give him the Franklin Badge and any PP-recovering items you might have!
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213677.png"> | Your Sanctuary VIII | Claim Fire Springs |10|
+
+You'll get this automatically while progressing with the story.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213659.png"> | Who Needs Courage? | Lead all of the Flying Men to their deaths. |10|
+
+In Magicant, there's a house with some bird people that will join your party. Just like the teddy bears, when they receive enough damage, they'll die. A new tombstone will appear next to the house each time a Flying Man dies. There's 5 of them.
+
+The best way to get them killed is fighting Loaded Dice in hopes that they'll summon a Care Free Bomb. 
+
+This might take some time, but you'll eventually get it if you keep fighting the Loaded Dice.
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213668.png"> | Ness' Nightmare | Tame the Sea of Eden boss after it runs out of PP |10|
+
+If you have the Sea Pendant, this should be easy. Make sure you have enough HP and PP before starting the battle!
+
+Just defend/heal until you see the achievement icon pop up on the bottom right of the screen. Ness' Nightmare will use PSI Rockin' α, Shield β and PSI Rockin' Ω. 
+
+Ness' Nightmare has 882 PP. 
+PSI Rockin' α uses 10 PP.
+Shield β also uses 10 PP.
+PSI Rockin' Ω uses 98 PP.
+
+It will take some time, but as long as you have the Sea Pendant and enough PP to heal, you should be alright. 
+
+Once Ness' Nightmare depletes its PP, just Auto-Fight and you'll win!
+
+After defeating Ness' Nightmare you'll get a HUGE bonus on all stats and a whopping 200,000 XP!
+
+Now it's time to farm for three more 1/128 items!
+I waited until this point in the game because of the bonus that Ness' Nightmare gives you. If you farmed for these items you might've gotten to level 99 and you wouldn't have been able to benefit Ness with this huge bonus.
+
+Please read the next Rare Drop section, even if you're only using the main set.
+Now that Ness is an ABSOLUTE UNIT, it's time to farm for:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/213687.png"> | Fix it, Jeff IV | Repair a Broken Parabolic Antenna |10|
 
