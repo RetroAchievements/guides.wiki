@@ -40,7 +40,7 @@ This is where I will explain in bullet point format for what to do through the s
 * If you’ve recruited Opera, the Hoffman Ruins is your chance to recruit Ernest. He is important for stealing two Battle Suits, which are needed for **Combat Ready**. If Opera is not in your party, save this for another playthrough – there aren’t enough Battle Suits available without Ernest
 * Return to Lacour and volunteer to join the front lines. This is when you’ll fight Shin, a battle that cannot be won but must be survived for **Live to Fight Another Day**. **_Once you join the front lines, you will eventually be stranded on El Continent, not allowing you to go back to Cross or Lacour Continents for a long while_**
 * OPTIONAL: If you’re on Rena’s route, Dias can be recruited at the front lines. If you’re on Claude’s route, Leon can be recruited at the settlement on El. These two are mutually exclusive choices determined by which hero you choose
-* Explore Eluria Tower, finding a room with three treasure chests. One of these is the Trickster accessory for **Trickster**, and contributes to **Good Fortune is on Your Side**. Thoroughly clean out the treasures here too, because this is a one-time area that affects **Treasure Hoarder**
+* Explore Eluria Tower, finding a room with three treasure chests. One of these is the Trickster accessory for **Trickster**, and contributes to **Good Fortune is on Your Side**. There are 24 treasures total, but only 23 can be acquired on Disc 1. You have to return here late in Disc 2 and return to the boss room for the last one
 * CLAUDE ONLY: Get beamed up to the Calnus and do some stealing from the NPCs here (one has a Battle Suit). **Family Reunion** is marked as missable because it is not available in Rena’s route
 * That’s everything for Disc 1, so just enjoy the game for a long while 
 
@@ -240,7 +240,7 @@ During the story, the party will be sent to the Lacour Front Lines. There will b
 
 **Open at least 250 treasure chests**
 
-Make sure you open every treasure chest in Eluria Tower, the last dungeon of Disc 1, because it’s the only missable dungeon in the entire game. The next achievement also applies to this.
+The first tricky chest is in Cross Cave, with two visible chests containing a ?MINERAL (Rock) and Lavender, and one invisible one hidden at the top of the black stone thingy in the middle of the room, which hides a ?JEWELRY item (Reverse Doll). After this, there are some missable chests throughout Expel, specifically four in Clik, and four in Herlie if you're on Rena's route and are defeated in the boss battle against Zand she fights during a Private Action. If you don't loot the treasures from Zand's mansion before this, she will not be allowed back in. If you're in Claude's route, this will not be a problem. There are also two chests in Lacour Castle, but only one is accessible during the Lacour Arms Tournament. The other has to wait until Leon temporarily joins the party for Hoffmann Ruins, which you can go to the king's room to access the chest. There is the well-hidden room in Sanctuary of Linga, as well as the hidden room in Hoffmann Ruins that needs to be opened with the bomb. Eluria Tower is not a missable dungeon, since you can return in Disc 2. Of the 24 treasures here, you can only get 23 of them on Disc 1. The last one is in the boss room where Berle is fought.
 
 ***
 
