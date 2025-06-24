@@ -61,7 +61,7 @@ This set, developed by Blazekickn and dude1286, is quite comprehensive, covering
 This guide doesn't have a beat-by-beat walkthrough, but I've linked a few excellent ones in the [Useful Resources](#useful-resources) section if you'd like. I would also recommend checking out the [Achievement Set Tips](#achievement-set-tips) section for some pointers on the set as a whole. After that, feel free to either read through the [General Information](#3-general-information) section for some in-depth tips, or head straight to the [Walkthrough](#4-walkthrough) to begin the game. As always, feel free to message me with any suggestions or corrections!
 
 
-**NOTE: This set is likely to be unmerged in the not-too-distant future. Specific details on the unmerge process will probably be given as we get closer. Hopefully they'll be able to unmerge the sets without players losing progress, but if you're worried about that, it may be prudent to wait until after the unmerge process is complete to tackle this set.**
+**NOTE: This set is likely to be unmerged in the not-too-distant future. This set will be reassigned to Pokemon Red, and Pokemon Blue will receive a brand new set with several different achievements. Only progression achievements and Wario Would Be Proud will be carried over to the new Blue set, so if you're just starting this set it would likely be prudent to play Pokemon Red instead of Blue. You can see the full unmerge details in [this forum post](https://retroachievements.org/forums/topic/10557?comment=293874#293874) and the linked set plan.**
 
 ## Style Notes
 
@@ -144,14 +144,7 @@ This section will pick up where that video left off and explain some intermediat
 ## Red or Blue?
 
 
-**NOTE: This set is likely to be unmerged in the not-too-distant future. As the unmerge approaches, it's probably a good idea to go with whatever version the current set is keeping (as of writing, that's still up in the air).**
-
-* Although this set is doable in either version, Blue has a few quirks that make it slightly better in my opinion.
-* The Game Corner prizes are slightly different in each version, and for whatever reason, buying all Pokemon (required for an achievement) costs about 5000 coins less in Blue than in Red (15670 vs 20179, to be precise).
-* The [Wario Would Be Proud](https://retroachievements.org/achievement/108600) achievement is missable in Red, as Meowth is only available in Blue, and you can discard/overwrite the Pay Day TM. If you're careful, this won't be a problem, but it's something you don't have to worry about if you're playing Blue.
-* Scyther is slightly harder to catch in the Safari Zone than Pinsir, making the [Have Fun](https://retroachievements.org/achievement/108177) achievement slightly harder.
-* I think the version-exclusive Pokemon in Blue are slightly more viable, strictly speaking.
-* All that being said, none of these are a complete deal-breaker, so feel free to play whichever version you prefer.
+**NOTE: This set is likely to be unmerged in the not-too-distant future. As the unmerge approaches, it's probably a good idea to go with Red version, as that is the version that the current set is keeping.**
 
 ---
 
