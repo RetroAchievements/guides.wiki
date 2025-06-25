@@ -2,12 +2,12 @@
 
 |   |   |
 |:--|:--|
-|Set Difficulty|3/10|
-|Approximate time to master|Around 30 Hours, depending on your usage of fast forward|
-|Minimum numbers of playthroughs needed|1|
-|Number of missable achievements|30|
+|Set Difficulty|Main set: 4/10, Rare Drops: 6/10, Camera Shy: 3/10|
+|Approximate time to master|Main set: Around 30 Hours, Rare Drops: Around 30 Hours, Camera Shy: Around 15 Hours |
+|Minimum numbers of playthroughs needed|1 for each set|
+|Number of missable achievements|Main set: 30, Rare Drops: 6|
 |Does difficulty affect achievements?|Not applicable|
-|Hardest achievement of the set|Bionic Slugger|
+|Hardest achievement of the set|Main Set: Bionic Slugger - - Rare Drops: Manly Fish's Brother's Horn of Life / Bionic Kraken's Gutsy Bat - - Camera Shy: Psychic Prodigy's Perilous Quest|
 
 # 2) Introduction
 
@@ -201,9 +201,9 @@ If you're using the Rare Drops Subset, there's a rare drop you can get now.
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/209342.png"> | Insane Cultist's PSI Caramel  | Get a PSI Caramel from an Insane Cultist. |10||
 
-This Rare Drop is MISSABLE! Once you defeat the boss in Happy-Happy HQ, Isane Cultists will stop spawning!
+This Rare Drop is MISSABLE! Once you defeat the boss in Happy-Happy HQ, Insane Cultists will stop spawning!
 
- Isane Cultists have a 1/128 chance of dropping a PSI Caramel. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
+ Insane Cultists have a 1/128 chance of dropping a PSI Caramel. Once you get the drop, MAKE SURE TO ADD IT TO YOUR INVENTORY!
 
 
 [Insane Cultist Suggested Farming Area](http://walkthrough.starmen.net/earthbound/image/128/InsaneCultist.png)
@@ -1484,3 +1484,142 @@ If you liked EarthBound, I'm sure you'll like Sea of Souls a whole lot! :)
 
 ## Camera Shy Subset
 
+"Camera Shy" is a fun challenge. You need to complete the game with the least amount of pictures.
+There's 32 pictures in the game, and 29 of them are avoidable. The idea of this challenge is finishing the game with only 3 pictures in your album.
+I'll quickly describe the places you should AVOID and how to avoid them.
+
+Make sure to save frequently! If you trigger a picture you can just reload your save.
+
+After defeating Starman Jr. DO NOT go back home. Go to the Onett Hotel and SAVE there. From now on, if you die, you should respawn in the Onett Hotel. 
+
+The reason you do this, is because ***Picture #1*** is just outside your house, so if you died and respawned at your house, you'd lose the challenge.
+
+Obviously, don't buy the Onett House so you can avoid ***Picture #2***.
+
+After defeating Titanic Ant and claiming Giant Step you should get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/397304.png"> | Lensophobia | Collect the melody from Giant Step while avoiding the camera as much as possible |5||
+
+On to Twoson!
+Don't enter the Cycle Shop so you can avoid ***Picture #3!***
+
+After erasing the Pencil Statue, don't go north, just cross the bridge. North of the pencil statue is where you get ***Picture #4!***
+
+Once you rescue Paula, don't go directly south, go up and around the cabin to avoid ***Picture #5!***
+
+After defeating Mondo Mole and claiming Lilliput Steps you should get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/397305.png"> | Psychic Phenom's Photo Phobia| Collect the melody from Lilliput Steps while avoiding the camera as much as possible |10||
+
+On Chaos Theater, try to squeeze your way in from the left or right to avoid ***Picture #6***. Be careful when you leave, too.
+
+In Winters, ***Picture #7*** is below the tent next to where you find Tessie. Go around it to avoid the picture.
+
+To avoid ***Picture #8***, just don't read the sign in Brick Road's Maze.
+
+Avoid the Stonehenge Base for now.
+
+Stay away from the big gravestone north of Threed to avoid ***Picture #9***.
+
+***Picture #10*** in Grapefruit Falls is UNAVOIDABLE! This is the first of the three pictures that can't be avoided.
+
+When entering Milky Well, stay as far left as possible so you can avoid ***Picture #11***.
+
+After defeating Trillionage Sprout and claiming Milky Well you should get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/397306.png"> | Candid Camera and the Coy Clairvoyant Kid| Collect the melody from Milky Well while avoiding the camera as much as possible |10||
+
+Once you've freed Threed, don't go in the Circus Tent to avoid ***Picture #12***.
+
+Don't talk to the Black Sesame Seed to avoid ***Picture #13***.
+
+Walk on the lower part of the bridge when entering Fourside to avoid ***Picture #14***.
+
+Stay away from the park north of Monotoli Building and the Fourside Dept. Store to avoid ***Picture #15***.
+
+Stay away from the toys in Fourside Dept. Store to avoid ***Picture #16***.
+
+Okay, this is a really cool one. When you go out of the Gold Mine after defeating the 5 Guardian Diggers, you'll get ***Picture #17***. 
+I've read that some people poison themselves with a Thirsty Coil Snake before the fight with the last guardian digger, but there's a much easier way!
+
+Leave the Gold Mine and walk straight down once you do so you don't trigger the picture. Now just fast forward until all of your characters have sunstroke, and their HP slowly depletes until they die! You'll respawn outside of the gold mine and you'll avoid the picture!
+
+Once you arrive at winters, avoid the Stonehenge Base. We'll be back soon.
+
+After defeating Shrooom! and claiming Rainy Circle you should get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/397307.png"> | Whispering Wonders| Collect the melody from Rainy Circle while avoiding the camera as much as possible |10||
+
+Don't go inside the Summers Hotel so you can avoid ***Picture #18***.
+
+Don't go inside the Summers Restaurant so you can avoid ***Picture #19***.
+
+Stay away from the beach so you can avoid ***Picture #20***.
+
+In Toto, go through the north part. ***Picture #21*** is below the ship captain, so you'll have to go all the way around.
+
+Once you're back to Fourside to get the Fifth Melody, ***Picture #22*** is on the steps outside Fourside Museum. 
+
+There's one trick that you can use to avoid that picture. Use PSI Teleport α to travel over its hot spot. You'll speed right over the hot spot and the game won't even realize it.
+
+Stay away from the sign next to the Dinosaur Bones to avoid ***Picture #23***.
+
+After defeating the Plague Rat of Doom and claiming Magnet Hill you should get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/397308.png"> | Shutter Shunning Superboy | Collect the melody from Magnet Hill while avoiding the camera as much as possible |10||
+
+In Dalaam/Ramma, don't go inside the palace so you can avoid both ***Pictures #24 and #25***.
+
+After defeating Thunder and Storm and claiming Pink Cloud you should get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/397309.png"> | Silent Savior | Collect the melody from Pink Cloud while avoiding the camera as much as possible |10||
+
+In Scaraba, avoid the Bazaar area so you can avoid ***Picture #26***.
+
+Use the PSI Teleport trick to enter the Pyramid and avoid ***Picture #27***. This might take a few tries!
+
+Don't approach the Oasis south of dungeon man so you can avoid ***Picture #28***.
+
+Stay away from the Myna Bird in central Deep Darkness to avoid ***Picture #29***.
+
+When you enter Stonehenge Base, MAKE SURE TO ENTER FROM THE TOP PART! Avoid the lower part or you'll get ***Picture #30***.
+
+That's all the pictures you can avoid!
+
+Once you give the "Overcoming Shyness" book to the Tendas, you'll automatically get the second unavoidable picture, ***Picture #31***.
+
+After defeating Electro Specter and claiming Lumine Hall you should get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/397310.png"> | Telepathic Tyke's Top-Secret Trials | Collect the melody from Lumine Hall while avoiding the camera as much as possible |10||
+
+After defeating Carbon Dog / Diamond Dog and claiming Fire Spring you should get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/397311.png"> | Mystical Mute | Collect the melody from Fire Spring while avoiding the camera as much as possible |10||
+
+Finally, after defeating Giygas and completing the game, you'll get the third and last unavoidable picture, ***Picture #32***.
+
+You'll also get:
+
+| Badge                               | Title | Description | Points |
+| ----------------------------------- | ----- | ----------- | :----: |
+| <img align="left" src="https://media.retroachievements.org/Badge/397312.png"> | Psychic Prodigy's Perilous Quest | Defeat Giygas while avoiding the camera as much as possible |10||
+
+Congratulations for mastering the Camera Shy subset!
+
+Take care! :>
