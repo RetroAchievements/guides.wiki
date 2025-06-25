@@ -19,7 +19,9 @@ But many years after its release, more people started discovering EarthBound thr
 
 Personally, I've played EarthBound for the first time when I was 6 or 7, and I've been a fan of it ever since! I remember being alone at home playing EarthBound on the CRT TV that I had, and having to turn it off when I reached the last part of the game cause it was very spooky!
 
-There's a couple of achievements for getting all gift boxes in specific areas, I'll link a guide for a checklist I made, and I'll point out which gift boxes are missable in the guide, so if you follow the guide without skipping anything, you shouldn't miss anything.
+There's a couple of achievements for getting all gift boxes in specific areas, I'll link a checklist I made, and I'll point out which gift boxes are missable in the guide, so if you follow the guide without skipping anything, you shouldn't miss anything.
+
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
 
 ## What will this guide cover?
 
@@ -116,6 +118,8 @@ You'll get this automatically while progressing with the story.
 
 [Giant Step Map](https://starmen.net/mother2/maps/giantstep.png)
 
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
+
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213696.png"> | Ding-Ding! | Ring the Bell while riding your bike |1||
@@ -178,17 +182,19 @@ In Peaceful Rest Valley, after you've erased the pencil statue, continue going n
 
 There's one gift box with a Teddy Bear in Polestar, too.
 
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
+
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213645.png"> | Caught Blue-handed | Get caught stealing from the Happy Happy Village food stand |5||
 
-Once you reach Happy-Happy Village, on the east side, there'll be a stand with bananas and eggs. Just get one and decide not to pay. After this, talk with the guy near the stand, you'll enter a battle, win and you'll get the achievement.
+MISSABLE! Once you reach Happy-Happy Village, on the east side, there'll be a stand with bananas and eggs. Just get one and decide not to pay. After this, talk with the guy near the stand, you'll enter a battle, win and you'll get the achievement.
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213646.png"> | Insane Killing Spree | Defeat at least eight Insane Cultists in a single battle |5||
 
-Insane Cultists sometimes will call for help. Try always having only one in combat with you, when another cultist joins the battle, kill one. Once the Insane Cultist H joins the battle, kill everyone and you'll get the achievement.
+MISSABLE! Insane Cultists sometimes will call for help. Try always having only one in combat with you, when another cultist joins the battle, kill one. Once the Insane Cultist H joins the battle, kill everyone and you'll get the achievement.
 
 
 
@@ -218,7 +224,7 @@ There's 2 Gift Boxes inside Happy-Happy HQ, which are MISSABLE! Make sure to get
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213660.png"> | Happiness is a Blue Gun | Tame Mr. Carpainter without using any PP |5||
 
-Buy the Sand Lot Bat from the Happy-Happy Village Store and equip it. If you need, buy some food to heal. As long as you have the Franklin Badge that Paula gave you, you should be good, as it will deflect all thunder-based attacks that Mr. Carpainter uses.
+MISSABLE! Buy the Sand Lot Bat from the Happy-Happy Village Store and equip it. If you need, buy some food to heal. As long as you have the Franklin Badge that Paula gave you, you should be good, as it will deflect all thunder-based attacks that Mr. Carpainter uses.
 
 After rescuing Paula, leave the cabin and walk straight down, you'll get ***Picture #4!***
 
@@ -240,11 +246,13 @@ Don't forget to loot the Happy Happy HQ Gift Boxes, those are MISSABLE!!!
 
 [Lilliput Steps Map](https://starmen.net/mother2/maps/lilliputsteps.png)
 
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
+
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213661.png"> | Whac-a-Mole | Tame Mondo Mole, and don't let Paula's HP reach zero |5||
 
-Use PSI Paralysis on that bastard to make this achievement much easier. Use PSI Thunder with Paula, it'll fail many times, but once it hits it will deal a good amount of damage.
+MISSABLE! Use PSI Paralysis on that bastard to make this achievement much easier. Use PSI Thunder with Paula, it'll fail many times, but once it hits it will deal a good amount of damage.
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
@@ -312,7 +320,7 @@ This is not missable, but I'd recommend doing it now that you only have Jeff. Th
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213648.png"> | Brains vs. Brawn | Solo a Cave Boy with Jeff |5||
 
-Make sure to have the Hard Hat, the Cheap Bracelet and the Stun Gun equipped. Heal yourself with food if needed. Shouldn't be too hard. DON'T use Jeff's Bottle Rocket, you'll need that very soon.
+MISSABLE! Make sure to have the Hard Hat, the Cheap Bracelet and the Stun Gun equipped. Heal yourself with food if needed. Shouldn't be too hard. DON'T use Jeff's Bottle Rocket, you'll need that very soon.
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
@@ -328,6 +336,8 @@ MAKE SURE TO GRAB EVERYTHING IN SNOW WOOD, THOSE GIFT BOXES ARE MISSABLE!
 
 There's a single gift box on the second floor of the lab.
 
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
+
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
@@ -339,7 +349,7 @@ You'll get this automatically while progressing with the story.
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/423114.png"> | Ghostly Photobomb | Have your picture taken while at least one person in your party is possessed by a ghost |10||
 
-Make sure to not have the picture on the north of the Threed Graveyard. 
+MISSABLE! Make sure to not have the picture on the north of the Threed Graveyard. 
 Get into a fight with a Zombie Possessor, get one of your characters possessed, and then walk up to the gravestone that's all by itself between the two main graveyards. You'll get ***Picture #8!***
 
 By doing this, if you're following the guide, you should also get:
@@ -388,6 +398,8 @@ After this medicinal herb break, go into Milky Well to get ***Picture #10!***
 
 [Milky Well Map](https://starmen.net/mother2/maps/milkywell.png)
 
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
+
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213672.png"> | Your Sanctuary III | Claim Milky Well |5||
@@ -400,6 +412,8 @@ This can be a tough boss fight if you're not prepared. PSI Rockin' and Fire work
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213684.png"> | Fix it, Jeff! | Repair a Broken Air Gun |5|| |
 | <img align="left" src="https://media.retroachievements.org/Badge/213685.png"> | Fix it, Jeff II | Repair a Broken Laser |5||
+
+Fix it, Jeff! is MISSABLE! If you throw the Broken Air Gun away you'll miss this achievement permanently.
 
 If Jeff's IQ is high enough, he'll work through the night when sleeping at a hotel and fix broken items. You can sleep over and over on Saturn Valley's Hotel until you get it.
 You need 12 IQ to repair the Broken Air Gun to turn it into a Magnum Air Gun. (Found in Snow Wood)
@@ -417,7 +431,7 @@ Walk in front of the Circus Tent to get ***Picture #11!***
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/423113.png"> | Pre-Teen Crisis | Get food out of the trash while Ness is broke and homesick |10||
 
-When Ness is between levels 16-75, he has a ~1% chance of getting Homesick after every battle. Homesickness will cause Ness to have a chance of missing turns while in combat. By this point in the game you've probably gotten Homesick. 
+MISSABLE! When Ness is between levels 16-75, he has a ~1% chance of getting Homesick after every battle. Homesickness will cause Ness to have a chance of missing turns while in combat. By this point in the game you've probably gotten Homesick. 
 There're two ways of curing Homesickness, either going back home and talking to your mom, or calling her. 
 
 To do this achievement, you'll need to be Homesick. You might get Homesick while farming Foppies. Once Ness is Homesick, return to Threed, deposit ALL of your money into the bank so you have $0 cash. Then, check the Trash Cans in Threed, one of them has a Skip Sandwich. Once you get it, this achievement will pop up. 
@@ -441,7 +455,7 @@ When approaching Fourside, walk near the top of the bridge to get ***Picture #13
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213628.png"> | Dry White Toast | Catch the 'Runaway Five' at the Topolla Theater |5||
 
-Once you arrive at Fourside, enter Topolla Theater and buy a ticket, then watch the Runaway Five's performance.
+MISSABLE! Once you arrive at Fourside, enter Topolla Theater and buy a ticket, then watch the Runaway Five's performance.
 
 Walk between the Fourside Dept. Store and Monotoli Building, to get ***Picture #14!***
 
@@ -474,6 +488,8 @@ When coming out of the Gold Mine, you should get ***Picture #15!***
 [Dusty Dunes Desert Map](https://starmen.net/mother2/maps/dustydunesdesert.png)
 
 [Gold Mine Map](https://starmen.net/mother2/maps/goldmine.png)
+
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
 
 
 
@@ -513,13 +529,13 @@ This is MISSABLE! Once you defeat the boss fight at the top of the Fourside Dept
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213662.png"> | The Auto-Fight of Your Life | Tame the Department Store Spook using only Auto-Battle |10||
 
-Pray to RN-Jegus. If you want to increase your odds, buy a Teddy Bear...  
+MISSABLE! Pray to RN-Jegus. If you want to increase your odds, buy a Teddy Bear...  
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213654.png"> | Everdead | Try Everdred's patience as he shares his last words |5||
 
-Just keep asking him to repeat his story until he gets fed up. Pretty funny scene :)
+MISSABLE! Just keep asking him to repeat his story until he gets fed up. Pretty funny scene :)
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
@@ -530,6 +546,8 @@ You'll get this automatically while progressing with the story.
 Make sure to get ALL 5 Gifts in Moonside, these are **MISSABLE!**
 
 [Moonside Map](https://starmen.net/mother2/maps/moonside.png)
+
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
 
 
 ---
@@ -591,6 +609,8 @@ The only items you need to get to the Talah Rama are:
 
 [Monkey Caves Map](https://starmen.net/mother2/maps/monkeycaves.png)
 
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
+
 Take your time to do this. It can get kind of obnoxious. 
 You can get a Fire Pendant, the Neutralizer and a Bag of Dragonite. Neat!
 
@@ -629,7 +649,7 @@ That's all folks. Let's get back to the Main Story.
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213655.png"> | Metal Gear Solid  | Skip past all the Robo Sentries on the 48th floor |25||
 
-Might take a few tries. Buy 2 Skip Sandwiches DX and save on the First Floor of the Monotoli Building so you can just reload your game if you fail.
+MISSABLE! Might take a few tries. Buy 2 Skip Sandwiches DX and save on the First Floor of the Monotoli Building so you can just reload your game if you fail.
 
 [Recommended Route](https://youtu.be/5ErnH2tF99c?si=g-bSwvmoVRQJdgZY)
 
@@ -658,7 +678,7 @@ This isn't missable, but I think this is a good moment to farm for this. You'll 
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213663.png"> | Trippy Wallpaper, Man | Tame Shrooom! with at least one character Mushroomized |10||
 
-Use PSI Fire with Paula and any Bottle Rockets you might have with Jeff. You can also try using PSI Flash β with Ness. It might Insta-kill it.
+MISSABLE! Use PSI Fire with Paula and any Bottle Rockets you might have with Jeff. You can also try using PSI Flash β with Ness. It might Insta-kill it.
 If Ness is mushroomized, don't use PSI Rockin'. If Paula is mushroomized, don't use PSI Fire. 
 You can also just defend with your mushroomized character if you want, it's safer.
 
@@ -728,11 +748,13 @@ This is a pretty straight-forward boss fight. Use PSI Freeze with Paula and Poo,
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/423103.png"> | Surprise Unveiling | Loot all gift boxes and chests in Fourside and Moonside |5||
 
-If you grabbed all 5 gifts in Moonside and the 2 gifts on Monotoli Building, the last gift you need should be in Magnet Hill. It contains the Carrot Key.
+MISSABLE! If you grabbed all 5 gifts in Moonside and the 2 gifts on Monotoli Building, the last gift you need should be in Magnet Hill. It contains the Carrot Key.
 
 [Moonside Map](https://starmen.net/mother2/maps/moonside.png)
 
 [Monotoli Building Map](https://starmen.net/mother2/maps/monotolibuilding.png)
+
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
 
 When coming out of the Fourside Museum, you should get ***Picture #22!***
 10 More to go!
@@ -763,11 +785,13 @@ If you got all gift boxes in Dalaam and Pink Cloud, you should also get:
 
 [Pink Cloud Map](https://starmen.net/mother2/maps/pinkcloud.png)
 
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
+
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213664.png"> | Feel the Thunder | Tame Thunder and Storm without the Franklin Badge |10||
 
-Call Escargo Express to deposit the Franklin Badge. Apparently PSI Flash isn't allowed for this achievement, so don't use that. 
+MISSABLE! Call Escargo Express to deposit the Franklin Badge. Apparently PSI Flash isn't allowed for this achievement, so don't use that. 
 PSI Freeze with Paula and Poo, Bottle Rockets with Jeff, Ness should heal the party when necessary.
 
 | Badge                               | Title | Description | Points |
@@ -824,6 +848,8 @@ If you opened the caskets in Threed, and all the sarcophagi in the Pyramid, you 
 
 [Pyramid Map](https://starmen.net/mother2/maps/pyramid.png)
 
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
+
 Walk around the desert south of Dungeon Man to get ***Picture #28!***
 
 | Badge                               | Title | Description | Points |
@@ -838,6 +864,8 @@ When you enter Dungeon Man for the second time to look for the submarine, make s
 
 [Dungeon Man Map](https://starmen.net/mother2/maps/dungeonman.png)
 
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
+
 Buy a Multi Bottle Rocket from the Military Guy in Deep Darkness. You'll need it soon.
 
 In Deep Darkness, use the Hawk's Eye to reveal the dark parts of the map.
@@ -847,6 +875,8 @@ In Deep Darkness, use the Hawk's Eye to reveal the dark parts of the map.
 | <img align="left" src="https://media.retroachievements.org/Badge/213683.png"> | Truffle Uppagus | Find a Magic Truffle in Deep Darkness. |5||
 
 [Deep Darkness Map](https://starmen.net/mother2/maps/deepdarkness.png)
+
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
 
 There's 5 total. You only need 1, though.
 
@@ -858,15 +888,19 @@ If you grabbed all gifts in Dungeon Man and Deep Darkness, you should also unloc
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/423105.png"> | Deep Dive Surprise | Loot all gift boxes in Dungeon Man and Deep Darkness |5||
 
+MISSABLE!
+
 [Dungeon Man Map](https://starmen.net/mother2/maps/dungeonman.png)
 
 [Deep Darkness Map](https://starmen.net/mother2/maps/deepdarkness.png)
+
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213665.png"> | OHKO | Tame the Deep Darkness boss in only one move |10||
 
-Defend with Ness and Paula, Multi Bottle Rocket with Jeff.
+MISSABLE! Defend with Ness and Paula, Multi Bottle Rocket with Jeff.
 
 Master Barf drops the Casey Bat. **DON'T EQUIP IT!** 
 It might look like a great weapon, but it **MISSES 75% OF THE TIME!**
@@ -891,6 +925,8 @@ There's 25 (26) Trash Cans in the game.
 
 You should be able to get this achievement now.
 
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
+
 Leave Tenda Village to receive two calls.
 
 Walk to the Stonehenge base entrance from below to get ***Picture #30!***
@@ -901,7 +937,7 @@ Farming session incoming!
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213688.png"> | Kingly Regalia I | Obtain the Sword of Kings |10||
 
-Even if you're not using the Rare Drops subset, there's five 1/128 items you'll need to farm in order to master the main EarthBound set. The first one of those five is the Sword of Kings.
+MISSABLE! Even if you're not using the Rare Drops subset, there's five 1/128 items you'll need to farm in order to master the main EarthBound set. The first one of those five is the Sword of Kings.
 Please read the next Rare Drop section, even if you're only using the main set.
 
 ---
@@ -958,7 +994,7 @@ Military Octobots have a 1/128 chance of dropping a Meteotite. Once you get the 
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213666.png"> | Because I Know Something You Don't Know | Defeat Starman Deluxe ... using only your left hand. |10||
 
-Win the fight by only using the D-Pad and L to confirm. Bash with everyone and use Multi Bottle Rockets with Jeff. 
+MISSABLE! Win the fight by only using the D-Pad and L to confirm. Bash with everyone and use Multi Bottle Rockets with Jeff. 
 
 After defeating Starman DX, talk with the Mr. Saturn on the room to the left to receive the Saturn Ribbon. Also talk to Apple Kid, he'll tell you where to find Overcoming Shyness. Teleport to Onett and look for the book in the library. (First Room on the leftmost bookshelf)
 
@@ -980,7 +1016,7 @@ That's all the pictures! the last picture will be added to your album automatica
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213637.png"> | You've Come Farther | Chill out and reminisce again, you've earned it! |5||
 
-Same thing as in Saturn Valley. After curing everyone's shyness, talk to the Tenda next to the chief and enjoy...
+MISSABLE! Same thing as in Saturn Valley. After curing everyone's shyness, talk to the Tenda next to the chief and enjoy...
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
@@ -1010,6 +1046,8 @@ Also, if you opened all the gift boxes in Stonehenge Base and Lumine Hall, you s
 
 [Lumine Hall Map](https://starmen.net/mother2/maps/luminehall.png)
 
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
+
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213676.png"> | Your Sanctuary VII | Claim Lumine Hall |5||
@@ -1036,11 +1074,13 @@ Make sure to also get the Sea Pendant and equip it on Ness! This Pendant gives 1
 
 [Fire Spring Map](https://starmen.net/mother2/maps/firespring.png)
 
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
+
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213667.png"> | Diamond Dogs | Tame Diamond Dog with at least one character Diamondized |25|
 
-This might be a little tricky.
+MISSABLE! This might be a little tricky.
 Make sure that Ness has the Sea Pendant, and equip Paula with the Night Pendant.
 Use PSI Freeze on the first phase of the fight, and use Jeff's Heavy Bazooka.
 Once the second phase starts, wait until Diamond Dog diamondizes either Jeff or Poo.
@@ -1065,7 +1105,7 @@ You'll get this automatically while progressing with the story.
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213659.png"> | Who Needs Courage? | Lead all of the Flying Men to their deaths. |10|
 
-In Magicant, there's a house with some bird people that will join your party. Just like the teddy bears, when they receive enough damage, they'll die. A new tombstone will appear next to the house each time a Flying Man dies. There's 5 of them.
+MISSABLE! In Magicant, there's a house with some bird people that will join your party. Just like the teddy bears, when they receive enough damage, they'll die. A new tombstone will appear next to the house each time a Flying Man dies. There's 5 of them.
 
 The best way to get them killed is fighting Loaded Dice in hopes that they'll summon a Care Free Bomb. 
 
@@ -1077,12 +1117,14 @@ Make sure to get all 5 Gift Boxes in Magicant. These are **MISSABLE!**
 
 [Magicant Map](https://starmen.net/mother2/maps/magicant.png)
 
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
+
 
 | Badge                               | Title | Description | Points |
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213668.png"> | Ness' Nightmare | Tame the Sea of Eden boss after it runs out of PP |10|
 
-If you have the Sea Pendant, this should be easy. Make sure you have enough HP and PP before starting the battle!
+MISSABLE! If you have the Sea Pendant, this should be easy. Make sure you have enough HP and PP before starting the battle!
 
 Just defend/heal until you see the achievement icon pop up on the bottom right of the screen. Ness' Nightmare will use PSI Rockin' α, Shield β and PSI Rockin' Ω. 
 
@@ -1363,6 +1405,10 @@ There's only 1 present in the Cave of the Past. If you opened all presents in Ma
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/423108.png"> | Present Parade | Loot all gift boxes in Magicant and Cave of the Past |5||
 
+MISSABLE!
+
+[Treasure Checklist](https://docs.google.com/spreadsheets/d/1u0dnjbhQsMfj9epJEawFRIHnbHYMdA4N4N9swtzy5T0/edit?usp=sharing)
+
 Now prepare for the most tedious achievement in the EarthBound set... Getting the Gutsy Bat.
 
 | Badge                               | Title | Description | Points |
@@ -1406,7 +1452,7 @@ Once you're prepared, start the final battle.
 | ----------------------------------- | ----- | ----------- | :----: |
 | <img align="left" src="https://media.retroachievements.org/Badge/213669.png"> | In the Bowels of Hell | Defeat Giygas' servant without letting anyone's HP drop to zero |10||
 
-On the first phase of the battle, bash Giygas' servant with Ness, PSI Shield Σ with Paula to make Giygas' PSI Rockin' disappear, Multi Bottle Rocket (Or Heavy Bazooka) with Jeff to Giygas' Servant and PSI Freeze γ to Giygas' Servant with Poo. 
+MISSABLE! On the first phase of the battle, bash Giygas' servant with Ness, PSI Shield Σ with Paula to make Giygas' PSI Rockin' disappear, Multi Bottle Rocket (Or Heavy Bazooka) with Jeff to Giygas' Servant and PSI Freeze γ to Giygas' Servant with Poo. 
 On the next turn, do the same but instead of PSI Shield Σ with Paula, use PSI Freeze Ω on Giygas' Servant. 
 
 You should easily beat this first phase and get the achievement. 
