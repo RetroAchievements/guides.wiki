@@ -24,7 +24,7 @@
 
 ### Progression <sub><sup>(6 achievements, 25 points)</sup></sub>
 
-Starting off, you will earn one achievement for each set of 5 levels completed.
+Starting off, you will earn one achievement for each set of 5 levels completed. If you're having trouble beating a particular level, [here is a wonderful walkthrough video by Alexandre Barbieri](https://www.youtube.com/watch?v=tOFsuSC4XuU&list=RDtOFsuSC4XuU). It even has timestamps in the description so you can jump straight to the level you're interested in!
 
 <div style="background-color: #f0f0f0; padding: 10px;">
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/595462.png">
