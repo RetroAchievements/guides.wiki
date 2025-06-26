@@ -4,6 +4,8 @@ Hello, and welcome to my missables guide for _Star Ocean: Second Evolution_, the
 
 First of all, I would like to direct your attention to _Second Story_’s [guide that I wrote]( https://github.com/RetroAchievements/guides/wiki/Star-Ocean:-The-Second-Story-Missable-Achievements-Guide), specifically the [In-Depth Gameplay Analysis]( https://github.com/RetroAchievements/guides/wiki/Star-Ocean:-The-Second-Story-In%E2%80%90Depth-Gameplay-Analysis) to get you up to speed with how both games function. My primary purpose for this guide is to point out the differences and how they will affect your runs here, since I don’t address anything for _Second Evolution_ there.
 
+**_From here on out, there will be story spoilers involved. If you wish not to be spoiled, please stop reading here and play the game first._**
+
 ***
 
 # Second Story vs. Second Evolution changes
