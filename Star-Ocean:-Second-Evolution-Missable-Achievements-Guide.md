@@ -272,6 +272,12 @@ The Aeterna can also be produced as a mystery ?WEAPON item, so have someone who 
 
 If you’re curious as to whether or not you could do this process for the other characters’ gear, you potentially could if you have the time and patience. This was something I did in a casual playthrough of _Second Story_, doing what I could to craft the best possible weapons and armor for every character except Noel and Chisato (plus Welch, who doesn’t exist there). [These are the results of that work]( https://drive.google.com/file/d/1Dt2WaP8uyPkN_mt4h0VzUUGei1zO5Xfg/), which you can do the research at [RPG Shrines]( https://shrines.rpgclassics.com/psx/so2/weapons.shtml) to learn how to make everything. Note that I did not use the Treasure Chest from the old man in Marze to get myself anything potentially better than what’s shown here, and certain weapons were way too hard to Customize without Orchestra. Please don’t chew me out if you think a better piece of gear should be here.
 
+Welch's armor set is the same as for Precis and Chisato. If you want to make a good early-game weapon for her, there are some options that others have debated. I went with Furious Handy Stick, which involves a chain of Customizations:
+
+* Handy Stick + Gold = Worrying Handy Stick
+* Worrying Handy Stick + Damascus = Annoying Handy Stick
+* Annoying Handy Stick + Rainbow Diamond = Furious Handy Stick
+
 ***
 
 ![](https://media.retroachievements.org/Badge/552166.png) [The Eccentric Creator (5)]( https://retroachievements.org/achievement/484169)
