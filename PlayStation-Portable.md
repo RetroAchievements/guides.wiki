@@ -10,3 +10,4 @@ List of Guides (Alphabetical)
 |Shadow of Destiny \| Shadow of Memories|[Full](Shadow-of-Destiny-%7C-Shadow-of-Memories-(PlayStation-Portable))|[3945](https://retroachievements.org/game/3945)|
 |Silent Hill: Origins|[Full](https://github.com/RetroAchievements/guides/wiki/Silent-Hill:-Origins)|[3927](https://retroachievements.org/game/3927)
 |SpongeBob's Truth or Square|[Full](SpongeBob's-Truth-or-Square-(PSP))|[18350](https://retroachievements.org/game/18350)|
+|Star Ocean: Second Evolution|[[m]](https://github.com/RetroAchievements/guides/wiki/Star-Ocean:-Second-Evolution-Missable-Achievements-Guide)|[3909](https://retroachievements.org/game/3909)|
