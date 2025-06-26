@@ -409,13 +409,6 @@ Get all Pokémon in your party to level 50. If you don't want to grind for this 
 
 ***
 
-![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/92344.png) [Going All the Way (10)]( https://retroachievements.org/achievement/4440)   
-_Get the Pokemon in Slot 1 from Level 99 to Level 100._
-
-Level up your Pokémon in Slot 1 from 99 to 100. If you did a Pikachu-only run, your Pikachu should be around level 80-90 when reaching the league, so just keep fighting the league over and over again for those final levels. If you didn't do a Pikachu-only run, get a Mewtwo and use the same tactic as mentioned before.
-
-***
-
 ![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/92363.png) [Who Needs Flash? (10)]( https://retroachievements.org/achievement/81680)   
 _Navigate Rock Tunnel from Route 9 to Lavender Town without using Flash._
 
