@@ -278,7 +278,7 @@ If you’re curious as to whether or not you could do this process for the other
 
 **Recruit Welch as a permanent member of the party**
 
-This needs to wait until the Laceur Armory Contest is over. Once you reach that point, initiate a Private Action in Laceur to meet Welch. This is missable because Laceur’s state will update from “normal” to “evacuated” after handing the rare herbs to Bowman, and Welch is not available during the “evacuated” state.
+This needs to wait until the Laceur Armory Contest is over, and you also need to have a party of four characters for the PA to activate. Once you reach that point, initiate a Private Action in Laceur to meet Welch. This is missable because defeating the boss at Hoffman Ruins locks you out of getting her.
 
 ***
 
