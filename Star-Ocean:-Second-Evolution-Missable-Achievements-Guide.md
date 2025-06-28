@@ -223,6 +223,8 @@ As far as dungeons go, I would worry only about Field of Might and Phynal for re
 
 **Krosse Cave:** There is a [completely obscured chest]( https://drive.google.com/file/d/18Ct1OPwmvm661DfN-fO7PG2em6CX9QBz) containing a ?JEWELRY item
 
+**Salva Mines:** You need to trigger Ashton's recruitment quest to be able to access the dragon area of the mines. From personal experience, I went straight to recruiting Opera without doing anything with Ashton, but wound up being barred from exploring the back of the cavern to pick up the chests there once I returned to Expel from Energy Nede. Needless to say, it was incredibly frustrating for me, so make sure to at least trigger the sidequest and pick up the chests. There are two chests behind the two-headed dragon, but I've never tested if it's possible to go back for them after deciding to avoid responsibility and running away from Ashton, or if getting every treasure chest in the game is only possible on a run where Ashton is recruited.
+
 **Sacred Grounds of Linga:** there is a fairly well-hidden path way in the back of the cavern, shown in [this screenshot]( https://drive.google.com/file/d/1L2LmfhTjtMs7cQfcQKxfE_xPmGIF3W0L). Beyond the save point is a room with some treasures and the boss battle against three Vesseyas. This is relevant for **Unnatural Den of Beasts**
 
 **Hoffman Ruins:** there are seven switches you can press, which are bombs that damage the immediate area and injure your party members. You want to actually activate [this specific switch]( https://drive.google.com/file/d/1G-TXPweX-0YHRjXxK1E3ylZhmD_xjAOG) to open up a room containing some chests. From the entrance, just keep going right for a few screens. None of the other switches have any hidden rooms or chests, so you can ignore them
