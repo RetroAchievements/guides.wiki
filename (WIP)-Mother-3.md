@@ -1,0 +1,1 @@
+Claimed by [Blushfulcorn](https://retroachievements.org/user/Blushfulcorn)
