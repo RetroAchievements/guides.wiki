@@ -211,6 +211,8 @@ AND
 
 **Loot all the non-dungeon treasure chests on Planet Expel, and loot all the treasure chests in the game respectively**
 
+Since this turned out to be a bigger pain in the rear than I had expected, I made a [checklist](https://github.com/RetroAchievements/guides/wiki/Star-Ocean:-Second-Evolution-Treasures-Guide) of all the treasures and any important notes, which are likewise repeated here due to the time-sensitive nature of some chests.
+
 If you’re familiar with Cave of Trials in _Second Story_, you would know about three chests tied to having specific characters in your party. They have not been included in the overall tally of chests since it would only be possible to open them all in a Claude playthrough – Leon is tied to one of the chests, and he can only be recruited in Claude’s route. If these chests had been included, it would be impossible to get them all in a Rena playthrough for this reason. If you want to open every last one though, it would have to be a Claude run that includes Celine, Ashton and Leon.
 
 In Kurik, there is a chest in the Mansion on the Hill that contains a Lyre, and three chests in the restaurant Captain’s Cabin that contain Seafood, Grains and Vegetables. All of these will be lost once the earthquake and tsunami destroy the city.
