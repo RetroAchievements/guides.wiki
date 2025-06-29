@@ -2,7 +2,7 @@
 
 Claimed by [Blushfulcorn](https://retroachievements.org/user/Blushfulcorn)
 
-Progress: Chapter 1 Cleared
+Progress: Chapter 1 Cleared (12% achievements)
 
 # Synopsis
 |Mother 3                                |                                  |
@@ -167,7 +167,7 @@ This is also where you'll grind for...
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205054.png"> | Father Figure | Achieve level 20 with Flint | Missable |
+|<img align="middle" src="https://media.retroachievements.org/Badge/205054.png"> | Father Figure | Achieve level 20 with Flint | 10 | Missable
 
 
 - Battle Memory: Beanling.
