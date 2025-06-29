@@ -242,6 +242,8 @@ During the story, the party will be sent to the Lacour Front Lines. There will b
 
 The first tricky chest is in Cross Cave, with two visible chests containing a ?MINERAL (Rock) and Lavender, and one invisible one hidden at the top of the black stone thingy in the middle of the room, which hides a ?JEWELRY item (Reverse Doll). After this, there are some missable chests throughout Expel, specifically four in Clik, and four in Herlie if you're on Rena's route and are defeated in the boss battle against Zand she fights during a Private Action. If you don't loot the treasures from Zand's mansion before this, she will not be allowed back in. If you're in Claude's route, this will not be a problem. There are also two chests in Lacour Castle, but only one is accessible during the Lacour Arms Tournament. The other has to wait until Leon temporarily joins the party for Hoffmann Ruins, which you can go to the king's room to access the chest. There is the well-hidden room in Sanctuary of Linga, as well as the hidden room in Hoffmann Ruins that needs to be opened with the bomb.
 
+There was also an unbelievably annoying trio of chests in Fienal's sixth floor that tripped me up during my run of _Second Evolution_ which requires opening every chest in the game. You **_MUST_** open the chests on Floor 6 before activating the orange switch just south of the green switch. The door leading to the treasure room will be permanently shut on you once you hit the orange switch, and there is no way to reopen it.
+
 ***
 
 ![](https://media.retroachievements.org/Badge/185118.png) [Trickster (5)](https://retroachievements.org/achievement/164529)
