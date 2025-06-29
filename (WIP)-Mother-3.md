@@ -189,6 +189,7 @@ Appears rarely just south of Fuel's house.
 
 - Battle Memory: Mischievious Mole (back)
 
+- Battle Memory: Agitated Boar
 
 > 1 obvious present on the way (16/26)
 
