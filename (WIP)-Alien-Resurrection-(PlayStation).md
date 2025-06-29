@@ -310,6 +310,35 @@ Collect all Items in "Military System Complex" [One Session]</pre>
 
 ---
 
+## Maximum Security
+
+<figure>
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384265.png">
+<pre><b><a href="https://retroachievements.org/achievement/339737">Maximum Security Collector</a></b>
+Collect all Items in "Maximum Security" [One Session]</pre>
+</figure>
+
+> [!NOTE]  
+> There's a total of 51 items.
+
+<details><summary>Visual Guide</summary>
+
+| # | Screenshot |
+| --- | --- | 
+| #1 Pulse Rifle Clip | ![Alien Resurrection](https://github.com/user-attachments/assets/a0b4624f-2f29-4447-9fee-dc840445d2f2) |
+| #2 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/6aea23e1-a8a9-41ac-86c4-dd4872208563) |
+| #3 Flamethrower Canister | ![Alien Resurrection](https://github.com/user-attachments/assets/8711939b-e7d5-4f82-9985-05bb3bea71ea) |
+| #4 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/733d96d3-c7ba-4fbd-b4c1-f46bc41ab237) |
+| #5, #6, #7 Shotgun Shells, Pulse Rifle Clip, Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/34d20cb7-ad9c-4aa2-80d7-040400f7d77a) |
+| #8 Pulse Rifle Clip | ![Alien Resurrection](https://github.com/user-attachments/assets/50d04e80-f608-4ef6-a0fd-97aa871fbecb) |
+| #9 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/b52139e7-1e77-4447-abde-3f085315ab0f) |
+| #10, #11 Portable Autodoc Unit, Shotgun Shells| ![Alien Resurrection (USA) 2025-06-29-16-09-17](https://github.com/user-attachments/assets/45789b4e-1364-48d3-805d-d49fe0edbb76) |
+| #12 Pulse Rifle Clip | ![Alien Resurrection](https://github.com/user-attachments/assets/995b0fcd-8aab-4658-96c9-9150768c7a1b)|
+
+</details> 
+
+---
+
 # **Achievement List**
 
 - Difficulty: 3 (Easy), 5 (Normal), 8 (Hard)
