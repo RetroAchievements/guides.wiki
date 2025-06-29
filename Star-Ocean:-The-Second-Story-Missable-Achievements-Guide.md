@@ -93,6 +93,16 @@ At the beginning of Rena’s campaign, she will be able to show Claude around Ar
 
 ***
 
+![](https://media.retroachievements.org/Badge/10938.png) [Treasure Hoarder (25)](https://retroachievements.org/achievement/164592)
+
+**Open at least 250 treasure chests**
+
+The first tricky chest is in Cross Cave, with two visible chests containing a ?MINERAL (Rock) and Lavender, and one invisible one hidden at the top of the black stone thingy in the middle of the room, which hides a ?JEWELRY item (Reverse Doll). After this, there are some missable chests throughout Expel, specifically four in Clik, and four in Herlie if you're on Rena's route and are defeated in the boss battle against Zand she fights during a Private Action. If you don't loot the treasures from Zand's mansion before this, she will not be allowed back in. If you're in Claude's route, this will not be a problem. There are also two chests in Lacour Castle, but only one is accessible during the Lacour Arms Tournament. The other has to wait until Leon temporarily joins the party for Hoffmann Ruins, which you can go to the king's room to access the chest. There is the well-hidden room in Sanctuary of Linga, as well as the hidden room in Hoffmann Ruins that needs to be opened with the bomb.
+
+There was also an unbelievably annoying trio of chests in Fienal's sixth floor that tripped me up during my run of _Second Evolution_ which requires opening every chest in the game. You **_MUST_** open the chests on Floor 6 before activating the orange switch just south of the green switch. The door leading to the treasure room will be permanently shut on you once you hit the orange switch, and there is no way to reopen it.
+
+***
+
 ![](https://media.retroachievements.org/Badge/185155.png) [Good Fortune is on Your Side (10)](https://retroachievements.org/achievement/164593)
 
 **Obtain and equip all three accessories which periodically give you random items**
@@ -233,16 +243,6 @@ If you’ve recruited Opera, this is your opportunity to recruit Ernest. He is i
 **Survive the encounter with Shin at Lacour Front Line without any casualties**
 
 During the story, the party will be sent to the Lacour Front Lines. There will be a boss encounter with Shin, an annoying flying enemy who can hit pretty hard and takes no damage from your attacks. The battle is on a timer, so you need to survive without anyone getting KO’ed. The easiest way to do this is to just use a party of Claude and Rena, controlling Claude and running around while Rena keeps up with healing. You ideally want her to learn Fairy Heal at level 52 for the best single target healing, but you may also want to use items for an emergency. Shin’s most dangerous attack is where he throws a spinning blade at someone, which is very difficult to dodge. His other attacks are Spoiling, which is simple to dodge, and the AoE spell Foehn that doesn’t do much damage.
-
-***
-
-![](https://media.retroachievements.org/Badge/10938.png) [Treasure Hoarder (25)](https://retroachievements.org/achievement/164592)
-
-**Open at least 250 treasure chests**
-
-The first tricky chest is in Cross Cave, with two visible chests containing a ?MINERAL (Rock) and Lavender, and one invisible one hidden at the top of the black stone thingy in the middle of the room, which hides a ?JEWELRY item (Reverse Doll). After this, there are some missable chests throughout Expel, specifically four in Clik, and four in Herlie if you're on Rena's route and are defeated in the boss battle against Zand she fights during a Private Action. If you don't loot the treasures from Zand's mansion before this, she will not be allowed back in. If you're in Claude's route, this will not be a problem. There are also two chests in Lacour Castle, but only one is accessible during the Lacour Arms Tournament. The other has to wait until Leon temporarily joins the party for Hoffmann Ruins, which you can go to the king's room to access the chest. There is the well-hidden room in Sanctuary of Linga, as well as the hidden room in Hoffmann Ruins that needs to be opened with the bomb.
-
-There was also an unbelievably annoying trio of chests in Fienal's sixth floor that tripped me up during my run of _Second Evolution_ which requires opening every chest in the game. You **_MUST_** open the chests on Floor 6 before activating the orange switch just south of the green switch. The door leading to the treasure room will be permanently shut on you once you hit the orange switch, and there is no way to reopen it.
 
 ***
 
