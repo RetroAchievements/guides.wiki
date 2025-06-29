@@ -1,6 +1,6 @@
 ![Banner](https://cdn.wikibound.info/6/6b/Mother_3_Final_Logo.png)
 
-Claimed by [Blushfulcorn](https://retroachievements.org/user/Blushfulcorn)
+Claimed by [Blushfulcorn](https://retroachievements.org/user/Blushfulcorn) with help from [Blais](https://retroachievements.org/user/Blais)
 
 Progress: Chapter 1 Cleared (12% achievements)
 
@@ -24,11 +24,12 @@ The set has 132 achievements and 700 points.
 - This guide does not cover the [[Melody Master]](https://retroachievements.org/game/30988) subset.
 - I will not cover in-depth battle strategies. However, you shouldn't underestimate your buffing tools like Defense Down and Offense Up.
 - The back of Wess's house has an unlimited supply of Thunder Bombs that gets restocked every once in a while.
+- The Battle Memory is an item that tracks every enemy you fight, including if you saw the alternative sprite or not.
 - The Battle Memory is obtained in chapter 2, but enemies are still tracked before that. 
 - As a general rule of thumb, enemies that have "forced" encounters cannot be flipped with Duster's Siren Beetle. Be warned that, rarely, some forced enemies can be fought normally, and so are flippable. 
 - Not every enemy has an alternative sprite.
 - Whenever I specify (front), it means you'll get the back sprite later in the game (for convenience).
-- This is how you get alternative sprites without Duster when enemies don't run away from you (it's very jank and annoying):
+- You have to get green swirls for the alternative sprite when you don't have Duster and when enemies don't run away from you (it's very jank and annoying):
 
 ![GIF showcasing how to get a green swirl on enemies](https://github.com/blushfulcorn/mother-3-guide/blob/main/green%20swirl.gif?raw=true)
 
@@ -38,7 +39,7 @@ The set has 132 achievements and 700 points.
 | ----------------------------------- | ----- | ----------- | :----: | --------- |
 |<img align="middle" src="https://media.retroachievements.org/Badge/204957.png"> | You Handsome Devil | Look at yourself in the mirror while in your pajamas  | 1 | Missable |
 
-Self explanatory. As soon as you wake up look at the mirror.
+Self explanatory. As soon as you wake up look in the mirror.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -193,7 +194,7 @@ Appears rarely just south of Fuel's house.
 
 > 1 obvious present on the way (16/26)
 
-By now you should have 17/170 normal sprites, 12/144 alt sprites and 16/26 presents. You'll soon reach a point of no return.
+By now you should have 17/170 normal sprites, 12/144 alt sprites and 16/26 presents. The frog bridge is a point of no return.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
