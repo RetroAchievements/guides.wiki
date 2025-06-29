@@ -252,7 +252,7 @@ Collect all Items in "Military System Complex" [One Session]</pre>
 </figure>
 
 > [!NOTE]  
-> There's a total of 63 items.
+> There's a total of 63 items (required 61).
 
 <details><summary>Visual Guide</summary>
 
@@ -319,7 +319,7 @@ Collect all Items in "Maximum Security" [One Session]</pre>
 </figure>
 
 > [!NOTE]  
-> There's a total of 51 items.
+> There's a total of 51 items (required 50).
 
 <details><summary>Visual Guide</summary>
 
