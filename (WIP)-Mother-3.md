@@ -11,7 +11,7 @@ Progress: Chapter 1 Cleared (12% achievements)
 | Approximate time to master             | 30-40 hours                      |
 | Minimum numbers of playthroughs needed | 1                                |
 | Number of missable achievements        | 88                               |
-| Does difficulty affect achievements?   | Not applicable                   |
+| Does difficulty affect achievements?   | No                   |
 | Hardest achievement of the set         | [Alternative Encounter Expert (50)](https://retroachievements.org/achievement/184445)|
 
 # Introduction
@@ -21,7 +21,7 @@ The set has 132 achievements and 700 points.
 
 ## Notes & Advice
 - Pressing A to the beat of the song will start a combo, until 16 hits. Putting an enemy to sleep will play the heartbeat.
-- This guide does not cover the [[Melody Master]](https://retroachievements.org/game/30988) subset.
+- This guide does not cover the [[Melody Master]](https://retroachievements.org/game/30988) subset. Please check out [supersoup](https://retroachievements.org/user/supersoup)'s amazing [spreadsheet](https://tinyurl.com/9z78tejk).
 - I will not cover in-depth battle strategies. However, you shouldn't underestimate your buffing tools like Defense Down and Offense Up.
 - The back of Wess's house has an unlimited supply of Thunder Bombs that gets restocked every once in a while.
 - The Battle Memory is an item that tracks every enemy you fight, including if you saw the alternative sprite or not.
@@ -29,7 +29,7 @@ The set has 132 achievements and 700 points.
 - As a general rule of thumb, enemies that have "forced" encounters cannot be flipped with Duster's Siren Beetle. Be warned that, rarely, some forced enemies can be fought normally, and so are flippable. 
 - Not every enemy has an alternative sprite.
 - Whenever I specify (front), it means you'll get the back sprite later in the game (for convenience).
-- You have to get green swirls for the alternative sprite when you don't have Duster and when enemies don't run away from you (it's very jank and annoying):
+- You have to get green swirls (approach from behind) for the alternative sprite when you don't have Duster (it's very jank and annoying). When you're overleveled enough, enemies will start running away from you which makes it very easy.
 
 ![GIF showcasing how to get a green swirl on enemies](https://github.com/blushfulcorn/mother-3-guide/blob/main/green%20swirl.gif?raw=true)
 
@@ -47,7 +47,9 @@ Self explanatory. As soon as you wake up look in the mirror.
 
 Change your clothes, then run into Hinawa to obtain some bread.
 
-- Battle Memory: Mole Cricket
+Complete the running tutorial and fight your first enemy.
+
+- Battle Memory: Mole Cricket (forced)
 
 ## Chapter 1: Night of the Funeral
 
@@ -65,6 +67,8 @@ When you first gain control of Flint, look inside Boney's doghouse for the Stick
 
 > 2 presents in the Crossroads (3/26)
 
+Stop by the sanctuary and give your name.
+
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204871.png"> | Cookie Monster | Take all of Mike's slightly unclean cookies during the forest fire. | 1 | Missable
@@ -74,16 +78,13 @@ Keep pestering Mike at the start of the forest for all of his cookies.
 
 - Battle Memory: Mr. Batty (front)
 
+> 1 present near the frog. (4/26)  
+
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204959.png"> | A Relaxing Hot Spring | Heal Flint in the Sunshine Forest Hot Spring | 1 | Missable
 
 Also self explanatory. Heal Flint using the hot springs west of the house.
-
-
-> 1 present near the frog. (4/26)  
-
-
 
 - Battle Memory: Yammonster
 
@@ -91,18 +92,18 @@ Also self explanatory. Heal Flint using the hot springs west of the house.
 
 > 1 present around some fire. (5/26)
 
+On your way to save Fuel, you'll fight:
 
-- Battle Memory: Firefly
-- Battle Memory: Flying Mouse (front)
+- Battle Memory: Firefly (forced)
+- Battle Memory: Flying Mouse (front) (forced) 
 
-
-When you save Fuel, Tazmily village opens up:
+When you save Fuel, Tazmily Village opens up:
 
 > 1 present in Yado Inn
 
 > 1 present near Reggie's hut (to the west)
 
-> 1 present on the beach
+> 1 present on the beach (further west)
 
 > 1 present near Wess's house (to the east) (9/26)
 
@@ -117,6 +118,7 @@ New enemies appear in Sunshine Forest:
 
 > 2 presents on the way north (12/26)
 
+With Boney's help, Duster will be able to assist you.
 
 After Duster lets you scale up the wall, go to the cave on the right for:
 
@@ -128,7 +130,9 @@ After Duster lets you scale up the wall, go to the cave on the right for:
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204960.png"> | Deconstructed Caribou | Defeat the Reconstructed Caribou. | 5 | Progression
 
-By now you should have 9/170 enemy sprites and 3/144 alternative sprites
+By now you should have 9/170 enemy sprites and 3/144 alternative sprites.
+
+Lucas and Claus are now safe around a campfire.
 
 Before you talk to your kids, look around for:
 
@@ -158,9 +162,11 @@ New enemies appear in Sunshine Forest:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205043.png"> | Ashes to Ashes, Soot to Soot | 3 | Missable |
+|<img align="middle" src="https://media.retroachievements.org/Badge/205043.png"> | Ashes to Ashes, Soot to Soot | Defeat a Soot Dumpling | 3 | Missable
 
-An uncommon enemy will appear where Fuel's house used to be. Do not run into it or it will disappear. It has 32 HP and so much defense your attacks deal 1 damage. Learn the enemy's heartbeat and defeat it before it gets blown away by the wind for a staggering 1000 XP.
+- Battle Memory: Soot Dumpling
+
+An uncommon enemy will appear where Fuel's house used to be. Do not run into it or it will disappear. It has 36 HP and so much defense your attacks deal 1 damage. Learn the enemy's heartbeat and defeat it before it gets blown away by the wind for a staggering 1000 XP.
 
 ![Image of a Soot Dumpling in the overworld](https://github.com/blushfulcorn/mother-3-guide/blob/main/soot%20dumpling.png?raw=true)
 
@@ -202,15 +208,15 @@ By now you should have 17/170 normal sprites, 12/144 alt sprites and 16/26 prese
 
 The cow near the frog gives you Fresh Milk. Wait long enough so it turns into Rotten Milk.
 
+After talking to the Magypsies, enter the cave for:
+
 - Battle Memory: Mr. Batty (back)
 
-<ins>In the cave.</ins>
+> 3 presents in the dark cave (19/26)
 
-
-> 3 presents are found in the dark cave (19/26)
+When you reach the exit:
 
 > 1 present in the cave with the Pigmasks (20/26)
-
 
 - Battle Memory: Balding Eagle (front)
 
@@ -254,6 +260,6 @@ Bombs are your best friend.
 
 You should have 21/170 enemy sprites and 13/144 alt sprites.
 
-# Chapter 2: Thief Adventure
+## Chapter 2: Thief Adventure
 
 W.I.P
