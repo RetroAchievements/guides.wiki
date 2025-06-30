@@ -400,7 +400,7 @@ You can do this later if you want, but if you want an extra challenge you can do
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/205040.png"> | Dairy Expert | Eat some Yogurt outside of battle. | 3 | Missable
 
-The Ghost Knight will always drop Yogurt.
+The Ghost Knight will drop Yogurt 70% of the time, otherwise wait 30 minutes for Rotten Milk to turn into Yogurt (or refight the miniboss).
 
 Keep advancing.
 
