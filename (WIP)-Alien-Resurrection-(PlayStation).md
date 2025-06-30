@@ -368,6 +368,40 @@ Collect all Items in "Maximum Security" [One Session]</pre>
 
 ---
 
+## Mess Hall Complex
+
+<figure>
+<img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384266.png">
+<pre><b><a href="https://retroachievements.org/achievement/339739">Mess Hall Complex Collector</a></b>
+Collect all Items in "Mess Hall Complex" [One Session]</pre>
+</figure>
+
+> [!NOTE]  
+> There's a total of 16 items.
+
+<details><summary>Visual Guide</summary>
+
+
+| # | Screenshot |
+| --- | --- | 
+| #1 Grenade Shells | ![Alien Resurrection](https://github.com/user-attachments/assets/6f538218-8734-4112-ab6a-61480db648fd) |
+| #2 Portable Autodoc Unit | ![Alien Resurrec](https://github.com/user-attachments/assets/ad02d6c3-6515-42e2-b0ce-aafe29710931) |
+| #3 Medium Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/f0b7018c-6c25-4e9c-9299-658c3e0de65e) |
+| #4 Grenade Launcher | ![Alien Resurrect](https://github.com/user-attachments/assets/231bb3d0-79ff-4633-ae09-f9ec33cf644d) |
+| #5 Grenade Shells | ![Alien Resurrec](https://github.com/user-attachments/assets/435378d6-ace7-4985-8ad1-b0309a650f1c) |
+| #6 Small Medikit | ![Alien Resurrecti](https://github.com/user-attachments/assets/ebefeb48-0c42-43fc-995a-74aa87f0da4e) |
+| #7 Shotgun Shells | ![Alien Resurrection](https://github.com/user-attachments/assets/ba9a0686-6e71-43fc-83d4-c2bbb49418e9)|
+| #8 Shotgun Shells | ![Alien Resurr](https://github.com/user-attachments/assets/75ee0ff4-71b5-494b-9b05-acec1b7fcae0) |
+| #9 Grenade Shells | ![Alien Resurr](https://github.com/user-attachments/assets/098dcfcf-293b-42ab-99d2-438d836a1715) |
+| #10 Portable Autodoc Unit | ![Alien Resurrectio](https://github.com/user-attachments/assets/b3806600-44ae-4a67-94f7-501836bf6fb9) |
+| #11, #12 Small Medikit, Portable Autodoc Unit | ![Alien Resurrecti](https://github.com/user-attachments/assets/7c867bd8-4952-4ee3-a349-06a280ac182e) |
+| #13 Grenade Launcher | ![Alien Resurrec](https://github.com/user-attachments/assets/1c731fbe-e42b-43db-af1a-7d2ff6fac2d7) |
+| #14, #15, #16 Shotgun Shells (x3) | ![Alien Resurrectio](https://github.com/user-attachments/assets/4323fe79-0169-4ab2-8c51-3498d3c2fdba) |
+
+</details> 
+
+---
+
 # **Achievement List**
 
 - Difficulty: 3 (Easy), 5 (Normal), 8 (Hard)
