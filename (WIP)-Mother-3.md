@@ -2,7 +2,7 @@
 
 Claimed by [Blushfulcorn](https://retroachievements.org/user/Blushfulcorn) with help from [Blais](https://retroachievements.org/user/Blais)
 
-Progress: Chapter 2 Cleared (21% achievements)
+Progress: Chapter 3 Cleared (26% achievements)
 
 # Synopsis
 |Mother 3                                |                                  |
@@ -24,7 +24,8 @@ Progress: Chapter 2 Cleared (21% achievements)
 * [Walkthrough](#walkthrough)
     * [Chapter 1: Night of the Funeral](#chapter-1-night-of-the-funeral)
     * [Chapter 2: Thief Adventure](#chapter-2-thief-adventure)
-    * [Chapter 3: The Suspicious Peddler (WIP)](#chapter-3-the-suspicious-peddler)
+    * [Chapter 3: The Suspicious Peddler](#chapter-3-the-suspicious-peddler)
+    * [Chapter 4: Club Titiboo](#chapter-4-club-titiboo)
 </details>
 
 # Introduction
@@ -354,7 +355,7 @@ Once you get to the dining room, enter the kitchen for:
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/204966.png"> | Blue Ribbon Campaign | Open your first blue present | 1 | Regular
+|<img align="middle" src="https://media.retroachievements.org/Badge/204966.png"> | Blue Ribbon Campaign | Open your first blue present | 1 | Normal
 
 > Blue present (17/24)
 
@@ -462,8 +463,130 @@ Get ready for the boss, you cannot use Kumatora's PSI.
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204970.png"> | Thief Adventure | Complete Chapter 2 | 1 | Progression
 
-You should have 48/140 enemy sprites and 38/144 alternative sprites.
+You should have 48/140 enemy sprites and 38/144 alt sprites.
 
 ## Chapter 3: The Suspicious Peddler
+
+You don't have Duster anymore, so you have to do the old fashioned green swirl method.
+
+After the introductory cutscene, look around the desert for:
+
+- Battle Memory: Dung Beetle
+
+> 1 present northwest of the oasis (1/19)
+
+> 1 present south of the oasis (2/19)
+
+- Battle Memory: Sand Lizard
+
+> 1 present in the small alcove left of the main path (3/19)
+
+- Battle Memory: Sara-Sara-Sahara
+
+> 1 present southwest of the big room (4/19)
+
+> 1 present more to the north with Bug Spray (see below) (5/19)
+
+> 1 present left of the last one (6/19)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204971.png"> | Not So Great Antlion | Defeat a Great Antlion using bug spray on the first turn. (excluding the frog Great Antlion) | 3 | Missable
+
+- Battle Memory: Great Antlion
+
+The left path takes you to a room with Dung. You can give Dung to the Dung Beetle near the oasis for a small XP boost.
+
+> 1 present near the Cactus Wolf (7/19)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204972.png"> | One Prickly Pupper | Defeat the Cactus Wolf | 5 | Progression
+
+By now you should have 53/170 enemy sprites, 42/144 alt sprites and 7/19 presents.
+
+Go down to the Candrum Underpass.
+
+> 1 present in the hallway (8/19)
+
+> Blue present (9/19)
+
+> 2 presents near the Instant Revitalizing Device (11/19)
+
+- Battle Memory: HUGE Pillbug
+
+> 2 presents in the tank room (13/19)
+
+> 2 presents before the Gooey Goo (15/19)
+
+- Battle Memory: Gooey Goo (forced)
+
+Sleep at Yado Inn and assist Fassad with his speech.
+
+You may notice an achievement appear in the corner, don't worry about it now.
+
+Fassad will tell you to deliver four Happy Boxes to the residents, but you only need to deliver three. You may save right after the speech since the timer starts as soon as you leave the room.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204931.png"> | Special Delivery! | Complete the Carrier Monkey event within 5 minutes or less. (But you're still punished, Bad Monkey!) | 10 | Missable
+
+**IMPORTANT**: Do NOT use fast-forward at all!
+
+The Happy Boxes are at the graveyard:
+
+![Happy Boxes at the graveyard](https://github.com/blushfulcorn/mother-3-guide/blob/main/happy%20boxes.png?raw=true)
+
+Mapson also gives you a marked map:
+
+![Mapson's map](https://github.com/blushfulcorn/mother-3-guide/blob/main/salsa%20map.png?raw=true)
+
+These are the houses:
+
+![House 1](https://github.com/blushfulcorn/mother-3-guide/blob/main/house%201.png?raw=true)
+
+![House 2](https://github.com/blushfulcorn/mother-3-guide/blob/main/house%202.png?raw=true)
+
+![House 3](https://github.com/blushfulcorn/mother-3-guide/blob/main/house%203.png?raw=true)
+
+When you're done, rush back to Fassad.
+
+You will now go to Osohe Castle with Fassad. You may try to get to the top floor for flavor text, but the game will tell you to go to the basement anyway.
+
+> 1 present right by the basement entrance ladder (16/19)
+
+- Battle Memory: Cheery Skeleton
+
+<ins>For the back sprite, run while going down the ladder and spin around the skeleon while it's getting up.</ins>
+
+- Battle Memory: Li'l Big Bro
+
+> 1 present past the top-most Li'l Big Bro (17/19)
+
+> 1 present to the right of the room, after going down the long ladder (18/19)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204932.png"> | Presents for a Monkey | Open all available Chapter 3 Present Boxes. [19] | 10 | Missable
+
+1 present to the left.
+
+When Kumatora will let you escape from Fassad, run to the forest.
+
+No boss challenge achievement this time.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204973.png"> | Porco Destructo | Defeat the Pork Tank | 10 | Progression
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204974.png"> | The Suspicious Peddler | Complete Chapter 3 | 1 | Progression
+
+You should have 58/170 enemy sprites and 46/144 alt sprites.
+
+## Chapter 4: Club Titiboo
+
+**IMPORTANT NOTE**: By the end of the chapter, your party must have every member's level sum be 35 or less, watch your level ups closely!
 
 W.I.P
