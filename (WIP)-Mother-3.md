@@ -571,7 +571,7 @@ You will now go to Osohe Castle with Fassad. You may try to get to the top floor
 
 1 present to the left.
 
-When Kumatora will let you escape from Fassad, run to the forest.
+When Kumatora rescues you from Fassad, run into the forest.
 
 No boss challenge achievement this time.
 
