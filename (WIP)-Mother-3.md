@@ -2,7 +2,7 @@
 
 Claimed by [Blushfulcorn](https://retroachievements.org/user/Blushfulcorn) with help from [Blais](https://retroachievements.org/user/Blais)
 
-Progress: Chapter 1 Cleared (12% achievements)
+Progress: Chapter 2 Cleared (21% achievements)
 
 # Synopsis
 |Mother 3                                |                                  |
@@ -10,9 +10,22 @@ Progress: Chapter 1 Cleared (12% achievements)
 | Set Difficulty                         | 6/10                             |
 | Approximate time to master             | 30-40 hours                      |
 | Minimum numbers of playthroughs needed | 1                                |
-| Number of missable achievements        | 88                               |
+| Number of missable achievements        | 88 (66%)                         |
 | Does difficulty affect achievements?   | No                   |
 | Hardest achievement of the set         | [Alternative Encounter Expert (50)](https://retroachievements.org/achievement/184445)|
+
+<details>
+<summary>
+  Table of Contents
+  </summary
+
+* [Introduction](#introduction)
+    * [Notes & Advice](#notes-&-advice)
+* [Walkthrough](#walkthrough)
+    * [Chapter 1: Night of the Funeral](#chapter-1-night-of-the-funeral)
+    * [Chapter 2: Thief Adventure](#chapter-2-thief-adventure)
+    * [Chapter 3: The Suspicious Peddler (WIP)](#chapter-3-the-suspicious-peddler)
+</details>
 
 # Introduction
 Mother 3 is a story-rich role-playing game developed by Brownie Brown and published by Nintendo for the Game Boy Advance in 2006. It's the sequel to EarthBound and features many improvements to the overall experience, such as the removal of the hospital system in favor of freely available hot springs. New gameplay features are introduced, for example enemies now have heartbeats that must be followed to string together stronger attacks. The game is split into 8 chapters.
@@ -231,10 +244,7 @@ When you reach the exit:
 
 Pick up Claus's shoe.
 
-
-- Battle Memory: Tree
-
-<ins>The back sprite is easy since running into it stuns it.</ins>
+- Battle Memory: Tree (front)
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -261,5 +271,199 @@ Bombs are your best friend.
 You should have 21/170 enemy sprites and 13/144 alt sprites.
 
 ## Chapter 2: Thief Adventure
+
+Wess will tell you to grab your Thief Tools in the basement.
+
+> 5 presents in the basement (5/24)
+
+The Siren Beetle will be of most help. It has a 75% chance of flipping an enemy.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204965.png"> | Honor Among Thieves | Steal 50,000 DP from Butch | 1 | Missable
+
+Look in the well and "steal" the bag of money.
+
+You'll be forced into a battle with 4 zombies.
+
+They'll spawn regularly afterwards:
+
+- Battle Memory: Zombie Man
+
+- Battle Memory: Zombie Lady
+
+- Battle Memory: Zombie Dog
+
+- Battle Memory: Mobile Grave
+
+Enter Nippolyte's Shack for:
+
+> 2 presents (7/24)
+
+Go into the tunnel for:
+
+- Battle Memory: Detached Slug
+
+- Battle Memory: Spineless Lobster
+
+> 1 present in the first room (8/24)
+
+> 1 present near the end guarded by slugs (9/24)
+
+Enter Osohe Castle. Before interacting with the statue holding the iron ball, enter the door on the left.
+
+> 1 present near the rubble (10/24)
+
+Take the main path.
+
+> 1 present on the staircase (11/24)
+
+Take the left door to go to the hot springs.
+
+> 1 present near the frog (12/24)
+
+Enter the right door to get to the basement for:
+
+- Battle Memory: Stinky Ghost
+
+- Battle Memory: Arachnid!
+
+> 2 presents (14/24)
+
+- Battle Memory: Big Bro
+
+- Battle Memory: Barrel Man
+
+Enter the left door for:
+
+> 1 present (15/24)
+
+Now enter the middle door and buy the Rope Snake with 1 Rotten Eclair
+
+Go up a floor and enter the closest door for:
+
+> 1 present (16/24)
+
+- Battle Memory: Artsy Ghost
+
+Now go through the hallway.
+
+- Battle Memory: Ghost Armor
+
+Once you get to the dining room, enter the kitchen for:
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204966.png"> | Blue Ribbon Campaign | Open your first blue present | 1 | Regular
+
+> Blue present (17/24)
+
+- Battle Memory: Violent Roach
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205044.png"> | Vicious and Delicious | Defeat a Strawberry Slime without using EXP altering items. | 3 | Missable
+
+- Battle Memory: Strawberry Slime
+
+Once you scale up the dining room wall, take the bottom door for:
+
+> 1 present (18/24)
+
+Use your trusty Rope Snake to cross the gap.
+
+- Battle Memory: Carpet Monster
+
+Before you enter the door blocked by the ghost, go left to save. You'll probably need it.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205026.png"> | Fresh Kicks | Obtain the Durable Shoes from Osohe Castle | 3 | Missable
+
+> 1 present in the Knight room (19/24)
+
+Before you fight the entire armor, get the sprites (back, too) for the singular pieces. Yes, they have unique sprites.
+
+- Battle Memory: Ghost Shield
+
+- Battle Memory: Ghost Sword
+
+- Battle Memory: Ghost Knight (don't forget the back sprite!)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204928.png"> | Night-Knight | Defeat the Ghost Knight in Osohe Castle during Chapter 2. | 3 | Missable
+
+You can do this later if you want, but if you want an extra challenge you can do it right now.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205040.png"> | Dairy Expert | Eat some Yogurt outside of battle. | 3 | Missable
+
+The Ghost Knight will always drop Yogurt.
+
+Keep advancing.
+
+- Battle Memory: Rockin' Ghost
+
+- Battle Memory: Pseudoor
+
+You should have 41/170 normal sprites, 32/144 alternative sprites and 19/24 presents.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204967.png"> | Classical Combat | Defeat Mr. Passion | 5 | Progression
+
+This fight is somewhat hard so it may take a few tries.
+
+Take the Spittoon and rush back to Wess.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204968.png"> | Clay Fighter | Defeat a Clayman | 5 | Progression
+
+You'll fight a miniboss on the way back to the top floor.
+
+Now that the castle is invaded, look for:
+
+- Battle Memory: Pigmask
+
+- Battle Memory: Recon Mech
+
+After the dance party, you'll finally meet Kumatora who will join you.
+
+- Battle Memory: Lingering Spirit
+
+> 1 present in the frog room (20/24)
+
+- Battle Memory: Osohe Cape
+
+> 1 obvious present on the way (21/24)
+
+> 2 presents in the broom room (23/24)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204930.png"> | Presents for a Thief | Open all available Chapter 2 Present Boxes. [24] | 10 | Missable
+
+1 present at the end of the final hallway.
+
+Get ready for the boss, you cannot use Kumatora's PSI.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204969.png"> | Sneaky Tsunami | Defeat the Oh-So-Snake | 10 | Progression
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204929.png"> | Oh-So-Little Magic Power | Defeat the Oh-So-Snake without using any of Kumatora's PP. | 10 | Missable
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204970.png"> | Thief Adventure | Complete Chapter 2 | 1 | Progression
+
+You should have 48/140 enemy sprites and 38/144 alternative sprites.
+
+## Chapter 3: The Suspicious Peddler
 
 W.I.P
