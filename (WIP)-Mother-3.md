@@ -2,10 +2,14 @@
 
 Claimed by [Blushfulcorn](https://retroachievements.org/user/Blushfulcorn) with help from [Blais](https://retroachievements.org/user/Blais)
 
-Progress: Chapter 3 Cleared (26% achievements)
+Progress: Chapter 4 Cleared (34% achievements)
+
+DM me on retroachievements.org or Discord for fact checking or proofreading.
+
+2/7/25
 
 # Synopsis
-|Mother 3                                |                                  |
+|Mother 3                                | Set by blendedsea                |
 |:---------------------------------------|:---------------------------------|
 | Set Difficulty                         | 6/10                             |
 | Approximate time to master             | 30-40 hours                      |
@@ -26,6 +30,7 @@ Progress: Chapter 3 Cleared (26% achievements)
     * [Chapter 2: Thief Adventure](#chapter-2-thief-adventure)
     * [Chapter 3: The Suspicious Peddler](#chapter-3-the-suspicious-peddler)
     * [Chapter 4: Club Titiboo](#chapter-4-club-titiboo)
+    * [Chapter 5: Tower of Thunder (WIP)](#chahpter-5-tower-of-thunder)
 </details>
 
 # Introduction
@@ -588,5 +593,213 @@ You should have 58/170 enemy sprites and 46/144 alt sprites.
 ## Chapter 4: Club Titiboo
 
 **IMPORTANT NOTE**: By the end of the chapter, your party must have every member's level sum be 35 or less, watch your level ups closely!
+
+3 years have passed since the last chapter.
+
+Take Boney with you.
+
+Yado Inn has a present with your first Trivia Card of four.
+
+Wess's house is now a Nursing Home, and has a few things:
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204976.png"> | Thanks for Visiting | Get some spending money from Mike | 1 | Missable
+
+Talk to Mike in the first room from the right.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204975.png"> | I Haven't Croaked Yet | Talk to the frog in Old Man's Paradise | 1 | Missable
+
+The Crossroads have 3 extra presents:
+
+> 1 present in the northwest (1/25)
+
+> 1 present in the northeast (2/25)
+
+> 1 present in the southeast (3/25)
+
+Sunshine Forest has new presents and enemies too!
+
+> 1 present near the hot springs house (4/25)
+
+- Battle Memory: Slitherhen
+
+- Battle Memory: Really Flying Mouse
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205045.png"> | Back in Black | Defeat a Black Beanling without using EXP altering items. | 3 | Missable
+
+- Battle Memory: Black Beanling
+
+Will appear exactly where the normal Beanling does.
+
+![Black Beanling](https://github.com/blushfulcorn/mother-3-guide/blob/main/black%20beanling.png?raw=true)
+
+- Battle Memory: Grated Yammonster (front)
+
+> 1 present behind the Grated Yammonster (5/25)
+
+> 1 present to the north (6/25)
+
+> 1 present at the dead end (7/25)
+
+> 2 presents north of the dead end (9/25)
+
+- Battle Memory: Big Spud Bug
+
+Walk on the train station to learn more about Duster's whereabouts.
+
+Talk to Wess and you can finally walk on the rails.
+
+- Battle Memory: Ramblin' Mushroom (front)
+
+- Battle Memory: Squawking Stick
+
+> 1 present behind a Squawking Stick in the forest area. (10/25)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204977.png"> | This Isn't What It Looks Like, I Swear | Unlock Lucas's PSI powers | 1 | Progression
+
+Boney will alert you of something. Talk to the Magypsy in the hot spring to unlock your basic PSI powers.
+
+- Battle Memory: Muttshroom (front)
+
+- Battle Memory: Reconstructed Mole
+
+- Battle Memory: Cattlesnake (don't actually fight it!)
+
+> 1 present near the station (11/25)
+
+> 1 present behind the Squawking Sticks (12/25)
+
+> 1 present around construction work (13/25)
+
+Before entering the factory, let's explore around a bit.
+
+The enemies are incredibly strong at this point of the game.
+
+- Battle Memory: Pigtunia
+
+- Battle Memory: Batangutan
+
+> Blue present near the ropeway (14/25)
+
+- Battle Memory: Dogfish
+
+- Battle Memory: Ostrelephant (front)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205041.png"> | Boiling Point | Eat a Hot Spring Egg outside of battle. | 1 | Missable
+
+When you reach the hot spring, talk to the chicken for an egg. Take it with you into the hot spring to turn it into the Hot Spring Egg.
+
+> 1 present by a tree (15/25)
+
+> 1 present in the northern room (16/25)
+
+By now you should have 72/170 enemy sprites, 55/144 alt sprites and 16/25 presents. Working at the factory is a point of no return.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204978.png"> | It's a Living | Earn your first paycheck | 3 | Normal
+
+Don't worry, there's nothing in the factory.
+
+You can now enter Club Titiboo.
+
+After listening to the concert you'll obtain a free DCMC Pamphlet, keep it for later.
+
+In the tunnel, don't follow Violet. Instead, go down for:
+
+- Battle Memory: Slimy Slug
+
+> 2 presents. One of them has a Made-You-Look which will come in handy very soon. (18/25)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204979.png"> | You're One Gross Kid! | Get on Kumatora's bad side | 1 | Missable
+
+When Kumatora asks you to take a shower, keep saying no.
+
+The mouse in the attic sells Made-You-Looks, if you can afford/want them, get 4.
+
+Enter the immediate left door for a
+
+> Blue present (19/25)
+
+Now enter the right door.
+
+- Battle Memory: Arachnid!!!
+
+Go immediately up.
+
+> 1 present (20/25)
+
+Go back and right.
+
+- Battle Memory: Greedier Mouse.
+
+> 1 present (21/25)
+
+Run to the main room again and go left.
+
+> 1 present (22/25)
+
+Go up.
+
+- Battle Memory: Elder Batty
+
+Keep going right.
+
+- Battle Memory: Beaten Drum
+
+<ins>If you're planning to make progress on the Melody Master subset, this is the ONLY missable enemy since it cannot change music in the Battle Memory!</ins>
+
+- Battle Memory: Gently Weeping Guitar
+
+> 1 present (23/25)
+
+Enter the bottom left door.
+
+> 1 present (24/25)
+
+Now, the bottom right door. If you go straight down, you'll find a frog room.
+
+The 3 presents don't count and are just for on-demand healing.
+
+When you're ready, go left.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204934.png"> | Presents from a Modern Era | Open all available Chapter 4 Present Boxes. [25] | 10 | Missable
+
+1 present behind the Beaten Drum.
+
+I hope you counted your levels up until now!
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204980.png"> | While My Bass Gently Weeps | Defeat the Jealous Bass | 10 | Progression
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204933.png"> | Come Together, Right Now, Over Me | Defeat the Jealous Bass with a combined party level of 35 or less. | 10 | Missable
+
+There's no shame in resetting if you run out of bombs.
+
+Don't worry, you can't lose to the Rock-Paper-scissors matches.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204981.png"> | Club Titiboo | Complete Chapter 4. | 1 | Progression
+
+You should have 77/170 enemy sprites and 59/144 alt sprites.
+
+### Chapter 5: Tower of Thunder
 
 W.I.P
