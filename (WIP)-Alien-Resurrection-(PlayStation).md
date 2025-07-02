@@ -410,6 +410,15 @@ Collect all Items in "Mess Hall Complex" [One Session]</pre>
 
 ## Warehouse Complex
 
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384354.png) | Relentless Mercenary | Release the Docking Clamps |
+| ![](https://media.retroachievements.org/Badge/384355.png) | Relentless Mercenary - Ripley 8 | Release the Docking Clamps [Hard] |
+
+Video guide how to beat on [hard](https://www.youtube.com/watch?v=XCfluzpzwaU)
+
+---
+
 <figure>
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384267.png">
 <pre><b><a href="https://retroachievements.org/achievement/339740">Warehouse Complex Collector</a></b>
@@ -424,7 +433,7 @@ Collect all Items in "Warehouse Complex" [One Session]</pre>
 | # | Screenshot |
 | --- | --- | 
 | #1 Shotgun | ![Alien Resurrection (USA) 2025-07-01-16-08-13](https://github.com/user-attachments/assets/2ed009e2-c2ce-4bf1-8a3b-cd201a03321d)  |
-| #2 | ![Alien Resurrectio](https://github.com/user-attachments/assets/d62d4946-3ad4-477c-80bb-55de9571821a)  |
+| #2 Rocket Shells | ![Alien Resurrectio](https://github.com/user-attachments/assets/d62d4946-3ad4-477c-80bb-55de9571821a)  |
 | #3 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-07-01-16-09-58](https://github.com/user-attachments/assets/39c50406-25d2-497e-901a-4ad7c25727e5) |
 | #4 Shotgun Shells | ![Alien Resur](https://github.com/user-attachments/assets/61b7045d-d963-4561-b968-9d8a32cf1ca0) |
 | #5, #6 Small Medikit, Shotgun Shells | ![Alien](https://github.com/user-attachments/assets/164690e9-fcee-4d98-b643-d666da9c383e) |
@@ -449,6 +458,42 @@ Collect all Items in "Warehouse Complex" [One Session]</pre>
 | #32 Small Medikit | ![Ali](https://github.com/user-attachments/assets/ad1d1f13-7c86-4751-8899-81e375edfbd8) |
 | #33 Shotgun Shells | ![Alien Resur](https://github.com/user-attachments/assets/f51c5e41-4b04-49dd-a219-d786fb179a7f) |
 | #34 Shotgun Shells | ![Alien Resurrec](https://github.com/user-attachments/assets/b9a09c41-14c5-4ca5-b46f-bd9edc5c96fe) |
+| #35 Medium Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/adb8392e-b412-46bd-aa6e-d8118c6a7b67) |
+| #36 Portable Autodoc Unit | |
+| #37, #38 Flamethrower, Small Medikit | ![Alien Resurre](https://github.com/user-attachments/assets/ad32f9ee-4ece-4a9c-ad39-88a343c6b638) |
+| #39 Shotgun Shells | ![Alien Resurrecti](https://github.com/user-attachments/assets/41b96b60-0ad6-4539-9384-6c25f738729f) |
+| #40 Shotgun Shells | ![Alien ](https://github.com/user-attachments/assets/1a04e737-8a1c-4988-8135-3b085aabc989) |
+| #41 Flamethrower Canister | ![Alien Res](https://github.com/user-attachments/assets/ca42c394-30bb-4ed6-81c2-747f77e28be1) |
+| #42 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/21d7edb7-f4cc-47f4-be5f-51cc309953a5) |
+| #43 Pulse Rifle Clip | ![Alien R](https://github.com/user-attachments/assets/b7b01019-8db9-454a-b230-6d0ff21e2b2b) |
+| #44, #45 Pulse Rifle Clip, Rocket Shells | ![Alien Resur](https://github.com/user-attachments/assets/7fa06932-b215-4775-9cdc-98d9c49f2aad) |
+| #46 Large Medikit | ![Alien Resurre](https://github.com/user-attachments/assets/04abbfbb-4d7e-4cbd-847a-623d9f39b600) |
+| #47 Pulse Rifle Clip | ![Ali](https://github.com/user-attachments/assets/60c45f98-bd75-40cb-991d-7c781486f96a)|
+| #48 Pulse Rifle Clip | ![Al](https://github.com/user-attachments/assets/9de3c52c-c455-4662-8af6-d573cec01d12) |
+| #49 Shotgun Shells |  |
+| #50 Medium Medikit | ![A](https://github.com/user-attachments/assets/b125593c-709d-4a58-b075-1306e5c9759b) |
+| #51 Shotgun Shells |![Alien Re](https://github.com/user-attachments/assets/f215635c-6b35-4909-aa97-c5c5b0f1c6a2) |
+| #52 Rocket Shells | ![Alien Resurr](https://github.com/user-attachments/assets/0a916b63-236d-49f7-9c30-da1a1baa05a8) |
+| #53 Shotgun Shells | ![Alien Resur](https://github.com/user-attachments/assets/8e29996a-31cf-49f4-aefa-e9e7b2fb9f7e) |
+| #54 Small Medikit | ![Alien Resur](https://github.com/user-attachments/assets/feba1e88-dfd3-4cc4-a05c-3379daf0fc18) |
+| #55, #56, #57 Shotgun Shells (x2), Large Medikit | ![Alien Resu](https://github.com/user-attachments/assets/0c276285-a37a-4fa3-832e-bad4c9c14aca) |
+| #58 Flamethrower Canister | ![Alien Resurrec](https://github.com/user-attachments/assets/60ae5cb4-37b3-480b-8c37-87aad8692818) |
+| #59 Rocket Shells | ![Alien R](https://github.com/user-attachments/assets/e5b051cb-1fcc-444a-a9f4-9e656f765820) |
+| #60 | ![Alien Resurr](https://github.com/user-attachments/assets/667629ca-7c3d-4e90-9fb4-2ddb55bc3b0d) |
+| #61 Pulse Rifle Clip | ![Ali](https://github.com/user-attachments/assets/60da2c09-b877-4612-abfb-24cbef427393) |
+| #62 Small Medikit | ![Ali](https://github.com/user-attachments/assets/ad9ad576-d270-445a-8512-b9c991887921) |
+| #63 Small Medikit | ![Alien Resur](https://github.com/user-attachments/assets/f2bb5b7c-96d0-4c12-96f4-43bdc1a15d4a) |
+| #64 Portable Autodoc Unit | ![A](https://github.com/user-attachments/assets/a4cabc18-11e7-4998-92f1-992236ed79e1) |
+| #65 Small Medikit | ![Alien Resurre](https://github.com/user-attachments/assets/3ca312cf-4ea5-40eb-a19f-b01ccea2d8ce) |
+| #66, #67 Portable Autodoc Unit, Shotgun Shells | ![Ali](https://github.com/user-attachments/assets/69d549b7-2472-48e6-a385-08ca0b4a149b) |
+| #68, #69 Shotgun Shells (x2) | ![Alien R](https://github.com/user-attachments/assets/62e7c23e-1afe-45e4-8f8f-a8ced2441145) |
+| #70, #71 Pulse Rifle Clip, Small Medikit | ![Alien Resurr](https://github.com/user-attachments/assets/4a73b8a2-4a90-4835-8264-19cbb9a8736b) |
+| #72 Pulse Rifle Clip | ![Alien Resur](https://github.com/user-attachments/assets/e65c8693-da1a-49e9-b7b9-4b14f2997967) |
+| #73 Pulse Rifle Clip | ![Ali](https://github.com/user-attachments/assets/abf98e78-908a-4e6c-8852-176b6bc77afa) |
+| #74 Shotgun Shells | ![Alien Resurr](https://github.com/user-attachments/assets/3be83e4c-148e-4cb4-afc1-9f03596b1fad) |
+| #75 Shotgun Shells | ![Alien Re](https://github.com/user-attachments/assets/b726349f-3465-4c55-8941-590a3e9e47ec) |
+| #76 Shotgun Shells | ![Alien R](https://github.com/user-attachments/assets/2b52a47c-380c-4d6d-9ddf-906fa24d5137)|
+| #77 Small Medikit | ![Alien Resur](https://github.com/user-attachments/assets/72edea6c-b659-4fb1-96fd-bc743ca1589e)|
 | #78 Medium Medikit | ![Alien Resurrect](https://github.com/user-attachments/assets/a1043759-3409-4c41-9e14-0f186b874fd0) |
 | #79 Shotgun Shells | ![Alien Resurrection](https://github.com/user-attachments/assets/4e6eeae5-3364-4c29-895c-d93fba1b6c87) |
 | #80 Pulse Rifle Clip | ![Alien Resurrecti](https://github.com/user-attachments/assets/a434ae96-d57d-40c6-9760-fdcfdc8cbb45) |
