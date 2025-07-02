@@ -42,11 +42,9 @@ When you encounter ladders you'll need to tap the directional buttons 2-3 times 
 - If you don't like the breathing like motion in the game (camera moves up and down slightly) go into the menu, system, and turn Stabalizer ON
 - **DO NOT USE FAST FORWARD!!!** - Even though movement can be slow and clunky, using fast forward can get you in trouble even on beginner difficulty
 ---
-# Iron Helix - Beginner Walkthrough
-
+&nbsp;
+# Beginner Difficulty 
 ## Phase 1: DNA Collection
-**Starting Location: Deck 4**
-
 1. **Collect Semenovsky DNA** - Go to the end of the hall facing the Cryo room, turn around and get Semenovsky, T. (Sec.) DNA
 2. **Move to Deck 2** - Take elevator down
 3. **Collect Ingram DNA** - Go to Crew Quarters (northwest room) and get Ingram, C. (Lt. Cmmdr) DNA
@@ -93,15 +91,11 @@ When you encounter ladders you'll need to tap the directional buttons 2-3 times 
 - **First Defender Elimination Code**: 8675
 - **Second Defender Elimination Code**: 9999 (collected but not used)
 - **Ship Destruction Code**: 2382
-
+---
 &nbsp;
-___
-
-# Iron Helix - Intermediate Walkthrough
+# Intermediate Difficulty 
 
 ## Phase 1: Initial DNA Collection
-**Starting Location: Deck 4**
-
 1. **Move to Deck 2** - Take elevator down
 2. **Collect Zyzineki DNA** - Go to Dining Lounge (northwest room) and get Zyzineki, C. (Ast. Engr) DNA
 3. **Move to Deck 5** - Take elevator up
@@ -156,11 +150,9 @@ ___
 ## Notes
 - **Safe Zone**: At noted earlier in the guide, when you're at the bottom of the Main Engineering hatch, you are completely safe from the Defender. If the Defender is on Deck 5 while you're in the safe zone, wait for it to leave the floor before exiting the hatch
 - Use the map to track the Defender's location before triggering the cargo ejection
-
+---
 &nbsp;
-___
-
-# Iron Helix - Advanced Walkthrough
+# Advanced Difficulty 
 
 ## Phase 1: DNA Collection
 1. **Collect Geist DNA** - Located in the hallway to the right of your starting position - Geist, J. (Eng)
