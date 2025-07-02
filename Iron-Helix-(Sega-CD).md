@@ -22,7 +22,7 @@ So to simplify that, your main objectives are:
 4. **Destory the Ship** - using the clue and code
 
 ## Movement Basics
-Press or hold any direction to move. When you press a direction it will turn solid green and then will start moving (very slowly). If you're facing a closed door the up arrow will be solid red but you still can enter (with the required DNA). 
+Press or hold any direction to move. When you have selected a direction it will turn solid green and then you will start moving (very slowly). If you're facing a closed door the up arrow will be solid red but you still can enter (with the required DNA). 
 
 When you encounter ladders you'll need to tap the directional buttons 2-3 times to climb up or down. If you just press up or down nothing will happen, and if you're in a ladder chute you can accidently exit it if you press the direction rather than tapping it.
 
