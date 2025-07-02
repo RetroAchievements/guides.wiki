@@ -207,6 +207,7 @@ ___
 - **Reactor Shutdown**: 6364
 
 ## Notes
+- After getting the Benedetti DNA the Defender may already be on Deck 1. It's still possible to avoid it if you use a Jam (B Button) right when you open the door then rush to the elevator. Change floors as soon as you enter the elevator and you should be safe.
 - Use the map to track the Defender's location before triggering the incinerator
 
 # Final Notes
