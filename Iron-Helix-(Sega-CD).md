@@ -12,7 +12,7 @@ Set far in the future, the human race is in the middle of a cold war with an ali
 
 3) The third phase requires you to somehow get rid of the Defender robot. It must be eliminated before you initiate any of the bypass codes or else he will override them. The clues that will help you eliminate the Defender robot are in the video messages.
 
-4) The fourth and final phase is the execution of the winning code to stop the ship. After you get rid of the Defender robot, you will have about five minutes before the ship launches another one, so you'll have to act fast. If you fail to execute the win scenario in time, you'll be demoted back to the third phase. You will then have a second chance to get rid of the Defender and initiate a win scenario. (If you fail to initiate a win on your second try, the weapons will launch and the game will be over.) But if you successfully initiate a win scenario, you will stop the ship from reaching Calliopé and win have saved the universe.
+4) The fourth and final phase is the execution of the winning code to stop the ship. After you get rid of the Defender robot, you will have about five minutes before the ship launches another one, so you'll have to act fast. If you fail to execute the win scenario in time, you'll be demoted back to the third phase. You will then have a second chance to get rid of the Defender and initiate a win scenario. (If you fail to initiate a win on your second try, the weapons will launch and the game will be over.) But if you successfully initiate a win scenario, you will stop the ship from reaching Calliopé and will have saved the universe.
 
 So to simplify that, your main objectives are:
 
