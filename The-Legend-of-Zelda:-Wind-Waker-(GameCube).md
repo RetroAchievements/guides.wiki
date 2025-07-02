@@ -1,4 +1,4 @@
-# Synopsis
+# Synopsis & Table of Contents
 | | |
 |:--|:--|
 |Set Difficulty|5/10
@@ -7,6 +7,31 @@
 |Number of missable achievements|21 (technically 22)
 |Does difficulty affect achievements?|N/A
 |Hardest achievement of the set|Either [Gotta Get 'Em All](https://retroachievements.org/achievement/431159) or [Lasting Trauma](https://retroachievements.org/achievement/444197) (50 points each)
+
+- [Synopsis & Table of Contents](#synopsis-table-of-contents)
+- [Game Introduction](#game-introduction)
+- [Set Introduction](#set-introduction)
+   * [GameCube](#gamecube)
+   * [Wii U](#wii-u)
+- [General Tips](#general-tips)
+- [Tingle's Items](#tingles-items)
+   * [The Tingle Tuner](#the-tingle-tuner)
+   * [The Tingle Bottle](#the-tingle-bottle)
+- [Playthrough](#playthrough)
+   * [Part 1: A Taste of Adventure...and Stealth](#part-1-a-taste-of-adventureand-stealth)
+   * [Part 2: Are We Learning Power or Courage?](#part-2-are-we-learning-power-or-courage)
+   * [Part 3: The Forest of Beginnings and Backtrackings](#part-3-the-forest-of-beginnings-and-backtrackings)
+   * [Part 4: The First Signs of a Rushed Product](#part-4-the-first-signs-of-a-rushed-product)
+   * [Part 5: Ascension And Descent-ion](#part-5-ascension-and-descent-ion)
+   * [Part 6: Revenge! Sweet Kidnap-py Bird-y Revenge!](#part-6-revenge-sweet-kidnap-py-bird-y-revenge)
+   * [Part 7: Flying to the Earth](#part-7-flying-to-the-earth)
+   * [Part 8: Growing with the Wind](#part-8-growing-with-the-wind)
+   * [Part 9: Money Makes the World Go Round](#part-9-money-makes-the-world-go-round)
+   * [Part 10: Decorations For the New Garden](#part-10-decorations-for-the-new-garden)
+- [General Completion Cheevos](#general-completion-cheevos)
+- [The Great Sea Atlas](#the-great-sea-atlas)
+- [The Nintendo Gallery](#the-nintendo-gallery)
+- [Credits](#credits)
 
 # Game Introduction
 
@@ -800,7 +825,7 @@ Every square with at least one sea platform has at least one treasure chest. Som
 
  ![](https://media.retroachievements.org/Badge/500832.png) [Pirate Wannabe (5)](https://retroachievements.org/achievement/439043) 
 
-_Open all treasure chests on sea platforms._
+_Claim the treasure from all 7 submarines._
 
 Each Submarine will be covered in the Atlas below.
 
@@ -975,6 +1000,8 @@ All of the relevant checks are on the Child Isle, which means you cannot use the
 _Win all 3 special prizes from the Squid-Hunt Battleship minigame._
 
 Roughly across from the School of Joy is Salvatore's Sinking Ships home. You have 24 shots on an 8 by 8 board to defeat three squids. One squid has a length of 2, one 3, and one 4. Each one is aligned horizontally or vertically. Hope RNG is in your favor.
+
+You can use [this calculator](https://peter.website/web-sploosh-kaboom/) to help your chances, although there's still a fair bit of luck involved.
 
 |Prize|Condition|
 |-----|---------|
