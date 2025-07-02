@@ -500,6 +500,15 @@ Collect all Items in "Warehouse Complex" [One Session]</pre>
 
 ## Docking Bay
 
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384347.png) | An oppressive Escape | Get to the Betty |
+| ![](https://media.retroachievements.org/Badge/384349.png) | An oppressive Escape - Ripley 8 | Get to the Betty [Hard] |
+
+Video guide how to beat on [hard](https://youtu.be/ebxMU5IE80I?si=rhkKTq7ehMCBwpM1)
+
+---
+
 <figure>
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384270.png">
 <pre><b><a href="https://retroachievements.org/achievement/339741">Docking Bay Collector</a></b>
@@ -520,6 +529,15 @@ Collect all Items in "Docking Bay" [One Session]</pre>
 
 ## The Betty
 
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384348.png) | Space Suction |  Defeat the Newborn |
+| ![](https://media.retroachievements.org/Badge/384350.png) | Space Suction - Ripley 8 |   Defeat the Newborn [Hard] |
+
+Video guide how to beat on [hard](https://youtu.be/OlEcUjY9gXA?si=KgwF-aT63oTX2m_M)
+
+---
+
 <figure>
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384271.png">
 <pre><b><a href="https://retroachievements.org/achievement/339741">The Betty Collector</a></b>
@@ -533,6 +551,10 @@ Collect all Items in "The Betty" [One Session]</pre>
 
 | # | Screenshot |
 | --- | --- | 
-| #1 |  |
+| #1, #2 | ![Al](https://github.com/user-attachments/assets/112014bd-b906-4f2c-990a-bebc7e8acf58) |
+| #3 | ![Alien Resurrect](https://github.com/user-attachments/assets/69869505-579e-4b89-b0c3-7efbc2068d93) |
+| #4, #5 | ![Alien Resu](https://github.com/user-attachments/assets/9f583311-3aa4-4fbd-a81f-9c90b6cc3853) |
+| #6 | ![Al](https://github.com/user-attachments/assets/c747d5de-b9df-4b3f-9599-e956191cda69) |
+| #7 | ![Alien Resu](https://github.com/user-attachments/assets/86674c10-8dd9-416b-955c-4818319165c4) |
 
 </details> 
