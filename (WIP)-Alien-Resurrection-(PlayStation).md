@@ -49,6 +49,11 @@ Collect all Items in "Detention Block Alpha" [One Session]</pre>
 
 ## Engineering Deck
 
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384312.png) | Savior Autum |  Jettison the trapped Lifeboat |
+| ![](https://media.retroachievements.org/Badge/384313.png) | Savior Autum - Ripley 8 |   Jettison the trapped Lifeboat [Hard] |
+
 <figure>
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384261.png">
 <pre><b><a href="https://retroachievements.org/achievement/339734">Egineering Deck Collector</a></b>
@@ -96,6 +101,11 @@ Collect all Items in "Egineering Deck" [One Session]</pre>
 </details>
 
 ## Clone Research
+
+| Badge                               | Title | Description |
+| ----------------------------------- | ----- | ----------- |
+| ![](https://media.retroachievements.org/Badge/384314.png) | Renegade Copy | Destroy the Clones in this Area |
+| ![](https://media.retroachievements.org/Badge/384315.png) | Renegade Copy - Ripley 8 | Destroy the Clones in this Area [Hard] |
 
 <figure>
 <img align="left" width="64" height="64" src="https://media.retroachievements.org/Badge/384262.png">
