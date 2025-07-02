@@ -424,7 +424,7 @@ Collect all Items in "Warehouse Complex" [One Session]</pre>
 | # | Screenshot |
 | --- | --- | 
 | #1 Shotgun | ![Alien Resurrection (USA) 2025-07-01-16-08-13](https://github.com/user-attachments/assets/2ed009e2-c2ce-4bf1-8a3b-cd201a03321d)  |
-| #2 | ![Alien Resurrection (USA) 2025-07-01-16-08-13](https://github.com/user-attachments/assets/2ed009e2-c2ce-4bf1-8a3b-cd201a03321d)  |
+| #2 | ![Alien Resurrectio](https://github.com/user-attachments/assets/d62d4946-3ad4-477c-80bb-55de9571821a)  |
 | #3 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-07-01-16-09-58](https://github.com/user-attachments/assets/39c50406-25d2-497e-901a-4ad7c25727e5) |
 | #78 Medium Medikit |![Alien Resurrect](https://github.com/user-attachments/assets/a1043759-3409-4c41-9e14-0f186b874fd0) |
 | #79 Shotgun Shells | ![Alien Resurrection](https://github.com/user-attachments/assets/4e6eeae5-3364-4c29-895c-d93fba1b6c87) |
@@ -433,6 +433,8 @@ Collect all Items in "Warehouse Complex" [One Session]</pre>
 </details> 
 
 ---
+
+
 
 ## Docking Bay
 
