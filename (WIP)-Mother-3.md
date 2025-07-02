@@ -633,15 +633,11 @@ Sunshine Forest has new presents and enemies too!
 
 - Battle Memory: Really Flying Mouse (front)
 
+You might see a Black Beanling on the way, don't fight it yet!
+
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/205045.png"> | Back in Black | Defeat a Black Beanling without using EXP altering items. | 3 | Missable
-
-- Battle Memory: Black Beanling
-
-Will appear exactly where the normal Beanling does.
-
-![Black Beanling](https://github.com/blushfulcorn/mother-3-guide/blob/main/black%20beanling.png?raw=true)
 
 - Battle Memory: Grated Yammonster (front)
 
@@ -707,7 +703,7 @@ When you reach the hot spring, talk to the chicken for an egg. Take it with you 
 
 > 1 present in the northern room (16/25)
 
-By now you should have 72/170 enemy sprites, 55/144 alt sprites and 16/25 presents. Working at the factory is a point of no return.
+By now you should have 71/170 enemy sprites, 54/144 alt sprites and 16/25 presents. Working at the factory is a point of no return.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -803,11 +799,17 @@ Don't worry, you can't lose to the Rock-Paper-Scissors matches.
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204981.png"> | Club Titiboo | Complete Chapter 4. | 1 | Progression
 
-You should have 77/170 enemy sprites and 59/144 alt sprites.
+You should have 76/170 enemy sprites and 58/144 alt sprites.
 
 ## Chapter 5: Tower of Thunder
 
 W.I.P
+
+- Battle Memory: Black Beanling
+
+Will rarely appear exactly where the normal Beanling does.
+
+![Black Beanling](https://github.com/blushfulcorn/mother-3-guide/blob/main/black%20beanling.png?raw=true)
 
 ## Chapter 6: Sunflower Fields
 
