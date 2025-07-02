@@ -426,15 +426,36 @@ Collect all Items in "Warehouse Complex" [One Session]</pre>
 | #1 Shotgun | ![Alien Resurrection (USA) 2025-07-01-16-08-13](https://github.com/user-attachments/assets/2ed009e2-c2ce-4bf1-8a3b-cd201a03321d)  |
 | #2 | ![Alien Resurrectio](https://github.com/user-attachments/assets/d62d4946-3ad4-477c-80bb-55de9571821a)  |
 | #3 Portable Autodoc Unit | ![Alien Resurrection (USA) 2025-07-01-16-09-58](https://github.com/user-attachments/assets/39c50406-25d2-497e-901a-4ad7c25727e5) |
-| #78 Medium Medikit |![Alien Resurrect](https://github.com/user-attachments/assets/a1043759-3409-4c41-9e14-0f186b874fd0) |
+| #4 Shotgun Shells | ![Alien Resur](https://github.com/user-attachments/assets/61b7045d-d963-4561-b968-9d8a32cf1ca0) |
+| #5, #6 Small Medikit, Shotgun Shells | ![Alien](https://github.com/user-attachments/assets/164690e9-fcee-4d98-b643-d666da9c383e) |
+| #7 Pulse Rifle Clip |  |
+| #8 Shotgun Shells | ![Alien Resurre](https://github.com/user-attachments/assets/1c17d163-27f0-4f01-8019-9d292d0b47cc) |
+| #9 Pulse Rifle Clip | ![Alien Resurr](https://github.com/user-attachments/assets/abeca3b5-940f-4570-aad0-e7ff937f53f2) |
+| #10 Pulse Rifle Clip | ![Alien Resurrecti](https://github.com/user-attachments/assets/85509adf-9f23-4a31-8f61-61042c9c8229) |
+| #11 Pulse Rifle | ![Alien Resurre](https://github.com/user-attachments/assets/09b07646-a2ec-4f23-9822-a082fab6f977) |
+| #12, #13 Small Medikit, Rocket Launcher | ![Alien Res](https://github.com/user-attachments/assets/57a5409a-400f-4dc7-b775-484da95f85f2) |
+| #14, #15, #16 Pulse Rifle Clip (x2), Shotgun Shells | ![Alien](https://github.com/user-attachments/assets/4c6e3d2c-2889-4892-9525-48284ec3282c)|
+| #17, #18 Pulse Rifle Clip, Medium Medikit | ![Alien Resurr](https://github.com/user-attachments/assets/ac053b56-b787-47dc-819b-eace4fe5c0e1) |
+| #19 Shotgun Shells | ![A](https://github.com/user-attachments/assets/a7cc2eab-d0bc-4009-90ae-ff9f81a730ac) |
+| #20 Shotgun Shells | ![Al](https://github.com/user-attachments/assets/c9a542ca-fe9a-40fa-96fc-51d2e77399f6)|
+| #21, #22 Pulse Rifle Clip (x2) | ![Alien](https://github.com/user-attachments/assets/7763896f-9129-4136-b6f1-ffd48d0b3d83) |
+| #23 Pulse Rifle Clip | ![Alien Resurrec](https://github.com/user-attachments/assets/a6263edb-6eb1-4479-b71b-05dbb97c2917) |
+| #24 Shotgun Shells | ![Alien Resurr](https://github.com/user-attachments/assets/24e6e0b6-c3f9-4f24-848e-7dffa8e1fc5b) |
+| #25, #26 Pulse Rifle Clip, Portable Autodoc Unit | ![Alien Resurrec](https://github.com/user-attachments/assets/4a6fb1c1-62b8-4c5f-a9b4-2ee2c112186b) |
+| #27 Pulse Rifle Clip | ![Alien Resurr](https://github.com/user-attachments/assets/3b17ad10-588d-4672-802e-866abff15f71)|
+| #28 Small Medikit| ![Alien Resurrec](https://github.com/user-attachments/assets/9d8dd446-435b-4cca-9734-cf749044752e)|
+| #29 Rocket Launcher | ![Alien Resurrec](https://github.com/user-attachments/assets/e043ede8-f26c-4766-a16c-87aaa992e6f5)|
+| #30, #31 Flamethrower, Small Medikit | ![Alien Resu](https://github.com/user-attachments/assets/9b21c45b-db2d-4049-b324-90cff6fd3c75) |
+| #32 Small Medikit | ![Ali](https://github.com/user-attachments/assets/ad1d1f13-7c86-4751-8899-81e375edfbd8) |
+| #33 Shotgun Shells | ![Alien Resur](https://github.com/user-attachments/assets/f51c5e41-4b04-49dd-a219-d786fb179a7f) |
+| #34 Shotgun Shells | ![Alien Resurrec](https://github.com/user-attachments/assets/b9a09c41-14c5-4ca5-b46f-bd9edc5c96fe) |
+| #78 Medium Medikit | ![Alien Resurrect](https://github.com/user-attachments/assets/a1043759-3409-4c41-9e14-0f186b874fd0) |
 | #79 Shotgun Shells | ![Alien Resurrection](https://github.com/user-attachments/assets/4e6eeae5-3364-4c29-895c-d93fba1b6c87) |
 | #80 Pulse Rifle Clip | ![Alien Resurrecti](https://github.com/user-attachments/assets/a434ae96-d57d-40c6-9760-fdcfdc8cbb45) |
 
-</details> 
+</details>
 
 ---
-
-
 
 ## Docking Bay
 
