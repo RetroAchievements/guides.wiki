@@ -95,8 +95,6 @@ Collect all Items in "Egineering Deck" [One Session]</pre>
 | #35 Laser Energy Clip | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/80cf06f9-6422-4ed0-abf5-d70c2025ed19) |
 </details>
 
----
-
 ## Clone Research
 
 <figure>
@@ -172,8 +170,6 @@ Collect all Items in "Clone Research" [One Session]</pre>
 
 </details>
 
----
-
 ## Quarantine and R&D
 
 <figure>
@@ -248,8 +244,6 @@ Collect all Items in "Quarantine and R&D" [One Session]</pre>
 
 </details>
 
----
-
 ## Military Systems Complex
 
 <figure>
@@ -313,9 +307,7 @@ Collect all Items in "Military System Complex" [One Session]</pre>
 | #62 Large Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/902ffdac-b531-4fd6-a0d0-fcc9d41d79db) |
 | #63 Small Medikit | ![Alien Resurrection (USA)](https://github.com/user-attachments/assets/d3aeeab6-8966-4e82-959a-a8c2a05559c9) |
 
-</details> 
-
----
+</details>
 
 ## Maximum Security
 
@@ -371,9 +363,7 @@ Collect all Items in "Maximum Security" [One Session]</pre>
 | #51 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/6e29b02d-c011-409a-acd6-28b20ebe6462)|
 | #52 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/f4e72a8a-9485-46ba-a808-6d47c8b53793) |
 
-</details> 
-
----
+</details>
 
 ## Mess Hall Complex
 
@@ -404,9 +394,7 @@ Collect all Items in "Mess Hall Complex" [One Session]</pre>
 | #13 Grenade Launcher | ![Alien Resurrec](https://github.com/user-attachments/assets/1c731fbe-e42b-43db-af1a-7d2ff6fac2d7) |
 | #14, #15, #16 Shotgun Shells (x3) | ![Alien Resurrectio](https://github.com/user-attachments/assets/4323fe79-0169-4ab2-8c51-3498d3c2fdba) |
 
-</details> 
-
----
+</details>
 
 ## Warehouse Complex
 
@@ -500,8 +488,6 @@ Collect all Items in "Warehouse Complex" [One Session]</pre>
 
 </details>
 
----
-
 ## Docking Bay
 
 <figure>
@@ -521,8 +507,6 @@ Collect all Items in "Docking Bay" [One Session]</pre>
 | #4 | ![Alien Resurrectio](https://github.com/user-attachments/assets/2dc22354-9965-45de-8b15-f46de6b742f9) |
 
 </details> 
-
----
 
 ## The Betty
 
