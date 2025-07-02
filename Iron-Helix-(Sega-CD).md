@@ -6,7 +6,7 @@ Set far in the future, the human race is in the middle of a cold war with an ali
 
 ## The Four Phases of Play — How to Win
 
-1) The first phase requires you to find three high-ranking DNA keys (left by the ship's aew) which will allow you to open all doors and access all computers.
+1) The first phase requires you to find three high-ranking DNA keys (left by the ship's crew) which will allow you to open all doors and access all computers.
 
 2) The second phase requires you to uncover methods of stopping the ship by acquiring the computer bypass codes which will enable you to win. These can be found in video messages left by the crew in their last desperate hours before being killed.
 
