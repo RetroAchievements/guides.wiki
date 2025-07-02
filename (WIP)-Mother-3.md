@@ -26,11 +26,16 @@ DM me on retroachievements.org or Discord for fact checking or proofreading.
 * [Introduction](#introduction)
     * [Notes & Advice](#notes-&-advice)
 * [Walkthrough](#walkthrough)
+    * [Prologue](#prologue)
     * [Chapter 1: Night of the Funeral](#chapter-1-night-of-the-funeral)
     * [Chapter 2: Thief Adventure](#chapter-2-thief-adventure)
     * [Chapter 3: The Suspicious Peddler](#chapter-3-the-suspicious-peddler)
     * [Chapter 4: Club Titiboo](#chapter-4-club-titiboo)
-    * [Chapter 5: Tower of Thunder (WIP)](#chahpter-5-tower-of-thunder)
+    * [Chapter 5: Tower of Thunder (WIP)](#chapter-5-tower-of-thunder)
+    * [Chapter 6: Sunflower Fields](#chapter-6-sunflower-fields)
+    * [Chapter 7: The Seven Needles (WIP)](#chapter-7-the-seven-needles)
+    * [Chapter 8: All Things... (WIP)](#chapter-8-all-things)
+
 </details>
 
 # Introduction
@@ -626,7 +631,7 @@ Sunshine Forest has new presents and enemies too!
 
 - Battle Memory: Slitherhen
 
-- Battle Memory: Really Flying Mouse
+- Battle Memory: Really Flying Mouse (front)
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -780,7 +785,7 @@ When you're ready, go left.
 
 1 present behind the Beaten Drum.
 
-I hope you counted your levels up until now!
+I hope you counted your level ups until now!
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -792,7 +797,7 @@ I hope you counted your levels up until now!
 
 There's no shame in resetting if you run out of bombs.
 
-Don't worry, you can't lose to the Rock-Paper-scissors matches.
+Don't worry, you can't lose to the Rock-Paper-Scissors matches.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -800,6 +805,20 @@ Don't worry, you can't lose to the Rock-Paper-scissors matches.
 
 You should have 77/170 enemy sprites and 59/144 alt sprites.
 
-### Chapter 5: Tower of Thunder
+## Chapter 5: Tower of Thunder
+
+W.I.P
+
+## Chapter 6: Sunflower Fields
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204992.png"> | Sunflower Fields | Complete Chapter 6. | 1 | Progression
+
+## Chapter 7: The Seven Needles
+
+W.I.P
+
+## Chapter 8: All Things...
 
 W.I.P
