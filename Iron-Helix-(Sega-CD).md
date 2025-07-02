@@ -2,7 +2,7 @@
 
 # Story & Setting
 
-Set far in the future, the human race is in the middle of a cold war with an alien race called the Thanatosians. A virus has wiped out its crew, but the threat of it firing its Iron Helix doomsday weapon is still there. You must remotely pilot an unarmed science robot to explore the ship and work out how to shut the weapon down.
+**YOUR GOAL **is to send a remote-controller probe on board a renegade spaceship. Somehow you must find a way to stop the ship before it delivers a horrible doomsday weapon on an alien planet. The crew of the ship is dead, but hidden throughout its many rooms are video clues which may help you destroy the ship and its deadly guardian robot, _The Defender_. First, you must search for and find DNA left by the crew, then you must explore all of the rooms on board looking for the hidden videos. Use clues you find to booby-trap the deadly Defender and then use your wits to stop the ship before it is too late.
 
 ## The Four Phases of Play — How to Win
 
@@ -21,8 +21,10 @@ So to simplify that, your main objectives are:
 3. **Destroy the Defender robot** using the clue and code
 4. **Destory the Ship** - using the clue and code
 
-## Movement
-Navigating through Iron Helix requires mastering a few key controls that may feel unfamiliar at first. When you press the direction you want to go it will turn solid green. It will be solid red if you're in front of a door. When you encounter ladders you'll need to tap the directional buttons 2-3 times to climb up or down. If you just press up or down nothing will happen, and if you're in a ladder chute you can accidently exit it if you press the direction rather than tapping it.
+## Movement Basics
+Press or hold any direction to move. When you press a direction it will turn solid green and then will start moving (very slowly). If you're facing a closed door the up arrow will be solid red but you still can enter (with the required DNA). 
+
+When you encounter ladders you'll need to tap the directional buttons 2-3 times to climb up or down. If you just press up or down nothing will happen, and if you're in a ladder chute you can accidently exit it if you press the direction rather than tapping it.
 
 ### Button Controls:
 - A Button: Brings up your robotic arm for interacting with objects
