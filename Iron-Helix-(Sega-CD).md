@@ -2,7 +2,7 @@
 
 # Story & Setting
 
-**YOUR GOAL **is to send a remote-controller probe on board a renegade spaceship. Somehow you must find a way to stop the ship before it delivers a horrible doomsday weapon on an alien planet. The crew of the ship is dead, but hidden throughout its many rooms are video clues which may help you destroy the ship and its deadly guardian robot, _The Defender_. First, you must search for and find DNA left by the crew, then you must explore all of the rooms on board looking for the hidden videos. Use clues you find to booby-trap the deadly Defender and then use your wits to stop the ship before it is too late.
+**YOUR GOAL** is to send a remote-controller probe on board a renegade spaceship. Somehow you must find a way to stop the ship before it delivers a horrible doomsday weapon on an alien planet. The crew of the ship is dead, but hidden throughout its many rooms are video clues which may help you destroy the ship and its deadly guardian robot, _The Defender_. First, you must search for and find DNA left by the crew, then you must explore all of the rooms on board looking for the hidden videos. Use clues you find to booby-trap the deadly Defender and then use your wits to stop the ship before it is too late.
 
 ## The Four Phases of Play — How to Win
 
