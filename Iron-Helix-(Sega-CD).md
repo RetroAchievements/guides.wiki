@@ -27,18 +27,19 @@ Press or hold any direction to move. When you have selected a direction it will 
 When you encounter ladders you'll need to tap the directional buttons 2-3 times to climb up or down. If you just press up or down nothing will happen, and if you're in a ladder chute you can accidently exit it if you press the direction rather than tapping it.
 
 ### Button Controls:
-- A Button: Brings up your robotic arm for interacting with objects
-- B Button: uses JAM function to momentariry stop the defender when it's near you
-- C Button: Cycles through map views or exits menus when using the access panel or DNA bank
-- Start Button: Opens the menu where you can access the DNA bank
+- **( A ):** Brings up your robotic arm for interacting with objects, confirm when using the access panel, and delete DNA when using the bank
+- **( B ):** uses JAM function to momentariry stop the defender when it's near you
+- **( C ):** Cycles through map views or exits menus when using the access panel or DNA bank
+- **Start:** Opens the menu where you can access the DNA bank
 
 **Other Things to Note:**
 - You have 3 probes (lives) to complete the mission
 - When doors open you don't pass through them until you press the direction again. This can be easy to forget so always remember to press the direction again after opening a door.
 - Use ladder chutes to move undetected between floors. But be careful! The Defender moves quickly in ladder chutes, but does not use elevators.
 - When you're at the bottom of the Main Engineering hatch, you are completely safe from the Defender
-- If you don't like the breathing like motion in the game (camera moves up and down slightly) go into the menu, system, and turn Stabalizer ON
 - In order to keep track of the Defender use your Map. By pressing C you cycle between three views: your floor, the current floor of the Defender, and an "Ortho" or all floors view. To avoid being ambushed check where the Defender is every so often
+- When removing DNA from you bank make sure not to press A twice as there is no confirm dialogue.
+- If you don't like the breathing like motion in the game (camera moves up and down slightly) go into the menu, system, and turn Stabalizer ON
 - **DO NOT USE FAST FORWARD!!!** - Even though movement can be slow and clunky, using fast forward can get you in trouble even on beginner difficulty
 ---
 # Iron Helix - Beginner Walkthrough
@@ -50,7 +51,7 @@ When you encounter ladders you'll need to tap the directional buttons 2-3 times 
 2. **Move to Deck 2** - Take elevator down
 3. **Collect Ingram DNA** - Go to Crew Quarters (northwest room) and get Ingram, C. (Lt. Cmmdr) DNA
 4. **Collect Geist DNA** - Go to Aux. Engineering and get Geist, J. (Eng) DNA
-5. **DNA Bank Management** - Press Start and delete Semenovsky DNA from your collection
+5. **DNA Bank Management** - Press Start and delete Semenovsky DNA from your bank
 6. **Move to Deck 1** - Take elevator up
 7. **Collect Parrish DNA** - Go to Captain's Quarters (next to 1st Officer room) and get Parrish, W. (Cmmdr) DNA
 
@@ -110,10 +111,10 @@ ___
 ## Phase 2: DNA Management & Additional Collection
 6. **Return to Deck 2** - Take elevator down
 7. **Collect Benedetti DNA** - Go to Science Lab, check east wall for Benedetti, R. (Weap.) DNA
-8. **DNA Bank Management** - Press Start and delete Zyzineki, C. (Ast. Engr) DNA from your collection
+8. **DNA Bank Management** - Press Start and delete Zyzineki, C. (Ast. Engr) DNA from your bank
 9. **Storage Room Collection** - Go to northeast room (Storage Room)
 10. **Collect Parrish DNA** - Go to southeast corner and get Parrish, W. (Cmmdr) DNA
-11. **DNA Bank Management** - Press Start and delete Semenovsky, T. (Sec.) DNA
+11. **DNA Bank Management** - Press Start and delete Semenovsky, T. (Sec.) DNA from your bank
 12. **Final DNA Collection** - Take elevator to Deck 5, go to northwest part of Weapon Control and get Ingram, C. (Lt. Cmmdr) DNA
 
 ✅ **ALL DNA ACQUIRED**
@@ -170,25 +171,24 @@ ___
 
 ## Phase 2: DNA Management & Additional Collection
 6. **Cryo Lab Setup** - Enter the Cryo Lab on Deck 4
-   - Press Start to access your DNA bank
-   - Delete Geist, J. (Eng) from your collection
-7. **Collect Ingram DNA** - Still on Deck 4 - Ingram, C. (Lt. Cmmdr)
-8. **Move to Deck 5** - Take elevator up
-9. **Collect Parrish DNA** - Go to Weapon Control room - Parrish, W. (Cmmdr)
+7. **DNA Bank Management** - Press Start and delete Geist, J. (Eng) DNA from your bank
+8. **Collect Ingram DNA** - Still on Deck 4 - Ingram, C. (Lt. Cmmdr)
+9. **Move to Deck 5** - Take elevator up
+10. **Collect Parrish DNA** - Go to Weapon Control room - Parrish, W. (Cmmdr)
 
 ✅ **ALL DNA ACQUIRED**
 
 ## Phase 3: Gathering Intelligence
-10. **Access Deck 2** - Take elevator down
-11. **Get Defender Clue** - Use the access panel in the Storage Room (northeast corner) to obtain the Defender elimination clue
-12. **Return to Deck 5** - Take elevator back up
-13. **Get Ship Destruction Clue** - In the hallway opposite the elevator, use the access panel to get the ship destroy clue
+11. **Access Deck 2** - Take elevator down
+12. **Get Defender Clue** - Use the access panel in the Storage Room (northeast corner) to obtain the Defender elimination clue
+13. **Return to Deck 5** - Take elevator back up
+14. **Get Ship Destruction Clue** - In the hallway opposite the elevator, use the access panel to get the ship destroy clue
 
 ✅ **ALL CLUES COLLECTED**
 
 ## Phase 4: Defender Elimination
-14. **Access Incinerator** - Use the access hatch at the bottom of Main Engineering (Deck 5) to reach the garbage room
-15. **Eliminate Defender** - Exit the garbage room, then immediately turn around and use the access panel
+15. **Access Incinerator** - Use the access hatch at the bottom of Main Engineering (Deck 5) to reach the garbage room
+16. **Eliminate Defender** - Exit the garbage room, then immediately turn around and use the access panel
     - Select: Local Access → Incinerator → INCINERATOR
     - Input code: **5218**
     - **IMPORTANT**: Don't press Enter yet! Wait until you see the Defender enter the incinerator on your map, then hit Enter
