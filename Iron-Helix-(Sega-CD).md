@@ -36,7 +36,7 @@ Navigating through Iron Helix requires mastering a few key controls that may fee
 - Use ladder chutes to move undetected between floors. But be careful! The Defender moves quickly in ladder chutes, but does not use elevators.
 - When you're at the bottom of the Main Engineering hatch, you are completely safe from the Defender
 - If you don't like the breathing like motion in the game (camera moves up and down slightly) go into the menu, system, and turn Stabalizer ON
-- If you ever forget a code they are stored in your notes once you have found them. Just open the menu and select NOTES
+- In order to keep track of the Defender use your Map. By pressing C you cycle between three views: your floor, all floors, the current floor of the Defender. To avoid being ambushed press C twice every so often
 - **DO NOT USE FAST FORWARD!!!** - Even though movement can be slow and clunky, using fast forward can get you in trouble even on beginner difficulty
 ---
 # Iron Helix - Beginner Walkthrough
