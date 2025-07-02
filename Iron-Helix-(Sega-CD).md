@@ -19,7 +19,7 @@ So to simplify that, your main objectives are:
 1. **Collect DNA samples** from deceased crew members to access restricted areas
 2. **Find both video message clues** to learn how to destroy the security robot and ship
 3. **Destroy the Defender robot** using the clue and code
-4. **Destory the Ship** using the clue and code
+4. **Destroy the Ship** using the clue and code
 
 ## Movement Basics
 Press or hold any direction to move. When you have selected a direction it will turn solid green and then you will start moving (very slowly). If you're facing a closed door the up arrow will be solid red but you still can enter (with the required DNA). 
