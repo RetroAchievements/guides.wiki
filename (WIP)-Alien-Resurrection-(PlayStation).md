@@ -524,6 +524,24 @@ Collect all Items in "Docking Bay" [One Session]</pre>
 | --- | --- | 
 | #1, #2, #3 | ![Alien Resurre](https://github.com/user-attachments/assets/2af40a85-d1fa-4808-83ba-f6dcb8d7ce06) |
 | #4 | ![Alien Resurrectio](https://github.com/user-attachments/assets/2dc22354-9965-45de-8b15-f46de6b742f9) |
+| #5 | ![Alien R](https://github.com/user-attachments/assets/28f5e64d-d2a1-49f6-be57-ff4f22ccada9) |
+| #6 TODO CHECK THIS NUMBER | ![Alien Resurrecti](https://github.com/user-attachments/assets/8d576693-ac78-4d0c-9582-4c4fa5935bf0) |
+| #7, #8 | ![Alien Resu](https://github.com/user-attachments/assets/97429b9e-bb0f-4a83-a2a3-34a351391f70) |
+| #9 Shotgun | ![A](https://github.com/user-attachments/assets/0590169b-1fb4-4eb5-9faa-a7e697fac5d1) |
+| #10 Electric Gun Energy Pack | ![Ali](https://github.com/user-attachments/assets/eb6d850d-dab6-44a0-9e90-6c675d37a857) |
+| #11 Electric Gun Energy Pack | ![Alien Resurr](https://github.com/user-attachments/assets/f562f14b-35ab-4f26-8d9e-1746bb4f7877) |
+| #12, #13, #14 Electric Gun Energy Pack (x2), Small Medikit | ![A](https://github.com/user-attachments/assets/c31fceaf-1d30-4eb3-8b36-a4d1a68ba684) |
+| #15, #16 Electric Gun Energy Pack (x2) | ![Alien](https://github.com/user-attachments/assets/99bb0031-0fbc-4f8c-a4a8-76d76541a073) |
+| #17 Shotgun Shells | ![Alien Resurrect](https://github.com/user-attachments/assets/3daf1c5d-4ca7-4ccf-aec0-a26f7d6eff05) |
+| #18, #19, #20 Shotgun Shells (x2), Portable Autodoc Unit | ![Al](https://github.com/user-attachments/assets/9dca02ab-fa5e-495e-b495-f4f0e12eec00) |
+| #21 Shotgun Shells | ![Al](https://github.com/user-attachments/assets/af888ff2-3756-447c-b189-c60140f6062a) |
+| #22 Shotgun Shells | ![Alien Re](https://github.com/user-attachments/assets/b36588ac-c956-4584-b6cd-349defcae5ed) |
+| #23 Electric Gun Energy Pack | ![A](https://github.com/user-attachments/assets/459c8707-bef1-4e65-a482-2b7c7ae7e9f4) |
+| #24 Electric Gun Energy Pack | ![Alien Re](https://github.com/user-attachments/assets/9a691dba-3f11-4d8d-b3a2-2076d98afd58) |
+| #25 Shotgun Shells | ![Alien Res](https://github.com/user-attachments/assets/bb00eb77-b77e-4c2a-803b-090a8b6e7797) |
+| #26 Medium Medikit | ![Alien Re](https://github.com/user-attachments/assets/7ed2b115-f578-48e9-8b31-31a60a8da83d) |
+| #27, #28 Electric Gun Energy Pack (x2) | ![Alie](https://github.com/user-attachments/assets/15857e34-93b7-4edd-b3ef-267ed952680e) |
+| #29 Portable Autodoc Unit | ![Alien Re](https://github.com/user-attachments/assets/a75ef090-507f-490c-b8fb-ae6a1834d760) |
 
 </details> 
 
