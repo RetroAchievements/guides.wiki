@@ -447,7 +447,7 @@ Collect all Items in "Warehouse Complex" [One Session]</pre>
 | #33 Shotgun Shells | ![Alien Resur](https://github.com/user-attachments/assets/f51c5e41-4b04-49dd-a219-d786fb179a7f) |
 | #34 Shotgun Shells | ![Alien Resurrec](https://github.com/user-attachments/assets/b9a09c41-14c5-4ca5-b46f-bd9edc5c96fe) |
 | #35 Medium Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/adb8392e-b412-46bd-aa6e-d8118c6a7b67) |
-| #36 Portable Autodoc Unit | |
+| #36 Portable Autodoc Unit | ![Al](https://github.com/user-attachments/assets/2e8981a4-1333-4771-b48a-da144f7014f4) |
 | #37, #38 Flamethrower, Small Medikit | ![Alien Resurre](https://github.com/user-attachments/assets/ad32f9ee-4ece-4a9c-ad39-88a343c6b638) |
 | #39 Shotgun Shells | ![Alien Resurrecti](https://github.com/user-attachments/assets/41b96b60-0ad6-4539-9384-6c25f738729f) |
 | #40 Shotgun Shells | ![Alien ](https://github.com/user-attachments/assets/1a04e737-8a1c-4988-8135-3b085aabc989) |
@@ -455,10 +455,10 @@ Collect all Items in "Warehouse Complex" [One Session]</pre>
 | #42 Small Medikit | ![Alien Resurrection](https://github.com/user-attachments/assets/21d7edb7-f4cc-47f4-be5f-51cc309953a5) |
 | #43 Pulse Rifle Clip | ![Alien R](https://github.com/user-attachments/assets/b7b01019-8db9-454a-b230-6d0ff21e2b2b) |
 | #44, #45 Pulse Rifle Clip, Rocket Shells | ![Alien Resur](https://github.com/user-attachments/assets/7fa06932-b215-4775-9cdc-98d9c49f2aad) |
-| #46 Large Medikit | ![Alien Resurre](https://github.com/user-attachments/assets/04abbfbb-4d7e-4cbd-847a-623d9f39b600) |
+| #46 Large Medikit | ![Alien Resur](https://github.com/user-attachments/assets/dcb79873-1a7c-41eb-9381-b35fd532fe59) |
 | #47 Pulse Rifle Clip | ![Ali](https://github.com/user-attachments/assets/60c45f98-bd75-40cb-991d-7c781486f96a)|
 | #48 Pulse Rifle Clip | ![Al](https://github.com/user-attachments/assets/9de3c52c-c455-4662-8af6-d573cec01d12) |
-| #49 Shotgun Shells |  |
+| #49 Shotgun Shells | ![Al](https://github.com/user-attachments/assets/f73980be-0463-4dea-9106-eb775b0c1380) |
 | #50 Medium Medikit | ![A](https://github.com/user-attachments/assets/b125593c-709d-4a58-b075-1306e5c9759b) |
 | #51 Shotgun Shells |![Alien Re](https://github.com/user-attachments/assets/f215635c-6b35-4909-aa97-c5c5b0f1c6a2) |
 | #52 Rocket Shells | ![Alien Resurr](https://github.com/user-attachments/assets/0a916b63-236d-49f7-9c30-da1a1baa05a8) |
