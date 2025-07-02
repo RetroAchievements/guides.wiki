@@ -105,10 +105,10 @@ When you encounter ladders you'll need to tap the directional buttons 2-3 times 
 ## Phase 2: DNA Management & Additional Collection
 6. **Return to Deck 2** - Take elevator down
 7. **Collect Benedetti DNA** - Go to Science Lab, check east wall for Benedetti, R. (Weap.) DNA
-8. **DNA Bank Management** - Press Start and delete Zyzineki, C. (Ast. Engr) DNA from your bank
+8. **DNA Bank Management** - Press Start and delete Zyzineki DNA from your bank
 9. **Storage Room Collection** - Go to northeast room (Storage Room)
 10. **Collect Parrish DNA** - Go to southeast corner and get Parrish, W. (Cmmdr) DNA
-11. **DNA Bank Management** - Press Start and delete Semenovsky, T. (Sec.) DNA from your bank
+11. **DNA Bank Management** - Press Start and delete Semenovsky DNA from your bank
 12. **Final DNA Collection** - Take elevator to Deck 5, go to northwest part of Weapon Control and get Ingram, C. (Lt. Cmmdr) DNA
 
 ✅ **ALL DNA ACQUIRED**
@@ -155,18 +155,18 @@ When you encounter ladders you'll need to tap the directional buttons 2-3 times 
 # Advanced Difficulty 
 
 ## Phase 1: DNA Collection
-1. **Collect Geist DNA** - Located in the hallway to the right of your starting position - Geist, J. (Eng)
+1. **Collect Geist DNA** - Turn right in the starting Deck 4 Corridor to collect Geist, J. (Eng) DNA
 2. **Access Upper Decks** - Find the ladder at the top-left of Deck 4 (tap repeatedly in your desired direction to climb)
-3. **Collect Semenovsky DNA** - Go up two levels from the ladder - Semenovsky, T. (Sec.)
-4. **Collect Benedetti DNA** - Go up one more level to reach the 1st Officer's quarters - Benedetti, R. (Weap.)
+3. **Collect Semenovsky DNA** - Go up two levels from the ladder. Collect Semenovsky, T. (Sec.) DNA
+4. **Collect Benedetti DNA** - Go up one more level, exit the ladder chute and enter 1st Officer's quarters. Get Benedetti, R. (Weap.) DNA
 5. **Return to Deck 4** - Take the elevator back down
 
 ## Phase 2: DNA Management & Additional Collection
 6. **Cryo Lab Setup** - Enter the Cryo Lab on Deck 4
-7. **DNA Bank Management** - Press Start and delete Geist, J. (Eng) DNA from your bank
-8. **Collect Ingram DNA** - Still on Deck 4 - Ingram, C. (Lt. Cmmdr)
-9. **Move to Deck 5** - Take elevator up
-10. **Collect Parrish DNA** - Go to Weapon Control room - Parrish, W. (Cmmdr)
+7. **DNA Bank Management** - Press Start and delete Geist DNA from your bank
+8. **Collect Ingram DNA** - While still in Cryo Lab collect Ingram, C. (Lt. Cmmdr) DNA
+9. **Move to Deck 5** - Leave Cryo Lab and take elevator up
+10. **Collect Parrish DNA** - Go to Weapon Control room and as soon as you enter collect Parrish, W. (Cmmdr) DNA
 
 ✅ **ALL DNA ACQUIRED**
 
