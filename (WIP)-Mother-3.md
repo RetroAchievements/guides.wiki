@@ -2,11 +2,11 @@
 
 Claimed by [Blushfulcorn](https://retroachievements.org/user/Blushfulcorn) with help from [Blais](https://retroachievements.org/user/Blais)
 
-Progress: Chapter 4 Cleared (34% achievements)
+Progress: Chapter 6 Cleared (49% achievements)
 
 DM me on retroachievements.org or Discord for fact checking or proofreading.
 
-2/7/25
+3/7/25
 
 # Synopsis
 |Mother 3                                | Set by blendedsea                |
@@ -31,7 +31,7 @@ DM me on retroachievements.org or Discord for fact checking or proofreading.
     * [Chapter 2: Thief Adventure](#chapter-2-thief-adventure)
     * [Chapter 3: The Suspicious Peddler](#chapter-3-the-suspicious-peddler)
     * [Chapter 4: Club Titiboo](#chapter-4-club-titiboo)
-    * [Chapter 5: Tower of Thunder (WIP)](#chapter-5-tower-of-thunder)
+    * [Chapter 5: Tower of Thunder](#chapter-5-tower-of-thunder)
     * [Chapter 6: Sunflower Fields](#chapter-6-sunflower-fields)
     * [Chapter 7: The Seven Needles (WIP)](#chapter-7-the-seven-needles)
     * [Chapter 8: All Things... (WIP)](#chapter-8-all-things)
@@ -635,10 +635,6 @@ Sunshine Forest has new presents and enemies too!
 
 You might see a Black Beanling on the way, don't fight it yet!
 
-| Badge                               | Title | Description | Points | Type      |
-| ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src="https://media.retroachievements.org/Badge/205045.png"> | Back in Black | Defeat a Black Beanling without using EXP altering items. | 3 | Missable
-
 - Battle Memory: Grated Yammonster (front)
 
 > 1 present behind the Grated Yammonster (5/25)
@@ -803,13 +799,222 @@ You should have 76/170 enemy sprites and 58/144 alt sprites.
 
 ## Chapter 5: Tower of Thunder
 
-W.I.P
+Immediately turn around! We're going back to Sunshine Forest.
+
+On the way get the alt sprites we missed:
+
+- Battle Memory: Ostrelephant
+
+- Battle Memory: Muttshroom
+
+- Battle Memory: Ramblin' Mushroom
+
+- Battle Memory: Really Flying Mouse
+
+- Battle Memory: Grated Yammonster
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205045.png"> | Back in Black | Defeat a Black Beanling without using EXP altering items. | 3 | Missable
 
 - Battle Memory: Black Beanling
 
 Will rarely appear exactly where the normal Beanling does.
 
-![Black Beanling](https://github.com/blushfulcorn/mother-3-guide/blob/main/black%20beanling.png?raw=true)
+I recommend killing two to be set in levels for the whole chapter, or not if you want.
+
+![Black Beanling](https://github.com/blushfulcorn/mother-3-guide/blob/main/black%20beanling%203.png?raw=true)
+
+- Battle Memory: Walking Bushie
+
+Now, to the top room of Osohe Castle.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204982.png"> | Symphony No. 2 | Defeat Lord Passion | 10 | Missable
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205027.png"> | Run Like the Wind | Obtain the Mystical Shoes from Lord Passion | 3 | Missable
+
+You may now go back to where you were at the start of the chapter.
+
+- Battle Memory: Parental Kangashark
+
+- Battle Memory: Reconstructed Lion
+
+- Battle Memory: Mecha-Turtle
+
+Entering the Mole Cave you'll find:
+
+> 1 present near the north of the room (1/18)
+
+> 2 presents on a ledge (3/18)
+
+Choosing the right hole will lead you to:
+
+> 1 present near a tree (4/18)
+
+> 1 present a bit up from the last one (5/18)
+
+Entering the Clayman Factory you'll see that the Pigmasks think you're someone else.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204935.png"> | Strictly in a Friend Sense! | Obtain a Secret Herb from a Pigmask. | 1 | Missable
+
+Talk to the Pigmask on the left.
+
+On the highway you'll find:
+
+- Battle Memory: Wound-Up Road Hog
+
+- Battle Memory: Scrapped Robot
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204983.png"> | Grab the Hog by the Horns | Defeat the Fierce Pork Trooper | 5 | Progression
+
+Use the DCMC Pamphlet you got earlier. ;3
+
+After the fight you can discard it.
+
+> Blue present in the tunnel above (6/18)
+
+> 1 present near the charge station (7/18)
+
+Go left.
+
+- Battle Memory: Road Block
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205046.png"> | Plaque Attack | Defeat a Bright Smile without using EXP altering items. | 3 | Missable
+
+Rarely spawns in tunnels. Don't accidentally run over it!
+
+![A Bright Smile](https://github.com/blushfulcorn/mother-3-guide/blob/main/bright%20smile%202.png?raw=true)
+
+> 1 present in the big room past the tunnel (8/18)
+
+- Battle Memory: Wobbly Robot
+
+<ins>It may look like a Scrapped Robot at first, but they're different enemies!</ins>
+
+Go back, since this leads to Candrum Underpass.
+
+- Battle Memory: Rhinocerocket
+
+> 1 present where the road takes a slight right turn (9/18)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204936.png"> | You Hooligans! | Add Soup to a sign. | 1 | Missable
+
+From the last present, you'll find it to the east.
+
+> 1 present in the parking area (10/18)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204985.png"> | RECHARGE ME PLEASE | Recharge and receive 100 DP from the Robot | 5 | Missable
+
+Get your timer ready for this one.
+
+Go left from the parking area.
+
+> 1 present near the mouse (11/18)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204984.png"> | 7 Blind Mice | Find Mother Mouse's 7 children and receive her reward | 5 | Missable
+
+Here are their locations:
+
+![Map showing the mice's locations](https://github.com/blushfulcorn/mother-3-guide/blob/main/mice%202.png?raw=true)
+
+By now you should have 91/170 enemy sprites, 77/144 alt sprites and 11/18 presents. Fighting the Forlorn Junk Heap is a point of no return.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204986.png"> | Taking Out the Trash | Defeat the Forlorn Junk Heap | 5 | Progression
+
+If you see a vending machine, don't buy the Rubber Cape!
+
+Let's take a tour of the Thunder Tower:
+
+> Blue present to the left of the first room (12/18)
+
+- Battle Memory: Whatever
+
+- Battle Memory: Minor Robot
+
+Go left and run around the tower clock-wise.
+
+> 1 present in the zapfish room (13/18)
+
+- Battle Memory: Batteryman
+
+> 1 present near the stairs with a DCMC Pamphlet. Guess who we're fighting soon! (14/18)
+
+Keep going to the right.
+
+> 1 present to the very right (15/18)
+
+Don't use PSI when fighting the Fierce Pork Trooper.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204987.png"> | Grab the Hog by the Bigger Horns | Defeat the Fierce Pork Trooper... again. | 5 | Progression
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204937.png"> | Number 1 Fan of Physically Beating You | Defeat the Fierce Pork Trooper in Thunder Tower without spending any PP. | 19 | Missable
+
+Fassad will foil your plans, so you make a run for it.
+
+> 1 present in the bottom left of the stairs room with the second Trivia Card
+
+- Battle Memory: Screwloose
+
+Enter King P's room for:
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204988.png"> | What a Lousy Gift | Defeat the Surprise Box. | 3 | Missable
+
+The top-most present will attack you.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204939.png"> | Presents from a Tower | Open all available Chapter 5 Present Boxes. [18] | 10 | Missable
+
+3 presents in King P's room.
+
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204989.png"> | Maid to Order | Defeat Li'l Miss Marshmallow | 5 | Missable
+
+Interact with the yo-yo to start the fight. You may find Saltwater Guns helpful.
+
+Continuing:
+
+- Battle Memory: Short Circuit Zap!
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204990.png"> | Circuit Breaker | Defeat Mr. Genetor | 10 | Progression
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204938.png"> | Overcharged | Defeat Mr. Genetor while no one has any Rubber items equipped. | 10 | Missable
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204991.png"> | Tower of Thunder | Complete Chapter 5. | 1 | Missable
+
+By now you should have 101/170 enemy sprites and 84/144 alt sprites.
 
 ## Chapter 6: Sunflower Fields
 
