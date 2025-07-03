@@ -205,6 +205,8 @@ This is also where you'll grind for...
 
 Appears rarely just south of Fuel's house.
 
+Use the top-most loading zone and run to the middle of the room and back.
+
 ![Image of a Beanling in the overworld](https://github.com/blushfulcorn/mother-3-guide/blob/main/beanling.png?raw=true)
 
 
@@ -819,7 +821,9 @@ On the way get the alt sprites we missed:
 
 - Battle Memory: Black Beanling
 
-Will rarely appear exactly where the normal Beanling does.
+Will rarely appear in the same room where the normal Beanling does.
+
+Use the bottom-left loading zone and run below the Yammonster in the middle and back.
 
 I recommend killing two to be set in levels for the whole chapter, or not if you want.
 
@@ -891,7 +895,7 @@ Go left.
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/205046.png"> | Plaque Attack | Defeat a Bright Smile without using EXP altering items. | 3 | Missable
 
-Rarely spawns in tunnels. Don't accidentally run over it!
+Rarely spawns in tunnels. I recommend looking for it in the south-western tunnel. It spawns in the middle. Don't accidentally run over it!
 
 ![A Bright Smile](https://github.com/blushfulcorn/mother-3-guide/blob/main/bright%20smile%202.png?raw=true)
 
@@ -995,6 +999,10 @@ The top-most present will attack you.
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204989.png"> | Maid to Order | Defeat Li'l Miss Marshmallow | 5 | Missable
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205028.png"> | Faded Memory | Obtain the Friend's Yo-Yo from King P's room | 3 | Missable
 
 Interact with the yo-yo to start the fight. You may find Saltwater Guns helpful.
 
