@@ -321,7 +321,7 @@ Sinistea\
 Deino -> Zweilous [50] -> Hydreigon [64]
 
 ### **<u>Player Choice</u>** 1
-● Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 1/4] - EXEGGUTOR
+● Exeggutor or Leafeon or Shiftry or Vileplume [Leaf 1/4]
 
 ### **<u>Turffield: Grass Badge</u>**
 You've made it this far, I'm impressed! Once you have all 310 Pokemon (309 in Pokedex), go ahead and challenge Milo.
