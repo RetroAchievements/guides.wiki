@@ -370,11 +370,18 @@ You can skip to the next part now if you wish, but this part feels empty. We nee
 
 _Get some help from Tingle to find an explosive surprise on Outset Island._
 
+Behind your grandma's house, there's a ledge you can sidle across. From there, change the wind direction toward the ledge that's further out. Use your tingle tuner to summon a tingle bomb right where the pot is. Fly over with your deku leaf to collect the orange rupee.
+
  ![](https://media.retroachievements.org/Badge/497254.png) [Second Hand Junk (5)](https://retroachievements.org/achievement/430453) 
 
 _Obtain the Hand-Me-Down Tuner._
 
-Activate the Tingle Tuner and land on Outset Island proper. Both Tingle and Knuckle will offer mini quests for cheevos, so just listen to their prompts and good luck.
+Use the tingle tuner when you're on Outset Island. You'll have to do a series of tasks for Tingle and Knuckle.
+
+1. Go to the outdoor bath: the well behind your grandma's house.
+2. Go down the ladder no one uses: the ladder that goes into the water, right next to the tower where you start the game.
+3. Go to the biggest rock on top of the hill: the rock is on top of the hill leading to Outset Woods. Disregard the comment about using the deku leaf. 
+4. Drop down from the suspension bridge: you want to walk off the area where the suspension bridge was and land between the rock face and the first pillar.
 
 <big><pre>
 <strong>Missable Photo Opportunity: Knuckle</strong>
