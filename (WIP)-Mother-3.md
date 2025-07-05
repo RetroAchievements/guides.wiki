@@ -2,7 +2,7 @@
 
 Claimed by [Blushfulcorn](https://retroachievements.org/user/Blushfulcorn) with help from [Blais](https://retroachievements.org/user/Blais)
 
-Progress: Chapter 7 in progress, will probably take a while (53% achievements)
+Progress: Chapter 7 cleared (72% achievements)
 
 DM me on retroachievements.org or Discord for fact checking or proofreading.
 
@@ -33,7 +33,7 @@ DM me on retroachievements.org or Discord for fact checking or proofreading.
     * [Chapter 4: Club Titiboo](#chapter-4-club-titiboo)
     * [Chapter 5: Tower of Thunder](#chapter-5-tower-of-thunder)
     * [Chapter 6: Sunflower Fields](#chapter-6-sunflower-fields)
-    * [Chapter 7: The Seven Needles (WIP)](#chapter-7-the-seven-needles)
+    * [Chapter 7: The Seven Needles](#chapter-7-the-seven-needles)
     * [Chapter 8: All Things... (WIP)](#chapter-8-all-things)
 
 </details>
@@ -50,7 +50,7 @@ The set has 132 achievements and 700 points.
 - The back of Wess's house has an unlimited supply of Thunder Bombs that gets restocked every once in a while.
 - The Battle Memory is an item that tracks every enemy you fight, including if you saw the alternative sprite or not.
 - The Battle Memory is obtained in chapter 2, but enemies are still tracked before that. 
-- As a general rule of thumb, enemies that have "forced" encounters cannot be flipped with Duster's Siren Beetle. Be warned that, rarely, some forced enemies can be fought normally, and so are flippable. 
+- As a general rule of thumb, enemies that have "forced" encounters cannot be flipped with Duster's Siren Beetle. Be warned that, rarely, some forced enemies can be fought normally, and so are flippable. Bosses show their alt sprites when the fight progresses.
 - Not every enemy has an alternative sprite.
 - Whenever I specify (front), it means you'll get the back sprite later in the game (for convenience).
 - You have to get green swirls (approach from behind) for the alternative sprite when you don't have Duster (it's very jank and annoying). When you're overleveled enough, enemies will start running away from you which makes it very easy.
@@ -1032,6 +1032,8 @@ By now you should have 101/170 enemy sprites and 84/144 alt sprites.
 
 ## Chapter 7: The Seven Needles
 
+Due to how open this chapter is, almost none of the enemies and presents are truly missable until the end. 
+
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204993.png"> | Cruis'n Nowhere | Take a relaxing cruise. | 1 | Normal
@@ -1128,7 +1130,7 @@ Back where you fought the Mecha-Drago:
 
 - Battle Memory: Tree
 
-We're now ready to go to the Chimera Lab.
+We're now ready to go to the Chimera Lab. Note: if you've played the game before, you'd know what takes you to Snowcap Mountain. Don't open the route since you'll miss a Battle Memory entry.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -1140,11 +1142,373 @@ Don't run on the tracks, instead say yes to riding a train and pay 300 DP to rid
 
 - Battle Memory: Horsantula
 
-W.I.P
+Enter the Chimera Lab.
+
+> Blue present (10/49)
+
+> 1 present in the room with the elevator (11/49)
+
+> 1 present two rooms below the specimen room, it's hidden by the background (12/49)
+
+Enter the specimen room and try to catch the monkeys.
+
+Unless stated otherwise, all bosses in this chapter want you to not use any consumable item. The Shield Snatcher does not count as consumable.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
-|<img align="middle" src=""> |  |  |  |
+|<img align="middle" src="https://media.retroachievements.org/Badge/204996.png"> | An Awful Dandy-Lion | Defeat the Almost Mecha-Lion without using consumable items | 5 | Missable
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204998.png"> | A Multiversal Story | Read the book Dr. Andonuts brought to the Chimera Lab | 1 | Missable
+
+Interact with a shelf in the western room of F1.
+
+Now get to B1.
+
+> 1 present in the cage (13/49)
+
+Another monkey catch attempt.
+
+Get to the eastern room of F1 and deactivate the Ultimate Chimera.
+
+With Salsa in your party it's time for: 
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205055.png"> | Spicy Li'l Monkey | Achieve level 25 with Salsa | 10 | Missable
+
+It's best to grind the
+
+- Battle Memory: Einswine
+
+in the room northwest of the Lab.
+
+Enter the Lab again.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204941.png"> | Thanks, Little Monkey | Allow Salsa to grab some out of reach items for you in the Chimera Lab. | 2 | Missable
+
+The shelves are here:
+
+![Location of the shelves](https://github.com/blushfulcorn/mother-3-guide/blob/main/lab%20monkey.png?raw=true)
+
+While you're here, also grab
+
+> 1 present in the cryo chamber (14/49)
+
+> 1 present in the projection room (15/49)
+
+With Salsa's dancing abilities, talk to the Magypsy.
+
+> 1 present in the corner (16/49)
+
+New enemies appear in the Lab.
+
+- Battle Memory: Pigmask Captain
+
+- Battle Memory: Zombiedillo
+
+- Battle Memory: Nice Poser
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205048.png"> | I'm the Top Dog Now | Defeat a solo Top Dogfish without using EXP altering items. | 3 | Missable
+
+Rarely spawns on the left side of the lake.
+
+![Top Dogfish](https://github.com/blushfulcorn/mother-3-guide/blob/main/top%20dogfish.png?raw=true)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204942.png"> | Very Little Was Accomplished! | Choose both of the wrong Chimera for the water switching task. | 2 | Missable
+
+Pick the first two.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204997.png"> | Chimeramazing | Choose the correct chimera for the job. | 1 | Progression
+
+Pull the Needle and unlock your beta inner power.
+
+- Battle Memory: The Squeekz (forced)
+
+If you opened the Mole Cricket Hole before, you will not fight this enemy!
+
+Enter the Mole Cricket Hole, fight the Mole Cricket and find your way around.
+
+In Snowcap Mountain:
+
+- Battle Memory: Ten-Yeti
+
+- Battle Memory: Chilly Dog
+
+> 1 obvious present (17/49)
+
+> 1 present on the ledge to the left (18/49)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205047.png"> | Colder Shoulder | Defeat a Frosted Bun without using EXP altering items. | 3 | Missable
+
+Rarely spawns near the present.
+
+![Frosted Bun](https://github.com/blushfulcorn/mother-3-guide/blob/main/frosted%20bun.png?raw=true)
+
+You arrived too late to the Needle.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204944.png"> | The Snowy Mountains | Defeat the Steel Mechorilla atop the Snowy Mountains. | 2 | Progression
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204999.png"> | Going Mechape | Defeat the Steel Mechorilla without using consumable items | 5 | Missable
+
+Don't use PK Thunder, it will go haywire.
+
+The game now wants you to go to Saturn Valley.
+
+- Battle Memory: Sky Titany
+
+- Battle Memory: Mrs. Lava
+
+> 1 present in the dead end to the left (19/49)
+
+> 1 obvious present (20/49)
+
+> 1 more present up ahead (21/49)
+
+- Battle Memory: Pyrefly
+
+Enter the cave at the bottom.
+
+- Battle Memory: Scamperin' Mushroom
+
+> 1 present (22/49)
+
+Now the north-west cave.
+
+> 1 present (23/49)
+
+In the main room
+
+> 1 present on a ledge (24/49)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205001.png"> | New, But Hardly Improved | Defeat New Fassad without using consumable items | 5 | Missable
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204945.png"> | The Fire Volcano | Pull the Needle in the depths of the Fire Mountain | 5 | Progression
+
+A Pigmask will block the way out of Saturn Valley, interact with the rubble then speak with a Mr. Saturn.
+
+Catch a β⟟ꭱɗ⟟⋲ and fly back to Tazmily Village.
+
+The Sea Floor Dungeon has a lot of goodies.
+
+Take the left ladder.
+
+- Battle Memory: Rooound Fish
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205029.png"> | Deep Sea Dive | Obtain the Virgo Bracelet from the Sea Floor Dungeon | 3 | Missable
+
+> 1 present overlooking the first room (25/49)
+
+> Blue present to the right (26/49)
+
+- Battle Memory: Navy SQUEAL
+
+Take the right path to refill your oxygen, then take the left route.
+
+- Battle Memory: Carefree Jellyfish
+
+- Battle Memory: Fish Roe Man (one of the few missable alt sprites in the chapter)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204946.png"> | Hey King, You Dropped This | Obtain the Awesome Crown from the Sea Floor Dungeon | 3 | Missable
+
+> 1 present at the end of the route (27/49)
+
+Go back and keep moving right.
+
+> 1 obvious present (28/49)
+
+> 1 present in the eastern part of the room (check your map) (29/49)
+
+> 1 present in another dead end under the O2 Machine (30/49)
+
+- Battle Memory: Rock Lobster
+
+In the room with the holes:
+
+> 1 present in the left hole, and an O2 Machine (31/49)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204947.png"> | My Home! | Return the Hermit Crab Shell to the Hermit Crab. | 3 | Misssable
+
+The first hole you see has the Hermit Crab Shell, backtrack to the junction while staying left and you'll find it.
+
+> 1 present in the middle left hole (32/49)
+
+> 1 present in the right hole (33/49)
+
+> 1 present with the third Trivia Card
+
+> 1 obvious present afterwards (34/49)
+
+> 1 present to the right of the last O2 Machine (35/49)
+
+For the next fight, unequip all of your weapons.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204948.png"> | Water Polo | Defeat Master Eddy with no weapons equipped. | 10 | Missable
+
+When you wash up on Tanetane Island, save at the frog and don't interact with the mushrooms just yet.
+
+- Battle Memory: Zombieshroom
+
+You'll obviously lose; now reload and take the mushrooms
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205002.png"> | Parental Abuse | Defeat your "Dad". | 3 | Progression
+
+- Battle Memory: Eerie Smile
+
+> 1 trash can up top (36/49)
+
+> 1 obvious trash can (37/49)
+
+> 1 trash can to the left (38/49)
+
+> 1 trash can near Claus (39/49)
+
+> 1 trash can beyond another Claus (40/49)
+
+> 1 trash can beyond Alec (41/49)
+
+When you get healed, time for some clean up.
+
+- Battle Memory: Titanian
+
+- Battle Memory: Ancient Dragonfly
+
+- Battle Memory: Monkalrus
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205034.png"> | Goddess' Gloves | Obtain and equip the Mystical Gloves dropped by a Monkalrus | 5 | Missable
+
+To make the next boss slightly easier, we'll do this right now.
+
+Every rare item in this set has a 3% chance of dropping.
+
+Grind for it here:
+
+![The spot to grind for the Mystical Gloves](https://github.com/blushfulcorn/mother-3-guide/blob/main/mystical%20gloves.png?raw=true)
+
+Past the Magypsy House:
+
+- Battle Memory: Unwelcome Gust
+
+> 1 present to the left of the bridge area (42/49)
+
+> 1 present by going right on the bridges (43/49)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205003.png"> | Three's a Crowd | Defeat the Barrior Trio  without using consumable items. | 5 | Missable
+
+Look out for when they call out poses:
+
+Barrier Man = Fire weakness
+
+Barrier Gal = Ice weakness
+
+Barrier Dude = Thunder weakness
+
+Go to Argilla Pass now (west of your house).
+
+You'll drop the Jar of Pickles on the way and you have to search for it.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204949.png"> | Whoa! We Really Did Stumble! | Obtain the 4 other items in Argilla Pass. | 1 | Missable
+
+The top-left item away from everyone else is the Jar of Pickles.
+
+- Battle Memory: Mystery Metal Monkey 
+
+<ins>Sometimes spawns anywhere in this area</ins>
+
+- Battle Memory: Tender Loving Tree
+
+- Battle Memory: Blue Balding Eagle
+
+> Blue present in the first cave room (44/49)
+
+- Battle Memory: Mecha-Mole 
+
+Go left first.
+
+- Battle Memory: Cuddle Bomb
+
+> 1 present (45/49)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205030.png"> | Goddess' Outfit | Obtain the Goddess Bustier from the Outland Dungeon | 3 | Missable
+
+> 1 present in a pit (46/49)
+
+- Battle Memory: Negative Man (back sprite too!)
+
+Run to the entrance and take the right path.
+
+Go up first.
+
+- Battle Memory: Sticky Slug
+
+> 2 presents (48/49)
+
+- Battle Memory: Heftyhead
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205033.png"> | Stick Mastermind | Obtain and equip the Mystical Stick dropped by a Heftyhead | 5 | Missable
+
+Grind for it here:
+
+![Mystical Stick](https://github.com/blushfulcorn/mother-3-guide/blob/main/mystical%20stick.png?raw=true)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204950.png"> | Presents from the Magypsies | Open all available Chapter 7 Present Boxes. [49] | 10 | Missable
+
+1 present in the corner.
+
+By now you should have 148/170 enemy sprites and 125/144 alt sprites. Fighting the boss won't let you go back.
+
+- Battle Memory: Pigmask Colonel (forced)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205004.png"> | Ride the Lightning | Defeat the Masked Man. | 10 | Progression
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205005.png"> | The Seven Needles | Complete Chapter 7 | 1 | Progression
+
+150/170 enemy sprites and 125/144 alt sprites.
 
 ## Chapter 8: All Things...
 
