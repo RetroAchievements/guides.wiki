@@ -1036,7 +1036,7 @@ By now you should have 101/170 enemy sprites and 84/144 alt sprites.
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204993.png"> | Cruis'n Nowhere | Take a relaxing cruise. | 1 | Normal
 
-After talking with Ionia, take the boat.
+Talk to Ionia and take the boat.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -1074,7 +1074,7 @@ Be warned, you're supposed to get here much later. The new enemies aren't a joke
 
 - Battle Memory: Naughty Mushroom (front)
 
-Be sure to save!
+Welcome to Saturn Valley. Be sure to save!
 
 > 1 present above the ladder (6/49)
 
@@ -1104,13 +1104,19 @@ Talk to the Rope Snake.
 
 A Mr. Saturn will give you a yes or no choice. Say yes for the Silver Dragonfly. Strangely, if you say no it'll give you a Dragonfly which is worth slightly more (but won't trigger the achievement!).
 
+Enter the cave to reach the hot springs and
+
+> 1 present by the hot spring
+
+Don't enter Fire Mountain yet, you're not ready in the slightest.
+
 Let's get the back sprites we missed now.
 
 - Battle Memory: Naughty Mushroom
 
 Osohe Castle:
 
-- Battle Memory: Bro Team.
+- Battle Memory: Bro Team
 
 - Battle Memory: Cleocatra
 
