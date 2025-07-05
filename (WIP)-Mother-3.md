@@ -1148,7 +1148,7 @@ Enter the Chimera Lab.
 
 > 1 present in the room with the elevator (11/49)
 
-> 1 present two rooms below the specimen room, it's hidden by the background (12/49)
+> 1 present two rooms below the specimen room, it's hidden by the containers (12/49)
 
 Enter the specimen room and try to catch the monkeys.
 
@@ -1304,7 +1304,7 @@ In the main room
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204945.png"> | The Fire Volcano | Pull the Needle in the depths of the Fire Mountain | 5 | Progression
 
-A Pigmask will block the way out of Saturn Valley, interact with the rubble then speak with a Mr. Saturn.
+A Pigmask will blow up the way out of Saturn Valley. Interact with the rubble then speak with a Mr. Saturn.
 
 Catch a β⟟ꭱɗ⟟⋲ and fly back to Tazmily Village.
 
@@ -1436,7 +1436,7 @@ Barrier Gal = Ice weakness
 
 Barrier Dude = Thunder weakness
 
-Go to Argilla Pass now (west of your house).
+Now go to Argilla Pass.
 
 You'll drop the Jar of Pickles on the way and you have to search for it.
 
@@ -1444,7 +1444,7 @@ You'll drop the Jar of Pickles on the way and you have to search for it.
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204949.png"> | Whoa! We Really Did Stumble! | Obtain the 4 other items in Argilla Pass. | 1 | Missable
 
-The top-left item away from everyone else is the Jar of Pickles.
+The top-left item away from everyone else is the Jar of Pickles, so grab it last.
 
 - Battle Memory: Mystery Metal Monkey 
 
@@ -1512,4 +1512,6 @@ By now you should have 148/170 enemy sprites and 125/144 alt sprites. Fighting t
 
 ## Chapter 8: All Things...
 
-W.I.P
+Saying no to the invitation will let you explore around before starting the chapter proper.
+
+W.I.P :3
