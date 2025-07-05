@@ -2,11 +2,11 @@
 
 Claimed by [Blushfulcorn](https://retroachievements.org/user/Blushfulcorn) with help from [Blais](https://retroachievements.org/user/Blais)
 
-Progress: Chapter 6 Cleared (49% achievements)
+Progress: Chapter 7 in progress, will probably take a while (53% achievements)
 
 DM me on retroachievements.org or Discord for fact checking or proofreading.
 
-3/7/25
+5/7/25
 
 # Synopsis
 |Mother 3                                | Set by blendedsea                |
@@ -1032,7 +1032,113 @@ By now you should have 101/170 enemy sprites and 84/144 alt sprites.
 
 ## Chapter 7: The Seven Needles
 
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204993.png"> | Cruis'n Nowhere | Take a relaxing cruise. | 1 | Normal
+
+After talking with Ionia, take the boat.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204994.png"> | Ancient Memories | Obtain Aeolia's Memento | 1 | Normal
+
+After Aeolia disappears when "the time" comes, take their makeup. This item will revive the holder to max health if they fall in battle.
+
+Enter the shortcut to Osohe Castle:
+
+- Battle Memory: Cleocatra (front)
+
+<ins>I managed to get the back sprite on accident. If it doesn't happen to you too, don't worry. You'll come back to Osohe Castle soon with Duster.</ins>
+
+> 1 present in a corner (1/49)
+
+> 1 present to the right (2/49)
+
+> 1 present if you keep going down (3/49)
+
+- Battle Memory: Bro Team (front)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204995.png"> | Brave Child | Obtain the Courage Badge | 1 | Progression
+
+When you're out of the castle, you'll obtain this.
+
+> 2 presents in the tunnel (5/49)
+
+Instead of going to the Chimera Lab, let's go back to the Highway. A suspicious bottle in Candrum Underpass will guide you there.
+
+Be warned, you're supposed to get here much later. The new enemies aren't a joke.
+
+- Battle Memory: Filthy Attack Roach
+
+- Battle Memory: Naughty Mushroom (front)
+
+Be sure to save!
+
+> 1 present above the ladder (6/49)
+
+Enter any house to start a fight with:
+
+- Battle Memory: Frightbot
+
+- Battle Memory: Pigmask Captain (forced)
+
+Enter the top-right house to fight:
+
+- Battle Memory: Pigmask Major (forced)
+
+Peace is paved with Valley saved. Hurrah to Duster our only hero!
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205000.png"> | S-S-Sorry! | Receive an apology from the rope snake | 1 | Missable
+
+Talk to the Rope Snake.
+
+> 2 presents in various houses total (8/49)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204943.png"> | Give Thanks to You? | Obtain the Silver Dragonfly gift from a Mr. Saturn | 1 | Missable
+
+A Mr. Saturn will give you a yes or no choice. Say yes for the Silver Dragonfly. Strangely, if you say no it'll give you a Dragonfly which is worth slightly more (but won't trigger the achievement!).
+
+Let's get the back sprites we missed now.
+
+- Battle Memory: Naughty Mushroom
+
+Osohe Castle:
+
+- Battle Memory: Bro Team.
+
+- Battle Memory: Cleocatra
+
+Back where you fought the Mecha-Drago:
+
+- Battle Memory: Titany
+
+- Battle Memory: Balding Eagle
+
+- Battle Memory: Tree
+
+We're now ready to go to the Chimera Lab.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204940.png"> | Green, Green | Experience the joy of riding a green-colored train. [3+ Party] | 1 | Missable
+
+Don't run on the tracks, instead say yes to riding a train and pay 300 DP to ride the green train.
+
+- Battle Memory: Squawking Boomstick
+
+- Battle Memory: Horsantula
+
 W.I.P
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src=""> |  |  |  |
 
 ## Chapter 8: All Things...
 
