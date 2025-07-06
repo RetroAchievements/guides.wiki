@@ -1,12 +1,8 @@
 ![Banner](https://cdn.wikibound.info/6/6b/Mother_3_Final_Logo.png)
 
-Claimed by [Blushfulcorn](https://retroachievements.org/user/Blushfulcorn) with help from [Blais](https://retroachievements.org/user/Blais)
+Guide written by [Blushfulcorn](https://retroachievements.org/user/Blushfulcorn).
 
-Progress: Chapter 7 cleared (72% achievements)
-
-DM me on retroachievements.org or Discord for fact checking or proofreading.
-
-5/7/25
+If you see any errors, contact me on retroachievements.org or Discord! ty :3
 
 # Synopsis
 |Mother 3                                | Set by blendedsea                |
@@ -34,12 +30,13 @@ DM me on retroachievements.org or Discord for fact checking or proofreading.
     * [Chapter 5: Tower of Thunder](#chapter-5-tower-of-thunder)
     * [Chapter 6: Sunflower Fields](#chapter-6-sunflower-fields)
     * [Chapter 7: The Seven Needles](#chapter-7-the-seven-needles)
-    * [Chapter 8: All Things... (WIP)](#chapter-8-all-things)
+    * [Chapter 8: All Things...](#chapter-8-all-things)
+* [Final Thoughts & Acknowledgements](#final-thoughts--acknowledgements)
 
 </details>
 
 # Introduction
-Mother 3 is a story-rich role-playing game developed by Brownie Brown and published by Nintendo for the Game Boy Advance in 2006. It's the sequel to EarthBound and features many improvements to the overall experience, such as the removal of the hospital system in favor of freely available hot springs. New gameplay features are introduced, for example enemies now have heartbeats that must be followed to string together stronger attacks. The game is split into 8 chapters.
+Mother 3 is a story-rich role-playing game developed by Brownie Brown and published by Nintendo for the Game Boy Advance in 2006. It's the sequel to EarthBound and features many improvements to the overall experience, such as the removal of the hospital system in favor of freely available hot springs. Other features are introduced, like a Key Items tab and the Sound Battle system. The game is split into 8 chapters.
 
 The set has 132 achievements and 700 points.
 
@@ -50,10 +47,12 @@ The set has 132 achievements and 700 points.
 - The back of Wess's house has an unlimited supply of Thunder Bombs that gets restocked every once in a while.
 - The Battle Memory is an item that tracks every enemy you fight, including if you saw the alternative sprite or not.
 - The Battle Memory is obtained in chapter 2, but enemies are still tracked before that. 
-- As a general rule of thumb, enemies that have "forced" encounters cannot be flipped with Duster's Siren Beetle. Be warned that, rarely, some forced enemies can be fought normally, and so are flippable. Bosses show their alt sprites when the fight progresses.
+- As a general rule of thumb, enemies that have "forced" encounters cannot be flipped with Duster's Siren Beetle. Be warned that, rarely, some forced enemies can be fought normally, and so are flippable.
+- Bosses show their alt sprites when the fight progresses.
 - Not every enemy has an alternative sprite.
+- I use the terms "back sprite" and "alt sprite" interchangeably, they both refer to the secondary sprite in the Battle Memory.
 - Whenever I specify (front), it means you'll get the back sprite later in the game (for convenience).
-- You have to get green swirls (approach from behind) for the alternative sprite when you don't have Duster (it's very jank and annoying). When you're overleveled enough, enemies will start running away from you which makes it very easy.
+- You have to get green swirls (approach from behind) for the alternative sprite when you don't have Duster or the Made-You-Look item (it's very jank and annoying). When you're overleveled enough, enemies will start running away from you which makes it very easy. This is how you do it before enemies run away from you:
 
 ![GIF showcasing how to get a green swirl on enemies](https://github.com/blushfulcorn/mother-3-guide/blob/main/green%20swirl.gif?raw=true)
 
@@ -805,15 +804,15 @@ Immediately turn around! We're going back to Sunshine Forest.
 
 On the way get the alt sprites we missed:
 
-- Battle Memory: Ostrelephant
+- Battle Memory: Ostrelephant (back)
 
-- Battle Memory: Muttshroom
+- Battle Memory: Muttshroom (back)
 
-- Battle Memory: Ramblin' Mushroom
+- Battle Memory: Ramblin' Mushroom (back)
 
-- Battle Memory: Really Flying Mouse
+- Battle Memory: Really Flying Mouse (back)
 
-- Battle Memory: Grated Yammonster
+- Battle Memory: Grated Yammonster (back)
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -829,7 +828,7 @@ I recommend killing two to be set in levels for the whole chapter, or not if you
 
 ![Black Beanling](https://github.com/blushfulcorn/mother-3-guide/blob/main/black%20beanling%203.png?raw=true)
 
-- Battle Memory: Walking Bushie
+- Battle Memory: Walking Bushie (back)
 
 Now, to the top room of Osohe Castle.
 
@@ -1114,21 +1113,21 @@ Don't enter Fire Mountain yet, you're not ready in the slightest.
 
 Let's get the back sprites we missed now.
 
-- Battle Memory: Naughty Mushroom
+- Battle Memory: Naughty Mushroom (back)
 
 Osohe Castle:
 
-- Battle Memory: Bro Team
+- Battle Memory: Bro Team (back)
 
-- Battle Memory: Cleocatra
+- Battle Memory: Cleocatra (back)
 
 Back where you fought the Mecha-Drago:
 
-- Battle Memory: Titany
+- Battle Memory: Titany (back)
 
-- Battle Memory: Balding Eagle
+- Battle Memory: Balding Eagle (back)
 
-- Battle Memory: Tree
+- Battle Memory: Tree (back)
 
 We're now ready to go to the Chimera Lab. Note: if you've played the game before, you'd know what takes you to Snowcap Mountain. Don't open the route since you'll miss a Battle Memory entry.
 
@@ -1300,6 +1299,8 @@ In the main room
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/205001.png"> | New, But Hardly Improved | Defeat New Fassad without using consumable items | 5 | Missable
 
+Note: New Fassad will drop a Luxury Banana 100% of the time, don't discard an item for it as it counts as consuming it.
+
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204945.png"> | The Fire Volcano | Pull the Needle in the depths of the Fire Mountain | 5 | Progression
@@ -1430,11 +1431,11 @@ Past the Magypsy House:
 
 Look out for when they call out poses:
 
-Barrier Man = Fire weakness
-
-Barrier Gal = Ice weakness
-
-Barrier Dude = Thunder weakness
+| Barrier caller | Weakness |
+|---------------|-------------|
+| Barrier Man | Fire |
+| Barrier Gal | Ice |
+| Barrier Dude | Thunder | 
 
 Now go to Argilla Pass.
 
@@ -1498,7 +1499,7 @@ Grind for it here:
 
 By now you should have 148/170 enemy sprites and 125/144 alt sprites. Fighting the boss won't let you go back.
 
-- Battle Memory: Pigmask Colonel (forced)
+- Battle Memory: Pigmask Colonel (forced) (front)
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -1508,10 +1509,298 @@ By now you should have 148/170 enemy sprites and 125/144 alt sprites. Fighting t
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/205005.png"> | The Seven Needles | Complete Chapter 7 | 1 | Progression
 
-150/170 enemy sprites and 125/144 alt sprites.
+You should have 150/170 enemy sprites and 125/144 alt sprites.
 
 ## Chapter 8: All Things...
 
-Saying no to the invitation will let you explore around before starting the chapter proper.
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205006.png"> | Travelling in Style | Check out all the games in the flying limo | 1 | Missable
 
-W.I.P :3
+Interact with everything while on your way to New Pork City.
+
+Now that we made it to the big city, let's take a tour of the area.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205007.png"> | Professional Gamer | Check out all the games in the New Pork arcade | 1 | Missable
+
+Interact with everything in the arcade.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205009.png"> | A Blast From The Past | Check out what's playing at the New Pork Threatre | 1 | Missable
+
+While you're here, the people will talk about a stinkbug in the vicinity. Interact with one of the chairs and Boney will follow it to the basement.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205008.png"> | Amusement Pork | Check out all the rides and talk to all the park visitors in New Pork City | 1 | Missable
+
+This includes the Merry-Go-Round at the bottom.
+
+Enter the arcade again, one of the gamers will open the way to the sewers.
+
+- Battle Memory: Metal Attack Roach
+
+- Battle Memory: Putrid Moldyman
+
+> 2 trash cans in the room with 3 of them (2/25)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205012.png"> | The History of Everything | Obtain proof of how Tazmily Village came to be | 3 | Progression
+
+After the massive lore dump, unequip everything you have before leaving as you'll be fighting a boss.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205010.png"> | The Sound of Seven Trumpets | Defeat Miracle Fassad | 5 | Progression
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205011.png"> | A True Miracle | Defeat Miracle Fassad without any equipment | 25 | Missable
+
+A lot of people seem to be blocking paths now. Head to the garden with 3000 DP, buy a New Year's Eve Bomb and interact with the Porky Statue a few times.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205049.png"> | End of an Era | Defeat the King Statue | 10 | Missable
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205042.png"> | Trivia Night | Find all 4 Trivia Cards | 5 | Missable
+
+Talk to the man in front of the pedestal for the last Trivia Card.
+
+Now head to the Empire Porky Building. Note: you can always head down to the ground floor if you missed something. 
+
+Assist Lucky's final concert and head to floor 100.
+
+- Battle Memory: Hippo Launcher
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205038.png"> | Pure Immunity | Obtain the Thud Charm dropped by a Hippo Launcher | 3 | Missable
+
+Grinding is pretty easy since an Instant Revitalizing Device is at the entrance.
+
+> 1 present in the water (3/25)
+
+Go down after the forced encounter.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205031.png"> | Feet of Fury | Obtain the Ultimate Shoes from the Empire Porky Building | 3 | Missable
+
+> 1 present (4/25)
+
+> 2 presents in the water (6/25)
+
+Now head to the real floor 100.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205013.png"> | No Love and No Kisses | Refuse all of Porky's Fans' options | 1 | Missable
+
+Say no to everyone.
+
+Nevermind, actual floor 100 coming soon.
+
+- Battle Memory: Pigmask Major (back)
+
+> 1 present in a girls room (7/25)
+
+- Battle Memory: Men's Room Sign
+
+> 1 present in the door now without a sign (8/25)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205016.png"> | That Is One Big Pile Of... | Find the giant toilet in the Empire Porky Building | 1 | Missable
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205017.png"> | Osohe Ghostmen Only | Find the ghost room in the Empire Porky Building | 1 | Missable
+
+If you enter every room, you'll find both of these.
+
+> 1 present in the Pigmask Major + double Roach encounter room (9/25)
+
+After the frog, repeatedly try to enter the right-most room.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205032.png"> | No More Fear | Obtain the Awesome Ring by dodging an old foe | 5 | Missable
+
+> 1 present (10/25)
+
+Real floor 100 time.
+
+> 6 presents in the house (16/25)
+
+Double nevermind, now the true floor 100.
+
+- Battle Memory: Boa Transistor
+
+- Battle Memory: K9000
+
+- Battle Memory: Rhinocerocket Mark II
+
+Take the upper path first.
+
+> 1 present at the dead end (17/25)
+
+- Battle Memory: Love Walker
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205037.png"> | Luck Be a Lady Tonight | Obtain and equip the Goddess Ribbon dropped by a Love Walker | 5 | Missable
+
+It should be obvious what spot to grind.
+
+> 1 present on the catwalk (18/25)
+
+Ok, this has to be floor 100, right...
+
+- Battle Memory: Mecha-Lion
+
+Go right first.
+
+- Battle Memory: Return of Octobot
+
+- Battle Memory: Upgraded Robot
+
+- Battle Memory: Nuclear Power Robot
+
+- Battle Memory: Pigmask Colonel (back)
+
+> 2 presents under the door (20/25) 
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204951.png"> | A Weapon for my Dog | Obtain the Canine Weapon. | 3 | Missable
+
+> 1 present (21/25)
+
+Go back to the beginning room and head north.
+
+> 1 present to the left (22/25)
+
+> 1 present going down (23/25)
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205036.png"> | Captain Falcon | Obtain and equip the Horus Bandana dropped by a<sup>[sic]</sup> Upgraded Robot | 5 | Missable
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205035.png"> | Totally Awesome | Obtain and equip the Awesome Cloak dropped by a Pigmask Colonel | 5 | Missable
+
+It's best to grind for both of these here:
+
+![The grinding location](https://github.com/blushfulcorn/mother-3-guide/blob/main/ch8%20grinding.png?raw=true)
+
+From the top loading zone run into the Robot from behind and take care of the Pigmask.
+
+Almost to floor 100...
+
+You'll have to duel with the Mini-Porky in 3 minigames. You're supposed to just barely lose, but try to do your best instead.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205014.png"> | Fast Whacker | Complete the whack-a-mole minigame with 15 hits or more | 3 | Missable
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205015.png"> | Marathon Man | Complete the running minigame as quickly as possible | 3 | Missable
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204952.png"> | Inflate Your Balloon, Not Your Ego! | Complete the Balloon Popping game before Porky Bot reaches the second balloon size. | 3 | Missable
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205018.png"> | Hasta La Vista, Porky | Defeat the Natural Killer Cyborg | 5 | Progression
+
+PK Ground does damage based on the target's max HP.
+
+By now you should have 165/170 enemy sprites, 140/144 alt sprites and 23/25 presents. Taking the boat is a point of no return.
+
+> 1 present with the Pencil Eraser (24/25)
+
+PORKY 01 mechanically didn't have an achievement!
+
+You'll now be sent down to the Final Area.
+
+Send Flint ahead.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204953.png"> | I Wondered Where I Left That | Interact with the Doorknob | 1 | Normal
+
+Check the suspicious looking brown object.
+
+- Battle Memory: Fenomeno
+
+- Battle Memory: Minerali
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205019.png"> | Underneath the Surface | Find out Flint's secret | 3 | Missable
+
+Keep talking to Flint, even if dialogue seems the same.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204954.png"> | Presents from a Big City | Open all available Chapter 8 Present Boxes. [25] | 10 | Missable
+
+1 present on the left bridge.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205020.png"> | Spankety Spankety Spankety | Force Porky to retreat | 5 | Progression
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205056.png"> | Encounter Expert | Encounter the front sprite of every enemy in the game. | 50 | Missable
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204956.png"> | Alternative Encounter Expert | Encounter all alternative sprite<sup>[sic]</sup> of every possible enemy in the game. (Note, not all have an alt) | 50 | Missable
+
+With a hot spring in the vicinity (you can use the top loading zone, just don't go too far) grind for:
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205050.png"> | A Man Now | Achieve level 70 with Lucas | 10 | Normal
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205051.png"> | Master Thief | Achieve level 70 with Duster | 10 | Normal
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205052.png"> | Osohe Queen | Achieve level 70 with Kumatora | 10 | Normal
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205053.png"> | Attack Dog | Achieve level 70 with Boney | 10 | Normal
+
+Before you continue, unequip everything you have.
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205021.png"> | The Finale | Defeat the final boss without any equipment | 10 | Missable
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/204955.png"> | I Can Fix that Dang Door Now | Picked up the Doorknob | 1 | Normal
+
+| Badge                               | Title | Description | Points | Type      |
+| ----------------------------------- | ----- | ----------- | :----: |-----------|
+|<img align="middle" src="https://media.retroachievements.org/Badge/205022.png"> | All Things... | Complete Chapter 8. | 10 | Win Condition
+
+# Final Thoughts & Acknowledgements
+
+I want to deeply thank [Blais](https://retroachievements.org/user/Blais) for guiding me through my first playthrough of this amazing game and being one of the best people I've ever met. I wouldn't be here without them. Big thanks to WikiBound for additional help and [Dragorn's Battle Memory Completion Guide](https://gamefaqs.gamespot.com/gba/914622-mother-3/faqs/57090) for being an amazing point of reference. I hope this guide will let more people experience this unlocalized gem of a game. Peace. :3
