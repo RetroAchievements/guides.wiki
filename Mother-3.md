@@ -1803,4 +1803,4 @@ Before you continue, unequip everything you have.
 
 # Final Thoughts & Acknowledgements
 
-I want to deeply thank [Blais](https://retroachievements.org/user/Blais) for guiding me through my first playthrough of this amazing game and being one of the best people I've ever met. I wouldn't be here without them. Big thanks to WikiBound for additional help and [Dragorn's Battle Memory Completion Guide](https://gamefaqs.gamespot.com/gba/914622-mother-3/faqs/57090) for being an amazing point of reference. I hope this guide will let more people experience this unlocalized gem of a game. Peace. :3
+I want to deeply thank [Blais](https://retroachievements.org/user/Blais) for guiding me through my first playthrough of this amazing game, helping with writing this guide and being one of the best people I've ever met. I wouldn't be here without them. Big thanks to WikiBound for additional help and [Dragorn's Battle Memory Completion Guide](https://gamefaqs.gamespot.com/gba/914622-mother-3/faqs/57090) for being an amazing point of reference. I hope this guide will let more people experience this unlocalized gem of a game. Peace. :3
