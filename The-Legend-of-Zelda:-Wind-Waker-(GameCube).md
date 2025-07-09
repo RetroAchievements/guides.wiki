@@ -501,7 +501,7 @@ You will immediately be thrust into a mid-boss battle with Phantom Ganon upon st
 
 Upon your victory, the Skull Hammer is yours for the taking.
 
- ![](https://media.retroachievements.org/Badge/500830.png) [Left-Over Magic Broth (5)](https://retroachievements.org/achievement/439041) 
+ ![](https://media.retroachievements.org/Badge/497260.png) [Left-Over Magic Broth (5)](https://retroachievements.org/achievement/430451) 
 
 _Receive a permanent discount on Tingle's Tings._
 
