@@ -44,7 +44,7 @@ The set has 132 achievements and 700 points.
 - Pressing A to the beat of the song will start a combo, until 16 hits. Putting an enemy to sleep will play the heartbeat.
 - This guide does not cover the [[Melody Master]](https://retroachievements.org/game/30988) subset. Please check out [supersoup](https://retroachievements.org/user/supersoup)'s amazing [spreadsheet](https://tinyurl.com/9z78tejk).
 - I will not cover in-depth battle strategies. However, you shouldn't underestimate your buffing tools like Defense Down and Offense Up.
-- The back of Wess's house has an unlimited supply of Thunder Bombs that gets restocked every once in a while.
+- The back of Wess's house has an unlimited supply of Thunder Bombs that gets restocked when you go 2 rooms away.
 - The Battle Memory is an item that tracks every enemy you fight, including if you saw the alternative sprite or not.
 - The Battle Memory is obtained in chapter 2, but enemies are still tracked before that. 
 - As a general rule of thumb, enemies that have "forced" encounters cannot be flipped with Duster's Siren Beetle. Be warned that, rarely, some forced enemies can be fought normally, and so are flippable.
