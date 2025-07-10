@@ -166,21 +166,22 @@ When you encounter ladders you'll need to tap the directional buttons 2-3 times 
 7. **DNA Bank Management** - Press Start and delete Geist DNA from your bank
 8. **Collect Ingram DNA** - While still in Cryo Lab collect Ingram, C. (Lt. Cmmdr) DNA
 9. **Move to Deck 5** - Leave Cryo Lab and take elevator up
-10. **Collect Parrish DNA** - Go to Weapon Control room and as soon as you enter collect Parrish, W. (Cmmdr) DNA
+10. **DNA Bank Management** - Press Start and delete Semenovsky DNA from your bank while you're in the elevator
+11. **Collect Parrish DNA** - Go to Weapon Control room and as soon as you enter collect Parrish, W. (Cmmdr) DNA
 
 ✅ **ALL DNA ACQUIRED**
 
 ## Phase 3: Gathering Intelligence
-11. **Access Deck 2** - Take elevator down
-12. **Get Defender Clue** - Use the access panel in the Storage Room (northeast corner) to obtain the Defender elimination clue
-13. **Return to Deck 5** - Take elevator back up
-14. **Get Ship Destruction Clue** - In the hallway opposite the elevator, use the access panel to get the ship destroy clue
+12. **Access Deck 2** - Take elevator down
+13. **Get Defender Clue** - Use the access panel in the Storage Room (northeast corner) to obtain the Defender elimination clue
+14. **Return to Deck 5** - Take elevator back up
+15. **Get Ship Destruction Clue** - In the hallway opposite the elevator, use the access panel to get the ship destroy clue
 
 ✅ **ALL CLUES COLLECTED**
 
 ## Phase 4: Defender Elimination
-15. **Access Incinerator** - Use the access hatch at the bottom of Main Engineering (Deck 5) to reach the garbage room
-16. **Eliminate Defender** - Exit the garbage room, then immediately turn around and use the access panel
+16. **Access Incinerator** - Use the access hatch at the bottom of Main Engineering (Deck 5) to reach the garbage room
+17. **Eliminate Defender** - Exit the garbage room, then immediately turn around and use the access panel
     - Select: Local Access → Incinerator → INCINERATOR
     - Input code: **5218**
     - **IMPORTANT**: Don't press Enter yet! Wait until you see the Defender enter the incinerator on your map, then hit Enter
@@ -188,8 +189,8 @@ When you encounter ladders you'll need to tap the directional buttons 2-3 times 
 ✅ **DEFENDER DESTROYED**
 
 ## Phase 5: Ship Shutdown
-15. **Return to Main Engineering** - Take elevator to Deck 5 and enter Main Engineering quickly
-16. **Reactor Shutdown** - Use the access panel in the top-right corner of the room
+18. **Return to Main Engineering** - Take elevator to Deck 5 and enter Main Engineering quickly
+19. **Reactor Shutdown** - Use the access panel in the top-right corner of the room
     - Select: Engineering → Reactor Control → SHUTDOWN
     - Input code: **6364**
     - press Enter
