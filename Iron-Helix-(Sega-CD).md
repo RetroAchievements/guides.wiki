@@ -1,8 +1,47 @@
 # Iron Helix - Complete Walkthrough Guide
 
-# Story & Setting
+## The Down and Dirty Quick Start
 
-**YOUR GOAL** is to send a remote-controller probe on board a renegade spaceship. Somehow you must find a way to stop the ship before it delivers a horrible doomsday weapon on an alien planet. The crew of the ship is dead, but hidden throughout its many rooms are video clues which may help you destroy the ship and its deadly guardian robot, _The Defender_. First, you must search for and find DNA left by the crew, then you must explore all of the rooms on board looking for the hidden videos. Use clues you find to booby-trap the deadly Defender and then use your wits to stop the ship before it is too late.
+To play *Iron Helix* immediately, here's all you need to know:
+
+## Objective
+
+Your mission is to board the renegade ship *Obrian* with your probe and gain security access to the rooms and computers. You must search the ship for ways to prevent it from deploying its weapons against a peaceful planet. The ship has a backup security device that aggressively pursues and destroys intruders. It is a robotic Defender which is heavily armed and capable of performing all ship functions in order to carry out the orders administers by the ship's computer. You must avoid this Defender and will have to get rid of it in order to win.
+
+## Using the Interface
+
+After you boot up you'll go through the introduction. Then you'll be given your Probe Control Interface. This interface is the main control and navigation panel for *Iron Helix*. Here's how to use it:
+
+### D-Pad
+#### Movement
+- **UP** moves probe forward
+- **DOWN** moves probe backward
+- **LEFT** turns probe to the left
+- **RIGHT** turns probe to the right
+- **UP TWO TIMES** moves probe up a ladder chute
+- **DOWN TWO TIMES** moves probe down a ladder chute
+- Hold down any direction for continuous motion
+
+#### Other
+- **LEFT** and **RIGHT** change levels in the elevator
+- **UP** and **DOWN** move through options in the probe's computer
+
+### START Button
+- Accesses the probe's on-board computer
+
+### Button A
+- Activates the probe's robotic arm {to collect DNA and connect with data ports}
+- Accepts selection in the ship's computer
+- Locks on DNA samples
+
+### Button B
+- Turns on the probe's electronic jamming device (for use when the Defender is too close)
+
+### Button C
+- Toggles between the three map displays: probe location, Defender location and orthographic (side) view
+- Cancels selection in the ship's computer
+
+**NOTE:** If you have a 6 Button Arcade Pad, the **X**, **Y**, and **Z Buttons** function for the probe location, Defender location and orthographic map views respectively.
 
 ## The Four Phases of Play — How to Win
 
@@ -20,27 +59,20 @@ So to simplify that, your main objectives are:
 2. **Find both video message clues** to learn how to destroy the security robot and ship
 3. **Destroy the Defender robot** using the clue and code
 4. **Destroy the Ship** using the clue and code
-
-## Movement Basics
-Press or hold any direction to move. When you have selected a direction it will turn solid green and then you will start moving (very slowly). If you're facing a closed door the up arrow will be solid red but you still can enter (with the required DNA). 
-
-When you encounter ladders you'll need to tap the directional buttons 2-3 times to climb up or down. If you just press up or down nothing will happen, and if you're in a ladder chute you can accidently exit it if you press the direction rather than tapping it.
-
-### Button Controls:
-- **( A ):** Brings up your robotic arm for interacting with objects, confirm when using the access panel, and delete DNA when using the bank
-- **( B ):** uses JAM function to momentariry stop the defender when it's near you
-- **( C ):** Cycles through map views or exits menus when using the access panel or DNA bank
-- **Start:** Opens the menu where you can access the DNA bank
-
-**Other Things to Note:**
+---
+**Other Important Things to Note:**
 - You have 3 probes (lives) to complete the mission
 - When doors open you don't pass through them until you press the direction again. This can be easy to forget so always remember to press the direction again after opening a door.
 - Use ladder chutes to move undetected between floors. But be careful! The Defender moves quickly in ladder chutes, but does not use elevators.
 - When you're at the bottom of the Main Engineering hatch, you are completely safe from the Defender
-- In order to keep track of the Defender use your Map. By pressing C you cycle between three views: your floor, the current floor of the Defender, and an "Ortho" or all floors view. To avoid being ambushed check where the Defender is every so often
+- Use your map often in order to keep track of the Defender
 - When removing DNA from you bank make sure not to press A twice as there is no confirm dialogue.
 - If you don't like the breathing like motion in the game (camera moves up and down slightly) go into the menu, system, and turn Stabalizer ON
 - **DO NOT USE FAST FORWARD!!!** - Even though movement can be slow and clunky, using fast forward can get you in trouble even on beginner difficulty
+---
+&nbsp;
+# Map
+![Jeremiah Obrian Deck Plans](https://i.imgur.com/Hc0t2Ct.jpeg)
 ---
 &nbsp;
 # Beginner Difficulty 
