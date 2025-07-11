@@ -1,4 +1,4 @@
-This guide will focus exclusively in the best actions between each fish vs everything you will find on your way, these are the options that give more points in each case. See below for what key belongs to what action.
+This guide will contain all the possible valid interaction in the game. If there is more than one letter it means that both are valid options.
 
 Any additional info or correction can be sent to me in a DM to my [RA account](https://retroachievements.org/user/Maximdraco).
 
@@ -80,7 +80,7 @@ Any additional info or correction can be sent to me in a DM to my [RA account](h
 |![Dolly Varden](https://github.com/RetroAchievements/guides/assets/75223986/807e2ec7-f0df-4bcf-ba5a-6a420f03071a)|E
 |![Insects and larvae](https://github.com/RetroAchievements/guides/assets/75223986/baedcf5f-9a47-4ca8-8c81-0d2c7cae8940)|E|They are lines, not dots.
 |![Mass Algae](https://github.com/RetroAchievements/guides/assets/75223986/1a41b01c-5841-4e6b-bb6e-ef4234341e83)|I
-|![Osprey](https://github.com/RetroAchievements/guides/assets/75223986/7063f9f7-f2d6-49ac-8359-965ea3c3eed6)|I|If you don't see anything in front of you, it's this bird.
+|![Osprey](https://github.com/RetroAchievements/guides/assets/75223986/7063f9f7-f2d6-49ac-8359-965ea3c3eed6)|ID|If you don't see anything in front of you, it's this bird.
 |![Otter](https://github.com/RetroAchievements/guides/assets/75223986/37cac1df-60e7-4fcb-b8e5-a5a7db5eea7b)|D
 |![Rainbow Trout](https://github.com/RetroAchievements/guides/assets/75223986/6c28fd8e-d1d3-4232-b764-c076302388b0)|E
 |![Whitefish](https://github.com/RetroAchievements/guides/assets/75223986/3ed6cb26-5ff9-4ecf-8469-414edda6e713)|E
@@ -113,6 +113,6 @@ Any additional info or correction can be sent to me in a DM to my [RA account](h
 |![Insects and larvae](https://github.com/RetroAchievements/guides/assets/75223986/baedcf5f-9a47-4ca8-8c81-0d2c7cae8940)|E|They are lines, not dots.
 |![Mackinaw Trout](https://github.com/RetroAchievements/guides/assets/75223986/611ab1dc-1bcb-4b82-bb49-54dcca46e37e)|S
 |![Mass Algae](https://github.com/RetroAchievements/guides/assets/75223986/1a41b01c-5841-4e6b-bb6e-ef4234341e83)|I
-|![Osprey](https://github.com/RetroAchievements/guides/assets/75223986/7063f9f7-f2d6-49ac-8359-965ea3c3eed6)|I|If you don't see anything in front of you, it's this bird.
+|![Osprey](https://github.com/RetroAchievements/guides/assets/75223986/7063f9f7-f2d6-49ac-8359-965ea3c3eed6)|ID|If you don't see anything in front of you, it's this bird.
 |![Otter](https://github.com/RetroAchievements/guides/assets/75223986/37cac1df-60e7-4fcb-b8e5-a5a7db5eea7b)|D
 |![Rainbow Trout](https://github.com/RetroAchievements/guides/assets/75223986/6c28fd8e-d1d3-4232-b764-c076302388b0)|C
