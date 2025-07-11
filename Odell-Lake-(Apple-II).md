@@ -94,7 +94,7 @@ Any additional info or correction can be sent to me in a DM to my [RA account](h
 |![Bottom organisms](https://github.com/RetroAchievements/guides/assets/75223986/524d5ce6-956b-489b-9f59-6710b5584fae)|E
 |![Chub](https://github.com/RetroAchievements/guides/assets/75223986/4072b331-3a23-4806-a049-223d86fe8c78)|C
 |![Dolly Varden](https://github.com/RetroAchievements/guides/assets/75223986/807e2ec7-f0df-4bcf-ba5a-6a420f03071a)|D
-|![Insects and larvae](https://github.com/RetroAchievements/guides/assets/75223986/baedcf5f-9a47-4ca8-8c81-0d2c7cae8940)|I|They are lines, not dots. 
+|![Insects and larvae](https://github.com/RetroAchievements/guides/assets/75223986/baedcf5f-9a47-4ca8-8c81-0d2c7cae8940)|E|They are lines, not dots. 
 |![Mackinaw Trout](https://github.com/RetroAchievements/guides/assets/75223986/611ab1dc-1bcb-4b82-bb49-54dcca46e37e)|S
 |![Mass Algae](https://github.com/RetroAchievements/guides/assets/75223986/1a41b01c-5841-4e6b-bb6e-ef4234341e83)|I
 |![Osprey](https://github.com/RetroAchievements/guides/assets/75223986/7063f9f7-f2d6-49ac-8359-965ea3c3eed6)|D|If you don't see anything in front of you, it's this bird.
