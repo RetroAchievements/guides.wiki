@@ -668,6 +668,8 @@ Boney will alert you of something. Talk to the Magypsy in the hot spring to unlo
 
 - Battle Memory: Reconstructed Mole
 
+<ins>For some reason, one of the presents on the way to the factory does not increase the counter.</ins>
+
 - Battle Memory: Cattlesnake (don't actually fight it!)
 
 > 1 present near the station (11/25)
