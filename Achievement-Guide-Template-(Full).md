@@ -1,15 +1,15 @@
-<img width="777" height="378" alt="3qda" src="https://github.com/user-attachments/assets/68456583-c07d-400d-9cb3-546f340682f3" />
+Replace this sentence by inserting a picture/banner of the game here for visual flair if you want to.
 
 # 1) Synopsis
 
 |   |   |
 |:--|:--|
-|Set Difficulty|8/10|
-|Approximate time to master|12|
+|Set Difficulty|Number between 1 to 10|
+|Approximate time to master|Time needed in hours|
 |Minimum numbers of playthroughs needed|If more than one, specify a reason (like difficulty)|
-|Number of missable achievements|0|
+|Number of missable achievements|If the number is less than 5, specify the achievements|
 |Does difficulty affect achievements?|Yes/No/Not applicable|
-|Hardest achievement of the set|Digital Domination|
+|Hardest achievement of the set|Achievement name here|
 
 # 2) Introduction
 
@@ -17,7 +17,7 @@ In this section, you can give a short synopsis about the game, your feelings abo
 
 # 3) Walkthrough
 
-[**Step 1: Single Player Achievements**](#step-1-dummy-step--total-points-999)
+[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
 
 Here you can give a detailed explanation about every step, such as what the achievements are about, if there are any missables in this step, general tips to make sure every achievement is gotten in one run etc.
 
@@ -33,13 +33,13 @@ If the step has missables, be sure to make a bulletpoint list like below to info
 
 ***
 
-[**Step 2: Multiplayer Achievements**](#step-2-dummy-step-2--total-points-999)
+[**Step 2: Dummy Step 2**](#step-2-dummy-step-2--total-points-999)
 
 Dummy step. Remove if unnecessary.
 
 ***
 
-[**Step 3: Practice Achievements**](#step-3-dummy-step-3--total-points-999)
+[**Step 3: Dummy Step 3**](#step-3-dummy-step-3--total-points-999)
 
 Dummy step. Remove if unnecessary.
 
