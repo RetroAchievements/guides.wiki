@@ -17,7 +17,7 @@ In this section, you can give a short synopsis about the game, your feelings abo
 
 # 3) Walkthrough
 
-[**Step 1: Single Player Achievements**](#step-1-dummy-step--total-points-999)
+[**Step 1: Single Player Achievements**](#step-1-single-player-achievements--total-points-640)
 
 Here you can give a detailed explanation about every step, such as what the achievements are about, if there are any missables in this step, general tips to make sure every achievement is gotten in one run etc.
 
@@ -33,13 +33,13 @@ If the step has missables, be sure to make a bulletpoint list like below to info
 
 ***
 
-[**Step 2: Multiplayer Achievements**](#step-2-dummy-step-2--total-points-999)
+[**Step 2: Multiplayer Achievements**](#step-2-multiplayer-achievements--total-points-225)
 
 Dummy step. Remove if unnecessary.
 
 ***
 
-[**Step 3: Combo Achievements**](#step-3-Combo-Achievements--total-points-999)
+[**Step 3: Combo Achievements**](#step-3-Combo-Achievements--total-points-95)
 
 Dummy step. Remove if unnecessary.
 
@@ -49,7 +49,7 @@ Dummy section that can be used for any other comments not already applied in the
 
 ***
 
-## Step 1: Single Player Achievements | **Total points: 999**
+## Step 1: Single Player Achievements | **Total points: 640**
 
 ***
 
@@ -329,18 +329,224 @@ https://retroachievements.org/achievement/528753)
 
 ***
 
-***
+![](https://media.retroachievements.org/Badge/00000.png) [Elemental Legends (25)](
+https://retroachievements.org/achievement/528875)   
+**As P1, in a single session, perform an Ultra Attack as Agumon, Gomamon, Biyomon, Flamemon, and Gabumon in Single Player mode.**
 
 ***
 
-***
+![](https://media.retroachievements.org/Badge/00000.png) [Digital Hearts United (25)](
+https://retroachievements.org/achievement/528871)   
+**As P1, in a single session, perform an Ultra Attack as Guilmon, Gatomon, Patamon, Palmon, Veemon, and Tentomon in Single Player mode.**
 
 ***
 
+![](https://media.retroachievements.org/Badge/600032.png) [Chaos Coalition (25)](
+https://retroachievements.org/achievement/528692)   
+**As P1, in a single session, perform an Ultra Attack as Duskmon, Diaboromon, Omnimon, Malomyotismon, and Neemon in Single Player mode.**
+
 ***
 
-## Step 2: Multiplayer Achievements | **Total points: 999**
+![](https://media.retroachievements.org/Badge/600023.png) [Trio of Corruption (10)](
+https://retroachievements.org/achievement/526015)   
+**As P1, in a single session, perform an Ultra Attack as BlackAgumon, BlackGabumon, and BlackGuilmon in Single Player mode.**
 
 ***
 
-## Step 3: Combo Achievements | **Total points: 999**
+![](https://media.retroachievements.org/Badge/600007.png) [All Data Recovered (25)](
+https://retroachievements.org/achievement/524829)   
+**Unlock all 8 secret playable characters.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600008.png) [Digital Explorer (10)](
+https://retroachievements.org/achievement/524854)   
+**Unlock both secret stages.**
+
+***
+
+![](https://media.retroachievements.org/Badge/00000.png) [All Access Granted (25)](
+https://retroachievements.org/achievement/524881)   
+**Unlock all 7 secret multiplayer modes.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600009.png) [Digital Legend (50)](
+https://retroachievements.org/achievement/524882)   
+**Achieve 100% game completion!**
+
+***
+
+## Step 2: Multiplayer Achievements | **Total points: 225**
+
+***
+
+![](https://media.retroachievements.org/Badge/600013.png) [Against All Odds (25)](
+https://retroachievements.org/achievement/524920)   
+**As P1, win a Multiplayer KO match as Neemon with your power set to 1 against 3 CPU Bosses with their power set to 5.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600014.png) [Dominating the Clock (25)](
+https://retroachievements.org/achievement/525156)   
+**As P1, win a Multiplayer Timed match against 3 CPU opponents without letting any of them score a KO, and score at least 15 KOs without dying.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600015.png) [Size Doesn't Matter (25)](
+https://retroachievements.org/achievement/525174)   
+**As P1, win a Multiplayer Little vs Big match against 3 CPU opponents without taking any damage.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600016.png) [Perfect Pursuit (25)](
+https://retroachievements.org/achievement/525301)   
+**As P1, win a Multiplayer Crazy Chase match against 3 CPU opponents without letting any of them score a point.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600017.png) [Lone King (25)](
+https://retroachievements.org/achievement/525302)   
+**As P1, win a Multiplayer King of the Hill match against 3 CPU opponents without letting any of them score a point.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600018.png) [Poison-Proof (25)](
+https://retroachievements.org/achievement/525311)   
+**As P1, win a Multiplayer Poison match against 3 CPU opponents without taking any damage.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600019.png) [Mine, All Mine (25)](
+https://retroachievements.org/achievement/525314)   
+**As P1, win a Multiplayer Keep Away match against 3 CPU opponents with their power set to 5, without letting any of them score a point.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600020.png) [Undisputed Collector (25)](
+https://retroachievements.org/achievement/525315)   
+**As P1, win a Multiplayer Collection match against 3 CPU opponents with their power set to 5, without letting any of them hold 10 points at the same time.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600021.png) [Digi Race Perfection (25)](
+https://retroachievements.org/achievement/525374)   
+**As P1, win a Multiplayer Digi Race match against 3 CPU opponents with their power set to 5, without dying.**
+
+***
+
+## Step 3: Combo Achievements | **Total points: 95**
+
+***
+
+![](https://media.retroachievements.org/Badge/599988.png) [Born for Battle (5)](
+https://retroachievements.org/achievement/524340)   
+**As P1, perform a 30-hit combo as Agumon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/599989.png) [Marching Fins! (5)](
+https://retroachievements.org/achievement/524341)   
+**As P1, perform a 7-hit combo as Gomamon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/599990.png) [Flap 'n' Fight (5)](
+https://retroachievements.org/achievement/524343)   
+**As P1, perform a 10-hit combo as Biyomon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/599991.png) [Inferno Combo (5)](
+https://retroachievements.org/achievement/524344)   
+**As P1, perform a 10-hit combo as Flamemon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/599992.png) [Loyal Strike! (5)](
+https://retroachievements.org/achievement/524345)   
+**As P1, perform a 10-hit combo as Gabumon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/599993.png) [Pyro Pummel (5)](
+https://retroachievements.org/achievement/524402)   
+**As P1, perform a 10-hit combo as Guilmon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/599994.png) [Lightning Paw Flurry (5)](
+https://retroachievements.org/achievement/524403)   
+**As P1, perform a 10-hit combo as Gatomon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/599995.png) [Airborne Assault (5)](
+https://retroachievements.org/achievement/524404)   
+**As P1, perform a 17-hit combo as Patamon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/599996.png) [Jungle Jabs (5)](
+https://retroachievements.org/achievement/524406)   
+**As P1, perform a 17-hit combo as Palmon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/599997.png) [Dragon Punch! (5)](
+https://retroachievements.org/achievement/524407)   
+**As P1, perform a 10-hit combo as Veemon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/599998.png) [Volt Bug Combo (5)](
+https://retroachievements.org/achievement/524411)   
+**As P1, perform a 30-hit combo as Tentomon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/599999.png) [Corrupted Courage (5)](
+https://retroachievements.org/achievement/524412)   
+**As P1, perform a 30-hit combo as BlackAgumon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600000.png) [Dark Fang Rush (5)](
+https://retroachievements.org/achievement/524495)   
+**As P1, perform a 10-hit combo as BlackGabumon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600001.png) [Corrupted Combo (5)](
+https://retroachievements.org/achievement/524496)   
+**As P1, perform a 10-hit combo as BlackGuilmon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600002.png) [Shadow Strikes (5)](
+https://retroachievements.org/achievement/524497)   
+**As P1, perform a 9-hit combo as Duskmon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600003.png) [Combo.exe (5)](
+https://retroachievements.org/achievement/524524)   
+**As P1, perform a 30-hit combo as Diaboromon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600004.png) [Sword and Cannon United (5)](
+https://retroachievements.org/achievement/524550)   
+**As P1, perform a 10-hit combo as Omnimon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600005.png) [Combo of Despair (5)](
+https://retroachievements.org/achievement/524551)   
+**As P1, perform a 15-hit combo as Malomyotismon in Practice mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600006.png) [Who Taught Him That? (5)](
+https://retroachievements.org/achievement/524560)   
+**As P1, perform a 10-hit combo as Neemon in Practice mode.**
