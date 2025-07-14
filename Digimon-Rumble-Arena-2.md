@@ -191,6 +191,142 @@ https://retroachievements.org/achievement/524917)
 
 ***
 
+![](https://media.retroachievements.org/Badge/600011.png) [Rising Fighter! (10)](
+https://retroachievements.org/achievement/524918)   
+**As P1, earn at least 100,000 points in Single Player mode on Hard difficulty.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600012.png) [Champion of the Arena! (25)](
+https://retroachievements.org/achievement/524919)   
+**As P1, earn at least 150,000 points in Single Player mode on Hard difficulty.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600027.png) [Digital Evolution! (1)](
+https://retroachievements.org/achievement/527679)   
+**As P1, Digivolve for the first time in Single Player mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600029.png) [Shock and Aww! (10)](
+https://retroachievements.org/achievement/528236)   
+**As P1, perform a double or triple KO in Single Player mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600031.png) [Extra Life, Extra Hope (1)](
+https://retroachievements.org/achievement/528277)   
+**As P1, earn an extra life in Single Player mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600028.png) [Iron Guard (1)](
+https://retroachievements.org/achievement/528210)   
+**As P1, block 30 attacks from opponents in a Single Player match.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600030.png) [Aerial Ace (3)](
+https://retroachievements.org/achievement/528255)   
+**As P1, hit opponents 30 times while airborne in a Single Player match.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600022.png) [Behind You! (4)](
+https://retroachievements.org/achievement/525976)   
+**As P1, hit opponents 30 times from behind in a Single Player match.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600024.png) [Untouchable! (10)](
+https://retroachievements.org/achievement/526527)   
+**As P1, win a Single Player match without taking any damage.**
+
+***
+
+![](https://media.retroachievements.org/Badge/00000.png) [Digital Gravity (5)](
+https://retroachievements.org/achievement/525971)   
+**As P1, win a Single Player match without jumping.**
+
+***
+
+![](https://media.retroachievements.org/Badge/00000.png) [Demon Speed (10)](
+https://retroachievements.org/achievement/530651)   
+**As P1, win a Single Player match in under 25 seconds.**
+
+***
+
+![](https://media.retroachievements.org/Badge/00000.png) [Final Flight (3)](
+https://retroachievements.org/achievement/529725)   
+**As P1, win a Single Player KO match with the final hit while airborne.**
+
+***
+
+![](https://media.retroachievements.org/Badge/00000.png) [Backstabber (4)](
+https://retroachievements.org/achievement/529723)   
+**As P1, win a Single Player KO match with the final hit from behind.**
+
+***
+
+![](https://media.retroachievements.org/Badge/00000.png) [Who Needs Guard? (2)](
+https://retroachievements.org/achievement/529378)   
+**As P1, win a Single Player match without pressing the "L1" button, with P1 control configuration set to default "A".**
+
+***
+
+![](https://media.retroachievements.org/Badge/00000.png) [Basic Bravery (5)](
+https://retroachievements.org/achievement/529686)   
+**As P1, win a Single Player match without pressing the "Square", "Circle", or "R1" buttons, with P1 control configuration set to default "A".**
+
+***
+
+![](https://media.retroachievements.org/Badge/00000.png) [Specialist (5)](
+https://retroachievements.org/achievement/529687)   
+**As P1, win a Single Player match without pressing the "Cross", "Circle", or "R1" buttons, with P1 control configuration set to default "A".**
+
+***
+
+![](https://media.retroachievements.org/Badge/00000.png) [Ultra Instinct (10)](
+https://retroachievements.org/achievement/529688)   
+**As P1, win a Single Player match without pressing the "Cross", "Square", or "Circle" buttons, with P1 control configuration set to default "A".**
+
+***
+
+![](https://media.retroachievements.org/Badge/00000.png) [Hands-on Victory (5)](
+https://retroachievements.org/achievement/529698)   
+**As P1, win a Single Player match without pressing the "Cross", "Square", or "R1" buttons, with P1 control configuration set to default "A".**
+
+***
+
+![](https://media.retroachievements.org/Badge/00000.png) [No Digi for You! (5)](
+https://retroachievements.org/achievement/528978)   
+**As P1, win a Single Player match against non-Boss opponents without letting any of them Digivolve.**
+
+***
+
+![](https://media.retroachievements.org/Badge/00000.png) [Lone Predator (10)](
+https://retroachievements.org/achievement/528977)   
+**As P1, win a Single Player match against 3 opponents without letting any of them score a KO and without dying.**
+
+***
+
+![](https://media.retroachievements.org/Badge/00000.png) [Lone Survivor (10)](
+https://retroachievements.org/achievement/528256)   
+**As P1, win a Single Player match against 3 opponents on Hard difficulty without dying.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600026.png) [Perfect Predator (25)](
+https://retroachievements.org/achievement/527484)   
+**As P1, win 3 Single Player matches in a row on Hard difficulty without dying.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600033.png) [Underdog Champion (25)](
+https://retroachievements.org/achievement/528753)   
+**As P1, win 3 Single Player matches in a row on Hard difficulty as a non-Boss character, without Digivolving.**
+
 ***
 
 ***
@@ -202,10 +338,6 @@ https://retroachievements.org/achievement/524917)
 ***
 
 ***
-
-***
-
-
 
 ## Step 2: Multiplayer Achievements | **Total points: 999**
 
