@@ -5,10 +5,10 @@
 |   |   |
 |:--|:--|
 |Set Difficulty|8/10|
-|Approximate time to master|Time needed in hours|
+|Approximate time to master|Around 8-10 hours|
 |Minimum numbers of playthroughs needed|If more than one, specify a reason (like difficulty)|
-|Number of missable achievements|If the number is less than 5, specify the achievements|
-|Does difficulty affect achievements?|Yes/No/Not applicable|
+|Number of missable achievements|0|
+|Does difficulty affect achievements?|Yes|
 |Hardest achievement of the set|Digital Domination|
 
 # 2) Introduction
@@ -18,18 +18,6 @@ In this section, you can give a short synopsis about the game, your feelings abo
 # 3) Walkthrough
 
 [**Step 1: Single Player Achievements**](#step-1-single-player-achievements--total-points-640)
-
-Here you can give a detailed explanation about every step, such as what the achievements are about, if there are any missables in this step, general tips to make sure every achievement is gotten in one run etc.
-
-To make this header link to the section with these achievements, go to where the step is and hover over the header. A link icon should be visible on the left of the header, which you can right-click + copy and then paste where #step-1-dummy-step--total-points-999 currently is. Remove everything of the link before "step".
-
-You can create as many steps as you desire. Recommended is to have one step dedicated to unmissable story achievements, while the others cover game-specific steps (like no-damage bosses, item collection etc.)
-
-If the step has missables, be sure to make a bulletpoint list like below to inform the reader right away.
-
-* [Missable achievement 1](Link to achievement)
-* [Missable achievement 2](Link to achievement)
-* [Missable achievement 3](Link to achievement)
 
 ***
 
@@ -49,7 +37,7 @@ Dummy section that can be used for any other comments not already applied in the
 
 ***
 
-## Step 1: Progression | **Total points: 11**
+## Step 1: Progression Achievements | **Total points: 11**
 
 ***
 
@@ -63,7 +51,71 @@ https://retroachievements.org/achievement/524109)
 
 ***
 
-## Step 2: Character-specific Beat on Hard | **Total points: 190**
+## Step 2: Misc. Achievements | **Total points: 105**
+
+***
+
+![](https://media.retroachievements.org/Badge/600027.png) [Digital Evolution! (1)](
+https://retroachievements.org/achievement/527679)   
+**As P1, Digivolve for the first time in Single Player mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600029.png) [Shock and Aww! (10)](
+https://retroachievements.org/achievement/528236)   
+**As P1, perform a double or triple KO in Single Player mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600031.png) [Extra Life, Extra Hope (1)](
+https://retroachievements.org/achievement/528277)   
+**As P1, earn an extra life in Single Player mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600028.png) [Iron Guard (1)](
+https://retroachievements.org/achievement/528210)   
+**As P1, block 30 attacks from opponents in a Single Player match.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600030.png) [Aerial Ace (3)](
+https://retroachievements.org/achievement/528255)   
+**As P1, hit opponents 30 times while airborne in a Single Player match.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600022.png) [Behind You! (4)](
+https://retroachievements.org/achievement/525976)   
+**As P1, hit opponents 30 times from behind in a Single Player match.**
+
+***
+
+![](https://media.retroachievements.org/Badge/604215.png) [Elemental Legends (25)](
+https://retroachievements.org/achievement/528875)   
+**As P1, in a single session, perform an Ultra Attack as Agumon, Gomamon, Biyomon, Flamemon, and Gabumon in Single Player mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/604216.png) [Digital Hearts United (25)](
+https://retroachievements.org/achievement/528871)   
+**As P1, in a single session, perform an Ultra Attack as Guilmon, Gatomon, Patamon, Palmon, Veemon, and Tentomon in Single Player mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600032.png) [Chaos Coalition (25)](
+https://retroachievements.org/achievement/528692)   
+**As P1, in a single session, perform an Ultra Attack as Duskmon, Diaboromon, Omnimon, Malomyotismon, and Neemon in Single Player mode.**
+
+***
+
+![](https://media.retroachievements.org/Badge/600023.png) [Trio of Corruption (10)](
+https://retroachievements.org/achievement/526015)   
+**As P1, in a single session, perform an Ultra Attack as BlackAgumon, BlackGabumon, and BlackGuilmon in Single Player mode.**
+
+***
+
+## Step 3: Beat on Hard Characters Achievements | **Total points: 190**
 
 ***
 
@@ -145,7 +197,7 @@ https://retroachievements.org/achievement/524338)
 
 ***
 
-## Step 3: Single Player Challenges | **Total points: 329**
+## Step 4: Single Player Challenges Achievements | **Total points: 224**
 
 ***
 
@@ -170,42 +222,6 @@ https://retroachievements.org/achievement/524918)
 ![](https://media.retroachievements.org/Badge/600012.png) [Champion of the Arena! (25)](
 https://retroachievements.org/achievement/524919)   
 **As P1, earn at least 150,000 points in Single Player mode on Hard difficulty.**
-
-***
-
-![](https://media.retroachievements.org/Badge/600027.png) [Digital Evolution! (1)](
-https://retroachievements.org/achievement/527679)   
-**As P1, Digivolve for the first time in Single Player mode.**
-
-***
-
-![](https://media.retroachievements.org/Badge/600029.png) [Shock and Aww! (10)](
-https://retroachievements.org/achievement/528236)   
-**As P1, perform a double or triple KO in Single Player mode.**
-
-***
-
-![](https://media.retroachievements.org/Badge/600031.png) [Extra Life, Extra Hope (1)](
-https://retroachievements.org/achievement/528277)   
-**As P1, earn an extra life in Single Player mode.**
-
-***
-
-![](https://media.retroachievements.org/Badge/600028.png) [Iron Guard (1)](
-https://retroachievements.org/achievement/528210)   
-**As P1, block 30 attacks from opponents in a Single Player match.**
-
-***
-
-![](https://media.retroachievements.org/Badge/600030.png) [Aerial Ace (3)](
-https://retroachievements.org/achievement/528255)   
-**As P1, hit opponents 30 times while airborne in a Single Player match.**
-
-***
-
-![](https://media.retroachievements.org/Badge/600022.png) [Behind You! (4)](
-https://retroachievements.org/achievement/525976)   
-**As P1, hit opponents 30 times from behind in a Single Player match.**
 
 ***
 
@@ -299,31 +315,7 @@ https://retroachievements.org/achievement/528753)
 
 ***
 
-![](https://media.retroachievements.org/Badge/604215.png) [Elemental Legends (25)](
-https://retroachievements.org/achievement/528875)   
-**As P1, in a single session, perform an Ultra Attack as Agumon, Gomamon, Biyomon, Flamemon, and Gabumon in Single Player mode.**
-
-***
-
-![](https://media.retroachievements.org/Badge/604216.png) [Digital Hearts United (25)](
-https://retroachievements.org/achievement/528871)   
-**As P1, in a single session, perform an Ultra Attack as Guilmon, Gatomon, Patamon, Palmon, Veemon, and Tentomon in Single Player mode.**
-
-***
-
-![](https://media.retroachievements.org/Badge/600032.png) [Chaos Coalition (25)](
-https://retroachievements.org/achievement/528692)   
-**As P1, in a single session, perform an Ultra Attack as Duskmon, Diaboromon, Omnimon, Malomyotismon, and Neemon in Single Player mode.**
-
-***
-
-![](https://media.retroachievements.org/Badge/600023.png) [Trio of Corruption (10)](
-https://retroachievements.org/achievement/526015)   
-**As P1, in a single session, perform an Ultra Attack as BlackAgumon, BlackGabumon, and BlackGuilmon in Single Player mode.**
-
-***
-
-## Step 4: Unlocks | **Total points: 110**
+## Step 5: Unlocks Achievements | **Total points: 110**
 
 ![](https://media.retroachievements.org/Badge/600007.png) [All Data Recovered (25)](
 https://retroachievements.org/achievement/524829)   
@@ -349,7 +341,7 @@ https://retroachievements.org/achievement/524882)
 
 ***
 
-## Step 5: Multiplayer Challenges | **Total points: 225**
+## Step 6: Multiplayer Challenges Achievements | **Total points: 225**
 
 ***
 
@@ -407,7 +399,7 @@ https://retroachievements.org/achievement/525374)
 
 ***
 
-## Step 6: Combos | **Total points: 95**
+## Step 7: Combos Achievements | **Total points: 95**
 
 ***
 
