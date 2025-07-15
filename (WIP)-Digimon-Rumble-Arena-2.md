@@ -17,19 +17,45 @@ In this section, you can give a short synopsis about the game, your feelings abo
 
 # 3) Walkthrough
 
-[**Step 1: Single Player Achievements**](#step-1-single-player-achievements--total-points-640)
+[**Step 1: Progression Achievements**](#step-1-progression-achievements--total-points-11)
 
 ***
 
-[**Step 2: Multiplayer Achievements**](#step-2-multiplayer-achievements--total-points-225)
+[**Step 2: Misc. Achievements**](#step-2-misc-achievements--total-points-105)
 
 Dummy step. Remove if unnecessary.
 
 ***
 
-[**Step 3: Combo Achievements**](#step-3-Combo-Achievements--total-points-95)
+[**Step 3: Beat on Hard Characters Achievements**](#step-3-beat-on-hard-characters-achievements--total-points-190)
 
 Dummy step. Remove if unnecessary.
+
+***
+
+[**Step 4: Single Player Challenges Achievements**](#step-4-single-player-challenges-achievements--total-points-224)
+
+Dummy step. Remove if unnecessary.
+
+***
+
+[**Step 5: Unlocks Achievements**](#step-5-unlocks-achievements--total-points-110)
+
+Dummy step. Remove if unnecessary.
+
+***
+
+[**Step 6: Multiplayer Challenges Achievements**](#step-6-multiplayer-challenges-achievements--total-points-225)
+
+Dummy step. Remove if unnecessary.
+
+***
+
+[**Step 7: Combos Achievements**](#step-7-combos-achievements--total-points-95)
+
+Dummy step. Remove if unnecessary.
+
+***
 
 # 4) Dummy Section (conclusion/tips and tricks)
 
