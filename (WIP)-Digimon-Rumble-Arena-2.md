@@ -215,73 +215,73 @@ https://retroachievements.org/achievement/526527)
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [Digital Gravity (5)](
+![](https://media.retroachievements.org/Badge/604203.png) [Digital Gravity (5)](
 https://retroachievements.org/achievement/525971)   
 **As P1, win a Single Player match without jumping.**
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [Demon Speed (10)](
+![](https://media.retroachievements.org/Badge/604204.png) [Demon Speed (10)](
 https://retroachievements.org/achievement/530651)   
 **As P1, win a Single Player match in under 25 seconds.**
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [Final Flight (3)](
+![](https://media.retroachievements.org/Badge/604205.png) [Final Flight (3)](
 https://retroachievements.org/achievement/529725)   
 **As P1, win a Single Player KO match with the final hit while airborne.**
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [Backstabber (4)](
+![](https://media.retroachievements.org/Badge/604206.png) [Backstabber (4)](
 https://retroachievements.org/achievement/529723)   
 **As P1, win a Single Player KO match with the final hit from behind.**
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [Who Needs Guard? (2)](
+![](https://media.retroachievements.org/Badge/604207.png) [Who Needs Guard? (2)](
 https://retroachievements.org/achievement/529378)   
 **As P1, win a Single Player match without pressing the "L1" button, with P1 control configuration set to default "A".**
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [Basic Bravery (5)](
+![](https://media.retroachievements.org/Badge/604208.png) [Basic Bravery (5)](
 https://retroachievements.org/achievement/529686)   
 **As P1, win a Single Player match without pressing the "Square", "Circle", or "R1" buttons, with P1 control configuration set to default "A".**
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [Specialist (5)](
+![](https://media.retroachievements.org/Badge/604209.png) [Specialist (5)](
 https://retroachievements.org/achievement/529687)   
 **As P1, win a Single Player match without pressing the "Cross", "Circle", or "R1" buttons, with P1 control configuration set to default "A".**
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [Ultra Instinct (10)](
+![](https://media.retroachievements.org/Badge/604210.png) [Ultra Instinct (10)](
 https://retroachievements.org/achievement/529688)   
 **As P1, win a Single Player match without pressing the "Cross", "Square", or "Circle" buttons, with P1 control configuration set to default "A".**
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [Hands-on Victory (5)](
+![](https://media.retroachievements.org/Badge/604211.png) [Hands-on Victory (5)](
 https://retroachievements.org/achievement/529698)   
 **As P1, win a Single Player match without pressing the "Cross", "Square", or "R1" buttons, with P1 control configuration set to default "A".**
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [No Digi for You! (5)](
+![](https://media.retroachievements.org/Badge/604212.png) [No Digi for You! (5)](
 https://retroachievements.org/achievement/528978)   
 **As P1, win a Single Player match against non-Boss opponents without letting any of them Digivolve.**
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [Lone Predator (10)](
+![](https://media.retroachievements.org/Badge/604213.png) [Lone Predator (10)](
 https://retroachievements.org/achievement/528977)   
 **As P1, win a Single Player match against 3 opponents without letting any of them score a KO and without dying.**
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [Lone Survivor (10)](
+![](https://media.retroachievements.org/Badge/604214.png) [Lone Survivor (10)](
 https://retroachievements.org/achievement/528256)   
 **As P1, win a Single Player match against 3 opponents on Hard difficulty without dying.**
 
@@ -299,13 +299,13 @@ https://retroachievements.org/achievement/528753)
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [Elemental Legends (25)](
+![](https://media.retroachievements.org/Badge/604215.png) [Elemental Legends (25)](
 https://retroachievements.org/achievement/528875)   
 **As P1, in a single session, perform an Ultra Attack as Agumon, Gomamon, Biyomon, Flamemon, and Gabumon in Single Player mode.**
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [Digital Hearts United (25)](
+![](https://media.retroachievements.org/Badge/604216.png) [Digital Hearts United (25)](
 https://retroachievements.org/achievement/528871)   
 **As P1, in a single session, perform an Ultra Attack as Guilmon, Gatomon, Patamon, Palmon, Veemon, and Tentomon in Single Player mode.**
 
@@ -337,7 +337,7 @@ https://retroachievements.org/achievement/524854)
 
 ***
 
-![](https://media.retroachievements.org/Badge/00000.png) [All Access Granted (25)](
+![](https://media.retroachievements.org/Badge/604217.png) [All Access Granted (25)](
 https://retroachievements.org/achievement/524881)   
 **Unlock all 7 secret multiplayer modes.**
 
