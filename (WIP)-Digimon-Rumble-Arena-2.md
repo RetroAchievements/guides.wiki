@@ -26,6 +26,8 @@ From winning without taking a single hit, to defeating your opponents without le
 
 [**Step 1: Progression Achievements**](#step-1-progression-achievements--total-points-11)
 
+These achievements track your natural progress in Single Player mode. You will unlock them simply by playing through the game’s main mode. This is the easiest step to complete in your journey to master the set.
+
 ***
 
 [**Step 2: Misc. Achievements**](#step-2-misc-achievements--total-points-105)
