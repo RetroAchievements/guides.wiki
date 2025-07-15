@@ -13,7 +13,14 @@
 
 # 2) Introduction
 
-In this section, you can give a short synopsis about the game, your feelings about the set, as well as placing credits to the achievement set makers if you so desire.
+Digimon Rumble Arena 2 is an arena fighting game set in the Digimon universe — a beloved franchise known for its digital monsters and epic evolutions. At first glance, it may seem like a simple party brawler, but there’s actually a surprising amount of depth, secrets, and characters to unlock. The game is a fun tribute to the Digimon series as a whole, featuring Digimon from multiple seasons, iconic special moves, and fan-favorite evolutions that you can trigger mid-battle to turn the tide. Stages range from icy mountains to fiery volcanoes, adding hazards and traps that keep matches unpredictable. Best of all, it’s the kind of game that’s perfect for quick pick-up-and-play fun with friends — whether you want to battle solo in Single Player mode or settle scores with up to three friends in chaotic local multiplayer showdowns.
+
+Do you have what it takes to become a Digimon Rumble Arena 2 legend?
+This set of achievements isn’t just a list of ordinary goals — it’s a true test of your skills! Here, you’ll prove your courage by clearing Single Player mode with every favorite Digimon, even the secret ones, under the toughest conditions. You’ll face epic battles, rack up record-breaking scores, and unlock every hidden character and arena to reach 100% completion!
+
+From winning without taking a single hit, to defeating your opponents without letting them Digivolve — or even jump — every challenge pushes you to master the game like a true pro. Play solo or with friends, pull off insane combos, and discover every secret the arena holds.
+
+**In short: If you want to prove you’re the undisputed Digimon King — this challenge was made just for you!**
 
 # 3) Walkthrough
 
