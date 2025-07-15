@@ -26,19 +26,25 @@ From winning without taking a single hit, to defeating your opponents without le
 
 [**Step 1: Progression Achievements**](#step-1-progression-achievements--total-points-11)
 
-These achievements track your natural progress in Single Player mode. You will unlock them simply by playing through the game’s main mode. This is the easiest step to complete in your journey to master the set.
+These achievements track your natural progress in Single Player mode. You will unlock them simply by playing through the game’s main mode. 
+
+This is the easiest step to complete in your journey to master the set.
 
 ***
 
 [**Step 2: Misc. Achievements**](#step-2-misc-achievements--total-points-105)
 
-Dummy step. Remove if unnecessary.
+Miscellaneous (Misc.) achievements are fun, side objectives that encourage you to try different actions, moves, or playstyles. These don’t require you to finish the entire game, but they add variety and push you to master specific mechanics like blocking, aerial combat, or Digivolving. Most can be unlocked in regular matches with a bit of planning.
 
 ***
 
 [**Step 3: Beat on Hard Characters Achievements**](#step-3-beat-on-hard-characters-achievements--total-points-190)
 
-Dummy step. Remove if unnecessary.
+These achievements challenge you to clear the entire Single Player mode on Hard difficulty with each playable Digimon, including secret and alternate versions. This is the biggest chunk of your playthroughs and proves your mastery with every character’s moveset, strengths, and weaknesses.
+
+💡 Tips:
+
+Always choose the bottom route (the easier path) in Single Player mode — it pits you against only one opponent per match, making Hard difficulty runs much more manageable.
 
 ***
 
@@ -50,7 +56,31 @@ Dummy step. Remove if unnecessary.
 
 [**Step 5: Unlocks Achievements**](#step-5-unlocks-achievements--total-points-110)
 
-Dummy step. Remove if unnecessary.
+These achievements reward you for unlocking all of the game’s hidden content — including secret characters, stages, and multiplayer match types. You’ll need to meet special conditions while playing Single Player to find them all.
+
+💡 Tips:
+
+Black Rookies:
+
+In Single Player mode, you’ll occasionally fight the Black Rookies
+
+BlackAgumon
+
+BlackGabumon
+
+BlackGuilmon
+
+Defeat them to unlock them as playable characters.
+
+Secret Stages:
+
+Chaos Wasteland
+
+Unlock by beating Single Player mode and defeating one of these Bosses: MaloMyotismon, Neemon, Duskmon, Diaboromon, or Omnimon.
+
+Ice Palace
+
+Unlock by beating Single Player mode while always choosing the easiest match option on each stage. Stick to the bottom path whenever possible!
 
 ***
 
