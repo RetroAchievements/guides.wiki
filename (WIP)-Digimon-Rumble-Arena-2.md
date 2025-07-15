@@ -4,9 +4,9 @@
 
 |   |   |
 |:--|:--|
-|Set Difficulty|8/10|
+|Set Difficulty|7/10|
 |Approximate time to master|Around 8-10 hours|
-|Minimum numbers of playthroughs needed|If more than one, specify a reason (like difficulty)|
+|Minimum numbers of playthroughs needed|19|
 |Number of missable achievements|0|
 |Does difficulty affect achievements?|Yes|
 |Hardest achievement of the set|Digital Domination|
