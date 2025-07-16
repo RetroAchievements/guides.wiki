@@ -113,7 +113,7 @@ This is what you need to do to get all of the various endings or do specific cha
 * **What Could Have Been:** defeat Lavos after getting the Hero’s Medal from Tata, but before the Gate Key is stolen the day after Ayla’s party
 * **Through the Ages:** defeat Lavos after getting the stolen Gate Key in 65,000,000 BC, but before Frog rejoins the party
 * **Hero of Time:** defeat Lavos after bringing the repaired Masamune to Frog and watching him destroy the rock blocking the entrance to Magic Cave, but before defeating Magus
-* **Bow Down to Your Lizard Masters!** defeat Lavos after beating Magus in 600 AD but before defeating Azala and Black Tyrano. Go to the Gate in Mystic Mountain to return to End of Time
+* **Bow Down to Your Lizard Masters!:** defeat Lavos after beating Magus in 600 AD but before defeating Azala and Black Tyrano. Go to the Gate in Mystic Mountain to return to End of Time
 * **What the Prophet Seeks:** defeat Lavos after beating Azala and Black Tyrano, but before venturing into Ocean Palace
 * **Breaking the Fourth Wall:** defeat Lavos after seeing the scene of Schala using her pendant to open the sealed door, but **_before powering up Marle’s pendant._** The window for this ending is incredibly short, so watch out! Backtrack all the way to the Gate and return to End of Time after seeing the scene with Schala
 * **Before Tragedy:** this involves defeating Lavos in Ocean Palace during the story when it is normally a forced loss that results in Crono’s plot-related death. You could do this in New Game, but the amount of grinding needed to survive Lavos’ initial AoE assault would be too excessive at that point in the story. You will wind up in the developer’s room once more
