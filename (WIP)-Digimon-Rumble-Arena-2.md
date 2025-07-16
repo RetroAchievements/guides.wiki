@@ -480,6 +480,21 @@ https://retroachievements.org/achievement/525174)
 https://retroachievements.org/achievement/525301)   
 **As P1, win a Multiplayer Crazy Chase match against 3 CPU opponents without letting any of them score a point.**
 
+### 💡 Tips:
+
+**Best Strategy:**  
+- 🧱 **Play as a large character** — like **MaloMyotismon** or **Omnimon** — their **large size** and wide hitbox help **reach Culumon more easily** and **physically block** smaller opponents from getting close.
+- Set your **Power to 5** and set all CPU opponents’ power to **1** to give yourself maximum speed and survivability.
+- Choose **weak and small-sized CPU characters** such as **Neemon**, **Palmon**, or **Patamon** to make the match much easier.
+- Select a **simple and open stage** — avoid ones with hazards or verticality that could slow you down or disrupt movement.
+- At the start of the match, rush to touch **Culumon** and begin scoring immediately.
+- **Keep moving constantly** — run in wide loops, zig-zags, or jump to stay unpredictable and avoid being blocked.
+- ❌ **Do not waste time attacking** — your only goal is to reach Culumon before anyone else.
+- If **any CPU opponent touches Culumon even once**, the challenge will fail — restart if that happens.
+- **Stay sharp** — keep focus even when you're ahead. One slip-up can ruin a perfect run.
+
+> 🗝️ *Use your large size to your advantage: touch Culumon first, then dominate the space and deny your opponents any chance to catch up!*
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600017.png) [Lone King (25)](
