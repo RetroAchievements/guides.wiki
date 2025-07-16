@@ -1,4 +1,4 @@
-<img width="777" height="378" alt="3qda" src="https://github.com/user-attachments/assets/e1363863-b495-42c8-abb2-24421f4276d6" />
+<img width="677" height="378" alt="3qda" src="https://github.com/user-attachments/assets/e1363863-b495-42c8-abb2-24421f4276d6" />
 
 # 1) Synopsis
 
@@ -86,7 +86,16 @@ Unlock by beating Single Player mode while always choosing the easiest match opt
 
 [**Step 6: Multiplayer Challenges Achievements**](#step-6-multiplayer-challenges-achievements--total-points-225)
 
-Dummy step. Remove if unnecessary.
+These achievements test your skills in the game’s Multiplayer modes by setting strict win conditions — such as fighting stronger CPU opponents, winning without taking damage, or preventing your rivals from scoring points. Mastering these requires good stage control, smart power-ups, and perfect timing.
+
+💡 Tips:
+
+* **Use Diaboromon for Crowd Control:**
+  Diaboromon is especially useful for these challenges thanks to his strong moves:
+
+  * **Web Wrecker** → (press Square) deals reliable damage.
+  * **Line Surge** → (Down + Square, then Square Square) lets you hit multiple opponents in quick succession.
+    Repeating this combo can keep enemies away and help you dominate the match.
 
 ***
 
