@@ -459,6 +459,21 @@ https://retroachievements.org/achievement/525156)
 https://retroachievements.org/achievement/525174)   
 **As P1, win a Multiplayer Little vs Big match against 3 CPU opponents without taking any damage.**
 
+### 💡 Tips:
+
+**Best Strategy:**  
+- Use a **small and fast character** — **Gatomon** is highly recommended thanks to her speed, agility, and small hitbox, which help avoid enemy attacks.
+- Choose weak and predictable CPU opponents like **Patamon**, **Palmon**, or **Gomamon**.
+- Set your **Power to 5** and all CPU opponents’ power to **1** for a clear advantage.
+- Pick the **Steamworks** stage — it offers a safe spot you can use to avoid danger.
+- 📍 **Pro Tip:** Stand in the safe location shown in the Steamworks image. From there, CPU opponents will struggle to reach or damage you.
+<img width="780" height="518" alt="Digimon Rumble Arena 2_SLUS-21067_20250716221719" src="https://github.com/user-attachments/assets/91b66f05-26f7-414e-aea1-8c946e8c9608" />
+
+- Focus on defense: block frequently, avoid jumping into attacks, and don’t rush.
+- Grab shield items if they appear, and stay calm if the fight gets chaotic.
+
+> 🗝️ *Use Gatomon’s speed and the Steamworks safe spot to stay untouched and clear the challenge flawlessly — one enemy left is much easier to manage!*
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600016.png) [Perfect Pursuit (25)](
