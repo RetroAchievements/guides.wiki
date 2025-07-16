@@ -3,6 +3,7 @@ List of Guides (Alphabetical)
 |Game|Guide|RA Page|
 |:--|:--|:--|
 |Arabian Nights: Sabaku no Seirei Ou|[Full](https://github.com/RetroAchievements/guides/wiki/Arabian-Nights:-Sabaku-no-Seirei-Ou-(SNES))|[2651](https://retroachievements.org/game/2651)
+|Chrono Trigger|[Full](https://github.com/RetroAchievements/guides/wiki/Chrono-Trigger-Achievement-Guide)|[319](https://retroachievements.org/game/319)
 |Earthbound (+ Subsets)|[Full](https://github.com/RetroAchievements/guides/wiki/EarthBound-Guide-%E2%80%90-Main-Set-and-Subsets)|[264](https://retroachievements.org/game/264)
 |Final Fantasy IV (J)|[Full](Final-Fantasy-IV-(J)-(SNES))|[3528](https://retroachievements.org/game/3528)
 |Final Fantasy V|[[m]](https://github.com/RetroAchievements/guides/wiki/Final-Fantasy-V-Missable-Achievements-Guide)|[1386](https://retroachievements.org/game/1386)
