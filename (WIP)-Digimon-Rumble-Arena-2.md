@@ -440,6 +440,19 @@ https://retroachievements.org/achievement/524920)
 https://retroachievements.org/achievement/525156)   
 **As P1, win a Multiplayer Timed match against 3 CPU opponents without letting any of them score a KO, and score at least 15 KOs without dying.**
 
+### 💡 Tips:
+
+**Best Strategy:**  
+- Use **Diaboromon** for this challenge — his **Web Wrecker** (Square) and **Line Surge** (Down + Square, then Square Square) moves make it easy to hit multiple opponents quickly and rack up KOs.
+- Pick **weak CPU opponents** like **Patamon**, **Palmon**, and **Neemon** to reduce the risk of getting knocked out.
+- 💪 **Set your power to the maximum level (5)** and set all CPU opponents’ power to **1** — this gives you a big advantage in both damage and survival.
+- Focus on getting your **15 KOs** as fast as possible while keeping an eye on your health.
+- Once you reach **15 KOs**, stop fighting aggressively and just stay safe **until the timer runs out**: keep your distance, block as much as possible, and avoid risky attacks.
+- Use health pickups if available — and remember you can **charge your health** by spending energy: press **L1 + X** (default control) to heal during the match.
+- Staying calm and using Diaboromon’s long-range moves helps you control the fight without getting surrounded.
+
+> 🗝️ *Max out your power, lower the CPUs’ power, get your 15 KOs fast, then survive safely until the match ends!*
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600015.png) [Size Doesn't Matter (25)](
