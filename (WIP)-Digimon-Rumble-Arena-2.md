@@ -423,6 +423,17 @@ https://retroachievements.org/achievement/524882)
 https://retroachievements.org/achievement/524920)   
 **As P1, win a Multiplayer KO match as Neemon with your power set to 1 against 3 CPU Bosses with their power set to 5.**
 
+### 💡 Tips:
+
+**Best Strategy:**  
+- Pick a stage like **Twisted Toytown** — it scrolls automatically to the right at the start, which can make the bosses run off the edges and fall by themselves.
+- Take advantage of **Neemon’s speed** to dodge attacks. Don’t stay in the middle of the bosses for too long.
+- Stay on solid platforms whenever possible and don’t stand too long on crumbling ones.
+- ⚠️ **Important:** Avoid choosing **MaloMyotismon** — he’s one of the toughest bosses to handle. Instead, pick easier bosses like **Duskmon**, **Omnimon**, and **Diaboromon**. They’re less aggressive and easier to bait off the platforms.
+- Be patient and repeat the attempt if needed — the stage’s auto-scroll can do a lot of the work for you when your power is just **1**!
+
+> 🗝️ *Using the stage’s side-scrolling effect is a clever way to win this challenge with minimal direct fighting!*
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600014.png) [Dominating the Clock (25)](
