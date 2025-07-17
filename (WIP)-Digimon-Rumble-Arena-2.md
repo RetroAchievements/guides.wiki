@@ -501,6 +501,22 @@ https://retroachievements.org/achievement/525301)
 https://retroachievements.org/achievement/525302)   
 **As P1, win a Multiplayer King of the Hill match against 3 CPU opponents without letting any of them score a point.**
 
+### 💡 Tips:
+
+**Best Strategy:**  
+- 🕷️ **Use Diaboromon** — his long reach and powerful **Line Surge** ability make him ideal for holding the hill.
+- Set your **Power to 5** and all CPU opponents’ power to **1** to give yourself maximum control.
+- Choose weak and small CPU characters like **Neemon**, **Palmon**, or **Patamon** to reduce incoming pressure.
+- Select the **Jungle Ruins** stage — it's flat and doesn’t contain hazards, making it easier to maintain hill control without interruptions.
+- 🌀 Once you’re on the hill, **hold block (L1)** or **spam Diaboromon’s “Line Surge” attack** (Down + Square, then Square Square) to knock away any opponents who get close.
+- Focus on **quickly repelling intruders** — don’t let anyone remain in the hill zone, even for a second.
+- 📍 **Stay in the center** of the hill to maximize control and react to threats from either side.
+- Don’t chase opponents. **Let them come to you** and punish their attempts to reach the hill.
+- 💡 Pick up shield or power-up items if they appear near your position.
+- If **any CPU scores a point**, the achievement attempt fails — you'll need to retry.
+
+> 🗝️ *Master the hill with Diaboromon’s reach and pressure. On a stage like Jungle Ruins, you can easily dominate without letting your enemies score a single point!*
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600018.png) [Poison-Proof (25)](
