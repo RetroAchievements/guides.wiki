@@ -101,13 +101,34 @@ These achievements test your skills in the game’s Multiplayer modes by setting
 
 [**Step 7: Combos Achievements**](#step-7-combos-achievements--total-points-95)
 
-Dummy step. Remove if unnecessary.
+💡 Tips:
 
-***
+### 🧠 **Important Notes Before You Begin:**
 
-# 4) Dummy Section (conclusion/tips and tricks)
+* These are the **only achievements that allow the opponent to be a second human player**,
+  so you can make the opponent **stand still or not block** to simplify combos.
 
-Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
+* 🛡️ Choose an opponent with **high health and defense**, such as:
+
+  * **Malomyotismon**, or
+  * any Digimon with high durability and defense.
+
+* 🏝️ Pick the **Jungle Ruins** stage — it's flat, open, and has useful walls for juggling combos.
+
+* 🧱 **Position your opponent next to a wall** before starting the combo —
+  this helps your attacks bounce them back for easier combo chains.
+
+### 🎯 **Tips While Performing Combos:**
+
+* ⚽ **Kick the opponent into the air** like a ball — then:
+
+  * Follow up with aerial attacks.
+  * Chain hits quickly without pausing.
+
+* ⛓️ Avoid long gaps between hits — or the combo counter will reset.
+
+* 🧪 Follow **each character’s specific tip** listed in their achievement tip —
+  every Digimon has different combo strengths and ideal move chains.
 
 ***
 
@@ -605,11 +626,26 @@ https://retroachievements.org/achievement/525374)
 https://retroachievements.org/achievement/524340)   
 **As P1, perform a 30-hit combo as Agumon in Practice mode.**
 
+### 💡 Tips:
+
+* 🌀 Use WarGreymon **Great Tornado** Move repeatedly by pressing:
+
+  * **↓ + Square** or
+  * **↑ + Square**
+
 ***
 
 ![](https://media.retroachievements.org/Badge/599989.png) [Marching Fins! (5)](
 https://retroachievements.org/achievement/524341)   
 **As P1, perform a 7-hit combo as Gomamon in Practice mode.**
+
+### 💡 Tips:
+
+**🐾 As P1, perform a 7-hit combo as Gomamon in Practice mode.**
+
+* 🌀 Use Zudomon **Thor’s Fury** Move repeatedly by pressing:
+
+  * **↓ + Square**, then **Square** again
 
 ***
 
@@ -617,17 +653,35 @@ https://retroachievements.org/achievement/524341)
 https://retroachievements.org/achievement/524343)   
 **As P1, perform a 10-hit combo as Biyomon in Practice mode.**
 
+### 💡 Tips:
+
+* 🌀 Use Garudamon **Fist Of The Phoenix** Move repeatedly by pressing:
+
+  * **↑ + Square**
+
 ***
 
 ![](https://media.retroachievements.org/Badge/599991.png) [Inferno Combo (5)](
 https://retroachievements.org/achievement/524344)   
 **As P1, perform a 10-hit combo as Flamemon in Practice mode.**
 
+### 💡 Tips:
+
+* 🌀 Use BurningGreymon **Burning Inferno** Move repeatedly by pressing:
+
+  * **↑ + Square**
+
 ***
 
 ![](https://media.retroachievements.org/Badge/599992.png) [Loyal Strike! (5)](
 https://retroachievements.org/achievement/524345)   
 **As P1, perform a 10-hit combo as Gabumon in Practice mode.**
+
+### 💡 Tips:
+
+* 🌀 Use MetalGarurumon:
+
+  * **Press Cross three times, then press Square while holding → or ← toward the opponent, followed by ↑ + Square**
 
 ***
 
