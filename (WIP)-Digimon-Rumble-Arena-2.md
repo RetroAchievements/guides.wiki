@@ -546,7 +546,6 @@ https://retroachievements.org/achievement/525314)
 ### 💡 Tips:
 
 **Best Strategy:**  
-
 - Use **Diaboromon** — his long limbs, excellent reach, and above-average speed make him highly effective at grabbing the orb first and keeping it away with wide movements.
 - Set your **Power to 5** to maximize your mobility and survivability.
 - Choose **weak and predictable CPU opponents** such as **Patamon**, **Neemon**, or **Palmon** to reduce the threat level.
@@ -564,11 +563,37 @@ https://retroachievements.org/achievement/525314)
 https://retroachievements.org/achievement/525315)   
 **As P1, win a Multiplayer Collection match against 3 CPU opponents with their power set to 5, without letting any of them hold 10 points at the same time.**
 
+### 💡 Tips:
+
+**Best Strategy:**  
+- 💥 Use a **strong and aggressive character** like **Diaboromon** or **Omnimon** — they can quickly KO opponents and interrupt their chip collection.
+- Set your **Power to 5**, and all CPU opponents to **Power 5** as well, to meet the achievement’s challenge — but select **weak CPU characters** like **Neemon**, **Palmon**, or **Patamon** to make the task easier.
+- Choose a **flat and open stage** like **Jungle Ruins** for better visibility and movement control.
+- 🧠 Keep a close eye on the **chip counters in the HUD** — if any CPU nears **8 or 9 chips**, immediately target them and knock them out to make them drop their chips.
+- You don’t need to constantly KO everyone — just **focus on stopping anyone close to 10**.
+- 🏃‍♂️ Move quickly between chip drops and try to **collect them before CPUs** can.
+- 💡 **Useful items** like lightning or bombs can help disrupt opponents’ streaks — pick them up if they’re close and safe to grab.
+
+> 🗝️ *You don’t have to dominate the entire match — just make sure no CPU ever reaches 10 chips. Stay alert, and watch the HUD carefully!*
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600021.png) [Digi Race Perfection (25)](
 https://retroachievements.org/achievement/525374)   
 **As P1, win a Multiplayer Digi Race match against 3 CPU opponents with their power set to 5, without dying.**
+
+### 💡 Tips:
+
+**Best Strategy:**  
+- The challenge here is to **win without dying**, even once, so **survival is just as important as offense**.
+- Use **BlackAgumon** — he’s small, agile, and has powerful evolutions: **BlackGreymon** and **BlackWarGreymon**, with a solid Ultra attack that is fast and damaging.
+- Set your **Power to 5** for faster energy gain and survivability.
+- Choose **weak CPU opponents** (like **Neemon**, **Palmon**, or **Patamon**) even if their Power is also set to 5 — they’re less likely to interrupt or KO you.
+- Pick an **open, hazard-free stage** like **Jungle Ruins** to make collecting blue orbs and avoiding chaos easier.
+- Focus on **collecting blue orbs** and **attacking CPUs safely** to charge your digimeter.
+- 🛡️ Avoid risky fights and keep an eye on your health — getting KO’d resets momentum and voids the achievement.
+
+> 🗝️ *BlackAgumon’s speed and power make him perfect for a no-death Digi-Race win — evolve smart, strike fast, and never fall!*
 
 ***
 
