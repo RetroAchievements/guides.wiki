@@ -523,11 +523,40 @@ https://retroachievements.org/achievement/525302)
 https://retroachievements.org/achievement/525311)   
 **As P1, win a Multiplayer Poison match against 3 CPU opponents without taking any damage.**
 
+### 💡 Tips:
+
+**Best Strategy:**  
+- ⚔️ This is the **opposite** of the *“Size Doesn’t Matter”* achievement — here, your goal is to **eliminate enemies as quickly as possible** before the poison overwhelms you.
+- Use a **fast and powerful attacker** like **Diaboromon**, capable of KO’ing opponents quickly with aggressive combos.
+- Set your **Power to 5**, and all CPU opponents' power to **1** to ensure they go down fast.
+- Choose weak CPU characters such as **Patamon**, **Palmon**, or **Neemon** to make things easier.
+- Pick a **flat, simple stage** like **Jungle Ruins** to avoid hazards that could accidentally hit you.
+- As the match starts, **go all-in aggressively** — the longer the match lasts, the higher the chance of taking accidental damage from poison or stray hits.
+- 🔒 Block when needed, but don’t turtle — **speed is the key** to this challenge.
+- 💡 If hit even once, restart the match immediately — this is a **zero-damage** requirement.
+
+> 🗝️ *Strike hard, strike fast! Take down all enemies before they get a chance to touch you — that’s the path to a flawless Poison match victory!*
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600019.png) [Mine, All Mine (25)](
 https://retroachievements.org/achievement/525314)   
 **As P1, win a Multiplayer Keep Away match against 3 CPU opponents with their power set to 5, without letting any of them score a point.**
+
+### 💡 Tips:
+
+**Best Strategy:**  
+
+- Use **Diaboromon** — his long limbs, excellent reach, and above-average speed make him highly effective at grabbing the orb first and keeping it away with wide movements.
+- Set your **Power to 5** to maximize your mobility and survivability.
+- Choose **weak and predictable CPU opponents** such as **Patamon**, **Neemon**, or **Palmon** to reduce the threat level.
+- Select a **simple and open stage** like **Jungle Ruins** — these give you space to maneuver and escape easily.
+- As soon as the match starts, **immediately grab the orb** and keep moving — **never stop**, even for items.
+- Run in **loops or zig-zag patterns**, and use **jumping and dodging** to stay out of enemy reach.
+- **Do NOT try to attack** or KO the CPUs — that only increases risk and wastes time. Focus purely on **evasion** and **movement**.
+- Grab **shields or invincibility power-ups** **only** if they’re directly in your path — don’t take unnecessary risks to reach them.
+
+> 🗝️ *Keep your distance, stay in motion, and don’t let them touch the orb! One mistake will cost the entire run.*
 
 ***
 
