@@ -588,7 +588,7 @@ https://retroachievements.org/achievement/525374)
 - The challenge here is to **win without dying**, even once, so **survival is just as important as offense**.
 - Use **BlackAgumon** — he’s small, agile, and has powerful evolutions: **BlackGreymon** and **BlackWarGreymon**, with a solid Ultra attack that is fast and damaging.
 - Set your **Power to 5** for faster energy gain and survivability.
-- Choose **weak CPU opponents** (like **Neemon**, **Palmon**, or **Patamon**) even if their Power is also set to 5 — they’re less likely to interrupt or KO you.
+- Choose **weak CPU opponents** (like **Patamon**, **Palmon**, or **Gomamon**) even if their Power is also set to 5 — they’re less likely to interrupt or KO you.
 - Pick an **open, hazard-free stage** like **Jungle Ruins** to make collecting blue orbs and avoiding chaos easier.
 - Focus on **collecting blue orbs** and **attacking CPUs safely** to charge your digimeter.
 - 🛡️ Avoid risky fights and keep an eye on your health — getting KO’d resets momentum and voids the achievement.
