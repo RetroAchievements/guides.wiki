@@ -641,8 +641,6 @@ https://retroachievements.org/achievement/524341)
 
 ### 💡 Tips:
 
-**🐾 As P1, perform a 7-hit combo as Gomamon in Practice mode.**
-
 * 🌀 Use Zudomon **Thor’s Fury** Move repeatedly by pressing:
 
   * **↓ + Square**, then **Square** again
@@ -743,11 +741,23 @@ https://retroachievements.org/achievement/524406)
 https://retroachievements.org/achievement/524407)   
 **As P1, perform a 10-hit combo as Veemon in Practice mode.**
 
+### 💡 Tips:
+
+* 🌀 Use **Imperialdramon** **Splendor Blade** move repeatedly by pressing:
+
+  * **↑ + Square**
+
 ***
 
 ![](https://media.retroachievements.org/Badge/599998.png) [Volt Bug Combo (5)](
 https://retroachievements.org/achievement/524411)   
 **As P1, perform a 30-hit combo as Tentomon in Practice mode.**
+
+### 💡 Tips:
+
+* 🌀 Use **Kabuterimon** **Electric Storm** move repeatedly by pressing:
+
+  * **↓ + Square, then Square Square**
 
 ***
 
@@ -755,11 +765,26 @@ https://retroachievements.org/achievement/524411)
 https://retroachievements.org/achievement/524412)   
 **As P1, perform a 30-hit combo as BlackAgumon in Practice mode.**
 
+### 💡 Tips:
+
+* 🌀 Use BlackWarGreymon **Great Tornado** Move repeatedly by pressing:
+
+  * **↓ + Square** or
+  * **↑ + Square**
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600000.png) [Dark Fang Rush (5)](
 https://retroachievements.org/achievement/524495)   
 **As P1, perform a 10-hit combo as BlackGabumon in Practice mode.**
+
+ ### 💡 Tips:
+
+* 🌀 Use **BlackGarurumon** or **BlackMetalGarurumon**:
+
+  * **Start with:** `↑ + Cross, ↑ + Cross`
+  * Then follow up with: `↑ + Square`
+  * Keep repeating: `↑ + Cross, ↑ + Cross` and `↑ + Square` to build up the combo.
 
 ***
 
@@ -767,11 +792,22 @@ https://retroachievements.org/achievement/524495)
 https://retroachievements.org/achievement/524496)   
 **As P1, perform a 10-hit combo as BlackGuilmon in Practice mode.**
 
+### 💡 Tips:
+
+* 🌀 Use **BlackGrowlmon** **Dragon Slash** move repeatedly by pressing:
+
+  * **↑ + Square**
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600002.png) [Shadow Strikes (5)](
 https://retroachievements.org/achievement/524497)   
 **As P1, perform a 9-hit combo as Duskmon in Practice mode.**
+
+### 💡 Tips:
+
+  * **Start with:** `Cross, Cross, Cross`
+  * **Then follow up with:** `↑ + Square, ↑ + Square, Square`
 
 ***
 
@@ -779,11 +815,24 @@ https://retroachievements.org/achievement/524497)
 https://retroachievements.org/achievement/524524)   
 **As P1, perform a 30-hit combo as Diaboromon in Practice mode.**
 
+### 💡 Tips:
+
+* 🌀 Use **Cable Crusher** or **Line Surge** moves repeatedly by pressing:
+
+  * **Cable Crusher:** `↑ + Square`
+  * **Line Surge:** `↓ + Square`, then `Square, Square`
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600004.png) [Sword and Cannon United (5)](
 https://retroachievements.org/achievement/524550)   
 **As P1, perform a 10-hit combo as Omnimon in Practice mode.**
+
+### 💡 Tips:
+
+* 🌀 Use **Ultimate Uppercut** move repeatedly by pressing:
+
+  * **↑ + Square, then Square Square**
 
 ***
 
@@ -791,8 +840,20 @@ https://retroachievements.org/achievement/524550)
 https://retroachievements.org/achievement/524551)   
 **As P1, perform a 15-hit combo as Malomyotismon in Practice mode.**
 
+### 💡 Tips:
+
+* 🌀 Use **Chaos Crusher** move repeatedly by pressing:
+
+  * **↑ + Square**
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600006.png) [Who Taught Him That? (5)](
 https://retroachievements.org/achievement/524560)   
 **As P1, perform a 10-hit combo as Neemon in Practice mode.**
+
+### 💡 Tips:
+
+* 🌀 Use **Happy Accident** move repeatedly by pressing:
+
+  * **↑ + Square**
