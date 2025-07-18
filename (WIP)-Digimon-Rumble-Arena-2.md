@@ -94,7 +94,7 @@ These achievements test your skills in the game’s Multiplayer modes by setting
   Diaboromon is especially useful for these challenges thanks to his strong moves:
 
   * **Web Wrecker** → (press Square) deals reliable damage.
-  * **Line Surge** → (Down + Square, then Square Square) lets you hit multiple opponents in quick succession.
+  * **Line Surge** → (↓ + Square, then Square Square) lets you hit multiple opponents in quick succession.
     Repeating this combo can keep enemies away and help you dominate the match.
 
 ***
@@ -689,11 +689,29 @@ https://retroachievements.org/achievement/524345)
 https://retroachievements.org/achievement/524402)   
 **As P1, perform a 10-hit combo as Guilmon in Practice mode.**
 
+### 💡 Tips:
+
+* 🌀 Use **Growlmon** **Dragon Slash** move repeatedly by pressing:
+
+  * **↑ + Square**
+
+or
+
+* 🌀 Use **Gallantmon** **Spiral Saver** move repeatedly by pressing:
+
+  * **↑ + Square**
+
 ***
 
 ![](https://media.retroachievements.org/Badge/599994.png) [Lightning Paw Flurry (5)](
 https://retroachievements.org/achievement/524403)   
 **As P1, perform a 10-hit combo as Gatomon in Practice mode.**
+
+### 💡 Tips:
+
+* 🌀 Use **Gatomon** **Collar Kicker** move repeatedly by pressing:
+
+  * **↑ + Square**
 
 ***
 
@@ -701,11 +719,23 @@ https://retroachievements.org/achievement/524403)
 https://retroachievements.org/achievement/524404)   
 **As P1, perform a 17-hit combo as Patamon in Practice mode.**
 
+### 💡 Tips:
+
+* 🌀 Use **Patamon** **Thousand Wings** move repeatedly by pressing:
+
+  * **↓ + Square, then Square Square**
+
 ***
 
 ![](https://media.retroachievements.org/Badge/599996.png) [Jungle Jabs (5)](
 https://retroachievements.org/achievement/524406)   
 **As P1, perform a 17-hit combo as Palmon in Practice mode.**
+
+### 💡 Tips:
+
+* 🌀 Use **Togemon** **Lightspeed Jabbing** move repeatedly by pressing:
+
+  * **↑ + Square, then Square Square**
 
 ***
 
