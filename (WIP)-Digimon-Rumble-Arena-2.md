@@ -9,7 +9,7 @@
 |Minimum numbers of playthroughs needed|19|
 |Number of missable achievements|0|
 |Does difficulty affect achievements?|Yes|
-|Hardest achievement of the set|Digital Domination|
+|Hardest achievement of the set|[Digital Domination](https://retroachievements.org/achievement/526933) (50)|
 
 # 2) Introduction
 
@@ -42,7 +42,7 @@ Miscellaneous (Misc.) achievements are fun, side objectives that encourage you t
 
 These achievements challenge you to clear the entire Single Player mode on Hard difficulty with each playable Digimon, including secret and alternate versions. This is the biggest chunk of your playthroughs and proves your mastery with every character’s moveset, strengths, and weaknesses.
 
-💡 Tips:
+💡 *Tips:*
 
 Always choose the bottom route (the easier path) in Single Player mode — it pits you against only one opponent per match, making Hard difficulty runs much more manageable.
 
@@ -50,7 +50,17 @@ Always choose the bottom route (the easier path) in Single Player mode — it pi
 
 [**Step 4: Single Player Challenges Achievements**](#step-4-single-player-challenges-achievements--total-points-224)
 
-Dummy step. Remove if unnecessary.
+Single Player Challenges are unique, skill-based objectives that test your mastery of the game's mechanics under specific conditions. Unlike progression achievements, these don’t require you to finish the whole mode — instead, they ask you to **win matches while following strict limitations** (like avoiding Digivolution, not using certain buttons, or preventing enemy KOs).
+
+These challenges reward creativity, patience, and knowledge of character strengths.
+
+💡 *Tips:*
+
+* Most challenges are easiest in the **first match** on **Easy difficulty**, unless stated otherwise.
+* **Diaboromon**, **Veemon**, and **BlackAgumon** are great picks thanks to their speed and reliable attacks.
+* Some matches may require careful planning — such as avoiding power-ups or positioning enemies near hazards.
+
+These achievements are a true test of your understanding of how the game works — and pulling them off feels incredibly rewarding!
 
 ***
 
@@ -58,37 +68,13 @@ Dummy step. Remove if unnecessary.
 
 These achievements reward you for unlocking all of the game’s hidden content — including secret characters, stages, and multiplayer match types. You’ll need to meet special conditions while playing Single Player to find them all.
 
-💡 Tips:
-
-Black Rookies:
-
-In Single Player mode, you’ll occasionally fight the Black Rookies
-
-BlackAgumon
-
-BlackGabumon
-
-BlackGuilmon
-
-Defeat them to unlock them as playable characters.
-
-Secret Stages:
-
-Chaos Wasteland
-
-Unlock by beating Single Player mode and defeating one of these Bosses: MaloMyotismon, Neemon, Duskmon, Diaboromon, or Omnimon.
-
-Ice Palace
-
-Unlock by beating Single Player mode while always choosing the easiest match option on each stage. Stick to the bottom path whenever possible!
-
 ***
 
 [**Step 6: Multiplayer Challenges Achievements**](#step-6-multiplayer-challenges-achievements--total-points-225)
 
 These achievements test your skills in the game’s Multiplayer modes by setting strict win conditions — such as fighting stronger CPU opponents, winning without taking damage, or preventing your rivals from scoring points. Mastering these requires good stage control, smart power-ups, and perfect timing.
 
-💡 Tips:
+💡 *Tips:*
 
 * **Use Diaboromon for Crowd Control:**
   Diaboromon is especially useful for these challenges thanks to his strong moves:
@@ -101,7 +87,7 @@ These achievements test your skills in the game’s Multiplayer modes by setting
 
 [**Step 7: Combos Achievements**](#step-7-combos-achievements--total-points-95)
 
-💡 Tips:
+💡 *Tips:*
 
 ### 🧠 **Important Notes Before You Begin:**
 
@@ -154,55 +140,37 @@ https://retroachievements.org/achievement/524109)
 https://retroachievements.org/achievement/527679)   
 **As P1, Digivolve for the first time in Single Player mode.**
 
-***
-
 ![](https://media.retroachievements.org/Badge/600029.png) [Shock and Aww! (10)](
 https://retroachievements.org/achievement/528236)   
 **As P1, perform a double or triple KO in Single Player mode.**
-
-***
 
 ![](https://media.retroachievements.org/Badge/600031.png) [Extra Life, Extra Hope (1)](
 https://retroachievements.org/achievement/528277)   
 **As P1, earn an extra life in Single Player mode.**
 
-***
-
 ![](https://media.retroachievements.org/Badge/600028.png) [Iron Guard (1)](
 https://retroachievements.org/achievement/528210)   
 **As P1, block 30 attacks from opponents in a Single Player match.**
-
-***
 
 ![](https://media.retroachievements.org/Badge/600030.png) [Aerial Ace (3)](
 https://retroachievements.org/achievement/528255)   
 **As P1, hit opponents 30 times while airborne in a Single Player match.**
 
-***
-
 ![](https://media.retroachievements.org/Badge/600022.png) [Behind You! (4)](
 https://retroachievements.org/achievement/525976)   
 **As P1, hit opponents 30 times from behind in a Single Player match.**
-
-***
 
 ![](https://media.retroachievements.org/Badge/604215.png) [Elemental Legends (25)](
 https://retroachievements.org/achievement/528875)   
 **As P1, in a single session, perform an Ultra Attack as Agumon, Gomamon, Biyomon, Flamemon, and Gabumon in Single Player mode.**
 
-***
-
 ![](https://media.retroachievements.org/Badge/604216.png) [Digital Hearts United (25)](
 https://retroachievements.org/achievement/528871)   
 **As P1, in a single session, perform an Ultra Attack as Guilmon, Gatomon, Patamon, Palmon, Veemon, and Tentomon in Single Player mode.**
 
-***
-
 ![](https://media.retroachievements.org/Badge/600032.png) [Chaos Coalition (25)](
 https://retroachievements.org/achievement/528692)   
 **As P1, in a single session, perform an Ultra Attack as Duskmon, Diaboromon, Omnimon, Malomyotismon, and Neemon in Single Player mode.**
-
-***
 
 ![](https://media.retroachievements.org/Badge/600023.png) [Trio of Corruption (10)](
 https://retroachievements.org/achievement/526015)   
@@ -300,13 +268,20 @@ https://retroachievements.org/achievement/524338)
 https://retroachievements.org/achievement/526933)   
 **Beat the Single Player mode on Hard difficulty without using a continue.**
 
+### 💡 Tips:
+
+* 🔥 You must **clear all matches in one go** — if you lose all lives and continue, the achievement will fail.
+* 💀 Choose a powerful and reliable character like **Diaboromon**.
+* 🌀 Always take the **bottom route** — the fights are easier with only one opponent per match.
+* ⚔️ Fight smart — use long-range attacks, quick combos, and avoid taking unnecessary risks.
+* 💚 Grab **pick-ups** whenever possible to stay alive longer.
+* ⏳ Take it slow and steady — your goal is **survival**, not speed.
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600010.png) [Ready to Rumble! (5)](
 https://retroachievements.org/achievement/524917)   
 **As P1, earn at least 50,000 points in Single Player mode on Hard difficulty.**
-
-***
 
 ![](https://media.retroachievements.org/Badge/600011.png) [Rising Fighter! (10)](
 https://retroachievements.org/achievement/524918)   
@@ -318,11 +293,25 @@ https://retroachievements.org/achievement/524918)
 https://retroachievements.org/achievement/524919)   
 **As P1, earn at least 150,000 points in Single Player mode on Hard difficulty.**
 
+### 💡 Tips:
+
+* 🌀 Use **Diaboromon**
+* Follow the same path shown in the attached image for easier matches.
+<img width="780" height="518" alt="Digimon Rumble Arena 2_SLUS-21067_20250719201310" src="https://github.com/user-attachments/assets/aae486af-4c59-4eb2-bc28-ef60e5322b48" />
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600024.png) [Untouchable! (10)](
 https://retroachievements.org/achievement/526527)   
 **As P1, win a Single Player match without taking any damage.**
+
+### 💡 Tips:
+
+* 🎮 Play on **Easy difficulty** to make things more manageable.
+* 🌀 Play the **first match** — it's the easiest.
+* 💀 Use **Diaboromon** for his long reach and fast moves.
+* 🕸️ **Web Wrecker** → *press* `Square` — deals reliable damage from a safe distance.
+* 🎯 Stay defensive, keep your distance, and don’t rush in.
 
 ***
 
@@ -330,11 +319,27 @@ https://retroachievements.org/achievement/526527)
 https://retroachievements.org/achievement/525971)   
 **As P1, win a Single Player match without jumping.**
 
+### 💡 Tips:
+
+* 🎮 Play on **Easy difficulty** to make things more manageable.
+* 🌀 Play the **first match** — it's the easiest.
+* 💀 Use **Diaboromon** for his long reach and fast moves.
+* 🕸️ **Web Wrecker** → *press* `Square` — deals reliable damage.
+* 🪜 You can rise off the ground using **Web Wrecker** without voiding the achievement.
+
 ***
 
 ![](https://media.retroachievements.org/Badge/604204.png) [Demon Speed (10)](
 https://retroachievements.org/achievement/530651)   
 **As P1, win a Single Player match in under 25 seconds.**
+
+### 💡 Tips:
+
+* 🎮 Play on **Easy difficulty** to make things more manageable.
+* 🌀 Play the **first match** — it has the weakest opponent.
+* 💀 Use **Diaboromon** for his long reach and high speed.
+* 🕸️ **Web Wrecker** → *press* `Square` repeatedly to deal fast and consistent damage.
+* ⏱️ Stay aggressive — don’t let the opponent recover or Digivolve.
 
 ***
 
@@ -342,11 +347,25 @@ https://retroachievements.org/achievement/530651)
 https://retroachievements.org/achievement/529725)   
 **As P1, win a Single Player KO match with the final hit while airborne.**
 
+### 💡 Tips:
+
+* 🎮 Play on **Easy difficulty** to make things more manageable.
+* 🌀 Play the **first match** — it's the easiest and features the weakest opponent.
+* 🕹️ Any move performed with **↑ + Square** counts as an **aerial attack**.
+* ⬇️ While in the air, press **↓ + Cross** to dive onto the enemy — if this is the final blow, it will count as an aerial KO.
+
 ***
 
 ![](https://media.retroachievements.org/Badge/604206.png) [Backstabber (4)](
 https://retroachievements.org/achievement/529723)   
 **As P1, win a Single Player KO match with the final hit from behind.**
+
+### 💡 Tips:
+
+* 🎮 Play on **Easy difficulty** to make things more manageable.
+* 🌀 Play the **first match** — it's the easiest, and the enemy rarely dodges.
+* 🔄 Move behind your opponent by **jumping over them** or **circling around**.
+* 🎯 **Any attack** will count — as long as the **final hit lands from behind** the enemy.
 
 ***
 
@@ -354,11 +373,25 @@ https://retroachievements.org/achievement/529723)
 https://retroachievements.org/achievement/529378)   
 **As P1, win a Single Player match without pressing the "L1" button, with P1 control configuration set to default "A".**
 
+### 💡 Tips:
+
+* 🎮 Play on **Easy difficulty** to make things more manageable.
+* 🌀 Play the **first match** — it's the easiest.
+* 💀 Use **Diaboromon**
+
 ***
 
 ![](https://media.retroachievements.org/Badge/604208.png) [Basic Bravery (5)](
 https://retroachievements.org/achievement/529686)   
 **As P1, win a Single Player match without pressing the "Square", "Circle", or "R1" buttons, with P1 control configuration set to default "A".**
+
+### 💡 Tips:
+
+* 🎮 Play on **Easy difficulty** to make things more manageable.
+* 🌀 Play the **first match** — it's the easiest and the opponent is weak.
+* 💀 Use **Diaboromon** — his **Cross (X)** attacks are fast and effective.
+* ❌ Avoid using **Square**, **Circle**, or **R1** entirely.
+* ✅ Rely only on **Cross** attacks.
 
 ***
 
@@ -366,11 +399,27 @@ https://retroachievements.org/achievement/529686)
 https://retroachievements.org/achievement/529687)   
 **As P1, win a Single Player match without pressing the "Cross", "Circle", or "R1" buttons, with P1 control configuration set to default "A".**
 
+### 💡 Tips:
+
+* 🎮 Play on **Easy difficulty** to make things more manageable.
+* 🌀 Play the **first match** — it's the easiest and the opponent is weak.
+* 💀 Use **Diaboromon** — his **Square** attacks are fast and effective.
+* ❌ Avoid using **Cross**, **Circle**, or **R1** entirely.
+* ✅ Rely only on **Square** attacks.
+
 ***
 
 ![](https://media.retroachievements.org/Badge/604210.png) [Ultra Instinct (10)](
 https://retroachievements.org/achievement/529688)   
 **As P1, win a Single Player match without pressing the "Cross", "Square", or "Circle" buttons, with P1 control configuration set to default "A".**
+
+### 💡 Tips:
+
+* 🎮 Play on **Easy difficulty** to make things more manageable.
+* 🌋 Choose **Stage 2: Lava Lake** — enemies can fall into the lava and get KO’d without direct attacks.
+* 🌀 Use **Duskmon** — his ultra attack is powerful and useful in this challenge.
+* 🟣 Pick up the **Digi-Orbs** to fill your gauge and trigger your **R1** ultra attack.
+* ✅ Rely only on **R1** ultra attacks.
 
 ***
 
@@ -378,11 +427,25 @@ https://retroachievements.org/achievement/529688)
 https://retroachievements.org/achievement/529698)   
 **As P1, win a Single Player match without pressing the "Cross", "Square", or "R1" buttons, with P1 control configuration set to default "A".**
 
+### 💡 Tips:
+
+* 🎮 Play on **Easy difficulty** to make things more manageable.
+* 🌀 Play the **first match** — it's the easiest and the opponent is weak.
+* ❌ Avoid using **Cross**, **Square**, or **R1** entirely.
+* ✅ Rely only on **Circle** Grabs/Throws.
+
 ***
 
 ![](https://media.retroachievements.org/Badge/604212.png) [No Digi for You! (5)](
 https://retroachievements.org/achievement/528978)   
 **As P1, win a Single Player match against non-Boss opponents without letting any of them Digivolve.**
+
+### 💡 Tips:
+
+* 🎮 Play on **Easy difficulty** for a smoother experience.
+* 🌀 Choose the **first match** — it’s the easiest.
+* 💀 Use **Diaboromon** — his fast attacks and long reach help you defeat enemies quickly.
+* ⚠️ Don’t give your opponent time to collect Digi-Orbs — end the match fast to **prevent Digivolution**.
 
 ***
 
@@ -390,11 +453,31 @@ https://retroachievements.org/achievement/528978)
 https://retroachievements.org/achievement/528977)   
 **As P1, win a Single Player match against 3 opponents without letting any of them score a KO and without dying.**
 
+### 💡 Tips:
+
+* 🎮 Play on **Easy difficulty** to reduce the risk of getting knocked out.
+* 🗺️ **Follow the same path shown in the attached image** to reach **Danger Gulch** — it's much easier than the other routes.
+<img width="780" height="518" alt="Digimon Rumble Arena 2_SLUS-21067_20250720005019" src="https://github.com/user-attachments/assets/c89f1568-02d9-4fdf-8e32-8a28775ccfa7" />
+
+* 🌀 Choose a strong and fast character like **Diaboromon**.
+* 🕸️ Use long-range moves like **Web Wrecker** (`Square`) to safely attack from a distance.
+* 🎯 Focus on defeating one enemy at a time — don’t get surrounded.
+* 💚 Grab healing items and avoid being caught between all three opponents at once.
+
 ***
 
 ![](https://media.retroachievements.org/Badge/604214.png) [Lone Survivor (10)](
 https://retroachievements.org/achievement/528256)   
 **As P1, win a Single Player match against 3 opponents on Hard difficulty without dying.**
+
+### 💡 Tips:
+
+* 🗺️ **Follow the same route shown in the Lone Predator tip** to reach a more manageable 3-opponent stage.
+* 🌀 Use a strong character like **Diaboromon** for better crowd control.
+* 🕸️ Spam **Web Wrecker** (`Square`) to safely hit multiple enemies.
+* 💨 Stay mobile — don’t let yourself get cornered or overwhelmed.
+* 💚 Pick up healing items if available, and knock enemies off the stage when possible.
+* ⚠️ Try not to engage in long fights — play it safe and eliminate enemies quickly.
 
 ***
 
@@ -402,11 +485,28 @@ https://retroachievements.org/achievement/528256)
 https://retroachievements.org/achievement/527484)   
 **As P1, win 3 Single Player matches in a row on Hard difficulty without dying.**
 
+### 💡 Tips:
+
+* 🧭 Always choose the **bottom route** — it features **only one opponent per match**, making it much easier.
+* 💀 Use **Diaboromon** — his fast and long-range attacks help you stay safe.
+* 🕸️ Spam **Web Wrecker** (`Square`) and **Line Surge** (`↓ + Square`, then `Square Square`) to control the fight efficiently.
+* 🛡️ Focus on staying alive — play defensively and avoid unnecessary risks.
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600033.png) [Underdog Champion (25)](
 https://retroachievements.org/achievement/528753)   
 **As P1, win 3 Single Player matches in a row on Hard difficulty as a non-Boss character, without Digivolving.**
+
+### 💡 Tips:
+
+* 🔽 Always take the **bottom route** — it features **one opponent per match**, making things easier.
+* 💀 You're allowed to **lose a life**, but you **must not Digivolve** at any point.
+* 🧠 Recommended Digimon:
+
+  * **BlackAgumon** or **Veemon** — both are strong in base form.
+* ⚠️ **Avoid picking up any items**, as some of them can trigger Digivolution and void the achievement.
+* 🐾 **Play aggressively** — don’t give the enemy a chance to fight back. Keep them pressured from the start.
 
 ***
 
@@ -416,11 +516,48 @@ https://retroachievements.org/achievement/528753)
 https://retroachievements.org/achievement/524829)   
 **Unlock all 8 secret playable characters.**
 
+### 💡 Tips:
+
+Black Rookies:
+
+In Single Player mode, you’ll occasionally fight the Black Rookies
+
+BlackAgumon
+
+BlackGabumon
+
+BlackGuilmon
+
+Defeat them to unlock them as playable characters.
+
+Bosses:
+
+Below are "bosses" and are found at the end of each path. They are arranged in
+descending order of the grid, starting at the top.
+
+Malomyotismon
+Duskmon
+Omnimon
+Diaboromon
+Neemon
+
+Defeat them to unlock them as playable characters.
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600008.png) [Digital Explorer (10)](
 https://retroachievements.org/achievement/524854)   
 **Unlock both secret stages.**
+
+### 💡 Tips:
+
+Chaos Wasteland:
+
+Unlock by beating Single Player mode and defeating one of these Bosses: MaloMyotismon, Neemon, Duskmon, Diaboromon, or Omnimon.
+
+Ice Palace:
+
+Unlock by beating Single Player mode while always choosing the easiest match option on each stage. Stick to the bottom path whenever possible!
 
 ***
 
@@ -428,11 +565,19 @@ https://retroachievements.org/achievement/524854)
 https://retroachievements.org/achievement/524881)   
 **Unlock all 7 secret multiplayer modes.**
 
+### 💡 Tips:
+
+While playing Single Player mode, you may, instead of a normal fight, encounter a secret
+match type. If you beat the opponents, you will unlock the match type for use
+in multiplayer.
+
 ***
 
 ![](https://media.retroachievements.org/Badge/600009.png) [Digital Legend (50)](
 https://retroachievements.org/achievement/524882)   
 **Achieve 100% game completion!**
+
+_🏅 Become the ultimate Digimon Champion! The Digital World believes in you!_
 
 ***
 
@@ -857,3 +1002,20 @@ https://retroachievements.org/achievement/524560)
 * 🌀 Use **Happy Accident** move repeatedly by pressing:
 
   * **↑ + Square**
+
+***
+
+## 📝 Special Thanks & Credits
+
+✨ A heartfelt thank you to **[Cruzelion](https://retroachievements.org/user/Cruzelion)** for all the incredible work on this set’s visuals.
+Your badge designs are not only stunning, but they **perfectly** capture the spirit of each Digimon and challenge. Every icon feels alive!
+
+🔥 And that **Mastery Icon** — absolutely legendary. It’s bold, iconic, and the perfect reward for true mastery. You’ve brought style and soul to this set!
+
+💙 Your artistic talent truly elevated this project. I couldn’t have asked for a better visual partner — thank you for bringing style, passion, and soul to the Digital World!
+
+🎮 **Set created and tested by:**
+
+**[Teddy1991](https://retroachievements.org/user/Teddy1991)** — responsible for designing all achievements, rich presence, logic, and extensive testing to ensure a smooth and challenging experience for every tamer!
+
+**❤️ Thank you so much for playing my set!**
