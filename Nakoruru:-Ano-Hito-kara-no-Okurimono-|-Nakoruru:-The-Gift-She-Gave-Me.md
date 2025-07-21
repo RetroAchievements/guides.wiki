@@ -929,6 +929,9 @@ _Attempt to figure out the rest of the song with Manari before departing to find
 
 Choose to Finish the Song.
 
+The achievement unlocks before the song minigame, but you'll need to complete the minigame to continue the story. The tune is:
+Bottom far left - bottom far right (x4) - bottom middle right - bottom far left (x2) - top far right (x2) - bottom far left - bottom middle right (x2) - bottom far right (x2)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/448372.png">
 
 <big><pre>
