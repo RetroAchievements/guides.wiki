@@ -257,6 +257,7 @@ Here is a list of current story clues I’ve seen (and remembered to note down),
 ||黒い服|Black clothes|
 ||黄色い服|Yellow clothes|
 |Hard to categorize|あごヒゲ|Beard|
+||チョビヒゲ|Small Mustache|
 ||細い眉毛|Thin eyebrows|
 ||するどいあご|Sharp jaw|
 ||エラ張った顔|Wide jaw|
