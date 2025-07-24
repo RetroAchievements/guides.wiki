@@ -2,6 +2,7 @@
 
 <img align="center" src="https://github.com/BiPolarScientist/sturdy-journey/blob/main/mkboxart.png?raw=true" width="100%">
 
+For a very comprehensive guide on the basics of playing Riichi Mahjong, check out [this video guide!](https://youtu.be/hlnC2rgIPrc?feature=shared) 
 
 # 1) Story
 
