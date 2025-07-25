@@ -14,6 +14,11 @@ Guide by Paradise1
 | Hardest achievement of the set         | [You Are Above Even the Boss (50)](https://retroachievements.org/achievement/400434) |
 
 
+<details>
+<summary>
+  Table of Contents (click to expand)
+  </summary>
+  
 
 * [1) Synopsis / Table of Contents](#1-synopsis--table-of-contents)
 * [2) Introduction](#2-introduction)
@@ -42,17 +47,21 @@ Guide by Paradise1
       * [Liquid Snake](#liquid-snake)
 * [Acknowledgements](#acknowledgements)
 
+</summary>
+
 # 2) Introduction
 
 *Six years after his retirement, legendary soldier Solid Snake is living a quiet, solitary life in the Alaskan wilderness. When his former unit, the special operations group FOXHOUND, goes rogue and threatens a nuclear strike, Snake is thrown back into action. Armed with nothing but his ingenuity and whatever he can find on-site, Snake must defeat the terrorists and rescue the hostages they've taken. But as his mission progresses, unexplained occurrences and ulterior motives lead to more questions than answers...*
 
-Metal Gear Solid: The Twin Snakes is a remake of the 1998 stealth action classic Metal Gear Solid. Co-developed by Silicon Knights and Konami, Twin Snakes was released for the GameCube in 2004. The game runs on an engine very similar to 2001's Metal Gear Solid 2: Sons of Liberty, and as such integrates the graphical and gameplay improvements that that game introduced, such as first-person aiming (Integral did it first, technically, but we don't talk about that), new stealth techniques like hanging from ledges or holding guards at gunpoint, more advanced guard AI, and being able to interact with the environment in interesting ways (Nothing quite as interesting as [watching individual ice cubes melt](https://retroachievements.org/achievement/238322), though). Twin Snakes was received quite favorably by critics and the general public upon its release, but is polarizing among Metal Gear fans. The game is perhaps most infamous for its [incredibly over-the-top cutscenes **(spoilers!)**](https://www.youtube.com/watch?v=B8PrtD8aOTc) that some argue ruins the more grounded (well, *relatively* more grounded) tone of the original game. Twin Snakes also features rerecorded dialogue and a more directly-translated script and a replacement of the iconic soundtrack, which some fans find inferior to the original game's. Finally, although many praised the inclusion of Metal Gear Solid 2's gameplay improvements, fans of the original Metal Gear Solid felt that the level design of the previous game (mostly intact in Twin Snakes) didn't account for first-person aiming, making many parts of the game less challenging than they were in the original. This is especially apparent in many stealth sections and the boss fight against Revolver Ocelot. All that being said, Twin Snakes is by no means a bad game, and really only looks bad in comparison to the rest of the series (which, let's be clear, includes *some of the best games of all time!*). If you've never played a Metal Gear Solid game before, this is definitely a very accessible one. And if you're a seasoned Metal Gear fan who missed this entry, it's definitely worth checking out, especially if you're a fan of MGS2. Just don't take the cutscenes too seriously.
+[Metal Gear Solid: The Twin Snakes](https://retroachievements.org/game/3535) is a remake of the 1998 stealth action classic [Metal Gear Solid.](https://retroachievements.org/game/11244) Co-developed by Silicon Knights and Konami, Twin Snakes was released for the GameCube in 2004. The game runs on an engine very similar to 2001's [Metal Gear Solid 2: Sons of Liberty](https://retroachievements.org/game/2787), and as such integrates the graphical and gameplay improvements that that game introduced, such as first-person aiming ([Integral](https://retroachievements.org/game/16559) did it first, technically, but we don't talk about that), new stealth techniques like hanging from ledges or holding guards at gunpoint, more advanced guard AI, and being able to interact with the environment in interesting ways (Nothing quite as interesting as [watching individual ice cubes melt](https://retroachievements.org/achievement/238322), though). Twin Snakes was received quite favorably by critics and the general public upon its release, but is polarizing among Metal Gear fans. The game is perhaps most infamous for its [incredibly over-the-top cutscenes **(spoilers!)**](https://www.youtube.com/watch?v=B8PrtD8aOTc) that some argue ruins the more grounded (well, *relatively* more grounded) tone of the original game. Twin Snakes also features rerecorded dialogue and a more directly-translated script and a replacement of the iconic soundtrack, which some fans find inferior to the original game's. Finally, although many praised the inclusion of Metal Gear Solid 2's gameplay improvements, fans of the original Metal Gear Solid felt that the level design of the previous game (mostly intact in Twin Snakes) didn't account for first-person aiming, making many parts of the game less challenging than they were in the original. This is especially apparent in many stealth sections and the boss fight against Revolver Ocelot. All that being said, Twin Snakes is by no means a bad game, and really only looks bad in comparison to the rest of the series (which, let's be clear, includes *some of the best games of all time!*). If you've never played a Metal Gear Solid game before, this is definitely a very accessible one. And if you're a seasoned Metal Gear fan who missed this entry, it's definitely worth checking out, especially if you're a fan of MGS2. Just don't take the cutscenes too seriously.
 
-This set, developed by WilHiteWarrior (the author of many Metal Gear sets on the site), contains 123 achievements and is worth 1200 points. The set is very comprehensive, covering all of the collectible dog tags (another MGS2 addition), the additional Boss Rush mode, the camera ghosts, good old Kojima weirdness, challenges for boss encounters, and many cool showcases of new mechanics imported from MGS2. Of course, because the set is so comprehensive, it's also quite long. You'll need to do at least 5 playthroughs (and probably 6) to master the set. This isn't quite as bad as it seems, though - you can play through the game pretty quickly after your first time if you skip cutscenes and codec conversations.
+This set, developed by WilHiteWarrior (the author of many Metal Gear sets on the site), contains 123 achievements and is worth 1200 points. The set is very comprehensive, covering [all of the collectible dog tags](https://retroachievements.org/achievement/400431) (another MGS2 addition), the additional [Boss Rush mode](https://retroachievements.org/achievement/400434), [the camera ghosts](https://retroachievements.org/achievement/400421), [good old Kojima weirdness](https://retroachievements.org/achievement/429680), challenges for boss encounters, and many cool showcases of new mechanics imported from MGS2. Of course, because the set is so comprehensive, it's also quite long. You'll need to do at least 5 playthroughs (and probably 6) to master the set. This isn't quite as bad as it seems, though - you can play through the game pretty quickly after your first time if you skip cutscenes and codec conversations.
 
 I've written this guide to be pretty comprehensive. Each playthrough contains achievements in chronological order, as well as tips for certain areas or encounters. Each area also includes a count of Dog Tags. Note that this is the *maximum* amount of Dog Tags you could have by this point, so feel free to leave some for later if you'd prefer. I've structured the guide with six playthroughs. You'll need to do one on each difficulty anyways to get all of the Dog Tags, so I've placed the playthroughs in ascending difficulty, with different optional objectives during each playthrough. If you only want to beat the game, or just don't want to start on Very Easy, feel free to start with whatever difficulty you'd like! Most of the optional objectives can be completed on a first run, with the exception of the Ghost Photos. This set is very enjoyable to beat, and is probably one of the easier Metal Gear sets to master. That's not to say it's easy to master - you'll definitely need to put some effort in for the Big Boss and Boss Survival achievements. Speaking of Boss Survival, it's definitely the hardest part of the game (harder than Big Boss, even). I've put it at the end of my guide, but you can either save it for the end, or do it before your Hard/Extreme playthroughs to get some practice on the bosses.
 
 If you'd like to master the game, I would recommend reading through the [General Tips / Strategy](#3-general-tips--strategy) section, as it has plenty of gameplay tips that will make it much easier. If you're just looking to beat the game, you can check out the [Very Easy](#step-1-very-easy--misc-achievements--total-points-325) and [Normal](#step-3-normal--challenges--total-points-360) playthroughs if you want to pick up some extra achievements on the way.
+
+Just to warn you, **STEALTH CAMO AND BANDANNA WILL DISABLE ALL ACHIEVEMENTS IF EQUIPPED. WHAT'S MORE, YOUR ENTIRE PLAYTHROUGH WILL BE FLAGGED AS HAVING USED SPECIAL ITEMS AND YOU WILL BE UNABLE TO EARN ACHIEVEMENTS.** 
 
 As always, feel free to message me with any corrections or suggestions!
 
@@ -97,7 +106,7 @@ If you're not playing with a GameCube controller, the default control scheme mig
 * Here's an image of my config. It should be decently easy to recreate, or you can [download it](https://www.dropbox.com/scl/fi/2llnzj4ha5804kg7zwp1e/Twin-Snakes.ini?rlkey=usvsavxyfrp4uysk6fls4nb6b&st=3g76a88s&dl=0) and use it yourself if you'd like. Note that this is for an Xinput gamepad (specifically, an 8BitDo Pro 2 set to Xinput mode, which recognized the analog triggers).
 * User [NoxYokai has created a texture pack](https://retroachievements.org/viewtopic.php?t=25287&c=231152#231152) that replaces the input icons with Playstation icons, if you'd prefer. They also include their own controller profile.
 ## Gameplay Tips
-* **STEALTH CAMO AND BANDANNA WILL DISABLE ALL ACHIEVEMENTS IF EQUIPPED. WHAT'S  MORE, YOUR ENTIRE PLAYTHROUGH WILL BE FLAGGED AS HAVING USED SPECIAL ITEMS AND YOU WILL BE UNABLE TO EARN ACHIEVEMENTS.** So, if you accidentally use a special item, make sure that you quit the game **without saving.** If you do save, then the whole Save File isn't lost, thankfully - just finish your current playthrough to reset it.
+* **STEALTH CAMO AND BANDANNA WILL DISABLE ALL ACHIEVEMENTS IF EQUIPPED. WHAT'S MORE, YOUR ENTIRE PLAYTHROUGH WILL BE FLAGGED AS HAVING USED SPECIAL ITEMS AND YOU WILL BE UNABLE TO EARN ACHIEVEMENTS.** So, if you accidentally use a special item, make sure that you quit the game **without saving.** If you do save, then the whole Save File isn't lost, thankfully - just finish your current playthrough to reset it.
 * **Playthroughs:** You'll need to do at least 5 playthroughs to master this set (and probably 6, unless you're pretty good). You'll need to do one playthrough on every difficulty to collect all of the dog tags, one playthrough where you take all or the ghost pictures, one playthrough where you destroy all of the cameras (Normal+), one playthrough where you never save before the torture sequence, one Big Boss playthrough, and one playthrough on Normal or higher with a couple of requirements that aren't required for Big Boss (0 rations, <400 shots, <5 life bars of damage, <5 saves). Thankfully, you can overlap most of these requirements! I'm going to structure my guide with six playthroughs, which will overlap as much as we can. See the Walkthrough section for more details, Feel free to customize playthroughs to your liking, or do more if you think it makes it easier! **Make sure,** however, that you do your Dog Tag runs on the same save file.
 * **Dog Tags:** Most guards in the game will have a Dog Tag. In order to get it from them, you'll have to hold them up with a gun while you're close (Snake will say "Freeze!"), maneuver around to their front, and point the gun at their head (or groin). The easiest way to maneuver while holding the gun at them is to hold A+B to move around. After a few seconds, they will start shaking and their dog tag will pop out. Thankfully, unlike MGS2 there aren't any "tough guys" who need extra persuasion. If you miss a Dog Tag in an area, you can typically return to that area and get it later. This applies even if you kill a guard - just wait a little while and they will respawn. **Be advised, though, that there are seven MISSABLE Dog Tags.** Here's the list **(mild spoilers)**:
 	* Johnny Sasaki, obtained from Meryl while she is disguised as a Genome Soldier. If you hold her up, she'll just run away, so you have to tranq her and shake her body (press A with no weapon equipped) to get it.
@@ -108,14 +117,17 @@ If you're not playing with a GameCube controller, the default control scheme mig
 	* Vulcan Raven, after his boss fight. It will be on the floor by his gun.
 	* Liquid Snake, **during** his fistfight atop Metal Gear REX. You'll need to knock him off to get it.
 * The only other tricky Dog Tags are the ones in the Warehouse where you fight Raven. The guards won't be there until you are trying to activate the PAL key. Everyone else should be relatively easy to find. I've made a (pretty barebones) [checklist to keep track](https://docs.google.com/spreadsheets/d/1JXt-qxGhho8j3HOhDonv3Eddxz0GQuUdpwymO0Ozzbg/edit?usp=sharing).
+* **For [Dogs of War](https://retroachievements.org/achievement/400431), you'll need to have all the Dog Tags from every difficulty ON THE SAME SAVE FILE.** That's why you should do all of your playthroughs on the same save file.
+* You can check which Dog Tags you have with the Dog Tag Viewer under Special in the main menu.
 * MGS2 had a bunch of cool rewards for getting all of the Dog Tags. [I wonder what cool things Twin Snakes gives you?](https://www.youtube.com/watch?v=M5QGkOGZubQ)
 * **Alerts:** If you don't have "Game Over if Discovered" on, then an alert won't count until the enemy calls in to base and activates the alert. If you're quick enough, you can take him out before he has the chance to call in (or shoot his radio to disable it). Leaving the screen will also prevent them from calling in. If he manages to make contact with the base but doesn't finish calling the alert, the base will send a guard patrol to look for him, so be careful.
+  * If "Game Over if Discovered" is on, you won't actually get an alert if a guard sees you either. The game ends immediately, before the guard can call it in. This actually comes in handy for some achievements! The only exceptions are the camera in the PAL Key room, and maybe the laser tripwires in the Tank Hangar, as they fill up the room with gas to kill you instead of ending the game immediately.
 * **Kills:** It's a little hard to tell sometimes what counts as a kill or not. Obviously, shooting someone in the head with your SOCOM does, but things like "accidentally" blowing someone up with an explosive barrel don't. Also, "inadvertently" knocking a guard over a railing to their death apparently counts as a kill in some rooms and doesn't count as a kill in others. For good measure, if you're going for a no-kill run, it's probably a good idea to check your Rich Presence on your profile page to make sure you're still at 0 kills.
 * **Saving:** When you save, the game saves what your progress was *when you entered* the room you're currently in. Therefore, don't grab a bunch of items, save, and expect to keep the items - you'll have to exit to a different room to be able to save that progress. The one exception seems to be Dog Tags - if you save after collecting one of them, it will count as collected even if you reset before going to another room.
 * **Continues:** Much like saving, using a Continue will put you at the point you entered the room you're currently in. If you got any alerts or kills before dying, they will still be counted, though, so be careful! For the Big Boss run this is a bit of a moot point, as you can't use any continues anyways.
-	* If you have "Game Over If Discovered" on, alerts actually won't count - the game will end immediately, before the guards can call the alert in.
-* **Missable Achievements:** This game has many missable achievements. Thankfully, most of them can be done on a subsequent run, so don't sweat it too much if you miss some. The only exceptions are [I Repeat: Do Not Engage the Enemy](https://retroachievements.org/achievement/429689), because the camera won't show up on subsequent runs, and the Dog Tag achievements, as those are tied to difficulty.
-	* A couple of the Normal+ Challenge achievements are significantly more difficult on higher difficulties as well. I would especially recommend getting [Don't Shoot! Think!](https://retroachievements.org/achievement/400393), [Hindsight Is 20/20](https://retroachievements.org/achievement/400406), [My Thoughts to Your Thoughts](https://retroachievements.org/achievement/400410), [Bleeding the Lizard](https://retroachievements.org/achievement/400414), and [Beep Beep, I'm a Jeep](https://retroachievements.org/achievement/400415) on Normal difficulty if you can.
+  * If you have "Game Over If Discovered" on, alerts actually won't count - the game will end immediately, before the guards can call the alert in.
+* **Missable Achievements:** This game has many missable achievements. Thankfully, most of them can be done on a subsequent run, so don't sweat it too much if you miss some. The only exceptions are [I Repeat: Do Not Engage the Enemy](https://retroachievements.org/achievement/429689), because the camera won't show up on subsequent runs, and the Dog Tag achievements, as those are tied to difficulty. If you missed any Dog Tags, you can do a new playthrough on the same difficulty to get the ones you missed. Again, you'll need to have all the Dog Tags on the same save file for [Dogs of War](https://retroachievements.org/achievement/400431)
+  * A couple of the Normal+ Challenge achievements are significantly more difficult on higher difficulties as well. I would especially recommend getting [Don't Shoot! Think!](https://retroachievements.org/achievement/400393), [Hindsight Is 20/20](https://retroachievements.org/achievement/400406), [My Thoughts to Your Thoughts](https://retroachievements.org/achievement/400410), [Bleeding the Lizard](https://retroachievements.org/achievement/400414), and [Beep Beep, I'm a Jeep](https://retroachievements.org/achievement/400415) on Normal difficulty if you can.
 * **Mutually Exclusive Achievements:** Many of the achievements in this set are mutually exclusive. Most bosses have both a lethal and non-lethal achievement, some challenges are impossible to do at the same time, and of course the game has two different endings. I will list all of the obtainable achievements in their respective playthroughs, and leave it up to you if you want to reload a save to get the other one, or leave it for a future run. Note that if you're going for a Big Boss run, you'll have to do all the bosses non-lethally anyways.
 * **Miscellaneous tips:** Here are a few other tips:
 	* Pressing the elevator button multiple times will in fact make it come faster. Just like real life!
@@ -273,7 +285,7 @@ The ultimate challenge is the Boss Survival mode, unlocked after beating the gam
 
 On this run, we'll be focused on playing through the game, earning the story achievements, and earning any optional achievements that don't have a difficulty requirement. Use this playthrough to enjoy the story (especially if you've never played before), and familiarize yourself with the games' mechanics. All missable achievements can be done on other playthroughs (with [one exception](https://retroachievements.org/achievement/429689)), so don't sweat it too much if you don't get all of them.
 
-In each new area, I'll give a Dog Tag counter. This will represent the *maximum* Dog Tags you could have at the end of the area. Regular guards' Dog Tags aren't missable (see the General Strategy section for those Tags that are missable), so feel free  to come back later to get them if you'd like. You can check the number of Dog Tags that you have in the Item Menu (and the achievement popup when you collect one), and you can check which Dog Tags you have specifically from the main menu of the game.
+In each new area, I'll give a Dog Tag counter. This will represent the *maximum* Dog Tags you could have at the end of the area. On this difficulty, regular guards' Dog Tags aren't missable (see the [General Tips / Strategy](#3-general-tips--strategy) section for those Tags that are missable), so feel free  to come back later to get them if you'd like. You can check the number of Dog Tags that you have in the Item Menu (and the achievement popup when you collect one), and you can check which Dog Tags you have specifically from the main menu of the game.
 
 ---
 
@@ -284,9 +296,9 @@ In each new area, I'll give a Dog Tag counter. This will represent the *maximum*
 _Listen to all the briefing files, including the two hidden ones_
 </pre></big>
 
-Before you even start the game, head to the Briefing option on the main screen. The Briefing files are short cutscenes giving context to the game's story and a few of the game's characters. You'll need to watch each file to the end for it to count.
+Before you even start the game, head to the Briefing option on the main menu. The Briefing files are short cutscenes giving context to the game's story and a few of the game's characters. You'll need to watch each file to the end for it to count.
 
-After you watch the first file (the one that automatically plays), as WilHiteWarrior states in the comments, immediately exit the menu before playing any other files. A secret file will play in which Snake attempts to refuse the mission. You'll need to watch all of the files in one session, so if you miss this one you'll have to start all over.
+After you watch the first file (the one that automatically plays), as WilHiteWarrior states in the comments, *immediately exit the menu before playing any other files.* A secret file will play in which Snake attempts to refuse the mission. You'll need to watch all of the files in one session, so if you miss this one you'll have to start all over.
 
 The files are rendered with the character models and a moveable camera. This actually makes it one of the more graphically demanding parts of the game - speedup might not even work, depending on your setup. If you want to get through as quickly as possible, you can point the camera all the way up and zoom all the way in, which will make it less demanding to speed up.
 
@@ -376,7 +388,7 @@ _Infiltrate the 1F ventilation duct and spy on the guards talking about the intr
 
 *This achievement is missable if you're not spotted, or if you advance the story without hearing this conversation.*
 
-You'll need to have at least 1 alert for this one. If all the guards are sleeping already, you can still trigger an alert by walking in front of the cameras. To view the conversation, you'll have to go the wrong way in the vent, i.e. away from the mice. Once you view the conversation, you can go back out and get the 2F one too if you need.
+You'll need to have at least 1 alert for this one. If all the Heliport guards are sleeping already, you can still trigger an alert by walking in front of the cameras. To view the conversation, you'll have to go the wrong way in the vent, i.e. away from the mice. Once you view the conversation, you can go back out and get the 2F one too if you need.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484991.png">
 
@@ -411,7 +423,7 @@ _Find the Thermal Goggles before meeting the DARPA Chief_
 
 *This achievement is missable if you didn't pick up the SOCOM in the Heliport, or if you meet the DARPA Chief without picking up the Thermal Goggles.*
 
-If you grabbed the SOCOM from the truck outside, the Thermal Goggles will be in the room on the SE side of the second floor. Watch out for the cameras. If you didn't grab the SOCOM, it will be in there instead.
+If you grabbed the SOCOM from the truck outside, the Thermal Goggles will be in the room on the SE side of the second floor. Note that the "second floor" is the upstairs section of 1F - you don't need to go in the elevator. Watch out for the cameras. If you didn't grab the SOCOM in the Heliport, it will be in this room instead.
 
 ---
 | Holding Cells | B1   |
@@ -544,7 +556,7 @@ Now you can access the L1 door on the first floor, which contains the final Dog 
 _Collect the suppressor_
 </pre></big>
 
-The SOCOM Suppressor is located behind a L1 door in the first floor of the Tank Hangar.  It's stashed in the corner of the room, so don't miss it. You can get it before you fight Ocelot, or you can grab it on your way out after beating him. To attach it, simply equip the suppressor and SOCOM at the same time.
+The SOCOM Suppressor is located behind a L1 door in the northeast corner of the first floor of the Tank Hangar.  It's stashed in the corner of the room, so don't miss it. You can get it before you fight Ocelot, or you can grab it on your way out after beating him. To attach it, simply equip the suppressor and SOCOM at the same time.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485000.png">
 
@@ -592,7 +604,7 @@ _Take out both gunners in the M1 Tank using non-lethal means_
 
 *This achievement is missable if you defeat the gunners lethally.*
 
-There are a few ways to take out the tank. You can either chuck grenades or stun grenades into the gunner's seat (Snake will automatically throw them in if you get the angle close enough), or you can try to hit the gunner with rounds from the SOCOM or M9. Chaff grenades will prevent the tank from using its main gun, allowing you to close the distance at the start.
+There are a few ways to take out the tank. You can either chuck grenades or stun grenades into the gunner's seat (Snake will automatically throw them in if you get the angle close enough), or you can try to hit the gunner with rounds from the SOCOM or M9. Chaff grenades will prevent the tank from using its main gun, allowing you to close the distance at the start. If you have Claymores, you can set them off point blank on the tank's treads to reduce its mobility.
 
 
 ---
@@ -618,7 +630,7 @@ You can do this now, but you might want to wait until you get Box 2 (available b
 | Dog Tags      | 10/27 |
 | Missables     | 0     |
 
-For Dog Tags, there's one guy who starts at the urinal in the bathroom.  After getting both of the Dog Tags, grab the Nikita and head to B2 - there's not much else to do here right now. 
+For Dog Tags, there's one guy who starts at the urinal in the bathroom. After getting both of the Dog Tags, grab the Nikita and head to B2 - there's not much else to do here right now. 
 
 ---
 | Nuke Building | B2    |
@@ -725,7 +737,9 @@ _Stare at Meryl for a while_
 
 *This achievement is missable if you enter the Underground Passage without doing it.*
 
-Simply go into first-person view and stare at Meryl for a little bit. Unlike the original, she won't turn the color of a tomato, but you'll get the achievement once she starts repeating her lines. Also, make sure you tranq her and shake her body to get the Meryl Silverburgh Dog Tag. Note that you have to shoot her in the head to knock her out. She also will be (understandably) pretty mad once she wakes up, and will try and punch you, so make sure you're not on low health for whatever reason. Or do be on low health to see what happens.
+Simply go into first-person view and stare at Meryl for a little bit. Unlike the original, she won't turn the color of a tomato, but you'll get the achievement once she starts repeating her lines.
+
+Also, make sure you tranq her and shake her body to get the **MISSABLE** Meryl Silverburgh Dog Tag. Note that you have to shoot her in the head to knock her out. She also will be (understandably) pretty mad once she wakes up, and will try and punch you, so make sure you're not on low health for whatever reason. Or do be on low health to see what happens.
 
 ---
 | Commander's Room |       |
@@ -744,7 +758,7 @@ _Do not doubt Mantis' power! He knows all about you!_
 
 **MISSABLE**
 
-*This achievement is missable if you defeat Mantis without required the save files.*
+*This achievement is missable if you defeat Mantis without the required save files.*
 
 Before the fight, Mantis will give a few comments about your playstyle, and will read your memory card for a few select games. Don't skip the cutscene, or else it won't trigger. To get this achievement, you'll need save files for four games:
 
@@ -792,7 +806,7 @@ _Defeat Psycho Mantis using non-lethal means_
 
 *This achievement is missable if you defeat Mantis lethally.*
 
-Psycho Mantis has a few tricks, but he shouldn't be that hard to take down on this difficulty. Note that if you use first-person view to aim, your view will switch to Mantis' POV after a few seconds. Mantis will attack by shooting psychic orbs at you and by attacking with the furniture in the room. Dodge his attacks and shoot him with the SOCOM or M9 to take him down. When he's attacking with the furniture, you can lie prone on the ground to avoid all of it. When he controls Meryl, shoot her in the head with the M9 (not the SOCOM, obviously) to put her to sleep. Again, **MAKE SURE** you shake his body for the Dog Tag once you're done.
+Psycho Mantis has a few tricks, but he shouldn't be that hard to take down on this difficulty. Note that if you use first-person view to aim, your view will switch to Mantis' POV after a few seconds. Mantis will attack by shooting psychic orbs at you and by attacking with the furniture in the room. Dodge his attacks and shoot him with the SOCOM or M9 to take him down. When he's attacking with the furniture, you can lie prone on the ground to avoid all of it. When he controls Meryl, shoot her in the head with the M9 (not the SOCOM, obviously) to put her to sleep. Again, **MAKE SURE** you shake his body for the **MISSABLE** Dog Tag once you're done.
 
 ---
 | Caves     |       |
@@ -834,7 +848,7 @@ _Collect or destroy all the claymore mines in the Underground Passage_
 
 *This achievement is missable if you leave the Underground Passage after Meryl is shot.*
 
-There are 14 mines. If you have the Thermal Goggles, you can see them easily. Otherwise, just crawl back and forth, bottom to top of the screen to collect them all. If you emptied your inventory of claymores, you should be able to pick them all up. If not, you might need to blow up a few of them (which counts for the achievement too). Either walk in front of them or shoot them (with Thermal Goggles). 
+There are 14 mines. If you have the Thermal Goggles or the Mine Detector, you can see them easily. Otherwise, just crawl back and forth, bottom to top of the screen to collect them all. If you emptied your inventory of claymores, you should be able to pick them all up. If not, you might need to blow up a few of them (which counts for the achievement too). Either walk in front of them or shoot them (with Thermal Goggles). 
 
 It is pretty easy to trigger the Sniper Wolf cutscene at the top of the screen, so be careful. 
 
@@ -842,7 +856,7 @@ It is pretty easy to trigger the Sniper Wolf cutscene at the top of the screen, 
 
 At this point, you have two options for the Sniper Wolf fight. You can grab the PSG1-T from the B1 level of the Nuke Building, or you can head back to the Armory to grab the PSG1 proper. The PSG1-T is quicker, but there is an achievement for grabbing the PSG1 and you'll be able to grab a few Dog Tags from the Canyon along the way. You can grab all of those after the torture sequence anyways, though, so it's really up to you. I'm going to write this guide assuming you go back to the Armory, and grab the three Dog Tags from the Canyon. To get to the Armory, you can either walk back through the Canyon or take the truck to the Heliport using Box 1.
 
----defeat Ocelot lethally
+---
 | Canyon    |       |
 |-----------|-------|
 | Dog Tags  | 16/27 |
@@ -914,7 +928,7 @@ Right above where Sniper Wolf was is a railing. If you look closely, you'll see 
 | Dog Tags     | 16/27 |
 | Missables    | 4     |
 
-During the Torture sequence, there are several mutually exclusive achievements, There are three different ways to escape the cell, each with their own achievement, and whether you decide to resist the torture or submit will ultimately determine the ending you get. On this Very Easy run, I would recommend you resist 5 rounds of torture and have Gray Fox come and rescue you, as the torture is easier here than on other difficulties. You can also save in between torture sessions to reset and get all four achievements, too, if you'd like!
+During the Torture sequence, there are several mutually exclusive achievements, There are three different ways to escape the cell, each with their own achievement, and whether you decide to resist the torture or submit will ultimately determine the ending you get. On this Very Easy run, I would recommend you resist 5 rounds of torture and have Gray Fox come and rescue you, as the torture is easier here than on other difficulties. There's also the optional Deepthroat achievement that is only accessible if you resist the torture. You can also save in between torture sessions to reset and get all four achievements, too, if you'd like!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485008.png">
 
@@ -1004,7 +1018,7 @@ _Find the camera on a new game file_
 
 Now that we have the L6 Card, head to the hallway in Armory South right before the room where you fought Ocelot. On the rightmost wall, there will be a spot you can blow open using C4, which leads to another hallway. In this hallway, there's an L4 and L6 room, both filled with gun cameras. Toss a chaff grenade and snipe them with your SOCOM, and you should be able to grab the Camera from the L6 room. You'll need to squeeze into a hole in the fence.
 
-Note that this achievement is kinda missable - after you beat the game, you'll have the Camera from the start, and it won't show up in this room. Remember that all of your Dog Tag runs have to be on the same file, so we really don't want to have to do another run if we can avoid it. It's best to grab the camera on your first playthrough. You have until the end of the game to do so, but this is the last time we'll be close to the Armory, so you should just grab it now.
+Note that this achievement is kinda missable - after you beat the game, you'll have the Camera from the start, and it won't show up in this room. Remember that all of your Dog Tag runs have to be on the same file, so we really don't want to have to do another run if we can avoid it. It's best to grab the camera on your first playthrough. You have until near the end of the game to do so, but this is the last time we'll be close to the Armory, so you should just grab it now.
 
 ---
 | Nuke Building | B2    |
@@ -1025,7 +1039,7 @@ _Find the Body Armor before reaching the Communications Tower_
 
 **MISSABLE**
 
-*This achievement is missable if you enter the COmmunications Tower before grabbing the Body Armor.*
+*This achievement is missable if you enter the Communications Tower before grabbing the Body Armor.*
 
 The Body Armor is located behind an L6 door in B2 of the Nuke Building. It's the southernmost door in the western room. The Body Armor is a very useful item - when equipped, it reduces the damage taken by half!
 
@@ -1106,7 +1120,7 @@ _Defeat Sniper Wolf in the Snow Field using non-lethal means_
 
 *This achievement is missable if you defeat Wolf lethally.*
 
-To find Sniper Wolf, you can either use the Thermal Goggles or the Stinger (which will show her as a target). Wolf will take cover behind trees on the far side of the field, and you won't be able to see her until she pops out. It's a good idea to try to keep track of her while she moves between them, so you don't have to find her again. When she's behind a tree, if you look closely you can see the condensation from her breath. Aim around that area, and your crosshair should be at around head level when she pops out, so go for a headshot. While moving between trees, she may crouch and fire a shot fairly quickly, so try and hit her before she does so you don't lose her. Once she goes down, **make sure** you shake her body for the Dog Tag before you leave. If it doesn't work, make sure you're grabbing her by the legs.
+To find Sniper Wolf, you can either use the Thermal Goggles or the Stinger (which will show her as a target). Wolf will take cover behind trees on the far side of the field, and you won't be able to see her until she pops out. It's a good idea to try to keep track of her while she moves between them, so you don't have to find her again. When she's behind a tree, if you look closely you can see the condensation from her breath. Aim around that area, and your crosshair should be at around head level when she pops out, so go for a headshot. While moving between trees, she may crouch and fire a shot fairly quickly, so try and hit her before she does so you don't lose her. Once she goes down, **make sure** you shake her body for the **MISSABLE** Dog Tag before you leave. If it doesn't work, make sure you're grabbing her by the legs.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485015.png">
 
@@ -1185,7 +1199,7 @@ To get this, you'll have to kill 3 of the ravens circling overhead as you ride t
 | Dog Tags  | 20/27 |
 | Missables | 2     |
 
-There are Dog Tags from soldiers in the Warehouse, but they won't show up until later. Once you defeat Raven, make sure you find his Dog Tag. It will be near his gun.
+There are Dog Tags from soldiers in the Warehouse, but they won't show up until later. Once you defeat Raven, **make sure** you find his **MISSABLE** Dog Tag! It will be near his gun.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484948.png">
 
@@ -1265,7 +1279,7 @@ Once you retrieve the PAL key, **DON'T** start entering it quite yet - first we'
 | Dog Tags  | 26/27 |
 | Missables | 0     |
 
-There are now two guards inside the Warehouse - take their Dog Tags and then go back to the Underground Base. We'll get the final Dog Tag during the boss fight with Liquid.
+There are now two guards inside the Warehouse - take their Dog Tags and then go back to the Underground Base. Don't wait for the PAL key to change shape - there's a special Twin Snakes-exclusive method we're going to use. The final Dog Tag appears during the boss fight with Liquid.
 
 ---
 | Underground Base |       |
@@ -1292,7 +1306,7 @@ First, input the room temperature PAL key. Once that's done, on the right side o
 
 ![](https://i.imgur.com/dPw2Esy.png)
 
-Flip over the railing on the left, and get ready to drop to the next floor down. Drop down using X, and mash Y to catch the next floor. Flip up, and you should see two pipes, one labeled "LIQUID NITROGEN" and one labeled "STEAM." If you shoot these, they will spray out at you and cool/warm the PAL key instantly. Flip over the railing again once you're done, and do the same thing as before to grab onto the rope before you drop onto the ground. You can drop straight to the ground, too, but you'll take some damage.
+Flip over the railing on the left, and get ready to drop to the next floor down. Drop down using X, and mash Y to catch the next floor. Flip up, and you should see two pipes, a blue one labeled "LIQUID NITROGEN" and a red one labeled "STEAM." If you shoot these, they will spray out at you and cool/warm the PAL key instantly. How convenient! Flip over the railing again once you're done, and do the same thing as before to grab onto the rope before you drop onto the ground. You can drop straight to the ground, too, but you'll take some damage.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485030.png">
 
@@ -1351,7 +1365,7 @@ In the second phase, the cockpit will be open, exposing Liquid, so you'll have t
 _Defeat Liquid Snake_
 </pre></big>
 
-Note that in order to get Liquid's Dog Tag, you'll need to knock him off Metal Gear REX. Once he grabs on to the side, it will pop out for you to collect. I'd recommend using the somersault roll when he's close to the edge. In fact, I'd recommend using the somersault roll in general. If you're lucky with your angle, it can hit multiple times and take out a good chunk of his health in one go! It might seem like it leaves you vulnerable to counterattack, but Liquid tends to miss you with his counter when you somersault past him. Otherwise, the fight's not too hard on this difficulty. If you knock him off too many times, you might get close to running out of time, but I don't think that should be a problem on Very Easy.
+Note that in order to get Liquid's **MISSABLE** Dog Tag, you'll need to knock him off Metal Gear REX. Once he grabs on to the side, it will pop out for you to collect. I'd recommend using the somersault roll when he's close to the edge. In fact, I'd recommend using the somersault roll in general. If you're lucky with your angle, it can hit multiple times and take out a good chunk of his health in one go! It might seem like it leaves you vulnerable to counterattack, but Liquid tends to miss you with his counter when you somersault past him. Otherwise, the fight's not too hard on this difficulty. If you knock him off too many times, you might get close to running out of time, but I don't think that should be a problem on Very Easy.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485034.png">
 
@@ -1415,9 +1429,9 @@ Each photo is stored directly on the memory card (taking up 3 blocks each), mean
 | Dog Tags | 0/28 |
 | Photos   | 1/40 |
 
-Our very first Ghost Photo is of the Forklift in the northwest of the Dock. 
+Our very first Ghost Photo is of the Forklift in the northeast of the Dock. 
 ![](https://i.imgur.com/5XGIX76.png)
-Note that this photo is missable, as you can't return to the Dock. It's at the very beginning of the game, though, so it's not a big deal if you miss it.
+Note that this photo is **missable**, as you can't return to the Dock. It's at the very beginning of the game, though, so it's not a big deal if you miss it.
 
 ---
 | Heliport |      |
@@ -1493,7 +1507,7 @@ There's a large rock on the east side as you enter. Go up really close to it and
 | Dog Tags      | 8/28  |
 | Photos        | 11/40 |
 
-Before you enter the room itself, head to the window on the catwalk on the right side and snap a picture:
+Before you enter the room itself, head to the window on the catwalk on the left side and snap a picture:
 ![](https://i.imgur.com/3zlcJF9.png)
 On Easy, you can still use your M9 in this building if you'd like. Use it to tranq the guards, and take a picture of the lockers on the west side (stand back a little):
 ![](https://i.imgur.com/nKB36Na.png)
@@ -1544,7 +1558,7 @@ The second is of the broken windows in front of the supercomputers on the west s
 | Dog Tags      | 12/28 |
 | Photos        | 17/40 |
 
-Remember to grab the Johnny and Meryl Dog Tags before the Psycho Mantis fight.
+**Remember to grab the MISSABLE Johnny and Meryl Dog Tags before the Psycho Mantis fight!**
 
 ---
 | Commander's Room |       |
@@ -1552,7 +1566,7 @@ Remember to grab the Johnny and Meryl Dog Tags before the Psycho Mantis fight.
 | Dog Tags         | 13/28 |
 | Photos           | 19/40 |
 
-After the Mantis fight, make sure to get his Dog Tag. There are two photos in this room. he first is of the holographic model of the Communication Towers on the west side of the room. Try to get the whole towers in the picture:
+**After the Mantis fight, make sure to get his MISSABLE Dog Tag.** There are two photos in this room. The first is of the holographic model of the Communication Towers on the west side of the room. Try to get the whole towers in the picture:
 
 ![](https://i.imgur.com/RMtTYRQ.png)
 The second is the mirror in the room, next to the bookcase:
@@ -1590,7 +1604,7 @@ Head back to grab the Dog Tags in the Canyon (and 1 new one in the Armory!)
 | Dog Tags | 17/28 |
 | Photos   | 22/40 |
 
-Starting on this difficulty, there will be a third guard in the Armory who shows up to guard the PSG-1 after Meryl is shot. If you grab the PSG-1 and leave the area, he will disappear, so don't miss him. Based on my testing, he seems to stay as long as the PSG-1 is there, though, so it's possible to come back later to get his Tag.
+Starting on this difficulty, there will be a third guard in the Armory who shows up to guard the PSG-1 after Meryl is shot. **If you grab the PSG-1 and leave the area, he will disappear, making his Dog tag MISSABLE!** Based on my testing, he seems to stay as long as the PSG-1 is there, though, so it's possible to come back later to get his Tag if you use the PSG1-T for the Sniper Wolf fight.
 
 ---
 | Underground Passage |       |
@@ -1638,7 +1652,7 @@ After that, we don't have any more photos until we reach the top of Communicatio
 | Dog Tags              | 17/28 |
 | Photos                | 27/40 |
 
-For this photo, you're going to want to stand on the platform near the broken bridge and shoot a photo of the other tower. Note that this photo is missable - after the rappelling sequence, you won't be able to get back to the roof.
+For this photo, you're going to want to stand on the platform near the broken bridge and shoot a photo of the other tower. **Note that this photo is MISSABLE - after the rappelling sequence, you won't be able to get back to this roof.**
 
 ![](https://i.imgur.com/4jaxiEJ.png)
 
@@ -1678,7 +1692,7 @@ During or after the fight with the Hind, stand on the southern platform and take
 | Dog Tags  | 18/28 |
 | Photos    | 31/40 |
 
-After defeating Sniper Wolf, shake her down for her Dog Tag and then go prone to her south so you can take a picture of her body and the door behind her:
+After defeating Sniper Wolf, **shake her down for her MISSABLE Dog Tag** and then go prone south of her body so you can take a picture of her body and the door behind her:
 
 ![](https://i.imgur.com/06Awokl.png)
 
@@ -1704,7 +1718,7 @@ Second, go to the ground floor on the northern side and grab a pic of the molten
 | Dog Tags       | 20/28 |
 | Photos         | 34/40 |
 
-One simple photo: just snap the first cargo elevator:
+One simple photo - just snap the first cargo elevator:
 
 ![](https://i.imgur.com/wA72TYd.png)
 
@@ -1714,7 +1728,7 @@ One simple photo: just snap the first cargo elevator:
 | Dog Tags  | 21/28 |
 | Photos    | 36/40 |
 
-After the Raven fight, grab his Dog Tag from near his gun. While you're there, grab a pic facing the wall with his gun slightly visible at the bottom:
+**After the Raven fight, grab his MISSABLE Dog Tag from near his gun.** While you're there, grab a pic facing the wall with his gun slightly visible at the bottom:
 
 ![](https://i.imgur.com/nzRaT8Q.png)
 Then, go north in between the second set of crates and take a picture facing south:
@@ -1772,7 +1786,7 @@ _Collect all dog tags on Easy difficulty_
 **MISSABLE**
 
 
-During the Liquid fight, remember to knock him off of REX to get his Dog Tag. Once you pick it up, the achievement should pop!
+**During the Liquid fight, remember to knock him off of REX to get his MISSABLE Dog Tag.** Once you pick it up, the achievement should pop!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485044.png">
 
@@ -1792,7 +1806,7 @@ _Exorcise all 40 ghosts in one session_
 
 *Several Ghost Photos are missable, but you can get them on subsequent playthroughs if necessary.*
 
-Once you beat the game, head to the photo gallery (under Special). When you open each photo, the menu should be colored red, and there should be a button that says "exorcise" that will remove the ghosts. Make sure you're ready to do all of them - it takes a while, and you have to do them all in one session for it to count. TO save some time, you can select "no" when it asks you if you want to keep your changes. This won't actually put the ghosts back, but it will prevent a few seconds of saving for every picture.
+Once you beat the game, head to the photo gallery (under Special). When you open each photo, the menu should be colored red, and there should be a button that says "exorcise" that will remove the ghosts. Make sure you're ready to do all of them - it takes a while, and you have to do them all in one session for it to count. To save some time, you can select "no" when it asks you if you want to keep your changes. This won't actually put the ghosts back, but it will prevent a few seconds of saving for every picture.
 
 
 
@@ -1877,12 +1891,12 @@ There are three cameras in this area, and the SOCOM is in the truck as always. I
 There are some stun grenades in the western room that might come in handy for the guard rush, but you can get through well enough with just the M9.
 
 ---
-|Tank Hangar|1F|
-|--|--|
-|Dog Tags|5/29|
-|Cameras|3/57|
+| Tank Hangar | 1F   |
+|-------------|------|
+| Dog Tags    | 5/29 |
+| Cameras     | 3/57 |
 
-Three cameras in this room too, all on the second floor. You can't get them without alerting the guard in the locked room, so I recommend just coming back after you meet the DARPA chief and you can grab the SOCOM suppressor (this is why I didn't include them in the count above). Make sure to grab the Thermal Goggles (although the door should still be open if you come back right after the DARPA chief, so you can get it at the same time as the cameras if you want).
+Three cameras in this room too, all on the second floor. You can't get them without alerting the guard in the locked room, so I recommend just coming back after you meet the DARPA Chief and you can grab the SOCOM suppressor (this is why I didn't include them in the count above). Make sure to grab the Thermal Goggles (although the door should still be open if you come back right after the DARPA chief, so you can get it at the same time as the cameras if you want).
 
 ---
 |Holding Cells|B1|
@@ -2026,7 +2040,7 @@ The fourth phase might be the easiest of them all. The Ninja will slowly walk up
 |Dog Tags|12/29|
 |Cameras|15/57|
 
-Again, remember to grab the Johnny and Meryl Dog Tags, then get ready to fight Mantis.
+**Again, remember to grab the MISSABLE Johnny and Meryl Dog Tags, then get ready to fight Mantis.**
 
 ---
 |Commander's Room||
@@ -2045,13 +2059,13 @@ _Defeat Psycho Mantis without Snake or Meryl taking damage or going prone on Nor
 
 Note that this achievement doesn't start until the fight proper starts (when Mantis shouts "Blackout!"), so you can punch Meryl to subdue her in the first part if you'd like to avoid taking damage from her shots.
 
-Once the fight itself starts, Mantis will float around and shoot orbs. Dodge them and then retaliate with the SOCOM. Try and aim for a headshot, but if you take too long in fist-person view, your view will change to Mantis'. For some reason Mantis' right leg (his right, not your right), counts as a critical hitbox as well, so you can try aiming for that if you find it easier. The Thermal Goggles will be very helpful in this phase to track where Mantis is going.
+Once the fight itself starts, Mantis will float around and shoot orbs. Dodge them and then retaliate with the SOCOM. Try and aim for a headshot, but if you take too long in first-person view, your view will change to Mantis'. For some reason Mantis' right leg (his right, not your right), counts as a critical hitbox as well, so you can try aiming for that if you find it easier. The Thermal Goggles will be very helpful in this phase to track where Mantis is going.
 
 After a few orbs, Mantis will attack with the objects in the room. At this point, I would recommend heading to a corner of the room to avoid the attacks. The northwest corner worked well for me. This should put you out of range of most of the attacks, so you can focus on aiming and landing shots on Mantis. The exception is an attack involving vases - you can either shoot them proactively, as BiggsBiggsby suggests (they're on the shelf next to the mirror on the east side), or you can crouch when they come near. Just make sure you don't go prone. if you take too long on this phase, Mantis will do another blackout, and will return to throwing orbs. This isn't a big deal, just make sure you don't get stuck in the corner when you're trying to dodge.
 
 Eventually, Mantis will possess Meryl and have her aim her gun at you. In order to subdue her without damaging her, you have to use the M9. Try to aim for the head to put her down instantly. When Mantis makes her point the gun at herself, just headshot her again. After that, Mantis will return to throwing orbs, so just dodge and shoot with the SOCOM. Once he's really low, he'll do his ultimate attack, using everything in the room to attack at once. Just head back to the corner, and line up one more headshot, and he should be done.
 
-**MAKE SURE** you remember to grab his Dog Tag after the fight!
+**MAKE SURE you remember to grab his MISSABLE Dog Tag after the fight!**
 
 ---
 After Mantis, continue the story as normal until you get to the part where Meryl is shot. I'd recommend you go back to  the Armory for the PSG-1, as that will let you take care of the cameras in the Canyon, which will be very useful for an upcoming achievement.
@@ -2070,7 +2084,7 @@ There are four cameras in the Canyon - two gun cameras near the northern door, a
 |Dog Tags|17/29|
 |Cameras|19/57|
 
-Remember to grab the Dog Tag from the guy guarding the PSG-1. Also, before you fight Wolf, make sure you're prepared for [How I Learned to Stop Worrying and Love the Bomb](https://retroachievements.org/achievement/429662). You're going to want to make sure you have plenty of stun grenades and FAMAS ammo. They will be very useful for the tower climb, and we won't have time to grab any before we get back there. You're also going to want plenty of Rations, and you're definitely going to want to take out the cameras in the Canyon to make your life easier.
+**Remember to grab the MISSABLE Dog Tag from the guy guarding the PSG-1.** Also, before you fight Wolf, make sure you're prepared for [How I Learned to Stop Worrying and Love the Bomb](https://retroachievements.org/achievement/429662). You're going to want to make sure you have plenty of stun grenades and FAMAS ammo. They will be very useful for the tower climb, and we won't have time to grab any before we get back there. You're also going to want plenty of Rations, and you're definitely going to want to take out the cameras in the Canyon to make your life easier.
 
 ---
 |Underground Passage||
@@ -2087,7 +2101,7 @@ _Defeat Sniper Wolf in the Underground Passage without missing a shot on Normal 
 
 **MISSABLE**
 
-This one's not bad if you aim deliberately You can take as much damage as you need to from Wolf's shots (assuming you have Rations), so take your time and make sure you have it lined up before you shoot.
+This one's not bad if you aim deliberately. You can take as much damage as you need to from Wolf's shots (assuming you have Rations), so take your time and make sure you have it lined up before you shoot.
 
 Pentazemin last for 30 seconds each, and if you take multiple in a row, it will stack. So, feel free to take a whole bunch as you begin the fight so it doesn't wear off right as you're about to shoot.
 
@@ -2126,7 +2140,7 @@ Once you grab Snake's gear, the clock starts ticking. Ignoring the cameras, head
 
 In the Canyon, take out the second guard to slip by easily (assuming you destroyed the cameras earlier), and head into the Nuke Building.
 
-In the Nuke building, use the Box to slip by the first guy on the ground, and then just watch out for the guy in front of the elevator. Take the elevator down to B1, and it should be a straight shot to the Communication Tower entrance. Once you get there, you can pick up the Rope if you want to, or skip it if you're going to reset.
+In the Nuke Building, use the Box to slip by the first guy on the ground, and then just watch out for the guy in front of the elevator. Take the elevator down to B1, and it should be a straight shot to the Communication Tower entrance. Once you get there, you can pick up the Rope if you want to, or skip it if you're going to reset.
 
 The climb can be a little rough, but it shouldn't be too bad if you use stun grenades liberally. Basically, once you throw a stun grenade, start cooking the next one and throw it either after a few seconds, or whenever you see some enemies. This won't be a perfect strategy, but it doesn't really need to be - as long as you get up the tower decently quick, you should have plenty of time to spare. I got through with 25 seconds left, and I had plenty of interruptions on the climb. Don't be afraid to pull out the FAMAS and start blasting if a guard is giving you too much trouble, either. It's very possible to get the [Don't Mess With Me, I'm the Stair Master!](https://retroachievements.org/achievement/400403) achievement at the same time as this one, but you can get it even more easily after you reset, so don't worry if you miss it. 
 
@@ -2201,7 +2215,7 @@ _Rappel down the wall of Communication Tower A without taking damage on Normal o
 
 **MISSABLE**
 
-This one might take a few tries. Basically, what you want to do is jump down as quickly as you can while dodging Liquid's bullets. The most consistent strategy I found was to (as you're rappelling down) veer towards the right do dodge the first round, towards the left to dodge the second round, and then you should be clear to rappel the rest of the way down. Make sure you avoid the steam, though. If you're unlucky, Liquid's third round can hit you while the screen is fading out, so make sure that you've got the achievement before continuing.
+This one might take a few tries. Basically, what you want to do is jump down as quickly as you can while dodging Liquid's bullets. The most consistent strategy I found was to (as you're rappelling down) veer towards the right to dodge the first round, towards the left to dodge the second round, and then you should be clear to rappel the rest of the way down. Make sure you avoid the steam, though. If you're unlucky, Liquid's third round can hit you while the screen is fading out, so make sure that you've got the achievement before continuing.
 
 |Connecting Bridge||
 |--|--|
@@ -2298,21 +2312,21 @@ _Defeat Sniper Wolf in the Snow Field using only the Nikita missile launcher on 
 
 This one is more tedious than difficult. You should launch the missiles crouching from behind the hill on the right side. Keep in mind that the missiles can only go up shallow inclines, so you'll have to go up the hill on the left or right side of the screen to get the missile over to Wolf's side. Finding Wolf can be a little difficult. Usually she will be somewhere on the opposite side (the northwest), but you can use the "ENEMY"  indication on the Nikita to narrow it down. The Nikita has no splash damage to speak of (at least in this case), so you'll have to score a direct hit on Wolf for it to count. Also note that each missile has only a certain amount of fuel, so you're probably going to want to go fast across the battlefield and try to only turn when you need to target Wolf.
 
-Once you defeat Wolf, make sure to get her Dog Tag, and get ready to explore the Snowfield for a few cameras. There are seven cameras in this area: one in the northwest room (with the Box 3), two in the west room, two in the east room, and two in the hallway to the Blast Furnace. Also, while you're here, grab some claymores (they're on the ground, so don't get blown up( from the northeast room for the Raven fight.
+**Once you defeat Wolf, make sure to get her MISSABLE Dog Tag,** and get ready to explore the Snowfield for a few cameras. There are seven cameras in this area: one in the northwest room (with the Box 3), two in the west room, two in the east room, and two in the hallway to the Blast Furnace. Also, while you're here, grab some claymores (they're on the ground, so don't get blown up) from the northeast room for the Raven fight.
 
 ---
-|Blast Furnace||
-|--|--|
-|Dog Tags|20/29|
-|Cameras|50/57|
+| Blast Furnace |       |
+|---------------|-------|
+| Dog Tags      | 20/29 |
+| Cameras       | 50/57 |
 
 The Blast Furnace has two Dog Tags and two cameras. The cameras are located on the floor below, in the area a little west of where you start. You can shoot the northwestern one from the bridge by standing on your tiptoes (L+R in first-person), and you can shoot the southeastern one by going to the west end of the bridge and leaning right (it requires some finagling). Alternatively, you can go to the platform itself by either dropping off of the bridge (causes damage) or going through the steam maze south of the Cargo Elevator entrance.
 
 ---
-|Cargo Elevator||
-|--|--|
-|Dog Tags|20/29|
-|Cameras|51/57|
+| Cargo Elevator |       |
+|----------------|-------|
+| Dog Tags       | 20/29 |
+| Cameras        | 51/57 |
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/484975.png">
 
@@ -2364,7 +2378,7 @@ _Defeat Vulcan Raven using only guns and without using rations on Normal or high
 Thankfully, this one's very easy due to a [speedrun strategy](https://youtu.be/VB9Rh7gSivY?t=2690) that lets you kill Raven with minimal risk. Note that Raven behaves differently on different difficulties. The easiest way to set this up on Normal is to go to the right end of the second row to the bottom. Raven should be almost at the end of this row, so shoot to draw his attention (if he didn't see you already), and then headshot him down as best as you can.
 
 
-**Make sure** to grab Raven's Dog Tag after you defeat him.
+**Make sure to grab Raven's MISSABLE Dog Tag after you defeat him!**
 
 ---
 |Warehouse North||
@@ -2427,7 +2441,7 @@ _Collect all dog tags on Normal difficulty_
 
 **MISSABLE**
 
-This one's a little tougher. First of all, make sure that you grab the Dog Tag by knocking Liquid off at least once during the fight.
+This one's a little tougher. First of all, **make sure that you grab the MISSABLE Dog Tag by knocking Liquid off at least once during the fight.**
 
 Again, there's a more detailed strategy in the [Boss Survival section](#liquid-snake). Liquid is a little less aggressive on Normal than he is on Extreme, but the basic strategy remains the same - use the roll attack during the first phase, and be a little more aggressive with PPK combos during the second phase to prevent Liquid from using his tackle attack. The time limit isn't too tight, but you might need to watch out if you're knocking him (or yourself) off of the edge too much.
 
@@ -2463,7 +2477,7 @@ Liquid doesn't have a "health bar" per se, but you do need to hit him a certain 
 
 During the second phase (when Liquid is running into you from behind), aim just a little bit higher to account for the jeep lurching back. During the fourth phase (when Liquid is to your right on the other side of the pillars), lead him just a tiny bit. Otherwise, just keep your gun trained on Liquid as best as you can to try and damage him before he can get a shot off.
 
-Bleed damage also seems to count for the achievement, so if you're bleeding beforehand, or you start bleeding after Liquid hits you, use a Ration to heal yourself up before it ticks again.
+Bleed damage also seems to count as an instance of taking damage for the achievement, so if you're bleeding beforehand, or you start bleeding after Liquid hits you, use a Ration to heal yourself up before it ticks again.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485045.png">
 
@@ -2614,7 +2628,7 @@ You can equip your weapons to increase your melee damage if you'd like.
 |--|--|
 |Dog Tags|13/33|
 
-**MAKE SURE** you grab the Johnny and Meryl Dog Tags even if you're not going for the other ones!
+**MAKE SURE you grab the MISSABLE Johnny and Meryl Dog Tags even if you're not going for the other ones!**
 
 ---
 |Commander's Room||
@@ -2623,7 +2637,7 @@ You can equip your weapons to increase your melee damage if you'd like.
 
 For Mantis, just aim for headshots (or right leg shots) with the SOCOM. You can dodge the furniture attacks easily by going prone.
 
-**MAKE SURE** to grab Mantis' Dog Tag after you defeat him!
+**MAKE SURE to grab Mantis' MISSABLE Dog Tag after you defeat him!**
 
 ---
 | Underground Passage |       |
@@ -2672,7 +2686,7 @@ Melee the guys in the elevator - shouldn't be too hard.
 
 For Sniper Wolf, again just take your time and go for headshots. If you run out of PSG1-T ammo, you can just park yourself on top of the box on the left side.
 
-**MAKE SURE** you get her Dog Tag after the battle.
+**MAKE SURE you get her MISSABLE Dog Tag after the battle!**
 
 My third save was after this battle, upon entering the Blast Furnace.
 
@@ -2697,7 +2711,7 @@ You can melee the elevator guys without too much trouble, especially with Ration
 
 Using the sniper strat (see Normal/[Boss Survival](#vulcan-raven)) is probably the best way to take Raven down. Make sure you keep your Rations equipped, though.
 
-**MAKE SURE** to grab his Dog Tag after the fight.
+**MAKE SURE to grab his MISSABLE Dog Tag after the fight!
 
 ---
 | Warehouse North |       |
@@ -2732,7 +2746,7 @@ The Liquid fight may be a little rough, especially if you haven't saved. See [Bo
 |--------------|-------|
 | Dog Tags     | 33/33 |
 
-Grab the Rations from below the stairs and the jeep on the right, and keep them equipped. The shots from the mounted gun don't seem to count towards your shot total (as far as i can tell, anyways). So, play this part as you see fit, and the achievements should be yours!
+Grab the Rations from below the stairs and the jeep on the right, and keep them equipped. The shots from the mounted gun don't seem to count towards your shot total (as far as I can tell, anyways). So, play this part as you see fit, and the achievements should be yours!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485046.png">
 
@@ -2755,7 +2769,7 @@ _Complete the game without using a continue and no more than 5 saves on Normal o
 _Complete the game firing no more than 400 shots on Normal or higher difficulty_
 </pre></big>
 
-After you reach the codename screen, **make sure you say NO** when the game asks you to save if you still have Dog Tags to get. Reload your save from before the PAL code, and go ahead and round up all the Dog Tags you're missing. Make sure you get the Dog Tag from Liquid during his fight!
+After you reach the codename screen, **make sure you say NO** when the game asks you to save if you still have Dog Tags to get. Reload your save from before the PAL code, and go ahead and round up all the Dog Tags you're missing. **Make sure you get the Dog Tag from Liquid during his fight!**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485037.png">
 
@@ -2804,7 +2818,7 @@ If you haven't already, you might want to try Boss Survival. It's very tough (pr
 
 We'll also get through the game without using a Ration, which goes pretty hand-in-hand with not taking too much damage. Twin Snakes is pretty generous with healing you after bosses, so we hopefully won't have too much trouble with this.
 
-Why do all this on Extreme difficulty, then? Well, my thinking was that it was the least worst option if you're trying to do only six runs. For one, you'll have to get through Extreme using one Ration or fewer for Big Boss rank anyways, so it's probably good practice for that run to try and limit your damage as much as you can anyways. Second, the Extreme achievements (detailed below) are significantly easier if you are able to use continues, meaning that the low saves run is better suited for Hard. Finally, having Game Over if Discovered on (which I recommend) will eliminate the damage you take during stealth segments, as the game will end instantly instead of giving the guard a chance to shoot at you first. As I've said before, though, this guide is designed to make your life easier, not harder. So if you're really having trouble getting through Extreme with low damage, it might be worth just doing another Normal run instead. It's truly up to you.
+Why do all this on Extreme difficulty, then? Well, my thinking was that it was the least worst option if you're trying to do only six runs. For one, you'll have to get through Extreme using one Ration or fewer for Big Boss rank anyways, so it's probably good practice for that run to try and limit your damage as much as you can. Second, the Extreme achievements (detailed below) are significantly easier if you are able to use continues, meaning that the low saves run is better suited for Hard. Finally, having Game Over if Discovered on (which I recommend) will eliminate the damage you take during stealth segments, as the game will end instantly instead of giving the guard a chance to shoot at you first. As I've said before, though, this guide is designed to make your life easier, not harder. So if you're really having trouble getting through Extreme with low damage, it might be worth just doing another Normal run instead. It's truly up to you.
 
 Obviously, I would recommend saving very frequently so you can retry certain parts if you take damage. Take things slow, and be deliberate. Take out gun cameras when you can, and don't damage yourself by hang-dropping from high places. We don't have too much damage to spare, so if you end up taking any extra damage, I would recommend just resetting. **ALSO NOTE** that if you continue from a Game Over, you will keep any damage you've taken! To avoid this, either reset the emulator, or press Exit on the Game Over screen.
 
@@ -2944,7 +2958,7 @@ The Ninja can be taken down damageless much more easily by following my [Boss Su
 |---------------|-------|
 | Dog Tags      | 14/37 |
 
-Once you get back to B1, tranq Meryl with the M9 for the Johnny Sasaki Dog Tag, and then tranq her after the cutscene for the Meryl Dog Tag. To avoid the damage from her punch, do it close to the Commander's Room door so you can run into the loading zone before she can get you.
+**Once you get back to B1, tranq Meryl with the M9 for the Johnny Sasaki Dog Tag, and then tranq her after the cutscene for the Meryl Dog Tag.** To avoid the damage from her punch, do it close to the Commander's Room door so you can run into the loading zone before she can get you.
 
 If you didn't grab the Box 1, grab the Box 2 after Meryl changes - it will be useful for stealth.
 
@@ -2955,7 +2969,7 @@ If you didn't grab the Box 1, grab the Box 2 after Meryl changes - it will be us
 
 Mantis is pretty easy to take down damageless. See [Boss Survival](#psycho-mantis) for more details. Make sure you take Meryl down quickly when she's aiming at you - I would recommend just punching her until she goes down. You can also use the Thermal Goggles to make tracking Mantis and dodging his orbs a little easier.
 
-Once Mantis is down, as always, **MAKE SURE** you grab his Dog Tag before you move on.
+Once Mantis is down, as always, **MAKE SURE you grab his MISSABLE Dog Tag before you move on!**
 
 ---
 | Caves    |       |
@@ -3001,14 +3015,14 @@ Once you get back to the Underground Passage, the achievement will pop! If you n
 |----------|-------|
 | Dog Tags | 19/37 |
 
-Now that we can shoot people (and cameras), getting these Dog Tags should be a breeze! I would definitely take out all the cameras in the Canyon, as that will make our next Extreme achievement easier.
+Now that we can shoot people (and cameras), getting these Dog Tags should be a breeze! I would definitely recommend you take out all the cameras in the Canyon, as that will make our next Extreme achievement easier.
 
 ---
 | Armory   |       |
 |----------|-------|
 | Dog Tags | 20/37 |
 
-Make sure you grab the PSG-1 guard's Dog Tag.
+**Make sure you grab the PSG-1 guard's MISSABLE Dog Tag!**
 
 ---
 | Underground Passage |       |
@@ -3090,7 +3104,7 @@ At the bottom, watch out for the cameras in the hallway heading to the Snowfield
 |-----------|-------|
 | Dog Tags  | 21/37 |
 
-Sniper Wolf 2 is pretty easy to minimize damage on - just keep up the pressure and take shots at her while she's running, and she shouldn't get too many chances to fire at you. See [Boss Survival](#sniper-wolf-2) for more details. As always, **make sure** you get her Dog Tag after the fight.
+Sniper Wolf 2 is pretty easy to minimize damage on - just keep up the pressure and take shots at her while she's running, and she shouldn't get too many chances to fire at you. See [Boss Survival](#sniper-wolf-2) for more details. As always, **make sure you get her MISSABLE Dog Tag after the fight!**
 
 Make sure you have a decent amount of sniper ammo for Raven. If you need some more, there's a room on the east side of the Snowfield that has some. Watch out for the gun cameras on the way to the Blast Furnace.
 
@@ -3115,7 +3129,7 @@ Watch out for the gun camera in between the two elevators.
 |-----------|-------|
 | Dog Tags  | 26/37 |
 
-Using the [Boss Survival](#vulcan-raven) strategy, you can get through Raven damageless. You start at a different spot in Extreme compared to Boss Survival, but if you head to the bottom left corner you should be able to execute the strategy. As long as you interrupt him moving forward a few times, you shouldn't take any damage (but I would keep the Body Armor on just in case). You can also place a claymore facing south of where you start to tack on a little bit of extra damage. As always, **make sure** you grab Raven's Dog tag before you move on.
+Using the [Boss Survival](#vulcan-raven) strategy, you can get through Raven damageless. You start at a different spot in Extreme compared to Boss Survival, but if you head to the bottom left corner you should be able to execute the strategy. As long as you interrupt him moving forward a few times, you shouldn't take any damage (but I would keep the Body Armor on just in case). You can also place a claymore facing south of where you start to tack on a little bit of extra damage. As always, **make sure you grab Raven's MISSABLE Dog tag before you move on!**
 
 ---
 | Warehouse North |       |
