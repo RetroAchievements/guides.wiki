@@ -47,7 +47,7 @@ Guide by Paradise1
       * [Liquid Snake](#liquid-snake)
 * [Acknowledgements](#acknowledgements)
 
-</summary>
+</details>
 
 # 2) Introduction
 
