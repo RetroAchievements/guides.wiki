@@ -57,7 +57,7 @@ List of WIP Guides (Alphabetical, ordered by console and company)
 |Gregory Horror Show|[Heavy WIP]((WIP)-Gregory-Horror-Show-(PlayStation-2))|[19128](https://retroachievements.org/game/19128)
 |Harry Potter and the Chamber of Secrets|[Heavy WIP]((WIP)-Harry-Potter-and-the-Chamber-of-Secrets)|[20721](https://retroachievements.org/game/20721)
 |Incredible Hulk, The: Ultimate Destruction|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-The-Incredible-Hulk:-Ultimate-Destruction)|[19198](https://retroachievements.org/game/19198)
-|Yakuza|[WIP]((WIP)-Yakuza-(PlayStation-2))|[19035](https://retroachievements.org/game/19035)
+
 
 ## Sega
 
