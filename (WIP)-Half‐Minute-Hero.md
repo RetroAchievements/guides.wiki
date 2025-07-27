@@ -197,147 +197,147 @@ _Complete the monsters collection in the Goddess Room_
 | Mantis | Quest 03: Caves and Forests (forest area) |
 | Green Turtle | Quest 15: Flowers in the Dusk (grassland area) |
 | Evil Flower | Quest 15: Flowers in the Dusk (grassland area) |
-| Goshawk | Quest 11: (grassland area near second town) |
-| Goblin | Quest 19: (near southeastern town) | 
-| Rabid Deer | Quest 20: (near town) | 
-| Killer Wolf | Quest 20: (near cave) | 
-| Baby Rhino | Quest 20: (near cave) | 
-| Big Jelly | Quest 25: (grassland area) |
-| Goblin Boss | Quest 25: (grassland area) |
-| Tiny Wyvern | Quest 14: (southeastern cave) |
-| Speed Moa | Quest 27: (grassland area) |
-| Nozuchi | Quest 27: (grassland area) | 
-| Adult Rhino | Quest 30: (northwestern grassland area) |
-| Giant Moa | Quest 06: (southeastern grassland area) |
-| Dash Dragon | Quest 13: (grassland area or southwestern cave at 20 seconds or less) | 
-| Dancing Cactus | Quest 06: (beach area) | 
-| Frill Lizard | Quest 06: (western beach area) | 
-| Melon Roller | Quest 07: (desert area left of second town) | 
-| Scorpion | Quest 07: (desert area left of second town) | 
-| Rattlesnake | Quest 21: (near Evil Lord castle) | 
-| Vulture | Quest 21: (near Evil Lord castle) | 
-| Antlion | Quest 21: (near Evil Lord castle) | 
-| Big Lizard | Quest 25: (forest area) | 
-| Sandman | Quest 29: (beach area) | 
-| Basilisk | Quest 28: (desert area) | 
-| Desert Bone | Quest 30: (southwestern desert area) | 
+| Goshawk | Quest 11: Road to Land or Sea (grassland area near second town) |
+| Goblin | Quest 19: Great Plains (near southeastern town) | 
+| Rabid Deer | Quest 20: Floodgate Panic (near town) | 
+| Killer Wolf | Quest 20: Floodgate Panic (near cave) | 
+| Baby Rhino | Quest 20: Floodgate Panic (near cave) | 
+| Big Jelly | Quest 25: Isolated Castle (grassland area) |
+| Goblin Boss | Quest 25: Isolated Castle (grassland area) |
+| Tiny Wyvern | Quest 14: Tiny Sailing Trip (southeastern cave) |
+| Speed Moa | Quest 27: Farewell Bandit Trio (grassland area) |
+| Nozuchi | Quest 27: Farewell Bandit Trio (grassland area) | 
+| Adult Rhino | Quest 30: Last Battle (northwestern grassland area) |
+| Giant Moa | Quest 06: Courage Mountain (southeastern grassland area) |
+| Dash Dragon | Quest 13: Dragon Island (grassland area or southwestern cave at 20 seconds or less) | 
+| Dancing Cactus | Quest 06: Castle over the Sea (beach area) | 
+| Frill Lizard | Quest 06: Castle over the Sea (western beach area) | 
+| Melon Roller | Quest 07: Infinite Desert (desert area left of second town) | 
+| Scorpion | Quest 07: Infinite Desert (desert area left of second town) | 
+| Rattlesnake | Quest 21: Giant Evil Lord (near Evil Lord castle) | 
+| Vulture | Quest 21: Giant Evil Lord (near Evil Lord castle) | 
+| Antlion | Quest 21: Giant Evil Lord (near Evil Lord castle) | 
+| Big Lizard | Quest 25: Isolated Castle (forest area) | 
+| Sandman | Quest 29: Cursed Hero (beach area) | 
+| Basilisk | Quest 28: Infinite Weapon Lord (desert area) | 
+| Desert Bone | Quest 30: Last Battle (southwestern desert area) | 
 | Big Scorpion | Hero 3 (western desert area) | 
-| Monster Bird | Quest 07: (dead tree in southwest) |
+| Monster Bird | Quest 07: Infinite Desert (dead tree in southwest) |
 | Sandeater | Hero 300 (western hole on third continent) |
-| Giant Mummy | Quest 14: (examine a wrong monument) | 
-| Yellow Jelly | Quest 08: (wasteland area near town) | 
-| Dried Grass | Quest 08: (wasteland area near town) | 
-| Wild Frill | Quest 08: (across the southern bridge) | 
-| Earth Crab | Quest 08: (across the southern bridge) | 
-| Black Kite | Quest 10: (near Evil Lord castle) | 
-| Coyote | Quest 10: (near Evil Lord castle) | 
-| Griffin | Quest 26: (near northwestern town) | 
-| Mudman | Quest 23: (near northern town) | 
-| Troll | Quest 30: (central area) | 
-| Mudman King | Quest 13: (atop the southwestern tower) | 
-| Manticore | Quest 26: (southeastern cave) | 
-| Poison Grub | Quest 15: (swamp area) | 
-| Venom Turtle | Quest 09: (forest area) | 
-| Poison Jelly | Quest 09: (near southwestern bridge) | 
-| Purple Snake | Quest 24: (swamp area) | 
-| Poison Moth | Quest 15: (swamp area) | 
-| Big Poison | Quest 24: (swamp area) | 
-| Poison Lizzy | Quest 24: (swamp area) | 
+| Giant Mummy | Quest 14: Mummy Desert (examine a wrong monument) | 
+| Yellow Jelly | Quest 08: Village in Danger (wasteland area near town) | 
+| Dried Grass | Quest 08: Village in Danger (wasteland area near town) | 
+| Wild Frill | Quest 08: Village in Danger (across the southern bridge) | 
+| Earth Crab | Quest 08: Village in Danger (across the southern bridge) | 
+| Black Kite | Quest 10: Bandit Valley (near Evil Lord castle) | 
+| Coyote | Quest 10: Bandit Valley (near Evil Lord castle) | 
+| Griffin | Quest 26: Grand Wings (near northwestern town) | 
+| Mudman | Quest 23: Golem Valey (near northern town) | 
+| Troll | Quest 30: Last Battle (central area) | 
+| Mudman King | Quest 13: Cleric and the Devil (atop the southwestern tower) | 
+| Manticore | Quest 26: Grand Wings (southeastern cave) | 
+| Poison Grub | Quest 15: Flower in the Dusk (swamp area) | 
+| Venom Turtle | Quest 09: Beautiful Evil Lord (forest area) | 
+| Poison Jelly | Quest 09: Beautiful Evil Lord (near southwestern bridge) | 
+| Purple Snake | Quest 24: Swamp and Witch (swamp area) | 
+| Poison Moth | Quest 15: Flower in the Dusk (swamp area) | 
+| Big Poison | Quest 24: Swamp and Witch (swamp area) | 
+| Poison Lizzy | Quest 24: Swamp and Witch (swamp area) | 
 | Shield Bug | Hero 300 (fourth continent) | 
-| Big Centipedey | Quest 30: (central area) |
-| Poison Golem | Quest 30: (darkness area) | 
-| Frosty | Quest 17: (snowy area) |
-| Spiky Jelly | Quest 17: (snowy area) | 
-| Peggy | Quest 16: (snowy area) | 
-| Snow Wolf | Quest 16: (snowy area near Evil Lord castle) | 
-| Walrus | Quest 16: (snowy area) | 
-| Big Frosty | Quest 16: (snowy area near Evil Lord castle) | 
-| Leopard Warrior | Quest 17: (near Evil Lord castle) | 
-| Yeti | Quest 17: (near Evil Lord castle) | 
-| Polar Bearer | Quest 17: (near Evil Lord castle) | 
-| Big Mammoth | Quest 17: (grassland area after avalanche) | 
-| Maneater | Quest 04: (forest area) | 
-| Bumblebee | Quest 03: (during Evil Lord fight) | 
+| Big Centipedey | Quest 30: Last Battle (central area) |
+| Poison Golem | Quest 30: Last Battle (static monster before Evil Lord castle) | 
+| Frosty | Quest 17: Avalanche Pass (snowy area) |
+| Spiky Jelly | Quest 17: Avalanche Pass (snowy area) | 
+| Peggy | Quest 16: To the Snowy Country (snowy area) | 
+| Snow Wolf | Quest 16: To the Snowy Country (snowy area near Evil Lord castle) | 
+| Walrus | Quest 16: To the Snowy Country (snowy area) | 
+| Big Frosty | Quest 16: To the Snowy Country (snowy area near Evil Lord castle) | 
+| Leopard Warrior | Quest 17: Avalanche Pass (near Evil Lord castle) | 
+| Yeti | Quest 17: Avalanche Pass (near Evil Lord castle) | 
+| Polar Bearer | Quest 17: Avalanche Pass (near Evil Lord castle) | 
+| Big Mammoth | Quest 17: Avalanche Pass (grassland area after avalanche) | 
+| Maneater | Quest 04: Fire Starter (forest area) | 
+| Bumblebee | Quest 03: Caves and Forests (during Evil Lord fight) | 
 | Spider | Quest 02: Continental Bridge |
-| Caterpillar | Quest 09: (forest area) | 
-| Demon Fungus | Quest 05: (forest area after first bridge) | 
-| Berserk Boar | Quest 05: (forest area after first bridge) | 
-| Rafflesia | Quest 24: (forest area) | 
-| Forest Wolf | Quest 24: (forest area) | 
-| Killer Bear | Quest 25: (forest area) |
-| Lizardman | Quest 14: (forest area) | 
-| Lizard Leader | Quest 14: (during Evil Lord fight) | 
+| Caterpillar | Quest 09: Beautiful Evil Lord (forest area) | 
+| Demon Fungus | Quest 05: Through the Forest (forest area after first bridge) | 
+| Berserk Boar | Quest 05: Through the Forest (forest area after first bridge) | 
+| Rafflesia | Quest 24: Swamp and Witch (forest area) | 
+| Forest Wolf | Quest 24: Swamp and Witch (forest area) | 
+| Killer Bear | Quest 25: Isolated Castle (forest area) |
+| Lizardman | Quest 14: Lizardman Nation (forest area) | 
+| Lizard Leader | Quest 14: Lizardman Nation (during Evil Lord fight) | 
 | Cat Snake | Quest 21: (southeastern forest area) | 
-| Sabertooth Tiger | Quest 29: (swamp area) | 
-| Wood Golem | Quest 23: (northernmost crater after recruiting Slowpoke) |
-| Rhino Beetle | Quest 11: (Danger! area west of southern town) | 
+| Sabertooth Tiger | Quest 29: Cursed Hero (swamp area) | 
+| Wood Golem | Quest 23: Golem Valley (northernmost crater after recruiting Slowpoke) |
+| Rhino Beetle | Quest 11: Road to Land or Sea (Danger! area west of southern town) | 
 | Hermit Crabby | Quest 02: Continental Bridge | 
 | Seaweed | Quest 02: Continental Bridge | 
-| Rolling Urchie | Quest 13: (beach area) | 
-| Sea Turtle | Quest 06: (shallows area) | 
-| Big Crab | Quest 08: | 
-| Sea Snake | Quest 12: ??? | 
-| Big Starfish | Quest 11: (near Evil Lord castle) | 
-| Sea Iguana | Quest 25: (cave above eastern town) | 
-| Big Seaweed | Quest 25: (cave above western town) | 
-| Big Urchie | Quest 15: (near Evil Lord castle) | 
-| Pink Pelican | Quest 29: (southern grassland area) | 
-| Demon Seal | Quest 05: (cave during first 10 seconds) | 
-| Evil Lobster | Quest 13: (during Evil Lord fight) | 
-| Demon Crab | Quest 25: (static enemy in northwest) | 
-| Beacheater | Quest 12: (western island) | 
-| Jellyfish | Quest 05: (cave during middle 10 seconds) | 
-| Ocean Piranha | Quest 05: (near Evil Lord castle) | 
-| Devil Coral | Quest 05: (near Evil Lord castle) | 
-| Big Pelican | Quest 15: (near Evil Lord castle) | 
-| Swordfish | Quest 27: (ocean north of Evil Lord castle) | 
-| Big Bite | Quest 27: (ocean north of Evil Lord castle) |
-| Demon Spawn | Quest 28: (ocean near eastern town) | 
-| Kraken | Quest 14: (ocean on the way to Evil Lord castle - board ship with about 18 seconds remaining) | 
-| Megalodon | Quest 28: (northeastern shallows area) | 
-| Sea Serpent | Quest 14: (ocean area) | 
-| Fishman Soldier | Quest 13: | 
-| Pirate | Quest 15: (near Evil Lord castle) | 
-| Fishman Boss | Quest 13: (forest area) | 
-| Evil Pelican | Quest 06: (southern part of island just before Evil Lord castle) | 
-| Captain Fish | Quest 13: (cave area) | 
-| Winged Demon | Quest 26: (near northwestern town) | 
-| Grindy | Quest 07: (monochrome areas) | 
-| Urvogel | Quest 07: (northern monochrome area) |
-| Memory Sun | Quest 07: (monochrome area near Evil Lord castle) |
-| Flessberg | Quest 27: (atop the tower) | 
-| Pebble Boy | Quest 06: (volcano area) | 
-| Magma Jelly | Quest 06: (volcano area) | 
-| Bandit | Quest 10: (west of first town) | 
-| Fire Lizard | Quest 06: (near the arrow sign) | 
-| Fireballus | Quest 22: | 
-| Rock Man | Quest 16: (southeastern cave) | 
-| Lava Djinn | Quest 22: (near second town) | 
+| Rolling Urchie | Quest 13: Dragon Island (beach area) | 
+| Sea Turtle | Quest 06: Castle over the Sea (shallows area) | 
+| Big Crab | Quest 08: Change the Current | 
+| Sea Snake | Quest 12: Past the Ocean | 
+| Big Starfish | Quest 11: Road to Land or Sea (near Evil Lord castle) | 
+| Sea Iguana | Quest 25: Isolated Castle (cave above eastern town) | 
+| Big Seaweed | Quest 25: Isolated Castle (cave above western town) | 
+| Big Urchie | Quest 15: Treasure Island (near Evil Lord castle) | 
+| Pink Pelican | Quest 29: Cursed Hero (southern grassland area) | 
+| Demon Seal | Quest 05: Through the Cave (cave during first 10 seconds) | 
+| Evil Lobster | Quest 13: Battle Ocean (during Evil Lord fight) | 
+| Demon Crab | Quest 25: Isolated Castle (static enemy in northwest) | 
+| Beacheater | Quest 12: Past the Ocean (western island) | 
+| Jellyfish | Quest 05: Through the Cave (cave during middle 10 seconds) | 
+| Ocean Piranha | Quest 05: Through the Cave (near Evil Lord castle) | 
+| Devil Coral | Quest 05: Through the Cave (near Evil Lord castle) | 
+| Big Pelican | Quest 15: Treasure Island (near Evil Lord castle) | 
+| Swordfish | Quest 27: Farewell Bandit Trio (ocean north of Evil Lord castle) | 
+| Big Bite | Quest 27: Farewell Bandit Trio (ocean north of Evil Lord castle) |
+| Demon Spawn | Quest 28: Infinite Weapon Lord (ocean near eastern town) | 
+| Kraken | Quest 14: Tiny Sailing Trip (ocean on the way to Evil Lord castle - board ship with about 18 seconds remaining) | 
+| Megalodon | Quest 28: Infinite Weapon Lord (northeastern shallows area) | 
+| Sea Serpent | Quest 14: Lizardman Nation (ocean area) | 
+| Fishman Soldier | Quest 13: Battle Ocean | 
+| Pirate | Quest 15: Treasure Island (near Evil Lord castle) | 
+| Fishman Boss | Quest 13: Battle Ocean (forest area) | 
+| Evil Pelican | Quest 06: Castle Over the Sea (southern part of island just before Evil Lord castle) | 
+| Captain Fish | Quest 13: Battle Ocean (cave area) | 
+| Winged Demon | Quest 26: Grand Wings (near northwestern town) | 
+| Grindy | Quest 07: Good Ol' Days (monochrome areas) | 
+| Urvogel | Quest 07: Good Ol' Days (northern monochrome area) |
+| Memory Sun | Quest 07: Good Ol' Days (monochrome area near Evil Lord castle) |
+| Flessberg | Quest 27: Farewell Bandit Trio (atop the tower) | 
+| Pebble Boy | Quest 06: Courage Mountain (volcano area) | 
+| Magma Jelly | Quest 06: Courage Mountain (volcano area) | 
+| Bandit | Quest 10: Bandit Valley (west of first town) | 
+| Fire Lizard | Quest 06: Courage Mountain (near the arrow sign) | 
+| Fireballus | Quest 22: Fire Mountain | 
+| Rock Man | Quest 16: Bust the Wall (southeastern cave) | 
+| Lava Djinn | Quest 22: Fire Mountain (near second town) | 
 | Hammer Troll | Hero 3 (southwestern desert) | 
-| Gas Demon | Quest 10: (Danger! area to the west) | 
-| Volcanosaur | Quest 28: (northwestern cave) | 
-| Fire Demon | Quest 06: (at the end of the trial) | 
-| Jumping Rat | Quest 05: (western forest after second bridge) | 
-| Bat | Quest 14: (grassland area) | 
-| Zombie | Quest 14: (desert area) | 
-| Ghost | Quest 14: (desert area) | 
-| Skeleton | Quest 15: (near Evil Lord castle) | 
-| Bone Beast | Quest 27: (forest area) | 
-| Skull Knight | Quest 30: (tower) | 
-| Wraith | Quest 14: ??? | 
-| Skull Dragon | Quest 14: ??? | 
-| Jump Squeak | Quest 14: (desert area) | 
+| Gas Demon | Quest 10: Bandit Valley (Danger! area to the west) | 
+| Volcanosaur | Quest 28: Infinite Weapon Lord (northwestern cave) | 
+| Fire Demon | Quest 06: Courage Mountain (at the end of the trial) | 
+| Jumping Rat | Quest 05: Through the Forest (western forest after second bridge) | 
+| Bat | Quest 14: Lord's Counterattack (grassland area) | 
+| Zombie | Quest 14: Lord's Counterattack (desert area) | 
+| Ghost | Quest 14: Lord's Counterattack (desert area) | 
+| Skeleton | Quest 15: Twin Valley (near Evil Lord castle) | 
+| Bone Beast | Quest 27: Farewell Bandit Trio (forest area) | 
+| Skull Knight | Quest 30: Last Battle (tower) | 
+| Wraith | Quest 14: Lord's Counterattack | 
+| Skull Dragon | Quest 14: Lord's Counterattack | 
+| Jump Squeak | Quest 14: Lord's Counterattack (desert area) | 
 | Cave Bat | Quest 02: Continental Bridge (cave area) | 
-| Cave Spider | Quest 08: (cave area) | 
+| Cave Spider | Quest 08: Village in Danger (cave area) | 
 | Mole | Quest 03: Caves and Forests (cave area) | 
-| Cave Centipede | Quest 16: (cave area) | 
-| Cave Scorpion | Quest 16: (cave area) | 
-| Cave Goblin | Quest 16: (southwestern cave) | 
-| MicMic | Quest 24: (cave area) | 
-| Big Mole | Quest 22: (northwestern cave) | 
-| Evil Soldier 2 | Quest 16: (cave area) | 
-| Evil Soldier 1 | Quest 14: (northeastern cave) | 
-| Evil Sergeant | Quest 19: (cannon encounter) | 
+| Cave Centipede | Quest 16: To the Snowy Country (cave area) | 
+| Cave Scorpion | Quest 16: To the Snowy Country (cave area) | 
+| Cave Goblin | Quest 16: Bust the Wall (southwestern cave) | 
+| MicMic | Quest 24: Treasure Land (cave area) | 
+| Big Mole | Quest 22: Fire Mountain (northwestern cave) | 
+| Evil Soldier 2 | Quest 16: To the Snowy Country (cave area) | 
+| Evil Soldier 1 | Quest 14: Tiny Boat Trip (northeastern cave) | 
+| Evil Sergeant | Quest 19: Great Plains (cannon encounter) | 
 | Guardian | Quest 09: Beautiful Evil Lord (during Evil Lord fight) | 
 | Grass Fiend | Quest 01: Hero's Departure |
 | Red Snake | Quest 07: Infinite Desert (during Evil Lord fight) | 
@@ -392,6 +392,8 @@ _Complete the monsters collection in the Goddess Room_
 | Dragon Hell | Hero 300 (magic circle before final battle - accessible if your average Princess 30 rank is "♪Legendary")
 | Bullwood Hell | Hero 300 (magic circle before final battle - accessible if your average Knight 30 rank is "★Great Knight")
 
+<br><br>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265887.png">
 
 <big><pre>
@@ -399,6 +401,9 @@ _Complete the monsters collection in the Goddess Room_
 _Complete the Evil Lord collection in the Goddess Room_
 </pre></big>
 
+This section of the Goddess Room lists all of the Evil Lords defeated during the Hero 30 mode. You will necessarily fill this out as you complete other achievements. The one you might miss for a while is the Evil Lord in Quest 25: Another Goddess - that quest can't be properly completed until you defeat 108 Evil Lords on that same game file. Work on filling out other Goddess Room lists and attaining target times / Wonderful Hero ranks and this quest will open up eventually.
+
+<br><br>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265888.png">
 
@@ -406,3 +411,5 @@ _Complete the Evil Lord collection in the Goddess Room_
 [The Envy of All (50)](https://retroachievements.org/achievement/239176)
 _Complete the art collection in the Goddess Room_
 </pre></big>
+
+This will also naturally fill out as you finish other achievements. The artwork at the very bottom of the list is unlocked by completing Quest 25: Another Goddess (maybe?)
