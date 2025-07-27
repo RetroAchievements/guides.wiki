@@ -38,10 +38,10 @@ _Complete the item collection in the Goddess Room_
 | Rapier          | +7  |     |     | +1  | +30 |     |     | Quest 08: Village in Danger<br> First town | 
 | Iron Spear      | +8  |     |     | +2  |     |     |     | Quest 08: Change the Current<br> Clear reward | 
 | Iron Axe        | +12 |     |     | +3  |     |     |     | Quest 12: Past the Ocean<br> Clear reward | 
-| War Hammer      | +12 |     |     | +2  | -10 |     |     | Quest 12: Hero in the Dusk<br> Free the western town, speak to Fred in the eastern town, then back to the western town | 
+| War Hammer      | +12 |     |     | +2  | -10 |     |     | Quest 12: Hero in the Dusk<br> Free the western town, speak to the man in the eastern town, then back to the western town (speak with the armor shop) | 
 | Fire Rod        | +13 |     |     | +1  | -30 |     |     | Quest 13: Dragon Island<br> Clear reward | 
 | Long Sword      | +13 |     |     | +3  | +10 |     |     | Quest 13: Battle Ocean<br> Clear reward | 
-| Gladius         | +12 |     | +3  | +1  | +25 |     |     | Quest 14: Tiny Sailing Ship<br> Clear reward | 
+| Gladius         | +12 |     | +3  | +1  | +25 |     |     | Quest 14: Tiny Sailing Trip<br> Clear reward | 
 | Sword Knife     | +14 |     |     | +2  | -30 |     |     | Quest 13: Cleric and the Devil<br> Clear reward | 
 | Trident         | +14 |     |     | +3  |     |     |     | Quest 14: Lizardman Nation<br> Clear reward | 
 | Steel Spear     | +14 |     |     | +5  | +30 |     |     | Quest 14: Mummy Desert<br> Clear reward | 
@@ -56,7 +56,7 @@ _Complete the item collection in the Goddess Room_
 | Frost Spear     | +12 |     |     | +1  | +30 |     |     | Quest 12: Hero in the Dusk<br> Clear reward | 
 | Beast Killer    | +13 |     |     | +3  | +20 |     | Effective against beasts | Quest 15: Flower in the Dusk<br> Clear reward | 
 | Spike Mace      | +21 |     |     | +6  | +30 |     |     | Quest 20: Floodgate Panic<br> Town north of start | 
-| Silver Hammer   | +14 |     |     | +3  | -20 |     | Effective against demons | Quest 14: Tiny Sailing Ship<br> First town | 
+| Silver Hammer   | +14 |     |     | +3  | -20 |     | Effective against demons | Quest 14: Tiny Sailing Trip<br> First town | 
 | Evil Breaker    | +21 |     |     | +6  | -30 |     |     | Quest 21: The Have-nots<br> Clear reward | 
 | Crimson Edge    | +16 |     |     | +3  | +30 |     | Fire elemental | Quest 18: White Earth<br> Northern town | 
 | Wide Saber      | +23 |     |     | +10 | +30 |     |     | Quest 23: Golem Valley<br> Clear reward | 
@@ -75,108 +75,108 @@ _Complete the item collection in the Goddess Room_
 | Hero Sword      | +40 |     |     | +10 | +20 |     |     | Quest 29: Cursed Hero<br> Accept Sasha's friendship, then avoid killing the rightmost zombie in the southern town (use Flee intermittently to remain in battle without fighting) | 
 | Brave Blade     | +40 | +5  |     | +10 | +30 |     |     | Quest 30: Last Battle<br> Chest in southern cave |
 | **Headgear** |
-| Swim Goggles    |     |     |     |     |     |     |     | 12. Beyond the Sea | South Village 120G | 
-| Mage Glasses    | +1  |     |     |     |     |     |     | 07. Back to those days | A town beyond the cave that appears when you issue a command | 
-| Leather Hat     |     |     |     |     |     |     | HP+5 | 03. Cave and Forest | Shop 100G | 
-| Afro Head       |     | +1  |     |     | +10 |     | HP+10 | 23. The Turtle and the Man | Defeat the Turtle Soldier | 
-| Flower Crown    |     |     |     |     | +20 |     |     | 13. Battle Ocean | West Village 220G | 
-| Straw Hat       |     |     |     |     |     | +1  |     | 05. Through the Cave | Shop 150G | 
-| Ten Gallon Hat  |     |     |     |     |     |     | HP+10 | 12. The Hero of the Evening Sun | West Village 200G | 
-| Charisma Wig    |     |     |     |     |     | +25 | HP+10 | 09. Beautiful Demon King | East Village 160G | 
-| Trendy Band     | +1  |     |     |     |     |     | HP+10 | 17. The Demon King | After recovering all the vitality, go to the Akudo in the evening. | 
-| Red Bandana     |     |     |     |     | +10 |     | HP+10 | 19. Battle of the Great Plains | Top right village 350G | 
-| Cozy Hat        |     |     |     |     |     | +2  |     | 17. Avalanche | Received in villages after being caught in an avalanche | 
-| Captain Hat     | +2  |     |     |     |     |     |     | 15. The Treasure Island of the World | King Kaizoku's Cave Treasure Chest | 
-| Barrel Head     |     | +1  |     |     |     |     |     | 04. Cecilia, the Forest Guardian | Bottom right town 150G | 
-| Scale Helmet    |     | +2  |     |     |     |     |     | 14. The Land of the Lizardmen | Central Village 200G | 
-| Bone Head       | +1  | +1  |     |     | +10 |     | HP+10 | 16. Kodai no Isan | Clear all three treasures | 
-| Horned Helm     | +1  | +5  |     |     | +10 |     | HP+10 | 21. The Unusual | Rescue the girl in the bottom left village | 
-| Bronze Helm     |     | +1  |     | +2  |     |     | HP+10 | 20. Floodgate Panic | Treasure chest (Cave → Right door → Left hole)　 | 
-| Metal Helm      |     | +2  |     | +5  |     |     | HP+10 | 22. Go to the Volcano | Southern Town 400G | 
-| Orchid Helm     |     | +1  |     | +5  |     | -10 | HP+20 | 21. The Giant Demon King Appears | Village 350G | 
-| Prince Crown    | +5  | +1  |     | +1  |     |     | HP+20 | 25. Demon Castle on a Solitary Island | Clear Reward | 
-| Circlet         |     |     |     | +1  | +10 | +2  | HP+10 | 23. Valley of the Golems | After joining Usnoro, investigate the northernmost cave. | 
-| Coral Crown     |     |     |     |     |     | +3  |     | 14. Small Boat Trip | Northwest Village 200G | 
-| Cursed Mask     |     |     | +2  |     | +10 |     | HP+20 | 24. Treasure Land | Oasis 450G | 
-| Silver Sarit    |     | +3  |     | +2  |     |     | HP+20 | 27. Farewell Akudo | Southeast Cave Treasure Chest | 
-| Gaia Helm       |     | +5  |     | +5  |     |     | HP+30 | 29. The Curse and the Hero | North Town 1000G | 
-| Thunder Hat     |     |     |     | +2  |     | +5  |     | 25. Demon Castle on a Solitary Island | Defeat the hermit crab in the top left of the map to obtain it. | Lightning strikes disabled
-| Brave Crown     | +5  | +5  | +5  | +5  | +30 | +30 | HP+50 | 30. Final Battle | West Tower Treasure Chest
+| Swim Goggles    |     |     |     |     |     |     |     | Quest 12: Past the Ocean<br> Southern island town | 
+| Mage Glasses    | +1  |     |     |     |     |     |     | Quest 07: Good Ol' Days<br> Step on the forest tiles in order (required for "Four Eyes" title) | 
+| Leather Hat     |     |     |     |     |     |     | HP+5 | Quest 03: Caves and Forests<br> First town | 
+| Afro Head       |     | +1  |     |     | +10 |     | HP+10 | Quest 23: Turtle and Hermit<br> Defeat the Hermit | 
+| Flower Crown    |     |     |     |     | +20 |     |     | Quest 13: Battle Ocean<br> Central island town | 
+| Straw Hat       |     |     |     |     |     | +1  |     | Quest 05: Through the Cave<br> Southwestern town | 
+| Ten Gallon Hat  |     |     |     |     |     |     | HP+10 | Quest 12: Hero in the Dusk<br> Free the western town, speak to the man in the eastern town, then back to the western town (buy from armor shop) | 
+| Charisma Wig    |     |     |     |     |     | +25 | HP+10 | Quest 09: Beautiful Evil Lord<br> Eastern town | 
+| Trendy Band     | +1  |     |     |     |     |     | HP+10 | Quest 17: Grail and Evil Lord<br> Defeat Larrie, Cully, and Mo in the swamp, then meet them on the southeastern boat | 
+| Red Bandana     |     |     |     |     | +10 |     | HP+10 | Quest 19: Great Plain<br> Northeastern town | 
+| Cozy Hat        |     |     |     |     |     | +2  |     | Quest 17: Avalanche Pass<br> Lose your equipment after getting caught in the avalanche, then speak with a girl in town | 
+| Captain Hat     | +2  |     |     |     |     |     |     | Quest 15: Treasure Island<br> Chest in the pirate's cave | 
+| Barrel Head     |     | +1  |     |     |     |     |     | Quest 04: Fire Starter<br> First tent | 
+| Scale Helmet    |     | +2  |     |     |     |     |     | Quest 14: Lizardman Nation<br> Town north of start | 
+| Bone Head       | +1  | +1  |     |     | +10 |     | HP+10 | Quest 16: Ancient Riches<br> Save the town and collect all three treasures | 
+| Horned Helm     | +1  | +5  |     |     | +10 |     | HP+10 | Quest 21: The Have-Nots<br> Clear reward after accepting the girl's debt | 
+| Bronze Helm     |     | +1  |     | +2  |     |     | HP+10 | Quest 20: Floodgate Panic<br> Chest (Cave → Right door → Left hole) | 
+| Metal Helm      |     | +2  |     | +5  |     |     | HP+10 | Quest 22: Fire Mountain<br> Southern town | 
+| Orchid Helm     |     | +1  |     | +5  |     | -10 | HP+20 | Quest 21: Giant Evil Lord<br> Southern town | 
+| Prince Crown    | +5  | +1  |     | +1  |     |     | HP+20 | Quest 25: Isolated Castle<br> Clear reward | 
+| Circlet         |     |     |     | +1  | +10 | +2  | HP+10 | Quest 23: Golem Valley<br> Recruit Slowpoke, then look inside the northern crater | 
+| Coral Crown     |     |     |     |     |     | +3  |     | Quest 14: Tiny Sailing Trip<br> Northwestern town (access by using the Swimming Ring to pass through the southwestern cave) | 
+| Cursed Mask     |     |     | +2  |     | +10 |     | HP+20 | Quest 24: Treasure Land<br> Oasis | 
+| Silver Sarit    |     | +3  |     | +2  |     |     | HP+20 | Quest 27: Farewell Bandit Trio<br> Chest in southeastern cave | 
+| Gaia Helm       |     | +5  |     | +5  |     |     | HP+30 | Quest 29: Cursed Hero<br> Northern town | 
+| Thunder Hat     |     |     |     | +2  |     | +5  | Protects against lightning | Quest 25: Isolated Castle<br> Defeat the Demon Crab in the northwest, then check the hole it guards |
+| Brave Crown     | +5  | +5  | +5  | +5  | +30 | +30 | HP+50 | Quest 30: Last Battle<br> Chest in western tower |
 | **Armor** |
-| Swimmer Ring | 
-| Black Belt | 
-| Village Garb | 
-| Lavish Mail | 
-| Tatty Togs | 
-| Fur Coat | 
-| Barrel Armor | 
-| Sailor Suit | 
-| Hide Armor | 
-| Scale Mail | 
-| Raincoat Mail | 
-| Loincloth | 
-| Turtle Mail | 
-| Heavy Armor | 
-| Chain Mail | 
-| Iron Armor | 
-| Light Armor | 
-| Crimson Robe | 
-| Lord Mail | 
-| Silver Mail | 
-| Anima Plate | 
-| Brave Vest | 
+| Swimmer Ring    |     |     |     |     |     |     | Allows movement in water | Quest 12: Past the Ocean<br> Southern town |
+| Black Belt      | +1  | +8  |     | +5  |     |     | HP+20 | Quest 11: Road to Land or Sea<br> Clear reward | 
+| Village Garb    |     | +1  |     |     |     |     |     | Quest 01: Hero's Departure<br> Initial equipment | 
+| Lavish Mail     | +2  | +5  |     | +10 | -20 |     | HP+20 | Quest 06: Courage Mountain<br> First town | 
+| Tatty Togs      |     |     | +1  |     | +3  | +3  |     | Quest 01: Hero's Departure<br> Clear reward | 
+| Fur Coat        |     | +9  |     |     |     |     |     | Quest 09: Beautiful Evil Lord<br> Clear reward | 
+| Barrel Armor    |     | +4  |     | +1  |     |     |     | Quest 04: Fire Starter<br> Clear reward | 
+| Sailor Suit     |     | +6  |     |     |     |     |     | Quest 06: Castle Over the Sea<br> Southeastern town | 
+| Hide Armor      |     | +11 |     | +1  |     |     |     | Quest 11: Road to Land or Sea<br> Southern town | 
+| Scale Mail      |     | +18 |     |     | +5  |     |     | Quest 18: White Earth<br> Southern town | 
+| Raincoat Mail   |     | +16 |     | +3  |     |     |     | Quest 18: White Earth<br> Clear reward | 
+| Loincloth       | +5  | +3  |     |     |     |     |     | Quest 08: Village in Danger<br> Clear reward | 
+| Turtle Mail     |     | +23 |     | +5  |     |     |     | Quest 23: Turtle and Hermit<br> Defeat the Hermit | 
+| Heavy Armor     |     | +13 |     | +4  |     |     |     | Quest 13: Battle Ocean<br> Western town | 
+| Chain Mail      |     | +13 |     | +2  |     |     |     | Quest 13: Dragon Island<br> Second town | 
+| Iron Armor      |     | +22 |     | +5  |     |     |     | Quest 22: Fire Mountain<br> Clear reward | 
+| Light Armor     |     | +25 |     | +5  |     |     |     | Quest 27: Farewell Bandit Trio<br> Clear reward | 
+| Crimson Robe    | +1  | +19 |     | +3  | +10 |     |     | Quest 21: Giant Evil Lord<br> Western town | 
+| Lord Mail       |     | +29 |     | +10 |     |     |     | Quest 29: Cursed Hero<br> Clear reward | 
+| Silver Mail     |     | +25 |     | +10 |     |     |     | Quest 20: Floodgate Panic<br> Clear reward | 
+| Anima Plate     | +1  | +20 |     | +15 |     |     | HP+10 | Quest 16: Ancient Riches<br> Save the village and collect all three treasures | 
+| Brave Vest      | +5  | +25 | +10 | +10 |     | +50 | HP+50 | Quest 30: Last Battle<br> Chest in eastern cave
 | **Footwear** |
-| Swimmer Legs | 
-| Hide Shoes | 
-| Comfy Sandals | 
-| Clogs | 
-| Rubber Boots | 
-| Silent Boots | 
-| Snowalkers | 
-| Battle Boots | 
-| Scale Sandals | 
-| Speed Gear | 
-| Air Sneakers | 
-| Bronze Shoes | 
-| Gale Shoes |
-| Bigfoot | 
-| Iron Boots | 
-| White Horse | 
-| Duel Greaves |
+| Swimmer Legs    |     |     |     |     |     |     |     | Quest 12: Past the Ocean<br> Southern town | 
+| Hide Shoes      |     |     | +1  |     |     |     |     | Quest 01: Hero's Departure<br> Initial equipment | 
+| Comfy Sandals   |     |     | +5  |     |     |     |     | Quest 05: Through the Forest<br> Clear reward | 
+| Clogs           |     |     | +5  |     |     |     |     | Quest 10: Bandit Valley<br> Clear reward | 
+| Rubber Boots    |     |     | +10 |     |     |     |     | Quest 05: Through the Caves<br> Northwestern hut after navigating the caves |
+| Silent Boots    |     |     | +19 |     |     |     |     | Quest 19: Great Plains<br> Clear reward | 
+| Snowalkers      |     |     | +17 |     |     |     |     | Quest 17: Avalanche Pass<br> Town | 
+| Battle Boots    |     |     | +15 |     |     |     |     | Quest 15: Flower in the Dusk<br> Town | 
+| Scale Sandals   |     | +1  | +15 | +1  |     |     |     | Quest 15: Treasure Island<br> First town | 
+| Speed Gear      |     |     | +27 | +11 |     | +5  |     | Quest 17: Grail and Evil Lord<br> Southeastern town | 
+| Air Sneakers    |     |     | +21 |     |     |     |     | Quest 21: The Have-Nots<br> Northern town | 
+| Bronze Shoes    |     | +1  | +24 | +5  |     |     |     | Quest 24: Swamp and Witch<br> Southern town | 
+| Gale Shoes      |     |     | +24 |     |     |     |     | Quest 24: Treasure Land<br> Southern cave | 
+| Bigfoot         |     | +2  | +30 | +10 |     |     |     | Quest 21: Giant Evil Lord<br> Clear reward | 
+| Iron Boots      |     | +4  | +27 | +5  |     |     |     | Quest 27: Farewell Bandit Trio<br> Northwestern tent | 
+| White Horse     |     | +2  | +30 |     |     |     |     | Quest 28: Infinite Weapon Lord<br> Clear reward | 
+| Duel Greaves    | +5  | +5  | +35 | +10 |     |     | Prevents fleeing | Quest 26: Grand Wings<br> Chest in southeastern cave |
 | **Shields** |
-| Hide Shield | 
-| Wood Shield | 
-| Gold Scudetto | 
-| Buckler | 
-| Steel Shield | 
-| Scale Shield | 
-| Duralumin | 
-| Spike Shield | 
-| Flash Shield | 
-| Kite Shield | 
-| Large Shield | 
-| Ice Shield | 
-| Royal Guard | 
-| Holy Guard | 
-| Glass Shield | 
-| Shine Shield | 
+| Hide Shield     |     |     |     | +1  |     | +2  | Quest 02: Continental Bridge<br> Western town | 
+| Wood Shield     |     |     |     | +1  |     | +3  | Quest 03: Caves and Forests<br> Western town | 
+| Gold Scudetto   |     | +2  |     | +15 | +9  | +2  | Quest 08: Change the Current<br> Bandits' tent after restoring the current | 
+| Buckler         |     |     |     | +2  |     | +5  | Quest 05: Through the Forest<br> First town | 
+| Steel Shield    |     |     |     | +3  |     | +7  | Quest 14: Lizardman Nation<br> Eastern town | 
+| Scale Shield    |     |     |     | +2  |     | +6  | Quest 14: Mummy Desert<br> Southern town | 
+| Duralumin       |     | +1  |     | +6  |     | +25 | Quest 15: Spinning Castle<br> Southwestern tent | 
+| Spike Shield    | +2  | +2  |     | +5  |     | +10 | Quest 16: To the Snowy Country<br> Clear reward | 
+| Flash Shield    |     |     |     | +3  |     | +30 | Quest 16: Bust the Wall<br> Northern town | 
+| Kite Shield     |     | +1  |     | +7  |     | +25 | Quest 19: Great Plains<br> Southeastern town | 
+| Large Shield    |     | +2  |     | +10 |     | +30 | Quest 23: Golem Valley<br> Southern town | 
+| Ice Shield      |     | +1  |     | +5  |     | +25 | Quest 26: Grand Wings<br> Clear reward | 
+| Royal Guard     |     | +3  |     | +10 |     | +35 | Quest 26: Grand Wings<br> Northern island town | 
+| Holy Guard      |     | +2  |     | +5  |     | +50 | Quest 28: Infinite Weapon Lord<br> Southern town | 
+| Glass Shield    |     |     |     |     |     | +40 | Quest 29: Cursed Hero<br> Northern town | 
+| Shine Shield    |     | +5  |     |     |     | +60 | Quest 30: Last Battle<br> Chest on northeastern boat |
 | **Quest Items** |
-| Hammer | 
-| Valor Medal |
-| Pricey Drug | 
-| Swamp Flower | 
-| Key | 
-| Handle | 
-| Mist (Soy) |
-| Mist (Fish) |
-| Staff | 
-| Dragon Leaf | 
-| Screw | 
-| Dranium | 
-| Giant Bomb | 
-| Big Bomb | 
-| Holy Grail | 
-| Red Grail | 
+| Hammer          |     |     |     |     |     |     | Quest 02: Continental Bridge<br> Chest in northern cave | 
+| Valor Medal     |     |     |     |     |     |     | Quest 05: Courage Mountain<br> Eastern cave, part of the trial | 
+| Pricey Drug     |     |     |     |     |     |     | Quest 08: Village in Danger<br> Get task from southern tent, then retrieve from northwestern tent |  
+| Swamp Flower    |     |     |     |     |     |     | Quest 15: Flower in the Dusk<br> Retrieve from the shiny spot in the swamp |  
+| Key             |     |     |     |     |     |     | Quest 18: White Earth<br> Chest in northern cave |  
+| Handle          |     |     |     |     |     |     | Quest 20: Floodgate Panic<br> Defeat Larrie (Cave → Middle door → Left hole)|  
+| Mist (Soy)      |     |     |     |     |     |     | Quest 23: Turtle and Hermit<br> Receive from student at western sparkle spot | 
+| Mist (Fish)     |     |     |     |     |     |     | Quest 23: Turtle and Hermit<br> Receive from student at southeastern sparkle spot | 
+| Staff           |     |     |     |     |     |     | Quest 24: Swamp and Witch<br> Recruit Catherine, then visit the forest/lake spot in the southeast | 
+| Dragon Leaf     |     |     |     |     |     |     | Quest 26: Grand Wings<br> Retrieve from forest tile north of dragon |  
+| Screw           |     |     |     |     |     |     | Quest 23: Golem Valley<br> Retrieve from northernmost crater |  
+| Dranium         |     |     |     |     |     |     | Quest 13: Cleric and the Devil<br> In the northern cave, skip the first side path, then take the next two |  
+| Giant Bomb      |     |     |     |     |     |     | Quest 16: Bust the Wall<br> Pass through the westernmost cave, then the next cave, then speak to the man inside |  
+| Big Bomb        |     |     |     |     |     |     | Quest 20: Floodgate Panic<br> Buy from the guard at the Chairman's island hut |  
+| Holy Grail      |     |     |     |     |     |     | Quest 17: Grail and Evil Lord<br> Defeat Larrie in the northern swamp, then fill with water at the bridge over the lake |  
+| Red Grail       |     |     |     |     |     |     | Quest 17: Grail and Evil Lord<br> Defeat Culley or Mo in their swamp spots, then fill with water at the bridge over the lake | 
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265886.png">
