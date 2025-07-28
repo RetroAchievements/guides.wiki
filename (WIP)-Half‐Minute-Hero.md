@@ -61,6 +61,9 @@ Here are some details on each quest's target time, plus recommended titles to go
 | 
 | 
 | 
+| 
+| 
+| 
 
 # 3) Collection Achievements
 
