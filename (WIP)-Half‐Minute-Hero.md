@@ -2,7 +2,67 @@
 
 This guide includes some details on end-game achievements. Details on basic completion of the different modes can be found elsewhere (e.g. GameFAQs).
 
-# 2) Collection Achievements
+# 2) Hero 30: Target Times & "Wonderful Hero" Rankings
+
+There are four achievements for scoring the Wonderful Hero rank. Ultimately, you'll need to get that rank on all 50 quests on Hard difficulty:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266210.png">
+
+<big><pre>
+[A True Champion Against Evil (25)](https://retroachievements.org/achievement/239170)
+_Have a rank of "Wonderful Hero" on 50 quests, on hard difficulty, in Hero 30 mode_
+</pre></big>
+
+There are two achievements for completing quests below their target times. Ultimately, you'll need to do this for all 50 quests, but only 25 of those need to be done on Hard difficulty - the rest you can finish off in Normal:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265895.png">
+
+<big><pre>
+[Half-Minute Hero (25)](https://retroachievements.org/achievement/239171)
+_On normal difficulty (or higher), clear all quests under the target time, in Hero 30 mode_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265896.png">
+
+<big><pre>
+[Time Lord (25)](https://retroachievements.org/achievement/239172)
+_On hard difficulty, clear 25 quests under the target time, in Hero 30 mode_
+</pre></big>
+
+The Wonderful Hero rank is also granted based on completion time, but with a twist. The base time limit is 30 seconds, but you can increase that limit by 30 seconds for each title earned on that run. Sometimes you can clear both titles in one run; sometimes they're mutually exclusive. The time it takes to unlock a title may also be greater than that extra 30 seconds, so it may just be quicker to dash through to the Evil Lord ASAP.
+
+Here are some details on each quest's target time, plus recommended titles to go for during a Wonderful Hero run:
+
+| Quest | Target Time | Recommended Titles |
+| :--   | :-:         | :--                |
+| Quest 1: Hero's Departure
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+
+# 3) Collection Achievements
 
 I've brought together several online sources for completion of the Goddess Room, including info at www.role-playing-game.net (retrieved via archive.org's Wayback Machine and translated from Japanese) and the Half-Minute Hero wiki (https://halfminutehero.fandom.com).
 <br><br>
