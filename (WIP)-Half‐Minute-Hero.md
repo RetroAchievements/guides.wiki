@@ -35,58 +35,58 @@ On Hard mode, many target times will seem impossible, but grabbing titles during
 
 Here are some details on each quest's target time, plus recommended titles to go for during a Wonderful Hero run. Target times I could get on Hard are bolded and italicized.
 
-| Quest                          | Target Time    | Recommended Titles |
-| :--                            | :-:            | :--                |
-| Quest 01: Hero's Departure     | **_01'00'00_** | Forgotten 
-| Quest 02: Continental Bridge   | **_00'45'00_** | Kelp Lover
-| Quest 03: Caves and Forests    | **_00'30'00_** | n/a
-| Quest 04: Fire Starter         | 00'30'00       | Woods Guard
-| Quest 05: Through the Forest   | 00'35'00       | Solo Trekker
-| Quest 06: Courage Mountain     | 00'30'00       | Gorgeous, Coward
-| Quest 07: Infinite Desert      | **_00'45'00_** | n/a
-| Quest 08: Village in Danger    | 00'30'00       | Kind Heart
-| Quest 05: Through the Cave     | **_00'30'00_** | n/a
-| Quest 06: Castle over the Sea  | **_00'30'00_** | n/a
-| Quest 07: Good Ol' Days        | **_00'30'00_** | n/a
-| Quest 08: Change the Current   | **_00'30'00_** | n/a
-| Quest 09: Beautiful Evil Lord  | **_00'30'00_** | n/a
-| Quest 10: Bandit Valley        | 00'35'00       | Bandit Buddy
-| Quest 11: Road to Land or Sea  | **_00'30'00_** | Barely, Bug's Horn
-| Quest 12: Hero in the Dusk     | **_00'30'00_** | Candid
-| Quest 13: Cleric and the Devil | 00'30'00       | Collector
-| Quest 14: Mummy Desert         | 00'30'00       | Sword Guide, Frantic
-| Quest 15: Spinning Castle      | 00'30'00       | Fort Chaser
-| Quest 16: Bust the Wall        | **_00'30'00_** | Bomber
-| Quest 17: Grail and Evil Lord  | 00'30'00       | Detective, Trendy
-| Quest 14: Lord's Counterattack | **_00'30'00_** | n/a
-| Quest 15: Twin Valley          | **_00'30'00_** | East Hero
-| Quest 16: Ancient Riches       | 00'30'00       | Booty Getter
-| Quest 12: Past the Ocean       | 00'30'00       | Full Outfit
-| Quest 13: Dragon Island        | **_00'30'00_** | n/a
-| Quest 14: Tiny Sailing Trip    | **_00'30'00_** | n/a
-| Quest 15: Flower in the Dusk   | **_00'30'00_** | Tough
-| Quest 13: Battle Ocean         | **_00'40'00_** | n/a
-| Quest 14: Lizardman Nation     | 00'30'00       | Lizard Lover
-| Quest 15: Treasure Island      | 00'35'00       | Gourmet King
-| Quest 16: To the Snowy Country | 00'30'00       | Cold-Blooded
-| Quest 17: Avalanche Pass       | **_00'40'00_** | Snow Stopper
-| Quest 18: White Earth          | **_00'30'00_** | Duty Bound
-| Quest 19: Great Plains         | **_00'45'00_** | Solitude
-| Quest 20: Floodgate Panic      | **_00'30'00_** | n/a
-| Quest 21: Giant Evil Lord      | **_00'30'00_** | Cat Snake
-| Quest 21: The Have-Nots        | **_01'00'00_** | n/a
-| Quest 22: Fire Mountain        | 00'35'00    |
-| Quest 23: Turtle and Hermit    | 00'30'00    |
-| Quest 24: Swamp and Witch      | 00'30'00    |
-| Quest 25: Isolated Castle      | 00'30'00    |
-| Quest 23: Golem Valey          | 00'40'00    |
-| Quest 24: Treasure Land        | 00'30'00    |
-| Quest 25: Another Goddess      | 04'30'00    |
-| Quest 26: Grand Wings          | 00'50'00    |
-| Quest 27: Farewell Bandit Trio | 00'50'00    |
-| Quest 28: Infinite Weapon Lord | 00'40'00    |
-| Quest 29: Cursed Hero          | 01'50'00    |
-| Quest 30: Last Battle          | 02'00'00    |
+| Quest                          | Target Time    | Recommended Titles   |
+| :--                            | :-:            | :--                  |
+| Quest 01: Hero's Departure     | **_01'00'00_** | Forgotten            |
+| Quest 02: Continental Bridge   | **_00'45'00_** | Kelp Lover           |
+| Quest 03: Caves and Forests    | **_00'30'00_** | n/a                  |
+| Quest 04: Fire Starter         | 00'30'00       | Woods Guard          |
+| Quest 05: Through the Forest   | 00'35'00       | Solo Trekker         |
+| Quest 06: Courage Mountain     | 00'30'00       | Gorgeous, Coward     |
+| Quest 07: Infinite Desert      | **_00'45'00_** | n/a                  |
+| Quest 08: Village in Danger    | 00'30'00       | Kind Heart           |
+| Quest 05: Through the Cave     | **_00'30'00_** | n/a                  |
+| Quest 06: Castle over the Sea  | **_00'30'00_** | n/a                  |
+| Quest 07: Good Ol' Days        | **_00'30'00_** | n/a                  |
+| Quest 08: Change the Current   | **_00'30'00_** | n/a                  |
+| Quest 09: Beautiful Evil Lord  | **_00'30'00_** | n/a                  |
+| Quest 10: Bandit Valley        | 00'35'00       | Bandit Buddy         |
+| Quest 11: Road to Land or Sea  | **_00'30'00_** | Barely, Bug's Horn   |
+| Quest 12: Hero in the Dusk     | **_00'30'00_** | Candid               |
+| Quest 13: Cleric and the Devil | 00'30'00       | Collector            |
+| Quest 14: Mummy Desert         | 00'30'00       | Sword Guide, Frantic |
+| Quest 15: Spinning Castle      | 00'30'00       | Fort Chaser          |
+| Quest 16: Bust the Wall        | **_00'30'00_** | Bomber               |
+| Quest 17: Grail and Evil Lord  | 00'30'00       | Detective, Trendy    |
+| Quest 14: Lord's Counterattack | **_00'30'00_** | n/a                  |
+| Quest 15: Twin Valley          | **_00'30'00_** | East Hero            |
+| Quest 16: Ancient Riches       | 00'30'00       | Booty Getter         |
+| Quest 12: Past the Ocean       | 00'30'00       | Full Outfit          |
+| Quest 13: Dragon Island        | **_00'30'00_** | n/a                  |
+| Quest 14: Tiny Sailing Trip    | **_00'30'00_** | n/a                  |
+| Quest 15: Flower in the Dusk   | **_00'30'00_** | Tough                |
+| Quest 13: Battle Ocean         | **_00'40'00_** | n/a                  |
+| Quest 14: Lizardman Nation     | 00'30'00       | Lizard Lover         |
+| Quest 15: Treasure Island      | 00'35'00       | Gourmet King         |
+| Quest 16: To the Snowy Country | 00'30'00       | Cold-Blooded         |
+| Quest 17: Avalanche Pass       | **_00'40'00_** | Snow Stopper         |
+| Quest 18: White Earth          | **_00'30'00_** | Duty Bound           |
+| Quest 19: Great Plains         | **_00'45'00_** | Solitude             |
+| Quest 20: Floodgate Panic      | **_00'30'00_** | n/a                  |
+| Quest 21: Giant Evil Lord      | **_00'30'00_** | Cat Snake            |
+| Quest 21: The Have-Nots        | **_01'00'00_** | n/a                  |
+| Quest 22: Fire Mountain        | 00'35'00       | Rescue, Pre-Eruption |
+| Quest 23: Turtle and Hermit    | **_00'30'00_** | n/a                  |
+| Quest 24: Swamp and Witch      | 00'30'00       | Romance              |
+| Quest 25: Isolated Castle      | **_00'30'00_** | Bridge Lover         |
+| Quest 23: Golem Valley         | 00'40'00       | Golem Getter         |
+| Quest 24: Treasure Land        | **_00'30'00_** | n/a                  |
+| Quest 25: Another Goddess      | **_04'30'00_** | n/a                  |
+| Quest 26: Grand Wings          | **_00'50'00_** | n/a                  |
+| Quest 27: Farewell Bandit Trio | **_00'50'00_** | n/a                  |
+| Quest 28: Infinite Weapon Lord | **_00'40'00_** | n/a                  |
+| Quest 29: Cursed Hero          | **_01'50'00_** | True Hero            |
+| Quest 30: Last Battle          | **_02'00'00_** | Portable             |
 
 The strategies described in https://gamefaqs.gamespot.com/psp/956931-half-minute-hero/faqs/62779 are pretty spot-on. You might need to experiment with different equipment sets, but it will mostly come down to timing and execution.
 
