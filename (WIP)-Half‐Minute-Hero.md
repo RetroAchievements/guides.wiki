@@ -61,21 +61,20 @@ Here are some details on each quest's target time, plus recommended titles to go
 | Quest 14: Lord's Counterattack | **_00'30'00_** | n/a
 | Quest 15: Twin Valley          | **_00'30'00_** | East Hero
 | Quest 16: Ancient Riches       | 00'30'00       | Booty Getter
-| Quest 17: Avalanche Pass       | **_00'40'00_** | Snow Stopper
 | Quest 12: Past the Ocean       | 00'30'00       | Full Outfit
-| Quest 13: Dragon Island        | 00'30'00    |
-| Quest 14: Tiny Sailing Trip    | 00'30'00    |
-| Quest 15: Flower in the Dusk   | 00'30'00    |
-| Quest 13: Battle Ocean         | 00'40'00    |
-| Quest 14: Lizardman Nation     | 00'30'00    |
-| Quest 15: Treasure Island      | 00'35'00    |
-| Quest 16: To the Snowy Country | 00'30'00    |
-| Quest 17: Avalanche Pass       | 00'40'00    |
-| Quest 18: White Earth          | 00'30'00    |
-| Quest 19: Great Plains         | 00'45'00    |
-| Quest 20: Floodgate Panic      | 00'30'00    |
-| Quest 21: Giant Evil Lord      | 00'30'00    |
-| Quest 21: The Have-Nots        | 01'00'00    |
+| Quest 13: Dragon Island        | **_00'30'00_** | n/a
+| Quest 14: Tiny Sailing Trip    | **_00'30'00_** | n/a
+| Quest 15: Flower in the Dusk   | **_00'30'00_** | Tough
+| Quest 13: Battle Ocean         | **_00'40'00_** | n/a
+| Quest 14: Lizardman Nation     | 00'30'00       | Lizard Lover
+| Quest 15: Treasure Island      | 00'35'00       | Gourmet King
+| Quest 16: To the Snowy Country | 00'30'00       | Cold-Blooded
+| Quest 17: Avalanche Pass       | **_00'40'00_** | Snow Stopper
+| Quest 18: White Earth          | **_00'30'00_** | Duty Bound
+| Quest 19: Great Plains         | **_00'45'00_** | Solitude
+| Quest 20: Floodgate Panic      | **_00'30'00_** | n/a
+| Quest 21: Giant Evil Lord      | **_00'30'00_** | Cat Snake
+| Quest 21: The Have-Nots        | **_01'00'00_** | n/a
 | Quest 22: Fire Mountain        | 00'35'00    |
 | Quest 23: Turtle and Hermit    | 00'30'00    |
 | Quest 24: Swamp and Witch      | 00'30'00    |
