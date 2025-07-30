@@ -770,7 +770,7 @@ _Defeat all enemies in Vision 5 in Moon's Ruins_
 |-|-|
 |Treasure Chests|10|
 |Mamett Dolls|3|
-|Total enemies|176|
+|Total enemies|174|
 
 |Enemies|||
 |-|-|-|
@@ -804,7 +804,7 @@ _Defeat all enemies in Vision 5 in Moon's Ruins_
 |-|-|
 |Screen 1|24|
 |Screen 2|34|
-|Screen 3|31|
+|Screen 3|29|
 |Screen 4|27|
 |Screen 5|36|
 |Screen 6|24|
