@@ -500,4 +500,4 @@ This section of the Goddess Room lists all of the Evil Lords defeated during the
 _Complete the art collection in the Goddess Room_
 </pre></big>
 
-This will also naturally fill out as you finish other achievements. The artwork at the very bottom of the list is unlocked by completing Quest 25: Another Goddess (maybe?)
+This will also naturally fill out as you finish other achievements. Once you fill out the Item, Monster, and Evil Lord lists, visit the Goddess Room from the main menu - the final artwork should unlock to signify 100% completion.
