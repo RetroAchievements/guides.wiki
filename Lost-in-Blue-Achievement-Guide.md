@@ -211,6 +211,6 @@ The goal is to survive for 90 days, getting you the achievement **I’d Rather E
 
 # CONCLUSION
 
-That should be everything you need to know to master _Lost in Blue_. I played this for the Retro Adventure event in summer 2025, and delved deeper as I enjoyed the sandbox and exploration aspects. I became less and less enthusiastic with it once I had to learn how to hunt, as well as having to clear Skye Mode to unlock Challenge Mode. It's a 50/50 mix between being very fun versus being as tedious and frustrating as possible. A lot of time and patience will be required for this set, but there is a light at the end of the tunnel should you decide to go the whole. Good luck with your adventure, and happy cheevo hunting!
+That should be everything you need to know to master _Lost in Blue_. I played this for the Retro Adventure event in summer 2025, and delved deeper as I enjoyed the sandbox and exploration aspects. I became less and less enthusiastic with it once I had to learn how to hunt, as well as having to clear Skye Mode to unlock Challenge Mode. It's a 50/50 mix between being very fun versus being as tedious and frustrating as possible. A lot of time and patience will be required for this set, but there is a light at the end of the tunnel should you decide to go the whole way through. Good luck with your adventure, and happy cheevo hunting!
 
 - benit149, August 2025
