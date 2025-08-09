@@ -14,6 +14,27 @@ There are 39 hidden chests in total, checkout all hidden chests locations [video
 
 ---
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376415.png">
+
+<big><pre>
+[The Unmentionables (1)](https://retroachievements.org/achievement/53293)
+_Find toadstool's '???'._
+</pre></big>
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376448.png">
+
+<big><pre>
+[It's Best to Turn Back Now (2)](https://retroachievements.org/achievement/147254)
+_Visit a part of Land's End early through Kero Sewers (Before knocking over barrel)_
+</pre></big>
+
+> [!TIP]
+[video](https://youtu.be/xAPUU7aJRpU?si=xlAeDKsumg46urhl&t=30).
+
+---
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376382.png">
 
 <big><pre>
@@ -54,28 +75,6 @@ _Refuse to take Princess Toadstool back to Mushroom Kingdom_
 
 > [!NOTE]  
 After finishing the wedding event you will get this before leaving Marrymore.
-
-
----
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376415.png">
-
-<big><pre>
-[The Unmentionables (1)](https://retroachievements.org/achievement/53293)
-_Find toadstool's '???'._
-</pre></big>
-
----
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/376448.png">
-
-<big><pre>
-[It's Best to Turn Back Now (2)](https://retroachievements.org/achievement/147254)
-_Visit a part of Land's End early through Kero Sewers (Before knocking over barrel)_
-</pre></big>
-
-> [!TIP]
-[video](https://youtu.be/xAPUU7aJRpU?si=xlAeDKsumg46urhl&t=30).
 
 ---
 
