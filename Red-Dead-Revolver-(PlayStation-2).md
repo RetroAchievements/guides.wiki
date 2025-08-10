@@ -63,7 +63,7 @@ If the explanation here doesn't suffice feel free to search up some guides, here
     🏆 Story Mode <i><sub><sup>(20 achievements)</sup></sub></i>
 </h1>
 
-These are the player's bread-and-butter *progresion* achievements for playing through the story. The last one under this category, [a_CompleteChapter27](#a_CompleteChapter27), is the *win condition* for "beating" the game.
+These are the player's bread-and-butter *progression* achievements for playing through the story. The last one under this category, [a_CompleteChapter27](#a_CompleteChapter27), is the *win condition* for "beating" the game.
 
 These achievements will only unlock in Story Mode, not in Bounty Hunter Mode. Any difficulty can be used to unlock these. <sup> More on difficulties, refer to [Story Mission Challenges](#StoryChallenges) </sup>
 
