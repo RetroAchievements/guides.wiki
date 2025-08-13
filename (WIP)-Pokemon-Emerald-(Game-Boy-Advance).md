@@ -1,4 +1,4 @@
-![]()
+![](https://i.imgur.com/T7BdrtH.png)
 
 Guide by Paradise1
 
@@ -16,9 +16,12 @@ Guide by Paradise1
 
 ---
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 <details>
 <summary>
-  Table of Contents (click to expand)
+  
+###### Table of Contents (click to expand)
   </summary>
   
 
@@ -53,7 +56,13 @@ Guide by Paradise1
 
 # 2) Introduction
 
+## Style Notes
 
+* I use the [North American](https://en.wikipedia.org/wiki/Storey#Consecutive_number_floor_designations) scheme for floor names. That is to say, the floor above the ground floor is the second floor, the floor above that is third, and so on.
+* I'll typically be spelling Pokemon without the accented e, just to make things easier for me (and to prevent weirdness with hyperlinks in some cases).
+
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 # 3) General Information
 
@@ -142,6 +151,10 @@ You'll probably be able to figure out most of the mechanics by playing the game,
     * In Generation 3, Surf only targets both enemies as opposed to every other Pokemon (as is the case in Generation 4 and beyond).
   * In this generation, when a Pokemon is KO'd, the next Pokemon is sent out *immediately!*  In later generations, the next Pokemon is sent out after the turn ends.
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 ## Advanced Mechanics
 
 In order to master the set, you'll need to conquer the Battle Frontier. This will require a familiarity with several advanced mechanics.
@@ -166,6 +179,7 @@ Effort Values
 
 ### Field Abilities
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
 
@@ -174,6 +188,10 @@ Effort Values
 ### Cloning / Item Duplication
 
 Once you unlock the Battle Frontier in the postgame, you also get access to a very easy cloning glitch that allows you to clone Pokemon and items.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
 
 
 ## RNG Manipulation
@@ -325,21 +343,26 @@ Beldum: frame 2297 (11119/11120/11121?)
 
 Ditto (mudkip) 3430/3431?
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
+---
 
 ## Achievement Set Tips
 
 * The [Gotta Catch 'Em All](https://retroachievements.org//achievement/57275) achievement is set up in such a way that **if you obtain a Pokemon you're not supposed to have (e.g. a Pokemon that's unobtainable in Emerald, or two different starters), it will lock you out of the achievement.** Trading Pokemon in from another save file is also at the very least a gray area rules-wise, so it might not be advisable anyways.
 
+
+
 ### Battle Frontier Preparation
 * Preparing for the Battle Frontier is something you're going to want to keep in mind throughout the run. Getting the Gold Symbols at the Frontier is one of the most challenging tasks in the series, and knowledge of [advanced mechanics](#advanced-mechanics) is essential for success.
 * The first challenge is creating your team. [Despite what some may say,](https://bulbapedia.bulbagarden.net/wiki/Karen/Quotes#Pok%C3%A9mon_Gold,_Silver,_and_Crystal) there are definitely Pokemon that are stronger choices than others.
-* Of course, there are tons of potential team combinations for the Battle Frontier.
+* In this guide, I'll recommend the team used by Werster and Exarion for the All Gold Symbols speedrun: Swampert, Latios, and Metagross. This team has several advantages: it's achievable in one copy of Emerald, 
 * Swampert is a great option to have, so you probably want to pick Mudkip as your starter. Latios is also very powerful, so you probably want to choose it over Latias. If you'd like, you can try and get a beneficial Nature and IVs on Mudkip, or you can wait until after the story and just breed a new one.
   * Try to avoid using TMS and Move Tutors until you're preparing for the Battle Frontier. This will give you as many options as possible.
   * When catching Latios, you're going to want to make sure it has a beneficial Nature, and possibly IVs that are at least decent. You can achieve this either by resetting the old-fashioned way, or by using [RNG Manipulation.](#rng-manipulation) Note that Latios' stats are generated **when you select "BLUE" on the TV** and cannot be changed after that point! For this reason, you're probably going to want to keep the Master Ball for Latios, as that will make attempts and resets much easier.
     * The Latios event happens right when you load the game after defeating the Pokemon League for the first time, so make sure that you are ready to hunt it! 
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
 
@@ -351,6 +374,8 @@ Ditto (mudkip) 3430/3431?
 * [The Generation 2-5 Type Chart](https://bulbapedia.bulbagarden.net/wiki/Type/Type_chart#Generations_II-V) is worth keeping handy. There are several notable differences from later generations.
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald) and [StrategyWiki](https://strategywiki.org/wiki/Pok%C3%A9mon_Ruby_and_Sapphire/Walkthrough) both have an beat-by-beat walkthrough if you'd like to follow them. Choose whichever you prefer. Bulbapedia has the advantage of being specific to Emerald, whereas StrategyWiki includes Ruby and Sapphire, which may be slightly more confusing.
 * [The Cave of Dragonflies](https://www.dragonflycave.com/) is a treasure trove of really in-depth information on Gen 3 mechanics, as well as every other generation. Of particular interest for this set is the [Gen 3 Catch Rate Calculator](https://www.dragonflycave.com/calculators/gen-iii-iv-catch-rate).
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 # 4) Walkthrough
 
@@ -384,19 +409,65 @@ Things to remember:
 
 ***
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 ## Step 1: Story | **Total points: **
 
 
 ### Stone Badge
 
-Because Swampert is very useful for the Battle Frontier, I would definitely recommend choosing Mudkip as your starter. I wouldn't worry too much about trying to get one with a good Nature/IVs at this point, as it may be easier to just breed one later on. And if you plan on using your first Mudkip in the Frontier, you'll have to be very careful with leveling and EV training throughout the whole game, which may be more trouble than it's worth.
+![](https://archives.bulbagarden.net/media/upload/1/1c/Ruby_Sapphire_Roxanne.png)
 
-Once you choose your starter, head to Route 103 north of Oldale Town for the first Rival battle.
+| Littleroot Town |                        |
+|-----------------|------------------------|
+| Items           | 0/3                    |
+| Trainers        | 0/12                   |
+| New Pokemon     | Treecko/Torchic/Mudkip |
+
+Welcome to the world of Pokemon! As the game begins, you can grab a Potion from your PC if you'd like, but it's not required for any achievements.
+
+After introducing yourself to Brendan/May next door, head north to help Prof. Birch and choose your starter to get our first achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609830.png">
+
+<big><pre>
+[Zigzagone (1)](https://retroachievements.org/achievement/537183)
+_Help out Professor Birch with the help of your new little friend_
+</pre></big>
+
+
+Because Swampert is very useful for the Battle Frontier, I would definitely recommend choosing Mudkip as your starter. I wouldn't worry too much about trying to get one with a good Nature/IVs at this point, as it may be easier to just breed one later on. If you plan on using your first Mudkip in the Frontier, you'll have to be very careful with leveling and EV training throughout the whole game, which may be more trouble than it's worth.
+
+After choosing your starter, defeat the ferocious Zigzagoon, and the achievement will be yours.
+
+After choosing your starter, head north to Route 101.
+
+---
+
+There's not much to do for now besides training Mudkip, so head north to Oldale Town.
+
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609850.png">
+
+<big><pre>
+[Loyalty Program (1)](https://retroachievements.org/achievement/537203)
+_Receive a free Potion sample in Oldale Town_
+</pre></big>
+
+Standing near the entrance to Oldale Town is a worker wearing an apron. Talk to her, and she'll lead you to the Poke Mart, giving you a free Potion (and a free achievement!)
+
+I believe this Potion also counts as our first gift item, out of 27 (1/27).
+
+
+Once you're ready (make sure to heal at the Pokemon Center), head to Route 103 north of Oldale Town for the first Rival battle.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315486.png">
 
 <big><pre>
-[Humble Beginnings (3)](https://retroachievements.org/achievement/27592)
+[Let's Have a Quick Battle! (3)](https://retroachievements.org/achievement/27592)
 _Defeat your Rival on Route 103_
 </pre></big>
 
@@ -404,11 +475,193 @@ This fight should be pretty easy, especially if you've leveled Mudkip once or tw
 
 ---
 
-There aren't any achievements until you reach Roxanne's gym in Rustboro City, although if you're catching and leveling Pokemon, you'll likely get [Friends Made Along the Way](https://retroachievements.org/achievement/27586) and [Metamorphosis](https://retroachievements.org/achievement/27587) without too much effort.
+Head back to the Lab in Littleroot Town to get the Pokedex, Running Shoes, and some Poke Balls. Now we're in business! Head north to Route 101, and you can start catching a few Pokemon. If you run out of Poke Balls, you can buy some more in the Poke Mart in Oldale Town. If you buy 10 at a time, you'll get a free Premier Ball thrown in!
 
-You might want to catch 2 Ralts on Route 102 west of Oldale town so you can trade one for a Seedot in Rustboro City. Seedot is only a 1% encounter by default, so trading for one is probably easier.
+| Route 101   |                               |
+|-------------|-------------------------------|
+| Items       | 0/3                           |
+| Trainers    | 0/12                          |
+| New Pokemon | Poochyena, Wurmple, Zigzagoon |
 
-You may want to catch a Zigzagoon to use as an HM Friend. Zigzagoon also has the ability Pickup, which has a 10% chance of finding [several useful items](https://bulbapedia.bulbagarden.net/wiki/Pickup_(Ability)#Pok%C3%A9mon_Emerald) whenever you win a battle.
+Zigzagoon is more common on Route 102/103, so you can find one there if you're having trouble.
+
+
+
+| Route 103   |         |
+|-------------|---------|
+| Items       | 0/3     |
+| Trainers    | 0/12    |
+| New Pokemon | Wingull |
+
+If you didn't catch Zigzagoon on Route 101, catch one here. They make a good HM friend, and they have the ability Pickup, which has a 10% chance of finding [several useful items](https://bulbapedia.bulbagarden.net/wiki/Pickup_(Ability)#Pok%C3%A9mon_Emerald) whenever you win a battle.
+
+| Route 102   |                      |
+|-------------|----------------------|
+| Items       | 1/3                  |
+| Trainers    | 4/12                 |
+| New Pokemon | Ralts, Lotad, Seedot |
+
+
+
+Route 2 heads west from Oldale Town. Here we have our first four Trainers, as well as our first item to pick up. The Trainers are hard to miss, and the item is a **Potion** located in the southwest part of the route. You can also grab the Berries planted in the soil, but they are not required for achievements.
+
+Ralts is a rare encounter (4%), and Seedot is even rarer (1%). If you can, you might want to catch 2 Ralts, so you can trade one for a Seedot in Rustboro City. Seedot is only a 1% encounter on this Route, so trading for one is much easier. It's also required for an achievement!
+
+You may have noticed that we've gone to all of the areas required for the [Little Trainer Big World](https://retroachievements.org/achievement/537167) achievements and are still missing quite a few items and Trainers. Don't worry, the remaining ones are on the other side of Route 103 (across the water), and we'll return to them later in the story. This will happen quite a bit throughout the game.
+
+ ---
+| Petalburg City |      |
+|----------------|------|
+| Items          | 0/23 |
+| Trainers       | 0/16 |
+| New Pokemon    |      |
+
+In Petalburg City, head to the Gym (or get forcibly taken there if you try to head west) to meet your dad, the Petalburg Gym Leader. He will send you to catch a Pokemon with Wally.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609831.png">
+
+<big><pre>
+[Little Brother (1)](https://retroachievements.org/achievement/537184)
+_Assist Wally in catching his first Pokémon_
+</pre></big>
+
+You don't have to do anything special, just let the event play out. After the catching tutorial, head west to Route 104. As you do, a man with sunglasses will walk up to you. This is Scott, a mysterious and important character looking for the strongest of trainers. [You will need to meet him 13 times over the course of the story](https://bulbapedia.bulbagarden.net/wiki/Scott#In_the_games) for an achievement. **Some of these encounters are MISSABLE,** so be careful! I'll point them out as they pop up - this is encounter 1/13.
+
+---
+
+| Route 104 (south) |                 |
+|-------------------|-----------------|
+| Items             | 3/23            |
+| Trainers          | 3/16            |
+| New Pokemon       | Marill, Taillow |
+
+There are three trainers on this section of the route. Two are on the beach (make sure to talk to the Fisherman), and one is on the path to Petalburg Woods.
+
+There are quite a few hidden items on this route, so now's a good time to demonstrate a neat feature of the set. Press L and R at the same time, and it will activate the "Super Item Finder," a fake leaderboard that will tell you how many hidden items are in your current area! The counter should read 5, so let's track them down.
+
+First is an **Antidote,** on the southwest part of the beach.
+
+![](https://i.imgur.com/OAQJGdi.png)
+
+Second is a **Heart Scale,** in the middle of the beach southwest of the grass.
+
+![](https://i.imgur.com/U3BssF3.png)
+
+Third is a **Potion**, just south of the pier.
+
+![](https://i.imgur.com/Susnx9k.png)
+
+The remaining two hidden items are on the other part of Route 104, past Petalburg Woods. There's another item sitting on a ledge, but it's inaccessible for now.
+
+---
+
+| Petalburg Woods |                                               |
+|-----------------|-----------------------------------------------|
+| Items           | 8/23 (including the Poke Ball from Route 104) |
+| Trainers        | 5/16                                          |
+| New Pokemon     | Shroomish, Silcoon, Cascoon, Slakoth          |
+
+
+In this route there are two Bug Catchers to fight, both of which are hard to miss.
+
+As soon as you enter the woods, head to the right. A man will tell you about hidden items, and in the patch of grass to the right, there is a conspicuous empty spot. Search it to find a **Potion.** 
+
+![](https://i.imgur.com/2cc6yNE.png)
+
+After that, head south to exit onto Route 104 and find the **Poke Ball** on the ledge we couldn't get earlier.
+ 
+Along the way, you can find a **Paralyze Heal** in the grass. About halfway, you'll run into an Aqua Grunt.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609832.png">
+
+<big><pre>
+[Woody Rumble (2)](https://retroachievements.org/achievement/537185)
+_Save the Devon employee from the suspicious grunt trying to rob the documents_
+</pre></big>
+
+He's just got a Poochyena, so he shouldn't be too hard to take down.
+
+Shortly after the battle, you'll see another conspicuous empty spot in a corner - search it to find a **Poke Ball.** 
+
+![](https://i.imgur.com/NiNoST6.png)
+
+You'll find an **Ether** shortly to the north after that. That's all we can find in here for now, so exit north to the other part of Route 104.
+
+---
+
+| Route 104 (north) |       |
+|-------------------|-------|
+| Items             | 11/23 |
+| Trainers          | 9/16  |
+| New Pokemon       |       |
+
+You can talk to the guy near the berry patch to get TM09 Bullet Seed. The building nearby is the Pretty Petal Flower Shop.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611445.png">
+
+<big><pre>
+[Gardening Pro (1)](https://retroachievements.org/achievement/537126)
+_Receive a Wailmer Pail at the Pretty Petal flower shop on Route 104_
+</pre></big>
+
+Talk to one of the girls to receive the Wailmer Pail, a key item that lets you water planted Berries to increase their output. You can talk to the other girls to receive a random berry.
+
+Once you're done, head behind the shop to pick up a few items - a **Potion**, and a hidden **Poke Ball** and **Super Potion.**
+
+
+You'll find four trainers along this route, and near the berry patch in the corner an old lady will give you a Chesto Berry, which counts as a gift item (2/27).
+
+When you're ready, head north to continue to Rustboro City.
+
+---
+
+| Rustboro City |      |
+|---------------|------|
+| Items         | 1/17 |
+| Trainers      | 0/   |
+| New Pokemon   |      |
+
+Before you enter Rustboro City itself, you can squeeze through the fence on the east side of the entrance from Route 104 to follow a path to an **X Defend.**
+
+Next, there's a pink-haired boy who gives you a gift Premier Ball (3/27) on the 2nd floor of the southwest building.
+
+West of the Pokemon Center, you'll find the Cutter's House, where you can get HM01 Cut.
+
+**Before you head to the Gym,** head to the Trainer's School east of the Pokemon Center. In the corner, you'll find Scott, in his **MISSABLE** second appearance. Make sure you talk to him before you beat Roxanne!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609851.png">
+
+<big><pre>
+[Good Student (1)](https://retroachievements.org/achievement/537204)
+_Receive a Quick Claw for attending the Trainer School_
+</pre></big>
+
+After talking to Scott, talk to the teacher to get a free Quick Claw. This held item allows the user to attack first in battles 20% of the time, regardless of Speed (although higher priority moves will still go first).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611446.png">
+
+<big><pre>
+[Even the Mightiest Oak (3)](https://retroachievements.org/achievement/537133)
+_Trade a Ralts for a Seedot in Rustboro City_
+</pre></big>
+
+Finally, the last thing we can do in Rustboro City before the gym is trade Ralts for Seedot. If you caught an extra one, head to the house east of the gym and talk to the guy with the green hat.
+
+
+Once you're ready, head to the Gym. Roxanne is a Rock-type trainer, meaning Water and Grass types will be helpful.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611447.png">
+
+<big><pre>
+[Battle Addict - Rustboro (2)](https://retroachievements.org/achievement/537116)
+_Defeat every trainer in Rustboro gym_
+</pre></big>
+
+**MISSABLE**
+
+*You cannot battle the gym trainers after you defeat the leader, making this achievement missable.*
+
+There are three trainers in the gym. Apparently, all they have are Geodudes, meaning that they will go down easily to Water or Grass-type attacks. You can face two of them in a Double Battle if you'd like, or talk to them to fight them individually.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315493.png">
 
@@ -421,9 +674,60 @@ Roxanne isn't too hard if you have Mudkip. Her 2 Geodude are 4x weak to Water mo
 
 If you don't have Mudkip, you can also try using a Marill or Wingull, who also learn Water Gun early. Lotad and Shroomish are also an option. Although Absorb is not as powerful as Water Gun, it will still make quick work of the 2 Geodude, who are also 4x weak to Grass-type moves.
 
+After defeating her, she'll give you the Stone Badge and TM39 Rock Tomb. The Stone Badge also lets you use Cut in the field, so teach it to your HM friend if you haven't already!
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 ---
 
 ### Knuckle Badge
+
+![](https://archives.bulbagarden.net/media/upload/e/e4/Ruby_Sapphire_Brawly.png)
+
+| Rustboro City |      |
+|---------------|------|
+| Items         | 1/17 |
+| Trainers      | 0/   |
+| New Pokemon   |      |
+
+As you exit the Rustboro Gym, you'll see a team Aqua grunt carrying some stolen goods to the north. We could go after them, but there is one **IMPORTANT** thing to do first - head back to the Trainer's School and talk to Scott **AGAIN** for another **MISSABLE** encounter (3/13)!
+
+
+Now that we can use Cut, there are a few new items we can get in previous areas. Head back south to Route 104 if you'd like to get them now.
+
+---
+
+| Route 104 (north) |       |
+|-------------------|-------|
+| Items             | 12/23 |
+| Trainers          | 9/16  |
+| New Pokemon       |       |
+
+Southeast of the water, there is a tree you can Cut to get an **X Accuracy.** Next, head to Petalburg Woods.
+
+---
+
+| Petalburg Woods |       |
+|-----------------|-------|
+| Items           | 16/23 |
+| Trainers        | 9/16  |
+| New Pokemon     |       |
+
+Head east of the exit and cut the tree to get into the eastern section. A girl there will give you a Miracle Seed (4/27). To the west, there's a recess between two trees. Search in there to find a hidden **Tiny Mushroom**.
+
+![](https://i.imgur.com/z6JZFz0.png)
+
+In the northeast corner you can find a **Great Ball,** and after hopping down a few ledges on the east side, you can find an **X Attack.** Southeast of there, check the empty spot in the corner of the grass patch for another hidden **Tiny Mushroom**.
+
+![](https://i.imgur.com/Ovcrya0.png)
+
+That's all we can get for now, so head to Route 116 east of Rustboro City to continue.
+
+---
+
+***END OF CURRENTLY WRITTEN REVISION CONTENT***
+
+
 
 After defeating Roxanne, go ahead and continue the story until the Dewford City Gym. The fight with your rival in Rustboro City is optional - there's no achievement tied to it.
 
@@ -965,6 +1269,13 @@ Before that, though, we'll have to take down the Pokemon League itself. If you c
 
 In Emerald, the Pokemon League consists of the Dark-type trainer Sidney, the Ghost-type trainer Phoebe, the Ice-type trainer Glacia, the Dragon-type trainer Drake, and the Water-type Champion, Wallace. My recommendation would be to bring an Ice type (useful against Sidney and Drake), an Electric type (useful against Glacia and Wallace), and perhaps a Fighting-type (useful against Sidney and Glacia). Swampert is also not bad, although it may struggle a bit against Drake and Wallace. I would recommend bringing along some PP restoring items like Ethers or Leppa berries, especially if you're planning on primarily using 1 Pokemon.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315508.png">
+
+<big><pre>
+[League Champion (25)](https://retroachievements.org/achievement/27615)
+_Defeat the current champion and become the Pokémon League Champion_
+</pre></big>
+
 The [Bulbapedia walkthrough](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_19) has good tips for every battle. Here's some of my own tips:
 
 ---
@@ -980,7 +1291,7 @@ The [Bulbapedia walkthrough](https://bulbapedia.bulbagarden.net/wiki/Walkthrough
 
 #### Phoebe
 
-* Phoebe's first Dusclops knows Curse, so don't try to set up against it.
+* Phoebe's first Dusclops knows Curse, so don't try to set up against it, as you might need to switch.
 * The second Dusclops and Sableye aren't too much of a threat, as their attacking stats are pretty pitiful. They might be good to set up on, if you'd like. Just watch out for the type coverage the second Dusclops has. 
 * Banette has a respectable 115 Attack, so watch out for its Shadow Ball (which is physical in this gen).
 
@@ -1007,8 +1318,13 @@ The [Bulbapedia walkthrough](https://bulbapedia.bulbagarden.net/wiki/Walkthrough
 * Wallace sends out Wailord first. Its STAB Water Spout can be very dangerous, especially if it uses Rain Dance. However, Water Spout's power will proportionally decrease with its health, so attack quickly to reduce its damage output.
 * Ludicolo and Whiscash are resistant to Electric attacks, and Tentacruel is resistant to Grass attacks, so you'll probably need to bring multiple types to be effective. 
 
+---
+
 ## Step 2: Post-game | **Total points: **
 
+### Catching Latios
+
+Right after you defeat the Pokemon League, you'll
 
 
 ## Step 3: Contests | **Total points: **
