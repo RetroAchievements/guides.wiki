@@ -44,6 +44,7 @@ List of platforms with guides:
 * [Nintendo 64](Nintendo-64)
 * [GameCube](GameCube)
 * [Nintendo DS](Nintendo-DS)
+* [Virtual Boy](Virtual-Boy)
 
 ### Atari
 * [Atari 2600](Atari-2600)
