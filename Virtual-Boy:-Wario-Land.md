@@ -288,9 +288,11 @@ Finally, to get **Totaka meets Wario**, the player must find Totaka's Song in an
 
 # 5) Tips and Tricks
 **SS Ending**
+
 It is recommended to play through the game once to learn the game and learn the levels. The time limit of 90 minutes feels tight, but someone experienced with the game can easily clear it in under an hour. My personal time when I got this ending was 46:02.18. The [level maps on Planet Virtual Boy](https://www.virtual-boy.com/games/virtual-boy-wario-land/guides/955767/) are incredibly helpful for planning each level. Just make sure to pause the game or the emulator while you reference them. Time spent on "status menu" floor still counts even if the visible clock is not ticking.
 ***
 **Cheesing the Dinosaur Fish**
+
 The Dinosaur Fish feels like the hardest boss in the game to get around, especially when trying to do its "humiliated" achievements. However, a consistent strategy to kill it every time exists. After dodging its spike ball three times from across the lake, the Dinosaur Fish will skip across the water. The player should position themselves in the middle of the screen while this happens. When the Dinosaur Fish takes their third jump, the player should jump as high as the can. The Dinosaur Fish should begin to swing their spike ball, moving it out of the way, allowing the player to land on its head.
 <br/><br/>
 In Second Quest, the initial phase of dodging the spike ball is harder. However, standing Wario next to the spike ball on either side of the screen will keep the Dinosaur Fish's spike ball from hitting him.
