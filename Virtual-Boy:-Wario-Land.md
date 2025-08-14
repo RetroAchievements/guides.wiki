@@ -265,9 +265,9 @@ For **I want more!**, the player must simple accrue 20 Extra Lives. These are ea
 _Make a perfect game in the Heart Minigame [300 Coins]._
 </pre></big>
 After each level, the player is given access to two mini-game rooms. These rooms require coins on-hand to play, meaning if the player continues to the save point between floors and "banks" their coins, they cannot be used for the mini-games. The mini-games will also lock after play, giving the player limited chances to earn the achievements. However, they will unlock again after "completing" the previous level.
-
+<br/><br/>
 The first room is where the player can earn the **Heart Stealer** achievement. The game is more skill-based and involve jumping between the foreground and background in order to collect the Hearts going across the screen. Bats are mixed into the parade of Hearts, so the player must time their jumps to collect their spoils. This is further complicated when Bats will appear holding Big Diamond, moving up and down to make them harder to collect. Hitting a bat drops the Heart count to zero, but collecting a Big Diamond is an automatic extra life. To earn the achievement, the player must collect every Heart and Big Diamond that appears in the 300 coin game.
-    
+ <br/><br/> 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/521829.png">
 
 <big><pre>
@@ -275,9 +275,9 @@ The first room is where the player can earn the **Heart Stealer** achievement. T
 _Make a perfect game in the Coin Minigame._
 </pre></big>
 The second mini-game is Coin-based and where the player can earn **Gamble King**. The player is presented with three payment options: 3, 6, and 10 coins. The 3 Coin round will present the player with two mystery balls to open. One contains a lot of coins and the other contains an enemy that will reduce their total coins on-hand. Increasing the payment increases the payout, but also increases the potential losses. Oh, and each step up in payment adds another bat to the mix. To get a perfect game here, the player must simply pick the mystery ball with the Coins twice within three rounds on the 10-Coin difficulty.
-
+<br/><br/>
 To get at least two successes in three round with a 25% chance each time, the math works out to a 15.625% chance of success.
-    
+    <br/><br/>
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/521286.png">
 
 <big><pre>
@@ -286,3 +286,11 @@ _Enjoy Totaka's Song._
 </pre></big>
 Finally, to get **Totaka meets Wario**, the player must find Totaka's Song in and have it play in the game. Totaka's Song is a goofy little 19-note song that is the signature of Kazumi Totaka that he inserts into most games he works on, usually as an Easter Egg. It is no different here. To find the song, the player must simply beat the game. After the credits roll, the END screen will appear and the player's completion time will display. Leaving the game on this screen for 1 minute and 15 seconds will prompt the song to play. The achievement pops once the last note plays.
 
+# 5) Tips and Tricks
+**SS Ending**
+It is recommended to play through the game once to learn the game and learn the levels. The time limit of 90 minutes feels tight, but someone experienced with the game can easily clear it in under an hour. My personal time when I got this ending was 46:02.18. The [level maps on Planet Virtual Boy](https://www.virtual-boy.com/games/virtual-boy-wario-land/guides/955767/) are incredibly helpful for planning each level. Just make sure to pause the game or the emulator while you reference them. Time spent on "status menu" floor still counts even if the visible clock is not ticking.
+***
+**Cheesing the Dinosaur Fish**
+The Dinosaur Fish feels like the hardest boss in the game to get around, especially when trying to do its "humiliated" achievements. However, a consistent strategy to kill it every time exists. After dodging its spike ball three times from across the lake, the Dinosaur Fish will skip across the water. The player should position themselves in the middle of the screen while this happens. When the Dinosaur Fish takes their third jump, the player should jump as high as the can. The Dinosaur Fish should begin to swing their spike ball, moving it out of the way, allowing the player to land on its head.
+<br/><br/>
+In Second Quest, the initial phase of dodging the spike ball is harder. However, standing Wario next to the spike ball on either side of the screen will keep the Dinosaur Fish's spike ball from hitting him.
