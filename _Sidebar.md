@@ -10,7 +10,7 @@
 - [Nintendo DS](Nintendo-DS)
 - [Nintendo DSi](Nintendo-DSi) (Nothing yet!)
 - [Pokémon Mini](Pokemon-Mini) (Nothing yet!)
-- [Virtual Boy](Virtual-Boy) (Nothing yet!)
+- [Virtual Boy](Virtual-Boy)
 ## Atari
 - [2600](Atari-2600)
 - [7800](Atari-7800) (Nothing yet!)
