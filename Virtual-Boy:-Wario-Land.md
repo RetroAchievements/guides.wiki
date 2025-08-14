@@ -4,6 +4,7 @@
 
 |   |   |
 |:--|:--|
+|Game Page|[11703](https://retroachievements.org/game/11703)|
 |Set Difficulty|5|
 |Approximate time to master|8 Hours|
 |Minimum numbers of playthroughs needed|2 (1 First Quest, 1 Second Quest)|
