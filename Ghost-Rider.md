@@ -37,7 +37,7 @@ This guide provides comprehensive details on how to unlock each achievement with
 <img align="left" width="96" height="96" src="https://media.retroachievements.org/Images/111689.png" alt="Ghost Rider - RetroAchievements Mastery Icon">
 
 ```
-Set consists of 61 achievements worth 470 points
+Set consists of 60 achievements worth 465 points
 
 Set released on the 13th of August, 2025
 ```
