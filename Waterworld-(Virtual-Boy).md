@@ -104,7 +104,7 @@ _Score at least 50,000 points_
 _Get to Round 10_
 </pre></big>
 
-#5) Tips
+# 5) Tips
 * Keeping Enola alive is the key to getting any decent score in this game.
 * Hands Off is a hard bonus to get. Survival is very worth it, though. Surviving level 4 with a x4 Enola bonus and all 13 Atollers is worth 11,300 points, which is likely when you'll earn **Keeping the Enemies at Bay**.
 * If you make it to Round 10, you will have likely earned every achievement except for maybe **I'd Gladly Give My Life For Them (Not Really)**.
