@@ -381,11 +381,11 @@ Ditto (mudkip) 3430/3431?
 
 [**Step 1: Story**](#step-1-story--total-points-336)
 
-This section will cover all of the story achievements, as well as any sidequests that become available. I'll also include achievements for catching Pokemon (legendaries and Feebas) as they pop up.
+
 
 There are no level cap or other arbitrary requirements for Gym battles, so feel free to battle however you see fit. It's very possible to steamroll the entire game using Swampert (or [Mudkip](https://retroachievements.org/game/22853)) if you want. I'll make suggestions for fights, but if you find something that works for you, feel free to use that instead.
 
-Because the achievements are pretty sparse, I won't go too in-depth on the story. If you want a beat-by-beat walkthrough, I highly recommend the  [Bulbapedia walkthrough](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_17#Routes_132,_133,_and_134_(optional)). I'll also be linking to it fairly often.
+
 
 Things to remember:
 
@@ -458,8 +458,6 @@ _Receive a free Potion sample in Oldale Town_
 </pre></big>
 
 Standing near the entrance to Oldale Town is a worker wearing an apron. Talk to her, and she'll lead you to the Poke Mart, giving you a free Potion (and a free achievement!)
-
-I believe this Potion also counts as our first gift item, out of 27 (1/27).
 
 
 Once you're ready (make sure to heal at the Pokemon Center), head to Route 103 north of Oldale Town for the first Rival battle.
@@ -595,7 +593,7 @@ You'll find an **Ether** shortly to the north after that. That's all we can find
 | Trainers          | 9/16  |
 | New Pokemon       |       |
 
-You can talk to the guy near the berry patch to get TM09 Bullet Seed. The building nearby is the Pretty Petal Flower Shop.
+You can talk to the guy near the berry patch to get TM09 Bullet Seed. This is our first of 27 "gift items" for the [Gifted Kid](https://retroachievements.org/achievement/537125) achievement. The building nearby is the Pretty Petal Flower Shop.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611445.png">
 
@@ -618,7 +616,7 @@ When you're ready, head north to continue to Rustboro City.
 | Rustboro City |      |
 |---------------|------|
 | Items         | 1/17 |
-| Trainers      | 0/   |
+| Trainers      | 0/21 |
 | New Pokemon   |      |
 
 Before you enter Rustboro City itself, you can squeeze through the fence on the east side of the entrance from Route 104 to follow a path to an **X Defend.**
@@ -627,7 +625,7 @@ Next, there's a pink-haired boy who gives you a gift Premier Ball (3/27) on the 
 
 West of the Pokemon Center, you'll find the Cutter's House, where you can get HM01 Cut.
 
-**Before you head to the Gym,** head to the Trainer's School east of the Pokemon Center. In the corner, you'll find Scott, in his **MISSABLE** second appearance. Make sure you talk to him before you beat Roxanne!
+**Before you head to the Gym,** head to the Trainer's School east of the Pokemon Center. In the corner, you'll find Scott, in his **MISSABLE** second appearance. Make sure you talk to him *before* you beat Roxanne!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609851.png">
 
@@ -666,7 +664,7 @@ There are three trainers in the gym. Apparently, all they have are Geodudes, mea
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315493.png">
 
 <big><pre>
-[Hard as a Rock (10)](https://retroachievements.org/achievement/27596)
+[Rockin' Whiz (10)](https://retroachievements.org/achievement/27596)
 _Defeat Roxanne to earn the Stone Badge_
 </pre></big>
 
@@ -687,13 +685,82 @@ After defeating her, she'll give you the Stone Badge and TM39 Rock Tomb. The Sto
 | Rustboro City |      |
 |---------------|------|
 | Items         | 1/17 |
-| Trainers      | 0/   |
+| Trainers      | 0/21 |
 | New Pokemon   |      |
 
 As you exit the Rustboro Gym, you'll see a team Aqua grunt carrying some stolen goods to the north. We could go after them, but there is one **IMPORTANT** thing to do first - head back to the Trainer's School and talk to Scott **AGAIN** for another **MISSABLE** encounter (3/13)!
 
 
-Now that we can use Cut, there are a few new items we can get in previous areas. Head back south to Route 104 if you'd like to get them now.
+Now that we can use Cut, there are a few new items we can get in previous areas. You can get them now, but we'll be heading back that way a little later, so head to Route 116 east of Rustboro City to continue.
+
+---
+
+| Route 116   |                                |
+|-------------|--------------------------------|
+| Items       | 6/17                           |
+| Trainers    | 10/21                          |
+| New Pokemon | Nincada, Whismur, Abra, Skitty |
+
+Plenty of new Pokemon to catch here. Abra is skittish and will Teleport out of battle immediately - your best bet is probably to throw a ball first thing, or try and put it to sleep or paralyze it.
+
+For items, you can find a **Repel** near the Bug catcher on the southwest side, and an **X Special** on a rocky ledge to the east of the cave.
+
+There's a maze of items and trainers on the northern side of the route - you'll need Cut to get in. Inside, you can find a **Potion** on the eastern side past two trainers, and a hidden **Super Potion** tucked in a corner near the ledge.
+
+![](https://i.imgur.com/1Bu6kzi.png)
+
+Finally, south of the Berries, there's an **Ether** to collect.
+
+
+---
+
+| Rusturf Tunnel |       |
+|----------------|-------|
+| Items          | 7/17  |
+| Trainers       | 10/21 |
+| New Pokemon    |       |
+
+There's a pretty obvious **Poke Ball** to the north as you enter, so go ahead and take it.
+
+Whismur is a 100% encounter in this cave, so if you didn't catch one before, now's a good time.
+
+After that, defeat the grunt. There's nothing else to do in this tunnel for now, so go ahead and return to Rustboro City.
+
+---
+
+| Rustboro City |       |
+|---------------|-------|
+| Items         | 7/17  |
+| Trainers      | 10/21 |
+| New Pokemon   |       |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609833.png">
+
+<big><pre>
+[Amazing Tech in the Palm of Your Hand (1)](https://retroachievements.org/achievement/537186)
+_Receive the PokéNav from the Devon Corporation president_
+</pre></big>
+
+As you enter Rustboro, the Devon researcher will thank you and bring you to the president. The President will give you a PokeNav, and will ask you to deliver a letter to Steven in Dewford Town. 
+
+The PokeNav functions as a map, and (after you exit the building) a cell phone that you can register Trainers on for rematches. There are a couple of trainers we've already battled that can be registered. None of them are strictly required for any achievements (except Roxanne, but she will call you herself a little later in the story).
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611448.png">
+
+<big><pre>
+[How About a Little Battle? (3)](https://retroachievements.org/achievement/537115)
+_Defeat your rival at Rustboro City or Route 104_
+</pre></big>
+
+**MISSABLE**
+
+*This battle is optional, making this achievement missable.*
+
+
+Your rival will be waiting right near the Poke Mart, and will talk to you if you attempt to leave to the south. They will challenge you to a battle, [with their team depending on your starter choice](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_3#Rival_Battle_2_(optional)) (and your gender, apparently). This battle shouldn't be too hard, especially if you have six Pokemon. Treecko may be a threat to Mudkip, but he doesn't seem to know that using Absorb is an instant win button. 
+
+After the battle, we'll head back to Mr. Briney's House on the southern part of Route 104. Along the way, we can get the items Cut unlocked.
 
 ---
 
@@ -721,22 +788,51 @@ In the northeast corner you can find a **Great Ball,** and after hopping down a 
 
 ![](https://i.imgur.com/Ovcrya0.png)
 
-That's all we can get for now, so head to Route 116 east of Rustboro City to continue.
+Finally, head back to south Route 104 and talk to Mr. Briney in his hut to take the boat to Dewford Town.
 
 ---
 
-***END OF CURRENTLY WRITTEN REVISION CONTENT***
+| Dewford Town |                     |
+|--------------|---------------------|
+| Items        | 0/26                |
+| Trainers     | 0/23                |
+| New Pokemon  | Magikarp, Tentacool |
+
+In Dewford Town, you might notice some people talking about a "trendy phrase" in all-caps (like "GOING GAME" in my case). Whatever you do, **DO NOT CHANGE IT** at this point, as you can use it to make catching a specific Pokemon much easier.
+
+Right when you get to Dewford Town, you can talk to the guy inside the house next to the pier to get a Silk Scarf (5/27).
 
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609853.png">
 
-After defeating Roxanne, go ahead and continue the story until the Dewford City Gym. The fight with your rival in Rustboro City is optional - there's no achievement tied to it.
+<big><pre>
+[Fishing Trainee (2)](https://retroachievements.org/achievement/537206)
+_Receive the Old Rod in Dewford Town_
+</pre></big>
 
-In Dewford City, make a note of the trendy phrase, but **do not change it**, as having it set to default will help you find Feebas much more easily.
+
+Talk to the fisherman near the Gym to get the Old Rod. You can use it in the nearby water to catch Magikarp and Tentacool.
+
+
+If you'd like, you can go to the north to fight a few trainers or catch some new Pokemon in Granite Cave. Otherwise, get ready to fight Brawly.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611449.png">
+
+<big><pre>
+[Battle Addict - Dewford (5)](https://retroachievements.org/achievement/537117)
+_Defeat every trainer in Dewford gym_
+</pre></big>
+
+**MISSABLE**
+
+*You cannot battle the gym trainers after you defeat the leader, making this achievement missable.*
+
+There are six trainers in the Gym, with a mix of level 13 Fighting type Pokemon. The Gym is dark, so make sure you defeat them all before you challenge Brawly!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315494.png">
 
 <big><pre>
-[Martial Artist (10)](https://retroachievements.org/achievement/27597)
+[The Big Hit (10)](https://retroachievements.org/achievement/27597)
 _Defeat Brawly to earn the Knuckle Badge_
 </pre></big>
 
@@ -747,45 +843,355 @@ Brawly is a little tougher, but if you evolve some of your Pokemon he shouldn't 
 * Taillow is not bad. Although it is neutral to Fighting moves due to its Normal typing, it learns the powerful Wing Attack at level 13.
 * Ralts is a decent option, although it won't be able to take hits very well. You could evolve it into Kirlia at level 20 if you wanted. The first floor of Granite Cave north of Dewford Town is a great place to train Ralts.
 * Don't bother trying to decrease Makuhita's accuracy (or boost your own evasion with Double Team), as Vital Throw will always hit regardless of accuracy.
-* As Brawly's team only knows Fighting-type moves, Sableye (catchable in Granite Cave) will be completely invincible.
+* As Brawly's team only knows Fighting-type moves, Sableye (catchable in B1F of Granite Cave) will actually be completely invincible.
+
+After defeating Brawly, he'll give you the Knuckle Badge, which allows you to use Flash outside of bettle. He'll also give you TM08 Bulk Up.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
 ### Dynamo Badge
 
-After defeating Brawly, deliver the letter to Steven and then head on to Slateport to continue the story (or go back to Rustboro for the EXP Share from Mr. Stone if you want).
+![](https://archives.bulbagarden.net/media/upload/b/b8/Ruby_Sapphire_Wattson.png)
 
-In Slateport, you can challenge the Battle Tent if you want, but there's no achievement for it.
+| Route 106   |      |
+|-------------|------|
+| Items       | 3/26 |
+| Trainers    | 2/23 |
+| New Pokemon |      |
+
+After defeating Brawly, head north to the beach of Route 106. There are two Fishermen here to defeat, and a couple of Hidden Items.
+
+Southeast of the first fisherman, there is a hidden **Heart Scale**.
+
+![](https://i.imgur.com/tyQf98N.png)
+
+On an isolated rock, there is a hidden **Stardust**
+
+![](https://i.imgur.com/EfYPq92.png)
+
+On the end of the path north of the cave, there is a hidden **Poke Ball.**
+
+![](https://i.imgur.com/q8p8g2X.png)
+
+Next, head into Granite Cave.
+
+---
+
+| Granite Cave |                                         |
+|--------------|-----------------------------------------|
+| Items        | 6/26                                    |
+| Trainers     | 2/23                                    |
+| New Pokemon  | Makuhita, Zubat, Geodude, Aron, Sableye |
+
+As you enter, talk to the Hiker to get HM05 Flash. It's not strictly necessary, but it will be helpful in navigating the lower floors.
+
+On the first floor, near the ladder, is an **Escape Rope.**
+
+On B1F, turn south at the first intersection to find a **Poke Ball**.
+
+On B2F, you'll pass by an elevated ledge with a light gray rock. Search it to find a hidden **Everstone.**
+
+![](https://i.imgur.com/yb7t6Ja.png)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609834.png">
+
+<big><pre>
+[Rocky Courier (4)](https://retroachievements.org/achievement/537187)
+_Deliver the Letter to Steven_
+</pre></big>
+
+Hand over the Letter to Steven, and this achievement should pop. At this point, you can use the Escape Rope to exit, or walk all the way back out.
+
+---
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609861.png">
+
+<big><pre>
+[Devon Delivery (3)](https://retroachievements.org/achievement/537214)
+_Receive the Exp. Share_
+</pre></big>
+
+After delivering the Letter to Steven, you can return to Rustboro City to get the EXP Share item from the Devon President. You don't have to do it right away if you don't want to, though.
+
+---
+
+You can talk to Mr. Briney in Dewford Town to head to Slateport City. He'll drop you off on Route 109, just south of the city.
+
+| Route 109   |      |
+|-------------|------|
+| Items       | 6/15 |
+| Trainers    | 9/30 |
+| New Pokemon |      |
+
+There are five hidden items on the beach. First, west of Mr. Briney's ship, there is a **Revive.**
+
+![](https://i.imgur.com/d0Cj5xm.png)
+
+On the eastern edge of the beach, near two tubers, is an **Ether.**
+
+![](https://i.imgur.com/jYtThcq.png)
+
+Under an umbrella on the western side is a **Heart Scale.**
+
+![](https://i.imgur.com/AifbG4u.png)
+
+Directly north of the old man with the Zigzagoon is another **Heart Scale.**
+
+![](https://i.imgur.com/e5ELx29.png)
+
+Finally, under a towel (?) on the western edge of the beach is a **Great Ball.**
+
+![](https://i.imgur.com/4KV1hwp.png)
+
+There's also a **Potion** out in the open, and a female Tuber will give you a Soft Sand (6/27).
+
+There are six trainers out on the beach. Some of them are hiding under umbrellas, so watch out!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609854.png">
+
+<big><pre>
+[Drinks on the House (3)](https://retroachievements.org/achievement/537207)
+_Complete the Seashore House challenge and receive a prize_
+</pre></big>
+
+The remaining three trainers are located in the Seashore House. After defeating them, talk to the guy in the north to get a 6-pack of Soda Pops.
+
+---
+
+| Slateport City |      |
+|----------------|------|
+| Items          | 6/15 |
+| Trainers       | 9/30 |
+| New Pokemon    |      |
+
+There are quite a few things to do in Slateport City. 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609855.png">
+
+<big><pre>
+[Crush Those Berries (2)](https://retroachievements.org/achievement/537208)
+_Receive a Powder Jar in Slateport's Market_
+</pre></big>
+
+In the northeast corner of the market, a woman in red will give the Powder Jar to you.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609857.png">
+
+<big><pre>
+[Friendship Is Amazing! (3)](https://retroachievements.org/achievement/537210)
+_Receive the Soothe Bell for showing a friendly Pokémon to a woman in the Pokémon Fan Club_
+</pre></big>
+
+The Pokemon Fan Club is located west of the Poke Mart. If you show a Pokemon with a high Friendship value to the woman near the north wall, she will give you a Soothe Bell. I was able to get it at this point with my Marshtomp. If your friendship isn't high enough, you can grind it out by walking back and forth repeatedly (or just come back later).
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609856.png">
+
+<big><pre>
+[Pinnacle of Training (5)](https://retroachievements.org/achievement/537209)
+_Be awarded an Effort Ribbon in the Slateport Market_
+</pre></big>
+
+If you talk to the woman next to the Energy Guru in Slateport Market, she will give your Pokemon a ribbon if it has maxed-out [Effort Values](#effort-values). This likely isn't the case unless you've been doing some serious grinding, but make sure to come back later.
+
+Once you're ready to continue, head to the Shipyard, talk to the balding man a little north, and then head to the Oceanic Museum to find Captain Stern.
+
+On the first floor, there's a grunt near the entrance that will give you TM46 Thief (7/27). This isn't actually missable - he will hang around after all the other grunts leave. How conscientious! 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609835.png">
+
+<big><pre>
+[Fight at the Museum (3)](https://retroachievements.org/achievement/537188)
+_Defeat Team Aqua at the Oceanic Museum_
+</pre></big>
+
+Stern is on the second floor - just talk to him and defeat two team Aqua grunts to get this achievement.
+
+As you exit the museum, you will run into Scott again (4/13). After that, **immediately** head over to the Battle Tent in the northwest part of the city. As you enter, Scott will again walk out, in a **MISSABLE** encounter (5/13).
+
+As you enter the Battle Dome, you can talk to the sailor on the left to get TM41 Torment (8/27). After that, you can challenge the Battle Tent.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611450.png">
+
+<big><pre>
+[Trainer Extraordinaire - Slateport (5)](https://retroachievements.org/achievement/537128)
+_Win at the Slateport Battle Tent and receive a prize_
+</pre></big>
+
+The Slateport Battle tent is reminiscent of the Battle Factory in the Battle Frontier. You'll be presented with six random level 30 Pokemon, and must choose three. Note that the Pokemon you choose first will be the one that is sent out first. You can look at the summaries of the Pokemon to see which moves they have.
+
+You'll battle against three trainers. At the end of each battle, you can choose to swap out one of your Pokemon with one of the previous trainer's.
+
+It's possible to get unlucky with the Pokemon selection, but it shouldn't be too hard to get a team you can win three battles with. Once you win, you'll be rewarded with a Full Heal.
+
+(Funnily enough, there's a guy right outside that says he's going to compete in the Battle Tent, but he needs to catch some Pokemon first. Does he know?)
+
+
+Before you leave Slateport, you may want to buy a Harbor Mail at the Poke Mart for an upcoming achievement. After that, you can head north to Route 110.
+
+---
+
+| Route 110   |                                          |
+|-------------|------------------------------------------|
+| Items       | 6/15                                     |
+| Trainers    | 11/30                                    |
+| New Pokemon | Electrike, Minun, Gulpin, Oddish, Plusle |
+
+Plusle is a little rare on this route (2%), but you can get one later in a trade, so don't worry too much if you don't catch it.
+
+On Route 110, after beating a pair of trainers, you'll come across the Trick House. There are 8 puzzles to do in the Trick House, and one unlocks after every badge from here on out. Enter to challenge the first puzzle.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609888.png">
+
+<big><pre>
+[Trick Master Is Fabulous (3)](https://retroachievements.org/achievement/537241)
+_Defeat every trainer and find every item in the first Trick House puzzle_
+</pre></big>
+
+**MISSABLE**
+
+*Once you beat the Trick House puzzles, any items and Trainers you missed will be inaccessible.*
+
+Make sure you bring a Pokemon with Cut for this one. There are three trainers and one item (an Orange Mail) in this maze. They're pretty obvious, so it shouldn't be too hard.
+
+---
+
+After the Trick House, we can take a quick detour to the west onto the other half of Route 103 to finish up our first item achievement.
+
+| Route 103   |       |
+|-------------|-------|
+| Items       | 3/3   |
+| Trainers    | 10/12 |
+| New Pokemon |       |
+
+There are six trainers to battle here (the final two are swimming in the water).
+
+In the maze to the north, you can find a **PP Up** and a **Guard Spec.** This should finish up the first item achievement!
+
+---
+
+Head back out to Route 110 to continue.
+
+| Route 110   |       |
+|-------------|-------|
+| Items       | 12/15 |
+| Trainers    | 17/30 |
+| New Pokemon |       |
+
+Past the Trick House, there is a **Dire Hit** near the Youngster. In one of the empty patches northeast of the Youngster, there is a hidden **Full Heal.**
+
+![](https://i.imgur.com/PObMYJB.png)
+
+Continue north to our next Rival battle.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315487.png">
 
 <big><pre>
-[Friendly Rivalry (5)](https://retroachievements.org/achievement/27593)
+[Long Time No See! (5)](https://retroachievements.org/achievement/27593)
 _Defeat your Rival on Route 110_
 </pre></big>
 
-Our next achievement is defeating the Rival on Route 110 north of Slateport City. This time, they will come with a Slugma, Wingull, and the second form of their starter (Grovyle, if you chose Mudkip). Of these three, Grovyle is the threat. Marshtomp can probably get some damage in with Mud Shot, but might not be able to survive an Absorb, as it is 4x weak to Grass moves. If you have a few level ~20 Pokemon, it probably shouldn't be too hard to combine their efforts and take Grovyle down, especially if they're evolved. Kirlia, Golbat and Hariyama are good options.
+This time (assuming you chose Mudkip), they will come with a Slugma, Wingull, and Grovyle. Of these three, Grovyle is the threat. Marshtomp can probably get some damage in with Mud Shot, but might not be able to survive an Absorb, as it is 4x weak to Grass moves. If you have a few level ~20 Pokemon, it probably shouldn't be too hard to combine their efforts and take Grovyle down, especially if they're evolved. Kirlia, Golbat and Hariyama are good options.
 
-If you need to train a bit, you can  head west to some Trainers on Route 103, or you can explore the Trick House here on Route 110. You'll need to do all the Trick House puzzles for an achievement, so you might as well do it now while the Exp is still useful!
+After the fight, they'll give you the Itemfinder. Put it to good use by finding a hidden **Great Ball** north of the battle site.
+
+![](https://i.imgur.com/pTdRHUM.png)
+
+You can also find a hidden **Revive** north of the double battle with the Collector and Guitarist.
+
+![](https://i.imgur.com/BIUOJxI.png)
+
+West of the Triathlete and Psychic battle, you'll find an **Elixir,** and there is a hidden **Poke Ball** in one of the empty patches to the north.
+
+![](https://i.imgur.com/BGy0yU5.png)
+
 
 ---
 
-After defeating your Rival, continue the story until Wattson's gym in Mauville City. While you're in Mauville City, pick up the Mach bike so you have it for Mirage Tower later.
+
+| Mauville City |      |
+|---------------|------|
+| Items         | 1/12 |
+| Trainers      | /    |
+| New Pokemon   |      |
+
+Again, there's a few things to do in Mauville City. First of all, head east to the gap in the southern fence to find an **X Speed.** After that, head to the nearby house to get HM06 Rock Smash from the self-proclaimed Rock Smash Dude.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609859.png">
+
+<big><pre>
+[Aw Dang It (2)](https://retroachievements.org/achievement/537212)
+_Exchange a Harbor Mail for a Coin Case_
+</pre></big>
+
+
+In the other southern house (next to the Poke Mart), you can trade a piece of Harbor Mail for a Coin Case. If you don't have a piece of Harbor Mail, you can buy one at the Poke Mart in Slateport.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609858.png">
+
+<big><pre>
+[Rydel Rydel Rydel Rydel Rydel Rydel Rydel Rydel (1)](https://retroachievements.org/achievement/537211)
+_Receive a bike of your choice at Rydel's Cycles_
+</pre></big>
+
+Rydel's Cycles is the shop with all of the bikes next to it. Simply talk to him, and he'll give you a bike, free of charge. There are two types: the Mach Bike and the Acro Bike. There are obstacles that require both, but choose the **BLANK** Bike for now.
+
+Next, head to the Game Corner. Before you buy any coins, talk to the guy to the east near the trash can. He'll give you 20 coins as a gift (9/27), but as user kirbopolous notes in the [Gifted Kid](https://retroachievements.org/achievement/537125) comments, he'll only give them to you if you have zero coins.
+
+The girl to the left of the counter will give you a doll matching your starter (10/27). 
+
+You can play at the Game Corner a bit if you'd like, but there aren't any achievements to earn right now.
+
+Finally, you can challenge Wally in front of the Mauville Gym for an achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/609836.png">
+
+<big><pre>
+[Still a Novice (2)](https://retroachievements.org/achievement/537189)
+_Defeat Wally at the entrance to the Mauville Gym_
+</pre></big>
+
+He just has a level 16 Ralts, so he shouldn't be too hard. If you have a Dark type, he won't be able to hit it at all.
+
+After the battle, Scott will appear (6/13). If you're not at 6/13, reset your save and head back to the Battle Tent in Slateport!
+
+With Wally defeated, you can either explore the areas around Mauville City or go ahead and challenge the Gym. For this guide, I'll challenge the gym first.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611451.png">
+
+<big><pre>
+[Battle Addict - Mauville (5)](https://retroachievements.org/achievement/537118)
+_Defeat every trainer in Mauville gym_
+</pre></big>
+
+**MISSABLE**
+
+*You cannot battle the gym trainers after you defeat the leader, making this achievement missable.*
+
+There are five trainers in the Gym, and they shouldn't be too hard to maneuver to.
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315495.png">
 
 <big><pre>
-[Thunderstruck (10)](https://retroachievements.org/achievement/27598)
+[Swell Shock (10)](https://retroachievements.org/achievement/27598)
 _Defeat Wattson to earn the Dynamo Badge_
 </pre></big>
+
 
 Wattson is a cinch with Marshtomp. Mud Shot will likely KO the first three Pokemon in 1-2 hits, and won't have much trouble KOing Manectric either. The only thing to watch out for is Supersonic from Magneton.
 
 If you don't have Marshtomp, things will probably be a little harder. Geodude from Granite Cave is an option if you're looking for a Ground type. You can also evolve it into Graveler at level 25. Graveler may also be useful for the next few gyms too, so it might not ba a bad idea to grab one. Bringing a Fighting type like Hariyama or Combusken may also be useful for Magneton. Grovyle resists Electric attacks, so it may also be useful. 
 
+Like Brawly's Vital Throw, Shock Wsve will always hit regardless of accuracy, so trying to raise your Evasion is not very useful in this fight.
+
+After defeating Wattson, he will give you the Dynamo badge, allowing you to use Rock Smash outside of battle. He'll also give you TM34 Shock Wave.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 ---
 
-
+**END OF CURRENTLY-WRITTEN REVISION CONTENT**
 
 ### Heat Badge
 
@@ -1158,15 +1564,14 @@ To capture Regirock, I used a Lanturn to paralyze it with Thunder Wave, then use
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/315513.png">
 
-**MISSABLE**
-
-*This achievement is missable if you KO Regice, as it won't respawn.*
-
-
 <big><pre>
 [Crystal Clear Golem (10)](https://retroachievements.org/achievement/27622)
 _Catch Regice in the Island Cave_
 </pre></big>
+
+**MISSABLE**
+
+*This achievement is missable if you KO Regice, as it won't respawn.*
 
 Regice is located in the [Island Cave](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_17#Island_Cave_(optional)) on Route 105 north of Dewford Town. You don't need anything special to challenge Regice - simply read the sign, and run around the whole chamber staying right next to the wall.
 
@@ -1360,10 +1765,237 @@ Hondew (Dry + Bitter)
 
 
 
-## Step 5: Catch 'em All | **Total points: **
+## Step 5: Item/Trainer Achievements | **Total points: **
+
+### Items
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611415.png">
+
+<big><pre>
+[Little Trainer Big World - Items (10)](https://retroachievements.org/achievement/537167)
+_Find every item and hidden item in Littleroot Town, Route 101, Oldale Town, Route 103 and Route 102_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611417.png">
+
+<big><pre>
+[Petals to the Wind - Items (10)](https://retroachievements.org/achievement/537168)
+_Find every item and hidden item in Petalburg City, Route 104, Route 105 and Petalburg Woods_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611419.png">
+
+<big><pre>
+[Learning to Strive - Items (10)](https://retroachievements.org/achievement/537169)
+_Find every item and hidden item in Rustboro City, Route 115, Route 116 and Rusturf Tunnel_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611421.png">
+
+<big><pre>
+[Surfing Shores - Items (10)](https://retroachievements.org/achievement/537170)
+_Find every item and hidden item in Dewford Town, Granite Cave, Route 106, Route 107, Route 108 and the Abandoned Ship_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611423.png">
+
+<big><pre>
+[By Ship and by Bike - Items (10)](https://retroachievements.org/achievement/537171)
+_Find every item and hidden item in Slateport City, Route 109 and Route 110_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611425.png">
+
+<big><pre>
+[Hoenn Meridian - Items (10)](https://retroachievements.org/achievement/537172)
+_Find every item and hidden item in Mauville City, Verdanturf Town, Route 117, Route 118 and New Mauville_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611427.png">
+
+<big><pre>
+[Hot, Hotter, Hottest - Items (10)](https://retroachievements.org/achievement/537173)
+_Find every item and hidden item in Lavaridge Town, Route 111, Route 112, Fiery Path, Mt. Chimney and Jagged Pass_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611429.png">
+
+<big><pre>
+[Cinder Path - Items (10)](https://retroachievements.org/achievement/537174)
+_Find every item and hidden item in Fallarbor Town, Route 113, Route 114 and Meteor Falls_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611431.png">
+
+<big><pre>
+[Welcome to the Jungle - Items (10)](https://retroachievements.org/achievement/537175)
+_Find every item and hidden item in Fortree City, Route 119, Route 120, Scorched Slab and Route 121_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611433.png">
+
+<big><pre>
+[Finisterre - Items (10)](https://retroachievements.org/achievement/537176)
+_Find every item and hidden item in Lilycove City, Safari Zone, Route 122, Mt. Pyre and Route 123_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611435.png">
+
+<big><pre>
+[Too Much Water - Items (10)](https://retroachievements.org/achievement/537177)
+_Find every item and hidden item in Mossdeep City, Route 124, Route 125 and Shoal Cave_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611437.png">
+
+<big><pre>
+[Diving Expedition - Items (10)](https://retroachievements.org/achievement/537178)
+_Find every item and hidden item in Sootopolis City, Route 126 and Route 127_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611439.png">
+
+<big><pre>
+[End of the Line - Items (10)](https://retroachievements.org/achievement/537179)
+_Find every item and hidden item in Ever Grande City, Route 128, Route 129 and Victory Road_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611441.png">
+
+<big><pre>
+[Southern Currents - Items (10)](https://retroachievements.org/achievement/537180)
+_Find every item and hidden item in Pacifidlog Town, Route 130, Route 131, Route 132, Route 133 and Route 134_
+</pre></big>
 
 
+### Trainers
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611416.png">
+
+<big><pre>
+[Little Trainer Big World - Trainers (10)](https://retroachievements.org/achievement/537153)
+_Defeat every trainer in Littleroot Town, Route 101, Oldale Town, Route 103 and Route 102_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611418.png">
+
+<big><pre>
+[Petals to the Wind - Trainers (10)](https://retroachievements.org/achievement/537154)
+_Defeat every trainer in Petalburg City, Route 104, Route 105 and Petalburg Woods_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611420.png">
+
+<big><pre>
+[Learning to Strive - Trainers (10)](https://retroachievements.org/achievement/537155)
+_Defeat every trainer in Rustboro City, Route 115, Route 116 and Rusturf Tunnel_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611422.png">
+
+<big><pre>
+[Surfing Shores - Trainers (10)](https://retroachievements.org/achievement/537156)
+_Defeat every trainer in Dewford Town, Granite Cave, Route 106, Route 107, Route 108 and the Abandoned Ship_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611424.png">
+
+<big><pre>
+[By Ship and by Bike - Trainers (10)](https://retroachievements.org/achievement/537157)
+_Defeat every trainer in Slateport City, Route 109 and Route 110_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611426.png">
+
+<big><pre>
+[Hoenn Meridian - Trainers (10)](https://retroachievements.org/achievement/537158)
+_Defeat every trainer in Mauville City, Verdanturf Town, Route 117, Route 118 and New Mauville_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611428.png">
+
+<big><pre>
+[Hot, Hotter, Hottest - Trainer (10)](https://retroachievements.org/achievement/537159)
+_Defeat every trainer in Lavaridge Town, Route 111, Route 112, Fiery Path, Mt. Chimney and Jagged Pass_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611430.png">
+
+<big><pre>
+[Cinder Path - Trainers (10)](https://retroachievements.org/achievement/537160)
+_Defeat every trainer in Fallarbor Town, Route 113, Route 114 and Meteor Falls_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611432.png">
+
+<big><pre>
+[Welcome to the Jungle - Trainers (10)](https://retroachievements.org/achievement/537161)
+_Defeat every trainer in Fortree City, Route 119, Route 120, Scorched Slab and Route 121_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611434.png">
+
+<big><pre>
+[Finisterre - Trainers (10)](https://retroachievements.org/achievement/537162)
+_Defeat every trainer in Lilycove City, Safari Zone, Route 122, Mt. Pyre and Route 123_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611436.png">
+
+<big><pre>
+[Too Much Water - Trainers (10)](https://retroachievements.org/achievement/537163)
+_Defeat every trainer in Mossdeep City, Route 124, Route 125 and Shoal Cave_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611438.png">
+
+<big><pre>
+[Diving Expedition - Trainers (10)](https://retroachievements.org/achievement/537164)
+_Defeat every trainer in Sootopolis City, Route 126 and Route 127_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611440.png">
+
+<big><pre>
+[End of the Line - Trainers (10)](https://retroachievements.org/achievement/537165)
+_Defeat every trainer in Ever Grande City, Route 128, Route 129 and Victory Road_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/611442.png">
+
+<big><pre>
+[Southern Currents - Trainers (10)](https://retroachievements.org/achievement/537166)
+_Defeat every trainer in Pacifidlog Town, Route 130, Route 131, Route 132, Route 133 and Route 134_
+</pre></big>
+
+
+## Step 6: Catch 'em All / Miscellaneous Achievements
 
 
 
