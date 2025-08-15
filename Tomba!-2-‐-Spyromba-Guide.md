@@ -1,3 +1,7 @@
+(!) This guide has been merged into the "main" Tomba! 2 guide:
+https://github.com/RetroAchievements/guides/wiki/Tomba!-2-The-Evil-Swine-Return-(PlayStation)
+
+
 # 1) Introduction
 
 This is a guide for the "Spyromba" achievement in Tomba! 2.
