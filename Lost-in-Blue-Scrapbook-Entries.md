@@ -138,9 +138,9 @@ These can be found on either of the two beaches at the starting area. You need t
 
 Coconut Crab: these are very large and slow, making them the easiest of the three to catch
 
-Hermit Crab: this has a cone-like shell on its back, and tends to spawn at the edge of the screen. Rapidly tap the shell as you drag it to the lower left
+Hermit Crab: this has a cone-like shell on its back, and tends to spawn at the edge of the screen
 
-Sand Crab: this is the smallest type of crab, and are very fast and hard to catch. Just like with the Hermit Crab, rapidly tap on top of it while dragging it. Don’t be surprised if you fail to catch these a bunch of times – they are absurdly difficult to tap the stylus on, never mind drag them to the backpack
+Sand Crab: this is the smallest type of crab, and are very fast and hard to catch. Don’t be surprised if you fail to catch these a bunch of times – they are absurdly difficult to tap the stylus on, never mind drag them to the backpack
 
 ***
 
