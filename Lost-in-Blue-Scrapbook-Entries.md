@@ -472,7 +472,7 @@ Clay Pot: the other utensil that Skye can use for cooking. Dig this up in the so
 
 Bracelet: if Skye’s friendship value is at max, she will eventually make this for Keith. Serves to boost Keith’s friendship value in Skye Mode
 
-Lunch Box: exclusive to Skye Mode. Make one of these in the cave’s kitchen area so you can give these to Keith, allowing him to refill his Hunger Meter while he’s out
+Lunch Box: exclusive to Skye Mode. Make one of these in the cave’s kitchen area so you can give these to Keith. They don't refill his Hunger meter, but do improve his hidden friendship value
 
 Beautiful Stone: go to the Wasteland Maze and dig in the ground like you would for a Clam. This rarely appears, but apparently has a good chance of showing up near the entrance. It is a blue-colored stone, so it’s easy to spot against the grey dirt
 
