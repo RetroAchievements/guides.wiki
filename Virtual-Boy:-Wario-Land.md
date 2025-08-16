@@ -302,6 +302,8 @@ Finally, to get **Totaka meets Wario**, the player must find Totaka's Song and h
 **SS Ending**
 
 This can be done on First Quest and there is no reason to shoot for this on Second Quest outside of personal accolades. It is recommended to play through the game once to learn the game and learn the levels. The time limit of 90 minutes feels tight, but someone experienced with the game can easily clear it in under an hour. My personal time when I got this ending was 46:02.18. The [level maps on Planet Virtual Boy](https://www.virtual-boy.com/games/virtual-boy-wario-land/guides/955767/) are incredibly helpful for planning each level. Just make sure to pause the game or the emulator while you reference them. Also note that time spent on "status menu" floor still counts even if the visible clock is not ticking.
+
+Just run through the game. You have two goals in every level: Key and Treasure. You do not need to worry about hearts, coins, or enemies. Just grab the two items and get to the elevator. Skip the mini-games and cheese the bosses as best you can. 
 ***
 **Cheesing the Dinosaur Fish**
 
