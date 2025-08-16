@@ -51,7 +51,7 @@ The following are end of round bonus. A round ends when all enemies are cleared 
 |Survival|Lost No Lives|1000|
 |Saved All Atoller|No Atollers Taken|500|
 
-Along with these bonuses, there is one special Atoller named Enola. She is indicated in the game as the only Atoller that is blinking or flashing. She's special to the point that an alert will play if she is grabbed. If Enola is uncaptured at the end of a round, the Enola Bonus multiplier will increase by 1, capping at a x8 multiplier for the round bonus scores.
+Along with these bonuses, there is one special Atoller named Enola. She is indicated in the game as the only Atoller that is blinking or flashing. She's special to the point that an alert will play if she is grabbed. If Enola is uncaptured at the end of a round, the Enola Bonus multiplier will increase by one, capping at a x8 multiplier for the round bonus scores. If Enola is captured, her multiplier will reset to x1.
 
 When a round is over, one Atoller is added to the current count and the process starts again.
 
