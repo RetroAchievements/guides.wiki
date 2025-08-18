@@ -138,6 +138,8 @@ _Obtain the King Dragon Powerup._
 
 **Humiliate the Bosses | Total Points: 225**
 
+***THESE ACHIEVEMENTS ARE MISSABLE.***
+
 To properly humiliate the bosses, the player must enter the boss's arena as small Wario and complete the fight. There are achievements for their initial fights in First Quest and as well as their rematches in Second Quest. In Second Quest, there are extra spike balls in the first three arenas and the bosses are much more aggressive than their First Quest versions.
 
 If the player is defeated, they begin their next life in the elevator outside the boss arena as standard Wario. Since the achievements require the player to enter the arena as small Wario, they must go to the previous level and take damage before entering the fight again.
