@@ -28,7 +28,6 @@ This guide frequently references the World of Balance (WoB) and the World of Rui
 Several achievements that require specific actions, such as not opening a chest or purchasing an item, but the achievement does not unlock until additional actions are taken much later in the game.  These are noted with 🚩 in the guide, but here is a summary:
 * 🚩 Do not open any chests in South Figaro Cave in the World of Balance. 🚩
 * 🚩 Do not open the chest containing Rune Edge in the Moogle Cave of the Narshe Mines. 🚩
-* 🚩 Do not purchase both Magicite in the Jidoor Auction House until you win the Zephyr Cloak in the World of Ruin. 🚩
 * 🚩 Rescue Mog in the World of Balance and learn the Water Rondo dance in Serpent Trench. 🚩
 * 🚩 Make a separate save file on the Floating Continent. 🚩
 * 🚩 Do not attack Doom Gaze until the party can kill it in 4 turns. 🚩
@@ -46,7 +45,7 @@ _Clear the game with no character exceeding level 30_
 While doing a single playthrough is possible for this set, many people will prefer to do this achievement on a 2nd playthrough.  That said, most LLG guides for Final Fantasy 6 aim for level 10 or lower, so this is quite lenient compared to a minimal LLG run.  Here are some tips that can help:
 * Run away from as many battles as you can and aim to leave the WoB with all characters level 25 or lower.
 * Put all characters in the back row to reduce damage while running away. Magic and special commands like Throw and Blitz will still do full damage. 
-* Most bosses do not grant exp.  The Veldt region also does not granted exp, so it can be used to earn GP and learn Magic.  
+* Most bosses do not grant exp.  The Veldt region also does not grant exp, so it can be used to earn GP and learn Magic.  
 * Some exp is unavoidable such as the Mine Cart and Air Force sequence.  Some random encounters also prevent running, such as Ninjas on the Floating Continent.
 * Earned exp is retained after the party is annihilated.  If farming for a drop, be sure to reset after each exp granting kill.
 * In the unpatched versions, the evade stat is bugged and uses the magic evade value instead. Stack Magic Evade % to avoid most attacks.
@@ -189,7 +188,7 @@ Answer "No" to Bannon's request 3 times.  After each refusal, you will be sent b
 **![image](https://user-images.githubusercontent.com/120497130/223468898-e0edfa1f-d266-4c3c-bdad-ba64e506a4f4.png) [River Rats (2)](https://retroachievements.org/achievement/5129)**  
 _Spending TOO MUCH TIME on the Lete River_
 
-Immediately after the save point in the middle of Lete River, select `Up` at the next branch.  This will send you back to the same branch.  Repeat this several times to unlock this achievement.  Note: This is an easy way to level up characters early on, however, you will miss out on stat bonuses granted by Espers upon leveling up, since you have non-equipped at this time.
+Immediately after the save point in the middle of Lete River, select `Up` at the next branch.  This will send you back to the same branch.  Repeat this several times to unlock this achievement.  Note: This is an easy way to level up characters early on, however, you will miss out on stat bonuses granted by Espers upon leveling up, since you have none equipped at this time.
 
 **![image](https://user-images.githubusercontent.com/120497130/223469314-b3e3b6f6-a3a7-424f-9fe2-e6424c4aa0fa.png) [Seafood Soup (5)](https://retroachievements.org/achievement/5130)**  
 _Turn up the heat on your first encounter with Ultros_
@@ -211,7 +210,7 @@ Use Terra to cast fire on Ultros when you run into him after the 2nd save point.
 **![image](https://user-images.githubusercontent.com/120497130/223470912-72c01fe3-44f0-4429-9c90-7b7d788311ab.png) [No, Really! I'm Not a Thief! (5)](https://retroachievements.org/achievement/5522)**  
 _Negotiate Locke's scenario without stealing any clothes (no guard clipping)_
 
-In order to earn this achievement, do not attempt to steal from any merchants or soldiers.  First, turn your Battle Speed to its slowest (6) in Config.  This will allow you to get two hits on the HeavyArmor in between each of hit rounds.  Equip the Genji Gloves that you earned from rejecting Banon and your best 2 weapons.  Attack the heavy armor located to the left of where you started.  The timing is tight, but you should be able to kill him before he kills you.  Consider using a potion if you get low on health.  After killing him, take a hidden passage behind the building and across the river right behind the enemy.  
+In order to earn this achievement, do not attempt to steal from any merchants or soldiers.  First, turn your Battle Speed to its slowest (6) in Config.  This will allow you to get two hits on the HeavyArmor in between each of his rounds.  Equip the Genji Gloves that you earned from rejecting Banon and your best 2 weapons.  Attack the heavy armor located to the left of where you started.  The timing is tight, but you should be able to kill him before he kills you.  Consider using a potion if you get low on health.  After killing him, take a hidden passage behind the building and across the river right behind the enemy.  
 ![image](https://user-images.githubusercontent.com/120497130/223565263-56160570-493a-4244-b193-252e7159c8f7.png)  
 Head into the cafe and go down the stairs next to the bartender.  Kill (don't steal!) the merchant to take his cider.
 Return to the same HeavyArmor and beat him again.  Climb the stairs and offer the cider to the Old Man.  Go down the stairs and give the kid the password: "Courage".  Find the main bedroom in the mansion and go behind the bookcase.  The achievement will unlock before you reach Celes' cell.
@@ -502,12 +501,12 @@ _Cast 7-7-7 Joker Doom_
 
 Now that Setzer has officially joined the team, this achievement can be earned at any time.  Slots are a combination of skill and luck.  Lining up all 7s on the Slot wheel can be difficult to do legitimately.  In fact, the game will change the RNG odds of getting certain combinations if you pause during the slot.  Fortunately, there is a trick that allows use of pause buffering.
 
-At the start of a battle, use an Echo Screen to manipulate the RNG into a state where 7-7-7 is possible even with pausing.  Before any other animations occur (enemy or player), start the Slots on Setzer.  Use pause buffering to line up the slot left slot on the 3rd Chocobo, right before 7 appears. Unpause and quickly press A to get the first 7.  Do the same for the center slot, this time aiming for the 4th Chocobo, right before the 7 appears.  Finally, do the same for the right slot, this time aiming for the 2nd dragon.  If successful, Setzer will cast Joker Doom and unlock this achievement.  If you fail, you will need to start the battle over again to get the right RNG manipulation.
+At the start of a battle, use an Echo Screen to manipulate the RNG into a state where 7-7-7 is possible even with pausing.  Before any other animations occur (enemy or player), start the Slots on Setzer.  Use pause buffering to line up the left slot on the 3rd Chocobo, right before 7 appears. Unpause and quickly press A to get the first 7.  Do the same for the center slot, this time aiming for the 4th Chocobo, right before the 7 appears.  Finally, do the same for the right slot, this time aiming for the 2nd dragon.  If successful, Setzer will cast Joker Doom and unlock this achievement.  If you fail, you will need to start the battle over again to get the right RNG manipulation.
 
 **![image](https://user-images.githubusercontent.com/120497130/223472549-46f25656-c868-43bd-a7c6-60a1f84cf565.png) [Hanging by a Pom-pom (2)](https://retroachievements.org/achievement/6025)**  
 _Choose to rescue Mog_
 
-After the cutscene in Narshe, head to the warehouse on the south east side of the town.  You'll encounter Pickpocket who takes the contents of the chest and runs outside.  Follow him outside and up the path that Terra took in the Magitek armor at the beginning of the game.  Once inside, take the east path and continue to chase Pickpocket.  Once you catch up with him, choose to save Mog by talking to him.  You will have other opportunities to obtain a Gold Hairpin later.
+After the cutscene in Narshe, head to the warehouse on the south east side of the town.  You'll encounter Lone Wolf the Pickpocket who takes the contents of the chest and runs outside.  Follow him outside and up the path that Terra took in the Magitek armor at the beginning of the game.  Once inside, take the east path and continue to chase Lone Wolf.  Once you catch up with him, choose to save Mog by talking to him.  You will have other opportunities to obtain a Gold Hairpin later.
 
 ✅**Mog Dances 7 out of 8**
 |![image](https://user-images.githubusercontent.com/120497130/224417209-7eb3ce46-4907-4632-bef5-9452a96a4e94.png) Dance|Alt Name|Battlefield Type|
@@ -534,10 +533,9 @@ All Dances can be learned in the WoR EXCEPT Water Rondo, so be sure to get this 
 ![image](https://user-images.githubusercontent.com/120497130/226152245-a3b207aa-6177-4c0b-818e-8d7773dd9cfb.png) **Magicite 13 out of 26**  
 Travel to Tzen at the northern tip of the Southern Continent.  In the north east corner of town, a thief will sell you Sraphim (Seraph) for 3000gp.
 
-![image](https://user-images.githubusercontent.com/120497130/226152245-a3b207aa-6177-4c0b-818e-8d7773dd9cfb.png) **Magicite 14 out of 26**  
-Travel to Jidoor on the Western continent near Zozo and the Opera House.  Participate in the auction until Golem is available for purchase.  Outbid the competitors to acquire this magicite.  If you fail to outbid, it will show up in the Auction House again.  
-🚩 **Do not purchase both Golem and ZoneSeek (Zona Seeker) in the Auction House.** 🚩  
-Purchasing both will lock out [Patron Auctioneer (10)](https://retroachievements.org/achievement/6440).  We will get the other magicite later.  Feel free to purchase the Cherub Down (Angel Wings) and Cure Ring (Angel Ring).
+![image](https://user-images.githubusercontent.com/120497130/226152245-a3b207aa-6177-4c0b-818e-8d7773dd9cfb.png) **Magicite 15 out of 26**  
+Travel to Jidoor on the Western continent near Zozo and the Opera House.  Participate in the auction until Golem and ZoneSeek (Zona Seeker) are available for purchase.  Outbid the competitors to acquire these two magicite.  If you fail to outbid with either of them, they will show up in the Auction House again.  
+Feel free to also purchase the Cherub Down (Angel Wings) and Cure Ring (Angel Ring) if you want.
 
 |![image](https://user-images.githubusercontent.com/120497130/223925308-05cdd86e-eb5b-4f21-9c0c-60e07e2f55ef.png) Enemy|Alt Name| Notes|
 |--|--|--|
@@ -554,7 +552,7 @@ _Defeat Intangir in his homeland, no instant death moves, no dances_
 
 Intangir is the toughest enemy in the World of Balance, but he has some gimmicks that can make this easy with enough patience.  The enemy will start invisible and asleep at the start of battle.  When he is awoken with magic attacks, he will cast Meteo on all party members and promptly go back to sleep.  The good news is that magic against invisible enemies has a 100% hit rate, meaning we can use spells that normally are hard to hit, such as Stop.
 
-The standard method is to learn Stop from Golem and cast it on Intangir to wake him up and immediately prevent his attacks.  Hit him with your best non-elemental abilities (he will absorb all elemental attacks) and try to survive his Meteo attack if stop wears off.  He has 32000 HP, so this can be a long battle.  Using Gau's Rhinox (Destroyer) rage can be helpful as it will cast Life 3 on party memebers, reviving them if they die.  While the boss is asleep, you can heal up your party and repeat.  Keep in mind that the enemy will run away if he has less than 1280 hp when it wakes up.  Stop will keep him from fleeing, but be sure to burst down his remaining health before it wears off.
+The standard method is to learn Stop from Golem and cast it on Intangir to wake him up and immediately prevent his attacks.  Hit him with your best non-elemental abilities (he will absorb all elemental attacks) and try to survive his Meteo attack if stop wears off.  He has 32000 HP, so this can be a long battle.  Using Gau's Rhinox (Destroyer) rage can be helpful as it will cast Life 3 on party members, reviving them if they die.  While the boss is asleep, you can heal up your party and repeat.  Keep in mind that the enemy will run away if he has less than 1280 hp when he wakes up.  Stop will keep him from fleeing, but be sure to burst down his remaining health before it wears off.
 
 An easier strategy that can also be used by low level groups involves using Demi and Life 3.  Use the Rhinox (Destroyer) rage to cast Life 3 on a few party members.  Then have a party member cast Demi for a whopping 9999 damage.  Intangir will wake up and kill the party but they will be revived with Life 3.  Repeat this until Demi takes off between 2500 and and 1500 health.  On the next round, instead of casting Demi, cast Stop and burn down the rest of his health with your party.  If successful, he will cast 1 last Meteo before dying.
 
@@ -622,7 +620,7 @@ After the banquet, return to the Blackjack located on the southwest part of the 
 **![image](https://user-images.githubusercontent.com/120497130/223472976-104041aa-1647-426e-be0f-1558dc9e0ec4.png) [Psychic Flame (5)](https://retroachievements.org/achievement/6156)**  
 _Defeat FireEater by draining away its Magic Points_
 
-FireEater has 480 MP.  In order to drain MP, Terra or Locke must know Rasp and Osmose, both learned from Shiva.  Start by casting Rasp on the boss to drain large amount of MP.  Once reflect is put up, use Osmose since it ignores reflect.  Osmose will only drain as much MP as the user is missing.  Once it is all drained, the battle ends and the achievement will unlock.
+FireEater has 480 MP.  In order to drain MP, Terra or Locke must know Rasp and Osmose, both learned from Shiva.  Start by casting Rasp on the boss to drain large amounts of MP.  Once reflect is put up, use Osmose since it ignores reflect.  Osmose will only drain as much MP as the user is missing.  Once it is all drained, the battle ends and the achievement will unlock.
 
 ### Esper Caves
 
@@ -680,7 +678,7 @@ All elixirs can be obtained once the Floating Continent is created.  If you miss
 ![image](https://user-images.githubusercontent.com/120497130/224524973-57032ae1-d2b8-4e7c-9eb9-76148e31bf00.png)
 
 🚩 **For LLG runs, all members of your party should be level 24 or lower at the end of the World of Balance.** 🚩    
-This is your last opportunity to learn magic and earn GP on the Veldt without earning exp for a while.  In particular, Celes, Edgar, and Setzer should have useful magic such as Cure and Life.  You will also want roughly 150k GP for an upcoming achievement.  Traveling to the floating continent has some unavoidable exp encounters, so plan accordingly.
+This is your last opportunity to learn magic and earn GP on the Veldt without earning exp for a while.  In particular, Celes, Edgar, and Setzer should have useful magic such as Cure and Life.  You will also want roughly 150k GP for an upcoming achievement.  Traveling to the Floating Continent has some unavoidable exp encounters, so plan accordingly.
 
 ⚠️ Before leaving the World of Balance, double check all achievements in this section to see if any have been missed.  
 * Make sure Mog knows Water Rondo
@@ -741,7 +739,7 @@ If you are unable to save Cid, this achievement will unlock during the following
 **![image](https://user-images.githubusercontent.com/120497130/223576242-e97128fa-77f3-457a-8115-9b3f291815ec.png) [Choose Life (5)](https://retroachievements.org/achievement/6280)**  
 _A healthy fish diet_
 
-In order to save Cid's life, Celes must continually feed him a diet of health fish.  Cid starts with 120 health which decreases every second.  The goal is to raise his health to 255 before it reaches 0.  Head south from Cid's house to find the fishing area.  The goal is to catch fast moving fish while avoiding the slow moving fish.  Each time you feed a fish to Cid, new fish will appear.
+In order to save Cid's life, Celes must continually feed him a diet of healthy fish.  Cid starts with 120 health which decreases every second.  The goal is to raise his health to 255 before it reaches 0.  Head south from Cid's house to find the fishing area.  The goal is to catch fast moving fish while avoiding the slow moving fish.  Each time you feed a fish to Cid, new fish will appear.
 
 |![image](https://user-images.githubusercontent.com/120497130/224608150-c27bf57a-9caa-48d1-bbf4-345e4414a9c0.png)Name|Description|Speed|Health|
 |--|--|--|--|
@@ -859,7 +857,7 @@ As with the Blackjack, party members can be changed by talking to them on the ai
 🚩 **Run away if you encounter Doom Gaze.** 🚩  
 While flying in the Falcon,  you may run into a boss encounter with Doom Gaze.  Do not deal any damage to him until you are ready to kill him in one encounter, otherwise you will be locked out of [N.o...e.s.c.a.p.e...! (10)](https://retroachievements.org/achievement/6801).  Smoke Bombs and Warp can be used to flee immediately.
 
-![image](https://user-images.githubusercontent.com/120497130/226152245-a3b207aa-6177-4c0b-818e-8d7773dd9cfb.png) **Magicite 15 out of 26**  
+![image](https://user-images.githubusercontent.com/120497130/226152245-a3b207aa-6177-4c0b-818e-8d7773dd9cfb.png) **Magicite 16 out of 26**  
 Travel to Cid's House on Solitary Island in the south west corner of the world map.  Return to the beach with the fish to find the Palidor (Quetzalli) magicite.
 
 **![image](https://user-images.githubusercontent.com/120497130/223578817-2648bace-b403-4ea1-bd4e-5e0063eef9a0.png)
@@ -873,15 +871,12 @@ Speak with Duncan to learn the Bum Rush (Phantom Rush) Blitz.  Perform this on a
 
 **![image](https://user-images.githubusercontent.com/120497130/223482334-486361bb-322e-4567-971b-8a76d0753ec7.png) [Patron Auctioneer (10)](https://retroachievements.org/achievement/6440)**  
 _Win all the limited items at the Auction House_
-
-![image](https://user-images.githubusercontent.com/120497130/226152245-a3b207aa-6177-4c0b-818e-8d7773dd9cfb.png) **Magicite 16 out of 26**  
-The remaining limited items can now be purchased at the Auction House in Jidoor.  If you purchased Golem in the WoB, 70k GP is needed to purchase the remaining items.  The following items need to be purchased to unlock this achievement:
-* Zoneseek Magicite
+ 
+The remaining limited items can now be purchased at the Auction House in Jidoor.  If you purchased Golem and ZoneSeek (Zona Seeker) in the WoB, 60k GP is needed to purchase the remaining items.  The following items need to be purchased to unlock this achievement:
+* ZoneSeek (Zona Seeker) Magicite
 * Golem Magicite
 * Hero's Ring (WoR only)
 * Zephyr Cape (WoR only)
-
-As a reminder, the Zephyr Cape will NOT be auctioned if the player has both Zoneseek and Golem.  Only purchase one of these in the WoB and wait to purchase the other until you buy Zephyr Cape in the WoR.
 
 While in Jidoor, stop by Owzer's mansion at the top of town.  Inside the mansion, interact with the painting of flowers to encounter NightShade (Rafflesia).  This is a one time only encounter, but grants Gau his most broken Rage.  It will charm any creature, including bosses, making them attack themselves.  This is very helpful for LLG runs.  Do not continue into the mansion, as you will need to do it solo with Shadow for [I Work Alone (10)](https://retroachievements.org/achievement/7128)
 
