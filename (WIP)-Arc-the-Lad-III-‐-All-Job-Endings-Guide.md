@@ -40,3 +40,47 @@ Complete Job 3 - Supplies for Hunter Jay.
 ```
 
 This is a rare optional job that has no way of failing it.  Jay will patiently wait as long as needed for the items to be brought to him.  How nice of him!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/575256.png">
+
+```
+All Boxed In [3]
+Complete Job 4 - Nasty Creatures in the House. 
+```
+
+Successfully push all the boxes over each of the holes so the mice can't get in.  If this can be done without needing to reset that will also net "Perfect Pusher"
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/588799.png">
+
+```
+Hard to Push [1]
+Fail to complete Job 4 - Nasty Creatures in the House. 
+```
+
+Once the minigame starts, bring up the menu and choose to give up.
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612087.png">
+
+```
+An Influx of Shoppers [3]
+Complete Job 37 - Make the Shop Prosper.
+```
+
+Send the following characters to speak with each potential shopper:
+
+Spicy: Lutz
+Upset woman: Cheryl
+Hunter: Theo
+Lavender: Alec
+
+This will also net "Efficient Barker"
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612088.png">
+
+```
+Drove Them AWay [2]
+Fail to complete Job 37 - Make the Shop Prosper. 
+```
+
+Have any characters but the ones mentioned above sent to speak with the potential shoppers.  
