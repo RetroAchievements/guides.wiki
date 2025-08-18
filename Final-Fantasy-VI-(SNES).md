@@ -739,7 +739,7 @@ If you are unable to save Cid, this achievement will unlock during the following
 **![image](https://user-images.githubusercontent.com/120497130/223576242-e97128fa-77f3-457a-8115-9b3f291815ec.png) [Choose Life (5)](https://retroachievements.org/achievement/6280)**  
 _A healthy fish diet_
 
-In order to save Cid's life, Celes must continually feed him a diet of healthy fish.  Cid starts with 120 health which decreases every second.  The goal is to raise his health to 255 before it reaches 0.  Head south from Cid's house to find the fishing area.  The goal is to catch fast moving fish while avoiding the slow moving fish.  Each time you feed a fish to Cid, new fish will appear.
+In order to save Cid's life, Celes must continually feed him a diet of healthy fish.  Cid starts with 120 health which decreases every second.  The goal is to raise his health to 255 before it reaches 0.  Head south from Cid's house to find the fishing area.  The goal is to catch fast moving fish while avoiding the slow moving fish.  Each time you feed a fish to Cid or talk to him, new fish will appear.
 
 |![image](https://user-images.githubusercontent.com/120497130/224608150-c27bf57a-9caa-48d1-bbf4-345e4414a9c0.png)Name|Description|Speed|Health|
 |--|--|--|--|
@@ -751,11 +751,11 @@ In order to save Cid's life, Celes must continually feed him a diet of healthy f
 Tips:
 * Collect as many fast and medium fish as you can.  Their totals will add up.
 * There's no way to know if a medium fish is -4 or +16, but they are worth picking up on average
-* If no fish spawn, leave to the world map and return quickly.
+* If no fish spawn or there are only slow fish, talk to Cid and return quickly.
 * Cid's dialog will change based on his health.
 * This can take lots of attempts due to RNG.  Reload if things are not going well.
 
-After saving Cid, return to the fishing spot to get 1 of each fish for your rare items inventory.  Having all 4 is a prerequisite for [So Long and Thanks for All the Fish (25)](https://retroachievements.org/achievement/6889).
+After saving Cid, return to the fishing spot to get 1 of each fish for your rare items inventory. Even after saving Cid, talking to him will still make new fish appear.  Having all 4 is a prerequisite for [So Long and Thanks for All the Fish (25)](https://retroachievements.org/achievement/6889).
 
 ### Southern Continent
 
