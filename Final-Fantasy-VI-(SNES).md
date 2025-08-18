@@ -301,7 +301,7 @@ _Deliver all the letters and items on behalf of the wounded soldier in Mobliz an
 1. Repeat these steps until no more letters show up.
 1. Speak to the soldier to unlock the achievement.
 
-If you have encountered all the enemies in the Rage checklist so far, [Beastlore I (5)](https://retroachievements.org/achievement/6423) can be earned on your first trip to the Vedlt.  This could be recommended for LLG runs as Gau's Rages are some of the best abilities to use against bosses.  Remember that Gau will learn Rages from both the encounter he leapt on and the encounter he returned on.  If you accidently hit Gau, he will not learn the rages from that encounter.  See [Beastlord (25)](https://retroachievements.org/achievement/5432) for tips on how to optimize learning rages.
+If you have encountered all the enemies in the Rage checklist so far, [Beastlore I (5)](https://retroachievements.org/achievement/6423) can be earned on your first trip to the Veldt.  This could be recommended for LLG runs as Gau's Rages are some of the best abilities to use against bosses.  Remember that Gau will learn Rages from both the encounter he leapt on and the encounter he returned on.  If you accidently hit Gau, he will not learn the rages from that encounter.  See [Beastlord (25)](https://retroachievements.org/achievement/5432) for tips on how to optimize learning rages.
 
 ### Serpent's Trench & Nikeah
 
@@ -541,8 +541,8 @@ Feel free to also purchase the Cherub Down (Angel Wings) and Cure Ring (Angel Ri
 |--|--|--|
 |Grenade||Forest west of Veldt|
 |Baskervor|Briareus|East of Veldt|
-|Chimera||East of Vedlt - Forest Only|
-|Celapher|Devourer|East of Vedlt|
+|Chimera||East of Veldt - Forest Only|
+|Celapher|Devourer|East of Veldt|
 |Intangir||Triangle Island|
 
 Triangle Island is located in the north west corner of the map.  Intangir is invisible and asleep at the start of the fight, so simply run from this fight to add it to the Veldt for now.  Alternatively, you can attempt to beat him at this time as well.  This fight will be available until you move into the World of Ruin at the end of the Floating Continent.
@@ -904,7 +904,7 @@ Travel to Narshe and take the back entrance to the mines via Arvis's House.  Spe
 _Find Kuku's Charm and Ribbon she left behind for Mog_
 
 After recruiting Mog, interact with the wall behind him to obtain the Moogle Charm (Molulu's Charm).  In the same room, check the western passage to find a treasure chest.  If it was not opened in the WoB, it will contain a Ribbon.  Once both items are acquired, this achievement will unlock.  
-Note: The Moogle Charm can only be equipped my Mog, but it prevents all enemy encounters while active.  This is great for LLG runs and the main reason we detoured to Narshe.
+Note: The Moogle Charm can only be equipped by Mog, but it prevents all enemy encounters while active.  This is great for LLG runs and the main reason we detoured to Narshe.
 
 ✅**Mog Dances 8 out of 8**
 |![image](https://user-images.githubusercontent.com/120497130/224417209-7eb3ce46-4907-4632-bef5-9452a96a4e94.png) Dance|Alt Name|Battlefield Type|
@@ -931,7 +931,7 @@ _Learn all Dances_
 If you missed any dances, all of them except Water Rondo can be learned in the WoR.
 
 ![image](https://user-images.githubusercontent.com/120497130/226151732-8b92de1b-8723-44c4-9848-a9ffe3174768.png)**Dragon 1 out of 8**  
-Around the Narshe battlefield is a quick moving dragon.  This is the first of 8 dragons in the WoR that will drop rare weapons and other useful items.  Defeating all 8 will grant an Esper and [Dragon Slayer (10)](https://retroachievements.org/achievement/6534).  If it weak to fire and uses mostly ice attacks.  If you struggle with this boss, especially if you are doing a LLG run, come back for it later.
+Around the Narshe battlefield is a quick moving dragon.  This is the first of 8 dragons in the WoR that will drop rare weapons and other useful items.  Defeating all 8 will grant an Esper and [Dragon Slayer (10)](https://retroachievements.org/achievement/6534).  This one is weak to fire and uses mostly ice attacks.  If you struggle with this boss, especially if you are doing a LLG run, come back for it later.
 
 **![image](https://user-images.githubusercontent.com/120497130/223576444-d5735972-2cd0-4bcd-a97a-eb95e0e6aa5a.png)
 [Avenging Vicks and Wedge (10)](https://retroachievements.org/achievement/6535)**  
@@ -984,12 +984,12 @@ Enter the Cave on the Veldt and find Striker (Ichigeki) in one of the chests.  A
 [What is a Man? (10)](https://retroachievements.org/achievement/7286)**  
 _Witness a hidden scene that involves Gau and his father_
 
-With Gau and Sabin in the party, travel northeast of the Veldt to lone house on the Northern Continent.  Speak with Gau's Father for a scene and an achievement.
+With Gau and Sabin in the party, travel northeast of the Veldt to the lone house on the Northern Continent.  Speak with Gau's Father for a scene and an achievement.
 
 ### Colosseum
 
 ✅**Character 8 out of 14**  
-The Colosseum is located in the northwest corner of the map.  Bet the Striker found in the Cave on the Vedlt to battle against Shadow.  Defeating Shadow will add him back into the party.  Shadow is particularly useful as a fighter in the Colosseum since the AI will not use Throw.  If Shadow has no magic, he will only attack.  Even better, he can equip Striker for instant kills on many enemies and has a high base evasion.
+The Colosseum is located in the northwest corner of the map.  Bet the Striker found in the Cave on the Veldt to battle against Shadow.  Defeating Shadow will add him back into the party.  Shadow is particularly useful as a fighter in the Colosseum since the AI will not use Throw.  If Shadow has no magic, he will only attack.  Even better, he can equip Striker for instant kills on many enemies and has a high base evasion.
 
 It is highly recommended to bet the Czarina Gown (Regal Gown) found in Darill's Tomb to obtain a Minerva for Celes.  This is a fantastic piece of armor that will help greatly with [Minerva Twins (10)](https://retroachievements.org/achievement/6887).  The Behemoth Suit can also be bet in exchange for a Snow Muffler (Snow Scarf).  This item is Gau's (and Mog's/Umaro's) best armor and will make him an even more unstoppable force.  Both of the enemies for these exchanges are vulnerable to Striker's instant death ability.
 
@@ -997,7 +997,7 @@ It is highly recommended to bet the Czarina Gown (Regal Gown) found in Darill's 
 [Beyond the Shadows I (10)](https://retroachievements.org/achievement/5653)**  
 _Witness Shadow's first set of dreams_  
 
-Add Shadow to your party and stay at an inn repeated for some hidden scenes involving his backstory.  This achievement will unlock after viewing the final scene.
+Add Shadow to your party and stay at an inn repeatedly for some hidden scenes involving his backstory. The inn should also be one that costs money, and not one that's free or discounted to 1 GP (such as the inn at Thamasa), since most of those won't work for viewing Shadow's dreams. This achievement will unlock after viewing the final scene.
 
 ### Mt. Zozo
 |![image](https://user-images.githubusercontent.com/120497130/223925308-05cdd86e-eb5b-4f21-9c0c-60e07e2f55ef.png) Enemy|Alt Name| Notes|
@@ -1058,7 +1058,7 @@ After you complete the dungeon and find Locke, he will rejoin your party after a
 [Patience Pays III (5)](https://retroachievements.org/achievement/7284)**  
 _Uncurse the Curse Shield_
 
-With Locke in the party, return to Narshe and head to the building north of the relic shop.  In the basement, a man will hand over a Cursed Shield.  This shield will put every status affect on the character that equips it, so be sure to give them a ribbon to counter these affects.  The Cursed Shield will turn into a Paladin Shield by fighting in 256 Magic Point granting battles with it equipped.  The Paladin Shield is the best shield in the game and is key to beating some of the Colosseum bosses.
+With Locke in the party, return to Narshe and head to the building north of the relic shop.  In the basement, a man will hand over a Cursed Shield.  This shield will put every status effect on the character that equips it, so be sure to give them a ribbon to counter these affects.  The Cursed Shield will turn into a Paladin Shield by fighting in 256 Magic Point granting battles with it equipped.  The Paladin Shield is the best shield in the game and is key to beating some of the Colosseum bosses. 
 
 🚩 **Make a separate save before accepting Ragnarok.** 🚩  
 
@@ -1124,7 +1124,8 @@ After obtaining the magicite, speak with Relm to have her rejoin the party.
 **![image](https://user-images.githubusercontent.com/120497130/223578575-0290038d-33c5-4758-84b3-cba9dd2b6158.png)
 [Mascot Relm (3)](https://retroachievements.org/achievement/6221)**  
 _Have Relm dress up in a Moogle Suit_
-The Moogle Suit is found in Owzer's Mansion in the left door at the first split.  It can also be stolen from Dahling (Misty) or SoulDancer(Blade Dancer).  Equip it on Relm to unlock this achievement.
+
+The Moogle Suit is found in Owzer's Mansion in the left door at the first split.  It can also be stolen from Dahling (Misty) or SoulDancer (Blade Dancer).  Equip it on Relm to unlock this achievement.
 
 ### Tower of Fanatics
 
@@ -1168,7 +1169,7 @@ The White Drgn (Holy Dragon) is the easiest of the bunch.  Ensure that all chara
 [Psychic Vampires (10)](https://retroachievements.org/achievement/7298)**  
 _Defeat MagiMaster by draining away his Magic Points_
 
-As with the White Drgn, this is quite simple.  Cast Berserk on the MagiMaster to prevent him from casting spells.  After that, continually cast Rasp to drain the magic points.  When a character runs out, cast Osmose to replenish their MP and go back to rasp.  Normally the boss will cast Ultima as a desperate attack dying, but since he has no MP, it fails!
+As with the White Drgn, this is quite simple.  Cast Berserk on the MagiMaster to prevent him from casting spells.  After that, continually cast Rasp to drain the magic points.  When a character runs out, cast Osmose to replenish their MP and go back to Rasp.  Normally the boss will cast Ultima as a desperate attack while dying, but since he has no MP, it fails!
 
 ⚠️ Save the Megaelixir you earn from defeating the MagiMaster to bet it at the colosseum for [The Master Swordsman (10)](https://retroachievements.org/achievement/7164)
 
@@ -1187,7 +1188,7 @@ As with the White Drgn, this is quite simple.  Cast Berserk on the MagiMaster to
 |Cluck|Medusa Chicken|
 |Warlock|
 
-With Relm and Strago in the party, return the Thamasa for a scene.  The entrance to Ebot's Rock will now be open on the island north of Thamasa.  Collect at least 22 pieces of Coral inside Ebot's Rock and give them to the talking treasure chest to face off against Hidon.  Hidon is the only encounter that can teach Strago GrandTrain.  It will only use it if all the Hidonites are defeated.  Use Life 3 to ensure that it does not wipe the party out
+With Relm and Strago in the party, return to Thamasa for a scene.  The entrance to Ebot's Rock will now be open on the island north of Thamasa.  Collect at least 22 pieces of Coral inside Ebot's Rock and give them to the talking treasure chest to face off against Hidon.  Hidon is the only encounter that can teach Strago GrandTrain.  It will only use it if all the Hidonites are defeated.  Use Life 3 to ensure that it does not wipe the party out.
 
 |![image](https://user-images.githubusercontent.com/120497130/226339950-f3ce4c08-afcf-4755-bfb6-3364c084d3bc.png) Lore|Enemy|Notes|
 |--|--|--|
@@ -1257,7 +1258,7 @@ Gather the party and equip them with the imp equipment farmed earlier.  Turn the
 [Throne Retained (10)](https://retroachievements.org/achievement/7173)**  
 _Defeat Wrexsoul and win a Pod Bracelet_
 
-The Pod Bracelet is a guaranteed drop.  Wrexsoul will possess a character at the start of battle.  When the character is dead or petrified, Wrexsoul will reappear and can be damaged.  Unfortunately, there is no way to know which character is possessed.  After reappearing, hit him with as many ice or non-elemental damage as possible until he possesses another character.  Repeat this until he dies.  This achievement will unlock after the battle ends.
+The Pod Bracelet is a guaranteed drop.  Wrexsoul will possess a character at the start of battle.  When the character is dead or petrified, Wrexsoul will reappear and can be damaged.  Unfortunately, there is no way to know which character is possessed.  After reappearing, hit him with as many ice or non-elemental damage attacks as possible until he possesses another character.  Repeat this until he dies.  This achievement will unlock after the battle ends.
 
 **![image](https://user-images.githubusercontent.com/120497130/223578837-7edf3f33-d623-4d0f-8282-0f6ed35694f8.png)
 [Swordity Sword (10)](https://retroachievements.org/achievement/6890)**  
@@ -1309,14 +1310,14 @@ Interact with the Stone Queen beyond the Blue Dragon to transform Odin into Raid
 
 ### Colosseum & Final Preparations
 
-Most of Strago's Lore can be learned in Kefka's Tower, but there are a few that need to be obtained through other means.  Strago should already know GrandTrain from his fight with Hidon.  Gau can help Strago learn a few others by using the following rages.
+Most of Strago's Lores can be learned in Kefka's Tower, but there are a few that need to be obtained through other means.  Strago should already know GrandTrain from his fight with Hidon.  Gau can help Strago learn a few others by using the following rages.
 |![image](https://user-images.githubusercontent.com/120497130/226339950-f3ce4c08-afcf-4755-bfb6-3364c084d3bc.png) Lore|Enemy|Notes|
 |--|--|--|
 |GrandTrain|Grand Train|Hidon Boss|
 |Big Guard|Mighty Guard|EarthRay/Land Ray Rage|
 |PepUp|Transfusion|Intangir Rage|
 
-Kefka's Tower has a special enemy that uses every Lore ability except 3.  Before going after the final battle, add Strago and Relm to group 2.  Strago will be assigned to a different group later.  Lead group 2 into the tower until you reach an area that looks like a bathroom.  DarkForce (Dark Force) spawns in this area.  They will repeatedly cast Lore abilities until they run out of MP and die (or use Exploder).  Relm can also use Control using the FakeMustache to force it to cast CleanSweep (Tsunami).  This is an excellent opportunity to learn missing lore.  For LLG runs, keep in mind that Strago only learns the rage when the battle is won.  Kill off characters that are close to level 30 before completing the battle to avoid earning exp.
+Kefka's Tower has a special enemy that uses every Lore ability except 3.  Before going after the final battle, add Strago and Relm to group 2.  Strago will be assigned to a different group later.  Lead group 2 into the tower until you reach an area that looks like a bathroom.  DarkForce (Dark Force) spawns in this area.  They will repeatedly cast Lore abilities until they run out of MP and die (or use Exploder).  Relm can also use Control using the FakeMustache to force it to cast CleanSweep (Tsunami).  This is an excellent opportunity to learn missing lores.  For LLG runs, keep in mind that Strago only learns the rage when the battle is won.  Kill off characters that are close to level 30 before completing the battle to avoid earning exp.
 
 |![image](https://user-images.githubusercontent.com/120497130/226339950-f3ce4c08-afcf-4755-bfb6-3364c084d3bc.png) Lore|Alt Name|Notes|
 |--|--|--|
@@ -1383,7 +1384,7 @@ DragoonBoots can be purchased in Thamasa or Tzen.  Equip both relics on Mog and 
 [The Master Swordsman (10)](https://retroachievements.org/achievement/7164)**  
 _Defeat the true Siegfried_
 
-Betting a Megaelixir will initiate a fight against Siegfried, the ultimate boss of the Colosseum.  He has a basic attack and two very powerful magic all of which can deal massive damage.  The quickest way to defeat him is to equip your best physical attack character with the Genji Glove and Offering (Master's Scroll).  This combo will allow them to attack 8 times in a row.  So long as the attacks deal around 5000 damage per hit, Siegfried will die before he has a chance to act.
+Betting a Megaelixir will initiate a fight against Siegfried, the ultimate boss of the Colosseum.  He has a basic attack and two very powerful magic attacks all of which can deal massive damage.  The quickest way to defeat him is to equip your best physical attack character with the Genji Glove and Offering (Master's Scroll).  This combo will allow them to attack 8 times in a row.  So long as the attacks deal around 5000 damage per hit, Siegfried will die before he has a chance to act.
 
 Alternatively, a more RNG dependent strategy can be used since he is vulnerable to stop.  Equip Shadow with Stunner (Kagenui) which has a 25% chance to cast stop when hitting an enemy.  Use the DragoonBoots and Dragon Horn relics to repeatedly jump.  This will avoid some of Siegfried's attacks while also giving multiple chances to hit him with Stop.  Even with this approach LLG runs are unlikely to deal enough damage, so this achievement should be saved until post-game.
 
@@ -1401,6 +1402,7 @@ Keep in mind that equipment can be traded between all characters, even if they a
 **![image](https://user-images.githubusercontent.com/120497130/223576970-c2592ddf-efd1-4015-bbca-b1a84d3c56af.png)
 [Shielded from View (5)](https://retroachievements.org/achievement/6705)**  
 _Find the well-hidden Aegis Shield in Kefka's Tower_
+
 An Aegis shield is hidden in Group 3's path, south of the rotating machinery in the Magitek Factory section.  Go around the machinery and take a hidden path south to find it.  
 ![image](https://user-images.githubusercontent.com/120497130/226506831-bff028ba-aca4-47ba-828a-707ff419d230.png)
 
@@ -1443,7 +1445,7 @@ Defeating all 8 dragons will grant the Crusader magicite.  If all other magicite
 [Goddess of Darkness (10)](https://retroachievements.org/achievement/6000)**  
 _Steal a Red Jacket from and defeat Poltergeist, no instant death moves_
 
-Group 3 will face off against Poltergeist.  Ensure that Locke/Gogo has the Sneak Ring equipped to double the steal chance.  It is tough to steal and will be even more difficult for LLG runs where Locke is a low level.  Cast Vanish on Poltergeist and have Gogo use the Dischord Lore to halve its level.  This will make stealing much easier.  Once the Red Jacket is successfully stolen, finish off the boss (without using instant death moves) to unlock this achievement.
+Group 3 will face off against Poltergeist.  Ensure that Locke/Gogo has the Sneak Ring (Thief's Gloves) equipped to double the steal chance.  It is tough to steal and will be even more difficult for LLG runs where Locke is a low level.  Cast Vanish on Poltergeist and have Gogo use the Dischord Lore to halve its level.  This will make stealing much easier.  Once the Red Jacket is successfully stolen, finish off the boss (without using instant death moves) to unlock this achievement.
 
 **![image](https://user-images.githubusercontent.com/120497130/223577083-2e0ca9cd-0067-47e4-b50d-9cfef0d20447.png)[Doomfiend (10)](https://retroachievements.org/achievement/7126)**  
 _Defeat Doom and learn Forcefield, no instant death moves_
@@ -1458,7 +1460,7 @@ Group 1 will face off against Doom.  Ensure that Strago is in this group as it i
 [Elder Wisdom (10)](https://retroachievements.org/achievement/7157)**  
 _Learn all Lores_
 
-If all previous lore has been learned, this achievement will unlock.  As a reminder, all Lore can be acquired in the WoR.  ForceField is the only missable lore so make sure to bring Strago to that fight by placing him in Group 1 and having that group go left at the switches.  If any are still missing you can leave the dungeon to find them.
+If all previous lores have been learned, this achievement will unlock.  As a reminder, all Lores can be acquired in the WoR.  ForceField is the only missable lore so make sure to bring Strago to that fight by placing him in Group 1 and having that group go left at the switches.  If any are still missing you can leave the dungeon to find them.
 
 **![image](https://user-images.githubusercontent.com/120497130/223577382-dca35d93-e6ef-4206-8798-d834c4072b4d.png)[Goddess of Light (10)](https://retroachievements.org/achievement/6617)**  
 _Defeat Goddess, no instant death moves_
@@ -1545,7 +1547,7 @@ This approach is time consuming so it best used when down to a handful of missin
 [Beyond the Shadows II (10)](https://retroachievements.org/achievement/5132)**  
 _Witness Relm's dream_
 
-Relm's dream requires Shadow to die on the Floating Continent.  Since other WoR achievements require Shadow, make a separate save on the Floating Continent to do this achievement later.  When the party reaches the airship during the escape sequence, immediately jump instead of waiting for Shadow.  The introduction to the WoR will play out the same.  After retrieving the Falcon, travel to the Cave on the Vedlt.  At the end of the cave, Relm will be found instead of Shadow.  Defeat the King Behemoth and witness the scenes in Thamasa.  This achievement will unlock once Relm's finishes her dream.
+Relm's dream requires Shadow to die on the Floating Continent.  Since other WoR achievements require Shadow, make a separate save on the Floating Continent to do this achievement later.  When the party reaches the airship during the escape sequence, immediately jump instead of waiting for Shadow.  The introduction to the WoR will play out the same.  After retrieving the Falcon, travel to the Cave on the Veldt.  At the end of the cave, Relm will be found instead of Shadow.  Defeat the King Behemoth and witness the scenes in Thamasa.  This achievement will unlock once Relm's finishes her dream.
 
 **![image](https://user-images.githubusercontent.com/120497130/223579183-b94b3c8e-236f-465e-8335-a79057b95282.png)
 [Godhand (10)](https://retroachievements.org/achievement/6799)**  
