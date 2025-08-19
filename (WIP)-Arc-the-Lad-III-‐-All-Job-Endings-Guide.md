@@ -94,7 +94,7 @@ Complete Job 38 - Catch the Bazaar Shoplifter!
 
 Complete all stages of the minigame without picking the wrong person.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612268.png">
+<img align="left" width="72" height="72" src="https://retroachievements.org/achievement/538655">
 
 ```
 Mixed Them Up [2]
