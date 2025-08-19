@@ -69,10 +69,10 @@ Complete Job 37 - Make the Shop Prosper.
 
 Send the following characters to speak with each potential shopper:
 
-Spicy: Lutz
-Upset woman: Cheryl
-Hunter: Theo
-Lavender: Alec
+* Spicy: Lutz
+* Upset woman: Cheryl
+* Hunter: Theo
+* Lavender: Alec
 
 This will also net "Efficient Barker"
 
