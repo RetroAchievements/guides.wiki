@@ -1,6 +1,6 @@
 Some general tips:
 * Save often!  All Inns have a save journal that you can use before starting a job.  If saving during a job, consider using a separate slot to be safe.  
-* All jobs are numbered, the easiest way to not miss an optional job is to do them in numerical order.  This will be especially helpful in South Sularto during disc 1 where there will be jobs still in North Sularto along with disc 2 where jobs can show up in any location.
+* All jobs are numbered, the easiest way to not miss an optional job is to do them in numerical order.  This will be especially helpful in South Sularto during disc 1 where there will be jobs still in North Sularto along with disc 2 where jobs can show up in any location.  There is one exception to this, job 40 is only available while working on job 39.
 * Once you accept a job, it must be completed to get any achievements.
 * If you get a prompt when taking a job that it must be given your full attention, that means any in progress jobs will be abandoned.  Refrain from taking this until all in progress jobs are completed.  These will typically be jobs that are required progression, but a few optional jobs will also give this prompt.  To avoid this potentially happening, taking new jobs only when the previous was completed is the safest route.
 * The game will clearly state when you will be unable to return to your current location.  Other than going to South Sularto, all new locations are points of no return on disc 1.  Make sure everything is done before leaving any location.  
@@ -84,3 +84,21 @@ Fail to complete Job 37 - Make the Shop Prosper.
 ```
 
 Have any characters but the ones mentioned above sent to speak with the potential shoppers.  
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612268.png">
+
+```
+Sharp Eyed Alec [3]
+Complete Job 38 - Catch the Bazaar Shoplifter! 
+```
+
+Complete all stages of the minigame without picking the wrong person.
+
+<img align="left" width="72" height="72" src="Unlocked achievement icon link">
+
+```
+Mixed Them Up [2]
+Fail to complete Job 38 - Catch the Bazaar Shoplifter! 
+```
+
+Pick out one of the brothers instead of the shoplifter.
