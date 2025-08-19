@@ -181,3 +181,133 @@ The Jackpot for COSMIC is a multi-step process. First, the player must activate 
 _Get the 7 million point jackpot on Cosmic_
 </pre></big>
 
+# 5) COLONY
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137793.png">
+
+<big><pre>
+[C-O-L-O-N-Y (5)](https://retroachievements.org/achievement/122032)
+_Collect all target letters on Colony_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138330.png">
+
+<big><pre>
+[Final Formation (25)](https://retroachievements.org/achievement/122036)
+_Get the 6 million point jackpot on Colony_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/136453.png">
+
+<big><pre>
+[Rescue Ship (3)](https://retroachievements.org/achievement/124130)
+_Call on the Colony rescue ship for assistance_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/136579.png">
+
+<big><pre>
+[Comet Crack Shot (5)](https://retroachievements.org/achievement/124328)
+_Get a perfect 6 for 6 without missing a shot in the Colony comet mini game_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137799.png">
+
+<big><pre>
+[Hangar Shot (5)](https://retroachievements.org/achievement/125610)
+_Get the 1 million point roulette bonus shot on Colony_
+</pre></big>
+
+# 6) UFO
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137919.png">
+
+<big><pre>
+[U-F-O (3)](https://retroachievements.org/achievement/122033)
+_Collect all target letters on UFO_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137922.png">
+
+<big><pre>
+[Evil Skeleton Hatrick (25)](https://retroachievements.org/achievement/122037)
+_Get the 9 million point jackpot on UFO_
+</pre></big>
+   
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137942.png">
+
+<big><pre>
+[Lucky Star Bonus (10)](https://retroachievements.org/achievement/125703)
+_Get the 1 or 2 million point star bonus on UFO_
+</pre></big>
+
+
+# 7) ALIEN
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137945.png">
+
+<big><pre>
+[A-L-I-E-N (4)](https://retroachievements.org/achievement/122034)
+_Collect all target letters on Alien_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138173.png">
+
+<big><pre>
+[Lair Flair (25)](https://retroachievements.org/achievement/122038)
+_Get the 10 Million point jackpot on Alien_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138174.png">
+
+<big><pre>
+[Alien Ab-puck-tion (10)](https://retroachievements.org/achievement/122042)
+_Get the extra puck on Alien_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138175.png">
+
+<big><pre>
+[Close Encounter of the First Kind (5)](https://retroachievements.org/achievement/125865)
+_Get the 500,000 point Alien head bonus_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138176.png">
+
+<big><pre>
+[MillionLair (5)](https://retroachievements.org/achievement/125866)
+_Get the 1,000,000 point Alien lair bonus_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138182.png">
+
+<big><pre>
+[Close Encounter of the Second Kind (10)](https://retroachievements.org/achievement/125867)
+_Get the 1,000,000 point Alien head bonus_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138183.png">
+
+<big><pre>
+[Two MillionLair (10)](https://retroachievements.org/achievement/125868)
+_Get the 2,000,000 point Alien lair bonus_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138184.png">
+
+<big><pre>
+[Close Encounter of the Third Kind (10)](https://retroachievements.org/achievement/125869)
+_Get the 2,000,000 point Alien head bonus_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138185.png">
+
+<big><pre>
+[Close Encounter of the Fourth Kind (10)](https://retroachievements.org/achievement/125870)
+_Get the 3,000,000 point Alien head bonus_
+</pre></big>
