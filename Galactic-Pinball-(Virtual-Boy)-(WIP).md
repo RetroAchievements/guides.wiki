@@ -1,0 +1,183 @@
+# 1) Synopsis
+
+|   |   |
+|:--|:--|
+|Game Page|[11702](https://retroachievements.org/game/11702)|
+|Set Difficulty||
+|Approximate time to master||
+|Minimum numbers of playthroughs needed|Not Applicable|
+|Number of missable achievements|None|
+|Does difficulty affect achievements?|Not Applicable|
+|Hardest achievement of the set||
+
+# 2) Introduction
+The way this guide is set up is a section for each table. There is an image at the top of the section showing the board in normal play followed by the background story given from the game's instruction manual. Next will be a table detailing each of the key elements of the board with information on effects and scoring, each given a letter. The letter in question references the image below the table, showing where the element is on the board. Relevent achievements are listed throughout the guide.
+
+# 3) General Achievements
+### Top-Score Achievements
+To earn any Top-Score Achievements, the player must earn over 5,000,000 points on the board. The achievements will be granted upon earning 5,000,000 points, not when a name is entered on the high score table.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124089.png">
+
+<big><pre>
+[Cosmic Top Score (10)](https://retroachievements.org/achievement/122027)
+_Break the top score on Cosmic_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124090.png">
+
+<big><pre>
+[Colony Top Score (10)](https://retroachievements.org/achievement/122028)
+_Break the top score on Colony_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124091.png">
+
+<big><pre>
+[UFO Top Score (10)](https://retroachievements.org/achievement/122029)
+_Break the top score on UFO_
+</pre></big>
+ 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124092.png">
+
+<big><pre>
+[Alien Top Score (10)](https://retroachievements.org/achievement/122030)
+_Break the top score on Alien_
+</pre></big>
+
+### Bonus Game Achievement
+
+The Bonus Game can be entered in a variety of ways. To earn the achievement, the player just needs to collect every star in a single "wave" to get a 1,000,000 point bonus for the wave.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120703.png">
+
+<big><pre>
+[Star Bonus (5)](https://retroachievements.org/achievement/122026)
+_Score 1 million points in the star bonus round_
+</pre></big>
+
+### Credits Achievement
+
+Scoring 50,000,000 points on a given board and finishing the game will roll the game's credits and is considered "beating" the game. This is most easily done earning the Jackpot on the UFO board.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137783.png">
+
+<big><pre>
+[Credits Where Credit is Due (50)](https://retroachievements.org/achievement/125603)
+_Earn 50 million points to see the staff credits at game over_
+</pre></big>
+
+# 4) COSMIC
+<p align="center">
+<img width="500" height="292" alt="GalacticPinballCosmic" src="https://github.com/user-attachments/assets/7f8f9191-349b-4cd4-bde2-8da6ea752ae4" />
+</p>
+
+### Background
+
+"You are the pilot in the Space Federation investigating the mysteries of
+the Milky Way.  Many dangers await you including space pirates.  Use your
+pinball skills to solve the mysteries."
+
+### Points of Interest
+<p align="center">
+<img width="500" height="326" alt="GalacticPinballCosmicLabelled" src="https://github.com/user-attachments/assets/46f157c7-c4d4-4ed8-b8ab-3dd555eafacc" />
+</p>
+
+|Letter|Name|Effect Details|Scoring Details
+|:--|:--|:--|:--|
+|A|Asteroids|Cycles between Asteroid, Kickback, and Empty Space when hit.|1,000 per hit|
+|B|Cyber Roulette Plunger|Activates the Bonus Roulette. See below for details.|30,000 per entry
+|C|Meteor|Moves back and forth across the board, blocking the puck's path.|0 points|
+|D|Side Lane|Passing through here grants points for each ball hit.|5,000 per ball|
+|E|UFO|Only appears when launching the puck. Hitting it will send the puck into the Planet.|0 points|
+|F|Main Lane|Passing through here grants points depending on the length traveled.|See below|
+|G|Planet|Grants points and a Target each time it is entered. Resets after three Targets.|(Number of Targets) x 40,000 per entry
+|H|C-O-S-M-I-C Plunger|Entering this plunger granted a letter towards completing the word COSMIC. Resets after six letters.|(Number of letters) x 50,000 per entry|
+|I|Bumpers|Earn points for each hit.|5,000 per hit|
+|J|Jackpot|Getting the puck here will earn the table's Jackpot. See below for details.|7,000,000|
+|K|Bumper Clash Plunger|Enters Bumper Crash mode. See Bonus section for details.|30,000 per entry|
+|L|Lane Change|Hitting all four panels will cause the Main Lane to cycle between lengths 1, 2, 3, and 4.|5,000 per panel|
+|M|Planet Bonus Plunger|Activates the Planet Bonus. Player will have 25 seconds to get the puck into the Planet to earn the bonus.|30,000 per entry|
+|N|Slingshot Bumpers|Bounces the puck.|3,000 per hit|
+
+### Kickback Bonus
+
+If the three Asteroids are turned into Kickbacks, the Kickback Bonus will activate, granting a one-time use Kickback to either gutter.
+
+### Cyber Roulette
+
+|Name|Effect Details|
+|:--|:--|
+|Center Post|Places a kickback between the flippers at the bottom of the board.|
+|Meteor Clash|Removes the Meteor from the board. Lasts until the puck is lost.|
+|Super Kickback|Adds three kickbacks to either gutter.|
+|2x Bonus|Multiples next Lost Bonus by two.|
+|C-O-S-M-I-C Letter|Earns the next COSMIC letter.|
+
+### Planet Targets
+
+Each entry of the Planet grants a Target. Collecting three Targets grants the player the option to play the Bonus Game or earn a Half-Million (500,000) Points.
+
+### Planet Bonus
+After entering the Planet Bonus plunger, the Planet stops pivoting and the player has 25 seconds to enter the Planet. Doing so earns the Planet Bonus, worth 1,000,000 Points.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137791.png">
+
+<big><pre>
+[Planet Bonus (5)](https://retroachievements.org/achievement/125604)
+_Get the 1 million point planet bonus on Cosmic_
+</pre></big>
+
+### C-O-S-M-I-C Bonus
+Earning all six letters in COSMIC will grant the player the 1,000,000 point COSMIC Bonus. Letters can be earned either through the COSMIC Plunger or the Cyber Roulette.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137788.png">
+
+<big><pre>
+[C-O-S-M-I-C (5)](https://retroachievements.org/achievement/122031)
+_Collect all target letters on Cosmic_
+</pre></big>
+
+### Bumper Clash
+
+Activating Bumper Clash makes the Bumpers destructible if hit multiple times. Every Bumper destroyed earns 50,000 points. If all three bumpers are destroyed, the logo for Metroid will appear. If the puck enters the logo, the Shooting Bonus game will start.
+
+### Shooting Bonus
+For the Shooting Bonus game, the puck turns into Samus's ship (of Metroid fame) and the player will shoot enemies in a Galaga-esque sequence. Each enemy destroyed earns 5,000 points. Hitting an enemy with the ship will destroy the enemy, but also the ship, ending the mini-game. Destroying all 50 enemies will earn an extra puck.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/133850.png">
+
+<big><pre>
+[Let's Go Samus (10)](https://retroachievements.org/achievement/122039)
+_Perfect the Metroid mini game to get the extra puck on Cosmic_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/133853.png">
+
+<big><pre>
+[Mission Complete (5)](https://retroachievements.org/achievement/122046)
+_Enter and complete the Metroid minigame on Cosmic without getting hit_
+</pre></big>
+
+### Main Lane
+
+The entrance of the Main Lane is on the left of the Planet. Every Lane Change that occurs changes the length of the Main Lane. At length 2 or higher, if the puck is not hit into the Main Lane fast enough, it will exit at length 1. If the puck can pass the length 1 exit, it will complete its path to the end of the current lane.
+
+|Length|Score|Notes
+|:--|:--|:--|
+|1|20,000|Exits right of the Planet. Exit can also be entered for the same score, exiting on the left of the Planet.|
+|2|50,000|Exits in the Bumper area.|
+|3|80,000|Exits on the bottom-right of the Bumper area. Puck will always enter the Bumper Clash Plunger from here.|
+|4|120,000|Exits at the right flipper. Earns a Jackpot Target.|
+
+### Jackpot
+
+The Jackpot for COSMIC is a multi-step process. First, the player must activate the Lane Change three times, setting the lane to length 4. While the Main Lane is at length 4, every time the puck travels the full length, the player earns a Target. Earning five Targets will activate the Jackpot Chance. The player must then hit the puck onto the ramp outside of the Bumper area to launch the puck into the Vortex, netting the Jackpot of 7,000,000 points.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138187.png">
+
+<big><pre>
+[Drive the Lane and Shoot (25)](https://retroachievements.org/achievement/122035)
+_Get the 7 million point jackpot on Cosmic_
+</pre></big>
+
