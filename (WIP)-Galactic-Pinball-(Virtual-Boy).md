@@ -1,3 +1,15 @@
+
+|Table of Contents|
+|:--|
+|1) Synopsis|
+|2) Introduction
+|3) Tips, Tricks, and General Info|
+|[4) COSMIC](#4-cosmic)|
+|5) COLONY|
+|6) UFO|
+|7) ALIEN|
+|8) General Achievements|
+
 # 1) Synopsis
 
 |   |   |
@@ -11,61 +23,17 @@
 |Hardest achievement of the set|Credits Where Credit is Due|
 
 # 2) Introduction
-The way this guide is set up is a section for each table. There is an image at the top of the section showing the board in normal play followed by the background story given from the game's instruction manual. Next will be a table detailing each of the key elements of the board with information on effects and scoring, each given a letter. The letter in question references the image below the table, showing where the element is on the board. Relevent achievements are listed throughout the guide.
+The way this guide is set up is a section for each table. There is an image at the top of the section showing the board in normal play followed by the background story given from the game's instruction manual. Next will be a table detailing each of the key elements of the board with information on effects and scoring, each given a letter. The letter in question references the image below the table, showing where the element is on the board. Relevant achievements are listed throughout the guide, with table non-specific ones, including Top-Score achievements, listed in the General Achievements section.
 
-# 3) General Achievements
-### Top-Score Achievements
-To earn any Top-Score Achievements, the player must earn over 5,000,000 points on the board. The achievements will be granted upon earning 5,000,000 points, not when a name is entered on the high score table.
+# 3) Tips, Tricks, and General Info
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124089.png">
+### Bumping the Table
 
-<big><pre>
-[Cosmic Top Score (10)](https://retroachievements.org/achievement/122027)
-_Break the top score on Cosmic_
-</pre></big>
+Pressing the B button will cause the table to shake. This is useful for jostling the puck in various ways depending on the situation. If timed right, it might send the puck through a gate or into a bumper or hall. It is also useful for if the puck get stuck in an area and can dislodge it. However, be careful. If the table is shaken too much, it can cause a TILT, disabling the table until the puck falls out of play.
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124090.png">
+### Cradling and Passing the Puck
 
-<big><pre>
-[Colony Top Score (10)](https://retroachievements.org/achievement/122028)
-_Break the top score on Colony_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124091.png">
-
-<big><pre>
-[UFO Top Score (10)](https://retroachievements.org/achievement/122029)
-_Break the top score on UFO_
-</pre></big>
- 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124092.png">
-
-<big><pre>
-[Alien Top Score (10)](https://retroachievements.org/achievement/122030)
-_Break the top score on Alien_
-</pre></big>
-
-### Bonus Game Achievement
-
-The Bonus Game can be entered in a variety of ways, detailed in each table's section. To earn the achievement, the player just needs to collect every star in a single "wave" to get a 1,000,000 point bonus for the wave.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120703.png">
-
-<big><pre>
-[Star Bonus (5)](https://retroachievements.org/achievement/122026)
-_Score 1 million points in the star bonus round_
-</pre></big>
-
-### Credits Achievement
-
-Scoring 50,000,000 points on a given board and finishing the game will roll the game's credits and is considered "beating" the game. This is most easily done earning the Jackpot on the UFO board.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137783.png">
-
-<big><pre>
-[Credits Where Credit is Due (50)](https://retroachievements.org/achievement/125603)
-_Earn 50 million points to see the staff credits at game over_
-</pre></big>
+Being able to cradle and pass the puck is paramount to making good scores in this game. To cradle means to hold the puck on one of the flippers by keeping it raised. To pass, meaning to send the puck to the other flipper, release the flipper and let the puck fall a short ways before tapping it with the flipper. If done right, the puck should bounce off the corner of the slingshot bumper and arc over to the other flipper. It can be tricky to get a feel for this, especially on UFO with its smaller bumpers, but it is an incredibly useful tech.
 
 # 4) COSMIC
 <p align="center">
@@ -454,4 +422,58 @@ _Get the 10 Million point jackpot on Alien_
 <big><pre>
 [A-L-I-E-N (4)](https://retroachievements.org/achievement/122034)
 _Collect all target letters on Alien_
+</pre></big>
+
+# 8) General Achievements
+### Top-Score Achievements
+To earn any Top-Score Achievements, the player must earn over 5,000,000 points on the board. The achievements will be granted upon earning 5,000,000 points, not when a name is entered on the high score table.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124089.png">
+
+<big><pre>
+[Cosmic Top Score (10)](https://retroachievements.org/achievement/122027)
+_Break the top score on Cosmic_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124090.png">
+
+<big><pre>
+[Colony Top Score (10)](https://retroachievements.org/achievement/122028)
+_Break the top score on Colony_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124091.png">
+
+<big><pre>
+[UFO Top Score (10)](https://retroachievements.org/achievement/122029)
+_Break the top score on UFO_
+</pre></big>
+ 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124092.png">
+
+<big><pre>
+[Alien Top Score (10)](https://retroachievements.org/achievement/122030)
+_Break the top score on Alien_
+</pre></big>
+
+### Bonus Game Achievement
+
+The Bonus Game can be entered in a variety of ways, detailed in each table's section. To earn the achievement, the player just needs to collect every star in a single "wave" to get a 1,000,000 point bonus for the wave.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120703.png">
+
+<big><pre>
+[Star Bonus (5)](https://retroachievements.org/achievement/122026)
+_Score 1 million points in the star bonus round_
+</pre></big>
+
+### Credits Achievement
+
+Scoring 50,000,000 points on a given board and finishing the game will roll the game's credits and is considered "beating" the game. This is most easily done earning the Jackpot on the UFO board.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137783.png">
+
+<big><pre>
+[Credits Where Credit is Due (50)](https://retroachievements.org/achievement/125603)
+_Earn 50 million points to see the staff credits at game over_
 </pre></big>
