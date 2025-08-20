@@ -1,14 +1,14 @@
 
 |Table of Contents|
 |:--|
-|1) Synopsis|
-|2) Introduction
-|3) Tips, Tricks, and General Info|
+|[1) Synopsis](#1-synopsis)|
+|[2) Introduction](#2-introduction)|
+|[3) Tips, Tricks, and General Info](#3-tips-tricks-and-general-info)|
 |[4) COSMIC](#4-cosmic)|
-|5) COLONY|
-|6) UFO|
-|7) ALIEN|
-|8) General Achievements|
+|[5) COLONY](#5-colony)|
+|[6) UFO](#6-ufo)|
+|[7) ALIEN](#7-alien)|
+|[8) General Achievements](#8-general-achievements)|
 
 # 1) Synopsis
 
