@@ -465,7 +465,7 @@ The Bonus Game can be entered in a variety of ways, detailed below. To earn the 
 |COSMIC|Enter the Planet Hall three times.|
 |COLONY|Enter the Center Dome five times.|
 |UFO|Use the Bonus Target Chance Hall to open the Right Blast Off Hall and enter said hall three times.|
-|ALIEN||Enter the Bonus Hall five times.|
+|ALIEN|Enter the Bonus Hall five times.|
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120703.png">
 
