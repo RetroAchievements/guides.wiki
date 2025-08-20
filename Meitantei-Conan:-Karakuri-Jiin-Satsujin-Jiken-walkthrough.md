@@ -10,7 +10,7 @@ Heiji Hattori: the Great Detective of the West hailing from Osaka (as opposed to
 
 To swap characters, you need to be Conan first. Go to where they’re standing and talk to them. A speech bubble with the word SWAP will show up, which you need to press the Select button. If you want to stop playing as them, you have to go back to being Conan. Ran, Kogoro and Heiji cannot swap between each other.
 
-The other main mechanic this game has is the Key Words option in the menu. As you gather enough evidence, you will hear a chime. This means an entry has been added to the list of Key Words. In the translation, Ran calls this mechanic Considering. To make progress with a case, you need to analyze the Key Words as they come up, sometimes in a specific order. You can’t use Ran for this, so I always stuck with Conan for this job. Heiji can do this as well, but I never tried it with Kogoro.
+The other main mechanic this game has is the Key Words option in the menu. As you gather enough evidence, you will hear a chime. This means an entry has been added to the list of Key Words. In the translation, Ran calls this mechanic Considering. To make progress with the case, you need to analyze the Key Words as they come up. You can’t use Ran for this, so I always stuck with Conan for this job. Heiji can do this as well, but I never tried it with Kogoro.
 
 The storyline itself isn’t too long, but since this is a visual novel, it can get a bit wordy. Luckily, you have an option in the menu to speed up the text to a faster speed and have it auto-advance itself so you don’t have to worry about mashing. Don’t use this option on your first playthrough. Just enjoy the story and learn what the route is to prepare for the speedrun **I know how to solve a mystery** achievement.
 
