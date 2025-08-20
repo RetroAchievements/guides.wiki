@@ -3,12 +3,12 @@
 |   |   |
 |:--|:--|
 |Game Page|[11702](https://retroachievements.org/game/11702)|
-|Set Difficulty||
-|Approximate time to master||
+|Set Difficulty|7|
+|Approximate time to master|10 hours|
 |Minimum numbers of playthroughs needed|Not Applicable|
 |Number of missable achievements|None|
 |Does difficulty affect achievements?|Not Applicable|
-|Hardest achievement of the set||
+|Hardest achievement of the set|Credits Where Credit is Due|
 
 # 2) Introduction
 The way this guide is set up is a section for each table. There is an image at the top of the section showing the board in normal play followed by the background story given from the game's instruction manual. Next will be a table detailing each of the key elements of the board with information on effects and scoring, each given a letter. The letter in question references the image below the table, showing where the element is on the board. Relevent achievements are listed throughout the guide.
