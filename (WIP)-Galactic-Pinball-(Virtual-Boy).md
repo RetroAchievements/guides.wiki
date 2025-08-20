@@ -317,11 +317,70 @@ _Get the 1 or 2 million point star bonus on UFO_
 
 # 7) ALIEN
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137945.png">
+### Background
+
+"There are wicked aliens out there in the galaxy!  Make them appear, destroy them, and collect the jackpot."
+
+### Aliens
+
+The main gimmick of the ALIEN board is the Aliens themselves. To summon an Alien, the player must shoot the puck into the Alien's Liar at the top-center of the board. It is flanked by drop targets that can be temporarily removed to make it easier to shoot into the lair. Once summoned, the Alien will replace the three bumpers in the middle of the board for a time. During the time, the player can attack the Alien with the puck. After enough attacks, the music will change and the arrow to the Alien Hall will flash. This means the Alien Bonus is active and shooting the puck into the Alien Hall will earn it. After collecting the Alien Bonus, the Alien is "defeated" and its Lair Bonus becomes active for a short time. To collect the Lair Bonus, the player must shoot the puck into the Alien's Lair to collect it. Regardless of if the Lair Bonus is collected or not, the player's next entry into the Alien's Lair will summon the next Alien in sequence, meaning Lair Bonuses can be missed until the next time that specific Alien appears.
+
+|Alien|Alien Bonus|Lair Bonus|
+|:--|:--|:--|
+|1|500,000|1,000,000|
+|2|1,000,000|2,000,000|
+|3|2,000,000|Extra Puck|
+|4|3,000,000|10,000,000 (Jackpot)|
+
+For the sake of brevity, each Alien Bonus and Lair Bonus has their own achievement, listed below, in order.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138175.png">
 
 <big><pre>
-[A-L-I-E-N (4)](https://retroachievements.org/achievement/122034)
-_Collect all target letters on Alien_
+[Close Encounter of the First Kind (5)](https://retroachievements.org/achievement/125865)
+_Get the 500,000 point Alien head bonus_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138176.png">
+
+<big><pre>
+[MillionLair (5)](https://retroachievements.org/achievement/125866)
+_Get the 1,000,000 point Alien lair bonus_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138182.png">
+
+<big><pre>
+[Close Encounter of the Second Kind (10)](https://retroachievements.org/achievement/125867)
+_Get the 1,000,000 point Alien head bonus_
+</pre></big>
+  
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138183.png">
+
+<big><pre>
+[Two MillionLair (10)](https://retroachievements.org/achievement/125868)
+_Get the 2,000,000 point Alien lair bonus_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138184.png">
+
+<big><pre>
+[Close Encounter of the Third Kind (10)](https://retroachievements.org/achievement/125869)
+_Get the 2,000,000 point Alien head bonus_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138174.png">
+
+<big><pre>
+[Alien Ab-puck-tion (10)](https://retroachievements.org/achievement/122042)
+_Get the extra puck on Alien_
+</pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138185.png">
+
+<big><pre>
+[Close Encounter of the Fourth Kind (10)](https://retroachievements.org/achievement/125870)
+_Get the 3,000,000 point Alien head bonus_
 </pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138173.png">
@@ -331,56 +390,11 @@ _Collect all target letters on Alien_
 _Get the 10 Million point jackpot on Alien_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138174.png">
+### A-L-I-E-N Bonus
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137945.png">
 
 <big><pre>
-[Alien Ab-puck-tion (10)](https://retroachievements.org/achievement/122042)
-_Get the extra puck on Alien_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138175.png">
-
-<big><pre>
-[Close Encounter of the First Kind (5)](https://retroachievements.org/achievement/125865)
-_Get the 500,000 point Alien head bonus_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138176.png">
-
-<big><pre>
-[MillionLair (5)](https://retroachievements.org/achievement/125866)
-_Get the 1,000,000 point Alien lair bonus_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138182.png">
-
-<big><pre>
-[Close Encounter of the Second Kind (10)](https://retroachievements.org/achievement/125867)
-_Get the 1,000,000 point Alien head bonus_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138183.png">
-
-<big><pre>
-[Two MillionLair (10)](https://retroachievements.org/achievement/125868)
-_Get the 2,000,000 point Alien lair bonus_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138184.png">
-
-<big><pre>
-[Close Encounter of the Third Kind (10)](https://retroachievements.org/achievement/125869)
-_Get the 2,000,000 point Alien head bonus_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138185.png">
-
-<big><pre>
-[Close Encounter of the Fourth Kind (10)](https://retroachievements.org/achievement/125870)
-_Get the 3,000,000 point Alien head bonus_
+[A-L-I-E-N (4)](https://retroachievements.org/achievement/122034)
+_Collect all target letters on Alien_
 </pre></big>
