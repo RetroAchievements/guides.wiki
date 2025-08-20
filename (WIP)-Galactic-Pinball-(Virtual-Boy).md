@@ -293,12 +293,46 @@ _Collect all target letters on Colony_
 
 # 6) UFO
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137919.png">
+<p align="center">
+<img "500" height="292" alt="GalacticPinballUFO" src="https://github.com/user-attachments/assets/b3070ed3-965d-4f2b-96a4-bd180f9b769c" />
+</p>
 
-<big><pre>
-[U-F-O (3)](https://retroachievements.org/achievement/122033)
-_Collect all target letters on UFO_
-</pre></big>
+### Background
+
+"In this pinball challenge, you will be called upon to remote control a UFO in order to defeat the Evil Skeleton and cash in on the jackpot."
+
+### Points of Interest
+
+<p align="center">
+<img width="500" height="326" alt="GalacticPinballUFOLabelled" src="https://github.com/user-attachments/assets/d047bb77-e587-4207-b5e1-8918cbab06a0" />
+</p>
+
+|Letter|Name|Effect Details|Scoring Details
+|:--|:--|:--|:--|
+|A|Slingshot Bumpers|Bounces the puck.|3,000|
+|B|Left Blast Off Hall|See Flying Bonus and UFO Roulette|0|
+|C|UFO Target Chance Hall|Opens the right Blast Off Hall for a chance at a UFO Target Letter|30,000|
+|D|High Speed Lane|See High Speed Lane section.|See High Speed Lane section.|
+|E|Left Speed Mark Bumper|Activates the Left Speed Mark in the High Speed Lane|5,000|
+|F|Top Lanes|Passing through lights them up and shoots the puck downward. See Evil Skeleton section.|0|
+|G|UFO Roulette Bumper|If passed through by the puck, opens the Left Blast Off Hall, activating the UFO Roulette.|5,000|
+|H|Right Speed Mark Bumper|Activates the Right Speed Mark in the High Speed Lane.|5,000|
+|I|Bonus Chance Hall|Opens the right Blast Off Hall for a chance at a Bonus Game Target.|30,000|
+|J|Right Blast Off Hall|Collect UFO Target Letters or Bonus Targets when open.|See UFO Bonus section.|
+
+### Flying Bonus
+
+After launching the puck for the first time, the Flying Bonus will activate. The player has 10 seconds to shoot the puck into the Left Blast Off Hall, which will then stop the spinning roulette. The roulette will then determine a bonus multiplier of x10,000, x20,000, or x30,000 and multiply the time remaining on the Flying Bonus timer by it to add to the player's score.
+
+### High Speed Lane
+
+If the player shoots the puck through either the left or right bumper, a Speed Mark will appear on the corresponding side of the High Speed Lane. Hitting the mark will cause the puck to be shot at speed around the High Speed Lane, scoring 30,000 points for each mark hit. If both Speed Marks are active, the puck can bounce between the two, racking up points. After hitting the first mark, if the puck is bounced between marks ten times, a 1 Million point bonus is awarded. This can be earned multiple times before needing to activate the marks again, up to three times if set up fast enough.
+
+### Evil Skeleton
+
+The Jackpot for this table is tied to the Evil Skeleton sequence. To activate this sequence, the player must pass the puck through all four Top Lanes. After doing this, the center UFO Roulette Bumper will light up. Passing the puck through this bumper will cause the UFO to return and replace the bumper area with the Evil Skeleton.
+
+Hitting the puck into the tubes on either side of the Evil Skeleton granted 300,000 points. Shooting the puck into its mouth grant 2 Million points. Shooting the puck into the Evil Skeleton's mouth three times will grant the Jackpot of 9 Million points.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137922.png">
 
@@ -306,14 +340,37 @@ _Collect all target letters on UFO_
 [Evil Skeleton Hatrick (25)](https://retroachievements.org/achievement/122037)
 _Get the 9 million point jackpot on UFO_
 </pre></big>
-   
+
+
+### U-F-O Bonus
+
+To get the UFO Bonus, the player must collect the three UFO Target Letters. This is only accomplished by hitting the puck into the UFO Target Chance Hall to open the Right Blast Off Hall and then shooting the puck into the Right Blast off Hall. Collecting all three letters earns a Half-Million Bonus.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137919.png">
+
+<big><pre>
+[U-F-O (3)](https://retroachievements.org/achievement/122033)
+_Collect all target letters on UFO_
+</pre></big>
+
+### UFO Roulette
+
+|Bonus|Effect|
+|:--|:--|
+|Super Kickback|Activates Super Kickback, placing three Kickbacks in the gutters.|
+|Center Post|Adds a Kickback between the flippers.|
+|Lucky Star|Activates the Lucky Star Bonus Chance. Two possible games.|
+
+### Lucky Star Bonus
+
+Activating the Lucky Star game will cause either eight or ten stars to float around the middle of the table. The player must shoot the puck into them to collect them, similar to the Bonus Mini-game. If the player collects all stars, they earn the Lucky Star Bonus, either 1 Million for eight stars or 2 Million for ten stars.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137942.png">
 
 <big><pre>
 [Lucky Star Bonus (10)](https://retroachievements.org/achievement/125703)
 _Get the 1 or 2 million point star bonus on UFO_
 </pre></big>
-
 
 # 7) ALIEN
 
