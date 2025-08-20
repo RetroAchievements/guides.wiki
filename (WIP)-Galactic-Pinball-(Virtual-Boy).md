@@ -47,7 +47,7 @@ _Break the top score on Alien_
 
 ### Bonus Game Achievement
 
-The Bonus Game can be entered in a variety of ways. To earn the achievement, the player just needs to collect every star in a single "wave" to get a 1,000,000 point bonus for the wave.
+The Bonus Game can be entered in a variety of ways, detailed in each table's section. To earn the achievement, the player just needs to collect every star in a single "wave" to get a 1,000,000 point bonus for the wave.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120703.png">
 
@@ -74,9 +74,7 @@ _Earn 50 million points to see the staff credits at game over_
 
 ### Background
 
-"You are the pilot in the Space Federation investigating the mysteries of
-the Milky Way.  Many dangers await you including space pirates.  Use your
-pinball skills to solve the mysteries."
+"You are the pilot in the Space Federation investigating the mysteries of the Milky Way.  Many dangers await you including space pirates.  Use your pinball skills to solve the mysteries."
 
 ### Points of Interest
 <p align="center">
@@ -85,19 +83,19 @@ pinball skills to solve the mysteries."
 
 |Letter|Name|Effect Details|Scoring Details
 |:--|:--|:--|:--|
-|A|Asteroids|Cycles between Asteroid, Kickback, and Empty Space when hit.|1,000 per hit|
-|B|Cyber Roulette Plunger|Activates the Bonus Roulette. See below for details.|30,000 per entry
+|A|Kickback Switch|Cycles between Asteroid, Kickback, and Empty Space when hit.|1,000 per hit|
+|B|Cyber Roulette Hall|Activates the Bonus Roulette. See below for details.|30,000 per entry
 |C|Meteor|Moves back and forth across the board, blocking the puck's path.|0 points|
 |D|Side Lane|Passing through here grants points for each ball hit.|5,000 per ball|
 |E|UFO|Only appears when launching the puck. Hitting it will send the puck into the Planet.|0 points|
-|F|Main Lane|Passing through here grants points depending on the length traveled.|See below|
+|F|Cosmic Warp Lane|Passing through here grants points depending on the length traveled.|See below|
 |G|Planet|Grants points and a Target each time it is entered. Resets after three Targets.|(Number of Targets) x 40,000 per entry
-|H|C-O-S-M-I-C Plunger|Entering this plunger granted a letter towards completing the word COSMIC. Resets after six letters.|(Number of letters) x 50,000 per entry|
+|H|Cosmic Target Hall|Entering this plunger granted a letter towards completing the word COSMIC. Resets after six letters.|(Number of letters) x 50,000 per entry|
 |I|Bumpers|Earn points for each hit.|5,000 per hit|
 |J|Jackpot|Getting the puck here will earn the table's Jackpot. See below for details.|7,000,000|
-|K|Bumper Clash Plunger|Enters Bumper Crash mode. See Bonus section for details.|30,000 per entry|
+|K|Crush Bumper|Enters Bumper Crash mode. See Bonus section for details.|30,000 per entry|
 |L|Lane Change|Hitting all four panels will cause the Main Lane to cycle between lengths 1, 2, 3, and 4.|5,000 per panel|
-|M|Planet Bonus Plunger|Activates the Planet Bonus. Player will have 25 seconds to get the puck into the Planet to earn the bonus.|30,000 per entry|
+|M|Planet Chance Hall|Activates the Planet Bonus. Player will have 25 seconds to get the puck into the Planet to earn the bonus.|30,000 per entry|
 |N|Slingshot Bumpers|Bounces the puck.|3,000 per hit|
 
 ### Kickback Bonus
@@ -116,10 +114,10 @@ If the three Asteroids are turned into Kickbacks, the Kickback Bonus will activa
 
 ### Planet Targets
 
-Each entry of the Planet grants a Target. Collecting three Targets grants the player the option to play the Bonus Game or earn a Half-Million (500,000) Points.
+Each entry of the Planet Hall grants a Target. Collecting three Targets grants the player the option to play the Bonus Game or earn a Half-Million (500,000) Points.
 
 ### Planet Bonus
-After entering the Planet Bonus plunger, the Planet stops pivoting and the player has 25 seconds to enter the Planet. Doing so earns the Planet Bonus, worth 1,000,000 Points.
+After entering the Planet Chance Hall, the Planet stops pivoting and the player has 25 seconds to enter the Planet Hall. Doing so earns the Planet Bonus, worth 1,000,000 Points.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137791.png">
 
@@ -129,7 +127,7 @@ _Get the 1 million point planet bonus on Cosmic_
 </pre></big>
 
 ### C-O-S-M-I-C Bonus
-Earning all six letters in COSMIC will grant the player the 1,000,000 point COSMIC Bonus. Letters can be earned either through the COSMIC Plunger or the Cyber Roulette.
+Earning all six letters in COSMIC will grant the player the 1,000,000 point COSMIC Bonus. Letters can be earned either through the Cosmic Target Hall or the Cyber Roulette.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137788.png">
 
@@ -140,7 +138,7 @@ _Collect all target letters on Cosmic_
 
 ### Bumper Clash
 
-Activating Bumper Clash makes the Bumpers destructible if hit multiple times. Every Bumper destroyed earns 50,000 points. If all three bumpers are destroyed, the logo for Metroid will appear. If the puck enters the logo, the Shooting Bonus game will start.
+Activating Crush Bumper makes the Bumpers destructible if hit multiple times. Every Bumper destroyed earns 50,000 points. If all three bumpers are destroyed, the logo for Metroid will appear. If the puck enters the logo, the Shooting Bonus game will start.
 
 ### Shooting Bonus
 For the Shooting Bonus game, the puck turns into Samus's ship (of Metroid fame) and the player will shoot enemies in a Galaga-esque sequence. Each enemy destroyed earns 5,000 points. Hitting an enemy with the ship will destroy the enemy, but also the ship, ending the mini-game. Destroying all 50 enemies will earn an extra puck.
@@ -159,9 +157,9 @@ _Perfect the Metroid mini game to get the extra puck on Cosmic_
 _Enter and complete the Metroid minigame on Cosmic without getting hit_
 </pre></big>
 
-### Main Lane
+### Cosmic Warp Lane
 
-The entrance of the Main Lane is on the left of the Planet. Every Lane Change that occurs changes the length of the Main Lane. At length 2 or higher, if the puck is not hit into the Main Lane fast enough, it will exit at length 1. If the puck can pass the length 1 exit, it will complete its path to the end of the current lane.
+The entrance of the Cosmic Warp Lane is on the left of the Planet. Every Lane Change that occurs changes the length of the Cosmic Warp Lane. At length 2 or higher, if the puck is not hit into the Cosmic Warp Lane fast enough, it will exit at length 1. If the puck can pass the length 1 exit, it will complete its path to the end of the current lane.
 
 |Length|Score|Notes
 |:--|:--|:--|
@@ -172,7 +170,7 @@ The entrance of the Main Lane is on the left of the Planet. Every Lane Change th
 
 ### Jackpot
 
-The Jackpot for COSMIC is a multi-step process. First, the player must activate the Lane Change three times, setting the lane to length 4. While the Main Lane is at length 4, every time the puck travels the full length, the player earns a Target. Earning five Targets will activate the Jackpot Chance. The player must then hit the puck onto the ramp outside of the Bumper area to launch the puck into the Vortex, netting the Jackpot of 7,000,000 points.
+The Jackpot for COSMIC is a multi-step process. First, the player must activate the Lane Change three times, setting the lane to length 4. While the Cosmic Warp Lane is at length 4, every time the puck travels the full length, the player earns a Target. Earning five Targets will activate the Jackpot Chance. The player must then hit the puck onto the ramp outside of the Bumper area to launch the puck into the Vortex, netting the Jackpot of 7,000,000 points.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138187.png">
 
@@ -183,12 +181,49 @@ _Get the 7 million point jackpot on Cosmic_
 
 # 5) COLONY
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137793.png">
+<p align="center">
+<img width="500" height="292" alt="GalacticPinballColony" src="https://github.com/user-attachments/assets/9f3c8edf-66ad-4653-91c4-2dc67369a2e3" />
+</p>
 
-<big><pre>
-[C-O-L-O-N-Y (5)](https://retroachievements.org/achievement/122032)
-_Collect all target letters on Colony_
-</pre></big>
+### Background
+
+"This pinball table represents a large, deep-space colony adrift in the cosmos.  Enter the special game to protect the colony from collisions with asteriods."
+
+### Points of Interest
+
+<p align="center">
+<img width="500" height="326" alt="GalacticPinballColonyLabelled" src="https://github.com/user-attachments/assets/58d0fcfa-feff-4116-b976-4cc8f8fbfa7d" />
+</p>
+
+|Letter|Name|Effect Details|Scoring Details
+|:--|:--|:--|:--|
+|A|Target Formation List|Displays current, pending, and completed Target Formations.|See Target Formation section.|
+|B|Slingshot Bumpers|Bounces the puck.|3,000 per hit|
+|C|Comet Radar|Acts as a diegetic timer for when the Shoot Comets mini-game will occur.|See Shoot Comets Mini-game section.|
+|D|Sensor Array|Used for Target Formation objectives.|30,000|
+|E|Communication Radar|Used for Target Formation objectives.|30,000 points|
+|F|Rescue Ship Hangar|Used for Target Formation objectives. Rescue Ship launches and docks from here. Returns puck to right flipper.|30,000|
+|G|Center Dome|Enter from the chute on the right. If entered fast enough, will earn a Bonus Game Target. Else, the puck will exit into the Bumpers. Earning five Targets offers the option between playing the Bonus Game or a Half-Million Bonus.|30,000|
+|H|Bumpers|Bounces the ball.|5,000 per hit|
+|I|Landing Hall|Used for Target Formation objectives.|30,000|
+|J|Jackpot|Getting the puck here will earn the table's Jackpot. See below for details.|6,000,000|
+|K|X-Ray Radar|Used for Target Formation objectives.|30,000|
+|L|Control Tower|Activates Bonus Roulette.|See Bonus Roulette section.|
+
+### Target Formations
+
+The main gimmick of this table is the Target Formations. In the middle of the board is a list of Formations. To complete each objective, the player must enter the currently flashing arrays lining the field, sometimes twice. Each time a Formation is completed a bonus is earned and the next Formation objective activate. After all Formations are completed, the Jackpot activates for a limited time, requiring the player to shoot at the Landing Hall, launching the puck into the Jackpot and earning 6,000,000 points.
+
+|Formation|Bonus|
+|:--|:--|
+|Orion|100,000|
+|Mercury|200,000|
+|Andromeda|300,000|
+|Mars|Half-Million|
+|Europa|1 Million|
+|Callisto|2 Million|
+|Ganymede|3 Million|
+|Jackpot|6 Million|
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138330.png">
 
@@ -197,12 +232,18 @@ _Collect all target letters on Colony_
 _Get the 6 million point jackpot on Colony_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/136453.png">
 
-<big><pre>
-[Rescue Ship (3)](https://retroachievements.org/achievement/124130)
-_Call on the Colony rescue ship for assistance_
-</pre></big>
+### Shoot Comets Mini-game
+
+Every so often, Comets will appear on the radar to the left of the table. When the Comets reach the colony, the puck will transform into a gun and the Shoot Comets Mini-game will begin. In this game, six comets will attack the colony, targeting the various arrays. The player must shoot each comet before it collides with its target. Comets will prioritize active arrays and failure to protect them will result in resetting the Target Formation progress of the array.
+
+For scoring, the player starts with a Shield Bonus of 60,000 and loses 10,000 for every Comet not destroyed in time. The Hit Rate is determined by the number of shots hit versus the number of shots made.
+
+The final score formula seems to be as follows, though more experimenting is required:
+
+* If Hit Rate is 100%, Total Bonus = Shield Bonus x 2.
+* If Hit Rate is <100%, but more than 10%, Total Bonus = Shield Bonus x [1 + (Hit Rate/100) - 0.1]
+* If Hit Rate is <10%, Total Bonus = Shield Bonus x [1 + (Hit Rate/100)]
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/136579.png">
 
@@ -211,12 +252,44 @@ _Call on the Colony rescue ship for assistance_
 _Get a perfect 6 for 6 without missing a shot in the Colony comet mini game_
 </pre></big>
 
+### Rescue Ship
+
+Shooting the puck into any array that is not lit with earn a RESCUE Target Letter. Spelling RESCUE will summon the Rescue Ship, which will move around the table. If the puck touches the Rescue Ship, it will orbit the ship until the player presses the A button, shooting it in away in the current direction. This can be used to line up shots on trickier arrays to help meet Target Formation objectives. Summoning and using the Rescue Ship does not award any points.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/136453.png">
+
+<big><pre>
+[Rescue Ship (3)](https://retroachievements.org/achievement/124130)
+_Call on the Colony rescue ship for assistance_
+</pre></big>
+
+### Bonus Roulette
+
+|Bonus|Effect|
+|:--|:--|
+|+1 Letter|Granted a COLONY Target Letter|
+|Super Kickback|Activates Super Kickback, placing three Kickbacks in the gutters.|
+|Center Post|Adds a Kickback between the flippers.|
+|Million Point Chance|After activation, shooting the puck into the Rescue Ship Hanger will award the Hanger Bonus of 1,000,000 points.|
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137799.png">
 
 <big><pre>
 [Hangar Shot (5)](https://retroachievements.org/achievement/125610)
 _Get the 1 million point roulette bonus shot on Colony_
 </pre></big>
+
+### C-O-L-O-N-Y Bonus
+
+COLONY letters can only be obtained from the Bonus Roulette. Each letter earned granted (Number of letters) x 50,000 points. Earning all letters earns the Half-Million (500,000) point bonus.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137793.png">
+
+<big><pre>
+[C-O-L-O-N-Y (5)](https://retroachievements.org/achievement/122032)
+_Collect all target letters on Colony_
+</pre></big>
+
 
 # 6) UFO
 
