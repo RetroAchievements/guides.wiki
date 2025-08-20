@@ -458,7 +458,14 @@ _Break the top score on Alien_
 
 ### Bonus Game Achievement
 
-The Bonus Game can be entered in a variety of ways, detailed in each table's section. To earn the achievement, the player just needs to collect every star in a single "wave" to get a 1,000,000 point bonus for the wave.
+The Bonus Game can be entered in a variety of ways, detailed below. To earn the achievement, the player just needs to collect every star in a single "wave" to get a 1,000,000 point bonus for the wave.
+
+|Table|Method|
+|:--|:--|
+|COSMIC|Enter the Planet Hall three times.|
+|COLONY|Enter the Center Dome five times.|
+|UFO|Use the Bonus Target Chance Hall to open the Right Blast Off Hall and enter said hall three times.|
+|ALIEN||Enter the Bonus Hall five times.|
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120703.png">
 
