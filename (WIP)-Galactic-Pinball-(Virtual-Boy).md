@@ -458,7 +458,7 @@ _Break the top score on Alien_
 
 ### Bonus Game Achievement
 
-The Bonus Game can be entered in a variety of ways, detailed below. To earn the achievement, the player just needs to collect every star in a single "wave" to get a 1,000,000 point bonus for the wave.
+The Bonus Game can be entered in a variety of ways, detailed below. Getting into the Bonus Game seems most easily done on the COLONY table as the chute to the Center Dome can be easily shot into multiple times in a row. To earn the achievement, the player just needs to collect every star in a single "wave" to get a 1,000,000 point bonus for the wave.
 
 |Table|Method|
 |:--|:--|
@@ -476,7 +476,7 @@ _Score 1 million points in the star bonus round_
 
 ### Credits Achievement
 
-Scoring 50,000,000 points on a given board and finishing the game will roll the game's credits and is considered "beating" the game. This is most easily done earning the Jackpot on the UFO board.
+Scoring 50,000,000 points on a given board and finishing play will roll the game's credits and is considered "beating" the game. This is most quickly done via farming the Jackpot on the UFO board and abusing the High Speed Lane bonus, a tactic used by speedrunners. However, the COLONY board is easy for long play due to the easy available for Super Kickbacks and may be better for players looking for a more casual attempt. Reaching the Jackpot is much slower, but also more consistent on the COLONY table.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137783.png">
 
