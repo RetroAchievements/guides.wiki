@@ -389,9 +389,24 @@ _Get the 1 or 2 million point star bonus on UFO_
 
 "There are wicked aliens out there in the galaxy!  Make them appear, destroy them, and collect the jackpot."
 
+### Points of Interest
+
+|Letter|Name|Effect Details|Scoring Details
+|:--|:--|:--|:--|
+|A|Slingshot Bumpers|Bounces the puck|
+|B|Left Drop Targets|Knock down all Left and Right Drop Targets to make an Alien Ring Path appear.|
+|C|Bonus Hall|Enter to earn Bonus Targets for the Bonus Stage.|
+|D|Rotating Bumpers|
+|E|Alien's Liar|See "Aliens" and "Alien Rings" sections.|
+|F|Lair Drop Targets|Knock them down to make it easier to get into the Alien's Liar.|
+|G|Transforming Bumpers|Bounces the ball. Also transforms into Aliens.|
+|H|Right Drop Targets|Knock down all Left and Right Drop Targets to make an Alien Ring Path appear.|
+|I|Alien's Lanes|Go down a lane three times to earn a Kickback for that side.|
+|J|Alien Target Hall|Enter to earn an ALIEN Target Letter.|
+
 ### Aliens
 
-The main gimmick of the ALIEN board is the Aliens themselves. To summon an Alien, the player must shoot the puck into the Alien's Liar at the top-center of the board. It is flanked by drop targets that can be temporarily removed to make it easier to shoot into the lair. Once summoned, the Alien will replace the three bumpers in the middle of the board for a time. During the time, the player can attack the Alien with the puck. After enough attacks, the music will change and the arrow to the Alien Hall will flash. This means the Alien Bonus is active and shooting the puck into the Alien Hall will earn it. After collecting the Alien Bonus, the Alien is "defeated" and its Lair Bonus becomes active for a short time. To collect the Lair Bonus, the player must shoot the puck into the Alien's Lair to collect it. Regardless of if the Lair Bonus is collected or not, the player's next entry into the Alien's Lair will summon the next Alien in sequence, meaning Lair Bonuses can be missed until the next time that specific Alien appears.
+The main gimmick of the ALIEN board is the Aliens themselves. To summon an Alien, the player must shoot the puck into the Alien's Liar at the top-center of the board. It is flanked by drop targets that can be temporarily removed to make it easier to shoot into the lair. Once summoned, the Alien will replace the three bumpers in the middle of the board for a time. During the time, the player can attack the Alien with the puck. After five attacks, the music will change and the arrow to the Alien Target Hall will flash. This means the Alien Bonus is active and shooting the puck into the Alien Target Hall will earn it. After collecting the Alien Bonus, the Alien is "defeated" and its Lair Bonus becomes active for a short time. To collect the Lair Bonus, the player must shoot the puck into the Alien's Lair to collect it. Regardless of if the Lair Bonus is collected or not, the player's next entry into the Alien's Lair will summon the next Alien in sequence, meaning Lair Bonuses can be missed until the next time that specific Alien appears.
 
 |Alien|Alien Bonus|Lair Bonus|
 |:--|:--|:--|
