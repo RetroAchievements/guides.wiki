@@ -710,7 +710,11 @@ The World Tree is located west and slight south of the Shrine of Fire, as well a
 _Use the Wizard's Ring to recover some of your MP during a battle (let us hope it doesn't break!)_
 </pre></big>
 
-There are multiple ways to obtain a Wizard's Ring, be it from winning the lottery or getting it as a rare drop from Bullwongs. However, if you only want to get one for the achievement, just open the Jailor's Key door in the east of Zahan, opposite of the Magic Loom. Then use it in battle whenever you please (and when your MP isn't at the maximum) and the achievement is yours. The Wizard's Ring can also be found in the Tower of the Moon and Malroth's Cavern.
+In the NES version, there are no guaranteed chests/locations containing a Wizard's Ring. You'll either need to win one from the Lottery (line up three Star symbols) or getting it as a rare drop. Try grinding these monsters to win one:
+- Bullwong (1/32 chance): Located in Hargon's castle and on the world map just before it. More difficult to find and to beat, but if you're already griding for EXP, they're worth it.
+- Hork (1/128 chance): Most easily found at the lower level of the Cave to Rhone, where they're pretty easy to kill and have a high encounter rate.
+
+However you get one, use it in battle when your MP is not full and the achievement is yours.
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/126541.png">
 
