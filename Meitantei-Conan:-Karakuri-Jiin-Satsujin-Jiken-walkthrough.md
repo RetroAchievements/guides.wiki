@@ -113,6 +113,8 @@ This is a series of 12 questions you are asked that will help lead you to the tr
 * enter the hidden door to find Satomi
 * go into the next door
 
-With that, it’s case closed. Some more scenes will play after the credits, then you’ll receive a Sleuth Score. If you're going for the speedrun achievement, you need to wait for the credits to finish and see your score. That should be everything you need to know to quickly master this game, especially if you’re someone doing Peak Streak. Apologies if some of the information isn’t 100% accurate. I essentially whipped this guide up without looking into everything, so any clarification about things I didn’t understand would be great. Nothing else to say except happy cheevo hunting!
+With that, it’s case closed. Some more scenes will play after the credits, then you’ll receive a Sleuth Score. If you're going for the speedrun achievement, you need to wait for the credits to finish and see your score.
+
+That should be everything you need to know to quickly master this game, especially if you’re someone doing Peak Streak. Apologies if some of the information isn’t 100% accurate. I essentially whipped this guide up without looking into everything, so any clarification about things I didn’t understand would be great. Nothing else to say except happy cheevo hunting!
 
 - benit149, August 2025
