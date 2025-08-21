@@ -343,7 +343,7 @@ If the player shoots the puck through either the left or right bumper, a Speed M
 
 The Jackpot for this table is tied to the Evil Skeleton sequence. To activate this sequence, the player must pass the puck through all four Top Lanes. After doing this, the center UFO Roulette Bumper will light up. Passing the puck through this bumper will cause the UFO to return and replace the bumper area with the Evil Skeleton.
 
-Hitting the puck into the tubes on either side of the Evil Skeleton granted 300,000 points. Shooting the puck into its mouth grant 2 Million points. Shooting the puck into the Evil Skeleton's mouth three times will grant the Jackpot of 9 Million points.
+Hitting the puck into the tubes on either side of the Evil Skeleton, or hitting the back of its head, grants 300,000 points. Shooting the puck into its mouth will grant 2 Million points. Shooting the puck into the Evil Skeleton's mouth three times before time is up will cause the Evil Skeleton to explode and grant the Jackpot of 9 Million points.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137922.png">
 
@@ -374,7 +374,7 @@ _Collect all target letters on UFO_
 
 ### Lucky Star Bonus
 
-Activating the Lucky Star game will cause either eight or ten stars to float around the middle of the table. The player must shoot the puck into them to collect them, similar to the Bonus Mini-game. If the player collects all stars, they earn the Lucky Star Bonus, either 1 Million for eight stars or 2 Million for ten stars.
+Activating the Lucky Star game will cause either eight or ten stars to float around the middle of the table. The player must shoot the puck into them to collect them, similar to the Bonus Mini-game. Each star is worth 5,000 points and If the player collects all stars, they earn the Lucky Star Bonus, either 1 Million for eight stars or 2 Million for ten stars.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137942.png">
 
