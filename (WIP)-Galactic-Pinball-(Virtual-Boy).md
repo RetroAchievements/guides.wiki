@@ -401,16 +401,16 @@ _Get the 1 or 2 million point star bonus on UFO_
 
 |Letter|Name|Effect Details|Scoring Details
 |:--|:--|:--|:--|
-|A|Slingshot Bumpers|Bounces the puck|
-|B|Left Drop Targets|Knock down all Left and Right Drop Targets to make an Alien Ring Path appear.|
-|C|Bonus Hall|Enter to earn Bonus Targets for the Bonus Stage.|
-|D|Rotating Bumpers|
-|E|Alien's Liar|See "Aliens" and "Alien Rings" sections.|
-|F|Lair Drop Targets|Knock them down to make it easier to get into the Alien's Liar.|
-|G|Transforming Bumpers|Bounces the ball. Also transforms into Aliens.|
-|H|Right Drop Targets|Knock down all Left and Right Drop Targets to make an Alien Ring Path appear.|
-|I|Alien's Lanes|Go down a lane three times to earn a Kickback for that side.|
-|J|Alien Target Hall|Enter to earn an ALIEN Target Letter.|
+|A|Slingshot Bumpers|Bounces the puck|3,000|
+|B|Left Drop Targets|Knock down all Left and Right Drop Targets to make an Alien Ring Path appear.|5,000|
+|C|Bonus Hall|Enter to earn Bonus Targets for the Bonus Stage.|30,000|
+|D|Rotating Bumpers|Rotates and bounces the puck. Can be stopped via Lair Drop Targets.|5,000|
+|E|Alien's Liar|See "Aliens" and "Alien Rings" sections.|30,000|
+|F|Lair Drop Targets|Knock them down temporarily to make it easier to get into the Alien's Liar. Also stops the respective Rotating Bumpers from rotating.|5,000|
+|G|Transforming Bumpers|Bounces the ball. Also transforms into Aliens.|100|
+|H|Right Drop Targets|Knock down all Left and Right Drop Targets to make an Alien Ring Path appear.|5,000|
+|I|Alien's Lanes|Go down a lane to earn a Kickback for that side's gutter if one is not currently there. Do it three times to earn a Super Kickback for that side.|150,000|
+|J|Alien Target Hall|Enter to earn an ALIEN Target Letter.|30,000|
 
 ### Aliens
 
@@ -483,6 +483,8 @@ _Get the 10 Million point jackpot on Alien_
 
 ### A-L-I-E-N Bonus
 
+Hitting the puck into the Alien Target Hall while another bonus is not active will earn an ALIEN Target Letter. The player will get points equal to (Number of Letters) x 50,000 each time they earn a letter, with the Bonus for all five lettering being a Half-Million Bonus.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137945.png">
 
 <big><pre>
@@ -490,11 +492,28 @@ _Get the 10 Million point jackpot on Alien_
 _Collect all target letters on Alien_
 </pre></big>
 
+### Super Kickback
+
+Sending the puck down either Alien's Lane three times will activate the Super Kickback on that side's gutter. Progress for this is displayed via the lights near the Rotating Bumpers. If the player earns the Super Kickback, they do not earn the usual 150,000 points and instead get 0 points for their trip down the lane. The Super Kickback progress will not reset until all Kickbacks are cleared from that side's gutter, with the exception of the Kickback in the gutter at the beginning of the game.
+
+### Alien Ring Paths
+
+If the player manages to knock down all of the Left and Right Drop Targets, an Alien Ring Path will appear. There are four paths that seem to cycle, regardless of if their bonuses are earned. Each path rewards 300,000 points if collected and can be collected multiple times if the player is fast enough.
+
+|Path Number|Entrance|Exit|
+|:--|:--|:--|
+|1|Alien's Liar|Right Flipper|
+|2|Alien Target Hall|Left Flipper|
+|3|Alien's Liar|Left Flipper|
+|4|||
+
 # 8) Bonus Stage
 
 The Bonus Stage can be entered in a variety of ways, detailed below. Per the instruction manual:
 
 "In the bonus Stage, you need to strike the stars with the puck. Hit all 12 for a 1 million bonus! The group of stars will come through four times. When four groups of stars pass or you lose three pucks, whichever comes first, then it is back to the regular table."
+
+Every star collected is worth 5,000 points and collecting every star in a wave earns a 1 Million point bonus.
 
 |Table|Method|
 |:--|:--|
