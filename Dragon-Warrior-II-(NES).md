@@ -710,7 +710,7 @@ The World Tree is located west and slight south of the Shrine of Fire, as well a
 _Use the Wizard's Ring to recover some of your MP during a battle (let us hope it doesn't break!)_
 </pre></big>
 
-In the NES version, there are no guaranteed chests/locations containing a Wizard's Ring. You'll either need to win one from the Lottery (line up three Star symbols) or getting it as a rare drop. Try grinding these monsters to win one:
+In the NES version, there are no guaranteed chests/locations containing a Wizard's Ring. You'll either need to win one from the Lottery (line up three Star symbols) or get one as a rare drop after battle. Try grinding these monsters:
 - Bullwong (1/32 chance): Located in Hargon's castle and on the world map just before it. More difficult to find and to beat, but if you're already griding for EXP, they're worth it.
 - Hork (1/128 chance): Most easily found at the lower level of the Cave to Rhone, where they're pretty easy to kill and have a high encounter rate.
 
