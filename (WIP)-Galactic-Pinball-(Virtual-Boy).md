@@ -385,11 +385,19 @@ _Get the 1 or 2 million point star bonus on UFO_
 
 # 7) ALIEN
 
+<p align="center">
+<img "500" height="292" alt="GalacticPinballAlien" src="https://github.com/user-attachments/assets/a946edcf-ff30-4abf-9c5f-344447f34ba0" />
+</p>
+
 ### Background
 
 "There are wicked aliens out there in the galaxy!  Make them appear, destroy them, and collect the jackpot."
 
 ### Points of Interest
+
+<p align="center">
+<img "500" height="326" alt="GalacticPinballAlienLabelled" src="https://github.com/user-attachments/assets/eecc79f5-1c06-4cf5-8395-f2dfc4a1728c" />
+</p>
 
 |Letter|Name|Effect Details|Scoring Details
 |:--|:--|:--|:--|
