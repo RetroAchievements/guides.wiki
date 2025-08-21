@@ -35,6 +35,49 @@ Pressing the B button will cause the table to shake. This is useful for jostling
 
 Being able to cradle and pass the puck is paramount to making good scores in this game. To cradle means to hold the puck on one of the flippers by keeping it raised. To pass, meaning to send the puck to the other flipper, release the flipper and let the puck fall a short ways before tapping it with the flipper. If done right, the puck should bounce off the corner of the slingshot bumper and arc over to the other flipper. It can be tricky to get a feel for this, especially on UFO with its smaller bumpers, but it is an incredibly useful tech.
 
+### Top-Score Achievements
+To earn any Top-Score Achievements, the player must earn over 5,000,000 points on the board. The achievements will be granted upon earning 5,000,000 points, not when a name is entered on the high score table.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124089.png">
+
+<big><pre>
+[Cosmic Top Score (10)](https://retroachievements.org/achievement/122027)
+_Break the top score on Cosmic_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124090.png">
+
+<big><pre>
+[Colony Top Score (10)](https://retroachievements.org/achievement/122028)
+_Break the top score on Colony_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124091.png">
+
+<big><pre>
+[UFO Top Score (10)](https://retroachievements.org/achievement/122029)
+_Break the top score on UFO_
+</pre></big>
+ 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124092.png">
+
+<big><pre>
+[Alien Top Score (10)](https://retroachievements.org/achievement/122030)
+_Break the top score on Alien_
+</pre></big>
+
+
+### Credits Achievement
+
+Scoring 50,000,000 points on a given board and finishing play will roll the game's credits and is considered "beating" the game in regards to RetoAchievements. This is most quickly done via farming the Jackpot on the UFO board and abusing the High Speed Lane bonus, a tactic used by speedrunners. However, the COLONY board is easier for long play due to the ease of availability of Super Kickbacks and may be better for players looking for a more casual attempt. Reaching the Jackpot is much slower, but also more consistent on the COLONY table.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137783.png">
+
+<big><pre>
+[Credits Where Credit is Due (50)](https://retroachievements.org/achievement/125603)
+_Earn 50 million points to see the staff credits at game over_
+</pre></big>
+
 # 4) COSMIC
 <p align="center">
 <img width="500" height="292" alt="GalacticPinballCosmic" src="https://github.com/user-attachments/assets/7f8f9191-349b-4cd4-bde2-8da6ea752ae4" />
@@ -424,41 +467,11 @@ _Get the 10 Million point jackpot on Alien_
 _Collect all target letters on Alien_
 </pre></big>
 
-# 8) General Achievements
-### Top-Score Achievements
-To earn any Top-Score Achievements, the player must earn over 5,000,000 points on the board. The achievements will be granted upon earning 5,000,000 points, not when a name is entered on the high score table.
+# 8) Bonus Stage
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124089.png">
+The Bonus Stage can be entered in a variety of ways, detailed below. Per the instruction manual:
 
-<big><pre>
-[Cosmic Top Score (10)](https://retroachievements.org/achievement/122027)
-_Break the top score on Cosmic_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124090.png">
-
-<big><pre>
-[Colony Top Score (10)](https://retroachievements.org/achievement/122028)
-_Break the top score on Colony_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124091.png">
-
-<big><pre>
-[UFO Top Score (10)](https://retroachievements.org/achievement/122029)
-_Break the top score on UFO_
-</pre></big>
- 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/124092.png">
-
-<big><pre>
-[Alien Top Score (10)](https://retroachievements.org/achievement/122030)
-_Break the top score on Alien_
-</pre></big>
-
-### Bonus Game Achievement
-
-The Bonus Game can be entered in a variety of ways, detailed below. Getting into the Bonus Game seems most easily done on the COLONY table as the chute to the Center Dome can be easily shot into multiple times in a row. To earn the achievement, the player just needs to collect every star in a single "wave" to get a 1,000,000 point bonus for the wave.
+"In the bonus Stage, you need to strike the stars with the puck. Hit all 12 for a 1 million bonus! The group of stars will come through four times. When four groups of stars pass or you lose three pucks, whichever comes first, then it is back to the regular table."
 
 |Table|Method|
 |:--|:--|
@@ -467,20 +480,11 @@ The Bonus Game can be entered in a variety of ways, detailed below. Getting into
 |UFO|Use the Bonus Target Chance Hall to open the Right Blast Off Hall and enter said hall three times.|
 |ALIEN|Enter the Bonus Hall five times.|
 
+For those specifically looking for the achievement, getting into the Bonus Game seems most easily done on the COLONY table as the chute to the Center Dome can be easily shot into multiple times in a row. To earn the achievement, the player just needs to collect every star in a single "wave" to get a 1 Million point bonus for the wave.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120703.png">
 
 <big><pre>
 [Star Bonus (5)](https://retroachievements.org/achievement/122026)
 _Score 1 million points in the star bonus round_
-</pre></big>
-
-### Credits Achievement
-
-Scoring 50,000,000 points on a given board and finishing play will roll the game's credits and is considered "beating" the game. This is most quickly done via farming the Jackpot on the UFO board and abusing the High Speed Lane bonus, a tactic used by speedrunners. However, the COLONY board is easy for long play due to the easy available for Super Kickbacks and may be better for players looking for a more casual attempt. Reaching the Jackpot is much slower, but also more consistent on the COLONY table.
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/137783.png">
-
-<big><pre>
-[Credits Where Credit is Due (50)](https://retroachievements.org/achievement/125603)
-_Earn 50 million points to see the staff credits at game over_
 </pre></big>
