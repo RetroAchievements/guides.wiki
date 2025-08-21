@@ -8,7 +8,7 @@
 |[5) COLONY](#5-colony)|
 |[6) UFO](#6-ufo)|
 |[7) ALIEN](#7-alien)|
-|[8) General Achievements](#8-general-achievements)|
+|[8) Bonus Stage](#8-bonus-stage)|
 
 # 1) Synopsis
 
