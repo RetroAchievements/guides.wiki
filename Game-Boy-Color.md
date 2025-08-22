@@ -10,6 +10,7 @@ List of Guides (Alphabetical)
 |Legend of Zelda, The: Oracle of Ages and Oracle of Seasons|[Full](Legend-of-Zelda,-The-‐-Oracle-of-Ages-and-Oracle-of-Seasons-(GBC))|[710](https://retroachievements.org/game/710) & [676](https://retroachievements.org/game/676)
 |Magi Nation|[Partial](Magi-Nation-(Game-Boy-Color))|[4731](https://retroachievements.org/game/4731)
 |Meitantei Conan: Karakuri Jiin Satsujin Jiken|[Full](https://github.com/RetroAchievements/guides/wiki/Meitantei-Conan:-Karakuri-Jiin-Satsujin-Jiken-walkthrough)|[12804](https://retroachievements.org/game/12804)
+|Meitantei Conan: Kigantou Hihou Densetsu|[Full](https://github.com/RetroAchievements/guides/wiki/Meitantei-Conan:-Kigantou-Hihou-Densetsu-walkthrough)|[12864](https://retroachievements.org/game/12864)
 |Nushi Tsuri Adventure: Kite no Bouken|[Partial](Nushi-Tsuri-Adventure-Kite-no-Bouken-(Game-Boy-Color))|[5334](https://retroachievements.org/game/5334)
 |One Piece: Yume no Luffy Kaizokudan Tanjou!|[Full](One-Piece-Yume-no-Luffy-Kaizokudan-Tanjou-(Game-Boy-Color))|[15449](https://retroachievements.org/game/15449)|
 |Pokémon Crystal|[Full](Pokemon-Crystal-(Game-Boy-Color))|[810](https://retroachievements.org/game/810)
