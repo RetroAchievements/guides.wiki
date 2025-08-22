@@ -419,14 +419,14 @@ _Get the 1 or 2 million point star bonus on UFO_
 
 ### Aliens
 
-The main gimmick of the ALIEN board is the Aliens themselves. To summon an Alien, the player must shoot the puck into the Alien's Liar at the top-center of the board. It is flanked by drop targets that can be temporarily removed to make it easier to shoot into the lair. Once summoned, the Alien will replace the three bumpers in the middle of the board for a time. During the time, the player can attack the Alien with the puck. After five attacks, the music will change and the arrow to the Alien Target Hall will flash. This means the Alien Bonus is active and shooting the puck into the Alien Target Hall will earn it. After collecting the Alien Bonus, the Alien is "defeated" and its Lair Bonus becomes active for a short time. To collect the Lair Bonus, the player must shoot the puck into the Alien's Lair to collect it. Regardless of if the Lair Bonus is collected or not, the player's next entry into the Alien's Lair will summon the next Alien in sequence, meaning Lair Bonuses can be missed until the next time that specific Alien appears.
+The main gimmick of the ALIEN board is the Aliens themselves. To summon an Alien, the player must shoot the puck into the Alien's Liar at the top-center of the board. It is flanked by drop targets that can be temporarily removed to make it easier to shoot into the lair. Once summoned, the Alien will replace the three bumpers in the middle of the board for a time. During the time, the player can attack the Alien with the puck. After enough attacks (listed below), the music will change and the arrow to the Alien Target Hall will flash. This means the Alien Bonus is active and shooting the puck into the Alien Target Hall will earn it. After collecting the Alien Bonus, the Alien is "defeated" and its Lair Bonus becomes active for a short time. To collect the Lair Bonus, the player must shoot the puck into the Alien's Lair to collect it. Regardless of if the Lair Bonus is collected or not, the player's next entry into the Alien's Lair will summon the next Alien in sequence, meaning Lair Bonuses can be missed until the next time that specific Alien appears.
 
-|Alien|Alien Bonus|Lair Bonus|
+|Alien|Required Hits|Alien Bonus|Lair Bonus|
 |:--|:--|:--|
-|1|500,000|1,000,000|
-|2|1,000,000|2,000,000|
-|3|2,000,000|Extra Puck|
-|4|3,000,000|10,000,000 (Jackpot)|
+|1|5|500,000|1,000,000|
+|2|6|1,000,000|2,000,000|
+|3|7|2,000,000|Extra Puck|
+|4|8|3,000,000|10,000,000 (Jackpot)|
 
 For the sake of brevity, each Alien Bonus and Lair Bonus has their own achievement, listed below, in order.
 
@@ -510,7 +510,7 @@ If the player manages to knock down all of the Left and Right Drop Targets with 
 |1|Alien's Liar|Right Flipper|
 |2|Alien Target Hall|Left Flipper|
 |3|Alien's Liar|Left Flipper|
-|4|||
+|4|Bonus Hall|Right Bumper|
 
 # 8) Bonus Stage
 
