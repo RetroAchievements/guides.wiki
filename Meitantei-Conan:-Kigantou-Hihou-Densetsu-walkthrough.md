@@ -8,7 +8,7 @@ Ran Mouri: the main heroine of the _Detective Conan_ franchise, she is Shin’ic
 
 Kogoro Mouri: Ran’s father, and renowned as the great detective Sleeping Kogoro, but only because Conan puts him to sleep with a tranquilizer and solves the case by disguising his voice with a gadget in his bowtie. Otherwise, Kogoro tends to be inept at his job (unless he tries _really_ hard)
 
-Sonoko Suzuki: the biggest difference between _Karakuri_ and _Kigantou_ is the fourth character. Sonoko is Ran’s childhood friend and part of the Suzuki zaibatsu (“family enterprise”). Conon sometimes uses Sonoko to explain mysteries instead of Kogoro, so she has gained a small reputation as the Deduction Queen. Like Ran, she cannot consider Key Words either
+Sonoko Suzuki: the biggest difference between _Karakuri_ and _Kigantou_ is the fourth character. Sonoko is Ran’s childhood friend and part of the Suzuki zaibatsu (“family enterprise”). Conan sometimes uses Sonoko to explain mysteries instead of Kogoro, so she has gained a small reputation as the Deduction Queen. Like Ran, she cannot consider Key Words either
 
 To swap characters, you need to be Conan first. Go to where they’re standing and talk to them. A speech bubble with the word SWAP will show up, which you need to press the Select button. If you want to stop playing as them, you have to go back to being Conan. Ran, Kogoro and Sonoko cannot swap between each other. This game can be beaten without swapping characters, but you need to do a lot of additional steps with Conan to acquire all of the clues, which could eat up precious time for the speedrun achievement. You do need to swap to the other characters at least once to get their respective achievements however.
 
