@@ -105,7 +105,7 @@ _Meet up with Samus, who's resting up for Mother Brain_
 </pre></big>
 
 > [!NOTE]
-After beating Belome in Belome Temple go back to Mushroom Kingdom.
+After beating Yaridovich, go back to Mushroom Kingdom.
 
 ---
 
