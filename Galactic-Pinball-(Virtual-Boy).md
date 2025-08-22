@@ -503,7 +503,7 @@ Sending the puck down either Alien's Lane three times will activate the Super Ki
 
 ### Alien Ring Paths
 
-If the player manages to knock down all of the Left and Right Drop Targets, an Alien Ring Path will appear. There are four paths that seem to cycle, regardless of if their bonuses are earned. Each path rewards 300,000 points if collected and can be collected multiple times if the player is fast enough.
+If the player manages to knock down all of the Left and Right Drop Targets with one puck, an Alien Ring Path will appear. There are four paths that seem to cycle, regardless of if their bonuses are earned. Each path rewards 300,000 points if collected and can be collected multiple times if the player is fast enough.
 
 |Path Number|Entrance|Exit|
 |:--|:--|:--|
