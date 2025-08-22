@@ -16,5 +16,5 @@ List of Guides (Alphabetical)
 |Shadow Hearts|[[m]](Shadow-Hearts)|[2989](https://retroachievements.org/game/2989)|
 |Silent Hill: Shattered Memories|[Full](https://github.com/RetroAchievements/guides/wiki/Silent-Hill:-Shattered-Memories)|[19179](https://retroachievements.org/game/19179)|
 |Tim Burton's The Nightmare Before Christmas: Oogie's Revenge|[Full](https://github.com/RetroAchievements/guides/wiki/Tim-Burtons-The-Nightmare-Before-Christmas:-Oogies-Revenge-(PS2))|[19840](https://retroachievements.org/game/19840)|
-|Project: Snowblind|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Project:-Snowblind-(PlayStation-2))|[21058](https://retroachievements.org/game/21058)|
+|Project: Snowblind|[Full](https://github.com/RetroAchievements/guides/wiki/Project:-Snowblind-(PlayStation-2))|[21058](https://retroachievements.org/game/21058)|
 |\~Prototype\~ Red Dead Revolver|[Full](https://github.com/RetroAchievements/guides/wiki/~Prototype~-Red-Dead-Revolver-(PlayStation-2))|[32806](https://retroachievements.org/game/32806)|
