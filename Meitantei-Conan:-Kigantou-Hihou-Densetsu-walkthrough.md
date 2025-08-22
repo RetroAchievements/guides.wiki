@@ -46,7 +46,7 @@ I’ll omit major story details and just explain the steps you need to do to mak
 
 **Day 2, Investigation**
 
-If you thought the investigation from _Karakuri_ was tricky, this is significantly worse due to the larger search area and characters to talk to, requiring you to backtrack all over the place. The video I watched did all of this using only Conan, so I’m not positive on how much more effective other characters will be. One efficient way to save time is to have one of the adults examine the stone pillars, since Conan is too short to read all of them and needs to do some extra steps to have someone help him. As long as you know where they are, then you can omit those related steps.
+If you thought the investigation from _Karakuri_ was tricky, this is significantly worse due to the larger search area and characters to talk to, requiring you to backtrack all over the place. The video I watched did all of this using only Conan, so I’m not positive on how much more effective other characters will be. One efficient way to save time is to have one of the adults examine the stone pillars, since Conan is too short to read all of them and needs to do some extra steps to have someone help him. Likewise, Conan actually has to look at two of the statues himself since the adults are too tall to read the codes closer to the ground (why they couldn't kneel down and look themselves is beyond me). As long as you know where they are, then you can omit those related steps.
 
 * go down to the third floor and enter the library, then examine the upper right bookshelf
 * go down to the second floor and through either door, then ask Satomi about Seiichi and the statue
