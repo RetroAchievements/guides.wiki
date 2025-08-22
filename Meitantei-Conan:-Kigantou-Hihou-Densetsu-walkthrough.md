@@ -121,6 +121,8 @@ Just like in _Karakuri_, these are a series of questions designed to see if you�
 * select “Turn on light”, then “Close window”
 * after the credits are done and the cutscene finishes, go to the first floor, speak to Ran, and select “Yup, they are”
 
+If you're going for the speedrun achievement, you need to wait for the Sleuth Score screen to appear after the credits.
+
 With that, it’s case closed. This installment is much harder than _Karakuri_, but hopefully this walkthrough will help you get through it. A Conan-only run obviously isn’t efficient on time, but with the fastest text speed and knowing the layout of the island, you should be able to do it in under 75 minutes. If not, figure out some alternate strategies using the other three characters. I don’t have much else to say except my usual – happy cheevo hunting!
 
 - Benit149, August 2025
