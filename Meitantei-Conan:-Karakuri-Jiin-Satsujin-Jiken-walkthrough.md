@@ -1,6 +1,8 @@
 Set developed by SporyTike, guide written by benit149
 
-Hello, and welcome to my short walkthrough for _Meitantei Conan: Karakuri Jiin Satsujin Jiken_, or _Detective Conan: The Mechanical Temple Murder Case_. This is a visual novel where your primary protagonist is Conan Edogawa, the alternate identity of the renowned high school detective Shin’ichi Kudo who had been forced to take a drug that inadvertently shrunk him to a child. Despite this, he still manages to solve near-impossible crimes while keeping his identity secret from all except for a select few. During the game, you can swap to three other characters, each who have their own benefits and drawbacks as you progress through the story.
+Hello, and welcome to my short walkthrough for _Meitantei Conan: Karakuri Jiin Satsujin Jiken_, or _Detective Conan: The Mechanical Temple Murder Case_. It has a direct sequel, _Meitantei Conan: Kigantou Hihou Densetsu_, which I've also written a [guide](https://github.com/RetroAchievements/guides/wiki/Meitantei-Conan:-Kigantou-Hihou-Densetsu-walkthrough) for if you would like to play that as well.
+
+This is a visual novel where your primary protagonist is Conan Edogawa, the alternate identity of the renowned high school detective Shin’ichi Kudo who had been forced to take a drug that inadvertently shrunk him to a child. Despite this, he still manages to solve near-impossible crimes while keeping his identity secret from all except for a select few. During the game, you can swap to three other characters, each who have their own benefits and drawbacks as you progress through the story.
 
 Ran Mouri: the main heroine of the _Detective Conan_ franchise, she is Shin’ichi’s childhood friend who is completely oblivious to the fact that he and Conan are the same person. She isn’t used much except for a couple of specific instances. Ran’s biggest weakness is that she cannot think about Key Words (I’ll get to this shortly) due to her not being a detective
 
