@@ -391,7 +391,7 @@ _Get the 1 or 2 million point star bonus on UFO_
 # 7) ALIEN
 
 <p align="center">
-<img "500" height="292" alt="GalacticPinballAlien" src="https://github.com/user-attachments/assets/a946edcf-ff30-4abf-9c5f-344447f34ba0" />
+<img width="500" height="292" alt="GalacticPinballAlien" src="https://github.com/user-attachments/assets/a946edcf-ff30-4abf-9c5f-344447f34ba0" />
 </p>
 
 ### Background
@@ -401,7 +401,7 @@ _Get the 1 or 2 million point star bonus on UFO_
 ### Points of Interest
 
 <p align="center">
-<img "500" height="326" alt="GalacticPinballAlienLabelled" src="https://github.com/user-attachments/assets/eecc79f5-1c06-4cf5-8395-f2dfc4a1728c" />
+<img width="500" height="326" alt="GalacticPinballAlienLabelled" src="https://github.com/user-attachments/assets/eecc79f5-1c06-4cf5-8395-f2dfc4a1728c" />
 </p>
 
 |Letter|Name|Effect Details|Scoring Details
@@ -420,6 +420,8 @@ _Get the 1 or 2 million point star bonus on UFO_
 ### Aliens
 
 The main gimmick of the ALIEN board is the Aliens themselves. To summon an Alien, the player must shoot the puck into the Alien's Liar at the top-center of the board. It is flanked by drop targets that can be temporarily removed to make it easier to shoot into the lair. Once summoned, the Alien will replace the three bumpers in the middle of the board for a time. During the time, the player can attack the Alien with the puck. After enough attacks (listed below), the music will change and the arrow to the Alien Target Hall will flash. This means the Alien Bonus is active and shooting the puck into the Alien Target Hall will earn it. After collecting the Alien Bonus, the Alien is "defeated" and its Lair Bonus becomes active for a short time. To collect the Lair Bonus, the player must shoot the puck into the Alien's Lair to collect it. Regardless of if the Lair Bonus is collected or not, the player's next entry into the Alien's Lair will summon the next Alien in sequence, meaning Lair Bonuses can be missed until the next time that specific Alien appears.
+
+As for getting to the Alien's Lair, the most consistent way seems to be using the lower-left flipper to tap the puck into the upper Right Drop Target (or where it would be if it's currently dropped), such that the puck bounces to the top-left flipper. Cradle the puck and let it roll down to the end of the flipper and send it into the liar. It takes practice, but doable.
 
 |Alien|Required Hits|Alien Bonus|Lair Bonus|
 |:--|:--|:--|
@@ -513,6 +515,10 @@ If the player manages to knock down all of the Left and Right Drop Targets with 
 |4|Bonus Hall|Right Bumper|
 
 # 8) Bonus Stage
+
+<p align="center">
+<img width="500" height="292" alt="GalacticPinballBonusStage" src="https://github.com/user-attachments/assets/d9d311cf-1edf-49f2-9ac3-de6208cbcb16" />
+</p>
 
 The Bonus Stage can be entered in a variety of ways, detailed below. Per the instruction manual:
 
