@@ -419,18 +419,26 @@ _Get the 1 or 2 million point star bonus on UFO_
 
 ### Aliens
 
-The main gimmick of the ALIEN board is the Aliens themselves. To summon an Alien, the player must shoot the puck into the Alien's Liar at the top-center of the board. It is flanked by drop targets that can be temporarily removed to make it easier to shoot into the lair. Once summoned, the Alien will replace the three bumpers in the middle of the board for a time. During the time, the player can attack the Alien with the puck. After enough attacks (listed below), the music will change and the arrow to the Alien Target Hall will flash. This means the Alien Bonus is active and shooting the puck into the Alien Target Hall will earn it. After collecting the Alien Bonus, the Alien is "defeated" and its Lair Bonus becomes active for a short time. To collect the Lair Bonus, the player must shoot the puck into the Alien's Lair to collect it. (The exception to this is the Extra Puck awarded for defeating the Third Alien, which is collected via the Bonus Hall.) Regardless of if the Lair Bonus is collected or not, the player's next entry into the Alien's Lair will summon the next Alien in sequence, meaning Lair Bonuses can be missed until the next time that specific Alien appears.
+The main gimmick of the ALIEN board is the Aliens themselves. To summon an Alien, the player must shoot the puck into the Alien's Liar at the top-center of the board. It is flanked by drop targets that can be temporarily removed to make it easier to shoot into the lair. Once summoned, the Alien will replace the three bumpers in the middle of the board for a time. During the time, the player can attack the Alien with the puck. After enough attacks (listed below), the music will change and the arrow to the Alien Target Hall will flash. This means the Alien Bonus is active and shooting the puck into the Alien Target Hall will earn it, most consistently done by cradling the puck in the lower-left flipper and then letting it roll to the end of the flipper before shooting it.
 
-As for getting to the Alien's Lair, the most consistent way seems to be using the lower-left flipper to tap the puck into the upper Right Drop Target (or where it would be if it's currently dropped), such that the puck bounces to the top-left flipper. Cradle the puck and let it roll down to the end of the flipper and send it into the liar. It takes practice, but doable.
+After collecting the Alien Bonus, the Alien is "defeated" and its Lair Bonus becomes active for a short time. To collect the Lair Bonus, the player must shoot the puck into the Alien's Lair to collect it. (The exception to this is the Extra Puck awarded for defeating the Third Alien, which is collected via the Bonus Hall.) Regardless of if the Lair Bonus is collected or not, the player's next entry into the Alien's Lair will summon the next Alien in sequence, meaning Lair Bonuses can be missed until the next time that specific Alien appears.
+
+As for getting to the Alien's Lair, there are two semi-consistent ways and both involve getting the puck to the top-left flipper.
+
+The first seems to be using the lower-left flipper to tap the puck into the lower Right Drop Target (or where it would be if it's currently dropped), such that the puck bounces to the top-left flipper. The second, as it turns out, involves launching a new puck at full power. So long and the left flipper button is held, the puck should cradle into the top-left flipper.
+
+Once the puck is in the top-left flipper, let it roll down to the end of the flipper. There is a larger, more noticeable star in the background, positioned at the end of the flipper, right above the Left Drop Targets. (See image below.) Once the puck intersects the center of the star, that is the timing to launching the puck into the lair.
+
+<img width="343" height="230" alt="GalacticPinballAlienTLFlipper" src="https://github.com/user-attachments/assets/7b7dd728-a37f-4bc0-bb38-af495b7acc99" />
 
 |Alien|Required Hits|Alien Bonus|Lair Bonus|
-|:--|:--|:--|
+|:--|:--|:--|:--|
 |1|5|500,000|1,000,000|
 |2|6|1,000,000|2,000,000|
 |3|7|2,000,000|Extra Puck (via Bonus Hall)|
 |4|8|3,000,000|10,000,000 (Jackpot)|
 
-For the sake of brevity, each Alien Bonus and Lair Bonus has their own achievement, listed below, in order.
+For the sake of brevity, each Alien Bonus and Lair Bonus has their own achievement, listed below, in order. Anyone looking to chase the achievements can abuse the puck launch method for getting into the Alien Lair.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138175.png">
 
@@ -502,6 +510,10 @@ _Collect all target letters on Alien_
 ### Super Kickback
 
 Sending the puck down either Alien's Lane three times will activate the Super Kickback on that side's gutter. Progress for this is displayed via the lights near the Rotating Bumpers. If the player earns the Super Kickback, they do not earn the usual 150,000 points and instead get 0 points for their trip down the lane. The Super Kickback progress will not reset until all Kickbacks are cleared from that side's gutter, with the exception of the Kickback in the gutter at the beginning of the game.
+
+### Rotating Bumpers Bonus
+
+If the player can manage to bounce the puck between the two sets of Rotating Bumpers five times (requres six hits), they will get a 200,000 point bonus.
 
 ### Alien Ring Paths
 
