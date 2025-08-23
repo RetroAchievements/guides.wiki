@@ -32,7 +32,7 @@ This guide provides comprehensive details on how to unlock each achievement with
 ```
 Set consists of 65 achievements worth 588 points
 
-Set released on DD MMMM YYYY
+Set released on the 23rd of August 2025
 ```
 
 <h3 id=WalkthroughsResources>
