@@ -56,7 +56,8 @@ Always keep an eye out for supply crates, especially ammo. While health packs an
 For hardcore or achievement-focused players, **avoid overwriting your older save files**. If you run into an ammo shortage tied to a specific achievement, you may be forced to restart the entire game. Instead, maintain multiple save slots as fallback points. The game allows three save slots per memory card, and by creating up to three profiles, you effectively gain six additional save slots for mission checkpoints and mid-level saves. For example, overwriting Mission 01 with Mission 04 might be safe, but always leave room for backtracking. Planning your save strategy is essential. Poor resource management can make certain achievements nearly impossible to complete on a single playthrough.
 
 > [!IMPORTANT]
-> If you're using the PCSX2 emulator to play *Project: Snowblind*, you **must run the game in Software mode** for the best compatibility. As of writing this guide (April 30, 2025), the game still experiences mild graphical glitches and incorrect visuals in Hardware mode. This is primarily due to *Project: Snowblind* using a unique post-processing effect algorithm that the current PCSX2 graphics backend does not fully support. Software mode mitigates most of these issues and ensures a more accurate visual presentation.
+> If you're using the PCSX2 emulator to play *Project: Snowblind*, you **must run the game in Software mode** for the best compatibility. As of writing this guide (April 30, 2025), the game still experiences mild graphical glitches and incorrect visuals in Hardware mode. This is primarily due to *Project: Snowblind* using a unique post-processing effect algorithm that the current PCSX2 graphics backend does not fully support. Software mode mitigates most of these issues and ensures a more accurate visual presentation.   
+> The latest stable version of PCSX2 is required to earn achievements without any issues.
 
 ---
 
