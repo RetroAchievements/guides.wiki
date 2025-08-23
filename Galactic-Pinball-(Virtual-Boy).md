@@ -431,14 +431,14 @@ Once the puck is in the top-left flipper, let it roll down to the end of the fli
 
 <img width="343" height="230" alt="GalacticPinballAlienTLFlipper" src="https://github.com/user-attachments/assets/7b7dd728-a37f-4bc0-bb38-af495b7acc99" />
 
+For the sake of brevity, each Alien Bonus and Lair Bonus has their own achievement, listed below, in order, as well as a table detailing all scoring and required hits. Anyone looking to chase the achievements can abuse the puck launch method for getting into the Alien Lair. However, given the nature of the method, this can only be done a limited number of times per attempt.
+
 |Alien|Required Hits|Alien Bonus|Lair Bonus|
 |:--|:--|:--|:--|
 |1|5|500,000|1,000,000|
 |2|6|1,000,000|2,000,000|
 |3|7|2,000,000|Extra Puck (via Bonus Hall)|
 |4|8|3,000,000|10,000,000 (Jackpot)|
-
-For the sake of brevity, each Alien Bonus and Lair Bonus has their own achievement, listed below, in order. Anyone looking to chase the achievements can abuse the puck launch method for getting into the Alien Lair.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/138175.png">
 
