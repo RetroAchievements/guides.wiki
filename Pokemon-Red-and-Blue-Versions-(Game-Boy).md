@@ -1,15 +1,15 @@
 ![](https://archives.bulbagarden.net/media/upload/thumb/b/b6/Sugimori1996.png/248px-Sugimori1996.png)
 
-Guide by Paradise1
+Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
-**NOTE: This set is likely to be unmerged in the not-too-distant future.**
+**NOTE: This set is likely to be unmerged in the not-too-distant future. If you don't want to lose any progress when the set is unmenrged, I would strongly recommend playing Red version.**
 
 # 1) Synopsis / Table of Contents
 
 |                                        |                                                                       |
 |----------------------------------------|-----------------------------------------------------------------------|
 | Set Difficulty                         | 2/10 to beat, 4/10 to master                                          |
-| Approximate time to master             | 25-30 hours with fast-forward                                         |
+| Approximate time to master             | 25-35 hours with fast-forward (median time: 32.5 hours)               |
 | Minimum numbers of playthroughs needed | 1                                                                     |
 | Number of missable achievements        | 21                                                                    |
 | Does difficulty affect achievements?   | Not Applicable                                                        |
@@ -17,6 +17,13 @@ Guide by Paradise1
 
 
 ---
+
+<details>
+<summary>
+  
+###### Table of Contents (click to expand)
+  </summary>
+  
 
 * [1) Synopsis / Table of Contents](#1-synopsis--table-of-contents)
 * [2) Introduction](#2-introduction)
@@ -49,6 +56,8 @@ Guide by Paradise1
     * [Battle Achievements](#battle-achievements)
 * [Acknowledgements](#acknowledgements)
 
+</details>
+
 
 # 2) Introduction
 
@@ -61,12 +70,15 @@ This set, developed by Blazekickn and dude1286, is quite comprehensive, covering
 This guide doesn't have a beat-by-beat walkthrough, but I've linked a few excellent ones in the [Useful Resources](#useful-resources) section if you'd like. I would also recommend checking out the [Achievement Set Tips](#achievement-set-tips) section for some pointers on the set as a whole. After that, feel free to either read through the [General Information](#3-general-information) section for some in-depth tips, or head straight to the [Walkthrough](#4-walkthrough) to begin the game. As always, feel free to message me with any suggestions or corrections!
 
 
-**NOTE: This set is likely to be unmerged in the not-too-distant future. This set will be reassigned to Pokemon Red, and Pokemon Blue will receive a brand new set with several different achievements. Only progression achievements and Wario Would Be Proud will be carried over to the new Blue set, so if you're just starting this set it would likely be prudent to play Pokemon Red instead of Blue. You can see the full unmerge details in [this forum post](https://retroachievements.org/forums/topic/10557?comment=293874#293874) and the linked set plan.**
+**NOTE: This set is likely to be unmerged in the not-too-distant future. Specific details on the unmerge process [can be found in this forum post](https://retroachievements.org/forums/topic/10557?comment=293874#293874). If you're worried about losing progress due to the revision, it may be prudent to play Red Version or wait until after the unmerge process is complete to tackle this set.**
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ## Style Notes
 
 * I use the [North American](https://en.wikipedia.org/wiki/Storey#Consecutive_number_floor_designations) scheme for floor names. That is to say, the floor above the ground floor is the second floor, the floor above that is third, and so on.
 * I'll typically be spelling Pokemon without the accented e, just to make things easier for me (and to prevent weirdness with hyperlinks in some cases).
+* At the end of every section, I provide a link to [Return to the Table of Contents](#table-of-contents-click-to-expand), for easier navigation of the guide.
 
 # 3) General Information
 
@@ -117,6 +129,10 @@ This section will pick up where that video left off and explain some intermediat
 * Status effects are very helpful in catching Pokemon, especially in this generation. Getting a Pokemon that learns Thunder Wave early (like Pikachu), will be a great help.
 * PP restoring items like Ethers and Elixers cannot be bought. Be careful about using them, as you may want to keep a few to make some achievements a little easier.
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 ## Generation 1 Differences
 
 * A more exhaustive list can be found on [this page](https://bulbapedia.bulbagarden.net/wiki/Generation_I). I'll note some of the more applicable differences here.
@@ -139,12 +155,16 @@ This section will pick up where that video left off and explain some intermediat
 * If you attack a dual-type Pokemon with a move that one of its types is weak to and the other type resists, (e.g. hitting a Normal/Flying type with a Fighting move), the game will falsely state that the move is either super effective or not very effective instead of neutral. The actual damage calculation is unchanged, though. See [this article](https://bulbapedia.bulbagarden.net/wiki/Dual-type_damage_misinformation) for more specifics.
 * Finally, and perhaps most infamously, due to a programming error, every move has a 1/256 chance to miss, even if it's 100% accurate. This is known as a "Gen 1 Miss." The only exceptions are Swift and using an X Accuracy, which both allow you to bypass the bugged accuracy check entirely.
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 ---
 
 ## Red or Blue?
 
 
-**NOTE: This set is likely to be unmerged in the not-too-distant future. As the unmerge approaches, it's probably a good idea to go with Red version, as that is the version that the current set is keeping.**
+**NOTE: This set is likely to be unmerged in the not-too-distant future. As the unmerge approaches, it's probably a good idea to go with Pokemon Red, as that is the version that the current set will be assigned to after the revision.
+
+
 
 ---
 
@@ -152,6 +172,8 @@ This section will pick up where that video left off and explain some intermediat
 
 * Pokemon Red and Blue are [absolutely riddled with glitches.](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Pok%C3%A9mon_Red,_Green,_Blue,_and_Yellow) Several of these can be used to the player's advantage, such as the [item duplication glitch](https://bulbapedia.bulbagarden.net/wiki/Item_duplication_glitch) which can let you obtain basically infinite money. Feel free to use these glitches if you'd like (it's [not against the RetroAchievements rules](https://docs.retroachievements.org/guidelines/users/global-leaderboard-and-achievement-hunting-rules.html#_3-making-use-of-in-game-glitches-in-game-exploits-and-cheesy-tactics-are-allowed)), but I'll be writing this guide assuming that you won't be using any glitches. Not intentionally, at least. I also can't guarantee that achievements will work properly if you use glitches, so use them at your own risk.
 * Be careful catching any Pokemon you're not "supposed" to have (i.e. other starters, other eeveelutions)! See the Gotta Catch 'em All guide in [Catch 'em All Achievements](#catch-em-all-achievements) for more details.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
 
@@ -169,6 +191,8 @@ This section will pick up where that video left off and explain some intermediat
   * During the fight, if you open the item menu and press A FOR ANY REASON (even to hit cancel), it will prevent you from earning the achievement.
 * After you complete the Pokemon Tower, the game actually opens up quite a bit, and you can actually do Gyms out of order. In this guide, I've routed Silph Co. and Sabrina before Koga, as that's the route the Bulbapedia and StrategyWiki guides (linked below) follow. Feel free to do Koga first if you'd like! Just remember that the level cap is 43 for both of them, and that there's a missable achievement in the Safari Zone.
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 ---
 
 ## Useful Resources
@@ -181,6 +205,10 @@ This section will pick up where that video left off and explain some intermediat
 * [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Appendix:Red_and_Blue_walkthrough) and [StrategyWiki](https://strategywiki.org/wiki/Pok%C3%A9mon_Red_and_Blue) both have an excellent beat-by-beat walkthrough if you'd like to follow them. They also provide a list of items and trainers in each area to keep on top of those achievements. Bulbapedia lists the items in a single easy-to-parse box, while StrategyWiki tends to include them throughout the text, and has labeled maps for many areas. Choose which style you prefer. Bulbapedia also has the advantage of being specific to Red and Blue, whereas StrategyWiki includes Yellow, which may be slightly more confusing.
 * This [GameFAQs guide by zerokid](https://gamefaqs.gamespot.com/gameboy/367023-pokemon-red-version/faqs/64175/introduction) is also excellent, and additionally provides in-depth explanations of Gen 1 mechanics and glitches, and viability rankings for each Pokemon. It also has labeled maps for every area, which is excellent for keeping track of items and trainers.
 * [The Cave of Dragonflies](https://www.dragonflycave.com/) is a treasure trove of really in-depth information on Gen 1 mechanics, as well as every other generation. Of particular interest for this set are the [Gen 1 Catch Rate Calculator](https://www.dragonflycave.com/calculators/gen-i-catch-rate) and the [Gen 1 Safari Zone Calculator](https://www.dragonflycave.com/mechanics/gen-i-safari-zone).
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
 
 # 4) Walkthrough
 
@@ -239,11 +267,15 @@ This section will have multiple subsections. The first, [Adventure Achievements]
 
 ***
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 ## Step 1: Story | **Total points: 336**
 
 ---
 
 ### Boulder Badge
+
+![yes, that's really what he looks like in Red/Blue](https://archives.bulbagarden.net/media/upload/a/a9/RB_Brock.png)
 
 As you begin the game, pick your starter. Bulbasaur is probably the easiest, as it makes the first two gyms easier, but pick whoever you prefer! After you fight Blue for the first time, go ahead and head north to Viridian City. Whatever you do, **DO NOT** catch any Pokemon, as that will lock you out of our first missable achievement. Don't even bother buying any Poke Balls. If you do, you can throw them away.
 
@@ -367,7 +399,12 @@ If you picked Squirtle or Bulbasaur, this battle is very easy. Brock has just tw
 
 ---
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
 ### Cascade Badge
+
+![](https://archives.bulbagarden.net/media/upload/d/db/Red_Blue_Misty.png)
 
 Make sure to buy the Magikarp in Mt. Moon Pokemon Center - it's considered to be a "gift" Pokemon (and at only 500 Pokedollars, it practically is a gift!).
 
@@ -478,7 +515,12 @@ Misty has a level 18 Staryu and a Level 21 Starmie. Starmie is probably the bigg
 
 ---
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
 ### Thunder Badge
+
+![](https://archives.bulbagarden.net/media/upload/2/27/Red_Blue_Lt_Surge.png)
 
 After defeating Misty, there's not much else to do in Cerulean right now. There's a trainer wanting to trade Poliwhirl for Jynx, but you probably don't have a Poliwhirl yet, so that will have to wait. Head north to Route 24, defeating Blue and the trainers on the Nugget Bridge. On Route 24, you may want to catch an extra Abra if you can for an in-game trade later. Once you rescue Bill, return to Cerulean City and head south on Route 5 to get to Vermilion City. In the north gate of the Underground path, there's a girl offering a NidoranF for a NidoranM. Not the most exciting deal, but it's required for an achievement, so go ahead and do it if you have an extra NidoranM.
 
@@ -625,8 +667,16 @@ Lt. Surge has a level 21 Voltorb, level 18 Pikachu, and level 24 Raichu. Raichu 
 * Ivysaur (and other Grass types) resists Electric moves (Bulbasaur fans stay winning), allowing you to whittle down the first two Pokemon.
 
 ---
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 
 ### Rainbow Badge
+
+<img width="280" height="540" src=https://archives.bulbagarden.net/media/upload/thumb/7/76/Red_Blue_Erika.png/800px-Red_Blue_Erika.png>
+
+<br>
+
+
 
 After defeating Surge, head east to Route 11.  
 
@@ -694,7 +744,12 @@ After defeating Erika, we'll have to go tackle the Rocket Hideout and the Pokemo
 
 ---
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
 ### Marsh Badge
+
+![](https://archives.bulbagarden.net/media/upload/2/26/Red_Blue_Sabrina.png)
 
 The Rocket Hideout is located within the Celadon Game Corner. You could try a few of the [Game Corner achievements](#game-corner-achievements), or you could wait until later when you have more funds.
 
@@ -1074,7 +1129,12 @@ After you defeat Sabrina, get ready to head down to Fuchsia City.
 
 ---
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
 ### Soul Badge
+
+![](https://archives.bulbagarden.net/media/upload/2/28/Red_Blue_Koga.png)
 
 There are a couple ways to get to Fuchsia City. West of Celadon City is Cycling Road, spanning Routes 16, 17, and 18. This Route is quick to traverse, has a bunch of hidden items, and a trade (Slowbro for Lickitung) on Route 18. You probably don't have a Slowbro yet, but you'll need to come back when you do.
 
@@ -1170,7 +1230,12 @@ This one isn't missable - you can retry by exiting the Gym and entering again. I
 
 ---
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
 ### Volcano Badge
+
+![](https://archives.bulbagarden.net/media/upload/e/e2/Red_Blue_Blaine.png)
 
 Before entering the Safari Zone, empty out your bag so that you have at least 12 open slots. There are ten optional items you'll need to collect in one run, and two quest items. You need Surf to get one of the items, so you may want to get Surf on the first trip and get the rest on a subsequent trip. If you have a good route, you can get all of them in one trip assuming you've beaten Koga and bring a Pokemon who can learn Surf. You can see an example in [this video](https://youtu.be/9Armu4ANlL8) by OmegaVideoGameGod.
 
@@ -1309,7 +1374,12 @@ Blaine has four Pokemon: a level 42 Growlithe, a level 40 Ponyta, a level 42 Rap
 
 ---
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
 ### Earth Badge
+
+![spoilers, I guess](https://archives.bulbagarden.net/media/upload/1/1c/Red_Blue_Giovanni.png)
 
 There's not much else to do at this point besides heading back to Viridian City to challenge the final Gym Leader. Either Surf north from Cinnabar to return to Pallet Town, or Fly straight to Viridian, and get ready for our final Gym Challenge.
 
@@ -1361,6 +1431,9 @@ _Starting from the gym entrance, navigate through the Viridian City Gym without 
 To do this, you'll have to go through the central area, past Trainer 4 and Trainer 5. Note that Trainer 5 will block your path, so you'll need to exit the Gym and enter again to reset him. This achievement isn't missable - you can get it after defeating the gym.
 
 ---
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 
 ### Victory Road
 
@@ -1415,6 +1488,11 @@ Note that if you're playing Red and don't have TM16 Pay Day (because you overwro
 You can also find Moltres on 2F to complete the [Uno, Dos, Tres!](https://retroachievements.org/achievement/4420) achievement.
 
 Once you reach the Indigo Plateau, take a minute to take stock of your Pokemon and remaining TMs to build a team for the Elite 4 achievements.
+
+---
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 
 ## Step 2: Elite 4/Postgame| **Total points: 95**
 
@@ -1536,6 +1614,9 @@ With no level cap and items available for use, this isn't too bad. You could gri
 
 ---
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
 ### Cerulean Cave
 
 After defeating the Elite 4, get ready to head to Cerulean Cave. You're going to want to stock up on Ultra Balls (probably at least 50-60), and bring a Parasect or two (for Spore), and/or a Pokemon with Thunder Wave. You'll also probably want to bring plenty of Revives, healing items, and Max Repels. Finally, **MAKE SURE** you switch to an empty PC Box before you go into the cave. 
@@ -1624,6 +1705,11 @@ Mewtwo, the strongest Pokemon in the game, is found on B1F of Cerulean Cave. Mak
 Once you've completed Cerulean Cave, you have access to all the Trainers and Items for [Genocide Route](https://retroachievements.org/achievement/108368)and [Living Itemfinder](https://retroachievements.org/achievement/108367), respectively. Remember, there's a Lass west from Cerulean Cave that's easy to miss!
 
 Now that you've finished all the story content in the game, it's time to finish up any miscellaneous achievements you may have left. After that, prepare for the final grind of leveling up Pokemon to evolve them for [Gotta Catch 'em All](https://retroachievements.org/achievement/4425), and to grind Stat EXP for [Where's My Ribbon?](https://retroachievements.org/achievement/108362). If you have been training an EV friend, use them to sweep the Pokemon League to level up Pokemon, so you don't have to grind as much at the end.
+
+---
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 
 
 
@@ -1812,6 +1898,9 @@ If you have an EV friend you've been preparing throughout the game, you shouldn'
 
 ---
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
 ### Catch 'em All Achievements
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120795.png">
@@ -1905,6 +1994,9 @@ Here is a list of all the Pokemon that you strictly must evolve by leveling inst
 All other Pokemon either evolve through stones, don't evolve, or are able to be caught in their fully-evolved form, often in late-game areas like Seafoam Islands, Power Plant, Pokemon Mansion, Victory Road, or Cerulean Cave. I'll leave it up to you to decide if you want to catch them fully evolved or grind up the pre-evolutions.
 
 ---
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 
 ### Game Corner Achievements
 
@@ -2016,6 +2108,9 @@ Note that you do need Porygon for the Pokedex, so don't reset afterwards to get 
 
 ---
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
 ### Safari Zone Achievements
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120645.png">
@@ -2080,6 +2175,9 @@ Have fun!
 (Thanks to many users in the comments for sharing strategies, including but not limited to lordpsycho, mquay2, Lestatfrost, TindalosKeeper, Cavi3D, MarvellousDazza, Greatscoot, Eliaaa, and Loran)
 
 ---
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 
 ### Battle Achievements
 
@@ -2187,9 +2285,13 @@ Each of these Meowths/Persians should have Pay Day. If you're playing Red and yo
 
 ---
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
 # Acknowledgements
 
 * Thanks to the talented staff at Game Freak for creating a classic game, and debatably an entire genre.
 * Thanks to Blazekickn and dude1286 for creating an excellent set that holds a dear place in my heart.
 * Thanks to Bulbapedia, StrategyWiki, Smogon, zerokid, and Fabio Attard for their excellent resources. I have used images from Bulbapedia and StrategyWiki in several achievements, as well as portions of Fabio Attard's checklist for the relevant achievements.
 * Thanks to the many RetroAchievements commenters who have shared tips and strategies in the comments. I've tried to cite users as appropriate, but with such a popular game it's inevitable that I've missed some.
+
