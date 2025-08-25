@@ -1,0 +1,168 @@
+<p align="center">
+<img width="1000" height="353" alt="image" src="https://github.com/user-attachments/assets/0aeb9f31-c538-4458-ba6e-cb9e71cf71af" />
+</p>
+
+# 1) Synopsis
+
+|   |   |
+|:--|:--|
+|Game Page|[21681](https://retroachievements.org/game/21681)|
+|Set Difficulty|1|
+|Approximate time to master|<1 Hour|
+|Minimum numbers of playthroughs needed|1|
+|Number of missable achievements|5|
+|Does difficulty affect achievements?|Not applicable|
+|Hardest achievement of the set|[Posin' With the Boys](https://retroachievements.org/achievement/268049)|
+
+(Please note that none of these achievements are particularly hard and the only reason Posin' With the Boys is the pick here is because it's a little obscure on how to get it.)
+
+# 2) Introduction
+
+This is a Yume Nikki fan game that was created for the 2019 Dream Diary Jam. You can find more information about the game on its [website](https://slum.online/vb/) and its [itch.io page](https://nyrator.itch.io/redsquare).
+
+Did this game need a guide? No. Am I doing it anyway because I want to give the Virtual Boy some love? Yes.
+
+# 3) Walkthrough
+
+### Reality
+
+<img width="500" height="466" alt="image" src="https://github.com/user-attachments/assets/3467b48f-1dbc-4b84-a06f-1dd4f19f2c80" />
+
+Featured in Reality are Nina's bedroom and her balcony. In her room is a phone, with which she can order a pizza, a door leading to her balcony (which has nothing special going on right now), and her bed, which is your entrance to the Dream World and the bulk of the game. Let's take a nap while we wait on that pizza.
+
+<img width="500" height="213" alt="image" src="https://github.com/user-attachments/assets/32d6697c-8a61-4841-ba3f-3a3b674babb9" />
+
+### The Hub
+
+<img width="500" height="528" alt="image" src="https://github.com/user-attachments/assets/53ce95bb-d5ba-4337-908b-caab556474f6" />
+
+This is your hub for the game. Nina will appear here any time she goes to sleep. Interacting with the table will wake her up and going into any one of the holes will lead to one of the game's six world. See the table below for information.
+
+|Position|World|
+|:--|:--|
+|Top-Left|The Forest|
+|Top-Middle|The Snowscape|
+|Top-Right|The Beach|
+|Bottom-Left|The Kitchen|
+|Bottom-Middle|The Void|
+|Bottom-Right|The Club|
+
+### The Forest
+
+<img width="500" height="407" alt="image" src="https://github.com/user-attachments/assets/9056256a-21c4-4683-a310-bae5af219d4a" />
+
+
+For achievements, there is nothing here. It's just a weird little dream forest. Heading north from the door and taking the northward path and then the eastward path will lead to another northward path. At the end of this path is a mailbox. Interacting with it will take you to another area that leads to another mailbox. Interacting here will take you to a secluded area with two pizza boxes. You just came out of the left one. Going into the right one will take you back to the original mailbox. This is the only thing of interest in this world.
+
+### The Snowscape
+
+<img width="500" height="469" alt="image" src="https://github.com/user-attachments/assets/deb38aca-126d-493c-a64c-4bac392c8056" />
+
+Go south from the door until finding a large struction with many slats in it. Walk to the right until finding a store that says it's open. Going inside, you will find yourself on aisle F. Going north by three aisles will let you find Aisle P, where a frozen Pizza is waiting, earning the optional Achievement "Not the Pizza You're Looking For." Going up one more aisle into Aisle L find the Bishounen Effect sitting conspicuously alone on the shelf.
+
+<img width="500" height="374" alt="image" src="https://github.com/user-attachments/assets/bd2f16b3-cad3-4886-99ef-59cca7972fa6" />
+
+After getting the Bishounen Effect, it can be equipped via the pause menu, like every other effect. However, this one has use for a couple of achievements. For now, equip the effect and use the Action button (R) to strike a pose and again to get a panover cutscene of bishounen Nina. Do this four times for the optional Achievement "Posin' With the Boys."
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/296630.png">
+
+<big><pre>
+[Virtually a Boy! (1)](https://retroachievements.org/achievement/268044)
+_Obtain the Bishounen effect._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/296635.png">
+
+<big><pre>
+[Posin' With the Boys (1)](https://retroachievements.org/achievement/268049)
+_View every Bishounen cutscene graphic._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/296634.png">
+
+<big><pre>
+[Not the Pizza You're Looking For (1)](https://retroachievements.org/achievement/268048)
+_Find the Pizza you weren't looking for._
+</pre></big>
+
+### The Beach
+
+<img width="500" height="317" alt="image" src="https://github.com/user-attachments/assets/b43c3901-c243-451d-9664-c85d7a35e415" />
+
+
+From the entrance to the area, head south until finding two palm trees some distance apart. Go left to find a car with the Bike Effect. From there, go north to find the Not Pizza Stand. Interact with it to earn the "Pizza Time?" optional achievement.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/296626.png">
+
+<big><pre>
+[Definition of Speed (1)](https://retroachievements.org/achievement/268040)
+_Obtain the Bike effect._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/296632.png">
+
+<big><pre>
+[Pizza Time? (1)](https://retroachievements.org/achievement/268046)
+_Attempt to buy Pizza at the Not Pizza Stand._
+</pre></big>
+
+### The Kitchen
+From the entrance, go left until you see a tomato plant above the path. Going up fromt here, the Pizza Cutter can be found inside a facsimile of a skull, which earns the optional  Achievement "Sharp Things Are Dangerous. From there, walk around the right of the skull and north to find the Server, completing the area.
+
+<img width="500" height="471" alt="image" src="https://github.com/user-attachments/assets/0a90daa9-eef3-44f2-8f84-b052c21d68fd" />
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/296629.png">
+
+<big><pre>
+[Watch Out, World (1)](https://retroachievements.org/achievement/268043)
+_Obtain the Server effect._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/296633.png">
+
+<big><pre>
+[Sharp Things Are Dangerous (1)](https://retroachievements.org/achievement/268047)
+_Find the powerful weapon._
+</pre></big>
+
+### The Void
+
+<img width="500" height="535" alt="image" src="https://github.com/user-attachments/assets/5e110968-2366-4f1a-80a4-57757644600f" />
+
+
+There is nothing here. This world is as empty as your pizza-craving stomach.
+
+### The Club
+
+<img width="500" height="143" alt="image" src="https://github.com/user-attachments/assets/8f2ad4ce-7fc3-4a61-8ce1-92a5f9db6240" />
+
+
+From the entrance, go left one room and then down one room to the the 3D Glasses Effect.
+
+From he entrance, got north two rooms and left one room to find the Boys' Only Club above the PIZZA mural on the floor. To enter, equip the Bishounen Effect and go through the door.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/296627.png">
+
+<big><pre>
+[The Third Dimension (1)](https://retroachievements.org/achievement/268041)
+_Obtain the 3D Glasses effect._
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/296628.png">
+
+<big><pre>
+[Hot Stuff (2)](https://retroachievements.org/achievement/268042)
+_Enter the Boy's Club._
+</pre></big>
+
+### The End
+
+Once all four effects are gathered, wake up using the L button and head out onto the balcony. The ending cutscene will play out automatically.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/296631.png">
+
+<big><pre>
+[All for the Best (5)](https://retroachievements.org/achievement/268045)
+_Collect all four effects and reach the ending._
+</pre></big>
