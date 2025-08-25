@@ -26,15 +26,21 @@ Did this game need a guide? No. Am I doing it anyway because I want to give the 
 
 ### Reality
 
+<p align="center">
 <img width="500" height="466" alt="image" src="https://github.com/user-attachments/assets/3467b48f-1dbc-4b84-a06f-1dd4f19f2c80" />
+</p>
 
 Featured in Reality are Nina's bedroom and her balcony. In her room is a phone, with which she can order a pizza, a door leading to her balcony (which has nothing special going on right now), and her bed, which is your entrance to the Dream World and the bulk of the game. Let's take a nap while we wait on that pizza.
 
+<p align="center">
 <img width="500" height="213" alt="image" src="https://github.com/user-attachments/assets/32d6697c-8a61-4841-ba3f-3a3b674babb9" />
+</p>
 
 ### The Hub
 
+<p align="center">
 <img width="500" height="528" alt="image" src="https://github.com/user-attachments/assets/53ce95bb-d5ba-4337-908b-caab556474f6" />
+</p>
 
 This is your hub for the game. Nina will appear here any time she goes to sleep. Interacting with the table will wake her up and going into any one of the holes will lead to one of the game's six world. See the table below for information.
 
@@ -49,18 +55,23 @@ This is your hub for the game. Nina will appear here any time she goes to sleep.
 
 ### The Forest
 
+<p align="center">
 <img width="500" height="407" alt="image" src="https://github.com/user-attachments/assets/9056256a-21c4-4683-a310-bae5af219d4a" />
-
+</p>
 
 For achievements, there is nothing here. It's just a weird little dream forest. Heading north from the door and taking the northward path and then the eastward path will lead to another northward path. At the end of this path is a mailbox. Interacting with it will take you to another area that leads to another mailbox. Interacting here will take you to a secluded area with two pizza boxes. You just came out of the left one. Going into the right one will take you back to the original mailbox. This is the only thing of interest in this world.
 
 ### The Snowscape
 
+<p align="center">
 <img width="500" height="469" alt="image" src="https://github.com/user-attachments/assets/deb38aca-126d-493c-a64c-4bac392c8056" />
+</p>
 
 Go south from the door until finding a large struction with many slats in it. Walk to the right until finding a store that says it's open. Going inside, you will find yourself on aisle F. Going north by three aisles will let you find Aisle P, where a frozen Pizza is waiting, earning the optional Achievement "Not the Pizza You're Looking For." Going up one more aisle into Aisle L find the Bishounen Effect sitting conspicuously alone on the shelf.
 
+<p align="center">
 <img width="500" height="374" alt="image" src="https://github.com/user-attachments/assets/bd2f16b3-cad3-4886-99ef-59cca7972fa6" />
+</p>
 
 After getting the Bishounen Effect, it can be equipped via the pause menu, like every other effect. However, this one has use for a couple of achievements. For now, equip the effect and use the Action button (R) to strike a pose and again to get a panover cutscene of bishounen Nina. Do this four times for the optional Achievement "Posin' With the Boys."
 
@@ -87,8 +98,9 @@ _Find the Pizza you weren't looking for._
 
 ### The Beach
 
+<p align="center">
 <img width="500" height="317" alt="image" src="https://github.com/user-attachments/assets/b43c3901-c243-451d-9664-c85d7a35e415" />
-
+</p>
 
 From the entrance to the area, head south until finding two palm trees some distance apart. Go left to find a car with the Bike Effect. From there, go north to find the Not Pizza Stand. Interact with it to earn the "Pizza Time?" optional achievement.
 
@@ -107,9 +119,12 @@ _Attempt to buy Pizza at the Not Pizza Stand._
 </pre></big>
 
 ### The Kitchen
-From the entrance, go left until you see a tomato plant above the path. Going up fromt here, the Pizza Cutter can be found inside a facsimile of a skull, which earns the optional  Achievement "Sharp Things Are Dangerous. From there, walk around the right of the skull and north to find the Server, completing the area.
 
+<p align="center">
 <img width="500" height="471" alt="image" src="https://github.com/user-attachments/assets/0a90daa9-eef3-44f2-8f84-b052c21d68fd" />
+</p>
+
+From the entrance, go left until you see a tomato plant above the path. Going up fromt here, the Pizza Cutter can be found inside a facsimile of a skull, which earns the optional  Achievement "Sharp Things Are Dangerous. From there, walk around the right of the skull and north to find the Server, completing the area.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/296629.png">
 
@@ -127,15 +142,17 @@ _Find the powerful weapon._
 
 ### The Void
 
+<p align="center">
 <img width="500" height="535" alt="image" src="https://github.com/user-attachments/assets/5e110968-2366-4f1a-80a4-57757644600f" />
-
+</p>
 
 There is nothing here. This world is as empty as your pizza-craving stomach.
 
 ### The Club
 
+<p align="center">
 <img width="500" height="143" alt="image" src="https://github.com/user-attachments/assets/8f2ad4ce-7fc3-4a61-8ce1-92a5f9db6240" />
-
+</p>
 
 From the entrance, go left one room and then down one room to the the 3D Glasses Effect.
 
