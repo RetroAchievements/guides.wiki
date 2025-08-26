@@ -18,11 +18,37 @@
 
 # 2) Introduction
 
-This is a Yume Nikki fan game that was created for the 2019 Dream Diary Jam. You can find more information about the game on its [website](https://slum.online/vb/) and its [itch.io page](https://nyrator.itch.io/redsquare).
+This is a Yume Nikki (translated "Dream Diary") fan game that was created for the 2019 Dream Diary Jam. You can find more information about the game on its [website](https://slum.online/vb/) and its [itch.io page](https://nyrator.itch.io/redsquare).
+
+Per the [Yume Nikki Wiki](https://yumenikki.fandom.com/wiki/Yume_Nikki):
+
+"Yume Nikki" means "Dream Diary" in Japanese (and thus can be written as 夢日記, although the title is normally in hiragana), and the game follows a girl named [Madotsuki](https://yumenikki.fandom.com/wiki/Madotsuki) as she dreams. The goal is to seek out and acquire all 24 "[effects](https://yumenikki.fandom.com/wiki/Effects)". The game otherwise has no actual plot or dialogue, and nearly the entire game is left up to speculation."
+
+Red Square plays very similarly to this concept, though as a much smaller scale. In it, the player assumes the role of Nina who is passionate about her pizza and is waiting for one to be delivered. In the meantime, she sleeps, eagerly awaiting its arrival. There are only six worlds and four effects to find, the latter of which being the requirement to reach the ending of the game.
 
 Did this game need a guide? No. Am I doing it anyway because I want to give the Virtual Boy some love? Yes.
 
-# 3) Walkthrough
+# 3) Controls
+
+|Button|Effect|
+|:--|:--|
+|Left D-Pad|Move|
+|A|Interact/Select|
+|B|Cancel|
+|Start|Open Menu|
+|R|Action|
+|L|Wake Up|
+
+To "wake up" pulls Nina from her dreams back to her bed in reality. This can be useful for quickly getting back to the game's central hub. "Action" functions more like an Easter Egg, giving Nina a different action based upon the Effect she has equipped. To equip an effect, open the Menu with Start and select the desired effect. Nina's appearance will change.
+
+|Effect|Effect's Location|Effect's Effect|
+|:--|:--|:--|
+|Bishounen|The Snowscape - Supermarket - Aisle L|Transforms Nina into a Bishounen anime character. Pressing the action button will cause her to pose and pressing it again will cause a short panover cutscene.|
+|Bike|The Beach|Nina hops on the Bike, complete with helmet for safety. Pressing the action button causes her to rev the bike.
+|Server|The Kitchen|Nina how carries a pizza server. Pressing the action button causes her to raise it.
+|3D Glasses|The Club|Nina wears some old school anaglyph 3d glasses. Pressing the action button shifts Nina's color momentarily.|
+
+# 4) Walkthrough
 
 ### Reality
 
@@ -75,6 +101,8 @@ Go south from the door until finding a large struction with many slats in it. Wa
 
 After getting the Bishounen Effect, it can be equipped via the pause menu, like every other effect. However, this one has use for a couple of achievements. For now, equip the effect and use the Action button (R) to strike a pose and again to get a panover cutscene of bishounen Nina. Do this four times for the optional Achievement "Posin' With the Boys."
 
+**Note:** This achievement may not work right at times, or at least in the store. If it doesn't trigger, try doing it in different areas.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/296630.png">
 
 <big><pre>
@@ -124,7 +152,7 @@ _Attempt to buy Pizza at the Not Pizza Stand._
 <img width="500" height="471" alt="image" src="https://github.com/user-attachments/assets/0a90daa9-eef3-44f2-8f84-b052c21d68fd" />
 </p>
 
-From the entrance, go left until you see a tomato plant above the path. Going up fromt here, the Pizza Cutter can be found inside a facsimile of a skull, which earns the optional  Achievement "Sharp Things Are Dangerous. From there, walk around the right of the skull and north to find the Server, completing the area.
+From the entrance, go left until you see a tomato plant above the path. Going up fromt here, the Pizza Cutter can be found inside a facsimile of a skull, which earns the optional  Achievement "Sharp Things Are Dangerous." From there, walk around the right of the skull and north to find the Server, completing the area.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/296629.png">
 
@@ -154,9 +182,9 @@ There is nothing here. This world is as empty as your pizza-craving stomach.
 <img width="500" height="143" alt="image" src="https://github.com/user-attachments/assets/8f2ad4ce-7fc3-4a61-8ce1-92a5f9db6240" />
 </p>
 
-From the entrance, go left one room and then down one room to the the 3D Glasses Effect.
+From the entrance, go left one room and then down one room to get the 3D Glasses Effect.
 
-From he entrance, got north two rooms and left one room to find the Boys' Only Club above the PIZZA mural on the floor. To enter, equip the Bishounen Effect and go through the door.
+From the entrance, got north two rooms and left one room to find the Boys' Only Club above the PIZZA mural on the floor. To enter, equip the Bishounen Effect and go through the door.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/296627.png">
 
