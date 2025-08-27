@@ -544,6 +544,11 @@ Fassad will tell you to deliver four Happy Boxes to the residents, but you only 
 
 **IMPORTANT**: Do NOT use fast-forward at all!
 
+<details>
+<summary>
+ Click for directions
+ </summary
+
 The Happy Boxes are at the graveyard:
 
 ![Happy Boxes at the graveyard](https://github.com/blushfulcorn/mother-3-guide/blob/main/happy%20boxes.png?raw=true)
@@ -559,6 +564,8 @@ These are the houses:
 ![House 2](https://github.com/blushfulcorn/mother-3-guide/blob/main/house%202.png?raw=true)
 
 ![House 3](https://github.com/blushfulcorn/mother-3-guide/blob/main/house%203.png?raw=true)
+
+</details>
 
 When you're done, rush back to Fassad.
 
@@ -934,9 +941,14 @@ Go left from the parking area.
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/204984.png"> | 7 Blind Mice | Find Mother Mouse's 7 children and receive her reward | 5 | Missable
 
-Here are their locations:
+<details>
+<summary>
+ Click for their locations
+ </summary
 
 ![Map showing the mice's locations](https://github.com/blushfulcorn/mother-3-guide/blob/main/mice%202.png?raw=true)
+
+</details>
 
 By now you should have 91/170 enemy sprites, 77/144 alt sprites and 11/18 presents. Fighting the Forlorn Junk Heap is a point of no return.
 
@@ -1033,7 +1045,11 @@ By now you should have 101/170 enemy sprites and 84/144 alt sprites.
 
 ## Chapter 7: The Seven Needles
 
-Due to how open this chapter is, almost none of the enemies and presents are truly missable until the end. 
+IMPORTANT NOTE: When you get this area, don't talk to the Mole Cricket or else you'll miss a Battle Memory entry.
+
+![Mole Cricket Hole entrance](https://github.com/blushfulcorn/mother-3-guide/blob/main/mole%20cricket%20hole%202.png?raw=true)
+
+Now onto the chapter.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -1131,7 +1147,7 @@ Back where you fought the Mecha-Drago:
 
 - Battle Memory: Tree (back)
 
-We're now ready to go to the Chimera Lab. Note: if you've played the game before, you'd know what takes you to Snowcap Mountain. Don't open the route since you'll miss a Battle Memory entry.
+We're now ready to go to the Chimera Lab.
 
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
@@ -1805,4 +1821,4 @@ Before you continue, unequip everything you have.
 
 # Final Thoughts & Acknowledgements
 
-I want to deeply thank [Blais](https://retroachievements.org/user/Blais) for guiding me through my first playthrough of this amazing game, helping with writing this guide and being one of the best people I've ever met. I wouldn't be here without them. Big thanks to WikiBound for additional help and [Dragorn's Battle Memory Completion Guide](https://gamefaqs.gamespot.com/gba/914622-mother-3/faqs/57090) for being an amazing point of reference. I hope this guide will let more people experience this unlocalized gem of a game. Peace. :3
+I want to thank [Blais](https://retroachievements.org/user/Blais) for guiding me through my first playthrough of this amazing game, helping with writing this guide and being one of the best people I've ever met, and [Spud](https://retroachievements.org/user/Spudskii) for playtesting this guide. I wouldn't be here without them. Big thanks to WikiBound for additional help and [Dragorn's Battle Memory Completion Guide](https://gamefaqs.gamespot.com/gba/914622-mother-3/faqs/57090) for being an amazing point of reference. I hope this guide will let more people experience this unlocalized gem of a game. Peace. :3
