@@ -166,7 +166,7 @@ Challenge Mode is the only real unique mode this game has to offer. It in, you a
 |Frame 6|Frame 7|Frame 8|Frame 9|Frame 10|
 |<img width="160" height="118" alt="image" src="https://github.com/user-attachments/assets/05f40ed0-b9c7-4f14-90f8-3f188b0f96a4" />|<img width="157" height="124" alt="image" src="https://github.com/user-attachments/assets/7bf0280c-43ea-492c-9e6d-38da6216d863" />|<img width="151" height="124" alt="image" src="https://github.com/user-attachments/assets/5fe3b96a-c035-492d-99b6-c40e365dbf27" />|<img width="154" height="124" alt="image" src="https://github.com/user-attachments/assets/0275442c-4362-4ef6-8108-4cee0038cf4c" />|<img width="156" height="118" alt="image" src="https://github.com/user-attachments/assets/197c01c3-bc91-4a61-8587-50bb15ecab72" />|
 
-
+If you manage to clear Challenge Mode perfectly, you will earn the "A Real Man's Mode" Achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/173731.png">
 
