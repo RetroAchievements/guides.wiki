@@ -1,6 +1,6 @@
-
+<p align="center">
 <img width="700" height="353" alt="image" src="https://github.com/user-attachments/assets/d7579424-3502-4496-959e-879f2a110d94" />
-
+</p>
 
 # 1) Synopsis
 
