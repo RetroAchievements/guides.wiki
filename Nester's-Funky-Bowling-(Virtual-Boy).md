@@ -28,7 +28,7 @@ First is position. Using the left and right d-pad buttons, you can move Nester o
 
 Scoring is the same as normal bowling. Each pin knocked down in a frame is worth 1 point. A Strike is earned when the player clears all pins in a frame with a single ball and is worth 10 points plus the value of the next ball thrown - a maximum of 30 in the case of three Strikes in a row. A Spare is picked up when the player takes two balls to clear all the pins in the frame and is worth 10 points plus the value of the next ball thrown - a maximum of 20 points if a Strike is bowled immediately after.
 
-# 3) Achievements
+# 4) Achievements
 
 ### Character Setup Achievements
 
@@ -155,7 +155,7 @@ For the "I Can Only Hear the Sound of Victory" Achievement, a 1-Player Bowl game
 _Get a strike with Music deactivated in a 1-Player Bowl Game._
 </pre></big>
 
-# 4) Challenge Mode
+# 5) Challenge Mode
 
 Challenge Mode is the only real unique mode this game has to offer. It in, you are put up again ten Spare pick-up situations. The pin setups are randomized each time, so practice and memorization of similar setups are useful tools in this mode. The only frame that is always the same is Frame 10, which contains the infamous 7-10 Split. An example of a game of Challenge Mode's pin setups are seen below:
 
