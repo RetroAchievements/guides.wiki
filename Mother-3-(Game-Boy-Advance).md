@@ -1299,6 +1299,8 @@ The game now wants you to go to Saturn Valley.
 
 - Battle Memory: Pyrefly
 
+- Battle Memory: Magman
+
 Enter the cave at the bottom.
 
 - Battle Memory: Scamperin' Mushroom
