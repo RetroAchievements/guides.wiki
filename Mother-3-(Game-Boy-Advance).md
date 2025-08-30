@@ -1229,6 +1229,8 @@ New enemies appear in the Lab.
 
 - Battle Memory: Nice Poser
 
+- Battle Memory: Security Robot
+
 | Badge                               | Title | Description | Points | Type      |
 | ----------------------------------- | ----- | ----------- | :----: |-----------|
 |<img align="middle" src="https://media.retroachievements.org/Badge/205048.png"> | I'm the Top Dog Now | Defeat a solo Top Dogfish without using EXP altering items. | 3 | Missable
