@@ -227,7 +227,7 @@ I've brought together several online sources for completion of the Goddess Room,
 _Complete the item collection in the Goddess Room_
 </pre></big>
 
-| Name | ![](https://raw.githubusercontent.com/roshrekvensky/halfminuteherora/refs/heads/main/atk.png) | ![](https://raw.githubusercontent.com/roshrekvensky/halfminuteherora/refs/heads/main/def.png) | ![](https://raw.githubusercontent.com/roshrekvensky/halfminuteherora/refs/heads/main/spd.png) | ![](https://raw.githubusercontent.com/roshrekvensky/halfminuteherora/refs/heads/main/wgt.png) | ![](https://raw.githubusercontent.com/roshrekvensky/halfminuteherora/refs/heads/main/crt.png) | ![](https://raw.githubusercontent.com/roshrekvensky/halfminuteherora/refs/heads/main/eva.png) | Notes | Location |
+| Name | ![](https://github.com/roshrekvensky/raguideassets/blob/main/halfminutehero/atk.png?raw=true) | ![](https://github.com/roshrekvensky/raguideassets/blob/main/halfminutehero/def.png?raw=true) | ![](https://github.com/roshrekvensky/raguideassets/blob/main/halfminutehero/spd.png?raw=true) | ![](https://github.com/roshrekvensky/raguideassets/blob/main/halfminutehero/wgt.png?raw=true) | ![](https://github.com/roshrekvensky/raguideassets/blob/main/halfminutehero/crt.png?raw=true) | ![](https://github.com/roshrekvensky/raguideassets/blob/main/halfminutehero/eva.png?raw=true) | Notes | Location |
 | :--             | :-: | :-: | :-: | :-: | :-: | :-: | :-- | :-- |
 | **Items** |
 | Herb            |     |     |     |     |     |     |     | Multiple Quests<br> (try Quest 03: Caves and Forests, second town) |
