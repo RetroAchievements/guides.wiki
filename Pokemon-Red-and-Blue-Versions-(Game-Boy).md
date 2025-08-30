@@ -3,6 +3,7 @@
 Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
 **NOTE: This set is likely to be unmerged in the not-too-distant future. If you don't want to lose any progress when the set is unmenrged, I would strongly recommend playing Red version.**
+
 Update: set has been unmerged.
 
 # 1) Synopsis / Table of Contents
