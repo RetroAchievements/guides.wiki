@@ -202,9 +202,10 @@ _Learn and maximize all Guido's skills_
 [Map](https://i-njoy.net/gd1e_kpm.html)
 
 >[!IMPORTANT]
->**Pen Pals** pre-requisite: Visit House 2 and speak with Francois upstairs until he hands over Clara's Letter for delivery.
+>**Pen Pals** pre-requisite: Visit House 2 and speak with Francois upstairs until he hands over the Letter to Clara for delivery.
+<br>
 
-
+Visit Justin's room on the highest floor of Lilly's Seagull Restaurant (you'll be here automatically a few times). Search the room to find a First-Aid Kit (in the chest), 100 G (amongst the scrolls/maps standing upright in a pot), and a Poison Antidote (under Justin's pillow, apparently?).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123364.png">
 
@@ -212,7 +213,9 @@ _Learn and maximize all Guido's skills_
 [Adventurer's Starting Set (1)](https://retroachievements.org/achievement/112611)
 _Take all items from Justin's room_
 </pre></big>
+<br>
 
+After the first night, before visiting the curator, speak to Lilly in the restaurant's kitchen. Tell her "Mom, you really look beautiful today" three times to receive 1 G.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123365.png">
 
@@ -220,7 +223,11 @@ _Take all items from Justin's room_
 [Silver Tongued (1)](https://retroachievements.org/achievement/112612)
 _Flatter Lilly to get whopping allowance of 1 GP_
 </pre></big>
+<br>
 
+Also before visiting the curator, speak with Marie in front of Parm Station. Agree to find her pin, then go east to The Baal Museum (her mother is walking around in front). Tap X as you walk around the east side of the museum's entrance to find the pin. Speak with Marie to return the pin, then speak with her mother to be rewarded with a Wound Salve.
+
+![](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/mariespin-1.png?raw=true) ![](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/mariespin-2.png?raw=true) ![](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/mariespin-3.png?raw=true) ![](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/mariespin-4.png?raw=true)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123366.png">
 
@@ -228,7 +235,14 @@ _Flatter Lilly to get whopping allowance of 1 GP_
 [Marie's Pin (2)](https://retroachievements.org/achievement/112613)
 _Return Marie's lost pin to her and receive reward from her mother_
 </pre></big>
+<br>
 
+***
+
+### Marna Road
+[Map](https://i-njoy.net/gd1e_d01.html)
+
+There are six treasures to find on Marna Road.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123367.png">
 
@@ -236,7 +250,14 @@ _Return Marie's lost pin to her and receive reward from her mother_
 [Treasure Hunter I: Marna Road (3)](https://retroachievements.org/achievement/112614)
 _Collect all treasure on Marna Road_
 </pre></big>
+<br>
 
+***
+
+### Sult Ruins
+[Map](https://i-njoy.net/gd1e_d02.html)
+
+There are sixteen treasures to find in the Sult Ruins.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123369.png">
 
@@ -244,7 +265,14 @@ _Collect all treasure on Marna Road_
 [Treasure Hunter II: Sult Ruins (5)](https://retroachievements.org/achievement/112616)
 _Collect all treasure in Sult Ruins_
 </pre></big>
+<br>
 
+***
+
+### Leck Mines
+[Map](https://i-njoy.net/gd1e_d03.html)
+
+There are twenty-seven treasures to find in the Leck Mines. The last item (a Seed of Defense) can only be collected after defeating the boss - be sure to pick it up from the platform before leaving.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123373.png">
 
@@ -252,7 +280,14 @@ _Collect all treasure in Sult Ruins_
 [Treasure Hunter III: Leck Mines (10)](https://retroachievements.org/achievement/112620)
 _Collect all treasure in Leck Mines_
 </pre></big>
+<br>
 
+***
+
+### Parm (After Leck Mines)
+[Map](https://i-njoy.net/gd1e_kpm.html)
+
+Visit the Inventor's House and speak to him to receive a Coal Candy.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123374.png">
 
@@ -260,7 +295,21 @@ _Collect all treasure in Leck Mines_
 [Original Masterpiece (1)](https://retroachievements.org/achievement/112621)
 _Obtain Coal Candy from Inventor_
 </pre></big>
+<br>
 
+***
+
+### Steamer Ship
+[Map](https://i-njoy.net/gd1e_d04.html)
+
+There are a few very missable achievements in this area. As soon as Justin and Sue become apprentice sailors and wake up the following morning:
+
+Walk up into Steamer Passageway 2 and speak to the first sailor you see. Prove that you know the rules of the sea by responding:
+1. Maybe "Don't be a stowaway," or
+2. "Don't spill blood in a fight," or
+3. How about "Don't dirty the sea."
+
+You'll receive a Beef Jerky as a reward.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123375.png">
 
@@ -268,7 +317,21 @@ _Obtain Coal Candy from Inventor_
 [The Rules of the Sea (1)](https://retroachievements.org/achievement/112622)
 _Complete sailor's quiz to earn Beef Jerky_
 </pre></big>
+<br>
 
+>[!IMPORTANT]
+>**Stowaway's Reward** pre-requisite: Go down to the Steamer 2nd Class Cabin and speak with the old man in front of the Stashing Place. Keep speaking with him until his dialog repeats - you'll find out that he's a stowaway.
+>
+>![](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/stowaway-1.png?raw=true)
+<br>
+
+>[!IMPORTANT]
+>**A Parting Gift** pre-requisite: Visit Steamer 1st Class Cabin B and speak with the husband and wife. Keep talking with them to until their dialog repeats - they'll tell you that Puffy reminds them of their son.
+>
+>![](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/apartinggift-1.png?raw=true)
+<br>
+
+Visit Steamer 1st Class Cabin A and speak with the woman inside. She'll ask you to clean the bathtub - just walk over to it and hit X to inspect it, then speak with the woman again for a reward.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123376.png">
 
@@ -276,7 +339,9 @@ _Complete sailor's quiz to earn Beef Jerky_
 [Cleaning Duty (1)](https://retroachievements.org/achievement/112623)
 _Clean "filthy" bathtub and receive reward of 25 GP_
 </pre></big>
+<br>
 
+Visit the Steamer Lounge and speak with the man on the far left. He'll offer to bet 100 G on a coin flip. Whether you win or lose, you'll unlock this achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123377.png">
 
@@ -284,7 +349,9 @@ _Clean "filthy" bathtub and receive reward of 25 GP_
 [Heads or Tails (1)](https://retroachievements.org/achievement/112624)
 _Play a game of chance with gambler_
 </pre></big>
+<br>
 
+Still in the Lounge, speak with the woman in front of the yellow couch. She'll ask if she has too many freckles. You have one chance to get this right, so be sure to respond "Not to worry! Just a couple!". Speak with her a second time to receive the Chocolate.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123378.png">
 
@@ -292,7 +359,11 @@ _Play a game of chance with gambler_
 [Just the Right Amount of Freckles (1)](https://retroachievements.org/achievement/112625)
 _Reassure lady worried about freckles and receive reward from her_
 </pre></big>
+<br>
 
+Now you can head up to the deck and begin your apprentice sailor duties. Speak with the sailor in the middle of the deck to begin the swabbing minigame. You'll need to complete it in under 26 seconds for this achievement, which isn't too difficult. Hold down X until the Power meter fills up to 90+%, then tap X to keep it in that range. As long as you don't overload the Power meter and have to start over, you should make it in time.
+
+![](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/masterdeckswabber.png?raw=true)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123379.png">
 
@@ -300,7 +371,14 @@ _Reassure lady worried about freckles and receive reward from her_
 [Master Deck-Swabber (5)](https://retroachievements.org/achievement/112626)
 _Finish deck swabbing minigame in under 0:26.00 to earn 25 GP_
 </pre></big>
+<br>
 
+***
+
+### Ghost Ship
+[Map](https://i-njoy.net/gd1e_d05.html)
+
+There are sixteen treasures to collect on the Ghost Ship.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123381.png">
 
@@ -308,7 +386,22 @@ _Finish deck swabbing minigame in under 0:26.00 to earn 25 GP_
 [Treasure Hunter IV: Ghost Ship (10)](https://retroachievements.org/achievement/112628)
 _Collect all treasure on Ghost Ship_
 </pre></big>
+<br>
 
+>[!IMPORTANT]
+>It's not part of the Treasure Hunter IV achievement, but there is a **Mana Egg** to be won from the Squid King boss. Just make sure that you have an open inventory slot to receive it.
+<br>
+
+***
+
+### Steamer Ship (after Ghost Ship)
+[Map](https://i-njoy.net/gd1e_d04.html)
+
+>[!IMPORTANT]
+>**A Parting Gift** pre-requisite: After you clear the Ghost Ship, but before you rest once more in the Crew's Quarters, revisit Steamer 1st Class Cabin B and speak with the husband and wife again. Keep talking with them to until their dialog repeats - they'll give Puffy all the credit for taking care of the Ghost Ship.
+<br>
+
+After you rest up, return to the deck to see the Steamer approach New Parm. Before telling Feena that you're ready to go ashore, return once more to Steamer 1st Class Cabin B to speak with the husband and wife. If you had spoken to them enough previously, they'll give Puffy 300 G.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123383.png">
 
@@ -316,7 +409,18 @@ _Collect all treasure on Ghost Ship_
 [A Parting Gift (2)](https://retroachievements.org/achievement/112630)
 _Receive 300 GP from couple in Cabin B_
 </pre></big>
+<br>
 
+***
+
+## The New World - Western Elencia
+
+### New Parm
+[Map](https://i-njoy.net/gd1e_knp.html)
+
+Assuming you spoke with the stowaway while on the Steamer, you can find him in a barrel just to the west after disembarking. He'll give you the Golden Potion to keep quiet.
+
+![](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/stowaway-2.png?raw=true)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123385.png">
 
@@ -324,6 +428,8 @@ _Receive 300 GP from couple in Cabin B_
 [Stowaway's Reward (2)](https://retroachievements.org/achievement/112632)
 _Receive Golden Potion from stowaway in Port of New Parm_
 </pre></big>
+<br>
+
 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123386.png">
