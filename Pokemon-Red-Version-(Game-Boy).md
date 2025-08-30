@@ -2,16 +2,13 @@
 
 Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
-**NOTE: This set is likely to be unmerged in the not-too-distant future. If you don't want to lose any progress when the set is unmenrged, I would strongly recommend playing Red version.**
-
-Update: set has been unmerged.
 
 # 1) Synopsis / Table of Contents
 
 |                                        |                                                                       |
 |----------------------------------------|-----------------------------------------------------------------------|
 | Set Difficulty                         | 2/10 to beat, 4/10 to master                                          |
-| Approximate time to master             | 25-35 hours with fast-forward (median time: 32.5 hours)               |
+| Approximate time to master             | 25-40 hours with fast-forward (median time: 32.5 hours)               |
 | Minimum numbers of playthroughs needed | 1                                                                     |
 | Number of missable achievements        | 21                                                                    |
 | Does difficulty affect achievements?   | Not Applicable                                                        |
@@ -32,7 +29,6 @@ Update: set has been unmerged.
 * [3) General Information](#3-general-information)
   * [Pokemon Basics](#pokemon-basics)
   * [Generation 1 Differences](#generation-1-differences)
-  * [Red or Blue?](#red-or-blue)
   * [Glitches](#Glitches)
   * [Achievement Set Tips](#achievement-set-tips)
   * [Useful Resources](#useful-resources)
@@ -63,16 +59,18 @@ Update: set has been unmerged.
 
 # 2) Introduction
 
-[Pokemon Red and Blue Version](https://retroachievements.org/game/724) are the Western releases of the first entries in the long-running Pokemon series. Originally released as Pokemon Red and Green in Japan in 1996, an updated version named [Pokemon Blue](https://retroachievements.org/game/16371) was localized and released in the West in 1998 as the Red and Blue Versions we all know. Despite releasing very late into the Game Boy's lifespan, the games were a smash success, selling over 31 million copies worldwide (to this day, still the best-selling Pokemon games)! They were followed with an anime, a trading card game, and an unbelievable amount of merchandise, launching a multimedia empire that would grow to be the [highest-grossing of all time](https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises).
+[Pokemon Red Version](https://retroachievements.org/game/724) is one of the two Western releases of the first entries in the long-running Pokemon series. Originally released as Pokemon Red and Green in Japan in 1996, an updated version named [Pokemon Blue](https://retroachievements.org/game/16371) was localized and released in the West in 1998 as the Red and Blue Versions we all know. Despite releasing very late into the Game Boy's lifespan, the games were a smash success, selling over 31 million copies worldwide (to this day, still the best-selling Pokemon games)! They were followed with an anime, a trading card game, and an unbelievable amount of merchandise, launching a multimedia empire that would grow to be the [highest-grossing of all time](https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises).
 
 Generation 1, as it's known, is beloved by fans for its relatively simple mechanics and classic Pokemon designs. The games hold up decently well today, although various QoL and balance changes made over the years mean that [FireRed](https://retroachievements.org/game/515) and [LeafGreen](https://retroachievements.org/game/788) may be a better experience if you've never played a Pokemon game before. Still, the games are by no means unplayable, and some even find that the *unique* mechanics of Generation 1 actually enhance the experience. In fact, this generation has a thriving competitive scene filled with players who love exploring the idiosyncrasies of the Generation 1 battle system.
 
 This set, developed by Blazekickn and dude1286, is quite comprehensive, covering story progression, picking up items, defeating trainers, and, of course, catching 'em all! There are a few frustrating and grindy achievements, but with fast-forward (which I highly recommend) it's honestly not too bad. This was the first set I ever mastered, and I feel like it strikes a good balance difficulty-wise.
 
-This guide doesn't have a beat-by-beat walkthrough, but I've linked a few excellent ones in the [Useful Resources](#useful-resources) section if you'd like. I would also recommend checking out the [Achievement Set Tips](#achievement-set-tips) section for some pointers on the set as a whole. After that, feel free to either read through the [General Information](#3-general-information) section for some in-depth tips, or head straight to the [Walkthrough](#4-walkthrough) to begin the game. As always, feel free to message me with any suggestions or corrections!
+This guide doesn't have a beat-by-beat walkthrough, but I've linked a few excellent ones in the [Useful Resources](#useful-resources) section if you'd like. I would also recommend checking out the [Achievement Set Tips](#achievement-set-tips) section for some pointers on the set as a whole. If you've never played Pokemon before, I've included a [Pokemon Basics](#pokemon-basics) section. Feel free to read through it, or head straight to the [Walkthrough](#4-walkthrough) to begin the game. As always, feel free to message me with any suggestions or corrections!
 
 
-**NOTE: This set is likely to be unmerged in the not-too-distant future. Specific details on the unmerge process [can be found in this forum post](https://retroachievements.org/forums/topic/10557?comment=293874#293874). If you're worried about losing progress due to the revision, it may be prudent to play Red Version or wait until after the unmerge process is complete to tackle this set.**
+
+
+
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
@@ -159,21 +157,13 @@ This section will pick up where that video left off and explain some intermediat
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
----
-
-## Red or Blue?
-
-
-**NOTE: This set is likely to be unmerged in the not-too-distant future. As the unmerge approaches, it's probably a good idea to go with Pokemon Red, as that is the version that the current set will be assigned to after the revision.
-
-
 
 ---
 
 ## Glitches
 
-* Pokemon Red and Blue are [absolutely riddled with glitches.](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Pok%C3%A9mon_Red,_Green,_Blue,_and_Yellow) Several of these can be used to the player's advantage, such as the [item duplication glitch](https://bulbapedia.bulbagarden.net/wiki/Item_duplication_glitch) which can let you obtain basically infinite money. Feel free to use these glitches if you'd like (it's [not against the RetroAchievements rules](https://docs.retroachievements.org/guidelines/users/global-leaderboard-and-achievement-hunting-rules.html#_3-making-use-of-in-game-glitches-in-game-exploits-and-cheesy-tactics-are-allowed)), but I'll be writing this guide assuming that you won't be using any glitches. Not intentionally, at least. I also can't guarantee that achievements will work properly if you use glitches, so use them at your own risk.
-* Be careful catching any Pokemon you're not "supposed" to have (i.e. other starters, other eeveelutions)! See the Gotta Catch 'em All guide in [Catch 'em All Achievements](#catch-em-all-achievements) for more details.
+* Pokemon Red is [absolutely riddled with glitches.](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Pok%C3%A9mon_Red,_Green,_Blue,_and_Yellow) Several of these can be used to the player's advantage, such as the [item duplication glitch](https://bulbapedia.bulbagarden.net/wiki/Item_duplication_glitch) which can let you obtain basically infinite money. Feel free to use these glitches if you'd like (it's [not against the RetroAchievements rules](https://docs.retroachievements.org/guidelines/users/global-leaderboard-and-achievement-hunting-rules.html#_3-making-use-of-in-game-glitches-in-game-exploits-and-cheesy-tactics-are-allowed)), but I'll be writing this guide assuming that you won't be using any glitches. Not intentionally, at least. I also can't guarantee that achievements will work properly if you use glitches, so use them at your own risk.
+* Be careful catching any Pokemon you're not "supposed" to have (i.e. other starters, other eeveelutions)! This will likely lock you out of the Pokedex completion achievement. See the Gotta Catch 'em All guide in [Catch 'em All Achievements](#catch-em-all-achievements) for more details.
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
 
@@ -265,7 +255,7 @@ This section will have multiple subsections. The first, [Adventure Achievements]
 
 * [Uno, Dos, Tres!](https://retroachievements.org/achievement/4420)
 * [Gotta Catch 'em All](https://retroachievements.org/achievement/4425)
-* [Wario Would Be Proud](https://retroachievements.org/achievement/108600) (missable in Red Version)
+* [Wario Would Be Proud](https://retroachievements.org/achievement/108600)
 
 ***
 
@@ -399,9 +389,11 @@ _Defeat Brock on Set Mode without using items in battle and without using Pokém
 
 If you picked Squirtle or Bulbasaur, this battle is very easy. Brock has just two Pokemon: a level 12 Geodude, and a level 14 Onix. Both are 4x weak to Grass and Water. Bulbasaur learns Vine Whip at level 13, and Squirtle learns Bubble at level 8. If you picked Charmander, you might have a harder time. The best option is probably to evolve a Caterpie into a Butterfree and have it learn Confusion at Level 12. Geodude and Onix have pretty low Special, so any type of Special attack will take them out pretty easily.
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 ---
 
-[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 
 
 ### Cascade Badge
@@ -512,12 +504,14 @@ Misty has a level 18 Staryu and a Level 21 Starmie. Starmie is probably the bigg
 * You could also use one of the Moon Stones you picked up in Mt. Moon to get an early Nidoking evolution. Nidoking has very good stats for this part of the game. However, his Ground typing leaves him weak to Water moves, so you might have to bring something else to finish the job,
 * Magikarp evolves at level 20, and Gyarados' massive 125 Attack stat combined with its Water resistance will take down Starmie without too much trouble. 
 * If all else fails, you can grab a Spearow and/or Rattata from Route 4 and evolve them at level 20. Raticate's Hyper Fang will put in work.
-* If you're playing Red version, you could even try and cheese with Ekans' Wrap (assuming Starmie is paralyzed, so you outspeed it), which will slowly but surely get you the win.
+* You could even try and cheese with Ekans' Wrap (assuming Starmie is paralyzed, so you outspeed it), which will slowly but surely get you the win.
 * Another cheesy strategy would be to use Pidgeotto's (or Sandshrew's) Sand-attack to lower Starmie's accuracy, as Slackot suggests in the comments.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
 
-[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 
 
 ### Thunder Badge
@@ -668,8 +662,10 @@ Lt. Surge has a level 21 Voltorb, level 18 Pikachu, and level 24 Raichu. Raichu 
 * As blood and Dragonskhan mention in the comments, Ground types will completely wall Raichu. If you need one, you can head east of Vermilion to Diglett's Cave to grab a Diglett. You can also find level ~30 Dugtrio, but they are above the level cap. Watch out for Screech from Voltorb and Quick Attack from Pikachu, though. If you have 2 Ground Pokemon, you should be in the clear.
 * Ivysaur (and other Grass types) resists Electric moves (Bulbasaur fans stay winning), allowing you to whittle down the first two Pokemon.
 
----
 [Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 
 
 ### Rainbow Badge
@@ -744,9 +740,12 @@ Erika has a level 29 Victreebell, a level 24 Tangela, and a Level 29 Vileplume. 
 
 After defeating Erika, we'll have to go tackle the Rocket Hideout and the Pokemon Tower.
 
----
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
+
 
 
 ### Marsh Badge
@@ -1129,9 +1128,11 @@ As several users state, the solution is (after taking the first warp) to take th
 
 After you defeat Sabrina, get ready to head down to Fuchsia City.
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
 ---
 
-[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 
 ### Soul Badge
@@ -1230,9 +1231,11 @@ _Starting from the gym entrance, navigate through the Fuchsia City Gym without h
 This one isn't missable - you can retry by exiting the Gym and entering again. If you look closely, you can see the pattern of the invisible walls on the floor, so it shouldn't be too hard to avoid. As Earthsouls and Sebta mention, hitting walls, trainers, and the edge of the map will void the achievement. Basically, if you hear the "bonk" sound, it voids the achievement. As Vespidcrown suggests, go slowly and tap the button to go one space at a time if you need to.
 
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 ---
 
-[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 
 
 ### Volcano Badge
@@ -1310,7 +1313,7 @@ Finally, you may want to keep Articuno and Zapdos in the box for now. Not only a
 
 ---
 
-Cinnabar Island has a bunch of things to do. First of all, you can head to the Pokemon Lab, which contains a scientist who can revive your fossil Pokemon! If you've received every other gift Pokemon so far, the [It's Present](https://retroachievements.org/achievement/108052) achievement should pop. The lab also contains our final three in-game trades for [No \~Multi\~ Set Required](https://retroachievements.org/achievement/108053). The three trades are Venonat for Tangela, Raichu for Electrode, and Ponyta for Seel. Venonat can be caught in a lot of places, and Ponyta can be caught in the Pokemon Mansion here on Cinnabar Island. If you don't want to evolve your own Raichu, you can find wild Raichu in Cerulean Cave in the postgame, and in the Power Plant in Blue version (in place of Electabuzz). Full details for these two achievements are located in [Adventure Achievements](#adventure-achievements).
+Cinnabar Island has a bunch of things to do. First of all, you can head to the Pokemon Lab, which contains a scientist who can revive your fossil Pokemon! If you've received every other gift Pokemon so far, the [It's Present](https://retroachievements.org/achievement/108052) achievement should pop. The lab also contains our final three in-game trades for [No \~Multi\~ Set Required](https://retroachievements.org/achievement/108053). The three trades are Venonat for Tangela, Raichu for Electrode, and Ponyta for Seel. Venonat can be caught in a lot of places, and Ponyta can be caught in the Pokemon Mansion here on Cinnabar Island. If you don't want to evolve your own Raichu, you can find wild Raichu in Cerulean Cave in the postgame. Full details for these two achievements are located in [Adventure Achievements](#adventure-achievements).
 
 Once you're ready, head into the Pokemon Mansion.
 
@@ -1374,9 +1377,12 @@ Blaine has four Pokemon: a level 42 Growlithe, a level 40 Ponyta, a level 42 Rap
 * Surf is [pretty widely teachable](https://bulbapedia.bulbagarden.net/wiki/Surf_(move)#By_TM/HM/TR), so even Pokemon like Snorlax or Nidoking can get in on the action. Just remember that you can't overwrite it.
 * Ground and Rock type Pokemon are also an option. Earthquake will easily take down Blaine's team.
 
----
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
+
 
 
 ### Earth Badge
@@ -1432,9 +1438,11 @@ _Starting from the gym entrance, navigate through the Viridian City Gym without 
 
 To do this, you'll have to go through the central area, past Trainer 4 and Trainer 5. Note that Trainer 5 will block your path, so you'll need to exit the Gym and enter again to reset him. This achievement isn't missable - you can get it after defeating the gym.
 
----
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
+---
 
 
 ### Victory Road
@@ -1450,7 +1458,6 @@ If you can, try and keep a few Pokemon below Level 50 for the [Smogon](https://r
 _Find every item and defeat every trainer in Victory Road._
 </pre></big>
 
-Note that if you're playing Red and don't have TM16 Pay Day (because you overwrote/discarded it), the female Cooltrainer on 1F and the Tamer on 2F both have Persians that know Pay Day. If you've defeated all other trainers and haven't earned [Wario Would Be Proud](https://retroachievements.org/achievement/108600) yet, this is your **last chance** to earn it before you'll need to start a new save file.
 
 <details>
   <summary>
@@ -1491,9 +1498,13 @@ You can also find Moltres on 2F to complete the [Uno, Dos, Tres!](https://retroa
 
 Once you reach the Indigo Plateau, take a minute to take stock of your Pokemon and remaining TMs to build a team for the Elite 4 achievements.
 
----
+
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
+
 
 
 ## Step 2: Elite 4/Postgame| **Total points: 95**
@@ -1535,9 +1546,8 @@ There are many great recommendations in the achievement comments. You can either
 **WORST CASE SCENARIO**
 
 * This is probably the hardest one to do under the worst case scenario. The game is very stingy with good moves (Not a single Pokemon learns Thunderbolt by level up? Seriously?), you can't cheese with items or overleveling, and many Pokemon that may be good are either missable (Snorlax, Articuno, Nidoking) or dependent on TMs (Chansey, Tauros)
-* Double Team (TM32) is your best friend. It is buyable at the Celadon Department Store, and [is compatible with almost every Pokemon in the game](https://bulbapedia.bulbagarden.net/wiki/Double_Team_(move)#By_TM). If you manage to get 6 up, the opponent will only have a 25% chance to hit (using a 100% accurate move)
+* Double Team (TM32) is your best friend. It is buyable at the Celadon Department Store, and [is compatible with almost every Pokemon in the game](https://bulbapedia.bulbagarden.net/wiki/Double_Team_(move)#By_TM). If you manage to get 6 up, the opponent will only have a 25% chance to hit (using a 100% accurate move). In addition, the [Badge Boost glitch](https://bulbapedia.bulbagarden.net/wiki/List_of_battle_glitches_in_Generation_I#Stat_modification_errors) will multiply all of your Pokemon's stats by 1.125x every time you use Double Team, leading to a ~2.5x boost to all stats if you use it 6 times.
 * Water-type Pokemon are a good choice due to their compatibility with Surf, a free and very powerful Water-type move.
-  * Slowbro is a good answer for Bruno, as it can use Amnesia after setting up Double Teams to greatly boost Surf's damage
   * Cloyster is probably your answer for Lance - Shellder learns the excellent move Ice Beam at exactly Level 50, and can be evolved right away using a Water Stone.
 * Dugtrio learns Earthquake at level 47 and is very fast, providing an answer to Agatha's Poison type Pokemon.
 * Kadabra is a must-have - the powerful move Psychic can hit most Pokemon for neutral damage and Poison and Fighting type Pokemon for super-effective damage. With Double Team and Recover, it can also survive pretty well. You might even want two of them, to be honest.
@@ -1545,8 +1555,8 @@ There are many great recommendations in the achievement comments. You can either
   * If Hyper Beam KOs a Pokemon in this game, it doesn't take a turn to recharge.
   * Fearow is another decent option, but is outclassed by Dodrio in pretty much every way.
   * Tauros is also a decent option for STAB Hyper Beam and Take Down (and Strength, I guess), and is a bit bulkier than Dodrio due to its higher base HP, Defense, and Special. Tauros is less versatile, though, and has a slightly lower Attack (100 vs Dodrio's 110).
-* Lorelei might be tough to deal with. No Electric Pokemon learn Thunderbolt by level-up, leaving most with either the weak Thunder Shock or the inaccurate Thunder. Red players have Electabuzz, who learns Thunder Punch. Blue players can level up Pikachu to 43 before evolving for Thunder.
-  * Alternatively, there's a pretty infamous exploit you can use. If you send out a Pokemon weak to Psychic, Lorelei's first Dewgong will attempt to use Rest against it endlessly (as it thinks it's a super effective attack). You can use this time to setup your Pokemon. For instance, Machoke can set up with Double Team and then Use Low Kick or Karate Chop to take down Lorelei's Pokemon.
+* Lorelei might be tough to deal with. No Electric Pokemon learn Thunderbolt by level-up, leaving most with either the weak Thunder Shock or the inaccurate Thunder.  Electabuzz, who learns Thunder Punch, could be a decent option.
+  * Alternatively, there's a pretty infamous exploit you can use. If you send out a Pokemon weak to Psychic, Lorelei's first Dewgong will attempt to use Rest against it endlessly (as it thinks it's a super effective attack). You can use this time to setup your Pokemon. For instance, Machoke can set up with Double Team and then use Low Kick or Karate Chop to take down Lorelei's Pokemon.
 * Electrode learns no Electric moves via levelup, but does learn Explosion at level 47. Could be useful as a tactical nuke for a problematic Pokemon like Alakazam or Exeggutor.
 
 If you create a balanced level 50 team, abuse Double Team, and get a little lucky, it should be possible to get through.
@@ -1592,7 +1602,7 @@ _Without resetting, beat the Pokémon League with only version exclusive Pokémo
 
 As the achievement says, you'll need to do this with a full party. You don't need to have 6 different Pokemon, though, so you can bring multiple Pokemon of a single species if you'd like. Items are fair game, and there's no level cap. Here's some notes on all the options:
 
-**RED**
+
 
 * Electabuzz might be your best option. If you have it learn Thunder Shock, Thunder Punch, and Thunder, you should be good to go if you use X items copiously. As cykette suggests, you can use an X accuracy to make Thunder always hit.
 * Arcanine isn't quite as good as Ninetales in this generation, as Fire-type moves are all Special. Still, it can put some work in. As WKGames notes, though, you'll have to level Growlithe up to level 50 before evolving if you want it to learn Flamethrower (which you probably do).
@@ -1601,22 +1611,17 @@ As the achievement says, you'll need to do this with a full party. You don't nee
 * Primeape is a decent physical attacker, and may be useful as a backup. Submission is probably its best option for Fighting-type STAB, so don't make it your primary attacker.
 * Arbok is not great. although it can learn Fissure by TM to try and cheese fights using X Speeds and an X Accuracy.
 
-**BLUE**
 
-* Ninetales is pretty fantastic. Vulpix learns Flamethrower at level 35, and you can conveniently catch them at level 34 in the Pokemon Mansion. PP is somewhat limited, though, so you'll either have to bring Ethers, rely on different moves, or rely on different Pokemon.
-* Pinsir learns the OHKO move Guillotine at level 30, and as FrozenFirebird suggests, you can use X Accuracy and X Speed to cheese most of the fights.
-* Sandslash can learn Fissure by TM to cheese fights as well. Otherwise, it can definitely get by using physical attacks like Slash, but when you factor in STAB, Persian might be the better choice for that. Remember, if you're using Slash, don't bother using X Attacks, as attack boosts don't affect critical hits in this gen! You can also teach it Earthquake by TM if you don't have a better use for it.
-* Persian's Normal typing makes it hit hard with STAB Normal moves like Slash, and its high Speed makes it quite likely to land critical hits. If you're using a lot of X Items, though, that might actually be a downside, as critical hits don't take stat boosts into account.
-* Magmar is not bad - its access to Fire Punch as well as Flamethrower lessens the PP concerns that Ninetales has, and its decent 95 Attack means it can put in work with moves like Strength.
-* Victreebell is in much the same boat as Vileplume - it has a respectable 100 Special, but its typing isn't well-suited for several fights. Victreebell does have the advantage of learning Razor Leaf (if you level Weepinbell up to 38), which is probably the best Grass move in the game.
 
 **WORST-CASE SCENARIO**
 
 With no level cap and items available for use, this isn't too bad. You could grind one Pokemon up to a high level to try and sweep (just make sure you remember to fill the rest of your party), or you can grind a few up to have more coverage. And remember, Double Team and X Item spam is always an option.
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 ---
 
-[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 
 
 ### Cerulean Cave
@@ -1638,7 +1643,7 @@ For this achievement, you'll have to catch all 15 of the cave encounters (i.e. n
 - [ ] **Golbat (25%)**
 - [ ] **Magneton (15%)**
 - [ ] **Hypno (15%)**
-- [ ] **Arbok (Red) / Sandslash (Blue) (10%)**
+- [ ] **Arbok (10%)**
 - [ ] Venomoth (10%)
 - [ ] Dodrio (10%)
 - [ ] Parasect (5%)
@@ -1665,7 +1670,7 @@ B1F (Mewtwo's area)
 - [ ] **Parasect (10%)**
 - [ ] **Chansey (10%)**
 - [ ] **Ditto (10%)**
-- [ ] Arbok (Red) / Sandslash (Blue) (5%)
+- [ ] Arbok (5%)
 
 
 The bolded entries represent the floor with the highest odds to encounter each individual Pokemon. In order to catch each Pokemon, the easiest way is, as cykette suggests, to inflict them with a status (preferably sleep, but paralysis or poison will do) and then chuck Ultra Balls. You can lower their HP too if you'd like, but putting a Pokemon to sleep will give you at least a 20-40% chance (depending on the species) to catch them with an Ultra Ball even at full HP. Paralysis and Poison are slightly weaker, but still give a respectable 10-30% chance with an Ultra Ball. 
@@ -1697,7 +1702,7 @@ _Catch Mewtwo without using the Master Ball._
 
 **MISSABLE**
 
-*This achievement is missable if you KO Mewtwo or catch it with the Master Ball*
+*This achievement is missable if you KO Mewtwo or catch it with the Master Ball.*
 
 Mewtwo, the strongest Pokemon in the game, is found on B1F of Cerulean Cave. Make sure you save before you challenge it! To catch it without the Master Ball, you should follow the same strategy we've been using for legendaries so far: inflict a status condition, and then throw Ultra Balls. Use Spore to put Mewtwo to sleep if Parasect can survive a turn, otherwise use Thunder Wave to paralyze Mewtwo. If Mewtwo is asleep, there's a 21.6% chance to catch it per Ultra Ball thrown, and if it's paralyzed, there's an 11.5% chance to catch it. Don't bother trying to take Mewtwo's HP down, as this will only provide a few extra percent to the catch rate (and it knows Recover, anyways).
 
@@ -1708,9 +1713,13 @@ Once you've completed Cerulean Cave, you have access to all the Trainers and Ite
 
 Now that you've finished all the story content in the game, it's time to finish up any miscellaneous achievements you may have left. After that, prepare for the final grind of leveling up Pokemon to evolve them for [Gotta Catch 'em All](https://retroachievements.org/achievement/4425), and to grind Stat EXP for [Where's My Ribbon?](https://retroachievements.org/achievement/108362). If you have been training an EV friend, use them to sweep the Pokemon League to level up Pokemon, so you don't have to grind as much at the end.
 
----
+
+
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 
 
 
@@ -1898,9 +1907,11 @@ If you have an EV friend you've been preparing throughout the game, you shouldn'
 
 (Thanks to many users in the comments for their suggestions, including but not limited to lordpsycho, Shwoo, Renan007, Mophmeister, darkXhadow, Bushando64, ATLow, BladeofLeaves, Merricide, DestroyingSanity, and CinnamonKilljoy)
 
----
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
+---
 
 
 ### Catch 'em All Achievements
@@ -1924,31 +1935,29 @@ Make sure you save before you battle them - if you KO them, they won't come back
 
 <big><pre>
 [cOmPlEtElY dIfFeReNt GaMeS (5)](https://retroachievements.org/achievement/108141)
-_Catch all of the Pokémon exclusive to your version of the game._
+_Catch all of the Pokémon exclusive to Red version._
 </pre></big>
 
 
-Here are the version exclusives for each game:
+Here are the version exclusives:
 
-| Red        | Blue        |
-|:-----------|:------------|
-| Ekans      | Sandshrew   |
-| Arbok      | Sandslash   |
-| Oddish     | Vulpix      |
-| Gloom      | Ninetales   |
-| Vileplume  | Meowth      |
-| Mankey     | Persian     |
-| Primeape   | Bellsprout  |
-| Growlithe  | Weepinbell  |
-| Arcanine   | Victreebell |
-| Scyther    | Magmar      |
-| Electabuzz | Pinsir      |
+* Ekans
+* Arbok   
+* Oddish
+* Gloom  
+* Vileplume
+* Mankey 
+* Primeape
+* Growlithe
+* Arcanine 
+* Scyther 
+* Electabuzz
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120890.png">
 
 <big><pre>
 [Gotta Catch 'em All (50)](https://retroachievements.org/achievement/4425)
-_Catch all 124 Pokémon that are available in either game without outside trading and without acquiring any other Pokémon through any method._
+_Catch all 124 Pokémon that are available in Red Version without outside trading and without acquiring any other Pokémon through any method._
 </pre></big>
 
 **MISSABLE**
@@ -1967,11 +1976,11 @@ You'll need to catch all the Pokemon possible on a single cartridge (without gli
   * e.g. if you picked Hitmonlee, you wouldn't need to get Hitmonchan
 * Pokemon evolutions obtained through trading
   * i.e. Gengar, Alakazam, Machamp, and Golem
-* The version exclusives of the game you're not playing
-  * e.g. if you are playing Blue Version, you wouldn't need to get Ekans, Arbok, Oddish, Gloom, Vileplume, Mankey, Primeape, Growlithe, Arcanine, Scyther, or Electabuzz
+* Pokemon exclusive to Pokemon Blue
+  * i.e. Sandshrew, Sandslash, Vulpix, Ninetales, Meowth, Persian, Bellsprout, Weepinbell, Victreebell, Magmar, and Pinsir
 * Mew
 
-If you're counting, that's 27 Pokemon you don't have to get, giving us our final total of 124. Some people have reported difficulty in getting this to pop, so I took a look at the achievement logic to see the specific requirements. I'm not a developer, but from what I understand, if you catch any Pokemon you're not "supposed" to have, it will prevent you from getting the achievement **no matter how they were acquired**. For instance, if you have two different starters, two Eeveelutions, or any of the version exclusives from the opposite version, the achievement will permanently be unobtainable unless you start a new save file. This is true even if you encounter them via a glitch instead of trading for them - all the achievement cares about is the "caught" status in the Pokedex.
+If you're counting, that's 27 Pokemon you don't have to get, giving us our final total of 124. Some people have reported difficulty in getting this to pop, so I took a look at the achievement logic to see the specific requirements. I'm not a developer, but from what I understand, if you catch any Pokemon you're not "supposed" to have, it will prevent you from getting the achievement **no matter how they were acquired**. For instance, if you have two different starters, two Eeveelutions, or any of the version exclusives from Blue, the achievement will permanently be unobtainable unless you start a new save file. This is true even if you encounter them via a glitch instead of trading for them - all the achievement cares about is the "caught" status in the Pokedex.
 
 Mew may or may not be an exception. Some players have reported that they were able to get the achievement while capturing Mew, and the achievement logic doesn't seem to prohibit it as far as I can tell. Still, catch it at your own risk.
 
@@ -1979,30 +1988,31 @@ You'll likely need to grind up levels on several Pokemon to fully evolve them. T
 
 Here is a list of all the Pokemon that you strictly must evolve by leveling instead of catching their evolved form, the level you have to get them to, and the best location(s) for catching the pre-evolution to minimize grinding.
 
-| Pokemon          | Level required | Best Location                                                                 |
-|------------------|----------------|-------------------------------------------------------------------------------|
-| Starter          | 32/36          | Pallet Town (level 5)                                                         |
-| Butterfree       | 10             | Route 25 (Level 8/9)                                                          |
-| Beedrill         | 10             | Route 25 (Level 8/9)                                                          |
-| Pidgeot          | 36             | Route 21 (Level 30/32)                                                        |
-| Persian (Blue)   | 28             | Route 8 (Level 20)                                                            |
-| Primeape (Red)   | 28             | Route 8 (Level 20)                                                            |
-| Tentacruel       | 30             | Route 19/20/21 (Level 30-40)                                                  |
-| Rapidash         | 40             | Pokemon Mansion (Level 36)                                                    |
-| Gyarados         | 20             | Route 12/13/17/18, Fuchsia City (Level 15) (use Super Rod)                    |
-| Omastar/Kabutops | 40             | Cinnabar Lab (Level 30)                                                       |
-| Dragonite        | 55             | Celadon Prize Corner (Level 18 (Red)/Level 24 (Blue)), Safari Zone (Level 15) |
+| Pokemon          | Level required | Best Location                                              |
+|------------------|----------------|------------------------------------------------------------|
+| Starter          | 32/36          | Pallet Town (level 5)                                      |
+| Butterfree       | 10             | Route 25 (Level 8/9)                                       |
+| Beedrill         | 10             | Route 25 (Level 8/9)                                       |
+| Pidgeot          | 36             | Route 21 (Level 30/32)                                     |
+| Primeape         | 28             | Route 8 (Level 20)                                         |
+| Tentacruel       | 30             | Route 19/20/21 (Level 30-40)                               |
+| Rapidash         | 40             | Pokemon Mansion (Level 36)                                 |
+| Gyarados         | 20             | Route 12/13/17/18, Fuchsia City (Level 15) (use Super Rod) |
+| Omastar/Kabutops | 40             | Cinnabar Lab (Level 30)                                    |
+| Dragonite        | 55             | Celadon Prize Corner (Level 18), Safari Zone (Level 15)    |
 
 All other Pokemon either evolve through stones, don't evolve, or are able to be caught in their fully-evolved form, often in late-game areas like Seafoam Islands, Power Plant, Pokemon Mansion, Victory Road, or Cerulean Cave. I'll leave it up to you to decide if you want to catch them fully evolved or grind up the pre-evolutions.
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 ---
 
-[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 
 
 ### Game Corner Achievements
 
-To get all of the Game Corner achievements, you'll need 32,170 coins in Blue, and 36,679 coins in Red. If you bought all those coins outright, it would cost you 644,000 Pokedollars in Blue, and 734,000 Pokedollars in Red. Thankfully, by playing the slots (and with some savvy saving), we can cut that cost down considerably.
+To get all of the Game Corner achievements, you'll need 36,679 coins. If you bought all those coins outright, it would cost you 734,000 Pokedollars. Thankfully, by playing the slots (and with some savvy saving), we can cut that cost down considerably.
 
 First of all, you're going to want to pick up all the free coins on the floor and from the patrons:
 
@@ -2095,12 +2105,7 @@ If you're following from above, you should have enough coins to buy TM15 Hyper B
 _In a single session, buy all of the Game Corner Pokémon._
 </pre></big>
 
-If you're playing Pokemon Blue:
 
-* You should initially have enough to buy Porygon and Pinsir from the middle window, leaving you with 999 coins.
-* Gamble or buy back up to 6670 and buy Abra, Clefairy, and Nidorino from the left window and Dratini from the right window. Congratulations! You're done with the Game Corner!
-
-If you're playing Pokemon Red:
 
 * You should have enough to initially buy Dratini and Scyther from the middle window, leaving you with 1700 coins.
 * Gamble or buy up to around 3000 coins, then buy Abra, Clefairy, and Nidorina from the left window, leaving you with about 1000 coins
@@ -2108,9 +2113,11 @@ If you're playing Pokemon Red:
 
 Note that you do need Porygon for the Pokedex, so don't reset afterwards to get your money back.
 
----
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
+---
 
 
 ### Safari Zone Achievements
@@ -2158,12 +2165,10 @@ With these four tips in mind, here's tips for each individual Pokemon:
 * Found in Area 2 (north) at level 26
 * 4.07% chance of catching per ball, 13.78% chance to catch before it runs away
 
-**SCYTHER/PINSIR**
+**SCYTHER**
 
 * Found in Central Area (entrance) at level 23
-* Pinsir in Blue, Scyther in Red
-* Pinsir: 6.62% chance of catching per ball, 16.18% chance of catching before it runs away
-* Scyther: 6.45% chance of catching per ball, 13.62% chance of catching before it runs away
+* 6.45% chance of catching per ball, 13.62% chance of catching before it runs away
 
 **KANGASKHAN**
 
@@ -2176,9 +2181,11 @@ Have fun!
 
 (Thanks to many users in the comments for sharing strategies, including but not limited to lordpsycho, mquay2, Lestatfrost, TindalosKeeper, Cavi3D, MarvellousDazza, Greatscoot, Eliaaa, and Loran)
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
 ---
 
-[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 
 ### Battle Achievements
@@ -2256,6 +2263,8 @@ Once you have your frozen Pokemon, you'll have to find a wild fire-type Pokemon.
 _Generate over $2,000 in a single battle using Pay Day._
 </pre></big>
 
+**Last I heard, this achievement was going to be demoted. As of the time of writing, it is still live in the Red Set. I'll update the guide as necessary if and when it is demoted.**
+
 **MISSABLE (in Red)**
 
 *This achievement is potentially missable in Red, as Pay Day is only learned by Meowth (a Blue exclusive) or via TM16 (which can be sold, tossed, or overwritten).*
@@ -2285,9 +2294,12 @@ Two Trainers have a Persian:
 
 Each of these Meowths/Persians should have Pay Day. If you're playing Red and you're desperate, try facing one of them!
 
----
+
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 
 
 # Acknowledgements
