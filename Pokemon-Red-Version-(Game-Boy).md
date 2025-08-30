@@ -5,14 +5,14 @@ Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
 # 1) Synopsis / Table of Contents
 
-|                                        |                                                                       |
-|----------------------------------------|-----------------------------------------------------------------------|
-| Set Difficulty                         | 2/10 to beat, 4/10 to master                                          |
-| Approximate time to master             | 25-40 hours with fast-forward (median time: 32.5 hours)               |
-| Minimum numbers of playthroughs needed | 1                                                                     |
-| Number of missable achievements        | 21                                                                    |
-| Does difficulty affect achievements?   | Not Applicable                                                        |
-| Hardest achievement of the set         | [Gotta Catch 'em All](https://retroachievements.org/achievement/4425) |
+|                                        |                                                                                                                                                                                                                                                                                                                                                           |
+|----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Set Difficulty                         | <details> <summary> 2/10 to beat, 4/10 to master, click for details</summary> Beating the game is not very difficult, as many 90s kids will attest. Mastering the game is not that much harder. The tough achievements (like [Have Fun](https://retroachievements.org/achievement/108177) tend to be grindy rather than mechanically difficult.</details> |
+| Approximate time to master             | 25-40 hours with fast-forward (median time: 32.5 hours)                                                                                                                                                                                                                                                                                                   |
+| Minimum numbers of playthroughs needed | 1                                                                                                                                                                                                                                                                                                                                                         |
+| Number of missable achievements        | 21                                                                                                                                                                                                                                                                                                                                                        |
+| Does difficulty affect achievements?   | Not Applicable                                                                                                                                                                                                                                                                                                                                            |
+| Hardest achievement of the set         | [Gotta Catch 'em All](https://retroachievements.org/achievement/4425)                                                                                                                                                                                                                                                                                     |
 
 
 ---
@@ -66,10 +66,6 @@ Generation 1, as it's known, is beloved by fans for its relatively simple mechan
 This set, developed by Blazekickn and dude1286, is quite comprehensive, covering story progression, picking up items, defeating trainers, and, of course, catching 'em all! There are a few frustrating and grindy achievements, but with fast-forward (which I highly recommend) it's honestly not too bad. This was the first set I ever mastered, and I feel like it strikes a good balance difficulty-wise.
 
 This guide doesn't have a beat-by-beat walkthrough, but I've linked a few excellent ones in the [Useful Resources](#useful-resources) section if you'd like. I would also recommend checking out the [Achievement Set Tips](#achievement-set-tips) section for some pointers on the set as a whole. If you've never played Pokemon before, I've included a [Pokemon Basics](#pokemon-basics) section. Feel free to read through it, or head straight to the [Walkthrough](#4-walkthrough) to begin the game. As always, feel free to message me with any suggestions or corrections!
-
-
-
-
 
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
@@ -142,7 +138,7 @@ This section will pick up where that video left off and explain some intermediat
 * Although there is a Pokemon Day Care south of Cerulean City, you can only put one Pokemon in there and can't breed Pokemon.
 * Pokemon cannot hold items.
 * Pokemon do not have abilities.
-* Item space is severely limited in this generation. In my opinion, this is the most annoying part about playing these games. Your Bag has space for 20 stacks of items (up to 99 items in each stack without glitches), and your PC has room for 50 more. This isn't enough room for every possible item, so you'll have to choose what to prioritize. For TMs, I would definitely recommend keeping TM03 (Swords Dance), TM13 (Ice Beam), TM24 (Thunderbolt), TM26 (Earthquake) and TM29 (Psychic) until the end of the game, as these are strong attacks that will be very useful for the Elite Four achievements. If you're playing Red version, **MAKE SURE** you keep TM16 (Pay Day), as the [Wario Would Be Proud](https://retroachievements.org/achievement/108600) achievement is otherwise very annoying to get (or missable, even). Otherwise, feel free to use or sell/toss TMs as you prefer.
+* Item space is severely limited in this generation. In my opinion, this is the most annoying part about playing these games. Your Bag has space for 20 stacks of items (up to 99 items in each stack without glitches), and your PC has room for 50 more. This isn't enough room for every possible item, so you'll have to choose what to prioritize. For TMs, I would definitely recommend keeping TM03 (Swords Dance), TM13 (Ice Beam), TM24 (Thunderbolt), TM26 (Earthquake) and TM29 (Psychic) until the end of the game, as these are strong attacks that will be very useful for the Elite Four achievements. Otherwise, feel free to use or sell/toss TMs as you prefer.
 * If your Pokemon Box is full, you won't be able to catch additional Pokemon unless you head back to the PC and switch it yourself.
 * Some type interactions are different. Consult [The Generation 1 Type Chart](https://bulbapedia.bulbagarden.net/wiki/Type/Type_chart#Generation_I) for details. Most notable are probably Poison being super effective to Bug (and vice versa, for whatever reason), and Ghost being completely ineffective against Psychic.
 * The balance between types is infamously lopsided in these games. In general, Psychic and Normal are very good due to their type matchups, strong attacks, and Pokemon with excellent stats. Many types which seem good on paper, such as Bug, Fighting, Ghost, and Dragon, have few good damaging moves, making them not very useful offensively. Ultimately, the game is easy enough to which you can [make pretty much anything work](https://retroachievements.org/game/21533), though, so don't be too discouraged.
@@ -255,7 +251,6 @@ This section will have multiple subsections. The first, [Adventure Achievements]
 
 * [Uno, Dos, Tres!](https://retroachievements.org/achievement/4420)
 * [Gotta Catch 'em All](https://retroachievements.org/achievement/4425)
-* [Wario Would Be Proud](https://retroachievements.org/achievement/108600)
 
 ***
 
@@ -2255,45 +2250,6 @@ In Generation 1, the Freeze status lasts until cured by an item, or until the Fr
 * As Vermilion suggests, you can freeze a wild Pokemon yourself and then catch it. Unlike later games, the freeze status will not be healed if you send it to the box!
 
 Once you have your frozen Pokemon, you'll have to find a wild fire-type Pokemon. As the commenters note, the easiest place is in the Cinnabar Island Mansion, where you can find wild Ponyta who know Ember. Wait for them to hit you with Ember (wild Pokemon choose moves randomly), and the achievement should be yours!
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/120859.png">
-
-<big><pre>
-[Wario Would Be Proud (5)](https://retroachievements.org/achievement/108600)
-_Generate over $2,000 in a single battle using Pay Day._
-</pre></big>
-
-**Last I heard, this achievement was going to be demoted. As of the time of writing, it is still live in the Red Set. I'll update the guide as necessary if and when it is demoted.**
-
-**MISSABLE (in Red)**
-
-*This achievement is potentially missable in Red, as Pay Day is only learned by Meowth (a Blue exclusive) or via TM16 (which can be sold, tossed, or overwritten).*
-
-Whenever Pay Day is used, it scatters coins equivalent to twice the user's level. Therefore, in order to get more than 2000 Pokedollars in a single battle, you'll have to have a Level 50+ Pokemon use all 20 PP. If you want, you can decrease the level requirement by using Ethers or PP Ups to increase PP.
-
-In both versions, the easiest way to get this achievement is probably to use the Pay Day TM (TM16) to teach the move to a [compatible level 50+ Pokemon (many Pokemon found in Cerulean Cave can learn it)](https://bulbapedia.bulbagarden.net/wiki/Pay_Day_(move)#By_TM) and go into an Elite 4 battle to use all 20 PP. As WKGames suggests, Lorelei's Dewgong may be a good choice, as it can use Rest to recover.
-
-If you already tossed or overwrote the TM, you'll have to train up a Meowth if you're playing Blue, possibly using Ethers as described above if you don't want to go all the way to 50.
-
-The last option is to fight a Trainer with Meowth or Persian. Even if your opponent uses Pay Day, you'll still get the money at the end of the battle. What's more, enemies in this game don't actually have PP, so they can keep using Pay Day infinitely. So, if you pack a bunch of healing items and let them hit you with Pay Day over and over again, you should eventually get this achievement.
-
-Eight trainers have a Meowth:
-
-* A Female Jr. Trainer on Route 9 East of Cerulean City
-* Two Female Jr. Trainers in Rock Tunnel
-* A Lass on Route 8 east of Saffron City (she has 3 Meowths)
-* Another Lass on Route 8, right next to the previous one
-* A Female Jr. Trainer on the west side of Route 13
-* A Beauty on the west side of Route 13
-* A Female Jr. Trainer on the east side of Route 13
-
-Two Trainers have a Persian:
-
-* A Female Cooltrainer on the first floor of Victory Road
-* A Tamer on the second floor of Victory Road.
-
-Each of these Meowths/Persians should have Pay Day. If you're playing Red and you're desperate, try facing one of them!
-
 
 
 [Return to Table of Contents](#table-of-contents-click-to-expand)
