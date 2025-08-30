@@ -1,0 +1,870 @@
+# Introduction
+
+This guide covers all missable achievements in the set for [Grandia (PlayStation)](https://retroachievements.org/game/11281). Many are only missable in the sense that you can't backtrack once you travel to a new continent, but others require multiple specifically-timed actions that are easy to overlook (ie, speaking with a certain NPC in between certain events).
+
+This guide is not a step-by-step walkthrough for the whole game, but there are plenty of other resources for that, such as [GameFAQs](https://gamefaqs.gamespot.com/ps/197483-grandia/faqs) and [nJOY](https://i-njoy.net/gd1e_top.html).
+
+This guide was put together by [rozhestvensky](https://retroachievements.org/user/rozhestvensky). Feel free to reach out with any questions.
+
+# 1) Missable Skill and Spell Achievements
+
+Some party members will leave during the course of the story - you'll need to unlock all of their skills and/or spells before that happens.
+
+Skill and Spell tables are sourced from [nJOY](https://i-njoy.net/gd1e_top.html), reproduced below. To learn a spell, simply reach all of the required element levels shown in the table by casting spells of that element. Learning skills is done the same way, though weapon levels are also in scope. 
+
+To "maximize" a skill (raising it to five stars), continue to increase the same weapon and element levels used to learn that skill. For a skill requiring only a single weapon or element type, gaining three additional levels in that type will grant an additional star (so 15 extra levels will maximize it). For a skill requiring multiple types, you'll get a star for three levels times the number of types used (so 30 levels to maximize a skill using two types, 45 levels for three, etc). Those levels can come from any type - for example, you should be able to maximize Sue's "Rah-Rah!" Cheer skill at level 31 Blunt and level 1 Bow.
+
+### Mana Eggs
+
+A character can learn Fire, Wind, Water, and Earth spells only after trading a Mana Egg for that element. You will need fourteen Mana Eggs to complete all Spell lists, and eighteen can be found during the journey. Because your ability to backtrack is limited, you may lock yourself out of the skill and spell achievements by not finding enough Mana Eggs. Their locations:
+
+| Location                     | Specific Area                                    |
+| :---                         | :---                                             |
+| Ghost Ship                   | Captain's Cabin (dropped by the Squid King boss) |
+| Merrill Road                 |                                                  |
+| New Parm Church              | Underground Passage                              |
+| Rangle Mountains             | West                                             |
+| Rangle Mountains             | East                                             |
+| Dom Ruins                    | (2)                                              |
+| Valley of the Flying Dragons | (3)                                              |
+| Valley of the Flying Dragons | (4)                                              |
+| Mt. Typhoon                  | Foot                                             |
+| Typhoon Tower                | (1)                                              |
+| Volcano                      | Slope (1)                                        |
+| Petrified Forest             | (1)                                              |
+| Savanna Wilderness           | West                                             |
+| Savanna Wilderness           | East                                             |
+| Castle of Dreams             | Dining Hall                                      | 
+| Abandoned Laine Village      | Warp Space (2)                                   |
+| Underground Ruins            | (4)                                              |
+| Shrine of Alent              | Garden                                           |
+
+### Sue
+
+Sue will leave the party after completing the Twin Towers. You'll need to use Mana Eggs to give her all four elements, so focus on that early (even if it feels like a waste).
+
+Sue's Skills:
+
+| Name | Effect | SP | ![Blunt](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/blunt.png?raw=true) | ![Bow](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/bow.png?raw=true) | ![Fire](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/fire.png?raw=true) | ![Water](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/water.png?raw=true) | ![Earth](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/earth.png?raw=true) |
+| :---:            | :---                                  | :-: | :-: | :-: | :-: | :-: | :-: |
+| Puffy Kick       | Attacks 1 enemy by throwing Puffy     | 8   |     | 1   |     |     |     |
+| "Rah-Rah!" Cheer | Restores some HP to party by cheering | 18  | 1   | 1   |     |     |     |
+| Round Whacker    | Range attack                          | 30  | 7   |     |     |     |     |
+| Fire Away        | Attacks all enemies                   | 28  |     | 10  |     |     |     |
+| Yawn             | Puts enemies to sleep. Range.         | 5   | 10  |     |     | 3   |     |
+| Puffy Fire       | Fire Range Attack                     | 36  |     | 12  | 2   |     |     |
+| "Fight!" Cheer   | Attack up                             | 16  | 8   |     | 3   |     | 2   |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123513.png">
+
+<big><pre>
+[Sue's Skills (10)](https://retroachievements.org/achievement/112760)
+_Learn and maximize all Sue's skills_
+</pre></big>
+
+Sue's Spells:
+
+| LV | Name | Effect | MP | ![Fire](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/fire.png?raw=true) | ![Wind](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/wind.png?raw=true) | ![Water](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/water.png?raw=true) | ![Earth](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/earth.png?raw=true) |
+| :-: | :---:      | :---                                                    | :-: | :-: | :-: | :-: | :-: |
+| 1   | Burn!      | Fire damage to a small area.                            | 1   | 1   |     |     |     |
+| 1   | Zap!       | Lightning damage to a large area.                       | 11  | 5   | 4   |     |     |
+| 1   | Howl       | Wind damage to a medium area.                           | 2   |     | 1   |     |     |
+| 1   | Crackle    | Ice damage to a single enemy.                           | 2   |     | 3   | 2   |     |
+| 1   | Heal       | Restore a small amount of HP for a single ally.         | 1   |     |     | 1   |     |
+| 1   | Snooze     | Chance of inflicting Sleep on all enemies.              | 2   |     |     | 3   |     |
+| 1   | Cure       | Cure Poison for a single ally.                          | 1   |     |     | 3   | 2   |
+| 1   | Diggin'    | Raise Defense by 1 level.                               | 1   |     |     |     | 1   |
+| 1   | Def-Loss   | Lower Defense of all enemies by 1 level.                | 3   |     |     |     | 6   |
+| 1   | BOOM!      | Explosion damage to a small area.                       | 7   | 6   |     |     | 7   |
+| 2   | Burnflame  | Fire damage to a large area.                            | 4   | 4   |     |     |     |
+| 2   | Burnstryke | Strong Fire damage to one enemy.                        | 5   | 18  |     |     |     |
+| 2   | Zap! All   | Medium Lightning damage to all enemies.                 | 13  | 10  | 9   |     |     |
+| 2   | Howlslash  | Wind damage to all enemies.                             | 6   |     | 6   |     |     |
+| 2   | Shhh!      | Inflict Magic Block on one enemy.                       | 3   |     | 12  |     |     |
+| 2   | Crackling  | Strong Ice damage to all enemies.                       | 14  |     | 10  | 12  |     |
+| 2   | Alheal     | Restores a small amount of HP to all allies.            | 4   |     |     | 5   |     |
+| 2   | Refresh    | Cure Move Block for one ally                            | 3   |     |     | 12  | 10  |
+| 2   | Tremor     | Earth damage to a small area.                           | 3   |     |     |     | 3   |
+| 2   | BOOM-POW!  | Medium Explosion damage to all enemies                  | 10  | 10  |     |     | 10  |
+| 3   | Burnflare  | Medium Fire damage to all enemies                       | 7   | 9   |     |     |     |
+| 3   | Howlnado   | Strong Wind damage to all enemies, moves allies around. | 8   |     | 23  |     |     |
+| 3   | Fiora      | Blocks moves of 1 enemy                                 | 2   |     | 8   | 10  |     |
+| 3   | Protection | Temporarily protects 1 ally                             | 21  |     | 20  | 23  |     |
+| 3   | Resurrect  | Cures KO for a single ally, bringing them to full HP    | 6   |     |     | 16  |     |
+| 3   | Alhealer+  | Restores an amazing amount of HP to all allies.         | 12  |     |     | 20  |     |
+| 3   | Speedy     | Wit ups for a friend                                    | 4   |     |     | 13  | 13  |
+| 3   | Halvah     | Cures all status ailments except for KO.                | 5   |     |     | 19  | 16  |
+| 3   | Quake      | Strong Earth damage to all enemies.                     | 12  |     |     |     | 19  |
+| 3   | BA-BOOM    | Strong Explosion damage to all enemies.                 | 18  | 18  |     |     | 20  |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123514.png">
+
+<big><pre>
+[Sue's Spells (25)](https://retroachievements.org/achievement/112761)
+_Learn all Sue's spells_
+</pre></big>
+
+
+
+### Gadwin
+
+Gadwin will leave the party after completing the Mysterious Vanishing Hill. He has Fire and Earth magic unlocked at the start, and does not need any Mana Eggs.
+
+Gadwin's Skills:
+
+| Name | Effect | SP | ![Sword](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/sword.png?raw=true) | ![Fire](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/fire.png?raw=true) | ![Earth](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/earth.png?raw=true) |
+| :---:             | :---                                     | :-: | :-: | :-: | :-: |
+| Flying Dragon Cut | High damage to a small area              | 14  | 4   |     |     |
+| Eruption Cut      | Great Explosion damage to a single enemy | 24  | 8   | 3   | 3   |
+| Dragon Cut        | Gadwin magic sword cuts all enemies      | 45  | 16  | 6   | 7   |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123515.png">
+
+<big><pre>
+[Gadwin's Skills (10)](https://retroachievements.org/achievement/112762)
+_Maximize all Gadwin's skills_
+</pre></big>
+
+Gadwin's Spells:
+
+| LV | Name | Effect | MP | ![Fire](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/fire.png?raw=true) | ![Earth](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/earth.png?raw=true) |
+| :-: | :---:       | :---                                           | :-: | :-: | :-: |
+| 1   | Burn!       | Fire damage to a small area.                   | 1   | 1   |     |
+| 1   | Diggin'     | Raise Defense by 1 level.                      | 1   |     | 1   |
+| 1   | Def-Loss    | Lower Defense of all enemies by 1 level.       | 3   |     | 6   |
+| 1   | WOW!        | + Attack for 1 ally                            | 3   | 5   | 5   |
+| 1   | BOOM!       | Explosion damage to a small area.              | 7   | 6   | 7   |
+| 2 | Burnflame     | Fire damage to a large area.                   | 4   | 4   |     |
+| 2 | Burnstryke    | Strong Fire damage to one enemy.               | 5   | 18  |     |
+| 2 | Tremor        | Earth damage to a small area.                  | 3   |     | 3   |
+| 2 | Gravity       | Lower a single enemy's Move by multiple levels | 4   |     | 12  | 
+| 2 | Meteor Strike | Strong Explosion damage to a single enemy      | 10  | 13  | 15  |
+| 2 | BOOM-POW!     | Medium Explosion damage to all enemies.        | 10  | 10  | 10  |
+| 3 | Burnflare     | Medium Fire damage to all enemies.             | 7   | 9   |     |
+| 3 | Fireburner    | Incredible Fire dmaage to one enemy.           | 8   | 25  |     |
+| 3 | Quake         | Strong Earth damage to all enemies.            | 12  |     | 19  |
+| 3 | BA-BOOM       | Strong Explosion damage to all enemies.        | 18  | 18  | 20  |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123516.png">
+
+<big><pre>
+[Gadwin's Spells (25)](https://retroachievements.org/achievement/112763)
+_Learn all Gadwin's spells_
+</pre></big>
+
+### Milda
+
+Milda leaves the party after completing Abandoned Laine Village.
+
+Milda's Skills:
+
+| Name | Effect | SP | ![Sword](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/sword.png?raw=true) | ![Blunt](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/blunt.png?raw=true) | ![Axe](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/axe.png?raw=true) |
+| :---:      | :---                                                      | :-: | :-: | :-: | :-: |
+| Milda Kick | Single physical attack with quick heel dropkick           | 16  |     |     | 10  |
+| Splitter   | Strikes the ground to attack all enemies                  | 40  | 13  | 15  |     |
+| Milda Hit  | Unleashes a hard-hitting kick-box combo against one enemy | 75  | 20  | 21  | 24  |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123519.png">
+
+<big><pre>
+[Milda's Skills (10)](https://retroachievements.org/achievement/112766)
+_Maximize all Milda's skills_
+</pre></big>
+
+
+### Guido
+
+Guido leaves the party near the end of Rainbow Mountain.
+
+Guido's Skills:
+
+| Name | Effect | SP | ![Knife](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/knife.png?raw=true) | ![Sword](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/sword.png?raw=true) | ![Bow](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/bow.png?raw=true) |
+| :---:            | :---                                     | :-: | :-: | :-: | :-: |
+| Mogay Shot       | Medium damage to a single enemy          | 14  |     |     | 5   |
+| Mogay Bomb       | Medium damage to an area, slows down IP  | 38  |     |     | 12  |
+| Mogay Hypo       | Restore a small amount of SP to one ally | 45  | 15  | 6   |     |
+| Power Up         | Raise all stats by one level             | 20  | 19  | 10  |     |
+| Mogay Pickpocket | Attempt to steal an item from one enemy  | 10  | 13  | 8   | 15  |
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123520.png">
+
+<big><pre>
+[Guido's Skills (10)](https://retroachievements.org/achievement/112767)
+_Learn and maximize all Guido's skills_
+</pre></big>
+
+
+# 2) Missable Event and Collectable Achievements
+
+## Starting Out - Messina
+
+### Parm 
+[Map](https://i-njoy.net/gd1e_kpm.html)
+
+>[!IMPORTANT]
+>**Pen Pals** pre-requisite: Visit House 2 and speak with Francois upstairs until he hands over Clara's Letter for delivery.
+
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123364.png">
+
+<big><pre>
+[Adventurer's Starting Set (1)](https://retroachievements.org/achievement/112611)
+_Take all items from Justin's room_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123365.png">
+
+<big><pre>
+[Silver Tongued (1)](https://retroachievements.org/achievement/112612)
+_Flatter Lilly to get whopping allowance of 1 GP_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123366.png">
+
+<big><pre>
+[Marie's Pin (2)](https://retroachievements.org/achievement/112613)
+_Return Marie's lost pin to her and receive reward from her mother_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123367.png">
+
+<big><pre>
+[Treasure Hunter I: Marna Road (3)](https://retroachievements.org/achievement/112614)
+_Collect all treasure on Marna Road_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123369.png">
+
+<big><pre>
+[Treasure Hunter II: Sult Ruins (5)](https://retroachievements.org/achievement/112616)
+_Collect all treasure in Sult Ruins_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123373.png">
+
+<big><pre>
+[Treasure Hunter III: Leck Mines (10)](https://retroachievements.org/achievement/112620)
+_Collect all treasure in Leck Mines_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123374.png">
+
+<big><pre>
+[Original Masterpiece (1)](https://retroachievements.org/achievement/112621)
+_Obtain Coal Candy from Inventor_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123375.png">
+
+<big><pre>
+[The Rules of the Sea (1)](https://retroachievements.org/achievement/112622)
+_Complete sailor's quiz to earn Beef Jerky_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123376.png">
+
+<big><pre>
+[Cleaning Duty (1)](https://retroachievements.org/achievement/112623)
+_Clean "filthy" bathtub and receive reward of 25 GP_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123377.png">
+
+<big><pre>
+[Heads or Tails (1)](https://retroachievements.org/achievement/112624)
+_Play a game of chance with gambler_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123378.png">
+
+<big><pre>
+[Just the Right Amount of Freckles (1)](https://retroachievements.org/achievement/112625)
+_Reassure lady worried about freckles and receive reward from her_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123379.png">
+
+<big><pre>
+[Master Deck-Swabber (5)](https://retroachievements.org/achievement/112626)
+_Finish deck swabbing minigame in under 0:26.00 to earn 25 GP_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123381.png">
+
+<big><pre>
+[Treasure Hunter IV: Ghost Ship (10)](https://retroachievements.org/achievement/112628)
+_Collect all treasure on Ghost Ship_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123383.png">
+
+<big><pre>
+[A Parting Gift (2)](https://retroachievements.org/achievement/112630)
+_Receive 300 GP from couple in Cabin B_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123385.png">
+
+<big><pre>
+[Stowaway's Reward (2)](https://retroachievements.org/achievement/112632)
+_Receive Golden Potion from stowaway in Port of New Parm_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123386.png">
+
+<big><pre>
+[Adventuring Tutorial (1)](https://retroachievements.org/achievement/112633)
+_Listen to all advices from soldier in Town of New Parm_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123387.png">
+
+<big><pre>
+[Pen Pals (2)](https://retroachievements.org/achievement/112634)
+_Deliver letter from Francois to Clara_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123388.png">
+
+<big><pre>
+[Rock, Paper, Cheat (1)](https://retroachievements.org/achievement/112635)
+_Try out all 3 unwinnable choices in RPS game against watermelon-loving old man in Town of New Parm_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123389.png">
+
+<big><pre>
+[Mischievous Sue (1)](https://retroachievements.org/achievement/112636)
+_Have Sue steal your heads or tails game winnings in Town of New Parm_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123390.png">
+
+<big><pre>
+[Treasure Hunter V: Merrill Road (5)](https://retroachievements.org/achievement/112637)
+_Collect all treasure on Merrill Road_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123392.png">
+
+<big><pre>
+[Treasure Hunter VI: Underground Passage (5)](https://retroachievements.org/achievement/112639)
+_Collect all treasure in Underground Passage_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123395.png">
+
+<big><pre>
+[Treasure Hunter VII: Rangle Mountains (10)](https://retroachievements.org/achievement/112642)
+_Collect all treasure in Rangle Mountains_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123396.png">
+
+<big><pre>
+[Treasure Hunter VIII: Dom Ruins (Outside) (10)](https://retroachievements.org/achievement/112643)
+_Collect all treasure in Dom Ruins outdoor areas_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123397.png">
+
+<big><pre>
+[Treasure Hunter IX: Dom Ruins (10)](https://retroachievements.org/achievement/112644)
+_Collect all treasure inside Dom Ruins_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123400.png">
+
+<big><pre>
+[Rigorous Herbalist (5)](https://retroachievements.org/achievement/112647)
+_Collect all 3 White Sulfa Weeds before picking up Red Sulfa Weed_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123401.png">
+
+<big><pre>
+[Treasure Hunter X: Herb Mountains (10)](https://retroachievements.org/achievement/112648)
+_Collect all treasure in Herb Mountains_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123402.png">
+
+<big><pre>
+[To Eavesdrop or to Peep? (2)](https://retroachievements.org/achievement/112649)
+_Learn keypad password in Garlyle Base_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123405.png">
+
+<big><pre>
+[Treasure Hunter XI: Garlyle Base (10)](https://retroachievements.org/achievement/112652)
+_Collect all treasure in Garlyle Base_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123407.png">
+
+<big><pre>
+[Treasure Hunter XII: Military Train (3)](https://retroachievements.org/achievement/112654)
+_Collect all treasure on Military Train_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123409.png">
+
+<big><pre>
+[Treasure Hunter XIII: West Misty Forest (5)](https://retroachievements.org/achievement/112656)
+_Collect all treasure in West Misty Forest_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123410.png">
+
+<big><pre>
+[Chief's Secret (1)](https://retroachievements.org/achievement/112657)
+_Learn absolutely embarrassing truth about Luc Village chief_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123411.png">
+
+<big><pre>
+[Treasure Hunter XIV: God of Light Mountain (10)](https://retroachievements.org/achievement/112658)
+_Collect all treasure on God of Light Mountain_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123414.png">
+
+<big><pre>
+[Treasure Hunter XV: East Misty Forest (25)](https://retroachievements.org/achievement/112661)
+_Collect all treasure in East Misty Forest_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123416.png">
+
+<big><pre>
+[Treasure Hunter XVI: End of the World (10)](https://retroachievements.org/achievement/112663)
+_Collect all treasure in End of the World_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123419.png">
+
+<big><pre>
+[Treasure Hunter XVII: Valley of the Flying Dragon (25)](https://retroachievements.org/achievement/112666)
+_Collect all treasure in Valley of the Flying Dragon_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123421.png">
+
+<big><pre>
+[Local Folklore I (1)](https://retroachievements.org/achievement/112668)
+_Listen to tale about "Whale Rock" in Dight Village_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123422.png">
+
+<big><pre>
+[Treasure Hunter XVIII: Mt. Typhoon (10)](https://retroachievements.org/achievement/112669)
+_Collect all treasure on Mt. Typhoon_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123423.png">
+
+<big><pre>
+[Treasure Hunter XIX: Typhoon Tower (10)](https://retroachievements.org/achievement/112670)
+_Collect all treasure in Typhoon Tower_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123426.png">
+
+<big><pre>
+[Treasure Hunter XX: Lama Mountains (10)](https://retroachievements.org/achievement/112673)
+_Collect all treasure in Lama Mountains_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123427.png">
+
+<big><pre>
+[Ribbitty ribbit! (1)](https://retroachievements.org/achievement/112674)
+_Have frog sorceress tell your love fortune in Gumbo Village_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123428.png">
+
+<big><pre>
+[Local Folklore II (1)](https://retroachievements.org/achievement/112675)
+_Listen to tale about "Brave Couple" in Gumbo Village_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123431.png">
+
+<big><pre>
+[Treasure Hunter XXI: Volcano (10)](https://retroachievements.org/achievement/112678)
+_Collect all treasure in the Volcano_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123434.png">
+
+<big><pre>
+[Treasure Hunter XXII: Twin Towers (25)](https://retroachievements.org/achievement/112681)
+_Collect all treasure in Twin Towers_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123435.png">
+
+<big><pre>
+[Villager's Reward (1)](https://retroachievements.org/achievement/112682)
+_Receive First Aid Kit in Dight Village_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123436.png">
+
+<big><pre>
+[Local Folklore III (1)](https://retroachievements.org/achievement/112683)
+_Listen to tale "why do people have to work for their food" in Dight Village_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123439.png">
+
+<big><pre>
+[Treasure Hunger XXIII: Mysterious Vanishing Hill (5)](https://retroachievements.org/achievement/112686)
+_Collect all treasure on Mysterious Vanishing Hill_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123442.png">
+
+<big><pre>
+[Treasure Hunger XXIV: Pirate Island (10)](https://retroachievements.org/achievement/112689)
+_Collect all treasure on Pirate Island_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123446.png">
+
+<big><pre>
+[Those Pesky Lizards! I (2)](https://retroachievements.org/achievement/112693)
+_Defeat group of chameleons in Virgin Forest_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123447.png">
+
+<big><pre>
+[Treasure Hunter XXV: Virgin Forest (25)](https://retroachievements.org/achievement/112694)
+_Collect all treasure in Virgin Forest_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123448.png">
+
+<big><pre>
+[Those Pesky Lizards! II (2)](https://retroachievements.org/achievement/112695)
+_Defeat group of alligators in Petrified Forest_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123449.png">
+
+<big><pre>
+[Treasure Hunter XXVI: Petrified Forest (25)](https://retroachievements.org/achievement/112696)
+_Collect all treasure in Petrified Forest_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123451.png">
+
+<big><pre>
+[Treasure Hunter XXVII: Tower of Doom (25)](https://retroachievements.org/achievement/112698)
+_Collect all treasure in Tower of Doom_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123454.png">
+
+<big><pre>
+[Treasure Hunter XXVIII: Zil Desert (10)](https://retroachievements.org/achievement/112701)
+_Collect all treasure in Zil Desert_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123456.png">
+
+<big><pre>
+[Aspiring Painter (1)](https://retroachievements.org/achievement/112703)
+_Have aspiring painter draw 3 party members in Town of Zil Padon_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123457.png">
+
+<big><pre>
+[Zil Padon News Report I (1)](https://retroachievements.org/achievement/112704)
+_Hear both topics from news reporter in Town of Zil Padon before events in Laine Village_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123458.png">
+
+<big><pre>
+[Kung Fu Master (10)](https://retroachievements.org/achievement/112705)
+_Defeat Kung Fu Master in Soldier's Graveyard_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123459.png">
+
+<big><pre>
+[Treasure Hunter XXIX: Soldier's Graveyard (25)](https://retroachievements.org/achievement/112706)
+_Collect all treasure in Soldier's Graveyard_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123460.png">
+
+<big><pre>
+[Treasure Hunter XXX: Castle of Dreams (10)](https://retroachievements.org/achievement/112707)
+_Collect all treasure in Castle of Dreams_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123461.png">
+
+<big><pre>
+[Lord's Ghost (10)](https://retroachievements.org/achievement/112708)
+_Defeat Lord's Ghost in Castle of Dreams_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123462.png">
+
+<big><pre>
+[Treasure Hunter XXXI: Savanna Wilderness (10)](https://retroachievements.org/achievement/112709)
+_Collect all treasure in Savanna Wilderness_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123463.png">
+
+<big><pre>
+[Gargoyle (10)](https://retroachievements.org/achievement/112710)
+_Defeat Gargoyle in Tower of Temptation_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123464.png">
+
+<big><pre>
+[Slug Fish (10)](https://retroachievements.org/achievement/112711)
+_Defeat Slug Fish in Tower of Temptation_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123465.png">
+
+<big><pre>
+[Leviathan (25)](https://retroachievements.org/achievement/112712)
+_Defeat Leviathan in Tower of Temptation_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123466.png">
+
+<big><pre>
+[Treasure Hunter XXXII: Tower of Temptation (50)](https://retroachievements.org/achievement/112713)
+_Collect all treasure in Tower of Temptation_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123467.png">
+
+<big><pre>
+[Treasure Hunter XXXIII: Brinan Plateau (10)](https://retroachievements.org/achievement/112714)
+_Collect all treasure in Brinan Plateau_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123468.png">
+
+<big><pre>
+[A Cowgirl's Taste (1)](https://retroachievements.org/achievement/112715)
+_Enter Milda's Bedroom_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123469.png">
+
+<big><pre>
+[Rappijulian Laine Volvok (1)](https://retroachievements.org/achievement/112716)
+_In Village of Laine learn common name for Rappijulian Laine Volvok and tease your team member twice_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123471.png">
+
+<big><pre>
+[Treasure Hunter XXXIV: Abandoned Laine Village (10)](https://retroachievements.org/achievement/112718)
+_Collect all treasure in Abandoned Laine Village_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123473.png">
+
+<big><pre>
+[Zil Padon News Report II (1)](https://retroachievements.org/achievement/112720)
+_Hear both topics from news reporter in Town of Zil Padon after events in Laine Village_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123475.png">
+
+<big><pre>
+[Preparations (1)](https://retroachievements.org/achievement/112722)
+_Receive Blue Medicine from mogay girl after Guido joins_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123477.png">
+
+<big><pre>
+[Treasure Hunter XXXV: Underground Ruins (25)](https://retroachievements.org/achievement/112724)
+_Collect all treasure in Underground Ruins_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123479.png">
+
+<big><pre>
+[Treasure Hunter XXXVI: The Grandeur (5)](https://retroachievements.org/achievement/112726)
+_Collect all treasure on The Grandeur_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123481.png">
+
+<big><pre>
+[Zil Padon News Report III (1)](https://retroachievements.org/achievement/112720)
+_Hear both topics from news reporter in Town of Zil Padon after events on The Grandeur_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123482.png">
+
+<big><pre>
+[Treasure Hunter XXXVII: Rainbow Mountain (10)](https://retroachievements.org/achievement/112729)
+_Collect all treasure on Rainbow Mountain_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123485.png">
+
+<big><pre>
+[Treasure Hunter XXXVIII: Alent (1)](https://retroachievements.org/achievement/112732)
+_Collect all treasure in Alent_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123489.png">
+
+<big><pre>
+[Mistress Liete (1)](https://retroachievements.org/achievement/112736)
+_Make Dorlin a happy bull... man by introducing him to Liete_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123490.png">
+
+<big><pre>
+[Treasure Hunter XXXIX: Luzet Mountains (10)](https://retroachievements.org/achievement/112737)
+_Collect all treasure in Luzet Mountains_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123491.png">
+
+<big><pre>
+[Treasure Hunter XL: Underground Railway Ruins (10)](https://retroachievements.org/achievement/112738)
+_Collect all treasure in Underground Railway Ruins_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123493.png">
+
+<big><pre>
+[Treasure Hunter XLI: Field Base (3)](https://retroachievements.org/achievement/112740)
+_Collect all treasure in Field Base_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123494.png">
+
+<big><pre>
+[Talking Bird (1)](https://retroachievements.org/achievement/112741)
+_Teach something to parrot in Field Base_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123498.png">
+
+<big><pre>
+[Treasure Hunter XLII: Spirit Sanctuary (10)](https://retroachievements.org/achievement/112745)
+_Collect all treasure in Spirit Sanctuary_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123500.png">
+
+<big><pre>
+[Treasure Hunter XLIII: Icarian City (10)](https://retroachievements.org/achievement/112747)
+_Collect all treasure in Icarian City_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123506.png">
+
+<big><pre>
+[Treasure Hunter XLIV: Gaia (25)](https://retroachievements.org/achievement/112753)
+_Collect all treasure inside Gaia_
+</pre></big>
