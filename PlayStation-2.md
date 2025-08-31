@@ -10,6 +10,7 @@ List of Guides (Alphabetical)
 |Firefighter F.D. 18|[Full](https://github.com/RetroAchievements/guides/wiki/Firefighter-F.D.-18-(Playstation-2))|[27515](https://retroachievements.org/game/27515)|
 |Ghost Rider|[Full](https://github.com/RetroAchievements/guides/wiki/Ghost-Rider)|[20857](https://retroachievements.org/game/20857)|
 |Kao the Kangaroo: Round 2|[Full](https://github.com/RetroAchievements/guides/wiki/Kao-the-Kangaroo:-Round-2-(PS2))|[21016](https://retroachievements.org/game/21016)|
+|Need for Speed: Hot Pursuit 2 [Subset ‐ Extreme Challenges]|[Skills](https://github.com/RetroAchievements/guides/wiki/Need-for-Speed:-Hot-Pursuit-2-%5BSubset-%E2%80%90-Extreme-Challenges%5D)|[30158](https://retroachievements.org/game/30158)|
 |Okami|[Full](https://github.com/RetroAchievements/guides/wiki/Okami-(PlayStation-2))|[3001](https://github.com/RetroAchievements/guides/wiki/Okami-(PlayStation-2))|
 |Red Dead Revolver|[Full](https://github.com/RetroAchievements/guides/wiki/Red-Dead-Revolver-(PlayStation-2))|[11094](https://retroachievements.org/game/11094)|
 |Resident Evil Outbreak|[Full](https://github.com/RetroAchievements/guides/wiki/Resident-Evil-Outbreak-(PS2))|[5761](https://retroachievements.org/game/5761)|
