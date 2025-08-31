@@ -12,7 +12,11 @@
 |Number of missable achievements|None|
 |Does difficulty affect achievements?|Yes|
 
-# 2. Introduction
+# 2. Credits
+* [Lilihierax](https://retroachievements.org/user/Lilihierax) - Developer of the base set and subset.
+* [Avengersman](https://retroachievements.org/user/Avengersman) - Author of this guide.
+
+# 3. Introduction
 
 This guide provides tips and tricks on mastering the [Extreme Challenges subset](https://retroachievements.org/game/30158) for [*Need for Speed: Hot Pursuit 2* (PlayStation 2)](https://retroachievements.org/game/2999). The majority of the guide will be mostly focusing on the Beat the Cops achievements with a little bit of coverage on the Endurance Master side as the world racing side of the subset is mostly straightforward. The subset requires a lot of patience and quick thinking under pressure as it's mostly an endurance throughout all the events and requires 544 laps to be completed across all tracks. Playing with sound enabled and listening to the radio chatter can help to know the next moves of the police.
 > [!WARNING]
@@ -22,7 +26,7 @@ This guide provides tips and tricks on mastering the [Extreme Challenges subset]
   <img src="https://i.imgur.com/Ikt87Sc.png" width="45%">
 </p>
 
-# 3. Rules of the Road
+# 4. Rules of the Road
 This section covers cars and their usage as well as defensive driving skills to help you power through in hot pursuit mode. Any cars not included in the list are to be avoided entirely unless chosen by personal preference.
 ## 🏎️ Cars
 In most cases, picking the right car will matter much more for hot pursuit mode than for world racing. It is recommend to use cars that have good acceleration somewhat heavier mass as coming to halt and hitting roadblocks will be fairly frequent throughout the set. Starting from Class C and up is where you start to have more options for what you can use in both modes with the cars being faster.
@@ -96,7 +100,7 @@ It is best to punch roadblocks at the front end of cop cars instead of their rea
 </p>
 The helicopter is an aerial police unit that joins the pursuit once you have reached 4 stars usually after 1-2 laps have passed. It takes on a more hostile role in dropping bomb barrels and occasionally dropping a spike strip barrel and firing a homing missile. The helicopter can be a major threat to runs especially if you are on Lap 6 and further. When the helicopter starts pulling in front of you, it is getting ready to launch an attack. You can avoid it's presence by driving into tunnels and shortcuts. In most cases the barrels can be avoided without too much struggle but at times may drop barrels on the shoulder of roads which can make dodging them harder especially if they drop in pairs. If a roadblock is coming up and you sense the helicopter is preparing to drop barrels, you can slow down to a low speed to make the barrels drop immediately rather than later on at the roadblock. The spike strip barrel comes less frequently than the bomb barrels but typically drops either as the final round of the bomb barrel blasting or as a single barrel without any other bombs dropped. Avoiding the homing missile is tricky as it's a 50/50 chance on whether you get hit. On certain tracks like Island Outskirts/Palm City Island, the helicopter can be avoided by driving on the wrong side of the road since they will never fly over that side to drop bombs (this only applies to the highway section of that track).
 
-# 4. Secrets
+# 5. Secrets
 This section will cover ways to gain an edge in the events by using the game's mechanics and controls. Because _Hot Pursuit 2_ follows certain system patterns in an indirect way, they can sometimes be player controlled.
 
 ### Being a "Law Abiding Citizen"
@@ -116,10 +120,10 @@ Most roadblocks spawn depending on the current route of your travel. What this m
 </p>
 Just like you the racers can also get busted. If they are busted 3 times they will get arrested and be out of the race completely. Sometimes spike strips can be used in your favour against both the police and racers. When at 4 stars and roadblocks begin spawning with spikes, they will only despawn after you have passed them but this applies to roadblock spikes only and not the ones dropped from the helicopter. Letting the racers go through the roadblocks first will have a good chance of them running of them and getting busted. This has a lesser chance of working if there are wide gaps in the road for the racers to go around the roadblock with. Be sure to make sure the frontrunner racer is within range of these roadblocks or will drive away too far past the spawn of it and thus have a clean run (if there are no cops pursuing it up ahead which can happen). It's harder to get the cop to run over the spikes which is why it's more suitable to take them out by having them drive head-on into traffic or a solid object/obstacle at high speed.
 
-# 5. Endurance Master
+# 6. Endurance Master
 This challenge consists of 8 laps of road racing without the police. There is not much to cover here but to be aware of the rubberbanding that can occur at times. It is crucial to never let the AI get too far in the fear that the rubberbanding doesn't allow for the catch up system to function properly.
 
 > [!WARNING]
-> For the Island Outskirts endurances, do not take the beach shortcut on the final lap. The AI will always rubberband too far past you causing you to lose the race.
+> For the Island Outskirts endurances, do not take the beach shortcut on the final lap. The AI will always rubberband too far past you causing you to lose the race. It is best to stay on the main road so the AI maintains a normal speed around the final turn and straight.
 
 https://github.com/user-attachments/assets/88a41770-8bb8-45e1-9476-c845de5cb335
