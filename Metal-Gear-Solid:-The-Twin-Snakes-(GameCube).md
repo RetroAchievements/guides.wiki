@@ -1,17 +1,16 @@
 ![](https://i.imgur.com/ZHo9NlJ.png)
 
-Guide by Paradise1
-
+Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 # 1) Synopsis / Table of Contents
 
-|                                        |                                                                                      |
-|:---------------------------------------|:-------------------------------------------------------------------------------------|
-| Set Difficulty                         | 3/10 to beat, 7/10 to master                                                         |
-| Approximate time to master             | 30 hours                                                                             |
-| Minimum numbers of playthroughs needed | 5-6 (1 for each difficulty, 1 Big Boss run)                                          |
-| Number of missable achievements        | 74                                                                                   |
-| Does difficulty affect achievements?   | Yes                                                                                  |
-| Hardest achievement of the set         | [You Are Above Even the Boss (50)](https://retroachievements.org/achievement/400434) |
+|                                        |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+|:---------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Set Difficulty                         | <details> <summary> 3/10 to beat, 7/10 to master, click for details</summary> The game is not too hard to beat if you play on Very Easy. Mastering the set involves two main challenges. First is getting the [Big Boss](#step-6-big-boss--total-points-70) ranking, which is easier in this game than most others in the MGS series. The second is beating [Boss Survival](#step-7-boss-survival--total-points-85), which is definitely the hardest part of the set. See their related sections for more details.</details> |
+| Approximate time to master             | <details> <summary> 40-80 hours (Median time: 63 hours), click for details</summary> A first playthough (with cutscenes) will take ~12 hours. If you know what you're doing, you can probably knock out subsequent playthoughs in 2-8 hours, depending on what objectives you're going for. Finally, Boss Survival can take anywhere from 30 minutes to 20 hours, depending on how much you need to grind. The median mastery time of 63 hours seems a little high to me, but I guess the statistics don't lie.</details>    |
+| Minimum numbers of playthroughs needed | 5-6 (1 for each difficulty, 1 Big Boss run)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Number of missable achievements        | 74                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| Does difficulty affect achievements?   | Yes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Hardest achievement of the set         | [You Are Above Even the Boss (50)](https://retroachievements.org/achievement/400434)                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
 
 <details>
@@ -65,6 +64,12 @@ Just to warn you, **STEALTH CAMO AND BANDANNA WILL DISABLE ALL ACHIEVEMENTS IF E
 
 As always, feel free to message me with any corrections or suggestions!
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
+
+
 ## Previous Story
 
 The events of the first two games (Metal Gear and Metal Gear 2: Solid Snake) have some bearing on the plot of this game, but it's not necessary to know every single detail. The game does a decent job at filling you in on what you need to know, but if you want a deeper understanding of the themes and Snake's character development, you might want to read up on the first two games. In the Main Menu, you can go to Special > Previous Operations to read a summary of the two games if you'd like. Or, I've prepared an even more abridged version that hits everything I think you need to know, especially as it relates to Snake's character:
@@ -84,6 +89,10 @@ The events of the first two games (Metal Gear and Metal Gear 2: Solid Snake) hav
 Well, so much for "even more abridged." I do think that understanding these two story beats from MG2 is pretty crucial to understanding Snake's character development, as well as that of most other characters in this game. Essentially, Snake, traumatized by these experiences, has shut himself off from the world and from human connection. The cruel irony is that by trying to avoid Gray Fox's fate, he's put himself in much the same position - he's cut himself off from human contact, and can't adjust to living in "normal" society. By trying to prove Big Boss wrong, he's proved him right. And Colonel Campbell [says basically the exact same thing](https://youtu.be/nbzGR1UBKho?t=1849) in the hidden briefing tape. That's where he's at in the beginning of the story, anyways. Was Big Boss right? Is death the only way to gain "liberation from the battlefield?" I guess you'll have to play the game (and the rest of the series) to find out!
 
 Note that half of this has been retconned to hell over the past 20 years (including by this very game), especially with the shift of Big Boss from a villain to a more tragic figure in the series. In fact, I'm sure that Big Boss' characterization in the rest of the series influences my analysis of MG2. [Here's](https://www.youtube.com/watch?v=8J7Xx1SBooo) a link to the full original conversations with Gray Fox and Big Boss if you want to take a look for yourself and see what you think.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
 
 
 # 3) General Tips / Strategy
@@ -105,9 +114,14 @@ If you're not playing with a GameCube controller, the default control scheme mig
 ![Twin Snakes Config](https://i.imgur.com/bDusCaJ.png)
 * Here's an image of my config. It should be decently easy to recreate, or you can [download it](https://www.dropbox.com/scl/fi/2llnzj4ha5804kg7zwp1e/Twin-Snakes.ini?rlkey=usvsavxyfrp4uysk6fls4nb6b&st=3g76a88s&dl=0) and use it yourself if you'd like. Note that this is for an Xinput gamepad (specifically, an 8BitDo Pro 2 set to Xinput mode, which recognized the analog triggers).
 * User [NoxYokai has created a texture pack](https://retroachievements.org/viewtopic.php?t=25287&c=231152#231152) that replaces the input icons with Playstation icons, if you'd prefer. They also include their own controller profile.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 ## Gameplay Tips
 * **STEALTH CAMO AND BANDANNA WILL DISABLE ALL ACHIEVEMENTS IF EQUIPPED. WHAT'S MORE, YOUR ENTIRE PLAYTHROUGH WILL BE FLAGGED AS HAVING USED SPECIAL ITEMS AND YOU WILL BE UNABLE TO EARN ACHIEVEMENTS.** So, if you accidentally use a special item, make sure that you quit the game **without saving.** If you do save, then the whole Save File isn't lost, thankfully - just finish your current playthrough to reset it.
-* **Playthroughs:** You'll need to do at least 5 playthroughs to master this set (and probably 6, unless you're pretty good). You'll need to do one playthrough on every difficulty to collect all of the dog tags, one playthrough where you take all or the ghost pictures, one playthrough where you destroy all of the cameras (Normal+), one playthrough where you never save before the torture sequence, one Big Boss playthrough, and one playthrough on Normal or higher with a couple of requirements that aren't required for Big Boss (0 rations, <400 shots, <5 life bars of damage, <5 saves). Thankfully, you can overlap most of these requirements! I'm going to structure my guide with six playthroughs, which will overlap as much as we can. See the Walkthrough section for more details, Feel free to customize playthroughs to your liking, or do more if you think it makes it easier! **Make sure,** however, that you do your Dog Tag runs on the same save file.
+* **Playthroughs:** You'll need to do at least 5 playthroughs to master this set (and probably 6, unless you're pretty good). You'll need to do one playthrough on every difficulty to collect all of the dog tags, one playthrough where you take all of the ghost pictures, one playthrough where you destroy all of the cameras (Normal+), one playthrough where you never save before the torture sequence, one Big Boss playthrough, and one playthrough on Normal or higher with a couple of requirements that aren't required for Big Boss (0 rations, <400 shots, <5 life bars of damage, <5 saves). Thankfully, you can overlap most of these requirements! I'm going to structure my guide with six playthroughs, which will overlap as much as we can. See the Walkthrough section for more details, Feel free to customize playthroughs to your liking, or do more if you think it makes it easier! **Make sure,** however, that you do your Dog Tag runs on the same save file.
 * **Dog Tags:** Most guards in the game will have a Dog Tag. In order to get it from them, you'll have to hold them up with a gun while you're close (Snake will say "Freeze!"), maneuver around to their front, and point the gun at their head (or groin). The easiest way to maneuver while holding the gun at them is to hold A+B to move around. After a few seconds, they will start shaking and their dog tag will pop out. Thankfully, unlike MGS2 there aren't any "tough guys" who need extra persuasion. If you miss a Dog Tag in an area, you can typically return to that area and get it later. This applies even if you kill a guard - just wait a little while and they will respawn. **Be advised, though, that there are seven MISSABLE Dog Tags.** Here's the list **(mild spoilers)**:
 	* Johnny Sasaki, obtained from Meryl while she is disguised as a Genome Soldier. If you hold her up, she'll just run away, so you have to tranq her and shake her body (press A with no weapon equipped) to get it.
 	* Meryl Silverburgh, obtained from Meryl when she is undisguised. Again, you'll need to tranq her and shake her to get it.
@@ -137,12 +151,20 @@ If you're not playing with a GameCube controller, the default control scheme mig
 		* You could maybe combine turbo with speedup to make it easier than mashing without going over the threshold.
 	* If you equip a Box and sit in the back of a truck, the truck will transport you to another part of the base. There are three trucks: Box 1 goes to the Heliport, Box 2 goes to Nuke Building 1F, and Box 3 goes to the Snowfield. This provides a convenient way to backtrack if you missed a Dog Tag or otherwise need to go back to an earlier part of the base.. Plus, you'll get an [achievement](https://retroachievements.org/achievement/429696)!
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 ## Useful Resources
 
 * [Here is a (barebones) checklist](https://docs.google.com/spreadsheets/d/1JXt-qxGhho8j3HOhDonv3Eddxz0GQuUdpwymO0Ozzbg/edit?gid=0#gid=0) I made for Dog Tags, Ghost Photos, and Cameras.
 * [Metal Gear Speedrunners (MGSR) has a page](https://metalgearspeedrunners.com/wiki/doku.php?id=metal_gear_solid:the_twin_snakes) for Twin Snakes, featuring strategies for each difficulty. A lot of strategies are difficult to pull off, but some of them are simple and consistent, and might be worth taking a look at for your runs.
 * Speedrunner NickRPGreen has created an excellent [guide to speedrunning the game on Very Easy](https://youtu.be/0dGHElCQc0c). Especially of note are the boss strategies - while the setups are for Very Easy, some tips are applicable on higher difficulties as well.
 * Wallguy has a [commentated Big Boss speedrun](https://youtu.be/VB9Rh7gSivY) that can be useful for your Big Boss run (finding routes through rooms, boss strategies, etc.)
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
 
 # 4) Walkthrough
 
@@ -278,6 +300,10 @@ The final run is the legendary Big Boss run, where you achieve the highest ranki
 The ultimate challenge is the Boss Survival mode, unlocked after beating the game. This is probably the hardest part of the set. You can save this for the end, or you can try to do it between runs, whatever you prefer.
 
 ***
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
 
 ## Step 1: Very Easy + Misc Achievements | **Total points: 325**
 
@@ -814,7 +840,7 @@ Psycho Mantis has a few tricks, but he shouldn't be that hard to take down on th
 | Dog Tags  | 13/27 |
 | Missables | 1     |
 
-Note that this is the last chance you have to get the Meryl Silverburgh Dog Tag, if you haven't already. Before you leave the Caves, make sure you place all of your claymores to empty your inventory before the next area. Just make sure you don't hit the doggos (or Meryl) with them, as that wouldn't be very nice. There will be plenty of opportunity for animal cruelty later in the set, anyways.
+Note that this is the last chance you have to get the **MISSABLE** Meryl Silverburgh Dog Tag, if you haven't already. Before you leave the Caves, make sure you place all of your claymores to empty your inventory before the next area. Just make sure you don't hit the doggos (or Meryl) with them, as that wouldn't be very nice. There will be plenty of opportunity for animal cruelty later in the set, anyways.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/485005.png">
 
@@ -881,7 +907,9 @@ _Collect the PSG-1 in the armory without triggering an alert_
 
 *This achievement is missable if you collect the PSG-1 after triggering an alert.*
 
-The PSG-1 is located behind an L5 door in the northwest of the Armory. There are lasers in this room, so make sure to equip your Thermal Goggles to avoid them. After you grab the PSG-1, backtrack to the Underground Passage to face off against Sniper Wolf. If you want, you can grab the PSG1-T from B1 of the Nuke Building, as well as some Pentazemin in the same room. You won't need the Pentazemin if you're playing on Very Easy, though. You can also find some extra ammo for both rifles in the Caves.
+The PSG-1 is located behind an L5 door in the northwest of the Armory. There are lasers in this room, so make sure to equip your Thermal Goggles to avoid them. If you're playing on a harder difficulty, there should be a guard patrolling in front of the room - make sure you get his Dog Tag, as he will despawn once you leave the Armory with the PSG-1. If you're playing on Very Easy, this guard is **NOT** present, so you don't have to worry.
+
+After you grab the PSG-1, backtrack to the Underground Passage to face off against Sniper Wolf. If you want, you can grab the PSG1-T from B1 of the Nuke Building, as well as some Pentazemin in the same room. You won't need the Pentazemin if you're playing on Very Easy, though. You can also find some extra ammo for both rifles in the Caves.
 
 ---
 | Underground Passage |       |
@@ -1406,6 +1434,10 @@ _Complete the game on Very Easy or higher difficulty_
 
 The Jeep Escape is the last thing you have to get through. There are a few Rations tucked away in the first room of the garage, so grab those before you get in the car. Shoot the explosive barrels to clear the way. In the final sequence with Liquid, make sure to keep shooting him. It may not look like it, but he does have a health bar in this section that needs to be depleted before he goes to the next phase. Once you get to the end, you've beaten the game!
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 ## Step 2: Easy + No Save + Ghost Photos | **Total points: 50**
 
 ### Run Intro
@@ -1808,7 +1840,9 @@ _Exorcise all 40 ghosts in one session_
 
 Once you beat the game, head to the photo gallery (under Special). When you open each photo, the menu should be colored red, and there should be a button that says "exorcise" that will remove the ghosts. Make sure you're ready to do all of them - it takes a while, and you have to do them all in one session for it to count. To save some time, you can select "no" when it asks you if you want to keep your changes. This won't actually put the ghosts back, but it will prevent a few seconds of saving for every picture.
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
+---
 
 ## Step 3: Normal + Challenges | **Total points: 360**
 
@@ -2486,6 +2520,10 @@ Bleed damage also seems to count as an instance of taking damage for the achieve
 _Complete the game on Normal or higher difficulty_
 </pre></big>
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 ## Step 4: Hard + Saves/Shots | **Total points: 55**
 
 ### Run Intro
@@ -2779,6 +2817,10 @@ _Collect all dog tags on Hard difficulty_
 </pre></big>
 
 **MISSABLE**
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
 
 
 ## Step 5: Extreme + Rations/Damage | **Total points: 255**
@@ -3256,6 +3298,10 @@ _Complete the game with no more than 8 alerts on Normal or higher difficulty_
 
 You probably also got this one if you didn't have it already, assuming you played with Game Over If Discovered on. A nice little bonus!
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 ## Step 6: Big Boss | **Total points: 70**
 
 ### Run Intro
@@ -3340,6 +3386,10 @@ _Complete the game with a Big Boss rank with no radar_
 </pre></big>
 
 Congratulation! You've earned the highest rank in the game! Head on to Boss Survival mode if you haven't done it already.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
 
 
 
@@ -3544,8 +3594,17 @@ Here are my individual boss strategies:
 * You can also use the throw (hold A and a direction on the Control Stick) to damage Liquid. One guide described punch-punch-throw as less risky than the PPK, due to the endlag of the kick. But if you're not careful (and maybe even if you are) Snake will attempt to choke Liquid (when you just press A without moving the stick) at which point Liquid will counter to escape your grab, doing some damage. I would just stick to the PPP if you think the PPK is too risky.
 * If you're bleeding, you can attempt to crouch and heal while you're ledge looping. You'll be able to survive a small punch at the healing threshold, so it might be worth it if you can get the timing right.
 
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 # Acknowledgements
 * Thanks to the developers at Konami and Silicon Knights for making a re-imagining of Metal Gear Solid that is close to my heart.
 * Thanks to WilHiteWarrior for his work on this set showcasing the unique aspects of this game.
 * Many thanks to the Metal Gear Speedrunners community (MGSR), whose strategies I have shamelessly stolen.
 * Thanks to the many RetroAchievements commenters who shared their tips. I've tried to cite their contributions as best as I can.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
