@@ -202,7 +202,7 @@ _Learn and maximize all Guido's skills_
 [Map](https://i-njoy.net/gd1e_kpm.html)
 
 >[!IMPORTANT]
->**Pen Pals** pre-requisite: Visit House 2 and speak with Francois upstairs until he hands over the Letter to Clara for delivery.
+>**Pen Pals** pre-requisite: Visit House 2 and speak with "Francois" upstairs until he hands over the Letter to Clara for delivery.
 <br>
 
 Visit Justin's room on the highest floor of Lilly's Seagull Restaurant (you'll be here automatically a few times). Search the room to find a First-Aid Kit (in the chest), 100 G (amongst the scrolls/maps standing upright in a pot), and a Poison Antidote (under Justin's pillow, apparently?).
@@ -326,7 +326,7 @@ _Complete sailor's quiz to earn Beef Jerky_
 <br>
 
 >[!IMPORTANT]
->**A Parting Gift** pre-requisite: Visit Steamer 1st Class Cabin B and speak with the husband and wife. Keep talking with them to until their dialog repeats - they'll tell you that Puffy reminds them of their son.
+>**A Parting Gift** pre-requisite: Visit Steamer 1st Class Cabin B and speak with the husband and wife. Keep talking with them until their dialog repeats - they'll tell you that Puffy reminds them of their son.
 >
 >![](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/apartinggift-1.png?raw=true)
 <br>
@@ -415,7 +415,7 @@ _Receive 300 GP from couple in Cabin B_
 
 ## The New World - Western Elencia
 
-### New Parm
+### Port of New Parm
 [Map](https://i-njoy.net/gd1e_knp.html)
 
 Assuming you spoke with the stowaway while on the Steamer, you can find him in a barrel just to the west after disembarking. He'll give you the Golden Potion to keep quiet.
@@ -430,7 +430,12 @@ _Receive Golden Potion from stowaway in Port of New Parm_
 </pre></big>
 <br>
 
+***
 
+### Town of New Parm
+[Map](https://i-njoy.net/gd1e_knp.html)
+
+Walk north and speak with the guard standing next to the gate. He'll give you some adventuring tips - keep talking to him until he answers all three of your questions.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123386.png">
 
@@ -438,7 +443,9 @@ _Receive Golden Potion from stowaway in Port of New Parm_
 [Adventuring Tutorial (1)](https://retroachievements.org/achievement/112633)
 _Listen to all advices from soldier in Town of New Parm_
 </pre></big>
+<br>
 
+Go through the gate and over to Mansion 1 in the east. Speak with Clara to deliver the letter you received way back at the start of the game.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123387.png">
 
@@ -446,7 +453,9 @@ _Listen to all advices from soldier in Town of New Parm_
 [Pen Pals (2)](https://retroachievements.org/achievement/112634)
 _Deliver letter from Francois to Clara_
 </pre></big>
+<br>
 
+Head back towards the center of town to House 7. Speak with the man inside to hear about his game, then speak with him again to play. Though he says you only get one chance, you will be allowed to try as many times as you like... though it's impossible to win. Just select each of "Rock", "Scissors", and "Paper" to unlock the achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123388.png">
 
@@ -454,7 +463,9 @@ _Deliver letter from Francois to Clara_
 [Rock, Paper, Cheat (1)](https://retroachievements.org/achievement/112635)
 _Try out all 3 unwinnable choices in RPS game against watermelon-loving old man in Town of New Parm_
 </pre></big>
+<br>
 
+Visit Pakon's Dinner Theater on the north side of town. Speak with the man at the far left in front of the stage - he'll offer to bet on a coin flip (just like the gambler on the Steamer). I suspect you'll win this every time - the achievement will unlock when Sue has the man order her a slice of apple pie.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123389.png">
 
@@ -462,7 +473,14 @@ _Try out all 3 unwinnable choices in RPS game against watermelon-loving old man 
 [Mischievous Sue (1)](https://retroachievements.org/achievement/112636)
 _Have Sue steal your heads or tails game winnings in Town of New Parm_
 </pre></big>
+<br>
 
+***
+
+### Merrill Road
+[Map](https://i-njoy.net/gd1e_d06.html)
+
+There are seven treasures to collect here, including a **Mana Egg**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123390.png">
 
@@ -470,7 +488,14 @@ _Have Sue steal your heads or tails game winnings in Town of New Parm_
 [Treasure Hunter V: Merrill Road (5)](https://retroachievements.org/achievement/112637)
 _Collect all treasure on Merrill Road_
 </pre></big>
+<br>
 
+***
+
+### New Parm Church
+[Map](https://i-njoy.net/gd1e_d07.html)
+
+There are seven treasures to collect in New Parm Church's Underground Passage, including a **Mana Egg**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123392.png">
 
@@ -478,7 +503,14 @@ _Collect all treasure on Merrill Road_
 [Treasure Hunter VI: Underground Passage (5)](https://retroachievements.org/achievement/112639)
 _Collect all treasure in Underground Passage_
 </pre></big>
+<br>
 
+***
+
+### Rangle Mountains
+[Map](https://i-njoy.net/gd1e_d08.html)
+
+There are thirteen treasures to collect among the Rangle Mountains, including two **Mana Eggs**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123395.png">
 
@@ -486,7 +518,14 @@ _Collect all treasure in Underground Passage_
 [Treasure Hunter VII: Rangle Mountains (10)](https://retroachievements.org/achievement/112642)
 _Collect all treasure in Rangle Mountains_
 </pre></big>
+<br>
 
+***
+
+### Road to Dom Ruins & Dom Ruins (Vestibule)
+[Map](https://i-njoy.net/gd1e_d09.html)
+
+There are thirteen items to collect in these areas just outside of the Dom Ruins.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123396.png">
 
@@ -495,6 +534,12 @@ _Collect all treasure in Rangle Mountains_
 _Collect all treasure in Dom Ruins outdoor areas_
 </pre></big>
 
+***
+
+### Dom Ruins
+[Map](https://i-njoy.net/gd1e_d10.html)
+
+There are seventeen treasures to collect inside the Dom Ruins, including a **Mana Egg**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123397.png">
 
@@ -502,7 +547,14 @@ _Collect all treasure in Dom Ruins outdoor areas_
 [Treasure Hunter IX: Dom Ruins (10)](https://retroachievements.org/achievement/112644)
 _Collect all treasure inside Dom Ruins_
 </pre></big>
+<br>
 
+***
+
+### Herb Mountains
+[Map](https://i-njoy.net/gd1e_d11.html)
+
+There are four Sulfa Weeds that can be collected: Three White ones which can be used as healing items for your party, and a Red one that will let you continue the story. You cannot collect any White ones after you grab the Red one, so be thorough as you climb the mountain.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123400.png">
 
@@ -510,7 +562,9 @@ _Collect all treasure inside Dom Ruins_
 [Rigorous Herbalist (5)](https://retroachievements.org/achievement/112647)
 _Collect all 3 White Sulfa Weeds before picking up Red Sulfa Weed_
 </pre></big>
+<br>
 
+There are nine treasures to collect for this achievement. The White Sulfa Weeds do not count, but the Red one does.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123401.png">
 
@@ -518,7 +572,14 @@ _Collect all 3 White Sulfa Weeds before picking up Red Sulfa Weed_
 [Treasure Hunter X: Herb Mountains (10)](https://retroachievements.org/achievement/112648)
 _Collect all treasure in Herb Mountains_
 </pre></big>
+<br>
 
+***
+
+### Garlyle Base
+[Map](https://i-njoy.net/gd1e_d12.html)
+
+The intent is for the player to enter a duct near the locker room to eavesdrop on the three generals, who will reveal the password. However, this password is the same for all playthroughs, so you could just skip right to entering the code on the console to unlock the warehouse, making this achievement technically missable.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123402.png">
 
@@ -526,7 +587,9 @@ _Collect all treasure in Herb Mountains_
 [To Eavesdrop or to Peep? (2)](https://retroachievements.org/achievement/112649)
 _Learn keypad password in Garlyle Base_
 </pre></big>
+<br>
 
+There are thirteen treasures to collect in the Garlyle Base (the Master Key retrieved from Saki does not count).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123405.png">
 
@@ -534,7 +597,14 @@ _Learn keypad password in Garlyle Base_
 [Treasure Hunter XI: Garlyle Base (10)](https://retroachievements.org/achievement/112652)
 _Collect all treasure in Garlyle Base_
 </pre></big>
+<br>
 
+***
+
+### Military Train
+[Map](https://i-njoy.net/gd1e_d13.html)
+
+There are four treasures to collect on the Military Train.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123407.png">
 
@@ -542,7 +612,14 @@ _Collect all treasure in Garlyle Base_
 [Treasure Hunter XII: Military Train (3)](https://retroachievements.org/achievement/112654)
 _Collect all treasure on Military Train_
 </pre></big>
+<br>
 
+***
+
+### West Misty Forest
+[Map](https://i-njoy.net/gd1e_d14.html)
+
+There are nine treasures to find in the West Misty Forest.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123409.png">
 
@@ -550,7 +627,14 @@ _Collect all treasure on Military Train_
 [Treasure Hunter XIII: West Misty Forest (5)](https://retroachievements.org/achievement/112656)
 _Collect all treasure in West Misty Forest_
 </pre></big>
+<br>
 
+***
+
+### Luc Village
+[Map](https://i-njoy.net/gd1e_klc.html)
+
+At the north end, a villager is standing inside a small cave in the rock face. Speak to him twice to learn the Chief's secret and unlock this achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123410.png">
 
@@ -558,7 +642,14 @@ _Collect all treasure in West Misty Forest_
 [Chief's Secret (1)](https://retroachievements.org/achievement/112657)
 _Learn absolutely embarrassing truth about Luc Village chief_
 </pre></big>
+<br>
 
+***
+
+### God of Light Mountain
+[Map](https://i-njoy.net/gd1e_d15.html)
+
+There are seventeen treasures to collect between the mountain's Foot and Peak areas (the Nectar of the Gods does not count).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123411.png">
 
@@ -567,6 +658,12 @@ _Learn absolutely embarrassing truth about Luc Village chief_
 _Collect all treasure on God of Light Mountain_
 </pre></big>
 
+***
+
+### East Misty Forest
+[Map](https://i-njoy.net/gd1e_d16.html)
+
+There are thirty treasures to be found in the East Misty Forest.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123414.png">
 
@@ -574,7 +671,12 @@ _Collect all treasure on God of Light Mountain_
 [Treasure Hunter XV: East Misty Forest (25)](https://retroachievements.org/achievement/112661)
 _Collect all treasure in East Misty Forest_
 </pre></big>
+<br>
 
+***
+
+### End of the World
+[Map Part 1](https://i-njoy.net/gd1e_d17.html), [Map Part 2](https://i-njoy.net/gd1e_d18.html)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123416.png">
 
