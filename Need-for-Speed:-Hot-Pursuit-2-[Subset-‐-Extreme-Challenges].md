@@ -14,7 +14,7 @@
 
 # 2. Introduction
 
-This guide provides tips and tricks on mastering the [Extreme Challenges subset](https://retroachievements.org/game/30158) for [*Need for Speed: Hot Pursuit 2* (PlayStation 2)](https://retroachievements.org/game/2999). The majority of the guide will be mostly focusing on the Beat the Cops achievements with a little bit of coverage on the Endurance Master achievements as the world racing side of the subset is mostly straightforward. The subset requires a lot of patience and quick thinking under pressure as it's mostly an endurance throughout all the events and requires over 550 laps to be completed across all tracks. Playing with sound enabled can help with listening to the radio chatter to know the next moves of the police.
+This guide provides tips and tricks on mastering the [Extreme Challenges subset](https://retroachievements.org/game/30158) for [*Need for Speed: Hot Pursuit 2* (PlayStation 2)](https://retroachievements.org/game/2999). The majority of the guide will be mostly focusing on the Beat the Cops achievements with a little bit of coverage on the Endurance Master side as the world racing side of the subset is mostly straightforward. The subset requires a lot of patience and quick thinking under pressure as it's mostly an endurance throughout all the events and requires 544 laps to be completed across all tracks. Playing with sound enabled and listening to the radio chatter can help to know the next moves of the police.
 > [!WARNING]
 > It is highly recommended that you unlock all of the NFS Points achievements in the base set before attempting this subset. Quick race awards you with NFS points and unlocking NFS Edition cars while in the subset will cause you to miss the achievement unlock in the base set. In the event that this happens, make sure to take a video recording of the post race results showing the NFS Edition car you just unlocked and request a manual unlock. In most cases your achievements unlocked on your RA profile should also be helpful for proof.
 
@@ -23,7 +23,7 @@ This guide provides tips and tricks on mastering the [Extreme Challenges subset]
 </p>
 
 # 3. Rules of the Road
-This section covers cars and their usage as well as defensive driving to give you the edge in hot pursuit mode. Any cars not included in the list are to be avoided entirely unless chosen by personal preference.
+This section covers cars and their usage as well as defensive driving skills to help you power through in hot pursuit mode. Any cars not included in the list are to be avoided entirely unless chosen by personal preference.
 ## 🏎️ Cars
 In most cases, picking the right car will matter much more for hot pursuit mode than for world racing. It is recommend to use cars that have good acceleration somewhat heavier mass as coming to halt and hitting roadblocks will be fairly frequent throughout the set. Starting from Class C and up is where you start to have more options for what you can use in both modes with the cars being faster.
 
@@ -82,12 +82,12 @@ Police cruisers are the cars that will maintain a pursuit with you the most thro
 Roadblocks are a wall formed with cop cars, barriers, spike strips, or a combination of the aforementioned aimed at bringing an immediate end to the pursuit should it prove to be effective. Some roadblocks spawns may be well hidden around bends or hills which can make it tricky to avoid it since you need to think very fast. If you pass a roadblock and there is no cop actively pursuing you whilst you have a wanted level, a cop car from the roadblock will begin to chase you. This can be dangerous at times in lower car classes if the roadblock was hit at a very low speed since it will make it easier for them to block you in and bust you.
 
 > [!IMPORTANT]
-> Sometimes the radio chatter can lie about the position of where the spikes are located. For example they may say spikes are located on the right when really they are in the middle of the road. You can avoid this issue by paying attention to where it happens most like at the roadblock spawn near the lava on Island Outskirts/Palm Island.
+> Sometimes the radio chatter can lie about the position of where the spikes are located. For example they may say spikes are located on the right when really they are in the middle of the road. You can avoid this issue by paying attention to where it happens most like at the roadblock spawn near the lava on Island Outskirts/Palm City Island.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e317bc85-fa49-4dae-a0f8-c62ce6e5fe12" alt="NFSRAGuidesGif-2" />
 </p>
 
-It is best to punch roadblocks at the frontend of cop cars instead of their rear especially if you're using lighter cars such as the Dodge Viper GTS and Ferrari 360 Spider. Hitting the barriers will cause your tires to lock up temporarily before releasing. Do your best to maintain control of the car while it's in this state as it becomes easy to spin out and come to a dead stop which leaves you extremely vulnerable. If you are blocked in to the point driving forward further will result in you getting busted, do your best to turn around and drive backwards (not by reversing). This will help create a gap for you break out of the dead stop and re-enter the race.
+It is best to punch roadblocks at the front end of cop cars instead of their rear especially if you're using lighter cars such as the Dodge Viper GTS and Ferrari 360 Spider. Hitting the barriers will cause your tires to lock up temporarily before releasing. Do your best to maintain control of the car while it's in this state as it becomes easy to spin out and come to a dead stop which leaves you extremely vulnerable. If you are blocked in to the point driving forward further will result in you getting busted, do your best to turn around and drive backwards (not by reversing). This will help create a gap for you break out of the dead stop and re-enter the race.
 
 ### Helicopter
 <p align="center">
