@@ -1,22 +1,22 @@
 ![Banner](https://mario.wiki.gallery/images/d/d1/PMTTYD_Logo.jpg)
 
-Guide by Paradise1
+Guide by [Paradise1](https://retroachievements.org/user/Paradise1)
 
 # 1) Synopsis / Table of Contents
 
-|                                        |                              |
-|:---------------------------------------|:-----------------------------|
-| Set Difficulty                         | 3/10 to beat, 5/10 to master |
-| Approximate time to master             | 25-30 hours                  |
-| Minimum numbers of playthroughs needed | 1                            |
-| Number of missable achievements        | 28                           |
-| Does difficulty affect achievements?   | Not applicable               |
-| Hardest achievement of the set         | I Like That Jump!            |
+|                                        |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+|:---------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Set Difficulty                         | <details> <summary> 3/10 to beat, 6/10 to master, click for details</summary> The game is a pretty straightforward turn-based RPG, so you shouldn't find it too hard to beat. Mastering the game is mostly just 100% completing the game, which isn't that much more difficult than beating the game (maybe 4-5/10). However, there are two achievements that require difficult execution. The first is [Advanced Aviation](https://retroachievements.org/achievement/430317), which requires you to get a very high score at the Plane Game in the Pianta Parlor. The second is [I Like That Jump!](https://retroachievements.org/achievement/430336), which requires you to get 15 jumps in a single Power Bounce (requiring 5 frame-perfect inputs in a row).  </details> |
+| Approximate time to master             | 40-60 hours (Median time: 51.5 hours)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Minimum numbers of playthroughs needed | 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| Number of missable achievements        | 28                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| Does difficulty affect achievements?   | Not applicable                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| Hardest achievement of the set         | [I Like That Jump!](https://retroachievements.org/achievement/430336)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
 <details>
 <summary>
   Table of Contents (click to expand)
-  </summary
+  </summary>
   
 * [1) Synopsis / Table of Contents](#1-synopsis--table-of-contents)
 * [2) Introduction](#2-introduction)
@@ -53,7 +53,9 @@ Guide by Paradise1
 
 This set, developed by LogicalFallacy and Pie345, contains 123 achievements, worth 1000 points and covers nearly every aspect of the game. There are achievements for progression, 100% completion (badges, recipes, tattles, troubles, collecting every item in the overworld), as well as unique (missable) challenges for many boss fights in the game that will have players trying out unique playstyles or challenges. There are achievements for obscure interactions that even veteran players may not have seen, like the secret Glitz Pit fight or destroying the fire bars in the Palace of Shadow. Overall, it is a very well-rounded set that isn't too challenging (with perhaps one or two notable exceptions).
 
-I've written this guide to be thorough (maybe a little *too*thorough in some parts) and friendly to new players. I don't have a beat-by-beat walkthrough of the story, but the game is simple enough that you probably don't need one. The Story section of this guide is structured so that you can follow along as you're doing the story and make sure you don't miss out on any achievements. Many achievements will have tips about items you can grab or preparations you can make at that point in the story, even if it's not directly related to the achievement itself. I've also placed some achievements out of order if it's convenient to get them at a certain point, or if they become available to be completed. That being said, feel free to look at individual achievements instead if you don't feel like following the guide step-by-step, but you might need to Ctrl-F - like I said, some are out of order. I've written this guide with a combination of memory, research, and testing, but it's very possible that I got something wrong. Please, let me know if you have any suggestions or corrections to make.
+I've written this guide to be thorough (maybe a little *too* thorough in some parts) and friendly to new players. I don't have a beat-by-beat walkthrough of the story, but the game is simple enough that you probably don't need one. The Story section of this guide is structured so that you can follow along as you're doing the story and make sure you don't miss out on any achievements. Many achievements will have tips about items you can grab or preparations you can make at that point in the story, even if it's not directly related to the achievement itself. I've also placed some achievements out of order if it's convenient to get them at a certain point, or if they become available to be completed. That being said, feel free to look at individual achievements instead if you don't feel like following the guide step-by-step, but you might need to Ctrl-F - like I said, some are out of order. I've written this guide with a combination of memory, research, and testing, but it's very possible that I got something wrong. Please, let me know if you have any suggestions or corrections to make.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ## Style Notes
 
@@ -61,7 +63,7 @@ I've written this guide to be thorough (maybe a little *too*thorough in some par
 
 
 
-
+---
 
 
 # 3) General Tips / Strategy
@@ -79,12 +81,20 @@ I've written this guide to be thorough (maybe a little *too*thorough in some par
 * **The Peril Strat:** If you don't mind cheese, you can use a simple and incredibly effective strategy known as the Peril Strat. To do so, you need two badges, both available by midway through Chapter 1. The first is Mega Rush P, found in Petalburg (after acquiring the Paper Mode upgrade from Hooktail's Castle), which increases your partner's attack by 5 when they are at 1 HP. The Second is Quick Change, available from Dazzle in the Rogueport Sewers for 8 Star Pieces. In order to utilize the strat, you have to first get your partner to 1 HP. To do this, you can either calculate the damage enemies will do and Defend or Guard as needed, or you can let your partner faint and collect a single heart on the overworld. Just make sure you're not carrying a Life Shroom, or your partner will eat that and make you feel really silly. You can also use the Point Swap item when your FP is at 1. Now that your partner is at 1 HP, they will gain a massive 5 attack boost. And the Quick Change badge means they will never be exposed to attack during battle. Simply switch your damaged partner in, have them attack **FIRST** and then switch them out with Mario before he attacks. Goombella and Yoshi are typically the best partners for this, as (without upgrades) they will go from dealing 1-1 and 1-1-1-1 damage to 6-6 and 6-5-4-3 damage. Add additional boosts from badges like Power Plus P or Power Rush P, the upgraded moves Multibonk and Stampede, and buffs from Power Lift and Power Punch, and you have a recipe for trivializing almost every encounter in the game. The downside is that it can kind of be a pain to maintain your partner at 1 HP. Inns and Heal Blocks are right out, of course, but you also need to watch out for levelups and hearts that spawn after battle. Both of these only affect your active partner, so they can be avoided with careful play. Sometimes the Audience will throw hearts at you as well, so you'll need to mercilessly beat them down if they try to. Overall, the Peril Strat probably makes the game a little too easy, so for the sake of fun I wouldn't recommend using it unless it's clearly the best way to get an annoying achievement (e.g. with the Chapter 3 boss). But it's a good thing to keep in your back pocket to use as a last resort. Or a first resort. I'm not the boss of you.
   * **It should be noted** that [Trials and Tribulations](https://retroachievements.org/achievement/430320) requires you to beat the pit without any Danger-related badges, meaning you cannot use the Peril Strat.
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 
 
 ## Useful Resources
 
 * [Mario Wiki](https://www.mariowiki.com/) is a very useful resource for this run. They have detailed enemy data, badge data and, most importantly, detailed data on items and hidden items in each area.
 * [This checklist](https://docs.google.com/spreadsheets/d/1_5Ll4TNy8cRysFINZpK6aMZFW4gFe-Nwsu-0yNGExUA/edit?usp=sharing) by Rytsuko is very useful for keeping track of recipes and what you need to make them. The other tabs may be useful too. When making a copy, make sure you change the folder to your own drive, otherwise it will say you don't have permission.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
 
 # 4) Walkthrough
 
@@ -165,6 +175,8 @@ Notes:
 [**Step 4: Cleanup/Misc**](#step-4-cleanupmisc--total-points-221)
 
 Other achievements will go here, including the Pianta Parlor minigames, the Special Move challenges, and other miscellaneous things that can be done at any time.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ***
 
@@ -256,6 +268,8 @@ _Defeat the Blooper in Rogueport Sewers while defeating his tentacles at the sam
 
 
 To defeat his tentacles at the same time, use Fire Flowers (sold in the Rogueport square store). These will target all enemies, causing Blooper to fall to the ground. Whale away with Power Smash and Headbonk, and he should be done. Bring a second Flower just in case, though.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
 
@@ -357,6 +371,8 @@ If all else fails, you can unleash the wrath of Peril Goombella (see the General
 
 If you end up using the Life Shroom, it might be worth reloading your save to beat Hooktail with the badge to save it for later. 
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 ---
 
 ### Chapter 2
@@ -447,6 +463,8 @@ Wow, this one's pretty creative. This takes place during the Bowser intermission
 Note that if you die, the coin counter will stay, but your achievement progress will be reset. You must collect all 12 coins in one life.
 
 (Thanks to EazyMatt and SirBunting in the comments)
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 
 ---
@@ -575,6 +593,8 @@ If you can't or don't want to do the Peril Strat, the achievement comments have 
 
 
 Whatever you choose, please note that once you confront Grubba in his office, **you're not able to leave the Glitz Pit hallway.** Make any preparations you need to and only save after confronting Grubba if you're confident that you have what you need.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
 
@@ -708,6 +728,8 @@ Anyways, simply battle as you see fit. Each partner shouldn't pose too much of a
 
 When you return to Rogueport, **make sure** that you have the Hammerman badge from Charlieton (180 coins) **before you depart for Keelhaul Key.** If you don't, you will lock yourself out of the missable boss achievement for Chapter 5. The Hammer Throw badge will also come in handy (for once), so pick that up from the Twilight Trail if you haven't already. You probably have, as it's pretty hard to miss.  
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 ---
 
 ### Chapter 5
@@ -810,6 +832,8 @@ _Defeat Lord Crump in a ship battle._
 </pre></big>
 
 In this battle, Crump will fight alongside an X-Naut platoon. You should try and focus on Crump, as he will summon more X-Nauts if you defeat them. Using multi-target attacks like Fiery Jinx can be a good idea to save some damage, though. Crump has 30 HP, but will run offstage to heal himself back up to full after the first bar is depleted, giving him effectively 60 HP. During the second phase, the X-Naut platoon will roll up into a ball, dealing 5 damage to both characters on their turn, so make sure you keep both characters healthy. Keep your focus on Crump, and you should send him packing without too much trouble.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
 
@@ -935,6 +959,8 @@ _Obtain the Garnet Star and end Chapter 6._
 
 Story-related, impossible to miss. 
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 ---
 
 ### Chapter 7
@@ -993,6 +1019,8 @@ If you're using P-Up D-Down, you might want to take it off for this fight.
 There aren't any special conditions/achievements for this fight, so go ahead and go all-out with whatever strategy you'd like! I would highly recommend using some kind of AoE attack (Fiery Jinx, Stampede) to defeat the fists as they appear, as they do 9 damage each. Magnus is also 80% vulnerable to Soft, so you could try Soft Stomp to get rid of his 2 Defense if you'd like.
 
 Once Magnus gets to low health, he will unleash the most ludicrous attack in the game: the Audience Cannon. He'll suck up 10 audience members and then shoot them rapid-fire at Mario and his partner, dealing 3 damage each. This adds up to a whopping 30 damage, and potentially even more depending on your badge setup. As the hits are individually calculated, raising or lowering your defense by 1 will decrease or increase the damage you take by 10, respectively. This also means that Guarding will go a long way in reducing the damage. Don't bother trying to Defend, though, as Magnus will keep using this move, so you'll need to keep your damage output up and end the fight as quickly as possible. 
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
 
@@ -1117,6 +1145,11 @@ In the second half of the fight, as 14ausher recommends in the comments, you're 
 * If all else fails, the Peril Strat is always an option. You can buy unlimited Power Rush Ps from the Pianta Parlor (if you have the Gold Card), meaning for 1 BP you can raise your partner's attack by 2. If you stack enough of them and use Peril Yoshi's Stampede, the Shadow Queen won't stand a chance. Getting into Peril after the full heal halfway through is the tricky part, though. The easiest way is to use a Trial Stew. Note that his will also decrease your FP to 0, so you should probably Double Dip an FP-restoring item too. Also, right after using it, you should use Yoshi's turn to swap out instead of attacking, so he isn't vulnerable to attack.
 * If you've completed the Pit of 100 Trials, you could potentially use the Return Postage badge. It's still probably not worth the 7 BP, but it could be funny.
 * Hilariously, because the Poison Mushroom Bingo takes away half of your health, getting one with Double Pain equipped will kill Mario instantly. If you're going to get one, try your best to time **not** getting it (which is theoretically easier than getting it, I guess), unless you want to burn a Life Shroom and leave Mario in a bad position.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+
+---
 
 
 ## Step 2: Pit of 100 Trials | **Total points: 125**
@@ -1252,6 +1285,10 @@ Once you've defeated Bonetail, make sure to open the chest he gives you. The Bad
 Congratulations! You've conquered the hardest challenge in Paper Mario: the Thousand-Year Door, with a pretty significant restriction on top! If you're still not satisfied, feel free to check out the legendary Pre-Hooktail Pit challenge (or the ludicrous Prologue Pit), which would honestly make a pretty cool subset.
 
 (Thanks to Leviathan01, Zomoroko, Xelrog, TrashCity, and PaddyShade for their contributions in the comments! And my sincere thanks to jaqqqln, BlitzsBeast, weeps, and firkinblin for their warnings in the comments - I've tried to make sure that anyone reading my guide doesn't lose hours of progress like they unfortunately did.)
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
 
 
 ## Step 3: 100% Completion / Overworld Items | **Total points: 277**
@@ -1495,6 +1532,8 @@ _Collect every badge in the game._
 </pre></big>
 
 To earn this, you'll need to obtain at least 1 copy of every badge in the game. To see which ones you're missing, go to the Journal in the pause menu. You can compare with [this list](https://www.mariowiki.com/List_of_badges_in_Paper_Mario:_The_Thousand-Year_Door) on Mario Wiki to see the ones you're missing (sort by number) and how to get them.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
 
@@ -2000,6 +2039,8 @@ Zess T.:
 
 </details>
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
 ---
 
 ### Rank/Tattles/Troubles
@@ -2094,6 +2135,10 @@ _Complete every trouble._
 
 [Here](https://www.mariowiki.com/Trouble_Center) is a list of all the Troubles, and guides for each. I would recommend spacing these out throughout the story and not trying to do all of them at once. You'll also be backtracking quite a bit, so I would recommend taking the opportunity to work on the "collect all items" achievements if you didn't finish them before. 
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 ## Step 4: Cleanup/Misc | **Total points: 221**
 
 ### Adventure Achievements
@@ -2167,6 +2212,8 @@ _Purchase all 5 Super Luigi books._
 </pre></big>
 
 The Super Luigi books will start appearing in the Rogueport Square shop starting after Chapter 4. After clearing each additional chapter, a new volume will be added. The first volume sells for 64 coins, the next three for 128, and the final one, available after beating the game, sells for 256. All told, you'll need 704 coins to purchase all five volumes.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
 
@@ -2252,6 +2299,8 @@ I found this time limit surprisingly lenient after the Tube Game - I hit a coupl
 Note that the whirlpools don't reset between runs, so each run will be different. This makes creating a consistent strategy difficult, but my advice is to try and take the corner as close as you can (hopefully the 4 small whirlpools cooperate) and stick close to the bottom for most of the rest.
 
 Distort8936 notes that if you're playing the European version, you're going to want to be on 60Hz mode, or else you'll have a bad time. Probably something to do with the timer.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
 
 ---
 
@@ -2422,9 +2471,17 @@ Amazy Dayzees are found as early as Chapter 4 on the Twilight Trail, and you wil
 
 Once you defeat them, enjoy a boatload of Star Points.
 
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
+
 # Acknowledgements
 
 * Thanks to all the designers at Intelligent Systems for making a masterpiece of a game!
 * Thanks to the RA set developers, LogicalFallacy and Pie345 for making a seriously awesome set.
 * Thanks to the many commenters who have shared tips and strategies. I've tried to credit them as much as I can within the guide.
 * Thanks to Mario Wiki, which was an invaluable resource. All pictures of Hidden Blocks are pulled from Mario Wiki, as well as the banner logo at the top.
+
+[Return to Table of Contents](#table-of-contents-click-to-expand)
+
+---
