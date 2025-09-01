@@ -50,11 +50,55 @@ The achievement starts tracking as soon as you start the first battle, and at th
 
 Here are the ways to handle the level caps, from most recommended to least recommended:
 
-- Rotate your Pokémon! Keep an eye on their levels, and if any of them get to the level cap for the next achievement, put them in the PC or purification chamber and bring out someone else. This doesn't mean giving up your favorites, just spacing them out so they're available when it matters. Most trainer battles only have two or three Pokémon so you don't need to be very efficient either.
-- Use Shadow Pokémon. Shadow Pokémon do not level until you purify them, so they have a built-in level cap. Note that you can keep them as Shadow Pokémon even with an empty heart gauge, it's not until you purify them that they gain XP.
+- Don't purify shadow Pokémon until they are too low level to be useful. Shadow Pokémon do not level until you purify them, so they have a built-in level cap. Note that you can keep them as Shadow Pokémon even with an empty heart gauge, it's not until you purify them that they gain XP.
+- Rotate your non-shadow Pokémon! Keep an eye on their levels, and if any of them get to the level cap for the next achievement, put them in the PC or purification chamber and bring out someone else. This doesn't mean giving up your favorites, just spacing them out so they're available when it matters. Most trainer battles only have two or three Pokémon so you don't need to be very efficient either.
 - Catch wild Pokémon. Wild Pokémon are caught in the level 10-20 range, which covers all of the level-capped achievements. This is a fallback if you run out of options, but you do need rare wild Pokémon for the trade achievements if you're going for 100%.
 
 For ease of reference, at the end of the guide I've attached a checklist for all level-capped achievements.
+
+# 4) Warnings for achievements with lockouts
+
+These achievements are ones you need to be aware of before going to the level-capped guide. The warnings here pertain to achievements that you can lock yourself out of if you're not careful.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557020.png">
+
+```
+Overwhelmed Aferd (10)
+Defeated Supertrainer Aferd's best team with no more than 4 Pokemon [<= Lv. 50 | No Legendaries] (Warning: This Trainer can only be fought a limited amount of times)
+```
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557025.png">
+
+```
+Overwhelmed Cida (10)
+Defeated Cooltrainer Cida's best team with no more than 3 Pokemon [<= Lv. 50 | No Legendaries] (Warning: This Trainer can only be fought a limited amount of times)
+```
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557035.png">
+
+```
+Overwhelmed Equin (10)
+Defeated Cooltrainer Equin's best team with no more than 3 Pokemon [<= Lv. 50 | No Legendaries] (Warning: This Trainer can only be fought a limited amount of times)
+```
+
+These three achievements can be missed just by battling those trainers too many times. You have the ability to re-battle them, but for some reason it only works a few times. It's safest to avoid these particular trainers until after finishing the main story.
+
+Aferd is at the Pokemon HQ Lab
+<img src="https://cdn.imgchest.com/files/7kzcaj8gra7.png">
+
+Cida is in Agate Village
+<img src="https://cdn.imgchest.com/files/45xcvrmn5q7.png">
+
+Equin is in Phenac Stadium.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557096.png">
+
+```
+You're a Snag Machine (25)
+Snagged 82 Shadow Pokemon
+```
+This one is straight-forward, you just need to make sure you capture every single Shadow Pokémon you come across. Most of them can actually be caught later on if you missed them, but some are one-time only.
+
+Note that some achievements will say to defeat a trainer without snagging their Pokemon. In those cases, you will be able to re-battle them after the achievement to get another chance to snag them. We will be point it out in the guide when explaining the achievement.
 
 ***
 
@@ -175,7 +219,70 @@ Snagged Delcatty and defeated Cipher Admin Lovrina [<= Lv. 20 | No Master Ball]
 | ![](https://media.retroachievements.org/Badge/557056.png) | Pyrite Pro III  | Completed Round 3 of Pyrite Colosseum [Start at <= Lv. 20 - No Legendaries] | 5  |
 | ![](https://media.retroachievements.org/Badge/557057.png) | Pyrite Pro IV  | Completed Round 4 of Pyrite Colosseum [Start at <= Lv. 20 - No Legendaries] | 5  |
 
-Not missable, so you can always do this after you've caught six Shadow Pokémon that are around level 20 if you're worried about over leveling. Similar to Mt. Battle where you heal between each match. Each round has four matches, meaning overall you need to complete sixteen matches.
+Not missable, but might as well do it now so you don't have to catch wild pokemon. Similar to Mt. Battle where you heal between each match. The fights aren't too difficult so you should be able to do this with all shadow Pokémon if you're worried about over leveling.
+
+Each round has four matches, meaning overall you need to complete sixteen matches. Each round is tracked separately, so if you're using non-shadow Pokémon then you'll need to make sure to rotate out any that are above Level 20 before starting the next round.
+
+***
+
+# Max Level: 21 (then 23 after)
+## Pyrite Town : Total points: 1
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/556952.png">
+
+```
+Helping Hand (1)
+Obtained the Soothe Bell by reuniting a family
+```
+
+**Missable** because the side quest goes away after progressing the main story. On the second floor in one of the rooms is a little girl who's lost. You just need to take her to her mother on the third floor and you're done!
+
+## Cave Poké Spot | Total points: 5
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557004.png">
+
+```
+Bust A Groove (5)
+Snagged Voltorb and defeated Wanderer Miror. B [<= Lv. 21 | No Master Ball]
+```
+
+**Missable** but just a level cap.
+
+# Max Level: 23 (then 27 after)
+## Pyrite Town | Total points: 10
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/556927.png">
+
+```
+Breaking News! (5)
+Defeated all trainers in ONBS
+```
+
+**Missable** because the trainers leave when you progress the story.
+
+Just make sure you have the achievement before going in this door:
+<img src="https://cdn.imgchest.com/files/yd5ce83jpv4.png">
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557005.png">
+
+```
+Commander Conquered (5)
+Snagged Mawile and defeated Cipher Commander Exol [<= Lv. 23 | No Master Ball]
+```
+
+**Missable** but straightforward.
+
+# Max Level: 27 (then 28 after)
+## Mt. Battle | Total points: 5
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/557046.png">
+
+```
+Battle Maestro III (5)
+Completed Area 3 of Mt. Battle [Start at <= Lv. 27 | No Rare Candy | No Legendaries]
+```
+
+Not missable but might as well do this now.
 
 ***
 
