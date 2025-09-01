@@ -41,7 +41,7 @@ A character can learn Fire, Wind, Water, and Earth spells only after trading a M
 
 ### Sue
 
-Sue will leave the party after completing the Twin Towers. You'll need to use Mana Eggs to give her all four elements, so focus on that early (even if it feels like a waste).
+Sue will leave the party permanently after the events at Mysterious Vanishing Hill, though she'll be temporarily unavailable during a few stretches at the start of the Lost World region. You'll need to use Mana Eggs to give her all four elements, so focus on that early (even if it feels like a waste).
 
 Sue's Skills:
 
@@ -61,6 +61,7 @@ Sue's Skills:
 [Sue's Skills (10)](https://retroachievements.org/achievement/112760)
 _Learn and maximize all Sue's skills_
 </pre></big>
+<br>
 
 Sue's Spells:
 
@@ -103,8 +104,7 @@ Sue's Spells:
 [Sue's Spells (25)](https://retroachievements.org/achievement/112761)
 _Learn all Sue's spells_
 </pre></big>
-
-
+<br>
 
 ### Gadwin
 
@@ -124,6 +124,7 @@ Gadwin's Skills:
 [Gadwin's Skills (10)](https://retroachievements.org/achievement/112762)
 _Maximize all Gadwin's skills_
 </pre></big>
+<br>
 
 Gadwin's Spells:
 
@@ -151,6 +152,7 @@ Gadwin's Spells:
 [Gadwin's Spells (25)](https://retroachievements.org/achievement/112763)
 _Learn all Gadwin's spells_
 </pre></big>
+<br>
 
 ### Milda
 
@@ -170,7 +172,7 @@ Milda's Skills:
 [Milda's Skills (10)](https://retroachievements.org/achievement/112766)
 _Maximize all Milda's skills_
 </pre></big>
-
+<br>
 
 ### Guido
 
@@ -192,7 +194,7 @@ Guido's Skills:
 [Guido's Skills (10)](https://retroachievements.org/achievement/112767)
 _Learn and maximize all Guido's skills_
 </pre></big>
-
+<br>
 
 # 2) Missable Event and Collectable Achievements
 
@@ -533,6 +535,7 @@ There are thirteen items to collect in these areas just outside of the Dom Ruins
 [Treasure Hunter VIII: Dom Ruins (Outside) (10)](https://retroachievements.org/achievement/112643)
 _Collect all treasure in Dom Ruins outdoor areas_
 </pre></big>
+<br>
 
 ***
 
@@ -636,6 +639,8 @@ _Collect all treasure in West Misty Forest_
 
 At the north end, a villager is standing inside a small cave in the rock face. Speak to him twice to learn the Chief's secret and unlock this achievement.
 
+![](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/chiefssecret.png?raw=true)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123410.png">
 
 <big><pre>
@@ -657,6 +662,7 @@ There are seventeen treasures to collect between the mountain's Foot and Peak ar
 [Treasure Hunter XIV: God of Light Mountain (10)](https://retroachievements.org/achievement/112658)
 _Collect all treasure on God of Light Mountain_
 </pre></big>
+<br>
 
 ***
 
@@ -678,13 +684,24 @@ _Collect all treasure in East Misty Forest_
 ### End of the World
 [Map Part 1](https://i-njoy.net/gd1e_d17.html), [Map Part 2](https://i-njoy.net/gd1e_d18.html)
 
+There are fifteen treasures to collect among the ten sections of the End of the World's wall.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123416.png">
 
 <big><pre>
 [Treasure Hunter XVI: End of the World (10)](https://retroachievements.org/achievement/112663)
 _Collect all treasure in End of the World_
 </pre></big>
+<br>
 
+***
+
+## The Lost World
+
+### Valley of the Flying Dragon
+[Map](https://i-njoy.net/gd1e_d19.html)
+
+There are twenty-seven treasures to be found in this valley, including two **Mana Eggs**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123419.png">
 
@@ -692,7 +709,22 @@ _Collect all treasure in End of the World_
 [Treasure Hunter XVII: Valley of the Flying Dragon (25)](https://retroachievements.org/achievement/112666)
 _Collect all treasure in Valley of the Flying Dragon_
 </pre></big>
+<br>
 
+>[!IMPORTANT]
+>Sue and Gadwin will not be with you for too much longer, so you'll want to start focusing on their spells and skills (if you haven't already). You can hang out around Gadwin's House to grind for a bit - run over to the enemy groups to the west, then back to Gadwin's to heal and save as needed. Either run from the battles to keep the enemy groups from disappearing (you will still gain weapon and element experience), or save and reload to respawn the ones you've defeated.
+>
+>With four party members, buffs will gain more experience per cast due to having more targets. Sue's "Fight" Cheer skill is especially good for grinding Blunt, Fire, and Earth levels because its experience gain per cast does not scale down as your levels go up. Wind levels will take longer - Howl will be your best bet for a while. Water levels can be more easily gained soon, so don't worry about getting those in-battle.
+>
+>For Gadwin, casting Diggin' over and over is the best way to grind his Earth levels, but you could also use his Eruption Cut and Dragon Cut skills to gain a bit of Fire and Sword experience, too.
+<br>
+
+***
+
+### Dight Village
+[Map](https://i-njoy.net/gd1e_kdi.html)
+
+As soon as you enter the village, Gadwin will point out the inn before (temporarily) leaving the party. Before going there, head southeast through the gates, east to the beach, then find a villager standing near the large rock face on the beach's north end. Speak to him and respond "Yeah, let's hear it." - you'll get the achievement after he finishes his story.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123421.png">
 
@@ -700,7 +732,14 @@ _Collect all treasure in Valley of the Flying Dragon_
 [Local Folklore I (1)](https://retroachievements.org/achievement/112668)
 _Listen to tale about "Whale Rock" in Dight Village_
 </pre></big>
+<br>
 
+***
+
+### Mt. Typhoon
+[Map](https://i-njoy.net/gd1e_d20.html)
+
+There are twenty-one treasures to collect at Mt. Typhoon, including a **Mana Egg**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123422.png">
 
@@ -709,6 +748,18 @@ _Listen to tale about "Whale Rock" in Dight Village_
 _Collect all treasure on Mt. Typhoon_
 </pre></big>
 
+>[!IMPORTANT]
+>The water in the Mt. Typhoon area is acidic, damaging your party as you walk through it. This is a decent way to grind out Water experience - as long as you restore at least 1 HP, you'll get three Water experience per casting of Heal. When you run out of MP, either run back to Dight's inn, or use the save point at the start of Typhoon Tower. If you spent some time grinding with Sue's "Fight" Cheer skill, she should have a ton of Level 1 Magic MP to work with (plus some Level 2 Magic MP for Alhealer, though that's still only 3 experience per cast).
+>
+>You could grind out some levels with Justin and Feena, too, but there are better opportunities later on (and these characters aren't tied to missable achievements, so no rush). Feena will eventually need 99(!) Water levels (and 99 Wind levels) for her final skill, so making a dent in that now may save you some boredom later on.
+<br>
+
+***
+
+### Typhoon Tower
+[Map](https://i-njoy.net/gd1e_d21.html)
+
+There are fourteen treasures to find in the tower (the Spear of Heroes doesn't count), including a **Mana Egg**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123423.png">
 
@@ -716,7 +767,14 @@ _Collect all treasure on Mt. Typhoon_
 [Treasure Hunter XIX: Typhoon Tower (10)](https://retroachievements.org/achievement/112670)
 _Collect all treasure in Typhoon Tower_
 </pre></big>
+<br>
 
+***
+
+### Lama Mountains
+[Map](https://i-njoy.net/gd1e_d22.html)
+
+You'll find eighteen treasures among the Lama Mountains.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123426.png">
 
@@ -724,7 +782,11 @@ _Collect all treasure in Typhoon Tower_
 [Treasure Hunter XX: Lama Mountains (10)](https://retroachievements.org/achievement/112673)
 _Collect all treasure in Lama Mountains_
 </pre></big>
+<br>
 
+***
+
+###
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123427.png">
 
