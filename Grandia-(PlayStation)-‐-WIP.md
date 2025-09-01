@@ -714,7 +714,7 @@ _Collect all treasure in Valley of the Flying Dragon_
 >[!IMPORTANT]
 >Sue and Gadwin will not be with you for too much longer, so you'll want to start focusing on their spells and skills (if you haven't already). You can hang out around Gadwin's House to grind for a bit - run over to the enemy groups to the west, then back to Gadwin's to heal and save as needed. Either run from the battles to keep the enemy groups from disappearing (you will still gain weapon and element experience), or save and reload to respawn the ones you've defeated.
 >
->With four party members, buffs will gain more experience per cast due to having more targets. Sue's "Fight" Cheer skill is especially good for grinding Blunt, Fire, and Earth levels because its experience gain per cast does not scale down as your levels go up. Wind levels will take longer - Howl will be your best bet for a while. Water levels can be more easily gained soon, so don't worry about getting those in-battle.
+>With four party members, buffs will gain more experience per cast due to having more targets. Sue's "Fight" Cheer skill is especially good for grinding weapon, Fire, and Earth levels because its experience gain per cast does not scale down as your levels go up. Wind levels will take longer - Howl will be your best bet for a while. Water levels can be more easily gained soon, so don't worry about getting those in-battle.
 >
 >For Gadwin, casting Diggin' over and over is the best way to grind his Earth levels, but you could also use his Eruption Cut and Dragon Cut skills to gain a bit of Fire and Sword experience, too.
 <br>
@@ -725,6 +725,8 @@ _Collect all treasure in Valley of the Flying Dragon_
 [Map](https://i-njoy.net/gd1e_kdi.html)
 
 As soon as you enter the village, Gadwin will point out the inn before (temporarily) leaving the party. Before going there, head southeast through the gates, east to the beach, then find a villager standing near the large rock face on the beach's north end. Speak to him and respond "Yeah, let's hear it." - you'll get the achievement after he finishes his story.
+
+![](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/localfolklorei.png?raw=true)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123421.png">
 
@@ -786,7 +788,12 @@ _Collect all treasure in Lama Mountains_
 
 ***
 
-###
+### Gumbo Village
+[Map](https://i-njoy.net/gd1e_kgb.html)
+
+When you first enter the village, head south to go through a gate and scare away a villager. At the four-way intersection, take the southwestern path and speak with the villager there. This is the fortune-teller - tell her "I'll have my fortune told!", listen to her chant, then speak with her one more time to get your results.
+
+![](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/ribbitty.png?raw=true)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123427.png">
 
@@ -794,7 +801,9 @@ _Collect all treasure in Lama Mountains_
 [Ribbitty ribbit! (1)](https://retroachievements.org/achievement/112674)
 _Have frog sorceress tell your love fortune in Gumbo Village_
 </pre></big>
+<br>
 
+Enter House 2 and speak with the villager inside. Respond "OK then, you tell it to me!" to hear his story.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123428.png">
 
@@ -803,6 +812,12 @@ _Have frog sorceress tell your love fortune in Gumbo Village_
 _Listen to tale about "Brave Couple" in Gumbo Village_
 </pre></big>
 
+***
+
+### Volcano
+[Map](https://i-njoy.net/gd1e_d23.html)
+
+There are twenty-five treasures to find in the Volcano, including a **Mana Egg**. Twenty-four of the treasures can be found before fighting the boss; the last one can only be found by re-entering the Volcano after it implodes (all other treasures will be inaccessible).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123431.png">
 
@@ -811,6 +826,11 @@ _Listen to tale about "Brave Couple" in Gumbo Village_
 _Collect all treasure in the Volcano_
 </pre></big>
 
+***
+
+### Twin Towers
+
+There are twenty-seven treasures to collect at Twin Towers (there's only one tower, however). Don't forget the one in the basement when Justin is solo; you'll also need to remember to visit the West tower area before you leave.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123434.png">
 
@@ -818,7 +838,13 @@ _Collect all treasure in the Volcano_
 [Treasure Hunter XXII: Twin Towers (25)](https://retroachievements.org/achievement/112681)
 _Collect all treasure in Twin Towers_
 </pre></big>
+<br>
 
+>[!IMPORTANT]
+>This is the last time you'll have all four party members together. If you haven't completed Sue and Gadwin's skill and spell achievements, you should do so before returning to Dight Village.
+<br>
+
+***
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123435.png">
 
