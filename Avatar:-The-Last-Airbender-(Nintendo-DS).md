@@ -15,6 +15,8 @@ I made this set! I think this is a cool game, and I want you to be able to play 
 
 IMPORTANT: All boss challenges can be retried from a game over! Don't worry if you trip into the boss fight without saving. If you fail the challenge, just die and restart.
 
+ALSO IMPORTANT: Some minigames can be retried (Earthbending Practices 1, 2, and 3). The others cannot! Save before starting them if you want to retry.
+
 This walkthrough doesn't tell you anything about the progression achievements; the game will tell you where to go. However, the missables are more vague and harder to find, so I will explain where to go to find them, and how to complete them. I will also provide a full item map for the 100% item collection achievements.
 
 Set and guide by: [ChaoticAdventure](https://retroachievements.org/user/ChaoticAdventure)
