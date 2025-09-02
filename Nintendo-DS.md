@@ -2,6 +2,7 @@ List of Guides (Alphabetical)
 
 |Game|Guide|RA Page|
 |:--|:--|:--|
+|Avatar: The Last Airbender|[Full](https://github.com/RetroAchievements/guides/wiki/Avatar:-The-Last-Airbender-(Nintendo-DS))|[7976](https://retroachievements.org/game/7976)
 |Beetle King|[Partially](https://github.com/RetroAchievements/guides/wiki/Beetle-King-(Nintendo-DS))|[17858](https://retroachievements.org/game/17858)
 |Dream Chronicles|[Full](Dream-Chronicles-(Nintendo-DS))|[20288](https://retroachievements.org/game/20288)
 |Golden Sun: Dark Dawn|[[m]](https://github.com/RetroAchievements/guides/wiki/Golden-Sun:-Dark-Dawn-(Nintendo-DS))|[11788](https://retroachievements.org/game/11788)
