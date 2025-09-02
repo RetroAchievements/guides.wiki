@@ -30,7 +30,7 @@ I won’t be covering the majority of the non-missable achievements unless their
 
 * Story-related, which involves either acquiring items before a specific plot moment, doing time-sensitive sidequests, or defeating one-time story bosses with a variety of restrictions
 
-* Hunt-related, which involves doing missions to defeat optional monsters, along with some other requirements like stealing, doing a boss challenge, or some miscellaneous tasks. Since I felt this main page would get bloated with too much information if I kept them together, I put these missables in a [separate page](). That way you can keep this page open just for story missables if you want to solely focus on them
+* Hunt-related, which involves doing missions to defeat optional monsters, along with some other requirements like stealing, doing a boss challenge, or some miscellaneous tasks. Since I felt this main page would get bloated with too much information if I kept them together, I put these missables in a separate page
 
 Be sure to brush up on the first few achievements for both categories, since they will either be setting up for a late-game achievement or teaching you mechanics that will be repeated later.
 
