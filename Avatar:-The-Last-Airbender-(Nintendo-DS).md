@@ -141,6 +141,8 @@ Collect all of the optional items in Chapter 1
 Super Stinky [5]
 Find the Fire Nation Uniform
 ```
+IMPORTANT: Items inside and just outside the barracks, where the Fire Nation Uniform is located, CANNOT BE OBTAINED once you have left. Make sure you get all of these items! Once you have the Uniform, leaving the building will return you to the other side of the pond. The items you need from there are: 2 potatoes outside of the back door, and 2 Sources inside of the bedrooms.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602908.png">
 
 ```
@@ -235,6 +237,9 @@ Collect all of the optional items in Chapter 3
 
 ## Chapter 4: Omashu | **Total points: 70**
 #### Progression
+
+IMPORTANT: I didn't add an achievement for it, but during progression you will enter the library. There are 3 Sources in a secret room here. If you do not get them while here for the story, you will not be able to go back for them!
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602866.png">
 
 ```
