@@ -1,4 +1,4 @@
-Replace this sentence by inserting a picture/banner of the game here for visual flair if you want to.
+[![logo-avatar.png](https://i.postimg.cc/9Q15YZGd/logo-avatar.png)](https://postimg.cc/4YKSJK2y)
 
 # 1) Synopsis
 
