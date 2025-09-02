@@ -42,7 +42,6 @@ Mastery badge by: [ZeeRA](https://retroachievements.org/user/ZeeRA)
 
 In each chapter, I have provided an item map in case you'd rather not follow the full guide. Here is the key for it. (If you are colorblind, or the image is not loading, message me on RA and I can send you alternate versions.)
 
-***
 # 5) Herb/Medicine Guide
 Throughout the game, you will pick up herbs, which you can mix at the herbalist; there is an herbalist in every chapter except for the first. Herbs can be mixed in any order. Also, you will sometimes get rewarded with items, specifically the Sources, which you may not know what to do with. Here is a chart of each medicine, their cost, and the combinations that get them.
 |   |   |   |   |
