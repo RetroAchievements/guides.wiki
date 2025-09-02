@@ -7,6 +7,7 @@ List of Guides (Alphabetical)
 |Digimon Rumble Arena 2|[WIP](https://github.com/RetroAchievements/guides/wiki/(WIP)-Digimon-Rumble-Arena-2-(PlayStation-2))|[21436](https://retroachievements.org/game/21436)|
 |Dragon Quest VIII - Journey of the Cursed King|[Full](Dragon-Quest-VIII-%E2%80%90-Journey-of-the-Cursed-King)|[2721](https://retroachievements.org/game/2721)|
 |Ed, Edd, 'n Eddy: The Mis-Edventures|[Full](https://github.com/RetroAchievements/guides/wiki/Ed,-Edd,-'n-Eddy:-The-Mis-Edventures-(PlayStation-2))|[19195](https://retroachievements.org/game/19195)|
+|Final Fantasy XII: International Zodiac Job System|[[m]](https://github.com/RetroAchievements/guides/wiki/Final-Fantasy-XII:-International-Zodiac-Job-System-Missable-Achievements-Guide)|[5803](https://retroachievements.org/game/5803)
 |Firefighter F.D. 18|[Full](https://github.com/RetroAchievements/guides/wiki/Firefighter-F.D.-18-(Playstation-2))|[27515](https://retroachievements.org/game/27515)|
 |Ghost Rider|[Full](https://github.com/RetroAchievements/guides/wiki/Ghost-Rider)|[20857](https://retroachievements.org/game/20857)|
 |Kao the Kangaroo: Round 2|[Full](https://github.com/RetroAchievements/guides/wiki/Kao-the-Kangaroo:-Round-2-(PS2))|[21016](https://retroachievements.org/game/21016)|
