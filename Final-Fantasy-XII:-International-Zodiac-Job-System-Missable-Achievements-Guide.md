@@ -15,10 +15,10 @@ A lot of credit goes to other RA users, Final Fantasy Wiki, YouTube videos, guid
 Since this guide is going to be loaded with tons of information and links leading you to different guides, I have broken this down into separate pages so as not to overwhelm you. I will also sprinkle these links in throughout the walkthrough, but here’s the easiest spot to find them.
 
 * Story-Related Missables -> you are here
-* [Hunt-Related & Misc. Missables]()
-* [Gameplay Mechanics]()
-* [Monster Drops Checklist]()
-* [Tricks & Exploits]()
+* [Hunt-Related & Misc. Missables](https://github.com/RetroAchievements/guides/wiki/FF12-Hunt%E2%80%90Related-&-Misc.-Missables)
+* [Gameplay Mechanics](https://github.com/RetroAchievements/guides/wiki/FF12-Gameplay-Mechanics)
+* [Monster Drops Checklist](https://github.com/RetroAchievements/guides/wiki/FF12-Monster-Drops-Checklist)
+* [Tricks & Exploits](https://github.com/RetroAchievements/guides/wiki/FF12-Tricks-&-Exploits)
 
 ***
 
