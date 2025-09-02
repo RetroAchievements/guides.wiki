@@ -34,6 +34,8 @@ I won’t be covering the majority of the non-missable achievements unless their
 
 Be sure to brush up on the first few achievements for both categories, since they will either be setting up for a late-game achievement or teaching you mechanics that will be repeated later.
 
+**Job Selection**
+
 For your job selection, I would go with the following and my reasoning for each: 
 
 Vaan: any class you want, especially if you want to have him balance out the others’ classes. He doesn’t have any difficult boss challenges beyond Mimic Queen, which is really easy
