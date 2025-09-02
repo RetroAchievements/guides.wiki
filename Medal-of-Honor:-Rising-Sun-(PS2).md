@@ -6,6 +6,77 @@ Guide and <a href="https://retroachievements.org/game/19199">Set</a> Created by 
 | <img align="left" width="96" height="96" src="https://media.retroachievements.org/Images/062020.png"> | Developer: EA Los Angeles<br>Publisher: Electronic Arts<br>Genre: First-Person Shooter<br>Released: November 11, 2003 |
 | ----------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
 
+# Table of Contents
+
+- [Introduction](#introduction)
+   * [Game Details](#game-details)
+   * [Mastery Tips](#mastery-tips)
+   * [Difficulty](#difficulty)
+- [Walkthrough](#walkthrough)
+   * [Single Player](#single-player)
+      + [Mission 1: Day of Infamy](#mission-1-day-of-infamy)
+         - [Video Times](#video-times)
+         - [American Defense Service Medal](#american-defense-service-medal)
+         - [Film Canisters](#film-canisters)
+         - [Cheat: Unlimited Ammo](#cheat-unlimited-ammo)
+         - [Multiplayer Skin: Navy Engineer](#multiplayer-skin-navy-engineer)
+      + [Mission 2: Pearl Harbor](#mission-2-pearl-harbor)
+         - [Video Times](#video-times-1)
+         - [Navy Distinguished Service Medal](#navy-distinguished-service-medal)
+      + [Mission 3: Fall of the Philippines](#mission-3-fall-of-the-philippines)
+         - [Video Times](#video-times-2)
+         - [Philippine Defense Medal](#philippine-defense-medal)
+         - [Film Canisters](#film-canisters-1)
+         - [Cheat: Silver Bullets](#cheat-silver-bullets)
+         - [Multiplayer Skin: "Gunnie" Lauton](#multiplayer-skin-gunnie-lauton)
+         - [Ammo Saver](#ammo-saver)
+      + [Mission 4: Midnight Raid on Guadalcanal](#mission-4-midnight-raid-on-guadalcanal)
+         - [Video Times](#video-times-3)
+         - [Guadalcanal Patch Medal](#guadalcanal-patch-medal)
+         - [Film Canisters](#film-canisters-2)
+         - [Cheat: Bullet Shield](#cheat-bullet-shield)
+         - [Multiplayer Skin: Guad Native](#multiplayer-skin-guad-native)
+         - [Ammo Saver](#ammo-saver-1)
+      + [Mission 5: Pistol Pete Showdown](#mission-5-pistol-pete-showdown)
+         - [Video Times](#video-times-4)
+         - [Machete](#machete)
+         - [American Campaign Medal](#american-campaign-medal)
+         - [Film Canisters](#film-canisters-3)
+         - [Cheat: Men With Hats](#cheat-men-with-hats)
+         - [Multiplayer Skin: Lt. Harrison](#multiplayer-skin-lt-harrison)
+         - [Ammo Saver](#ammo-saver-2)
+      + [Mission 6: Singapore Sling](#mission-6-singapore-sling)
+         - [Video Times](#video-times-5)
+         - [Marine Corps Expeditionary Medal](#marine-corps-expeditionary-medal)
+         - [Film Canisters](#film-canisters-4)
+         - [Cheat : Achilles Head  ](#cheat-achilles-head)
+         - [Multiplayer Skin: Colonel Kandler  ](#multiplayer-skin-colonel-kandler)
+         - [Ammo Saver](#ammo-saver-3)
+      + [Mission 7: In Search of Yamashita's Gold](#mission-7-in-search-of-yamashitas-gold)
+         - [Video Times](#video-times-6)
+         - [Entrenching Tool](#entrenching-tool)
+         - [Asiatic Pacific Campaign Medal](#asiatic-pacific-campaign-medal)
+         - [Film Canisters](#film-canisters-5)
+         - [Cheat: Invisible Soldiers](#cheat-invisible-soldiers)
+         - [Multiplayer Skin: Flying Tiger Pilot](#multiplayer-skin-flying-tiger-pilot)
+         - [Ammo Saver](#ammo-saver-4)
+      + [Mission 8: A Bridge on the River Kwai](#mission-8-a-bridge-on-the-river-kwai)
+         - [Video Times](#video-times-7)
+         - [Bronze Star Service Medal](#bronze-star-service-medal)
+         - [Film Canisters](#film-canisters-6)
+         - [Cheat: Perfectionist Mode](#cheat-perfectionist-mode)
+         - [Multiplayer Skin: Chindit](#multiplayer-skin-chindit)
+         - [Ammo Saver](#ammo-saver-5)
+      + [Mission 9: Supercarrier Sabotage](#mission-9-supercarrier-sabotage)
+         - [Video Times](#video-times-8)
+         - [Silver Star Service Medal](#silver-star-service-medal)
+         - [Film Canisters](#film-canisters-7)
+         - [Cheat: Immortality](#cheat-immortality)
+         - [Multiplayer Skin: Commander Shima](#multiplayer-skin-commander-shima)
+         - [Ammo Saver](#ammo-saver-6)
+      + [Navy Cross Achievement](#navy-cross-achievement)
+   * [Multiplayer](#multiplayer)
+
 # Introduction
 
 Medal of Honor: Rising Sun is a first-person shooter developed by EA Los Angeles and released in 2003. Set during World War II, the game follows the perspective of a U.S. soldier as they fight through the Pacific Theater. Players are thrust into iconic battles, from the attack on Pearl Harbor to various island skirmishes against the Imperial Japanese Army. With a gripping single-player campaign and multiplayer options, Rising Sun immerses players in historical warfare, offering an engaging and challenging experience. The game combines tactical combat, cinematic storytelling, and intense action sequences to bring the chaos and heroism of WWII to life.
@@ -55,8 +126,6 @@ As with all guides, I strongly recommend playing through the game before seeking
 ## Difficulty
 
 All the videos I've recorded for this guide play through the game on Hard mode to show that each and every achievement is possible on that difficulty. The writeups are written from that difficulty perspective as well, so some of the more difficult parts mentioned may be much easier than expected if playing on Normal difficulty. The main difference between Hard and Normal difficulty is the amount of damage you take from enemies. If any achievement requires a specific difficulty, then it will be explicitly called out in the description.
-
-Let's get to it!
 
 ---
 
