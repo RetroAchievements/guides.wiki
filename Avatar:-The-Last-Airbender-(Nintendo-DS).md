@@ -25,17 +25,17 @@ Mastery badge by: [ZeeRA](https://retroachievements.org/user/ZeeRA)
 
 # 3) Walkthrough Links
 
-[**Chapter 1: Attack of the Fire Navy**](#chapter-1-attack-of-the-fire-navy--total-points-27)
+[**Chapter 1: Attack of the Fire Navy**](#chapter-1-attack-of-the-fire-navy--total-points-33)
 
-[**Chapter 2: Among the Enemy**](#chapter-2-among-the-enemy--total-points-60)
+[**Chapter 2: Among the Enemy**](#chapter-2-among-the-enemy--total-points-53)
 
-[**Chapter 3: The Forest**](#chapter-3-the-forest--total-points-65)
+[**Chapter 3: The Forest**](#chapter-3-the-forest--total-points-55)
 
-[**Chapter 4: Omashu**](#chapter-4-omashu--total-points-70)
+[**Chapter 4: Omashu**](#chapter-4-omashu--total-points-57)
 
-[**Chapter 5: The Sacred Caverns**](#chapter-5-the-sacred-caverns--total-points-40)
+[**Chapter 5: The Sacred Caverns**](#chapter-5-the-sacred-caverns--total-points-32)
 
-[**Chapter 6: The Air Temple**](#chapter-6-the-air-temple--total-points-65)
+[**Chapter 6: The Air Temple**](#chapter-6-the-air-temple--total-points-57)
 
 [**Chapter 7: The Fortress**](#chapter-7-the-fortress--total-points-50)
 
@@ -62,7 +62,7 @@ Throughout the game, you will pick up herbs, which you can mix at the herbalist;
 |STR Source|Raises one character's STR permanently by +1 or +3|150g|D/D|
 |SP Source|Raises one character's SP permanently by +1 or +3|150g|F/F|
 
-## Chapter 1: Attack of the Fire Navy | **Total points: 27**
+## Chapter 1: Attack of the Fire Navy | **Total points: 33**
 #### Progression
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602851.png">
 
@@ -88,7 +88,7 @@ At any point during the chapter, go to the southernmost part of the map to pick 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602853.png">
 
 ```
-Let's Just Put This in a Bag [5]
+Let's Just Put This in a Bag [3]
 Catch a fish with Katara's Waterbending
 ```
 After meeting up with Katara and Sokka, head to the easternmost part of the map to fish. Save before you get there if you want to be able to retry!
@@ -127,18 +127,18 @@ People: It's a lot harder to win as the People, in my opinion. Try to build bloc
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602854.png">
 
 ```
-Items in the Northern Water Tribe [5]
+Items in the Northern Water Tribe [3]
 Collect all of the optional items in Chapter 1
 ```
 ### Item Map
 [![2.png](https://i.postimg.cc/6qZvx990/2.png)](https://postimg.cc/T5Rwrv5L)
 
-## Chapter 2: Among the Enemy | **Total points: 60**
+## Chapter 2: Among the Enemy | **Total points: 53**
 #### Progression
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602855.png">
 
 ```
-Super Stinky [5]
+Super Stinky [3]
 Find the Fire Nation Uniform
 ```
 IMPORTANT: Items inside and just outside the barracks, where the Fire Nation Uniform is located, CANNOT BE OBTAINED once you have left. Make sure you get all of these items! Once you have the Uniform, leaving the building will return you to the other side of the pond. The items you need from there are: 2 potatoes outside of the back door, and 2 Sources inside of the bedrooms.
@@ -153,7 +153,7 @@ Defeat the Fire Lancer and complete Chapter 2
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602856.png">
 
 ```
-Absolute Power Corrupts Absolutely [10]
+Absolute Power Corrupts Absolutely [5]
 Recover the stolen goods in the Fire Nation Outpost
 ```
 At some point in the chapter, a man at the northern harbor will tell you that goods are being stolen from his ship. After he does so, go into town and talk to the Fruit Shop merchant, who will tell you to talk to the gossipers in the northwest part of town. The gossipers will tell you to go to the east near the prison. Save before entering this area. This fight is not easy; try to keep the Fire Captain from attacking you at all, as he does a lot of damage! 
@@ -179,12 +179,12 @@ Collect all of the optional items in Chapter 2
 ### Item Map
 [![3.png](https://i.postimg.cc/RFyHY3zh/3.png)](https://postimg.cc/2bdybSyN)
 
-## Chapter 3: The Forest | **Total points: 65**
+## Chapter 3: The Forest | **Total points: 55**
 #### Progression
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602858.png">
 
 ```
-These Strong Warriors [5]
+These Strong Warriors [3]
 Save Haru's village and tell the Elder the good news
 ```
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602910.png">
@@ -197,7 +197,7 @@ Defeat the Spirit Bear and complete Chapter 3
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602859.png">
 
 ```
-You'd Better Be Sorry [5]
+You'd Better Be Sorry [3]
 Stop the poachers in the forst and pick up your reward
 ```
 Talk to the old man south of the Fruit Shop. He will direct you to the northwest part of the forest to defeat some hogmonkey poachers. Find them there and defeat them for your reward! The poachers aren't too difficult, though the archers can be annoying; they constantly run away from you. It's best to run in the opposite direction they are going to try to intercept them, instead of chasing after them like your friends. 
@@ -205,7 +205,7 @@ Talk to the old man south of the Fruit Shop. He will direct you to the northwest
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602860.png">
 
 ```
-Fruit Gatherer [5]
+Fruit Gatherer [2]
 Get two rubyfruit from a girl by saving many fruits
 ```
 Talk to the Herbalist; she will tell you about Rubyfruit. Meanwhile, in a stunning case of good timing, Momo runs off and finds a girl trying to carry - you guessed it - Rubyfruit! As Momo, help the girl carry the fruit by defending it from mice while she fetches a basket. You have to save a majority of the fruits in order to get two as a reward; if you save too few, you'll only get one, or none if you do badly enough. There is a leaderboard for how many of the fruit you can save!
@@ -213,7 +213,7 @@ Talk to the Herbalist; she will tell you about Rubyfruit. Meanwhile, in a stunni
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602861.png">
 
 ```
-Practice Makes Better [5]
+Practice Makes Better [2]
 Complete Haru's first Earthbending Practice
 ```
 After catching up with Haru and getting the letter from the Elder, you can go to the southwestern part of the forest to practice Earthbending. You can retry as many times as you want. Just hit the floating rock within three attempts. There is a leaderboard for the fewest attempts taken! Exit and re-enter the room to retry.
@@ -235,7 +235,7 @@ Collect all of the optional items in Chapter 3
 ### Item Map
 [![4.png](https://i.postimg.cc/qB6n3G83/4.png)](https://postimg.cc/BtsXWH7S)
 
-## Chapter 4: Omashu | **Total points: 70**
+## Chapter 4: Omashu | **Total points: 57**
 #### Progression
 
 IMPORTANT: I didn't add an achievement for it, but during progression you will enter the library. There are 3 Sources in a secret room here. If you do not get them while here for the story, you will not be able to go back for them!
@@ -243,7 +243,7 @@ IMPORTANT: I didn't add an achievement for it, but during progression you will e
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602866.png">
 
 ```
-What Is This Even For, Anyway? [5]
+What Is This Even For, Anyway? [3]
 Get King Bumi's Thermal Paste
 ```
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602912.png">
@@ -256,7 +256,7 @@ Defeat the Consul and complete Chapter 4
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602863.png">
 
 ```
-My Cabbages! [5]
+My Cabbages! [2]
 Get a healthy cabbage in Omashu by catching a lot of cabbages
 ```
 Save before this if you want to be able to retry!
@@ -265,7 +265,7 @@ East of the market, the Cabbage Merchant's cabbages will go flying! If you've se
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602864.png">
 
 ```
-Practice Makes Perfect [5]
+Practice Makes Perfect [2]
 Complete Haru's second Earthbending Practice
 ```
 On the way to the market, there's an Earth Kingdom Soldier who wants to practice Earthbending with you. This time, the minigame is a bit different; smash rocks as they come out of the ground! Smash at least 35 for a nice reward. This minigame has a leaderboard that keeps track of how many rocks you smashed!
@@ -299,7 +299,7 @@ At this point, you can also buy one of Sokka's skills at the General Store, if y
 ### Item Map
 [![5.png](https://i.postimg.cc/WbRZ6Jnf/5.png)](https://postimg.cc/dDBDJ3g8)
 
-## Chapter 5: The Sacred Caverns | **Total points: 40**
+## Chapter 5: The Sacred Caverns | **Total points: 32**
 #### Progression
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602914.png">
 
@@ -312,7 +312,7 @@ This boss can be very annoying. Use an item to increase your attack if you can a
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602868.png">
 
 ```
-Hopefully We Won't Need This [10]
+Hopefully We Won't Need This [5]
 Defeat a Gorilla-Goat and find the Water Scroll
 ```
 The Gorilla-Goat (and the scroll) is located in the middle of the island. He's not so hard to defeat. Learn the scroll if you want to learn a skill for Katara; if one of your friends collapses during a battle, you can bring them back!
@@ -320,7 +320,7 @@ The Gorilla-Goat (and the scroll) is located in the middle of the island. He's n
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602869.png">
 
 ```
-That's Just Karma [5]
+That's Just Karma [2]
 Rescue a would-be thief from a mess of his own making in the island village
 ```
 Speak to the boy standing in the east side of the village, north of the Fruit Shop; remember that you can turn your camera if you can't see him. He'll try to steal Sokka's boomerang, but in the process you'll be ambushed! Defeat the robots and give the boy a good lesson to get your reward.
@@ -343,7 +343,7 @@ Collect all of the optional items in Chapter 5
 ### Item Map
 [![6.png](https://i.postimg.cc/Vkmb2Q2q/6.png)](https://postimg.cc/YhD9mVr0)
 
-## Chapter 6: The Air Temple | **Total points: 65**
+## Chapter 6: The Air Temple | **Total points: 57**
 #### Progression
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602919.png">
 
@@ -363,7 +363,7 @@ At the market, you can buy Sokka's skills. They're expensive, but this is the la
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602916.png">
 
 ```
-Practice Makes Mastery [10]
+Practice Makes Mastery [5]
 Complete Haru's last Earthbending Practice and receive the Earth Scroll
 ```
 This Earthbending Practice is located at the southernmost part of the forest, and is a combination of both previous practices. Complete the first part, and score enough points in the second part, to receive the Earth Scroll. Use it to teach Haru a skill; a stronger rock attack! In my notes I just called it "Shoot Rocks 2". 
@@ -371,7 +371,7 @@ This Earthbending Practice is located at the southernmost part of the forest, an
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602917.png">
 
 ```
-A Game with a Mentor [5]
+A Game with a Mentor [2]
 Play a game with an old friend and receive the Air Scroll
 ```
 In the northern garden, you can play a game of Four Nations Force with someone you may recognize if you've watched the show. No matter if you win or lose, you'll be gifted with the Air Scroll. Teach it to Aang and he'll learn another bending skill.
