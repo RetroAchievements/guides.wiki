@@ -89,6 +89,7 @@ These are all of the Monster Drops and their overall quantities needed to make a
 * Iron Carapace x3
 * Iron Ore x5
 * Iron Scraps x3
+* Large Feather x 3
 * Leshach Halcyon x1
 * Libra Gem x3
 * Lifewick x3
