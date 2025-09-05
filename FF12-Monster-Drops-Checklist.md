@@ -114,6 +114,7 @@ These are all of the Monster Drops and their overall quantities needed to make a
 * Prime Tanned Hide x14
 * Putrid Liquid x3
 * Rainbow Egg x1
+* Rat Pelt x2
 * Ring Wyrm Liver x4
 * Ring Wyrm Scale x4
 * Sagittarius Gem x4
