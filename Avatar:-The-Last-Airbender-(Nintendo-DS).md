@@ -395,7 +395,7 @@ Items in the Air Temple [10]
 Collect all of the optional items in Chapter 6
 ```
 ### Item Map
-[![7.png](https://i.postimg.cc/Prmw6rVf/7.png)](https://postimg.cc/crLCCZNP)
+[![chapter-6-updated.png](https://i.postimg.cc/gcRWGrVZ/chapter-6-updated.png)](https://postimg.cc/3WK6B8b8)
 
 ## Chapter 7: The Fortress | **Total points: 50**
 #### Progression
