@@ -341,7 +341,7 @@ Items in the Sacred Caverns [10]
 Collect all of the optional items in Chapter 5
 ```
 ### Item Map
-[![6.png](https://i.postimg.cc/Vkmb2Q2q/6.png)](https://postimg.cc/YhD9mVr0)
+[![chapter-5-update.png](https://i.postimg.cc/rwNXxWd6/chapter-5-update.png)](https://postimg.cc/G4t514Jz)
 
 ## Chapter 6: The Air Temple | **Total points: 57**
 #### Progression
