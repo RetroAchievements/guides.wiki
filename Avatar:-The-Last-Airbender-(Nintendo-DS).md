@@ -295,13 +295,17 @@ You can use items before the fight, but not in the middle.
 Items in Omashu [10]
 Collect all of the optional items in Chapter 4
 ```
-At this point, you can also buy one of Sokka's skills at the General Store, if you have the money. I suggest buying it if you can, but no worries if you can't; you will be able to later.
+At this point, you can also buy one of Sokka's skills at the General Store, if you have the money. I suggest buying it if you can, but no worries if you can't; you will be able to in Chapter 5 as well.
 ### Item Map
 [![5.png](https://i.postimg.cc/WbRZ6Jnf/5.png)](https://postimg.cc/dDBDJ3g8)
 
 ## Chapter 5: The Sacred Caverns | **Total points: 32**
+
+**NOTE: This is the last chapter you can buy Sokka's Firecrackers in. 
+
 #### Progression
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602914.png">
+
 
 ```
 Hey, Stop Repairing It! [10]
@@ -358,7 +362,7 @@ Defeat the Drill Machine and complete Chapter 6
 Demolitionist [5]
 Purchase Sokka's Firecrackers and Bombs
 ```
-At the market, you can buy Sokka's skills. They're expensive, but this is the last part of the game you can get them.
+At the market, you can buy Sokka's Bombs. They're expensive, but this is the only part of the game you can get them.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602916.png">
 
