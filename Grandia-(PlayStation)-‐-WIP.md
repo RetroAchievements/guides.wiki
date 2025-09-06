@@ -811,6 +811,7 @@ Enter House 2 and speak with the villager inside. Respond "OK then, you tell it 
 [Local Folklore II (1)](https://retroachievements.org/achievement/112675)
 _Listen to tale about "Brave Couple" in Gumbo Village_
 </pre></big>
+<br>
 
 ***
 
@@ -825,6 +826,7 @@ There are twenty-five treasures to find in the Volcano, including a **Mana Egg**
 [Treasure Hunter XXI: Volcano (10)](https://retroachievements.org/achievement/112678)
 _Collect all treasure in the Volcano_
 </pre></big>
+<br>
 
 ***
 
@@ -846,13 +848,22 @@ _Collect all treasure in Twin Towers_
 
 ***
 
+### Dight Village (after Twin Towers)
+[Map](https://i-njoy.net/gd1e_kdi.html)
+
+After entering Dight, but before speaking with the Elder, talk with this villager to receive a First Aid Kit. He's dressed in green and blue, and standing near where the bony path reaches the beach.
+
+![](https://github.com/roshrekvensky/raguideassets/blob/main/grandia/villagersreward.png?raw=true)
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123435.png">
 
 <big><pre>
 [Villager's Reward (1)](https://retroachievements.org/achievement/112682)
 _Receive First Aid Kit in Dight Village_
 </pre></big>
+<br>
 
+Speak with the same villager from the Local Folklore I achievement, and again agree to hear his story. Keep talking until the achievement is granted.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123436.png">
 
@@ -860,7 +871,14 @@ _Receive First Aid Kit in Dight Village_
 [Local Folklore III (1)](https://retroachievements.org/achievement/112683)
 _Listen to tale "why do people have to work for their food" in Dight Village_
 </pre></big>
+<br>
 
+***
+
+### Mysterious Vanishing Hill
+[Map](https://i-njoy.net/gd1e_d25.html)
+
+There are thirteen treasures to collect between the hill and shrine areas.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123439.png">
 
@@ -868,7 +886,13 @@ _Listen to tale "why do people have to work for their food" in Dight Village_
 [Treasure Hunger XXIII: Mysterious Vanishing Hill (5)](https://retroachievements.org/achievement/112686)
 _Collect all treasure on Mysterious Vanishing Hill_
 </pre></big>
+<br>
 
+***
+
+### Pirate Island
+
+There are twelve treasures to find on Pirate Island.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123442.png">
 
@@ -876,7 +900,14 @@ _Collect all treasure on Mysterious Vanishing Hill_
 [Treasure Hunger XXIV: Pirate Island (10)](https://retroachievements.org/achievement/112689)
 _Collect all treasure on Pirate Island_
 </pre></big>
+<br>
 
+***
+
+## Eastern Elencia (and the start of Disc 2)
+
+### Virgin Forest
+[Map](https://i-njoy.net/gd1e_d27.html)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123446.png">
 
