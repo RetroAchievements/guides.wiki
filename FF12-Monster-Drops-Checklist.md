@@ -70,6 +70,7 @@ These are all of the Monster Drops and their overall quantities needed to make a
 * Forbidden Flesh x7
 * Foul Flesh x4
 * Four-Leaf Clover x2
+* Frog Oil x2
 * Gemini Gem x3
 * Gemsteel x5 (Scarletite x5, Damascus Steel x10, Hell-Gate’s Flame x10 to make in Bazaar)
 * Giant Feather x8
