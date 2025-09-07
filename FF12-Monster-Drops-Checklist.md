@@ -3,17 +3,21 @@
 These are all of the Monster Drops and their overall quantities needed to make all of the Bazaar Items, sorted in alphabetical order. This does not cover where to find these items – only what they are and the amounts. Please let me know if you think any of these counts are wrong and I will correct them.
 
 * Adamantite x3
+* Aged Turtle Shell x2
 * Ambrosia x3
 * Ancient Bone x3
 * Antarctic Wind x2
 * Aquarius Gem x4
 * Arcana x25 (or x135 if including the ones needed for 11 High Arcanas. That’s a full stack of 99 + 36 extra)
+* Aries Gem x3
 * Bat Fang x6
 * Bat Wing x1
+* Battlewyrm Carapace x2
 * Beastlord Hide x7
 * Beastlord Horn x3
 * Behemoth Steak x1
 * Bent Staff x3
+* Blood-stained Necklace x3
 * Blood Wool x18
 * Bomb Ashes x3
 * Bomb Shell x7
@@ -94,6 +98,7 @@ These are all of the Monster Drops and their overall quantities needed to make a
 * Libra Gem x3
 * Lifewick x3
 * Maggoty Flesh x9
+* Magick Lamp x1
 * Malboro Flower x8
 * Malboro Fruit x8
 * Malboro Vine x6
@@ -130,6 +135,7 @@ These are all of the Monster Drops and their overall quantities needed to make a
 * Slaven Harness x2
 * Small Feather x3
 * Snake Skin x4
+* Solid Stone x2
 * Soul of Thamasa x1 (or x12 if including the ones needed for 11 High Arcanas)
 * Soul Powder x1 (or x4 if including the ones needed for 3 Empyreal Souls)
 * Spiral Incisor x7
