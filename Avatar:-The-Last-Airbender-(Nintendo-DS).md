@@ -362,7 +362,7 @@ Defeat the Drill Machine and complete Chapter 6
 Demolitionist [5]
 Purchase Sokka's Firecrackers and Bombs
 ```
-At the market, you can buy Sokka's Bombs. They're expensive, but this is the only part of the game you can get them.
+At the market, you can buy Sokka's Bombs. You can also buy them in Chapter 7.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/602916.png">
 
