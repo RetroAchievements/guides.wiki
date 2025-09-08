@@ -36,6 +36,7 @@ These are all of the Monster Drops and their overall quantities needed to make a
 * Charged Gizzard x3
 * Charger Barding x9
 * Chimera Head x4
+* Chocobo Feather x4
 * Coeurl Pelt x13
 * Coeurl Whisker x2
 * Corpse Fly x3
@@ -150,6 +151,7 @@ These are all of the Monster Drops and their overall quantities needed to make a
 * Tanned Hide x5
 * Tanned Tyrant Hide x4
 * Tattered Garment x1
+* Throat Wolf Blood x1
 * Tyrant Bone x2
 * Tyrant Hide x5
 * Wargod’s Band x2 (or x8 if including the ones needed for 3 Empyreal Souls)
