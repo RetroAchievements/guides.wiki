@@ -4,6 +4,7 @@ Some general tips:
 * Once you accept a job, it must be completed to get any achievements.
 * If you get a prompt when taking a job that it must be given your full attention, that means any in progress jobs will be abandoned.  Refrain from taking this until all in progress jobs are completed.  These will typically be jobs that are required progression, but a few optional jobs will also give this prompt.  To avoid this potentially happening, taking new jobs only when the previous was completed is the safest route.
 * The game will clearly state when you will be unable to return to your current location.  Other than going to South Sularto, all new locations are points of no return on disc 1.  Make sure everything is done before leaving any location.  
+* Easiest way to lose a battle is to send your lowest HP character to fight alone and do not attack.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/574851.png">
 
@@ -102,3 +103,32 @@ Fail to complete Job 38 - Catch the Bazaar Shoplifter!
 ```
 
 Pick out one of the brothers instead of the shoplifter.
+
+After this job is done, job 39 is available.  Start the job but before completing there's another job to do first:
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612701.png">
+
+```
+Riot Quelled [5]
+Complete Job 40 - Stop the Riot. 
+```
+
+Accept this job in the Gislem Hunter's Guild.  Go to the Secret Path, watch the scene and then win the battle.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/612702.png">
+
+```
+That Hurt a Lot [3]
+Fail to complete Job 40 - Stop the Riot. 
+```
+
+Same as above, but lose the battle instead.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/617070.png">
+
+```
+Back Home Where It Belongs [10]
+Complete Job 39 - Bring Back the Water Sphere! 
+```
+
+Progression - cannot be failed.  Go to Gislem to hear about the Battleship and then head there to find the sphere.  Job will be completed upon returning to Testa after defeating Chaos Arms.
