@@ -230,9 +230,9 @@ This will get you the **Covered Up In Flowers** achievement. Continuing on…
 
 “This part could be hard if you haven’t reached level 25+. The enemies in The Yoma and Broken Sands sections are that level, so they can be hard. However, run north anyway to the Broken Sands. Search around the huge boulders you see to find some of these Flowers. Bring them back to Dantro’s Wife. Now, if you want the treasure at the end of this quest (the EXTRA treasure I mean, not the Barheim Key) then give her the Great Serpentskin. If you do, you get more stuff based on what you gave Dantro’s Wife. It goes:
 
-Great Serpentskin, 5 Shells, 2 vials of Nebralim, 3 Flowers = Golden Amulet, Magick Gloves, Balance Mote
-Great Serpentskin, 2 Shells, 2 vials of Nebralim = Magick Gloves, Balance Mote
-Great Serpentskin only = Balance Mote
+* Great Serpentskin, 5 Shells, 2 vials of Nebralim, 3 Flowers = Golden Amulet, Magick Gloves, Balance Mote
+* Great Serpentskin, 2 Shells, 2 vials of Nebralim = Magick Gloves, Balance Mote
+* Great Serpentskin only = Balance Mote
 
 “Now you must leave the South Village, and re-enter. Talk to Dantro’s wife. Then leave and re-enter once more. Talk to her again. She tells you the traveler is all healed. Look around the house to find her, and speak with her. The Traveler thanks you with the Barheim Key.”
 
