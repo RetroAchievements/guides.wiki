@@ -909,13 +909,17 @@ _Collect all treasure on Pirate Island_
 ### Virgin Forest
 [Map](https://i-njoy.net/gd1e_d27.html)
 
+Look for Chameleon enemies in the Virgin Forest (4) area - they'll appear outside of battle as quick-moving green lizards. Win a battle against this mob for an achievement.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123446.png">
 
 <big><pre>
 [Those Pesky Lizards! I (2)](https://retroachievements.org/achievement/112693)
 _Defeat group of chameleons in Virgin Forest_
 </pre></big>
+<br>
 
+There are twenty-eight treasures to find in the Virgin Forest areas.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123447.png">
 
@@ -923,7 +927,14 @@ _Defeat group of chameleons in Virgin Forest_
 [Treasure Hunter XXV: Virgin Forest (25)](https://retroachievements.org/achievement/112694)
 _Collect all treasure in Virgin Forest_
 </pre></big>
+<br>
 
+***
+
+### Petrified Forest
+[Map](https://i-njoy.net/gd1e_d28.html)
+
+Find and defeat an Alligator mob in the Petrified Forest (2) area - they're the brown lizard enemies.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123448.png">
 
@@ -931,7 +942,9 @@ _Collect all treasure in Virgin Forest_
 [Those Pesky Lizards! II (2)](https://retroachievements.org/achievement/112695)
 _Defeat group of alligators in Petrified Forest_
 </pre></big>
+<br>
 
+There are twenty-three treasures to find in the Petrified Forest, including a **Mana Egg**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123449.png">
 
@@ -939,7 +952,14 @@ _Defeat group of alligators in Petrified Forest_
 [Treasure Hunter XXVI: Petrified Forest (25)](https://retroachievements.org/achievement/112696)
 _Collect all treasure in Petrified Forest_
 </pre></big>
+<br>
 
+***
+
+### Tower of Doom
+[Map](https://i-njoy.net/gd1e_d29.html)
+
+There are twenty-four treasures to find in the Tower of Doom (the Gaia Sprout does not count).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123451.png">
 
@@ -947,7 +967,14 @@ _Collect all treasure in Petrified Forest_
 [Treasure Hunter XXVII: Tower of Doom (25)](https://retroachievements.org/achievement/112698)
 _Collect all treasure in Tower of Doom_
 </pre></big>
+<br>
 
+***
+
+### Zil Desert
+[Map](https://i-njoy.net/gd1e_d30.html)
+
+There are eighteen treasures to collect in the Zil Desert.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123454.png">
 
@@ -955,7 +982,18 @@ _Collect all treasure in Tower of Doom_
 [Treasure Hunter XXVIII: Zil Desert (10)](https://retroachievements.org/achievement/112701)
 _Collect all treasure in Zil Desert_
 </pre></big>
+<br>
 
+>[!IMPORTANT]
+>Two optional areas can be reached from within Zil Desert: The Soldier's Graveyard and the Castle of Dreams. There are achievements to be earned in each, but the RetroAchievements list has you visiting Zil Padon first (probably worth upgrading your equipment, anyway).
+<br>
+
+***
+
+### Zil Padon
+[Map](https://i-njoy.net/gd1e_kzp.html)
+
+Enter the Apartment Building Hall, then go upstairs to Apartment B. Speak with the brown-hatted painter twice, respond "Sure. Draw them.", then choose one of Milda, Rapp, or Feena. Repeat until you've seen the reactions of all three allies.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123456.png">
 
@@ -963,7 +1001,9 @@ _Collect all treasure in Zil Desert_
 [Aspiring Painter (1)](https://retroachievements.org/achievement/112703)
 _Have aspiring painter draw 3 party members in Town of Zil Padon_
 </pre></big>
+<br>
 
+Speak with a blue-capped Mogay near the town's western entrance. Ask him about each topic: "Access to Cafu restricted!?" and "Favorable reviews for Alqada massage".
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123457.png">
 
@@ -971,7 +1011,14 @@ _Have aspiring painter draw 3 party members in Town of Zil Padon_
 [Zil Padon News Report I (1)](https://retroachievements.org/achievement/112704)
 _Hear both topics from news reporter in Town of Zil Padon before events in Laine Village_
 </pre></big>
+<br>
 
+***
+
+### Soldier's Graveyard
+[Map](https://i-njoy.net/gd1e_e01.html)
+
+Descend to the (B4) East area and defeat the area's boss.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123458.png">
 
@@ -979,7 +1026,9 @@ _Hear both topics from news reporter in Town of Zil Padon before events in Laine
 [Kung Fu Master (10)](https://retroachievements.org/achievement/112705)
 _Defeat Kung Fu Master in Soldier's Graveyard_
 </pre></big>
+<br>
 
+There are twenty-four treasures to find in the Soldier's Graveyard. You'll need to collect all four Soldier's Souls before the chest containing the Energy Charm can be accessed.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123459.png">
 
@@ -987,7 +1036,14 @@ _Defeat Kung Fu Master in Soldier's Graveyard_
 [Treasure Hunter XXIX: Soldier's Graveyard (25)](https://retroachievements.org/achievement/112706)
 _Collect all treasure in Soldier's Graveyard_
 </pre></big>
+<br>
 
+***
+
+### Castle of Dreams
+[Map](https://i-njoy.net/gd1e_e02.html)
+
+There are seventeen treasures to collect in the Castle of Dreams, including a **Mana Egg**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123460.png">
 
@@ -995,7 +1051,9 @@ _Collect all treasure in Soldier's Graveyard_
 [Treasure Hunter XXX: Castle of Dreams (10)](https://retroachievements.org/achievement/112707)
 _Collect all treasure in Castle of Dreams_
 </pre></big>
+<br>
 
+Head to the Lord's Chamber area and defeat the boss there.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123461.png">
 
@@ -1003,7 +1061,14 @@ _Collect all treasure in Castle of Dreams_
 [Lord's Ghost (10)](https://retroachievements.org/achievement/112708)
 _Defeat Lord's Ghost in Castle of Dreams_
 </pre></big>
+<br>
 
+***
+
+### Savanna Wilderness
+[Map](https://i-njoy.net/gd1e_d31.html)
+
+There are twenty-two treasures to find in the Savanna Wilderness, including two **Mana Eggs**.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123462.png">
 
@@ -1011,7 +1076,20 @@ _Defeat Lord's Ghost in Castle of Dreams_
 [Treasure Hunter XXXI: Savanna Wilderness (10)](https://retroachievements.org/achievement/112709)
 _Collect all treasure in Savanna Wilderness_
 </pre></big>
+<br>
 
+***
+
+### Tower of Temptation
+[Map 1](https://i-njoy.net/gd1e_e03.html) [Map 2](https://i-njoy.net/gd1e_e04.html) [Map 3](https://i-njoy.net/gd1e_e05.html)
+
+>[!IMPORTANT]
+>The Tower of Temptation is another optional area. It's tougher than the Soldier's Graveyard and the Castle of Dreams, but it's also accessible until the game's "point of no return", so you could opt to come back later with higher levels and/or different party members. It is worthwhile to enter briefly and pick up the six Zero weapons - they have minimal attack power, so they can be helpful for grinding weapon levels.
+>
+>If you can make it to the top of the tower, there are two very useful accessories: The Astral Miracle, which doubles weapon experience, and the Ethereal Miracle, which doubles magic experience.
+<br>
+
+Climb to the (10F) area and defeat the Gargoyle boss.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123463.png">
 
@@ -1019,7 +1097,9 @@ _Collect all treasure in Savanna Wilderness_
 [Gargoyle (10)](https://retroachievements.org/achievement/112710)
 _Defeat Gargoyle in Tower of Temptation_
 </pre></big>
+<br>
 
+Climb to the (11F) area and defeat the Slug Fish boss.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123464.png">
 
@@ -1027,7 +1107,9 @@ _Defeat Gargoyle in Tower of Temptation_
 [Slug Fish (10)](https://retroachievements.org/achievement/112711)
 _Defeat Slug Fish in Tower of Temptation_
 </pre></big>
+<br>
 
+Climb to the (12F) area and defeat the Leviathan boss.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123465.png">
 
@@ -1035,7 +1117,9 @@ _Defeat Slug Fish in Tower of Temptation_
 [Leviathan (25)](https://retroachievements.org/achievement/112712)
 _Defeat Leviathan in Tower of Temptation_
 </pre></big>
+<br>
 
+There are fifty-five treasures to find in the Tower of Temptation (hence the 50 point value).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123466.png">
 
@@ -1043,7 +1127,14 @@ _Defeat Leviathan in Tower of Temptation_
 [Treasure Hunter XXXII: Tower of Temptation (50)](https://retroachievements.org/achievement/112713)
 _Collect all treasure in Tower of Temptation_
 </pre></big>
+<br>
 
+***
+
+### Brinan Plateau
+[Map](https://i-njoy.net/gd1e_d32.html)
+
+There are twelve treasures to collect on the Brinan Plateau.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123467.png">
 
@@ -1051,7 +1142,14 @@ _Collect all treasure in Tower of Temptation_
 [Treasure Hunter XXXIII: Brinan Plateau (10)](https://retroachievements.org/achievement/112714)
 _Collect all treasure in Brinan Plateau_
 </pre></big>
+<br>
 
+***
+
+### Laine Village
+[Map](https://i-njoy.net/gd1e_kln.html)
+
+When you first walk under the archway, you'll enter a series of dialogue scenes that will leave you outside of Milda's House. Just go up the stairs inside to enter Milda's Bedroom - the achievement will unlock immediately.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123468.png">
 
@@ -1059,7 +1157,9 @@ _Collect all treasure in Brinan Plateau_
 [A Cowgirl's Taste (1)](https://retroachievements.org/achievement/112715)
 _Enter Milda's Bedroom_
 </pre></big>
+<br>
 
+Enter the Barn and speak to the male villager inside, then inspect the penned creature twice to unlock the achievement.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123469.png">
 
@@ -1067,7 +1167,21 @@ _Enter Milda's Bedroom_
 [Rappijulian Laine Volvok (1)](https://retroachievements.org/achievement/112716)
 _In Village of Laine learn common name for Rappijulian Laine Volvok and tease your team member twice_
 </pre></big>
+<br>
 
+>[!IMPORTANT]
+>Milda will leave the party after completing the next area and returning to Laine, so make sure her skills are maxed out beforehand. Unfortunately, she'll need something like 110 total weapon levels, so you will certainly need to grind for a while.
+>
+>The Zero Sword/Rod/Axe weapons are helpful here. Equip Milda with the one corresponding to her lowest weapon level, then get in a battle. Set Milda's tactic to "Play Fair" and everyone else's to "Withdraw". Cancel the auto-battle when HP gets low to either heal or retreat (and heal outside of battle). Rinse and repeat. I had success against Snow Boars on Brinan Plateau, especially when they summon allies.
+>
+>You could also set the non-Milda tactics to "Power Up", but that starts becoming counterproductive as they learn spells like WOW! and Def-less. You'll also want to stash any items you wouldn't want to waste against regular enemies, as well as items that can be used to cast damaging spells.
+>
+>Progress will slow as Milda gets stronger. You could try the strategy shown in https://www.youtube.com/watch?v=zBBZWxnq-0k to grind Alligators in the Petrified Forest (using WOW!/Def-less in place of the paralysis status to break through the Alligator's physical defense) - I didn't think it was worth the time spent in setup, but at least you can let the emulator run on fast forward and grind a bit without input.
+<br>
+
+***
+
+###
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/123471.png">
 
