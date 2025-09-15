@@ -19,14 +19,23 @@ Set and guide by: [ChaoticAdventure](https://retroachievements.org/user/ChaoticA
 
 # 3) Walkthrough Links
 [**1: Backyard**](#1-backyard)
+
 [**2: Tiny Creek**](#2-tiny-creek)
+
 [**3: Thin Woods**](#3-thin-woods)
+
 [**4: Abandoned Farm**](#4-abandoned-farm)
+
 [**5: Waterfall Pool**](#5-waterfall-pool)
+
 [**6: Junkyard**](#6-junkyard)
+
 [**7: Big Lake**](#7-big-lake)
+
 [**8: Abandoned Cabin**](#8-abandoned-cabin)
+
 [**9: Big Meadow**](#9-big-meadow)
+
 [**10: Creepy Bog**](#10-creepy-bog)
 
 # 4) Rare Plant Chart
@@ -82,6 +91,7 @@ The Backyard is essentially the tutorial area. The goals here are easy, not requ
 A note about the garden plants: which one spawns depends on your emulator clock. Yes, really. It's the only thing in the game that relies on real time, and for 100% plant completion, you need to change your clock to every season to see them all.
 
 Squirrels eat nuts and berries.
+
 Raccoons eat nuts, berries, and seasonal garden plants.
 
 ## 2: Tiny Creek
@@ -126,6 +136,7 @@ This area is still somewhat of a tutorial. If you keep rose bushes planted while
 As you may have also noticed, rare plants don't always unlock at the end of the goals. In fact, some animal goals unlock *two* rare plants while completing them. So just be aware of that!
 
 Rabbits eat flowering bushes, regular flowers, and weeds.
+
 Songbirds eat nuts, berries, and bugs.
 
 ## 3: Tiny Woods
@@ -212,6 +223,7 @@ Getting your owls to like you can also be hard. The best strategy I've found is 
 If a hedgehog is scared, try putting it next to its home. Usually that's what they want - that, or if it's a baby, to be next to their parent - so helping them get there faster is always beneficial, especially for hedgehogs, who are very slow. Keep this one in mind for the future, too.
 
 Owls eat fish and small animals.
+
 Hedgehogs eat bugs, berries, and mushrooms. I highly recommend bringing blackberry bushes into this area for them from somewhere else, or growing a cherry tree as fast as you can, as otherwise there isn't much for them to eat here. You may have seen an example by now of what happens if you have too many plants at once...
 
 ## 5: Waterfall Pool
@@ -249,6 +261,7 @@ This is kind of another predator/prey situation, but not really - weasels won't 
 Meanwhile, the duck goals are pretty easy. You may have noticed this with songbirds, but birds multiply extremely quickly. The best food source for them is going to be willow seeds - water plants are just too hard to maintain. Keep this in mind for Big Lake later...
 
 Weasels eat fish, eggs, and bugs.
+
 Ducks eat water plants, willow seeds, and bugs.
 
 ## 6: Junkyard
@@ -290,6 +303,7 @@ Feed an animal a special plant to make it cowardly
 This area combines three previous challenges: nocturnal animals, predators and prey, and weeds. The trash is not so bad to deal with this time - if you don't want to wait for rainclouds, you can bring in lightningstorms from other areas to nuke them. 
 
 Skunks eat berries and bugs.
+
 Badgers eat berries and small animals.
 
 ## 7: Big Lake
@@ -328,7 +342,7 @@ Feed a baby animal a special plant to grow it into an adult
 If You're Happy and You Know It... [2]
 Feed an animal a special plant to make it very happy
 ```
-Big Lake has no predators. So why is it unlocked so late? It's because it is actually extremely difficult - with the resources you're given. Trying to maintain the water plants when the swans and geese both have 2-3 babies each time they breed can be a real challenge, especially because you need a lot of bulrush to attract a rare plant while completing goals. Also, having too many plants at once causes thunderstorms to spawn randomly, which can wipe out fully-grown trees in one strike. I highly suggest planting a few willow trees here instead of spamming water lilies, as both animals can eat willow seeds. 
+Big Lake has no predators. So why is it unlocked so late? It's because it is actually extremely difficult with the resources you're given. Trying to maintain the water plants when the swans and geese both have 2-3 babies each time they breed can be a real challenge, especially because you need a lot of bulrush to attract a rare plant while completing goals. Also, having too many plants at once causes thunderstorms to spawn randomly, which can wipe out fully-grown trees in one strike. I highly suggest planting a few willow trees here instead of spamming water lilies, as both animals can eat willow seeds. 
 
 Swans and geese both eat water plants and willow seeds.
 
@@ -374,6 +388,7 @@ This area introduces foxes and porcupines. You need to complete a lot of fox goa
 The interaction that causes this optional achievement may happen on its own, but you can also force it to happen if you want. Hold a porcupine by a hungry fox and see what happens...
 
 Foxes eat fish and small animals.
+
 Porcupines eat nuts and berries.
 
 ## 9: Big Meadow
@@ -409,6 +424,7 @@ Feed an animal a special plant to make it fall asleep
 As long as you keep your bears fed, they won't prey on the deer at all. They will eat fish on their own, as all predators do, but also snack on any berries you plant, and apples that fall off the trees.
 
 Deer eat flowering bushes, normal flowers, and weeds.
+
 Bears eat berries, nuts, fish, and small animals.
 
 ## 10: Creepy Bog
@@ -450,7 +466,7 @@ Have 5 Eternal animals in the same area
 ```
 Creepy Bog can be very difficult. Its singular new animal is a predator, and there are no fish here. You can just try to maintain the duck population, but since the wolves scare the ducks even when they're sleeping, it can be very difficult to get them to stay. I mostly brought in fish from other areas to feed the wolves with. You may want to use a rare plant on the baby, as well.
 
-This challenge can be done in any area, but the plant you need comes from here. You'll need five of them, so pick out five animals who you want to live forever. Careful, though, that one of them doesn't get eaten...
+The challenge achievement can be done in any area, but the plant you need comes from here. You'll need five of them, so pick out five animals who you want to live forever. Careful, though, that none of them get eaten, or get unhappy and leave...
 
 Wolves eat fish and small animals.
 
